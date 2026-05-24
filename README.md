@@ -4,6 +4,12 @@
 
 **技能总数：7044** · **分类数：36**
 
+## 开源协议
+
+本仓库采用 [Apache License 2.0](LICENSE)，与上游 [claw-skills](../claw-skills) 项目一致。
+
+各 skill 目录可能包含来自原作者的独立许可文件（如 `LICENSE`、`LICENSE.txt`），使用时请同时遵守对应上游许可；若与仓库根目录协议冲突，以各 skill 自带许可为准。
+
 ## 目录
 
 - [行政、前台、后勤（admin）](#admin) — 22 个
