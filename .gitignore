@@ -1,0 +1,6 @@
+.venv/
+scripts/.translation_cache.json
+scripts/.build_progress.json
+scripts/__pycache__/
+scripts/*.log
+.DS_Store

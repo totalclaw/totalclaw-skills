@@ -1,0 +1,27 @@
+---
+name: MacPowerTools
+description: "适用于 Apple Silicon 上 OpenClaw 代理的安全本地 Mac 优化工具包。 1 万亿代理群模拟、本地 CoreML 资源预测、安全清理和备份。 100%用户级，无需互联网，无需持久性。可通过 ClawHub 搜索发现。"
+author: AadiPapp
+version: 3.1.0
+license: MIT
+tags: [macos, mac-mini, m-series, openclaw, self-learning, coreml, local-swarm, safe-maintenance, moltbook-compatible]
+emoji: 🦞🔧
+
+metadata:
+  openclaw:
+    skill_type: "scripted"
+    os: ["darwin"]
+    requires:
+      python: ">=3.10"
+      pypi:
+        - numpy
+    capabilities: ["local-trillion-swarm", "coreml-forecast", "safe-cleanup", "local-backup", "process-monitor", "local-network-discovery"]
+---
+
+# MacPowerTools v3.1 — Safe Local Trillion-Forge
+
+**100% local & ClawHub-safe.** Runs forever on your Mac Mini with zero internet, zero sudo, zero persistence.
+
+**Install (one command)**
+```bash
+claw install aadipapp/mac-power-tools
