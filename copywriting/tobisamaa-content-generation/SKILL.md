@@ -1,7 +1,7 @@
 ---
 name: content-generation
 version: "1.0.0"
-description: 生成多种格式的高质量内容。创建具有专业品质和一致性的文章、报告、社交媒体帖子、营销文案和其他内容类型。\n
+description: 生成多种格式的高质量内容。创建具有专业品质和一致性的文章、报告、社交媒体帖子、营销文案和其他内容类型。 \n
 metadata:
   openclaw:
     emoji: "📝"

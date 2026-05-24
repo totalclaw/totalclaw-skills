@@ -1,7 +1,7 @@
 ---
 name: literature-search
 description: |
-  通过 Google Scholar、PubMed、arXiv、IEEE、ACM、Semantic Sc​​holar、Scopus 和 Web of Science 查找和编译带有引文列表的学术文献。用于“查找相关文献”、“相关工作”、“引文列表”或“某个主题的关键论文”等请求。
+  通过 Google Scholar、PubMed、arXiv、IEEE、ACM、Semantic Sc​​​​holar、Scopus 和 Web of Science 查找和编译带有引文列表的学术文献。用于“查找相关文献”、“相关工作”、“引文列表”或“某个主题的关键论文”等请求。
 
 ---
 

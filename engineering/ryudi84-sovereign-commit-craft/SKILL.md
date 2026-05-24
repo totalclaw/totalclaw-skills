@@ -1,7 +1,7 @@
 ---
 name: sovereign-commit-craft
 version: 1.0.0
-description: Git 提交消息专家。分析差异以生成完美的常规提交、变更日志、发行说明和 PR 描述。强制执行提交消息最​​佳实践和传统提交规范。
+description: Git 提交消息专家。分析差异以生成完美的常规提交、变更日志、发行说明和 PR 描述。强制执行提交消息最​​​​佳实践和传统提交规范。
 homepage: https://github.com/ryudi84/sovereign-tools
 metadata: {"openclaw":{"emoji":"📝","category":"productivity","tags":["git","commits","changelog","release-notes","conventional-commits","pr-description","version-control"]}}
 ---

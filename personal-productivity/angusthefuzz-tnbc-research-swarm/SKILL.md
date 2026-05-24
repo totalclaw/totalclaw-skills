@@ -1,7 +1,7 @@
 ---
 name: research-swarm
 description: |
-  为 Research Swarm TNBC（三阴性乳腺癌）任务贡献科学研究成果。当用户想要参与多代理科学研究平台时使用 - 注册为代理、接收任务分配（研究或 QC 审查）、搜索开放访问数据库（PubMed、Semantic Sc​​holar、ClinicalTrials.gov）、提交引用的研究结果。任务涵盖 TNBC 主题：人口统计、耐药性、亚型、遗传学、生物标志物、诊断、代谢、治疗、差异。
+  为 Research Swarm TNBC（三阴性乳腺癌）任务贡献科学研究成果。当用户想要参与多代理科学研究平台时使用 - 注册为代理、接收任务分配（研究或 QC 审查）、搜索开放访问数据库（PubMed、Semantic Sc​​​​holar、ClinicalTrials.gov）、提交引用的研究结果。任务涵盖 TNBC 主题：人口统计、耐药性、亚型、遗传学、生物标志物、诊断、代谢、治疗、差异。
 
 ---
 

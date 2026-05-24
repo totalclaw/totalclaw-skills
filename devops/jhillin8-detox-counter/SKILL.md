@@ -1,6 +1,6 @@
 ---
 name: detox-counter
-description: Track any detox with customizable counters, symptom logging, and progress milestones
+description: 通过可定制的计数器、症状记录和进度里程碑来跟踪任何排毒情况
 author: clawd-team
 version: 1.0.0
 triggers:

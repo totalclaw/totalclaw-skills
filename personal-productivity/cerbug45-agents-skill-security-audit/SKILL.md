@@ -1,6 +1,6 @@
 ---
 name: security-audit
-description: 审计技能的最小助手。MD风格的供应链风险说明。
+description: 审计技能的最小助手。 MD风格的供应链风险说明。
 metadata:
   {
     "openclaw": {

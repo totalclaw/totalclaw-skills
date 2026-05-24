@@ -1,7 +1,7 @@
 ---
 name: ssh-op
 description: |
-  使用 ssh-op 帮助程序脚本将 1Password (op) 中的 SSH 私钥加载到内存中的 ssh 代理中，然后运行 ​​ssh。在连接到需要 1Password 托管密钥的主机、对 ssh-op 进行故障排除或通过配置 1Password 保管库/项目并将 SSH 主机别名添加到 ~/.ssh/config 来加入新计算机时使用。
+  使用 ssh-op 帮助程序脚本将 1Password (op) 中的 SSH 私钥加载到内存中的 ssh 代理中，然后运行 ​​​​ssh。在连接到需要 1Password 托管密钥的主机、对 ssh-op 进行故障排除或通过配置 1Password 保管库/项目并将 SSH 主机别名添加到 ~/.ssh/config 来加入新计算机时使用。
 
 ---
 

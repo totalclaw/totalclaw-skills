@@ -1,7 +1,7 @@
 ---
 name: devialet
 description: |
-  通过 HTTP API 控制 Devial​​et Phantom 扬声器。用于：播放/暂停、音量控制、静音/取消静音、源选择和扬声器状态。需要 DOS 2.14+ 固件。适用于 Phantom I、Phantom II、Phantom Reactor 和 Dialog。
+  通过 HTTP API 控制 Devial​​​​et Phantom 扬声器。用于：播放/暂停、音量控制、静音/取消静音、源选择和扬声器状态。需要 DOS 2.14+ 固件。适用于 Phantom I、Phantom II、Phantom Reactor 和 Dialog。
 
 ---
 

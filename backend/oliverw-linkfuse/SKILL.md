@@ -1,6 +1,6 @@
 ---
 name: Linkfuse
-description: 从任何 URL 创建 Linkfuse 附属短链接。当用户想要创建 Linkfuse 链接、缩短联属 URL 或说“​​/linkfuse”时触发此技能。需要 LINKFUSE_TOKEN 环境变量。
+description: 从任何 URL 创建 Linkfuse 附属短链接。当用户想要创建 Linkfuse 链接、缩短联属 URL 或说“​​​​/linkfuse”时触发此技能。需要 LINKFUSE_TOKEN 环境变量。
 compatibility: Requires Node.js 18+, network access and valid Linkfuse API key
 metadata:
   source: https://www.linkfuse.net

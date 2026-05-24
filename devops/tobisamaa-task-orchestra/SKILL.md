@@ -1,7 +1,7 @@
 ---
 name: task-orchestra
 version: "1.0.0"
-description: 协调复杂工作流程的多个代理和任务。编排子代理、管理依赖关系、处理并行执行并确保成功完成多步骤操作。\n
+description: 协调复杂工作流程的多个代理和任务。编排子代理、管理依赖关系、处理并行执行并确保成功完成多步骤操作。 \n
 metadata:
   openclaw:
     emoji: "🎚️"

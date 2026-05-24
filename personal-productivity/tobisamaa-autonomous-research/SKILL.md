@@ -1,7 +1,7 @@
 ---
 name: autonomous-research
 version: "1.0.0"
-description: 独立开展综合研究。查找信息、分析来源、综合结果并创建详细报告，无需人工指导。\n
+description: 独立开展综合研究。查找信息、分析来源、综合结果并创建详细报告，无需人工指导。 \n
 metadata:
   openclaw:
     emoji: "🔍"

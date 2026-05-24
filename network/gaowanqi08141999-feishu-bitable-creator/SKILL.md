@@ -3,7 +3,7 @@ name: feishu-bitable-creator
 description: |
   创建并填充飞书（Lark）Bitable（多维表）并进行自动清理。
   当用户需要时使用：
-  1. 从头开始创建一个结构清晰的新 Bitable（无占位符行/列）
+  1. 从头开始​​创建一个结构清晰的新 Bitable（无占位符行/列）
   2.在Bitable中批量创建字段和记录
   3. 将结构化数据转换为Bitable格式
   4. 创建数据表用于研究、比较或跟踪目的

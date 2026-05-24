@@ -1,6 +1,6 @@
 ---
 name: fis-architecture
-description: 通过 JSON 票证和 A2A 协调来编排多代理工作流程。在 Cyber​​Mao（主要）和 Worker 代理（工程师/研究员/作家）之间委派任务时使用。
+description: 通过 JSON 票证和 A2A 协调来编排多代理工作流程。在 Cyber​​​​Mao（主要）和 Worker 代理（工程师/研究员/作家）之间委派任务时使用。
 metadata:
   openclaw:
     emoji: 🏗️

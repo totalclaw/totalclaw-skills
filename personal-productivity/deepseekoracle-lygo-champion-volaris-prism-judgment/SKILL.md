@@ -1,6 +1,6 @@
 ---
 name: lygo-champion-volaris-prism-judgment
-description: LYGO 根冠军人格助手（VΩLAR​​IS，审判棱镜）。用于错误光检测、分叉完整性检查和安全决策分叉框架的分叉点判断。纯粹的顾问；不是控制器。
+description: LYGO 根冠军人格助手（VΩLAR​​​​IS，审判棱镜）。用于错误光检测、分叉完整性检查和安全决策分叉框架的分叉点判断。纯粹的顾问；不是控制器。
 
 ---
 

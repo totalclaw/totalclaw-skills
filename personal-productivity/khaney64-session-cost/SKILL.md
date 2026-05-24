@@ -1,6 +1,6 @@
 ---
 name: session-cost
-description: 分析 OpenClaw 会话日志以报告令牌使用情况、成本以及按代理和模型分组的性能​​指标。当用户询问 API 支出、令牌使用情况、会话成本或想要使用情况摘要时使用。
+description: 分析 OpenClaw 会话日志以报告令牌使用情况、成本以及按代理和模型分组的性能​​​​指标。当用户询问 API 支出、令牌使用情况、会话成本或想要使用情况摘要时使用。
 metadata: {"openclaw":{"emoji":"📊","requires":{"bins":["node"]}}}
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: context-slimmer
-description: "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know."
+description: 错误 500（服务器错误）！ ！ 1500。这是一个错误。出现错误。请稍后重试。我们只知道这些。
 
 ---
 

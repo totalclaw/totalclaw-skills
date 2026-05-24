@@ -1,7 +1,7 @@
 ---
 name: pos-arcology-forge
 description: |
-  经过 PoW 验证的 Elysium Arcology Planner + Hub。在 O'Neill sims/exosuits（物理/3D 导出​​）上研磨随机数 → P2P 中心的去信任共享。用于：(1) 生成/分叉生态蓝图，(2) PoSH 研磨/验证/共享，(3) Hub CLI（本地集群/浏览/导入/验证），(4) 协作合并/赏金，(5) 防篡改测试。
+  经过 PoW 验证的 Elysium Arcology Planner + Hub。在 O'Neill sims/exosuits（物理/3D 导出​​​​）上研磨随机数 → P2P 中心的去信任共享。用于：(1) 生成/分叉生态蓝图，(2) PoSH 研磨/验证/共享，(3) Hub CLI（本地集群/浏览/导入/验证），(4) 协作合并/赏金，(5) 防篡改测试。
 
 ---
 

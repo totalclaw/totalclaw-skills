@@ -1,7 +1,7 @@
 ---
 name: truthcheck
 description: |
-  使用 TruthCheck CLI 验证声明、事实检查内容、检查 URL 可信度并追踪声明的来源。在以下情况下使用：(1) 用户要求事实检查或验证声明，(2) 用户想要检查 URL/来源是否可信，(3) 用户想要追踪声明的来源，(4) 用户询问错误信息或内容验证。需要：pip install tr​​uecheck
+  使用 TruthCheck CLI 验证声明、事实检查内容、检查 URL 可信度并追踪声明的来源。在以下情况下使用：(1) 用户要求事实检查或验证声明，(2) 用户想要检查 URL/来源是否可信，(3) 用户想要追踪声明的来源，(4) 用户询问错误信息或内容验证。需要：pip install tr​​​​uecheck
 metadata: { "openclaw": { "emoji": "🔍", "requires": { "bins": ["truthcheck"] } } }
 ---
 

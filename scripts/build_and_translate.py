@@ -223,9 +223,11 @@ def process_file(
     return True
 
 
-def sync_workspace() -> None:
+def sync_workspace(*, incremental: bool = False) -> int:
+    """Copy skills from claw-skills/workspace. Returns number of dirs copied."""
     if not SRC.is_dir():
         raise SystemExit(f"Source not found: {SRC}")
+    copied = 0
     for cat in sorted(SRC.iterdir()):
         if not cat.is_dir() or cat.name.startswith("."):
             continue
@@ -235,6 +237,8 @@ def sync_workspace() -> None:
             if not skill.is_dir() or skill.name.startswith("."):
                 continue
             dest_skill = dest_cat / skill.name
+            if incremental and dest_skill.exists():
+                continue
             if dest_skill.exists():
                 shutil.rmtree(dest_skill)
             shutil.copytree(
@@ -242,6 +246,8 @@ def sync_workspace() -> None:
                 dest_skill,
                 ignore=shutil.ignore_patterns(".DS_Store", "__pycache__", ".git"),
             )
+            copied += 1
+    return copied
 
 
 def collect_skills() -> list[tuple[str, str, str, str]]:
@@ -335,6 +341,11 @@ def main() -> None:
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--skip-sync", action="store_true", help="Skip copy from claw-skills")
+    ap.add_argument(
+        "--incremental",
+        action="store_true",
+        help="Only copy skills not yet present in totalclaw-skills",
+    )
     ap.add_argument("--readme-only", action="store_true", help="Only regenerate README.md")
     ap.add_argument(
         "--reapply",
@@ -376,9 +387,10 @@ def main() -> None:
         return
 
     if not args.skip_sync:
-        print("Syncing workspace -> totalclaw-skills ...")
-        sync_workspace()
-        print("Sync done.")
+        label = "Incremental sync" if args.incremental else "Syncing workspace"
+        print(f"{label} -> totalclaw-skills ...")
+        n = sync_workspace(incremental=args.incremental)
+        print(f"Sync done ({n} skill dirs copied).")
 
     cache = load_cache()
     files = find_desc_files()

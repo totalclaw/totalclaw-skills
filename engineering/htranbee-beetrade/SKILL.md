@@ -1,6 +1,6 @@
 ---
 name: beetrade
-description: 使用 Beecli 与 Beetrade 平台进行交互，以进行身份​​验证、市场数据、机器人/策略操作、警报、账户和投资组合工作流程。每当用户要求运行 Beecli 命令或对其进行故障排除时，请使用此技能。
+description: 使用 Beecli 与 Beetrade 平台进行交互，以进行身份​​​​验证、市场数据、机器人/策略操作、警报、账户和投资组合工作流程。每当用户要求运行 Beecli 命令或对其进行故障排除时，请使用此技能。
 metadata:
   openclaw:
     requires:

@@ -1,7 +1,7 @@
 ---
 name: academic-research-hub
 description: |
-  当用户需要搜索学术论文、下载研究文档、提取引文或收集学术信息时，请使用此技能。触发因素包括：“查找论文”、“搜索研究”、“下载学术文章”、“获取引用”的请求，或涉及 arXiv、PubMed、Semantic Sc​​holar 或 Google Scholar 等学术数据库的任何请求。也可用于文献综述、参考书目生成和研究发现。需要从clawhub.ai 安装 OpenClawCLI。
+  当用户需要搜索学术论文、下载研究文档、提取引文或收集学术信息时，请使用此技能。触发因素包括：“查找论文”、“搜索研究”、“下载学术文章”、“获取引用”的请求，或涉及 arXiv、PubMed、Semantic Sc​​​​holar 或 Google Scholar 等学术数据库的任何请求。也可用于文献综述、参考书目生成和研究发现。需要从clawhub.ai 安装 OpenClawCLI。
 license: Proprietary
 ---
 

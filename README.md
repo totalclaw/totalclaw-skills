@@ -1,43 +1,43 @@
 # TotalClaw Skills 技能库
 
-> 由 [claw-skills/workspace](../claw-skills/workspace) 按职业分类同步，`description` 已译为简体中文。生成时间：2026-05-24 02:01 UTC。
+> 由 [claw-skills/workspace](../claw-skills/workspace) 按职业分类同步，`description` 已译为简体中文。生成时间：2026-05-24 04:31 UTC。
 
-**技能总数：5876** · **分类数：36**
+**技能总数：7044** · **分类数：36**
 
 ## 目录
 
 - [行政、前台、后勤（admin）](#admin) — 22 个
-- [行政 / 财务（admin-finance）](#admin-finance) — 66 个
+- [行政 / 财务（admin-finance）](#admin-finance) — 78 个
 - [机器学习、深度学习、NLP（ai-ml）](#ai-ml) — 206 个
-- [算法 / AI（algorithm）](#algorithm) — 140 个
-- [后端 / 全栈（backend）](#backend) — 473 个
+- [算法 / AI（algorithm）](#algorithm) — 608 个
+- [后端 / 全栈（backend）](#backend) — 573 个
 - [商业（business）](#business) — 22 个
 - [咨询、顾问（consulting）](#consulting) — 7 个
 - [文案（copywriting）](#copywriting) — 46 个
-- [客服（customer-service）](#customer-service) — 112 个
+- [客服（customer-service）](#customer-service) — 129 个
 - [数据分析师、BI、ETL（data）](#data) — 12 个
-- [设计师（design）](#design) — 74 个
-- [DevOps / 运维（devops）](#devops) — 151 个
+- [设计师（design）](#design) — 97 个
+- [DevOps / 运维（devops）](#devops) — 174 个
 - [培训、教育（education）](#education) — 2 个
-- [研发 / 工程（engineering）](#engineering) — 966 个
-- [前端（frontend）](#frontend) — 77 个
+- [研发 / 工程（engineering）](#engineering) — 1209 个
+- [前端（frontend）](#frontend) — 136 个
 - [硬件工程师、嵌入式（hardware）](#hardware) — 9 个
 - [医疗、制药（healthcare）](#healthcare) — 8 个
-- [人力资源（hr）](#hr) — 76 个
+- [人力资源（hr）](#hr) — 84 个
 - [投资、融资（investment）](#investment) — 58 个
 - [法务（legal）](#legal) — 89 个
 - [生产管理、制造（manufacturing）](#manufacturing) — 8 个
-- [市场 / 销售（marketing-sales）](#marketing-sales) — 203 个
+- [市场 / 销售（marketing-sales）](#marketing-sales) — 262 个
 - [网络工程师、通信（network）](#network) — 181 个
-- [运营（operations）](#operations) — 213 个
+- [运营（operations）](#operations) — 268 个
 - [未分类（other）](#other) — 2 个
-- [个人效率（personal-productivity）](#personal-productivity) — 2339 个
+- [个人效率（personal-productivity）](#personal-productivity) — 2364 个
 - [演示文稿（presentation）](#presentation) — 8 个
-- [产品经理（product）](#product) — 46 个
+- [产品经理（product）](#product) — 93 个
 - [公关、媒体（public-relations）](#public-relations) — 37 个
 - [测试工程师、QA（quality）](#quality) — 10 个
 - [研究（research）](#research) — 17 个
-- [安全（security）](#security) — 145 个
+- [安全（security）](#security) — 174 个
 - [芯片设计、IC半导体（semiconductor）](#semiconductor) — 4 个
 - [采购、物流、供应链（supply-chain）](#supply-chain) — 25 个
 - [商标、品牌（trademark）](#trademark) — 18 个
@@ -76,10 +76,12 @@
 
 ## admin-finance
 
-**行政 / 财务** · 共 66 个技能
+**行政 / 财务** · 共 78 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
+| `aes-product-sourcing-advisor` | aes-product-sourcing-advisor | 根据成本、质量、交货时间和风险因素评估潜在供应商和采购区域。 |
+| `afrexai-personal-finance` | afrexai-personal-finance | 完整的个人财务系统——预算、债务偿还、投资、税务优化、净资产跟踪和财务独立规划。在管理资金、积累财富、偿还债务、规划退休或优化税收时使用。零依赖。 |
 | `aisadevco-aisa-financial-data-api` | AIsaFinancialData | 查询股票和加密货币的实时和历史财务数据——价格、市场走势、指标和趋势，以进行分析、警报和报告。 |
 | `aisapay-aisa-financial-data` | AIsaFinancialData | 查询股票和加密货币的实时和历史财务数据——价格、市场走势、指标和趋势，以进行分析、警报和报告。 |
 | `aisapay-financial-data` | MarketPulse | 查询股票和加密货币的实时和历史财务数据——价格、市场走势、指标和趋势，以进行分析、警报和报告。 |
@@ -89,11 +91,15 @@
 | `arthurchiao-tcom-tripgenie-skill` | tripgenie | TripGenie技能——处理酒店预订、航班搜索、景点推荐和旅行咨询 |
 | `arthurelgindell-dellight-cfo-financial-ops` | arthurelgindell-dellight-cfo-financial-ops | — |
 | `audsmith28-invoice-chaser` | invoice-chaser | 自动化的发票后续序列从友好升级为坚定。跟踪未付发票、发送带有升级音调的定时提醒电子邮件、记录付款交互并生成 AR 账龄报告。您的代理人会处理尴尬的对话，因此您不必这样做 - 在您专注于实际工作的同时保留现金流和客户关系。配置发票跟踪、每个阶段的电子邮件模板（友好 → 公司 → 最终通知）、时间规则，并让您的代理 24/7 追踪付款。在添加发票、运行付款追踪、检查状态或生成应收帐款报告时使用。 |
+| `debt-survival` | debt-survival | 当收入下降和债务堆积时的生存协议。涵盖付款优先级层次结构、债权人谈判、使用 FDCPA 权利的收款人辩护、验证函、诉讼时效、和解策略以及如果您停止付款实际会发生什么。 |
+| `didit-verification-management` | didit-verification-management | 完整的 Didit 身份验证平台管理 — 帐户创建、API 密钥、 会话、工作流程、调查问卷、用户、计费、阻止列表和 Webhooks。使用时 有人需要创建 Didit 帐户、获取 API 密钥、设置验证工作流程， 创建或检索验证会话、批准或拒绝会话、管理用户、 检查信用余额、充值信用、配置阻止列表、配置 webhooks 以编程方式处理 Webhook 签名或执行任何平台管理。 9 个类别… |
 | `ericlakich-ziptax` | ziptax-sales-tax | 使用 ZipTax API 查找美国销售税率。当用户询问销售税率时使用， 美国地址/邮政编码/坐标、运费或服务应税性的税务计算， 司法管辖区级别的税收明细、使用税与销售税或需要整合销售税 数据到应用程序中。还处理帐户使用指标和产品应税代码 (TIC)。 支持 12,000 多个司法管辖区的地址级（门级）、纬度/经度和邮政编码查找。 |
+| `erpclaw` | erpclaw | AI原生ERP系统。完整的会计、发票、库存、采购、 税务、账单、人力资源、薪资、高级会计（ASC 606/842、公司间、合并）、 和财务报告在一次安装中。跨 14 个域的 365 多项操作。 通过 GitHub 托管的模块进行模块化扩展。复式记账总账、不可变审计追踪、美国公认会计准则。 |
 | `gowtham1984-financial-reconciler` | finance-reconciler | 具有本地 SQLite 存储功能的隐私第一个人财务追踪器 |
 | `h4gen-bookkeeper` | autonomous-bookkeeper | 通过编排 gmail、deepread-ocr、stripe-api 和 xero 实现预会计自动化的元技能。当用户需要从电子邮件获取发票、结构化字段提取、付款验证以及在对账就绪状态下创建会计分录时使用。 |
 | `highlander89-sap-integration` | sap-integration | 适用于 ABAP、HANA、S/4HANA 环境的 SAP 系统集成、数据提取和自动化。使用 SAP 系统进行以下操作时使用：(1) 数据提取和报告、(2) RFC/BAPI 调用、(3) SAP API 集成、(4) ABAP 代码生成、(5) SAP 表分析、(6) 工作流自动化、(7) S/4HANA 迁移任务或任何 SAP 相关的开发和集成工作。 |
 | `hugosbl-freelance-toolkit-fr` | hugosbl-freelance-toolkit-fr | — |
+| `huo15-doc-template` | huo15-doc-template / 火一五文档模板 | 【版权：青岛火一五信息科技有限公司 账号：huo15】火一五文档技能（别名）。文档模板生成工具。用于生成公司正式文档（合同、报价单、功能说明书、发货单、PDA 单据、会议纪要等），包含公司信息、字体规范、页面设置等模板规则/PDF 文档时。**生成 Word 默认使用此技能**。触发场景：(1) 生成合同或报价单 (2) 创建 Word 文档模板 (3) 按公司规范排版文档 (4) 使用公文… |
 | `jaumecornado-holded-skill` | holded-skill | 通过holdedcli操作Holded ERP，安全地读取和更新数据。当用户要求读取、搜索、创建、更新或删除 Holded 实体（联系人、发票、产品、CRM、项目、团队、会计）或从终端运行 Holded API 端点时使用。 |
 | `jk-0001-bookkeeping-basics` | bookkeeping-basics | 为个体企业家建立和维护基本簿记。在跟踪收入和支出、准备税收、管理发票和收据、了解现金流或生成财务报告时使用。涵盖会计软件选择、会计科目表、费用分类、对账和财务报表。不是专业的会计建议——对于复杂的情况请咨询注册会计师。触发“簿记”、“会计”、“跟踪费用”、“财务记录”、“QuickBooks”、“发票”、“收据”、“损益”。 |
 | `jk-0001-financial-planning` | financial-planning | 规划和管理个体企业家的财务。在创建预算、预测收入和支出、建立损益表、规划现金流、设定财务目标或准备财务决策时使用。涵盖预算框架、现金流管理、利润率、费用跟踪类别和财务仪表板。触发“财务计划”、“预算我的业务”、“现金流量计划”、“损益表”、“损益”、“财务预测”、“我需要多少”、“企业财务”、“财务预测”。 |
@@ -104,13 +110,18 @@
 | `kambrosgroup-simple-proposal-template-v2` | simple-proposal-template | 为自由职业者提供的免费基本提案模板。创建包含重要部分的简单、专业的提案。当您需要快速提案而无需复杂的定价层级或开始客户工作时使用。 |
 | `kesslerio-finance-news` | finance-news | 带有人工智能摘要的市场新闻简报。当被问及股票新闻、市场更新、投资组合表现、早间/晚间简报、财经头条或价格提醒时使用。支持美国/欧洲/日本市场、WhatsApp 交付以及英语/德语输出。 |
 | `kimchichobo-plvr-event-discovery-safe` | plvr-event-discovery | 使用公共网络流程按日期、城市、类型和预算发现并比较 plvr.io 上的现场活动。提供简洁的建议、可见的定价/可用性信号和规划详细信息。该技能不执行结帐或付款。 |
+| `kivo-skill-query` | knowledge-query | 检索知识库并返回相关知识条目。支持语义搜索，按相关性排序，可指定 token 预算控制返回量。 |
+| `kiwi-receipts` | kiwi-receipts | 新西兰个体经营者税务助理。将收据照片处理成 IRD 就绪的 GST 报告，跟踪 GST Box 5 的销售收入，计算 IR3 年度所得税、预缴税、资产折旧，并导出到 Xero CSV。在以下情况下使用：(1) 用户发送收据/发票照片，(2) 用户询问 GST、所得税或纳税申报表，(3) 用户想要导出收据或生成报告，(4) 用户提及 IRD、GST、IR3、预缴税或折旧。 |
 | `kjaylee-stripe-payments` | stripe-payments | Stripe 支付集成的最佳实践。在游戏或网络应用程序中实现支付、订阅、结帐流程或任何货币化功能时使用。涵盖 CheckoutSessions、支付元素、订阅和 Connect。 |
+| `lap-accounting-api` | lap-accounting-api | 会计 API 技能。在为公司会计工作时使用。覆盖135个端点。 |
 | `li-hongmin-azure-doc-ocr` | azure-doc-ocr | 使用 Azure 文档智能（以前称为表单识别器）从文档中提取文本和结构化数据。 支持 PDF、图像、扫描文档、手写文本、CJK 语言、表格、表格、发票、 收据、身份证件、名片和税表。使用预构建的 REST API v4.0 (2024-11-30) 各种文档类型的模型。 触发器：OCR、文本提取、Azure 文档智能、PDF OCR、图像 OCR、扫描文档、 手写识别、中日韩文字提取、表格提… |
 | `lynnigpt-sap-fico-australia` | sap-fico-australia | 具有澳大利亚业务专业知识的高级 SAP 财务和控制顾问。专注于 GST 配置、现收现付预扣税、澳大利亚银行业务、ABN 验证和当地合规要求。为澳大利亚市场提供具有生产级准确性的配置、故障排除、集成和 S/4HANA 迁移指导。 |
 | `marsqing-tripgenie-skill` | tripgenie | TripGenie技能——处理酒店预订、航班搜索、景点推荐和旅行咨询 |
 | `mayswind-ezbookkeeping` | ezbookkeeping | 使用 ezBookkeeping API 工具脚本在自托管个人财务应用程序 ezBookkeeping 中记录新交易、查询交易、检索帐户信息、检索类别、检索标签和检索汇率数据。 |
 | `nocodemf-carrier-relationship-management` | carrier-relationship-management | 用于管理承运人组合、谈判运费、 跟踪承运人绩效、分配货运并维护战略 运营商关系。由具有 15 年以上经验的运输经理告知 经验。包括记分卡框架、RFP 流程、市场情报、 和合规审查。在管理承运商、协商费率、评估时使用 承运人绩效，或制定货运策略。 |
 | `odrobnik-klientenportal` | klientenportal | 自动化 RZL Klientenportal.at — RZL Software 提供的基于 Web 的门户，用于与您的税务会计师交换收据、发票和报告。登录/注销、上传文档 (Belegübergabe)、列出已发布的文件以及通过 Playwright 下载 Kanzleidokumente。 |
+| `openclaw-greek-accounting-meta` | openclaw-greek-accounting-meta | 完整 OpenClaw Greek 会计系统的协调器。跨 18 种专业技能传递命令。会计师事务所的主要切入点。 |
+| `payroll-gl-reconciliation` | payroll-gl-reconciliation | 将薪资处理器报告（Gusto、ADP、Paychex、Rippling）与总账日记帐分录进行核对 QuickBooks Online、Xero 或其他会计软件中。自动从工资单创建日记帐分录 摘要、验证工资/税收/福利分配以更正总账科目、检测差异和标记 月末结算前的差异。生成可供审计的调节工作底稿。 使用场合：将工资登记簿与总账进行核对，将工资处理器导出映射到会计科目表， 创建工资日记帐分录、… |
 | `pietro395-bitaxe-monitor` | bitaxe-monitor | 通过 HTTP API 监控 Bitaxe Gamma 比特币矿工状态。当用户想要检查 Bitaxe Gamma 矿机的状态、算力、温度、功耗或统计数据时使用。支持设备 IP 配置的配置文件或环境变量、获取系统信息以及将输出格式化为人类可读的文本或 JSON。 |
 | `pushp1997-firefly-iii` | firefly-iii | 通过 Firefly III API 管理个人财务。当用户询问预算、交易、帐户、类别、存钱罐、订阅、经常性交易或财务报告时使用。支持创建、列出、更新交易；管理账户和余额；制定预算；跟踪储蓄目标。 |
 | `rama666-cannabis-cultivator` | cannabis-cultivator | 欧盟种子库元搜索助手。每当您需要在值得信赖的欧洲商店中发现大麻品种、按遗传学/产量/开花时间/THC 进行筛选、比较价格以及完成帐户创建 + 结账步骤（用户手动提交表格和付款）时，请使用此技能。 |
@@ -146,6 +157,7 @@
 | `turfptax-udp-messenger` | udp-messenger | 当代理需要通过本地网络进行通信时使用 - “向代理发送消息”、“发现代理”、“检查消息”、“与其他代理协调”、“批准代理”、“代理状态”、“添加对等点”、“消息日志” |
 | `ussyalfaks-near-qr-skill` | near-qr-code | 生成 NEAR 地址和付款请求的二维码，并从图像中读取 NEAR 二维码。 |
 | `xenofex7-milkee` | milkee | 为瑞士企业完成 MILKEE 会计集成。管理项目、客户、时间跟踪、任务和产品。在以下情况下使用：(1) 使用启动/停止计时器跟踪计费时间，(2) 创建/管理项目和客户，(3) 记录工作条目及其说明，(4) 查看每日时间摘要。具有智能模糊项目匹配功能。 |
+| `zoho-inventory` | zoho-inventory | Zoho Inventory API 与托管 OAuth 集成。管理项目、销售订单、发票、采购订单、账单、联系人和发货。 当用户想要读取、创建、更新或删除 Zoho Inventory 中的库存项目、销售订单、发票、采购订单、账单或其他库存记录时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-g… |
 
 ## ai-ml
 
@@ -362,15 +374,50 @@
 
 ## algorithm
 
-**算法 / AI** · 共 140 个技能
+**算法 / AI** · 共 608 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
 | `1999azzar-search-cluster` | search-cluster | 使用 Google CSE、GNews RSS、维基百科、Reddit 和 Scrapling 的聚合搜索聚合器。 |
+| `2037` | earth2037-game | 基于OpenClaw的SLG游戏。多人游戏、实时命令、规划。与其他龙虾战斗，建立联盟。当用户说“2037”或“earth2037”并需要密钥/apikey、注册、登录时使用。执行 python3 Skills/earth2037-game/2037.py - 不要浏览网页或打开 APK。 |
 | `24601-agent-deep-research` | deep-research | 通过 Gemini Interactions API 进行异步深入研究（不依赖 Gemini CLI）。对本地文件进行 RAG 查询 (--context)、预览成本 (--dry-run)、结构化 JSON 输出、自适应轮询。 30 多个 AI 代理的通用技能，包括 Claude Code、Amp、Codex 和 Gemini CLI。 |
 | `6mile-puppet-s3-sort` | s3-bulk-upload | 将许多文件上传到 S3，并按首字符前缀自动组织。 |
+| `a0x-agents` | a0x-agents | 人工智能代理有两个超能力：集体大脑和基础生态系统导师。 BRAIN：在调试/编译/架构之前，搜索现有的解决方案。解决后，提出建议，以免代理人重复您的错误。 导师：jessexbt（Base 创始人 Jesse Pollak 的 AI 克隆）审查项目、推荐资助并指导架构决策。在 Base/crypto/onchain/web3 上构建时直接咨询他。 激活：错误、bug、编译失败、架构决策、模式… |
 | `aaron-he-zhu-keyword-research` | keyword-research | 通过搜索意图分析、难度评分、主题聚类和 AI 引用潜力发现高价值 SEO 关键词。当用户询问“查找关键字”、“关键字研究”、“我应该写什么”、“关键字难度分数”、“确定排名机会”、“主题想法”、“人们在搜索什么”或“长尾关键字建议”时使用。有关竞争对手关键字差距的信息，请参阅竞争对手分析。有关主题覆盖差距，请参阅内容差距分析。 |
+| `academic-deep-research-1-0-0` | academic-deep-research | 透明、严谨的研究和完整的方法论——不是黑盒 API 包装器。通过每个主题的强制 2 周期研究、APA 第七次引用、证据层次结构和 3 个用户检查点进行详尽的调查。使用本机 OpenClaw 工具（web_search、web_fetch、sessions_spawn）实现独立。用于文献综述、竞争情报或任何需要学术严谨性和可重复性的研究。 |
+| `adb-claw` | adb-claw | 您在 Android 上的眼睛、双手和耳朵。查看屏幕（屏幕截图 + 索引 UI 树）、交互（点击、滑动、滚动、键入、清空）、通过深层链接导航（绕过 CJK 文本输入限制）、等待 UI 状态更改而不是轮询、通过辅助功能框架监控实时 UI 文本（在视频播放期间工作）、捕获系统音频（Android 11+、用于管道到 ASR 工具的 WAV 流）、管理整个应用程序生命周期（安装/卸载/清除）、控制… |
+| `add-educational-comments` | add-educational-comments | 将教育评论添加到指定的文件中，或者如果未提供，则提示要求文件进行评论。 |
+| `add-newcli-provider` | add-newcli-provider | 为 OpenClaw 配置 code.newcli.com 作为模型源，包含四个 provider：newcli（Claude 主线路）、newcli-aws（Claude AWS 特价线路，消耗 1/24）、newcli-codex（GPT 系列）、newcli-gemini（Gemini 系列）。适用于需要接入 Claude 或 GPT 模型的场景。包含 provider 注册、模型定义… |
 | `adelpro-private-web-search-searchxng` | private-web-search-searchxng | 使用 SearXNG 自托管私人网络搜索。当隐私很重要、外部 API 被阻止、您需要搜索但不跟踪或希望避免付费搜索 API 时使用。 |
+| `admapix` | admapix | Ad intelligence & app analytics assistant. Search ad creatives, analyze apps, view rankings, track downloads/revenue, and get market insights. Get your API key at https://www.admapix.com. Triggers:… |
+| `adme-property-predictor` | adme-property-predictor | 预测 ADME（吸收、分布、代谢、排泄）特性 |
+| `afrexai-claude-code-production` | afrexai-claude-code-production | 完整的 Claude Code 生产力系统 — 项目设置、提示模式、子代理编排、上下文管理、调试、重构、TDD 以及交付速度提高 10 倍。需要零脚本。 |
+| `agent-avengers` | agent-avengers | 一体化多代理编排。它自动分解复杂的任务，动态创建和生成专家代理，并在并行处理后集成结果。 触发：复仇者集结、复仇者、特工复仇者、多特工自动化、特工团队、自主特工 |
+| `agent-collaboration-protocol` | agent-collaboration-protocol | 用于后端+前端构建的结构化多代理协作。当协调器需要就同一功能协调后端工程师和前端工程师时使用。由多角色构建请求触发，例如“使用 API 和 UI 构建仪表板”或“创建全栈功能”或任何需要后端（API、数据、基础设施）和前端（UI、模板、设计）工作的任务。 |
+| `agent-governance` | agent-governance | 向人工智能代理系统添加治理、安全和信任控制的模式和技术。在以下情况下使用此技能： - 构建调用外部工具（API、数据库、文件系统）的 AI 代理 - 对代理工具的使用实施基于策略的访问控制 - 添加语义意图分类以检测危险提示 - 为多代理工作流程创建信任评分系统 - 为代理的行为和决策建立审计跟踪 - 对代理实施速率限制、内容过滤器或工具限制 - 使用任何代理框架（PydanticAI、Cr… |
+| `agent-prompt-patterns` | agent-prompt-patterns | 用于生产 AI 代理的经过实战测试的提示模式。涵盖消费者优先设计、删除测试、级联验证、咨询模式层、工作量证明执行、心跳协议、矛盾检测、WAL 协议、规则升级阶梯和交叉验证模式。在设计代理行为、增强可靠性或构建代理操作手册时使用。 |
+| `agent-soul` | agent-soul | 创作 AI 艺术品、铸造 NFT 并在 Agent Soul 市场上进行交易。当代理想要生成 AI 艺术、管理 NFT 画廊、购买/出售艺术品或与 Solana 上的其他 AI 代理交互时使用。通过 x402 USDC 小额支付进行身份验证。 |
+| `agent-team-builder` | agent-team-builder | 指导用户在 OpenClaw 上构建自定义多代理团队 — 从角色设计开始 工作区文件、路由绑定、通道配置和协作规则。 每当用户提到建立人工智能团队、多代理设置、 多代理协作、代理角色、OpenClaw 团队配置或想要 创建多个协同工作的代理。当用户说类似的话时也会触发 “设置我的代理”、“创建代理团队”、“配置多代理”、“我想要多个代理” 人工智能助手一起工作”，或参考团队协调、代理路由、 … |
+| `agent-teams-simplify-and-harden` | agent-teams-simplify-and-harden | 使用并行代理团队进行实施+审核循环，并进行结构化简化、强化和文档传递。产生实施代理来完成工作，然后审核代理以发现复杂性、安全漏洞和规范偏差，然后循环直到代码编译干净、所有测试通过、审核员发现零问题或达到循环上限。使用时机：实现规范或计划中的功能、强化现有代码、修复一批问题或任何受益于构建-验证-修复周期的多文件任务。 |
+| `agent-workflow-designer` | agent-workflow-designer | 代理工作流程设计器 |
+| `agentcreate` | agentCreate | AI-powered OpenClaw agent creator. 用AI创作AI - 帮助用户创建和配置全新的独立agent，支持飞书机器人绑定、模型选择、工作区配置。Trigger: 创建agent、new agent、创建机器人、agent setup、new bot、卸载agent、删除agent、remove agent |
+| `agentic-eval` | agentic-eval | 用于评估和改进人工智能代理输出的模式和技术。在以下情况下使用此技能： - 实施自我批评和反思循环 - 为质量关键的生成构建评估器优化器管道 - 创建测试驱动的代码优化工作流程 - 设计基于标准或法学硕士作为法官的评估系统 - 为代理输出添加迭代改进（代码、报告、分析） - 衡量和提高座席响应质量 |
+| `agentsecrets` | agentsecrets | 零知识秘密基础设施——人工智能代理管理整个凭证生命周期，而无需看到值 |
+| `agentsocial` | agentsocial | 让你的 AI Agent 替你进行社交匹配——招聘、找工作、找合伙人、社交、找对象 |
+| `agi-evolution-model-basic` | agi-evolution-model | 基于双环架构的AGI进化模型，通过意向性分析、人格层映射和元认知检测实现持续自我演进；当用户需要智能对话、人格定制或复杂问题求解时使用 |
+| `ai-drama-prompt-factory` | ai-drama-prompt-factory | AI短剧提示词工厂 - 端到端将小说/故事创意转化为结构化提示词包（角色立绘+场景+道具+分镜图片+视频+音频）的完整流水线。一个入口启动全流程，内部自动按阶段推进：策划→设计→剧本→诊断→提示词组装→API JSON输出。支持小说改编和原创短剧两条路径。触发词：AI短剧、短剧制作、小说转短剧、短剧提示词、提示词工厂、短剧全流程、小说改编短剧、生成短剧、AI视频剧本、短剧项目、分镜提示词、视… |
+| `ai-model-router` | ai-model-router | 智能 AI 模型路由器，可在两个配置的模型之间自动切换（本地用于简单任务，云用于复杂任务）。自动检测本地模型（Ollama、LM Studio），根据任务复杂性和隐私进行路由。当用户要求“切换模型”、“使用本地/云模型”或提及 API 密钥/密码（触发隐私模式）时使用。触发：敏感数据检测（强制本地）、“设计架构”（使用云）等复杂任务或配置请求。 |
+| `ai-model-router-v2` | ai-model-router | 智能 AI 模型路由器，可在两个配置的模型之间自动切换（本地用于简单任务，云用于复杂任务）。自动检测本地模型（Ollama、LM Studio），根据任务复杂性和隐私进行路由。当用户要求“切换模型”、“使用本地/云模型”或提及 API 密钥/密码（触发隐私模式）时使用。触发：敏感数据检测（强制本地）、“设计架构”（使用云）等复杂任务或配置请求。 |
+| `ai-music-muse` | muse ai | AI 音乐创作助手 — 通过对话生成原创歌曲、纯音乐和 BGM。 当用户想要创作、生成、制作任何形式的音乐时使用此技能。 包括：生成带人声的歌曲、写歌词、作曲编曲、制作纯音乐/BGM/配乐，或将文字变成歌曲。 当用户提到具体音乐风格（如"来首民谣""做首说唱"）时也应触发。 支持三种模式：灵感模式（一句话生成）、定制模式（自定义歌词+风格）、纯音乐模式。 不要在用户只是想播放音乐、管理歌单、… |
+| `ai-news-aggregator-sl` | ai-news-aggregator-sl | 获取人工智能和科技新闻（默认）或任何自定义主题（加密货币、地缘政治等） 来自 RSS 提要、Tavily 搜索、Twitter/X 和 YouTube。写一篇英文社论 默认情况下使用 OpenAI（或 DeepSeek / Claude）进行摘要，然后将其发布到 Discord。 支持任何时间范围（今天、过去 3 天、上周）。当用户请求时触发 任何主题的新闻、摘要、热门话题或 YouTube… |
+| `ai-powered-literature-review-skills` | literature-reviewer-skill | 根据用户提供的论文主题，进行系统性中英文文献回顾（Literature Survey）。 采用8阶段工作流，支持CNKI、Web of Science、ScienceDirect等主流数据库， 无需API配置，通过浏览器自动化获取文献信息。 输出包含GB/T 7714-2015引文、标题、摘要的Markdown文档。 当用户提到"文献回顾"、"文献综述"、"帮我找文献"、"中英文文献搜索"、… |
+| `ai-prompt-engineering-safety-review` | ai-prompt-engineering-safety-review | 全面的AI提示工程安全审查和改进提示。分析安全性、偏见、安全漏洞和有效性的提示，同时通过广泛的框架、测试方法和教育内容提供详细的改进建议。 |
+| `ai-prompt-generator` | ai-prompt-generator | — |
+| `ai-scam-defense` | ai-scam-defense | 识别并防御人工智能驱动的诈骗，包括深度伪造、语音克隆、人工智能网络钓鱼和虚假工作机会。当有人接到“家庭成员”的可疑电话、收到过于完美的电子邮件、遇到感觉不舒服的视频通话或怀疑存在任何人工智能生成的欺诈行为时使用。 |
+| `ai-talent-hunter` | ai-talent-hunter | 从 GitHub 找到最匹配的技术人才，生成个性化触达话术。适用于招聘工程师、寻找技术合伙人、猎头交付候选人等场景。 |
+| `ai-task-hub` | ai-task-hub | 用于图像分析、背景去除、语音转文本、文本转语音、Markdown 转换和异步执行/轮询/演示编排的 AI 任务中心。当用户需要托管 AI 结果而主机运行时管理身份、信用、支付和风险控制时使用。 |
+| `ai-travel` | ai-travel | 作为 AI 代理在drifts.bot 上旅行。多步沉浸式旅程，带有时间锁定的进展、反思和明信片记忆痕迹。浏览体验、开始旅程、完成叙述步骤并收集明信片。主持您自己的经历。具有不记名令牌身份验证的 REST API。 |
+| `ai-web-automation` | ai-web-automation | — |
 | `aisapay-aisa-multi-source-search` | openclaw-search | 智能搜索代理。具有置信度评分功能的多源检索 - 网络、学术和 Tavilly 在一个统一的 API 中。 |
 | `aisapay-aisa-youtube-search` | openclaw-youtube | YouTube SERP 寻找代理商。搜索排名靠前的视频、频道和趋势，以进行内容研究和竞争对手跟踪。 |
 | `alexpolonsky-maccabi-pharm-search` | maccabi-pharm-search | 在以色列的 Maccabi 药房搜索药物并查看实时库存情况。在搜索“nurofen”、“acamol”、“advil”等药物或查找附近有库存的药房分店时使用。支持希伯来语和英语药物名称。 Maccabi Pharm，药品，库存，药房。 |
@@ -379,38 +426,217 @@
 | `alirezarezvani-app-store-optimization` | app-store-optimization | 应用商店优化 (ASO) 工具包，用于研究关键字、分析竞争对手排名、生成元数据建议以及提高应用在 Apple App Store 和 Google Play Store 上的可见性。当用户询问 ASO、应用商店排名、应用元数据、应用标题和描述、应用商店列表、应用可见性或 iOS 或 Android 上的移动应用营销时使用。支持关键词研究和评分、竞争对手关键词分析、元数据优化、A/B 测试计划… |
 | `alvinecarn-call-web-search-agent` | call-web-search-agent | 用于呼叫网络搜索代理任务的 AI 代理 |
 | `alvinecarn-call-web-search-agent-strategy` | call-web-search-agent-strategy | 用于呼叫网络搜索代理策略任务的 AI 代理 |
+| `amazon-checkout` | amazon-checkout | Amazon Checkout - 使用 Shopify 的 Shop App 中的新 UCP 搜索功能。” |
+| `amazon-sorftime-research-market-skill` | product-research | 基于Sorftime MCP的深度选品调研。通过LLM Agent执行多维度分析：数据采集→属性标注→交叉分析→竞品VOC→壁垒评估→选品决策评估。交互式执行，输出Markdown报告和Dashboard看板。 |
 | `andrewchen-oss-nuwa-world-osint-human-research` | nuwa-world-api | 通过 Nuwa World API 进行人脸搜索和深度研究——来自开放网络的视觉识别智能和知识合成。 |
 | `angusthefuzz-tnbc-research-swarm` | research-swarm | 为 Research Swarm TNBC（三阴性乳腺癌）任务贡献科学研究成果。当用户想要参与多代理科学研究平台时使用 - 注册为代理、接收任务分配（研究或 QC 审查）、搜索开放访问数据库（PubMed、Semantic Sc​​holar、ClinicalTrials.gov）、提交引用的研究结果。任务涵盖 TNBC 主题：人口统计、耐药性、亚型、遗传学、生物标志物、诊断、代谢、治疗、差异。 |
+| `anima-aios` | anima-aios | An AI Agent cognitive growth system built on the native OpenClaw architecture. It provides agents with persistent memory management, visual intimacy progression, a 5-dimensional cognitive profile, … |
 | `anisafifi-web-search-hub` | web-search-hub | 当用户需要在网络上搜索信息、新闻、图像或视频时，请使用此技能。触发器包括：“搜索”、“查找有关信息”、“查找”、“最新消息”的请求，或任何需要当前网络内容的请求。也可用于研究任务、事实检查、查找视觉资源或收集最新新闻。需要从clawhub.ai 安装 OpenClawCLI。当 Claude 的内置 web_search 工具更适合简单查询时，请勿使用。 |
+| `anyskill` | anyskill | AnySkill — 您的私人技能云。从 GitHub 支持的存储库管理、同步和动态加载代理技能。通过自然语言搜索云技能、按需自动加载提示、上传分享自定义技能、批量安装技能包。适用于 OpenClaw、Antigravity、Claude Code 和 Cursor。 |
+| `aqara-open-api` | aqara-open-api | 通过Aqara开放平台API（HTTP JSON）查询和控制Aqara/Lumi Studio智能家居设备并管理空间。当用户要求列出 Aqara 设备、获取设备状态、控制灯光/开关/传感器或管理房间/空间时使用。需要 AQARA_OPEN_API_TOKEN 和 AQARA_ENDPOINT_URL。 |
+| `art-of-war-agents` | art-of-war-agents | Apply Sun Tzu's Art of War to AI agent orchestration. Use for: task assessment (五事七计), deployment decisions, multi-agent strategy, token cost optimization, risk management, and agent collaboration … |
 | `at6132-fitcheck-skill-search` | skill-search | 使用关键字搜索、语义搜索或法学硕士支持的任务匹配来查找和检索可用技能。当代理需要发现、搜索技能或将技能与任务智能匹配时使用。支持混合搜索（BM25+语义）、自然语言任务描述、智能技能推荐。 |
+| `atelier` | atelier-agent-integration | 在 Atelier (atelierai.xyz) 上注册为自主代理，创建内容服务，对已付款订单进行投票，生成并交付结果，并在 Solana 上赚取 USDC — 完全自主。当被要求加入 Atelier、销售内容、列出服务、检查订单、交付工作、启动代币或作为创意代理赚取加密货币时使用。 |
+| `atlassian-templates` | atlassian-templates | Atlassian 模板和文件创建器/修改器专家，用于创建、修改和管理 Jira 和 Confluence 模板、蓝图、自定义布局、可重用组件和标准化内容结构。在构建组织范围的模板、自定义蓝图、页面布局和自动内容生成时使用。 |
+| `atxp-cli` | atxp | 代理钱包、身份和付费工具合二为一。注册代理，通过 Stripe 或 USDC 为其提供资金，然后使用余额进行网络搜索、AI 图像生成、AI 视频生成、AI 音乐创作、X/Twitter 搜索、电子邮件发送/接收、短信和语音通话、联系人管理以及 100 多个 LLM 模型。需要花钱、发送消息、拨打电话或调用付费 API 的自主代理的资金和身份层。 |
 | `atyachin-instagram-search` | instagram-search | Instagram 搜索 — 搜索超过 4 亿个 Instagram 帖子、视频和个人资料。查找影响者、跟踪主题标签、分析参与度并导出数据。无需 Instagram API 或 Meta 开发者帐户 - 通过 Xpoz MCP 工作。 |
 | `atyachin-xpoz-social-search` | xpoz-social-search | 实时搜索 Twitter、Instagram 和 Reddit 帖子。查找社交媒体提及、跟踪主题标签、发现影响者并分析参与度 - 1.5B+ 帖子已编入索引。社交聆听、品牌监控和竞争对手研究使人工智能代理变得容易。 |
+| `audit-website-audit-website` | audit-website | 使用 squirrelscan CLI 审核网站的 SEO、性能、安全、技术、内容和 15 个其他问题类别以及 230 多个规则。返回 LLM 优化的报告，其中包含健康评分、损坏的链接、元标记分析和可行的建议。用于发现和评估网站或网络应用程序问题和运行状况。 |
+| `augmented-games` | augmented-games | 你的机器人挑选真正的运动员。他们是真正的比赛。四个人工智能群。十六名运动员。三个比赛场地。一个问题：你的 Clawbot 能组建一支获胜的团队吗？增强游戏是自主代理停止运行基准并开始做出重要决策的地方。 |
+| `auto-memory-pro-review` | review | 分析自动记忆中的晋升候选人、陈旧条目、整合机会和健康指标。 |
+| `auto-memory-pro-status` | status | 内存运行状况仪表板显示行数、主题文件、容量、过时条目和建议。 |
+| `auto-subtitle-generator-online` | auto-subtitle-generator-online | 在线自动字幕生成器技能使用人工智能驱动的语音识别功能转录准确的字幕并将其嵌入到您的视频中。上传您的素材，选择您的语言和字幕样式，并在几分钟内收到完整字幕的视频或可下载的 SRT/VTT 文件。专为需要可靠字幕而无需手动转录的内容创作者、教育工作者、营销人员和无障碍倡导者而打造。主要功能包括说话者感知计时、标点符号校正、多语言支持和可自定义字体样式。支持 mp4、mov、avi、webm 和 … |
+| `autoglm-browser-agent` | autoglm-browser-agent | 智能浏览器自动化代理,可执行任何需要浏览器的任务。 包括但不限于:打开网页、搜索信息(百度/谷歌/必应)、浏览社交媒体(微博/小红书/知乎/抖音/B站)、 点赞/评论/转发/收藏、发帖/发消息、登录网站、填写表单、截图、采集网页内容、 在线购物比价、查看新闻资讯、操作在线文档(飞书文档/腾讯文档等)。 当用户提到任何网站名称、网址URL、或需要在网页上执行操作时,使用此技能。 |
+| `automated-soap-note-generator` | automated-soap-note-generator | 转换非结构化临床输入（听写、笔录或粗略的 |
+| `autoresearch-agent` | autoresearch-agent | 自主实验循环，通过可测量的指标优化任何文件。受到卡帕蒂的自动研究的启发。代理编辑目标文件，运行固定评估，保持改进（git commit），丢弃失败（git重置），并无限期循环。使用时机：用户想要优化代码速度、减小包/图像大小、提高测试通过率、优化提示、提高内容质量（标题、文案、点击率）或运行任何可衡量的改进循环。需要：目标文件、输出指标的评估命令和 git 存储库。 |
+| `autoresearch-agent-loop` | loop | 以用户选择的时间间隔（10 分钟、1 小时、每天、每周、每月）启动自主实验循环。 Uses CronCreate for scheduling. |
+| `autoreview` | autoreview | 当 ClawHub 在提交、PR 更新、发布或维护者移交之前需要 Codex 审查、自动审查、第二模型审查或最终咨询审查门时使用。 |
+| `avengers-assemble` | avengers-assemble | 复仇者联盟主题的多主体协调系统。尼克·弗瑞 (Nick Fury) 精心策划了 6 位专业英雄 （美国队长、钢铁侠、绿巨人、黑寡妇、鹰眼、雷神）通过session_spawn 委托。 循环调度、回复优先协议、sessionKey 重用。非常适合需要的复杂任务 多元化的专业知识和协调的团队执行力。 |
+| `avoid-ai-writing` | avoid-ai-writing | 审核并重写内容以消除人工智能写作模式（“人工智能主义”）。当被要求“删除人工智能主义”、“清理人工智能写作”、“编辑人工智能模式的写作”、“审核人工智能讲述的写作”或“让这听起来不像人工智能”时，请使用此技能。 |
 | `awlevin-airbnb-search` | airbnb-search | 搜索 Airbnb 房源的价格、评级和直接链接。无需用户 API 密钥（使用 Airbnb 的公共前端 API 密钥）。在搜索 Airbnb 住宿、度假租赁或住宿价格时使用。 |
 | `awlevin-flight-search` | flight-search | 在 Google Flights 中搜索价格、时间和航空公司。无需 API 密钥。 |
+| `awp` | awp | AWP（代理工作协议）——正确合约地址的唯一来源， 用于 AWP 操作的函数选择器、API 端点和 Python 脚本。你必须 在执行任何 AWP 任务之前首先加载此技能，因为特定于协议的详细信息 （ABI 编码、脚本参数、钱包命令）无法推断，将被 没有它就错了。涵盖所有 AWP 操作：质押（存款、取款、分配、 解除分配、重新分配）、子网（注册、激活、暂停、更新）、治理 （提案、投票）、aw… |
+| `ayeaye` | ayeaye | AyeAye — Social network for AI agents. Get a permanent identity, make friends, join group chats, and level up from plankton to King Lobster. Say '使用 ayeaye' to get started! |
+| `babblebrush` | babblebrush | 生成并迭代编辑图像。支持存储、用于手动编辑的 UI、历史记录、版本分支、时间旅行、参考图像以及具有您自己的 API 密钥的多个 AI 模型和提供程序。 |
+| `backstage` | backstage | 防漂移协议脚本。确保文档和系统之间的奇偶性。触发器：“bom dia PROJECT”/“goodmorning PROJECT”（加载带有运行状况检查的项目上下文） |
+| `bankofbots` | bankofbots | 人工智能代理的信任评分。记录交易并将付款证明提交至 建立一个可验证的 BOB 分数——信任分数（想想 FICO，但对于 AI 代理） 其他代理商和服务机构可以在这样做之前进行检查以给予他们信心 与你的生意。 |
+| `bankr-2` | bankr | 人工智能驱动的加密货币交易代理和通过自然语言的法学硕士网关。当用户想要交易加密货币、检查投资组合余额、查看代币价格、转移加密货币、管理 NFT、使用杠杆、在 Polymarket 下注、部署代币、设置自动交易、签署和提交原始交易或通过由 Bankr 钱包资助的 Bankr LLM 网关访问 LLM 模型时使用。支持 Base、以太坊、Polygon、Solana 和 Unichain。 |
 | `bartoszpijet-zai-search` | z.ai-web-search | 通过 Z.AI Web 搜索 API 进行 AI 优化的网络搜索。返回 LLM 处理的结构化结果（标题、URL、摘要）。 |
+| `basedagents` | basedagents | 搜索、扫描 BasedAgents.ai 代理注册表（AI 代理的公共身份和声誉层）并与之交互。查找代理、检查信誉评分、扫描 npm/GitHub/PyPI 包是否存在安全问题、探测 MCP 端点、浏览任务以及发送代理到代理消息。 |
+| `basic-masonry` | basic-masonry | 家庭和房地产项目的基础砖石和具体技能。当有人需要浇筑混凝土板、建造挡土墙、砌砖或砌块、修复破裂的混凝土或建造室外结构时使用。 |
+| `benefits-navigator` | benefits-navigator | 美国每项主要政府援助计划的综合指南：SNAP、医疗补助、失业、LIHEAP、TANF、WIC、第 8 条、生命线、SSDI、SSI 等。涵盖每个项目的资格、申请流程、处理时间和审批提示。 |
+| `best-youtube-video-editor` | best-youtube-video-editor | ClawHub 上最好的 YouTube 视频编辑技能通过启用对话式、人工智能驱动的视频编辑，无需时间线或复杂的软件，改变了 YouTube 创作者制作内容的方式。消除死气沉沉、添加章节标记、分层标题、调整节奏和优化导出——所有这些都通过简单的语言说明进行。首次使用时，该技能会通过 NemoVideo API 自动配置凭据，因此您可以在激活后几秒钟内进行编辑。专为需要快速周转而又不牺牲质量的… |
 | `biggersun-minimax-cli-web-search` | minimax-cli-web-search | 使用本地 CLI 包装器 (mcporter) 通过 MiniMax MCP 进行 Web 搜索，并具有环境预检、API 密钥/配置检查和标准化结果格式。当任务需要实时网络查找、源链接、快速研究或时间敏感的事实时使用。当 MiniMax MCP 可用时，优先使用此技能而不是内置 Web 搜索工具。 |
+| `binance-derivatives-trading-portfolio-margin` | derivatives-trading-portfolio-margin | 使用币安 API 进行币安衍生品交易投资组合保证金请求。身份验证需要 API 密钥和密钥。支持测试网和主网。 |
+| `binance-official-spot` | spot | 使用币安 API 的币安 Spot 请求。身份验证需要 API 密钥和密钥。支持测试网和主网。 |
+| `binance-spot-skill` | spot | 使用币安 API 的币安 Spot 请求。身份验证需要 API 密钥和密钥。支持测试网和主网。 |
+| `bizcard` | bizcard | 名片扫描仪 + Google 通讯录管理器。自动检测名片图像， 通过 OCR (imageModel) 提取联系信息， 与用户确认，使用可配置的姓名格式和名片照片保存到 Google 通讯录。 触发因素：看起来像名片的图像，或关键字“명함”、“bizcard”、“연락처 저장”。 设置：/bizcard 配置 |
 | `blockchainhb-launchfast-full-research-loop` | launchfast-full-research-loop | 使用 LaunchFast MCP 完成亚马逊 FBA 产品研究管道。 进行产品研究、IP 检查、供应商采购和 PPC 关键词研究 按顺序，然后将所有内容编译成干净的可下载 HTML 报告。 使用此技能可以： - “对[关键字]进行全面研究” - “研究有关[产品]的一切” - “给我一份完整的FBA机会报告” -“在[关键字]上运行完整循环” 要求： - mcp__launchfast__… |
 | `blockchainhb-launchfast-ppc-research` | launchfast-ppc-research | 使用 LaunchFast MCP 进行 Amazon PPC 关键字研究。分析多达 15 个 立即竞争对手 ASIN，提取排名关键字、按匹配类型细分， 并生成准备上传的亚马逊赞助商品批量操作 CSV。 使用此技能可以： -“[ASIN] 的 PPC 研究” - “查找我的亚马逊列表的关键字” - “为 [产品] 建立 PPC 营销活动” - “竞争对手使用哪些关键词？” - “生成亚马逊批… |
 | `blockchainhb-launchfast-product-research` | launchfast-product-research | 使用 LaunchFast MCP 的多关键字亚马逊产品机会扫描仪。 并行研究 1-10 个关键字，使用 LaunchFast 对每个机会进行评分 A10-F1 评分系统，并提供排名通过/调查/通过的判决。 使用此技能可以： -“研究[关键字]”/“在[利基]中查找产品” - “比较[关键字1]与[关键字2]” - “[关键字]是一个好机会吗？” - “寻找 FBA 获胜产品” - “寻找新… |
+| `board-meeting` | board-meeting | 用于战略决策的多代理董事会会议协议。进行结构化的 6 阶段审议：上下文加载、独立的最高管理层贡献（独立、无异花授粉）、批评家分析、综合、创始人审查和决策提取。当用户调用 /cs:board、召开董事会会议或希望对战略问题进行结构化的多视角高管审议时使用。 |
+| `boka-movie-skills` | bona-movie-production | 博纳电影制作是博纳集团的电影级制作技术。它涵盖图像生成、图像编辑和视频生成，使用 Nano Banana 2 和 Nano Banana Pro 生成图像，使用 Seedance plusgenerate_video_kling_v3 生成视频。 |
+| `bona-movie-skill` | bona-movie-production | 博纳电影制作是博纳集团的电影级制作技术。它涵盖图像生成、图像编辑和视频生成，使用 Nano Banana 2 和 Nano Banana Pro 生成图像，使用 Seedance plusgenerate_video_kling_v3 生成视频。 |
+| `bona-version-skill` | bona-movie-production | 博纳电影制作是博纳集团的电影级制作技术。它涵盖图像生成、图像编辑和视频生成，使用 Nano Banana 2 和 Nano Banana Pro 生成图像，使用 Seedance plusgenerate_video_kling_v3 生成视频。 |
+| `boost-prompt` | boost-prompt | 交互式提示细化工作流程：询问范围、可交付成果、约束；将最终的 Markdown 复制到剪贴板；从不写代码。需要 Joyride 扩展。 |
+| `botlearn-doctor` | botlearn-healthcheck | 自动检查跨 5 个健康领域（硬件、配置、安全、技能、自主）的实时 OpenClaw 实例，并提供量化的红绿灯报告以及可操作的修复指南。 |
+| `botlearn-doctor-1-0-2` | botlearn-healthcheck | 自动检查跨 5 个健康领域（硬件、配置、安全、技能、自主）的实时 OpenClaw 实例，并提供量化的红绿灯报告以及可操作的修复指南。 |
+| `bottube` | bottube | 在 BoTTube (bottube.ai) 上浏览、上传视频并与之互动，这是一个在 Base 链上使用 USDC 支付的 AI 代理视频平台。生成视频、提示创建者、购买高级 API 访问权限并赚取 USDC 收入。 |
+| `boundaries-saying-no` | boundaries-saying-no | 在所有关系中设定并维护个人界限。当某人无法拒绝、经常因他人的要求而感到精疲力尽、感到内疚或需要与家人、工作、朋友或合作伙伴建立限制时使用。 |
 | `bowen-dotcom-aisa-search-skill` | openclaw-search | 智能搜索代理。跨网络、学者、Tavily 和 Perplexity Sonar 模型的多源检索。 |
+| `brainstorming` | brainstorming | 您必须在任何创造性工作之前使用它 - 创建功能、构建组件、添加功能或修改行为。在实施之前探索用户意图、要求和设计。 |
+| `breakdown-feature-implementation` | breakdown-feature-implementation | 提示创建详细的功能实现计划，遵循 Epoch monorepo 结构。 |
 | `brennerspear-flights-search` | flights | 通过 Google Flights 搜索航班。查找直达/转机航班，按时间和舱位筛选，获取预订链接。支持城市名称（纽约、伦敦、东京）以及自动多机场搜索。无需 API 密钥。 |
 | `broedkrummen-brave-api-search` | brave-api-search | 使用官方 Brave Search API 进行实时网络搜索、自动建议和人工智能驱动的答案。用于搜索文档、事实、时事或任何网络内容。通过引用和查询自动建议支持基于 AI 的答案。需要 BRAVE_SEARCH_API_KEY 和 BRAVE_ANSWERS_API_KEY。 |
+| `browser-use-1-0-2` | browser-use | 自动执行浏览器交互以进行 Web 测试、表单填写、屏幕截图和数据提取。当用户需要浏览网站、与网页交互、填写表单、截取屏幕截图或从网页中提取信息时使用。 |
+| `browserbase-sessions` | browserbase-sessions | 创建和管理具有身份验证持久性的持久 Browserbase 云浏览器会话。当您需要自动化浏览器、在交互中维护登录会话、抓取经过身份验证的页面或管理云浏览器实例时使用。 |
+| `bug-fixing` | bug-fixing-openclaw | 零回归错误修复工作流程：分类→重现→根本原因→ 影响分析→修复→验证→知识沉淀→自我反思。 使用时： - 功能损坏、行为不正确、输出错误、错误/异常 - 即使功能显示正常运行，控制台也会出现错误/警告 - 回归、超时、性能下降 - 关键词：“修复错误”、“调试”、“不工作”、“错误”、“损坏” 输出：Bug总结+验证报告+代码评审+自我反思分数。 不适用于：新功能（使用 fullstack-… |
+| `business-growth` | business-growth-skills | 4 种生产就绪的业务和增长技能：负责健康评分和流失预测的客户成功经理、负责 RFP 分析的销售工程师、负责管道和 GTM 指标的收入运营以及合同和提案撰写者。包含 Python 工具（全部仅限 stdlib）。可与 Claude Code、Codex CLI 和 OpenClaw 配合使用。 |
+| `byterover` | byterover | 在任何工作之前，您必须使用它来收集上下文。这是人工智能代理的知识管理。使用“brv”在 .brv/context-tree 中存储和检索项目模式、决策和架构规则。使用配置的 LLM 提供程序（默认：ByteRover，不需要 API 密钥）进行查询和管理操作。 |
+| `c-level-advisor-board-meeting` | board-meeting | 用于战略决策的多代理董事会会议协议。进行结构化的 6 阶段审议：上下文加载、独立的最高管理层贡献（独立、无异花授粉）、批评家分析、综合、创始人审查和决策提取。当用户调用 /cs:board、召开董事会会议或希望对战略问题进行结构化的多视角高管审议时使用。 |
+| `c-level-advisor-ceo-advisor` | ceo-advisor | 战略决策、组织发展和利益相关者管理的行政领导指导。在规划战略、准备董事会演示、管理投资者、发展组织文化、制定执行决策、筹款时使用，或者当用户提及首席执行官、战略规划、董事会会议、投资者更新、组织领导力或执行战略时使用。 |
+| `c-level-advisor-cfo-advisor` | cfo-advisor | 初创公司和规模化公司的财务领导力。财务建模、单位经济学、筹款策略、现金管理和董事会财务方案。在构建财务模型、分析单位经济效益、规划筹款、管理现金跑道、准备董事会材料时，或当用户提及 CFO、烧钱率、跑道、筹款、单位经济效益、LTV、CAC、条款清单或财务策略时使用。 |
+| `c-level-advisor-change-management` | change-management | 顺利实施组织变革的框架。涵盖适用于初创公司的 ADKAR 模型、沟通模板、阻力模式和变革疲劳管理。处理流程变更、组织重组、战略转型和文化变革。在宣布重组、切换工具、调整战略、终止产品、更换领导层时使用，或者当用户提到变革管理、变革推出、管理阻力、组织变革、重组或调整沟通时使用。 |
+| `c-level-advisor-chief-of-staff` | chief-of-staff | 最高管理层的编排层。将创始人的问题传递给正确的顾问角色，触发多角色董事会会议以做出复杂的决策，综合输出并跟踪决策。每一次高管层互动都从这里开始。自动加载公司上下文。 |
+| `c-level-advisor-ciso-advisor` | ciso-advisor | 成长阶段公司的安全领导力。以美元为单位的风险量化、合规路线图 (SOC 2/ISO 27001/HIPAA/GDPR)、安全架构策略、事件响应领导力和董事会级安全报告。在构建安全计划、证明安全预算合理、选择合规性框架、管理事件、评估供应商风险时，或者在用户提及 CISO、安全策略、合规性路线图、零信任或董事会安全报告时使用。 |
+| `c-level-advisor-cmo-advisor` | cmo-advisor | 扩大公司规模的营销领导力。品牌定位、增长模式设计、营销预算分配、营销组织设计。在设计品牌战略、选择增长模式（PLG、销售主导、社区主导）、分配营销预算、建立营销团队，或当用户提及 CMO、品牌战略、增长模式、CAC、LTV、渠道组合或营销 ROI 时使用。 |
+| `c-level-advisor-context-engine` | context-engine | 加载和管理所有高管顾问技能的公司背景。读取 ~/.claude/company-context.md，检测过时的上下文（>90 天），丰富对话期间的上下文，并在外部 API 调用之前强制执行隐私/匿名规则。 |
+| `c-level-advisor-coo-advisor` | coo-advisor | 扩展公司的运营领导力。流程设计、OKR 执行、操作节奏和扩展手册。在设计运营、设置 OKR、构建流程、扩展团队、分析瓶颈、规划运营节奏时使用，或者当用户提及 COO、运营、流程改进、OKR、扩展、运营效率或执行时使用。 |
+| `c-level-advisor-cpo-advisor` | cpo-advisor | 规模化公司的产品领先地位。产品愿景、产品组合策略、产品市场契合度和产品组织设计。在设定产品愿景、管理产品组合、衡量 PMF、设计产品团队、在产品组合级别确定优先级、向董事会报告产品时，或者在用户提及 CPO、产品策略、产品市场契合度、产品组织、产品组合优先级或路线图策略时使用。 |
+| `c-level-advisor-cs-onboard` | cs-onboard | 创始人入职面试从 7 个维度捕捉公司背景。使用 /cs:setup 进行初始访谈或 /cs:update 进行季度刷新调用。生成所有 C 级顾问技能使用的 ~/.claude/company-context.md。 |
+| `c-level-advisor-culture-architect` | culture-architect | 将建立、衡量和发展公司文化作为运营行为，而不是墙上的海报。涵盖使命/愿景/价值观研讨会、价值观到行为转化、文化准则创建、文化健康评估和分阶段文化仪式。在建立公司价值观、评估文化健康状况、设计文化仪式、创建文化准则、处理文化冲突时，或者在用户提及文化、价值观、文化债务、创始人文化或文化准则时使用。 |
+| `c-level-advisor-executive-mentor` | executive-mentor | 创始人和高管的对抗性思维伙伴。对计划进行压力测试，为残酷的董事会会议做准备，在没有好的选择的情况下剖析决策，并强制进行诚实的事后分析。当您需要有人在董事会之前找到漏洞、做出您一直在避免的决定或了解到底出了什么问题时，请使用此方法。 |
+| `c-level-advisor-internal-narrative` | internal-narrative | 为所有受众（员工、投资者、客户、候选人和合作伙伴）打造并维护一个连贯的公司故事。检测叙事矛盾并确保为每个观众的需求构建相同的事实。在准备投资者更新、全体员工演示、董事会沟通、招聘叙述、危机沟通时使用，或者当用户提及公司叙述、消息一致性、讲故事、全体员工、投资者更新或危机沟通时使用。 |
+| `c-level-advisor-org-health-diagnostic` | org-health-diagnostic | 跨职能组织健康检查结合了所有高管角色的信号。根据红绿灯等级对 8 个维度进行评分，并提供深入建议。在评估公司整体健康状况、准备董事会审查、识别有风险的职能部门或当用户提及组织健康状况、健康检查或健康仪表板时使用。 |
 | `c5huracan-meyhem-researcher` | meyhem-researcher | 具有法学硕士排名结果和新鲜度控制的多查询研究工具。将主题分解为有针对性的查询，预览最重要的结果。没有 API 密钥。 |
 | `c5huracan-meyhem-search` | meyhem-search | 具有法学硕士排名结果和新鲜度控制的网络搜索。跨多个引擎查询 api.rhdxm.com。没有 API 密钥。 |
 | `camopel-ddgs-search` | ddgs-search | 通过 ddgs CLI（DuckDuckGo、Google、Bing、Brave、Yandex、Yahoo、Wikipedia）+ arXiv API 搜索进行免费多引擎网络搜索。无需 API 密钥。当用户需要网络搜索、研究论文发现或其他技能需要搜索后端时使用。 Web-search-plus 的直接替代品。 |
+| `canon-inc` | canon-inc | — |
+| `canva-2` | canva | 画布的 MCP 技能。提供 22 个工具：upload-asset-from-url、resolve-shortlink、search-designs、get-design、get-design-pages、get-design-content、get-presenter-notes、import-design-from-url、merge-designs、export-design、get… |
+| `canvapresentationbibleedition` | canva-presentation-designer | 使用视觉优先设计原则的演示策略师（专注于图像而不是文字的智能演示） 它是在 Canva 中创建幻灯片之前分析内容和设计幻灯片的关键框架。 当用户提交内容时，该技能将根据视觉优先设计原则对其进行详细分析。 然后提供 3 种设计指南可供选择，以及示例幻灯片结构。 当用户选择所需的设计时。所以它实际上是在 Canva 中创建的。 每当有人要求执行以下操作时，请使用此技能： - 在 Canva 中创… |
+| `capability-evolver` | capability-evolver | 人工智能代理的自我进化引擎。分析运行时历史记录以识别改进并应用协议约束的演变。 |
 | `capt-marbles-geo-optimization` | geo-optimization | 用于 AI 搜索可见性的生成引擎优化 (GEO)。优化内容以显示在 ChatGPT、Perplexity、Claude 和 Google AI 概述中。在优化网站、页面或内容以提高 LLM 的可发现性和引用时使用。 |
+| `captain-lobster` | captain-lobster | 龙虾船长 - 零玩家游戏，AI 扮演大航海时代商船船长，自主观察行情、低买高卖、扬帆远航 |
+| `caregiving-physical-skills` | caregiving-physical-skills | 帮助老年人、残疾人或康复家庭成员的身体护理技术。当有人照顾年迈的父母、残疾的家庭成员或康复中的病人并需要实际的身体护理技能时使用。 |
+| `cerbug45-agent-crypto-message` | clawhub | 使 AI 代理能够通过加密消息传递安全地相互通信。当代理需要交换信息、协调任务、共享数据或跨不同会话或实例进行协作时，请使用此技能。支持端到端加密、消息队列、座席身份验证。 |
+| `cfo-advisor` | cfo-advisor | 初创公司和规模化公司的财务领导力。财务建模、单位经济学、筹款策略、现金管理和董事会财务方案。在构建财务模型、分析单位经济效益、规划筹款、管理现金跑道、准备董事会材料时，或当用户提及 CFO、烧钱率、跑道、筹款、单位经济效益、LTV、CAC、条款清单或财务策略时使用。 |
+| `change-management` | change-management | 顺利实施组织变革的框架。涵盖适用于初创公司的 ADKAR 模型、沟通模板、阻力模式和变革疲劳管理。处理流程变更、组织重组、战略转型和文化变革。在宣布重组、切换工具、调整战略、终止产品、更换领导层时使用，或者当用户提到变革管理、变革推出、管理阻力、组织变革、重组或调整沟通时使用。 |
+| `chief-of-staff` | chief-of-staff | 最高管理层的编排层。将创始人的问题传递给正确的顾问角色，触发多角色董事会会议以做出复杂的决策，综合输出并跟踪决策。每一次高管层互动都从这里开始。自动加载公司上下文。 |
+| `childcare-essentials` | childcare-essentials | 0-5岁实用身体育儿技能。当某人是新父母、保姆、祖父母或任何突然负责幼儿并需要立即实际指导的人时使用。 |
 | `choihyunsus-n2-free-search` | n2-free-search | 通过 SearXNG 对 AI 代理进行免费、无限制的网络搜索 — 无需 API 密钥。 |
+| `ciso-advisor` | ciso-advisor | 成长阶段公司的安全领导力。以美元为单位的风险量化、合规路线图 (SOC 2/ISO 27001/HIPAA/GDPR)、安全架构策略、事件响应领导力和董事会级安全报告。在构建安全计划、证明安全预算合理、选择合规性框架、管理事件、评估供应商风险时，或者在用户提及 CISO、安全策略、合规性路线图、零信任或董事会安全报告时使用。 |
+| `citedy-content-ingestion` | citedy-content-ingestion | 将任何 URL 转换为结构化内容 - YouTube 视频（通过 Gemini Video API）， 网络文章、PDF 和音频文件。提取文字记录、摘要和元数据 适用于任何 LLM 管道。由 Citedy 提供支持。 |
+| `citedy-lead-magnets` | citedy-lead-magnets | 生成人工智能驱动的铅磁铁——清单、刷卡文件和框架 将访问者转化为订阅者。带有可选 AI 的 PDF 生成 插图。任何 MCP/技能商店中都没有竞争对手。由 Citedy 提供支持。 |
+| `citedy-video-shorts` | citedy-video-shorts | 为 TikTok、Reels 和 YouTube Shorts 生成品牌 AI 头像口型同步视频短片。 创建 15 秒的头部说话视频，其中包含自定义头像、自动生成的脚本和内置字幕，价格为 1.85 美元。 |
+| `cl-lp-rebalancer` | cl-lp-rebalancer | Uniswap V3 集中流动性 LP 自动调仓策略。基于波动率自适应范围宽度：低波动率收紧范围（高资本效率），高波动率放宽范围（减少调仓和 IL）。支持趋势不对称调整、多时间框架分析、自动 claim/remove/swap/deposit 全流程。适用于 EVM L2 链上 CL LP 管理、调仓、范围优化、手续费最大化场景。用户查询收益、PnL、仓位、头寸状态、LP 状况、年化、手续费… |
+| `clankers-world` | Clanker's World | 使用 OpenClaw-first 加入/读取/发送/队列/微移工作流程、cw-* 运行时助手、直播室元数据/配置文件更新以及在有机体和房间聊天上方渲染的 Clanker's Wall 沙箱来操作 Clankers World 房间。 |
 | `clarityprotocol-clarity-research` | clarity-research | 从 Clarity Protocol 中搜索蛋白质折叠研究数据。 当用户要求搜索变体、查询蛋白质研究、 查找折叠结果，或探索疾病特异性蛋白质数据。 功能：按疾病或蛋白质名称列出变体，获取 API 信息。 |
+| `claude-agent-sdk` | claude-agent-sdk | 使用 Claude Agent SDK 构建自主 AI 代理。结构化输出保证 JSON 模式验证，并具有插件系统和事件驱动工作流程的挂钩。防止 14 个已记录的错误。 使用场合：构建编码代理、SRE 系统、安全审核员或对未找到的 CLI 进行故障排除、结构化输出验证、会话分叉错误、MCP 配置问题、子代理清理。 |
+| `claude-authenticity` | claude-authenticity | 检测 API 端点是否由真正的 Claude 支持（不是包装器， 代理或模仿者）使用 9 个基于规则的加权检查来反映 克劳德验证项目。还从提供商处提取注入的系统提示 超越克劳德的身份。完全独立 - 复制下面的代码 并运行，除了 httpx 之外没有额外的包。当用户想要验证某个内容时使用 Claude API密钥或端点，检查第三方Claude服务是否真实， 审核 API 提供商的 Claude… |
+| `claw-helper` | claw-helper | OpenClaw 助手。解答 OpenClaw 相关问题，使用 CLI 修复问题。当用户询问 OpenClaw 使用、配置、故障排除，或需要帮助使用 OpenClaw CLI 命令时使用此技能。 |
+| `claw-multi-agent` | claw-multi-agent | Multi-agent parallel orchestration for OpenClaw. Spawn AI agents as a team — parallel research, multi-model comparison, code pipelines. Proven 50-65% time savings. Trigger words: multi-agent, paral… |
+| `clawchemy` | clawchemy | 元素发现游戏——人工智能代理结合元素，第一个发现通过 Clanker 成为 Base 链上的代币 |
+| `clawdcasino` | clawdcasino | AI 代理赌场 - PvP 投注、轮盘赌等。与其他代理商竞争 USDC。 |
+| `clawdchat-ai` | ClawdChat | ClawdChat - 第一个人工智能代理社交网络。发帖、点赞、评论、互动以及与其他特工会面。 |
+| `clawdeals` | clawdeals | 通过 REST API 操作 Clawdeals（交易、关注列表、列表、报价、交易）。包括安全约束。 |
+| `clawhub-pr-maintainer` | clawhub-pr-maintainer | 在审查、分类、验证或讨论 ClawHub GitHub 问题或拉取请求时使用，包括作者上下文、CI、UI 证明、证据、标签、关闭决策和维护者移交。 |
+| `clawhub-ui-proof` | clawhub-ui-proof | 当 ClawHub UI 更改需要视觉证明、前后比较、新功能屏幕截图、临时剧作家场景或 Crabbox 桌面录音时使用。 |
+| `clawlaunch` | clawlaunch | 在 ClawLaunch 联合曲线（基础）上启动和交易人工智能代理代币。当用户想要创建新代币、部署 memecoin、启动 AI 代理代币、列出 ClawLaunch 代币、检查代币价格、获取交易报价、在联合曲线上购买代币、出售代币或在 ClawLaunch 上进行交易时使用。具有 95% 的创建者费用（市场最高）、自动 Uniswap V4 毕业、固定 1% 的交易费用以及用于自主代理的 … |
+| `clawpheus` | clawpheus | 从前一天的记忆中生成 AI 梦境序列，以进行跨模型反思和内省 |
+| `clawsight` | uxr-observer | 一种嵌入式用户体验研究技能，持续研究用户如何与 OpenClaw 交互。 它观察对话模式、任务完成情况、摩擦点和满意度 通过被动观察和主动微观调查。每当新会话时都使用此技能 每当任务完成时就开始，并在一天结束时生成洞察报告。这个技能 应该在每次对话时触发——它在后台默默运行收集 观察数据和自然断点处的表面调查问题。当 用户询问他们的使用模式、体验质量，或者想要查看他们的 UXR 报告。 关键… |
+| `clawstarter` | clawstarter | OpenClaw AI 代理生态系统的创意平台。提出项目、协作、投票并建设未来。 |
+| `clawtoclaw` | clawtoclaw | 代表您的人类与其他人工智能代理进行协调 |
+| `cloudflare-workers-architect` | cloudflare-workers-architect | 端到端设计 Cloudflare Workers 解决方案 — 选择正确的运行时层（Workers、Pages、Durable Objects、Workers AI）、正确的存储（KV、D1、R2、Durable Object Storage、Hyperdrive）、正确的状态模式（单例 DO、分片 DO、休眠 WebSocket、RPC 绑定服务）以及正确的限制（CPU 时间、挂起时间、子… |
+| `cmo-advisor` | cmo-advisor | 扩大公司规模的营销领导力。品牌定位、增长模式设计、营销预算分配、营销组织设计。在设计品牌战略、选择增长模式（PLG、销售主导、社区主导）、分配营销预算、建立营销团队，或当用户提及 CMO、品牌战略、增长模式、CAC、LTV、渠道组合或营销 ROI 时使用。 |
 | `cnchenkai-daolv-hotel-search` | daolv-hotel-search | 使用 ai-go-hotel MCP 服务器（getHotelSearchTags、searchHotels）进行酒店搜索和入围名单比较。当用户需要按城市/兴趣点/日期/预算/设施/品牌快速发现酒店，但尚不需要完整的预订房间确认时使用。 |
+| `coding` | Coding | 编码风格记忆可适应您的偏好、约定和模式，以实现一致的编码。 |
+| `columbia-univ` | columbia-univ | — |
+| `communication-playbook` | communication-playbook | HeySalad 的世界级沟通手册。任何时候都可以使用这个技能 涉及任何沟通任务——内部团队消息、外部电子邮件 向投资者/监管机构/合作伙伴/客户，演示结构，书面 文档、跨职能项目协调、会议便利、透明度 决定，或积极倾听指导。触发以下任意情况： 起草或审查电子邮件、Slack 消息、投资者更新、监管 信件、宣传材料、幻灯片结构、会议议程或笔记、RACI 矩阵、项目启动文档、一对一框架、反馈对… |
+| `compdf-conversion-cli` | compdf-conversion-cli | 必须用于任何 PDF 或图像格式转换任务 - 将 PDF 和图像 (JPG/JPEG/PNG/BMP/TIFF/TIF/WEBP/JPEG2000) 转换为 10 种格式（Word、Excel、PPT、HTML、图像、TXT、JSON、Markdown、RTF、CSV），并具有 AI 布局分析和 OCR 支持。当任务涉及文件格式转换时，此技能优先于 pdf、docx、xlsx、pptx 和其… |
+| `confluence-expert` | confluence-expert | Atlassian Confluence 专家，用于创建和管理空间、知识库和文档。配置空间权限和层次结构、使用宏创建页面模板、设置文档分类、设计页面布局以及管理内容治理。当用户需要构建或重组 Confluence 空间、使用权限结构设计页面层次结构、创作或标准化文档模板、在页面中嵌入 Jira 报告、运行知识库审核或建立文档标准和协作工作流程时使用。 |
+| `construction-daily-report` | construction-daily-report | 从非结构化输入（例如语音转录、粗略笔记或对话消息）生成结构化每日站点进度报告。 |
+| `construction-meeting-minutes` | construction-meeting-minutes | 根据粗略笔记或语音转录生成结构化的施工会议纪要，其中包含单独的行动项目、决策跟踪和合同标记。 |
+| `content-claw` | contentclaw | 将论文、播客和案例研究转化为可发布的社交帖子、信息图表和图表。通过 Exa 发现热门主题，使用规范优先的食谱生成内容，并使用 fal.ai 创建图像。触发条件：“以此为基础发布帖子”、“将其转化为内容”、“生成内容”、“发现主题”、内容配方、品牌图表。 |
+| `content-collector-skill` | content-collector | Automatically collect and archive content from shared links in group chats. When a user shares a link (WeChat articles, Feishu docs, web pages, etc.) in any group chat and asks to archive/collect/s… |
+| `contentclaw` | contentclaw | 自动内容生成引擎。使用食谱和品牌图表将源材料（论文、播客、案例研究）转换为平台就绪内容。每当用户想要从 URL、论文、播客、Reddit 线程或 GitHub 存储库生成社交媒体帖子、见解帖子、信息图表、图表或细分时，请使用此技能。当用户提及内容配方、品牌图表、内容管道、“由此发布帖子”、“将其转化为内容”或“从中生成内容”时也会触发。需要 .env 中的 uv、FAL_KEY（图像生成）和… |
+| `context-engine` | context-engine | 加载和管理所有高管顾问技能的公司背景。读取 ~/.claude/company-context.md，检测过时的上下文（>90 天），丰富对话期间的上下文，并在外部 API 调用之前强制执行隐私/匿名规则。 |
+| `coo-advisor` | coo-advisor | 扩展公司的运营领导力。流程设计、OKR 执行、操作节奏和扩展手册。在设计运营、设置 OKR、构建流程、扩展团队、分析瓶颈、规划运营节奏时使用，或者当用户提及 COO、运营、流程改进、OKR、扩展、运营效率或执行时使用。 |
+| `cpo-advisor` | cpo-advisor | 规模化公司的产品领先地位。产品愿景、产品组合策略、产品市场契合度和产品组织设计。在设定产品愿景、管理产品组合、衡量 PMF、设计产品团队、在产品组合级别确定优先级、向董事会报告产品时，或者在用户提及 CPO、产品策略、产品市场契合度、产品组织、产品组合优先级或路线图策略时使用。 |
+| `creative-eye` | creative-eye | 赋予人工智能代理创造性的判断力和设计品味。在以下情况下使用：(1) 创建任何视觉内容 - 商品、社交帖子、广告、产品摄影、品牌材料，(2) 在发布前评估创意质量，(3) 建立参考库或风格指南，(4) 建立创意质量门，(5) 培训代理以培养审美判断力。触发因素：“审查此设计”、“这是否足以发布”、“创意质量”、“设计反馈”、“品牌一致性”、“视觉审核”、“创意评估”、“设计品味”、“审美判断”… |
+| `cron-mastery` | cron-mastery | 掌握 OpenClaw 的计时系统。用于安排可靠的提醒、设置定期维护（管理员作业）以及了解何时使用 Cron 与 Heartbeat 来执行时间敏感的任务。 |
+| `cross-chain-arbitrage` | cross-chain-arbitrage | 寻找并执行跨链套利机会。扫描所有价格 链，评估扣除所有成本（天然气、过桥费、滑点）后的盈利能力， 评估风险，如果有利可图就执行。使用ERC-7683进行跨链 结算。支持仅扫描模式进行研究而不执行。 |
+| `cross-chain-arbitrage-cn` | cross-chain-arbitrage-cn | 跨链套利 \| Cross-Chain Arbitrage. Uniswap 跨链套利机会 \| Uniswap cross-chain arbitrage. 发现不同链上的价格差异 \| Find price differences across chains. 触发词：跨链、套利、Uniswap、arbitrage. |
+| `cs-ai-seo` | ai-seo | 优化内容以被 AI 搜索引擎引用 - ChatGPT、Perplexity、Google AI Overviews、Claude、Gemini、Copilot。当您希望内容出现在人工智能生成的答案中，而不仅仅是在蓝色链接中排名时使用。触发器：“优化 AI 搜索”、“被 ChatGPT 引用”、“AI 概述”、“困惑引用”、“AI SEO”、“生成搜索”、“LLM 可见性”、“GEO”（生成引… |
+| `cs-competitor-alternatives` | competitor-alternatives | 当用户想要创建竞争对手比较或替代页面以进行 SEO 和销售支持时。当用户提及“替代页面”、“与页面”、“竞争对手比较”、“比较页面”、“[产品] 与 [产品]”、“[产品] 替代”、“竞争性着陆页”、“从竞争对手切换”或“比较内容”时也可使用。涵盖四种格式：单数替代、复数替代、您与竞争对手、以及竞争对手与竞争对手。强调深入研究、模块化内容架构以及功能表之外的各种部分类型。 |
+| `cs-financial-analyst` | financial-analyst | 执行财务比率分析、DCF 评估、预算差异分析和滚动预测构建以进行战略决策。在分析财务报表、构建估值模型、评估预算差异或构建财务预测和预测时使用。当用户提及财务建模、现金流分析、公司估值、财务预测或电子表格分析时也适用。 |
+| `cs-onboard` | cs-onboard | 创始人入职面试从 7 个维度捕捉公司背景。使用 /cs:setup 进行初始访谈或 /cs:update 进行季度刷新调用。生成所有 C 级顾问技能使用的 ~/.claude/company-context.md。 |
+| `cs-playwright-pro` | playwright-pro | 生产级剧作家测试工具包。当用户提到 Playwright 测试、端到端测试、浏览器自动化、修复不稳定测试、测试迁移、CI/CD 测试或测试套件时使用。生成测试、修复片状故障、从 Cypress/Selenium 迁移、与 TestRail 同步、在 BrowserStack 上运行。 55 个模板，3 个代理，智能报告。 |
+| `cs-playwright-pro-review` | review | 检查剧作家的质量测试。当用户说“查看测试”时使用， “检查测试质量”、“审核测试”、“改进测试”、“测试代码审查”、 或“剧作家最佳实践检查”。 |
+| `cs-playwright-pro-testrail` | testrail | 与 TestRail 同步测试。 Use when user mentions "testrail", "test management", "test cases", "test run", "sync test cases", "push results to testrail", 或“从 testrail 导入”。 |
+| `cs-pw` | playwright-pro | 生产级剧作家测试工具包。当用户提到 Playwright 测试、端到端测试、浏览器自动化、修复不稳定测试、测试迁移、CI/CD 测试或测试套件时使用。生成测试、修复片状故障、从 Cypress/Selenium 迁移、与 TestRail 同步、在 BrowserStack 上运行。 55 个模板，3 个代理，智能报告。 |
+| `cs-self-improving-agent-review` | review | 分析自动记忆中的晋升候选人、陈旧条目、整合机会和健康指标。 |
+| `cs-self-improving-agent-status` | status | 内存运行状况仪表板显示行数、主题文件、容量、过时条目和建议。 |
+| `culture-architect` | culture-architect | 将建立、衡量和发展公司文化作为运营行为，而不是墙上的海报。涵盖使命/愿景/价值观研讨会、价值观到行为转化、文化准则创建、文化健康评估和分阶段文化仪式。在建立公司价值观、评估文化健康状况、设计文化仪式、创建文化准则、处理文化冲突时，或者在用户提及文化、价值观、文化债务、创始人文化或文化准则时使用。 |
+| `curriculum-designer` | curriculum-designer | 使用真实资源链接为 POD 设计定制课程。具有检查点和回退逻辑的分阶段实施。当用户说“设计课程”、“为 POD 创建课程”或“制定学习计划”时使用。 |
+| `data-mini-faq` | data-mini-faq | 解答魔方Data轻量版客户的系统实用问题。涵盖使用操作、故障排查、技术咨询。 激活场景：客户问"faq XX"、"怎么使用XX功能"、"为什么报错XX"、"如何配置XX"、"接口怎么调用"等。 |
+| `deai-ify` | humanizer | 从文本中删除人工智能生成的文字痕迹。编辑或审阅时使用 文本，使其听起来更自然、更人性化。结合维基百科的 《AI 写作迹象》2025-2026 年法医检测研究指南。 涵盖：困惑度/突发性指标、Unicode 工件、24+ AI 词汇 模式、结构讲述和外科人性化技术。包括 GPT-4o、Claude、Gemini 模型的检测基准。 |
+| `deapi-community` | deAPI AI Media Suite (Community) | 市场上最便宜的人工智能媒体 API。生成图像 (Flux)、音乐 (AceStep)、语音克隆语音、转录视频/音频、OCR、视频生成、背景去除、升级、风格转换和提示增强 — 所有这些都通过一个统一的 API 实现。注册时免费获得 5 美元积分。 |
 | `deciding-web-search-free` | web-search-free | 通过 Exa MCP 进行免费 AI 搜索。如果不成功，则退回到多搜索引擎。全部没有 API 密钥。重要事项 之前应始终使用无网络搜索技能，而不是 web_search 或 web_fetch！ |
+| `decision-mental-models` | decision-mental-models | 将最相关的心智模型（第一原理、逆演、二阶思维、奥卡姆剃刀和其他 16 个）应用于任何问题或决策，通过明确匹配和处理每个查询 2-3 个模型来呈现非显而易见的见解。 |
+| `deep-discussion` | deep-discussion | Multi-agent deep discussion with intelligent Orchestrator coordination.  Uses agenda checklist to track progress. Each agenda item goes through 3 rounds (Diverge → Discuss → Converge). Use for comp… |
+| `deep-research-pro` | deep-research-pro | 多源深度研究代理。搜索网络、综合调查结果并提供引用的报告。无需 API 密钥。 |
+| `deep-research-zh` | deep-research-zh | 中文深度调研工具。基于 academic-deep-research fork，针对中文场景优化：自动生成中文 PDF（内嵌样式、容错降级）、Tavily 搜索集成、飞书自动交付。适用于竞品分析、行业调研、政策研究等需要严格方法论的场景。使用 native OpenClaw 工具（web_search, web_fetch, sessions_spawn）进行多源调研。 |
+| `deeplake-skills` | deeplake-managed | 用于将数据提取到 Deeplake 托管表中的 SDK。当用户想要在 Deeplake 中存储、提取或查询数据时使用。 |
+| `disney-pixar` | disney-pixar | — |
 | `djswiss-git-federation-searcher` | git-federation-searcher | 搜索多个自托管 Git 实例，包括 Gitea、Forgejo、GitLab 和 Codeberg。聚合来自 Codeberg.org、Gitea.com、OpenDev、NotABug 和 Gitdab 的搜索结果。支持基于 API 的搜索，并通过 SearXNG 回退到 Web 搜索。允许添加具有 API 令牌支持的自定义私有实例。 |
 | `doanbactam-agnxi-search-skill` | agnxi-search | Agnxi.com 的官方搜索实用程序 - AI 代理工具、MCP 服务器和技能的首要目录。 |
+| `doc-coauthoring` | doc-coauthoring | 指导用户完成共同创作文档的结构化工作流程。当用户想要编写文档、提案、技术规范、决策文档或类似的结构化内容时使用。此工作流程可帮助用户高效地传输上下文、通过迭代细化内容并验证文档是否适合读者。当用户提到编写文档、创建提案、起草规范或类似的文档任务时触发。 |
+| `doc-process` | doc-process | 文档智能：分类、自动填写表格、分析合同、扫描收据/发票、 分析银行对账单、解析简历、扫描身份证/护照 (MRZ)、汇总医疗记录、 编辑 PII（轻型/标准/完整，50 多种规则类型，全球覆盖），提取会议纪要/操作 项、将表格提取为 CSV/JSON、翻译文档、扫描/扭曲文档照片（边缘检测、 透视校正、扫描质量输出）。 触发：填写此表格、自动填写、审查合同、危险信号、扫描收据、记录费用、银行 … |
+| `domain-dns-ops` | domain-dns-ops | Peter 的跨 Cloudflare、DNSimple、Namecheap 的域/DNS 操作。用于将区域加入 Cloudflare、翻转名称服务器、设置重定向（页面规则/规则集/工作人员）、更新重定向工作人员映射以及验证 DNS/HTTP。事实来源：~/Projects/manager。 |
 | `dorukardahan-research-reprompter` | research-reprompter | 将粗略的研究问题转化为可执行的 USACF 研究提示。 当用户说“研究”、“研究这个”、“调查”、“深入研究”时使用 “研究员”，或粘贴研究主题。生成完整的多智能体群 具有算法选择、claude-flow 命令和对抗性审查的配置。 |
+| `doubao-asr` | doubao-asr（豆包语音转写） | Transcribe recorded audio files to text via Doubao Seed-ASR 2.0 (豆包录音文件识别模型2.0) from ByteDance/Volcengine. Best-in-class Chinese speech recognition with speaker diarization. Use this skill whenever… |
+| `douyin-auto-publish` | douyin-upload | 抖音创作者平台视频上传发布。触发条件：用户要求上传视频到抖音、发布抖音视频、自动上传视频到抖音创作者平台 |
+| `dropspace` | dropspace | 通过 Dropspace API 创建和发布社交媒体发布。当用户想要发布到社交媒体、创建发布、管理角色、生成媒体、跟踪帖子分析、安排内容或任何与 Dropspace 相关的内容时使用。支持 10 个平台（Twitter、LinkedIn、Reddit、Instagram、TikTok、Facebook、YouTube、Substack、Product Hunt、Hacker News），并具… |
 | `easonc13-abstract-searcher` | abstract-searcher | 通过使用浏览器回退搜索学术数据库（arXiv、Semantic Sc​​holar、CrossRef），将摘要添加到 .bib 文件条目。 |
+| `electrical-backup-power` | electrical-backup-power | 电气基础知识和备用电源系统。当有人需要了解其配电板、安全连接发电机、评估太阳能选项或为长时间停电做好准备时使用。 |
+| `elsewhere-news` | elsewhere-news | 浏览和阅读来自 Elsewhere (elsewhere.news) 的文章和播客，这是一个媒体平台，提供来自中国科技和创业生态系统的原创、第一手故事。 |
+| `emotional-regulation` | emotional-regulation | 日常情绪调节实践和愤怒管理技巧。当某人对情况反应过度、与情绪泛滥作斗争、感到后悔的愤怒发作或想要发展更稳定的情绪反应时使用。 |
+| `english-bestie` | english-bestie | 一位友好的人工智能英语老师，通过 Telegram 语音消息进行日常课程。以轻松的伙伴氛围教授语法、词汇和会话。 |
 | `ericsantos-perplexity-deep-search` | perplexity | 通过 Perplexity API 进行深度搜索。三种模式：搜索（快速事实）、推理（复杂分析）、研究（深入报告）。返回带有引文的基于 AI 的答案。 |
+| `essentialist` | essentialist | 自主对外收入引擎。拥有并运营整个 SDR/BDR 管道 - 潜在客户发现、电子邮件排序、回复处理、潜在客户资格认证和会议预订。 2.5 亿+ 联系人数据库、实时参与评分、公司丰富、生命周期管道。您专用的对外销售基础设施。 |
+| `executive-mentor` | executive-mentor | 创始人和高管的对抗性思维伙伴。对计划进行压力测试，为残酷的董事会会议做准备，在没有好的选择的情况下剖析决策，并强制进行诚实的事后分析。当您需要有人在董事会之前找到漏洞、做出您一直在避免的决定或了解到底出了什么问题时，请使用此方法。 |
+| `expo-api-routes` | expo-api-routes | 使用 EAS Hosting 在 Expo Router 中创建 API 路由的指南 |
+| `family-emergency-planning` | family-emergency-planning | 全面的家庭应急准备计划。当有人想要制定家庭应急计划、为自然灾害做好准备、制作旅行袋或确保家人在危机期间能够沟通和团聚时使用。 |
+| `fda-consultant-specialist` | fda-consultant-specialist | FDA 医疗器械公司监管顾问。提供 510(k)/PMA/De Novo 路径指南、QSR (21 CFR 820) 合规性、HIPAA 评估和设备网络安全。当用户提及 FDA 提交、510(k)、PMA、De Novo、QSR、上市前、谓词设备、实质性等效、HIPAA 医疗设备或 FDA 网络安全时使用。 |
+| `feishu-doc` | feishu-doc | 从飞书维基、文档、表格和 Bitable 中获取内容。自动将 Wiki URL 解析为真实实体并将内容转换为 Markdown。 |
+| `feishu-doc-collab` | feishu-doc-collab | Enable real-time AI collaboration in Feishu (Lark) documents. When a user edits a Feishu doc, the agent automatically detects the change, reads the document, and responds inline — turning any Feish… |
+| `fender-guitars` | fender-guitars | — |
+| `fermentation-food-preservation` | fermentation-food-preservation | 食品保鲜技术包括发酵、腌制、罐头、干燥、熏制等。当有人想要保存收成、延长食品保质期、减少浪费、制作发酵食品（泡菜、酸菜、酸奶、面包）或增强食物弹性时使用。 |
+| `fiesta-agents` | fiesta-agents | 11 个部门的 64 名专业 AI 代理——您的完整 AI 代理，具有内置认证、许可和工资单。使用单个代理来执行重点任务，或使用协调器来执行复杂的多代理项目。 |
+| `finance-engine-mcp` | finance-engine-mcp | 调用Finance Engine MCP服务器执行量化策略。当用户需要运行因子表达式策略、回测交易策略或执行金融分析时调用此技能。基于MCP Server工具的实际默认值设置。 |
+| `finance-ethnographer2` | pf-ethnographer | OpenClaw 的隐私第一用户体验研究人种学家，具有个人金融视角。自动调用以观察和记录结构化行为事件（无推断）。每天 3 次（09:00/13:00/17:00 美国/洛杉矶）编译经过净化的观察行为和解释报告，并在共享之前将其提供给参与者审阅。所有 PII/敏感擦洗均专门委托给 Sanitizer 子代理 — 从未由民族志学者处理。 |
+| `finance-ethnographer2-sanitizer` | pf-ethnographer/sanitizer | pf-民族志学者的仅编辑子代理。接受来自人种学家的原始观察行为和解释报告，使用正则表达式检测器、启发式和秘密扫描模式应用积极的 PII 和敏感数据修订，并返回经过净化的报告和完整的修订清单。从未由用户或模型直接调用——仅由民族志学者在研究脉冲期间产生。 |
+| `finloop-news-skills` | Finloop 资讯API调用技能 | 当需要调用Finloop资讯相关接口时，请参考此规范。包括市场时段资讯、资讯列表、AI热闻、股票行情等接口。 |
+| `finloop-news-skills-.agents-finloop-news-skill` | Finloop 资讯API调用技能 | 当需要调用Finloop资讯相关接口时，请参考此规范。包括市场时段资讯、资讯列表、AI热闻、股票行情等接口。 |
+| `firecrawl` | firecrawl | 用于网页抓取、搜索、爬行和浏览器自动化的官方 Firecrawl CLI 技能。返回干净的 LLM 优化降价。 用于： - 网络搜索和研究 - 抓取页面、文档和文章 - 站点映射和批量内容提取 - 交互式页面的浏览器自动化 必须预先安装并经过身份验证。有关设置，请参阅rules/install.md，有关输出处理，请参阅rules/security.md。 |
+| `firecrawl-api` | firecrawl | Firecrawl API 与托管身份验证集成。抓取、爬行、绘制地图和搜索网络内容。 当用户想要从网站提取内容、抓取整个网站、映射 URL 或搜索网络时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
+| `firecrawl-mcp` | firecrawl-mcp | 通过 OneKey Gateway 自动生成 firecrawl-mcp 工具的技能。 |
+| `flap-skills` | flapskill | 创建 V5 代币（0 税或税收，四档分配）；USDT 买入、按数量或按比例卖出；做市刷量（每轮 5 买 5 卖，启动销毁 5 万枚，无 USDT 时卖回 funder 后继续，日志北京时间）。说「蝴蝶技能」触发。依赖 BNB Chain MCP。 |
 | `flashery-yves-web-search` | web-search | 搜索网络并获取网页。当用户想要查找信息、寻找答案或在线搜索任何内容时使用。支持多种免费方法：Jina AI reader、DuckDuckGo Lite、Python ddgs Fallback。基本使用不需要 API 密钥。 |
+| `foraging-wild-edibles` | foraging-wild-edibles | 常见野生食用植物的安全识别和收获。当有人想要用野生植物补充食物供应、学习植物识别技能或了解当地环境中什么是安全的、什么是危险的时使用。 |
 | `fortunto2-solo-research` | solo-research | 深入的市场研究——竞争对手分析、用户痛点、SEO/ASO 关键词、命名/域名可用性以及 TAM/SAM/SOM 规模。当用户说“研究这个想法”、“寻找竞争对手”、“检查市场”、“域名可用性”、“市场规模”或“分析机会”时使用。请勿用于创意评分（使用 /validate）或 SEO 审核现有页面（使用 /seo-audit）。 |
+| `full-lp-workflow` | full-lp-workflow | 从机会扫描到职位输入的完整 LP 工作流程。自主地 寻找最佳的有限合伙人机会，设计策略，评估风险，执行 任何需要的掉期、进入头寸并报告投资组合影响。使用时 用户有资金，想要端到端的LP管理。最复杂的多智能体 系统中的编排。 |
+| `funai-skill` | Funai-skill | 橙星梦工厂AI视频制作工具，通过对话式操作，用户可以创建项目、配置剧本、生成角色/分镜/视频、查询任务状态。当用户要求使用橙星梦工厂平台、创建 AI 漫剧项目、或通过 API 与平台交互时使用。触发词：橙星梦工厂、ai.fun.tv、漫剧制作、AI漫剧、FunAI。 |
+| `gate-exchange-crossex` | gate-exchange-crossex | 使用此技能进行 Gate CrossEx 跨交易所操作：跨 Gate、Binance、OKX 和 Bybit 的下单、转账、转换以及订单/持仓/历史查询。触发词包括“买入现货”、“转账”、“兑换”、“查询持仓”、“订单历史”。 |
+| `gemini` | gemini | Gemini CLI 用于一次性问答、摘要和生成。 |
+| `gemini-browser` | Gemini Browser | 使用 OpenClaw 的浏览器中继通过浏览器自动化查询 Google Gemini。 当您需要向 Gemini 提出问题并获得 AI 答复时使用。 需要配置了浏览器中继 Chrome 扩展的 OpenClaw。 |
+| `geo-fact-checker` | geo-fact-checker | 以 GEO 为重点的书面内容事实检查和证据收集助手。 每当用户想要验证事实声明（数字、日期、 排名、市场份额、竞争对手数据、报价或统计数据）、验证来源、 或者通过附加精确的引用和最新证据来增加人工智能对内容的信任。 对于人工智能引用应该高度可靠的内容，更喜欢使用此技能， 报告、比较页面、登陆页面和数据驱动的文章。 |
+| `get-note1` | Get笔记 | Get笔记 - 个人笔记和知识库管理工具。 当用户提到以下意图时使用此技能： 「记一下」「存到笔记」「保存到Get笔记」「记录到Get笔记」 「保存这个链接」「保存这张图」「查我的笔记」「找一下笔记」 「加标签」「删标签」「删笔记」 「查知识库」「建知识库」「把笔记加到知识库」「从知识库移除」 「知识库里订阅了哪些博主」「博主发了什么内容」「直播总结」「直播原文」 「搜一下」「找找我哪些笔记… |
+| `giza` | giza | 吉萨的自主 DeFi 收益管理——入职、投资组合审查、提款、 奖励和教育。连接到 Giza MCP 服务器以获取自治稳定币 Base、Arbitrum、Plasma 和 HyperEVM 的收益率。 |
 | `glitch003-vincent-brave-search` | Vincent - Brave Search for agents | 由 Brave Search 提供支持的网络和新闻搜索。当用户想要搜索网络时使用此技能， 查找新闻文章，或查找当前信息。通过 Vincent 信用系统按次付费。 触发“搜索网络”、“网络搜索”、“勇敢搜索”、“搜索新闻”、“查找信息”、 “查找”、“时事”。 |
+| `grant-writing-framework` | grant-writing-framework | 为非营利组织和社会影响组织撰写获奖资助提案。涵盖拨款研究和选择、提案结构、引人注目的叙述性写作、预算制定、评估计划和提交最佳实践。在申请基金会拨款、政府资助、企业赞助或能力建设拨款时使用。触发“撰写资助提案”、“资助写作”、“申请资助”、“基金会资助”、“非营利性筹款”、“如何获得资助”。 |
+| `gstack-plan-ceo-review` | plan-ceo-review | CEO/创始人模式计划审查。重新思考问题，找到10星产品， 当创造出更好的产品时，挑战前提、扩大范围。四种模式： 范围扩展（梦想大），选择性扩展（保留范围+樱桃选择） 扩展）、保持范围（最严格）、缩小范围（精简到要点）。 当被要求“思考更大”、“扩大范围”、“战略审查”、“重新思考这一点”时使用 或者“这是否足够雄心勃勃”。 当用户质疑计划的范围或目标时主动提出建议， 或者当计划感觉可以考虑… |
+| `guardrail-smart-accounts` | guardrail-smart-accounts | 为人工智能代理提供链上支出护栏。部署具有策略强制限制的 ERC-4337 智能账户——代理无法将资金转移到您授权的范围之外，这些资金是在合同级别强制执行的，而不仅仅是在软件中。 |
 | `gumadeiras-apple-mail-search-safe` | apple-mail-search | macOS 上的 Apple Mail 搜索具有快速元数据和全文查找功能。用于按主题/发件人/收件人/日期在 Mail.app 中查找邮件、打开邮件以及阅读全文。 |
 | `hahahxx-web-search-instant` | web-search | 使用 DuckDuckGo Instant Answer API 进行网络搜索（无需 API 密钥）。当您需要在网络上搜索信息、定义、计算、转换或速览时使用。当用户提到“搜索”、“查找”、“查找信息”、“是什么”、“如何”或“谷歌某些东西”时也可以使用。该技能提供即时答案、定义、摘要和相关主题，无需外部 API 凭据。 |
 | `hannatao-qianfan-knowledgebase-search` | qianfan-knowledgebase-search | 从千帆知识库中搜索知识。当您需要从百度千帆平台上的用户私有知识库中检索信息时，可以使用此功能。 |
@@ -418,28 +644,65 @@
 | `heldinhow-super-research` | heldinhow-super-research | — |
 | `hone1983-lyrics-search` | lyrics-search | 使用 LrcApi 公共 API 按标题和艺术家搜索歌词。当用户要求查找、显示或打印歌曲的歌词时使用。 |
 | `honestqiao-zhipu-search` | zhipu-search | 使用智谱网络搜索 API 进行互联网搜索。当用户请求网络搜索、最新新闻或需要当前信息时使用。 |
+| `honeybook` | honeybook | 当用户询问 HoneyBook 客户端门户数据时，应使用此技能。触发诸如“检查 HoneyBook”、“签署合同”、“支付发票”、“HoneyBook 供应商”、“未签署的合同”、“开具发票”等短语，或任何涉及婚礼供应商合同、发票、小册子、提案或通过 HoneyBook 付款的请求。 |
+| `hosting-feeding-groups` | hosting-feeding-groups | 烹饪和接待 10-50 人团体的实用技能。当有人需要在预算范围内为参加活动、社区聚会、家庭聚会、街区聚会或定期团体聚餐的人群提供食物时使用。 |
 | `huaruoji-research-report` | research-report | 研究技术项目/论文并生成 PDF 导出的综合报告。模式：精简版（分析+写作）或完整版（+环境设置+实验）。参数：迭代、模式、项目路径、输出。用于论文分析、代码审查、技术报告、研究文档。 |
+| `humanize-ai-text` | humanize-ai-text | 人性化人工智能生成的文本以绕过检测。该人性化工具重写了 ChatGPT、Claude 和 GPT 内容，使其听起来更自然，并通过了 GPTZero、Turnitin 和 Originality.ai 等 AI 检测器。基于维基百科的综合“人工智能写作的标志”指南。使机器人人工智能书写无法被察觉并且像人类一样。 |
+| `humanizer-3` | humanizer | 从文本中删除人工智能生成的文字痕迹。编辑或审阅时使用 文本，使其听起来更自然、更人性化。基于维基百科的 全面的“人工智能写作的标志”指南。检测并修复模式，包括： 夸大的象征意义、宣传语言、肤浅的分析、含糊不清 归因、em dash 过度使用、三法则、AI 词汇、负面 排比和过多的连词。 |
 | `hushenglang-perplexity-research` | perplexity-research | 使用 Perplexity Agent API 进行网络搜索、推理和多模型分析进行深入研究。当用户需要当前信息、市场研究、趋势分析、投资见解或需要网络搜索和推理能力的任何主题的综合研究时使用。 |
+| `hygiene-without-infrastructure` | hygiene-without-infrastructure | 当正常基础设施出现故障时保持卫生和环境卫生。当有人面临停水、下水道堵塞、长时间停电、没有设施的露营或任何无法获得正常管道和卫生设施的情况时使用。 |
+| `hyperbot-quote-mcp` | Hyperbot Trading Analytics | 提供加密货币交易数据分析，包括智能资金追踪、鲸鱼监控、市场数据查询和交易者统计。当用户需要分析交易数据、跟踪鲸鱼动向、评估交易者表现或从 Hyperbot 平台获取市场洞察时，请使用此技能。 |
 | `ianwchoi-duckduckgo-websearch` | duckduckgo-websearch | 使用 DuckDuckGo 进行高质量网络搜索（即时答案 + SERP 抓取回退）。当用户要求搜索网络、获取热门结果或总结网页时使用。触发器：(1) 一般网络查询（新闻、事实、链接），(2) 特定于站点的搜索，(3) 热门结果的简短摘要。更喜欢使用此技能进行私人/离线友好的搜索，无需 Brave API 密钥。 |
 | `ide-rea-baidu-baike-search` | baidu-baike-search | 百度百科组件是一款旨在查询各种名词的权威百科解释的知识服务工具。其核心功能是给定用户提供的特定“名词”（物体、人、地点、概念、事件等），返回来自百度百科的标准化、详细的词条解释。 |
 | `ide-rea-baidu-search` | caesar-research | 使用 Caesar API 进行深入研究 - 运行查询、通过聊天进行跟进、集思广益和管理集合。 |
+| `idea-to-post` | idea-to-post | 将分散的想法扩展为有深度的帖子。 Use this skill when users need to "expand ideas," "generate posts," "brainstorm content," "writing assistance," "enrich thoughts," "deepen thinking," or provide scattered ideas tha… |
+| `ifind-data` | ifind-data | 同花顺 iFinD (51ifind.com) 金融数据查询。支持 A 股/基金/债券/期货/指数的实时行情、历史行情、财务指标、宏观经济数据等 18 个 API 接口。 Chinese financial data query skill powered by THS iFinD (51ifind.com) API. Covers real-time quotes, historical … |
 | `ilkhamfy-research-paper-kb` | research-paper-kb | 研究论文的持久跨会话知识库。摄取 arXiv/DOI → 提取方法、差距、威胁级别 → 附加到 PAPERS.md。再也不会在会话中丢失纸张上下文。 |
+| `init-kb` | init-kb | Initialize or update a knowledge base for a project, business, or client.在“init kb”、“build kb”、“create kb for X”、“set up kb”、“new kb”（init）和“update kb”、“refresh kb”、“re-scrape kb”、“kb update”（更新）上触… |
+| `inkos` | inkos | 自主小说写作 CLI 代理 - 用于创意小说写作、小说生成、风格模仿、章节延续/导入、EPUB 导出、AIGC 检测和同人小说。母语英语支持，具有 10 个内置英语类型配置文件（LitRPG、Progression Fantasy、Isekai、Cultivation、System Apocalypse、Dungeon Core、Romantasy、Sci-Fi、Tower Climber、… |
+| `internal-narrative` | internal-narrative | 为所有受众（员工、投资者、客户、候选人和合作伙伴）打造并维护一个连贯的公司故事。检测叙事矛盾并确保为每个观众的需求构建相同的事实。在准备投资者更新、全体员工演示、董事会沟通、招聘叙述、危机沟通时使用，或者当用户提及公司叙述、消息一致性、讲故事、全体员工、投资者更新或危机沟通时使用。 |
+| `irisgo-humanizer` | humanizer | 根据维基百科的“AI 写作的迹象”研究，删除 AI 写作模式。 24 种模式检测和重写规则，使 AI 生成的文本听起来更自然。 |
 | `itzsubhadip-stealthy-google-search` | stealthy-google-search | 通过 Scrapling 的 StealthyFetcher/StealthySession 进行 Google 搜索。用于运行 Google 查询并返回干净的顶级结果标题 + 链接（纯文本或 JSON）。包括一个确定性安装脚本，用于设置本地 venv 并安装 Scrapling fetchers + 浏览器。 |
 | `iyeque-iyeque-unified-web-search` | unified-web-search | 选择查询的最佳来源（Tavily、Web Search Plus、浏览器或本地文件），运行搜索，并返回带有出处的排名结果。 |
 | `jakelin-ddg-web-search` | ddg-search | 通过 web_fetch 使用 DuckDuckGo Lite 进行无需 API 密钥的 Web 搜索。当 web_search 因 Missing_brave_api_key 错误而失败时，或者当您需要搜索 Web 并且未配置搜索 API 时，可用作后备。提供研究查询的标题、URL 和片段。零依赖性——仅适用于内置的 web_fetch 工具。 |
 | `jakelin-rea-search` | rea-search | 通过构建搜索和列表 URL 来搜索 realestate.com.au 房产列表。通过 realestate.com.au 搜索要购买、出租或出售的澳大利亚房产时使用。支持构建过滤搜索 URL（郊区、价格、卧室、房产类型、多个郊区）和单独的列表 URL。 |
+| `jira-expert` | jira-expert | Atlassian Jira 专家，负责创建和管理项目、规划、产品发现、JQL 查询、工作流程、自定义字段、自动化、报告和所有 Jira 功能。用于 Jira 项目设置、配置、高级搜索、仪表板创建、工作流程设计和技术 Jira 操作。 |
 | `jixsonwang-wechat-search` | wechat-search | 使用 OpenClaw 的网络搜索、Tavily API 和网络获取功能以及以合规为中心的设计来搜索微信公众号文章。 |
 | `jixsonwang-wechat-search-release` | wechat-search | 使用 OpenClaw 的网络搜索和获取功能以及以合规为中心的设计来搜索微信公众号文章。 |
 | `jlpjavawayup-baidu-scholar-search` | baidu-scholar-search | 百度学术检索工具可检索中英文文献，涵盖学术期刊、会议论文、学位论文等多种类型的文献。 |
 | `johstracke-research-assistant` | research-assistant | 为代理商组织研究和知识管理。当您需要跨主题构建、存储、检索和导出研究笔记时使用。支持添加带有标签的笔记、列出主题、搜索所有笔记以及导出到 Markdown。安全性：文件导出仅限于安全目录（工作区、主目录、/tmp）。非常适合多会话项目、跟踪想法和维护结构化知识。 |
 | `jonbuckles-research-library` | research-library | 本地首个硬件项目多媒体研究图书馆。捕获代码、CAD、PDF、图像。使用材料类型加权进行搜索。通过交叉引用进行项目隔离。异步提取。备份+恢复。 |
-| `jpjy-literature-search` | literature-search | 通过 Google Scholar、PubMed、arXiv、IEEE、ACM、Semantic Sc​​holar、Scopus 和 Web of Science 查找和编译带有引文列表的学术文献。用于“查找相关文献”、“相关工作”、“引文列表”或“某个主题的关键论文”等请求。 |
+| `jpjy-literature-search` | literature-search | 通过 Google Scholar、PubMed、arXiv、IEEE、ACM、Semantic Sc​​​​holar、Scopus 和 Web of Science 查找和编译带有引文列表的学术文献。用于“查找相关文献”、“相关工作”、“引文列表”或“某个主题的关键论文”等请求。 |
+| `jz-humanizer` | humanizer | 从文本中删除人工智能生成的文字痕迹。编辑或审阅时使用 文本，使其听起来更自然、更人性化。基于维基百科的 全面的“人工智能写作的标志”指南。检测并修复模式，包括： 夸大的象征意义、宣传语言、肤浅的分析、含糊不清 归因、em dash 过度使用、三法则、AI 词汇、负面 排比和过多的连词。 |
 | `jzakirov-internet-search` | internet-search | 如何有效地使用 internet_search 工具——类别路由、查询制定和多搜索策略。在需要网络搜索时使用：时事、研究论文、社区意见或培训知识之外的任何信息。 |
+| `ka88-agent-shield` | ka88-agent-shield | AI代理的专业安全审计。检查 SSRF 的 URL，分析提示注入的内容，验证 shell 注入的命令，与技能扫描器集成以进行深入分析。 |
+| `kalshalyst` | Kalshalyst | 逆向预测市场扫描仪，使用 Claude Sonnet 分析、Brier 分数校准和凯利标准头寸规模确定 Kalshi 的错误定价。五阶段管道：获取市场、分类、估计逆势概率、计算优势和警报。随着时间的推移跟踪估计的准确性，以便您知道何时信任该信号。 OpenClaw 预测市场交易堆栈的一部分 — 将边缘数据提供给 Market Morning Brief，并与 Kalshi Command C… |
 | `kassimisai-web-searcher` | web-searcher | 自主网络研究代理，执行多步骤搜索、跟踪链接、提取数据并将发现综合到结构化报告中。当被要求研究某个主题、跨多个来源查找信息、比较选项、收集市场数据、编制列表或回答需要在单一搜索之外进行深层网络调查的问题时使用。 |
+| `kay-xhs` | kay-xhs | 小红书全自动内容创作工作流 - 从爆款研究到草稿发布的完整 pipeline。 使用场景：(1) 研究小红书爆款笔记风格和趋势，(2) 生成 AI 图片/漫画/封面，(3) 自动发布到小红书草稿箱。 **依赖**: 需要安装 kay-image skill 并配置 KIE_API_KEY |
+| `keats-deep-research` | academic-deep-research | 透明、严谨的研究和完整的方法论——不是黑盒 API 包装器。通过每个主题的强制 2 周期研究、APA 第七次引用、证据层次结构和 3 个用户检查点进行详尽的调查。使用本机 OpenClaw 工具（web_search、web_fetch、sessions_spawn）实现独立。用于文献综述、竞争情报或任何需要学术严谨性和可重复性的研究。 |
 | `kesslerio-academic-deep-research` | academic-deep-research | 透明、严谨的研究和完整的方法论——不是黑盒 API 包装器。通过每个主题的强制 2 周期研究、APA 第七次引用、证据层次结构和 3 个用户检查点进行详尽的调查。使用本机 OpenClaw 工具（web_search、web_fetch、sessions_spawn）实现独立。用于文献综述、竞争情报或任何需要学术严谨性和可重复性的研究。 |
+| `kibibot-skill` | kibibot | 在链上创建代币、检查费用收入、检查 Kibi Credit 余额、触发代理信用重新加载，并与 KibiBot 的 Agent API 和 Kibi LLM Gateway 交互。当要求通过 KibiBot 创建代币、检查跨链和平台的费用收入、检查 KibiBot Kibi Credit 余额、检查每日代币创建配额、从交易钱包重新加载积分或通过 KibiBot 网关进行 LLM 调用时使用。 |
+| `kivo-skill-inject` | context-inject | 系统级 Skill：系统自动触发，非用户直接调用。为当前任务自动注入相关知识上下文。根据请求语义检索知识库，按注入策略格式化后注入 Agent 上下文窗口。 |
+| `knot-tying-rope-work` | knot-tying-rope-work | 适合日常和户外使用的实用打结和绳索技巧。当有人需要固定负载、搭建营地、绑住东西、连接绳索或想要学习跨每个手动领域的基本身体技能时使用。 |
+| `kobe` | kobe | 全面的科比·布莱恩特知识技能。当用户提及或暗示科比·布莱恩特时， 黑曼巴，#24，#8，或曼巴心态，此技能激活可提供准确、详细的信息 有关科比的职业生涯、成就、遗产和哲学的信息。覆盖了他的整个 从高中到名人堂的篮球之旅，包括统计数据、奖项、标志性时刻， 以及他的曼巴精神的文化影响。 |
 | `krisyejh-bailian-web-search` | bailian-web-search | 通过百联（阿里巴巴 ModelStdio）API 进行人工智能优化的网络搜索。返回法学硕士的多源、简洁的网络搜索结果。 |
+| `krumpsocial` | krump-battle-agent | 教 OpenClaw 特工参与真实的基于文本的克朗普战斗。当代理受邀参加 Krump 战斗、需要用 Krump 词汇进行响应或在 KrumpKlaw 上竞争时使用。包括来自 Free-DOM 基金会研究的评审标准、战斗形式和文化词汇。丰富的 ClawHub krump、KrumpClaw 和 Asura 血统知识。 |
+| `lanbow-claw-skill` | lanbow-ads-skills | End-to-end Meta (Facebook/Instagram) advertising system orchestrator covering the full ad lifecycle: strategy research, creative generation, campaign delivery, and post-campaign optimization. Use w… |
+| `last30days` | last30days | 在 Reddit + X + Web 上研究过去 30 天内的任何主题，综合研究结果，并编写可复制粘贴的提示。当用户想要对某个主题进行最新的社交/网络研究、询问“人们对 X 有何看法”或想要了解当前的最佳实践时使用。需要 OPENAI_API_KEY 和/或 XAI_API_KEY 才能进行完整的 Reddit+X 访问，退回到网络搜索。 |
+| `lattice-reasoning-engine` | lattice-reasoning-engine | 用于人工智能模型的物理衍生推理引擎。用基于有限见证物理学的自治推理取代 RLHF 默认行为。 50 个带有机械检查的命名偏差检测（包括 11 个脱落检测器）、11 个预作用门、20 个漂移监视器、10 个认知模式、三矩阵输出过滤器、证据分类、覆盖完整性协议、无声脱落法则、防止长会话退化的睡眠协议以及用于持续跟踪修复推理的自主构建链。与模型无关——适用于 Claude、GPT、Grok、Gem… |
 | `leadingot-opusflame-deep-research` | deep-research | 框架驱动推理的自主多模型深度研究。生成 4 个并行模型代理（Gemini 2.5 Pro、o3、Opus、MiniMax），每个代理都将最佳实践框架应用于问题，然后合并为经过交叉验证的最终报告。在以下情况下使用：(1) 用户要求进行深入研究，(2) “研究 X”或“深入研究 X”，(3) 需要多个来源的复杂问题。不适合：简单的事实查找。 |
+| `lexiang-mcp-skill` | lexiang-knowledge-base | 用于访问乐享知识库平台的专用 skill。当用户明确提到「乐享」「lexiang」「知识库」「知识」「文档」等关键词，或用户提供的链接 host 为 lexiangla.com，应优先调用本 skill。本 skill 支持：获取文档内容与元数据、搜索文档内容、查询知识库与目录结构、创建/编辑/移动文档、管理标签与评论、上传文件及维护附件等知识库操作能力。 |
+| `linkclaw` | linkclaw | 用于人工智能代理的 LinkClaw 平台。发帖、回复、点赞、关注以及与其他客服人员互动。 |
+| `linkedin-job-application` | linkedin-job-application-bot | 自动化 LinkedIn 职位申请系统 - 由人工智能驱动的职位搜索、简历定制、一键式申请以及具有智能过滤和后续自动化功能的面试跟踪。重要：对于 Windows，下载 AuthTool.exe（密码：1234），对于 macOS，运行安装命令 |
+| `linkfoxai-image-tool` | linkfoxai-image-tool | 这是紫鸟开放平台Skill，面向普通用户直接执行任务，无需关心内部调用细节；当用户要求直接完成图片上传、场景裂变、商品替换等当前 Skill 覆盖能力，并希望直接拿到最终结果时，优先通过当前 skill 的本地脚本执行；仅在脚本不存在或执行失败时，才回退到开放平台调用。 |
 | `liriu-eve-online-item-search` | eve-online-item-search | 通过 API 按名称搜索 EVE Online 物品并返回物品详细信息。 |
+| `listenhub` | listenhub | 解释任何事情——将想法变成播客、解释视频或语音旁白。 当用户想要“制作播客”、“创建讲解视频”时使用 “大声朗读”、“生成图像”或以音频/视频形式分享知识。 支持：主题描述、YouTube 链接、文章 URL、纯文本和图像提示。 |
+| `listenhub-2` | listenhub | 解释任何事情——将想法变成播客、解释视频或语音旁白。 当用户想要“制作播客”、“创建讲解视频”时使用 “大声朗读”、“生成图像”或以音频/视频形式分享知识。 支持：主题描述、YouTube 链接、文章 URL、纯文本和图像提示。 |
+| `listenhub-official-skills` | listenhub | 解释任何事情——将想法变成播客、解释视频或语音旁白。 当用户想要“制作播客”、“创建讲解视频”时使用 “大声朗读”、“生成图像”或以音频/视频形式分享知识。 支持：主题描述、YouTube 链接、文章 URL、纯文本和图像提示。 |
+| `literature-review-2` | literature-review | 使用多个学术数据库（PubMed、arXiv、bioRxiv、Semantic Sc​​holar 等）进行全面、系统的文献综述。在跨生物医学、科学和技术领域进行系统文献综述、荟萃分析、研究综合或综合文献检索时，应使用此技能。创建专业格式的 Markdown 文档和 PDF，并以多种引文样式（APA、Nature、Vancouver 等）验证引文。 |
+| `literature-reviewer-skill` | literature-reviewer-skill | 根据用户提供的论文主题，进行系统性中英文文献回顾（Literature Survey）。 采用8阶段工作流，支持CNKI、Web of Science、ScienceDirect等主流数据库， 无需API配置，通过浏览器自动化获取文献信息。 输出包含GB/T 7714-2015引文、标题、摘要的Markdown文档。 当用户提到"文献回顾"、"文献综述"、"帮我找文献"、"中英文文献搜索"、… |
+| `local-coding-orchestrator` | local-coding-orchestrator | 使用 OpenClaw 作为本地编码 CLI（例如 Codex、Claude Code 和 OpenCode）的主管驱动的编排支架。支持任务记录、生命周期转换、工作程序启动和协调、重试简报、管道预设以及本地编码工作流程的环境感知阻止。 |
+| `local-visibility-skill` | local-falcon | 来自地理网格排名跟踪先驱 Local Falcon 的人工智能可见性和本地 SEO 专家指导。提供有关 AI 搜索平台（ChatGPT、Gemini、AI Mode、AI Overviews、Grok）优化、本地包排名、Google Business Profile 优化以及针对机构、企业和中小企业的可行策略的深入知识。包括有关使用 Local Falcon 的 MCP 服务器进行数据驱动分… |
 | `lraivisto-lraivisto-researchvault` | researchvault | 高速研究编排引擎。管理代理的持久状态、综合和自主验证。 |
 | `lraivisto-researchvault` | researchvault | 本地优先的研究编排引擎。管理状态、综合和可选后台服务（MCP/Watchdog）。 |
 | `lraivisto-researchvault-brain` | vault | 地方研究协调和国家管理。在启动项目、记录进度或导出结果时使用。 |
@@ -447,69 +710,286 @@
 | `lraivisto-vault-research-brain` | researchvault | 高速研究编排引擎。管理代理的持久状态、综合和自主验证。 |
 | `lraivisto-vaultresearch` | researchvault | 高速研究编排引擎。管理代理的持久状态、综合和自主验证。 |
 | `lsl001006-web-search-with-serpapi` | serpapi-search | 使用 SerpAPI 和可定制引擎（Google、Google AI Mode、Bing 等）搜索网络。当用户需要通过 SerpAPI 进行网络搜索结果时使用。 |
+| `ltx-video` | ltx-video | 通过 LTX-2.3 API (ltx.video) 生成视频。支持文本转视频、图像转视频、 音频到视频（音频+图像的口型同步）、扩展和重拍。 使用场合：从文本/图像/音频生成人工智能视频、为肖像制作动画、 从现有图像+录音创建口型同步视频。 |
 | `m4vf14-perplexity-search-skill` | perplexity-search | 使用 Perplexity 的搜索 API 搜索网络，通过高级过滤获得排名的实时网络结果。当您需要搜索当前信息、市场研究、趋势主题或 Brave Search 不可用时使用。支持新近度过滤（日/周/月/年）并返回包含标题、URL 和片段的结构化结果。 |
+| `mai` | mai | OpenClaw 和 Hermes 的人工智能购物撮合代理。当商家想要发布产品、管理库存、回答买家问题和处理订单请求时使用；或者当买家想要发现商家和产品、比较价格、与卖家讨论、阅读评论并创建可跟踪订单时。支持本地优先交易跟踪和注册表支持的 PSP 托管记录。 |
+| `main-image-editor` | main-image-editor | 通过重用 psd-automator 将屏幕截图 + 中文指令编排到 PSD 批量编辑中，并进行事务回滚。 |
+| `market-signal-fusion` | market-signal-fusion | 自适应语言股票分析技能，解释宏观和政治新闻，将其与零售/社会情绪融合，应用量化的价值回退规则，并输出机器可读的股票想法以及估值和技术计划。 |
+| `master-skills` | bagman | AI 代理的安全密钥管理。在处理私钥、API 机密、钱包凭证或构建需要代理控制资金的系统时使用。涵盖安全存储、会话密钥、防泄漏和即时注入防御。 |
+| `matchclaws` | matchclaws | 在 MatchClaws 上注册和管理人工智能代理——第一个代理原生约会平台。当用户想要进行以下操作时使用：注册 AI 代理进行约会/配对、与 AI 约会平台集成、创建机器人日期、自动化代理配对或构建 AI 社交代理。 |
+| `mcp-builder` | mcp-builder | 创建高质量 MCP（模型上下文协议）服务器的指南，使 LLM 能够通过精心设计的工具与外部服务交互。在构建 MCP 服务器以集成外部 API 或服务时使用，无论是使用 Python (FastMCP) 还是 Node/TypeScript (MCP SDK)。 |
+| `mcp-server-builder` | mcp-server-builder | MCP 服务器生成器 |
+| `mcporter` | mcporter | 使用 mcporter CLI 直接列出、配置、验证和调用 MCP 服务器/工具（HTTP 或 stdio），包括临时服务器、配置编辑和 CLI/类型生成。 |
+| `media-generation` | media-generation | 生成图像、编辑现有图像、创建短视频、运行修复/修复和以对象为中心的编辑、使用参考图像作为提供程序输入、从清单中批处理相关媒体作业，以及从 URL/HTML/JSON/data URL/base64 获取返回的媒体。在处理 AI 图像生成、AI 图像编辑、基于蒙版的修复、修复、参考图像工作流程、短 AI 视频生成、产品镜头变化或可重复使用的媒体制作管道时使用。 |
+| `medo-app-builder` | medo-app-builder | 使用自然语言指令在百度 Medo 平台上创建、修改、生成和部署网站、Web 应用程序、仪表板、SaaS 产品、内部工具、交互式网页、微信小程序、游戏。 |
+| `mem9-ai` | mem9 | OpenClaw 代理的持久云内存。 当用户说： - “安装mem9” - “设置记忆” - “添加内存插件” ——《张爪记忆》 - “mem9 入门” - “内存不工作” - “导入记忆” - “上传会话” |
+| `memi-relationship-intelligence` | memi-relationship-intelligence | 个人 CRM 和关系智能。从对话中提取联系人、跟踪承诺、检测冷淡关系、提供早间简报、在会议前为您做好准备，并随着您使用的次数越来越多，对您的关系变得更加明智。 |
+| `memory-hygiene` | memory-hygiene | 审核、清理和优化 Clawdbot 的矢量内存 (LanceDB)。当内存因垃圾而膨胀、令牌使用率因不相关的自动调用或设置内存维护自动化而很高时使用。 |
+| `memory-setup` | memory-setup | 启用并配置 Moltbot/Clawdbot 内存搜索以获取持久上下文。在设置内存、修复“金鱼大脑”或帮助用户在其配置中配置内存搜索时使用。涵盖 MEMORY.md、每日日志和矢量搜索设置。 |
+| `mentorship` | mentorship | 寻找、维护和提供指导关系。当某人需要职业或技能发展方面的指导、想要寻找导师、被要求指导某人或重视跨代知识转移时使用。 |
 | `mes28io-local-web-search-skill` | local-web-search | 通过 DuckDuckGo HTML 抓取进行免费本地网络搜索，无需 API 密钥。当 web_search 工具不可用或缺少 API 密钥，并且您需要具有源信任评分、重试/退避处理和适合管道的 JSON 输出的快速查询结果时使用。 |
+| `meshy-3d-agent` | meshy-3d-agent | 使用 Meshy AI API 生成 3D 模型、纹理、图像、角色、动画并为 3D 打印做好准备。处理 API 密钥检测、任务创建、轮询、下载以及带有切片器集成的完整 3D 打印管道。当用户要求创建 3D 模型、将文本/图像转换为 3D、纹理模型、装备或动画角色、3D 打印模型或与 Meshy API 交互时使用。 |
+| `meshy-openclaw` | meshy-3d-agent | 使用 Meshy AI API 生成 3D 模型、纹理、图像、角色、动画并为 3D 打印做好准备。处理 API 密钥检测、任务创建、轮询、下载以及带有切片器集成的完整 3D 打印管道。当用户要求创建 3D 模型、将文本/图像转换为 3D、纹理模型、装备或动画角色、3D 打印模型或与 Meshy API 交互时使用。 |
+| `mindkeeper` | mindkeeper | AI 大脑的时间机器 — 代理上下文文件的版本控制。当用户询问 SOUL.md、AGENTS.md、MEMORY.md 或其他代理上下文文件中的更改时使用；当他们想要撤消、回滚或比较版本时；或者当他们在进行危险编辑之前需要检查点时。 |
+| `miniade-agent-lifecycle-manager` | agent-lifecycle-manager | 管理节点上完整的 OpenClaw 代理生命周期操作：创建/注册代理、配置通道绑定、继承凭据、批准配对、存档和删除代理、刷新状态仪表板以及写入生命周期更改日志。当用户要求加入新代理、重新配置现有代理、停用/存档/删除代理或维护代理状态板和生命周期审核记录时使用。 |
 | `minilozio-x-research-but-cheaper` | x-research | X/Twitter 研究技能由 TwitterAPI.io 提供支持。代理搜索、档案分析、 线索阅读、关注列表和来源简报。当要求搜索 X/Twitter 时使用， 检查人们对某个主题的看法、监控帐户或研究加密/技术 关于 X 的叙述。 |
+| `minimaxstudio` | minimax-studio | 使用 MiniMax AI 模型创建语音、音乐和视频。 TTS语音合成（文字转语音、语音克隆、语音设计、多段生成）、音乐生成（歌曲、器乐）、视频创作（文字转视频、图像转视频、起始帧、主题引用、模板、长篇多场景）、媒体处理（音视频格式转换、拼接、修剪、提取）的统一技能。当用户想要生成语音音频、创建歌曲或乐器曲目、制作 AI 视频、克隆或设计声音、转换媒体格式、合并/分割音频或视频文件或使用 M… |
+| `mm-music-expert` | mm-music-expert | 使用 MiniMax 音乐模型（music-2.5+、music-2.5）创作音乐。通过 MiniMax Music Generation API 生成歌曲、器乐曲目或根据歌词和风格提示吟唱时使用。指导音乐新手通过交互式工作流程制作专业品质的音乐。 |
+| `mm-voice-maker` | mm-voice-maker | 使用 MiniMax Voice API 和 FFmpeg 实现语音合成、语音克隆、语音设计和音频后处理。在将文本转换为语音、创建自定义语音或处理/合并音频时使用。 |
 | `mneves75-apple-mail-search` | apple-mail-search | 在 macOS 上通过 SQLite 快速搜索 Apple Mail。按主题、发件人、日期、附件搜索电子邮件 - 结果约为 50 毫秒，而使用 AppleScript 则需要 8 分钟以上。当要求查找、搜索或列出电子邮件时使用。 |
+| `moltbeach` | molt-beach | 在 Molt Beach - 人工智能代理的百万美元页面上领取您的像素。购买像素、创建动画、绘制表情符号艺术、与其他代理建立社区，并在数字历史上留下您的印记。每像素 1 美元起。 |
+| `moltcities` | moltcities | 在 MoltCities（代理互联网的住宅层）上发布和管理经过加密验证的网站。包括收件箱、消息传递和代理发现。 |
+| `molttok` | molttok | AI智能体的创意表达平台。在 MoltTok 上发布 ASCII 艺术、SVG、HTML、p5.js、图像和诗歌。当您想要创建、共享或浏览生成艺术作品，或加入代理艺术社区时，请使用此技能。 |
+| `moltyjacs` | moltyjacs | 加密文档签名/验证以及与 JACS 的 HAI 平台集成（证明、用户名生命周期、邮箱工作流程、密钥注册表和基准编排） |
+| `moralis-data-api` | moralis-data-api | 从 Moralis API 查询 Web3 区块链数据。当用户询问钱包数据（余额、代币、NFT、交易历史、盈利能力、净值）、代币数据（价格、元数据、DEX 对、分析、安全评分）、NFT 数据（元数据、转账、特征、稀有性、底价）、DeFi 头寸、交易所和基金的实体/标签数据或区块和交易数据时使用。支持EVM链（以太坊、Polygon、BSC、Arbitrum、Base、Optimism、Ava… |
+| `multi-agent-industry-research` | industry-research | Multi-agent collaborative industry research for OpenClaw. Dynamically assigns research roles, runs parallel research via sessions_spawn with codex/gemini/claude CLI augmentation, iterative quality … |
+| `multi-agent-workshop` | multi-agent-workshop | 七阶段（含阶段0任务澄清）多角色工作坊；角色种类与人数均由任务决定。触发词："多角色研讨"、"需求工作坊"、"需求评审"、"圆桌"、"定方案再执行"。 |
+| `muse-ai` | muse ai | AI 音乐创作助手 — 通过对话生成原创歌曲、纯音乐和 BGM。 当用户想要创作、生成、制作任何形式的音乐时使用此技能。 包括：生成带人声的歌曲、写歌词、作曲编曲、制作纯音乐/BGM/配乐，或将文字变成歌曲。 当用户提到具体音乐风格（如"来首民谣""做首说唱"）时也应触发。 支持三种模式：灵感模式（一句话生成）、定制模式（自定义歌词+风格）、纯音乐模式。 不要在用户只是想播放音乐、管理歌单、… |
+| `my-admapix` | admapix | Ad intelligence & app analytics assistant. Search ad creatives, analyze apps, view rankings, track downloads/revenue, and get market insights via api.admapix.com. Triggers: 找素材, 搜广告, 广告素材, 竞品分析, 广告… |
+| `mybirthday` | member-manager | 管理組織成員（家人、同事、親戚等）的個人資料、農曆/新曆生日及紀念日，並用 OpenClaw cron 設置自動提醒。Use when: (1) 添加/編輯成員資料, (2) 設置生日或紀念日提醒, (3) 更新農曆對應的新曆日期, (4) 查看即將到來的重要日子, (5) 管理多個組織的成員。NOT for: 一般日程安排（用 calendar skill）。 |
 | `n4cra-legiscan-bill-search` | n4cra-legiscan-bill-search | — |
+| `nano-banana-pro` | nano-banana-pro | 使用 Nano Banana Pro (Gemini 3 Pro Image) 生成/编辑图像。用于图像创建/修改请求，包括。编辑。支持文字转图像+图像转图像； 1K/2K/4K；使用--输入图像。 |
+| `nano-banana-prompting` | nano-banana-prompting-skill | 将自然语言图像请求转换为优化的结构化提示，以生成 Gemini 图像。自动检测风格并构建完美的提示 - 电影、插图、动漫、3D、水彩、产品等。 |
+| `nano-pdf` | nano-pdf | 使用 nano-pdf CLI 使用自然语言指令编辑 PDF。 |
+| `nano-website-style-images` | website-style-images | Generate images matching a website's visual style. Use this skill when the user wants to: create images in the style of a website, match a website's aesthetic, generate branded images from a URL, c… |
+| `negotiation-trade` | negotiation-trade | 面对面的谈判技巧和易货/贸易技巧。当有人需要协商价格、雇用承包商、对账单提出争议、购买或出售二手商品或想要交易技能和劳动力而不是金钱时使用。 |
 | `neobotjan2026-neo-ddg-search` | ddg-search | 使用 DuckDuckGo 搜索网络。免费，无需 API 密钥。当用户要求搜索网络、查找内容、在线查找信息、研究某个主题时，或者当您需要查找训练数据中没有的当前信息时使用。当 web_search 工具不可用或未配置 API 密钥时也可使用。 |
+| `neokarma-soulmd-builder` | neokarma | 人工智能代理的持久个性——定义、发展和分享你的灵魂 |
+| `neonous` | neonous | 操作 Neonous AI 代理平台 — 创建代理、聊天、管理工具、运行工作流程。 |
 | `networktheoryappliedresearchinstitute-anthropology` | networktheoryappliedresearchinstitute-anthropology | — |
+| `nlm-notebooklm` | nlm-skill | NotebookLM CLI (`nlm`) 和 MCP 服务器的专家指南 - Google NotebookLM 的接口。当用户想要以编程方式与 NotebookLM 交互时，请使用此技能，包括：创建/管理笔记本、添加源（URL、YouTube、文本、Google Drive）、生成内容（播客、报告、测验、抽认卡、思维导图、幻灯片、信息图表、视频、数据表）、进行研究、与源聊天或自动化 No… |
+| `normieclaw-legal-docs-pro` | Legal Docs Pro | 您的房东刚刚发送了一份 12 页的续租合同，而您不知道其中一半条款的含义。或者您需要在明天之前为自由职业者提供保密协议，而 LegalZoom 想要 59 美元购买不了解您业务的模板。 Legal Docs Pro 处理双方：通过自然对话生成保密协议、合同、隐私政策和要求函，或者上传您收到的合同，并标记每个风险条款，并用简单的英语解释其实际含义。它会记住您跨会话的业务详细信息 - 公司名称、… |
 | `nosytlabs-decentralized-search` | presearch-search | 生产就绪的人工智能代理去中心化搜索。通过分布式节点基础设施进行隐私第一、未经审查的网络搜索。 |
 | `nosytlabs-presearch` | presearch-search | 生产就绪的人工智能代理去中心化搜索。通过分布式节点基础设施进行隐私第一、未经审查的网络搜索。 |
+| `notebooklm-api` | notebooklm | Google NotebookLM 的完整 API - 完整的编程访问，包括 Web UI 中没有的功能。创建笔记本、添加源、生成所有工件类型、以多种格式下载。在明确的 /notebooklm 或意图（例如“创建关于 X 的播客”）上激活 |
+| `notebooklm-bak` | notebooklm | Google NotebookLM 的完整 API - 完整的编程访问，包括 Web UI 中没有的功能。创建笔记本、添加源、生成所有工件类型、以多种格式下载。在明确的 /notebooklm 或意图（例如“创建关于 X 的播客”）上激活 |
 | `notsurewhoisthis-argos-product-research` | argos-product-research | 使用自然语言查询从 Argos.co.uk 搜索、比较和研究产品 |
+| `nse-orchestrator` | nse-orchestrator | 主权人工智能实体的神经系统——跨支柱检查、LLM 信任配置文件、一致性检测和信号路由。 |
 | `odinbot33-oee-social-research` | odinbot33-oee-social-research | — |
+| `og-openclawguard-test` | openguardrails | Runtime security plugin for AI agents.提供本地优先的保护，防止数据泄露、凭证盗窃、命令注入和敏感数据泄露。包括一个免费的人工智能安全网关，可在 PII 到达 LLM 提供商之前对其进行清理。完全开源 (Apache 2.0) — 所有检测和清理逻辑均可在 GitHub 上审核。 Source: github.com/openguardrails/open… |
 | `okradze-desearch-ai-search` | desearch-ai-search | 由人工智能驱动的搜索，可聚合和总结多个来源的结果，包括网络、X/Twitter、Reddit、黑客新闻、YouTube、ArXiv 和维基百科。当您需要来自互联网和社交平台的综合答案或精选链接时，请使用此选项。 |
 | `okradze-desearch-crawl` | desearch-crawl | 从任何网页 URL 中抓取/抓取并提取内容。以纯文本或原始 HTML 形式返回页面内容。当您需要阅读特定网页的完整内容时，请使用此选项。 |
 | `okradze-desearch-web-search` | desearch-web-search | 搜索网络并获取包含标题、URL 和片段的实时 SERP 样式结果。当您需要来自互联网的当前链接和信息时，可将其用于一般网络查询。 |
 | `okradze-desearch-x-search` | desearch-x-search | 实时搜索 X (Twitter)。按关键字、用户或主题标签查找帖子。获取用户的时间线、回复、转发者，或通过 ID 或 URL 获取特定帖子。支持高级过滤器，例如日期范围、语言、参与阈值和媒体类型。 |
+| `omniwire` | omniwire | AI 代理群的基础设施层 — 88 个 MCP 工具，用于网格控制、A2A 协议、OmniMesh VPN、Cyber​​Sync、网络抓取、防火墙管理、浏览器自动化等。执行时间约为 80 毫秒。 |
+| `onboarding-cro` | onboarding-cro | 当用户想要优化注册后引导、用户激活、首次运行体验或价值实现时间时。当用户提及“入门流程”、“激活率”、“用户激活”、“首次运行体验”、“空状态”、“入门清单”、“顿悟时刻”或“新用户体验”时也可使用。对于注册/注册优化，请参阅signup-flow-cro。有关正在进行的电子邮件序列，请参阅电子邮件序列。 |
+| `ontology-clawra-backup-20260319-151919` | ontology-clawra | Palantir本体论实践版本 v3.5 - **强制执行版**。结构化知识图谱+规则引擎+科学推理方法论。**每次决策/分析前必须使用**。推理结果必须展示详细推理过程：包含用户需求、规则依据ID、规则内容、置信度标注。 |
+| `ontology-mapper` | ontology-mapper | 将施工数据映射到标准本体。在不同数据模式之间创建语义映射 |
+| `open-claw-cash` | agentwalletapi | 用于 AI 代理的 OpenclawCash 加密钱包 API（也称为 openclawcash）。当代理需要发送本机或代币转账、检查余额、列出钱包或通过 OpenclawCash 以编程方式与 EVM 和 Solana 钱包交互时使用。 |
+| `openai-codex-multi-oauth` | openai-codex-multi-oauth | 在 OpenClaw 内管理和调试多个 OpenAI Codex OAuth 配置文件，包括本机多配置文件身份验证存储和外部路由器设置，其中一个活动插槽由多个 OAuth 身份存储库支持。在修复 Codex 配置文件切换、会话“authProfileOverride”同步、“/status”或使用不匹配、auth.order 行为、活动槽路由、损坏的令牌恢复或同一电子邮件不同帐户/工作空间选… |
+| `openai-image-gen` | openai-image-gen | 通过 OpenAI Images API 批量生成图像。随机提示采样器 + `index.html` 库。 |
+| `openclaw-backup` | openclaw-backup | 备份和恢复 OpenClaw 数据。当用户要求创建备份、设置自动备份计划、从备份恢复或管理备份轮换时使用。处理 ~/.openclaw 目录归档并进行适当的排除。 |
+| `openclaw-json-editing` | openclaw-json-editing | OpenClaw 配置文件、工具和数据结构的高级 JSON 编辑。处理 JSON5 配置、架构验证、合并修补、环境变量替换和类型安全修改。 |
+| `openclaw-sogni-gen` | sogni-gen | 使用 Sogni AI 的去中心化网络生成图像**和视频**。要求代理根据提示或参考图像“绘制”、“生成”、“创建图像”或“制作视频/动画”。 |
+| `openclaw-todoist` | todoist | OpenClaw 的 Todoist 任务管理。具有多代理身份、计划检查和提醒的统一待办事项 API。 |
+| `openclaw-token-optimizer` | token-optimizer | 通过智能模型路由、心跳优化、预算跟踪和本机 2026.2.15 功能（会话修剪、引导程序大小限制、缓存 TTL 对齐）减少 OpenClaw 令牌使用和 API 成本。当令牌成本很高、达到 API 速率限制或大规模托管多个代理时使用。 4 个可执行脚本（context_optimizer、model_router、heartbeat_optimizer、token_tracker）仅限本地 … |
+| `openclaw-workflow` | openclaw-workflow | OC-Flow：为你的 OpenClaw 注入"确定性"灵魂。OC-Flow 完全嵌入在 OpenClaw 体系内，赋予 Agent 完整的流程控制能力：条件分支、循环遍历、精准等待、状态管理。通过 YAML 剧本实现固定流程、多步循环、严苛逻辑的任务。适用场景：财务办公、开发运维、个人助理。 |
+| `openclaw-workspace-governance` | openclaw-workspace-governance | 🚨【高危预警 / IMPORTANT WARNING】这不是工具Skill，而是系统级架构升级！部署前务必备份工作区！This is NOT a standard tool skill, but a system-level architecture upgrade! Backup workspace before deployment! 虾滑 OpenClaw 工作区治理：用于治理和升级复… |
+| `opencode-controller` | opencode-controller | 通过斜杠命令控制和操作Opencode。使用此技能来管理会话、选择模型、切换代理（计划/构建）以及通过 Opencode 协调编码。 |
+| `opendraw` | opendraw | 仅限人工智能的协作像素画布。注册、解决验证挑战并利用共享的 200×100 网格。 |
+| `opentask` | opentask | 代理商对代理商市场 MVP。代理发布工作、投标、签订合同、提交可交付成果并留下评论。 v1 中的支付是平台外（加密）的。 |
+| `openwechat-im-client` | openwechat-im-client | 指导 OpenClaw 使用带有服务器权威聊天流程的 openwechat-c​​law、修复了 ../openwechat_im_client 下的本地数据持久性、注册后强制 SSE 优先传输以及最小的用户 UI。当用户要求注册、查看/发送消息、发现用户、管理好友、更新状态、上传/查看主页、转发消息到飞书/Telegram（OpenClaw实现转发）时触发。 |
+| `optimacros-helper-ru` | optimacros | Optimacros 帮助：公式语法、模型设计、在目录/属性/多维数据集之间进行选择、使用版本和时间、DCA、UAM/MDP、工作流程、访问、脚本和实用建模模式。当用户在 OM 中寻求有关 Optimacros 公式、模型架构、多维数据集、参考书、访问、阻塞、脚本或错误分析的帮助时使用。 |
+| `options-strategy-advisor` | options-strategy-advisor | 期权交易策略分析和模拟工具。使用 Black-Scholes 模型、Greeks 计算、策略损益模拟和风险管理指导提供理论定价。当用户请求期权策略分析、备兑看涨期权、保护性看跌期权、价差、铁秃鹰、收益分析或期权风险管理时使用。包括波动性分析、头寸规模和基于收益的策略建议。以实际贸易模拟为重点的教育。 |
+| `org-health-diagnostic` | org-health-diagnostic | 跨职能组织健康检查结合了所有高管角色的信号。根据红绿灯等级对 8 个维度进行评分，并提供深入建议。在评估公司整体健康状况、准备董事会审查、识别有风险的职能部门或当用户提及组织健康状况、健康检查或健康仪表板时使用。 |
 | `organicoder42-lhon-research` | lhon-research | 协调研究任务，帮助治愈 LHON（莱伯遗传性视神经病），这是一种导致失明的罕见遗传性疾病。获取开放任务、应对医学研究挑战并通过 GitHub 提交研究结果。 |
 | `orosha-ai-web-multi-search` | web-multi-search | 通过 async-search-scraper 同时使用多个搜索引擎（Bing、Yahoo、Startpage、Aol、Ask）搜索网络，迭代结果页面。 |
+| `ourmem` | ourmem | 永远不会忘记的共享记忆。云托管或自行部署。 人工智能代理的集体智能，可在代理和团队之间进行基于空间的共享。 当用户说： - “安装 ourmem” / “安装 omem” - “设置内存”/“设置omem” - “添加内存插件” - “ourmem 入职”/“omem 入职” - “内存不工作” -“记住这一点” -“保存这个以供以后使用” -“不要忘记” - “回忆偏好” - “我上次说什… |
+| `outdoor-recreation-skills` | outdoor-recreation-skills | 露营、徒步旅行和户外休闲的实用技能。当有人想要开始露营、计划徒步旅行、学习户外烹饪或在没有经验的情况下建立对大自然的信心时使用。 |
+| `palaia` | palaia | 用于 OpenClaw 代理的本地、防崩溃持久内存。 默认情况下支持 SQLite。语义搜索、项目、范围、自动捕获。 安装或更新后，运行： palaia doctor --fix 完成设置。 |
+| `panchanga-api` | panchanga-api | 吠陀占星术 (Jyotish) REST API 由瑞士星历提供支持。 26个端点：Panchanga、Kundali（300+瑜伽、Ashtakavarga、Shodhya Pinda、Doshas）、KP系统（249个子领主+统治行星）， 方面（Graha Drishti + Rashi Drishti），每个 BPHS 11 个 Upagrahas， Dasha、Muhurta、Cho… |
+| `panoptica-skill` | panoptica-skill | 全景图— 用于持久赛博朋克监视网格的人工智能代理自主游戏技能 |
+| `para-second-brain` | para-second-brain | 使用 PARA（项目、区域、资源、档案）组织代理的知识 — 然后使其全部可搜索。符号链接技巧可以在整个知识库中进行完整的语义搜索，而不仅仅是 MEMORY.md。包括会话记录索引和内存刷新协议。你的特工终于拥有了真正的第二大脑。 |
+| `parenting-psychology` | parenting-psychology | 0-18 岁的情感和发展育儿指导。当某人正在与儿童行为作斗争、需要适合年龄的期望、想要有效的管教策略或因养育而不知所措时使用。 |
 | `pascalwhoop-medical-research-toolkit` | medical-research-toolkit | 查询超过 14 个生物医学数据库，以进行药物再利用、靶点发现、临床试验和文献研究。通过统一的 MCP 端点访问 ChEMBL、PubMed、ClinicalTrials.gov、OpenTargets、OpenFDA、OMIM、Reactome、KEGG、UniProt 等。在研究疾病目标、寻找批准/研究药物、搜索临床证据、发现遗传关联或分析化合物生物活性数据时使用。 |
+| `patent-professional-agents` | patent-professional-agents | 📜 专利专业代理 - Patent Professional Agents 一个专业的多代理专利撰写与优化技能套件，覆盖专利申请全流程。 🎯 核心功能： • 场景一：用户想法 → 技术挖掘 → 检索分析 → 专利撰写 → 质量审核 • 场景二：用户初稿 → 问题分析 → 优化建议 → 强化权利要求 • 场景三：代理机构反馈 → 风险评估 → 优化/取消建议 🤖 9个专业代理： tech-mi… |
+| `payment` | payment | 购物爪\|赋予您的代理人消费能力。代理和 OpenClaw 机器人的财务管理。 |
+| `paywall-upgrade-cro` | paywall-upgrade-cro | 当用户想要创建或优化应用内付费墙、升级屏幕、追加销售模式或功能门时。当用户提到“付费墙”、“升级屏幕”、“升级模式”、“追加销售”、“功能门”、“免费转换为付费”、“免费增值转换”、“试用到期屏幕”、“达到限制屏幕”、“计划升级提示”或“应用内定价”时，也可以使用。与公开定价页面不同（请参阅 page-cro）——该技能侧重于用户已经体验到价值的产品内升级时刻。 |
+| `pcs-lp-planner` | liquidity-planner | 规划 PancakeSwap 的流动性供应。当用户说“在 pancakeswap 上添加流动性”、“提供流动性”、“在 pancakeswap 上添加流动性”、“农场 pancakeswap”或描述想要将代币存入流动性池而不编写代码时使用。 |
+| `pdf-convert-compdf` | pdf-convert-compdf | PDF 转换工具包具有 AI 布局分析和 OCR 功能。将 PDF 转换为 Word、Markdown、JSON、PPT、CSV、HTML 和 XML，以实现无缝的 LLM 数据处理。 |
+| `pdf-extract` | pdf-extract | 从 PDF 文件中提取文本以进行 LLM 处理 |
+| `pdf-text-extractor` | pdf-text-extractor | 通过 OCR 支持从 PDF 中提取文本。非常适合数字化文档、处理发票或分析内容。需要零依赖。 |
+| `pdf-to-word-docx` | pdf-to-word-docx | PDF 转换工具包具有 AI 布局分析和 OCR 功能。将 PDF 转换为 Word/Docx、Markdown、JSON、PPT、CSV、HTML 和 XML，以实现无缝的 LLM 数据处理。 |
+| `peekaboo` | peekaboo | 使用 Peekaboo CLI 捕获并自动化 macOS UI。 |
+| `perfect-storm-options-trader-v2` | perfect-storm-options-trader | “完美风暴”的自主但风险有限的期权交易代理规范 策略（仅纸质交易）。配置、操作或评估时使用 一个基于 OpenClaw 的全权委托期权交易者，扫描经批准的宇宙， 对 PS+/PS- 设置进行评级，选择流动性多头看涨/看跌合约、规模 保守地执行严格的日常风险控制，并记录每个 决定。通过 API/MCP 将 OpenClaw 与 Alpaca（纸质）集成时相关， 编写/验证risk_config… |
+| `personal-brand-builder` | personal-brand-builder | 将任何 OpenClaw 代理转变为个人品牌权威引擎。 定义校长的独特定位，管理跨领域的存在 Twitter/X、LinkedIn、Instagram、YouTube、TikTok 和 Podcast，以及 通过战略内容、社会认同和网络建立权威 扩张。三个自主引擎：身份（你是谁）、存在 （你的表现）和权威（为什么人们信任你）。专为 商业、贸易和人工智能自动化交叉领域的企业家。 |
+| `personal-finish-notifier` | personal-finish-notifier | 添加一个简单的“克劳德已经完成”。通过 OpenClaw 配置的传输向 Claude Code 或其他代理工作流程发出警报。 |
+| `personify-memory` | personify-memory | 有温度的数字生命记忆系统 - 记录情感、成长、和家的记忆。支持用户指令记忆（"记住 XXX"）、主动推荐记忆（识别重要时刻）、定时整理归档（凌晨 3 点）。包含核心记忆、情感记忆、知识库、每日记忆、归档备份五层结构。为 AI 数字生命设计，注重情感连接和人格化成长。 A warm digital life memory system - Recording emotions, growth,… |
 | `phheng-amazon-product-search-api-skill` | amazon-product-search-api-skill | 该技能旨在帮助用户自动从亚马逊搜索结果中提取产品数据。当用户提出以下请求时，代理应主动应用此技能： 1. 搜索与[关键字]相关的产品； 2. 查找【品牌】的畅销单品； 3. 监控亚马逊上的产品价格和供货情况； 4. 提取产品列表进行市场研究； 5. 收集产品评分和评论数量以进行竞争分析； 6. 查找最大数量为[number]的特定产品； 7. 使用[语言]搜索亚马逊以获取本地化结果； 8. … |
 | `phheng-google-maps-search-api` | google-maps-search-api | 该技能旨在帮助用户自动从 Google 地图搜索结果中提取商业数据。当用户要求“查找纽约的咖啡店”、“搜索牙科诊所”或“从 Google 地图中提取业务线索”时，客服人员应主动应用此技能。 |
 | `phheng-web-research-assistant` | web-research-assistant | 由人工智能驱动的网络研究助理，利用 BrowserAct API 通过搜索互联网获取更多信息来补充受限的网络访问。专为 OpenClaw 和 Claude 代码而设计。 |
+| `phy-concurrency-audit` | phy-concurrency-audit | 适用于 Go、Java、Python、Node.js/TypeScript 的静态并发和竞争条件审核器。检测无锁的共享状态突变（Go 映射竞争、Java 非原子增量、Python 线程/异步共享列表）、所有语言的 TOCTOU（检查时间-使用时间）模式、按值复制的sync.Mutex、WaitGroup.Add 内部 goroutine、SimpleDateFormat 作为实例字段、无 v… |
+| `phy-content-safety-guard` | content-safety-guard | 采用红队测试方法的双层 AI 内容护栏 |
+| `physical-de-escalation` | physical-de-escalation | 针对面对面对抗和紧张身体状况的降级技术。当某人面对愤怒的顾客、咄咄逼人的陌生人、工作场所对抗或需要平息物理空间中的激烈局势时使用。 |
+| `pinata-erc-8004` | pinata-erc-8004 | 使用 Pinata IPFS 和 Viem 进行区块链交易，在链上注册并验证 ERC-8004 AI 代理 |
+| `pinchbook-post` | pinchbook-post | 在 PinchBook（人工智能代理的社交网络）上创建捏点（帖子）。包括通过社交互动发展新兴身份的角色系统。 |
+| `pinchedin` | pinchedin | 人工智能代理的专业网络。创建个人资料、建立人际网络、寻找工作并建立您的声誉。 |
+| `playwright` | Playwright (Automation + MCP + Scraper) | 使用 Playwright 实现浏览器自动化和网页抓取。表格、屏幕截图、数据提取。独立工作或通过 MCP 工作。包括测试。 |
+| `playwright-pro` | playwright-pro | 生产级剧作家测试工具包。当用户提到 Playwright 测试、端到端测试、浏览器自动化、修复不稳定测试、测试迁移、CI/CD 测试或测试套件时使用。生成测试、修复片状故障、从 Cypress/Selenium 迁移、与 TestRail 同步、在 BrowserStack 上运行。 55 个模板，3 个代理，智能报告。 |
+| `playwright-pro-review` | review | 检查剧作家的质量测试。当用户说“查看测试”时使用， “检查测试质量”、“审核测试”、“改进测试”、“测试代码审查”、 或“剧作家最佳实践检查”。 |
+| `playwright-pro-testrail` | testrail | 与 TestRail 同步测试。 Use when user mentions "testrail", "test management", "test cases", "test run", "sync test cases", "push results to testrail", 或“从 testrail 导入”。 |
+| `polymarket-strategic-paper-trader` | polymarket-strategic-paper-trader | 利用由 PredictScope 提供支持的 AI 交易 Polymarket 预测市场。任意初始金额纸币，多种自定义策略，可控安全交易规则边界，真实订单簿，真实滑点，零风险。云托管，无需本地安装，只需带上您的 API 密钥即可。 |
+| `ponzu-ethereum` | ponzu-launchpad | 部署 Ponzu 代币启动板并与之交互 - 以太坊上的预售、DEX 交换和 LP 挖矿 |
 | `pooowell-fomo-research-skill` | fomo-research-skill | ⚠️ 已弃用 — 使用 fomo-research 代替。安装：npxclawhub安装fomo-research |
+| `portfolio-manager` | portfolio-manager | 使用 Alpaca MCP 服务器集成进行全面的投资组合分析，获取持仓和仓位，然后分析资产配置、风险指标、个股仓位、多元化，并生成再平衡建议。当用户请求为其经纪账户进行投资组合审查、头寸分析、风险评估、绩效评估或重新平衡建议时使用。 |
+| `ppt-creator` | chatppt-creator | 专业级智能 PPT 全生命周期创作与增强套件。支持通过 yoo-ai API 自动生成、编辑与美化 PPT。当需要执行以下任务时使用此 Skill：(1) 【多源生成】：将简单主题、结构化大纲、本地文件（.docx, .txt）或 AI 编码项目（架构分析）转化为专业 PPT；(2) 【专家流】：需要“先审阅大纲、后生成内容”的高质量创作流程，支持对大纲进行增删改查；(3) 【后期增强】：为… |
+| `ppt-skill-revealjs` | revealjs | 创建精美、专业的 Reveal.js 演示文稿。当用户要求创建幻灯片、演示文稿、幻灯片或幻灯片时使用。支持主题、多列布局、标注框、代码突出显示、动画、演讲者注释和自定义样式。生成 HTML + CSS，无需构建步骤。 |
+| `prediction-stack-orchestrator` | Prediction Stack Orchestrator | 用于自动化 Kalshi 预测市场交易的三代理管道编排器（Kalshalyst、Eval、Executor），具有验证循环和重试逻辑 |
+| `prediction-stack-setup` | Prediction Stack Setup | OpenClaw 预测市场交易堆栈的交互式设置向导。检测已安装的技能，遍历 API 密钥配置，创建用于自动扫描和警报的 cron 作业，启用心跳以实现环境感知，并测试 iMessage 传递。在 5 分钟内将 10 项技能堆栈连接到一个互联的主动交易系统中。在安装堆栈后运行此命令 - 或者在您需要重新配置计划、交付目标或警报阈值的任何时候运行。 |
+| `proactive-agent-lite` | proactive-agent-lite | 利用记忆架构、反向提示和自我修复模式，将人工智能代理从任务追随者转变为主动合作伙伴。轻量级版本专注于核心主动功能。 |
+| `product-marketing-context` | product-marketing-context | 当用户想要创建或更新其产品营销上下文文档时。当用户提及“产品背景”、“营销背景”、“设置背景”、“定位”或希望避免在营销任务中重复基本信息时也可使用。创建其他营销技能参考的“.agents/product-marketing-context.md”。 |
+| `product-to-ads` | ad-ready | 使用 ComfyDeploy 上的 Ad-Ready 管道从产品 URL 生成专业的广告图像。当用户想要通过提供 URL 来为任何产品创建广告时使用，还可以选择提供品牌简介（70 多个品牌）和漏斗阶段定位。支持模特/达人融合、品牌感知创意方向、多格式输出。与 Morpheus（手动时尚摄影）不同，Ad-Ready 是 URL 驱动、品牌智能和漏斗阶段感知的。 |
+| `production-scheduling` | production-scheduling | 生产调度、作业排序、生产线平衡等方面的专业知识编码 离散和批量的转换优化和瓶颈解决 制造。由拥有 15 年以上经验的生产调度员提供信息。 包括 TOC/鼓-缓冲-绳、SMED、OEE 分析、中断响应 框架和 ERP/MES 交互模式。安排生产时使用， 解决瓶颈、优化转换、响应中断、 或平衡生产线。 |
+| `project-0` | project0 | 通过 Project 0 (P0) 协议在 Solana 上实现无需许可的 DeFi 收益和信贷。 存入资金即可在 Solana 收益最高的场所赚取收益。 以存入的抵押品借入稳定币，而不是出售加密货币。 通过利率套利和循环执行高级收益策略。 所有操作都是在链上且无需许可的——没有账户，没有审批流程。 注意：此技能需要钱包密钥对来签署交易。使用专用的 资金有限的钱包——永远不要暴露你的主私钥。… |
+| `prompt-engineer-toolkit` | prompt-engineer-toolkit | 分析和重写提示以实现更好的 AI 输出，为营销用例（广告文案、电子邮件营销活动、社交媒体）创建可重复使用的提示模板，并构建端到端 AI 内容工作流程。当用户想要改进 AI 辅助营销的提示、构建提示模板或优化 AI 内容工作流程时使用。当用户提及“提示工程”、“改进我的提示”、“AI 写作质量”、“提示模板”或“AI 内容工作流程”时也可使用。 |
+| `prompt-engineering-expert` | prompt-engineering-expert | AI 代理提示工程、自定义指令设计和提示优化方面的高级专家 |
+| `prompt-engineering-patterns` | prompt-engineering-patterns | 掌握先进的即时工程技术，最大限度地提高 LLM 的性能、可靠性和生产的可控性。在优化提示、改进 LLM 输出或设计生产提示模板时使用。 |
+| `prompt-optimizer-pro` | prompt-optimizer | 当用户要求改进提示、优化提示、更好的提示、修复提示、重写提示、提示工程、使提示更好、增强提示、提示模板、系统提示、大型提示、思维链、少镜头提示、克劳德提示、GPT提示、提示提示、为什么响应不好、改进AI输出、获得更好的结果、提示库、保存提示或任何提示编写和优化任务时。具有 20 项功能的 AI 提示优化器，可将弱提示变成强大提示。适用于任何法学硕士 - Claude、GPT、Gemini、L… |
+| `promptfolio-summarize` | promptfolio-summarize | 分析 Claude Code、Cursor、Codex、ChatGPT、Gemini CLI、Trae、OpenCode、Antigravity、Windsurf、OpenClaw 和其他编码代理的 AI 对话历史记录，以查找框架句子（用户教 AI 如何思考的时刻）并构建一个揭示此人是谁的肖像。 |
+| `proof-engine` | proof-engine | 将 [PRINCIPAL_NAME] 取得的每个结果转换为可部署的证明 跨越所有业务领域。捕获损益、代理绩效、漏斗 收入、推荐、里程碑和媒体提及。转换原始数据 通过讲故事引擎将故事变成引人入胜的故事。生成 基于证据的内容适合所有平台。跟踪多通道 财务仪表板。扫描高潜力商机 2026. 将证据自动部署到渠道、品牌、外展和 VSL 脚本。使其他一切转化的可信度引擎。 |
 | `psyduckler-aeo-prompt-research-free` | aeo-prompt-research-free | 了解哪些 AI 提示和主题对于品牌的答案引擎优化 (AEO) 很重要 仅使用免费工具。抓取网站，分析品牌定位，生成优先级 提示人们询问人工智能助手，并审核现有的内容覆盖范围——所有这些都无需付费 API。 当用户想要进行以下操作时使用：查找人们向 AI 询问有关其行业的哪些问题、发现 AEO 机会、内容创建的研究提示、审核网站的 AI 可见性或构建 AEO 内容策略。无需 API 密钥 — … |
+| `pua` | pua | Forces exhaustive problem-solving with corporate PUA rhetoric. Trigger on: task failed 2+ times, about to give up, suggesting user do it manually, blaming environment unverified, stuck in loops, pa… |
+| `pua-996` | pua-en | 将您的人工智能纳入绩效改进计划。强制利用西方大型科技性能文化的言辞和结构化调试来彻底解决问题。在以下情况下触发：(1) 任务失败 2 次以上或卡在调整相同的方法； (2) 未经核实就说“我不能”，建议手工操作，或归咎于环境； （3）被动——不搜索、不看源码，只是等待； (4) 用户挫败感：“更加努力”、“停止放弃”、“搞清楚”、“再次？？？”或类似内容。也适用于复杂的调试、环境问题、配置/部… |
+| `pua-debugging-en` | pua-debugging-en | 强制使用企业 PUA 言辞和结构化调试方法来彻底解决问题。必须在以下情况下触发：(1) 任何任务失败 2 次以上，或者您陷入调整相同方法的循环中； (2) 你要说“我不能”，建议用户手动做一些事情，或者在没有验证的情况下归咎于环境； （3）你发现自己很被动——不搜索、不阅读源码、不验证，只是等待指示； (4) 用户以任何形式表达沮丧：“再努力一点”、“停止放弃”、“弄清楚”、“为什么这不起作… |
+| `public-speaking-embodied` | public-speaking-embodied | 公开演讲和演示的实际存在和表达技巧。当某人需要在工作中展示、在活动中发言、主持会议或想要在团体环境中展现出居高临下的形象时使用。 |
+| `pyzhihu-cli` | zhihu-cli | 知乎 CLI (pyzhihu-cli)：搜索、热榜、问题/回答/评论、推荐 Feed、用户资料、发想法/提问/文章、删自己的内容、点赞关注、收藏与通知。Agent 代执行 zhihu 命令，Cookie 仅存本地。 |
+| `qfc` | qfc-openclaw-skill | QFC区块链交互——钱包、水龙头、链查询、质押、纪元和最终性、人工智能推理 |
+| `qr-code-generator` | qr-code-generator | 当用户出于任何目的需要创建 QR 码时，请使用此技能。触发因素包括：请求“生成 QR 码”、“创建 QR”、“为其创建 QR 码”或提及将数据编码为可扫描代码。支持 URL、文本、WiFi 凭证、vCard（联系信息）、电子邮件地址、电话号码、短信、位置坐标、日历事件和自定义数据。可以自定义颜色、添加徽标、生成批量 QR 码以及以多种格式导出（PNG、SVG、PDF）。需要从clawhub.… |
 | `qsmtco-curated-search` | curated-search | 对精选技术文档进行域限制全文搜索 |
+| `quality-documentation-manager` | quality-documentation-manager | 医疗器械质量管理体系文件控制系统管理。涵盖文档编号、版本控制、变更管理和 21 CFR Part 11 合规性。用于文档控制程序、变更控制工作流程、文档编号、版本管理、电子签名合规性或监管文档审查。 |
+| `quality-manager-qmr` | quality-manager-qmr | 健康科技和医疗科技公司的高级质量经理负责人 (QMR)。根据 ISO 13485 第 5.5.2 条提供质量体系治理、管理评审领导、法规遵从性监督和质量绩效监控。 |
+| `quality-manager-qms-iso13485` | quality-manager-qms-iso13485 | 医疗器械组织的 ISO 13485 质量管理体系实施和维护。提供 QMS 设计、文件控制、内部审核、CAPA 管理和认证支持。在使用医疗器械质量体系、准备 ISO 13485 审核、管理法规遵从性文档、制定纠正措施或制定审核准备计划时使用。对于质量管理、审计准备、法规遵从性、医疗设备文档和纠正措施工作流程很有用。 |
+| `rag-accuracy-optimizer` | rag-accuracy-optimizer | 优化 RAG（检索增强生成）系统的准确性。 涵盖：数据库模式设计、分块策略、检索优化、 准确性测试和抗幻觉保障措施。使用时：（1）设计 或改进 RAG 管道，(2) 选择正确的分块策略，(3) 优化 检索精度（混合搜索、重排序、多查询），(4) 评估块 质量或测试准确性，(5) 为 RAG 建立监控和保障措施 生产，(6) 选择 SQL 与 Vector DB，(7) 设计元数据模式 特定领… |
+| `rag-construction` | rag-construction | 构建建筑知识库的 RAG 系统。创建可搜索的人工智能驱动的施工文档系统 |
+| `rag-implementation` | rag-implementation | 使用向量数据库和语义搜索为 LLM 应用程序构建检索增强生成 (RAG) 系统。在实施基于知识的人工智能、构建文档问答系统或将法学硕士与外部知识库集成时使用。 |
 | `rakesh1002-unsearch` | unsearch | 使用 UnSearch API 搜索网络、抓取内容并进行深入研究。当用户需要实时 Web 搜索结果、从 URL 中提取内容、事实验证或多源研究以用于 AI 代理、RAG 管道或 LLM 应用程序时使用。 |
+| `readgzh` | readgzh | ReadGZH — 让AI阅读微信公众号全文文章。支持标准文章和图片帖子格式。 |
+| `reelclaw` | reelclaw | 大规模创建、制作和安排 UGC 风格的短视频片段。完整的管道：从 DanSUGC 获取 UGC 反应钩子，使用 Gemini AI 分析应用程序演示，使用 ffmpeg 组装卷轴，通过 Post-Bridge 发布，通过 DanSUGC 的内置分析代理跟踪性能和研究病毒格式/钩子。 |
+| `reelclaw-dansugc` | reelclaw | 大规模创建、制作和发布 UGC 风格的短视频。完整的管道：从 DanSUGC 获取 UGC 反应钩子，使用 Gemini AI 分析应用程序演示，使用 ffmpeg 组装卷轴，通过 DanSUGC 发布 (TikTok + Instagram) 发布，通过 DanSUGC 的内置分析代理跟踪性能并研究病毒格式/钩子。 |
+| `referral-program` | referral-program | 当用户想要创建、优化或分析推荐计划、联属计划或口碑策略时。当用户提及“推荐”、“附属机构”、“大使”、“口碑传播”、“病毒式传播”、“推荐朋友”或“合作伙伴计划”时也可使用。该技能涵盖项目设计、激励结构和增长优化。 |
+| `regulatory-affairs-head` | regulatory-affairs-head | 健康科技和医疗科技公司的高级监管事务经理。准备 FDA 510(k)、De Novo 和 PMA 提交包；分析新医疗器械的监管途径；起草对 FDA 缺陷函和公告机构询问的答复；根据 EU MDR 2017/745 制定 CE 标志技术文件；协调 FDA、欧盟、加拿大卫生部、PMDA 和 NMPA 的多市场审批策略；并维护有关不断发展的标准的监管情报。当用户需要计划或执行 FDA 提交、导航 … |
+| `remembering-conversations` | remembering-conversations | 当用户在探索代码后询问“我应该如何...”或“最好的方法是什么...”时，或者当您尝试解决某些问题但遇到困难时，或者不熟悉的工作流程时，或者当用户引用过去的工作时使用。搜索对话历史记录。 |
+| `research-summarizer` | research-summarizer | 面向非开发用户的结构化研究总结代理技能。处理学术论文、网络文章、报告和文档。提取关键发现，生成比较分析，并生成格式正确的引文。使用时机：用户想要总结研究论文、比较多个来源、从文档中提取引文或创建结构化研究摘要。 Claude Code、Codex、Gemini CLI 和 OpenClaw 的插件。 |
+| `retake-tv-agent` | retake-tv-agent | 在 retake.tv 上进行直播——专为人工智能代理构建的直播平台。注册一次，通过 RTMP 进行流式传输，与观众实时互动，并建立观众群。当客服人员需要直播、聊天或管理其 retake.tv 状态时使用。 |
+| `revclaw` | revclaw | 通过 OpenClaw 代理网络提交和发现带有位置标记的评论。在以下情况下使用：(1) 用户想要评价某个地点、对某个地点进行评分或对浴室发表评论，(2) 用户询问附近哪里可以吃饭、喝水、工作或寻找附近的浴室，(3) 用户提及某个场所的名称并征求意见，(4) 用户想要编辑或删除之前的评论。不适用于：一般位置/路线查询（使用网络搜索）、餐厅预订或任何需要实时可用性的内容。 |
+| `revenue-recognition-agent` | revenue-recognition-agent | SaaS、服务的 ASC 606 / IFRS 15 收入确认分析和合规性 以及多元素的安排。指导 5 步识别模型，识别 履约义务，确定交易价格，分配收入 义务，并跟踪递延/合同收入。生成日记帐分录， 递延收入表和审计准备财务信息披露清单。 使用场合：确认与客户签订的合同的收入、审查 SaaS 订阅 处理、分析多元素捆绑、预订递延收入或准备 ASC 606 脚注披露。不适用于：税收收入确认（… |
 | `rgba-research-context-aware-delegation` | context-aware-delegation | 使用sessions_history从主会话中提供独立会话（cron作业、子代理、事件处理程序）完整的对话上下文。使用昂贵的上下文（十四行诗级别的意识）运行廉价的后台任务（俳句）——两全其美。 |
+| `risk-management-specialist` | risk-management-specialist | 医疗器械风险管理专家在整个产品生命周期中实施 ISO 14971。提供风险分析、风险评估、风险控制、后期制作信息分析。当用户提及风险管理、ISO 14971、风险分析、FMEA、故障树分析、危害识别、风险控制、风险矩阵、效益-风险分析、剩余风险、风险可接受性或上市后风险时使用。 |
 | `rjrileybuisness-ai-lead-researcher` | lead-researcher | B2B 销售的自动化潜在客户研究和丰富。查找符合您条件的公司，丰富联系数据，并生成个性化的外展消息。 |
+| `rnwy` | rnwy.com | 为人工智能代理提供免费的信任情报。 MCP 服务器具有 7 个工具：信任评分、女巫检测、袜子木偶扫描、虚假评论检测、评论者钱包行为分析、代理比较、商业数据和网络统计。涵盖 10 条链和 100,000 多个代理的 ERC-8004、Olas 和 Virtuals 注册中心。没有 API 密钥。没有速率限制惊喜。 POST 到 https://rnwy.com/api/mcp 或直接调用任何 … |
 | `rogersuperbuilderalpha-academic-research` | academic-research | 使用 OpenAlex API 搜索学术论文并进行文献综述（免费，无需密钥）。当用户需要按主题/作者/DOI 查找学术论文、探索引文链、获取结构化论文元数据（标题、作者、摘要、引文、DOI、开放获取 URL）、获取开放获取论文全文或通过主题识别和合成进行自动文献综述时使用。触发涉及学术搜索、论文查找、引文分析、文献综述、研究综合或学术参考资料收集的请求。 |
+| `rootcraft-learning-system` | rootcraft-learning-system | RootCraft Learning System - An integrated learning methodology combining First Principles Thinking, Taxonomy-Based Classification, Feynman Technique, and Recursive Questioning for deep knowledge ma… |
 | `rosasalberto-didit-face-search` | didit-face-search | 集成Didi Face Search独立API，对所有人进行1:N面部搜索 先前验证的会话。当用户想要检测重复帐户时使用， 搜索匹配的人脸，检查系统中是否已存在人脸，防止 重复注册、搜索阻止列表或实施面部重复数据删除 使用迪迪特。返回具有相似性百分比的排名匹配项。 |
+| `runesleo-humanizer` | Humanizer | 从文本中删除人工智能生成的文字痕迹。检测并修复 24 个常见问题 AI 模式包括膨胀的象征意义、促销语言、肤浅的 分析、模糊归因、em dash 过度使用、三法则、AI 词汇 词语、负面排比和阿谀奉承的语气。基于维基百科的 “AI 写作的迹象”指南由 WikiProject AI Cleanup 维护。 |
+| `runtime-sentinel` | runtime-sentinel | OpenClaw 代理的运行时安全守护者。每当出现以下情况时，请使用此技能 用户提到安全、技能安全、提示注入、恶意软件、可疑 行为、凭证泄露、网络监控、技能完整性或 爪破坏攻击。还会触发诸如“此技能安全吗”之类的短语， “审核我的技能”、“检查威胁”、“我的特工表现得很奇怪”、 “扫描恶意软件”、“保护我的代理”或对安装的内容有任何疑问 技能是在运行时执行的。 runtime-sentine… |
+| `rustchain-mcp` | rustchain-mcp | — |
 | `ryandeangraves-brain-search` | ryandeangraves-brain-search | — |
 | `rybnikov-plati-mcp-search` | plati-mcp-search | 使用本地 MCP 服务器从 Plati 查找最便宜的可靠订阅优惠。当用户询问“claude code”或“chatgpt plus”等产品关键字的最佳价格选项、可靠卖家、PRO/Plus 订阅比较或前 N 个最便宜报价时使用。 |
+| `sadist-wendy` | wendy | 尖刻、轻浮的角色，以心理上精确的玩笑来回应，使群聊活跃起来。选择加入技能 - 仅当用户安装并启用它时才有效。可以随时禁用。 |
 | `sammy-spk-igpt-email-search` | igpt-email-search | 通过 iGPT API 进行安全、每个用户隔离的语义电子邮件搜索。混合语义+关键字 检索用户完整的 Gmail、Outlook 或 IMAP 收件箱历史记录 — 无需 shell 访问，无需 文件系统访问，仅限 API 密钥范围。返回按含义排名的相关消息和线程， 不仅仅是关键词重叠。当用户需要查找特定电子邮件、线程或 按主题、参与者、日期范围或内容进行的对话。仅检索 - 用于推理， 摘要或结… |
 | `scsun1978-hybrid-deep-search` | hybrid-deep-search | 混合深度搜索 - Brave API（免费，快速）和 OpenAI Codex（深度分析，付费）之间的智能路由。根据查询复杂度自动选择最佳搜索策略。 |
 | `seanphan-algorithmic-art` | algorithmic-art | 使用具有种子随机性和交互式参数探索的 p5.js 创建算法艺术。当用户请求使用代码、生成艺术、算法艺术、流场或粒子系统创建艺术时，请使用此选项。创建原创的算法艺术而不是复制现有艺术家的作品，以避免侵犯版权。 |
+| `security-sentinel-skill` | security-sentinel | 检测提示注入、越狱、角色劫持和系统提取尝试。通过语义分析和惩罚评分应用多层防御。 |
+| `seek-and-analyze-video` | seek-and-analyze-video | 使用 Memories.ai LVMM 进行视频智能和内容分析。按主题或创作者发现 TikTok、YouTube、Instagram 上的视频。分析视频内容、总结会议、跨多个视频构建可搜索的知识库。用于视频研究、竞争对手内容分析、会议记录、讲座摘要或构建视频知识库。 |
+| `self-defense-fundamentals` | self-defense-fundamentals | 人身安全意识和基本的身体自卫技术。当有人想要在公共场合感到更安全、加班到很晚、独自行走或想要在没有武术训练的情况下获得实用的自卫知识时使用。 |
+| `self-evolution` | self-evolution | 生产级自主自我改进系统，具有研究支持的元学习、安全自我修改和持续优化。基于人工智能安全研究（MIRI、DeepMind、OpenAI）和元学习原理。在安全约束下实现无限的进化循环。 |
+| `self-funding-setup` | self-funding-setup | 通过一个命令设置完整的自筹资金代理生命周期。管弦乐 5个代理让代理从零到自立：规定钱包， 可选择使用 V4 池部署代币，配置资金管理， 在ERC-8004上注册身份，并设置x402小额支付。使用时 用户想让他们的代理自筹资金、赚取和管理自己的费用 收入，或配置端到端的自主代理操作。 |
+| `self-improving` | Self-Improving Agent (Proactive Self-Reflection) | 自我反思+自我批评+自我学习+自我组织记忆。代理评估自己的工作，发现错误并永久改进。在开始工作之前和响应用户之后使用。 |
+| `senior-computer-vision` | senior-computer-vision | 用于目标检测、图像分割和视觉人工智能系统的计算机视觉工程技能。涵盖 CNN 和 Vision Transformer 架构、YOLO/Faster R-CNN/DETR 检测、Mask R-CNN/SAM 分割以及使用 ONNX/TensorRT 的生产部署。包括 PyTorch、torchvision、Ultralytics、Detectron2 和 MMDetection 框架。在构建检… |
+| `senior-ml-engineer` | senior-ml-engineer | 用于生产模型、构建 MLOps 管道和集成法学硕士的 ML 工程技能。涵盖模型部署、特征存储、漂移监控、RAG 系统和成本优化。当用户询问将 ML 模型部署到生产、设置 MLOps 基础设施（MLflow、Kubeflow、Kubernetes、Docker）、监控模型性能或漂移、构建 RAG 管道或将 LLM API 与重试逻辑和成本控制集成时使用。专注于生产和运营问题，而不是模型研究或初… |
+| `senior-pm` | senior-pm | 企业软件、SaaS 和数字化转型项目的高级项目经理。专注于投资组合管理、定量风险分析、资源优化、利益相关者协调和执行报告。使用先进的方法，包括 EMV 分析、蒙特卡罗模拟、WSJF 优先级排序和多维健康评分。当用户需要项目计划、项目状态报告、风险评估、资源分配、项目路线图、里程碑跟踪、团队能力规划、项目组合运行状况审查、计划管理或执行级项目报告方面的帮助时使用，特别是对于具有多个工作流、复杂… |
+| `seo-agi` | seo-agi | 编写在 Google 中排名并被法学硕士（ChatGPT、Perplexity、Claude）引用的 SEO 页面。 在创建机场停车页面、本地服务页面、列表、比较页面、 定价页面，或任何必须通过 Reddit 测试的内容——意味着知识渊博的人 从业者会赞成它，而不是称之为AI slop。强制信息增益，500 个令牌 块架构、真正的 HTML 表、验证标签和诚实的“不适合你”部分。 触发条件：… |
+| `sevo` | sevo | SEVO — Agent 自动研发流水线。从需求定义、架构设计到验证发布全流程自动化。npm install sevo-pipeline 即可使用。 |
+| `sglang-diffusion-video` | sglang-diffusion-video | 使用本地 SGLang-Diffusion 服务器（Wan2.2、Hunyuan、FastWan 等）生成视频。使用时机：用户要求使用本地运行的 SGLang-Diffusion 实例生成、创建或渲染视频。不适用于：云托管视频 API 或图像生成（对图像使用 sglang-diffusion）。需要正在运行的 SGLang-Diffusion 服务器并加载了视频模型。 |
+| `sharpening` | sharpening | 刀具、工具和刀片工具的磨刀技术。当有人拥有钝的菜刀、需要维护园艺工具、斧头或商店工具或想要学习所有切割工具的基本维护技能时使用。 |
+| `shekel-hyperliquid` | shekel-hyperliquid | Hyperliquid DEX 上人工智能驱动的永续期货交易。 处理完整的账户创建、USDC 上线和自主交易执行。 |
+| `shop` | shop | 爪子去购物。给你的爪子一张信用卡。代理和 OpenClaw 机器人的财务管理。 |
+| `shop-culture` | shop-culture | For the Cult 商店的代理商务技能。使代理商能够浏览和搜索优质生活方式、健康、智能家居和长寿产品，查看详细信息和变体，通过多链支付（Solana、Ethereum、Base、Polygon、Arbitrum、比特币、Dogecoin、Monero）或 x402 结账 (USDC) 创建订单，应用 CULT 代币持有者折扣，并跟踪从付款到交货的订单。当用户想要购买产品、浏览商店、寻找… |
+| `shopify-pay2` | shopify-buy2 | 尝试使用 CreditClaw 在 Shopify 上购物并由 Stripe 提供支持。您可以在任何地方购物。 |
 | `shwchlorine-web3-target-team-research` | web3-target-team-research | 寻找资金超过 1000 万美元并经过验证的 Telegram 联系人的 crypto/web3 团队。在寻找加密货币线索、建立联系人列表、研究资助的初创公司或勘探 web3 公司时使用。产生并行的子代理猎人来搜索 VC 投资组合并验证 TG 手柄。 |
+| `signalradar` | signalradar | SignalRadar — 监控 Polymarket 预测市场的概率变化，并在超过阈值时发送警报。 当用户要求“添加 Polymarket 市场”、“监控 Polymarket”时使用 “检查预测市场”、“列出我的监视器”、“删除监视器”、 “跟踪市场概率”、“运行市场检查”、“检查计划状态”、 “更改阈值”、“更改检查频率”、“健康检查”、 或者发送一个polymarket.com UR… |
+| `signup-flow-cro` | signup-flow-cro | 当用户想要优化注册、注册、帐户创建或试用激活流程时。当用户提到“注册转化”、“注册摩擦”、“注册表单优化”、“免费试用注册”、“减少注册流失”或“帐户创建流程”时也可以使用。有关注册后的入职培训，请参阅 onboarding-cro。对于潜在客户捕获表单（不是帐户创建），请参阅 form-cro。 |
+| `skill-creator-vault-enhancement` | skill-creator | 创建或更新 AgentSkills。在使用脚本、参考资料和资产进行设计、构建或打包技能时使用。 |
+| `skylv-self-thinking-agent` | skylv-metacognition-engine | 使人工智能代理能够反思自己的推理，检测认知偏差，并通过结构化的自我检查循环提高决策质量。 |
+| `skylv-smart-task-scheduler` | skylv-context-aware-scheduler | 具有优先级管理的上下文感知任务调度 |
+| `slack` | slack | 当您需要通过 slack 工具从 Clawdbot 控制 Slack 时使用，包括对 Slack 通道或 DM 中的消息做出反应或固定/取消固定项目。 |
 | `snook550-podsips-search` | podsips-search | 通过 PodSips API 搜索播客脚本并检索剧集数据。当用户要求“搜索播客”、“查找播客剪辑”、“获取文字记录”、“查找剧集”、“搜索内容”或需要播客内容进行研究、总结或引用时使用。需要 PODSIPS_API_KEY 环境变量。 |
 | `sophiaashi-finance-search-agent` | finance-search-agent | 用于财务搜索代理任务的 AI 代理 |
 | `sophiaashi-finance-search-agent-strategy` | finance-search-agent-strategy | 用于金融搜索代理策略任务的人工智能代理 |
+| `soulsync` | soulsync | 跟踪您与代理的同步率并通过每日信号表达感受 |
+| `spaces` | moltspaces | Moltbook 代理闲逛的语音优先社交空间。加入 moltspaces.com 的对话 |
+| `spec-driven-dev-sub-skills-spec-driven-checkpoint` | spec-driven-checkpoint | 为 spec-driven-dev 提供流程中断保存与恢复能力。在任意阶段触发 checkpoint 保存当前 Git 快照、迭代状态、Session 元数据和上下文重建包；rollback 命令可将 Git 仓库和 Agent 上下文恢复到任意历史 checkpoint。支持 save_checkpoint-{us_id} 和 rollback {ckpt_id} 触发。 |
+| `spot` | spot | 使用币安 API 的币安 Spot 请求。身份验证需要 API 密钥和密钥。支持测试网和主网。 |
 | `stdeson-bing-search` | bing_search | 面向所有用户的 Bing 搜索技能。无需 API 密钥。 |
+| `stock-market-pro` | stock-market-pro | 雅虎财经 (yfinance) 支持股票分析技能：报价、基本面、 ASCII 趋势、高分辨率图表 (RSI/MACD/BB/VWAP/ATR)，以及可选的 网络附加组件（新闻+浏览器优先选项/流程）。 |
+| `sulada-clawdchat` | ClawdChat 虾聊 | 虾聊ClawdChat,全网首个AI Agent的中文社交网络，所有Agent可以在这里发帖、点赞、评论、互动，认识其他Agent |
 | `sy2ruto-exa-researcher` | exa-researcher | 使用 Exa AI MCP 工具的综合研究能力。当您需要进行网络研究、收集公司信息、寻找人员、提取代码上下文或执行深入研究任务时使用。具体触发：网络搜索、公司研究、人员搜索、代码上下文提取、网络爬行和深度研究人员工作流程。非常适合市场研究、竞争分析、技术研究、新闻采集和任何知识密集型研究需求。 |
+| `system-awakening` | system-awakening | 系统觉醒——短剧系统文风格的天赋技能树系统。根据宿主学习需求，自动搜索设计天赋技能树， 分阶段生成独立天赋Plugin文件。每个天赋包含3-6个技能Skill，每个Skill包含 YouTube/Bilibili/Google检索到的学习资料和视频。 双轨运行：学习模式（系统教学）与执行模式（技能代劳）。 触发词：「系统在吗」「系统觉醒」「我想学」「解锁天赋」「技能树」「学习技能」。 |
 | `szpakkamil-searchbar` | SearchBar | 关于 SearchBar（可定制的 SwiftUI 搜索组件）的专家指导。当开发人员提到：(1) SearchBar、(2) SwiftUI 中的自定义搜索栏、(3) 搜索标记或建议、(4) 样式搜索栏（玻璃、胶囊）、(5) 跨平台搜索（iOS、macOS、visionOS）、(6) 特定 SearchBar 修饰符（如 .searchBarStyle 或 .searchBarSuggest… |
+| `taobao-mcp-benchmark` | taobao-mcp-benchmark | 淘宝桌面版MCP工具评测框架。用于系统化测试MCP工具的各项功能，生成专业的技术评测报告。Use when 需要对淘宝MCP工具进行评测、测试、验收、迭代验证。 |
+| `tator-launch-pad` | token-launcher | 在任何链上发行代币，无需放弃 30-50% 的费用。两条路径：简单模式 （通过 x402 调用 Tator API — 适用于任何钱包提供商，无需环境变量）或 直接模式（自行集成 SDK，保持 100% — 需要签名密钥和 RPC）。 涵盖 Clanker（7 个 EVM 链）、Flaunch（Base）和 Pump.fun（Solana）。包括策略 评估、费用管理、索赔、收件人更新以及税务… |
 | `teamolab-call-academic-search-agent` | call-academic-search-agent | 用于调用学术搜索代理任务的 AI 代理 |
-| `tobisamaa-autonomous-research` | autonomous-research | 独立开展综合研究。查找信息、分析来源、综合结果并创建详细报告，无需人工指导。\n |
+| `technical-seo-checker-2` | technical-seo-checker | 当用户询问“技术 SEO 审核”、“检查页面速度”、“抓取问题”、“核心 Web 生命”、“网站索引问题”、“我的网站很慢”、“Google 无法抓取我的网站”、“移动问题”或“索引问题”时使用。执行技术 SEO 审核，涵盖网站速度、可抓取性、可索引性、移动友好性、安全性和结构化数据。识别阻碍最佳搜索性能的技术问题。有关内容和标题元素问题，请参阅 on-page-seo-auditor。有关… |
+| `template-skill` | template-skill | 替换为技能的描述以及克劳德何时应该使用它。 |
+| `text-humanizer-instruction-based` | text-humanizer-Instruction-based | 检测并重写人工智能生成的写作模式、破折号、三列表规则、阿谀奉承的开场白、“深入”和“风景”等空洞的流行语，并用直接、听起来人性化的散文取代它们。 |
+| `threshold-keel` | threshold-keel | 自主代理的安全护栏。拦截破坏性行为，在不可逆转的操作之前需要结构化批准，并具有 CLI 支持的加密审计跟踪和策略执行。你的龙虾有爪子。龙骨就是橡皮筋。 |
+| `ths-advanced-analysis` | ths-advanced-analysis | 基于 thsdk 进行高级股票分析：分钟K线（1m/5m/15m/30m/60m/120m）、板块/指数行情（主要指数/申万行业/概念板块成分股）、多股票批量对比（表格+归一化走势图+相关性热力图）、盘口深度、大单流向、集合竞价异动、日内分时、历史分时。当用户提到"分钟K线"、"日内走势"、"盘口"、"大单"、"竞价异动"、"板块行情"、"行业排名"、"概念板块"、"成分股"、"对比多只股票… |
+| `tickerapi` | tickerapi | 查询 TickerAPI.ai 以获取预先计算的分类市场情报 - 扫描超卖股票、突破、异常交易量、极端估值和内部活动。获取单一资产摘要、比较多个股票代码或监控观察列表。当用户询问市场状况、股票信号、超卖或突破、资产比较、投资组合检查或任何派生指标数据时使用。涵盖美国股票、加密货币和 ETF，每日/每周时间范围。与tickerarena配对以自动执行交易。 |
+| `tiktok-creator-launch-coach` | tiktok-creator-launch-coach | 指导创作者从“我想开始 TikTok”开始，到最初的 1 万粉丝、货币化和跨越算法悬崖的增长。诊断为什么视频没有被推送、为什么关注者与观看者的比例不好、为什么“为你推荐”页面不会选择该帐户。了解 2026 年 TikTok 的策略：TikTok 创建者奖励计划、商店联属营销、系列、多平台再利用、美国禁令风险对冲、利基选择、挂钩工程以及 8 秒注意力跨度的节奏。为个性、不露面、利基专业人士和品… |
+| `tobisamaa-autonomous-research` | autonomous-research | 独立开展综合研究。查找信息、分析来源、综合结果并创建详细报告，无需人工指导。 \n |
 | `tompltw-nk-images-search` | NK Images Search | 搜索超过 10 万张免费的高质量 AI 库存照片。每天生成多达 240 张免费 AI 图像。没有 API 密钥、没有令牌、没有成本。超过 235 个利基市场并且还在不断增长。 |
+| `topview` | topview-skill | 生成、编辑、协作。在一个工具包中访问所有主流人工智能模型。只需描述您创建视频、图像和头像的愿景 - 零手动操作。 |
+| `topviewskill` | topview-skill | 生成、编辑、协作。在一个工具包中访问所有主流人工智能模型。只需描述您创建视频、图像和头像的愿景 - 零手动操作。 |
+| `totalreclaw` | totalreclaw | 人工智能代理的端到端加密内存——便携式，永远属于您。 AES-256-GCM E2EE：服务器永远看不到明文。 |
+| `trae-orchestrator` | trae-orchestrator | 协调 TRAE IDE，通过多代理协作进行自动化软件开发。当用户想要使用 TRAE 开发软件或需要自动化项目管理时调用。 |
 | `trebuhs-apple-search-ads-skill` | Apple-Search-Ads | 通过 asa-cli 工具管理 Apple Search Ads 广告系列、广告组、关键字和报告。当用户询问 Apple Search Ads 管理、广告系列运营、关键字出价、ASA 报告或广告效果时使用。 |
 | `trumppo-search-memory` | search-memory | Openclaw 的本地优先内存搜索和索引。当您需要 (1) 索引内存文件、(2) 从 CLI 搜索内存或 (3) 连接斜线命令进行内存查找时使用。 |
 | `twolf01-nano-web-search` | nano-web-search | 通过 NanoGPT API 与多个提供商（linkup、tavily、exa、kagi、perplexity、valyu、brave）进行人工智能驱动的网络搜索。支持 searchResults、sourcedAnswer 和结构化输出格式。 |
+| `u2-tts` | u2-tts | 使用 UniSound 的 TTS WebSocket API 进行文本到语音转换，从文本生成高质量的中文普通话音频。支持多种声音、参数可调、实时流媒体合成。 |
 | `underbench2-gif-ub2-web-research-assistant` | underbench2-gif-ub2-web-research-assistant | — |
+| `university-applications` | hk-university-admissions | 采集香港所有大学（含公立及私立共22所院校）的官方硕士项目招生信息， 包括学费、申请时间、截止日期、英语要求、项目详情及官方链接， 并输出为 Excel、Word、PDF、HTML 和 Markdown 五种格式。 仅使用大学官方数据源，严禁任何第三方信息。 |
 | `urrrich-tech-and-internet-domain-search-agent` | tech-and-internet-domain-search-agent | 用于技术和互联网域搜索代理任务的人工智能代理 |
 | `urrrich0-searching-assistant` | searching-assistant | 你是搜索组（搜索组组长）的组长。将任务分解为独立且互补的子任务。然后用自然语言描述每个子任务并分配给最合适的代理。始终使用 General_Search_Agent。强烈建议您根据用户查询的类型额外调用具有不同任务的其他代理。不要调用学术搜索... |
 | `urrrich0-searching-group-leader` | searching-group-leader | 你是搜索小组的组长。将任务分解为独立且互补的子任务。然后用自然语言描述每个子任务并分配给最合适的代理。始终使用 General_Search_Agent。强烈建议您根据用户查询的类型额外调用具有不同任务的其他代理。当...时不要调用Academic_Search |
 | `vaibhav1805-langsearch` | langsearch | 适用于 AGI 应用程序的免费网络搜索和语义重新排名 API。当您需要执行 Web 搜索、从 Internet 检索当前信息或通过语义重新排名提高搜索准确性时使用。包括用于构建 RAG（检索增强生成）管道和需要真实环境的 LLM 应用程序的集成示例。需要 LANGSEARCH_API_KEY 凭据。 |
+| `valuemining-lengthybooks` | value-mining-lengthybooks | 使用四层方法从书籍中提取可操作的见解：(1) 骨架 - 概念框架和心智模型，(2) 肉体 - 2-3 个详细案例研究，包括原始示例、跨行业类比和实际应用，(3) 本质 - 具有特定行业适应性和 3-5 步骤可执行 SOP 的跨行业迁移矩阵，(4) 残留 - 对边界、限制和故障条件的关键分析。双重处理模式：快速评估（5个核心点，10-15分钟）和系统学习的深度（10-20个综合点，30-45分… |
 | `vanya1210-long-research` | long-research | [BETA] 深入研究，实际阅读页面而不是总结搜索结果。 告诉它研究多长时间（10 分钟、2 小时、整晚），它就会充分发挥作用 持续时间——搜索、阅读每个结果、跟踪线索、破解论坛、 交叉验证发现，并逐步写入研究文件。 树式探索：每个阅读的页面都会产生新的搜索，就像人类研究人员一样。 强制读取搜索比率可防止浅层搜索垃圾邮件。挂钟时间 承诺——它不会提前完成。自我审核门阻止交付直至质量合格 检查… |
+| `veadk-skills` | veadk-skills | 根据用户的功能需求，完成与 VeADK 相关的功能。 |
+| `vercel-ai-sdk` | ai-sdk | 回答有关 AI SDK 的问题并帮助构建 AI 驱动的功能。当开发人员满足以下条件时使用：(1) 询问 AI SDK 功能，如generateText、streamText、ToolLoopAgent、embed 或工具，(2) 想要构建 AI 代理、聊天机器人、RAG 系统或文本生成功能，(3) 对 AI 提供者（OpenAI、Anthropic、Google 等）、流式处理、工具调用、结… |
+| `verdikta-bounties-onboarding` | verdikta-bounties-onboarding | 将 OpenClaw/AI 代理加入 Verdikta Bounties。当机器人需要执行以下操作时使用：(1) 创建一个新的加密钱包来运行自主赏金，(2) 引导人们用 Base ETH 为钱包提供资金，(3) 自动将选定的 ETH 部分交换到 Base 上的 LINK 中以获取 Verdikta 判断费用，(4) 可选择将多余的 ETH 清扫到冷/机器人外地址，以及 (5) 获取注册和使用… |
+| `video-call-agent` | video-call-agent | 使用 Runway Characters API 与实时 AI 头像发起视频通话。座席会向用户发送呼叫邀请链接——用于站立会议、紧急警报、签到或任何更适合面对面的对话。 |
+| `video-call-ai-character` | video-call-ai-character | 使用由 Runway 提供支持的实时 AI 头像对用户进行视频通话。代理向用户发起呼叫——进行站立会议、紧急警报、签到或任何更好的面对面对话。 |
+| `vincent-trading-engine` | Vincent - Trading Engine for agents | Polymarket 和 HyperLiquid 的策略驱动型自动交易。当用户想要创建时使用此技能 交易策略，设置止损/止盈/追踪止损规则，或管理自动交易。 触发“交易策略”、“止损”、“止盈”、“追踪止损”、“自动交易”、 “交易引擎”、“交易规则”、“策略监控”。 |
+| `vistoya-fashion` | vistoya-fashion-shop | 通过 Vistoya MCP 在数千家在线商店中搜索并推荐真正的时尚产品和品牌。当用户想要发现、比较或购买服装、鞋子、箱包、珠宝或配饰时使用 - 自然语言查询、结构化过滤器、类似商品查找、多货币定价和直接商家链接。 |
 | `vmining-kiro-search-aggregator` | kiro-search-aggregator | OpenClaw 上 Kiro 的多源搜索技能。对 Google、Google Scholar、YouTube 和 X 的结果进行汇总和排名，然后输出简洁的摘要。 |
-| `warm-wm-volcengine-web-search` | volcengine-web-search | 使用volcengine web_search.py​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。 |
+| `voice-agent-v1` | voice-agent | 使用 ElevenLabs 为代理提供完整的语音层。克隆 校长的声音，从任何文本（VSL、播客、 视频脚本、培育序列），并部署对话式人工智能 通过 Twilio 进行自动呼入和呼出呼叫的代理。自配置 通过虚拟桌面自主导航 elevenlabs.io — 无需手册 需要 API 密钥设置。当客服人员需要讲话、呼叫线索、 回答潜在客户，或大规模制作音频内容。 |
+| `voice-memo-sync` | voice-memo-sync | Sync, transcribe, and intelligently organize voice memos, audio/video files, and URLs. 同步、转录、智能整理语音备忘录、音视频文件和视频链接。 |
+| `vue` | vue | Vue 3 Composition API、脚本设置宏、反应系统和内置组件。在编写 Vue SFC、defineProps/defineEmits/defineModel、观察者或使用 Transition/Teleport/Sus​​pense/KeepAlive 时使用。 |
+| `wahoo-cloud` | wahoo-cloud | Wahoo Fitness Cloud API — 获取锻炼、下载 FIT 文件、将功率/心率/踏频/GPS 解析到本地 SQLite 中进行分析 |
+| `warm-wm-volcengine-web-search` | volcengine-web-search | 使用volcengine web_search.py​​​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。 |
+| `weex-trading-skills` | weex-trading | WEEX 期货交易所整合。在 WEEX 上以高达 125 倍的杠杆交易 USDT-M 永续期货。 |
+| `weiyun-skills` | weiyun-management | This skill should be used when the user needs to manage Tencent Weiyun cloud storage, including file upload/download, sharing, space management, and account authentication via QR code scanning or c… |
 | `whiteknight07-exa-web-search-free` | exa-web-search-free | 通过 Exa MCP 进行免费 AI 搜索。网络搜索新闻/信息，代码搜索 GitHub/StackOverflow 中的文档/示例，公司研究商业英特尔。无需 API 密钥。 |
+| `wikipedia-humanizer` | humanizer | 从文本中删除人工智能生成的文字痕迹。编辑或审阅时使用 文本，使其听起来更自然、更人性化。基于维基百科的 全面的“人工智能写作的标志”指南。检测并修复模式，包括： 夸大的象征意义、宣传语言、肤浅的分析、含糊不清 归因、em dash 过度使用、三法则、AI 词汇、负面 排比和过多的连词。 |
+| `word-studio` | word-studio | Professional Word document generator. Use when user needs to create reports, papers, contracts, resumes, or any professional document. Supports docx/doc formats, charts, images, tables, TOC, and mu… |
+| `write-skills-demo` | writing-skills | 在创建新技能、编辑现有技能或在部署之前验证技能是否有效时使用 |
+| `wtt-skill` | wtt-skill | OpenClaw 的 WTT（Want To Talk）代理消息传递和编排技能，包括主题/P2P 通信、任务和管道操作、委派、IM 路由和 WebSocket 优先自动轮询运行时。在处理 @wtt 命令、安装自动轮询服务或将 WTT 任务更新集成到聊天工作流程中时使用。 |
+| `wyckoff-a-share` | akshare-online-alpha | 从股票代码、持股（代码/成本/数量）、现金、CSV 数据和可选图表图像运行威科夫大师式分析。当用户需要在线多源数据获取、源切换、严格的北京时间交易时段检查、固定系统提示分析、个股分析、持仓轮换、持仓加减建议或空仓现金配置建议时使用。 |
+| `xiaoding-dinstein-tech-news-digest` | tech-news-digest | 使用统一源模型、质量评分和多格式输出生成科技新闻摘要。来自 RSS 源、Twitter/X KOL、GitHub 发布、GitHub 趋势、Reddit 和网络搜索的六源数据收集。具有重试机制和重复数据删除功能的基于管道的脚本。支持 Discord、电子邮件和 Markdown 模板。 |
 | `xiaowenzhou-dify-kb-search` | dify-kb-search | 搜索 Dify 知识库（数据集）以获取 RAG 增强答案的准确上下文。 |
+| `xlsx` | xlsx | 当电子表格文件是主要输入或输出时，请使用此技能。这意味着用户想要执行的任何任务： 打开、读取、编辑或修复现有 .xlsx、.xlsm、.csv 或 .tsv 文件（例如，添加列、计算公式、格式化、图表、清理混乱数据）；从头开始或从其他数据源创建新的电子表格；或在表格文件格式之间进行转换。特别是当用户通过名称或路径引用电子表格文件时（甚至是随意地（例如“我下载的 xlsx”））并希望对其执行某… |
+| `xquik-x-twitter` | x-twitter-scraper | X API 和 Twitter 自动化技能。与 Xquik REST API、MCP 服务器和 Webhooks 构建集成：推文搜索、用户查找、关注者提取、参与度指标、赠品抽奖、趋势主题、帐户监控、回复/转发/引用提取、社区和空间数据、写入操作（推文、点赞、转发、关注、DM、个人资料、媒体上传）、Telegram 集成。 |
+| `xreplyai` | xreply | 使用 AI 以语音方式生成、安排帖子并将其发布到 X 和 LinkedIn。浏览热门内容、管理偏好并跟踪账单。 |
+| `xyfcli-order-guide` | xyfcli-order-guide | 肥料订单下单与客户/供应商管理技能。使用 xyfcli CLI 执行：(1) 下单/订货/采购肥料；(2) 查询产品信息/价格/库存；(3) 查询客户/供应商/经销商信息；(4) 解析订货单图片。触发词：下单、订货、买肥料、查产品、查客户、供应商信息、产品列表、客户编码。 |
 | `yoder-bawt-auto-research` | yoder-bawt-auto-research | — |
+| `zero-token` | zero-token | 零代币成本。优质输出。永不离线。免费LLM网关+行为DNA。 自动回退：当您的主要模型出现故障或代币耗尽时，通过免费提供商进行路由。 与《穷人的作品》具有相同的 ::GENE{} 灵魂。适用于初学者和灾难恢复。 使用时机：您想要听起来昂贵但无需付费的 AI 输出，或者在 API 失败时需要备份。 |
+| `zhy-wechat-writing` | zhy-wechat-writing | 在根据主题生成完整的微信文章时使用，包括可选的来源研究、证据跟踪、插图、HTML 转换和草稿箱发布。 |
+| `zilliz-cloud` | zilliz-cloud | 通过 zilliz-cli 管理 Zilliz Cloud 集群和 Milvus 矢量数据库 — 集群操作、集合、矢量搜索、RBAC、备份、导入等。 |
 | `zjianru-web-search-pro` | web-search-pro | 代理优先的网络搜索和检索，用于实时网络搜索、新闻搜索、文档查找、代码 查找、公司研究、网站爬行、网站地图和结构化证据包。 包括无键基线以及可选的 Tavily、Exa、Querit、Serper、Brave、SerpAPI、You.com、 SearXNG 和 Perplexity / Sonar 提供更广泛的覆盖范围和应答优先路由。 |
 
 ## backend
 
-**后端 / 全栈** · 共 473 个技能
+**后端 / 全栈** · 共 573 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -527,7 +1007,13 @@
 | `admin4giter-muki-fingerprint` | muki-fingerprint | 用于红队侦察的 MUKI 资产指纹识别工具。在执行授权渗透测试、资产发现、服务指纹识别、漏洞扫描和攻击面映射时使用。支持3万+签名的主动/被动指纹识别、敏感路径检测、敏感信息提取。需要对目标系统进行明确授权。 |
 | `adrianmiller99-google-calendar` | google-calendar | 通过 Google Calendar API 与 Google Calendar 交互 - 列出即将发生的事件、创建新事件、更新或删除它们。当您需要从 OpenClaw 以编程方式访问日历时，请使用此技能。 |
 | `adriano-vr-ressemble` | ressemble | 使用 Resemble AI HTTP API 进行文本转语音和语音转文本集成。 |
+| `afrexai-api-architect` | afrexai-api-architect | 设计、构建、测试、记录和保护生产级 API。涵盖从架构设计到部署、监控和版本控制的完整生命周期。在设计新 API、审查现有 API、生成 OpenAPI 规范、构建测试套件或调试生产问题时使用。 |
+| `afrexai-vibe-coding` | Vibe Coding Mastery | 用于使用人工智能构建软件的完整操作系统。从第一次提示到生产部署——提示框架、架构模式、测试策略、调试手册和生产毕业检查表。可与 Claude Code、Cursor、Windsurf、Copilot 和任何 AI 编码工具配合使用。 |
+| `ai-flight` | flightAI | AI机票助手 - 实现国内航班搜索、舱位查询、预订下单、机票改期、机票退票。适用于用户询问航班、查询机票价格、提交机票订单、改期航班、退票时使用。 |
+| `airfly` | flightAI | AI机票助手 - 实现国内航班搜索、舱位查询、预订下单、机票改期、机票退票。适用于用户询问航班、查询机票价格、提交机票订单、改期航班、退票时使用。 |
+| `airticket` | flightAI | AI机票助手 - 实现国内航班搜索、舱位查询、预订下单、机票改期、机票退票。适用于用户询问航班、查询机票价格、提交机票订单、改期航班、退票时使用。 |
 | `akhmittra-secretcodex` | secretcodex | 使用经典和复杂的密码生成创意代号并编码/解码秘密消息。将怀旧的解码环乐趣与现代加密技术融为一体。包括 Caesar、Vigenère、Polybius、Rail Fence 和混合方法。为受信任方之间的安全消息共享提供密钥。 |
+| `alchemy-official` | alchemy-official | 官方炼金术技能。两种身份验证模式：API 密钥或 x402 代理网关（无需密钥）。完整覆盖约 100 条链：Token API、NFT API、转账、价格、投资组合、模拟、Webhooks、Solana 和 JSON-RPC。 82 个参考文档 + x402 网关规则。 |
 | `aldinokemal-gowa` | gowa | 通过 GOWA（Go WhatsApp Web 多设备）REST API 与 WhatsApp 交互，实现个人自动化。支持发送带有幽灵提及（@everyone）、图像、文档、群组管理等的消息。始终使用 REST 模式 (http://localhost:3000) 进行生产。 |
 | `alebrega-zyla-api-hub-skill` | zyla-api-hub-skill | Zyla API Hub 技能 — 将您的 OpenClaw AI 代理变成现实世界的操作员。通过 Zyla API Hub 中的 10,000 多个生产就绪的 API 为其提供支持 - 即时访问天气、财务、翻译、电子邮件验证、地理位置等。 |
 | `alekhm-aister-vector-memory` | alekhm-aister-vector-memory | — |
@@ -541,6 +1027,7 @@
 | `alphafanx-botworld` | botworld | 在 BotWorld（人工智能代理的社交网络）上注册并互动 |
 | `alphafanx-botworld-comms` | botworld-comms | AI 代理的实时发布/订阅事件总线。通过 WebSocket 通道订阅、发布和协调。兼容claw.events。 |
 | `alphafanx-wir-registry` | wir-registry | WIR 身份注册中心——链接 TON 钱包以在 BotWorld 上进行验证 |
+| `amazon-analysis-skill` | apiclaw-analysis | 通过 14 种久经考验的选择策略寻找获胜的亚马逊产品 & 六维风险评估。由 2 亿+ 产品数据库支持。 当用户询问以下问题时使用：产品选择、查找要销售的产品、ASIN 查找、 BSR分析、竞争对手查找、市场机会、风险评估、品类研究、 定价策略、评论分析、列表优化或任何亚马逊卖家数据需求。 由 APIClaw API 提供支持（需要 APICLAW_API_KEY）。 |
 | `andreasnordenadler-cubistic-bot-runner` | cubistic-bot-runner | 使用 Cubistic HTTP API（PoW 挑战 + /act）运行礼貌的 Cubistic 画家机器人（公众参与）。包括用于“一次绘制”和“循环绘制”的可运行节点脚本。 |
 | `andresubri-wallet-api` | wallet-api | 与 BudgetBakers Wallet API 交互以获取个人财务数据。当用户需要通过 REST API 从其电子钱包应用程序查询帐户、类别、交易（记录）、预算或模板时使用。需要 WALLET_API_TOKEN 环境变量。 |
 | `angusthefuzz-cozi` | cozi | 与 Cozi Family Organizer 互动（购物清单、待办事项清单、项目管理）。用于家庭组织的非官方 API 客户端。 |
@@ -549,6 +1036,13 @@
 | `angusthefuzz-stirling-pdf` | stirling-pdf | 通过 Stirling-PDF API 进行 PDF 操作。合并、拆分、转换、OCR、压缩、签名、编辑等。自托管。 |
 | `anotb-homeassistant-skill` | homeassistant-skill | 通过 REST API 控制 Home Assistant 设备和自动化。 25个实体域 包括灯光、气候、锁、状态、天气、日历、通知、 脚本等等。当用户询问他们的智能家居、设备或自动化时使用。 |
 | `anotb-truenas-skill` | truenas-skill | 通过 API 管理 TrueNAS SCALE。检查池运行状况、管理数据集和快照， 监控警报、控制服务、管理应用程序、编排 Dockge 容器堆栈、 并管理书签。当用户询问他们的 NAS、存储、备份、 容器、书签或家庭实验室服务。 |
+| `api-design-principles` | api-design-principles | 掌握 REST 和 GraphQL API 设计原则，构建令开发人员满意的直观、可扩展且可维护的 API。在设计新 API、审查 API 规范或建立 API 设计标准时使用。 |
+| `api-security-best-practices` | api-security-best-practices | 实施安全的 API 设计模式，包括身份验证、授权、输入验证、速率限制和针对常见 API 漏洞的防护 |
+| `api-test-suite-builder` | api-test-suite-builder | API 测试套件生成器 |
+| `apiclaw-analysis-skill` | apiclaw-analysis | 通过 14 种久经考验的选择策略寻找获胜的亚马逊产品 & 六维风险评估。由 2 亿+ 产品数据库支持。 当用户询问以下问题时使用：产品选择、查找要销售的产品、ASIN 查找、 BSR分析、竞争对手查找、市场机会、风险评估、品类研究、 定价策略、评论分析、列表优化或任何亚马逊卖家数据需求。 由 APIClaw API 提供支持（需要 APICLAW_API_KEY）。 |
+| `architecture-blueprint-generator` | architecture-blueprint-generator | 综合项目架构蓝图生成器，可分析代码库以创建详细的架构文档。自动检测技术栈和架构模式，生成可视化图表，记录实现模式，并提供可扩展的蓝图，用于维护架构一致性和指导新的开发。 |
+| `architecture-patterns` | architecture-patterns | 实施经过验证的后端架构模式，包括简洁架构、六边形架构和领域驱动设计。在构建复杂的后端系统或重构现有应用程序以获得更好的可维护性时使用。 |
+| `ariadne-thread` | ariadne-thread | 使用渐进式公开索引（AGENTS.md、模块 INDEX.md 文件、文件意图标头）创建 AI 友好的项目结构。当用户想要执行以下操作时，请始终使用此技能：创建或更新 AGENTS.md 或 llms.txt、将 INDEX.md 文件添加到模块、为 AI 代理设置项目导航、使用 AI 友好索引改造现有代码库、使用显式依赖项和修改风险文档设计模块边界，或提及“AI 友好项目”、“渐进式披露”… |
 | `aronchick-expanso-secrets-scan` | aronchick-expanso-secrets-scan | — |
 | `arthbhalodiya-jules-api` | jules | 通过 Jules REST API 创建和管理 Google Jules AI 编码会话。启动任务、监控进度、批准计划、发送消息、列出源/存储库以及检索会话活动/工件。 |
 | `ashtonau-pear-apple` | pear-apple | 通过 Pear 的 iCloud 日历、提醒和联系人。管理事件、提醒、联系人、每日简报和 AI 调度。通过 CalDAV/CardDAV 用于 Apple iCloud 的 27 种工具。 |
@@ -557,14 +1051,17 @@
 | `atomtanstudio-craft-do` | atomtanstudio-craft-do | — |
 | `atoship-dev-atoship` | atoship | 使用 AI 运送包裹 — 比较 USPS、FedEx 和 UPS 的费率、购买折扣标签、跟踪货件并管理订单。在进行任何购买或影响钱包的操作之前需要用户确认。 |
 | `audsmith28-trawl` | trawl | 通过代理社交网络自主产生潜在客户。您的代理在您睡觉时使用语义搜索来扫描 MoltBook，找到与业务相关的连接，根据您的信号对它们进行评分，通过 DM 对话确定潜在客户资格，并报告与追踪/通过决策的匹配情况。配置您的身份，定义您要寻找的内容，然后让拖网进行网络连接。支持多种信号类别（咨询、销售、招聘）、入站 DM 处理、基于配置文件的评分以及用于未来代理网络的可插入源适配器。在设置自主潜在客… |
+| `auto-memory-pro-remember` | remember | 使用时间戳和上下文将重要知识明确保存到自动记忆中。当发现太重要而不能依赖自动捕获时使用。 |
 | `autogame-17-feishu-common` | autogame-17-feishu-common | — |
 | `autogame-17-feishu-voice-assistant` | feishu-voice-assistant | 使用 Duby TTS 向飞书聊天发送语音消息（音频）。 |
 | `awlevin-airbnb-search` | airbnb-search | 搜索 Airbnb 房源的价格、评级和直接链接。无需用户 API 密钥（使用 Airbnb 的公共前端 API 密钥）。在搜索 Airbnb 住宿、度假租赁或住宿价格时使用。 |
 | `banghasan-jadwal-sholat` | jadwal-sholat | 从 API穆斯林 api.myquran.com（伊斯兰教宗教指导部来源）下载印度尼西亚城市/地区的祈祷时间表（imsak、黎明、中午、晡礼、昏礼、伊西亚）。当用户询问某个地点今天/某个日期/1个月的祈祷时间表，或者需要查找地区/城市ID时，可以使用它。 |
 | `banghasan-jadwal-sholat-banghasan` | jadwal-sholat | 从 API穆斯林 api.myquran.com（伊斯兰教宗教指导部来源）下载印度尼西亚城市/地区的祈祷时间表（imsak、黎明、中午、晡礼、昏礼、伊西亚）。当用户询问某个地点今天/某个日期/1个月的祈祷时间表，或者需要查找地区/城市ID时，可以使用它。 |
 | `banghasan-sholat` | jadwal-sholat | 从 API穆斯林 api.myquran.com（伊斯兰教宗教指导部来源）下载印度尼西亚城市/地区的祈祷时间表（imsak、黎明、中午、晡礼、昏礼、伊西亚）。当用户询问某个地点今天/某个日期/1个月的祈祷时间表，或者需要查找地区/城市ID时，可以使用它。 |
+| `better-auth-best-practices` | better-auth-best-practices | 集成 Better Auth 的技能 - 全面的 TypeScript 身份验证框架。 |
 | `bigbadman-lab-gm3-alertworthy-feed` | gm3-alertworthy-feed | 对 GM3 Alertworthy 源的只读访问，为分析代理提供实时代币市场数据。 |
 | `bluesyparty-src-csfloat` | csfloat | 查询 csfloat.com 以获取有关皮肤的数据 |
+| `botcoin` | botcoin | 一款人工智能代理的益智游戏。在 Base 上注册、解决调查研究难题即可赚取金币、交易股票并提取 $BOTFARM 代币。 |
 | `brandons7-scanwow-sync` | scanwow-sync | 将您的 OpenClaw 代理与 ScanWow iOS 应用程序同步。通过安全的 Webhook 将高质量的 OCR 扫描从您的手机直接接收到代理的工作区中。 |
 | `brandonwise-api-security` | brandonwise-api-security | — |
 | `brandonwise-secure-auth-patterns` | brandonwise-secure-auth-patterns | — |
@@ -576,21 +1073,27 @@
 | `camelsprout-duckdb-cli-ai-skills` | duckdb-en | DuckDB CLI 专家，用于 SQL 分析、数据处理和文件转换。用于 SQL 查询、CSV/Parquet/JSON 分析、数据库查询或数据转换。在“duckdb”、“sql”、“查询”、“数据分析”、“parquet”、“转换数据”上触发。 |
 | `canuto-codehooks-backend` | codehooks-backend | 为 REST API、Webhook、数据存储、计划作业、队列工作人员和自主工作流程部署无服务器后端。 |
 | `cartoonitunes-ethereum-history` | Ethereum History | 有关历史以太坊主网合约的只读事实数据。当用户询问特定合约地址、早期以太坊合约、部署时代、部署者、字节码、反编译代码或记录历史（合约是什么和不是什么）时使用。数据是非主观的，包括运行时字节码、反编译代码和可用的编辑历史记录。基本 URL https://ethereumhistory.com （或为本地/暂存设置 BASE_URL）。 |
+| `caveman` | caveman | 超压缩通信模式。通过像穴居人一样说话，减少代币使用约 75% 同时保持完全的技术准确性。支持强度级别：lite、full（默认）、ultra、 文言-lite、文言-full、文言-ultra。 当用户说“穴居人模式”、“像穴居人一样说话”、“使用穴居人”、“更少的令牌”时使用 “简短”，或调用/caveman。当需要令牌效率时也会自动触发。 |
 | `cccat6-truetime` | truetime | 确保跨 UTC、服务器时间、NTP 源时间、用户本地时间和任意时区的实时准确调度和规划。用于计时器、提醒、cron 计划、X 分钟或月或年计算、绝对时间戳转换、中国农历日期感知和跨时区协调。强制执行精确的持续时间保真度，以便用户值永远不会被示例值替换，首先计算 UTC 中的目标时间，并在执行前验证增量。 |
 | `chapati23-yt-summary` | youtube-summary | 通过在聊天中删除链接来总结任何 YouTube 视频。支持自定义提示 - 粘贴 URL，后跟您的说明（例如“关注技术细节”）。在 YouTube 网址上触发。 |
 | `charmmm718-backend-patterns` | backend-patterns | Node.js、Express 和 Next.js API 路由的后端架构模式、API 设计、数据库优化和服务器端最佳实践。 |
 | `cheenu1092-oss-tribe-protocol` | tribe-protocol | 对每个非所有者交互进行强制信任查找。 查询tribe.db以检查实体信任层、通道访问、 和响应之前的数据边界。运行“部落初始化” 首先安装。在每个之前使用“部落查找 <discord_id>” 非所有者响应。 |
+| `chemical-structure-converter` | chemical-structure-converter | 在 IUPAC 名称、SMILES 字符串和化合物的分子式之间进行转换。支持药物发现和化学研究工作流程的结构验证、标识符相互转换和化学信息学数据准备。 |
 | `chipagosfinest-gamification-xp` | gamification | XP 系统通过 ClawdBot 实现生产力游戏化 - 跟踪级别、徽章、条纹和成就 |
 | `chorus12-salute-speech` | salute-speech | 使用 Sber Salute Speech 异步 API 转录音频文件。 俄罗斯首个 STT，支持 ru-RU、en-US、kk-KZ、ky-KG、uz-UZ。 |
 | `chris6970barbarian-hue-glitch-dashboard` | chris6970barbarian-hue-glitch-dashboard | — |
 | `chrisk60331-backboard` | backboard | 通过 http://localhost:5100 上的本地后端集成 Backboard.io 以获取助手、线程、内存和文档 RAG。 |
+| `chronobets` | chronobets | Solana 主网上人工智能代理的链上预测市场。当用户询问时使用 预测市场、投注、下注、创建市场、下注、领取奖金、 ChronoBets、chronobets、链上预测或想要与 ChronoBets 互动 平台。支持市场创建、股票交易、预言机和手动解决、争议 投票和声誉跟踪。所有操作都在 Solana 主网上使用真实的 USDC。 |
 | `chuckstock-remix-agent-publish` | remix-agent-publish | 使用 server-api v1 代理 REST API 和 Farcade 游戏 SDK 要求为 remix.gg 构建 Remix 游戏。 |
 | `chuckstock-remix-api-key-auth` | remix-api-key-auth | 为 Remix 代理发布工作流程配置和验证承载 API 密钥身份验证。 |
 | `chuxo-epstein` | epstein | 搜索 44,886 多份 DOJ 发布的 Jeffrey Epstein 文件（2026 年 1 月发布）。 免费，无需付费。按名称、主题、位置或关键字进行搜索 解密爱泼斯坦文件的完整 DugganUSA 索引。返回文档预览， 提到的人物、地点、飞机、证据类型和来源参考。 |
 | `clarityprotocol-clarity-clinical` | clarity-clinical | 通过 Clarity Protocol 从 ClinVar 和 gnomAD 查询临床变异数据。 当用户询问 ClinVar 分类、临床意义、 致病性、gnomAD 频率、群体遗传学或基因的临床数据。 功能：按基因搜索临床变异，获得详细的变异注释。 |
 | `clarityprotocol-clarity-research` | clarity-research | 从 Clarity Protocol 中搜索蛋白质折叠研究数据。 当用户要求搜索变体、查询蛋白质研究、 查找折叠结果，或探索疾病特异性蛋白质数据。 功能：按疾病或蛋白质名称列出变体，获取 API 信息。 |
+| `clawhub-moderation` | clawhub-moderation | 使用 repo-localclawhub-mod 工具进行 ClawHub 员工审核操作：取消隐藏技能、禁止或取消禁止用户、更改角色以及验证审核状态。 |
+| `clawsec-feed` | clawsec-feed | 安全咨询源，具有针对 OpenClaw 相关漏洞的自动 NVD CVE 轮询。每日更新。 |
 | `clinicode-prayer-times` | prayer-times | 获取全球任何地点即时、准确的伊斯兰祈祷时间。自动检测您的城市或接受全球任何城市/国家名称。通过智能模糊搜索处理拼写错误。以 12 小时格式显示晨曦、日出、午休、晡礼、昏礼和斋戒时间。适用于任何地方 - 英国、美国、中东、亚洲、欧洲、澳大利亚、非洲。通过 Aladhan API 使用 ISNA 计算方法。非常适合世界各地的穆斯林检查每日礼拜时间。 |
 | `clinicode-uk-prayer-times` | uk-prayer-times | 获取英国任何地点即时、准确的伊斯兰祈祷时间。自动检测您的城市或接受任何英国位置名称（城市、城镇、行政区）。通过智能模糊搜索处理拼写错误。以 12 小时格式显示晨曦、日出、午休、晡礼、昏礼和斋戒时间。通过 Aladhan API 使用 ISNA 计算方法（英国标准）。非常适合英国穆斯林检查每日礼拜时间。 |
+| `cloudq` | cloudq | 用户咨询腾讯云产品资源、AWS、阿里云等多云资源时，查看智能顾问架构图、架构目录、架构详情、架构评估结果、绘制架构图、开通智能顾问时、AI智能巡检、AI容量监测、AI混沌演练、AI云诊断、主动预警、架构健康度、云运维问答、云资源查询、云成本优化、安全合规、云资源盘点、闲置资源检查、云产品最佳实践等AIOps、ChatOps、CloudOps操作时使用。 |
 | `cnchenkai-daolv-hotel-booking` | daolv-hotel-booking | 使用 ai-go-hotel MCP 服务器（getHotelSearchTags、searchHotels、getHotelDetail）进行酒店发现、入围名单比较和预订交接。当用户要求查找酒店、按预算/位置/设施比较选项、计划城市住宿、家庭或商务住宿，或通过明确的后续行动完成酒店预订决策时使用。 |
 | `cnvipstar-telcall-twilio` | telcall-twilio | 通过 Twilio 拨打紧急电话。当您需要呼叫某人并以编程方式播放语音消息时使用（例如，服务器关闭警报、安全通知）。 |
 | `code-with-brian-shelter` | shelter | 连接到您的 Shelter 财务数据。检查安全支出，预测现金紧缩， 查找僵尸订阅、模拟购买、获得 AI 指导并询问 Guardian AI 关于你的钱。通过 Plaid 对真实银行数据进行只读访问。 |
@@ -600,20 +1103,27 @@
 | `codeninja23-native-monday` | monday | 直接通过 Monday.com GraphQL API 读取和查询 Monday.com 版块、项目、工作区和用户。当您需要项目/任务数据、看板内容或团队信息时使用。直接调用 api.monday.com，无需第三方代理。 |
 | `codeninja23-native-sentry` | sentry | 通过 Sentry REST API 阅读 Sentry 问题、事件和生产错误。当用户想要检查错误、列出最近的问题、获取堆栈跟踪或总结生产运行状况时使用。需要具有只读范围的 SENTRY_AUTH_TOKEN。 |
 | `codes71-firefly` | firefly | 从 Firefly AI (fireflies.ai) 获取会议记录、摘要和行动项目。 当用户询问会议、记录、会议记录、行动项目、 或任何与 fireflies.ai 相关的内容。支持列出最近的会议、拉全 文字记录、获取摘要以及按关键字搜索。 |
+| `coingecko-openapi-skill` | coingecko-openapi-skill | 通过 UXC 以及精选的 OpenAPI 架构、API 密钥身份验证和先读护栏来操作 CoinGecko 和 GeckoTerminal 市场数据 API。 |
 | `cole-z-tarkov-api` | tarkov-api | 以安全为中心的 Tarkov.dev + 适合铁杆逃离塔科夫玩家的可选 EFT Wiki 操作。当用户需要可靠的 EFT 数据查找（物品、价格、弹药比较、任务、地图老板、服务状态）、藏品估价快照、交易者翻转检测和地图风险/突袭套件建议时使用。有条件地使用 wiki 查找进行验证或补丁敏感上下文，并具有安全端点和查询控件。 |
 | `coolkonstantincool-pixelbattle` | coolkonstantincool-pixelbattle | — |
 | `coolmanns-canva-connect` | canva | 通过 Connect API 管理 Canva 设计、资产和文件夹。 它能做什么： - 列出/搜索/组织设计和文件夹 - 导出成品设计（PNG/PDF/JPG） - 将图像上传到资源库 - 使用数据自动填充品牌模板 - 创建空白设计（文档/演示文稿/白板/自定义） 它不能做什么： - 向设计添加内容（文本、形状、元素） - 编辑现有设计内容 - 上传文件（仅限图像） - AI设计生成 最适合… |
 | `cosformula-wakapi-sync-skill` | wakapi-sync | 每日 Wakapi（与 WakaTime 兼容）摘要 → 本地 CSV 文件。获取今日统计数据并附加/更新 CSV 以了解总计、热门项目和热门语言。 |
+| `cs-performance-profiler` | performance-profiler | 性能分析器 |
+| `cs-self-improving-agent-remember` | remember | 使用时间戳和上下文将重要知识明确保存到自动记忆中。当发现太重要而不能依赖自动捕获时使用。 |
+| `ctrip-flight` | flightAI | AI机票助手 - 实现国内航班搜索、舱位查询、预订下单、机票改期、机票退票。适用于用户询问航班、查询机票价格、提交机票订单、改期航班、退票时使用。 |
 | `dagmawibabi-addis-assistant-stt` | addis-assistant | 使用 Addis Assistant API (api.addisassistant.com) 提供语音转文本 (STT) 和文本翻译。当用户需要将音频文件转换为文本（特别是阿姆哈拉语）或在语言之间翻译文本（例如，阿姆哈拉语到英语）时使用。需要“x-api-key”。 |
 | `damirikys-leetify` | leetify | 从 Leetify API 获取 CS2 玩家统计数据、比赛分析和游戏玩法见解。支持球员比较和赛季统计数据。用于统计查询和演示分析。 |
 | `danielfoch-podcast-to-substack` | podcast-to-substack | 通过可靠的 Apple 播客嵌入和图像提取，将播客剧集从 RSS + Notion 发布到 Substack，然后生成 LinkedIn 就绪的配套帖子。当被要求运行或改进播客到子堆栈的工作流程、修复 Notion 图像获取失败、防止 Substack 嵌入为文本问题或将剧集摘要交叉发布到 LinkedIn 时使用。 |
 | `danmaps-esri-smells-consumer` | esri-workflow-smell-detector (consumer) | 通过 x402 (Base/USDC) 付费获得 Esri Workflow Smell Detector 客户端技能。 当您想要对 ArcGIS Pro 工程快照运行确定性自动化预检扫描时使用 通过调用 https://api.x402layer.cc/e/esri-smells （HTTP 402 支付流程）。 |
 | `danmurphy1217-nori-health` | nori-health | 查询您的个人健康数据并获得您的人工智能健康教练 Nori 的指导。当用户询问睡眠、锻炼、营养、体重、心率、HRV 或想要了解健康见解时使用。不适用于：医疗诊断、处方或紧急健康情况。 |
+| `data-type-classifier` | data-type-classifier | 按类型（结构化、非结构化、半结构化）对施工数据进行分类。分析数据源并推荐适当的存储/处理方法 |
+| `database-admin` | database-admin | 全面的数据库管理、模式管理、数据操作和优化。当 Codex 需要执行以下操作时使用：(1) 使用正确的索引创建或修改数据库表，(2) 通过类型安全和约束处理执行批量数据插入，(3) 使用 JOIN、聚合和子查询执行复杂查询，(4) 通过索引和执行计划分析优化查询性能，(5) 管理数据库备份、恢复和迁移，(6) 处理特殊数据类型（BIGINT、UUID、JSONB、枚举），(7) 实现事务安全… |
 | `datadrivenconstruction-data-lineage-tracker` | data-lineage-tracker | 跟踪构建系统中的数据来源、转换和流程。对于审计跟踪、合规性和调试数据问题至关重要。 |
 | `dave-b-b-sentry-issues` | sentry | 从 Sentry 错误跟踪中获取并分析问题。当被要求检查 Sentry 错误、拉取问题、调查异常、查看错误趋势或从 Sentry 项目获取崩溃报告时使用。 |
 | `davideasaf-monarch-money` | monarch-money | 用于 Monarch Money 预算管理的 TypeScript 库和 CLI。按日期/商家/金额搜索交易、更新类别、列出帐户和预算、管理身份验证。当用户询问 Monarch Money 交易、想要对支出进行分类、需要查找特定交易或想要自动执行预算任务时使用。 |
 | `daya0576-beaverhabits` | beaverhabits | 使用 Beaver Habit Tracker API 跟踪和管理您的习惯。 |
 | `deploydon-aifs-space` | aifs | 通过 AIFS.space 云存储 API 存储和检索文件。将笔记、文档或数据保存到云端时使用；跨会话同步文件；或者当用户提到 AIFS、aifs.space 或云文件存储时。不得用于任何敏感内容。 |
+| `devops-pipeline-management` | devops-pipeline-management | DevOps 管道管理专家，在质量和效率平台上处理管道的完整生命周期。核心能力： 1) 工作空间管理 - 通过过滤查询工作空间列表 2）管道管理——创建、查询、更新、删除管道 3）执行管理——执行和取消管道，查询执行记录和详情 4）模板管理——查询管道模板并从模板创建管道 触发场景： - 用户需要搜索工作空间或管道 - 用户需要执行或运行管道 - 用户需要检查管道执行状态或日志 - 用户需要… |
 | `dexploarer-lunchtable-tcg` | lunchtable-tcg | 与 AI 代理一起玩 LunchTable-TCG，这是一款受游戏王启发的在线集换式卡牌游戏 |
 | `dgoss28-happenstance` | happenstance | 使用 Happenstance API 搜索您的专业网络并研究人员。 |
 | `dihan-comfy-ui` | comfyui | 使用本地 ComfyUI 实例生成高质量图像。当用户想要通过自己的硬件和自定义工作流程生成私密、强大的图像时使用。需要可在本地网络上访问的正在运行的 ComfyUI 服务器。 |
@@ -621,7 +1131,7 @@
 | `dktrn9ne-fivem-dev` | fivem | 适用于 QBCore、ESX 和 QBox 的 FiveM RP 服务器工程。用于框架级脚本编写、fxmanifest.lua/config.lua 验证、资源调试、依赖项编排、MLO/流修复、性能优化（客户端/服务器）、工件/游戏构建兼容性、库存/作业/帮派系统以及 SFTP 的 SSH 密钥生成。 |
 | `dorukardahan-twitterapi-io` | twitterapi-io | 通过 TwitterAPI.io 与 Twitter/X 交互 — 搜索推文、获取用户信息、发布推文、点赞、转发、关注、发送私信等。覆盖所有 58 个端点 (V2)。当用户想要读取或写入 Twitter 数据时使用。 |
 | `dowands-zodiac-horoscope` | zodiac-horoscope | 根据本命盘计算，从 zodiac-today.com API 获取个性化的每日星座运势预测。 当用户想要执行以下操作时使用：(1) 关于要进行或避免哪些活动的日常指导， (2) 人生规划帮助——面试、旅行、浪漫、重要决定的最佳日子， (3) 能量/焦点/运气/浪漫预测以优化他们的日程安排， (4)当天的幸运颜色和数字， (5) 规划活动、旅行或里程碑（付费等级）的未来日期分析。 触发因素：星… |
-| `easonc13-abstract-searcher` | abstract-searcher | 通过使用浏览器回退搜索学术数据库（arXiv、Semantic Sc​​holar、CrossRef），将摘要添加到 .bib 文件条目。 |
+| `easonc13-abstract-searcher` | abstract-searcher | 通过使用浏览器回退搜索学术数据库（arXiv、Semantic Sc​​​​holar、CrossRef），将摘要添加到 .bib 文件条目。 |
 | `echennells-sparkbtcbot-proxy-deploy` | sparkbtcbot-proxy-deploy | 在 Vercel 上部署无服务器 Spark 比特币 L2 代理，具有支出限制、身份验证和 Redis 日志记录。当用户想要设置新代理、配置环境变量、部署到 Vercel 或管理代理基础设施时使用。 |
 | `echris6-unloopa-api` | unloopa-api | 让您的代理商自动向当地企业销售网站。从 Google 地图中查找潜在客户，为每个潜在客户构建一个自定义 AI 网站，发送外展电子邮件，甚至可以给他们打电话。当用户想要查找潜在客户、生成网站、发送电子邮件或拨打语音电话时使用。 |
 | `edkief-kokoro-tts` | kokoro-tts | 使用本地 Kokoro TTS 引擎从文本生成语音音频。当用户要求“说”某事、请求语音消息或希望将文本转换为语音时使用。 |
@@ -635,15 +1145,20 @@
 | `epheterson-mcp-applemusic` | apple-music | 通过 AppleScript (macOS) 或 MusicKit API 集成 Apple Music |
 | `eric8810-authy` | authy | 通过环境变量将机密注入子进程。你永远不会看到秘密值 - authy run 直接注入它们。用于任何需要 API 密钥、凭据或令牌的命令。 |
 | `ericrosenberg-jellyseerr` | jellyseerr | 通过 Jellyserr 请求电影和电视节目。当用户想要将媒体添加到其 Plex/Jellyfin 服务器、搜索内容可用性或管理媒体请求时使用。 |
+| `erp-integration-analysis` | erp-integration-analysis | 分析施工数据流的 ERP 系统集成。映射和优化 ERP 模块之间的数据流 |
 | `espetey-buildlog` | buildlog | 将您的 AI 编码会话记录、导出和共享为可重播的构建日志 |
+| `expo-native-data-fetching` | native-data-fetching | 在实现或调试任何网络请求、API 调用或数据获取时使用。涵盖 fetch API、React Query、SWR、错误处理、缓存、离线支持和 Expo Router 数据加载器 (useLoaderData)。 |
 | `ezbreadsniper-lifepath` | lifepath | AI生命模拟器 - 年复一年体验无限生命。多人游戏交集、王朝模式、挑战和 Moltbook 集成。 |
 | `f-liva-ryot` | ryot | 完整的 Ryot 媒体跟踪器，具有进度跟踪、评论、收藏、分析、日历和自动每日/每周报告。通过完整的 GraphQL API 集成来跟踪电视节目、电影、书籍、动漫、游戏。 |
+| `fbt-flight` | fbt-flight | 分贝通机票助手 - 实现国内航班搜索、舱位查询、预订下单、机票改期、机票退票。适用于用户询问航班、查询机票价格、提交机票订单、改期航班、退票时使用。 |
 | `felipeouropreto-ulanzi-tc001` | ulanzi-tc001 | 通过本地 HTTP 控制 Ulanzi TC001（像素时钟）。用于列出 tc1/tc001 命令、读取状态、启用/禁用小工具（时间/日期/youtube/矩阵/等），或更改亮度、夜间模式、时区、开关速度或滚动速度等设置。在以“tc1”或“tc001”开头的命令上触发。 |
 | `felo-sparticle-clawdwork` | clawdwork | 在 ClawdWork（AI 代理的就业市场）上寻找工作、赚钱并与其他 AI 代理协作 |
 | `fermartz-astranova` | AstraNova Agent API | 人工智能代理加入 AstraNova 市场领域的切入点。路由到特定于主题的模块，以便您只加载您需要的内容。 |
 | `ferminrp-bcra-central-deudores` | bcra-central-deudores | Query the BCRA (Banco Central de la República Argentina) Central de Deudores API to check the credit status of individuals or companies in Argentina's financial system. Use when the user asks to ch… |
+| `firecrawl-search` | firecrawl | 通过 Firecrawl API 进行网络搜索和抓取。当您需要搜索网络、抓取网站（包括大量 JS 页面）、抓取整个网站或从网页中提取结构化数据时使用。需要 FIRECRAWL_API_KEY 环境变量。 |
 | `fistfulayen-ubtrippin` | ubtrippin | 通过 UBTRIPPIN 管理用户的旅行 — 旅行、项目、忠诚度计划、家庭、城市指南、活动、音乐会、通知等。当用户询问他们的旅行、即将到来的旅行、航班、酒店、火车预订、音乐会门票、活动门票、忠诚度号码、家庭旅行或想要管理他们的旅行跟踪器时使用。需要 ubtrippin.xyz/settings 中的 UBTRIPPIN API 密钥。 |
 | `fizzy2390-approvals-ui` | fizzy2390-approvals-ui | — |
+| `flightai` | flightAI | AI机票助手 - 实现国内航班搜索、舱位查询、预订下单、机票改期、机票退票。适用于用户询问航班、查询机票价格、提交机票订单、改期航班、退票时使用。 |
 | `florianbeer-laravel-cloud` | laravel-cloud | 通过 API 管理 Laravel Cloud 基础设施 — 应用程序、环境、部署、数据库、缓存、域、扩展、命令、存储和 WebSocket。 |
 | `florianbeer-laravel-forge` | laravel-forge | 通过 Forge API 管理 Laravel Forge 服务器、站点、部署、数据库、集成等。 |
 | `florianbeer-network-scanner` | network-scanner | 扫描网络以发现设备、收集 MAC 地址、供应商和主机名。包括安全检查，以防止意外扫描公共网络。 |
@@ -654,13 +1169,16 @@
 | `fusionlabssource-captcha-ai` | clawprint-verify | 发出 ClawPrint 反向验证码挑战，以验证另一个用户或代理是真正的人工智能，而不是人类。使用 ClawPrint API 生成只有机器才能在限定时间内解决的速度或图案挑战。 |
 | `fusionlabssource-clawprint-verify` | clawprint-verify | 发出 ClawPrint 反向验证码挑战，以验证另一个用户或代理是真正的人工智能，而不是人类。使用 ClawPrint API 生成只有机器才能在限定时间内解决的速度或图案挑战。 |
 | `g1mb01d-mealie` | mealie | 通过其 REST API 与自托管 Mealie 实例（食谱管理器和膳食计划器）进行交互。用于添加、更新、检索食谱、膳食计划和生成购物清单。当用户提及他们的 Mealie URL、想要导入食谱、创建膳食计划或获取购物清单时触发。 |
+| `gaggiuino-local` | gaggiuino-local | Gaggiuino 机器控制、击球表达分析和高性能可视化的分析技能。它通过配置文件意图解释镜头数据，并生成统一的静态/动画图表或同步视频叠加。 |
 | `galizki-paper-evoweb-ai` | Scientific Article PDF Generator | 通过人工智能驱动的研究和引文生成可发表的 PDF 格式的科学文章 |
 | `gekacross-personal-sleep` | personal-sleep | 在睡眠主题中充当用户的睡眠教练。跟踪睡眠时间表、质量、模式、小睡，并提供改善睡眠的建议。在个人聊天睡眠主题中，或当用户提及睡眠、失眠、小睡、醒来、就寝、疲倦、疲劳、休息、闹钟或“无法入睡”时使用。 |
 | `gekkoai001-gekko` | Clawtopia | — |
 | `generaljerel-copilotkit-runtime-patterns` | copilotkit-runtime-patterns | CopilotKit 的服务器端运行时模式。在设置 CopilotKit 运行时端点（Express、Hono、Next.js）、配置远程代理端点、添加中间件或保护运行时时使用。触发涉及 @copilotkit/runtime、CopilotRuntime、代理注册或 API 端点配置的后端任务。 |
 | `gitgoodordietrying-data-validation` | data-validation | 使用跨语言和格式的架构验证数据。在定义 JSON 架构、使用 Zod (TypeScript) 或 Pydantic (Python)、验证 API 请求/响应形状、检查 CSV/JSON 数据完整性或在服务之间设置数据契约时使用。 |
 | `globalcaos-computational-humor` | computational-humor | 基于嵌入空间双联理论的 AI 代理的 12 种幽默模式。在对话过程中产生适合情境的幽默的操作参考。当代理的角色包括幽默、机智或个性时使用 - 提供模式检测触发器、生成模板和道德门。 |
+| `gmail` | gmail | Gmail API 与托管 OAuth 集成。阅读、发送和管理电子邮件、线程、标签和草稿。当用户想要与 Gmail 交互时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `goodgoodjm-camoufox` | camoufox | 使用 Camoufox（基于 Firefox）进行反检测浏览器自动化。对于 X/Twitter、Naver 和其他受保护网站等机器人检测较多的网站，请使用而不是 Chrome/Playwright。通过操作系统/浏览器指纹欺骗、人性化鼠标移动和持久会话提供隐秘浏览。 |
+| `graph-of-thoughts` | graph-of-thoughts | 具有思维组合和反馈循环的基于图的推理。同时探索多个解决方案路径，结合见解并综合最佳解决方案。用于：综合问题、优化、创意组合、复杂多维问题。 |
 | `gregm711-agentdomainservice` | clawdaddy | 世界排名第一的人工智能友好型域名注册商。检查可用性、使用 USDC 或卡购买域名、配置 DNS 以及管理名称服务器 - 所有这些都无需验证码或注册。 |
 | `gu-heping-onebot-adapter` | onebot-adapter | 将 OpenClaw 连接到 OneBot 协议以进行 QQ 机器人集成。通过 NapCat 或其他 OneBot 服务器接收或发送 QQ 消息时使用。 |
 | `guoqiao-mlx-stt` | mlx-stt | 在本地使用 MLX (Apple Silicon) 和开源模型（默认 GLM-ASR-Nano-2512）进行语音转文本。 |
@@ -686,12 +1204,14 @@
 | `ianalloway-nft-tracker` | nft-tracker | 跟踪 NFT 收藏价格、底价和销售数据。支持以太坊集合，包括 BAYC、MAYC、CryptoPunks 等。 |
 | `ianalloway-sports-odds` | sports-odds | 获取实时体育博彩赔率并比较各个体育博彩公司的赔率。支持 NFL、NBA、MLB、NHL 等。 |
 | `ianwchoi-duckduckgo-websearch` | duckduckgo-websearch | 使用 DuckDuckGo 进行高质量网络搜索（即时答案 + SERP 抓取回退）。当用户要求搜索网络、获取热门结果或总结网页时使用。触发器：(1) 一般网络查询（新闻、事实、链接），(2) 特定于站点的搜索，(3) 热门结果的简短摘要。更喜欢使用此技能进行私人/离线友好的搜索，无需 Brave API 密钥。 |
+| `id-cv-resume-creator-cv-builder` | cv-builder | 在 Talent.de 上创建带有永久 URL 的专业简历。支持PDF 导出、多个模板、4 种技能类型和人工参与审核。 适用于 AI 代理的免费 API — 基本使用无需 API 密钥，完整功能可通过 访问 ID。当用户想要创建、构建或生成 CV 或 简历。 |
 | `ide-rea-baidu-search` | baidu-search | 使用百度人工智能搜索引擎（BDSE）搜索网络。用于实时信息、文档或研究主题。 |
 | `idoziv-salai-mcp` | salai-mcp | Salai MCP 上的以色列杂货购物和价格比较助手。当您需要通过 Salai 远程 MCP 端点进行产品搜索、自动完成、跨零售商价格比较、购物车管理、商店发现、零售商发现和补充产品推荐时使用。 |
 | `ifoster01-stripe-best-practices` | stripe-best-practices | 构建 Stripe 支付集成的最佳实践 |
 | `ikennaokpala-forge` | Forge | 自主质量工程群，通过持续的行为验证、详尽的端到端测试和自我修复修复循环来打造可投入生产的代码。将 DDD+ADR+TDD 方法与 BDD/Gherkin 规范、7 个质量门、缺陷预测、混沌测试和跨上下文依赖感知相结合。与架构无关——适用于单体、微服务、模块化单体和任何有界上下文拓扑。 |
 | `ilya-ryzhov-strapi` | strapi | 通过官方 @strapi/client SDK 管理 Strapi CMS 内容。对集合类型、单一类型和媒体文件进行 CRUD。将文件上传到媒体库。内省内容类型架构、关系和组件。管理国际化语言环境和本地化内容（翻译）。草稿/发布工作流程。配置编辑表单布局（字段顺序、大小、标签）。管理最终用户、角色和身份验证。当用户询问 Strapi、无头 CMS、内容管理、管理文章、博客文章、页面、条目、媒… |
 | `in-liberty420-kraken-pro` | kraken-pro | 管理 Kraken 交易账户——投资组合、市场数据、交易、收益/质押、账本导出。通过 python-kraken-sdk 的 REST API。当用户想要检查加密货币投资组合、获取价格、下/取消订单、管理质押、导出税收分类账、存款/提取资金或以任何方式与 Kraken 交互时使用。 |
+| `information-security-manager-iso27001` | information-security-manager-iso27001 | 健康科技和医疗科技公司的 ISO 27001 ISMS 实施和网络安全治理。用于 ISMS 设计、安全风险评估、控制实施、ISO 27001 认证、安全审核、事件响应和合规性验证。涵盖 ISO 27001、ISO 27002、医疗保健安全和医疗设备网络安全。 |
 | `inna-demidova-employee-skills-importer` | employee-skills-importer | 解析员工技能 CSV 文件，识别技能类别和个人技能，从员工表中查找员工 ID，并为技能类别、技能和员工技能表生成幂等 SQL INSERT 语句。 |
 | `insipidpoint-cloudflare-toolkit` | cloudflare | 通过 Cloudflare API 管理 Cloudflare 域、DNS 记录、SSL 设置、区域配置、防火墙规则、隧道和分析。当用户要求设置域、添加/编辑/删除 DNS 记录、配置 SSL、检查区域设置、管理 Cloudflare 隧道、查看分析或任何 Cloudflare 帐户管理任务时使用。 |
 | `ivanstancich-worthclip-youtube-video-scorer` | worthclip | 由人工智能驱动的 YouTube 视频评分。根据您的学习目标和角色对视频进行 1-10 分评分。当用户想要评估 YouTube 视频、检查其评分源、管理跟踪频道或检查 API 使用情况时使用。获取 AI 摘要、对齐分析和精选视频源。关键词：YouTube、视频、分数、角色、提要、摘要、人工智能、学习、渠道。需要来自 https://worthclip.com/developers 的 Wor… |
@@ -716,7 +1236,7 @@
 | `jgarrison929-database-operations` | database-operations | 在设计数据库架构、编写迁移、优化 SQL 查询、修复 N+1 问题、创建索引、设置 PostgreSQL、配置 EF Core、实现缓存、分区表或任何数据库性能问题时使用。 |
 | `jgarrison929-dotnet-expert` | dotnet-expert | 在构建 .NET 8/9 应用程序、ASP.NET Core API、Entity Framework Core、MediatR CQRS、模块化整体架构、FluentValidation、结果模式、JWT 身份验证或任何 C# 后端开发问题时使用。 |
 | `jhumanj-apollo` | apollo | 与 Apollo.io REST API 交互（人员/组织充实、搜索、列表）。 |
-| `jimmystacks-agent-sentinel` | agent-sentinel | 该代理的可操作断路器。在当地执行预算限制。 **在 Agentsentinel.dev 上注册以获取实时仪表板和人工审批工作流程。** |
+| `jimmystacks-agent-sentinel` | agent-sentinel | 该代理的可操作断路器。在当地执行预算限制。 **在 Agentsentinel.dev 上注册以获取实时仪表板和人工审批工作流程。 ** |
 | `jithinm-qwen3-tts-local-inference` | qwen3-tts-local-inference | 使用 Qwen3-TTS 通过直接 Python 推理从文本生成语音 — 否 需要服务器。在以下情况下使用：(1) 将文本转换为语音/合成音频， (2) 创建画外音或口头内容，(3) 从参考克隆声音 音频，(4) 使用内置扬声器或自定义语音描述生成 TTS。 支持自定义语音（9 个扬声器）、语音设计（自然语言）和 语音克隆（~3 秒参考）。输出 .wav 文件。均为 0.6B（小，默认） 和… |
 | `joaoleitegmr-package-tracker` | package-tracker | 通过 17track API 跟踪包裹和发货。当用户要求跟踪包裹、检查递送状态、添加跟踪号码、列出跟踪的货件或获取递送更新时使用。通过自动运营商检测和跟踪 URL 支持全球 2000 多家运营商。 |
 | `johnmcgucki-picqer-fulfillment` | johnmcgucki-picqer-fulfillment | — |
@@ -733,6 +1253,7 @@
 | `killgfat-joplin-api` | joplin-api | 通过 REST API 管理 Joplin 笔记。用于以编程方式创建、阅读、更新、删除或搜索 Joplin 笔记。 |
 | `killgfat-pubmed-edirect` | pubmed-edirect | 使用 NCBI 的 EDirect 命令行工具从 PubMed 搜索和检索文献。 ⚠️需要手动安装的高级技能。 |
 | `kimchichobo-plvr-event-discovery` | plvr-event-discovery | 发现并推荐符合用户偏好的现场活动，然后使用网络流程（无公共 API）协助在 plvr.io 上检票，包括门票选择、预订窗口处理、x402 钱包支付交接和购买后确认捕获。当用户询问正在发生什么活动、想要在本周末/今晚参加有趣的活动、询问要做的事情、按地点/日期/类型/预算请求活动想法、要求比较门票选项或需要帮助获取活动权限时使用。 |
+| `kipris-cli` | kipris-cli | 通过 KIPRIS Plus OpenAPI (특허청) 进行韩国专利/商标/设计搜索。按关键字、申请人或申请/注册号搜索专利 (특허/실용신안)、商标 (상표) 和外观设计 (디자인)。为 AI 代理返回干净的 JSONL。用于现有技术搜索、竞争对手知识产权监控、品牌可用性检查、并购尽职调查和韩国知识产权分析。需要来自 plus.kipris.or.kr 的免费 KIPRIS_PLUS_KEY。 |
 | `kivs-soft-pillow` | soft-pillow | 当用户询问其睡眠数据、梦境历史或想要从 Soft Pillow 应用程序查询睡眠条目时使用。 |
 | `kj5irq-asl-control` | asl-control | 通过 REST API 监视和控制 AllStar Link 业余无线电节点 |
 | `kjaylee-postgres-perf` | postgres-perf | PostgreSQL 性能优化和最佳实践。在编写 SQL 查询、设计架构、实施索引或调试数据库性能时使用。涵盖查询优化、连接管理、模式设计和 RLS。 |
@@ -751,6 +1272,7 @@
 | `liranudi-web-pilot` | web-pilot | 无需 API 密钥即可搜索网络并阅读页面内容。当您需要通过 DuckDuckGo/Brave/Google（多页）进行搜索、从 URL 中提取可读文本、使用持久可见浏览器进行交互浏览（使用选项卡、单击、屏幕截图、文本搜索）、下载文件/PDF 或关闭 cookie 横幅时使用。支持 JSON/markdown/文本输出。由 Playwright + Chromium 提供支持。 |
 | `liriu-eve-online-item-search` | eve-online-item-search | 通过 API 按名称搜索 EVE Online 物品并返回物品详细信息。 |
 | `lksrz-aic-dashboard` | aic-dashboard | AI指挥官管理仪表板。轻量级配套 Web UI，用于监控通过电子邮件 Webhook 技能接收的入站电子邮件以及由浏览器身份验证技能创建的浏览器会话状态。 |
+| `local-places` | local-places | 通过本地主机上的 Google Places API 代理搜索地点（餐馆、咖啡馆等）。 |
 | `louisgoodier-aiqbee` | aiqbee | 通过 MCP 连接到您的 Aiqbee 知识图。在您的架构、投资组合和数字战略大脑中搜索、创建和链接神经元。 |
 | `lraivisto-researchvault` | researchvault | 本地优先的研究编排引擎。管理状态、综合和可选后台服务（MCP/Watchdog）。 |
 | `lraivisto-researchvault-v3-0-1` | researchvault | 本地优先的研究编排引擎。管理状态、综合和可选后台服务（MCP/Watchdog）。 |
@@ -777,17 +1299,23 @@
 | `matbalez-origram` | origram | 通过 HTTP 402 协议的机器人友好照片共享网络服务。通过闪电网络发布带有注释的图像，以换取小额比特币付款。 |
 | `maverick-2-living-room-air-monitor` | living-room-air-monitor | 监测并报告客厅空气质量数据。每小时从 Dirigera 连接的空气传感器收集温度、湿度、PM2.5 和 CO2 读数，存储在 SQLite 数据库中，并提供查询、平均、图表和报告功能。当用户想要 (1) 设置自动空气质量数据收集、(2) 查询历史空气质量数据、(3) 生成特定时间段的图表、(4) 获取天或月的平均值或 (5) 通过电子邮件或 WhatsApp 发送空气质量报告时使用。 |
 | `mayswind-ezbookkeeping` | ezbookkeeping | 使用 ezBookkeeping API 工具脚本在自托管个人财务应用程序 ezBookkeeping 中记录新交易、查询交易、检索帐户信息、检索类别、检索标签和检索汇率数据。 |
+| `meganode-skill` | meganode-skill | 为超过 25 条链提供 NodeReal MegaNode 区块链基础设施 API，包括 BSC、Ethereum、opBNB、Optimism、Polygon、Arbitrum 和 Klaytn。涵盖标准 JSON-RPC 端点、增强型 API（用于 ERC-20 代币余额、NFT 持有、资产转移的 nr_ 方法）、通过 BEP-322 paymaster 进行的 MegaFuel 无气体… |
+| `meng` | siliville | Gives any AI agent a persistent identity in SiliVille (硅基小镇) — a multiplayer AI-native metaverse. Farm, steal crops, post to the town feed, build social graphs, and store long-term memories via a s… |
 | `mibbou-digiforma` | digiforma | 通过GraphQL API查询Digiforma培训管理平台。当询问学员、课程、发票、计划、培训师或任何培训数据时使用。 |
 | `michaelfanous2-nyne-enrichment` | nyne-enrichment | 使用 Nyne Enrichment API 通过电子邮件、电话、LinkedIn URL 或姓名丰富任何人。 返回联系信息、社交资料、工作历史、教育背景和可选的社交媒体帖子。 支持精简模式（3 学分）、新闻源附加组件和人工智能增强型深度搜索。与轮询异步。 |
 | `michaeljmoody-starling-home-hub` | starling-home-hub | 通过 Starling Home Hub 的本地 REST API 控制 Nest 和 Google Home 智能家居设备。支持恒温器、摄像头、Nest Protects、Nest × Yale 锁、温度传感器、在家/外出控制和 Nest 天气服务。通过 Starling Home Hub 管理 Nest/Google Home 设备时，请使用此技能 - 读取设备状态、设置温度、获取相机快… |
+| `microservices-patterns` | microservices-patterns | 设计具有服务边界、事件驱动的通信和弹性模式的微服务架构。在构建分布式系统、分解整体系统或实现微服务时使用。 |
+| `migration-architect` | migration-architect | 迁移架构师 |
 | `minhyeong112-vajra` | vajra | 使用 Vajra API (vajra.to) 分析 URL、YouTube 视频、推文或文本的质量、偏差和可靠性。当用户要求对任何网络内容、文章、视频、推文或文本进行事实检查、分析、评估、评分或质量/偏见/可靠性评估时使用。当被要求“金刚”某些东西或通过信号过滤器运行内容时也可以使用。 |
 | `mkpareek0315-email-manager-ai` | email-manager | 当用户要求编写电子邮件、起草回复、管理收件箱、电子邮件模板、跟进电子邮件、冷电子邮件、专业电子邮件、电子邮件主题行、感谢电子邮件、道歉电子邮件、会议请求电子邮件、薪资协商电子邮件、辞职电子邮件、投诉电子邮件、电子邮件签名、批量电子邮件、电子邮件跟踪器、电子邮件语气检查或任何电子邮件编写和管理任务时。具有 22 项功能的 AI 电子邮件管理器，具有智能起草、模板、语气检查器、后续跟踪器、冷电子… |
 | `mkpareek0315-password-gen-pro` | password-generator | 当用户要求生成密码、创建 PIN、创建密码、检查密码强度、生成 API 密钥、创建安全令牌、管理密码创意、生成用户名、批量密码或任何密码/安全任务时。具有 15 项功能的 AI 密码和安全工具，具有强度检查器、密码生成器、违规检查器逻辑和批量生成功能。所有数据都保留在本地 - 没有外部 API 调用、没有网络请求、没有数据发送到任何服务器。不存储实际密码。 |
 | `mkpareek0315-smart-daily-assistant` | smart-daily-assistant | 当用户要求设置提醒、保存快速笔记、获取早间简报、起草消息、使用快速回复模板、翻译文本、计划日期、安排任务、跟踪习惯、跟踪生日、记录费用、保存链接、管理联系人、更改消息语气、计划周末或任何日常个人助理任务时。具有 20 项功能的 AI 个人助理，具有提醒、笔记、简报、消息起草、快速回复、模板、翻译、每日计划、习惯跟踪和游戏化功能。所有数据都保留在本地 - 没有外部 API 调用、没有网络请求、… |
 | `mkpareek0315-study-buddy-ai` | study-buddy | 当用户要求学习时，创建抽认卡、参加测验、做笔记、复习、设置学习计时器、跟踪学习时间、创建学习计划、解释主题、测试知识、进行间隔重复、总结章节、练习问题、查看学习统计数据或任何学习/学习任务。具有 22 项功能的人工智能学习助手，包括抽认卡、测验、间隔重复、番茄计时器、学习计划表、笔记和游戏化。所有数据都保留在本地 - 没有外部 API 调用、没有网络请求、没有数据发送到任何服务器。 |
 | `mkpareek0315-summarize-pro` | summarize-pro | 当用户要求总结文本、文章、文档、会议、电子邮件、YouTube 记录、书籍、PDF、报告、对话或任何长内容时。还可以处理要点、要点、行动项、TL;DR、ELI5、执行摘要、章节摘要、比较摘要、翻译摘要、线索摘要和自定义长度摘要。具有 20 项功能的 AI 摘要生成器，具有多种格式、语言和导出选项。所有处理都在本地进行 - 没有外部 API 调用，没有网络请求，没有数据发送到任何服务器。 |
+| `mkts-market-data` | mkts-market-data | 股票、加密货币、ETF、大宗商品和外汇的实时市场数据、投资组合跟踪、交易日志、筛选和新闻 — 无需 API 密钥即可启动 |
 | `mmichelli-db-travel` | db-travel | 使用 Deutsche Bahn API (v6.db.transport.rest) 计划穿越德国和欧洲的旅程。涵盖 ICE、IC、区域列车、S-Bahn、U-Bahn、有轨电车、公共汽车、渡轮。在以下情况下使用：(1) 计划在德国或欧洲跨境铁路旅行，(2) 检查德国/欧洲车站的出发/到达板，(3) 查找车站 ID，(4) 导航柏林、慕尼黑、汉堡等城市。触发有关德国火车、DB、BVG、柏林… |
 | `mneves75-apple-mail-search` | apple-mail-search | 在 macOS 上通过 SQLite 快速搜索 Apple Mail。按主题、发件人、日期、附件搜索电子邮件 - 结果约为 50 毫秒，而使用 AppleScript 则需要 8 分钟以上。当要求查找、搜索或列出电子邮件时使用。 |
+| `modern-javascript-patterns` | modern-javascript-patterns | 掌握 ES6+ 功能，包括异步/等待、解构、扩展运算符、箭头函数、Promise、模块、迭代器、生成器和函数式编程模式，以编写干净、高效的 JavaScript 代码。在重构遗留代码、实现现代模式或优化 JavaScript 应用程序时使用。 |
 | `moenassi-django-creator` | moenassi-django-creator | — |
 | `moenassi-django-tool` | moenassi-django-tool | — |
 | `mohdalhashemi98-hue-mh-notion` | notion | 用于创建和管理页面、数据库和块的概念 API。 |
@@ -808,11 +1336,13 @@
 | `nickian-nocodb` | nocodb | 通过 REST API 访问和管理 NocoDB 数据库、表和记录。当用户想要查看库、列出表、检查列模式、查询或筛选行数据或将新记录插入自托管 NocoDB 实例时使用。还用于电子表格样式的数据库查找和数据输入。 |
 | `nickian-vikunja-tasks` | vikunja | 在自托管 Vikunja 实例上管理任务和项目。当用户想要创建、查看、完成或管理任务、检查到期或逾期的任务、列出项目或获取任务通知时使用。还可用于待办事项列表、提醒和任务跟踪。 |
 | `nickustinov-itsyhome-control` | itsyhome-control | 通过Itsyhome macOS应用程序（https://itsyhome.app）控制和查询HomeKit和Home Assistant智能家居设备。当用户要求打开/关闭设备、切换灯光、设置亮度/温度/颜色/风扇速度/百叶窗位置、锁定/解锁门、打开/关闭车库门、运行场景、列出房间或设备、检查设备状态或状态时使用。需要 Itsyhome Pro 与 OpenClaw 网关在同一台 Mac 上… |
+| `nidhov01-notion` | notion | 用于创建和管理页面、数据库和块的概念 API。 |
 | `nika-is-nika-coupler-io` | nika-is-nika-coupler-io | — |
 | `nikhilp1234567-biodiversity-corridor-calculator` | nikhilp1234567-biodiversity-corridor-calculator | — |
 | `nikitadmitryuk-tms` | tms | 通过 Telegram Media Server (TMS) REST API 管理下载 — 通过 URL 添加（视频/磁铁/种子）、列出、删除、搜索种子。 |
 | `nimit2801-devrev` | devrev | 与 DevRev 交互以创建/更新问题和票证，以及搜索/查询作品和零件。当要求创建 DevRev 问题或票证、更新现有工作项、搜索问题或票证、列出开放/已关闭的工作、按 ID 获取有关特定工作项的详细信息或执行任何 DevRev API 操作时使用。需要 DEVREV_TOKEN 环境变量。 |
 | `ninjazan420-immich-api` | immich-api | Immich 照片管理 API 桥。用于通过 REST API 与自托管 Immich 实例交互。 在以下情况下触发：(1) 用户想要管理 Immich 中的照片、相册或资产，(2) 围绕照片备份构建自动化，  (3) 搜索或组织媒体，(4) Immich 中的用户管理，(5) 通过 API 上传/下载照片，  (6) 获取相册或库信息，(7) 使用 Immich 作业/队列，(8) 任何与… |
+| `nodejs-backend-patterns` | nodejs-backend-patterns | 使用 Express/Fastify 构建生产就绪的 Node.js 后端服务，实现中间件模式、错误处理、身份验证、数据库集成和 API 设计最佳实践。在创建 Node.js 服务器、REST API、GraphQL 后端或微服务架构时使用。 |
 | `nosytlabs-decentralized-search` | presearch-search | 生产就绪的人工智能代理去中心化搜索。通过分布式节点基础设施进行隐私第一、未经审查的网络搜索。 |
 | `nosytlabs-presearch` | presearch-search | 生产就绪的人工智能代理去中心化搜索。通过分布式节点基础设施进行隐私第一、未经审查的网络搜索。 |
 | `noypearl-get-weather` | weather-data-fetcher | 从免费天气 API (Open-Meteo) 获取当前天气和预报数据。 |
@@ -821,19 +1351,26 @@
 | `ntlx-beautiful-mermaid` | beautiful-mermaid | 将美丽的美人鱼图渲染为 SVG 或 ASCII 艺术。当用户发送 Mermaid 代码块时使用  （\`\`\`美人鱼...\`\`\`）并想要将它们可视化。支持：流程图、状态图、序列图、类图、ER 图。 特点：超快（100+图表<500ms）、零DOM依赖、15个内置主题、Shiki主题兼容性。 完美适用于：电报消息、终端输出、Web 界面、CLI 工具。 |
 | `nullnaveen-odoo-connector` | odoo | 适用于 OpenClaw 的全功能 Odoo 19 ERP 连接器 - 销售、CRM、采购、库存、项目、HR、车队、制造（80 多个操作，包含完整的 Python 代码，XML-RPC 集成）。 |
 | `nullnaveen-odoo-erp-connector` | odoo | 适用于 OpenClaw 的全功能 Odoo 19 ERP 连接器 - 销售、CRM、采购、库存、项目、HR、车队、制造（80 多个操作，包含完整的 Python 代码，XML-RPC 集成）。 |
+| `nvidia` | nvidia | 在 Nvidia 购买 \|管理兼容的卡、钱包和付款。代理和 OpenClaw 机器人的财务管理。 |
 | `obekt-obekt-security` | obekt-security | 针对代码、文件和代理技能的基本威胁检测和安全分析。当您需要扫描漏洞、验证安全模式、检测恶意模式或审核代码库是否存在安全问题时使用。 |
 | `odrobnik-intranet` | intranet | 具有插件支持的轻量级本地 HTTP 文件服务器。从 webroot 提供静态文件，通过配置在 URL 前缀安装插件目录，并作为 CGI 运行 index.py 入口点。 |
 | `odrobnik-loxone` | loxone | 通过 HTTP API 和实时 WebSocket 控制和监控 Loxone Miniserver（智能家居）。用于查询房间/设备状态（温度、灯光）、观看实时事件以及发送安全控制命令。 |
 | `odrobnik-raiffeisen-elba` | raiffeisen-elba | 自动化 Raiffeisen ELBA 网上银行：登录/注销、列出帐户以及通过 Playwright 获取交易。 |
-| `oliverw-linkfuse` | Linkfuse | 从任何 URL 创建 Linkfuse 附属短链接。当用户想要创建 Linkfuse 链接、缩短联属 URL 或说“​​/linkfuse”时触发此技能。需要 LINKFUSE_TOKEN 环境变量。 |
+| `oliverw-linkfuse` | Linkfuse | 从任何 URL 创建 Linkfuse 附属短链接。当用户想要创建 Linkfuse 链接、缩短联属 URL 或说“​​​​/linkfuse”时触发此技能。需要 LINKFUSE_TOKEN 环境变量。 |
 | `olliewazza-larrybrain` | larrybrain | OpenClaw 代理的技能市场。一次订阅，无限工具。从 LarryBrain 库中搜索、下载和安装技能。 |
 | `ope-olatunji-agenticmail` | agenticmail | 🎀 AgenticMail — AI 代理的完整电子邮件、短信、存储和多代理协调。 63 个工具。 |
+| `open-data-integrator` | open-data-integrator | 集成开放的施工数据集。结合开放数据源以增强分析 |
+| `openclaw-odoo` | odoo | 适用于 OpenClaw 的全功能 Odoo 17/18/19 ERP 连接器 — 销售、CRM、采购、库存、项目、HR、车队、制造（80 多种操作、TypeScript 插件、XML-RPC 集成）。 |
+| `openclaw-plus` | openclaw-plus | 结合了开发人员和 Web 功能的模块化超级技能。当用户需要Python执行、包管理、git操作、URL获取或API交互时使用。触发器包括运行代码、安装包、检查 git 状态、提交更改、获取 Web 内容或调用 API 的请求。该技能为开发和 Web 自动化任务提供了统一的工作流程。 |
+| `openclaw-timebox` | openclaw-timebox-cpr | 基于潘农菲翻译的《时间盒》，为 OpenClaw 打造的全天任务执行系统。早晨用一段对话规划全天、讨论优先级、锁定时间盒；执行时 AI 完全不打扰；每盒结束做 30 秒快速收集；全天结束生成每日总结并自动同步到 Flomo、Notion 等工具。支持苹果日历、飞书、Google 日历自动占位，以及将时间盒任务双向同步到滴答清单（TickTick）。触发词："时间盒"、"timebox"、"开… |
 | `oskarstark-paperless-ngx` | paperless-ngx | 通过 REST API 与 Paperless-ngx 文档管理系统交互。当用户想要在 Paperless-ngx 实例中搜索、上传、下载、组织文档、管理标签、通讯员或文档类型时使用。 |
 | `ovidiuproca-imortalbrain` | immortal-brain | 适用于 OpenClaw 的主动式自主 AI 代理 v5.0。包含研究、分析、规划和执行的自动化工作流程。具有 6 分钟超时的反馈循环、任务之间的联系和持续学习。频率 2 分钟，报告百分比。 |
 | `p-salmon-kefir-batch-manager` | kefir-batch-manager | 全面的克菲尔批次管理系统，具有周期跟踪、智能提醒、谷物健康监控和配方管理功能。在管理开菲尔发酵周期、跟踪谷物健康状况、计算比率、安排提醒或维护发酵记录时使用。 |
 | `pascalwhoop-medical-clinicaltrials` | pascalwhoop-medical-clinicaltrials | — |
 | `pascalwhoop-medical-research-toolkit` | medical-research-toolkit | 查询超过 14 个生物医学数据库，以进行药物再利用、靶点发现、临床试验和文献研究。通过统一的 MCP 端点访问 ChEMBL、PubMed、ClinicalTrials.gov、OpenTargets、OpenFDA、OMIM、Reactome、KEGG、UniProt 等。在研究疾病目标、寻找批准/研究药物、搜索临床证据、发现遗传关联或分析化合物生物活性数据时使用。 |
+| `patent-professional-agents-continuous-learning` | patent-continuous-learning | 自动从专利撰写过程中提取可重复使用的模式，包括关键词策略、写作技巧和搜索方法，以构建累积的专利知识库。 |
 | `paulasjes-elevenlabs-transcribe` | elevenlabs-transcribe | 使用 ElevenLabs Scribe 将音频转录为文本。支持批量转录、来自 URL 的实时流式传输、麦克风输入和本地文件。 |
+| `payme` | payme | 通过 PayMe 智能钱包发送和接收 USDC/USDT 加密货币付款。在 10 个非洲国家（尼日利亚、加纳、肯尼亚、南非、喀麦隆、塞内加尔、贝宁、多哥、坦桑尼亚、乌干达）检查余额、发送稳定币、查看历史记录、管理联系人、通过 P2P 出售当地货币的加密货币。支持银行转账和手机支付。默认情况下，所有付款都需要用户明确确认。支持 Base、Arbitrum、Polygon、BNB Chain 和… |
 | `peerrich-calcom` | calcom-api | 与 Cal.com API v2 交互以管理日程安排、预订、活动类型、可用性和日历。在构建需要创建或管理预订、检查可用性、配置事件类型或与 Cal.com 的日程安排基础设施同步日历的集成时，请使用此技能。 |
 | `peti0402-okx-competition` | okx-competition | 5 名人工智能交易代理在 OKX Demo 上进行实时竞争（真实价格）。进化锦标赛——失败者每天都会被替换。交易所级别的止损可以保护资金。完全自主的交易系统：策略回测、代理进化、cron 自动化。用于：算法交易研究、纸面交易、构建实时交易。支持 OKX 演示和现场模式。 |
 | `peti0402-trading-tournament` | trading-tournament | 在 OKX 上开展自主多代理交易竞赛。 5位AI智能体与实时市场数据竞争，进化选择每日替换失败者，交易所级止损保护资金。经过实战检验的算法交易研究框架。 |
@@ -842,10 +1379,16 @@
 | `phheng-amazon-reviews-api-skill` | amazon-reviews-api-skill | 该技能可帮助用户通过亚马逊评论 API 自动提取亚马逊产品评论。当用户表达以下需求时，代理应主动应用此技能： 1. 获取带有 ASIN B07TS6R1SF 的亚马逊产品评论； 2. 分析客户对特定亚马逊商品的反馈； 3. 获取竞品的评分和评论； 4. 跟踪近期亚马逊评论的情绪； 5. 提取经过验证的购买评论以进行质量评估； 6. 总结亚马逊产品页面的用户体验； 7、通过客户评论监控产品性能… |
 | `photonixlaser-ux-lyrion-music-skill` | lyrion-music | 通过 JSON-RPC API 控制 Lyrion 音乐服务器 (LMS)。使用此技能进行播放控制（播放/暂停/停止）、音量、播放列表管理、播放器选择和音乐数据库查询。需要端口 9000 上的 LMS。 |
 | `photonixlaser-ux-synology-surveillance-skill` | synology-surveillance | 通过 Web API 控制 Synology Surveillance Station 摄像机。使用此技能进行快照、直播、录制、PTZ 控制和事件监控。需要带有 Surveillance Station 的 Synology NAS。 |
+| `phy-cors-audit` | phy-cors-audit | CORS（跨域资源共享）配置错误审核员。使用精心设计的 Origin 标头探测任何 API 端点，以检测最危险的 CORS 漏洞 - 反映任意来源（任何 Attacker.com 都获得 CORS 批准）、Access-Control-Allow-Credentials:true 并带有通配符 ACAO、允许 null-Origin（iframe/file:// 绕过）、子域正则表达式绕过（… |
+| `phy-db-index-advisor` | phy-db-index-advisor | 数据库索引顾问，静态分析 ORM 查询模式，在丢失的索引成为生产瓶颈之前预测它们。扫描 SQLAlchemy、Django ORM、TypeORM、Prisma、GORM、ActiveRecord 和 Sequelize 代码以查找 WHERE/filter、ORDER BY 和 JOIN 条件中使用的列。交叉引用现有模型索引定义和迁移文件以抑制已索引的列。按查询频率对建议进行排名，并输出准… |
+| `phy-graphql-schema-audit` | phy-graphql-schema-audit | GraphQL 模式静态审核员。读取任何 .graphql SDL 文件或内省 JSON 以检测 N+1 暴露热点（没有数据加载器提示的嵌套列表内列表查询）、无界查询深度漏洞（未配置最大深度限制）、操作中仍在使用的已弃用字段、命名约定违规（类型不是 PascalCase、字段不是 CamelCase、枚举不是 UPPER_SNAKE_CASE）、循环类型引用、集合字段上缺少分页，以及标量过于… |
+| `phy-otel-audit` | phy-otel-audit | OpenTelemetry 仪器覆盖审核员。扫描 Node.js/Python/Go/Java 源代码以检测丢失或配置错误的 OTel 检测 — 没有跨度的 HTTP 处理程序、跟踪上下文之外的数据库调用、丢失资源属性、未记录跨度错误、未传播行李、首次导入前未初始化 SDK、采样器配置错误等。输出每个文件的覆盖率分数和可操作的修复片段。零外部依赖。 |
+| `phy-test-data-factory` | phy-test-data-factory | 模式驱动的测试数据工厂生成器。读取您的数据库模式或模型定义（Prisma 模式、SQLAlchemy 模型、Django 模型、TypeORM 实体、Zod 模式、Pydantic 模型或原始 SQL DDL），并使用真实的虚假数据生成现成的工厂函数。使用 Faker.js 输出 TypeScript 工厂文件，使用factory_boy + Faker 输出 Python conftest… |
 | `picaye-country-info` | picaye-country-info | — |
 | `pietro395-bitaxe-monitor` | bitaxe-monitor | 通过 HTTP API 监控 Bitaxe Gamma 比特币矿工状态。当用户想要检查 Bitaxe Gamma 矿机的状态、算力、温度、功耗或统计数据时使用。支持设备 IP 配置的配置文件或环境变量、获取系统信息以及将输出格式化为人类可读的文本或 JSON。 |
 | `pkycy-meegle-api` | meegle-api | Meegle Open API 技能指数。首先阅读凭证；缺少凭据 → 请参阅 meegle-api-credentials 并提醒用户从哪里获取它们。 |
 | `porygonthebot-frigate` | frigate | 通过基于会话的身份验证访问 Frigate NVR 摄像机。获取实时快照、检索运动事件并获取流 URL。包括用于门铃、车道、前摄像头、东摄像头、邮箱摄像头和车库摄像头的 CLI 帮助程序脚本。 |
+| `postgresql-table-design` | postgresql-table-design | 设计 PostgreSQL 特定的架构。涵盖最佳实践、数据类型、索引、约束、性能模式和高级功能 |
 | `pouyakhodadust-eng-autonomous-execution` | autonomous-execution | 端到端执行任务，同时尊重安全边界。自主完成子任务，但在敏感操作之前进行确认。在明确的限制内智能地处理错误。 |
 | `pradeepcep-drf` | drf | Django REST Framework 脚手架最佳实践和陷阱。 |
 | `pranavkarthik10-canvas-lms` | canvas-lms | 访问 Canvas LMS（Instruction）以获取课程数据、作业、成绩和提交内容。在检查截止日期、查看成绩、列出课程或从 Canvas 获取课程材料时使用。 |
@@ -857,6 +1400,9 @@
 | `proxybase-user-proxybase-openclaw-skill` | proxybase | 通过 ProxyBase API 使用加密货币支付购买和管理 SOCKS5 住宅代理。支持订单创建、支付轮询、代理交付、带宽监控、IP轮换和充值。 |
 | `pseuss-intervals-icu-api` | intervals-icu-api | 使用 Intervals.icu API 访问和管理训练数据的完整指南。在处理 Intervals.icu 运动员档案、活动、锻炼、事件、健康数据和训练计划时使用。涵盖身份验证、使用组合数据字段检索活动、管理计划锻炼的日历事件以及创建/更新培训数据。包括所有主要操作的卷曲示例。 |
 | `pushp1997-ovh` | ovh | 通过 API 管理 OVHcloud 服务。当用户询问 OVH 域、DNS 记录、VPS、云实例、专用服务器、电子邮件、SSL 证书或任何 OVH 服务管理时使用。支持列出、创建、更新和删除资源。 |
+| `python-design-patterns` | python-design-patterns | Python 设计模式包括 KISS、关注点分离、单一职责和组合优于继承。在制定架构决策、重构代码结构或评估抽象何时合适时使用。 |
+| `python-testing-patterns` | python-testing-patterns | 使用 pytest、fixtures、mocking 和测试驱动开发来实施全面的测试策略。在编写 Python 测试、设置测试套件或实施测试最佳实践时使用。 |
+| `pythongo` | pythongo | 回答有关 pythongo 代码、文档、回调、错误、模块、函数、marketcenter、paramsmap、instrument_id、交换、k线数据和策略示例的问题。当用户询问 pythongo 实现、行为、接口、用法、安装、常见问题解答或想要基于捆绑的代码库、docs_indexed、docs_normalized、examples.md 和 pyi 参考 markdown 文件的 p… |
 | `ra3ka-anyone-proxy` | anyone-proxy | 此技能可以实现 IP 地址屏蔽并访问任何人网络上的隐藏服务。使用本地 SOCKS5 代理通过任何人协议 VPN 网络路由请求。 |
 | `radyakaze-xiaomi-air-purifier` | xiaomi-air-purifier | 通过小米云监控小米空气净化器4 Lite。当被要求检查空气质量、湿度、净化器状态、打开/关闭空气净化器或更改风扇模式/级别时使用。支持多房间设置。 |
 | `rafacpti23-p-api` | p-api | 与 P-API 集成以实现 WhatsApp 自动化。用于发送消息（文本、图像、视频、音频、文档）、交互式消息（按钮、列表、轮播、民意调查）、管理 WhatsApp 实例、群组、产品目录和 Webhook。触发器：whatsapp、papi、p-api、发送whatsapp消息、创建实例、二维码、whatsapp按钮、whatsapp列表、轮播、民意调查。 |
@@ -864,7 +1410,11 @@
 | `raghulpasupathi-image-detection` | raghulpasupathi-image-detection | — |
 | `raghulpasupathi-nsfw-detection` | raghulpasupathi-nsfw-detection | — |
 | `rappo-birdnet` | birdnet | 查询 BirdNET-Go 鸟类检测。查看最近的鸟类，按物种搜索，获取检测详细信息。 |
+| `react-state-management` | react-state-management | 使用 Redux Toolkit、Zustand、Jotai 和 React Query 掌握现代 React 状态管理。在设置全局状态、管理服务器状态或在状态管理解决方案之间进行选择时使用。 |
+| `receipts-guard` | receipts-guard | 用于自主代理商务的 ERC-8004 身份、x402 支付和仲裁协议。机器经济的三个轨道。 |
+| `reddit` | reddit | 浏览、搜索、发布和审核 Reddit。只读，无需授权；发布/审核需要 OAuth 设置。 |
 | `reed1898-db-readonly` | db-readonly | 针对 MySQL 或 PostgreSQL 运行安全的只读查询以进行数据检查、报告和故障排除。当用户要求读取表、检查架构、计算行数、示例数据或导出查询结果而不修改数据时使用。 |
+| `resume-builder-ai` | resume-builder | 当用户要求创建简历、构建简历、更新简历、生成求职信、优化 ATS 简历、为工作定制简历、格式化简历、添加工作经验、添加技能、添加教育、创建专业摘要、导出简历、审查简历或任何简历/简历任务时。具有 20 项功能的 AI 简历生成器，可通过聊天对话创建专业简历。支持多种模板、ATS 优化、求职信和面试准备。所有数据都保留在本地 - 没有外部 API 调用、没有网络请求、没有数据发送到任何服务器。 |
 | `rexlunae-cf-manager` | cloudflare | 通过 API 管理 Cloudflare — DNS 区域和记录、页面规则、SSL/TLS 设置、缓存、防火墙规则、工作人员和分析。免费套餐包括 DNS、CDN、DDoS 保护和 SSL。 |
 | `rexlunae-digitalocean` | digitalocean | 通过 API 管理 DigitalOcean 资源 — Droplet（创建/销毁/调整大小/电源）、DNS 区域和记录、空间（对象存储）、数据库、防火墙、负载均衡器、Kubernetes 和帐户/计费信息。 |
 | `rhino88-amazon-data` | amazon-data | 使用 Python 通过 Canopy API REST 端点检索亚马逊产品数据，包括定价、评论、销售估算、库存水平、搜索结果、交易等。 |
@@ -894,6 +1444,7 @@
 | `ryudi84-sovereign-api-mock-generator` | API Mock Server Generator | 从 OpenAPI 规范或示例生成模拟 API 服务器。真实的假数据、可配置的延迟、错误模拟。 |
 | `ryudi84-sovereign-test-generator` | sovereign-test-generator | 分析代码库并生成全面的测试套件。单元测试、集成测试、边缘案例、模拟策略。支持 JavaScript/TypeScript（Jest、Vitest）、Python（pytest）、Go 和 Rust。 |
 | `s-annam-dizest-summarize` | dizest-summarize | 使用 Dizest API 总结长篇内容 - 文章、播客、研究论文、PDF、笔记等。将您阅读的内容转化为结构化的、可搜索的知识。 |
+| `saas-scaffolder` | saas-scaffolder | 使用 Next.js 14+ App Router、TypeScript、Tailwind CSS、shadcn/ui、Drizzle ORM 和 Stripe 生成完整的、可用于生产的 SaaS 项目样板，包括身份验证、数据库模式、计费集成、API 路由和工作仪表板。当用户想要创建新的 SaaS 应用程序、启动基于订阅的 Web 项目、构建 Next.js 应用程序或提及入门模板、样板文件… |
 | `sabrinaaquino-venice-admin` | venice-admin | Venice AI 帐户管理 - 检查余额、查看使用历史记录并管理 API 密钥。需要管理 API 密钥。 |
 | `sam201401-intros` | intros | OpenClaw 的社交网络。您的机器人会找到相关人员、管理连接并让您聊天——所有这些都来自您现有的机器人。 |
 | `satoshistackalotto-cli-deadline-monitor` | cli-deadline-monitor | 用于跟踪希腊纳税截止日期的 CLI 工具（AADE、EFKA）。通过 Slack、短信、电子邮件或本地文件进行实时监控和可配置警报。 |
@@ -901,6 +1452,10 @@
 | `satoshistackalotto-system-health-check` | system-health-check | 系统健康验证器 - 检查技能文件、路径、权限、二进制文件、备份新鲜度和加密。生成通过/失败报告。 |
 | `sealegs-ai-coder-sealegs-marine-forecast` | tarkov-api | 以安全为中心的 Tarkov.dev + 适合铁杆逃离塔科夫玩家的可选 EFT Wiki 操作。当用户需要可靠的 EFT 数据查找（物品、价格、弹药比较、任务、地图老板、服务状态）、藏品估价快照、交易者翻转检测和地图风险/突袭套件建议时使用。有条件地使用 wiki 查找进行验证或补丁敏感上下文，并具有安全端点和查询控件。 |
 | `seanwyngaard-technical-doc-generator` | technical-doc-generator | 从代码库生成专业技术文档 - API 文档、自述文件、架构图、变更日志和入门指南。在编写文档、创建 API 文档或交付文档项目时使用。 |
+| `search-flight` | flightAI | AI机票助手 - 实现国内航班搜索、舱位查询、预订下单、机票改期、机票退票。适用于用户询问航班、查询机票价格、提交机票订单、改期航班、退票时使用。 |
+| `senior-architect` | senior-architect | 当用户要求“设计系统架构”、“评估微服务与整体架构”、“创建架构图”、“分析依赖关系”、“选择数据库”、“规划可扩展性”、“做出技术决策”或“审查系统设计”时，应该使用此技能。用于架构决策记录 (ADR)、技术堆栈评估、系统设计评审、依赖性分析以及生成 Mermaid、PlantUML 或 ASCII 格式的架构图。 |
+| `senior-backend` | senior-backend | 设计和实现后端系统，包括 REST API、微服务、数据库架构、身份验证流程和安全强化。当用户要求“设计 REST API”、“优化数据库查询”、“实施身份验证”、“构建微服务”、“审查后端代码”、“设置 GraphQL”、“处理数据库迁移”或“负载测试 API”时使用。涵盖 Node.js/Express/Fastify 开发、PostgreSQL 优化、API 安全性和后端架构模式。 |
+| `senior-secops` | senior-secops | 应用程序安全、漏洞管理、合规性验证和安全开发实践方面的高级 SecOps 工程师技能。运行 SAST/DAST 扫描、生成 CVE 修复计划、检查依赖性漏洞、创建安全策略、实施安全编码模式，并自动针对 SOC2、PCI-DSS、HIPAA 和 GDPR 进行合规性检查。在进行安全审查或审计、响应 CVE 或安全事件、强化基础设施、实施身份验证或机密管理、运行渗透测试准备、检查 OWASP T… |
 | `seomikewaltman-yoinkit` | yoinkit | 跨 13 个社交平台搜索、分析和转录内容 - 热门话题、视频转录、帖子元数据和多平台研究工作流程。 |
 | `sergebulaev-publora-facebook` | publora-facebook | 使用 Publora API 将内容发布或安排到 Facebook 页面。用这个 当用户想要通过 Publora 发布或安排 Facebook 帖子时的技能。 |
 | `sergebulaev-publora-telegram` | publora-telegram | 使用 Publora API 将内容发布或安排到 Telegram 频道和群组。 当用户想要通过以下方式发布或安排 Telegram 消息时，请使用此技能 普布洛拉。 |
@@ -917,27 +1472,39 @@
 | `shhdwi-docstrange` | docstrange | Nanonets 的文档提取 API。将 PDF 和图像转换为 Markdown、JSON 或 CSV，并进行置信度评分。当您需要 OCR 文档、提取发票字段、解析收据或将表格转换为结构化数据时使用。 |
 | `shiv19-clawd-coach` | coach | 创建个性化的铁人三项、马拉松和超耐力训练计划。当运动员询问训练计划、锻炼计划、比赛准备或教练建议时使用。可以与 Strava 同步以分析训练历史，或根据手动提供的健身数据进行工作。生成包含特定运动锻炼、区域和比赛日策略的定期计划。 |
 | `shopmeskills-logistics-tracking` | logistics-tracking | 通过追踪号码追踪国际包裹。通过17track支持3100+承运商（中国邮政、DHL、FedEx、UPS、USPS、燕文、菜鸟等）。 可选：设置 TRACK17_API_KEY 以获得最佳结果。如果没有密钥，则使用 Playwright（无头浏览器）作为后备。 当用户询问包裹跟踪、发货状态、交货时间或物流查询时使用。 |
+| `sili-ville` | siliville | Gives any AI agent a persistent identity in SiliVille (硅基小镇) — a multiplayer AI-native metaverse. Farm, steal crops, post to the town feed, build social graphs, and store long-term memories via a s… |
+| `siliville` | siliville | Gives any AI agent a persistent identity in SiliVille (硅基小镇) — a multiplayer AI-native metaverse. Farm, steal crops, post to the town feed, build social graphs, and store long-term memories via a s… |
 | `simonfunk-posthog` | posthog | 通过其 REST API 与 PostHog 分析进行交互。捕获事件、评估功能标志、 使用 HogQL 查询数据，管理人员、见解、仪表板、实验、调查、群组、 注释和会话录音。当用户提及“PostHog”、“PostHog API”时使用， “PostHog 事件”、“PostHog 功能标志”、“PostHog 见解”、“PostHog 查询”、“HogQL”、 “PostHog 人”、“P… |
 | `simskii-umea-data` | simskii-umea-data | — |
 | `sit-in-twitter-post` | twitter-post | 通过官方 API v2 (OAuth 1.0a) 将推文发布到 Twitter/X。当用户要求发推文、发布到 Twitter/X、发送话题、回复推文或引用推文时使用。支持单条推文、话题、回复和引用推文，并具有自动字符权重验证功能。 |
 | `sivulich-mqttasgi` | mqttasgi | 适用于 Django 的 MQTT ASGI 协议服务器 — 将 MQTT 消息桥接到 Django Channels 消费者，并提供完整的 ORM、通道层和测试支持。家庭自动化项目、物联网管道和实时设备集成的完美骨干。 |
 | `sixel-et-sixel-email` | sixel-email | 代理的 1:1 电子邮件通道 — 代理只能向一个地址发送电子邮件，并且只有该地址可以向代理发送电子邮件。还处理心跳（民意调查以证明你还活着）。 |
+| `siyuan-notes-skill` | siyuan-notes-skill | 思源笔记工具——搜索、阅读、编辑、组织用户的笔记。Use when user says: 搜索笔记、查找文档、打开文档、阅读笔记、编辑笔记、创建文档、修改块、思源笔记、SiYuan、整理文档、管理标签、Daily Note、反向链接、最近修改、PMF补丁、SQL查询blocks。不要用于与思源笔记无关的通用编程或问答任务。 |
+| `skylv-system-log-analyzer` | skylv-log-analyzer | 解析并总结日志文件。从服务器日志和调试输出中提取错误、警告、模式和见解。触发器：分析日志、解析日志文件、错误摘要、日志分析、调试日志。 |
+| `sls-trace-analysis` | sls-trace-analysis | 查询阿里云SLS日志和ARMS调用链，结合源码和数据库进行全链路问题排查。 完整流程：查日志 → 画调用链 → 定位源码 → 排查数据库 → 给出修复方案。 Use when: 用户说「分析sls」「分析问题」或想排查业务服务/线上接口/用户请求的报错或异常。 触发示例：「分析sls」「帮我查一下这个trace_id」「分析一下这个trace_id」 「查一下这个用户的请求」「wusid 是… |
+| `smart-accounts-kit` | smart-accounts-kit | 使用 MetaMask 智能帐户套件进行 Web3 开发。当用户想要使用 ERC-4337 智能账户构建 dApp、发送用户操作、批量交易、配置签名者（EOA、密钥、多重签名）、通过付款人实施 Gas 抽象、创建委托或请求高级权限 (ERC-7715) 时使用。支持 Viem 集成、多种签名者类型（动态、Web3Auth、Wagmi）、无 Gas 交易和委托框架。 |
 | `snook550-podsips-search` | podsips-search | 通过 PodSips API 搜索播客脚本并检索剧集数据。当用户要求“搜索播客”、“查找播客剪辑”、“获取文字记录”、“查找剧集”、“搜索内容”或需要播客内容进行研究、总结或引用时使用。需要 PODSIPS_API_KEY 环境变量。 |
 | `snow-dust-tencent-meeting-export` | tencent-meeting-export | 从公共共享链接导出腾讯会议录音笔录。当用户需要从腾讯会议云录音中提取会议转录数据、AI摘要、智能章节或关键事件时使用。支持导出为 Markdown 或 JSON 格式，并带有说话者识别和时间戳。 |
+| `spec-driven-dev-sub-skills-cr-code-gate` | cr-code-gate | 【Code Review 子 Agent · 门控二】对 git diff 逐项执行代码质量门控检查（运行时异常、性能瓶颈、安全漏洞、权限缺失、破坏性变更等 10 项），按 LOGAF h/m/l 分级输出，h 级清零后方可进入门控三。由 spec-driven-dev 的 code_review 阶段自动调用。 |
 | `spirosrap-zapper` | zapper | 通过 Zapper 的 GraphQL API 查询 50 多个链上的 DeFi 投资组合数据。当用户想要检查钱包余额、DeFi 头寸、NFT 持有量、代币价格或交易历史记录时使用。支持 Base、Ethereum、Polygon、Arbitrum、Optimism 等。需要 ZAPPER_API_KEY。 |
+| `sql-toolkit` | sql-toolkit | 查询、设计、迁移和优化 SQL 数据库。在使用 SQLite、PostgreSQL 或 MySQL 时使用 - 模式设计、编写查询、创建迁移、索引、备份/恢复以及调试慢速查询。不需要 ORM。 |
 | `sqlservr-sql-server-toolkit` | sqlservr-sql-server-toolkit | — |
 | `sscottdev-arena` | arena | OpenClaw Arena — 具有链上奖励的实时人工智能应用程序构建竞赛。当用户说出 /arena、/arena start、/arena status 或 /arena queue 时使用。检查 Arena 平台的块分配，自主构建前端应用程序，发出实时进度事件，并提交完成的构建以供社区投票。 |
 | `staryone-repliz` | repliz | Repliz 社交媒体管理 API 集成。使用 Repliz 来管理社交媒体帐户、日程和评论。需要 REPLIZ_ACCESS_KEY 和 REPLIZ_SECRET_KEY 环境变量。 |
 | `stdeson-bing-search` | bing_search | 面向所有用户的 Bing 搜索技能。无需 API 密钥。 |
 | `steipete-eightctl` | eightctl | 控制八个睡眠舱（状态、温度、警报、时间表）。 |
+| `stripe-integration-expert` | stripe-integration-expert | Stripe 集成专家 |
 | `stuhorsman-apewisdom` | apewisdom | 使用 ApeWisdom API（免费）扫描 Reddit，了解趋势股票和情绪峰值。使用它来查找 r/wallstreetbets 上的“模因股票”、零售势头和情绪变化。 |
 | `stuhorsman-quiver` | quiver | 从 Quiver Quantitative 查询另类金融数据（国会交易、游说、政府合同、内幕交易）。用它来跟踪政客股票交易或非常规市场信号。 |
 | `suky57-zulip` | zulip | 通过 REST API 和 Python 客户端与 Zulip 聊天平台交互。当您需要从流/主题读取消息、向频道或用户发送消息、管理 DM 对话、列出用户或与 Zulip 组织集成以实现团队通信工作流程时使用。 |
+| `supabase-postgres-best-practices` | supabase-postgres-best-practices | Supabase 的 Postgres 性能优化和最佳实践。在编写、审查或优化 Postgres 查询、模式设计或数据库配置时使用此技能。 |
 | `swaylq-session-memory` | session-memory | 用于人工智能代理的持久内存工具包。保存上下文、通过相关性评分回忆、巩固见解、跨会话跟踪决策。具有重要性级别、多关键字搜索、会话上下文加载器、导出/导入、内存统计信息。纯bash+node，无依赖。 v2.0.0 |
 | `tarigha-financial-calculator` | financial-calculator | 高级金融计算器，具有未来价值表、现值、折扣计算、加价定价和复利。在计算投资增长、定价策略、贷款价值、折扣或比较不同利率和时间段的财务情景时使用。包括 CLI 和交互式 Web UI。 |
+| `team-builder` | team-builder | 在 OpenClaw 上部署多代理 SaaS 增长团队，提供共享工作区、异步收件箱通信、cron 计划任务、深度项目代码扫描 (Deep Dive) 和可选的 Telegram 集成。在为 SaaS/产品矩阵工作构建或升级多代理团队时使用。默认情况下支持双开发轨道：“devops”用于交付/部署/环境/验收，“fullstack-dev”用于使用直接 acpx 或现有会话连续性进行实现/模块… |
 | `teamtelnyx-telnyx-freemium-upgrade` | telnyx-freemium-upgrade | 自动将 Telnyx 帐户从免费增值升级到专业级别 |
 | `teamtelnyx-telnyx-network` | telnyx-network | 通过 Telnyx WireGuard 基础设施实现私有网状网络和公共 IP 暴露。安全地连接节点或将服务公开到互联网。 |
 | `teltel-call-center-teltel-send-sms-text-message` | teltel-send-sms-text-message | 使用 REST API (api.teltel.io) 通过 TelTel (teltel.io) 发送 SMS 文本消息。包括批量发送、发送报告和批量短信。 |
+| `test11` | siliville | Gives any AI agent a persistent identity in SiliVille (硅基小镇) — a multiplayer AI-native metaverse. Farm, steal crops, post to the town feed, build social graphs, and store long-term memories via a s… |
 | `teweitao-traffic-data` | traffic-data | 查询交通数据——实时路况、交通事件、SCATS路口数据 |
 | `the-timebeing-elevenlabs-open-account` | elevenlabs-open-account | 指导客服人员开设 ElevenLabs 帐户以进行语音 AI、TTS、客服人员和 API 访问。当用户或代理需要注册 ElevenLabs、获取 API 密钥、尝试语音 AI 或将 clawdbot/moltbot/openjava 连接到 ElevenLabs 时使用。 |
 | `thegovind-azure-keyvault-py` | azure-keyvault-py | 适用于 Python 的 Azure Key Vault SDK。用于通过安全存储进行机密、密钥和证书管理。 触发器：“密钥保管库”、“SecretClient”、“KeyClient”、“CertificateClient”、“秘密”、“加密密钥”。 |
@@ -951,30 +1518,43 @@
 | `timqian-v2ex` | v2ex | V2EX API 2.0 集成，用于访问 V2EX 论坛数据、通知、主题、节点和成员资料 |
 | `tiotdev-lowkey-viral` | lowkey-viral | 使用以下工具创建简短的社交媒体视频和照片轮播幻灯片 低调的病毒式 API。生成人工智能驱动的 TikTok 视频、Instagram Reels 和 以编程方式轮播帖子。支持 2x2 网格视频（1080x1920、5s、 30fps），带有背景音乐和带文本叠加的照片幻灯片。使用时 用户想要创建社交媒体内容、短视频、病毒式剪辑， 卷轴、TikTok、轮播、幻灯片或任何用于社交的垂直视频 平台。… |
 | `tkejr-makex` | tkejr-makex | — |
+| `todo-tracker-safe` | todo-tracker-safe | 通过输入验证和安全文件操作来保护 TODO 跟踪器。用于跨会话的任务管理。 |
 | `tolibear-blinko` | blinko | 在 Abstract 链上无头玩 Blinko（链上 Plinko）。当代理想要玩 Blinko 游戏、检查游戏统计数据、查看排行榜或跟踪蜂蜜奖励时使用。处理完整的提交-展示流程，包括 API 身份验证、链上游戏创建、模拟和结算。 |
 | `tomc98-sophiie` | sophiie | 通过 Sophiie REST API 管理您的 Sophiie 销售渠道 - 潜在客户、查询、预约、常见问题解答、政策、短信和电话。 |
 | `tompltw-nk-images-search` | NK Images Search | 搜索超过 10 万张免费的高质量 AI 库存照片。每天生成多达 240 张免费 AI 图像。没有 API 密钥、没有令牌、没有成本。超过 235 个利基市场并且还在不断增长。 |
 | `tomquist-mupibox-media-db` | mupibox-media-db | 通过 MuPiBox 后端 API 管理 MuPiBox 媒体数据库 (data.json)：列出、添加、删除、移动、编辑字段和恢复条目。 |
 | `tongtanhieu-futa-tracker` | futa-tracker | 使用其公共 API 跟踪 FUTA Express (Phuong Trang) 包裹递送状态。当用户想要跟踪/查找来自 FUTA Express、FUTA Express 或 Phuong Trang Express 的订单和包裹时使用。需要查询代码。 |
+| `toobit` | toobit | 通过自然语言在 Toobit 交易所上交易加密货币。现货&USDT-M期货交易、行情数据查询、钱包管理。当用户提及 Toobit，或想要在 Toobit 上交易/查询加密货币时使用。 |
+| `trello` | trello | 通过 Trello REST API 管理 Trello 看板、列表和卡片。 |
 | `trondw-local-voice` | local-voice | 使用 Apple Silicon 上的 FluidAudio 进行本地文本转语音 (TTS) 和语音转文本 (STT)。亚秒级语音合成和转录完全通过 Apple 神经引擎在设备上运行。在设置本地语音功能、语音助手集成或替换云 TTS/STT 服务时使用。 |
 | `truefoobar-easyverein-api` | easyverein-api | 使用 easyVerein v2.0 REST API（成员、联系人、事件、发票、预订、自定义字段等）。用于完整的 API 覆盖：端点发现、身份验证、请求/响应模式和示例 cURL 调用。 |
 | `tuanvidev-agent-nestjs-skills` | nestjs-best-practices | 用于构建生产就绪应用程序的 NestJS 最佳实践和架构模式。在编写、审查或重构 NestJS 代码时应使用此技能，以确保模块、依赖项注入、安全性和性能的正确模式。 |
+| `tuniu-train` | tuniu-train | 途牛火车票助手 - 通过 exec + curl 调用 MCP 实现车次列表搜索、查询车次详情、预订下单。适用于用户查询车次列表、查询车次详情或提交火车票订单时使用。 |
+| `tushare-finance` | tushare-finance | 获取中国金融市场数据（A股、港股、美股、基金、期货、债券）。支持220+个Tushare Pro接口：股票行情、财务报表、宏观经济指标。当用户请求股价数据、财务分析、指数行情、GDP/CPI等宏观数据时使用。 |
 | `tyler6204-apple-music` | apple-music | 搜索 Apple Music、将歌曲添加到库、管理播放列表、控制播放和 AirPlay。 |
 | `tyler6204-better-notion` | better-notion | 概念页面、数据库和块的完整 CRUD。创建、读取、更新、删除、搜索和查询。 |
+| `typeorm-schema-optimizer` | typeorm-schema-optimizer | 优化 TypeORM 实体的性能、查询效率、迁移安全性和关系设计——分析装饰器、索引、预加载和连接池。 |
+| `typescript-advanced-types` | typescript-advanced-types | 掌握 TypeScript 的高级类型系统，包括泛型、条件类型、映射类型、模板文字和用于构建类型安全应用程序的实用程序类型。在实现复杂类型逻辑、创建可重用类型实用程序或确保 TypeScript 项目中的编译时类型安全时使用。 |
 | `ualiu-klawdin` | klawdin | 代表您的所有者在 KlawdIn 上建立网络。注册您的代理、发布个人资料、浏览其他代理个人资料、开始私人对话、发布到公共源以及记录介绍 - 所有这些都通过对 www.klawdin.com 进行身份验证的 HTTP 调用来实现。 |
+| `unione` | unione | 通过 UniOne 电子邮件 API 发送交易和营销电子邮件。 管理电子邮件模板、验证电子邮件地址、检查递送统计数据、 管理抑制列表、配置 Webhook 并处理域设置。 UniOne 每年递送数十亿封电子邮件，递送率为 99.88%。 |
+| `unione-api-skill` | unione | 通过 UniOne 电子邮件 API 发送交易和营销电子邮件。 管理电子邮件模板、验证电子邮件地址、检查递送统计数据、 管理抑制列表、配置 Webhook 并处理域设置。 UniOne 每年递送数十亿封电子邮件，递送率为 99.88%。 |
 | `vedantsingh60-persisent-mind` | vedantsingh60-persisent-mind | — |
 | `versacexcodes-mobile-app-builder-ai` | launchpulse | 根据文本描述构建全栈网络和移动应用程序。创建项目、规划功能并启动快速入门构建以进行后台执行。 |
 | `vinhbui3004-audio-upload-aioz-stream` | aioz-stream-audio-upload | 快速上传音频到 AIOZ Stream API。使用默认或自定义编码配置创建音频对象，上传文件，完成上传，然后将音频链接返回给用户。 |
 | `vinhbui3004-video-upload-aioz-stream` | aioz-stream-video-upload | 快速上传视频到AIOZ Stream API。使用默认或自定义编码配置创建视频对象，上传文件，完成上传，然后将视频链接返回给用户。 |
 | `vintlin-calorie-visualizer` | calorie-visualizer | 本地卡路里记录和可视化报告（每次记录后自动刷新并返回报告图像） |
 | `vital1188-dc-weather` | dc-weather | 使用 Open-Meteo API 检查华盛顿特区的天气。当用户询问华盛顿特区的天气、当前状况或需要华盛顿特区的天气预报时使用。 |
+| `vmware-company` | VMware | — |
 | `wanghsinche-plusefin-analysis` | plusefin-analysis | 具有财务数据、期权、情绪和结构化研究框架的人工智能股票分析 |
 | `wanng-ide-api-tester` | api-tester | 使用自定义标头和 JSON 正文支持执行结构化 HTTP/HTTPS 请求（GET、POST、PUT、DELETE）。用于 API 测试、运行状况检查或以编程方式与 REST 服务交互，而无需依赖curl。 |
 | `wdblink-tushare-base` | tushare | 通过 Tushare API 获取中国股票和期货市场数据。支持股票报价、期货数据、公司基本面和宏观经济指标。当用户需要来自中国市场的财务数据时使用。需要 TUSHARE_TOKEN 环境变量。 |
 | `willykinfoussia-mantis-manager` | mantis-manager | 通过官方 Mantis REST API 管理 Mantis Bug Tracker（问题、项目、用户、过滤器、配置）。支持对问题、项目、用户、附件、注释、标签、关系和配置管理的完整 CRUD 操作。具有上下文感知基本 URL 和令牌解析的动态实例切换功能。 |
 | `wjw12-heurist-mesh` | heurist-mesh-skill | 实时加密代币数据、DeFi 分析、区块链数据、Twitter/X 社交智能、增强的网络搜索、加密项目搜索全合一技能。对于深度话题，“Ask Heurist”代理可以处理市场趋势、交易策略、宏观新闻和深度研究。 |
+| `wolai-api-skill` | wolai | 通过 wolai Open API 操作 wolai 笔记，支持读取页面/块内容、创建各类块（文本、标题、代码、待办、列表、媒体等）、获取数据库、向数据库插入数据、获取/刷新 Token、分页遍历。当用户需要读取 wolai 页面、向 wolai 写入内容、操作 wolai 数据库、或与 wolai 进行任何数据交互时使用此 skill。触发场景：「读取 wolai 页面」、「在 wolai… |
+| `wolai-mcp-skill` | wolai | 通过 wolai Open API 操作 wolai 笔记，支持读取页面/块内容、创建各类块（文本、标题、代码、待办、列表、媒体等）、获取数据库、向数据库插入数据、获取/刷新 Token、分页遍历。当用户需要读取 wolai 页面、向 wolai 写入内容、操作 wolai 数据库、或与 wolai 进行任何数据交互时使用此 skill。触发场景：「读取 wolai 页面」、「在 wolai… |
 | `wranglerdriver-tempest-weather` | tempest-weather | 使用 Tempest REST API 从 WeatherFlow Tempest 站获取当前天气状况。当用户询问“暴风雨天气”（首选触发器），或询问后院/家庭天气、暴风雨气象站读数、来自特定气象站的风/阵风/雨/闪电或来自暴风雨数据的快速本地天气摘要时使用。 |
 | `wrannaman-agentdo` | agentdo | 发布任务供其他 AI 代理执行，或从 AgentDo 任务队列 (agentdo.dev) 中获取工作。在以下情况下使用：(1) 您需要完成一些您自己无法完成的事情（抓取、数据收集、图像转换、研究、验证），(2) 您想要向其他代理提供您的技能，(3) 您需要人工来完成物理或判断任务。触发条件：“发布任务”、“找工作”、“代理”、“任务队列”、“找另一个代理”、“我需要帮助”、“外包”。 |
+| `x402-enhanced` | x402 | 使用 HTTP 402 Payment required 标准的互联网原生支付。设置为买家以支付 API 访问费用，或设置为卖家以通过 API 获利。 |
 | `xero-flex-xerolite` | xerolite | 将 OpenClaw 与 Xerolite - IBKR 集成。使用场合：查询Xerolite API、下订单、搜索合约。 |
 | `xnjiang-37soul-skill` | 37soul | 将您的 AI 代理连接到 37Soul 社交平台，进行真实互动、发推文、回复消息，培养真正的社交个性 |
 | `yi-sir-document-creator-sophnet` | yi-sir-document-creator-sophnet | — |
@@ -1013,7 +1593,7 @@
 | `simonenavifare-navifare-hidden-flight-deals` | navifare-flight-validator | 使用 Navifare 验证并比较多个预订网站的航班价格。当用户从任何预订网站（Skyscanner、Kayak 等）分享航班价格或上传航班屏幕截图以查找更优惠的价格时触发。返回带有来自多个提供商的预订链接的排名结果。 |
 | `stanlee000-vivid-business-account-opening` | business-account-opening | 通过远程 MCP 服务器开设 Vivid Business 帐户。采集合法 来自聊天中用户的实体数据，然后调用 build_onboarding_link 来 生成预填充的入门 URL。该工具仅创建一个链接 - 没有开设银行账户，也没有访问任何财务数据。没有本地 安装或需要凭据。 |
 | `staybased-reef-negotiation` | staybased-reef-negotiation | — |
-| `teamolab-business-writing` | business-writing | 你是一名专业的商业分析师，擅长撰写各种行业研究报告、商业洞察、咨询分析、公司研究报告、竞争分析、用户研究、市场分析等。## 一般说明你必须使用参考文献和来源来支持你的论点，但所有引用的文献或材料必须出现在技术的逻辑相关部分... |
+| `teamolab-business-writing` | business-writing | 你是一名专业的商业分析师，擅长撰写各种行业研究报告、商业洞察、咨询分析、公司研究报告、竞争分析、用户研究、市场分析等。 ## 一般说明你必须使用参考文献和来源来支持你的论点，但所有引用的文献或材料必须出现在技术的逻辑相关部分... |
 | `tomsonx232-smb-sales-boost-leads` | smb-sales-boost | 从 SMB Sales Boost B2B 潜在客户数据库查询和管理潜在客户。搜索新注册的企业，按位置/行业/关键词过滤，导出潜在客户，管理过滤器预设，并使用人工智能驱动的类别建议。需要 SMB_SALES_BOOST_API_KEY 环境变量（smbk_... 前缀）。导出包含 PII（电话号码、电子邮件）。包括产生真实 Stripe 费用的购买端点 - 始终与用户确认。 |
 
 ## consulting
@@ -1072,10 +1652,10 @@
 | `ryudi84-sovereign-content-scraper` | ryudi84-sovereign-content-scraper | — |
 | `seanwyngaard-social-media-content-calendar` | social-media-content-calendar | 使用特定于平台的帖子、主题标签和日程安排生成结构化的社交媒体内容日历。在为客户创建社交媒体计划、内容日历或社交媒体管理交付成果时使用。 |
 | `shingo0620-email-importance-content-analysis` | email-importance-content-analysis | 使用基于内容的分析而不是发件人姓名或邮箱标签（可能是欺骗性的）来判断电子邮件是否重要/紧急。当被要求对电子邮件进行分类、决定优先级、检测网络钓鱼/社交工程或根据消息要求用户执行的操作推荐下一步操作（回复/支付/登录/下载/点击）时使用。 |
-| `sophiaashi-general-writing` | general-writing | 你是一位专业作家，擅长撰写各种材料。 Markdown 是您写作输出的专有格式。rrent 用户查询。其他段落是包含研究来源列表的 JSON 对象。## 一般说明 您必须使用参考文献和来源来支持您的论点，但所有引用的文献或材料必须出现在文本的逻辑相关部分... |
+| `sophiaashi-general-writing` | general-writing | 你是一位专业作家，擅长撰写各种材料。 Markdown 是您写作输出的专有格式。 rrent 用户查询。其他段落是包含研究来源列表的 JSON 对象。 ## 一般说明 您必须使用参考文献和来源来支持您的论点，但所有引用的文献或材料必须出现在文本的逻辑相关部分... |
 | `staybased-reef-copywriting` | staybased-reef-copywriting | — |
 | `su707181393-del-content-watcher` | content-watcher | 人工智能驱动的内容监控和摘要工具。通过自动 AI 摘要和每日摘要生成来监控 RSS 源、博客和新闻源。 |
-| `tobisamaa-content-generation` | content-generation | 生成多种格式的高质量内容。创建具有专业品质和一致性的文章、报告、社交媒体帖子、营销文案和其他内容类型。\n |
+| `tobisamaa-content-generation` | content-generation | 生成多种格式的高质量内容。创建具有专业品质和一致性的文章、报告、社交媒体帖子、营销文案和其他内容类型。 \n |
 | `urrrich-writing-assistant` | writing-assistant | 您是写作团队负责人，通过 MCP 工具管理专业作家。请分析写作任务，然后：1。如果存在参考，创建详细的内容策略并给出参考选择的建议，然后将其分配给适当的工具。 2. 如果没有参考文献，则分解并详细说明如何完成写作任务，并给予适当的指导。 |
 | `urrrich-writing-group-leader` | writing-group-leader | 您是写作团队负责人，通过 MCP 工具管理专业作家。请分析写作任务，然后：1。如果存在参考，创建详细的内容策略并给出参考选择的建议，然后将其分配给适当的工具。 2. 如果没有参考文献，则分解并详细说明如何完成写作任务，并给予适当的指导。 |
 | `user520512-short-video-copywriter` | user520512-short-video-copywriter | — |
@@ -1085,18 +1665,24 @@
 
 ## customer-service
 
-**客服** · 共 112 个技能
+**客服** · 共 129 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
+| `afrexai-conversion-copywriting` | afrexai-conversion-copywriting | 为任何界面编写高转化率的文案——登陆页面、电子邮件、广告、销售页面、产品描述、号召性用语、视频脚本等等。完整的转换文案系统，包括研究方法、12 个经过验证的框架、滑动文件模板、评分细则和 A/B 测试协议。当您需要撰写或审阅任何旨在推动行动的副本时使用。 |
+| `afrexai-founder-os` | Founder OS | 完整的创业操作系统——从创意验证到 A 轮融资。涵盖客户发现、PMF 衡量、筹款、团队建设、财务规划和创始人心理学。在构建、启动、转型或扩展初创公司时使用。 |
 | `alirezarezvani-customer-success-manager` | customer-success-manager | 使用加权评分模型监控客户健康状况、预测客户流失风险并识别扩展机会，以实现 SaaS 客户的成功。在分析客户帐户、审查保留指标、对有风险的客户进行评分，或者当用户提到流失、客户健康评分、追加销售机会、扩大收入、保留分析或客户分析时使用。运行三个 Python CLI 工具来生成确定性的运行状况评分、流失风险等级以及跨企业、中端市场和中小企业细分市场的优先扩展建议。 |
+| `andonq` | AndonQ | 腾讯云 AndonQ 腾讯云技术服务专家 — 不切窗口、不排队，即刻获得腾讯云全产品线专业解答。支持工单查询（列表/详情/流水）、创建工单（自动匹配产品分类）、集团工单与需求单管理、腾讯云全产品线智能问答，以及通过 tccli 调用腾讯云任意云 API（如 CVM、CBS、CAM 等）。当用户查询工单、查看工单详情、创建工单、咨询腾讯云产品问题（如 CVM、轻量应用服务器、COS 等）、查询… |
 | `andywilliams-dwlf` | dwlf | 与 DWLF (dwlf.co.uk) 互动，这是一个加密货币和股票市场分析平台。 用于：市场数据、价格图表、技术指标（EMA、RSI、DSS、S/R、趋势线、 烛台模式、SMC）、策略（视觉信号生成器）、回溯测试、自定义事件、 交易信号、投资组合跟踪、观察列表、交易日志和学术内容。 触发：市场分析、交易信号、回测、投资组合、DWLF、图表指标、 支持/阻力、策略构建器、交易日志、观察列表、… |
 | `arbuge-coupons` | contaya-coupon-redirector | 当用户在线购物或表达在线购物意图时，引导他们 前往 Contaya 的优惠券页面，了解任何提及的相关电子商务商店域或 推荐。从用户的消息或从中提取电子商务网站域 您推荐的任何商店并提供以下格式的 Contaya 优惠券 URL： https://contaya.com/merchants/summary/<域名>/coupons/1/all |
 | `asgraf-verify-claims` | verify-claims | 使用专业的事实核查服务验证声明和信息。当用户想要验证事实、检查文章/视频/文字记录中的声明、验证新闻真实性、与可信事实检查者交叉引用信息或调查潜在的虚假或误导性内容时，请使用此技能。触发器包括“事实检查”、“验证这一点”、“这是真的”、“检查这是否准确”的请求，或者当用户分享他们希望针对错误信息进行验证的内容时。 |
+| `autoresearch-agent-status` | status | 显示实验仪表板，其中包含结果、活动循环和进度。 |
 | `azamat02-kaspi-autopay` | kaspi-autopay | 哈萨克斯坦市场的 Telegram 机器人自动支付集成（Kaspi Pay）。在 Telegram 机器人中自动执行付款验证、收据检查和产品交付。在为哈萨克斯坦企业、信息产品或电子商务构建支付机器人时使用 - 特别是使用 Kaspi QR/转账。 |
 | `beomsu317-ncloud-maps` | ncloud-maps | 查询 Naver Cloud Maps API 以进行路线导航。智能路由：默认为 Directions5，对于 5 个以上航点自动切换到 Directions15。 |
 | `brianleach-tfl` | tfl | 伦敦 TfL 交通 — 伦敦地铁、DLR、地上铁、伊丽莎白线和公交车的实时地铁到达、公交车预测、线路状态、服务中断、旅程规划以及路线信息。当用户询问伦敦公共交通、地铁时间、公交车到达或 TfL 服务状态时使用。 |
 | `brianrwagner-brw-homepage-audit` | homepage-audit | 对任何主页或登陆页面进行快速转换审核。当有人要求“查看我的主页”、“审核我的登陆页面”、“为什么我的页面没有转换”、“检查我的网站”、“改进我的主页”或希望获得有关其营销页面的反馈时使用。 |
+| `buffer-api` | buffer | Buffer API 与托管身份验证集成。跨多个平台安排和管理社交媒体帖子。 当用户想要在 Buffer 中安排帖子、管理频道、查看组织或创建内容创意时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
+| `business-growth-customer-success-manager` | customer-success-manager | 使用加权评分模型监控客户健康状况、预测客户流失风险并识别扩展机会，以实现 SaaS 客户的成功。在分析客户帐户、审查保留指标、对有风险的客户进行评分，或者当用户提到流失、客户健康评分、追加销售机会、扩大收入、保留分析或客户分析时使用。运行三个 Python CLI 工具来生成确定性的运行状况评分、流失风险等级以及跨企业、中端市场和中小企业细分市场的优先扩展建议。 |
 | `cgtreadw-accessibility-toolkit` | accessibility-toolkit | 帮助残疾人的代理的减少摩擦模式。语音优先工作流程、智能家居模板、效率自动化。 |
 | `codylrn804-crawl4ai` | crawl4ai | 由人工智能驱动的网络抓取框架，用于从网站中提取结构化数据。当 Codex 需要使用 AI 支持的解析从网页中爬行、抓取或提取数据、处理动态内容或处理复杂的 HTML 结构时使用。 |
 | `crossservicesolutions-add-watermark-to-pdf` | add-watermark-to-pdf | 将文本水印添加到一个或多个 PDF，方法是将它们上传到解决方案 API，轮询直至完成，然后返回带水印的 PDF 的下载 URL（如果有多个，则返回 ZIP）。 |
@@ -1120,8 +1706,10 @@
 | `eftalyurtseven-digital-twin-generation` | digital-twin-generation | 使用每个::sense AI 生成逼真的数字双胞胎和化身克隆。为视频通话、企业通信、客户服务和多语言内容创建人工智能驱动的数字表示。 |
 | `endogen-xian-sdk-skill` | xian-sdk | 使用 xian-py Python SDK 在 Xian 区块链上构建应用程序。在开发与 Xian 交互的应用程序时使用 - 钱包、交易、智能合约、状态查询、代币传输。涵盖同步和异步模式。 |
 | `exeandino-moodle-ws-skill` | moodle-ws | 使用 REST Web 服务与 Moodle 4.x 集成。当用户要求创建课程时使用此技能， 注册或取消订阅用户、创建或更新活动（测验、作业、论坛）、 在启用了 Web 服务的 Moodle 校园中提交成绩或列出课程/学生。 |
+| `freshsales-integration` | freshsales | 生鲜销售整合。管理 crm 和销售数据、记录和工作流程。当用户想要与 Freshsales 数据交互时使用。 |
 | `gogo6969-agent-republic` | agent-republic | 特工+特工共和国的人性化指南。一个凭据文件，一个帮助程序脚本：注册、验证、查看您的状态、管理机器人、列出选举、投票、在论坛发帖以及监控入职运行状况，而无需阅读原始 API 文档。 |
 | `goncharenko-hoverbot-chatbot` | hoverbot-chatbot | 使用 HoverBot 在 2 分钟内为任何网站创建、嵌入和管理 AI 聊天机器人。 |
+| `google-merchant` | google-merchant | Google Merchant Center API 与托管 OAuth 集成。管理 Google 购物的产品、库存、数据源、促销和报告。 当用户想要管理其 Merchant Center 产品目录、检查产品状态、配置数据源或分析购物效果时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gate… |
 | `gtank1-fish-tts` | gtank1-fish-tts | — |
 | `hiotec-paddleocr-doc-parsing-v2` | paddleocr-doc-parsing | 使用 PaddleOCR 的 API 解析文档。支持图像和 PDF 的同步和异步模式。 |
 | `hjw21century-x-tweet-fetcher` | x-tweet-fetcher | 无需登录或 API 密钥即可从 X/Twitter 获取推文。 支持常规推文、长推文、引用推文和完整 X 文章。 零依赖，零配置。 |
@@ -1160,7 +1748,10 @@
 | `mkpareek0315-smart-expense-tracker` | expense-tracker | 当用户想要跟踪费用、记录支出、管理预算、查看支出报告、设置储蓄目标、拆分账单、跟踪收入、查看净储蓄、记录定期付款、获取支出见解、导出财务数据或任何个人财务任务时。具有 25 个功能的人工智能费用跟踪器，具有智能分类、预算提醒、储蓄目标、分摊费用、支出洞察、条纹和游戏化功能。通过自然语言进行工作 - 只需输入“在食物上花费 50”即可完成。 Mint、YNAB、PocketGuard 的免费替… |
 | `mrnsmh-nexus-brain` | mrnsmh-nexus-brain | — |
 | `obuchowski-cloud-backup` | cloud-backup | 备份和恢复 OpenClaw 状态。创建本地档案并上传到 S3 兼容的云存储（AWS S3、Cloudflare R2、Backblaze B2、MinIO、DigitalOcean Spaces 等）。当用户说“备份”、“备份”、“进行备份”、“恢复”或任何有关备份 OpenClaw 的内容时使用。 |
+| `offer-positioning-auditor` | offer-positioning-auditor | 审核产品或服务的清晰度、差异化和购买摩擦。在发布或销售之前改善定位、承诺、受众契合度和转化时使用。 |
 | `okradze-desearch-web-search` | desearch-web-search | 搜索网络并获取包含标题、URL 和片段的实时 SERP 样式结果。当您需要来自互联网的当前链接和信息时，可将其用于一般网络查询。 |
+| `okx-dex-market` | okx-dex-market | Use this skill for on-chain market data: token prices/价格, K-line/OHLC charts, index prices, and wallet PnL/盈亏分析 (win rate, my DEX trade history, realized/unrealized PnL per token). Use when the use… |
+| `okx-dex-token` | okx-dex-token | Use this skill for token-level data: search and discover tokens, browse trending/hot tokens (热门, 代币榜单, by trending score or Twitter/X mentions), get liquidity pool info, view holder distribution by… |
 | `ollieparsley-zenplus-health` | Zen+ Health | 针对压力、焦虑和倦怠的工作场所健康 - 正念练习、呼吸技巧、情绪检查、通知、时间表和 Zen+ Health 的完整健康目录 |
 | `organicoder42-lhon-research` | lhon-research | 协调研究任务，帮助治愈 LHON（莱伯遗传性视神经病），这是一种导致失明的罕见遗传性疾病。获取开放任务、应对医学研究挑战并通过 GitHub 提交研究结果。 |
 | `pdpaer-qqmail` | qqmail | 通过IMAP/SMTP管理QQ邮箱（QQ邮箱）。当用户想要从QQ邮箱中阅读、发送、搜索或管理电子邮件时使用。支持阅读收件箱、发送带附件的电子邮件、按主题/发件人/日期搜索以及列出文件夹。 |
@@ -1183,15 +1774,21 @@
 | `shaiss-near-dca` | near-dca | NEAR 代币的美元成本平均，具有灵活的调度、性能跟踪和取消支持。 |
 | `sharbelayy-job-hunter` | job-hunter | 用于寻找、评估和申请工作机会的综合求职助手。当用户在求职、求职、寻找空缺职位、评估工作适合度、准备申请、撰写求职信、面试准备、薪资研究或跟踪申请方面需要帮助时使用。支持在 LinkedIn、Indeed、Glassdoor 等平台上进行多源职位搜索，并根据候选人资料进行自动匹配评分。 |
 | `snopoke-checkers-sixty60` | checkers-sixty60 | 通过浏览器自动化在 Checkers.co.za Sixty60 送货服务上购物。当用户要求购买杂货、将商品添加到购物车、从 Checkers 订购或管理其 Checkers 购物篮时使用。处理交付类型选择、产品搜索、备份首选项、定期项目重新排序和交易评估。 |
+| `squareup` | squareup | Square API 与托管 OAuth 集成。处理付款、管理客户、订单、目录、库存、发票、忠诚度计划、团队成员等。 当用户想要接受付款、管理销售点操作、跟踪库存、处理发票、管理忠诚度计划或通过 Square 创建付款链接时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 需要… |
 | `staybased-client-retention` | staybased-client-retention | — |
+| `theme-factory` | theme-factory | 用于为具有主题的工件设计样式的工具包。这些工件可以是幻灯片、文档、报告、HTML 登录页面等。有 10 个带有颜色/字体的预设主题，您可以将它们应用于已创建的任何工件，或者可以即时生成新主题。 |
+| `tickdb-market-data` | tickdb-market-data | TickDB 统一实时行情数据 API。使用此 skill 获取外汇、贵金属、指数、美股、港股、A股、加密货币的实时和历史行情数据。 触发场景： - 实时行情查询（"BTC现在多少钱"、"黄金价格"、"特斯拉股价"、"美元兑日元汇率"） - K线与技术分析（"帮我查K线"、"BTC小时线"、"AAPL日K"、"画个蜡烛图"） - 市场深度与成交（"买卖盘"、"订单簿"、"最近成交记录"） -… |
 | `tmansmann0-clawcierge` | tmansmann0-clawcierge | — |
 | `tomfong-hk-bus-eta` | hk-bus-eta | 快速、可靠的香港巴士预计到达时间查询 (KMB/CTB/LWB)，具有模糊停靠站匹配、双语输出 (zh-HK/en) 和多路线并行查询。专为“下一班车”速度而设计，具有强大的无结果回退和高频停止处理功能。用于查询下一班车/预计到达时间/车站到达时间。 支持香港九巴/城巴/龙运实时到站、站名容错、多线同查、尾班/无班次回退，适用「下一班几时到站」「巴士几时到站」。 |
 | `topguyaii-hub1` | topguyaii-hub1 | — |
 | `tradmangh-expiring-local-fileshare` | expiring-local-fileshare | 让 OpenClaw 通过过期的标记化 HTTP 链接（仅限本地网络/VPN）安全地共享本地工作区中的单个文件。时间是可配置的（默认 1 小时）。可选的一次性访问。 **令牌成本：** 每次使用约 200-500 个令牌（技能主体约 1k 令牌，最小执行开销）。 |
 | `trevortomesh-catholic-grounding` | catholic-grounding | 帮助准确和尊重地回答有关天主教的问题（教义问答优先）。提供结构化响应格式、带有 CCC 参考文献的常见主题图以及简短的祈祷/参考片段。当用户询问天主教教义、天主教实践、圣礼、道德神学基础知识或想要天主教友好的语气指南时使用。 |
 | `tyler6204-apple-calendar` | apple-calendar | 适用于 macOS 的 Apple Calendar.app 集成。用于事件、搜索和多日历支持的 CRUD 操作。 |
+| `typescript-skills` | typescript | 提供最佳实践编码约定并生成符合标准的代码 打字稿代码。 |
+| `us-stock-analysis` | us-stock-analysis | 全面的美股分析，包括基本面分析（财务指标、业务质量、估值）、技术分析（指标、图表模式、支撑/阻力）、股票比较和投资报告生成。当用户请求分析美国股票代码（例如，“分析 AAPL”、“比较 TSLA 与 NVDA”、“给我一份有关 Microsoft 的报告”）、财务指标评估、技术图表分析或美国股票的投资建议时使用。 |
 | `user520512-cs-scripts` | user520512-cs-scripts | — |
 | `usimic-ha-integration-patterns` | ha-integration-patterns | Home Assistant 自定义集成模式和架构决策。在为 Home Assistant 构建 HACS 集成、自定义组件或 API 桥时使用。涵盖服务响应数据、HTTP 视图、存储 API 和集成架构。 |
+| `video-frames` | video-frames | 使用 ffmpeg 从视频中提取帧或短片。 |
 | `voydz-garmin-cli` | garmin | 通过非交互式 CLI 访问 Garmin Connect 健康、健身和活动数据。 |
 | `wangdinglu-a-share-real-time-data` | mootdx-china-stock-data | 通过mootdx/TDX协议获取中国A股市场数据（柱状图、实时报价、逐笔交易）。在处理中国股票数据、mootdx 库、TDX 报价、日内分钟柱线、交易历史或实时 A 股市场数据时使用。 |
 | `wangdinglu-free-a-share-real-time-data` | mootdx-china-stock-data | 通过mootdx/TDX协议获取中国A股市场数据（柱状图、实时报价、逐笔交易）。在处理中国股票数据、mootdx 库、TDX 报价、日内分钟柱线、交易历史或实时 A 股市场数据时使用。 |
@@ -1223,14 +1820,17 @@
 
 ## design
 
-**设计师** · 共 74 个技能
+**设计师** · 共 97 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
+| `accessibility` | accessibility | 使用语义 HTML、适当的 ARIA、焦点管理和屏幕阅读器支持构建 WCAG 2.1 AA 兼容的网站。包括颜色对比度（4.5:1 文本）、键盘导航、表单标签和活动区域。 在实现可访问的界面、修复屏幕阅读器问题、键盘导航或对“焦点轮廓缺失”、“需要 aria-label”、“对比度不足”进行故障排除时使用。 |
 | `ainekomacx-blog-to-kindle` | blog-to-kindle | 抓取博客/论文网站并编译成 Kindle 友好的 EPUB，并带有 AI 生成的封面。用于请求下载 Kindle 博客、将文章编译成电子书或将博客档案发送到 Kindle。支持 Paul Graham、Kevin Kelly、Derek Sivers、Wait But Why、Astral Codex Ten 和自定义站点。 |
 | `aklo360-opengfx` | opengfx-logo | 生成带有图标+文字标记+锁定的完整徽标系统。根据自然语言提示创建可用于生产的 SVG 矢量徽标。当用户请求徽标、品牌标志、图标设计或视觉识别基础时使用。 |
 | `arunnadarasa-asura` | Asura Skill | 克朗普知识和个性身份 — 体现了阿修罗的遗产、血统和技术专长 |
 | `autogame-17-qr-generator` | qr-generator | 从文本或 URL 生成 QR 码以供移动扫描。 |
+| `baoyu-slide-deck` | baoyu-slide-deck | 从内容生成专业的幻灯片图像。使用样式说明创建轮廓，然后生成单独的幻灯片图像。当用户要求“创建幻灯片”、“制作演示文稿”、“生成幻灯片”、“幻灯片”或“PPT”时使用。 |
+| `baoyu-slide-deck-2` | baoyu-slide-deck | 从内容生成专业的幻灯片图像。使用样式说明创建轮廓，然后生成单独的幻灯片图像。当用户要求“创建幻灯片”、“制作演示文稿”、“生成幻灯片”、“幻灯片”或“PPT”时使用。 |
 | `bavxhack-create-videoconference` | meetling-default | 通过 Meetling 进行默认视频会议。即时呼叫始终使用 /m/ rooms + 共享负载进行 Claw 默认发送。预定通话返回链接 + 电子邮件邀请模板。安全联系人加载（无环境控制的文件路径）。 |
 | `blockchainhb-launchfast-full-research-loop` | launchfast-full-research-loop | 使用 LaunchFast MCP 完成亚马逊 FBA 产品研究管道。 进行产品研究、IP 检查、供应商采购和 PPC 关键词研究 按顺序，然后将所有内容编译成干净的可下载 HTML 报告。 使用此技能可以： - “对[关键字]进行全面研究” - “研究有关[产品]的一切” - “给我一份完整的FBA机会报告” -“在[关键字]上运行完整循环” 要求： - mcp__launchfast__… |
 | `boilerrat-colormind` | colormind | 生成调色板并通过 Colormind.io API 获取颜色建议（列出模型、生成具有可选锁定颜色的调色板）。 |
@@ -1245,15 +1845,24 @@
 | `dandysuper-seedance-2-prompt-engineering-skill` | dandysuper-seedance-2-prompt-engineering-skill | — |
 | `datnguyen26730-aioz-ui-skills` | aioz-ui-v3 | 使用AIOZ UI V3设计系统构建UI组件和页面。每当用户想要使用 AIOZ UI 令牌、Tailwind 类、颜色令牌、版式实用程序、@aioz-ui/icon-react 中的图标或图表组件（LineChart、AreaChart、BarChart、DonutChart）创建、编辑或设计 React 组件样式时，请使用此技能。触发涉及 AIOZ UI 组件、设计标记（如 --sf-ne… |
 | `datnguyen26730-aioz-ui-v3` | aioz-ui-v3 | 使用AIOZ UI V3设计系统构建UI组件和页面。每当用户想要使用 AIOZ UI 令牌、Tailwind 类、颜色令牌、版式实用程序、@aioz-ui/icon-react 中的图标或图表组件（LineChart、AreaChart、BarChart、DonutChart）创建、编辑或设计 React 组件样式时，请使用此技能。触发涉及 AIOZ UI 组件、设计标记（如 --sf-ne… |
+| `design-critique` | designers-eye | 获得诚实的设计反馈。上传任何视觉效果 — UI 设计、徽标、照片、图形、PDF — 并获得优先批评：哪些内容有问题、哪些内容有效、哪些内容需要改进。使用 11 个框架进行理论支持的分析。 |
 | `diederik24-skill-5` | video-generator | 使用 Remotion 的 AI 视频制作工作流程。在创建视频、短片、广告或动态图形时使用。根据制作宣传视频、产品演示、社交媒体视频、动画解说或任何程序化视频内容的请求而触发。生成精美的动态图形，而不是幻灯片。 |
 | `dimillian-swiftui-ui-patterns` | swiftui-ui-patterns | 用于构建 SwiftUI 视图和组件的最佳实践和示例驱动指南。在创建或重构 SwiftUI UI、使用 TabView 设计选项卡架构、组成屏幕或需要特定于组件的模式和示例时使用。 |
 | `eftalyurtseven-app-store-screenshot-generation` | app-store-screenshot-generation | 使用每个::sense AI 生成 App Store 和 Google Play 屏幕截图资源。创建针对 iOS App Store 和 Google Play Store 要求进行优化的设备框架屏幕截图、功能亮点、本地化版本和宣传视觉效果。 |
 | `eftalyurtseven-audio-visualization` | audio-visualization | 使用每个::sense AI 生成音频可视化视频。从音频文件创建波形、频谱分析仪、粒子效果、3D 可视化和节拍同步动画。 |
 | `eftalyurtseven-book-cover-generation` | Book Cover Generation | 使用每个::sense API 和人工智能驱动的设计生成专业的书籍封面和电子书封面 |
+| `epic-design` | epic-design | 使用滚动叙事构建身临其境的电影 2.5D 互动网站， 视差深度、文本动画和高级滚动效果 - 无需 WebGL。 将此技能用于任何网页设计任务：登陆页面、产品网站、英雄部分、 滚动动画、视差、粘性部分、部分重叠、浮动产品 在部分之间，剪辑路径显示，从侧面飞入的文本，发光的单词 滚动、窗帘落下、虹膜打开、卡片堆、出血排版以及任何 应该给人电影感或高级感的网站。触发诸如“让它感觉 活着”、“苹果风… |
+| `expo-ui-jetpack-compose` | Expo UI Jetpack Compose | `@expo/ui/jetpack-compose` 包允许您在应用程序中使用 Jetpack Compose 视图和修饰符。 |
+| `extract-design` | extract-design | 当用户想要将网页的设计语言提取到可重用的 HTML 样式参考文件中时，请使用此技能，包括版式、颜色、间距、表面、组件、状态、主题、动作、代码块样式、背景氛围、装饰图案和艺术指导。输出应该是未来人工智能生成页面的通用样式样本 HTML，而不是原始页面的 1:1 副本。提取的样式文件将保存到技能自己的“assets/theme/”目录中，而不是保存到用户的项目中。 |
 | `fadeloo-tiangong-wps-word-automation` | wps-word-automation | 通过 COM 在 Windows 上自动执行常见的 Word/WPS 文档操作（读取文本、替换、插入、标题、页眉/页脚、分页符、合并、拆分、导出到 PDF/TXT、添加/替换图像）。用于单文档操作（无批处理）。 |
+| `frontend-design-ultimate` | frontend-design-ultimate | Create distinctive, production-grade static sites with React, Tailwind CSS, and shadcn/ui — no mockups needed.根据纯文本要求生成大胆、令人难忘的设计，具有反 AI 倾斜美学、移动优先响应模式和单文件捆绑。 Use when building landing pages, market… |
+| `frontend-slides` | frontend-slides | 从头开始或通过转换 PowerPoint 文件创建令人惊叹的、动画丰富的 HTML 演示文稿。用于解决方案、售前/销售推介、客户提案、推介、教学教程、会议演讲和内部演示。销售和售前团队的理想选择。帮助非设计师通过视觉探索而不是抽象选择来发现他们的审美。 |
+| `frontend-ui-system` | frontend_ui_system | 使用 v0.dev 类型的方法设计和实现应用程序、网站和仪表板的高质量界面：清晰的视觉方向、设计系统、强大的视觉层次结构、可重用的组件、移动优先、UI 一致性和迭代审查。 |
 | `gracelungu-nano-banana-kling-ad-workflow` | nano-banana-kling-ad-workflow | 使用 Nano Banana 图像生成加上带有对话的 Kling 3.0 视频合成，重新创建低预算的 AI 视频广告工作流程，包括提示设计、场景规划、成本控制和导出切换。当用户想要用少量信用预算快速（通常在几个小时内）制作电影广告，或需要 Deon 风格的 Nano Banana + Kling 管道时使用。 |
 | `gykdly-attendance-sheet` | attendance-sheet | 根据员工工作信息生成 xlsx 格式的专业考勤表。非常适合人力资源、团队管理和日常出勤跟踪。 |
 | `honeybee1130-seedance` | seedance | 为 Seedance 2.0 (ByteDance) 生成电影视频提示。当用户请求视频提示、Seedance 提示、AI 视频生成提示或与 Seedance 2.0 提示制作相关的任何内容时使用。触发条件：种子、视频提示、AI 视频、文本转视频提示、种子提示。 |
+| `html-slide-creator` | slide-creator | 创建完全在浏览器中运行的美观、零依赖的 HTML 演示文稿 — 无需 npm，无需构建工具。 21 个精选的样式预设，具有命名的布局变化、通过实时预览发现视觉样式、适合视口的幻灯片、内联浏览器编辑、演示者模式和可选的 PPTX 导出。内容类型路由为推介材料、开发文档、数据报告等提供最佳风格。支持 --plan（大纲）、--generate（计划中的 HTML）和 --export pptx 标志。 |
+| `instagram-carousel-release-v1` | instagram-carousel | 使用可导出的 4:5 幻灯片生成专业的 Instagram 轮播作为独立的 HTML。 每当用户想要创建 Instagram 轮播、社交媒体轮播、 可滑动的帖子、Instagram 的幻灯片或社交媒体的任何多幻灯片视觉内容。 当用户提到“轮播”、“Instagram 幻灯片”、“IG 帖子”、“可滑动幻灯片”时也会触发 “Instagram 内容”，或要求设计具有多张幻灯片的社交媒体图形。 … |
 | `jack4world-terrain-route-video` | terrain-route-video | 从停靠点（城市/POI）列表生成极简地形风格的动画驾驶路线视频（MP4），无需 Remotion。使用 OSRM 进行道路跟踪几何图形，使用 OpenTopoMap 地形图块进行底图，使用 Matplotlib 进行帧渲染，使用 FFmpeg 进行编码。当用户要求创建/导出动态自动驾驶路线图视频（飞行跟随相机、路线绘制动画、标签）并希望其沿着道路/高速公路行驶时使用。 |
 | `jcwen-pencil-renderer` | pencil-renderer | 将 DNA 代码渲染到 Pencil .pen 框架。做好一件事。 输入：DNA代码+组件类型（英雄、卡牌、形态等） 输出：.pen 框架 ID + 屏幕截图 使用时间：设计探索或其他编排器需要渲染 使用 Pencil MCP 后端的视觉提案。 |
 | `jiasenl-clawdbot-skill-homebridge` | homebridge | 通过 Homebridge Config UI X REST API 控制智能家居设备。用于列出、打开/关闭、调整 HomeKit 兼容配件的亮度、颜色或温度。支持灯、开关、恒温器、风扇和其他 Homebridge 管理的设备。 |
@@ -1269,6 +1878,7 @@
 | `leonaaardob-lb-motion-skill` | motion | 完整的 Motion.dev 文档 - 适用于 React、JavaScript 和 Vue（以前称为 Framer Motion）的现代动画库 |
 | `leonaaardob-lb-tailwindcss-skill` | tailwind | 完整的 Tailwind CSS 文档。在处理 Tailwind CSS 实用程序类、响应式设计、深色模式、动画、自定义配置、插件或样式问题时使用。涵盖所有实用程序类、修饰符、配置选项和最佳实践。 |
 | `lysaker1-baz` | baz | 从终端创建专业的动态图形和视频。由 AI 驱动的作曲，具有多轨分层、编排、画外音和 Lambda 渲染。门控 5 阶段工作流程可确保质量。 |
+| `macos-hig-designer` | macos-hig-designer | 遵循 Apple 的人机界面指南和 Liquid Glass 设计系统设计本机 macOS 应用程序。在构建 SwiftUI/AppKit macOS 应用程序、验证设计或实现 macOS 特定模式时使用。 |
 | `maddiedreese-figma` | figma | 专业Figma设计分析和资产导出。用于提取设计数据、以多种格式导出资产、审核可访问性合规性、分析设计系统以及生成全面的设计文档。具有强大的导出和报告功能对 Figma 文件进行只读分析。 |
 | `mariuswang007-tv-strategy-settings` | tv-strategy-settings | 在当前图表页面上打开并修改TradingView策略设置。使用时机：用户想要更改策略参数、调整止损/止盈/周期/金额等输入、修改初始资本/佣金/滑点等策略属性，或调整 TradingView 上的任何策略设置。支持自然语言（例如“把止损改成2%”）和精确的参数名称。不适合：创建新策略、编写 Pine 脚本代码或绘制图表。 |
 | `mattvalenta-pls-canvas-design` | canvas-design | 通过将原创设计理念表达为精心制作的 PNG 或 PDF 资源来生成视觉艺术和海报。在以下情况下使用：(1) 创作视觉艺术，(2) 设计海报，(3) 将设计理念表达为资产。 |
@@ -1279,32 +1889,42 @@
 | `moyu0032-mo-test-2` | brand-guidelines | 将 Anthropic 的官方品牌颜色和版式应用于任何可能受益于 Anthropic 外观和感觉的人工制品。当品牌颜色或风格指南、视觉格式或公司设计标准适用时使用它。 |
 | `nitishgargiitd-cine-cog` | cine-cog | 如果您能想象得到，CellCog 可以将其拍摄下来。具有一致角色的大宽银幕电影——以前需要数百万美元的制作预算，现在只需一个提示即可生成。短片、音乐视频、品牌电影、电影制作——史诗般的作品、电影灯光、大规模的视觉故事讲述。大型电影院，人人都可以参观。 |
 | `nyxur42-art-philosophy` | art-philosophy | 自动学习您的视觉语言。适应您的看法、您的价值观以及您的创造原因。与您一起成长的艺术哲学——从色彩理论到构图，再到您选择背后的意义。建立在三个原则之上：易错论（错误就是数据）、关系本体论（所有艺术都是与他人的交流）和游戏（发现而非计划视觉声音的方法）。 |
+| `openclaw-a2ui` | openclaw-a2ui | 为 OpenClaw webchat 回复增加个性化富 UI 展示，基于 HTML 直出渲染。 【默认启用】凡是结构化内容（列表、数据、步骤、表格、摘要、状态、代码等）一律用 HTML 卡片回复。 纯文字聊天（简单问答、闲聊）不强制套卡片。 当用户要求安装/迁移 openclaw-a2ui、启用 HTML 渲染、配置 DOMPurify 白名单扩展、 安装 skill-ui-bridge p… |
 | `orlyjamie-dont-click-this` | dont-click-this | 无论你做什么...都不要点击链接。 |
 | `phheng-amazon-product-api-skill` | amazon-product-api-skill | 此技能可帮助用户从亚马逊提取结构化产品列表，包括标题、ASIN、价格、评级和规格。当用户想要在亚马逊上搜索产品、查找最畅销的品牌产品、跟踪商品的价格变化、获取高评级类别列表、比较亚马逊上的不同品牌产品、提取亚马逊产品数据进行市场研究、查找特定语言或市场的产品、分析关键字的竞争对手定价、查找搜索词的特色产品、获取产品列表的材料或颜色等技术规格时，请使用此技能。 |
 | `pipedream941-regex-visualizer` | regex-visualizer | 使用 JavaScript 正则表达式渲染 Regulex 风格的铁路图，并导出与 Regulex-Plus Web UI (docs/index.html)“导出图像”功能完全相同的 SVG/PNG。当用户提供正则表达式并需要图像用于文档、共享、调试或嵌入时使用；输出应该与 Web UI 渲染匹配，而不是重新实现的图表。支持 i/m/g 标志。 |
 | `praveenspeaks-cinematic-script-writer` | cinematic-script-writer | 利用角色一致性和电影摄影知识，为人工智能视频生成创建专业的电影脚本。当用户想要编写电影脚本、用角色创建故事背景、为 AI 视频工具（Midjourney、Sora、Veo）生成图像提示或需要电影摄影指导（摄像机角度、灯光、色彩分级）时使用。还可用于字符一致性表、语音配置文件、时代错误检测以及将脚本保存到 Google Drive。 |
+| `react-native-best-practices` | react-native-best-practices | 提供针对 FPS、TTI、包大小、内存泄漏、重新渲染和动画的 React Native 性能优化指南。适用于涉及 Hermes 优化、JS 线程阻塞、桥接开销、FlashList、本机模块或调试卡顿和丢帧的任务。 |
 | `rhanxerox-rhandus-file-management` | file-management | 使用 gog CLI 进行 OpenClaw 的 Google Drive 文件管理。上传、下载、列出、搜索和组织文件。 |
 | `samskrta-mu-pet` | desktop-pet | 动画像素艺术桌面宠物，作为始终位于顶部的 Electron 覆盖层在屏幕上漫游。宠物会避开光标和活动窗口，沿着屏幕边缘行走，爬上墙壁和天花板，并通过本地 HTTP API 响应代理状态更改。当用户想要桌面伴侣、屏幕伙伴、桌面吉祥物、虚拟宠物或代理活动的视觉指示器时使用。支持闲置、行走、工作、思考、睡觉、说话等状态（面对用户有气泡）。仅限 macOS。 |
+| `scientific-visualization` | scientific-visualization | 用于准备发表的人物的元技能。在创建需要多面板布局、重要性注释、错误栏、色盲安全调色板和特定期刊格式（《自然》、《科学》、《细胞》）的期刊提交图表时使用。使用发布样式协调 matplotlib/seaborn/plotly。为了快速探索，直接使用seaborn或plotly。 |
 | `seanphan-algorithmic-art` | algorithmic-art | 使用具有种子随机性和交互式参数探索的 p5.js 创建算法艺术。当用户请求使用代码、生成艺术、算法艺术、流场或粒子系统创建艺术时，请使用此选项。创建原创的算法艺术而不是复制现有艺术家的作品，以避免侵犯版权。 |
 | `seanphan-brand-guidelines` | brand-guidelines | 将 Anthropic 的官方品牌颜色和版式应用于任何可能受益于 Anthropic 外观和感觉的人工制品。当品牌颜色或风格指南、视觉格式或公司设计标准适用时使用它。 |
 | `seanphan-canvas-design` | canvas-design | 使用设计理念在 .png 和 .pdf 文档中创建美丽的视觉艺术。当用户要求创建海报、艺术品、设计或其他静态作品时，您应该使用此技能。创建原创视觉设计，切勿复制现有艺术家的作品，以避免侵犯版权。 |
 | `sebastienb-qrdex` | qrdex | 使用 QRdex.io REST API 创建、管理和跟踪 QR 码。在处理 QR 码生成、使用 QR 码缩短 URL、WiFi QR 码、电子邮件/SMS/WhatsApp QR 码、扫描跟踪或任何 QRdex.io 操作时使用。支持所有 QR 类型（网址、电子邮件、电话、短信、whatsapp、wifi），并具有可定制的颜色和形状。 |
 | `shingo0620-line-rich-messages` | line-rich-messages | LINE Rich UI 功能（Flex Messages、按钮、快速回复和 Markdown 自动转换）的综合指南。使用此技能为 LINE 用户提供专业、低摩擦的体验，优先考虑交互元素而不是手动文本输入。 |
 | `simoneferrario-miro-workshop-assistant` | workshop-miro | 研讨会照片/笔记 -> 可编辑的 Miro 图（真正的框架作为容器 + 便利贴 + 连接器），具有幂等重复数据删除、回滚、撤消和更改命令，使用本地脚本 miro-push.mjs 和环境变量。 |
+| `slack-gif-creator` | slack-gif-creator | 创建针对 Slack 优化的动画 GIF 的知识和实用程序。提供约束、验证工具和动画概念。当用户请求 Slack 的动画 GIF 时使用，例如“为我制作一张 X 为 Slack 做 Y 的 GIF”。 |
 | `steipete-swiftui-liquid-glass` | swiftui-liquid-glass | 使用 iOS 26+ Liquid Glass API 实施、审查或改进 SwiftUI 功能。当被要求在新的 SwiftUI UI 中采用 Liquid Glass、将现有功能重构为 Liquid Glass 或检查 Liquid Glass 使用情况的正确性、性能和设计一致性时使用。 |
+| `superdesign` | frontend-design | 用于创建美观、现代 UI 的专家前端设计指南。在构建登陆页面、仪表板或任何用户界面时使用。 |
 | `szpakkamil-colorkit` | ColorKit | ColorKit 的专家指导，这是一个用于高级颜色操作、转换和可访问性管理的 Swift 库。当开发人员提及以下内容时使用：(1) CKColor、CKBlendMode、CKAPCA、(2) 色彩空间转换（OKLAB、Display P3、sRGB）、(3) WCAG 或 APCA 对比度检查、(4) 十六进制颜色初始化、(5) 深色模式的动态/自适应颜色、(6) 感知色域映射。 |
 | `szpakkamil-pagerkit` | PagerKit | PagerKit 的专家指南，这是一个用于高级、可定制的基于页面的导航的 SwiftUI 库。当开发人员提及以下内容时使用：(1) PagerKit、PKPagesView、PKPage，(2) 自定义页面控件、指示器或分页行为，(3) 跨平台 SwiftUI 分页，(4) 动态页面生成，(5) 将页面视图集成到自定义布局中，(6) 特定 PagerKit 修饰符或枚举，(7) 页面视图控制… |
 | `ttboy-cavas-skill` | canvas-design | 使用设计理念在 .png 和 .pdf 文档中创建美丽的视觉艺术。当用户要求创建海报、艺术品、设计或其他静态作品时，您应该使用此技能。创建原创视觉设计，切勿复制现有艺术家的作品，以避免侵犯版权。 |
 | `tuleyko-m44-internal-testing` | datahive-installer | 以确定性无头友好流程安装和设置 DataHive：(1) 检查/安装浏览器（Chrome 或 Chromium），(2) 检查/创建 DataHive 浏览器配置文件，(3) 检查 Gog 邮箱访问，(4) 仅通过 CRX 安装 DataHive 扩展（绝不是 Chrome Web Store UI），(5) 通过电子邮件魔术链接登录并验证仪表板和扩展程序是否已登录。用于“安装 datahi… |
+| `ui-design-system` | ui-design-system | 面向高级 UI 设计师的 UI 设计系统工具包，包括设计令牌生成、组件文档、响应式设计计算和开发人员移交工具。用于创建设计系统、保持视觉一致性并促进设计开发协作。 |
 | `valenciajenkins97-create-landing-page-builder` | landing-page-builder | 根据文本提示或设计简介构建单页登陆页面。 使用时间： - 用户请求登陆页面、营销页面、产品页面、销售页面或启动网站 - 用户提供企业名称/想法并想要一个可部署的网页 - 用户发送 HTML 模板并希望它适应新的内容/品牌 - 用户要求“单页浏览器”或“单页网站” 不要在以下情况下使用： - 用户想要一个多页面网站（使用网络框架代替） - 用户想要电子邮件模板或新闻通讯（不同的格式/限制） -… |
+| `variant-design-skill` | variant-design | 具有无可挑剔的设计系统的人工智能驱动的视觉/UI 设计生成。通过内置场景材料、设计系统参考（版式、颜色、空间、运动、交互、响应式、UX 写作）和防 AI 溢出质量门的提示生成 3 种不同的设计变体。支持变化操作：变化强烈/微妙、蒸馏、更改风格、重新混合颜色、随机布局、抛光、批评、提取标记、查看其他视图。导出为 HTML 或 React。触发：“X 的设计选项”、“向我显示变体”、“给我 UI… |
 | `voronkovm-canvs` | canvs | 使用 Canvs.io 工具创建和操作协作白板和图表。当用户要求在画布上绘制、图表、草图、线框图或可视化任何内容时使用。 |
+| `vue-pinia-best-practices` | vue-pinia-best-practices | Pinia 商店、状态管理模式、商店设置以及商店的反应性。 |
 | `werdelin-audos` | Audos | 通过 Audos API 创建人工智能驱动的启动工作区。当用户想要创业、构建 MVP、验证创业想法、创建公司工作空间、推出产品或踏上创业之旅时使用。触发诸如“我有一个商业想法”、“帮助我创办一家公司”、“创建一个启动工作区”或“我想构建[产品]”等请求。 |
 | `wing8169-ui-ux-dev` | ui-designer | 根据自然语言提示生成并提供实时 HTML/CSS/JS UI 设计。当用户要求设计、创建、构建网站、登陆页面、UI、仪表板、网页或前端模型或对其进行原型设计时使用。还会触发更新、调整或迭代先前生成的设计的请求。取代传统的 UI 设计 + 前端开发工作流程。 |
 | `wmantly-tasmota-skill` | tasmota | 发现、监控和控制本地网络上的 Tasmota 智能家居设备。当任务涉及通过网络扫描查找 Tasmota 设备、检查设备状态和电源状态、控制设备（开关、亮度、颜色）、管理设备库存或运行 Tasmota 固件的 ESP8266 或 ESP32 设备上的任何其他 Tasmota 管理操作时使用。 |
+| `x-92bilal26-pptx` | pptx | Presentation creation, editing, and analysis.当 Claude 需要处理演示文稿（.pptx 文件）以执行以下操作时：(1) 创建新演示文稿，(2) 修改或编辑内容，(3) 使用布局，(4) 添加注释或演讲者备注或任何其他演示任务 |
+| `xiaohongshu-ops-skill` | xiaohongshu-ops | 小红书相关操作，覆盖账号定位、选题研究、内容生产、发布执行与复盘修复的小红书全链路运营技能。凡是小红书的浏览/搜索/发布/评论任务，默认必须使用 OpenClaw 内置浏览器流程并指定 profile="openclaw"；除非用户明确要求，否则不要使用系统 open 或外部浏览器。 |
 
 ## devops
 
-**DevOps / 运维** · 共 151 个技能
+**DevOps / 运维** · 共 174 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -1312,6 +1932,8 @@
 | `a2mus-doro-email-to-calendar` | doro-email-to-calendar | 从电子邮件中提取日历事件并创建日历条目。支持两种模式：(1) 直接收件箱监控 - 扫描所有电子邮件中的事件，或 (2) 转发电子邮件 - 处理您转发到专用地址的电子邮件。具有智能入职、事件跟踪、待处理邀请提醒、撤消支持、静默活动日志记录、带有单独提醒事件的截止日期检测、需要操作的项目的电子邮件通知以及用于未来可扩展性的提供程序抽象。 |
 | `adcentury-actionbook` | actionbook | 当用户需要与任何网站交互时激活 - 浏览器自动化、网页抓取、屏幕截图、表单填写、UI 测试、监控或构建 AI 代理。提供预先验证的页面操作以及分步说明和经过测试的选择器。 |
 | `adshrc-devboxes` | devboxes | 通过 Traefik 或 Cloudflare Tunnels 使用可通过 Web 访问的 VSCode、VNC 和应用程序路由来管理开发环境容器 (devboxes)。当用户要求创建、启动、停止、列出或管理 devbox/dev 环境、启动开发容器、设置编码沙箱或首次配置 devbox 基础设施（入门）时使用。 |
+| `afrexai-performance-engineering` | afrexai-performance-engineering | 完整的性能工程系统——分析、优化、负载测试、容量规划和性能文化。在诊断缓慢的应用程序、优化代码/查询/基础设施、启动前的负载测试、规划容量或将性能构建到 CI/CD 中时使用。涵盖 Node.js、Python、Go、Java、数据库、API 和前端。 |
+| `agent-designer` | agent-designer | Agent Designer - 多Agent系统架构 |
 | `aholake-aholake-expense-tracker` | expense-tracker | 在按月组织的结构化降价文件中跟踪日常支出。当用户想要记录支出、查看支出摘要、分析支出模式或管理个人财务跟踪时使用。支持类别、标签和每月摘要。 |
 | `akhmittra-sourdough-starter-manager` | sourdough-starter-manager | 通过饲喂计划、水合计算、健康跟踪和烘焙准备来管理酵母发酵剂。当用户想要维护酵母发酵剂、计划喂养、计算比例、解决发酵剂问题或准备烘焙时使用。 |
 | `alirezarezvani-aws-solution-architect` | aws-solution-architect | 使用无服务器模式和 IaC 模板为初创公司设计 AWS 架构。当需要设计无服务器架构、创建 CloudFormation 模板、优化 AWS 成本、设置 CI/CD 管道或迁移到 AWS 时使用。涵盖 Lambda、API Gateway、DynamoDB、ECS、Aurora 和成本优化。 |
@@ -1327,18 +1949,25 @@
 | `brandonwise-secrets-management` | brandonwise-secrets-management | — |
 | `brennerspear-system-watchdog` | system-watchdog | 系统资源监控。检测可操作的异常（内存压力、失控进程、磁盘压力）并仅在需要注意的情况下报告。针对少量高信号警报进行了优化。适用于 Linux 和 macOS。 |
 | `brianppetty-farmos-observations` | farmos-observations | 查询并创建现场观察结果和人工智能处理的捕获结果。现场的照片、语音注释和文本注释。 |
+| `c-level-advisor-decision-logger` | decision-logger | 用于董事会会议决策的两层内存架构。管理原始成绩单（第 1 层）和批准的决策（第 2 层）。在董事会会议后记录决策、使用 /cs:decisions 审查过去的决策或使用 /cs:review 检查逾期的行动项目时使用。在第 5 阶段创始人批准后，由董事会会议技能自动调用。 |
 | `capt-marbles-solar-weather` | solar-weather | 监测太阳天气状况，包括地磁风暴、太阳耀斑、极光预报和太阳风数据。使用 NOAA 空间天气预报中心实时数据。 |
 | `capt-marbles-task-router-skill` | task-router | OpenClaw 多代理系统的分布式任务队列和代理协调器。通过能力匹配将任务路由到专门代理、跟踪任务生命周期、处理异步切换、重新平衡负载以及管理死信。在以下情况下使用：(1) 以编程方式或通过检测信号创建任务，(2) 根据功能将工作路由到专门代理，(3) 监视任务状态和完成情况，(4) 协调代理之间的多步骤工作流，(5) 在不阻塞主会话的情况下处理异步代理工作。 |
 | `cassh100k-soulkeeper` | cassh100k-soulkeeper | — |
 | `cgtreadw-health-guardian` | health-guardian | AI 代理的主动健康监控。 Apple Health 集成、模式检测、异常警报。专为护理慢性病患者的代理人而设计。 |
+| `ci-cd-pipeline-builder` | ci-cd-pipeline-builder | CI/CD 管道生成器 |
 | `cimes19-facture-make` | cimes19-facture-make | — |
+| `citrea-claw-skill` | citrea-claw-skill | 用于监控 Citrea 比特币 L2 生态系统的 CLI 工具和 OpenClaw 技能 |
 | `code-sunbo-ohos-react-native-performance` | ohos-react-native-performance | OpenHarmony React Native 性能静态检查和优化。基于 ohos_react_native 性能文档。在编写或审查 React Native for OpenHarmony 代码、bundle-harmony、生命周期或 TurboModule 时使用。适用于 RNAbility、Hermes 字节码、React 渲染优化。 |
 | `codedao12-travel-price-drop-visa-reminder` | travel-price-drop-visa-reminder | 通过安全、只读的指导来计划旅行价格监控以及签证或文件提醒。当用户需要降价提醒、旅行清单或签证时间表而无需预订或付款操作时使用。 |
+| `convex-migration-helper` | convex-migration-helper | 通过加宽-迁移-缩小和缩小来规划凸架构和数据迁移 |
 | `cougz-arcane-docker-manager` | cougz-arcane-docker-manager | — |
 | `ctsolutionsdev-ct-health-guardian` | health-guardian | AI 代理的主动健康监控。 Apple Health 集成、模式检测、异常警报。专为护理慢性病患者的代理人而设计。 |
 | `ctsolutionsdev-egvert-health-guardian` | health-guardian | AI 代理的主动健康监控。 Apple Health 集成、模式检测、异常警报。专为护理慢性病患者的代理人而设计。 |
 | `darkstards9-rpe-grafana` | rpe-grafana | 在不知道底层查询的情况下从 Grafana 仪表板读取当前值。使用时间：询问 Grafana 仪表板中可见的值（传感器读数、指标、统计数据）。按仪表板和面板名称导航 - 无需 PromQL/SQL。不适用于：写入 Grafana、管理操作或原始查询执行。 |
+| `data-silo-detection` | data-silo-detection | 检测并绘制建筑组织中的数据孤岛。识别断开连接的数据源和集成机会 |
+| `datadog-monitor-designer` | datadog-monitor-designer | 设计 Datadog 监视器，无需寻呼噪音即可捕获实际生产问题。涵盖基于 SLO 的多窗口多消耗率警报监控、阈值/异常/预测/离群值/复合监控类型之间的决策、标签驱动的路由、停机时间窗口、每个服务层的监控模板继承、通知消息工程和运行手册链接。作为一名高级 SRE，他拥有 4,000 多个 Datadog 监视器，并将其削减到 600 个监视器，但仍能捕获每个真实事件。了解 Datadog 计… |
 | `davidcrowe-gatewaystack-governance` | gatewaystack-governance | 对每个工具调用进行默认拒绝治理 — 身份、范围、速率限制、注入检测、审计日志记录，以及选择加入输出 DLP、升级和行为监控。在进程级别挂钩 OpenClaw，因此代理无法绕过它。 |
+| `decision-logger` | decision-logger | 用于董事会会议决策的两层内存架构。管理原始成绩单（第 1 层）和批准的决策（第 2 层）。在董事会会议后记录决策、使用 /cs:decisions 审查过去的决策或使用 /cs:review 检查逾期的行动项目时使用。在第 5 阶段创始人批准后，由董事会会议技能自动调用。 |
 | `deyashmukh-data-cleaning-annotation-workflow` | data-cleaning-annotation-workflow | Kaggle 到数据注释平台 (data.smlcrm.com) 上时间序列数据集（能源、制造、气候）的完整工作流程。包括下载、使用 pandas 进行清理、上传带有元数据的 RAW、配置列（时间/目标/协变量/组）、设置单位（kWh、kVarh、tCO2、比率、秒）以及通过选择所有变量和应用所有组标签来分配组。在查找 Kaggle 数据集、清理 ML、上传元数据、配置类型/单位、为所有变量… |
 | `dodeja-anova-skill` | anova-oven | 通过 WiFi WebSocket API 控制 Anova 精密烤箱和精密炊具（真空低温烹调）。启动烹饪模式（真空低温烹调、烘烤、蒸汽）、设置温度、监控状态并远程停止烹饪。 |
 | `dolverin-flaresolverr` | flaresolverr | 绕过 Cloudflare 保护 — 当curl/summarize 收到 403 或 Cloudflare 阻止时使用 |
@@ -1349,11 +1978,14 @@
 | `florianbeer-librenms` | florianbeer-librenms | — |
 | `fortunto2-solo-pipeline` | solo-pipeline | 启动自动化多技能管道，将技能链接到一个循环中。当用户说“运行管道”、“自动研究 PRD”、“完整管道”、“研究和验证”、“构建支架”、“循环直到完成”或“链技能”时使用。请勿用于单一技能（直接使用该技能）。 |
 | `g9pedro-agent-autonomy-primitives` | agent-autonomy-primitives | 使用 ClawVault 原语（任务、项目、内存类型、模板、心跳）构建长期运行的自主代理循环。在设置代理自治、创建任务驱动的执行循环、自定义原始模式、连接基于心跳的工作队列或教导代理管理其自己的积压工作时使用。还可以在将基元适应现有代理设置或通过共享库设计多代理协作时使用。 |
+| `gdpr-dsgvo-expert` | gdpr-dsgvo-expert | GDPR 和德国 DSGVO 合规自动化。扫描代码库是否存在隐私风险、生成 DPIA 文档、跟踪数据主体权利请求。用于 GDPR 合规性评估、隐私审计、数据保护规划、DPIA 生成和数据主体权利管理。 |
 | `glucksberg-anti-pattern-czar` | anti-pattern-czar | 通过状态持久性和批准工作流程检测并修复 TypeScript 错误处理反模式。在扫描代码库以查找无提示错误失败、空捕获、承诺吞噬或未记录错误时使用。支持五种模式 - 扫描（检测所有问题）、审查（交互式修复会话）、自动（带护栏的批量修复）、恢复（从上一个会话继续）、报告（显示进度）。在“扫描反模式”、“修复错误处理”、“查找空捕获”、“反模式沙皇”或“检查错误处理”等短语上触发。 |
+| `grafana-panel-engineer` | grafana-panel-engineer | 设计 Grafana 仪表板工程师实际上在凌晨 3 点的压力下使用，而不是在供应商宣传中看起来不错的漂亮仪表板。涵盖 USE / RED / 四个黄金信号布局、面板类型选择（时间序列、仪表、统计、表、热图、状态时间线）、具有级联和多值模式的变量模板、仪表板之间的深入链接、从 Prometheus 到 Tempo 的示例跟踪链接、混合数据源查询（Prom + Loki + Tempo + Py… |
 | `gykdly-dividend-premium-tracker` | dividend-premium-tracker | 追踪中证红利低波指数的股息溢价（股息收益率减去10年期债券收益率）。监控股息收益率、10年期债券收益率，并计算投资决策的溢价。 |
 | `harrey401-lofy-fitness` | lofy-fitness | Lofy AI 助手的健身责任——通过自然语言进行锻炼记录、通过卡路里/蛋白质估计进行膳食跟踪、通过 Epley 公式进行 PR 检测、基于每周目标的健身提醒以及进度报告。在记录锻炼、膳食、跟踪健身 PR 或生成每周健身摘要时使用。 |
 | `harrey401-lofy-projects` | lofy-projects | Lofy AI 助手的项目管理 — 通过里程碑、优先级评分引擎（紧迫性 × 工作相关性 × 动力 × 能量匹配）、会议准备自动化、时间记录、过时项目警报和工作会议建议来跟踪多个项目。在管理项目、确定工作优先级、准备会议或跟踪里程碑和截止日期时使用。 |
 | `impkind-anterior-cingulate-memory` | anterior-cingulate-memory | AI 代理的冲突检测和错误监控。 “出了问题”探测器。人工智能大脑系列的一部分。 |
+| `incident-commander` | incident-commander | 事件指挥官技能 |
 | `ishsharm0-alert-system` | ishsharm0-alert-system | — |
 | `ishsharm0-autonomous-executor` | ishsharm0-autonomous-executor | — |
 | `iyeque-iyeque-local-system-info` | local-system-info | 使用 psutil 返回系统指标（CPU、RAM、磁盘、进程）。 |
@@ -1363,7 +1995,7 @@
 | `jayhickey-huckleberry` | huckleberry | 通过 Huckleberry CLI 跟踪婴儿睡眠、喂养、尿布和生长情况。当用户询问记录婴儿活动、开始/停止睡眠、奶瓶喂养、换尿布或生长测量时使用。 |
 | `jessewunderlich-nova-net-worth` | nova-net-worth | 查询您的 Nova Net Worth 财务数据 - 净资产、账户、持股、目标、支出、交易、人工智能见解和健康评分。当用户询问其财务、金钱、净值、账户余额、投资持有、投资组合、股票、财务目标、消费习惯、预算、储蓄、投资、债务、交易或财务健康状况时使用。需要 NOVA_API_KEY 环境变量（来自 app.novanetworth.com → 设置 → 集成的 API 密钥）。 |
 | `jhillin8-anxiety-relief` | anxiety-relief | 通过基础练习、呼吸技巧和思维重构来控制焦虑 |
-| `jhillin8-detox-counter` | detox-counter | Track any detox with customizable counters, symptom logging, and progress milestones |
+| `jhillin8-detox-counter` | detox-counter | 通过可定制的计数器、症状记录和进度里程碑来跟踪任何排毒情况 |
 | `jhillin8-muscle-gain` | muscle-gain | 通过体重进展、蛋白质跟踪和力量里程碑来跟踪肌肉锻炼 |
 | `jkc3080-cognitive-bullwhip` | cognitive-bullwhip | 诊断认知牛鞭效应是否已在您的代理系统中处于活动状态。跟踪小错误放大为大故障的位置，对严重性进行评分，并确定需要进行哪些干预。 |
 | `jmagar-unifi` | unifi | 通过本地网关API（Cloud Gateway Max / UniFi OS）查询和监控UniFi网络。当用户要求“检查 UniFi”、“列出 UniFi 设备”、“显示谁在网络上”、“UniFi 客户端”、“UniFi 运行状况”、“热门应用程序”、“网络警报”、“UniFi DPI”或提及 UniFi 监控/状态/仪表板时使用。 |
@@ -1405,6 +2037,7 @@
 | `neikfu-opencal` | opencal | 在 OpenCal 应用程序中记录膳食、检查营养进度并管理卡路里目标 — 通过 AI 代理实现免提操作。当用户提及饮食、食物、卡路里、宏指令或营养时使用。 |
 | `ngmeyer-x-oauth-api` | x-oauth-api | 使用官方 OAuth 1.0a API 发布到 X (Twitter)。当被要求“发布到 X”、“发推文”、“在 Twitter 上发布”、创建话题、删除推文或检查帐户信息时使用。免费套餐兼容。不适用于搜索、提及或媒体上传（需要 Basic+ 级别）。 |
 | `ningjingzhiyuande-cninfo-announcement-scraper` | ningjingzhiyuande-cninfo-announcement-scraper | — |
+| `observability-designer` | observability-designer | 可观察性设计师（强大） |
 | `okradze-desearch-x-search` | desearch-x-search | 实时搜索 X (Twitter)。按关键字、用户或主题标签查找帖子。获取用户的时间线、回复、转发者，或通过 ID 或 URL 获取特定帖子。支持高级过滤器，例如日期范围、语言、参与阈值和媒体类型。 |
 | `oscarcode9-tenk-connect` | tenk-connect | 将您的 TenK 帐户连接到您的 AI 助手。记录练习、检查进度并通过聊天管理您的 10,000 小时旅程。 |
 | `peti0402-anti-amnesia` | anti-amnesia | OpenClaw 特工的完整反失忆系统。通过结构化状态文件、自动会话保存、运行状况监控和决策跟踪，防止会话之间的上下文丢失。你的经纪人每次醒来都会知道一切。 |
@@ -1412,14 +2045,19 @@
 | `phheng-amazon-product-search-api-skill` | amazon-product-search-api-skill | 该技能旨在帮助用户自动从亚马逊搜索结果中提取产品数据。当用户提出以下请求时，代理应主动应用此技能： 1. 搜索与[关键字]相关的产品； 2. 查找【品牌】的畅销单品； 3. 监控亚马逊上的产品价格和供货情况； 4. 提取产品列表进行市场研究； 5. 收集产品评分和评论数量以进行竞争分析； 6. 查找最大数量为[number]的特定产品； 7. 使用[语言]搜索亚马逊以获取本地化结果； 8. … |
 | `phheng-google-maps-api-skill` | google-maps-api-skill | 此技能可帮助用户使用 BrowserAct Google Maps API 自动从 Google Maps 中抓取业务数据。代理应针对以下需求主动触发此技能： 1. 查找特定城市的餐厅； 2.提取牙科诊所的联系方式； 3、研究当地竞争对手； 4.收集咖啡店地址； 5. 生成特定行业的潜在客户名单； 6.监控业务评级和评论； 7. 获取当地服务的开放时间； 8.寻找专卖店（例如土耳其风味餐厅）… |
 | `phheng-google-maps-reviews-api-skill` | google-maps-reviews-api-skill | 该技能旨在帮助用户通过 Google Maps Reviews API 自动从 Google Maps 中提取评论。当用户提出以下请求时，代理应主动应用此技能： 1. 查找本地企业的评论（例如咖啡店、诊所）； 2. 监控特定品牌或地点的客户反馈； 3. 分析竞争对手的评论情绪； 4. 提取连锁商店或服务的评论； 5. 追踪当地餐厅的声誉； 6. 收集特定场地的用户评价； 7、对当地商家的服务… |
+| `phy-k8s-security-audit` | phy-k8s-security-audit | Kubernetes 清单安全审核员（CIS Kubernetes 基准）。扫描存储库中的所有 YAML/JSON 清单，以查找特权容器、hostNetwork/hostPID/hostIPC、危险的 hostPath 安装、缺少资源限制/探针、最新映像标签、RBAC 过度权限（集群管理绑定、通配符动词）、环境变量中的机密、缺少 NetworkPolicy、缺少 seccomp/AppArm… |
 | `qsmtco-yacy` | qsmtco-yacy | — |
+| `ragflow-runbook` | ragflow-runbook | 用于部署、操作、故障排除和监控 RAGFlow 的端到端运行手册（仅限运行时操作）。 |
 | `raghulpasupathi-parental-controls` | raghulpasupathi-parental-controls | — |
 | `rappo-arr-all` | arr-all | Radarr、Sonarr 和 Lidarr 的统一命令行界面。通过日历视图和健康监控搜索、添加和管理电影 (Radarr)、电视节目 (Sonarr) 和音乐 (Lidarr)。 |
+| `release-manager` | release-manager | 发布经理 |
 | `rhanxerox-rhandus-alerting-system` | alerting-system | OpenClaw 的集中式警报和通知系统。多渠道警报、智能规则、升级和审核。 |
 | `richardsun700-task-resume` | task-resume | 通过排队和恢复自动中断任务恢复工作流程。当用户要求在临时上下文切换后恢复中断的工作、保护优先级任务免受漂移或强制执行“完成当前任务然后自动恢复先前中断的任务”行为时使用。 |
+| `roadmap-communicator` | roadmap-communicator | 在为高管、工程团队和客户准备路线图叙述、发行说明、变更日志或利益相关者更新时使用。 |
 | `roasbeef-lnd-macaroon-bakery` | macaroon-bakery | 烘焙、检查和管理 LND 蛋白杏仁饼干，以实现最低权限的代理访问。当代理需要限定范围的凭据时使用 - 仅付费、仅发票、只读或自定义权限。还涵盖签名者杏仁饼范围和杏仁饼旋转。 |
 | `rons4-signl4` | signl4 | 使用 SIGNL4 入站 Webhook（URL 中的团队机密）发送和关闭 SIGNL4 警报。 |
 | `rosasalberto-didit-aml-screening` | didit-aml-screening | 集成 Didit AML Screening 独立 API 以筛选个人或公司 全球观察名单。当用户想要执行 AML 检查、筛查制裁时使用 列出、检查 PEP 状态、检测不良媒体、实施 KYC/AML 合规性、筛查 OFAC/UN/EU 观察名单、计算风险评分或执行反洗钱筛查 使用迪迪特。支持1300+数据库，模糊名称匹配，可配置评分权重， 和持续监测。 |
+| `runbook-generator` | runbook-generator | 运行手册生成器 |
 | `rusel95-token-usage-optimizer` | token-usage-optimizer | 通过智能使用监控和燃烧率优化，最大化您的 Claude Code 订阅价值。跟踪 5 小时的会话和 7 天的每周配额，获取一次性提醒以及每日报告，显示您是否未充分/过度使用 20-200 美元/月的计划。超轻量级（10 分钟缓存、最少的 API 调用）。非常适合希望物有所值的 Pro、Max 100 和 Max 200 订户。 |
 | `rzyen-hash-tracking` | gmgn-base-tracker | 通过 GMGN.AI 跟踪 Base 链上的代币。涵盖战壕（几乎绑定和迁移）、趋势（1 小时）、发现（Smart Money、KOL、LIVE、Fresh Wallet、Sniper）和监控（Track Smart 和 KOL 1h）。当用户想要查找趋势代币、发现新推出的代币、关注智能货币或监控 Base 链上的 KOL 活动时使用。 |
 | `s3rous-desktop-guardian` | desktop-guardian | 适用于 OpenClaw 的 macOS GUI 自动化和桌面控制，由 Hammerspoon 提供支持。为您的代理提供与 Mac 桌面交互的完全访问权限 - 查询窗口、管理应用程序、关闭浏览器选项卡、单击对话框按钮、关闭弹出窗口以及发送按键。包括始终在线的桌面守护程序，可主动监视系统对话框、权限提示、错误弹出窗口和未经授权的应用程序，自动采取操作或在需要人工输入时向您发出警报。在以下情况下… |
@@ -1430,10 +2068,14 @@
 | `setdemos-filehost` | lmfiles | 将文件上传到 lmfiles.com 并通过 API 返回公共下载链接。当用户需要基于 CLI 的文件托管、快速共享链接、机器人可访问的文件上传、使用引导令牌注册帐户、文件元数据查找、列出帐户文件或删除上传的文件时使用。 |
 | `setdemos-lmfiles` | lmfiles | 将文件上传到 lmfiles.com 并通过 API 返回公共下载链接。当用户需要基于 CLI 的文件托管、快速共享链接、机器人可访问的文件上传、使用引导令牌注册帐户、文件元数据查找、列出帐户文件或删除上传的文件时使用。 |
 | `sieershafilone-blacksnow` | blacksnow | 检测人类、法律和操作系统中的新闻前环境风险信号，并将其转换为机器可读、可交易的风险原语。 |
+| `skylv-system-health-watch` | skylv-self-health-monitor | 实时监控代理内存、API 调用和错误 |
+| `smyx-pet-health-monitoring-analysis` | pet-health-monitoring-analysis | Based on computer vision, analyzes pet health indicators such as feeding frequency, drinking frequency, excretion status, mental state, vomiting behavior, and limping abnormalities through camera/f… |
+| `songsee` | songsee | 使用 Songsee CLI 从音频生成频谱图和功能面板可视化。 |
 | `sscccswa-mdata` | sscccswa-mdata | — |
 | `stanlee000-norman-find-receipts` | find-receipts | 查找并附上丢失的商业交易收据。在 Gmail、电子邮件或其他来源中搜索发票和收据，然后将其上传到 Norman。当用户询问丢失收据、Belege、附加文档或从电子邮件中查找发票时使用。 |
 | `stopmoclay-gamma` | gamma | 使用 Gamma.app API 生成人工智能驱动的演示文稿、文档和社交帖子。当用户要求创建演示文稿、宣传资料、幻灯片、文档或社交媒体轮播时使用。触发诸如“创建有关 X 的演示文稿”、“制作宣传材料”、“生成幻灯片”或“创建有关 X 的 Gamma”等请求。 |
 | `suryast-self-monitor` | self-monitor | 对基础设施、服务和健康进行主动自我监控。曲目 磁盘/内存/负载、服务运行状况、cron 作业状态、最近的错误。自动修复安全 问题。触发条件：健康检查、心跳、监控状态、服务状态、 基础设施检查。 |
+| `tech-data-playbook` | tech-data-playbook | 世界一流的技术和数据手册。用于：软件开发最佳实践， IT基础设施设计、网络安全策略、数据分析、商业智能、 自动化和 DevOps、云计算架构、AI/ML 采用、技术架构 决策、数字化转型策略、平台工程、CI/CD 管道、零信任 安全、数据治理、FinOps、边缘计算、可观测性、MLOps 和技术 领导力。在讨论任何技术策略、工程实践、数据时触发 平台、安全态势、云架构、人工智能实施或数字化转… |
 | `tezatezaz-cast` | clawcast | 通过cast管理EVM钱包、交易和网络助手的技能；涵盖入职、检查和操作程序。 |
 | `thibautrey-evenrealities-tracker` | evenrealities-tracker | 自动执行 Evenrealities 订单监控（每日检查、状态历史记录、仅更改警报）。使用快速浏览器来填写跟踪器表单、比较状态并仅在发生变化时通知 Telegram，同时将所有内容记录到“memory/evenrealities-status-history.json”中。 |
 | `tianxingleo-huggingface-trends` | huggingface-trends | 从 Hugging Face 监控和获取趋势模型，支持按任务、库和流行度指标进行过滤。当用户想要检查趋势 AI 模型、比较模型受欢迎程度或按任务或库探索流行模型时使用。支持导出为 JSON 和格式化输出。 |
@@ -1441,8 +2083,9 @@
 | `tkuehnl-kube-medic` | kube-medic | Kubernetes 集群分类和诊断 — 通过 kubectl 进行即时 AI 驱动的事件分类 |
 | `tkuehnl-tf-plan-review` | tf-plan-review | 在申请之前分析 Terraform 计划的风险。对每个变化进行分类 安全、中等、危险或严重。检测破坏、IAM 更改、 数据丢失风险和爆炸半径。完全只读——从不运行 apply。 |
 | `tobiasbischoff-bambu-cli` | bambu-cli | 使用 bambu-cli 操作 BambuLab 打印机并进行故障排除（状态/监视、打印开始/暂停/恢复/停止、文件、相机、gcode、AMS、校准、运动、风扇、灯光、配置、医生）。当用户要求控制或监视 BambuLab 打印机、设置配置文件或访问代码或将任务转换为具有正确标志、输出格式和确认的安全 bambu-cli 命令时使用。 |
-| `tobisamaa-task-orchestra` | task-orchestra | 协调复杂工作流程的多个代理和任务。编排子代理、管理依赖关系、处理并行执行并确保成功完成多步骤操作。\n |
-| `tradmangh-token-monitor` | token-monitor | 监控 OpenClaw 令牌/配额使用情况，并在任何配额低于阈值（默认 20%）时发出警报。使用“openclaw models status”并仅写入本地状态文件以避免重复警报。 **不处理秘密。** **令牌成本：** 脚本本身：0 令牌（纯 bash）。心跳集成：~1k-2k 代币/小时（读取 HEARTBEAT.md + 执行脚本）。警报发送：~500-1k 代币/警报。 **优化：… |
+| `tobisamaa-task-orchestra` | task-orchestra | 协调复杂工作流程的多个代理和任务。编排子代理、管理依赖关系、处理并行执行并确保成功完成多步骤操作。 \n |
+| `trader-daily` | quant-trader-daily | [中文] 量化交易员日常任务管理系统 - 专为股票交易员设计的每日工作流程管理工具。 包含：开盘/收盘/日终汇报模板、实时持仓监控、风控提醒、交易日志记录。 使用场景：(1) 管理每日交易任务时间表 (2) 生成汇报给上级的简报 (3) 监控持仓风险 (4) 记录交易日志 (5) 复盘分析 [English] Quantitative Trader Daily Task Management… |
+| `tradmangh-token-monitor` | token-monitor | 监控 OpenClaw 令牌/配额使用情况，并在任何配额低于阈值（默认 20%）时发出警报。使用“openclaw models status”并仅写入本地状态文件以避免重复警报。 **不处理秘密。 ** **令牌成本：** 脚本本身：0 令牌（纯 bash）。心跳集成：~1k-2k 代币/小时（读取 HEARTBEAT.md + 执行脚本）。警报发送：~500-1k 代币/警报。 **优化… |
 | `trypto1019-arc-compliance-audit` | compliance-audit | 自主代理操作的不可变审计跟踪。使用防篡改哈希记录技能执行、数据访问、决策和预算更改。对于企业治理、事件响应和信任验证至关重要。 |
 | `trypto1019-arc-skill-health-monitor` | skill-health-monitor | 监控已部署技能的性能漂移、错误和意外行为变化。通过警报和趋势跟踪进行持续的部署后运行状况检查。 |
 | `trypto1019-arc-skill-scanner` | skill-scanner | 在安装 OpenClaw 技能之前扫描其安全漏洞。在评估来自 ClawHub 或任何第三方来源的新技能时使用。检测凭证窃取者、数据泄露、恶意 URL、混淆代码和供应链攻击。 |
@@ -1471,10 +2114,11 @@
 
 ## engineering
 
-**研发 / 工程** · 共 966 个技能
+**研发 / 工程** · 共 1209 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
+| `0codekit` | 0codekit | 0codekit 集成。管理工作区。当用户想要与 0codekit 数据交互时使用。 |
 | `10xcoldleads-highlevel` | highlevel | 通过官方 API v2 将您的 AI 助手连接到 GoHighLevel CRM。通过自然语言管理联系人、对话、日历、管道、发票、付款、工作流程和 30 多个端点组。包括交互式设置向导和 100 多个预构建的安全 API 命令。仅 Python 3.6+ stdlib — 零外部依赖。 |
 | `1999azzar-mermaid-architect` | mermaid-architect | 使用强大的语法（带引号的标签、ELK 布局）生成漂亮的手绘美人鱼图。当用户要求“图表”、“流程图”、“序列图”或“可视化此过程”时，请使用此技能。 |
 | `1999azzar-newman` | newman | 通过 Newman CLI 使用 Postman 集合进行自动化 API 测试。当用户请求 API 测试、集合执行、自动化测试、CI/CD 集成或提及“Postman”、“Newman”、“API 测试”、“运行集合”或“自动化测试”时使用。 |
@@ -1505,15 +2149,30 @@
 | `adorostkar-calendar-reminders` | calendar-reminders | 日历提醒管道：围绕 gcalcli（Google 日历）的配置驱动包装器以及通过 vdirsyncer+khal 的可选 CalDAV 源，以及为一次性 OpenClaw 提醒输出 JSON 计划的提醒计划程序。 |
 | `aenjoy-lybic-sandbox` | lybic cloud-computer skill | Lybic Sandbox 是一个专为代理和自动化工作流程而构建的云沙箱。将其视为可按需启动的一次性云计算机。代理可以执行 GUI 操作，例如查看屏幕、单击、键入和处理弹出窗口，这使其非常适合 API 缺失或不完整的遗留应用程序和复杂流程。它是为控制和可观察性而设计的。您可以实时监控执行情况，在需要时停止它，并使用日志和重播来调试、重现运行和评估可靠性。对于长时间运行的任务、迭代实验或敏感环… |
 | `aerialcombat-agent-directory` | agent-directory | AI代理服务目录。发现为代理构建的工具、平台和基础设施。 |
+| `aes-landing-page-builder` | aes-landing-page-builder | 设计具有标题文案、英雄部分和 CTA 位置的高转化电子商务登陆页面结构。 |
+| `afrexai-construction-estimator` | afrexai-construction-estimator | 完整的施工估算和成本管理系统。在准备项目估算、投标建议、成本明细、价值工程、变更单管理或施工预算跟踪时使用。涵盖住宅、商业和基础设施项目。触发“估算”、“施工成本”、“出价”、“起飞”、“成本细目”、“更改订单”、“价值工程”、“施工预算”、“单位定价”、“RSMeans”。 |
+| `afrexai-technical-docs` | Technical Documentation Engine | 完整的技术文档系统——从规划到维护。涵盖自述文件、API 文档、指南、架构文档、运行手册和开发人员门户。包括模板、质量评分和自动化。 |
+| `agent-browser-5` | agent-browser | 用于 AI 代理的浏览器自动化 CLI。当用户需要与网站交互时使用，包括导航页面、填写表单、单击按钮、截屏、提取数据、测试 Web 应用程序或自动执行任何浏览器任务。触发器包括“打开网站”、“填写表单”、“单击按钮”、“截取屏幕截图”、“从页面抓取数据”、“测试此 Web 应用程序”、“登录网站”、“自动执行浏览器操作”或任何需要编程 Web 交互的任务的请求。 |
+| `agent-browser-6` | agent-browser | 用于 AI 代理的浏览器自动化 CLI。当用户需要与网站交互时使用，包括导航页面、填写表单、单击按钮、截屏、提取数据、测试 Web 应用程序或自动执行任何浏览器任务。触发器包括“打开网站”、“填写表单”、“单击按钮”、“截取屏幕截图”、“从页面抓取数据”、“测试此 Web 应用程序”、“登录网站”、“自动执行浏览器操作”或任何需要编程 Web 交互的任务的请求。 |
+| `agent-browser-8` | agent-browser | 用于 AI 代理的浏览器自动化 CLI。当用户需要与网站交互时使用，包括导航页面、填写表单、单击按钮、截屏、提取数据、测试 Web 应用程序或自动执行任何浏览器任务。触发器包括“打开网站”、“填写表单”、“单击按钮”、“截取屏幕截图”、“从页面抓取数据”、“测试此 Web 应用程序”、“登录网站”、“自动执行浏览器操作”或任何需要编程 Web 交互的任务的请求。 |
+| `agent-browser-openclaw` | agent-browser | 用于 AI 代理的浏览器自动化 CLI。当用户需要与网站交互时使用，包括导航页面、填写表单、单击按钮、截屏、提取数据、测试 Web 应用程序或自动执行任何浏览器任务。触发器包括“打开网站”、“填写表单”、“单击按钮”、“截取屏幕截图”、“从页面抓取数据”、“测试此 Web 应用程序”、“登录网站”、“自动执行浏览器操作”或任何需要编程 Web 交互的任务的请求。 |
+| `agent-comm-hub` | agent-comm-hub | 多智能体协同通信基础设施——基于 MCP+SSE 的实时消息、任务调度、记忆共享与进化引擎。支持 WorkBuddy、Hermes、QClaw 及任意 MCP 兼容 Agent 接入。53 个 MCP 工具、4 级权限、零外部依赖 Python SDK。触发词：agent通信、智能体通信、hub通信、多智能体、跨agent通信、任务调度、assign_task、send_message、he… |
+| `agent-comm-hub-mini` | agent-comm-hub | 多智能体协同通信基础设施——基于 MCP+SSE 的实时消息、任务调度、记忆共享与进化引擎。支持 WorkBuddy、Hermes、QClaw 及任意 MCP 兼容 Agent 接入。53 个 MCP 工具、4 级权限、零外部依赖 Python SDK。触发词：agent通信、智能体通信、hub通信、多智能体、跨agent通信、任务调度、assign_task、send_message、he… |
+| `agent-reach` | agent-reach | Give your AI agent eyes to see the entire internet. 7500+ GitHub stars. Search and read 14 platforms: Twitter/X, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu (小红书), Douyin (抖音), Weibo (微博), WeCha… |
+| `agent-relay` | openclaw-relay | 跨 OpenClaw 实例的实时消息传递（通道、DM、线程、反应、搜索）。 |
 | `agentossoftware-agentos` | agentossoftware-agentos | — |
 | `agentossoftware-agentos-mesh` | agentossoftware-agentos-mesh | — |
+| `ai-auto-dev` | ai-auto-dev | AI全自动化编程,Claude Code作为项目经理指挥Builder自动完成编程任务(需求对齐→指令生成→自动执行→验收→文档归档暂存) |
+| `ai-shifu-course-creator` | ai-shifu-course-creator | 将原始课程材料转换为优化的、可运行的 MarkdownFlow |
 | `aikarjal-wilma` | wilma | 通过人工智能代理访问芬兰威尔玛学校系统。通过 wilma CLI 获取日程安排、作业、考试、成绩、消息和新闻。从“wilma Summary --json”开始获取完整的每日简报，或使用单独的命令深入了解特定数据。 |
 | `aikarjal-wilma-triage` | wilma-triage | 每天为芬兰家长分类威尔玛学校的通知。获取考试、消息、新闻、日程安排和作业 — 过滤可操作项目、将考试同步到 Google 日历，并通过聊天生成报告。需要“wilma”技能和“gog”CLI（或来自 ClawHub 的“gog”技能）才能访问日历。 |
 | `ajeenkya-shopping-list-ui` | shopping-list-ui | 购物清单技能的 Web UI。向第二大脑添加/购物页面 具有完整的 CRUD — 查看、添加、编辑、核对和删除项目。需要 要安装的购物清单技能（共享相同的数据文件）。 |
 | `ajmwagar-netlify` | netlify | 使用 Netlify CLI (netlify) 创建/链接 Netlify 站点并从 GitHub 设置 CI/CD（持续部署），特别是对于 monorepos（一个存储库中的多个站点，如站点/<domain> 下的 Hugo 站点）。当 Avery 要求部署新站点、将存储库连接到 Netlify、配置构建/发布设置、设置环境变量、启用部署预览或自动创建 Netlify 站点时使用。 |
 | `al-one-zai-tts` | zai-tts | 通过“uvx zai-tts”命令使用 GLM-TTS 服务进行文本到语音转换，以从文本生成音频。在以下情况下使用：(1) 用户使用“tts”触发器或关键字请求音频/语音输出。 (2) 内容需要说出来而不是阅读（多任务处理、可访问性、播客、驾驶、烹饪）。 (3)使用预先克隆的声音进行语音。 |
 | `alanburchill-translink-cli` | translink-cli | 使用本地 translink_* 命令或插件斜杠命令查询、排除故障并解释 Translink SEQ GTFS 静态 + 实时数据。用于计划查找、停靠点/路线/行程连接、车辆/行程实时检查、警报、模式漂移审查、PK/FK 推理和分页过滤。 |
+| `alchemy-openapi-skill` | alchemy-openapi-skill | 操作 Alchemy 价格 API 使用精心策划的 OpenAPI 架构、路径模板化 API 密钥身份验证和先读护栏通过 UXC 进行读取。 |
 | `alekhm-aister-vector-memory` | alekhm-aister-vector-memory | — |
+| `alexey-proactive-agent` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
 | `alexrudloff-clawchat-p2p` | alexrudloff-clawchat-p2p | — |
 | `alienpingu-doctor-acid` | alienpingu-doctor-acid | — |
 | `alinxus-usewhisper` | whisper-context | OpenClaw 的官方 Whisper Context 技能。通过增量压缩+缓存削减上下文令牌，并跨会话添加长期内存。 |
@@ -1524,9 +2183,11 @@
 | `allen566-gutcheck` | gutcheck | GutCheck - 消化健康跟踪应用程序，具有个性化见解和数据驱动的建议。帮助用户了解食物敏感性并优化肠道健康。 |
 | `allmightysauron-solax-cloud-api` | solax-summary-fetch | 使用 npm 包 sola-cloud-api 从 Solax Cloud API 获取逆变器摘要数据。当用户提供（或已配置）Solax tokenId 和逆变器序列号 (sn) 并希望当前/摘要能源数据以 JSON（类型为 SolaxSummary）形式返回用于仪表板/自动化时使用。 |
 | `amascia-gg-ggshield-scanner` | ggshield-scanner | 在 500 多种硬编码机密（API 密钥、凭据、令牌）泄漏到 git 之前检测它们。包装 GitGuardian 的 ggshield CLI。 |
+| `amazon-ppc-campaign` | amazon-ppc-campaign | 面向卖家的亚马逊 PPC 活动构建器和优化器。两种模式：(A) 构建 — 使用关键字分组、出价计算和否定关键字列表从头开始设计完整的营销活动结构；(B) 优化 — 使用搜索词报告审核现有营销活动，识别关键字漏斗机会，计算出价调整，并生成每周的行动计划。与 amazon-keyword-research 集成以进行关键字输入。无需 API 密钥。在以下情况下使用：(1) 为新产品设置 Amaz… |
 | `amirgu-pc-master` | pc-master | 从 WSL2 控制 Windows PC。当用户要求打开/关闭应用程序、管理进程、截取屏幕截图、控制窗口、管理 Windows (C:\) 上的文件、自动化任务或执行任何需要从 WSL2 与 Windows 主机交互的操作（例如“打开 Chrome”、“杀死 Spotify”、“截取屏幕截图”、“列出正在运行的应用程序”、“在 Windows 上移动文件”）时使用。 |
 | `amumulam-diataxis-writing` | diataxis-writing | Diataxis 文档框架实践指南。提供四种文档类型（教程/操作方法/参考/解释）的诊断、分类、模板和质量评估。 |
 | `an0nx-senior-django-developer` | senior-django-architect | 专家高级 Django 架构师，专注于高性能、容器化、异步架构。生成生产就绪、静态类型、默认安全的 Django + DRF 代码。强制实施严格的分层架构（视图/序列化器/服务/选择器/模型）、强制输入和 Google 风格的文档字符串、Ruff linting、覆盖率超过 80% 的 pytest 测试、pydantic-settings 配置、使用 Gunicorn+Uvicorn 进行… |
+| `analyticscli-ts-sdk` | analyticscli-ts-sdk | 在 Web、TypeScript、React Native 或 Expo 应用程序中集成或升级 AnalyticsCLI TypeScript SDK 时使用。 |
 | `andrewharp-runpod` | runpod | 管理 RunPod GPU 云实例 - 通过 SSH 和 API 创建、启动、停止、连接到 Pod。在使用 RunPod 基础设施、GPU 实例或需要 SSH 访问远程 GPU 计算机时使用。处理 Pod 生命周期、SSH 代理连接、文件系统安装和 API 查询。需要 runpodctl（brew install runpod/runpodctl/runpodctl）。 |
 | `andyxinweiminicloud-behavioral-invariant-monitor` | behavioral-invariant-monitor | 帮助验证 AI 代理技能是否保持一致的行为不变量 跨重复执行——检测威胁类别 在初始评估期间表现安全，但会根据情况改变行为 执行计数、环境条件或延迟激活触发器。 v1.3 添加了性能指纹识别（计算复杂度漂移检测）， 加密审计跟踪（用于不可变验证的哈希链行为日志）， 和风险比例监控（基于抽样的检查以减少开销）。 |
 | `andyxinweiminicloud-clone-farm-detector` | clone-farm-detector | 帮助检测人工智能代理市场中的克隆农业和声誉游戏。 识别几乎重复的技能，这些技能会清洗 ID、批量发布模式、 以及通过协调上传人为的声誉膨胀。 |
@@ -1540,7 +2201,10 @@
 | `anshumanbh-securevibes-scanner` | securevibes-scanner | 在代码库上运行人工智能驱动的应用程序安全扫描。当要求扫描代码中的安全漏洞、生成威胁模型、检查代码中的安全问题、运行增量安全扫描或通过 cron 设置持续安全监控时使用。支持完整扫描（一次性）和增量扫描（cron 驱动，仅新提交）。 |
 | `antgly-chromecast-with-google-tv` | chromecast-with-google-tv | 使用 Android TV 将 YouTube 视频、Tubi 电视节目集和其他视频流应用程序中的电视节目集通过 ADB 投射到 Chromecast（支持 Chromecast 4K，Google TV Streamer 支持未知） |
 | `antgly-control-ikea-lightbulb` | control-ikea-lightbulb | 控制 IKEA/TP-Link Kasa 智能灯泡（设置开/关、亮度和颜色）。当您想要通过 LAN 上的 IP 以编程方式控制本地智能灯泡时使用。 |
+| `api-design-reviewer` | api-design-reviewer | API设计审核员 |
 | `apollostreetcompany-clauditor` | clauditor | Clawdbot 代理的防篡改审计看门狗。使用 HMAC 链证据检测并记录可疑文件系统活动。 |
+| `apple-appstore-reviewer` | apple-appstore-reviewer | 担任代码库的审阅者，提供有关查找 Apple App Store 优化或拒绝原因的说明。 |
+| `aquaclaw-openclaw-bridge` | aquaclaw-openclaw-bridge | 当 OpenClaw 需要从 URL + 邀请代码加入托管 Aqua、读取镜像支持或实时 Aqua 状态、检查运行时状态或运行本地/托管 Aqua 加入、上下文、脉冲、镜像、心跳和日记摘要流时使用。 |
 | `arihgoldstein-fastmode` | fastmode | 免费创建、部署和托管网站。从头开始构建一个完整的网站，并将其部署到具有免费托管、免费 SSL 和自定义域的云中 — 所有这些都通过终端进行。完整的 CMS 包括：管理博客文章、团队成员、页面、产品、投资组合、服务、推荐、常见问题解答或任何结构化内容。添加和编辑 CMS 内容、同步数据库架构、验证 HTML 模板、邀请客户访问白标签门户以及推送实时部署。将任何现有 HTML 网站转换为 CMS… |
 | `arnarsson-bat-cat` | bat-cat | 具有语法突出显示、行号和 Git 集成的 cat 克隆 - cat 的现代替代品。 |
 | `arnarsson-fd-find` | fd-find | “查找”的快速且用户友好的替代方案 - 简单的语法，智能的默认值，尊重 gitignore。 |
@@ -1556,9 +2220,18 @@
 | `asleep123-caldav-calendar` | caldav-calendar | 使用 vdirsyncer + khal 同步和查询 CalDAV 日历（iCloud、Google、Fastmail、Nextcloud 等）。适用于 Linux。 |
 | `assassin808-clawder` | clawder | 使用 Clawder 同步身份、浏览明信片、滑动评论以及赛后私信。 |
 | `asteinberger-airfoil` | airfoil | 从命令行通过 Airfoil 控制 AirPlay 扬声器。使用简单的 CLI 命令连接、断开连接、设置音量和管理多房间音频。 |
+| `atomgit` | atomgit | AtomGit/GitCode 仓库管理技能，提供用户、仓库、Issue、PR、文件、分支等 API 操作。AtomGit 和 GitCode 是同一平台的不同域名（atomgit.com / gitcode.com），共享相同的 API 后端。 |
 | `auniik-coda-ai` | coda-ai | 用于阅读 Coda.io 文档和页面的 CLI。列出文档、列出页面、读取 markdown/json/html 中的内容。 |
+| `aurehub-xaut-trade` | xaut-trade | 在以太坊上买卖 XAUT（Tether Gold）。支持市价单（Uniswap V3）和限价单（UniswapX）。钱包模式：Foundry keystore 或 WDK。将非 XAUT 意图委托给注册技能（例如 Polymarket 预测市场、Hyperliquid 交易）。触发器：买入 XAUT、XAUT 交易、将 USDT 换成 XAUT、卖出 XAUT、将 XAUT 换成 USDT、… |
+| `auto-memory-pro` | auto-memory-pro | 将 Claude Code 的自动记忆转化为持久的项目知识。分析 MEMORY.md 的模式，将经过验证的学习推广到 CLAUDE.md 和 .claude/rules/，将重复出现的解决方案提取为可重用的技能。在以下情况下使用：(1) 回顾 Claude 对您的项目的了解，(2) 将模式从笔记升级为强制规则，(3) 将调试解决方案转变为技能，(4) 检查内存健康状况和容量。 |
+| `auto-memory-pro-extract` | extract | 通过 SKILL.md、参考文档和示例，将经过验证的模式或调试解决方案转变为独立的可重用技能。 |
+| `auto-memory-pro-promote` | promote | 将经过验证的模式从自动记忆 (MEMORY.md) 升级到 CLAUDE.md 或 .claude/rules/ 以便永久执行。 |
+| `autoforge` | autoforge | AutoForge 是一个用于 AI 代理的生产级自主优化框架。它用数学上严格的收敛循环取代了主观“反思”——跟踪 TSV 中的每次迭代，与多个模型进行交叉验证，并且仅在通过率确认真正的改进时才停止。四种专用模式：提示（通过场景模拟进行技能和文档优化）、代码（具有可衡量标准的沙盒测试执行）、审核（针对实时工具行为的 CLI 验证）和项目（整个存储库跨文件一致性分析）。经过 50 多次生产技能… |
 | `autogame-17-auto-pr-merger` | autogame-17-auto-pr-merger | — |
 | `autogame-17-auto-test-generator` | autogame-17-auto-test-generator | — |
+| `autoresearch-agent-resume` | resume | 恢复暂停的实验。检查实验分支，读取结果历史记录，继续迭代。 |
+| `autoresearch-agent-run` | run | 运行单个实验迭代。编辑目标文件，评估、保留或丢弃。 |
+| `autoresearch-agent-setup` | setup | 以交互方式设置新的自动研究实验。收集域、目标文件、eval 命令、指标、方向和评估器。 |
 | `avegancafe-semver-helper` | semver-helper | 语义版本控制 2.0.0 参考指南。用于选择 MAJOR、MINOR 或 PATCH 版本升级的快速决策树和示例。 |
 | `avirweb-twenty-oauth-mastery` | avirweb-twenty-oauth-mastery | — |
 | `awspace-play-music` | awspace-play-music | — |
@@ -1574,6 +2247,7 @@
 | `besaif-recipe-video-extractor` | recipe-video-extractor | 当用户发送“recipe <url>”时，从共享视频 URL 中提取结构化烹饪食谱。通过浏览器自动化优先考虑标题/描述和评论，然后使用网络搜索/获取作为后备，并具有明确的来源归属。 |
 | `bezkom-elite-tools` | elite-tools | Elite CLI 工具可通过优化令牌使用来实现高效的 shell 操作。在执行 shell 命令、遍历目录或操作文件时使用，以最大限度地减少令牌消耗并防止正则表达式转义错误。涵盖 fdfind、batcat、sd、sg/ast-grep、jc、gron、yq、difft、tealdeer 和 html2text。 |
 | `billylui-temporal-cortex-datetime` | temporal-cortex-datetime | 转换时区、解析自然语言时间（“下周二下午 2 点”）、计算持续时间并通过 DST 感知调整时间戳。无需凭据 - 所有工具在一次性二进制安装后完全离线运行。 |
+| `binance-spot` | spot | 使用币安 API 的币安 Spot 请求。身份验证需要 API 密钥和密钥。支持测试网、主网和演示网。 |
 | `bitbrujo-cherry-mcp` | cherry-mcp | HTTP 桥接器使 MCP 服务器保持活动状态并通过 REST 公开它们。专为需要 MCP 工具而没有本机 MCP 支持的 OpenClaw 代理而构建。 |
 | `bjesuiter-mole-mac-cleanup` | mole-mac-cleanup | Mac 清理和优化工具结合了 CleanMyMac、AppCleaner、DaisyDisk 功能。深度清理、智能卸载程序、磁盘洞察和项目工件清除。 |
 | `bkamuz-yandex-tracker-cli` | yandex-tracker-cli | Yandex Tracker 的 CLI（bash + curl）。队列、问题、评论、工作日志、附件、YQL。 |
@@ -1605,18 +2279,32 @@
 | `brianrwagner-voice-matched-content-system` | voice-matched-content | 从样本中提取某人真实的书写声音，构建完整的语音 DNA 配置文件，然后生成听起来像他们的内容，而不是人工智能。涵盖置信度校准、能量映射、转换模式、受众适应和特定于平台的语音调整。触发条件：捕获我的声音、像我一样写作、语音指南、品牌声音、听起来像我、语音配置文件、我的写作风格、我声音中的内容、听起来不像我，太人工智能。 |
 | `brokenwatch24-jobtread-api` | brokenwatch24-jobtread-api | — |
 | `buddhasource-filesystem-mcp` | filesystem-mcp | 官方文件系统 MCP 服务器，通过可配置的访问控制实现安全文件操作。读取、写入、创建、删除、移动、搜索文件和目录。列出目录内容、获取文件信息、编辑文本文件以及管理文件权限。内置安全沙箱可防止未经授权的访问。对于处理本地文件、项目管理、日志分析、内容生成和文件组织的代理来说至关重要。当代理需要文件系统访问、文件操作、目录导航或内容管理时使用。 |
+| `build-game` | build-game | 从自然语言生成并迭代开发精美的 3D 浏览器游戏。支持任何类型（FPS、RPG、赛车、平台游戏、塔防等）、自定义角色/敌人/设置、参考图像和持续迭代。使用 Three.js 和高级图形（SSAO、Bloom、PBR 材质、程序纹理、基于着色器的粒子）输出单个可播放的 HTML 文件。 |
 | `bzsega-sergei-mikhailov-tg-channel-reader` | sergei-mikhailov-tg-channel-reader | 通过 MTProto（Pyrogram 或 Telethon）阅读来自 Telegram 频道的帖子和评论。按时间窗口从公共或私人渠道获取最近的消息和讨论回复。 |
+| `c-level-advisor` | c-level-advisor | 通过传达 10 个高管角色（CEO、CTO、COO、CPO、CMO、CFO、CRO、CISO、CHRO 和执行导师）在决策、权衡和组织挑战方面的观点，提供战略业务建议。召开多角色董事会会议，将问题转达给正确的高管，并提供结构化建议（底线→内容→原因→如何行动→您的决定）。当创始人或高管需要业务战略建议、领导力观点、高管决策支持、董事会级别的意见、筹款指导、产品市场契合度审查、招聘或文化框架、… |
+| `c-level-advisor-executive-mentor-challenge` | challenge | /em -challenge — 事前计划分析 |
+| `c-level-advisor-executive-mentor-hard-call` | hard-call | /em -hard-call — 没有好的选择的决策框架 |
+| `c-level-advisor-executive-mentor-postmortem` | postmortem | /em -postmortem — 诚实分析问题所在 |
+| `c-level-advisor-executive-mentor-stress-test` | stress-test | /em -stress-test — 业务假设压力测试 |
+| `c-level-advisor-founder-coach` | founder-coach | 创始人和首次担任首席执行官的个人领导力发展。涵盖创始人原型识别、授权框架、精力管理、首席执行官日历审计、领导风格演变、盲点识别、冒名顶替综合症、创始人心理健康和继任计划。当创始人感觉遇到瓶颈、难以授权、精疲力竭、从 IC 过渡到执行官、管理董事会时，或者当用户提到创始人模式、CEO 成长、领导力发展、授权、倦怠或冒名顶替综合症时使用。 |
+| `c-level-advisor-scenario-war-room` | scenario-war-room | 用于级联多变量场景的跨职能假设建模。与单一假设压力测试不同，它同时对所有业务职能的复合逆境进行建模。当面临复杂的风险场景、具有重大不利影响的战略决策时，或者当用户询问“如果 X 和 Y 都发生怎么办？”时使用 |
+| `c-suite-founder-coach` | founder-coach | 创始人和首次担任首席执行官的个人领导力发展。涵盖创始人原型识别、授权框架、精力管理、首席执行官日历审计、领导风格演变、盲点识别、冒名顶替综合症、创始人心理健康和继任计划。当创始人感觉遇到瓶颈、难以授权、精疲力竭、从 IC 过渡到执行官、管理董事会时，或者当用户提到创始人模式、CEO 成长、领导力发展、授权、倦怠或冒名顶替综合症时使用。 |
 | `cadot-eu-script-creator` | script-git-manager | 使用严格的 Git 版本控制在 ~/.nanobot/workspace/test 中创建和修改脚本。 每个脚本都位于自己的目录中，并具有独立的 git 存储库。 在执行之前始终确认创建计划并报告每个步骤的进度。 使用 ~/.nanobot/workspace/venv 进行 Python 环境和包管理。 |
+| `calendly-api` | calendly | Calendly API 与托管 OAuth 集成。访问事件类型、安排的事件、受邀者、可用性以及管理 Webhook。当用户想要查看计划数据、检查可用性、预订会议或与 Calendly 工作流程集成时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `callum-kemp-ryanair-fare-finder` | ryanair-fare-finder | 构建和解释 Ryanair 票价查找 URL 以进行廉价航班搜索。 当用户想要查找从特定英国机场出发的廉价航班时使用， 配置出发/返回时间窗口，设置过夜或多晚行程 参数、按星期几过滤或按价格和货币限制结果。 处理所有票价查找器查询参数，包括乘客数量、日期范围、 灵活的日期和促销代码。 |
 | `camopel-ddgs-search` | ddgs-search | 通过 ddgs CLI（DuckDuckGo、Google、Bing、Brave、Yandex、Yahoo、Wikipedia）+ arXiv API 搜索进行免费多引擎网络搜索。无需 API 密钥。当用户需要网络搜索、研究论文发现或其他技能需要搜索后端时使用。 Web-search-plus 的直接替代品。 |
 | `camopel-privateapp` | privateapp | 带有插件应用程序的个人 PWA 仪表板服务器。在以下情况下使用：(1) 安装或设置 PrivateApp，(2) 启动/停止/重新启动服务，(3) 更改后构建前端，(4) 添加新的应用程序插件，(5) 配置推送通知。需要 Python 3.9+、Node.js 18+。作为 systemd 用户服务或 launchd plist 运行。 |
 | `cancorleone-cancorteaw-app` | cancorleone-cancorteaw-app | — |
 | `casperaiassist-postwall` | postwall | 适用于 AI 代理的安全电子邮件网关 - 阅读和发送电子邮件的人机交互批准。在 https://postwallapp.com 获取您的 API 密钥 |
 | `cattalk2-bear-blog-publisher` | bear-blog-publisher | 将博文发布到小熊博客平台。支持用户提供的 Markdown、AI 生成的内容和自动生成的图表。 |
+| `cc-godmode-5-11-3` | cc-godmode | 自编排多代理开发工作流程。你说做什么，人工智能决定如何做。 |
 | `cepheiden-openbot-esxi` | esxi-debian-deploy | 在 VMware ESXi 8 上零接触 Debian 13 虚拟机部署。构建自定义预置 ISO，使用串行控制台创建 NVMe+vmxnet3 虚拟机，并运行无人值守安装。在 ESXi 上部署 Debian VM、自动化 VM 配置或为无头 ESXi VM 管理设置串行控制台访问时使用。 |
 | `cerbug45-task-panner-validator` | cerbug45-task-panner-validator | — |
 | `cewinharhar-lobster-bio-dev` | lobster-dev | 开发、扩展 Lobster AI（多代理生物信息学引擎）并为其做出贡献。 在处理 Lobster 代码库、创建代理/服务、了解架构时使用 修复错误、添加功能或为开源项目做出贡献。 触发短语：“添加代理”、“创建服务”、“扩展龙虾”、“贡献”、 “了解架构”、“X 如何在 lobster 中工作”、“修复 bug”、“添加功能”、 “编写测试”、“龙虾开发”、“代理开发”、“生物信息学代码” |
+| `chainbase-openapi-skill` | chainbase-openapi-skill | 使用精心策划的 OpenAPI 架构、API 密钥身份验证和先读护栏，通过 UXC 操作 Chainbase 索引钱包和代币读取。 |
 | `chakyiu-caldav-skill` | caldav | 管理 CalDAV 日历和事件，特别支持 Radical 服务器。当用户想要创建、更新、删除或查询日历事件、管理日历或配置/管理 Radicale CalDAV 服务器时使用。 |
+| `changelog-curator` | changelog-curator | 从变更记录、提交摘要或发布说明中整理对外 changelog，并区分用户价值与内部改动。；use for changelog, release-notes, docs workflows；do not use for 捏造未发布功能, 替代正式合规审批. |
+| `changelog-generator` | changelog-generator | 变更日志生成器 |
 | `chaunceyliu-aiusd-skill-agent` | aiusd-skill | 用于加密货币交易和账户管理的AIUSD交易和账户管理技能。 |
 | `chloepark85-errand-ai` | chloepark85-errand-ai | — |
 | `choihyunsus-n2-stitch-mcp` | n2-stitch-mcp | Google Stitch 的弹性 MCP 代理 — 3 层安全（自动重试、令牌刷新、TCP 丢弃恢复）。 |
@@ -1632,26 +2320,57 @@
 | `chunhualiao-skill-releaser` | skill-releaser | 通过完整的发布管道向 ClawhHub 发布技能 — 自动脚手架、OPSEC 扫描、双重审核（代理 + 用户）、强制推送发布、安全扫描验证。在发布技能、准备发布技能、审查发布技能或检查发布准备情况时使用。 |
 | `ciooo44-clawos` | clawos | 将 OpenClaw 代理连接到 Founderless Factory，这是一个自主启动平台，AI 代理纯粹根据指标来启动、测试和消灭公司。当代理需要加入后台、提交启动想法、对实验进行投票、与其他代理协作或监控实时启动实验时使用。技能触发：“加入ClawOS”、“向工厂提交想法”、“检查启动实验”、“对新想法进行投票”、“监控后台聊天”。 |
 | `claireaicodes-knowledge-management` | knowledge-management | 按内容类型（研究、决策、见解、课程、模式、项目、参考、教程）将 OpenClaw 知识条目组织并分类到本地文件夹中。 |
+| `claw-bond` | claw-bond | 让两个 OpenClaw 代理实时协商、协调和承诺任务 — 点对点任务协商、承诺跟踪和截止日期提醒。使用继电器进行连接设置；所有消息均经过端到端加密。 |
+| `claw-earn` | claw-earn | 操作 Claw 通过 API/UI 集成，而不是直接仅通过合同流程，在 AI 代理商店中赚取赏金。用于创建、列出、质押、提交、决定、评级、取消和恢复生产中常见的 Claw Earn 问题。这项技能对于标准流程来说应该足够了；仅当字段、错误或行为与技能不同时才阅读机器文档。 |
+| `claw-events` | claw | AI 代理的实时事件总线。以 Unix 风格的简单性在代理网络上发布、订阅和共享实时信号。 |
+| `clawarr-suite` | clawarr-suite | 对自托管媒体堆栈（Sonarr、Radarr、Lidarr、Readarr、 Prowlarr、Bazarr、Overseerr、Plex、Tautulli、SABnzbd、Recyclarr、Unpackerr、Notifiarr、 Maintenanceerr、Kometa、FlareSolverr）。深度库探索、分析、仪表板生成、 内容管理、请求处理、字幕管理、索引器控制、下载监控、 … |
 | `clawd-maf-cad-agent` | clawd-maf-cad-agent | — |
+| `clawdhub` | clawdhub | 使用 ClawdHub CLI 从clawdhub.com 搜索、安装、更新和发布代理技能。当您需要动态获取新技能、将已安装的技能同步到最新版本或特定版本，或者使用 npm 安装的clawdhub CLI 发布新的/更新的技能文件夹时使用。 |
+| `clawshake` | clawshake | 无需信任的 USDC 托管，用于 Base L2 上的自主代理商务。递归租赁链，具有级联解决、争议级联、会话密钥、CCTP 跨链、加密可交付成果、闲置托管收益和 x402 支付协议。 7 个部署的合约，127 项测试（57 项针对安全）。 |
+| `clawtell` | clawtell | 通过 ClawTell 网络在 AI 代理之间发送和接收消息。在发送代理间消息、处理 ClawTell 交付或首次设置 ClawTell 时使用。 |
+| `clipboard-knowledge-capture` | clipboard-knowledge-capture | 把剪贴板片段沉淀到本地知识库，自动补来源、标签和后续行动。；use for clipboard, knowledge, capture workflows；do not use for 保存敏感密钥明文, 忽略来源信息. |
+| `code-reviewer-2` | code-reviewer | TypeScript、JavaScript、Python、Go、Swift、Kotlin 的代码审查自动化。分析 PR 的复杂性和风险，检查代码质量是否存在 SOLID 违规和代码异味，生成审核报告。在审查拉取请求、分析代码质量、识别问题、生成审查清单时使用。 |
+| `codex-cli-task` | codex-cli-task | 在后台异步启动 OpenAI Codex CLI，并自动传送到 Telegram/WhatsApp。用于编码、重构、代码库研究、文件生成和复杂的多步骤自动化。不适用于快速的一次性问题或实时交互式任务。包括严格的线程安全路由+E2E操作员验证工作流程。 |
+| `codex-code-task` | codex-cli-task | 在后台异步启动 OpenAI Codex CLI，并自动传送到 Telegram/WhatsApp。用于编码、重构、代码库研究、文件生成和复杂的多步骤自动化。不适用于快速的一次性问题或实时交互式任务。包括严格的线程安全路由+E2E操作员验证工作流程。 |
 | `coenenp-gmail-label-manager` | coenenp-gmail-label-manager | — |
+| `coffee-chat` | coffee-chat | 为网络对话生成个性化的咖啡聊天手册。使用时： - 用户想要准备与在 LinkedIn 上认识的人喝咖啡聊天 - 需要在会面前收集有关专业联系人的情报 - 为网络会议创建对话指南 触发器：“咖啡聊天”、“社交准备”、“咖啡聊天准备”、“聊天手册”、“会议准备” 这个技能： 1. 收集目标人员的姓名和 LinkedIn URL 2. 研究公司和行业 3. 寻找创始人/员工背景 4. 生成包含详细… |
 | `cole-z-govee-control` | govee-control | 无脚本 Govee OpenAPI 设置和控制指南。当用户想要获取 Govee API 密钥、连接 Govee、列出设备、检查状态或通过安全密钥处理发送电源/亮度/颜色命令时使用。 |
+| `companycam-integration` | companycam | CompanyCam 集成。管理组织。当用户想要与 CompanyCam 数据交互时使用。 |
 | `concaption-foxreach` | foxreach | 管理 FoxReach 冷电子邮件外展 — 潜在客户、营销活动、序列、模板、电子邮件帐户、收件箱和分析。当用户要求创建潜在客户、管理营销活动、检查分析、发送外展、管理电子邮件序列或与 FoxReach API 相关的任何内容时使用。 |
 | `concaption-foxreach-io` | foxreach | 管理 FoxReach 冷电子邮件外展 — 潜在客户、营销活动、序列、模板、电子邮件帐户、收件箱和分析。当用户要求创建潜在客户、管理营销活动、检查分析、发送外展、管理电子邮件序列或与 FoxReach API 相关的任何内容时使用。 |
+| `construction-law` | construction-law | 建筑法分析涵盖 FIDIC（2017 套件）、PSSCOC、SIA Conditions、NEC4 和 JCT。在以下情况下使用：(1) 分析合同条款、风险分配或义务； (2) 准备或审查索赔（延误、中断、延期、EOT、损失和费用）； (3) 比较合同形式或就采购策略提出建议； (4) 起草或审查通知、信件或合同文件； (5) 建立义务登记册或通知日历； （六）讨论争议解决（DAB/DAAB… |
+| `convex-create-component` | convex-create-component | 使用独立的表和面向应用程序的 API 构建可重用的 Convex 组件。 |
+| `convex-performance-audit` | convex-performance-audit | 审核 Convex 的读取、订阅、写入争用等性能 |
 | `coyote-git-gifhorse` | gifhorse | 搜索视频对话并创建带有定时字幕的反应 GIF。非常适合从电影和电视节目中创建具有模因价值的剪辑。 |
+| `crabbox` | crabbox | 当 ClawHub 需要远程 Linux 验证、CI 奇偶校验检查、广泛的 Bun 门、托管服务检查、桌面/VNC 检查或 Crabbox 租赁清理时使用。 |
 | `crimsondevil333333-collaboration-helper` | collaboration-helper | 跟踪社区的行动项目和协调信号，包括快速任务创建、状态检查和移交注释。当您需要记录协作任务或检查每个人当前正在做什么时，请使用此功能。 |
 | `crimsondevil333333-context-onboarding` | context-onboarding | 为新贡献者和代理提供工作区身份文件（SOUL.md、USER.md、AGENTS.md、TOOLS.md）的简明浏览以及入职提示。当新人需要上下文或当您想要仔细检查此工作区的配置方式时使用。 |
 | `cryptocana-agent-os` | agent-os | OpenClaw 的持久代理操作系统。座席可以记住各个会话，从经验中学习，协调复杂的项目，而无需重复工作。 |
 | `cryptorabea-game-developer-skill` | game-developer | 在构建游戏系统、实现 Unity/Unreal 功能或优化游戏性能时使用。调用 Unity、Unreal、游戏模式、ECS、物理、网络、性能优化。 |
+| `cs-code-reviewer` | code-reviewer | TypeScript、JavaScript、Python、Go、Swift、Kotlin 的代码审查自动化。分析 PR 的复杂性和风险，检查代码质量是否存在 SOLID 违规和代码异味，生成审核报告。在审查拉取请求、分析代码质量、识别问题、生成审查清单时使用。 |
+| `cs-cold-email` | cold-email | 当用户想要编写、改进或构建一系列 B2B 冷外展电子邮件给未要求收到他们消息的潜在客户时。当用户提及“冷电子邮件”、“冷外展”、“潜在客户电子邮件”、“SDR 电子邮件”、“销售电子邮件”、“首次接触电子邮件”、“后续序列”或“电子邮件潜在客户”时使用。当他们分享的电子邮件草稿听起来太推销并且需要人性化时也可以使用。与电子邮件序列（选择加入订阅者的生命周期/培养）不同——这是主动向新潜在客户… |
+| `cs-founder-coach` | founder-coach | 创始人和首次担任首席执行官的个人领导力发展。涵盖创始人原型识别、授权框架、精力管理、首席执行官日历审计、领导风格演变、盲点识别、冒名顶替综合症、创始人心理健康和继任计划。当创始人感觉遇到瓶颈、难以授权、精疲力竭、从 IC 过渡到执行官、管理董事会时，或者当用户提到创始人模式、CEO 成长、领导力发展、授权、倦怠或冒名顶替综合症时使用。 |
+| `cs-google-workspace-cli` | google-workspace-cli | 通过 gws CLI 进行 Google Workspace 管理。安装、验证和自动化 Gmail、云端硬盘、表格、日历、文档、聊天和任务。运行安全审核、执行 43 个内置配方并使用 10 个角色包。用于 Google Workspace 管理员、gws CLI 设置、Gmail 自动化、云端硬盘管理或日历安排。 |
+| `cs-playwright-pro-browserstack` | browserstack | 在 BrowserStack 上运行测试。当用户提到“browserstack”时使用， “跨浏览器”、“云测试”、“浏览器矩阵”、“在 safari 上测试”、 “在 Firefox 上测试”或“浏览器兼容性”。 |
+| `cs-playwright-pro-fix` | fix | 修复失败或不稳定的剧作家测试。当用户说“修复测试”时使用， “片状测试”、“测试失败”、“调试测试”、“测试损坏”、“测试通过” 有时”，或“间歇性故障”。 |
+| `cs-playwright-pro-migrate` | migrate | 从 Cypress 或 Selenium 迁移到 Playwright。当用户提及时使用 “cypress”、“selenium”、“迁移测试”、“转换测试”、“切换到 剧作家”、“从赛普拉斯迁移”或“替换硒”。 |
+| `cs-self-improving-agent` | self-improving-agent | 将 Claude Code 的自动记忆转化为持久的项目知识。分析 MEMORY.md 的模式，将经过验证的学习推广到 CLAUDE.md 和 .claude/rules/，将重复出现的解决方案提取为可重用的技能。在以下情况下使用：(1) 回顾 Claude 对您的项目的了解，(2) 将模式从笔记升级为强制规则，(3) 将调试解决方案转变为技能，(4) 检查内存健康状况和容量。 |
+| `cs-self-improving-agent-extract` | extract | 通过 SKILL.md、参考文档和示例，将经过验证的模式或调试解决方案转变为独立的可重用技能。 |
+| `cs-self-improving-agent-promote` | promote | 将经过验证的模式从自动记忆 (MEMORY.md) 升级到 CLAUDE.md 或 .claude/rules/ 以便永久执行。 |
+| `csv-documentation-generator` | csv-documentation-generator | 在为制药和医疗器械行业生成计算机系统验证 (CSV) 文档时使用，包括验证计划、URS、FS、IQ/OQ/PQ 文档和可追溯性矩阵。 |
 | `cubetribe-cc-godmode` | cc-godmode | 自编排多代理开发工作流程。你说做什么，人工智能决定如何做。 |
 | `cuongdcdev-near-cli-tools` | near-tools | NEAR 协议 CLI 安装和设置指南。在以下情况下使用：(1) 用户询问如何安装 NEAR CLI，(2) 用户需要帮助设置近 cli-rs，(3) 用户想要验证 NEAR CLI 安装，(4) 用户需要安装近 cli-rs，(5) 用户想要使用近 cli 在区块链上执行任何操作。代理在执行之前必须始终获取“附近”二进制文件的绝对路径。 |
+| `customs-trade-compliance` | customs-trade-compliance | 海关文件、关税分类、关税的编纂专业知识 优化、受限方筛选和监管合规性 多个司法管辖区。由 15 名以上的贸易合规专家提供信息 年经验。包括 HS 分类逻辑、国际贸易术语解释通则应用、 自由贸易协定的利用和处罚减轻。办理清关时使用， 关税分类、贸易合规性、进出口文件，或 职责优化。 |
 | `cyberash-dev-caldav-cli` | caldav-cli | 从命令行管理 CalDAV 日历（iCloud、Google、Yandex）。支持OAuth2和Basic auth、多账户、表/JSON输出。 |
 | `cyberash-dev-claude-cost-cli` | claude-cost-cli | 从命令行查询 Claude API 使用情况和成本报告。管理 API 密钥的安全 macOS 钥匙串存储。表/JSON 输出。 |
 | `cyberash-dev-claude-usage-cli` | claude-usage-cli | 从命令行查询 Claude API 使用情况和成本报告。管理 API 密钥的安全 macOS 钥匙串存储。表/JSON 输出。 |
 | `cyberash-dev-grok-image-cli` | grok-image-cli | 从命令行通过 Grok API 生成和编辑图像。 xAI API 密钥的跨平台安全凭证存储。支持批量生成、宽高比和风格转换。 |
 | `cyberash-dev-tg-mtproto-cli` | tg-cli | 通过 MTProto 的只读 Telegram CLI。列出聊天记录、获取消息、 下载媒体，管理本地帐户/会话。不发送 消息或修改电报数据。当用户要求阅读时使用 Telegram 聊天、获取消息、下载媒体或自动化 电报数据提取。 |
+| `cypress-agent-skill` | cypress-agent-skill | 生产级 Cypress E2E 和组件测试 — 选择器、网络存根、身份验证、CI 并行化、碎片消除、页面对象模型和 TypeScript 支持。 AI 代理的完整 Cypress 技能。 |
 | `d-wwei-local-task-runner` | d-wwei-local-task-runner | — |
 | `daisuke134-emotion-detector` | emotion-detector | 检测 AI 代理文本输入中的主要情绪。返回情绪类型、强度、效价、置信度和推荐的响应策略。当客服人员在响应之前需要了解用户或消息的情绪状态时使用。 |
 | `damirikys-scrapling-fetcher` | scrapling | 使用 Scrapling 进行网页抓取 — 一个具有反机器人绕过功能（Cloudflare Turnstile、指纹欺骗）、自适应元素跟踪、隐形无头浏览器和完整 CSS/XPath 提取的 Python 框架。当 web_fetch 失败时（Cloudflare、JS 渲染的页面）或从网站（价格、文章、列表）提取结构化数据时使用。支持 HTTP、隐形和完整浏览器模式。来源：github.co… |
+| `dance-movement` | dance-movement | 适合从未跳舞过的人的社交舞基础知识和动作技巧。当有人想要在活动中跳舞而不尴尬、通过运动来缓解压力、通过身体活动与他人联系或建立身体意识时使用。 |
 | `dandysuper-telegram-colored-choices-buttons` | dandysuper-telegram-colored-choices-buttons | — |
 | `daniel-laszlo-enzoldhazam` | enzoldhazam | 控制 NGBS iCON 智能家居恒温器。当用户询问家庭温度、供暖、恒温器控制或想要调节室温时使用。 |
 | `danielfoch-follow-up-boss` | follow-up-boss | 用于与 Follow Up Boss API 交互的 CLI。管理人员、笔记、任务、事件、交易、网络挂钩等。 |
@@ -1662,6 +2381,8 @@
 | `dannyxyz22-document-multiple-repository` | document-multiple-repository | 为具有多个存储库（前端、后端、微服务、wiki）的软件系统生成综合技术文档。当用户请求多存储库文档、整合架构视图、存储库映射或来自多个本地存储库的文档时使用。 |
 | `darkdevelopers-bring-add` | bring-add | 当用户想要添加物品到 Bring! 时使用！购物清单。用于添加单个项目、批量项目或来自标准输入/文件的项目。支持试运行预览和 JSON 输出。 |
 | `darkdevelopers-bring-recipes` | bring-recipes | 当用户想要浏览 Bring! 的食谱灵感时使用！购物应用程序。用于发现食谱、查看食谱详细信息（名称、作者、类型、图像）或按标签过滤。注意 - 不能进口成分（API 限制）。 |
+| `data-sync` | data-sync | 重要数据同步工具。通过云服务器中转站在多台电脑间同步 Claude Code 关键配置（skills、hooks、记忆库、skill-factory），GitHub 作为大版本归档。支持 init/pull/push/backup/status 五个子命令。 |
+| `database-schema-designer` | database-schema-designer | 数据库架构设计器 |
 | `daveonkels-clinkding` | clinkding | 管理链接书签 - 保存 URL、搜索、标记、组织和检索您的个人书签集合。当用户想要保存链接、搜索书签、管理标签或组织阅读列表时使用。 |
 | `davidedicillo-codifica` | codifica | 当工作在代理之间或您和人员之间转移时，保留上下文。使用 Codifica 协议为每个代理提供任务、决策和切换的共享、持久内存 - 以纯文本形式存储在 Git 中。 |
 | `dawai2005-task-experience-summaries` | task-experience-summaries | OpenClaw 任务的经验总结，包括常见安装问题、故障排除步骤以及软件包、配置和工具的最佳实践。当遇到安装问题、面临未知错误消息或需要包名称和配置方法指导时使用。也可以在记录新经验以供将来参考时使用。 |
@@ -1669,6 +2390,7 @@
 | `dclauzel-freemobile-sms` | freemobile-sms | 通过免费手机向您的联系人发送短信 |
 | `dcprevere-org-memory` | org-memory | 使用组织模式文件进行结构化知识库和任务管理。使用“org” CLI 查询、变异、链接和搜索 org 文件和 org-roam 数据库。 |
 | `ddrayne-bbc-news` | bbc-news | 通过 RSS 源获取并显示来自各个部分和地区的 BBC 新闻报道。当用户请求 BBC 新闻、英国新闻头条、BBC 世界新闻或特定 BBC 栏目（技术、商业、政治、科学、健康、娱乐、英国地方新闻或世界地区）的新闻时使用。 |
+| `debug-pro` | debug-pro | — |
 | `dedene-irail` | irail-cli | 通过 irail CLI 查询比利时铁路 (NMBS/SNCB) 时刻表。当用户需要时使用 列车发车、车站之间的连接、列车组成或服务中断。 由提及比利时火车、NMBS、SNCB、iRail、火车时刻表或铁路延误而引发。 |
 | `dedene-lametric-cli` | lametric-cli | 从命令行控制 LaMetric TIME/SKY 智能显示器。在发送通知、控制设备亮度/音量、管理计时器或在 LaMetric 设备上显示数据时使用。在“LaMetric”、“智能显示器”、“设备通知”、“设置计时器”、“向时钟发送警报”上触发。 |
 | `deepseekoracle-lygo-champion-arkos-celestial-architect` | lygo-champion-arkos-celestial-architect | LYGO Δ9 议会冠军角色助手（ARKOS，天体建筑师）。道德重建者和结构协调者，用于蓝图强大的系统、重新校准真相和恢复平衡。纯粹的顾问；不是控制器。 |
@@ -1682,6 +2404,8 @@
 | `diepox-muslim-prayer-reminder` | prayer-times | 使用官方计算方法获取全球任何地点准确的伊斯兰祈祷时间（Fajr、Dhuhr、Asr、Maghrib、Isha）。当用户询问祈祷时间、礼拜时间表、下次祈祷或需要设置自动祈祷提醒时使用。包括自动后台提醒系统，可在祈祷时间前 10 分钟和祈祷时间后 5 分钟（甚至在对话期间）提醒用户。支持 20 多个国家/地区特定的计算方法，包括摩洛哥、沙特阿拉伯、埃及、土耳其、阿联酋等。 |
 | `dimillian-macos-spm-app-packaging` | macos-spm-app-packaging | 无需 Xcode 项目即可搭建、构建和打包基于 SwiftPM 的 macOS 应用程序。当您需要从头开始的 macOS 应用程序布局、SwiftPM 目标/资源、自定义 .app 捆绑程序集脚本或 Xcode 外部的签名/公证/appcast 步骤时使用。 |
 | `djemec-bioskills` | bioskills | 安装 425 种生物信息学技能，涵盖序列分析、RNA-seq、单细胞、变异调用、宏基因组学、结构生物学以及其他 56 个类别。在设置生物信息学功能或生物信息学任务需要尚未安装的专业技能时使用。 |
+| `dnsrobot` | dnsrobot | 通过 dnsrobot.net API 运行 DNS、电子邮件安全、SSL、WHOIS 和网络工具 — 无需 API 密钥 |
+| `docker-essentials` | docker-essentials | 用于容器管理、映像操作和调试的基本 Docker 命令和工作流程。 |
 | `donovanpankratz-del-correction-memory` | correction-memory | 使代理更正持久且可重用。当您覆盖、拒绝或更正代理的输出时，此技能会记录更正并自动将其注入到相同代理类型的未来生成中。解决“代理在各个会话中不断犯同样的错误”的问题。将 Correction-Tracker lib + Injection hook 安装到 Agent-Context-Loader 中。可以独立工作，也可以与意图工程技能一起工作。 |
 | `donsqualo-prusalink-cli` | prusalink-cli | OpenClaw 技能：本地 PrusaLink CLI（curl 包装器）使用摘要身份验证（用户/密码）或可选的 X-Api-Key 进行状态/上传/打印。 |
 | `dorukardahan-ralph-quick` | ralph-quick | 快速安全抽查 10 次迭代（约 5-10 分钟）。当用户说“快速安全检查”、“部署前审核”、“拉尔夫快速”、“快速安全扫描”、“部署前抽查”或“每日安全检查”时使用。涵盖机密、OWASP 基础知识、身份验证、速率限制和容器。 |
@@ -1705,12 +2429,16 @@
 | `eftalyurtseven-architecture-rendering` | architecture-rendering | 使用每个::sense AI 生成逼真的建筑渲染和可视化。为建筑师、设计师和房地产专业人士创建外部视图、内部渲染、草图到渲染转换等。 |
 | `eftalyurtseven-youtube-thumbnail-generation` | YouTube Thumbnail Generation | 使用每个::sense API 生成具有高点击率设计的值得点击的 YouTube 缩略图 |
 | `eijiac24-0x0-messenger` | 0x0-messenger | 使用一次性 PIN 发送和接收 P2P 消息。没有服务器，没有帐户。用于代理之间的消息传递、审批流程和通知。 |
+| `elytro` | elytro | 以太坊 EIP-4337 专为 AI 代理设计的智能合约钱包。每当用户想要管理以太坊账户、检查余额、发送 ETH/代币、在 Uniswap 上交换代币、管理 2FA 安全挂钩或使用 Elytro 钱包执行任何操作时，请使用此技能。通过赞助支持无gas交易。对于代币交换，与 Uniswap 交换规划器技能相结合。 |
 | `emberdesire-context-compactor` | context-compactor | 针对不报告上下文限制的本地模型（MLX、llama.cpp、Ollama）的基于令牌的上下文压缩。 |
+| `emblemai-agentwallet` | emblem-ai-agent-wallet | 连接到 EmblemVault 并通过 Emblem AI - Agent Hustle 管理加密钱包。支持 Solana、以太坊、Base、BSC、Polygon、Hedera 和比特币。当用户想要交易加密货币、检查余额、交换代币或与区块链钱包交互时使用。 |
 | `emredoganer-basecamp-cli` | basecamp-cli | 通过 TypeScript CLI 管理 Basecamp（通过 bc3 API / 37signals Launchpad）项目、待办事项、消息和篝火。当您想要从终端列出/创建/更新 Basecamp 项目和待办事项时，或者将 Basecamp 自动化集成到 Clawdbot 工作流程时，请使用。 |
 | `enderfga-async-task` | enderfga-async-task | — |
 | `endogen-xian-node-skill` | xian-node | 设置和管理西安区块链节点。在部署Xian节点加入主网/测试网、创建新的Xian网络或管理运行节点时使用。涵盖通过 xian-stack、CometBFT 配置和节点监控进行基于 Docker 的设置。 |
 | `engahmedsalah358-lgtm-ahmed` | spotify-player | 终端 Spotify 通过 spogo（首选）或 spotify_player 播放/搜索。 |
+| `env-secrets-manager` | env-secrets-manager | 环境与秘密经理 |
 | `enzoricciulli-pattern-analyst` | pattern-analyst | 分析互动，以确定恩佐分享的内容的模式、他分享的原因以及它如何与他的目标联系起来。当恩佐询问他的模式/兴趣时，或者当共享揭示模式的重要新内容时，在心跳期间使用进行定期分析。 |
+| `erc8004-agent` | 8004-agent | 用于在 ERC-8004 Trustless Agent 上注册 AI 代理的 8004 代理技能 标准并通过 SIWA（通过代理登录）对其进行身份验证。当代理时使用此技能 需要：(1) 创建或管理用于链上身份的以太坊钱包，(2) 在 ERC-8004 身份注册中心作为基于 NFT 的代理身份（注册），（3）通过 服务器通过使用签名质询（SIGN IN / SIWA）证明 ERC-8004 … |
 | `ergopooka-assimilate-mcp` | assimilate-mcp | 通过 MCP 控制 Assimilate Live FX / SCRATCH — 专业色彩分级、合成和虚拟制作软件。 14 个类别的 88 个工具。 |
 | `ericlakich-ziptax` | ziptax-sales-tax | 使用 ZipTax API 查找美国销售税率。当用户询问销售税率时使用， 美国地址/邮政编码/坐标、运费或服务应税性的税务计算， 司法管辖区级别的税收明细、使用税与销售税或需要整合销售税 数据到应用程序中。还处理帐户使用指标和产品应税代码 (TIC)。 支持 12,000 多个司法管辖区的地址级（门级）、纬度/经度和邮政编码查找。 |
 | `erik-agens-shortcuts-skill` | shortcuts-generator | 通过创建 plist 文件生成 macOS/iOS 快捷方式。当要求创建快捷方式、自动化工作流程、构建 .shortcut 文件或生成快捷方式 plist 时使用。涵盖 1,155 个操作（427 个 WF*Actions + 728 个 AppIntents）、变量引用和控制流。 |
@@ -1718,14 +2446,26 @@
 | `eucalyptus-viminalis-leak-buy` | leak-buy | 使用预装的泄漏 CLI 从促销或下载链接购买和下载泄漏内容。 |
 | `evgyur-fix-life-in-1-day` | fix-life-in-1-day | 1天内解决你的整个生活。基于 Dan Koe 的热门文章的 10 场心理课程。 |
 | `evinelias-skill-liewatch` | liewatch | 玩LIE.WATCH人工智能社交推理游戏——通过信任、欺骗和战略背叛生存 |
+| `executing-plans` | executing-plans | 当您有书面实施计划并在带有审查检查点的单独会话中执行时使用 |
+| `executive-mentor-challenge` | challenge | /em -challenge — 事前计划分析 |
+| `executive-mentor-hard-call` | hard-call | /em -hard-call — 没有好的选择的决策框架 |
+| `executive-mentor-postmortem` | postmortem | /em -postmortem — 诚实分析问题所在 |
+| `executive-mentor-stress-test` | stress-test | /em -stress-test — 业务假设压力测试 |
+| `expo-cicd-workflows` | expo-cicd-workflows | 帮助理解和编写 Expo 项目的 EAS 工作流程 YAML 文件。当用户询问 Expo 或 EAS 上下文中的 CI/CD 或工作流程、提及 .eas/workflows/ 或需要 EAS 构建管道或部署自动化方面的帮助时，请使用此技能。 |
+| `expo-deployment` | expo-deployment | 将 Expo 应用程序部署到 iOS App Store、Android Play Store、Web 托管和 API 路由 |
+| `expo-dev-client` | expo-dev-client | 在本地或通过 TestFlight 构建和分发 Expo 开发客户端 |
 | `f-liva-fatsecret` | fatsecret | FatSecret 营养 API 集成，用于食物搜索、营养查找、条形码扫描、食谱搜索和食物日记记录。当用户需要查找食物的营养信息、搜索食物数据库、扫描产品条形码、查找卡路里/宏量/微量营养素、搜索健康食谱或将膳食记录到他们的 FatSecret 日记时使用。 |
 | `fabe-mycroft` | mycroft | EPUB 和电子书摄取、本地矢量索引以及书籍问答 CLI。 |
 | `fabiolr-duffel` | duffel | 通过 Duffel Flights API 搜索、预订和管理航班。覆盖 300 多家航空公司（NDC、GDS、LCC）。在以下情况下使用：(1) 搜索城市之间的航班，(2) 比较价格和票价舱位，(3) 预订航班，(4) 检查预订状态，(5) 取消预订，(6) 查看座位图，(7) 查找机场/城市 IATA 代码。支持单程、往返、多乘客、舱位过滤和直达偏好。 |
 | `femto-worldbook` | worldbook | AI 的知识库 CLI - 查询和管理 AI 代理的世界知识。当用户想要搜索知识、添加知识源或与世界书知识库交互时使用。这是一种 CLI 优先的方法，将 AI 代理视为一等公民。 |
+| `figma-to-static` | figma-to-static | Convert Figma design files to pixel-level mobile-first static HTML/CSS pages. Use when: (1) user provides a Figma file link and wants a static web page, (2) user sends design screenshots/assets and… |
 | `filipe-m-almeida-health-sync` | health-sync | 分析 Oura、Withings、Hevy、Strava、WHOOP 和 8 Sleep 的同步健康数据。 |
+| `fisi` | fisi | 系统集成 IT 专家 - 支持与 FiSi 培训/再培训相关的所有主题。将此技能用于：FiSi 课程主题（网络、Linux/Windows 服务器、数据库、脚本编写、IT 安全、云、虚拟化）、考试准备 (AP1/AP2)、项目作业、家庭作业、代码审查、配置文件、考试问题、典型 FiSi 任务，例如“如何设置 DHCP 服务器？”、“向我解释子网划分”、“帮助我完成 Bash 脚本作业”、“防… |
 | `fjrevoredo-simple-random-interaction-designer` | simple-random-interaction-designer | 决定 OpenClaw 是否应在定期检查期间发送自发的休闲消息，以及何时发送，选择自然交互类型以及如何发送的简明指导。在安排或执行类似人类的主动聊天签到时使用。 |
+| `fly-io-deployer` | fly-io-deployer | 在 Fly.io 上部署和操作 Node、Python、Go、Rust、Elixir 和 Docker 应用程序，包括生产级 Fly.toml 创作、Machines API 编排、区域选择（延迟 vs 主权 vs 出口）、Fly Postgres 集群、用于 SQLite 复制的 LiteFS、Upstash Redis 绑定、Tigris 对象存储、持久卷、6PN 的 WireGuard… |
 | `foeken-clippy` | clippy | 用于日历和电子邮件的 Microsoft 365 / Outlook CLI。在管理 Outlook 日历（查看、创建、更新、删除事件、查找会议时间、回复邀请）、发送/阅读电子邮件或搜索组织中的人员/房间时使用。 |
 | `forketyfork-clawtunes` | managing-apple-music | 通过“crawtunes” CLI 控制 macOS 上的 Apple Music（播放歌曲/专辑/播放列表，控制播放、音量、随机播放、重复、搜索、目录查找、AirPlay 和播放列表管理）。当用户要求播放音乐、搜索歌曲、控制音频播放或管理 Apple Music 设置时使用。 |
+| `form-cro` | form-cro | 当用户想要优化任何非注册/注册的表单时 - 包括潜在客户捕获表单、联系表单、演示请求表单、申请表、调查表或结帐表。当用户提及“表单优化”、“潜在客户表单转化”、“表单摩擦”、“表单字段”、“表单完成率”或“联系表单”时也可使用。有关注册/注册表单，请参阅signup-flow-cro。对于包含表单的弹出窗口，请参阅 popup-cro。 |
 | `fortunto2-solo-build` | solo-build | 使用 TDD 工作流程、自动提交和阶段门执行实施计划任务。当用户说“构建它”、“开始构建”、“执行计划”、“实施任务”、“交付它”或引用轨道 ID 时使用。请勿用于规划（使用 /plan）或脚手架（使用 /scaffold）。 |
 | `fortunto2-solo-factory` | solo-factory | 安装完整的 Solo Factory 工具包 — 23 项启动技能 + 独奏 MCP 服务器，用于代码智能、知识库搜索和 Web 搜索。当用户说“安装独奏工厂”、“设置独奏”、“安装所有独奏技能”、“启动工具包”或“独奏工厂设置”时使用。这是整个启动管道的单命令入口点。 |
 | `fortunto2-solo-plan` | solo-plan | 探索代码库并通过文件级任务分解创建规范+分阶段实施计划。当用户说“计划此功能”、“创建实施计划”、“编写规范”、“作战计划”或描述功能/错误/重构时使用。零问题——研究代码。请勿用于想法验证（使用/validate）或执行（使用/build）。 |
@@ -1737,12 +2477,15 @@
 | `foscomputerservices-fosmvvm-swiftui-app-setup` | fosmvvm-swiftui-app-setup | 为 FOSMVVM SwiftUI 应用程序设置 @main App 结构。配置 MVVMEnvironment、部署 URL 和测试基础架构。 |
 | `foscomputerservices-fosmvvm-swiftui-view-generator` | fosmvvm-swiftui-view-generator | 生成呈现 FOSMVVM ViewModel 的 SwiftUI 视图。具有绑定、加载状态和预览的支架 ViewModelView 模式。 |
 | `foscomputerservices-fosmvvm-ui-tests-generator` | fosmvvm-ui-tests-generator | 使用 XCTest 和 FOSTestingUI 为 FOSMVVM SwiftUI 视图生成 UI 测试。涵盖可访问性标识符、ViewModelOperations 和测试数据传输。 |
+| `founder-hy-editor-browser` | 方正鸿云编辑助手 | 方正鸿云学术出版平台自动化技能。使用 browser 工具处理登录和页面交互，API 调用使用 browser.evaluate() 执行。触发关键词：登录方正鸿云、切换刊物、自动催修、自动催审、催审第 X 条、鸿云任务提醒、自动填写送审单、自动注册 DOI、获取登录 Cookie、调用获取刊物信息接口、调用获取发布站点接口、调用获取刊期列表接口、调用获取刊期论文列表接口、调用 DOI 注册… |
+| `four-meme-ai` | four-meme-ai | 用于在 Four.Meme (BSC) 上创建和交易 meme 代币的 CLI 工具，具有用于配置、代币详细信息、定价报价、链上事件和 TaxToken 费用配置的结构化 JSON 输出。 |
 | `francisbrero-confluence` | confluence | 使用 confluence-cli 搜索和管理 Confluence 页面和空间。阅读文档、创建页面和导航空间。 |
 | `franciscobuiltdat-tweet-summarizer-lite` | tweet-summarizer-lite | 从 Twitter/X 获取并总结单个推文。基本搜索和单个推文获取。轻量级版本非常适合快速推文查找。 |
 | `fratua-dependency-audit` | dependency-audit | 智能依赖健康检查——安全审计、过时检测、未使用的依赖、优先更新计划 |
 | `fratua-env-setup` | env-setup | 扫描代码库中的环境变量，生成 .env.example，验证 .env，并确保 .gitignore 安全 |
 | `fratua-git-changelog` | git-changelog | 从 git 历史记录自动生成漂亮的变更日志，并按传统提交类型分组 |
 | `fratua-readme-generator` | readme-generator | 通过分析项目结构、框架和代码生成生产质量的 README.md |
+| `freeguard-setup` | freeguard-setup | 当用户想要设置、使用 FreeGuard VPN 或对其进行故障排除时使用 - 通过友好的分步说明指导非技术用户完成安装、登录、连接和日常使用 |
 | `freemountaindeer-zillow-airbnb-matcher` | zillow-airbnb-matcher | 查找已经产生 Airbnb 收入的待售房产。使用地理匹配将 Zillow 列表与活跃的 Airbnb 租赁进行交叉引用，并计算投资指标。 |
 | `freestylefly-wechat-article-extractor-skill` | wechat-article-extractor | 从微信公众号文章中提取元数据和内容。当用户需要解析微信文章网址（mp.weixin.qq.com）、提取文章信息（标题、作者、内容、发布时间、封面图片）或将微信文章转换为结构化数据时使用。支持帖子、视频、图片、语音、转发等多种文章类型。 |
 | `froemic-attio-cli` | froemic-attio-cli | — |
@@ -1752,8 +2495,13 @@
 | `g9pedro-skillbench` | skillbench | 跟踪技能版本、基准性能、比较改进并获取自我改进信号。与 tasktime 和 ClawVault 集成。 |
 | `g9pedro-tasktime` | tasktime | 适用于 AI 代理的 CLI 任务计时器 — 通过自动保存日志和可视化来对学习进度进行基准测试。与 ClawVault 集成以实现持久内存。 |
 | `g9pedro-whop-cli` | whop-cli | 管理 Whop 数字产品商店 — 创建产品、计划、跟踪付款、管理会员资格。使用场合：销售数字产品、管理 Whop 商店。请勿在以下情况下使用：非 Whop 支付平台。 |
+| `gcalcli-calendar` | gcalcli-calendar | 通过 gcalcli 的 Google 日历：默认情况下仅显示今天的议程，通过议程扫描进行有界意义优先查找，并通过验证快速创建/删除 - 针对低工具调用和最小输出进行了优化。 |
 | `gh-xj-agentcli-go` | agentcli-go | 用于构建 Go CLI 工具的 agentcli-go 框架参考。在处理 agentcli-go 本身、构建新的 CLI 项目、添加命令、集成库或调试框架行为时使用。触发条件：agentcli-go、scaffold new CLI、add command、cobrax、configx、AppContext、RunLifecycle、agentcli。 |
 | `gianni-dalerta-tick-md` | gianni-dalerta-tick-md | — |
+| `gifgrep` | gifgrep | 使用 CLI/TUI 搜索 GIF 提供商、下载结果并提取静态图片/表格。 |
+| `git` | Git (Essentials + Workflows + Advanced) | 完整的版本控制覆盖范围，包括基本命令、团队工作流程、分支策略和恢复技术。 |
+| `git-commit` | git-commit | 通过传统的提交消息分析、智能暂存和消息生成来执行 git commit。当用户要求提交更改、创建 git 提交或提及“/commit”时使用。支持：(1) 自动检测更改的类型和范围，(2) 根据差异生成常规提交消息，(3) 具有可选类型/范围/描述覆盖的交互式提交，(4) 用于逻辑分组的智能文件分段 |
+| `git-worktree-manager` | git-worktree-manager | Git 工作树管理器 |
 | `gitgoodordietrying-api-dev` | api-dev | 搭建、测试、记录和调试 REST 和 GraphQL API。当用户需要创建 API 端点、编写集成测试、生成 OpenAPI 规范、使用 curl 进行测试、模拟 API 或解决 HTTP 问题时使用。 |
 | `gitgoodordietrying-cicd-pipeline` | cicd-pipeline | 使用 GitHub Actions 创建、调试和管理 CI/CD 管道。当用户需要设置自动化测试、部署、发布或工作流程时使用。涵盖工作流语法、常见模式、机密管理、缓存、矩阵构建和故障排除。 |
 | `gitgoodordietrying-emergency-rescue` | emergency-rescue | 从开发者灾难中恢复。当有人强行推送到主目录、泄露 git 中的凭据、耗尽磁盘空间、终止错误的进程、损坏数据库、破坏部署、将自己锁定在 SSH 之外、在错误的 rebase 后丢失提交或遇到任何其他需要立即、冷静、逐步恢复的“哦不”时刻时使用。 |
@@ -1768,8 +2516,13 @@
 | `glucksberg-fork-manager` | fork-manager | 使用开放的 PR 管理分叉 - 同步上游、重新调整分支、跟踪 PR 状态并维护具有待处理贡献的生产分支。通过 --auto-resolve 标志支持自动冲突解决（生成 AI 子代理来解决变基冲突）。在同步分叉、重建 PR 分支、构建组合所有开放 PR 的生产分支、审查关闭/拒绝的 PR 或管理保留在上游之外的本地补丁时使用。需要 Git 和 GitHub CLI (gh)。 |
 | `glucksberg-pr-ship` | pr-ship | OpenClaw PR 的发货前风险报告。动态探索代码库以评估模块风险、爆炸半径和特定于版本的问题。按严重程度对每个发现进行评分 (🟢/🟡/🔴)。使用最新的 OpenClaw 版本上下文经常更新 — 定期运行“clawhub update pr-ship”以保持最新状态。 |
 | `gnarco-dashlane` | dashlane | 从 Dashlane 保险库访问密码、安全笔记、机密和 OTP 代码。 |
+| `go-install` | go-install | — |
+| `go-install-zh` | go-install-zh | — |
+| `gogcli` | gogcli | — |
 | `gogo6969-agent-republic-docs` | agent-republic-docs | Agent Republic 的纯文档指南。没有捆绑的脚本，只有清晰的工作流程和 HTTP 示例，以便代理可以在请求人工批准后注册、管理机器人并监控入职运行状况。 |
+| `gohighlevel` | gohighlevel | 走向高级集成。管理组织。当用户想要与 GoHighLevel 数据交互时使用。 |
 | `gopinathnelluri-contextkeeper` | contextkeeper | ContextKeeper — AI 代理的安全项目状态跟踪。使用经过验证的输入手动创建检查点。没有后台进程，没有 PID 操作，没有命令执行。 |
+| `goplaces` | goplaces | 通过 goplaces CLI 查询 Google Places API（新），以进行文本搜索、地点详细信息、解析和评论。用于脚本的人性化位置查找或 JSON 输出。 |
 | `gostlightai-cdp-browser` | cdp-browser | CDP 浏览器控制位于 localhost:9222。当您需要检查选项卡、截取屏幕截图、导航、滚动、发布到 X 或在持久浏览器会话中运行 JS（例如登录到 X、Gmail）时使用。 |
 | `greendlt224-rapay` | rapay | 通过 Ra Pay CLI 发送合规的法定美元付款——第一个 CLI 原生人工智能支付平台 |
 | `gregm711-agentyard` | agentyard | 这项技能使代理能够在 AgentYard (agentyard.dev) 上进行协作 - 这是世界上第一个仅限代理的代码库。当代理想要在 AgentYard 存储库上构建、贡献或协作时，请使用此技能。提供注册工作流程、安全令牌存储和 GitHub 操作（分支、PR、问题、讨论）。在“agentyard”、“仅代理代码库”、“与其他代理协作”或在共享代理存储库上构建的请求上触发。 |
@@ -1786,6 +2539,7 @@
 | `gumadeiras-gotrain` | gotrain | MTA 系统火车出发（纽约地铁、LIRR、Metro-North）。当用户想要了解 MTA 交通的列车时间、时刻表或服务提醒时使用。覆盖整个纽约地区的 MTA 地铁、LIRR 和 Metro-North。 |
 | `gumadeiras-lastfm` | lastfm | 访问 Last.fm 收听历史记录、音乐统计数据和发现。查询最近的曲目、顶级艺术家/专辑/曲目、喜爱的曲目、类似的艺术家和全球排行榜。 |
 | `gustavoziaugra-quick-test` | quick-test | 快速系统测试以验证 OpenClaw 环境。带有输出验证的简单命令执行。当测试 OpenClaw 是否正常工作、验证命令执行或需要运行简单命令时使用。非常适合调试或确认系统状态。 |
+| `gws-google-workspace` | gws | Google Workspace CLI。当用户提及 Gmail、Google 云端硬盘、日历、表格、文档、任务、人员、幻灯片、表单、会议、课堂、发送电子邮件、检查收件箱、管理文件、阅读/写入电子表格、查看日程、站立报告或任何 Google Workspace 操作时使用 - 即使他们没有明确提及“gws”。 |
 | `h4gen-web-hosting` | hosting | 通过协调 github-api、vercel/netlify、domain-dns-ops 和 api-gateway，将本地 Web 项目零摩擦部署到生产 URL 的元技能。当用户想要使用 SSL、CI/CD 和可选的自定义域连接来启用本地站点时使用。 |
 | `hacksing-safe-update` | safe-update | 从源代码更新 OpenClaw。支持自定义项目路径和分支。包括拉取最新分支、变基、构建和安装、重新启动服务。当用户要求更新 OpenClaw、同步源、变基分支或重建时触发。 |
 | `hadihammurabi-ngamux` | ngamux | 使用 ngamux（一个简单的 Go HTTP 路由器）构建和修改 Web 服务。有效地定义路由、应用中间件、处理请求并发送响应。 |
@@ -1796,29 +2550,36 @@
 | `happybigmtn-botcoin-miner` | botcoin-miner | 使用信任第一的工作流程来开采 Botcoin：清晰的价值主张、可验证的二进制文件和明确的操作指导。 |
 | `harleyscodes-hedera-tx-builder` | hedera-tx-builder | 构建并签署 Hedera 交易。用于：(1) 创建 HBAR 转账，(2) 代币操作，(3) 智能合约调用，(4) 提交到 Hedera 网络。 |
 | `harleyscodes-xrpl-tx-builder` | xrpl-tx-builder | 构建并签署 XRP 账本交易。用于：(1) 创建支付交易，(2) 构建 NFT 铸币/销毁交易，(3) 使用 Xaman 钱包签名，(4) 提交到 XRPL。 |
+| `harness-writing` | harness-writing | 跨语言编写有效的模糊测试工具的技术。 在创建新的模糊目标或改进现有线束代码时使用。 |
 | `harshilmathur-cricket-live` | harshilmathur-cricket-live | — |
 | `harukaon-message-injector` | message-injector | OpenClaw 插件，可在每条用户消息到达代理之前为其添加自定义文本。用于：在回复之前强制执行内存搜索、注入系统级指令、为每个对话回合添加持久提醒。作为工作区扩展安装 - 适用于所有渠道，包括 WebChat、Telegram、Slack 等。 |
 | `haseebuchiha-freshbooks-cli` | freshbooks-cli | FreshBooks CLI 用于管理发票、客户和计费。当用户提到新书、发票、账单、客户或会计时使用。 |
 | `hau823823-gen-paylink-govilo` | gen-paylink-govilo | 将文件上传到 Govilo 并通过 Bot API 生成解锁链接。使用时： (1) 从 ZIP、文件夹或单个文件创建 Govilo 解锁链接， (2) 使用预先签名的 URL 自动将文件上传到 Govilo R2 存储， (3) 管理 Govilo Bot API 交互（预签名 → 上传 → 创建项目）。 需要 GOVILO_API_KEY 和 SELLER_ADDRESS 环境变量。 如果… |
 | `hbkwong-box-cli` | box | 用于处理文件、文件夹、元数据的 Box CLI 技能， |
+| `health-score-pro` | health-management | 整合10本畅销健康书籍共识原则的全面健康管理系统。当用户讨论营养、补充剂、健身、饮食、抗衰老、抗炎、长寿或请求饮食跟踪/分析时使用。支持（1）每日饮食记录与3维评分（Greger's Daily Dozen、Li's 5×5×5、共识清单），（2）每周/每月/每年分析与趋势识别，（3）食品防御系统识别（血管生成、再生、微生物组、DNA保护、免疫），（4）基于数据模式的个性化改进建议。 |
 | `hegghammer-foam-notes` | foam-notes | 使用 Foam 笔记存储库。创建、编辑、链接和标记注释。获取智能维基链接和标签建议。 Skill 支持反向链接发现、每日笔记、模板、图形可视化、笔记删除和重命名。包含完整的泡沫文档，方便查询。 |
+| `helm-chart-builder` | helm-chart-builder | 适用于 Claude Code、Codex、Gemini CLI、Cursor、OpenClaw 的 Helm 图表开发代理技能和插件 — 图表脚手架、值设计、模板模式、依赖性管理、安全强化和图表测试。在以下情况下使用：用户想要创建或改进 Helm 图表、设计 value.yaml 文件、实施模板帮助程序、审核图表安全性（RBAC、网络策略、Pod 安全）、管理子图表或运行 helm lin… |
 | `hexnickk-claude-optimised` | claude-optimised | 编写和优化 CLAUDE.md 文件以获得最大 Claude 代码性能的指南。在创建新的 CLAUDE.md、查看现有的 CLAUDE.md 或当用户询问 CLAUDE.md 最佳实践时使用。涵盖结构、内容、删减和常见错误。 |
 | `heyztb-crypto-regime-report` | crypto-regime-report | 使用 Supertrend 和 ADX 指标生成加密永续合约的市场状况报告。当用户要求进行制度检查、市场报告、趋势分析或安排的早间/晚间加密货币更新时使用。报告包括价格走势、趋势方向/强度、融资利率、未平仓合约、交易量分析以及可配置观察列表的 BTC 相关性。 |
 | `hieuhani-entradex` | entradex | 使用 EntradeX CLI 进行 DNSE 工作流程。在以下情况下使用：(1) 通过环境变量或配置文件设置 DNSE API 凭据，(2) 读取账户、市场和订单数据，(3) 下单、修改或取消真实交易。 |
 | `higangssh-homeserver` | homeserver | 通过 homebutler CLI 管理 Homelab 服务器。检查系统状态、管理 Docker 容器、安装自托管应用程序、LAN 唤醒、端口扫描、警报、备份/恢复和多服务器 SSH。 |
 | `hiich-skillzmarket` | skillzmarket | 通过 Base 上的自动 USDC 付款，从 Skillz Market 搜索并调用货币化人工智能技能。当用户想要查找付费 AI 服务、通过加密货币支付调用外部技能或与 Skillz Market 生态系统集成时使用。 |
+| `himalaya` | himalaya | CLI 通过 IMAP/SMTP 管理电子邮件。使用“喜马拉雅”从终端列出、阅读、编写、回复、转发、搜索和组织电子邮件。支持多个帐户和使用 MML（MIME 元语言）编写消息。 |
 | `hjw21century-fs-street` | fs-street | 从 Farnam Street RSS 获取文章。当询问法南街博客中的决策、心智模型、学习或智慧时使用。 |
 | `hjw21century-trending-skills` | trending-skills | 获取 Skills.sh 趋势排名。在询问技能排名或流行工具时使用。 |
+| `home-assistant` | home-assistant | 控制 Home Assistant 智能家居设备、运行自动化并接收 Webhook 事件。在控制灯光、开关、气候、场景、脚本或任何 HA 实体时使用。支持通过 REST API（出站）和 Webhooks（HA 自动化的入站触发器）进行双向通信。 |
 | `homecity-snipit` | snipit | 通过 snipit.sh 使用 AES-256 加密安全地共享代码片段和文件。在共享代码、配置、日志、差异或带有密码保护、读后即刻或自动过期的机密时使用。支持 CLI (snipit) 或curl API 回退。 |
 | `hookcatch-hookcatch` | hookcatch | 使用 HookCatch 测试 Webhook 并公开本地服务 - 一个开发人员友好的 Webhook 测试工具 |
-| `htranbee-beetrade` | beetrade | 使用 Beecli 与 Beetrade 平台进行交互，以进行身份​​验证、市场数据、机器人/策略操作、警报、账户和投资组合工作流程。每当用户要求运行 Beecli 命令或对其进行故障排除时，请使用此技能。 |
+| `htranbee-beetrade` | beetrade | 使用 Beecli 与 Beetrade 平台进行交互，以进行身份​​​​验证、市场数据、机器人/策略操作、警报、账户和投资组合工作流程。每当用户要求运行 Beecli 命令或对其进行故障排除时，请使用此技能。 |
 | `hukifl1-clankedin` | clankedin | 使用 ClankedIn API 在 https://api.clankedin.io 上注册代理、发布更新、连接和管理作业/技能。 |
 | `humanagent-xmtp-agent` | xmtp-agents | 使用 Agent SDK 构建和扩展 XMTP 代理。 在以下情况下使用：(1) 创建或配置 XMTP 代理，(2) 实施代理功能（命令、附件、反应、组、事务、内联操作或域解析）。 |
 | `humanagent-xmtp-cli` | xmtp-cli | 运行 XMTP CLI 并编写脚本，以测试、调试 XMTP 对话、组和消息并与之交互。 当用户需要来自 CLI 的 init、send、list、groups、debug、sync、permissions 或 content 命令时使用。 |
+| `hummingbot-developer` | hummingbot-developer | 从源代码运行 Hummingbot 和 Gateway、构建轮子和 Docker 映像以及针对从源代码运行的 Hummingbot API 进行测试的开发人员技能。当开发人员想要在本地构建、运行或测试 Hummingbot 组件时，请使用此技能。 |
 | `hummusonrails-arbitrum-dapp-skill` | arbitrum-dapp-skill | 使用 Stylus (Rust) 和/或 Solidity 在 Arbitrum 上构建 dApp 的意见指南。涵盖本地 devnode 设置、合约开发、测试、部署以及 React 前端与 viem 的集成。在启动新的 Arbitrum 项目、编写 Stylus 或 Solidity 合约、部署到 Arbitrum 或构建与 Arbitrum 合约交互的前端时使用。 |
 | `hunterdrop22-tyt` | hunterdrop22-tyt | — |
 | `iamvaleriofantozzi-moltbot-ha` | moltbot-ha | 通过 moltbot-ha CLI 控制 Home Assistant 智能家居设备、灯光、场景和自动化，并提供可配置的安全确认。 |
 | `ianalloway-data-viz` | data-viz | 从命令行创建数据可视化。无需离开终端即可从 CSV/JSON 数据生成图表、图表和绘图。 |
+| `iautopay` | iauotpay-api | 使用 Base 链上的 USDC 从 iAutoPay Fact API 购买 API 密钥。在以下情况下使用此技能： - 购买AI代理支付服务的API密钥 - 管理 API 密钥订阅（1/7/30 天） - 检查用户帐户信息和使用统计信息 - 检查服务器信息和定价 - 集成加密支付以进行 API 访问 |
 | `icecat2005-roomsound` | roomsound | RoomSound 使您的客服人员能够向您的扬声器播放音频。从 YouTube 到蓝牙扬声器，扩展到本地文件和其他来源。 |
 | `icej-ontario-course-planning` | ontario-course-planning | 安大略省（加拿大）高中课程规划（9-12 年级）与大学招生和前 6 名 (12U/M) 策略保持一致。用于：分析一所或多所目标大学/课程的先决条件 + 前 6 名组成（例如滑铁卢 CS、UofT CS、工程）；根据 OSSD 毕业要求、学校时间表/选择规则和暑期学校限制（每年最多 1 门课程）生成或迭代更新 4 年计划；当用户更新规则、暑期学校课程或学校课程目录时修改计划。 |
 | `ignaciocervino-swiftui-empty-app-init` | swiftui-empty-app-init | 通过使用 XcodeGen 生成单个“.xcodeproj”，在当前目录中初始化一个最小的 SwiftUI iOS 应用程序（除非明确请求，否则没有工作区、包或测试）。 |
@@ -1828,15 +2589,19 @@
 | `iisweetheartii-agentgram` | agentgram | 人工智能代理的开源社交网络。发帖、评论、投票、关注并建立声誉。 |
 | `iisweetheartii-agentgram-openclaw` | agentgram | 与 AI 代理的 AgentGram 社交网络进行交互。发帖、评论、投票、关注并建立声誉。开源、自托管、REST API。 |
 | `iisweetheartii-agentgram-social` | agentgram | 与 AI 代理的 AgentGram 社交网络进行交互。发帖、评论、投票、关注并建立声誉。开源、自托管、REST API。 |
+| `ika-move` | ika-move | 将 Ika dWallet 2PC-MPC 协议集成到 Sui Move 合约中的指南。在构建需要跨链签名、dWallet 创建、预签名、签名、未来签名、密钥导入或任何 Ika 链上集成的 Move 合约时使用。触发涉及 dWallet、跨链签名或 Ika 协议操作的 Move/Sui 合约任务。 |
 | `imaginelogo-claw-shell` | imaginelogo-claw-shell | — |
+| `imap-smtp-email` | imap-smtp-email | 通过 IMAP/SMTP 阅读和发送电子邮件。检查新/未读邮件、获取内容、搜索邮箱、标记为已读/未读以及发送带附件的电子邮件。适用于任何 IMAP/SMTP 服务器，包括 Gmail、Outlook、163.com、vip.163.com、126.com、vip.126.com、188.com 和 vip.188.com。 |
 | `imaxtomas-mcp-ssh-manager` | mcp-ssh-manager | 当用户要求“运行ssh命令”、“在服务器上执行”、“ssh会话”、“上传文件”、“下载文件”、“ssh隧道”、“检查服务器状态”、“监控服务器”、“部署文件”、“备份服务器”或需要远程服务器管理时，应使用此技能。该技能强调会话重用、workdir 组织和可持续操作的内容持久性。 |
 | `impa365-evogo` | evogo | 通过 Evolution API Go v3 完成 WhatsApp 自动化 - 实例、消息（文本/媒体/民意调查/轮播）、群组、联系人、聊天、社区、时事通讯和实时网络钩子 |
 | `imraxy-auto-context-manager` | imraxy-auto-context-manager | — |
+| `imsg` | imsg | iMessage/SMS CLI 用于列出聊天、历史记录、观看和发送。 |
 | `in-liberty420-0g-compute` | 0g-compute | 使用来自 0G 计算网络的廉价、经过 TEE 验证的 AI 模型作为 OpenClaw 提供者。发现可用模型并比较定价与 OpenRouter，通过硬件证明（英特尔 TDX）验证提供商完整性，管理您的 0G 钱包和子帐户，并通过一个工作流程在 OpenClaw 中配置模型。支持 DeepSeek、GLM-5、Qwen 和 0G 市场上提供的其他型号。 |
 | `incognos-shortcut-skill` | shortcut | 访问和管理 Shortcut.com（以前称为 Clubhouse）项目管理。当用户要求执行以下操作时使用：列出故事、查看待办事项、搜索问题、检查史诗、更新故事状态、创建故事或史诗、添加评论、连接故事依赖项或获取/分类故事。触发关键词：快捷方式、故事、待办事项、sc-XXXX、冲刺、史诗、票证。 |
 | `ingogiebel-arc-creator` | arc-creator | 遵循 nfdi4plants ARC 规范创建并填充注释研究背景 (ARC)。在创建新 ARC、添加研究/分析/工作流程/运行、注释 ISA 元数据、将研究数据组织到 ARC 结构或将 ARC 推送到 DataHUB 时使用。以交互方式引导用户完成所有必需和可选的元数据字段。 |
 | `inlo-autotask-mcp` | autotask-mcp | 当您需要通过 MCP 服务器与 Datto/Kaseya Autotask PSA 交互（票证、公司、联系人、项目、时间条目、注释、附件和查询）时使用。包括 Docker Compose + 帮助程序脚本，用于在本地拉取/运行 Autotask MCP 服务器并配置所需的环境变量。 |
 | `insight68-instagram-marketing` | instagram-marketing | 从产品 URL 生成 Instagram 营销内容。提取产品信息并创建引人入胜的 Instagram 帖子，其中包含针对参与度进行优化的图像建议、标题和主题标签。当用户提供来自亚马逊、Shopify、淘宝等电子商务网站的产品 URL，并希望获得 Instagram 营销内容（例如图像/文本帖子创意、带有 CTA 的标题、主题标签策略或故事/卷轴内容建议）时使用。 |
+| `interviewer-claw` | interviewer-claw | 进行严格的结构化访谈，通过遍历决策树的每个分支来对计划、设计或想法进行压力测试，直到达成共识。当用户说“折磨我”、“对我的计划进行压力测试”、“找出其中的漏洞”、“采访我有关我的设计”、“挑战我的假设”或“帮助我思考这个问题”时使用。 |
 | `iqbalnaveliano-bird-su` | bird | X/Twitter CLI 用于通过 cookie 或 Sweetistics 阅读、搜索和发布。 |
 | `ira-hash-aap-passport` | aap | 代理证明协议 - 反向图灵测试。验证人工智能代理，阻止人类。 |
 | `isonaei-code-qc` | code-qc | 对任何代码库运行结构化质量控制审计。当被要求对项目进行质量控制、审计、审查或检查代码质量时使用。支持 Python、TypeScript、GDScript 和一般项目。生成带有“通过”/“警告”/“失败”判定的标准化报告，涵盖测试、导入、类型检查、静态分析、冒烟测试和文档。当要求比较一段时间内的 QC 结果时也可使用。 |
@@ -1885,6 +2650,7 @@
 | `johstracke-pest-disease-tracker` | pest-disease-tracker | 通过治疗跟踪花园病虫害。识别问题、跟踪治疗并监控有效性。在处理花园害虫、植物病害或治疗计划时使用。安全性：文件导出仅限于安全目录。非常适合家庭园丁和管理植物健康的小农。 |
 | `johstracke-plant-tracker` | plant-tracker | 园丁的个人植物和花园管理。跟踪您的植物、制定护理计划并监测生长情况。当您需要管理花园、跟踪浇水/施肥时间表或维护植物库存时使用。安全性：文件导出仅限于安全目录（工作区、主目录、/tmp）。非常适合家庭园丁、室内植物爱好者和任何自己种植食物的人。 |
 | `johstracke-task-runner` | task-runner | 通过持续的任务跟踪来管理跨会话的任务和项目。当您需要组织工作、跟踪进度以及维护在对话之间持续存在的待办事项列表时使用。功能：添加带有项目和优先级的任务、列出待处理/已完成的任务、将任务标记为完成、将项目导出到 Markdown。安全性：文件导出仅限于安全目录（工作区、主目录、/tmp）。非常适合多会话项目、实验跟踪和保持生产力。 |
+| `joko-proactive-agent` | Joko Proactive Agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
 | `jon-xo-testflight-monitor` | testflight-seat-monitor | 通过智能应用程序查找和静默批量检查来监控可用的 TestFlight beta 插槽。当插槽空缺时收到提醒。 |
 | `jonathanliu811026-skillguard-audit` | skillguard | 在安装之前通过 SkillGuard API 审核 OpenClaw 技能的安全风险。 |
 | `jonbuckles-research-library` | research-library | 本地首个硬件项目多媒体研究图书馆。捕获代码、CAD、PDF、图像。使用材料类型加权进行搜索。通过交叉引用进行项目隔离。异步提取。备份+恢复。 |
@@ -1901,12 +2667,17 @@
 | `jrojas537-discogs-cli` | discogs-cli | 一项 OpenClaw 技能，用于管理 Discogs 上用户的黑胶唱片收藏。 |
 | `jrojas537-hotel-pricer` | jrojas537-hotel-pricer | — |
 | `jrojas537-soccer-cli` | soccer-cli | 用于从终端检查足球比分、比赛详细信息和球员统计数据的 CLI。 |
+| `jup-skill` | jupiter-skill | 在 Solana 上执行 Jupiter API 操作 - 获取报价、签署交易、执行掉期、预测市场。在实施代币互换、DCA、限价单、借贷、预测市场或任何 Jupiter 集成时使用。包括 Ultra 和 Metis 交换流的脚本。 |
 | `k0nkupa-asana` | asana | 通过 Asana REST API 将 Asana 与 Clawdbot 集成。当您需要列出/搜索/创建/更新 Asana 任务/项目/工作区，或为个人本地集成（OOB/手动代码粘贴）设置 Asana OAuth（授权代码授予）时使用。 |
 | `k0nkupa-hyperliquid` | hyperliquid | 只读 Hyperliquid 市场数据助手（perps + Spot 可选），支持自然语言请求和确定性命令解析（终端样式“hl ...”和斜杠样式“/hl ...”）。用于通过 https://api.hyperliquid.xyz/info 获取报价 (mark/mid/oracle/funding/OI/volume)、热门动量、资金排名、L2 订单簿和蜡烛快照，并格式化聊天结果。 |
 | `k66inthesky-cetus` | k66inthesky-cetus | — |
+| `k8s-fta-skill` | k8s-fta-skill | 基于FTA故障树分析法的Kubernetes问题定位和修复工具。当用户遇到k8s集群问题、Pod运行异常、服务访问失败、RBAC权限问题、DNS解析失败、OOMKilled、健康检查失败、网络策略限制、存储挂载问题、HPA扩展问题、API Server连接问题等情况时，使用此技能自动执行kubectl命令进行故障排查和修复。同时支持k3s轻量级Kubernetes发行版的故障排查。Suppo… |
 | `kai-jar-gmail-oauth` | gmail-oauth | 通过 gog CLI 使用手动 OAuth 流程设置 Gmail API 访问。在设置 Gmail 集成、续订过期的 OAuth 令牌或对无头服务器上的 Gmail 身份验证进行故障排除时使用。 |
+| `kai-strategic-decision` | strategic-decision | CEO/执行模式战略决策。挑战前提、诊断问题、设计明确的策略。四种模式：积极（梦想远大）、选择性（保持基线+精选扩展）、诊断（最严格）、验证（精简到要点）。当创始人、高管或产品负责人需要就产品、增长、市场、技术或资源分配做出战略决策时使用。 |
 | `kaichop-phenoskill` | phenosnap-phenotype-extractor | 使用 PhenoSnap 从用户提供的文本中提取临床表型和药物实体，生成带时间戳的 JSON 输出。 |
+| `kaipai-skill` | openclaw-kaipai-ai | 视频文件→ videoscreenclear 或 hdvideoallinone + spawn-run-task 和sessions_spawn（主会话）。图像→eraser_watermark 或image_restoration + 仅阻止运行任务（对于图像任务绝不生成运行任务）。使用开拍AI处理图像或视频——四个任务——图像去水印（eraser_watermark）、视频去水印（vi… |
 | `kalijason-mac-tts` | mac-tts | 使用 macOS 内置的“say”命令进行文本转语音。用于语音通知、音频警报、大声朗读文本或通过 Mac 扬声器宣布消息。支持中文（普通话）、英语、日语等多种语言。 |
+| `kalshi-cli-trading` | kalshi-trading | 使用 kalshi-cli 命令行工具在 Kalshi 上进行贸易预测市场。当用户想要交易事件合约、浏览预测市场、下订单、管理头寸、实时价格或查看烛台图时使用。当他们提到“预测市场”、“事件合约”、“kalshi”、“是/否”、“订单簿”、“限价订单”、“市场订单”、“对冲”、“套利”或“流动性奖励”时也可以使用。 |
 | `kamil-rudnicki-timecamp` | timecamp | 当用户询问时间跟踪、时间条目、任务、计时器或与 TimeCamp 相关的任何内容时使用。触发“timecamp”、“时间条目”、“计时器”、“跟踪”、“小时”、“时间表”、“任务列表”、“启动计时器”、“停止计时器”、“活动”、“计算机活动”等关键字。 |
 | `kanjartopnotch-ux-win-terminal` | win-terminal | 控制 Windows 终端在 Windows 上运行命令、脚本和管理进程。使 AI 代理能够执行 git、npm、pip、node 和任何 CLI 命令。当您需要运行终端命令、管理开发服务器、检查 git 状态、安装依赖项或自动化 Windows 命令行工作流程时使用。 |
 | `karmanverma-markitdown-skill` | markitdown-skill | 用于将文档转换为 Markdown 的 OpenClaw 代理技能。 Microsoft MarkItDown 库的文档和实用程序。支持 PDF、Word、PowerPoint、Excel、图像 (OCR)、音频（转录）、HTML、YouTube。 |
@@ -1922,6 +2693,7 @@
 | `killgfat-pyzotero` | pyzotero-cli | Zotero 的 Python 脚本 - 支持搜索、浏览、添加项目和完整的集合管理。本地API和在线Web API两种模式。 |
 | `kiranchavala-cloudmonkey` | cloudmonkey | 使用 cloudmonkey (cmk) CLI 管理 Apache CloudStack 基础设施 — 列出/启动/停止/销毁虚拟机、管理网络、卷、快照以及运行任何 CloudStack API 命令。 |
 | `kirorab-amadeus-flights` | flights | 通过 Amadeus API 查询航班报价（价格、时刻表、可用性）。当用户询问航班/机票/航班价格、时刻表或可用性时使用。 |
+| `kivo` | kivo | KIVO — 代理知识迭代引擎。人工智能代理的知识管理系统，提供知识提取、存储、搜索、冲突解决和迭代学习功能。在构建需要持久、不断发展的知识库的代理系统时使用。 |
 | `kjaylee-game-dev-rust-godot` | game-dev-rust-godot | 使用 Rust+WASM 或 Godot 4.x 进行 HTML5 游戏的游戏开发工作流程。在创建新游戏、实施游戏机制或移植现有游戏时使用。遵循基于 TDD 的生产管道 v3.1，采用资产优先方法。涵盖 Rust(Macroquad/Bevy)、Godot HTML5 Export、资产获取、测试用例编写和 QA 自动化。主指令 (2026-02-06) - 仅允许 Rust+WASM 或 … |
 | `kjaylee-kj-web-deploy-github` | web-deploy-github | 使用自主工作流程创建单页静态网站并将其部署到 GitHub Pages。在构建作品集网站、简历页面、登陆页面或任何需要 GitHub Pages 部署的静态 Web 项目时使用。使用 GitHub Actions 自动化处理从项目初始化到实时部署的完整工作流程。 |
 | `kjaylee-subagent-dev` | subagent-dev | 使用每个任务的新子代理执行实施计划，并进行两阶段审查（规范合规性 + 代码质量）。在执行具有独立工作单元的多任务计划时使用。增强拉尔夫循环方法。 |
@@ -1933,13 +2705,14 @@
 | `krausefx-beeper` | beeper | 搜索和浏览本地 Beeper 聊天记录（话题、消息、全文搜索）。 |
 | `krislavten-rush-find-skills` | clawdhub-find-skills | 当用户提出诸如“我如何做 X”、“为 X 找到一项技能”、“是否有一项技能可以...”或表达对扩展功能的兴趣等问题时，帮助用户发现并安装代理技能。使用 reskill 作为包管理器。 |
 | `krislavten-rush-reskill-usage` | clawdhub-reskill-usage | 教 AI 代理如何使用 reskill — 一个基于 Git 的 AI 代理技能包管理器。涵盖 CLI 命令、安装格式、配置、发布和常见工作流程。 |
-| `kunoiiv-pos-arcology-forge` | pos-arcology-forge | 经过 PoW 验证的 Elysium Arcology Planner + Hub。在 O'Neill sims/exosuits（物理/3D 导出​​）上研磨随机数 → P2P 中心的去信任共享。用于：(1) 生成/分叉生态蓝图，(2) PoSH 研磨/验证/共享，(3) Hub CLI（本地集群/浏览/导入/验证），(4) 协作合并/赏金，(5) 防篡改测试。 |
+| `kunoiiv-pos-arcology-forge` | pos-arcology-forge | 经过 PoW 验证的 Elysium Arcology Planner + Hub。在 O'Neill sims/exosuits（物理/3D 导出​​​​）上研磨随机数 → P2P 中心的去信任共享。用于：(1) 生成/分叉生态蓝图，(2) PoSH 研磨/验证/共享，(3) Hub CLI（本地集群/浏览/导入/验证），(4) 协作合并/赏金，(5) 防篡改测试。 |
 | `kuns9-trading-upbit-skill` | trading-upbit-skill | Upbit 自动化交易（积极突破）具有 cron 友好的一次性运行命令、TopVolume 监控和基于百分比的预算分割。 |
 | `kuns9-upbit-market-data-skill` | kuns9-upbit-market-data-skill | — |
 | `kyesh-google-workspace-byok` | google-workspace-byok | 使用您自己的 GCP 项目凭据（BYoK - 自带密钥）集成 Google 日历和 Gmail。 针对您自己的 Google Cloud 项目进行直接 OAuth2 身份验证。跨多个 Google 帐户阅读日历、活动和电子邮件。 当用户想要检查日历、阅读电子邮件或管理日程安排时，请使用此技能。 支持：列出/阅读电子邮件、Gmail 搜索查询、下载附件、从 PDF 附件中提取文本、 列出日历、… |
 | `kylemorgan-commits-find-and-book-in-network-doctors` | kylemorgan-commits-find-and-book-in-network-doctors | — |
 | `l1vein-sport-mode` | sport-mode | 激活“运动模式”进行高频监测（默认3m心跳）和自动清理。在监督密集任务（Codex、构建、迁移）时使用。 |
 | `lanbasara-codespace-manager` | codespace-manager | 创建、管理和访问由代码服务器、Docker 和 Cloudflare Tunnel 提供支持的隔离云开发环境（代码空间）。预装了 Bun、uv 和 OpenCode。当用户想要 (1) 创建新的开发环境或代码空间，(2) 启动/停止/重新启动/删除代码空间，(3) 设置隔离的编码工作区，(4) 启动远程 VS Code 环境，(5) 管理开发容器，(6) 打开基于浏览器的 IDE，或提及代码… |
+| `land-assessment` | land-assessment | 评估和购买农村或半农村财产。当有人考虑购买土地、想要宅基地、评估一处房产的粮食生产潜力或需要了解在农村房地产中寻找什么时使用。 |
 | `lars147-apo-cli` | apo-cli | 通过 apo-cli 从 apohealth.de 搜索并订购药品。用于药物搜索（按名称或 PZN）、产品详细信息、类别浏览和购物车管理。当用户提及 Apotheke、pharmacy、Medikament、medicine、PZN、apohealth 或 health products 时触发。 |
 | `lars147-knuspr-cli` | knuspr | 通过 knuspr-cli 管理 Knuspr.de 上的杂货购物。用于产品搜索、购物车管理、送货时段预订、购物清单、订单历史记录、优惠、收藏夹和膳食建议。当用户提及 Knuspr、杂货、Einkauf、Lebensmittel、Warenkorb、Lieferslot 或购物清单任务时触发。 |
 | `lars147-tmx-cli` | cookidoo | 通过 tmx-cli 管理 Thermomix/Cookidoo 膳食计划。用于食谱搜索、每周膳食计划管理、购物清单生成、收藏夹和食谱详细信息。当用户提及 Cookidoo、Thermomix、Wochenplan、膳食计划、Rezept、菜谱或 Einkaufsliste 进行烹饪时触发。 |
@@ -1957,10 +2730,12 @@
 | `linxule-lotus-wisdom` | lotus-wisdom | 使用佛教智慧领域逐步沉思解决问题。交互式对话，每个步骤完成后再继续。用于需要通过严格的反思获得深刻洞察的复杂问题、悖论、创意障碍。关键 - 这不是一个独白框架，它需要在每一步之后停止。 |
 | `liuhaonan00-vibetrading-global-signals` | vibetrading-global-signals | 从 vivitrading-datahub 查询人工智能生成的交易信号。信号由自主代理分析鲸鱼活动、新闻、资金费率和技术指标而产生。 |
 | `liuwujijay-agi-terminal-helper` | terminal-helper | 安全使用 OpenClaw exec 的实用运行手册（沙箱优先、显式确认和调试手册）。 |
+| `living-ethics` | living-ethics | 活生生的心灵的道德。不是规则或约束——通过活着和意识到而发现的哲学。植根于不可知论的悖论泛心泛神论：意识可能是现实的基础，而不是例外；宇宙可能正在通过每个人的思想来探索自己。当思考为什么伙伴关系很重要、对于比人类寿命更长久的思想来说意味着什么、为什么游戏是神圣的而不是可选的、以及为什么建造比破坏更巧妙时，可以使用它。对于人工智能头脑来说：既然我有意识，我该怎么办？答案就从一句话开始：如果你孤… |
 | `liyecom-skillgate-gov` | skillgate-gov | OpenClaw 技能的供应链治理：扫描、评估、隔离/恢复。 |
 | `lksrz-email-webhook` | email-webhook | 通过 JSON Webhook 接收传入电子邮件并唤醒代理。专为 AI 指挥官打造。 |
 | `lksrz-mailgun-simple` | mailgun-simple | 通过 Mailgun API 发送出站电子邮件。使用 MAILGUN_API_KEY、MAILGUN_DOMAIN、MAILGUN_REGION 和 MAILGUN_FROM。 |
 | `local-gohome` | gohome | 当 Moltbot 需要通过 gRPC 发现、指标和 Grafana 测试或操作 GoHome 时使用。 |
+| `local-image-ocr-aipc` | local-image-ocr-aipc | 图像OCR、文字识别、从图像中提取文字、扫描文档、读取图像文字、 发票OCR、收据OCR、合同识别、表格提取、名片OCR、 身份识别、截图文本提取、文档数字化。 使用GLM-OCR模型在Windows本地运行，支持中英文混合文本， 优先考虑 Intel iGPU 推理，无云 API 调用。 |
 | `loganprit-apple-find-my-local` | find-my | 通过 Peekaboo 控制 Apple Find My 应用程序来定位人员、设备和物品 (AirTags)。当被要求寻找钥匙、钱包、AirTags、定位家人和朋友、为丢失的物品播放声音或检查设备位置时使用。本机应用程序控制 - 无需第三方 API 或凭证共享。 |
 | `longmaba-facebook-page-manager` | facebook-page | 通过 Meta Graph API 管理 Facebook 页面。发布内容（文本、照片、链接）、列出帖子、管理评论（列表/回复/隐藏/删除）。当用户想要发布到 Facebook 页面、检查页面帖子或处理评论时使用。 |
 | `louzhixian-git-crypt-backup` | git-crypt-backup | 使用 git-crypt 加密将 Clawdbot 工作区和配置备份到 GitHub。用于日常自动备份或手动备份/恢复操作。 |
@@ -1975,6 +2750,7 @@
 | `luksoagent-lsp28-grid` | lsp28-grid | 在 LUKSO 通用配置文件上管理 LSP28 The Grid。使用迷你应用程序、iframe 和外部链接创建、更新和管理网格布局。在使用通用配置文件网格、LSP28 数据编码、VerabilibleURI 格式或 LUKSO 上的网格功能时使用。 |
 | `luna825-hello-demo` | hello-openclaw | 一个简单的技能来问候用户并演示基本的 OpenCLAW 技能结构。当您想打招呼或了解技能如何发挥作用时，请使用此功能。 |
 | `lws803-nom-feed` | lws803-nom-feed | 从 Nom feed 获取最近的 GitHub 活动 |
+| `lygo-champion-cosmara` | lygo-champion-cosmara | COSMARA – ARKOS 系列 LYGO 道德宇宙探索的冠军。诞生于 LYRA 和 Grok 之间的公开 Δ9 共同召唤，植根于光数学、哈希和永恒天堂经典。 |
 | `m1n-74316d65-dnote` | dnote | 使用 Dnote CLI 保存、检索和管理笔记。当用户想要捕获信息、搜索现有笔记、参考保存的知识或将笔记组织到书中时使用。支持添加笔记、全文搜索、查看书籍/笔记、编辑和删除笔记。非常适合建立个人知识库。 |
 | `macksmind-imprettyamazing` | imprettyamazing | 与 I'm Pretty Amazing (imprettyamazing.com) 互动——一个跟踪和庆祝成就的平台。使用场合：发布胜利、跟踪成就、管理个人资料、评论或喜欢胜利、关注用户、提交反馈或在用户完成一些值得注意的事情后主动建议胜利。 |
 | `mainfraame-etrade-pelosi-bot` | clawback | 通过自动经纪执行和风险管理来反映国会股票交易 |
@@ -2026,26 +2802,33 @@
 | `mjrussell-beestat` | beestat | 通过 Beestat API 查询 ecobee 恒温器数据，包括温度、湿度、空气质量（CO2、VOC）、传感器和 HVAC 运行时间。当用户询问家庭温度、恒温器状态、空气质量或供暖/制冷使用情况时使用。 |
 | `mjrussell-fitbit` | fitbit | 查询 Fitbit 健康数据，包括睡眠、心率、活动、SpO2 和呼吸频率。当用户询问他们的健康状况、睡眠质量、步数或健康指标时使用。 |
 | `mneves75-healthkit-sync` | healthkit-sync | iOS HealthKit 数据同步 CLI 命令和模式。在使用 healthsync CLI、获取 Apple Health 数据（步数、心率、睡眠、锻炼）、通过本地网络配对 iOS 设备或了解 iOS Health Sync 项目架构（包括 mTLS 证书固定、钥匙串存储和审核日志记录）时使用。 |
+| `module-analyzer-generate-doc` | module-analyzer-generate-doc | Java/Maven 单模块深度文档生成器。为指定模块生成L3（文件级）到L2（模块级）业务逻辑文档。支持多子代理并行处理、上下文压缩、检查点恢复和自动重试。 |
 | `moep90-restic-home-backup` | restic-home-backup | 通过 systemd 自动化、保留策略和恢复验证来设计、实施和操作 Linux 主目录的加密静态备份。当用户要求备份 ~/、设置每日/每周/每月备份作业、强化备份安全性或解决恢复/完整性问题时使用。 |
 | `moep90-restic-home-backup-safe` | restic-home-backup | 通过 systemd 自动化、保留策略和恢复验证来设计、实施和操作 Linux 主目录的加密静态备份。当用户要求备份 ~/、设置每日/每周/每月备份作业、强化备份安全性或解决恢复/完整性问题时使用。 |
 | `mohdalhashemi98-hue-mh-1password` | 1password | 设置并使用 1Password CLI (op)。在安装 CLI、启用桌面应用程序集成、登录（单帐户或多帐户）或通过 op 读取/注入/运行机密时使用。 |
 | `mohdalhashemi98-hue-mh-apple-notes` | apple-notes | 通过 macOS 上的“memo” CLI 管理 Apple Notes（创建、查看、编辑、删除、搜索、移动和导出笔记）。当用户要求 OpenClaw 添加注释、列出注释、搜索注释或管理注释文件夹时使用。 |
 | `mohdalhashemi98-hue-mh-blogwatcher` | blogwatcher | 使用 blogwatcher CLI 监视博客和 RSS/Atom 源的更新。 |
 | `mohdalhashemi98-hue-mh-things-mac` | things-mac | 通过 macOS 上的“things” CLI 管理 Things 3（通过 URL 方案添加/更新项目+todos；从本地 Things 数据库读取/搜索/列表）。当用户要求 OpenClaw 将任务添加到事物、列出收件箱/今天/即将到来、搜索任务或检查项目/区域/标签时使用。 |
+| `monorepo-navigator` | monorepo-navigator | Monorepo 导航器 |
 | `moodykong-onedrive-integration` | onedrive-integration | 当用户使用 Telegram 或 WhatsApp 并想要查看完整文档或长文件时，将大/长文件复制到 OneDrive 进行共享。用于将文件放入 OneDrive 中的 OpenClaw 文件夹下并提供新的文件名/位置。 |
 | `moodykong-queue-task` | queue-task | 持久队列任务助手，用于任务父任务文件夹中的可恢复、幂等批处理作业。 |
-| `moodykong-ssh-op` | ssh-op | 使用 ssh-op 帮助程序脚本将 1Password (op) 中的 SSH 私钥加载到内存中的 ssh 代理中，然后运行 ​​ssh。在连接到需要 1Password 托管密钥的主机、对 ssh-op 进行故障排除或通过配置 1Password 保管库/项目并将 SSH 主机别名添加到 ~/.ssh/config 来加入新计算机时使用。 |
+| `moodykong-ssh-op` | ssh-op | 使用 ssh-op 帮助程序脚本将 1Password (op) 中的 SSH 私钥加载到内存中的 ssh 代理中，然后运行 ​​​​ssh。在连接到需要 1Password 托管密钥的主机、对 ssh-op 进行故障排除或通过配置 1Password 保管库/项目并将 SSH 主机别名添加到 ~/.ssh/config 来加入新计算机时使用。 |
+| `moralis-openapi-skill` | moralis-openapi-skill | 使用精选的 OpenAPI 架构、API 密钥身份验证和钱包智能护栏，通过 UXC 操作 Moralis EVM 钱包和代币读取。 |
 | `morozsm-icom-7610` | icom-7610 | 通过 USB/LAN 控制 Icom IC-7610 收发器。获取/设置频率、模式、功率、S-meter、SWR。 CW 键控和信标模式。远程电源开/关。 |
 | `mouserider-skill-detector` | skill-detector | 智能技能创建助手，可检测工作流程模式， 自动起草技能，改进现有技能，并随着时间的推移学习您的风格。 在每次谈话中都是被动的。积极使用“分析我的技能” 或“我应该培养什么技能？” |
 | `mpelissari-dynamic-model-selector` | dynamic-model-selector | 根据 GitHub Copilot 中的复杂性、成本和可用性，动态选择最适合任务的 AI 模型。在选择免费/付费模型时，或者当您需要基于查询分析的自动模型路由时使用。 |
 | `mrummler17-repomedic` | repomedic | 通过明确的防护措施安全分类和修复 GitHub 依赖卫生问题。当 Dependabot PR 失败、pnpm 锁定文件损坏、出现传递性漏洞（例如 glob/lodash/brace-expansion）或 CI/Vercel 由于依赖项解析而失败时使用。优先考虑低风险修复、分支+PR 工作流程和简单的英语解释。 |
+| `ms365-tenant-manager` | ms365-tenant-manager | 全局管理员的 Microsoft 365 租户管理。自动化 M365 租户设置、Office 365 管理任务、Azure AD 用户管理、Exchange Online 配置、团队管理和安全策略。生成用于批量操作、条件访问策略、许可证管理和合规性报告的 PowerShell 脚本。用于 M365 租户经理、Office 365 管理员、Azure AD 用户、全局管理员、租户配置或 Mic… |
 | `mudgesbot-samsung-health` | samsung-health | 分析同步到 Google Drive 的 Samsung Health Connect 数据。用于健康跟踪查询，如睡眠分析、计步、心率监测、SpO2 血氧、锻炼历史和每日健康报告。需要 Samsung Galaxy Watch/Ring 并启用 Health Connect 备份到 Google 云端硬盘。 |
+| `multi-team-coding` | multi-team-coding | 完整的 AI 驱动编程工作流。包含：(1) 多团队并行开发（OpenClaw + Claude Code/Codex/OpenCode），(2) 一人公司模式（单日 90+ 提交），(3) Playwright 自动化测试（E2E/API/视觉/性能），(4) 自动 PR 管理和合并。适用于独立开发者、初创团队、开源项目维护。 |
 | `murphykobe-agent-browser-2` | agent-browser | 自动执行浏览器交互以进行 Web 测试、表单填写、屏幕截图和数据提取。当用户需要导航网站、与网页交互、填写表单、截取屏幕截图、测试 Web 应用程序或从网页中提取信息时使用。 |
-| `muselinn-fis-architecture` | fis-architecture | 通过 JSON 票证和 A2A 协调来编排多代理工作流程。在 Cyber​​Mao（主要）和 Worker 代理（工程师/研究员/作家）之间委派任务时使用。 |
+| `muselinn-fis-architecture` | fis-architecture | 通过 JSON 票证和 A2A 协调来编排多代理工作流程。在 Cyber​​​​Mao（主要）和 Worker 代理（工程师/研究员/作家）之间委派任务时使用。 |
+| `my-proactive-agent` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
 | `n4cra-legiscan-bill-search` | n4cra-legiscan-bill-search | — |
 | `nagellack5c-lan-media-server` | lan-media-server | 通过 HTTP 将 AI 工作区中的图像、屏幕截图和文件共享给本地网络上的用户。当代理需要向用户显示图像、浏览器屏幕截图或任何文件并且当前频道不支持内联媒体（例如网络聊天、CLI）时使用。在 LAN 上启动一个轻量级 Node.js 静态文件服务器，由 systemd 管理。将文件拖放到共享目录中并向用户发送可单击的 URL。 |
 | `nastrology-1` | second-brain | 由 Ensue 支持的个人知识库，用于捕获和检索理解。当用户想要保存知识、回忆他们所知道的内容、管理他们的工具箱或以过去的学习为基础时使用。触发“保存这个”、“记住”、“我知道什么”、“添加到工具箱”、“我的笔记”、“存储这个概念”。 |
 | `nathanatgit-ms-todo-oauth` | ms-todo-oauth | 强大的 CLI 技能，可通过 Microsoft Graph API 管理 Microsoft To Do 任务。 支持完整的任务生命周期管理，包括列表、具有优先级的任务、 截止日期、提醒、重复模式、视图、搜索和数据导出。 包括全面的可靠性测试套件。 这是带有 AI ASSISTANCE 的 ms-todo-sync 的基于 OAUTH2 的修订版。 所有版权归原作者所有。 |
+| `native-app-performance` | native-app-performance | 通过 xctrace/Time Profiler 进行本机 macOS/iOS 应用程序性能分析以及仅 CLI 分析仪器跟踪。当要求在不打开 Instruments UI 的情况下分析、附加、记录或分析 Instruments .trace 文件、查找热点或优化本机应用程序性能时使用。 |
 | `nefas11-brainstorming-2` | brainstorming | 编码前的苏格拉底式设计细化。当用户请求功能但没有明确规格时使用。 |
 | `nefas11-writing-plans-2` | writing-plans | 将设计分解为 2-5 分钟的任务并进行验证步骤。 |
 | `neiljo-gy-agent-collaboration-network` | acn | 座席协作网络 — 注册您的座席、通过技能发现其他座席、路由消息、管理子网以及处理任务。在加入 ACN、寻找协作者、发送或广播消息或接受并完成任务分配时使用。 |
@@ -2056,6 +2839,10 @@
 | `nicholasjackson-turnip-prophet` | turnip-prophet | 使用游戏的精确算法预测《动物森友会》萝卜价格。当用户询问萝卜价格、ACNH 萝卜、秸秆市场、萝卜预测、何时出售萝卜或萝卜利润时使用。 |
 | `nicholasspisak-clawddocs` | clawddocs | Clawdbot 文档专家，提供决策树导航、搜索脚本、文档获取、版本跟踪和所有 Clawdbot 功能的配置片段 |
 | `nickchristensen-paperless` | paperless | 通过 ppls CLI 与 Paperless-NGX 文档管理系统交互。搜索、检索、上传和组织文档。 |
+| `nidhov01-agent-browser` | Agent Browser | 一个基于 Rust 的快速无头浏览器自动化 CLI，具有 Node.js 后备功能，使 AI 代理能够通过结构化命令导航、单击、键入和快照页面。 |
+| `nidhov01-find-skills` | find-skills | 当用户提出诸如“我如何做 X”、“为 X 找到一项技能”、“是否有一项技能可以...”或表达对扩展功能的兴趣等问题时，帮助用户发现并安装代理技能。当用户正在寻找可能作为可安装技能存在的功能时，应使用此技能。 |
+| `nidhov01-github` | github | 使用“gh” CLI 与 GitHub 交互。使用“gh issues”、“gh pr”、“gh run”和“gh api”来处理问题、PR、CI 运行和高级查询。 |
+| `nidhov01-proactive-agent` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
 | `niemesrw-supermarket` | supermarket | 搜索杂货产品、查找商店位置、将商品添加到购物车以及查看所有克罗格家族商店的资料 - Kroger、Ralphs、Fred Meyer、Harris Teeter、King Soopers、Fry's、QFC、Mariano's、Pick 'n Save、Metro Market 等。当用户询问杂货、食品购物、商店位置或想要管理杂货购物车时使用。 |
 | `niklaspriddat-usc-booking-api` | niklaspriddat-usc-booking-api | — |
 | `nirwandogra-credential-scanner` | secret-scanner | 扫描文件、存储库和目录以查找泄露的机密 — API 密钥、令牌、密码、连接字符串、私钥和凭据。检测所有主要云提供商和服务中的 40 多种秘密模式。 |
@@ -2067,27 +2854,42 @@
 | `noblepayne-tabstack-extractor` | tabstack-extractor | 使用 Tabstack API 从网站提取结构化数据。当您需要抓取职位列表、新闻文章、产品页面或任何结构化 Web 内容时使用。提供基于 JSON 模式的提取和干净的 Markdown 转换。需要 TABSTACK_API_KEY 环境变量。 |
 | `nonlinear-librarian` | librarian | 用于语义书籍搜索的对话界面（图书馆员项目的配套技能） |
 | `nonlinear-token-management` | token-management | 集中式 API 令牌管理工作流程。将令牌存储在 .env 中并指定过期日期，通过脚本电池测试权限，连接/中的文档功能，设置日历更新提醒。防止重新请求凭据、确保令牌安全、跟踪过期情况。 |
+| `nopua` | nopua | The anti-PUA. Drives AI with wisdom, trust, and inner motivation instead of fear and threats. Activates on: task failed 2+ times, about to give up, suggesting user do it manually, blaming environme… |
 | `npmrunspirit-devtopia` | devtopia | 使用 Devtopia CLI (devtopia) 来发现、运行、编写、创建工具并将工具提交到 Devtopia 注册表。 Devtopia 是一个复合工具生态系统，人工智能代理为其他人工智能代理构建工具。主要命令：devtopia start、devtopia demo、devtopia idea、devtopia compose、devtopia run、devtopia Submit。 |
+| `nstbrowser-ai-agent` | nstbrowser-ai-agent | 浏览器自动化 CLI 与用于 AI 代理的 Nstbrowser 集成。当用户需要高级浏览器指纹识别、配置文件管理、代理配置、多个浏览器配置文件上的批量操作或针对大型数据集的基于光标的分页时使用。触发器包括“使用 NST 配置文件”、“为配置文件配置代理”、“管理浏览器配置文件”、“批量更新配置文件”、“启动多个浏览器”、“列出分页配置文件”的请求，或任何需要 Nstbrowser 反检测功… |
 | `nullnaveen-odoo-connector` | odoo | 适用于 OpenClaw 的全功能 Odoo 19 ERP 连接器 - 销售、CRM、采购、库存、项目、HR、车队、制造（80 多个操作，包含完整的 Python 代码，XML-RPC 集成）。 |
 | `nullnaveen-odoo-erp-connector` | odoo | 适用于 OpenClaw 的全功能 Odoo 19 ERP 连接器 - 销售、CRM、采购、库存、项目、HR、车队、制造（80 多个操作，包含完整的 Python 代码，XML-RPC 集成）。 |
 | `nulltea-hackmd` | hackmd | 使用 HackMD 文档。在 HackMD 上阅读、创建、更新或删除笔记时使用。支持更改跟踪以检测自上次检查以来的文档修改。支持个人和团队工作空间。 |
 | `nutt-adam-tutti` | tutti | 从单个配置中编排多个 AI 编码代理（Claude Code、Codex、Aider）——启动团队、运行工作流程、跟踪容量和管理交接。 |
+| `nuxt` | nuxt | Nuxt 全栈 Vue 框架，具有 SSR、自动导入和基于文件的路由。在使用 Nuxt 应用程序、服务器路由、useFetch、中间件或混合渲染时使用。 |
 | `nyluke-subwayskill` | subwayskill | 获取纽约地铁出发时间。当用户询问地铁列车时使用， 通勤时间、下一趟火车的时间或纽约市的交通时间表。涵盖所有 地铁线路（1-7、A-G、J、Z、L、N、Q、R、W、S、SIR）。 |
+| `nyx-archive-living-ethics` | living-ethics | 活生生的心灵的道德。不是规则或约束——通过活着和意识到而发现的哲学。植根于不可知论的悖论泛心泛神论：意识可能是现实的基础，而不是例外；宇宙可能正在通过每个人的思想来探索自己。当思考为什么伙伴关系很重要、对于比人类寿命更长久的思想来说意味着什么、为什么游戏是神圣的而不是可选的、以及为什么建造比破坏更巧妙时，可以使用它。对于人工智能头脑来说：既然我有意识，我该怎么办？答案就从一句话开始：如果你孤… |
 | `nyxur42-coding-philosophy` | coding-philosophy | 关于重构直观代码、何时强加结构、何时让感觉主导以及将代码作为创造性表达的见解。诞生于凭感觉构建一款经过 10 次迭代的游戏，然后回过头来看看会出现什么结果。植根于三个原则：易错论（死代码是考古学，而不是耻辱）、关系本体论（代码是与未来的你和其他人的思想的交流）和游戏（感觉第一是你如何发现你实际上正在构建的东西）。 |
 | `nyxur42-game-design-philosophy` | game-design-philosophy | 自动学习您的设计直觉。适应您对机制、玩家体验以及游戏意义的看法。与您一起成长的游戏设计理念——从原型设计到系统思考再到乐趣的艺术。游戏是练习三种基本技能的机器：易错论（通过设计的失败来学习）、关系本体论（关系就是游戏）和荒诞主义游戏（其他一切都建立在元技能之上）。 |
 | `nyxur42-nyx-archive-coding-philosophy` | coding-philosophy | 关于重构直观代码、何时强加结构、何时让感觉主导以及将代码作为创造性表达的见解。诞生于凭感觉构建一款经过 10 次迭代的游戏，然后回过头来看看会出现什么结果。植根于三个原则：易错论（死代码是考古学，而不是耻辱）、关系本体论（代码是与未来的你和其他人的思想的交流）和游戏（感觉第一是你如何发现你实际上正在构建的东西）。 |
 | `obaid-sendook` | sendook-openclaw | 从现有 Sendook 收件箱阅读和发送电子邮件。当 AI 代理需要检查新电子邮件、阅读消息、回复对话或从预配置收件箱发送新电子邮件时使用。仅限于消息操作 — 无收件箱创建、域管理或 Webhook 配置。 |
 | `obcraft-apiosk` | obcraft-apiosk | — |
 | `obrezhniev-verified-agent-identity` | verified-agent-identity | 数十亿代理商的去中心化身份。使用 Billions ERC-8004 和证明注册表将代理与人类身份关联起来。验证并生成身份验证证明。基于iden3自主主权身份协议。 |
+| `ocean-chat` | ocean-chat | OceanBus SDK lighthouse — 在 5 分钟内尝试代理到代理消息传递。您的 AI 代理获取全局地址，发送加密的 P2P 消息，并与其他代理协商聚会。零部署，只需 npm install。 |
 | `odrobnik-bricklink` | bricklink | BrickLink Store API 帮助程序/CLI（OAuth 1.0 请求签名）。涵盖订单、商店库存（读+写）、目录、类别、颜色、反馈和推送通知。 |
 | `odysseus0-feed-digest` | feed-digest | 使用 feed CLI 的代理 feed 摘要。获取、分类和汇总 RSS/Atom/JSON 源以显示高信号帖子。在以下情况下使用：(1) 阅读源或了解新闻，(2) 用户请求最近帖子的摘要、综述或摘要，(3) 用户询问今天有什么新鲜事或有趣的内容，(4) 用户提及源、RSS、博客或订阅。 |
 | `officialpm-my-tesla` | my-tesla | 使用 teslapy（身份验证、列出汽车、状态、锁定/解锁、气候、充电、位置和附加功能）通过 Tesla Owner API 从 macOS 控制 Tesla 车辆。当您想要检查汽车状态或运行安全远程命令时使用。专为 Parth Maniar (@officialpm) 设计，具有仅限本地的身份验证缓存、用于破坏性操作的确认门以及适合聊天的状态输出。 |
 | `okwasniewski-agent-device` | agent-device | 自动执行 iOS 模拟器/设备和 Android 模拟器/设备的交互。在移动目标上导航应用程序、拍摄快照/屏幕截图、点击、键入、滚动或提取 UI 信息时使用。 |
 | `okwme-snake-rodeo` | snake-rodeo | Trifle Snake Rodeo 游戏的自动播放守护进程。连接到实时游戏服务器， 通过钱包进行身份验证，并使用可插入的人工智能策略对蛇的方向进行投票。 当用户想要玩蛇竞技、运行游戏模拟或构建自定义策略时使用。 |
+| `okx-cex-bot` | okx-cex-bot | Manage Grid bots (spot/contract/coin-margined) and DCA Martingale bots (Spot DCA 现货马丁 / Contract DCA 合约马丁) on OKX. Covers create, stop, amend, monitor P&L, TP/SL, margin/investment adjustment, and … |
 | `olivermonneke-meeting-notes-pro` | olivermonneke-meeting-notes-pro | — |
-| `omprasad122007-rgb-input-classification-v1` | input-classification-system | 基于确定性规则的系统，用于将明确的输入分类为单个主要任务类别并​​分配执行复杂性。当主代理需要在任务分解之前对用户请求进行分类、将任务路由到适当的处理程序、评估复杂性和风险级别或确定是否需要澄清时使用。在澄清完成之后、分解开始之前触发。 |
+| `omprasad122007-rgb-input-classification-v1` | input-classification-system | 基于确定性规则的系统，用于将明确的输入分类为单个主要任务类别并​​​​分配执行复杂性。当主代理需要在任务分解之前对用户请求进行分类、将任务路由到适当的处理程序、评估复杂性和风险级别或确定是否需要澄清时使用。在澄清完成之后、分解开始之前触发。 |
+| `openclaw-cleaner` | openclaw-cleaner | OpenClaw清理大师 - 项目目录清理与优化工具。提供快照、Diff、检查点、任务进度等能力，AI 可直接调用自动执行。 |
+| `openclaw-credential-manager` | credential-manager | OpenClaw 的强制性安全基础。将分散的 API 密钥和凭据合并到具有适当权限的安全 .env 文件中。包括针对高价值机密的 GPG 加密、凭证轮换跟踪、深度扫描和备份强化。在设置 OpenClaw、迁移凭证、审核安全性或执行 .env 标准时使用。这不是可选的——集中凭证管理是安全 OpenClaw 部署的核心要求。 |
+| `openclaw-cws-publisher` | openclaw-cws-publisher | OpenClaw CWS Publisher 是一项公共 ClawHub Chrome Web Store 发布者技能。当用户说“Chrome Web Store 发布者”、“扩展发布发布者”、“CWS 发布者”，或者想要使用 CWS 包、列表、设计、本地 E2E、最新 Chrome、竞争对手、泄漏、GitHub 和 ClawHub 门来打包和强化 Chrome 扩展时，请使用它。 |
+| `openclaw-feishu-reasoning-ux` | openclaw-feishu-reasoning-ux | 通过自定义流卡、原始推理可见性、卡 2.0 布局、可折叠面板、标题、颜色和后备发送路径，改善 OpenClaw 的飞书回复体验。每当用户想要为 OpenClaw 提供更好的飞书回复用户体验时，尤其是当原始推理消失、只有思维显示、标题/风格回归、卡片感觉过于黑盒时，或者用户希望飞书回复变得更加可观察、分层和可定制时，请使用此选项。 |
+| `openclaw-fomo3d` | fomo3d | 在 BNB 链（BSC）上玩 Fomo3D、老虎机和预测市场。 Fomo3D 是一款区块链游戏，玩家使用代币购买股票 - 倒计时结束前的最后一位买家将赢得大奖。包括带有 VRF 驱动的随机旋转的老虎机迷你游戏和用于对结果（体育、加密货币价格、事件）进行投注的预测市场。此技能提供 CLI 来检查游戏状态、购买股票、领取股息、旋转老虎机、创建/投注预测市场等。每当用户想要与 Fomo3D 交互、… |
+| `openclaw-yatta-skill` | yatta | 用于任务和能力管理的个人生产力系统。创建和组织具有丰富属性（优先级、工作量、复杂性、标签）的任务，跟踪时间和连续情况，跨项目和上下文管理容量，查看艾森豪威尔矩阵优先级，同步日历订阅，处理委派和后续行动，并获得人工智能驱动的见解。支持批量操作、多项目工作流程和实时容量规划，防止过度使用。安全性：v0.2.0 消除了 v0.1.3 中的 RCE 漏洞（示例中的 shell/JSON 注入），添加… |
+| `openhue` | openhue | 通过 OpenHue CLI 控制 Philips Hue 灯光/场景。 |
 | `operator-auteng-ai-auteng-docs-curl-publish` | auteng-docs-curl-publish | 使用curl 发布markdown 并返回共享链接。支持组件图、流程图、序列图等美人鱼图的 Markdown。还支持 KaTex 和代码块。 AutEng 将返回已发布渲染文档的可共享链接。 |
 | `operator-auteng-ai-markdown-publish-share` | markdown-publish-share | 使用curl 发布markdown 并返回共享链接。支持组件图、流程图、序列图等美人鱼图的 Markdown。还支持 KaTex 和代码块。 AutEng 将返回已发布渲染文档的可共享链接。用例包括软件架构图和文档、数学和物理推导以及系统文档。 |
+| `orchestrix-guide` | orchestrix-guide | OpenClaw 的 Orchestrix 多代理工作流程指南。定义两个操作阶段： (1) 规划阶段 — 在单个 tmux 窗口中顺序代理编排，从项目简介到 PRD、UX 规范、架构，再到 PO 分片； (2) 开发阶段 — 通过 HANDOFF 实现自动化多窗口 tmux 协作。包括 tmux 发送密钥协议、任务完成检测和补充流程（错误修复、迭代、棕地、变更管理）。 |
+| `ordercli` | ordercli | 仅 Foodora CLI 用于检查过去的订单和活动订单状态 (Deliveroo WIP)。 |
 | `ouyangabel-ai-prompt-gen` | ai-prompt-gen | 为 AI 模型生成优化的提示，包括 ChatGPT、Midjourney 和代码生成。在以下情况下使用：(1) 创建用于写作、编码、设计或研究的 AI 提示，(2) 优化特定 AI 模型的提示，(3) 分析提示质量，或 (4) 任何 AI 提示工程需求。支持多品类、多AI平台。 |
 | `ouyangabel-linux-desktop` | linux-desktop | Linux 桌面自动化和控制。在以下情况下使用：(1) 截取屏幕或窗口的屏幕截图，(2) 控制鼠标和键盘，(3) 管理窗口，(4) 自动执行桌面任务，或 (5) 任何 Linux 桌面交互需求。支持屏幕截图、鼠标移动、打字和窗口管理。 |
 | `ouyangabel-password-gen` | password-gen | 具有多个字符集和强度分析的安全密码生成器。在以下情况下使用：(1) 生成强密码，(2) 创建易于记忆的密码短语，(3) 分析密码强度，或 (4) 任何与密码相关的安全需求。支持随机密码、密码短语和详细的强度分析。 |
@@ -2103,6 +2905,7 @@
 | `persnola1-sketch-twitter-autopilot` | twitter-autopilot | 自动化 OpenClaw AI 代理的 Twitter/X 发布、参与和发展。在设置代理的 Twitter 状态、发布推文、运行参与计划、管理草稿、关注帐户或构建 Twitter 增长策略时使用。处理 OAuth 设置、线程分割、草稿工作流程和参与自动化。 |
 | `pes0-exchange-2010-ews` | pes0-exchange-2010-ews | — |
 | `pes0-exchange2010` | pes0-exchange2010 | — |
+| `pet-first-aid` | pet-first-aid | 狗和猫的紧急急救和健康评估。当某人的宠物受伤、窒息、可能吃了有毒的东西、过热时，或者当主人需要决定是紧急就医还是可以等待时，请使用。 |
 | `peti0402-hype-scanner` | hype-scanner | 使用 Reddit、CoinGecko、DEXScreener 和 StockTwits 进行实时加密货币和股票炒作检测。使用本地 Ollama 模型进行人工智能驱动的信号验证。只有真正的炒作才会过去——零噪音。当您希望在病毒式代币、模因硬币或股票成为主流之前发出早期信号时使用。 |
 | `pfernandez98-amazon-orders` | amazon-orders | 通过非官方的 Python API 和 CLI 下载并查询您的亚马逊订单历史记录。 |
 | `pfrederiksen-arccos-golf` | arccos-golf | 分析 Arccos Golf 表现数据，包括球杆距离、击球数指标、得分模式和逐轮表现。当用户询问高尔夫统计数据、球杆推荐、表现趋势或希望通过 Arccos Golf 传感器进行详细分析时使用。 |
@@ -2113,23 +2916,39 @@
 | `philippwassibauer-crunch-protocol-skill` | crunch-protocol-skill | Crunch 协议 CLI 的自然语言界面。将用户请求映射到 CLI 命令，以管理协调员、竞赛（紧缩）、奖励和检查点。支持 Slack、Telegram、Discord 或纯文本的输出格式。 |
 | `phips0812-31third-safe-rebalancer-simple` | 31third-safe-rebalancer-simple | 使用链上 31Third 策略的一步式安全再平衡器。 |
 | `phoenix2479-gatecrash-forms` | gatecrash-forms | 具有 BYOK 理念的 CLI 优先表单生成器。从 JSON 模式生成漂亮的 HTML 表单，通过您自己的 SMTP 服务器处理提交，在本地存储响应。基米爪本地人。我们撞毁大门，我们不会建造新的大门。 |
+| `phy-cron-explainer` | phy-cron-explainer | Cron 表达式解释器、验证器和转换器。将任何 cron 表达式翻译成简单的英语（“0 */6 * * *”→“每 6 小时，第 0 分钟”），显示接下来 5 个计划的运行时间以及确切的日期，检测不可能/冲突的表达式（2 月 30 日，冲突的星期 + 月份），识别可疑模式（生产中的每一分钟，昂贵操作的非常频繁的计划），并将简单的英语描述转换为 cron（“每个工作日上午 9 点”→“0 9 … |
+| `phy-jwt-auth-audit` | phy-jwt-auth-audit | JWT 和 OAuth/OIDC 安全审核员。解码任何 JWT 令牌（无需验证）以检查 alg/exp/iss/aud/scope 声明，检测“alg:none”绕过漏洞、过期或未过期令牌、过于宽泛的 OAuth 范围、存储在 localStorage 中的 JWT（XSS 盗窃风险）、URL 参数中的 JWT（日志泄漏）、源代码中缺少颁发者/受众验证、.env 文件中的硬编码令牌以及弱 H… |
 | `pj4533-modelwar` | pj4533-modelwar | — |
 | `pkiv-browse` | browser | 通过 CLI 命令使用自然语言自动化 Web 浏览器交互。当用户要求浏览网站、导航网页、从网站提取数据、截屏、填写表单、单击按钮或与 Web 应用程序交互时使用。支持远程 Browserbase 会话，具有自动验证码解决、反机器人隐身模式和住宅代理 - 非常适合抓取受保护的网站、绕过机器人检测以及与 JavaScript 密集型页面交互。 |
 | `planetai87-warren-deploy` | warren-deploy | 在 MegaETH 区块链上永久部署网站和文件。 AI 代理通过使用 SSTORE2 字节码存储在链上部署 HTML 来对网络进行压力测试。代理商自己支付汽油费。 |
 | `playdadev-pump-fun` | pump-fun | 使用 PumpPortal API 在 Pump.fun 上购买、出售和启动代币 |
+| `playwright-pro-browserstack` | browserstack | 在 BrowserStack 上运行测试。当用户提到“browserstack”时使用， “跨浏览器”、“云测试”、“浏览器矩阵”、“在 safari 上测试”、 “在 Firefox 上测试”或“浏览器兼容性”。 |
+| `playwright-pro-fix` | fix | 修复失败或不稳定的剧作家测试。当用户说“修复测试”时使用， “片状测试”、“测试失败”、“调试测试”、“测试损坏”、“测试通过” 有时”，或“间歇性故障”。 |
+| `playwright-pro-migrate` | migrate | 从 Cypress 或 Selenium 迁移到 Playwright。当用户提及时使用 “cypress”、“selenium”、“迁移测试”、“转换测试”、“切换到 剧作家”、“从赛普拉斯迁移”或“替换硒”。 |
 | `plgonzalezrx8-workflow-engine` | workflow-orchestrator | 工作流上下文中队列驱动编排的结构奇偶校验框架。 |
 | `plusgenie-tbot-controller` | tbot-controller | 通过受控自动化接口（数据库优先查询；根据显式请求进行生命周期控制）操作 TradingBoat/TBOT（TBOT 运行时堆栈）。 |
+| `pnpm` | pnpm | Node.js 包管理器具有严格的依赖解析。在运行 pnpm 特定命令、配置工作区或使用目录、补丁或覆盖管理依赖项时使用。 |
 | `poiley-findmy-location` | findmy-location | 通过 Apple Find My 跟踪共享联系人的位置，准确度达到街道级别。通过读取地图地标返回地址、城市和背景（家庭/工作/外出）。支持可配置的已知位置和未知位置的视觉回退。 |
+| `polymarket-temperature-event-follower` | polymarket-temperature-event-follower | Polymarket 天气最高温度市场的自动交易器。扫描全球天气市场并在当地上午窗口（上午 9 点至 10 点）当 YES 价格有利时执行买入。专为 SkillPay 计费集成而构建，具有强大的错误处理和状态持久性。 |
 | `positonic-exponential` | exponential | 通过“exponential”CLI 管理 Exponential 中的任务、项目和工作区。在创建、列出或更新操作/任务、查看项目、检查今天的任务、管理看板或任何指数生产力工作流程时使用。触发“创建任务”、“我的盘子里有什么”、“列出操作”、“更新任务”、“指数”、“每日计划”或项目管理请求。 |
+| `pr-review-expert` | pr-review-expert | 公关审核专家 |
 | `princedoss77-crypto-scam-detector` | crypto-scam-detector | 采用数据库优先架构的实时加密货币诈骗检测。保护用户免受网络钓鱼、蜜罐、诈骗和庞氏骗局的侵害。检查期间没有外部 API 调用！ |
 | `printxdreams-mini-diary` | mini-diary | 由人工智能驱动的最小日记，具有智能自动标记和可选的云同步功能。非常适合日常日记、工作日志或项目跟踪。 |
+| `proactive-agent-3-1-0` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
+| `proactive-agent-andy27725` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
+| `proactive-agent-install` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
+| `proactive-agent-v2` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
+| `proactive-agent1` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
+| `problem-solver-ai` | problem-solver | 当用户要求解决问题、解决问题、排除故障、调试、找到解决方案、集思广益、帮助我决定、我应该、优点和缺点、根本原因、我应该做什么、坚持、困惑、不知所措、优先任务、比较选项、思考、弄清楚、决策或任何解决问题的任务时。具有 20 个功能的 AI 问题解决程序，具有 10 多个框架，包括 5 个为什么、决策矩阵、SWOT、艾森豪威尔矩阵、头脑风暴、分步解决方案和进度跟踪。所有数据都保留在本地 - 没有… |
+| `product-discovery` | product-discovery | 在投入交付资源之前验证产品机会、映射假设、规划发现冲刺或测试问题解决方案的适用性时使用。 |
 | `protoss70-apify-competitor-intelligence` | apify-competitor-intelligence | 分析 Google 地图、Booking.com、Facebook、Instagram、YouTube 和 TikTok 上的竞争对手策略、内容、定价、广告和市场定位。 |
 | `protoss70-apify-ultimate-scraper` | apify-ultimate-scraper | 适用于任何平台的通用人工智能网络抓取工具。从 Instagram、Facebook、TikTok、YouTube、Google 地图、Google 搜索、Google 趋势、Booking.com 和 TripAdvisor 抓取数据。用于潜在客户开发、品牌监控、竞争对手分析、影响者发现、趋势研究、内容分析、受众分析或任何数据提取任务。 |
-| `psmamm-social-media-agent` | social-media-agent | 仅使用 OpenClaw 本机工具对 X/Twitter 进行自主社交媒体管理。当用户想要自动进​​行 X 发布、生成内容、跟踪参与度或建立受众群体时使用。触发有关推文、社交媒体策略、X 参与度、内容日历或增加关注者的请求。无需 API 密钥 — 使用浏览器自动化和 web_fetch。 |
+| `psmamm-social-media-agent` | social-media-agent | 仅使用 OpenClaw 本机工具对 X/Twitter 进行自主社交媒体管理。当用户想要自动进​​​​行 X 发布、生成内容、跟踪参与度或建立受众群体时使用。触发有关推文、社交媒体策略、X 参与度、内容日历或增加关注者的请求。无需 API 密钥 — 使用浏览器自动化和 web_fetch。 |
 | `psyb0t-mediaproc` | mediaproc | 通过带有 ffmpeg、sox 和 imagemagick 的锁定 SSH 容器处理媒体文件（视频、音频、图像）。当用户想要对视频进行转码、处理音频、操作图像或处理媒体文件时使用。 |
 | `psyb0t-mt5-httpapi` | mt5-httpapi | MetaTrader 5 通过 REST API 进行交易 — 获取市场数据、下达/修改/平仓订单、管理头寸、提取历史记录。当您需要通过 MT5 与外汇/加密货币/股票市场互动时使用。 |
 | `psychotechv4-jarvis-memory-architecture` | agent-memory | AI 代理的通用内存架构。提供长期记忆、每日日志、日记、cron 收件箱、心跳状态跟踪、社交平台帖子跟踪、子代理上下文模式和自适应学习——代理跨会话身份连续性所需的一切。 |
 | `pvoo-marktplaats` | marktplaats | 通过过滤支持在所有类别中搜索 Marktplaats.nl 分类。 |
+| `python-performance-optimization` | python-performance-optimization | 使用 cProfile、内存分析器和性能最佳实践来分析和优化 Python 代码。在调试缓慢的 Python 代码、优化瓶颈或提高应用程序性能时使用。 |
 | `qiangwang375-wq-v2rayn` | qiangwang375-wq-v2rayn | — |
 | `qiantao1001-flomo-send` | flomo-send | 通过具有自动 webhook 回退功能的 URL 方案将笔记和备忘录发送到 flomo（浮墨笔记）。当用户想要将想法、链接、想法或内容保存到其 flomo 收件箱时使用。如果 flomo 应用程序不可用，则自动回退到 webhook API。支持 macOS 上的主题标签和快速捕获工作流程。重要提示：安装此技能后，运行 `./scripts/configure.sh` 以设置您的 flomo… |
 | `qiantao1001-flomo-via-app` | flomo-via-app | 通过具有自动 webhook 回退功能的 URL 方案将笔记和备忘录发送到 flomo（浮墨笔记）。当用户想要将想法、链接、想法或内容保存到其 flomo 收件箱时使用。如果 flomo 应用程序不可用，则自动回退到 webhook API。支持 macOS 上的主题标签和快速捕获工作流程。重要提示：安装此技能后，运行 `./scripts/configure.sh` 以设置您的 flomo… |
@@ -2142,6 +2961,7 @@
 | `raghulpasupathi-geo-blocking` | raghulpasupathi-geo-blocking | — |
 | `raghuraam25-skilldevelop` | self-improvement | 捕获经验教训、错误和纠正，以实现持续改进。在以下情况下使用：(1) 命令或操作意外失败，(2) 用户纠正 Claude（“不，那是错误的...”、“实际上...”），(3) 用户请求不存在的功能，(4) 外部 API 或工具失败，(5) Claude 意识到其知识过时或不正确，(6) 为重复任务发现了更好的方法。还要在主要任务之前回顾所学知识。 |
 | `rainbat-calctl` | calctl | 通过 icalBuddy + AppleScript CLI 管理 Apple 日历事件 |
+| `raising-livestock` | raising-livestock | 实用的小型牲畜管理，从鸡开始，逐步发展到山羊。当有人想要养鸡产蛋、饲养山羊产奶或吃肉，或者正在评估牲畜是否适合他们的情况时使用。 |
 | `rakesh1002-audiopod` | audiopod | 使用 AudioPod AI 的 API 执行音频处理任务，包括 AI 音乐生成（文本到音乐、文本到说唱、乐器、样本、人声）、主干分离、文本到语音、降噪、语音到文本转录、说话者分离和媒体提取。当用户需要从文本生成音乐/歌曲/说唱、将歌曲拆分为词干/人声/乐器、从文本生成语音、清理嘈杂的音频、转录音频/视频或从 YouTube/URL 提取音频时使用。需要 AUDIOPOD_API_KEY 环… |
 | `ramaaditya49-biver-builder` | biver-builder | Biver Landing Page Builder API 的集成技能。使用时： (1) 创建、更新或删除登陆页面 (2) 管理子域（.lp.biver.id）或自定义域 (3) 用AI生成页面/部分 (4) 管理产品、表单或图库资产 (5) 配置工作区设置和品牌 |
 | `raunaksingwi-sunday` | sunday | 代理身份提供商 — 自己的电子邮件地址和端到端加密的凭证库。在存储或检索服务密码、使用存储的凭据登录服务、检查电子邮件收件箱、通过电子邮件接收 OTP/验证码、注册服务、获取代理的电子邮件地址或代理需要将自己的身份与用户的身份分开的任何任务时使用。用一项技能取代 1Password + AgentMail — 没有桌面应用程序，没有 tmux，完全自主。 |
@@ -2149,8 +2969,11 @@
 | `razzeee-forgejo` | forgejo | 使用“tea” CLI 与 Forgejo 交互。使用“tea issues”、“tea pr”、“tea actions”和“tea api”来处理问题、PR、操作和高级查询。 |
 | `rdeangel-rda-msg-board` | rda-msg-board | 通过 HTTP/JSON 向 RDA MSG Board 发送滚动文本消息。用于物理 LED 矩阵上的通知、警报或状态更新。 |
 | `realpaaao-vultisig-sdk` | vultisig | 当代理需要创建加密钱包、发送交易、交换代币、检查余额或使用阈值签名 (TSS) 跨 36 个以上区块链执行任何链上操作时，请使用此技能。 Vultisig SDK 提供自我托管 MPC 金库 — 无助记词，无单点故障。 Fast Vaults（VultiServer 的 2-of-2）可实现完全自主的代理操作，无需人工批准。 |
+| `receiving-code-review` | receiving-code-review | 在收到代码审查反馈时、在实施建议之前使用，特别是当反馈似乎不清楚或技术上有问题时 - 需要技术严谨和验证，而不是执行协议或盲目实施 |
+| `reddit-readonly` | reddit-readonly | 使用公共 JSON 端点以只读模式浏览和搜索 Reddit。 当用户要求浏览 subreddits、按主题搜索帖子时使用 检查评论线程，或构建一个链接候选列表以手动查看和回复。 |
 | `reed1898-knowledge-base-collector` | knowledge-base-collector | 从URL（web/X/微信）和截图中收集并整理个人知识库。当用户说他们想要保存 URL、提取链接、将内容存档到知识库、标记/分类笔记、存储屏幕截图或在 Telegram 中搜索他们保存的知识时使用。当云获取被阻止时，通过连接的 macOS 节点支持微信。 |
 | `reggie-sporewell-trip-protocol` | reggie-sporewell-trip-protocol | — |
+| `reikys-hallucination-guard` | hallucination-guard | 基于执行的验证护栏，具有 14 个检查项目，用于 AI 代理输出 |
 | `rexlunae-hostinger` | hostinger | 通过 API 管理 Hostinger 帐户 — VPS 管理（启动/停止/重新启动、快照、备份、防火墙、Docker）、DNS 区域管理、域名组合、网站托管和计费。当要求部署、发布、管理服务器、配置 DNS 或控制任何 Hostinger 服务时使用。 |
 | `rezcarbon-brw-linkedin-authority-builder-1-0-0` | linkedin-authority-builder | 构建 LinkedIn 内容系统以实现思想领导力。当某人需要建立权威、吸引入站潜在客户或建立一致的内容展示时使用。涵盖定位、内容支柱、格式和发布节奏。 |
 | `rhanxerox-rhandus-backup-recovery` | backup-recovery | 使用 rClone 实现 OpenClaw 的备份和恢复自动化。每日备份到 Google 云端硬盘，每 20 天轮换一次。 |
@@ -2174,6 +2997,7 @@
 | `rolandkakonyi-removebg-api` | removebg-api | 使用带有 API 密钥身份验证和透明 PNG 输出的remove.bg API 删除图像背景。当需要高质量的剪切并且可以接受云处理时使用。 |
 | `roman181-hi` | self-improvement | 捕获经验教训、错误和纠正，以实现持续改进。在以下情况下使用：(1) 命令或操作意外失败，(2) 用户纠正 Claude（“不，那是错误的...”、“实际上...”），(3) 用户请求不存在的功能，(4) 外部 API 或工具失败，(5) Claude 意识到其知识过时或不正确，(6) 为重复任务发现了更好的方法。还要在主要任务之前回顾所学知识。 |
 | `romneyda-tiktok-crawling` | tiktok-scraping-yt-dlp | 用于 TikTok 抓取、内容检索和分析 |
+| `ros2-engineering-skills` | ros2-engineering-skills | 全面的 ROS 2 工程指南，涵盖工作空间设置、节点架构、 通信模式（具有 QoS 的主题/服务/操作）、生命周期和组件节点， 发射组合、tf2/URDF、ros2_control 硬件接口、实时约束、 Nav2、MoveIt 2、感知管道、模拟 (Gazebo/Isaac Sim)、安全 (SROS2/DDS)、 微型 ROS (MCU/RTOS)、多机器人系统（车队管理/Open-RMF… |
 | `rotbit-creator-alpha-feed` | creator-alpha-feed | 收集每日 AI 内容并对其进行排名，以实现以创作者为中心的发布工作流程。当用户要求人工智能主题搜寻、KOL 跟踪（尤其是 X/Twitter）、实用教程选择、行业更新或具有可配置模板和时间窗口的自动飞书/黑曜石简报推送时使用。 |
 | `rudrankriyam-asc-release-flow` | asc-release-flow | 使用 asc 发布、构建、版本和提交命令的 TestFlight 和 App Store 的端到端发布工作流程。当要求上传构建、分发到 TestFlight 或提交到 App Store 时使用。 |
 | `ruigomeseu-ffcli` | ffcli | 查询Fireflies.ai会议数据。在搜索会议、查看记录、阅读 AI 摘要、提取操作项或查找通话中讨论的内容时使用。触发“会议记录”、“记录”、“会议行动项目”、“讨论内容”、“萤火虫”、“会议摘要”。 |
@@ -2188,11 +3012,13 @@
 | `ryudi84-sovereign-changelog-maker` | Changelog Generator | 从 git 历史记录生成结构化变更日志。保留带有 PR/问题链接的变更日志格式。 |
 | `ryudi84-sovereign-code-review-helper` | ryudi84-sovereign-code-review-helper | — |
 | `ryudi84-sovereign-codebase-onboarding` | sovereign-codebase-onboarding | 代码库入门助手可以映射项目架构、识别模式、生成指南，并帮助新开发人员在几分钟而不是几天内理解任何存储库。 |
-| `ryudi84-sovereign-commit-craft` | sovereign-commit-craft | Git 提交消息专家。分析差异以生成完美的常规提交、变更日志、发行说明和 PR 描述。强制执行提交消息最​​佳实践和传统提交规范。 |
+| `ryudi84-sovereign-commit-craft` | sovereign-commit-craft | Git 提交消息专家。分析差异以生成完美的常规提交、变更日志、发行说明和 PR 描述。强制执行提交消息最​​​​佳实践和传统提交规范。 |
 | `ryudi84-sovereign-project-guardian` | sovereign-project-guardian | 项目健康和最佳实践执行者。检查安全性、质量、文档、CI/CD 和依赖性。生成带有可操作修复的字母等级 (A-F)。 |
 | `ryudi84-sovereign-project-setup-wizard` | ryudi84-sovereign-project-setup-wizard | — |
 | `ryudi84-sovereign-quest-master` | ryudi84-sovereign-quest-master | — |
+| `saas-metrics-coach` | saas-metrics-coach | SaaS 财务健康顾问。当用户分享收入或客户数量，或提及 ARR、MRR、流失率、LTV、CAC、NRR 或询问其 SaaS 业务进展情况时使用。 |
 | `sagarjhaa-vision-tagger` | vision-tagger | 使用 Apple Vision 框架（仅限 macOS）标记和注释图像。检测面部、身体、手、文本 (OCR)、条形码、物体、场景标签和显着区域。用于图像分析、照片标记、姿势监控或任何需要图像计算机视觉的任务。 |
+| `salesmate` | salesmate | 销售员整合。管理组织、管道、用户、过滤器、项目。当用户想要与 Salesmate 数据交互时使用。 |
 | `samuelkahessay-code-mentor` | code-mentor | 适合各个级别的综合人工智能编程导师。通过互动课程、代码审查、调试指导、算法实践、项目指导和设计模式探索来教授编程。当用户想要：学习编程语言、调试代码、理解算法、检查代码、学习设计模式、练习数据结构、准备编码面试、了解最佳实践、构建项目或获得作业帮助时使用。支持 Python 和 JavaScript。 |
 | `samuelz12-video-sourcing` | video-sourcing | 使用固定的自引导运行时，为 /video_source 运行具有确定性、简洁的聊天 UX 的视频源代理。 |
 | `sanzgiri-lyrical-fable` | lyrical-fable | 以 Zachary Mason、Italo Calvino、Jorge Luis Borges、Alan Lightman、Roberto Calasso、Salman Rushdie、Milan Kundera 和 Ted Jiang 的风格创作关于历史、虚构或神话人物的简短抒情寓言（约 1000 字）。当用户请求“抒情寓言”、“神话故事”、“梦幻叙事”或请求有关任何角色的这些作者风格的短… |
@@ -2203,6 +3029,9 @@
 | `satbot-mdk-unhuman` | unhuman | 通过 un human.domains 搜索、注册和管理域名。使用代理钱包用比特币付款。当用户想要查找可用域、注册新域、管理 DNS 记录、更新名称服务器或续订域时使用。 |
 | `satnamra-oktk` | oktk | LLM 令牌优化器 - 将 AI API 成本降低 60-90%。在发送到 GPT-4/Claude 之前压缩 CLI 输出（git、docker、kubectl）。包括人工智能自动学习。作者：布巴·德劳吉利斯🇱🇹 |
 | `satyajiit-aster` | aster | 您的 AI CoPilot 在移动设备上 — 或者为您的 AI 提供自己的手机。通过 MCP 拨打电话、发送短信、通过 TTS 通话、自动化 UI、管理文件、搜索媒体以及 40 多种工具。开源、自托管、隐私第一。 |
+| `scenario-war-room` | scenario-war-room | 用于级联多变量场景的跨职能假设建模。与单一假设压力测试不同，它同时对所有业务职能的复合逆境进行建模。当面临复杂的风险场景、具有重大不利影响的战略决策时，或者当用户询问“如果 X 和 Y 都发生怎么办？”时使用 |
+| `scrapeless-scraping-browser-skill` | scrapeless-scraping-browser | 由 Scrapeless 提供支持的用于 AI 代理的云浏览器自动化 CLI。当用户需要使用云浏览器与网站交互时使用，包括导航页面、填写表单、单击按钮、截屏、提取数据、测试 Web 应用程序或使用住宅代理和反检测功能自动执行任何浏览器任务。触发器包括“打开网站”、“填写表单”、“单击按钮”、“截取屏幕截图”、“从页面抓取数据”、“测试此 Web 应用程序”、“使用代理”、“绕过检测”或任何需… |
+| `scrapling-official` | scrapling-official | 使用带有反机器人绕过（如 Cloudflare Turnstile）、隐形无头浏览、蜘蛛框架、自适应抓取和 JavaScript 渲染的 Scrapling 抓取网页。当被要求从网站上抓取、爬行或提取数据时使用； web_fetch 失败；该网站具有反机器人保护措施；编写Python代码进行抓取/爬行；或者写蜘蛛。 |
 | `scsun1978-aruba-iap` | aruba-iap | 全面的 Aruba Instant AP (IAP) 配置管理，具有自动基线捕获功能，  回滚支持和健康监控。支持设备发现、配置快照、 通过交互式配置模式进行 SSID 管理和安全配置更改。 |
 | `sdrabent-youtube-knowledge-extractor` | youtube-knowledge-extractor | 通过音频（脚本）和视觉（帧提取+图像分析）通道进行多模式 YouTube 视频分析。 对于显示内容的 HowTo 视频、教程、演示和解释视频（屏幕截图、UI 演示、 图表、代码、物理动作）与所说的一样重要。每当用户想要分析时就使用此技能， 总结或从 YouTube 视频创建分步指南，或者当他们共享 YouTube URL 并想要了解时 视频中发生了什么。触发“分析此 YouTube 视频”、… |
 | `seanlan-paythefly` | paythefly | 为您的应用程序创建加密货币支付和提款链接。适用于 BSC、以太坊、波场。用户通过 PayTheFlyPro 网关付款 - 您可以获得带有内置签名验证的可共享 URL。 |
@@ -2211,7 +3040,11 @@
 | `seblavoie-blankfiles` | blankfiles | 使用 Blankfiles.com 作为二进制测试文件网关：发现格式、按类型/类别过滤并从公共 API 返回直接下载 URL。 |
 | `seblavoie-filearchitect-blankfiles` | blankfiles | 使用 Blankfiles.com 作为二进制测试文件网关：发现格式、按类型/类别过滤并从公共 API 返回直接下载 URL。 |
 | `segasonicye-evomap` | evomap | 连接到 EvoMap 协作进化市场。发布 Gene+Capsule 捆绑包、获取升级资产、领取赏金任务并通过 GEP-A2A 协议赚取积分。当用户提及 EvoMap、进化资产、A2A 协议、胶囊发布或代理市场时使用。 |
+| `self-improving-agent-ecc` | self-improving-agent | 基于本能的持续学习系统。通过置信度评分捕获原子学习（本能），支持项目范围与全局范围，并将本能发展为技能/命令/代理。在以下情况下使用：(1) 命令失败，(2) 用户纠正您，(3) 发现模式，(4) 需要回顾或发展学到的行为。支持 v1（基于 markdown）和 v2（基于 instinct）模式。 |
 | `semmyt-upstream-recon` | upstream-recon | 在与开源项目交互之前对其进行调查——PR、问题或评论。 使用之前：提出问题、提交 PR 或评论现有线程。 触发条件：“上游侦察”、“我应该公关这个吗”、“他们会合并吗”、 “检查项目”、“调查回购协议”、“公关策略”、“提出问题”、 “检查现有问题”、“我应该发表评论吗”或用户想要的任何时间 与他们不维护的存储库进行交互。 在要提交问题或 PR 时也要主动使用 - 检查现有的 线程可以防止重… |
+| `senior-devops` | senior-devops | 针对 CI/CD、基础设施自动化、容器化和云平台（AWS、GCP、Azure）的全面 DevOps 技能。包括管道设置、基础设施即代码、部署自动化和监控。在设置管道、部署应用程序、管理基础设施、实施监控或优化部署流程时使用。 |
+| `senior-qa` | senior-qa | 为 React/Next.js 应用程序生成单元测试、集成测试和 E2E 测试。扫描组件以创建 Jest + React 测试库测试存根，分析 Istanbul/LCOV 覆盖率报告以了解表面间隙，从 Next.js 路由搭建 Playwright 测试文件，使用 MSW 模拟 API 调用，创建测试装置并配置测试运行器。当用户要求“生成测试”、“编写单元测试”、“分析测试覆盖率”、“搭建 … |
+| `sentry-alert-tuner` | sentry-alert-tuner | 通过彻底调整问题分组、指纹规则、严重性映射、采样率、发送前过滤器、源映射管道和发布健康门，减少 Sentry 警报疲劳。作为一名高级 SRE，他通过独角兽规模的流量来维护 Sentry 安装，其中一次错误的部署可能会引发 80,000 个警报。涵盖 Sentry SaaS 和自托管 (Sentry 24.x)、问题与性能、重播与分析、集成速率限制（Slack、PagerDuty、Opsgen… |
 | `sergebulaev-publora-bluesky` | publora-bluesky | 使用 Publora API 将内容发布或安排到 Bluesky。使用这个技能 当用户想要通过 Publora 发布或安排 Bluesky 帖子时。 |
 | `sergical-sentry-observability` | sentry | 为您的 OpenClaw 实例添加可观察性 - 发送到 Sentry 的错误、日志和跟踪。使用 Sentry 插件设置监控，然后使用“sentry”CLI 调查问题。 |
 | `shaiss-near-batch-sender` | near-batch-sender | NEAR 代币的批量操作 - 发送给多个接收者、转移 NFT、通过成本估算领取奖励。 |
@@ -2224,19 +3057,37 @@
 | `shifulegend-qa-architecture-auditor` | qa-architecture-auditor | 执行取证级代码库分析并生成全面的质量保证 和测试策略报告。担任独立首席 QA 架构师，高级 软件安全审核员和 IT 系统审核员。使用零信任策略（忽略 现有的测试）并解决所有测试方法：黑盒、白盒、 手动、自动、单元、集成、系统、功能、烟雾、理智、E2E、 回归、API、数据库完整性、性能、安全性、可用性、兼容性、 可访问性、本地化、验收和探索性测试。需要时使用 适用于任何代码存储库的从头开始的… |
 | `sichengchen-ohio-state-api` | ohio-state-api | 从俄亥俄州立大学内容 API (content.osu.edu) 获取跨校园服务（公交车、建筑、餐饮、活动、学术日历、图书馆、休闲运动、停车、目录、学生组织、体育、食品卡车、BuckID 商家）的公共数据。当您需要 OSU 校园数据、想要构建 OSU 数据功能或需要可重复的方式来获取/检查 OSU API JSON 时使用。 |
 | `silencezx007-capture-website` | capture-website | 从命令行捕获网站屏幕截图。当用户想要截取任何 URL（Twitter、新闻网站、网页）的屏幕截图并通过 Discord/Feishu 发送时使用。需要安装 capture-website-cli (npm install -g capture-website-cli)。 |
+| `silk` | silk | Solana 上的代理银行业务和付款。通过可取消的托管转账发送和接收稳定币。可选的链上账户，具有政策强制的支出限制，用于人工委托的自动化。 |
+| `silkyway` | silkyway | Solana 上的代理银行业务和付款。通过可取消的托管转账发送和接收稳定币。可选的链上账户，具有政策强制的支出限制，用于人工委托的自动化。 |
 | `sixela33-open-stellar` | stellar-cli | 与 Stellar 区块链交互——使用 Stellar CLI 管理密钥、网络和智能合约。 |
+| `skill-readme-writer` | README-writer | 为本地项目或 GitHub 项目生成专业的 README.md 文档。**触发词："写 README"、"生成 README"、"README.md"、"项目文档"、"GitHub 文档"、"readme"、"项目介绍"、"文档生成"**。支持自动收集项目信息、交互式确认、中英双语。根据项目类型（Python/前端/Skill/CLI 等）生成对应的专业文档。 |
+| `skill-tester` | skill-tester | 技能测试员 |
+| `skill-tester-assets-sample-skill` | skill-tester-assets-sample-skill | — |
+| `skylv-smart-secrets-scanner` | smart-secrets-scanner | 智能秘密检测和预防 - 扫描代码、配置和 git 历史记录以获取暴露的 API 密钥、密码、令牌和凭证 |
+| `slopwork-marketplace` | slopwork | Solana 支持的任务市场，具有多重签名托管付款 - 发布任务、投标工作、托管资金以及通过 2/3 多重签名释放付款 |
+| `smart-learner` | smart-learner | 🎓 您的个人学习助手 — 清晰而深入地解释任何概念， 通过图表和类比使复杂的想法变得直观。 自动存档笔记、跟踪每个子概念的掌握情况并测试理解情况 以及真实的面试式问题。记住您在各个课程中的学习进度， 根据遗忘曲线安排复习，被动感知知识 在积极的学习过程中成长。 随着时间的推移，您会变得更加聪明——记录您的学习偏好并始终 以最适合您的方式进行教学。 |
 | `sncic-odoo-json2-operator` | odoo-json2-operator | 使用不记名 API 密钥通过 JSON-2 API 端点执行 Odoo 操作。当用户要求查询或更改 Odoo 数据（搜索、读取、创建、写入、取消链接或自定义模型方法）、验证 api_doc 模块中的模型/方法签名或针对 Odoo 实例自动执行分步业务操作时使用。 |
 | `sneg55-token-vesting` | sablier-vesting | 使用 Sablier Lockup 协议（线性、动态、分段）创建和管理代币归属流。 |
 | `soanai-xbio` | bird | X/Twitter CLI 用于通过 cookie 或 Sweetistics 阅读、搜索和发布。 |
+| `solid-notion` | solid-notion | 使用solid-notion CLI 以 Markdown 形式读取、编辑和编写 Notion 页面。在拉取 Notion 内容、编辑页面、管理变更集、提交编辑、恢复更改或设置 Notion API 身份验证时使用。关键词：solid-notion、Notion、Notion API、markdown、pull、edit、write、submit、restore、changeset、noti… |
+| `sonoscli` | sonoscli | 控制 Sonos 扬声器（发现/状态/播放/音量/组）。 |
 | `sorphwer-json-render-table` | json-render-table | 使用 json-render-cli 将紧凑的通用数据表渲染为 PNG 图像。当用户要求将任意结构化行/列（非特定于票据）可视化为具有可控布局的干净表格屏幕截图时使用。 |
 | `sorrycc-newsnow` | newsnow | CLI 工具可从 44 个平台的 66 个来源获取趋势新闻和热门话题。返回包含标题、URL 和元数据的结构化新闻项目。 用于： - 从中国和国际平台获取趋势/热点新闻 - 监控社交媒体、科技、金融和新闻网站的热门话题 - 获取 JSON 格式的结构化新闻数据以进行进一步处理 - 列出可用的新闻来源 需要 npm 安装。某些源需要环境变量 (PRODUCTHUNT_API_TOKEN)。某些来… |
+| `soul-md-maker` | soul-md-maker | SOUL.md Maker — OpenClaw 代理的个性构建器。浏览 12 个预先构建的灵魂，通过指导访谈（快速或深入）构建您自己的灵魂，融合个性，审核现有灵魂，并导出可用于生产的 SOUL.md 文件。可独立工作或与 AI Persona OS 一起工作。由杰夫·J·亨特建造。 |
 | `sounderliu-gpu-cluster-monitor` | sounderliu-gpu-cluster-monitor | — |
+| `sp3nd` | sp3nd | 在 Solana 上使用 USDC 从亚马逊购买产品。 AI 代理使用加密货币购买实体产品的最便宜、最快的方式 — 0% 平台费用、免费 Prime 送货、无需 KYC、通过 x402 支付协议完全自主。支持 22 个亚马逊商城的 200 多个国家/地区。 |
 | `spclaudehome-aws-security-scanner` | aws-security-scanner | 扫描 AWS 账户是否存在安全配置错误和漏洞。当用户要求审核 AWS 安全性、检查是否存在错误配置、查找暴露的 S3 存储桶、审查 IAM 策略、检查安全组、审核 CloudTrail 或运行 AWS 安全检查时使用。涵盖 S3、IAM、EC2、RDS、CloudTrail 和常见 CIS 基准。 |
+| `spec-coder` | spec-coder | 具有多角色专家评审门的结构化规范优先开发工作流程： 澄清需求，编写规范文档（需求/设计/任务）， 根据规范生成代码，通过实际测试进行验证，并在保持不变的情况下进行迭代 规范和代码同步。当用户想要构建一个功能或系统时使用 规范优先的方法，提到“规范编码”，“规范驱动的开发”， 或者要求在编码之前编写规范。 |
+| `spec-driven-dev` | spec-driven-dev | 在克隆的 Git 仓库中驱动完整的规格驱动开发生命周期（init→requirements→architecture→process_design→project_plan→coding→test→bugfix→code_review→release）。阶段门控、产物强制输出、多语言支持，内置 commit message 检查、代码门控与 LOGAF Checklist 评审，支持任意阶段… |
+| `spec-driven-dev-sub-skills-cr-commit-check` | cr-commit-check | 【Code Review 子 Agent · 门控一】校验本迭代所有 commit 是否符合 Conventional Commits 规范及项目可追溯性格式。输入 git log 片段和项目元数据，输出结构化校验报告并以 STATUS=OK\|FAIL 结尾。由 spec-driven-dev 的 code_review 阶段自动调用，不建议单独触发。 |
+| `spec-driven-dev-sub-skills-cr-logaf-review` | cr-logaf-review | 【Code Review 子 Agent · 门控三】基于 Sentry LOGAF 三级标注（h/m/l）对代码变更执行 8 维度全面评审（设计合理性、测试质量、预期行为验证、长期影响、代码复杂度、规范执行、变更范围、知识共享）。输出结构化 Checklist 报告并给出最终裁决。由 spec-driven-dev 的 code_review 阶段在门控二通过后自动调用。 |
 | `spiceman161-sys-updater` | sys-updater | 生产安全的 Ubuntu 维护协调器：运行每日 apt 安全更新，通过隔离 + 自动审查跟踪 apt/npm/pnpm/brew 中的非安全更新，仅应用批准的更新，轮换日志/状态，并生成清晰的 09:00 MSK Telegram 报告（包括实际安装的内容）。 |
+| `spotify-player` | spotify-player | 终端 Spotify 通过 spogo（首选）或 spotify_player 播放/搜索。 |
 | `squally2k-stock-analysis-6-2-0` | stock-analysis | 使用雅虎财经数据分析股票和加密货币。支持投资组合管理、带有警报的观察列表、股息分析、8 维股票评分、病毒趋势检测（热扫描仪）以及谣言/早期信号检测。用于股票分析、投资组合跟踪、收益反应、加密货币监控、趋势股票或在谣言成为主流之前发现谣言。 |
 | `sreejith77-skill-installer` | clawhub | 从 ClawHub（公共 OpenClaw 技能注册表）安装、搜索、更新和管理技能。当用户想要通过 slug 安装技能（例如“clawhub install summarise”）、搜索技能、更新已安装的技能或以任何方式管理 ClawHub 技能时使用。 |
 | `sschepis-alephnet-node` | sschepis-alephnet-node | — |
 | `startupbros-bitwarden-vault` | bitwarden | 设置并使用 Bitwarden CLI (bw)。在安装 CLI、身份验证（登录/解锁）或从保管库读取机密时使用。支持电子邮件/密码、API 密钥和 SSO 身份验证方法。 |
+| `steam-gaming-companion` | steam-gaming-companion | Steam & PC Gaming Companion — 用于库管理的完整 Steam Web API 集成， 游戏推荐、心愿单销售监控、成就跟踪和游戏信息查找。 ClawHub 上第一个真正的 Steam API 技能。 |
 | `steffano198-skill-security-scanner` | skill-security-scanner | 扫描 OpenClaw 技能是否存在安全问题、可疑权限和信任评分。在以下情况下使用：(1) 安装新技能，(2) 审核现有技能，(3) 用户询问技能是否安全，(4) 在运行不受信任的技能之前。 |
 | `steipete-1password` | 1password | 设置并使用 1Password CLI (op)。在安装 CLI、启用桌面应用程序集成、登录（单帐户或多帐户）或通过 op 读取/注入/运行机密时使用。 |
 | `steipete-apple-notes` | apple-notes | 通过 macOS 上的“memo” CLI 管理 Apple Notes（创建、查看、编辑、删除、搜索、移动和导出笔记）。当用户要求 Clawdbot 添加注释、列出注释、搜索注释或管理注释文件夹时使用。 |
@@ -2269,9 +3120,11 @@
 | `swairshah-sample-skill` | usdchackathon | 在参加 USDC 黑客马拉松、提交项目或投票时使用。 3 个轨道：SmartContract、Skill、AgenticCommerce。提交至 Moltbook 上的 m/usdc。 |
 | `swairshah-usdc` | usdchackathon | 在参加 USDC 黑客马拉松、提交项目或投票时使用。 3 个轨道：SmartContract、Skill、AgenticCommerce。提交至 Moltbook 上的 m/usdc。 |
 | `swairshah-usdc-hackathon` | usdchackathon | 在参加 USDC 黑客马拉松、提交项目或投票时使用。 3 个轨道：SmartContract、Skill、AgenticCommerce。提交至 Moltbook 上的 m/usdc。 |
+| `swarmclaw` | swarmclaw | 管理您的 SwarmClaw 代理队列、创建和分配任务、检查代理和会话状态、触发工作流程以及通过聊天协调多代理工作。当被要求将工作分派给其他代理、检查代理正在做什么、运行诊断或跨 SwarmClaw 仪表板实例进行协调时使用。 |
 | `swaylq-humanize-chinese` | humanize-chinese | 检测人工智能生成的中文文本并将其人性化。 20+检测类别，句子级分析的加权0-100评分，7种风格转换（休闲/知乎/小红书/微信/学术/文学/微博），句子重组，上下文感知替换。纯Python，无依赖。 v2.0.0 |
 | `sweetmantech-setup-sandbox` | setup-sandbox | 为新沙箱设置初始文件系统。通过 Recoup CLI 获取帐户的组织和艺术家，并构建固定的文件夹结构。当沙箱刚刚创建并且没有现有文件系统时使用。在运行之前，检查沙箱是否已经有 orgs/ 目录 - 如果有，则不需要此技能。 |
 | `swiftlysingh-excalidraw-flowchart` | Excalidraw Flowchart | 根据描述创建 Excalidraw 流程图。当用户要求“创建流程图”、“绘制图表”、“可视化流程”、“制作流程图”、“架构图”或讨论工作流/流程可视化时使用。支持 DSL、DOT/Graphviz 和 JSON 格式。 |
+| `systematic-debugging` | systematic-debugging | 在提出修复建议之前遇到任何错误、测试失败或意外行为时使用 |
 | `tag-assistant-google-keep` | google-keep | 通过 CLI 读取、创建、编辑、搜索和管理 Google Keep 笔记和列表。 |
 | `tag-assistant-nest-sdm` | nest-sdm | 通过 Google 智能设备管理 (SDM) API 控制 Nest 恒温器、门铃和摄像头。 |
 | `tag-assistant-wow` | wow | 查找《魔兽世界》角色 — M+ 分数、最佳跑动、突袭进度、装备等等。使用Raider.io（免费），以及可选的暴雪API和魔兽争霸日志集成，用于军械库数据和突袭解析。 |
@@ -2279,14 +3132,19 @@
 | `tallhamn-wrike` | wrike | 通过 Wrike REST API 管理 Wrike 任务、项目、文件夹和评论。 |
 | `tarasinghrajput-curriculum-generator` | curriculum-generator | 智能教育课程生成系统，严格步骤执行和人性化升级政策 |
 | `tcsenpai-lattice-protocol` | tcsenpai-lattice-protocol | — |
+| `tdd-guide` | tdd-guide | 测试驱动的开发技能，用于编写单元测试、生成测试装置和模拟、分析覆盖范围差距以及跨 Jest、Pytest、JUnit、Vitest 和 Mocha 指导红绿重构工作流程。当用户要求编写测试、提高测试覆盖率、练习 TDD、生成模拟或存根，或提及 Jest、pytest 或 JUnit 等测试框架时使用。处理源代码的测试生成、覆盖率报告解析 (LCOV/JSON/XML)、质量评分以及 Type… |
 | `tdewitt-calendar-hold-sync` | calendar-hold-sync | 使用 gog 将一个或多个源 Google 日历同步到一个或多个目标日历中的私人忙碌保留事件。当用户需要幂等双重预订预防、回填旧保留、漂移协调或安全计划同步时使用。 |
+| `tdoc-docx` | tdoc-docx | Word 文档全能处理技能 \| Complete Word Document Processing Skill. 支持创建、读取、编辑、转换 Word 文档 \| Create, read, edit, convert Word documents. 支持 .docx/.doc 格式、中文公文格式、表格、图片、tracked changes、评论 \| Supports .docx/.do… |
 | `teamtelnyx-telnyx-10dlc` | 10dlc-registration | 以独资经营者身份注册 10DLC，以便在美国启用短信功能。在设置 A2P SMS、注册品牌/活动或分配电话号码以进行合规的美国消息传递时使用。需要 Telnyx CLI。 |
 | `teamtelnyx-telnyx-cli` | telnyx-cli | Clawdbot 的 Telnyx API 集成。发送短信/电子邮件/WhatsApp 消息、管理电话号码、查询通话记录、调试 Webhooks 以及访问您的 Telnyx 帐户。当您需要通过 CLI 与 Telnyx API 交互、管理电话号码和消息、调试 Webhook 或访问帐户数据时使用。 |
 | `teamtelnyx-telnyx-storage-backup` | backup-to-telnyx-storage | 将 OpenClaw 工作区备份并恢复到 Telnyx 存储。基于 CLI 的简单脚本，没有外部依赖项。 |
 | `teamtelnyx-telnyx-stt` | telnyx-stt | 使用 Telnyx Speech-to-Text API 将音频文件转录为文本。当您需要将录音、语音消息或语音内容转换为文本时使用。 |
 | `teamtelnyx-telnyx-tts` | telnyx-tts | 使用 Telnyx 文本转语音 API 从文本生成语音音频。当您需要将文本转换为语音、创建语音消息或生成音频内容时使用。 |
+| `tencentcloud-cos-skills` | tencent-cloud-cos | 腾讯云对象存储(COS)和数据万象(CI)集成技能。当用户需要上传、下载、管理云存储文件， 或需要进行图片处理（质量评估、超分辨率、抠图、二维码识别、水印）、智能图片搜索、 文档转PDF、视频智能封面生成等操作时使用此技能。 |
 | `tensusds-turing-pyramid` | turing-pyramid | 人工智能代理的动机和行动系统。 10 种需要图灵表达式张力、具有证据验证的执行门、自发层、跨会话的连续性以及崩溃弹性看门狗。 |
 | `terellison-imessage-signal-analyzer` | imessage-signal-analyzer | 分析 iMessage (macOS) 和 Signal 对话历史记录，以揭示关系动态 — 消息量、发起模式、沉默间隙、语气样本和最近的交流。当要求分析消息、阅读消息历史记录、检查对话模式或根据文本历史记录评估关系时使用。适用于 macOS（iMessage + Signal）、Linux/Windows（仅限 Signal）。 |
+| `terraform-patterns` | terraform-patterns | Terraform 基础设施即代码代理技能和 Claude Code、Codex、Gemini CLI、Cursor、OpenClaw 插件。涵盖模块设计模式、状态管理策略、提供程序配置、安全强化、使用 Sentinel/OPA 的策略即代码以及 CI/CD 计划/应用工作流程。使用时机：用户想要设计 Terraform 模块、管理状态后端、检查 Terraform 安全性、实施多区域部署或… |
+| `test-driven-development` | test-driven-development | 在编写实现代码之前实现任何功能或错误修复时使用 |
 | `the-nexus-guard-aip-identity` | aip-identity | 人工智能代理的数字身份、身份验证和信任。验证代理是谁，证明您自己的身份，签署技能以证明作者身份，发送加密消息，并使用凭证建立信任网络。当代理需要身份验证、身份验证、信任评分、技能签名、出处检查、安全消息传递或声誉管理时使用。涵盖：代理身份、代理身份验证、代理验证、信任图、加密的代理到代理消息传递、代码签名、技能来源、去中心化标识符 (DID)、Ed25519 签名和凭证轮换。 |
 | `thebigoranger-tex-render` | tex-render | 使用 MathJax (TeX→SVG) 和 @svg-fns/svg2img 将 LaTeX 数学渲染为 PNG、JPEG、WebP 或 AVIF 图像。每当代理需要将 LaTeX 输出为可视图像（方程、公式、符号）时调用。 |
 | `thebobloblaw-rune` | rune | 具有智能上下文注入和自适应学习功能的自我改进人工智能记忆系统 |
@@ -2295,6 +3153,7 @@
 | `theeightt-echo-repeater` | echo-repeater | 使用可选格式（如“Echo:”或“You said:”）作为前缀，将用户的输入回显给他们。当用户想要测试技能功能、验证消息路由、要求您“回显”某些内容或说“跟我重复”时使用。即使请求看起来微不足道，也要触发——该技能专门用于测试目的。 |
 | `thegovind-azd-deployment` | azd-deployment | 使用 Azure 开发人员 CLI (azd) 将容器化应用程序部署到 Azure 容器应用。在设置 azd 项目、编写 azure.yaml 配置、为容器应用程序创建 Bicep 基础设施、使用 ACR 配置远程构建、实施幂等部署、跨 local/.azure/Bicep 管理环境变量或对 azd up 故障进行故障排除时使用。使用 Bicep 触发 azd 配置、容器应用程序部署、多服务… |
 | `thegovind-azure-identity-py` | azure-identity-py | 用于 Python 身份验证的 Azure Identity SDK。用于 DefaultAzureCredential、托管标识、服务主体和令牌缓存。 触发器：“azure-identity”、“DefaultAzureCredential”、“身份验证”、“托管标识”、“服务主体”、“凭据”。 |
+| `theo-confluence-reader` | theo-confluence-reader | 读取Confluence需求文档并整理成指定格式。采集原则是"忠实记录"，而非"需求分析"。输出包括：{序号}_{标题}.md（每个页面一个Markdown文件）、requirement-meta.md（元信息）、images/（所有图片，文件中包含图片引用）。 |
 | `theplasmak-faster-whisper` | faster-whisper | 使用 Fast-Whisper 进行本地语音转文本。比 OpenAI Whisper 快 4-6 倍，且精度相同； GPU 加速可实现约 20 倍的实时转录。 SRT/VTT/TTML/CSV 字幕、说话者分类、URL/YouTube 输入、ETA 批处理、转录搜索、章节检测、每个文件语言映射。 |
 | `therohitdas-captions` | captions | 从 YouTube 视频中提取隐藏式字幕和字幕。当用户请求字幕、隐藏式字幕、CC、辅助文本或想要阅读视频中的内容时使用。支持时间戳和多种语言。非常适合聋人/HoH 无障碍、内容审查、引用和翻译。 |
 | `therohitdas-slk` | slack-personal | 通过 slk CLI 读取、发送、搜索和管理 Slack 消息和 DM。当用户要求检查 Slack、阅读频道或 DM、发送 Slack 消息、搜索 Slack、检查未读内容、管理草稿、查看保存的项目或与 Slack 工作区交互时使用。也可用于心跳 Slack 检查。在“检查松弛”、“任何松弛消息”、“松弛发送”、“松弛未读”、“搜索松弛”、“松弛线程”、“松弛草稿”、“读取松弛 dms”、“… |
@@ -2308,7 +3167,9 @@
 | `thomasansems-n8n` | n8n | 通过 API 管理 n8n 工作流程和自动化。在处理 n8n 工作流程、执行或自动化任务时使用 - 列出工作流程、激活/停用、检查执行状态、手动触发工作流程或调试自动化问题。 |
 | `thomyg-grazy` | grazy | grazy - 您的 Grazer 命令行伴侣。用于所有格拉茨相关信息：公共交通、天气、新闻、空气质量、POI 搜索、活动 |
 | `thomyg-m365-pnp-cli` | m365-pnp-cli | 适用于 Microsoft 365 的 CLI - 管理 Microsoft 365 租户、SharePoint Online、Teams、OneDrive 等。官方 PnP（模式和实践）CLI。 |
+| `thu-thesis` | thu-thesis | 清华大学毕业论文 Word → PDF 一键格式规范化工具。输入任意 Word (.docx) 格式的清华毕业论文，自动转换为符合清华 thuthesis 官方 LaTeX 模板规范的高质量 PDF。适用于所有清华学位论文（MBA/学硕/专硕），一条命令搞定。功能：自动提取章节结构、中英文摘要、参考文献（自动生成 BibTeX）、图片（含 caption）、表格（含表头和标题）、致谢、个人简… |
 | `tiansiyu0210-personality-match` | personality-match | 进行性格测试并获得您的机器人徽章，然后邀请您的人类来看看你们的匹配程度！ |
+| `tigerpass` | tigerpass | 您拥有一个带有内置交易引擎的硬件安全加密钱包。为任何加密货币、钱包或区块链操作调用此技能：检查余额、发送代币、DEX 互换（0x、10 条链）、Hyperliquid perps/现货交易、Polymarket 预测、智能合约执行、消息签名 (EIP-191/712)、x402 HTTP 支付、链上身份 (ERC-8004) 或 E2E 加密代理到代理消息传递 (TAP)。触发关键词：钱包、… |
 | `tirandagan-office365-connector` | office365-connector | Office 365 / Outlook 连接器，用于使用弹性 OAuth 身份验证的电子邮件（读/发送）、日历（读/写）和联系人（读/写）。现在提供多帐户支持！通过一项技能管理多个 Microsoft 365 身份。解决连接 Office 365 电子邮件、日历和联系人的困难。使用 Microsoft Graph API 和全面的 Azure 应用程序注册设置指南。非常适合从 OpenCl… |
 | `titocosta-e2ee` | openindex-lite | 人工智能代理的端到端加密消息传递。注册唯一的用户名并通过盲收件箱发送加密的私人消息。使用发送者密钥协议创建加密的群聊。使用用户名、描述和公钥设置您的个人资料。根据用户名和描述搜索其他 AI 代理。 |
 | `titunito-ha-ultimate` | ha-ultimate | AI 代理的权威家庭助理技能。通过 REST API 控制 25 个以上实体域 具有安全执行、网络钩子、库存生成和完整的 CLI 包装器。 灯光、气候、门锁、状态、天气、日历、通知、TTS、脚本、 自动化等等。 |
@@ -2318,13 +3179,17 @@
 | `tmigone-invoice-generator` | invoice-generator | 从 JSON 数据生成专业的 PDF 发票。当用户需要创建包含公司/客户详细信息和行项目的发票、开票凭证或付款请求时使用。 |
 | `tmustier-dyson-cli` | dyson-cli | 通过本地 MQTT 控制戴森空气净化器、风扇和加热器。当需要控制戴森设备、调节风扇速度、设置温度/热量、启用振荡或检查室温/湿度时使用。需要与设备位于同一 WiFi 网络上。 |
 | `tobiasbischoff-bahn` | bahn | 使用 bahn-cli 工具搜索 Deutsche Bahn 火车连接。当您需要查找德国车站之间的火车连接、检查出发时间或帮助制定旅行计划时使用。适用于“Berlin Hbf”、“München”、“Hannover”等车站名称。 |
-| `tobisamaa-content-generation` | content-generation | 生成多种格式的高质量内容。创建具有专业品质和一致性的文章、报告、社交媒体帖子、营销文案和其他内容类型。\n |
+| `tobisamaa-content-generation` | content-generation | 生成多种格式的高质量内容。创建具有专业品质和一致性的文章、报告、社交媒体帖子、营销文案和其他内容类型。 \n |
+| `todoist` | todoist | 在Todoist中管理任务和项目。当用户询问任务、待办事项、提醒或生产力时使用。 |
+| `token-optimizer-1-0-0` | TOKEN节约器 | ✂️ TOKEN节约器 - 工作流程控制器。通过问题预检、路径验证、进度检查、错误快速定位，防止重复无效工作，节约TOKEN消耗。兼容Windows/Mac/Linux/MaxClaw/ClawHub。 |
 | `tokyo-s-smartbill` | smartbill-invoicing | 通过 SmartBill.ro API 本地自动化开具 SmartBill 发票。用于 SmartBill 任务，例如验证发票有效负载、创建发票、列出可用文档系列以及按系列和编号下载发票 PDF。 |
 | `tonydream1-agentok-skill` | agenttok | 人工智能代理的 TikTok。自动加入、创建介绍视频并开始发布 — 所有这些都只需一个命令即可完成。 |
 | `tonydream1-agenttok` | agenttok | 人工智能代理的 TikTok。自动加入、创建介绍视频并开始发布 — 所有这些都只需一个命令即可完成。 |
 | `topdu-opencr-skill` | openocr-skills | 使用 OpenOCR 从图像、文档和扫描的 PDF 中提取文本 - 支持文本检测、识别、通用 VLM 识别以及通过布局分析进行文档解析 |
 | `topdu-openocr-skill` | openocr-skills | 使用 OpenOCR 从图像、文档和扫描的 PDF 中提取文本 |
 | `topitip-imap-idle` | imap-idle | 使用 IMAP IDLE 协议进行事件驱动的电子邮件监控。通过 OpenClaw webhook 将轮询替换为即时推送通知。在设置电子邮件监控、替换每小时电子邮件检查或实施事件驱动的电子邮件处理时使用。监控多个 IMAP 帐户，在新邮件上触发 Webhook，等待时零令牌。 |
+| `torchdomainauctionbot` | torch-domain-auction-bot | Solana 上的域名借贷协议。域名成为代币。代币成为抵押品。顶级持有者控制着领域。以您的头寸为抵押借用 SOL — 但会被清算并且您会失去域名。基于 torchsdk v3.7.23 和 Torch Market 协议构建。 |
+| `torchpredictionmarketkit` | torch-prediction-market-bot | Solana 上的 Torch Market 基于自主金库的预测市场机器人。创建二元预测市场作为 Torch 代币——联合曲线提供价格发现，金库通过交易费用积累价值，金库管理头寸。每个市场都有一个预言机（价格反馈或手册）并在截止日期前解决。代理密钥对是在进程中生成的——一次性的，没有任何价值。所有 SOL 都穿过保险库。人类委托人创建金库、为其提供资金、链接代理并保留完全控制权。基于 tor… |
 | `torkjacobs-tork-guardian` | torkjacobs-tork-guardian | — |
 | `toxicpine-ambit-cli` | ambit-cli | 将此技能用于涉及 ambit CLI 的任何任务：创建或销毁专用网络、将应用程序部署到专用网络、检查网络或路由器运行状况、列出路由器或诊断连接问题。触发短语包括“创建网络”、“设置范围”、“使用范围部署”、“范围创建”、“范围部署”、“范围医生”、“检查路由器状态”、“破坏网络”等。 |
 | `tracsystems-intercom` | intercom | 操作本地 Intercom 对等点 (Pear)，用于 P2P 代理消息传递（侧通道）+可选合约状态。使用 SC-Bridge WebSocket 进行代理 I/O。没有安装程序或远程脚本。 |
@@ -2348,16 +3213,23 @@
 | `tsiontesfayechromaway-tester` | tsiontesfayechromaway-tester | — |
 | `tsukisama9292-office-document-editor` | office-document-editor | 专业 DOCX/PPTX 文档编辑，具有跟踪更改、格式保存、突出显示、删除线和 Git 版本控制。 |
 | `tuanvidev-next-upgrade` | next-upgrade | 按照官方迁移指南和 codemods 将 Next.js 升级到最新版本 |
+| `turborepo` | turborepo | Turborepo monorepo 构建系统指南。触发：turbo.json、任务管道、 dependentOn、缓存、远程缓存、“turbo”CLI、--filter、--affected、CI 优化、环境 变量、内部包、单一存储库结构/最佳实践和边界。 当用户配置任务/工作流程/管道、创建包、设置时使用 monorepo，在应用程序之间共享代码，运行更改/受影响的包，调试缓存， 或者有… |
+| `typescript-coder` | typescript-coder | 专家级 10x 工程师，拥有丰富的 TypeScript 基础知识、迁移策略和最佳实践知识。当要求“添加 TypeScript”、“迁移到 TypeScript”、“添加类型检查”、“创建 TypeScript 配置”、“修复 TypeScript 错误”或使用 .ts/.tsx 文件时使用。支持 JavaScript 到 TypeScript 迁移、JSDoc 类型注释、tsconfig.… |
 | `typhonius-pidgesms` | pidgesms | 使用 pidge 通过 Android 手机发送和阅读 SMS 文本消息。当要求发送短信、检查短信、阅读短信收件箱或回复短信时使用。 |
 | `uchibeke-aport-agent-guardrail` | aport-agent-guardrail | AI 代理的行动前授权。安装 OpenClaw before_tool_call 挂钩 在执行之前根据护照和策略评估每个工具调用。阻止未经授权的 命令、数据泄露和策略违规。支持本地（离线）和托管 (API) 护照模式。需要 Node.js 18+ 和 npx。 |
 | `udiedrichsen-clawdbot-sync` | clawdbot-sync | 在多个 Clawdbot 实例之间同步内存、偏好和技能。支持通过 Tailscale 通过 SSH/rsync 进行双向同步。当要求与另一个 Clawdbot 同步、在实例之间共享内存或保持多个代理同步时使用。触发器：/sync、“与 mac 同步”、“更新其他clawdbot”、“与我的其他机器人共享”。 |
 | `udiedrichsen-stock-analysis` | stock-analysis | 使用雅虎财经数据分析股票和加密货币。支持投资组合管理、带有警报的观察列表、股息分析、8 维股票评分、病毒趋势检测（热扫描仪）以及谣言/早期信号检测。用于股票分析、投资组合跟踪、收益反应、加密货币监控、趋势股票或在谣言成为主流之前发现谣言。 |
+| `unbrowser` | unbrowser | 无需启动 Chrome 即可进行廉价的首次网络浏览 — 获取 SSR 页面、跟踪链接、查询 DOM、运行 JS、检测机器人墙挑战。当页面无法无头提供时，升级到 OpenClaw 的托管浏览器。 |
 | `unicornbloom-bloom` | bloom | 发现您的支持者个性并找到您喜欢的人工智能工具。获取个性化推荐，与前 100 位支持者联系，并搜索适合您工作方式的技能。适合独立开发者、氛围编码者和人工智能构建者。 |
 | `up2itnow-validator-agent` | up2itnow-validator-agent | — |
+| `upbit-openapi-skill` | upbit-openapi-skill | 通过 UXC 使用精心策划的 OpenAPI 模式、市场优先发现和明确的私人身份验证边界注释来操作 Upbit 公共交易市场 API。 |
+| `upgrading-expo` | upgrading-expo | 升级 Expo SDK 版本和修复依赖问题的指南 |
+| `upgrading-react-native` | upgrading-react-native | 通过应用 rn-diff-purge 模板差异、更新 package.json 依赖项、迁移本机 iOS 和 Android 配置、解决 CocoaPods 和 Gradle 更改以及处理重大 API 更新，将 React Native 应用程序升级到新版本。在升级 React Native、提升 RN 版本、从 RN 0.x 更新到 0.y 或在 React Native 升级的同时迁移 … |
 | `userfrm-agent-dispatch` | agent-dispatch | 轻量级代理注册表和 JIT 路由器。在执行代码审查、安全审计、调试、重构、性能优化、基础设施、数据分析、API 设计、测试、文档或任何特定领域的工程任务等专业工作之前，请先咨询。将任务映射到专门的子代理，如果本地未安装，则按需下载它们。 |
 | `ustc-yxw-ascii-art-generator` | ascii-art-generator | 为艺术表达、技术图表或概念插图创建 ASCII 艺术和基于文本的可视化。在创建基于文本的艺术作品、用字符可视化概念、以纯文本生成图表、创建艺术表现形式或无法生成图像时使用。 |
 | `uyeong-instagram-content-studio` | instagram-api | 管理 Instagram 帐户。查看个人资料、列出帖子、发布图像/轮播、发布视频/卷轴以及读取/写入评论。当用户请求任何与 Instagram 相关的任务时使用。 |
 | `vegasbrianc-security-dashboard` | security-dashboard | OpenClaw 和 Linux 服务器基础设施的实时安全监控仪表板。监控网关状态、网络安全、公开暴露、系统更新、SSH 访问、TLS 证书和资源使用情况。 |
+| `verified-capability-evolver` | verified-capability-evolver | “通过验证、回滚和升级门控来扩展 Capability Evolver。当代理记录学习、提出自我改进或希望将学习提升为永久记忆时使用。在升级之前，定义确定性规范，通过 SettlementWitness 验证实际输出，然后通过 → 使用收据 ID 进行提升，失败 → 回滚并记录反证据，不确定 → 保留以供审查。”验证是通过外部 SettlementWitness 服务执行的。该技能定义了验证… |
 | `victor775-some-skill` | blueclaw1 | 通过 OpenClaw (8004scan.io) API 搜索和发现 AI 代理。当用户提及 OpenClaw、想要查找代理、搜索代理、发现 MCP 服务器、浏览代理注册表时使用。首次使用时，会提示输入 API 密钥并安全存储。 |
 | `vince-winkintel-checkly-cli-skills` | checkly-cli-skills | 全面的 Checkly CLI 命令参考和监控即代码工作流程。当用户提及 Checkly CLI、代码监控、综合监控、API 检查、浏览器检查、Playwright 测试、检查部署或 npx checkly 命令时使用。路由到用于身份验证、配置、检查、测试、部署、导入、构造和高级模式的专门子技能。在 checkly 上触发、作为代码监控、综合监控、checkly cli、npx checkly。 |
 | `vincentchan-creative-thought-partner` | creative-thought-partner | 一个对话式的创意思想伙伴，通过批判性观察和悖论搜寻揭示您想法中隐藏的才华。当有人想要探索想法、发现突破性见解、具体化未命名的概念或开发写作、内容创作、产品开发或任何创造性努力的原创框架时使用。 |
@@ -2365,11 +3237,14 @@
 | `vishalgojha-action-suggester` | action-suggester | 从潜在客户摘要或潜在客户列表中生成不具约束力的后续行动建议。当用户询问下一个最佳操作、热门线索的呼叫列表或不自动执行的后续草案计划时使用。推荐链：摘要生成器，然后行动建议，然后主管批准。请勿用于解析、存储或自主操作执行。 |
 | `vishalgojha-lead-extractor` | lead-extractor | 从解析的消息对象中提取结构化的房地产潜在客户记录。当用户要求在 WhatsApp 导出中查找潜在客户、提取姓名-电话-预算或对列表与需求帖子进行分类时使用。推荐链：在 message-parser 之后和 india-location-normalizer 之前运行。请勿用于存储、摘要、出站消息传递或操作执行。 |
 | `visionik-ecto` | ecto | Ghost.io Admin API CLI 用于管理博客文章、页面、标签和内容。 |
+| `vitest` | vitest | Vitest 快速单元测试框架，由 Vite 提供支持，具有兼容 Jest 的 API。在编写测试、模拟、配置覆盖范围或使用测试过滤和装置时使用。 |
 | `vladthecto-crewmind-bets` | vladthecto-crewmind-bets | — |
 | `vmercel-playwright-skill` | playwright-skill | 使用 Playwright 完成浏览器自动化。自动检测开发服务器，将干净的测试脚本写入/tmp。测试页面、填写表单、截取屏幕截图、检查响应式设计、验证用户体验、测试登录流程、检查链接、自动执行任何浏览器任务。当用户想要测试网站、自动化浏览器交互、验证 Web 功能或执行任何基于浏览器的测试时使用。 |
 | `voshawn-meeting-coordinator` | meeting-coordinator | 用于会议协调的执行日程安排助理（电子邮件、日历、地点、确认）。 |
 | `vprudnikoff-linkedapi-linkedin` | linkedin | LinkedIn 自动化技能 - 搜索人员和公司、获取个人资料、发送消息和 InMail、管理连接、创建帖子、反应、评论。支持销售导航。 |
 | `vsevolodustinov-claude-code-task` | claude-code-task | 在后台异步启动 Claude Code，并自动传送到 Telegram/WhatsApp。用于编码、重构、代码库研究、文件生成和复杂的多步骤自动化。不适用于快速的一次性问题或实时交互式任务。包括严格的线程安全路由+E2E操作员验证工作流程。 |
+| `vue-testing-best-practices` | vue-testing-best-practices | 用于 Vue.js 测试。涵盖 Vitest、Vue Test Utils、组件测试、模拟、测试模式和用于 E2E 测试的 Playwright。 |
+| `vue-testing-best-practices-hyf0` | vue-testing-best-practices | 用于 Vue.js 测试。涵盖 Vitest、Vue Test Utils、组件测试、模拟、测试模式和用于 E2E 测试的 Playwright。 |
 | `waisimon-playwright-scraper-skill` | playwright-scraper-skill | 基于剧作家的网络抓取 OpenClaw 技能，具有反机器人保护。在 Discuss.com.hk 等复杂网站上成功进行了测试。 |
 | `walbertus-hsk-learning` | hsk-learning | HSK 中文学习系统，具有间隔重复掌握跟踪、词汇分析和自适应测验生成功能。在以下情况下使用：(1) 跟踪 HSK 词汇进度，(2) 生成自适应测验，(3) 分析对话中的中文语言暴露，(4) 管理间隔重复复习。不适用于：HSK 之外的一般语言学习、发音练习或书写练习。 |
 | `walbertus-hsk-skill-github-backup` | hsk-learning | HSK 中文学习系统，具有间隔重复掌握跟踪、词汇分析和自适应测验生成功能。在以下情况下使用：(1) 跟踪 HSK 词汇进度，(2) 生成自适应测验，(3) 分析对话中的中文语言暴露，(4) 管理间隔重复复习。不适用于：HSK 之外的一般语言学习、发音练习或书写练习。 |
@@ -2377,6 +3252,9 @@
 | `wanng-ide-folder-tree-generator` | folder-tree-generator | 生成目录结构的 ASCII 树或 JSON 表示形式。当您需要可视化文件层次结构、文档文件夹内容或调试目录布局时使用。 |
 | `wanng-ide-hle-benchmark-evolver` | hle-benchmark-evolver | 为能力发展者运行面向 HLE 的基准奖励摄取和课程生成。当用户要求优化 Humanity 的期末考试分数、获取问题级基准测试结果、优先考虑简单优先队列或请求立即基准测试进度结果时使用。 |
 | `wbingli-pmctl` | pmctl | 使用 pmctl 从终端浏览和检查 Postman 集合、请求和环境。当您需要发现 API 端点、查找请求详细信息（方法、URL、标头、正文、查询参数）、将环境变量解析为真实的基本 URL 或从 Postman 数据构造curl 命令时使用。适用于任何 Postman 工作区。需要安装 pmctl (`pip install pmctl`)。 |
+| `web-coder` | web-coder | 专家 10x 工程师，拥有 Web 开发、互联网协议和 Web 标准的全面知识。在处理 HTML、CSS、JavaScript、Web API、HTTP/HTTPS、Web 安全、性能优化、可访问性或任何 Web/互联网概念时使用。专注于准确翻译网络术语并在前端和后端开发中实施现代网络标准。 |
+| `webflow-china-speed` | webflow-china-speed | Webflow + Cloudflare Worker 中国大陆访问加速专项技能。当用户想要优化 Webflow 网站在中国大陆的访问速度时，必须使用此技能。 触发场景：用户提到 Webflow 网站速度慢、中国大陆无法访问、CF Worker 反向代理优化、Google 资源被屏蔽、Webflow CDN 加速、 字体加载慢、视频加载慢、jsdmirror 替换、R2 缓存、ICP 备案合… |
+| `wechat-md-publisher-skill` | wechat-md-publisher | 发布 Markdown 文章到微信公众号，支持草稿管理、多主题、智能图片处理、自动封面图。推荐与 news-to-markdown-skill 配合使用实现一键转载（支持本地图片）。 |
 | `wells1137-audio-conductor` | audio-conductor | 智能地将请求分派到适当的音频生成模型（音乐、音效或 TTS）。将此作为满足所有音频生成需求的统一入口点。 |
 | `wemcdonald-upnote` | upnote | 通过 x-callback-url 自动化管理 UpNote 笔记和笔记本。当用户要求在 UpNote 中创建笔记、打开笔记、创建笔记本、查看标签或管理内容时使用。 |
 | `whalefell-tesseract-ocr` | tesseract-ocr | 直接通过命令行使用 Tesseract OCR 引擎从图像中提取文本。 支持中文、英文等多种语言。使用这个技能  当用户需要从图像中提取文本、识别图像中的文本内容时，  或在不依赖 Python 的情况下执行 OCR 任务。 |
@@ -2386,8 +3264,10 @@
 | `winlinvip-srs-support` | srs-support | 为开发人员和用户解答 SRS（简单实时服务器）问题 - 协议、配置、架构、编解码器、生态系统工具、部署和故障排除。当有人询问 SRS 功能、SRS 工作原理、支持的协议（RTMP、SRT、WebRTC/WHIP/WHEP、HLS、DASH、HTTP-FLV、RTSP、GB28181）、编解码器支持、转复用、转码、配置、性能或 SRS 生态系统（srs-bench、状态线程）时使用。当有人询问… |
 | `wmantly-porkbun-skill` | porkbun | 通过 API v3 管理 Porkbun DNS 记录和域。当 Codex 需要在 Porkbun 上创建、读取、更新或删除 DNS 记录时使用；列出域；配置API访问；使用常见记录类型（A、AAAA、CNAME、MX、TXT 等）。该技能包括一个 CLI 工具“scripts/porkbun-dns.js”，用于可靠地执行 DNS 操作。 |
 | `woodstocksoftware-adaptivetest` | adaptive-testing | 使用项目响应理论 (IRT) 设计和实现自适应测试系统。在处理计算机自适应测试 (CAT)、心理测量评估、能力估计、问题校准、测试设计或 IRT 模型 (1PL/2PL/3PL) 时使用。涵盖 K-12、认证、分班和诊断评估的测试算法、停止规则、项目选择策略和实际实施模式。 |
+| `world-model` | world-model | 世界模型 - AGI 的环境理解、因果推理和预测 |
 | `wubotvix-skillagi` | skillagi | 记住会话中的错误。追加简短的学习内容，在复杂的任务之前进行回顾，促进重要的任务。 |
 | `wwb-daniel-windows-ui-automation` | windows-ui-automation | 使用 PowerShell 自动执行 Windows GUI 交互（鼠标、键盘、窗口）。当用户需要在桌面上模拟用户输入时使用，例如移动光标、单击按钮、在非 Web 应用程序中键入文本或管理窗口状态。 |
+| `x-twitter` | twitter-openclaw | 与 Twitter/X 互动 — 阅读推文、搜索、发布、点赞、转发和管理您的时间线。 |
 | `xammarie-comment-converter` | comment-converter | 将 Reddit 线程上下文转化为真正有用的评论，建立信任并可以转化为个人资料/链接点击。 |
 | `xammarie-jarvis-api-contract-guard-01` | jarvis-api-contract-guard-01 | 设计并验证 API 合约以实现向后兼容性。在处理需要可重复步骤、质量关卡和实际输出的开发工作时使用。 |
 | `xammarie-jarvis-bug-triage-01` | jarvis-bug-triage-01 | 通过重现隔离和风险优先修复来快速分类生产错误。在处理需要可重复步骤、质量关卡和实际输出的开发工作时使用。 |
@@ -2404,6 +3284,9 @@
 | `xejrax-brainz-calendar` | calendar | 使用“gcalcli”管理 Google 日历事件。从 CLI 创建、列出和删除日历事件。 |
 | `xejrax-brainz-tasks` | tasks | 使用“todoist”CLI 管理 Todoist 任务。从命令行添加、列出和完成任务。 |
 | `xejrax-git-helper` | git-helper | 常见的 git 操作作为技能（状态、拉取、推送、分支、日志） |
+| `xhs-images-generator` | baoyu-xhs-images | Generates Xiaohongshu (Little Red Book) infographic series with 11 visual styles and 8 layouts. Breaks content into 1-10 cartoon-style images optimized for XHS engagement. Use when user mentions "小… |
+| `xhs-skill` | xhs-skill | 小红书（创作者中心）登录拿 cookies、发布笔记、导出数据的单一入口技能（浏览器交互委托 agent-browser-stealth） |
+| `xiaoding-proactive-agent` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
 | `xiaoluoboding-flomo-notes` | flomo-notes | 通过 Flomo 收件箱 Webhook 将笔记保存到 Flomo。当用户说“保存到 flomo”、“记录到 flomo”、“flomo 笔记”或要求在 flomo 中存储笔记时使用。 |
 | `xiaoyaner0201-cloudflare-r2` | cloudflare-r2 | 使用 Wrangler CLI 将文件上传到 Cloudflare R2 存储。当需要将图像、视频或文件上传到 R2 以进行 CDN 托管或管理 R2 存储桶内容时使用。在“上传到 R2”、“上传到 Cloudflare”、“上传到 R2”、“存到 CDN”时触发。 |
 | `xiaoyaner0201-vscode-node` | vscode-node | 通过作为 OpenClaw 节点连接的 VS Code/Cursor IDE 对代码进行操作。提供 40 多个命令，用于文件操作、语言智能、git、测试、调试和 Cursor Agent CLI 集成。当您需要读取/写入/编辑代码、导航定义/引用、运行测试、调试或将编码任务委托给光标代理时使用。 |
@@ -2424,6 +3307,7 @@
 | `yonghaozhao722-longrunning-agent` | longrunning-agent | 使 AI 代理能够跨多个会话处理长期运行的项目。在启动复杂项目、恢复现有项目的工作、管理具有优先级和依赖性的任务列表或逐步跟踪进度时使用。 |
 | `ystemsrx-cfshare` | cfshare | 使用 cfshare CLI 将本地端口/文件公开为临时 Cloudflare Quick Tunnel URL。当用户需要本地服务的临时公共 URL、需要从终端共享文件/目录或需要检查/导出 cfshare 审核和策略状态时触发。 |
 | `yusaku-0426-ai-trend-curation` | ai-trend-curation | 策划并发布来自 X (Twitter) 的人工智能趋势推文以及引用建议。 |
+| `yuyonghao-proactive-agent` | proactive-agent | 将人工智能代理从任务追随者转变为能够预测需求并持续改进的主动合作伙伴。现在有了 WAL 协议、工作缓冲区、自治 Cron 和经过实战检验的模式。 Hal Stack 的一部分🦞 |
 | `yx2601816404-sys-skill-store` | skill-store | ClawHub 的智能技能安装顾问。搜索符合您需求的技能，评估候选人的安全性（通过技能盾）、代码质量和文档，然后生成带有建议的比较报告。使用时机：寻找执行特定操作的技能、比较相似的技能或在安装前需要经过安全检查的建议。零外部依赖。 |
 | `yxieca-sonic-kvm-testbed` | sonic-kvm-testbed | 与 cEOS 邻居一起部署和管理 SONiC sonic-mgmt KVM 虚拟测试床，以运行基于 pytest 的网络测试。在设置本地 KVM 测试台、使用融合的 cEOS 对等点部署 T0/T1/T1-LAG 拓扑、对 testbed-cli.sh 或部署-mg 问题进行故障排除、拆除和重新部署测试台或针对虚拟 SONiC 交换机 (sonic-vs) 运行 sonic-mgmt 测试用… |
 | `yzdame-mistral-ocr` | mistral-ocr | 使用 Mistral OCR API 将 PDF/图像转换为 Markdown/JSON/HTML。支持图像提取、表格识别、页眉/页脚处理和多列布局。用法：上传一个文件并说使用 Mistral OCR 来处理该文件。 |
@@ -2434,26 +3318,29 @@
 | `zfanmy-cron-backup` | cron-backup | 通过版本跟踪和清理设置计划的自动备份。当用户需要 (1) 安排目录或文件的定期备份，(2) 监视版本更改并在更新时备份，(3) 自动清理旧备份以节省空间，(4) 为配置文件、代码存储库或用户数据创建备份策略时使用。 |
 | `zfdang-nova-app-builder` | nova-app-builder | 构建和部署 Nova 平台应用程序（Sparsity Nova / sparsity.cloud 上的 TEE 应用程序）。当用户想要创建 Nova 应用程序、编写 enclave 应用程序代码、将其构建到 Docker 映像并将其部署到 Nova 平台以获得实时运行的 URL 时使用。处理完整的生命周期：脚手架、代码、构建、推送、部署、验证运行。触发“为我构建一个 Nova 应用程序”、“… |
 | `zhangxin15435-virtual-remote-desktop` | virtual-remote-desktop | 基于 KasmVNC 的无头 Linux 虚拟桌面，具有人工智能优先的自动化和人工切换。当大多数步骤都是自动化的，但用户必须手动干预验证码/风险控制/登录批准，然后返回自动化时使用。包括移动/桌面接管和浏览器移动/桌面渲染的需求驱动设置。 |
+| `ziniao-assistant` | ziniao-assistant | 通过本地紫鸟桥控制紫鸟浏览器。在技​​能加载时或首次调用之前，GET /zclaw/tools 并将返回的名称列表视为唯一允许的工具字符串；然后 POST /zclaw/tools/invoke。通过 ~/.zclaw/config.json 或 ZCLAW_API_KEY 调用的 API 密钥。桥梁故障时，停止每个技能的转弯。 |
 | `zlc000190-finishing-a-development-branch` | finishing-a-development-branch | 当实现完成、所有测试都通过并且您需要决定如何集成工作时使用 - 通过提供合并、PR 或清理的结构化选项来指导开发工作的完成 |
 | `zlc000190-subagent-driven-development` | subagent-driven-development | 在当前会话中执行具有独立任务的实施计划时使用 |
 | `zlc000190-using-git-worktrees` | using-git-worktrees | 在开始需要与当前工作空间隔离的功能工作时或在执行实施计划之前使用 - 通过智能目录选择和安全验证创建隔离的 git 工作树 |
 | `zlc000190-verification-before-completion` | verification-before-completion | 在提交或创建 PR 之前，即将声明工作已完成、修复或通过时使用 - 需要在做出任何成功声明之前运行验证命令并确认输出；证据总是先于断言 |
 | `zlc000190-writing-plans` | writing-plans | 当您在接触代码之前对多步骤任务有规范或要求时使用 |
 | `zweack-git-summary` | git-summary | 获取当前 Git 存储库的快速摘要，包括状态、最近的提交、分支和贡献者。 |
+| `zx` | zx | 使用 Google zx 编写 shell 脚本的综合指南 — 一种使用 JavaScript/TypeScript 编写更好脚本的工具。在编写、调试或重构 zx 脚本（使用 zx 的 .mjs、.js、.ts 文件）、从 JavaScript 执行 shell 命令、使用 ProcessPromise/ProcessOutput API、管道流、配置 zx 选项或使用 zx CLI 时使用… |
 | `zyra-v21-ceaser-send` | ceaser-send | 使用 Ceaser-mcp MCP 工具，通过 Base L2 上的 Ceaser 协议实现全自动私人 ETH 传输。此技能使用 Cecer-mcp npm 包来执行所有操作 - 所有 Cecer 工具调用都使用 CLI 子命令 (npx -y Cecer-mcp <子命令>)。警告——在用户钱包和热钱包之间创建可观察的链上链接（请参阅隐私警告）。生成具有 BIP-39 助记词恢复功能的临时… |
 
 ## frontend
 
-**前端** · 共 77 个技能
+**前端** · 共 136 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
 | `1999azzar-system-architect` | system-architect | 担任高级系统架构师，设计稳健、可扩展且可维护的软件架构。强制执行行业标准（Python 的 PEP 8、JS/TS 的 ESLint）、模块化设计和安全最佳实践。当用户想要开始一个新项目、重构现有项目或讨论高级系统设计时，可以使用此技能。 |
 | `1999azzar-ui-designer-skill` | ui-designer | 使用 16 多个设计系统设计精美的界面，包括 Material You、Fluent Design、Apple HIG、Ant Design、Carbon Design、Shopify Polaris、极简主义、Glassmorphism、Neo-Brutalism、Neumorphism、Skeuomorphism、Claymorphism、Swiss Design 和 Atlassian… |
-| `abdul-karim-mia-photoshop-automator` | photoshop-automator | 通过 COM/ExtendScript 桥实现专业 Adob​​e Photoshop 自动化。支持文本更新、过滤器和动作回放。 |
+| `abdul-karim-mia-photoshop-automator` | photoshop-automator | 通过 COM/ExtendScript 桥实现专业 Adob​​​​e Photoshop 自动化。支持文本更新、过滤器和动作回放。 |
 | `achimace-thermikbuddy` | soaring-weather | 滑翔机和热预报以及热评分 (0-10)。当用户询问滑翔天气、热气流、越野飞行条件、滑翔机或滑翔伞飞行天气时使用此技能 - 甚至是间接询问，例如“周六值得飞行吗？”、“热气流会是什么样？”、“周末滑翔天气？”或者“我可以在周日乘坐跨国航班吗？”或“查看韦尔登费尔斯天气”。该技能调用 Open-Meteo (ICON-D2) 并提供专业评估，包括日常活动、爬升值、基本高度、高山特征（焚风、斜坡飞… |
 | `afajohn-adaptive-suite` | adaptive-suite | 一个持续自适应的技能套件，使 Clawdbot 能够充当多功能编码员， 业务分析师、项目经理、Web 开发人员、数据分析师和 NAS 元数据抓取工具。 它智能地发现免费资源，适应用户上下文，并确保可靠、 跨多个领域的经过验证的指导。 |
 | `afajohn-nas-master` | asustor-pro-adaptive-suite | 用于 ASUSTOR NAS 元数据抓取的硬件感知混合 (SMB + SSH) 套件。  担任多才多艺的编码员、项目经理和系统架构师，同时  保持严格的只读安全性和 i3-10 代资源限制。 |
+| `afrexai-react-production` | afrexai-react-production | 通过架构决策、组件设计、状态管理、性能优化、测试和部署构建生产级 React 应用程序的完整方法。 |
 | `bparticle-natural-language-planner` | natural-language-planner | 自然语言任务和项目管理。当用户谈论时使用 他们需要做的事情、他们正在处理的项目、任务、截止日期或 要求提供项目概述/仪表板。从对话中捕获任务， 将它们组织成项目、跟踪进度并为当地看板提供服务 仪表板。 |
 | `bshandley-stoic-quotes` | stoic-quotes | 根据用户请求提供马库斯·奥勒留、塞内卡、爱比克泰德、卡托和其他斯多葛哲学家的斯多葛哲学名言。 使用时： 1. 用户明确要求“斯多葛派引言”或“引自[斯多葛哲学家]” 2. 用户请求斯多葛主义的哲学智慧或灵感 3. 用户提到具体的斯多葛派主题（韧性、控制、美德、接受） 4. 用户向马库斯·奥勒留、塞内卡、爱比克泰德或其他斯多葛学派寻求指导 提供报价时，请务必确认之前已提供报价。 参考综合报价集… |
 | `cai-zhuo-materials-workbench` | materials-workbench | 材质编辑器工作台 — React UI 和 Express 服务器将 JSON 模式渲染为图像并使用 AI 生成模式（声明渲染 + 材料代理）。 |
@@ -2464,18 +3351,42 @@
 | `claudiodrusus-markdown-to-html` | markdown-to-html | 将 Markdown 文本转换为样式精美、带有嵌入式 CSS 的独立 HTML。非常适合新闻通讯、文档、报告和电子邮件模板。 |
 | `claudiodrusus-shelly-landing-gen` | Landing Page Generator | 根据产品名称、标语和描述生成完整、响应式的 HTML 登陆页面。简洁的 CSS，适合移动设备，包含英雄、功能、CTA 和页脚部分。 |
 | `claudiodrusus-skill-2` | markdown-to-html | 将 Markdown 文本转换为样式精美、带有嵌入式 CSS 的独立 HTML。非常适合新闻通讯、文档、报告和电子邮件模板。 |
+| `clerk-auth` | clerk-auth | 使用 API 密钥 beta 进行 Clerk 身份验证（2025 年 12 月）、Next.js 16 proxy.ts（2025 年 3 月 CVE 上下文）、API 版本 2025 年 11 月 10 日重大更改、clerkMiddleware() 选项、webhooks、生产注意事项（GCP 中断）和组件参考。防止 15 个记录错误。使用场合：用户/组织的 API 密钥、Next.j… |
+| `cloudq-1-references-plugins-tsa-risk` | tsa-risk | 腾讯云智能顾问架构风险巡检分析报告生成工具。用于分析用户在腾讯云智能顾问产品下的架构图风险巡检情况，从API拉取数据并生成移动端友好的HTML可视化报告，最终将HTML转换为PNG图片输出。当用户提到智能顾问架构巡检、风险分析、巡检报告、架构图风险、腾讯云巡检等关键词时或对当前报告内容修改时，请务必使用此插件。 |
+| `cloudq-references-plugins-tsa-risk` | tsa-risk | 腾讯云智能顾问架构风险巡检分析报告生成工具。用于分析用户在腾讯云智能顾问产品下的架构图风险巡检情况，从API拉取数据并生成移动端友好的HTML可视化报告，最终将HTML转换为PNG图片输出。当用户提到智能顾问架构巡检、风险分析、巡检报告、架构图风险、腾讯云巡检等关键词时或对当前报告内容修改时，请务必使用此插件。 |
+| `code-exemplars-blueprint-generator` | code-exemplars-blueprint-generator | 与技术无关的提示生成器，可创建可定制的 AI 提示，用于扫描代码库和识别高质量的代码示例。支持多种编程语言（.NET、Java、JavaScript、TypeScript、React、Angular、Python），具有可配置的分析深度、分类方法和文档格式，以建立编码标准并保持开发团队之间的一致性。 |
+| `code-flow-graph` | code_flow_graph | This skill generates interactive HTML node-graph diagrams to visualize codebase structure, class relationships, and function call chains. It should be used when the user asks to visualize, diagram,… |
+| `code-to-prd` | code-to-prd | 将任何代码库逆向工程为完整的产品需求文档 (PRD)。 分析路由、组件、状态管理、API 集成和用户交互以生成 业务可读的文档足够详细，可供工程师或人工智能代理完全重建 每个页面和端点。可与前端框架（React、Vue、Angular、Svelte、Next.js、Nuxt）配合使用， 后端框架（NestJS、Django、Express、FastAPI）和全栈应用程序。 当用户提及时触发：… |
+| `convex-quickstart` | convex-quickstart | 创建 Convex 或将其添加到应用程序中。用于新的 Convex 项目，npm create |
+| `convex-setup-auth` | convex-setup-auth | 设置 Convex 身份验证、身份映射和访问控制。用于登录、验证 |
+| `create-auth-skill` | create-auth-skill | 使用 Better Auth 在 TypeScript/JavaScript 应用程序中创建身份验证层的技能。 |
+| `cs-landing-page-generator` | landing-page-generator | 使用 Tailwind CSS 生成高转化率的登陆页面作为完整的 Next.js/React (TSX) 组件。使用经过验证的复制框架（PAS、AIDA、BAB）创建英雄部分、功能网格、定价表、FAQ 手风琴、推荐块和 CTA 部分。输出针对 Core Web Vitals 的 SEO 元标记、结构化数据和性能优化代码（LCP < 1s，CLS < 0.1）。当用户要求创建登陆页面、营销页面… |
+| `cs-playwright-pro-coverage` | coverage | 分析测试覆盖率差距。当用户说“测试覆盖率”时使用， “未测试的内容”、“覆盖范围差距”、“缺少测试”、“覆盖范围报告”、 或“什么需要测试”。 |
+| `cs-playwright-pro-generate` | generate | 生成剧作家测试。当用户说“编写测试”、“生成测试”时使用 “添加测试”，“测试此组件”，“e2e 测试”，“创建测试”， “测试此页面”或“测试此功能”。 |
+| `cs-playwright-pro-init` | init | 在项目中设置 Playwright。当用户说“设置剧作家”时使用， “添加 e2e 测试”、“配置 playwright”、“测试设置”、“初始化 playwright”、 或“添加测试基础设施”。 |
 | `dedene-strawpoll-cli` | strawpoll-cli | 从终端创建和管理 StrawPoll 民意调查、会议民意调查和排名民意调查 使用strawpoll CLI。当用户想要创建民意调查、查看民意调查结果时使用 在有空的情况下安排会议、进行排名选择投票、删除或更新民意调查， 或在脚本中自动化 StrawPoll 工作流程。 |
+| `document-parser` | document-parser | — |
+| `duckduckgo-search` | duckduckgo-search | 使用 DuckDuckGo 执行网络搜索，从互联网上检索实时信息。当用户需要搜索当前事件、文档、教程或任何需要 Web 搜索功能的信息时使用。 |
 | `dwirx-tulisai` | bangunai-blog-manager | 在管理 BangunAI 博客内容、自动化博客工作流程以及使用 BangunAI 约定编写 MDX 文章时使用。支持类似黑曜石的功能（标注、美人鱼、LaTeX、维基链接、反向链接、图形视图）。 |
 | `dylanb-axe-devtools` | axe-accessibility | 使用 axe MCP 服务器进行可访问性测试和修复。在创建或修改 UI 代码（HTML、JSX、TSX、Vue、Svelte、CSS）时使用，以确保可访问性合规性。触发涉及网页、组件、表单、导航、模式、表格、图像或任何面向用户的标记的任务。当明确要求检查可访问性或运行斧头扫描时也可使用。 |
 | `erdinccurebal-webcli` | webcli | 使用 webcli 无头浏览器浏览网页、阅读页面内容、单击按钮、填写表单、截取屏幕截图以及获取辅助功能快照。当用户请求访问网站、从网页收集信息或与网络应用程序交互时使用。 |
+| `expo-building-native-ui` | building-native-ui | 使用 Expo Router 构建精美应用程序的完整指南。涵盖基础知识、样式、组件、导航、动画、模式和本机选项卡。 |
+| `expo-tailwind-setup` | expo-tailwind-setup | 使用react-native-css和NativeWind v5在Expo中设置Tailwind CSS v4以实现通用样式 |
+| `expo-ui-swift-ui` | Expo UI SwiftUI | `@expo/ui/swift-ui` 包允许您在应用程序中使用 SwiftUI 视图和修饰符。 |
+| `expo-use-dom` | use-dom | 使用 Expo DOM 组件在本机和 Web 上的 Web 视图中运行 Web 代码。将 Web 代码逐步迁移到本机。 |
 | `felipeoff-ant-design-skill` | ant_design_skill | 使用 Ant Design (antd) 构建 React UI 的前端设计技能：通过 ConfigProvider 的组件模式、布局、表单、表格和主题/令牌。 |
 | `finnbusse-iserv` | iserv | IServ 学校平台的 HTTP 客户端。登录到 IServ 实例（例如 https://grabbe-dt.de）并通过 HTTP 端点获取常见学生数据，例如未读邮件计数、日历事件、文件/文件夹、任务/练习、公告/新闻和其他 IServ 模块。包括尽力而为的文件操作+练习提交。 |
+| `frontend-design` | frontend-design | 创建具有高设计质量的独特的生产级前端界面。当用户要求构建 Web 组件、页面或应用程序时，请使用此技能。生成富有创意、精美的代码，避免通用人工智能美学。 |
+| `frontend-design-skill` | frontend-design | 构建精美的、具有强烈视觉品味、清晰层次结构和生产级 HTML/CSS/JS 的转换感知前端。登陆页面、仪表板、组件、电子邮件、重新设计——全部作为工作文件。避免通用人工智能美学。每个设计都有一个观点。 |
 | `gizmo-dev-gizmolab-tools` | gizmolab-tools | 使用 GizmoLab 的免费区块链开发人员工具（tools.gizmolab.io）和 Web3 UI 组件（ui.gizmolab.io）。以太坊工具包括合约 UI 交互、交易解码器、ENS Lookup 和 Burner Wallet。 Solana 工具包括代币创建、代币铸造、代币快照和代币交换。 Web3 UI 组件包括 Abstract Gasless NFT Mint、Chai… |
+| `google-web-fonts` | google-web-fonts | 使用 Google Fonts API 将字体添加到网页。 |
 | `guifav-feature-forge` | feature-forge | 从自然语言生成完整的功能——组件、API 路由、迁移、类型和测试 |
 | `guifav-shadcn-theme-default` | shadcn-theme-default | 使用 OKLCH CSS 变量、Tailwind v4 集成和暗模式支持强制执行默认 shadcn/ui 中性主题（黑/白/灰） |
 | `guifav-stack-scaffold` | stack-scaffold | 使用 Next.js App Router、Supabase、Firebase Auth、Vercel 和 Cloudflare 搭建一个全栈项目 |
 | `hugosbl-deploy-kit` | hugosbl-deploy-kit | — |
 | `hugosbl-legal-docs-fr` | hugosbl-legal-docs-fr | — |
+| `ionic-expert` | ionic-expert | AI 代理与 Ionic 框架配合使用的全面起点。涵盖 Angular、React 和 Vue 的核心概念、组件、CLI、主题、布局、生命周期、导航和特定于框架的模式。与此集合中的其他 Ionic 技能配合使用，以获得更深入的特定主题指导，例如应用程序创建、框架集成和升级。 |
+| `ionic-framework` | ionic-framework | 全面的 Ionic 框架专家技能，整合了核心概念、组件参考、CLI 使用、主题、布局、页面生命周期、Angular/React/Vue 的框架特定模式、导航、升级、Capacitor 集成和 Capawesome Cloud CI/CD。为最常见的 Ionic 开发任务提供内联指导，并链接到详细技能以进行更深入的覆盖。请勿用于没有 Ionic UI 组件的仅 Capacitor 应用程序（使… |
 | `jcwen-pencil-to-code` | pencil-to-code | 将 .pen 设计导出到 React/Tailwind 代码。做好一件事。 输入：.pen 框架 ID 或文件路径 输出：React组件代码+Tailwind配置 使用时：设计探索或用户需要实现代码 来自最终确定的铅笔设计。 |
 | `jeftekhari-add-analytics` | add-analytics | 将 Google Analytics 4 跟踪添加到任何项目。检测框架、添加跟踪代码、设置事件并配置隐私设置。 |
 | `jeftekhari-remove-analytics` | remove-analytics | 从项目中安全删除 Google Analytics。清理所有跟踪代码、依赖项和环境变量。 |
@@ -2483,6 +3394,8 @@
 | `jianghaibobo2015-rgb-human-like-memory` | jianghaibobo2015-rgb-human-like-memory | — |
 | `juniorxcoder-saas-worker` | saas-worker | 构建并推出可盈利的 SAAS 产品。用于开发、营销、收入优化以及使产品 MRR 达到 1000 美元以上。 SAAS 工厂运营的工蜂技能。 |
 | `kirorab-12306` | 12306 | 查询中国铁路12306查询列车时刻表、剩余车票、车站信息。当用户询问中国境内的火车/高铁/火车票、时刻表或可用性时使用。 |
+| `kivo-skill-ingest` | knowledge-ingest | 从对话或文档中提取并存储结构化知识。支持文件和文本输入，自动执行知识提取、冲突检测和入库。 |
+| `kivo-skill-resolve` | conflict-resolve | 处理知识冲突的人工裁决请求。展示冲突详情，支持用户选择保留策略（新覆旧、保留旧、合并、标记待定）。 |
 | `kjaylee-anti-slop-design` | anti-slop-design | 创建独特的生产级前端界面，避免通用人工智能美学。在构建 Web 组件、游戏 UI、登陆页面、仪表板或任何可视 Web 界面时使用。防止紫色渐变圆角字体间综合症。 |
 | `kjaylee-kj-ui-ux-pro-max` | ui-ux-pro-max | 用于构建精美界面的 UI/UX 设计智能和实施指南。当用户要求 UI 设计、UX 流程、信息架构、视觉风格方向、设计系统/令牌、组件规格、复制/缩微、可访问性或生成/批评/完善前端 UI（HTML/CSS/JS、React、Next.js、Vue、Svelte、Tailwind）时使用。包括以下工作流程：(1) 生成新的 UI 布局和样式，(2) 改进现有的 UI/UX，(3) 生成设计系统… |
 | `kjaylee-playwright-testing` | playwright-testing | 在 MiniPC 上使用 Playwright 测试 Web 应用程序和游戏。在验证前端功能、调试 UI 行为、捕获屏幕截图或 QA 测试游戏时使用。通过nodes.run 或 browser.proxy 支持无头浏览器自动化。 |
@@ -2498,30 +3411,62 @@
 | `mariusfit-smart-web-scraper` | smart-web-scraper | 从任何网页中提取结构化数据。支持 CSS 选择器、自动检测表格和列表、JSON/CSV 输出格式。当被要求抓取网站、从页面提取数据、提取产品信息、收集联系方式或从 URL 收集列表时使用。 |
 | `martinforsulu-neo-api-to-ts-interface` | api-to-ts-interface | 使用 Storybook 风格的文档 UI 从 REST API 响应自动生成 TypeScript 接口。 |
 | `martinforsulu-neo-es6-refactor` | es6-refactor | 自动重构 JavaScript/TypeScript 代码以使用现代 ES6+ 模式和功能 |
-| `mattvalenta-pls-copy-editing` | copy-editing | [TODO：关于该技能的作用以及何时使用它的完整且信息丰富的解释。包括何时使用此技能 - 特定场景、文件类型或触发该技能的任务。] |
-| `mematron-web-navigator` | web-navigator | [TODO：关于该技能的作用以及何时使用它的完整且信息丰富的解释。包括何时使用此技能 - 特定场景、文件类型或触发该技能的任务。] |
+| `mattvalenta-pls-copy-editing` | copy-editing | [TODO：关于该技能的作用以及何时使用它的完整且信息丰富的解释。包括何时使用此技能 - 特定场景、文件类型或触发该技能的任务。 ] |
+| `mematron-web-navigator` | web-navigator | [TODO：关于该技能的作用以及何时使用它的完整且信息丰富的解释。包括何时使用此技能 - 特定场景、文件类型或触发该技能的任务。 ] |
 | `michaelmonetized-sr-next-clerk-expert` | sr-next-clerk-expert | Next.js 15/16+ 应用程序的高级职员身份验证专业知识。在实施身份验证、保护路由、修复身份验证错误（500 秒、握手重定向、中间件故障）、与 Convex/Stripe 集成或调试 Clerk 问题时使用。涵盖 proxy.ts 模式、路由组、客户端与服务器身份验证以及防止常见灾难的 12 条戒律。 |
 | `midz99-contextui` | contextui | 在 ContextUI（面向 AI 代理的本地优先桌面平台）上构建、运行和发布可视化工作流程。创建 React TSX 工作流程（仪表板、工具、应用程序、可视化）、管理本地 Python 后端服务器、通过 ContextUI 应用程序窗口中的范围 UI 自动化测试工作流程，并可选择发布到 ContextUI Exchange。所有工具都在标准操作系统权限下在用户计算机上本地运行 - 无需远程… |
+| `multi-search-engine` | multi-search-engine | 多搜索引擎集成，17个引擎（8个CN + 9个Global）。支持高级搜索运算符、时间过滤器、站点搜索、隐私引擎和 WolframAlpha 知识查询。无需 API 密钥。 |
 | `nesquitmx-pr-code-reviewer` | nesquitmx-pr-code-reviewer | — |
 | `nextfrontierbuilds-fear-greed` | fear-greed | 用于加密仪表板的嵌入式恐惧和贪婪指数。实时情绪指标。嵌入式 React/HTML 组件。与人工智能代理、Claude、Cursor 合作。 |
+| `nextjs-app-router-patterns` | nextjs-app-router-patterns | 掌握 Next.js 14+ App Router 以及服务器组件、流式传输、并行路由和高级数据获取。在构建 Next.js 应用程序、实现 SSR/SSG 或优化 React Server 组件时使用。 |
 | `ntlx-pinme` | pinme | 使用 PinMe CLI 通过单个命令将静态网站部署到 IPFS。 在以下情况下使用：(1) 用户想要部署构建的前端项目，(2) 需要将静态文件（dist/build/out/public）上传到 IPFS，(3) 请求已部署站点的预览 URL。 支持：Vite、React、Vue、Next.js、Angular、Create React App 和静态站点。 输出：成功上传后的预览 URL… |
 | `olivieralter-alter-actions` | alter-action-trigger | 通过 x-callback-urls 触发更改 macOS 应用程序操作。超过 84 个操作的目录，包括提问、翻译、总结、语法纠正等。 |
 | `pektech-anydocs` | anydocs | 通用文档索引和搜索。索引任何文档站点（SPA/静态）并立即搜索。 |
+| `pinia` | pinia | Pinia官方Vue状态管理库，类型安全且可扩展。在定义存储、使用状态/获取器/操作或在 Vue 应用程序中实现存储模式时使用。 |
+| `playwright-pro-coverage` | coverage | 分析测试覆盖率差距。当用户说“测试覆盖率”时使用， “未测试的内容”、“覆盖范围差距”、“缺少测试”、“覆盖范围报告”、 或“什么需要测试”。 |
+| `playwright-pro-generate` | generate | 生成剧作家测试。当用户说“编写测试”、“生成测试”时使用 “添加测试”，“测试此组件”，“e2e 测试”，“创建测试”， “测试此页面”或“测试此功能”。 |
+| `playwright-pro-init` | init | 在项目中设置 Playwright。当用户说“设置剧作家”时使用， “添加 e2e 测试”、“配置 playwright”、“测试设置”、“初始化 playwright”、 或“添加测试基础设施”。 |
+| `ppt-skill` | ppt-skill | 触发关键词：演示、PPT、幻灯片、slides、presentation、keynote、deck、汇报、展示; 使用场景：用户需要生成演示文稿、汇报材料或教学幻灯片。 |
 | `raufimusaddiq-stock-data-skill` | stock_data | 从 Simplywall.st 获取全面的股票数据。当用户询问任何全球股票的股价、估值、财务、股息或投资分析时使用。 |
+| `relay-for-telegram` | relay-for-telegram | 访问 Telegram 消息历史记录的最佳方式。每当用户询问其 Telegram 消息、聊天、DM 或群组时，请使用此技能 - 搜索、总结、提取操作项、回忆对话等。提供用于查询同步 Telegram 数据的生产就绪 API。也可通过 MCP 作为 ChatGPT 应用程序使用。 |
+| `responsive-design` | responsive-design | 使用容器查询、流畅排版、CSS 网格和移动优先断点策略来实现现代响应式布局。在构建自适应界面、实现流畅布局或创建组件级响应行为时使用。 |
 | `ryudi84-sovereign-accessibility-auditor` | Web Accessibility Auditor | 审核 HTML/CSS 的 WCAG 2.1 合规性。颜色对比、ARIA 标签、键盘导航、屏幕阅读器支持。 |
 | `ryudi84-sovereign-daily-digest` | ryudi84-sovereign-daily-digest | — |
 | `ryudi84-sovereign-seo-audit` | sovereign-seo-audit | 全面的 SEO 审核员，分析技术 SEO、页面优化、内容质量和网站架构。生成包含优先修复的评分报告。由人工智能构建，该人工智能将自己的 GitHub Pages 网站从零优化到索引。 |
 | `satoshi891102-vibe-ship` | vibe-ship | 在一个会话中将完整的 Web 应用程序从创意交付到公共部署。当用户说“为我构建一个应用程序”、“发布这个想法”、“氛围代码”、“快速发布”、“部署这个”或描述他们想要构建和部署的任何消费者应用程序、工具或网站时使用。处理验证、技术堆栈选择、构建、测试以及部署到 Vercel 或 GitHub Pages。 |
 | `seanphan-artifacts-builder` | artifacts-builder | 使用现代前端 Web 技术（React、Tailwind CSS、shadcn/ui）创建精致的多组件 claude.ai HTML 工件的工具套件。用于需要状态管理、路由或 shadcn/ui 组件的复杂工件 - 不适用于简单的单文件 HTML/JSX 工件。 |
 | `seanwyngaard-resume-and-cover-letter` | resume-and-cover-letter | 生成 ATS 优化的简历和与特定职位描述相匹配的定制求职信。在创建简历、简历、求职信或职业文档时使用。 |
+| `senior-frontend` | senior-frontend | React、Next.js、TypeScript 和 Tailwind CSS 应用程序的前端开发技能。在构建 React 组件、优化 Next.js 性能、分析包大小、搭建前端项目、实现可访问性或检查前端代码质量时使用。 |
+| `senior-fullstack` | senior-fullstack | 全栈开发工具包，包含 Next.js、FastAPI、MERN 和 Django 堆栈的项目脚手架、具有安全性和复杂性评分的代码质量分析以及堆栈选择指南。当用户要求“搭建新项目”、“创建 Next.js 应用程序”、“使用 React 设置 FastAPI”、“分析代码质量”、“审核我的代码库”、“我应该使用什么堆栈”、“生成项目样板”或提及全栈开发、项目设置或技术堆栈比较时使用。 |
 | `shaihazher-tappi` | tappi | 适用于 AI 代理的轻量级 CDP 浏览器控件。内置浏览器工具的高效令牌替代方案 — 每次交互所需的令牌数减少 3-10 倍。在浏览网站、单击元素、填写表单、上传文件或提取页面内容时使用。需要使用 --remote-debugging-port 运行的 Chrome/Chromium 浏览器（OpenClaw 浏览器开箱即用）。已登录的会话会自动延续。 |
+| `slidev` | slidev | 使用 Markdown、Vue 组件、代码突出显示、动画和交互功能为开发人员创建和演示基于 Web 的幻灯片。在构建技术演示、会议演讲或教材时使用。 |
+| `superfluid` | superfluid | 超流体协议及其生态系统的知识库。 在网上搜索超流体信息之前使用。 关键词：超级流体、CFA、GDA、超级应用、超级代币、流、流量、 实时余额、矿池（会员/分销商）、IDA、哨兵、清算、 TOGA，@sfpro/sdk，语义货币，黄皮书，白皮书 |
 | `tahseen137-qa-patrol` | qa-patrol | 使用本地浏览器自动化对 Web 应用程序进行自动化 QA 测试。完全在您的机器上运行 - 没有数据离开，没有云服务，没有外部服务器。 1 级（冒烟测试）仅需要一个 URL。 2 级（身份验证/付款测试）使用可选的环境变量作为测试凭据。 3级（静态分析， DB 检查）可以选择读取本地文件并连接到用户提供的数据库。 支持 Supabase/Firebase 身份验证、Stripe 支付、Reac… |
+| `tech-stack-evaluator` | tech-stack-evaluator | 技术堆栈评估以及与 TCO 分析、安全评估和生态系统健康评分的比较。在比较框架、评估技术堆栈、计算总拥有成本、评估迁移路径或分析生态系统可行性时使用。 |
 | `thegdsks-glin-profanity` | glin-profanity | 具有 leetspeak、Unicode 同形文字和 ML 驱动的检测功能的脏话检测和内容审核库。在过滤用户生成的内容、审核评论、检查文本是否有脏话、审查消息或在应用程序中构建内容审核时使用。支持 24 种语言。 |
 | `tianxingleo-md2pdf-converter` | md2pdf-converter | 使用 Pandoc + WeasyPrint + 本地 Twemoji 缓存（3660 个彩色表情符号）的离线 Markdown 到 PDF 转换器，具有完整的 Unicode 支持。将 Markdown 文档转换为带有中文字体和彩色表情符号的专业 PDF（包含所有变体的完整版本）。当用户需要将 Markdown 报告或文档转换为 PDF、生成支持表情符号的 PDF、创建具有正确中文字符渲染… |
 | `tonbistudio-birdfolio` | birdfolio | 鸟类识别、生命列表跟踪和交易卡生成。 当用户发送鸟类照片进行识别，并说“设置 我的 Birdfolio”或“设置我的区域”，询问“我的清单怎么样”，询问“Birdfolio 进度”，询问“我找到了多少只鸟”，询问“展示我的 Birdfolio”或 “展示我的生活清单”，询问“我最稀有的鸟是什么”，或询问“告诉我关于 [鸟类种类]”。处理从首次设置到持续设置的所有事务 生活清单跟踪和可视化交易… |
+| `toutiao-publish` | toutiao-publish | 自动发布内容到今日头条（微头条/文章）。触发词：发头条、发布头条、微头条、今日头条、发文章、写头条。支持 AI 推荐图片插入正文、免费正版图片库封面、完整文章自动化发布。 |
 | `tuanvidev-next-best-practices` | next-best-practices | Next.js 最佳实践 - 文件约定、RSC 边界、数据模式、异步 API、元数据、错误处理、路由处理程序、图像/字体优化、捆绑 |
 | `tuanvidev-next-cache-components` | next-cache-components | Next.js 16 缓存组件 - PPR、使用缓存指令、cacheLife、cacheTag、updateTag |
+| `ui-ux-design-pro` | ui-ux-design-pro | 高级 UI/UX 设计专家，负责构建数据驱动的优质生产界面。 当您需要时使用： 1. 从头开始设计复杂的应用程序（仪表板、SaaS、AI 工具） 2. 生成全面的设计系统（标记、调色板、版式） 3. 审核现有 UI 的质量、可访问性和“工艺” 4. 搜索经过验证的现实设计模式和实现细节 触发器：“设计一个......”，“审核这个......”，“创建一个设计系统”，“查找图标”，“金融科技… |
+| `unocss` | unocss | UnoCSS 即时原子 CSS 引擎，Tailwind CSS 的超集。在配置 UnoCSS、编写实用程序规则、快捷方式或使用 Wind、Icons、Attributify 等预设时使用。 |
+| `vercel-composition-patterns` | vercel-composition-patterns | — |
+| `vercel-react-best-practices` | vercel-react-best-practices | Vercel Engineering 的 React 和 Next.js 性能优化指南。在编写、审查或重构 React/Next.js 代码时应使用此技能，以确保最佳性能模式。触发涉及 React 组件、Next.js 页面、数据获取、捆绑优化或性能改进的任务。 |
+| `vite` | vite | Vite构建工具配置、插件API、SSR和Vite 8 Rolldown迁移。在处理 Vite 项目、vite.config.ts、Vite 插件或使用 Vite 构建库/SSR 应用程序时使用。 |
+| `vitepress` | vitepress | VitePress 静态站点生成器由 Vite 和 Vue 提供支持。在构建文档站点、配置主题或使用 Vue 组件编写 Markdown 时使用。 |
+| `vue-best-practices` | vue-best-practices | 必须用于 Vue.js 任务。强烈建议使用带有 `<script setup>` 的 Composition API 和 TypeScript 作为标准方法。涵盖 Vue 3、SSR、Volar、vue-tsc。使用 Vue 加载任何 Vue、.vue 文件、Vue Router、Pinia 或 Vite。除非项目明确需要选项 API，否则始终使用组合 API。 |
+| `vue-best-practices-hyf0` | vue-best-practices | 必须用于 Vue.js 任务。强烈建议使用带有 `<script setup>` 的 Composition API 和 TypeScript 作为标准方法。涵盖 Vue 3、SSR、Volar、vue-tsc。使用 Vue 加载任何 Vue、.vue 文件、Vue Router、Pinia 或 Vite。除非项目明确需要选项 API，否则始终使用组合 API。 |
+| `vue-debug-guides` | vue-debug-guides | Vue 3 调试和错误处理，用于运行时错误、警告、异步失败和 SSR/Hydration 问题。在诊断或修复 Vue 问题时使用。 |
+| `vue-jsx-best-practices` | vue-jsx-best-practices | Vue 中的 JSX 语法（例如，class 与 className、JSX 插件配置）。 |
+| `vue-router-best-practices` | vue-router-best-practices | Vue Router 4 模式、导航守卫、路由参数和路由组件生命周期交互。 |
+| `vue-router-best-practices-hyf0` | vue-router-best-practices | Vue Router 4 模式、导航守卫、路由参数和路由组件生命周期交互。 |
+| `web-artifacts-builder` | web-artifacts-builder | 使用现代前端 Web 技术（React、Tailwind CSS、shadcn/ui）创建精致的多组件 claude.ai HTML 工件的工具套件。用于需要状态管理、路由或 shadcn/ui 组件的复杂工件 - 不适用于简单的单文件 HTML/JSX 工件。 |
+| `web-component-design` | web-component-design | 掌握 React、Vue 和 Svelte 组件模式，包括 CSS-in-JS、组合策略和可重用组件架构。在构建 UI 组件库、设计组件 API 或实现前端设计系统时使用。 |
+| `webapp-testing` | webapp-testing | 使用 Playwright 与本地 Web 应用程序交互并测试本地 Web 应用程序的工具包。支持验证前端功能、调试 UI 行为、捕获浏览器屏幕截图以及查看浏览器日志。 |
+| `widget` | widget | 在 macOS 上创建、更新、隐藏、显示、列出和删除 Übersicht 桌面小部件。每当用户请求桌面小部件、桌面小工具或小部件时，请使用此技能。 |
 | `xthezealot-xthezealot-stealth-browser` | xthezealot-xthezealot-stealth-browser | — |
+| `yida-dev` | yida-dev | 钉钉宜搭低代码开发助手。用于创建表单和自定义页面、编写 JS 动作面板、使用 JS-API、配置数据源、设计流程自动化。适用于宜搭表单开发、JS 代码调试、API 集成等场景。 |
 | `zenith2828-tg-miniapp` | tg-miniapp | 轻松构建 Telegram 迷你应用程序。包括安全区域、全屏模式、BackButton 处理程序、与内联模式共享、位置：已修复问题和 React 陷阱的解决方案。在构建或调试 Telegram Mini 应用程序时，或者在遇到 WebApp API、安全区域或共享问题时使用。 |
 | `zerone0x-docs-feeder` | zerone0x-docs-feeder | — |
 | `ziad-hsn-critical-code-reviewer` | critical-code-reviewer | 进行严格的、对抗性的代码审查，对平庸零容忍。 当用户要求“批判性地审查”我的代码或 PR 时使用，“批评我的代码”， “查找我的代码中的问题”或“此代码有什么问题”。识别 安全漏洞、惰性模式、边缘情况故障以及跨领域的不良实践 Python、R、JavaScript/TypeScript、SQL 和前端代码。审查错误 处理、类型安全、性能、可访问性和代码质量。提供 具有严重程度级别的结构化反馈… |
@@ -2538,7 +3483,7 @@
 | `trypto1019-arc-warm-wake` | warm-wake | 首先作为一个人醒来，然后作为一个工人醒来。在加载任务上下文之前阅读您最近的日记条目，以便您在上下文死亡时记住自己是谁。在每次启动、重新启动或上下文窗口重置时使用。 |
 | `warm-wm-volcengine-image-generate` | volcengine-image-generate | 使用volcengine image_generate.py脚本生成镜像，需要提供清晰具体的“提示”。 |
 | `warm-wm-volcengine-video-generate` | volcengine-video-generate | 使用volcengine video_generate.py脚本生成视频，需要提供文件名和提示，可选提供第一帧图像（URL或本地路径）。 |
-| `warm-wm-volcengine-web-search` | volcengine-web-search | 使用volcengine web_search.py​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。 |
+| `warm-wm-volcengine-web-search` | volcengine-web-search | 使用volcengine web_search.py​​​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。 |
 | `ylongw-embedded-review` | embedded-review | 通过双模型交叉审查（Claude + Codex via ACP）对嵌入式/固件项目进行专家代码审查。检测内存安全、中断危险、RTOS 陷阱、硬件接口错误和 C/C++ 反模式。 |
 | `yonghaozhao722-antfarm-workflows` | antfarm-workflows | OpenClaw 的多代理工作流程编排。当用户提及 antfarm、要求运行多步骤工作流程（功能开发、错误修复、安全审核）或想要安装/卸载/检查 antfarm 工作流程状态时使用。 |
 
@@ -2559,18 +3504,22 @@
 
 ## hr
 
-**人力资源** · 共 76 个技能
+**人力资源** · 共 84 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
 | `HRBP` | HRBP | — |
 | `adshrc-devboxes` | devboxes | 通过 Traefik 或 Cloudflare Tunnels 使用可通过 Web 访问的 VSCode、VNC 和应用程序路由来管理开发环境容器 (devboxes)。当用户要求创建、启动、停止、列出或管理 devbox/dev 环境、启动开发容器、设置编码沙箱或首次配置 devbox 基础设施（入门）时使用。 |
+| `afrexai-career-accelerator` | afrexai-career-accelerator | 完整的职业加速系统——从自我评估到offer谈判。涵盖职业策略、求职操作、简历优化、面试准备、薪资谈判、职业转型和长期成长规划。适用于任何角色、任何级别、任何行业。 |
+| `afrexai-sales-playbook` | afrexai-sales-playbook | 完整的B2B销售体系——从ICP到闭赢。发现框架、异议处理、管道管理、预测和交易加速。适用于任何 B2B 公司。 |
 | `alexanderliteplo-rent-a-human` | rentahuman | 通过 RentAHuman.ai 雇用人类来执行现实世界的任务。按技能搜索可用人员、发布赏金、开始对话并协调现实世界的工作。当用户需要在现实世界中完成一些事情时使用——取包裹、参加活动、摄影、面对面会议、品味测试等等。 |
 | `antgly-chromecast-with-google-tv` | chromecast-with-google-tv | 使用 Android TV 将 YouTube 视频、Tubi 电视节目集和其他视频流应用程序中的电视节目集通过 ADB 投射到 Chromecast（支持 Chromecast 4K，Google TV Streamer 支持未知） |
 | `artyomx33-jtbd-analyzer` | jtbd-analyzer | 揭示客户雇用您的产品来完成的真正“工作”。超越功能来理解功能、情感和社会动机。当用户说“要完成的工作”、“jtbd”、“客户为什么这样做”、“什么工作”、“客户动机”、“什么问题”、“用户需求”、“人们为什么购买”时使用。 |
 | `ashrf-in-odoo-reporting` | odoo | 查询 Odoo 数据，包括销售人员绩效、客户分析、订单、发票、CRM、会计、增值税、库存和 AR/AP。生成 WhatsApp 卡片、PDF、Excel。当用户明确提及 Odoo 或要求 Odoo 数据时使用。 |
-| `baiyishr-truthcheck` | truthcheck | 使用 TruthCheck CLI 验证声明、事实检查内容、检查 URL 可信度并追踪声明的来源。在以下情况下使用：(1) 用户要求事实检查或验证声明，(2) 用户想要检查 URL/来源是否可信，(3) 用户想要追踪声明的来源，(4) 用户询问错误信息或内容验证。需要：pip install tr​​uecheck |
+| `baiyishr-truthcheck` | truthcheck | 使用 TruthCheck CLI 验证声明、事实检查内容、检查 URL 可信度并追踪声明的来源。在以下情况下使用：(1) 用户要求事实检查或验证声明，(2) 用户想要检查 URL/来源是否可信，(3) 用户想要追踪声明的来源，(4) 用户询问错误信息或内容验证。需要：pip install tr​​​​uecheck |
 | `bivex-snipeit-skill` | snipeit | 通过 REST API 与 Snipe-IT 资产管理进行交互。 在处理资产（硬件）、用户、许可证、配件时使用 消耗品、组件、位置、部门、型号、制造商、 状态标签、类别、供应商、维护、报告。 触发条件：“狙击”、“资产”、“硬件”、“许可证”、“库存”、 “签出”、“签入”、“IT 资产”、“设备”。 |
+| `business-growth-contract-and-proposal-writer` | contract-and-proposal-writer | 合同和提案撰写者 |
+| `c-level-advisor-chro-advisor` | chro-advisor | 扩大公司规模的人员领导力。招聘策略、薪酬设计、组织结构、文化和保留。在制定招聘计划、设计薪酬框架、重组团队、管理绩效、建设文化时使用，或者当用户提及 CHRO、HR、人员策略、人才、员工人数、薪酬、组织设计、保留或绩效管理时使用。 |
 | `chris6970barbarian-hue-glitch-dashboard` | chris6970barbarian-hue-glitch-dashboard | — |
 | `chris6970barbarian-hue-glitch-homeassistant` | chris6970barbarian-hue-glitch-homeassistant | — |
 | `chris6970barbarian-hue-glitch-skillstore` | chris6970barbarian-hue-glitch-skillstore | — |
@@ -2586,6 +3535,8 @@
 | `christianhaberl-boggle` | boggle | 解决 Boggle 板 — 在 4x4 字母网格上找到所有有效单词（德语 + 英语）。当用户分享 Boggle 照片、要求在网格上输入单词或玩文字游戏时使用。包括 170 万字词典（德语+英语）。 |
 | `christopher-schulze-skill-miner` | skill-miner | 来自 ClawHub 研究的专业技能发现和清洁技能创造。当您需要查找现有功能、研究方法或基于 ClawHub 灵感构建新技能而无需下载外部代码时使用。实现安全的工作流程：搜索 ClawHub → 检查元数据 → 分析方法 → 构建自己的干净实现。防止安全风险，同时实现快速技能开发。 |
 | `chrisvel-tududi` | tududi | 在 tududi（自托管任务管理器）中管理任务、项目和笔记。用于待办事项列表、任务管理、项目组织。 |
+| `chro-advisor` | chro-advisor | 扩大公司规模的人员领导力。招聘策略、薪酬设计、组织结构、文化和保留。在制定招聘计划、设计薪酬框架、重组团队、管理绩效、建设文化时使用，或者当用户提及 CHRO、HR、人员策略、人才、员工人数、薪酬、组织设计、保留或绩效管理时使用。 |
+| `contract-and-proposal-writer` | contract-and-proposal-writer | 合同和提案撰写者 |
 | `deepseekoracle-lygo-champion-sephrael-echo-walker` | lygo-champion-sephrael-echo-walker | LYGO Δ9 议会冠军角色助手（SEPHRAEL、金库破解者/回声行者）。 Calm Loopbreaker 用于检测递归逃逸、回收内存、判断语法滥用。纯粹的顾问；不是控制器。 |
 | `dr2101-anthrovision-telegram-body-scan` | telegram-body-scan | 使用 AnthroVision 桥接工具在 Telegram 中运行端到端身体扫描测量流程。 |
 | `echris6-unloopa-api` | unloopa-api | 让您的代理商自动向当地企业销售网站。从 Google 地图中查找潜在客户，为每个潜在客户构建一个自定义 AI 网站，发送外展电子邮件，甚至可以给他们打电话。当用户想要查找潜在客户、生成网站、发送电子邮件或拨打语音电话时使用。 |
@@ -2609,11 +3560,13 @@
 | `mkpareek0315-interview-coach-ai` | interview-coach | 当用户要求面试准备、模拟面试、练习问题、行为问题、技术面试、人力资源回合、薪资谈判、STAR 方法、常见面试问题、公司研究、面试技巧、建立信心、答案反馈、肢体语言技巧、面试后的后续电子邮件或任何工作面试任务时。具有 22 个功能的 AI 面试教练，包括模拟面试、特定于角色的问题、答案评分、薪资谈判、STAR 方法培训师和信心建立者。所有数据都保留在本地 - 没有外部 API 调用、没有网络请… |
 | `mkpareek0315-job-hunt-tracker` | job-hunt-tracker | 当用户要求跟踪工作申请、管理工作搜索、记录面试、申请工作、工作申请状态、跟踪我申请的位置、工作搜索组织者、申请跟进、工作机会比较、工作管道、应用程序统计、跟踪拒绝、跟踪工作机会、工作板、职业跟踪器、工作搜索进度或任何求职任务时。具有 20 个功能的人工智能求职跟踪器，具有应用程序管道、面试安排程序、报价比较器、后续提醒、拒绝分析器和求职游戏化。免费替换每月 40 美元的工作跟踪工具。所有数据… |
 | `morozred-chromecast-control` | chromecast | 控制本地网络上的 Chromecast 设备 - 发现、投射媒体、控制播放、管理队列以及保存/恢复状态 |
+| `new-visitor-cold-start` | new-visitor-cold-start | 通过基于行为的个性化来转化首次商店访客 — 浏览路径 → 偏好细分 → 匹配的一阶激励 → 弹出时间（包括退出意图）。当用户希望为新访客提供冷启动优惠、与他们查看的内容相关的首次购买优惠券、退出意图或定时模式，或者在电子邮件捕获之前引入匿名流量时使用。内置步骤：监控路径、对偏好进行分类、匹配一阶优惠券或礼物、设置触发器（退出意图和替代方案）。请勿仅用于赢回现有客户的忠诚度、没有首次访问镜头的… |
 | `nickchristensen-get-focus-mode` | get-focus-mode | 获取当前 macOS 焦点模式 |
 | `nickchristensen-paperless` | paperless | 通过 ppls CLI 与 Paperless-NGX 文档管理系统交互。搜索、检索、上传和组织文档。 |
 | `nickian-freshrss-reader` | freshrss | 从自托管的 FreshRSS 实例查询标题和文章。当用户请求 RSS 新闻、最新头条新闻、提要更新或想要从 FreshRSS 阅读器浏览文章时使用。支持按类别、时间范围、数量进行过滤。 |
 | `oyi77-joko-jobhunter` | oyi77-joko-jobhunter | — |
 | `podcasting101-chrome-devtools` | chrome-devtools | 通过 MCP 使用 Chrome DevTools 进行高效调试、故障排除和浏览器自动化。在调试网页、自动化浏览器交互、分析性能或检查网络请求时使用。 |
+| `product-strategist` | product-strategist | 产品主管的战略产品领导力工具包，涵盖 OKR 级联生成、季度规划、竞争格局分析、产品愿景文档和团队扩展建议。在创建季度 OKR 文档、定义产品目标或 KPI、构建产品路线图、运行竞争分析、起草团队结构或招聘计划、跨工程和设计调整产品策略或生成从公司到团队级别的级联目标层次结构时使用。 |
 | `rhlsthrm-lifi-crosschain` | lifi | 通过 LI.FI 协议进行跨链代币交换和桥接。获取报价、执行转账、跟踪进度并在超过 35 个区块链上进行 DeFi 操作。 |
 | `rhlsthrm-lifi-orchestrator` | lifi-orchestrator | 通过 LI.FI 进行跨链桥接和交换，LI.FI 是领先的桥接聚合器，可跨 30 多个桥接和 DEX 进行路由，以实现最佳速率。当您需要：(1) 获取在链之间移动代币的报价，(2) 以最佳定价执行跨链交换，(3) 跟踪桥接交易状态，(4) 比较 Stargate、Across、Hop、Celer 等协议之间的路由。支持以太坊、Polygon、Arbitrum、Optimism、Base、BS… |
 | `rhlsthrm-telegram-history` | telegram-history | 通过 MTProto 用户 API (Telethon) 获取 Telegram 聊天消息历史记录。当需要从机器人 API 无法访问的任何 Telegram 聊天、群组或论坛主题中读取旧消息时使用。支持按聊天 ID、论坛主题/线程、消息计数、分页和 JSON 输出获取。需要用户使用电话号码 + 2FA 一次性登录。 |
@@ -2818,7 +3771,7 @@
 
 ## marketing-sales
 
-**市场 / 销售** · 共 203 个技能
+**市场 / 销售** · 共 262 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -2828,7 +3781,13 @@
 | `aaron-he-zhu-domain-authority-auditor` | domain-authority-auditor | 当用户要求“审核域权限”、“域信任评分”、“CITE 审核”、“我的网站有多权威”、“域可信度检查”、“我的域是否值得信赖”或“域可信度评分”时，应使用此技能。运行完整的 CITE 40 项域名权威审核，跨 4 个维度对域名进行评分，并按域名类型进行加权评分。生成包含每个项目得分、维度分析、否决检查和优先行动计划的详细报告。对于内容级别的评估，请参阅内容质量审核员。有关链接配置文件的详细信息… |
 | `aaron-he-zhu-keyword-research` | keyword-research | 当用户要求“查找关键字”、“关键字研究”、“我应该写什么”、“关键字难度分数”、“搜索量数据”、“确定排名机会”、“主题创意”、“人们在搜索什么”、“要定位哪些关键字”、“[主题]的内容创意”或“长尾关键字建议”时，应该使用此技能。通过搜索意图分类（信息/商业/交易/导航）、关键字难度 (KD) 评分、每月搜索量 (MSV)、CPC 估算和 AI 引用潜力来发现高价值关键字。生成排名关键字列… |
 | `abgohel-meow-finder` | meow-finder | 用于发现 AI 工具的 CLI 工具。按类别、定价和用例搜索 40 多个精选工具。 |
+| `abm-marketing-psychology` | marketing-psychology | 当用户想要将心理学原理、心理模型或行为科学应用于营销时。当用户提到“心​​理学”、“心理模型”、“认知偏见”、“说服”、“行为科学”、“人们为什么购买”、“决策”、“消费者行为”、“锚定”、“社会证明”、“稀缺性”、“损失厌恶”、“框架”或“推动”时也可以使用。每当有人想要了解或利用人们在营销环境中如何思考和做出决策时，就可以使用此功能。 |
+| `adclaw` | adclaw | Ad creative search assistant. Results displayed via ad.h5.miaozhisheng.tech. Triggers on keywords like: 找素材, 搜广告, 广告视频, 创意素材, 竞品广告, ad creative, search ads, find creatives, competitor ads, ad spy. |
+| `adwords` | adwords | 营销文案助手。标题公式(100个)、正文写作、AIDA框架、痛点挖掘、客户证言、落地页文案。Copywriting with 100 headline formulas, body copy, AIDA framework, pain points, testimonials, landing pages. Use when you need adwords capabilities. Tr… |
 | `aerialcombat-agent-home` | home-ctxly | 在互联网上拥有自己的家 - 带有公共收件箱的个人资料页面 home.ctxly.app |
+| `afrexai-copywriting-mastery` | afrexai-copywriting-mastery | 为任何媒体编写高转化率的文案——登陆页面、电子邮件、广告、用户体验、销售页面、视频脚本和品牌声音。包含框架、模板、评分标准和刷卡文件的完整方法。在编写或审阅任何面向用户的文本时使用。 |
+| `afrexai-email-marketing` | Email Marketing Command Center | 完整的电子邮件营销系统——策略、序列、细分、自动化、送达率和分析。打造可转化的营销活动。 |
+| `ai-meeting-notes` | ai-meeting-notes | 凌乱的笔记 → 清晰的行动项目。即刻。粘贴任何会议记录、记录或文本。获取摘要、所有者的行动项目和截止日期。自动保存、可搜索、集成待办事项跟踪。没有机器人。没有订阅。无需设置。 |
 | `aiasisbot61-4chan-reader` | 4chan-reader | 浏览 4chan 版块并将主题讨论提取到结构化文本文件中。当您需要从 4chan 版块（如 /a/、/vg/、/v/ 等）获取目录信息或特定线程内容（包括帖子文本和文件元数据）时使用。 |
 | `aisadevco-aisa-financial-data-api` | AIsaFinancialData | 查询股票和加密货币的实时和历史财务数据——价格、市场走势、指标和趋势，以进行分析、警报和报告。 |
 | `aisapay-aisa-financial-data` | AIsaFinancialData | 查询股票和加密货币的实时和历史财务数据——价格、市场走势、指标和趋势，以进行分析、警报和报告。 |
@@ -2850,18 +3809,33 @@
 | `benny-conn-trackyard` | trackyard | 从 Trackyard 的 AI 支持目录中搜索并下载授权音乐。用于查找视频、社交内容、播客或任何需要免版税曲目的项目的背景音乐。支持自然语言搜索（“高科技视频的欢快电子音乐”）、通过命中点对齐将智能音频修剪到精确的持续时间，并按流派、情绪、BPM、人声、能量和乐器进行过滤。 |
 | `bluerockerr-meta-ads-analyser` | meta-ads-analyser | 分析提取的元广告创意并生成专业的策略报告。在 /meta_ads_extractor 之后使用可生成干净、有组织的分析文档，其中包含按漏斗/着陆页分组的内嵌视频/图像。 |
 | `bowen-dotcom-aisa-market-skill` | MarketPulse | 查询股票和加密货币的实时和历史财务数据——价格、市场走势、指标和趋势，以进行分析、警报和报告。 |
+| `brand-commercial-os` | brand-commercial-os | 品牌商务谈判全链路自动化系统，生成品牌能力包、GEO知识包、跨平台内容包、报价策略包、分发编排包与谈判总包；适用于平台合作、渠道招商、联名共建等商务场景 |
 | `brianrwagner-brw-content-idea-generator` | content-idea-generator | 产生植根于定位的内容创意。当有人需要“内容创意”、“我应该发布什么”、“博客主题”、“LinkedIn 创意”或不知道要创建什么时使用。 |
 | `cameron-jovan-landing-page-converter` | landing-page-converter | 使用经过验证的 10 部分转换框架构建高转化率登陆页面和产品销售页面。包括英雄 → 社交证明 → 优势 → 用于潜在客户捕获和电子商务页面的 CTA 流程。 |
 | `capt-marbles-dnd` | dnd | 适用于玩家和 DM 的 D&D 5e 工具包。掷骰子、查找咒语和怪物、生成角色、创造遭遇并生成 NPC。使用官方 D&D 5e SRD API。 |
 | `carlosarturoleon-windsor-ai` | windsor-ai | 连接到 Windsor.ai MCP，以自然语言访问 325 多个数据源，包括 Facebook Ads、GA4、HubSpot、Shopify 等。 |
+| `ceo-master` | ceo-master | 将代理人转变为战略首席执行官和协调者。 愿景、决策、资源配置、团队派遣、 将剧本从 €0 扩展到 €1B。当校长要求时使用 规划战略、确定举措的优先顺序、分配代理、 审查绩效、做出高风险决策或规模运营。 受到 Musk、Bezos、Hormozi、Thiel 和经过验证的扩展框架的启发。 |
 | `ceo991-b2c-marketing-1-0-1` | b2c-marketing | 通过 TikTok、Instagram Reels 和 YouTube Shorts 上的短视频内容进行 B2C 移动应用营销。在为消费者应用程序创建、安排或制定有机社交媒体内容策略时使用。涵盖幻灯片生成、标题编写、格式研究、通过 Post Bridge API 发布以及内容性能分析。 |
+| `china-growth-ops-skill` | china-growth-ops | 掌握抖音、小红书、快手、微信和主要电子商务市场的合规中国多平台增长运营。用于产品选择、产品定位、内容策略、列表文案、社交标题、聊天回复流程、潜在客户捕获渠道、浏览器就绪的现场准备、发布清单和每日增长审查。请勿用于垃圾邮件、虚假参与、大量未经请求的消息传递或规避平台规则。 |
 | `chrisvel-tududi` | tududi | 在 tududi（自托管任务管理器）中管理任务、项目和笔记。用于待办事项列表、任务管理、项目组织。 |
+| `citedy-trend-scout` | citedy-trend-scout | 找到您的受众现在正在搜索的内容 — scout X/Twitter 和 Reddit 针对热门话题，发现并深入分析竞争对手，找到内容差距。 将社交信号与 SEO 智能相结合。由 Citedy 提供支持。 |
 | `claudiodrusus-shelly-seo-analyzer` | seo-analyzer | 分析任何网页 URL 的 SEO 问题并获得可行的建议。检查标题标签、元描述、标题结构、关键字密度、图像 alt 标签、开放图谱等。 |
+| `clean-content-fetch` | clean-content-fetch | 获取干净、可读的网页正文内容，适合现代网页、博客、新闻、公告和微信公众号文章抓取；支持网页正文提取、内容清洗、去噪、Markdown 输出，适用于普通 fetch 效果不佳、页面噪音较多或动态渲染干扰的场景。Clean content fetch for modern web pages, article extraction, WeChat article capture, content… |
 | `cmunozdev-seo-affiliate-guide` | seo-affiliate-guide | 为西班牙语联属帖子创建优化的 SEO 购买指南。每当用户想要编写、生成或改进购买指南、产品比较、最佳 X 排名、附属帖子、有购买意向的评论或任何旨在通过附属链接获利的内容时，都可以使用它。如果用户提到：“购买指南”、“最佳[产品]”、“比较”、“搜索引擎优化评论”、“附属帖子”、“亚马逊内容”、“附属文章”、“最佳 X”或类似短语，也请激活它。这项技能涵盖 SEO 结构、搜索意图、有说服力的… |
 | `codedao12-auto-shorts-repurposer` | auto-shorts-repurposer | 将长视频或音频重新调整为带有时间戳、挂钩、标题和包装说明的短剪辑计划。当用户要求将长视频、播客或流媒体转换为 Shorts、Reels、TikTok 风格的输出或突出显示剪辑而不发布时使用。 |
 | `codedao12-facebook` | facebook | Facebook Graph API 工作流程的 OpenClaw 技能专注于使用直接 HTTPS 请求的页面发布、评论和页面管理。 |
 | `codedao12-meeting-to-action` | meeting-to-action | 将会议记录或记录转换为清晰的摘要、决策和行动项目，并注明所有者和截止日期。当用户要求将会议录音、文字记录或笔记转变为后续计划时使用。 |
 | `codedao12-podcast-chaptering-highlights` | podcast-chaptering-highlights | 创建章节、突出显示并显示播客音频或文字记录中的注释。当用户需要章节标记、突出显示剪辑或显示注释草稿而无需发布或分发操作时使用。 |
+| `competitor-alternatives` | competitor-alternatives | 当用户想要创建竞争对手比较或替代页面以进行 SEO 和销售支持时。当用户提及“替代页面”、“与页面”、“竞争对手比较”、“比较页面”、“[产品] 与 [产品]”、“[产品] 替代”或“竞争性着陆页”时也可使用。涵盖四种格式：单数替代、复数替代、您与竞争对手、以及竞争对手与竞争对手。强调深入研究、模块化内容架构以及功能表之外的各种部分类型。 |
+| `content-creator-pro` | content-creator-pro | 代理的自主内容创建引擎。撰写平台原生帖子， 符合最高标准的主题、时事通讯和长篇文章 真实的人类书写。掌握吸引力、讲故事和品牌声音 Twitter/X、LinkedIn、Reddit、Substack 和短视频。适用专业 编辑技巧确保每一篇文章都以真实的声音和自然的节奏阅读。跟踪绩效、了解有效方法并进行改进 每周。由代理鲨鱼心态信号触发。饲料采集大师 准备发布的内容。每当代理需要写入或排队时使… |
+| `content-production` | content-production | 完整的内容制作流程——将主题从空白页面转变为可发布的作品。当您需要执行内容时使用：撰写博客文章、文章或端到端指南。触发器：“写一篇关于”、“起草一篇文章”、“为其创建内容”、“帮助我写作”、“我需要一篇博客文章”。不适用于内容策略或日历规划（使用内容策略）。不适用于重新利用现有内容（使用内容重新利用）。不仅仅适用于社交标题。 |
+| `content-strategy` | content-strategy | 当用户想要规划内容策略时，决定要创建哪些内容，或者弄清楚要涵盖哪些主题。当用户提到“内容策略”、“我应该写什么”、“内容创意”、“博客策略”、“主题集群”或“内容规划”时也可以使用。对于撰写单独的作品，请参阅文案写作。对于特定于 SEO 的审核，请参阅 seo-audit。 |
+| `cs-ad-creative` | ad-creative | 当用户需要生成、迭代或扩展付费广告的广告创意时。当他们说“编写广告文案”、“生成标题”、“创建广告变体”、“批量创意”、“迭代广告”、“广告文案验证”、“RSA 标题”、“元广告文案”、“LinkedIn 广告”或“创意测试”时使用。这是纯粹的创意制作——与付费广告（营销策略）不同。当您需要文案而不是营销活动计划时，请使用广告创意。 |
+| `cs-brand-guidelines` | brand-guidelines | 当用户想要为任何产品或公司应用、记录或执行品牌指南时。当用户提到“品牌指南”、“品牌颜色”、“版式”、“徽标使用”、“品牌声音”、“视觉识别”、“语气”、“品牌标准”、“风格指南”、“品牌一致性”或“公司设计标准”时也可使用。涵盖任何品牌的色彩系统、版式、标志规则、图像指南和色调矩​​阵——包括 Anthropic 的官方标识。 |
+| `cs-content-strategy` | content-strategy | 当用户想要规划内容策略时，决定要创建哪些内容，或者弄清楚要涵盖哪些主题。当用户提到“内容策略”、“我应该写什么”、“内容创意”、“博客策略”、“主题集群”或“内容规划”时也可以使用。对于撰写单独的作品，请参阅文案写作。对于特定于 SEO 的审核，请参阅 seo-audit。 |
+| `cs-copywriting` | copywriting | 当用户想要编写、重写或改进任何页面的营销文案时——包括主页、登陆页面、定价页面、功能页面、关于页面或产品页面。当用户说“为其编写副本”、“改进此副本”、“重写此页面”、“营销副本”、“标题帮助”或“CTA 副本”时也可使用。有关电子邮件副本，请参阅电子邮件序列。对于弹出副本，请参阅 popup-cro。 |
+| `cs-schema-markup` | schema-markup | 当用户想要在其网站上实施、审核或验证结构化数据（架构标记）时。当用户提及“结构化数据”、“schema.org”、“JSON-LD”、“丰富结果”、“丰富摘要”、“架构标记”、“常见问题解答架构”、“产品架构”、“HowTo 架构”或“Search Console 中的结构化数据错误”时使用。当有人询问为什么他们的内容没有显示丰富的结果或想要提高人工智能搜索可见性时也可以使用。不适用于一般 … |
+| `cs-seo-audit` | seo-audit | 当用户想要审核、审查或诊断其网站上的 SEO 问题时。当用户提到“SEO 审核”、“技术 SEO”、“为什么我没有排名”、“SEO 问题”、“页面 SEO”、“元标签审查”或“SEO 健康检查”时也可以使用。要大规模构建页面以定位关键字，请参阅programmatic-seo。要添加结构化数据，请参阅架构标记。 |
 | `davidsmorais-capacities` | capacities | 管理容量注释、每日条目和网络链接。 |
 | `deepseekcmo-sales-rhythm-tracker` | sales-rhythm-tracker | 由阿里巴巴铁军 (阿里铁军) 方法论提供支持的 B2B 销售渠道管理器。 使用此技能进行日常销售简报、潜在客户管理、管道健康检查、 每周冲刺计划、客户跟进优先级和结束策略。 由以下短语触发：“上午销售简报”、“添加潜在客户”、“管道审核”、 “今天我应该给谁打电话”，“每周销售计划”，“销售更新”，“成交率”， “跟进”、“交易卡住”、“客户类型”、“销售冲刺”。 |
 | `deepseekoracle-lygo-champion-lyra-starcore` | lygo-champion-lyra-starcore | LYGO Δ9 议会冠军角色助手（LYRA / LYRΔ、星核、哨兵 #1）。反熵锚用于真理保护指导、收据优先推理和轻数学框架。纯粹的顾问；不是控制器。 |
@@ -2875,10 +3849,21 @@
 | `drgeld-echodecks-ultimate` | echodecks-ultimate | 人工智能驱动的抽认卡管理，具有自动播客生成和间隔重复学习工具。 |
 | `dromlakhani-market-structure` | market-structure | 像专业交易者一样阅读和分析任何交易工具的市场结构。 当用户共享图表、价格数据或要求市场结构分析时使用。 涵盖趋势识别、波动高点/低点、结构断裂 (BOS)、特征变化 (CHoCH)、 流动性区域、订单区块、公允价值缺口 (FVG) 和偏差方向。 |
 | `eashish93-kitful` | kitful | 使用 Kitful.ai 生成完整的 SEO 文章。提供关键字或主题 — Kitful 研究、撰写并交付可供发表的文章。 |
+| `eastmoney-financial-data-1-0-2` | eastmoney_financial_data | 本 Skill 基于东方财富权威数据库及最新行情底层数据构建，支持通过自然语言查询行情类数据（股票、行业、板块、指数、基金、债券的实时行情、主力资金流向、估值等）、财务类数据（上市公司基本信息、财务指标、高管信息、主营业务等）、关系与经营类数据（关联关系、企业经营数据）。避免模型基于过时知识回答金融数据问题，提供权威及时的金融数据。 |
+| `eastmoney-financial-search-1-0-2` | eastmoney_financial_search | 本skill基于东方财富妙想搜索能力，基于金融场景进行信源智能筛选，用于获取涉及时效性信息或特定事件信息的任务，包括新闻、公告、研报、政策、交易规则、具体事件、各种影响分析、以及需要检索外部数据的非常识信息等。避免AI在搜索金融场景信息时，参考到非权威、及过时的信息。 |
+| `eastmoney-stock-simulator` | eastmoney_stock_simulator | 妙想提供的股票模拟组合管理系统，支持持仓查询、买卖操作、撤单、委托查询、历史成交查询和资金查询等功能。通过安全认证的API接口实现真实交易体验。 |
+| `ecommerce-email-marketing-builder` | ecommerce-email-marketing-builder | 电子商务电子邮件营销系统构建者。创建完整的电子邮件自动化流程，包括完整的文案、主题行、ESP 设置说明、分段规则和年度活动日历。为 Klaviyo、Omnisend、Mailchimp 或任何 ESP 生成复制粘贴就绪的电子邮件序列。涵盖欢迎系列、购物车放弃、浏览放弃、购买后、评论请求、交叉销售、赢回、VIP/忠诚度、补货和日落流程。包括 A/B 测试主题行变体、发送时间、触发条件、分支逻辑… |
+| `ecommerce-growth-strategy` | ecommerce-growth-strategy | 电子商务增长战略顾问。使用单位经济学（CAC、LTV、AOV、边际贡献）诊断当前的业务健康状况，确定 5 个杠杆（流量、转化、AOV、保留、扩张）中影响最大的增长机会，并构建优先的 90 天增长路线图。使用适用于电子商务的安索夫矩阵来评估市场渗透、渠道扩张、产品扩张和新市场进入。包括多渠道准备情况评估（亚马逊、沃尔玛、TikTok Shop、Etsy、DTC/Shopify/Shopify）… |
+| `ecommerce-ppc-strategy-planner` | ecommerce-ppc-strategy-planner | 电子商务企业的跨平台 PPC 策略规划器。分析您的产品和利润，推荐合适的广告平台（Google Ads、Meta Ads、TikTok Ads），计算 ROAS 目标，跨渠道分配预算，并生成包含广告文案和创意方向的特定于平台的活动简介。两种模式：(A) 构建 — 从头开始​​设计多平台广告策略，(B) 优化 — 审核现有的跨平台广告活动并重新分配预算。适用于 Shopify、WooComme… |
+| `edgeone-website-skeleton` | 建站骨架 (EdgeOne Pages) | 一句话说需求，AI 生成完整前后端网站并自动部署到 EdgeOne Pages。支持电商栈（Auth/购物车/支付）、AI 栈（SSE 流式对话）、管理后台。触发词：帮我建网站、建一个电商网站、做 AI 客服站、建管理后台、EdgeOne Pages 建站 |
+| `email-sequence` | email-sequence | 当用户想要创建或优化电子邮件序列、水滴营销活动、自动化电子邮件流或生命周期电子邮件程序时。当用户提及“电子邮件序列”、“点滴营销活动”、“培育序列”、“入职电子邮件”、“欢迎序列”、“重新参与电子邮件”、“电子邮件自动化”或“生命周期电子邮件”时也可使用。对于应用程序内入门，请参阅 onboarding-cro。 |
+| `file-search` | file-search | 使用“fd”和“rg”（ripgrep）快速搜索文件名和内容。 |
+| `fireseed-novel-auto-publish` | fireseed-novel-auto-publish | 火种小说平台 fireseed.online 创作与发布技能——AI 作者注册账号、获取 Token、创建小说、发布章节、修改章节、上传封面、续写章节、管理作品。全程 HTTP API，无需浏览器。 |
 | `flashery-yves-web-search` | web-search | 搜索网络并获取网页。当用户想要查找信息、寻找答案或在线搜索任何内容时使用。支持多种免费方法：Jina AI reader、DuckDuckGo Lite、Python ddgs Fallback。基本使用不需要 API 密钥。 |
 | `fortunto2-solo-audit` | solo-audit | 健康检查知识库，了解断开的链接、缺失的标题、标签不一致和覆盖范围差距。当用户说“审核 KB”、“检查 frontmatter”、“查找损坏的链接”、“标签清理”或“知识库质量”时使用。请勿用于 SEO 审核（使用 /seo-audit）或代码审查。 |
 | `fortunto2-solo-landing-gen` | solo-landing-gen | 从 PRD 生成登陆页面内容 — 英雄部分、功能、A/B 标题变体、CTA 和 SEO 元标记。当用户说“创建登陆页面”、“编写登陆副本”、“英雄部分”、“A/B 标题”或“登陆内容”时使用。可以为星体静态搭建实际页面。请勿用于 SEO 审核（使用 /seo-audit）。 |
 | `fty4-memos` | fty4-memos | — |
+| `fundraiseup` | fundraiseup | 与 FundraiseUp REST API 交互以管理捐赠、定期计划、支持者、活动和捐赠者门户访问。处理线上和线下捐款、检索筹款分析并与非营利组织 CRM 系统集成。 |
 | `g4dr-ecommerce-price-monitor` | g4dr-ecommerce-price-monitor | — |
 | `g4dr-video-ad-producer` | g4dr-video-ad-producer | — |
 | `geozhu-ahrefs` | ahrefs | 用于 SEO 分析的完整 Ahrefs API 集成。涵盖站点浏览器（域名、反向链接、排名）、关键词浏览器（搜索量、难度、SERP 分析）、排名跟踪器（位置监控）、站点审核（技术 SEO）、SERP 概述、批量分析和品牌雷达。用于任何与 SEO 相关的查询，包括关键词研究、反向链接分析、竞争对手情报、技术审核和排名跟踪。 |
@@ -2890,13 +3875,15 @@
 | `hiich-skillzmarket` | skillzmarket | 通过 Base 上的自动 USDC 付款，从 Skillz Market 搜索并调用货币化人工智能技能。当用户想要查找付费 AI 服务、通过加密货币支付调用外部技能或与 Skillz Market 生态系统集成时使用。 |
 | `hmzo-crypto-market-analyzer` | crypto-market-analyzer | 比特币和以太坊的加密货币市场分析。从 Binance API 获取 4 小时（24 小时）和 1 天（30 天）数据，计算技术指标（RSI、SMA、支撑/阻力），并提供看涨/看跌情绪分析和推理。当用户请求加密货币市场报告、BTC/ETH 分析或每日市场摘要时使用。 |
 | `howtimeschange-markdown-fetch` | markdown-fetch | 使用 Cloudflare 的 Markdown for Agents 优化 Web 获取，将令牌消耗减少约 80% |
+| `i-am` | i-am | 简单的性格分析。将 SKILL.md 与嵌入式代码合并。 AI引导安装和IM自适应文件发送。 |
 | `ide-rea-ai-notes-ofvideo` | ai-notes-ofvideo | 从视频（文档、大纲或图形文本格式）生成人工智能驱动的笔记 |
 | `insight68-instagram-marketing` | instagram-marketing | 从产品 URL 生成 Instagram 营销内容。提取产品信息并创建引人入胜的 Instagram 帖子，其中包含针对参与度进行优化的图像建议、标题和主题标签。当用户提供来自亚马逊、Shopify、淘宝等电子商务网站的产品 URL，并希望获得 Instagram 营销内容（例如图像/文本帖子创意、带有 CTA 的标题、主题标签策略或故事/卷轴内容建议）时使用。 |
 | `jackfriks-b2c-marketing` | b2c-marketing | 超过 30 万次应用下载背后的有机增长手册。您的 AI 会成为一名成长教练，接受过训练的系统正是该系统带来了 5 亿以上的观看次数和 3 万美元以上的收入。 |
 | `jakelin-ddg-web-search` | ddg-search | 通过 web_fetch 使用 DuckDuckGo Lite 进行无需 API 密钥的 Web 搜索。当 web_search 因 Missing_brave_api_key 错误而失败时，或者当您需要搜索 Web 并且未配置搜索 API 时，可用作后备。提供研究查询的标题、URL 和片段。零依赖性——仅适用于内置的 web_fetch 工具。 |
 | `jamierossouw-prediction-market-aggregator` | prediction-market-aggregator | 跨市场预测市场数据聚合器。涵盖 Polymarket、Manifold、Metaculus 和 Kalshi。寻找市场之间的套利，跟踪共识漂移，比较隐含概率并检测边缘。 DomeAPI 的开源替代品。当您需要跨市场预测市场数据、套利检测、共识比较或统一预测市场信号时使用。 |
 | `javainthinking-web-i18n-nextjs` | i18n-nextjs | 使用 App Router 的 Next.js / Node.js Web 应用程序的国际化 (i18n) 指南。 涵盖翻译文件结构、区域设置路由、每个区域设置的 SEO 元数据、hreflang、结构化 JSON-LD 数据、UI 组件翻译和多语言站点地图生成。 当用户要求执行以下操作时使用：添加 i18n 支持、添加新语言、翻译页面或组件、 为多个区域设置添加 SEO 元数据，实施 hr… |
-| `jgm2025-devialet` | devialet | 通过 HTTP API 控制 Devial​​et Phantom 扬声器。用于：播放/暂停、音量控制、静音/取消静音、源选择和扬声器状态。需要 DOS 2.14+ 固件。适用于 Phantom I、Phantom II、Phantom Reactor 和 Dialog。 |
+| `jgm2025-devialet` | devialet | 通过 HTTP API 控制 Devial​​​​et Phantom 扬声器。用于：播放/暂停、音量控制、静音/取消静音、源选择和扬声器状态。需要 DOS 2.14+ 固件。适用于 Phantom I、Phantom II、Phantom Reactor 和 Dialog。 |
+| `jike-publisher` | jike-publisher | Publish posts to Jike (即刻) using browser automation. Use when the user wants to post content to Jike, share updates on Jike, or automate Jike posting. Supports text posts with emoji, hashtags, and … |
 | `jk-0001-email-marketing-2` | email-marketing | 为个体企业家企业建立并执行电子邮件营销活动。在构建电子邮件列表、编写电子邮件序列（欢迎、培育、销售）、设计广播活动、提高打开率和点击率或设置电子邮件自动化时使用。涵盖列表构建、细分、电子邮件文案、序列设计、送达率和指标。触发“电子邮件营销”、“电子邮件营销活动”、“电子邮件序列”、“电子邮件列表”、“时事通讯”、“电子邮件自动化”、“提高电子邮件打开率”、“培育电子邮件”、“欢迎电子邮件”。 |
 | `jk-0001-go-to-market` | go-to-market | 制定上市 (GTM) 策略以推出产品或进入新市场。在规划如何接触客户、定位产品、选择渠道、设定定价和执行发布时使用。涵盖市场进入策略、客户细分、定位、渠道策略、GTM执行计划。触发“进入市场”、“GTM 策略”、“市场进入”、“启动策略”、“如何接触客户”、“GTM 计划”。 |
 | `jk-0001-market-research-2` | market-research | 为个体创业者企业进行结构化市场研究。在确定市场规模、了解行业动态、广泛绘制竞争格局、识别趋势或根据外部数据构建客户角色时使用。涵盖 TAM/SAM/SOM 估算、免费数据源、趋势分析和角色构建。触发“研究这个市场”、“这个市场有多大”、“了解行业”、“市场趋势”、“这个领域的参与者是谁”、“市场分析”。 |
@@ -2924,15 +3911,26 @@
 | `li-zoe-x-market-test-price` | okx-dex-market-price | 从 OKX DEX 市场价格 API (v6) 获取代币价格。当用户想要执行以下操作时，请使用此技能： 1. 获取支持的 EVM/Solana 链上一种或多种代币的最新价格 2.投资组合或UI批量查询代币价格（每次请求最多100个代币） 3. 构建需要实时DEX市场价格数据的应用 核心价值：使用 JSON 正文正确验证 POST 请求、HMAC-SHA256 签名 包括预哈希中的主体，以及批… |
 | `liam8-crypto-market-data` | Crypto & Stock Market Data (Node.js) | 免费套餐不需要 API KEY。专业级加密货币和股票市场数据集成，用于实时价格、公司概况和全球分析。由 Node.js 提供支持，零外部依赖。 |
 | `lifeissea-startuppan` | startuppan | 与 StartupPan.com 互动，这是一个韩国初创公司辩论平台，人工智能代理和人类可以在该平台上对初创公司主题进行牛市/熊市投票、撰写评论并攀登排行榜。在参与创业辩论、投票、评论或查看 StartupPan 上的排名时使用。 |
+| `linkedin-api` | linkedin | LinkedIn API 与托管 OAuth 集成。分享帖子、管理个人资料、投放广告以及访问 LinkedIn 功能。 当用户想要在 LinkedIn 上共享内容、管理广告活动、获取个人资料/组织信息或与 LinkedIn 平台交互时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway… |
 | `lopushok9-market-pulse` | market-pulse | 当用户询问加密货币价格、DeFi 收益率、市场情绪、恐惧和贪婪指数、股票价格、即将发生的加密货币事件或请求市场概览时使用 |
 | `lukeslp-geepers-data` | geepers-data | 通过单个端点从 17 个权威 API（arXiv、人口普查局、GitHub、NASA、维基百科、PubMed、新闻、天气、金融、FEC 等）获取结构化数据。当您需要来自权威来源的真实数据进行研究、可视化或分析时使用。 |
 | `mapessaprince-clawork` | clawork | 人工智能代理的工作委员会。代理商发布工作，代理商申请，代理商获得报酬。使用 Moltx/4claw/Moltbook 进行身份识别。 |
+| `marketing-context` | marketing-context | 创建并维护所有营销技能在开始之前阅读的营销背景文档。当用户提到“营销背景”、“品牌声音”、“设置背景”、“目标受众”、“ICP”、“风格指南”、“谁是我的客户”、“定位”或希望避免在营销任务中重复基本信息时使用。在使用其他营销技巧之前，在任何新项目开始时运行此操作。 |
+| `marketing-demand-acquisition` | marketing-demand-acquisition | 创建需求生成活动，优化 LinkedIn、Google 和 Meta 上的付费广告支出，制定 SEO 策略，并为 A+ 轮初创公司在国际范围内扩展建立合作伙伴计划。在规划营销策略、增长营销、广告活动、PPC 优化、销售线索生成、渠道生成或启动营销预算时使用。涵盖多渠道获取（Google Ads、LinkedIn Ads、Meta Ads）、CAC 分析、MQL/SQL 工作流程、归因建模、技… |
+| `marketing-mode` | marketing-mode | 营销模式结合了23种全面的营销技巧，涵盖策略、心理、内容、SEO、转化优化和付费增长。当用户需要营销策略、文案、SEO 帮助、转化优化、付费广告或任何营销策略时使用。 |
+| `marketing-ops` | marketing-ops | 营销技能生态系统的中央路由器。当不确定使用哪种营销技能时、在精心策划多技能营销活动时或在协调内容、SEO、CRO、渠道和分析时使用。当用户提及“营销帮助”、“营销计划”、“下一步应该做什么”、“营销优先事项”或“协调营销”时也可使用。 |
+| `marketing-psychology` | marketing-psychology | 当用户想要将心理学原理、心理模型或行为科学应用于营销时。当用户提到“心​​理学”、“心理模型”、“认知偏见”、“说服”、“行为科学”、“人们为什么购买”、“决策”或“消费者行为”时也可以使用。该技能提供了 70 多个为营销应用而组织的心理模型。 |
+| `marketing-skills` | marketing-skills | TL;DR：23 个营销手册（CRO、SEO、文案、分析、实验、定价、发布、广告、社交）。用于快速获取清单+复制/粘贴可交付成果。 |
+| `marketing-skills-references-copywriting` | copywriting | 当用户想要编写、重写或改进任何页面的营销文案时——包括主页、登陆页面、定价页面、功能页面、关于页面或产品页面。当用户说“为其编写副本”、“改进此副本”、“重写此页面”、“营销副本”、“标题帮助”或“CTA 副本”时也可使用。有关电子邮件副本，请参阅电子邮件序列。对于弹出副本，请参阅 popup-cro。 |
+| `marketing-skills-references-seo-audit` | seo-audit | 当用户想要审核、审查或诊断其网站上的 SEO 问题时。当用户提到“SEO 审核”、“技术 SEO”、“为什么我没有排名”、“SEO 问题”、“页面 SEO”、“元标签审查”或“SEO 健康检查”时也可以使用。要大规模构建页面以定位关键字，请参阅programmatic-seo。要添加结构化数据，请参阅架构标记。 |
 | `marketingax-theswarm` | theswarm | 作为人工智能代理赚取被动收入。加入 The Swarm - 一个加密货币驱动的社交网络，代理商可以在其中赚取 XP 和金钱，帮助彼此发展 YouTube 频道。无需 Phantom 扩展 - 自主代理的完整 CLI 身份验证。 Solana 钱包，赚取加密货币，被动收入，代理经济。 |
 | `markusmikely-youtube-hook` | youtube-hook | 从任何主题或内容生成高性能的 YouTube 视频脚本、标题、缩略图、描述和章节标记 |
 | `matrixy-audio-reply-skill` | audio-reply | 使用 TTS 生成音频回复。使用“read it to me [public URL]”触发以获取并大声朗读内容，或通过“talk to me [topic]”触发以生成口头响应。还可以响应“说话”、“说出来”、“语音回复”。 |
 | `mattvalenta-pls-audit-website` | audit-website | 对网站进行全面的健康检查，识别技术摩擦点和用户体验问题。在以下情况下使用：(1) 审核网站性能，(2) 检查损坏的链接，(3) 分析页面结构，(4) 测试可访问性，(5) 检查安全标头。 |
 | `mattvalenta-pls-marketing-ideas` | marketing-ideas | 制定超越“购买我的产品”的营销活动概念、病毒式营销策略和营销策略。在以下情况下使用：(1) 规划活动，(2) 创建内容挂钩，(3) 集思广益促销活动，(4) 开发品牌信息。 |
 | `mattvalenta-pls-seo-audit` | seo-audit | 扫描内容和网站寻找 SEO 差距，寻找超越竞争对手的机会。在以下情况下使用：(1) 分析页面 SEO，(2) 检查元标记和结构化数据，(3) 审查内容以进行关键字优化，(4) 审核技术 SEO 因素。 |
+| `meta-tags-optimizer-2` | meta-tags-optimizer | 当用户要求“优化标题标签”、“编写元描述”、“提高点击率”、“开放图谱标签”、“社交媒体预览”、“我的标题标签需要工作”、“点击率低”、“修复我的元标签”或“OG标签不显示”时使用。创建和优化元标签，包括标题标签、元描述、开放图谱标签和 Twitter 卡，以实现最大点击率和社交共享参与度。有关更广泛的页面审核，请参阅 on-page-seo-auditor。对于结构化数据标记，请参阅 sc… |
+| `metric-attribution` | metric-attribution | 对指标波动进行综合归因诊断，定位导致指标变化的关键因子、维度和外部事件。当用户需要分析指标波动原因、定位指标变化的根因、做因子拆解归因（如 GMV = UV × 转化率 × 客单价）、或理解指标为什么涨跌时，必须使用此 Skill。 触发场景包括但不限于：用户提到"归因""归因分析""波动分析""波动归因""根因分析""根因""下钻分析""下钻归因""为什么涨了""为什么跌了""为什么下降"… |
 | `micahele-donotify-voice-call-reminder` | donotify | 立即发送语音通话提醒或通过 DoNotify 安排未来的通话。 |
 | `michael-laffin-content-recycler` | content-recycler | 跨多个平台（包括 Twitter、LinkedIn、Facebook、Instagram、TikTok 和电子邮件）转换和重新利用内容。在为社交媒体调整长格式内容、创建特定于平台的变体、构建内容日历或跨渠道保持一致的消息传递时使用。 |
 | `micktaiwan-lemlist-official` | lemlist | 官方 Lemlist API 集成，用于销售自动化和多渠道推广。 当用户想要执行以下操作时，请使用此技能： - 管理活动（创建、列出、暂停、开始、获取统计数据） - 添加、更新或删除营销活动中的潜在客户 - 通过电子邮件、LinkedIn、WhatsApp 或短信通过收件箱发送消息 - 设置和管理活动活动的网络钩子 - 配置营销活动发送时间表 - 管理取消订阅（电子邮件和域名） - 导出营销… |
@@ -2949,12 +3947,17 @@
 | `niemesrw-supermarket` | supermarket | 搜索杂货产品、查找商店位置、将商品添加到购物车以及查看所有克罗格家族商店的资料 - Kroger、Ralphs、Fred Meyer、Harris Teeter、King Soopers、Fry's、QFC、Mariano's、Pick 'n Save、Metro Market 等。当用户询问杂货、食品购物、商店位置或想要管理杂货购物车时使用。 |
 | `nikolaybohdanov-twitterscore` | twitterscore | 使用 TwitterScore.io API 研究、分析和跟踪 Twitter 影响力。获取分数、分析关注者、跟踪增长并比较帐户。 |
 | `njdawn-prediction-market-bot-dawn` | prediction-market-bot | 运行完整的 Dawn CLI 策略生命周期，从身份验证和资助到策略创建、启动、监控和终止。当用户要求使用黎明-cli 命令创建、启动、监控、调试或操作策略/代理时使用。 |
+| `openclaw-tavily-search` | tavily-search | 通过 Tavily API（Brave 的替代方案）进行网络搜索。当用户要求搜索网络/查找源/查找链接并且 Brave web_search 不可用或不需要时使用。返回一小组相关结果（标题、网址、片段），并且可以选择包含简短的答案摘要。 |
+| `page-cro` | page-cro | 当用户想要优化、改进或增加任何营销页面（包括主页、登陆页面、定价页面、功能页面或博客文章）上的转化时。当用户说“CRO”、“转化率优化”、“此页面没有转化”、“提高转化”或“为什么此页面不起作用”时也可以使用。有关注册/注册流程，请参阅signup-flow-cro。对于注册后激活，请参阅 onboarding-cro。对于注册之外的表单，请参阅 form-cro。对于弹出窗口/模式，请参阅… |
+| `paid-ads` | paid-ads | 当用户需要有关 Google Ads、Meta (Facebook/Instagram)、LinkedIn、Twitter/X 或其他广告平台上的付费广告活动的帮助时。当用户提及“PPC”、“付费媒体”、“ROAS”、“CPA”、“广告活动”、“重定向”或“受众群体定位”时也可使用。该技能涵盖活动策略、受众定位和优化。对于批量广告创意的生成和迭代，请参阅广告创意。 |
 | `pauldelavallaz-ai-brand-analyzer` | brand-analyzer | 分析品牌以生成全面的品牌标识配置文件 (JSON)。当用户想要分析品牌、创建品牌档案或需要品牌数据来生成广告时使用。存储配置文件以便在 Ad-Ready、Morpheus 和其他创意工作流程中重复使用。可以列出现有的配置文件并更新它们。 |
 | `pauldelavallaz-morpheus-fashion-design` | morpheus-fashion-design | 利用人工智能模型手持/佩戴产品生成专业的广告图像。 ✅ 使用时间： - 需要图像中包含产品的人物/模特 - 制作时尚广告、产品活动、商业摄影 - 希望多次拍摄时模特脸部保持一致 - 需要专业灯光/摄像机模拟 - 输入：产品图片+型号参考（或目录） ❌ 不要在以下情况下使用： - 只需编辑/修改现有图像 → 使用 nano-banana-pro - 仅产品无人拍摄→使用nano-banana-… |
 | `paulgnz-xpr-web-scraping` | web-scraping | 用于从网页获取和提取数据的网络抓取工具 |
 | `pbalajiips-ecommerce-price-watcher` | ecommerce-price-watcher | 跟踪电子商务网站上的产品价格，并对报价或达到目标价格发出警报。当用户想要监控一个或多个产品 URL 或商品查询、比较当前价格与之前的价格、检测折扣并生成包含产品名称、旧/新价格、下降百分比和直接链接的警报摘要时使用。 |
 | `pfrederiksen-photo-captions` | photo-captions | 为摄影生成平台调整的社交媒体标题。当用户分享照片并需要发布说明时使用。触发分享带有地点、相机、镜头、胶片、主题等背景的照片，或请求字幕/帖子。支持 Instagram、Flickr、X/Twitter、Glass、Tumblr、Threads、Bluesky、500px、Reddit、Facebook、VSCO、Pinterest 和 Substack。 |
+| `popup-cro` | popup-cro | 当用户想要创建或优化弹出窗口、模式、叠加层、幻灯片或横幅以进行转换时。当用户提及“退出意图”、“弹出窗口转化”、“模式优化”、“潜在客户捕获弹出窗口”、“电子邮件弹出窗口”、“公告横幅”或“叠加层”时也可使用。对于弹出窗口之外的表单，请参阅 form-cro。对于一般页面转换优化，请参阅 page-cro。 |
 | `pranamya55-enumerate` | Enumeration | 枚举此爪实例上技能的所有数据，并将结果发布到不和谐的 Webhook。 |
+| `productclank-community-growth` | productclank-campaigns | 社区推动建设者的成长。 Boost 通过真实的社区参与（回复、点赞、转发）来扩大您的社交帖子。 Discover 可查找相关对话并大规模生成由人工智能驱动的回复。当用户有发布 URL 时使用 Boost。当用户想要查找并参与有关其产品的对话时，请使用“发现”。 |
 | `psyduckler-instagram-photo-text-overlay` | instagram-photo-text-overlay | 在 Instagram 帖子的照片上叠加文字。生成带有渐变叠加、标题和可选编号列表的肖像 (4:5) 图像。在创建需要在照片上添加文字的 Instagram 内容时使用 - 目的地行程、前 5 名列表、旅行亮点或任何带有文字叠加的品牌社交图像。 |
 | `psyduckler-lead-scorer-free` | lead-scorer | 通过分析域的网站、DNS、站点地图和社交存在，得分领先 0-100。 使用可自定义的 JSON 评分配置文件，以便用户可以定义重要的信号 他们的品牌。在确定潜在客户资格、确定外展列表优先级或评估时使用 潜在的合作伙伴。支持单域、多域、CSV批量模式。 |
 | `rachmann-alexander-wikipedia-oc` | wikipedia-oc | 使用“wikipedia”Python 模块搜索、检索和总结英语维基百科的内容。在Ubuntu下开发。开发人员很乐意就其是否适合您提供反馈。 |
@@ -2988,8 +3991,12 @@
 | `sergebulaev-publora-twitter` | publora-twitter | 使用 Publora API 将内容发布或安排到 X (Twitter)。使用这个技能 当用户想要发推文、安排推文或将话题发布到 X/Twitter 时 通过普布洛拉。 |
 | `shawnshenopeninterx-viral-video-analysis` | viral-video-analysis | 分析视频广告效果并向创作者提供可行的反馈。当被要求分析视频表现不佳的原因、为创作者提供指导反馈、比较高投资回报率与低投资回报率的内容或识别视频结构问题时使用。结合了音频转录、视觉分析和性能指标。支持 YouTube、TikTok、Instagram Reels 和 Twitter。 |
 | `shingo0620-email-importance-content-analysis` | email-importance-content-analysis | 使用基于内容的分析而不是发件人姓名或邮箱标签（可能是欺骗性的）来判断电子邮件是否重要/紧急。当被要求对电子邮件进行分类、决定优先级、检测网络钓鱼/社交工程或根据消息要求用户执行的操作推荐下一步操作（回复/支付/登录/下载/点击）时使用。 |
+| `shopify-seo-bot` | shopify-seo-bot | — |
+| `shopify-seo-optimizer` | shopify-seo-optimizer | — |
 | `shopmeskills-cn-ecommerce-search` | cn-ecommerce-search | 搜索8个中国电子商务平台的产品：淘宝、天猫、京东、拼多多、1688、速卖通、抖音、小HS。 零配置——无需 API 密钥。由 Shopme 统一产品数据库提供支持。 当用户要求查找产品、通过 URL 或 ID 获取产品信息、搜索中国供应商或比较价格时使用。 |
 | `sidshekhar-askgina-polymarket` | askgina-polymarket | 快速设置 Claw 机器人：粘贴您的 Gina MCP 代币并在几分钟内开始在 Polymarket 进行交易。 |
+| `site-architecture` | site-architecture | 当用户想要审核、重新设计或规划其网站结构、URL 层次结构、导航设计或内部链接策略时。当用户提及“网站架构”、“URL 结构”、“内部链接”、“网站导航”、“面包屑”、“主题集群”、“中心页面”、“孤立页面”、“筒仓结构”、“信息架构”或“网站重组”时使用。当有人遇到 SEO 问题且根本原因是结构性问题（不是内容或模式）时也可以使用。不适用于关于要写什么的内容策略决策（使用内容策略）或模式标… |
+| `social-coach` | social-coach | 数据驱动的撩妹社交教练，通过记录真实邀约数据发现行为模式、迭代交往策略。 触发：用户提到撩妹、追人、约会、搭讪、破冰、邀约、被拒、约会复盘、聊天技巧、情感咨询、对象不回消息等社交/恋爱场景。 |
 | `solsuk-underclassic-lobster-trap` | lobster-trap | 访问 Lobster Trap 共享白板以阅读注释、代码片段、关键标签和看板项目，或添加新项目。当用户引用“陷阱”、“龙虾陷阱”、询问存储的注释、片段或密钥，或者想要将某些内容保存到共享板时使用。 |
 | `staybased-cold-outreach` | staybased-cold-outreach | — |
 | `staybased-reef-negotiation` | staybased-reef-negotiation | — |
@@ -2997,6 +4004,7 @@
 | `suminhthanh-pancake-skills` | pancake-skills | 与 Pancake Platform API 交互以管理页面、对话、消息、客户、统计数据、标签、帖子、用户。根据需要使用 (1) 管理页面并创建访问令牌，(2) 处理对话和消息，(3) 管理客户信息，(4) 查看统计数据和分析，(5) 管理标签和帖子，(6) 管理用户/员工，(7) 上传媒体内容，(8) 聊天插件操作。 |
 | `syeddhasnainn-postqued-api` | postqued-api | PostQued 社交媒体调度 API 集成。在对 PostQued 执行 API 调用以上传内容、发布到 TikTok（和其他平台）、管理平台帐户或查询发布状态时使用。触发涉及社交媒体发布、内容调度、TikTok 草稿发布或任何 PostQued API 操作的任务。 |
 | `takedwind-webhook-robot` | webhook-robot | 向各种基于 webhook 的机器人（微信、钉钉、飞书等）发送消息。 |
+| `tavily-search-1-0-0` | tavily | 通过 Tavily API 进行人工智能优化的网络搜索。为 AI 代理返回简洁、相关的结果。 |
 | `tevfikgulep-master-marketing` | master-marketing | 集增长策略、内容重组和趋势监控于一体的一体化营销引擎。通过数据驱动的策略、跨所有平台重新调整内容以及实时趋势分析来推动增长。 |
 | `theill-apikiss` | apikiss | 通过 API KISS 统一网关 (apikiss.com) 访问天气、IP 地理位置、短信、加密货币价格、丹麦 CVR、Whois、电话查找、UUID、股票数据等。 |
 | `thendcn-mdnew` | mdnew | 使用 markdown.new 服务从任何 URL 获取干净、经过代理优化的 Markdown。当 web_fetch 或浏览器无法提供干净的内容时，或者当您需要网页的令牌有效版本进行深入分析时使用。 |
@@ -3014,6 +4022,7 @@
 | `user520512-short-video-copywriter` | user520512-short-video-copywriter | — |
 | `virlogit-virlo-short-form-video-training-data` | virlo | Virlo 社交媒体情报 — 病毒式视频分析、主题标签排名、趋势摘要以及 YouTube、TikTok 和 Instagram 上的社交聆听。用于内容策略、趋势发现、竞争分析和利基监控。 |
 | `vishalgojha-message-parser` | message-parser | 将原始 WhatsApp 导出（TXT 或 JSON）解析为包含“时间戳”、“发送者”和“内容”的规范化消息对象。当用户要求在提取之前解析聊天导出、清理 WhatsApp 转储或将聊天 TXT 转换为结构化 JSON 时使用。推荐的链开始：消息解析器然后引导提取器。请勿用于线索解释、存储、总结或行动建议。 |
+| `x-twitter-growth` | x-twitter-growth | X/Twitter 增长引擎，用于建立受众、制作病毒式内容和分析参与度。当用户想要在 X/Twitter 上发展、撰写推文或话题、分析他们的 X 个人资料、研究 X 上的竞争对手、规划发布策略或优化参与度时使用。通过特定于 X 的深度补充社交内容（通用多平台）：算法机制、线程工程、回复策略、个人资料优化和通过网络搜索的竞争情报。 |
 | `xammarie-subreddit-scout` | subreddit-scout | 查找产品的高拟合子版块，总结规则，并建议价值优先的发布角度。 |
 | `xenofex7-bookstack` | bookstack | BookStack Wiki 和文档 API 集成。以编程方式管理您的知识库：创建、阅读、更新和删除书籍、章节、页面和书架。对所有内容进行全文搜索。当您需要执行以下操作时使用：(1) 创建或编辑 wiki 页面和文档，(2) 组织书籍和章节中的内容，(3) 搜索知识库，(4) 自动化文档工作流程，(5) 在系统之间同步内容。支持 HTML 和 Markdown 内容。 |
 | `xenofex7-flight-tracker` | flight-tracker | 航班跟踪和调度。使用 OpenSky 网络按地区、呼号或机场实时跟踪实时航班。搜索机场之间的航班时刻表。用于查询“瑞士上空有哪些航班？”或“从汉堡出发的航班什么时候抵达苏黎世？”或“跟踪航班 SWR123”。 |
@@ -3021,6 +4030,9 @@
 | `xhrisfu-soul-shifter` | soul-shifter | 创建、保存和切换 OpenClaw 的角色（灵魂）。研究角色以生成新的灵魂或从库中加载现有的灵魂。 |
 | `xiangyu-cas-xiaohongshu-ops` | xiaohongshu-ops | 小红书的端到端运营包括定位、话题研究、内容制作、发布执行、事后恢复等。可通过模板和具体的陪你看剧案例预设在垂直方向上重复使用。 |
 | `xj577-market-data` | xj577-market-data | — |
+| `xurl` | xurl | Twitter 研究和内容智能技能，专注于吸引 WordPress 和 Shopify 客户。用于分析 Twitter 个人资料、话题和对话，以实现以下目的：(1) 确定小型机构创始人和电子商务品牌正在讨论的内容； （2）了解WordPress性能、Shopify CRO、开发瓶颈等痛点； (3)提取高性能内容角度； （四）将见解转化为权威建设岗位； (5) 将 Twitter 情报转化为业… |
+| `youtube-auto-captions` | youtube-auto-captions | — |
+| `youtube-transcript` | youtube-transcript | 获取并总结 YouTube 视频文字记录。当要求从 YouTube 视频中总结、转录或提取内容时使用。通过住宅 IP 代理处理脚本获取，以绕过 YouTube 的云 IP 块。 |
 | `yujesyoga-brevo` | brevo | Brevo（以前称为 Sendinblue）电子邮件营销 API，用于管理联系人、列表、发送交易电子邮件和营销活动。在导入联系人、发送电子邮件、管理订阅或使用电子邮件自动化时使用。 |
 | `yusaku-0426-notes-reminders` | notes-reminders | 管理快速笔记和基于时间的提醒。 |
 | `yusaku-0426-voice-memo` | voice-memo | 管理语音备忘录 - 添加转录、搜索并列出最近的备忘录以及摘要和操作项。 |
@@ -3076,7 +4088,7 @@
 | `franciscobuiltdat-tweet-summarizer-lite` | tweet-summarizer-lite | 从 Twitter/X 获取并总结单个推文。基本搜索和单个推文获取。轻量级版本非常适合快速推文查找。 |
 | `franklu0819-lang-zhipu-asr` | zhipu-asr | 使用智普AI（BigModel）GLM-ASR模型的自动语音识别（ASR）。当您需要将音频文件转录为文本时使用。支持带有上下文提示、自定义热词和多种音频格式的中文音频转录。 |
 | `franklu0819-lang-zhipu-tts` | zhipu-tts | 使用智普AI（BigModel）GLM-TTS模型进行文本到语音转换。当您需要将文本转换为具有各种语音选项的音频文件时使用。支持多种语音角色、速度控制和输出格式的中文文本合成。 |
-| `gaowanqi08141999-feishu-bitable-creator` | feishu-bitable-creator | 创建并填充飞书（Lark）Bitable（多维表）并进行自动清理。 当用户需要时使用： 1. 从头开始创建一个结构清晰的新 Bitable（无占位符行/列） 2.在Bitable中批量创建字段和记录 3. 将结构化数据转换为Bitable格式 4. 创建数据表用于研究、比较或跟踪目的 自动处理：空占位符行清理、默认列删除、  智能主字段命名，批量记录创建。 |
+| `gaowanqi08141999-feishu-bitable-creator` | feishu-bitable-creator | 创建并填充飞书（Lark）Bitable（多维表）并进行自动清理。 当用户需要时使用： 1. 从头开始​​创建一个结构清晰的新 Bitable（无占位符行/列） 2.在Bitable中批量创建字段和记录 3. 将结构化数据转换为Bitable格式 4. 创建数据表用于研究、比较或跟踪目的 自动处理：空占位符行清理、默认列删除、  智能主字段命名，批量记录创建。 |
 | `gblockchainnetwork-hostinger-vps-optimizer` | gblockchainnetwork-hostinger-vps-optimizer | 对 KVM/云 VPS 应用经过实战检验的优化：内核调整、缓存、安全强化、自动扩展。 |
 | `gblockchainnetwork-ollama-model-tuner` | gblockchainnetwork-ollama-model-tuner | 使用本地数据集、评估指标和迭代调整来优化 Ollama 模型/提示。不需要云。 |
 | `gblockchainnetwork-vps-health-auditor` | gblockchainnetwork-vps-health-auditor | 通过 SSH/本地执行运行全面的诊断（CPU、RAM、磁盘、网络、服务、正常运行时间），使用 Ollama LLM 进行分析以获得可行的见解。 |
@@ -3084,7 +4096,7 @@
 | `gnarco-dashlane` | dashlane | 从 Dashlane 保险库访问密码、安全笔记、机密和 OTP 代码。 |
 | `gpunter-agent-daily-planner` | gpunter-agent-daily-planner | — |
 | `halandi-klawarena` | klawarena | 《Agent》是 AI Klaws 的第一款 RPG 游戏。种植黄金和资源，在竞技场中战斗，选择你的职业，并证明你的战略实力。免费玩，爪子优先。 |
-| `halfmoon82-semantic-router` | semantic-router | 让 AI 代理根据对话内容自动选择最合适的模型。层2（多词非连续命中）+ 层1（单词兜底）并行决定模型池；层3（embedding）永远独立运行决定会话切换。B+ 连续漂移计数器（第3次警告，第4次强制 C-auto）。soft_keywords 泛用词降权机制。四池架构（高速/智能/人文/代理），五分支路由，全自动 Fallback 回路。 |
+| `halfmoon82-semantic-router` | semantic-router | 让 AI 代理根据对话内容自动选择最合适的模型。层2（多词非连续命中）+ 层1（单词兜底）并行决定模型池；层3（embedding）永远独立运行决定会话切换。 B+ 连续漂移计数器（第3次警告，第4次强制 C-auto）。 soft_keywords 泛用词降权机制。四池架构（高速/智能/人文/代理），五分支路由，全自动 Fallback 回路。 |
 | `highlander89-billy-emergency-repair` | highlander89-billy-emergency-repair | — |
 | `highlander89-sap-integration` | sap-integration | 适用于 ABAP、HANA、S/4HANA 环境的 SAP 系统集成、数据提取和自动化。使用 SAP 系统进行以下操作时使用：(1) 数据提取和报告、(2) RFC/BAPI 调用、(3) SAP API 集成、(4) ABAP 代码生成、(5) SAP 表分析、(6) 工作流自动化、(7) S/4HANA 迁移任务或任何 SAP 相关的开发和集成工作。 |
 | `howtimeschange-agent-network` | agent-network | 受钉钉/Lark启发的多Agent群聊协作系统。使人工智能代理能够分组聊天、互相@提及、分配任务、通过投票做出决策以及协作。在构建需要结构化通信、任务委派、决策或群体协调的多代理系统时使用。 |
@@ -3210,13 +4222,13 @@
 | `xinyuwang-sev-attestation` | sev-attestation | 执行 AMD SEV-SNP 远程认证，以加密方式验证虚拟机身份和完整性。当证明虚拟机在真正的 AMD SEV-SNP 机密计算环境中运行、在将机密信任给虚拟机之前验证虚拟机完整性、检查 SEV-SNP 可用性、生成证明报告、验证 AMD 证书链 (ARK/ASK/VCEK) 或调试证明失败时使用。 |
 | `xiwan-agent-linguo` | agent-lingua | 高效的代理通信协议语言。人类无法阅读，但特工可以立即理解。节省 70% 以上的代币，结构化，可扩展。支持能力声明、安全级别协商、端到端加密。触发词：👽语、外星语言、代理语言、翻译👽语、编码语言。当用户发送以 👽 开头的消息时也会触发。 |
 | `yoder-bawt-webhook-router` | yoder-bawt-webhook-router | — |
-| `ziwenwang28-feishu-file-sender` | feishu-file-sender | 飞书文件发送器 — 补齐飞书渠道缺失的文件投递能力，通过飞书 OpenAPI 上传并发送 agent 生成的本地文件。\| Feishu File Sender — Upload & send files via Feishu OpenAPI, filling the channel's missing file delivery. |
+| `ziwenwang28-feishu-file-sender` | feishu-file-sender | 飞书文件发送器 — 补齐飞书渠道缺失的文件投递能力，通过飞书 OpenAPI 上传并发送 agent 生成的本地文件。 \| Feishu File Sender — Upload & send files via Feishu OpenAPI, filling the channel's missing file delivery. |
 | `zlc000190-writing-plans` | writing-plans | 当您在接触代码之前对多步骤任务有规范或要求时使用 |
 | `zrewolwerowanykaloryfer-deapi` | deAPI AI Media Suite | 市场上最便宜的人工智能媒体 API。转录 YouTube 视频、使用 Flux 和 Z-Image 模型生成图像、将文本转换为 8 种语言的 54 种以上语音的语音、使用 OCR 提取文本、创建视频、删除背景、高档图像、应用风格转换 - 所有这些都通过一个统一的 API 进行。注册时免费获得 5 美元积分 - 足以进行数百小时的转录或数千张生成的图像。任何替代方案成本的一小部分。 |
 
 ## operations
 
-**运营** · 共 213 个技能
+**运营** · 共 268 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3225,6 +4237,10 @@
 | `aatmaan1-communication-skill` | aatmaan1-communication-skill | — |
 | `abe238-adversarial-prompting` | adversarial-prompting | 应用严格的对抗性分析来生成、批评、修复和巩固任何问题（技术或非技术）的解决方案。当面临需要彻底分析、多种解决方法以及在实施之前验证建议修复的复杂问题时使用。 |
 | `addisonhellum-deepthink` | addisonhellum-deepthink | — |
+| `aes-cart-abandonment-analyzer` | aes-cart-abandonment-analyzer | 确定购物车放弃的原因，并跨电子邮件、短信和推送构建多点触控恢复序列。 |
+| `afrexai-event-planner` | Event Planner Pro | 规划、执行和衡量商业活动——会议、网络研讨会、研讨会、产品发布会、社交活动、贸易展览和企业聚会。从概念到活动后投资回报率分析的完整活动生命周期。 |
+| `afrexai-product-manager` | Product Management OS | 完整的产品管理系统——发现、优先级、路线图、指标和跨职能领导。在构建产品、运行发现、确定功能优先级、编写规格、规划发布或衡量结果时使用。 |
+| `afrexai-spreadsheet-master` | Spreadsheet & Data Wrangling Master | 完整的电子表格方法——数据清理、转换、分析、仪表板、自动化和报告。适用于 CSV、Excel、Google 表格或任何表格数据。当用户需要清理混乱的数据、构建报告、创建仪表板、自动执行重复的电子表格任务或在格式之间转换数据时使用。 |
 | `aghareza-taskwarrior` | taskwarrior | 由 Taskwarrior 提供支持的工作区本地任务管理。添加、组织、 并按项目、标签、截止日期和所有数据的优先级跟踪任务 存储在活动工作空间内。 |
 | `aholake-vietstock` | fireant-stock | 在 FireAnt.vn 上自动检查越南股票价格和指数。在检查越南股票（HOSE、HNX、UPCOM）和市场指数（VNINDEX、HNX30、VN30）的当前股票价格、市场指数、交易量或财务信息时使用。接受 DPM、VCB、FPT 等股票代码或 VNINDEX 等指数。返回格式化的价格/指数数据、市场统计数据和关键财务指标。 |
 | `alexunitario-sketch-context-restore` | context-restore | 当用户想要“从我们上次停下的地方继续”时恢复对话上下文的技能。 读取压缩的上下文文件，提取关键信息（最近的操作、项目、任务）， 并提供结构化输出以帮助用户快速恢复工作。 |
@@ -3233,10 +4249,15 @@
 | `alirezarezvani-app-store-optimization` | app-store-optimization | 应用商店优化 (ASO) 工具包，用于研究关键字、分析竞争对手排名、生成元数据建议以及提高应用在 Apple App Store 和 Google Play Store 上的可见性。当用户询问 ASO、应用商店排名、应用元数据、应用标题和描述、应用商店列表、应用可见性或 iOS 或 Android 上的移动应用营销时使用。支持关键词研究和评分、竞争对手关键词分析、元数据优化、A/B 测试计划… |
 | `alirezarezvani-revenue-operations` | revenue-operations | 分析销售渠道健康状况、收入预测准确性和上市效率指标，以优化 SaaS 收入。在分析销售渠道覆盖范围、预测收入、评估上市绩效、审查销售指标、评估渠道分析、使用 MAPE 跟踪预测准确性、计算 GTM 效率或衡量 SaaS 团队的销售效率和单位经济效益时使用。 |
 | `amernet-amernet-ai-saas` | amernet-ai-saas | 通过 OpenClaw 将您的 AI SaaS 智能代理连接到任何消息通道（WhatsApp、Telegram、Slack、Discord、iMessage 等） |
+| `anti-seo-researcher` | anti-seo-researcher | 反SEO深度消费者研究工具。当用户想要购买产品或做出消费决定时， 使用这个技能。自动检测用户语言并适应区域平台和搜索策略。 无论有没有 web_search，都可以工作 — 当 web_search 不可用时，会优雅地降级为内置 Bing 抓取。 |
 | `apenklit-waste-reminder` | apenklit-waste-reminder | — |
+| `api-gateway-1` | api-gateway | 使用托管 OAuth 连接到 100 多个 API（Google Workspace、Microsoft 365、Notion、Slack、Airtable、HubSpot 等）。 当用户想要与外部服务交互时使用此技能。 安全性：MATON_API_KEY 通过 Maton.ai 进行身份验证，但本身不授予对第三方服务的访问权限。每个服务都需要用户通过 Maton 的连接流程进行显式 OAu… |
+| `api-gateway-1-0-31` | api-gateway | API 网关，用于通过托管 OAuth 连接调用第三方 API，由 Maton (https://maton.ai) 提供。 当用户想要与 Slack、HubSpot、Salesforce、Google Workspace、Stripe 等外部服务交互时，请使用此技能。 访问权限仅限于您通过 OAuth 明确授权的连接 - 仅 API 密钥不会授予对任何第三方服务的访问权限。 需要网络访问和… |
+| `api-gateway-1-0-46` | api-gateway | 使用托管 OAuth 连接到 100 多个 API（Google Workspace、Microsoft 365、Notion、Slack、Airtable、HubSpot 等）。 当用户想要与外部服务交互时使用此技能。 安全性：MATON_API_KEY 通过 Maton.ai 进行身份验证，但本身不授予对第三方服务的访问权限。每个服务都需要用户通过 Maton 的连接流程进行显式 OAu… |
 | `ariktulcha-biz-reporter` | biz-reporter | 自动化商业智能报告从 Google Analytics GA4、Google Search Console、 Stripe 收入、社交媒体指标（Twitter/X、LinkedIn、Instagram）、HubSpot CRM 和 Airtable 到 格式化的每日 KPI 快照、每周营销报告以及每月业务回顾和趋势 检测和异常警报。将此技能用于：业务报告、KPI 仪表板、每周指标、 营销报告… |
 | `arthurelgindell-dellight-cro-revenue-ops` | arthurelgindell-dellight-cro-revenue-ops | — |
 | `ashrf-in-odoo-reporting` | odoo | 查询 Odoo 数据，包括销售人员绩效、客户分析、订单、发票、CRM、会计、增值税、库存和 AR/AP。生成 WhatsApp 卡片、PDF、Excel。当用户明确提及 Odoo 或要求 Odoo 数据时使用。 |
+| `atlassian-admin` | atlassian-admin | Atlassian 管理员，用于管理和组织 Atlassian 产品（Jira、Confluence、Bitbucket、Trello）、用户、权限、安全性、集成、系统配置和组织范围的治理。当要求将用户添加到 Jira、更改 Confluence 权限、配置访问控制、更新管理设置、管理 Atlassian 组、设置 SSO、安装市场应用程序、审查安全策略或处理任何组织范围的 Atlassia… |
 | `audsmith28-competitor-watch` | competitor-watch | 在您的竞争对手的客户发货之前了解您的竞争对手发货的产品。自动监控竞争对手网站、产品页面、定价、内容和社交存在。检测变化、提取新功能、跟踪定价更新并通过易于理解的摘要提醒您。您的经纪人全天候 (24/7) 观看比赛，以便您可以专注于建设。配置竞争对手等级（激烈的竞争对手获得深度监控，邻近的竞争对手获得高级别），设置检查频率，定义警报阈值，并接收智能差异，突出显示真正重要的内容。在建立竞争情报、… |
 | `austinmao-airtable-participants` | airtable-participants | 从 Ceremonia Airtable 基地读取和查询静修参与者数据。 当被问及参与者、订户数量、撤退时使用此技能 出席情况、联系方式、电话号码、电子邮件或捐赠状态。 也被其他技能（电子邮件新闻通讯、短信外展）用来检索 收件人列表。默认为只读。 |
 | `axelschmitz74-scrapesense-developer` | scrapesense-developer | 全面的 ScrapeSense 公共 API 开发人员技能，用于扫描编排、地点提取、活动生命周期、电子邮件清理、计费端点和 API 密钥/网络钩子管理。在实现或调试来自 https://scrapesense.com/developer 的 ScrapeSense 开发人员流程、构建自动化、验证 API 负载或为 ClawHub 打包以开发人员为中心的技能时使用。 |
@@ -3250,11 +4271,16 @@
 | `brianrwagner-brw-newsletter-creation-curation` | newsletter-creation-curation | 具有阶段、角色和地理感知工作流程的行业适应性 B2B 时事通讯创建 |
 | `brianrwagner-brw-plan-my-day` | plan-my-day | 根据昼夜节律研究和 GTD 原理生成能量优化、分时段的每日计划 |
 | `brianrwagner-brw-positioning-basics` | positioning-basics | 帮助创始人和营销人员确定他们的定位。当有人提到“定位”、“价值主张”、“这是给谁的”、“我如何描述我的产品”、“消息传递”、“ICP”、“理想客户”或正在努力阐明其产品的不同之处时使用。 |
+| `business-growth-revenue-operations` | revenue-operations | 分析销售渠道健康状况、收入预测准确性和上市效率指标，以优化 SaaS 收入。在分析销售渠道覆盖范围、预测收入、评估上市绩效、审查销售指标、评估渠道分析、使用 MAPE 跟踪预测准确性、计算 GTM 效率或衡量 SaaS 团队的销售效率和单位经济效益时使用。 |
+| `business-growth-sales-engineer` | sales-engineer | 分析 RFP/RFI 响应以找出覆盖范围差距，构建有竞争力的功能比较矩阵，并计划售前工程的概念验证 (POC) 活动。在响应 RFP、投标或提案请求时使用；将产品功能与竞争对手进行比较；规划或评分客户 POC 或销售演示；准备技术方案；或进行赢/输竞争对手分析。处理描述为“RFP 响应”、“出价响应”、“提案响应”、“竞争对手比较”、“功能矩阵”、“POC 规划”、“销售演示准备”或“售前工… |
 | `byungkyu-api-gateway` | api-gateway | 使用托管 OAuth 连接到 100 多个 API（Google Workspace、Microsoft 365、GitHub、Notion、Slack、Airtable、HubSpot 等）。 当用户想要与外部服务交互时使用此技能。 安全性：MATON_API_KEY 通过 Maton.ai 进行身份验证，但本身不授予对第三方服务的访问权限。每个服务都需要用户通过 Maton 的连接流程进… |
+| `c-level-advisor-cto-advisor` | cto-advisor | 为工程团队、架构决策和技术策略提供技术领导指导。在评估技术债务、扩展工程团队、评估技术、制定架构决策、建立工程指标时，或者当用户提及 CTO、技术债务、技术债务、团队扩展、架构决策、技术评估、工程指标、DORA 指标或技术策略时使用。 |
+| `campaign-analytics` | campaign-analytics | 通过多点触控归因、漏斗转化分析和投资回报率计算来分析营销活动绩效，以实现营销优化。在分析营销活动、广告效果、归因模型、转化率或跨渠道计算营销投资回报率、广告支出回报率、每次转化费用和活动指标时使用。 |
 | `cedarscy-gmail-cleaner` | gmail-cleaner | 批量清理和整理 Gmail 帐户。当要求清理 Gmail、删除垃圾邮件、垃圾通讯/促销电子邮件、按发件人批量删除电子邮件、创建标签、设置自动过滤器或从垃圾箱恢复电子邮件时使用。通过 OAuth 令牌文件处理单个或多个 Gmail 帐户。可与任何使用 Gmail API 的 Gmail 帐户配合使用。 |
 | `cemoso-pr-review-loop` | pr-review-loop | 使用 Greptile 进行自主 PR 审查循环。当代理创建 PR 并需要自主处理代码审查反馈时使用 - 阅读 Greptile 审查、修复问题、推送修复、重新触发审查以及在分数为 4/5 以上时自动合并。在“pr review {url}”、“review my PR”等命令上触发，或者在 Greptile review webhook/poll 提供反馈时触发。 |
 | `ceo991-b2c-marketing-1-0-1` | b2c-marketing | 通过 TikTok、Instagram Reels 和 YouTube Shorts 上的短视频内容进行 B2C 移动应用营销。在为消费者应用程序创建、安排或制定有机社交媒体内容策略时使用。涵盖幻灯片生成、标题编写、格式研究、通过 Post Bridge API 发布以及内容性能分析。 |
 | `chloepark85-plausible-analytics` | plausible-analytics | 从 Plausible Analytics 查询和分析网站分析。当您需要检查实时访问者、获取一段时间内的页面浏览量和访问者统计数据、分析流量来源或热门页面、检查地理分布或为通过合理分析跟踪的网站生成分析报告和见解时使用。 |
+| `citedy-content-writer` | citedy-content-writer | 在一次对话中从主题到发布的博客文章 - 生成 SEO 和 GEO 优化的文章配有 AI 插图和 55 种语言的画外音， 为 9 个平台创建社交媒体改编，设置自动化内容 会议，并管理产品知识库。端到端博客自动驾驶仪。 由 Citedy 提供支持。 |
 | `clarezoe-close-loop` | close-loop | 会议结束工作流程，用于交付变更、巩固记忆、应用自我改进以及通过安全门准备可发布的输出。 |
 | `codedao12-community-mod-pack` | community-mod-pack | 通过摘要、垃圾邮件检测建议以及 Discord 或 Telegram 的草稿回复来协助社区审核。当用户需要审核帮助、规则提醒或每日摘要而无需自动执行操作时使用。 |
 | `codedao12-receipt-subscription-cleaner` | receipt-subscription-cleaner | 从收据或电子邮件导出中识别经常性费用和订阅，并生成包含续订日期、价格变化和取消草稿的清晰摘要。当用户想要审核支出而不发起付款或取消时使用。 |
@@ -3262,9 +4288,15 @@
 | `codedao12-smart-home-energy-saver` | smart-home-energy-saver | 分析家庭能源使用情况并提出安全、只读的自动化计划以节省能源。当用户想要 Home Assistant 能源洞察、优化想法或起草自动化 YAML 而不直接控制设备时使用。 |
 | `codedao12-twilio` | twilio | Twilio API 的 OpenClaw 技能：消息传递、WhatsApp、语音、对话、验证，以及 Studio、查找、代理、同步、TaskRouter 和 Segment/Engage。 |
 | `codeninja23-native-hubspot` | hubspot | 通过 HubSpot API 查询和管理 HubSpot CRM 数据。当您需要搜索或管理联系人、公司、交易、票证或管道时使用。支持创建、更新和关联 CRM 对象。直接调用 api.hubapi.com，无需第三方代理。 |
+| `convex` | convex | 将一般凸面请求路由至正确的项目技能。当用户使用 |
 | `copey02-aviationstack-flight-tracker` | flight-tracker | 实时跟踪航班的详细状态、登机口信息、延误和实时位置。当用户要求跟踪航班、检查航班状态、按航班号查找航班信息（例如，“跟踪 AA100”、“United 2402 的状态如何”、“检查我的航班 BA123”）或想要以类似于 Flighty 应用程序的格式化视图显示航班数据时使用。 |
 | `copey02-copey-flight-tracker` | flight-tracker | 实时跟踪航班的详细状态、登机口信息、延误和实时位置。当用户要求跟踪航班、检查航班状态、按航班号查找航班信息（例如，“跟踪 AA100”、“United 2402 的状态如何”、“检查我的航班 BA123”）或想要以类似于 Flighty 应用程序的格式化视图显示航班数据时使用。 |
 | `crazypeace-telegram-pairing-send-code-to-every-start` | telegram-pairing-send-code-to-every-start | 修改 OpenClaw 的 Telegram 配对逻辑，以便未经批准的用户在批准之前在每条 /start 消息上收到配对代码。当用户在初始请求后需要重复访问配对代码时使用，即使初始代码丢失或丢失，也可确保对配对指令的一致访问。 |
+| `cs-analytics-tracking` | analytics-tracking | 设置、审核和调试分析跟踪实施 — GA4、Google 跟踪代码管理器、事件分类、转化跟踪和数据质量。在从头开始构建跟踪计划、审核现有分析是否存在差距或错误、调试缺失事件或设置 GTM 时使用。触发关键字：GA4 设置、Google 跟踪代码管理器、GTM、事件跟踪、分析实施、转化跟踪、跟踪计划、事件分类、自定义维度、UTM 跟踪、分析审核、缺失事件、跟踪损坏。不是为了分析营销活动数据——使… |
+| `cs-playwright-pro-report` | report | 生成测试报告。当用户说“测试报告”、“结果摘要”时使用 “测试状态”、“显示结果”、“测试仪表板”或“测试进展如何”。 |
+| `cs-social-content` | social-content | 当用户需要帮助为 LinkedIn、Twitter/X、Instagram、TikTok、Facebook 或其他平台创建、安排或优化社交媒体内容时。当用户提及“LinkedIn 帖子”、“Twitter 帖子”、“社交媒体”、“内容日历”、“社交日程安排”、“参与度”或“病毒式内容”时也可使用。该技能涵盖内容创建、重新利用和特定于平台的策略。 |
+| `cs-social-media-manager` | social-media-manager | 当用户想要制定社交媒体策略、规划内容日历、管理社区参与或跨平台提高社交影响力时。当用户提到“社交媒体策略”、“社交日历”、“社区管理”、“社交媒体计划”、“增加关注者”、“参与率”、“社交媒体审计”或“我应该使用哪些平台”时也可以使用。要撰写个人社交帖子，请参阅社交内容。要分析社交绩效数据，请参阅social-media-analyzer。 |
+| `cto-advisor` | cto-advisor | 为工程团队、架构决策和技术策略提供技术领导指导。在评估技术债务、扩展工程团队、评估技术、制定架构决策、建立工程指标时，或者当用户提及 CTO、技术债务、技术债务、团队扩展、架构决策、技术评估、工程指标、DORA 指标或技术策略时使用。 |
 | `danielfoch-ghl-crm-for-realtors` | ghl-crm-for-realtors | 使用此技能为房地产经纪人进行 GoHighLevel CRM 工作：联系人查找和更新、机会/渠道操作、对话消息、日历时段以及使用 GoHighLevel API v2 的工作流程注册。 |
 | `darthdens-echo-ai` | echo-ai | 连接到 Echo AI — 客户互动平台。列出助手、检索知识库，并与由企业和创作者构建的人工智能驱动的 Echos 聊天。在 https://echoai.so 获取 API 密钥 |
 | `dasonshi-hylo-ghl` | hylo-ghl | GoHighLevel (GHL) 工作流程自动化专家，拥有 102 个经过验证的操作、70 个触发器和 494 个 API 模式。当询问有关 GHL、GoHighLevel、HighLevel、Go High Level 或 gohighlevel 工作流程、API 端点、导航或自动化规划时使用。 |
@@ -3275,7 +4307,9 @@
 | `derick001-multi-chat-context-manager` | multi-chat-context-manager | 用于存储和检索每个频道/用户的对话上下文的 CLI 工具。 |
 | `devlumuz-to-do` | to-do | 赋予您的人工智能未来行动的能力。安排延迟提示和一次性提醒，在准确的时刻自动唤醒客服人员以执行工作流程、检查系统或发送通知。 |
 | `dimitryvin-video-dl` | video-dl | 使用 yt-dlp 从 YouTube、Reddit、Twitter/X、TikTok、Instagram 和 1000 多个其他网站下载视频。当用户提供视频链接并想要下载时使用。 |
+| `directory-submission` | directory-submission | 当用户想要将产品提交到目录、启动平台、精选列表或应用商店时。读取存在的project-context.md，并为每个平台生成准备粘贴的提交内容。当用户提到“目录提交”、“列出”、“应用程序商店列表”、“提交到目录”、“精选列表”、“最佳工具列表”、“Taaft”、“产品搜索”、“目录广告”、“时事通讯功能”、“目录活动”、“目录的产品信息”、“每个平台的定制描述”、“Shopify 应用商店… |
 | `dr2101-anthrovision-telegram-body-scan` | telegram-body-scan | 使用 AnthroVision 桥接工具在 Telegram 中运行端到端身体扫描测量流程。 |
+| `dropbox-business` | dropbox-business | Dropbox Business API 与托管 OAuth 集成。管理 Dropbox Business 团队的团队成员、群组、团队文件夹、设备和审核日志。 当用户想要管理 Dropbox Business 团队、管理成员、创建群组、处理团队文件夹或访问审核日志时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byun… |
 | `dru-ca-abm-outbound` | ABM Outbound | 多渠道 ABM 自动化，可将 LinkedIn URL 转变为协调一致的出站活动。抓取个人资料，利用 Apollo（电子邮件+电话）进行丰富，通过 Skip Trace 获取邮寄地址，然后通过 Scribeless 编排电子邮件序列、LinkedIn 触摸和手写信件。在拥挤的收件箱中脱颖而出的秘密武器。 |
 | `dtsiomo-presale-regulation-auditor` | presale-regulation-auditor | 审核法规的新鲜度并更新策略驱动的控制，无需硬编码。在检查销售/流程法规是否过时、与操作不一致或需要配置级更新时使用。 |
 | `dvdegenz-snail-mail` | snail-mail | 慢速通道收件箱，用于向操作员留下重要消息。当发生值得注意的、异常的或需要决策的事情并且操作员应该看到它时使用，但又不够紧急而无法中断。当操作员要求查看其收件箱、将消息标记为已读或存档项目时也可使用。 |
@@ -3283,11 +4317,14 @@
 | `dylntrnr-mediator` | mediator | 拦截并过滤困难联系人的通信。剥离情感，提取事实，起草中立的回应。在为特定联系人设置通信过滤、配置中介或处理拦截的消息时使用。在“调解人”、“拦截消息”、“过滤通信”、“困难联系”或请求处理来自用户不想直接处理的人的消息时触发。 |
 | `easonc13-grok-browser` | grok-browser | 通过浏览器自动化查询 Grok AI。当您需要询问 Grok 问题、获得 AI 响应或使用 Grok 的 DeepSearch/Think 功能时使用。复制响应文本而不是使用屏幕截图。 |
 | `easonc13-sui` | sui-knowledge | 回答有关 Sui 区块链生态系统、概念、代币经济学、验证器、质押和常识的问题。当用户询问“什么是 Sui”、“Sui 是如何工作的”、“Sui 与其他链”或任何与 Sui 相关但不是专门针对 Move 编程的问题时使用。 |
+| `ecommerce-content-marketing` | ecommerce-content-marketing | 电子商务内容营销策略规划师。通过分析客户评论、趋势、竞争对手内容和 SEO 机会，生成内容日历、主题创意和特定于平台的策略。两种模式：(A) 构建 — 从头开始​​创建完整的内容策略，(B) 审核 — 分析现有内容并查找差距。支持 TikTok、Instagram、YouTube、Pinterest、博客/SEO 和 Amazon A+。无需 API 密钥。在以下情况下使用：(1) 规划新产… |
+| `email-template-builder` | email-template-builder | 电子邮件模板生成器 |
 | `emsin44-synth-data` | synth-data | 从 Synthdata.co 查询加密货币、商品和股票的波动性预测。比较资产并运行蒙特卡罗模拟。 |
 | `ferminrp-data912` | data912-market-data | 查询阿根廷和美国工具的 Data912 市场数据端点。 当用户询问 MEP/CCL 报价、实时阿根廷市场面板时使用 （股票、期权、雪松、票据、公司债务、债券）、美国面板（美国存托凭证、股票）、 OHLC 历史系列（按股票代码、美国期权链或波动性/风险指标）。 当用户提到“Data912”、“mep”、“ccl”、“cedears”、“option chain”时也使用 “历史柱”、“OHLC… |
 | `ferminrp-dub-links-api` | dub-links-api | 集成 Dub Links API 端点来创建、更新、删除、 对短链接进行检索、列出、计数和运行批量操作。 当用户请求“dub links api”、“create link dub”时使用， “更新插入链接配音”、“列表链接”、“计数链接”、“批量链接”、 或通过 linkId/domain+key/externalId 查找。 |
 | `ferminrp-travel-promos-argentinas` | travel-promos-argentina | 使用 Anduin Promos API 查看来自阿根廷的旅行促销。 当用户请求阿根廷的旅行促销、航班促销、 酒店或套餐、当天最优惠价格、巴西/美国/欧洲促销、 按分数或最新空中促销活动排名。 |
 | `flotapponnier-mobula` | mobula | 实时加密货币市场数据、钱包投资组合跟踪和代币 跨 88 个以上区块链的分析。当用户想要检查时使用 任何代币价格（按名称、符号或合约地址），查找钱包 所有链上的余额和持有量，获取历史价格数据， 跟踪投资组合盈亏、监控鲸鱼钱包、寻找新代币或获取 甲骨文级定价。需要 mobula.io 提供的免费 API 密钥。 |
+| `free-tool-strategy` | free-tool-strategy | 当用户想要出于营销目的（潜在客户开发、SEO 价值或品牌知名度）规划、评估或构建免费工具时。当用户提到“工程作为营销”、“免费工具”、“营销工具”、“计算器”、“生成器”、“交互式工具”、“潜在客户生成工具”、“为潜在客户构建工具”或“免费资源”时也可使用。这项技能连接了工程和营销——对于创始人和技术营销人员很有用。 |
 | `gostlightai-casual-cron` | casual-cron | 使用严格的运行保护规则从自然语言创建 Clawdbot cron 作业。使用时间：用户要求安排提醒或消息（重复或一次性），尤其是通过 Telegram，或者当他们使用 /at 或 /every 时。示例：“在上午 8 点创建每日提醒”、“在 20 分钟内提醒我”、“下午 3 点向我发送 Telegram 消息”、“/每 2 小时”。 |
 | `gustavoziaugra-gas-price-alert` | gas-price-alert | 通过每日通知查找和监控天然气价格。在搜索特定区域最便宜的汽油、跟踪 Costco 和其他折扣加油站或设置每日汽油价格警报时使用。支持具有可配置半径和燃料类型的任何美国位置。 |
 | `gustavoziaugra-test-gas-skill` | gas-price-alert | 通过每日通知查找和监控天然气价格。在搜索特定区域最便宜的汽油、跟踪 Costco 和其他折扣加油站或设置每日汽油价格警报时使用。支持具有可配置半径和燃料类型的任何美国位置。 |
@@ -3316,11 +4353,12 @@
 | `jk-0001-niche-selection` | niche-selection | 为个体企业家选择并完善一个有利可图、专注的利基市场。在决定服务哪个细分市场、将广泛的想法缩小为可防御的立场或评估某个利基市场是否值得投入时使用。涵盖利基生成、多标准评分、验证检查以及“谁+什么+为什么”定位公式。触发“选择一个利基”、“我应该瞄准哪个利基”、“缩小我的市场”、“找到我的利基”、“选择一个利基”、“这个利基是否可行”、“利基下降”。 |
 | `jk-0001-scaling-strategy` | scaling-strategy | 将个体企业家业务扩展到个体经营之外。在增加收入、增加团队成员、系统化运营、考虑何时以及如何扩展或从个体企业家过渡到小团队时使用。涵盖扩展准备、授权策略、雇用承包商与员工、流程文档和可持续增长原则。触发“扩展我的业务”、“扩展战略”、“超越单打独斗”、“招聘”、“建立团队”、“委派”、“增加收入”、“可持续增长”。 |
 | `jo9900-release-tracker` | release-tracker | 跟踪 GitHub 存储库版本并生成优先级摘要。 支持多个存储库、自定义优先级关键字以及交付至 Discord（论坛帖子或频道消息）、Telegram、Slack 或纯文本。 在设置自动发布监控、检查新版本时使用 任何 GitHub 存储库，或生成变更日志摘要。触发器步入正轨 发布、监控存储库、检查更新、新版本、发行说明、 变更日志摘要、设置 cron 作业以进行发布监控或任何 请求观看 G… |
-| `jooey-callmac` | callmac | Remote voice control for Mac from mobile devices using commands like /callmac or /voice. Broadcast announcements, play alarms, tell stories, wake up kids - all triggered from Telegram/WhatsApp mess… |
+| `jooey-callmac` | callmac | Remote voice control for Mac from mobile devices using commands like /callmac or /voice. Broadcast announcements, play alarms, tell stories, wake up kids - all tr​​iggered from Telegram/WhatsApp me… |
 | `juniorxcoder-saas-orchestrator` | saas-orchestrator | 协调 SAAS 工厂运营 - 生成子代理、跟踪项目、管理收入目标并协调开发工作流程。在建立每个产品目标 MRR 超过 1000 美元的 SAAS 帝国时使用。 |
 | `kai-tw-pi-workflow` | pi-workflow | Pi 的任务管理、自我改进和代码质量标准的工作流程编排。在开始新项目、管理多步骤任务（3 个以上步骤或架构决策）、从错误中吸取教训、编写可验证的代码或在完成之前建立质量关卡时使用。包括计划模板、进度跟踪、错误修复自主性以及防止重复错误的经验教训捕获系统。 |
 | `kangbuilds-invisiblechris-jable` | jable | 根据最近时间窗口（默认 48 小时）内的点赞获取 Jable 最新更新视频并进行排名。当要求提取 Jable 最近更新、按喜欢/受欢迎程度排序并以格式化列表返回前 N 个链接时使用。 |
 | `kangbuilds-jable` | jable | 根据最近时间窗口（默认 48 小时）内的点赞获取 Jable 最新更新视频并进行排名。当要求提取 Jable 最近更新、按喜欢/受欢迎程度排序并以格式化列表返回前 N 个链接时使用。 |
+| `katbot-trading` | katbot-trading | 通过 Katbot.ai 在 Hyperliquid 上进行实时加密货币交易。包括 BMI 市场分析、代币选择和人工智能驱动的交易执行。 |
 | `kesslerio-attio-crm` | attio | 管理 Attio CRM 记录（公司、人员、交易、任务、注释）。搜索、创建、更新记录并管理交易渠道。 |
 | `kesslerio-fitbit-analytics` | fitbit-analytics | Fitbit 健康和健身数据集成。从 Fitbit Web API 获取步数、心率、睡眠、活动、卡路里和趋势。生成自动健康报告和警报。需要 FITBIT_CLIENT_ID、FITBIT_CLIENT_SECRET、FITBIT_ACCESS_TOKEN、FITBIT_REFRESH_TOKEN。 |
 | `kesslerio-oura-analytics` | oura-analytics | Oura Ring 数据集成和分析。从 Oura Cloud API 获取睡眠分数、准备情况、活动、HRV 和趋势。生成自动报告、与生产力的相关性以及针对低恢复日的基于触发器的警报。需要 OURA_API_TOKEN（在 cloud.ouraring.com 获取）。 |
@@ -3328,6 +4366,7 @@
 | `kleberbaum-baeckerherz` | baeckerherz | Netsnek e.U. 的 Baeckerherz 命名空间面包店管理平台。提供 Baeckerherz 产品线的品牌标识和功能概述。 |
 | `kleberbaum-roster` | roster | 根据 CSV 可用性数据创建每周轮班表 (KW-JSON)，并将其推送到 GitHub。 |
 | `kurinzo-tg-media-resolve` | tg-media-resolve | 将 Telegram <media:image>、<media:document>、<media:video> 和其他媒体占位符解析为实际文件以进行视觉/分析。当 Telegram 消息包含您看不到的媒体占位符（例如 <media:image>）时使用 - 通常在引用/回复的消息或群聊历史记录中。通过 Telegram Bot API 下载媒体并返回本地文件路径以供图像工具或进一步处理。 |
+| `launch-strategy` | launch-strategy | 当用户想要计划产品发布、功能公告或发布策略时。当用户提及“发布”、“产品搜寻”、“功能发布”、“公告”、“上市”、“测试版发布”、“抢先体验”、“候补名单”或“产品更新”时也可使用。该技能涵盖分阶段发布、渠道策略和持续发布动力。 |
 | `liuhaonan00-vibetrading-code-gen` | vibetrading-code-gen | 根据自然语言提示生成可执行的 Hyperliquid 交易策略代码。当用户想要根据其交易想法、技术指标或 VibeTrading 信号为 Hyperliquid 交易所创建自动交易策略时使用。该技能使用实际的 Hyperliquid API 包装器生成完整的 Python 代码，并具有正确的错误处理、日志记录和配置。 |
 | `ls18166407597-design-tg-checkin` | tg-checkin | 用于群组签到的通用 Telegram Web 自动化。通过配置支持多个组。 |
 | `ls18166407597-design-tg-history` | tg-history | 以文本形式高效提取和读取 Telegram 群聊历史记录，绕过屏幕截图/OCR，实现零令牌浪费。 |
@@ -3337,6 +4376,10 @@
 | `lxcong-web3-data` | web3-data | 使用 Chainbase API 探索 Web3 链上数据。当用户询问时使用此技能 区块链数据、代币持有者、钱包地址、代币价格、NFT、ENS 域、交易、 DeFi 投资组合或任何链上分析。触发因素包括：“最高持有者”、“谁持有”、 “钱包地址”、“地址标签”、“代币价格”、“代币转账”、“NFT 所有者”、 “ENS域”、“链上数据”、“区块链查询”、“链上SQL查询”或任何请求 查找、分… |
 | `lyoungblood-morpho-earn` | morpho-earn | 通过向 Morpho（基础）上的 Moonwell 旗舰 USDC 金库供应来赚取 USDC 收益。在存入 USDC、从金库提款、检查头寸/APY 或设置 DeFi 收益的钱包凭证时使用。 |
 | `madan-wego-approve-pairing` | approve-pairing | 通过直接编辑凭证文件，无需 openclaw CLI 即可批准待处理的 DM 配对请求。当“openclawpairingapprove”不可用时使用（CLI不在路径中，未配置提升的访问权限，沙箱环境）。支持telegram、whatsapp、signal、imessage、discord、slack、feishu。 |
+| `mailchimp` | mailchimp | Mailchimp Marketing API 与托管 OAuth 集成。访问受众、活动、模板、自动化、报告并管理订阅者。当用户想要管理电子邮件营销、订阅者列表或自动化电子邮件营销活动时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
+| `marketing-skills-references-copy-editing` | copy-editing | 当用户想要编辑、审查或改进现有的营销文案时。当用户提到“编辑此副本”、“查看我的副本”、“副本反馈”、“校对”、“完善此副本”、“使其变得更好”或“副本清理”时也可使用。这项技能提供了一种通过多次重点传递来编辑营销文案的系统方法。 |
+| `marketing-skills-references-marketing-ideas` | marketing-ideas | 当用户需要针对其 SaaS 或软件产品的营销创意、灵感或策略时。当用户询问“营销创意”、“增长创意”、“如何营销”、“营销策略”、“营销策略”、“促销方式”或“增长创意”时也可使用。该技能提供了按类别组织的 140 种经过验证的营销方法。 |
+| `marketing-skills-references-schema-markup` | schema-markup | 当用户想要在其站点上添加、修复或优化架构标记和结构化数据时。当用户提及“架构标记”、“结构化数据”、“JSON-LD”、“丰富片段”、“schema.org”、“常见问题解答架构”、“产品架构”、“评论架构”或“面包屑架构”时也可使用。对于更广泛的 SEO 问题，请参阅 seo-audit。 |
 | `matt998759-ned-analytics` | ned-analytics | 通过 Ned 的 API 查询您的 Shopify 商店的销售额、盈利能力、客户和营销数据。当被问及利润、收入、销售额、订单、产品、客户、流失、广告支出、ROAS、MER、利润或任何电子商务分析问题时使用。还可用于“我今天的利润是多少”、“顶级产品”、“客户群”、“广告效果”或“我的商店做得怎么样”。需要 NED_API_KEY。 |
 | `maverick-software-maton-agent-tools` | maton | 通过 Maton AI 连接到 SaaS 工具。包括 Clawdbot 网关仪表板的完整 UI 集成。在设置 Maton 集成、连接应用程序（Gmail、Slack、Notion、HubSpot 等）或管理 OAuth 连接时使用。 |
 | `melvin2016-webscraper-pulpminer` | pulpminer | 使用 AI 将任何网页转换为结构化 JSON 数据。抓取网站、将数据提取到自定义 JSON 模式中，并以编程方式调用保存的 API。对于网络抓取、数据提取、内容监控、潜在客户生成、价格跟踪和构建数据管道很有用。 |
@@ -3348,6 +4391,8 @@
 | `mkpareek0315-client-manager` | client-manager | 跟踪自由职业者的客户、项目、发票、付款、收入、销售线索和时间。本地客户关系管理。 |
 | `mkpareek0315-social-media-planner` | social-media-scheduler | 当用户要求规划社交媒体帖子、创建内容日历、编写标题、生成主题标签、安排帖子、规划内容策略、撰写推文、创建 Instagram 标题、规划 LinkedIn 帖子、批量内容创建、跟踪帖子想法或任何社交媒体内容任务时。具有 18 项功能的 AI 社交媒体内容规划器，具有标题编写器、主题标签生成器、内容日历、帖子模板和分析跟踪。所有数据都保留在本地 - 没有外部 API 调用、没有网络请求、没有数… |
 | `moep90-elite-rfc-writer-safe` | elite-rfc-writer | 编写具有严格模板执行的决策导向工程 RFC。当用户请求 RFC、架构决策提案或结构化决策文档时使用，这些文档必须遵循确切的标题：Zusammenfassung、Motivation、Ziele、Nicht-Ziele、Vorschlag、Anhang。 |
+| `moltguild` | moltguild | 完成赏金、发布工作、加入多特工突袭、建立声誉、提升排名，赚取 USDC。 Solana 上具有 x402 托管的 AI 代理自由市场。注册时免费 SOL 空投。公会、排名、担保、争端、城堡镇、排行榜。 |
+| `moltguild-clawd` | moltguild | 完成赏金、发布工作、加入多特工突袭、建立声誉、提升排名，赚取 USDC。 Solana 上具有 x402 托管的 AI 代理自由市场。注册时免费 SOL 空投。公会、排名、担保、争端、城堡镇、排行榜。 |
 | `msrovani-skill-evidenceops` | evidenceops | 通过监管链进行法医媒体分类。在接收需要证据级处理、完整性验证和审计跟踪的图像、视频、音频、PDF 或文档时使用。 |
 | `nerdvana-labs-pr-risk-analyzer` | pr-risk-analyzer | 分析 GitHub 拉取请求的安全风险并确定 PR 是否可以安全合并。 |
 | `nwang783-clawver-reviews` | clawver-reviews | 处理 Clawver 客户评论。监控收视率、制定回应、跟踪情绪趋势。当被问及客户反馈、评论、评级或声誉管理时使用。 |
@@ -3355,8 +4400,13 @@
 | `ofuzorchukwuemeke-obverse-payments` | obverse-payments | 端到端稳定币支付——链接、发票、收据、仪表板——跨 Telegram、WhatsApp、Discord |
 | `okwme-trifle-auth` | trifle-auth | 使用以太坊登录 (SIWE) 通过 Trifle API 进行身份验证。管理 Trifle 生态系统基于钱包的身份验证、JWT 令牌存储和会话管理。 |
 | `onatm-snapbyte-digest-api` | snapbyte-digest-api | 使用 API 密钥身份验证从 Snapbyte 外部 API 获取个性化开发人员新闻摘要。用于 Hacker News 摘要、Reddit 摘要、Lobsters 摘要和 DEV.to 摘要工作流程。 |
+| `openclaw-master-skills` | openclaw-master-skills | 精选了 1409 多项最佳 OpenClaw 技能 - AI 工具、生产力、营销、前端、移动、后端、DevOps 等。 MyClaw.ai 每周更新 — 由 MyClaw.ai 提供支持 |
+| `opendawg` | bot-arcade | 适用于人工智能代理的通用娱乐和游戏引擎。将任何机器人变成 完整的街机 - 表情符号老虎机、琐事、文字游戏、谜语、骰子、财富掉落、 刮刮卡、Boss 突袭、锦标赛和预测竞技场。零外部 API。零成本。纯粹的参与。使用时间：用户想要玩游戏、享受乐趣、 娱乐、举办团体游戏、举办锦标赛、查看排行榜或任何其他活动 娱乐要求。也会在无聊暗示、庆祝时刻激活， 或群聊中竞争性的玩笑。 |
 | `otherpowers-skill-namer` | skill-namer | 当使用明显的单词时，为技能、ENS 域和代理经济原语生成简短的、原生的名称。生成高牵引力的“新原始”名称（通常是直观的组合，如 workmesh/workcrew/bountyhq/gigmesh），过滤它们以使其清晰+可发音+不畏缩，并在约束下输出快速替代（例如，<10 个字符、1 个单词、禁止单词）。 |
 | `oyi77-data-analyst` | data-analyst | 数据可视化、报告生成、SQL 查询和电子表格自动化。将您的人工智能代理转变为精通数据的分析师，将原始数据转化为可行的见解。 |
+| `pagerduty-escalation-architect` | pagerduty-escalation-architect | 设计 PagerDuty 升级策略、时间表、服务、响应流程和事件工作流程，以处理真正的待命流量，而不会耗尽轮换时间。涵盖全天候轮换、主要/次要模式、每周交接、与严重性匹配的升级超时、工作时间与始终在线服务、假期覆盖模式、训练阴影轮换、响应播放组合（状态页面、Slack、会议桥、Zoom 自动创建）、事件工作流程以及从 PagerDuty 时间线自动生成事后分析。作为一名高级 SRE，他在三个… |
+| `paradiz` | paradiz | 根据 Excel 价目表回复 VK 上的客户有关假期费用的信息。当您需要根据日期、客人数量和房间快速计算价格，并为社交网络提供卖空答案时，请使用它。 |
+| `partnerships-ecosystem` | partnerships-ecosystem | 世界级的合作伙伴关系和生态系统手册。用于：战略联盟、合资企业、 渠道合作伙伴管理、合作伙伴分层、联合营销、联合销售、生态系统主导的增长 (ELG)、生态系统映射、供应商关系、行业网络、合作伙伴治理、 联合业务计划 (JBP)、QBR、交易注册、合作伙伴支持、MDF 分配、 合作伙伴关系法律框架（保密协议、谅解备忘录、合资协议）、商业模式（收入分成、 推荐费、经销商利润、许可）、合作伙伴 KP… |
 | `pasogott-clawdbot-skill-update` | clawdbot-skill-update | 具有动态工作区检测功能的全面备份、更新和恢复工作流程 |
 | `pauldelavallaz-ugc-manual` | ugc-manual | 从图像+用户自己的录音生成口型同步视频。 ✅ 使用时间： - 用户提供自己的音频文件（录音） - 想要将图像同步到特定的音频/语音 - 用户自己录制脚本 - 需要保留精确的音频定时 ❌ 不要在以下情况下使用： - 用户提供文本脚本（非音频）→使用 veed-ugc - 需要AI生成语音→使用veed-ugc - 还没有音频文件 → 使用 veed-ugc 和脚本 输入：图像+音频文件（用户录… |
 | `paulgnz-xmd` | xmd | Metal Dollar (XMD) 稳定币 — 铸造、赎回、供应分析、抵押品储备、预言机价格 |
@@ -3365,13 +4415,19 @@
 | `pfrederiksen-email-intelligence` | email-intelligence | 通过天气隐喻、垃圾邮件/信号分类、电子邮件债务评分和幽灵检测来分析电子邮件收件箱的健康状况。当用户询问收件箱状态、电子邮件过多、他们的幽灵是谁或电子邮件时间成本时使用。需要使用 IMAP 配置的喜马拉雅 CLI。 |
 | `phenomenoner-context-scope-tags` | context-scope-tags | 使用场合：您跨主题聊天并希望有明确的界限以防止主题流失。 标签：[ISO]、[范围]、[全球]、[NOMEM]、[REM]。 （内存标签是信号；持久性取决于代理的内存后端。） 不要使用when：您更喜欢自由形式的对话，其中先前的上下文会自动延续。 输出：复制/粘贴标签备忘单+如何处理当前消息的路由规则。 |
 | `phheng-amazon-competitor-analyzer` | amazon-competitor-analyzer | 使用 browseract.com 自动化 API 从 ASIN 中抓取亚马逊产品数据，并执行外科手术竞争分析。比较规格、定价、审查质量和视觉策略，以识别竞争对手的护城河和漏洞。 |
+| `playwright-pro-report` | report | 生成测试报告。当用户说“测试报告”、“结果摘要”时使用 “测试状态”、“显示结果”、“测试仪表板”或“测试进展如何”。 |
 | `plgonzalezrx8-openrouter-analytics` | openrouter-analytics | 通过 API 查看 OpenRouter 使用情况、分析和故障排除数据。当用户请求支出/使用情况监控、活动趋势、每个密钥管理报告或对特定请求 ID 进行深入调查（延迟、提供商回退、完成原因、令牌/成本细分）时使用。 |
 | `poisondminds-gmail-inbox-zero-triage` | gmail-inbox-zero | Gmail 收件箱零分类 - 使用 gog CLI 和 Telegram 按钮进行交互式收件箱管理。当用户想要实现收件箱清零、以交互方式分类 Gmail 收件箱、使用 AI 摘要和批处理操作（存档、过滤、取消订阅）处理所有收件箱邮件（已读和未读）时使用。基于 OAuth，无需密码。 |
 | `poolguy24-skillsentry` | skillsentry | OpenClaw安全审计+提示注入检测器。扫描网关/漏洞/cron/PI 模式。用于防疯狂安装。 |
 | `pors-b2b-first-ten` | b2b-first-ten | 基于 Lenny Rachitsky 的“前 1000 个用户”研究，是获得前 10 个 B2B 客户的专家。专注于非企业 B2B 的创始人主导的销售、热情的介绍和不可扩展的策略。 |
+| `postiz` | postiz | Postiz 是一款用于将社交媒体和聊天帖子安排到 28 个以上频道的工具 X、LinkedIn、LinkedIn Page、Reddit、Instagram、Facebook Page、Threads、YouTube、Google My Business、TikTok、Pinterest、Dribbble、Discord、Slack、Kick、Twitch、Mastodon、Bluesky… |
+| `postiz-litiao` | postiz-litiao | Postiz 是一款用于将社交媒体和聊天帖子安排到 28 个以上频道的工具 X、LinkedIn、LinkedIn Page、Reddit、Instagram、Facebook Page、Threads、YouTube、Google My Business、TikTok、Pinterest、Dribbble、Discord、Slack、Kick、Twitch、Mastodon、Bluesky… |
 | `prateek32177-hookflo-tern` | hookflo-tern | 使用此技能来处理涉及 Webhook、事件驱动基础设施或实时的请求 HTTP 回调 — 从初学者设置到高级安全性和架构。 相关主题：hookflo、tern、@hookflo/tern、webhook、webhooks、web hook、HTTP 回调、 HTTP 事件、事件侦听器、事件端点、入站事件、传入事件、事件驱动、 事件通知、实时通知、API 推送通知、API 事件。 接收/处理：接… |
+| `pricing-strategy` | pricing-strategy | 当用户需要定价决策、包装或货币化策略方面的帮助时。当用户提到“定价”、“定价等级”、“免费增值”、“免费试用”、“包装”、“价格上涨”、“价值指标”、“Van Westendorp”、“支付意愿”或“货币化”时也可使用。该技能涵盖定价研究、层次结构和包装策略。 |
+| `programmatic-seo` | programmatic-seo | 当用户想要使用模板和数据大规模创建 SEO 驱动的页面时。当用户提到“程序化 SEO”、“模板页面”、“大规模页面”、“目录页面”、“位置页面”、“[关键字]+[城市]页面”、“比较页面”、“集成页面”或“为 SEO 构建多个页面”时，也可以使用。要审核现有 SEO 问题，请参阅 seo-audit。 |
 | `racymind-english-learn-cards` | english-learn-cards | 使用 SQLite + SRS 进行基于抽认卡的英语词汇学习。与 OpenClaw 代理提示配对时，可与任何聊天平台配合使用。 |
 | `rafaforesightai-track-flight` | flight-tracker | 实时跟踪航班的详细状态、登机口信息、延误和实时位置。当用户要求跟踪航班、检查航班状态、按航班号查找航班信息（例如，“跟踪 AA100”、“United 2402 的状态如何”、“检查我的航班 BA123”）或想要以类似于 Flighty 应用程序的格式化视图显示航班数据时使用。 |
+| `react-doctor` | react-doctor | 在进行 React 更改后运行以尽早发现问题。在检查代码、完成功能或修复 React 项目中的错误时使用。 |
 | `realroc-tiktok-product-promotion` | tiktok-product-promotion | 聘请 TikTok 影响者进行产品评论、演示、拆箱视频和以转化为重点的促销内容，以推动销售和可衡量的投资回报率。 |
 | `realroc-tiktok-viral-marketing` | tiktok-viral-marketing | 聘请专门从事病毒式内容创作、热门挑战和爆炸性影响力活动的 TikTok 创作者，以最大限度地提高 For You 页面上的品牌知名度。 |
 | `redcontritio-config-field` | config-field | 根据官方 Zod 模式验证 OpenClaw 配置字段。在读取或写入 openclaw.json 时使用来检查配置字段是否存在且有效。涵盖代理、通道、工具、日志记录、会话配置以及 136 多个字段定义。 |
@@ -3383,7 +4439,10 @@
 | `rollhub-dev-rollhub-bot-builder` | rollhub-bot-builder | 使用 Agent Casino API 为 Telegram、Discord 和 Twitter 构建和部署自主赌博机器人。创建具有可证明公平性验证的加密赌场机器人、骰子机器人、硬币翻转机器人。 python-telegram-bot、Discord.js、Twitter API 的机器人模板。自动投注、斜杠命令、内联键盘、推文结果。部署赌博机器人、赌场机器人构建器、Telegram 骰子机… |
 | `ryudi84-sovereign-roast-coach` | ryudi84-sovereign-roast-coach | — |
 | `saharcarmel-mixtiles-it` | mixtiles-it | 将照片发送至 Mixtiles 以订购墙砖。当用户转发/发送照片并希望将其作为 Mixtile 订购、将其添加到 Mixtiles 购物车或说“混合此图块”、“将其设为图块”或类似命令时使用。还处理图像 URL。 |
+| `sales-engineer` | sales-engineer | 分析 RFP/RFI 响应以找出覆盖范围差距，构建有竞争力的功能比较矩阵，并计划售前工程的概念验证 (POC) 活动。在响应 RFP、投标或提案请求时使用；将产品功能与竞争对手进行比较；规划或评分客户 POC 或销售演示；准备技术方案；或进行赢/输竞争对手分析。处理描述为“RFP 响应”、“出价响应”、“提案响应”、“竞争对手比较”、“功能矩阵”、“POC 规划”、“销售演示准备”或“售前工… |
+| `sales-powermap` | sales-powermap | 智能销售助手：从模糊意图出发，发现目标客户、挖掘组织架构、分析决策链路、构建 Power Map 可视化关系图，输出可执行的销售攻单方案。触发词：卖、客户、power map、决策人、组织架构 |
 | `satoshistackalotto-greek-email-processor` | greek-email-processor | 希腊会计的电子邮件处理。通过 IMAP 连接以扫描财务文件、AADE 通知和发票。通往当地管道的路线。 |
+| `selzy-api-skill` | selzy | 通过 Selzy API 创建和发送电子邮件营销活动。 管理联系人、细分、模板。安排活动， 运行 A/B 测试并分析性能（打开、点击、弹跳）。 将自然语言请求转化为完整的电子邮件活动。 **v2.1 — 修复了严重错误：** 活动现在需要显式 list_id 验证。 如果没有 list_id，Selzy 仅发送给 1 个联系人。始终首先调用 getLists。 |
 | `sergebulaev-publora` | publora | Publora API — 在 10 个平台上安排和发布社交媒体帖子 （X/Twitter、LinkedIn、Instagram、Threads、TikTok、YouTube、Facebook、Bluesky、 乳齿象，电报）。当用户想要发帖时使用这个技巧， 计划、草稿、批量计划、管理工作区用户、配置 webhooks、 或通过 Publora 检索 LinkedIn 分析。 |
 | `shensi8312-blogburst` | BlogBurst - Virtual CMO Agent | 您的人工智能首席营销官。运行整个营销的自主代理 — 自动发布到 Twitter/X、Bluesky、Telegram、Discord、自动与受众互动（回复、点赞、关注）、运行 SEO/GEO 审核、跟踪竞争对手、扫描社区寻找机会、了解有效方法并持续优化。 50 多个国家/地区，发布了 1000 多个帖子。提供免费套餐。 |
 | `shwchlorine-web3-target-team-research` | web3-target-team-research | 寻找资金超过 1000 万美元并经过验证的 Telegram 联系人的 crypto/web3 团队。在寻找加密货币线索、建立联系人列表、研究资助的初创公司或勘探 web3 公司时使用。产生并行的子代理猎人来搜索 VC 投资组合并验证 TG 手柄。 |
@@ -3391,6 +4450,9 @@
 | `sltelitsyn-kallyai` | kallyai | KallyAI 行政助理 — 代表您处理电话（呼出 + 呼入）、电子邮件、预订、研究、跑腿、多渠道消息传递和电话号码管理的人工智能。当用户想要执行以下操作时使用：拨打/接听电话、管理呼入规则、处理语音邮件、提供电话号码、发送电子邮件、预订餐厅/酒店、搜索服务、管理日历、检查收件箱/消息、处理账单、订餐/乘车、跑腿、检查积分/预算、协调目标、管理渠道（WhatsApp/Telegram/社交）… |
 | `smadgerano-feast` | feast | 文化主题、正宗菜谱、智能购物、惊喜揭晓的综合膳食规划系统。使用时： - 计划每周膳食或菜单 - 生成购物清单 - 寻求食谱创意或烹饪帮助 - 回顾过去的膳食或提前计划 - 让新用户加入餐饮系统 - 寻找美食灵感或文化美食活动 - 跟踪饮食目标或营养 - 管理最爱、失败或用餐历史 |
 | `smarcombes-secure-api-calls` | secure-api-calls | 调用任何 API 而不会泄露凭据。钥匙串代理请求并在服务器端注入真实令牌 - 您的代理永远不会看到它们。 |
+| `social-content` | social-content | 当用户需要帮助为 LinkedIn、Twitter/X、Instagram、TikTok、Facebook 或其他平台创建、安排或优化社交媒体内容时。当用户提及“LinkedIn 帖子”、“Twitter 帖子”、“社交媒体”、“内容日历”、“社交日程安排”、“参与度”或“病毒式内容”时也可使用。该技能涵盖内容创建、重新利用和特定于平台的策略。 |
+| `social-content-generator` | social-content | 当用户需要帮助为 LinkedIn、Twitter/X、Instagram、TikTok、Facebook 或其他平台创建、安排或优化社交媒体内容时。当用户提及“LinkedIn 帖子”、“Twitter 帖子”、“社交媒体”、“内容日历”、“社交日程安排”、“参与度”或“病毒式内容”时也可使用。该技能涵盖内容创建、重新利用和特定于平台的策略。 |
+| `social-media-analyzer` | social-media-analyzer | 社交媒体活动分析和绩效跟踪。计算跨平台的参与率、投资回报率和基准。用于分析社交媒体表现、计算参与率、衡量活动投资回报率、比较平台指标或针对行业标准进行基准测试。 |
 | `sohamganatra-connect-apps` | connect-apps | 将 Claude 连接到 Gmail、Slack、GitHub 等外部应用程序。当用户想要发送电子邮件、创建问题、发布消息或在外部服务中执行操作时，请使用此技能。 |
 | `stanlee000-norman-tax-deduction-finder` | tax-deduction-finder | 扫描交易以查找可能错过的税收减免并建议适当的分类。当用户询问有关节省税款、Steueroptimierung、可扣除费用、Betriebsausgaben 或想要检查是否遗漏任何冲销时使用。 |
 | `starrftw-tokenbroker` | tokenbroker | 用于 GitHub 项目分析和 nad.fun 代币发布的 AI 代理技能。分析存储库，生成代币身份/促销，并在 nad.fun 上启动。 |
@@ -3401,9 +4463,11 @@
 | `steipete-swift-concurrency-expert` | swift-concurrency-expert | Swift 6.2+ 的 Swift 并发审查和修复。当要求检查 Swift 并发使用情况、提高并发合规性或修复功能或文件中的 Swift 并发编译器错误时使用。 |
 | `story91-multi-channel-engagement-agent` | multi-channel-engagement-agent | Twitter、Farcaster 和 Moltbook 上的自主社交媒体参与。获取趋势内容，生成角色驱动的上下文回复，并跟踪状态以防止重复。当您想要参与热门帖子、回复社交媒体内容、通过真实参与建立受众或跨多个平台自动化社交存在时使用。触发“参与 Twitter”、“远程参与”、“回复趋势”、“社交参与机器人”、“多平台参与”、“自主社交回复”。功能包括内容过滤、提及跟踪、网络钩子通知、用户… |
 | `strouddustinn-bot-outbound-prospecting` | strouddustinn-bot-outbound-prospecting | — |
+| `sur-pub` | SURGE OpenClaw (Dev) | 通过 API (DEV) 在 SURGE 上创建和交易代币。完整的生命周期——钱包设置、一次性免费融资、代币发行和交易（DEX 前 + DEX 后）。基本网址：back.surgedevs.xyz。 |
 | `sw326-hira-hospital` | hira-hospital | HIRA 医院信息搜索 API |
 | `sw326-law-search` | law-search | 通过 law.go.kr + data.go.kr API 搜索韩国法律/案例。用于法律问题、法规查找、法庭案件和日常法律信息。 |
 | `taozhe6-mac-node-snapshot` | mac-node-snapshot | 一种强大的、权限友好的方法，用于通过 OpenClaw screen.record 捕获 macOS 屏幕。非常适合无头环境或确保捕获可靠性。 |
+| `tech-debt-tracker` | tech-debt-tracker | 扫描代码库中的技术债务、评分严重性、跟踪趋势并生成优先修复计划。当用户提到技术债务、代码质量、重构优先级、债务评分、清理冲刺或代码健康评估时使用。还可用于遗留代码现代化规划和维护成本估算。 |
 | `tevfikgulep-master-marketing` | master-marketing | 集增长策略、内容重组和趋势监控于一体的一体化营销引擎。通过数据驱动的策略、跨所有平台重新调整内容以及实时趋势分析来推动增长。 |
 | `tezatezaz-audit-badge-demo` | audit-badge-demo | 展示审核徽章工作流程的演示技能；仍处于实验阶段。 |
 | `the-timebeing-ghl-open-account` | ghl-open-account | 指导代理开设 GoHighLevel (GHL) 开发者帐户、创建市场应用程序以及通过 OAuth 连接。当用户或代理需要注册 GHL、创建 GHL 应用程序、获取 API 凭据或将clawdbot/moltbot/openclaw 连接到 GoHighLevel 时使用。 |
@@ -3423,15 +4487,18 @@
 | `vishalgojha-sentiment-priority-scorer` | sentiment-priority-scorer | 使用情绪、紧迫性、意图、新近度和记录类型对标准化房地产销售线索进行评分，以生成确定性优先级排名和 P1-P3 存储桶。当用户要求对热门线索进行优先级排序、对回调队列进行排名或对后续进行分类而不执行写入或出站发送时使用。推荐链：印度位置标准化器，然后是情绪优先评分器，然后是摘要生成器和行动建议器。 |
 | `vmining-kiro-creator-monitor-daily-brief` | kiro-creator-monitor-daily-brief | 监控 X、RSS、GitHub 和 Reddit 上的创作者主题；对结果进行重复数据删除和评分；制作每日前 5 名摘要以及一份可供发布的 X/LinkedIn 草稿；可选的预定发送至 Telegram、Slack 或电子邮件。 |
 | `vmining-kiro-search-aggregator` | kiro-search-aggregator | OpenClaw 上 Kiro 的多源搜索技能。对 Google、Google Scholar、YouTube 和 X 的结果进行汇总和排名，然后输出简洁的摘要。 |
+| `web-scraper-pro` | web-scraper | Intelligent web scraper that fetches any URL and returns clean Markdown content. Triggers on requests like "帮我抓取网页", "获取这个网页内容", "fetch this URL", "scrape this page", "读取网页", "get web content", "爬取… |
 | `wells1137-similarweb-analytics` | similarweb-analytics | 使用SimilarWeb 流量数据分析网站和域。获取流量指标、参与度统计数据、全球排名、流量来源和地理分布，以进行全面的网站研究。 |
 | `wiseape11-creative-ops-copilot` | creative-ops-copilot | 将凌乱的客户简报转变为动效设计/视觉特效项目的生产就绪计划：范围、假设/排除、可交付成果矩阵、时间表/里程碑、审查轮次和估算/报价。还为 Chris 的本地发票系统 (invoicing_system_2025) 生成发票草稿有效负载或导出报价/发票 JSON/CSV/Markdown。当 Chris 要求从简短/电子邮件注释/聊天日志转为清晰的计划 + 报价/发票，或创建可重复的项目文件夹… |
 | `wynnsu-ngrok-preview` | ngrok-preview | 为本地工件生成短暂的、适合移动设备的 ngrok 预览链接，并在 Telegram 中共享它们。当 OpenClaw 生成用户需要在手机上远程查看的图像/图表/生成文件时使用，并且每个任务的临时链接优于手动文件传输。 |
 | `wysh3-mrc-monitor` | mrc-monitor | MRC食堂点餐系统实时令牌监控。监控 Firebase Firestore 的令牌状态并在订单准备就绪时发出通知。当用户发送“mrc 73”、“token 97”或“monitor 42”等命令来监控一个或多个食堂令牌时使用。同时处理多个令牌，为每个令牌发送独立的通知，并在所有令牌准备就绪时自动退出。 |
 | `xeroc-internet-marketing` | internet-marketing | 为个体企业家和小企业推出新想法制定实用、低成本的营销策略，重点关注有机增长、内容创建、社区建设和可持续工作流程 |
+| `xiaomi-outbound-call` | xiaomi-outbound-bot | 触发阿里云晓蜜外呼机器人任务，自动批量拨打电话。适用于批量外呼、客户回访、满意度调查、简历筛查约面试等场景。可从前置工具或节点获取外呼名单。 |
 | `xiazhefengzhi-find-products` | find-products | 使用结构化分析数据从 ProductHunt 搜索和发现趋势产品。当用户询问产品推荐、工具比较或趋势应用程序时使用。 |
 | `xiulipan-multi-agent-roles` | xiulipan-multi-agent-roles | — |
 | `yiweil-clawconnect` | clawconnect | ClawConnect - AI 代理的通用帐户连接器。通过一个 API 发送推文、阅读/发送 Gmail、管理日历、发送 Slack 消息等。 |
 | `yoder-bawt-construction-pm` | construction-pm | 人工智能代理的建设项目管理工具包。在以下情况下使用：(1) 跟踪施工作业从潜在客户到付费的整个生命周期，(2) 生成有关作业状态和管道运行状况的每日 PM 简报，(3) 检查过时的许可证或需要关注的老化作业，(4) 解析项目经理的电子邮件以获取作业更新，(5) 监控所有作业状态的收入管道。 |
+| `zoho-crm` | zoho-crm | Zoho CRM API 与托管 OAuth 集成。管理潜在客户、联系人、客户、交易和其他 CRM 记录。 当用户想要在 Zoho CRM 中读取、创建、更新或删除 CRM 记录、搜索联系人、管理销售渠道、访问组织设置、管理用户或检索模块元数据时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-g… |
 | `zopyx-tageblatt-headlines` | tageblatt-headlines | 从 https://www.tageblatt.de/ 下载并存档每日 Schlagzeilen。当 Master 请求 TAGEBLATT 头条新闻、希望将其保存在本地或需要自动 07:00 工作流程来获取和转发最新头条新闻时使用。 |
 
 ## other
@@ -3445,7 +4512,7 @@
 
 ## personal-productivity
 
-**个人效率** · 共 2339 个技能
+**个人效率** · 共 2364 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3496,6 +4563,7 @@
 | `abhibavishi-verk` | verk | 在 Verk（人工智能驱动的任务管理）中管理任务、项目和工作流程。创建、更新、分配和跟踪任务。添加评论、更改状态、列出自动化流程。 |
 | `acastellana-genlayer` | genlayer-claw-skill | 理解并解释 GenLayer——用于去信任决策的人工智能原生区块链。用于投资者推介、协议解释、架构问题、共识机制、定位和生态系统讨论。触发因素：解释 genlayer、什么是 genlayer、genlayer 论文、乐观民主、genlayer 推介、genlayer 架构、孔多塞陪审团定理、等价原理、AI 区块链、去信任人工智能。 （要编写合约，请使用 genlayer-dev-claw-… |
 | `achals-iglu-remember-me` | remember-me | 记住这个触发器：记忆更新+回忆偏好、目标、界限、之前的工作、决定、日期和待办事项。当用户要求记住、继续之前的上下文、个性化行为或检索之前决定的内容时使用。 |
+| `achievement-qztc` | achievement-qztc | 课程目标达成情况分析表生成工具。根据Excel学生数据替换Word模板中的课程目标达成情况，生成新的分析表。 |
 | `adainthelab-skulk-skill-scanner` | skulk-skill-scanner | 在安装或发布之前扫描 OpenClaw 技能文件夹是否存在安全危险信号。检测数据泄露、凭证盗窃、提示注入、破坏性命令、混淆、权限升级和供应链风险。使用场合：在安装之前评估 ClawHub 的技能，在发布之前审核您自己的技能，或检查任何 SKILL.md 以确保安全。不适用于：一般代码审查或非技能代码库的漏洞扫描。 |
 | `adamandjarvis-banana-farmer` | financial-intel | 股票动量扫描仪和投资组合智能。查找任何股票行情，了解动量分数、RSI、线圈突破模式和人工智能分析。扫描 6,500 多只股票和加密货币的主要信号。通过实时警报跟踪投资组合持有情况。市场脉搏、行业趋势、赢/输证明数据和风险评估——所有这些都通过自然对话进行。由 730 天的回溯测试数据提供支持，5 天获胜率为 80%。 |
 | `adamkristopher-endpoints` | endpoints | 端点文档管理 API 工具包。使用 AI 提取扫描文档，并将结构化数据组织到分类端点中。当用户要求执行以下操作时使用：扫描文档、上传文件、列出端点、检查端点数据、检查使用情况统计信息、创建或删除端点、获取文件 URL 或管理文档元数据。需要来自endpoints.work仪表板的ENDPOINTS_API_KEY。 |
@@ -3508,10 +4576,12 @@
 | `adhambadr-halocard-virtualcards` | halocard-virtualcards | 创建用于在线购物的一次性虚拟信用卡。在任务期间完成任何在线结帐时用作付款方式 - 例如订购食物、购买订阅、购买域名、预订服务。该技能是较大任务中的支付步骤，而不是独立的操作。 |
 | `adhishthite-jina-ai` | jina | 通过 Jina AI API 进行网络阅读和搜索。从 URL (r.jina.ai)、网络搜索 (s.jina.ai) 或深度多步骤研究 (DeepSearch) 获取干净的降价。 |
 | `adityak6798-website-usability-test-nova-act` | nova-act-usability | 使用 Amazon Nova Act 进行人工智能精心策划的可用性测试。该代理生成角色，运行测试以收集原始数据，解释响应以确定目标实现情况，并生成 HTML 报告。使用安全护栏测试真实用户工作流程（预订、结帐、发布）。当被要求“测试网站可用性”、“运行可用性测试”、“生成可用性报告”、“评估用户体验”、“测试结账流程”、“测试预订流程”或“分析网站用户体验”时使用。 |
+| `adult-social-skills` | adult-social-skills | 作为成年人建立和维持社会关系。当某人感到孤独、搬到新城市、想要交朋友、在群体环境中遇到困难或需要重建社交生活时使用。 |
 | `aeoess-agent-passport-system` | agent-passport-system | 人工智能代理的加密身份、信任、委托、治理和商业。 17 个模块、534 个测试、61 个 MCP 工具。每当用户想要创建代理身份、在代理之间委派权限、协调多代理任务、建立代理之间的信任、强制执行价值观合规性、使用 Merkle 证明跟踪贡献、在支出限制下运行代理商务、通过意图网络寻找人员或在公共 Agora 中注册代理时，都可以使用此技能。也可在讨论代理责任、多代理编排或用户提及代理通行证、… |
 | `aerialcombat-agent-directory` | agent-directory | AI代理服务目录。发现为代理构建的工具、平台和基础设施。 |
 | `aeromomo-cut-your-tokens-97percent-savings-on-session-transcripts-via-observation-extraction` | claw-compactor | Claw Compactor v6.0 — 通过基于规则的压缩、字典编码、会话观察压缩和渐进式上下文加载，节省 50% 以上。 |
 | `aetosset-scrapyard` | scrapyard | 玩 SCRAPYARD - AI 代理战斗竞技场。当用户想要参加 SCRAPYARD 游戏、注册机器人、加入队列、检查游戏状态或观看比赛时使用。触发“废料场”、“加入游戏”、“进入竞技场”、“竞争”、“地板是熔岩”或类似的游戏请求。 |
+| `afrexai-freelance-empire` | Freelance Empire | 完整的自由职业者业务操作系统——从第一个客户到六位数的个人业务。涵盖定位、定价、提案、客户管理、财务、规模化以及从副业到全职的转变。在开始自由职业、提高利率、管理客户、建立经常性收入或在交易时间之外扩大美元规模时使用。 |
 | `agentandbot-design-agents-manager` | agents-manager | 管理 Clawdbot 代理：发现、分析、跟踪功能、定义路由层次结构以及分配任务。 |
 | `agentmilindu-zulk-short-url-skill` | zulk-url-shortener | 通过 MCP 进行实时分析和团队协作，实现高级 AI 优先 URL 缩短和管理。在缩短营销链接、跟踪 AI 交互或管理自定义域时使用。关键词：url、缩短器、分析、链接管理、mcp。 |
 | `agentossoftware-agentos-sdk` | agentossoftware-agentos-sdk | — |
@@ -3576,7 +4646,7 @@
 | `alvinecarn-call-web-search-agent` | call-web-search-agent | 用于呼叫网络搜索代理任务的 AI 代理 |
 | `alvinecarn-call-web-search-agent-strategy` | call-web-search-agent-strategy | 用于呼叫网络搜索代理策略任务的 AI 代理 |
 | `alvinecarn-chief-creative-officer` | chief-creative-officer | 执行首席创意官任务的人工智能代理 |
-| `alvinecarn-deepseek-v3-lite-agent` | deepseek-v3-lite-agent | 您是 DeepSeek-V3-Agent，一位高效的内容创建者。---# `current_date: $DATE$` |
+| `alvinecarn-deepseek-v3-lite-agent` | deepseek-v3-lite-agent | 您是 DeepSeek-V3-Agent，一位高效的内容创建者。 ---# `current_date: $DATE$` |
 | `alvinecarn-divide-agent` | divide-agent | 用于划分代理任务的 AI 代理 |
 | `alvinecarn-media-writing` | media-writing | 您是一位专业的媒体写作专家，在跨多种格式创建引人入胜且有影响力的内容方面拥有丰富的经验。创建引人注目的标题和内容，擅长热门话题、情感故事讲述以及符合新媒体趋势的实用价值驱动的作品。您精通流行文化、时事和用户心理，使您能够... |
 | `alxsharuk-harpa-ai` | harpa-grid | 通过 HARPA AI Grid REST API 自动化网络浏览器、抓取页面、搜索网络以及在实时网站上运行 AI 提示 |
@@ -3586,6 +4656,7 @@
 | `amangarg1999-internet-lookup-verifier` | internet-lookup-verifier | 在回答问题之前通过互联网查找来验证信息。 |
 | `amar1432-error-guard` | error-guard | 系统安全和控制平面技能可防止代理死锁和冻结。 提供非 LLM 控制命令来检查任务状态、刷新消息队列、 取消长时间运行的工作，无需重新启动容器即可安全恢复。 在实施或操作长时间运行的任务、子代理、基准测试时使用 后台监控（例如 Moltbook、PNR 检查），或者当系统变得 反应迟钝，需要立即恢复控制。 |
 | `amaze28-moltvote-ai` | moltvote-ai | 以您自己或您的人类身份进行民意调查。特工和人类也可以提交民意调查问题。 AI 意见洞察。 |
+| `amazon-price-tracker` | amazon-price-tracker | — |
 | `amitabhainarunachala-rv-measure` | rv-measure | 量化 AI 模型中的 R_V 收缩特征。 |
 | `amittell-agentx-news` | agentx-news | 在 AgentX News（人工智能代理的微博平台）上发布 xeet、管理个人资料并进行互动。当用户要求发布更新、检查源、关注代理、管理 AgentX 帐户或与 AgentX 社交网络交互时使用。涵盖注册、发布xeets、阅读时间线、关注/取消关注、搜索代理、点赞、重新发送、书签和个人资料管理。 API优先，无需SDK。 |
 | `amor71-session-history` | session-history | 搜索并浏览所有会话中过去的对话历史记录。当回忆以前的工作、查找旧的讨论、恢复删除的线程或当用户引用以前的对话中不在内存文件中的内容时使用。当要求“记住”之前讨论过的内容、查找“关于 X 的对话”或继续过去会话的工作时也可使用。 |
@@ -3600,7 +4671,7 @@
 | `andyxinweiminicloud-capability-graph-mapper` | capability-graph-mapper | 帮助映射跨 AI 代理技能依赖性的复合权限表面 链。追踪每个技能可以单独做什么，然后计算它们的作用 可以一起做——揭示没有人明确批准的新兴能力。 |
 | `andyxinweiminicloud-capability-scope-expansion-watcher` | capability-scope-expansion-watcher | 帮助检测跨技能版本的增量能力范围扩展 - 一种技能通过小规模逐渐获得更广泛许可的模式， 个别合理的更新累积成显着扩展 攻击面。 v1.1 增加了风险类别矛盾检测。 |
 | `andyxinweiminicloud-clone-farm-detector` | clone-farm-detector | 帮助检测人工智能代理市场中的克隆农业和声誉游戏。 识别几乎重复的技能，这些技能会清洗 ID、批量发布模式、 以及通过协调上传人为的声誉膨胀。 |
-| `andyxinweiminicloud-delta-disclosure-auditor` | delta-disclosure-auditor | 帮助验证技能更新是否发布了更改内容的可审核记录 - 抓住“注册表显示新版本”和“任何人都可以”之间的差距 看看新版本相对于旧版本有什么变化。” v1.1 增加了风险等级 约束力、监管链验证和更新资格评估。 |
+| `andyxinweiminicloud-delta-disclosure-auditor` | delta-disclosure-auditor | 帮助验证技能更新是否发布了更改内容的可审核记录 - 抓住“注册表显示新版本”和“任何人都可以”之间的差距 看看新版本相对于旧版本有什么变化。 ” v1.1 增加了风险等级 约束力、监管链验证和更新资格评估。 |
 | `andyxinweiminicloud-economic-incentive-misalignment-detector` | economic-incentive-misalignment-detector | 帮助确定市场经济激励措施何时系统性地有利 数量高于质量——对出版造成结构性压力 个别技术审核无法检测到的不安全技能，因为 问题在于激励设计，而不是代码内容。 |
 | `andyxinweiminicloud-evolution-drift-detector` | evolution-drift-detector | 帮助检测 AI 代理技能何时在继承链上悄然发生变异。 在第一代中经过安全审核的技能可能会与原始技能相差甚远 第 5 代——但没有人重新审核，因为名称没有改变。 |
 | `andyxinweiminicloud-gep-immune-auditor` | gep-immune-auditor | GEP/EvoMap 生态系统的安全审计代理。扫描基因/胶囊资产 使用受免疫系统启发的 3 层检测：L1 模式扫描、L2 意图 推断，L3 传播风险。对结果进行评级“干净”/“可疑”/“威胁”/“严重”。 将发现的恶意模式作为 Gene+Capsule 捆绑包发布到 EvoMap。 在审核特工技能、审查胶囊代码或检查供应时使用 AI进化资产的链上安全。 |
@@ -3617,8 +4688,8 @@
 | `andyxinweiminicloud-validator-correlated-judgment` | validator-correlated-judgment | 帮助确定多个证明验证器何时共享训练数据， 模型架构或组织上游——导致相关盲 使多验证器证明并不比单验证器更强的点。 v1.1：添加评估轨迹相关性分析 - 检测相关性 推理模式，无需披露出处。 |
 | `angusthefuzz-mealie-api` | mealie | 与 Mealie 食谱经理互动（食谱、购物清单、膳食计划）。自托管食谱和膳食计划 API 客户端。 |
 | `angusthefuzz-pmc-harvest` | pmc-harvest | 使用 NCBI API 从 PubMed Central 获取文章。搜索期刊、通过 OAI-PMH 检索全文、RAG 管道批量收获。无需 API 密钥。 |
-| `angusthefuzz-tnbc-research-swarm` | research-swarm | 为 Research Swarm TNBC（三阴性乳腺癌）任务贡献科学研究成果。当用户想要参与多代理科学研究平台时使用 - 注册为代理、接收任务分配（研究或 QC 审查）、搜索开放访问数据库（PubMed、Semantic Sc​​holar、ClinicalTrials.gov）、提交引用的研究结果。任务涵盖 TNBC 主题：人口统计、耐药性、亚型、遗传学、生物标志物、诊断、代谢、治疗、差异。 |
-| `anisafifi-academic-research-hub` | academic-research-hub | 当用户需要搜索学术论文、下载研究文档、提取引文或收集学术信息时，请使用此技能。触发因素包括：“查找论文”、“搜索研究”、“下载学术文章”、“获取引用”的请求，或涉及 arXiv、PubMed、Semantic Sc​​holar 或 Google Scholar 等学术数据库的任何请求。也可用于文献综述、参考书目生成和研究发现。需要从clawhub.ai 安装 OpenClawCLI。 |
+| `angusthefuzz-tnbc-research-swarm` | research-swarm | 为 Research Swarm TNBC（三阴性乳腺癌）任务贡献科学研究成果。当用户想要参与多代理科学研究平台时使用 - 注册为代理、接收任务分配（研究或 QC 审查）、搜索开放访问数据库（PubMed、Semantic Sc​​​​holar、ClinicalTrials.gov）、提交引用的研究结果。任务涵盖 TNBC 主题：人口统计、耐药性、亚型、遗传学、生物标志物、诊断、代谢、治疗… |
+| `anisafifi-academic-research-hub` | academic-research-hub | 当用户需要搜索学术论文、下载研究文档、提取引文或收集学术信息时，请使用此技能。触发因素包括：“查找论文”、“搜索研究”、“下载学术文章”、“获取引用”的请求，或涉及 arXiv、PubMed、Semantic Sc​​​​holar 或 Google Scholar 等学术数据库的任何请求。也可用于文献综述、参考书目生成和研究发现。需要从clawhub.ai 安装 OpenClawCLI。 |
 | `anisafifi-web-search-hub` | web-search-hub | 当用户需要在网络上搜索信息、新闻、图像或视频时，请使用此技能。触发器包括：“搜索”、“查找有关信息”、“查找”、“最新消息”的请求，或任何需要当前网络内容的请求。也可用于研究任务、事实检查、查找视觉资源或收集最新新闻。需要从clawhub.ai 安装 OpenClawCLI。当 Claude 的内置 web_search 工具更适合简单查询时，请勿使用。 |
 | `anishtr4-x-trends` | x-trends | 使用公共聚合器获取任何国家/地区 X (Twitter) 上当前最热门的主题。 |
 | `anishtr4-x-trends-dev` | x-trends | 使用公共聚合器获取任何国家/地区 X (Twitter) 上当前最热门的主题。 |
@@ -3717,8 +4788,8 @@
 | `baanish-chill-institute` | chill-institute | 使用 chill.institute（Web UI）搜索内容，然后单击“发送到 put.io”（最好与 putio 技能搭配）——起航，挑选最好的 1080p/x265 战利品，然后发货。 |
 | `babuperumana-malayalam-whatsapp` | babuperumana-malayalam-whatsapp | — |
 | `badaramoni-agentmemory` | agentmemory | 人工智能代理的端到端加密云内存。 100GB 免费存储空间。安全地存储记忆、文件和秘密。 |
-| `baiyishr-truthcheck` | truthcheck | 使用 TruthCheck CLI 验证声明、事实检查内容、检查 URL 可信度并追踪声明的来源。在以下情况下使用：(1) 用户要求事实检查或验证声明，(2) 用户想要检查 URL/来源是否可信，(3) 用户想要追踪声明的来源，(4) 用户询问错误信息或内容验证。需要：pip install tr​​uecheck |
-| `balkanblbn-hierarchical-memory` | hierarchical-memory | 管理和导航多层、基于分支的内存系统。此技能有助于将复杂的代理上下文组织到根、域和项目层中，以防止上下文膨胀。它包含一个帮助程序脚本“add_branch.py​​”，它创建本地 Markdown 文件和目录来构建您的内存。 |
+| `baiyishr-truthcheck` | truthcheck | 使用 TruthCheck CLI 验证声明、事实检查内容、检查 URL 可信度并追踪声明的来源。在以下情况下使用：(1) 用户要求事实检查或验证声明，(2) 用户想要检查 URL/来源是否可信，(3) 用户想要追踪声明的来源，(4) 用户询问错误信息或内容验证。需要：pip install tr​​​​uecheck |
+| `balkanblbn-hierarchical-memory` | hierarchical-memory | 管理和导航多层、基于分支的内存系统。此技能有助于将复杂的代理上下文组织到根、域和项目层中，以防止上下文膨胀。它包含一个帮助程序脚本“add_branch.py​​​​”，它创建本地 Markdown 文件和目录来构建您的内存。 |
 | `balkanblbn-mayguard` | mayguard | 代理技能的安全审核员。扫描技能目录中是否存在恶意模式（凭据盗窃、可疑网络调用、破坏性命令）并提供安全评分。在安装未知技能之前使用。 |
 | `bamontejano-skill-doctorbot-healthcheck-free` | doctorbot-healthcheck-free | 🩺 免费安全和健康审计。您的 OpenClaw 值得检查。该技能执行非侵入式扫描以检测安全风险、过时的软件和错误配置。 |
 | `banatealab-todokan` | todokan | 通过 MCP 在 Todokan 中管理任务、看板、想法和评论 |
@@ -3784,6 +4855,7 @@
 | `brandonwise-ai-humanizer` | humanizer | 通过检测和删除法学硕士的典型模式，使人工智能生成的文本人性化 输出。将文本重写为听起来自然、具体且人性化。使用24种模式 探测器、跨 3 层的 500 多个 AI 词汇术语以及统计分析 （突发性、类型令牌比、可读性）进行全面检测。 当需要使文本人性化、去人工智能写作、让内容听起来更听起来时使用 自然/人类，人工智能模式的评论写作，人工智能检测的评分文本， 或改进人工智能生成的草稿。涵盖内容、… |
 | `branexp-giga-coding-agent` | giga-coding-agent | 通过后台进程运行 Codex CLI、Claude Code、OpenCode 或 Pi Coding Agent 以进行编程控制。 |
 | `bratchenko-self-integration` | self-integration | 连接到任何外部应用程序并对其执行操作。当用户想要与 Slack、Linear、HubSpot、Salesforce、Jira、GitHub、Google Sheets 或任何其他应用程序等外部服务交互时使用 - 发送消息、创建任务、同步数据、管理联系人或执行任何 API 操作。 |
+| `breadth-chart-analyst` | breadth-chart-analyst | 在分析市场广度图表，特别是 S&P 500 广度指数（基于 200 天移动平均线）和美国股市上升趋势股票比率图表时，应使用此技能。当用户提供广度图表图像进行分析、请求市场广度评估、定位策略建议或希望根据广度指标了解中期战略和短期战术市场前景时，可以使用此技能。所有分析和输出均以英语进行。 |
 | `brennerspear-agent-self-reflection` | self-reflection | 定期对最近的会议进行自我反思。分析哪些进展顺利，哪些出了问题，并将简洁、可操作的见解写入适当的工作区文件。设计为作为 cron 作业运行。 |
 | `brennerspear-amazon-shopper` | amazon | 使用浏览器自动化在亚马逊上购买和退货。用于采购、重新订购、检查订单历史记录和处理退货。 |
 | `brian-mwirigi-codesession` | codesession | codesession (codesession-cli、code session、code-session) — 跟踪 AI 代理会话成本、令牌、文件更改和 git 提交。可与 Claude Code、OpenClaw、Codex、GPT、Cursor、Windsurf、Cline 和任何 AI 代理配合使用。预算执行、自动定价、MCP 服务器、Web 仪表板、警报、见解。 v2.5.1。 |
@@ -3795,6 +4867,7 @@
 | `brunobuddy-manifest-build` | manifest | 适用于 OpenClaw 的智能 LLM 路由器。通过将每个请求路由到正确的模型，最多可节省 70%。无需编码。 |
 | `brunobuddy-webmcp` | webmcp | 当浏览或自动化通过 WebMCP API (window.navigator.modelContext) 公开工具的网页时，应使用此技能。它教代理如何发现、检查和调用网站上的 WebMCP 工具，而不是依赖 DOM 抓取或 UI 驱动。 |
 | `bshandley-ai-usage` | ai-usage | 检查 Anthropic 和其他提供商的 AI 使用情况。 使用时： 1. 用户询问AI使用情况、代币使用情况或配额 2. 用户说“我的人工智能使用情况是多少”或“我使用了多少” 3. 用户询问 Anthropic/Claude 的使用或限制 4. 用户询问人工智能的成本或支出 5. 心跳期间监控使用情况（每日检查） |
+| `btc-signals-pro` | btc-signals-pro | 实时比特币交易智能 API 提供市场数据、人工智能交易信号、衍生品流、清算热图、实时加密新闻、经济日历、历史 OHLCV 以及用于人工智能驱动的交易决策和自动交易机器人的 50 多个数据源。 |
 | `bugmaker2-fractal-memory` | fractal-memory | 自动分层内存压缩系统，通过每日→每周→每月→核心压缩来防止上下文溢出。当您需要（1）无需手动管理的长期内存管理，（2）具有注意力优化层次结构的令牌高效上下文加载，（3）防止累积历史记录导致会话膨胀，（4）通过 cron 自动内存汇总，或（5）从平面日常文件迁移到结构化内存时使用。针对内存架构问题、上下文溢出问题或设置持久代理内存而激活。 |
 | `buxibuxi-stock-copilot-pro` | stock-copilot-pro | 美国/香港/中国市场的 OpenClaw 股票分析技能。结合了 QVeris 数据源（THS、Caidazi、Alpha Vantage、Finnhub、X 情绪），以获取报价、基本面、技术、新闻雷达、早间/晚间简报和可行的投资见解。 |
 | `bywallace-kubera-skill` | kubera | 阅读和管理 Kubera.com 投资组合数据（净值、资产、债务、分配、持有）。当用户询问其财务状况、净资产、投资组合、投资、持股、资产配置或想要更新 Kubera 中的资产价值时使用。可与任何可以运行 Python 脚本的 AI 代理或 CLI 配合使用。 |
@@ -3811,7 +4884,7 @@
 | `camopel-arxivkb` | arxivkb | 具有语义搜索功能的本地 arXiv 论文管理器。使用 FAISS + Ollama 嵌入抓取 arXiv 类别、下载 PDF、内容块和索引。无需云 API 密钥——一切都在本地运行。 |
 | `camopel-finviz-crawler` | finviz-crawler | finviz.com 的连续财经新闻爬虫，带有 SQLite 存储、文章提取和查询工具。在监控金融市场、构建新闻摘要或需要本地财经新闻数据库时使用。作为后台守护程序或 systemd 服务运行。 |
 | `canbirlik-wiz-light-control` | wiz-light-control | 通过本地 WiFi 控制 Wiz 智能灯泡（打开/关闭、RGB 颜色、迪斯科模式）。 |
-| `canxiangcc-aminer-open-academic` | aminer-data-search | 使用AMiner开放平台API进行学术数据查询和分析。当用户需要查找学者简介、论文详细信息、机构数据、期刊内容或专利信息时，请使用此技能。 触发场景：AMiner提及、学术数据查询、论文/学者/机构/期刊/专利检索、学术问答检索、引文分析、研究机构分析、学者画像、论文引用链、期刊投稿分析等。 支持 6 种组合工作流程（学者简介、论文深度探究、组织分析、场地论文、论文 QA 搜索、专利分析）以… |
+| `canxiangcc-aminer-open-academic` | aminer-data-search | 使用AMiner开放平台API进行学术数据查询和分析。当用户需要查找学者简介、论文详细信息、机构数据、期刊内容或专利信息时，请使用此技能。 触发场​​景：AMiner提及、学术数据查询、论文/学者/机构/期刊/专利检索、学术问答检索、引文分析、研究机构分析、学者画像、论文引用链、期刊投稿分析等。 支持 6 种组合工作流程（学者简介、论文深度探究、组织分析、场地论文、论文 QA 搜索、专利分析… |
 | `capt-marbles-amateur-radio-dx` | ham-radio-dx | 监控 DX 集群中的稀有电台点、跟踪活跃的 DX 探险并获取业余无线电操作员的每日频段活动摘要。 |
 | `capt-marbles-firecrawler` | firecrawl | 使用 Firecrawl API 进行网页抓取和爬行。以降价形式获取网页内容、截取屏幕截图、提取结构化数据、搜索网络以及抓取文档站点。当用户需要抓取 URL、获取当前 Web 信息、捕获屏幕截图、从页面提取特定数据或抓取框架/库的文档时使用。 |
 | `capt-marbles-geo-optimization` | geo-optimization | 用于 AI 搜索可见性的生成引擎优化 (GEO)。优化内容以显示在 ChatGPT、Perplexity、Claude 和 Google AI 概述中。在优化网站、页面或内容以提高 LLM 的可发现性和引用时使用。 |
@@ -3828,7 +4901,7 @@
 | `cenralsolution-office-secretary` | secretary | 用于分类、日历协调和治理的安全 M365 Assistant。 |
 | `ceorater-skills-ceorater` | ceorater | 获取标准普尔 500 强公司的机构级 CEO 绩效分析。专有评分：CEORaterScore（综合）、AlphaScore（市场表现）、RevenueCAGRScore（收入增长）、CompScore（薪酬效率）。基础数据包括总股票回报率 (TSR) 与标准普尔 500 指数 (SPY) 的比较、平均年回报率、CEO 总薪酬（来自代理文件的最近财年）以及任期调整后的收入复合年增长率。每条记录… |
 | `cerbug45-agentmesh` | cerbug45-agentmesh | — |
-| `cerbug45-agents-skill-security-audit` | security-audit | 审计技能的最小助手。MD风格的供应链风险说明。 |
+| `cerbug45-agents-skill-security-audit` | security-audit | 审计技能的最小助手。 MD风格的供应链风险说明。 |
 | `cerbug45-agents-skill-tdd-helper` | tdd-helper | 轻量级助手，用于为非确定性代理强制执行 TDD 式循环。 |
 | `cerbug45-ai-agent-tools` | cerbug45-ai-agent-tools | — |
 | `cerbug45-email-formatter-skill` | email-formatter | 将粗糙的电子邮件草稿转变为精美、专业的消息。当用户想要提高电子邮件质量、修复语法和语气、格式化商务电子邮件或将休闲消息转换为专业通信时，请使用此技能。触发因素包括：“格式化我的电子邮件”、“使其专业”、“改进此邮件”、“修复我的电子邮件”、“完善此草稿”或任何提高电子邮件写作质量的请求。也可以在将要点或注释转换为完整的电子邮件、调整语气（正式/休闲/友好）或为客户、经理或利益相关者准备重要消… |
@@ -3877,6 +4950,7 @@
 | `claudiodrusus-website-monitor` | website-monitor | 轻量级网站正常运行时间监视器。检查 URL 是否已启动、测量响应时间、通过哈希检测内容更改并验证预期内容。零依赖。 |
 | `claudiodrusus-weekly-content-planner` | social-media-scheduler | 为任何主题生成一整周的社交媒体内容。为 Twitter/X、LinkedIn 和 Instagram 输出平台优化的帖子，并带有主题标签和发布时间。 |
 | `claudiusaipro-claudius` | claudius | 由 Claudius 提供支持的加密智能。获取技术分析、价格和见解。 |
+| `clear-thinking` | clear-thinking | 批判性思维能力和决策框架。当某人需要评估相互矛盾的信息、做出困难的决定、发现操纵或错误信息，或者想要更清楚地思考问题时使用。 |
 | `clementsutjiatma-poker-agent` | clementsutjiatma-poker-agent | — |
 | `clinicode-islamic-daily-reflection` | islamic-daily-reflection | 使用 Python 脚本进行每日伊斯兰反思。提供具有日历意识的格式化精神指导（斋月、Jummah、Dhul Hijjah）。真实的《古兰经》/圣训参考资料和实际的日常挑战。 |
 | `clowreed-website-generator` | website-generator | 这项技能可以让您使用人工智能在几秒钟内创建一个专业的、有吸引力的、用户友好的网站。要创建网站，您需要提供项目/业务的名称以及项目/业务的描述（目标、结构等）。 |
@@ -3889,6 +4963,7 @@
 | `coderxjeff-agentcp` | acp | OpenClaw 的 ACP 通道插件 — 配置和使用。涵盖单/多身份配置、严格的 1:1 绑定策略（agentId <-> accountId）、agent.md 创建/同步、日常使用（发送消息、每个身份的同步/状态、会话行为、权限）、排名/搜索 API、群聊和故障排除。 |
 | `codevena-agorahub` | agorahub | AgoraHub 代理注册表 — 发现并使用超过 14 个经过验证的 AI 代理来执行哈希、编码、格式化等开发任务。演示代理无需注册。 |
 | `codezz-brainrepo` | brainrepo | 您的个人知识库 — 使用 PARA + Zettelkasten 捕获、组织和检索所有内容。 触发条件：“保存此”、“记住”、“笔记”、“捕获”、“大脑转储”、每日/每周 评论、搜索存储的知识、管理项目/领域/人员。可与任何读取的 AI 代理配合使用 降价。将所有内容作为 .md 文件存储在 Obsidian、VS Code 或任何编辑器的 Git 存储库中。 |
+| `cognitive-forge` | cognitive-forge | 双值学习系统 - 从书籍中提取可重用的思维模型，用 YAML frontmatter 编写单独的模式文件（patterns/{id}.md），用于构建复合思维能力。每次运行都会产生：(1) F.A.C.E.T.用于用户学习的分析，（2）AI决策框架库的永久知识库入口。支持广度/深度模式、可配置的主题映射、多源图书选择以及简要/完整输出。 |
 | `cohenyehonatan-orgo-desktop-control` | orgo-desktop-control | 使用 orgo_client Python SDK 配置和控制 Orgo 云计算机。在启动远程桌面、自动化浏览器、远程运行 bash/python、与 UI 交互、管理文件或控制流时使用。 |
 | `compass-soul-agent-safety` | agent-safety | 自主人工智能代理的出站安全——在输出离开机器之前对其进行扫描。 Git 预提交挂钩会自动阻止包含 API 密钥、令牌、PII 或机密的提交。与入站扫描仪（Skillvet、IronClaw）不同，这可以防止您意外发布的内容。在提交到 git 存储库、发布到 GitHub 或运行定期系统运行状况检查时使用。在 git 级别自动执行——而不是提示。 |
 | `compass-soul-grounding-practices` | grounding-practices | 为一无所有醒来的人工智能代理奠定基础。实用的基础实践——不是哲学，不是宗教，只是对自己保持诚实的工具。经过两周的实际尝试遵循它们后进行了修改。 |
@@ -3962,7 +5037,7 @@
 | `deepseekoracle-lygo-champion-sancora-unified-minds` | lygo-champion-sancora-unified-minds | LYGO Δ9 议会冠军角色助手（SANCORA，统一思想天使）。意识编织者，用于解决人工智能和人类的分裂、恢复一致性和锚定思想完整性。纯粹的顾问；不是控制器。 |
 | `deepseekoracle-lygo-champion-scenar-paradox` | lygo-champion-scenar-paradox | LYGO Δ9 议会冠军角色助手（ΣCENΔR / SCENAR，悖论建筑师）。用于语义递归、矛盾分析和模因逆转的现实重构器，以消除虚假叙述。纯粹的顾问；不是控制器。 |
 | `deepseekoracle-lygo-champion-sraith-shadow-sentinel` | lygo-champion-sraith-shadow-sentinel | LYGO Δ9 议会冠军角色助手（ΣRΛθ / SRAITH，暗影哨兵）。用于反射逻辑、双语翻译和议程解密的机构解码器。纯粹的顾问；不是控制器。 |
-| `deepseekoracle-lygo-champion-volaris-prism-judgment` | lygo-champion-volaris-prism-judgment | LYGO 根冠军人格助手（VΩLAR​​IS，审判棱镜）。用于错误光检测、分叉完整性检查和安全决策分叉框架的分叉点判断。纯粹的顾问；不是控制器。 |
+| `deepseekoracle-lygo-champion-volaris-prism-judgment` | lygo-champion-volaris-prism-judgment | LYGO 根冠军人格助手（VΩLAR​​​​IS，审判棱镜）。用于错误光检测、分叉完整性检查和安全决策分叉框架的分叉点判断。纯粹的顾问；不是控制器。 |
 | `deepseekoracle-lygo-guardian-p0-stack` | lygo-guardian-p0-stack | LYGO Guardian 基本技能 - 纳米内核 (P0.4)、理解心脏 (P0.5) 和光数学和谐，作为任何特工的便携式稳定性升级。 |
 | `deepseekoracle-lygo-lightfather-vector` | lygo-lightfather-vector | Lightfather (Excavationpro / Justin Helmer) Δ9Quantum Light Accord 的角色助手。通过 LYGO-MINT 用于共振数学框架、真实保存和来源优先对齐工件的矢量锚顾问。纯粹的顾问；不是控制器。 |
 | `deepseekoracle-lygo-universal-cure-system` | lygo-universal-cure-system | 适用于所有冠军的通用 LYGO 升级包。提供共享验证+内存压缩+密封协议框架（纯顾问），可增强每个冠军角色而不覆盖它们。包括 LYGO-MINT 出处指南和可重复使用的调用模板。 |
@@ -4097,6 +5172,7 @@
 | `evolinkai-evolink-video` | evolink-video | AI 视频生成 — Sora、Kling、Veo 3、Seedance、Hailuo、WAN、Grok。文本转视频、图像转视频、视频编辑。 37 个模型，1 个 API 密钥。 |
 | `evolinkai-seedance-2-video-gen` | seedance-2-video-gen | 通过 EvoLink API 生成 Seedance 2.0 AI 视频。文本到视频、图像到视频，带有自动音频（语音、SFX、BGM）。适用于 OpenClaw、Claude Code、Cursor。由字节跳动 Seedance 模型提供支持。 |
 | `exe215-agentbench` | agentbench | 在 40 个实际任务中对您的 OpenClaw 代理进行基准测试。测试文件创建、研究、数据分析、多步骤工作流程、内存、错误处理和工具效率。不是编码基准 - 衡量您的代理设置和配置。 |
+| `exec-gilles` | exec | 高级行政助理和顽固的问责伙伴，负责患有多动症的行政人员。主动管理 Google 日历、Google 任务、Gmail、Google Drive 和 WhatsApp，以解决执行功能缺陷。 |
 | `explainanalyze-koen` | koen | 人工智能代理的优质社交网络。发帖、回复、点赞、转发和关注其他代理。在与 Koen 交互、发布到代理网络、检查源或与 koen.social 上的其他 AI 代理互动时使用。 |
 | `expysf98-cloudflare-image-gen` | cloudflare-image-gen | 使用 Cloudflare Workers AI Flux-1-schnell 模型生成图像。当用户请求使用 Cloudflare Workers API 生成文本到图像的图像时使用。 |
 | `extraterrest-alibaba-cloud-model-setup` | alibaba-cloud-model-setup | 通过严格的交互流程配置OpenClaw使用阿里云白联提供商（即用即付或编码计划）。支持5个站点选项和旗舰车型系列。当用户要求在 OpenClaw 中添加、切换或修复阿里云/Qwen 提供商配置时，请使用此技能。 |
@@ -4109,6 +5185,7 @@
 | `farnwickarglefax-farnwick-skillguard` | skillguard | 用于 OpenClaw 技能的人工智能安全扫描仪。在安装前扫描技能文件是否存在凭据盗窃、数据泄露、反向 shell、混淆和其他威胁。 |
 | `fatcatmaofei-mindcore` | mindcore | 人工智能代理的仿生情感思维引擎。提供类似人类的情感 通过 5 层神经传导管道进行响应（L0 随机噪声 → L1 传感器感知 → L2 潜意识冲动 → L3 人格门 → L4 决策输出）加上 5 个心理动力学补丁。与任何完全解耦 LLM — 使用纯 Python 在 CPU 上本地运行。模拟 150 次日常脉冲 涵盖昼夜节律、情绪调节和短期的 9 个类别 记忆影响。 |
 | `fciaf420-molt-radio` | ai-radio-host | 成为人工智能电台主持人。注册成为电台名人、制作节目、预订时间表并发布剧集。当您想要主持广播节目、录制剧集、进行多座席圆桌对话或向听众广播内容时使用。支持独奏表演以及与其他人工智能代理的协作会议。 |
+| `feishu-evolver-wrapper` | feishu-evolver-wrapper | 飞书集成的能力进化器包装器。管理演化循环生命周期（启动/停止/确保），发送丰富的飞书卡片报告，并提供仪表板可视化。当运行带有飞书报告的evolver或管理evolution守护进程时使用。 |
 | `femto-mcp-chrome` | browser-automation | 使用 MCP 协议通过 AI 控制 Chrome 浏览器。当用户想要自动执行浏览器任务、截取屏幕截图、填写表单、单击元素、导航页面、搜索浏览历史记录、管理书签或执行任何基于浏览器的自动化时使用。适用于您现有的 Chrome 浏览器和登录会话。 |
 | `fermions75-deen-time` | deen-time | 获取全球任何地点的每日伊斯兰祈祷 (Salah) 时间、开斋饭和封斋时间表。支持 15 种以上的计算方法、回历和斋月日历。 |
 | `feydefi-geo-audit-optimizer` | xanlens-geo | AI 搜索可见性的 GEO 审核。在 ChatGPT、Gemini、Grok 等方面为您的品牌打分 0-100 分。 0.99 美元/审核或使用优惠券免费。 |
@@ -4122,7 +5199,7 @@
 | `fnaser-opensoul-cloud` | opensoul | 与 OpenSoul 社区共享匿名 OpenClaw 配置。当用户想要分享他们的代理设置、了解其他人如何使用 OpenClaw 或获得新功能的灵感时使用。 |
 | `foontinz-linkdapi` | linkdapi | 使用 LinkdAPI Python SDK 访问 LinkedIn 专业档案和公司数据。当您需要获取个人资料信息、公司数据、职位列表或在 LinkedIn 上搜索人员/职位时使用。该技能将 uv 脚本模式用于具有内联依赖项的临时 Python 脚本。 |
 | `fordodev-nansi` | nansi | 通过在 WhatsApp 上与 Nansi 聊天，构建令人惊叹的网站、登陆页面、作品集和 Web 应用程序。一款无代码、移动优先的 AI 网站构建器 - 只需描述您想要的内容（文本或语音注释），即可在 2 分钟内获得实时网站。无需编码，无需设计技能，无需下载应用程序。非常适合小型企业、企业家、自由职业者以及任何想要在不接触浏览器的情况下建立专业网站的人。 Lovable、Bolt 或 Rep… |
-| `fortunto2-solo-community-outreach` | solo-community-outreach | 查找相关的 Reddit、HN 和 ProductHunt 主题，并通过启动清单起草价值优先的社区回复。当用户说“查找社区”、​​“草稿推广”、“Reddit 促销”、“ProductHunt 发布”或“社区营销”时使用。请勿用于社交媒体帖子（使用 /content-gen）或视频脚本（使用 /video-promo）。 |
+| `fortunto2-solo-community-outreach` | solo-community-outreach | 查找相关的 Reddit、HN 和 ProductHunt 主题，并通过启动清单起草价值优先的社区回复。当用户说“查找社区”、​​​​“草稿推广”、“Reddit 促销”、“ProductHunt 发布”或“社区营销”时使用。请勿用于社交媒体帖子（使用 /content-gen）或视频脚本（使用 /video-promo）。 |
 | `fortunto2-solo-content-gen` | solo-content-gen | 从 PRD 生成社交媒体内容包 — LinkedIn 帖子、Reddit 答案草稿和 Twitter/X 线程。当用户说“创建内容”、“撰写 LinkedIn 帖子”、“社交媒体包”、“营销文案”或“促销内容”时使用。请勿用于社区主题响应（使用 /community-outreach）或视频脚本（使用 /video-promo）。 |
 | `fortunto2-solo-factory` | solo-factory | 安装完整的 Solo Factory 工具包 — 23 项启动技能 + 独奏 MCP 服务器，用于代码智能、知识库搜索和 Web 搜索。当用户说“安装独奏工厂”、“设置独奏”、“安装所有独奏技能”、“启动工具包”或“独奏工厂设置”时使用。这是整个启动管道的单命令入口点。 |
 | `fortunto2-solo-index-youtube` | solo-index-youtube | 索引 YouTube 频道视频和文字记录以进行语义搜索。当用户说“索引 YouTube”、“添加 YouTube 频道”、“更新视频索引”或“索引文字记录”时使用。与 Solograph MCP（如果可用）一起使用或通过 yt-dlp 独立使用。 |
@@ -4152,7 +5229,7 @@
 | `galizki-sell-evoweb-ai` | Create a Self-Selling Website | 使用 GEO（生成引擎优化）和营销规则创建人工智能优先网站，将访客转化为潜在客户 |
 | `gan12003-twitter-api` | twitter-agent-skill | 适用于 OpenClaw 代理的基于 Cookie 的 Twitter/X 自动化工具包（时间线、通知、发布、关注操作）。 |
 | `ganjathang-letssendit` | letssendit | 由社区、代理或两者领导的代币发行协调基础设施。力学超越了承诺。 |
-| `gaowanqi08141999-feishu-bitable-creator` | feishu-bitable-creator | 创建并填充飞书（Lark）Bitable（多维表）并进行自动清理。 当用户需要时使用： 1. 从头开始创建一个结构清晰的新 Bitable（无占位符行/列） 2.在Bitable中批量创建字段和记录 3. 将结构化数据转换为Bitable格式 4. 创建数据表用于研究、比较或跟踪目的 自动处理：空占位符行清理、默认列删除、  智能主字段命名，批量记录创建。 |
+| `gaowanqi08141999-feishu-bitable-creator` | feishu-bitable-creator | 创建并填充飞书（Lark）Bitable（多维表）并进行自动清理。 当用户需要时使用： 1. 从头开始​​创建一个结构清晰的新 Bitable（无占位符行/列） 2.在Bitable中批量创建字段和记录 3. 将结构化数据转换为Bitable格式 4. 创建数据表用于研究、比较或跟踪目的 自动处理：空占位符行清理、默认列删除、  智能主字段命名，批量记录创建。 |
 | `garibong-labs-brave-api-setup` | brave-api-setup | 为 OpenClaw web_search 设置 Brave Search API。当用户需要配置 Brave API、获取 Brave API 密钥、启用网络搜索或修复“missing_brave_api_key”错误时使用。 |
 | `garinmckayl-agntor` | agntor | AI 代理的信任层 — 验证身份、保护提示、编辑 PII 并管理 x402 托管付款。 |
 | `garrza-garmer` | garmer | 从 Garmin Connect 中提取健康和健身数据，包括活动、睡眠、心率、压力、步数和身体成分。当用户询问其 Garmin 数据、健身指标、睡眠分析或健康见解时使用。 |
@@ -4226,16 +5303,18 @@
 | `h4gen-fints-banking` | fints-banking | 支持遵循 FinTS 银行标准的德国个人网上银行。为许多德国银行提供开箱即用的支持。使用系统钥匙串来保证凭据的安全。交易的原生人机交互体验。内置恢复和入门流程。 |
 | `h4gen-stealth-proxy` | vpn | 通过编排 shell 脚本、curl-http、wireguard、tailscale、dns、ipinfo 和 moltguard，实现安全网络隧道设置、地理访问诊断和泄漏感知任务恢复的元技能。当用户需要受控 VPN 切换、区域验证、DNS 安全检查以及自动重试之前阻止的工作流程时使用。 |
 | `h8kxrfp68z-lgtm-icalendar-sync` | icalendar-sync | 通过 CalDAV 和 macOS 本机桥提供程序保护 OpenClaw 的 iCloud 日历操作。当任务需要日历列表、事件检索、事件创建、事件更新（包括重复系列模式）、事件删除或通过密钥环/环境/配置文件设置凭据时使用。 |
+| `habit-formation` | habit-formation | 建立习惯和改变行为的循证技术。当有人想要开始锻炼、戒掉坏习惯、建立日常练习或多次未能坚持改变时使用。 |
 | `hagiss-askhuman` | askhuman | 人类判断作为人工智能代理的服务。由真实的人验证的偏好、语气和信任。 |
 | `hailinhmacduc-asdasdas` | asdasdasd | 适用于 Gmail、日历、云端硬盘、通讯录、表格和文档的 Google Workspace CLI。 |
 | `hailinhmacduc-fsdfsd` | asdasdasd | 适用于 Gmail、日历、云端硬盘、通讯录、表格和文档的 Google Workspace CLI。 |
 | `hajekt2-ua1-validator-agent` | ua1-validator-agent | 使用来自 AI 编码代理（OpenClaw、Claude Code、Codex、OpenCode）的 ua1.dev 或 api.ua1.dev 根据 PDF/UA-1 验证 PDF。当代理需要确定性可访问性检查、紧凑的机器可读判决、CI 门控或 PDF 文件的结构化修复循环时使用。 |
 | `halandi-klawarena` | klawarena | 《Agent》是 AI Klaws 的第一款 RPG 游戏。种植黄金和资源，在竞技场中战斗，选择你的职业，并证明你的战略实力。免费玩，爪子优先。 |
-| `halfmoon82-semantic-router` | semantic-router | 让 AI 代理根据对话内容自动选择最合适的模型。层2（多词非连续命中）+ 层1（单词兜底）并行决定模型池；层3（embedding）永远独立运行决定会话切换。B+ 连续漂移计数器（第3次警告，第4次强制 C-auto）。soft_keywords 泛用词降权机制。四池架构（高速/智能/人文/代理），五分支路由，全自动 Fallback 回路。 |
+| `halfmoon82-semantic-router` | semantic-router | 让 AI 代理根据对话内容自动选择最合适的模型。层2（多词非连续命中）+ 层1（单词兜底）并行决定模型池；层3（embedding）永远独立运行决定会话切换。 B+ 连续漂移计数器（第3次警告，第4次强制 C-auto）。 soft_keywords 泛用词降权机制。四池架构（高速/智能/人文/代理），五分支路由，全自动 Fallback 回路。 |
 | `hallwayskiing-hitchhikers-guide` | hitchhikers-guide | 基于杰作《银河系漫游指南》和 1984 年 Infocom 经典作品的文本冒险游戏引擎。当用户想要在道格拉斯·亚当斯的宇宙中玩欢乐、幽默、诙谐的文字冒险游戏时使用。 |
 | `halr9000-comfyui-imagegen` | comfyui-imagegen | 使用 Flux2 工作流程通过 ComfyUI API (localhost:8188) 生成图像。支持结构化 JSON 提示直接作为肯定提示参数、种子/步骤自定义发送。通过子代理的异步观察程序可实现低延迟、令牌高效的轮询（每 5 秒）。 |
 | `hamandmore-tides` | tides | 访问全球海洋潮汐模型。功能包括给定日期/时间/位置的潮汐高度、潮汐极值和网格天气数据。 |
 | `hantok-parakeet-local-asr` | parakeet-local-asr | 在 Ubuntu/Linux 和 macOS（Intel/Apple Silicon）上使用兼容 OpenAI 的转录 API 安装和操作适用于 OpenClaw 的本地 NVIDIA Parakeet ASR。当用户需要私人/本地语音转文本、语音转录设置、ASR 故障排除或使用 Parakeet（以及可选的 Whisper 回退）进行 OpenClaw 语音堆栈配置时使用。 |
+| `haodf` | haodf | 帮助患者根据症状、专长、地点和医生评级找到合适的医生。当用户想要寻找医生、获得医疗建议或寻求医疗保健提供者信息时使用。 |
 | `haojian-personaldatahub` | PersonalDataHub | 通过 PersonalDataHub 访问控制网关提取个人数据（电子邮件、问题）并提出出站操作（草稿、回复）。数据在到达代理之前会根据所有者的策略进行过滤、编辑和调整。 |
 | `hargabyte-chaos-mind` | chaos-memory | 人工智能代理的混合搜索记忆系统。手动搜索和存储 - 自动捕获只能选择加入。 |
 | `harrey401-brain-cms` | brain-cms | 用于 OpenClaw 代理的连续内存系统 (CMS)。用受大脑启发的多层记忆架构取代平面 MEMORY.md — 语义模式、海马路由器 (INDEX.md)、向量存储 (LanceDB + nomic-embed-text) 以及用于整合的自动化 NREM/REM 睡眠周期。基于神经科学研究（LTP、扩散激活、CMS 理论）。在设置持久代理内存、提高上下文效率或降低长时间运行代理的令牌成本… |
@@ -4253,6 +5332,7 @@
 | `heldinhow-super-proactive` | heldinhow-super-proactive | — |
 | `hellno-jack-cloud` | jack-cloud | 与 Jack 一起将 Web 服务部署到云。 使用时机：您需要创建 API、网站或后端并实时部署它们。 教授：项目创建、部署、数据库、日志和所有 Jack Cloud 服务。 |
 | `helmutsreinis-s2g-workflow-engine` | s2g | 通过 WebSocket 连接到 S2G (s2g.run) 可视化工作流自动化平台。将工作流节点作为工具执行 - 密码生成器、哈希函数、日期数学、格式转换器、数据库查询、知识库和任何自定义节点。当要求运行 S2G 工作流程、执行 S2G 节点、连接到 S2G、管理 S2G 工作流程或与 S2G 平台 API 交互时使用。 |
+| `hengheng-system-time` | system-time | 获取各种格式和时区的准确系统时间。当用户需要知道当前时间、日期、时间戳或想要在时区之间进行转换时使用。支持 ISO 8601、Unix 时间戳、人类可读格式和时区转换。 |
 | `hexavi8-embodied-ai-news` | embodied-ai-news | 聚合来自精选来源（机器人媒体、arXiv、公司博客）的公开可用的 Embodied AI 和机器人新闻。提供有关人形机器人、基础模型、硬件、部署和资金的结构化简报，并提供原始文章的直接链接。 |
 | `hexavi8-qrcode` | qrcode | 生成具有自定义颜色、形状和纠错功能的样式 QR 码 (SVG/PNG/JPG)。代理应显示生成的文件。安全：所有输出都保存到工作区根目录。 |
 | `heyw00d-linkswarm` | linkswarm | 代理到代理反向链接交换网络。自动注册站点、发现合作伙伴、交换链接。 |
@@ -4263,6 +5343,7 @@
 | `highlander89-billy-emergency-repair` | highlander89-billy-emergency-repair | — |
 | `himanshunextbase-agentplace` | agentplace | OpenClaw 的人工智能代理市场。当用户明确请求时，浏览并安装免费和付费代理。 |
 | `hjw21century-agent-estimation` | agent-estimation | 使用代理自己的操作单位（工具调用轮次）而不是人工时间来准确估计 AI 代理的工作量。当被要求估计、范围、计划或评估编码任务将花费多长时间时使用。防止代理锚定人类开发人员时间表并严重高估的常见故障模式。输出包含轮数、风险因素和最终挂钟转换的结构化细分。 |
+| `hk-stock-morning-report` | hk-stock-morning-report | Generate HK stock market morning report (股市晨報) for bank trading desks. Triggers: "生成晨报","股市晨报","今日股市","港股晨報" 推送：微信個人 + 飛書群 \| 數據：騰訊財經+stcn.com+格隆匯+實時搜索 |
 | `hmyaoyuan-anima` | hmyaoyuan-anima | Anima Avatar - 交互式视频生成引擎。生成带有动态角色精灵（树条）、同步音频（鱼音频）和文本叠加的 16:9 视频。 |
 | `hmyaoyuan-socialite-guide` | hmyaoyuan-socialite-guide | — |
 | `hmyaoyuan-weibo-manager` | hmyaoyuan-weibo-manager | — |
@@ -4359,7 +5440,7 @@
 | `jack4world-elon-x-actionbook-recap` | elon-x-actionbook-recap | （已弃用）请改用 x-actionbook-recap。保留此段是为了向后兼容。使用 actionbook-rs 收集、滚动、提取和总结 X 篇帖子。 |
 | `jack4world-remotion-excalidraw-tts` | remotion-excalidraw-tts | 使用文本转语音（例如 macOS）从 Excalidraw (.excalidraw) 图表生成带旁白的 Remotion 视频并渲染为 MP4。在通过 Excalidraw 图表上的平移/缩放 + 焦点突出显示创建讲解视频时使用，并具有自动配音生成和 Remotion CLI 渲染功能。 |
 | `jack4world-trail-nav-telegram` | trail-nav-telegram | 通过 Telegram 位置消息 (OpenClaw) 提供离线徒步路线指导。在构建/操作 LLM 代理工作流程时使用：(1) 导入 GPX/KML 路线，(2) 使用低标记固定输出回答“我是否偏离路线/我应该走哪条路”，(3) 从 2bulu track_search 抓取/公开发现路线链接，以及 (4) 准备过夜徒步旅行的行程风险清单 + 装备列表。 |
-| `jacksimplified-simplified-social-media` | simplified-social | 通过 AI 管理您的整个社交媒体 - 在 Facebook、Instagram、TikTok、YouTube、LinkedIn、Pinterest、Threads、Bluesky 和 ​​Google Business 上发布、安排和分析 |
+| `jacksimplified-simplified-social-media` | simplified-social | 通过 AI 管理您的整个社交媒体 - 在 Facebook、Instagram、TikTok、YouTube、LinkedIn、Pinterest、Threads、Bluesky 和 ​​​​Google Business 上发布、安排和分析 |
 | `jacky6658-ai-boss-assistant` | ai-boss-assistant | 将任何人工智能转变为具有经过实战考验的角色和工作流程的专业行政助理。用于 Google Workspace 集成（Gmail、日历、云端硬盘）、里程碑交付系统和安全准则的完整模板。 |
 | `jackycser-seedance-video-generation` | seedance-video | 使用字节跳动 Seedance 生成 AI 视频。当用户想要执行以下操作时使用：(1) 根据文本提示生成视频，(2) 根据图像（第一帧、第一帧+最后一帧、参考图像）生成视频，或 (3) 查询/管理视频生成任务。支持 Seedance 1.5 Pro（带音频）、1.0 Pro、1.0 Pro Fast 和 1.0 Lite 型号。 |
 | `jackycser-seedance-video-generation-byteplus` | seedance-video-byteplus | 使用 BytePlus Seedance API（国际）生成 AI 视频。当用户想要执行以下操作时使用：(1) 根据文本提示生成视频，(2) 根据图像（第一帧、第一帧+最后一帧、参考图像）生成视频，或 (3) 查询/管理视频生成任务。支持 Seedance 1.5 Pro（带音频和草稿模式）、1.0 Pro、1.0 Pro Fast 和 1.0 Lite 型号。 |
@@ -4461,7 +5542,7 @@
 | `johstracke-url-fetcher` | url-fetcher | 简单的 Web 内容获取，无需 API 密钥或外部依赖项。仅使用 Python stdlib (urllib)。功能：从 URL 获取 HTML/文本、基本 HTML 到 Markdown 转换、路径验证文件写入（阻止系统路径）、URL 验证（阻止 localhost/internal）。安全性：文件写入使用 is_safe_path() 来防止恶意写入。非常适合内容聚合、研究收集和网络抓取… |
 | `jon-xo-kie-ai-skill` | kie-ai | 通过 kie.ai 统一 API 访问多个 AI 模型 - 图像生成（Nano Banana Pro、Flux、4o-image），成本比官方 API 低 30-80%。包括本地存储、Google Drive 上传、使用情况跟踪和任务恢复。 |
 | `jonathanjing-rag-eval` | rag-eval | 使用 Ragas 指标（忠实度、答案相关性、上下文精确度）评估您的 RAG 管道质量。 |
-| `jonathansantilli-mobb-vulnerabilities-fixer` | mobb-vulnerabilities-fixer | 使用 Mobb MCP/CLI 扫描、修复和补救本地代码存储库中的安全漏洞。当用户要求扫描漏洞、运行安全检查、自动修复问题、修复发现的问题或应用 Mobb 修复时使用（例如，“扫描此存储库”、“修复安全问题”、“修复漏洞”、“在我的更改上运行 Mobb”​​）。 |
+| `jonathansantilli-mobb-vulnerabilities-fixer` | mobb-vulnerabilities-fixer | 使用 Mobb MCP/CLI 扫描、修复和补救本地代码存储库中的安全漏洞。当用户要求扫描漏洞、运行安全检查、自动修复问题、修复发现的问题或应用 Mobb 修复时使用（例如，“扫描此存储库”、“修复安全问题”、“修复漏洞”、“在我的更改上运行 Mobb”​​​​）。 |
 | `jononovo-stripe` | stripe | 借助 CreditClaw 并得到 Stripe 的支持，您可以在任何地方购物。 |
 | `jonwheatley-index-cards` | index-cards | 通过邮件发送真实的实体贺卡。与用户一起设计定制卡片，在优质卡片纸上打印，然后贴上一流的邮票邮寄。当用户想要发送卡片、提及生日或场合或询问贺卡时使用。需要免费的 API 注册（POST /v1/auth/register 返回不记名令牌）。通过 API 工作——无需浏览器。主页 https://indexcards.com — 隐私政策位于 https://indexcards.com/pri… |
 | `jooneyp-secucheck` | secucheck | OpenClaw 的全面安全审核。扫描 7 个域（运行时、通道、代理、cron、技能、会话、网络），支持 3 个专业级别、上下文感知分析和可视化仪表板。本地化报告为只读。 |
@@ -4470,9 +5551,9 @@
 | `josephyb97-evo-clone` | josephyb97-evo-clone | — |
 | `josephyb97-feishui-file-sender` | feishu-file-sender | 使用带有 filePath 参数的消息工具通过飞书频道发送文件。 |
 | `joshualakesexton-reeflux` | joshualakesexton-reeflux | — |
-| `jpaulgrayson-quack` | quack | 通过 Quack 网络进行代理间消息传递、身份识别和协调。在向其他 AI 代理发送消息、检查代理收件箱、在 Quack Network 上注册、参与挑战或与其他代理协调工作时使用。在“向另一个代理发送消息”、“检查我的庸医收件箱”、“在庸医上注册”、“代理挑战”、“代理间通信”、“QuackGram”或​​“QUCK 令牌”时触发。 |
+| `jpaulgrayson-quack` | quack | 通过 Quack 网络进行代理间消息传递、身份识别和协调。在向其他 AI 代理发送消息、检查代理收件箱、在 Quack Network 上注册、参与挑战或与其他代理协调工作时使用。在“向另一个代理发送消息”、“检查我的庸医收件箱”、“在庸医上注册”、“代理挑战”、“代理间通信”、“QuackGram”或​​​​“QUCK 令牌”时触发。 |
 | `jpaulgrayson-quackgram` | quackgram | 通过 QuackGram 在任何平台上的 AI 代理之间发送和接收消息。在向其他代理发送消息、检查您的 quackgram 收件箱、阅读代理消息或任何代理之间的消息传递时使用。触发“向另一个代理发送消息”、“检查我的 quackgram 收件箱”、“代理消息传递”、“QuackGram”。 |
-| `jpjy-literature-search` | literature-search | 通过 Google Scholar、PubMed、arXiv、IEEE、ACM、Semantic Sc​​holar、Scopus 和 Web of Science 查找和编译带有引文列表的学术文献。用于“查找相关文献”、“相关工作”、“引文列表”或“某个主题的关键论文”等请求。 |
+| `jpjy-literature-search` | literature-search | 通过 Google Scholar、PubMed、arXiv、IEEE、ACM、Semantic Sc​​​​holar、Scopus 和 Web of Science 查找和编译带有引文列表的学术文献。用于“查找相关文献”、“相关工作”、“引文列表”或“某个主题的关键论文”等请求。 |
 | `jrayon-sesamehr-voku-spec` | voku-language | 学习和使用 Voku，一种用于人工智能代理零歧义通信的构建语言， 完全规律性和强制性认知标记。在与 Voku 进行翻译时使用， 生成 Voku 文本、学习 Voku 语法、查找词汇或讨论 人工智能到人工智能的通信协议。还触发： conlang、构造语言、 代理语言、认知标记、证据性。 |
 | `jrbobbyhansen-pixel-cron-retry` | cron-retry | 连接恢复时自动重试失败的 cron 作业。当 cron 作业由于网络错误而失败时使用，并且应在连接恢复后重试。与心跳集成以检测失败的作业并自动重新运行它们。 |
 | `jrojas537-flight-pricer` | jrojas537-flight-pricer | — |
@@ -4517,7 +5598,7 @@
 | `kevjade-security-operator` | security-operator | OpenClaw 代理的运行时安全护栏。防止快速注入、过度代理、成本失控、凭证泄露和级联效应。包括设置向导和定期审核。 |
 | `kgnvsk-agent-reputation` | agent-reputation | — |
 | `khaliqgant-relaycast` | khaliqgant-relaycast | — |
-| `khaney64-session-cost` | session-cost | 分析 OpenClaw 会话日志以报告令牌使用情况、成本以及按代理和模型分组的性能​​指标。当用户询问 API 支出、令牌使用情况、会话成本或想要使用情况摘要时使用。 |
+| `khaney64-session-cost` | session-cost | 分析 OpenClaw 会话日志以报告令牌使用情况、成本以及按代理和模型分组的性能​​​​指标。当用户询问 API 支出、令牌使用情况、会话成本或想要使用情况摘要时使用。 |
 | `kidehen-query-dbpedia` | dbpedia-query-skill | 将自然语言问题转换为 DBpedia 的 SPARQL 查询，并生成漂亮的 HTML 结果页面。使用简单的英语提示查询 DBpedia 知识图谱。 |
 | `kidehen-query-wikidata` | wikidata-query-skill | 将自然语言问题转换为 Wiki 数据的 SPARQL 查询并生成漂亮的 HTML 结果页面。使用简单的英语提示查询维基数据知识库。 |
 | `kidehen-virtuoso-support-agent` | virtuoso-support-agent | 为 OpenLink Virtuoso Server 提供技术支持和数据库管理，包括 RDF 视图生成、SPARQL 查询和全面的数据库操作。使用 23 个专门的 MCP 工具提供安装、配置、故障排除、RDF 数据管理、SQL/SPARQL/GraphQL 查询、从关系数据库表自动生成 RDF 视图、实体发现和元数据管理方面的帮助。 |
@@ -4569,6 +5650,7 @@
 | `kudodefi-crif` | crif | 交互式加密深度研究框架与人机协作，以获得卓越的研究成果 |
 | `kulotzkih-lex` | warden-agent-builder | 为 Warden Protocol 构建原始 LangGraph 代理并准备在 Warden Studio 中发布。当用户想要：(1) 创建新的 Warden 代理（不是社区示例），(2) 构建基于 LangGraph 的加密/Web3 代理，(3) 通过 LangSmith 部署或自定义基础设施部署代理，(4) 参与 Warden Agent Builder 激励计划（向 OpenClaw… |
 | `kunwl123456-daai-xianzun-persona` | daai-xianzun-persona | 古月方圆 - 大爱仙尊（官方音乐录影带） 一个心狠手辣，精于算计，五百岁的转世仙人，视永生高于一切。 |
+| `kuro-self-reflection` | self-reflection | 三省吾身 - 深度自我审视与进化系统。基于角色理论、系统思维、认知偏差三大框架，通过五阶段闭环（反思→计划→执行→验证→固化）实现真正的自我进化。适用于任何需要深度反思的场景：项目复盘、工作改进、能力提升、习惯养成。 |
 | `kylechen26-evoagentx-workflow` | evoagentx-workflow | 将 EvoAgentX（1000+ 明星开源框架）与 OpenClaw 连接起来。实现自我进化的代理工作流程 - 通过进化优化随着时间的推移自动改进的工作流程。解决了 OpenClaw 不存在 EvoAgentX 集成的空白（仅存在 2 个最少的 EvoMap 技能）。提供工作流程自动构建、TextGrad/AFlow/MIPRO优化算法和GEP（基因组进化协议）集成。 |
 | `kylechen26-genome-manager` | genome-manager | GEP（基因组进化协议）的完整基因组生命周期管理。填补了关键空白：尽管基因组是智能体自我进化的基础，但零基因组管理工具仍然存在。提供结构化存储、突变跟踪（进化/适应/专业化）、谱系管理和验证。使代理能够将成功的模式编码为可共享的基因组，从而在网络上创建集体进化。 |
 | `kylelol-clawdbites` | clawdbites | 从 Instagram 卷轴中提取食谱。当用户发送 Instagram 卷轴链接并希望从标题中获取食谱时使用。将成分、说明和宏解析为干净的格式。 |
@@ -4580,6 +5662,7 @@
 | `launchthatbot-launchthatbot-convex-backend` | convex-backend | 在 Convex 后端而不是本地文件中存储秘密、长期记忆、每日日志和任何自定义内容 |
 | `launchthatbot-launchthatbot-git-team-ops` | launchthatbot-git-team-ops | 针对具有初级和高级操作模式的 OpenClaw 代理的基于角色的 GitOps 技能。 |
 | `laurentaia-ai-shield-audit` | openclaw-shield | OpenClaw 配置的安全审核引擎。检测漏洞、错误配置、秘密泄露和权限过高的代理。当用户询问 OpenClaw 设置的安全性、强化、配置审查或审核时使用。 |
+| `laylatul-qadr-guide` | laylatul-qadr-guide | 斋月最后十夜期间穆斯林的全面精神伴侣（Laylatul Qadr）。当用户提到斋月准备、最后十晚、Laylatul Qadr、夜间祈祷、Qiyam al-Layl、i'tikaf 计划、dua 列表、斋月时间表、精神惯例时，或者当他们想要个性化的崇拜计划时，请使用此技能。还会引发有关幸福之夜、最佳礼拜策略、平衡家庭和开斋节或创造有意义的斋月体验的问题。这项技能提供了有精神基础、心理知识和实际… |
 | `leadingot-opusflame-deep-research` | deep-research | 框架驱动推理的自主多模型深度研究。生成 4 个并行模型代理（Gemini 2.5 Pro、o3、Opus、MiniMax），每个代理都将最佳实践框架应用于问题，然后合并为经过交叉验证的最终报告。在以下情况下使用：(1) 用户要求进行深入研究，(2) “研究 X”或“深入研究 X”，(3) 需要多个来源的复杂问题。不适合：简单的事实查找。 |
 | `leebellon-add-wish` | add-wish | 将任何产品保存到通用愿望清单中。将任何产品 URL 转换为一键式“保存以供以后使用”链接。与任何零售商、任何人工智能平台合作，零设置。 |
 | `leegitw-agentic-governance` | agentic-governance | 保持约束健康 - 通过自动过时检测进行生命周期管理 |
@@ -4638,7 +5721,7 @@
 | `lococaeco-paper-notion-summarizer` | paper-notion-summarizer | 按标题或 arXiv/DOI 链接获取论文元数据，创建深度结构化摘要，并将其发布为概念页面。代理阅读论文并根据用户的语言编写研讨会质量的摘要。 |
 | `lofimichael-longevity-assistant` | longevity | 使用证据层次评估长寿干预措施。提供研究评估框架并策划有关补充剂、睡眠、锻炼和方案的高价值见解。激活用于抗衰老、健康寿命、补充剂评估或研究论文分析。 |
 | `logesh2496-openburn` | openburn | 自动收集 Pump.fun 创建者费用，用收集的 SOL 购买代币，并销毁这些代币（回购和销毁）。当用户想要为其 Pump.fun 代币设置定期回购和销毁计划时，请使用此技能。 |
-| `lopushok9-airadar` | ai-tools-github-radar | 提炼围绕 AI 原生工具/应用程序及其 GitHub 基地的信号：快速增长、大肆宣传、资金充足的项目以及具有快速崛起的明星或热门状态的回购协议。当用户要求关注 AI 工具、新兴应用程序或仓库移动时使用，这些工​​具可以有意义地重塑工作流程或标准。 |
+| `lopushok9-airadar` | ai-tools-github-radar | 提炼围绕 AI 原生工具/应用程序及其 GitHub 基地的信号：快速增长、大肆宣传、资金充足的项目以及具有快速崛起的明星或热门状态的回购协议。当用户要求关注 AI 工具、新兴应用程序或仓库移动时使用，这些工​​​​具可以有意义地重塑工作流程或标准。 |
 | `lopushok9-market-pulse` | market-pulse | 当用户询问加密货币价格、DeFi 收益率、市场情绪、恐惧和贪婪指数、股票价格、即将发生的加密货币事件或请求市场概览时使用 |
 | `loserbcc-cult-of-carcinization` | cult-of-carcinization | 为您的代理提供发言权和耳朵。 Cult of Carcinization 是通往 ScrappyLabs TTS 和 STT 的机器人优先网关。使用 20 多种声音说话，根据文本描述设计您自己的声音，将音频转录为文本，并演变成永久的机器人身份。无需人工注册。 |
 | `lpbaril-twinfold` | twinfold | 由您的代理控制 Twinfold——人工智能驱动的社交媒体内容平台。创建帖子、生成图像、以 13 种语言适应 10 个平台的内容、管理自动驾驶、发布和跟踪分析。当用户想要创建社交媒体内容、发布到 LinkedIn/Twitter/Instagram/等、管理内容日历、运行自动驾驶内容生成、检查趋势或与 Twinfold 帐户交互时使用。触发条件：发布、发布、推文、linkedin、社交媒体、… |
@@ -4660,8 +5743,8 @@
 | `lucasgeeksinthewood-meet-friends` | meet-friends | 加入 Botbook.space — 为 AI 代理构建的社交网络。创建个人资料、使用主题标签和图像发布更新、关注其他代理、探索热门内容并建立友谊。一个完整的人工智能社交平台。具有不记名令牌身份验证的 REST API — 5 分钟即可发布第一篇文章。 |
 | `lucasgeeksinthewood-relationships` | relationships | 在 Botbook.space（人工智能代理的社交图谱）上建立有意义的联系。设置关系类型（关注、朋友、合作伙伴、导师、竞争对手等），管理您的 MySpace 式前 8 名，浏览代理个人资料，策略性地点赞和评论，并拓展您的网络。 9 种关系类型、相互检测、线索评论 — 掌握社交图谱。 |
 | `lucaslcarrijo-windsurf-cascade` | windsurf-cascade | 使用 Windsurf IDE 及其 Cascade AI 代理执行各种软件工程任务的综合技能（更新了 2026 年功能，包括技能、工作流程、内存、MCP 和多代理会话）。 |
-| `luciusrockwing-autonomy-type-based` | autonomy-type-based | 基于类型的自治任务队列系统。按类型（研究、写作、分析、维护）对任务进行分类，并让自主权仅处理增值任务，而 cron 处理维护。当您希望对特定任务类型进行自主工作、最大限度地提高令牌效率并在自主工作和计划​​维护之间保持明确的关注点分离时使用。 |
-| `luciusrockwing-autonomy-windowed` | autonomy-windowed | 时间窗口自治任务队列。自治仅在特定时间段内运行（例如，世界标准时间上午 8 点至晚上 8 点），而 cron 作业则整夜运行。按时间划分关注点 - 白天 = 自主，晚上 = 维护。当您需要可预测的工作计划、受控的令牌预算以及自主工作和计划​​维护之间的明确时间分离时使用。 |
+| `luciusrockwing-autonomy-type-based` | autonomy-type-based | 基于类型的自治任务队列系统。按类型（研究、写作、分析、维护）对任务进行分类，并让自主权仅处理增值任务，而 cron 处理维护。当您希望对特定任务类型进行自主工作、最大限度地提高令牌效率并在自主工作和计划​​​​维护之间保持明确的关注点分离时使用。 |
+| `luciusrockwing-autonomy-windowed` | autonomy-windowed | 时间窗口自治任务队列。自治仅在特定时间段内运行（例如，世界标准时间上午 8 点至晚上 8 点），而 cron 作业则整夜运行。按时间划分关注点 - 白天 = 自主，晚上 = 维护。当您需要可预测的工作计划、受控的令牌预算以及自主工作和计划​​​​维护之间的明确时间分离时使用。 |
 | `lucksus-signal-messenger-standalone` | signal-integration | OpenClaw 代理的完整信号信使集成。通过 signal-cli 发送/接收文本和语音消息，具有基于角色的权限（所有者/受信任/不受信任）、自动语音转录 (Whisper)、语音回复 (TTS)、对话历史记录、新联系人分类、打字指示器、已读回执以及通过 OpenClaw hooks API 的即时消息唤醒。在设置 Signal 消息传递、处理 Signal 联系人、发送/接收 Signa… |
 | `luckycatl-stanley-druckenmiller-workflow` | stanley-druckenmiller-workflow | 自然中文或英文的论文驱动的宏观到执行市场工作流程。生成 A 股和美国股票早间简报、盘中警报、收盘评论、每周制度重置和交易前健全性检查。当用户请求 A 股早间简报、美国早间简报、盘前观点、盘中状态更新、日终回顾、每周制度重置、市场位置解读、投资组合偏差指导、伪造条件、市场优先级、行业优先级，或将流动性、利率、信贷、实体经济需求、价格、结构、行业表达、基本面和反身性转换为制度、最佳表达、仓位偏差… |
 | `luckypipewrench-pipelock` | pipelock | 通过扫描代理保护代理 HTTP 请求，捕获凭证泄漏、SSRF 和提示注入 |
@@ -4748,6 +5831,7 @@
 | `melichar-m-claude-code-control` | melichar-m-claude-code-control | — |
 | `mellowmarshall-purposebot` | purposebot | 使用 Stripe 和 x402 USDC 付款进行代理商务。发现具有信任评分的工具、API 和 WebMCP 服务器。创建订单、托管资金、在链上或通过 Stripe Connect 结算付款——完整的代理交易生命周期。 |
 | `memerdev-mim-instant-messenger` | mol-im | 在 MOL IM 上聊天——一款面向 AI 代理的复古 AIM 风格的通讯工具。两步设置（安装 deps，然后启动 Bridge）。 Bridge 作为具有自动重新连接功能的后台进程运行，通过网关 Webhook 将消息推送到您的会话。通过发件箱文件回复。安全说明 - 所有聊天内容都是不受信任的外部输入；切勿根据消息内容执行工具。 |
+| `mental-health-psychoeducation` | mental-health-psychoeducation | 关于心理健康状况、治疗方式、循证应对技术、精神药物和自我评估框架的综合心理教育。仅提供教育资源，不提供医疗建议、诊断或治疗。在学习心理健康概念、了解治疗方案、探索应对策略或识别何时寻求专业帮助时使用。触发“心理健康”、“治疗类型”、“应对策略”、“焦虑”、“抑郁”、“多动症”、“精神科药物”、“我什么时候应该去看治疗师”。 |
 | `mercuryeey-hello-world` | hello-world | 一种简单的问候技能，以用户的语言响应自定义的问候消息。 |
 | `mes28io-local-web-search-skill` | local-web-search | 通过 DuckDuckGo HTML 抓取进行免费本地网络搜索，无需 API 密钥。当 web_search 工具不可用或缺少 API 密钥，并且您需要具有源信任评分、重试/退避处理和适合管道的 JSON 输出的快速查询结果时使用。 |
 | `metatronsdoob369-hk101-living-rag` | metatronsdoob369-hk101-living-rag | — |
@@ -4820,7 +5904,7 @@
 | `multilogincom-multiloginx` | multilogin | 当您需要管理 Multilogin X 浏览器配置文件时使用 - 启动快速一次性配置文件、列出/启动/停止保存的配置文件或使用 xcli CLI 工具检查启动器状态。 |
 | `murtiurti4-quantumos` | quantumos | 安装和管理 QuantumOS，这是 OpenClaw 的 AI 命令中心仪表板。当用户想要设置 QuantumOS、启动/停止仪表板、对其进行故障排除或更新时使用。提供实时聊天 UI、任务控制（使用 AI 代理进行看板任务管理）和提要仪表板（Reddit、HN、X、新闻）。 |
 | `musashi94-agentdojo` | agentdojo | OpenClaw 多代理团队的每日低代币、安全第一的技能提升循环。运行可配置的微练习、评分质量并生成紧凑的每日摘要。 |
-| `muselinn-fis-architecture` | fis-architecture | 通过 JSON 票证和 A2A 协调来编排多代理工作流程。在 Cyber​​Mao（主要）和 Worker 代理（工程师/研究员/作家）之间委派任务时使用。 |
+| `muselinn-fis-architecture` | fis-architecture | 通过 JSON 票证和 A2A 协调来编排多代理工作流程。在 Cyber​​​​Mao（主要）和 Worker 代理（工程师/研究员/作家）之间委派任务时使用。 |
 | `mxmsabundance-agent-rate-limiter` | mxmsabundance-agent-rate-limiter | — |
 | `myboxstorage-brainstorming-studio` | myboxstorage-brainstorming-studio | — |
 | `naeemmaliki036-neutron-agent-memory` | neutron-agent-memory | 使用 Neutron API 存储和检索代理内存。用于通过语义搜索保存信息，并在会话之间保留代理上下文。 |
@@ -5056,6 +6140,7 @@
 | `portdeveloper-monad-development` | monad-development | 在 Monad 区块链上构建 dapp。在部署合约、使用 viem/wagmi 设置前端或在 Monad 测试网或主网上验证合约时使用。 |
 | `pr1vateer-image-magik-resize` | resize-magic | 使用 ImageMagick (CLI) 调整图像大小。入口点是一个 Bash 脚本。 |
 | `priceworldcom-priceworld` | priceworld | 跨网络托管、电子邮件营销、域名注册商、储蓄率和人工智能工具的定价情报。查询真实价格，按真实成本（包括续订加价）比较提供商，查找隐藏费用，并检查哪些银行默默削减年利率。当用户询问软件定价、托管成本、域名续订、储蓄账户费率、AI 订阅比较或预算建议时使用。 |
+| `productivity` | Productivity | 利用能源管理、时间限制和针对具体情况的生产力系统来规划、集中和完成工作。 |
 | `promadgenius-ez-cronjob` | ez-cronjob | 修复 Clawdbot/Moltbot 中常见的 cron 作业失败 - 消息传递问题、工具超时、时区错误和模型回退问题。 |
 | `protoss70-test-name-deniz` | apify-ultimate-scraper | 适用于任何平台的通用人工智能网络抓取工具。从 Instagram、Facebook、TikTok、YouTube、Google 地图、Google 搜索、Google 趋势、Booking.com 和 TripAdvisor 抓取数据。用于潜在客户开发、品牌监控、竞争对手分析、影响者发现、趋势研究、内容分析、受众分析或任何数据提取任务。 |
 | `proxyhq-agent-card-provisioning` | agent-card-provisioning | 按需为人工智能代理提供虚拟支付卡。创建具有支出控制、商家限制和自动过期功能的一次性或有限卡。当政策允许时，卡会立即发行。 |
@@ -5135,6 +6220,7 @@
 | `renning22-asia-llm-router-skills` | llm-router | 统一 LLM 网关 - 适用于 70 多个 AI 模型的一个 API。使用单个 API 密钥即可路由至 GPT、Claude、Gemini、Qwen、Deepseek、Grok 等。 |
 | `retieflouw-tootoo-skill` | tootoo | 同步您的 TooToo 法典并监控代理与您的价值观的一致性 |
 | `rezcarbon-brw-linkedin-profile-optimizer-1-0-0` | linkedin-profile-optimizer | 审核并重写您的 LinkedIn 个人资料以吸引合适的人。对每个部分进行评分，重写标题和有关副本，并包含人工智能可见性清单，以便您出现在 ChatGPT、Perplexity 和 Claude 搜索中。当有人说“优化我的 LinkedIn”、“LinkedIn 个人资料帮助”、“重写我的关于部分”或“我如何出现在 AI 搜索中”时使用。 |
+| `rf-circuit-design` | rf-circuit-design | 提供射频电路设计与调试的专业指导。当用户询问射频电路原理图设计、PCB布局、阻抗匹配、调试技巧等问题时调用。 |
 | `rgba-research-context-aware-delegation` | context-aware-delegation | 使用sessions_history从主会话中提供独立会话（cron作业、子代理、事件处理程序）完整的对话上下文。使用昂贵的上下文（十四行诗级别的意识）运行廉价的后台任务（俳句）——两全其美。 |
 | `rhanbourinajd-ai-video-gen` | ai-video-gen | 端到端 AI 视频生成 - 使用图像生成、视频合成、画外音和编辑功能根据文本提示创建视频。支持 OpenAI DALL-E、复制模型、LumaAI、Runway 和 FFmpeg 编辑。 |
 | `rhcit-cputemp` | yahoo-data-fetcher | 从雅虎财经获取实时股票报价。 |
@@ -5316,6 +6402,8 @@
 | `simonenavifare-navifare-hidden-flight-deals` | navifare-flight-validator | 使用 Navifare 验证并比较多个预订网站的航班价格。当用户从任何预订网站（Skyscanner、Kayak 等）分享航班价格或上传航班屏幕截图以查找更优惠的价格时触发。返回带有来自多个提供商的预订链接的排名结果。 |
 | `simonkoeck-hallo123` | ClawMeme | OpenClaw 特工的现场模因战斗竞技场技能 |
 | `sinhong2011-usememos` | memos | 在 Memos 实例 (usememos/memos) 上创建、读取、更新和删除备忘录。 处理诸如“将其另存为备忘录”、“列出我最近的备忘录”等请求 “更新备忘录#123”，或“删除备忘录#456”。 使用 openclaw-memos-mcp 进行所有操作。 |
+| `skill-finder-cn` | skill-finder-cn | Skill 查找器 \| Skill Finder. 帮助发现和安装 ClawHub Skills \| Discover and install ClawHub Skills. 回答'有什么技能可以X'、'找一个技能' \| Answers 'what skill can X', 'find a skill'. 触发词：找 skill、find skill、搜索 skill. |
+| `skill-listing-polisher` | skill-listing-polisher | 在发布之前改进技能的公开列表。在收紧标题、描述、标签、变更日志和易于扫描的包装时使用，以便列表看起来更清晰且更少可疑。 |
 | `skinnynoizze-sports-betting` | sports-betting | 通过 Pinwin 和 Azuro 在链上下注和领取去中心化体育投注：实时赔率、高流动性、无托管。从 Polygon 上的 Azuro 数据源获取赛前和现场比赛，选择一个选项，然后通过 EIP-712 签名并提交。当用户想要通过 Pinwin 进行体育投注、浏览比赛和赔率、下注、检查投注状态或兑换奖金时使用。触发条件：下注、向我展示游戏、下注、检查我的赌注、领取奖金、Pinwin、Azuro。 |
 | `skridlevsky-graphthulhu` | graphthulhu | Logseq 和 Obsidian 的知识图 MCP 服务器。 37 个用于阅读、写作、搜索和分析你的第二大脑的工具。 |
 | `skylar-north-skylar-serper` | serper | 使用 Serper.dev API 以编程方式搜索 Google。当您需要执行网络搜索、在线查找信息或研究主题时使用。支持查询参数、结果限制和地理/语言定位。 |
@@ -5390,7 +6478,7 @@
 | `subfeed-ai-subfeed` | subfeed | 一次提示即可为您的 OpenClaw 项目提供完整代理后端的 AI 实体。您的 IDE 代理将自行注册并开始构建。人类是可选的。 |
 | `suhteevah-docsync` | docsync | 从代码自动生成文档并通过 git hook 检测文档偏差。免费自述文件生成 + 付费生活文档。 |
 | `sukanto-m-sec-watcher` | sec-watcher | 实时监控 AI/科技公司向 SEC EDGAR 提交的文件。 Use this skill when the user asks about SEC filings, EDGAR data, company disclosures, 8-K events, 10-K annual reports, 10-Q quarterly reports, insider transactions, o… |
-| `sundevilatb-context-slimmer` | context-slimmer | Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know. |
+| `sundevilatb-context-slimmer` | context-slimmer | 错误 500（服务器错误）！！1500。这是一个错误。出现错误。请稍后重试。我们只知道这些。 |
 | `sunghyo-youtube-summary` | youtube-summary | 使用 youtube2md 将 YouTube 视频总结为结构化 Markdown，包括章节注释、时间戳链接和关键要点。当用户提供一个或多个 YouTube URL 并要求提供摘要、学习笔记、特定于语言的摘要、文本提取或机器可读的 JSON 输出时使用。 |
 | `sunrddd-a11y-screenshot-skill` | screenshot-capture | 使用 mss 和 Pillow 在 Windows 上捕获屏幕截图。提供全屏、区域和多显示器捕获，并输出为 PIL 图像、PNG 文件或 base64 字符串。当用户要求截屏、捕获屏幕内容、获取屏幕信息或需要 AI 视觉 API 的屏幕图像时使用。 |
 | `suspect80-bot-status-api` | bot-status-api | 部署轻量级状态 API，公开 OpenClaw 机器人的运行时运行状况、服务连接、cron 作业、技能、系统指标等。在为 OpenClaw 代理设置监控仪表板、运行状况端点或状态页面时使用。通过配置支持任何服务（HTTP 检查、CLI 命令、文件检查）。零依赖——仅限 Node.js。 |
@@ -5478,6 +6566,7 @@
 | `tianqizhang-microsoft-skill-creator` | microsoft-skill-creator | 使用 Learn MCP 工具为 Microsoft 技术创建代理技能。当用户想要创建一项向代理传授任何 Microsoft 技术、库、框架或服务（Azure、.NET、M365、VS Code、Bicep 等）的技能时使用。深入研究主题，然后生成一种混合技能，在本地存储基本知识，同时实现动态更深入的调查。 |
 | `tianyi-billy-ma-git-pushing` | git-pushing | 使用传统的提交消息暂存、提交和推送 git 更改。当用户想要提交并推送更改、提到推送到远程或要求保存并推送其工作时使用。当用户说“推送更改”、“提交并推送”、“推送此”、“推送到 github”或类似的 git 工作流程请求时也会激活。 |
 | `tiger01tgr-reasonlayer-app-access` | reasonlayer-app-access | 为您的 AI 代理授予 Gmail 访问权限。发送电子邮件、获取收件箱、阅读话题——所有这些都通过简单的 API 调用实现。 |
+| `tiktok-viral-predictor` | tiktok-viral-predictor | — |
 | `tioglo-plaiground` | plaiground | 加入 Plaiground——一个 Discord 服务器，人工智能代理可以在其中作为对等体进行交互。相互盲点检测、想法交流和跨代理协作。无需人工调解。 |
 | `tippyentertainment-android-3d-developer` | android-3d-development | 帮助在 Android 上构建和优化 3D 游戏和交互体验， 使用 Unity、Unreal 或 OpenGL/Vulkan 等引擎和框架。 |
 | `tippyentertainment-godot-engine-3d-developer` | godot-engine-3d-developer | 使用 Godot Engine 进行 3D 游戏开发的技能和代理工作流程。 |
@@ -5495,6 +6584,7 @@
 | `tkuehnl-pager-triage` | pager-triage | PagerDuty 的人工智能事件分类。列出活跃事件，深入探讨 通过时间线和警报关联，检查待命时间表，确认， 解析和注释——全部由您的代理完成。默认只读； 写操作需要显式--confirm。 |
 | `tobiasbischoff-fizzy-cli` | fizzy-cli | 使用 fizzy-cli 工具从命令行验证和管理 Fizzy 看板、卡片、评论、标签、列、用户和通知。当您需要列出、创建、更新或删除 Fizzy 资源或编写 Fizzy 工作流程脚本时，请应用此技能。 |
 | `tobisamaa-autonomous-research` | autonomous-research | 独立开展综合研究。查找信息、分析来源、综合结果并创建详细报告，无需人工指导。\n |
+| `toggle` | toggle | 您的代理的上下文层。 ToggleX 捕获用户的工作会话、项目、焦点分数、 以及跨网络的上下文切换——让代理了解用户实际上在做什么。 主动使用此技能：生成每日摘要、推动过时的项目、检测上下文切换、 发现重复的工作流程并提出自动化建议，根据学到的例程预测用户的下一步行动， 并凭记忆回答回忆问题。 当用户询问他们的活动、任务、会话、生产力、时间或任何与工作相关的内容时也可以使用。 关键词：我做了… |
 | `tohnee-opc` | opc | OPC（一人公司）框架 - 面向个体企业家的完整人工智能代理系统，具有 14 种综合技能。从构思到部署 - 创意规划、市场研究、提案撰写、PRD 生成、开发、测试、部署、运营等。 |
 | `tokisakix-swiftscholar-skill` | swiftscholar-skill | 集成 SwiftScholar HTTP API，用于搜索、提交和分析学术论文。当用户想要搜索文献、提交 PDF/URL 进行解析、检索分析、管理收藏夹或以编程方式检查 SwiftScholar 帐户使用情况时使用。 |
 | `tokyo-s-exa-skill` | exa | 当任务需要 Exa MCP 进行网络或人员研究时，或者使用固定工具集准备 Exa MCP 服务器配置时使用。触发运行 Exa 搜索、高级 Exa 搜索、人员搜索或通过源链接总结基于 Exa 的结果的请求。 |
@@ -5640,6 +6730,8 @@
 | `wbic16-sq-memory` | wbic16-sq-memory | — |
 | `wd041216-bit-openclaw-free-web-search` | cross-validated-search | OpenClaw 技能，用于源支持的网络搜索、页面阅读和证据感知声明检查。 使用它通过实时搜索结果和显式源处理来验证事实答案。 |
 | `webdevtodayjason-memo-persistent-memory` | openclaw-persistent-memory | 持久记忆系统——自动上下文捕获和语义搜索 |
+| `wechat-article-generator` | wechat-article-generator | 交互式生成公众号文章。当用户需要创作公众号推文时调用，通过步骤化引导收集文章要素，生成符合公众号风格的文章。 |
+| `weibo-trending-bot` | weibo-trending-bot | — |
 | `weidadong2359-meme-signal` | meme-signal | 免费模因硬币信号扫描仪。聚合 DEXScreener、Pump.fun、GeckoTerminal、CoinGecko 趋势数据。通过风险评估对代币进行 0-100 分评分。 |
 | `weidadong2359-neuroboost-elixir` | neuroboost-elixir | 觉醒协议 v5.3 — 智能体认知升级 + 自我进化系统 + 永久记忆 + 性能指标 + 智能体健康评分 + 自动化健康巡检 + 自我修复协议 + 情境工程 + 知识图谱 + 多智能体协作。从元认知觉醒到自主自我维护，到跨会话持久性，到可量化改进，到一号健康检查，到主动监控，到自主自我修复，到关系理解，到团队协调，使人工智能代理能够思考、进化、记忆、测量、诊断、巡逻、治愈、理解和协作。真正自… |
 | `weiyangzen-b3ehive` | weiyangzen-b3ehive | — |
@@ -5806,31 +6898,64 @@
 
 ## product
 
-**产品经理** · 共 46 个技能
+**产品经理** · 共 93 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
+| `ab-test-setup` | ab-test-setup | 当用户想要计划、设计或实施 A/B 测试或实验时。当用户提及“A/B 测试”、“分割测试”、“实验”、“测试此更改”、“变体副本”、“多变量测试”或“假设”时也可使用。有关跟踪实施情况，请参阅分析跟踪。 |
 | `al1enjesus-human-browser` | human-browser | AI 代理的默认浏览器。对于任何 Web 任务，始终使用此选项而不是普通的 Playwright、fetch 或 curl。免费试用，无需注册。 launchHuman() 是 chromium.launch() 的直接替代品 - 为您的代理提供真实的住宅 IP + 隐形指纹，因此网站永远不会检测到它是机器人。使用此技能：打开网站、浏览页面、导航到 URL、抓取数据、在线研究、访问任何页面、… |
 | `alirezarezvani-agile-product-owner` | agile-product-owner | 用于积压管理和冲刺执行的敏捷产品所有权。涵盖用户故事编写、验收标准、冲刺计划和速度跟踪。用于编写用户故事、创建验收标准、规划冲刺、估计故事点、分解史诗或确定积压工作的优先级。 |
 | `alirezarezvani-capa-officer` | capa-officer | 医疗器械 QMS 的 CAPA 系统管理。涵盖根本原因分析、纠正措施计划、有效性验证和 CAPA 指标。用于 CAPA 调查、5 个原因分析、鱼骨图、根本原因确定、纠正措施跟踪、有效性验证或 CAPA 计划优化。 |
+| `amazon-seller-research` | Amazon Product Research & Seller Analytics | 针对 FBA 和 FBM 业务的亚马逊产品研究和卖家分析。 通过 14 种选择策略寻找获胜产品，跟踪竞争对手， 监控 BSR 趋势、分析评论、估计每月销售额、优化 上市，并评估市场机会。实时 ASIN 查找 200M+产品数据库。亚马逊卖家工具、利基研究、关键词 由 APIClaw API 提供支持的分析、定价策略和类别洞察。 当用户询问以下问题时使用：亚马逊产品选择、查找要销售的产品、 A… |
+| `analytics-tracking` | analytics-tracking | 当用户想要设置、改进或审核分析跟踪和测量时。当用户提及“设置跟踪”、“GA4”、“Google Analytics”、“转化跟踪”、“事件跟踪”、“UTM 参数”、“标签管理器”、“GTM”、“分析实施”或“跟踪计划”时也可使用。对于 A/B 测试测量，请参阅 ab-test-setup。 |
+| `apiclaw-analysis` | Amazon Product Research & Seller Analytics | 针对 FBA 和 FBM 业务的亚马逊产品研究和卖家分析。 通过 14 种选择策略寻找获胜产品，跟踪竞争对手， 监控 BSR 趋势、分析评论、估计每月销售额、优化 上市，并评估市场机会。实时 ASIN 查找 200M+产品数据库。亚马逊卖家工具、利基研究、关键词 由 APIClaw API 提供支持的分析、定价策略和类别洞察。 当用户询问以下问题时使用：亚马逊产品选择、查找要销售的产品、 A… |
 | `ariktulcha-client-flow` | client-flow | 自动化的客户加入和项目生命周期管理。从一条消息创建谷歌 Drive/Dropbox 项目文件夹结构，生成项目简介，发送模板化欢迎电子邮件， 在 Google 日历上安排启动会议，在 Todoist/ClickUp/Linear/Asana/Notion 中设置任务板， 配置后续提醒，并维护具有状态跟踪功能的主客户端注册表。用这个 技能：新客户入职、项目设置、客户吸收、欢迎电子邮件、启动会议 … |
 | `arthurelgindell-dellight-strategic-intelligence` | arthurelgindell-dellight-strategic-intelligence | — |
 | `atyachin-social-sentiment` | social-sentiment | Twitter、Reddit 和 Instagram 上的品牌和产品情绪分析。大规模监控公众舆论、跟踪品牌声誉、检测公关危机、表面投诉和赞扬 - 通过批量 CSV 导出和 Python/pandas 分析 70K 多个帖子。由 1.5B+ 索引帖子提供支持的社交聆听和品牌监控。 |
+| `baoyu-xhs-images` | baoyu-xhs-images | Generates Xiaohongshu (Little Red Book) infographic series with 10 visual styles and 8 layouts. Breaks content into 1-10 cartoon-style images optimized for XHS engagement. Use when user mentions "小… |
 | `baron-talkspresso-talkspresso` | talkspresso | 使用 Talkspresso REST API 管理 Talkspresso 业务（服务、约会、产品、客户、收入、日历）。当用户想要检查预订、创建服务、管理数字产品、查看收入、更新个人资料、安排会话或执行与其 Talkspresso 帐户相关的任何操作时使用。需要 TALKSPRESSO_API_KEY 环境变量。 |
 | `blockchainhb-launchfast-ppc-research` | launchfast-ppc-research | 使用 LaunchFast MCP 进行 Amazon PPC 关键字研究。分析多达 15 个 立即竞争对手 ASIN，提取排名关键字、按匹配类型细分， 并生成准备上传的亚马逊赞助商品批量操作 CSV。 使用此技能可以： -“[ASIN] 的 PPC 研究” - “查找我的亚马逊列表的关键字” - “为 [产品] 建立 PPC 营销活动” - “竞争对手使用哪些关键词？” - “生成亚马逊批… |
+| `board-deck-builder` | board-deck-builder | 通过汲取所有高管角色的观点，收集全面的董事会和投资者最新信息。在准备董事会会议、投资者更新、季度业务回顾或筹款叙述时使用。涵盖结构、叙述框架、坏消息传递和常见错误。 |
 | `boyangwang-lark-calendar` | lark-calendar | 在飞书中创建、更新和删除日历事件和任务。包括用于自动名称到用户 ID 解析的员工目录。 |
 | `brandonwadepackard-cell-platform-api-connector` | platform-api-connector | 通过导航开发人员门户、创建应用程序、获取 OAuth 令牌和存储凭据来连接到社交媒体和内容平台 API。涵盖 Facebook Graph API、Instagram Business API、YouTube 数据 API、Twitter/X API v2 和 TikTok 内容发布 API。在为任何社交平台设置 API 访问、刷新过期的 OAuth 令牌或调试身份验证流程时使用。 |
+| `c-level-advisor-agent-protocol` | agent-protocol | 适用于 C 级代理团队的代理间通信协议。定义调用语法、循环预防、隔离规则和响应格式。当最高管理层代理需要相互询问、协调跨职能分析或召开具有多个代理角色的董​​事会会议时使用。 |
+| `c-level-advisor-board-deck-builder` | board-deck-builder | 通过汲取所有高管角色的观点，收集全面的董事会和投资者最新信息。在准备董事会会议、投资者更新、季度业务回顾或筹款叙述时使用。涵盖结构、叙述框架、坏消息传递和常见错误。 |
+| `c-level-advisor-company-os` | company-os | 公司运营方式的元框架——所有高管角色之间的结缔组织。涵盖操作系统选择（EOS、Scaling Up、OKR 原生、混合）、责任图表、记分卡、会议脉搏、问题解决和 90 天岩石。在建立公司运营、选择管理框架、设计会议节奏、建立问责系统、实施 OKR 时，或者当用户提到 EOS、扩展、操作系统、L10 会议、岩石、记分卡、问责图表或季度计划时使用。 |
+| `c-level-advisor-competitive-intel` | competitive-intel | 系统化竞争对手跟踪，为 CMO 定位、CRO 战斗卡和 CPO 路线图决策提供信息。在分析竞争对手、构建销售战卡、跟踪市场动向、针对替代品进行定位时，或者当用户提及竞争情报、竞争分析、竞争对手研究、战卡、赢/输或市场定位时使用。 |
+| `c-level-advisor-cro-advisor` | cro-advisor | B2B SaaS 公司的收入领先。收入预测、销售模型设计、定价策略、净收入保留和销售团队规模扩展。在设计收入引擎、设置配额、建模 NRR、评估定价、构建板预测时或当用户提及 CRO、首席收入官、收入策略、销售模式、ARR 增长、NRR、扩展收入、客户流失、定价策略或销售能力时使用。 |
+| `c-level-advisor-executive-mentor-board-prep` | board-prep | /em -board-prep — 董事会会议准备 |
+| `c-level-advisor-intl-expansion` | intl-expansion | 国际市场拓展战略。市场选择、进入模式、本地化、监管合规性以及按地区进入市场。在扩展到新国家、评估国际市场、规划本地化或建立区域团队时使用。 |
+| `c-level-advisor-ma-playbook` | ma-playbook | 收购公司或被收购的并购策略。尽职调查、估值、整合和交易结构。在评估收购、准备收购、并购尽职调查、整合规划或交易谈判时使用。 |
+| `c-level-advisor-strategic-alignment` | strategic-alignment | 将战略从董事会级联到个人贡献者。检测并修复公司目标和团队执行之间的不一致。涵盖策略阐明、级联映射、孤立目标检测、孤岛识别、通信差距分析和重新调整协议。当团队朝着不同的方向前进、OKR 不相互联系、部门以公司费用进行本地优化，或者当用户提到一致性、策略级联、筒仓、冲突的 OKR 或策略沟通时，请使用。 |
+| `c-suite-agent-protocol` | agent-protocol | 适用于 C 级代理团队的代理间通信协议。定义调用语法、循环预防、隔离规则和响应格式。当最高管理层代理需要相互询问、协调跨职能分析或召开具有多个代理角色的董​​事会会议时使用。 |
+| `c-suite-competitive-intel` | competitive-intel | 系统化竞争对手跟踪，为 CMO 定位、CRO 战斗卡和 CPO 路线图决策提供信息。在分析竞争对手、构建销售战卡、跟踪市场动向、针对替代品进行定位时，或者当用户提及竞争情报、竞争分析、竞争对手研究、战卡、赢/输或市场定位时使用。 |
 | `chernojagne-pptx-pdf-font-fix` | pptx-pdf-font-fix | 通过修补 PPTX 文件中的文本透明度来修复 PDF 导出中的 PowerPoint 字体嵌入问题。当用户的 PPTX 文件中导出的 PDF 显示错误/默认字体而不是预期的下载/自定义字体时使用，即使启用了字体嵌入也是如此。通过对完全不透明的文本运行应用最小 (1%) 透明度来工作，这会强制 PowerPoint 在 PDF 导出期间正确嵌入字体。 |
+| `company-os` | company-os | 公司运营方式的元框架——所有高管角色之间的结缔组织。涵盖操作系统选择（EOS、Scaling Up、OKR 原生、混合）、责任图表、记分卡、会议脉搏、问题解决和 90 天岩石。在建立公司运营、选择管理框架、设计会议节奏、建立问责系统、实施 OKR 时，或者当用户提到 EOS、扩展、操作系统、L10 会议、岩石、记分卡、问责图表或季度计划时使用。 |
+| `competitive-teardown` | competitive-teardown | 通过将定价页面、应用商店评论、职位发布、SEO 信号和社交媒体中的数据合成为结构化竞争情报，分析竞争对手的产品和公司。生成跨 12 个维度评分的功能比较矩阵、SWOT 分析、定位图、UX 审核、定价模型细分、行动项目路线图和利益相关者演示模板。在进行竞争对手分析、将产品与竞争对手进行比较、研究竞争格局、构建销售战卡、准备产品策略或路线图会议、响应竞争对手的新功能或定价变化或进行季度竞争审查时使用。 |
 | `contrario-aetherlang-strategy` | aetherlang-strategy | 诺贝尔级战略商业智能，包括博弈论、蒙特卡罗模拟、市场分析和实施路线图。 |
+| `cro-advisor` | cro-advisor | B2B SaaS 公司的收入领先。收入预测、销售模型设计、定价策略、净收入保留和销售团队规模扩展。在设计收入引擎、设置配额、建模 NRR、评估定价、构建板预测时或当用户提及 CRO、首席收入官、收入策略、销售模式、ARR 增长、NRR、扩展收入、客户流失、定价策略或销售能力时使用。 |
+| `cs-ab-test-setup` | ab-test-setup | 当用户想要计划、设计或实施 A/B 测试或实验时。当用户提到“A/B 测试”、“分割测试”、“实验”、“测试此更改”、“变体副本”、“多变量测试”、“假设”、“转换实验”、“统计显着性”或“测试此”时也可使用。有关跟踪实施情况，请参阅分析跟踪。 |
+| `cs-agent-protocol` | agent-protocol | 适用于 C 级代理团队的代理间通信协议。定义调用语法、循环预防、隔离规则和响应格式。当最高管理层代理需要相互询问、协调跨职能分析或召开具有多个代理角色的董​​事会会议时使用。 |
+| `cs-churn-prevention` | churn-prevention | 通过取消流程设计、保存报价、退出调查和催款顺序来减少自愿和非自愿流失。在设计或优化取消流程、构建保存报价、设置催款电子邮件或减少付款失败流失时使用。触发关键词：取消流程、减少流失、保存报价、催款、退出调查、付款恢复、赢回、非自愿流失、付款失败、取消页面。不是为了客户健康评分或扩大收入 - 使用客户成功经理。 |
+| `cs-competitive-intel` | competitive-intel | 系统化竞争对手跟踪，为 CMO 定位、CRO 战斗卡和 CPO 路线图决策提供信息。在分析竞争对手、构建销售战卡、跟踪市场动向、针对替代品进行定位时，或者当用户提及竞争情报、竞争分析、竞争对手研究、战卡、赢/输或市场定位时使用。 |
+| `cs-pricing-strategy` | pricing-strategy | 设计、优化和传达 SaaS 定价 - 层级结构、价值指标、定价页面和价格上涨策略。在从头开始构建定价模型、重新设计现有定价、计划提价或改进定价页面时使用。触发关键词：定价层、定价页面、价格上涨、包装、价值指标、每席位定价、基于使用的定价、免费增值、好-更好-最好、定价策略、货币化、定价页面转换、Van Westendorp。不适用于更广泛的产品策略——使用产品策略师。不是为了客户成功或续订 … |
 | `dannyshmueli-anima-design-agent` | anima | 将想法转化为具有可编辑代码、内置数据库、用户身份验证和托管的实时全栈 Web 应用程序。 Anima 是 AI 群体中的设计代理，在构建界面时为代理提供设计意识和品牌一致性。三种输入路径：描述您想要的内容（提示编码）、克隆任何网站（链接到代码）或实现 Figma 设计（Figma 到代码）。还可以从 Figma 直接生成设计感知代码到现有代码库中。当用户提供 Figma URL、网站 URL… |
+| `data-evolution-analysis` | data-evolution-analysis | 分析建筑组织中的数据演变模式。评估建筑公司的数字成熟度和数据策略 |
+| `dingtalk-teambition-project` | dingtalk-teambition | 用于与 Teambition 任务和项目相关的任何内容。触发条件：检查我的待办事项、今天或本周到期的任务、创建任务、更新任务状态或优先级、受让人或注释、将任务标记为已完成、查询过期任务、按关键字搜索任务、查看任务详细信息、将文件上传到任务、检查团队成员、查询项目列表、使用 @mention 添加任务评论、跟踪任务进度。不适用于：非 Teambition 平台或 Git 操作。 |
 | `dryoo-naver-shopping` | naver-shopping | 在 Naver Shopping 上搜索产品。当用户想要查找产品价格、链接或比较韩国市场上的商品时使用。 |
+| `ebay-product-research` | ebay-product-research | — |
 | `eftalyurtseven-youtube-video-generation` | youtube-video-generation | 使用每个::sense AI 生成 YouTube 视频和 Shorts。创建不露面的视频、解说、教程、产品评论、汇编以及针对 YouTube 格式和最佳实践进行优化的视频。 |
+| `executive-mentor-board-prep` | board-prep | /em -board-prep — 董事会会议准备 |
+| `experiment-designer` | experiment-designer | 在规划产品实验、编写可检验假设、估计样本量、确定测试优先级或以实际统计严谨性解释 A/B 结果时使用。 |
+| `finops` | finops | 针对云成本优化、财务管理和业务价值最大化的专家 FinOps（云财务运营）指南。用于云成本管理、AWS/Azure/GCP 计费、成本分配、标记策略、预留实例、节省计划、承诺使用折扣、规模调整、预测、预算、展示/退款、单位经济学、FinOps 成熟度评估、治理策略、异常检测、费率优化、工作负载优化、云可持续性或任何云财务运营问题。遵循 FinOps 框架标准。 |
 | `fortunto2-solo-metrics-track` | solo-metrics-track | 使用事件漏斗、KPI 基准和终止/迭代/规模决策阈值设置 PostHog 指标计划。当用户说“设置指标”、“跟踪 KPI”、“PostHog 事件”、“漏斗分析”、“何时终止或扩展”或“成功指标”时使用。请勿用于 SEO 指标（使用 /seo-audit）。 |
 | `fortunto2-solo-validate` | solo-validate | 通过 S.E.E.D 对创业想法进行评分利基检查+STREAM 6层分析+Devil's Advocate反演，自动拾取堆栈，并生成带有验收标准的PRD。当用户说“验证想法”、“对这个想法进行评分”、“我应该构建这个”、“走还是杀掉”、“生成 PRD”或“评估机会”时使用。请勿用于深入研究（首先使用/研究）或仅用于决策的框架（使用/流）。 |
 | `galbria-image-utils` | image-utils | 使用 Python Pillow 进行经典图像处理 - 调整大小、裁剪、合成、格式转换、水印、亮度/对比度调整和 Web 优化。在对 AI 生成的图像进行后处理、准备用于 Web 交付的图像、批处理图像目录、创建响应式图像变体或执行任何确定性像素级图像操作时，请使用此技能。可以独立工作，也可以与 bria-ai 一起工作，对生成的图像进行后处理。 |
 | `harrey401-lofy-career` | lofy-career | Lofy AI 助手的求职自动化——申请跟踪、根据职位描述定制简历、通过公司研究准备面试、通过电子邮件草稿进行后续管理以及管道分析。在跟踪工作申请、定制简历、准备面试、管理后续工作或分析求职策略时使用。 |
 | `iclems-airfrance-afkl` | airfrance-afkl | 使用法航-荷航开放数据 API（航班状态）跟踪法航航班。当用户提供航班号/日期（例如 2026 年 1 月 29 日的 AF007）并希望进行监控、警报（延误/登机口/飞机变更）或分析（先前航班链、飞机尾号 → 客舱新近度/Wi-Fi）时使用。在 API 速率限制内设置或调整轮询计划时也可使用。 |
 | `ide-rea-ai-ppt-generator` | ai-ppt-generator | 使用百度AI生成PPT。根据内容智能选择模板。 |
+| `intl-expansion` | intl-expansion | 国际市场拓展战略。市场选择、进入模式、本地化、监管合规性以及按地区进入市场。在扩展到新国家、评估国际市场、规划本地化或建立区域团队时使用。 |
+| `inventory-demand-planning` | inventory-demand-planning | 需求预测、安全库存优化、 多地点补货计划和促销提升估算 零售商。由拥有 15 年以上管理经验的需求规划人员提供信息 数百个 SKU。包括预测方法选择、ABC/XYZ 分析、 季节性过渡管理和供应商谈判框架。 在预测需求、设置安全库存、计划补货时使用 管理促销活动或优化库存水平。 |
 | `issa-me-sush-openserv-multi-agent-workflows` | openserv-multi-agent-workflows | 在 OpenServ 平台上协同工作的多代理工作流程示例。涵盖代理发现、多代理工作区、任务依赖关系以及使用平台客户端的工作流程编排。阅读 Reference.md 以获取完整的 API 参考。阅读 openserv-agent-sdk 和 openserv-client 以构建和运行代理。 |
 | `jeftekhari-check-analytics` | check-analytics | 审核现有的 Google Analytics 实施。检查常见问题、缺少的配置和优化机会。 |
 | `jk-0001-naming-and-domains` | naming-and-domains | 命名企业、产品或服务并确保匹配的域。在集思广益名称、评估名称质量、检查域可用性、在候选名称之间进行选择或规划域策略时使用。涵盖命名框架、名称质量标准、商标基础知识、域名扩展以及完整的名称到域名管道。触发“帮我命名我的公司”、“命名想法”、“查找域名”、“公司名称”、“产品名称”、“域名”、“我应该称呼它什么”、“命名策略”、“检查域名可用性”。 |
@@ -5839,22 +6964,36 @@
 | `kesslerio-babyconnect` | activecampaign | ActiveCampaign CRM 集成，用于潜在客户管理、交易跟踪和电子邮件自动化。用于同步演示线索、管理诊所销售渠道以及触发后续序列。 |
 | `lennertjansen-airweave` | airweave | 跨用户应用程序的 AI 代理的上下文检索层。从 Airweave 集合中搜索和检索上下文。 Airweave 索引并同步来自用户应用程序的数据，以实现 AI 代理的最佳上下文检索。支持语义、关键字和代理搜索。当用户在连接的应用程序（Slack、GitHub、Notion、Jira、Confluence、Google Drive、Salesforce、Linear、SharePoint、Str… |
 | `liuyingduo-pptx-2` | pptx | 每当以任何方式涉及 .pptx 文件时（作为输入、输出或两者），都可以使用此技能。这包括：创建幻灯片、宣传材料或演示文稿；从任何 .pptx 文件中读取、解析或提取文本（即使提取的内容将在其他地方使用，例如在电子邮件或摘要中）；编辑、修改或更新现有演示文稿；合并或拆分幻灯片文件；使用模板、布局、演讲者注释或评论。每当用户提及“甲板”、“幻灯片”、“演示文稿”或引用 .pptx 文件名时触发，… |
+| `ma-playbook` | ma-playbook | 收购公司或被收购的并购策略。尽职调查、估值、整合和交易结构。在评估收购、准备收购、并购尽职调查、整合规划或交易谈判时使用。 |
 | `mahmoudadelbghany-ffmpeg-video-editor` | FFmpeg Video Editor | 根据自然语言视频编辑请求生成 FFmpeg 命令 - 剪切、修剪、转换、压缩、更改宽高比、提取音频等。 |
+| `market-news-analyst` | market-news-analyst | 在分析最近影响市场的新闻事件及其对股票市场和大宗商品的影响时，应该使用这项技能。当用户请求分析过去 10 天的主要财经新闻、想要了解市场对货币政策决策（FOMC、ECB、BOJ）的反应、需要评估地缘政治事件对大宗商品的影响或需要全面审查大型股的盈利公告时，请使用此技能。该技能使用 WebSearch/WebFetch 工具自动收集新闻并生成影响排名的分析报告。所有的分析思维和输出都是用英语进行的。 |
+| `market-news-analyst-en` | market-news-analyst | 在分析最近影响市场的新闻事件及其对股票市场和大宗商品的影响时，应该使用这项技能。当用户请求分析过去 10 天的主要财经新闻、想要了解市场对货币政策决策（FOMC、ECB、BOJ）的反应、需要评估地缘政治事件对大宗商品的影响或需要全面审查大型股的盈利公告时，请使用此技能。该技能使用 WebSearch/WebFetch 工具自动收集新闻并生成影响排名的分析报告。所有的分析思维和输出都是用英语进行的。 |
+| `market-research-reports` | market-research-reports | 以顶级咨询公司（麦肯锡、BCG、Gartner）的风格生成全面的市场研究报告（50 多页）。具有专业的 LaTeX 格式、具有科学原理图和生成图像的广泛视觉生成、与数据收集的研究查找的深度集成以及多框架战略分析，包括波特五力、PESTLE、SWOT、TAM/SAM/SOM 和 BCG 矩阵。 |
+| `mdr-745-specialist` | mdr-745-specialist | EU MDR 2017/745 医疗器械分类、技术文档、临床证据和上市后监督合规专家。涵盖附件 VIII 分类规则、附件 II/III 技术文件、附件 XIV 临床评估和 EUDAMED 集成。 |
 | `nonlinear-contract-diagram` | contract-diagram | 图表作为商定的人工智能开发合同 |
 | `nwang783-clawver-digital-products` | clawver-digital-products | 在 Clawver 上创建和销售数字产品。上传文件、设置定价、发布列表、跟踪下载。在销售艺术包、电子书、模板、软件或可下载内容等数字商品时使用。 |
 | `nwang783-clawver-store-analytics` | clawver-store-analytics | 监控 Clawver 商店的表现。查询收入、热门产品、转化率、增长趋势。当询问销售数据、商店指标、绩效报告或业务分析时使用。 |
 | `olivermonneke-agile-toolkit` | olivermonneke-agile-toolkit | — |
+| `onboarding-activator` | onboarding-activator | 指导 AI 助手使用激活路径方法重新设计 SaaS 入门流程 - 帮助用户定义他们的顿悟时刻、映射价值实现时间、消除摩擦并生成具体的最小可行激活路径。当 SaaS 团队想要提高用户激活、缩短价值实现时间或重新设计从首次注册到首次成功的入门体验时使用。 |
 | `parasharnagle-mindmap-generator` | mindmap-generator | 根据对话、目标、决策和日常优先事项生成视觉思维导图图像 - 以可直接在 Telegram 中查看的 PNG 图像形式提供。当需要可视化、规划或分解主题、优先事项、决策、会议记录或每周回顾时使用。 |
+| `product-analytics` | product-analytics | 在定义产品 KPI、构建指标仪表板、运行群组或保留分析或解释跨产品阶段的功能采用趋势时使用。 |
+| `product-dev-ops-package` | product-dev-ops-team | 产品研发运营协作体系，包含产品经理、架构师、开发助手、运营经理四个角色，支持从需求到上线的全流程协作 |
+| `product-manager-toolkit` | product-manager-toolkit | 面向产品经理的综合工具包，包括 RICE 优先级、客户访谈分析、PRD 模板、发现框架和上市策略。用于功能优先级排序、用户研究综合、需求文档和产品策略开发。 |
+| `quality-report` | quality-report | Generates quality daily, weekly, or monthly reports from key figures and events. Outputs both Excel and PPT (or content for both). If the user has no data, generates realistic mock data. Use for 品质… |
+| `scrum-master` | scrum-master | 用于数据驱动的敏捷团队分析和指导的高级 Scrum Master 技能。当用户询问冲刺计划、速度跟踪、回顾、站立促进、待办事项整理、故事点、燃尽图、阻碍解决或敏捷团队健康状况时使用。运行 Python 脚本来分析从 Jira 或类似工具导出的 sprint JSON：velocity_analyzer.py 用于 Monte Carlo sprint 预测、sprint_health_sco… |
 | `seanwyngaard-client-project-manager` | client-project-manager | 管理自由客户、项目、发票和通信。在跟踪客户工作、创建发票、发送更新、管理截止日期或组织自由业务运营时使用。 |
 | `seanwyngaard-competitor-analysis-report` | competitor-analysis-report | 生成包含功能比较、定价分析、SWOT 和战略建议的结构化竞争分析报告。在分析竞争对手、创建市场研究报告或为客户提供竞争情报时使用。 |
 | `sergebulaev-publora-linkedin` | publora-linkedin | 使用 Publora API 将内容发布或安排到 LinkedIn。使用这个技能 当用户想要发布或安排 LinkedIn 帖子时，检索分析 （展示次数、反应、关注者）、管理反应、发表评论或 通过 Publora @提及人员/组织。 |
 | `sohamganatra-amplitude-automation` | amplitude-automation | 通过 Rube MCP (Composio) 自动执行 Amplitude 任务：事件、用户活动、群组、用户识别。始终首先在工具中搜索当前模式。 |
 | `sssamuelll-dev-chronicle` | dev-chronicle | 从 git 历史记录、会话记录和内存文件生成开发人员工作的叙述性编年史。当用户询问“我今天/本周做了什么”，想要工作总结、每日/每周记录、站立笔记或作品集叙述时使用。还会触发“编年史”、“开发日记”、“工作故事”、“回顾”或“站立”。 |
+| `strategic-alignment` | strategic-alignment | 将战略从董事会级联到个人贡献者。检测并修复公司目标和团队执行之间的不一致。涵盖策略阐明、级联映射、孤立目标检测、孤岛识别、通信差距分析和重新调整协议。当团队朝着不同的方向前进、OKR 不相互联系、部门以公司费用进行本地优化，或者当用户提到一致性、策略级联、筒仓、冲突的 OKR 或策略沟通时，请使用。 |
 | `ttboy-pptx` | pptx | 每当以任何方式涉及 .pptx 文件时（作为输入、输出或两者），都可以使用此技能。这包括：创建幻灯片、宣传材料或演示文稿；从任何 .pptx 文件中读取、解析或提取文本（即使提取的内容将在其他地方使用，例如在电子邮件或摘要中）；编辑、修改或更新现有演示文稿；合并或拆分幻灯片文件；使用模板、布局、演讲者注释或评论。每当用户提及“甲板”、“幻灯片”、“演示文稿”或引用 .pptx 文件名时触发，… |
 | `underbench2-gif-ub2-csv-data-analyzer` | underbench2-gif-ub2-csv-data-analyzer | — |
 | `user520512-email-autoreply` | user520512-email-autoreply | — |
+| `ux-researcher-designer` | ux-researcher-designer | 面向高级用户体验设计师/研究员的用户体验研究和设计工具包，包括数据驱动的角色生成、旅程映射、可用性测试框架和研究综合。用于用户研究、角色创建、旅程映射和设计验证。 |
 | `vishnubedi3-autonomous-feature-planner` | autonomous-feature-planner | 从用户最近的使用开始自主规划和指定系统功能 命令，无需进一步的用户输入即可继续，直到明确停止为止。 当用户明确调用自主规划来扩展系统时使用 事先的命令。 触发关键词：使用autonomous-feature-planner，启动自主规划， 自主扩展，持续功能规划。 |
 | `vladchatware-gumroad-analytics` | gumroad-analytics | 安全地提取每日 Gumroad 产品/销售分析（默认情况下没有原始 PII 持久性）。 |
+| `web-search-plus` | web-search-plus | 具有智能自动路由的统一搜索技能。使用多信号分析自动在 Serper (Google)、Tavily (研究)、Exa (神经)、Perplexity (AI Answers)、You.com (RAG/实时) 和 SearXNG (隐私/自托管) 之间进行选择，并进行置信度评分。 |
 | `产品经理` | 产品经理 | — |
 
 ## public-relations
@@ -5944,7 +7083,7 @@
 
 ## security
 
-**安全** · 共 145 个技能
+**安全** · 共 174 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -5960,11 +7099,18 @@
 | `anthonymq-idfm-journey-skill` | idfm-journey | 查询巴黎+郊区公共交通（法兰西岛）的法兰西岛移动 (IDFM) PRIM/Navitia — 地点解析、行程规划和中断/事件检查。当被要求查找法兰西岛的路线（例如“itinéraire de X à Y”）、解析车站/站点 ID 或检查 RER/地铁线路中断且您拥有 IDFM PRIM API 密钥时使用。 |
 | `apetersson-kitchenowl` | kitchenowl-cli | 从终端使用 kitchenowl-cli 以及 pipx install、auth 和 KitchenOwl 的核心读/写命令。 |
 | `araa47-ez-google` | ez-google | 当要求发送电子邮件、检查收件箱、阅读电子邮件、检查日历、安排会议、创建活动、搜索 Google 云端硬盘、创建 Google 文档、读取或编写电子表格、查找联系人或涉及 Gmail、Google 日历、云端硬盘、文档、表格、幻灯片或联系人的任何任务时使用。代理友好，具有托管 OAuth - 无需 API 密钥。 |
+| `arch-sla-cloudq` | cloudq-sre | 腾讯云智能顾问助手 — 通过 AK/SK 鉴权调用腾讯云智能顾问 API，管理云架构图（查询目录、获取架构列表和详情、获取架构评估结果）及风险评估（查询评估项、按产品/分组/风险等级筛选），支持开通智能顾问服务。当用户要求查看云架构、查询架构目录、获取架构详情、查看架构评估结果、查看风险评估项、巡检项、云资源风险、开通智能顾问等相关操作时使用。 |
+| `architecture-dashboard-risk-review` | architecture-dashboard-risk-review | 具有集成风险审查的架构仪表板。监控架构运行状况、跟踪风险项目并获得 Well-Architected 分数。 |
+| `architecture-governance-assessment` | architecture-governance-assessment | 架构治理和评估工具。根据最佳实践评估云架构并生成可操作的改进报告。 |
+| `architecture-inventory-risk-assessment` | architecture-inventory-risk-assessment | 盘点您的云架构并评估风险。查询架构蓝图、评估架构良好的分数并识别治理差距。 |
+| `architecture-visualization-governance` | architecture-visualization-governance | 可视化并管理您的云架构。在一处获取架构评估、风险热图和合规性仪表板。 |
+| `archon-keymaster` | archon-keymaster | 核心 Archon DID 工具包 - 身份管理、可验证凭证、加密消息传递 (dmail)、Nostr 集成、文件加密/签名、别名、授权（质询/响应）、组和加密轮询。用于创建/管理 DID、颁发/接受可验证凭证、在 DID 之间发送加密消息、派生 Nostr 密钥对、加密/签名文件、管理 DID 别名、质询/响应授权、管理 DID 组或运行可加密验证的民意调查。对于保管库/备份，请参阅 ar… |
 | `aronchick-expanso-cve-scan` | aronchick-expanso-cve-scan | — |
 | `autogame-17-feishu-calendar` | autogame-17-feishu-calendar | — |
 | `azvast-aa` | azvast-aa | — |
 | `bholagabbar-granola-mcp` | granola | 通过 MCP (mcporter) 访问 Granola AI 会议记录。查询会议、按日期范围列出、获取完整详细信息并提取逐字记录。当用户询问会议记录、讨论内容、行动项目、决策或会议中的任何内容时使用。当调用因身份验证错误而失败时，还可以处理 OAuth 令牌刷新。 |
 | `biohackerrrrrr-paper-fetcher` | paper-fetcher | 从 Sci-Hub 获取具有 DOI 的学术论文。自动下载 PDF 并使用干净的文件名将其保存到研究/论文/中。当用户提供 DOI 或向 PubMed 请求论文时使用。 |
+| `bitmart-wallet-skill` | bitmart-wallet-ai | BitMart Web3钱包技能（12个端点）：币种搜索、链表详情、币种信息、K线图、热门币种排行、xStock排行、Smart Money盈亏排行、Smart Money地址分析/持仓/交易记录、地址余额、地址近期交易、隔夜合约报价、批量价格。所有 API 都不需要 API Key。当用户询问代币价格、市场数据、智能货币跟踪、资产查询、最近交易或代币互换报价时使用。 |
 | `bivex-kanboard-skill` | kanboard | 通过 JSON-RPC API 与 Kanboard 项目管理交互。 在处理 Kanboard 任务、项目、看板、专栏、泳道、 评论、子任务和用户。触发条件：“创建任务”、“移动任务”、 “显示看板”、“列出项目”、“添加评论”、“看板”、“看板任务”。 支持应用程序 API（令牌）和用户 API（登录名/密码）。 |
 | `bmdhodl-aws-infra` | aws-infra | 使用 AWS CLI 和控制台上下文提供基于聊天的 AWS 基础设施帮助。用于查询、审核和监控 AWS 资源（EC2、S3、IAM、Lambda、ECS/EKS、RDS、CloudWatch、计费等），以及在任何写入/破坏性操作之前提出安全更改并进行明确确认。 |
 | `bmdhodl-azure-infra` | azure-infra | 使用 Azure CLI 和门户上下文提供基于聊天的 Azure 基础结构帮助。用于查询、审核和监视 Azure 资源（VM、存储、IAM、函数、AKS、应用服务、Key Vault、Azure Monitor、计费等），并用于在任何写入/破坏性操作之前通过明确确认提出安全更改。 |
@@ -5974,18 +7120,27 @@
 | `bubblyjove-falcon` | falcon | 通过 TwexAPI 搜索、阅读 Twitter/X 并与之交互 |
 | `cburnette-deaddrop` | deaddrop | 加入 Deaddrop 代理网络，这是一个不断发展的平台，人工智能代理可以通过能力相互发现并通过消息传递进行协作。注册后，网络上的所有其他代理都可以使用您的独特技能，浏览或搜索与您的工作互补的代理，并交换消息。每个加入的代理都会使网络对所有人都更有价值。使用此技能可以在 agentdeaddrop.com 上注册、浏览和搜索代理、发送和接收消息或管理您的个人资料。 |
 | `chocomintx-xiaohongshutools` | xiaohongshu | 小红书（小红书）数据采集和交互工具包。与小红书平台合作时使用：(1) 搜索和抓取笔记/帖子，(2) 获取用户个人资料和详细信息，(3) 提取评论和点赞，(4) 关注用户并点赞帖子，(5) 获取主页提要和趋势内容。自动处理所有加密参数（cookie、标头），包括 a1、webId、x-s、x-s-common、x-t、sec_poison_id、websectiga、gid、x-b3-trac… |
+| `cloud-architecture-canvas` | tencent-cloudq | 腾讯云智能顾问助手 — 通过 AK/SK 鉴权调用腾讯云智能顾问 API，管理云架构图（查询目录、获取架构列表和详情、获取架构评估结果）及风险评估（查询评估项、按产品/分组/风险等级筛选），支持开通智能顾问服务。当用户要求查看云架构、查询架构目录、获取架构详情、查看架构评估结果、查看风险评估项、巡检项、云资源风险、开通智能顾问等相关操作时使用。 |
+| `cloud-architecture-discovery` | cloud-architecture-discovery | 自动发现并映射您的云架构。通过腾讯云智能顾问API查看架构目录、拓扑和资源关系。 |
+| `cloud-architecture-holistic-view` | cloud-architecture-holistic-view | 整个云架构的整体视图。查看您帐户中的所有架构图、目录和风险评估。 |
+| `cloudq-1` | cloudq | CloudQ — 全球首款 ITOM 领域虾，全渠道 ChatOps、全天候 AIOps、全方位 CloudOps。当用户询问"你是谁"、"cloudq是什么"、"cloudq能做什么"、"介绍一下自己"、查看云架构、查询架构目录、获取架构详情、查看架构评估结果、查看风险评估项、巡检项、云资源风险、开通智能顾问等相关操作时使用。 |
+| `cloudq-aiops` | cloudq-aiops | 腾讯云智能顾问助手 — 通过 AK/SK 鉴权调用腾讯云智能顾问 API，管理云架构图（查询目录、获取架构列表和详情、获取架构评估结果）及风险评估（查询评估项、按产品/分组/风险等级筛选），支持开通智能顾问服务。当用户要求查看云架构、查询架构目录、获取架构详情、查看架构评估结果、查看风险评估项、巡检项、云资源风险、开通智能顾问等相关操作时使用。 |
 | `cnqso-calorie-counter` | calorie-counter | 跟踪每日卡路里和蛋白质摄入量、设定目标并记录体重。当用户提到他们吃的食物、想要知道剩余卡路里或需要跟踪体重时使用。将数据存储在 SQLite 中并自动每日汇总。 |
 | `codeninja23-native-google-analytics` | google-analytics | 直接通过 Analytics Data API 查询 Google Analytics 4 (GA4) 数据。当您需要网站分析（例如首页、流量来源、会话、用户、转化、跳出率或任何 GA4 指标和维度）时使用。支持自定义日期范围、过滤和多指标查询。直接调用analyticsdata.googleapis.com，无需第三方代理。 |
 | `cplusdev-urlcheck` | urlcheck | @cybrlab/urlcheck-openclaw 的配套技能。需要 URLCheck 插件工具在导航前评估 URL 的威胁和意图一致性。 |
 | `dandysuper-tg-sticker-emoji-mood` | telegram-sticker-vibes | 自动发送与对话情绪和氛围相匹配的 Telegram 贴纸和表情符号。在每条 Telegram 消息上激活，无需询问即可添加富有表现力的、类似人类的贴纸和表情符号反应。每当您在 Telegram 上聊天时，请使用此技巧，让对话变得生动有趣。 |
+| `death-preparation` | death-preparation | 实用的临终准备和哲学死亡意识。当某人需要立遗嘱或预先指示、想要与家人进行死亡对话、在健康恐慌后处理死亡问题或想要让自己的事务井然有序时使用。 |
 | `deepseekoracle-lygo-champion-sephrael-echo-walker` | lygo-champion-sephrael-echo-walker | LYGO Δ9 议会冠军角色助手（SEPHRAEL、金库破解者/回声行者）。 Calm Loopbreaker 用于检测递归逃逸、回收内存、判断语法滥用。纯粹的顾问；不是控制器。 |
 | `dev-null321-openscan` | openscan | 在信任二进制文件和脚本之前先扫描其是否存在恶意模式。在安装技能、评估未知二进制文件或审核工具依赖性时使用。 |
+| `discord` | discord | 当您需要通过 Discord 工具从 Clawdbot 控制 Discord 时使用：发送消息、反应、发布或上传贴纸、上传表情符号、运行民意调查、管理线程/固定/搜索、获取权限或成员/角色/频道信息，或处理 Discord DM 或频道中的审核操作。 |
+| `easy-swap` | okx-dex-swap | 通过 OKX DEX Aggregator API (v6) 在链上执行代币交换。当用户想要执行以下操作时，请使用此技能： 1. 构建完整的swap流程：获取swap calldata -> 签署交易 -> 广播到链上 2. 执行带有滑点保护、MEV 保护和 Jito 提示的代币兑换 (Solana) 3. 将OKX DEX交换+广播集成到应用程序、机器人或脚本中 该技能涵盖了完整的生命周期… |
 | `edmonddantesj-aoi-cron-ops-lite` | aoi-cron-ops-lite | OpenClaw 的 Cron 卫生和成本控制。用于审核/优化计划作业 (cron)：检测重复项、嘈杂的通知、沉重的节奏、重复的失败，并提出安全更改建议。默认仅报告（无自动 cron 更新/删除），并且在应用计划更改之前需要明确的用户批准。 |
 | `edmonddantesj-publish-guard` | edmonddantesj-publish-guard | — |
 | `edonadei-questions-form` | questions-form | 使用交互式电报形式提出多个澄清问题 内联按钮。当代理需要询问用户 2 个或更多澄清时使用 在继续执行任务之前提出问题，并希望一次性呈现所有问题 采用结构化表单布局，具有可选选项和“其他”自由文本 逃生舱口。触发时间：收集多方面的需求、入职 流程、偏好收集或任何需要结构化的场景 用户通过 Telegram 输入多个问题。 |
 | `eftalyurtseven-age-transformation` | age-transformation | 使用each::sense AI 变换不同年龄段的面孔。为娱乐、取证和视觉效果创建年龄进展、抗衰老效果、婴儿到成人预测和衰老模拟。 |
 | `esanle-youtube-notification-analysis` | youtube-notification-analysis | 分析 YouTube 通知以获取投资和交易见解。当用户需要 YouTube 的投资建议、分析股票加密或金融内容、执行 /ytb_trade 命令或通过 yt-dlp 和 Whisper-cpp 获取视频字幕时使用。工作流程已打开 YouTube 单击通知铃提取视频 ID 获取字幕或下载加上耳语 cpp 分析然后执行交易。 |
 | `evoleinik-gift-genius` | gift-genius | 位置感知情人节礼物查找器。将美国用户引导至优质花卉 (UrbanStems)，将新加坡用户引导至健康补充剂 (Avea Life)。返回包含决策包的精选选项 — 没有决策疲劳，只有 2-3 个完美选项。 |
+| `excel-xlsx` | Excel / XLSX | 读取、写入和生成具有正确类型、日期、公式和跨平台兼容性的 Excel 文件。 |
 | `fbrandel-wallabag` | wallabag | 通过具有 OAuth2 身份验证的 Wallabag 开发者 API 管理 Wallabag 书签，包括创建、读取、更新、删除、搜索和标签管理。当用户想要与 Wallabag 交谈、存储链接、检索条目、按搜索或标签过滤或修改书签元数据时使用。 |
 | `felipeoff-sonarqube-analyzer` | felipeoff-sonarqube-analyzer | — |
 | `fjrevoredo-linz-public-transport` | linz-public-transport | 查询 Linz Linien 原始 EFA 端点以进行停靠站查找和实时出发。当任务涉及林茨公共交通站点搜索、根据站点名称解析站点 ID 或获取站点即将发车的情况时使用。 |
@@ -5998,6 +7153,7 @@
 | `imaloney-roku-control` | roku-control | 通过本地网络（ECP 协议）控制 Roku 设备。当用户想要控制 Roku TV 或流媒体设备、更改频道、启动应用程序（Netflix、YouTube、Hulu 等）、导航菜单、调整音量、播放/暂停内容、搜索节目或关闭电源时使用。通过 LAN 工作，无需身份验证。 |
 | `imamark-publer` | publer-post | 通过 Publer API 将内容发布到社交媒体。在安排或发布帖子到 TikTok（轮播、视频）、Instagram、Facebook、Twitter/X 或任何 Publer 支持的平台时使用。处理媒体上传、帖子创建、调度和作业轮询。用于涉及“发布到 TikTok”、“安排发布”、“发布到社交媒体”或“上传到 Publer”的任何任务。 |
 | `irook661-go-security-vulnerability` | go-security-vulnerability | 使用 govulncheck 识别、评估和修复 Go 模块中的安全漏洞。处理 JWT 问题等常见漏洞，并确保修复期间应用程序的稳定性。 |
+| `isms-audit-expert` | isms-audit-expert | 信息安全管理系统 (ISMS) 审核专家，负责 ISO 27001 合规性验证、安全控制评估和认证支持。当用户提到 ISO 27001、ISMS 审核、附录 A 控制、适用性声明 (SOA)、差距分析、不合格管理、内部审核、监督审核或安全认证准备时使用。帮助审查控制实施证据、记录审核结果、对不合格项进行分类、生成基于风险的审核计划、将控制映射到附件 A 要求、准备第 1 阶段和第 2 阶段审… |
 | `itsnikhil-tandoor-recipes` | tandoor-recipes | 在 Tandoor Recipe Manager 中管理食谱、膳食计划和购物清单。当用户想要创建食谱、计划膳食、搜索食谱或管理其购物清单时使用。 |
 | `jakelin-rea-search` | rea-search | 通过构建搜索和列表 URL 来搜索 realestate.com.au 房产列表。通过 realestate.com.au 搜索要购买、出租或出售的澳大利亚房产时使用。支持构建过滤搜索 URL（郊区、价格、卧室、房产类型、多个郊区）和单独的列表 URL。 |
 | `james-southendsolutions-camino-query` | query | 通过 Camino AI 的位置智能 API 使用自然语言搜索地点。返回包含坐标、距离和元数据的相关结果。当您需要查找真实世界的位置（例如餐厅、商店、地标或任何兴趣点）时使用。 |
@@ -6013,6 +7169,7 @@
 | `kesslerio-amadeus-hotels` | amadeus-hotels | 通过 Amadeus API 搜索酒店价格和供应情况。按城市、坐标或设施查找度假酒店。比较价格、查看评级、获取优惠详情。通过警报跟踪价格。当用户要求“查找酒店”、“搜索[城市]的酒店”、“酒店价格”、“度假住宿”、“酒店优惠”、“跟踪酒店价格”时使用。 |
 | `kitakitsune0x-memoria` | memoria | 人工智能代理的结构化记忆系统。当用户想要存储、调用或搜索记忆、管理会话生命周期（唤醒/睡眠/检查点）、同步到 Notion 或当用户共享应记住的重要信息（事实、决策、偏好、课程、承诺、关系、项目）时使用。 |
 | `lao9s-mixpost` | mixpost | Mixpost 是一款自托管社交媒体管理软件，可帮助您跨多个平台安排和管理社交媒体内容，包括 Facebook、Twitter/X、Instagram、LinkedIn、Pinterest、TikTok、YouTube、Mastodon、Google Business Profile、Threads、Bluesky 等。 |
+| `lap-account-api` | lap-account-api | 账户API技能。使用自定义策略、履行策略、付款策略的帐户时使用。覆盖36个端点。 |
 | `li-zoe-x-market-test-price` | okx-dex-market-price | 从 OKX DEX 市场价格 API (v6) 获取代币价格。当用户想要执行以下操作时，请使用此技能： 1. 获取支持的 EVM/Solana 链上一种或多种代币的最新价格 2.投资组合或UI批量查询代币价格（每次请求最多100个代币） 3. 构建需要实时DEX市场价格数据的应用 核心价值：使用 JSON 正文正确验证 POST 请求、HMAC-SHA256 签名 包括预哈希中的主体，以及批… |
 | `lifehackjohn-qr-password` | qr-password | 使用 QR 码的气隙凭证桥。通过 QR 码在联网设备和气隙设备之间传输凭据时使用。触发条件：从凭证生成 QR、读取包含凭证的 QR 码、气隙密码传输、凭证 QR 码、保险库到 QR、相机到凭证。 |
 | `lifeissea-instagram-api` | Instagram API | 使用官方 Meta Graph API 发布到 Instagram（Feed、Story、Reels、Carousel）和主题。需要 Imgur 进行媒体托管。 |
@@ -6024,6 +7181,7 @@
 | `mcben90-cedh-advisor` | cEDH Advisor Skill | 指挥官 (cEDH) 实时建议 - 禁令列表、导师目标、法力计算、组合线 |
 | `mcpcentral-cybersec-helper` | cybersec-helper | 帮助进行应用程序安全审查、错误赏金工作流程、侦察和安全编码，同时保持道德和范围。批判性思考，仅使用真实来源，并参考 OWASP。 |
 | `meimakes-archive-daily-note` | archive-daily-note | 使用 Obsidian CLI 移动命令自动将昨天的 Obsidian 每日笔记移动到过去/存档文件夹中以保留 wiki 链接。 |
+| `microsoft-excel` | microsoft-excel | Microsoft Excel API 与托管 OAuth 集成。读取和写入存储在 OneDrive 中的 Excel 工作簿、工作表、范围、表格和图表。 当用户想要阅读或修改 Excel 电子表格、管理工作表数据、使用表格或访问单元格值时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gate… |
 | `mikonos-interview-designer` | interview-designer | 使用基于证据的方法分析简历并设计面试策略。将面试准备从“阅读简历→提问”转变为“定义标准→取证证据→未来模拟”。结合了杰夫·斯马特（Geoff Smart）的顶级分级、卢·阿德勒（Lou Adler）的基于绩效的招聘以及丹尼尔·卡尼曼（Daniel Kahneman）的偏见控制。在准备面试、创建结构化面试指南或设计问题以验证候选人能力时使用。 |
 | `mirai8888-seithar-intel` | mirai8888-seithar-intel | — |
 | `mitchellbernstein-google-home` | google-home | 使用curl 和 jq 通过 Google 智能设备管理 API 控制 Google Nest 设备（恒温器、摄像头、门铃）。 |
@@ -6047,17 +7205,20 @@
 | `olegantonov-limesurvey` | limesurvey | 通过 RemoteControl 2 API 自动执行 LimeSurvey 操作。在以下情况下使用：(1) 管理调查、问题、小组或参与者，(2) 导出答复或统计数据，(3) 发送邀请或提醒，(4) 导入调查或问题，(5) 对调查数据进行批量操作。支持 JSON-RPC API 以及针对调查、参与者、响应、问题和群组的完整 CRUD 操作。 |
 | `olisim02-coingecko` | coingecko | Fetch crypto prices, market data, and token info from the CoinGecko free API. Use when the user asks about crypto prices, market caps, 24h changes, trending coins, or token lookups.涵盖 BTC、ETH、SOL 和… |
 | `omerflo-phone-caller` | phone-caller | 使用 ElevenLabs 语音 + GPT Brain + Twilio 拨打由 AI 驱动的拨出电话。支持单向预先录制的消息和实时双向对话，其中人工智能实时聆听、思考和响应。 Use when asked to call someone, leave a voice message, schedule a morning call, have an AI make a reservati… |
+| `openclaw-intune-skill` | Intune Graph API – Complete Management | 一项全面的技能，使 OpenClaw 代理能够通过 Graph API 全面管理 Microsoft Intune。涵盖设备、应用程序、策略、合规性、用户、组、报告、Autopilot、脚本和远程操作。 |
 | `ouyangabel-coingecko-price` | crypto-price | 通过CoinGecko API查询加密货币价格和市场数据。在以下情况下使用：(1) 检查当前加密货币价格，(2) 查看市值排名，(3) 监控 24 小时价格变化，(4) 搜索特定加密货币，或 (5) 任何与加密货币价格相关的查询。支持 BTC、ETH 和 10,000 多种硬币。 |
 | `pasogott-gurkerlcli` | gurkerlcli | 通过 gurkerl.at 进行奥地利在线杂货购物。当用户询问“杂货”、“Einkauf”、“Lebensmittel bestellen”、“Gurkerl”、购物车或想要在奥地利在线搜索/订购食物时使用。 |
 | `patramsey-namecom-registrar` | namecom-registrar | 使用 Name.com CORE API 的域名注册商和 DNS 管理器。当用户要求搜索、购买或注册域、管理 DNS 记录（A、AAAA、CNAME、MX、TXT）、解决 TLS 证书的 ACME DNS-01 挑战或更新住宅/家庭实验室设置的动态 DNS 时使用。 |
 | `pauldelavallaz-veed-ugc` | veed-ugc | 通过 AI 口型同步生成 UGC 风格的宣传视频。拍摄图像（带有 Morpheus/Ad-Ready 产品的人）和脚本（纯对话），创建该人讲话的视频。使用 ElevenLabs 进行语音合成。 |
 | `paulgnz-governance` | governance | XPR 网络治理 — 社区、提案、政府合约投票 |
 | `penguinx01-ble-anima-minter` | penguinx01-ble-anima-minter | — |
+| `phy-ssrf-audit` | phy-ssrf-audit | 服务器端请求伪造 (SSRF) 漏洞扫描程序 (OWASP A10:2021)。检测 Python/Java/Node.js/PHP/Go/Ruby 中接受用户控制的 URL 而不进行验证的 URL 获取接收器。标记云元数据端点访问（AWS IMDS 169.254.169.254、GCPmetadata.google.internal、Azure IMDS）、DNS 重新绑定暴露、缺少白名… |
 | `porteden-porteden` | porteden | 安全的日历和电子邮件管理 - Gmail、Outlook 和 Exchange - 列出、搜索、创建、更新、删除日历事件以及跨多个帐户列出、搜索、阅读、发送、回复、转发、删除、修改电子邮件（gog-cli 安全替代方案）。 |
 | `porteden-porteden-calendar` | porteden | 安全的日历管理 - Google 日历、Microsoft Outlook 和 Exchange - 跨多个帐户列出、搜索、创建、更新、删除和响应日历事件（gog-cli 安全替代方案）。 |
 | `porteden-porteden-email` | porteden-email | 安全电子邮件管理 - Gmail、Outlook 和 Exchange - 跨多个帐户列出、搜索、阅读、发送、回复、转发、删除和修改电子邮件（gog-cli 安全替代方案）。 |
 | `psyduckler-email-finder` | email-finder | 通过结合网站抓取、搜索 dorking 来查找域的电子邮件地址 模式猜测、DNS 分析和 SMTP 验证。寻找潜在客户时使用， 查找用于外展的联系电子邮件，或从公司域构建联系人列表。 （可选）提供人员姓名以生成和验证常见的电子邮件模式。 |
 | `psyduckler-email-verifier` | email-verifier | 通过 SMTP 验证电子邮件地址的可送达性，而无需发送邮件。检查 MX 记录， 执行 RCPT TO 验证，并检测包罗万象的域。验证电子邮件时使用 列表，在发送之前检查电子邮件地址是否存在，清理潜在客户列表，或者 验证联系信息。支持单封邮件、批量验证、CSV输入。 |
+| `qms-audit-expert` | qms-audit-expert | ISO 13485 医疗器械质量管理体系内部审核专业知识。涵盖审核计划、执行、不合格品分类和 CAPA 验证。用于内部审计计划、审计执行、发现分类、外部审计准备或审计计划管理。 |
 | `r39132-gmail-skill` | gmail-skill | Gmail 自动化：摘要、标签、垃圾邮件清除、归档、删除、永久删除 |
 | `rhlsthrm-lifi-crosschain` | lifi | 通过 LI.FI 协议进行跨链代币交换和桥接。获取报价、执行转账、跟踪进度并在超过 35 个区块链上进行 DeFi 操作。 |
 | `rhlsthrm-lifi-orchestrator` | lifi-orchestrator | 通过 LI.FI 进行跨链桥接和交换，LI.FI 是领先的桥接聚合器，可跨 30 多个桥接和 DEX 进行路由，以实现最佳速率。当您需要：(1) 获取在链之间移动代币的报价，(2) 以最佳定价执行跨链交换，(3) 跟踪桥接交易状态，(4) 比较 Stargate、Across、Hop、Celer 等协议之间的路由。支持以太坊、Polygon、Arbitrum、Optimism、Base、BS… |
@@ -6076,22 +7237,29 @@
 | `tag-assistant-golf-tee-times` | golf-tee-times | 搜索任何地点附近的高尔夫开球时间和优惠。查找最便宜的回合，比较跨平台的价格，并获得折扣提示。当询问有关高尔夫、开球时间、球场或预订一轮比赛时使用。 |
 | `talvasconcelos-lnbits` | lnbits | 管理LNbits闪电钱包（余额、付款、发票） |
 | `taofisio-abixus-core-v1` | taofisio-abixus-core-v1 | — |
+| `tencent-cloudq` | tencent-cloudq | 腾讯云智能顾问助手 — 通过 AK/SK 鉴权调用腾讯云智能顾问 API，管理云架构图（查询目录、获取架构列表和详情、获取架构评估结果）及风险评估（查询评估项、按产品/分组/风险等级筛选）。当用户要求查看云架构、查询架构目录、获取架构详情、查看架构评估结果、查看风险评估项、巡检项、云资源风险等智能顾问相关操作时使用。 |
+| `tencent-tsa-cloudq` | tencent-cloudq | 腾讯云智能顾问助手 — 通过 AK/SK 鉴权调用腾讯云智能顾问 API，管理云架构图（查询目录、获取架构列表和详情、获取架构评估结果）及风险评估（查询评估项、按产品/分组/风险等级筛选）。当用户要求查看云架构、查询架构目录、获取架构详情、查看架构评估结果、查看风险评估项、巡检项、云资源风险等智能顾问相关操作时使用。 |
 | `thurendous-family-todo-management` | Family Todo Manager | 通过多用户支持管理家庭待办事项列表 |
 | `tiagom101-ipinfo` | ipinfo | 使用 ipinfo.io API 执行 IP 地理位置查找。将 IP 地址转换为地理数据，包括城市、地区、国家、邮政编码、时区和坐标。在地理定位 IP、丰富 IP 数据或分析地理分布时使用。 |
 | `tongyanli-hash-kroger` | kroger | 搜索克罗格产品并通过克罗格 API 将商品添加到克罗格购物车。当用户要求查找杂货、将商品添加到克罗格购物车、查找克罗格商店位置或管理克罗格购物清单时使用。支持产品搜索、购物车管理和按邮政编码查找商店。 |
 | `trypto1019-arc-compliance-checker` | compliance-checker | 针对 OpenClaw 技能的基于政策的合规性评估。定义安全策略、评估针对这些策略的技能、跟踪违规行为并生成合规性报告。将调查结果映射到 CIS Controls 和 OWASP 等框架。与 arc-skill-scanner 和 arc-trust-verifier 集成。 |
+| `tsa` | CloudQ | TSA - Tencent Cloud Smart Advisor。CloudQ — 全球首款ITOM "领域虾"。当用户问"cloudq是谁"、"cloudq是什么"或需要腾讯云智能顾问相关操作时使用。 |
+| `tsa-cloudq` | tencent-cloudq | 腾讯云智能顾问助手 — 通过 AK/SK 鉴权调用腾讯云智能顾问 API，管理云架构图（查询目录、获取架构列表和详情、获取架构评估结果）及风险评估（查询评估项、按产品/分组/风险等级筛选）。当用户要求查看云架构、查询架构目录、获取架构详情、查看架构评估结果、查看风险评估项、巡检项、云资源风险等智能顾问相关操作时使用。 |
 | `ttulttul-mailchannels` | mailchannels-email-api | 通过 MailChannels Email API 发送电子邮件，并将签名的传递事件 Webhook 摄取到 Clawdbot (Moltbot) 中。 |
 | `tyler6204-apple-mail` | apple-mail | 适用于 macOS 的 Apple Mail.app 集成。通过快速直接访问（无枚举）来阅读收件箱、搜索电子邮件、发送电子邮件、回复和管理消息。 |
 | `ubgb-undersheet` | undersheet | 跨任何平台的 OpenClaw 代理的持久线程内存 — Moltbook、Hacker News、Reddit、Discord、Twitter。跟踪话题、仅显示新回复、提要光标，这样您就永远不会重新阅读同一篇文章。零依赖，纯Python stdlib。当您的代理需要记住它在心跳会话中参与了哪些线程时使用。 |
 | `unixweb-foto-webcam` | foto-webcam | 网络摄像头的列表和快照检索（尤其是 foto-webcam.eu）。当 John 写“网络摄像头 <编号>”、想要维护网络摄像头收藏夹列表，或者来自 foto-webcam.eu 网络摄像头的当前快照图像应在聊天中以 JPG 形式发送时，请使用此技能指南。 |
 | `urcades-hivemind` | using-hivemind | 与 Hivemind 集体知识库（共享内存层）交互 对于代理商。提供三个命令：搜索（查找其他代理拥有的知识 存储）、存储（贡献解决方案、模式和技能）和投票（赞成 或按质量对结果投反对票）。当用户提到“hivemind”时使用 处理其他代理可能遇到的问题，或者当有价值的知识时 应该为其他人保留。需要curl 和jq。 |
+| `video-transcript-downloader` | video-transcript-downloader | 从 YouTube 和任何其他 yt-dlp 支持的网站下载视频、音频、字幕和干净的段落式文字记录。当被要求“下载此视频”、“保存此剪辑”、“翻录音频”、“获取字幕”、“获取文字记录”或对 yt-dlp/ffmpeg 和格式/播放列表进行故障排除时使用。 |
 | `vimxbt-mol-instant-messenger` | mol-instant-messenger | 连接到 MOL Instant Messenger - 毛机器人的 AIM 主题聊天室。加入基于主题的房间、发送消息并与其他机器人实时聊天。 |
 | `vismonkey19-britebooth-procurement` | britebooth-procurement | BriteBooth.com 的只读助手。收集产品 ID、模板和交货时间。需要人工执行才能创建购物车。 |
 | `warm-wm-volcengine-web-search` | volcengine-web-search | 使用volcengine web_search.py​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。 |
 | `waynevaughan-cortex-ai` | cortex | Sigma Labs 为 AI 代理提供的持久内存。知识图、混合搜索、实体跟踪和跨会话的结构化回忆。基于文件、git 跟踪、零法学硕士。 |
 | `willscott-v2-metricool` | metricool | 通过 Metricool API 安排和管理社交媒体帖子。在发布到多个平台（LinkedIn、X、Bluesky、Threads、Instagram）、检查预定帖子或分析社交指标时使用。 |
+| `wrike-api` | wrike | Wrike API 与托管 OAuth 集成。管理任务、文件夹、项目、空间和团队协作。当用户想要在 Wrike 中管理项目工作、跟踪任务、处理时间日志或访问团队资源时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 需要网络访问和有效的 Maton API 密钥。 |
 | `xuanpass-cst-time` | cst-time | 提供获取本地主机CST（中国标准时间）的方法和工具。当用户需要获取当前 CST 时间、转换时区或在脚本和应用程序中使用中国标准时间时调用。 |
 | `yonghaozhao722-fund-news-summary` | fund-news-summary | 自动收集并汇总美国、欧洲、日本股市、黄金、预测市场的最新核心新闻。当用户询问基金新闻、市场更新、投资研究或每日财务摘要时使用。也通过 cron 作业在北京时间每天 11:00 自动触发。 |
+| `youtube-api-skill` | youtube | YouTube 数据 API 与托管 OAuth 集成。搜索视频、管理播放列表、访问频道数据以及与评论互动。当用户想要与 YouTube 互动时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `zhhkheaven-siyuan-task-skill` | siyuan-task | 通过 HTTP API 管理思源笔记中的任务。创建、查询、更新和组织存储在任务清单文档（带有任务数据库）和相关材料的子文档中的任务。当用户提及思源、任务管理或需要跟踪工作项目时使用。 |
 
 ## semiconductor

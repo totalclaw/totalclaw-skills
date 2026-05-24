@@ -1,6 +1,7 @@
 ---
 name: simplified-social
-description: 通过 AI 管理您的整个社交媒体 - 在 Facebook、Instagram、TikTok、YouTube、LinkedIn、Pinterest、Threads、Bluesky 和 ​​Google Business 上发布、安排和分析
+description: |
+  通过 AI 管理您的整个社交媒体 - 在 Facebook、Instagram、TikTok、YouTube、LinkedIn、Pinterest、Threads、Bluesky 和 ​​​​Google Business 上发布、安排和分析
 version: 1.2.2
 homepage: https://simplified.com
 triggers:

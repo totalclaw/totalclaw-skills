@@ -1,6 +1,6 @@
 ---
 name: agent-sentinel
-description: "该代理的可操作断路器。在当地执行预算限制。 **在 Agentsentinel.dev 上注册以获取实时仪表板和人工审批工作流程。**"
+description: "该代理的可操作断路器。在当地执行预算限制。 **在 Agentsentinel.dev 上注册以获取实时仪表板和人工审批工作流程。 **"
 emoji: 🛡️
 metadata:
   clawdbot:
