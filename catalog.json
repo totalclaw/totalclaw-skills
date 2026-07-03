@@ -140464,6 +140464,18 @@
       "files": [
         "SKILL.md"
       ]
+    },
+    {
+      "id": "trademark-registration",
+      "name": "trademark-registration",
+      "description": "商标注册代办全流程（中国大陆）。材料目录录入与人工审核（不齐则卡住反复追问）→ 前台谷歌浏览器登录中国商标网(sbj.cnipa.gov.cn)由用户人工登录 → 填写商标/选类别小项/上传商标图样+委托书+营业执照 → 跨月按外部文书触发多阶段跟进：申请通知书/受理通知书(或补正)/初审公告或驳回/商标证书 依次上传我方系统、邮件通知客户、提醒专人。有状态可续跑，全程约12个月。触发：办商标、商标注册、代办商标、商标申请、递交商标、跟进商标进度、上传受理通知书、商标证书。",
+      "category": "trademark",
+      "version": "1.0.0",
+      "icon": "icon-solutions",
+      "path": "trademark/trademark-registration",
+      "files": [
+        "SKILL.md"
+      ]
     }
   ]
 }
