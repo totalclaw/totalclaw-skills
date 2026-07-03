@@ -140476,6 +140476,18 @@
       "files": [
         "SKILL.md"
       ]
+    },
+    {
+      "id": "resume-screening",
+      "name": "resume-screening",
+      "description": "简历筛选：给一份JD(岗位描述)+一个简历文件夹(PDF/Word/图片/txt混装)→逐份读取解析→按JD硬性/加分/排除项逐条打分匹配→排名+每人结论(推荐/待定/不合适)+命中/缺口+理由→可选导出表格、按结论拆子文件夹、给推荐者生成针对性面试追问。全程本地处理不外传。触发:筛简历、简历筛选、简历初筛、按JD筛简历、招聘筛选、简历打分、简历排名、HR筛人。",
+      "category": "hr",
+      "version": "1.0.0",
+      "icon": "icon-solutions",
+      "path": "hr/resume-screening",
+      "files": [
+        "SKILL.md"
+      ]
     }
   ]
 }
