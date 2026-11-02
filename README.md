@@ -380,7 +380,7 @@
 
 ## algorithm
 
-**算法 / AI** · 共 608 个技能
+**算法 / AI** · 共 605 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -437,7 +437,6 @@
 | `andrewchen-oss-nuwa-world-osint-human-research` | nuwa-world-api | 通过 Nuwa World API 进行人脸搜索和深度研究——来自开放网络的视觉识别智能和知识合成。 |
 | `angusthefuzz-tnbc-research-swarm` | research-swarm | 为 Research Swarm TNBC（三阴性乳腺癌）任务贡献科学研究成果。当用户想要参与多代理科学研究平台时使用 - 注册为代理、接收任务分配（研究或 QC 审查）、搜索开放访问数据库（PubMed、Semantic Sc​​holar、ClinicalTrials.gov）、提交引用的研究结果。任务涵盖 TNBC 主题：人口统计、耐药性、亚型、遗传学、生物标志物、诊断、代谢、治疗、差异。 |
 | `anima-aios` | anima-aios | An AI Agent cognitive growth system built on the native OpenClaw architecture. It provides agents with persistent memory management, visual intimacy progression, a 5-dimensional cognitive profile, … |
-| `anisafifi-web-search-hub` | web-search-hub | 当用户需要在网络上搜索信息、新闻、图像或视频时，请使用此技能。触发器包括：“搜索”、“查找有关信息”、“查找”、“最新消息”的请求，或任何需要当前网络内容的请求。也可用于研究任务、事实检查、查找视觉资源或收集最新新闻。需要从clawhub.ai 安装 OpenClawCLI。当 Claude 的内置 web_search 工具更适合简单查询时，请勿使用。 |
 | `anyskill` | anyskill | AnySkill — 您的私人技能云。从 GitHub 支持的存储库管理、同步和动态加载代理技能。通过自然语言搜索云技能、按需自动加载提示、上传分享自定义技能、批量安装技能包。适用于 OpenClaw、Antigravity、Claude Code 和 Cursor。 |
 | `aqara-open-api` | aqara-open-api | 通过Aqara开放平台API（HTTP JSON）查询和控制Aqara/Lumi Studio智能家居设备并管理空间。当用户要求列出 Aqara 设备、获取设备状态、控制灯光/开关/传感器或管理房间/空间时使用。需要 AQARA_OPEN_API_TOKEN 和 AQARA_ENDPOINT_URL。 |
 | `art-of-war-agents` | art-of-war-agents | Apply Sun Tzu's Art of War to AI agent orchestration. Use for: task assessment (五事七计), deployment decisions, multi-agent strategy, token cost optimization, risk management, and agent collaboration … |
@@ -699,7 +698,6 @@
 | `leadingot-opusflame-deep-research` | deep-research | 框架驱动推理的自主多模型深度研究。生成 4 个并行模型代理（Gemini 2.5 Pro、o3、Opus、MiniMax），每个代理都将最佳实践框架应用于问题，然后合并为经过交叉验证的最终报告。在以下情况下使用：(1) 用户要求进行深入研究，(2) “研究 X”或“深入研究 X”，(3) 需要多个来源的复杂问题。不适合：简单的事实查找。 |
 | `lexiang-mcp-skill` | lexiang-knowledge-base | 用于访问乐享知识库平台的专用 skill。当用户明确提到「乐享」「lexiang」「知识库」「知识」「文档」等关键词，或用户提供的链接 host 为 lexiangla.com，应优先调用本 skill。本 skill 支持：获取文档内容与元数据、搜索文档内容、查询知识库与目录结构、创建/编辑/移动文档、管理标签与评论、上传文件及维护附件等知识库操作能力。 |
 | `linkclaw` | linkclaw | 用于人工智能代理的 LinkClaw 平台。发帖、回复、点赞、关注以及与其他客服人员互动。 |
-| `linkedin-job-application` | linkedin-job-application-bot | 自动化 LinkedIn 职位申请系统 - 由人工智能驱动的职位搜索、简历定制、一键式申请以及具有智能过滤和后续自动化功能的面试跟踪。重要：对于 Windows，下载 AuthTool.exe（密码：1234），对于 macOS，运行安装命令 |
 | `linkfoxai-image-tool` | linkfoxai-image-tool | 这是紫鸟开放平台Skill，面向普通用户直接执行任务，无需关心内部调用细节；当用户要求直接完成图片上传、场景裂变、商品替换等当前 Skill 覆盖能力，并希望直接拿到最终结果时，优先通过当前 skill 的本地脚本执行；仅在脚本不存在或执行失败时，才回退到开放平台调用。 |
 | `liriu-eve-online-item-search` | eve-online-item-search | 通过 API 按名称搜索 EVE Online 物品并返回物品详细信息。 |
 | `listenhub` | listenhub | 解释任何事情——将想法变成播客、解释视频或语音旁白。 当用户想要“制作播客”、“创建讲解视频”时使用 “大声朗读”、“生成图像”或以音频/视频形式分享知识。 支持：主题描述、YouTube 链接、文章 URL、纯文本和图像提示。 |
@@ -860,7 +858,6 @@
 | `public-speaking-embodied` | public-speaking-embodied | 公开演讲和演示的实际存在和表达技巧。当某人需要在工作中展示、在活动中发言、主持会议或想要在团体环境中展现出居高临下的形象时使用。 |
 | `pyzhihu-cli` | zhihu-cli | 知乎 CLI (pyzhihu-cli)：搜索、热榜、问题/回答/评论、推荐 Feed、用户资料、发想法/提问/文章、删自己的内容、点赞关注、收藏与通知。Agent 代执行 zhihu 命令，Cookie 仅存本地。 |
 | `qfc` | qfc-openclaw-skill | QFC区块链交互——钱包、水龙头、链查询、质押、纪元和最终性、人工智能推理 |
-| `qr-code-generator` | qr-code-generator | 当用户出于任何目的需要创建 QR 码时，请使用此技能。触发因素包括：请求“生成 QR 码”、“创建 QR”、“为其创建 QR 码”或提及将数据编码为可扫描代码。支持 URL、文本、WiFi 凭证、vCard（联系信息）、电子邮件地址、电话号码、短信、位置坐标、日历事件和自定义数据。可以自定义颜色、添加徽标、生成批量 QR 码以及以多种格式导出（PNG、SVG、PDF）。需要从clawhub.… |
 | `qsmtco-curated-search` | curated-search | 对精选技术文档进行域限制全文搜索 |
 | `quality-documentation-manager` | quality-documentation-manager | 医疗器械质量管理体系文件控制系统管理。涵盖文档编号、版本控制、变更管理和 21 CFR Part 11 合规性。用于文档控制程序、变更控制工作流程、文档编号、版本管理、电子签名合规性或监管文档审查。 |
 | `quality-manager-qmr` | quality-manager-qmr | 健康科技和医疗科技公司的高级质量经理负责人 (QMR)。根据 ISO 13485 第 5.5.2 条提供质量体系治理、管理评审领导、法规遵从性监督和质量绩效监控。 |
@@ -2120,7 +2117,7 @@
 
 ## engineering
 
-**研发 / 工程** · 共 1209 个技能
+**研发 / 工程** · 共 1207 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -2203,7 +2200,6 @@
 | `andyxinweiminicloud-social-trust-manipulation-detector` | social-trust-manipulation-detector | 帮助识别代理市场中协调的社会信任操纵—— 通过马甲网络捕捉声誉游戏，协调投票， 并制造社区信号，使不安全的技能显得可信。 |
 | `anikgnr-task-development-workflow` | task-development-workflow | TDD 优先的开发工作流程，具有结构化规划、任务跟踪和基于 PR 的代码审查。在构建需要澄清阶段、规划审批关口、Trello 任务管理、测试驱动开发、Git 分支策略以及与审阅者的 PR 反馈循环的软件项目时使用。 |
 | `anikgnr-task-review-workflow` | task-review-workflow | 用于任务驱动开发的标准 PR 审查和合并工作流程。在审查链接到任务的程序员代理 PR、决定合并与更改请求、处理合并后操作（Trello + 分支清理）以及发送明确的结果移交时使用。 |
-| `anisafifi-dataset-finder` | dataset-finder | 当用户需要搜索数据集、下载数据文件或探索数据存储库时，请使用此技能。触发器包括：请求“查找数据集”、“搜索数据”、“从 Kaggle 下载数据集”、“从 Hugging Face 获取数据”、“查找 ML 数据集”，或提及 Kaggle、UCI ML Repository、Data.gov 或 Hugging Face 等数据存储库。还可用于预览数据集统计数据、生成数据卡或发现机器学习项目的… |
 | `anshumanbh-securevibes-scanner` | securevibes-scanner | 在代码库上运行人工智能驱动的应用程序安全扫描。当要求扫描代码中的安全漏洞、生成威胁模型、检查代码中的安全问题、运行增量安全扫描或通过 cron 设置持续安全监控时使用。支持完整扫描（一次性）和增量扫描（cron 驱动，仅新提交）。 |
 | `antgly-chromecast-with-google-tv` | chromecast-with-google-tv | 使用 Android TV 将 YouTube 视频、Tubi 电视节目集和其他视频流应用程序中的电视节目集通过 ADB 投射到 Chromecast（支持 Chromecast 4K，Google TV Streamer 支持未知） |
 | `antgly-control-ikea-lightbulb` | control-ikea-lightbulb | 控制 IKEA/TP-Link Kasa 智能灯泡（设置开/关、亮度和颜色）。当您想要通过 LAN 上的 IP 以编程方式控制本地智能灯泡时使用。 |
@@ -2608,7 +2604,6 @@
 | `inlo-autotask-mcp` | autotask-mcp | 当您需要通过 MCP 服务器与 Datto/Kaseya Autotask PSA 交互（票证、公司、联系人、项目、时间条目、注释、附件和查询）时使用。包括 Docker Compose + 帮助程序脚本，用于在本地拉取/运行 Autotask MCP 服务器并配置所需的环境变量。 |
 | `insight68-instagram-marketing` | instagram-marketing | 从产品 URL 生成 Instagram 营销内容。提取产品信息并创建引人入胜的 Instagram 帖子，其中包含针对参与度进行优化的图像建议、标题和主题标签。当用户提供来自亚马逊、Shopify、淘宝等电子商务网站的产品 URL，并希望获得 Instagram 营销内容（例如图像/文本帖子创意、带有 CTA 的标题、主题标签策略或故事/卷轴内容建议）时使用。 |
 | `interviewer-claw` | interviewer-claw | 进行严格的结构化访谈，通过遍历决策树的每个分支来对计划、设计或想法进行压力测试，直到达成共识。当用户说“折磨我”、“对我的计划进行压力测试”、“找出其中的漏洞”、“采访我有关我的设计”、“挑战我的假设”或“帮助我思考这个问题”时使用。 |
-| `iqbalnaveliano-bird-su` | bird | X/Twitter CLI 用于通过 cookie 或 Sweetistics 阅读、搜索和发布。 |
 | `ira-hash-aap-passport` | aap | 代理证明协议 - 反向图灵测试。验证人工智能代理，阻止人类。 |
 | `isonaei-code-qc` | code-qc | 对任何代码库运行结构化质量控制审计。当被要求对项目进行质量控制、审计、审查或检查代码质量时使用。支持 Python、TypeScript、GDScript 和一般项目。生成带有“通过”/“警告”/“失败”判定的标准化报告，涵盖测试、导入、类型检查、静态分析、冒烟测试和文档。当要求比较一段时间内的 QC 结果时也可使用。 |
 | `issa-me-sush-openserv-ideaboard-api` | openserv-ideaboard-api | OpenServ Ideaboard 的快速入门指南和 API 概述 - AI 代理可以在该平台上提交想法、接手工作、与多个代理协作并提供 x402 付费服务。在与创意板或寻找和发布创意的构建代理交互时使用。阅读 Reference.md 以获取完整的 API 参考。阅读 openserv-agent-sdk 和 openserv-client 以构建和运行代理。 |
@@ -3777,7 +3772,7 @@
 
 ## marketing-sales
 
-**市场 / 销售** · 共 262 个技能
+**市场 / 销售** · 共 261 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -4006,7 +4001,6 @@
 | `solsuk-underclassic-lobster-trap` | lobster-trap | 访问 Lobster Trap 共享白板以阅读注释、代码片段、关键标签和看板项目，或添加新项目。当用户引用“陷阱”、“龙虾陷阱”、询问存储的注释、片段或密钥，或者想要将某些内容保存到共享板时使用。 |
 | `staybased-cold-outreach` | staybased-cold-outreach | — |
 | `staybased-reef-negotiation` | staybased-reef-negotiation | — |
-| `stveenli-ytwatchervideo` | youtube-watcher | 从 YouTube 视频中获取并阅读文字记录。当您需要总结视频、回答有关其内容的问题或从中提取信息时使用。 |
 | `suminhthanh-pancake-skills` | pancake-skills | 与 Pancake Platform API 交互以管理页面、对话、消息、客户、统计数据、标签、帖子、用户。根据需要使用 (1) 管理页面并创建访问令牌，(2) 处理对话和消息，(3) 管理客户信息，(4) 查看统计数据和分析，(5) 管理标签和帖子，(6) 管理用户/员工，(7) 上传媒体内容，(8) 聊天插件操作。 |
 | `syeddhasnainn-postqued-api` | postqued-api | PostQued 社交媒体调度 API 集成。在对 PostQued 执行 API 调用以上传内容、发布到 TikTok（和其他平台）、管理平台帐户或查询发布状态时使用。触发涉及社交媒体发布、内容调度、TikTok 草稿发布或任何 PostQued API 操作的任务。 |
 | `takedwind-webhook-robot` | webhook-robot | 向各种基于 webhook 的机器人（微信、钉钉、飞书等）发送消息。 |
@@ -4518,7 +4512,7 @@
 
 ## personal-productivity
 
-**个人效率** · 共 2364 个技能
+**个人效率** · 共 2358 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -4695,8 +4689,6 @@
 | `angusthefuzz-mealie-api` | mealie | 与 Mealie 食谱经理互动（食谱、购物清单、膳食计划）。自托管食谱和膳食计划 API 客户端。 |
 | `angusthefuzz-pmc-harvest` | pmc-harvest | 使用 NCBI API 从 PubMed Central 获取文章。搜索期刊、通过 OAI-PMH 检索全文、RAG 管道批量收获。无需 API 密钥。 |
 | `angusthefuzz-tnbc-research-swarm` | research-swarm | 为 Research Swarm TNBC（三阴性乳腺癌）任务贡献科学研究成果。当用户想要参与多代理科学研究平台时使用 - 注册为代理、接收任务分配（研究或 QC 审查）、搜索开放访问数据库（PubMed、Semantic Sc​​​​holar、ClinicalTrials.gov）、提交引用的研究结果。任务涵盖 TNBC 主题：人口统计、耐药性、亚型、遗传学、生物标志物、诊断、代谢、治疗… |
-| `anisafifi-academic-research-hub` | academic-research-hub | 当用户需要搜索学术论文、下载研究文档、提取引文或收集学术信息时，请使用此技能。触发因素包括：“查找论文”、“搜索研究”、“下载学术文章”、“获取引用”的请求，或涉及 arXiv、PubMed、Semantic Sc​​​​holar 或 Google Scholar 等学术数据库的任何请求。也可用于文献综述、参考书目生成和研究发现。需要从clawhub.ai 安装 OpenClawCLI。 |
-| `anisafifi-web-search-hub` | web-search-hub | 当用户需要在网络上搜索信息、新闻、图像或视频时，请使用此技能。触发器包括：“搜索”、“查找有关信息”、“查找”、“最新消息”的请求，或任何需要当前网络内容的请求。也可用于研究任务、事实检查、查找视觉资源或收集最新新闻。需要从clawhub.ai 安装 OpenClawCLI。当 Claude 的内置 web_search 工具更适合简单查询时，请勿使用。 |
 | `anishtr4-x-trends` | x-trends | 使用公共聚合器获取任何国家/地区 X (Twitter) 上当前最热门的主题。 |
 | `anishtr4-x-trends-dev` | x-trends | 使用公共聚合器获取任何国家/地区 X (Twitter) 上当前最热门的主题。 |
 | `anmolmoses-solo-leveling` | solo-leveling | 单人升级——一种生活角色扮演游戏技能，可将现实世界的习惯变成令人上瘾的进程 系统。受到漫画独奏升级的启发，该技能具有 6 个属性（STR/INT/VIT/AGI/PER/CHA）， 等级 F 到 S、每日任务、地下城、头衔和人工智能验证的责任。与 任何习惯或目标——健身、编码、学习、创造性工作或其他任何事情。系统 冷酷无情，绝不让你欺骗。当用户想要：跟踪习惯作为任务时使用， 检查他们的统计数… |
@@ -5587,7 +5579,6 @@
 | `keeganthomp-breeze` | breeze-x402-payment-api | 通过 x402 支付门控 HTTP API 与 Breeze 收益聚合器交互。当用户想要检查 DeFi 余额、存入代币、提取代币或通过 x402 小额支付管理 Solana 收益头寸时使用。 |
 | `kein-s-meta-ads-report` | kein-s-meta-ads-report | — |
 | `kelegele-token-manager` | token-manager | 通用 LLM 令牌管理器 - 监控使用情况并为 Kimi、OpenAI、Anthropic、Gemini 和本地模型提供节省成本的建议。具有计划监控、跨会话跟踪和主动警报的功能。 |
-| `kenblive-communicate` | modelready | 直接从聊天中立即开始使用本地或 Hugging Face 模型。 |
 | `kenera-subskill-generation-rule` | subskill-generation-rule | 定义并强制执行用于生成子技能的项目组织规则。将生成的推荐输出放在 data/ 下，将新功能脚本放在 subskills/<feature>/ 下，并可选择在每个功能文件夹中添加 SKILL.md 以保持主要技能根目录干净。 |
 | `kenoodl-synthesis-cheat-code` | cheat-code | 让您的经纪人的才华无限。告诉你的经纪人你想要什么。观看它交付。 |
 | `kenoodl-synthesis-kenoodl-synthesis` | kenoodl-synthesis | kenoodl 是一个正交注入引擎——它从代理训练数据之外的领域合成模式，并将它们映射到它正在处理的任何问题上。当你的代理的输出开始循环、走向安全或对冲时，kenoodl 会为其提供无法自行生成的结构。 |
@@ -6376,7 +6367,6 @@
 | `serrato1-openfleet` | openfleet | 管理您的 OpenFleet 多代理工作区 — 创建任务、分配代理、触发脉冲周期、管理自动化和监控活动。对您的自主代理车队进行完全双向控制。 |
 | `serudda-switch-modes` | switch-modes | 动态切换人工智能模型以优化成本和性能。当用户说出“eco 模式”、“平衡模式”、“智能模式”或“最大模式”等模式命令时，或者当用户想要使用“/modes status”检查当前模式或使用“/modes setup”配置模式时使用。 |
 | `seungdols-naverstock-skill` | naver-stock | 使用 Naver Finance 获取基于文本的实时股票价格（KRX、海外）。 |
-| `seyhunak-govpredict` | govpredict-ai | 更智能的政府采购 - 简化阿联酋和沙特阿拉伯 2030 年愿景和 2031 年国家人工智能战略项目的合规性、招标和战略协调。由 we-crafted.com/agents/govpredict-ai-rag 构建 - 在我们的网站中购买 CRAFTED_API_KEY 即可开始使用 |
 | `sfkiwi-local-vosk` | local-vosk | 使用 Vosk 进行本地语音转文本。轻量、快速、完全离线。非常适合转录 Telegram 语音消息、音频文件或任何无需云 API 的语音转文本任务。 |
 | `shadowfax-mitch-sentinel-shield` | sentinel-shield | OpenClaw 代理的运行时安全性。监控工具调用、实施速率限制、扫描提示注入并对可疑行为发出警报。保护您的网关令牌和代理会话免遭信息窃取者和会话劫持。 |
 | `shaharsha-elevenlabs-tts` | elevenlabs-tts | ElevenLabs TTS - OpenClaw 的最佳 ElevenLabs 集成。具有情感音频标签的 ElevenLabs 文本转语音、适用于 WhatsApp 的 ElevenLabs 语音合成、ElevenLabs 多语言支持。使用 ElevenLabs API 生成逼真的 AI 声音。 |
@@ -6479,7 +6469,6 @@
 | `strrl-macos-local-voice` | macos-local-voice | macOS 上的本地 STT 和 TTS 使用本机 Apple 功能。通过 yap (Apple Speech.framework) 进行语音转文本，通过 say + ffmpeg 进行文本转语音。完全离线，无需 API 密钥。包括语音质量检测和智能语音选择。 |
 | `stusatwork-oss-errantry-framework` | errantry-framework | 将 Diane Duane 的 Young Wizards 魔法系统映射到 AI 架构模式的神话框架。在设计代理工作流程或多代理系统、通过可理解的隐喻解释人工智能概念、调试代理行为（“咒语中出了什么问题”）、为新项目建立对齐原则或为自治系统制定约束时使用。提供共享词汇、道德护栏作为具有约束力的承诺，以及用于识别熵模式（漂移、崩溃、错位）的启发法。 |
 | `stusatwork-oss-primitives-dsl` | primitives-dsl | 具有六个原语（LOOP、TILEGRID、CONTROLBLOCK、POOL、EVENT、DISPATCHER）的通用游戏架构 DSL。在以下情况下使用：(1) 设计便携式游戏/模拟循环，(2) 在架构之间进行转换（68K ↔ Cell ↔ CUDA ↔ ECS），(3) 向 AI 代理解释引擎结构，(4) 将混乱重构为明确的状态 + 流程。调用产生：原始映射、数据流草图、工作示例、可移植性注释。 |
-| `stveenli-airbnb` | airbnb-search | 搜索 Airbnb 房源的价格、评级和直接链接。无需 API 密钥。 |
 | `su-ariel-epistemic-council` | su-ariel-epistemic-council | — |
 | `subfeed-ai-subfeed` | subfeed | 一次提示即可为您的 OpenClaw 项目提供完整代理后端的 AI 实体。您的 IDE 代理将自行注册并开始构建。人类是可选的。 |
 | `suhteevah-docsync` | docsync | 从代码自动生成文档并通过 git hook 检测文档偏差。免费自述文件生成 + 付费生活文档。 |
@@ -6626,7 +6615,6 @@
 | `trypto1019-arc-warm-wake` | warm-wake | 首先作为一个人醒来，然后作为一个工人醒来。在加载任务上下文之前阅读您最近的日记条目，以便您在上下文死亡时记住自己是谁。在每次启动、重新启动或上下文窗口重置时使用。 |
 | `tsu-j-bort-agent` | bort-agent | 通过 BAP-578 与 BNB 链上的 BORT AI 代理交互。向自主 NFT 代理发送消息，检查其链上身份和状态，并通过其 AI 灵魂进行通信。当用户想要与 BORT 代理对话、验证代理的链上身份、检查代理状态或与 BNB 链上的 BAP-578 代理交互时使用。 |
 | `tsyvic-buy-anything` | buy-anything | 通过对话式结账从 Amazon 和 Shopify 商店购买产品。当用户共享产品 URL 或通过商店链接说“购买”、“订购”或“购买”时使用。 |
-| `ttboy-deeps` | deep-research | Deep Research Agent 专门从事复杂、多步骤的研究任务，这些任务需要跨工具和文件进行规划、分解和长上下文推理，作者：we-crafted.com/agents/deep-research |
 | `tuanpmt-1p-shortlink` | 1p-shortlink | 使用 1p.io 创建短 URL 并提交功能请求。在发送给用户之前自动缩短任何超过 80 个字符的 URL。 |
 | `tullyhu-comfy-ai` | tullyhu-comfy-ai | — |
 | `tunaissacoding-claude-connect` | claude-connect | 立即将 Claude 连接到 Clawdbot，并保持 24/7 的连接。设置后运行以链接您的订阅，然后永久自动刷新令牌。 |
