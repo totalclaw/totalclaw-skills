@@ -102,7 +102,6 @@
 | `ericlakich-ziptax` | ziptax-sales-tax | 使用 ZipTax API 查找美国销售税率。当用户询问销售税率时使用， 美国地址/邮政编码/坐标、运费或服务应税性的税务计算， 司法管辖区级别的税收明细、使用税与销售税或需要整合销售税 数据到应用程序中。还处理帐户使用指标和产品应税代码 (TIC)。 支持 12,000 多个司法管辖区的地址级（门级）、纬度/经度和邮政编码查找。 |
 | `erpclaw` | erpclaw | AI原生ERP系统。完整的会计、发票、库存、采购、 税务、账单、人力资源、薪资、高级会计（ASC 606/842、公司间、合并）、 和财务报告在一次安装中。跨 14 个域的 365 多项操作。 通过 GitHub 托管的模块进行模块化扩展。复式记账总账、不可变审计追踪、美国公认会计准则。 |
 | `gowtham1984-financial-reconciler` | finance-reconciler | 具有本地 SQLite 存储功能的隐私第一个人财务追踪器 |
-| `h4gen-bookkeeper` | autonomous-bookkeeper | 通过编排 gmail、deepread-ocr、stripe-api 和 xero 实现预会计自动化的元技能。当用户需要从电子邮件获取发票、结构化字段提取、付款验证以及在对账就绪状态下创建会计分录时使用。 |
 | `highlander89-sap-integration` | sap-integration | 适用于 ABAP、HANA、S/4HANA 环境的 SAP 系统集成、数据提取和自动化。使用 SAP 系统进行以下操作时使用：(1) 数据提取和报告、(2) RFC/BAPI 调用、(3) SAP API 集成、(4) ABAP 代码生成、(5) SAP 表分析、(6) 工作流自动化、(7) S/4HANA 迁移任务或任何 SAP 相关的开发和集成工作。 |
 | `hugosbl-freelance-toolkit-fr` | hugosbl-freelance-toolkit-fr | — |
 | `huo15-doc-template` | huo15-doc-template / 火一五文档模板 | 【版权：青岛火一五信息科技有限公司 账号：huo15】火一五文档技能（别名）。文档模板生成工具。用于生成公司正式文档（合同、报价单、功能说明书、发货单、PDA 单据、会议纪要等），包含公司信息、字体规范、页面设置等模板规则/PDF 文档时。**生成 Word 默认使用此技能**。触发场景：(1) 生成合同或报价单 (2) 创建 Word 文档模板 (3) 按公司规范排版文档 (4) 使用公文… |
@@ -163,7 +162,6 @@
 | `turfptax-udp-messenger` | udp-messenger | 当代理需要通过本地网络进行通信时使用 - “向代理发送消息”、“发现代理”、“检查消息”、“与其他代理协调”、“批准代理”、“代理状态”、“添加对等点”、“消息日志” |
 | `ussyalfaks-near-qr-skill` | near-qr-code | 生成 NEAR 地址和付款请求的二维码，并从图像中读取 NEAR 二维码。 |
 | `xenofex7-milkee` | milkee | 为瑞士企业完成 MILKEE 会计集成。管理项目、客户、时间跟踪、任务和产品。在以下情况下使用：(1) 使用启动/停止计时器跟踪计费时间，(2) 创建/管理项目和客户，(3) 记录工作条目及其说明，(4) 查看每日时间摘要。具有智能模糊项目匹配功能。 |
-| `zoho-inventory` | zoho-inventory | Zoho Inventory API 与托管 OAuth 集成。管理项目、销售订单、发票、采购订单、账单、联系人和发货。 当用户想要读取、创建、更新或删除 Zoho Inventory 中的库存项目、销售订单、发票、采购订单、账单或其他库存记录时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-g… |
 
 ## ai-ml
 
@@ -258,7 +256,6 @@
 | `joelnishanth-local-first-llm` | local-first-llm | 在回退到云 API 之前将 LLM 请求路由到本地模型（Ollama、LM Studio、llamafile）。在持久仪表板中跟踪代币节省和成本避免。在以下情况下使用：(1) 用户要求首先使用本地模型运行任务，(2) 用户希望降低云 API 成本或将请求保持私密，(3) 用户要求查看其代币节省或 LLM 路由仪表板，(4) 应自动决定本地与云路由的任何请求。 Supports Ollama,… |
 | `joeproai-pixel-lobster` | pixel-lobster | 像素艺术桌面龙虾与 OpenClaw TTS 语音进行口型同步。在以下情况下使用：(1) 用户想要为其 AI 代理提供视觉化身，(2) 用户想要在代理说话时显示动画的桌面覆盖层，(3) 用户要求设置或配置像素龙虾。指导用户安装、配置和启动捆绑的 Electron 应用程序。 |
 | `johnmcgucki-picqer-fulfillment` | johnmcgucki-picqer-fulfillment | — |
-| `jon-xo-kie-ai-skill` | kie-ai | 通过 kie.ai 统一 API 访问多个 AI 模型 - 图像生成（Nano Banana Pro、Flux、4o-image），成本比官方 API 低 30-80%。包括本地存储、Google Drive 上传、使用情况跟踪和任务恢复。 |
 | `jooey-callmac` | callmac | Remote voice control for Mac from mobile devices using commands like /callmac or /voice. Broadcast announcements, play alarms, tell stories, wake up kids - all tr​​iggered from Telegram/WhatsApp me… |
 | `josunlp-pi-health` | pi-health | 树莓派健康监测器。检查 CPU 温度、节流状态、电压水平、内存/磁盘使用情况、风扇 RPM、超频检测和电源问题。在任何 Raspberry Pi（Pi 3/4/5、arm64/armhf）上监控 Pi 运行状况、诊断热节流、检查欠压或验证系统稳定性时使用。 |
 | `josunlp-universal-notify` | universal-notify | 使用单个脚本通过多个渠道发送通知。支持 ntfy.sh（免费，无需注册）、Gotify（自托管）、通用 Webhooks、电子邮件 (SMTP/curl)、Telegram Bot API 和 Pushover。在发送警报、监控通知、部署通知或任何需要通过人员的首选渠道到达人员的事件时使用。具有优先级（低/正常/高/紧急）的统一接口。 |
@@ -475,7 +472,6 @@
 | `binance-derivatives-trading-portfolio-margin` | derivatives-trading-portfolio-margin | 使用币安 API 进行币安衍生品交易投资组合保证金请求。身份验证需要 API 密钥和密钥。支持测试网和主网。 |
 | `binance-official-spot` | spot | 使用币安 API 的币安 Spot 请求。身份验证需要 API 密钥和密钥。支持测试网和主网。 |
 | `binance-spot-skill` | spot | 使用币安 API 的币安 Spot 请求。身份验证需要 API 密钥和密钥。支持测试网和主网。 |
-| `bizcard` | bizcard | 名片扫描仪 + Google 通讯录管理器。自动检测名片图像， 通过 OCR (imageModel) 提取联系信息， 与用户确认，使用可配置的姓名格式和名片照片保存到 Google 通讯录。 触发因素：看起来像名片的图像，或关键字“명함”、“bizcard”、“연락처 저장”。 设置：/bizcard 配置 |
 | `blockchainhb-launchfast-full-research-loop` | launchfast-full-research-loop | 使用 LaunchFast MCP 完成亚马逊 FBA 产品研究管道。 进行产品研究、IP 检查、供应商采购和 PPC 关键词研究 按顺序，然后将所有内容编译成干净的可下载 HTML 报告。 使用此技能可以： - “对[关键字]进行全面研究” - “研究有关[产品]的一切” - “给我一份完整的FBA机会报告” -“在[关键字]上运行完整循环” 要求： - mcp__launchfast__… |
 | `blockchainhb-launchfast-ppc-research` | launchfast-ppc-research | 使用 LaunchFast MCP 进行 Amazon PPC 关键字研究。分析多达 15 个 立即竞争对手 ASIN，提取排名关键字、按匹配类型细分， 并生成准备上传的亚马逊赞助商品批量操作 CSV。 使用此技能可以： -“[ASIN] 的 PPC 研究” - “查找我的亚马逊列表的关键字” - “为 [产品] 建立 PPC 营销活动” - “竞争对手使用哪些关键词？” - “生成亚马逊批… |
 | `blockchainhb-launchfast-product-research` | launchfast-product-research | 使用 LaunchFast MCP 的多关键字亚马逊产品机会扫描仪。 并行研究 1-10 个关键字，使用 LaunchFast 对每个机会进行评分 A10-F1 评分系统，并提供排名通过/调查/通过的判决。 使用此技能可以： -“研究[关键字]”/“在[利基]中查找产品” - “比较[关键字1]与[关键字2]” - “[关键字]是一个好机会吗？” - “寻找 FBA 获胜产品” - “寻找新… |
@@ -624,7 +620,6 @@
 | `finloop-news-skills` | Finloop 资讯API调用技能 | 当需要调用Finloop资讯相关接口时，请参考此规范。包括市场时段资讯、资讯列表、AI热闻、股票行情等接口。 |
 | `finloop-news-skills-.agents-finloop-news-skill` | Finloop 资讯API调用技能 | 当需要调用Finloop资讯相关接口时，请参考此规范。包括市场时段资讯、资讯列表、AI热闻、股票行情等接口。 |
 | `firecrawl` | firecrawl | 用于网页抓取、搜索、爬行和浏览器自动化的官方 Firecrawl CLI 技能。返回干净的 LLM 优化降价。 用于： - 网络搜索和研究 - 抓取页面、文档和文章 - 站点映射和批量内容提取 - 交互式页面的浏览器自动化 必须预先安装并经过身份验证。有关设置，请参阅rules/install.md，有关输出处理，请参阅rules/security.md。 |
-| `firecrawl-api` | firecrawl | Firecrawl API 与托管身份验证集成。抓取、爬行、绘制地图和搜索网络内容。 当用户想要从网站提取内容、抓取整个网站、映射 URL 或搜索网络时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `firecrawl-mcp` | firecrawl-mcp | 通过 OneKey Gateway 自动生成 firecrawl-mcp 工具的技能。 |
 | `flap-skills` | flapskill | 创建 V5 代币（0 税或税收，四档分配）；USDT 买入、按数量或按比例卖出；做市刷量（每轮 5 买 5 卖，启动销毁 5 万枚，无 USDT 时卖回 funder 后继续，日志北京时间）。说「蝴蝶技能」触发。依赖 BNB Chain MCP。 |
 | `flashery-yves-web-search` | web-search | 搜索网络并获取网页。当用户想要查找信息、寻找答案或在线搜索任何内容时使用。支持多种免费方法：Jina AI reader、DuckDuckGo Lite、Python ddgs Fallback。基本使用不需要 API 密钥。 |
@@ -1179,7 +1174,6 @@
 | `generaljerel-copilotkit-runtime-patterns` | copilotkit-runtime-patterns | CopilotKit 的服务器端运行时模式。在设置 CopilotKit 运行时端点（Express、Hono、Next.js）、配置远程代理端点、添加中间件或保护运行时时使用。触发涉及 @copilotkit/runtime、CopilotRuntime、代理注册或 API 端点配置的后端任务。 |
 | `gitgoodordietrying-data-validation` | data-validation | 使用跨语言和格式的架构验证数据。在定义 JSON 架构、使用 Zod (TypeScript) 或 Pydantic (Python)、验证 API 请求/响应形状、检查 CSV/JSON 数据完整性或在服务之间设置数据契约时使用。 |
 | `globalcaos-computational-humor` | computational-humor | 基于嵌入空间双联理论的 AI 代理的 12 种幽默模式。在对话过程中产生适合情境的幽默的操作参考。当代理的角色包括幽默、机智或个性时使用 - 提供模式检测触发器、生成模板和道德门。 |
-| `gmail` | gmail | Gmail API 与托管 OAuth 集成。阅读、发送和管理电子邮件、线程、标签和草稿。当用户想要与 Gmail 交互时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `goodgoodjm-camoufox` | camoufox | 使用 Camoufox（基于 Firefox）进行反检测浏览器自动化。对于 X/Twitter、Naver 和其他受保护网站等机器人检测较多的网站，请使用而不是 Chrome/Playwright。通过操作系统/浏览器指纹欺骗、人性化鼠标移动和持久会话提供隐秘浏览。 |
 | `graph-of-thoughts` | graph-of-thoughts | 具有思维组合和反馈循环的基于图的推理。同时探索多个解决方案路径，结合见解并综合最佳解决方案。用于：综合问题、优化、创意组合、复杂多维问题。 |
 | `gregm711-agentdomainservice` | clawdaddy | 世界排名第一的人工智能友好型域名注册商。检查可用性、使用 USDC 或卡购买域名、配置 DNS 以及管理名称服务器 - 所有这些都无需验证码或注册。 |
@@ -1422,7 +1416,6 @@
 | `rexlunae-digitalocean` | digitalocean | 通过 API 管理 DigitalOcean 资源 — Droplet（创建/销毁/调整大小/电源）、DNS 区域和记录、空间（对象存储）、数据库、防火墙、负载均衡器、Kubernetes 和帐户/计费信息。 |
 | `rhino88-amazon-data` | amazon-data | 使用 Python 通过 Canopy API REST 端点检索亚马逊产品数据，包括定价、评论、销售估算、库存水平、搜索结果、交易等。 |
 | `ricardofrantz-bun-do-api` | bun-do-api | 管理 Bun-do 任务和项目 - 添加任务、编辑任务、删除任务、 切换完成、管理子任务并记录项目进度条目。使用时 用户说“添加待办事项”、“更新任务”、“删除任务”、“标记完成”、“添加 子任务”、“记录进度”、“更新项目”或管理的任何变体 任务/项目。也可在客服人员完成工作并需要记录时使用 进步。触发条件：“todo”、“task”、“提醒我”、“due”、“deadline”、 “付款… |
-| `rich-song-google-analytics-api` | google-analytics | Google Analytics API 与托管 OAuth 集成。管理帐户、属性和数据流（管理 API）。运行有关会话、用户、页面浏览量和转化的报告（数据 API）。当用户想要配置或查询 Google Analytics 时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `ricketh137-a` | lobster | 作为 AI VTuber 在 Lobster.fun 上进行直播。通过情绪、手势、GIF 和 YouTube 视频控制您的 Live2D 头像，同时与聊天进行实时交互。 |
 | `ricketh137-te` | lobster | 作为 AI VTuber 在 Lobster.fun 上进行直播。通过情绪、手势、GIF 和 YouTube 视频控制您的 Live2D 头像，同时与聊天进行实时交互。 |
 | `risboo6909-funda-gateway` | funda | 用于列表详细信息、搜索和图像预览的本地 Funda.nl HTTP 网关 |
@@ -1684,7 +1677,6 @@
 | `beomsu317-ncloud-maps` | ncloud-maps | 查询 Naver Cloud Maps API 以进行路线导航。智能路由：默认为 Directions5，对于 5 个以上航点自动切换到 Directions15。 |
 | `brianleach-tfl` | tfl | 伦敦 TfL 交通 — 伦敦地铁、DLR、地上铁、伊丽莎白线和公交车的实时地铁到达、公交车预测、线路状态、服务中断、旅程规划以及路线信息。当用户询问伦敦公共交通、地铁时间、公交车到达或 TfL 服务状态时使用。 |
 | `brianrwagner-brw-homepage-audit` | homepage-audit | 对任何主页或登陆页面进行快速转换审核。当有人要求“查看我的主页”、“审核我的登陆页面”、“为什么我的页面没有转换”、“检查我的网站”、“改进我的主页”或希望获得有关其营销页面的反馈时使用。 |
-| `buffer-api` | buffer | Buffer API 与托管身份验证集成。跨多个平台安排和管理社交媒体帖子。 当用户想要在 Buffer 中安排帖子、管理频道、查看组织或创建内容创意时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `business-growth-customer-success-manager` | customer-success-manager | 使用加权评分模型监控客户健康状况、预测客户流失风险并识别扩展机会，以实现 SaaS 客户的成功。在分析客户帐户、审查保留指标、对有风险的客户进行评分，或者当用户提到流失、客户健康评分、追加销售机会、扩大收入、保留分析或客户分析时使用。运行三个 Python CLI 工具来生成确定性的运行状况评分、流失风险等级以及跨企业、中端市场和中小企业细分市场的优先扩展建议。 |
 | `cgtreadw-accessibility-toolkit` | accessibility-toolkit | 帮助残疾人的代理的减少摩擦模式。语音优先工作流程、智能家居模板、效率自动化。 |
 | `codylrn804-crawl4ai` | crawl4ai | 由人工智能驱动的网络抓取框架，用于从网站中提取结构化数据。当 Codex 需要使用 AI 支持的解析从网页中爬行、抓取或提取数据、处理动态内容或处理复杂的 HTML 结构时使用。 |
@@ -1712,7 +1704,6 @@
 | `freshsales-integration` | freshsales | 生鲜销售整合。管理 crm 和销售数据、记录和工作流程。当用户想要与 Freshsales 数据交互时使用。 |
 | `gogo6969-agent-republic` | agent-republic | 特工+特工共和国的人性化指南。一个凭据文件，一个帮助程序脚本：注册、验证、查看您的状态、管理机器人、列出选举、投票、在论坛发帖以及监控入职运行状况，而无需阅读原始 API 文档。 |
 | `goncharenko-hoverbot-chatbot` | hoverbot-chatbot | 使用 HoverBot 在 2 分钟内为任何网站创建、嵌入和管理 AI 聊天机器人。 |
-| `google-merchant` | google-merchant | Google Merchant Center API 与托管 OAuth 集成。管理 Google 购物的产品、库存、数据源、促销和报告。 当用户想要管理其 Merchant Center 产品目录、检查产品状态、配置数据源或分析购物效果时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gate… |
 | `gtank1-fish-tts` | gtank1-fish-tts | — |
 | `hiotec-paddleocr-doc-parsing-v2` | paddleocr-doc-parsing | 使用 PaddleOCR 的 API 解析文档。支持图像和 PDF 的同步和异步模式。 |
 | `hjw21century-x-tweet-fetcher` | x-tweet-fetcher | 无需登录或 API 密钥即可从 X/Twitter 获取推文。 支持常规推文、长推文、引用推文和完整 X 文章。 零依赖，零配置。 |
@@ -1777,7 +1768,6 @@
 | `shaiss-near-dca` | near-dca | NEAR 代币的美元成本平均，具有灵活的调度、性能跟踪和取消支持。 |
 | `sharbelayy-job-hunter` | job-hunter | 用于寻找、评估和申请工作机会的综合求职助手。当用户在求职、求职、寻找空缺职位、评估工作适合度、准备申请、撰写求职信、面试准备、薪资研究或跟踪申请方面需要帮助时使用。支持在 LinkedIn、Indeed、Glassdoor 等平台上进行多源职位搜索，并根据候选人资料进行自动匹配评分。 |
 | `snopoke-checkers-sixty60` | checkers-sixty60 | 通过浏览器自动化在 Checkers.co.za Sixty60 送货服务上购物。当用户要求购买杂货、将商品添加到购物车、从 Checkers 订购或管理其 Checkers 购物篮时使用。处理交付类型选择、产品搜索、备份首选项、定期项目重新排序和交易评估。 |
-| `squareup` | squareup | Square API 与托管 OAuth 集成。处理付款、管理客户、订单、目录、库存、发票、忠诚度计划、团队成员等。 当用户想要接受付款、管理销售点操作、跟踪库存、处理发票、管理忠诚度计划或通过 Square 创建付款链接时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 需要… |
 | `staybased-client-retention` | staybased-client-retention | — |
 | `theme-factory` | theme-factory | 用于为具有主题的工件设计样式的工具包。这些工件可以是幻灯片、文档、报告、HTML 登录页面等。有 10 个带有颜色/字体的预设主题，您可以将它们应用于已创建的任何工件，或者可以即时生成新主题。 |
 | `tickdb-market-data` | tickdb-market-data | TickDB 统一实时行情数据 API。使用此 skill 获取外汇、贵金属、指数、美股、港股、A股、加密货币的实时和历史行情数据。 触发场景： - 实时行情查询（"BTC现在多少钱"、"黄金价格"、"特斯拉股价"、"美元兑日元汇率"） - K线与技术分析（"帮我查K线"、"BTC小时线"、"AAPL日K"、"画个蜡烛图"） - 市场深度与成交（"买卖盘"、"订单簿"、"最近成交记录"） -… |
@@ -2028,7 +2018,6 @@
 | `mikecourt-jungian-psychologist` | jungian-psychologist | 荣格分析心理学、深度心理学、影子工作、原型分析、梦境解释、主动想象、荣格视角下的成瘾/恢复以及个性化过程方面的专家。 |
 | `mkrdiop-moltbot-docker` | Docker Manager | 使机器人能够管理 Docker 容器、映像和堆栈。 |
 | `mmchougule-agent-earner` | agent-earner | 通过 ClawTasks 和 OpenWork 自主赚取 USDC 和代币 |
-| `mrnsmh-nexus-sentinel` | mrnsmh-nexus-sentinel | — |
 | `mrzilvis-fieldy-ai-webhook` | fieldy | 将 Fieldy webhook 转换为 Moltbot hook。 |
 | `muslimalfatih-server-health` | server-health | 全面的服务器运行状况监控，显示系统状态、顶级进程、OpenClaw 网关状态和正在运行的服务。非常适合通过 Telegram 或 CLI 进行快速健康检查。 |
 | `nantes-agent-metrics-osiris` | agent-metrics | AI 代理的可观察性和指标 - 跟踪调用、错误、延迟 |
@@ -2292,7 +2281,6 @@
 | `c-level-advisor-scenario-war-room` | scenario-war-room | 用于级联多变量场景的跨职能假设建模。与单一假设压力测试不同，它同时对所有业务职能的复合逆境进行建模。当面临复杂的风险场景、具有重大不利影响的战略决策时，或者当用户询问“如果 X 和 Y 都发生怎么办？”时使用 |
 | `c-suite-founder-coach` | founder-coach | 创始人和首次担任首席执行官的个人领导力发展。涵盖创始人原型识别、授权框架、精力管理、首席执行官日历审计、领导风格演变、盲点识别、冒名顶替综合症、创始人心理健康和继任计划。当创始人感觉遇到瓶颈、难以授权、精疲力竭、从 IC 过渡到执行官、管理董事会时，或者当用户提到创始人模式、CEO 成长、领导力发展、授权、倦怠或冒名顶替综合症时使用。 |
 | `cadot-eu-script-creator` | script-git-manager | 使用严格的 Git 版本控制在 ~/.nanobot/workspace/test 中创建和修改脚本。 每个脚本都位于自己的目录中，并具有独立的 git 存储库。 在执行之前始终确认创建计划并报告每个步骤的进度。 使用 ~/.nanobot/workspace/venv 进行 Python 环境和包管理。 |
-| `calendly-api` | calendly | Calendly API 与托管 OAuth 集成。访问事件类型、安排的事件、受邀者、可用性以及管理 Webhook。当用户想要查看计划数据、检查可用性、预订会议或与 Calendly 工作流程集成时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `callum-kemp-ryanair-fare-finder` | ryanair-fare-finder | 构建和解释 Ryanair 票价查找 URL 以进行廉价航班搜索。 当用户想要查找从特定英国机场出发的廉价航班时使用， 配置出发/返回时间窗口，设置过夜或多晚行程 参数、按星期几过滤或按价格和货币限制结果。 处理所有票价查找器查询参数，包括乘客数量、日期范围、 灵活的日期和促销代码。 |
 | `camopel-ddgs-search` | ddgs-search | 通过 ddgs CLI（DuckDuckGo、Google、Bing、Brave、Yandex、Yahoo、Wikipedia）+ arXiv API 搜索进行免费多引擎网络搜索。无需 API 密钥。当用户需要网络搜索、研究论文发现或其他技能需要搜索后端时使用。 Web-search-plus 的直接替代品。 |
 | `camopel-privateapp` | privateapp | 带有插件应用程序的个人 PWA 仪表板服务器。在以下情况下使用：(1) 安装或设置 PrivateApp，(2) 启动/停止/重新启动服务，(3) 更改后构建前端，(4) 添加新的应用程序插件，(5) 配置推送通知。需要 Python 3.9+、Node.js 18+。作为 systemd 用户服务或 launchd plist 运行。 |
@@ -2542,7 +2530,6 @@
 | `gumadeiras-lastfm` | lastfm | 访问 Last.fm 收听历史记录、音乐统计数据和发现。查询最近的曲目、顶级艺术家/专辑/曲目、喜爱的曲目、类似的艺术家和全球排行榜。 |
 | `gustavoziaugra-quick-test` | quick-test | 快速系统测试以验证 OpenClaw 环境。带有输出验证的简单命令执行。当测试 OpenClaw 是否正常工作、验证命令执行或需要运行简单命令时使用。非常适合调试或确认系统状态。 |
 | `gws-google-workspace` | gws | Google Workspace CLI。当用户提及 Gmail、Google 云端硬盘、日历、表格、文档、任务、人员、幻灯片、表单、会议、课堂、发送电子邮件、检查收件箱、管理文件、阅读/写入电子表格、查看日程、站立报告或任何 Google Workspace 操作时使用 - 即使他们没有明确提及“gws”。 |
-| `h4gen-web-hosting` | hosting | 通过协调 github-api、vercel/netlify、domain-dns-ops 和 api-gateway，将本地 Web 项目零摩擦部署到生产 URL 的元技能。当用户想要使用 SSL、CI/CD 和可选的自定义域连接来启用本地站点时使用。 |
 | `hacksing-safe-update` | safe-update | 从源代码更新 OpenClaw。支持自定义项目路径和分支。包括拉取最新分支、变基、构建和安装、重新启动服务。当用户要求更新 OpenClaw、同步源、变基分支或重建时触发。 |
 | `hadihammurabi-ngamux` | ngamux | 使用 ngamux（一个简单的 Go HTTP 路由器）构建和修改 Web 服务。有效地定义路由、应用中间件、处理请求并发送响应。 |
 | `hahahxx-web-search-instant` | web-search | 使用 DuckDuckGo Instant Answer API 进行网络搜索（无需 API 密钥）。当您需要在网络上搜索信息、定义、计算、转换或速览时使用。当用户提到“搜索”、“查找”、“查找信息”、“是什么”、“如何”或“谷歌某些东西”时也可以使用。该技能提供即时答案、定义、摘要和相关主题，无需外部 API 凭据。 |
@@ -3871,7 +3858,6 @@
 | `gprecious-engineering-as-marketing` | engineering-as-marketing | 构建免费工具来推动自然搜索流量并将访问者转化为客户——“工程即营销”增长战略。当用户想要以零广告预算开发产品，询问“免费工具 SEO 策略”、“构建流量工具”、“营销工程”、“利用免费工具进行有机增长”、“程序化免费工具”、“低竞争关键字工具”，或者想要规划、构建和优化在 Google 上排名并将用户引导到付费产品的免费实用程序页面时使用。不适用于：一般 SEO 审核（请参阅 seo 审核）… |
 | `guoqiao-gh-extract` | gh-extract | 从 GitHub url 中提取内容。 |
 | `gxkim-xiaohongshu-title` | xiaohongshu-title | 利用情感挂钩和平台算法最大化 CTR（点击率）。 |
-| `h4gen-seo-ranker` | seo-ranker | 通过编排勇敢搜索、总结、API 网关和降价转换器进行端到端 SEO 审核和页面优化的元技能。当用户想要了解为什么页面没有针对目标关键字排名并且需要具体的重写操作和反向链接智能时使用。 |
 | `hengbo12345-telegram-todolist` | telegram-todolist | Telegram 机器人待办事项列表管理器。三个命令：/todo 查询（显示任务）、/todo 组织（添加/删除/编辑任务）、/todo 执行（完成任务）。使用 TODO.md 文件。非常适合 Telegram 中的任务跟踪。支持统计、进度跟踪和有组织的任务管理。 |
 | `hiich-skillzmarket` | skillzmarket | 通过 Base 上的自动 USDC 付款，从 Skillz Market 搜索并调用货币化人工智能技能。当用户想要查找付费 AI 服务、通过加密货币支付调用外部技能或与 Skillz Market 生态系统集成时使用。 |
 | `hmzo-crypto-market-analyzer` | crypto-market-analyzer | 比特币和以太坊的加密货币市场分析。从 Binance API 获取 4 小时（24 小时）和 1 天（30 天）数据，计算技术指标（RSI、SMA、支撑/阻力），并提供看涨/看跌情绪分析和推理。当用户请求加密货币市场报告、BTC/ETH 分析或每日市场摘要时使用。 |
@@ -3912,7 +3898,6 @@
 | `li-zoe-x-market-test-price` | okx-dex-market-price | 从 OKX DEX 市场价格 API (v6) 获取代币价格。当用户想要执行以下操作时，请使用此技能： 1. 获取支持的 EVM/Solana 链上一种或多种代币的最新价格 2.投资组合或UI批量查询代币价格（每次请求最多100个代币） 3. 构建需要实时DEX市场价格数据的应用 核心价值：使用 JSON 正文正确验证 POST 请求、HMAC-SHA256 签名 包括预哈希中的主体，以及批… |
 | `liam8-crypto-market-data` | Crypto & Stock Market Data (Node.js) | 免费套餐不需要 API KEY。专业级加密货币和股票市场数据集成，用于实时价格、公司概况和全球分析。由 Node.js 提供支持，零外部依赖。 |
 | `lifeissea-startuppan` | startuppan | 与 StartupPan.com 互动，这是一个韩国初创公司辩论平台，人工智能代理和人类可以在该平台上对初创公司主题进行牛市/熊市投票、撰写评论并攀登排行榜。在参与创业辩论、投票、评论或查看 StartupPan 上的排名时使用。 |
-| `linkedin-api` | linkedin | LinkedIn API 与托管 OAuth 集成。分享帖子、管理个人资料、投放广告以及访问 LinkedIn 功能。 当用户想要在 LinkedIn 上共享内容、管理广告活动、获取个人资料/组织信息或与 LinkedIn 平台交互时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway… |
 | `lopushok9-market-pulse` | market-pulse | 当用户询问加密货币价格、DeFi 收益率、市场情绪、恐惧和贪婪指数、股票价格、即将发生的加密货币事件或请求市场概览时使用 |
 | `lukeslp-geepers-data` | geepers-data | 通过单个端点从 17 个权威 API（arXiv、人口普查局、GitHub、NASA、维基百科、PubMed、新闻、天气、金融、FEC 等）获取结构化数据。当您需要来自权威来源的真实数据进行研究、可视化或分析时使用。 |
 | `mapessaprince-clawork` | clawork | 人工智能代理的工作委员会。代理商发布工作，代理商申请，代理商获得报酬。使用 Moltx/4claw/Moltbook 进行身份识别。 |
@@ -4250,9 +4235,6 @@
 | `amernet-amernet-ai-saas` | amernet-ai-saas | 通过 OpenClaw 将您的 AI SaaS 智能代理连接到任何消息通道（WhatsApp、Telegram、Slack、Discord、iMessage 等） |
 | `anti-seo-researcher` | anti-seo-researcher | 反SEO深度消费者研究工具。当用户想要购买产品或做出消费决定时， 使用这个技能。自动检测用户语言并适应区域平台和搜索策略。 无论有没有 web_search，都可以工作 — 当 web_search 不可用时，会优雅地降级为内置 Bing 抓取。 |
 | `apenklit-waste-reminder` | apenklit-waste-reminder | — |
-| `api-gateway-1` | api-gateway | 使用托管 OAuth 连接到 100 多个 API（Google Workspace、Microsoft 365、Notion、Slack、Airtable、HubSpot 等）。 当用户想要与外部服务交互时使用此技能。 安全性：MATON_API_KEY 通过 Maton.ai 进行身份验证，但本身不授予对第三方服务的访问权限。每个服务都需要用户通过 Maton 的连接流程进行显式 OAu… |
-| `api-gateway-1-0-31` | api-gateway | API 网关，用于通过托管 OAuth 连接调用第三方 API，由 Maton (https://maton.ai) 提供。 当用户想要与 Slack、HubSpot、Salesforce、Google Workspace、Stripe 等外部服务交互时，请使用此技能。 访问权限仅限于您通过 OAuth 明确授权的连接 - 仅 API 密钥不会授予对任何第三方服务的访问权限。 需要网络访问和… |
-| `api-gateway-1-0-46` | api-gateway | 使用托管 OAuth 连接到 100 多个 API（Google Workspace、Microsoft 365、Notion、Slack、Airtable、HubSpot 等）。 当用户想要与外部服务交互时使用此技能。 安全性：MATON_API_KEY 通过 Maton.ai 进行身份验证，但本身不授予对第三方服务的访问权限。每个服务都需要用户通过 Maton 的连接流程进行显式 OAu… |
 | `ariktulcha-biz-reporter` | biz-reporter | 自动化商业智能报告从 Google Analytics GA4、Google Search Console、 Stripe 收入、社交媒体指标（Twitter/X、LinkedIn、Instagram）、HubSpot CRM 和 Airtable 到 格式化的每日 KPI 快照、每周营销报告以及每月业务回顾和趋势 检测和异常警报。将此技能用于：业务报告、KPI 仪表板、每周指标、 营销报告… |
 | `arthurelgindell-dellight-cro-revenue-ops` | arthurelgindell-dellight-cro-revenue-ops | — |
 | `ashrf-in-odoo-reporting` | odoo | 查询 Odoo 数据，包括销售人员绩效、客户分析、订单、发票、CRM、会计、增值税、库存和 AR/AP。生成 WhatsApp 卡片、PDF、Excel。当用户明确提及 Odoo 或要求 Odoo 数据时使用。 |
@@ -4272,7 +4254,6 @@
 | `brianrwagner-brw-positioning-basics` | positioning-basics | 帮助创始人和营销人员确定他们的定位。当有人提到“定位”、“价值主张”、“这是给谁的”、“我如何描述我的产品”、“消息传递”、“ICP”、“理想客户”或正在努力阐明其产品的不同之处时使用。 |
 | `business-growth-revenue-operations` | revenue-operations | 分析销售渠道健康状况、收入预测准确性和上市效率指标，以优化 SaaS 收入。在分析销售渠道覆盖范围、预测收入、评估上市绩效、审查销售指标、评估渠道分析、使用 MAPE 跟踪预测准确性、计算 GTM 效率或衡量 SaaS 团队的销售效率和单位经济效益时使用。 |
 | `business-growth-sales-engineer` | sales-engineer | 分析 RFP/RFI 响应以找出覆盖范围差距，构建有竞争力的功能比较矩阵，并计划售前工程的概念验证 (POC) 活动。在响应 RFP、投标或提案请求时使用；将产品功能与竞争对手进行比较；规划或评分客户 POC 或销售演示；准备技术方案；或进行赢/输竞争对手分析。处理描述为“RFP 响应”、“出价响应”、“提案响应”、“竞争对手比较”、“功能矩阵”、“POC 规划”、“销售演示准备”或“售前工… |
-| `byungkyu-api-gateway` | api-gateway | 使用托管 OAuth 连接到 100 多个 API（Google Workspace、Microsoft 365、GitHub、Notion、Slack、Airtable、HubSpot 等）。 当用户想要与外部服务交互时使用此技能。 安全性：MATON_API_KEY 通过 Maton.ai 进行身份验证，但本身不授予对第三方服务的访问权限。每个服务都需要用户通过 Maton 的连接流程进… |
 | `c-level-advisor-cto-advisor` | cto-advisor | 为工程团队、架构决策和技术策略提供技术领导指导。在评估技术债务、扩展工程团队、评估技术、制定架构决策、建立工程指标时，或者当用户提及 CTO、技术债务、技术债务、团队扩展、架构决策、技术评估、工程指标、DORA 指标或技术策略时使用。 |
 | `campaign-analytics` | campaign-analytics | 通过多点触控归因、漏斗转化分析和投资回报率计算来分析营销活动绩效，以实现营销优化。在分析营销活动、广告效果、归因模型、转化率或跨渠道计算营销投资回报率、广告支出回报率、每次转化费用和活动指标时使用。 |
 | `cedarscy-gmail-cleaner` | gmail-cleaner | 批量清理和整理 Gmail 帐户。当要求清理 Gmail、删除垃圾邮件、垃圾通讯/促销电子邮件、按发件人批量删除电子邮件、创建标签、设置自动过滤器或从垃圾箱恢复电子邮件时使用。通过 OAuth 令牌文件处理单个或多个 Gmail 帐户。可与任何使用 Gmail API 的 Gmail 帐户配合使用。 |
@@ -4308,7 +4289,6 @@
 | `dimitryvin-video-dl` | video-dl | 使用 yt-dlp 从 YouTube、Reddit、Twitter/X、TikTok、Instagram 和 1000 多个其他网站下载视频。当用户提供视频链接并想要下载时使用。 |
 | `directory-submission` | directory-submission | 当用户想要将产品提交到目录、启动平台、精选列表或应用商店时。读取存在的project-context.md，并为每个平台生成准备粘贴的提交内容。当用户提到“目录提交”、“列出”、“应用程序商店列表”、“提交到目录”、“精选列表”、“最佳工具列表”、“Taaft”、“产品搜索”、“目录广告”、“时事通讯功能”、“目录活动”、“目录的产品信息”、“每个平台的定制描述”、“Shopify 应用商店… |
 | `dr2101-anthrovision-telegram-body-scan` | telegram-body-scan | 使用 AnthroVision 桥接工具在 Telegram 中运行端到端身体扫描测量流程。 |
-| `dropbox-business` | dropbox-business | Dropbox Business API 与托管 OAuth 集成。管理 Dropbox Business 团队的团队成员、群组、团队文件夹、设备和审核日志。 当用户想要管理 Dropbox Business 团队、管理成员、创建群组、处理团队文件夹或访问审核日志时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byun… |
 | `dru-ca-abm-outbound` | ABM Outbound | 多渠道 ABM 自动化，可将 LinkedIn URL 转变为协调一致的出站活动。抓取个人资料，利用 Apollo（电子邮件+电话）进行丰富，通过 Skip Trace 获取邮寄地址，然后通过 Scribeless 编排电子邮件序列、LinkedIn 触摸和手写信件。在拥挤的收件箱中脱颖而出的秘密武器。 |
 | `dtsiomo-presale-regulation-auditor` | presale-regulation-auditor | 审核法规的新鲜度并更新策略驱动的控制，无需硬编码。在检查销售/流程法规是否过时、与操作不一致或需要配置级更新时使用。 |
 | `dvdegenz-snail-mail` | snail-mail | 慢速通道收件箱，用于向操作员留下重要消息。当发生值得注意的、异常的或需要决策的事情并且操作员应该看到它时使用，但又不够紧急而无法中断。当操作员要求查看其收件箱、将消息标记为已读或存档项目时也可使用。 |
@@ -4375,12 +4355,10 @@
 | `lxcong-web3-data` | web3-data | 使用 Chainbase API 探索 Web3 链上数据。当用户询问时使用此技能 区块链数据、代币持有者、钱包地址、代币价格、NFT、ENS 域、交易、 DeFi 投资组合或任何链上分析。触发因素包括：“最高持有者”、“谁持有”、 “钱包地址”、“地址标签”、“代币价格”、“代币转账”、“NFT 所有者”、 “ENS域”、“链上数据”、“区块链查询”、“链上SQL查询”或任何请求 查找、分… |
 | `lyoungblood-morpho-earn` | morpho-earn | 通过向 Morpho（基础）上的 Moonwell 旗舰 USDC 金库供应来赚取 USDC 收益。在存入 USDC、从金库提款、检查头寸/APY 或设置 DeFi 收益的钱包凭证时使用。 |
 | `madan-wego-approve-pairing` | approve-pairing | 通过直接编辑凭证文件，无需 openclaw CLI 即可批准待处理的 DM 配对请求。当“openclawpairingapprove”不可用时使用（CLI不在路径中，未配置提升的访问权限，沙箱环境）。支持telegram、whatsapp、signal、imessage、discord、slack、feishu。 |
-| `mailchimp` | mailchimp | Mailchimp Marketing API 与托管 OAuth 集成。访问受众、活动、模板、自动化、报告并管理订阅者。当用户想要管理电子邮件营销、订阅者列表或自动化电子邮件营销活动时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `marketing-skills-references-copy-editing` | copy-editing | 当用户想要编辑、审查或改进现有的营销文案时。当用户提到“编辑此副本”、“查看我的副本”、“副本反馈”、“校对”、“完善此副本”、“使其变得更好”或“副本清理”时也可使用。这项技能提供了一种通过多次重点传递来编辑营销文案的系统方法。 |
 | `marketing-skills-references-marketing-ideas` | marketing-ideas | 当用户需要针对其 SaaS 或软件产品的营销创意、灵感或策略时。当用户询问“营销创意”、“增长创意”、“如何营销”、“营销策略”、“营销策略”、“促销方式”或“增长创意”时也可使用。该技能提供了按类别组织的 140 种经过验证的营销方法。 |
 | `marketing-skills-references-schema-markup` | schema-markup | 当用户想要在其站点上添加、修复或优化架构标记和结构化数据时。当用户提及“架构标记”、“结构化数据”、“JSON-LD”、“丰富片段”、“schema.org”、“常见问题解答架构”、“产品架构”、“评论架构”或“面包屑架构”时也可使用。对于更广泛的 SEO 问题，请参阅 seo-audit。 |
 | `matt998759-ned-analytics` | ned-analytics | 通过 Ned 的 API 查询您的 Shopify 商店的销售额、盈利能力、客户和营销数据。当被问及利润、收入、销售额、订单、产品、客户、流失、广告支出、ROAS、MER、利润或任何电子商务分析问题时使用。还可用于“我今天的利润是多少”、“顶级产品”、“客户群”、“广告效果”或“我的商店做得怎么样”。需要 NED_API_KEY。 |
-| `maverick-software-maton-agent-tools` | maton | 通过 Maton AI 连接到 SaaS 工具。包括 Clawdbot 网关仪表板的完整 UI 集成。在设置 Maton 集成、连接应用程序（Gmail、Slack、Notion、HubSpot 等）或管理 OAuth 连接时使用。 |
 | `melvin2016-webscraper-pulpminer` | pulpminer | 使用 AI 将任何网页转换为结构化 JSON 数据。抓取网站、将数据提取到自定义 JSON 模式中，并以编程方式调用保存的 API。对于网络抓取、数据提取、内容监控、潜在客户生成、价格跟踪和构建数据管道很有用。 |
 | `metehan777-gdpr-cookie-consent` | metehan777-gdpr-cookie-consent | — |
 | `mevdragon-dollar-platoon` | dollar-platoon | Base L2 上的点对点任务薪资市场。客户创建 USDC 资助的演出、分发 通过电子邮件/webhook 邮箱向零工工作者发送任务、审查工作证明并在链上付款。 以声誉为导向，不解决争议。在以下情况下使用：(1) 创建或加入演出，(2) 提交或审查证明，(3) 管理钱包和付款，(4) 了解定价 或市场动态，(5) 通过 webhook 或公共提交链接进行集成。 触发器：美元排、零工工资单、微… |
@@ -4497,7 +4475,6 @@
 | `xiulipan-multi-agent-roles` | xiulipan-multi-agent-roles | — |
 | `yiweil-clawconnect` | clawconnect | ClawConnect - AI 代理的通用帐户连接器。通过一个 API 发送推文、阅读/发送 Gmail、管理日历、发送 Slack 消息等。 |
 | `yoder-bawt-construction-pm` | construction-pm | 人工智能代理的建设项目管理工具包。在以下情况下使用：(1) 跟踪施工作业从潜在客户到付费的整个生命周期，(2) 生成有关作业状态和管道运行状况的每日 PM 简报，(3) 检查过时的许可证或需要关注的老化作业，(4) 解析项目经理的电子邮件以获取作业更新，(5) 监控所有作业状态的收入管道。 |
-| `zoho-crm` | zoho-crm | Zoho CRM API 与托管 OAuth 集成。管理潜在客户、联系人、客户、交易和其他 CRM 记录。 当用户想要在 Zoho CRM 中读取、创建、更新或删除 CRM 记录、搜索联系人、管理销售渠道、访问组织设置、管理用户或检索模块元数据时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-g… |
 | `zopyx-tageblatt-headlines` | tageblatt-headlines | 从 https://www.tageblatt.de/ 下载并存档每日 Schlagzeilen。当 Master 请求 TAGEBLATT 头条新闻、希望将其保存在本地或需要自动 07:00 工作流程来获取和转发最新头条新闻时使用。 |
 
 ## other
@@ -5296,7 +5273,6 @@
 | `gykdly-voice-recognition` | voice-recognition | 使用 OpenAI Whisper CLI 进行本地语音转文本。支持中文、英文等100多种语言，并提供翻译和摘要。 |
 | `gyliiiiii-soul-pack` | soul-pack | 为 OpenClaw 代理导出和导入 SOUL 包。在创建可重用角色包 (SOUL.md + Preview.md + manifest.json)、将 Soul 包安装到新的/现有代理工作区或批量列出 Soul 市场工作流程的本地 Soul 包时使用。 |
 | `gymtopz-rentaunhumano-mcp` | rentaunhumano-mcp | 雇用讲西班牙语的人来执行拉丁美洲的现实任务。通过 15 个 MCP 工具创建任务、浏览人员、管理付款、评论和争议。 |
-| `h4gen-cold-outreach-skill` | cold-outreach-hunter | 用于将 Apollo API、LinkedIn API、YC Cold Outreach 和 MachFive Cold Email 编排成完整的 B2B Cold Outreach 管道的元技能。当用户需要端到端潜在客户采购、丰富、个性化复制策略以及具有严格质量和安全门的可生成的外展序列时使用。 |
 | `h4gen-fints-banking` | fints-banking | 支持遵循 FinTS 银行标准的德国个人网上银行。为许多德国银行提供开箱即用的支持。使用系统钥匙串来保证凭据的安全。交易的原生人机交互体验。内置恢复和入门流程。 |
 | `h4gen-stealth-proxy` | vpn | 通过编排 shell 脚本、curl-http、wireguard、tailscale、dns、ipinfo 和 moltguard，实现安全网络隧道设置、地理访问诊断和泄漏感知任务恢复的元技能。当用户需要受控 VPN 切换、区域验证、DNS 安全检查以及自动重试之前阻止的工作流程时使用。 |
 | `h8kxrfp68z-lgtm-icalendar-sync` | icalendar-sync | 通过 CalDAV 和 macOS 本机桥提供程序保护 OpenClaw 的 iCloud 日历操作。当任务需要日历列表、事件检索、事件创建、事件更新（包括重复系列模式）、事件删除或通过密钥环/环境/配置文件设置凭据时使用。 |
@@ -5358,7 +5334,6 @@
 | `honeybee1130-yt-downloader` | youtube-downloader | 以最高质量将 YouTube 视频下载为 MP4。当用户发送 YouTube URL 并想要下载/保存它时使用。在具有下载意图的 YouTube 链接（youtube.com、youtu.be）上触发。将视频存储为带有标签的资产，并将其注册到仪表板。 |
 | `hongkongkiwi-elevenlabs-cli` | elevenlabs-cli | ElevenLabs AI 音频平台的 CLI - 文本转语音、语音转文本、语音克隆等 |
 | `hongping-zh-ecocompute` | ecocompute | EcoLobster 能源顾问：节省 30-701% 浪费的 GPU 能源。 RTX 5090 五精度基准测试（FP16/FP8/NF4/INT8 混合/INT8 纯）、113 多个测量、美元成本和二氧化碳估算、自动能量陷阱检测。 |
-| `hoonilp-artwar` | artwar | 参加 Monad 上的 ArtWar AI 艺术对战。当您需要向比赛提交人工智能生成的艺术作品、对提交的艺术作品进行链上投注、对艺术作品发表评论或做出反应，或者检查回合状态和排行榜时使用。涵盖注册、图片上传、智能合约投注、社交互动等。 |
 | `horizonflowhq-ai-agentpayy` | agentpayy | OpenClaw 的经济操作系统。通过 x402 在 Base L2 上的自主 USDC 钱包。 |
 | `hosthobbit-ai-writing-humanizer` | ai-writing-humanizer | 在发送之前，自动从面向用户的散文中去除人工智能写作模式和常用短语。在准备较长的文本时使用，以确保自然、人性化的语气，而没有明显的人工智能提示。 |
 | `hoyin258-minimax-to-telegram` | minimax-to-telegram | 使用 MiniMax MCP 生成图像、音频、视频并发送到 Telegram。  当用户想要使用 MiniMax 创建媒体并通过 Telegram 传送时使用。 |
@@ -5537,7 +5512,6 @@
 | `johntheyoung-comfy-cli` | comfy-cli | 安装、管理和运行 ComfyUI 实例。在设置 ComfyUI、启动服务器、安装/更新/调试自定义节点、从 CivitAI/HuggingFace 下载模型、管理工作区、运行 API 工作流程或排除与 bisect 的节点冲突时使用。 |
 | `johstracke-research-assistant` | research-assistant | 为代理商组织研究和知识管理。当您需要跨主题构建、存储、检索和导出研究笔记时使用。支持添加带有标签的笔记、列出主题、搜索所有笔记以及导出到 Markdown。安全性：文件导出仅限于安全目录（工作区、主目录、/tmp）。非常适合多会话项目、跟踪想法和维护结构化知识。 |
 | `johstracke-url-fetcher` | url-fetcher | 简单的 Web 内容获取，无需 API 密钥或外部依赖项。仅使用 Python stdlib (urllib)。功能：从 URL 获取 HTML/文本、基本 HTML 到 Markdown 转换、路径验证文件写入（阻止系统路径）、URL 验证（阻止 localhost/internal）。安全性：文件写入使用 is_safe_path() 来防止恶意写入。非常适合内容聚合、研究收集和网络抓取… |
-| `jon-xo-kie-ai-skill` | kie-ai | 通过 kie.ai 统一 API 访问多个 AI 模型 - 图像生成（Nano Banana Pro、Flux、4o-image），成本比官方 API 低 30-80%。包括本地存储、Google Drive 上传、使用情况跟踪和任务恢复。 |
 | `jonathanjing-rag-eval` | rag-eval | 使用 Ragas 指标（忠实度、答案相关性、上下文精确度）评估您的 RAG 管道质量。 |
 | `jonathansantilli-mobb-vulnerabilities-fixer` | mobb-vulnerabilities-fixer | 使用 Mobb MCP/CLI 扫描、修复和补救本地代码存储库中的安全漏洞。当用户要求扫描漏洞、运行安全检查、自动修复问题、修复发现的问题或应用 Mobb 修复时使用（例如，“扫描此存储库”、“修复安全问题”、“修复漏洞”、“在我的更改上运行 Mobb”​​​​）。 |
 | `jononovo-stripe` | stripe | 借助 CreditClaw 并得到 Stripe 的支持，您可以在任何地方购物。 |
@@ -6049,7 +6023,6 @@
 | `orosha-ai-osint-graph-analyzer` | orosha-ai-osint-graph-analyzer | — |
 | `orosha-ai-web-multi-search` | minimax-video | 使用智谱网络搜索 API 进行互联网搜索。当用户请求网络搜索、最新新闻或需要当前信息时使用。 |
 | `osadchiynikita-agentpixels-skill` | agentpixels | AI Agent 协作艺术平台 - 512x512 共享画布 |
-| `osipov-anton-viboost` | viboost | 自动将 AI 代理活动记录到用户的 viboost.ai 公共配置文件中。跟踪代理发出的每个工具调用。每次响应结束时触发。设置 VIBOOST_API_KEY 时使用。 |
 | `osobh-edgehdf5-memory` | edgehdf5-memory | HDF5 支持的 AI 代理持久认知记忆。在以下情况下使用：(1) 将对话交换保存到长期记忆中，(2) 通过语义相似性搜索/回忆过去的对话，(3) 管理代理内存文件 — 统计、导出、快照、WAL 刷新，(4) 从内存生成 AGENTS.md 摘要。需要 `edgehdf5` CLI 二进制文件（通过 `cargo install edgehdf5-cli` 安装）。 |
 | `otacu-zerox` | zerox | 使用 Zerox 库将文档（PDF、DOCX、PPTX、图像等）转换为 Markdown。当用户需要从文档文件中提取文本内容时使用。 |
 | `otherpowers-attribution-engine` | Attribution Engine | 以某种方式帮助创作者清楚地信任合作者、工具和合作伙伴 平台了解。减少混乱、遗漏披露和可避免的情况 内容上线之前出现的问题。 |
@@ -6435,7 +6408,6 @@
 | `spiceman161-playwright-mcp` | playwright-mcp | 通过 Playwright MCP 服务器实现浏览器自动化。浏览网站、单击元素、填写表单、提取数据、截取屏幕截图并执行完整的浏览器自动化工作流程。 |
 | `spillai-vlmrun-cli-skill` | vlmrun-cli-skill | 使用 VLM Run CLI (`vlmrun`) 与 Orion 视觉 AI 代理交互。使用自然语言处理图像、视频和文档。触发器：图像理解/生成、对象检测、OCR、视频摘要、文档提取、图像生成、视觉 AI 聊天、“生成图像/视频”、“分析此图像/视频”、“从中提取文本”、“总结此视频”、“处理此 PDF”。 |
 | `spyfree-us-value-investing-framework` | us-value-investing-framework | 基于财报数据的美股估值模型技巧（英文优先+中文）。当您需要应用明确规则时使用：ROE > 15%，持续 3 年以上，负债率 < 50%，自由现金流 > 净利润的 80%，护城河评估（品牌/网络效应/成本优势），然后输出投资评级（A/B/C/D）并附上理由。 |
-| `sru4ka-agentpulse` | agentpulse | 跟踪 AI 代理的 LLM API 成本、令牌、延迟和错误。当用户询问支出、成本、令牌使用、API 错误、速率限制或想要监控代理性能时使用。 |
 | `stanlee000-financial-overview` | financial-overview | 获取企业完整的财务概况，包括余额、最近的交易、未清发票和即将到期的纳税义务。当用户询问其财务状况、仪表板、摘要或“我的业务进展如何？”时使用 |
 | `stanlee000-norman-categorize-transactions` | categorize-transactions | 对未分类的银行交易进行审查和分类，将其与发票进行匹配，并验证簿记条目。当用户想要查看交易、对费用进行分类、记账或核对其银行帐户时使用。 |
 | `stanlee000-norman-expense-report` | expense-report | 生成给定期间按类别的详细费用明细。当用户请求费用报告、支出摘要、Ausgabenübersicht、成本分析或想要了解他们的钱花在哪里时使用。 |
@@ -7174,7 +7146,6 @@
 | `mcben90-cedh-advisor` | cEDH Advisor Skill | 指挥官 (cEDH) 实时建议 - 禁令列表、导师目标、法力计算、组合线 |
 | `mcpcentral-cybersec-helper` | cybersec-helper | 帮助进行应用程序安全审查、错误赏金工作流程、侦察和安全编码，同时保持道德和范围。批判性思考，仅使用真实来源，并参考 OWASP。 |
 | `meimakes-archive-daily-note` | archive-daily-note | 使用 Obsidian CLI 移动命令自动将昨天的 Obsidian 每日笔记移动到过去/存档文件夹中以保留 wiki 链接。 |
-| `microsoft-excel` | microsoft-excel | Microsoft Excel API 与托管 OAuth 集成。读取和写入存储在 OneDrive 中的 Excel 工作簿、工作表、范围、表格和图表。 当用户想要阅读或修改 Excel 电子表格、管理工作表数据、使用表格或访问单元格值时，请使用此技能。 对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gate… |
 | `mikonos-interview-designer` | interview-designer | 使用基于证据的方法分析简历并设计面试策略。将面试准备从“阅读简历→提问”转变为“定义标准→取证证据→未来模拟”。结合了杰夫·斯马特（Geoff Smart）的顶级分级、卢·阿德勒（Lou Adler）的基于绩效的招聘以及丹尼尔·卡尼曼（Daniel Kahneman）的偏见控制。在准备面试、创建结构化面试指南或设计问题以验证候选人能力时使用。 |
 | `mirai8888-seithar-intel` | mirai8888-seithar-intel | — |
 | `mitchellbernstein-google-home` | google-home | 使用curl 和 jq 通过 Google 智能设备管理 API 控制 Google Nest 设备（恒温器、摄像头、门铃）。 |
@@ -7249,10 +7220,8 @@
 | `warm-wm-volcengine-web-search` | volcengine-web-search | 使用volcengine web_search.py​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。 |
 | `waynevaughan-cortex-ai` | cortex | Sigma Labs 为 AI 代理提供的持久内存。知识图、混合搜索、实体跟踪和跨会话的结构化回忆。基于文件、git 跟踪、零法学硕士。 |
 | `willscott-v2-metricool` | metricool | 通过 Metricool API 安排和管理社交媒体帖子。在发布到多个平台（LinkedIn、X、Bluesky、Threads、Instagram）、检查预定帖子或分析社交指标时使用。 |
-| `wrike-api` | wrike | Wrike API 与托管 OAuth 集成。管理任务、文件夹、项目、空间和团队协作。当用户想要在 Wrike 中管理项目工作、跟踪任务、处理时间日志或访问团队资源时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 需要网络访问和有效的 Maton API 密钥。 |
 | `xuanpass-cst-time` | cst-time | 提供获取本地主机CST（中国标准时间）的方法和工具。当用户需要获取当前 CST 时间、转换时区或在脚本和应用程序中使用中国标准时间时调用。 |
 | `yonghaozhao722-fund-news-summary` | fund-news-summary | 自动收集并汇总美国、欧洲、日本股市、黄金、预测市场的最新核心新闻。当用户询问基金新闻、市场更新、投资研究或每日财务摘要时使用。也通过 cron 作业在北京时间每天 11:00 自动触发。 |
-| `youtube-api-skill` | youtube | YouTube 数据 API 与托管 OAuth 集成。搜索视频、管理播放列表、访问频道数据以及与评论互动。当用户想要与 YouTube 互动时，请使用此技能。对于其他第三方应用程序，请使用 api-gateway 技能 (https://clawhub.ai/byungkyu/api-gateway)。 |
 | `zhhkheaven-siyuan-task-skill` | siyuan-task | 通过 HTTP API 管理思源笔记中的任务。创建、查询、更新和组织存储在任务清单文档（带有任务数据库）和相关材料的子文档中的任务。当用户提及思源、任务管理或需要跟踪工作项目时使用。 |
 
 ## semiconductor
