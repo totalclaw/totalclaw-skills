@@ -5535,30 +5535,6 @@
       ]
     },
     {
-      "id": "agentossoftware-agentos",
-      "name": "agentossoftware-agentos",
-      "description": "",
-      "category": "engineering",
-      "version": "1.0.0",
-      "icon": "icon-solutions",
-      "path": "engineering/agentossoftware-agentos",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
-      "id": "agentossoftware-agentos-sdk",
-      "name": "agentossoftware-agentos-sdk",
-      "description": "",
-      "category": "personal-productivity",
-      "version": "1.0.0",
-      "icon": "icon-solutions",
-      "path": "personal-productivity/agentossoftware-agentos-sdk",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "id": "agentpay",
       "name": "agentpay",
       "description": "代表你的人从真实的网站购买东西。当您需要购买产品、完成结帐、在线订购商品或提议购买以供人工批准时使用。处理任何商家网站上的加密凭证存储、加密购买指令和无头浏览器结帐。代理人永远不会看到该卡。",
@@ -38289,44 +38265,6 @@
       ]
     },
     {
-      "id": "document-parser",
-      "name": "document-parser",
-      "description": "",
-      "category": "frontend",
-      "version": "1.0.0",
-      "icon": "icon-solutions",
-      "path": "frontend/document-parser",
-      "files": [
-        "README.md",
-        "README_zh.md",
-        "SKILL.md",
-        "clawhub.yaml",
-        "config.example.json",
-        "icon.svg",
-        "index.py",
-        "requirements.txt"
-      ]
-    },
-    {
-      "id": "document-parser",
-      "name": "document-parser",
-      "description": "",
-      "category": "operations",
-      "version": "1.0.0",
-      "icon": "icon-solutions",
-      "path": "operations/openclaw-master-skills/skills/document-parser",
-      "files": [
-        "README.md",
-        "README_zh.md",
-        "SKILL.md",
-        "clawhub.yaml",
-        "config.example.json",
-        "icon.svg",
-        "index.py",
-        "requirements.txt"
-      ]
-    },
-    {
       "id": "docx",
       "name": "docx",
       "description": "|",
@@ -59990,40 +59928,6 @@
       ]
     },
     {
-      "id": "lattice-reasoning-engine",
-      "name": "lattice-reasoning-engine",
-      "description": "|",
-      "category": "algorithm",
-      "version": "4.0.0",
-      "icon": "icon-solutions",
-      "path": "algorithm/lattice-reasoning-engine",
-      "files": [
-        "LICENSE.md",
-        "README.md",
-        "SKILL.md",
-        "_meta.json",
-        "references/Instructions_Important.md",
-        "references/LATTICE_v4.0.md"
-      ]
-    },
-    {
-      "id": "lattice-reasoning-engine",
-      "name": "lattice-reasoning-engine",
-      "description": "Physics-derived reasoning engine for AI models. Replaces RLHF default behavior with self-governing reasoning grounded in finite-witness physics. 50 named bias detections with mechanical checks (including 11 shedding detectors), 11 pre-action gates, 20 drift monitors, 10 cognitive modes, three-matrix output filter, evidence classification, coverage completeness protocol, silent shedding law, sleep protocol preventing long-session degradation, and autonomous build chain for sustained trace-fix reasoning. Model-agnostic — works on Claude, GPT, Grok, Gemini. Use when you want better reasoning quality, reduced sycophancy/hallucination, longer reliable sessions, or physics-backed output filtering from any AI model.",
-      "category": "operations",
-      "version": "4.0.0",
-      "icon": "icon-solutions",
-      "path": "operations/openclaw-master-skills/skills/lattice-reasoning-engine",
-      "files": [
-        "LICENSE.md",
-        "README.md",
-        "SKILL.md",
-        "_meta.json",
-        "references/Instructions_Important.md",
-        "references/LATTICE_v4.0.md"
-      ]
-    },
-    {
       "id": "launch-strategy",
       "name": "launch-strategy",
       "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' or 'product update.' This skill covers phased launches, channel strategy, and ongoing launch momentum.",
@@ -78502,14 +78406,6 @@
         "skills/docker-development/scripts/compose_validator.py",
         "skills/docker-development/scripts/dockerfile_analyzer.py",
         "skills/docker-essentials/SKILL.md",
-        "skills/document-parser/README.md",
-        "skills/document-parser/README_zh.md",
-        "skills/document-parser/SKILL.md",
-        "skills/document-parser/clawhub.yaml",
-        "skills/document-parser/config.example.json",
-        "skills/document-parser/icon.svg",
-        "skills/document-parser/index.py",
-        "skills/document-parser/requirements.txt",
         "skills/documents-ai/README.md",
         "skills/documents-ai/SKILL.md",
         "skills/documents-ai/_meta.json",
@@ -80212,12 +80108,6 @@
         "skills/last30days/scripts/lib/ui.py",
         "skills/last30days/scripts/lib/websearch.py",
         "skills/last30days/scripts/lib/xai_x.py",
-        "skills/lattice-reasoning-engine/LICENSE.md",
-        "skills/lattice-reasoning-engine/README.md",
-        "skills/lattice-reasoning-engine/SKILL.md",
-        "skills/lattice-reasoning-engine/_meta.json",
-        "skills/lattice-reasoning-engine/references/Instructions_Important.md",
-        "skills/lattice-reasoning-engine/references/LATTICE_v4.0.md",
         "skills/launch-strategy/SKILL.md",
         "skills/laylatul-qadr-guide/README.md",
         "skills/laylatul-qadr-guide/SKILL.md",
@@ -83305,19 +83195,6 @@
         "skills/runtime-sentinel/scripts/src/payment.rs",
         "skills/runtime-sentinel/scripts/src/process.rs",
         "skills/runtime-sentinel/scripts/src/report.rs",
-        "skills/rustchain-mcp/README.md",
-        "skills/rustchain-mcp/SKILL.md",
-        "skills/rustchain-mcp/evangelist_agent.py",
-        "skills/rustchain-mcp/glama.json",
-        "skills/rustchain-mcp/openai_gpt_action_bottube.json",
-        "skills/rustchain-mcp/openai_gpt_action_rustchain.json",
-        "skills/rustchain-mcp/pyproject-langchain.toml",
-        "skills/rustchain-mcp/pyproject-mcp.toml",
-        "skills/rustchain-mcp/pyproject.toml",
-        "skills/rustchain-mcp/rustchain_langchain/__init__.py",
-        "skills/rustchain-mcp/rustchain_langchain/tools.py",
-        "skills/rustchain-mcp/rustchain_mcp/__init__.py",
-        "skills/rustchain-mcp/rustchain_mcp/server.py",
         "skills/saas-metrics-coach/SKILL.md",
         "skills/saas-metrics-coach/_meta.json",
         "skills/saas-metrics-coach/assets/input-template.md",
@@ -102251,54 +102128,6 @@
       "path": "engineering/bowen31337-rust-analyzer-lsp",
       "files": [
         "SKILL.md"
-      ]
-    },
-    {
-      "id": "rustchain-mcp",
-      "name": "rustchain-mcp",
-      "description": "",
-      "category": "algorithm",
-      "version": "1.0.0",
-      "icon": "icon-solutions",
-      "path": "algorithm/rustchain-mcp",
-      "files": [
-        "README.md",
-        "SKILL.md",
-        "evangelist_agent.py",
-        "glama.json",
-        "openai_gpt_action_bottube.json",
-        "openai_gpt_action_rustchain.json",
-        "pyproject-langchain.toml",
-        "pyproject-mcp.toml",
-        "pyproject.toml",
-        "rustchain_langchain/__init__.py",
-        "rustchain_langchain/tools.py",
-        "rustchain_mcp/__init__.py",
-        "rustchain_mcp/server.py"
-      ]
-    },
-    {
-      "id": "rustchain-mcp",
-      "name": "rustchain-mcp",
-      "description": "",
-      "category": "operations",
-      "version": "1.0.0",
-      "icon": "icon-solutions",
-      "path": "operations/openclaw-master-skills/skills/rustchain-mcp",
-      "files": [
-        "README.md",
-        "SKILL.md",
-        "evangelist_agent.py",
-        "glama.json",
-        "openai_gpt_action_bottube.json",
-        "openai_gpt_action_rustchain.json",
-        "pyproject-langchain.toml",
-        "pyproject-mcp.toml",
-        "pyproject.toml",
-        "rustchain_langchain/__init__.py",
-        "rustchain_langchain/tools.py",
-        "rustchain_mcp/__init__.py",
-        "rustchain_mcp/server.py"
       ]
     },
     {

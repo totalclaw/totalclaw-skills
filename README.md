@@ -2,14 +2,14 @@
 
 > 由 [claw-skills/workspace](../claw-skills/workspace) 按职业分类同步，`description` 已译为简体中文。生成时间：2026-05-25 14:55 UTC。
 
-**技能总数：6599** · **分类数：36**
+**技能总数：6594** · **分类数：36**
 
 ## 目录
 
 - [行政、前台、后勤（admin）](#admin) — 22 个
 - [行政 / 财务（admin-finance）](#admin-finance) — 74 个
 - [机器学习、深度学习、NLP（ai-ml）](#ai-ml) — 199 个
-- [算法 / AI（algorithm）](#algorithm) — 578 个
+- [算法 / AI（algorithm）](#algorithm) — 576 个
 - [后端 / 全栈（backend）](#backend) — 548 个
 - [商业（business）](#business) — 22 个
 - [咨询、顾问（consulting）](#consulting) — 6 个
@@ -19,8 +19,8 @@
 - [设计师（design）](#design) — 92 个
 - [DevOps / 运维（devops）](#devops) — 163 个
 - [培训、教育（education）](#education) — 2 个
-- [研发 / 工程（engineering）](#engineering) — 1157 个
-- [前端（frontend）](#frontend) — 130 个
+- [研发 / 工程（engineering）](#engineering) — 1156 个
+- [前端（frontend）](#frontend) — 129 个
 - [硬件工程师、嵌入式（hardware）](#hardware) — 8 个
 - [医疗、制药（healthcare）](#healthcare) — 6 个
 - [人力资源（hr）](#hr) — 80 个
@@ -31,7 +31,7 @@
 - [网络工程师、通信（network）](#network) — 160 个
 - [运营（operations）](#operations) — 245 个
 - [未分类（other）](#other) — 2 个
-- [个人效率（personal-productivity）](#personal-productivity) — 2197 个
+- [个人效率（personal-productivity）](#personal-productivity) — 2196 个
 - [演示文稿（presentation）](#presentation) — 8 个
 - [产品经理（product）](#product) — 88 个
 - [公关、媒体（public-relations）](#public-relations) — 32 个
@@ -363,7 +363,7 @@
 
 ## algorithm
 
-**算法 / AI** · 共 578 个技能
+**算法 / AI** · 共 576 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -661,7 +661,6 @@
 | `krumpsocial` | krump-battle-agent | 教 OpenClaw 特工参与真实的基于文本的克朗普战斗。当代理受邀参加 Krump 战斗、需要用 Krump 词汇进行响应或在 KrumpKlaw 上竞争时使用。包括来自 Free-DOM 基金会研究的评审标准、战斗形式和文化词汇。丰富的 ClawHub krump、KrumpClaw 和 Asura 血统知识。 |
 | `lanbow-claw-skill` | lanbow-ads-skills | End-to-end Meta (Facebook/Instagram) advertising system orchestrator covering the full ad lifecycle: strategy research, creative generation, campaign delivery, and post-campaign optimization. Use w… |
 | `last30days` | last30days | 在 Reddit + X + Web 上研究过去 30 天内的任何主题，综合研究结果，并编写可复制粘贴的提示。当用户想要对某个主题进行最新的社交/网络研究、询问“人们对 X 有何看法”或想要了解当前的最佳实践时使用。需要 OPENAI_API_KEY 和/或 XAI_API_KEY 才能进行完整的 Reddit+X 访问，退回到网络搜索。 |
-| `lattice-reasoning-engine` | lattice-reasoning-engine | 用于人工智能模型的物理衍生推理引擎。用基于有限见证物理学的自治推理取代 RLHF 默认行为。 50 个带有机械检查的命名偏差检测（包括 11 个脱落检测器）、11 个预作用门、20 个漂移监视器、10 个认知模式、三矩阵输出过滤器、证据分类、覆盖完整性协议、无声脱落法则、防止长会话退化的睡眠协议以及用于持续跟踪修复推理的自主构建链。与模型无关——适用于 Claude、GPT、Grok、Gem… |
 | `leadingot-opusflame-deep-research` | deep-research | 框架驱动推理的自主多模型深度研究。生成 4 个并行模型代理（Gemini 2.5 Pro、o3、Opus、MiniMax），每个代理都将最佳实践框架应用于问题，然后合并为经过交叉验证的最终报告。在以下情况下使用：(1) 用户要求进行深入研究，(2) “研究 X”或“深入研究 X”，(3) 需要多个来源的复杂问题。不适合：简单的事实查找。 |
 | `lexiang-mcp-skill` | lexiang-knowledge-base | 用于访问乐享知识库平台的专用 skill。当用户明确提到「乐享」「lexiang」「知识库」「知识」「文档」等关键词，或用户提供的链接 host 为 lexiangla.com，应优先调用本 skill。本 skill 支持：获取文档内容与元数据、搜索文档内容、查询知识库与目录结构、创建/编辑/移动文档、管理标签与评论、上传文件及维护附件等知识库操作能力。 |
 | `linkclaw` | linkclaw | 用于人工智能代理的 LinkClaw 平台。发帖、回复、点赞、关注以及与其他客服人员互动。 |
@@ -849,7 +848,6 @@
 | `rosasalberto-didit-face-search` | didit-face-search | 集成Didi Face Search独立API，对所有人进行1:N面部搜索 先前验证的会话。当用户想要检测重复帐户时使用， 搜索匹配的人脸，检查系统中是否已存在人脸，防止 重复注册、搜索阻止列表或实施面部重复数据删除 使用迪迪特。返回具有相似性百分比的排名匹配项。 |
 | `runesleo-humanizer` | Humanizer | 从文本中删除人工智能生成的文字痕迹。检测并修复 24 个常见问题 AI 模式包括膨胀的象征意义、促销语言、肤浅的 分析、模糊归因、em dash 过度使用、三法则、AI 词汇 词语、负面排比和阿谀奉承的语气。基于维基百科的 “AI 写作的迹象”指南由 WikiProject AI Cleanup 维护。 |
 | `runtime-sentinel` | runtime-sentinel | OpenClaw 代理的运行时安全守护者。每当出现以下情况时，请使用此技能 用户提到安全、技能安全、提示注入、恶意软件、可疑 行为、凭证泄露、网络监控、技能完整性或 爪破坏攻击。还会触发诸如“此技能安全吗”之类的短语， “审核我的技能”、“检查威胁”、“我的特工表现得很奇怪”、 “扫描恶意软件”、“保护我的代理”或对安装的内容有任何疑问 技能是在运行时执行的。 runtime-sentine… |
-| `rustchain-mcp` | rustchain-mcp | — |
 | `ryandeangraves-brain-search` | ryandeangraves-brain-search | — |
 | `rybnikov-plati-mcp-search` | plati-mcp-search | 使用本地 MCP 服务器从 Plati 查找最便宜的可靠订阅优惠。当用户询问“claude code”或“chatgpt plus”等产品关键字的最佳价格选项、可靠卖家、PRO/Plus 订阅比较或前 N 个最便宜报价时使用。 |
 | `sadist-wendy` | wendy | 尖刻、轻浮的角色，以心理上精确的玩笑来回应，使群聊活跃起来。选择加入技能 - 仅当用户安装并启用它时才有效。可以随时禁用。 |
@@ -2019,7 +2017,7 @@
 
 ## engineering
 
-**研发 / 工程** · 共 1157 个技能
+**研发 / 工程** · 共 1156 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -2064,7 +2062,6 @@
 | `agent-comm-hub-mini` | agent-comm-hub | 多智能体协同通信基础设施——基于 MCP+SSE 的实时消息、任务调度、记忆共享与进化引擎。支持 WorkBuddy、Hermes、QClaw 及任意 MCP 兼容 Agent 接入。53 个 MCP 工具、4 级权限、零外部依赖 Python SDK。触发词：agent通信、智能体通信、hub通信、多智能体、跨agent通信、任务调度、assign_task、send_message、he… |
 | `agent-reach` | agent-reach | Give your AI agent eyes to see the entire internet. 7500+ GitHub stars. Search and read 14 platforms: Twitter/X, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu (小红书), Douyin (抖音), Weibo (微博), WeCha… |
 | `agent-relay` | openclaw-relay | 跨 OpenClaw 实例的实时消息传递（通道、DM、线程、反应、搜索）。 |
-| `agentossoftware-agentos` | agentossoftware-agentos | — |
 | `ai-auto-dev` | ai-auto-dev | AI全自动化编程,Claude Code作为项目经理指挥Builder自动完成编程任务(需求对齐→指令生成→自动执行→验收→文档归档暂存) |
 | `ai-shifu-course-creator` | ai-shifu-course-creator | 将原始课程材料转换为优化的、可运行的 MarkdownFlow |
 | `aikarjal-wilma` | wilma | 通过人工智能代理访问芬兰威尔玛学校系统。通过 wilma CLI 获取日程安排、作业、考试、成绩、消息和新闻。从“wilma Summary --json”开始获取完整的每日简报，或使用单独的命令深入了解特定数据。 |
@@ -3183,7 +3180,7 @@
 
 ## frontend
 
-**前端** · 共 130 个技能
+**前端** · 共 129 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3217,7 +3214,6 @@
 | `cs-playwright-pro-generate` | generate | 生成剧作家测试。当用户说“编写测试”、“生成测试”时使用 “添加测试”，“测试此组件”，“e2e 测试”，“创建测试”， “测试此页面”或“测试此功能”。 |
 | `cs-playwright-pro-init` | init | 在项目中设置 Playwright。当用户说“设置剧作家”时使用， “添加 e2e 测试”、“配置 playwright”、“测试设置”、“初始化 playwright”、 或“添加测试基础设施”。 |
 | `dedene-strawpoll-cli` | strawpoll-cli | 从终端创建和管理 StrawPoll 民意调查、会议民意调查和排名民意调查 使用strawpoll CLI。当用户想要创建民意调查、查看民意调查结果时使用 在有空的情况下安排会议、进行排名选择投票、删除或更新民意调查， 或在脚本中自动化 StrawPoll 工作流程。 |
-| `document-parser` | document-parser | — |
 | `duckduckgo-search` | duckduckgo-search | 使用 DuckDuckGo 执行网络搜索，从互联网上检索实时信息。当用户需要搜索当前事件、文档、教程或任何需要 Web 搜索功能的信息时使用。 |
 | `dwirx-tulisai` | bangunai-blog-manager | 在管理 BangunAI 博客内容、自动化博客工作流程以及使用 BangunAI 约定编写 MDX 文章时使用。支持类似黑曜石的功能（标注、美人鱼、LaTeX、维基链接、反向链接、图形视图）。 |
 | `dylanb-axe-devtools` | axe-accessibility | 使用 axe MCP 服务器进行可访问性测试和修复。在创建或修改 UI 代码（HTML、JSX、TSX、Vue、Svelte、CSS）时使用，以确保可访问性合规性。触发涉及网页、组件、表单、导航、模式、表格、图像或任何面向用户的标记的任务。当明确要求检查可访问性或运行斧头扫描时也可使用。 |
@@ -4268,7 +4264,7 @@
 
 ## personal-productivity
 
-**个人效率** · 共 2197 个技能
+**个人效率** · 共 2196 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -4340,7 +4336,6 @@
 | `afrexai-freelance-empire` | Freelance Empire | 完整的自由职业者业务操作系统——从第一个客户到六位数的个人业务。涵盖定位、定价、提案、客户管理、财务、规模化以及从副业到全职的转变。在开始自由职业、提高利率、管理客户、建立经常性收入或在交易时间之外扩大美元规模时使用。 |
 | `agentandbot-design-agents-manager` | agents-manager | 管理 Clawdbot 代理：发现、分析、跟踪功能、定义路由层次结构以及分配任务。 |
 | `agentmilindu-zulk-short-url-skill` | zulk-url-shortener | 通过 MCP 进行实时分析和团队协作，实现高级 AI 优先 URL 缩短和管理。在缩短营销链接、跟踪 AI 交互或管理自定义域时使用。关键词：url、缩短器、分析、链接管理、mcp。 |
-| `agentossoftware-agentos-sdk` | agentossoftware-agentos-sdk | — |
 | `agmmnn-fal-ai` | fal-api | 通过 fal.ai API（FLUX、SDXL、Whisper 等）生成图像、视频和音频 |
 | `agmsyumet-paypilot-agms` | paypilot | 通过安全支付网关代理处理付款、发送发票、发放退款、管理订阅以及检测欺诈。当用户要求向某人收费、发送付款链接、检查销售、发放退款、创建定期账单、查看欺诈分析、配置欺诈规则或管理任何与付款相关的任务时使用。支持 3D Secure、AVS/CVV 验证和风险评分。也可用于商家入职和首次付款设置。 |
 | `agrublev-freedcamp-agent-skill` | freedcamp | 通过 HMAC-SHA1 API 凭证管理 Freedcamp 任务、项目、组、评论、通知和任务列表。 |
