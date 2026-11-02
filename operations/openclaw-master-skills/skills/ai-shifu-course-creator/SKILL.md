@@ -1,8 +1,7 @@
 ---
 name: ai-shifu-course-creator
-description: Convert raw course material into optimized, runnable MarkdownFlow
-  teaching scripts and deploy them as live courses through a five-phase pipeline
-  covering segmentation, orchestration, generation, optimization, and deployment.
+description: 通过涵盖切分、编排、生成、优化和部署的五阶段流水线，将原始课程素材转换为优化的、可运行的
+  MarkdownFlow 教学脚本，并将其部署为实时课程。
 ---
 
 # Course Creator
@@ -567,6 +566,581 @@ Can normalize:
 See `references/report-template.md`.
 
 ## Examples
+
+- `examples/pipeline-full.md`
+- `examples/segmentation-only.md`
+- `examples/generation-only.md`
+- `examples/optimization-only.md`
+- `examples/fallback-mode.md`
+- `examples/end-to-end-deploy.md`
+- `examples/deploy-only.md`
+
+---
+
+## 中文说明
+
+# 课程创作器（Course Creator）
+
+将原始课程素材转换为可运行、已优化的 MarkdownFlow 课时脚本，并将其部署为实时的 AI-Shifu 课程。
+
+## 执行模式
+
+- 标准模式（默认）：输入质量足够；完整运行所请求的各阶段。
+- 降级模式：输入不完整或质量较低；产出粗略输出，标记不确定之处，并提供有针对性的重跑提示。
+
+## 语言判定策略
+
+完整策略参见 `references/language-resolution.md`。
+
+按以下严格优先级判定目标语言：
+1. `explicit_output_language_request`
+2. `target_language_parameter`
+3. `session_language_preference`
+4. `prompt_language_detection`
+5. `source_material_dominant_language`
+6. `default_fallback_language`（`en-US`）
+
+## 创作控制输入
+
+在所有阶段中使用以下可选控制项：
+
+- `course_profile`（json）：受众水平、先修水平、课时时长目标、课时数量目标和测评模式。
+- `delivery_constraints`（json）：交互密度、平台限制、必讲主题、回避主题，以及不可更改的源片段。
+
+推荐的对象结构参见 `references/input-contract.md`。
+
+## 输出边界
+
+- 最终输出仅为面向学习者的教学内容。
+- 创作规则、流水线注释和流程说明保留在技能文档与参考资料中，不出现在课时输出里。
+- 内部设计注释仅在需要时以 HTML 注释形式出现。
+
+## 流水线概览
+
+```
+Phase 1: Segmentation → Phase 2: Orchestration → Phase 3: Generation → Phase 4: Optimization → Phase 5: Deployment
+```
+
+## 使用路径
+
+### 路径 A：端到端
+
+运行全部五个阶段，从原始素材一直到实时部署的课程。
+
+1. 阶段 1：将原始素材切分为语义单元。
+2. 阶段 2：编排课时边界并生成脚本。
+3. 阶段 3：生成每个课时的 MarkdownFlow 脚本（由阶段 2 内部调用）。
+4. 阶段 4：审核并优化最终脚本。
+5. 阶段 5：构建、导入并发布到 AI-Shifu 平台。
+
+### 路径 B：仅创作
+
+运行阶段 1–4 以产出优化的 MDF 脚本，但不部署。子路径：
+- **仅切分**：单独运行阶段 1，得到结构化片段供人工审阅。
+- **仅生成**：在已有片段上单独运行阶段 3，产出课时脚本。
+- **仅优化**：单独运行阶段 4，审核并改进现有的 MarkdownFlow 脚本。
+
+### 路径 C：仅部署
+
+单独运行阶段 5，将已有的 MDF 文件部署到 AI-Shifu 平台。
+
+### 路径 D：管理现有
+
+对平台上已有的课程使用阶段 5 的管理命令（list、show、update、rename、reorder、delete、publish、archive）。
+
+---
+
+## 阶段 1：切分（Segmentation）
+
+将杂乱的课程源素材转化为可靠的中间结构，供下游课时生成使用。
+
+### 工作流
+
+1. 在不改变含义的前提下，去除填充语和重复表述。
+2. 标记不可变块：代码、图片和表格。
+3. 按语义连贯性切分，而非仅依据标题。
+4. 提出课时边界，每个课时配一个核心问题。
+5. 返回与源关联的结构化片段。
+
+### 片段 Schema
+
+每个片段包含：
+- `segment_id`
+- `segment_type`（`concept`、`example`、`code`、`image`、`exercise`、`transition`）
+- `core_point`
+- `preserve_block`（`yes` 或 `no`）
+- `source_span`
+
+### 迁移信号
+
+为下游教学质量捕获以下字段：
+- `learner_hook`：能触发学习者反思的陈述。
+- `evidence_type`：history、phenomenon、data、mechanism 或 conclusion 之一。
+- `visual_cue`：适合 SVG/HTML 视觉支持的片段。
+- `concept_conflict`：用于认知对比的候选观点冲突。
+- `boundary_cue`：有效性边界的线索。
+- `action_cue`：可转化为即时或分阶段行动的线索。
+- `density_cue`：不应被稀释的高信息密度块。
+- `quote_cue`：值得保留的原始措辞。
+- `visual_text_pair_cue`："先视觉、后解释"块的线索。
+- `interaction_intent_cue`：意图标签，如 diagnose、branch、calibrate、compare。
+- `compare_cue`：前后对比的候选提示词。
+
+### 阶段 1 输出
+
+- 有序片段列表。
+- 课时边界候选。
+- 每个课时一个核心问题。
+- 保留块索引。
+- 完整的迁移信号包。
+
+参见 `references/segmentation-rules.md`。
+
+### 阶段 1 校验
+
+- 片段输出以可追溯的顺序覆盖所有有效的源跨度。
+- 代码/图片/表格块保持原有位置和格式。
+- 每个课时候选都对应一个核心问题。
+- 迁移信号字段完整且下游可用。
+- 清理不改变关键事实或术语。
+
+---
+
+## 阶段 2：编排（Orchestration）
+
+通过协调切分与生成，将原始课程素材转换为可运行的课时级 MarkdownFlow 脚本。
+
+### 工作流
+
+1. 规范化源顺序并合并输入素材。
+2. 运行阶段 1 进行清理和语义切分。
+3. 生成课时切分候选，每个配一个核心问题。
+4. 运行阶段 3 生成课时级 MarkdownFlow 脚本。
+5. 构建课程索引和全局变量表。
+6. 通过严格门控仅重算失败的课时。
+
+### 强制门控
+
+所有门控必须通过：
+- 代码块逐字符保留。
+- 图片链接和相对位置保留。
+- 每个课时解决一个核心问题。
+- 每个课时至少包含一个有效的 MarkdownFlow 交互，总计最多五个交互。
+- 每个课时包含最小教学闭环：铺垫、讲解、交互、收尾。
+- 课时语言面向学习者，而非流水线旁白。
+- 每个课时至少包含一个深化交互（校准、边界检查或反直觉提示）。
+- 行动任务要么可立即执行，要么明确关联到后续模块。
+- 变量命名一致且可追溯。
+- 面向学习者的文本中无未解析的占位变量。
+- 不要将整个课时包裹在确定性块中（`=== ===` 或 `!=== !===`）。
+- 确定性块仅保留给法律或操作上固定的陈述。
+- 如果某张图片必须保持不变，对每张图片使用单行确定性语法。
+- 在教学块之间使用 `---` 以保持节奏可读。
+- 每个变量收集步骤必须产生即时反馈和下游影响。
+- 核心知识点需要视觉 + 文本解释相结合。
+- 连续变量收集不得超过三个变量。
+- 不要重复收集同一变量，除非明确标记为分阶段对比。
+- 绝不引用未收集的变量。
+- 交互提示必须具体且可直接作答。
+- 避免课时之间交互语义重复，除非对比意图明确。
+- `*_viewpoint_check` 交互必须按选项分支并驱动不同的后续步骤。
+- 每个交互变量都必须产生可见的下游影响。
+
+### 重跑规则
+
+- 仅重算受影响的课时。
+- 当共享变量变化时，重算依赖关联的课时。
+- 仅当全局源顺序变化时，才重算整门课程。
+
+### 失败处理
+
+当源质量较弱时：
+- 先交付粗略的课时草稿。
+- 明确标记不确定的跨度。
+- 以尽力而为的方式继续生成，而非停止。
+
+### 阶段 2 输出
+
+- 课时 MarkdownFlow 脚本（每课时一个文件）。
+- 课程索引（课时 id、标题、核心问题、源映射）。
+- 全局变量表（定义、使用、跨课时引用）。
+
+参见 `references/output-contract.md` 和 `references/preservation-rules.md`。
+
+### 阶段 2 校验
+
+- 课时脚本、课程索引和变量表全部齐备。
+- 代码/图片保留精确且位置安全。
+- 每个课时满足单核心问题与交互上限规则。
+- 不存在未解析变量或空操作交互。
+- 降级输出包含明确的不确定性标记和重跑提示。
+
+---
+
+## 阶段 3：生成（Generation）
+
+为每个课时生成可运行的 MarkdownFlow 脚本。
+
+### 教学模式基线
+
+除非课时内容需要有理由的变体，否则使用以下默认设置：
+
+1. 仅使用面向学习者的语言。
+2. 变量收集分散进行，不要前置集中。
+3. 构建从观察到机制再到结论的证据链。
+4. 对抽象概念采用先视觉后文本的讲解。
+5. 每个收集的变量都必须立即影响下游内容。
+6. 至少包含一个深化交互（校准、边界检查或误区纠正）。
+7. 至少包含一个可复用的交付物。
+8. 行动步骤必须可立即执行，或明确分阶段安排到下游课时。
+9. 仅当允许跨课时依赖时，才使用承接陈述。
+10. 避免在面向学习者的文本中暴露内部创作术语。
+11. 保持交互提示具体且可作答。
+12. `*_viewpoint_check` 提示必须以不同的反馈路径分支。
+13. 仅当作为分阶段对比呈现时，才允许重复的交互模式。
+
+参见 `references/teaching-patterns.md` 和 `references/cognitive-techniques.md`。
+
+### 单课时生成策略
+
+必需锚点：
+1. 开篇目标加视觉封面。
+2. 证据链讲解。
+3. 至少一个具有可见下游效果的有效交互。
+4. 至少一个可复用的交付物。
+5. 以总结或决策检查点收尾课时。
+
+可选模块：
+- 观点校准。
+- 误区纠正。
+- 双交付物（理解 + 行动）。
+- 跨课时衔接句。
+- 额外的视觉-文本强化块。
+
+### 变量策略
+
+- 每个模块最多收集一个变量为佳。
+- 每个课时最多五个交互（推荐三到四个）。
+- 反馈之前连续变量收集不超过三个。
+- 尽可能复用全局变量；仅在必要时添加课时局部变量。
+- 每个变量都必须具备下游用途（分支、深度控制或交付物变体）。
+- 面向学习者的文本中无未解析占位符。
+- 不要重复收集同一变量，除非明确标记为分阶段对比。
+- 即使变量名不同，也要防止语义重复。
+
+### 视觉-文本协调
+
+- 默认在每个课时中包含一个 SVG 封面。
+- 每个核心概念必须至少包含一组视觉加解释配对。
+- 视觉压缩结构；文本解释机制、边界和陷阱。
+- 必要时用生成的 SVG/HTML 视觉替换不稳定的源图片。
+
+### 交互设计
+
+- 除非有理由，每个课时使用不超过一个 `viewpoint_check`。
+- 每个 `viewpoint_check` 必须触发一个具体的后续行动。
+- 如果使用"复述-边界-反直觉"模式，按选项分支并配以不同内容。
+
+### 阶段 3 输出
+
+每个课时返回：
+- `lesson_id`
+- `lesson_title`
+- `mdf_script`
+- `used_variables`
+- `depends_on_lessons`
+
+参见 `references/lesson-template.md`。
+
+### 阶段 3 校验
+
+- 存在最小教学闭环（铺垫、讲解、交互、收尾）。
+- 交互结果可见地改变下游内容。
+- 变量安全规则通过（先收集后引用、无重复收集）。
+- 核心概念满足视觉加文本协调。
+- 脚本保持为有效且可运行的 MarkdownFlow。
+
+---
+
+## 阶段 4：优化（Optimization）
+
+审核并改进现有的 MarkdownFlow 教学提示词。本阶段不用于从零撰写。
+
+### 何时使用
+
+- 针对源素材的差距分析。
+- 在不全面重写的情况下提升脚本质量。
+- 保持章节风格一致并降低运行时失败风险。
+
+### 核心方法
+
+1. 从低摩擦切入点开始（封面视觉 + 一个轻量交互）。
+2. 确保交互能改变下游逻辑。
+3. 保持结构由内容驱动，而非由模板驱动。
+4. 构建证据链：观察/历史 -> 机制/数据 -> 结论。
+5. 用视觉表现抽象结构，用文本表现机制与边界。
+6. 添加带分支反馈的观点校准。
+7. 为重大误区提供具体的纠正行动。
+8. 保持交付物可执行且可复用。
+9. 稳定语法和变量使用。
+
+参见 `references/optimization-methodology.md`。
+
+### 高标准约束
+
+- 用 `---` 分隔知识块。
+- 默认包含课时封面视觉。
+- 每个课时交互上限保持为五个（推荐三到四个）。
+- 将交互置于决策点，而不仅在课时开头。
+- 每个交互都必须触发即时反馈加下游影响。
+- 连续变量收集限制为三个。
+- 面向学习者的文本中无未收集变量。
+- 将全局变量收集分散到各课时。
+- 不要重复收集同一变量，除非标记为分阶段对比。
+- 即使变量名不同，也将语义重复视为重复。
+- 使用稳定的输入语法：`?[%{{var}}...prompt]`。
+- 保持收尾结构与课时相称；交互式收尾为可选。
+- 每个核心概念都需要视觉加文本解释。
+- 避免在面向学习者的文案中使用内部创作术语。
+- 保持提示词具体且可作答。
+- `*_viewpoint_check` 交互必须按选项分支。
+- 保留源信息密度；不要以牺牲实质换取流畅。
+
+### 优化工作流
+
+1. 界定范围（单课时与整门课程）。
+2. 构建覆盖矩阵：源要点 -> 脚本覆盖。
+3. 标注问题类别：
+   - `coverage_gap`
+   - `meaning_shift`
+   - `explanation_clarity`
+   - `interaction_no_branching`
+   - `visual_constraints_missing`
+   - `variable_or_syntax_risk`
+4. 优先应用最小的安全编辑。
+5. 在最终输出前运行清单校验。
+6. 为每个核心概念重新检查视觉-文本配对。
+7. 重新检查变量生命周期（收集、引用时机、复用）。
+8. 重新检查交互提示中的语义重复。
+9. 重新检查观点分支与下游行动耦合。
+
+参见 `references/review-checklist.md`。
+
+### 必需的输出风格
+
+- 先呈现结论和风险等级。
+- 然后按问题类别提供分组的变更列表。
+- 使用文件级引用以便追溯。
+- 如果存在重复的脚本版本，声明权威版本。
+- 如果不允许跨课时依赖，移除依赖文本和未绑定的承接变量。
+
+### 常见失败模式
+
+- 只做结构编辑而未恢复内容深度。
+- 过度抽象导致偏离源含义。
+- 隐藏的跨课时变量导致运行时失败。
+- 模糊的提示词使模型无法可靠执行。
+- 观点选项仍返回相同的反馈。
+- 用不同变量名重复语义相同的问题。
+- 视觉任务缺少解释文本。
+- 以牺牲课时特异性为代价的僵化模板一致性。
+
+### 阶段 4 校验
+
+- 先呈现结论和风险等级。
+- 所有问题类别都已完整审核。
+- `viewpoint_check` 交互能分支并触发不同的后续行动。
+- 移除了未收集变量引用和语义重复的交互。
+- 输出保持可运行，且不损失源信息密度。
+
+---
+
+## 阶段 5：部署（Deployment）
+
+将优化后的 MDF 课时脚本部署到 AI-Shifu 平台，作为实时课程。
+
+### 前置要求
+
+- 安装了 `requests` 和 `python-dotenv` 包的 Python 3。
+- CLI 脚本：`{skillDir}/scripts/shifu-cli.py`
+
+### 认证
+
+完整的登录流程参见 `references/cli-reference.md`。
+
+当没有有效 token 时，引导用户完成登录流程：
+1. 让用户选择所在区域（中国大陆 / 非中国大陆）。
+2. 中国大陆：通过 `shifu-cli.py login` 使用短信登录流程。
+3. 非中国大陆：指导用户手动登录，并在 `{skillDir}/.env` 中设置 `SHIFU_TOKEN`。
+
+始终使用 CLI 命令。绝不直接发起原始 HTTP/API 调用。
+
+### 课程目录
+
+部署前必须将 MDF 课时脚本组织到课程目录中。完整规范参见 `references/course-directory-spec.md`。
+
+当从阶段 4 继续（路径 A）时，自动将优化后的脚本写入课程目录结构。
+
+### CLI 快速参考
+
+核心部署命令：
+
+```bash
+build --course-dir ./course-a/                          # Build shifu-import.json (offline)
+import --new --json-file ./course-a/shifu-import.json   # Import as new course
+publish <shifu_bid>                                      # Make course live
+show <shifu_bid>                                         # Verify course structure
+```
+
+完整命令参考参见 `references/cli-reference.md`，JSON schema 参见 `references/import-json-format.md`。
+
+### 部署工作流
+
+**从流水线（路径 A 续）：**
+1. 将阶段 4 输出写入课程目录（`lessons/`、`README.md`、`system-prompt.md`、可选 `structure.json`）。
+2. 运行 `build --course-dir <dir>` 生成 `shifu-import.json`。
+3. 运行 `import --new --json-file <dir>/shifu-import.json` 创建课程。
+4. 运行 `publish <shifu_bid>` 使其上线。
+5. 通过平台 URL 验证。
+
+**独立部署（路径 C）：**
+1. 确保课程目录已备好 MDF 文件。
+2. 如上运行 `build`、`import`、`publish`。
+
+### 常用管理
+
+使用以下命令进行日常课程操作（路径 D）：
+
+```bash
+list                                                   # List all courses
+show <shifu_bid>                                       # Show course outline
+update-meta <shifu_bid> --name "..." --description "..."
+update-lesson <shifu_bid> <outline_bid> --mdf-file updated.md
+rename-lesson <shifu_bid> <outline_bid> --name "New Name"
+reorder <shifu_bid> --order bid1,bid2,bid3
+delete-lesson <shifu_bid> <outline_bid>
+publish <shifu_bid>
+archive <shifu_bid>
+```
+
+### 验证
+
+在任何部署或管理操作后，验证结果：
+1. 管理控制台：`https://app.ai-shifu.cn/shifu/<shifu_bid>`（cn）或 `https://app.ai-shifu.com/shifu/<shifu_bid>`（global）
+2. 预览：`https://app.ai-shifu.cn/c/<shifu_bid>?preview=true`
+3. 检查每个课时的 MDF 内容、变量收集和交互逻辑。
+
+### 阶段 5 校验
+
+- 导入无错误完成。
+- 课程可通过平台 URL 访问。
+- 课时数量和结构与源目录一致。
+- 已发布课程在预览模式下可访问。
+
+---
+
+## MarkdownFlow 语法（必需）
+
+快速参考参见 `references/markdownflow-spec.md`。
+
+1. 变量：
+   - 引用使用 `{{var_name}}`。
+   - 变量名不能包含空格。
+   - 未定义变量默认为 `"UNKNOWN"`。
+
+2. 交互：
+   - 单选：`?[%{{var}} Option A | Option B | Option C]`
+   - 多选：`?[%{{var}} Option A || Option B || Option C]`
+   - 输入：`?[%{{var}} ... enter your answer]`
+   - 按钮 + 输入：`?[%{{var}} Option A | Option B | ...Other, please specify]`
+
+3. 片段：
+   - 片段之间使用 `---`。
+   - 每个片段应服务于一个清晰的教学目标。
+
+4. 确定性输出：
+   - 单行固定文本：`===fixed text===`
+   - 多行固定文本：
+   ```md
+   !===
+   Line 1
+   Line 2
+   !===
+   ```
+
+5. 创作原则：
+   - 脚本文本应引导生成行为。
+   - 不要将完整润色好的学习者文案作为固定文本输出。
+   - 绝不将整个课时正文锁定在确定性块内。
+   - 对于固定图片，每张图片使用一行确定性语句。
+   - 每次交互后，复述学习者的选择并在下游内容中反映它。
+   - 对于输入提示，包含示例措辞以减少空白回复。
+   - 使用稳定的输入语法：`?[%{{var}}...prompt]`。
+
+## 共享约束
+
+### 保留规则
+
+参见 `references/preservation-rules.md`。
+
+必须保留：
+- 代码内容和围栏语言。
+- 图片 URL、替代文本和相对位置。
+- 领域术语和事实陈述。
+
+可以规范化：
+- 口语填充语。
+- 断句和标点。
+- 冗余过渡。
+
+### 变量规则
+
+- 先收集后引用；绝不使用未收集的变量。
+- 反馈之前连续变量收集不超过三个。
+- 每个课时最多五个交互（推荐三到四个）。
+- 每个变量都必须产生下游用途。
+- 面向学习者的文本中无未解析占位符。
+- 不要重复收集同一变量，除非明确标记为分阶段对比。
+- 即使变量名不同，也要防止语义重复。
+- 尽可能复用全局变量。
+
+### 交互规则
+
+- 每个课时至少包含一个深化交互（校准、边界检查或误区纠正）。
+- 交互提示必须具体且可直接作答。
+- `*_viewpoint_check` 交互必须按选项分支并驱动不同的后续步骤。
+- 避免课时之间交互语义重复，除非对比意图明确。
+- 每个交互变量都必须产生可见的下游影响。
+
+## 校验检查点
+
+### 阶段 1（切分）
+- 源跨度可追溯性和不可变块保留。
+- 每个课时候选一个核心问题。
+
+### 阶段 2（编排）
+- 所有强制门控通过。
+- 课程索引、变量表和课时脚本完整。
+
+### 阶段 3（生成）
+- 教学闭环、变量安全、视觉-文本协调。
+- 脚本为有效可运行的 MarkdownFlow。
+
+### 阶段 4（优化）
+- 所有问题类别已审核。
+- 交互分支和变量生命周期已校验。
+- 不损失源信息密度。
+
+### 阶段 5（部署）
+- 导入无错误完成。
+- 课程可访问且课时结构与源一致。
+- 已发布课程在预览模式下可访问。
+
+## 报告模板
+
+参见 `references/report-template.md`。
+
+## 示例
 
 - `examples/pipeline-full.md`
 - `examples/segmentation-only.md`

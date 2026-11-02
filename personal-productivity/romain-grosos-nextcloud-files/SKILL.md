@@ -178,3 +178,169 @@ See `references/api.md` for WebDAV/OCS endpoint details, PROPFIND properties, an
 
 ## Troubleshooting
 See `references/troubleshooting.md` for common errors and fixes.
+
+---
+
+## 中文说明
+
+# Nextcloud Skill
+
+完整的 Nextcloud 客户端：WebDAV（文件/文件夹）+ OCS（标签、用户信息）。零外部依赖——仅使用标准库（urllib）。
+凭据：`~/.openclaw/secrets/nextcloud_creds` · 配置：`~/.openclaw/config/nextcloud/config.json`
+
+## 触发短语
+
+当用户说出类似以下内容时，立即加载此技能：
+
+- "upload / save / write this file on Nextcloud / NC / cloud"
+- "create a folder on Nextcloud", "mkdir in NC"
+- "list / browse / show what's in [folder] on Nextcloud"
+- "search for [file] in NC", "find [file] on Nextcloud"
+- "read / get / download [file] from Nextcloud"
+- "rename / move / copy [file] on Nextcloud"
+- "check my storage quota", "how much space on NC"
+- "tag this file", "mark as favorite on Nextcloud"
+
+## 快速开始
+
+```bash
+python3 scripts/nextcloud.py config    # verify credentials + active config
+python3 scripts/nextcloud.py quota     # test connection + show storage
+python3 scripts/nextcloud.py ls /      # list root directory
+```
+
+## 安装设置
+
+```bash
+python3 scripts/setup.py       # interactive: credentials + permissions + connection test
+python3 scripts/init.py        # validate all configured permissions against live instance
+```
+
+> 只有当 `allow_write=true` 和 `allow_delete=true` 同时成立时，init.py 才会运行写入/删除测试。当 `allow_delete=false` 时，跳过写入测试——不会创建或遗留任何测试产物。
+
+**手动配置** - `~/.openclaw/secrets/nextcloud_creds`（chmod 600）：
+```
+NC_URL=https://cloud.example.com
+NC_USER=username
+NC_APP_KEY=app-password
+```
+应用密码：Nextcloud → Settings → Security → App passwords。
+
+**config.json** - 行为限制：
+
+| 键 | 默认值 | 作用 |
+|-----|---------|--------|
+| `base_path` | `"/"` | 将代理限制在某个子树（例如 `"/Jarvis"`） |
+| `allow_write` | `false` | mkdir、写入、重命名、复制（需显式启用） |
+| `allow_delete` | `false` | 删除文件和文件夹（需显式启用） |
+| `readonly_mode` | `false` | 覆盖项：无论上述设置如何均阻止所有写入 |
+
+> **安全默认值：** `allow_write` 和 `allow_delete` 默认均为 `false`。仅在需要时显式启用各项。结合受限的 `base_path`（例如 `"/Jarvis"`）以限制代理的作用范围。
+> **共享功能** 默认不包含。如需恢复，请参阅 README 中的说明。
+
+## 存储与凭据
+
+此技能读取并写入以下路径。所有用途均为有意为之且已记录在案：
+
+| 路径 | 写入者 | 用途 |
+|------|-----------|---------|
+| `~/.openclaw/secrets/nextcloud_creds` | `setup.py` | Nextcloud 凭据（NC_URL、NC_USER、NC_APP_KEY）。chmod 600。绝不提交到版本库。 |
+| `~/.openclaw/config/nextcloud/config.json` | `setup.py` | 行为限制（base_path、allow_write、allow_delete、readonly_mode）。不含密钥。不在技能目录内——可在 clawhub 更新后保留。 |
+
+凭据也可通过环境变量（`NC_URL`、`NC_USER`、`NC_APP_KEY`）提供，而非使用凭据文件。此技能会优先检查环境变量。
+
+**卸载时清理：** `clawhub uninstall nextcloud-files` 会移除技能目录。若要同时移除凭据和配置：
+```bash
+python3 scripts/setup.py --cleanup
+```
+重新安装时，会自动读取 `~/.openclaw/config/nextcloud/config.json` 处任何已有的配置。
+
+## 模块用法
+
+```python
+from scripts.nextcloud import NextcloudClient
+nc = NextcloudClient()
+nc.write_file("/Jarvis/notes.md", "# Notes\n...")
+nc.mkdir("/Jarvis/Articles")
+items = nc.list_dir("/Jarvis")
+```
+
+## CLI 参考
+
+```bash
+# Files & folders
+python3 scripts/nextcloud.py mkdir /path/folder
+python3 scripts/nextcloud.py write /path/file.md --content "# Title"
+python3 scripts/nextcloud.py write /path/file.md --file local.md
+python3 scripts/nextcloud.py write /path/file.md --content "new entry" --append
+python3 scripts/nextcloud.py read  /path/file.md
+python3 scripts/nextcloud.py rename /old /new
+python3 scripts/nextcloud.py copy   /src /dst
+python3 scripts/nextcloud.py delete /path
+python3 scripts/nextcloud.py exists /path          # exit 0/1
+
+# Listing & search
+python3 scripts/nextcloud.py ls /path --depth 2 --json
+python3 scripts/nextcloud.py search "keyword" --path /folder --limit 20
+
+# Favorites & tags
+python3 scripts/nextcloud.py favorite /path/file.md
+python3 scripts/nextcloud.py tags
+python3 scripts/nextcloud.py tag-create "research"
+python3 scripts/nextcloud.py tag-assign <file_id> <tag_id>
+
+# Account
+python3 scripts/nextcloud.py quota
+python3 scripts/nextcloud.py config
+```
+
+## 模板
+
+### 结构化工作区设置
+```bash
+python3 scripts/nc_setup.py --root Jarvis --folders Articles,LinkedIn,Recherche,Veille
+```
+
+### 追加到运行日志
+```python
+nc.append_to_file("/Jarvis/log.md", f"\n## {today}\n{entry}\n")
+```
+
+### 读取并更新 JSON 列表
+```python
+items = nc.read_json("/Jarvis/Veille/articles.json")
+items["articles"].append(new_article)
+nc.write_json("/Jarvis/Veille/articles.json", items)
+```
+
+### 创建后为文件打标签
+```python
+ls = nc.list_dir("/Jarvis/Articles", depth=1)
+file_id = next(f["file_id"] for f in ls if f["name"] == "article.md")
+tags = nc.get_tags()
+tag_id = next(t["id"] for t in tags if t["name"] == "published")
+nc.assign_tag(file_id, tag_id)
+```
+
+## 使用思路
+- 用 `base_path: "/Jarvis"` 将代理沙箱化——它无法触碰其他任何内容
+- 存储代理生成的 Markdown 文件，并在回复中自动分享一个只读链接
+- 用 `append_to_file` 维护滚动日志或更新日志
+- 用 `write_json` + `read_json` 在会话之间持久化状态
+- 按类别自动为文件打标签（research / draft / published）
+
+## 搭配使用
+
+| 技能 | 工作流 |
+|-------|----------|
+| **ghost** | 撰写一篇文章 → 将 Markdown 草稿保存到 NC → 发布到 Ghost |
+| **summarize** | 总结一个 URL → 将摘要保存为 `.md` 至 NC |
+| **gmail** | 接收附件 → 保存到 NC 以便归档 |
+| **obsidian** | 将 Obsidian 库笔记同步到 NC 用于远程备份 |
+| **self-improving-agent** | 将代理的学习记录写入 NC，形成持久、可搜索的历史 |
+
+## API 参考
+有关 WebDAV/OCS 端点细节、PROPFIND 属性和错误码，请参阅 `references/api.md`。
+
+## 故障排查
+有关常见错误及其修复方法，请参阅 `references/troubleshooting.md`。

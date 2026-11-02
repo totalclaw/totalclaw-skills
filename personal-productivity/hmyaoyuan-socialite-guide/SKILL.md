@@ -40,3 +40,50 @@ The full guide is located in the `docs/` directory relative to this file:
 
 ## Updates
 - Based on "OKComputer_未命名会话.zip" uploaded on 2026-02-14.
+
+---
+
+## 中文说明
+
+# 名媛拍照指南 (Socialite Photography Guide)
+
+## 描述
+为使用 AI 绘图工具（Nano Banana Pro）生成"名媛风"（Socialite Style）图片提供专业指导。包含关于灯光、构图、姿势、妆容、造型以及提示词工程公式的专业建议。
+
+**在以下情况下激活此技能：**
+- 用户想要"名媛"、"高级时装"、"奢华"、"网红"或"杂志"风格的照片。
+- 用户提到特定风格，如"老钱风"（Old Money）、"法式优雅"（French Chic）、"韩系名媛"（Korean Style）、"千金风"（Heiress）。
+- 用户需要关于魅力大片拍摄中的姿势或灯光的建议。
+
+## 资源
+完整指南位于相对于此文件的 `docs/` 目录中：
+- **核心宝典**：`docs/nanobanana_pro名媛拍照指南_完整版.md`（请先阅读此文件）
+- **风格**：`docs/nanobanana_pro名媛拍照指南_风格定位与场景搭配.md`
+- **技术**：`docs/nanobanana_pro名媛拍照指南_摄影技术篇.md`
+- **美妆**：`docs/nanobanana_pro_妆容造型指导.md`
+
+## 快速参考（公式）
+
+### 1. 风格公式
+- **松弛感 (Relaxed Chic)**：`soft natural lighting` + `relaxed pose` + `pastel color palette` + `cozy cafe/home setting`
+- **贵气感 (Expensive/Noble)**：`golden accents` + `flawless makeup` + `luxury hotel lobby` + `elegant jewelry`
+- **精致感 (Refined Detail)**：`symmetrical composition` + `detail-focused` + `soft shadows` + `premium fabrics (silk/tweed)`
+
+### 2. 灯光关键词
+- **黄金时刻**：`golden hour lighting`、`warm glow`、`backlight`
+- **影棚魅力**：`butterfly lighting`（用于面部）、`Rembrandt lighting`（用于氛围）、`softbox`
+- **电影感**：`cinematic lighting`、`moody shadows`、`film grain`
+
+### 3. 姿势关键词
+- **站姿**：`S-curve pose`、`side profile`、`weight on one leg`、`looking back over shoulder`
+- **坐姿**：`crossed legs`、`elegant sitting`、`leaning on armrest`、`holding coffee/champagne`
+- **手部**：`hand touching hair`、`hand on cheek`、`holding bag`
+
+## 使用方法
+1. **分析用户请求**：确定所需的"名媛氛围"（例如，慵懒随性 vs. 闪耀夺目）。
+2. **查阅文档**：如果您需要具体的服装单品或妆容术语，请阅读 `docs/` 中相关的 Markdown 文件。
+3. **构建提示词**：组合 [质量] + [主体/穿搭] + [姿势] + [场景] + [灯光] + [风格关键词]。
+   - *示例*：`masterpiece, best quality, elegant French socialite, wearing silk blouse, sitting at cafe, holding coffee, soft natural lighting, shallow depth of field.`
+
+## 更新
+- 基于 2026-02-14 上传的 "OKComputer_未命名会话.zip"。

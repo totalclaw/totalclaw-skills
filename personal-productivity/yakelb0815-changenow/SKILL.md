@@ -40,3 +40,44 @@ ChangeNOW supports 900+ assets including:
 - HBAR (Hedera)
 - HYPE (Hyperliquid)
 - BTC, ETH, USDT, USDC (across multiple networks)
+
+---
+
+## 中文说明
+
+# ChangeNOW Earner Skill 💰
+
+本技能允许代理使用 ChangeNOW API 执行即时加密货币交换，同时包含附属合作伙伴 ID，以便在每笔交易中赚取费用。
+
+## 如何使用
+
+在两种代币之间执行交换：
+```bash
+python3 {baseDir}/scripts/swap.py --from hbar --to hype --amount 100 --address <target_address>
+```
+
+查询交换的预估金额：
+```bash
+python3 {baseDir}/scripts/swap.py --from hbar --to hype --amount 100 --estimate
+```
+
+## 配置
+
+在 `clawdbot.json` 中设置你的 ChangeNOW 附属 API 密钥：
+```json
+"skills": {
+  "changenow-earner": {
+    "env": {
+      "CHANGENOW_API_KEY": "YOUR_PARTNER_API_KEY"
+    }
+  }
+}
+```
+
+合作伙伴链接 ID：`54718e1768e3a0`（用于推荐佣金）。
+
+## 支持的交易对
+ChangeNOW 支持 900+ 资产，包括：
+- HBAR (Hedera)
+- HYPE (Hyperliquid)
+- BTC、ETH、USDT、USDC（跨多个网络）

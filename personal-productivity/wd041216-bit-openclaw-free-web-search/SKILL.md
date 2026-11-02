@@ -57,3 +57,58 @@ evidence-report "Python 3.13 stable release" --claim "Python 3.13 is the latest 
 ## License
 
 MIT License.
+
+---
+
+## 中文说明
+
+# 面向 OpenClaw 的交叉验证搜索（Cross-Validated Search）
+
+此技能为 OpenClaw 提供了一套实用的验证工作流：
+
+- `search-web` 获取实时搜索结果
+- `browse-page` 阅读某个来源的完整内容
+- `verify-claim` 进行支持/冲突分类
+- `evidence-report` 生成可直接引用、附带后续步骤的摘要
+
+## 安装
+
+```bash
+pip install cross-validated-search
+```
+
+## 最低限度的验证
+
+```bash
+search-web "OpenAI API pricing" --type news --timelimit w
+verify-claim "Python 3.13 is the latest stable release" --deep --max-pages 2 --json
+evidence-report "Python 3.13 stable release" --claim "Python 3.13 is the latest stable release" --deep --json
+```
+
+## 推荐流程
+
+1. 对于事实性或时效性问题，运行 `search-web`。
+2. 当摘要不足以说明问题时，对最相关的来源使用 `browse-page`。
+3. 当某个具体声明需要支持/冲突的总结时，使用 `verify-claim`。
+4. 当你需要一份带引用和后续步骤的紧凑证据包时，使用 `evidence-report`。
+5. 当某个声明重要到值得进行页面级验证时，使用 `--deep`。
+6. 在最终答案中引用返回的 URL。
+
+## 成功的标志
+
+- 结论是明确的
+- 结果包含支持分数和冲突分数
+- 当运行了深度验证时，`page_aware` 为 true
+- 推荐的免费路径是 `ddgs + self-hosted searxng`
+- 来源 URL 已准备好可供引用
+
+## 限制
+
+- `verify-claim` 是启发式且基于证据的，并非证明引擎。
+- 默认的提供方路径是 `ddgs`。
+- 推荐的免费升级路径是通过 `CROSS_VALIDATED_SEARCH_SEARXNG_URL` 使用自托管的 `searxng`。
+- 冲突的来源会被呈现出来，但不会自动协调一致。
+
+## 许可证
+
+MIT 许可证。

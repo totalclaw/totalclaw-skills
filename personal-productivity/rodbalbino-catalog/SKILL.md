@@ -13,3 +13,15 @@ node {baseDir}/catalog.js
 O comando retorna uma lista JSON de serviços com `name`, `price`, `duration`.
 Não invente valores: use apenas o JSON retornado.
 
+---
+
+## 中文说明
+
+当用户询问服务/价格时，执行一个返回 JSON 的本地命令，然后简短清晰地作答。
+
+使用命令执行工具（Exec Tool）来运行：
+
+node {baseDir}/catalog.js
+
+该命令返回一个服务的 JSON 列表，包含 `name`、`price`、`duration`。
+不要编造数值：只使用返回的 JSON。

@@ -32,3 +32,22 @@ cp -r resize-magic ~/.openclaw/skills/resize-magic
 # or install via CLI if available
 openclaw skill install ./resize-magic
 ```
+
+---
+
+## 中文说明
+
+## 概述
+
+本技能提供了一个可执行脚本 `scripts/resize.sh`，agent（或 `openclaw` CLI）可以调用它来使用 ImageMagick 调整图像大小。
+
+## 安装（手动）
+
+将该文件夹复制到你的 OpenClaw 技能目录，例如：
+
+```bash
+cp -r resize-magic ~/.openclaw/skills/resize-magic
+
+# or install via CLI if available
+openclaw skill install ./resize-magic
+```

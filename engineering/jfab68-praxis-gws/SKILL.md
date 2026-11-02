@@ -160,3 +160,163 @@ Requires Node.js and the `googleapis` npm package:
 ```bash
 npm install -g googleapis
 ```
+
+---
+
+## 中文说明
+
+# Praxis Google Workspace CLI
+
+适用于 Gmail、日历和云端硬盘的官方 Google API 包装器。直接连接到 Google —— 无第三方代理。
+
+## 设置
+
+### 1. 创建 Google Cloud 项目
+
+1. 前往 https://console.cloud.google.com
+2. 创建一个新项目
+3. 启用以下 API：
+   - Gmail API
+   - Google Calendar API
+   - Google Drive API
+
+### 2. 创建 OAuth 凭据
+
+1. 前往 **APIs & Services → Credentials**
+2. 点击 **Create Credentials → OAuth client ID**
+3. 应用类型：**Desktop app**
+4. 下载 JSON 文件
+
+### 3. 配置 CLI
+
+```bash
+praxis-gws auth credentials /path/to/client_secret.json
+```
+
+### 4. 进行身份验证
+
+```bash
+praxis-gws gmail labels
+```
+
+这将输出一个 Google OAuth URL。在浏览器中打开它，授权应用，然后将授权码粘贴回来。
+
+## 用法
+
+### Gmail 命令
+
+**搜索邮件：**
+```bash
+praxis-gws gmail search "is:unread from:example.com"
+praxis-gws gmail search "subject:meeting has:attachment" --max 20
+```
+
+**获取邮件：**
+```bash
+praxis-gws gmail get <messageId>
+```
+
+**发送邮件：**
+```bash
+praxis-gws gmail send "recipient@example.com" "Subject" "Body text"
+```
+
+**创建草稿：**
+```bash
+praxis-gws gmail draft "recipient@example.com" "Subject" "Draft body"
+```
+
+**列出标签：**
+```bash
+praxis-gws gmail labels
+```
+
+**修改标签：**
+```bash
+praxis-gws gmail modify <messageId> --add STARRED --remove UNREAD
+```
+
+### 日历命令
+
+**列出事件：**
+```bash
+praxis-gws calendar list primary --max 10
+praxis-gws calendar list primary --from "2026-02-22T00:00:00" --to "2026-03-01T23:59:59"
+```
+
+**创建事件：**
+```bash
+praxis-gws calendar create primary "Meeting Title" \
+  --from "2026-02-25T14:00:00" \
+  --to "2026-02-25T15:00:00"
+```
+
+### 云端硬盘命令
+
+**搜索文件：**
+```bash
+praxis-gws drive search "name contains 'project'"
+praxis-gws drive search "mimeType = 'application/vnd.google-apps.document'"
+```
+
+**获取文件元数据：**
+```bash
+praxis-gws drive get <fileId>
+```
+
+## Gmail 搜索运算符
+
+- `is:unread` - 未读邮件
+- `is:starred` - 加星标的邮件
+- `from:email@example.com` - 来自特定发件人
+- `to:email@example.com` - 发往特定收件人
+- `subject:keyword` - 主题包含关键词
+- `after:2026/01/01` - 在某日期之后
+- `before:2026/12/31` - 在某日期之前
+- `has:attachment` - 有附件
+- `in:inbox` - 在收件箱中
+- `label:important` - 带有特定标签
+
+## 常用标签
+
+- `INBOX` - 收件箱
+- `SENT` - 已发送邮件
+- `DRAFT` - 草稿
+- `STARRED` - 加星标
+- `UNREAD` - 未读
+- `IMPORTANT` - 重要
+- `TRASH` - 垃圾箱
+- `SPAM` - 垃圾邮件
+
+## 安全
+
+- OAuth 令牌本地存储在 `~/.config/praxis-gws/`
+- 直接连接到 Google 的 API（无代理）
+- 使用官方 `googleapis` Node.js 库
+- 所需的作用域：
+  - `https://www.googleapis.com/auth/gmail.modify`
+  - `https://www.googleapis.com/auth/calendar`
+  - `https://www.googleapis.com/auth/drive.readonly`
+
+## 故障排除
+
+**错误：credentials.json not found**
+→ 运行 `praxis-gws auth credentials /path/to/client_secret.json`
+
+**错误：Invalid grant / Token expired**
+→ 删除 `~/.config/praxis-gws/token.json` 并重新运行以触发新的 OAuth 流程
+
+**"Google hasn't verified this app" 警告**
+→ 点击 **Advanced → Go to [project name] (unsafe)** 以继续
+
+## CLI 脚本
+
+CLI 位于：
+```
+scripts/praxis-gws.js
+```
+
+需要 Node.js 和 `googleapis` npm 包：
+```bash
+npm install -g googleapis
+```

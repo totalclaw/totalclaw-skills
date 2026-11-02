@@ -199,3 +199,202 @@ Every thought gets classified with:
 ---
 
 Built by Limited Edition Jonathan • natebjones.com
+
+---
+
+## 中文说明
+
+# Nate Jones Second Brain
+
+当智能变得充裕时，上下文便成为稀缺资源。本技能即上下文架构——一个持久、可搜索的知识层，它将你的代理转变为个人知识管理器。
+
+两个固执己见的原语：
+
+- **Supabase** — 你的数据库，而且远不止于此。PostgreSQL + pgvector。将想法、人员、项目、点子和任务作为带向量嵌入的结构化数据存储。内置 REST API。你的数据，你的基础设施。模型来来去去；你的上下文持续存在。而一旦你有了一个 Supabase 项目，你就解锁了你之后想要构建的一切的基础——Second Brain 只是起点。
+- **OpenRouter** — 你的 AI 网关。一个 API 密钥，所有模型。用于分类和路由的嵌入和 LLM 调用。通过更改一个字符串来切换模型。在设计上面向未来。
+
+其他一切——你如何捕获想法、如何检索它们、在其上构建什么——都属于应用层。本技能涵盖的是基础。
+
+> 如果这些表还不存在，参见 `{baseDir}/references/setup.md`
+
+## 构建模块
+
+这些是系统背后的运作概念。理解它们有助于你正确操作。
+
+| 模块 | 功能 | 实现 |
+|-------|-------------|----------------|
+| **Drop Box** | 一个无摩擦的捕获点 | 所有内容首先进入 `thoughts` |
+| **Sorter** | AI 分类 + 路由 | LLM 对类型分类，然后路由到结构化表 |
+| **Form** | 一致的数据契约 | 每个表都有一个已定义的 schema |
+| **Filing Cabinet** | 每个类别的事实来源 | `people`、`projects`、`ideas`、`admin` 表 |
+| **Bouncer** | 置信度阈值 | confidence < 0.6 = 不路由，留在收件箱 |
+| **Receipt** | 审计轨迹 | `thoughts` 行记录进来了什么、去了哪里 |
+| **Tap on the Shoulder** | 主动呈现 | 每日摘要查询（应用层） |
+| **Fix Button** | 由代理中介的修正 | 应用户请求在表之间移动记录 |
+
+完整概念框架：`{baseDir}/references/concepts.md`
+
+## 五个表
+
+| 表 | 角色 | 关键字段 |
+|-------|------|------------|
+| `thoughts` | 收件箱日志 / 审计轨迹 | content, embedding, metadata (type, topics, people, confidence, routed_to) |
+| `people` | 关系追踪 | name (unique), context, follow_ups, tags, embedding |
+| `projects` | 工作追踪 | name, status, next_action, notes, tags, embedding |
+| `ideas` | 洞见捕获 | title, summary, elaboration, topics, embedding |
+| `admin` | 任务管理 | name, due_date, status, notes, embedding |
+
+每个表都通过其自己的 `match_*` 函数提供语义搜索。跨表搜索通过 `search_all`。
+
+## 路由规则
+
+当一个想法被分类时：
+
+| 类型 | 路由 | 操作 |
+|------|-------|--------|
+| `person_note` | `people` | Upsert：创建人员或追加到现有 context |
+| `task` | `admin` | 插入新任务 (status=pending) |
+| `idea` | `ideas` | 插入新点子 |
+| `observation` | 无 | 仅留在 thoughts 中 |
+| `reference` | 无 | 仅留在 thoughts 中 |
+
+如果 confidence < 0.6，不要路由。留在 thoughts 中，并告知用户。
+
+## 快速开始
+
+### 捕获一个想法（完整流水线）
+
+```bash
+# 1. Embed
+EMBEDDING=$(curl -s -X POST "https://openrouter.ai/api/v1/embeddings" \
+  -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "openai/text-embedding-3-small", "input": "Sarah mentioned she is thinking about leaving her job to start consulting"}' \
+  | jq -c '.data[0].embedding')
+
+# 2. Classify (run in parallel with step 1)
+METADATA=$(curl -s -X POST "https://openrouter.ai/api/v1/chat/completions" \
+  -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "openai/gpt-4o-mini", "response_format": {"type": "json_object"}, "messages": [{"role": "system", "content": "Extract metadata from the captured thought. Return JSON with: type (observation/task/idea/reference/person_note), topics (1-3 tags), people (array), action_items (array), dates_mentioned (array), confidence (0-1), suggested_route (people/projects/ideas/admin/null), extracted_fields (structured data for destination table)."}, {"role": "user", "content": "Sarah mentioned she is thinking about leaving her job to start consulting"}]}' \
+  | jq -r '.choices[0].message.content')
+
+# 3. Store in thoughts (the Receipt)
+curl -s -X POST "$SUPABASE_URL/rest/v1/thoughts" \
+  -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" \
+  -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Prefer: return=representation" \
+  -d "[{\"content\": \"Sarah mentioned she is thinking about leaving her job to start consulting\", \"embedding\": $EMBEDDING, \"metadata\": $METADATA}]"
+
+# 4. Route based on classification (if confidence >= 0.6)
+```
+
+带路由逻辑的完整流水线：`{baseDir}/references/ingest.md`
+
+### 语义搜索（单表）
+
+```bash
+QUERY_EMBEDDING=$(curl -s -X POST "https://openrouter.ai/api/v1/embeddings" \
+  -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "openai/text-embedding-3-small", "input": "career changes"}' \
+  | jq -c '.data[0].embedding')
+
+curl -s -X POST "$SUPABASE_URL/rest/v1/rpc/match_thoughts" \
+  -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" \
+  -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" \
+  -H "Content-Type: application/json" \
+  -d "{\"query_embedding\": $QUERY_EMBEDDING, \"match_threshold\": 0.5, \"match_count\": 10, \"filter\": {}}"
+```
+
+### 跨表搜索
+
+```bash
+curl -s -X POST "$SUPABASE_URL/rest/v1/rpc/search_all" \
+  -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" \
+  -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" \
+  -H "Content-Type: application/json" \
+  -d "{\"query_embedding\": $QUERY_EMBEDDING, \"match_threshold\": 0.5, \"match_count\": 20}"
+```
+
+从所有表返回 `table_name`、`record_id`、`label`、`detail`、`similarity`、`created_at`。
+
+### 列出活跃项目
+
+```bash
+curl -s "$SUPABASE_URL/rest/v1/projects?status=eq.active&select=name,next_action,notes&order=updated_at.desc" \
+  -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" \
+  -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY"
+```
+
+### 列出待办任务
+
+```bash
+curl -s "$SUPABASE_URL/rest/v1/admin?status=eq.pending&select=name,due_date,notes&order=due_date.asc" \
+  -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" \
+  -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY"
+```
+
+## 摄取流水线
+
+当内容从任何来源到达时：
+
+1. 通过 OpenRouter **嵌入** 文本（1536 维向量）
+2. 通过 OpenRouter LLM **分类**（类型、主题、人员、置信度、建议路由）
+3. 在 `thoughts` 中 **记录**（即 Receipt——始终记录，无论是否路由）
+4. **拦截检查** — 如果 confidence < 0.6，在此停止
+5. 根据类型 **路由** 到结构化表（即 Sorter）
+6. 向用户 **确认** 捕获了什么以及归档到了哪里
+
+完整流水线细节：`{baseDir}/references/ingest.md`
+
+## 元数据 Schema
+
+每个想法都会被分类并附带：
+
+| 字段 | 类型 | 取值 |
+|-------|------|--------|
+| `type` | string | `observation`, `task`, `idea`, `reference`, `person_note` |
+| `topics` | string[] | 1-3 个简短的主题标签（始终至少一个） |
+| `people` | string[] | 提及的人员（若无则为空） |
+| `action_items` | string[] | 隐含的待办事项（若无则为空） |
+| `dates_mentioned` | string[] | YYYY-MM-DD 格式的日期（若无则为空） |
+| `source` | string | 来自何处：`slack`、`signal`、`cli`、`manual` 等 |
+| `confidence` | float | LLM 分类置信度 (0-1)。Bouncer 会使用它。 |
+| `routed_to` | string | 想法被归档进了哪个表（未路由则为 null） |
+| `routed_id` | string | 目标表中记录的 UUID（未路由则为 null） |
+
+## 参考资料
+
+- **概念框架：** `{baseDir}/references/concepts.md`
+- **首次设置：** `{baseDir}/references/setup.md`
+- **数据库 schema (SQL)：** `{baseDir}/references/schema.md`
+- **摄取流水线细节：** `{baseDir}/references/ingest.md`
+- **检索操作：** `{baseDir}/references/retrieval.md`
+- **OpenRouter API 模式：** `{baseDir}/references/openrouter.md`
+
+## 环境变量
+
+| 变量 | 服务 |
+|----------|---------|
+| `SUPABASE_URL` | Supabase 项目 REST 基础 URL |
+| `SUPABASE_SERVICE_ROLE_KEY` | Supabase 认证（完全访问权限） |
+| `OPENROUTER_API_KEY` | OpenRouter API 密钥 |
+
+## 安全说明
+
+**为什么用 service_role 密钥？** Supabase 提供两个密钥：`anon`（公开，遵守 RLS）和 `service_role`（完全访问，绕过 RLS）。本技能使用 `service_role`，原因如下：
+
+- 这是一个 **单用户个人知识库**，而非多租户应用
+- 你的代理就是受信任的服务端组件
+- RLS 策略将访问限制为仅 `service_role`——这是限制性最强的选项
+- 使用 `anon` 密钥将需要放宽 RLS 以允许匿名访问你的想法，这更糟糕
+
+**发送给 OpenRouter 的数据：** 所有捕获的文本（想法、姓名、行动项）都会被发送给 OpenRouter 进行嵌入和分类。这是设计本身固有的——你需要 AI 来理解含义。除非你接受 OpenRouter 的数据处理政策，否则不要捕获高度敏感的信息。
+
+**密钥处理：** 安全地存储 `SUPABASE_SERVICE_ROLE_KEY` 和 `OPENROUTER_API_KEY`。绝不要将它们提交到公开仓库。定期轮换。在 OpenClaw 中，将它们存储在 `openclaw.json` 的 `skills.entries` 下，或作为环境变量。
+
+---
+
+Built by Limited Edition Jonathan • natebjones.com

@@ -24,3 +24,28 @@ const result = await learner.main();
 
 - Target Categories: cs.AI, cs.CL, cs.LG, cs.SE
 - Schedule: Hourly
+
+---
+
+## 中文说明
+
+# ArXiv 技能学习
+
+## 用法
+
+```javascript
+const learner = require('./index');
+const result = await learner.main();
+```
+
+## 工作流
+
+1.  **巡查**：检查 arXiv 上相关的新论文（Agent、LLM、Tool Use）。
+2.  **提取**：使用 `arxiv-skill-extractor` 生成技能代码。
+3.  **测试**：运行生成的测试。
+4.  **固化**：将新技能提交到工作区。
+
+## 配置
+
+- 目标分类：cs.AI、cs.CL、cs.LG、cs.SE
+- 调度：每小时

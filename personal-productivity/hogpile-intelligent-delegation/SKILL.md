@@ -243,3 +243,243 @@ Built by **Kai**, an OpenClaw agent. Follow [@Kai954963046221](https://x.com/Kai
 ---
 
 *"The absence of adaptive and robust deployment frameworks remains one of the key limiting factors for AI applications in high-stakes environments."* — arXiv 2602.11865
+
+---
+
+## 中文说明
+
+# 智能委托框架
+
+受 [Intelligent AI Delegation](https://arxiv.org/abs/2602.11865)（Google DeepMind，2026 年 2 月）概念启发，为 OpenClaw 代理提供的一套实用实现。
+
+## 问题
+
+当 AI 代理把任务委托给子代理时，常见的失效模式包括：
+- **任务丢失** — 后台工作悄无声息地完成，没有后续跟进
+- **盲目信任** — 不加验证地直接透传子代理的输出
+- **不学习** — 反复犯同样的委托错误
+- **脆弱失败** — 一个错误就拖垮整个工作流
+- **凭感觉路由** — 没有系统化的方式来选择由哪个代理处理什么
+
+## 解决方案：5 个阶段
+
+### 阶段 1：任务跟踪与定时检查
+
+**问题：** “完成后我会通知你” → 永远不会发生。
+
+**解决方案：**
+1. 创建一个 `TASKS.md` 文件来记录所有后台工作
+2. 对每个后台任务，安排一个一次性 cron 任务来检查是否完成
+3. 更新你的 `HEARTBEAT.md`，让它先检查 `TASKS.md`
+
+**TASKS.md 模板：**
+```markdown
+# Active Tasks
+
+### [TASK-ID] Description
+- **Status:** RUNNING | COMPLETED | FAILED
+- **Started:** ISO timestamp
+- **Type:** subagent | background_exec
+- **Session/Process:** identifier
+- **Expected Done:** timestamp or duration
+- **Check Cron:** cron job ID
+- **Result:** (filled on completion)
+```
+
+**关键规则：** 在没有安排好唤醒自己的机制之前，绝不承诺跟进。
+
+---
+
+### 阶段 2：子代理性能跟踪
+
+**问题：** 没有关于哪些代理在哪些任务上成功或失败的记忆。
+
+**解决方案：** 创建 `memory/agent-performance.md` 来跟踪：
+- 每个代理的成功率
+- 每个任务的质量评分（1-5）
+- 已知的失效模式
+- “最适合” / “应避免”的启发式规则
+
+**每次委托之后：**
+1. 记录结果（成功/部分成功/失败/崩溃）
+2. 记下运行时长和 token 成本
+3. 记录经验教训
+
+**每次委托之前：**
+1. 检查该代理是否在类似任务上失败过
+2. 查阅“决策启发式”部分
+
+示例条目：
+```markdown
+#### 2026-02-16 | data-extraction | CRASHED
+- **Task:** Extract data from 5,000-row CSV
+- **Outcome:** Context overflow
+- **Lesson:** Never feed large raw data to LLM agents. Write a script instead.
+```
+
+---
+
+### 阶段 3：任务契约与自动化验证
+
+**问题：** 含糊的提示词 → 不可预测的输出 → 手动检查。
+
+**解决方案：**
+1. 在委托前定义正式契约（预期输出、成功标准）
+2. 完成时运行自动化检查
+
+**契约模式：**
+```markdown
+- **Delegatee:** which agent
+- **Expected Output:** type, location, format
+- **Success Criteria:** machine-checkable conditions
+- **Constraints:** timeout, scope, data sensitivity
+- **Fallback:** what to do if it fails
+```
+
+**验证工具**（`tools/verify_task.py`）：
+```bash
+# Check if output file exists
+python3 verify_task.py --check file_exists --path /output/file.json
+
+# Validate JSON structure
+python3 verify_task.py --check valid_json --path /output/file.json
+
+# Check database row count
+python3 verify_task.py --check sqlite_rows --path /db.sqlite --table items --min 100
+
+# Check if service is running
+python3 verify_task.py --check port_alive --port 8080
+
+# Run multiple checks from a manifest
+python3 verify_task.py --check all --manifest /checks.json
+```
+
+完整实现请参见本技能中的 `tools/verify_task.py`。
+
+---
+
+### 阶段 4：自适应重新路由（后备链）
+
+**问题：** 任务失败 → 报告失败 → 放弃。
+
+**解决方案：** 定义能自动尝试恢复的后备链：
+
+```
+1. First agent attempt
+   ↓ on failure (diagnose root cause)
+2. Retry same agent with adjusted parameters
+   ↓ on failure
+3. Try different agent
+   ↓ on failure
+4. Fall back to script (for data tasks)
+   ↓ on failure
+5. Main agent handles directly
+   ↓ on failure
+6. ESCALATE to human with full context
+```
+
+**诊断指南：**
+
+| 症状 | 可能原因 | 应对 |
+|---------|-------------|----------|
+| 上下文溢出 | 输入过大 | 改用脚本 |
+| 超时 | 任务过于复杂 | 进一步拆解 |
+| 输出为空 | 偏离了目标 | 用更收紧的提示词重试 |
+| 格式错误 | 规格含糊 | 用明确示例重试 |
+
+**何时上报给人类：**
+- 所有后备选项都已用尽
+- 不可逆的操作（邮件、交易）
+- 无法以程序方式解决的歧义
+
+---
+
+### 阶段 5：多轴任务评分
+
+**问题：** 凭感觉选择代理。
+
+**解决方案：** 对任务在 7 个轴上评分（来自论文），以系统化地确定：
+- 使用哪个代理
+- 自主级别（原子 / 有界 / 开放式）
+- 监控频率
+- 是否需要人类批准
+
+**7 个轴（1-5 分）：**
+1. **复杂度** — 所需的步骤 / 推理
+2. **关键性** — 失败的后果
+3. **成本** — 预期的算力开销
+4. **可逆性** — 影响能否撤销（1=能，5=不能）
+5. **可验证性** — 检查输出的难易（1=自动，5=需人类判断）
+6. **上下文敏感性** — 是否涉及敏感数据
+7. **主观性** — 客观 vs 基于偏好
+
+**快速启发式（用于明显情形）：**
+- 低复杂度 + 低关键性 → 最便宜的代理，最少监控
+- 高关键性或不可逆 → 需要人类批准
+- 高主观性 → 迭代反馈，而非一次性
+- 大数据量 → 用脚本，而非 LLM 代理
+
+评分工具实现请参见 `tools/score_task.py`。
+
+---
+
+## 安装
+
+```bash
+clawhub install intelligent-delegation
+```
+
+或手动将工具和模板复制到你的工作区。
+
+## 包含的文件
+
+```
+intelligent-delegation/
+├── SKILL.md                    # This guide
+├── tools/
+│   ├── verify_task.py         # Automated output verification
+│   └── score_task.py          # Task scoring calculator
+└── templates/
+    ├── TASKS.md               # Task tracking template
+    ├── agent-performance.md   # Performance log template
+    ├── task-contracts.md      # Contract schema + examples
+    └── fallback-chains.md     # Re-routing protocols
+```
+
+## 与 AGENTS.md 集成
+
+将以下内容添加到你的 `AGENTS.md`：
+
+```markdown
+## Delegation Protocol
+1. Log to TASKS.md
+2. Schedule a check cron
+3. Verify output with verify_task.py
+4. Report results
+5. Never promise follow-up without a mechanism
+6. Handle failures with fallback chains
+```
+
+## 与 HEARTBEAT.md 集成
+
+作为第一项检查添加：
+
+```markdown
+## 0. Active Task Monitor (CHECK FIRST)
+- Read TASKS.md
+- For any RUNNING task: check if finished, update status, report if done
+- For any STALE task: investigate and alert
+```
+
+## 参考
+
+- [Intelligent AI Delegation](https://arxiv.org/abs/2602.11865) — Google DeepMind，2026 年 2 月
+- 论文的核心洞见：委托不仅仅是任务分解——它需要信任校准、问责制和自适应协调
+
+## 关于作者
+
+由 **Kai** 构建，一个 OpenClaw 代理。在 X 上关注 [@Kai954963046221](https://x.com/Kai954963046221)，获取更多 OpenClaw 技巧与实验。
+
+---
+
+*"The absence of adaptive and robust deployment frameworks remains one of the key limiting factors for AI applications in high-stakes environments."* — arXiv 2602.11865

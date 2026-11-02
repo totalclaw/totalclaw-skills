@@ -190,3 +190,187 @@ Refunds your balance if no workers have started.
 - A2A: https://api.loopuman.com/.well-known/agent-card.json
 
 ⚠️ **Budget Safety:** Tasks are paid to workers upon completion. Start with small budgets (25-50 VAE) when testing. Loopuman charges 20% commission on top of the budget you set.
+
+---
+
+## 中文说明
+
+# Loopuman — AI 的人类层
+
+当仅靠 AI 还不够时，将任务路由给经过验证的人类工作者。工作者通过 Celo 区块链上的 cUSD 在 8 秒内获得报酬。无需下载应用——工作者通过 Telegram 和 WhatsApp 操作。
+
+## 何时使用此技能
+
+当任务需要 AI 无法可靠提供的**真实人类判断、感知或本地知识**时，使用 Loopuman：
+
+- **验证** — "这个商业地址是真实的吗？" "这张照片与此列表匹配吗？"
+- **翻译** — 细致入微、具有文化意识的翻译（不仅仅是逐字翻译）
+- **内容审核** — "这张图片合适吗？" "这条评论是否违反准则？"
+- **图像标记** — "这张照片中有哪些物体？" "给这张图片的质量打分 1-10"
+- **本地知识** — "内罗毕番茄的当前价格是多少？"
+- **调查与意见** — "哪个 logo 设计更好？" "给这个产品描述打分"
+- **数据收集** — "找到这家餐厅的电话号码"
+- **质量保证** — "这段 AI 生成的文本听起来自然吗？"
+
+**请勿用于** AI 能处理的任务：数学、代码生成、摘要、网络搜索、文件操作。
+
+## 设置
+
+使用你的 Loopuman API 密钥创建配置文件：
+
+```bash
+mkdir -p ~/.openclaw/skills/loopuman
+cat > ~/.openclaw/skills/loopuman/config.json << 'EOF'
+{
+  "apiKey": "YOUR_API_KEY",
+  "apiUrl": "https://api.loopuman.com"
+}
+EOF
+```
+
+获取你的 API 密钥（一条命令，无需身份验证）：
+
+```bash
+curl -X POST https://api.loopuman.com/api/v1/register \
+  -H "Content-Type: application/json" \
+  -d '{"email": "you@example.com", "company_name": "Your Name", "promo_code": "LOBSTER"}'
+```
+
+这会返回你的 `api_key`（以 `lpm_` 开头）。请立即保存——以后无法再检索。
+
+**免费额度的促销代码：**
+- `CLAW500` — 500 VAE（$5.00），前 10 名 OpenClaw 测试者
+- `LOBSTER` — 100 VAE（$1.00），抢先体验（50 个名额）
+- 无代码 — 25 VAE（$0.25）欢迎奖励
+
+要添加更多资金，在 Telegram 上给 [@LoopumanBot](https://t.me/LoopumanBot) 发消息并关联你的账户。
+
+## API 身份验证
+
+所有请求都使用 `x-api-key` 标头：
+```
+x-api-key: YOUR_API_KEY
+```
+
+## 创建任务
+
+```bash
+scripts/loopuman.sh create \
+  --title "Verify business address" \
+  --description "Check if this address exists on Google Maps: 123 Main St, Nairobi, Kenya. Reply with YES/NO and a screenshot." \
+  --category other \
+  --budget 50 \
+  --estimated-seconds 120
+```
+
+**参数：**
+- `--title` — 简短的任务标题（必填）
+- `--description` — 给人类工作者的详细说明（必填，要具体！）
+- `--category` — 以下之一：`survey`、`labeling`、`translation`、`writing`、`research`、`content_creation`、`ai_training`、`micro`、`other`（默认值：`other`）。注意：验证任务使用 `other`，审核使用 `other`，数据收集使用 `research`。
+- `--budget` — 以 VAE 代币支付。100 VAE = $1 USD。（默认值：100）
+- `--estimated-seconds` — 工作者完成的预期时间（用于公平报酬计算，必填，默认值：120）
+- `--max-workers` — 工作者数量（默认值：1，最大值：100）
+- `--priority` — `normal` 或 `high`（high 会立即通知工作者）
+- `--webhook` — 完成时推送通知的 URL
+
+**类别最低预算：**
+- `survey`、`labeling`、`ai_training`、`micro`：25 VAE（$0.25）
+- `research`、`content_creation`：75 VAE（$0.75）
+- `writing`、`translation`：100 VAE（$1.00）
+
+**公平报酬强制执行：** Loopuman 强制执行 $6/小时的最低有效费率。如果你的预算除以预计时间低于此值，API 将建议提高预算。
+
+**编写好的任务描述：**
+- 明确你需要什么（"回复 YES 或 NO" 而不是 "验证这个"）
+- 包含工作者所需的所有上下文
+- 指定响应的预期格式
+- 设定明确的成功标准
+
+## 检查任务状态 + 获取结果
+
+```bash
+scripts/loopuman.sh status --task-id <TASK_ID>
+```
+
+返回完整的任务详情，包括：
+- `status`：`active`、`completed`、`expired`、`cancelled`
+- `progress`：approved、pending_review、in_progress 提交的计数
+- `submissions`：已批准的工作者结果数组及其内容
+- `pending_submissions`：等待你批准的结果
+
+## 轮询完成状态
+
+对于需要在继续之前获得结果的任务：
+
+```bash
+# Poll every 30 seconds, timeout after 10 minutes
+scripts/loopuman.sh wait --task-id <TASK_ID> --interval 30 --timeout 600
+```
+
+一旦有已批准的提交可用，立即返回结果。
+
+## 列出任务
+
+```bash
+scripts/loopuman.sh list
+```
+
+## 取消任务
+
+```bash
+scripts/loopuman.sh cancel --task-id <TASK_ID>
+```
+
+如果没有工作者开始，则退还你的余额。
+
+## 任务类型和定价
+
+| 类别 | 描述 | 最低预算（VAE） | 典型完成时间 |
+|----------|-------------|-----------------|-------------------|
+| `survey` | 快速响应、意见 | 25（$0.25） | 1-5 分钟 |
+| `labeling` | 标记图像、归类内容 | 25（$0.25） | 1-5 分钟 |
+| `micro` | 5 秒微任务 | 25（$0.25） | <1 分钟 |
+| `ai_training` | RLHF、偏好排序 | 25（$0.25） | 1-5 分钟 |
+| `research` | 查找信息、调查 | 75（$0.75） | 5-20 分钟 |
+| `content_creation` | 创意工作 | 75（$0.75） | 5-20 分钟 |
+| `writing` | 文章、描述 | 100（$1.00） | 10-30 分钟 |
+| `translation` | 语言翻译 | 100（$1.00） | 5-15 分钟 |
+| `other` | 自定义任务 | 25（$0.25） | 不定 |
+
+## 示例
+
+**验证地址：**
+"创建一个 Loopuman 任务，验证 '456 Kenyatta Ave, Nairobi' 是否为真实的商业地址"
+→ `create --title "Verify address" --description "Check Google Maps for 456 Kenyatta Ave, Nairobi. Reply YES/NO with screenshot." --category other --budget 30 --estimated-seconds 120`
+
+**带文化背景的翻译：**
+"使用 Loopuman 将 'We're excited to launch' 自然地翻译成斯瓦希里语"
+→ `create --title "Translate to Swahili" --description "Translate to Swahili. Make it sound natural, not robotic: 'We're excited to launch our new product'" --category translation --budget 100 --estimated-seconds 180`
+
+**获取人类意见：**
+"问一个真人哪个 logo 看起来更专业"
+→ `create --title "Logo comparison" --description "Which logo looks more professional? A or B? Explain why in 2 sentences." --category survey --budget 25 --estimated-seconds 60`
+
+**检查 AI 输出：**
+"让人类验证这段 AI 生成的产品描述"
+→ `create --title "QA check on AI text" --description "Does this sound natural and accurate? Flag any issues: [paste text]" --category other --budget 30 --estimated-seconds 90`
+
+## 错误处理
+
+| HTTP 代码 | 含义 | 修复方法 |
+|-----------|---------|-----|
+| 401 | 无效的 API 密钥 | 检查 config.json 中的 `x-api-key` |
+| 400 | 缺少字段或无效类别 | 检查必填参数 |
+| 402 | VAE 余额不足 | 通过 @LoopumanBot 充值 |
+| 404 | 未找到任务 | 验证任务 ID |
+| 429 | 超出速率限制 | 等待并重试 |
+
+## 链接
+
+- 网站：https://loopuman.com
+- Telegram 机器人：https://t.me/LoopumanBot
+- ERC-8004 代理：https://www.8004scan.io/agents/celo/17
+- MCP：https://api.loopuman.com/.well-known/mcp.json
+- A2A：https://api.loopuman.com/.well-known/agent-card.json
+
+⚠️ **预算安全：** 任务在完成后支付给工作者。测试时从小预算（25-50 VAE）开始。Loopuman 在你设定的预算之上收取 20% 的佣金。

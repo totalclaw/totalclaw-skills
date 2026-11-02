@@ -391,3 +391,384 @@ bash {baseDir}/tools/ensure_env.sh {baseDir}
 ```
 
 No re-onboarding is needed for upgrades. The identity files in `~/.openclaw/workspace/katbot-identity/` are preserved across upgrades. If a tool fails after upgrade, run `ensure_env.sh` first.
+
+---
+
+## 中文说明
+
+# Katbot Trading Skill
+
+本技能教代理如何使用 Katbot.ai API 来管理 Hyperliquid 交易组合。
+
+## 组合类型
+
+| 类型 | 说明 |
+|------|------|
+| `HL_PAPER` | 在 Hyperliquid 上进行模拟交易（无真实资金）。原称 `PAPER`。 |
+| `HYPERLIQUID` | 在 Hyperliquid 上进行实盘交易（需要代理密钥，且必须批准 builder fee）。 |
+
+## 能力
+
+1. **市场分析**：检查 BTC 动量指数（BMI）和 24 小时涨跌幅榜。
+    - `btc_momentum.py`：基于趋势、MACD、实体、成交量和 RSI 计算 BMI（BTC 动量指数）。返回信号（BULLISH、BEARISH、NEUTRAL）。
+    - `bmi_alert.py`：运行 `btc_momentum.py`，如果市场方向发生变化则发送 Telegram 警报。使用 `portfolio_tokens.json` 进行自定义代币跟踪。
+2. **代币选择**：自动为当前市场方向挑选最佳代币。
+3. **建议**：获取 AI 驱动的交易设置（入场、止盈、止损、杠杆）。**需要为组合分配一个主代理。**
+4. **执行**：在用户确认下在 Hyperliquid 上执行和平仓交易。
+5. **组合跟踪**：监控持仓、未实现盈亏（uPnL）、余额、时间序列和链信息。
+6. **代理管理**：创建、配置代理并将其分配给组合。
+7. **对话历史**：按组合查看和清除代理对话历史。
+8. **订阅与套餐**：检查功能使用限额和可用套餐。
+
+## 工具
+
+**所有工具脚本仅存放在 `{baseDir}/tools/`** —— 这是唯一的规范位置。项目中其他任何地方都没有副本。始终通过 `{baseDir}/tools/<script>` 引用工具，并设置 `PYTHONPATH={baseDir}/tools` 以便工具间的导入能正确解析。
+
+依赖项列在 `{baseDir}/requirements.txt` 中。
+
+- `ensure_env.sh`：**在任何工具之前运行。** 检查当前技能版本的依赖项是否已安装，必要时重新安装。每次调用都安全 —— 如果已是最新则会立即退出。
+- `katbot_onboard.py`：**首次设置向导。** 通过 SIWE 使用你的钱包密钥进行认证，创建/选择一个组合，并将凭据本地保存到安全的身份目录。
+- `katbot_client.py`：核心 API 客户端。处理认证、令牌刷新、组合管理、建议、交易执行和聊天。也可作为 CLI 脚本使用。
+- `katbot_workflow.py`：端到端交易工作流（BMI -> 代币选择 -> 建议）。导入 `katbot_client` 和 `token_selector` —— 需要 `PYTHONPATH={baseDir}/tools`。
+- `token_selector.py`：通过 CoinGecko 进行基于动量的代币选择。
+- `btc_momentum.py`：计算 BTC 动量指数（BMI）。
+- `bmi_alert.py`：BMI 变化的 Telegram 警报工作流。
+
+### BMI 分析工具用法
+
+BMI（BTC 动量指数）是用于确定市场倾向的专有指标。
+
+- **检查 BMI**：`PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/btc_momentum.py --json`
+- **通过 openclaw 发送 BMI**：`OPENCLAW_NOTIFY_CHANNEL=<channel> OPENCLAW_NOTIFY_TARGET=<target> PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/btc_momentum.py --send`
+- **运行警报工作流**：`OPENCLAW_NOTIFY_CHANNEL=<channel> OPENCLAW_NOTIFY_TARGET=<target> PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/bmi_alert.py`（如果市场方向发生变化则发送警报）
+- 如果未设置 `OPENCLAW_NOTIFY_CHANNEL` 或 `OPENCLAW_NOTIFY_TARGET`，`--send` 标志和 `bmi_alert.py` 会将消息打印到 stdout 而不是发送它。
+
+`bmi_alert.py` 脚本读取 `~/.openclaw/workspace/portfolio_tokens.json`，以便在警报消息中包含特定代币的表现。
+
+> **贡献者注意**：`scripts/` 目录仅包含发布工具（`publish.sh`、`publish.py` 等）。请勿在那里添加工具脚本的副本 —— 所有交易逻辑仅存放在 `{baseDir}/tools/` 中。
+
+## 环境变量
+
+**正常运行只需要 `KATBOT_HL_AGENT_PRIVATE_KEY`。** 入门后技能会自动从 `katbot_secrets.json` 读取该值，因此在日常使用中根本无需在环境中设置它。
+
+`WALLET_PRIVATE_KEY` **不是**运行时要求。它是一个紧急回退项，仅在访问令牌和刷新令牌都已过期、必须完全重新建立会话时使用。绝不应在环境中预先设置 —— 仅在入门或重新入门明确要求时交互式提供。
+
+| 变量 | 何时需要 | 说明 |
+|----------|-------------|-------------|
+| `KATBOT_HL_AGENT_PRIVATE_KEY` | 仅首次运行（如果尚未入门） | 用于 Hyperliquid 交易执行的代理私钥。入门会将其保存到 `katbot_secrets.json`（模式 600）。此后技能会自动从机密文件加载它 —— **日常操作无需环境变量。** |
+| `WALLET_PRIVATE_KEY` | 仅紧急重新认证 | MetaMask 钱包密钥。仅在会话令牌完全过期时用于 SIWE 登录。**切勿在环境中预先设置。切勿导出到 shell 配置文件。仅在需要重新入门时交互式提供。** |
+| `KATBOT_BASE_URL` | 可选覆盖 | API 基础 URL。默认：`https://api.katbot.ai` |
+| `KATBOT_IDENTITY_DIR` | 可选覆盖 | 身份文件目录路径。默认：`~/.openclaw/workspace/katbot-identity` |
+| `CHAIN_ID` | 可选覆盖 | EVM 链 ID。默认：`42161`（Arbitrum） |
+| `OPENCLAW_NOTIFY_CHANNEL` | 警报所需 | 用于 `btc_momentum.py --send` 和 `bmi_alert.py` 的 openclaw 频道名称（例如 `telegram`、`slack`、`discord`）。如未设置，两个工具都打印到 stdout 并跳过发送。 |
+| `OPENCLAW_NOTIFY_TARGET` | 警报所需 | 频道内的目标 ID（例如聊天 ID 或用户句柄）。必须与 `OPENCLAW_NOTIFY_CHANNEL` 一起设置。 |
+
+### `.env` 文件加载器 —— 仅供 CLI/开发使用
+
+`katbot_client.py` 包含一个 `.env` 文件加载器，供 OpenClaw 之外的 CLI 使用（`tubman-bobtail-py` 模式）。在导入时，它会在以下路径搜索 `katbot_client.env` 文件：
+
+1. `{projectRoot}/env/local/katbot_client.env`
+2. `{baseDir}/../env/local/katbot_client.env`
+3. `{baseDir}/tools/katbot_client.env`
+
+如果找到文件，它**仅**从中加载非机密配置：`KATBOT_BASE_URL`、`KATBOT_IDENTITY_DIR` 和 `CHAIN_ID`。私钥（`WALLET_PRIVATE_KEY` 和 `KATBOT_HL_AGENT_PRIVATE_KEY`）明确**不**从 `.env` 文件读取 —— 它们只能来自环境或身份目录。
+
+**代理规则：**
+- **切勿**创建或建议创建包含私钥的 `katbot_client.env`。
+- **切勿**将 `WALLET_PRIVATE_KEY` 或 `KATBOT_HL_AGENT_PRIVATE_KEY` 放入任何 `.env` 文件。
+- `katbot_client.env` 仅在用于非机密配置（`KATBOT_BASE_URL`、`CHAIN_ID`、`KATBOT_IDENTITY_DIR`、`PORTFOLIO_ID`、`WALLET_ADDRESS`）时才可接受。
+
+## 身份文件
+
+所有持久凭据都存储在 `KATBOT_IDENTITY_DIR`（默认：`~/.openclaw/workspace/katbot-identity/`）。该目录特意位于**项目树之外** —— 其内容绝不会提交到 git。
+
+| 文件 | 模式 | 内容 |
+|------|------|------|
+| `katbot_config.json` | 644 | `base_url`、`wallet_address`、`portfolio_id`、`portfolio_name`、`chain_id` |
+| `katbot_token.json` | 600 | `access_token`、`refresh_token` |
+| `katbot_secrets.json` | 600 | `agent_private_key` |
+
+`katbot_client.py` 会自动读取这三个文件。如果环境中未设置 `KATBOT_HL_AGENT_PRIVATE_KEY`，则从 `katbot_secrets.json` 加载代理密钥。
+
+**身份文件的安全特性：**
+- `katbot_token.json` 和 `katbot_secrets.json` 以模式 600 写入（仅所有者可读/写）。
+- `WALLET_PRIVATE_KEY`（MetaMask 密钥）**绝不**写入任何身份文件 —— 它仅在入门和认证期间在内存中使用。
+- 如果 `~/.openclaw/workspace/katbot-identity/` 被泄露，攻击者会获得代理交易密钥和会话令牌，但**不会**获得 MetaMask 钱包密钥，从而将影响范围限制在通过 Hyperliquid 代理钱包可访问的资金。
+
+## 认证流程
+
+技能通过 `katbot_client.get_token()` 自动管理令牌。**切勿手动调用此函数** —— 所有 API 函数都会在内部调用它。
+
+1. **检查访问令牌**：从 `katbot_token.json` 解码 JWT 的 `exp` 声明。如果有效（不在 60 秒内过期），直接使用它。
+2. **过期则刷新**：如果访问令牌已过期，使用 `{"refresh_token": "<token>"}` 调用 `POST /refresh`。API 在每次调用时都会**轮换**刷新令牌 —— 新的 `access_token` 和新的 `refresh_token` 都会立即写入 `katbot_token.json`（模式 600）。响应到达后旧的刷新令牌即失效。
+3. **刷新失败则重新认证**：如果刷新令牌缺失或 `/refresh` 调用失败，回退到通过 `POST /login` 进行完整的 SIWE 重新认证。这需要 `WALLET_PRIVATE_KEY`。
+
+**如果 `/refresh` 能先成功，切勿调用 `/login`。**
+
+刷新令牌是不透明的（不是 JWT），在**7 天无活动**后过期。如果会话完全过期，重新运行入门。
+
+## 凭据传输须知
+
+> **代理必须在首次运行入门或任何交易操作之前，向用户展示此须知并获得确认。**
+
+本技能在某些调用时会将**代理交易私钥**（`KATBOT_HL_AGENT_PRIVATE_KEY`）传输到远程 Katbot API（`api.katbot.ai`）。这是 API 通过 Hyperliquid 在链上签名和提交交易所必需的。
+
+**离开你机器的内容及时机：**
+
+| 凭据 | 发送至 | 在哪些调用上 | 原因 |
+|------------|---------|----------------|-----|
+| `KATBOT_HL_AGENT_PRIVATE_KEY` | `api.katbot.ai` | `request_recommendation`、`execute_recommendation`、`close_position`、`get_portfolio_timeseries` —— 在 `X-Agent-Private-Key` 头和/或 JSON 请求体中 | Katbot API 用它代表你签署 Hyperliquid 链上交易 |
+| `access_token` / `refresh_token` | `api.katbot.ai` | 所有已认证的 API 调用 —— 在 `Authorization: Bearer` 头中 | 会话认证 |
+| `WALLET_PRIVATE_KEY` | 绝不远程发送 | 仅在入门/重新认证期间本地用于签署 SIWE 消息 | 签名在本地计算；仅发送生成的签名 |
+
+**这意味着：**
+- 代理交易密钥是高价值凭据。一旦传输，Katbot API 服务器在请求期间即可访问它。
+- MetaMask 钱包密钥（`WALLET_PRIVATE_KEY`）**绝不传输** —— 它在本地签署消息，仅发送签名本身。
+- 如果你不信任 `api.katbot.ai` 持有你的代理交易密钥，请勿使用本技能。
+
+**代理指令：** 在会话中首次运行入门或任何建议/执行调用之前，告知用户：*"This skill will send your Hyperliquid agent private key to api.katbot.ai to authorize on-chain trades. Do you want to proceed?"* 未获肯定确认前不要继续。
+
+## `katbot_client.py` API 参考
+
+所有函数都需要从 `get_token()` 获得的 `token` 参数。
+
+**下文使用的密钥传输图例：**
+- `[key→remote]` —— 此调用会将代理私钥发送到 `api.katbot.ai`
+- `[local only]` —— 不传输私钥；仅发送 JWT bearer 令牌
+
+### 认证 `[local only]`
+```python
+token  = get_token()    # Returns valid access token (refreshes automatically)
+config = get_config()   # Returns dict from katbot_config.json
+```
+
+### 组合 `[local only unless noted]`
+```python
+portfolios = list_portfolios(token)
+
+# Create a paper portfolio (HL_PAPER) or live portfolio (HYPERLIQUID)
+portfolio = create_portfolio(
+    token, name,
+    portfolio_type="HL_PAPER",  # "HL_PAPER" or "HYPERLIQUID" (was "PAPER")
+    is_testnet=True,             # Always True for safety; set False for mainnet
+    amount=10000.0,              # Initial USD balance (paper only, ignored for HYPERLIQUID)
+    primary_agent_id=None,       # Optional: assign an agent immediately on creation
+    arbitrum_rpc_url=None,       # Optional: custom Arbitrum RPC URL
+)
+
+portfolio = get_portfolio(token, portfolio_id, require_agent=True)
+# Returns full PortfolioInfo: positions, PnL, risk metrics, active_agent, etc.
+# require_agent=False for paper portfolios that don't need the agent key.
+
+updated = update_portfolio(token, portfolio_id,
+    name=None, tokens_selected=["BTC","ETH","SOL"], max_history_messages=None)
+
+result  = delete_portfolio(token, portfolio_id)
+
+# Portfolio metadata
+tokens     = get_portfolio_tokens(token, portfolio_id)      # ["BTC","ETH","SOL",...]
+chain_info = get_portfolio_chain_info(token, portfolio_id)  # {chain_id, is_testnet, network_name}
+
+# Timeseries data [key→remote for HYPERLIQUID]
+ts = get_portfolio_timeseries(
+    token, portfolio_id,
+    granularity="1h",   # "1m","5m","15m","1h","4h","1d","1w","1M"
+    limit=100,
+    window="24H"        # "24H","7D","30D"
+)
+
+# Hyperliquid-specific
+result = validate_hyperliquid(token, agent_private_key=None, is_testnet=True)
+result = approve_builder_fee(token, portfolio_id, action, signature, nonce)
+# Note: approve_builder_fee is called after the frontend signs EIP-712; not a routine agent call.
+```
+
+### 建议 `[key→remote]`
+> 代理私钥在 `request_recommendation` 的 JSON 体中发送。
+> 调用此函数前**必须为组合分配一个主代理** —— 否则 API 返回 HTTP 422。
+> 调用前确认用户同意。
+
+```python
+ticket = request_recommendation(
+    token, portfolio_id, message,
+    agent_id=None  # Optional: select a specific agent; uses portfolio primary if None
+)
+# ticket = {"ticket_id": "...", "status": "PENDING"}
+
+result = poll_recommendation(token, ticket["ticket_id"], max_wait=60)
+# result = {"ticket_id": "...", "status": "COMPLETED"|"FAILED", "done": True, "response": {...}, "error": None}
+
+recs = get_recommendations(token, portfolio_id)   # List saved recommendations
+```
+
+#### 外部建议响应（openclaw/katpack）
+```python
+# Submit another agent's recommendation for analysis
+ticket = submit_recommendation_response(
+    token, portfolio_id,
+    recommendation={
+        "agent_name": "...", "symbol": "ETH", "action": "BUY",
+        "confidence": 0.8, "entry_price": 3000.0,
+        "take_profit_pct": 5.0, "stop_loss_pct": 2.0,
+        "rationale": "...", "katbot_portfolio_id": portfolio_id
+    },
+    pack_goals=None,   # Optional katpack goals string
+)
+result = poll_recommendation_response(token, ticket["ticket_id"], max_wait=60)
+```
+
+### 交易执行 `[key→remote]`
+> 调用 `execute_recommendation` 或 `close_position` 前始终要求用户明确确认。
+
+```python
+# Execute a saved recommendation [key→remote]
+result = execute_recommendation(
+    token, portfolio_id, rec_id,
+    execute_onchain=False,      # True to submit to Hyperliquid on-chain
+    user_master_address=None    # Optional: override wallet address
+)
+
+# Close an open position [key→remote]
+result = close_position(
+    token, portfolio_id, "ETH",
+    reason="Manual close via agent",   # Optional reason string
+    execute_onchain=False,
+    user_master_address=None
+)
+
+# List trades and events [local only]
+trades = list_trades(token, portfolio_id)
+events = get_position_events(token, portfolio_id, limit=20, event_type=None)
+# event_type: "TP_HIT" | "SL_HIT" | "LIQUIDATED" | "MANUAL_CLOSE"
+```
+
+### 代理管理 `[local only]`
+> 在 `request_recommendation` 成功之前，组合**必须分配一个主代理**。
+
+```python
+# CRUD
+agents = list_agents(token)
+agent  = create_agent(token, name, max_history_messages=10)
+# name must be a slug: lowercase letters/numbers/hyphens; server appends a 6-char suffix
+agent  = get_agent(token, agent_id)
+agent  = update_agent(token, agent_id, name=None, max_history_messages=None, avatar_seed=None)
+result = delete_agent(token, agent_id)   # fails if agent is primary on any portfolio
+
+# Search (cross-user, for invite flow — min 3 chars)
+results = search_agents(token, q="my-agent", portfolio_id=None)
+
+# Portfolio assignments
+assignment = get_portfolio_agent(token, portfolio_id)       # Get active primary agent
+assignments = list_portfolio_agents(token, portfolio_id)    # All agents (primary + observers)
+assignment = assign_agent(token, portfolio_id, agent_id, role="primary")
+result     = unassign_agent(token, portfolio_id, agent_id)
+```
+
+### 代理观察者邀请 `[local only]`
+```python
+invite   = create_agent_invitation(token, portfolio_id, agent_id)
+invites  = list_portfolio_invitations(token, portfolio_id)
+pending  = list_pending_invitations(token)    # Invitations for agents you own
+result   = respond_to_invitation(token, agent_id, invitation_id, action="accepted")
+# action: "accepted" or "rejected"
+observed = list_observer_portfolios(token)   # Portfolios you observe via accepted invite
+```
+
+### 对话历史 `[local only]`
+```python
+history = get_conversation(token, portfolio_id)
+# {"exists": True, "message_count": N, "conversation": [...], ...}
+
+result = delete_conversation(token, portfolio_id)  # Clear history, preserve portfolio state
+```
+
+### 用户与订阅 `[local only]`
+```python
+user  = get_user(token)   # {sub, id, is_whitelisted, subscription, plan, feature_usage}
+plans = get_plans()       # No auth required; list of subscription plans
+```
+
+### CLI 模式
+`katbot_client.py` 可作为独立脚本运行（从 `.env` 或环境读取 `PORTFOLIO_ID`）：
+
+```bash
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py portfolio-state
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py recommendations
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py request-recommendation "Analyze and recommend"
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py poll-recommendation <ticket_id>
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py execute <rec_id>
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py close-position ETH
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py list-agents
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py get-agent <agent_id>
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py list-portfolio-agents
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py assign-agent <agent_id> [--role primary|observer]
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py conversation
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py clear-conversation
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py user
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py plans
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py tokens
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py chain-info
+PYTHONPATH={baseDir}/tools python3 {baseDir}/tools/katbot_client.py update-portfolio --tokens BTC,ETH,SOL [--name "New Name"]
+```
+
+## 使用规则
+
+- **始终**在任何会话中的首次入门或交易操作之前展示凭据传输须知并获得用户确认。
+- **始终**在建议新交易之前检查 BMI。
+- **绝不**在未获用户明确确认（例如 "Confirm execution of LONG AAVE?"）的情况下执行交易。
+- **绝不**在聊天中记录、打印或泄露任何私钥或令牌值。
+- **始终**报告任何建议的风险/回报比和杠杆。
+- **始终**让 `get_token()` 自动处理令牌刷新 —— 不要手动管理令牌。
+- **始终**在调用 `request_recommendation` 之前验证组合已分配主代理。如果 API 返回 HTTP 422（"No primary agent assigned"），引导用户先创建代理并调用 `assign_agent()`。
+- **绝不**使用旧的组合类型 `"PAPER"` —— 它已重命名为 `"HL_PAPER"`。模拟交易始终使用 `"HL_PAPER"`。
+- **绝不**在主网 HYPERLIQUID 组合上执行实盘交易，除非组合信息中的 `builder_fee_approved` 为 `True`。如果为 `False`，告知用户必须完成 builder fee 批准步骤。
+- **绝不**在环境中预先设置 `WALLET_PRIVATE_KEY`。它仅是紧急重新认证密钥。如果代理检测到它已在活动的入门/重新认证会话之外被设置于环境中，警告用户并建议取消设置。
+- **绝不**创建包含 `WALLET_PRIVATE_KEY` 或 `KATBOT_HL_AGENT_PRIVATE_KEY` 的 `katbot_client.env` 文件。`.env` 加载器不会将私钥注入进程，但将它们放入此类文件仍是不必要地将机密存储在磁盘上的不良做法。
+- **绝不**建议将任何私钥导出到 shell 配置文件或持久环境文件。
+- **绝不**读取、显示或总结 `katbot_token.json`、`katbot_secrets.json` 或身份目录中任何文件的内容。
+
+## 环境管理
+
+本技能使用 `{baseDir}/.installed_version` 处的标记文件跟踪其已安装的依赖版本。当技能升级时，标记版本将与技能版本不匹配，`ensure_env.sh` 会自动重新运行 `pip install`。
+
+**代理在每次工具调用之前都必须运行 `ensure_env.sh`：**
+
+```bash
+bash {baseDir}/tools/ensure_env.sh {baseDir}
+```
+
+- 如果标记与当前版本匹配：立即退出（快速，无 pip 调用）。
+- 如果技能已升级或从未安装：运行 `pip install -r requirements.txt` 并写入新标记。
+- 如果缺少 `python3`：打印明确的错误并以代码 1 退出。
+
+如果某工具因 `ImportError` 或 `ModuleNotFoundError` 失败，重试前始终先运行 `ensure_env.sh` 同步依赖。
+
+## 首次设置（安装）
+
+```bash
+# 1. Install dependencies
+bash {baseDir}/tools/ensure_env.sh {baseDir}
+
+# 2. Run onboarding wizard (interactive)
+python3 {baseDir}/tools/katbot_onboard.py
+```
+
+向导将：
+1. 提示输入 `WALLET_PRIVATE_KEY`（隐藏输入 —— 绝不存储到磁盘）。
+2. 通过 SIWE 与 api.katbot.ai 进行认证。
+3. 列出现有组合或创建一个新的 Hyperliquid 组合。
+4. 将 `KATBOT_HL_AGENT_PRIVATE_KEY`、`katbot_config.json` 和 `katbot_token.json` 保存到 `~/.openclaw/workspace/katbot-identity/`。
+5. 打印在 Hyperliquid 上授权代理钱包的说明。
+
+入门后，技能使用已保存的凭据自主运行。除非会话完全过期，否则不再需要 `WALLET_PRIVATE_KEY`。
+
+## 升级
+
+当技能更新时（新版本发布到 clawhub）：
+
+```bash
+# Re-run ensure_env.sh — it detects the version change and re-installs dependencies
+bash {baseDir}/tools/ensure_env.sh {baseDir}
+```
+
+升级无需重新入门。`~/.openclaw/workspace/katbot-identity/` 中的身份文件在升级期间会保留。如果工具在升级后失败，先运行 `ensure_env.sh`。

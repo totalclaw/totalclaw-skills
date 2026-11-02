@@ -71,3 +71,75 @@ Override defaults only if needed:
 - A fresh random token is generated on every start if `DASHBOARD_TOKEN` is not set
 - All requests require the token (`?token=`, `X-Dashboard-Token` header, or `Authorization: Bearer`)
 - The UI stores the token in `localStorage` and removes it from the URL after load
+
+---
+
+## 中文说明
+
+# AI Commander Dashboard
+
+AI Commander 代理的配套仪表板。展示由 [`email-webhook`](https://clawhub.ai/lksrz/email-webhook) 技能收集的入站邮件，并显示由 [`browser-auth`](https://clawhub.ai/lksrz/browser-auth) 技能创建的浏览器会话状态。
+
+此技能是一个**只读查看器** — 它不捕获凭据、不控制浏览器、也不发送消息。它只是读取本地数据文件，并通过一个令牌保护的 Web UI 提供服务。
+
+## 配套技能
+
+| 技能 | 功能 |
+|---|---|
+| [`email-webhook`](https://clawhub.ai/lksrz/email-webhook) | 接收入站邮件并写入 `inbox.jsonl` |
+| [`browser-auth`](https://clawhub.ai/lksrz/browser-auth) | 运行远程浏览器隧道并将会话数据写入 `session.json` |
+
+此仪表板读取这两个文件并在同一处展示它们。
+
+## 此技能的功能
+
+- 读取 `inbox.jsonl` 并显示最近 50 封入站邮件
+- 读取 `session.json` 并显示是否存在活动的浏览器会话
+- 在可配置的本地端口上提供令牌门控的 Web UI
+- 每 5 秒自动刷新
+
+## 环境变量
+
+| 变量 | 是否必需 | 默认值 | 说明 |
+|---|---|---|---|
+| `DASHBOARD_TOKEN` | **是** | — | 访问仪表板的密钥令牌。 |
+| `PORT` | 否 | `19195` | Web 仪表板的端口。 |
+| `DASHBOARD_HOST` | 否 | `127.0.0.1` | 仪表板绑定的 IP。 |
+| `INBOX_PATH` | 否 | `./data/inbox.jsonl` | 入站邮件数据的路径（来自 `email-webhook`）。 |
+| `SESSION_PATH` | 否 | `./data/session.json` | 会话文件的路径（来自 `browser-auth`）。 |
+
+## 设置
+
+1. **安装依赖**：
+   ```bash
+   npm install express@4.21.2
+   ```
+2. **启动**（无需任何配置）：
+   ```bash
+   node scripts/server.js
+   ```
+3. **读取打印出的 URL** — 它包含自动生成的令牌：
+   ```
+   🏠 AI COMMANDER DASHBOARD READY
+   Access URL: http://YOUR_IP:19195/?token=a3f9c2...
+   ```
+
+就这样。无需配置。
+
+## 可选环境变量
+
+仅在需要时覆盖默认值：
+
+| 变量 | 默认值 | 说明 |
+|---|---|---|
+| `DASHBOARD_TOKEN` | *(随机)* | 自定义令牌，替代自动生成的令牌 |
+| `PORT` | `19195` | 服务器端口 |
+| `DASHBOARD_HOST` | `0.0.0.0` | 绑定地址 |
+| `INBOX_PATH` | `./data/inbox.jsonl` | 邮件数据的路径（来自 `email-webhook`） |
+| `SESSION_PATH` | `./data/session.json` | 会话文件的路径（来自 `browser-auth`） |
+
+## 安全
+
+- 如果未设置 `DASHBOARD_TOKEN`，每次启动时都会生成一个全新的随机令牌
+- 所有请求都需要令牌（`?token=`、`X-Dashboard-Token` 请求头，或 `Authorization: Bearer`）
+- UI 将令牌存储在 `localStorage` 中，并在加载后将其从 URL 中移除

@@ -45,3 +45,36 @@ Reviews 10 ClawHub skills daily. Surfaces top picks, tracks emerging trends, and
 *Clone it. Fork it. Break it. Make it yours.*
 
 👉 Explore the full project: [github.com/globalcaos/clawdbot-moltbot-openclaw](https://github.com/globalcaos/clawdbot-moltbot-openclaw)
+
+---
+
+## 中文说明
+
+# 终极分支与技能扫描器
+
+**1,000 个分支。3 道过滤器。只有真金才会送达你的收件箱。**
+
+大多数分支只是积灰的精确克隆。但在这堆分支中的某处，有人重写了你的认证层、将吞吐量提升了三倍，或添加了你未曾想到的功能。本技能能自动找出这些大海捞针般的珍品。
+
+## 工作原理
+
+三阶段漏斗机制让成本保持低位、信号保持高位：
+
+1. **Bash 预过滤** — 在几秒钟内丢弃不活跃和完全相同的分支。不在无效副本上浪费任何 token。
+2. **子代理深度分析** — 幸存下来的分支由并行代理检查：差异质量、新模式、性能变化。
+3. **可执行报告** — 只有值得你关注的分支才能脱颖而出。通过 WhatsApp 送达。没有噪音，没有空洞的摘要。
+
+## 技能扫描器
+
+每天审阅 10 个 ClawHub 技能。浮现出最佳之选，追踪新兴趋势，并关注优秀作者以发现他们更多的作品。
+
+## 你将获得
+
+- 每次运行最多分析 1,000 个分支
+- 带趋势检测的每日技能审阅
+- 仅在有值得报告的内容时才生成报告
+- 设计上注重 token 效率——在代理花费任何一个 token 之前，由 bash 完成繁重工作
+
+*克隆它。分支它。打破它。让它属于你。*
+
+👉 探索完整项目：[github.com/globalcaos/clawdbot-moltbot-openclaw](https://github.com/globalcaos/clawdbot-moltbot-openclaw)

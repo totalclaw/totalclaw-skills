@@ -169,3 +169,165 @@ One-command setup for the entire Solo Factory startup toolkit.
 
 ### MCP tools not working
 **Fix:** Test with `uvx solograph --help`. Check `.mcp.json` or mcporter config.
+
+---
+
+## 中文说明
+
+# /factory
+
+一键设置整个 Solo Factory 创业工具包。
+
+## 安装内容
+
+**23 项技能** —— 从创意到产品交付的完整创业管道：
+
+| 阶段 | 技能 |
+|-------|--------|
+| Analysis | research, validate, stream, swarm |
+| Development | scaffold, setup, plan, build, deploy, review |
+| Promotion | seo-audit, content-gen, community-outreach, video-promo, landing-gen, metrics-track |
+| Utilities | init, audit, retro, pipeline, humanize, index-youtube, you2idea-extract |
+
+**MCP 服务器**（可选）—— [solograph](https://github.com/fortunto2/solograph) 提供 15 个工具：
+- `kb_search` —— 对知识库进行语义搜索
+- `session_search` —— 搜索过往的 Claude Code 会话
+- `codegraph_query` / `codegraph_explain` / `codegraph_stats` / `codegraph_shared` —— 代码智能
+- `project_info` / `project_code_search` / `project_code_reindex` —— 项目注册表
+- `source_search` / `source_list` / `source_tags` / `source_related` —— 来源管理
+- `web_search` —— Web 搜索
+
+## 步骤
+
+1. **从 `$ARGUMENTS` 解析参数：**
+   - `--mcp` —— 同时配置 solograph MCP 服务器
+   - `--skills-only` —— 跳过 MCP 设置（默认）
+   - 无参数 —— 安装技能，并询问是否需要 MCP
+
+2. **检测代理并选择安装方式：**
+
+   ```bash
+   # Check what's available
+   command -v npx >/dev/null 2>&1 && echo "npx: ok"
+   command -v clawhub >/dev/null 2>&1 && echo "clawhub: ok"
+   ```
+
+   **方式 A（推荐）：`npx skills`** —— 适用于任何 AI 代理，直接从 GitHub 安装。
+   **方式 B：`clawhub install`** —— 适合偏好 ClawHub 注册表的 OpenClaw 用户。
+   **方式 C：Claude Code 插件** —— 如果用户使用 Claude Code，可改为建议安装插件。
+
+3. **安装全部 23 项技能：**
+
+   **方式 A —— npx skills（推荐，可立即生效）：**
+
+   ```bash
+   npx skills add fortunto2/solo-factory --all
+   ```
+
+   这一条命令会将所有技能从 GitHub 安装到所有检测到的代理（Claude Code、Cursor、Copilot、Gemini CLI、Codex 等）。无需账户或发布操作。
+
+   **方式 B —— clawhub（OpenClaw 用户）：**
+
+   ```bash
+   # Check login
+   clawhub whoami 2>/dev/null || echo "Run: clawhub login"
+
+   # Install available skills
+   for skill in \
+     audit build community-outreach content-gen deploy \
+     humanize index-youtube init landing-gen metrics-track \
+     pipeline plan research retro review \
+     scaffold seo-audit setup stream swarm \
+     validate video-promo you2idea-extract; do
+     echo -n "Installing solo-$skill... "
+     clawhub install "solo-$skill" 2>&1 | tail -1
+     sleep 2
+   done
+   ```
+
+   如果某些技能尚未上架 ClawHub，则对这些技能回退到方式 A。
+
+   **方式 C —— Claude Code 插件（一体化）：**
+
+   ```bash
+   claude plugin marketplace add https://github.com/fortunto2/solo-factory
+   claude plugin install solo@solo --scope user
+   ```
+
+   这一条命令会安装全部 23 项技能 + 3 个代理 + 钩子 + MCP 自动启动。
+
+4. **MCP 设置**（如果指定了 `--mcp` 或用户同意）：
+
+   询问：“是否设置 solograph MCP 以实现代码智能和知识库搜索？”
+
+   **4a. 检查 uv/uvx：**
+   ```bash
+   command -v uvx >/dev/null 2>&1 && echo "uvx: ok" || echo "uvx: missing"
+   ```
+   如果缺失：“请先安装 uv：https://docs.astral.sh/uv/”
+
+   **4b. 配置 MCP：**
+
+   对于 OpenClaw（通过 mcporter）：
+   ```bash
+   mcporter config add solograph --stdio "uvx solograph"
+   ```
+
+   对于 Claude Code（通过 .mcp.json）：
+   ```json
+   {
+     "mcpServers": {
+       "solograph": {
+         "command": "uvx",
+         "args": ["solograph"]
+       }
+     }
+   }
+   ```
+
+   **4c. 验证：**
+   ```bash
+   uvx solograph --help
+   ```
+
+5. **报告结果：**
+
+   ```
+   ## Solo Factory Setup Complete
+
+   **Install method:** npx skills / clawhub / Claude Code plugin
+   **Skills installed:** X/23
+   **MCP configured:** yes/no
+   **Failed:** [list any failures]
+
+   ### Quick start
+
+   Try these commands:
+   - `/solo-research "your startup idea"` — scout the market
+   - `/solo-validate "your startup idea"` — score + generate PRD
+   - `/solo-stream "should I quit my job"` — decision framework
+
+   ### Full pipeline
+
+   research → validate → scaffold → setup → plan → build → deploy → review
+
+   ### More info
+
+   GitHub: https://github.com/fortunto2/solo-factory
+   MCP: https://github.com/fortunto2/solograph
+   ```
+
+## 常见问题
+
+### npx skills: command not found
+**修复：** 安装 Node.js 18+。npx 随 npm 一起提供。
+
+### clawhub: some skills not found
+**原因：** 并非所有技能都已发布到 ClawHub。
+**修复：** 改用 `npx skills add fortunto2/solo-factory --all`。
+
+### uvx: command not found（用于 MCP）
+**修复：** `curl -LsSf https://astral.sh/uv/install.sh | sh`
+
+### MCP 工具无法工作
+**修复：** 用 `uvx solograph --help` 测试。检查 `.mcp.json` 或 mcporter 配置。

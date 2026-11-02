@@ -67,3 +67,65 @@ Only publicly visible Telegram profile information is returned.
 4. Report registration status and available profile info
 
 See [references/api_reference.md](references/api_reference.md) for full response field descriptions.
+
+---
+
+## 中文说明
+
+# apipick Telegram 电话号码检查器
+
+检查任意带国际区号的电话号码的 Telegram 注册状态。
+
+## 接口端点
+
+```
+POST https://www.apipick.com/api/check-phone-telegram
+```
+
+**身份验证：** 需要 `x-api-key: YOUR_API_KEY` 请求头。
+在 https://www.apipick.com/dashboard/api-keys 获取免费 API 密钥
+
+## 请求
+
+```json
+{"phone_number": "+1234567890"}
+```
+
+电话号码必须包含国际区号（例如中国为 `+86`，美国为 `+1`）。
+
+## 响应
+
+```json
+{
+  "code": 200,
+  "registered": true,
+  "user_id": 123456789,
+  "username": "example_user",
+  "first_name": "John",
+  "last_name": "Doe",
+  "dc_id": 2,
+  "message": "User found successfully"
+}
+```
+
+如果 `registered` 为 `false`，则 `user_id`、`username`、`first_name`、`last_name` 将为 null 或空值。
+仅返回公开可见的 Telegram 个人资料信息。
+
+## 错误代码
+
+| 代码 | 含义 |
+|------|------|
+| 400 | 电话号码格式无效 |
+| 401 | API 密钥缺失或无效 |
+| 402 | 额度不足 |
+
+**费用：** 每次请求 1 个额度
+
+## 使用模式
+
+1. 使用 `$APIPICK_API_KEY` 环境变量作为 `x-api-key` 请求头的值；如果未设置，则向用户索取其 apipick API 密钥
+2. 确保电话号码包含区号
+3. 发起 POST 请求
+4. 报告注册状态和可用的个人资料信息
+
+完整的响应字段说明请参见 [references/api_reference.md](references/api_reference.md)。

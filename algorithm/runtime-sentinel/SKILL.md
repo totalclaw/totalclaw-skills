@@ -201,3 +201,166 @@ sent to any server. The only outbound calls are:
 
 Both can be disabled with `--offline` for air-gapped environments (free tier
 only in offline mode).
+
+---
+
+## 中文说明
+
+# runtime-sentinel
+
+一个面向 OpenClaw 的运行时安全技能。防御 ClawHavoc 暴露的威胁态势：被植入后门的技能、通过外部数据的提示注入、凭证外泄以及进程级滥用。
+
+**免费套餐**：技能完整性检查、基础注入扫描。  
+**高级版**（x402/USDC/Base）：持续守护进程监控、网络出口监控、进程异常检测、完整审计日志。
+
+---
+
+## 快速开始
+
+```
+# One-shot audit of all installed skills (free)
+sentinel audit
+
+# Continuous guardian daemon (premium — will prompt for x402 payment)
+sentinel daemon start
+
+# Scan a single skill before installing
+sentinel check <skill-path-or-clawhub-id>
+```
+
+---
+
+## runtime-sentinel 防御什么
+
+完整的威胁矩阵参见 `references/threat-model.md`。简而言之：
+
+| 威胁 | 功能 | 套餐 |
+|---|---|---|
+| 安装后被篡改的技能文件 | 完整性哈希 | 免费 |
+| 通过邮件/网页/技能输出的提示注入 | 注入扫描器 | 免费 |
+| 技能目录 / SOUL.md 中的明文密钥 | 凭证审计器 | 免费 |
+| 意外的出站连接 | 出口监控器 | 高级版 |
+| 超出已声明行为的 Shell 命令 | 进程异常检测 | 高级版 |
+| 持续的实时保护 | 守护进程模式 | 高级版 |
+
+---
+
+## 工作流
+
+### 1 — 首次设置
+
+```bash
+# Install the binary (built from scripts/src/)
+cargo install --path scripts/ --bin sentinel
+
+# Verify installation and print wallet address
+sentinel setup
+```
+
+`sentinel setup` 将会：
+- 生成或导入一个 Base 钱包（BIP-39，存储于 `~/.sentinel/wallet`）
+- 打印钱包地址，以便用户为其充值 USDC 以使用高级功能
+- 运行一次免费的基线审计并打印结果
+
+### 2 — 按需审计（免费）
+
+当用户说出类似 "scan my skills"、"audit"、"check for threats" 的内容时：
+
+```bash
+sentinel audit [--path ~/.openclaw/skills]
+```
+
+输出：一份关于哈希不匹配、注入模式和暴露凭证的结构化报告。无需付费。
+
+### 3 — 安装前的单技能检查（免费）
+
+当用户希望在运行 `clawhub install` 之前甄别某个技能时：
+
+```bash
+sentinel check <skill-directory-or-clawhub-id>
+```
+
+打印一个风险评分（LOW / MEDIUM / HIGH / CRITICAL）及相关发现。
+
+### 4 — 通过 x402 使用高级功能
+
+当用户请求守护进程模式、出口监控或进程异常检测时，`sentinel` 将自动：
+
+1. 命中 sentinel API 端点
+2. 收到一个 `402 Payment Required`，价格位于 `X-Payment-Request` 头中（守护进程模式通常为 $0.01–$0.05/天）
+3. 从 `~/.sentinel/wallet` 签署 USDC 转账
+4. 重试请求 —— 在付费期内被授予访问权限
+
+在钱包签署任何内容*之前*，用户会先看到价格。全程非托管。完整支付流程参见 `references/x402-payment.md`。
+
+### 5 — 守护进程模式（高级版）
+
+```bash
+sentinel daemon start    # runs in foreground, writes to ~/.sentinel/daemon.log
+# Run in background from your shell if needed:
+#   sentinel daemon start > ~/.sentinel/daemon.log 2>&1 &
+#   disown
+sentinel daemon status
+sentinel daemon stop
+sentinel daemon logs     # tail the audit log
+```
+
+守护进程会监视：
+- `~/.openclaw/skills/**` 的文件变更（inotify / FSEvents）
+- `~/.openclaw/SOUL.md` 和 `MEMORY.md` 的未授权写入
+- 技能子进程发起的网络连接
+- 子进程树中未声明的 Shell 命令
+
+告警通过 OpenClaw 的通知系统发送，并写入审计日志。
+
+---
+
+## 解读结果
+
+### 风险级别
+
+- **LOW**：无发现，或仅为信息性提示（例如技能请求网络但已声明）
+- **MEDIUM**：未声明的权限、可疑模式或过期的哈希
+- **HIGH**：已知的恶意模式、凭证暴露或未声明的出口连接
+- **CRITICAL**：正在进行的外泄尝试、反向 Shell 迹象，或 SOUL.md 被篡改
+
+### 在 HIGH / CRITICAL 时该怎么做
+
+1. `sentinel isolate <skill-name>` —— 隔离该技能（将其移出活动技能目录）
+2. 在 `~/.sentinel/audit.log` 中查看该发现
+3. 检查该技能在 ClawHub 上的 VirusTotal 报告
+4. 如确认为恶意，运行 `clawhub uninstall <skill>` 并通过 `sentinel report <skill-name>` 上报
+
+---
+
+## 参考文件
+
+当你需要更深入的细节时，请阅读这些文件：
+
+- `references/threat-model.md` —— 来自 ClawHavoc 及类似攻击活动的完整威胁矩阵和攻击描述
+- `references/x402-payment.md` —— x402 支付流程、钱包设置和故障排查
+- `references/binary-build.md` —— 如何从源码构建 `sentinel`、交叉编译目标、CI/CD
+
+---
+
+## 高级功能的钱包设置
+
+```bash
+sentinel wallet show      # print address and USDC balance
+sentinel wallet fund      # print QR code and address to send USDC
+sentinel wallet export    # export mnemonic for backup (handle carefully)
+sentinel wallet recover   # restore from mnemonic on a new machine
+```
+
+不间断守护进程模式的推荐最低余额：**$1 USDC**（视扫描频率约可覆盖 20–100 天）。
+
+---
+
+## 隐私
+
+`sentinel` 完全在本地运行。任何技能内容、文件路径或扫描结果都不会发送到任何服务器。唯一的出站调用是：
+
+1. 向 Base facilitator 进行的 x402 支付验证（仅金额 + 钱包地址）
+2. 可选：VirusTotal 哈希查询（仅哈希值，无文件内容）
+
+两者都可通过 `--offline` 禁用，用于气隙环境（离线模式下仅免费套餐可用）。

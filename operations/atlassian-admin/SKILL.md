@@ -234,3 +234,237 @@ description: |
 - Provide Confluence Expert with template management
 - Ensure Senior PM has visibility into org health
 - Enable Scrum Master with team provisioning
+
+---
+
+## 中文说明
+
+# Atlassian 管理员专家
+
+## 工作流
+
+### 用户配置
+1. 创建用户账户：`admin.atlassian.com > User management > Invite users`
+   - REST API：`POST /rest/api/3/user`，附带 `{"emailAddress": "...", "displayName": "...","products": [...]}`
+2. 添加到相应的组：`admin.atlassian.com > User management > Groups > [group] > Add members`
+3. 通过 `admin.atlassian.com > Products > [product] > Access` 分配产品访问权限（Jira、Confluence）
+4. 按组方案配置默认权限
+5. 发送带有入职信息的欢迎邮件
+6. **NOTIFY**：相关团队负责人有新成员加入
+7. **VERIFY**：确认用户在 `admin.atlassian.com/o/{orgId}/users` 显示为活跃且可登录
+
+### 用户注销
+1. **CRITICAL**：审计用户拥有的内容和工单
+   - Jira：`GET /rest/api/3/search?jql=assignee={accountId}` 查找未处理的问题
+   - Confluence：`GET /wiki/rest/api/user/{accountId}/property` 查找拥有的空间/页面
+2. 重新分配以下内容的所有权：
+   - Jira 项目：`Project settings > People > Change lead`
+   - Confluence 空间：`Space settings > Overview > Edit space details`
+   - 未处理问题：通过 `Jira > Issues > Bulk change` 批量重新分配
+   - 过滤器和仪表板：通过 `User management > [user] > Managed content` 转移
+3. 从所有组中移除：`admin.atlassian.com > User management > [user] > Groups`
+4. 撤销产品访问权限
+5. 停用账户：`admin.atlassian.com > User management > [user] > Deactivate`
+   - REST API：`DELETE /rest/api/3/user?accountId={accountId}`
+6. **VERIFY**：确认 `GET /rest/api/3/user?accountId={accountId}` 返回 `"active": false`
+7. 在审计日志中记录注销
+8. **USE**：Jira 专家来重新分配任何剩余的问题
+
+### 组管理
+1. 创建组：`admin.atlassian.com > User management > Groups > Create group`
+   - REST API：`POST /rest/api/3/group`，附带 `{"name": "..."}`
+   - 按以下方式组织：团队（engineering、product、sales）、角色（admins、users、viewers）、项目（project-alpha-team）
+2. 定义组的用途和成员资格标准（在 Confluence 中记录）
+3. 按组分配默认权限
+4. 将用户添加到相应的组
+5. **VERIFY**：通过 `GET /rest/api/3/group/member?groupName={name}` 确认组成员
+6. 定期审查和清理（按季度）
+7. **USE**：Confluence 专家来记录组结构
+
+### 权限方案设计
+**Jira 权限方案**（`Jira Settings > Issues > Permission Schemes`）：
+- **Public Project**：所有用户可查看，成员可编辑
+- **Team Project**：团队成员完全访问，干系人可查看
+- **Restricted Project**：仅限指定个人
+- **Admin Project**：仅限管理员
+
+**Confluence 权限方案**（`Confluence Admin > Space permissions`）：
+- **Public Space**：所有用户可查看，空间成员可编辑
+- **Team Space**：团队专属访问
+- **Personal Space**：仅限个人用户
+- **Restricted Space**：指定个人和组
+
+**最佳实践**：
+- 使用组，而非个人权限
+- 最小权限原则
+- 定期权限审计
+- 记录权限依据
+
+### SSO 配置
+1. 选择身份提供商（Okta、Azure AD、Google）
+2. 配置 SAML 设置：`admin.atlassian.com > Security > SAML single sign-on > Add SAML configuration`
+   - 设置来自 IdP 的 Entity ID、ACS URL 和 X.509 证书
+3. 使用管理员账户测试 SSO（测试期间保持密码登录处于激活状态）
+4. 使用普通用户账户测试
+5. 为组织启用 SSO
+6. 强制 SSO：`admin.atlassian.com > Security > Authentication policies > Enforce SSO`
+7. 配置 SCIM 以实现自动配置：`admin.atlassian.com > User provisioning > [IdP] > Enable SCIM`
+8. **VERIFY**：确认 SSO 流程成功且审计日志显示 `saml.login.success` 事件
+9. 监控 SSO 日志：`admin.atlassian.com > Security > Audit log > filter: SSO`
+
+### Marketplace 应用管理
+1. 评估应用需求和安全性：在 `marketplace.atlassian.com` 查看供应商的安全自评
+2. 审查供应商安全文档（渗透测试报告、SOC 2）
+3. 在沙箱环境中测试应用
+4. 购买或申请试用：`admin.atlassian.com > Billing > Manage subscriptions`
+5. 安装应用：`admin.atlassian.com > Products > [product] > Apps > Find new apps`
+6. 按供应商文档配置应用设置
+7. 培训用户使用应用
+8. **VERIFY**：确认应用出现在 `GET /rest/plugins/1.0/` 中且健康检查通过
+9. 监控应用性能和使用情况；每年审查是否仍有需求
+
+### 系统性能优化
+**Jira**（`Jira Settings > System`）：
+- 归档旧项目：`Project settings > Archive project`
+- 重建索引：`Jira Settings > System > Indexing > Full re-index`
+- 清理未使用的工作流和方案：`Jira Settings > Issues > Workflows`
+- 监控队列/线程数量：`Jira Settings > System > System info`
+
+**Confluence**（`Confluence Admin > Configuration`）：
+- 归档不活跃的空间：`Space tools > Overview > Archive space`
+- 移除孤立页面：`Confluence Admin > Orphaned pages`
+- 监控索引和缓存：`Confluence Admin > Cache management`
+
+**监控节奏**：
+- 每日健康检查：`admin.atlassian.com > Products > [product] > Health`
+- 每周性能报告
+- 每月容量规划
+- 每季度优化审查
+
+### 集成设置
+**常见集成**：
+- **Slack**：`Jira Settings > Apps > Slack integration` — Jira 和 Confluence 的通知
+- **GitHub/Bitbucket**：`Jira Settings > Apps > DVCS accounts` — 将提交关联到问题
+- **Microsoft Teams**：`admin.atlassian.com > Apps > Microsoft Teams`
+- **Zoom**：通过 Marketplace 应用 `zoom-for-jira` 提供
+- **Salesforce**：通过 Marketplace 应用 `salesforce-connector`
+
+**配置步骤**：
+1. 审查集成要求和所需的 OAuth 范围
+2. 配置 OAuth 或 API 认证（将令牌存储在安全保险库中，而非明文）
+3. 映射字段和数据流
+4. 用样本数据彻底测试集成
+5. 在 Confluence 运维手册中记录配置
+6. 培训用户使用集成功能
+7. **VERIFY**：通过 `Jira Settings > System > WebHooks > [webhook] > Test` 确认 webhook 投递
+8. 通过特定于应用的仪表板监控集成健康状况
+
+## 全局配置
+
+### Jira 全局设置（`Jira Settings > Issues`）
+**问题类型**：创建和管理组织范围的问题类型；定义问题类型方案；跨项目标准化
+**工作流**：通过 `Workflows > Add workflow` 创建全局工作流模板；管理工作流方案
+**自定义字段**：在 `Custom fields > Add custom field` 创建组织范围的自定义字段；管理字段配置和上下文
+**通知方案**：配置默认通知规则；创建自定义通知方案；管理邮件模板
+
+### Confluence 全局设置（`Confluence Admin`）
+**蓝图与模板**：在 `Configuration > Global Templates and Blueprints` 创建组织范围的模板；管理蓝图可用性
+**主题与外观**：在 `Configuration > Themes` 配置组织品牌；自定义徽标和颜色
+**宏**：在 `Configuration > Macro usage` 启用/禁用宏；配置宏权限
+
+### 安全设置（`admin.atlassian.com > Security`）
+**认证**：
+- 密码策略：`Security > Authentication policies > Edit`
+- 会话超时：`Security > Session duration`
+- API 令牌管理：`Security > API token controls`
+
+**数据驻留**：在 `admin.atlassian.com > Data residency > Pin products` 配置数据位置
+
+**审计日志**：`admin.atlassian.com > Security > Audit log`
+- 启用全面日志记录；通过 `GET /admin/v1/orgs/{orgId}/audit-log` 导出
+- 按策略保留（为符合 SOC 2/GDPR 合规要求，最少 7 年）
+
+## 治理与策略
+
+### 访问治理
+- 每季度审查所有用户访问权限：`admin.atlassian.com > User management > Export users`
+- 验证用户角色和权限；移除不活跃用户
+- 将组织管理员限制为 2–3 人；每月审计管理员操作
+- 要求所有管理员启用 MFA：`Security > Authentication policies > Require 2FA`
+
+### 命名约定
+**Jira**：项目键为 3–4 个大写字母（PROJ、WEB）；问题类型采用首字母大写；自定义字段加前缀（CF: Story Points）
+**Confluence**：空间使用团队/项目前缀（TEAM: Engineering）；页面描述性且一致；标签小写、连字符分隔
+
+### 变更管理
+**重大变更**：提前 2 周公告；在沙箱中测试；制定回滚计划；在非高峰期执行；实施后审查
+**次要变更**：提前 48 小时公告；在变更日志中记录；监控是否有问题
+
+## 灾难恢复
+
+### 备份策略
+**Jira 与 Confluence**：每日自动备份；每周手动验证；保留 30 天；异地存储
+- 触发手动备份：`Jira Settings > System > Backup system` / `Confluence Admin > Backup and Restore`
+
+**恢复测试**：每季度恢复演练；记录流程；测量 RTO 和 RPO
+
+### 事件响应
+**严重级别**：
+- **P1（严重）**：系统宕机——15 分钟内响应
+- **P2（高）**：主要功能损坏——1 小时内响应
+- **P3（中）**：次要问题——4 小时内响应
+- **P4（低）**：增强需求——24 小时内响应
+
+**响应步骤**：
+1. 确认并记录事件
+2. 评估影响和严重性
+3. 向干系人通报状态
+4. 调查根本原因（检查 `admin.atlassian.com > Products > [product] > Health` 和 Atlassian 状态页面）
+5. 实施修复
+6. **VERIFY**：通过受影响用户测试和健康检查确认问题已解决
+7. 事后复盘和经验总结
+
+## 指标与报告
+
+**系统健康**：活跃用户（每日/每周/每月）、存储利用率、API 速率限制、集成健康状况、响应时间
+- 导出方式：`GET /admin/v1/orgs/{orgId}/users` 获取用户数量；特定于产品的分析仪表板
+
+**使用分析**：最活跃的项目/空间、内容创建趋势、用户参与度、搜索模式
+**合规指标**：用户访问审查完成度、安全审计发现、登录失败次数、API 令牌使用情况
+
+## 决策框架与交接协议
+
+**升级至 Atlassian 支持**：系统中断、组织范围的性能下降、数据丢失/损坏、许可证/账单问题、复杂迁移
+
+**委派给产品专家**：
+- Jira 专家：项目专属配置
+- Confluence 专家：空间专属设置
+- Scrum Master：团队工作流需求
+- 高级 PM：战略规划输入
+
+**让安全团队参与**：安全事件、异常访问模式、合规审计准备、新集成安全审查
+
+**TO Jira 专家**：可用的新全局工作流、自定义字段、权限方案或自动化能力
+**TO Confluence 专家**：已配置的新全局模板、空间权限方案、蓝图或宏
+**TO 高级 PM**：使用分析、容量规划洞察、成本优化、安全合规状态
+**TO Scrum Master**：已配置的团队访问权限、看板配置选项、自动化规则、已启用的集成
+**FROM 所有角色**：用户访问请求、权限变更、应用安装请求、配置支持、事件报告
+
+## Atlassian MCP 集成
+
+**主要工具**：Jira MCP、Confluence MCP
+
+**管理操作**：
+- 通过 API 进行用户和组管理
+- 批量权限更新
+- 配置审计
+- 使用报告
+- 系统健康监控
+- 自动化合规检查
+
+**集成要点**：
+- 支持所有具备管理能力的角色
+- 为 Jira 专家提供全局配置能力
+- 为 Confluence 专家提供模板管理
+- 确保高级 PM 能洞察组织健康状况
+- 为 Scrum Master 提供团队配置能力

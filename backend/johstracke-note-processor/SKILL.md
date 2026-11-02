@@ -395,3 +395,399 @@ This skill requires:
 - ✅ Works with research-assistant (free)
 
 Perfect for autonomous research workflows with no additional costs.
+
+---
+
+## 中文说明
+
+# Note Processor
+
+分析并总结研究笔记，快速提取见解。
+
+## 快速开始
+
+```bash
+note_processor.py summarize <topic>
+note_processor.py keywords <topic>
+note_processor.py extract <topic> <keyword>
+note_processor.py list
+```
+
+**示例：**
+```bash
+# 获取研究主题的摘要
+note_processor.py summarize income-experiments
+
+# 从笔记中提取热门关键字
+note_processor.py keywords security-incident
+
+# 搜索特定信息
+note_processor.py extract income-experiments skill
+
+# 列出所有研究主题及统计信息
+note_processor.py list
+```
+
+## 功能
+
+- **摘要** - 概览主题，包含统计信息、标签、关键点
+- **关键字** - 提取最常见的词语（过滤停用词）
+- **搜索** - 查找包含特定关键字的笔记
+- **列表** - 查看所有研究主题及基本统计信息
+- **集成** - 与 research-assistant 的数据库格式协同工作
+
+## 何时使用
+
+### 研究会话之后
+```bash
+# 总结你学到的内容
+note_processor.py summarize new-research-topic
+
+# 提取关键主题
+note_processor.py keywords new-research-topic
+```
+
+### 撰写报告之前
+```bash
+# 查找特定信息
+note_processor.py extract income-experiments monetization
+
+# 获取概览用于引言
+note_processor.py summarize income-experiments
+```
+
+### 回顾进展
+```bash
+# 查看所有主题及其规模
+note_processor.py list
+
+# 检查你一直在做的工作
+note_processor.py keywords income-experiments
+```
+
+## 命令详情
+
+### summarize <topic>
+显示：
+- 笔记数量和字数
+- 创建日期和最后更新日期
+- 前 5 个标签
+- 关键点（含重要词语的句子）
+- 最近的 3 条笔记
+
+**输出示例：**
+```
+📊 Summary: income-experiments
+------------------------------------------------------------
+Notes: 4
+Words: 63
+Created: 2026-02-07
+Last update: 2026-02-07
+
+🏷️  Top Tags:
+   content: 2
+   automation: 2
+   experiment: 2
+
+💡 Key Points:
+   1. First experiment: create and publish skills...
+   2. Second experiment: content automation pipeline...
+```
+
+### keywords <topic>
+显示：
+- 唯一关键字总数
+- 前 20 个关键字及其频率
+- 过滤常见停用词（that、this、with、from 等）
+
+**输出示例：**
+```
+🔤 Keywords: income-experiments
+------------------------------------------------------------
+Total unique keywords: 38
+
+Top 20 Keywords:
+  1. experiment           ( 4x)
+  2. skill                ( 3x)
+  3. clawhub              ( 2x)
+  4. content              ( 2x)
+```
+
+### extract <topic> <keyword>
+显示：
+- 所有包含该关键字的笔记
+- 关键字以大写高亮显示
+- 时间戳和标签
+- 匹配内容的预览
+
+**输出示例：**
+```
+🔍 Search Results: 'skill' in income-experiments
+------------------------------------------------------------
+Found 4 match(es)
+
+1. [2026-02-07 19:09:51]
+   Tags: ideas, autonomous
+   First experiment: create and publish **SKILL**s to ClawHub...
+```
+
+### list
+显示：
+- 所有研究主题
+- 笔记数量和字数
+- 最后更新日期
+- 最近笔记的预览
+
+**输出示例：**
+```
+📚 Research Topics (5)
+------------------------------------------------------------
+
+income-experiments
+   Notes: 4 | Words: 63 | Updated: 2026-02-07
+   Latest: Experiment 2 STARTING: Content automation...
+
+security-incident
+   Notes: 1 | Words: 45 | Updated: 2026-02-07
+   Latest: Day 1: Security vulnerability found...
+```
+
+## 与 research-assistant 集成
+
+note-processor 与 research-assistant 使用相同的数据库（`research_db.json`）。
+
+### 典型工作流
+```bash
+# 1. 添加研究笔记
+research_organizer.py add "new-topic" "Research finding here" "tag1" "tag2"
+
+# 2. 随时间添加更多笔记
+research_organizer.py add "new-topic" "Another finding" "tag3"
+
+# 3. 完成后进行总结
+note_processor.py summarize new-topic
+
+# 4. 查找特定信息
+note_processor.py extract new-topic keyword
+
+# 5. 查看所有主题
+note_processor.py list
+```
+
+### 配合使用两者
+```bash
+# 研究阶段
+research_organizer.py add "experiment" "Test result 1" "testing"
+research_organizer.py add "experiment" "Test result 2" "testing"
+research_organizer.py add "experiment" "Conclusion: worked!" "results"
+
+# 分析阶段
+note_processor.py summarize experiment
+note_processor.py keywords experiment
+
+# 撰写阶段
+note_processor.py extract experiment conclusion
+# 现在基于提取的笔记撰写报告
+```
+
+## 关键点检测
+
+`summarize` 命令通过查找含重要词语的句子来检测关键点：
+- important、key、critical、essential
+- must、should、note、remember
+- warning、priority、critical
+
+这有助于从你的研究中浮现可操作的见解。
+
+## 关键字提取
+
+`keywords` 命令：
+- 过滤短于 4 个字符的词语
+- 移除常见停用词
+- 统计所有笔记中的频率
+- 显示前 20 个关键字
+
+**被过滤的停用词：**
+that、this、with、from、have、been、will、what、when、where、which、their、there、would、could、should、about、these、those、other、into、through
+
+## 使用场景
+
+### 撰写报告之前
+```bash
+# 获取概览
+note_processor.py summarize research-topic
+
+# 查找特定数据点
+note_processor.py extract research-topic metrics
+
+# 提取主题
+note_processor.py keywords research-topic
+```
+
+### 回顾研究进展
+```bash
+# 查看你一直在做的工作
+note_processor.py list
+
+# 检查特定主题的进展
+note_processor.py summarize current-project
+
+# 查找模式
+note_processor.py keywords current-project
+```
+
+### 查找特定信息
+```bash
+# 在一个主题内搜索
+note_processor.py extract income-experiments monetization
+
+# 查找对特定工具的引用
+note_processor.py extract security-incident path-validation
+
+# 定位结论
+note_processor.py extract experiment conclusion
+```
+
+## 最佳实践
+
+1. **使用摘要** - 在深入细节之前先获取概览
+2. **先搜索** - 在阅读所有笔记之前使用 extract
+3. **检查关键字** - 发现你可能遗漏的主题
+4. **定期列表** - 回顾所有主题以发现空白
+5. **一致地打标签** - 让关键字更有意义
+
+## 数据位置
+
+数据库：`~/.openclaw/workspace/research_db.json`
+格式：与 research-assistant skill 兼容
+
+## 局限性
+
+- **简单关键字提取** - 基于频率，而非语义
+- **无 NLP** - 基础文本处理（无 ML/AI）
+- **停用词列表** - 以英语为主，其他语言需自定义
+- **关键点检测** - 基于模式，而非基于理解
+
+## 提示
+
+### 获得更好的关键字
+- 在笔记中使用一致的术语
+- 避免对同一概念使用缩写或同义词
+- 用重要术语为笔记打标签
+- 回顾关键字以查看重要术语是否出现
+
+### 获得更好的摘要
+- 在笔记中写完整的句子
+- 包含重要词语（key、critical、must 等）
+- 用主题为笔记打标签
+- 定期总结以跟踪进展
+
+### 获得更好的搜索
+- 在 extract 中使用具体的关键字
+- 搜索相关术语（同义词）
+- 检查结果中的标签
+- 使用摘要查找正确的主题
+
+## 故障排查
+
+### "Topic not found"
+```
+Topic 'x' not found.
+```
+**解决方案：** 检查主题名称拼写。使用 `note_processor.py list` 查看所有主题。
+
+### "No matches found"
+```
+No matches for 'keyword' in topic 'x'
+```
+**解决方案：** 尝试不同的关键字，检查拼写，使用 `note_processor.py keywords` 查找相关术语。
+
+### 关键字结果不佳
+```
+Top Keywords are mostly common words
+```
+**解决方案：**
+- 在笔记中使用更具体的术语
+- 用重要术语为笔记打标签
+- 停用词过滤器可在代码中自定义
+
+## 按使用场景分类的示例
+
+### 项目回顾
+```bash
+# 我一直在做什么？
+note_processor.py list
+
+# 告诉我关于这个项目的信息
+note_processor.py summarize project-x
+
+# 主要主题是什么？
+note_processor.py keywords project-x
+```
+
+### 撰写文档
+```bash
+# 查找特定细节
+note_processor.py extract security-incident vulnerability
+
+# 获取概览用于引言
+note_processor.py summarize security-incident
+
+# 什么是重要的？
+note_processor.py keywords security-incident
+```
+
+### 准备报告
+```bash
+# 查找所有相关信息
+note_processor.py extract income-experiments monetization
+
+# 获取摘要
+note_processor.py summarize income-experiments
+
+# 提取关键点
+note_processor.py summarize income-experiments
+# 关键点在输出中
+```
+
+## 与其他 Skill 集成
+
+### 与 research-assistant
+- research-assistant：添加笔记
+- note-processor：分析笔记
+- 配合使用：添加 → 分析 → 撰写报告
+
+### 与 task-runner
+```bash
+# 添加总结研究的任务
+task_runner.py add "Summarize experiment results" "documentation"
+
+# 完成后
+note_processor.py summarize experiment
+
+# 标记完成
+task_runner.py complete 1
+```
+
+### 与文件类 Skill
+```bash
+# 提取研究笔记
+note_processor.py extract research-topic important
+
+# 导出以共享
+research_organizer.py export research-topic ~/shared/summary.md
+
+# 或将摘要输出导出到文件
+note_processor.py summarize research-topic > ~/shared/summary.txt
+```
+
+## 零成本优势
+
+此 skill 需要：
+- ✅ Python 3（已包含）
+- ✅ 无需 API 密钥
+- ✅ 无外部依赖
+- ✅ 无付费服务
+- ✅ 与 research-assistant 协同工作（免费）
+
+非常适合无额外成本的自主研究工作流。

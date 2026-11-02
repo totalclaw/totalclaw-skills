@@ -151,3 +151,155 @@ User: angle 3
 
 Agent: [Ready-to-post content]
 ```
+
+---
+
+## 中文说明
+
+# 内容研究（Content Research）
+
+两阶段工作流：**研究** → **创作**
+
+---
+
+## 阶段一：研究
+
+**触发词：** `research [topic]`、`what's new in [topic]`
+
+### 1. 搜索
+
+使用网络搜索查找最新资讯：
+```
+web_search(query="[topic] news", freshness="pw")
+```
+
+**查询模式：**
+- 资讯：`[topic] news`
+- Reddit：`site:reddit.com [topic]`
+- X/Twitter：`site:x.com [topic]`
+
+### 2. 抓取文章
+
+提取文章内容：
+```
+web_fetch(url="[URL]", maxChars=8000)
+```
+
+### 3. 筛选
+
+- **7 天截止线** — 丢弃更早的内容
+- 跳过"什么是 X"的科普解释
+- 跳过价格预测 / 技术分析
+- 优先：发布、合作、更新、争议、里程碑
+
+### 4. 呈现
+
+```markdown
+## [Topic] Research — [Date]
+
+1. **[Headline]** - [Source] - [X days ago]
+   [2-3 sentence summary]
+   
+2. **[Headline]** - [Source] - [X days ago]
+   [2-3 sentence summary]
+
+[up to 5 items, newest first]
+```
+
+---
+
+## 阶段二：内容创作
+
+**触发词：** `create content for [platform]`、`#3 for reddit`
+
+### 平台格式
+
+#### Reddit
+- 钩子式标题（不做标题党）
+- 2-4 段对话式文字
+- 包含来源链接
+- 以讨论引导问题结尾
+
+**角度：**
+1. **资讯分享** — 直截了当的报道
+2. **讨论** — "你怎么看……"
+3. **分析** — 你对其影响的看法
+4. **ELI5** — 通俗易懂的解释
+5. **唱反调** — 唱反调者视角
+
+#### X/Twitter
+- 不超过 280 字符（或做成 thread）
+- 钩子式首行
+- 用换行提升可读性
+
+**角度：**
+1. **突发** — 只讲事实，营造紧迫感
+2. **辛辣观点** — 引发互动的观点
+3. **Thread** — 多条推文拆解
+4. **引用怼** — 对公告作出回应
+5. **梗图** — 随性 / 搞笑
+
+#### Discord
+- 使用项目符号列表（不用表格）
+- 用尖括号包裹链接：`<https://...>`
+- 用加粗/大写强调
+
+**角度：**
+1. **提醒** — 一句话 + 链接
+2. **摘要** — 关键要点
+3. **讨论** — 征求反应
+4. **Thread** — 详细拆解
+5. **梗图** — 社区氛围
+
+#### LinkedIn
+- 专业语气
+- 以洞见开篇
+- 3-5 个短段落
+- 以问题结尾
+
+**角度：**
+1. **行业洞见** — 它意味着什么
+2. **经验教训** — 我们能学到什么
+3. **预测** — 走向何方
+4. **职业** — 对职业发展的影响
+5. **案例研究** — 深入剖析
+
+---
+
+## 品牌调性（可选）
+
+对于品牌内容，创建一个 `brand-config.md` 文件，写入你的调性指南：
+
+```markdown
+# Brand: [Name]
+
+## Voice
+- [Tone descriptor]
+- [Communication style]
+
+## Avoid
+- [Things not to say]
+
+## Include
+- [Required elements]
+```
+
+生成品牌内容时，参考你的品牌配置以保持一致性。
+
+---
+
+## 示例会话
+
+```
+User: research defi
+
+Agent: [Returns 5 findings from past 7 days]
+
+User: 2 for reddit
+
+Agent: [5 Reddit angles for finding #2]
+
+User: angle 3
+
+Agent: [Ready-to-post content]
+```

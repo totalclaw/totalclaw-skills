@@ -71,3 +71,75 @@ rm ~/.openclaw/scripts/defibrillator.sh
 
 - macOS (uses launchd)
 - AI agent running via launchd (OpenClaw, etc.)
+
+---
+
+## 中文说明
+
+# Agent Defibrillator
+
+监视您的 AI 代理网关、并在其崩溃时将其重新启动的看门狗服务。
+
+## 功能说明
+
+- 每 10 分钟检查一次网关健康状况
+- 检测崩溃和僵死进程
+- 带冷却保护的自动重启
+- 重启时可选发送 Discord 通知
+- 检测更新后的版本不匹配
+
+## 安装
+
+**推荐做法（先审查代码）：**
+```bash
+git clone https://github.com/hazy2go/agent-defibrillator.git
+cd agent-defibrillator
+./install.sh
+```
+
+## 验证
+
+```bash
+launchctl list | grep defib
+```
+
+## 配置
+
+编辑 `~/.openclaw/scripts/defibrillator.sh`：
+
+| 变量 | 默认值 | 说明 |
+|----------|---------|-------------|
+| `DEFIB_GATEWAY_LABEL` | `ai.openclaw.gateway` | launchd 服务标签 |
+| `DEFIB_RETRY_DELAY` | `10` | 重试间隔秒数 |
+| `DEFIB_MAX_RETRIES` | `3` | 重启前的重试次数 |
+| `DEFIB_COOLDOWN` | `300` | 两次重启之间的秒数 |
+| `DISCORD_CHANNEL` | (empty) | 用于接收通知的频道 ID |
+
+## 命令
+
+```bash
+# View logs
+tail -f ~/.openclaw/logs/defibrillator.log
+
+# Manual check
+~/.openclaw/scripts/defibrillator.sh
+
+# Stop watchdog
+launchctl bootout gui/$(id -u)/com.openclaw.defibrillator
+
+# Restart watchdog
+launchctl kickstart -k gui/$(id -u)/com.openclaw.defibrillator
+```
+
+## 卸载
+
+```bash
+launchctl bootout gui/$(id -u)/com.openclaw.defibrillator
+rm ~/Library/LaunchAgents/com.openclaw.defibrillator.plist
+rm ~/.openclaw/scripts/defibrillator.sh
+```
+
+## 环境要求
+
+- macOS（使用 launchd）
+- 通过 launchd 运行的 AI 代理（OpenClaw 等）

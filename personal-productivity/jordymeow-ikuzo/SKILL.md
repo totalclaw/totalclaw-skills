@@ -85,3 +85,88 @@ Spot images use Ikuzo's CDN:
 https://ik.offbeatjapan.org/ikuzo/{imageId}.{ext}?tr=h-{height},w-{width}
 ```
 Where `imageId` and `ext` come from the spot's `image[]` array.
+
+---
+
+## 中文说明
+
+# Ikuzo
+
+Ikuzo 是一款地图与旅行规划应用。通过 MCP（基于 HTTP POST 的 JSON-RPC 2.0）访问。
+
+## 连接
+
+```
+Endpoint: https://ikuzo.app/api/mcp
+Auth: Bearer token (from TOOLS.md or user config)
+Protocol: JSON-RPC 2.0 — POST with {"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"<tool>","arguments":{...}}}
+```
+
+## 工具
+
+### 地图（Maps）
+- `maps_list` — 列出所有地图（自有 + 共享）
+- `maps_get(mapId)` — 获取地图详情
+- `maps_create(title)` — 创建一个新的空地图，返回带 ID 的地图
+
+### 景点（Spots）
+- `spots_list(mapId, ...)` — 列出/筛选地图中的景点。筛选条件：`status[]`、`type[]`、`period[]`、`momentFrom/To`、`text`、`limit`、`offset`、`fields[]`
+- `spots_get(spotId)` — 获取景点详情
+- `spots_create(mapId, title, gps{lat,lng}, ...)` — 创建景点。可选：`description`、`type`、`status`、`period[]`、`moment{date, repeat, reminder[]}`
+- `spots_update(spotId, ...)` — 更新任意字段（包括 `moment`、`rating`）
+- `spots_delete(spotId)` — 软删除（可恢复）
+- **`spots_nearby(lat, lng, ...)`** — 在所有可访问的地图中查找某点附近的景点。可选：`radius`（公里，默认 10，最大 500）、`mapIds[]`、所有景点筛选条件。返回结果按距离排序。
+- `spots_box(north, south, east, west, ...)` — 在边界框内查找景点。筛选条件与 nearby 相同。
+
+### 旅行计划（Travel Plans）
+- `travels_list` — 列出所有旅行计划
+- `travels_get(travelId)` — 获取含步骤的计划
+- `travels_create(title)` — 创建计划
+- `travels_update(travelId, title)` — 重命名计划
+- `travels_delete(travelId)` — 删除计划
+
+### 步骤（旅行计划中的步骤）
+- `steps_add(travelId, type, ...)` — 添加步骤。`type="spot"` 需要 `spotId`，`type="day"` 需要 `title`。可选：`orderKey`
+- `steps_update(stepId, ...)` — 更新位置或标题
+- `steps_delete(stepId)` — 移除步骤
+
+### 实用工具（Utility）
+- `ping` — 测试连接
+- `schema` — 获取 `type`、`status`、`period` 的有效取值
+- `quota` — 查看 API 用量（该调用不计入配额）
+
+## Schema 参考
+
+有关有效的景点类型、状态和时段，请参阅 `references/schema.md`。如不确定，可在运行时调用 `schema` 工具。
+
+## 关键模式
+
+### 查找附近值得游览的景点
+```
+spots_nearby(lat, lng, radius=20, status=["a","b"])
+```
+状态 `a` = "Ikuzo!"（优先），`b` = "To Visit"（待游览）
+
+### 含即将到来时刻的季节性景点
+```
+spots_list(mapId, momentFrom="2026-03-01", momentTo="2026-04-30")
+```
+
+### 创建旅行行程
+1. `travels_create(title)` → 获取 travelId
+2. `steps_add(travelId, type="day", title="Day 1 - Arrival")`
+3. 为每个景点执行 `steps_add(travelId, type="spot", spotId="...")`
+4. 为每一天重复添加日期分隔符 + 景点
+
+### 高效列出（减少 token）
+使用 `fields` 仅请求你需要的内容：
+```
+spots_list(mapId, fields=["_id","title","gps","status","type"])
+```
+
+### 图片 URL
+景点图片使用 Ikuzo 的 CDN：
+```
+https://ik.offbeatjapan.org/ikuzo/{imageId}.{ext}?tr=h-{height},w-{width}
+```
+其中 `imageId` 和 `ext` 来自景点的 `image[]` 数组。

@@ -255,3 +255,240 @@ gradient_pricing.py  [--json] [--model QUERY] [--no-cache]
 
 - Run `python3 gradient_models.py` before assuming a model exists — they rotate
 - All scripts exit with code 1 and print errors to stderr on failure
+
+---
+
+## 中文说明
+
+# 🦞 Gradient AI — 无服务器推理
+
+> ⚠️ **这是一个非官方的社区技能**，不由 DigitalOcean 维护。使用风险自负。
+
+> *"既然海洋提供一切，何必管理 GPU？" — 古老的龙虾谚语*
+
+使用 DigitalOcean 的 [Gradient Serverless Inference](https://docs.digitalocean.com/products/gradient-ai-platform/how-to/use-serverless-inference/) 来调用大型语言模型，无需管理基础设施。该 API **兼容 OpenAI**，因此标准 SDK 和模式都能正常工作——只需指向 `https://inference.do-ai.run/v1` 即可畅游。
+
+## 身份验证
+
+所有请求都需要在 `Authorization: Bearer` 标头中提供 **Model Access Key**。
+
+```bash
+export GRADIENT_API_KEY="your-model-access-key"
+```
+
+**在哪里获取：** [DigitalOcean Console](https://cloud.digitalocean.com) → Gradient AI → Model Access Keys → Create Key。
+
+📖 *[完整身份验证文档](https://docs.digitalocean.com/products/gradient-ai-platform/how-to/use-serverless-inference/#create-a-model-access-key)*
+
+---
+
+## 工具
+
+### 🔍 列出可用模型
+
+在刷卡之前先逛逛 LLM 橱窗。
+
+```bash
+python3 gradient_models.py                    # Pretty table
+python3 gradient_models.py --json             # Machine-readable
+python3 gradient_models.py --filter "llama"   # Search by name
+```
+
+在硬编码模型 ID 之前使用此功能——模型会随时间增加和弃用。
+
+**直接 API 调用：**
+```bash
+curl -s https://inference.do-ai.run/v1/models \
+  -H "Authorization: Bearer $GRADIENT_API_KEY" | python3 -m json.tool
+```
+
+📖 *[模型参考](https://docs.digitalocean.com/products/gradient-ai-platform/details/models/)*
+
+---
+
+### 💬 聊天完成（Chat Completions）
+
+经典方式。发送结构化消息（system/user/assistant 角色），获得响应。兼容 OpenAI，所以你大概已经知道它是如何工作的。
+
+```bash
+python3 gradient_chat.py \
+  --model "openai-gpt-oss-120b" \
+  --system "You are a helpful assistant." \
+  --prompt "Explain serverless inference in one paragraph."
+
+# Different model
+python3 gradient_chat.py \
+  --model "llama3.3-70b-instruct" \
+  --prompt "Write a haiku about cloud computing."
+```
+
+**直接 API 调用：**
+```bash
+curl -s https://inference.do-ai.run/v1/chat/completions \
+  -H "Authorization: Bearer $GRADIENT_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "openai-gpt-oss-120b",
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant."},
+      {"role": "user", "content": "Hello!"}
+    ],
+    "temperature": 0.7,
+    "max_tokens": 1000
+  }'
+```
+
+📖 *[聊天完成文档](https://docs.digitalocean.com/products/gradient-ai-platform/how-to/use-serverless-inference/#chat-completions)*
+
+---
+
+### ⚡ 响应 API（推荐）
+
+DigitalOcean 为新集成[推荐的端点](https://docs.digitalocean.com/products/gradient-ai-platform/how-to/use-serverless-inference/#responses-api)。请求格式更简单，并支持**提示缓存**——也就是"不再为相同的上下文付两次费"。
+
+```bash
+# Basic usage
+python3 gradient_chat.py \
+  --model "openai-gpt-oss-120b" \
+  --prompt "Summarize this earnings report." \
+  --responses-api
+
+# With prompt caching (saves cost on follow-up queries)
+python3 gradient_chat.py \
+  --model "openai-gpt-oss-120b" \
+  --prompt "Now compare it to last quarter." \
+  --responses-api --cache
+```
+
+**直接 API 调用：**
+```bash
+curl -s https://inference.do-ai.run/v1/responses \
+  -H "Authorization: Bearer $GRADIENT_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "openai-gpt-oss-120b",
+    "input": "Explain prompt caching.",
+    "store": true
+  }'
+```
+
+**何时使用哪个：**
+| | Chat Completions | Responses API |
+|---|---|---|
+| **请求格式** | 带角色的消息数组 | 单个 `input` 字符串 |
+| **提示缓存** | ❌ | ✅ 通过 `store: true` |
+| **多步骤工具使用** | 手动 | 内置 |
+| **最适合** | 结构化对话 | 简单查询、节省成本 |
+
+📖 *[响应 API 文档](https://docs.digitalocean.com/products/gradient-ai-platform/how-to/use-serverless-inference/#responses-api)*
+
+---
+
+### 🖼️ 生成图像
+
+将文本提示转化为图像。因为有时候图表还不够。
+
+```bash
+python3 gradient_image.py --prompt "A lobster trading stocks on Wall Street"
+python3 gradient_image.py --prompt "Sunset over the NYSE" --output sunset.png
+python3 gradient_image.py --prompt "Fintech logo" --json
+```
+
+**直接 API 调用：**
+```bash
+curl -s https://inference.do-ai.run/v1/images/generations \
+  -H "Authorization: Bearer $GRADIENT_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "dall-e-3",
+    "prompt": "A lobster analyzing candlestick charts",
+    "n": 1
+  }'
+```
+
+📖 *[图像生成文档](https://docs.digitalocean.com/products/gradient-ai-platform/how-to/use-serverless-inference/#image-generation)*
+
+---
+
+## 🧠 模型选择指南
+
+并非所有模型生而平等。明智地选择吧，年轻的甲壳类动物：
+
+| 模型 | 最适合 | 速度 | 质量 | 上下文 |
+|-------|----------|-------|---------|---------|
+| `openai-gpt-oss-120b` | 复杂推理、分析、写作 | 中等 | ★★★★★ | 128K |
+| `llama3.3-70b-instruct` | 通用任务、指令遵循 | 快 | ★★★★ | 128K |
+| `deepseek-r1-distill-llama-70b` | 数学、代码、逐步推理 | 慢 | ★★★★★ | 128K |
+| `qwen3-32b` | 快速分类、短任务 | 最快 | ★★★ | 32K |
+
+> **🦞 专业提示：成本感知路由。** 使用快速模型（例如 `qwen3-32b`）进行评分或分类，然后仅在需要深度时升级到强大的模型（例如 `openai-gpt-oss-120b`）。为重复的上下文启用提示缓存。
+
+始终运行 `python3 gradient_models.py` 来检查当前可用的内容——菜单会变化。
+
+📖 *[可用模型](https://docs.digitalocean.com/products/gradient-ai-platform/details/models/)*
+
+---
+
+### 💰 模型定价查询
+
+在账单累积*之前*查看模型成本。抓取官方 [DigitalOcean 定价页面](https://docs.digitalocean.com/products/gradient-ai-platform/details/pricing/)——无需 API 密钥。
+
+```bash
+python3 gradient_pricing.py                    # Pretty table
+python3 gradient_pricing.py --json             # Machine-readable
+python3 gradient_pricing.py --model "llama"    # Filter by model name
+python3 gradient_pricing.py --no-cache         # Skip cache, fetch live
+```
+
+**工作原理：**
+- 从 DigitalOcean 的文档（公开页面，无需身份验证）获取实时定价
+- 将结果在 `/tmp/gradient_pricing_cache.json` 中缓存 24 小时
+- 如果实时获取失败，则回退到捆绑的快照
+
+> **🦞 专业提示：** 在选择模型之前运行 `python3 gradient_pricing.py --model "gpt-oss"`，以查看 `gpt-oss-120b`（$0.10/$0.70）和 `gpt-oss-20b`（$0.05/$0.45）每 100 万 token 的成本差异。
+
+📖 *[定价文档](https://docs.digitalocean.com/products/gradient-ai-platform/details/pricing/)*
+
+---
+
+## CLI 参考
+
+所有脚本都接受 `--json` 以获得机器可读的输出。
+
+```
+gradient_models.py   [--json] [--filter QUERY]
+gradient_chat.py     --prompt TEXT [--model ID] [--system TEXT]
+                     [--responses-api] [--cache] [--temperature F]
+                     [--max-tokens N] [--json]
+gradient_image.py    --prompt TEXT [--model ID] [--output PATH]
+                     [--size WxH] [--json]
+gradient_pricing.py  [--json] [--model QUERY] [--no-cache]
+```
+
+## 外部端点
+
+| 端点 | 用途 |
+|----------|---------|
+| `https://inference.do-ai.run/v1/models` | 列出可用模型 |
+| `https://inference.do-ai.run/v1/chat/completions` | 聊天完成 API |
+| `https://inference.do-ai.run/v1/responses` | 响应 API（推荐） |
+| `https://inference.do-ai.run/v1/images/generations` | 图像生成 |
+| `https://docs.digitalocean.com/.../pricing/` | 定价页面（抓取，公开） |
+
+## 安全与隐私
+
+- 所有请求都发送到 `inference.do-ai.run`——DigitalOcean 自己的端点
+- 你的 `GRADIENT_API_KEY` 作为 Bearer token 在 Authorization 标头中发送
+- 没有其他凭据或本地数据离开本机
+- Model Access Key 仅限于推理范围——它们无法管理你的 DO 账户
+- 提示缓存条目仅限于你的账户范围，并会自动过期
+
+## 信任声明
+
+> 通过使用此技能，提示和数据会被发送到 DigitalOcean 的 Gradient Inference API。
+> 仅当你信任 DigitalOcean 处理你发送给其 LLM 的内容时才安装。
+
+## 重要提示
+
+- 在假设某个模型存在之前运行 `python3 gradient_models.py`——它们会轮换
+- 所有脚本在失败时以代码 1 退出，并将错误打印到 stderr

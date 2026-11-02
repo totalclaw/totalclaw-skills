@@ -83,3 +83,86 @@ O agente recebe o comando:
 - Não executar código.
 - Não modificar os repositórios originais.
 - Apenas documentação.
+
+---
+
+## 中文说明
+
+# 技能：document-multiple-repository
+
+## 目的
+为由多个存储库（前端、后端、微服务、基础设施、文档、wiki）组成、并存储在共享文件系统本地的软件系统生成整合的技术文档。
+
+## 前提假设
+- 所有存储库（包括 Wiki）均已克隆到本地。
+- 多个存储库可以组成一个单一的逻辑系统。
+- Wiki 通常是带有 `.wiki` 后缀的 git 存储库。
+- 涉及的语言可能包括 Java、Python、JavaScript。
+- 不存在严格的命名约定。
+- 通过 AI 代理（VS Code、Copilot、Gemini CLI 等）手动执行。
+
+## 输入（Inputs）
+- ROOT_PATH：包含多个系统的文件夹。
+- OUTPUT_PATH：生成文档的输出目标位置。
+- TEMPLATES_PATH：用于 README、ARCHITECTURE、API、CODE_COMMENTS 的模板。
+
+## 处理步骤
+
+### 1. 发现系统（Discover Systems）
+- 递归扫描 ROOT_PATH。
+- 检测 git 存储库（.git 文件夹）。
+- 识别 Wiki 存储库（文件夹名称以 `.wiki` 结尾）。
+- 按文件系统中的邻近程度对存储库进行聚类分组。
+- 将每个分组（代码 + wiki）视为一个单一的逻辑系统。
+
+### 2. 分析存储库（Analyze Repositories）
+对每个存储库：
+- 检测类型（code、docs 或 wiki）。
+- 如果是 Code（代码）：
+  - 检测语言和框架（Spring、Django、Node 等）。
+  - 检测服务类型（backend、frontend、microservice、infra）。
+  - 提取：README、构建文件、清单、API 路由、实体、配置。
+- 如果是 Wiki：
+  - 检测主要页面（Home.md、index.md）。
+  - 提取：基础设施指南、安装教程、业务流程（DoR/DoD）以及指向外部法规或资源的链接。
+- 如果是 Docs：
+  - 检测静态生成器（MkDocs、Sphinx 等）。
+  - 提取：功能手册和用户指南。
+
+### 3. 生成文档（Generate Documentation）
+为每个系统创建：
+- SYSTEM_OVERVIEW.md（涵盖业务与技术的整合视图）。
+- ARCHITECTURE.md。
+- REPOSITORY_MAP.md。
+- DEPLOYMENT.md（合并自代码清单和 wiki 指南的信息）。
+- PROCESSES_AND_GUIDELINES.md（从 Wiki 中提取：DoR、DoD、贡献规则）。
+
+为每个存储库创建：
+- README.generated.md。
+- API.generated.md。
+- CODE_STRUCTURE.md（用于代码存储库）。
+- WIKI_SUMMARY.md（用于 wiki 存储库）。
+
+### 4. 输出结构（Output Structure）
+OUTPUT_PATH/
+  system-name/
+    SYSTEM_OVERVIEW.md
+    ARCHITECTURE.md
+    REPOSITORY_MAP.md
+    DEPLOYMENT.md
+    PROCESSES_AND_GUIDELINES.md
+    repos/
+       repo-name/
+         README.generated.md
+         API.generated.md
+         CODE_STRUCTURE.md
+         WIKI_SUMMARY.md
+
+## 执行
+代理接收命令：
+"Run skill document-multiple-repository on <ROOT_PATH>"
+
+## 限制（Constraints）
+- 不执行代码。
+- 不修改原始存储库。
+- 仅生成文档。

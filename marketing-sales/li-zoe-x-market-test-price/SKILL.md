@@ -275,3 +275,268 @@ function getPrices(tokenParamList) {
 | Body | JSON array of `{ "chainIndex": string, "tokenContractAddress": string }`, length 1–100 |
 | Success code | `"0"` |
 | data[] | `chainIndex`, `tokenContractAddress`, `time` (ms string), `price` (string) |
+
+---
+
+## 中文说明
+
+# OKX DEX 市场价格 API 技能
+
+## 概述
+
+本技能生成可用于生产环境的代码，用于从 **OKX DEX 市场价格 API v6** 获取**代币价格**。该 API 返回指定链上一种或多种代币的最新价格。它是一个**批量端点**：你发送一个 `(chainIndex, tokenContractAddress)` 列表，并接收一个价格结果列表。
+
+**核心能力：**
+- 使用 HMAC-SHA256 签名的已认证 **POST** API 请求（预哈希包含请求正文）
+- **批量支持**：每次请求 1–100 个代币
+- 多链支持（Ethereum、BSC、Polygon、Arbitrum、Base、Solana 等）
+- 响应包含 `time`（价格时间戳，单位为毫秒）和 `price`（为保证精度使用字符串）
+
+## 前提条件
+
+### 所需凭证
+- `OKX_ACCESS_KEY` — API 密钥
+- `OKX_SECRET_KEY` — 用于 HMAC 签名的密钥
+- `OKX_PASSPHRASE` — 账户口令
+
+### 环境
+- **Python**：`requests`、`hmac`、`hashlib`、`base64`、`datetime`、`json`（除 `requests` 外均为标准库）
+- **Node.js**：`axios` 或 `node-fetch`、内置 `crypto`
+- 无区块链依赖（只读 HTTP API）
+
+### API 端点
+```
+POST https://web3.okx.com/api/v6/dex/market/price
+```
+
+## 工作流
+
+### 第 1 步：验证用户输入
+
+1. **请求正文** — 必须是包含 1–100 个对象的 **JSON 数组**。每个对象：
+   - `chainIndex`（String，必需）：支持的链 ID，例如 `"1"` = Ethereum，`"56"` = BSC。
+   - `tokenContractAddress`（String，必需）：代币合约地址。
+     - **EVM**：42 个字符的十六进制，**全小写**（例如 `0x382bb369d343125bfb2117af9c149795c6c65c50`）。
+     - **原生代币**（ETH、BNB 等）：使用 `0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee`。
+     - Solana：base58 地址。
+
+2. **批量大小** — 介于 1 和 100 之间（含）。空数组或超过 100 项将导致 API 错误。
+
+### 第 2 步：构造身份验证请求头（POST）
+
+OKX API 要求使用 HMAC-SHA256 签名的请求。对于 **POST**，**正文是预哈希的一部分**。
+
+**请求头：**
+```
+Content-Type: application/json
+OK-ACCESS-KEY: <api_key>
+OK-ACCESS-SIGN: <hmac_signature>
+OK-ACCESS-PASSPHRASE: <passphrase>
+OK-ACCESS-TIMESTAMP: <iso8601_timestamp>
+```
+
+**签名算法（POST）：**
+```
+timestamp = ISO 8601 UTC (e.g. "2025-01-15T12:00:00.000Z")
+request_path = "/api/v6/dex/market/price"   // no query string for this endpoint
+body = exact JSON string that will be sent (e.g. '[{"chainIndex":"1","tokenContractAddress":"0x..."}]'
+prehash = timestamp + "POST" + request_path + body
+signature = Base64(HMAC-SHA256(secret_key, prehash))
+```
+
+**POST 关键要点：**
+- **正文**必须是**完全一致**的 JSON 字符串（与发送的相同）。不要有多余空格；使用规范的 JSON（例如无多余空白字符）。
+- 方法为大写的 `"POST"`。
+- 请求路径**不含**查询字符串（此端点没有查询参数）。
+
+### 第 3 步：发送请求并解析响应
+
+**请求正文示例：**
+```json
+[
+  { "chainIndex": "1", "tokenContractAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48" },
+  { "chainIndex": "56", "tokenContractAddress": "0x382bb369d343125bfb2117af9c149795c6c65c50" }
+]
+```
+
+**成功响应结构：**
+```json
+{
+  "code": "0",
+  "data": [
+    {
+      "chainIndex": "1",
+      "tokenContractAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "time": "1716892020000",
+      "price": "1.00012345"
+    }
+  ],
+  "msg": ""
+}
+```
+
+**字段：**
+- `code`：`"0"` = 成功；非零 = 错误（参见 `msg`）。
+- `data`：价格对象数组，每个请求的代币对应一个（顺序可能与请求一致）。
+- `chainIndex`、`tokenContractAddress`：请求内容的回显。
+- `time`：价格时间戳，单位为 **Unix 毫秒**（字符串）。
+- `price`：代币最新价格（字符串，以保留精度）。
+
+### 第 4 步：为用户格式化输出
+
+- 仅在需要用于显示/计算时才将 `price`（字符串）转换为数字，以避免精度损失。
+- 使用 `time` 进行"价格截至时间"的显示（例如将毫秒转换为本地时间）。
+- 如果 `code !== "0"`，则呈现 `msg` 且不要视为成功。
+
+## 最佳实践
+
+### 安全
+- **切勿硬编码** API 凭证；使用环境变量或安全配置。
+- **切勿记录**密钥或原始签名。
+- 在发送前验证 `tokenContractAddress` 格式（EVM 十六进制长度/大小写、Solana base58）。
+
+### POST 正文与签名
+- 对签名和请求正文使用**完全相同**的 JSON 字符串（签名和发送之间不要重新美化格式）。
+- 在 Python 中：`json.dumps(payload, separators=(',', ':'))` 以获得确定性输出。
+- 在 JavaScript 中：`JSON.stringify(payload)`——确保没有尾随空格。
+
+### 错误处理
+- 在使用 `data` 之前检查 `response["code"] == "0"`。
+- 空的或无效的 `tokenParamList`（例如空列表或超过 100 项）会返回参数错误。
+- HTTP 401 = 认证失败（检查预哈希：timestamp + "POST" + path + body）。
+- HTTP 429 = 速率限制；实现退避重试。
+
+### 速率限制
+- 遵守 OKX 的速率限制；频繁轮询时缓存价格。
+
+## 示例
+
+### 示例 1：Python — 批量获取代币价格
+
+```python
+import os
+import json
+import hmac
+import hashlib
+import base64
+import requests
+from datetime import datetime, timezone
+
+API_KEY = os.environ["OKX_ACCESS_KEY"]
+SECRET_KEY = os.environ["OKX_SECRET_KEY"]
+PASSPHRASE = os.environ["OKX_PASSPHRASE"]
+BASE_URL = "https://web3.okx.com"
+PRICE_PATH = "/api/v6/dex/market/price"
+
+def get_prices(token_param_list):
+    # 1–100 items
+    if not token_param_list or len(token_param_list) > 100:
+        raise ValueError("token_param_list must have 1–100 items")
+
+    body = json.dumps(token_param_list, separators=(',', ':'))
+    timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z"
+    prehash = timestamp + "POST" + PRICE_PATH + body
+    signature = base64.b64encode(
+        hmac.new(SECRET_KEY.encode(), prehash.encode(), hashlib.sha256).digest()
+    ).decode()
+
+    headers = {
+        "Content-Type": "application/json",
+        "OK-ACCESS-KEY": API_KEY,
+        "OK-ACCESS-SIGN": signature,
+        "OK-ACCESS-PASSPHRASE": PASSPHRASE,
+        "OK-ACCESS-TIMESTAMP": timestamp,
+    }
+    resp = requests.post(BASE_URL + PRICE_PATH, headers=headers, data=body, timeout=30)
+    resp.raise_for_status()
+    data = resp.json()
+
+    if data.get("code") != "0":
+        raise Exception(f"OKX API error: {data.get('msg', 'Unknown')}")
+    return data.get("data", [])
+
+# One token on Ethereum (USDC)
+payload = [{"chainIndex": "1", "tokenContractAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"}]
+prices = get_prices(payload)
+for p in prices:
+    print(f"{p['tokenContractAddress']} @ {p['time']}: {p['price']}")
+```
+
+### 示例 2：Node.js — 预哈希中包含正文的 POST
+
+```javascript
+const crypto = require("crypto");
+const https = require("https");
+
+const API_KEY = process.env.OKX_ACCESS_KEY;
+const SECRET_KEY = process.env.OKX_SECRET_KEY;
+const PASSPHRASE = process.env.OKX_PASSPHRASE;
+const BASE = "https://web3.okx.com";
+const PATH = "/api/v6/dex/market/price";
+
+function getPrices(tokenParamList) {
+  const body = JSON.stringify(tokenParamList);
+  const timestamp = new Date().toISOString();
+  const prehash = timestamp + "POST" + PATH + body;
+  const signature = crypto.createHmac("sha256", SECRET_KEY).update(prehash).digest("base64");
+
+  const options = {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "OK-ACCESS-KEY": API_KEY,
+      "OK-ACCESS-SIGN": signature,
+      "OK-ACCESS-PASSPHRASE": PASSPHRASE,
+      "OK-ACCESS-TIMESTAMP": timestamp,
+    },
+  };
+
+  return new Promise((resolve, reject) => {
+    const req = https.request(BASE + PATH, options, (res) => {
+      let data = "";
+      res.on("data", (chunk) => (data += chunk));
+      res.on("end", () => {
+        const json = JSON.parse(data);
+        if (json.code !== "0") reject(new Error(json.msg || "API error"));
+        else resolve(json.data || []);
+      });
+    });
+    req.on("error", reject);
+    req.write(body);
+    req.end();
+  });
+}
+```
+
+## 故障排查
+
+| 问题 | 原因 | 解决方案 |
+|--------|-------|----------|
+| 401 Unauthorized | 签名不匹配 | 确保 prehash = timestamp + "POST" + path + **exact body**；签名和请求使用相同正文。 |
+| tokenParamList 参数错误 | 空或超过 100 项 | 发送包含 1–100 个元素的数组。 |
+| 无效的代币地址 | 格式或链错误 | EVM：42 字符十六进制小写；ETH/BNB 使用原生代币占位符。 |
+| code 非零 | API / 参数错误 | 读取 `msg`；检查链支持情况和地址有效性。 |
+| 某个代币缺少价格 | 代币不受支持或无流动性 | API 可能会针对该交易对省略或失败；检查支持的链/代币。 |
+
+## 参考：常见链 ID
+
+| 链     | chainIndex |
+|----------|------------|
+| Ethereum | 1          |
+| BSC      | 56         |
+| Polygon  | 137        |
+| Arbitrum | 42161      |
+| Optimism | 10         |
+| Base     | 8453       |
+| Solana   | 501        |
+| Unichain | 130        |
+
+## 参考：请求/响应摘要
+
+| 项目 | 描述 |
+|------|-------------|
+| 方法 | POST |
+| URL | `https://web3.okx.com/api/v6/dex/market/price` |
+| 正文 | `{ "chainIndex": string, "tokenContractAddress": string }` 的 JSON 数组，长度 1–100 |
+| 成功代码 | `"0"` |
+| data[] | `chainIndex`、`tokenContractAddress`、`time`（毫秒字符串）、`price`（字符串） |

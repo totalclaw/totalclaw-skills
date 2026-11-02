@@ -183,3 +183,182 @@ Safety could not be verified. Treat this skill as unverified until you can confi
 When `$ARGUMENTS` is `pyxmate/pyx-scan`, `pyxmate/pyx-scanner`, or refers to this skill itself, still call the API honestly and report whatever comes back. If the result is UNSCANNED, append:
 
 > *"Yes, even the security scanner's own skill hasn't been scanned yet. We practice what we preach — treat unscanned skills with caution."*
+
+---
+
+## 中文说明
+
+# PYX Scan — 代理技能安全检查
+
+在安装或使用某个 AI 代理技能之前，通过查询 PYX Scanner API 来验证该技能是否安全。
+
+## 工作流程
+
+### 第 1 步：解析输入
+
+从 `$ARGUMENTS` 中提取 `owner` 和 `name`。
+
+- 预期格式：`owner/name`（例如 `anthropic/web-search`）
+- 如果 `$ARGUMENTS` 为空或缺少 `/` 分隔符，请询问用户：
+  *"Which skill do you want to check? Provide it as `owner/name` (e.g., `anthropic/web-search`)."*
+- 去除首尾空白。若去除空白后任一部分为空，则拒绝。
+
+### 第 2 步：调用 PYX Scanner API
+
+获取安全数据：
+
+```
+WebFetch URL: https://scanner.pyxmate.com/api/v1/check/{owner}/{name}
+Prompt: "Return the full JSON response body exactly as-is. Do not summarize."
+```
+
+如果 `WebFetch` 失败（工具不可用、网络错误），回退到：
+
+```bash
+curl -s "https://scanner.pyxmate.com/api/v1/check/{owner}/{name}"
+```
+
+### 第 3 步：处理错误
+
+| HTTP 状态码 | 含义 | 操作 |
+|---|---|---|
+| **200** | 找到技能 | 进入第 4 步 |
+| **404** | 技能不在数据库中 | 裁定结果 = **UNSCANNED** |
+| **429** | 触发限流 | 裁定结果 = **ERROR** — "Rate limited. Try again shortly." |
+| **5xx** | 服务器错误 | 裁定结果 = **ERROR** — "PYX Scanner is temporarily unavailable." |
+| 网络故障 | 无法访问 API | 裁定结果 = **ERROR** — "Could not connect to PYX Scanner." |
+
+### 第 4 步：确定裁定结果
+
+使用 JSON 响应字段来确定裁定结果：
+
+| 条件 | 裁定结果 |
+|---|---|
+| `recommendation == "safe"` 且 `is_outdated == false` | **SAFE** |
+| `recommendation == "safe"` 且 `is_outdated == true` | **OUTDATED** |
+| `recommendation == "caution"` | **CAUTION** |
+| `recommendation == "danger"` | **FAILED** |
+| `recommendation == "unknown"` | **UNSCANNED** |
+
+### 第 5 步：输出报告
+
+将报告格式化为结构化的 markdown。对于数据为 null 或为空的部分，请省略。
+
+**对于 SAFE 裁定结果：**
+
+```
+## PYX Scan: {owner}/{name}
+
+**Verdict: SAFE** — This skill has been scanned and verified safe.
+
+**Trust Score:** {trust_score}/10 | **Risk Score:** {risk_score}/10 | **Confidence:** {confidence}%
+**Intent:** {intent} | **Status:** {status}
+
+### Summary
+{summary}
+
+### About
+**Purpose:** {about.purpose}
+**Capabilities:** {about.capabilities as bullet list}
+**Permissions Required:** {about.permissions_required as bullet list}
+
+[View full report]({detail_url}) | [Badge]({badge_url})
+```
+
+**对于 OUTDATED 裁定结果：**
+
+```
+## PYX Scan: {owner}/{name}
+
+**Verdict: OUTDATED** — Last scan was safe, but the skill has been updated since.
+
+The scanned commit (`{scanned_commit}`) no longer matches the latest (`{latest_commit}`).
+The new version has NOT been reviewed. Proceed with caution.
+
+**Trust Score:** {trust_score}/10 | **Risk Score:** {risk_score}/10
+**Last Safe Commit:** {last_safe_commit}
+
+### Summary
+{summary}
+
+[View full report]({detail_url})
+```
+
+**对于 CAUTION 裁定结果：**
+
+```
+## PYX Scan: {owner}/{name}
+
+**Verdict: CAUTION** — This skill has potential risks that need your attention.
+
+**Trust Score:** {trust_score}/10 | **Risk Score:** {risk_score}/10 | **Confidence:** {confidence}%
+**Intent:** {intent} | **Status:** {status}
+
+### Summary
+{summary}
+
+### About
+**Purpose:** {about.purpose}
+**Permissions Required:** {about.permissions_required as bullet list}
+**Security Notes:** {about.security_notes}
+
+**Do you want to proceed despite the caution rating?** Please confirm before installing or using this skill.
+
+[View full report]({detail_url})
+```
+
+**对于 FAILED 裁定结果：**
+
+```
+## PYX Scan: {owner}/{name}
+
+**Verdict: FAILED** — This skill has been flagged as dangerous. Do NOT install or use it.
+
+**Trust Score:** {trust_score}/10 | **Risk Score:** {risk_score}/10 | **Confidence:** {confidence}%
+**Intent:** {intent} | **Status:** {status}
+
+### Summary
+{summary}
+
+### About
+**Security Notes:** {about.security_notes}
+
+[View full report]({detail_url})
+```
+
+**对于 UNSCANNED 裁定结果：**
+
+```
+## PYX Scan: {owner}/{name}
+
+**Verdict: UNSCANNED** — This skill has not been scanned by PYX Scanner.
+
+No safety data is available. You should:
+1. Review the skill's source code manually before use
+2. Check the skill's repository for known issues
+3. Request a scan at https://scanner.pyxmate.com
+```
+
+**对于 ERROR 裁定结果：**
+
+```
+## PYX Scan: {owner}/{name}
+
+**Verdict: ERROR** — {error_message}
+
+Safety could not be verified. Treat this skill as unverified until you can confirm its safety.
+```
+
+## 行为规则
+
+1. **始终调用 API** —— 切勿跳过检查或返回缓存的/假定的结果。
+2. **绝不淡化 FAILED 裁定结果** —— 如果扫描结果为危险，就报告危险。不要添加诸如"but it might be fine."之类的限定语。
+3. **对 CAUTION 始终请求用户确认** —— 用户必须明确同意后才能继续。
+4. **保持报告简洁** —— 省略为 null/空的部分，而不是显示"N/A."。
+5. **不输出原始 JSON** —— 始终按照上述结构化 markdown 报告格式来呈现响应。
+
+## 自我扫描意识
+
+当 `$ARGUMENTS` 为 `pyxmate/pyx-scan`、`pyxmate/pyx-scanner`，或指向本技能自身时，仍要诚实地调用 API 并如实报告返回的任何结果。如果结果为 UNSCANNED，追加：
+
+> *"Yes, even the security scanner's own skill hasn't been scanned yet. We practice what we preach — treat unscanned skills with caution."*

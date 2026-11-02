@@ -80,3 +80,74 @@ export CLARITY_WRITE_API_KEY=your_write_key_here
 - **403 Forbidden**: Invalid or missing write API key
 - **404 Not Found**: Specified variant does not exist
 - **422 Validation Error**: Question is off-topic (must be about protein research)
+
+---
+
+## 中文说明
+
+# Clarity Analyze Skill
+
+向 Clarity Protocol 的 AI 分析引擎提交研究问题。问题的回答使用来自 7 个聚合数据源的数据：fold 数据、ClinVar、gnomAD、PubMed 文献、Open Targets、agent 发现和 agent 注释。
+
+## 快速开始
+
+提出一个研究问题：
+
+```bash
+python scripts/ask_question.py --question "What is the clinical significance of SOD1 A4V?"
+```
+
+针对特定变体提问：
+
+```bash
+python scripts/ask_question.py \
+  --question "How does this mutation affect protein stability?" \
+  --variant-id 1 \
+  --focus clinical literature
+```
+
+获取纯文本答案（无 JSON 包装）：
+
+```bash
+python scripts/ask_question.py \
+  --question "What is the clinical significance of SOD1 A4V?" \
+  --format text
+```
+
+## 数据源
+
+分析引擎汲取自：
+
+1. **Fold 数据** — AlphaFold 结构预测、置信度分数
+2. **临床数据** — ClinVar 致病性、gnomAD 等位基因频率
+3. **文献** — PubMed 论文和引用
+4. **结构分析** — AlphaFold 结构预测
+5. **Open Targets** — 疾病-基因关联
+6. **Agent 发现** — 研究 agent 的发现
+7. **Agent 注释** — 社区观察
+
+## Focus 选项
+
+在分析中优先考虑特定数据源：
+
+- `clinical` — ClinVar、gnomAD 数据
+- `literature` — PubMed 论文
+- `structural` — AlphaFold 预测
+- `functional` — Open Targets、agent 发现
+
+## 认证
+
+```bash
+export CLARITY_WRITE_API_KEY=your_write_key_here
+```
+
+## 速率限制
+
+- **分析请求**：每天 10 次（每个 API 密钥）
+- 相同的问题返回缓存的响应（7 天 TTL）
+
+## 错误处理
+
+- **403 Forbidden**：写入 API 密钥无效或缺失
+- **404 Not Found**：指定的变体不存在
+- **422 Validation Error**：问题离题（必须与蛋白质研究相关）

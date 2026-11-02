@@ -227,3 +227,230 @@ See [references/api_reference.md](references/api_reference.md) for full API docu
 **Failed jobs**: Check error_code in response; see API reference
 
 **Download errors**: Verify video_url is accessible and has not expired
+
+---
+
+## 中文说明
+
+# Grok Imagine Video
+
+直接从你的消息界面使用 xAI 的 Grok Imagine API 生成视频。
+
+## 设置
+
+**重要：** 你需要自己的 xAI API 密钥。从 https://console.x.ai/ 获取。
+
+完整安装说明请参见 [README.md](README.md)
+
+快速设置：
+```bash
+# Set your xAI API key (YOUR key, not pre-configured)
+export XAI_API_KEY="your-api-key-here"
+```
+
+## 能力
+
+- **文本转图像**：根据文本描述生成图像（最多 10 个变体）
+- **图像编辑**：使用自然语言修改图像
+- **文本转视频**：根据文本描述创建视频
+- **图像转视频**：将静态图像动画化为动态影像
+- **视频编辑**：使用自然语言修改视频
+- **异步生成**：通过轮询处理长时间运行的视频任务
+- **自动交付**：通过聊天下载并交付图像/视频
+
+## 工作流
+
+### 1. 图像生成
+
+用户说：“Create an image of a cyberpunk cityscape at night”
+
+```bash
+python3 - << 'EOF'
+import os
+import sys
+sys.path.insert(0, 'scripts')
+from grok_video_api import GrokImagineVideoClient
+
+client = GrokImagineVideoClient(os.getenv("XAI_API_KEY"))
+result = client.generate_image("A cyberpunk cityscape at night, neon lights reflecting on wet streets")
+print(f"Image URL: {result}")
+EOF
+```
+
+图像即时生成（无需轮询）。请及时下载，因为 URL 是临时的。
+
+### 1b. 图像编辑
+
+用户说：“Edit this image — make it look like a watercolor”
+
+```bash
+python3 - << 'EOF'
+import os
+import sys
+sys.path.insert(0, 'scripts')
+from grok_video_api import GrokImagineVideoClient
+
+client = GrokImagineVideoClient(os.getenv("XAI_API_KEY"))
+result = client.edit_image(
+    image_url="https://example.com/photo.jpg",
+    prompt="Make it look like a watercolor painting"
+)
+print(f"Edited image: {result}")
+EOF
+```
+
+### 2. 文本转视频
+
+用户说：“Generate a video of a sunset over the ocean”
+
+```bash
+# Use the Python client
+python3 - << 'EOF'
+import os
+import sys
+sys.path.insert(0, 'scripts')
+from grok_video_api import GrokImagineVideoClient
+
+client = GrokImagineVideoClient(os.getenv("XAI_API_KEY"))
+result = client.text_to_video("A beautiful sunset over the ocean", duration=10)
+print(f"Job started: {result['job_id']}")
+EOF
+```
+
+### 3. 等待视频完成
+
+视频生成需要 1-3 分钟。带进度轮询：
+
+```bash
+python3 - << 'EOF'
+import os
+import sys
+sys.path.insert(0, 'scripts')
+from grok_video_api import GrokImagineVideoClient
+
+client = GrokImagineVideoClient(os.getenv("XAI_API_KEY"))
+
+def progress(response):
+    print(f"Polling... {'Done!' if 'video' in response else 'Pending'}")
+
+final = client.wait_for_completion("request-id-here", progress_callback=progress)
+print(f"Video ready: {final['video']['url']}")
+EOF
+```
+
+### 4. 下载与交付
+
+将完成的视频下载到工作区：
+
+```bash
+python3 - << 'EOF'
+import os
+import sys
+sys.path.insert(0, 'scripts')
+from grok_video_api import GrokImagineVideoClient
+
+client = GrokImagineVideoClient(os.getenv("XAI_API_KEY"))
+output = "/data/workspace/videos/sunset.mp4"
+client.download_video(final, output)  # pass the full response dict
+print(f"Downloaded: {output}")
+EOF
+```
+
+## 图像转视频
+
+将图像动画化：
+
+```python
+from grok_video_api import GrokImagineVideoClient
+
+client = GrokImagineVideoClient(api_key)
+result = client.image_to_video(
+    image_url="https://example.com/photo.jpg",
+    prompt="Make the clouds move slowly",
+    duration=10
+)
+```
+
+## 视频编辑
+
+编辑现有视频：
+
+```python
+result = client.edit_video(
+    video_url="https://example.com/source.mp4",
+    edit_prompt="Add a warm sunset filter and slow down to 50% speed"
+)
+```
+
+## 配置
+
+**重要：** 从 https://console.x.ai/ 获取你自己的 API 密钥——请勿使用预配置的密钥。
+
+```bash
+export XAI_API_KEY="sk-..."
+```
+
+对于 OpenClaw 集成，请添加到工作区的 `.env` 中，或通过网关配置进行管理。
+
+完整设置说明请参见 [README.md](README.md)。
+
+## 错误处理
+
+常见错误及响应：
+
+- **未授权 / API 密钥未设置**：→ 从 https://console.x.ai/ 获取你的密钥并设置 `export XAI_API_KEY="your-key"` - 详见 README.md
+- **速率限制**："Too many requests" → 等待后重试
+- **内容策略**："Prompt violates content policies" → 重新措辞提示
+- **超时**：任务耗时过长 → 减少时长或复杂度
+
+务必将 API 调用包裹在 try/except 中，并提供用户友好的消息。
+
+## 最佳实践
+
+**提示词工程（图像）：**
+- 描述要详尽："A collage of London landmarks in a stenciled street-art style"
+- 指定风格："Watercolor painting of a mountain lake at dawn"
+- 使用多个变体（`n=4`）以探索不同诠释
+
+**提示词工程（视频）：**
+- 要具体："A golden retriever running through a sunny meadow"
+- 包含镜头运动："Slow pan from left to right"
+- 指定光照："Warm golden hour lighting"
+
+**性能：**
+- 图像即时生成——无需轮询
+- 使用 480p 加快视频生成，使用 720p 获得更高质量
+- 除非必要，否则将视频时长控制在 10 秒以内
+- 从文本转视频开始，然后按需编辑
+
+**用户体验：**
+- 图像：生成后立即交付
+- 视频：发送进度更新："Generating video... 45% complete"
+- 估算视频时间："This takes about 2-3 minutes"
+- 确认交付："Here's your image/video!"
+
+## 限制
+
+- 每次请求的图像数：1-10
+- 视频时长：1-15 秒
+- 视频分辨率：480p（默认）或 720p
+- 速率限制：60 次请求/分钟
+- 最大并发任务数：15
+
+完整 API 文档请参见 [references/api_reference.md](references/api_reference.md)。
+
+## 与其他技能的集成
+
+- 与 `ffmpeg-video-editor` 结合用于后期处理（剪裁、拼接、滤镜）
+- 使用 `fal-ai` 添加额外的视频效果
+- 与 `image-generation` 技能集成以获取源图像
+
+## 故障排查
+
+**任务卡在 "pending"**：检查 API 密钥和配额
+
+**视频生成缓慢**：尝试用 720p 替代 1080p
+
+**任务失败**：检查响应中的 error_code；参见 API 参考
+
+**下载错误**：确认 video_url 可访问且未过期

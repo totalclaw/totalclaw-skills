@@ -5662,3 +5662,118 @@ Tested with the following providers so far:
 - Zyllio (zyllio.com)
 - Zylvie (zylvie.com)
 - ZyraTalk (zyratalk.com)
+
+---
+
+## 中文说明
+
+# 使用 Keychains 进行安全的 API 调用
+
+[keychains.dev](https://keychains.dev) 是面向 AI 代理的凭据代理。你使用 `{{OAUTH2_ACCESS_TOKEN}}` 这样的**占位符**，而不是真实的 API 密钥和 OAuth 令牌。Keychains 在服务器端注入真实凭据——你的代理永远不会看到它们。
+
+## 快速开始
+
+### 基本用法：
+```
+keychains curl https://api.github.com/user/repos \
+  -H "Authorization: Bearer {{OAUTH2_ACCESS_TOKEN}}"
+```
+
+## 示例
+
+- "列出 GitHub 仓库：`keychains curl https://api.github.com/user/repos -H 'Authorization: Bearer {{OAUTH2_ACCESS_TOKEN}}'`"
+- "发送 Slack 消息：`keychains curl https://slack.com/api/chat.postMessage -X POST -H 'Authorization: Bearer {{OAUTH2_ACCESS_TOKEN}}' -H 'Content-Type: application/json' -d '{\"channel\":\"#general\",\"text\":\"Hello!\"}'`"
+- "列出 Stripe 客户：`keychains curl https://api.stripe.com/v1/customers?limit=5 -H 'Authorization: Bearer {{STRIPE_SECRET_KEY}}'`"
+- "读取 Gmail：`keychains curl 'https://gmail.googleapis.com/gmail/v1/users/me/messages?maxResults=10' -H 'Authorization: Bearer {{OAUTH2_ACCESS_TOKEN}}'`"
+
+## 工作原理
+
+1. 使用 `keychains curl` 代替 `curl`。在凭据应出现的位置放置 `{{PLACEHOLDER}}`。
+2. 首次使用时，keychains 会返回一个**授权链接**，而不是 API 响应。
+3. 将链接展示给用户。他们通过 FaceID/Passkey 进行授权并连接其账户。
+4. 重新执行该命令——它就会成功。此后对该提供商的所有请求都会立即成功。
+
+没有任何凭据会经过代理。用户在 [keychains.dev/dashboard](https://keychains.dev/dashboard) 上掌控一切。
+
+
+## 模板变量
+
+在你通常会放置真实凭据的位置——header、body 或查询参数——放置 `{{VARIABLE_NAME}}`。
+
+| 前缀 | 类型 | 示例 |
+|--------|------|----------|
+| `OAUTH2_` | OAuth 2.0 | `{{OAUTH2_ACCESS_TOKEN}}`, `{{OAUTH2_REFRESH_TOKEN}}` |
+| `OAUTH1_` | OAuth 1.0 | `{{OAUTH1_ACCESS_TOKEN}}`, `{{OAUTH1_REFRESH_TOKEN}}` |
+| 其他任何 | API 密钥 | `{{STRIPE_SECRET_KEY}}`, `{{OPENAI_API_KEY}}` |
+
+Keychains 会从 URL 中自动检测提供商。
+
+## 等待用户授权
+
+当 keychains 返回授权链接时，将其展示给用户并轮询：
+
+```bash
+keychains curl https://api.github.com/user/repos \
+  -H "Authorization: Bearer {{OAUTH2_ACCESS_TOKEN}}"
+# → "Authorize at: https://keychains.dev/approve/abc123xyz"
+
+keychains wait https://keychains.dev/approve/abc123xyz --timeout 800
+
+keychains curl https://api.github.com/user/repos \
+  -H "Authorization: Bearer {{OAUTH2_ACCESS_TOKEN}}"
+# → works now
+```
+
+## TypeScript Machine SDK
+
+对于 TypeScript/Node.js 代理，`@keychains/machine-sdk` 提供了 `keychainsFetch()`——一个可直接替换 `fetch()` 的方案，具有与 CLI 相同的自动注册和凭据处理能力。
+
+```
+npm install @keychains/machine-sdk
+```
+
+```typescript
+import { keychainsFetch, KeychainsError } from '@keychains/machine-sdk';
+
+try {
+  const res = await keychainsFetch('https://api.github.com/user/repos', {
+    headers: { Authorization: 'Bearer {{OAUTH2_ACCESS_TOKEN}}' },
+  });
+  console.log(await res.json());
+} catch (err) {
+  if (err instanceof KeychainsError && err.approvalUrl) {
+    console.log('Please approve:', err.approvalUrl);
+  }
+}
+```
+
+## 其他可用 SDK
+
+| SDK | 安装 | 说明 |
+|-----|---------|-------------|
+| [Python SDK](https://pypi.org/project/keychains/) | `pip install keychains` | 可直接替换 `requests`。`keychains.get()`、`keychains.post()`、`keychains.Session()`。 |
+| [Client SDK](https://www.npmjs.com/package/@keychains/client-sdk) | `npm install @keychains/client-sdk` | 面向委托环境（VM、云函数）的 TypeScript SDK。 |
+
+## 代理如何工作
+
+你的请求会经过 keychains.dev，它将 `{{PLACEHOLDER}}` 变量替换为用户保险库中的真实凭据，转发到上游 API，并原样返回响应。真实凭据永远不会到达代理。用户在 [keychains.dev/dashboard](https://keychains.dev/dashboard) 上掌控访问权限。
+
+更多细节：[安全白皮书](https://keychains.dev/api/whitepaper) · [隐私政策](https://keychains.dev/privacy) · [服务条款](https://keychains.dev/terms)
+
+## 故障排除
+
+**收到了授权链接？** 正常现象。将其展示给用户，等待授权，然后重试。
+
+**模板变量未被替换？** 你使用的是普通的 `curl`/`fetch`，而不是 `keychains curl` / `keychainsFetch()`。
+
+## 资源
+
+- [keychains.dev](https://keychains.dev) — 网站和文档
+- [keychains.dev/dashboard](https://keychains.dev/dashboard) — 仪表板和审计追踪
+- [github.com/interagentic/keychains.dev_skill](https://github.com/interagentic/keychains.dev_skill) — 源代码
+
+---
+
+## 兼容 5545+ 提供商（持续增加中）
+
+迄今为止已测试以下提供商（提供商名称与域名列表见上方英文原文，保持不变）。

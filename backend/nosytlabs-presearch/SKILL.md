@@ -68,3 +68,72 @@ const results = await skill.search({ query: "AI agents" });
 - Decentralized node network
 - Encrypted traffic
 - Uncensored results
+
+---
+
+## 中文说明
+
+# Presearch Search API
+
+**端点：** `https://na-us-1.presearch.com/v1/search`  
+**方法：** GET  
+**鉴权：** Bearer Token  
+**速率限制：** 100 requests/minute
+
+## 鉴权
+```http
+Authorization: Bearer YOUR_API_KEY_HERE
+```
+
+## 参数
+
+| 参数 | 类型 | 必填 | 默认值 | 说明 |
+|-----------|------|----------|---------|-------------|
+| `q` | string | ✅ | - | 搜索查询 |
+| `lang` | string | ❌ | en-US | 语言代码 |
+| `time` | string | ❌ | any | any、day、week、month、year |
+| `page` | string | ❌ | 1 | 页码 |
+| `safe` | string | ❌ | 1 | 安全搜索 |
+
+## 响应
+```json
+{
+  "data": {
+    "standardResults": [
+      {
+        "title": "string",
+        "link": "string",
+        "description": "string"
+      }
+    ],
+    "pagination": {
+      "current_page": 1,
+      "has_next": true
+    }
+  }
+}
+```
+
+## 错误码
+- 401: 无效的 API 密钥
+- 402: 需要付费  
+- 422: 无效的参数
+- 429: 超出速率限制
+
+## 用法
+```python
+# Python
+with PresearchSkill(api_key) as skill:
+    results = skill.search("AI agents")
+```
+
+```javascript
+// Node.js
+const results = await skill.search({ query: "AI agents" });
+```
+
+## 隐私特性
+- 无跟踪或画像
+- 去中心化节点网络
+- 加密流量
+- 未经审查的结果

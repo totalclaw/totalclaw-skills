@@ -36,3 +36,40 @@ Recommended layout:
 - Organizing existing features
 - Enforcing file placement conventions
 - Keeping skill root clean
+
+---
+
+## 中文说明
+
+# Subskill Generate Rule
+
+对未来的更新应用以下规则：
+
+1. 将新生成的推荐/结果产物存放在 `data/` 中。
+2. 将新生成的代码脚本放在 `subskills/<feature>/` 下。
+3. 在 `subskills/` 下为每个功能使用一个独立文件夹。
+4. 当行为/用法需要说明时，在功能文件夹内添加 `SKILL.md`。
+5. 避免在主技能根目录中添加一次性脚本和生成的文件。
+
+推荐布局：
+
+```text
+<skill>/
+  SKILL.md
+  config.json
+  data/
+  subskills/
+    <feature-a>/
+      SKILL.md
+      *.py
+    <feature-b>/
+      SKILL.md
+      *.py
+```
+
+## 使用时机
+
+- 创建新的子技能
+- 组织现有功能
+- 强制执行文件放置约定
+- 保持技能根目录整洁

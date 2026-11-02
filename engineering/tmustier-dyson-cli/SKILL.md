@@ -80,3 +80,84 @@ If commands fail:
 3. Re-run setup if credentials expired: `dyson setup`
 
 For installation, device setup, and full documentation, see [README.md](README.md).
+
+---
+
+## 中文说明
+
+# Dyson CLI
+
+## 前提条件
+
+1. CLI 已安装在 `~/dyson-cli` 并配有 venv 虚拟环境
+2. **必须与戴森设备处于同一 WiFi 网络** —— 仅支持本地 MQTT，无法远程使用
+
+**快速检查：**
+```bash
+cd ~/dyson-cli && source .venv/bin/activate && dyson list --check
+```
+
+## 命令
+
+### 电源
+```bash
+dyson on                      # Turn on
+dyson off                     # Turn off
+```
+
+### 风扇控制
+```bash
+dyson fan speed 5             # Speed 1-10
+dyson fan speed auto          # Auto mode
+dyson fan oscillate on        # Enable oscillation
+dyson fan oscillate on -a 90  # 90° sweep (45/90/180/350)
+dyson fan oscillate off       # Disable oscillation
+```
+
+### 加热控制（Hot+Cool 型号）
+```bash
+dyson heat on                 # Enable heating
+dyson heat off                # Disable heating
+dyson heat target 22          # Set target temp (°C)
+```
+
+### 其他
+```bash
+dyson night on                # Night mode on
+dyson night off               # Night mode off
+dyson status                  # Show current state
+dyson status --json           # JSON output
+```
+
+### 多设备
+
+使用 `-d <name>` 指定目标设备：
+```bash
+dyson on -d "Bedroom"
+dyson fan speed auto -d "Office"
+```
+
+## 常见用法
+
+```bash
+# "Turn on the Dyson and set to auto"
+dyson on && dyson fan speed auto
+
+# "Heat to 23 degrees"
+dyson heat on && dyson heat target 23
+
+# "Turn on with gentle oscillation"
+dyson on && dyson fan speed 3 && dyson fan oscillate on -a 45
+
+# "What's the current temperature?"
+dyson status --json | python3 -c "import sys,json; d=json.load(sys.stdin); print(f\"Temp: {d['temperature']-273:.1f}°C, Humidity: {d['humidity']}%\")"
+```
+
+## 故障排查
+
+如果命令执行失败：
+1. 检查设备是否在线：`dyson list --check`
+2. 确保与戴森设备处于同一 WiFi 网络
+3. 如果凭据已过期，重新运行设置：`dyson setup`
+
+有关安装、设备设置和完整文档，请参阅 [README.md](README.md)。

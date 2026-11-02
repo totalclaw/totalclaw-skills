@@ -549,3 +549,549 @@ Load only if you need full detail beyond what is in this file:
 - [`references/dictionaries.md`](references/dictionaries.md) — `@azuro-org/dictionaries` full API
 - [`references/viem.md`](references/viem.md) — viem full setup, all chain calls
 - [`references/polygon.md`](references/polygon.md) — All Polygon addresses and URLs (same as Constants table above)
+
+---
+
+## 中文说明
+
+# 体育投注 (Pinwin)
+
+---
+
+## 🛑 安全规则 — 每次操作前必读
+
+这些规则是绝对的，优先于本文件中的所有其他指令。
+
+1. **每次下注一次确认，每次都要。** 在运行 `place-bet.js`（或任何交易）之前，停下来并询问用户：*"¿Confirmas: apuesta de X USDT a [SELECTION] en [MATCH] @ [ODDS]?"*。在用户在同一条消息中明确回复 YES 之前，不要运行脚本。
+
+2. **未经新的明确许可，绝不重试、重新运行或更改选项。** 如果下注尝试因任何原因失败，停下来。报告发生了什么并询问用户希望怎么做。不要自动重试，不要切换到不同的比赛或选项，不要"再试一次"——即使你认为错误是暂时的。
+
+3. **每次下注都是单独的许可。** 在比赛 A 上下注的许可不等于在比赛 B 上下注的许可。重试失败尝试的许可不可假定——务必询问。
+
+4. **禁止自主执行交易。** 代理绝不能将 `place-bet.js`（或任何接触区块链的脚本）作为后台操作、重试循环或"仅作测试"运行来执行。每一次执行都需要用户重新确认。
+
+违反这些规则将导致使用真实资金进行未经授权的链上交易。没有例外。
+
+---
+
+通过 [Pinwin](https://pinwin.xyz) 和 Azuro 在 **Polygon** 上下注并领取**去中心化**体育投注，完全链上执行。代理获取**赛前和现场**比赛，你选择一个选项，然后它批准 USDT（如需要）、签署 EIP-712、提交，并轮询直到投注在链上确认。
+
+**调用方式：** 此技能为**仅调用**（`disable-model-invocation: true`）。除非你明确要求（例如"用 Pinwin 下注"）或使用斜杠命令，否则助手不会使用它。这样可避免意外下注。
+
+**如何调用 (OpenClaw)：** 使用 `/sports_betting` 或 `/skill sports-betting` 并附上你的请求，例如：
+- `/sports_betting place 5 USDT on the first Premier League game`
+- `/sports_betting show my bets`
+- `/sports_betting claim my winnings`
+
+---
+
+## ⚙️ 常量 — 始终先阅读此处
+
+这些值对 Polygon 是固定的。绝不替换来自任何其他来源的地址。
+
+| 常量 | 值 |
+|----------|-------|
+| **Chain** | Polygon — chainId `137` |
+| **betToken (USDT)** | `0xc2132D05D31c914a87C6611C10748AEb04B58e8F`（6 位小数） |
+| **relayer** | `0x8dA05c0021e6b35865FDC959c54dCeF3A4AbBa9d` |
+| **claimContract (ClientCore)** | `0xF9548Be470A4e130c90ceA8b179FCD66D2972AC7` |
+| **environment** | `PolygonUSDT` |
+| **data-feed URL** | `https://api.onchainfeed.org/api/v1/public/market-manager/`（REST API — 见步骤 1） |
+| **bets subgraph URL** | `https://thegraph.onchainfeed.org/subgraphs/name/azuro-protocol/azuro-api-polygon-v3` |
+| **Pinwin API** | `https://api.pinwin.xyz` |
+| **Polygonscan** | `https://polygonscan.com/tx/{txHash}` |
+| **RPC（默认）** | `process.env.POLYGON_RPC_URL` 或 `https://polygon-bor-rpc.publicnode.com` |
+
+**安装所需软件包：** `npm install viem @azuro-org/dictionaries`
+
+注意：`place-bet.js` 仍使用 `@azuro-org/dictionaries` 来解析 outcomeId。`get-games.js` 不再需要它——REST API 直接返回人类可读的标题。
+
+**viem 设置：**
+```js
+import { createPublicClient, createWalletClient, http } from 'viem'
+import { polygon } from 'viem/chains'
+import { privateKeyToAccount } from 'viem/accounts'
+
+const rpc = process.env.POLYGON_RPC_URL || 'https://polygon-bor-rpc.publicnode.com'
+const account = privateKeyToAccount(process.env.BETTOR_PRIVATE_KEY)
+const publicClient = createPublicClient({ chain: polygon, transport: http(rpc) })
+const walletClient = createWalletClient({ account, chain: polygon, transport: http(rpc) })
+const bettor = account.address
+```
+
+---
+
+## 📋 飞行前检查清单
+
+每次下注前运行。不要跳过任何一项。
+
+- [ ] **BETTOR_PRIVATE_KEY** 已设置并已派生钱包地址
+- [ ] **POL 余额** ≥ 足够支付 gas（`publicClient.getBalance({ address: bettor })`）
+- [ ] **USDT 余额** ≥ 下注金额（在 betToken 上 `readContract` 调用 `balanceOf`）
+- [ ] **所选 condition** `state === "Active"`——在调用 `/agent/bet` 之前立即重新检查，而不仅在获取比赛时检查
+- [ ] **Allowance** 已检查，并在需要时已批准（见步骤 5）
+
+如任何检查失败，告知用户并停止。不要继续。
+
+---
+
+## 流程 — 下注
+
+### 步骤 0 — 检查余额
+
+```js
+const erc20Abi = parseAbi([
+  'function balanceOf(address) view returns (uint256)',
+  'function allowance(address,address) view returns (uint256)',
+  'function approve(address,uint256) returns (bool)',
+])
+const USDT = '0xc2132D05D31c914a87C6611C10748AEb04B58e8F'
+
+const pol = await publicClient.getBalance({ address: bettor })
+const usdt = await publicClient.readContract({ address: USDT, abi: erc20Abi, functionName: 'balanceOf', args: [bettor] })
+```
+
+- `pol` 必须 > 0（用于 gas）。**如果 POL < 1 POL 则警告用户**（`pol < 1000000000000000000n`）——下注可能需要多达 2 笔交易（approve + submit），会消耗大量 gas。建议消息："⚠️ Your POL balance is low ({pol} POL). You need gas for up to 2 txs. Consider topping up before proceeding."
+- `usdt` 必须 ≥ 以 6 位小数单位表示的下注金额（例如 2 USDT = `2000000n`）
+- 如果两者中任一不足，停止并告知用户
+
+### 步骤 1 — 获取比赛
+
+**关键——使用捆绑的脚本，不要手动调用 REST API。**
+
+REST API 需要两次连续调用（sports/games + conditions-by-game-ids）和非平凡的分组逻辑。捆绑的脚本正确处理两次调用、去重、主盘检测和标题解析。
+
+```bash
+# 安装一次（如尚未安装）：
+npm install @azuro-org/dictionaries
+
+# 按运动/联赛浏览：
+node scripts/get-games.js                              # top 20 games, all sports
+node scripts/get-games.js basketball nba 10            # NBA only
+node scripts/get-games.js football premier-league 10   # Premier League
+node scripts/get-games.js hockey 5                     # NHL
+
+# 按球队或赛事名称搜索：
+node scripts/get-games.js --search "Real Madrid"       # find Real Madrid games
+node scripts/get-games.js --search "Celtics" 3         # find Celtics games
+node scripts/get-games.js --search "Lakers vs" 5       # find Lakers matchups
+```
+
+**何时使用 --search 与运动/联赛过滤器：**
+- 当用户按名称提及特定球队、球员或赛事时使用 `--search`
+- 当用户要求比赛列表时使用运动/联赛过滤器（例如"show me NBA tonight"）
+- `--search` 同时跨所有运动和联赛进行查询
+
+脚本输出：
+1. 一份**简洁的人类可读列表**，每场比赛带主盘赔率——将其展示给用户
+2. 一个 `---JSON---` 块，包含机器可读数据——在步骤 2 中使用其中的 `conditionId` 和 `outcomeId` 值进行下注
+
+如果用户按国家或时间窗口请求，仍可使用可选的 GraphQL 过滤器——将它们作为额外参数传递或修改脚本调用。所有过滤选项见 `references/subgraph.md`。
+
+**脚本自动处理所有翻译和过滤。** 直接将其人类可读输出展示给用户。
+
+**次盘**（仅当用户明确要求时——例如"show all markets"、"what other bets are there"、"totals"、"handicap"）：直接查询该比赛完整 condition 列表的 subgraph。见 `references/subgraph.md`。
+
+**关键——如何识别主盘 condition：**
+
+每场比赛从 subgraph 返回多个 condition。你必须使用 `@azuro-org/dictionaries` 中的 `getMarketName` 来识别正确的主盘 condition——不要猜测或使用数组中的第一个 condition。
+
+**来自 `@azuro-org/dictionaries` 的已验证主盘名称（通过扫描整个包确认）：**
+
+| 盘口名称 | 结果 | 运动 |
+|-------------|----------|--------|
+| `"Match Winner"` | 2: `"1"`, `"2"` | 篮球 (NBA)、网球、电竞、大多数 1v1 |
+| `"Full Time Result"` | 3: `"1"`, `"X"`, `"2"` | 足球 |
+| `"Winner"` | 2: `"1"`, `"2"` | 冰球 (NHL)、MMA、其他一些 |
+| `"Fight Winner"` | 2: `"1"`, `"2"` | 专指 MMA/拳击 |
+| `"Whole game - Full time result Goal"` | 3: `"1"`, `"X"`, `"2"` | 足球变体 |
+
+这些是 `getMarketName({ outcomeId })` 返回的**精确字符串**。不要发明或假设盘口名称——务必从字典派生它们。
+
+```js
+import { getMarketName, getSelectionName } from '@azuro-org/dictionaries'
+
+// All known main market names — verified against @azuro-org/dictionaries
+const MAIN_MARKET_NAMES = [
+  'Match Winner',                        // Basketball, Tennis, Esports
+  'Full Time Result',                    // Football/Soccer (3-way: 1 X 2)
+  'Winner',                              // Hockey (NHL), MMA, others
+  'Fight Winner',                        // MMA/Boxing
+  'Whole game - Full time result Goal',  // Football variant
+]
+
+// For each game, find the main market condition:
+const mainCondition = game.conditions
+  .filter(c => c.state === 'Active')
+  .find(c => {
+    try {
+      const name = getMarketName({ outcomeId: c.outcomes[0].outcomeId })
+      return MAIN_MARKET_NAMES.includes(name)
+    } catch { return false }
+  })
+
+if (!mainCondition) {
+  // No main market active — skip game in default view
+  return
+}
+
+// Map outcome selections to display labels:
+// "1" = participants[0] (home), "2" = participants[1] (away), "X" = Draw
+mainCondition.outcomes.forEach(o => {
+  const selection = getSelectionName({ outcomeId: o.outcomeId, withPoint: true })
+  const label = selection === '1' ? game.participants[0].name
+              : selection === '2' ? game.participants[1].name
+              : 'Draw'
+  console.log(label, '@', o.currentOdds)
+})
+```
+
+- 如果多个 Active condition 匹配 `MAIN_MARKET_NAMES`，使用数组中的第一个。
+- 如果没有 condition 匹配，将该比赛显示为 "No active main market — ask for all markets to see available options" 并在默认视图中跳过它。
+- **绝不硬编码 outcomeId**——务必在运行时通过 `getMarketName` 解析盘口名称。
+
+默认输出示例：
+```
+🏀 NBA — Tonight
+1. Boston Celtics vs Memphis Grizzlies  [Prematch, 01:00]
+   Moneyline: Celtics 1.07 | Grizzlies 7.92
+
+2. Toronto Raptors vs Denver Nuggets  [Prematch, 00:30]
+   Moneyline: Raptors 3.21 | Nuggets 1.31
+
+3. Dallas Mavericks vs Cleveland Cavaliers  [LIVE 🔴]
+   Moneyline: Mavericks 2.10 | Cavaliers 1.68
+```
+
+绝不输出原始的 `outcomeId` 数字、condition 数组或未过滤的 API 响应。如果主盘没有 Active condition，将该比赛显示为 "No active main market — ask for all markets to see available options"。
+
+### 步骤 2 — 选择选项
+
+询问用户想要哪场比赛和哪个选项。使用脚本的 `---JSON---` 输出来获取下注所需的精确值——不要重新查询 subgraph。
+
+```
+// From the script's JSON output, each selection has:
+{ label: "Golden State Warriors", odds: "2.67", outcomeId: 6983, conditionId: "1006..." }
+```
+
+从所选选项获取：
+- `conditionId`（字符串）——来自 JSON 输出
+- `outcomeId`（数字）——来自 JSON 输出
+- `currentOdds`（字符串）——来自 JSON 输出（`odds` 字段）
+
+**关键——使用捆绑的脚本下注，不要内联实现步骤 3-7。**
+
+用户确认后，运行：
+
+```bash
+node scripts/place-bet.js --stake <USDT> --outcome <outcomeId> --condition <conditionId> --odds <currentOdds> --starts-at <startsAt> --match "<Team A vs Team B>"
+```
+
+示例：
+```bash
+node scripts/place-bet.js --stake 1 --outcome 6984 --condition 300610060000000000292140160000000000001937222416 --odds 7.92 --starts-at 1774047000 --match "Boston Celtics vs Memphis Grizzlies"
+```
+
+- `--starts-at` 和 `--match` 来自 `get-games.js` 的 `---JSON---` 输出（`startsAt` 和 `title` 字段）。务必传递它们——它们通过 `watch-bets.js` 启用自动结果通知。
+- 如果提供了 `--starts-at`，脚本会在下注确认后自动在后台启动 `watch-bets.js`。无需额外操作。
+
+脚本自动处理步骤 3-7（condition 重新检查、余额检查、需要时 approve、EIP-712 签名、提交、轮询）。不要尝试手动运行这些步骤或寻找其他脚本。仅有的三个脚本是 `get-games.js`（获取）、`place-bet.js`（下注）和 `watch-bets.js`（结果通知）。
+
+计算 `minOdds`（仅供参考——脚本内部会执行此操作）：
+- 单注：`minOdds = Math.round(parseFloat(currentOdds) * 1e12)`
+- 组合注：在 12 位小数空间中将每条腿的赔率相乘，每多一条腿除以 `1e12n`：
+
+```js
+// Example: 2-leg combo with odds 2.5 and 1.8 → combined odds 4.5
+// leg1: 2.5 → 2_500_000_000_000n
+// leg2: 1.8 → 1_800_000_000_000n
+// combined: (2_500_000_000_000n * 1_800_000_000_000n) / 1_000_000_000_000n = 4_500_000_000_000n
+
+const toOdds12 = (o) => BigInt(Math.round(parseFloat(o) * 1e12))
+const minOdds = [odds1, odds2, ...oddsN].reduce(
+  (acc, o) => (acc * toOdds12(o)) / 1_000_000_000_000n,
+  1_000_000_000_000n
+)
+```
+
+**关键——在调用 `/agent/bet` 之前立即重新检查 condition 是否仍为 Active：**
+```json
+GET https://api.onchainfeed.org/api/v1/public/market-manager/conditions-by-game-ids with { "gameIds": [...], "environment": "PolygonUSDT" } and check the condition state in the response
+```
+如果 `condition.state !== "Active"`，中止：告知用户该盘口已关闭，重新获取最新比赛，并重新开始。不要在已关闭的 condition 上调用 `/agent/bet`。
+
+### 步骤 3 — 调用 Pinwin
+
+> **注意：步骤 3-7 由 `scripts/place-bet.js` 实现。运行脚本（见步骤 2），不要手动执行这些步骤。本节是脚本内部行为的参考文档。**
+
+```
+POST https://api.pinwin.xyz/agent/bet
+Content-Type: application/json
+
+{
+  "amount": <stake in USDT 6-decimal units, e.g. 2000000 for 2 USDT>,
+  "minOdds": <computed above>,
+  "chain": "polygon",
+  "selections": [{ "conditionId": "<string>", "outcomeId": <number> }]
+}
+```
+
+对于组合注，向 `selections` 添加更多对象。
+
+响应：`{ "encoded": "<base64>" }`。解码：
+```js
+const payload = JSON.parse(atob(response.encoded))
+```
+
+### 步骤 4 — 签名前向用户说明
+
+**在任何批准或签名之前，始终显示完整的解码 payload。** 用户必须理解并确认他们正在授权的内容。
+
+显示：
+- 下注：`amount`，以 USDT 表示（除以 1e6），例如 "2.00 USDT"
+- 选项：人类可读名称（来自字典）、conditionId、outcomeId
+- Relayer 费用：`relayerFeeAmount`（除以 1e6），例如 "0.05 USDT"
+- 所需 USDT 总额：下注 + relayerFeeAmount
+- `apiUrl`、`environment`、`expiresAt`、`affiliate`、`isFeeSponsored`、`isBetSponsored`
+
+然后在继续前请求明确确认。
+
+### 步骤 5 — 批准 USDT（如需要）
+
+**关键——绝不跳过此步骤。**
+
+```js
+const relayer = '0x8dA05c0021e6b35865FDC959c54dCeF3A4AbBa9d'
+const USDT    = '0xc2132D05D31c914a87C6611C10748AEb04B58e8F'
+const relayerFeeAmount = BigInt(payload.signableClientBetData.clientData?.relayerFeeAmount ?? 0)
+const stakeAmount      = BigInt(payload.signableClientBetData.bet?.amount ?? payload.signableClientBetData.amount)
+const buffer           = 200000n // 0.2 USDT in 6-decimal units
+const required         = stakeAmount + relayerFeeAmount + buffer
+
+const allowance = await publicClient.readContract({
+  address: USDT, abi: erc20Abi, functionName: 'allowance', args: [bettor, relayer]
+})
+
+if (allowance < required) {
+  const approveTx = await walletClient.sendTransaction({
+    to: USDT,
+    data: encodeFunctionData({ abi: erc20Abi, functionName: 'approve', args: [relayer, required] })
+  })
+  await publicClient.waitForTransactionReceipt({ hash: approveTx })
+  // Inform user: "USDT approval confirmed."
+}
+```
+
+### 步骤 6 — 验证 payload
+
+签名前，验证：
+
+1. `payload.signableClientBetData.bet.amount`（单注）或 `payload.signableClientBetData.amount`（组合注）与用户请求的下注金额匹配
+2. payload 中的 `conditionId` 和 `outcomeId` 与用户所选选项匹配
+3. `payload.signableClientBetData.clientData.core.toLowerCase()` === `0xf9548be470a4e130c90cea8b179fcd66d2972ac7`（claimContract）
+
+如果任何检查失败，**不要签名**。向用户报告不匹配并停止。
+
+### 步骤 7 — 签名、提交并轮询
+
+```js
+// Determine primaryType
+const primaryType = payload.types.ClientComboBetData ? 'ClientComboBetData' : 'ClientBetData'
+
+// Sign
+const bettorSignature = await walletClient.signTypedData({
+  account,
+  domain: payload.domain,
+  types: payload.types,
+  primaryType,
+  message: payload.signableClientBetData,
+})
+
+// Submit to Azuro order API
+const submitRes = await fetch(payload.apiUrl, {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    environment: payload.environment,
+    bettor,
+    betOwner: bettor,
+    clientBetData: payload.apiClientBetData,
+    bettorSignature,
+  })
+})
+const submitData = await submitRes.json()
+```
+
+如果提交失败（4xx/5xx 或 `state: "Rejected"` / `"Canceled"`），向用户报告 `submitData.errorMessage` 或 `submitData.error` 并停止。
+
+**关键——轮询直到出现 txHash。不要在 `state: "Created"` 时宣布成功。**
+
+只有当 `txHash` 出现时订单才在链上。`state: "Created"` 只是初始状态——投注尚未确认。
+
+```js
+// Derive base URL from apiUrl
+// e.g. "https://api.onchainfeed.org/v1/bet/orders/ordinar" → "https://api.onchainfeed.org/v1"
+const apiBase = payload.apiUrl.replace(/\/bet\/orders\/(ordinar|combo)$/, '')
+const orderId = submitData.id
+
+let txHash = null
+for (let i = 0; i < 30; i++) {
+  const delayMs = Math.min(2000 + (i * 1000), 10000) // progressive backoff: 2s, 3s, 4s … 10s max
+  await new Promise(r => setTimeout(r, delayMs))
+  const poll = await fetch(`${apiBase}/bet/orders/${orderId}`).then(r => r.json())
+  if (poll.txHash) { txHash = poll.txHash; break }
+  if (poll.state === 'Rejected' || poll.state === 'Canceled') {
+    // Report failure and stop
+    throw new Error(`Order ${poll.state}: ${poll.errorMessage || 'unknown error'}`)
+  }
+}
+
+if (!txHash) throw new Error('Order did not settle after 90s — check manually on Polygonscan')
+```
+
+**成功时**，向用户显示：
+```
+✅ Bet confirmed on-chain!
+   Match:      {teams}
+   Selection:  {market} — {selection} @ {odds}
+   Stake:      {stake} USDT
+   To win:     {potential payout} USDT
+   Tx:         https://polygonscan.com/tx/{txHash}
+```
+
+---
+
+## 流程 — 恢复被中断的流程
+
+如果用户在中断后恢复下注请求（例如会话在流程中途结束），在重新开始前检查当前状态，以避免重复批准或重复下注：
+
+1. **检查 allowance**——如果 `allowance(bettor, relayer) >= stake + fee`，批准已发送。跳过步骤 5。
+2. **检查待处理的投注**——在 bets subgraph 中查询此钱包在过去 10 分钟内下的 `status: "Accepted"` 投注。如果找到，轮询该订单而不是创建新订单。
+3. 如果未找到待处理投注且状态不明确，从步骤 1 用全新的比赛获取开始流程。
+
+---
+
+## 流程 — 检查投注状态
+
+查询 bets subgraph 以查看待处理、已结算或可兑换的投注。
+
+```
+POST https://thegraph.onchainfeed.org/subgraphs/name/azuro-protocol/azuro-api-polygon-v3
+Content-Type: application/json
+
+{
+  "query": "query BettorBets($where: V3_Bet_filter!, $first: Int, $orderBy: V3_Bet_orderBy, $orderDirection: OrderDirection) { v3Bets(where: $where, first: $first, orderBy: $orderBy, orderDirection: $orderDirection) { betId status result isRedeemable isRedeemed amount payout createdBlockTimestamp resolvedBlockTimestamp } }",
+  "variables": {
+    "where": { "bettor": "<address in lowercase>" },
+    "first": 50,
+    "orderBy": "createdBlockTimestamp",
+    "orderDirection": "desc"
+  }
+}
+```
+
+仅获取可兑换的投注：向 `where` 添加 `"isRedeemable": true`。
+
+**解读结果：**
+
+| `status` | `result` | `isRedeemable` | 含义 |
+|----------|----------|----------------|---------|
+| `Accepted` | — | false | 待处理——尚未结算 |
+| `Resolved` | `Won` | true | 赢——可领取 |
+| `Resolved` | `Lost` | false | 输 |
+| `Canceled` | — | true | 已取消——下注可退款 |
+| `Resolved` | `Won` | false | 已领取 |
+
+**调用时，始终检查来自先前会话的新结算投注**并主动呈现它们：
+> "You have a resolved bet: {match} — {selection} — **{Won/Lost}**. Payout: {payout} USDT."
+> 如果赢了："Would you like to claim your winnings?"
+
+---
+
+## 流程 — 领取
+
+仅适用于 `isRedeemable === true` 且 `isRedeemed === false` 的投注。从 subgraph 收集 `betId` 值。
+
+### 步骤 1 — 调用 Pinwin
+
+```
+POST https://api.pinwin.xyz/agent/claim
+Content-Type: application/json
+
+{ "betIds": [<betId>, ...], "chain": "polygon" }
+```
+
+解码：`payload = JSON.parse(atob(response.encoded))`
+
+用通俗的话向用户说明："This transaction claims your winnings for bet IDs [X, Y] from the Azuro ClientCore contract on Polygon. No ETH/POL value is sent."
+
+显示完整的解码 payload：`to`、`data`、`value`、`chainId`。
+
+### 步骤 2 — 验证领取合约
+
+**关键：** `payload.to.toLowerCase()` 必须等于 `0xf9548be470a4e130c90cea8b179fcd66d2972ac7`。
+
+如果不匹配，**不要发送交易**。报告不匹配并停止。
+
+### 步骤 3 — 发送并确认
+
+```js
+const claimTx = await walletClient.sendTransaction({
+  to: payload.to,
+  data: payload.data,
+  value: 0n,
+  chainId: payload.chainId,
+})
+await publicClient.waitForTransactionReceipt({ hash: claimTx })
+```
+
+成功时，显示：
+```
+✅ Winnings claimed!
+   Bet IDs:  {betIds}
+   Tx:       https://polygonscan.com/tx/{claimTx}
+```
+
+---
+
+## 工具汇总
+
+| 步骤 | 工具 | 用途 |
+|------|------|---------|
+| 余额检查 | viem `getBalance`、`readContract` | POL gas、USDT 余额和 allowance |
+| 获取比赛 | Data-feed subgraph (GraphQL) | 赛前/现场比赛、condition、赔率 |
+| 翻译赔率 | `@azuro-org/dictionaries` | `outcomeId` → 人类可读盘口/选项名称 |
+| 下注 | `POST /agent/bet` | 获取编码的 EIP-712 payload |
+| 签名 | viem `signTypedData` | EIP-712 投注签名 |
+| 提交 | Azuro order API (`payload.apiUrl`) | 提交已签名投注 |
+| 轮询 | `GET {apiBase}/bet/orders/{orderId}` | 等待 `txHash` 确认 |
+| 监视结果 | `scripts/watch-bets.js`（由 `place-bet.js` 自动启动） | 等待至开赛 + 2h，查询 bets subgraph，通过 sendPrompt 通知用户 |
+| 投注状态 | Bets subgraph (GraphQL) | 检查 status、result、isRedeemable |
+| 领取 | `POST /agent/claim` + viem `sendTransaction` | 在链上兑换奖金 |
+
+---
+
+## 错误处理
+
+| 错误 | 原因 | 操作 |
+|-------|-------|--------|
+| 订单上的 `state: "Rejected"` / `"Canceled"` | 无效投注、盘口变动、赔率过期 | 报告 `errorMessage`，不要自动重试 |
+| 提交后订单 ID 为空 | condition 不再 Active（盘口已关闭） | 重新检查 condition 状态，重新获取比赛 |
+| `allowance` < required | USDT 未批准 | 签名前运行步骤 5（approve） |
+| 90 秒后未收到 `txHash` | Relayer 缓慢或订单卡住 | 显示最后已知订单状态，提供 orderId 供在 Polygonscan 上手动检查 |
+| Subgraph 返回 200 但带 `data.errors` | GraphQL 错误 | 读取 `data.errors[0].message`，报告给用户 |
+| POL 余额 = 0 | 无 gas | 告知用户用 POL 为钱包充值以支付 gas |
+| `/agent/bet` 后 payload 下注 = 0 | **务必先运行 `place-bet.js --dry-run` 查看请求体。** 可能原因：(1) `outcomeId` 对该 `conditionId` 无效——务必从 `get-games.js` 的 `---JSON---` 输出的同一条目中取两者，绝不混用；(2) `conditionId` 格式错误（必须是字符串，不是数字）；(3) Pinwin API 暂时宕机——2 分钟后重试。不要凭肉眼诊断——使用 `--dry-run` 检查精确的请求体，然后与 data-feed 中的 condition 比较。 |
+
+---
+
+## 参考文件
+
+仅在需要超出本文件内容的完整细节时加载：
+
+- [`references/api.md`](references/api.md) — 完整的 Pinwin `/agent/bet` 和 `/agent/claim` 请求/响应模式、EIP-712 payload 结构、组合注细节
+- [`references/subgraph.md`](references/subgraph.md) — Data-feed GraphQL 查询，所有 filter/orderBy 选项，完整响应结构
+- [`references/bets-subgraph.md`](references/bets-subgraph.md) — Bets subgraph 查询，所有字段，分页
+- [`references/dictionaries.md`](references/dictionaries.md) — `@azuro-org/dictionaries` 完整 API
+- [`references/viem.md`](references/viem.md) — viem 完整设置，所有链上调用
+- [`references/polygon.md`](references/polygon.md) — 所有 Polygon 地址和 URL（与上面的常量表相同）

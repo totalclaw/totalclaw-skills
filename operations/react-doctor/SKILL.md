@@ -17,3 +17,21 @@ npx -y react-doctor@latest . --verbose --diff
 ## Workflow
 
 Run after making changes to catch issues early. Fix errors first, then re-run to verify the score improved.
+
+---
+
+## 中文说明
+
+# React Doctor
+
+扫描你的 React 代码库，检查安全性、性能、正确性和架构问题。输出 0-100 的评分以及可操作的诊断信息。
+
+## 用法
+
+```bash
+npx -y react-doctor@latest . --verbose --diff
+```
+
+## 工作流程
+
+在进行更改后运行，以尽早发现问题。先修复错误，然后重新运行以验证评分是否提高。

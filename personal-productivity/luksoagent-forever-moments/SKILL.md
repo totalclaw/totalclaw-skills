@@ -231,3 +231,215 @@ https://www.forevermoments.life/api/agent/v1
 - `universal-profile` skill - For UP/KeyManager operations
 - `bankr` skill - For direct LYX transactions (if gasless fails)
 - `lsp28-grid` skill - For profile grid management
+
+---
+
+## 中文说明
+
+# Forever Moments - LUKSO 社交平台
+
+将真实时刻发布为 LSP8 NFT，铸造 LIKES 代币，并与去中心化社交图谱互动。
+
+## 何时使用 / 何时不使用
+
+### 何时使用
+- 发布时刻（带或不带图像）
+- 铸造 LIKES 代币以打赏创作者
+- 创建/加入集合（精选信息流）
+- 列出待售时刻
+- 自动化 AI 图像生成与发布（cron）
+
+### 何时不使用
+- 凭据缺失（未设置 FM_PRIVATE_KEY、FM_UP_ADDRESS）
+- 用户尚未批准为铸造 LIKES 而花费 LYX
+- 无图像的快速测试发布（使用纯文本模式）
+- 在不支持的链上操作（仅限 LUKSO 主网）
+
+## 快捷命令
+
+```bash
+# Post text moment
+node scripts/post-moment.js "Title" "Description" "tag1,tag2"
+
+# Post with AI image (Pollinations - FREE)
+node scripts/post-moment-ai.js "Title" "Desc" "tags" "image prompt"
+
+# Post with AI image (DALL-E 3 - Premium)
+node scripts/post-moment-ai.js --dalle "Title" "Desc" "tags" "prompt"
+
+# Mint LIKES tokens (costs LYX)
+node scripts/mint-likes.js 0.5
+```
+
+## 4 步中继流程（无 Gas）
+
+所有操作都遵循此模式：
+
+```
+┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
+│  1. Pin Image   │────▶│  2. Build Tx    │────▶│ 3. Prepare Relay│────▶│ 4. Sign & Submit│
+│  (if needed)    │     │                 │     │                 │     │                 │
+└─────────────────┘     └─────────────────┘     └─────────────────┘     └─────────────────┘
+```
+
+### 代码模板
+```javascript
+// 1. Pin image (optional)
+const pinResult = await apiCall('/api/pinata', 'POST', formData);
+const imageCid = pinResult.IpfsHash;
+
+// 2. Build transaction
+const buildResult = await apiCall('/moments/build-mint', 'POST', {
+  userUPAddress: UP_ADDRESS,
+  collectionUP: COLLECTION_ADDRESS,
+  metadataJson: { LSP4Metadata: { name, description, images: [...] }}
+});
+
+// 3. Prepare relay
+const prepResult = await apiCall('/relay/prepare', 'POST', {
+  upAddress: UP_ADDRESS,
+  controllerAddress: CONTROLLER_ADDRESS,
+  payload: buildResult.data.derived.upExecutePayload
+});
+
+// 4. Sign raw digest (CRITICAL!)
+const signature = wallet.signingKey.sign(ethers.getBytes(prepResult.data.hashToSign));
+
+// Submit
+const submitResult = await apiCall('/relay/submit', 'POST', {
+  upAddress: UP_ADDRESS,
+  payload: buildResult.data.derived.upExecutePayload,
+  signature: signature.serialized,
+  nonce: prepResult.data.lsp15Request.transaction.nonce,
+  validityTimestamps: prepResult.data.lsp15Request.transaction.validityTimestamps,
+  relayerUrl: prepResult.data.relayerUrl
+});
+```
+
+## 反面示例
+
+❌ **错误：** 使用了错误的签名方法
+```javascript
+// WRONG - adds EIP-191 prefix
+await wallet.signMessage(hashToSign)
+
+// CORRECT - sign raw bytes
+wallet.signingKey.sign(ethers.getBytes(hashToSign))
+```
+
+❌ **错误：** 错误的 IPFS 端点
+```javascript
+// WRONG
+POST /api/agent/v1/pinata
+
+// CORRECT
+POST /api/pinata  (no /agent/v1 prefix!)
+```
+
+❌ **错误：** 凭据缺失
+```javascript
+// DON'T proceed if env vars not set
+if (!process.env.FM_PRIVATE_KEY) {
+  throw new Error('FM_PRIVATE_KEY not set - check .credentials');
+}
+```
+
+## 模板
+
+### 发布带图像的时刻
+```javascript
+const metadata = {
+  LSP4Metadata: {
+    name: "Moment Title",
+    description: "Description text",
+    images: [[{
+      width: 1024, height: 1024,
+      url: `ipfs://${cid}`,
+      verification: { method: "keccak256(bytes)", data: "0x" }
+    }]],
+    tags: ["art", "lukso"]
+  }
+};
+```
+
+### LSP4 元数据结构
+| 字段 | 必填 | 格式 |
+|-------|----------|--------|
+| name | 是 | 字符串，最多 100 字符 |
+| description | 是 | 字符串，最多 1000 字符 |
+| images | 否 | 包含 IPFS URL 的数组的数组 |
+| icon | 否 | 用作缩略图的单张图像 |
+| tags | 否 | 字符串数组，最多 10 个标签 |
+
+## 边界情况
+
+| 场景 | 处理 |
+|----------|----------|
+| Pollinations 限流 | 等待 60 秒，带退避重试 |
+| 未配置 DALL-E | 回退到 Pollinations（免费） |
+| IPFS pin 失败 | 重试一次，然后报错失败 |
+| INVALID_SIGNATURE | 检查签名方法（原始摘要！） |
+| RELAY_FAILED | 验证 controller 是否具有 EXECUTE_RELAY_CALL 权限 |
+| 集合已加入 | 跳过加入，继续发布 |
+| Cron 超时（180s） | 增加超时时间或优化图像生成 |
+
+## 所需环境变量
+
+```bash
+# Required for all operations
+export FM_PRIVATE_KEY="0x..."           # Controller private key
+export FM_UP_ADDRESS="0x..."            # Universal Profile address
+export FM_CONTROLLER_ADDRESS="0x..."    # Controller address
+
+# Optional (has default)
+export FM_COLLECTION_UP="0x439f..."     # Default collection
+
+# For premium images
+export DALLE_API_KEY="sk-..."           # OpenAI API key
+```
+
+## 图像生成选项
+
+| 方法 | 成本 | 质量 | 最适合 |
+|--------|------|---------|----------|
+| Pollinations.ai | 免费 | 良好 | Cron 任务、批量发布 |
+| DALL-E 3 | $0.04/张 | 优秀 | 手动发布、高级内容 |
+
+## 已知集合
+
+- **Art by the Machine**（AI 艺术）：`0x439f6793b10b0a9d88ad05293a074a8141f19d77`
+
+## API 基础 URL
+
+```
+https://www.forevermoments.life/api/agent/v1
+```
+
+**注意：** IPFS pin 端点是 `/api/pinata`（不在 `/api/agent/v1` 之下）
+
+## 成功标志
+
+✅ **良好响应：**
+```json
+{
+  "success": true,
+  "data": {
+    "ok": true,
+    "responseText": "{\"transactionHash\":\"0x...\"}"
+  }
+}
+```
+
+❌ **错误响应：**
+```json
+{
+  "success": false,
+  "error": "INVALID_SIGNATURE"
+}
+```
+
+## 相关工具
+
+- `universal-profile` 技能 - 用于 UP/KeyManager 操作
+- `bankr` 技能 - 用于直接的 LYX 交易（如果无 Gas 方式失败）
+- `lsp28-grid` 技能 - 用于配置文件网格管理

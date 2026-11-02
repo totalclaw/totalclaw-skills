@@ -102,3 +102,106 @@ python3 scripts/ngrok_preview.py down
 ## Troubleshooting
 
 If link creation fails, check `references/troubleshooting.md` and follow the minimum recovery sequence.
+
+---
+
+## 中文说明
+
+# ngrok-preview
+
+为任务输出提供一个临时预览窗口。保持快速、范围受限且易用：生成链接 -> 发送链接 -> 关闭链接。
+
+## 一次性设置
+
+1. 如未安装则安装 ngrok。
+2. 配置一次 auth token：
+
+```bash
+ngrok config add-authtoken "$NGROK_AUTHTOKEN"
+ngrok config check
+```
+
+如果 token 未预先配置，运行脚本时传入 `--auth-token`。
+
+## 每个任务的工作流
+
+1. 仅收集本次请求的任务工件（图像/图表/文件）。
+2. 创建一个会话级的临时预览链接。
+3. 在 Telegram 中发送链接，并明确说明过期时间。
+4. 在用户确认或任务结束后，停止并删除该预览会话。
+
+在技能目录下使用以下命令：
+
+```bash
+python3 scripts/ngrok_preview.py up \
+  --title "<task title>" \
+  --session-id "<task-id>" \
+  --ttl-minutes 120 \
+  --source "<artifact-path-1>" \
+  --source "<artifact-path-2>"
+```
+
+该命令返回的 JSON 包含：
+- `public_url`
+- `expires_at`
+- `session_id`
+- `stop_command`
+
+### 会话 ID 约定（上下文绑定）
+
+使用能映射到当前对话/任务的 ID：
+- `tg-<date>-<topic>`
+- `task-<short-request-id>`
+
+这样每个链接都绑定到一个任务上下文。
+
+## Telegram 发送模式
+
+`up` 成功后，发送一条简洁的消息：
+
+```text
+🔗 Temporary preview link (valid for <X> minutes)
+<public_url>
+
+Scope: artifacts from this task only
+This link will be cleaned up after expiry
+```
+
+如果当前不在 Telegram 中，仍在当前活跃频道返回相同格式的链接。
+
+## 安全边界
+
+- 仅发布任务专属的输出，绝不发布宽泛的目录（不要暴露 workspace 根目录）。
+- 保持 TTL 较短（默认 120 分钟；尽可能更短）。
+- 将链接视为临时访问，而非持久化托管。
+- 不再需要时停止会话：
+
+```bash
+python3 scripts/ngrok_preview.py down --session-id "<task-id>" --delete-session-dir
+```
+
+- 定期清理过期会话：
+
+```bash
+python3 scripts/ngrok_preview.py cleanup
+```
+
+## 命令速查
+
+```bash
+# List sessions
+python3 scripts/ngrok_preview.py status
+
+# Create preview (auto-generate session id)
+python3 scripts/ngrok_preview.py up \
+  --title "image results" \
+  --source ./outputs/result-1.png \
+  --source ./outputs/result-2.png
+
+# Stop latest session
+python3 scripts/ngrok_preview.py down
+```
+
+## 故障排查
+
+如果链接创建失败，查看 `references/troubleshooting.md` 并按最小恢复步骤操作。

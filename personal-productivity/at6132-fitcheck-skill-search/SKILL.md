@@ -126,3 +126,123 @@ The skill maintains a local search index at:
 ### index/
 - `skills_index.json` — Searchable skill metadata
 - `embeddings_cache.json` — Pre-computed embeddings for semantic search
+
+---
+
+## 中文说明
+
+# Skill Search V1.1
+
+使用关键字、语义或 AI 驱动的任务匹配来查找技能。
+
+## 概述
+
+本技能提供三种搜索模式：
+1. **关键字搜索**（快速 BM25） — 匹配技能名称与描述
+2. **语义搜索**（嵌入向量） — 按含义/概念相似度查找技能
+3. **LLM 任务匹配**（AI 驱动） — 描述你的任务，获得技能推荐
+
+## 何时使用
+
+- **开始新任务之前** — 检查是否存在相关技能
+- **当用户询问能力时** — 例如"你能用 PDF 做什么？"
+- **避免上下文膨胀** — 先找到正确的技能，再仅加载那一个
+- **不确定适用哪个技能时** — 使用语义或 LLM 匹配进行模糊匹配
+
+## 搜索模式
+
+### 1. 关键字搜索（快速）
+```bash
+./scripts/skill_search.py keyword "weather"
+./scripts/skill_search.py keyword "pdf"
+./scripts/skill_search.py keyword "image generation"
+```
+
+### 2. 语义搜索（基于含义）
+```bash
+./scripts/skill_search.py semantic "automate web browsing"
+./scripts/skill_search.py semantic "create images with AI"
+./scripts/skill_search.py semantic "search my past conversations"
+```
+
+### 3. LLM 任务匹配（AI 驱动）
+```bash
+./scripts/skill_search.py suggest "I need to transcribe a podcast episode"
+./scripts/skill_search.py suggest "Help me generate product photos"
+./scripts/skill_search.py suggest "Search through my old emails"
+```
+
+### 4. 列出所有技能
+```bash
+./scripts/skill_search.py list
+```
+
+## 使用模式
+
+1. **搜索**：查找符合你需求的技能（关键字/语义/LLM）
+2. **预览**：阅读 SKILL.md 元数据（description、triggers）
+3. **加载**：如果是正确的技能，阅读完整正文并执行
+
+## 示例工作流
+
+**用户**："我需要生成一些图片"
+
+**代理**：*使用语义搜索*
+```bash
+./scripts/skill_search.py semantic "generate images AI"
+```
+
+**输出**：
+```
+Top matches (semantic):
+1. openai-image-gen (0.87) — Batch-generate images via OpenAI Images API
+2. browser (0.65) — Control web browser via Playwright
+```
+
+**代理**：*阅读 SKILL.md，确认契合，执行*
+
+---
+
+**用户**："转录音频应该用什么技能？"
+
+**代理**：*使用 LLM suggest*
+```bash
+./scripts/skill_search.py suggest "transcribe audio"
+```
+
+**输出**：
+```
+Recommended skills for "transcribe audio":
+
+1. openai-whisper-api — Transcribe audio via OpenAI Audio Transcriptions API (Whisper)
+   Confidence: High
+   Reason: Task explicitly matches skill purpose
+
+2. sag — ElevenLabs text-to-speech (inverse operation, may be related)
+   Confidence: Low
+   Reason: Related to audio processing but output not input
+```
+
+## 搜索索引
+
+本技能在以下位置维护本地搜索索引：
+- `~/.openclaw/workspace/skills/skill-search/index/skills_index.json` — 技能元数据
+- `~/.openclaw/workspace/skills/skill-search/index/embeddings.json` — 语义嵌入（惰性加载）
+
+**索引会自动构建** — 若不存在索引，则在首次语义搜索时构建。
+
+**强制重新索引：**
+```bash
+./scripts/skill_search.py index
+```
+
+## 资源
+
+### scripts/
+- `skill_search.py` — 主搜索接口（关键字/语义/LLM）
+- `indexer.py` — 构建/更新搜索索引
+- `embeddings.py` — 嵌入生成（本地 miniLM）
+
+### index/
+- `skills_index.json` — 可搜索的技能元数据
+- `embeddings_cache.json` — 用于语义搜索的预计算嵌入

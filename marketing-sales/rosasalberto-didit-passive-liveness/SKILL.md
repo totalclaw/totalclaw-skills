@@ -207,3 +207,198 @@ export DIDIT_API_KEY="your_api_key"
 python scripts/check_liveness.py selfie.jpg
 python scripts/check_liveness.py selfie.jpg --threshold 80
 ```
+
+---
+
+## 中文说明
+
+# Didit Passive Liveness API（Didit 被动活体检测 API）
+
+## 概述
+
+通过分析单张采集的图像来验证用户是否实际在场——无需明确的动作或交互。
+
+**关键约束：**
+- 支持的格式：**JPEG、PNG、WebP、TIFF**
+- 最大文件大小：**5MB**
+- 图像必须**恰好包含一张清晰可见的人脸**
+- 仅限原始实时照片（不接受截图或打印照片）
+
+**准确率：** 99.9% 的活体检测准确率，误接受率（FAR）< 0.1%。
+
+**功能：** 活体评分、人脸质量评估、亮度分析、年龄/性别估计、欺骗检测（屏幕截图、打印副本、面具、深度伪造）、跨会话重复人脸检测、阻止列表匹配。
+
+**活体检测方法：** 该独立端点使用 `PASSIVE` 方法（单帧 CNN）。工作流模式还支持 `ACTIVE_3D`（动作 + 闪光，最高安全级别）和 `FLASHING`（3D 闪光，高安全级别）。
+
+**API 参考：** https://docs.didit.me/reference/passive-liveness-api
+
+---
+
+## 认证
+
+所有请求都需要 `x-api-key` 请求头。从 [Didit Business Console](https://business.didit.me) → API & Webhooks 获取你的密钥。
+
+---
+
+## 端点
+
+```
+POST https://verification.didit.me/v3/passive-liveness/
+```
+
+### 请求头
+
+| Header | Value | Required |
+|---|---|---|
+| `x-api-key` | 你的 API 密钥 | **Yes** |
+| `Content-Type` | `multipart/form-data` | **Yes** |
+
+### 请求参数（multipart/form-data）
+
+| Parameter | Type | Required | Default | Constraints | Description |
+|---|---|---|---|---|---|
+| `user_image` | file | **Yes** | — | JPEG/PNG/WebP/TIFF，最大 5MB | 用户的人脸图像 |
+| `face_liveness_score_decline_threshold` | integer | No | — | 0-100 | 分数低于此值 = 拒绝 |
+| `rotate_image` | boolean | No | — | — | 尝试旋转以找到正向人脸 |
+| `save_api_request` | boolean | No | `true` | — | 保存在 Business Console 中 |
+| `vendor_data` | string | No | — | — | 用于会话跟踪的标识符 |
+
+### 示例
+
+```python
+import requests
+
+response = requests.post(
+    "https://verification.didit.me/v3/passive-liveness/",
+    headers={"x-api-key": "YOUR_API_KEY"},
+    files={"user_image": ("selfie.jpg", open("selfie.jpg", "rb"), "image/jpeg")},
+    data={"face_liveness_score_decline_threshold": "80"},
+)
+```
+
+```typescript
+const formData = new FormData();
+formData.append("user_image", selfieFile);
+formData.append("face_liveness_score_decline_threshold", "80");
+
+const response = await fetch("https://verification.didit.me/v3/passive-liveness/", {
+  method: "POST",
+  headers: { "x-api-key": "YOUR_API_KEY" },
+  body: formData,
+});
+```
+
+### 响应（200 OK）
+
+```json
+{
+  "request_id": "a1b2c3d4-...",
+  "liveness": {
+    "status": "Approved",
+    "method": "PASSIVE",
+    "score": 95,
+    "user_image": {
+      "entities": [
+        {"age": 22.16, "bbox": [156, 234, 679, 898], "confidence": 0.717, "gender": "male"}
+      ],
+      "best_angle": 0
+    },
+    "warnings": [],
+    "face_quality": 85.0,
+    "face_luminance": 50.0
+  },
+  "created_at": "2025-05-01T13:11:07.977806Z"
+}
+```
+
+### 状态值与处理
+
+| Status | Meaning | Action |
+|---|---|---|
+| `"Approved"` | 用户实际在场 | 继续你的流程 |
+| `"Declined"` | 活体检测失败 | 检查 `warnings`。可能是欺骗或图像质量差 |
+
+### 错误响应
+
+| Code | Meaning | Action |
+|---|---|---|
+| `400` | 请求无效 | 检查文件格式、大小、参数 |
+| `401` | API 密钥无效 | 验证 `x-api-key` 请求头 |
+| `403` | 额度不足 | 在 business.didit.me 充值 |
+
+---
+
+## 响应字段参考
+
+| Field | Type | Description |
+|---|---|---|
+| `status` | string | `"Approved"` 或 `"Declined"` |
+| `method` | string | 此端点始终为 `"PASSIVE"` |
+| `score` | integer | 0-100 活体置信度（越高 = 越可能是真人）。无人脸时为 `null` |
+| `face_quality` | float | 0-100 人脸图像质量分数。无人脸时为 `null` |
+| `face_luminance` | float | 人脸亮度值。无人脸时为 `null` |
+| `entities[].age` | float | 估计年龄 |
+| `entities[].bbox` | array | 人脸边界框 `[x1, y1, x2, y2]` |
+| `entities[].confidence` | float | 人脸检测置信度（0-1） |
+| `entities[].gender` | string | `"male"` 或 `"female"` |
+| `warnings` | array | `{risk, log_type, short_description, long_description}` |
+
+---
+
+## 警告标签
+
+### 自动拒绝（始终）
+
+| Tag | Description |
+|---|---|
+| `NO_FACE_DETECTED` | 图像中未检测到人脸 |
+| `LIVENESS_FACE_ATTACK` | 潜在的欺骗尝试（打印照片、屏幕、面具） |
+| `FACE_IN_BLOCKLIST` | 人脸匹配阻止列表中的条目 |
+| `POSSIBLE_FACE_IN_BLOCKLIST` | 检测到可能的阻止列表匹配 |
+
+### 可配置（拒绝 / 审核 / 通过）
+
+| Tag | Description | Notes |
+|---|---|---|
+| `LOW_LIVENESS_SCORE` | 分数低于阈值 | 可配置审核 + 拒绝阈值 |
+| `DUPLICATED_FACE` | 匹配另一个已通过的会话 | — |
+| `POSSIBLE_DUPLICATED_FACE` | 可能匹配另一个用户 | 可配置相似度阈值 |
+| `MULTIPLE_FACES_DETECTED` | 多张人脸（使用最大的进行评分） | 仅被动模式 |
+| `LOW_FACE_QUALITY` | 图像质量低于阈值 | 仅被动模式 |
+| `LOW_FACE_LUMINANCE` | 图像过暗 | 仅被动模式 |
+| `HIGH_FACE_LUMINANCE` | 图像过亮/过曝 | 仅被动模式 |
+
+---
+
+## 常见工作流
+
+### 基本活体检测
+
+```
+1. Capture user selfie
+2. POST /v3/passive-liveness/ → {"user_image": selfie}
+3. If "Approved" → user is real, proceed
+   If "Declined" → check warnings:
+     - NO_FACE_DETECTED → ask user to retake with face clearly visible
+     - LOW_FACE_QUALITY → ask for better lighting/positioning
+     - LIVENESS_FACE_ATTACK → flag as potential fraud
+```
+
+### 活体检测 + 人脸匹配（组合）
+
+```
+1. POST /v3/passive-liveness/ → verify user is real
+2. If Approved → POST /v3/face-match/ → compare selfie to ID photo
+3. Both Approved → identity verified
+```
+
+---
+
+## 实用脚本
+
+```bash
+export DIDIT_API_KEY="your_api_key"
+
+python scripts/check_liveness.py selfie.jpg
+python scripts/check_liveness.py selfie.jpg --threshold 80
+```

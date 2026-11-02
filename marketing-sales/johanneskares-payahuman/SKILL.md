@@ -171,3 +171,169 @@ A payout can also become `deleted` or `expired` at any point.
 - Amounts are strings (e.g. `"100.00"`, not `100`)
 - Minimum payout amount is `"0.1"`
 - Webhook signatures use HMAC-SHA256 with headers `X-Talentir-Signature` and `X-Talentir-Timestamp`
+
+---
+
+## 中文说明
+
+# PayAHuman
+
+使用 Talentir 支付平台，通过电子邮件地址或社交媒体账号向创作者发送付款。
+
+## 设置
+
+1. 在 https://www.talentir.com/start/business 创建商业账户
+2. 从 Talentir 控制面板获取你的 API 密钥
+3. 设置环境变量：
+   ```bash
+   export TALENTIR_API_KEY="your-api-key"
+   ```
+
+## API 基础
+
+所有请求都需要：
+
+```bash
+curl -s "https://www.talentir.com/api/v1/..." \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" \
+  -H "Content-Type: application/json"
+```
+
+## 付款
+
+### 通过电子邮件创建付款
+
+```bash
+curl -s -X POST "https://www.talentir.com/api/v1/payout" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "description": "Payment for services",
+    "email": "creator@example.com",
+    "payoutAmount": "100.00",
+    "currency": "EUR",
+    "handleType": "none"
+  }' | jq
+```
+
+### 通过社交媒体账号创建付款
+
+支持的平台：`tiktok`、`instagram`、`youtube-channel`。
+
+```bash
+curl -s -X POST "https://www.talentir.com/api/v1/payout" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "description": "Campaign payout",
+    "creatorHandle": "@username",
+    "handleType": "youtube-channel",
+    "payoutAmount": "250.00",
+    "currency": "USD"
+  }' | jq
+```
+
+### 创建带标签和自定义 ID 的付款
+
+```bash
+curl -s -X POST "https://www.talentir.com/api/v1/payout" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "description": "Q1 royalty payment",
+    "email": "creator@example.com",
+    "payoutAmount": "500.00",
+    "currency": "USD",
+    "handleType": "none",
+    "tags": ["royalties", "q1-2025"],
+    "customId": "INV-2025-001"
+  }' | jq
+```
+
+### 通过 ID 获取付款
+
+```bash
+curl -s "https://www.talentir.com/api/v1/payout/{id}" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" | jq
+```
+
+### 通过自定义 ID 获取付款
+
+```bash
+curl -s "https://www.talentir.com/api/v1/payout/{customId}?id_type=custom_id" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" | jq
+```
+
+### 列出付款
+
+```bash
+curl -s "https://www.talentir.com/api/v1/payouts?limit=20&order_direction=desc" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" | jq
+```
+
+## 团队
+
+### 获取团队信息
+
+```bash
+curl -s "https://www.talentir.com/api/v1/team" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" | jq
+```
+
+## Webhooks
+
+### 列出 webhooks
+
+```bash
+curl -s "https://www.talentir.com/api/v1/webhook" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" | jq
+```
+
+### 创建 webhook
+
+```bash
+curl -s -X POST "https://www.talentir.com/api/v1/webhook" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "targetUrl": "https://your-server.com/webhook",
+    "eventType": "payout",
+    "environment": "production"
+  }' | jq
+```
+
+请妥善保存返回的 `signingSecret`——它不会再次显示。
+
+### 删除 webhook
+
+```bash
+curl -s -X DELETE "https://www.talentir.com/api/v1/webhook/{id}" \
+  -H "Authorization: Bearer $TALENTIR_API_KEY" | jq
+```
+
+## 付款字段参考
+
+| 字段            | 必填     | 说明                                                          |
+| --------------- | -------- | -------------------------------------------------------------- |
+| `description`   | 是       | 付款原因                                                      |
+| `payoutAmount`  | 是       | 金额，字符串形式（最小值 `"0.1"`）                            |
+| `currency`      | 是       | `EUR`、`USD`、`CHF` 或 `GBP`                                  |
+| `email`         | 否       | 收款人邮箱（当 `handleType` 为 `none` 时必填）                |
+| `creatorHandle` | 否       | 以 `@` 开头的社交账号                                          |
+| `handleType`    | 否       | `tiktok`、`instagram`、`youtube-channel` 或 `none`（默认）    |
+| `tags`          | 否       | 用于分类的字符串数组                                          |
+| `customId`      | 否       | 你自己为付款设置的标识符                                      |
+| `notifications` | 否       | `allowed`（默认）或 `not-allowed`                            |
+| `preApproved`   | 否       | `true` 表示自动批准（需要 `payout.api_approve` 权限）         |
+
+## 付款状态
+
+`created` → `approved` → `requested` → `completed`
+
+付款也可能在任意时刻变为 `deleted` 或 `expired`。
+
+## 注意事项
+
+- 金额为字符串（例如 `"100.00"`，而非 `100`）
+- 最小付款金额为 `"0.1"`
+- Webhook 签名使用 HMAC-SHA256，配合请求头 `X-Talentir-Signature` 和 `X-Talentir-Timestamp`

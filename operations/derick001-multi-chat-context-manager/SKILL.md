@@ -65,3 +65,63 @@ Output:
 - Stores data in plaintext JSON (not encrypted)
 - No file-locking for concurrent access
 - You must call it manually from your scripts or workflows
+
+---
+
+## 中文说明
+
+# Multi-Chat Context Manager
+
+## 功能说明
+
+一个简单的 CLI 工具，用于存储、检索和清除对话上下文。上下文以 JSON 形式保存，按 channel/user/thread ID 作为键。这是一个实用工具库，而非自动集成插件。
+
+## 何时使用
+
+- 你需要按频道或用户手动存储对话历史
+- 你想要一个供脚本使用的简单键值上下文存储
+- 你正在构建自定义集成，需要上下文持久化
+
+## 用法
+
+存储一段对话：
+python3 scripts/context_manager.py store --channel "telegram-123" --user "user-456" --message "Hello" --response "Hi there"
+
+检索上下文：
+python3 scripts/context_manager.py retrieve --channel "telegram-123" --user "user-456"
+
+清除上下文：
+python3 scripts/context_manager.py clear --channel "telegram-123"
+
+列出所有上下文：
+python3 scripts/context_manager.py list
+
+## 示例
+
+### 示例 1：存储并检索
+
+存储：
+python3 scripts/context_manager.py store --channel "discord-general" --user "john" --message "What is AI?" --response "AI is artificial intelligence."
+
+检索：
+python3 scripts/context_manager.py retrieve --channel "discord-general" --user "john"
+
+输出：
+{
+  "channel_id": "discord-general",
+  "user_id": "john",
+  "history": [{"message": "What is AI?", "response": "AI is artificial intelligence."}]
+}
+
+## 要求
+
+- Python 3.x
+- 无外部依赖
+
+## 局限性
+
+- 这是一个 CLI 工具，而非自动集成插件
+- 不会自动拦截来自各平台的消息
+- 以明文 JSON 存储数据（未加密）
+- 没有用于并发访问的文件锁
+- 你必须从自己的脚本或工作流中手动调用它

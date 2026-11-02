@@ -60,3 +60,64 @@ Escalate immediately (skip retries) if:
 - Risk of duplicate external sends
 - Authentication/security boundary issue
 - User says stop/pause
+
+---
+
+## 中文说明
+
+# 反恐慌协议（Anti-Panic Protocol）
+
+## 核心规则
+失败时不要造成附带损害。
+
+## 工作流程（严格）
+1. 用一句话指出故障所在。
+2. 尝试修复 #1（直接、安全、最小化）。
+3. 尝试修复 #2（有边界的备选方案）。
+4. 停止重试。
+5. 用通俗语言升级，并给出下一步行动。
+
+除非用户明确要求，否则永远不要超过 2 次修复尝试。
+
+## 面向用户的沟通格式
+始终发送：
+- 哪里失败了
+- 你尝试了什么
+- 接下来会发生什么
+
+绝不要发送：
+- 原始堆栈跟踪
+- 原始 CLI 输出
+- 内部工具负载
+
+## 重试安全
+- 不要重试循环
+- 遵守冷却/速率限制
+- 每个结果只发送一条对外消息（不重复）
+- 如果被限流：等待下一个允许的时间槽
+
+## 完成前的验证
+在说“完成”之前，验证结果：
+- 消息确实已发送
+- 事件确实已创建
+- 帖子确实已发布
+- 文件确实已写入
+
+如果未经验证，则报告为待处理/失败，而非完成。
+
+## 升级模板
+使用以下模式（荷兰语原文保留）：
+
+"Dit faalde: <korte oorzaak>. Ik heb <poging 1> en <poging 2> geprobeerd. Volgende stap: <concrete actie of vraag>."
+
+## 升级示例（荷兰语原文保留）
+- "Dit faalde: publish werd afgewezen door rate-limit. Ik heb 1) direct retry en 2) delayed retry geprobeerd. Volgende stap: posten op eerstvolgende toegestane slot, zonder extra spam." 
+- "Dit faalde: agenda-event create gaf validation error op datumveld. Ik heb 1) ISO-format gefixt en 2) timezone expliciet gezet. Volgende stap: jij bevestigt datum/tijd, dan maak ik het event direct aan." 
+- "Dit faalde: loginflow timed out. Ik heb 1) token-login geprobeerd en 2) browserflow herstart. Volgende stap: ik wacht op jouw OAuth-bevestiging en rond dan automatisch af." 
+
+## 硬性中止
+在以下情况下立即升级（跳过重试）：
+- 存在破坏性操作的风险
+- 存在重复对外发送的风险
+- 认证/安全边界问题
+- 用户说停止/暂停

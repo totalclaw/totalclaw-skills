@@ -154,3 +154,151 @@ When returning results to the user:
 ## OpenAPI Spec
 
 For the full schema and endpoint definitions, see [references/openapi-spec.json](references/openapi-spec.json).
+
+---
+
+## 中文说明
+
+# Data912 市场数据
+
+查询 Data912 的公开市场 API，获取阿根廷和美国的市场数据快照、历史柱以及 EOD 衍生品分析。
+
+## API 概览
+
+- **Base URL**：`https://data912.com`
+- **认证**：无需（公开 API）
+- **格式**：JSON 响应
+- **来源说明**：Data912 将此 API 描述为教育/业余数据，并明确表示其非实时。
+- **缓存说明**：服务器元数据显示大约有 2 小时的 Cloudflare 缓存。
+
+## 端点分组
+
+### 1. 实时市场面板
+
+- `/live/mep` (USD MEP)
+- `/live/ccl` (USD CCL)
+- `/live/arg_stocks`
+- `/live/arg_options`
+- `/live/arg_cedears`
+- `/live/arg_notes`
+- `/live/arg_corp`
+- `/live/arg_bonds`
+- `/live/usa_adrs`
+- `/live/usa_stocks`
+
+示例：
+
+```bash
+curl -s "https://data912.com/live/arg_stocks" | jq '.[0:5]'
+```
+
+### 2. 历史 OHLC
+
+- `/historical/stocks/{ticker}`
+- `/historical/cedears/{ticker}`
+- `/historical/bonds/{ticker}`
+
+示例：
+
+```bash
+curl -s "https://data912.com/historical/stocks/GGAL" | jq '.[0:10]'
+```
+
+### 3. EOD 衍生品分析
+
+- `/eod/volatilities/{ticker}`
+- `/eod/option_chain/{ticker}`
+
+示例：
+
+```bash
+curl -s "https://data912.com/eod/volatilities/AAPL" | jq '.'
+curl -s "https://data912.com/eod/option_chain/AAPL" | jq '.[0:10]'
+```
+
+### 本技能范围之外
+
+- 本技能不要使用 `/contact`。保持本技能专注于市场数据的获取与解读。
+
+## 关键字段
+
+### 面板字段（`/live/*`）
+
+- `symbol`：工具代码/符号
+- `px_bid`、`q_bid`：买价与买量
+- `px_ask`、`q_ask`：卖价与卖量
+- `c`：最新/类收盘成交值
+- `pct_change`：百分比变动
+- `v`：成交量
+- `q_op`：操作次数（如有提供）
+
+### 历史字段（`/historical/*/{ticker}`）
+
+- `date`：日期字符串
+- `o`、`h`、`l`、`c`：OHLC 值
+- `v`：成交量
+- `dr`：日收益率
+- `sa`：来源提供的额外数值指标
+
+### 波动率指标（`/eod/volatilities/{ticker}`）
+
+- IV 期限结构：`iv_s_term`、`iv_m_term`、`iv_l_term`
+- IV 百分位：`iv_*_percentile`
+- HV 期限结构：`hv_s_term`、`hv_m_term`、`hv_l_term`
+- HV 百分位：`hv_*_percentile`
+- 相对价值比率：`iv_hv_*_ratio`、`iv_fair_iv_ratio`
+- 公允价值参考：`fair_iv`、`fair_iv_percentile`
+
+### 期权链字段（`/eod/option_chain/{ticker}`）
+
+- 合约上下文：`opex`、`s_symbol`、`type`、`k`
+- 市场数据：`bid`、`ask`、`c`、`oi`
+- 希腊字母：`delta`、`gamma`、`theta`、`vega`、`rho`
+- 估值/概率：`fair_value`、`fair_iv`、`itm_prob`、`intrinsic`、`otm`
+- 期限上下文：`r_days`、`r_tdays`、`hv_2m`、`hv_1yr`
+
+## 工作流
+
+1. **识别意图** 并选择端点分组：
+   - 外汇/面板快照 -> `/live/*`
+   - 时间序列/演变 -> `/historical/*/{ticker}`
+   - 期权/风险分析 -> `/eod/*/{ticker}`
+2. **校验必需输入**：
+   - 对于历史/EOD 端点，需要一个股票代码。
+   - 如果缺少股票代码，在查询前先询问。
+3. **用 `curl -s` 获取数据** 并用 `jq` 解析。
+4. **处理空数组**：
+   - 如果响应为 `[]`，报告："No data currently available for this endpoint/ticker."
+5. **呈现可操作的摘要**：
+   - 以一个简短快照开始。
+   - 然后包含用户请求的相关明细字段。
+6. **保持上下文清晰**：
+   - 提醒用户这是教育/非实时数据。
+   - 避免将输出变成交易建议。
+
+## 错误处理
+
+- **429 Too Many Requests**：
+  - 大多数市场端点公布的限制为 `120 req/min`。
+  - 退避后短暂延迟再重试；避免突发循环。
+- **422 Validation Error**：
+  - 通常是无效/缺失的路径输入，例如股票代码格式问题。
+  - 重新核对符号与端点后再重试。
+- **网络/超时失败**：
+  - 重试少量次数（例如 2 次，带延迟）。
+  - 如果仍然失败，返回清晰的失败信息以及尝试过的端点。
+
+## 呈现结果
+
+向用户返回结果时：
+
+- 以简洁快照开头（什么变动了、在哪里、幅度多大）。
+- 对于面板请求，比较买价/卖价/最新价以及 `% change`。
+- 对于历史请求，总结趋势窗口和显著跳变。
+- 对于波动率/期权请求，突出百分位以及 IV/HV 关系。
+- 明确提及数据为教育/非实时性质。
+- 不提供财务建议。
+
+## OpenAPI 规范
+
+完整的 schema 与端点定义请参见 [references/openapi-spec.json](references/openapi-spec.json)。

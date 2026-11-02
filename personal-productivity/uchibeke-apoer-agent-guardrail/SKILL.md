@@ -77,3 +77,80 @@ Pair it with other threat-detection tooling if needed; enforce policy through th
 **This repo:** [QuickStart: OpenClaw Plugin](https://github.com/aporthq/aport-agent-guardrails/blob/main/docs/QUICKSTART_OPENCLAW_PLUGIN.md) · [Hosted passport](https://github.com/aporthq/aport-agent-guardrails/blob/main/docs/HOSTED_PASSPORT_SETUP.md) · [Tool / policy mapping](https://github.com/aporthq/aport-agent-guardrails/blob/main/docs/TOOL_POLICY_MAPPING.md)
 
 **OpenClaw:** [CLI: skills](https://docs.openclaw.ai/cli/skills) · [Skills](https://docs.openclaw.ai/tools/skills) · [Skills config](https://docs.openclaw.ai/tools/skills-config) · [ClawHub](https://docs.openclaw.ai/tools/clawhub)
+
+---
+
+## 中文说明
+
+# APort 代理护栏（Agent Guardrail）
+
+为 AI 代理提供行动前授权：每一次工具调用都会在运行**之前**接受检查。可与 OpenClaw、IronClaw、PicoClaw 及兼容框架配合使用。只需运行一次安装程序；之后 OpenClaw 插件就会在每次工具调用时自动强制执行策略。你**无需**自己运行护栏脚本。
+
+> 要求：Node 18+、jq。使用 `npx @aporthq/agent-guardrails` 安装，或从仓库运行 `./bin/openclaw`。
+
+## 安装
+
+```bash
+# Recommended (no clone needed)
+npx @aporthq/agent-guardrails
+
+# Hosted passport: skip the wizard by passing agent_id from aport.io
+npx @aporthq/agent-guardrails <agent_id>
+```
+
+在 [aport.io](https://aport.io/builder/create/) 创建 passport 后，可在那里获取托管式 Passport 的 **agent_id**。__*可选*__
+
+从仓库安装（先克隆）：[github.com/aporthq/aport-agent-guardrails](https://github.com/aporthq/aport-agent-guardrails) —— 然后从仓库根目录运行 `./bin/openclaw` 或 `./bin/openclaw <agent_id>`。完整指南：[QuickStart: OpenClaw Plugin](https://github.com/aporthq/aport-agent-guardrails/blob/main/docs/QUICKSTART_OPENCLAW_PLUGIN.md) · [Hosted passport setup](https://github.com/aporthq/aport-agent-guardrails/blob/main/docs/HOSTED_PASSPORT_SETUP.md)。
+
+你可以在 `~/.openclaw/aport/passport.json` 预览本地 passport（如果你选择了不同的配置目录，则为 `<config-dir>/aport/passport.json`；旧版安装可能使用 `<config-dir>/passport.json`）。
+
+安装程序是交互式的：它会设置你的配置目录、passport（本地或托管）、安装 APort OpenClaw 插件、写入配置并安装 wrapper。**安装完成后，无需再做任何事情**——启动 OpenClaw（或使用正在运行的网关）；插件会在每次工具调用前强制执行。
+
+Wrapper（默认配置目录 `~/.openclaw`）：`~/.openclaw/.skills/aport-guardrail.sh`（本地）、`~/.openclaw/.skills/aport-guardrail-api.sh`（API/托管）。插件会使用它们；除非测试，否则你无需调用它们。
+
+## 用法
+
+**常规使用：** 运行一次安装程序。之后无需手动运行任何东西——插件会在每次工具调用前自动强制执行。
+
+**可选 —— 直接调用脚本**（例如用于测试或其他自动化）：
+
+```bash
+~/.openclaw/.skills/aport-guardrail.sh system.command.execute '{"command":"ls"}'
+~/.openclaw/.skills/aport-guardrail.sh messaging.message.send '{"channel":"whatsapp","to":"+15551234567"}'
+```
+
+- 退出码 0 = ALLOW（工具可以继续）
+- 退出码 1 = DENY（参见 `<config-dir>/aport/decision.json` 或 `<config-dir>/decision.json` 了解原因代码）
+
+对于 API 模式 / 托管 passport：
+
+```bash
+APORT_API_URL=https://api.aport.io ~/.openclaw/.skills/aport-guardrail-api.sh system.command.execute '{"command":"ls"}'
+```
+
+## 工具名称映射
+
+| 当你即将…                    | 使用 tool_name              |
+|------------------------------|-----------------------------|
+| 运行 shell 命令              | `system.command.execute`    |
+| 发送 WhatsApp/邮件等         | `messaging.message.send`    |
+| 创建/合并 PR                 | `git.create_pr`, `git.merge`|
+| 调用 MCP 工具                | `mcp.tool.execute`          |
+| 导出数据 / 文件              | `data.export`               |
+
+Context 必须是有效的 JSON，例如 `'{"command":"ls"}'` 或 `'{"channel":"whatsapp","to":"+1..."}'`。
+
+## 为什么使用本技能？
+
+- **确定性** —— 运行于 `before_tool_call`；代理无法跳过它。
+- **结构化策略** —— 以 [Open Agent Passport (OAP) v1.0](https://github.com/aporthq/aport-spec/tree/main) 和策略包为支撑。
+- **失败即关闭（Fail-closed）** —— 如果护栏出错，工具将被阻止。
+- **可审计（Audit-ready）** —— 决策会被记录（本地 JSON 或 APort API 提供签名回执）。
+
+如有需要，可将其与其他威胁检测工具配合使用；通过本护栏强制执行策略，使不安全的操作永远不会运行。
+
+## 文档
+
+**本仓库：** [QuickStart: OpenClaw Plugin](https://github.com/aporthq/aport-agent-guardrails/blob/main/docs/QUICKSTART_OPENCLAW_PLUGIN.md) · [Hosted passport](https://github.com/aporthq/aport-agent-guardrails/blob/main/docs/HOSTED_PASSPORT_SETUP.md) · [Tool / policy mapping](https://github.com/aporthq/aport-agent-guardrails/blob/main/docs/TOOL_POLICY_MAPPING.md)
+
+**OpenClaw:** [CLI: skills](https://docs.openclaw.ai/cli/skills) · [Skills](https://docs.openclaw.ai/tools/skills) · [Skills config](https://docs.openclaw.ai/tools/skills-config) · [ClawHub](https://docs.openclaw.ai/tools/clawhub)

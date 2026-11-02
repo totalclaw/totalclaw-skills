@@ -27,3 +27,26 @@ Transform your agent from reactive to proactive.
 - **Continuous Operation** — Work until limits hit
 
 See README.md for full documentation.
+
+---
+
+## 中文说明
+
+# 智能体自主套件
+
+让你的智能体从被动响应转变为主动行动。
+
+## 快速开始
+
+1. 创建 `tasks/QUEUE.md`，包含 Ready/In Progress/Blocked/Done 几个分区
+2. 更新 `HEARTBEAT.md`，使其从队列中拉取任务并执行工作
+3. 设置 cron 定时任务用于夜间工作和每日报告
+4. 看着工作在无需提示的情况下自动完成
+
+## 核心概念
+
+- **任务队列** — 始终备有待办工作
+- **主动心跳** — 实际去做工作，而不只是检查
+- **持续运行** — 一直工作直到触及限制
+
+完整文档请参阅 README.md。

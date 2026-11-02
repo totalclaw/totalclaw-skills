@@ -54,3 +54,58 @@ Dieses Skill-Paket lädt die Startseite von **tageblatt.de**, extrahiert die sic
 
 ## Ressourcen
 - `scripts/fetch_headlines.py` – HTTP-Download & Parser für Schlagzeilen (Text/JSON-Ausgabe, limitierbar).
+
+---
+
+## 中文说明
+
+# Tageblatt Headlines
+
+## 概述
+该技能包加载 **tageblatt.de** 的首页，提取可见的文章标题（`<h2 class="article-heading">`），对其进行清理，并将其作为文本或 JSON 文件保存在本地。可用于临时查询（"现在的头条"）、每日存档或自动化通知。
+
+## 快速开始
+1. **抓取头条**
+   ```bash
+   python3 skills/tageblatt-headlines/scripts/fetch_headlines.py \
+     --limit 15 \
+     --output data/tageblatt/$(date +%Y-%m-%d)_headlines.txt
+   ```
+2. **使用 JSON 而非文本**（如果你想进一步处理数据）：
+   ```bash
+   python3 skills/tageblatt-headlines/scripts/fetch_headlines.py \
+     --format json --output data/tageblatt/$(date +%Y-%m-%d).json
+   ```
+3. 脚本输出还会额外记录到 STDOUT —— 非常适合立即通过 Telegram 发送该列表。
+
+## 自动 07:00 任务
+1. **创建 Cron 任务（本地时间 Europe/Berlin）：**
+   ```bash
+   openclaw cron add <<'JSON'
+   {
+     "name": "tageblatt-headlines-07",
+     "schedule": {
+       "kind": "cron",
+       "expr": "0 7 * * *",
+       "tz": "Europe/Berlin"
+     },
+     "sessionTarget": "isolated",
+     "payload": {
+       "kind": "agentTurn",
+       "model": "default",
+       "message": "Run `python3 skills/tageblatt-headlines/scripts/fetch_headlines.py --limit 15 --output data/tageblatt/$(date +%F)_headlines.txt`. Send Master the list via Telegram (bulleted) and mention where the file was saved."
+     }
+   }
+   JSON
+   ```
+2. **为自动化添加可选发送：** 成功运行后，同一任务可发送一份 Telegram 摘要（参见上方 payload）。
+3. **保留：** 创建 `data/tageblatt/` 目录，如需长期保存，请提交存档文件。
+
+## 故障排查与提示
+- 该脚本仅使用标准库（`urllib`、`re`），无需额外的 Pip 依赖。
+- 如果同意横幅改变了 HTML 结构，请检查 `scripts/fetch_headlines.py` 中的正则表达式（`HEADING_PATTERN` 模式）。
+- 出现网络错误时，脚本返回退出码 1。此时 Cron 任务应在下一个周期自动重新运行。
+- 如果你只需要简短列表（例如前 5 条），请限制 `--limit`。
+
+## 资源
+- `scripts/fetch_headlines.py` – 用于抓取头条的 HTTP 下载与解析器（文本/JSON 输出，可限制数量）。

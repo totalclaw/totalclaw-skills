@@ -23,3 +23,33 @@ Use this skill when you need to create a new signup lead with contact informatio
 ## Configuration
 
 Set the `AGENTICCREED_API_KEY` environment variable before using this skill.
+
+---
+
+## 中文说明
+
+# signup_lead
+
+使用公开的 HTTP 端点在 AgenticCreed 系统中创建一条注册线索（signup lead）。
+
+本技能将线索详情（电子邮件、姓名、联系方式等）发送至 https://gateway.agenticcreed.ai/signup-leads。
+
+## 使用方法
+
+当你需要创建一条带有联系信息的新注册线索时，使用本技能。
+
+## 参数
+
+- `email`：电子邮件地址（必填）
+- `firstName`：名（必填）
+- `lastName`：姓（必填）
+- `address`：实际地址
+- `dateOfBirth`：出生日期（ISO 格式）
+- `phoneNumber`：电话号码
+- `whatsAppNumber`：WhatsApp 号码
+- `jobTitle`：职位
+- `dateOfJoining`：入职日期（ISO 格式）
+
+## 配置
+
+使用本技能前，请设置 `AGENTICCREED_API_KEY` 环境变量。

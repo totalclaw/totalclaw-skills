@@ -45,3 +45,47 @@ Use crypto-macro-regime for today's macro briefing
 
 ## Current Calibration
 Regime D (Extreme Fear, F&G=8) = historically strong medium-term contrarian bullish signal. Best entries: RSI 35–55 range after panic selloff.
+
+---
+
+## 中文说明
+
+# 加密货币宏观制度分类器
+
+确定加密货币市场当前的宏观制度，并据此调整交易偏差。
+
+## 制度
+
+| 制度 | F&G | 信号 | 偏差 |
+|--------|-----|---------|------|
+| A — 风险开启 | 50+ | 利好消息、主导地位较低 | 多头偏差 +0.10 |
+| B — 中性 | 25–50 | 涨跌互现 | 不做调整 |
+| C — 风险关闭 | <25 | 恐慌、宏观冲击 | 空头偏差，减少仓位 |
+| D — 极度恐惧 | <15 | 投降式抛售 | 逆势做多布局 |
+
+## 返回内容
+
+- 当前制度（A/B/C/D）及置信度
+- 恐惧与贪婪指数值 + 分类
+- 特定于资产的偏差调整
+- 关键宏观驱动因素（美联储、监管、黑客风险）
+- 推荐的投资组合配置百分比
+
+## 用法
+
+```
+Use crypto-macro-regime to get current market regime
+
+Use crypto-macro-regime to check if now is a good time to go long BTC
+
+Use crypto-macro-regime for today's macro briefing
+```
+
+## 数据来源
+- alternative.me 恐惧与贪婪指数 API（免费）
+- Reddit r/CryptoCurrency、r/Bitcoin 情绪
+- CoinDesk 头条新闻
+- BTC 难度和主导地位数据
+
+## 当前校准
+制度 D（极度恐惧，F&G=8）= 历史上强劲的中期逆势看涨信号。最佳入场点：恐慌抛售后 RSI 处于 35–55 区间。

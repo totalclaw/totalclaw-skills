@@ -187,3 +187,190 @@ Store in `templates/` as JSON:
 - `references/crm-setup.md` — Setup guides for HubSpot, Pipedrive, Zoho
 - `references/email-best-practices.md` — Deliverability, compliance, templates
 - `references/scoring-customization.md` — How to tune the scoring model
+
+---
+
+## 中文说明
+
+# 销售线索生成 + CRM 管道
+
+完整的销售线索生成管道——从发现到 CRM 再到外展。发现潜在客户、丰富其数据、对其进行资格鉴定、推送到你的 CRM，并自动执行后续跟进序列。
+
+## 设置
+
+### 依赖
+
+```bash
+pip3 install requests
+```
+
+### API 密钥（在 `config.json` 中配置）
+
+- **Brave Search API** — 线索发现（如果 web_search 可用则已配置）
+- **Hunter.io** — 邮箱查找/验证（`HUNTER_API_KEY`，每月免费 25 次搜索）
+- **HubSpot** — CRM 集成（`HUBSPOT_API_KEY`）
+- **Pipedrive** — CRM 集成（`PIPEDRIVE_API_KEY` + `PIPEDRIVE_DOMAIN`）
+- **Zoho** — CRM 集成（`ZOHO_ACCESS_TOKEN`）
+- **SendGrid 或 SMTP** — 外展邮件（`SENDGRID_API_KEY` 或 SMTP 配置）
+
+并非全部都是必需的——使用适合你技术栈的即可。
+
+### 工作区
+
+```
+lead-gen/
+├── config.json           # API keys, CRM selection, scoring rules
+├── leads/                # Lead database (JSON files)
+│   ├── raw/              # Newly discovered leads
+│   ├── enriched/         # Leads with contact data
+│   ├── qualified/        # Scored and qualified
+│   └── archived/         # Closed/rejected
+├── campaigns/            # Outreach campaign configs
+├── templates/            # Email templates
+└── reports/              # Pipeline reports
+```
+
+运行 `scripts/init-workspace.sh` 来创建此结构。
+
+## 核心工作流程
+
+### 1. 线索发现
+
+查找符合你理想客户画像的线索：
+
+```bash
+scripts/discover-leads.sh --query "ai agency owner" --count 20
+scripts/discover-leads.sh --query "shopify store owner" --industry ecommerce --location "United States"
+scripts/discover-leads.sh --directory yelp --category "marketing agencies" --location "Los Angeles"
+```
+
+发现来源：
+- **Brave Search** — 查找符合条件的公司/人员
+- **网页抓取** — 从搜索结果中提取联系信息
+- **目录解析** — 结构化的商业目录
+
+输出：`leads/raw/` 中的原始线索 JSON 文件。
+
+### 2. 线索丰富
+
+为原始线索添加联系数据和公司信息：
+
+```bash
+scripts/enrich-lead.sh <lead-id>
+scripts/enrich-leads.sh --batch raw    # Enrich all raw leads
+```
+
+丰富内容包括：
+- **邮箱地址** — 通过 Hunter.io 或模式匹配
+- **公司信息** — 网站、规模、行业、技术栈
+- **社交资料** — LinkedIn、Twitter 账号
+- **域名权威度** — 基本 SEO 指标
+
+### 3. 线索评分
+
+根据可配置的标准对线索评分：
+
+```bash
+scripts/score-leads.sh                  # Score all enriched leads
+scripts/score-leads.sh --threshold 70   # Only qualify leads scoring 70+
+```
+
+默认评分准则（可在 `config.json` 中自定义）：
+- **公司规模匹配度**（0-25）— 是否符合你的目标
+- **行业匹配**（0-25）— 是否属于你的目标垂直领域
+- **邮箱可用**（0-20）— 是否能够联系到他们
+- **网络存在感**（0-15）— 活跃的网站、社交资料
+- **技术信号**（0-15）— 使用相关技术
+
+评分高于阈值的线索将移至 `leads/qualified/`。
+
+### 4. CRM 集成
+
+将合格线索推送到你的 CRM：
+
+```bash
+scripts/push-to-crm.sh <lead-id>
+scripts/push-to-crm.sh --batch qualified   # Push all qualified leads
+scripts/push-to-crm.sh --crm hubspot       # Override default CRM
+```
+
+支持的 CRM：
+- **HubSpot** — 创建联系人 + 交易，设置管道阶段
+- **Pipedrive** — 创建人员 + 交易
+- **Zoho** — 创建线索记录
+- **CSV 导出** — 适用于任何 CRM 的导入后备方案
+
+有关每个 CRM 的配置，请参阅 `references/crm-setup.md`。
+
+### 5. 邮件外展
+
+运行带后续跟进的自动外展活动：
+
+```bash
+scripts/create-campaign.sh --name "q1-outreach" --template cold-intro --leads qualified
+scripts/send-campaign.sh --campaign "q1-outreach" --dry-run    # Preview first
+scripts/send-campaign.sh --campaign "q1-outreach"              # Send for real
+```
+
+活动功能：
+- **带变量的模板** — 针对每个线索进行个性化
+- **多步序列** — 初始邮件 + 2-3 次后续跟进
+- **步骤间延迟** — 可配置（默认 3 天）
+- **追踪** — 打开、回复、退信（通过 SendGrid）
+- **自动暂停** — 当线索回复时停止序列
+- **人工审批** — 发送前需要明确审批
+
+**关键：未经用户审批切勿发送。** 始终先运行 `--dry-run`。
+
+### 6. 管道报告
+
+```bash
+scripts/pipeline-report.sh                 # Current pipeline summary
+scripts/pipeline-report.sh --weekly        # Weekly activity report
+scripts/pipeline-report.sh --conversion    # Conversion funnel metrics
+```
+
+## 邮件模板
+
+以 JSON 形式存储在 `templates/` 中：
+
+```json
+{
+  "name": "cold-intro",
+  "subject": "Quick question about {company_name}",
+  "body": "Hi {first_name},\n\nI noticed {company_name} is {personalization_hook}.\n\nWe help companies like yours {value_prop}.\n\nWould you be open to a quick chat this week?\n\nBest,\n{sender_name}",
+  "follow_ups": [
+    {
+      "delay_days": 3,
+      "subject": "Re: Quick question about {company_name}",
+      "body": "Hi {first_name},\n\nJust following up on my previous note. {follow_up_hook}\n\nHappy to share more details if helpful.\n\nBest,\n{sender_name}"
+    },
+    {
+      "delay_days": 7,
+      "subject": "Last note from me",
+      "body": "Hi {first_name},\n\nDon't want to be a pest — just one last check. If {value_prop_short} isn't a priority right now, no worries at all.\n\nIf timing changes, I'm here.\n\nBest,\n{sender_name}"
+    }
+  ]
+}
+```
+
+## 安全与合规
+
+- **CAN-SPAM / GDPR** — 始终包含退订选项
+- **速率限制** — 默认每天最多 50 封邮件（可配置）
+- **退信处理** — 自动移除退信地址
+- **切勿从个人页面抓取邮箱** — 仅限商业联系人
+- **始终先运行 dry-run** — 未经人工审查不进行外展
+
+## Cron 集成
+
+- **每日发现** — 按计划运行线索搜索
+- **批量丰富** — 每晚丰富新的原始线索
+- **后续发送** — 检查并发送到期的后续跟进
+- **每周管道报告** — 总结漏斗健康状况
+
+## 参考
+
+- `references/crm-setup.md` — HubSpot、Pipedrive、Zoho 的设置指南
+- `references/email-best-practices.md` — 可送达性、合规性、模板
+- `references/scoring-customization.md` — 如何调整评分模型

@@ -439,3 +439,442 @@ Verifies that mermaid-cli is installed and meets version requirements.
 - **Theming Guide:** https://mermaid.js.org/config/theming.html
 - **CLI Documentation:** https://github.com/mermaid-js/mermaid-cli
 - **Live Editor:** https://mermaid.live/ (interactive testing)
+
+---
+
+## 中文说明
+
+# Mermaid Diagrams
+
+为技术内容生成专业、风格一致的 Mermaid 图，具有自动模板选择、内容生成和质量验证功能。
+
+## 快速开始
+
+**子代理模式（推荐）：**
+
+当用户请求生成图表时，派生一个子代理：
+
+```
+Generate 3 Mermaid diagrams for /path/to/chapter-01.md and save to diagrams/chapter-01/
+```
+
+子代理将：
+1. 读取章节内容
+2. 选择合适的模板
+3. 生成占位符内容
+4. 创建 content.json
+5. 运行生成脚本
+6. 验证输出
+
+**手动模式：**
+
+```bash
+# 1. Create content.json (see assets/example-content.json)
+# 2. Render diagrams
+node scripts/generate.mjs --content content.json --out diagrams/chapter-01
+
+# 3. Validate
+node scripts/validate.mjs --dir diagrams/chapter-01
+```
+
+## 前置条件
+
+### 自动安装（推荐）
+
+运行安装脚本以自动安装并验证 mermaid-cli：
+
+```bash
+cd $SKILL_DIR  # Path to skill-mermaid-diagrams directory
+./scripts/install-deps.sh
+```
+
+该脚本将：
+- 检查 Node.js 版本（需 >= 18.0.0）
+- 安装或升级 mermaid-cli 至最新版本
+- 验证安装及版本兼容性
+- 如有需要提供故障排查指引
+
+### 手动安装
+
+或者，全局安装 Mermaid CLI：
+
+```bash
+npm install -g @mermaid-js/mermaid-cli
+```
+
+验证安装：
+
+```bash
+mmdc --version  # Should be >= 11.0.0
+```
+
+## 使用模式
+
+### 子代理工作流（主要模式）
+
+当用户请求生成图表时，派生一个子代理来处理完整的工作流：
+
+```
+Task: Generate 3 Mermaid diagrams for chapter 5
+
+Steps:
+1. Read $CONTENT_DIR/chapters/chapter-05.md
+2. Analyze content and select 3 appropriate diagram templates from: architecture, flowchart, sequence, concept-map, timeline, comparison
+3. For each selected template:
+   - Read template from $SKILL_DIR/assets/
+   - Extract placeholders ({{PLACEHOLDER_NAME}} format)
+   - Generate concise labels (max 8 words each) based on chapter content
+4. Create content.json with structure:
+   {
+     "chapter": "chapter-05.md",
+     "diagrams": [
+       {
+         "template": "architecture",
+         "placeholders": { "SYSTEM_NAME": "...", ... }
+       },
+       ...
+     ]
+   }
+5. Save to $CONTENT_DIR/diagrams/chapter-05/content.json
+6. Run: node $SKILL_DIR/scripts/generate.mjs --content content.json --out $CONTENT_DIR/diagrams/chapter-05
+7. Validate: node $SKILL_DIR/scripts/validate.mjs --dir $CONTENT_DIR/diagrams/chapter-05
+8. Report success with file count
+
+Note: Replace $SKILL_DIR and $CONTENT_DIR with actual paths:
+- SKILL_DIR: Path to skill-mermaid-diagrams directory
+- CONTENT_DIR: Path to your content/project directory
+```
+
+### 手动生成内容
+
+如果手动生成 content.json：
+
+```bash
+# 1. Create content.json (see assets/example-content.json)
+# 2. Render
+cd $SKILL_DIR  # Path to skill-mermaid-diagrams directory
+node scripts/generate.mjs \
+  --content /path/to/content.json \
+  --out /path/to/output
+
+# 3. Validate
+node scripts/validate.mjs --dir /path/to/output
+```
+
+**参数：**
+- `--content` / `-c`：内容 JSON 文件（必填）
+- `--out` / `-o`：输出目录（默认：`./diagrams`）
+
+### 验证所有已生成的图表
+
+```bash
+for dir in diagrams/chapter-*/; do
+  node scripts/validate.mjs --dir "$dir"
+done
+```
+
+## 可用模板
+
+该技能包含 12 个专业主题模板，配色方案一致：
+
+1. **architecture.mmd** - 系统架构、组件图、工具集成
+   - 适用于：系统组件、工具管线、代理交互
+   - **固定节点 ID**（空格安全）：内部使用 C1、C2、C3，仅标签可自定义
+   
+2. **flowchart.mmd** - 决策流程、流程、工作流、调试步骤
+   - 适用于：决策树、流程图、验证工作流
+   
+3. **sequence.mmd** - 参与者交互、消息传递、会话模式
+   - 适用于：API 调用序列、参与者通信、消息流
+   
+4. **concept-map.mmd** - 关键概念、心智模型、范式、关系
+   - 适用于：层次化概念、心智模型、知识图谱
+   - **改进版本**（基于 graph，而非 mindmap）：完全的颜色控制、可读的文本
+   
+5. **radial-concept.mmd** - 从中心向外辐射的分层概念   - 适用于：渐进式总结、抽象层、层次化模型
+   - 4 个颜色编码层级：绿色 → 橙色 → 蓝色 → 紫色
+   
+6. **timeline.mmd** - 时间推进、优化阶段、演进
+   - 适用于：项目阶段、演进时间线、分阶段流程
+   
+7. **comparison.mmd** - 权衡取舍、象限分析（2D 绘图）
+   - 适用于：成本 vs 性能、投入 vs 影响（X/Y 坐标绘图）
+   - **需要为各项提供 X/Y 坐标**
+   
+8. **comparison-table.mmd** - 并排特性比较
+   - 适用于：AI vs 脚本决策、选项比较、特性矩阵
+   - **当你需要简单的并排比较而非 2D 绘图时**，作为象限图的替代方案
+
+9. **gantt.mmd** - 项目时间线、任务排程   - 适用于：项目规划、里程碑跟踪、任务依赖
+   - 支持：多个分区、任务状态（done/active/crit）、日期范围
+
+10. **mindmap.mmd** - 有机的径向思维导图    - 适用于：头脑风暴、有机的思维结构、自由形式的概念映射
+    - **局限：** 自动分配颜色/文本（主题控制有限）
+    - **替代方案：** 使用 radial-concept.mmd 以获得更好的颜色控制
+
+11. **class-diagram.mmd** - UML 类图
+    - 适用于：对象模型、数据库模式、系统架构（OOP）
+    - 支持：属性、方法、关系（继承、组合、关联）
+
+12. **state-diagram.mmd** - 状态机、生命周期图
+    - 适用于：流程状态、对象生命周期、工作流阶段
+    - 支持：带标签的转换、状态上的注释、开始/结束标记
+
+### 模板占位符参考
+
+每个模板都需要特定的占位符。**必须提供所有占位符**以避免渲染错误。
+
+| 模板 | 占位符 | 复杂度 | 必填字段 |
+|----------|--------------|------------|-----------------|
+| architecture | 10 | 中 | SYSTEM_NAME, COMPONENT_1-3_LABEL, EXTERNAL_1-2_LABEL, FLOW_1-4 |
+| flowchart | 11 | 中 | START_LABEL, DECISION_1-2, ACTION_1-4, CHOICE_1-2_YES/NO, END_LABEL |
+| sequence | 8 | 中 | ACTOR_1-3, MESSAGE_1-5 |
+| concept-map | 15 | 高 | CENTRAL_CONCEPT, BRANCH_1-4, BRANCH_X_SUB_1-3 |
+| radial-concept | 13 | 中 | CENTRAL_CONCEPT, LEVEL_1-4_LABEL, LEVEL_X_NODE_1-3 |
+| timeline | 6 | 低 | EVENT_1-6, DATE_1-6 |
+| comparison | 18 | 高 | COMPARISON_TITLE, X/Y_AXIS_LOW/HIGH, QUADRANT_1-4_LABEL, ITEM_1-5 + X/Y coords |
+| comparison-table | 10 | 低 | OPTION_1-2_TITLE, OPTION_X_CRITERION_1-4 |
+| gantt | 14 | 高 | CHART_TITLE, SECTION_1-3_TITLE, TASK_X_Y (name/id/start/duration) |
+| mindmap | 13 | 中 | ROOT_CONCEPT, BRANCH_1-4, BRANCH_X_CHILD_1-3 |
+| class-diagram | 21 | 高 | CLASS_1-3_NAME, CLASS_X_ATTR_1-3, CLASS_X_METHOD_1-3, REL_1-3_TYPE/LABEL |
+| state-diagram | 18 | 中 | STATE_1-8, TRANSITION_1-7_LABEL, STATE_1/4/7_NOTE |
+
+**重要说明：**
+
+- **architecture.mmd**：内部使用固定节点 ID（C1、C2、C3、E1、E2）。仅 *_LABEL 占位符可自定义。**标签可以包含空格**（空格安全）。
+- **concept-map.mmd**：改进的基于 graph 的版本（替换了 mindmap）。更好的颜色控制和可读性。
+- **comparison.mmd**：QuadrantChart 需要 X/Y 坐标。对于简单的并排比较，请使用 **comparison-table.mmd**。
+- **gantt.mmd**：任务状态选项：`done`、`active`、`crit` 或留空。日期格式：YYYY-MM-DD。持续时间：Nd（天）或 YYYY-MM-DD。
+- **mindmap.mmd**：主题控制有限（自动颜色、自动文本）。要控制颜色/文本，请改用 **radial-concept.mmd**。
+- **class-diagram.mmd**：关系类型：`<|--`（继承）、`*--`（组合）、`o--`（聚合）、`-->`（关联）、`..>`（依赖）。
+- **state-diagram.mmd**：使用 `stateDiagram-v2` 语法。状态为简单标识符（无空格）。注释附加到状态 1、4 和 7。
+- **文本长度限制**：如果标签超过推荐长度（根据模板不同为 25-50 个字符），生成器会发出警告。
+
+**占位符命名约定：**
+- 组件标签：`COMPONENT_1_LABEL`、`COMPONENT_2_LABEL`
+- 分支层次：`BRANCH_1`、`BRANCH_1_SUB_1`、`BRANCH_1_SUB_2`
+- 基于层级：`LEVEL_1_LABEL`、`LEVEL_1_NODE_1`
+
+---
+
+## 变更日志与迁移说明
+
+### v2.0 (2026-02-15) - 根本原因修复
+
+**破坏性变更：**
+
+1. **architecture.mmd** - 修复了节点 ID 处理（空格安全）
+   - **之前：** 将占位符值用作节点 ID → 当标签包含空格时失败
+   - **之后：** 使用固定节点 ID（C1、C2、C3）→ 标签可包含任意字符
+   - **迁移：** 从 content.json 中移除 COMPONENT_1、COMPONENT_2、COMPONENT_3（仅需 *_LABEL 变体）
+
+2. **concept-map.mmd** - 用基于 graph 的版本替换了 mindmap
+   - **之前：** Mindmap 语法，自动颜色，紫底黑字文本（不可读）
+   - **之后：** Graph LR 语法，显式样式，深色背景上的白色文本
+   - **结果：** 对比度提升 +100%（紫色节点上从 2.6:1 → 5.2:1）
+**新特性：**
+
+- **radial-concept.mmd** - 带 4 个颜色编码层级的渐进式总结图
+- **comparison-table.mmd** - 并排特性比较（象限图的替代方案）
+- **验证** - 生成器现在会对文本长度、未解析的占位符、特殊字符发出警告
+
+**所有变更都针对根本原因**（模板设计缺陷、缺失验证），而非表面症状。
+
+---
+
+## 配色方案（所有模板一致）
+
+- **主蓝色：** `#4A90E2` - 主要组件、操作
+- **辅助紫色：** `#7B68EE` - 辅助元素
+- **第三绿色：** `#90EE90` - 外部参与者、成功状态
+- **警告黄色：** `#FFD700` - 决策、注意事项
+- **错误红色：** `#FF6B6B` - 失败、关键路径
+
+## 输出结构
+
+生成后，每个章节目录包含：
+
+```
+diagrams/chapter-01/
+├── diagram-01-architecture.mmd   # Mermaid source
+├── diagram-01-architecture.svg   # Vector output
+├── diagram-01-architecture.png   # Raster output (1200px wide)
+├── diagram-02-flowchart.mmd
+├── diagram-02-flowchart.svg
+├── diagram-02-flowchart.png
+├── diagram-03-concept-map.mmd
+├── diagram-03-concept-map.svg
+├── diagram-03-concept-map.png
+└── summary.json                   # Generation metadata
+```
+
+## 错误处理
+
+生成器包含健壮的错误处理：
+
+- **模板选择失败：** 按顺序回退到前 N 个模板
+- **内容生成失败：** 跳过该图表，继续处理下一个
+- **渲染失败：** 报告错误，保存 .mmd 源文件以供手动调试
+- **缺少 mmdc CLI：** 提前退出并给出安装说明
+
+## 质量验证
+
+验证器会检查每个图表是否：
+
+1. ✅ 文件可读且为有效的 UTF-8
+2. ✅ 存在主题配置
+3. ✅ 没有未解析的占位符（{{PLACEHOLDER}}）
+4. ✅ SVG 文件已渲染
+5. ✅ PNG 文件已渲染
+6. ✅ 语法有效（可无错误地重新渲染）
+
+**验证工作流：**
+
+```bash
+# Generate diagrams
+node scripts/generate.mjs --content content.json --out diagrams/chapter-01
+
+# Validate output
+node scripts/validate.mjs --dir diagrams/chapter-01
+
+# Fix any failures and re-run
+```
+
+## 成本分析
+
+**每章（3 个图表）：**
+- 子代理 LLM 用量：
+  - 章节阅读：约 3000 token 输入
+  - 模板选择：约 500 token 输出
+  - 内容生成（3 个图表）：约 1500 token 输出
+  - 合计：约 5000 token（约 $0.002）
+- 渲染：免费（本地 mmdc）
+
+**规模化时（例如 14 章 × 3 个图表 = 42 个图表）：**
+- 14 × $0.002 = **总计约 $0.03**
+
+**与 AI 图像生成（42 张图像）相比：**
+- Mermaid 图：约 $0.03
+- GLM 图像：约 $0.63
+- DALL-E 图像：约 $2.52
+- **节省：相比 AI 图像生成节省 95-99%**
+
+## 自定义
+
+### 修改配色方案
+
+编辑任意模板文件（`assets/*.mmd`）中的主题变量：
+
+```mermaid
+%%{init: {'theme':'base', 'themeVariables': {
+  'primaryColor':'#NEW_COLOR',
+  'secondaryColor':'#NEW_COLOR',
+  ...
+}}}%%
+```
+
+### 添加新模板
+
+1. 创建带主题和占位符的 `assets/new-template.mmd`
+2. 在 `scripts/generate.mjs` 的 `TEMPLATES` 对象中添加条目：
+
+```javascript
+const TEMPLATES = {
+  ...
+  "new-template": "Description of when to use this template",
+};
+```
+
+3. 用内容进行测试：
+
+```bash
+node scripts/generate.mjs --content test-content.json --out test-output
+```
+
+## 故障排查
+
+**"mmdc not found"**
+- 安装：`npm install -g @mermaid-js/mermaid-cli`
+- 验证：`which mmdc`
+
+**"Template not found"**
+- 检查 content.json 中的模板名称是否与 assets/ 中的文件匹配（区分大小写）
+- 可用模板：architecture, flowchart, sequence, concept-map, radial-concept, timeline, comparison, comparison-table, gantt, mindmap, class-diagram, state-diagram
+
+**"Rendering failed"**
+- 检查 .mmd 文件是否有语法错误
+- 手动测试：`mmdc -i diagram.mmd -o test.svg`
+- 用以下命令验证：`node scripts/validate.mjs --dir output_dir`
+
+**输出中存在未解析的占位符（{{PLACEHOLDER}}）**
+- 子代理未生成所有必需的占位符值
+- 检查模板文件以查看必需的占位符
+- 手动将缺失的值添加到 content.json 并重新运行 generate.mjs
+
+**子代理失败**
+- 检查章节文件路径是否正确
+- 验证子代理是否可访问技能路径
+- 确保 mmdc 已全局安装（子代理也需要它）
+
+## 示例
+
+### 生成的架构图
+
+```mermaid
+%%{init: {'theme':'base', ...}}%%
+graph TB
+    subgraph "Agent System"
+        Gateway[Gateway Process]
+        Session[Session Manager]
+        Tools[Tool Registry]
+    end
+
+    User((User))
+    Provider((LLM Provider))
+
+    User -->|Request| Gateway
+    Gateway -->|Route| Session
+    Session -->|Select Tool| Tools
+    Tools -->|Execute| Provider
+```
+
+**输出：** 干净、一致、专业的图表，所有章节风格统一。
+
+## 最佳实践
+
+1. **数量一致：** 所有章节使用相同的 `--max` 值（例如 3）
+2. **提交前审查：** 推送前对所有输出运行验证器
+3. **版本控制：** 同时提交 .mmd 源文件和 .svg/.png 渲染结果
+4. **迭代模板：** 如果图表看起来不对，调整模板后重新生成
+5. **手动微调：** 直接编辑 .mmd 文件进行微调，然后用 `mmdc` 重新渲染
+
+## 测试
+
+### 安装测试
+```bash
+./scripts/install-deps.sh
+```
+
+验证 mermaid-cli 已安装并满足版本要求。
+
+### 功能测试
+
+1. 创建测试内容：`assets/example-content.json`（已包含）
+2. 生成图表：`node scripts/generate.mjs --content assets/example-content.json --out test-output`
+3. 验证输出：`node scripts/validate.mjs --dir test-output`
+4. 验证所有检查通过
+
+## 参考资料
+
+### 本地文档
+
+- **Mermaid 语法指南：** `references/mermaid-syntax.md` - 图表语法、主题与常见模式的快速参考
+- **示例内容：** `assets/example-content.json` - 真实世界的内容结构示例
+
+### 外部资源
+
+- **Mermaid 文档：** https://mermaid.js.org/
+- **语法参考：** https://mermaid.js.org/intro/syntax-reference.html
+- **主题指南：** https://mermaid.js.org/config/theming.html
+- **CLI 文档：** https://github.com/mermaid-js/mermaid-cli
+- **在线编辑器：** https://mermaid.live/ (interactive testing)

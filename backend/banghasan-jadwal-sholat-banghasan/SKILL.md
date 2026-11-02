@@ -69,3 +69,71 @@ curl -s "https://api.myquran.com/v3/sholat/jadwal/<ID>/2026-02?tz=Asia/Jakarta"
 # harian
 curl -s "https://api.myquran.com/v3/sholat/jadwal/<ID>/2026-02-03?tz=Asia/Jakarta"
 ```
+
+---
+
+## 中文说明
+
+# Jadwal Sholat (api.myquran.com)
+
+API base：`https://api.myquran.com/v3`
+
+脚本辅助工具（推荐）：`scripts/myquran_sholat.py`
+
+## 快速上手
+
+查找地点（县/市）：
+
+```bash
+python3 scripts/myquran_sholat.py cari "tangerang"
+```
+
+根据关键词查询某地点今天（Asia/Jakarta）的祈祷时间表：
+
+```bash
+python3 scripts/myquran_sholat.py hari-ini "kota tangerang"
+```
+
+查询特定日期的祈祷时间表（格式 `YYYY-MM-DD`）：
+
+```bash
+python3 scripts/myquran_sholat.py tanggal "kota tangerang" 2026-02-03
+```
+
+查询 1 个月的祈祷时间表（格式 `YYYY-MM`）：
+
+```bash
+python3 scripts/myquran_sholat.py bulan "kota tangerang" 2026-02
+```
+
+## 关于地点选择的说明
+
+搜索端点会返回多个候选项。脚本将：
+- 在可能的情况下，尝试与 `lokasi` 列进行精确匹配（不区分大小写）
+- 如果不能，则使用第一个结果
+
+如果结果不够准确，请使用更具体的关键词（例如 `KOTA TANGERANG` 而非 `TANGERANG`），或者获取地点的 `id` 然后调用 `id` 模式。
+
+## 通过 curl 直接调用（不使用脚本）
+
+查找县/市：
+
+```bash
+curl -s "https://api.myquran.com/v3/sholat/kabkota/cari/tangerang"
+```
+
+获取今天的时间表：
+
+```bash
+curl -s "https://api.myquran.com/v3/sholat/jadwal/<ID>/today?tz=Asia/Jakarta"
+```
+
+获取某时段（每月/每日）的时间表：
+
+```bash
+# bulanan
+curl -s "https://api.myquran.com/v3/sholat/jadwal/<ID>/2026-02?tz=Asia/Jakarta"
+
+# harian
+curl -s "https://api.myquran.com/v3/sholat/jadwal/<ID>/2026-02-03?tz=Asia/Jakarta"
+```

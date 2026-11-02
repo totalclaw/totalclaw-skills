@@ -104,3 +104,112 @@ python .../generate.py --structured-prompt '{"subjects":[{"description":"fluffy 
 
 
 For cron alternative (less optimal): `cron add` one-shot `at=now+10s` payload.systemEvent="Check img job {prompt_id}" but spawn > cron for this.
+
+---
+
+## 中文说明
+
+# ComfyUI ImageGen
+
+## 变更日志
+- **[2026-02-11 20:42 EST]**：**v1.5.0**（已发布）- 独立 `--structured-prompt` 修复（无需位置参数）；工作流更新为 1920x1080 16:9；通过实时测试达到生产可用状态（JSON 直接作为正向提示、异步子代理交付）。
+- **[2026-02-11 10:10 EST]**：**v1.4.0** - 重构提示流程：代理将人类提示转换为结构化 JSON 字符串；脚本将 JSON 直接作为 ComfyUI 正向提示发送（无散文转换）。新增图像内文字引号规则。
+
+## 变更日志
+- **[2026-02-11 10:10 EST]**：**v1.4.0** - 重构提示流程：代理将人类提示转换为结构化 JSON 字符串；脚本将 JSON 直接作为 ComfyUI 正向提示发送（无散文转换）。新增图像内文字引号规则。
+- **[2026-02-11 09:52 EST]**：**v1.3.0** - 脚本现在直接接受 `--structured-prompt` JSON（内部自动生成散文）。移除了代理端的散文步骤。更新了用法/示例。
+- **[2026-02-11 09:20 EST]**：**v1.2.0** - 新增结构化提示解析：将人类请求转换为可选的 JSON 模式字段，自动生成优化后的 Flux.2 散文提示。更新了描述。
+- **[2026-02-11 00:15 EST]**：**v1.1.0** - 新增 `--submit-only`（快速返回 prompt_id）+ `--watch prompt_id` 模式。SKILL.md 记录异步流程：提交 → `sessions_spawn` 监听子代理（每 5 秒轮询一次，自动将图像发送到 Telegram，相比主代理阻塞节省约 10 倍令牌）。
+- **[2026-02-11 04:05 EST]**：**v1.0.3** - 新增 Flux.2 [klein] 9B 提示最佳实践章节，附 Black Forest Labs 和 fal.ai 的指南。
+- **[2026-02-10 23:05]**：**v1.0.2** - 工作流 v3："Image Save with Prompt/Info (WLSH)"（节点 85）以改进元数据嵌入。脚本更新为轮询节点 85。
+- **[2026-02-10 23:00]**：新增明确指令，在生成后**始终通过 `message` 工具将生成的图像发送**给用户。
+- **[2026-02-10]**：更新为新工作流：通过 "Image Save with Prompt File (WLSH)" 输出带嵌入提示/元数据的 JPG。模型更改为 `darkBeastFeb0826Latest_dbkBlitzV15.safetensors`。脚本现在轮询节点 84。
+
+## 用法
+
+1. **代理将人类请求转换**为强制性结构化 JSON 模式 → 紧凑字符串。
+2. 验证 ComfyUI 是否运行在 `localhost:8188` 上。
+3. **异步模式（推荐）**：
+   ```
+   1. exec python skills/comfyui-imagegen/scripts/generate.py --structured-prompt '{"subjects":[{"description":"fluffy tabby cat","position":"center","action":"sitting relaxed"}],"scene":"cozy room interior","lighting":"warm golden sunset rays","mood":"serene and peaceful","camera":{"angle":"low angle"}}' --submit-only → parse prompt_id
+   2. sessions_spawn task="Set-Location 'C:\\Users\\hal\\.openclaw\\workspace'; python skills/comfyui-imagegen/scripts/generate.py --watch '{prompt_id}' --output ./gen-{prompt_id}.jpg; message action=send channel=telegram target=595846104 media=./gen-{prompt_id}.jpg; Remove-Item ./gen-{prompt_id}.jpg" label="img-{prompt_id}" cleanup=delete runTimeoutSeconds=180
+   ```
+   - 监听器**每 5 秒**轮询一次 `/history/{prompt_id}`（最优：延迟 <5 秒，60 秒任务最多约 12 次轮询，令牌隔离）。
+   - 完成时自动将 JPG 发送到此聊天（子代理回传通知）。
+   - 通过 spawn 的 runTimeoutSeconds=120 隐式设置超时。
+
+4. **同步模式**（阻塞代理）：
+   ```
+   exec python skills/comfyui-imagegen/scripts/generate.py --structured-prompt '{"scene":"your scene"}' [--seed N] [--steps 10] [--output ./my.jpg] [--host localhost:8188]
+   message action=send channel=telegram media=./my.jpg
+   ```
+
+5. 自定义：
+   | 参数 | 默认值 | 说明 |
+   |-----|---------|-------|
+   | `--seed` | random | 复现 |
+   | `--steps` | 5 | 20-50 高质量 |
+   | `--host` | localhost:8188 | 远程 |
+   | `--output` | gen-{seed/pid}.jpg | 完整路径 |
+
+## 结构化提示模式（强制格式）
+
+**代理步骤 1**：将人类自然语言请求转换为此**精确的 JSON 结构**（所有字段均可选；仅填充相关字段；subjects 数组支持多个）。
+
+**规则**：对于图像中的文字（标志、徽标），在 description/action 字段内用双引号括起来，例如 `"sign reading \"STOP\""` 或 `"logo with text \"OpenClaw\""`
+
+```json
+{
+  "scene": "overall scene description",
+  "subjects": [
+    {
+      "description": "detailed subject description",
+      "position": "where in frame",
+      "action": "what they're doing"
+    }
+  ],
+  "style": "artistic style",
+  "color_palette": ["#FF0000", "#00AACC"],
+  "lighting": "lighting description",
+  "mood": "emotional tone",
+  "background": "background details",
+  "composition": "framing and layout",
+  "camera": {
+    "angle": "camera angle",
+    "lens": "lens type",
+    "depth_of_field": "focus behavior"
+  }
+}
+```
+
+**代理步骤 2**：将 JSON 字符串化（紧凑、单行以便 shell 转义），传给脚本的 `--structured-prompt`（直接作为 ComfyUI 正向提示发送）。
+
+示例：
+
+**用户**："A cat sitting on a windowsill at sunset"
+
+**结构化 JSON 字符串**（用于 `--structured-prompt`）：
+```bash
+'{"subjects":[{"description":"fluffy tabby cat","position":"center","action":"sitting relaxed"}],"scene":"cozy room interior","lighting":"warm golden sunset rays","mood":"serene and peaceful","camera":{"angle":"low angle"}}'
+```
+
+
+## 工作流细节
+- 轮询节点 **85**（"Image Save with Prompt/Info (WLSH)"）。
+- 模型：`darkBeastFeb0826Latest_dbkBlitzV15.safetensors`
+- 模板：`workflows/flux2.json`
+
+## 提示最佳实践（Flux.2 [klein] 9B）
+- 使用散文，而非关键词。主体 → 场景 → 光照 → 氛围。
+- 例如："A serene mountain lake at dawn, mist rising, golden light piercing peaks, photorealistic."
+- 来源：[BFL](https://docs.bfl.ml/guides/prompting_guide_flux2_klein)、[fal.ai](https://fal.ai/learn/devs/flux-2-klein-prompt-guide)
+
+## 示例
+```bash
+# Async test (structured JSON string → direct positive prompt)
+python .../generate.py --structured-prompt '{"subjects":[{"description":"fluffy tabby cat","position":"center","action":"sitting relaxed"}],"scene":"cozy room interior","lighting":"warm golden sunset rays","mood":"serene and peaceful","camera":{"angle":"low angle"}}' --submit-only --steps 10
+# → prompt_id=abc123; spawn watcher sub-agent
+```
+
+
+cron 替代方案（次优）：`cron add` 一次性 `at=now+10s` payload.systemEvent="Check img job {prompt_id}"，但对于此场景 spawn 优于 cron。

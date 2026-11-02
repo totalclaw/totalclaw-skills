@@ -54,3 +54,51 @@ python3 search.py "OpenClaw API" --category it
 
 ---
 *Built for the CEO Pack by Upsurge.ae*
+
+---
+
+## 中文说明
+
+# ![Upsurge](logo.jpg) 
+# SearXNG Search engine For OpenClaw by Upsurge.ae
+
+### 夺回你的数据。零成本、零泄漏的企业级搜索。
+
+**问题所在：** 标准 AI 搜索（Brave/Google）会把你的专有查询变成训练数据，供竞争对手的产品使用。每一次搜索都是一笔经常性成本，也是一次潜在的商业机密泄露。
+
+**痛点加剧：** 对于企业级 AI 采用而言，这是不可接受的。如果你的搜索引擎是个会为每次发现向你计费的"筛子"，你就无法构建一个私密的"作战室"。
+
+**解决方案：** 一个完全运行在你 Docker 网络内的高速**私人情报雷达**。Upsurge SearXNG 让你的代理拥有横跨 70 多个引擎的"眼睛"，且没有 API 税负或隐私风险。
+
+## ✨ 功能特性
+*   **为代理优化的 Markdown：** 专为代理摄取设计的高保真格式。与原始片段相比，可减少幻觉并将数据提取速度提高 2 倍。
+*   **时间情报：** 原生支持 `day`、`month` 和 `year` 过滤器。强制你的代理聚焦于实时市场动向，而非陈旧数据。
+*   **$0 搜索成本：** 无限的全球查询，没有每月 API 账单或令牌计量。
+*   **零泄漏隐私：** 你的战略查询保留在本地 Docker 网络上；对第三方广告网络和 AI 训练者不可见。
+*   **聚合结果：** 跨 Google、Bing、DuckDuckGo 和 Wikipedia 的一站式发现。
+
+## 🎯 使用场景
+*   **市场情报：** 当你需要在不惊动竞争对手的情况下监控其动向时。
+*   **技术研究：** 使用 `it` 类别搜索文档和 GitHub 仓库。
+*   **实时简报：** 使用 `day` 过滤器为 CEO Pack 生成晨间报告。
+*   **数据主权：** 当企业合规规定禁止与公共搜索 API 共享内部项目名称时。
+
+## 🛠 前置条件
+*   SearXNG 运行在 `http://localhost:8080`（Docker）。
+*   主机上已安装 Python 3。
+
+## 🚀 使用方法
+
+```bash
+# Broad Market Search
+python3 search.py "AI adoption trends"
+
+# Real-time News (Last 24 Hours)
+python3 search.py "Market news" --time day --category news
+
+# Technical Deep Dive
+python3 search.py "OpenClaw API" --category it
+```
+
+---
+*Built for the CEO Pack by Upsurge.ae*

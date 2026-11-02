@@ -243,3 +243,245 @@ Issues and pull requests welcome at the GitHub repository.
 ---
 
 **Disclaimer**: This is an unofficial skill. Not affiliated with Deciso B.V. or the OPNsense project.
+
+---
+
+## 中文说明
+
+# OPNsense Admin
+
+> ⚠️ **免责声明**
+>
+> 此工具授予对你的防火墙和网络的**高权限**访问。
+> 它可以修改防火墙规则、阻止流量并重启关键服务。
+>
+> **使用此技能即表示你声明：**
+> - 你是一名负责任的成年人
+> - 你已获得管理此防火墙的授权
+> - 你理解一个错误可能导致你的网络无法运行
+> - 你将以合乎道德和合法的方式使用此工具
+>
+> **作者不对**因使用此技能造成的配置错误、访问锁定或损害**承担责任**。
+
+通过 API 和 SSH 完整管理 OPNsense 防火墙。自动化备份、监控安全、管理服务并排除网络问题。
+
+## 功能特性
+
+- 🔥 **防火墙管理** - 规则、NAT、别名和诊断
+- 🛡️ **IDS/IPS（Suricata）** - 监控和管理入侵检测/防御
+- 🌐 **DNS（Unbound）** - DNS 解析器、屏蔽列表、转发、DNS over TLS
+- 📊 **监控** - 服务状态、流量分析、系统健康
+- 💾 **自动备份** - 带保留策略的定时配置备份
+- 🔧 **服务控制** - 通过 SSH 启动/停止/重启服务
+- 🔌 **API 集成** - 用于自动化的 RESTful API 封装
+
+## 安装
+
+### 前置条件
+
+- OPNsense 26.1 或更高版本
+- 具有适当权限的 API 密钥
+- SSH 访问（可选，用于服务管理）
+
+### 快速设置
+
+1. 在 OPNsense 中生成 API 凭据：
+   ```
+   System → Access → Users → API
+   ```
+
+2. 配置凭据（选择一种方式）：
+
+   **方式 A：环境变量**
+   ```bash
+   export OPNSENSE_HOST="192.168.1.1"
+   export OPNSENSE_KEY="your_api_key"
+   export OPNSENSE_SECRET="your_api_secret"
+   ```
+
+   **方式 B：凭据文件**（推荐）
+   ```bash
+   mkdir -p ~/.opnsense
+   cat > ~/.opnsense/credentials << EOF
+   OPNSENSE_HOST=192.168.1.1
+   OPNSENSE_PORT=443
+   OPNSENSE_KEY=your_api_key
+   OPNSENSE_SECRET=your_api_secret
+   EOF
+   chmod 600 ~/.opnsense/credentials
+   ```
+
+## 用法
+
+### API 辅助脚本
+
+```bash
+# Check system status
+./scripts/opnsense-api.sh status
+
+# Get firmware information
+./scripts/opnsense-api.sh firmware-status
+
+# Check Suricata status
+./scripts/opnsense-api.sh suricata-status
+
+# Custom API request
+./scripts/opnsense-api.sh get /api/core/system/status
+./scripts/opnsense-api.sh post /api/core/firmware/update '{"upgrade":true}'
+```
+
+### 配置备份
+
+```bash
+# Full backup (with RRD data)
+./scripts/backup-config.sh
+
+# Config-only backup (smaller)
+./scripts/backup-config.sh --config-only
+
+# Custom directory and retention
+./scripts/backup-config.sh --dir /mnt/backups --keep 90
+```
+
+### 服务控制
+
+```bash
+# Restart DNS resolver
+./scripts/service-control.sh unbound restart
+
+# Check Suricata status
+./scripts/service-control.sh suricata status
+
+# Reload DHCP configuration
+./scripts/service-control.sh dhcpd reload
+
+# Check all services
+./scripts/service-control.sh all status
+```
+
+## 配置参考
+
+### 环境变量
+
+| 变量 | 默认值 | 说明 |
+|----------|---------|-------------|
+| `OPNSENSE_HOST` | `192.168.1.1` | OPNsense IP 或主机名 |
+| `OPNSENSE_PORT` | `443` | HTTPS 端口 |
+| `OPNSENSE_KEY` | - | API 密钥 |
+| `OPNSENSE_SECRET` | - | API 密钥（secret） |
+| `SSH_PORT` | `22` | 用于服务控制的 SSH 端口 |
+| `BACKUP_DIR` | `./backups` | 默认备份目录 |
+| `KEEP_DAYS` | `30` | 备份保留周期 |
+
+### 常用 API 端点
+
+| 端点 | 方法 | 用途 |
+|----------|--------|---------|
+| `/api/core/system/status` | GET | 系统健康 |
+| `/api/core/firmware/status` | GET | 固件信息 |
+| `/api/ids/service/status` | GET | Suricata 状态 |
+| `/api/unbound/diagnostics/stats` | GET | DNS 统计 |
+| `/api/diagnostics/interface/getInterfaceConfig` | GET | 接口配置 |
+| `/api/diagnostics/firewall/pfstatists` | GET | 防火墙统计 |
+| `/api/core/backup/backup` | GET | 下载备份 |
+
+## 安全最佳实践
+
+1. **SSL 证书验证** - 默认启用。仅在内部网络中用于开发或自签名证书时才使用 `--insecure` 或 `OPNSENSE_INSECURE=true`
+2. **限制 API 权限** - 创建仅具备所需最小权限的专用 API 用户
+3. **安全存储凭据** - 使用文件权限（600）和环境变量
+4. **变更前备份** - 在进行更改前始终备份配置
+5. **先测试 IDS 规则** - 在启用 IPS 阻断之前先以 IDS 模式运行 Suricata
+
+### SSL/TLS 配置
+
+默认情况下，所有 API 调用都会验证 SSL 证书。对于具有有效证书的生产部署，无需更改。
+
+对于开发或自签名证书：
+```bash
+# Option 1: Command line flag
+./scripts/opnsense-api.sh --insecure status
+
+# Option 2: Environment variable
+export OPNSENSE_INSECURE=true
+./scripts/opnsense-api.sh status
+```
+
+## 关键概念
+
+### 防火墙规则
+
+- **有状态过滤** - 默认启用连接跟踪
+- **处理顺序**：Floating → Interface Groups → Interface Rules
+- **动作**：Pass（放行）、Block（静默丢弃）、Reject（丢弃并通知）
+- **NAT**：在过滤规则**之前**处理
+
+### Suricata IDS/IPS
+
+- **IDS 模式**：仅检测（告警，不阻断）
+- **IPS 模式**：检测 + 阻断（需要内联部署）
+- **最佳实践**：在 LAN 接口上监控以查看真实的客户端 IP
+- **规则**：Emerging Threats、Abuse.ch 订阅源、应用检测
+
+### Unbound DNS
+
+- **递归解析器** - 默认直接查询根服务器
+- **DNSSEC 验证** - 默认启用以保障安全
+- **屏蔽列表** - 通过插件实现基于 DNS 的广告/跟踪器屏蔽
+- **DNS over TLS** - 加密的上游查询
+
+## 故障排查
+
+### API 连接问题
+
+```bash
+# Test connectivity
+curl -k -u "key:secret" https://opnsense/api/core/system/status
+
+# Check API is enabled in OPNsense
+# System → Access → Settings → Enable API
+```
+
+### SSH 连接问题
+
+```bash
+# Test SSH connectivity
+ssh -p 22 root@opnsense "echo OK"
+
+# Check SSH is enabled
+# System → Administration → Secure Shell
+```
+
+### 权限被拒绝
+
+- 确认 API 密钥具有所需权限
+- 检查用户是否属于相应的组
+- 确保已在 System → Access → Settings 中启用 API
+
+## 版本兼容性
+
+| OPNsense 版本 | 技能版本 | 状态 |
+|------------------|---------------|--------|
+| 26.1+ | 1.x | ✅ 支持 |
+| 25.x | 1.x | ⚠️ 可能可用 |
+| 24.x | 1.x | ❌ 未测试 |
+
+## 参考文档
+
+- [API Guide](references/api-guide.md) - 完整的 API 身份验证指南
+- [Firewall Rules](references/firewall-rules.md) - 规则结构与示例
+- [Suricata IPS](references/suricata-ips.md) - IDS/IPS 配置
+- [Unbound DNS](references/unbound-dns.md) - DNS 解析器设置
+- [Quick Reference](references/quick-ref.md) - 命令与文件位置
+
+## 许可证
+
+MIT - 详见 LICENSE 文件。
+
+## 贡献
+
+欢迎在 GitHub 存储库提交 issue 和 pull request。
+
+---
+
+**免责声明**：这是一个非官方技能。与 Deciso B.V. 或 OPNsense 项目无关联。

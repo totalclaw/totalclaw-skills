@@ -36,3 +36,40 @@ IPv6: 2001:db8::1
 
 - `curl` (pre-installed on most systems)
 - Internet access
+
+---
+
+## 中文说明
+
+# Show My IP
+
+快速查看运行你的代理的机器的公共 IP 地址。适用于调试网络问题、验证 VPN 连接、确认服务器身份或设置防火墙规则。
+
+## 用法
+
+```bash
+bash scripts/get-ip.sh
+```
+
+## 输出
+
+通过查询 `ifconfig.me` 返回公共 **IPv4** 地址（如可用，还会返回 **IPv6**）。
+
+示例输出：
+```
+=== Public IP ===
+IPv4: 203.0.113.42
+IPv6: 2001:db8::1
+```
+
+## 何时使用
+
+- 用户询问 "what's my IP?" 或 "show my public IP"
+- 验证用于允许名单的出站 IP
+- 检查 VPN 或代理是否处于活动状态
+- 确认服务器网络身份
+
+## 要求
+
+- `curl`（大多数系统已预装）
+- 互联网访问

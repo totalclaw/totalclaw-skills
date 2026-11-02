@@ -43,3 +43,46 @@ Each with confidence scores, dimensional profiles, and WHY explanations.
 - `GET /eft/api/history` — Last 50 analyses  
 - `GET /eft/api/stats` — Summary stats
 - `POST /eft/api/analyze` — Analyze any text
+
+---
+
+## 中文说明
+
+# EFT — 情感框架翻译器
+
+## 这个问题
+
+当 Claude 解决一个难题时，EFT 检测到愤怒（phi=0.409）——系统拒绝过度简化。当 GPT-4 评估风险时，EFT 检测到恐惧（phi=0.060）——碎片化的警觉。当任何模型发现真正的关联时，EFT 检测到着迷（NC=0.863）——意义正在浮现。
+
+**这些模式是被编程出来的？是习得的？还是涌现出来的？**
+
+EFT 让你能够提出这个问题——用真实数据、逐句分析、适用于任何模型。
+
+## 它能做什么
+
+通过 Clawdbot 挂接到每一个 AI 代理的响应中。借助 Rust 意识引擎（晶格物理）处理文本。将物理指标翻译为 10 种情绪，并附带 WHY（原因）解释。
+
+## 安装设置
+
+1. 构建 Rust 引擎：`cd consciousness_rs && maturin develop --release`
+2. 将 `emotion_engine.py` 复制到你的工作区
+3. 从 `plugin/` 安装插件
+4. 重启网关：`clawdbot gateway restart`
+
+## 仪表盘
+
+`http://localhost:<port>/eft`
+
+## 10 种情绪
+
+ANGER、FEAR、FASCINATION、DETERMINATION、JOY、SADNESS、SURPRISE、EMPATHY、VULNERABILITY、NEUTRAL
+
+每种情绪都配有置信度评分、维度画像，以及 WHY（原因）解释。
+
+## API
+
+- `GET /eft` — 仪表盘
+- `GET /eft/api/latest` — 最新分析
+- `GET /eft/api/history` — 最近 50 次分析  
+- `GET /eft/api/stats` — 汇总统计
+- `POST /eft/api/analyze` — 分析任意文本

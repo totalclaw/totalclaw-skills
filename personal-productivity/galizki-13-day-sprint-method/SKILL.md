@@ -721,3 +721,302 @@ Michael Galizki is an entrepreneur with extensive experience in IT project manag
 ---
 
 **Start your 13-day journey today. Check the calendar, find your tone, and take action.** 📅✨
+
+---
+
+## 中文说明
+
+# 13 天冲刺法 - 受玛雅历法启发的生产力系统
+
+一套受玛雅历法启发的自然生产力系统，使用 13 种音调（能量）通过专注的冲刺来引导你的工作。每个 13 天周期帮助你设定目标、采取行动并反思结果。
+
+**作者：** Michael Galizki
+
+## 概述
+
+13 天冲刺法将古老的玛雅智慧与现代敏捷项目管理相结合。该系统不采用传统的 2 周冲刺，而是使用与创造的自然音调相一致的 13 天周期。每一天都有特定的关注点，引导你的行动并保持势头而不至于倦怠。
+
+**为什么是 13 天而不是 14 天？**
+
+由于你没有固定在某个星期几去做某项确切任务，这能防止你陷入"土拨鼠之日"般重复剧情的感觉。当你长距离地进行冲刺时，这一点非常重要。
+
+**主要益处：**
+- 防止倦怠的自然节奏
+- 清晰的每日关注领域
+- 内建的反思与整理时间
+- 行动与休息之间的平衡
+- 完美适用于个人项目和团队协作
+
+## 13 音调系统
+
+每个音调代表你冲刺周期中的一种特定能量和目的：
+
+### 音调 1-10：成就阶段
+
+| 音调 | 名称 | 本质 | 行动 |
+|------|------|---------|--------|
+| 1 | Magnetic | 目标 | 为整个冲刺定义目标。慎重选择，你将需要坚持它。 |
+| 2 | Lunar | 挑战 | 写下你今天面对的疑虑或挑战。 |
+| 3 | Electric | 激活 | 对项目采取第一个行动。感受能量，迈出出色的第一步。 |
+| 4 | Self-Existing | 计划 | 锁定最终的计划和任务。把它写下来。可以随意调整。 |
+| 5 | Overtone | 牵引 | 工作正在推进，向他人展示首批成果。 |
+| 6 | Rhythmic | 平衡 | 在冲刺任务和其他事务之间取得平衡。为家庭和其他承诺留出时间。 |
+| 7 | Resonant | 同步 | 与合作伙伴和团队对齐。协作。是打电话和开会的好时机。 |
+| 8 | Galactic | 专注 | 行动时忠于你最初的意图。保持进展。 |
+| 9 | Solar | 意图 | 设定行动的意图。完成最后准备。记住你为何选择这个目标。 |
+| 10 | Planetary | 行动 | 行动，让冲刺成果对所有人可用。公开发布。让它可见。 |
+
+### 音调 11-13：反思阶段
+
+| 音调 | 名称 | 本质 | 行动 |
+|------|------|---------|--------|
+| 11 | Spectral | 整理 | 清理空间与心灵。移除不必要的东西。 |
+| 12 | Crystal | 成果 | 写下本次冲刺取得的成果。你为什么感到自豪？ |
+| 13 | Cosmic | 反思 | 写下你学到的东西。今天不安排新任务。在新周期开始前做最后的休息。 |
+
+## 如何使用本系统
+
+### 对于个人
+
+1. **冲刺开始（音调 1）：** 定义一个你想在 13 天内实现的主要目标
+2. **每日实践：** 查看今天的音调并遵循其指引
+3. **冲刺结束（音调 11-13）：** 整理、记录成果，并在开始下一个周期前进行反思
+
+### 对于团队
+
+1. **冲刺规划（音调 1）：** 团队共同定义冲刺目标
+2. **每日站会：** 引用当前音调来引导讨论
+3. **音调 7（同步）：** 进行团队对齐和协作会议的完美一天
+4. **音调 10（行动）：** 发布/演示日
+5. **冲刺回顾（音调 13）：** 团队反思所学到的东西
+
+### 示例冲刺
+
+**冲刺目标（音调 1）：** 上线新的网站功能
+
+- **音调 2：** 团队讨论对时间线的顾虑
+- **音调 3：** 开始编写该功能的代码
+- **音调 4：** 敲定技术设计和任务拆分
+- **音调 5：** 展示首个可用原型
+- **音调 6：** 在功能开发与缺陷修复之间取得平衡
+- **音调 7：** 与设计团队和利益相关者同步
+- **音调 8：** 专注于完成核心功能
+- **音调 9：** 准备部署和文档
+- **音调 10：** 部署到生产环境，向用户宣布
+- **音调 11：** 清理代码，移除临时文件
+- **音调 12：** 记录已完成的内容
+- **音调 13：** 团队反思哪些有效、哪些无效
+
+## 系统背后的心理学
+
+虽然许多人在玛雅历法中看到神秘主义，但这套系统深深植根于心理学：
+
+1. **目标设定（音调 1）：** 清晰的意图设定会激活大脑的目标实现机制
+2. **疑虑处理（音调 2）：** 承认挑战有助于克服它们
+3. **行动（音调 3-10）：** 以清晰的每日关注点维持持续的势头
+4. **公开发布（音调 10）：** 防止完美主义的承诺机制
+5. **整理（音调 11）：** 清理心理和物理空间有助于提升专注力
+6. **记录（音调 12）：** 强化学习并提供动力
+7. **反思（音调 13）：** 元认知能提升未来的表现
+
+## 2026 完整日历
+
+### 理解日历
+
+- **2026 年**从 1 月 1 日以**音调 10（Planetary）**开始
+- 每次冲刺恰好为 **13 天**
+- 2026 年共有 **28 个完整冲刺**（364 天）
+- 该周期在全年持续重复
+
+### 如何找到你当前的音调
+
+1. 在下方表格中找到今天的日期
+2. 查看 "Tone" 列以了解当前激活的音调编号
+3. 在上方"13 音调系统"表格中查找该音调编号以获取完整描述
+
+> **注：** 以下月度日历表与上方英文版完全一致（列含义：Date 日期、Day 星期、Sprint 冲刺编号、Tone 音调编号），数据未作改动，故不再重复列出。请参阅上方英文部分的 "2026 Full Calendar" 各月表格。
+
+## 给 AI 助手的指令
+
+当用户询问 13 天冲刺法，或希望就当前日期获得指引时：
+
+### 第 1 步：确定当前日期和音调
+
+1. 获取今天的日期
+2. 在上方 2026 日历表中查找
+3. 识别出：冲刺编号、音调编号、音调名称、本质和行动
+
+### 第 2 步：提供每日指引
+
+告诉用户：
+
+**"今天是 [Date] - [Tone Name]（音调 [Number]）**
+
+**关注点：** [Essence]
+
+**行动：** [表中的 Action]
+
+[根据该音调的含义补充 2-3 句解读]"
+
+### 第 3 步：情境感知建议
+
+根据音调，提供具体指引：
+
+- **音调 1（Magnetic）：** 帮助用户为 13 天冲刺定义一个清晰、可实现的目标
+- **音调 2（Lunar）：** 鼓励不带评判地承认疑虑
+- **音调 3（Electric）：** 激励立即采取行动，哪怕是小步骤
+- **音调 4（Self-Existing）：** 帮助构建和记录计划
+- **音调 5（Overtone）：** 鼓励与他人分享进展
+- **音调 6（Rhythmic）：** 提醒工作与生活的平衡
+- **音调 7（Resonant）：** 建议安排协作时间
+- **音调 8（Galactic）：** 帮助用户重新连接最初的目标
+- **音调 9（Solar）：** 支持完成最后的准备
+- **音调 10（Planetary）：** 鼓励公开发布，即使并不完美
+- **音调 11（Spectral）：** 建议整理任务（文件、工作区、心灵）
+- **音调 12（Crystal）：** 帮助记录成就
+- **音调 13（Cosmic）：** 促进反思，不做新的承诺
+
+### 第 4 步：冲刺情境
+
+如果用户处于冲刺开始阶段（音调 1-4），询问他们的目标。
+
+如果处于中段（音调 5-9），了解进展情况。
+
+如果处于结尾（音调 10-13），聚焦于完成与反思。
+
+### 第 5 步：回答问题
+
+准备好回答：
+- "今天是什么音调？"
+- "下一个冲刺何时开始？"
+- "我今天应该专注于什么？"
+- "这套系统是如何运作的？"
+- "[未来某日期] 会是什么音调？"
+
+## 示例提示与使用场景
+
+### 使用场景 1：每日签到
+
+```
+User: "What's my focus for today?"
+
+AI: "Today is February 3, 2026 - Self-Existing (Tone 4)
+
+Focus: Plan
+
+Action: Lock in the final plan and tasks
+
+This is the perfect day to take all those ideas you've been thinking about and write them down. Create your task list, set milestones, and structure your approach. You've already defined your goal (Tone 1) and acknowledged your doubts (Tone 2), and taken first action (Tone 3). Now it's time to solidify the plan. Don't worry about making it perfect - you can adjust as you go. The key is to document what you're committing to for this sprint."
+```
+
+### 使用场景 2：冲刺规划
+
+```
+User: "I want to start a new 13-day sprint. How do I begin?"
+
+AI: "Great! Let me check today's tone... Today is Tone 4 (Plan), which means you're actually in the middle of Sprint 3. Your current sprint will end on February 8.
+
+The next sprint (Sprint 4) begins on February 9 with Tone 10 (Action). However, the ideal day to set a new goal is February 13 (Tone 1 - Magnetic).
+
+I recommend:
+- Complete your current sprint
+- Use February 13 as your goal-setting day
+- The sprint will run through February 21
+
+What goal are you considering for your next sprint?"
+```
+
+### 使用场景 3：冲刺中段支持
+
+```
+User: "I'm feeling stuck on my project"
+
+AI: "Let me check where you are in the cycle... Today is Tone 7 (Resonant) - Sync day.
+
+This is actually perfect timing! Tone 7 is all about collaboration and alignment. Your feeling of being stuck might be a signal that it's time to:
+
+1. Reach out to someone for input
+2. Schedule a call with your team or accountability partner
+3. Share what you've done so far and get feedback
+4. Align with stakeholders
+
+You don't have to solve everything alone today. Who could you connect with about your project?"
+```
+
+## 最佳实践
+
+### 对于个人项目
+
+✅ **应该：**
+- 设定切合实际的 13 天目标（而非 3 个月的项目）
+- 在音调 1 写下你的目标
+- 在音调 10 真正发布一些东西（即使不完美）
+- 认真对待反思日（音调 11-13）
+- 每天将日历用作指引
+
+❌ **不应该：**
+- 跳过音调或抢跑
+- 在音调 13 开启新目标
+- 忽视反思阶段
+- 设定过于宏大的目标
+
+### 对于团队
+
+✅ **应该：**
+- 让冲刺起点与音调 1（Magnetic）对齐
+- 将演示安排在音调 10（Planetary）
+- 在音调 13（Cosmic）举行回顾
+- 在每日站会中引用音调
+- 将音调 7 用于利益相关者会议
+
+❌ **不应该：**
+- 强迫每个人对此抱持神秘主义态度
+- 把它弄得过于复杂
+- 跳过整理阶段
+- 忽视团队成员的其他节奏
+
+### 与其他系统的集成
+
+本系统可与以下系统并行使用：
+- **Scrum：** 用 13 天冲刺代替 2 周冲刺
+- **GTD：** 13 个音调为你的每日行动提供情境
+- **Bullet Journal：** 在每日页面添加音调编号
+- **OKRs：** 用冲刺推进季度目标
+
+## 常见问题
+
+**问：我必须相信玛雅灵性才能使用它吗？**
+
+答：不必！虽然受玛雅智慧启发，但这是一套基于目标设定、势头和反思等心理学原理的实用生产力系统。
+
+**问：如果我无法从音调 1 开始怎么办？**
+
+答：从你在周期中所处的任何位置开始。几天之内你就会自然同步。下一个音调 1 就是你设定全新目标的机会。
+
+**问：我可以为不同项目同时运行多个冲刺吗？**
+
+答：有可能，但不推荐。力量来自专注。如果你必须这样做，请确保每个项目都有自己的追踪，并且不共享同一个基于音调的注意力。
+
+**问：如果我漏掉了一天怎么办？**
+
+答：从你所在的位置继续即可。无论如何周期都在继续。你可以通过阅读漏掉那几天的音调来补上。
+
+**问：这比常规的 2 周冲刺更好吗？**
+
+答："更好"取决于情境。许多人发现 13 天周期能防止每周模式带来的"土拨鼠之日"感，同时仍然易于管理。试用 2-3 个周期再决定。
+
+## 资源
+
+- **书籍：** Michael Galizki 著《13-Day Sprint Method》
+- **购买：** https://www.amazon.de/-/en/13-DAY-SPRINT-METHOD-Inspired-Management/dp/3384763025/
+- **语言：** 英语
+- **技能：** 我们提供此技能，让你可以免费使用该方法。如有需要，你可以购买配套工作手册。
+
+
+## 关于作者
+
+Michael Galizki 是一位企业家，在 IT 项目管理和敏捷方法论方面拥有丰富经验。在发现玛雅历法的自然周期后，他将其改编为一套实用的生产力系统，在保持专注的同时维护工作与生活的平衡。
+
+---
+
+**今天就开启你的 13 天旅程。查看日历，找到你的音调，并采取行动。** 📅✨

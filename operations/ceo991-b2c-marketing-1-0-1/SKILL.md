@@ -136,3 +136,139 @@ Track every post in a local file:
 5. Set cron to check post status 5 mins after scheduled time
 6. Report results (include TikTok caption in copy-paste block if using draft mode)
 7. Repeat for each daily post slot
+
+---
+
+## 中文说明
+
+# B2C Marketing — 短视频内容机器
+
+通过 TikTok、Instagram Reels 和 YouTube Shorts 上的短视频，自动化有机的 B2C 应用营销。本技能基于一套经过验证的方法，该方法在一个月内零广告投放带来了 30,000 次下载。
+
+## 增长操作手册
+
+### 阶段 1：账号预热（第 1-2 天）
+- 在 Instagram 和/或 TikTok 上创建新账号
+- 每天仅在你的目标受众细分领域刷 15 分钟
+- 关注、评论并点赞与你的应用/产品相关的帖子
+- 这会教会算法将你的内容推送到何处——尤其对 TikTok 至关重要
+- 永远不要购买旧账号——它们很糟糕，而且有你无法改变的固化受众
+- 多个 TikTok 账号使用同一邮箱是可以的
+
+### 阶段 2：研究（持续进行）
+- 保存任何你看到、可以翻拍来推广你应用的视频
+- 研究你所在细分领域的其他应用在做什么
+- 浏览竞品账号——在 TikTok 上按 Popular 排序以查看其表现最好的内容
+- 记录标题模式、视频长度、钩子、话题标签
+- 创造性地思考现有的爆款格式如何展示你的应用
+
+### 阶段 3：开始发布（第 3 天起）
+- 每个已预热账号从每天 1 帖开始——质量重于数量
+- 每条帖子都需要一个与你应用相关的 CTA（在标题、评论或视频结尾处）
+- 没有下载的播放量毫无用处——始终将内容关联回你的应用
+- 如果持续发布后仍无法突破 500 次播放，暂停 2-3 天并提升内容质量
+
+### 阶段 4：找到你的爆款
+- 每款应用的"制胜格式"都是独特的——找到它可能需要 300+ 个视频
+- 持续测试新格式、钩子和角度
+- 一旦找到能引爆的格式，就全力押注
+- 制作你制胜内容的变体——相同的钩子结构，不同的内容
+
+### 阶段 5：用 Post Bridge 扩展规模
+- 一旦有了制胜格式，扩展到每天 2-6 帖
+- 使用 Post Bridge API 同时上传并安排发布到 IG、TikTok、YouTube
+- 以 Instagram 为主平台，然后通过 Post Bridge 重新上传到 YouTube、TikTok 等
+- 这比在每个平台手动发布节省 10 倍时间
+
+## 算法想要什么
+
+算法钟爱两样东西：
+1. **观看时长** — 短视频（10 秒以下）的完播率最高
+2. **评论** — 制作能驱动人们评论的内容（"这是什么应用？"）
+
+你每条内容的两个目标：最大化观看时长并驱动评论。
+
+不要在标题里点名应用——让人们在评论里问。这能驱动互动，而且算法会奖励评论活跃度。
+
+## 内容策略
+
+### 关键原则
+- 在前 1-2 秒内设置钩子（文字叠加或令人意外的画面）
+- "POV:" 标题驱动好奇心和分享
+- 展示应用的实际运作，而不只是谈论它
+- 情绪触发点：爱、FOMO、好奇、共鸣
+- 1 条有创意、经过深思熟虑的帖子 > 5 条粗制滥造的内容
+- 记录每一条经验，对有效的内容进行迭代
+
+### 钩子公式
+
+**制胜公式：** [另一个人] + [冲突/怀疑] → 给他们展示 [应用/结果] → 他们改变了想法
+
+- 在观众脑海中构建一个故事——他们会想象那个反应
+- 关键在于人性化时刻，而不是应用本身
+- 关于功能/价格的自我中心钩子 → 死路一条
+- 始终问：“另一个人是谁，冲突是什么？”
+
+### 钩子模板（按你的细分领域调整）
+- `pov: [涉及你应用的可共鸣场景]`
+- `found the cutest/best/most useful [app type] for [audience]`
+- `may this type of [emotion] find you [emoji]`
+- `[person] didn't believe me until I showed them this`
+- `this [feature] is actually insane`
+- `how did I not know about this sooner`
+
+### 话题标签策略
+- 每条帖子最多 4-5 个话题标签
+- 混合宽泛标签（#fyp #viral）与细分标签（#yourappniche）
+- 除非应用已为人所知，否则不要在话题标签中包含应用名称
+
+### 幻灯片格式
+为 TikTok/Reels 生成的 AI 幻灯片——参见 `references/slideshow-method.md`：
+- 使用 AI 图像生成制作帧
+- 以编程方式添加文字叠加
+- 非常适合没有可视化演示内容的应用
+
+## 通过 Post Bridge API 发布
+
+基址：`https://api.post-bridge.com` | 认证：`Authorization: Bearer <key>`
+
+### 设置
+1. 在 post-bridge.com 创建 Post Bridge 账号（$9/月，API 附加组件 $14/月）
+2. 连接你的社交账号（TikTok、Instagram、YouTube、Twitter 等）
+3. 从 Settings → API 获取 API 密钥
+4. 存入工作区 `.env`：`POST_BRIDGE_API_KEY=pb_live_xxxxx`
+
+### 发布流程
+1. `POST /v1/media/create-upload-url` → `{ "mime_type": "video/mp4", "size_bytes": <int>, "name": "file.mp4" }`
+2. `PUT <upload_url>` 上传二进制文件
+3. `POST /v1/posts`，附标题、媒体 ID、social_account ID、可选 `scheduled_at`
+4. `GET /v1/posts/<id>` 检查状态
+
+### 平台配置（在 `platform_configurations` 中传入）
+- **TikTok：** `{ draft: true, video_cover_timestamp_ms: 3000 }` — 草稿模式让你可以手动添加热门音效
+- **Instagram：** `{ video_cover_timestamp_ms: 3000 }` — 默认普通 reel
+- **YouTube：** `{ video_cover_timestamp_ms: 3000 }` — 自动作为 Short 发布
+
+### 排期
+- 设置 `scheduled_at`（ISO 8601 UTC）以提前安排
+- 省略则立即发布
+- 将帖子分散在一天中（例如上午 9 点 + 下午 3 点）
+
+## 表现跟踪
+
+在本地文件中跟踪每条帖子：
+- 帖子 ID、平台、标题、格式类型、日期
+- 通过浏览平台页面查看播放量
+- 记录哪些钩子/格式表现最佳
+- 每周复盘：押注爆款，尝试表现最好者的新变体
+- 如果某种格式不再奏效，回到研究阶段
+
+## 每日工作流程
+
+1. 从内容文件夹中选择下一个未发布的视频
+2. 提取帧 → 读取文字叠加 → 编写标题 + 话题标签
+3. 上传媒体 → 创建帖子 → 排期或立即发布
+4. 将视频移至 `posted/` 子文件夹
+5. 设置 cron 在排定时间后 5 分钟检查帖子状态
+6. 报告结果（如使用草稿模式，在可复制粘贴块中包含 TikTok 标题）
+7. 对每个每日发布时段重复

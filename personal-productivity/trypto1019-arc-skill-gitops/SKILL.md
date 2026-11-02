@@ -75,3 +75,78 @@ Snapshots and metadata are stored in `~/.openclaw/gitops/`.
 - Use `deploy` instead of manual updates — it snapshots automatically
 - Combine with `arc-skill-scanner` for security-gated deployments
 - Tags should be descriptive: "v1.2", "pre-security-patch", "stable-2026-02-15"
+
+---
+
+## 中文说明
+
+# Agent GitOps
+
+针对代理工作流的自动化部署与回滚。跟踪技能版本，放心部署，出问题时回滚。
+
+## 为什么需要它
+
+代理会不断安装和更新技能。当某次更新破坏了某些功能时，你需要：
+1. 知道发生了什么变更
+2. 快速回滚
+3. 跟踪哪个版本是稳定的
+
+此技能管理这一生命周期。
+
+## 命令
+
+### 为技能初始化跟踪
+```bash
+python3 {baseDir}/scripts/gitops.py init --skill ~/.openclaw/skills/my-skill/
+```
+
+### 快照当前状态（更新前）
+```bash
+python3 {baseDir}/scripts/gitops.py snapshot --skill ~/.openclaw/skills/my-skill/ --tag "pre-update"
+```
+
+### 部署技能更新（先快照当前状态）
+```bash
+python3 {baseDir}/scripts/gitops.py deploy --skill ~/.openclaw/skills/my-skill/ --tag "v1.1"
+```
+
+### 列出某技能的所有快照
+```bash
+python3 {baseDir}/scripts/gitops.py history --skill ~/.openclaw/skills/my-skill/
+```
+
+### 回滚到此前的快照
+```bash
+python3 {baseDir}/scripts/gitops.py rollback --skill ~/.openclaw/skills/my-skill/ --tag "pre-update"
+```
+
+### 检查所有被跟踪技能的状态
+```bash
+python3 {baseDir}/scripts/gitops.py status
+```
+
+### 运行部署前检查（如果可用，集成 arc-skill-scanner）
+```bash
+python3 {baseDir}/scripts/gitops.py check --skill ~/.openclaw/skills/my-skill/
+```
+
+## 数据存储
+
+快照和元数据存储在 `~/.openclaw/gitops/`。
+
+## 工作原理
+
+1. **init** 在技能目录中创建一个 git 仓库（如果尚未存在），并将其记录到跟踪清单中
+2. **snapshot** 以一个标签提交当前状态
+3. **deploy** 先做一个部署前快照，然后提交新状态
+4. **rollback** 使用 git checkout 还原一个带标签的快照
+5. **check** 运行 arc-skill-scanner（如果已安装）作为部署前关卡
+6. **history** 显示所有带时间戳的标签快照
+7. **status** 显示所有被跟踪的技能及其当前/最新版本
+
+## 提示
+
+- 手动更新技能前务必先快照
+- 使用 `deploy` 而非手动更新 —— 它会自动快照
+- 与 `arc-skill-scanner` 结合，实现带安全关卡的部署
+- 标签应具有描述性："v1.2"、"pre-security-patch"、"stable-2026-02-15"

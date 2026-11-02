@@ -1,6 +1,6 @@
 ---
 name: code-share
-description: 通过 GitHub Gist 而不是内联聊天块共享代码。当代码输出超过 10 行时、当用户要求在 Discord/chat 中进行复制友好的代码共享时或当保留格式很重​​要时使用。
+description: 通过 GitHub Gist 而不是内联聊天块共享代码。当代码输出超过 10 行时、当用户要求在 Discord/chat 中进行复制友好的代码共享时或当保留格式很重​​​​要时使用。
 
 ---
 

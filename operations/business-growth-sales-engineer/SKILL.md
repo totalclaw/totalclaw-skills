@@ -225,3 +225,228 @@ python scripts/poc_planner.py poc_data.json --format json  # JSON output
 **Tools:** 3 Python automation scripts
 **References:** 3 knowledge base documents
 **Templates:** 5 asset files
+
+---
+
+## 中文说明
+
+# 售前工程师技能（Sales Engineer Skill）
+
+## 5 阶段工作流
+
+### 阶段 1：发现与调研
+
+**目标：** 理解客户需求、技术环境和业务驱动因素。
+
+**清单：**
+- [ ] 与利益相关者进行技术发现通话
+- [ ] 梳理客户当前的架构和痛点
+- [ ] 识别集成需求和约束条件
+- [ ] 记录安全与合规要求
+- [ ] 评估本次机会的竞争格局
+
+**工具：** 运行 `rfp_response_analyzer.py` 来对初始需求匹配度评分。
+
+```bash
+python scripts/rfp_response_analyzer.py assets/sample_rfp_data.json --format json > phase1_rfp_results.json
+```
+
+**输出：** 技术发现文档、需求映射、初始覆盖评估。
+
+**验证检查点：** 在进入阶段 2 之前，覆盖分数必须 >50% 且必备项缺口 ≤3。用以下命令检查：
+```bash
+python scripts/rfp_response_analyzer.py assets/sample_rfp_data.json --format json | python -c "import sys,json; r=json.load(sys.stdin); print('PROCEED' if r['coverage_score']>50 and r['must_have_gaps']<=3 else 'REVIEW')"
+```
+
+---
+
+### 阶段 2：方案设计
+
+**目标：** 设计一套能满足客户需求的解决方案架构。
+
+**清单：**
+- [ ] 将产品能力映射到客户需求
+- [ ] 设计集成架构
+- [ ] 识别定制化需求和开发工作量
+- [ ] 构建竞争差异化策略
+- [ ] 创建解决方案架构图
+
+**工具：** 使用阶段 1 的数据运行 `competitive_matrix_builder.py`，以识别差异化点和薄弱点。
+
+```bash
+python scripts/competitive_matrix_builder.py competitive_data.json --format json > phase2_competitive.json
+
+python -c "import json; d=json.load(open('phase2_competitive.json')); print('Differentiators:', d['differentiators']); print('Vulnerabilities:', d['vulnerabilities'])"
+```
+
+**输出：** 解决方案架构、竞争定位、技术差异化策略。
+
+**验证检查点：** 在进入阶段 3 之前，确认每个客户优先级至少有一个强差异化点。如果未发现差异化点，则上报给产品团队（见集成接点）。
+
+---
+
+### 阶段 3：演示准备与交付
+
+**目标：** 交付针对利益相关者优先级量身定制、有说服力的技术演示。
+
+**清单：**
+- [ ] 搭建与客户用例匹配的演示环境
+- [ ] 为每个利益相关者角色编写带要点的演示脚本
+- [ ] 准备异议处理的应答
+- [ ] 演练失败场景和恢复路径
+- [ ] 收集反馈并调整方法
+
+**模板：** 使用 `assets/demo_script_template.md` 进行结构化的演示准备。
+
+**输出：** 定制化演示、针对各利益相关者的要点、反馈捕获。
+
+**验证检查点：** 在交付之前，演示脚本必须覆盖 `phase1_rfp_results.json` 中标记的每一项必备需求。用以下命令交叉核对：
+```bash
+python -c "import json; rfp=json.load(open('phase1_rfp_results.json')); [print('UNCOVERED:', r) for r in rfp['must_have_requirements'] if r['coverage']=='Gap']"
+```
+
+---
+
+### 阶段 4：POC 与评估
+
+**目标：** 执行结构化的概念验证（POC）以验证解决方案。
+
+**清单：**
+- [ ] 定义 POC 范围、成功标准和时间线
+- [ ] 分配资源并搭建环境
+- [ ] 执行分阶段测试（核心、进阶、边界情况）
+- [ ] 对照成功标准跟踪进度
+- [ ] 生成评估记分卡
+
+**工具：** 运行 `poc_planner.py` 生成完整的 POC 计划。
+
+```bash
+python scripts/poc_planner.py poc_data.json --format json > phase4_poc_plan.json
+
+python -c "import json; p=json.load(open('phase4_poc_plan.json')); print('Go/No-Go:', p['recommendation'])"
+```
+
+**模板：** 使用 `assets/poc_scorecard_template.md` 进行评估跟踪。
+
+**输出：** POC 计划、评估记分卡、go/no-go 建议。
+
+**验证检查点：** POC 通过需要记分卡在所有评估维度（功能、性能、集成、易用性、支持）上的分数 >60%。如果分数 <60%，则记录缺口并回到阶段 2 重新设计解决方案。
+
+---
+
+### 阶段 5：提案与成交
+
+**目标：** 交付一份支撑商务成交的技术提案。
+
+**清单：**
+- [ ] 汇总 POC 结果和成功指标
+- [ ] 创建带实施计划的技术提案
+- [ ] 用证据应对尚未解决的异议
+- [ ] 支持定价与打包方案的讨论
+- [ ] 决策后进行赢/输分析
+
+**模板：** 使用 `assets/technical_proposal_template.md` 编写提案文档。
+
+**输出：** 技术提案、实施时间线、风险缓解计划。
+
+---
+
+## Python 自动化工具
+
+### 1. RFP 响应分析器（RFP Response Analyzer）
+
+**脚本：** `scripts/rfp_response_analyzer.py`
+
+**用途：** 解析 RFP/RFI 需求，对覆盖度评分，识别缺口，并生成投标/不投标建议。
+
+**覆盖类别：** Full（100%）、Partial（50%）、Planned（25%）、Gap（0%）。  
+**优先级权重：** Must-Have 3×、Should-Have 2×、Nice-to-Have 1×。
+
+**投标/不投标逻辑：**
+- **投标（Bid）：** 覆盖 >70% 且必备项缺口 ≤3
+- **有条件投标（Conditional Bid）：** 覆盖 50–70% 或必备项缺口 2–3
+- **不投标（No-Bid）：** 覆盖 <50% 或必备项缺口 >3
+
+**用法：**
+```bash
+python scripts/rfp_response_analyzer.py assets/sample_rfp_data.json            # human-readable
+python scripts/rfp_response_analyzer.py assets/sample_rfp_data.json --format json  # JSON output
+python scripts/rfp_response_analyzer.py --help
+```
+
+**输入格式：** 完整结构见 `assets/sample_rfp_data.json`。
+
+---
+
+### 2. 竞争矩阵构建器（Competitive Matrix Builder）
+
+**脚本：** `scripts/competitive_matrix_builder.py`
+
+**用途：** 生成功能对比矩阵，计算竞争分数，识别差异化点和薄弱点。
+
+**功能评分：** Full（3）、Partial（2）、Limited（1）、None（0）。
+
+**用法：**
+```bash
+python scripts/competitive_matrix_builder.py competitive_data.json              # human-readable
+python scripts/competitive_matrix_builder.py competitive_data.json --format json  # JSON output
+```
+
+**输出包含：** 功能对比矩阵、加权竞争分数、差异化点、薄弱点和赢单主题。
+
+---
+
+### 3. POC 规划器（POC Planner）
+
+**脚本：** `scripts/poc_planner.py`
+
+**用途：** 生成结构化的 POC 计划，包含时间线、资源分配、成功标准和评估记分卡。
+
+**默认阶段划分：**
+- **第 1 周：** 搭建 —— 环境置备、数据迁移、配置
+- **第 2–3 周：** 核心测试 —— 主要用例、集成测试
+- **第 4 周：** 进阶测试 —— 边界情况、性能、安全
+- **第 5 周：** 评估 —— 完成记分卡、利益相关者评审、go/no-go
+
+**用法：**
+```bash
+python scripts/poc_planner.py poc_data.json              # human-readable
+python scripts/poc_planner.py poc_data.json --format json  # JSON output
+```
+
+**输出包含：** 分阶段的 POC 计划、资源分配、成功标准、评估记分卡、风险登记册，以及 go/no-go 建议框架。
+
+---
+
+## 参考知识库
+
+| 参考 | 描述 |
+|-----------|-------------|
+| `references/rfp-response-guide.md` | RFP/RFI 响应最佳实践、合规矩阵、投标/不投标框架 |
+| `references/competitive-positioning-framework.md` | 竞争分析方法论、战卡（battlecard）制作、异议处理 |
+| `references/poc-best-practices.md` | POC 规划方法论、成功标准、评估框架 |
+
+## 资产模板
+
+| 模板 | 用途 |
+|----------|---------|
+| `assets/technical_proposal_template.md` | 含执行摘要、解决方案架构、实施计划的技术提案 |
+| `assets/demo_script_template.md` | 含议程、要点、异议处理的演示脚本 |
+| `assets/poc_scorecard_template.md` | 带加权评分的 POC 评估记分卡 |
+| `assets/sample_rfp_data.json` | 用于测试分析器的示例 RFP 数据 |
+| `assets/expected_output.json` | rfp_response_analyzer.py 的预期输出 |
+
+## 集成接点
+
+- **营销技能（Marketing Skills）** —— 利用来自 `../../marketing-skill/` 的竞争情报和消息传递框架
+- **产品团队（Product Team）** —— 就 RFP 分析中标记为 “Planned” 的路线图项与 `../../product-team/` 协调
+- **C 级顾问（C-Level Advisory）** —— 将需要高管参与的战略交易上报给 `../../c-level-advisor/`
+- **客户成功（Customer Success）** —— 将 POC 结果和成功标准移交给来自 `../customer-success-manager/` 的 CSM
+
+---
+
+**最后更新：** 2026 年 2 月
+**状态：** 可投入生产
+**工具：** 3 个 Python 自动化脚本
+**参考：** 3 份知识库文档
+**模板：** 5 个资产文件

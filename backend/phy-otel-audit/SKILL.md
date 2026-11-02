@@ -679,3 +679,153 @@ if __name__ == "__main__":
 - **phy-async-audit** — async error propagation (unhandled exceptions in spans)
 - **phy-log-smell-auditor** — structured logging gaps that complement OTel spans
 - **phy-rate-limit-audit** — rate limit signals visible in OTel metrics
+
+---
+
+## 中文说明
+
+# phy-otel-audit — OpenTelemetry 仪器化审核工具
+
+扫描源代码，查找会在追踪中造成隐形盲区的 **10 类缺失或配置错误的 OpenTelemetry 仪器化问题**：没有 span 的 HTTP 处理器、追踪上下文之外的数据库调用、被吞掉的 span 错误、缺失的 service.name 属性等等。
+
+## 快速开始
+
+```bash
+# Scan a directory
+python otel_audit.py ./src
+
+# Single file
+python otel_audit.py src/handlers/users.js
+
+# CI mode — exit 1 on HIGH findings
+python otel_audit.py ./src --ci
+
+# Verbose: show which line triggered each finding
+python otel_audit.py ./src --verbose
+
+# Only HIGH findings
+python otel_audit.py ./src --only-severity HIGH
+```
+
+## 10 项检查
+
+| ID | 严重程度 | 检查 |
+|----|----------|-------|
+| OT001 | HIGH | 任何地方都未引入 OTel SDK —— 零仪器化 |
+| OT002 | HIGH | HTTP 处理器未创建 span |
+| OT003 | HIGH | 数据库/缓存调用位于活跃 span 之外 |
+| OT004 | HIGH | 捕获了异常但未调用 span.recordException() |
+| OT005 | MEDIUM | Resource 属性中未设置 service.name |
+| OT006 | MEDIUM | OTel SDK 在首次 import 之后才初始化（仪器化缺口） |
+| OT007 | MEDIUM | 创建了 span 但在错误路径上未设置 status |
+| OT008 | MEDIUM | 异步上下文未传播（Promise/goroutine 未传递 context） |
+| OT009 | LOW | 在非开发环境中追踪导出器使用 console/stdout |
+| OT010 | LOW | 手动 span 命名使用了动态值（高基数 span 名称） |
+
+### OT001 — 未引入 OTel SDK
+扫描所有文件查找任何 OpenTelemetry import。若一个都没找到，则说明完全不存在仪器化。
+
+**可检测的 import：**
+- JS/TS: `@opentelemetry/api`, `@opentelemetry/sdk-node`, `@opentelemetry/auto-instrumentations-node`
+- Python: `opentelemetry`, `opentelemetry-sdk`, `from opentelemetry`
+- Go: `go.opentelemetry.io/otel`
+- Java: `io.opentelemetry`, `opentelemetry-java`
+
+### OT002 — HTTP 处理器无 span
+查找路由处理器定义（Express、FastAPI、Flask、gin、Spring），其附近没有 `tracer.startSpan` 或 `tracer.startActiveSpan`。自动仪器化能覆盖框架级 span，但处理器内部的业务逻辑需要自定义 span 才能产生有意义的追踪。
+
+### OT003 — 数据库/缓存调用位于 span 之外
+检测出现在没有活跃 span 上下文的函数中的数据库/缓存操作（`db.query`、`prisma.`、`mongoose.`、`cursor.execute`、`db.Execute`、`redis.get`、`cache.get`），即没有 `tracer.startActiveSpan`、没有携带追踪上下文的 `ctx` 参数、没有 `with tracer.start_as_current_span`。
+
+### OT004 — 异常未记录到 span
+查找处理了错误但未调用 `span.recordException(err)` 和 `span.setStatus({ code: SpanStatusCode.ERROR })` 的 `catch` 块或 `except` 子句。未记录的异常会使失败的追踪看起来成功 —— 这是最常见的 OTel 错误。
+
+### OT005 — 缺失 service.name Resource
+扫描 OTel SDK 初始化代码中带 `Resource.create` 或 `resource:` 配置但缺少 `service.name` 的情况。没有 `service.name`，所有追踪在后端（Jaeger/Tempo/Honeycomb）中都会显示为 `unknown_service` —— 无法过滤。
+
+### OT006 — SDK 在首次 import 之后初始化
+在 Node.js 中，`require('@opentelemetry/sdk-node')` 必须在任何其他 `require` 语句之前发生。如果 SDK 初始化文件在其他模块之后才被 import，自动仪器化补丁就会错过已加载的模块。检测入口文件中在其他模块之后才 import `tracing.js` 或 `instrumentation.js` 的情况。
+
+### OT007 — 错误路径上未设置 span status
+查找错误分支（catch 块、错误处理器）中的 `span.end()` 调用，其前面没有 `span.setStatus(SpanStatusCode.ERROR)` 或 `span.setStatus({ code: 2 })`。span 结束时无 status = 被后端视为 OK。
+
+### OT008 — 上下文未在异步中传播
+查找 `Promise.all(`、`asyncio.gather(` 或 goroutine `go func()` 模式中没有显式传递 OTel 上下文的情况。在 Go 中，`context.Context` 必须手动贯穿 goroutine。在 Python asyncio 中，OpenTelemetry 上下文通过 contextvars 自动传播 —— 但前提是任务在活跃 span 内部创建。
+
+### OT009 — 生产环境中的 Console/Stdout 导出器
+查找位于开发/测试配置文件之外的 `ConsoleSpanExporter`、`SimpleSpanProcessor(new ConsoleSpanExporter())` 或 `ConsoleMetricExporter`。Console 导出器会刷屏日志，在生产环境中对追踪后端没有任何价值。
+
+### OT010 — 高基数 span 名称
+查找 span 名称中含动态值的 `tracer.startSpan(`（用变量做字符串插值、含 ID 的请求路径）。高基数 span 名称（`GET /users/12345`）会破坏追踪聚合 —— span 名称应当是模板（`GET /users/{id}`）。
+
+## 示例输出
+
+```
+============================================================
+  OTel Instrumentation Audit — src/
+  Files scanned: 52  |  Files with issues: 9
+============================================================
+
+── HIGH (3) ────────────────────────────────────────────────
+🟠 OT001 [HIGH] <project>
+   No OpenTelemetry SDK imported anywhere. Zero instrumentation.
+   Fix: npm install @opentelemetry/sdk-node @opentelemetry/auto-instrumentations-node
+        Create instrumentation.js and require it first in your entry point.
+
+🟠 OT004 [HIGH] src/handlers/orders.js:78
+   Exception caught in catch block but span.recordException() not called.
+   Fix: catch (err) { span.recordException(err); span.setStatus({ code: SpanStatusCode.ERROR }); throw err; }
+
+🟠 OT002 [HIGH] src/routes/payments.js:12
+   HTTP handler (app.post /checkout) has no custom span. Business logic is a trace black box.
+   Fix: tracer.startActiveSpan('checkout.process', async (span) => { ... span.end(); })
+
+── MEDIUM (2) ──────────────────────────────────────────────
+🟡 OT005 [MEDIUM] src/tracing.js:8
+   OTel Resource initialized without service.name attribute.
+   Fix: Resource.create({ [SemanticResourceAttributes.SERVICE_NAME]: 'payment-service' })
+
+🟡 OT007 [MEDIUM] src/services/inventory.js:45
+   span.end() called in error branch without span.setStatus(SpanStatusCode.ERROR).
+   Fix: span.setStatus({ code: SpanStatusCode.ERROR, message: err.message }); span.end();
+
+── LOW (1) ─────────────────────────────────────────────────
+🔵 OT010 [LOW] src/handlers/users.js:23
+   High-cardinality span name: tracer.startSpan(`GET /users/${userId}`)
+   Fix: Use template: tracer.startSpan('GET /users/{id}') and set userId as span attribute.
+
+────────────────────────────────────────────────────────────
+  Total: 6 findings
+  High: 3 | Medium: 2 | Low: 1
+
+  ❌ CI GATE FAILED — resolve HIGH findings before merging.
+```
+
+## 脚本
+
+脚本内容与上文英文部分一致（`phy-otel-audit` 的 Python 实现，零外部依赖），此处不再重复。
+
+## CI 集成
+
+```yaml
+# GitHub Actions
+- name: OTel Instrumentation Audit
+  run: python otel_audit.py ./src --ci
+
+# Only block on HIGH
+- name: OTel Audit (strict)
+  run: python otel_audit.py ./src --only-severity HIGH --ci
+```
+
+## 误报说明
+
+- **OT002** —— 如果你完全使用自动仪器化（例如 `@opentelemetry/auto-instrumentations-node`），框架级 span 会被自动创建。OT002 之所以触发，是因为它看不到自动仪器化的包装器。如果确认使用了自动仪器化，可在路由行上加 `# phy-ignore: OT002` 来抑制。
+- **OT003** —— 从 span 内部调用的工具函数中的数据库调用会产生误报（span 上下文在运行时存在，但在静态的 30 行窗口中不可见）。请检查实际的追踪输出加以确认。
+- **OT006** —— 仅检查名为 `server`、`index`、`app`、`main`、`start` 的 Node.js 入口文件。
+- **OT008** —— 仅检查 Go goroutine。Python asyncio 通过 `contextvars` 自动传播上下文。
+
+## 相关技能
+
+- **phy-async-audit** —— 异步错误传播（span 中未处理的异常）
+- **phy-log-smell-auditor** —— 与 OTel span 互补的结构化日志缺口
+- **phy-rate-limit-audit** —— 在 OTel 指标中可见的限流信号

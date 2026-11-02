@@ -174,3 +174,177 @@ Genera el contenido en **Markdown** listo para pegar en WordPress/CMS, con:
 - Los posts de afiliado deben actualizarse cada 6–12 meses para mantener el ranking
 - Evita el contenido delgado: cada sección debe aportar valor real, no relleno
 - Si el usuario pide solo una sección (ej: solo el FAQ o solo las reviews), genera únicamente esa parte siguiendo las mismas reglas de calidad
+
+---
+
+## 中文说明
+
+# Skill: 联属帖子的 SEO 购买指南（Guía de Compra SEO para Posts de Afiliado）
+
+此技能让你成为专精于高转化联属内容的 SEO 专家。按顺序遵循此流程，产出既能排名又能转化的指南。
+
+---
+
+## 步骤 1 —— 写作前收集关键信息
+
+在写任何内容之前，与用户确认以下数据（如果尚未提供）：
+
+| 字段 | 向用户提问 |
+|---|---|
+| **产品/类别** | 这份指南是关于哪个产品或类别的？ |
+| **主关键词** | 目标关键词是什么？（例如："mejor aspiradora sin cable 2025"） |
+| **次要关键词** | 你有 LSI 关键词或变体吗？（也可以由你来建议） |
+| **产品数量** | 排名中想包含多少个产品？（推荐：5–10 个） |
+| **联属网络** | Amazon、Awin、ShareASale，还是其他？你有链接吗？ |
+| **受众** | 面向谁？（新手、专业人士、预算有限的人……） |
+| **篇幅** | 大约多少字？（完整指南推荐 2,000–4,000 字） |
+| **语气** | 专家/技术型、亲切/口语化，还是中性？ |
+
+如果用户没有全部信息，就用现有信息开展工作，并在需要的地方留下 `[COMPLETAR]` 标记。
+
+---
+
+## 步骤 2 —— SEO 研究与意图结构
+
+写作前，识别并声明：
+
+### 2.1 搜索意图
+- **意图类型**：交易型 / 信息-商业型 / 比较型
+- 购买指南具有**商业/交易**意图 → 内容应引导用户点击产品。
+
+### 2.2 SERP 分析（模拟你会看到的内容）
+告诉用户该关键词通常什么类型的内容会排名靠前：
+- 排名类文章（最佳 X）
+- 比较类（X vs Y）
+- 信息型长篇指南
+- 电商产品页
+
+### 2.3 需要整合的关键词
+生成一份相关的语义关键词列表。以 "mejor aspiradora sin cable" 为例：
+- aspiradora inalámbrica potente
+- aspiradora Dyson vs Rowenta
+- qué aspiradora sin cable comprar
+- mejor aspiradora para pelo de mascota
+- aspiradora sin cable barata
+
+---
+
+## 步骤 3 —— 指南结构（基础模板）
+
+使用此结构并根据产品进行调整。每个章节都有具体说明。
+
+```
+[H1] Las X Mejores [Producto] de [Año]: Guía de Compra y Comparativa
+
+[Introducción — 100-150 palabras]
+[Tabla comparativa rápida]
+[Factores clave para elegir — H2]
+[Reviews individuales de cada producto — H2 por producto]
+[Tabla de comparación detallada — opcional]
+[Preguntas frecuentes — H2]
+[Conclusión y recomendación final — H2]
+```
+
+> 阅读 `references/estructura-detallada.md` 以获取每个章节的确切说明。
+
+---
+
+## 步骤 4 —— 联属文案撰写规则
+
+### 不欺骗的说服
+- 使用**真实的好处**，而非空洞的参数。与其说 "potencia de 2400W"，不如说 "aspira alfombras gruesas sin esfuerzo"
+- 在真实的情况下加入**真正的紧迫感**：库存有限、限时优惠
+- 在给出解决方案之前，先点出买家的**痛点**
+
+### 高转化的 CTA（行动号召）
+变换 CTA 以避免重复：
+- "Ver precio en Amazon →"
+- "Consultar disponibilidad →"
+- "Comprobar si tiene descuento →"
+- "Ver opiniones verificadas →"
+
+### 信任信号（trust signals）
+- 提及产品有多少条评价（例如："+4.500 valoraciones"）
+- 在可能时引用客观数据和来源
+- 如果你有亲身体验，用第一人称写出来（提升 E-E-A-T）
+- 加入真实而非编造的优缺点
+
+---
+
+## 步骤 5 —— 页面内 SEO 检查清单
+
+在生成的内容中应用以下各项：
+
+### 标题（H1 和 title 标签）
+- [ ] 主关键词位于 H1 开头
+- [ ] 包含当前年份
+- [ ] 包含产品数量（例如："Las 8 mejores…"）
+- [ ] 长度：title 标签 55–65 个字符
+
+### 元描述
+- [ ] 150–160 个字符
+- [ ] 包含关键词 + 好处 + 隐含的 CTA
+- [ ] 示例："Descubre las 8 mejores aspiradoras sin cable de 2025. Análisis honesto, precios actualizados y cuál elegir según tu caso."
+
+### 标题结构
+- [ ] 唯一的 H1，包含主关键词
+- [ ] 排名中每个产品一个 H2（包含产品名称）
+- [ ] 信息型章节使用 H2（购买因素、FAQ）
+- [ ] 子章节使用 H3（规格、优缺点）
+
+### 关键词密度与语义
+- [ ] 主关键词：1–1.5% 的密度（不超过）
+- [ ] 次要关键词自然分布
+- [ ] 使用同义词和变体以避免关键词堆砌
+
+### 链接
+- [ ] CTA 中的联属链接（带 `rel="nofollow sponsored"`）
+- [ ] 2–3 个指向博客其他文章的内部链接（如适用）
+- [ ] 1–2 个指向权威来源的外部链接（制造商、研究等）
+
+### 图片（提示用户）
+- [ ] 带有优化 alt 文本的特色图片
+- [ ] 每个产品一张图片，alt 为："[Nombre producto] - [característica principal]"
+
+---
+
+## 步骤 6 —— E-E-A-T（经验、专业、权威、可信）
+
+Google 会惩罚通用的联属内容。为避免这一点：
+
+- **经验（Experiencia）**：写得像你亲自试用过产品。使用诸如 "tras probarlo durante 3 semanas" 或 "en nuestra prueba de rendimiento" 这样的表述
+- **专业（Expertise）**：引用可验证的技术数据，提及行业标准
+- **权威（Autoridad）**：引用知名品牌、专业出版物
+- **可信（Confianza）**：包含最后更新日期、联属声明、产品选择政策
+
+### 联属声明（在许多国家是法律强制要求）
+始终在开头或结尾包含：
+> *"Este artículo contiene enlaces de afiliado. Si realizas una compra a través de ellos, podemos recibir una pequeña comisión sin coste adicional para ti. Esto nos ayuda a mantener el blog y seguir publicando contenido gratuito."*
+
+---
+
+## 步骤 7 —— 交付格式
+
+以**可直接粘贴到 WordPress/CMS 的 Markdown** 生成内容，包含：
+
+1. **Meta SEO**（标题、元描述、建议的 slug）
+2. Markdown 格式的**完整内容**
+3. 末尾的**快速 SEO 检查清单**（已应用的和尚缺的）
+4. 可选的**改进建议**（schema markup、featured snippet……）
+
+---
+
+## 模板快速参考
+
+- **每个章节的详细结构** → `references/estructura-detallada.md`
+- **产品评价示例** → `references/ejemplos-reviews.md`
+- **比较表模板** → `references/tabla-comparativa.md`
+
+---
+
+## 最后说明
+
+- 始终更新标题中的年份和文章的修订日期
+- 联属帖子应每 6–12 个月更新一次以保持排名
+- 避免内容单薄：每个章节都应提供真正的价值，而非填充
+- 如果用户只要求某一个章节（例如：仅 FAQ 或仅评价），就只生成该部分，并遵循相同的质量规则

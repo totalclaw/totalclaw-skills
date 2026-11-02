@@ -98,3 +98,101 @@ Reply with a single text message:
 
 - `Transcription: <...>`
 - `Reply: <...>`
+
+---
+
+## 中文说明
+
+# Telegram 语音转语音（仅限 macOS Apple Silicon）
+
+这是一个 **OpenClaw 技能**。
+
+## 要求
+
+- 运行于 Apple Silicon 的 macOS。
+- `PATH` 中可用的 `yap` CLI（Speech.framework 转录）。
+  - 项目地址：https://github.com/finnvoor/yap （作者 finnvoor）
+- `PATH` 中可用的 `ffmpeg`。
+
+## 兼容性说明（重要）
+
+本技能**仅限 macOS**（使用 `say` + Speech.framework）。技能注册表无法强制 OS 限制，因此在 Linux/Windows 上安装/运行将导致运行时失败。
+
+## 持久化回复模式（语音 vs 文本）
+
+在工作区中为每个用户存储一个小的偏好设置文件：
+
+- 状态文件：`voice_state/telegram.json`
+- 键：Telegram 发送者用户 id（字符串）
+- 值：
+  - `"voice"`（默认）：以 Telegram 语音笔记回复
+  - `"text"`：以单条文本消息回复
+
+如果文件不存在或缺少发送者 id：假定为 `"voice"`。
+
+### 切换命令
+
+如果入站的**文本**消息恰好为：
+
+- `/audio off` → 将状态设为 `"text"` 并以简短文本回复确认。
+- `/audio on` → 将状态设为 `"voice"` 并以简短文本回复确认。
+
+## 获取入站音频（.ogg）
+
+Telegram 语音笔记常以 `<media:audio>` 形式出现在消息文本中。
+OpenClaw 将附件保存到磁盘（通常为 `.ogg`），位于：
+
+- `~/.openclaw/media/inbound/`
+
+推荐做法：
+
+1) 如果入站消息上下文包含附件路径，则使用它。
+2) 否则，取 `~/.openclaw/media/inbound/` 中最新的 `*.ogg`。
+
+## 转录
+
+默认区域设置：**macOS 系统区域设置**。
+
+可选环境变量：
+
+- `YAP_LOCALE` — 覆盖转录区域设置（例如 `it-IT`、`en-US`）。
+
+首选方式：
+
+- `yap transcribe --locale "${YAP_LOCALE:-<system>}" <path.ogg>`
+  - 如果未设置 `YAP_LOCALE`，辅助脚本将使用 macOS 系统区域设置（来自 `defaults read -g AppleLocale`）。
+
+如果转录失败或为空：请用户重复一次或发送文本。
+
+辅助脚本：
+
+- `scripts/transcribe_telegram_ogg.sh [path.ogg]`
+
+## 回复行为
+
+### 模式：voice（默认）
+
+语音默认：**SYSTEM**（使用当前 macOS 系统语音）。你可以通过向辅助脚本传入特定语音名称来覆盖。
+
+1) 生成回复文本。
+2) 使用以下命令将回复文本转换为 OGG/Opus 语音笔记：
+
+- `scripts/tts_telegram_voice.sh "<reply text>" [SYSTEM|VoiceName]`
+
+该脚本会将生成的 `.ogg` 路径打印到 stdout。
+
+3) 将 `.ogg` 作为**语音笔记**（而非普通音频文件）发回 Telegram：
+
+- 使用 `message` 工具，并设置 `asVoice: true` 和 `media: <path.ogg>`
+- 可选地设置 `replyTo` 以将回复串入对应会话线程
+
+注意：
+
+- 使用 `SYSTEM` 以依赖当前 macOS 系统语音（推荐）。
+
+### 模式：text
+
+以单条文本消息回复：
+
+- `Transcription: <...>`
+- `Reply: <...>`

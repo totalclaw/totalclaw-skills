@@ -359,3 +359,354 @@ This Skill is built on top of the [ComPDFKit Conversion SDK](https://www.compdf.
 - **Privacy Policy**: https://www.compdf.com/privacy-policy
 
 > **Important**: Under the ComPDFKit Terms of Service, distributing the documentation, sample code, or source code of the ComPDFKit Conversion SDK to third parties is prohibited. Please ensure you have obtained a valid ComPDFKit License before using this Skill.
+
+---
+
+## 中文说明
+
+# ComPDF 转换 CLI 技能
+
+## 目的
+- 将 `ComPDFKitConversion` Python SDK 封装为可复用的本地转换工作流，支持将 PDF / 图像转换为 Word、PPT、Excel、HTML、RTF、Image、TXT、JSON、Markdown 和 CSV（共 10 种输出格式）。
+
+## Agent Skills 标准兼容性
+- 此技能采用与 Anthropic Agent Skills 兼容的目录结构：`compdf-conversion-cli/`。
+- 入口点为 `SKILL.md`；辅助脚本放置在 `scripts/` 中。
+- 文档使用 `$ARGUMENTS` 和 `${CLAUDE_SKILL_DIR}` 约定，以便在 Claude Code / Agent Skills 兼容环境中进行分发和执行。
+
+## 输入 / 输出
+- 输入：目标格式（`word`/`excel`/`ppt`/`html`/`rtf`/`image`/`txt`/`json`/`markdown`/`csv`）、PDF 或图像路径，以及输出路径，均通过 Skill 参数或命令行传入。还可选择性地提供 PDF 密码和转换参数。
+- 支持的输入文件类型：
+  - PDF 文件（`.pdf`）
+  - 图像文件（`.jpg`/`.jpeg`/`.png`/`.bmp`/`.tif`/`.tiff`/`.webp`/`.jp2`/`.gif`/`.tga`）
+- 输出：对应格式的文件（`.docx`、`.pptx`、`.xlsx`、`.html`、`.rtf`、图像、`.txt`、`.json`、`.md`、`.csv`），或清晰的错误信息。
+
+## 前置条件
+- 支持 Windows 和 macOS。
+- 必须先安装转换 SDK：
+  ```bash
+  pip install ComPDFKitConversion
+  ```
+- 首次运行时，脚本会自动从 ComPDF 服务器下载 `license.xml` 并将其缓存到 `scripts/` 目录：
+  ```text
+  https://download.compdf.com/skills/license/license.xml
+  ```
+- 脚本会从 `license.xml` 读取 `<key>...</key>` 字段，并使用该密钥进行 `LibraryManager.license_verify(...)` 身份验证——它不会直接将 XML 文件路径传递给 SDK。
+- 如需使用自定义许可证，请将你自己的 `license.xml` 放入 `scripts/` 目录；脚本将直接使用它而不进行下载。
+- 在 SDK 初始化期间，`resource` 目录始终设置为包含 `compdf_conversion_cli.py` 的目录，即 `scripts/` 目录本身。
+- 当使用 `--enable-ocr` 或 `--enable-ai-layout`（默认启用）时，该技能还需要 `scripts/documentai.model`。如果该文件不存在，脚本将自动从以下地址下载：
+  ```text
+  https://download.compdf.com/skills/model/documentai.model
+  ```
+- 如需复用已有的模型文件，可通过环境变量覆盖默认的模型路径：
+  ```bash
+  export COMPDF_DOCUMENT_AI_MODEL="/path/to/documentai.model"
+  ```
+
+## 工作流
+1. 确认已安装 Python 包：
+   ```bash
+   python -m pip show ComPDFKitConversion
+   ```
+2. 脚本会在首次运行时自动下载 `license.xml`；`scripts/` 目录会被直接用作 SDK 的 `resource` 路径。
+3. 在 Agent Skills / Claude Code 环境中，优先使用技能内置的脚本路径变量：
+   ```bash
+   python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" word input.pdf output.docx
+   python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" ppt input.pdf output.pptx
+   python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" excel input.pdf output.xlsx
+   ```
+4. 如需更精细的控制，可追加常用参数：
+   ```bash
+   python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" excel input.pdf output.xlsx --page-ranges "1-3,5" --excel-all-content --excel-worksheet-option for-page
+   python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" word input.pdf output.docx --enable-ocr --page-layout-mode flow
+   ```
+5. 启动时，脚本会确保 `scripts/license.xml` 存在（如缺失则自动从 ComPDF 服务器下载），读取 `<key>` 字段用于 SDK 身份验证，并使用 `scripts/` 目录作为 `resource` 路径。
+6. 如果 `--enable-ocr` 或 `--enable-ai-layout`（默认启用）处于激活状态，脚本会检查 `scripts/documentai.model` 是否存在；如不存在，则在初始化 Document AI 模型之前自动下载该文件。
+7. 检查返回码；如果不是 `SUCCESS`，请根据错误名称处理许可证、密码、资源、模型或输入文件等问题。
+
+## documentai.model 下载优化
+- 脚本优先使用 `COMPDF_DOCUMENT_AI_MODEL` 所指向的模型文件。
+- 默认模型路径为 `scripts/documentai.model`。
+- 在自动下载过程中，文件首先写入 `documentai.model.part`，成功后再原子性地重命名为最终文件，以防止部分文件损坏。
+- 下载失败时，脚本会以 `2s / 5s / 10s` 的退避间隔自动重试。
+
+## 直接作为技能调用
+- 在支持 Agent Skills 的环境中，可直接调用该技能：
+  ```text
+  /compdf-conversion-cli word input.pdf output.docx
+  /compdf-conversion-cli excel input.pdf output.xlsx --excel-worksheet-option for-page
+  ```
+- 当技能接收到参数时，会将其原样传递给脚本：
+  ```bash
+  python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" $ARGUMENTS
+  ```
+- 如果环境不支持直接调用技能，则回退到常规的命令行调用。
+
+## 支持的输出格式
+- `word` → 调用 `CPDFConversion.start_pdf_to_word`
+- `excel` → 调用 `CPDFConversion.start_pdf_to_excel`
+- `ppt` → 调用 `CPDFConversion.start_pdf_to_ppt`
+- `html` → 调用 `CPDFConversion.start_pdf_to_html`
+- `rtf` → 调用 `CPDFConversion.start_pdf_to_rtf`
+- `image` → 调用 `CPDFConversion.start_pdf_to_image`
+- `txt` → 调用 `CPDFConversion.start_pdf_to_txt`
+- `json` → 调用 `CPDFConversion.start_pdf_to_json`
+- `markdown` → 调用 `CPDFConversion.start_pdf_to_markdown`
+- `csv` → 复用 `CPDFConversion.start_pdf_to_excel` 并配合表格 / Excel 参数，以生成对 CSV 友好的输出
+
+## 输入源类型
+- 脚本支持 **PDF 和图像** 作为输入源。SDK 的 `start_pdf_to_*` 接口原生接受图像文件，无需任何预处理。
+- 默认情况下，脚本会根据文件扩展名自动检测输入类型：
+  - `.pdf` → `pdf`
+  - `.png/.jpg/.jpeg/.bmp/.tif/.tiff/.gif/.webp/.tga` → `image`
+- 你也可以显式指定源类型：
+  ```bash
+  python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" word input.png output.docx --source-type image
+  ```
+- `image -> *` 和 `pdf -> *` 共用同一组 `CPDFConversion.start_pdf_to_*` 接口；仅输入文件类型不同。
+
+## 智能默认值
+脚本会根据输入源和输出格式自动调整某些参数，以减少手动配置：
+
+| 触发条件 | 自动行为 | 用户可覆盖 | 说明 |
+|----------|----------|-------------|------|
+| 输入源为 **图像**（自动检测或显式 `--source-type image`） | 自动启用 `--enable-ocr` | 否（`--enable-ocr` 使用 `store_true`；不存在 `--no-enable-ocr`） | 图像中的文本必须通过 OCR 提取；不使用 OCR 时，输出将仅包含图像而无文本 |
+| 输出格式为 **HTML**（`format = html`） | 自动将 `--page-layout-mode` 设置为 `box`（盒式布局） | 是——显式传入 `--page-layout-mode flow` 可覆盖此设置 | 盒式布局能更好地在 HTML 中保留原始格式；如需流式布局，请显式指定 `flow` |
+
+触发时，脚本会向 `stderr` 打印一条通知，例如：
+```text
+Auto-enabled OCR for image input.
+Auto-set page layout mode to BOX for HTML output.
+```
+
+## 所有参数
+
+### 位置参数
+| 参数 | 说明 |
+|------|------|
+| `format` | 目标格式：`word`/`excel`/`ppt`/`html`/`rtf`/`image`/`txt`/`json`/`markdown`/`csv` |
+| `input_pdf` | 输入文件路径（PDF 或图像） |
+| `output_path` | 输出文件路径 |
+
+### 通用参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--source-type` | Option | `auto` | 输入源类型：`auto`/`pdf`/`image` |
+| `--password` | String | `""` | PDF 打开密码 |
+| `--page-ranges` | String | None | 页面范围，例如 `1-3,5` |
+| `--font-name` | String | `""` | 输出字体名称 |
+
+### 布局参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--enable-ai-layout` | Boolean | **True** | AI 布局分析（用 `--no-enable-ai-layout` 禁用） |
+| `--page-layout-mode` | Option | SDK 默认 `flow`（HTML 输出时自动切换为 `box`） | 页面布局：`box`（盒式布局）/ `flow`（流式布局） |
+
+### 内容保留参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--contain-image` | Boolean | **True** | 保留图像（用 `--no-contain-image` 禁用） |
+| `--contain-annotation` | Boolean | **True** | 保留注释（用 `--no-contain-annotation` 禁用） |
+| `--contain-page-background-image` | Boolean | **True** | 保留页面背景图像（用 `--no-contain-page-background-image` 禁用） |
+| `--formula-to-image` | Boolean | False | 将公式转换为图像输出 |
+| `--transparent-text` | Boolean | False | 保留透明文本 |
+
+### 输出控制参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--output-document-per-page` | Boolean | False | 将输出拆分为每页一个文档 |
+| `--auto-create-folder` | Boolean | **True** | 自动创建输出目录（用 `--no-auto-create-folder` 禁用） |
+
+### OCR 参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--enable-ocr` | Boolean | False（图像输入时自动启用） | 启用 OCR |
+| `--ocr-option` | Option | SDK 默认 `all` | OCR 范围：`invalid-character`/`scan-page`/`invalid-character-and-scan-page`/`all` |
+| `--ocr-language` | Multi-select | `auto` | OCR 语言；可同时指定多种语言。选项：`auto`/`chinese`/`chinese-tra`/`english`/`korean`/`japanese`/`latin`/`devanagari`/`cyrillic`/`arabic`/`tamil`/`telugu`/`kannada`/`thai`/`greek`/`eslav` |
+
+### Excel 专用参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--excel-all-content` | Boolean | False | 在 Excel 输出中包含所有内容 |
+| `--excel-csv-format` | Boolean | False | 以 CSV 格式输出 Excel 结果 |
+| `--excel-worksheet-option` | Option | SDK 默认 `for-table` | 工作表拆分策略：`for-table`/`for-page`/`for-document` |
+
+### JSON 专用参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--json-contain-table` | Boolean | **True** | 在 JSON 输出中包含表格数据（用 `--no-json-contain-table` 禁用） |
+
+### TXT 专用参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--txt-table-format` | Boolean | **True** | 在 TXT 输出中启用表格格式化（用 `--no-txt-table-format` 禁用） |
+
+### HTML 专用参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--html-option` | Option | SDK 默认 `single-page` | HTML 输出模式：`single-page`/`single-page-with-bookmark`/`multiple-page`/`multiple-page-with-bookmark` |
+
+### Image 专用参数
+| 参数 | 类型 | 默认值 | 说明 |
+|------|------|--------|------|
+| `--image-type` | Option | SDK 默认 `jpg` | 图像输出格式：`jpg`/`jpeg`/`jpeg2000`/`png`/`bmp`/`tiff`/`tga`/`gif`/`webp` |
+| `--image-color-mode` | Option | SDK 默认 `color` | 图像颜色模式：`color`/`gray`/`binary` |
+| `--image-scaling` | Float | `1.0` | 图像缩放系数 |
+| `--image-path-enhance` | Boolean | False | 启用图像路径增强 |
+
+### 参数默认值规则
+- **默认为 True 的参数**（`--enable-ai-layout`/`--contain-image`/`--contain-annotation`/`--contain-page-background-image`/`--auto-create-folder`/`--json-contain-table`/`--txt-table-format`）使用 `BooleanOptionalAction`；传入 `--no-xxx` 以禁用。
+- **默认为 False 的参数**（`--enable-ocr`/`--formula-to-image`/`--transparent-text`/`--output-document-per-page`/`--excel-all-content`/`--excel-csv-format`/`--image-path-enhance`）使用 `store_true`；传入该标志即启用。
+- **所有 CLI 参数默认值与 SDK 的 `ConvertOptions()` 默认值完全一致** —— 省略某个参数等同于使用 SDK 的原始默认值。
+
+## 推荐命令示例
+
+### PDF 转 Word（默认参数，启用 AI 布局分析）
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" word input.pdf output.docx
+```
+
+### PDF 转 Word，盒式布局，无图像，无 AI 布局分析
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" word input.pdf output.docx --no-enable-ai-layout --no-contain-image --page-layout-mode box
+```
+
+### PDF 转 Word，保留注释和背景图像，每页一个文档
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" word input.pdf output.docx --output-document-per-page
+```
+
+### PDF 转 Excel，包含所有内容并按页拆分工作表
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" excel input.pdf output.xlsx --excel-all-content --excel-worksheet-option for-page
+```
+
+### PDF 转 TXT，启用表格格式化
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" txt input.pdf output.txt
+```
+
+### PDF 转 HTML，多页带书签模式
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" html input.pdf output_dir --html-option multiple-page-with-bookmark
+```
+
+### PDF 转图像，PNG 格式，灰度，2 倍缩放
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" image input.pdf output.png --image-type png --image-color-mode gray --image-scaling 2.0
+```
+
+### 图像转 Word（自动启用 OCR，指定中文语言）
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" word input.png output.docx --ocr-language chinese
+```
+> 注意：对于图像输入，脚本会自动启用 OCR——无需手动传入 `--enable-ocr`。如需指定 OCR 语言，仍可使用 `--ocr-language`。
+
+### 启用 OCR 的 PDF（多语言）
+```bash
+python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" word input.pdf output.docx --enable-ocr --ocr-language chinese english japanese
+```
+
+## 试用许可证与使用限制
+- 从 ComPDF 服务器自动下载的 `scripts/license.xml` 是一个**试用许可证**，最多允许 **200 次转换**。
+- 脚本使用 SHA-256 指纹来检测当前许可证是否为默认的试用密钥；**使用任何其他许可证时不适用使用限制**。
+- 使用试用许可证每次成功转换后，脚本会向 `stderr` 打印当前的已用 / 剩余次数，例如：
+  ```text
+  Trial license: 5/200 conversions used, 195 remaining.
+  ```
+- 当达到试用上限（200 次转换）时，脚本拒绝转换并提示用户购买完整许可证：
+  ```text
+  Error: Trial license usage limit reached (200 conversions). Please purchase a license at: https://www.compdf.com/contact-sales
+  ```
+- 当试用许可证已过期（SDK 身份验证失败）时，错误信息中也会包含购买链接。
+- **购买完整许可证后**，将包含新 `<key>` 的自定义 `license.xml` 放入 `scripts/`（覆盖自动下载的试用文件）——无需修改脚本或清理计数文件。
+
+## 已确认的事实
+- `ComPDFKitConversion 3.9.0` 已在本地机器上成功安装。
+- 已安装的包提供了 10 种转换方法，包括 `CPDFConversion.start_pdf_to_word/start_pdf_to_ppt/start_pdf_to_excel`。
+- `LibraryManager` 提供 `initialize`、`license_verify`、`release`、`set_document_ai_model` 和 `set_ocr_language`。
+- 官方文档确认支持 PDF 转 Word / Excel / PPT / HTML / RTF / Image / TXT / JSON / Markdown。
+- SDK 的 `start_pdf_to_*` 接口原生接受图像文件输入（已成功验证 PNG → Word）。
+- `enable_ai_layout` 在 SDK 中默认为 `True`；使用前必须先调用 `set_document_ai_model()` 加载模型，否则将发生 0xC0000005 崩溃。
+- `--ocr-language` 支持同时指定多种语言（例如 `--ocr-language chinese english`）。
+
+## 风险 / 注意事项
+- 官方需求页面声明 Python `>=3.6`，而演示页面声明 `<3.11`，但实际上 PyPI 当前提供了 `cp314` wheel；请以本地可安装的 wheel 为准，但务必先在新环境中验证安装。
+- 如果脚本无法从服务器下载 `license.xml`（网络问题）且 `scripts/` 中不存在手动文件，或 `<key>` 字段为空，则脚本无法完成 SDK 身份验证，也无法执行任何实际转换。
+- `documentai.model` 是一个大文件（约 525 MB）；首次启用 OCR / AI 布局时会有明显的下载延迟。由于 `--enable-ai-layout` 默认为 True，**模型下载将在首次运行时触发**。
+- 如果运行环境无法访问 `https://download.compdf.com/skills/model/documentai.model`，请提前将 `documentai.model` 放入 `scripts/` 目录。
+- 不要直接将 ComPDF 其他语言 SDK 的初始化模式套用到 Python 包上；此技能基于本地已验证的 `LibraryManager` / `CPDFConversion` API。
+
+## 资源导航
+- 许可证文件：`License.txt`
+- 脚本：`scripts/compdf_conversion_cli.py`
+- SDK 身份验证文件：`scripts/license.xml`（如缺失则从 `https://download.compdf.com/skills/license/license.xml` 自动下载）
+- SDK 身份验证来源：`license.xml` 中的 `<key>` 字段
+- SDK 资源路径：`scripts/`
+- OCR / AI 布局模型：`scripts/documentai.model`（如缺失则自动下载）
+- 购买完整许可证：`https://www.compdf.com/contact-sales`
+- 官方文档：
+  - `https://www.compdf.com/guides/conversion-sdk/python/overview`
+  - `https://www.compdf.com/guides/conversion-sdk/python/pdf-to-word`
+  - `https://www.compdf.com/guides/conversion-sdk/python/pdf-to-excel`
+  - `https://www.compdf.com/guides/conversion-sdk/python/pdf-to-ppt`
+  - `https://www.compdf.com/guides/conversion-sdk/python/apply-license`
+
+## 验收清单
+- [ ] `python -m pip show ComPDFKitConversion` 显示已安装的包
+- [ ] 运行 `python "${CLAUDE_SKILL_DIR}/scripts/compdf_conversion_cli.py" --help` 或等效的本地命令产生正常输出
+- [ ] 脚本在 `scripts/license.xml` 缺失时自动下载它，然后从 `<key>` 字段提取许可证密钥用于身份验证
+- [ ] 脚本使用 `scripts/` 目录作为 SDK 资源路径
+- [ ] 脚本识别全部 10 种目标格式：`word`/`excel`/`ppt`/`html`/`rtf`/`image`/`txt`/`json`/`markdown`/`csv`
+- [ ] 脚本同时接受 PDF 和图像文件（`.png`/`.jpg`/`.jpeg`/`.bmp`/`.tif`/`.tiff`/`.gif`/`.webp`/`.tga`）作为输入
+- [ ] 当 `--enable-ocr` 或 `--enable-ai-layout`（默认启用）处于激活状态且 `documentai.model` 缺失时，脚本自动下载模型
+- [ ] 当无法获取 `license.xml`（下载失败且无手动文件）或身份验证失败时，输出清晰的错误而非静默失败
+- [ ] 7 个默认为 True 的参数可用 `--no-xxx` 禁用
+- [ ] `--ocr-language` 支持同时指定多种语言
+- [ ] 使用试用许可证完成一次转换后，使用计数递增
+- [ ] 当试用许可证达到 200 次转换时，脚本拒绝转换并输出购买链接
+- [ ] 使用非试用许可证时，不适用使用限制
+- [ ] 对于图像输入，即使未传入 `--enable-ocr`，脚本也会自动启用 OCR 并向 `stderr` 打印通知
+- [ ] 对于 HTML 输出，即使未传入 `--page-layout-mode`，脚本也会自动使用 `box`（盒式布局）并向 `stderr` 打印通知
+- [ ] 对于 HTML 输出，显式传入 `--page-layout-mode flow` 可覆盖自动的盒式布局行为
+
+## 分发说明
+- 此技能不依赖任何特定于机器的绝对路径。
+- 分发给其他用户时，以下目录结构即足够：
+  ```text
+  compdf-conversion-cli/
+  ├── SKILL.md
+  ├── License.txt
+  └── scripts/
+      └── compdf_conversion_cli.py
+  ```
+- 用户将此目录放在其自己的技能根目录下，该技能即可使用。
+- `license.xml` 在运行时自动下载；无需将其包含在分发包中。
+
+## 常见陷阱
+- `scripts/license.xml` 缺失且无法自动下载（网络不可用或服务器错误）：脚本将在身份验证之前报错退出。如果你处于离线环境，请手动将 `license.xml` 放入 `scripts/` 目录。
+- `scripts/license.xml` 缺少 `<key>` 字段或其值为空：脚本将在身份验证之前报错退出。
+- SDK 所需的资源文件不在 `scripts/` 目录中：转换可能在 `LibraryManager.initialize()` 之后失败。
+- 提供了受密码保护的 PDF 但未传入 `--password`：这将触发 `PDF_PASSWORD_ERROR`。
+- 启用了 OCR / AI 布局但 `documentai.model` 本地不存在且网络不可用：模型下载将失败；请提前手动将该文件放入 `scripts/` 目录。
+- 当 Excel 输出策略不明确时，优先显式传入 `--excel-worksheet-option`，以避免出现意外的结果结构。
+- 将图像转换为其他格式时，脚本已自动启用 OCR；如果输出仍不包含文本，请检查 `documentai.model` 是否完整以及 OCR 语言是否匹配。
+- 一旦试用许可证使用限制用尽，必须购买完整许可证才能继续；购买链接：`https://www.compdf.com/contact-sales`。
+
+## 版权
+
+此技能构建于 [ComPDFKit Conversion SDK](https://www.compdf.com) 之上。
+
+```
+© 2014-2026 PDF Technologies, Inc., a KDAN Company. All Rights Reserved.
+```
+
+- **SDK 名称**：ComPDFKitConversion
+- **SDK 作者**：PDF Technologies, Inc.
+- **许可证类型**：商业许可证（Commercial / Proprietary）—— 非独占、不可转让、不可再许可、可撤销
+- **官方网站**：https://www.compdf.com
+- **联系方式**：support@compdf.com
+- **服务条款**：https://www.compdf.com/terms-of-service
+- **隐私政策**：https://www.compdf.com/privacy-policy
+
+> **重要提示**：根据 ComPDFKit 服务条款，禁止向第三方分发 ComPDFKit Conversion SDK 的文档、示例代码或源代码。在使用此技能之前，请确保你已获得有效的 ComPDFKit 许可证。

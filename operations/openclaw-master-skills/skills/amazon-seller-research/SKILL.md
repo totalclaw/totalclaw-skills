@@ -2,16 +2,16 @@
 name: Amazon Product Research & Seller Analytics
 version: 1.1.5
 description: >
-  Amazon product research and seller analytics for FBA and FBM businesses.
-  Find winning products with 14 selection strategies, track competitors,
-  monitor BSR trends, analyze reviews, estimate monthly sales, optimize
-  listings, and assess market opportunities. Real-time ASIN lookup with
-  200M+ product database. Amazon seller tools, niche research, keyword
-  analysis, pricing strategy, and category insights powered by APIClaw API.
-  Use when user asks about: Amazon product selection, finding products to sell,
-  ASIN lookup, BSR analysis, competitor tracking, market opportunity, risk
-  assessment, FBA research, review analysis, or listing optimization.
-  Requires APICLAW_API_KEY.
+  面向 FBA 和 FBM 业务的亚马逊选品调研与卖家分析。
+  通过 14 种选品策略发现爆款产品、追踪竞品、
+  监控 BSR 趋势、分析评论、估算月销量、优化
+  listing，并评估市场机会。基于 2 亿+ 产品数据库的实时 ASIN
+  查询。由 APIClaw API 驱动的亚马逊卖家工具、细分市场调研、关键词
+  分析、定价策略和品类洞察。
+  当用户咨询以下内容时使用：亚马逊选品、寻找可售产品、
+  ASIN 查询、BSR 分析、竞品追踪、市场机会、风险
+  评估、FBA 调研、评论分析或 listing 优化。
+  需要 APICLAW_API_KEY。
 author: SerendipityOneInc
 homepage: https://github.com/SerendipityOneInc/Amazon-analysis-skill
 metadata: {"openclaw": {"requires": {"env": ["APICLAW_API_KEY"]}, "primaryEnv": "APICLAW_API_KEY"}}
@@ -439,3 +439,430 @@ Self-check: `python3 scripts/apiclaw.py check`
 | `Cannot index array with string` | Use `.data[0].fieldName` (`.data` is array) |
 | Empty `data: []` | Use `categories` to confirm category exists |
 | `atLeastMonthlySales: null` | BSR estimate: 300,000 / BSR^0.65 |
+
+---
+
+## 中文说明
+
+# APIClaw —— 亚马逊卖家数据分析
+
+> AI 驱动的亚马逊选品调研。从市场发现到日常运营。
+>
+> **语言规则**：始终用用户的语言回复。如果用户用中文提问，就用中文回复。如果用英文，就用英文回复。本 skill 文档的语言不影响输出语言。
+> 所有 API 调用都通过 `scripts/apiclaw.py` —— 一个脚本，5 个端点，内置错误处理。
+
+## 凭据
+
+- 必需：`APICLAW_API_KEY`
+- 范围：仅用于 `https://api.apiclaw.io`
+- 设置：引导用户设置环境变量：
+  ```bash
+  export APICLAW_API_KEY='hms_live_xxxxxx'
+  ```
+- 回退：如果未设置 env 变量，脚本还会检查 skill 根目录下的 `config.json`。
+- **不要将 key 写入磁盘文件。** 始终推荐使用环境变量方式。
+- 新 key 可能需要 3-5 秒才能激活 —— 如果首次调用返回 403，等待 3 秒后重试（最多重试 2 次）。
+
+## 文件地图
+
+| 文件 | 何时加载 |
+|------|-------------|
+| `SKILL.md`（本文件） | 从这里开始 —— 覆盖 80% 的任务 |
+| `scripts/apiclaw.py` | 所有 API 调用都**执行**它（不要读入上下文） |
+| `references/reference.md` | 需要精确的字段名或 filter 参数细节 |
+| `references/scenarios-composite.md` | 综合推荐（2.10）或中国卖家案例（3.4） |
+| `references/scenarios-eval.md` | 产品评估、风险评估、评论分析（4.x） |
+| `references/scenarios-pricing.md` | 定价策略、利润估算、listing 参考（5.x） |
+| `references/scenarios-ops.md` | 市场监控、竞品追踪、异常告警（6.x） |
+| `references/scenarios-expand.md` | 产品拓展、趋势、下架决策（7.x） |
+| `references/scenarios-listing.md` | listing 撰写、优化、内容创作（8.x） |
+
+**不要猜测字段名** —— 如果不确定，先加载 `reference.md`。
+
+---
+
+## 执行模式
+
+| 任务类型 | 模式 | 行为 |
+|-----------|------|----------|
+| 单个 ASIN 查询、简单数据查询 | **Quick** | 执行命令，返回关键数据。跳过评估标准和输出标准块。 |
+| 市场分析、选品、竞品对比、风险评估 | **Full** | 完整流程：命令 → 分析 → 评估标准 → 输出标准块。 |
+
+**Quick 模式触发条件：** 用户询问单个具体数据点（"B09XXX 月销量？"、"猫砂有多少个品牌？"）—— 无需决策分析。
+
+---
+
+## ⚠️ 执行前清单（Full 模式必做）
+
+在运行任何 Full 模式选品或市场分析之前，**完成此清单**：
+
+- [ ] **第 1 步 —— 模式选择：** 查看下方的选品模式映射表。如果 14 个预设模式中有任何一个匹配用户意图，**使用它**（`--mode xxx`）。当存在预设模式时，不要手动拼凑 filter。常见映射：
+  - 小件/轻量/便宜产品 → `--mode low-price`
+  - 新卖家/新手 → `--mode beginner`
+  - 利基/长尾 → `--mode long-tail`
+  - 趋势/上升 → `--mode emerging`
+- [ ] **第 2 步 —— 实时补充：** 计划对结果中前 3-5 个 ASIN 调用 `product --asin`（见下方实时数据补充）。
+- [ ] **第 3 步 —— 评论分析：** 计划对前列 ASIN 调用 `analyze --asins` 以获取消费者洞察（尤其是 painPoints、improvements、buyingFactors）。
+- [ ] **第 4 步 —— 输出块：** 准备在末尾同时包含 `📋 Data Source & Conditions` 和 `📊 API Usage`。
+
+> **为什么存在这个清单：** 在测试中，AI 智能体反复跳过预设模式、实时补充和评论分析 —— 尽管下方说明已清晰描述了它们。此清单强制在执行前进行暂停-验证。
+
+---
+
+## 执行规范
+
+**API 调用优先使用脚本执行。** 该脚本包含：
+- 参数格式转换（例如 topN 自动转为字符串）
+- 重试逻辑（429/超时自动重试）
+- 标准化的错误消息
+- `_query` 元数据注入（用于查询可追溯性）
+
+**回退：** 如果脚本失败且无法快速修复，直接使用 curl。在输出中注明"使用 curl 直接调用"。
+
+---
+
+## 实时数据补充
+
+当 `products` 或 `competitors` 在 Full 模式分析中返回 ASIN 时，对前 3-5 个最相关的 ASIN 调用 `product --asin` 以获取当前实时数据。对于批量查询（>3 个 ASIN），在继续前与用户确认。
+
+| 场景 | 是否补充？ | 多少个 ASIN |
+|----------|-------------|----------------|
+| 单 ASIN 查询（Quick 模式） | 已使用实时 | —— |
+| 市场概览（无特定 ASIN） | ❌ 否 | —— |
+| 选品 / 竞品分析 | ✅ 是 | 按销量前 3 |
+| 风险评估 | ✅ 是 | 目标 ASIN + 前 2 个竞品 |
+| 多产品对比 | ✅ 是 | 所有对比的 ASIN（最多 5 个） |
+| listing 分析 | 已使用实时 | —— |
+
+**处理数据冲突** —— `products`/`competitors` 有约 T+1 延迟；`realtime/product` 是实时的：
+
+| 字段 | 取自 | 原因 |
+|-------|----------|--------|
+| Price | **realtime**（`buyboxWinner.price`） | 频繁变动 |
+| BSR | **realtime**（`bestsellersRank`） | 每小时更新 |
+| Rating / ratingCount | **realtime** | 更新更及时 |
+| Monthly Sales | **products/competitors** | 实时接口没有此项 |
+| Profit Margin / FBA Fee | **products/competitors** | 实时接口没有此项 |
+
+当实时数据差异显著时，加以标注：例如"⚡ 价格已更新：数据库 $29.99 → 实时 $24.99（可能是促销）"
+
+---
+
+## 脚本用法
+
+所有命令输出 JSON。进度消息输出到 stderr。
+
+### categories —— 品类树查询
+
+```bash
+python3 scripts/apiclaw.py categories --keyword "pet supplies"
+python3 scripts/apiclaw.py categories --parent "Pet Supplies"
+```
+
+常见字段：`categoryName`（不是 `name`）、`categoryPath`、`productCount`、`hasChildren`
+
+### market —— 市场级聚合数据
+
+```bash
+python3 scripts/apiclaw.py market --category "Pet Supplies,Dogs" --topn 10
+```
+
+关键输出字段：`sampleAvgMonthlySales`、`sampleAvgPrice`、`topSalesRate`（集中度）、`topBrandSalesRate`、`sampleNewSkuRate`、`sampleFbaRate`、`sampleBrandCount`
+
+### products —— 带 filter 的选品
+
+```bash
+# Preset mode (14 built-in)
+python3 scripts/apiclaw.py products --keyword "yoga mat" --mode beginner
+
+# Explicit filters
+python3 scripts/apiclaw.py products --keyword "yoga mat" --sales-min 300 --reviews-max 50
+
+# Mode + overrides (overrides win)
+python3 scripts/apiclaw.py products --keyword "yoga mat" --mode beginner --price-max 30
+```
+
+可用模式：`fast-movers`、`emerging`、`single-variant`、`high-demand-low-barrier`、`long-tail`、`underserved`、`new-release`、`fbm-friendly`、`low-price`、`broad-catalog`、`selective-catalog`、`speculative`、`beginner`、`top-bsr`
+
+**关键词匹配：** 默认为 `fuzzy`（也匹配品牌名 —— 例如 "smart ring" 会匹配 "Smart Color Art" 笔）。使用 `--keyword-match-type exact` 或 `phrase` 获取精确结果。尽可能始终配合 `--category` 以减少噪声。
+
+**含逗号的品类路径：** 有些品类名包含逗号（例如 "Pacifiers, Teethers & Teething Relief"）。使用 ` > ` 分隔符代替 `,` 以避免解析错误：
+```bash
+# ❌ Wrong — comma in name breaks parsing
+--category "Baby Products,Baby Care,Pacifiers, Teethers & Teething Relief"
+# ✅ Correct — use ' > ' separator
+--category "Baby Products > Baby Care > Pacifiers, Teethers & Teething Relief"
+```
+
+### competitors —— 竞品查询
+
+```bash
+python3 scripts/apiclaw.py competitors --keyword "wireless earbuds"
+python3 scripts/apiclaw.py competitors --asin B09V3KXJPB
+```
+
+**容易混淆的字段（products/competitors 共享）**：
+
+| ❌ 错误 | ✅ 正确 | 说明 |
+|----------|-----------|------|
+| `reviewCount` | `ratingCount` | 评论数 |
+| `bsr` | `bsrRank` | BSR 排名（整数，仅在 products/competitors 中） |
+| `monthlySales` / `salesMonthly` | `atLeastMonthlySales` | 月销量（下限估算，不在 realtime/product 中） |
+| `bestsellersRank` | `bsrRank` | `bestsellersRank` 仅在 realtime/product（数组格式）；products/competitors 用 `bsrRank` |
+| `price`（在 realtime 中） | `buyboxWinner.price` | realtime/product 将 price 嵌套在 buyboxWinner 对象内 |
+| `profitMargin`（在 realtime 中） | ❌ N/A | realtime/product 不返回 profitMargin；使用 products/competitors |
+
+> 完整字段列表：`reference.md` → Shared Product Object
+
+### product —— 单 ASIN 实时详情
+
+```bash
+python3 scripts/apiclaw.py product --asin B09V3KXJPB
+```
+
+返回：title、brand、rating、ratingBreakdown、features、topReviews、specifications、variants、bestsellersRank、buyboxWinner
+
+### analyze —— 评论分析（情感 + 消费者洞察）
+
+```bash
+# Single ASIN
+python3 scripts/apiclaw.py analyze --asin B09V3KXJPB
+
+# Multiple ASINs (competitive review comparison)
+python3 scripts/apiclaw.py analyze --asins B09V3KXJPB,B08YYYYY,B07ZZZZZ
+
+# Category-level insights
+python3 scripts/apiclaw.py analyze --category "Pet Supplies,Dogs,Toys" --period 90d
+
+# Specific insight dimension
+python3 scripts/apiclaw.py analyze --asin B09V3KXJPB --label-type painPoints,buyingFactors
+```
+
+返回：`totalReviews`、`avgRating`、`sentimentDistribution`、`ratingDistribution`、`consumerInsights`（按 labelType）、`topKeywords`、`verifiedRatio`
+
+可用 labelType：`scenarios`、`issues`、`positives`、`improvements`、`buyingFactors`、`painPoints`、`keywords`、`userProfiles`、`usageTimes`、`usageLocations`、`behaviors`
+
+### report —— 完整市场分析（组合）
+
+```bash
+python3 scripts/apiclaw.py report --keyword "pet supplies"
+```
+
+运行：categories → market → products（前 50）→ realtime detail（前 1）。
+
+### opportunity —— 产品机会发现（组合）
+
+```bash
+python3 scripts/apiclaw.py opportunity --keyword "pet supplies" --mode fast-movers
+```
+
+运行：categories → market → products（过滤后）→ realtime detail（前 3）。
+
+---
+
+## ⚠️ 接口数据差异
+
+这 4 类接口返回**不同的字段**。不要假设它们共享相同的结构。
+
+| 数据 | `market` | `products`/`competitors` | `realtime/product` | `reviews/analyze` |
+|------|----------|--------------------------|--------------------|--------------------|
+| Monthly Sales | `sampleAvgMonthlySales` | ✅ `atLeastMonthlySales` | ❌ | ❌ |
+| Revenue | `sampleAvgMonthlyRevenue` | `salesRevenue` | ❌ | ❌ |
+| Price | `sampleAvgPrice` | `price` | `buyboxWinner.price` | ❌ |
+| BSR | `sampleAvgBsr` | `bsrRank`（整数） | `bestsellersRank`（数组） | ❌ |
+| Rating | `sampleAvgRating` | `rating` | `rating` | `avgRating` |
+| Review Count | `sampleAvgReviewCount` | `ratingCount` | `ratingCount` | `totalReviews` |
+| Review Details | ❌ | ❌ | ✅ `topReviews` + `ratingBreakdown` | ❌（无原始评论） |
+| Sentiment Analysis | ❌ | ❌ | ❌ | ✅ `sentimentDistribution` |
+| Consumer Insights | ❌ | ❌ | ❌ | ✅ `consumerInsights`（11 个维度） |
+| Pain Points/Issues | ❌ | ❌ | ❌（从 topReviews 手动） | ✅ AI 分析 |
+| Top Keywords | ❌ | ❌ | ❌ | ✅ `topKeywords` |
+| Seller | ❌ | `buyboxSeller`（字符串） | `buyboxWinner`（对象） | ❌ |
+| Profit Margin | ❌ | `profitMargin` | ❌ | ❌ |
+| FBA Fee | ❌ | `fbaFee` | ❌ | ❌ |
+| Seller Count | ❌ | `sellerCount` | ❌ | ❌ |
+| Features/Bullets | ❌ | ❌ | ✅ `features` | ❌ |
+| Variants | ❌ | `variantCount`（整数） | `variants`（完整列表） | ❌ |
+
+**使用规则：**
+- 用 `products` / `competitors` 获取**销量、定价和竞争数据**
+- 用 `realtime/product` 获取**评论详情、listing 内容和卖家信息**
+- 用 `market` 获取**品类级聚合指标**
+- 用 `reviews/analyze` 获取 **AI 驱动的评论洞察**（情感、痛点、购买因素 —— 覆盖所有评论，不仅是 topReviews）
+- 对于报告：组合 `products`/`competitors`（定量）+ `realtime/product`（定性）+ `reviews/analyze`（消费者洞察）作为证据
+
+## 数据结构提醒
+
+所有接口的 `.data` 返回为**数组**。用 `.data[0]` 获取第一条记录，而非 `.data.fieldName`。
+
+---
+
+## 意图路由
+
+| 用户说 | 运行这个 | 场景文件？ |
+|-----------|----------|----------------|
+| "哪个品类有机会" | `market` + `categories` | 无 |
+| "查一下 B09XXX" / "分析 ASIN" | `product --asin XXX` | 无 |
+| "中国卖家案例" | `competitors --keyword XXX --page-size 50` | `scenarios-composite.md` → 3.4 |
+| "痛点" / "差评" / "消费者洞察" | `analyze --asin XXX` + `product --asin XXX` | `scenarios-eval.md` → 4.2 |
+| "品类痛点" / "品类用户画像" | `analyze --category XXX` | `scenarios-eval.md` → 4.6 |
+| "对比产品" | `competitors` 或多个 `product` | `scenarios-eval.md` → 4.3 |
+| "风险评估" / "我能做这个吗" | `product` + `market` + `competitors` | `scenarios-eval.md` → 4.4 |
+| "月销量" / "估算销量" | `competitors --asin XXX` | `scenarios-eval.md` → 4.5 |
+| "帮我选品" / "找产品" | `products --mode XXX`（见模式表） | 无 |
+| "综合推荐" / "我该卖什么" | `products`（多模式）+ `market` | `scenarios-composite.md` → 2.10 |
+| "定价策略" / "定价多少" | `market` + `products` | `scenarios-pricing.md` → 5.1 |
+| "利润估算" | `competitors` | `scenarios-pricing.md` → 5.2 |
+| "listing 参考" | `product --asin XXX` | `scenarios-pricing.md` → 5.3 |
+| "市场变化" / "近期变化" | `market` + `products` | `scenarios-ops.md` → 6.1 |
+| "竞品更新" | `competitors --brand XXX` | `scenarios-ops.md` → 6.2 |
+| "异常告警" | `market` + `products` | `scenarios-ops.md` → 6.4 |
+| "我还能卖什么" / "相关产品" | `categories` + `market` | `scenarios-expand.md` → 7.1 |
+| "趋势" | `products --growth-min 0.2` | `scenarios-expand.md` → 7.3 |
+| "我该下架吗" | `competitors --asin XXX` + `market` | `scenarios-expand.md` → 7.4 |
+| "写 listing" / "生成 bullet points" / "写标题" | `product --asin XXX`（competitors） | `scenarios-listing.md` → 8.2 |
+| "分析竞品 listing" / "他们的卖点" | `product --asin XXX`（多个） | `scenarios-listing.md` → 8.1 |
+| "优化我的 listing" / "listing 诊断" | `product --asin XXX` + `competitors` | `scenarios-listing.md` → 8.3 |
+| 需要精确的 filter 或字段名 | —— | 加载 `reference.md` |
+
+**选品模式映射（14 种）**：
+
+| 用户意图 | 模式 | 关键 filter |
+|-------------|------|-------------|
+| "新手友好" / "新卖家" | `--mode beginner` | 销量≥300，增长≥3%，$15-60，FBA，≤1年，自动排除 150+ 红海关键词 |
+| "快周转" / "热销" | `--mode fast-movers` | 销量≥300，增长≥10% |
+| "新兴" / "上升" | `--mode emerging` | 销量≤600，增长≥10%，≤180天 |
+| "单变体" / "小而美" | `--mode single-variant` | 增长≥20%，variants=1，≤180天 |
+| "高需求低门槛" / "易进入" | `--mode high-demand-low-barrier` | 销量≥300，评论≤50，≤180天 |
+| "长尾" / "利基" | `--mode long-tail` | 销量≤300，BSR 10K-50K，≤$30，卖家≤1 |
+| "供给不足" / "有痛点" | `--mode underserved` | 销量≥300，评分≤3.7，≤180天 |
+| "新品" / "new release" | `--mode new-release` | 销量≤500，NR 标签，FBA+FBM |
+| "FBM" / "自发货" / "低库存" | `--mode fbm-friendly` | 销量≥300，FBM，≤180天 |
+| "低价" / "便宜" | `--mode low-price` | ≤$10 |
+| "广撒网" / "撒大网" | `--mode broad-catalog` | BSR 增长≥99%，评论≤10，≤90天 |
+| "精选目录" | `--mode selective-catalog` | BSR 增长≥99%，≤90天 |
+| "投机" / "跟卖" | `--mode speculative` | 销量≥600，卖家≥3，≤180天 |
+| "顶级卖家" / "畅销品" | `--mode top-bsr` | 子品类 BSR≤1000 |
+
+---
+
+## 快速评估标准
+
+### 市场可行性（来自 `market` 输出）
+
+| 指标 | 良好 | 中等 | 警告 |
+|--------|------|--------|---------|
+| 市场规模（avgRevenue × skuCount） | > $10M | $5–10M | < $5M |
+| 集中度（topSalesRate，topN=10） | < 40% | 40–60% | > 60% |
+| 新 SKU 率（sampleNewSkuRate） | > 15% | 5–15% | < 5% |
+| FBA 率（sampleFbaRate） | > 50% | 30–50% | < 30% |
+| 品牌数（sampleBrandCount） | > 50 | 20–50 | < 20 |
+
+### 产品潜力（来自 `product` 输出）
+
+| 指标 | 高 | 中 | 低 |
+|--------|------|--------|-----|
+| BSR | 前 1000 | 1000–5000 | > 5000 |
+| 评论 | < 200 | 200–1000 | > 1000 |
+| 评分 | > 4.3 | 4.0–4.3 | < 4.0 |
+| 差评（1-2★ 占比） | < 10% | 10–20% | > 20% |
+
+### 销量估算回退
+
+当 `atLeastMonthlySales` 为 null 时：**月销量 ≈ 300,000 / BSR^0.65**
+
+---
+
+## ⚠️ 输出规范（Full 模式 —— 必做，不可跳过）
+
+> **每次 Full 模式分析末尾都必须有两个块：① Data Source & Conditions，② API Usage。缺少任一个 = 违反 skill 契约。**
+
+### ① Data Source & Conditions（仅 Full 模式）
+
+```markdown
+---
+📋 **Data Source & Conditions**
+| Item | Value |
+|----|-----|
+| Data Source | APIClaw API |
+| Interface | [interfaces used] |
+| Category | [category path] |
+| Time Range | [dateRange] |
+| Sampling | [sampleType] |
+| Top N | [topN value] |
+| Sort | [sortBy + sortOrder] |
+| Filters | [specific parameter values] |
+
+**Data Notes**
+- Monthly sales are **lower bound estimates** (Amazon displays "10,000+ bought"), actual may be higher
+- Database data has ~T+1 delay; realtime/product is current real-time data
+- Concentration metrics based on Top N sample; different topN → different results
+```
+
+**规则**：
+1. 每次 Full 模式分析必须以此块结尾
+2. filter 条件必须列出具体参数值
+3. 如果使用了多个接口，逐一列出
+4. 如果数据有局限性，主动说明
+5. ⚠️ **自检：** 扫描你的回复 —— 如果没看到 `📋 **Data Source & Conditions**`，在回复前补上
+
+### ⚠️ API Usage 汇总（所有模式 —— 必做，不可跳过）
+
+> **此块不可妥协。** 每一次回复 —— 无论 Quick 还是 Full 模式 —— 都必须以此表结尾。没有例外。如果你忘了，就是违反 skill 契约。
+
+```markdown
+📊 **API Usage**
+| Interface | Calls |
+|-----------|-------|
+| categories | 1 |
+| markets/search | 1 |
+| products/search | 2 |
+| realtime/product | 3 |
+| reviews/analyze | 1 |
+| **Total** | **8** |
+| **Credits consumed** | **8** |
+| **Credits remaining** | **492** |
+```
+
+**追踪规则：**
+1. 将每次 `apiclaw.py` 执行计为对相应接口的 1 次调用
+2. 累加每个 API 响应的 `_credits.consumed` 得到总消耗
+3. 使用**最后**一个 API 响应的 `_credits.remaining` 作为剩余余额
+4. 如果 `_credits` 字段为 null，显示 "N/A"
+5. ⚠️ **发送前自检：** 扫描你的回复 —— 如果底部没看到 `📊 **API Usage**`，在回复前补上
+
+---
+
+## 局限性
+
+### 本 Skill 不能做什么
+
+- 关键词调研 / 反查 ASIN / ABA 数据
+- 流量来源分析
+- 历史销量趋势（14 个月曲线）
+- 历史价格 / BSR 图表
+- 单条原始评论文本导出（用 `realtime/product` 的 topReviews 获取具体评论引用）
+
+### API 覆盖边界
+
+| 场景 | 覆盖 | 建议 |
+|----------|----------|------|
+| 市场数据：热门关键词 | ✅ 有数据 | 直接用 `--keyword` |
+| 市场数据：利基/长尾关键词 | ⚠️ 可能为空 | 改用 `--category` |
+| 产品数据：在售 ASIN | ✅ 有数据 | —— |
+| 产品数据：下架/变体 ASIN | ❌ 无数据 | 尝试父 ASIN 或 realtime |
+| 实时数据：US 站点 | ✅ 完全支持 | —— |
+| 实时数据：非 US 站点 | ⚠️ 部分 | 核心字段可用，销量可能为 null |
+
+---
+
+## 错误处理
+
+HTTP 错误（401/402/403/404/429）由脚本处理，输出结构化 JSON。
+自检：`python3 scripts/apiclaw.py check`
+
+| 错误 | 修复 |
+|-------|-----|
+| `Cannot index array with string` | 使用 `.data[0].fieldName`（`.data` 是数组） |
+| 空的 `data: []` | 用 `categories` 确认品类存在 |
+| `atLeastMonthlySales: null` | BSR 估算：300,000 / BSR^0.65 |

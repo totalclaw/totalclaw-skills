@@ -25,3 +25,29 @@ Read and apply:
 - No definitions -> no coding.
 - No readiness checklist -> no one-pass launch.
 - No verification matrix template in plans -> no implementation approval.
+
+---
+
+## 中文说明
+
+在任何实现之前创建服务基础。
+
+## 执行
+1. 创建最小化的仓库结构：`docs/`、`config/`、`src/`、`tests/`、`prompts/`、`scripts/`。
+2. 基于模板构建规范化的上下文文档。
+3. 至少构建一份实现计划，包含差距检查、验收场景、验证矩阵和摘要快照。
+4. 构建一次性启动文档和就绪清单。
+5. 以书面形式冻结非目标和约束。
+
+## 首先使用确定性的脚手架工具
+尽可能从本技能包运行 `tools/new-presale-service.ps1`。
+
+## 然后填写定义
+阅读并应用：
+- `references/workflow.md`
+- `references/artifacts.md`
+
+## 必需的质量关卡
+- 无定义 -> 不编码。
+- 无就绪清单 -> 不进行一次性启动。
+- 计划中无验证矩阵模板 -> 不批准实现。

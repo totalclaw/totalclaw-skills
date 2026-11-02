@@ -184,3 +184,176 @@ ORG/PROJECTS/<project>/
 ├── pipeline/              # Current run artifacts
 └── pipeline_archive/      # Historical runs
 ```
+
+---
+
+## 中文说明
+
+# Lattice
+
+Lattice 是一个面向 AI 代理团队的基于文件的操作系统。它用持久化文件取代易失的聊天窗口，使代理能够通过 8 阶段执行管道在漫长的迭代开发周期中稳定工作。
+
+**为什么选择 Lattice？**
+
+- **稳定的长期运行执行** — 文件驱动的状态机确保代理跨会话保持正轨。没有上下文窗口溢出，没有漂移。任务通过结构化迭代在数小时或数天内可靠完成。
+- **三层故障处理** — 当代理卡住时：(1) 模型升级使用更强的模型重试，(2) 同行咨询从多个模型并行收集意见，(3) 自动分类做出判断（放宽约束 / 推迟 / 阻塞等待人工）。大多数阻碍会自动解决。
+- **每阶段模型配置** — 思考密集阶段（规划、审查、架构）需要强推理模型；令牌密集阶段（实现、测试）可以使用成本高效的编码模型。这在不牺牲关键质量的前提下大幅降低了整体令牌成本。
+
+**示例模型分配（来自生产环境配置）：**
+
+| 阶段 | 模型层级 | 示例 |
+|-------|-----------|---------|
+| Constitute（架构） | 强推理 | Claude Opus |
+| Research | 强推理 | Gemini Pro |
+| Specify（设计） | 强推理 | Claude Opus |
+| Plan + Tasks | 强推理 | Claude Opus |
+| Implement | 成本高效编码 | GPT Codex |
+| Test | 成本高效编码 | GPT Codex |
+| Review | 强推理 | Claude Opus |
+| Gap Analysis | 强推理 | Gemini Pro |
+
+关键洞见：实现和测试消耗最多的令牌（编写/运行代码），但不需要最昂贵的模型。规划和审查消耗较少令牌但需要更深的推理。让模型强度匹配认知需求，而非令牌数量。
+- **多项目并行执行** — 同时运行多个项目，每个项目都有自己的 cron 调度协调器。结合 OpenClaw 的 cron 系统，各项目以独立节奏自主推进。
+
+模板捆绑在相对于此技能目录的 `templates/ORG/` 中。
+
+## 快速参考
+
+- 完整设计文档：`templates/ORG/PROJECTS/pipeline-framework/DESIGN.md`
+- 管道指南（所有代理）：`templates/ORG/PIPELINE_GUIDE.md`
+- 子代理指南：`templates/ORG/PROJECTS/pipeline-framework/templates/PIPELINE_GUIDE_FOR_SUBAGENTS.md`
+- 协调器提示模板：`templates/ORG/PROJECTS/pipeline-framework/templates/ORCHESTRATOR_PROMPT.template.md`
+- 阶段提示模板：`templates/ORG/PROJECTS/pipeline-framework/templates/PHASE_PROMPTS/`
+- 状态机模板：`templates/ORG/PROJECTS/pipeline-framework/templates/PIPELINE_STATE.template.json`
+
+---
+
+## 任务：初始化新组织（`lattice init`）
+
+### 1. 收集信息
+
+向用户询问：
+- **组织名称**（例如 "Acme Labs"）
+- **目标目录** — 在何处创建 `ORG/` 文件夹（默认：当前工作区根目录）
+- **部门** — 部门名称列表（例如 Research、Engineering、Reliability）
+- **首个项目**（可选）— 名称 + 一行描述
+
+保持对话式交流。不要一次性抛出所有问题。
+
+### 2. 搭建 ORG 目录
+
+将整个 `templates/ORG/` 目录复制到 `<target>/ORG/`。
+
+然后进行定制：
+
+1. **ORG_README.md** — 用用户的实际部门替换 §5 中的示例组织结构
+2. **TASKBOARD.md** — 保留模板结构不变（用户稍后填写优先级）
+3. **部门** — 对于用户列出的每个部门：
+   - 复制 `DEPARTMENTS/example-dept/` → `DEPARTMENTS/<dept-name>/`
+   - 在每个复制的部门中，将 CHARTER.md、RUNBOOK.md、HANDOFF.md 中的 `<Department Name>` 占位符替换为实际部门名称
+   - 将 STATE.json 重置为 `{"lastRun": null, "cursor": null, "notes": "Initial state"}`
+4. 创建真实部门后**删除** `DEPARTMENTS/example-dept/`（除非用户希望保留作为参考）
+
+### 3. 创建首个项目（如有请求）
+
+- 复制 `PROJECTS/example-project/` → `PROJECTS/<project-name>/`
+- 用项目名称更新 STATUS.md
+- 更新 DECISIONS.md 标题
+- 配置 PIPELINE_STATE.json（参见下方"配置管道状态"）
+- 创建真实项目后删除 `PROJECTS/example-project/`
+
+### 4. 配置管道状态
+
+阅读 `templates/ORG/PROJECTS/pipeline-framework/templates/PIPELINE_STATE.template.json` 作为参考。
+
+向用户询问：
+- **哪些代理**将运行每个阶段？（每个角色的 agentId — 或所有阶段用单个代理）
+- **每个阶段用哪些模型**？（或一个默认模型）
+- **升级链** — 从最便宜到最强的模型列表（例如 `["gflash", "gpro", "sonnet"]`）
+- **同行咨询模型** — 卡住时并行咨询哪些模型
+- **综合/分类模型** — 通常是可用的最强模型
+- **通知渠道**（可选）— 将管道状态更新发送到何处
+
+用这些值填充项目的 `PIPELINE_STATE.json`，替换所有 `<placeholder>` 标记。
+
+### 5. 设置协调器 Cron 任务
+
+阅读 `templates/ORG/PROJECTS/pipeline-framework/templates/ORCHESTRATOR_PROMPT.template.md`。
+
+使用 `cron` 工具创建一个 cron 任务：
+- **调度**：`every 30 minutes`（可调整）
+- **会话目标**：`isolated`
+- **载荷类型**：`agentTurn`
+- **模型**：用户选择的协调器模型
+- **消息**：协调器提示模板，填入所有 `<placeholder>` 标记：
+  - `<project>` → 项目名称
+  - `<org-root>` → ORG 目录的绝对路径
+  - `<project-root>` → 项目目录的绝对路径
+  - `<repo-root>` → 代码仓库的绝对路径（询问用户）
+  - 阶段提示路径 → 指向技能捆绑的阶段提示模板的绝对路径
+
+告诉用户 cron 任务 ID，以便他们日后管理。
+
+### 6. 总结
+
+打印简要总结：
+- ORG 目录位置
+- 已创建的部门
+- 已创建的项目
+- Cron 任务 ID 和调度
+- 提醒他们用初始优先级填写 TASKBOARD.md
+
+---
+
+## 任务：添加新项目（`lattice new-project`）
+
+1. 询问：项目名称、一行描述、代码仓库路径
+2. 复制 `templates/ORG/PROJECTS/example-project/` → `ORG/PROJECTS/<name>/`
+3. 定制 STATUS.md、DECISIONS.md、PIPELINE_STATE.json（同上步骤 3-4）
+4. 可选择为此项目创建一个新的协调器 cron 任务
+
+---
+
+## 任务：添加新部门（`lattice new-dept`）
+
+1. 询问：部门名称、使命（一句话）
+2. 复制 `templates/ORG/DEPARTMENTS/example-dept/` → `ORG/DEPARTMENTS/<name>/`
+3. 用部门名称和使命填写 CHARTER.md
+4. 更新 ORG_README.md §5 以包含新部门
+
+---
+
+## 任务：检查组织状态（`lattice status`）
+
+1. 阅读 `ORG/TASKBOARD.md` — 总结活动优先级
+2. 对于 `ORG/PROJECTS/` 中的每个项目：
+   - 阅读 `STATUS.md` — 当前阶段和进度
+   - 阅读 `PIPELINE_STATE.json` — 阶段状态、阻碍、运行编号
+3. 对于 `ORG/DEPARTMENTS/` 中的每个部门：
+   - 阅读 `HANDOFF.md` — 当前状态和阻碍
+4. 呈现简洁的状态报告
+
+---
+
+## 管道架构（供参考）
+
+### 8 个阶段
+```
+Constitute → Research → Specify → Plan+Tasks → Implement → Test → Review → Gap Analysis
+```
+
+### 3 层协助（当某阶段卡住时）
+1. **模型升级** — 用逐步更强的模型重试
+2. **同行咨询** — 并行多模型咨询 + 综合
+3. **自动分类** — 自动判断决定：RELAX（放宽约束）/ DEFER（下次迭代）/ BLOCK（等待人工）
+
+### 每个项目的关键文件
+```
+ORG/PROJECTS/<project>/
+├── STATUS.md              # Human-readable status
+├── DECISIONS.md           # Key decisions + rationale
+├── PIPELINE_STATE.json    # Phase state machine
+├── PIPELINE_LOG.jsonl     # Append-only history
+├── pipeline/              # Current run artifacts
+└── pipeline_archive/      # Historical runs
+```

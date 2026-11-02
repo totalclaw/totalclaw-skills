@@ -37,3 +37,41 @@ python3 scripts/download.py download "URL" "FORMAT_ID"
 ## Safety & Storage
 -   This skill is intended for temporary processing.
 -   **CRITICAL:** Always delete the downloaded file after the user receives it to maintain disk space.
+
+---
+
+## 中文说明
+
+# 通用视频下载器
+
+使用强大的 `yt-dlp` 工具从几乎任何平台下载视频。
+
+## 功能
+-   **平台支持：** YouTube、Instagram、TikTok、Twitter/X、Facebook 等众多平台。
+-   **质量选择：** 可从 144p 到 4K/8K 分辨率中选择。
+-   **自动清理：** 文件成功上传到聊天后会立即从服务器删除。
+-   **智能合并：** 自动将高质量视频流和音频流合并为单个 MP4 文件。
+
+## 工作流程
+1.  **触发：** 用户发送视频链接（例如 YouTube、Instagram）。
+2.  **信息收集：** 代理使用 `scripts/download.py info` 获取可用质量和视频标题。
+3.  **用户选择：** 代理向用户展示可用分辨率，并询问其偏好哪一种。
+4.  **下载：** 选定后，代理使用特定的 Format ID 运行 `scripts/download.py download`。
+5.  **交付：** 代理使用带 `filePath` 的 `message` 工具发送生成的文件。
+6.  **清理：** 消息成功发送后，代理**必须**立即使用 `rm` 从磁盘删除文件，以节省磁盘空间。
+
+## 代理使用方式
+
+### 1. 获取视频信息
+```bash
+python3 scripts/download.py info "URL"
+```
+
+### 2. 下载特定格式
+```bash
+python3 scripts/download.py download "URL" "FORMAT_ID"
+```
+
+## 安全与存储
+-   此技能用于临时处理。
+-   **关键：** 始终在用户收到文件后删除已下载的文件，以维护磁盘空间。

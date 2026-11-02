@@ -80,3 +80,84 @@ await account_summary();
 ## License
 
 MIT
+
+---
+
+## 中文说明
+
+# NEAR 多账户管理器
+
+一个安全且功能全面的 OpenClaw 技能，用于管理多个 NEAR Protocol 账户。在一个统一的界面中存储凭证、在账户间切换、查看余额、转账 NEAR，并跟踪你所有账户的交易。
+
+## 功能
+
+- 🔐 **安全凭证存储** - 使用 AES-256-CBC 对多个 NEAR 账户私钥进行加密存储
+- 🔄 **账户切换** - 快速设置并在活动账户间切换，操作无缝衔接
+- 💰 **余额管理** - 查看单个账户或一次性查看所有账户的余额
+- 💸 **NEAR 转账** - 用一条命令在账户间转账 NEAR
+- 📊 **账户摘要** - 获取所有受管账户的全面概览，包括总持仓
+- 📜 **交易跟踪** - 通过 NEAR explorer 查看账户信息和交易历史
+- 📤 **导出/导入** - 备份和恢复账户信息（出于安全考虑不含私钥）
+- 🗑️ **账户管理** - 添加、移除和管理账户，并带有确认保护机制
+
+## 使用场景
+
+- **开发者** - 在开发过程中管理多个测试网和主网账户
+- **交易者** - 跟踪多个交易账户的余额
+- **组织** - 管理团队账户并在它们之间快速切换
+- **DeFi 用户** - 监控并在账户间转移资金，用于流动性挖矿或质押
+- **高级用户** - 集中管理 NEAR 投资组合
+
+## 要求
+
+- Node.js 运行时（随 OpenClaw 捆绑）
+- 有效的 NEAR Protocol 账户
+- 格式为 `ed25519:...` 的私钥
+
+## 使用示例
+
+### 添加一个 NEAR 账户
+```javascript
+await add_account({
+  accountId: "myaccount.near",
+  privateKey: "ed25519:4K...",
+  name: "Main Wallet"
+});
+```
+
+### 查看所有余额
+```javascript
+await get_all_balances();
+```
+
+### 转账 NEAR
+```javascript
+await transfer({
+  to: "recipient.near",
+  amount: "5.0"
+});
+```
+
+### 获取账户摘要
+```javascript
+await account_summary();
+```
+
+## 安全特性
+
+- **AES-256-CBC 加密** - 所有私钥在静态存储时均被加密
+- **自定义加密密钥** - 通过 `NEAR_SKILL_KEY` 环境变量设置
+- **需要确认** - 移除账户需要显式确认
+- **不导出密钥** - 出于安全考虑，导出功能不含私钥
+- **本地存储** - 数据绝不离开你的机器，除非显式导出
+
+## 技术细节
+
+- 使用 NEAR SDK（near-api-js）进行区块链交互
+- 支持 NEAR 主网（可通过配置启用测试网支持）
+- 加密数据存储在 `~/.openclaw/skills/near-multi-account-manager/`
+- 通过单独的文件跟踪活动账户以便快速访问
+
+## License
+
+MIT

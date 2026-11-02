@@ -117,3 +117,121 @@ cd {baseDir} && go build -o .bin/kagi-fastgpt .
 Alternatively, just run `{baseDir}/kagi-fastgpt.sh` directly — the wrapper auto-builds on first run if Go is available.
 
 The binary has no external dependencies — only the Go standard library.
+
+---
+
+## 中文说明
+
+# Kagi FastGPT
+
+使用 [Kagi's FastGPT API](https://help.kagi.com/kagi/api/fastgpt.html) 获取带有引用网络来源的 AI 生成答案。FastGPT 在底层运行完整的网络搜索，并将结果综合成简洁的答案——非常适合事实性问题、API 查询和时事查询。
+
+本技能使用一个 Go 二进制文件，以实现快速启动且无运行时依赖。该二进制文件可以下载预构建版本，也可以从源码编译。
+
+## 设置
+
+需要一个启用了 API 访问权限的 Kagi 账户。使用与 `kagi-search` 技能相同的 `KAGI_API_KEY`。
+
+1. 在 https://kagi.com/signup 创建账户
+2. 进入 Settings → Advanced → API portal: https://kagi.com/settings/api
+3. 生成一个 API Token
+4. 在此充值：https://kagi.com/settings/billing_api
+5. 添加到你的 shell 配置文件（`~/.profile` 或 `~/.zprofile`）：
+   ```bash
+   export KAGI_API_KEY="your-api-key-here"
+   ```
+6. 安装二进制文件——参见下方的 [Installation](#installation)
+
+## 定价
+
+每次查询 1.5¢（每 1000 次查询 15 美元）。缓存的响应免费。
+
+## 用法
+
+```bash
+{baseDir}/kagi-fastgpt.sh "query"                        # Ask a question (default)
+{baseDir}/kagi-fastgpt.sh "query" --json                 # JSON output
+{baseDir}/kagi-fastgpt.sh "query" --no-refs              # Answer only, no references
+{baseDir}/kagi-fastgpt.sh "query" --no-cache             # Bypass response cache
+{baseDir}/kagi-fastgpt.sh "query" --timeout 60           # Custom timeout (default: 30s)
+```
+
+### 选项
+
+| Flag | 说明 |
+|------|-------------|
+| `--json` | 输出 JSON（见下文） |
+| `--no-refs` | 在文本输出中抑制引用 |
+| `--no-cache` | 绕过缓存响应（用于时效性查询） |
+| `--timeout <sec>` | HTTP 超时时间（秒）（默认：30） |
+
+## 输出
+
+### 默认（文本）
+
+打印综合后的答案，后跟一个带编号的引用列表：
+
+```
+Python 3.11 was released on October 24, 2022 and introduced several improvements...
+
+--- References ---
+[1] What's New In Python 3.11 — Python 3.11.3 documentation
+    https://docs.python.org/3/whatsnew/3.11.html
+    The headline changes in Python 3.11 include significant performance improvements...
+[2] ...
+```
+
+Token 用量和 API 余额会打印到 stderr。
+
+### JSON（`--json`）
+
+返回一个包含以下内容的 JSON 对象：
+
+- `query` — 原始查询
+- `output` — 综合后的答案
+- `tokens` — 消耗的 token 数
+- `references[]` — `{ title, url, snippet }` 对象的数组
+- `meta` — API 元数据（`id`、`node`、`ms`）
+
+## 何时使用
+
+- **使用 kagi-fastgpt**：当你需要从网络来源综合得出的直接答案时（例如："上个月发布的 X 是哪个版本？"、"如何配置 Y？"）
+- **使用 kagi-search**：当你需要原始搜索结果以便自己扫描、对比或从中提取数据时
+- **使用 web-browser**：当你需要与页面交互，或内容隐藏在 JavaScript 之后时
+
+## 安装
+
+### 选项 A — 下载预构建二进制文件（无需 Go）
+
+```bash
+OS=$(uname -s | tr '[:upper:]' '[:lower:]')
+ARCH=$(uname -m)
+case "$ARCH" in
+  x86_64)        ARCH="amd64" ;;
+  aarch64|arm64) ARCH="arm64" ;;
+esac
+
+TAG=$(curl -fsSL "https://api.github.com/repos/joelazar/kagi-skills/releases/latest" | grep '"tag_name"' | cut -d'"' -f4)
+BINARY="kagi-fastgpt_${TAG}_${OS}_${ARCH}"
+
+mkdir -p {baseDir}/.bin
+curl -fsSL "https://github.com/joelazar/kagi-skills/releases/download/${TAG}/${BINARY}" \
+  -o {baseDir}/.bin/kagi-fastgpt
+chmod +x {baseDir}/.bin/kagi-fastgpt
+
+# Verify checksum (recommended)
+curl -fsSL "https://github.com/joelazar/kagi-skills/releases/download/${TAG}/checksums.txt" | \
+  grep "${BINARY}" | sha256sum --check
+```
+
+预构建二进制文件适用于 Linux 和 macOS（amd64 + arm64）以及 Windows（amd64）。
+
+### 选项 B — 从源码构建（需要 Go 1.26+）
+
+```bash
+cd {baseDir} && go build -o .bin/kagi-fastgpt .
+```
+
+或者，直接运行 `{baseDir}/kagi-fastgpt.sh`——如果 Go 可用，封装脚本会在首次运行时自动构建。
+
+该二进制文件没有外部依赖——仅依赖 Go 标准库。

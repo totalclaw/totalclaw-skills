@@ -148,3 +148,145 @@ Example output:
 - `stats.mjs` - Aggregate statistics for a time period
 - `realtime.mjs` - Current visitor count
 - `breakdown.mjs` - Detailed breakdown by dimension
+
+---
+
+## 中文说明
+
+# Plausible Analytics
+
+## 概览
+
+从 Plausible Analytics API 检索和分析网站分析数据。支持实时访问者跟踪、历史统计、流量来源分析，以及按页面、来源或国家/地区的详细细分。
+
+## 快速开始
+
+所有脚本都需要 `PLAUSIBLE_API_KEY` 环境变量。Site ID 可通过 `PLAUSIBLE_SITE_ID` 环境变量提供，或作为脚本参数提供。
+
+```bash
+# 设置 API 密钥
+export PLAUSIBLE_API_KEY="your-api-key"
+
+# 快速示例：获取今天的统计数据
+node scripts/stats.mjs example.com --period day
+```
+
+## 实时访问者
+
+查看当前有多少人正在浏览你的网站：
+
+```bash
+node scripts/realtime.mjs <site-id>
+```
+
+示例输出：
+```json
+{
+  "visitors": 42
+}
+```
+
+## 统计数据
+
+获取某时间段内的页面浏览量、访问者数、跳出率和访问时长：
+
+```bash
+node scripts/stats.mjs <site-id> [--period day|7d|30d|month|6mo|12mo] [--date YYYY-MM-DD]
+```
+
+参数：
+- `period` - 要查询的时间段（默认：`day`）
+- `date` - 该时间段的特定日期（默认：今天）
+
+示例：
+```bash
+# 获取今天的统计数据
+node scripts/stats.mjs example.com
+
+# 获取最近 7 天
+node scripts/stats.mjs example.com --period 7d
+
+# 获取特定月份的统计数据
+node scripts/stats.mjs example.com --period month --date 2026-02-01
+```
+
+示例输出：
+```json
+{
+  "results": {
+    "visitors": {
+      "value": 1234
+    },
+    "pageviews": {
+      "value": 5678
+    },
+    "bounce_rate": {
+      "value": 45
+    },
+    "visit_duration": {
+      "value": 180
+    }
+  }
+}
+```
+
+## 详细细分
+
+按特定维度（页面、来源、国家/地区等）分析流量：
+
+```bash
+node scripts/breakdown.mjs <site-id> <property> [--period day|7d|30d] [--limit N]
+```
+
+属性：
+- `visit:source` - 流量来源（Google、Twitter、direct 等）
+- `visit:referrer` - 引荐 URL
+- `visit:utm_medium` / `visit:utm_source` / `visit:utm_campaign` - UTM 参数
+- `visit:device` - 桌面端 vs 移动端
+- `visit:browser` - 浏览器细分
+- `visit:os` - 操作系统
+- `visit:country` - 国家/地区
+- `event:page` - 热门页面
+
+示例：
+```bash
+# 最近 7 天的前 10 个页面
+node scripts/breakdown.mjs example.com event:page --period 7d --limit 10
+
+# 今天的流量来源
+node scripts/breakdown.mjs example.com visit:source
+
+# 最近 30 天的国家/地区
+node scripts/breakdown.mjs example.com visit:country --period 30d
+```
+
+示例输出：
+```json
+{
+  "results": [
+    {
+      "page": "/",
+      "visitors": 542,
+      "pageviews": 1024
+    },
+    {
+      "page": "/about",
+      "visitors": 123,
+      "pageviews": 145
+    }
+  ]
+}
+```
+
+## 环境变量
+
+- `PLAUSIBLE_API_KEY`（必需）- 你的 Plausible API 密钥
+- `PLAUSIBLE_SITE_ID`（可选）- 要使用的默认 site ID
+
+## 资源
+
+### scripts/
+
+- `stats.mjs` - 某时间段的聚合统计数据
+- `realtime.mjs` - 当前访问者数
+- `breakdown.mjs` - 按维度的详细细分

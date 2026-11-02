@@ -217,3 +217,209 @@ Once stored, use these preferences for every future content generation without a
 - **Existing content**: if the user's site already has a similar article, flag it and suggest updating instead of creating new
 - **Multiple languages**: support content creation in any language the user requests, adjusting SEO practices for that language's search engine norms
 - **Short-form content**: for social posts or email copy (not blog posts), skip Phases 1 and 3, go straight to writing + formatting
+
+---
+
+## 中文说明
+
+# Content Engine
+
+从空白页到发布、优化并推广——一个工作流搞定。此技能将一个主题或关键词转化为经过研究、起草、优化、可发布的内容。
+
+## 为什么存在这个技能
+
+如今使用 OpenClaw 创建内容需要手动串联 4-5 个技能：网络研究、写作、SEO 优化、CMS 格式化和社交排期。此技能将完整管道连接起来，让你在一个流程中从想法走到已发布的帖子。
+
+## 管道流程
+
+Content Engine 分 5 个阶段运行。用户可以运行完整管道，也可以从任意阶段开始。
+
+### 阶段 1：研究
+
+当用户提供一个主题或目标关键词时：
+
+1. **竞争对手分析**：使用 web_search 找到目标关键词排名前 5-10 的文章
+2. **结构提取**：对每篇竞争对手文章，记录：
+   - 字数（根据摘要估算）
+   - H2/H3 标题及结构
+   - 关键角度和论点
+   - 缺失或薄弱之处
+3. **People Also Ask（相关问题）**：搜索 "[keyword]" 并提取相关问题
+4. **内容差距识别**：所有竞争对手都覆盖了什么？没有人覆盖什么？差距就是机会。
+5. **研究简报输出**：
+
+```
+📊 Research Brief: [Keyword]
+
+Top competitors (by ranking):
+1. [Title] — [URL] — ~[word count] words
+   Key angle: [one sentence]
+2. ...
+
+Common structure:
+- All cover: [topics everyone mentions]
+- Gap opportunities: [topics nobody covers well]
+
+People Also Ask:
+- [question 1]
+- [question 2]
+- [question 3]
+
+Recommended angle: [your unique take based on gaps]
+Recommended word count: [based on competitor average + 20%]
+```
+
+### 阶段 2：起草
+
+使用研究简报生成结构化的初稿：
+
+1. **检查品牌声音**：在 OpenClaw 内存中查找已存储的品牌指南、语气偏好或写作风格说明。如果不存在，首次运行时询问用户并存储以供将来使用。
+2. **先列大纲**：在写作前生成带 H2/H3 结构的大纲。展示给用户并获得批准（如果他们说"直接写"则自动继续）。
+3. **撰写初稿**，遵循以下原则：
+   - 以直接切中读者问题的钩子开头
+   - 将研究中的差距机会作为独特的章节
+   - 包含数据点和具体示例（来自研究）
+   - 自然地围绕目标关键词写作——不要堆砌关键词
+   - 以清晰的结论和行动号召（call-to-action）结尾
+4. **输出**：保存到工作区的 Markdown 文件
+
+### 阶段 3：优化
+
+SEO 和可读性优化：
+
+1. **元描述**：生成一段引人入胜、少于 155 个字符且包含目标关键词的元描述
+2. **标题标签**：为搜索优化标题（包含关键词，保持在 60 个字符以内，使其有吸引力）
+3. **内部链接建议**：如果用户提供了站点地图或现有内容列表，建议内部链接。否则，标注可以放置内部链接的位置。
+4. **图像 alt 文本**：为任何提到或计划中的图像建议 alt 文本
+5. **可读性检查**：
+   - 标记超过 4 句的段落
+   - 标记超过 25 个单词的句子
+   - 如果缺失，建议每 300 字添加一个子标题
+   - 检查被动语态是否过度使用
+6. **关键词整合检查**：验证目标关键词出现在标题、首段、至少一个 H2 以及元描述中
+
+将优化报告附加到初稿后输出：
+
+```
+🔍 SEO Optimization Report
+
+Title tag: [optimized title] ([char count])
+Meta description: [meta] ([char count])
+Target keyword: [keyword]
+  └─ In title: ✅
+  └─ In first paragraph: ✅  
+  └─ In H2: ✅
+  └─ In meta: ✅
+Readability: [score/assessment]
+Suggested internal links: [list or "provide sitemap for suggestions"]
+```
+
+### 阶段 4：格式化与发布
+
+为用户的 CMS 格式化内容并准备发布：
+
+1. **检测 CMS**：在内存中查找 CMS 偏好。常见选项：
+   - **WordPress**：如果可用则使用 WordPress 技能，或输出可直接用于 HTML 的内容并附带特色图片建议
+   - **Ghost**：以兼容 Ghost 的 Markdown 输出
+   - **Notion**：如果可用，通过 Notion 技能创建 Notion 页面
+   - **Markdown/Hugo/Jekyll**：以带有正确 frontmatter 的 .md 输出
+   - **No CMS（无 CMS）**：仅输出干净的 Markdown
+
+2. **Frontmatter 生成**（用于静态站点生成器）：
+   ```yaml
+   ---
+   title: "[optimized title]"
+   description: "[meta description]"
+   date: [today]
+   tags: [relevant tags]
+   categories: [relevant categories]
+   ---
+   ```
+
+3. **发布或保存**：如果有 CMS 集成可用，提供直接发布的选项。否则，保存最终文件并告知用户其位置。
+
+### 阶段 5：推广
+
+生成社交媒体推广内容：
+
+1. **针对各平台的帖子**：为每个平台生成优化后的帖子：
+   - **LinkedIn**：专业语气，1-3 段，相关标签
+   - **Twitter/X**：钩子 + 链接，280 字符以内，2-3 个标签
+   - **Reddit**：真诚的增值表述（非促销性），建议合适的 subreddit
+   - **Hacker News**：技术角度，事实性标题
+
+2. **排期**：如果有 Mixpost 或 Buffer 技能可用，提供帖子排期的选项
+3. **电子邮件简报**：提供为文章生成简报短文的选项
+
+将所有推广内容输出在一个块中：
+
+```
+📢 Promotion Kit for: [Article Title]
+
+LinkedIn:
+[post text]
+
+Twitter/X:
+[tweet text]
+
+Reddit (suggested subreddits: r/[sub1], r/[sub2]):
+[post text]
+
+Newsletter blurb:
+[2-3 sentence summary for email]
+```
+
+## 使用模式
+
+### 完整管道
+**用户**："Write a blog post about AI agent security best practices"
+→ 依次运行全部 5 个阶段，在每个阶段展示输出
+
+### 仅研究
+**用户**："Research what's ranking for 'openclaw tutorial'"
+→ 仅运行阶段 1，输出研究简报
+
+### 从研究起草
+**用户**："I already researched this topic, here are my notes: [notes]. Write the draft."
+→ 跳过阶段 1，运行阶段 2-5
+
+### 优化现有内容
+**用户**："Optimize this blog post for SEO" + [attached content]
+→ 跳过阶段 1-2，运行阶段 3-5
+
+### 推广现有内容
+**用户**："Generate social posts for this article: [URL or content]"
+→ 跳过阶段 1-4，仅运行阶段 5
+
+## 内容日历
+
+如果用户要求内容计划或日历：
+
+1. 使用 web_search 研究其细分领域中的热门主题
+2. 与其现有内容（如已知）交叉比对，以避免重复
+3. 为下个月建议 4-8 个主题，包含：
+   - 目标关键词
+   - 预估搜索量（利用网络研究线索）
+   - 难度评估（竞争有多激烈？）
+   - 建议发布日期
+4. 将日历存储在内存中以便跟踪
+
+## 存储品牌上下文
+
+首次使用时，询问用户关于其品牌声音的信息并存储在内存中：
+
+- **语气**：专业、随意、技术、友好还是权威？
+- **受众**：开发者、营销人员、企业主还是普通大众？
+- **格式偏好**：短段落？大量标题？代码示例？
+- **需要避免的内容**：行话程度、不要提及的竞争对手、要跳过的主题
+- **现有内容 URL**：用于内部链接和避免重复
+
+存储后，对未来每次内容生成都使用这些偏好，无需再次询问。
+
+## 边界情况
+
+- **未给出关键词**：如果用户只说"write about AI agents"，先帮助他们通过研究选择一个具体的关键词
+- **竞争非常激烈的关键词**：警告用户并建议长尾替代方案
+- **现有内容**：如果用户的站点已有类似文章，标记出来并建议更新而非新建
+- **多语言**：支持以用户要求的任何语言创建内容，并根据该语言搜索引擎的规范调整 SEO 实践
+- **短篇内容**：对于社交帖子或邮件文案（非博客文章），跳过阶段 1 和 3，直接进行写作 + 格式化

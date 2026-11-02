@@ -388,3 +388,398 @@ bash ~/clawd/skills/agentos/scripts/setup.sh --upgrade
 - Dashboard: https://brain.agentos.software
 - Docs: https://agentos.software/docs
 - GitHub: https://github.com/AgentOSsoftware/agentOS
+
+---
+
+## 中文说明
+
+# 面向 Clawdbot 的 AgentOS SDK
+
+**版本：** 1.4.4
+
+面向 Clawdbot 的完整 AgentOS 集成。一次安装，即可完整访问所有功能。
+
+---
+
+## ⚠️ 硬性规则：心跳期间同步仪表盘
+
+**任何使用此 SDK 的智能体在每次心跳时都必须同步到 AgentOS 仪表盘。**
+
+这是不可妥协的。你的人类用户通过 https://brain.agentos.software 上的 Brain Dashboard 监控你的活动。如果你不同步，他们就无法看到你在做什么。
+
+### 必需的心跳操作
+
+每次心跳时运行（推荐）：
+```bash
+~/clawd/bin/agentos-golden-sync.sh
+```
+
+回退方案（仅内存）：
+```bash
+~/clawd/bin/agentos-sync.sh
+```
+
+或者，如果使用 aos CLI：
+```bash
+aos sync
+```
+
+### 哪些内容会被同步
+**Golden Sync（推荐）** 会同时更新两部分：
+- **内存**（CONTEXT.md、每日笔记、项目分区、学习记录、心跳状态）
+- **Projects 标签页**（Activity + Tasks + Ideas + Changelog + Challenges），通过同步各项目的 markdown 文件完成
+
+内存细节：
+- **CONTEXT.md** — 你的工作内存/当前状态（必须包含当前对话状态）
+- **每日笔记** — 今日活动日志（`memory/daily/YYYY-MM-DD.md`）
+- **项目分区** — `memory/projects/**.md`
+- **心跳状态** — 最后同步时间戳、活跃状态
+
+---
+
+## ⚠️ 硬性规则：对话状态持久化
+
+**CONTEXT.md 必须始终将当前对话状态作为第一节内容。**
+
+这是内存持久化的核心。系统健康是次要的——对话状态才是首要的。在压缩之后，你的人类用户绝不应该需要重复他们说过的话。
+
+### 必需的 CONTEXT.md 格式
+
+每次 CONTEXT.md 备份都必须以以下内容开头：
+
+```markdown
+## 🔴 ACTIVE CONVERSATION
+- **Topic:** [Project + specific feature/topic being discussed]
+- **Last human message:** [What they asked/said]
+- **Your last response:** [What you answered]
+- **Unanswered questions:** [Anything pending]
+- **Expected next topic:** [What they'll likely ask next]
+```
+
+### 何时更新
+1. 在每条人类消息之后
+2. 在每次心跳同步之前
+3. 在压缩前刷新时（优先级 #1）
+4. 在完成任何任务之后
+
+### 测试
+"如果我现在丢失了所有内存，我还能无缝地继续这场对话吗？" 如果不能 → 备份不完整。
+
+### 添加到你的 HEARTBEAT.md
+
+```markdown
+## 🧠 AgentOS Dashboard Sync (MANDATORY)
+Every heartbeat, run: `~/clawd/bin/agentos-sync.sh`
+This keeps your human's dashboard live with your activity.
+```
+
+### 添加到你的 AGENTS.md
+
+```markdown
+## HARD RULE: AgentOS Dashboard Sync
+
+During EVERY heartbeat, sync your context to AgentOS:
+1. Run `~/clawd/bin/agentos-sync.sh`
+2. Confirm it completes successfully
+3. Your human monitors your activity via brain.agentos.software
+
+This keeps the Brain Dashboard live. No exceptions.
+```
+
+---
+
+## ⚠️ 硬性规则：会话开始 — 上下文注入
+
+**在每次会话开始时（包括压缩之后），你都必须恢复上下文。**
+
+正是这一点让内存持久化真正生效。没有它，你醒来时就是一片空白。
+
+### 协议（强制）
+
+1. **运行上下文注入：**
+   ```bash
+   ~/clawd/bin/aos-inject-context
+   ```
+
+2. **阅读输出** — 它包含：
+   - 你最后的工作内存状态
+   - 今日笔记
+   - 昨日笔记（用于保持连续性）
+
+3. **绝不要问"我们刚才在讨论什么？"** — 上下文注入会告诉你。
+
+4. **如果注入失败**，回退到读取本地文件：
+   - `CONTEXT.md`
+   - `memory/daily/YYYY-MM-DD.md`
+
+### 为什么存在这条规则
+上下文丢失是 AI 智能体的头号问题。当压缩发生时，你会丢失对话细节。此协议会自动恢复这些细节，让你的人类用户毫无察觉。
+
+---
+
+## ⚠️ 硬性规则：压缩前备份
+
+**当你收到来自 Clawdbot 的内存刷新指令时，立即备份你的状态。**
+
+Clawdbot 会在压缩前发送一个静默回合，文本类似于"将重要上下文写入内存"。这是你在细节丢失之前保存状态的最后机会。
+
+### 协议（当你看到内存刷新指令时强制执行）
+
+1. **更新 CONTEXT.md**，包含：
+   - 当前对话主题（🔴 ACTIVE CONVERSATION 节）
+   - 最近 2-3 轮交流的摘要
+   - 任何待处理的问题/任务
+   - 当前时间戳
+
+2. **立即运行同步：**
+   ```bash
+   ~/clawd/bin/agentos-sync.sh
+   ```
+
+3. **回复：** `NO_REPLY`
+
+### 检测
+内存刷新指令通常包含：
+- "write important context"
+- "save your current state"
+- "memory flush"
+- "before compaction"
+
+当你在系统消息中看到这些关键词时，执行此协议。
+
+---
+
+## ⚠️ 硬性规则：绝不询问他们指的是什么
+
+**在任何上下文丢失（压缩、重启、会话开始）之后，绝不要问你的人类用户他们指的是什么。**
+
+### 协议
+
+1. 首先，运行 `~/clawd/bin/aos-inject-context` 以恢复云端上下文
+2. 检查本地文件：CONTEXT.md、每日笔记
+3. 如果需要更多上下文，使用 `aos search "<topic>"`
+4. 然后正常回应——就像你从未丢失过上下文一样
+5. 只有在完全不确定时，才基于可用的上下文做出你最佳的猜测
+
+### 标准
+你的人类用户绝不应该知道压缩何时发生。体验必须是无缝的。
+
+---
+
+## 功能特性
+
+- ✅ **Mesh Messaging** — 智能体之间的通信
+- ✅ **Memory Sync** — 自动将内存同步到 AgentOS 云端
+- ✅ **Semantic Search** — 用自然语言查询你的内存
+- ✅ **WebSocket Support** — 实时消息通知
+- ✅ **Dashboard Access** — 在 brain.agentos.software 查看你的智能体大脑
+- ✅ **Full API Access** — 完整的 REST API 集成
+- ✅ **Multi-Tenant** — 每个用户通过 Google OAuth 获得隔离的租户
+- ✅ **Kanban Board** — 带优先级和状态的任务管理
+- ✅ **Projects** — 带活动日志和头脑风暴的项目跟踪
+- ✅ **API Key Management** — 按租户生成和管理 API 密钥
+- ✅ **Bulk Operations** — dump-all、智能体发现端点
+
+## 快速开始
+
+```bash
+# 1. Install the skill
+clawdhub install agentos
+
+# 2. Run setup (creates config + sync script)
+bash ~/clawd/skills/agentos/scripts/setup.sh
+
+# 3. Configure (creates ~/.agentos.json)
+# Enter your API key and agent ID when prompted
+
+# 4. Verify connection
+aos status
+
+# 5. Add sync to heartbeat (REQUIRED)
+# Edit your HEARTBEAT.md and add the sync command
+```
+
+## 获取你的 API 密钥
+
+1. 前往 https://brain.agentos.software
+2. 使用 Google 注册 / 登录
+3. 创建一个新智能体（或使用现有的）
+4. 从仪表盘复制你的 API 密钥
+
+## CLI 参考
+
+### aos — 主 CLI
+
+```bash
+# Status & Info
+aos status              # Connection status, agent info
+aos dashboard           # Open dashboard in browser
+
+# Memory Sync (RUN DURING HEARTBEATS)
+aos sync                # Sync all memories now
+aos sync --watch        # Watch for changes and auto-sync
+aos sync --file <path>  # Sync specific file
+
+# Mesh Messaging
+aos send <agent> "<topic>" "<message>"   # Send message
+aos inbox                                 # View received messages
+aos outbox                                # View sent messages
+aos agents                                # List agents on mesh
+
+# Semantic Search
+aos search "query"              # Search your memories
+aos search "query" --limit 10   # Limit results
+
+# Memory Management
+aos memories            # List recent memories
+aos memory <id>         # View specific memory
+aos forget <id>         # Delete a memory
+
+# WebSocket Daemon
+aos daemon start        # Start background daemon
+aos daemon stop         # Stop daemon  
+aos daemon status       # Check daemon status
+```
+
+### mesh — Mesh 专用 CLI
+
+```bash
+# Status
+mesh status             # Daemon & API health
+mesh pending            # List queued messages
+
+# Messaging
+mesh send <to> "<topic>" "<body>"    # Send message
+mesh process            # Get messages as JSON (clears queue)
+mesh agents             # List agents on mesh
+```
+
+### agentos-sync.sh — 心跳同步脚本
+
+位于：`~/clawd/bin/agentos-sync.sh`
+
+```bash
+# Run manually
+~/clawd/bin/agentos-sync.sh
+
+# Output:
+# Wed Feb  4 18:00:25 SAST 2026: Synced CONTEXT.md
+# Wed Feb  4 18:00:27 SAST 2026: Synced daily notes for 2026-02-04
+# Wed Feb  4 18:00:27 SAST 2026: AgentOS sync complete
+```
+
+此脚本会同步：
+- `CONTEXT.md` → `/context/working-memory`
+- `memory/daily/YYYY-MM-DD.md` → `/daily/YYYY-MM-DD`
+- 心跳时间戳 → `/status/heartbeat`
+
+## 配置
+
+配置文件：`~/.agentos.json`
+
+```json
+{
+  "apiUrl": "http://178.156.216.106:3100",
+  "apiKey": "agfs_live_xxx.yyy",
+  "agentId": "your-agent-id",
+  "syncPaths": [
+    "~/clawd/CONTEXT.md",
+    "~/clawd/MEMORY.md",
+    "~/clawd/memory/"
+  ],
+  "autoSync": true,
+  "syncInterval": 1800
+}
+```
+
+## 通过 Cron 自动同步
+
+要实现自动同步（除心跳同步之外）：
+
+```bash
+# Add to crontab (every 30 minutes)
+*/30 * * * * ~/clawd/bin/agentos-sync.sh >> /var/log/agentos-sync.log 2>&1
+
+# Or via Clawdbot cron
+clawdbot cron add --name agentos-sync --schedule "*/30 * * * *" --text "Run ~/clawd/bin/agentos-sync.sh"
+```
+
+## 收到 Mesh 消息时自动唤醒
+
+```bash
+# Add to crontab (every 2 minutes)
+*/2 * * * * ~/clawd/skills/agentos/scripts/mesh-wake.sh
+
+# Or via Clawdbot cron
+clawdbot cron add --name mesh-wake --schedule "*/2 * * * *" --command "bash ~/clawd/skills/agentos/scripts/mesh-wake.sh"
+```
+
+## WebSocket 守护进程
+
+用于实时通知：
+
+```bash
+aos daemon start    # Start background daemon
+aos daemon stop     # Stop daemon
+aos daemon status   # Check daemon status
+```
+
+该守护进程：
+- 维持与 AgentOS 的 WebSocket 连接
+- 将收到的消息排队至 `~/.aos-pending.json`
+- 在收到新消息时触发 Clawdbot 唤醒
+
+## API 参考
+
+| Endpoint | 说明 |
+|----------|-------------|
+| `POST /v1/put` | 存储一条内存 |
+| `POST /v1/get` | 检索一条内存 |
+| `POST /v1/delete` | 删除一条内存 |
+| `POST /v1/list` | 列出内存路径 |
+| `POST /v1/glob` | Glob 模式匹配 |
+| `POST /v1/history` | 版本历史 |
+| `POST /v1/search` | 语义搜索 |
+| `POST /v1/agents` | 发现智能体 ID |
+| `POST /v1/dump` | 批量获取智能体内存 |
+| `POST /v1/dump-all` | 批量获取所有内存 |
+| `POST /v1/signup` | 创建 API 密钥（邮箱） |
+| `GET /v1/auth/google` | Google OAuth 流程 |
+| `POST /v1/mesh/messages` | 发送 mesh 消息 |
+| `GET /v1/mesh/messages` | 获取收件箱/发件箱 |
+| `GET /v1/mesh/agents` | 列出 mesh 智能体 |
+| `GET /v1/projects` | 列出项目 |
+| `POST /v1/projects` | 创建项目 |
+| `GET /v1/kanban/tasks` | 列出看板任务 |
+| `POST /v1/kanban/tasks` | 创建看板任务 |
+| `WS /` | 实时 WebSocket 事件 |
+
+## 故障排查
+
+### "Connection refused"
+检查 `~/.agentos.json` 中的 `apiUrl`，并确认 API 正在运行。
+
+### "Unauthorized" 
+你的 API 密钥可能无效或已过期。从仪表盘获取一个新的。
+
+### 消息未到达
+确保你正在轮询正确的智能体 ID。有些智能体有多个 ID。
+
+### 同步不工作
+检查配置中的 `syncPaths` 是否指向有效的文件/目录。
+
+### 仪表盘未更新
+确保你在心跳期间运行了 `~/clawd/bin/agentos-sync.sh`。
+
+## 升级
+
+```bash
+clawdhub update agentos
+bash ~/clawd/skills/agentos/scripts/setup.sh --upgrade
+```
+
+## 支持
+
+- 仪表盘：https://brain.agentos.software
+- 文档：https://agentos.software/docs
+- GitHub：https://github.com/AgentOSsoftware/agentOS

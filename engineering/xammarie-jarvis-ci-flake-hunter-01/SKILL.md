@@ -37,3 +37,41 @@ Deliver a concrete, reusable workflow for development tasks.
 ## Example prompts
 - "Use this skill to turn my messy notes into a production-ready plan."
 - "Run this skill and give me a risk-first action sequence with acceptance checks."
+
+---
+
+## 中文说明
+
+# Jarvis Ci Flake Hunter 01
+
+为开发任务提供一套具体、可复用的工作流。
+
+## 输入
+- 期望的结果与截止时间
+- 约束条件（时间、工具、风险承受度）
+- 可用的素材（代码、文档、截图、日志）
+
+## 行动手册
+1. 用可衡量的方式定义成功与失败标准。
+2. 在扩大投入之前，先构建一条最小可行的执行路径。
+3. 分检查点执行；在每个检查点记录证据。
+4. 在最终确定建议之前应用质量关卡。
+5. 交付可直接落地的产出和后续行动。
+
+## 质量关卡
+- 仅采纳有证据支撑的论断。
+- 明确说明假设与权衡。
+- 对有风险的操作，优先选择可逆的变更。
+- 为每个后续步骤明确负责人 + 预计完成时间。
+- 如果主方案失败，提供一个备选方案。
+
+## 输出格式
+- 情况摘要（最多 5 行）
+- 主要发现（按影响排序）
+- 行动计划（今天 / 本周）
+- 风险 + 缓解措施
+- 在有用之处给出确切的清单或命令
+
+## 示例提示
+- "Use this skill to turn my messy notes into a production-ready plan."
+- "Run this skill and give me a risk-first action sequence with acceptance checks."

@@ -95,3 +95,99 @@ Load these only as needed:
 - `references/conversations.md`
 - `references/calendars.md`
 - `references/troubleshooting.md`
+
+---
+
+## 中文说明
+
+# 面向房地产经纪人的 GHL CRM
+
+当用户想在 GoHighLevel（GHL）中执行房地产经纪人 CRM 操作时使用本技能，包括线索跟进、渠道推进、预约相关背景，以及消息工作流。
+
+## 必需环境
+
+在运行脚本前设置以下变量：
+
+- `HIGHLEVEL_TOKEN`（私有集成令牌）
+- `HIGHLEVEL_LOCATION_ID`（子账户位置 ID）
+
+可选的运行时变量：
+
+- `PYTHONUNBUFFERED=1`
+
+## 设置
+
+如果用户要求连接或设置 GHL，运行：
+
+```bash
+python3 scripts/setup-wizard.py
+```
+
+该向导会验证凭据并测试 API 连接性。
+
+## 主脚本
+
+使用辅助脚本执行直接操作：
+
+```bash
+python3 scripts/ghl-api.py <command> [args...]
+```
+
+房地产经纪人工作流的常用命令：
+
+- `test_connection`
+- `search_contacts [query]`
+- `get_contact [contact_id]`
+- `create_contact [json]`
+- `update_contact [contact_id] [json]`
+- `list_opportunities`
+- `list_pipelines`
+- `list_conversations`
+- `send_message [contact_id] [message]`
+- `list_calendars`
+- `get_free_slots [calendar_id] [start_date] [end_date]`
+- `list_workflows`
+- `add_to_workflow [contact_id] [workflow_id]`
+
+## 房地产经纪人专属操作手册
+
+### 新线索接入
+
+1. `search_contacts` 以防止重复。
+2. 如果未找到，使用带来源标签的 `create_contact`（例如：`buyer`、`zillow`、`open-house`）。
+3. 使用受支持的联系人端点添加下一步任务/备注。
+
+### 渠道进展
+
+1. `list_opportunities` 以查看活跃交易。
+2. 使用 `ghl-api.py` 中的机会更新命令路径移动阶段。
+3. 在响应负载中确认阶段和状态。
+
+### 跟进消息
+
+1. 先解析联系人（`search_contacts` 或 `get_contact`）。
+2. 使用 `send_message` 发送消息。
+3. 用 `list_conversations` 重新检查对话历史。
+
+### 预约协助
+
+1. `list_calendars`
+2. 对日期范围使用 `get_free_slots`。
+3. 如有需要，使用脚本中的日历端点创建预约。
+
+## 安全规则
+
+- 切勿在聊天输出中打印或回显原始令牌。
+- 当意图不明确时，在写操作之前优先进行干读式的信息读取。
+- 从 GHL 响应中验证联系人/机会 ID，而非凭空猜测。
+- 如果 API 错误返回 401/403，停止并请求更正后的作用域或令牌。
+
+## 参考
+
+仅在需要时加载这些：
+
+- `references/contacts.md`
+- `references/opportunities.md`
+- `references/conversations.md`
+- `references/calendars.md`
+- `references/troubleshooting.md`

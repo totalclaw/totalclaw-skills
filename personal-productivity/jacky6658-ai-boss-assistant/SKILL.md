@@ -105,3 +105,101 @@ tasks/             - Task management templates
 - **GitHub**: https://github.com/jacky6658/ai-boss-assistant
 - **Documentation**: See README.md for full documentation
 - **Issues**: https://github.com/jacky6658/ai-boss-assistant/issues
+
+---
+
+## 中文说明
+
+# AI Boss Assistant（AI 老板助理）
+
+> 借助经过实战检验的角色设定和工作流程，将任何 AI 转变为专业的行政助理。
+
+## 概述
+
+本技能提供完整模板，将 AI 代理训练成你的私人老板助理。它包括：
+
+- **角色框架**：定义你的 AI 如何思考、沟通和行事
+- **里程碑交付**：将大型任务拆分为可管理的阶段
+- **Google Workspace 集成**：Gmail、日历、云端硬盘自动化
+- **安全准则**：内置的隐私与权限规则
+
+## 快速使用
+
+### 训练你的 AI
+
+让 AI 按顺序阅读并学习这些文件：
+
+```
+Please read and learn from:
+1. agent-persona/PERSONA.md - Core personality
+2. agent-persona/COMMUNICATION.md - How to communicate
+3. agent-persona/WORKFLOW.md - Milestone delivery system
+4. agent-persona/RULES.md - Behavioral rules
+```
+
+### 示例命令
+
+训练完成后，你可以说：
+
+```
+"Check my calendar for tomorrow and summarize"
+"Help me draft a reply to the latest email from [client]"
+"Create a project plan for [task] with milestones"
+"What's on my todo list today?"
+```
+
+## 核心概念
+
+### AI 员工 vs 聊天机器人
+
+该模板创建的是一名“AI 员工”，它能够：
+- ✅ 主动执行任务
+- ✅ 提供完整的解决方案
+- ✅ 有判断力和主见
+- ✅ 交付成果，而不仅仅是答案
+
+### 里程碑交付
+
+大型任务被拆分为多个阶段：
+```
+Task → M1 → Deliver → OK → M2 → Deliver → OK → Done
+```
+
+这可以避免“黑箱”操作，并允许在每个阶段进行审查。
+
+### 外部化记忆
+
+重要信息会被写入文件：
+- `MEMORY.md` - 长期记忆
+- `memory/YYYY-MM-DD.md` - 每日日志
+
+## 环境要求
+
+- OpenClaw 1.0+
+- Node.js 18+
+- Google 账户（用于 Workspace 集成）
+- gog CLI（用于 Google Workspace）
+
+## 安装
+
+```bash
+# Install gog for Google Workspace
+npm install -g gog
+gog auth login --services gmail,calendar,drive
+```
+
+## 文件结构
+
+```
+agent-persona/     - Core persona templates
+setup/             - Installation guides  
+examples/          - Conversation examples
+security/          - Security guidelines
+tasks/             - Task management templates
+```
+
+## 链接
+
+- **GitHub**: https://github.com/jacky6658/ai-boss-assistant
+- **文档**：完整文档请参阅 README.md
+- **Issues**: https://github.com/jacky6658/ai-boss-assistant/issues

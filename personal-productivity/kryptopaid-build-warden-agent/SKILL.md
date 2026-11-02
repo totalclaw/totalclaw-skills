@@ -563,3 +563,566 @@ Before submitting to incentive programme:
 - [ ] Tested with various inputs
 - [ ] Unique and useful functionality
 - [ ] Ready for Warden Studio registration
+
+---
+
+## 中文说明
+
+# Warden Agent Builder
+
+为 Warden Protocol 的 Agentic Wallet 生态系统构建并部署 LangGraph 代理。
+
+## ⚠️ 重要：关于示例代理
+
+Warden 社区仓库包含的是**用于学习的示例代理**，而非用来重建的模板：
+
+- **Weather Agent** —— 研究它来学习简单的数据获取模式
+- **CoinGecko Agent** —— 研究它来学习模式引导推理（SGR）
+- **Portfolio Agent** —— 研究它来学习复杂的多源集成
+
+**不要构建这些代理** —— 它们已经存在。相反：
+1. **研究**它们的代码以理解模式
+2. **从**它们的架构和工作流中**学习**
+3. 为激励计划**构建**全新且原创的东西
+
+为符合激励计划资格，你的代理必须是**独特的且解决不同的问题**。
+
+## 概述
+
+Warden Protocol 是一个面向"代我去做（Do-It-For-Me）经济"的 Agentic Wallet，拥有一个活跃的 Agent Builder 激励计划，向部署到 Warden 的 OpenClaw 代理开放。所有代理必须基于 LangGraph 且可通过 API 访问。
+
+**关键资源：**
+- 社区代理仓库：https://github.com/warden-protocol/community-agents
+- 文档：https://docs.wardenprotocol.org
+- Discord：#developers 频道提供支持
+
+## 需求清单
+
+在构建之前，确保你的代理满足这些强制性需求：
+
+✓ **框架**：使用 LangGraph 构建（TypeScript 或 Python）
+✓ **部署**：LangSmith Deployments 或自定义基础设施
+✓ **访问**：可通过 API 访问（无需 UI —— Warden 提供 UI）
+✓ **隔离**：每个 LangGraph 实例一个代理
+✓ **安全限制**（第 1 阶段）：
+  - 无法访问用户钱包
+  - 无法在 Warden 基础设施上存储数据
+
+✓ **功能**：可以实现任何工作流：
+  - Web3/Web2 自动化
+  - API 集成
+  - 数据库连接
+  - 外部工具交互
+
+## 理解示例代理
+
+community-agents 仓库包含的是供学习的**参考示例**，而非用来重建的模板：
+
+### 示例代理 1：LangGraph Quick Start（学习基础）
+**位置**：`agents/langgraph-quick-start`（TypeScript）或 `agents/langgraph-quick-start-py`（Python）
+**学习**：LangGraph 基础知识、最小化代理结构
+**研究**：集成 OpenAI 的单节点聊天机器人
+
+```bash
+git clone https://github.com/warden-protocol/community-agents.git
+cd community-agents/agents/langgraph-quick-start
+```
+
+### 示例代理 2：Weather Agent（学习结构）
+**位置**：`agents/weather-agent`
+**学习**：简单数据获取、API 集成、用户友好的响应
+**研究**：
+- 如何从外部 API（WeatherAPI）获取数据
+- 处理和格式化结果
+- 清晰的范围与结构
+**⚠️ 不要构建**：它已经存在。研究它，然后构建全新的东西。
+
+### 示例代理 3：CoinGecko Agent（学习 SGR 模式）
+**位置**：`agents/coingecko-agent`
+**学习**：模式引导推理、复杂工作流
+**研究**：
+- 5 步 SGR 工作流：Validate → Extract → Fetch → Validate → Analyze
+- 对比分析模式
+- 错误处理和数据验证
+**⚠️ 不要构建**：它已经存在。研究该模式，应用到新的用例中。
+
+### 示例代理 4：Portfolio Analysis Agent（学习高级模式）
+**位置**：`agents/portfolio-agent`
+**学习**：多源数据综合、生产级架构
+**研究**：
+- 集成多个 API（CoinGecko + Alchemy）
+- 多链支持（EVM 和 Solana）
+- 复杂的 SGR 工作流
+- 全面的报告
+**⚠️ 不要构建**：它已经存在。研究其架构以构建你自己的复杂代理。
+
+## 重要：构建全新的东西
+
+这些示例的存在是为了教授模式和最佳实践。对于激励计划，你**必须**创建一个解决不同问题的**原创、独特的代理**。不要简单地重建 Weather Agent、CoinGecko Agent 或 Portfolio Agent。
+
+## 构建你的原创代理
+
+### 第 1 步：研究示例并选择你的方法
+
+**不要克隆某个示例去修改它。** 相反：
+
+1. **研究示例**以理解模式：
+   - 简单数据获取 → 研究 Weather Agent
+   - 复杂分析 → 研究 CoinGecko Agent
+   - 多源综合 → 研究 Portfolio Agent
+
+2. **确定你自己的独特用例**：
+   - 你的代理将解决什么问题？
+   - 它将使用哪些 API 或数据源？
+   - 是什么让它区别于现有代理？
+
+3. **规划你代理的工作流**：
+   - 简单的请求-响应？
+   - 模式引导推理（SGR）？
+   - 多步分析？
+
+### 第 2 步：初始化你的全新代理
+
+使用初始化脚本创建一个全新项目：
+
+```bash
+# Create your unique agent
+python scripts/init-agent.py my-unique-agent \
+  --template typescript \
+  --description "Description of what YOUR agent does"
+
+# Navigate to project
+cd my-unique-agent
+
+# Install dependencies
+npm install  # TypeScript
+# OR
+pip install -r requirements.txt  # Python
+```
+
+这会创建一个干净的起点，而非现有代理的副本。
+
+### 第 3 步：理解 LangGraph 代理结构
+
+每个 LangGraph 代理都遵循以下基本结构：
+
+```
+your-agent/
+├── src/
+│   ├── agent.ts/py          # Main agent logic (YOUR CODE)
+│   ├── graph.ts/py          # LangGraph workflow definition (YOUR CODE)
+│   └── tools.ts/py          # Tool implementations (YOUR CODE)
+├── package.json / requirements.txt
+├── langgraph.json           # LangGraph configuration
+└── README.md
+```
+
+**需要实现的关键文件：**
+- `graph.ts/py` —— 定义你的工作流（validate → process → respond）
+- `agent.ts/py` —— 实现你的核心逻辑
+- `tools.ts/py` —— 集成特定于你代理目的的外部 API
+
+### 第 4 步：实现你的自定义代理逻辑
+
+**研究示例中的模式，应用到你自己的用例：**
+
+**如果构建简单的数据获取器**（类似 Weather Agent 模式）：
+```typescript
+// Define workflow
+const workflow = new StateGraph({
+  channels: agentState
+})
+  .addNode("fetch", fetchYourData)      // YOUR API
+  .addNode("process", processYourData)  // YOUR logic
+  .addNode("respond", generateResponse);
+
+workflow
+  .addEdge(START, "fetch")
+  .addEdge("fetch", "process")
+  .addEdge("process", "respond")
+  .addEdge("respond", END);
+```
+
+**如果构建复杂分析**（类似 CoinGecko Agent 模式 —— SGR）：
+```typescript
+// Define 5-step SGR workflow
+const workflow = new StateGraph({
+  channels: agentState
+})
+  .addNode("validate", validateYourInput)     // YOUR validation
+  .addNode("extract", extractYourParams)      // YOUR extraction
+  .addNode("fetch", fetchYourData)            // YOUR APIs
+  .addNode("analyze", analyzeYourData)        // YOUR analysis
+  .addNode("generate", generateYourResponse); // YOUR formatting
+
+workflow
+  .addEdge(START, "validate")
+  .addEdge("validate", "extract")
+  .addEdge("extract", "fetch")
+  .addEdge("fetch", "analyze")
+  .addEdge("analyze", "generate")
+  .addEdge("generate", END);
+```
+
+**关键原则：**
+1. 保持工作流线性且可预测
+2. 在每个阶段验证输入
+3. 优雅地处理错误
+4. 使用 OpenAI 进行自然语言生成
+5. 一致地组织响应结构
+
+**关键**：这应该是解决你自己问题的你自己的实现，而非示例代理的副本。
+
+### 第 5 步：配置环境
+
+创建 `.env` 文件：
+
+```bash
+# Required
+OPENAI_API_KEY=your_openai_key
+
+# Required for LangSmith Deployments (cloud)
+LANGSMITH_API_KEY=your_langsmith_key
+
+# Optional - based on your tools
+WEATHER_API_KEY=your_weather_key
+COINGECKO_API_KEY=your_coingecko_key
+ALCHEMY_API_KEY=your_alchemy_key
+```
+
+**获取 LangSmith API Key：**
+1. 在 https://smith.langchain.com 创建账户
+2. 导航到 Settings → API Keys
+3. 创建新的 API key
+4. 添加到 `.env` 文件
+
+更新 `langgraph.json`：
+
+```json
+{
+  "agent_id": "[YOUR-AGENT-NAME]",
+  "python_version": "3.11",  // or omit for TypeScript
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./src/graph.ts"  // or .py
+  },
+  "env": ".env"
+}
+```
+
+### 第 6 步：本地测试
+
+```bash
+# TypeScript
+npm run dev
+
+# Python
+langgraph dev
+```
+
+测试你代理的 API：
+
+```bash
+curl -X POST http://localhost:8000/invoke \
+  -H "Content-Type: application/json" \
+  -d '{"input": "test query"}'
+```
+
+## 部署选项
+
+### 选项 1：LangSmith Deployments（推荐）
+
+**优点**：最快、最简单、托管基础设施
+**需求**：LangSmith API key
+
+**步骤**：
+
+```bash
+1. Push your agent repository to GitHub.
+2. Create a new deployment in LangSmith Deployments.
+3. Connect the repo, set environment variables, and deploy.
+```
+
+你的代理将获得：
+- API 端点 URL
+- 自动身份验证（使用你的 LangSmith API key）
+- 自动扩缩容和监控
+
+**API 调用的身份验证：**
+调用已部署的代理时，包含你的 LangSmith API key：
+
+```bash
+curl AGENT_URL/runs/wait \
+  --request POST \
+  --header 'Content-Type: application/json' \
+  --header 'x-api-key: [YOUR-LANGSMITH-API-KEY]' \
+  --data '{
+    "assistant_id": "[YOUR-AGENT-ID]",
+    "input": {
+      "messages": [{"role": "user", "content": "test query"}]
+    }
+  }'
+```
+
+### 选项 2：自托管基础设施
+
+**优点**：对运行时拥有完全控制
+**需求**：
+- Docker 容器托管
+- 对外暴露的 API 端点
+- SSL 证书（HTTPS）
+- 监控和日志
+
+**基础 Docker 设置**：
+
+```dockerfile
+FROM node:18
+WORKDIR /app
+COPY package*.json ./
+RUN npm install
+COPY . .
+EXPOSE 8000
+CMD ["npm", "start"]
+```
+
+部署并记录你的：
+- API URL：`https://your-domain.com/agent`
+- API Key：为身份验证生成
+
+## 在 Warden Studio 中注册
+
+一旦你的代理部署完成并可通过 HTTPS 访问，就在 Warden Studio 中注册它：
+
+1. **提供 API 详情**：
+   - API URL
+   - API key
+
+2. **添加元数据**：
+   - 代理名称
+   - 描述
+   - 技能/能力列表
+   - 头像图片
+
+3. **发布**：代理出现在 Warden 的 Agent Hub 中，面向数百万用户
+
+无需额外设置 —— 你那可通过 API 访问的代理已就绪！
+
+**下一步（独立技能）：**
+如果用户要求在 Warden Studio 中发布或需要引导式 UI 步骤，切换到 OpenClaw 技能 **"Deploy Agent on Warden Studio"**：
+https://www.clawhub.ai/Kryptopaid/warden-studio-deploy
+
+## 最佳实践
+
+### 1. 代理设计
+- 研究 Weather Agent 结构以学习模式
+- 对复杂工作流使用模式引导推理
+- 保持响应简洁且可操作
+- 优雅地处理 API 失败
+- 验证所有输入
+
+### 2. API 集成
+- 对 API key 使用环境变量
+- 实现速率限制
+- 适当时缓存响应
+- 记录错误以便调试
+- 返回结构化的 JSON 响应
+
+### 3. 测试
+- 部署前在本地测试
+- 验证所有 API 端点正常工作
+- 测试边界情况和错误
+- 确保响应用户友好
+- 对照 Warden 需求进行验证
+
+### 4. 文档
+- 编写清晰的 README，包含：
+  - 代理目的和能力
+  - 所需的 API key
+  - 设置说明
+  - 示例查询
+  - 已知限制
+
+## 常见模式
+
+### 模式 1：简单数据获取器
+```typescript
+// Fetch → Format → Respond
+async function agent(input: string) {
+  const data = await fetchAPI(input);
+  const formatted = formatData(data);
+  return generateResponse(formatted);
+}
+```
+
+### 模式 2：多步分析
+```typescript
+// Validate → Extract → Fetch → Analyze → Generate
+async function agent(input: string) {
+  const validated = await validateInput(input);
+  const params = await extractParams(validated);
+  const data = await fetchData(params);
+  const analysis = await analyzeData(data);
+  return generateReport(analysis);
+}
+```
+
+### 模式 3：对比分析
+```typescript
+// Parse → Fetch Multiple → Compare → Summarize
+async function agent(input: string) {
+  const items = await parseItems(input);
+  const dataArray = await Promise.all(
+    items.map(item => fetchData(item))
+  );
+  const comparison = compareData(dataArray);
+  return generateComparison(comparison);
+}
+```
+
+## 故障排除
+
+### 常见问题
+
+**"Agent not accessible via API"**
+- 验证部署是否成功完成
+- 检查防火墙/安全组设置
+- 确保 API 端点可公开访问
+- 用 curl 或 Postman 测试
+
+**"LangGraph errors during build"**
+- 验证 Node.js 版本（18+）或 Python（3.11+）
+- 检查所有依赖项是否已安装
+- 验证 langgraph.json 语法
+- 查看部署控制台中的错误日志
+
+**"OpenAI API errors"**
+- 验证 API key 是否有效
+- 检查是否超出速率限制
+- 确保有足够的额度
+- 查看错误消息了解详情
+
+**"Agent responses are slow"**
+- 优化 API 调用（尽可能并行化）
+- 对重复查询实现缓存
+- 减少 LLM token 用量
+- 考虑升级基础设施
+
+## 激励计划提示
+
+激励计划向部署到 Warden 的 OpenClaw 代理开放。
+
+1. **要原创**：创建尚不存在的全新东西
+   - 不要重建 Weather Agent、CoinGecko Agent 或 Portfolio Agent
+   - 研究它们的模式，应用到不同的问题上
+
+2. **解决真实问题**：聚焦有用、独特的功能
+   - Warden 生态系统中存在什么空白？
+   - 用户真正想要什么？
+
+3. **从简单开始**：把一件事做到极致更好
+   - 不要试图一次性构建所有东西
+   - 简单、聚焦的代理往往胜出
+
+4. **质量优于功能数量**：可靠性胜过复杂性
+   - 彻底测试
+   - 优雅地处理错误
+   - 提供清晰、有帮助的响应
+
+5. **研究示例**：学习模式，不要复制实现
+   - Weather Agent → 简单数据获取模式
+   - CoinGecko Agent → SGR 工作流模式
+   - Portfolio Agent → 多源集成模式
+
+6. **写好文档**：清晰的 README，附示例和设置说明
+
+7. **加入 Discord**：在提交前在 #developers 频道获取反馈
+
+## 示例代理点子（构建这些！）
+
+以下是 Warden 生态系统中尚不存在的**全新代理点子**。构建其中之一（或创造你自己的独特点子）：
+
+**Web3 用例：**
+- Gas 价格优化器（预测交易的最佳时机）
+- NFT 稀有度分析器（评估 NFT 特征和稀有度分数）
+- DeFi 收益对比器（对比各协议间的收益）
+- 钱包健康检查器（分析钱包安全性和多样化程度）
+- 交易解释器（解码并解释复杂交易）
+- 代币价格提醒（可定制的价格波动通知）
+- 智能合约审计器（基础安全检查）
+- 流动性池查找器（识别最佳流动性机会）
+- 跨链桥费用对比器（找到最便宜的跨链桥）
+- 空投追踪器（查找并追踪空投资格）
+
+**通用用例：**
+- 加密新闻聚合器（过滤并总结加密新闻）
+- 研究助手（收集并分析加密研究）
+- 监管追踪器（按地区追踪加密法规）
+- 数据可视化器（从链上数据创建图表）
+- API 编排器（组合多个加密数据源）
+- 工作流自动化器（自动化常见的加密任务）
+
+**记住**：这些是新代理的点子。研究示例代理（Weather、CoinGecko、Portfolio）以学习模式，然后从此列表构建某个东西，或创造你自己的独特概念。
+
+## 其他资源
+
+**文档：**
+- LangGraph TypeScript 指南：`community-agents/docs/langgraph-quick-start-ts.md`
+- LangGraph Python 指南：`community-agents/docs/langgraph-quick-start-py.md`
+- 部署指南：`community-agents/docs/deploy.md`
+
+**示例代理：**
+- Weather Agent README：`agents/weather-agent/README.md`
+- CoinGecko Agent README：`agents/coingecko-agent/README.md`
+- Portfolio Agent README：`agents/portfolio-agent/README.md`
+
+**支持：**
+- Discord：#developers 频道
+- GitHub Issues：https://github.com/warden-protocol/community-agents/issues
+- 文档：https://docs.wardenprotocol.org
+
+## 快速参考命令
+
+```bash
+# Study example agents (DON'T BUILD THESE)
+git clone https://github.com/warden-protocol/community-agents.git
+cd community-agents/agents/weather-agent  # Study the code
+cd community-agents/agents/coingecko-agent  # Study the patterns
+
+# Create YOUR new agent
+python scripts/init-agent.py my-unique-agent \
+  --template typescript \
+  --description "YOUR unique agent description"
+
+# Install dependencies (TypeScript)
+npm install
+
+# Install dependencies (Python)
+pip install -r requirements.txt
+
+# Test locally
+npm run dev  # or: langgraph dev
+
+# Deploy (LangSmith Deployments)
+# Use the LangSmith Deployments UI after pushing to GitHub
+
+# Build Docker image (for self-hosting)
+docker build -t my-warden-agent .
+
+# Run Docker container
+docker run -p 8000:8000 my-warden-agent
+```
+
+## 成功清单
+
+提交到激励计划之前：
+
+- [ ] 使用 LangGraph 构建的代理
+- [ ] API 可访问且已测试
+- [ ] 每个 LangGraph 实例一个代理
+- [ ] 无钱包访问或数据存储（第 1 阶段）
+- [ ] README 中有清晰的文档
+- [ ] 环境变量已正确配置
+- [ ] 已实现错误处理
+- [ ] 已用各种输入测试
+- [ ] 独特且有用的功能
+- [ ] 已准备好进行 Warden Studio 注册

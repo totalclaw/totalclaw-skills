@@ -46,3 +46,49 @@ Google Autocomplete is an unofficial endpoint. Single-topic runs (10 requests) a
 ## How It Works
 
 For each modifier, the script queries `https://suggestqueries.google.com/complete/search` with `"{modifier} {topic}"` and returns the autocomplete suggestions. No API key required.
+
+---
+
+## 中文说明
+
+# Prompt Question Finder
+
+通过向 Google 自动完成添加问题修饰符来发现人们对某个主题提出的问题。
+
+## 用法
+
+从技能目录运行脚本：
+
+```bash
+python3 scripts/find_questions.py "travel itinerary"
+```
+
+### 选项
+
+- `--modifiers what how why should` — 覆盖默认修饰符（默认：what how why should can does is when where which will are do）
+- `--delay 0.5` — 请求之间的间隔秒数（批量处理多个主题时使用 0.5–1.0）
+- `--json` — 以 JSON 格式输出，供程序化使用
+- `--volume` — 通过 DataForSEO 获取平均月搜索量（从 macOS 钥匙串读取凭据：`dataforseo-login` / `dataforseo-password`，或环境变量 `DATAFORSEO_LOGIN` / `DATAFORSEO_PASSWORD`）
+- `--location 2840` — DataForSEO 位置代码（默认：2840 = 美国）
+- `--lang en` — 搜索量查询的语言代码（默认：en）
+
+### 示例
+
+```bash
+# Default modifiers (what, how, why)
+python3 scripts/find_questions.py "protein powder"
+
+# Custom modifiers
+python3 scripts/find_questions.py "travel itinerary" --modifiers what how why should when
+
+# JSON output
+python3 scripts/find_questions.py "travel itinerary" --json
+```
+
+## 速率限制
+
+Google 自动完成是一个非官方端点。单主题运行（10 个请求）是安全的。批量或并行运行多个主题时，请始终使用 `--delay 0.5` 或更高的值，以避免临时的 IP 封禁。
+
+## 工作原理
+
+对于每个修饰符，脚本会用 `"{modifier} {topic}"` 查询 `https://suggestqueries.google.com/complete/search` 并返回自动完成建议。无需 API 密钥。

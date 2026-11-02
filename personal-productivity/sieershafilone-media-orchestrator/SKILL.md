@@ -31,3 +31,35 @@ Example intents it handles:
 -   `send audio file song: [song name]`
 -   `send video file mp4 480p: [video name]`
 -   `play [spotify track or url]` (leveraging spotify-surface)
+
+---
+
+## 中文说明
+
+# Media Orchestrator
+
+此技能集中处理来自 WhatsApp、Telegram 等聊天平台的所有媒体请求（音频、视频、Spotify 曲目）的逻辑。它利用 `yt-dlp` 实现来自 YouTube 的稳健搜索与下载能力，并为 WebUI 集成执行 Spotify 元数据解析。
+
+## ⚙️ 工作原理
+
+1.  **解析**：收到媒体请求后，编排器使用 `yt-dlp` 的 `ytsearch1:` 功能从 YouTube 找到质量最高的匹配项。
+2.  **下载**：所选媒体（音频或视频）被直接下载到 OpenClaw 工作区中。
+3.  **传送**：随后使用 `message` 工具的 `filePath` 参数将已下载的文件分发到发起请求的聊天平台（WhatsApp/Telegram），按协议确保静默传送。
+4.  **Spotify 同步**：对于 Spotify 专属请求，编排器通过 Zero-Auth 抓取（绕过直接 API 限制）来解析曲目元数据，并将这些数据作为 JSON 契约持久化到工作区中，从而在 OpenClaw WebUI 中实现同步播放。
+
+## 📂 工作区路径
+
+-   **主工作区**：`/home/ky11rie/.openclaw/workspace/`
+    -   原始下载的媒体文件（.mp4、.mp3 等）临时存放于此。
+-   **Spotify 元数据**：`/home/ky11rie/.openclaw/workspace/media/spotify/`
+    -   存储由 `spotify-surface` 组件生成的 Spotify 曲目契约（例如 `track_id.json`）。
+-   **技能脚本**：`/home/ky11rie/.openclaw/workspace/skills/spotify-surface/scripts/`
+    -   包含用于 Spotify 集成的专用逻辑引擎。
+
+## 🛠️ 命令
+
+此技能充当底层编排器，处理自然语言请求。
+它处理的示例意图：
+-   `send audio file song: [song name]`
+-   `send video file mp4 480p: [video name]`
+-   `play [spotify track or url]`（利用 spotify-surface）

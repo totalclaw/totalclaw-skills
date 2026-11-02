@@ -1,6 +1,6 @@
 ---
 name: ai-model-router
-description: Intelligent AI model router that automatically switches between two configured models (local for simple tasks, cloud for complex ones). Detects local models (Ollama, LM Studio) automatically, routes based on task complexity and privacy. Use when users ask to "switch model", "use local/cloud model", or mention API keys/passwords (triggers privacy mode). Trigger on: sensitive data detection (forces local), complex tasks like "design architecture" (uses cloud), or configuration requests.
+description: 智能 AI 模型路由器，在两个已配置的模型之间自动切换（简单任务用本地模型，复杂任务用云端模型）。自动检测本地模型（Ollama、LM Studio），根据任务复杂度和隐私性进行路由。当用户要求"切换模型""使用本地/云端模型"，或提及 API 密钥/密码（触发隐私模式）时使用。触发条件：检测到敏感数据（强制本地）、"设计架构"等复杂任务（使用云端），或配置请求。
 version: 1.0.0
 ---
 
@@ -117,3 +117,121 @@ Automatically forces primary (local) when sensitive data detected:
 This version combines:
 - The **simplicity** of model-router-premium (~200 lines)
 - The **features** of ai-model-router (privacy, auto-detect, context)
+
+---
+
+## 中文说明
+
+# AI Model Router（AI 模型路由器）
+
+精简、智能、开箱即用的模型路由。
+
+## 快速开始
+
+```bash
+# Install
+npx clawhub@latest install ai-model-router
+
+# First run - auto-detects your models
+python3 skill/core/router.py "What is Python?"
+
+# List available models
+python3 skill/core/router.py --list
+```
+
+## 工作原理
+
+```
+Your Request → Analyze → Select Model
+                          ↓
+                    Simple? → Primary (fast/cheap)
+                    Complex? → Secondary (capable)
+                    Private? → Primary (forced)
+```
+
+## 评分（来自 model-router-premium）
+
+| 模式 | 分值 |
+|---------|--------|
+| 微服务、架构 | +10 |
+| 设计、实现、优化 | +5 |
+| 解释、分析、比较 | +3 |
+| **语法、示例、"what is"** | **-3** |
+
+**阈值：5**（区分简单与复杂）
+
+## 功能特性
+
+| 功能 | 状态 |
+|---------|--------|
+| 自动检测本地模型 | ✓（Ollama、LM Studio） |
+| 云端模型注册表 | ✓（内置 7 个） |
+| 隐私检测 | ✓（API 密钥、密码） |
+| 上下文追踪 | ✓（多轮对话） |
+| JSON 配置 | ✓（可选） |
+| CLI 命令行界面 | ✓ |
+| **核心代码量** | **约 200 行** |
+
+## CLI 命令行
+
+```bash
+# Route a task
+python3 skill/core/router.py "Design a system"
+python3 skill/core/router.py "What is a for loop?"
+
+# Options
+--json                    # JSON output
+--force primary           # Force primary model
+--list                    # List all models
+--status                  # Show status
+```
+
+## Python API
+
+```python
+from skill.core.router import RouterCore
+
+router = RouterCore()
+result = router.route("Design microservices")
+
+print(result.model_name)   # "Claude Opus 4"
+print(result.reason)        # "complex_task(score=15)"
+print(result.confidence)    # 0.75
+```
+
+## 配置（可选）
+
+创建 `~/.model-router/models.json`：
+
+```json
+{
+  "primary_model": {"id": "ollama:llama3:8b"},
+  "secondary_model": {"id": "anthropic:claude-opus-4"},
+  "models": [...]
+}
+```
+
+**无配置时**：自动检测本地模型 + 使用云端注册表。
+
+## 隐私保护
+
+当检测到敏感数据时，自动强制使用 primary（本地）模型：
+- API 密钥（`sk-...`、`api_key`）
+- 密码（`password`、`passwd`）
+- 令牌（`bearer`、`secret`）
+- 邮箱、社会安全号（SSN）、信用卡
+
+## 文件
+
+- `core/router.py` - 核心路由引擎（约 200 行）
+- `modules/detector.py` - 自动检测（可选）
+- `modules/context.py` - 上下文追踪（可选）
+
+## 灵感来源
+
+- **model-router-premium**：简洁的评分逻辑、成本感知路由
+- **Model Router v1**：完整功能集、文档
+
+本版本融合了：
+- model-router-premium 的**简洁性**（约 200 行）
+- ai-model-router 的**功能特性**（隐私、自动检测、上下文）

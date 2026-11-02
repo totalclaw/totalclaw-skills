@@ -52,3 +52,56 @@ Dieses Skill ruft die offizielle Cableway-API (`https://cms.tablemountain.net/..
 
 ## Ressourcen
 - `scripts/fetch_status.py` – Einfache CLI zum Abrufen, Formatieren und Speichern (Text/JSON) des Table-Mountain-Status.
+
+---
+
+## 中文说明
+
+# 桌山状态
+
+## 概述
+本技能调用官方索道 API（`https://cms.tablemountain.net/.../weather-api`），解析状态/天气字段，并提供清晰的摘要（文本或 JSON）。既适合即时查询（"桌山状态？"），也适合带 Telegram 警报的自动轮询任务。
+
+## 快速开始
+1. **手动获取**
+   ```bash
+   python3 skills/table-mountain-status/scripts/fetch_status.py \
+     --output data/table-mountain/$(date +%F_%H%M).txt
+   ```
+   输出会同时显示在文件和终端中。
+
+2. **用于后续处理的 JSON**
+   ```bash
+   python3 skills/table-mountain-status/scripts/fetch_status.py \
+     --format json --output data/table-mountain/$(date +%F).json
+   ```
+
+3. **字段**（脚本中已包含）：`statusType`、`status`、`temperature`、`visibility`、`wind`、`firstUp`、`lastUp`、`lastDown`、`waitingTimeBottom`、`waitingTimeTop`、`lastUpdated`。
+
+## 自动化 Telegram 警报
+1. **每 10 分钟一次的 Cronjob（示例）：**
+   ```bash
+   openclaw cron add <<'JSON'
+   {
+     "name": "table-mountain-10min",
+     "schedule": { "kind": "every", "everyMs": 600000 },
+     "sessionTarget": "isolated",
+     "payload": {
+       "kind": "agentTurn",
+       "model": "default",
+       "message": "Run `python3 skills/table-mountain-status/scripts/fetch_status.py --output data/table-mountain/latest.txt`. Post the summary to Master on Telegram, highlight status (open/closed), weather, queues, and timestamp. If the fetch fails, report the error."
+     }
+   }
+   JSON
+   ```
+2. **临时任务**（例如仅运行到本地时间 16:00）→ `schedule.kind = "cron"`、`expr = "*/10 6-15 * * *"`、`tz = "Europe/Berlin"`，结束后再次执行 `cron update --enabled=false` 或 `cron remove`。
+3. **停止任务**：若运行了多个实例，务必同时禁用周期任务和每日任务。
+
+## 故障排查
+- **API 宕机 / 同意拦截：** 脚本返回退出码 1 + 错误信息 → Cron 会转发该错误。
+- **时区：** `lastUpdated` 会被转换为 UTC+2（开普敦）。如有需要，可调整脚本中的 `format_summary`。
+- **默认等待时间（0:05:00）** 通常来自 API 默认值；若需要真实排队时间，请在报告中补充说明。
+- **网络限制：** 若 `curl` 需要代理，可在 `urllib` 中扩展环境代理。
+
+## 资源
+- `scripts/fetch_status.py` – 用于获取、格式化并保存（文本/JSON）桌山状态的简易 CLI。

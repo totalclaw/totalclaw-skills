@@ -36,3 +36,39 @@ Codegen
 Notes
 - Config default: `./config/mcporter.json` (override with `--config`).
 - Prefer `--output json` for machine-readable results.
+
+---
+
+## 中文说明
+
+# mcporter
+
+使用 `mcporter` 直接操作 MCP 服务器。
+
+快速开始
+- `mcporter list`
+- `mcporter list <server> --schema`
+- `mcporter call <server.tool> key=value`
+
+调用工具
+- 选择器：`mcporter call linear.list_issues team=ENG limit:5`
+- 函数语法：`mcporter call "linear.create_issue(title: \"Bug\")"`
+- 完整 URL：`mcporter call https://api.example.com/mcp.fetch url:https://example.com`
+- Stdio：`mcporter call --stdio "bun run ./server.ts" scrape url=https://example.com`
+- JSON 负载：`mcporter call <server.tool> --args '{"limit":5}'`
+
+身份验证 + 配置
+- OAuth：`mcporter auth <server | url> [--reset]`
+- 配置：`mcporter config list|get|add|remove|import|login|logout`
+
+守护进程
+- `mcporter daemon start|status|stop|restart`
+
+代码生成
+- CLI：`mcporter generate-cli --server <name>` 或 `--command <url>`
+- 检查：`mcporter inspect-cli <path> [--json]`
+- TS：`mcporter emit-ts <server> --mode client|types`
+
+注意事项
+- 配置默认路径：`./config/mcporter.json`（可用 `--config` 覆盖）。
+- 优先使用 `--output json` 以获取机器可读的结果。

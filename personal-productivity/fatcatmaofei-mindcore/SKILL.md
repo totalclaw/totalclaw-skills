@@ -90,3 +90,82 @@ See `references/INTEGRATION.md` for detailed integration guide.
 ## License
 
 AGPL-3.0 (commercial licensing available — contact zmliu0208@gmail.com)
+
+---
+
+## 中文说明
+
+# MindCore —— 仿生潜意识引擎
+
+> 为你的 AI 代理赋予自主的思想、情感和自发的冲动。
+
+## 它的功能
+
+MindCore 是一个独立的后台守护进程，用于模拟**潜意识**。它每秒掷一次骰子，对各类念头的随机涌现进行建模，例如 *“我想喝奶茶”*、*“我好无聊”* 或 *“我突然想聊天”*。
+
+当某个念头的概率累积超过触发阈值时，引擎会输出一个 JSON 信号，告知你的 AI Agent：**“我有话要说。”**
+
+## 架构
+
+```
+Layer 0: Noise Generators (3000 nodes)
+    ├── Pink Noise (1/f, long-range correlation)
+    ├── Ornstein-Uhlenbeck (physiological baseline)
+    ├── Hawkes Process (emotional chain reaction)
+    └── Markov Chain (attention drift)
+         ↓
+Layer 1: Sensor Layer (150 sensors)
+    ├── Body State (hunger/fatigue/bio-rhythms)
+    ├── Environment (time/weather/noise)
+    └── Social Context (interaction/neglect)
+         ↓
+Layer 2: Impulse Emergence (150 impulse nodes)
+    ├── Synapse Matrix (sensor → impulse mapping)
+    ├── Sigmoid Probability + Mood Modulation
+    └── Dice Roll → Random Firing
+         ↓
+Layer 3: Personality Gate (Softmax Sampling)
+    ├── Learnable Personality Weights
+    └── Short-Term Memory Topic Boost
+         ↓
+Layer 4: Output Template → JSON signal
+```
+
+## 快速开始
+
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Start the engine
+python main.py
+```
+
+需要 Python 3.8+。首次运行时，会自动下载本地 NLP 模型 `all-MiniLM-L6-v2`（约 80MB），用于生成突触矩阵。
+
+## 核心特性
+
+- **150 种日常冲动**，涵盖 9 个类别（饮食、社交、娱乐等）
+- **随机触发，而非定时调度** —— Pink Noise + Hawkes Process + Sigmoid 概率
+- **昼夜节律** —— 由真实时钟驱动的饥饿/口渴/睡眠周期
+- **短期记忆** —— 5 个槽位的 FIFO 缓冲，2 小时指数衰减
+- **情绪基线** —— 对冲动概率进行连续的效价调制
+- **可调频率** —— 单个 `BURST_BASE_OFFSET` 参数控制活跃度
+
+## 集成
+
+MindCore 输出标准 JSON，专为 [OpenClaw](https://openclaw.ai) 设计，但兼容任何支持外部信号注入的 AI Agent 框架。
+
+详细的集成指南请参阅 `references/INTEGRATION.md`。
+
+## 文件结构
+
+- `main.py` —— 入口点和引擎循环
+- `engine/` —— 核心 5 层管道实现
+- `engine_supervisor.py` —— 守护进程模式的进程监管器
+- `data/` —— 运行时数据（传感器状态、突触矩阵、记忆）
+- `js_bridge/` —— 用于 OpenClaw 集成的 JavaScript 桥接
+
+## 许可证
+
+AGPL-3.0（提供商业授权 —— 联系 zmliu0208@gmail.com）

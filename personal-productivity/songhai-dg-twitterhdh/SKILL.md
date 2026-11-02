@@ -416,3 +416,420 @@ Algorithm insights: [SocialBee](https://socialbee.com/blog/twitter-algorithm/), 
 Hook formulas: [Ship 30 for 30](https://www.ship30for30.com/post/how-to-write-viral-twitter-thread-hooks-with-6-clear-examples)
 Thread templates: [Typefully](https://typefully.com/blog/twitter-post-templates), [Legiit](https://legiit.com/blog/twitter-thread-template)
 Copywriting frameworks: [Buffer](https://buffer.com/resources/copywriting-formulas/), [Metricool](https://metricool.com/social-media-copywriting/)
+
+---
+
+## 中文说明
+
+# Tweet Writer 技能
+
+## 概述
+
+本技能帮助你撰写针对 X 算法优化的病毒式、有说服力的推文和话题。它结合了经过验证的文案框架、病毒式钩子公式和实时研究，使你的内容能够参照你所在利基市场中的成功范例进行建模。
+
+**关键词**：twitter、X、推文、话题、病毒式内容、社交媒体、互动、钩子、文案
+
+[使用前请阅读说明](https://claude.ai/public/artifacts/59bf1058-3a4c-450b-af5b-c85c13cfa8ab)
+
+## 流程工作流
+
+### 阶段 1：利基研究（关键）
+
+在撰写任何推文之前，你必须研究用户所在特定利基市场中的病毒式范例。
+
+**研究步骤：**
+
+1. **确定利基/主题** —— 用户在写什么？
+2. **搜索病毒式范例** —— 使用 WebSearch 查找：
+   - `"[niche] viral tweet examples"`
+   - `"[niche] twitter thread went viral"`
+   - `"[topic] best performing tweets"`
+   - `site:twitter.com OR site:x.com "[niche keyword]" high engagement`
+3. **分析模式** —— 提取：
+   - 有效的钩子风格
+   - 内容结构
+   - 语气和声调
+   - 使用的具体数字/结果
+   - 推动互动的 CTA
+4. **记录洞察** —— 在撰写前创建简要分析
+
+**研究提示示例：**
+```
+Searching for: "SaaS founder viral tweets"
+              "startup advice twitter thread viral"
+              "tech entrepreneur best tweets engagement"
+```
+
+### 阶段 2：推文创作
+
+使用下方框架，参照成功范例打造内容。
+
+---
+
+## X 算法（2026）
+
+理解算法奖励什么至关重要：
+
+### 互动层级（从最有价值到最不值）
+1. **回复** —— 权重最高的信号
+2. **引用推文** —— 高价值，表明你的内容激发了对话
+3. **书签** —— 价值的强信号
+4. **转发** —— 放大信号
+5. **点赞** —— 基线互动
+
+### 时间敏感性
+- **第一小时至关重要** —— 如果你在 60 分钟内没有获得关注，触达会大幅下降
+- **高峰时段**：工作日东部时间上午 9-11 点和晚上 7-9 点，周末上午 9-11 点
+- 优先新鲜内容 —— X 奖励时效性
+
+### 停留时间
+X 追踪用户在你内容上花费的时长。越长 = 触达越广。
+- 话题天然增加停留时间
+- 视觉内容让眼睛在帖子上停留更久
+- 引人入胜的钩子让人停止滑动
+
+### 格式加成
+- **原生视频**：优先于外部链接
+- **图片/轮播**：互动量是纯文本的 2 倍
+- **话题**：互动量是单条推文的 3 倍
+- **投票**：高参与度信号
+
+### 应避免什么
+- **外部链接**：受到严重惩罚（尤其对非 Premium 账户）
+- **泛泛内容**：无差异化 = 无触达
+- **乞求互动**："点赞和转发" 损害触达
+
+---
+
+## 钩子公式（最关键的要素）
+
+你的钩子决定了推文成功率的 80-90%。你只有约 1 秒钟来阻止滑动。
+
+### 大胆陈述
+```
+"Nobody talks about this, but..."
+"Unpopular opinion: [controversial take]"
+"Everything you've been told about [X] is wrong."
+"[Common belief] is a myth. Here's the truth:"
+```
+
+### 具体结果
+```
+"I [specific result] in [specific timeframe]. Here's how:"
+"[Number] [achievement] in [timeframe]. The breakdown:"
+"From [bad state] to [good state] in [time]. Thread:"
+```
+**示例**："I grew from 0 to 50K followers in 90 days. Here's the exact playbook:"
+
+### 好奇心缺口
+```
+"I found a [adjective] [topic] hack that no one talks about..."
+"The one thing [type of person] gets wrong about [topic]"
+"Why most people fail at [X] (and how to fix it)"
+```
+
+### 问题钩子
+```
+"Want to know the real secret to [X]?"
+"What if everything you knew about [X] was wrong?"
+"Ever wonder why [common frustration]?"
+```
+
+### 故事钩子
+```
+"3 years ago I was [bad state]. Today I [good state]."
+"I almost quit [X]. Then this happened:"
+"The story of how I [achievement] (with $0 budget):"
+```
+
+### 模式打断
+```
+"Everyone says [X]. They're wrong."
+"Stop doing [common practice]. Do this instead:"
+"Delete [common thing]. Here's why:"
+```
+
+### 列表承诺
+```
+"[Number] [things] that will [benefit] (thread):"
+"[Number] lessons from [experience/achievement]:"
+"The [number] [category] I wish I knew earlier:"
+```
+**示例**："7 AI tools that saved me 20+ hours last week:"
+
+---
+
+## 会爆火的推文格式
+
+### 格式 1：清单体（最高互动）
+```
+Hook: "[Number] [things] that [benefit]:"
+
+1. [Item] — [Brief explanation]
+2. [Item] — [Brief explanation]
+...
+[CTA or summary]
+```
+
+### 格式 2：逆向观点
+```
+Hook: "[Popular belief] is wrong."
+
+Here's why: [2-3 sentences of reasoning]
+
+What actually works: [Your alternative]
+```
+
+### 格式 3：前后对比
+```
+[Time period] ago: [Bad state]
+Today: [Good state]
+
+The difference? [One key insight]
+```
+
+### 格式 4：框架
+```
+Hook: "The [Name] Framework for [Result]:"
+
+Step 1: [Action]
+Step 2: [Action]
+Step 3: [Action]
+
+[Optional: brief expansion on each]
+```
+
+### 格式 5："填空"
+```
+"The most underrated skill for _____ is _____."
+"If I could only use one tool for [X], it would be _____."
+```
+*产生大量回复*
+
+### 格式 6：普遍体验
+```
+"When you finally [common experience/realization]"
+"Why does nobody talk about [shared frustration]?"
+"That moment when [relatable situation]"
+```
+
+---
+
+## 话题结构（7 条推文的甜蜜点）
+
+### 话题模板
+
+**推文 1（钩子）**：
+- 最引人注目的洞察或结果
+- 包含具体数字
+- 标示这是一个话题："🧵" 或 "(thread)"
+
+**推文 2（背景）**：
+- 展开钩子
+- 铺垫这为何重要
+- 制造更多好奇
+
+**推文 3-6（核心价值）**：
+- 每条推文一个关键洞察
+- 使用编号格式（1/、2/ 等）
+- 每 3-4 条推文添加视觉间隔（图片、图表）
+- 每条推文应能独立成立
+
+**推文 7（衔接/总结）**：
+- 总结关键要点
+- 连接到更广泛的应用
+
+**推文 8（CTA）**：
+- 提问（产生回复）
+- 引用你的第一条推文（推动转发）
+- 引导到个人资料/简报
+
+### 话题写作规则
+1. 每条推文都必须赢得下一次点击
+2. 没有废话 —— 每个字都要有分量
+3. 短句（每条推文 250 字符以内）
+4. "你的文字应读起来像一条滑梯"
+5. 为你的推文编号（2/12、3/12 等）
+
+---
+
+## 推文文案框架
+
+### PAS（问题 → 激化 → 解决方案）
+**最可靠的互动公式**
+
+```
+[Problem]: You're [specific situation]
+[Agitate]: And it's costing you [consequence]
+[Solution]: Here's what works: [your answer]
+```
+
+### AIDA（注意 → 兴趣 → 渴望 → 行动）
+**最适合促销内容**
+
+```
+[Attention]: Hook that stops scroll
+[Interest]: "Here's what most people don't realize..."
+[Desire]: "Imagine if you could [benefit]"
+[Action]: "DM me [X] to get started"
+```
+
+### BAB（之前 → 之后 → 桥梁）
+**最适合转变故事**
+
+```
+[Before]: I was [bad state]
+[After]: Now I'm [good state]
+[Bridge]: The difference? [Your insight/solution]
+```
+
+---
+
+## 说服原则
+
+应用这些原则让任何推文更有说服力：
+
+**具体性** —— "23% increase" 胜过 "big increase"
+- 数字增加可信度
+- 具体的时间框架增加紧迫感
+- 细节让主张可信
+
+**社会认同** —— "500+ customers" 胜过 "many customers"
+- 来自真实人物的结果
+- 用户/粉丝数量
+- 可识别的名字/品牌
+
+**好奇心缺口** —— 制造信息不对称
+- 暗示有价值的信息而不全盘托出
+- 承诺具体结果
+- 使用 "Here's what most people miss..."
+
+**争议性** —— 挑战既有信念
+- "Popular opinion is wrong"
+- 逆向观点获得互动
+- 避免冒犯 —— 力求引发思考
+
+**共鸣性** —— 共同体验能引起共鸣
+- "When you realize..."
+- 普遍的挫败感
+- 共同的旅程节点
+
+---
+
+## 增长技巧
+
+### 30 天细分主题策略
+在你的利基中选择一个狭窄的细分主题。连续 30 天只发关于它的内容。
+
+**示例**：如果你从事营销，整月只专注于 "email subject lines"。
+
+结果：X 的算法将你归类为该细分主题的权威。
+
+### 回复策略
+专注于产生回复，而非点赞/转发。
+- 提问
+- 创建填空式推文
+- 发布邀请讨论的 "热门观点"
+- 算法将你视为对话发起者
+
+### 互动窗口
+- 每天发帖 3-5 次
+- 每天与 20+ 个账户互动（有意义的回复）
+- 在第一小时内回复你帖子上的评论
+
+### 80/20 法则
+- 80% 纯价值（无促销）
+- 20% 促销内容
+- 价值优先建立可转化的信任
+
+---
+
+## 推文长度指南
+
+- **单条推文**：110 字符以内表现最佳
+- **话题推文**：每条 250 字符以内
+- **为什么短的有效**：易于浏览、为引用推文留空间、移动端优化
+
+---
+
+## 应避免的常见陷阱
+
+**太泛泛** —— "Tips for success" → "3 cold email templates that got me 10 meetings this week"
+
+**没有钩子** —— 以背景而非冲击力开头
+
+**乞求互动** —— "Like and RT!" 损害触达
+
+**主推文中放外部链接** —— 改为将链接放在回复中
+
+**没有具体数字** —— "I grew fast" 对比 "I grew 12,847 followers in 63 days"
+
+**太推销** —— 价值比例太低，感觉像促销
+
+**没有 CTA** —— 话题以无明确下一步结束
+
+---
+
+## 执行检查清单
+
+发布前验证：
+
+- [ ] 钩子能阻止滑动（大胆/具体/好奇）
+- [ ] 前 7 个词为推文其余部分赢得阅读
+- [ ] 在相关处包含具体数字
+- [ ] 在字符限制内（单条 110，话题推文 250）
+- [ ] 主推文中无外部链接
+- [ ] 明确的 CTA 或互动驱动
+- [ ] 在高峰时段发布
+- [ ] 准备好在第一小时内回应回复
+
+---
+
+## 如何使用本技能
+
+当用户请求帮助撰写推文时：
+
+1. **询问背景**：
+   - 什么利基/主题？
+   - 目标是什么？（互动、粉丝、转化）
+   - 关键信息/洞察是什么？
+   - 是否有具体结果/数字要包含？
+
+2. **研究阶段**（使用 WebSearch）：
+   - 搜索其利基中的病毒式范例
+   - 识别成功模式
+   - 记下有效的具体钩子和结构
+
+3. **草拟方案**：
+   - 提供 2-3 个钩子变体
+   - 使用合适的框架（PAS、AIDA 等）
+   - 在可能处包含具体数字
+
+4. **优化**：
+   - 检查字符数
+   - 强化钩子
+   - 添加互动驱动/CTA
+
+5. **提供变体**：
+   - 单条推文版本
+   - 话题版本（如适用）
+   - 供测试的备选钩子
+
+---
+
+## 与其他技能的集成
+
+Tweet Writer 可与以下技能配合：
+- **Brand Voice** —— 确保推文符合你的品牌个性
+- **Direct Response Copy** —— 应用说服原则
+- **Content Atomizer** —— 将一条推文转为多种格式
+- **SEO Content** —— 将博客内容改造为话题
+
+---
+
+## 研究来源与延伸阅读
+
+算法洞察：[SocialBee](https://socialbee.com/blog/twitter-algorithm/)、[Tweet Archivist](https://www.tweetarchivist.com/how-twitter-algorithm-works-2025)
+钩子公式：[Ship 30 for 30](https://www.ship30for30.com/post/how-to-write-viral-twitter-thread-hooks-with-6-clear-examples)
+话题模板：[Typefully](https://typefully.com/blog/twitter-post-templates)、[Legiit](https://legiit.com/blog/twitter-thread-template)
+文案框架：[Buffer](https://buffer.com/resources/copywriting-formulas/)、[Metricool](https://metricool.com/social-media-copywriting/)

@@ -73,3 +73,65 @@ Or configure in `~/.openclaw/openclaw.json`:
 - Output defaults to timestamped MP4 in `/tmp/`.
 - Video generation typically takes 5-15 minutes depending on GPU and model size.
 - Do not read the video back; report the saved path only.
+
+---
+
+## 中文说明
+
+# SGLang-Diffusion 视频生成
+
+通过本地 SGLang-Diffusion 服务器的 OpenAI 兼容 API 生成视频。
+
+视频生成是异步的，需要几分钟时间。脚本会自动处理提交、轮询和下载。
+
+## 前置条件
+
+- 运行着视频模型的 SGLang-Diffusion 服务器（默认：`http://127.0.0.1:30000`）
+- 支持的模型：Wan2.2-T2V、Wan2.2-I2V、FastWan、Hunyuan
+- 如果服务器以 `--api-key` 启动，请设置 `SGLANG_DIFFUSION_API_KEY` 环境变量
+
+## 生成视频
+
+```bash
+python3 {baseDir}/scripts/generate_video.py --prompt "a curious raccoon exploring a garden"
+```
+
+## 实用参数
+
+```bash
+python3 {baseDir}/scripts/generate_video.py --prompt "ocean waves at sunset" --size 1280x720
+python3 {baseDir}/scripts/generate_video.py --prompt "city timelapse" --negative-prompt "blurry, low quality"
+python3 {baseDir}/scripts/generate_video.py --prompt "dancing robot" --steps 50 --guidance-scale 7.5 --seed 42
+python3 {baseDir}/scripts/generate_video.py --prompt "flying through clouds" --seconds 8 --fps 24 --out ./my-video.mp4
+python3 {baseDir}/scripts/generate_video.py --prompt "flying through clouds" --server http://192.168.1.100:30000 --out ./my-video.mp4
+python3 {baseDir}/scripts/generate_video.py --prompt "cat playing" --poll-interval 15 --timeout 1800
+python3 {baseDir}/scripts/generate_video.py --prompt "animate this scene" --input-image /tmp/scene.png
+```
+
+## API 密钥（可选）
+
+仅在 SGLang-Diffusion 服务器以 `--api-key` 启动时需要。
+设置 `SGLANG_DIFFUSION_API_KEY`，或直接传入 `--api-key`：
+
+```bash
+python3 {baseDir}/scripts/generate_video.py --prompt "hello" --api-key sk-my-key
+```
+
+或在 `~/.openclaw/openclaw.json` 中配置：
+
+```json5
+{
+ skills: {
+   "sglang-diffusion-video": {
+     env: { SGLANG_DIFFUSION_API_KEY: "sk-my-key" },
+   },
+ },
+}
+```
+
+## 说明
+
+- 脚本会打印一行 `MEDIA:`，供 OpenClaw 在受支持的聊天提供商上自动附加。
+- 输出默认为 `/tmp/` 中带时间戳的 MP4。
+- 视频生成通常需要 5-15 分钟，具体取决于 GPU 和模型大小。
+- 不要回读视频；只报告保存的路径。

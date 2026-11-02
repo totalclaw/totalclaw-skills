@@ -185,3 +185,186 @@ No. Sui uses Move, not EVM. However, bridges exist to transfer assets from EVM c
 - GitHub: https://github.com/MystenLabs/sui
 - Discord: https://discord.gg/sui
 - Twitter: @SuiNetwork
+
+---
+
+## 中文说明
+
+# Sui Knowledge Base
+
+关于 Sui 区块链生态系统的专家知识。使用此技能回答有关 Sui 概念、架构、代币经济学和生态系统的问题。
+
+## When to Use This Skill
+
+当用户询问以下内容时激活：
+- 什么是 Sui？它是如何工作的？
+- Sui 与 Ethereum/Solana/其他链的对比
+- SUI 代币、代币经济学、质押
+- 验证器、共识、交易
+- Sui 生态系统、项目、钱包
+- 对象模型、所有权概念
+- 性能、TPS、最终性
+
+**对于 Move 编程问题 → 改用 `sui-move` 技能**
+
+## Setup References
+
+```bash
+cd {baseDir}
+chmod +x setup.sh && ./setup.sh
+```
+
+这会克隆：
+- Sui 官方文档
+- Sui 白皮书和技术文档
+
+## Quick Search
+
+```bash
+# Search Sui docs
+rg -i "keyword" {baseDir}/references/sui-docs/ --type md -C 2
+
+# Search for specific concepts
+rg -i "object|ownership|transfer" {baseDir}/references/ --type md
+```
+
+## Core Concepts
+
+### What is Sui?
+
+Sui 是一个为高吞吐量和低延迟而设计的 Layer 1 区块链。关键创新：
+
+1. **Object-Centric Model**：与基于账户的链不同，Sui 将一切都视为带有唯一 ID 的对象
+2. **Parallel Execution**：独立交易可并行执行，无需全局排序
+3. **Move Language**：安全的、面向资源的智能合约语言
+4. **Mysticeti Consensus**：对共享对象的快速最终性（约 390ms）
+
+### Object Model
+
+```
+┌─────────────────────────────────────────┐
+│              Object Types               │
+├─────────────────────────────────────────┤
+│ Owned Objects    → Single owner address │
+│ Shared Objects   → Multiple can access  │
+│ Immutable Objects→ Frozen, read-only    │
+│ Wrapped Objects  → Nested in another    │
+└─────────────────────────────────────────┘
+```
+
+- 每个对象都有唯一的 `ObjectID`（32 字节）
+- 对象具有 `version`，在变更时递增
+- 拥有对象（owned object）的交易不需要共识（快速路径）
+
+### Transaction Types
+
+| Type | Consensus | Speed | Use Case |
+|------|-----------|-------|----------|
+| Owned Object | No (fast path) | ~200ms | Transfers, simple ops |
+| Shared Object | Yes (Mysticeti) | ~390ms | DEX, auctions, games |
+
+### SUI Token
+
+- **Ticker**：SUI
+- **Total Supply**：100 亿 SUI
+- **Uses**：Gas 费、质押、治理
+- **Smallest Unit**：MIST（1 SUI = 10^9 MIST）
+
+### Gas Model
+
+- Gas 价格以每计算单元的 MIST 计
+- 存储退款：删除对象时返还 gas
+- 赞助交易：由第三方支付 gas
+
+### Validators & Staking
+
+- 委托权益证明（DPoS）
+- 约 100+ 个活跃验证器
+- 向验证器质押 SUI 以赚取奖励
+- 纪元（Epoch）：约 24 小时
+
+### Consensus: Mysticeti
+
+- 基于 DAG 的共识协议
+- 对共享对象实现亚秒级最终性
+- 取代了 Narwhal/Bullshark（先前使用）
+
+## Sui vs Other Chains
+
+| Feature | Sui | Ethereum | Solana |
+|---------|-----|----------|--------|
+| Model | Object-centric | Account-based | Account-based |
+| Language | Move | Solidity | Rust |
+| TPS | 100k+ | ~15 | ~65k |
+| Finality | <1s | ~12min | ~400ms |
+| Parallel Exec | Yes (objects) | Limited | Yes |
+
+## Ecosystem
+
+### Wallets
+- Sui Wallet（官方）
+- Suiet
+- Ethos
+- Martian
+
+### DEXs
+- Cetus
+- Turbos
+- DeepBook（订单簿）
+
+### NFT Marketplaces
+- BlueMove
+- Clutchy
+- Hyperspace
+
+### Developer Tools
+- Sui CLI
+- Sui Explorer
+- Move Analyzer (VSCode)
+
+## Common Questions
+
+### "Is Sui EVM compatible?"
+不兼容。Sui 使用 Move，而非 EVM。不过存在桥接，可从 EVM 链转移资产。
+
+### "How fast is Sui?"
+- 拥有对象交易：约 200ms
+- 共享对象交易：约 390ms
+- 理论 TPS：100,000+
+
+### "How do I stake SUI?"
+1. 打开 Sui Wallet
+2. 进入 Staking 标签页
+3. 选择一个验证器
+4. 输入金额并确认
+
+### "What's the difference between Sui Move and Aptos Move?"
+- Sui 使用以对象为中心的存储
+- 不同的标准库
+- Sui 拥有原生的对象原语
+- Move 2024 中存在一些语法差异
+
+## Answering Workflow
+
+1. **Identify the question type**：
+   - 通用知识 → 从此技能作答
+   - Move 编程 → 参考 sui-move 技能
+   - 特定 API/代码 → 搜索 references
+
+2. **Search if needed**：
+   ```bash
+   rg -i "question keywords" {baseDir}/references/
+   ```
+
+3. **Provide clear answer**，包含：
+   - 先给出直接答案
+   - 补充细节
+   - 如相关则附上官方文档链接
+
+## Official Resources
+
+- Website: https://sui.io
+- Docs: https://docs.sui.io
+- GitHub: https://github.com/MystenLabs/sui
+- Discord: https://discord.gg/sui
+- Twitter: @SuiNetwork

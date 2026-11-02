@@ -77,3 +77,78 @@ openclaw hooks enable session-orient
 openclaw hooks enable write-validate
 openclaw hooks enable session-capture
 ```
+
+---
+
+## 中文说明
+
+## 契约
+
+本技能有意仅为骨架。它在不依赖插件钩子的情况下，提供与规范队列编排一致的结构。
+
+Wave 2 执行一致性包括：
+- 设置推导阶段排序：`detection -> understanding -> derivation -> proposal -> generation -> validation`
+- 必需的持久化设置产物：`ops/derivation.md`、`ops/derivation-manifest.md`、`ops/config.yaml`
+- 技能内生命周期模拟例程（非真正的钩子执行）：
+  - 会话定向
+  - 写入时验证检查清单
+  - 停止/会话捕获持久化
+
+## 参数解析
+
+按以下顺序解析参数：
+1. 位置参数 `target`（可选）
+2. `--handoff`（布尔值）
+3. `--batch <id>`（可选）
+4. `--type <phase>`（可选）
+5. 未知标志非致命；报告并忽略
+
+如果未提供 `target`，列出候选收件箱文件并要求明确选择。
+
+## 运行时加载器要求
+
+在进行队列工作之前，从以下来源加载运行时上下文：
+- `ops/derivation-manifest.md`（如果存在）
+- `ops/config.yaml`（如果存在）
+- 队列文件，按以下回退优先级：
+  1. `ops/queue/queue.yaml`
+  2. `ops/queue/queue.yml`
+  3. `ops/queue/queue.json`
+
+如果不存在队列文件，安全失败并提供可操作的修复建议。
+
+## 安全约束
+
+绝不：
+- 从用户提供的字符串执行任意 shell
+- 在解析/加载失败后继续处理
+- 修改已声明队列模式字段之外的任务
+- 调用外部插件/钩子（明确超出范围）
+
+始终：
+- 在状态转换前验证队列结构
+- 使状态转换显式化（`extract -> create -> reflect -> reweave -> verify -> done`）
+- 当设置 `--handoff` 时生成确定性的交接文本
+- 通过先读取持久化的队列状态来保持可恢复性
+
+## 范围边界
+
+此骨架中未实现任何插件钩子。
+生命周期行为在技能内模拟，仅为保持确定性执行语义。
+
+## 安装
+
+要安装 workflow-engine 并启用其钩子：
+
+```bash
+# Clone or navigate to the workflow-engine directory
+cd workflow-engine
+
+# Run the install script to set up hooks
+./install-hooks.sh
+
+# Or manually enable hooks via openclaw
+openclaw hooks enable session-orient
+openclaw hooks enable write-validate
+openclaw hooks enable session-capture
+```

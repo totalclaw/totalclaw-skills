@@ -1,6 +1,6 @@
 ---
 name: "board-prep"
-description: "/em -board-prep — Board Meeting Preparation"
+description: "/em -board-prep — 董事会会议准备"
 ---
 
 # /em:board-prep — Board Meeting Preparation

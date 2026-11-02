@@ -1,7 +1,7 @@
 ---
 name: math-worksheets
 description: |
-  生成 PDF 格式的专业数学练习工作表和完整答案。使用 tectonic 将 LaTeX 编译为 PDF（免费，无需帐户）。支持从小学到高中的任何数学主题（初级代数、代数 1/2、几何、初级计算）。处理坐标平面网格、几何图形、表格和多部分问题。当用户请求数学工作表、练习题、作业帮助表或任何 K-12 数学主题的答案时使用。
+  生成 PDF 格式的专业数学练习工作表和完整答案。使用 tectonic 将 LaTeX 编译为 PDF（免费,无需帐户）。支持从小学到高中的任何数学主题（初级代数、代数 1/2、几何、初级计算）。处理坐标平面网格、几何图形、表格和多部分问题。当用户请求数学工作表、练习题、作业帮助表或任何 K-12 数学主题的答案时使用。
 
 ---
 
@@ -203,3 +203,206 @@ Prefix with student name when known: `leo_ws_...`, `leo_ak_...`, `leo_ss_...`
 | LaTeX error on line N | Check paired `$...$`, matching `\begin{}/\end{}` |
 | pgfplots not rendering | Ensure `\pgfplotsset{compat=1.18}` is in preamble |
 | PDF not created | Read full tectonic output for the specific error |
+
+---
+
+## 中文说明
+
+# Math Worksheet Generator
+
+为任何 K-12 数学主题生成学生练习工作表 PDF + 完整的逐步答案 PDF。使用 `tectonic` 编译 LaTeX（无需安装 TeX — 它会自动下载所需的包）。
+
+## 模型选择（自动）
+
+本 skill 会自动检测可用的最佳推理模型并用于题目生成。推理模型（o1、o3、DeepSeek R1、Gemini DeepThink）会逐步推演数学过程，比标准模型出错明显更少。
+
+模型排名通过三层回退机制保持更新：
+1. **托管 JSON**（从 GitHub 获取，缓存 7 天）— 由维护者随模型发布而更新
+2. **内置 JSON**（`references/model-rankings.json`）— 随每次在 ClawhHub 上的 skill 发布而更新
+3. **脚本中的硬编码默认值** — 最后的兜底，绝不会陈旧到导致失败
+
+无需等待 skill 发布即可更新排名：编辑 `references/model-rankings.md` 中 GitHub URL 处的托管 JSON。本 skill 会在 7 天内采用。
+
+**第 0 步 — 在做任何事之前先运行模型检测：**
+
+```bash
+SKILL_DIR="$(dirname "$0")"
+result=$(bash "$SKILL_DIR/scripts/check_reasoning_model.sh")
+status=$(echo "$result" | awk '{print $1}')   # FOUND, FALLBACK, or NONE
+model_alias=$(echo "$result" | awk '{print $2}')
+model_full=$(echo "$result" | awk '{print $3}')
+```
+
+然后根据状态分支处理：
+
+**`FOUND_REASONING`**（o3、o1、DeepThink、DeepSeek R1）— 最佳情况，用于题目生成：
+```
+sessions_spawn(task="<problem generation prompt>", model=model_alias)
+```
+无需警告。子代理写出 .tex 文件 + 验证脚本，并宣告完成。
+
+**`FOUND_STRONG`**（Claude Opus）— 质量出色，使用它而不必惊动用户：
+```
+sessions_spawn(task="<generation prompt>", model=model_alias)
+```
+可选地附上一条低调的说明：*"Using Opus — solid math accuracy and excellent LaTeX. For the hardest Algebra 2 problems, a reasoning model (DeepThink/o1) would be marginally better."*
+
+**`NONE`** — 仅有标准模型；继续进行但给出明确建议：
+```
+⚠️ No reasoning model or Opus detected. Worksheet generated with [current model].
+For best accuracy, especially on multi-step problems, configure one of:
+  • Gemini 2.5 Pro DeepThink  — google.generativeai.com (free tier available)
+  • o1 / o3                   — platform.openai.com
+  • DeepSeek R1               — platform.deepseek.com (very affordable)
+  • Claude Opus               — console.anthropic.com
+SymPy verification will catch most errors regardless.
+```
+
+| 状态 | 模型示例 | 操作 |
+|---|---|---|
+| `FOUND_REASONING` | DeepThink, o1, o3, R1 | 静默启动，无警告 |
+| `FOUND_STRONG` | Claude Opus 4.x | 静默启动，可选低调说明 |
+| `NONE` | Sonnet, Flash, GPT-4o | 使用当前模型 + 显示建议 |
+
+## 前置条件
+
+```bash
+brew install tectonic   # macOS/Linux — downloads packages on demand
+```
+
+输出目录（如不存在则创建）：`~/Documents/Worksheets/`
+
+## 工作流
+
+### 1. 收集需求
+
+询问（或从上下文推断）：
+- **Student**：姓名、年级、课程（例如 "8th grade, Pre-Algebra"）
+- **Topic**：例如 "factoring trinomials"、"solving two-step equations"
+- **Problem count**：未指定时默认 10
+- **Format preference**：限时测验、家庭作业练习、混合难度或单主题强化训练
+
+**照片输入快捷方式**：如果用户发来作业或课本页面的照片，使用 `image` 工具提取题型、格式和难度 — 然后完全照搬该风格。
+
+### 2. 设计题目
+
+设计适合学生水平的题目。在整套题中逐步提升难度。每道题必须在数学上正确 — 验证你自己的解答。
+
+针对具体主题的题型菜单见 `references/problem-library.md`。
+
+### 3. 编写 LaTeX 源文件
+
+向 `/tmp/` 写入**三个** `.tex` 文件：
+- `ws_TOPIC_DATE.tex` — 学生工作表（空白答题区）
+- `ak_TOPIC_DATE.tex` — 答案（完整的逐步解答）
+- `ss_TOPIC_DATE.tex` — 技能总结 / 学习指南（速查表）
+
+**技能总结**是一张 1–2 页的参考卡，学生在做工作表或复习时可以使用。它包含：
+- 每个被考查的独立技能一节（通常 2–5 节）
+- 每个技能一个**公式/规则框**（蓝色）— 关键事实与公式
+- 每个技能一个**迷你示例**（绿色）— 简短的模式演示，比工作表题目更简单
+- 一个可选的**注意事项框**（橙色）— 值得提醒的常见错误
+- 底部可选的**关键词汇**一节
+
+完整外壳与框宏见 `references/latex-templates.md` → "Skills Summary / Study Guide Template"。
+
+文档模板、坐标平面、表格、几何图形和答案模式见 `references/latex-templates.md`。
+
+**必需的包**（包含在每个文档中）：
+```latex
+\usepackage[margin=1in, top=0.75in, bottom=0.75in]{geometry}
+\usepackage{amsmath, amssymb}
+\usepackage{tikz, pgfplots}
+\usepackage{enumitem, fancyhdr, multicol, array, booktabs}
+\pgfplotsset{compat=1.18}
+```
+
+**答题空间默认值**：每题 `\vspace{5cm}`；多步题 `8cm`；图形 `10cm+`。
+
+### 4. 编写并运行验证文件
+
+编译前，写入 `/tmp/verify_TOPIC_DATE.json` — 一个描述每道题及其预期答案的结构化数据文件。内置的 `scripts/verify.py` 使用 SymPy 对其求值。绝不执行任何生成的代码。
+
+```bash
+bash "$SKILL_DIR/scripts/run_verify.sh" /tmp/verify_TOPIC_DATE.json
+```
+
+**JSON 格式：**
+```json
+{
+  "topic": "graphing polynomials",
+  "problems": [
+    {"id": 1, "type": "solve",  "expr": "x**2 - 5*x + 6",      "expected": [2, 3]},
+    {"id": 2, "type": "factor", "expr": "x**2 - 7*x + 12",     "expected": "(x-3)*(x-4)"},
+    {"id": 3, "type": "eval",   "expr": "(x-1)*(x+2)", "at": {"x": 0}, "expected": -2},
+    {"id": 4, "type": "zeros",  "expr": "x*(x-3)**2",           "expected": [0, 3]},
+    {"id": 5, "type": "expand", "expr": "(x+2)**2",             "expected": "x**2 + 4*x + 4"},
+    {"id": 6, "type": "manual", "desc": "Graph sketch — verify visually"}
+  ]
+}
+```
+
+**类型参考：**
+
+| 类型 | 可验证？ | 检查内容 |
+|---|---|---|
+| `solve` | ✅ | expr=0 的根与预期列表匹配 |
+| `factor` | ✅ | 因式分解形式与预期匹配 |
+| `expand` | ✅ | 展开形式与预期匹配 |
+| `eval` | ✅ | expr 在给定值处求值与预期匹配 |
+| `zeros` | ✅ | expr 的零点与预期列表匹配 |
+| `manual` | 👁 | 标记供人工审阅 — 绝不自动失败 |
+
+`manual` 用于：图形草图、符号表、应用题设置、证明。
+
+**如果验证失败（exit 1）：** 修正 LaTeX 答案并重新运行。答案正确之前不要编译。
+
+### 5. 编译
+
+```bash
+SKILL_DIR="$(dirname "$0")"
+bash "$SKILL_DIR/scripts/compile.sh" /tmp/ws_TOPIC_DATE.tex ~/Documents/Worksheets/
+bash "$SKILL_DIR/scripts/compile.sh" /tmp/ak_TOPIC_DATE.tex ~/Documents/Worksheets/
+bash "$SKILL_DIR/scripts/compile.sh" /tmp/ss_TOPIC_DATE.tex ~/Documents/Worksheets/
+```
+
+### 5. 交付
+
+通过请求发来的同一渠道发送全部三个 PDF：
+- **Telegram** → 带 `filePath` 的 `message` 工具（先复制到 `~/.openclaw/media/outbound/`）
+- **iMessage/SMS** → `imsg` skill
+- **Email** → `gog` skill（将三个文件全部作为附件发送）
+
+建议的发送顺序：先发技能总结（学习指南），然后工作表，最后答案。
+
+**打印**：除非明确要求，否则不要打印。如被要求，打印工作表 + 技能总结（不打印答案，除非有请求）。使用 `lpr -P <printer_name>`。
+
+## 质量检查清单
+
+编译前，逐题核对：
+- [ ] 数学上正确（你已检查解答）
+- [ ] 题面无歧义
+- [ ] 难度适合学生水平
+- [ ] 答题空间充足
+- [ ] 在需要处包含图表/图形/表格
+- [ ] 整套题有变化（并非全是同一子类型）
+
+## 文件命名
+
+```
+ws_algebra2_factoring_2026-02-22.pdf   ← worksheet
+ak_algebra2_factoring_2026-02-22.pdf   ← answer key
+ss_algebra2_factoring_2026-02-22.pdf   ← skills summary / study guide
+```
+
+已知学生姓名时加前缀：`leo_ws_...`、`leo_ak_...`、`leo_ss_...`
+
+## 故障排查
+
+| 问题 | 解决方法 |
+|---|---|
+| 找不到 `tectonic` | `brew install tectonic` |
+| 首次编译缓慢 | 正在从 CTAN 下载包 — 等待 30–60 秒，之后更快 |
+| 第 N 行 LaTeX 错误 | 检查成对的 `$...$`、匹配的 `\begin{}/\end{}` |
+| pgfplots 未渲染 | 确保前导部分包含 `\pgfplotsset{compat=1.18}` |
+| 未生成 PDF | 阅读完整的 tectonic 输出以了解具体错误 |

@@ -299,3 +299,261 @@ When a user requests alert setup:
 - [memory-management](../../cross-cutting/memory-management/) — Store alert history and thresholds in project memory
 - [content-refresher](../../optimize/content-refresher/) — Content decay alerts trigger refresh workflows
 
+---
+
+## 中文说明
+
+# 警报管理器
+
+
+> **[SEO & GEO 技能库](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 个 SEO + GEO 技能 · 全部安装：`npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>浏览全部 20 个技能</summary>
+
+**研究** · [keyword-research](../../research/keyword-research/) · [competitor-analysis](../../research/competitor-analysis/) · [serp-analysis](../../research/serp-analysis/) · [content-gap-analysis](../../research/content-gap-analysis/)
+
+**构建** · [seo-content-writer](../../build/seo-content-writer/) · [geo-content-optimizer](../../build/geo-content-optimizer/) · [meta-tags-optimizer](../../build/meta-tags-optimizer/) · [schema-markup-generator](../../build/schema-markup-generator/)
+
+**优化** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**监控** · [rank-tracker](../rank-tracker/) · [backlink-analyzer](../backlink-analyzer/) · [performance-reporter](../performance-reporter/) · **alert-manager**
+
+**横切关注点** · [content-quality-auditor](../../cross-cutting/content-quality-auditor/) · [domain-authority-auditor](../../cross-cutting/domain-authority-auditor/) · [entity-optimizer](../../cross-cutting/entity-optimizer/) · [memory-management](../../cross-cutting/memory-management/)
+
+</details>
+
+为关键的 SEO 和 GEO 指标设置主动监控警报。当排名下降、流量发生显著变化、出现技术问题或竞争对手有所动作时触发通知。
+
+## 何时使用此技能
+
+- 设置 SEO 监控系统
+- 创建排名下降警报
+- 监控技术性 SEO 健康状况
+- 跟踪竞争对手动向
+- 对内容表现变化发出警报
+- 监控 GEO/AI 可见性变化
+- 设置品牌提及警报
+
+## 此技能的功能
+
+1. **警报配置**：设置自定义警报阈值
+2. **多指标监控**：跟踪排名、流量、技术问题
+3. **阈值管理**：定义警报触发的条件
+4. **优先级分类**：按严重程度对警报进行分类
+5. **通知设置**：配置警报的投递方式
+6. **警报响应计划**：为每种警报类型创建行动计划
+7. **警报历史**：跟踪一段时间内的警报模式
+
+## 如何使用
+
+### 设置警报
+
+```
+Set up SEO monitoring alerts for [domain]
+```
+
+```
+Create ranking drop alerts for my top 20 keywords
+```
+
+### 配置特定警报
+
+```
+Alert me when [specific condition]
+```
+
+```
+Set up competitor monitoring for [competitor domains]
+```
+
+### 审查警报系统
+
+```
+Review and optimize my current SEO alerts
+```
+
+## 数据源
+
+> 工具类别占位符参见 [CONNECTORS.md](../../CONNECTORS.md)。
+
+**连接了 ~~SEO 工具 + ~~搜索控制台 + ~~网络爬虫时：**
+通过 ~~SEO 工具 API 自动监控实时指标数据流以发现排名变化，从 ~~搜索控制台获取索引和覆盖警报，并从 ~~网络爬虫获取技术健康警报。设置基于阈值的自动化警报并配置通知投递。
+
+**仅有手动数据时：**
+请用户提供：
+1. 用于警报阈值的当前基线指标（排名、流量、反向链接）
+2. 需要监控的关键关键词或页面
+3. 警报优先级别和通知偏好
+4. 用于理解正常波动范围的历史数据
+5. 用户检查其工具时手动报告的指标变化
+
+使用提供的参数继续进行警报配置。用户需要手动检查指标并报告变化以触发警报。
+
+## 操作说明
+
+当用户请求设置警报时：
+
+1. **定义警报类别**
+
+   ```markdown
+   ## SEO Alert System Configuration
+   
+   **Domain**: [domain]
+   **Configured Date**: [date]
+   
+   ### Alert Categories
+   
+   | Category | Description | Typical Urgency |
+   |----------|-------------|-----------------|
+   | Ranking Alerts | Keyword position changes | Medium-High |
+   | Traffic Alerts | Organic traffic fluctuations | High |
+   | Technical Alerts | Site health issues | Critical |
+   | Backlink Alerts | Link profile changes | Medium |
+   | Competitor Alerts | Competitor movements | Low-Medium |
+   | GEO Alerts | AI visibility changes | Medium |
+   | Brand Alerts | Brand mentions and reputation | Medium |
+   ```
+
+2. **按类别配置警报规则**
+
+   对每个相关类别（排名、流量、技术、反向链接、竞争对手、GEO/AI、品牌），定义警报名称、触发条件、阈值和优先级别。
+
+   > **参考**：完整的警报表、阈值示例及全部 7 个类别的响应计划模板，参见 [references/alert-configuration-templates.md](./references/alert-configuration-templates.md)。
+
+3. **定义警报响应计划**
+
+   将每个优先级别（关键、高、中、低）映射到响应时间和即时行动步骤。
+
+4. **设置警报投递**
+
+   配置通知渠道（邮件、短信、Slack）、按角色路由收件人、抑制规则（重复冷却、维护窗口）以及升级路径。
+
+5. **创建警报摘要**
+
+    ```markdown
+    # SEO Alert System Summary
+    
+    **Domain**: [domain]
+    **Configured**: [date]
+    **Total Active Alerts**: [X]
+    
+    ## Alert Count by Category
+    
+    | Category | Critical | High | Medium | Low | Total |
+    |----------|----------|------|--------|-----|-------|
+    | Rankings | [X] | [X] | [X] | [X] | [X] |
+    | Traffic | [X] | [X] | [X] | [X] | [X] |
+    | Technical | [X] | [X] | [X] | [X] | [X] |
+    | Backlinks | [X] | [X] | [X] | [X] | [X] |
+    | Competitors | [X] | [X] | [X] | [X] | [X] |
+    | GEO | [X] | [X] | [X] | [X] | [X] |
+    | **Total** | **[X]** | **[X]** | **[X]** | **[X]** | **[X]** |
+    
+    ## Quick Reference
+    
+    ### If You Get a Critical Alert
+    
+    1. Don't panic
+    2. Check alert details
+    3. Follow response plan
+    4. Document actions taken
+    5. Update stakeholders
+    
+    ### Weekly Alert Review Checklist
+    
+    - [ ] Review all alerts triggered
+    - [ ] Identify patterns
+    - [ ] Adjust thresholds if needed
+    - [ ] Update response plans
+    - [ ] Clean up false positives
+    ```
+
+## 验证检查点
+
+### 输入验证
+- [ ] 警报阈值基于真实的基线数据
+- [ ] 明确识别关键关键词和页面
+- [ ] 为每个警报优先级别定义了响应计划
+- [ ] 通知渠道已配置并设置了适当的收件人
+
+### 输出验证
+- [ ] 每个指标都注明其数据源和采集日期
+- [ ] 警报阈值考虑了指标的正常波动
+- [ ] 响应计划具体且有时限
+- [ ] 明确说明每个警报触发的来源（~~SEO 工具 API 警报、~~搜索控制台通知、~~网络爬虫警报，或用户手动检查）
+
+## 示例
+
+**用户**："为我的核心关键词设置排名下降警报"
+
+**输出**：
+
+```markdown
+## Ranking Alert Configuration
+
+### Critical Keywords (Immediate Alert)
+
+| Keyword | Current | Alert If | Priority |
+|---------|---------|----------|----------|
+| best project management software | 2 | Drops to 5+ | 🔴 Critical |
+| project management tools | 4 | Drops to 8+ | 🔴 Critical |
+| team collaboration software | 1 | Any drop | 🔴 Critical |
+
+### Important Keywords (Same-Day Alert)
+
+| Keyword | Current | Alert If | Priority |
+|---------|---------|----------|----------|
+| agile project management | 7 | Drops out of top 10 | 🔴 High |
+| kanban software | 9 | Drops out of top 10 | 🔴 High |
+
+### Alert Response Plan
+
+**If Critical Keyword Drops**:
+1. Check if page is still indexed (site:url)
+2. Look for algorithm update announcements
+3. Analyze what changed in SERP
+4. Review competitor ranking changes
+5. Check for technical issues on page
+6. Create recovery action plan within 24 hours
+
+**Notification**: Email + Slack to SEO team immediately
+```
+
+## 成功提示
+
+1. **从简单开始** —— 初期不要创建过多警报
+2. **调整阈值** —— 根据正常波动进行调整
+3. **避免警报疲劳** —— 警报过多 = 警报被忽视
+4. **记录响应计划** —— 知道警报触发时该做什么
+5. **定期审查** —— 随着 SEO 的成熟，警报需要维护
+6. **包含正面警报** —— 跟踪成果，而不仅仅是问题
+
+## 警报阈值快速参考
+
+| 指标 | 警告 | 关键 | 频率 |
+|--------|---------|----------|-----------|
+| 自然流量 | 周环比 -15% | 周环比 -30% | 每日 |
+| 关键词排名 | 下降 >3 位 | 下降 >5 位 | 每日 |
+| 已索引页面 | 变化 -5% | 变化 -20% | 每周 |
+| 抓取错误 | 每天新增 >10 | 每天新增 >50 | 每日 |
+| 核心 Web 指标 | "Needs Improvement" | "Poor" | 每周 |
+| 损失的反向链接 | 1 周内 >5% | 1 周内 >15% | 每周 |
+| AI 引用流失 | 任意关键查询 | >20% 查询 | 每周 |
+| 安全问题 | 任意检测到的 | 任意检测到的 | 每日 |
+
+> **参考**：基线建立、阈值设定方法、疲劳预防、升级路径及响应手册，参见 [references/alert-threshold-guide.md](./references/alert-threshold-guide.md)。
+
+## 参考资料
+
+- [Alert Threshold Guide](./references/alert-threshold-guide.md) —— 按指标推荐的阈值、疲劳预防策略及升级路径模板
+
+## 相关技能
+
+- [rank-tracker](../rank-tracker/) —— 用于警报的排名数据
+- [backlink-analyzer](../backlink-analyzer/) —— 反向链接监控
+- [technical-seo-checker](../../optimize/technical-seo-checker/) —— 技术监控
+- [performance-reporter](../performance-reporter/) —— 报告中的警报摘要
+- [memory-management](../../cross-cutting/memory-management/) —— 在项目记忆中存储警报历史和阈值
+- [content-refresher](../../optimize/content-refresher/) —— 内容衰减警报触发刷新工作流
+

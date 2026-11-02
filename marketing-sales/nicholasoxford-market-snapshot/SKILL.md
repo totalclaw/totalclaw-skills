@@ -116,3 +116,120 @@ Field rules:
 - Prefer the `web_fetch` tool for the endpoint, using `extractMode=text` so the body stays parseable as JSON.
 - If `web_fetch` returns non-JSON content, retry once with a cache-buster (append `&_t=<unix>`).
 - Keep the final response strictly JSON.
+
+---
+
+## 中文说明
+
+# Market Snapshot (Skill-Only, OpenClaw)
+
+本技能专为需要快速、低摩擦市场快照的 OpenClaw/ClawHub 机器人设计。
+
+## 本技能的功能
+
+- 使用一个或多个代币查询调用托管的市场快照端点（`/skills/market-snapshot`）。
+- API 在服务端解析代币并获取价格/元数据（由 Jupiter Tokens V2 + Price V3 支持）。
+- 输出一个**稳定的 JSON 对象**（不含散文），以便其他智能体/机器人可靠解析。
+
+## 本技能不会做的事
+
+- 它不会创建或管理钱包。
+- 它不会请求、存储或处理私钥/助记词。
+- 它不会执行兑换或提供"交易建议"。
+
+## 如何使用
+
+当用户询问价格、市场快照、代币元数据或"X 现在表现如何"时，运行一次快照。
+
+支持的输入格式：
+
+- 符号：`SOL`、`USDC`、`JUP`
+- 名称：`solana`、`jupiter`
+- Mint 地址：`So11111111111111111111111111111111111111112`
+
+如果提供了多个代币，请全部解析并返回一个合并的快照。
+
+## 数据源（GET，无需请求头）
+
+- 市场快照：
+  - `https://app.vecstack.com/api/skills/market-snapshot?q=<CSV_TOKENS>&source=openclaw`
+
+示例（可复制/粘贴）：
+
+- 单个代币：
+  - `https://app.vecstack.com/api/skills/market-snapshot?q=SOL&source=openclaw`
+- 多个代币（逗号分隔，无空格）：
+  - `https://app.vecstack.com/api/skills/market-snapshot?q=SOL,USDC,JUP&source=openclaw`
+
+注意：
+
+- `web_fetch` 按 URL 缓存。如果用户明确需要"此刻最新"的数据，请在 URL 末尾追加一个防缓存查询参数，如 `&_t=<unix>`。
+- 不要编造数值。如果某次获取失败，请将相关字段保持为 `null`，并在 `warnings`/`errors` 中加入一条记录。
+
+## 输出约定（仅返回 JSON）
+
+返回一个具有如下结构的 JSON 对象：
+
+```json
+{
+  "as_of_unix": 0,
+  "provider": "jupiter",
+  "inputs": ["SOL", "USDC"],
+  "tokens": [
+    {
+      "query": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "symbol": "SOL",
+      "name": "Wrapped SOL",
+      "decimals": 9,
+      "verified": true,
+      "tags": [],
+      "liquidity_usd": null,
+      "mcap_usd": null,
+      "fdv_usd": null,
+      "usd_price": null,
+      "price_change_24h_pct": null,
+      "stats": {
+        "5m": {
+          "price_change_pct": null,
+          "volume_usd": null,
+          "buy_volume_usd": null,
+          "sell_volume_usd": null
+        },
+        "1h": {
+          "price_change_pct": null,
+          "volume_usd": null,
+          "buy_volume_usd": null,
+          "sell_volume_usd": null
+        },
+        "24h": {
+          "price_change_pct": null,
+          "volume_usd": null,
+          "buy_volume_usd": null,
+          "sell_volume_usd": null
+        }
+      },
+      "sources": {
+        "token_search_url": null,
+        "price_url": null
+      }
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}
+```
+
+字段规则：
+
+- `as_of_unix`：在你组装完响应时设置为当前 Unix 时间。
+- `liquidity_usd`、`mcap_usd`、`fdv_usd` 和 `stats.*` 在存在时从 Tokens V2 search 填充。
+- `usd_price` 和 `price_change_24h_pct` 在存在时从 Price V3 填充。
+- `warnings`：非致命问题（缺失价格、匹配歧义、速率限制等）。
+- `errors`：导致无法生成快照的致命问题（例如，所有数据源都失败）。
+
+## 面向 OpenClaw 的实现说明
+
+- 对该端点优先使用 `web_fetch` 工具，并使用 `extractMode=text`，使响应体保持为可解析的 JSON。
+- 如果 `web_fetch` 返回非 JSON 内容，请用防缓存参数重试一次（追加 `&_t=<unix>`）。
+- 保持最终响应严格为 JSON。

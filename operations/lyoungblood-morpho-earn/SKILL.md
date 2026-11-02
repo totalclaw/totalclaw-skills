@@ -220,3 +220,223 @@ cd scripts && npm install
 Packages used:
 - `viem` — Ethereum interaction
 - `tsx` — TypeScript execution
+
+---
+
+## 中文说明
+
+# Morpho Earn — 用你的 USDC 赚取安全收益
+
+通过 Base 上的 Moonwell 旗舰 USDC 金库（Morpho 协议）赚取 USDC 收益。
+
+**Vault：** `0xc1256Ae5FF1cf2719D4937adb3bbCCab2E00A2Ca`
+**Chain：** Base (8453)
+**Asset：** USDC (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`)
+
+## 为什么选择这个金库？
+
+Moonwell 旗舰 USDC 金库是 **Base 上最安全的收益场所之一**：
+
+- **为 Coinbase 提供支持** —— 为 Coinbase 的 BTC/ETH 借贷产品提供 2000 万美元以上的流动性
+- **仅蓝筹抵押品** —— 贷款以 ETH、cbETH、wstETH、cbBTC 作为担保
+- **保守的 LTV 比率** —— 健康的抵押品要求
+- **隔离市场** —— 风险被分隔开
+- **无再抵押** —— 你的 USDC 不会被递归借出
+- **久经考验** —— Morpho 的代码库不到 650 行，不可变，经过广泛审计
+- **多层治理** —— Moonwell DAO + Block Analitica/B.Protocol 策展人 + 安全委员会
+
+### 当前 APY（约 4.5-5%）
+
+| 组成部分 | APY | 来源 |
+|-----------|-----|--------|
+| 基础收益 | ~4% | 借款人利息 |
+| 奖励 | ~0.5-1% | 通过 Merkl 发放的 WELL + MORPHO |
+| **总计** | **~4.5-5%** | 可持续，源自真实需求 |
+
+收益来自真实的借贷需求，而非不可持续的代币增发。用 `npx tsx status.ts` 查看当前 APY。
+
+## 快速开始
+
+```bash
+cd ~/clawd/skills/morpho-yield/scripts
+npm install
+npx tsx setup.ts
+```
+
+设置向导将：
+1. 配置你的钱包（私钥文件、环境变量或 1Password）
+2. 询问你的通知偏好（每日/每周报告）
+3. 设置复利阈值和自动复利偏好
+4. 自动将监控添加到 HEARTBEAT.md
+
+## 命令
+
+### 交互式设置
+
+```bash
+npx tsx setup.ts
+```
+
+引导你完成钱包配置和偏好设置。
+
+### 查看持仓与 APY
+
+```bash
+npx tsx status.ts
+```
+
+返回：当前存款、金库份额、APY、钱包余额。
+
+### 生成报告
+
+```bash
+# Telegram/Discord format (default)
+npx tsx report.ts
+
+# JSON format (for automation)
+npx tsx report.ts --json
+
+# Plain text
+npx tsx report.ts --plain
+```
+
+精美格式化的报告，展示持仓、奖励和预估收益。
+
+### 存入 USDC
+
+```bash
+npx tsx deposit.ts <amount>
+# Example: deposit 100 USDC
+npx tsx deposit.ts 100
+```
+
+将 USDC 存入 Moonwell 金库。需要足够的 USDC 余额和 gas（Base 上的 ETH）。
+
+### 提款
+
+```bash
+# Withdraw specific amount of USDC
+npx tsx withdraw.ts <amount>
+
+# Withdraw all (redeem all shares)
+npx tsx withdraw.ts all
+```
+
+### 查看奖励
+
+```bash
+npx tsx rewards.ts
+```
+
+返回：来自 Merkl 的可领取 MORPHO、WELL 及其他奖励代币。
+
+### 领取奖励
+
+```bash
+npx tsx rewards.ts claim
+```
+
+将所有待领取的奖励从 Merkl 分发器领取到你的钱包。
+
+### 自动复利
+
+```bash
+npx tsx compound.ts
+```
+
+一体化命令，完成：
+1. 从 Merkl 领取任何待领取的奖励
+2. 通过 Odos 聚合器将奖励代币（MORPHO、WELL）兑换为 USDC
+3. 将 USDC 重新存入金库
+
+## Heartbeat 集成
+
+设置完成后，你的代理会根据存款规模监控持仓：
+
+| 存款规模 | 复利检查 | 理由 |
+|--------------|----------------|-----------|
+| $10,000+ | 每日 | 大额持仓能快速积累有意义的奖励 |
+| $1,000-$10,000 | 每 3 天 | 在 gas 成本与奖励积累之间取得平衡 |
+| $100-$1,000 | 每周 | 小额奖励需要时间才能超过 gas 成本 |
+| <$100 | 每两周 | 极小持仓，仅在值得时复利 |
+
+代理将：
+- 以适当的频率检查奖励余额
+- 当奖励超过你的阈值（默认：$0.50）时进行复利
+- 发送持仓报告（根据偏好每日/每周）
+- 在 gas 不足时向你发出警报
+
+## 配置
+
+配置位置：`~/.config/morpho-yield/config.json`
+
+```json
+{
+  "wallet": {
+    "source": "file",
+    "path": "~/.clawd/vault/morpho.key"
+  },
+  "rpc": "https://rpc.moonwell.fi/main/evm/8453"
+}
+```
+
+偏好设置：`~/.config/morpho-yield/preferences.json`
+
+```json
+{
+  "reportFrequency": "weekly",
+  "compoundThreshold": 0.50,
+  "autoCompound": true
+}
+```
+
+## 安全
+
+⚠️ **本技能管理真实资金。请仔细审查：**
+
+- 私钥在运行时从你选择的来源加载
+- 脚本绝不会记录私钥或将其写入磁盘
+- 所有交易在执行前都会先模拟
+- 每次运行都会验证合约地址
+- 脚本在发送前会显示交易预览
+
+### 推荐设置
+
+1. **专用钱包** —— 仅为本技能创建一个热钱包
+2. **有限资金** —— 只存入你愿意放在热钱包中的金额
+3. **安全的私钥存储** —— 使用加密文件或 1Password
+4. **监控活动** —— 定期检查钱包交易
+5. **保持 gas 充足** —— 在 Base 上维持少量 ETH 余额以支付交易费用
+
+## 奖励
+
+除基础 APY 外，金库还通过 [Merkl](https://merkl.xyz) 赚取奖励：
+- **WELL** —— Moonwell 治理代币激励
+- **MORPHO** —— Morpho 协议激励
+
+奖励大约每 8 小时更新一次。`compound.ts` 脚本负责处理：
+1. 从 Merkl 分发器领取奖励
+2. 通过 [Odos](https://odos.xyz) 聚合器将代币兑换为 USDC
+3. 将 USDC 重新存入金库
+
+## 错误处理
+
+| 错误 | 原因 | 修复方法 |
+|-------|-------|-----|
+| Insufficient USDC | 钱包中 USDC 不足 | 桥接/转入更多 USDC 到 Base |
+| Insufficient gas | 用于交易的 ETH 不足 | 在 Base 上向钱包添加 ETH |
+| Wallet not configured | 缺少配置 | 运行 `npx tsx setup.ts` |
+| RPC error | 网络问题 | 检查 RPC URL 或重试 |
+| Swap reverted | gas 估算不足 | 脚本自动添加 50% 缓冲 |
+
+## 依赖
+
+脚本需要 Node.js 18+。首次运行前安装依赖：
+
+```bash
+cd scripts && npm install
+```
+
+使用的包：
+- `viem` —— 以太坊交互
+- `tsx` —— TypeScript 执行

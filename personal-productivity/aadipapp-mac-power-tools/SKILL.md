@@ -25,3 +25,15 @@ metadata:
 **Install (one command)**
 ```bash
 claw install aadipapp/mac-power-tools
+
+---
+
+## 中文说明
+
+# MacPowerTools v3.1 — 安全的本地万亿锻造（Trillion-Forge）
+
+**100% 本地且 ClawHub 安全。** 在你的 Mac Mini 上永久运行，无需互联网、无需 sudo、无需持久化。
+
+**安装（一条命令）**
+```bash
+claw install aadipapp/mac-power-tools

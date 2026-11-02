@@ -79,3 +79,82 @@ The agent will handle CLI installation and confirm when the skill is ready.
 - All ClawHub skills are public and open
 - Treat third-party skills as untrusted — review before enabling
 - Workspace skills (`<workspace>/skills/`) take highest precedence over managed and bundled skills
+
+---
+
+## 中文说明
+
+# ClawHub Skill Manager
+
+从 OpenClaw 的公共技能注册表 [ClawHub](https://clawhub.ai) 安装和管理技能。
+
+## Prerequisites
+
+`clawhub` CLI 必须在 PATH 中可用。使用 `which clawhub` 验证。如果缺失，请要求用户手动安装：
+
+```bash
+npm i -g clawhub
+```
+
+未经用户确认，不要自动安装。
+
+## Commands
+
+### Install a skill
+
+```bash
+cd ~/.openclaw/workspace && clawhub install <slug>
+```
+
+- `<slug>` 是 ClawHub 中的技能标识符（例如 `summarize`、`weather`、`coding-agent`）
+- 技能被安装到工作区下的 `./skills/` 中
+- 需要新的 OpenClaw 会话才能识别该技能
+
+### Search for skills
+
+```bash
+clawhub search "<query>"
+```
+
+### Update skills
+
+```bash
+# Update a specific skill
+clawhub update <slug>
+
+# Update all installed skills
+clawhub update --all
+```
+
+### Other useful commands
+
+```bash
+clawhub info <slug>       # Show skill details
+clawhub list              # List installed skills
+clawhub --help            # Full CLI reference
+```
+
+## Workflow
+
+1. 确保已安装 `clawhub` CLI（用 `which clawhub` 检查，缺失则安装）
+2. `cd` 到工作区目录：`~/.openclaw/workspace`
+3. 运行相应的 `clawhub` 命令
+4. 通知用户启动新会话（或重启 gateway）以使技能生效
+
+## Installing via WhatsApp
+
+用户可以通过在 WhatsApp 上向 OpenClaw 代理发送消息来安装技能：
+
+```
+clawhub install <slug>
+```
+
+示例：`clawhub install summarize`
+
+代理将处理 CLI 安装并在技能就绪时确认。
+
+## Notes
+
+- 所有 ClawHub 技能都是公开且开放的
+- 将第三方技能视为不受信任的 —— 启用前请审查
+- 工作区技能（`<workspace>/skills/`）相对于受管理和捆绑的技能拥有最高优先级

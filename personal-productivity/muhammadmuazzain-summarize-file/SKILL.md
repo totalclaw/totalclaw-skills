@@ -40,3 +40,39 @@ None. Purely local file → LLM → text.
 
 ## Trust Statement
 This skill reads local files and summarizes locally. No data leaves your machine.
+
+---
+
+## 中文说明
+
+# Summarize-File Skill
+
+## 目的
+从文本文件（日志、报告、笔记）中提取关键洞察，并返回 2-3 句话的摘要。忽略样板内容/空行。
+
+## 使用示例
+User: summarize file C:\Users\user\Desktop\report.txt
+Claw: File contains Q1 sales report: Revenue up 12% YoY, expenses flat, net profit +8%. Key risks: supply chain delays.
+
+User: summarize file workspace/error.log
+Claw: Error log (Feb 22): 14 auth failures (IP 192.168.1.50), 2 DB timeouts, no critical crashes.
+
+text
+
+## 工作原理
+1. 通过 workspace.read 工具读取文件内容
+2. 剥离空行、标题、时间戳
+3. 使用摘要提示词输入 LLM
+4. 返回简洁的 2-3 句话摘要
+
+## 安全与隐私
+- **L1 风险**：只读文件访问
+- 无网络调用、无外部 API
+- 仅本地处理
+- 文件路径经过验证（不允许 ../ 越界）
+
+## 外部端点
+无。纯本地文件 → LLM → 文本。
+
+## 信任声明
+此 skill 在本地读取并摘要本地文件。没有数据离开你的机器。

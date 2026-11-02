@@ -16,3 +16,18 @@ This skill helps you reclaim disk space on your MacBook Pro by cleaning up:
 ## Commands
 
 - `cleanup`: standardized command to run the cleanup script.
+
+---
+
+## 中文说明
+
+# Mac 清理技能
+
+此技能通过清理以下内容帮助你在 MacBook Pro 上回收磁盘空间：
+- **系统缓存**：清除用户缓存目录（`~/Library/Caches`）。
+- **废纸篓**：清空废纸篓（`~/.Trash`）。
+- **旧下载文件**：删除 `~/Downloads` 中超过 30 天的文件。
+
+## 命令
+
+- `cleanup`：运行清理脚本的标准化命令。

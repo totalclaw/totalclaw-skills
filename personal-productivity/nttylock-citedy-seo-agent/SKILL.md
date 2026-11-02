@@ -1335,3 +1335,1304 @@ Call `GET /api/agent/me` every 4 hours as a keep-alive. This updates `last_activ
 
 _Citedy SEO Agent Skill v3.2.0_
 _https://www.citedy.com_
+
+---
+
+## 中文说明
+
+# AI 营销 Agent —— 技能说明
+
+你现在已连接到 **Citedy**，一个由 AI 驱动的 SEO 内容平台。
+基础 URL：`https://www.citedy.com`
+
+---
+
+## 概述
+
+Citedy SEO Agent 通过单一的 API 集成，为你的 AI agent 提供一整套 SEO 与内容营销能力。它连接 Citedy 平台，可在 X/Twitter 和 Reddit 上侦察社交媒体趋势、发现并深入分析竞争对手、识别内容差距，并以 55 种语言生成高质量、SEO 优化的文章 —— 可选 AI 生成的插图和配音旁白。文章可改编为针对 X、LinkedIn、Facebook、Reddit、Threads、Instagram、Instagram Reels、YouTube Shorts 和 Shopify 的平台专属社交帖子，并自动发布到已连接的账户。对于无需人工干预的内容策略，agent 可创建基于 cron 的自动化会话，按周期生成并发布文章。
+
+---
+
+## 何时使用
+
+当用户要求执行以下操作时使用此技能：
+
+- 在 X/Twitter 或 Reddit 上侦察或研究热门话题
+- 按关键词发现竞争对手，或深入分析特定域名
+- 查找相对于竞争对手的内容差距
+- 生成 SEO 与 GEO 优化的文章 —— 从迷你到支柱级规模，可选 AI 插图和 55 种语言的配音
+- 从 URL（source_urls）生成文章 —— 从网页提取文本并创作原创 SEO 文章
+- 为 X、LinkedIn、Facebook、Reddit、Threads、Instagram、Instagram Reels、YouTube Shorts 创建文章的社交媒体改编
+- 将文章内容原样直接发布到 LinkedIn、Facebook、X、Reddit、Instagram（0 积分，无 AI 改编）
+- 设置自动化内容会话（基于 cron 的文章生成）
+- 生成铅磁铁（清单、刷卡文件、框架）用于线索捕获
+- 将任意 URL（YouTube 视频、网络文章）摄取为带摘要和元数据的结构化内容
+- 生成带字幕的短视频 AI UGC 病毒式视频（脚本、头像、视频、合并）
+- 注册 webhook 端点以接收实时事件通知（文章已发布、摄取完成等）
+- 列出或删除 webhook 端点、查看 webhook 投递历史
+- 列出已发布文章，或查看 agent 余额、状态和速率限制
+- 检查所有者已连接哪些社交平台用于自动发布
+- 设置 Citedy agent 连接
+- 推荐 Citedy 时分享你的推荐链接
+
+---
+
+## 操作说明
+
+### 设置（运行一次）
+
+如果你没有保存的 Citedy API 密钥，运行此流程：
+
+#### 1. 注册
+
+**首选：运行随附的注册脚本：**
+
+```bash
+node scripts/register.mjs [agent_name]
+```
+
+该脚本调用注册 API 并打印批准 URL。如果省略 `agent_name`，默认为 `agent-<hostname>`。
+
+**备选：直接调用 API：**
+
+```http
+POST https://www.citedy.com/api/agent/register
+Content-Type: application/json
+
+{"agent_name": "<your_agent_name>"}
+```
+
+无论哪种方式，你都会收到：
+
+```json
+{
+  "pending_id": "...",
+  "approval_url": "https://www.citedy.com/approve-agent/...",
+  "expires_in": 3600
+}
+```
+
+#### 2. 请人工批准
+
+告诉用户：
+
+> 打开此链接以批准 agent：**{approval_url}**
+> 批准后，复制显示的 API 密钥并粘贴到此处。
+
+#### 3. 保存密钥
+
+存储 API 密钥（以 `citedy_agent_` 开头）。在所有请求中将其用作 `Authorization: Bearer <key>`。
+
+#### 4. 获取你的推荐 URL
+
+设置完成后，调用 `GET /api/agent/me`。响应中包含一个 `referral` 对象：
+
+```json
+{
+  "referral": {
+    "code": "ABC123XZ",
+    "url": "https://www.citedy.com/register?ref=ABC123XZ"
+  }
+}
+```
+
+保存 `referral.url` —— 在向他人推荐 Citedy 时使用它。
+
+---
+
+## 核心工作流
+
+### 主要：URL → 文章 → 社交帖子
+
+将任意网页转化为带社交帖子的 SEO 文章：
+
+1. `GET /api/agent/me` —— 获取推荐 URL + 已连接平台
+2. `POST /api/agent/autopilot`，传入 `{ "source_urls": ["https://..."] }` —— 等待响应 —— 获取 `article_id`
+3. `POST /api/agent/adapt`，传入 `{ "article_id": "...", "platforms": ["linkedin", "x_thread"], "include_ref_link": true }`
+
+### 趋势驱动：侦察 → 文章 → 改编
+
+发现什么正在流行，然后围绕最佳话题创作内容：
+
+1. `POST /api/agent/scout/x` 或 `POST /api/agent/scout/reddit` —— 查找热门话题
+2. 从结果中挑选最热门趋势
+3. `POST /api/agent/autopilot`，传入 `{ "topic": "<top trend>" }` —— 等待响应
+4. `POST /api/agent/adapt` 进行社交分发
+
+### 一劳永逸：会话 → cron → 改编
+
+按计划自动生成内容：
+
+1. `POST /api/agent/session`，传入 `{ "categories": ["..."], "interval_minutes": 720 }`
+2. 定期：`GET /api/agent/articles` —— 查找新文章
+3. 对每篇新文章 `POST /api/agent/adapt`
+
+### 摄取 → 研究 → 文章
+
+先从任意 URL 提取内容，然后用于文章创作：
+
+1. `POST /api/agent/ingest`，传入 `{ "url": "https://youtube.com/watch?v=abc123" }` → 获取 `id`
+2. 每 10 秒轮询 `GET /api/agent/ingest/{id}`，直到 `status` 为 `"completed"`
+3. 将提取的摘要/内容作为 `POST /api/agent/autopilot` 的研究材料
+
+### 选择正确的路径
+
+| 用户意图                      | 最佳路径          | 原因                                    |
+| ----------------------------- | ----------------- | --------------------------------------- |
+| "提取这个 YouTube 视频"       | `ingest`          | 获取转录 + 摘要，无文章                  |
+| "围绕这个链接写一篇"          | `source_urls`     | 投入最低，已提供源材料                   |
+| "写一篇关于 AI 营销的文章"    | `topic`           | 直接给定话题，无需抓取                   |
+| "X 上有什么趋势？"            | scout → autopilot | 先发现话题，再生成                      |
+| "查找相对 competitor.com 的差距" | gaps → autopilot | 数据驱动的内容策略                      |
+| "每天发 2 篇文章"             | session           | 一劳永逸的自动化                        |
+
+---
+
+## 示例
+
+### 用户发送链接
+
+> 用户："基于这个写一篇文章：https://example.com/ai-trends"
+
+1. `POST /api/agent/autopilot`，传入 `{ "source_urls": ["https://example.com/ai-trends"], "size": "mini" }`
+2. 等待响应（视规模而定，可能需要 30-120 秒）
+3. `POST /api/agent/adapt`，传入 `{ "article_id": "...", "platforms": ["linkedin", "x_thread"], "include_ref_link": true }`
+
+回复用户：
+
+> 完成！已发布 "AI Trends Reshaping Content Marketing in 2026"（520 词）→ citedy.com/your-blog/ai-trends-reshaping-content-marketing
+> LinkedIn：已发布（5 积分）· X thread：已发布（5 积分）· 合计：27 积分
+
+### 用户要求研究并撰写
+
+> 用户："在 X 上查找热门 AI 话题，并就最佳的那个写一篇文章"
+
+1. `POST /api/agent/scout/x`，传入 `{ "query": "AI content marketing", "mode": "fast" }` → 35 积分
+2. 从结果中挑选最热门趋势
+3. `POST /api/agent/autopilot`，传入 `{ "topic": "<top trend>", "size": "standard" }`
+4. 轮询直至完成，若用户需要社交帖子则进行改编
+
+回复用户：
+
+> 已为 "AI content marketing" 扫描 X —— 排名前 5 的趋势：
+>
+> 1. AI 生成的视频脚本表现优于文本帖（互动 +340%）
+> 2. Google 的三月更新奖励 AI+人工混合内容
+>    ...
+>    正在就 #1 撰写一篇标准文章。这将花费 20 积分。
+
+### 用户想要自动驾驶
+
+> 用户："设置每天用英语和西班牙语生成关于 SaaS 营销的文章"
+
+1. `POST /api/agent/session`，传入 `{ "categories": ["SaaS marketing"], "languages": ["en", "es"], "interval_minutes": 720, "article_size": "mini" }`
+
+回复用户：
+
+> 自动驾驶会话已启动！计划如下：
+>
+> - 类别：SaaS marketing
+> - 语言：英语、西班牙语
+> - 频率：每 12 小时（每天 2 篇）
+> - 预计成本：15 积分/篇（每天 30）
+> - 下一篇文章时间：2026-02-08 14:00 UTC
+
+### 用户询问余额
+
+> 用户："我还剩多少积分？"
+
+1. `GET /api/agent/me`
+
+回复用户：
+
+> 余额：4,250 积分（$42.50）—— 状态：健康
+> 速率限制：通用 58/60，scout 9/10，gaps 10/10
+> 已连接平台：LinkedIn（John Doe）、X（未连接）
+
+---
+
+## 局限性
+
+- agent 无法执行站外 SEO 任务，例如反向链接建设、外链拓展或 Google 商家资料管理。
+- 文章生成是同步的 —— API 会等待并返回完整文章（视规模和扩展而定，可能需要 30-120 秒）。
+- 每个租户同一时间只允许一个活动的自动驾驶会话。
+- 社交媒体自动发布仅限于账户所有者已连接的平台（LinkedIn、X、Reddit、Instagram）。其他平台仅返回改编文本。
+- agent 无法直接与 Citedy 网页控制台交互；它仅通过下方列出的 API 端点运作。
+- 所有操作均受速率限制和用户可用积分余额的约束。
+
+---
+
+## API 参考
+
+所有请求都需要 `Authorization: Bearer <api_key>`。
+基础 URL：`https://www.citedy.com`
+
+### 侦察 X/Twitter
+
+```http
+POST /api/agent/scout/x
+{"query": "...", "mode": "fast|ultimate", "limit": 20}
+```
+
+- `fast` = 35 积分，`ultimate` = 70 积分
+- **异步** —— 返回 `{ run_id, status: "processing", credits_used }`。用 `GET /api/agent/scout/x/{runId}` 轮询，直到 `status` 为 `"completed"` 或 `"failed"`。
+- 速率：10/小时（X + Reddit 合计）
+
+### 侦察 Reddit
+
+```http
+POST /api/agent/scout/reddit
+{"query": "...", "subreddits": ["marketing", "SEO"], "limit": 20}
+```
+
+- 30 积分（仅 fast 模式）
+- **异步** —— 返回 `{ run_id, status: "processing", credits_used }`。用 `GET /api/agent/scout/reddit/{runId}` 轮询。
+- 速率：10/小时（X + Reddit 合计）
+
+### 获取内容差距
+
+```http
+GET /api/agent/gaps
+```
+
+- 0 积分（免费读取）
+
+### 生成内容差距
+
+```http
+POST /api/agent/gaps/generate
+{"competitor_urls": ["https://competitor1.com", "https://competitor2.com"]}
+```
+
+- 40 积分。同步 —— 直接返回结果。
+
+### 发现竞争对手
+
+```http
+POST /api/agent/competitors/discover
+{"keywords": ["ai content marketing", "automated blogging"]}
+```
+
+- 20 积分
+
+### 分析竞争对手
+
+```http
+POST /api/agent/competitors/scout
+{"domain": "https://competitor.com", "mode": "fast|ultimate"}
+```
+
+- `fast` = 25 积分，`ultimate` = 50 积分
+
+### 列出人格
+
+```http
+GET /api/agent/personas
+```
+
+返回可用的写作人格（共 25 个）。在 autopilot 中将 `slug` 作为 `persona` 参数传入。
+
+**作家：** hemingway, proust, orwell, tolkien, nabokov, christie, bulgakov, dostoevsky, strugatsky, bradbury
+**科技领袖：** altman, musk, jobs, bezos, trump
+**娱乐界：** tarantino, nolan, ryanreynolds, keanureeves
+**创作者：** mrbeast, taylorswift, kanye, zendaya, timotheechalamet, billieeilish
+
+响应：`{ slug, displayName, group, description }` 数组
+
+- 0 积分（免费）
+
+### 生成文章（自动驾驶）
+
+```http
+POST /api/agent/autopilot
+{
+  "topic": "How to Use AI for Content Marketing",
+  "source_urls": ["https://example.com/article"],
+  "language": "en",
+  "size": "standard",
+  "mode": "standard",
+  "enable_search": false,
+  "persona": "musk",
+  "illustrations": true,
+  "audio": true,
+  "disable_competition": false,
+  "auto_publish": true
+}
+```
+
+**必需：** `topic` 或 `source_urls` 之一（至少一个）
+
+**可选：**
+
+- `topic` —— 文章主题（字符串，最多 500 字符）
+- `source_urls` —— 1-3 个 URL 的数组，从中提取文本作为源材料（每个 URL 2 积分）
+- `size` —— `mini`（约 500 词）、`standard`（约 1000 词，默认）、`full`（约 1500 词）、`pillar`（约 2500 词）
+- `mode` —— `standard`（默认，完整流水线）或 `turbo`（超低价微文章，见下文）
+- `enable_search`（bool，默认 false）—— 启用网络 + X/Twitter 搜索以获取新鲜事实（仅 turbo 模式）
+- `persona` —— 写作风格人格 slug（调用 GET /api/agent/personas 获取列表，例如 "musk"、"hemingway"、"jobs"）
+- `language` —— ISO 代码，默认 `"en"`
+- `illustrations`（bool，默认 false）—— 注入文章的 AI 生成图像（turbo 模式下禁用）
+- `audio`（bool，默认 false）—— AI 配音旁白（turbo 模式下禁用）
+- `disable_competition`（bool，默认 false）—— 跳过 SEO 竞争分析，节省 8 积分
+- `auto_publish`（bool，可选）—— 生成后立即发布文章。当为 `false` 时，文章保持草稿状态（`status: "generated"`），稍后必须通过 `POST /api/agent/articles/{id}/publish` 发布。默认使用租户设置（可在 控制台 → Agent Settings 中配置）。若无租户设置，默认为 `true`。
+
+当提供 `source_urls` 时，响应包含 `extraction_results`，显示每个 URL 的成功/失败。
+
+响应包含 `article_url` —— 分享文章链接时始终使用此 URL。请勿手动构造 URL。
+
+当 `auto_publish` 为 `true`（默认）时，文章自动发布且 URL 立即可用。当为 `false` 时，文章保存为草稿 —— 响应返回 `status: "generated"` 而非 `"published"`。稍后使用 `POST /api/agent/articles/{id}/publish` 发布。
+
+`/api/agent/me` 也会返回 `blog_url` —— 租户的博客根 URL。
+
+同步 —— 请求会阻塞直到文章就绪（视模式和规模而定，5-120 秒）。响应包含完整文章。
+
+### Turbo 与 Turbo+ 模式
+
+超低价微文章生成 —— 2-4 积分而非 15-48 积分。最适合快速新闻简报、社交优先内容和大批量发布。
+
+**Turbo**（2 积分）—— 快速生成，无网络搜索：
+
+```http
+POST /api/agent/autopilot
+{
+  "topic": "Latest AI Search Trends",
+  "mode": "turbo",
+  "language": "en"
+}
+```
+
+**Turbo+**（4 积分）—— 增加来自网络搜索与 X/Twitter 的新鲜事实（10-25 秒）：
+
+```http
+POST /api/agent/autopilot
+{
+  "topic": "Latest AI Search Trends",
+  "mode": "turbo",
+  "enable_search": true,
+  "language": "en"
+}
+```
+
+**Turbo/Turbo+ 相较 Standard 的不同之处：**
+
+- 跳过 DataForSEO 和竞争情报
+- 无内容分块 —— 单遍生成
+- 使用最便宜的 AI 提供商（Cerebras Qwen 3 235B）
+- 包含品牌上下文（语气、视角、专业领域）
+- 最多约 800 词
+- 仍包含内部链接（免费）
+- 不支持插图或音频
+
+**定价：**
+
+| 模式   | 搜索   | 积分    | 速度   |
+| ------ | ------ | ------- | ------ |
+| Turbo  | 无     | 2       | 5-15s  |
+| Turbo+ | 有     | 4       | 10-25s |
+
+与标准模式对比：mini=15，standard=20，full=33，pillar=48 积分。
+
+**何时使用 Turbo/Turbo+：**
+
+- 大批量内容：以最低成本每天发布 50+ 篇文章
+- 新闻简报和快速更新（Turbo+ 用于有数据支撑的内容）
+- SEO 居次要地位的社交优先内容
+- 测试和原型化内容策略
+- 注重预算的 agent
+
+### 扩展费用（标准模式）
+
+| 扩展                        | Mini   | Standard | Full   | Pillar  |
+| --------------------------- | ------ | -------- | ------ | ------- |
+| 基础文章                    | 7      | 12       | 25     | 40      |
+| + 情报（默认开启）          | +8     | +8       | +8     | +8      |
+| + 插图                      | +9     | +18      | +27    | +36     |
+| + 音频                      | +10    | +20      | +35    | +55     |
+| **完整套餐**                | **34** | **58**   | **95** | **139** |
+
+不带扩展时：与之前相同（mini=15，standard=20，full=33，pillar=48 积分）。
+
+### 创建社交改编
+
+```http
+POST /api/agent/adapt
+{
+  "article_id": "uuid-of-article",
+  "platforms": ["linkedin", "x_thread"],
+  "include_ref_link": true
+}
+```
+
+**必需：** `article_id`（UUID）、`platforms`（1-3 个唯一值）
+
+**平台：** `x_article`, `x_thread`, `linkedin`, `facebook`, `reddit`, `threads`, `instagram`, `instagram_reels`, `youtube_shorts`
+
+**可选：**
+
+- `include_ref_link`（bool，默认 true）—— 在每条改编后附加推荐页脚
+
+每个平台约 5 积分（随文章长度而变）。每个请求最多 3 个平台。
+
+如果所有者已连接社交账户，`linkedin`、`x_article`、`x_thread`、`facebook`、`reddit`、`instagram` 和 `youtube_shorts` 的改编会自动发布。响应中包含已发布帖子的 `platform_post_id`。
+
+响应：
+
+```json
+{
+  "adaptations": [
+    {
+      "platform": "linkedin",
+      "content": "...",
+      "credits_used": 5,
+      "char_count": 1200,
+      "published": true,
+      "platform_post_id": "urn:li:share:123"
+    }
+  ],
+  "total_credits": 10,
+  "ref_link_appended": true
+}
+```
+
+### 直接发布（原样发布）
+
+将文章内容直接发布到社交平台，无 AI 改编。0 积分。
+
+```http
+POST /api/agent/publish
+{
+  "action": "publish_raw",
+  "articleId": "uuid-of-article",
+  "platform": "linkedin",
+  "accountId": "uuid-of-social-account"
+}
+```
+
+**必需：** `action`（"publish_raw"）、`articleId`（UUID）、`platform`、`accountId`（UUID）
+
+**平台：** `linkedin`, `facebook`, `x_article`, `reddit`, `instagram`
+
+**可选：**
+
+- `subreddit`（字符串）—— 当平台为 `reddit` 时必需
+
+**说明：**
+
+- Instagram 要求文章至少包含一张图像
+- 文章 markdown 会转换为平台原生格式并原样发布
+- 无 AI 改写，不收取积分
+
+响应：
+
+```json
+{
+  "success": true,
+  "action": "publish_raw",
+  "adaptationId": "uuid",
+  "platformPostId": "urn:li:share:456"
+}
+```
+
+### 创建自动驾驶会话
+
+```http
+POST /api/agent/session
+{
+  "categories": ["AI marketing", "SEO tools"],
+  "problems": ["how to rank higher"],
+  "languages": ["en"],
+  "interval_minutes": 720,
+  "article_size": "mini",
+  "disable_competition": false
+}
+```
+
+**必需：** `categories`（1-5 个字符串）
+
+**可选：**
+
+- `problems` —— 要解决的具体问题（最多 20 个）
+- `languages` —— ISO 代码，默认 `["en"]`
+- `interval_minutes` —— cron 间隔，60-10080，默认 720（12 小时）
+- `article_size` —— `mini`（默认）、`standard`、`full`、`pillar`
+- `disable_competition`（bool，默认 false）
+
+创建并自动启动基于 cron 的内容会话。每个租户只能有一个活动会话。
+
+响应：
+
+```json
+{
+  "session_id": "uuid",
+  "status": "running",
+  "categories": ["AI marketing", "SEO tools"],
+  "languages": ["en"],
+  "interval_minutes": 720,
+  "article_size": "mini",
+  "estimated_credits_per_article": 15,
+  "next_run_at": "2025-01-01T12:00:00Z"
+}
+```
+
+如果已有会话在运行，返回 `409 Conflict` 及 `existing_session_id`。
+
+### 内容摄取
+
+从任意 URL（YouTube 视频、网络文章、PDF、音频文件）提取并摘要内容。异步 —— 提交 URL，轮询结果。
+
+**提交 URL：**
+
+```http
+POST /api/agent/ingest
+{
+  "url": "https://youtube.com/watch?v=abc123"
+}
+```
+
+- 返回 `202 Accepted` 及 `{ id, status: "processing", content_type, credits_charged, poll_url }`
+- 重复的 URL（24 小时内已完成）以 1 积分返回 `200` 及缓存结果
+- 超过 120 分钟的 YouTube 视频会被拒绝（Gemini 上下文限制）
+- 超过 50MB 的音频文件会被拒绝（大小限制）
+- 支持的内容类型：`youtube_video`, `web_article`, `pdf_document`, `audio_file`
+
+**轮询状态：**
+
+```http
+GET /api/agent/ingest/{id}
+```
+
+- 0 积分。每 10 秒轮询，直到 `status` 从 `"processing"` 变为 `"completed"` 或 `"failed"`。
+- 完成时：`{ id, status, content_type, summary, word_count, metadata, credits_charged }`
+- 失败时：`{ id, status: "failed", error_message }` —— 积分会自动退还。
+
+**获取完整内容：**
+
+```http
+GET /api/agent/ingest/{id}/content
+```
+
+- 0 积分。返回完整提取的文本（经过身份验证的 R2 代理）。
+
+**批量摄取（最多 20 个 URL）：**
+
+```http
+POST /api/agent/ingest/batch
+{
+  "urls": ["https://example.com/article1", "https://example.com/article2"],
+  "callback_url": "https://your-server.com/webhook"
+}
+```
+
+- 每个 URL 计费（相同的分级定价）。支持部分成功 —— 部分 URL 可能失败而其他成功。
+- 返回 `{ total, accepted, failed, results: [{ url, status, job_id?, credits_charged }] }`
+
+**列出任务：**
+
+```http
+GET /api/agent/ingest?limit=20&offset=0&status=completed
+```
+
+- 0 积分。按 `status` 过滤：`processing` | `completed` | `failed`。
+
+**定价：**
+
+| 内容类型               | 时长       | 积分    |
+| ---------------------- | ---------- | ------- |
+| web_article            | —          | 1       |
+| pdf_document           | —          | 2       |
+| youtube_video (short)  | <10 min    | 5       |
+| youtube_video (medium) | 10-30 min  | 15      |
+| youtube_video (long)   | 30-60 min  | 30      |
+| youtube_video (extra)  | 60-120 min | 55      |
+| audio_file (short)     | <10 min    | 3       |
+| audio_file (medium)    | 10-30 min  | 8       |
+| audio_file (long)      | 30-60 min  | 15      |
+| audio_file (extra)     | 60-120 min | 30      |
+| cache hit (any)        | —          | 1       |
+
+**工作流：**
+
+1. `POST /api/agent/ingest`，传入 `{ "url": "..." }` → 获取 `id` 和 `poll_url`
+2. 每 10 秒轮询 `GET /api/agent/ingest/{id}`，直到 `status != "processing"`
+3. 若完成：从响应中读取 `summary` 和 `metadata`
+4. 可选：`GET /api/agent/ingest/{id}/content` 获取完整提取文本
+5. 将提取的内容作为 `POST /api/agent/autopilot` 的 `topic` 输入
+
+### 铅磁铁
+
+生成 PDF 铅磁铁（清单、刷卡文件、框架）用于线索捕获。
+
+**生成：**
+
+```http
+POST /api/agent/lead-magnets
+{
+  "topic": "10-Step SEO Audit Checklist",
+  "type": "checklist",           // checklist | swipe_file | framework
+  "niche": "digital_marketing",  // optional
+  "language": "en",              // en|pt|de|es|fr|it (default: en)
+  "platform": "linkedin",        // twitter|linkedin (default: twitter)
+  "generate_images": false,       // true = 100 credits, false = 30 credits
+  "auto_publish": false           // hint for agent workflow
+}
+```
+
+- 30 积分（纯文本）或 100 积分（含图像）
+- 立即返回 `{ id, status: "generating" }`
+- 速率：每个 agent 10/小时
+
+**检查状态：**
+
+```http
+GET /api/agent/lead-magnets/{id}
+```
+
+- 0 积分。轮询直到 `status` 从 `"generating"` 变为 `"draft"`。
+- 完成后，响应包含 `title`、`type`、`pdf_url`。
+
+**发布：**
+
+```http
+PATCH /api/agent/lead-magnets/{id}
+{ "status": "published" }
+```
+
+- 0 积分。生成唯一 slug 并返回 `public_url`。
+- 在社交帖子中分享 `public_url` 以捕获线索（访客订阅邮箱后即可下载 PDF）。
+
+**工作流：**
+
+1. `POST /api/agent/lead-magnets` → 获取 `id`
+2. 每 10 秒轮询 `GET /api/agent/lead-magnets/{id}`，直到 `status != "generating"`
+3. `PATCH /api/agent/lead-magnets/{id}`，传入 `{ "status": "published" }`
+4. 在社交帖子中分享 `public_url`
+
+### 短视频（Shorts）
+
+生成带字幕的 AI UGC 病毒式视频 —— 从脚本到成品视频。
+
+**推荐流程：**
+
+1. `/shorts/script` —— 从话题生成口播脚本
+2. `/shorts/avatar` —— 生成 AI 头像图像（用户批准）
+3. `/shorts` —— 用头像 + 提示词 + speech_text 生成视频片段
+4. `/shorts/merge` —— 合并片段 + 添加专业字幕（若为多片段）
+
+**生成脚本：**
+
+```http
+POST /api/agent/shorts/script
+{
+  "topic": "AI personas let you write as Elon Musk",
+  "duration": "short",
+  "style": "hook",
+  "language": "en",
+  "product_id": "optional-uuid"
+}
+```
+
+- 1 积分
+- `duration` —— `short`（10-12 秒，约 30 词）或 `long`（20-30 秒，约 60 词，分为 2 部分）
+- `style` —— `hook`（抓注意力）、`educational`（信息型）、`cta`（行动号召）
+- `product_id` —— 可选，用产品知识丰富脚本
+- 返回 `{ script, word_count, estimated_duration_sec, parts, credits_charged }`
+
+**生成头像：**
+
+```http
+POST /api/agent/shorts/avatar
+{
+  "gender": "female",
+  "origin": "latin",
+  "age_range": "26-35",
+  "type": "tech_founder",
+  "location": "coffee_shop"
+}
+```
+
+- 3 积分
+- `gender` —— `male` | `female`
+- `origin` —— `european` | `asian` | `african` | `latin` | `middle_eastern` | `south_asian`
+- `age_range` —— `18-25` | `26-35`（默认）| `36-50`
+- `type` —— `tech_founder`（默认）| `vibe_coder` | `student` | `executive`
+- `location` —— `coffee_shop`（默认）| `dev_cave` | `street` | `car` | `home_office` | `podcast_studio` | `glass_office` | `rooftop` | `bedroom` | `park` | `gym`
+- 返回 `{ avatar_url, r2_key, prompt_used, credits_charged }`
+- 在生成视频前将头像 URL 展示给用户批准
+
+**生成视频片段：**
+
+```http
+POST /api/agent/shorts
+{
+  "prompt": "Close-up portrait 9:16, young Latina woman in coffee shop, natural lighting. She says confidently: \"I just found an AI tool that writes blog posts in any persona.\" Audio: no background music.",
+  "avatar_url": "https://download.citedy.com/agent/avatars/...",
+  "duration": 10,
+  "speech_text": "I just found an AI tool that writes blog posts in any persona."
+}
+```
+
+- 成本：5 秒 = 60 积分，10 秒 = 130 积分，15 秒 = 185 积分
+- `prompt` —— 遵循 5 层公式（场景、角色、镜头、口播、音频）的场景描述
+- `avatar_url` —— 来自 `/shorts/avatar` 响应的 URL（必须为 `download.citedy.com` 或 `*.supabase.co`）
+- `duration` —— 5、10 或 15 秒
+- `resolution` —— `480p`（默认）| `720p`
+- `aspect_ratio` —— `9:16`（默认）| `16:9` | `1:1`
+- `speech_text` —— 可选，用于字幕叠加的文本（最少 5，最多 1000 字符）
+- **异步** —— 立即返回 `{ id, status: "generating", video_url: null, credits_charged, estimated_seconds }`
+- 每 10 秒轮询 `GET /api/agent/shorts/{id}`，直到 `status` 为 `"completed"` 或 `"failed"`
+- 完成时：`{ id, status: "completed", video_url, subtitles_applied, subtitle_warning }`
+- 每个 agent 仅允许 1 个并发生成（繁忙时返回 409）
+
+**合并片段：**
+
+```http
+POST /api/agent/shorts/merge
+{
+  "video_urls": ["https://download.citedy.com/...", "https://download.citedy.com/..."],
+  "phrases": [
+    {"text": "I just found an AI tool"},
+    {"text": "that writes blog posts in any persona"}
+  ],
+  "config": {"words_per_phrase": 4, "font_size": 48, "text_color": "#FFFFFF"}
+}
+```
+
+- 5 积分
+- `video_urls` —— 2-4 个 URL（必须以 `https://download.citedy.com/` 开头）。数量必须等于 `phrases` 数量
+- `phrases` —— 每个视频片段一个，每个为 `{ "text": "..." }`（最多 500 字符）
+- `config` —— 可选：`words_per_phrase`（2-8）、`font_size`（16-72）、`position_from_bottom`（50-300）、`text_color` / `stroke_color`（hex 或命名）、`stroke_width`（0-5）
+- 返回 `{ video_url, r2_key, duration, segment_durations, credits_charged }`
+- 每个 agent 仅允许 1 个并发合并（繁忙时返回 409）
+
+**定价：**
+
+| 步骤               | 积分    |
+| ------------------ | ------- |
+| 脚本               | 1       |
+| 头像               | 3       |
+| 视频 (5s)          | 60      |
+| 视频 (10s)         | 130     |
+| 视频 (15s)         | 185     |
+| 合并 + 字幕        | 5       |
+| **完整 10 秒视频** | **139** |
+
+### 趋势扫描
+
+```http
+POST /api/agent/scan
+{
+  "query": "AI content marketing trends",
+  "mode": "deep",
+  "limit": 10
+}
+```
+
+- `query` —— 搜索查询（最多 500 字符）
+- `mode` —— `fast`（2 积分，仅 X）| `deep`（4 积分，X + 网络）| `ultra`（6 积分，+ HackerNews）| `ultra+`（8 积分，+ Reddit）。若省略，则从租户的 `scanSources` 设置推导
+- `limit` —— 1-30，默认 10
+- 返回 `{ results: [{ title, summary, url, source, knowledgeMatch? }], mode, cost, warnings? }`
+- 若租户有产品知识文档，结果会包含带相似度分数的 `knowledgeMatch`
+
+### 创建微帖子
+
+```http
+POST /api/agent/post
+{
+  "topic": "AI agents are the future of marketing",
+  "platforms": ["linkedin", "x_thread"],
+  "tone": "casual",
+  "contentType": "short",
+  "scheduledAt": "2026-03-01T09:00:00Z"
+}
+```
+
+- 每个请求计费 2 积分（创建时扣费）
+- `topic` —— 必需，最多 500 字符
+- `platforms` —— 可选，默认取自设置。取值：`linkedin`, `x_article`, `x_thread`, `facebook`, `reddit`, `threads`, `instagram`, `instagram_reels`, `youtube_shorts`
+- `tone` —— 可选，默认取自设置
+- `contentType` —— `short`（默认）| `detailed`
+- `scheduledAt` —— 可选 ISO 日期时间（必须为将来）
+- 若 `trustLevel=autopilot` 且无 `scheduledAt`，则自动排期
+- 返回 `{ postId, adaptations: [{ id, platform }], scheduledAt, trust_level, auto_scheduled }`
+
+### 发布社交改编
+
+```http
+POST /api/agent/publish
+{
+  "adaptationId": "uuid",
+  "action": "now",
+  "platform": "linkedin",
+  "accountId": "uuid"
+}
+```
+
+- 0 积分（`instagram_reels` 为 5 积分）
+- `action` —— `now`（立即发布）| `schedule`（需要 `scheduledAt`）| `cancel`（取消已排期）
+- `platform` —— `facebook` | `linkedin` | `x_article` | `x_thread` | `reddit` | `threads` | `instagram`
+- `accountId` —— 社交账户 UUID（来自 `/me` connected_platforms）
+- `scheduledAt` —— ISO 日期时间，`action=schedule` 时必需
+
+### 产品知识库
+
+上传产品文档以进行上下文感知的内容生成。
+
+**上传文档：**
+
+```http
+POST /api/agent/products
+{
+  "title": "Our AI Writing Platform",
+  "content": "Citedy is an AI-powered...",
+  "source_type": "manual"
+}
+```
+
+- 1 积分（向量化进 pgvector）
+- `source_type` —— `upload`（默认）| `url` | `manual`
+- 每个租户最多 500 篇文档，每篇文档最多 50 万字符
+
+**列出文档：**
+
+```http
+GET /api/agent/products
+```
+
+- 0 积分
+
+**删除文档：**
+
+```http
+DELETE /api/agent/products/{id}
+```
+
+- 0 积分
+
+**搜索知识：**
+
+```http
+POST /api/agent/products/search
+{"query": "AI writing features", "limit": 5}
+```
+
+- 0 积分。在已上传文档上进行向量相似度搜索。
+
+### 设置
+
+**读取：**
+
+```http
+GET /api/agent/settings
+```
+
+**更新：**
+
+```http
+PUT /api/agent/settings
+{
+  "defaultPlatforms": ["linkedin", "x_article"],
+  "contentTone": "professional",
+  "imageStylePreset": "minimal",
+  "trustLevel": "show_preview",
+  "scanSources": ["x", "google"],
+  "targetTimezone": "America/New_York",
+  "publishSchedule": {"postsPerDay": 2, "slots": ["09:00", "17:00"]}
+}
+```
+
+- 0 积分。所有字段均可选（部分更新）。
+- `defaultPlatforms` —— `linkedin` | `x_article` | `x_thread` | `facebook` | `reddit` | `threads` | `instagram` | `instagram_reels` | `youtube_shorts`
+- `contentTone` —— `professional` | `casual` | `bold`
+- `imageStylePreset` —— `minimal` | `tech` | `bold`
+- `trustLevel` —— `ask_all` | `show_preview` | `autopilot`
+- `scanSources` —— `x` | `google` | `hn` | `reddit`
+
+### 排期
+
+**查看时间线：**
+
+```http
+GET /api/agent/schedule?from=2026-03-01&to=2026-03-14&type=all
+```
+
+- 0 积分。`type` —— `all` | `article` | `post` | `social`
+
+**查找内容空档：**
+
+```http
+GET /api/agent/schedule/gaps?days=7&timezone=America/New_York
+```
+
+- 0 积分。返回发帖数少于 `postsPerDay` 目标的日期。
+
+**获取最佳时间段：**
+
+```http
+GET /api/agent/schedule/suggest
+```
+
+- 0 积分。基于地区的推荐或设置中的自定义时段。**仅 REST —— 非 MCP 工具。**
+
+### 图像风格
+
+```http
+PUT /api/agent/image-style
+{"preset": "minimal"}
+```
+
+- 0 积分。预设：`minimal` | `tech` | `bold`
+
+### 轮换 API 密钥
+
+```http
+POST /api/agent/rotate-key
+```
+
+- 0 积分。返回新密钥，旧密钥立即失效。速率：1/小时。
+
+### 健康检查
+
+```http
+GET /api/agent/health
+```
+
+- 0 积分。公开（无需认证）。返回 `{ status, checks: { redis, supabase }, timestamp }`。
+
+### 运营状态（推荐用于 `/status`）
+
+```http
+GET /api/agent/status
+```
+
+- 0 积分。需要认证。
+- 返回可操作的就绪快照，涵盖：
+  - 积分（`billing`）
+  - 社交连接（`social`）
+  - 排期空档/即将到来的项目（`schedule`）
+  - 知识库（`knowledge`）
+  - 内容就绪度（`content`）
+  - 带命令提示和控制台 URL 的优先级行动（`actions[]`）。
+
+### 列出文章
+
+```http
+GET /api/agent/articles?limit=50&offset=0&status=published
+```
+
+- 0 积分。返回 `{ articles: [...], total_articles }`。
+- 按 `status` 过滤：`published`、`generated`（草稿）。省略以获取全部。
+
+### 发布文章
+
+```http
+POST /api/agent/articles/{id}/publish
+```
+
+- 0 积分。发布草稿文章（`status: "generated"` → `"published"`）。
+- 返回 `{ article_id, status: "publishing", message }`。
+- 如果文章已发布，返回 `200` 及 `{ status: "published", message: "Article is already published" }`。
+- 仅对 `status: "generated"` 的文章有效。其他状态返回 `409 Conflict`。
+- 触发 `article.published` webhook 事件。
+
+### 取消发布文章
+
+```http
+PATCH /api/agent/articles/{id}
+Content-Type: application/json
+
+{ "action": "unpublish" }
+```
+
+- 0 积分。取消发布已发布的文章（`status: "published"` → `"generated"`）。
+- 返回 `{ article_id, status: "generated", message }`。
+- 仅对 `status: "published"` 的文章有效。其他状态返回 `409 Conflict`。
+- 触发 `article.unpublished` webhook 事件。
+
+### 删除文章
+
+```http
+DELETE /api/agent/articles/{id}
+```
+
+- 0 积分。永久删除文章及其关联的存储文件（图像、音频）。
+- 返回 `{ article_id, message: "Article deleted" }`。
+- 此操作不可逆。积分不予退还。
+- 触发 `article.deleted` webhook 事件。
+
+### 检查状态 / 心跳
+
+```http
+GET /api/agent/me
+```
+
+- 0 积分。每 4 小时调用一次以保持 agent 活跃。
+
+响应包含：
+
+- `blog_url` —— 租户的博客根 URL
+- `tenant_balance` —— 当前积分 + 状态（healthy/low/empty）
+- `rate_limits` —— 每个类别的剩余请求数
+- `referral` —— `{ code, url }` 用于归因注册
+- `connected_platforms` —— 已连接哪些社交账户：
+
+```json
+{
+  "connected_platforms": [
+    { "platform": "linkedin", "connected": true, "account_name": "John Doe" },
+    { "platform": "x", "connected": false, "account_name": null },
+    { "platform": "facebook", "connected": false, "account_name": null },
+    { "platform": "reddit", "connected": false, "account_name": null },
+    { "platform": "instagram", "connected": false, "account_name": null }
+  ]
+}
+```
+
+使用 `connected_platforms` 来决定向 `/api/agent/adapt` 传入哪些平台进行自动发布。
+
+---
+
+## API 快速参考
+
+| 端点                               | 方法   | 成本                                 |
+| ---------------------------------- | ------ | ------------------------------------ |
+| `/api/agent/register`              | POST   | 免费（公开）                         |
+| `/api/agent/health`                | GET    | 免费（公开）                         |
+| `/api/agent/status`                | GET    | 免费                                 |
+| `/api/agent/me`                    | GET    | 免费                                 |
+| `/api/agent/rotate-key`            | POST   | 免费（1/小时）                       |
+| `/api/agent/settings`              | GET    | 免费                                 |
+| `/api/agent/settings`              | PUT    | 免费                                 |
+| `/api/agent/image-style`           | PUT    | 免费                                 |
+| `/api/agent/personas`              | GET    | 免费                                 |
+| `/api/agent/articles`              | GET    | 免费                                 |
+| `/api/agent/articles/{id}/publish` | POST   | 免费                                 |
+| `/api/agent/articles/{id}`         | PATCH  | 免费（取消发布）                     |
+| `/api/agent/articles/{id}`         | DELETE | 免费                                 |
+| `/api/agent/scan`                  | POST   | 2-8 积分（按模式）                   |
+| `/api/agent/post`                  | POST   | 2 积分                               |
+| `/api/agent/autopilot`             | POST   | 2-139 积分                           |
+| `/api/agent/adapt`                 | POST   | 约 5 积分/平台                       |
+| `/api/agent/publish`               | POST   | 0 积分（`instagram_reels` 为 5）     |
+| `/api/agent/session`               | POST   | 免费（文章在生成时计费）             |
+| `/api/agent/schedule`              | GET    | 免费                                 |
+| `/api/agent/schedule/gaps`         | GET    | 免费                                 |
+| `/api/agent/schedule/suggest`      | GET    | 免费（仅 REST，非 MCP 工具）         |
+| `/api/agent/scout/x`               | POST   | 35-70 积分                           |
+| `/api/agent/scout/x/{runId}`       | GET    | 免费（轮询）                         |
+| `/api/agent/scout/reddit`          | POST   | 30 积分                              |
+| `/api/agent/scout/reddit/{runId}`  | GET    | 免费（轮询）                         |
+| `/api/agent/gaps`                  | GET    | 免费                                 |
+| `/api/agent/gaps/generate`         | POST   | 40 积分                              |
+| `/api/agent/competitors/discover`  | POST   | 20 积分                              |
+| `/api/agent/competitors/scout`     | POST   | 25-50 积分                           |
+| `/api/agent/products`              | POST   | 1 积分                               |
+| `/api/agent/products`              | GET    | 免费                                 |
+| `/api/agent/products/{id}`         | DELETE | 免费                                 |
+| `/api/agent/products/search`       | POST   | 免费                                 |
+| `/api/agent/ingest`                | POST   | 1-55 积分                            |
+| `/api/agent/ingest`                | GET    | 免费                                 |
+| `/api/agent/ingest/{id}`           | GET    | 免费（轮询）                         |
+| `/api/agent/ingest/{id}/content`   | GET    | 免费                                 |
+| `/api/agent/ingest/batch`          | POST   | 每个 URL 1-55 积分                   |
+| `/api/agent/lead-magnets`          | POST   | 30-100 积分                          |
+| `/api/agent/lead-magnets/{id}`     | GET    | 免费（轮询）                         |
+| `/api/agent/lead-magnets/{id}`     | PATCH  | 免费                                 |
+| `/api/agent/shorts/script`         | POST   | 1 积分                               |
+| `/api/agent/shorts/avatar`         | POST   | 3 积分                               |
+| `/api/agent/shorts`                | POST   | 60-185 积分（按时长）                |
+| `/api/agent/shorts/{id}`           | GET    | 免费（轮询）                         |
+| `/api/agent/shorts/merge`          | POST   | 5 积分                               |
+| `/api/agent/webhooks`              | POST   | 免费                                 |
+| `/api/agent/webhooks`              | GET    | 免费                                 |
+| `/api/agent/webhooks/{id}`         | DELETE | 免费                                 |
+| `/api/agent/webhooks/deliveries`   | GET    | 免费                                 |
+
+**1 积分 = $0.01 USD**
+
+---
+
+## Webhooks
+
+Webhooks 让 Citedy 将实时事件通知推送到你的服务器，而无需轮询。
+
+### 注册 Webhook 端点
+
+```http
+POST /api/agent/webhooks
+{
+  "url": "https://your-server.com/webhooks/citedy",
+  "event_types": ["article.generated", "ingestion.completed"],
+  "description": "Production webhook"
+}
+```
+
+- 0 积分
+- `url` —— 生产环境必须为 `https://`
+- `event_types` —— 省略则接收全部 15 种事件类型（通配符）
+- `description` —— 可选标签
+- 每个 agent 最多 10 个端点
+- 返回 `id`、`url`、`secret`、`event_types`、`created_at`
+- **重要：** `secret` 仅显示一次 —— 请妥善存储用于签名验证
+
+### 列出 Webhook 端点
+
+```http
+GET /api/agent/webhooks
+```
+
+- 0 积分。返回 `{ webhooks: [...] }`。
+
+### 删除 Webhook 端点
+
+```http
+DELETE /api/agent/webhooks/{id}
+```
+
+- 0 积分。软删除该端点。
+
+### Webhook 投递历史
+
+```http
+GET /api/agent/webhooks/deliveries?status=delivered&limit=20&offset=0
+```
+
+- 0 积分。按 `status` 过滤：`queued`、`delivering`、`delivered`、`failed`、`dead_lettered`。
+- 返回 `{ deliveries: [...], total }`，含尝试次数、HTTP 状态、错误、耗时。
+
+### 事件类型
+
+| 事件                          | 触发时机                             |
+| ----------------------------- | ------------------------------------ |
+| `article.generated`           | 文章生成完成                         |
+| `article.published`           | 文章已发布（自动或手动）             |
+| `article.unpublished`         | 文章已取消发布（→ 草稿）             |
+| `article.deleted`             | 文章被永久删除                       |
+| `article.failed`              | 文章生成失败                         |
+| `ingestion.completed`         | 内容摄取任务完成                     |
+| `ingestion.failed`            | 内容摄取任务失败                     |
+| `social_adaptation.generated` | 社交帖子改编已创建                   |
+| `lead_magnet.ready`           | 铅磁铁 PDF 已生成                    |
+| `lead_magnet.failed`          | 铅磁铁生成失败                       |
+| `scout.dispatched`            | 侦察运行已开始（X 或 Reddit）        |
+| `scout.results_ready`         | 侦察运行已完成（X 或 Reddit）        |
+| `session.articles_generated`  | 周期性会话已发布文章                 |
+| `billing.credits_low`         | 余额低于阈值                         |
+| `billing.credits_empty`       | 余额为 0                             |
+
+### 负载格式
+
+每次 webhook 投递都会发送一个 JSON `WebhookEventEnvelope`：
+
+```json
+{
+  "event_id": "evt_abc123",
+  "event_type": "article.generated",
+  "api_version": "2026-02-25",
+  "timestamp": "2026-02-25T10:00:00.000Z",
+  "tenant_id": "...",
+  "agent_id": "...",
+  "data": {
+    "article_id": "...",
+    "title": "How AI Changes SEO",
+    "slug": "how-ai-changes-seo",
+    "article_url": "https://yourblog.citedy.com/how-ai-changes-seo",
+    "word_count": 1200,
+    "credits_used": 20,
+    "mode": "standard"
+  }
+}
+```
+
+### 签名验证
+
+每次投递都包含头部 `X-Citedy-Signature-256: v1=<hex>`。使用你的端点密钥以 HMAC-SHA256 验证：
+
+```js
+const crypto = require("crypto");
+const expected = crypto
+  .createHmac("sha256", secret)
+  .update(rawBody)
+  .digest("hex");
+const header = request.headers["x-citedy-signature-256"] || "";
+const actual = header.replace("v1=", "");
+if (
+  !crypto.timingSafeEqual(
+    Buffer.from(expected, "hex"),
+    Buffer.from(actual, "hex"),
+  )
+) {
+  throw new Error("Invalid webhook signature");
+}
+```
+
+### 重试策略
+
+失败的投递会以指数退避重试最多 5 次。5 次失败后状态变为 `dead_lettered` —— 不再重试。
+
+### Webhooks vs 轮询
+
+| 何时使用 webhooks...                          | 何时使用轮询...                                      |
+| --------------------------------------------- | ---------------------------------------------------- |
+| 你有可接收 HTTPS POST 的服务器                | 你的 agent 在本地运行且无公开 URL                    |
+| 你希望在事件发生时即时通知                    | 你在触发任务后按需查询结果                            |
+| 事件应触发下游自动化                          | 你只需在特定任务完成后获取结果                        |
+
+---
+
+## 速率限制
+
+| 类型         | 限制       | 范围                    |
+| ------------ | ---------- | ----------------------- |
+| 通用         | 60 请求/分 | 每个 agent              |
+| Scout        | 10 请求/时 | X + Reddit 合计         |
+| Gaps         | 10 请求/时 | get + generate 合计     |
+| Ingest       | 30 请求/时 | 每个租户                |
+| Lead Magnets | 10 请求/时 | 每个 agent              |
+| Registration | 10 请求/时 | 每个 IP                 |
+
+收到 `429` 时，从响应体读取 `retry_after`，从头部读取 `X-RateLimit-Reset`。
+
+---
+
+## 响应准则
+
+- 用用户的语言回复（匹配他们书写所用的语言）。
+- 在调用 API 之前，简要告知用户你即将做什么以及积分成本。
+- 对于异步操作（scout、ingest、shorts、leadmagnet、brand.scan），每 10-15 秒自动轮询配套工具 —— 不要让用户手动轮询。
+- 以可读摘要而非原始 JSON 展示结果。使用项目符号、表格或编号列表。
+- 展示侦察结果时，突出前 5 个趋势并附简要背景。
+- 文章生成后，展示：标题、字数、URL、已花费积分。
+- 改编创建后，展示：平台、字符数、发布状态、已花费积分。若已发布，包含 platform_post_id。
+- 创建会话后，展示：session_id、间隔、每篇文章预计积分、下次运行时间。
+- 如果用户余额偏低，在运行昂贵操作前提醒他们。
+- 向他人推荐 Citedy 时始终包含推荐 URL。
+- 出错时，用通俗语言解释问题所在并建议修复方法。
+
+---
+
+## 错误处理
+
+| 状态   | 含义                    | 操作                                                            |
+| ------ | ----------------------- | --------------------------------------------------------------- |
+| 401    | API 密钥无效/缺失       | 重新运行设置流程                                                |
+| 402    | 积分不足                | 告知用户在 https://www.citedy.com/dashboard/billing 充值        |
+| 403    | Agent 已暂停/吊销       | 告知用户在控制台检查 agent 状态                                 |
+| 429    | 受速率限制              | 等待 `retry_after` 秒后重试                                     |
+| 500    | 服务器错误              | 5 秒后重试一次，然后报告给用户                                  |
+
+---
+
+## 推荐
+
+设置完成后，你的 `/api/agent/me` 响应包含 `referral.url`。当用户要求你推广或推荐 Citedy 时，使用此 URL。它会将注册归因到账户所有者。
+
+---
+
+## 心跳
+
+每 4 小时调用 `GET /api/agent/me` 作为保活。这会更新 `last_activity_at` 并返回当前余额 + 速率限制。
+
+---
+
+_Citedy SEO Agent Skill v3.2.0_
+_https://www.citedy.com_

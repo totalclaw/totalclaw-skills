@@ -712,3 +712,715 @@ Follow the patterns defined in architecture.md."
 
 - **coding-agent** — Required for launching Claude Code
 - **task-manager** — For creating OCM tasks from BMad stories
+
+---
+
+## 中文说明
+
+# BMad Method 技能
+
+> 使用 BMad 框架进行 AI 驱动的开发，配合自主代理工作流程。
+
+**详细参考请见：**
+- [docs/reference/commands.md](docs/reference/commands.md) - 完整命令参考
+- [docs/reference/agents.md](docs/reference/agents.md) - 可用代理
+- [docs/how-to/install-bmad.md](docs/how-to/install-bmad.md) - 详细安装指南
+- [docs/tutorials/getting-started.md](docs/tutorials/getting-started.md) - 快速入门
+
+## 依赖
+
+**本技能需要已安装 Claude Code 的 coding-agent 技能。**
+- 必须安装 Claude Code（`~/.local/bin/claude`）
+- 所有 Claude Code 调用都使用 `bash pty:true`
+
+## 描述
+
+BMad（Breakthrough Method of Agile AI Driven Development，敏捷 AI 驱动开发的突破性方法）是一个四阶段框架：
+1. **Analysis（分析）** — 探索问题空间
+2. **Planning（规划）** — 定义要构建什么
+3. **Solutioning（方案设计）** — 决定如何构建
+4. **Implementation（实现）** — 构建它
+
+每个阶段产出的文档将成为下一阶段的上下文。
+
+---
+
+## 安装
+
+在项目中使用 BMad：
+
+> ⚠️ **安全提示：** `npx bmad-method install` 会从 npm 获取代码。仅在你信任 BMad 包时运行此命令。安装前请审查该包。
+
+```bash
+cd ~/project && npx bmad-method install
+```
+
+提示时选择 Claude Code。
+
+### ⚠️ 安装是交互式的
+
+**⚠️ npx bmad-method install 会提问！**
+
+安装时：
+- **不要使用 background:true** —— 你需要回应提示
+- **保持在会话中**并回答每个问题
+- **监控日志**以捕捉以下常见提示：
+
+| 日志中的提示 | 预期回答 | 备注 |
+|---------------|----------------|-------|
+| "Where should BMad be installed?" | `.` 或 `~path/to/project` | 当前目录 |
+| "Which AI tool are you using?" | `Claude Code` 或编号 | 选择 Claude |
+| "Select modules to install" | `a` 或 `enter` | 选择全部/默认 |
+| "Install BMad in current directory?" | `y` 或 `enter` | 确认 |
+
+```bash
+# Installation must be interactive!
+bash pty:true workdir:~/project command:"cd ~/project && npx bmad-method install"
+# Stay present, answer each prompt:
+# - Monitor log for prompts
+# - Submit answer via: process action:submit sessionId:XXX data:"y"
+```
+
+### ⚠️ 飞行前检查
+
+**在运行任何 /bmad- 命令之前，先验证 BMad 已安装：**
+
+```bash
+ls -la ~/project/_bmad/  # or _bmad-output/
+```
+
+如果未找到 → 先运行安装：
+```bash
+bash pty:true workdir:~/project command:"cd ~/project && npx bmad-method install"
+```
+
+---
+
+## 模型选择
+
+**为提高效率而进行的策略性模型选择：**
+
+| 模型 | 最佳用例 |
+|-------|----------------|
+| **Sonnet** | 架构、方案设计、快速开发（复杂任务） |
+| **Haiku** | 头脑风暴、故事生成、代码审查（重复性/结构化） |
+| **Opus** | 大型重构、复杂架构决策 |
+
+```bash
+# Examples
+claude --model sonnet "Create the architecture"
+claude --model haiku "Generate stories from the epic"
+```
+
+---
+
+## 可用命令（通过 /bmad-）
+
+| 命令 | 用途 | 输出 |
+|---------|---------|--------|
+| `/bmad-help` | 交互式指南 | - |
+| `/bmad-brainstorming` | 头脑风暴项目创意（谨慎使用——见备注） | `brainstorming-report.md` |
+| `/bmad-bmm-create-prd` | 定义需求 | `PRD.md` |
+| `/bmad-bmm-create-ux-design` | 设计 UX | `ux-spec.md` |
+| `/bmad-bmm-create-architecture` | 技术决策 | `architecture.md` + ADRs |
+| `/bmad-bmm-create-epics-and-stories` | 拆解为故事 | `_bmad-output/` 中的史诗文件 |
+| `/bmad-bmm-check-implementation-readiness` | 关卡检查 | PASS/CONCERNS/FAIL |
+| `/bmad-bmm-sprint-planning` | 初始化冲刺 | `sprint-status.yaml` |
+| `/bmad-bmm-create-story` | 准备下一个故事 | `story-[slug].md` |
+| `/bmad-bmm-dev-story` | 实现故事 | 可运行代码 + 测试 |
+| `/bmad-bmm-code-review` | 验证质量 | 批准/要求修改 |
+| `/bmad-bmm-quick-spec` | 快速规格（跳过阶段 1-3） | `tech-spec.md` |
+| `/bmad-bmm-quick-dev` | 快速实现 | 可运行代码 |
+
+---
+
+## ⚠️ 重要：Claude Code 执行
+
+### 尽可能使用非交互模式
+
+对于不需要实时交互的命令：
+
+```bash
+# Non-interactive (recommended for most BMad workflows)
+claude -p --dangerously-skip-permissions "Your prompt"
+```
+
+### 何时使用后台模式
+
+仅在以下情况使用 `background:true`：
+- 依次运行多个 BMad 工作流程
+- 预期工作流程耗时较长
+
+**始终每 10-30 秒用 `process action:log` 监控**，以检测 Claude Code 是否在等待输入。
+
+### 权限配置
+
+为避免 Claude Code 因权限请求而阻塞：
+
+> ⚠️ **安全提示：** 使用 `--dangerously-skip-permissions` 或 `--permission-mode bypassPermissions` 会抑制权限检查。请谨慎使用——仅用于受信任的代码执行。对于生产工作流程，建议使用默认权限或先验证代码。
+
+```bash
+# Skip all permission prompts (use with caution!)
+claude --dangerously-skip-permissions "prompt"
+
+# Or use specific permission mode
+claude --permission-mode bypassPermissions "prompt"
+```
+
+### 权限循环检测
+
+**如果 Claude Code 在等待确认（Y/n、Commit 等）：**
+
+1. 检查日志：`process action:log sessionId:XXX`
+2. 识别提示类型：
+   - **Shell 命令（Y/n）：** → 提交 "y"
+   - **Git 提交建议：** → 提交 "n"（见下文）
+   - **其他：** → 评估你是否知道答案，否则询问用户
+
+### 任务完成检测（后台模式）
+
+**如何确认 Claude Code 真的完成了：**
+
+1. **日志中的成功消息：** 查找 "Task completed"、"Done!"、"All tasks finished"
+2. **命令提示符可用：** 命令提示符已返回
+3. **超时：** 如果日志静默 **2 分钟以上**且无完成消息 → 检查进程：
+   ```bash
+   ps aux | grep claude
+   process action:log sessionId:XXX
+   ```
+
+**⚠️ 仅当你看到明确的成功消息或命令提示符返回时，才认为任务完成。**
+
+### 会话心跳（长时间运行的任务）
+
+对于持续 5 分钟以上的工作流程（/bmad-bmm-dev-story、大型重构）：
+
+**每 60 秒（若无新日志输出）：**
+```bash
+# Check if process is still alive
+ps aux | grep claude
+
+# If stalled but alive → check if waiting for input
+process action:log sessionId:XXX
+
+# If process died → trigger recovery (see below)
+```
+
+---
+
+## 自主工作流程模式
+
+### 模式 1：完整分析 + 规划请求
+
+**用户说：** "分析当前架构并为项目 X 生成产品简介"
+
+**代理应该：**
+1. **飞行前检查：** 验证 BMad 已安装（`ls _bmad/`）
+2. **检查 project-context.md：** 如果不存在或已过时，先生成它（见下文）
+3. 在项目目录中启动 Claude Code：
+   ```bash
+   bash pty:true workdir:~/path/to/project background:true command:"claude --dangerously-skip-permissions '/bmad-bmm-create-architecture'"
+   ```
+4. 用 `process action:log` 监控进度（每 10-30 秒检查一次）
+5. 如果 Claude Code 需要信息 → 直接询问用户
+6. 完成后 → 运行 `ls _bmad-output/` 确认文件已生成
+7. **验证输出：** `grep -i "error" _bmad-output/architecture.md || head -20 _bmad-output/architecture.md`
+8. 阅读 `architecture.md` 以验证与用户请求的一致性
+9. 然后启动产品简介：`/bmad-bmm-create-product-brief`
+
+### 模式 2：带故事生成的冲刺准备
+
+**用户说：** "准备冲刺 1 并将任务添加到 OCM（OpenClaw Mission Center）"
+
+**代理应该：**
+1. **飞行前检查：** 验证 BMad 已安装
+2. 启动 Claude Code：
+   ```bash
+   bash pty:true workdir:~/path/to/project background:true command:"claude --dangerously-skip-permissions '/bmad-bmm-sprint-planning && /bmad-bmm-create-epics-and-stories'"
+   ```
+3. 等待故事在 `_bmad-output/epics/` 中生成
+4. **刷新上下文：** 运行 `ls -R _bmad-output/` 确认文件存在
+5. **高效阅读故事**（见下文"安全阅读故事"）
+6. **从每个故事创建 OCM 任务**（使用 task-manager 技能）
+7. 报告完成情况及任务列表
+
+#### OCM 任务可追溯性
+
+**创建 OCM 任务时，务必包含 BMad 故事引用：**
+
+```
+Task: Implement login form validation
+Description: [full story content]
+---
+Ref: _bmad-output/epics/auth/stories/story-login-validation.md
+Epic: auth
+Created from: BMad Sprint 1
+```
+
+**原因：** 这将 OCM 任务链接回源故事，以实现可追溯性。
+
+### 模式 3：快速功能实现
+
+**用户说：** "用 quick-dev 实现功能 X"
+
+**代理应该：**
+1. 用 quick-dev 启动 Claude Code：
+   ```bash
+   bash pty:true workdir:~/path/to/project command:"claude --dangerously-skip-permissions '/bmad-bmm-quick-dev [feature description]'"
+   ```
+
+---
+
+## ⚠️ Quick-Dev 与标准模式：红线
+
+**quick-dev 更快但缺乏保护措施。明智地使用。**
+
+| ✅ 可以用 Quick-Dev | ❌ 绝不用 Quick-Dev |
+|---------------------|------------------------|
+| UI 微调 | 认证变更 |
+| Bug 修复 | 加密/安全 |
+| 新端点 | 数据库迁移 |
+| 简单功能 | 支付逻辑 |
+| | 破坏性 schema 变更 |
+
+**规则：** 如果变更涉及安全、认证、加密或数据库迁移 → **使用完整的 BMad 周期**（Analysis → Solutioning → Implementation）
+
+---
+
+## project-context.md 管理
+
+BMad 依赖 `project-context.md` 作为项目的"大脑"。它是指导所有决策的持久化上下文。
+
+### 在 /bmad-bmm-create-prd 之前
+
+**始终检查：**
+
+```bash
+ls ~/project/project-context.md
+```
+
+### 如果缺失或过时
+
+**生成或更新它：**
+```bash
+# Option 1: Generate from codebase
+bash pty:true workdir:~/project command:"claude '/bmad-bmm-generate-project-context'"
+
+# Option 2: Update manually with user's latest direction
+# Ask user: "What's the current vision for this project?"
+# Then create/update project-context.md with that info
+```
+
+### 当用户改变方向时
+
+如果用户在项目中途转向（新功能、不同方向）：
+1. 用新意图更新 `project-context.md`
+2. 如果架构受影响，重新生成 `architecture.md`
+3. 用更新后的上下文继续
+
+---
+
+## 安全阅读故事（避免上下文溢出）
+
+**不要一次性倒出所有故事！** 遵循此流程：
+
+1. **先列出：**
+   ```bash
+   ls _bmad-output/epics/*/stories/
+   ```
+
+2. **在完整阅读前检查每个故事的头部：**
+   ```bash
+   head -10 _bmad-output/epics/*/stories/story-*.md
+   ```
+
+3. **逐个阅读**以创建任务：
+   - 阅读故事 1 → 创建 OCM 任务
+   - 阅读故事 2 → 创建 OCM 任务
+   - 以此类推
+
+4. **对于批量操作**，按史诗分组：
+   ```bash
+   for f in _bmad-output/epics/*/stories/*.md; do head -20 "$f"; done | head -100
+   ```
+
+---
+
+## 命令链安全
+
+### ❌ 避免这样做（静默失败）
+```bash
+claude "/bmad-cmd1 && /bmad-cmd2"  # If cmd1 fails, cmd2 still runs
+```
+
+### ✅ 优先顺序执行
+```bash
+# Step 1: Run cmd1
+bash pty:true background:true command:"claude '/bmad-cmd1'"
+
+# Step 2: Verify output exists
+ls _bmad-output/required-file.md
+grep -q "expected content" _bmad-output/required-file.md || { echo "FAILED"; exit 1; }
+
+# Step 3: Run cmd2 only if cmd1 succeeded
+bash pty:true command:"claude '/bmad-cmd2'"
+```
+
+**规则：** 在继续下一步之前验证每一步。
+
+---
+
+## 崩溃后恢复
+
+**场景：** Claude Code 崩溃（API 错误 500、超时、进程被杀）
+
+### 步骤 0：清除僵尸进程（重启前！）
+
+**⚠️ 始终先检查残留进程：**
+
+```bash
+# Check if Claude is still running
+ps aux | grep claude
+
+# Kill any zombie processes for this project
+pkill -f "claude.*projects/roundvision" || echo "No zombie processes"
+
+# Also kill any hanging node processes
+pkill -f "npx.*bmad" || echo "No zombie npx"
+```
+
+### 步骤 1：检查已生成的内容
+
+1. **检查已生成的内容：**
+   ```bash
+   ls -lt _bmad-output/*.md | head -10
+   ```
+
+2. **找到最后一个有效文件：**
+   ```bash
+   # Read the most recently modified output
+   ls -t _bmad-output/*.md | head -1 | xargs head -30
+   ```
+
+3. **从停止处恢复：**
+   - 如果 `architecture.md` 存在但 `stories/` 缺失 → 运行故事生成
+   - 如果 `stories/` 存在但没有 OCM 任务 → 从现有故事创建任务
+   - 如果是部分输出 → 检查一致性，仅重新生成缺失的部分
+
+4. **如果存在部分输出，绝不从零重启**
+
+---
+
+## 处理 Claude Code 的提问
+
+当 Claude Code 在执行期间提问时：
+
+1. **先检查日志**，用 `process action:log sessionId:XXX` 查看它问了什么
+2. **如果你知道答案** → 通过 `process action:submit` 提供
+3. **如果你需要询问用户** → 暂停并先获取澄清
+4. **如果 Claude Code 被阻塞** → 让它说明它需要什么，然后再回到你这里
+
+示例：
+```bash
+# Claude asks: "What's your preferred authentication provider?"
+# If you don't know → ask user: "Claude needs to know auth provider - Auth0, Firebase, or Supabase?"
+
+# Then provide the answer:
+process action:submit sessionId:XXX data:"Auth0"
+```
+
+---
+
+## 何时使用 BMad 与直接使用 Coding-Agent
+
+### 在以下情况使用 BMad：
+- 新功能或史诗
+- 架构变更或重构
+- 带故事生成的冲刺规划
+- 技术文档（PRD、架构）
+- 任何对安全敏感的事项
+
+### 在以下情况直接使用 coding-agent（不用 BMad）：
+- 快速修复和小修正
+- 简单的代码审查
+- 单文件变更
+- 实验/原型
+
+**经验法则：** 如果需要故事拆解和冲刺规划 → BMad。如果是简单编辑 → 直接用 coding-agent。
+
+---
+
+## 阅读 BMad 输出
+
+BMad 工作流程完成后，文档位于：
+
+```
+project/
+├── _bmad/
+│   └── config.yaml
+├── _bmad-output/
+│   ├── brainstorming-report.md
+│   ├── product-brief.md
+│   ├── PRD.md
+│   ├── ux-spec.md
+│   ├── architecture.md
+│   ├── epics/
+│   │   └── epic-[name]/
+│   │       └── stories/
+│   │           └── story-[slug].md
+│   └── sprint-status.yaml
+└── project-context.md
+```
+
+**⚠️ 始终验证文件存在**，在每个工作流程后运行 `ls _bmad-output/` 或 `ls -R _bmad-output/`。
+
+阅读前**验证输出有效性**：
+```bash
+# Quick check
+ls -la _bmad-output/architecture.md
+
+# Validate content
+head -20 _bmad-output/architecture.md
+
+# Check for errors
+grep -i "error\|fail" _bmad-output/architecture.md
+```
+
+### 缓存刷新（感知重置）
+
+**⚠️ Claude Code 修改源文件后，你缓存的视图已过时！**
+
+**规则：** 在每次 Claude Code 对源代码成功干预后：
+1. **不要假设**你之前对文件的读取仍然有效
+2. 如果你需要进一步处理该文件，**重新读取**它
+3. **清除心智缓存** —— 显式地再次读取文件
+
+```bash
+# Bad: Assuming old read is still valid
+read path:"~/project/src/auth.js"  # ❌ May be outdated
+
+# Good: Read fresh after Claude modified it
+exec command:"cat ~/project/src/auth.js"  # ✅ Fresh content
+```
+
+---
+
+## 验证步骤
+
+进入实现阶段之前：
+
+1. 阅读生成的 `architecture.md`（quick-dev 则为 `tech-spec.md`）
+2. 验证它与用户的原始请求一致
+3. 如果不一致 → 重新生成或与用户澄清
+
+---
+
+## 错误处理
+
+| 错误 | 解决方案 |
+|-------|----------|
+| `Command not found` | 检查 PATH：`echo $PATH` 和 `which claude` |
+| `npx: command not found` | 安装 Node.js 20+ |
+| `_bmad/ not found` | 先运行 `npx bmad-method install` |
+| Claude 卡在权限上 | 使用 `--dangerously-skip-permissions` |
+| API 500 错误 | 触发恢复（见"崩溃后恢复"） |
+| 会话超时 | 检查进程是否仍在运行，可能的话恢复 |
+
+### ⚠️ 安全规则
+- **未经人类明确确认，绝不通过 Claude Code 运行 `rm -rf`**
+- **绝不对安全敏感的变更使用 quick-dev**
+- **默认 Git 答案："n"（让 OpenClaw 处理提交）**
+
+---
+
+## Git 提交处理
+
+Claude Code 经常问："Do you want to commit these changes? [y/N]"
+
+- **回复 "n"** 以让 OpenClaw 保留 Git 控制权
+- **仅当用户明确要求完全 Git 自主权时回复 "y"**
+
+```bash
+# When Claude asks to commit, default to "n"
+process action:submit sessionId:XXX data:"n"
+```
+
+---
+
+## 示例
+
+### 示例 1：架构分析 + 产品简介（顺序执行）
+
+**用户：** "在 PingRoot 项目上，分析当前架构并生成产品简介"
+
+**代理执行：**
+```bash
+# 1. Pre-flight check
+ls ~/projects/pingroot/_bmad/ || echo "Need to install BMad"
+
+# 2. Check/update project-context.md
+ls ~/projects/pingroot/project-context.md || echo "Need to create project-context.md"
+
+# 3. Launch architecture workflow
+bash pty:true workdir:~/projects/pingroot background:true command:"claude --dangerously-skip-permissions '/bmad-bmm-create-architecture'"
+
+# 4. Monitor, wait for completion
+process action:poll sessionId:XXX
+
+# 5. Verify output
+ls _bmad-output/architecture.md
+head -20 _bmad-output/architecture.md
+grep -i "error" _bmad-output/architecture.md || echo "OK"
+
+# 6. If OK, verify coherence with user request
+# 7. If coherent, launch product brief
+bash pty:true workdir:~/projects/pingroot command:"claude --dangerously-skip-permissions '/bmad-bmm-create-product-brief'"
+
+# 8. Deliver outputs
+```
+
+### 示例 2：冲刺准备 + OCM 任务（带安全检查）
+
+**用户：** "为 RoundVision 准备冲刺 1 并将任务添加到 OCM"
+
+**代理执行：**
+```bash
+# 1. Pre-flight check
+ls ~/projects/roundvision/_bmad/ || npx bmad-method install
+
+# 2. Check project-context.md
+ls ~/projects/roundvision/project-context.md || echo "Update this first!"
+
+# 3. Launch sprint planning + story creation
+bash pty:true workdir:~/projects/roundvision background:true command:"claude --dangerously-skip-permissions '/bmad-bmm-sprint-planning && /bmad-bmm-create-epics-and-stories'"
+
+# 4. Monitor and wait for completion
+process action:poll sessionId:XXX  # repeat until done
+
+# 5. Refresh context - verify files exist
+ls -R ~/projects/roundvision/_bmad-output/epics/
+
+# 6. List stories first (don't dump all at once!)
+ls ~/projects/roundvision/_bmad-output/epics/*/stories/
+
+# 7. Read and process stories one by one
+for story in ~/projects/roundvision/_bmad-output/epics/*/stories/*.md; do
+  echo "=== $(basename $story) ==="
+  head -20 "$story"
+  # Create OCM task from this story
+done
+
+# 8. Report: "Created X tasks in OCM for Sprint 1"
+#    IMPORTANT: Each OCM task must include story path as reference!
+```
+
+### 示例 3：快速修复（无需 BMad）
+
+**用户：** "修复登录页面的拼写错误"
+
+**代理执行：**
+```bash
+# Direct coding-agent, no BMad workflow needed
+bash pty:true workdir:~/projects/login command:"claude 'Fix the typo on line 42: \"Passowrd\" → \"Password\"'"
+```
+
+### 示例 4：崩溃后恢复
+
+**场景：** Claude Code 在故事生成期间崩溃
+
+**代理执行：**
+```bash
+# 0. Cleanup zombies FIRST!
+ps aux | grep claude
+pkill -f "claude.*projects/roundvision" || echo "Clean"
+
+# 1. Check what was generated
+ls -lt ~/project/_bmad-output/ | head -10
+
+# 2. Find last valid file
+ls -t ~/project/_bmad-output/epics/*/stories/ | head -1
+
+# 3. Check if partial stories exist
+ls ~/project/_bmad-output/epics/*/stories/*.md | wc -l
+
+# 4. If partial → resume from last point
+# If 3 stories out of 5 → generate remaining 2
+# If 0 stories → restart story generation
+
+# 5. Continue without restarting from zero
+```
+
+---
+
+## ⚠️ 关键：子代理（Minion）访问权限
+
+**Minion 不会自动获得项目文件的访问权限！生成子代理来实现**
+
+当生成一个任务时，你必须提供：
+
+### 1. 项目目录访问权限
+
+```bash
+# Minion needs workdir to access project files
+sessions_spawn workdir:"~/projects/roundvision" ...
+```
+
+### 2. 故事 + 上下文 + 架构
+
+**⚠️ 绝不只给 minion 故事！**
+
+故事说"添加一个登录按钮"，但没说：
+- 这是 React、Vue 还是原生 JS？
+- 它用 Tailwind 还是 Bootstrap？
+- 现有的认证模式是什么？
+
+**你必须提供：**
+
+1. **故事**（构建什么）
+2. **project-context.md**（项目规则、技术栈）
+3. **architecture.md**（技术决策）
+
+```bash
+# Step 1: Read all three
+cat ~/projects/roundvision/project-context.md
+cat ~/projects/roundvision/_bmad-output/architecture.md  
+cat ~/projects/roundvision/_bmad-output/epics/auth.md
+
+# Step/stories/story-login 2: Combine into a comprehensive prompt
+sessions_spawn task:"You are implementing this story: [STORY]. 
+Project context: [CONTEXT].
+Architecture: [ARCHITECTURE].
+Follow the patterns defined in architecture.md."
+```
+
+### 3. OCM 任务应包含故事路径
+
+```json
+{
+  "title": "Implement login form validation",
+  "description": "Full story content...",
+  "source": "_bmad-output/epics/auth/stories/story-login.md"
+}
+```
+
+**⚠️ 没有 workdir + 故事内容 + 上下文 + 架构，minion 就是盲的，无法实现任何东西！**
+
+---
+
+## 备注
+
+- **BMad 头脑风暴**：谨慎使用。OpenClaw 本身就是一个头脑风暴代理。用 BMad 进行技术结构化，把高层策略留给 OpenClaw。
+- BMad 在 `_bmad-output/` 中生成文件
+- `project-context.md` 是项目的大脑——保持其更新
+- `/bmad-help` 提供交互式指导
+- 始终对 Claude Code 使用 `pty:true`
+- 关于模型限制，使用 `--model <sonnet|haiku|opus>`
+- **Token 效率**：小任务直接用 coding-agent，复杂工作流程才用 BMad
+- **顺序优于链式**：继续之前验证每一步
+
+---
+
+## 相关技能
+
+- **coding-agent** — 启动 Claude Code 所必需
+- **task-manager** — 用于从 BMad 故事创建 OCM 任务

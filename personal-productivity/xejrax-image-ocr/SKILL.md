@@ -40,3 +40,27 @@ image-ocr "document.jpg" --lang eng
 ```bash
 sudo dnf install tesseract
 ```
+
+---
+
+## 中文说明
+
+# Image OCR
+
+使用 Tesseract OCR 从图像中提取文本。支持多种语言以及包括 PNG、JPEG、TIFF 和 BMP 在内的多种图像格式。
+
+## 命令
+
+```bash
+# Extract text from an image (default: English)
+image-ocr "screenshot.png"
+
+# Extract text with a specific language
+image-ocr "document.jpg" --lang eng
+```
+
+## 安装
+
+```bash
+sudo dnf install tesseract
+```

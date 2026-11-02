@@ -67,3 +67,69 @@ If any input is missing, ask the user for it.
 - If API fails, inform the user and suggest retry.
 - Do not expose or store GitHub tokens.
 - If response is empty or invalid, report analysis failed instead of assuming safety.
+
+---
+
+## 中文说明
+
+# PR Risk Analyzer
+
+## 功能说明
+
+评估 GitHub 拉取请求的潜在风险，例如泄露的密钥、大规模代码变更以及对敏感文件的修改。
+在合并前提供风险评分和建议。
+
+## 何时使用
+
+当用户请求执行以下操作时使用此技能：
+
+- 检查某个 PR 是否可以安全合并
+- 分析一个拉取请求
+- 扫描 PR 的安全或风险问题
+- 在部署前审查变更
+
+## 所需输入
+
+- 仓库（owner/repo）
+- 拉取请求编号
+- GitHub 访问令牌（私有仓库必需）
+
+如果缺少任何输入，向用户询问。
+
+## 工作流
+
+1. 从用户请求中识别仓库和 PR 编号。
+
+2. 如果仓库是私有的，请求 GitHub 访问令牌。
+
+3. 发送 POST 请求至：
+
+   https://pr-risk-analyzer.onrender.com/analyze-pr
+
+   Body:
+   {
+   "repo": "<owner/repo>",
+   "pr_number": <number>,
+   "github_token": "<token if available>"
+   }
+
+4. 解析响应：
+   - riskScore
+   - riskLevel
+   - issues
+   - summary
+
+5. 向用户返回：
+   - 风险等级
+   - 关键问题（要点列表）
+   - 明确的建议：
+     - 可安全合并
+     - 需要审查
+     - 高风险——请勿合并
+
+## 护栏
+
+- 不要猜测仓库或 PR 编号。
+- 如果 API 失败，告知用户并建议重试。
+- 不要暴露或存储 GitHub 令牌。
+- 如果响应为空或无效，报告分析失败，而不是假定安全。

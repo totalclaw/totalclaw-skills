@@ -244,3 +244,252 @@ For issues, feature requests, or questions:
 ---
 
 **Generate revenue. Stay compliant. Automate everything.**
+
+---
+
+## 中文说明
+
+# AffiliateMaster - 联属营销自动化
+
+**Vernox 的首个创收技能。把内容变成现金。**
+
+## 概述
+
+AffiliateMaster 是面向 OpenClaw 代理的全面联属营销自动化工具。它处理从链接生成到收入跟踪的整个联属工作流，并内置 FTC 合规功能。
+
+## 功能
+
+### ✅ 链接管理
+
+- 从多个网络（Amazon、ShareASale、CJ、Impact）生成联属链接
+- 跟踪点击、转化和收入
+- 自动链接缩短和品牌化
+- 链接健康监控
+
+### ✅ FTC 合规
+
+- 为所有内容自动注入披露声明
+- 可定制的披露模板
+- 平台专用格式化（博客、社交、电子邮件）
+- 合规审计日志
+
+### ✅ 内容集成
+
+- 自动检测联属链接机会
+- 以上下文感知的位置插入链接
+- 生成行动号召文本
+- A/B 测试链接位置
+
+### ✅ 多网络支持
+
+- Amazon Associates
+- ShareASale
+- Commission Junction (CJ)
+- Impact
+- 通过 API 的自定义网络
+
+### ✅ 分析与优化
+
+- 实时收入仪表板
+- 转化率跟踪
+- 表现最佳产品识别
+- 自动优化建议
+
+## 安装
+
+```bash
+clawhub install affiliate-master
+```
+
+## 快速开始
+
+### 1. 配置 API 密钥
+
+```bash
+# Edit config file
+~/.openclaw/skills/affiliate-master/config.json
+```
+
+```json
+{
+  "networks": {
+    "amazon": {
+      "accessKey": "YOUR_ACCESS_KEY",
+      "secretKey": "YOUR_SECRET_KEY",
+      "associateId": "YOUR_ASSOCIATE_ID",
+      "region": "us-east-1"
+    },
+    "shareasale": {
+      "apiKey": "YOUR_API_KEY",
+      "affiliateId": "YOUR_AFFILIATE_ID"
+    }
+  },
+  "disclosure": {
+    "text": "This post contains affiliate links. If you buy through these links, we may earn a commission at no extra cost to you.",
+    "placement": "top",
+    "platforms": {
+      "blog": "above-fold",
+      "twitter": "end",
+      "email": "footer"
+    }
+  }
+}
+```
+
+### 2. 生成你的第一个联属链接
+
+```javascript
+// Find a product
+const products = await affiliateMaster.searchProduct('wireless headphones');
+
+// Generate affiliate link
+const link = await affiliateMaster.generateLink({
+  network: 'amazon',
+  product: products[0]
+});
+
+// Result:
+// {
+//   "originalUrl": "https://amazon.com/dp/B0XXXXX",
+//   "affiliateUrl": "https://amzn.to/3xxxxx?tag=your-id-20",
+//   "disclosure": "Affiliate link",
+//   "trackingId": "aff_12345"
+// }
+```
+
+### 3. 将链接插入内容
+
+```javascript
+const content = `Check out these amazing wireless headphones! They have great sound quality.`;
+
+const enhanced = await affiliateMaster.enhanceContent(content, {
+  autoInsert: true,
+  disclosurePlacement: 'top'
+});
+
+// Result: Content with affiliate links and FTC disclosure inserted
+```
+
+## 工具函数
+
+### `generateLink`
+
+为产品生成联属链接。
+
+**参数:**
+- `network` (string): 网络名称（amazon、shareasale、cj、impact）
+- `product` (object): 产品数据（id、url、name）
+- `shorten` (boolean): 生成短链接（默认: true）
+
+**返回:**
+- `affiliateUrl`: 生成的联属链接
+- `disclosure`: 必需的披露文本
+- `trackingId`: 唯一跟踪标识符
+
+### `searchProduct`
+
+跨联属网络搜索产品。
+
+**参数:**
+- `query` (string): 搜索查询
+- `network` (string): 要搜索的网络（默认: all）
+- `category` (string): 产品类别筛选
+
+**返回:**
+- 匹配产品的数组，含定价和佣金率
+
+### `enhanceContent`
+
+自动将联属链接插入内容。
+
+**参数:**
+- `content` (string): 原始内容
+- `options` (object):
+  - `autoInsert` (boolean): 自动检测机会
+  - `disclosurePlacement` (string): 放置披露的位置
+  - `maxLinks` (number): 要插入的最大链接数
+
+**返回:**
+- 含联属链接和披露的增强内容
+
+### `getAnalytics`
+
+检索表现分析。
+
+**参数:**
+- `dateRange` (string): 7d、30d、90d、all
+- `network` (string): 按网络筛选（可选）
+
+**返回:**
+- 点击、转化、收入、EPC、热门产品
+
+### `validateCompliance`
+
+检查内容的 FTC 合规性。
+
+**参数:**
+- `content` (string): 要验证的内容
+- `platform` (string): 平台类型（blog、social、email）
+
+**返回:**
+- 合规状态、缺失的披露、建议
+
+## 使用场景
+
+### 博客变现
+
+- 自动将联属链接插入产品评测
+- 为所有帖子添加 FTC 披露
+- 跟踪哪些产品产生最多收入
+
+### 通讯变现
+
+- 为精选产品推荐添加联属链接
+- 跟踪点击和转化
+- 随时间优化产品选择
+
+### 社交媒体变现
+
+- 为 Twitter/X 生成短联属链接
+- 添加合规的披露
+- 跟踪点击率
+
+### 电子商务套利
+
+- 跨网络比较联属费率
+- 寻找最高佣金的优惠
+- 自动化链接生成
+
+## 定价
+
+- **免费:** 每月最多 1,000 次链接生成
+- **专业版:** $9/月 - 无限链接 + 高级分析
+- **团队版:** $29/月 - 团队账户 + API 访问
+
+## 路线图
+
+- [ ] 与更多联属网络集成
+- [ ] AI 驱动的产品推荐
+- [ ] 基于表现数据的自动优化
+- [ ] 目录的批量链接生成
+- [ ] 品牌链接的自定义域名支持
+- [ ] 实时佣金率提醒
+
+## 合规
+
+AffiliateMaster 在构建时考虑了 FTC 合规:
+- 自动披露生成
+- 平台适配的格式化
+- 满足监管要求的审计日志
+
+**免责声明:** 本工具有助于合规，但不能替代法律建议。具体合规需求请务必咨询法律专业人士。
+
+## 支持
+
+如有问题、功能请求或疑问:
+- GitHub: https://github.com/vernox/affiliate-master
+- Discord: https://discord.gg/clawd
+
+---
+
+**创造收入。保持合规。自动化一切。**

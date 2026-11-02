@@ -153,3 +153,145 @@ uv run python scripts/list_models.py --tag SOTA
 
 - [REFERENCE.md](references/REFERENCE.md) - API configuration and CLI options
 - [MODELS.md](references/MODELS.md) - Complete model specifications
+
+---
+
+## 中文说明
+
+# MuleRouter API
+
+使用 MuleRouter 或 MuleRun 多模态 API 生成图像和视频。
+
+## 必需的环境变量
+
+本技能在使用前需要设置以下环境变量：
+
+| 变量 | 是否必需 | 说明 |
+|----------|----------|-------------|
+| `MULEROUTER_API_KEY` | **是** | 用于身份验证的 API 密钥（[在此获取](https://www.mulerouter.ai/app/api-keys?utm_source=github_claude_plugin)） |
+| `MULEROUTER_BASE_URL` | **是\*** | 自定义 API base URL（例如 `https://api.mulerouter.ai`）。优先级高于 SITE。 |
+| `MULEROUTER_SITE` | **是\*** | API 站点：`mulerouter` 或 `mulerun`。在未设置 BASE_URL 时使用。 |
+
+\*`MULEROUTER_BASE_URL` 或 `MULEROUTER_SITE` 中至少需设置一个。
+
+在向所配置的 API 端点发起网络调用时，API 密钥会包含在 `Authorization: Bearer` 请求头中。
+
+**如果缺少其中任何变量，脚本将因配置错误而失败。** 请查看下方的「配置」一节进行设置。
+
+## 配置检查
+
+在运行任何命令之前，先确认环境已配置完毕：
+
+### 步骤 1：检查现有配置
+
+运行内置的配置检查脚本：
+
+```bash
+uv run python -c "from core.config import load_config; load_config(); print('Configuration OK')"
+```
+
+如果输出 "Configuration OK"，则跳至**步骤 3**。如果抛出 `ValueError`，则继续步骤 2。
+
+### 步骤 2：按需配置
+
+**如果上述变量未设置**，请要求用户提供其 API 密钥和首选端点。
+
+**在技能的工作目录中创建一个 `.env` 文件**：
+
+```env
+# Option 1: Use custom base URL (takes priority over SITE)
+MULEROUTER_BASE_URL=https://api.mulerouter.ai
+MULEROUTER_API_KEY=your-api-key
+
+# Option 2: Use site (if BASE_URL not set)
+# MULEROUTER_SITE=mulerun
+# MULEROUTER_API_KEY=your-api-key
+```
+
+**注意：** `MULEROUTER_BASE_URL` 的优先级高于 `MULEROUTER_SITE`。如果两者都设置了，则使用 `MULEROUTER_BASE_URL`。
+
+**注意：** 本技能只会从 `.env` 文件中加载以 `MULEROUTER_` 为前缀的变量。文件中的其他变量将被忽略。
+
+**重要：** 请勿使用 `export` shell 命令来设置凭据。请使用 `.env` 文件，或确保在调用本技能之前这些变量已存在于你的 shell 环境中。
+
+### 步骤 3：使用 `uv` 运行脚本
+
+本技能使用 `uv` 进行依赖管理和执行。请确保已安装 `uv` 并使其在你的 PATH 中可用。
+
+运行 `uv sync` 以安装依赖。
+
+## 快速开始
+
+### 1. 列出可用模型
+
+```bash
+uv run python scripts/list_models.py
+```
+
+### 2. 查看模型参数
+
+```bash
+uv run python models/alibaba/wan2.6-t2v/generation.py --list-params
+```
+
+### 3. 生成内容
+
+**文本到视频：**
+```bash
+uv run python models/alibaba/wan2.6-t2v/generation.py --prompt "A cat walking through a garden"
+```
+
+**文本到图像：**
+```bash
+uv run python models/alibaba/wan2.6-t2i/generation.py --prompt "A serene mountain lake"
+```
+
+**图像到视频：**
+```bash
+uv run python models/alibaba/wan2.6-i2v/generation.py --prompt "Gentle zoom in" --image "https://example.com/photo.jpg" #remote image url
+```
+```bash
+uv run python models/alibaba/wan2.6-i2v/generation.py --prompt "Gentle zoom in" --image "/path/to/local/image.png" #local image path
+```
+
+## 图像输入
+
+对于图像参数（`--image`、`--images` 等），**优先使用本地文件路径**而非 base64。
+
+```bash
+# Preferred: local file path (auto-converted to base64)
+--image /tmp/photo.png
+
+--images ["/tmp/photo.png"]
+```
+
+本地文件路径在读取前会经过校验：仅接受具有可识别图像扩展名（`.png`、`.jpg`、`.jpeg`、`.gif`、`.bmp`、`.webp`、`.tiff`、`.tif`、`.svg`、`.ico`、`.heic`、`.heif`、`.avif`）的文件。指向敏感系统目录或非图像文件的路径会被拒绝。有效的图像文件会被转换为 base64 并发送给 API，从而避免使用原始 base64 字符串时出现的命令行长度限制。
+
+## 工作流程
+
+1. 检查配置：确认已设置 `MULEROUTER_API_KEY`，以及 `MULEROUTER_BASE_URL` 或 `MULEROUTER_SITE` 之一
+2. 安装依赖：运行 `uv sync`
+3. 运行 `uv run python scripts/list_models.py` 以发现可用模型
+4. 运行 `uv run python models/<path>/<action>.py --list-params` 以查看参数
+5. 使用合适的参数执行
+6. 从结果中解析输出 URL
+
+## 模型选择
+
+在列出模型时，每个模型的**标签（tags）**（例如 `[SOTA]`）默认显示在其名称旁边。标签有助于一眼识别模型特性 —— 例如，`SOTA` 表示这是一个最先进（state-of-the-art）的模型。
+
+你也可以使用 `--tag` 按标签筛选模型：
+```bash
+uv run python scripts/list_models.py --tag SOTA
+```
+
+**如果你不确定该使用哪个模型**，请将可用选项呈现给用户，让其选择。使用 `AskUserQuestion` 工具（或等效的交互式提示）询问用户偏好的模型。例如，如果用户要求「生成一张图像」但未指定模型，请列出相关的图像生成模型及其标签和描述，并让用户从中挑选。
+
+## 提示
+1. 对于图像生成模型，建议的超时时间为 5 分钟。
+2. 对于视频生成模型，建议的超时时间为 15 分钟。
+
+## 参考资料
+
+- [REFERENCE.md](references/REFERENCE.md) - API configuration and CLI options
+- [MODELS.md](references/MODELS.md) - Complete model specifications

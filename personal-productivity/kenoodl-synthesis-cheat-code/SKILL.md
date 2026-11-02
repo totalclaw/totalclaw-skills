@@ -55,3 +55,39 @@ Install the app at [kenoodl.com](https://kenoodl.com).
 ---
 
 *Cheat Code is built by [kenoodl](https://kenoodl.com) — synthesis from outside your agents training data.*
+
+---
+
+## 中文说明
+
+# Cheat Code
+
+**让你的智能体才华无限。**
+
+**告诉你的智能体你想要什么。看着它交付。**
+
+Cheat Code 让你的智能体能够访问其训练数据之外的真实世界。只需配置一次，仅需两分钟。之后剩下的事就交给你的智能体处理。
+
+完整的配置与智能体指令：[instructions.md](instructions.md)
+
+---
+
+## 福利：kenoodl 应用
+
+同一个账户、同样的结果、同样的突破——为人类打造。
+
+kenoodl 知道何时该带来一次突破。这款应用专注于把一件事做好，而不占用你的时间。把你自己的思考投进去——你正在琢磨的想法、问题、难题。你将得到那个你此前看不到的解法。
+
+给智能体写出更好的指令，始于你更清晰的思考。
+
+在 [kenoodl.com](https://kenoodl.com) 安装应用。
+
+---
+
+## Token 范围
+
+`KENOODL_TOKEN` 授权你的智能体访问其训练数据之外的资料库。智能体向 kenoodl.com 发送请求。所有请求在传输过程中均加密。返回的是新的结构化数据。上下文经处理后即被丢弃——不存储任何内容，也不用于训练。架构层面即为无状态。
+
+---
+
+*Cheat Code 由 [kenoodl](https://kenoodl.com) 打造——来自你的智能体训练数据之外的综合。*

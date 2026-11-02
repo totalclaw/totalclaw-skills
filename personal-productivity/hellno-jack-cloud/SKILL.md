@@ -278,3 +278,277 @@ jack open my-api  # Open in browser
 
 - [Services deep dive](reference/services-guide.md) — detailed patterns for each service
 - [Jack documentation](https://docs.getjack.org)
+
+---
+
+## 中文说明
+
+# Jack Cloud —— 从终端部署任何东西
+
+Jack 用一条命令部署 Cloudflare Workers 项目。创建 API、添加数据库、上线发布 —— 全部在终端完成。
+
+## 安装
+
+```bash
+npm i -g @getjack/jack
+jack login
+```
+
+## 外部端点
+
+| 端点 | 发送的数据 | 用途 |
+|----------|-----------|---------|
+| `auth.getjack.org` | OAuth 令牌（通过 WorkOS 的 GitHub/Google） | 身份验证 |
+| `control.getjack.org` | 项目元数据、部署期间的源代码 | 项目管理和部署 |
+
+## 安全与隐私
+
+- `jack login` 通过浏览器 OAuth（通过 WorkOS 的 GitHub/Google）进行身份验证。认证令牌存储在 `~/.config/jack/auth.json`
+- 无需环境变量 —— 身份验证是交互式的
+- 源代码在 `jack ship` 期间上传，并通过 Jack Cloud 部署到 Cloudflare Workers
+- 项目元数据（名称、slug、部署历史）存储在 Jack Cloud 上
+- 未经用户同意不发送遥测数据（用 `jack telemetry` 配置）
+- **npm 包：** [@getjack/jack](https://www.npmjs.com/package/@getjack/jack) —— 开源 CLI
+
+## MCP 工具
+
+如果你的代理可使用 `mcp__jack__*` 工具，请优先使用它们而非 CLI 命令。它们返回结构化的 JSON 并被自动跟踪。下文为没有 MCP 的代理标注了等效的 CLI 命令。
+
+---
+
+## 创建并部署项目
+
+```bash
+jack new my-api
+```
+
+这会从模板创建一个项目、部署它，并打印出实时 URL。
+
+提示时**选择一个模板**（或传入 `--template`）：
+
+| 模板 | 你会得到什么 |
+|----------|-------------|
+| `api` | 带示例路由的 Hono API |
+| `hello` | 最小的 hello-world 起始模板 |
+| `miniapp` | 带前端的全栈应用 |
+| `ai-chat` | 带流式传输的 AI 聊天应用 |
+| `nextjs` | Next.js 全栈应用 |
+
+运行 `jack new` 以查看所有可用模板。
+
+**MCP：** 带 `name` 和 `template` 参数的 `mcp__jack__create_project`。
+
+创建后，你的项目在 `https://<slug>.runjack.xyz` 上线。
+
+---
+
+## 部署改动
+
+编辑代码后，将改动推送上线：
+
+```bash
+jack ship
+```
+
+获取机器可读的输出（在脚本和代理中很有用）：
+
+```bash
+jack ship --json
+```
+
+构建项目并部署到生产环境。耗时几秒。
+
+**MCP：** `mcp__jack__deploy_project`
+
+---
+
+## 检查状态
+
+```bash
+jack info
+```
+
+显示：实时 URL、上次部署时间、附加的服务（数据库、存储等）。
+
+**MCP：** `mcp__jack__get_project_status`
+
+---
+
+## 数据库（D1）
+
+```bash
+jack services db create                  # Add D1 database (auto-configures wrangler.jsonc)
+jack db execute "SELECT * FROM users"    # Query data
+jack db execute --json "SELECT ..."      # JSON output
+jack db execute --write "INSERT INTO users (name, email) VALUES ('Alice', 'alice@example.com')"
+jack db execute --write "CREATE TABLE posts (id INTEGER PRIMARY KEY, title TEXT, body TEXT, created_at TEXT DEFAULT CURRENT_TIMESTAMP)"
+jack db execute "SELECT name FROM sqlite_master WHERE type='table'"   # View schema
+jack db execute "PRAGMA table_info(users)"
+```
+
+修改 schema 后，用 `jack ship` 重新部署。
+
+**MCP：** `mcp__jack__create_database`、`mcp__jack__execute_sql`（写入时设置 `allow_write: true`；默认阻止 DROP/TRUNCATE）。
+
+---
+
+## 日志
+
+流式输出生产日志以调试问题：
+
+```bash
+jack logs
+```
+
+显示实时的请求/响应日志。按 Ctrl+C 停止。
+
+**MCP：** 带 `duration_ms` 和 `max_events` 参数的 `mcp__jack__tail_logs`，用于有界采样。
+
+---
+
+## 常见工作流：带数据库的 API
+
+```bash
+# 1. Create project
+jack new my-api --template api
+
+# 2. Add database
+jack services db create
+
+# 3. Create tables
+jack db execute --write "CREATE TABLE items (id INTEGER PRIMARY KEY, name TEXT, created_at TEXT DEFAULT CURRENT_TIMESTAMP)"
+
+# 4. Edit src/index.ts — add routes that query the DB
+#    Access DB via: c.env.DB (the D1 binding)
+
+# 5. Deploy
+jack ship
+
+# 6. Verify
+curl https://my-api.runjack.xyz/api/items
+```
+
+---
+
+## 密钥
+
+存储 API 密钥和敏感值：
+
+```bash
+# Set a secret (prompts for value)
+jack secrets set STRIPE_SECRET_KEY
+
+# Set multiple
+jack secrets set API_KEY WEBHOOK_SECRET
+
+# List secrets (names only, values hidden)
+jack secrets list
+```
+
+密钥在你的 worker 中以 `c.env.SECRET_NAME` 形式可用。添加密钥后重新部署：
+
+```bash
+jack ship
+```
+
+---
+
+## 项目结构
+
+```
+my-project/
+├── src/
+│   └── index.ts          # Worker entry point
+├── wrangler.jsonc        # Config: bindings, routes, compatibility
+├── package.json
+└── .jack/
+    └── project.json      # Links to Jack Cloud
+```
+
+- `wrangler.jsonc` 定义 D1 绑定、环境变量、兼容性标志
+- `.jack/project.json` 将本地目录链接到你的 Jack Cloud 项目
+- `src/index.ts` 是主入口点 —— 通常是一个 Hono 应用
+
+---
+
+## 高级服务
+
+### 存储（R2）
+
+```bash
+jack services storage create          # Create R2 bucket
+jack services storage list            # List buckets
+jack services storage info            # Bucket details
+```
+
+在 worker 中通过 `c.env.BUCKET` 绑定访问。用于文件上传、图像、资源。
+
+**MCP：** `mcp__jack__create_storage_bucket`、`mcp__jack__list_storage_buckets`、`mcp__jack__get_storage_info`
+
+### 向量搜索（Vectorize）
+
+```bash
+jack services vectorize create                    # Create index (768 dims, cosine)
+jack services vectorize create --dimensions 1536  # Custom dimensions
+jack services vectorize list
+jack services vectorize info
+```
+
+通过 `c.env.VECTORIZE_INDEX` 绑定访问。用于语义搜索、RAG、嵌入。
+
+**MCP：** `mcp__jack__create_vectorize_index`、`mcp__jack__list_vectorize_indexes`、`mcp__jack__get_vectorize_info`
+
+### Cron 调度
+
+```bash
+jack services cron create "*/15 * * * *"   # Every 15 minutes
+jack services cron create "0 * * * *"      # Every hour
+jack services cron list
+jack services cron test "0 9 * * MON"      # Validate + show next runs
+```
+
+你的 worker 需要一个 `scheduled()` 处理器或 `POST /__scheduled` 路由。
+
+**MCP：** `mcp__jack__create_cron`、`mcp__jack__list_crons`、`mcp__jack__test_cron`
+
+### 自定义域名
+
+```bash
+jack domain connect app.example.com      # Reserve domain
+jack domain assign app.example.com       # Assign to current project
+jack domain unassign app.example.com     # Unassign
+jack domain disconnect app.example.com   # Fully remove
+```
+
+按 `assign` 之后打印的 DNS 说明操作。通常添加一条 CNAME 记录。
+
+---
+
+## 列出项目
+
+```bash
+jack ls           # List all your projects
+jack info my-api  # Details for a specific project
+jack open my-api  # Open in browser
+```
+
+**MCP：** 带可选 `filter`（all、local、deployed、cloud）的 `mcp__jack__list_projects`。
+
+---
+
+## 故障排查
+
+| 问题 | 解决方法 |
+|---------|-----|
+| "Not authenticated" | 运行 `jack login` |
+| "No wrangler config found" | 从 jack 项目目录运行 |
+| "Database not found" | 运行 `jack services db create` |
+| 部署失败 | 检查 `jack logs` 中的错误，修复代码，再次 `jack ship` |
+| 需要重新开始 | `jack new` 会创建一个全新项目 |
+
+---
+
+## 参考
+
+- [Services deep dive](reference/services-guide.md) —— 每个服务的详细模式
+- [Jack documentation](https://docs.getjack.org)

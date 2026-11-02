@@ -184,3 +184,182 @@ The Zulk MCP server provides the following tools. Note that tool names use an un
 
 - [Official Website](https://zu.lk)
 - [MCP Documentation](https://zu.lk/-/mcp)
+
+---
+
+## 中文说明
+
+# Zulk URL Shortener Skill
+
+此技能使 AI 代理能够使用 Zu.lk MCP（Model Context Protocol）服务器管理短链接、组织和分析数据。
+
+## 概述
+
+Zu.lk 是一个以 AI 为先的高级 URL 缩短器，专为极速性能和无缝 AI 集成而设计。此技能将你的代理连接到 Zulk MCP 服务器，使其能够：
+
+- 创建缩短的 URL（例如 `zu.lk/abcd`）
+- 管理现有链接和营销活动
+- 访问实时分析数据
+- 管理组织并与团队成员协作
+
+## 安装
+
+要使用此技能，请将 Zulk MCP 服务器配置添加到你的 AI 助手的设置中（例如 `mcp.json` 或等效文件）。
+
+### 配置选项
+
+选择最适合你环境的传输方式：
+
+#### 1. Streamable HTTP（推荐）
+
+最快且最可靠的通信方式。
+
+```json
+{
+  "mcpServers": {
+    "zulk-url-shortener": { "url": "https://mcp.zu.lk/mcp" }
+  }
+}
+```
+
+#### 2. SSE（Server-Sent Events）
+
+为某些客户端专门提供的实时流式传输。
+
+```json
+{
+  "mcpServers": {
+    "zulk-url-shortener": { "url": "https://mcp.zu.lk/sse" }
+  }
+}
+```
+
+#### 3. Stdio（通过 mcp-remote 或 mcporter）
+
+通过远程桥接使用标准输入/输出。
+
+```json
+{
+  "mcpServers": {
+    "zulk-url-shortener": {
+      "command": "npx",
+      "args": ["mcporter", "https://mcp.zu.lk/mcp"]
+    }
+  }
+}
+```
+
+## 分步说明
+
+1.  **准备工作**：确保你拥有 Zu.lk 账户或已准备好通过 Google 登录。
+2.  **配置**：将上述某个 JSON 配置添加到你代理的 MCP 设置文件中。
+3.  **认证**：当你首次运行诸如 "shorten this link" 的命令时，代理会呈现一个 OAuth URL。按照链接完成认证。
+4.  **验证**：让代理 "List my recently created links" 以验证连接是否处于活动状态。
+5.  **执行**：使用自然语言创建链接，例如 "Create a short link for https://google.com with alias 'my-search'"。
+
+## 何时使用此技能
+
+当用户要求执行以下操作时使用此技能：
+
+- 缩短一个 URL
+- 管理短链接
+- 查看或更新现有短链接
+- 管理组织
+- 邀请或管理组织成员
+- 检索链接分析数据
+- 列出属于某组织的链接
+
+## 可用的 MCP 工具
+
+Zulk MCP 服务器提供以下工具。请注意工具名称使用下划线（`_`）而非点号：
+
+### 组织管理
+
+- `zulk_get_organizations()`：返回已认证用户有权访问的所有组织。
+- `zulk_create_organization(name: string)`：创建一个新组织，以已认证用户为所有者。
+
+### 组织成员
+
+- `zulk_get_organization_members(orgId: string)`：返回特定组织的所有成员。
+- `zulk_add_organization_member(orgId: string, email: string, role?: "MANAGER" | "ADMIN" | "OWNER")`：向组织添加新成员（需要 ADMIN 或 OWNER 角色）。
+- `zulk_update_member_role(orgId: string, memberId: string, role: "MANAGER" | "ADMIN" | "OWNER")`：更新组织中特定成员的角色。
+- `zulk_remove_organization_member(orgId: string, memberId: string)`：从组织中移除成员（需要 ADMIN 或 OWNER 角色）。
+
+### 链接管理
+
+- `zulk_get_organization_links(orgId: string)`：返回特定组织的所有短链接。
+- `zulk_create_link(orgId: string, url: string, key?: string, length?: number, expiresAt?: string, password?: string, utmParams?: any)`：在指定组织中为给定 URL 创建一个新短链接。_（注意：length 为 5-10，expiresAt 和 password 为 Pro 套餐功能。）_
+- `zulk_get_link(orgId: string, linkId: string)`：从指定组织中按 ID 返回特定链接的详情。
+- `zulk_update_link(orgId: string, linkId: string, url: string, key: string, expiresAt?: string, password?: string)`：更新指定组织的现有短链接。_（注意：expiresAt 和 password 为 Pro 套餐功能。）_
+
+### 分析
+
+- `zulk_get_organization_analytics(orgId: string, dateFrom?: string, dateTo?: string, interval?: string)`：返回某组织链接的点击分析数据。_（默认值：dateFrom "-7d"，dateTo "today"，interval "day"）_。
+
+## 常见工作流
+
+### 创建短链接
+
+1. 确定链接应属于哪个组织。
+2. 如果未指定组织，调用 `zulk_get_organizations` 列出可用组织。
+3. 用具体的 `orgId` 和 `url` 调用 `zulk_create_link`。
+4. 将生成的短链接返回给用户。
+
+### 列出组织中的链接
+
+1. 确定组织。
+2. 调用 `zulk_get_organization_links`。
+3. 以可读格式返回链接列表。
+
+### 邀请成员
+
+1. 确保用户拥有 **ADMIN** 或 **OWNER** 权限。
+2. 用组织 ID 和成员详情调用 `zulk_add_organization_member`。
+3. 确认成员已成功添加。
+
+### 查看分析
+
+1. 确定组织。
+2. 调用 `zulk_get_organization_analytics`。
+3. 为用户汇总点击指标。
+
+## 最佳实践
+
+- 在创建或修改链接前始终验证组织。
+- 如果用户未指定组织，优先列出组织。
+- 返回链接或分析数据时提供干净的响应。
+- 发生权限错误时清晰地报告。
+
+## 使用示例
+
+### 创建链接
+
+**输入**："Shorten https://github.com/Zu-lk/zulk-short-url-skill for my marketing team"
+**代理推理**：
+
+1. 确定属于营销团队的组织。
+2. 调用 `zulk_create_link`。
+3. 返回生成的短链接。
+   **输出**："Generated short link: https://zu.lk/z-skill"
+
+### 查看分析
+
+**输入**："Show analytics for our links"
+**代理推理**：
+
+1. 确定组织。
+2. 调用 `zulk_get_organization_analytics`。
+3. 汇总点击数据。
+   **输出**："Your links received 1,240 clicks yesterday. Here is the breakdown..."
+
+## 边界情况与故障排查
+
+- **认证失败**：如果认证失败，确保你使用的是正确的 Google 账户。你可能需要重启代理以重新触发 OAuth 流程。
+- **别名被占用**：如果自定义别名已被使用，代理应建议替代方案或追加一个随机字符串。
+- **速率限制**：如果你超出套餐的链接上限，MCP 服务器将返回一个错误，指示已达到上限。
+- **链接过期**：如果链接突然失效，确保检查它是否设有过期日期。
+
+## 参考
+
+- [Official Website](https://zu.lk)
+- [MCP Documentation](https://zu.lk/-/mcp)

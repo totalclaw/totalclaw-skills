@@ -63,3 +63,73 @@ Want industry-specific product strategies with market data, competitor analysis,
 - [afrexai-brand-strategy](https://clawhub.com/skills/afrexai-brand-strategy) — Brand & GTM system
 
 **[Browse all AfrexAI skills →](https://afrexai-cto.github.io/context-packs/)**
+
+---
+
+## 中文说明
+
+# 🎯 Product Management OS — 由 AfrexAI 出品
+
+ClawHub 上最全面的产品管理技能。涵盖发现、优先级排序、路线图规划、指标和跨职能领导的完整系统。
+
+## 功能介绍
+
+将你的 AI 智能体打造成世界级的产品管理伙伴：
+
+- **战略简报**——愿景、定位、竞争格局、反目标
+- **用户研究**——访谈脚本、综合分析模板、模式识别
+- **优先级排序**——带战略一致性评分的 RICE+ 框架
+- **路线图规划**——Now/Next/Later，配套信心等级和成果导向
+- **规格说明**——一页纸文档、带验收标准的用户故事、质量评分
+- **指标**——北极星框架、同期群分析、复盘节奏
+- **利益相关者管理**——映射、沟通计划、更新模板
+- **产品驱动增长**——激活框架、病毒式循环、定价原则
+- **跨职能手册**——与工程、设计、销售、客户成功团队协作
+- **进阶模式**——平台型 PM、多产品、AI/ML 功能、产品挽救手册
+
+## 安装
+
+```bash
+clawhub install afrexai-product-manager
+```
+
+## 快速开始
+
+```
+"Help me create a product strategy for our new feature"
+"/pm health" — Score your current PM practice
+"/pm discovery" — Build an interview script
+"/pm prioritize" — Score features with RICE+
+"/pm roadmap" — Create a Now/Next/Later roadmap
+```
+
+## 与众不同之处
+
+- **26KB 的方法论**，而竞品只有 3KB 的建议清单
+- **12 个完整阶段**，覆盖整个 PM 生命周期
+- 为每个产出物提供 **YAML 模板**（战略、发现、规格、指标）
+- 横跨 8 个加权维度的 **100 分质量评分标准**
+- 适用于 SaaS、市场平台、电商等的 **基准数据**
+- **12 条自然语言命令**，即时调用
+- 零依赖——可与任何 AI 智能体框架协作
+
+## ⚡ 进阶提升
+
+想要带市场数据、竞品分析和定价框架的行业专属产品策略吗？
+
+**[AfrexAI 上下文包 — $47](https://afrexai-cto.github.io/context-packs/)**
+
+- 🖥️ SaaS 运营包——SaaS 专属 PM 手册
+- 💼 专业服务包——服务类产品管理
+- 🏥 医疗健康 AI 包——受监管产品的开发
+- 💰 金融科技包——金融产品合规
+
+## 🔗 AfrexAI 提供的更多免费技能
+
+- [afrexai-prd-engine](https://clawhub.com/skills/afrexai-prd-engine) — PRD 撰写系统
+- [afrexai-sales-playbook](https://clawhub.com/skills/afrexai-sales-playbook) — B2B 销售方法论
+- [afrexai-customer-success](https://clawhub.com/skills/afrexai-customer-success) — 客户留存与扩展
+- [afrexai-competitive-intel](https://clawhub.com/skills/afrexai-competitive-intel) — 竞争情报
+- [afrexai-brand-strategy](https://clawhub.com/skills/afrexai-brand-strategy) — 品牌与 GTM 系统
+
+**[浏览所有 AfrexAI 技能 →](https://afrexai-cto.github.io/context-packs/)**

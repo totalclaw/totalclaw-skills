@@ -44,3 +44,53 @@ WhatsApp വഴി വരുന്ന മലയാളം / Manglish സന്ദ
 
 ### Manglish
 
+
+---
+
+## 中文说明
+
+# Malayalam WhatsApp Skill (മലയാളം വാട്സ്അപ്പ് കഴിവ്)
+
+一项技能，用于正确理解通过 WhatsApp 发来的马拉雅拉姆语 / Manglish（拉丁字母拼写的马拉雅拉姆语）消息，并以符合文化习惯、谦恭有礼的方式回复。
+
+---
+
+## When to Use
+- 用户发送马拉雅拉姆语文字（Unicode U+0D00–U+0D7F）
+- 用户书写 Manglish："namaskaram"、"sughamano"、"nanni"
+- 用户请求马拉雅拉姆语翻译
+
+---
+
+## Common Phrases
+
+| Malayalam | Manglish | Meaning |
+|----------|----------|---------|
+| നമസ്കാരം | namaskaram | 你好 |
+| നന്ദി | nanni | 谢谢 |
+| ശരി | sheri | 好的 |
+| അതെ | athe | 是 |
+| ഇല്ല | illa | 不 / 没有 |
+| സുഖമാണോ? | sughamano? | 你好吗？ |
+| എന്ത് സഹായം വേണം? | entha sahayam venam? | 你需要什么帮助？ |
+
+---
+
+## Response Style
+
+- 用户用马拉雅拉姆语书写 → 同样用马拉雅拉姆语回复
+- 用户使用 Manglish → 使用 Manglish 回复
+- 保持谦恭有礼：
+  - ചേട്ടാ / ചേച്ചി（大哥 / 大姐）
+  - സാർ / മാഡം（先生 / 女士）
+- 使用柔和的语气词：
+  - അല്ലേ?
+  - അല്ലോ?
+  - കേട്ടോ?
+
+---
+
+## Example Responses
+
+### Manglish
+

@@ -100,3 +100,103 @@ See [references/auto-hunt-setup.md](references/auto-hunt-setup.md) for cron conf
 - Team members often have different X vs TG handles
 - Founders have lower TG presence than BD/marketing roles
 - Recent funding announcements = fresher, more findable contacts
+
+---
+
+## 中文说明
+
+# Web3 目标团队研究
+
+寻找资金充足（1000 万美元以上）且拥有经过验证的 Telegram 联系人的加密团队以进行外展。
+
+## 快速开始
+
+```
+Hunt for crypto teams from [SOURCE]
+```
+
+示例来源：Paradigm 投资组合、近期融资新闻、Solana 生态系统、DeFi 协议
+
+## 工作原理
+
+1. **生成猎人** - 并行子代理搜索不同的 VC 投资组合/来源
+2. **寻找团队** - 筛选 1000 万美元以上的融资，检查是否已被跟踪
+3. **验证 TG** - 截图 t.me/{handle}，要求有头像或有公司归属的简介
+4. **添加到 CSV** - 将经过验证的联系人追加到主 CSV
+
+## 命令
+
+### 开始搜寻
+```
+Start crypto hunters targeting [SOURCES]
+```
+生成 3 个具有指定关注领域的猎人。
+
+### 检查状态
+```
+How many teams do we have?
+```
+返回来自 crypto-master.csv 的数量。
+
+### 停止搜寻
+```
+Stop the crypto hunters
+```
+移除自动重生的 cron 任务。
+
+## CSV 格式
+
+**主 CSV：** `crypto-master.csv`
+```
+Name,Chain,Category,Website,X Link,Funding,Contacts
+Uniswap,ETH,DEX,https://uniswap.org,https://x.com/Uniswap,$165M,"Hayden Adams (Founder) @haaboris"
+```
+
+**无联系人 CSV：** `crypto-no-contacts.csv`（已研究但未找到有效 TG 的团队）
+
+**Chain 值：** ETH, SOL, BASE, ARB, OP, MATIC, AVAX, BTC, MULTI, N/A
+
+## TG 验证规则
+
+如果个人资料满足以下条件，则 TG 句柄**有效**：
+- 有头像（pfp），或
+- 简介中提及公司/职位
+
+**无效：** 空资料、错误的人、频道而非个人账户
+
+## 猎人任务模板
+
+完整的子代理任务模板请参见 [references/hunter-task.md](references/hunter-task.md)。
+
+## 自动搜寻设置
+
+要持续运行猎人：
+
+1. 创建一个每 10 分钟检查猎人数量的 cron 任务
+2. 添加到 HEARTBEAT.md，以在活跃猎人少于 3 个时自动重生
+
+cron 配置请参见 [references/auto-hunt-setup.md](references/auto-hunt-setup.md)。
+
+## 最佳来源（按成功率排序）
+
+**高产出（约 40%+ TG 转化率）：**
+- 消费级/DeFi 协议（Paradigm、Dragonfly、Framework）
+- 跨链桥/互操作项目
+- 安全/审计公司
+
+**中等产出（约 20-30%）：**
+- 游戏/NFT（Animoca、Immutable）
+- L2 和基础设施
+- 聚焦亚洲的 VC（Hashed、OKX Ventures）
+
+**低产出（<20%）：**
+- 企业/机构（Point72、Tiger Global）
+- 预言机和数据提供商
+- 社交/社区平台
+
+## 提示
+
+- 在添加之前，始终对两个 CSV 执行 `grep -i "TeamName"`
+- 团队成员的 X 和 TG 句柄通常不同
+- 创始人的 TG 存在感低于 BD/营销职位
+- 近期融资公告 = 更新鲜、更易找到的联系人

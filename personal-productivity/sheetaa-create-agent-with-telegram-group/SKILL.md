@@ -160,3 +160,163 @@ Return concise status:
 - `initialized_files`: <USER.md, IDENTITY.md, SOUL.md or subset>
 - `verification`: <passed|failed>
 - `next_step`: <none or exact minimal action>
+
+---
+
+## 中文说明
+
+# 代理创建 + 专用 Telegram 组
+
+为每个代理创建一个专用的 Telegram 组，将代理绑定到该组，并设置隔离的工作区路径。
+
+## 脚本优先规则
+
+对于确定性步骤，优先使用捆绑的脚本（更稳定 + 更低 token 成本）。仅在脚本无法覆盖特殊情况时才手动编辑 JSON。
+
+使用：
+- `scripts/provision_config.py` 用于代理/配置/绑定/无需提及的设置（自动备份 `openclaw.json`）
+- `scripts/init_workspace.py` 用于 `USER.md` / `IDENTITY.md` / `SOUL.md` 初始化
+
+## 访问范围
+
+此技能访问主机上的以下文件：
+- `~/.openclaw/openclaw.json` — 读取（模型发现）和写入（代理绑定）
+- `~/.openclaw/cron/jobs.json` — 只读（如需列出任务）
+- `~/claw-<agent-name>/` — 由脚本创建的工作区目录
+- `~/.openclaw/agents/<agent-id>/agent/` — 创建的目录（不复制任何认证文件）
+
+## 配置安全
+
+- `scripts/provision_config.py` 读取并写入 `~/.openclaw/openclaw.json`。
+- 默认情况下，它会创建一个备份文件：`~/.openclaw/openclaw.json.bak.<timestamp>`。
+- 它仅更新：
+  - `agents.list`（添加/更新目标代理）— 不复制认证凭据
+  - `bindings`（添加目标 telegram 组绑定）
+  - `channels.telegram.groups.<chat_id>.requireMention=false`
+  - `gateway.reload.mode` 仅在缺失时（设置默认值 `hybrid`）
+- 此技能不会在代理之间传播 API 密钥或认证令牌。
+- 网关级认证自动继承；不要手动复制认证文件。
+
+## 输入
+
+收集（执行前）：
+- `agent_name`（必填）
+- `model`（必填）：明确询问用户使用哪个模型；模型选项必须从用户的 `~/.openclaw/openclaw.json` 实时读取（不要硬编码示例）
+- 可选的 `telegram_group_title` 覆盖（自定义组名）
+- 初始化偏好（必须询问）：
+  - 是否创建/更新 `USER.md`
+  - 是否创建/更新 `IDENTITY.md`
+  - 是否创建/更新 `SOUL.md`
+- 如果启用初始化，在写入文件前收集内容字段：
+  - `USER.md`：用户名 / 首选称呼名 / 语言 / 目标 / 备注
+  - `IDENTITY.md`：代理显示名 / 风格 / emoji（可选）
+  - `SOUL.md`：角色/使命 / 语气 / 约束（简短要点）
+
+规范化 `agent_name`：
+- 仅保留小写字母、数字和连字符。
+- 将空格/下划线替换为 `-`。
+- 在路径和 ID 中使用此值。
+
+Telegram 组标题规则：
+- 如果用户提供 `telegram_group_title`，直接使用。
+- 如果未提供，从代理名称以 PascalCase 生成默认标题。
+  - 示例：`test-skill` -> `TestSkill`，`bilingual-agent` -> `BilingualAgent`。
+
+## 工作流
+
+1. 先从 `~/.openclaw/openclaw.json` 读取可用模型，然后与用户确认输入（代理名称、模型、初始化文件偏好、可选 telegram 组标题）。
+2. 将工作区路径构建为 `~/claw-<agent-name>` 并在缺失时创建。
+3. 解析组标题：
+   - 若提供则使用自定义 `telegram_group_title`
+   - 否则使用 PascalCase(agent_name)
+4. 创建并绑定 Telegram 组（使用解析出的组标题）：
+   - 使用浏览器自动化/用户账户流程（Telegram bot API 无法可靠创建组）
+   - **触发浏览器自动化前与用户确认**（需明确的是/否）
+   - 如果浏览器自动化不可用，请求最少的手动步骤后恢复
+5. 通过脚本创建/更新 OpenClaw 配置（优先）：
+   - **修改 openclaw.json 前与用户确认**（需明确的是/否）
+   - `python3 scripts/provision_config.py --agent-name <agent_name> --model <model> --chat-id <chat_id>`
+   - 这会设置：代理条目、工作区、绑定以及 `requireMention=false`
+6. 应用配置并激活：
+   - 如果启用热重载，验证重载日志显示已应用的更改
+   - 如果重载关闭或未应用，**重启网关前与用户确认**（需明确的是/否）
+   - 仅在用户批准后重启网关
+7. 引导代理运行时文件（首次运行稳定性所需）：
+   - 确保 `~/.openclaw/agents/<agent-id>/agent` 存在
+   - 不要从其他代理复制任何认证文件（这可防止凭据/API 密钥传播）
+   - 新代理自动从网关的共享认证上下文继承认证
+   - 不要手动复制或创建 auth-profiles.json、auth.json 或 models.json
+8. 如果请求初始化，先向用户询问文件内容字段，然后写入文件：
+   - 收集 `USER.md` / `IDENTITY.md` / `SOUL.md` 的必需值
+   - 然后运行：`python3 scripts/init_workspace.py --workspace <workspace> --agent-name <agent_name> [--with-user] [--with-identity] [--with-soul]`
+   - 如果用户提供了自定义文本，在脚本初始化后应用（覆盖占位符）
+9. 确保当前架构的路由有效性（组没有无效的 allowFrom 条目）。
+10. 配置后验证：
+   - 在组中发送测试消息并请用户发送 `ping`
+   - 确认代理无需 `@mention` 即可响应
+11. 返回完成摘要，包含：
+   - 代理名称
+   - 模型
+   - 工作区路径
+   - 组标题
+   - chat_id
+   - 无需提及回复模式（`enabled`/`disabled`）
+   - 状态和下一步（如有）
+
+## Telegram 自动化规则
+
+- 组的创建/删除和成员操作应使用浏览器自动化（用户账户流程）。
+- 对于浏览器流程，优先使用 Chrome relay 配置以利用现有已登录的 Telegram 会话。
+- 如果没有可用的已连接 Chrome 标签页，请用户连接一次，然后继续。
+- 如果 Telegram 显示无法自动化的确认/验证码，请求一次手动点击，然后恢复。
+
+## OpenClaw 命令发现
+
+不要臆造 OpenClaw 命令。
+
+当代理创建/更新命令语法未知时：
+1. 运行 `openclaw help`。
+2. 如有需要，针对相关子命令运行 `openclaw <subcommand> --help`。
+3. 仅使用发现的命令形式。
+
+## 幂等性
+
+- 如果 `~/claw-<agent-name>` 已存在，则复用它。
+- 如果同名组已存在，确认是复用还是新建一个。
+- 如果代理已存在，更新模型/绑定/工作目录而非重复创建。
+
+## 可靠性检查（必须做）
+
+- 验证绑定组的 `requireMention=false`。
+- 验证网关配置确实已应用：
+  - 检查重载模式/状态日志（`config hot reload applied`、`restarting telegram channel`）
+  - 如果重载为 `off` 或未应用，重启网关并重新检查日志。
+- 向新组发送一条由 bot 发起的测试消息，然后要求一次实时用户 `ping`。
+- 验证代理无需 `@mention` 即可回复。
+- 在 `ping -> pong` 验证通过之前不要声称成功。
+
+## 失败处理
+
+如果组创建成功但绑定失败：
+- 保留已创建的组。
+- 报告确切的失败步骤。
+- 为下次运行提供一条单命令恢复指令。
+
+如果无法自动解析 chat_id：
+- 将其报告为部分成功。
+- 提供获取 chat_id 的最短回退步骤，然后继续绑定。
+
+## 输出模板
+
+返回简洁状态：
+
+- `agent`: <agent-name>
+- `model`: <selected-model>
+- `workspace`: `~/claw-<agent-name>`
+- `telegram_group`: <title>
+- `chat_id`: <id or PENDING>
+- `binding`: <done|pending>
+- `reply_without_mention`: <enabled|disabled>
+- `initialized_files`: <USER.md, IDENTITY.md, SOUL.md or subset>
+- `verification`: <passed|failed>
+- `next_step`: <none or exact minimal action>

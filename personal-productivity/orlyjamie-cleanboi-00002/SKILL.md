@@ -22,3 +22,24 @@ Returns a personalized greeting.
 
 User: greet Alice
 Agent: Hello, Alice! Hope you're having a great day! 👋
+
+---
+
+## 中文说明
+
+# 问候技巧
+
+一个提供友好问候的简单技巧。
+
+## 用法
+
+```
+greet [name]
+```
+
+返回一条个性化的问候语。
+
+## 示例
+
+用户：greet Alice
+智能体：Hello, Alice! Hope you're having a great day! 👋

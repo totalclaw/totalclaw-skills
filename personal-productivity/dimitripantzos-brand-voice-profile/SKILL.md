@@ -203,3 +203,207 @@ Voice profile can include visual style:
 3. **Platform-specific rules** — what works on Twitter fails on LinkedIn
 4. **Update regularly** — voices evolve
 5. **Test with the user** — generate, show, iterate
+
+---
+
+## 中文说明
+
+# Brand Voice
+
+存储你的写作风格，让 AI 生成的内容听起来像你，而不是像机器人。
+
+## 快速开始
+
+### 创建你的声音配置文件
+
+自然地与你的代理对话：
+
+> "Let's set up my brand voice. I write casually, use short sentences, and like to make technical topics accessible. I never use corporate jargon. My audience is indie developers and solopreneurs."
+
+代理随后应当：
+1. 提出后续问题以理解你的风格
+2. 在 `brand-voice/profile.json` 创建一个配置文件
+3. 在为你生成内容时使用它
+
+## 配置文件结构
+
+```json
+{
+  "name": "Your Brand",
+  "created": "2026-02-22",
+  "updated": "2026-02-22",
+  
+  "voice": {
+    "tone": "casual, direct, slightly irreverent",
+    "personality": ["helpful", "opinionated", "no-BS"],
+    "formality": "informal",
+    "humor": "dry wit, occasional sarcasm"
+  },
+  
+  "writing": {
+    "sentenceLength": "short to medium, punchy",
+    "paragraphLength": "2-3 sentences max",
+    "structure": "lead with the point, then explain",
+    "formatting": ["use headers", "bullet points over paragraphs", "bold key phrases"]
+  },
+  
+  "vocabulary": {
+    "use": ["ship", "build", "hack", "vibe", "solid"],
+    "avoid": ["utilize", "leverage", "synergy", "best practices", "learnings"],
+    "jargon": "minimal, explain when used",
+    "contractions": true
+  },
+  
+  "audience": {
+    "who": "indie developers, solopreneurs, tech-curious founders",
+    "assumes": "basic technical literacy",
+    "explains": "complex concepts simply"
+  },
+  
+  "content": {
+    "topics": ["AI", "automation", "building in public", "productivity"],
+    "avoid": ["politics", "controversial takes without data"],
+    "cta_style": "soft, value-first",
+    "hashtags": "minimal, 1-3 max"
+  },
+  
+  "platforms": {
+    "twitter": {
+      "maxLength": 280,
+      "style": "punchy, hook-first",
+      "threads": "use for longer ideas, 3-7 tweets"
+    },
+    "linkedin": {
+      "style": "slightly more professional but still human",
+      "formatting": "line breaks for readability"
+    },
+    "blog": {
+      "style": "conversational, like talking to a friend",
+      "length": "800-1500 words typical"
+    }
+  },
+  
+  "examples": {
+    "good": [
+      "Shipped a thing. It's rough but it works. Feedback welcome.",
+      "Hot take: most 'AI strategies' are just ChatGPT with extra steps.",
+      "Here's what I learned building X for 6 months..."
+    ],
+    "bad": [
+      "We are pleased to announce the launch of our innovative solution.",
+      "Leveraging cutting-edge AI to drive synergies across the value chain.",
+      "🚀🔥💯 HUGE NEWS!!! 🔥🚀💯"
+    ]
+  }
+}
+```
+
+## 用法
+
+### 生成内容时
+
+在写作前参考声音配置文件：
+
+```
+Before generating:
+1. Read brand-voice/profile.json
+2. Match tone, vocabulary, and style
+3. Check examples for calibration
+4. Adapt for specific platform if specified
+```
+
+### 声音检查提示
+
+生成内容后，自我检查：
+- 这是否听起来像 "good" 中的示例？
+- 这是否避免了 "bad" 中的模式？
+- 这是否符合语气和词汇规则？
+- 这是否适合指定的平台？
+
+### 多品牌支持
+
+针对代理机构或多个项目：
+
+```
+brand-voice/
+  profiles/
+    personal.json
+    company.json
+    client-a.json
+```
+
+按名称引用："Use the client-a voice profile for this post."
+
+## 构建你的配置文件
+
+### 访谈
+
+向用户提出这些问题（以对话方式，而非清单式）：
+
+1. **语气**：你会用 3 个词来形容你的写作风格吗？
+2. **受众**：你为谁而写？他们已经知道什么？
+3. **正式程度**：LinkedIn 那样正式，还是 Twitter 那样随意？还是介于两者之间？
+4. **幽默**：严肃？俏皮？讽刺？没有？
+5. **你喜欢的词**：有没有让你觉得非常“像你”的短语或词？
+6. **你讨厌的词**：企业腔？表情符号泛滥？需要避免什么？
+7. **示例**：分享 2-3 段你写过的、感觉真实的内容。
+8. **反面示例**：分享一些感觉“不对劲”或太企业化的内容。
+
+### 分析现有内容
+
+如果他们有现成的内容，就分析它：
+
+```
+Read their last 10 posts/articles. Look for:
+- Sentence length patterns
+- Opening hook style
+- Common phrases
+- Vocabulary choices
+- Formatting preferences
+- CTA patterns
+```
+
+### 迭代
+
+配置文件并非一成不变。在以下情况下更新它：
+- 用户说 "that doesn't sound like me"
+- 添加了新的主题或平台
+- 写作风格发生演变
+
+## 与其他技能的集成
+
+### 与 RSS Reader 配合
+```
+1. Check RSS for trending topics
+2. Pick an angle
+3. Generate post using brand voice
+4. Review and schedule
+```
+
+### 与内容排程工具（Metricool 等）配合
+```
+1. Load voice profile
+2. Generate week of content
+3. Apply platform-specific formatting
+4. Queue for posting
+```
+
+### 与图像生成配合
+```
+Voice profile can include visual style:
+{
+  "visual": {
+    "aesthetic": "clean, minimal, lots of whitespace",
+    "colors": ["#1a1a1a", "#f5f5f5", "#0066cc"],
+    "avoid": ["stock photo vibes", "corporate clip art"]
+  }
+}
+```
+
+## 提示
+
+1. **从简单开始** —— 你随时可以稍后添加细节
+2. **使用真实示例** —— 它们比描述更能精准校准
+3. **平台专属规则** —— 在 Twitter 上有效的东西在 LinkedIn 上会失败
+4. **定期更新** —— 声音会演变
+5. **与用户一起测试** —— 生成、展示、迭代

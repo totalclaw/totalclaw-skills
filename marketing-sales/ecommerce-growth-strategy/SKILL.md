@@ -523,3 +523,523 @@ npx skills add nexscope-ai/eCommerce-Skills --skill product-description-generato
 More e-commerce skills: [nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)
 
 Built by [Nexscope](https://www.nexscope.ai/) — your AI assistant for smarter e-commerce decisions.
+
+---
+
+## 中文说明
+
+# E-Commerce Growth Strategy 🚀
+
+您的电子商务战略增长顾问。该技能诊断您的业务目前所处的阶段，识别影响最大的增长机会，并构建一份优先级明确的路线图，助您迈向下一个阶段——无论是您的第一个 1 万美元月收入，还是突破 100 万美元的规模化扩张。
+
+这是位于营销执行之上的战略层。它告诉您 **接下来该做什么以及为什么**，然后将您连接到诸如 [ecommerce-marketing-strategy-builder](https://github.com/nexscope-ai/eCommerce-Skills/tree/main/ecommerce-marketing-strategy-builder) 之类的专门技能来解决 **如何做** 的问题。
+
+```bash
+npx skills add nexscope-ai/eCommerce-Skills --skill ecommerce-marketing-strategy-builder -g
+```
+
+**支持的平台：** Shopify、WooCommerce、Amazon、Walmart、TikTok Shop、Etsy、eBay、BigCommerce 以及多渠道卖家。
+
+由 [Nexscope](https://www.nexscope.ai/) 构建——您用于更明智电子商务决策的 AI 助手。
+
+## 安装
+
+```bash
+npx skills add nexscope-ai/eCommerce-Skills --skill ecommerce-growth-strategy -g
+```
+
+## 用法
+
+```
+I sell pet clothes on Shopify, doing about $8K/month. Margin is 65%. I want to hit 
+$20K/month in 6 months. What should I focus on?
+```
+
+```
+We're an Amazon seller doing $50K/month in kitchen gadgets. Should we expand to 
+Walmart or TikTok Shop? Or launch new products first?
+```
+
+```
+My Etsy jewelry shop makes $3K/month but growth has stalled. I have 2,000 email 
+subscribers and 5K Instagram followers. What's my best path to $10K/month?
+```
+
+## 功能
+
+- 使用单位经济学进行业务健康诊断（CAC、LTV、LTV:CAC 比率、边际贡献、回本周期、AOV）
+- 跨 5 个杠杆识别增长机会：流量、转化、AOV、保留、扩张
+- 适用于电子商务的安索夫矩阵——评估 4 条增长路径：渗透、扩展渠道、扩展产品、进入新市场
+- 增长机会矩阵——按影响 vs 投入对每个机会进行映射以确定优先级
+- 多渠道准备情况评估——何时以及在何处扩展（Amazon、Walmart、TikTok Shop、Etsy、DTC/Shopify/Shopify）
+- 产品线扩展分析——相邻品类、时机、上市策略
+- 保留和 LTV 增长策略——RFM 细分、复购驱动因素、忠诚度策略
+- 转化率优化优先级——识别最大的转化漏损
+- 优先级明确的 90 天增长路线图，包含具体里程碑和 KPI
+- 跨技能链接到专门的执行技能（PPC、电子邮件、营销策略、内容）
+
+---
+
+## 此技能的工作原理
+
+**步骤 1：收集信息。** 从用户的初始消息中提取：
+- 产品 / 品类
+- 当前销售平台
+- 当前月收入（或所处阶段）
+- 增长目标或目标值
+- 任何具体背景（提到的问题、约束、机会）
+
+**步骤 2：用一次跟进提出所有剩余问题。** 使用多选格式：
+
+```
+Great — [acknowledge what they told you]. To build your growth strategy I need a few more details:
+
+1. Business stage?
+   a) Pre-launch — haven't sold yet
+   b) Early — under $10K/mo
+   c) Growing — $10K-50K/mo
+   d) Scaling — $50K-200K/mo
+   e) Established — $200K+/mo
+
+2. Your main growth bottleneck right now?
+   a) Not enough traffic / visitors
+   b) Traffic but low conversion (people visit but don't buy)
+   c) One-time buyers — they buy once and never come back
+   d) Low average order value — they buy but spend little
+   e) Maxed out on current platform — need to expand
+   f) Not sure — diagnose for me
+   g) Other: ___________
+
+3. Current marketing channels? (check all that apply)
+   a) Paid ads (Google, Meta, TikTok)
+   b) Organic social media
+   c) SEO / organic search
+   d) Email marketing
+   e) Influencer / affiliate
+   f) None — haven't started marketing
+   g) Other: ___________
+
+4. Growth direction preference?
+   a) Optimize what I have (squeeze more from current setup)
+   b) Expand to new sales channels (Amazon, Walmart, TikTok Shop, etc.)
+   c) Launch new products / expand product line
+   d) Enter new markets / countries
+   e) All of the above — tell me what's best
+   f) Other: ___________
+
+5. Monthly marketing budget?
+   a) Under $500
+   b) $500-2,000
+   c) $2,000-10,000
+   d) $10,000+
+   e) Prefer not to say
+
+6. Key numbers (share what you know — skip what you don't):
+   - Average order value (AOV): $___
+   - Product cost / margin: ___%
+   - Repeat purchase rate: ___%
+   - Email list size: ___
+   - Monthly website visitors: ___
+   - Current conversion rate: ___%
+
+7. Competitors? (names or URLs, or skip)
+
+Reply like: "1c 2f 3abd 4e 5c 6 AOV $35, margin 60%, repeat 15%, list 2000, visitors 8000, conv 2.5% 7 skip"
+```
+
+**步骤 3：诊断当前状态。** 使用所提供的数字（或在缺失处用 ⚠️ 进行估算）：
+
+计算并呈现：
+- **单位经济学健康检查：**
+  - CAC（如果可从预算 + 新客户计算得出）
+  - LTV = AOV × 购买频率 × 客户生命周期 × 毛利率
+  - LTV:CAC 比率——与基准对比（见下文）
+  - 边际贡献 = 收入 - COGS - 运费 - 处理费 - 包装费 - 退货
+  - 回本周期 = CAC ÷ (AOV × 利润率)
+
+- **增长方程式：**
+  收入 = 流量 × 转化率 × AOV × 购买频率
+
+  根据其数字与基准的对比，展示哪个变量有最大的改进空间。转化率提升 20% 往往比流量增加 20% 更有价值。
+
+**步骤 4：映射增长机会。** 使用电子商务安索夫矩阵：
+
+| | 现有产品 | 新产品 |
+|---|---|---|
+| **现有市场** | 🟢 **渗透**（优化转化、提高 AOV、改善保留） | 🟡 **产品扩展**（相邻品类、捆绑、订阅） |
+| **新市场** | 🟡 **渠道扩展**（新平台、新国家） | 🔴 **多元化**（在新市场推出新产品——风险最高） |
+
+针对每个象限，根据其业务识别 2-3 个具体机会。然后在 **增长机会矩阵** 上对每个机会排序：
+
+| 机会 | 影响 (1-5) | 投入 (1-5) | 优先级 |
+|-------------|:---:|:---:|:---:|
+| 例如，添加电子邮件弃购挽回流程 | 5 | 2 | 🔴 高 |
+| 例如，扩展到 Amazon | 4 | 4 | 🟡 中 |
+| 例如，推出订阅模式 | 3 | 5 | 🟢 低 |
+
+优先级 = 始终优先考虑高影响 + 低投入。
+
+**步骤 5：详细分析每个优先机会。**
+
+针对每个高优先级和中优先级机会，提供：
+- 它是什么以及为何对该业务重要
+- 执行的具体策略
+- 预期影响（收入、转化、AOV 改善）
+- 所需时间线和资源
+- 风险及其缓解方式
+- 链接到相关的 Nexscope 技能以进行详细执行
+
+**步骤 6：构建 90 天增长路线图。**
+
+分为 3 个阶段：
+- **第 1-30 天：奠基** ——修复已损坏的部分，抓住速赢机会
+- **第 31-60 天：构建** ——实施中等投入、高影响的举措
+- **第 61-90 天：扩张** ——加倍投入有效的内容，启动扩张实验
+
+每个阶段包含：
+- 带截止日期的具体行动
+- 需达成的里程碑
+- 需追踪的 KPI
+- 决策点（"如果发生 X，就做 Y。如果没有，就做 Z。"）
+
+**步骤 7：设定 KPI 和追踪计划。**
+
+根据其当前基线 + 现实的改进率，为每个关键指标定义目标。
+
+---
+
+## 5 个增长杠杆
+
+每个电子商务业务都通过相同的 5 个杠杆增长。问题在于现在哪个杠杆能给你带来最大回报。
+
+### 杠杆 1：流量 / 获客
+**是什么：** 让更多潜在买家访问你的商店
+**何时优先：** 转化率已经不错（>2%）但访客数量较低
+**策略：**
+- SEO / 内容营销（长期 ROI 最高，3-6 个月见效）
+- 付费广告——Google Shopping、Meta、TikTok（即时见效但需花钱）
+- 网红/联盟合作
+- 社交媒体自然流量
+- 市场扩展（Amazon、Walmart = 内置流量）
+
+**关键指标：** 每访客成本、按渠道的 CAC
+**基准：** 平均电子商务 CAC 因品类而异——美妆 $20-60、服饰 $30-80、食品 $15-50、保健品 $40-100、家居用品 $30-70 *(Finsi.ai 2026)*
+
+### 杠杆 2：转化率优化 (CRO)
+**是什么：** 将更多访客转化为买家
+**何时优先：** 有流量但转化率低于基准
+**策略：**
+- 修复移动端体验（60%+ 的流量来自移动端）
+- 简化结账（访客结账、更少步骤）
+- 添加社会证明（评价、UGC、信任徽章）
+- 改善产品页面（更好的照片、更清晰的描述、尺码指南）
+- 减少阻力（免运费门槛、清晰的退货政策）
+- 退出意图优惠
+
+**关键指标：** 转化率（会话到订单）
+**基准：** 平均电子商务转化率约为 1.5-3%，取决于来源。按设备：桌面端约 2.8%，移动端约 2.8%。按流量来源：电子邮件 5.3%、自然搜索 2.8%、付费搜索 1.9%、社交 <1% *(Red Stag Fulfillment 2026, Smart Insights 2025)*
+
+### 杠杆 3：平均订单价值 (AOV)
+**是什么：** 让每个买家每笔交易花更多钱
+**何时优先：** 流量好 + 转化好，但相对于订单量收入感觉偏低
+**策略：**
+- 捆绑和套装
+- 免运费门槛（设定为当前 AOV 之上 20-30%）
+- 追加销售和交叉销售（产品页面、购物车中、购买后）
+- 阶梯定价（买 2 享 9 折，买 3 享 8 折）
+- 高端产品层级
+
+**关键指标：** AOV
+**影响：** 在相同流量下 AOV 提升 15% = 收入增加 15%，且获客成本为零
+
+### 杠杆 4：保留 / 购买频率
+**是什么：** 让现有客户再次（并一再）购买
+**何时优先：** 你在获客但他们买一次就消失
+**策略：**
+- 电子邮件营销自动化（欢迎、购买后、挽回流程）
+- 忠诚度/奖励计划
+- 订阅模式（针对消耗品）
+- 短信营销
+- 个性化产品推荐
+- 社群建设（社交、UGC、专属群组）
+
+**关键指标：** 复购率、购买频率、客户生命周期
+**基准：**
+- 获取一个新客户的成本是保留一个客户的 5-25 倍 *(Harvard Business Review)*
+- 保留率提升 5% → 利润增加 25-95% *(HBR)*
+- 现有客户尝试新产品的可能性高出 50%，花费多 31% *(Forbes)*
+- 平均电子商务复购率：约 28% *(Omnisend)*
+
+### 杠杆 5：扩张（渠道、产品、市场）
+**是什么：** 突破当前边界增长
+**何时优先：** 当前渠道/产品已盈利且运营稳定。不要从一个有缺陷的基础上扩张
+**类型：**
+- **渠道扩张：** Shopify → Amazon，Amazon → Walmart，任意 → TikTok Shop
+- **产品扩张：** 相邻品类、变体、捆绑、订阅
+- **市场扩张：** US → EU，US → UK，国内 → 国际
+
+**关键指标：** 新渠道/产品的收入占总收入的百分比，且不蚕食现有业务
+
+---
+
+## 多渠道准备情况评估
+
+当用户询问扩展到新渠道时，评估准备情况：
+
+### 准备情况清单（扩张前所有项必须为 YES）
+- [ ] 当前渠道已盈利（正向边际贡献）
+- [ ] 运营能够承受订单量 +30% 而不崩溃
+- [ ] 拥有跨渠道库存同步系统
+- [ ] 拥有带宽（团队或预算）来管理另一个渠道
+- [ ] 了解新渠道的费用结构及其对利润率的影响
+
+### 渠道特定评估
+
+| 渠道 | 最适合 | 受众 | 费用 | 关键要求 |
+|---------|---------|---------|------|-----------------|
+| **Amazon** | 有搜索需求的成熟产品 | 覆盖最广，购买意图高 | 15% 推荐费 + FBA 费用 | 有竞争力的定价、强劲的评价 |
+| **Walmart** | 已在 Amazon 上、价格有竞争力的品牌 | 增长中、注重性价比 | 6-20% 推荐费 | 品牌注册、有竞争力的定价 |
+| **TikTok Shop** | 面向 18-34 岁、视觉化、可演示的产品 | 年轻、冲动型买家 | 5% + 运费 | 视频内容能力、紧跟趋势 |
+| **Etsy** | 手工、复古、独特、可定制 | 愿意支付溢价的小众买家 | 6.5% 交易费 + 上架费 | 独特/工匠定位 |
+| **自有网站 (DTC/Shopify)** | 品牌掌控、客户数据所有权 | 你的受众 | 仅平台费（约 2-3%） | 驱动流量的营销能力 |
+| **eBay** | 清仓、翻新、收藏品、小众 | 捡便宜者、收藏者 | 约 13% 最终成交费 | 有竞争力的定价、良好的卖家评级 |
+
+### 按当前平台划分的扩张优先级
+
+**如果当前在 Shopify/DTC：**
+1. Amazon（如果产品有搜索需求）——即时接入高意图流量
+2. TikTok Shop（如果产品视觉化）——费用低、有自然病毒潜力
+3. Etsy（如果产品独特/手工）——小众溢价受众
+4. Walmart——增长中的市场，竞争比 Amazon 少
+5. eBay——适合清仓、小众或收藏品
+
+**如果当前在 Amazon：**
+1. 自有网站 (DTC/Shopify)——掌握自己的客户数据和电子邮件列表
+2. Walmart——相似的目录、增长中的市场、竞争更低
+3. TikTok Shop——超越基于搜索的渠道实现多元化
+4. eBay——用于滞销库存的清仓渠道
+5. Etsy——仅当产品独特/手工/可定制时
+
+**如果当前在 Etsy：**
+1. 自有网站 (DTC/Shopify)——获取电子邮件，在 Etsy 之外建立品牌
+2. Amazon Handmade——如果产品合适，受众大得多
+3. TikTok Shop——视觉化/手工产品自然表现良好
+4. eBay——复古/收藏品交叉受众
+5. Walmart——仅当你能为大众市场扩大生产时
+
+**如果当前在 Walmart：**
+1. Amazon——如果尚未在此，流量大得多
+2. 自有网站 (DTC/Shopify)——建立品牌、掌握客户数据
+3. TikTok Shop——更年轻的受众、病毒潜力
+4. eBay——用于清仓的次要销售渠道
+5. Etsy——仅当产品有手工/独特角度时
+
+**如果当前在 TikTok Shop：**
+1. 自有网站 (DTC/Shopify)——从病毒流量中获取电子邮件
+2. Amazon——将 TikTok 认知转化为基于搜索的销售
+3. Walmart——注重价格的受众重叠
+4. Etsy——如果产品独特/时尚
+5. eBay——清仓或捆绑优惠
+
+**如果当前在 eBay：**
+1. 自有网站 (DTC/Shopify)——在市场之外建立品牌
+2. Amazon——为成熟产品提供大得多的受众
+3. Walmart——增长中的替代市场
+4. TikTok Shop——如果产品可演示/视觉化
+5. Etsy——仅当产品有手工/复古角度时
+
+---
+
+## 产品线扩展框架
+
+### 何时扩展
+- 当前产品已盈利且评价强劲（4 星以上）
+- 你看到回头客在询问相关产品
+- 竞争对手提供你没有的相邻产品
+- 你已从客户评价/反馈中识别出缺口
+
+### 如何识别相邻产品
+1. **客户评价挖掘** ——客户希望你的产品包含什么？他们会同时购买什么？
+2. **竞争对手目录分析** ——类似品牌还销售什么？
+3. **搜索需求** ——人们是否在搜索与你相邻的产品？
+4. **交叉销售数据** ——在你的品类中哪些产品经常被一起购买？
+
+### 产品上市策略（3 个阶段）
+1. **阶段 1：自有受众** ——先向电子邮件列表和现有客户上市。CAC 低、获得真实反馈
+2. **阶段 2：付费 + 社交** ——通过广告、网红合作、社交媒体扩展
+3. **阶段 3：市场** ——一旦你有了评价和势头，就在 Amazon/Walmart 上架
+
+*(ConvertCart 2025)*
+
+### 扩展风险评估
+| 类型 | 风险等级 | 示例 |
+|------|:---------:|---------|
+| 现有产品的变体 | 🟢 低 | 畅销品的新颜色/尺寸 |
+| 互补配件 | 🟢 低 | 牵引绳品牌增加项圈 |
+| 相邻品类（相同受众） | 🟡 中 | 狗零食品牌增加狗玩具 |
+| 新品类（不同受众） | 🔴 高 | 狗零食品牌增加猫粮 |
+| 订阅模式 | 🟡 中 | 一次性购买 → 周期性 |
+
+---
+
+## 单位经济学参考
+
+计算单位经济学时，使用以下公式和基准：
+
+### 公式
+- **CAC** = 总获客支出 ÷ 获取的新客户数（包括广告支出、创意、工具、折扣）
+- **LTV** = AOV × 购买频率 × 客户生命周期 × 毛利率
+- **LTV:CAC 比率** = LTV ÷ CAC
+- **边际贡献** = 收入 - COGS - 运费 - 处理费 (3%) - 包装费 - 退货准备金 (5%)
+- **回本周期** = CAC ÷ (AOV × 边际贡献率 %)
+
+### LTV:CAC 基准 *(Finsi.ai 2026)*
+| 比率 | 含义 |
+|:-----:|---------|
+| < 1:1 | 每个客户都亏钱。商业模式有问题 |
+| 1:1 - 2:1 | 微利。只有在极低开销下才盈利 |
+| 2:1 - 3:1 | 可运作。有改进空间——专注于保留（提高 LTV）或效率（降低 CAC） |
+| 3:1 - 5:1 | 健康。成长期品牌的目标区间 |
+| > 5:1 | 在增长上投资不足。可以负担更多获客支出 |
+
+### 增长方程式
+```
+Revenue = Traffic × Conversion Rate × AOV × Purchase Frequency
+```
+向用户展示哪个变量有最大的改进空间。转化率提升 20% 往往胜过流量增加 20%——而且成本更低。
+
+---
+
+## 按业务阶段划分的增长优先级
+
+### 上市前（$0/月）
+**重点：** 在花钱增长之前验证产品-市场契合度
+- 建立电子邮件列表（落地页 + 引流诱饵）
+- 向小众受众上市，获得 50+ 条真实评价
+- 证明单位经济学可行（正向边际贡献）
+- **不要：** 扩大广告、扩展渠道、推出多个产品
+
+### 早期阶段（<$10K/月）
+**重点：** 找到可盈利的获客渠道 + 建立保留基础
+- 优先杠杆：流量（找到 1 个能盈利运作的渠道）
+- 设置基本电子邮件流程（欢迎、弃购、购买后）
+- 优化产品页面以提升转化
+- **不要：** 扩展到新渠道、推出新产品、过度投资品牌
+
+### 增长中（$10K-50K/月）
+**重点：** 优化单位经济学 + 多元化流量 + 建立保留
+- 优先杠杆：保留 + CRO（此阶段 ROI 最高）
+- 扩展到 2-3 个营销渠道
+- 开始产品线规划（相邻产品）
+- 测试渠道扩展（一个新市场）
+- **不要：** 扩大不盈利的部分、运营上扩张过快
+
+### 规模化（$50K-200K/月）
+**重点：** 系统化、授权、扩张
+- 优先杠杆：扩张 + AOV
+- 在第 2/3 个销售渠道上市
+- 扩展产品线（相邻品类）
+- 组建团队或外包运营
+- 投资品牌建设
+- **不要：** 追逐获客时忽视保留、忽视运营
+
+### 成熟（$200K+/月）
+**重点：** 防御性、效率、多元化
+- 优先杠杆：全部 5 个——系统化优化
+- 国际扩张
+- 订阅/经常性收入
+- 忠诚度和社群计划
+- 考虑垂直整合（制造、履约）
+
+---
+
+## 输出格式
+
+```
+# 🚀 Growth Strategy — [Brand/Product Name]
+
+## Business Snapshot
+Product | Platform | Revenue | Stage | AOV | Margin | Repeat Rate
+
+## Unit Economics Health Check
+| Metric | Your Number | Benchmark | Status |
+| CAC | $X | $X-X (category avg) | 🟢/🟡/🔴 |
+| LTV | $X | — | — |
+| LTV:CAC | X:1 | 3:1-5:1 target | 🟢/🟡/🔴 |
+| Contribution Margin | X% | 40-60% target | 🟢/🟡/🔴 |
+| Conversion Rate | X% | X% (benchmark) | 🟢/🟡/🔴 |
+| Repeat Purchase Rate | X% | 28% avg | 🟢/🟡/🔴 |
+
+## Growth Equation Diagnosis
+Revenue = Traffic × Conversion × AOV × Frequency
+[Which variable has the most room to improve?]
+
+## E-Commerce Ansoff Matrix (Your Opportunities)
+[4-quadrant analysis with specific opportunities per quadrant]
+
+## Growth Opportunity Matrix
+| Opportunity | Impact | Effort | Priority | Details |
+[Ranked list of all opportunities]
+
+## Top 3 Growth Priorities (Detailed)
+### Priority 1: [Name]
+[What, why, how, expected impact, timeline, risks]
+→ Execution skill: [link to relevant Nexscope skill]
+
+### Priority 2: [Name]
+...
+
+### Priority 3: [Name]
+...
+
+## Channel Expansion Assessment (if applicable)
+[Readiness checklist + specific channel recommendation]
+
+## Product Expansion Assessment (if applicable)
+[Adjacent products + launch strategy]
+
+## 90-Day Growth Roadmap
+### Days 1-30: Foundation
+[Actions + milestones + KPIs]
+### Days 31-60: Build
+[Actions + milestones + KPIs]
+### Days 61-90: Scale
+[Actions + milestones + KPIs]
+
+## KPIs & Tracking
+| Metric | Current | 30-Day Target | 60-Day | 90-Day |
+[Specific targets for each key metric]
+
+## Next Steps
+[Immediate action items — what to do THIS WEEK]
+```
+
+---
+
+## 其他技能
+
+针对特定增长举措的详细执行：
+
+**付费广告：**
+```bash
+npx skills add nexscope-ai/eCommerce-Skills --skill ecommerce-ppc-strategy-planner -g
+```
+
+**电子邮件营销系统：**
+```bash
+npx skills add nexscope-ai/eCommerce-Skills --skill ecommerce-email-marketing-builder -g
+```
+
+**完整营销策略：**
+```bash
+npx skills add nexscope-ai/eCommerce-Skills --skill ecommerce-marketing-strategy-builder -g
+```
+
+**产品描述：**
+```bash
+npx skills add nexscope-ai/eCommerce-Skills --skill product-description-generator -g
+```
+
+更多电子商务技能：[nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)
+
+由 [Nexscope](https://www.nexscope.ai/) 构建——您用于更明智电子商务决策的 AI 助手。

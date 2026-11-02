@@ -42,3 +42,46 @@ The output begins with a Root-Cause Diagnosis section that identifies the three 
 - Cannot access your actual analytics or cart data in real time; analysis is based on the information you provide plus established ecommerce benchmarks for your product category
 - Recovery copy is template-ready but may need adjustment to match your exact brand voice and comply with SMS marketing regulations in your jurisdiction
 - Does not directly integrate with or configure your email service provider or marketing automation tool — output is designed to be implemented manually or pasted into your existing workflows
+
+---
+
+## 中文说明
+
+# 购物车放弃分析器（Cart Abandonment Analyzer）
+
+购物车放弃是任何电商漏斗中最昂贵的泄漏之一——平均放弃率徘徊在 70% 左右，意味着每十位将商品加入购物车的购物者中有七位未完成购买就离开。此技能针对你的具体商店和产品组合诊断购物车放弃的可能原因，然后跨电子邮件、短信和推送通知渠道构建量身定制的多点触控恢复序列，系统性地赢回流失的收入。
+
+## 何时使用
+
+- 你的 Shopify、WooCommerce 或 BigCommerce 商店购物车放弃率超过 65%，你需要找出"他们还没准备好购买"之外的根本原因
+- 你想设计一套完整的弃购恢复流程，包含定时的电子邮件序列、短信跟进和推送通知，但不确定最佳时机、文案角度或激励升级方式
+- 你现有的购物车恢复邮件打开率低于 40% 或点击率低于 5%，你想要全新的文案、主题行和发送时间策略来提升表现
+- 营销经理需要一份可移交给邮件营销团队，或可载入 Klaviyo、Omnisend 或 Mailchimp 自动化工作流的成文购物车恢复方案
+
+## 此技能的作用
+
+此技能根据你的商店详情、产品类别、平均订单价值和当前放弃数据，对购物者为何离开进行结构化的根本原因分析。它会检查价格摩擦、运费意外、结账复杂度、信任缺口、支付方式限制以及移动端体验问题。基于诊断，它生成一套完整的多渠道恢复序列，为每个触点提供具体的消息文案、相对于放弃事件的推荐发送时机、电子邮件的主题行和预览文本、在字符限制内的短信消息模板以及推送通知文案。该序列包含一个激励升级阶梯，从提醒开始，逐步引入折扣或免运费优惠。
+
+## 所需输入
+
+- **商店平台和产品类别**（必填）：你在哪个平台销售以及你销售什么类型的产品。示例："Shopify 商店，销售高端护肤产品，AOV 约 $65。"
+- **当前放弃率**（必填）：你大致的购物车放弃率和任何已知模式。示例："72% 放弃率，在移动端激增，大多在运费计算步骤流失。"
+- **现有恢复举措**（必填）：你目前为恢复弃购所做的工作——邮件流程、再营销广告，或完全没有。示例："放弃后 24 小时发送一封通用提醒邮件，打开率 18%。"
+- **可用渠道**（选填）：你可用于恢复的渠道——电子邮件、短信、推送、WhatsApp、再营销。未指定时默认为电子邮件和短信。
+- **折扣预算**（选填）：你愿意在恢复序列中提供的最大折扣或激励。示例："最高 15% 折扣，或订单满 $50 免运费。"
+
+## 输出格式
+
+输出以"根本原因诊断"部分开始，识别针对该特定商店和产品类型的三到五个最可能的放弃驱动因素，并对每个给出推理。接着是"恢复序列蓝图"——一个基于时间线的计划，展示跨所有渠道的每个触点，并标明相对于购物车放弃事件的确切时机。对每个触点，输出提供渠道、发送时间、主题行或消息钩子、完整的消息正文文案、CTA 文字和落地页，以及所提供的任何激励。输出还包含一个"分段指南"，说明如何按购物车价值、产品类型和客户状态（新客户对比回头客）拆分恢复流程。最后，"绩效基准"部分为序列中每条消息设定切合实际的打开率、点击率和恢复率目标。
+
+## 适用范围
+
+- 面向对象：电商运营者、邮件营销人员、留存专家、Shopify 和 WooCommerce 店主
+- 平台语境：Shopify、WooCommerce、BigCommerce、Klaviyo、Omnisend、Mailchimp、Attentive，平台无关
+- 语言：英语
+
+## 局限性
+
+- 无法实时访问你的实际分析或购物车数据；分析基于你提供的信息以及针对你产品类别的成熟电商基准
+- 恢复文案已可直接套用为模板，但可能需要调整以契合你确切的品牌语气，并符合你所在司法辖区的短信营销法规
+- 不直接与你的邮件服务提供商或营销自动化工具集成或对其进行配置——输出旨在手动实施或粘贴到你现有的工作流中

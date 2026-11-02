@@ -67,3 +67,65 @@ python3 scripts/removebg_api.py --input ./input.jpg --output ./output.png
 
 - API usage may consume free credits / paid quota.
 - No absolute-path requirement for skill docs; use local paths in examples.
+
+---
+
+## 中文说明
+
+# removebg-api
+
+使用 remove.bg 实现高质量的背景移除。
+
+## API 密钥设置
+
+1. 在 `https://www.remove.bg/dashboard#api-key` 创建账号/登录
+2. 创建一个 API 密钥
+3. 在 OpenClaw 配置（`openclaw.json`）中配置 `REMOVE_BG_API_KEY`，使其在运行时环境中可用。
+
+## 重要事项
+
+- 技能元数据（`requires.env`）声明了 `REMOVE_BG_API_KEY` 为必需项。
+- 元数据**不会**自动加载 shell 环境变量文件。
+- 推荐方式：通过 OpenClaw 配置托管的环境提供密钥。
+
+## 用法（推荐：uv）
+
+在技能目录下运行：
+
+```bash
+uv run scripts/removebg_api.py --input /path/in.jpg --output /path/out.png
+```
+
+选项：
+
+- `--size auto|preview|full|4k`（默认：`auto`）
+- `--format png|jpg|zip`（默认：`png`）
+安全默认设置：
+
+- `--input` 必须是 *OpenClaw 工作区内* 的真实图像文件。
+- 允许的输入类型：`.png`、`.jpg`、`.jpeg`、`.webp`（扩展名 + 魔数字节校验）。
+- `--output` 必须位于工作区内的 `outputs/removebg-api/` 目录下。
+- 过大/滥用性的文件会被拒绝（大小 + 尺寸限制）。
+- 这可防止在正常技能边界之外进行任意文件读写。
+
+示例：
+
+```bash
+uv run scripts/removebg_api.py --input ./input.jpg --output ./output.png --size auto --format png
+```
+
+## 回退方案（不使用 uv）
+
+```bash
+python3 scripts/removebg_api.py --input ./input.jpg --output ./output.png
+```
+
+## 输出
+
+- 将结果文件写入 `--output`
+- 为聊天工作流打印 `MEDIA:` 行
+
+## 备注
+
+- API 使用可能会消耗免费额度 / 付费配额。
+- 技能文档无需绝对路径要求；示例中使用本地路径即可。

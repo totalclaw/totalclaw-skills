@@ -56,3 +56,59 @@ Produce deterministic priority scores for leads without mutating any state.
 1. Reject schema-invalid inputs.
 2. Return field-level reasons when scoring cannot be computed.
 3. Fail closed if required scoring features are missing.
+
+---
+
+## 中文说明
+
+# 情绪优先评分器（Sentiment Priority Scorer）
+
+在不修改任何状态的情况下，为潜在客户生成确定性优先级评分。
+
+## 快速触发条件
+
+- 按紧迫性和语气对潜在客户排序，用于回拨优先级。
+- 将潜在客户分类到 P1/P2/P3 队列。
+- 根据规范化的潜在客户记录评估后续优先级。
+
+## 推荐链
+
+`india-location-normalizer -> sentiment-priority-scorer -> summary-generator`
+
+## 执行工作流
+
+1. 接收来自 Supervisor 的、包含规范化潜在客户的输入。
+2. 使用 `references/sentiment-priority-input.schema.json` 校验输入。
+3. 对每个潜在客户进行评分：
+   - `sentiment_score`，范围 `[-1, 1]`
+   - `intent_score`，范围 `[0, 1]`
+   - `recency_score`，范围 `[0, 1]`
+   - 由潜在客户紧迫性映射的 `urgency_score`（`high=1.0`、`medium=0.6`、`low=0.3`）
+4. 使用 `record_type` 以避免对通用的批量库存过度优先：
+   - `buyer_requirement`：施加 +0.10 意图提升（刚性需求信号）
+   - `inventory_listing`：除非存在高行动线索，否则不提升
+5. 当房源文本中存在高行动线索时，提升 `intent_score`：
+   - `immediately`、`keys at office`、`one day notice`、`possession`、`inspection any time`
+6. 以 0-100 分计算 `priority_score`：
+   - `priority_score = 100 * (0.40*urgency_score + 0.30*intent_score + 0.20*recency_score + 0.10*sentiment_risk)`
+   - `sentiment_risk = max(0, -sentiment_score)`
+7. 分配存储桶：
+   - `P1`：`priority_score >= 75`
+   - `P2`：`priority_score >= 50 and < 75`
+   - `P3`：`< 50`
+8. 生成通俗易懂的 `evidence` 标记以解释评分，包括记录类型相关的证据。
+9. 使用 `references/sentiment-priority-output.schema.json` 校验输出。
+
+## 强制边界
+
+- 切勿写入 Google Sheets、数据库或文件。
+- 切勿发送消息或触发出站渠道。
+- 切勿创建提醒或执行操作。
+- 切勿绕过 Supervisor 的路由或审批。
+- 切勿替换上游的紧迫性；仅派生评分字段。
+
+## 错误处理
+
+1. 拒绝不符合 schema 的输入。
+2. 当无法计算评分时，返回字段级原因。
+3. 当缺少必需的评分特征时采取失败关闭（fail closed）策略。

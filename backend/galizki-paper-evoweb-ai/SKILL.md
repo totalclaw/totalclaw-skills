@@ -326,3 +326,329 @@ The filename is automatically generated from the article title:
 ---
 
 **Ready to generate publication-ready scientific articles!** 📄✨
+
+---
+
+## 中文说明
+
+# Paper.EvoWeb.ai 科学文章 PDF 生成器
+
+通过 AI 驱动的内容增强、引文和专业排版，生成 PDF 格式的科学文章。
+
+## 概述
+
+Paper.EvoWeb.ai 将草稿文本和产品信息转化为可发表的科学文章。系统通过研究丰富你的内容、添加恰当的引文、生成可视化图表，并导出专业排版的 PDF 文档。
+
+**非常适合：** 科学论文、产品研究文章、白皮书、技术文档
+
+**API 基础 URL：** `https://paper.evoweb.ai`
+
+## 认证
+
+在 https://hub.oto.dev/app/register?utm_source=claw&utm_medium=skill&utm_campaign=paper&utm_content=v1.0.0 获取你的 API 密钥
+
+**重要：** 注册后，用户必须确认邮箱。
+
+API 密钥将显示在 Dashboard 的 “API Key Settings” 区域。
+
+在所有请求中包含此请求头：
+```
+Access-Token: your-api-key-here
+```
+
+## 工作原理
+
+工作流很简单：
+
+1. **提交** - 发送文章参数，包括标题、产品信息和草稿文本
+2. **生成** - AI 通过研究、引文和排版丰富内容
+3. **下载** - 自动接收 PDF 文件
+
+典型生成时间：**2-5 分钟**
+
+## API 端点
+
+### 生成科学文章 PDF
+
+**POST** `/`
+
+根据提供的文本和产品信息生成 PDF 格式的科学文章。PDF 文件将作为二进制响应返回，并自动触发浏览器下载。
+
+**请求头：**
+```
+Access-Token: your-api-key-here
+Content-Type: application/x-www-form-urlencoded
+```
+
+**请求体（form-urlencoded）：**
+
+| 字段 | 类型 | 必填 | 默认值 | 说明 |
+|------|------|------|--------|------|
+| `article_title` | string | 是 | - | 将显示在 PDF 顶部的主标题（最多 200 字符） |
+| `article_subtitle` | string | 否 | - | 可选的副标题或作者/单位行（最多 300 字符） |
+| `product_name` | string | 是 | - | 可在全文中引用的目标产品名称（最多 120 字符） |
+| `product_url` | string (URL) | 否 | - | 官方产品页面链接（将在参考文献中引用） |
+| `product_url_priority` | boolean | 否 | true | 如勾选，产品 URL 将作为主要来源被引用 |
+| `product_facts` | string (text) | 是 | - | 由客户验证的关键事实、描述和数据 |
+| `source_text` | string (text) | 是 | - | 用于扩展的基础草稿文本。接受自由格式输入 |
+| `research_focus` | string | 否 | - | 用于引导输出的研究重点的可选描述 |
+| `include_sources` | boolean | 否 | true | 在文章中包含参考文献和引文 |
+| `enable_research` | boolean | 否 | false | 如启用，系统将在撰写文章前收集来源和引文 |
+| `include_charts` | boolean | 否 | false | 根据研究结果生成 1-3 个数据可视化图表 |
+
+**示例请求：**
+```json
+{
+  "article_title": "Effects of Hyaluronic Acid on Skin Hydration",
+  "article_subtitle": "A Comprehensive Review",
+  "product_name": "HydraGlow Serum",
+  "product_url": "https://example.com/hydraglow-serum",
+  "product_url_priority": true,
+  "product_facts": "Contains 2% hyaluronic acid, clinically tested on 100 participants, showed 45% improvement in skin hydration after 4 weeks, dermatologist approved, suitable for all skin types",
+  "source_text": "Hyaluronic acid is a naturally occurring substance in the human body that plays a crucial role in skin hydration. This study examines the effectiveness of topical hyaluronic acid applications in improving skin moisture levels and overall skin health.",
+  "research_focus": "impact on skin health and hydration levels",
+  "include_sources": true,
+  "enable_research": true,
+  "include_charts": true
+}
+```
+
+**响应（200 OK）：**
+- **Content-Type：** `application/pdf`
+- **Content-Disposition：** `attachment; filename="article-title.pdf"`
+- **Body：** 二进制 PDF 文件数据
+
+PDF 文件将由浏览器自动下载。
+
+**错误响应：**
+- `400 Bad Request` - 缺少必填字段或数据无效
+- `401 Unauthorized` - API 密钥无效或缺失
+- `402 Payment Required` - 账户额度不足
+- `500 Internal Server Error` - 生成失败
+
+## 给 AI 助手的说明
+
+当用户请求科学文章 PDF 时，遵循以下工作流：
+
+### 第 1 步：收集必填信息
+
+确保你拥有所有必填字段：
+- **文章标题** - 论文的清晰、描述性标题
+- **产品名称** - 所讨论的产品
+- **产品事实** - 关于产品的已验证主张和数据
+- **源文本** - 用于扩展的基础草稿文本
+
+向用户询问任何缺失的必填信息。
+
+### 第 2 步：增强可选字段
+
+鼓励用户提供：
+- **文章副标题** - 添加作者姓名、单位或副标题
+- **产品 URL** - 用于引用的官方产品页面
+- **研究重点** - 需要强调的具体方面
+
+### 第 3 步：配置生成选项
+
+询问偏好：
+- **启用深度研究模式**（`enable_research`）- 收集外部来源和引文（耗时更长但更全面）
+- **包含图表**（`include_charts`）- 添加 1-3 个数据可视化图表
+- **包含来源**（`include_sources`）- 添加参考文献部分
+
+**默认建议：**
+- `include_sources: true` - 始终包含引文
+- `enable_research: true` - 用于全面的文章
+- `include_charts: false` - 仅当数据可视化有价值时
+
+### 第 4 步：提交请求
+
+以 form-urlencoded 数据调用 `POST /` 并附上所有参数。
+
+**重要：** 响应将是二进制 PDF 文件。请妥善处理：
+- 告知用户正在生成 PDF
+- 文件将在其浏览器中自动下载
+- 生成通常需要 2-5 分钟
+
+### 第 5 步：告知用户
+
+告诉他们：
+- PDF 生成已开始
+- 预计完成时间（2-5 分钟）
+- 文件就绪后将自动下载
+
+**示例消息：**
+```
+📄 Generating your scientific article PDF now!
+
+Title: "Effects of Hyaluronic Acid on Skin Hydration"
+Product: HydraGlow Serum
+Options: Deep research mode enabled, charts included
+
+⏱️ This typically takes 3-5 minutes. The PDF will download automatically when ready.
+```
+
+### 第 6 步：处理错误
+
+如果请求失败：
+- 清晰地显示错误消息
+- 对于 `400 Bad Request` - 检查必填字段和数据格式
+- 对于 `401 Unauthorized` - 验证 API 密钥
+- 对于 `402 Payment Required` - 用户需要在 https://paper.evoweb.ai/ 添加额度
+- 对于 `500 Internal Server Error` - 建议重试或简化请求
+
+## 示例用例
+
+### 产品研究文章
+```
+User: "Create a scientific paper about our new anti-aging cream"
+
+Required info:
+- Article title: "Clinical Evaluation of Advanced Retinol Complex in Anti-Aging Treatment"
+- Article subtitle: "A 12-Week Study on Wrinkle Reduction and Skin Elasticity"
+- Product name: "AgeLess Retinol Cream"
+- Product facts: "Contains 0.5% retinol, tested on 150 participants aged 35-65, showed 38% reduction in fine lines, 42% improvement in skin elasticity, dermatologically tested"
+- Source text: "Retinol has been recognized as one of the most effective anti-aging ingredients in skincare. This clinical study evaluates the effectiveness of a novel retinol formulation..."
+- Research focus: "anti-aging effects and wrinkle reduction"
+- Enable research: true
+- Include charts: true
+```
+
+### 产品对比研究
+```
+User: "Need a paper comparing different protein supplements"
+
+Required info:
+- Article title: "Comparative Analysis of Whey Protein Isolate Formulations"
+- Product name: "PureFit Whey Protein"
+- Product facts: "99% protein purity, 25g protein per serving, contains all essential amino acids, lactose-free, tested for heavy metals"
+- Source text: "Protein supplementation is crucial for muscle recovery and growth. This paper examines various protein sources and their bioavailability..."
+- Research focus: "protein absorption rates and muscle recovery"
+- Enable research: true
+```
+
+### B2B 白皮书
+```
+User: "Write a white paper about our enterprise software solution"
+
+Required info:
+- Article title: "Improving Enterprise Productivity Through AI-Powered Workflow Automation"
+- Article subtitle: "A Technical White Paper"
+- Product name: "WorkflowPro AI"
+- Product url: "https://example.com/workflowpro"
+- Product facts: "Reduces manual task processing by 65%, integrates with 200+ enterprise tools, processes 1M+ tasks monthly, 99.9% uptime SLA"
+- Source text: "Modern enterprises face increasing pressure to optimize workflows and reduce operational costs. This white paper presents a comprehensive analysis..."
+- Research focus: "workflow automation and ROI in enterprise environments"
+- Enable research: true
+- Include charts: true
+```
+
+## 最佳实践
+
+### 撰写有效的文章内容
+
+✅ **应该：**
+- 提供清晰、真实的产品信息
+- 包含具体数字和已验证的主张
+- 编写包含关键要点的全面源文本
+- 指定研究重点以获得针对性内容
+- 为全面文章启用深度研究
+
+❌ **不应该：**
+- 提交模糊或未经验证的主张
+- 提供过少的源文本
+- 跳过重要的产品细节
+- 期望 AI 凭空捏造数据或事实
+
+### 产品事实指南
+
+包含具体、可衡量的信息：
+- 临床试验结果（如有）
+- 成分及浓度
+- 目标受众或用例
+- 认证或批准
+- 性能指标
+- 安全信息
+
+**示例：**
+```
+Good: "Contains 10% vitamin C, clinically tested on 200 participants, showed 52% improvement in skin brightness after 8 weeks, dermatologically approved, suitable for sensitive skin"
+
+Poor: "Good vitamin C product that works well"
+```
+
+### 选择生成选项
+
+**在以下情况启用深度研究模式：**
+- 创建全面的研究论文
+- 需要外部引文和参考文献
+- 主题需要支持性的科学证据
+- 优先考虑更高质量的输出而非速度
+
+**在以下情况包含图表：**
+- 呈现统计数据
+- 对比多个产品或研究
+- 可视化趋势或结果
+- 数据有助于增进理解
+
+**在以下情况包含来源：**
+- 面向学术或专业受众
+- 可信度很重要
+- 需要引用外部研究
+- 为主张建立信任
+
+### 标题撰写技巧
+
+创建清晰、专业的标题：
+- 使用描述性、具体的语言
+- 包含关键术语（产品类型、益处、研究类型）
+- 控制在 200 字符以内
+- 遵循学术标题惯例
+
+**示例：**
+- "Clinical Efficacy of Topical Vitamin C in Treating Hyperpigmentation: A 12-Week Study"
+- "Comparative Analysis of Plant-Based Protein Sources for Athletic Performance"
+- "The Role of Probiotics in Digestive Health: A Comprehensive Review"
+
+## 技术细节
+
+- **协议：** HTTPS REST API
+- **格式：** Form-urlencoded 输入，PDF 二进制输出
+- **认证：** 基于请求头的 API 密钥
+- **响应：** 二进制 PDF 文件，自动下载
+- **生成时间：** 通常 2-5 分钟
+- **字段最大长度：** 见上方参数表
+- **费用：** 每次生成消耗额度（定价见 https://paper.evoweb.ai/）
+
+## 文件下载处理
+
+PDF 响应包含以下请求头：
+```
+Content-Type: application/pdf
+Content-Disposition: attachment; filename="sanitized-article-title.pdf"
+```
+
+文件名根据文章标题自动生成：
+- 西里尔字符转写为拉丁字符
+- 空格转换为连字符
+- 移除无效字符
+- 限制为 100 字符
+- 如标题为空，回退为 "article-config.pdf"
+
+## 支持与资源
+
+- **获取 API 密钥：** https://hub.oto.dev/app/register?utm_source=claw&utm_medium=skill&utm_campaign=paper&utm_content=v1.0.0
+- **主页：** https://paper.evoweb.ai/
+- **API 问题：** 联系 Paper.EvoWeb.ai 支持
+- **账户/账单：** 访问 https://paper.evoweb.ai/
+
+## 注意事项
+
+- 每次生成都会从你的账户消耗额度
+- PDF 质量取决于输入质量（详细的事实和源文本会带来更好的结果）
+- 深度研究模式耗时更长，但提供更全面的内容
+- 图表根据产品事实和研究结果中的数据生成
+- 所有内容均为 AI 生成，发布前应进行审阅
+- 当 `product_url_priority` 为 true 时，系统优先将产品 URL 作为来源
+
+---
+
+**准备好生成可发表的科学文章了！** 📄✨

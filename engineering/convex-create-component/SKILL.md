@@ -319,3 +319,293 @@ Official docs:
 - [ ] Parent app IDs cross the boundary as `v.string()`
 - [ ] Public functions have `args` and `returns` validators
 - [ ] Ran `npx convex dev` and fixed codegen or type issues
+
+---
+
+## 中文说明
+
+# Convex 创建组件
+
+创建可重用的 Convex 组件，具备清晰的边界和精简的面向应用的 API。
+
+## 何时使用
+
+- 在现有应用中创建新的 Convex 组件
+- 将可重用的后端逻辑提取为组件
+- 构建应当拥有自己的表和工作流的第三方集成
+- 将 Convex 功能打包以在多个应用间复用
+
+## 何时不要使用
+
+- 应当归属于主应用的一次性业务逻辑
+- 不需要 Convex 表或函数的轻量工具
+- 应当保留在 `convex/` 中的应用级编排
+- 普通 TypeScript 库就足够的场景
+
+## 工作流程
+
+1. 询问用户在构建什么以及最终目标是什么。如果仓库已经使得答案显而易见，请说明并在继续前确认。
+2. 使用下面的决策树选择形态，并阅读对应的参考文件。
+3. 判断组件是否合理。如果该功能不需要隔离的表、后端函数或可复用的持久化状态，优先选择普通应用代码或常规库。
+4. 制定一个简短的计划，明确：
+   - 组件拥有哪些表
+   - 它暴露哪些公共函数
+   - 哪些数据必须由应用传入（认证、环境变量、父级 ID）
+   - 哪些作为包装器或 HTTP 挂载点留在应用中
+5. 用 `convex.config.ts`、`schema.ts` 和函数文件创建组件结构。
+6. 使用组件自身的 `./_generated/server` 导入来实现函数，而不是应用生成的文件。
+7. 通过 `app.use(...)` 将组件接入应用。如果应用还没有 `convex/convex.config.ts`，则创建它。
+8. 通过 `components.<name>`，使用 `ctx.runQuery`、`ctx.runMutation` 或 `ctx.runAction` 从应用中调用组件。
+9. 如果 React 客户端、HTTP 调用方或公共 API 需要访问，请在应用中创建包装函数，而不是直接暴露组件函数。
+10. 运行 `npx convex dev`，并在完成前修复代码生成、类型或边界问题。
+
+## 选择形态
+
+询问用户后，选择一条路径：
+
+| 目标                                              | 形态             | 参考                                |
+| ------------------------------------------------- | ---------------- | ----------------------------------- |
+| 仅供本应用使用的组件                              | 本地             | `references/local-components.md`    |
+| 发布或在多个应用间共享                            | 打包             | `references/packaged-components.md` |
+| 用户明确需要本地 + 共享库代码                     | 混合             | `references/hybrid-components.md`   |
+| 不确定                                            | 默认本地         | `references/local-components.md`    |
+
+继续前请恰好阅读一个参考文件。
+
+## 默认方法
+
+除非用户明确想要 npm 包，否则默认使用本地组件：
+
+- 将其放在 `convex/components/<componentName>/` 下
+- 在其自身的 `convex.config.ts` 中用 `defineComponent(...)` 定义它
+- 在应用的 `convex/convex.config.ts` 中用 `app.use(...)` 安装它
+- 让 `npx convex dev` 生成组件自身的 `_generated/` 文件
+
+## 组件骨架
+
+一个带有一张表和两个函数的最小本地组件，外加应用接线。
+
+```ts
+// convex/components/notifications/convex.config.ts
+import { defineComponent } from "convex/server";
+
+export default defineComponent("notifications");
+```
+
+```ts
+// convex/components/notifications/schema.ts
+import { defineSchema, defineTable } from "convex/server";
+import { v } from "convex/values";
+
+export default defineSchema({
+  notifications: defineTable({
+    userId: v.string(),
+    message: v.string(),
+    read: v.boolean(),
+  }).index("by_user", ["userId"]),
+});
+```
+
+```ts
+// convex/components/notifications/lib.ts
+import { v } from "convex/values";
+import { mutation, query } from "./_generated/server.js";
+
+export const send = mutation({
+  args: { userId: v.string(), message: v.string() },
+  returns: v.id("notifications"),
+  handler: async (ctx, args) => {
+    return await ctx.db.insert("notifications", {
+      userId: args.userId,
+      message: args.message,
+      read: false,
+    });
+  },
+});
+
+export const listUnread = query({
+  args: { userId: v.string() },
+  returns: v.array(
+    v.object({
+      _id: v.id("notifications"),
+      _creationTime: v.number(),
+      userId: v.string(),
+      message: v.string(),
+      read: v.boolean(),
+    }),
+  ),
+  handler: async (ctx, args) => {
+    return await ctx.db
+      .query("notifications")
+      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .filter((q) => q.eq(q.field("read"), false))
+      .collect();
+  },
+});
+```
+
+```ts
+// convex/convex.config.ts
+import { defineApp } from "convex/server";
+import notifications from "./components/notifications/convex.config.js";
+
+const app = defineApp();
+app.use(notifications);
+
+export default app;
+```
+
+```ts
+// convex/notifications.ts  (app-side wrapper)
+import { v } from "convex/values";
+import { mutation, query } from "./_generated/server";
+import { components } from "./_generated/api";
+import { getAuthUserId } from "@convex-dev/auth/server";
+
+export const sendNotification = mutation({
+  args: { message: v.string() },
+  returns: v.null(),
+  handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Not authenticated");
+
+    await ctx.runMutation(components.notifications.lib.send, {
+      userId,
+      message: args.message,
+    });
+    return null;
+  },
+});
+
+export const myUnread = query({
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Not authenticated");
+
+    return await ctx.runQuery(components.notifications.lib.listUnread, {
+      userId,
+    });
+  },
+});
+```
+
+注意引用路径的形态：位于 `convex/components/notifications/lib.ts` 中的函数从应用中以
+`components.notifications.lib.send` 的形式被调用。
+
+## 关键规则
+
+- 将认证保留在应用中，因为在组件内部无法使用 `ctx.auth`。
+- 将环境访问保留在应用中，因为组件函数无法读取 `process.env`。
+- 将父级应用 ID 以字符串形式跨边界传递，因为 `Id` 类型在面向应用的 `ComponentApi` 中会变成普通字符串。
+- 不要在组件参数或 schema 中对应用拥有的表使用 `v.id("parentTable")`，因为组件无法访问应用的表命名空间。
+- 从组件自身的 `./_generated/server` 导入 `query`、`mutation` 和 `action`，而不是应用生成的文件。
+- 不要将组件函数直接暴露给客户端。需要客户端访问时创建应用包装器，因为组件是内部的，需要应用提供的认证/环境接线。
+- 如果组件定义了 HTTP 处理器，请在应用的 `convex/http.ts` 中挂载路由，因为组件无法注册自己的 HTTP 路由。
+- 如果组件需要分页，请使用 `convex-helpers` 中的 `paginator`，而不是内置的 `.paginate()`，因为 `.paginate()` 无法跨组件边界工作。
+- 为所有公共组件函数添加 `args` 和 `returns` 验证器，因为组件边界需要明确的类型契约。
+
+## 模式
+
+### 认证与环境访问
+
+```ts
+// Bad: component code cannot rely on app auth or env
+const identity = await ctx.auth.getUserIdentity();
+const apiKey = process.env.OPENAI_API_KEY;
+```
+
+```ts
+// Good: the app resolves auth and env, then passes explicit values
+const userId = await getAuthUserId(ctx);
+if (!userId) throw new Error("Not authenticated");
+
+await ctx.runAction(components.translator.translate, {
+  userId,
+  apiKey: process.env.OPENAI_API_KEY,
+  text: args.text,
+});
+```
+
+### 面向客户端的 API
+
+```ts
+// Bad: assuming a component function is directly callable by clients
+export const send = components.notifications.send;
+```
+
+```ts
+// Good: re-export through an app mutation or query
+export const sendNotification = mutation({
+  args: { message: v.string() },
+  returns: v.null(),
+  handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Not authenticated");
+
+    await ctx.runMutation(components.notifications.lib.send, {
+      userId,
+      message: args.message,
+    });
+    return null;
+  },
+});
+```
+
+### 跨边界的 ID
+
+```ts
+// Bad: parent app table IDs are not valid component validators
+args: {
+  userId: v.id("users");
+}
+```
+
+```ts
+// Good: treat parent-owned IDs as strings at the boundary
+args: {
+  userId: v.string();
+}
+```
+
+### 高级模式
+
+关于更多模式，包括用于回调的函数句柄、从 schema 派生验证器、用 globals 表实现静态配置，以及基于类的客户端包装器，参见 `references/advanced-patterns.md`。
+
+## 验证
+
+按以下顺序尝试验证：
+
+1. `npx convex codegen --component-dir convex/components/<name>`
+2. `npx convex codegen`
+3. `npx convex dev`
+
+重要提示：
+
+- 在 `CONVEX_DEPLOYMENT` 配置好之前，全新的仓库可能会让这些命令失败。
+- 在代码生成运行之前，组件本地的 `./_generated/*` 导入和应用侧的 `components.<name>...` 引用将无法通过类型检查。
+- 如果验证因 Convex 登录或部署设置而受阻，请停止并向用户询问该具体步骤，而不是猜测。
+
+## 参考文件
+
+在用户确认目标后，恰好阅读以下其中之一：
+
+- `references/local-components.md`
+- `references/packaged-components.md`
+- `references/hybrid-components.md`
+
+官方文档：
+[Authoring Components](https://docs.convex.dev/components/authoring)
+
+## 检查清单
+
+- [ ] 询问用户想构建什么并确认了形态
+- [ ] 阅读了匹配的参考文件
+- [ ] 确认组件是正确的抽象
+- [ ] 规划了表、公共 API、边界和应用包装器
+- [ ] 组件位于 `convex/components/<name>/` 下（如发布则采用包布局）
+- [ ] 组件从其自身的 `./_generated/server` 导入
+- [ ] 认证、环境访问和 HTTP 路由保留在应用中
+- [ ] 父级应用 ID 以 `v.string()` 跨边界
+- [ ] 公共函数具备 `args` 和 `returns` 验证器
+- [ ] 运行了 `npx convex dev` 并修复了代码生成或类型问题

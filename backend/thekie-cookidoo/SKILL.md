@@ -78,3 +78,82 @@ python scripts/cookidoo_cli.py info
 - Requires active Cookidoo subscription
 - API is unofficial — may break with Cookidoo updates
 - Store credentials securely (not in skill folder)
+
+---
+
+## 中文说明
+
+# Cookidoo
+
+访问 Cookidoo (Thermomix) 食谱、购物清单和膳食计划。
+
+## 所需凭据
+
+| 变量 | 是否必需 | 说明 |
+|----------|----------|-------------|
+| `COOKIDOO_EMAIL` | ✅ 是 | 你的 Cookidoo 账户邮箱 |
+| `COOKIDOO_PASSWORD` | ✅ 是 | 你的 Cookidoo 账户密码 |
+| `COOKIDOO_COUNTRY` | 可选 | 国家代码（默认：DE） |
+| `COOKIDOO_LANGUAGE` | 可选 | 语言代码（默认：de-DE） |
+
+在环境变量或 `~/.config/atlas/cookidoo.env` 中设置：
+```bash
+COOKIDOO_EMAIL=your@email.com
+COOKIDOO_PASSWORD=yourpassword
+```
+
+## 依赖
+
+```bash
+pip install cookidoo-api
+```
+
+## 任务
+
+### 列出已保存的食谱
+```bash
+python scripts/cookidoo_cli.py recipes
+```
+
+### 获取每周计划
+```bash
+python scripts/cookidoo_cli.py plan
+```
+
+### 从 Cookidoo 获取购物清单
+```bash
+python scripts/cookidoo_cli.py shopping
+```
+
+### 搜索食谱
+```bash
+python scripts/cookidoo_cli.py search "Pasta"
+```
+
+### 获取食谱详情
+```bash
+python scripts/cookidoo_cli.py recipe <recipe_id>
+```
+
+### 获取账户信息
+```bash
+python scripts/cookidoo_cli.py info
+```
+
+## 选项
+
+- `--json` — 以 JSON 格式输出
+- `--limit N` — 限制结果数量（默认：10）
+
+## 集成想法
+
+- 将 Cookidoo 购物清单同步到 Bring! 应用
+- 根据时令食材推荐食谱
+- 每周膳食计划辅助
+- 导出所选食谱的配料
+
+## 注意事项
+
+- 需要有效的 Cookidoo 订阅
+- API 为非官方 — 可能随 Cookidoo 更新而失效
+- 安全地存储凭据（不要放在技能文件夹中）

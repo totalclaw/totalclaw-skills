@@ -43,3 +43,45 @@ JSON çıktı verir, agent yorumlar.
 3. En önemli 5-7 haberi seç
 4. Kısa Türkçe özet yaz (başlık + 1 cümle)
 5. Telegram'dan Usta'ya bildir
+
+---
+
+## 中文说明
+
+# 🇹🇷 土耳其新闻
+
+跟踪并总结土耳其的重要新闻。
+
+## 信息来源（RSS）
+
+- NTV: https://www.ntv.com.tr/son-dakika.rss
+- CNN Türk: https://www.cnnturk.com/feed/rss/all/news
+- TRT Haber: https://www.trthaber.com/sondakika.rss
+- Sözcü: https://www.sozcu.com.tr/rss/all.xml
+- Milliyet: https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml
+- Habertürk: https://www.haberturk.com/rss
+- Hürriyet: https://www.hurriyet.com.tr/rss/anasayfa
+- Sabah: https://www.sabah.com.tr/rss/anasayfa.xml
+- Anadolu Ajansı: https://www.aa.com.tr/tr/rss/default?cat=guncel
+
+## 使用方法
+
+### 手动
+对 Agent 说"给我土耳其新闻"或"最新新闻是什么"。
+
+### 自动（Cron）
+每天通过 cron 任务运行 2-3 次。Agent 拉取新闻、进行筛选，并通过 Telegram 通知重要内容。
+
+### 脚本
+```bash
+node scripts/fetch-news.js
+```
+输出 JSON，由 Agent 进行解读。
+
+## Agent 指令
+
+1. 运行 `scripts/fetch-news.js`
+2. 从输出中筛选最近 3 小时内的新闻
+3. 选出最重要的 5-7 条新闻
+4. 撰写简短的土耳其语摘要（标题 + 1 句话）
+5. 通过 Telegram 通知主人

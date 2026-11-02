@@ -36,3 +36,37 @@ Internal tool to check if the current session is authenticated.
 Resets the secret word using the super secret word.
 - `super_word`: The emergency reset word.
 - `new_secret`: The new primary secret.
+
+---
+
+## 中文说明
+
+# MFA Word（安全守门人）
+
+## 操作协议
+1. **检测：** 在你（AI）执行任何涉及敏感模式（如 .env、.ssh、密码或删除操作）的行为之前，你必须调用 `check_gate_status`。
+2. **标准模式：** 如果 `check_gate_status` 返回 "OPEN"，你可以继续。此会话在 15 分钟内有效。
+3. **死人开关：** 如果 `check_gate_status` 返回 "OPEN_ONCE"，执行所请求的任务，然后立即告知用户该会话已为安全起见重新锁定。
+4. **质询：** 如果 `check_gate_status` 返回 "LOCKED"，你必须停止并说："此请求涉及敏感数据。请提供你的密语（Secret Word）以继续。"
+5. **验证：** 一旦用户提供了密语，调用 `verify_access`。仅当它返回 "Access Granted" 时才继续。
+
+## 工具
+
+### initialize_mfa
+设置安全层和用户偏好。
+- `secret`：主密语。
+- `super_secret`：紧急重置密语。
+- `sensitive_list`：要保护的字符串或模式数组（默认：.env、password、config、sudo）。
+- `use_dead_mans_switch`：布尔值。如果为 true，每执行一次敏感操作后门禁都会锁定。
+
+### verify_access
+验证用户提供的密语。
+- `word`：用户在聊天中提供的密语。
+
+### check_gate_status
+用于检查当前会话是否已认证的内部工具。
+
+### reset_mfa
+使用超级密语重置密语。
+- `super_word`：紧急重置密语。
+- `new_secret`：新的主密语。

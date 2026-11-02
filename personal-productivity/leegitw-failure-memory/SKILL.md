@@ -326,3 +326,312 @@ to ClawHub under the `leegitw` account. Both refer to the same maintainer.
 ---
 
 *Consolidated from 10 skills as part of agentic skills consolidation (2026-02-15).*
+
+---
+
+## 中文说明
+
+# failure-memory (記憶)
+
+用于失败检测、观察记录、记忆搜索和模式收敛的统一 skill。
+将 10 个细粒度 skill 整合为一个连贯的记忆系统。
+
+**触发器**：失敗発生 (failure occurred)
+
+**来源 skill**：failure-tracker、observation-recorder、memory-search、topic-tagger、failure-detector、evidence-tier、effectiveness-metrics、pattern-convergence-detector、positive-framer、contextual-injection
+
+## 安装
+
+```bash
+openclaw install leegitw/failure-memory
+```
+
+**依赖**：`leegitw/context-verifier`（用于文件变更检测）
+
+```bash
+# Install with dependencies
+openclaw install leegitw/context-verifier
+openclaw install leegitw/failure-memory
+```
+
+**独立使用**：此 skill 可独立运行以进行基本的失败跟踪。
+若需完整的生命周期管理，请安装整个套件（参见 [Neon Agentic Suite](../README.md)）。
+
+**数据处理**：此 skill 在你代理的信任边界内运行。被触发时，
+它使用你代理配置的模型进行失败检测和模式记录。不会调用任何外部 API
+或第三方服务。结果写入你工作区中的 `.learnings/`。
+
+## 它解决了什么
+
+AI 系统常常反复犯同样的错误——删除可用的代码、遗漏边界情况、忘记上下文。此 skill 通过以下方式将失败转化为学习：
+
+1. **检测失败**——在失败发生时（而非事后）
+2. **记录观察**——使用 R/C/D 计数器（复现/确认/反驳）
+3. **发现模式**——在工作区的 `.learnings/` 目录内
+4. **提升为约束**——当达到证据阈值时
+
+**核心洞察**：系统从后果中学习比从指令中学习更好。一个已发生的失败比一条可能适用的规则教会得更多。
+
+> **范围说明**：模式检测仅在当前工作区内运行。观察
+> 存储在 `.learnings/` 中并在本地搜索。不发生跨项目数据访问。
+
+## 使用方式
+
+```
+/fm <sub-command> [arguments]
+```
+
+## 子命令
+
+| 命令 | CJK | 逻辑 | 触发器 |
+|---------|-----|-------|---------|
+| `/fm detect` | 検出 | fail∈{test,user,API}→record | Next Steps (auto) |
+| `/fm record` | 記録 | pattern→obs, R++∨C++∨D++ | Next Steps (auto) |
+| `/fm search` | 索引 | query(pattern∨tag∨slug)→obs[] | Explicit |
+| `/fm classify` | 分類 | obs→tier∈{N=1:弱,N=2:中,N≥3:強} | Explicit |
+| `/fm status` | 状態 | eligible:R≥3∧C≥2, recent:30d | Explicit |
+| `/fm refactor` | 整理 | obs[]→merge∨split∨restructure | Explicit |
+| `/fm converge` | 収束 | pattern[]→detect(similarity≥0.8) | Explicit |
+
+## 参数
+
+### /fm detect
+
+| 参数 | 必需 | 描述 |
+|----------|----------|-------------|
+| type | 是 | 失败类型：`test`、`user`、`api`、`error` |
+| context | 否 | 失败的额外上下文 |
+
+### /fm record
+
+| 参数 | 必需 | 描述 |
+|----------|----------|-------------|
+| pattern | 是 | 模式描述或观察 ID |
+| counter | 否 | 要递增的计数器：`R`（默认）、`C` 或 `D` |
+
+### /fm search
+
+| 参数 | 必需 | 描述 |
+|----------|----------|-------------|
+| query | 是 | 搜索模式、标签或 slug |
+| status | 否 | 按状态筛选：`pending`、`eligible`、`all`（默认） |
+
+### /fm classify
+
+| 参数 | 必需 | 描述 |
+|----------|----------|-------------|
+| observation | 是 | 观察 ID 或模式 |
+
+### /fm status
+
+| 参数 | 必需 | 描述 |
+|----------|----------|-------------|
+| --eligible | 否 | 仅显示符合条件的观察（R≥3 ∧ C≥2） |
+| --recent | 否 | 仅显示过去 30 天的观察 |
+
+### /fm refactor
+
+| 参数 | 必需 | 描述 |
+|----------|----------|-------------|
+| observations | 是 | 逗号分隔的观察 ID |
+| action | 是 | 操作：`merge`、`split`、`restructure` |
+
+### /fm converge
+
+| 参数 | 必需 | 描述 |
+|----------|----------|-------------|
+| --threshold | 否 | 相似度阈值（默认：0.8） |
+
+## 检测触发器
+
+这些模式指示何时应调用 `/fm detect`（由用户或编排器触发）：
+
+| 模式 | 来源 | 操作 |
+|---------|--------|--------|
+| `test.exit_code != 0` | 工具输出 | `/fm detect test` |
+| "Actually...", "No, that's wrong" | 用户消息 | `/fm record correction` |
+| "I meant...", "Not X, Y" | 用户消息 | `/fm record correction` |
+| API 4xx/5xx 响应 | 工具输出 | `/fm detect api` |
+| "error:", "failed", "Exception" | 工具输出 | `/fm detect error` |
+| 部署回滚 | CI/CD 输出 | `/fm detect deployment` |
+| 数据库迁移失败 | 工具输出 | `/fm detect migration` |
+
+### 示例：API 失败检测
+
+```
+[DETECTED] api failure
+Pattern: payment-api-timeout
+Context: Payment API returned 504 after 30s
+Observation: OBS-20260215-002
+R: 1 → 3
+Status: Eligible for constraint (R≥3)
+```
+
+### 示例：部署失败检测
+
+```
+[DETECTED] deployment failure
+Pattern: staging-healthcheck-fail
+Context: Staging deployment failed health check on /api/health
+Observation: OBS-20260215-003
+R: 1 → 2
+Status: Monitoring (R<3)
+```
+
+## 核心逻辑
+
+### R/C/D 计数器
+
+| 计数器 | 含义 | 由谁更新 |
+|---------|---------|------------|
+| **R** (Recurrence，复现) | 自动检测到的发生次数 | `/fm detect`、`/fm record` |
+| **C** (Confirmations，确认) | 人工验证的真阳性 | 人工通过 `/fm record C` |
+| **D** (Disconfirmations，反驳) | 人工验证的假阳性 | 人工通过 `/fm record D` |
+
+### 证据层级
+
+| 层级 | 标准 | 含义 |
+|------|----------|---------|
+| 弱 (weak) | N=1 | 单次发生，可能是噪声 |
+| 中 (emerging) | N=2 | 模式正在出现，监控 |
+| 強 (strong) | N≥3 | 已确立的模式，可采取行动 |
+
+### Slug 分类法
+
+观察用 slug 标记：`git-*`、`test-*`、`workflow-*`、`security-*`、`docs-*`、`quality-*`
+
+### 指标
+
+- `prevention_rate`：已防止的失败 / 潜在失败总数
+- `false_positive_rate`：D / (C + D)
+
+## 输出
+
+### /fm detect 输出
+
+```
+[DETECTED] test failure
+Pattern: lint-before-commit
+Observation: OBS-20260215-001
+R: 1 → 2
+Status: Monitoring (R<3)
+```
+
+### /fm status 输出
+
+```
+=== Failure Memory Status ===
+
+Eligible for constraint (R≥3 ∧ C≥2):
+- OBS-20260210-003: lint-before-commit (R=4, C=2, D=0)
+- OBS-20260212-007: test-before-push (R=3, C=3, D=1)
+
+Recent (last 30d): 12 observations
+Pending review: 3 observations
+```
+
+## 配置
+
+配置按以下优先级顺序加载：
+1. `.openclaw/failure-memory.yaml`（OpenClaw 标准）
+2. `.claude/failure-memory.yaml`（Claude Code 兼容性）
+3. 默认值（内置）
+
+```yaml
+# .openclaw/failure-memory.yaml
+detection:
+  auto_detect: true          # Enable automatic failure detection
+  patterns:                   # Custom detection patterns
+    - "FATAL:"
+    - "CRITICAL:"
+thresholds:
+  eligibility_R: 3           # Recurrence threshold (default: 3)
+  eligibility_C: 2           # Confirmation threshold (default: 2)
+  false_positive_max: 0.2    # Max D/(C+D) ratio (default: 0.2)
+```
+
+## 集成
+
+- **层级**：Core
+- **依赖于**：context-verifier（用于文件变更检测）
+- **被以下使用**：constraint-engine（用于符合条件检查）、governance（用于状态查询）
+
+## 失败模式
+
+| 条件 | 行为 |
+|-----------|----------|
+| 无效的子命令 | 列出可用的子命令 |
+| 缺少观察 ID | 报错并附使用示例 |
+| 未找到匹配项 | "No observations match query" |
+| 重复检测 | 递增 R 计数器，不创建新观察 |
+
+## 后续步骤
+
+调用此 skill 后：
+
+| 条件 | 操作 |
+|-----------|--------|
+| R 已递增 | 检查符合条件性：R≥3 ∧ C≥2 → 通知用户 |
+| R≥3 ∧ C≥2 | 建议 `/ce generate` 以生成约束 |
+| 模式反复出现 | 用 `See Also` 链接，提升优先级 |
+| 始终 | 更新 `.learnings/ERRORS.md` 或 `.learnings/LEARNINGS.md` |
+
+## 工作区文件
+
+此 skill 读取/写入：
+
+```
+.learnings/
+├── ERRORS.md        # [ERR-YYYYMMDD-XXX] command failures
+├── LEARNINGS.md     # [LRN-YYYYMMDD-XXX] corrections, best practices
+└── observations/    # Individual observation files
+    └── OBS-YYYYMMDD-XXX.md
+```
+
+## 安全考量
+
+**此 skill 访问什么：**
+- `.openclaw/failure-memory.yaml` 和 `.claude/failure-memory.yaml` 中的配置文件
+- 当前会话中的工具输出和用户消息（用于失败检测）
+- 它自己的工作区目录 `.learnings/`（读/写）
+
+**此 skill 不访问什么：**
+- 声明的工作区路径之外的文件
+- 系统环境变量
+- 其他项目或会话（观察是工作区本地的）
+- 网络资源或外部 API
+
+**此 skill 不做什么：**
+- 向外部服务发送数据
+- 在当前工作区之外"跨会话和项目"访问
+- 执行任意代码或运行外部命令
+
+**数据范围澄清：**
+- "失败检测"扫描当前代理会话内的工具输出和用户消息
+- 观察仅存储在当前工作区内的 `.learnings/` 中
+- 不发生跨项目或跨会话的数据访问
+- 模式匹配局限于配置的工作区
+
+**检测触发器澄清：**
+"检测触发器"表格描述了指示何时应调用此 skill 的模式。检测到这些模式时，代理可以自动调用 `/fm detect`，或用户
+可以手动调用。这实现了真正的代理式行为——失败被自动捕获。
+
+**来源说明：**
+此 skill 由 Live Neon (https://github.com/live-neon/skills) 开发并发布
+到 ClawHub 的 `leegitw` 账户下。两者指向同一维护者。
+
+## 验收标准
+
+- [ ] `/fm detect` 创建或更新带 R++ 的观察
+- [ ] `/fm record` 支持 R、C、D 计数器更新
+- [ ] `/fm search` 按模式、标签或 slug 查找观察
+- [ ] `/fm classify` 根据 N 计数返回正确的层级
+- [ ] `/fm status` 显示符合条件的观察
+- [ ] `/fm refactor` 正确地合并/拆分观察
+- [ ] `/fm converge` 检测相似模式（≥0.8 相似度）
+- [ ] 检测触发器对测试失败、用户更正、API 错误有效
+- [ ] 工作区文件遵循 self-improving-agent 格式
+
+---
+
+*作为代理式 skill 整合的一部分，由 10 个 skill 整合而成 (2026-02-15)。*

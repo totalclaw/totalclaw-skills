@@ -1,6 +1,6 @@
 ---
 name: agent-collaboration-protocol
-description: Structured multi-agent collaboration for backend + frontend builds. Use when an orchestrator needs to coordinate a backend engineer and frontend engineer on the same feature. Triggered by multi-role build requests like "build a dashboard with an API and UI" or "create a full-stack feature" or any task requiring both backend (API, data, infra) and frontend (UI, templates, design) work.
+description: 面向后端 + 前端构建的结构化多智能体协作。当编排者需要协调一名后端工程师和一名前端工程师共同开发同一功能时使用。由多角色构建请求触发，例如"构建一个带 API 和 UI 的仪表盘""创建一个全栈功能"，或任何同时需要后端（API、数据、基础设施）和前端（UI、模板、设计）工作的任务。
 ---
 
 # Agent Collaboration Protocol
@@ -127,3 +127,132 @@ For deeper patterns and templates:
 - Requires the `sessions_spawn` tool (OpenClaw v1.0+)
 - Works best with model pairs that have complementary strengths (e.g., backend-specialized + frontend-specialized)
 - Not a replacement for a design system — frontend engineer should have access to design tokens separately
+
+---
+
+## 中文说明
+
+# 智能体协作协议
+
+## 工作原理
+
+三个角色通过一个共享工作区进行协作：
+
+| 角色 | 职责 |
+|------|---------------|
+| **Orchestrator（编排者）** | 定义契约，派生两个构建者，验证集成，合并成果 |
+| **Backend Engineer（后端工程师）** | 编写 API 代码、数据模型、基础设施 |
+| **Frontend Engineer（前端工程师）** | 编写 UI 组件、模板、样式 |
+
+契约存放在 `shared/build-{YYYYMMDD}/` 中。两个构建者都写入同一目录。当双方都完成后，编排者进行检查并合并。
+
+## 工作流
+
+### 步骤 1：编排者创建构建目录和契约
+
+```
+shared/build-{YYYYMMDD}/
+  SPEC.md          ← Integration contract
+  backend/         ← Backend Engineer writes here
+  frontend/        ← Frontend Engineer writes here
+  integration.md   ← Both update as they work
+```
+
+编写 `SPEC.md`，包含以下章节：
+
+```markdown
+# SPEC: {Feature Name}
+
+## Contract
+- API base path, auth scheme, content type
+- Data models (all entities, fields, types, relationships)
+- Endpoints (method, path, request/response shapes)
+- Error format
+
+## Routes
+Backend Engineer implements these. Frontend Engineer consumes them.
+
+## UI Components
+Frontend Engineer builds these. Backend Engineer doesn't touch them.
+
+## Success Criteria
+Observable behavior. Not "tests pass" — "user can log in and see calendar."
+```
+
+### 步骤 2：编排者派生智能体
+
+使用 `sessions_spawn` 派生两个子智能体：
+
+**后端工程师：**
+```
+task: >
+  Implement the API spec in shared/build-{YYYYMMDD}/SPEC.md.
+  Write all backend code to shared/build-{YYYYMMDD}/backend/.
+  Update shared/build-{YYYYMMDD}/integration.md with progress.
+  Use {backend framework} (FastAPI, Express, etc.).
+```
+
+**前端工程师：**
+```
+task: >
+  Implement the UI for the spec in shared/build-{YYYYMMDD}/SPEC.md.
+  Write all frontend code to shared/build-{YYYYMMDD}/frontend/.
+  Use the API contract in SPEC.md for your fetch calls.
+  Update shared/build-{YYYYMMDD}/integration.md with progress.
+  Use {frontend stack} (HTMX+Tailwind, React, etc.).
+```
+
+设置 `mode: "run"` 以实现一次性完成。
+
+### 步骤 3：双方同时构建
+
+**后端工程师写入** `shared/build-{YYYYMMDD}/backend/`：
+- 路由 / 处理器代码
+- 数据模型和 schema
+- 配置和基础设施文件
+- 在 `integration.md` 中更新进度和任何阻塞点
+
+**前端工程师写入** `shared/build-{YYYYMMDD}/frontend/`：
+- UI 组件 / 模板
+- 样式和布局
+- API 客户端代码
+- 在 `integration.md` 中更新进度和任何阻塞点
+
+### 步骤 4：编排者验证并合并
+
+1. 阅读两个智能体提交的 `integration.md`
+2. 检查 `backend/` 和 `frontend/` 中的文件
+3. 验证 API 响应与 UI 的期望相匹配
+4. 如发现不一致，向相应的智能体发送修正指示
+5. 将代码迁移到生产路径
+6. 归档构建目录（或将其删除）
+
+## 初始化脚本
+
+每个项目运行一次以初始化协作结构：
+
+```
+scripts/init_collab.sh /path/to/project
+```
+
+创建 `shared/`，附带模板 `SPEC.md` 和 `.gitignore`。
+
+## 参考文件
+
+如需更深入的模式和模板：
+- `references/spec-template.md` — 带示例的完整 SPEC.md 模板
+- `references/integration-log.md` — integration.md 状态格式
+- `references/handoff-format.md` — 任务交接消息模板
+
+## 不适用场景
+
+- 单文件改动（直接做即可）
+- 不跨越后端/前端边界的单独任务
+- 纯后端或纯前端的缺陷修复
+- 一个智能体即可同时处理两侧的任务（改用单个子智能体）
+
+## 局限性
+
+- 需要 `sessions_spawn` 工具（OpenClaw v1.0+）
+- 与具有互补优势的模型搭配效果最佳（例如后端专精 + 前端专精）
+- 不能替代设计系统——前端工程师应能单独访问设计令牌

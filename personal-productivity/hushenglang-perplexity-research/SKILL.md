@@ -248,3 +248,251 @@ python scripts/perplexity_client.py stream "Your question"
 # Compare models
 python scripts/perplexity_client.py compare "Your question"
 ```
+
+---
+
+## 中文说明
+
+# Perplexity Research
+
+由 Perplexity Agent API 驱动的研究助手，具备网络搜索和推理能力。
+
+## 快速开始
+
+Perplexity 客户端位于本技能文件夹中的 `scripts/perplexity_client.py`。
+
+**默认模型**：`openai/gpt-5.2`（最新 GPT）
+
+**核心能力**：
+- 网络搜索以获取当前信息
+- 高强度推理以进行深度分析
+- 多模型比较
+- 流式响应
+- 成本跟踪
+
+## 常见研究模式
+
+### 1. 深度研究查询
+
+用于需要网络搜索和推理的综合分析：
+
+```python
+# Import from skill scripts folder
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent / "scripts"))
+from perplexity_client import PerplexityClient
+
+client = PerplexityClient()
+result = client.research_query(
+    query="Your research question here",
+    model="openai/gpt-5.2",
+    reasoning_effort="high",
+    max_tokens=2000
+)
+
+if "error" not in result:
+    print(result["answer"])
+    print(f"Tokens: {result['tokens']}, Cost: ${result['cost']}")
+```
+
+### 2. 快速网络搜索
+
+用于时效性强或当前的信息：
+
+```python
+result = client.search_query(
+    query="Your question about current events",
+    model="openai/gpt-5.2",
+    max_tokens=1000
+)
+```
+
+### 3. 模型比较
+
+当输出质量至关重要时使用：
+
+```python
+results = client.compare_models(
+    query="Your question",
+    models=["openai/gpt-5.2", "anthropic/claude-3-5-sonnet", "google/gemini-2.0-flash"],
+    max_tokens=300
+)
+
+for result in results:
+    if "error" not in result:
+        print(f"\n{result['model']}: {result['answer']}")
+```
+
+### 4. 长响应的流式传输
+
+用于改善冗长分析的用户体验：
+
+```python
+client.stream_query(
+    query="Your question",
+    model="openai/gpt-5.2",
+    use_search=True,
+    max_tokens=2000
+)
+```
+
+## 研究工作流
+
+进行研究时：
+
+1. **初步探索**：在启用网络搜索的情况下使用 `research_query()`
+2. **验证结论**：使用 `compare_models()` 跨模型比较关键见解
+3. **深入挖掘**：对特定方面使用流式传输进行详细分析
+4. **成本意识**：在结果中监控令牌用量和成本
+
+## 模型选择
+
+**默认：`openai/gpt-5.2`**（最新 GPT 模型）
+
+备选模型：
+- `anthropic/claude-3-5-sonnet` - 推理能力强，性能均衡
+- `google/gemini-2.0-flash` - 快速、性价比高
+- `meta/llama-3.3-70b` - 开源替代方案
+
+根据以下因素切换模型：
+- 质量需求（GPT-5.2 获得最佳结果）
+- 速度要求（Gemini Flash 用于快速回答）
+- 成本约束（在结果中比较成本）
+
+## 推理强度级别
+
+通过 `reasoning_effort` 控制分析深度：
+
+- `"low"` - 快速回答，最少推理
+- `"medium"` - 均衡推理（大多数查询的默认值）
+- `"high"` - 深度分析，综合研究（推荐用于研究）
+
+## 环境设置
+
+确保已设置 `PERPLEXITY_API_KEY`：
+
+```bash
+export PERPLEXITY_API_KEY='your_api_key_here'
+```
+
+或在该技能的 `scripts/` 目录中创建 `.env` 文件：
+
+```
+PERPLEXITY_API_KEY=your_api_key_here
+```
+
+## 错误处理
+
+所有方法都会返回错误信息：
+
+```python
+result = client.research_query("Your question")
+
+if "error" in result:
+    print(f"Error: {result['error']}")
+    # Handle error appropriately
+else:
+    # Process successful result
+    print(result["answer"])
+```
+
+## 成本优化
+
+- 使用 `max_tokens` 限制响应长度
+- 从较低的推理强度开始，必要时再提高
+- 对于较简单的问题，使用 `search_query()` 而非 `research_query()`
+- 通过 `result["cost"]` 字段监控成本
+
+## 集成示例
+
+### 投资研究
+
+```python
+client = PerplexityClient()
+
+# Market analysis
+result = client.research_query(
+    query="Analyze recent developments in AI chip market and key competitors",
+    reasoning_effort="high"
+)
+
+# Company deep dive
+result = client.search_query(
+    query="Latest earnings report for NVIDIA Q4 2025"
+)
+
+# Multi-model validation
+results = client.compare_models(
+    query="What are the biggest risks in the semiconductor industry?",
+    models=["openai/gpt-5.2", "anthropic/claude-3-5-sonnet"]
+)
+```
+
+### 趋势分析
+
+```python
+# Current trends with web search
+result = client.research_query(
+    query="Emerging trends in sustainable investing and ESG adoption rates",
+    reasoning_effort="high",
+    max_tokens=2000
+)
+
+# Stream for real-time updates
+client.stream_query(
+    query="Latest developments in quantum computing commercialization",
+    use_search=True
+)
+```
+
+### 多轮研究
+
+```python
+# Build context across multiple queries
+messages = [
+    {"role": "user", "content": "What is the current state of fusion energy?"},
+    {"role": "assistant", "content": "...previous response..."},
+    {"role": "user", "content": "Which companies are leading in this space?"}
+]
+
+result = client.conversation(
+    messages=messages,
+    use_search=True
+)
+```
+
+## 最佳实践
+
+1. **大多数研究任务默认使用 research_query()** - 它将网络搜索与高强度推理相结合
+2. **使用流式传输** 在面向用户的应用中展示进度
+3. **比较模型** 用于关键决策或当质量至上时
+4. **设置合理的 max_tokens** - 摘要用 1000，深度分析用 2000 以上
+5. **跟踪成本** - 通过 `result["cost"]` 和 `result["tokens"]` 访问
+6. **优雅地处理错误** - 始终检查结果中的 "error" 键
+
+## API 参考
+
+完整的 API 文档参见 [reference.md](reference.md)，或查看 `scripts/perplexity_client.py` 以获取：
+- 完整的方法签名
+- 附加参数
+- CLI 使用示例
+- 实现细节
+
+## 命令行用法
+
+从技能目录运行：
+
+```bash
+# Research mode
+python scripts/perplexity_client.py research "Your question"
+
+# Web search
+python scripts/perplexity_client.py search "Your question"
+
+# Streaming
+python scripts/perplexity_client.py stream "Your question"
+
+# Compare models
+python scripts/perplexity_client.py compare "Your question"
+```

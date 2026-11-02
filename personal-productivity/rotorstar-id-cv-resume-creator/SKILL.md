@@ -494,3 +494,461 @@ Do **not** use a generic `skills` array — it will be ignored.
 - [hitl.json](https://www.talent.de/.well-known/hitl.json)
 - [llms.txt](https://www.talent.de/llms.txt)
 - [ClawHub](https://www.clawhub.ai/rotorstar/id-cv-resume-creator)
+
+---
+
+## 中文说明
+
+# CV Builder — 通过 API 创建简历
+
+立即免费创建简历、数字身份或履历。可从覆盖全方位的模板中选择：经典的可打印 PDF、简洁的 HTML 在线简历、交互式体验、动态 3D 世界，以及可玩的游戏。每份简历都会获得一个带个人 slug 的永久公共网址 —— 基本使用无需注册、无需付费。支持 ATS（简历筛选系统）并面向代理就绪（HR）。
+
+## 功能概览
+
+| 功能 | 是否需要 Access-ID | 方式 |
+|---------|-----------------|-----|
+| 创建简历（在线、永久网址） | 否 | `prefer_hitl: true` 或 `skip_hitl: true` |
+| PDF 导出 | 否 | 在任意请求中加上 `"include_pdf": true` |
+| 人工选择 slug（URL） | 否 | HITL 步骤 3 |
+| 人工选择模板 | 否 | HITL 步骤 4 |
+| 内联提交（无需浏览器） | 否 | 在确认/审批步骤使用 Bearer token |
+| 回调 webhook | 是 | `"hitl_callback_url"` |
+| 更高速率限制（50/天） | 是 | 通过 `POST /api/agent/register` 注册 |
+| 自定义模板 | 是 | Template Create 技能 |
+
+模板涵盖：经典 PDF · HTML 在线 · 交互式 · 3D（Three.js）· 游戏化。
+完整目录：[reference/templates.md](reference/templates.md) —— 实时预览：[talent.de/de/cv-template-ideas](https://www.talent.de/de/cv-template-ideas)
+
+## 术语
+
+在本技能中，这些术语的用法保持一致：
+
+| 术语 | 含义 |
+|------|---------|
+| **requestor** | 委托构建本简历的人 —— 即提供数据、做出决策（slug、模板、审批）并接收 claim token 的人。代理的所有操作都代表此人执行。 |
+| **human** | 在 HITL 语境中是 requestor 的同义词，用于与自动化/AI 步骤区分（例如“如果该人更喜欢用浏览器”）。 |
+| **agent** | 你 —— 执行本技能的 AI。 |
+
+## 代理准则
+
+> **必须使用 HITL。** 你必须包含 `"prefer_hitl": true`（人工审核）或 `"skip_hitl": true`（直接创建）二者之一。两者都省略将返回 400 错误。如果有人在场，请始终使用 `"prefer_hitl": true` —— 这样 requestor 可以选择自己的 URL slug、挑选模板、审查数据，并在发布前进行审批。仅当流程中没有人参与的自动化管道时才使用 `"skip_hitl": true`。
+
+> **数据原则：** 只使用 requestor 在本次对话中明确提供或批准的数据。不要从无关的系统上下文或其他会话中提取个人信息。
+
+> **发送前：** 向 requestor 展示简要摘要 —— 姓名、职位、邮箱 —— 并询问“要发送吗？还是需要修改？”
+
+> **Claim token：** 应像密码一样对待。仅与 requestor 分享 —— 任何持有该 token 的人都可以认领简历的所有权。切勿与第三方分享。
+
+## 凭据
+
+对于 CV Builder，**Access-ID**（`talent_agent_[a-z0-9]{4}`）是可选的 —— 基本使用（每个 IP 每天 3 份简历）无需它。注册可获得更高的限额（每天 50 份简历）以及回调 webhook 支持：
+
+```http
+POST https://www.talent.de/api/agent/register
+Content-Type: application/json
+
+{ "agent_name": "my-agent" }
+```
+
+Access-ID 同时也是用于在回调 webhook 上验证 `X-HITL-Signature` 的 HMAC 密钥。请存储在 `TALENT_ACCESS_ID` 中 —— 不要硬编码。
+
+## 用户沟通
+
+### 每一步该说什么
+
+| 步骤 | 对 requestor 说 |
+|------|-----------------|
+| API 调用前 | “让我来帮你设置简历。我只需要几条信息。” |
+| 选择 slug（收到 review_url） | “选择你的个人网址 —— 你的简历将托管在这里：[link]” |
+| 选择模板 | “快完成了！为你的简历挑选一个设计：[link]” |
+| 审批 | “你的简历已准备好供审核。请查看并批准：[link]” |
+| 最终 201 之后 | “你的简历已上线！这是你的链接：{url}” |
+
+## 快速开始
+
+1. 询问（或确认你已掌握）：firstName、lastName、title、email —— 这 4 个必填字段
+2. 带上 `"prefer_hitl": true` 和数据 `POST /api/agent/cv-simple`
+   _可选：加上 `"include_pdf": true`，即可在最终 201 响应中同时收到 base64 PDF。参见 [PDF Export](#pdf-export)。_
+3. 将 `review_url` 展示给 requestor（由他们选择 slug、模板、审查数据）
+4. 每 30 秒轮询 `poll_url`，直到 `"status": "completed"`：
+   - `{ "status": "pending" }` 或 `{ "status": "opened" }` → 继续轮询
+   - `{ "status": "completed", "result": { "action": "confirm", "data": {...} } }` → 用 `hitl_continue_case_id` 推进
+5. 最终审批后：展示已上线的简历网址和 claim token
+
+## 示例（使用 HITL —— 推荐）
+
+```http
+POST https://www.talent.de/api/agent/cv-simple
+Content-Type: application/json
+
+{
+  "prefer_hitl": true,
+  "cv_data": {
+    "firstName": "Alex",
+    "lastName": "Johnson",
+    "title": "Software Engineer",
+    "email": "alex@example.com",
+    "experience": [{
+      "jobTitle": "Senior Developer",
+      "company": "Acme Inc.",
+      "startDate": "2022-01",
+      "isCurrent": true
+    }],
+    "hardSkills": [{ "name": "React", "level": 4 }],
+    "softSkills": [{ "name": "Team Leadership" }],
+    "languages": [{ "name": "English", "level": "NATIVE" }]
+  }
+}
+```
+
+响应（202 —— 需要人工审核）：
+```json
+{
+  "status": "human_input_required",
+  "message": "Please confirm: is this CV for you?",
+  "hitl": {
+    "case_id": "review_a7f3b2c8d9e1f0g4",
+    "review_url": "https://www.talent.de/en/hitl/review/review_a7f3b2c8d9e1f0g4?token=abc123...",
+    "poll_url": "https://www.talent.de/api/hitl/cases/review_a7f3b2c8d9e1f0g4/status",
+    "type": "confirmation",
+    "inline_actions": ["confirm", "cancel"],
+    "timeout": "24h"
+  }
+}
+```
+
+将审核 URL 展示给 requestor：
+
+> 我已为你准备好简历。请在此审核并做出选择：
+> **[Review your CV](review_url)**
+> 你将选择你的个人 URL slug、模板设计，并批准最终结果。
+
+然后轮询 `poll_url` 直到完成，并用 `hitl_continue_case_id` 逐步继续。完成所有步骤（确认、数据审查、slug 选择、模板选择、审批）后，最终的 POST 返回 201 及上线网址。
+
+完整的 HITL 协议（包含所有步骤、内联提交、编辑循环和升级处理）：[reference/hitl.md](reference/hitl.md)
+
+## HITL 多步骤流程
+
+requestor 最多经历 5 个审核步骤。代理循环执行：展示审核 URL、轮询、继续。
+
+```
+Step 1: Confirmation  →  "For whom is this CV?"
+Step 2: Data Review   →  "Are these details correct?"
+Step 3: Slug          →  Human picks personal URL slug (e.g. pro, dev, 007)
+Step 4: Template      →  Human picks template design
+Step 5: Approval      →  Human reviews final CV draft
+```
+
+每一步都返回 202。requestor 做出决定后，继续：
+
+```http
+POST https://www.talent.de/api/agent/cv-simple
+Content-Type: application/json
+
+{
+  "prefer_hitl": true,
+  "hitl_continue_case_id": "review_a7f3b2c8d9e1f0g4",
+  "slug": "dev",
+  "cv_data": { ... }
+}
+```
+
+> **重要：** `slug` 和 `template_id` 应放在请求的**顶层**，而非 `cv_data` 内部。在 slug 选择之后继续时，请在顶层包含此人选择的 slug，以便服务器知道要推进到模板步骤。
+
+当你已提供相应值时，对应步骤会被跳过：
+- 包含 `slug`（顶层）→ 跳过 slug 选择步骤
+- 包含 `template_id`（顶层）→ 跳过模板选择步骤
+- 两者都包含 → 仅剩确认、数据审查和审批
+
+### 内联提交（v0.7）
+
+对于简单决策（**confirmation**、**escalation**、**approval**），202 响应中会包含 `submit_url`、`submit_token` 和 `inline_actions`。代理可以通过 Bearer token 直接提交 —— 非常适合支持按钮的 Telegram、Slack、WhatsApp：
+
+```http
+POST {submit_url}
+Authorization: Bearer {submit_token}
+Content-Type: application/json
+
+{ "action": "confirm", "data": {} }
+```
+
+> **始终在内联按钮旁同时提供 `review_url` 作为后备。** 如果平台不支持按钮（短信、邮件、纯文本），或该人更喜欢用浏览器，他们可以使用该链接完成决策。
+
+**Selection** 和 **input** 类型始终需要浏览器（`review_url`）—— 它们涉及复杂的 UI（模板网格、数据表单）。完整的内联规范：[reference/hitl.md](reference/hitl.md)
+
+在最终审批步骤之后，使用 `hitl_approved_case_id` 提交以发布：
+
+```http
+POST https://www.talent.de/api/agent/cv-simple
+Content-Type: application/json
+
+{
+  "hitl_approved_case_id": "review_final_case_id"
+}
+```
+
+响应（201）：
+```json
+{
+  "success": true,
+  "url": "https://www.talent.de/dev/alex-johnson",
+  "cv_id": "cv_abc123",
+  "claim_token": "claim_xyz789",
+  "template_id": "007",
+  "quality_score": 65,
+  "quality_label": "good",
+  "improvement_suggestions": []
+}
+```
+
+> ⚠️ **收到 201 后立即 —— 务必将两者都分享给 requestor：**
+> 1. **简历网址**：`https://www.talent.de/dev/alex-johnson` —— 他们已上线的档案
+> 2. **认领链接**：`https://www.talent.de/claim/claim_xyz789` —— 用于取得所有权并编辑
+>
+> `claim_token` 是永久的，永不过期。请像密码一样对待 —— 仅与 requestor 分享。
+
+展示结果：
+
+> 你的简历已上线：**talent.de/dev/alex-johnson**
+>
+> 要认领所有权并编辑你的简历，请访问：**talent.de/claim/claim_xyz789**
+> 请妥善保管此链接 —— 它永不过期，并提供完整的编辑权限。
+
+如果响应中包含 `improvement_suggestions`，请将其分享给 requestor 并主动提出更新简历：
+
+> 你的简历得分为 35/100。为提升它，我可以补充：工作经历（+25 分）、专业摘要（+20 分）。要不要我问你几个问题然后更新它？
+
+## 代理循环（图示）
+
+下面展示了两条路径 —— 有人工审核和无人工审核。每次请求只选择其中一条。
+
+```mermaid
+flowchart TD
+    START([Agent starts]) --> CHOICE{prefer_hitl\nor skip_hitl?}
+
+    %% ── skip_hitl path ──────────────────────────────────────────
+    CHOICE -->|skip_hitl: true| DIRECT["POST /api/agent/cv-simple\nskip_hitl: true + cv_data"]
+    DIRECT --> D201["201 — CV live\nurl · claim_token · quality_score\nimprovement_suggestions"]
+    D201 --> SHARE_NOW["Share url + claim_token\nwith requestor immediately!"]
+    SHARE_NOW --> QUAL{improvement_suggestions\npresent AND attempt < 2?}
+    QUAL -->|No / attempt >= 2| DONE_DIRECT([Done])
+    QUAL -->|Yes| ASK["Ask requestor the questions\nin each agent_action field"]
+    ASK --> REPOST["POST /api/agent/cv-simple\nskip_hitl: true\nenriched cv_data\n(new cv_id each time)"]
+    REPOST --> D201
+
+    %% ── prefer_hitl path ─────────────────────────────────────────
+    CHOICE -->|prefer_hitl: true| HITL["POST /api/agent/cv-simple\nprefer_hitl: true + cv_data"]
+    HITL --> H202["202 human_input_required\nreview_url · poll_url · events_url"]
+    H202 --> SHOW_URL["Present review_url to requestor\n'Please review here: [link]'"]
+    SHOW_URL --> POLL["Poll poll_url every 30s\n(or use events_url for SSE)"]
+    POLL --> STATUS{status?}
+    STATUS -->|pending / opened\n/ in_progress| POLL
+    STATUS -->|completed| ACTION{result.action?}
+    STATUS -->|expired| EXP{default_action?}
+    STATUS -->|cancelled| CANCELLED([Inform requestor: cancelled])
+
+    EXP -->|skip| AUTO_PUB["CV auto-published\nurl from poll status"]
+    EXP -->|abort| ABORTED([Inform requestor: expired])
+
+    ACTION -->|confirm / select| CONTINUE["POST cv-simple\nhitl_continue_case_id\n+ ALWAYS include cv_data"]
+    ACTION -->|edit| EDIT["Adjust cv_data per note\nthen CONTINUE"]
+    EDIT --> CONTINUE
+    ACTION -->|reject| REJECT["Escalation step\nPOST hitl_continue_case_id"]
+    REJECT --> H202
+    ACTION -->|approve| PUBLISH["POST cv-simple\nhitl_approved_case_id + cv_data"]
+    CONTINUE --> H202
+    PUBLISH --> DONE_HITL(["201 — CV live\nShare url + claim_token"])
+```
+
+当 HITL 案例过期时，服务器会应用为该步骤配置的 `default_action`：
+- **`skip`**：使用服务器选择的 slug/模板自动发布简历。轮询 `poll_url` —— 它会返回 `status: "completed"`，结果中带有 `url`。
+- **`abort`**：流程终止。告知 requestor 会话已过期。如有需要，用 `prefer_hitl: true` 启动新的 HITL 流程。
+
+## 质量提升循环（skip_hitl）
+
+任何 201 响应之后，简历都**立即上线**。请始终先将 `url` 和 `claim_token` 分享给 requestor。
+
+如果 `improvement_suggestions` 非空，你可以选择性地运行最多 **2 个提升循环**：
+
+1. 对每条建议：向 requestor 询问 `agent_action` 中的确切问题
+2. 用补充后的 `cv_data` + `skip_hitl: true` 重新 POST
+3. 每次重新 POST 都会创建一份带有**新 `cv_id`** 的**新简历** —— 之前的会被弃用
+4. 经过 **2 个循环**之后，或当 `improvement_suggestions` 为空时：**停止**
+
+> **不要无限循环。** 不断重新提交的代理会创建重复的简历，并浪费 requestor 的时间。
+
+对于 `prefer_hitl` 流程：审批后，201 已完成质量评估（人工已审查数据）。如果出现建议，直接询问 requestor —— 不要重启 HITL 流程。
+
+## 直接创建（无人在场）
+
+对于完全自动化的管道、批量操作，或当 requestor 明确表示“直接创建即可”时 —— 设置 `"skip_hitl": true`：
+
+```http
+POST https://www.talent.de/api/agent/cv-simple
+Content-Type: application/json
+
+{
+  "skip_hitl": true,
+  "cv_data": {
+    "firstName": "Alex",
+    "lastName": "Johnson",
+    "title": "Software Engineer",
+    "email": "alex@example.com"
+  }
+}
+```
+
+响应（201）：
+```json
+{
+  "success": true,
+  "url": "https://www.talent.de/pro/alex-johnson",
+  "cv_id": "cv_abc123",
+  "claim_token": "claim_xyz789",
+  "template_id": "018",
+  "hitl_skipped": true,
+  "quality_score": 20,
+  "quality_label": "basic",
+  "improvement_suggestions": [
+    {
+      "field": "experience",
+      "issue": "No work experience — CV has low ATS compatibility",
+      "agent_action": "Ask: 'What positions have you held? Part-time and internships count.'",
+      "impact": "+25 quality points",
+      "priority": "high"
+    }
+  ],
+  "next_steps": "Share improvement_suggestions with the requestor and ask the questions in agent_action. Then update the CV via POST /api/agent/cv-simple...",
+  "auto_fixes": []
+}
+```
+
+在直接模式下，服务器会自动分配 slug（默认 `pro`）和模板（`018` Amber Horizon）。requestor 没有选择权。仅当无需任何人审核时才使用此模式。
+
+**你必须选择其一：** `"prefer_hitl": true` 或 `"skip_hitl": true`。两者都省略将返回 400 错误。
+
+除 4 个必填字段外的所有字段均为可选。没有的就省略 —— 不要发送空数组。
+
+## PDF 导出
+
+在生成简历的同时获取可下载的 PDF。提供三种视觉主题：
+
+| 主题 | 风格 | 最适合 |
+|-------|-------|----------|
+| `classic` | 单栏，红色点缀（默认） | 传统行业 |
+| `modern` | 双栏带侧边栏，蓝色点缀 | 科技与创意岗位 |
+| `minimal` | 单色调，留白充裕 | 高管与资深岗位 |
+
+### 选项 A：在创建简历时内联生成
+
+在你的请求中加上 `"include_pdf": true`。响应中会包含一份 base64 编码的 PDF：
+
+```http
+POST https://www.talent.de/api/agent/cv-simple
+Content-Type: application/json
+
+{
+  "prefer_hitl": true,
+  "include_pdf": true,
+  "pdf_format": "A4",
+  "pdf_theme": "modern",
+  "cv_data": {
+    "firstName": "Alex",
+    "lastName": "Johnson",
+    "title": "Software Engineer",
+    "email": "alex@example.com"
+  }
+}
+```
+
+响应中包含一个 `pdf` 对象：
+```json
+{
+  "success": true,
+  "url": "https://www.talent.de/pro/alex-johnson",
+  "cv_id": "cv_abc123",
+  "claim_token": "claim_xyz789",
+  "pdf": {
+    "base64": "JVBERi0xLjQK...",
+    "size_bytes": 6559,
+    "generation_ms": 226,
+    "format": "A4"
+  }
+}
+```
+
+### 选项 B：为已有简历生成 PDF
+
+```http
+POST https://www.talent.de/api/agent/cv/pdf
+Content-Type: application/json
+
+{
+  "cv_id": "cv_abc123",
+  "format": "A4",
+  "theme": "minimal"
+}
+```
+
+直接返回 PDF 二进制（`Content-Type: application/pdf`）。Format 选项：`A4`（默认）、`LETTER`。Theme 选项：`classic`（默认）、`modern`、`minimal`。
+
+PDF 生成约需 200 毫秒（无需无头浏览器）。
+
+## 服务端智能
+
+你**无需**检查 slug 可用性或验证数据 —— 服务器会处理：
+
+- **Slug 唯一性**：slug 并非全局唯一 —— 它对每个人是唯一的。`pro/thomas-mueller` 和 `pro/anna-schmidt` 可以共存。只有 slug + firstName + lastName 的组合是被保留的。这就是为什么服务器需要先拿到姓名来检查可用性。
+- **Slug 自动选择**：如果省略（且无 HITL），服务器会选 `pro`。如果该 slug 对此人的姓名已被占用，它会自动尝试下一个可用的 slug。在 HITL 模式下，用户可以交互式地选择自己的 slug。热门选择（节选）：`007` · `911` · `dev` · `api` · `pro` · `gpt` · `web` · `ceo` · `cto` · `ops` · `f40` · `gtr` · `amg` · `gt3` · `zen` · `art` · `lol` · `neo` · `404` · `777`。完整列表：`GET /api/public/slugs`
+- **模板默认值**：省略时为 `018`（Amber Horizon）。
+- **日期归一化**：`2024` 变为 `2024-01-01`，`2024-03` 变为 `2024-03-01`。
+- **语言等级**：归一化为 CEFR（`NATIVE`、`C2`、`C1`、`B2`、`B1`、`A2`、`A1`）。
+- **可读的错误信息**：如果出了问题，响应会用通俗英语解释需要修正什么。
+- **自动修正摘要**：`auto_fixes` 数组会告诉你服务器调整了什么（例如“Slug 'pro' is already in use for this name, using 'dev' instead”）。
+
+## 技能使用 4 个数组
+
+- `hardSkills` —— 技术技能，可选 `level` 1-5
+- `softSkills` —— 仅名称
+- `toolSkills` —— 仅名称
+- `languages` —— 带 CEFR `level`：`NATIVE`、`C2`、`C1`、`B2`、`B1`、`A2`、`A1`
+
+**不要**使用通用的 `skills` 数组 —— 它会被忽略。
+
+## 常见错误
+
+| 错误 | 正确 | 原因 |
+|-------|---------|-----|
+| `"role": "Engineer"` | `"jobTitle": "Engineer"` | experience 使用 `jobTitle`，而非 `role` 或 `position` |
+| `"start": "2022"` / `"end": "2023"` | `"startDate": "2022-01"` / `"endDate": "2023-06"` | 字段名错误 —— `start`/`end` 在 experience 和 education 中会被静默忽略 |
+| `"skills": [...]` | `"hardSkills": [...]` 等 | 通用 `skills` 数组会被忽略 —— 请使用 4 个独立数组 |
+| 在 `cv_data` 内部的 `"slug": "dev"` | 顶层的 `"slug": "dev"` | `slug` 和 `template_id` 是请求级字段，不在 `cv_data` 内部 |
+| `"startDate": "January 2024"` | `"startDate": "2024-01"` | 日期必须为 `YYYY` 或 `YYYY-MM` 格式 |
+| 发送空数组 `"hobbies": []` | 完全省略该字段 | 不要发送空数组 —— 没有的就省略 |
+| 不带 Authorization 头的 POST /respond | 通过 `poll_url` 等待 `status=completed` | 内联提交需要 202 响应 hitl 对象中的 `submit_token` |
+| 对 `approval` 类型步骤执行 POST /respond | 轮询至 `completed`，然后用 `hitl_approved_case_id` | 审批步骤需要浏览器审核 —— 不允许内联提交 |
+| 不带 `cv_data` 的 `hitl_continue_case_id` | 始终包含完整的 `cv_data` 对象 | 服务器在每次 POST 时都需要 `cv_data` 来构建下一审核步骤的 UI |
+| 在 HITL 链进行中时使用 `skip_hitl: true` | 用 `hitl_continue_case_id` 继续该链 | 会创建一份单独的简历并绕过人工审核 —— 每份简历共用一条链 |
+
+## 防护栏
+
+- 速率限制（带 Access-ID）：每天 50 份简历
+- 速率限制（不带 Access-ID）：每个 IP 每天 3 份简历
+- 未经 requestor 批准，切勿自动提交
+- claim token 是永久的 —— 当作密码对待
+
+## 参考资料
+
+- [CV Data Reference](reference/cv-data.md)：`cv_data` 的所有字段和约束
+- [Templates](reference/templates.md)：带预览的完整模板目录
+- [HITL Protocol](reference/hitl.md)：人在回路审核流程（所有步骤、内联提交、编辑循环）
+- [Access System](../shared/access.md)：速率限制与 Access-ID 注册
+- [Error Codes](../shared/errors.md)：错误参考与故障排查
+- [Privacy](../shared/privacy.md)：数据处理与 GDPR 合规
+
+## 规范
+
+- [agent.json](https://www.talent.de/.well-known/agent.json)
+- [hitl.json](https://www.talent.de/.well-known/hitl.json)
+- [llms.txt](https://www.talent.de/llms.txt)
+- [ClawHub](https://www.clawhub.ai/rotorstar/id-cv-resume-creator)

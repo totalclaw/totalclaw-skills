@@ -79,3 +79,82 @@ Keep a changelog; avoid rebuilding.
 - **Evidence-first**: recommendations must cite sources.
 - **Narrow first**: one wedge, one channel, one metric.
 - **Legal/ToS**: prefer public sources / allowed APIs; avoid bypassing logins or CAPTCHAs.
+
+---
+
+## 中文说明
+
+# YC “新方式”（交付 → 分发 → 学习）
+
+## 目标
+快速（以天而非周计）将一个想法变成**一个正在运行的分发循环**，使用能够**衡量真实需求**的最小产品。
+
+## 工作流（默认）
+### 0) 明确赌注（2 分钟）
+填写这句话：
+- **为了具有 [痛点] 的 [谁]**，我们通过 **[渠道]** 提供 **[承诺]**，而当 **[指标]** 达到 **[阈值]** 时，我们就知道它奏效了。
+
+如果缺失，使用 `references/experiment-brief.md`。
+
+### 1) 选择一个窄楔子
+优先选择具有以下特征的楔子：
+- 高意图（人们已经在搜索/购买）
+- 清晰的对象（SKU、列表、模板）
+- 易于用证据证明（链接、截图、时间戳）
+
+输出：
+- 1 个主楔子 + 1 个备用楔子
+- 3 个用户故事
+
+### 2) 先选择一个分发渠道
+只挑选一个：
+- **SEO**（内容库 + 内部链接）
+- **新闻通讯**（每周摘要）
+- **社区**（允许发帖的 Reddit/Discord/论坛）
+
+在某一个渠道显示出信号之前，**不要**构建更多渠道。
+
+### 3) 交付能够衡量的最小 MVP
+默认 MVP：
+- SEO 网站：10 个页面（2 个变现页面 + 8 个支撑页面）
+- 新闻通讯：1 期 + 注册 + 归档
+- 工具页面：1 个带邮箱采集的计算器/清单
+
+包含：
+- 清晰的 CTA
+- 分析
+- 证据链接（避免“AI 说”）
+
+使用 `references/landing-page-checklist.md` 和 `references/seo-10-page-plan.md`。
+
+### 4) 埋点与决策规则
+只跟踪最少的指标：
+- **流量 → CTA 点击率 → 外链点击 →（可选）购买**
+- 发布所需时间 / 每周页面数（吞吐量）
+
+定义停止/迭代规则：
+- 如果点击率低 → 修复承诺/文案
+- 如果点击率高但无转化 → 修复报价/定价/信任
+- 如果 7 天后仍无流量 → 是分发问题（而非产品问题）
+
+使用 `references/weekly-loop.md`。
+
+### 5) 每周迭代循环
+每周：
+1) 加倍投入 1 件奏效的事
+2) 砍掉 1 件没奏效的事
+3) 增加 1 个新实验
+
+保留变更日志；避免重建。
+
+## 输出模板（逐字使用这些）
+- 实验简报：`references/experiment-brief.md`
+- 落地页清单：`references/landing-page-checklist.md`
+- SEO 10 页计划：`references/seo-10-page-plan.md`
+- 每周循环：`references/weekly-loop.md`
+
+## 护栏
+- **先分发再系统**：在有信号之前不要过度自动化。
+- **证据优先**：建议必须引用来源。
+- **先窄后宽**：一个楔子、一个渠道、一个指标。
+- **法律/服务条款**：优先使用公开来源 / 允许的 API；避免绕过登录或 CAPTCHA。

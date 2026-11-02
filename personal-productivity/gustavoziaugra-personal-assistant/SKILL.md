@@ -294,3 +294,263 @@ Criado por **Gustavo (GustavoZiaugra)** com OpenClaw
 
 📋 **Your personal assistant, just for you.**
 📋 **Seu assistente pessoal, só para você.**
+
+---
+
+## 中文说明
+
+# Personal Assistant（个人助手）
+
+## 概述
+
+生成个性化的每日简报，包含晨间激励、优先事项、习惯追踪和晚间反思。聚焦于生产力和身心健康，复杂度极低。
+
+## 快速开始
+
+```bash
+# Generate daily briefing
+python3 scripts/daily_briefing.py --location Columbus --summary
+
+# Save to file
+python3 scripts/daily_briefing.py --output daily_briefing.json
+```
+
+## 工作流程
+
+### 晨间例程
+
+用一份结构化的简报开始你的一天：
+
+1. **激励：** 带着意图积极开始
+2. **天气：** 查看当天的天气状况
+3. **优先事项：** 设定最重要的 3 项任务
+4. **习惯：** 追踪每日目标
+
+### 一天之中
+
+将简报作为你的参考：
+- 查看优先事项清单
+- 标记已完成的习惯
+- 休息并保持充足水分
+
+### 晚间回顾
+
+用反思结束你的一天：
+- 我完成了什么？
+- 我对什么心怀感激？
+- 我可以改进什么？
+- 设定明天的优先事项
+
+## 用法
+
+### 生成简报
+
+```bash
+python3 scripts/daily_briefing.py --location Columbus --summary
+```
+
+输出：
+
+```
+📋 Daily Briefing - 2026-02-11 (Wednesday)
+
+🌅 Good Morning!
+Start your day with focus and intention.
+
+🌡 Weather Check
+Check the weather in Columbus before heading out.
+
+🎯 Today's Focus
+Top 3 priorities:
+1. _____________________________
+2. _____________________________
+3. _____________________________
+
+✅ Daily Habits
+☐ Morning routine
+☐ Hydration goals
+☐ Learning time
+☐ Evening review
+
+💚 Self-Care
+Remember to take breaks and stay hydrated.
+
+🌙 Evening Review
+1. What did I accomplish today?
+2. What am I grateful for?
+3. What could I have done better?
+4. Tomorrow's top priority?
+```
+
+### 参数
+
+| 参数 | 说明 | 默认值 |
+|-----------|-------------|----------|
+| `--location` | 你所在的城市 | `--location Miami` |
+| `--output` | 输出文件 | `--output briefing.json` |
+| `--summary` | 打印可读输出 | `--summary` |
+
+## 每日自动化
+
+使用 OpenClaw cron 设置晨间简报：
+
+```bash
+# Every day at 7 AM
+openclaw cron add \
+  --schedule "0 7 * * *" \
+  --tz "America/New_York" \
+  --message "Generate my daily briefing"
+```
+
+或手动运行：
+
+```bash
+# Morning (7 AM)
+python3 scripts/daily_briefing.py --location Columbus --summary
+
+# Evening (9 PM)
+python3 scripts/daily_briefing.py --location Columbus --summary
+```
+
+## 输出格式
+
+### JSON 结构
+
+```json
+{
+  "generated_at": "2026-02-11T07:00:00.000Z",
+  "location": "Columbus",
+  "date": "2026-02-11",
+  "weekday": "Wednesday",
+  "sections": [
+    {
+      "title": "🌅 Good Morning!",
+      "content": "Start your day...",
+      "type": "motivation"
+    }
+  ]
+}
+```
+
+## 关键板块
+
+### 🌅 晨间激励
+带着专注和意图积极开始你的一天。
+
+### 🎯 今日焦点
+最重要的 3 项优先事项，并留有填写你自己任务的空间。
+
+### ✅ 每日习惯
+追踪用于个人发展的反复出现的每日目标。
+
+### 💚 自我照护
+关于补水、休息和工作生活平衡的提醒。
+
+### 🌙 晚间反思
+用于成长与感恩的结构化反思问题。
+
+## 功能特性
+
+- ✅ 简单快速
+- 📝 人类可读的输出
+- 🎨 带 emoji 的板块
+- 🌍 感知所在位置
+- 💾 用于自动化的 JSON 导出
+- 📅 感知星期几
+
+## 工作原理
+
+1. **日期与位置：** 获取当前日期和你所在的位置
+2. **板块生成：** 创建 5 个关键板块
+3. **格式化：** 将输出结构化以便于阅读
+4. **保存：** 导出为 JSON 以供集成
+
+## 使用场景
+
+### 个人生产力
+
+用一份结构化的简报开始每个清晨，以设定焦点和优先事项。
+
+### 个人发展
+
+利用习惯追踪和晚间反思来建立自我觉察与成长。
+
+### 远程工作
+
+在居家办公时，通过简报和休息来维持结构和自我照护。
+
+### 身心健康
+
+通过定期的补水和休息提醒，保持对自我照护的关注。
+
+## 理念
+
+此技能遵循极简生产力原则：
+- 聚焦于真正重要的事
+- 简单优于复杂
+- 一致性 > 强度
+- 进步，而非完美
+
+## 资源
+
+### scripts/daily_briefing.py
+生成包含所有板块的每日简报的主脚本。
+
+### references/productivity.md
+关于个人生产力与习惯养成的技巧与方法。
+
+## 依赖
+
+**无！**
+
+仅使用 Python 标准库 —— 无需任何外部依赖。
+
+## 提示
+
+### 晨间例程
+
+- 喝咖啡时阅读你的简报
+- 在前一晚填好优先事项
+- 保持简单 —— 最多 3 项优先事项
+
+### 晚间例程
+
+- 花 5 分钟进行反思
+- 写下明天的优先事项
+- 每天练习感恩
+
+### 养成习惯
+
+- 从 1-2 个习惯开始
+- 聚焦于一致性，而非强度
+- 用视觉化方式追踪（使用 ☐/☑）
+
+## 个性化定制
+
+### 添加新板块
+
+编辑 `scripts/daily_briefing.py` 并添加到 `generate_briefing()` 函数中。
+
+### 修改板块
+
+每个板块包含：标题、内容、类型。按需自定义。
+
+## 许可证
+
+MIT License - 可自由用于个人和商业用途。
+
+## 致谢
+
+由 **Gustavo (GustavoZiaugra)** 使用 OpenClaw 创建
+
+- 简单的生产力框架
+- 聚焦于个人身心健康
+- 极简且实用的方法
+
+---
+
+**在 ClawHub.com 发现此技能及更多 OpenClaw 技能**
+
+⭐ **如果你觉得有用，请为此仓库点星！**
+
+📋 **你的个人助手，专为你打造。**

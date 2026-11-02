@@ -264,3 +264,240 @@ API가 설정되지 않으면 로컬 LLM + RAG 파이프라인으로 폴백한�
 - `/api/keys/*` 엔드포인트는 **localhost 전용** (관리자 API)
 - 외부 노출 시 반드시 nginx 리버스 프록시 + 접근 제어 사용
 - 카카오 웹훅: HTTP 200 반환은 카카오 플랫폼 요구사항 (재시도 방지)
+
+---
+
+## 中文说明
+
+# Raon OS — 创业伙伴 (v0.7.10)
+
+## 安装要求
+
+- **Python 3.9+**（macOS 默认内置，无需单独安装）
+- **Node.js 18+**（用于运行 `npx @yeomyeonggeori/raon-os`）
+- **LLM API 密钥**（以下之一，按优先级排序）：
+
+| 环境变量 | 说明 | 备注 |
+|----------|------|------|
+| `OPENROUTER_API_KEY` | **第 1 优先** — OpenClaw 支持的所有模型 | 推荐 |
+| `GEMINI_API_KEY` | **第 2 优先** — Google Gemini + 嵌入 | |
+| `ANTHROPIC_API_KEY` | **第 3 优先** — Claude | |
+| `OPENAI_API_KEY` | **第 4 优先** — GPT + 嵌入 | |
+| Ollama 本地 | 自动检测（无密钥时） | 可选 — `raon.sh install-model` |
+
+- **向量检索**：若有 `GEMINI_API_KEY` 或 `OPENAI_API_KEY` 则自动启用。若无，则以 BM25 关键词检索方式运行。
+
+## 快速开始
+
+```bash
+# 1. OpenClaw 설치
+npm install -g openclaw
+
+# 2. 스킬 설치
+openclaw skill install @yeomyeonggeori/raon-os
+
+# 3. API 키 설정 (권장: OpenRouter)
+echo "OPENROUTER_API_KEY=your-openrouter-key" >> ~/.openclaw/.env
+chmod 600 ~/.openclaw/.env  # 보안: 소유자만 읽기/쓰기
+
+# 4. 모델 override (선택) — 기본은 프로바이더별 최적 모델 자동 선택
+echo "RAON_MODEL=anthropic/claude-opus-4-5" >> ~/.openclaw/.env
+
+# 5. 연결 테스트
+python3 scripts/raon_llm.py --detect
+```
+
+## LLM 设置（`raon_llm.py`）
+
+所有 API 密钥保存在 `~/.openclaw/.env` 中（环境变量优先）：
+
+```bash
+# ~/.openclaw/.env 예시
+OPENROUTER_API_KEY=<your-key>   # 1순위 (추천)
+GEMINI_API_KEY=<your-key>          # 2순위 + 임베딩
+ANTHROPIC_API_KEY=<your-key>       # 3순위
+OPENAI_API_KEY=<your-key>              # 4순위 + 임베딩
+RAON_MODEL=google/gemini-2.5-flash  # 모델 강제 지정 (선택)
+RAON_LLM_PROVIDER=openrouter       # 프로바이더 강제 지정 (선택)
+```
+
+面向创业者的 AI 伙伴。支持将创意转化为事业的全过程。
+
+## 功能
+
+### 1. biz-plan — 商业计划书评估
+分析商业计划书（PDF/文本），提供评分 + 改进建议。
+
+```bash
+# PDF 평가
+{baseDir}/scripts/raon.sh biz-plan evaluate --file /path/to/plan.pdf
+
+# 텍스트 평가
+{baseDir}/scripts/raon.sh biz-plan evaluate --text "사업 아이디어 설명..."
+
+# JSON 형식 출력
+{baseDir}/scripts/raon.sh biz-plan evaluate --file /path/to/plan.pdf --json
+
+# 결과를 파일로 저장
+{baseDir}/scripts/raon.sh biz-plan evaluate --file /path/to/plan.pdf --output result.md
+
+# 두 사업계획서 비교 분석
+{baseDir}/scripts/raon.sh biz-plan evaluate --file plan_a.pdf --file plan_b.pdf
+
+# 개선안 생성
+{baseDir}/scripts/raon.sh biz-plan improve --file /path/to/plan.pdf
+
+# 평가 히스토리 조회
+{baseDir}/scripts/raon.sh history
+```
+
+**评估项：**
+- 问题定义及解决方案契合度
+- 市场规模及竞争分析
+- 商业模式可行性
+- 团队能力
+- 财务计划
+- 技术差异化
+
+**输出：** 满分 100 分的综合评分 + 各项评分 + 具体改进建议
+
+### 2. gov-funding — 政府扶持项目匹配
+基于初创公司画像，推荐合适的政府扶持项目。
+
+```bash
+# 매칭 (사업계획서 기반)
+{baseDir}/scripts/raon.sh gov-funding match --file /path/to/plan.pdf
+
+# 매칭 (키워드 기반)
+{baseDir}/scripts/raon.sh gov-funding match --industry "AI/SaaS" --stage "early" --region "서울"
+
+# 지원사업 상세 정보
+{baseDir}/scripts/raon.sh gov-funding info --program "TIPS"
+
+# 지원서 초안 생성
+{baseDir}/scripts/raon.sh gov-funding draft --program "TIPS" --file /path/to/plan.pdf
+
+# 지원 준비 체크리스트
+{baseDir}/scripts/raon.sh gov-funding checklist --program "TIPS" --file /path/to/plan.pdf
+```
+
+**扶持项目：** TIPS、K-Startup 大挑战赛、创业成长技术开发、预备创业套餐、初期创业套餐等
+
+### 3. investor-match — 投资者匹配（后续接入）
+根据初创公司的阶段/行业推荐投资者。
+
+```bash
+# 투자자 추천
+{baseDir}/scripts/raon.sh investor-match --stage "pre-a" --industry "AI" --amount "1M"
+```
+
+## PDF 处理（重要）
+
+如果用户直接发送 PDF，二进制内容会进入提示词从而超出 token 上限。
+**必须先提取文本后再进行评估。**
+
+```bash
+# 방법 1: evaluate.py가 내부에서 PDF 텍스트 추출
+{baseDir}/scripts/raon.sh biz-plan evaluate --file /path/to/plan.pdf
+
+# 방법 2: 전처리 스크립트
+scripts/pdf-evaluate.sh /path/to/plan.pdf
+```
+
+**当 OpenClaw 中附带 PDF 文件时：**
+1. PDF 保存到 media/inbound/
+2. 不要将 PDF 内联到提示词中（token 爆炸）
+3. 用 exec 工具执行 evaluate.py --file <경로> 进行评估
+4. 将结果传达给用户
+
+## 使用流程
+
+典型的创业者旅程：
+
+```
+1. "내 사업계획서 평가해줘" → biz-plan evaluate
+2. "어떻게 고치면 돼?" → biz-plan improve
+3. "이걸로 지원할 수 있는 정부사업 있어?" → gov-funding match
+4. "TIPS 지원서 초안 만들어줘" → gov-funding draft
+5. "투자자도 연결해줘" → investor-match
+```
+
+## Investor Match
+
+```bash
+raon.sh investor-match profile --file <pdf>
+# or
+curl -X POST http://localhost:8400/v1/investor ...
+```
+
+从投资者视角分析商业计划书，并生成吸引力画像。
+- Deal Summary（1 分钟摘要）
+- 目标投资者类型（Seed/Pre-A、Sector）
+- Investment Highlights & Red Flags
+- 路演技巧
+
+## HTTP API 服务器
+
+启动本地 REST API 服务器，可从网页聊天或外部服务进行集成：
+
+```bash
+raon.sh serve           # 기본 포트 8400
+raon.sh serve 9000      # 커스텀 포트
+```
+
+端点：
+- `GET /health` — 健康检查
+- `GET /v1/modes` — 支持的模式列表
+- `POST /v1/evaluate` — 商业计划书评估
+- `POST /v1/improve` — 商业计划书改进
+- `POST /v1/match` — 政府扶持项目匹配
+- `POST /v1/draft` — 申请书初稿（program 必填）
+- `POST /v1/checklist` — 申请准备检查（program 必填）
+- `POST /v1/investor` — 投资者画像分析
+
+请求示例：
+```bash
+curl -X POST http://localhost:8400/v1/evaluate \
+  -H "Content-Type: application/json" \
+  -d '{"text": "사업계획서 내용..."}'
+```
+
+支持 CORS（可与网页前端集成）。
+
+## API 集成
+
+当前版本以本地分析（基于 LLM 的 RAG）方式运行。
+接入 K-Startup AI API 时设置环境变量：
+
+```bash
+export RAON_API_URL="https://api.k-startup.ai"
+export RAON_API_KEY="your-api-key"
+```
+
+若未配置 API，则回退到本地 LLM + RAG 管线。
+
+## 评估标准参考
+
+各政府扶持项目的审核标准请参考 references/ 目录：
+- `references/tips-criteria.md` — TIPS 审核标准
+- `references/gov-programs.md` — 主要政府扶持项目列表及资格要求
+
+---
+
+## ⚠️ 安全与数据流
+
+### 凭据保护
+- 所有 API 密钥保存在 `~/.openclaw/.env` 中（建议 `chmod 600`）
+- 软件包中**绝不包含**真实密钥值
+
+### 数据传输
+- **默认模式（本地）**：所有数据在本地处理（Ollama LLM + 本地 RAG）
+- **SaaS 模式**（设置 `RAON_API_URL` 时）：评估请求/PDF 文本会发送到相应服务器
+  - ⚠️ 请仅设置可信赖的端点
+- **Supabase**（设置 `SUPABASE_URL` 时）：反馈/使用量数据会被存储
+  - `SUPABASE_SERVICE_KEY` 为高权限密钥，请谨慎设置
+
+### 服务器安全
+- `/api/keys/*` 端点**仅限 localhost**（管理员 API）
+- 对外暴露时务必使用 nginx 反向代理 + 访问控制
+- Kakao webhook：返回 HTTP 200 是 Kakao 平台的要求（防止重试）

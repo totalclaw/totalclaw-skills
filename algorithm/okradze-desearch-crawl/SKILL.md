@@ -83,3 +83,87 @@ Status 402, Payment Required (e.g., balance depleted)
 ## Resources
 - [API Reference](https://desearch.ai/docs/api-reference/get-web-crawl)
 - [Desearch Console](https://console.desearch.ai)
+
+---
+
+## 中文说明
+
+# 通过 Desearch 抓取网页
+
+从任何网页 URL 中提取内容。返回干净的文本或原始 HTML。
+
+## 快速开始
+
+1. 从 https://console.desearch.ai 获取 API 密钥
+2. 设置环境变量：`export DESEARCH_API_KEY='your-key-here'`
+
+## 用法
+
+```bash
+# Crawl a webpage (returns clean text by default)
+scripts/desearch.py crawl "https://en.wikipedia.org/wiki/Artificial_intelligence"
+
+# Get raw HTML
+scripts/desearch.py crawl "https://example.com" --crawl-format html
+```
+
+
+## 选项
+
+| 选项 | 描述 |
+|--------|-------------|
+| `--crawl-format` | 输出内容格式：`text`（默认）或 `html` |
+
+## 示例
+
+### 阅读一个文档页面
+```bash
+scripts/desearch.py crawl "https://docs.python.org/3/tutorial/index.html"
+```
+
+### 获取用于分析的原始 HTML
+```bash
+scripts/desearch.py crawl "https://example.com/page" --crawl-format html
+```
+
+## 响应
+
+### 示例（`format=text`，已截断，默认）
+```
+Artificial intelligence (AI) is the capability of computational systems to perform tasks that typically require human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making...
+```
+
+### 示例（`format=html`，已截断）
+```html
+<!DOCTYPE html>
+<html>
+  <head><title>Artificial intelligence - Wikipedia</title></head>
+  <body>
+    <p>Artificial intelligence (AI) is the capability of computational systems...</p>
+  </body>
+</html>
+```
+
+### 说明
+- 响应是纯文本或原始 HTML — 而非 JSON。
+- 默认格式为 `text`。仅在需要检查页面结构时才使用 `--crawl-format html`。
+- 优先使用 `text` 格式，以避免标记内容使 agent 上下文膨胀。
+
+### 错误
+状态 401，Unauthorized（例如，API 密钥缺失/无效）
+```json
+{
+  "detail": "Invalid or missing API key"
+}
+```
+
+状态 402，Payment Required（例如，余额耗尽）
+```json
+{
+  "detail": "Insufficient balance, please add funds to your account to continue using the service."
+}
+```
+
+## 资源
+- [API Reference](https://desearch.ai/docs/api-reference/get-web-crawl)
+- [Desearch Console](https://console.desearch.ai)

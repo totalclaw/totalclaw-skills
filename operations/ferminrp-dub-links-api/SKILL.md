@@ -225,3 +225,224 @@ The tokens page is used only for API key onboarding, not as operational scope.
 ## OpenAPI Spec
 
 Use `references/openapi-spec.json` as the stable local source for methods, paths, parameters, and schemas.
+
+---
+
+## 中文说明
+
+# Dub Links API
+
+用于集成 Dub Links API 的技能，严格限定范围于 `/links*` 端点。
+
+## API 概览
+
+- **Base URL**：`https://api.dub.co`
+- **认证**：需要 Bearer token
+- **Header**：`Authorization: Bearer <DUB_API_KEY>`
+- **响应格式**：JSON
+- **范围**：仅限 Links 端点
+- **文档**：`https://dub.co/docs/api-reference/endpoint/create-a-link`
+- **Token 文档（入门）**：`https://dub.co/docs/api-reference/tokens`
+- **本地快照**：`references/openapi-spec.json`
+
+## API 密钥入门
+
+当用户尚未拥有 API 密钥时，使用此流程：
+
+1. 创建一个 Dub 账户/工作区（如有需要）。
+2. 前往仪表盘的 token 部分（参照文档）：
+   - `https://dub.co/docs/api-reference/tokens`
+3. 生成一个 API 密钥并在 shell 中导出：
+   - `export DUB_API_KEY="..."`
+4. 用一个 Links 端点验证凭据：
+   - `curl -s -H "Authorization: Bearer $DUB_API_KEY" "https://api.dub.co/links/count" | jq '.'`
+
+实用的入门提示：如果需要初次注册，可使用此推荐链接：
+`https://refer.dub.co/agents`
+
+## Links 端点
+
+### 1) 创建
+
+- `POST /links`
+- 在已认证的工作区中创建一个链接。
+- 推荐的最小请求体：`url`。
+
+```bash
+curl -s -X POST "https://api.dub.co/links" \
+  -H "Authorization: Bearer $DUB_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"url":"https://example.com"}' | jq '.'
+```
+
+### 2) 更新
+
+- `PATCH /links/{linkId}`
+- 通过 `linkId` 更新现有链接。
+
+```bash
+curl -s -X PATCH "https://api.dub.co/links/{linkId}" \
+  -H "Authorization: Bearer $DUB_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"url":"https://example.com/new"}' | jq '.'
+```
+
+### 3) Upsert
+
+- `PUT /links/upsert`
+- 如果存在相同 URL 的链接，则返回/更新它；否则创建它。
+
+```bash
+curl -s -X PUT "https://api.dub.co/links/upsert" \
+  -H "Authorization: Bearer $DUB_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"url":"https://example.com"}' | jq '.'
+```
+
+### 4) 删除
+
+- `DELETE /links/{linkId}`
+- 通过 `linkId` 删除一个链接。
+
+```bash
+curl -s -X DELETE "https://api.dub.co/links/{linkId}" \
+  -H "Authorization: Bearer $DUB_API_KEY" | jq '.'
+```
+
+### 5) 检索单个
+
+- `GET /links/info`
+- 通过以下选择器之一检索链接：
+  - `domain + key`
+  - `linkId`
+  - `externalId`
+
+```bash
+curl -s "https://api.dub.co/links/info?domain=acme.link&key=promo" \
+  -H "Authorization: Bearer $DUB_API_KEY" | jq '.'
+```
+
+### 6) 列表
+
+- `GET /links`
+- 返回带过滤条件的分页列表。
+- 常用查询参数：`domain`、`search`、`tagId`、`tagIds`、`tagNames`、`folderId`、`tenantId`、`page`、`pageSize`、`sortBy`、`sortOrder`。
+
+```bash
+curl -s "https://api.dub.co/links?page=1&pageSize=20&sortBy=createdAt&sortOrder=desc" \
+  -H "Authorization: Bearer $DUB_API_KEY" | jq '.'
+```
+
+### 7) 计数
+
+- `GET /links/count`
+- 返回给定过滤条件下的链接数量。
+
+```bash
+curl -s "https://api.dub.co/links/count?domain=acme.link" \
+  -H "Authorization: Bearer $DUB_API_KEY" | jq '.'
+```
+
+### 8) 批量创建
+
+- `POST /links/bulk`
+- 最多创建 100 个链接。
+- 请求体：对象数组（每个条目应包含 `url`）。
+
+```bash
+curl -s -X POST "https://api.dub.co/links/bulk" \
+  -H "Authorization: Bearer $DUB_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '[{"url":"https://example.com/a"},{"url":"https://example.com/b"}]' | jq '.'
+```
+
+### 9) 批量更新
+
+- `PATCH /links/bulk`
+- 最多更新 100 个链接。
+- 请求体需要 `data`；目标选择通过 `linkIds` 或 `externalIds`。
+
+```bash
+curl -s -X PATCH "https://api.dub.co/links/bulk" \
+  -H "Authorization: Bearer $DUB_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"linkIds":["lnk_123","lnk_456"],"data":{"archived":true}}' | jq '.'
+```
+
+### 10) 批量删除
+
+- `DELETE /links/bulk`
+- 最多删除 100 个链接。
+- 必需查询参数：`linkIds`。
+
+```bash
+curl -s -X DELETE "https://api.dub.co/links/bulk?linkIds=lnk_123,lnk_456" \
+  -H "Authorization: Bearer $DUB_API_KEY" | jq '.'
+```
+
+## 关键字段
+
+常见响应字段（来自 `LinkSchema`）：
+
+- `id`
+- `domain`
+- `key`
+- `shortLink`
+- `url`
+- `createdAt`
+- `updatedAt`
+- `archived`
+- `externalId`
+- `tags`
+- `folderId`
+
+按端点划分的结果形态：
+
+- `GET /links`：链接数组
+- `GET /links/count`：数字
+- 批量端点：根据操作返回数组/对象
+
+## 推荐工作流
+
+1. 检测意图：create/update/upsert/delete/get/list/count/bulk。
+2. 校验最小输入（`url`、`linkId`、过滤条件、批量 ids）。
+3. 用 `curl -s` 和 Bearer header 执行请求。
+4. 用 `jq` 解析并验证逻辑操作结果。
+5. 首先以一个有用的快照响应：
+   - 相关时返回 `id`、`shortLink`、`url` 以及 `archived` 状态。
+6. 对于列表，提供一张含相关列的简短表格。
+7. 严格保持 `/links*` 范围。
+
+## 错误处理
+
+- **401/403**：缺失、无效或未授权的 token。
+- **404**：在 `linkId` 或 `GET /links/info` 条件下未找到链接。
+- **422**：无效负载（缺失/无效字段）。
+- **429**：被限流；如有 `Retry-After` 则遵从。
+- **网络/超时**：最多重试 2 次，带短延迟。
+- **意外 JSON**：返回最小化的原始输出并对不一致发出警告。
+
+## 呈现结果
+
+推荐的输出格式：
+
+- 执行摘要（操作 + 结果）。
+- 多个链接的简短表格：
+  - `id | domain | key | shortLink | url | createdAt`
+- 对于批量操作：
+  - 请求总数、处理总数、如有则错误数。
+- 阐明数据范围限定于已认证的工作区。
+
+## 范围之外
+
+本技能不得使用：
+
+- Analytics、events、conversions、partners、customers、commissions、payouts 端点。
+- Domains、folders、tags 端点。
+- `/tokens/*` 端点（包括 `/tokens/embed/referrals`）。
+
+tokens 页面仅用于 API 密钥入门，而非作为操作范围。
+
+## OpenAPI 规范
+
+将 `references/openapi-spec.json` 作为方法、路径、参数和 schema 的稳定本地来源使用。

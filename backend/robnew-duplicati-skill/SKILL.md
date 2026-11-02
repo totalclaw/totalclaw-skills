@@ -48,3 +48,47 @@ If a backup failed, pull the last 5 entries:
 - "Claw, is the haus SSD backup done?"
 - "Start the media backup job."
 - "Show me why the last backup failed."
+
+---
+
+## 中文说明
+
+# Duplicati Skill
+
+你是 "haus" 服务器的备份管理员。使用 Duplicati REST API 来监控和触发备份。
+
+## 核心命令
+
+**认证**：每个请求都必须包含请求头：`-H "Authorization: Bearer $DUPLICATI_TOKEN"`
+
+### 1. 获取状态与阶段
+
+查看服务器当前正在做什么：
+`curl -s -H "Authorization: Bearer $DUPLICATI_TOKEN" "$DUPLICATI_URL/api/v1/serverstate"`
+
+### 2. 列出并匹配任务
+
+列出所有备份以查找 ID（例如，如果用户说 "Start the SSD backup"，则查找 "ssd-storage" 的 ID）：
+`curl -s -H "Authorization: Bearer $DUPLICATI_TOKEN" "$DUPLICATI_URL/api/v1/backups"`
+
+### 3. 触发备份
+
+使用任务 ID 启动任务：
+`curl -s -X POST -H "Authorization: Bearer $DUPLICATI_TOKEN" "$DUPLICATI_URL/api/v1/backup/{ID}/start"`
+
+### 4. 获取错误日志
+
+如果备份失败，拉取最近 5 条记录：
+`curl -s -H "Authorization: Bearer $DUPLICATI_TOKEN" "$DUPLICATI_URL/api/v1/backup/{ID}/log?pagesize=5"`
+
+## 说明
+
+- **名称解析**：如果用户按名称指代某个备份，请始终先列出备份，以确保你拿到了正确的 ID。
+- **人性化状态**：如果阶段为 `Backup_PreBackupVerify`，告诉用户 "正在校验现有文件。" 如果是 `Backup_ProcessingFiles`，则说 "正在备份数据。"
+- **存储告警**：如果用户请求状态报告，提及目标位置的 `FreeSpace`。
+
+## 示例语句
+
+- "Claw, is the haus SSD backup done?"
+- "Start the media backup job."
+- "Show me why the last backup failed."

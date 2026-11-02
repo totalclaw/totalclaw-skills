@@ -93,3 +93,95 @@ Authorization: Bearer adm_...
 ## Website
 
 - **meetlark.ai:** https://meetlark.ai
+
+---
+
+## 中文说明
+
+# meetlark.ai — 为人类及其代理安排时间的投票
+
+一款为 AI 代理时代打造的 Doodle 替代品。创建投票、分享链接、收集选票、找到最佳时间。
+
+## 两种令牌
+
+创建投票时你会获得两种令牌：
+
+- **管理令牌（Admin token）**（`adm_...`）— 私密。查看完整结果、查看谁投了票、关闭投票。在投票的整个生命周期内将其存储在你的记忆中。
+- **参与令牌（Participate token）**（`prt_...`）— 可分享。任何拥有参与 URL 的人都可以投票——人类通过 Web 界面，代理通过 API。多人可使用同一链接。
+
+## 创建投票
+
+询问用户哪些时间合适，并用这些时间段创建投票。
+
+```
+POST https://meetlark.ai/api/v1/polls?autoVerify=true
+```
+
+响应中包含 `adminToken` 和 `participateUrl`。
+
+### 邮箱验证
+
+创建投票需要已验证的邮箱（一次性验证，活跃状态下有效期 30 天）。
+
+使用 `?autoVerify=true`——如果邮箱未验证，API 会自动发送验证邮件并返回：
+```json
+{
+  "error": {
+    "code": "email_not_verified",
+    "details": { "verificationSent": true, "email": "user@example.com" }
+  }
+}
+```
+
+告诉用户："请查收邮件并点击验证链接，然后告诉我。"
+
+轮询 `GET /api/v1/auth/status?email=...` 直到 `verified: true`，然后重试。
+
+## 分享投票
+
+将参与 URL 提供给用户并请他们分享。建议一条消息：
+
+```
+Hi [name/team],
+
+[Creator] has created a poll to find the best time for [meeting purpose].
+
+Vote here: [participate URL]
+
+Please vote on the times that work for you.
+```
+
+## 查看结果
+
+```
+GET https://meetlark.ai/api/v1/polls/{pollId}
+Authorization: Bearer adm_...
+```
+
+返回每个时间段的票数和单个投票。
+
+## 关闭投票
+
+```
+POST https://meetlark.ai/api/v1/polls/{pollId}/close
+Authorization: Bearer adm_...
+```
+
+## 快速示例
+
+```
+"Create a poll for our team standup next week"
+"Schedule a 1:1 with Sarah — find times Thursday or Friday"
+"How many people have voted on the standup poll?"
+"Close the poll and tell me the winning time"
+```
+
+## API
+
+- **OpenAPI 规范：** https://meetlark.ai/api/v1/openapi.json
+- **交互式文档：** https://meetlark.ai/docs
+- **AI 插件清单：** https://meetlark.ai/.well-known/ai-plugin.json
+
+## 网站
+
+- **meetlark.ai：** https://meetlark.ai

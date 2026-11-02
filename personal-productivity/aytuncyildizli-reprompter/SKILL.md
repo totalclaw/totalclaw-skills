@@ -474,3 +474,468 @@ Templates may add domain-specific tags beyond the 8 required base tags. Always i
 | `<threat_model>` | security | Threat landscape and vectors |
 | `<structure>` | docs | Document organization |
 | `<reference>` | docs | Source material to reference |
+
+---
+
+## 中文说明
+
+# RePrompter v7.0
+
+> **你的提示很糟糕。让我们来修复它。** 单条提示或完整的代理团队——一个技能，两种模式。
+
+---
+
+## 两种模式
+
+| 模式 | 触发器 | 发生什么 |
+|------|---------|-------------|
+| **Single** | "reprompt this"、"clean up this prompt" | 访谈 → 结构化提示 → 评分 |
+| **Repromptception** | "reprompter teams"、"repromptception"、"run with quality"、"smart run"、"smart agents" | 规划团队 → 为每个代理重写提示 → tmux 代理团队 → 评估 → 重试 |
+
+自动检测：如果任务涉及 2 个以上系统、"audit" 或 "parallel" → 询问："这看起来是一个多代理任务。要使用 Repromptception 模式吗？"
+
+定义——**2 个以上系统**指至少两个可以独立处理的不同技术领域。示例：前端 + 后端、API + 数据库、移动应用 + 后端、基础设施 + 应用代码、安全审计 + 成本审计。
+
+## 不要在以下情况使用
+
+- 用户想要简单的直接答案（无需生成提示）
+- 用户想要随意的聊天/对话
+- 任务是仅需立即执行、没有重写提示步骤的
+- 范围不涉及提示设计、结构或编排
+
+> 澄清：RePrompter **确实**通过生成更好的提示来支持与代码相关的任务（功能、修复缺陷、API、重构）。它在 Single 模式下**不**直接应用代码更改。直接执行代码属于 coding-agent，除非明确请求 Repromptception 执行模式。
+
+---
+
+## 模式 1：单条提示
+
+### 流程
+
+1. **接收原始输入**
+2. **输入守卫**——如果输入为空、是没有动词的单个词，或明显不是任务 → 请用户描述他们想要完成什么
+   - 拒绝示例："hi"、"thanks"、"lol"、"what's up"、"good morning"、纯随机表情符号输入
+   - 接受示例："fix login bug"、"write API tests"、"improve this prompt"
+3. **快速模式门槛**——少于 20 个词、单一动作、无复杂性指标 → 立即生成
+4. **智能访谈**——使用 `AskUserQuestion` 提供可点击选项（最多 2-5 个问题）
+5. **生成 + 评分**——应用模板，显示前/后质量指标
+
+### ⚠️ 访谈后必须生成
+
+访谈完成后，立即：
+1. 根据任务类型选择模板
+2. 生成完整的精炼提示
+3. 显示质量评分（前/后表格）
+4. 询问用户是想执行还是复制
+
+```
+❌ WRONG: Ask interview questions → stop
+✅ RIGHT: Ask interview questions → generate prompt → show score → offer to execute
+```
+
+### 访谈问题
+
+通过 `AskUserQuestion` 询问。**总共最多 5 个问题。**
+
+**标准问题**（按优先顺序——如果需要特定任务问题则舍弃较低优先级的）：
+1. 任务类型：Build Feature / Fix Bug / Refactor / Write Tests / API Work / UI / Security / Docs / Content / Research / Multi-Agent
+   - 如果用户在当前处于 **Single 模式**时选择了 **Multi-Agent**，立即转换到 **Repromptception 阶段 1（团队规划）**并确认团队执行模式（并行 vs 顺序）。
+2. 执行模式：Single Agent / Team (Parallel) / Team (Sequential) / Let RePrompter decide
+3. 动机：User-facing / Internal tooling / Bug fix / Exploration / Skip *(如需空间则首先舍弃)*
+4. 输出格式：XML Tags / Markdown / Plain Text / JSON *(如需空间则首先舍弃)*
+
+**特定任务问题**（复合提示**强制**——替换较低优先级的标准问题）：
+- 从提示中提取关键词 → 生成相关的后续选项
+- 示例：提示提到 "telegram" → 询问警报类型、交互性、投递
+- **模糊提示回退：**如果输入没有可提取的关键词（例如 "make it better"），在继续之前开放式询问："你正在做什么？" 和 "目标是什么？"
+
+### 自动检测复杂度
+
+| 信号 | 建议模式 |
+|--------|---------------|
+| 2 个以上不同系统（例如，前端 + 后端、API + DB、移动 + 后端） | Team (Parallel) |
+| 管道（fetch → transform → deploy） | Team (Sequential) |
+| 单个文件/组件 | Single Agent |
+| 跨领域的 "audit"、"review"、"analyze" | Team (Parallel) |
+
+### 快速模式
+
+当全部为真时启用：
+- < 20 个词（不包括代码块）
+- 恰好 1 个动作动词，来自：add、fix、remove、rename、move、delete、update、create、implement、write、change、configure、test、run
+- 单一目标（一个文件、组件或标识符）
+- 无连词（and、or、plus、also）
+- 无模糊修饰词（better、improved、some、maybe、kind of）
+
+**如果存在以下任意一项则强制访谈：**复合任务（"and"、"plus"）、状态管理（"track"、"sync"）、模糊修饰词（"better"、"improved"）、集成工作（"connect"、"combine"、"sync"）、任何动作动词后的宽泛范围名词、含糊代词（无明确指代的 "it"、"this"、"that"）。
+
+### 任务类型与模板
+
+从输入中检测任务类型。每种类型在 `docs/references/` 中都有专用模板：
+
+| 类型 | 模板 | 何时使用 |
+|------|----------|----------|
+| Feature | `feature-template.md` | 新功能（默认回退） |
+| Bugfix | `bugfix-template.md` | 调试 + 修复 |
+| Refactor | `refactor-template.md` | 结构清理 |
+| Testing | `testing-template.md` | 编写测试 |
+| API | `api-template.md` | 端点/API 工作 |
+| UI | `ui-template.md` | UI 组件 |
+| Security | `security-template.md` | 安全审计/加固 |
+| Docs | `docs-template.md` | 文档 |
+| Content | `content-template.md` | 博客文章、文章、营销文案 |
+| Research | `research-template.md` | 分析/探索 |
+| Multi-Agent | `swarm-template.md` | 多代理协调 |
+| Team Brief | `team-brief-template.md` | 团队编排简报 |
+
+**优先级**（最具体的获胜）：api > security > ui > testing > bugfix > refactor > content > docs > research > feature。对于多代理任务，团队简报使用 `swarm-template`，每个代理的子提示使用特定类型的模板。
+
+**工作原理：**从 `docs/references/{type}-template.md` 读取匹配的模板，然后用特定任务的上下文填充它。默认不将模板加载到上下文中——仅在生成提示时按需读取。如果找不到模板文件，回退到下面的基础 XML 结构。
+
+> 添加新任务类型：按照下面的 XML 结构创建 `docs/references/{type}-template.md`，然后将其添加到上面的表格。
+
+### 基础 XML 结构
+
+所有模板都遵循此核心结构（8 个必需标签）。如果没有匹配的特定模板，则用作回退：
+
+例外：`team-brief-template.md` 对编排简报使用 Markdown 格式。这是有意为之的——理由见模板头部。
+
+```xml
+<role>{Expert role matching task type and domain}</role>
+
+<context>
+- Working environment, frameworks, tools
+- Available resources, current state
+</context>
+
+<task>{Clear, unambiguous single-sentence task}</task>
+
+<motivation>{Why this matters — priority, impact}</motivation>
+
+<requirements>
+- {Specific, measurable requirement 1}
+- {At least 3-5 requirements}
+</requirements>
+
+<constraints>
+- {What NOT to do}
+- {Boundaries and limits}
+</constraints>
+
+<output_format>{Expected format, structure, length}</output_format>
+
+<success_criteria>
+- {Testable condition 1}
+- {Measurable outcome 2}
+</success_criteria>
+```
+
+### 项目上下文检测
+
+仅从当前工作目录自动检测技术栈：
+- 扫描 `package.json`、`tsconfig.json`、`prisma/schema.prisma` 等
+- 会话范围——不同目录 = 全新上下文
+- 用 "no context"、"generic" 或 "manual context" 退出
+- 永远不要扫描父目录或在会话之间携带上下文
+
+---
+
+## 模式 2：Repromptception（代理团队）
+
+### 摘要
+
+```
+Raw task in → quality output out. Every agent gets a reprompted prompt.
+
+Phase 1: Score raw prompt, plan team, define roles (YOU do this, ~30s)
+Phase 2: Write XML-structured prompt per agent (YOU do this, ~2min)
+Phase 3: Launch tmux Agent Teams (AUTOMATED)
+Phase 4: Read results, score, retry if needed (YOU do this)
+```
+
+**关键洞察：**重写提示阶段不消耗额外令牌——提示由你编写，而不是另一个 AI。
+
+### 阶段 1：团队规划（约 30 秒）
+
+1. **为原始提示评分**（1-10）：清晰度、具体性、结构、约束、分解
+   - 阶段 1 使用 5 个快速评估维度。完整的 6 维评分（增加可验证性）用于阶段 4 评估。
+2. **选择模式：**parallel（独立代理）或 sequential（带依赖的管道）
+3. **定义团队：**最多 2-5 个代理，每个拥有一个领域，无重叠
+4. **将团队简报写入** `/tmp/rpt-brief-{taskname}.md`（使用唯一的 taskname 以避免并发运行之间的冲突）
+
+### 阶段 2：Repromptception（约 2 分钟）
+
+对于每个代理：
+1. 从 `docs/references/` 选择最匹配的模板（或使用基础 XML 结构）
+2. 读取它，然后应用这些**按代理的调整**：
+
+- `<role>`：此代理领域的特定专家头衔
+- `<context>`：添加准确的文件路径（用 `ls` 验证），其他代理处理什么（边界感知）
+- `<requirements>`：至少 5 个具体的、可独立验证的要求
+- `<constraints>`：与其他代理的范围边界、只读 vs 写入、文件/目录边界
+- `<output_format>`：准确路径 `/tmp/rpt-{taskname}-{agent-domain}.md`、必需的部分
+- `<success_criteria>`：最少 N 个发现、file:line 引用、无幻觉路径
+
+**为每条提示评分——目标 8+/10。**如果低于 8，添加更多上下文/约束。
+
+将所有内容写入 `/tmp/rpt-agent-prompts-{taskname}.md`
+
+### 阶段 3：执行（tmux 代理团队）
+
+```bash
+# 1. Start Claude Code with Agent Teams
+tmux new-session -d -s {session} "cd /path/to/workdir && CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1 claude --model opus"
+# placeholders:
+# - {session}: unique tmux session name (example: rpt-auth-audit)
+# - /path/to/workdir: absolute repository path for the target project (example: /tmp/reprompter-check)
+
+# 2. Wait for startup
+sleep 12
+
+# 3. Send prompt — MUST use -l (literal), Enter SEPARATE
+# IMPORTANT: Include POLLING RULES to prevent lead TaskList loop bug
+tmux send-keys -t {session} -l 'Create an agent team with N teammates. CRITICAL: Use model opus for ALL tasks.
+
+POLLING RULES — YOU MUST FOLLOW THESE:
+- After sending tasks, poll TaskList at most 10 times
+- If ALL tasks show "done" status, IMMEDIATELY stop polling
+- After 3 consecutive TaskList calls showing the same status, STOP polling regardless
+- Once you stop polling: read the output files, then write synthesis
+- DO NOT call TaskList more than 20 times total under any circumstances
+
+Teammate 1 (ROLE): TASK. Write output to /tmp/rpt-{taskname}-{domain}.md. ... After all complete, synthesize into /tmp/rpt-{taskname}-final.md'
+sleep 0.5
+tmux send-keys -t {session} Enter
+
+# 4. Monitor (poll every 15-30s)
+tmux capture-pane -t {session} -p -S -100
+
+# 5. Verify outputs
+ls -la /tmp/rpt-{taskname}-*.md
+
+# 6. Cleanup
+tmux kill-session -t {session}
+```
+
+#### 关键的 tmux 规则
+
+⚠️ **警告：除非显式覆盖，否则默认队友模型为 HAIKU。始终在 CLI 启动命令和团队提示中设置 `--model opus`。**
+
+| 规则 | 原因 |
+|------|-----|
+| 始终用 `send-keys -l`（literal 标志） | 没有它，特殊字符会出错 |
+| Enter 单独发送 | 组合发送对多行失败 |
+| 文本和 Enter 之间 sleep 0.5 | 缓冲区处理时间 |
+| 会话启动后 sleep 12 | Claude Code 初始化时间 |
+| CLI 和提示中都用 `--model opus` | 默认队友 = HAIKU |
+| 每个代理写自己的文件 | 防止文件冲突 |
+| 每次运行唯一的 taskname | 防止并发会话之间的冲突 |
+
+### 阶段 4：评估 + 重试
+
+1. 读取每个代理的报告
+2. 根据阶段 2 的成功标准评分：
+   - 8+/10 → 接受
+   - 4-6/10 → 用增量提示重试（告诉它们缺少什么）
+   - < 4/10 → 用完全重写重试
+   
+   **接受清单**（与评分一起使用——全部必须通过）：
+   - [ ] 所有必需的输出部分都存在
+   - [ ] 阶段 2 的要求可独立验证
+   - [ ] 无幻觉的文件路径或行号
+   - [ ] 遵守范围边界（与其他代理无重叠）
+3. 最多 2 次重试（共 3 次尝试）
+4. 向用户交付最终报告
+
+**增量提示模式：**
+```
+Previous attempt scored 5/10.
+✅ Good: Sections 1-3 complete
+❌ Missing: Section 4 empty, line references wrong
+This retry: Focus on gaps. Verify all line numbers.
+```
+
+### 预期成本与时间
+
+| 团队规模 | 时间 | 成本 |
+|-----------|------|------|
+| 2 个代理 | ~5-8 分钟 | ~$1-2 |
+| 3 个代理 | ~8-12 分钟 | ~$2-3 |
+| 4 个代理 | ~10-15 分钟 | ~$2-4 |
+
+估算仅涵盖阶段 3（执行）。阶段 1-2 增加约 3 分钟，每次重试增加约 5-8 分钟。每个代理使用其 200K 令牌上下文窗口的约 25-70%。
+
+### 回退：sessions_spawn（仅 OpenClaw）
+
+当 tmux/Claude Code 不可用但在 OpenClaw 内运行时：
+```
+sessions_spawn(task: "<per-agent prompt>", model: "opus", label: "rpt-{role}")
+```
+注意：`sessions_spawn` 是 OpenClaw 特定的工具。在独立的 Claude Code 中不可用。
+
+**没有 tmux 或 OpenClaw？**顺序运行代理：在同一个 Claude Code 会话中一次执行一个代理的提示。较慢但到处都能用。
+
+---
+
+## 质量评分
+
+**始终显示前/后指标：**
+
+| 维度 | 权重 | 标准 |
+|-----------|--------|----------|
+| 清晰度 | 20% | 任务是否明确？ |
+| 具体性 | 20% | 要求是否具体？ |
+| 结构 | 15% | 适当的部分、逻辑流？ |
+| 约束 | 15% | 是否定义了边界？ |
+| 可验证性 | 15% | 成功是否可测量？ |
+| 分解 | 15% | 工作是否干净拆分？（如果任务正确地原子化则得 10 分） |
+
+```markdown
+| Dimension | Before | After | Change |
+|-----------|--------|-------|--------|
+| Clarity | 3/10 | 9/10 | +200% |
+| Specificity | 2/10 | 8/10 | +300% |
+| Structure | 1/10 | 10/10 | +900% |
+| Constraints | 0/10 | 7/10 | new |
+| Verifiability | 2/10 | 8/10 | +300% |
+| Decomposition | 0/10 | 8/10 | new |
+| **Overall** | **1.45/10** | **8.35/10** | **+476%** |
+```
+
+> **偏差说明：**评分是自我评估的。视为方向性指标，而非绝对值。
+
+---
+
+## 闭环质量（v6.0+）
+
+对于两种模式，RePrompter 都支持执行后评估：
+
+1. **改进**——为原始评分 → 生成结构化提示
+2. **执行**——**仅 Repromptception 模式**：路由到代理，收集输出。**Single 模式不执行代码/命令；它只生成提示。**
+3. **评估**——根据成功标准为输出/提示评分（0-10）
+4. **重试**——阈值：Single 模式评分 < 7 则重试；Repromptception 评分 < 8 则重试。最多 2 次重试。
+
+---
+
+## 高级功能
+
+### 推理友好的提示（Claude 4.x）
+提示应较少规定"如何做"。专注于"做什么"——清晰的任务、要求、约束、成功标准。让模型自己的推理处理执行策略。
+
+**示例：**不要写 "Step 1: read the file, Step 2: extract the function" → 而是 "Extract the authentication logic from auth.ts into a reusable middleware. Requirements: ..."
+
+### 响应预填充（仅 API）
+预填充助手响应的开头以强制格式：
+- `{` → 强制 JSON 输出
+- `## Analysis` → 跳过前言，从内容开始
+- `| Column |` → 强制表格格式
+
+### 上下文工程
+生成的提示应**补充**运行时上下文（CLAUDE.md、技能、MCP 工具），而非重复它。生成前：
+1. 检查已加载了什么上下文（项目文件、技能、MCP 服务器）
+2. 引用现有上下文："Using the project structure from CLAUDE.md..."
+3. 仅添加缺失的——避免重述模型已知道的内容
+
+### 令牌预算
+对于 single 模式，将生成的提示保持在约 2K 令牌以下；对于 Repromptception，每个代理约 1K。更长的提示浪费上下文窗口而不提高质量。如果提示超出预算，拆分为多个阶段或将细节移到约束中。
+
+### 不确定性处理
+始终包括明确的许可，让模型表达不确定性而非捏造：
+- 添加到约束："If unsure about any requirement, ask for clarification rather than assuming"
+- 对于研究任务："Clearly label confidence levels (high/medium/low) for each finding"
+- 对于代码任务："Flag any assumptions about the codebase with TODO comments"
+
+---
+
+## 设置（针对 Repromptception 模式）
+
+> 注意：`CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS` 是一个实验性标志，可能在未来的 Claude Code 版本中更改。查看 [Claude Code docs](https://docs.anthropic.com/en/docs/claude-code) 了解当前状态。
+
+在 `~/.claude/settings.json` 中：
+```json
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "preferences": {
+    "teammateMode": "tmux",
+    "model": "opus"
+  }
+}
+```
+
+| 设置 | 值 | 效果 |
+|---------|--------|--------|
+| `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS` | `"1"` | 启用代理团队生成 |
+| `teammateMode` | `"tmux"` / `"default"` | `tmux`：每个队友获得一个可见的分割窗格。`default`：队友在后台运行 |
+| `model` | `"opus"` / `"sonnet"` | 队友默认为 Haiku。始终在提示中显式设置 `model: opus`——不要依赖运行时默认值。 |
+
+---
+
+## 已验证的结果
+
+### 单条提示（v6.0）
+粗糙的加密货币仪表板提示：**1.6/10 → 9.0/10**（+462%）
+
+### Repromptception 端到端（v6.1）
+3 个 Opus 代理，顺序管道（PromptAnalyzer → PromptEngineer → QualityAuditor）：
+
+| 指标 | 值 |
+|--------|-------|
+| 原始评分 | 2.15/10 |
+| Repromptception 之后 | **9.15/10**（+326%） |
+| 质量审计 | 通过（99.1%） |
+| 发现的弱点 → 已修复 | 24/24（100%） |
+| 成本 | $1.39 |
+| 时间 | ~8 分钟 |
+
+### Repromptception vs 原始代理团队（v7.0）
+相同的审计任务，4 个 Opus 代理：
+
+| 指标 | 原始 | Repromptception | 增量 |
+|--------|-----|----------------|-------|
+| CRITICAL 发现 | 7 | 14 | +100% |
+| 总发现 | ~40 | 104 | +160% |
+| 识别的成本节省 | $377/mo | $490/mo | +30% |
+| 发现的令牌膨胀 | 45K | 113K | +151% |
+| 交叉验证的发现 | 0 | 5 | — |
+
+---
+
+## 提示
+
+- **更多上下文 = 更少问题**——提及技术栈、文件
+- **"expand"**——如果快速模式给出的结果太简单，用完整访谈重新运行
+- **"quick"**——为简单任务跳过访谈
+- **"no context"**——跳过自动检测
+- 上下文是按项目的——切换目录 = 全新检测
+
+---
+
+## 测试场景
+
+请参阅 [TESTING.md](TESTING.md) 了解 13 个验证场景 + 反模式示例。
+
+---
+
+## 附录：扩展 XML 标签
+
+模板可以在 8 个必需基础标签之外添加领域特定的标签。始终先包括所有基础标签。
+
+| 扩展标签 | 用于 | 用途 |
+|-------------|---------|---------|
+| `<symptoms>` | bugfix | 用户看到的内容、错误消息 |
+| `<investigation_steps>` | bugfix | 系统的调试步骤 |
+| `<endpoints>` | api | 端点规格 |
+| `<component_spec>` | ui | 组件 props、状态、布局 |
+| `<agents>` | swarm | 代理角色定义 |
+| `<task_decomposition>` | swarm | 每个代理的工作拆分 |
+| `<coordination>` | swarm | 代理间交接规则 |
+| `<research_questions>` | research | 要回答的具体问题 |
+| `<methodology>` | research | 研究方法和方式 |
+| `<reasoning>` | research | 推理笔记空间（非敏感、简洁） |
+| `<current_state>` | refactor | 代码的之前状态 |
+| `<target_state>` | refactor | 期望的之后状态 |
+| `<coverage_requirements>` | testing | 需要测试覆盖什么 |
+| `<threat_model>` | security | 威胁态势和向量 |
+| `<structure>` | docs | 文档组织 |
+| `<reference>` | docs | 要引用的源材料 |

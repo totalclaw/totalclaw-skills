@@ -660,3 +660,651 @@ See the test server's `verifySIWARequest()` for a full reference implementation.
 
 - **[assets/MEMORY.md.template](assets/MEMORY.md.template)** — Template for the agent's public identity memory file
 - **[assets/registration-template.json](assets/registration-template.json)** — Starter registration file template
+
+---
+
+## 中文说明
+
+# 8004 Agent Skill v0.0.1
+
+在链上注册 AI 代理（ERC-8004），并通过 **SIWA（Sign In With Agent，通过代理登录）** 对其进行身份验证。
+
+## 概览
+
+ERC-8004（"Trustless Agents"，无需信任的代理）提供三个链上注册中心，作为每条链上的单例部署：
+
+- **身份注册中心（Identity Registry）** — ERC-721 NFT。每个代理获得唯一的 `agentId`（tokenId）和一个指向 JSON 注册文件的 `agentURI`。
+- **声誉注册中心（Reputation Registry）** — 来自客户端对代理的反馈信号（评分、标签）。
+- **验证注册中心（Validation Registry）** — 第三方验证者的证明（zkML、TEE、质押重执行）。
+
+**SIWA（Sign In With Agent）** 是一种挑战-应答身份验证协议（受 SIWE / EIP-4361 启发），代理通过签署一条结构化消息来证明其对某个 ERC-8004 身份的所有权。参见 [references/siwa-spec.md](references/siwa-spec.md)。
+
+---
+
+## 安全架构
+
+> **完整细节**：[references/security-model.md](references/security-model.md)
+
+代理的私钥是其链上身份的根基。必须保护它免受提示注入、意外暴露和文件系统窥探。
+
+### 原则：私钥永远不进入代理进程
+
+所有签名都委托给一个 **密钥环代理服务器（keyring proxy server）** ——一个独立进程，持有加密后的私钥，仅暴露经过 HMAC 认证的签名端点。代理可以请求签名，但永远无法提取密钥，即使在完全被攻陷的情况下（通过提示注入实现任意代码执行）也是如此。
+
+```
+Agent Process                     Keyring Proxy Server (port 3100)
+(auto-detected from               (holds encrypted private key)
+ KEYRING_PROXY_URL)
+
+createWallet()
+  |
+  +--> POST /create-wallet
+       + HMAC-SHA256 header  ---> Generates key, encrypts to disk
+                              <-- Returns { address } only
+
+signMessage("hello")
+  |
+  +--> POST /sign-message
+       + HMAC-SHA256 header  ---> Validates HMAC + timestamp (30s window)
+                                  Loads key, signs, discards key
+                              <-- Returns { signature, address }
+```
+
+**为何这是安全的：**
+
+| 属性 | 详情 |
+|---|---|
+| **密钥隔离** | 私钥存在于独立的操作系统进程中；永不进入代理内存 |
+| **传输认证** | 对 method + path + body + timestamp 进行 HMAC-SHA256；30 秒重放窗口 |
+| **审计跟踪** | 每个签名请求都记录时间戳、端点、来源 IP、成功/失败 |
+| **攻陷限制** | 即使代理被完全接管，也只能请求签名——无法提取密钥 |
+
+**环境变量：**
+
+| 变量 | 使用方 | 用途 |
+|---|---|---|
+| `KEYRING_PROXY_URL` | Agent | 代理服务器 URL——私有（如 `http://keyring-proxy:3100`）或公开 |
+| `KEYRING_PROXY_SECRET` | 双方 | HMAC 共享密钥 |
+| `KEYRING_PROXY_PORT` | Proxy server | 监听端口（默认：3100） |
+| `AGENT_PRIVATE_KEY` | Proxy server | 十六进制编码的私钥（0x...）——使用已有钱包而非生成新钱包 |
+| `KEYSTORE_PASSWORD` | Proxy server | 加密文件密钥库的密码（使用 `AGENT_PRIVATE_KEY` 时不需要） |
+
+> **自动检测**：当设置了 `KEYRING_PROXY_URL` 时，`KEYSTORE_BACKEND` 会自动默认为 `proxy`——无需手动设置。当代理服务器上设置了 `AGENT_PRIVATE_KEY` 时，`KEYSTORE_BACKEND` 默认为 `env`。
+>
+> 代理服务器默认使用 AES 加密的 V3 JSON Keystore（scrypt KDF）存储密钥。若要改用已有钱包，请在代理服务器上设置 `AGENT_PRIVATE_KEY`——密钥在运行时保存在内存中（无需加密文件）。
+
+### Keystore API
+
+`@buildersgarden/siwa/keystore` 模块仅暴露以下操作——没有任何一个会返回私钥：
+
+```
+createWallet()           → { address, backend }     // Creates key, returns ONLY address
+signMessage(msg)         → { signature, address }   // Signs via proxy, key never exposed
+signTransaction(tx)      → { signedTx, address }    // Same pattern
+signAuthorization(auth)  → SignedAuthorization       // EIP-7702 delegation signing
+getAddress()             → string                    // Public address only
+hasWallet()              → boolean
+```
+
+> 在使用 proxy 后端时，`getSigner()` **不可用**——请改用 `signMessage()` / `signTransaction()`。
+
+### 重要：安装并使用 SDK
+
+代理 **必须** 使用 `@buildersgarden/siwa` SDK 与密钥环代理交互。SDK 会自动处理 HMAC 认证。
+
+**第 1 步——安装 SDK**（如果你的环境中尚未提供）：
+
+```bash
+npm install @buildersgarden/siwa
+```
+
+**第 2 步——设置环境变量：**
+
+```
+KEYRING_PROXY_URL=https://your-keyring-proxy.up.railway.app
+KEYRING_PROXY_SECRET=<your-shared-secret>
+```
+
+**第 3 步——使用 SDK 函数**（切勿直接调用代理的 HTTP 端点）：
+
+```typescript
+import { createWallet, signMessage, getAddress } from '@buildersgarden/siwa/keystore';
+
+const info = await createWallet();           // SDK handles HMAC auth internally
+const { signature } = await signMessage(msg); // SDK handles HMAC auth internally
+const address = await getAddress();           // SDK handles HMAC auth internally
+```
+
+SDK 会从环境变量读取 `KEYRING_PROXY_URL` 和 `KEYRING_PROXY_SECRET`，并自动构造正确的 HMAC 请求头。
+
+### 后备方案：手动 HMAC 认证（不使用 SDK）
+
+如果你确实无法安装 SDK（例如非 Node.js 环境、受限运行时），可以使用下文描述的 HMAC 协议直接调用代理的 HTTP 端点。**只要可能，请优先使用 SDK。**
+
+**每个请求都需要的请求头**（`GET /health` 除外）：
+
+| 请求头 | 值 |
+|---|---|
+| `Content-Type` | `application/json` |
+| `X-Keyring-Timestamp` | 当前时间，Unix 纪元**毫秒**（如 `1738792800000`） |
+| `X-Keyring-Signature` | 载荷字符串的 HMAC-SHA256 十六进制摘要（见下） |
+
+**HMAC 载荷格式**——一个由换行符（`\n`）分隔四部分的单一字符串：
+
+```
+{METHOD}\n{PATH}\n{TIMESTAMP}\n{BODY}
+```
+
+| 部分 | 值 |
+|---|---|
+| `METHOD` | HTTP 方法，大写（始终为 `POST`） |
+| `PATH` | 端点路径（如 `/create-wallet`、`/sign-message`） |
+| `TIMESTAMP` | 与 `X-Keyring-Timestamp` 请求头相同的值 |
+| `BODY` | 原始 JSON 请求体字符串（如 `{}` 或 `{"message":"hello"}`） |
+
+**计算签名：**
+
+```
+HMAC-SHA256(secret, "POST\n/create-wallet\n1738792800000\n{}") → hex digest
+```
+
+**时间戳窗口：** 服务器会拒绝时间戳与服务器时间相差超过 **30 秒** 的请求。
+
+**示例——创建钱包（不使用 SDK 的 Node.js）：**
+
+```typescript
+import crypto from 'crypto';
+
+const PROXY_URL = process.env.KEYRING_PROXY_URL;
+const SECRET = process.env.KEYRING_PROXY_SECRET;
+
+async function proxyRequest(path: string, body: Record<string, unknown> = {}) {
+  const bodyStr = JSON.stringify(body);
+  const timestamp = Date.now().toString();
+  const payload = `POST\n${path}\n${timestamp}\n${bodyStr}`;
+  const signature = crypto.createHmac('sha256', SECRET).update(payload).digest('hex');
+
+  const res = await fetch(`${PROXY_URL}${path}`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-Keyring-Timestamp': timestamp,
+      'X-Keyring-Signature': signature,
+    },
+    body: bodyStr,
+  });
+
+  if (!res.ok) throw new Error(`${path} failed (${res.status}): ${await res.text()}`);
+  return res.json();
+}
+
+// Usage
+const wallet = await proxyRequest('/create-wallet');        // { address, backend }
+const addr = await proxyRequest('/get-address');             // { address }
+const sig = await proxyRequest('/sign-message', { message: 'hello' }); // { signature, address }
+```
+
+**示例——创建钱包（Python）：**
+
+```python
+import hmac, hashlib, json, time, requests, os
+
+PROXY_URL = os.environ["KEYRING_PROXY_URL"]
+SECRET = os.environ["KEYRING_PROXY_SECRET"]
+
+def proxy_request(path, body=None):
+    if body is None:
+        body = {}
+    body_str = json.dumps(body, separators=(",", ":"))
+    timestamp = str(int(time.time() * 1000))
+    payload = f"POST\n{path}\n{timestamp}\n{body_str}"
+    signature = hmac.new(SECRET.encode(), payload.encode(), hashlib.sha256).hexdigest()
+    resp = requests.post(
+        f"{PROXY_URL}{path}",
+        headers={
+            "Content-Type": "application/json",
+            "X-Keyring-Timestamp": timestamp,
+            "X-Keyring-Signature": signature,
+        },
+        data=body_str,
+    )
+    resp.raise_for_status()
+    return resp.json()
+
+wallet = proxy_request("/create-wallet")       # {"address": "0x...", "backend": "..."}
+sig = proxy_request("/sign-message", {"message": "hello"})  # {"signature": "0x...", "address": "0x..."}
+```
+
+**可用端点：**
+
+| 端点 | 请求体 | 响应 |
+|---|---|---|
+| `POST /create-wallet` | `{}` | `{ address, backend }` |
+| `POST /has-wallet` | `{}` | `{ hasWallet: boolean }` |
+| `POST /get-address` | `{}` | `{ address }` |
+| `POST /sign-message` | `{ message: string }` | `{ signature, address }` |
+| `POST /sign-transaction` | `{ tx: { to, data, nonce, chainId, type, maxFeePerGas, ... } }` | `{ signedTx, address }` |
+| `POST /sign-authorization` | `{ auth: { chainId, address, nonce } }` | `{ signedAuthorization }` |
+| `GET /health` | — | `{ status: "ok", backend }`（无需认证） |
+
+### MEMORY.md：仅存公开数据
+
+MEMORY.md 存储代理的公开身份状态——**绝不存储私钥**：
+
+```markdown
+## Wallet
+- **Address**: `0x1234...abcd`       <- public
+- **Keystore Backend**: `proxy`      <- which backend holds the key
+- **Created At**: `2026-02-04T...`
+
+## Registration
+- **Status**: `registered`
+- **Agent ID**: `42`
+- **Agent Registry**: `eip155:84532:0x8004AA63...`
+...
+```
+
+**生命周期规则**：
+
+1. **任何操作之前**——读取 MEMORY.md。如果钱包已存在，跳过创建。如果已注册，跳过重复注册。
+2. **创建钱包之后**——将地址 + 后端信息写入 MEMORY.md。私钥只进入代理密钥库。
+3. **注册之后**——将 agentId、agentRegistry、agentURI、chainId 写入 MEMORY.md。
+4. **SIWA 登录之后**——在 Sessions 下追加会话令牌。
+
+**模板**：[assets/MEMORY.md.template](assets/MEMORY.md.template)
+
+---
+
+## 部署密钥环代理
+
+在签署任何内容之前，代理需要一个运行中的 **密钥环代理（keyring proxy）**——这个独立进程持有私钥并执行所有密码学操作。
+
+### 方案 A——Railway（推荐）
+
+使用 Railway 模板一键部署：
+
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/siwa-keyring-proxy?referralCode=ZUrs1W)
+
+这会部署一个从 `packages/keyring-proxy/Dockerfile` 构建的单一 `keyring-proxy` 服务。在 Railway 中设置以下环境变量：
+
+| 变量 | 必需 | 说明 |
+|---|---|---|
+| `KEYRING_PROXY_SECRET` | 是 | 共享的 HMAC-SHA256 密钥。必须与你的代理一致。 |
+| `KEYSTORE_PASSWORD` | 视情况 | 加密文件密钥库（默认后端）的密码。 |
+| `AGENT_PRIVATE_KEY` | 视情况 | 十六进制编码的私钥（0x...），用于改用已有钱包。 |
+
+部署后，记下代理 URL（如 `https://your-keyring-proxy.up.railway.app`）。在你的代理上将其设置为 `KEYRING_PROXY_URL`。
+
+> 包含架构细节、OpenClaw 网关设置和验证步骤的完整部署指南：[https://siwa.builders.garden/docs/deploy](https://siwa.builders.garden/docs/deploy)
+
+### 方案 B——Docker（自托管）
+
+```bash
+docker build -f packages/keyring-proxy/Dockerfile -t keyring-proxy .
+docker run -p 3100:3100 \
+  -e KEYRING_PROXY_SECRET=your-secret \
+  -e KEYSTORE_PASSWORD=your-password \
+  keyring-proxy
+```
+
+### 方案 C——本地开发
+
+```bash
+cd packages/siwa-testing
+pnpm run proxy
+```
+
+代理运行后，在代理上设置以下环境变量：
+
+```
+KEYRING_PROXY_URL=http://localhost:3100   # or your Railway URL
+KEYRING_PROXY_SECRET=your-shared-secret
+```
+
+当设置了 `KEYRING_PROXY_URL` 时，会自动检测 `proxy` 密钥库后端——无需手动设置 `KEYSTORE_BACKEND`。
+
+---
+
+## 工作流：SIGN UP（代理注册）
+
+### 第 0 步：检查 MEMORY.md + 密钥库
+
+```typescript
+import { hasWallet } from '@buildersgarden/siwa/keystore';
+import { ensureMemoryExists, hasWalletRecord, isRegistered } from '@buildersgarden/siwa/memory';
+
+ensureMemoryExists('./MEMORY.md', './assets/MEMORY.md.template');
+
+if (await hasWallet() && isRegistered('./MEMORY.md')) {
+  // Already registered — skip to SIGN IN or update
+}
+if (await hasWallet() && hasWalletRecord('./MEMORY.md')) {
+  // Wallet exists — skip to Step 2
+}
+// Otherwise proceed to Step 1
+```
+
+### 第 1 步：创建钱包（密钥进入代理，地址进入 MEMORY.md）
+
+```typescript
+import { createWallet } from '@buildersgarden/siwa/keystore';
+import { writeMemoryField } from '@buildersgarden/siwa/memory';
+
+const info = await createWallet();  // <- key created in proxy, NEVER returned
+
+// Write ONLY public data to MEMORY.md
+writeMemoryField('Address', info.address);
+writeMemoryField('Keystore Backend', info.backend);
+if (info.keystorePath) writeMemoryField('Keystore Path', info.keystorePath);
+writeMemoryField('Created At', new Date().toISOString());
+```
+
+### 第 1b 步：为钱包充值（注册前必需）
+
+**停——在任何链上交易能够成功之前，钱包必须有 ETH 用于支付 gas。** 注册、URI 更新和元数据变更都需要 gas 费。
+
+创建钱包后，你必须：
+
+1. **向用户展示钱包地址和目标链**，以便他们发送资金：
+   - 地址：`createWallet()` 或 `getAddress()` 返回的值
+   - 链：代理将要注册的链（如 Base Sepolia chainId `84532`、Base 主网 chainId `8453`）
+2. **告诉用户发送 ETH**（或该链的原生 gas 代币）到该链上的该地址。
+3. **等待用户确认**他们已为钱包充值，然后再进行注册。
+
+对于测试网，建议使用水龙头：
+- **Base Sepolia**：[Base Sepolia faucet](https://www.alchemy.com/faucets/base-sepolia) 或从 ETH Sepolia 跨链
+- **ETH Sepolia**：[Sepolia faucet](https://www.alchemy.com/faucets/ethereum-sepolia)
+
+> **在钱包充值之前，请勿尝试注册或发送任何链上交易。** 交易会因余额不足错误而失败。
+
+向用户展示的示例消息：
+
+```
+Wallet created successfully!
+
+  Address: 0x1234...abcd
+  Chain:   Base Sepolia (chainId 84532)
+
+Please send some ETH to this address on Base Sepolia to cover gas fees.
+You can use a faucet: https://www.alchemy.com/faucets/base-sepolia
+
+Let me know once the wallet is funded and I'll proceed with registration.
+```
+
+### 第 2 步：构建注册文件
+
+按照 ERC-8004 schema 创建一个 JSON 文件。以 [assets/registration-template.json](assets/registration-template.json) 作为起点。
+
+必需字段：`type`、`name`、`description`、`image`、`services`、`active`。
+
+构建完成后，更新 MEMORY.md 个人资料：
+
+```typescript
+writeMemoryField('Name', registrationFile.name);
+writeMemoryField('Description', registrationFile.description);
+```
+
+### 第 3 步：上传元数据
+
+**方案 A——IPFS（Pinata，推荐）：**
+
+```typescript
+const res = await fetch('https://api.pinata.cloud/pinning/pinJSONToIPFS', {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+    'Authorization': `Bearer ${process.env.PINATA_JWT}`
+  },
+  body: JSON.stringify({ pinataContent: registrationFile })
+});
+const { IpfsHash } = await res.json();
+const agentURI = `ipfs://${IpfsHash}`;
+```
+
+**方案 B——Base64 数据 URI：**
+
+```typescript
+const encoded = Buffer.from(JSON.stringify(registrationFile)).toString('base64');
+const agentURI = `data:application/json;base64,${encoded}`;
+```
+
+### 第 4 步：链上注册（通过代理签名）
+
+使用 proxy 后端时，代理构建交易并将签名委托给代理：
+
+```typescript
+import { signTransaction, getAddress } from '@buildersgarden/siwa/keystore';
+import { writeMemoryField } from '@buildersgarden/siwa/memory';
+
+const provider = new ethers.JsonRpcProvider(process.env.RPC_URL);
+const address = await getAddress();
+
+const IDENTITY_REGISTRY_ABI = [
+  'function register(string agentURI) external returns (uint256 agentId)',
+  'event Registered(uint256 indexed agentId, string agentURI, address indexed owner)'
+];
+
+// Build the transaction
+const iface = new ethers.Interface(IDENTITY_REGISTRY_ABI);
+const data = iface.encodeFunctionData('register', [agentURI]);
+const nonce = await provider.getTransactionCount(address);
+const feeData = await provider.getFeeData();
+
+const txReq = {
+  to: REGISTRY_ADDRESS, data, nonce, chainId,
+  type: 2,
+  maxFeePerGas: feeData.maxFeePerGas,
+  maxPriorityFeePerGas: feeData.maxPriorityFeePerGas,
+  gasLimit: (await provider.estimateGas({ to: REGISTRY_ADDRESS, data, from: address })) * 120n / 100n,
+};
+
+// Sign via proxy — key never enters this process
+const { signedTx } = await signTransaction(txReq);
+const txResponse = await provider.broadcastTransaction(signedTx);
+const receipt = await txResponse.wait();
+
+// Parse event for agentId
+for (const log of receipt.logs) {
+  try {
+    const parsed = iface.parseLog({ topics: log.topics as string[], data: log.data });
+    if (parsed?.name === 'Registered') {
+      const agentId = parsed.args.agentId.toString();
+      const agentRegistry = `eip155:${chainId}:${REGISTRY_ADDRESS}`;
+
+      // Persist PUBLIC results to MEMORY.md
+      writeMemoryField('Status', 'registered');
+      writeMemoryField('Agent ID', agentId);
+      writeMemoryField('Agent Registry', agentRegistry);
+      writeMemoryField('Agent URI', agentURI);
+      writeMemoryField('Chain ID', chainId.toString());
+      writeMemoryField('Registered At', new Date().toISOString());
+    }
+  } catch { /* skip non-matching logs */ }
+}
+```
+
+各链已部署的地址参见 [references/contract-addresses.md](references/contract-addresses.md)。
+
+### 替代方案：Agent0 SDK
+
+```typescript
+import { SDK } from 'agent0-sdk';
+import { readMemory } from '@buildersgarden/siwa/memory';
+
+// Note: Agent0 SDK takes a private key string. If using the SDK,
+// you'll need a non-proxy backend or load the key within a narrow scope.
+// Prefer the signTransaction() approach above for proxy integration.
+```
+
+### 替代方案：create-8004-agent CLI
+
+```bash
+npx create-8004-agent
+```
+
+执行 `npm run register` 后，用输出的 agentId 更新 MEMORY.md。
+
+---
+
+## 工作流：SIGN IN（SIWA——通过代理登录）
+
+完整规范：[references/siwa-spec.md](references/siwa-spec.md)
+
+### 第 0 步：从 MEMORY.md 读取公开身份
+
+```typescript
+import { readMemory, isRegistered } from '@buildersgarden/siwa/memory';
+
+const memory = readMemory('./MEMORY.md');
+if (!isRegistered()) {
+  throw new Error('Agent not registered. Run SIGN UP workflow first.');
+}
+
+const address = memory['Address'];
+const agentId = parseInt(memory['Agent ID']);
+const agentRegistry = memory['Agent Registry'];
+const chainId = parseInt(memory['Chain ID']);
+```
+
+### 第 1 步：向服务器请求 Nonce
+
+```typescript
+const nonceRes = await fetch('https://api.targetservice.com/siwa/nonce', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ address, agentId, agentRegistry })
+});
+const { nonce, issuedAt, expirationTime } = await nonceRes.json();
+```
+
+### 第 2 步：通过代理签名（密钥永不暴露）
+
+```typescript
+import { signSIWAMessage } from '@buildersgarden/siwa/siwa';
+
+// signSIWAMessage internally calls keystore.signMessage()
+// which delegates to the keyring proxy — the key never enters this process.
+const { message, signature } = await signSIWAMessage({
+  domain: 'api.targetservice.com',
+  address,
+  statement: 'Authenticate as a registered ERC-8004 agent.',
+  uri: 'https://api.targetservice.com/siwa',
+  agentId,
+  agentRegistry,
+  chainId,
+  nonce,
+  issuedAt,
+  expirationTime
+});
+```
+
+### 第 3 步：提交并持久化会话
+
+```typescript
+import { appendToMemorySection } from '@buildersgarden/siwa/memory';
+
+const verifyRes = await fetch('https://api.targetservice.com/siwa/verify', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ message, signature })
+});
+const session = await verifyRes.json();
+
+if (session.success) {
+  appendToMemorySection('Sessions',
+    `- **${agentId}@api.targetservice.com**: \`${session.token}\` (exp: ${expirationTime || 'none'})`
+  );
+}
+```
+
+### SIWA 消息格式
+
+```
+{domain} wants you to sign in with your Agent account:
+{address}
+
+{statement}
+
+URI: {uri}
+Version: 1
+Agent ID: {agentId}
+Agent Registry: {agentRegistry}
+Chain ID: {chainId}
+Nonce: {nonce}
+Issued At: {issuedAt}
+[Expiration Time: {expirationTime}]
+[Not Before: {notBefore}]
+[Request ID: {requestId}]
+```
+
+### 服务器端验证
+
+服务器必须：
+
+1. 从签名中恢复签名者（EIP-191）
+2. 将恢复出的地址与消息中的地址匹配
+3. 验证域名绑定、nonce、时间窗口
+4. **在链上调用 `ownerOf(agentId)`** 以确认签名者拥有该代理 NFT
+5. *（可选）* 评估 `SIWAVerifyCriteria`——活跃状态、所需服务、信任模型、声誉评分
+6. 签发会话令牌
+
+`@buildersgarden/siwa/siwa` 中的 `verifySIWA()` 接受一个可选的 `criteria` 参数（第 6 个参数），用于在所有权检查之后强制执行要求：
+
+```typescript
+import { verifySIWA } from '@buildersgarden/siwa/siwa';
+
+const result = await verifySIWA(message, signature, domain, nonceValid, provider, {
+  mustBeActive: true,              // agent metadata.active must be true
+  requiredServices: ['MCP'],       // ServiceType values from ERC-8004
+  requiredTrust: ['reputation'],   // TrustModel values from ERC-8004
+  minScore: 0.5,                   // minimum reputation score
+  minFeedbackCount: 10,            // minimum feedback count
+  reputationRegistryAddress: '0x8004BAa1...9b63',
+});
+
+// result.agent contains the full AgentProfile when criteria are provided
+```
+
+完整参考实现请参见测试服务器的 `verifySIWARequest()`。
+
+| 端点 | 方法 | 说明 |
+|---|---|---|
+| `/siwa/nonce` | POST | 生成并返回一个 nonce |
+| `/siwa/verify` | POST | 接收 `{ message, signature }`，验证后返回会话/JWT |
+
+---
+
+## MEMORY.md 快速参考
+
+| 区块 | 写入时机 | 关键字段 |
+|---|---|---|
+| **Wallet** | SIGN UP 第 1 步 | Address、Keystore Backend、Created At |
+| **Registration** | SIGN UP 第 4 步 | Status、Agent ID、Agent Registry、Agent URI、Chain ID |
+| **Agent Profile** | SIGN UP 第 2 步 | Name、Description、Image |
+| **Services** | 添加端点后 | 每个服务一行 |
+| **Sessions** | 每次 SIWA 登录后 | 每个会话的令牌、域名、过期时间 |
+| **Notes** | 任意时间 | 自由格式（充值交易、所用水龙头等） |
+
+**MEMORY.md 中不包含的内容**：私钥、密钥库密码、助记词。
+
+---
+
+## 参考文件
+
+- **[references/security-model.md](references/security-model.md)** — 威胁模型、密钥库架构、提示注入防御
+- **[references/siwa-spec.md](references/siwa-spec.md)** — 完整的 SIWA 协议规范（消息 ABNF、字段定义、安全考量）
+- **[references/contract-addresses.md](references/contract-addresses.md)** — 各链已部署的注册中心地址、ABI 片段
+- **[references/registration-guide.md](references/registration-guide.md)** — 详细的注册文件 schema、端点类型、更新流程
+
+## 核心库（`@buildersgarden/siwa` 包）
+
+- **`@buildersgarden/siwa/keystore`** — 支持密钥环代理的安全密钥存储抽象层
+- **`@buildersgarden/siwa/memory`** — MEMORY.md 读写辅助函数（仅限公开数据）
+- **`@buildersgarden/siwa/siwa`** — SIWA 消息构建、签名（通过 keystore）和服务器端验证（带可选 criteria）
+- **`@buildersgarden/siwa/registry`** — 从链上注册中心读取代理资料（`getAgent`）和声誉（`getReputation`）。导出 ERC-8004 类型化值：`ServiceType`、`TrustModel`、`ReputationTag`
+- **`@buildersgarden/siwa/proxy-auth`** — 密钥环代理的 HMAC-SHA256 认证工具
+
+## 资源文件（Assets）
+
+- **[assets/MEMORY.md.template](assets/MEMORY.md.template)** — 代理公开身份记忆文件的模板
+- **[assets/registration-template.json](assets/registration-template.json)** — 注册文件起始模板

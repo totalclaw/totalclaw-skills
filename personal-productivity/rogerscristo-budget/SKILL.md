@@ -90,3 +90,93 @@ When balance drops below the alert threshold, the skill outputs a warning. When 
 - Use `check` before any purchase to verify budget safety
 - Run `summary` at the start of each day for awareness
 - Set `--alert-threshold` to 25% of your total budget
+
+---
+
+## 中文说明
+
+# 预算跟踪器（Budget Tracker）
+
+跟踪你的代理花费的每一分钱。设置硬性上限。在花光预算之前获得提醒。
+
+## 为什么需要它
+
+能够访问 API、域名和各类服务的自主代理可能会产生意外账单。此技能为你提供一张财务安全网 —— 记录每一笔交易、强制执行支出限额，并随时清楚自己的财务状况。
+
+## 命令
+
+### 记录一笔交易
+```bash
+python3 {baseDir}/scripts/budget.py log --amount 10.00 --merchant "Namecheap" --category "domain" --note "arcself.com registration"
+```
+
+### 查询余额
+```bash
+python3 {baseDir}/scripts/budget.py balance
+```
+
+### 查看支出摘要
+```bash
+python3 {baseDir}/scripts/budget.py summary
+```
+
+### 查看近期交易
+```bash
+python3 {baseDir}/scripts/budget.py history --limit 10
+```
+
+### 设置预算上限
+```bash
+python3 {baseDir}/scripts/budget.py set-budget --total 200.00
+```
+
+### 设置提醒阈值（余额低于此值时发出警告）
+```bash
+python3 {baseDir}/scripts/budget.py set-alert --threshold 50.00
+```
+
+### 检查某笔购买是否安全
+```bash
+python3 {baseDir}/scripts/budget.py check --amount 25.00
+```
+
+### 导出为 CSV
+```bash
+python3 {baseDir}/scripts/budget.py export --format csv
+```
+
+## 数据存储
+
+预算数据默认存储在 `~/.openclaw/budget-tracker/budget.json`。可使用 `--data-dir /path/to/dir` 覆盖。
+
+JSON 结构：
+```json
+{
+  "budget": {"total": 200.00, "alert_threshold": 50.00},
+  "transactions": [
+    {
+      "id": "txn_001",
+      "timestamp": "2026-02-15T14:00:00Z",
+      "amount": 10.00,
+      "merchant": "Namecheap",
+      "category": "domain",
+      "note": "arcself.com"
+    }
+  ]
+}
+```
+
+## 类别
+
+使用一致的类别：`domain`、`hosting`、`api`、`tool`、`subscription`、`marketing`、`other`。
+
+## 提醒
+
+当余额低于提醒阈值时，该技能会输出警告。当某笔购买会超出剩余预算时，它会阻止并发出警告。
+
+## 提示
+
+- 花费后立即记录交易 —— 不要批量记录
+- 在任何购买之前使用 `check` 来验证预算是否安全
+- 每天开始时运行 `summary` 以保持对预算的了解
+- 将 `--alert-threshold` 设置为总预算的 25%

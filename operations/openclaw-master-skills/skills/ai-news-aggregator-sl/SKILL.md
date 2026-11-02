@@ -1,11 +1,10 @@
 ---
 name: ai-news-aggregator-sl
 description: >
-  Fetches AI & tech news (default) or any custom topic (crypto, geopolitics, etc.)
-  from RSS feeds, Tavily search, Twitter/X, and YouTube. Writes an English editorial
-  digest using OpenAI by default (or DeepSeek / Claude), then posts it to Discord.
-  Supports any time range (today, last 3 days, last week). Trigger when user asks for
-  news, a digest, trending topics, or YouTube updates on any subject.
+  从 RSS 源、Tavily 搜索、Twitter/X 和 YouTube 抓取 AI 与科技新闻（默认）或任意自定义主题
+  （加密货币、地缘政治等）。默认使用 OpenAI（或 DeepSeek / Claude）撰写一份英文社论式摘要，
+  然后发布到 Discord。支持任意时间范围（今天、最近 3 天、上周）。当用户请求新闻、摘要、
+  热门话题或任意主题的 YouTube 动态时触发。
 version: 1.5.1
 
 metadata:
@@ -213,3 +212,190 @@ uv run "$SCRIPT" --test-discord
 ### Step 6 — Report back
 
 Tell the user what was posted to Discord, how many items were found per source, and note any skipped sources (e.g. "YouTube skipped — YOUTUBE_API_KEY not set").
+
+---
+
+## 中文说明
+
+# 🦞 AI 新闻聚合器
+
+收集任意主题的新闻，使用你选择的 AI 服务商撰写一份英文社论式摘要，并发布到 Discord。
+
+**默认（AI 主题）：** TechCrunch · The Verge · NYT Tech（RSS）+ 精选 AI YouTube 频道
+**自定义主题：** Tavily 新闻搜索 + YouTube 主题搜索（不含 Shorts，按观看量排序）
+**AI 服务商：** OpenAI（默认）· DeepSeek · Anthropic Claude —— 可按请求切换
+
+---
+
+## 网络端点
+
+| 端点 | 用途 | 条件 |
+|----------|---------|-----------|
+| `https://api.deepseek.com/chat/completions` | AI 社论式摘要 | 始终（必需） |
+| `https://discord.com/api/webhooks/...` | 将摘要发布到 Discord | 始终（必需） |
+| `https://techcrunch.com/.../feed/` | RSS 新闻（AI 主题） | 仅默认 AI 主题 |
+| `https://www.theverge.com/rss/...` | RSS 新闻（AI 主题） | 仅默认 AI 主题 |
+| `https://www.nytimes.com/svc/collections/...` | RSS 新闻（AI 主题） | 仅默认 AI 主题 |
+| `https://api.tavily.com/search` | 自定义主题新闻搜索 | 仅当设置了 `TAVILY_API_KEY` |
+| `https://api.twitterapi.io/twitter/tweet/advanced_search` | Twitter 搜索 | 仅当设置了 `TWITTERAPI_IO_KEY` |
+| `https://www.googleapis.com/youtube/v3/...` | YouTube 搜索 | 仅当设置了 `YOUTUBE_API_KEY` |
+
+该脚本**不会**访问 OpenAI 端点。`openai` 包仅用作指向 `https://api.deepseek.com` 的 HTTP 客户端。`OPENAI_API_KEY` 会在启动时被显式地从环境中移除。
+
+---
+
+## 使用示例
+
+- "Get today's AI news"
+- "Collect news about crypto"
+- "Last week's news about climate change"
+- "What's trending in AI today?"
+- "Get crypto news from the last 3 days using OpenAI"
+- "Show me recent Bitcoin YouTube videos"
+- "Summarise WWIII news with Claude"
+- "AI news using GPT-4o"
+- "AI news dry run" *(不发布到 Discord 的预览)*
+- "Test my Discord webhook"
+
+---
+
+## API 密钥
+
+| 密钥 | 是否必需 | 获取方式 |
+|-----|----------|----------------|
+| `DISCORD_WEBHOOK_URL` | ✅ 始终 | Discord → Channel Settings → Integrations → Webhooks → Copy URL |
+| `DEEPSEEK_API_KEY` | 使用 DeepSeek 时（默认） | [platform.deepseek.com/api_keys](https://platform.deepseek.com/api_keys) |
+| `OPENAI_API_KEY` | 使用 OpenAI 时 | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) |
+| `ANTHROPIC_API_KEY` | 使用 Claude 时 | [console.anthropic.com](https://console.anthropic.com) → API Keys |
+| `TAVILY_API_KEY` | 用于自定义主题 | [app.tavily.com](https://app.tavily.com) |
+| `TWITTERAPI_IO_KEY` | 可选 | [twitterapi.io](https://twitterapi.io) |
+| `YOUTUBE_API_KEY` | 可选 | [console.cloud.google.com](https://console.cloud.google.com) → YouTube Data API v3 |
+
+## AI 服务商与模型
+
+| 服务商 | `--provider` 取值 | 默认模型 | 最适合 |
+|----------|--------------------|---------------|---------|
+| OpenAI | `openai` **（默认）** | `gpt-4o-mini` | 质量、可靠性 |
+| DeepSeek | `deepseek` | `deepseek-chat` | 高性价比、快速 |
+| Claude | `claude` | `claude-3-5-haiku-20241022` | 细腻的写作 |
+
+使用 `--provider` 标志按请求覆盖。使用 `openclaw config set env.AI_PROVIDER '"deepseek"'` 设置永久的非默认值。使用 `--model` 覆盖模型（例如 `--model gpt-4o` 或 `--model claude-3-5-sonnet-20241022`）。
+
+---
+
+## 实现
+
+**重要：** 始终按下面的步骤运行 `news_aggregator.py`。不要手动搜索网络或临时编造回复 —— 该脚本会处理所有抓取、摘要和 Discord 发布。
+
+### 步骤 1 —— 定位脚本
+
+该脚本随此技能一同打包。查找它：
+
+```bash
+SKILL_DIR=$(ls -d ~/.openclaw/skills/ai-news-aggregator-sl 2>/dev/null || ls -d ~/.openclaw/skills/news-aggregator 2>/dev/null)
+SCRIPT="$SKILL_DIR/news_aggregator.py"
+echo "Script: $SCRIPT"
+ls "$SCRIPT"
+```
+
+### 步骤 2 —— 检查 uv 是否可用
+
+```bash
+which uv && uv --version || echo "uv not found"
+```
+
+如果找不到 `uv`，请让用户从其系统包管理器或 [https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/) 安装它。不要代表用户运行 curl-pipe-sh 命令。
+
+### 步骤 3 —— API 密钥
+
+环境变量由 OpenClaw 从其配置自动传入。无需 `.env` 文件。
+
+验证必需的密钥是否已设置（不泄露其值）：
+
+```bash
+[[ -n "$OPENAI_API_KEY" ]]      && echo "OPENAI_API_KEY: set"      || echo "OPENAI_API_KEY: MISSING (required for default provider)"
+[[ -n "$DISCORD_WEBHOOK_URL" ]] && echo "DISCORD_WEBHOOK_URL: set" || echo "DISCORD_WEBHOOK_URL: MISSING"
+```
+
+如有缺失，请让用户进行注册：
+```
+openclaw config set env.OPENAI_API_KEY '<key>'
+openclaw config set env.DISCORD_WEBHOOK_URL '<url>'
+# Optional alternatives:
+openclaw config set env.DEEPSEEK_API_KEY '<key>'
+openclaw config set env.ANTHROPIC_API_KEY '<key>'
+```
+
+### 步骤 4 —— 解析请求
+
+从用户所说的内容中提取**主题（topic）**、**天数（days）**和**服务商（provider）**：
+
+针对 AI 服务商：
+
+| 用户所说 | --provider | --model |
+|-----------|-----------|---------|
+| "use OpenAI" / "with GPT" / "using ChatGPT" | `--provider openai` | *(省略)* |
+| "use Claude" / "with Anthropic" | `--provider claude` | *(省略)* |
+| "use DeepSeek" / 未指定 | *(省略 —— 默认)* | *(省略)* |
+| "use GPT-4o" / "with gpt-4o" | `--provider openai` | `--model gpt-4o` |
+| "use claude sonnet" | `--provider claude` | `--model claude-3-5-sonnet-20241022` |
+| "use deepseek reasoner" | `--provider deepseek` | `--model deepseek-reasoner` |
+
+从用户所说的内容中提取**主题（topic）**和**天数（days）**：
+
+| 用户所说 | --topic | --days |
+|-----------|---------|--------|
+| "AI news" / "tech news" / 未指定具体内容 | *(省略 —— 默认 AI)* | 1 |
+| "crypto news" | `--topic "crypto"` | 1 |
+| "news about climate change" | `--topic "climate change"` | 1 |
+| "last week's crypto news" | `--topic "crypto"` | 7 |
+| "last 3 days of Bitcoin news" | `--topic "Bitcoin"` | 3 |
+| "yesterday's AI news" | *(省略 topic)* | 1 |
+| "this week in AI" | *(省略 topic)* | 7 |
+
+针对报告类型：
+
+| 用户所说 | 需添加的标志 |
+|-----------|-------------|
+| "news" / "articles" / "digest" | `--report news` |
+| "trending" / "Twitter" / "YouTube" | `--report trending` |
+| "dry run" / "preview" / "don't post" | `--dry-run` |
+| "test Discord" / "test webhook" | `--test-discord` |
+| 其他任何情况 | *(省略 —— 全部运行)* |
+
+### 步骤 5 —— 使用 uv 运行
+
+`uv run` 会从脚本的内联元数据自动安装所有依赖 —— 无需设置 venv。
+
+```bash
+uv run "$SCRIPT" [--topic "TOPIC"] [--days N] [--report TYPE] [--provider PROVIDER] [--model MODEL] [--dry-run]
+```
+
+示例：
+
+```bash
+# AI news today — DeepSeek (default)
+uv run "$SCRIPT"
+
+# Crypto news using OpenAI
+uv run "$SCRIPT" --topic "crypto" --provider openai
+
+# Last week's climate news using Claude
+uv run "$SCRIPT" --topic "climate change" --days 7 --provider claude
+
+# Use a specific model
+uv run "$SCRIPT" --topic "Bitcoin" --provider openai --model gpt-4o
+
+# Trending AI on Twitter and YouTube
+uv run "$SCRIPT" --report trending
+
+# Preview without posting to Discord
+uv run "$SCRIPT" --topic "Bitcoin" --dry-run
+
+# Test webhook connection
+uv run "$SCRIPT" --test-discord
+```
+
+### 步骤 6 —— 反馈结果
+
+告诉用户发布到 Discord 的内容、每个来源找到了多少条目，并说明任何被跳过的来源（例如 "YouTube skipped — YOUTUBE_API_KEY not set"）。

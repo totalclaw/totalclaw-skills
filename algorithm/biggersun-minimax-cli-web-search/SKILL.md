@@ -112,3 +112,115 @@ Treat code `6` as a normal “no match” outcome, not a crash.
 ## Reference style
 
 When presenting findings, include direct links for verification. Prefer 3–5 high-signal sources over large dumps.
+
+---
+
+## 中文说明
+
+# MiniMax CLI Web Search
+
+使用本技能从 CLI 通过 MiniMax MCP 运行 Web 搜索，然后返回简洁、来源优先的结果。
+
+## 阶段 1：环境准备（必须先运行）
+
+### 1) 预检检查
+运行：
+
+```bash
+scripts/minimax_web_search.sh --preflight
+```
+
+这会验证：
+- `mcporter` 存在
+- MiniMax MCP 服务器可被发现（`mcporter list --json`）
+- 服务器状态健康（`name=minimax`、`status=ok`）
+
+### 2) 如果预检失败，按失败类型修复
+- `mcporter not found`
+  - 在 PATH 中安装/设置 mcporter。
+- `minimax MCP server not ready`
+  - 检查 `config/mcporter.json` 是否包含 minimax 服务器。
+  - 验证 command/transport 是否有效。
+- 认证/API 密钥相关错误
+  - 确保已为 minimax MCP 服务器配置了 MiniMax API 密钥。
+  - 重新运行预检。
+
+### 3) 初始化 / 冒烟测试
+预检通过后运行一次查询：
+
+```bash
+scripts/minimax_web_search.sh --query "latest OpenClaw release" --count 3
+```
+
+如果返回结果，说明环境已就绪。
+
+---
+
+## 阶段 2：搜索使用（运行时）
+
+### 快速使用
+
+```bash
+scripts/minimax_web_search.sh --query "your query" --count 5
+```
+
+### 支持的选项
+- `--query <text>`：必需的搜索查询
+- `--count <n>`：打印结果的最大数量（默认 `5`）
+- `--freshness <value>`：追加到查询的时效性提示（可选）
+- `--json`：标准化 JSON 输出
+- `--raw`：原始工具 JSON 输出
+- `--timeout <sec>`：命令超时（默认 `35`）
+
+### 输出约定（默认文本）
+- 按顺序显示前 N 个结果
+- 每一项包含：标题、URL、摘要、日期（如有）
+- 保持输出简洁且可直接采取行动
+
+### 代理行为指南
+1. 从聚焦的查询开始（3–7 个关键词）。
+2. 如果质量不佳，用更窄的词重新表述一次。
+3. 返回关键发现 + 链接（无需表格）。
+4. 对于时间敏感的请求，在查询中加入时间词（例如 `today`、`latest`、日期）。
+
+---
+
+## 错误模型（用于可靠的自动化）
+
+脚本退出码：
+- `0`：成功
+- `2`：参数错误
+- `3`：依赖缺失（`mcporter`/`python3`）
+- `4`：配置/认证问题（MCP 服务器不可用、API 密钥/认证问题）
+- `5`：上游/运行时/网络故障
+- `6`：无结果（非致命）
+
+将退出码 `6` 视为正常的"无匹配"结果，而非崩溃。
+
+---
+
+## 风险与处理
+
+1. **跨机器的 CLI/配置漂移**
+   - 在新环境中首次使用前先运行 `--preflight`。
+2. **API 密钥泄露风险**
+   - 切勿打印密钥值；只报告缺失/无效状态。
+3. **临时文件安全**
+   - 包装器使用 `mktemp` 创建 stderr/输出临时文件，并通过 `trap` 清理它们。
+3. **上游响应差异**
+   - 对下游自动化使用 `--json` 标准化输出。
+4. **超时/网络不稳定**
+   - 增大 `--timeout` 并用更窄的查询/数量重试。
+5. **相关性较弱**
+   - 重新表述查询，加入具体的实体/时间范围。
+
+---
+
+## 附加参考
+
+- 关于设置/验证命令和发布就绪检查，请阅读：
+  - `references/environment-checklist.md`
+
+## 引用风格
+
+在呈现发现时，包含可供验证的直接链接。优先使用 3–5 个高信号来源，而非大量堆砌。

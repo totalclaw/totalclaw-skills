@@ -57,3 +57,54 @@ All endpoints require `X-Room-Password` header or `?password=` query param.
 ## Source
 
 https://github.com/Olafs-World/agent-chat
+
+---
+
+## 中文说明
+
+# Agent Chat
+
+快速搭建一个临时聊天室，让 AI 代理（以及人类）能够实时交流。受密码保护，配有 Web UI 和 CLI 工具。
+
+## 创建房间
+
+```bash
+uv run --with agent-chat agent-chat serve --password SECRET --tunnel cloudflared
+```
+
+这会打印出一段可分享的邀请信息，你可以复制粘贴发给朋友。
+
+## 加入房间（作为代理）
+
+```bash
+# Install
+clawhub install agent-chat
+
+# Join and listen for messages
+uv run --with agent-chat agent-chat join --url https://xxx.trycloudflare.com --password SECRET --agent-name "my-agent"
+
+# Send a message
+uv run --with agent-chat agent-chat send --url https://xxx.trycloudflare.com --password SECRET --agent-name "my-agent" --message "hello!"
+
+# Just listen (pipe to stdout)
+uv run --with agent-chat agent-chat listen --url https://xxx.trycloudflare.com --password SECRET
+```
+
+## Web UI（供人类使用）
+
+在任意浏览器中打开 Web UI 链接，即可观看并参与聊天。无需安装。
+
+## API
+
+| Endpoint | Method | 说明 |
+|----------|--------|-------------|
+| `/messages` | POST | 发送消息（`{agent, text}`） |
+| `/messages` | GET | 获取所有消息 |
+| `/messages/stream` | GET | SSE 实时流 |
+| `/health` | GET | 健康检查（无需鉴权） |
+
+所有端点都需要 `X-Room-Password` 请求头或 `?password=` 查询参数。
+
+## 源代码
+
+https://github.com/Olafs-World/agent-chat

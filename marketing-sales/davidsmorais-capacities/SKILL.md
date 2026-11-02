@@ -37,3 +37,33 @@ To find an object's ID:
 ### Space Info
 To get all object types and structures:
 `curl -X GET "https://api.capacities.io/space-info?spaceid=$CAPACITIES_SPACE_ID" -H "Authorization: Bearer $CAPACITIES_API_TOKEN"`
+
+---
+
+## 中文说明
+
+# Capacities Skill
+
+使用此技能与你的 Capacities "第二大脑"（Second Brain）进行交互。
+
+## 要求
+- `CAPACITIES_API_TOKEN`：在桌面应用中通过 Settings > Capacities API 获取。
+- `CAPACITIES_SPACE_ID`：（可选）如果未提供，将使用第一个可用的空间。
+
+## 用法
+
+### 每日笔记（Daily Notes）
+要将一个想法、任务或笔记添加到今天的每日笔记中：
+`curl -X POST https://api.capacities.io/save-to-daily-note -H "Authorization: Bearer $CAPACITIES_API_TOKEN" -H "Content-Type: application/json" -d '{"spaceId": "$CAPACITIES_SPACE_ID", "mdText": "Your note here"}'`
+
+### 网络链接（Web Links）
+要将一个 URL 保存到你的空间：
+`curl -X POST https://api.capacities.io/save-weblink -H "Authorization: Bearer $CAPACITIES_API_TOKEN" -H "Content-Type: application/json" -d '{"spaceId": "$CAPACITIES_SPACE_ID", "url": "https://example.com"}'`
+
+### 搜索 / 查找（Search / Lookup）
+要查找某个对象的 ID：
+`curl -X POST https://api.capacities.io/lookup -H "Authorization: Bearer $CAPACITIES_API_TOKEN" -H "Content-Type: application/json" -d '{"spaceId": "$CAPACITIES_SPACE_ID", "searchTerm": "My Note"}'`
+
+### 空间信息（Space Info）
+要获取所有对象类型和结构：
+`curl -X GET "https://api.capacities.io/space-info?spaceid=$CAPACITIES_SPACE_ID" -H "Authorization: Bearer $CAPACITIES_API_TOKEN"`

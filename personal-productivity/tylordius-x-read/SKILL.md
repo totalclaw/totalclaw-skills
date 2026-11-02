@@ -45,3 +45,49 @@ Replied tweets follow the same pattern with the `Reply` heading. Media URLs reta
 - The skill is read-only: it never posts, likes, DM’s, or authenticates to X.
 - Review the `index.js` script if X changes its DOM selectors (it relies on `data-testid` attributes such as `tweet`, `tweetText`, `User-Name`, and `card.wrapper`).
 - Run the skill manually with `openclaw use x-read read_tweet --url <link>` before publishing to confirm the output is what you expect.
+
+---
+
+## 中文说明
+
+# X-Read Skill
+
+## 何时使用此技能
+当你需要捕获公共 X/Twitter 永久链接中的文本、媒体链接和基本元数据，而又不想使用 API、创建账户或消耗 Brave 搜索额度时，使用 `x-read`。它最适合处理推文串永久链接 URL（`https://x.com/<user>/status/<id>`）以及发布在 X 上、内容在同一页面展示的文章。
+
+## 输入
+- `url`（必填）：你想要渲染的确切永久链接。请包含完整的 `https://x.com/...` 路径，以便 Puppeteer 浏览器能够直接导航。
+
+## 运行时会发生什么
+1. Puppeteer 启动一个带有逼真 user-agent 的沙盒化 Chromium 实例并加载该 URL。
+2. 脚本等待 `article[data-testid="tweet"]` 元素，捕获主推文串（推文 + 最多三条回复），并提取任何链接卡片或媒体附件。
+3. 媒体会以 `![](...)` markdown 形式重新输出（在可用时附带 `ALT` 文本），主文章正文则附加在主推文下方。
+4. 输出为一段简短的 markdown 摘要，列出推文串作者、时间戳、文本、链接和媒体，使 Telegram 聊天保持易读。
+
+## 输出格式
+```
+## Tweet Thread Summary
+Source: <url>
+
+### **MAIN TWEET** by Display Name (@handle)
+*2026-02-21T18:24:00Z*
+Tweet text …
+
+**Linked Article:** [Title](card URL)
+**Media:**
+- ![](media1)
+- ![](media2)
+---
+```
+回复的推文遵循相同的模式，使用 `Reply` 标题。媒体 URL 保留 `name=large` 参数以获得更好的画质。
+
+## 限制与故障排查
+- 此技能只读取公开可用的推文。如果 X 用登录墙阻止导航，你会看到一个提示需要登录的错误。
+- 长文章有时使用 `article.content`；脚本会将该文本附加到主推文，因此你仍能获得完整的书面内容。
+- 由于此技能使用浏览器，相比 API 调用可能会多花几秒——每个 URL 预计需要 5–10 秒。
+- 为获得最佳效果，请保持推文串 URL 聚焦，不要试图一次喂入多个互不相关的 URL 的信息流；请逐个链接运行该工具。
+
+## 测试与安全
+- 此技能是只读的：它从不在 X 上发帖、点赞、发私信或进行认证。
+- 如果 X 更改了其 DOM 选择器，请查看 `index.js` 脚本（它依赖诸如 `tweet`、`tweetText`、`User-Name` 和 `card.wrapper` 等 `data-testid` 属性）。
+- 在发布前，使用 `openclaw use x-read read_tweet --url <link>` 手动运行该技能，以确认输出符合预期。

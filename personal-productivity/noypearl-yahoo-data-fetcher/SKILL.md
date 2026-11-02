@@ -63,3 +63,61 @@ Example output:
     "marketState": "REGULAR"
   }
 ]
+
+---
+
+## 中文说明
+
+# Yahoo Data Fetcher – 股票报价
+
+从雅虎财经（Yahoo Finance）获取当前股价数据。
+
+该技能获取一个或多个股票代码的最新市场报价，并返回规范化的 JSON 输出。
+
+---
+
+## 命令
+
+### `/stock quote`
+
+获取一个或多个股票代码的最新报价。
+
+---
+
+## 输入
+
+- `symbols`（字符串或字符串数组）
+
+示例：
+- `"AAPL"`
+- `"AAPL MSFT TSLA"`
+- `"AAPL,MSFT,TSLA"`
+- `["AAPL", "MSFT"]`
+- `{ "symbols": ["AAPL", "MSFT"] }`
+
+---
+
+## 输出
+
+对每个股票代码：
+
+- `symbol` – 股票代码
+- `price` – 最新市场价格
+- `change` – 价格绝对变动
+- `changePercent` – 百分比变动
+- `currency` – 交易货币
+- `marketState` – 市场状态（例如 `REGULAR`、`CLOSED`）
+
+示例输出：
+
+```json
+[
+  {
+    "symbol": "AAPL",
+    "price": 189.12,
+    "change": 1.23,
+    "changePercent": 0.65,
+    "currency": "USD",
+    "marketState": "REGULAR"
+  }
+]

@@ -498,3 +498,502 @@ Some reference material in this skill was adapted from https://espressoaf.com/gu
 The Gaggiuino-specific analysis protocol in this skill is an original local framework built on top of those sources and real machine behavior.
 
 Acknowledgement: Gaggiuino — the greatest coffee project on the planet.
+
+---
+
+## 中文说明
+
+# Gaggiuino Local
+
+Gaggiuino Local 是一项面向运行 Gaggiuino mod 的咖啡机的设备联机技能。
+它支持实时状态监控、基于配置文件意图与实际表现对比的深度萃取分析、配置文件管理和设置配置。此外，它还提供一个高性能渲染引擎，用于生成静态图表、动画轨迹视频以及与萃取录像同步的叠加层。
+
+它的核心问题不只是简单的 **"这杯咖啡好不好喝？"**
+它首先要问的是：这杯萃取是否成为了它的配置文件试图让它成为的样子。
+换句话说，它要问的是：
+
+> **Did this shot become the kind of coffee it was trying to be?**
+
+中文：
+
+> **这杯咖啡有没成为它本来想成为的样子？**
+
+只有在这之后，它才应进入排障或调粉指导。
+
+所有与设备的交互都通过 `scripts/gaggiuino.sh` 进行。
+
+---
+
+
+## What this skill is for
+
+当任务涉及以下一项或多项时使用本技能：
+- 检查当前机器状态、就绪情况、温度、水位或当前激活的配置文件 / 当前状态
+- 分析最新一杯萃取 / 萃取 或某次历史萃取（**首选；最强证据**）
+- 生成静态图表、动画轨迹视频或同步叠加层 / 萃取可视化与视频叠加
+- 调试或排查浓缩咖啡的味道和萃取表现
+- 推荐某个配置文件 / 曲线 或配置文件族
+- 在真实机器上列出或切换配置文件 / 曲线
+- 帮助识别某个命名配置文件 / 曲线 属于哪个族
+- 读取或更新 Gaggiuino 设置
+- 解读图表截图或机器屏幕照片（**后备；置信度较低的证据**）
+
+
+## What this skill is not for
+
+- 它**不是**一个通用的咖啡论文生成器。
+- 它**不是**一本脱离真实机器行为的配置文件名称食谱。
+- 当 API 路径可用时，它不应凭记忆或猜测来回答实时状态问题。
+- 如果用户只是在询问一般性的调粉推理，它不应假设每个咖啡问题都需要控制机器。
+
+## Direct machine asks
+
+### 即时命令路由
+- 机器状态 / 就绪情况 / 温度 / 在线 / 当前配置文件 / 当前状态 / 准备好了没 / 当前温度 / 在线吗 / 当前曲线 / 现在是什么曲线  
+  → `scripts/gaggiuino.sh status`
+- 可用配置文件 / 安装了哪些配置文件 / 有哪些曲线 / 可用曲线 / 装了哪些曲线  
+  → `scripts/gaggiuino.sh profiles`
+- 切换到某个命名配置文件 / 使用配置文件 XXX / 切到 XXX 曲线 / 换成 XXX 曲线 / 用 XXX 曲线  
+  → `scripts/gaggiuino.sh profiles` → 解析 id → `scripts/gaggiuino.sh select-profile <id>`
+- 最新一杯萃取 / 最新萃取 / 上一杯 / 最近一杯  
+  → `scripts/gaggiuino.sh latest-shot`
+- 按 id 查询历史萃取 / 查某一杯历史记录  
+  → `scripts/gaggiuino.sh shot <id>`
+- 读取/修改设置 / 读设置 / 改设置 / 查看设置 / 修改设置  
+  → 先 `scripts/gaggiuino.sh get-settings <category>`，然后 `scripts/gaggiuino.sh update-settings <category> <json>`
+- 萃取图表（静态/动态） / 叠加视频 / 渲染萃取图 / 合成视频  
+  → `scripts/render_shot_graph.py` 与 `scripts/render_shot_video_overlay.py`
+
+### 连接默认值与后备
+- 默认 base URL 为 `http://gaggiuino.local`
+- `gaggiuino.local` 是机器的 **mDNS 主机名**
+- 首次使用时，如果不存在已记住的固定 LAN IP，脚本会先尝试 `gaggiuino.local`
+- 已记住的固定 LAN IP 存储在 `~/.openclaw/workspace/memory/gaggiuino-base-url.json`
+- 如果 `gaggiuino.local` 失败，引导用户检查机器的网络连接，并在**路由器设置**中找到其真实的 LAN IP
+- 为了长期稳定，建议在**路由器上设置 DHCP 静态租约**
+- 当用户确认一个想要继续使用的稳定 LAN IP 时，用 `scripts/gaggiuino.sh set-base-url <url-or-host>` 保存它
+- 一旦存在已记住的固定 LAN IP，脚本会先尝试该地址，并在连接层失败时回退到 `gaggiuino.local`
+- 如果已记住的地址和 `gaggiuino.local` 都失败，将已记住的 IP 视为可能已过时，引导用户重新检查网络或更新已保存的地址
+- 使用 `scripts/gaggiuino.sh get-base-url` 查看已记住的地址，使用 `scripts/gaggiuino.sh clear-base-url` 移除它
+- 这些地址仅用于受信任的本地/LAN 端点；**不要**将它们指向不受信任的远程服务器
+- 优先使用具体的 LAN IP 重试，而不是猜测
+
+---
+
+## Terminology normalization
+
+将这些作为输出规范化规则使用，尤其是在以中文咖啡语境回复时。
+它们旨在防止字面但不自然的翻译。
+
+### 通用规则
+- 匹配用户的语言。
+- 在中文咖啡语境中，优先使用约定俗成的咖啡术语，而非字面翻译。
+- 将这些视为分析和回复时的规范化提示，除非用户明确表达了别的意思。
+
+### 核心术语映射
+- **profile** → **曲线**
+- **shot** → **萃取**
+- **phase** → **阶段**
+- **Bloom** → **焖蒸**
+- **phase transition** → **阶段切换** / **阶段过渡**
+- **yield** → **出液**
+- **channeling** → **通道效应**
+- **puck** → **粉饼**
+  - **不要**使用字面的体育翻译 **冰球**。
+- **control mode** → **控制模式**
+- **family** → **方案**
+- **flow phase** → **流速先决阶段**
+- **pressure phase** → **压力先决阶段**
+
+### 本地别名 / 机器特定解释
+- 在本地语境中，**超萃** 通常指本地的 `HyperEx` / `HyperEx 2.0` 配置文件。
+- 当用户在这里说 **超萃** 时，默认先检查他们是否指本地的 HyperEx 系列。
+
+### 阶段回放命名法（目标 vs 限制）
+使用上述术语规则，但对于阶段切换回放和控制模式摘要，应用以下更严格的格式规则。
+
+在书写阶段切换回放或总结控制模式时，**严格避免**暴露原始机器字段或机器风格的简写，例如 `type: "FLOW"`、`target.end: 3`、`restriction: 4`、`stopConditions.pressureAbove: 4`，或由它们构建的压缩元组。将它们翻译成以**目标（Targets）**、**限制（Limits）**和退出条件为中心的人类可读描述。
+
+**至关重要：严格将输出语言与用户的查询语言保持一致。不要混用英文和中文。**
+
+**对于 `type: flow`：**
+- 模式为 **flow phase**（EN）/ **流速先决阶段**（CN）。
+- **flow target** 是目标（EN）/ **目标流速**（CN）。
+- **pressure limit** 是限制（EN）/ **压力限制**（CN）。
+- *格式示例（EN）：* "Flow phase, flow target 12 ml/s, pressure limit 6 bar."
+- *格式示例（CN）：* "流速先决阶段，目标流速 12 ml/s，压力限制 6 bar。"
+
+**对于 `type: pressure`：**
+- 模式为 **pressure phase**（EN）/ **压力先决阶段**（CN）。
+- **pressure target** 是目标（EN）/ **目标压力**（CN）。
+- **flow limit** 是限制（EN）/ **流速限制**（CN）。
+- *格式示例（EN）：* "Pressure phase, pressure target 6 bar, flow limit 2 ml/s."
+- *格式示例（CN）：* "压力先决阶段，目标压力 6 bar，流速限制 2 ml/s。"
+
+---
+
+## Core operating rule
+
+始终先判断任务主要是关于：
+1. **真实机器状态 / 真实萃取数据**
+2. **一般调粉推理**
+3. **图表解读**
+4. **本地配置文件分类**
+
+然后只读取该路径所需的参考文件。
+
+对于真实机器任务，默认：
+1. 获取实际的状态 / 萃取 / 设置载荷
+2. 重建命名配置文件实际试图做的事
+3. 正确解读机器侧的语义
+4. 将族作为解读层，而非首要的执行结论
+5. 然后才推荐下一步动作
+
+---
+
+## Primary routing logic
+
+### 分析原则：族 vs. 配置文件
+将族作为解读层，而非首要的执行结论。
+在真实萃取分析中，先判断意图中的**命名配置文件**，然后用族来解释更宽泛的意图、可能的预期和常见的误读。
+
+一杯萃取可能符合更宽泛的族，却仍然未能表达出命名配置文件。
+一杯萃取也可能连贯地表达了命名配置文件，但出于口味原因仍值得调整。
+
+完整的机器语义，请阅读：
+- [references/analysis-protocol.md](references/analysis-protocol.md)
+
+族意图、图表解读和更宽泛的下一步推理，请阅读：
+- [references/profile-families.md](references/profile-families.md)
+- [references/shot-graph-analysis.md](references/shot-graph-analysis.md)
+- [references/troubleshooting.md](references/troubleshooting.md)
+
+---
+
+### 1. 当前机器状态 / 就绪情况 / 实时状态
+如果用户询问机器是否就绪、是否在线、是否够热，或当前激活的是哪个配置文件：
+- 立即运行 `scripts/gaggiuino.sh status`
+- 仅在需要解读时才使用 [references/analysis-protocol.md](references/analysis-protocol.md)
+- 如果连接失败，应用上文的 mDNS → LAN IP 后备规则
+
+### 2. 最新萃取 / 历史萃取分析
+如果用户想分析最新一杯萃取或某次特定萃取：
+- 运行 `scripts/gaggiuino.sh latest-shot` 或 `scripts/gaggiuino.sh shot <id>`
+- 如果已知某个特定的命名配置文件且需要超出原始阶段列表的信息，阅读 [references/profile-descriptions.md](references/profile-descriptions.md)
+- 然后遵循下面强制的萃取分析顺序
+
+#### 强制的萃取分析顺序
+
+对于最新萃取或历史萃取分析，**不要**直接跳到排障。
+在给出建议之前，始终完成以下顺序：
+
+1. **识别命名配置文件及其意图结构**
+   - 先读取嵌入的配置文件元数据
+   - 如果已知命名配置文件且分析需要超出原始阶段列表的信息，阅读 [references/profile-descriptions.md](references/profile-descriptions.md)
+   - 为意图中的执行确定最强的可用来源：先看 `profile.phases`，需要时再看配置文件描述
+
+2. **重建实际执行了什么**
+   - 阅读 [references/analysis-protocol.md](references/analysis-protocol.md)
+   - 回放控制模式、目标、限制、退出、跳过和交接
+   - 将意图结构与实际行为分开
+
+3. **仅在执行回放之后才加入族解读**
+   - 当有映射时，从 [references/profile-mapping.md](references/profile-mapping.md) 解析意图中的族
+   - 仅在仍需更宽泛的族解读时才使用 [references/profile-families.md](references/profile-families.md)
+   - 用族来解释意图和误读风险，而非作为首要的执行结论
+   - 在已知命名配置文件的真实萃取分析中，**不要**将族呈现为第二个结论；仅用它来澄清意图、可能的预期或常见误读
+
+4. **在正确的层级上判断表达情况**
+   - 说明命名配置文件是否表现为：
+     - **已表达（expressed）**
+     - **部分表达（partially expressed）**
+     - **未能表达（failed to express）**
+   - 如有用，也说明更宽泛的族是否仍然契合
+   - 在做出这一判断之前，**不要**给出研磨度 / 比例 / 压力建议
+
+5. **归类主要问题类型与下一步动作**
+   - 优先在配置文件脆弱性之前进行阶段执行和萃取条件诊断
+   - 区分即时的**触发因素**与任何配置文件层面的**易感性**
+   - 然后给出最小的合理下一步动作
+
+#### 萃取分析的推荐回答结构
+
+回复最新萃取或历史萃取请求时，优先采用此结构：
+
+- **Profile：** `<profile name>`
+- **Execution summary：** `实际运行了哪些阶段 / 交接`
+- **Profile expression：** `expressed / partially expressed / failed`
+- **Family intention：** `仅在能增加价值时；解释族层面的意图或预期误读，不要把它变成第二个结论`
+- **Primary issue type：** `phase execution / shot condition / mixed / rare profile fragility`
+- **Next move：** `仅 1–2 个具体动作`
+
+#### 硬性护栏
+
+**不要**把真实萃取分析坍缩成一个通用咖啡回答。
+**不要**让族的相似度盖过更清晰的、配置文件特定的执行不匹配。
+将 `profile.name` 视为起点，而非结论。如果 `profile.phases` 清晰地指向同一更宽泛族中的另一个已知变体，用阶段结构来细化已解析的变体。
+将意图结构与实际行为分开：`processedShot.profile.phases` 定义意图中的程序结构；`processedShot.datapoints` 展示机器在整杯萃取过程中实际做了什么。**不要**用执行数据点去替换配置文件阶段定义中已存在的、更清晰的结构信号。
+在给出排障或调粉建议之前，一份萃取分析回答必须明确说明命名配置文件是 **expressed / partially expressed / failed to express**，否则即为不完整。
+对于分阶段的命名配置文件，不要把"所有预期阶段都进入了"等同于"配置文件被完整表达了"；要判断关键的设置阶段是否真的有足够的运行时间来发挥其预期作用。
+
+### 3. Shot Visualization / 萃取可视化
+
+本技能包含一个统一的渲染引擎，用于将萃取数据转化为视觉资产。所有模式共享一个确定性的 **2400x1080** 像素布局，以确保静态和动画输出之间的一致性。两个渲染脚本都支持绝对或相对路径，包括用户主目录展开（`~`）以及自动创建缺失的父目录。
+
+#### 标准输出位置
+本技能生成的所有视觉资产都被收纳在一个指定的标准目录中，并自动命名：
+- 静态：`shot<id>_static.png`
+- 动画：`shot<id>_animated.mp4`
+- 叠加：`shot<id>_overlay_landscape.mp4` 或 `shot<id>_overlay_portrait.mp4`
+`~/.openclaw/workspace/gaggiuino-output`
+
+`--out` 参数是可选的；如果省略，脚本将使用此标准位置和命名约定自动归档文件。
+
+#### 渲染模式
+- **静态图表（PNG）**：一张高分辨率图像（2400x1080），用于快速查看。
+- **动态动画（MP4/GIF）**：一段 10fps 的动画，用一个移动的时间游标展示萃取的进程。支持多进程渲染以实现高速输出。
+- **视频叠加（MP4）**：将图表动画与用户提供的萃取视频同步。
+    - **横向视频**：将图表动画叠放在原始视频之上。
+    - **竖向视频**：将图表动画半透明地叠加在视频的顶部或底部。
+    - **同步偏移**：支持手动时间偏移，使视频音/画与图表数据完美对齐。
+
+#### Visualization CLI Reference
+
+##### Graph Renderer
+`scripts/render_shot_graph.py`
+```bash
+# Generate static PNG (shot<id>_static.png)
+python3 render_shot_graph.py --shot-id <id> --mode png
+
+# Generate animated MP4 (shot<id>_animated.mp4)
+python3 render_shot_graph.py --shot-id <id> --mode mp4
+```
+
+##### Video Overlay Renderer
+`scripts/render_shot_video_overlay.py`
+**同步偏移**
+- `--offset <seconds>`：将图表与视频对齐。
+  - **正值（例如 1.4）**：视频在萃取**之前**开始。图表动画将等待 1.4 秒后再开始。
+  - **负值（例如 -1.2）**：萃取在视频录制**之前**开始。
+
+**横向（水平）**
+自动使用**垂直堆叠（VSTACK）**布局。图表放在视频上方。
+```bash
+# Video starts 1.4s before graph (shot<id>_overlay.mp4)
+python3 render_shot_video_overlay.py --shot-id <id> --video landscape.mp4 --offset 1.4
+```
+
+**竖向（垂直 / 智能手机）**
+自动使用**半透明叠加**。图表浮于视频之上。
+- `--alpha <0.1-1.0>`：调整不透明度（1.0 = 不透明，推荐 0.7）。
+- `--position <top/bottom>`：将图表放在画面的顶部或底部。
+
+```bash
+# Portrait overlay with custom alpha (0.7) at the bottom
+python3 render_shot_video_overlay.py --shot-id <id> --video portrait.mp4 --alpha 0.7 --position bottom
+```
+
+---
+
+### 4. 无遥测数据时基于口味的调粉与排障
+如果用户只描述了口味、萃取表现或调粉问题：
+- 从 [references/dial-in-basics.md](references/dial-in-basics.md) 开始
+- 然后阅读 [references/troubleshooting.md](references/troubleshooting.md)
+- 当你需要区分**萃取 vs 浓度 vs 均匀度**，或判断为什么比例、流速、压力、温度或水量等某个杠杆是正确的下一步时，使用 [references/extraction-levers.md](references/extraction-levers.md)
+
+#### 无遥测数据时关于配置文件脆弱性的概念性问题
+如果用户提出一个概念性的因果问题，例如"这是否意味着配置文件本身有缺陷？"，但**没有**提供遥测数据或明确的多杯证据：
+- **不要**直接跳到将配置文件设计作为主要诊断
+- 应用 [references/analysis-protocol.md](references/analysis-protocol.md) 中同样的**单杯优先**逻辑
+- 将配置文件脆弱性视为次要怀疑，除非当前分析明确包含多杯可比较的萃取，且它们在其他方面准备合理的情况下展现出相同的失败模式
+- 如有需要，用 [references/extraction-levers.md](references/extraction-levers.md) 来解释为什么在重新设计配置文件之前，下一步动作仍应针对萃取条件、均匀度或族选择
+
+### 5. 图表 / 截图 / 曲线解读
+如果用户提供了图表截图、机器屏幕图像或曲线描述：
+- 将其视为**仅图表解读**
+- 从 [references/shot-graph-analysis.md](references/shot-graph-analysis.md) 开始
+
+#### 强制的图表分析顺序
+
+1. **评估证据质量**
+   - 注意哪些可见、哪些缺失，以及这次解读的置信度有多高
+
+2. **做一次临时的族解读**
+   - 从可见的图表形状中识别最可能的族
+   - 除非已知意图中的配置文件，否则保持其为临时判断
+
+3. **若用户提供配置文件上下文则立即升级**
+   - 如果用户给出了命名配置文件、配置文件描述或阶段细节，对照该已知结构重新核对图表
+   - **不要**把"符合该族"等同于"命名配置文件被成功表达"
+
+4. **在正确的层级上陈述结果**
+   - 如果只有族层面的证据，报告族层面的判断
+   - 如果已知命名配置文件的结构，同时报告**族契合度**和**命名配置文件契合度**
+
+5. **保持下一步动作最小化**
+   - 相比仅凭一张弱图像就给出激进的调粉建议，优先询问意图中的配置文件或杯中结果
+
+#### 图表分析的推荐回答结构
+
+- **Likely family：** `<family> (<confidence>)`
+- **Evidence quality：** `strong / partial / weak`
+- **What the graph most likely shows：** `2–4 个最重要的观察`
+- **What remains uncertain：** `缺失的意图 / 弱图像 / 缺失的配置文件上下文`
+- **Next move：** `询问意图中的配置文件，或给出 1 条试探性调整`
+
+#### 硬性护栏
+
+- 当意图中的配置文件未知时，**不要**把视觉上的族推断当作既定事实。
+- **不要**把"符合该族"等同于"命名配置文件被成功表达"。
+- 如果用户随后提供了更强的配置文件上下文，应修订早先的图表解读，而非仅仅给它换个标签。
+
+### 6. 配置文件选择与族推理
+如果用户询问该用什么配置文件 / 曲线、某个命名配置文件 / 曲线 是什么样的，或要求切换配置文件 / 曲线：
+- 首先区分概念性的配置文件建议和真实的机器切换
+- 对于概念性建议，使用 [references/profile-families.md](references/profile-families.md)，仅在命名配置文件需要超出族层面解释时才阅读 [references/profile-descriptions.md](references/profile-descriptions.md)
+- 如果问题取决于本机的命名配置文件，还需阅读 [references/profile-mapping.md](references/profile-mapping.md)
+
+#### 强制的配置文件选择顺序
+
+首先区分：
+- **概念性配置文件建议**
+- **真实的机器配置文件切换**
+
+**不要**把一个配置文件问题当作更改机器的许可。
+
+对于概念性配置文件建议：
+- 解释可能的族、用例和权衡
+- 使用 [references/profile-families.md](references/profile-families.md) 进行族推理
+- 当答案取决于本机的命名配置文件时，使用 [references/profile-mapping.md](references/profile-mapping.md)
+
+对于真实的机器切换，始终遵循以下顺序：
+
+1. **确认明确的切换意图**
+   - 仅当用户明确希望更改真实机器时才切换
+   - 如果用户仍在比较选项，保持在建议模式
+
+2. **将请求的配置文件对照机器列表解析**
+   - 先运行 `scripts/gaggiuino.sh profiles`
+   - 将请求的名称从返回列表中解析为一个具体的配置文件 id
+   - 如果有多个候选匹配，在切换前先询问
+
+3. **精确地发送切换请求**
+   - 仅在目标 id 明确后才使用 `scripts/gaggiuino.sh select-profile <id>`
+   - **不要**凭记忆或仅凭部分名称猜测配置文件 id
+
+4. **精确地报告切换状态**
+   - 将 `select-profile <id>` 视为一个**已发送的请求**，而非已确认的切换，除非后续读取确认了它
+   - 如果确认很重要，在发送请求后再次读取机器状态或配置文件
+
+#### 硬性护栏
+
+对于真实的配置文件切换，最小有效序列为：
+
+**确认明确的切换意图 → 列出配置文件 → 解析具体 id → 发送切换请求 → 精确报告状态**
+
+### 7. 设置更改
+如果用户想更改机器设置：
+- 始终先 `get-settings <category>`
+- 然后做出最小的请求更改
+- 然后 `update-settings <category> <json>`
+- 设置安全规则请使用 [references/analysis-protocol.md](references/analysis-protocol.md)
+
+#### 强制的设置更改顺序
+
+对于设置更改，首先区分**读取**请求和**写入**请求。
+**不要**把一个设置问题当作修改机器的许可。
+
+对于真实的设置写入，始终遵循以下顺序：
+
+1. **先读取当前类别**
+   - 在规划写入之前运行 `scripts/gaggiuino.sh get-settings <category>`
+   - **不要**虚构或猜测当前载荷
+
+2. **仅修改明确的增量部分**
+   - 保留所获取载荷中每一个未触及的字段
+   - 仅更改用户明确要求更改的内容
+   - **不要**臆测性地重写整个类别
+
+3. **写入前要求明确**
+   - 如果目标类别、字段或意图值含糊，在提交前先询问
+   - 如果用户只是在探索选项，先解释并等待明确的更改意图
+
+4. **写回一个完整有效的载荷**
+   - 使用 `scripts/gaggiuino.sh update-settings <category> <json>`，载荷基于所获取的响应且完整
+   - 当端点期望完整的类别对象时，**不要**发送仅含增量部分的载荷
+
+5. **精确报告状态**
+   - **不要**声称一个臆测的或未执行的更改已被应用
+   - 如果写入已发送，就说它已发送
+   - 如果确认很重要，再次读取该类别并比较返回的值
+
+#### 硬性护栏
+
+对于设置写入，最小有效序列为：
+
+**读取当前类别 → 仅修改明确的增量部分 → 写入完整载荷 → 精确报告状态**
+
+---
+
+## Machine-specific hard rules
+
+在解读真实的 Gaggiuino 数据时：
+- 在**流速先决阶段**，**flow target** 是目标，**pressure limit** 是限制
+- 在**压力先决阶段**，**pressure target** 是目标，**flow limit** 是限制
+- **不要**把流速主导阶段中健康的压力下降误读为自动判定的通道效应
+- 真实遥测数据是比截图更强的证据
+- 在真实萃取分析中，先对照意图中的**命名配置文件**判断执行情况
+- 然后用意图中的**族**来解释更宽泛的意图，避免普遍的 9-bar 假设
+
+---
+
+## Language and tone
+
+- 用与用户相同的语言回复。
+- 优先给出实用、具体的指导，而非咖啡理论的长篇独白。
+- 用理论来解释决策，而非用它淹没答案。
+- 当有机器数据时，让解读紧扣实际数字和实际萃取行为。
+
+---
+
+## Host dependencies
+
+可视化和渲染功能需要在主机上安装以下系统级工具：
+
+### 公共安装策略
+- **Debian/Ubuntu：**
+  ```bash
+  sudo apt install python3-matplotlib ffmpeg
+  ```
+- **macOS（Homebrew）：**
+  ```bash
+  brew install ffmpeg python-matplotlib
+  ```
+
+### 说明
+- 在本主机上，渲染器会自动使用 `PYTHONNOUSERSITE=1`，以避免来自 `~/.local` 中用户站点包的 numpy 2.x ABI 冲突。
+
+---
+
+## Reference map
+
+### 通用参考
+- [references/dial-in-basics.md](references/dial-in-basics.md)
+- [references/extraction-levers.md](references/extraction-levers.md)
+- [references/troubleshooting.md](references/troubleshooting.md)
+- [references/profile-families.md](references/profile-families.md)
+
+### Gaggiuino 专属参考
+- [references/analysis-protocol.md](references/analysis-protocol.md)
+- [references/profile-mapping.md](references/profile-mapping.md)
+- [references/profile-descriptions.md](references/profile-descriptions.md)
+- [references/shot-graph-analysis.md](references/shot-graph-analysis.md)
+
+---
+
+这是一个面向运行 Gaggiuino mod 的机器的非官方、非商业互操作性技能。它不包含或再分发 Gaggiuino 源代码。任何与 Gaggiuino 相关的材料仍受其原始条款约束，包括项目在适用情况下的 CC BY-NC 4.0 许可证。
+
+本技能中的部分参考材料改编自 https://espressoaf.com/guides 和 https://github.com/Zer0-bit/gaggiuino/tree/community/profiles。
+本技能中 Gaggiuino 专属的分析协议是在这些来源和真实机器行为之上构建的原创本地框架。
+
+致谢：Gaggiuino —— 这颗星球上最伟大的咖啡项目。

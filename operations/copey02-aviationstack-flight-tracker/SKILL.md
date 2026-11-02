@@ -104,3 +104,106 @@ Free tier: 100 requests/month. Track usage to stay within limits. For heavy usag
 - Real-time data updated frequently
 - Historical flight data available
 - Worldwide coverage (250+ countries, 13,000+ airlines)
+
+---
+
+## 中文说明
+
+# Flight Tracker
+
+使用 AviationStack API 跟踪全球任意航班，并以简洁的 Flighty 风格格式展示。
+
+## 快速开始
+
+通过 IATA 代码跟踪航班：
+
+```bash
+scripts/track_flight.py AA100
+scripts/track_flight.py UA2402
+scripts/track_flight.py BA123
+```
+
+## 首次设置
+
+在使用此技能之前，你需要一个 API 密钥（一次性设置）：
+
+1. **获取免费 API 密钥**，地址为 https://aviationstack.com/signup/free（每月 100 次请求）
+2. **设置环境变量：**
+   ```bash
+   export AVIATIONSTACK_API_KEY='your-key-here'
+   ```
+3. **安装依赖：**
+   ```bash
+   pip3 install requests
+   ```
+
+有关详细的设置说明，请参阅 [api-setup.md](references/api-setup.md)。
+
+## 输出格式
+
+该技能以简洁、易读的格式展示航班信息，包括：
+
+- ✈️ 航空公司与航班号
+- 🛩️ 机型与注册号
+- 🛫 出发机场、航站楼、登机口、时间
+- 🛬 到达机场、航站楼、登机口、时间
+- 📊 带可视化指示符的航班状态
+- ⏱️ 延误计算（如适用）
+- 🌐 实时位置、高度、速度（飞行中时）
+
+状态指示符：
+- 🟢 活跃 / 飞行中 / 航行途中
+- ✅ 已降落 / 已到达
+- 🟡 已排班
+- 🟠 延误
+- 🔴 已取消
+
+## 高级用法
+
+**获取原始 JSON 数据：**
+```bash
+scripts/track_flight.py AA100 --json
+```
+
+**查看帮助：**
+```bash
+scripts/track_flight.py --help
+```
+
+## 工作流程
+
+当用户请求跟踪航班时：
+
+1. 从请求中提取航班号
+2. 使用航班号运行跟踪脚本
+3. 将格式化后的输出呈现给用户
+4. 如果需要数据用于进一步处理，使用 `--json` 标志
+
+## 航班号格式
+
+接受 IATA 航班代码：
+- AA100（美国航空）
+- UA2402（联合航空）
+- BA123（英国航空）
+- DL456（达美航空）
+
+脚本会自动转换为大写并处理查询。
+
+## 错误处理
+
+该脚本会处理常见错误：
+- 缺少 API 密钥 → 显示设置说明
+- 未找到航班 → 建议核实
+- API 错误 → 显示错误信息
+- 超出速率限制 → 提示已达上限
+
+## API 限制
+
+免费套餐：每月 100 次请求。请跟踪用量以保持在限额之内。如需大量使用，可考虑升级或使用其他 API（参见 references/api-setup.md）。
+
+## 注意事项
+
+- 使用 AviationStack 免费套餐（免费套餐不支持 HTTPS）
+- 实时数据频繁更新
+- 提供历史航班数据
+- 覆盖全球（250+ 个国家，13,000+ 家航空公司）

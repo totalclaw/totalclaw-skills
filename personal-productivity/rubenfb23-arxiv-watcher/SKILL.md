@@ -37,3 +37,41 @@ This skill interacts with the ArXiv API to find and summarize the latest researc
 ## Resources
 
 - `scripts/search_arxiv.sh`: Direct API access script.
+
+---
+
+## 中文说明
+
+# ArXiv Watcher
+
+本技能与 ArXiv API 交互，用于查找并总结最新的研究论文。
+
+## 能力
+
+- **搜索**：按关键词、作者或类别查找论文。
+- **总结**：获取摘要并提供简洁的概述。
+- **保存到记忆**：自动将已总结的论文记录到 `memory/RESEARCH_LOG.md`，以便长期追踪。
+- **深入研究**：如有需要，对 PDF 链接使用 `web_fetch` 以提取更多细节。
+
+## 工作流程
+
+1. 使用 `scripts/search_arxiv.sh "<query>"` 获取 XML 结果。
+2. 解析 XML（查找 `<entry>`、`<title>`、`<summary>` 和 `<link title="pdf">`）。
+3. 将查找结果呈现给用户。
+4. **必须执行**：将讨论过的任何论文的标题、作者、日期和摘要追加到 `memory/RESEARCH_LOG.md`。使用以下格式：
+   ```markdown
+   ### [YYYY-MM-DD] TITLE_OF_PAPER
+   - **Authors**: Author List
+   - **Link**: ArXiv Link
+   - **Summary**: Brief summary of the paper and its relevance.
+   ```
+
+## 示例
+
+- "Busca los últimos papers sobre LLM reasoning en ArXiv."
+- "Dime de qué trata el paper con ID 2512.08769."
+- "Hazme un resumen de las novedades de hoy en ArXiv sobre agentes."
+
+## 资源
+
+- `scripts/search_arxiv.sh`：直接访问 API 的脚本。

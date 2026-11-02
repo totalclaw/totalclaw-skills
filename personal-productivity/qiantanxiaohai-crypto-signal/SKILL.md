@@ -81,3 +81,85 @@ Tell your agent:
 - "What's trending in crypto today?" → calls `crypto-signal trending`
 - "Any whale alerts in the last 12 hours?" → calls `crypto-signal signals --type whale_transfer --hours 12`
 - "Show me the latest alpha signals" → calls `crypto-signal signals`
+
+---
+
+## 中文说明
+
+# Crypto Signal
+
+使用 AI 从 Telegram 群组中提取的实时加密情报。
+
+## 设置
+
+1. 在 https://api.qtxh.top 获取你的免费 API 密钥（或要求 bot 创建一个）
+2. 设置环境变量：
+
+```bash
+export CRYPTOSIGNAL_API_KEY="cs_your_key_here"
+```
+
+或添加到你的 OpenClaw 配置中：
+
+```yaml
+env:
+  CRYPTOSIGNAL_API_KEY: "cs_your_key_here"
+```
+
+## 命令
+
+所有命令均使用 `crypto-signal` CLI：
+
+### 获取热门话题（最近 24 小时）
+```bash
+crypto-signal trending
+crypto-signal trending --hours 12
+```
+
+### 获取阿尔法信号
+```bash
+crypto-signal signals
+crypto-signal signals --type whale_transfer
+crypto-signal signals --type price_move --limit 10
+```
+
+### 列出受监控的群组
+```bash
+crypto-signal groups
+```
+
+### 检查服务状态
+```bash
+crypto-signal status
+```
+
+## 信号类型
+
+| 类型 | 说明 |
+|------|-------------|
+| `whale_transfer` | 大额代币转账（>$1M） |
+| `price_move` | 显著的价格波动 |
+| `liquidation` | 大额清算事件 |
+| `regulatory` | SEC/CFTC/监管新闻 |
+| `security` | 黑客攻击、漏洞利用、安全泄露 |
+| `listing` | 交易所上币/下币 |
+| `airdrop` | 空投与代币发行 |
+| `partnership` | 重大合作 |
+
+## 套餐
+
+| 功能 | 免费版 | Pro 版（$1/月） |
+|---------|------|-------------|
+| 监控的群组数 | 3 | 50+ |
+| 每日 API 调用次数 | 10 | 无限 |
+| 信号延迟 | 6 小时 | 实时 |
+| 自定义群组 | ❌ | ✅（最多 20 个） |
+| 历史记录与搜索 | ❌ | ✅ |
+| Webhook 推送 | ❌ | ✅ |
+
+## OpenClaw 示例
+
+告诉你的代理：
+- "What's trending in crypto today?" → 调用 `crypto-signal trending`
+- "Any whale alerts in the last 12 hours?" → 调用 `crypto-signal signals --type whale_transfer --hours 12`
+- "Show me the latest alpha signals" → 调用 `crypto-signal signals`

@@ -36,3 +36,40 @@ Use `scripts/collect-v4.sh` and related scripts for deterministic fallback/autom
 - Include fallback/degradation notes
 - Include final report path
 - In group replies, mention the question asker (`@who asked`) when channel supports mentions
+
+---
+
+## 中文说明
+
+# Creator Alpha Feed
+
+1. 首先读取配置：
+   - `${OBSIDIAN_CONFIG_PATH:-<your_obsidian_vault>/OpenClaw/项目/AI内容日报/采集配置.md}`
+2. 对 X，按以下顺序执行采集：
+   - 主页信息流 → 白名单账号 → 关键词
+3. 在可用时优先使用 API；不可用时回退到浏览器。
+4. 强制执行浏览器标签页上限：
+   - 最多 7 个并发标签页；先关闭已完成的标签页；结束时保持 0 个标签页（完成前关闭所有临时标签页）。
+5. 按配置的结构（默认）构建排名输出：
+   - KOL TOP3（最近 6 小时）
+   - 实用/教程/观点 TOP10
+   - 行业 TOP3（最近 6 小时）
+6. 将简洁的结果推送到群组频道；将完整报告写入 Obsidian 路径。
+7. 报告文件命名采用时间戳格式：`YYYY-MM-DD_HHMM.md`。
+8. 在可用时优先使用真实的 Obsidian Vault 路径（而非工作区镜像）。
+9. 使用结构化的 Obsidian 目录：
+   - `OpenClaw/项目/AI内容日报/01-日报/` 存放最终报告
+   - `OpenClaw/项目/AI内容日报/02-运行记录/` 存放验证/调试运行记录
+   - `OpenClaw/项目/AI内容日报/03-文档/` 存放安装/操作文档
+10. 如果某个来源需要登录，暂停并通知用户登录；定期检查，最多等待 3 分钟，若仍不可用则继续处理其余来源。
+
+## 捆绑脚本
+
+需要时使用 `scripts/collect-v4.sh` 及相关脚本进行确定性的回退/自动化处理。
+
+## 必需的输出检查
+
+- 包含 `@xiaohu @dotey @marclou` 的必追踪账号状态
+- 包含回退/降级说明
+- 包含最终报告路径
+- 在群组回复中，当频道支持提及时，提及提问者（`@who asked`）

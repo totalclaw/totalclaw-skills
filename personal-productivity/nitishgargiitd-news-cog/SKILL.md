@@ -157,3 +157,156 @@ CellCog News Cog is designed with agent workflows in mind. The output is:
 5. **Ask for citations**: "Include source URLs for each item" — when traceability matters.
 
 6. **Indicate priority signals**: "Highlight anything about regulation changes or major funding rounds" — helps CellCog surface what matters to you.
+
+---
+
+## 中文说明
+
+# News Cog - 由 CellCog 驱动的 AI 新闻情报
+
+**前沿搜索模型，对每个查询进行多角度研究。**
+
+CellCog 将深度推理与 SOTA 搜索模型及多意图研究相结合，生成准确、全面的新闻情报。简报、报告和摘要交付时即可供你的智能体直接使用——无需将数百篇文章拉入你主智能体的上下文窗口。
+
+---
+
+## 前置条件
+
+本技能需要 `cellcog` 技能来完成 SDK 设置和 API 调用。
+
+```bash
+clawhub install cellcog
+```
+
+**请先阅读 cellcog 技能**以完成 SDK 设置。本技能向你展示能做到什么。
+
+**快速模式（v1.0+）：**
+```python
+result = client.create_chat(
+    prompt="[your news/briefing request]",
+    notify_session_key="agent:main:main",
+    task_label="news-task",
+    chat_mode="agent"
+)
+```
+
+---
+
+## 你能获得什么
+
+### 每日简报
+
+简洁、可执行的摘要：
+
+- **晨间简报**："Give me today's top tech industry news — focus on AI, cloud, and enterprise software"
+- **开盘行情**："Summarize pre-market news affecting FAANG stocks and semiconductor sector"
+- **行业摘要**："Summarize this week's most important developments in renewable energy"
+- **创业公司新闻**："What happened in startup funding this week? Series A+ rounds in fintech"
+
+**示例提示词：**
+> "Create a morning briefing for a startup CEO:
+> 
+> Focus areas:
+> 1. AI industry developments (new models, funding, regulations)
+> 2. SaaS market trends and notable deals
+> 3. Macro economic signals (Fed, inflation, tech employment)
+> 
+> Format: Bullet-point brief with one-sentence summaries and source links.
+> Highlight anything that requires immediate attention.
+> Total length: Under 500 words — I need to scan this in 2 minutes."
+
+### 竞争情报
+
+监测你的竞争格局：
+
+- **竞争对手观察**："What has Notion shipped or announced in the last 30 days?"
+- **市场动向**："Summarize recent M&A activity in the cybersecurity sector"
+- **产品发布**："What new AI developer tools launched this month?"
+- **融资跟踪**："List all AI companies that raised $50M+ in the last 2 weeks"
+
+### 趋势报告
+
+对新兴模式的更深入分析：
+
+- **趋势分析**："What are the emerging trends in AI agent infrastructure? Analyze recent launches, funding, and technical developments"
+- **监管观察**："Summarize new AI regulations proposed or enacted globally in 2026"
+- **技术变迁**："Research the shift from RAG to long-context models — what are the latest developments?"
+
+### 定制新闻摘要
+
+为你的特定需求量身定制：
+
+- **角色专属**："Create a weekly digest for a VP of Engineering at a fintech company"
+- **主题专属**："Summarize everything published about quantum computing this week"
+- **区域专属**："What's happening in the European tech ecosystem this month?"
+- **活动报道**："Summarize the key announcements from AWS re:Invent 2026"
+
+---
+
+## 为何用 CellCog 做新闻？
+
+### 技术优势
+
+CellCog 不只是搜索一次然后概括——它会对你的查询进行**多角度研究**：
+
+1. **多个搜索意图**：单个新闻查询被分解为多个研究角度
+2. **前沿搜索模型**：跨数百个来源的 SOTA 检索
+3. **深度推理**：交叉引用并综合各项发现，而非简单拼接
+4. **引用质量**：来源可追溯至原始报道，而非聚合器的二手摘要
+
+| RSS 订阅源 / 新闻聚合器 | CellCog News Cog |
+|-----------------------------|------------------|
+| 原始文章洪流 | 经综合、已排定优先级的情报 |
+| 你来筛选和阅读 | CellCog 研究、推理并概括 |
+| 对所有人都是同一视图 | 为你的角色、行业和优先事项量身定制 |
+| 仅有文本链接 | 结构化简报、PDF 报告或交互式仪表盘 |
+| 淹没你的上下文 | 交付简洁、可供智能体使用的输出 |
+
+### 面向智能体优化的输出
+
+CellCog News Cog 在设计时即考虑了智能体工作流。其输出具有以下特点：
+- **简洁** — 不会淹没你主智能体的上下文窗口
+- **结构化** — 清晰的章节、要点和层次
+- **可执行** — 突出什么重要以及为何重要
+- **有出处** — 在需要时包含引用
+
+---
+
+## 输出格式
+
+| 格式 | 最适合 |
+|--------|----------|
+| **结构化文本** | 供智能体使用、快速简报 |
+| **PDF 报告** | 专业分发、归档 |
+| **交互式 HTML** | 带筛选器的可探索仪表盘 |
+| **Markdown** | 集成到文档、wiki 或知识库 |
+
+---
+
+## 新闻的聊天模式
+
+| 场景 | 推荐模式 |
+|----------|------------------|
+| 每日简报、快速新闻摘要 | `"agent"` |
+| 竞争情报、单一主题摘要 | `"agent"` |
+| 深度趋势分析、全面行业报告 | `"agent team"` |
+
+**大多数新闻任务使用 `"agent"`。** 每日简报、竞争监测和新闻摘要都能很好地执行。
+
+**深度趋势分析使用 `"agent team"`** ——当你需要跨数十种刊物和研究论文进行多来源综合时。
+
+---
+
+## 获取更好新闻情报的技巧
+
+1. **明确你的焦点**："科技新闻"过于宽泛。"AI 基础设施和开发者工具"才是聚焦的。
+
+2. **指定时间范围**："今天的新闻"、"本周"、"过去 30 天"——时效性很重要。
+
+3. **设定受众**："面向技术受众"与"面向董事会"会改变深度和语气。
+
+4. **要求结构**："500 字以内的要点简报"与"包含分节的完整 PDF 报告"——要明确表达。
+
+5. **要求引用**："为每一项包含来源 URL"——当可追溯性很重要时。
+
+6. **指明优先级信号**："突出任何关于监管变化或重大融资轮次的内容"——帮助 CellCog 浮现出对你重要的内容。

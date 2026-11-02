@@ -41,3 +41,42 @@ Return:
 
 - `references/memory-frameworks.md`
 - `assets/templates/wrap-report-template.md`
+
+---
+
+## 中文说明
+
+# Close Loop
+
+当用户说 "wrap up"、"close session"、"end session"、"close out this task" 或调用 `/wrap-up` 时使用本技能。
+
+按顺序运行四个阶段，并返回一份合并的行内报告。
+
+## 模块化结构
+
+为便于维护，本技能被拆分为多个组件：
+
+1. `components/01-design-principles.md`
+2. `components/02-phase-1-ship-state.md`
+3. `components/03-phase-2-memory.md`
+4. `components/04-phase-3-4-and-output.md`
+
+请按顺序遵循这些组件。
+
+## 快速运行顺序
+
+1. 应用执行策略和操作门（`01-design-principles.md`）
+2. 执行 Ship State（`02-phase-1-ship-state.md`）
+3. 巩固记忆（`03-phase-2-memory.md`）
+4. 运行改进 + 发布队列 + 输出契约（`04-phase-3-4-and-output.md`）
+
+## 必需输出
+
+返回：
+- Artifact A：完全按组件 04 中定义的人类可读报告章节
+- Artifact B：完全按组件 04 中定义的机器可读 JSON 块
+
+## 资源
+
+- `references/memory-frameworks.md`
+- `assets/templates/wrap-report-template.md`

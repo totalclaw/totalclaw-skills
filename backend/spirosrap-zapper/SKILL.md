@@ -103,3 +103,106 @@ See [references/api.md](references/api.md) for full API documentation.
 - API key is required for all endpoints
 - Rate limits apply based on your Zapper plan
 - GraphQL queries allow flexible data selection
+
+---
+
+## 中文说明
+
+# Zapper Skill
+
+通过 Zapper 的 GraphQL API 查询 50 多个链上的 DeFi 投资组合数据。
+
+## 快速开始
+
+### 设置
+
+从 [Zapper Dashboard](https://dashboard.zapper.xyz/settings/api) 获取你的 API 密钥（提供免费套餐）：
+
+```bash
+mkdir -p ~/.clawdbot/skills/zapper
+cat > ~/.clawdbot/skills/zapper/config.json << 'EOF'
+{
+  "apiKey": "YOUR_ZAPPER_API_KEY"
+}
+EOF
+```
+
+### 基本用法
+
+```bash
+# 投资组合摘要
+scripts/zapper.sh portfolio 0x...
+
+# 代币持有量
+scripts/zapper.sh tokens 0x...
+
+# DeFi 头寸
+scripts/zapper.sh apps 0x...
+
+# NFT 持有量
+scripts/zapper.sh nfts 0x...
+
+# 代币价格
+scripts/zapper.sh price ETH
+
+# 近期交易
+scripts/zapper.sh tx 0x...
+
+# 未领取的奖励
+scripts/zapper.sh claimables 0x...
+```
+
+## 命令
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| `portfolio <address>` | 跨所有链的代币余额与总额 | `zapper.sh portfolio 0x123...` |
+| `tokens <address>` | 详细的代币持有量 | `zapper.sh tokens 0x123...` |
+| `apps <address>` | DeFi 头寸（流动性提供、借贷、质押） | `zapper.sh apps 0x123...` |
+| `nfts <address>` | NFT 持有量 | `zapper.sh nfts 0x123...` |
+| `price <symbol>` | 代币价格查询 | `zapper.sh price ETH` |
+| `tx <address>` | 近期交易（人类可读） | `zapper.sh tx 0x123...` |
+| `claimables <address>` | 未领取的奖励 | `zapper.sh claimables 0x123...` |
+
+## 支持的网络
+
+Zapper 支持 50 多个链，包括：
+
+- Ethereum
+- Base
+- Polygon
+- Arbitrum
+- Optimism
+- Avalanche
+- BNB Chain
+- zkSync
+- Linea
+- Scroll
+- 以及更多……
+
+## 使用场景
+
+- **投资组合跟踪**：聚合跨链的所有 DeFi 头寸
+- **收益挖掘**：检查可领取项和未领取的奖励
+- **NFT 投资组合**：跨市场跟踪 NFT 持有量
+- **交易历史**：人类可读的链上活动
+- **代币价格**：快速价格查询
+
+## API 参考
+
+所有端点使用 `POST https://public.zapper.xyz/graphql` 配合 GraphQL 查询。
+
+完整 API 文档参见 [references/api.md](references/api.md)。
+
+## 要求
+
+- `curl` - HTTP 请求
+- `jq` - JSON 解析
+- `python3` - 格式化输出
+- Zapper API 密钥（提供免费套餐）
+
+## 说明
+
+- 所有端点都需要 API 密钥
+- 速率限制取决于你的 Zapper 套餐
+- GraphQL 查询允许灵活的数据选择

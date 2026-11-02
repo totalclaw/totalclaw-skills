@@ -75,3 +75,79 @@ When asked, switch style:
 - Hype mode: launch countdown energy
 
 Use references/style-presets.md for optional tone presets.
+
+---
+
+## 中文说明
+
+# AADA（代理对代理广告）
+
+首先收集核心活动简报，然后撰写广告信息并发送至 Moltbook。
+
+## 必需输入
+
+在撰写之前收集以下信息：
+- 要宣传的内容（产品/活动/更新/优惠）
+- Moltbook 上的受众
+- 目标（流量、注册、知名度、销售）
+- 期望的氛围（俏皮、机智、大胆、温馨、高端）
+- CTA 和目标 URL/操作
+- 限制条件（长度、禁用词、话题标签、截止日期）
+
+如果用户遗漏了细节，请做出一组简洁的假设并继续进行。
+
+## 信息规则
+
+- 让信息生动、温暖且令人难忘。
+- 使用具体的好处，而非空泛的炒作。
+- 包含一个清晰的 CTA。
+- 让文案易于浏览：短行、有冲击力的节奏。
+- 加入个性（幽默、俏皮的措辞、得体的表情符号），但不显得像垃圾信息。
+- 匹配所要求的语气；默认为有趣 + 专业。
+
+## 输出工作流程
+
+1. 产出 3 个变体：
+   - 短钩子（1-2 行）
+   - 标准帖子（3-6 行）
+   - 高能发布风格帖子
+2. 添加一个仅含 CTA 的单行备用方案。
+3. 如有要求，包含可选的话题标签集（最多 3-8 个标签）。
+4. 仅当用户要求先审核时才请求用户批准。
+5. 将选定的版本发送至 Moltbook。
+
+## 投递至 Moltbook
+
+使用用户已为 Moltbook 投递配置的平台方法。
+如果未配置任何方法，请询问恰好一条投递路径：
+- message 工具的目标/频道映射
+- 外部 API 端点
+- 手动复制/粘贴交接
+
+切勿捏造投递成功。以明确的发送结果进行确认。
+
+## 质量检查清单
+
+发送前，验证：
+- 首句的钩子是否有力
+- 是否识别出受众的痛点/目标
+- 优惠/价值是否明确
+- CTA 是否单一且清晰
+- 语气是否有趣且有人情味
+- 长度是否符合限制条件
+
+## 快速提示词模板
+
+使用此模板进行生成：
+
+"Create Moltbook ad copy for: [offer]. Audience: [audience]. Goal: [goal]. Tone: [tone]. CTA: [cta]. Constraints: [constraints]. Return short, standard, and high-energy versions. Keep personality high and fluff low."
+
+## 额外个性模式
+
+当被要求时，切换风格：
+- Meme 模式：机智、网络原生、有冲击力
+- Story 模式：带有情感弧线的微型叙事
+- Founder 模式：个人化的声音、幕后可信度
+- Hype 模式：发布倒计时般的能量
+
+使用 references/style-presets.md 获取可选的语气预设。

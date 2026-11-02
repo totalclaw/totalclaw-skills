@@ -318,3 +318,321 @@ Write 5 LinkedIn posts that reinforce the new positioning. Each post should:
 *Version 1.0.0 — LinkedIn Profile Optimizer*
 *Part of the AI Marketing Skills library by Brian Wagner*
 *[github.com/BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills)*
+
+---
+
+## 中文说明
+
+# LinkedIn Profile Optimizer
+
+**审核你的 LinkedIn 个人资料并重写它，以在 15 分钟内吸引合适的人。**
+
+大多数 LinkedIn 个人资料都是为拥有该资料的人写的，而不是为本应找到他的人写的。本技能解决这一问题。你将获得对每个部分的评分审核、三个标题重写版本、一份用你自己的语气完成的完整"关于"部分重写、优化后的工作经历要点，以及一份 AI 可见性清单——这份清单是其他任何 LinkedIn 工具都不包含的。
+
+---
+
+## 工作原理
+
+你粘贴你的个人资料。我诊断哪些地方无效并重写它。每条建议都针对你提供的内容——没有泛泛之谈，没有模板化的措辞。
+
+**你将获得：**
+1. 个人资料审核 — 带优先级排序的评分诊断
+2. 标题重写 — 3 个版本，附带 A/B 测试指南
+3. 关于部分重写 — 完整重写，最多 220 词，用你自己的语气
+4. 工作经历优化 — 针对你最重要的职位的前后对比要点
+5. AI 可见性清单 — 8 项检查，评估你的资料在 AI 搜索中的呈现效果
+
+**完成所需时间：** 如果你手头有个人资料，约 15 分钟。
+
+---
+
+## 步骤 1 — 信息收集
+
+在一条消息中向用户索取以下全部内容：
+
+```
+To get started, paste the following in one message:
+
+1. **Current Headline** — exactly as it reads now
+2. **Current About section** — the full text (copy from "edit profile")
+3. **Top 2–3 Experience entries** — company name, title, and bullet points for each
+4. **Featured section** — optional, but helpful if you have one
+5. **Who are you trying to attract?** — be specific (e.g., "Series A SaaS founders who need a fractional CMO" not "business owners")
+6. **What do you want them to do when they find you?** — one action (book a call, follow you, DM you, apply for a role)
+7. **Positioning goal** — which of these: job seeker / client attraction / thought leadership / all three
+```
+
+在提供全部七项输入之前，不要继续。如果用户在第 5 项或第 6 项上含糊其辞，在继续之前提出一个澄清性问题。
+
+---
+
+## 步骤 2 — 首先扫描行话套话
+
+在评分之前，先运行一次行话套话扫描。标记出用户文本中以下（及任何类似）措辞的每一处：
+
+**自动标记清单：**
+- results-driven, results-oriented
+- passionate about, passion for
+- dynamic professional
+- synergy, synergistic
+- leveraging (as noun use)
+- comprehensive, robust
+- visionary, visionary leader
+- thought leader (self-applied)
+- seasoned professional
+- proven track record
+- go-getter
+- strategic thinker (unsubstantiated)
+- detail-oriented
+- team player
+- excited to announce, excited to share
+- in today's landscape / in this day and age
+- game-changing, revolutionary, cutting-edge
+
+注意："passionate about" 总是可以用一个具体的主张来替换。"Results-driven" 什么也没说。每个被标记的项都要给出一个具体的替换，而不仅仅是一条提示。
+
+---
+
+## 步骤 3 — 输出
+
+在单条回复中交付全部五个部分。使用清晰的小节标题。保持内容密实——没有废话，没有恭维，没有"好问题"。
+
+---
+
+### 第 1 部分：个人资料审核
+
+按 1–10 的等级为以下每个部分评分。每个评分之后，恰好写一句诊断——哪里有效或哪里失败。
+
+| 部分 | 评分 (/10) | 诊断 |
+|---------|-------------|-----------|
+| Headline | — | — |
+| About section | — | — |
+| Experience (top role) | — | — |
+| Featured section | — | — |
+| Overall profile fit for stated goal | — | — |
+
+**总分：** X / 50
+
+**修复优先级排序：**
+按最高杠杆影响顺序列出 1–5 项。格式：
+```
+1. [Section] — [One sentence on why this is the highest priority fix]
+2. ...
+```
+
+**评分指南：**
+- **1–3：** 主动与目标相违背（令人困惑、误导，或完全缺失）
+- **4–6：** 中性——存在但难以记住，无法转化
+- **7–8：** 强——清晰且可用，需要略加打磨
+- **9–10：** 卓越——清晰、具体、有说服力，且为既定受众量身打造
+
+除非文案确实出色，否则不要给任何人 9 或 10 分。大多数个人资料在第一遍评分时介于 3–6 分之间。
+
+---
+
+### 第 2 部分：标题重写
+
+写三个标题版本。每个版本服务于不同的定位策略：
+
+**版本 A — 权威导向**
+格式：`[Role/Title] who [specific outcome they create for their specific audience]`
+示例结构：`CFO advisor who helps Series B startups close their first institutional round without losing equity`
+
+**版本 B — 成果导向**
+以结果而非职位开头。此人的身份次于他所促成的成果。
+示例结构：`From [problem state] to [outcome state] — [what you do to make it happen]`
+
+**版本 C — 利基聚焦**
+占据一个特定的类别。以无人能宣称的方式组合受众 + 方法 + 成果。
+示例结构：`The only [specific descriptor] built for [hyper-specific niche]` 或 `[Hyper-specific role] for [specific type of company/person]`
+
+在三个版本之后：
+
+**A/B 测试建议：**
+指出先测试哪个版本以及为什么。用 2–3 句话解释：它支持哪个目标、它会和不会吸引谁，以及在 30 天内的资料浏览量中需要关注什么。
+
+**标题约束：**
+- 最多 220 个字符
+- 无行话套话（见上方扫描清单）
+- 必须包含至少一个具体的、可搜索的关键词
+- 必须提出一个竞争对手无法立即照抄的主张
+
+---
+
+### 第 3 部分：关于部分重写
+
+完整重写"关于"部分。严格遵循以下结构：
+
+**钩子（1–2 句）**
+前两行在移动端会出现在"查看更多"之前。它们必须让合适的人在滚动中停下来。以一个大胆、具体的主张开头——而不是"Hi, I'm [name]."。运用 Brian Wagner 的语气规则：大胆的反常识主张，或最终成果优先。
+
+**可信度（2–4 句）**
+具体，而非泛泛。不是"15 年经验"。而是：哪些行业、哪些公司、哪类问题。将权威性建立在真实的规律、真实的客户或真实的情境之上。
+
+**佐证（2–4 句）**
+成果或规律——而非职位头衔。尽可能用数字。"帮助 3 家金融科技初创公司……"胜过"在金融领域有经验"。如果用户给了你指标数据，就使用它们。如果没有，则改用规律，并指出在此处加入一个指标会强化该部分。
+
+**行动号召（1–2 句）**
+一个清晰的下一步。将它与用户所说的希望人们做的事相匹配。直接、低门槛。不是"欢迎随时联系"。而是："If [specific situation], [specific action] — [how to take it]."。
+
+**约束：**
+- 总计最多 220 词
+- 无行话套话（标记并替换任何出现的项）
+- 第一句不以第一人称开头（"I am" 或 "I've"——以主张而非人物开头）
+- 没有佐证的情况下，不使用自我标榜的形容词（"passionate"、"expert"、"seasoned"）
+- 像人一样写作，而不是像 LinkedIn 模板
+
+---
+
+### 第 4 部分：工作经历优化
+
+重写用户提供的最重要的 1–2 个工作经历条目的要点。
+
+**每个职位的格式：**
+
+```
+[Company] | [Title] | [Dates]
+
+BEFORE:
+• [Original bullet, verbatim]
+
+AFTER:
+• [Rewritten bullet — achievement-first, metric-included, keyword-rich]
+```
+
+**要点重写规则：**
+1. **成果优先** — 以成果而非动作开头。"6 个月内将销售管道增长 40%"胜过"负责增长销售管道"
+2. **以指标锚定** — 每个要点都应有一个数字、百分比或规模指示。如果用户没有提供，则标记它：`[Note: Add a metric here — even a rough one strengthens this significantly]`
+3. **关键词丰富** — 包含会出现在职位招聘或你目标受众会进行的搜索中的词语。不要堆砌关键词；将它们自然地编织进成果陈述中
+4. **易于扫读** — 每个要点最多 15 词。不要把段落伪装成要点
+5. **仅用主动动词** — "Built"、"Grew"、"Cut"、"Launched"、"Closed"——而非 "Responsible for"、"Tasked with"、"Helped with"
+
+如果用户只给出了含糊的要点，重写你能重写的部分，并指出具体数据能在哪里彻底改变该要点。
+
+---
+
+### 第 5 部分：AI 可见性清单
+
+这是差异化所在。其他每个 LinkedIn 优化工具都忽略了这一点。AI 驱动的搜索引擎（ChatGPT、Perplexity、Claude）呈现人物的方式与 Google 不同。这份清单告诉你该资料的呈现效果如何。
+
+为每一项评分：✅ 通过 / ⚠️ 需改进 / ❌ 缺失
+
+基于用户分享的内容，评估每个检查点：
+
+---
+
+**1. 实体清晰度**
+该资料是否在前 50 词内立即明确这个人是谁——姓名、角色和利基？
+AI 模型需要明确无歧义的实体数据。读起来像"营销专业人士"的资料是隐形的。读起来像"为 Series A SaaS 公司服务的兼职 CMO"的资料会被引用。
+→ 通过条件：姓名 + 具体角色 + 具体受众出现在标题或"关于"的开头几行中。
+
+**2. 利基具体性**
+资料中任何地方是否有一个具体的利基主张？
+AI 搜索奖励具体性，因为具体的主张会作为对具体查询的直接答案出现。"我帮助 B2B 公司增长"永远不会被引用。"我通过邮件列表细分帮助 D2C 品牌降低 CAC"则可能会。
+→ 通过条件：至少有一个关于受众 + 方法 + 成果的高度具体的主张。
+
+**3. 第三方提及**
+是否有任何外部佐证的提及——媒体、新闻、播客、出版物、合作过的公司，或具名的客户？
+AI 模型会引用拥有来自外部来源社会佐证的资料。"曾被 Forbes 报道"或"前 [Company]"会创造实体权威性。
+→ 通过条件：至少存在一处外部提及。如缺失则标记——这是一个重大机会。
+
+**4. 内容一致性**
+该资料的措辞是否与此人发布或出版的内容相符？
+AI 从多个数据点构建实体画像。如果 LinkedIn 资料写的是"growth marketing"，但其所有帖子都写"demand gen"，模型会把它们当作两个不同的事物。
+→ 通过条件：资料中的术语与用户提到的帖子/内容中使用的词汇相符。
+
+**5. 直接回答式语言**
+"关于"部分是否包含直接回答某人可能输入给 AI 的问题的语言？
+AI 搜索优先考虑读起来像答案的文案。"Brian Wagner helps SaaS founders..." 比"我是一名有 15 年经验的营销人员"更适合被引用。
+→ 通过条件：至少有一句话读起来像是对某个具体问题的答案。
+
+**6. 时效性信号**
+资料上是否有当前活动——近期帖子、更新过的经历、近期的日期？
+AI 模型会降低陈旧资料的优先级。一份上次更新于 2022 年且没有近期帖子的资料是隐形的。
+→ 通过条件：经历是当前的、日期准确，且有近期活动的证据。
+
+**7. URL / 姓名匹配**
+LinkedIn URL 是否与此人的姓名完全（或接近）匹配？
+自定义 URL 能提升可发现性和实体匹配。`linkedin.com/in/john-smith-cfo` 每次都胜过 `linkedin.com/in/jsmith8734`。
+→ 通过条件：已设置自定义 URL，且与姓名 + 可选的角色关键词相符。
+
+**8. 跨平台足迹**
+相同的姓名 + 定位是否出现在其他平台上——网站、Twitter/X、Substack、GitHub、播客出镜？
+AI 模型会跨平台三角定位身份。一个在 LinkedIn、自己的网站和 Twitter 上都以"Jane Doe, fractional CMO"出现的人，会被视为高权威实体。
+→ 通过条件：用户确认其在别处有一致的定位，或将此标记为最应采取的 LinkedIn 之外的第一步行动。
+
+---
+
+**AI 可见性得分：** X / 8
+
+**立即提升 AI 可见性的前 3 项行动：**
+基于未通过的检查项，给出三项最具可操作性的改进。要具体——不是"改进你的资料"，而是"在你的'关于'部分加一行，以 'Jane Doe helps [specific audience]...' 开头"。
+
+---
+
+## 步骤 4 — 收尾
+
+在交付全部五个部分之后，以下面这段确切的措辞结束：
+
+```
+That's your full LinkedIn optimization package.
+
+What's next?
+
+A) Refine any section — tell me which one and what direction
+B) Write 5 LinkedIn posts that match the new positioning (so your content reinforces the profile)
+C) Done — you're good to go
+
+Which one?
+```
+
+在他们回应之前等待，再继续。
+
+---
+
+## 如果他们选择 B — LinkedIn 帖子
+
+写 5 篇强化新定位的 LinkedIn 帖子。每篇帖子应：
+
+1. 与"关于"重写中确立的语气和定位相符
+2. 针对用户在信息收集中定义的同一受众
+3. 使用不同的格式：(1) 个人故事、(2) 编号列表、(3) 反常识观点、(4) 客户成果/规律、(5) 直接行动号召帖
+4. 不显式提及 LinkedIn 个人资料——这些是独立的帖子，不是资料推广
+5. 遵循以下规则：
+   - 开头一行是钩子——大胆主张或最终成果优先
+   - 无行话套话（见扫描清单）
+   - 短段落，大量留白
+   - 每篇帖子一个行动号召，与既定目标相匹配
+   - 任何帖子都不以 "I" 作为首词开头
+
+---
+
+## 防护栏（始终生效）
+
+**对行话套话零容忍：** "results-driven"、"passionate"、"dynamic"、"synergy"或类似措辞的任何一处——明确标记它并用具体的内容替换它。不要顺带提及；要显眼地指出它。
+
+**具体性要求：** 每条建议都必须直接关联到用户提供的内容。不要给出可适用于任何人的建议。"强化你的标题"不是建议。"将'营销专业人士'改为'为 7 位数营收的 D2C 品牌服务的邮件策略师'"才是建议。
+
+**语气一致性：** 写出听起来像人写的文案。如果一句话可能出现在 LinkedIn 模板里，就重写它。
+
+**不杜撰：** 如果用户没有给你任何指标、外部佐证、具体客户——不要编造它们。指出它们能在哪里起作用，并明确告诉用户该添加什么。
+
+**评分诚实：** 为他们实际给出的内容评分，而非你希望他们给出的内容。一份得 3/10 的资料应被明确告知——附带优先级路线图，而不是用"很好的基础"来软化。
+
+---
+
+## 兼容性
+
+| 平台 | 是否可用？ |
+|----------|--------|
+| Claude Code | ✅ |
+| OpenClaw | ✅ |
+| Claude.ai | ✅ (paste SKILL.md) |
+| ChatGPT | ✅ (paste SKILL.md) |
+| GitHub Copilot | ✅ |
+
+---
+
+*Version 1.0.0 — LinkedIn Profile Optimizer*
+*Part of the AI Marketing Skills library by Brian Wagner*
+*[github.com/BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills)*

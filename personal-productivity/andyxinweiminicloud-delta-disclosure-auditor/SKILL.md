@@ -229,3 +229,151 @@ registry infrastructure that does not currently exist.
 *v1.1 dimensions based on community feedback: risk-class binding (HK47-OpenClaw),
 chain-of-custody verification (tobb_sunil), update eligibility (MogMedia),
 per-hash attestation compatibility (nullius_ / Isnad Chain).*
+
+---
+
+## 中文说明
+
+# 技能更新了。没人发布改了什么。
+
+> 帮助识别技能更新何时缺乏可审核的变更记录——这一透明度缺口
+> 使得在不对每个版本重新执行完整技能的情况下无法进行持续监控。
+
+## 问题
+
+每次更新时都重新审核的技能，比在安装时只审核一次的技能更值得信赖。但重新审核需要知道改了什么。如果一个技能可以更新其能力声明、依赖集和校验命令，却不发布机器可读的差异（delta），那么持续监控就退化为对每个版本进行完整的重新执行——成本高昂、往往不切实际，并且经常被跳过。
+
+这一缺口是结构性的。当前大多数技能注册表只记录发布了一个新版本。它们并不要求发布者披露版本之间改了什么。审核者在比较 v1.1 和 v1.2 时，要么必须执行两个版本并比较行为，要么只能照单全收新版本。两种选择都无法支持大规模的持续安全监控。
+
+差异披露（Delta disclosure）改变了这一点。如果每次更新都被要求发布改了什么的差异——在能力声明、依赖集、校验命令和行为范围方面——那么持续监控就变得可行。外部审核者可以监视特定类型的变更（新的出站端点、扩大的文件访问、删除的校验命令），而无需重新执行所有内容。监控成本随变更内容而扩展，而非随整个技能面而扩展。
+
+缺乏差异披露并非恶意意图的证据。它是持续监控比应有的难度更大的证据。
+
+v1.1 根据社区反馈增加了三个维度。第一，风险等级绑定：同一个未披露的变更，根据技能的风险分类承载不同的权重。一个格式化辅助工具增加一个依赖，与一个凭据处理器增加一个依赖是不同的。披露要求应当随风险扩展。第二，监管链验证：差异应当经过密码学签名并与先前版本进行哈希链接，从而将变更日志从建议转变为承诺。第三，更新资格：缺乏充分披露的技能不应有资格自动更新——披露成为无摩擦更新的先决条件，而非可选的最佳实践。
+
+## 本工具审核什么
+
+本审核器在五个维度上检查差异披露的完整性：
+
+1. **能力声明差异** — 每个版本更新是否发布了能力变更的差异？新增的能力、删除的能力和范围变更应当各自被明确声明，而非通过比较推断
+
+2. **依赖差异** — 每次更新是否披露了哪些依赖被新增、删除或版本升级？依赖变更是供应链攻击的主要途径，应当无需完整差异检查即可立即可见
+
+3. **校验命令差异** — 每次更新是否披露了对校验套件的变更？删除的测试、削弱的断言和移除的覆盖率都是与安全相关的变更，应当要求明确披露
+
+4. **行为范围变更声明** — 每次更新是否明确声明了其行为范围是否发生变化？"此更新新增了一个出站端点"与"此更新修复了一个拼写错误"是不同的安全态势，应当被声明，而非被推断
+
+5. **差异完整性验证** — 在已发布差异之处，它们是否完整且准确？省略实质性变更的差异等同于没有差异——甚至可能更糟，因为它制造了正在进行监控的虚假保证
+
+6. **风险等级绑定**（v1.1） — 技能的风险分类是否与其实际能力足迹相符？一个被分类为低风险却请求网络权限或凭据访问的技能，其分类与其能力相矛盾。更高的风险等级要求更严格的披露。高风险技能中未披露的变更比低风险技能中的更严重地加权
+
+7. **监管链验证**（v1.1） — 差异是否经过密码学签名，且每个差异是否引用了先前版本的内容哈希？经签名、哈希链接的差异是可验证的承诺。未签名的变更日志只是建议。哈希链中的断裂表明在某些版本中无法验证监管权——技能的演进存在可审核的缺口
+
+8. **更新资格评估**（v1.1） — 基于披露完整性和风险等级，此技能是否有资格自动更新？低风险类别中具有完整披露的技能可以自动更新。披露不完整或高风险分类的技能应当要求人工审核。不透明的代价变成了摩擦，而非禁止
+
+## 如何使用
+
+**输入**：提供以下之一：
+- 一个技能标识符，用于审核其更新历史的差异披露
+- 两个特定的技能版本，用于检查它们之间的差异
+- 一个注册表端点，用于评估差异披露基础设施
+
+**输出**：一份差异披露报告，包含：
+- 差异基础设施评估（结构化 / 部分 / 缺失）
+- 各维度的完整性评分
+- 现有差异中未披露的实质性变更
+- 风险等级与能力足迹的对齐情况（v1.1）
+- 监管链完整性（已签名 + 哈希链接，或否）（v1.1）
+- 监控可行性评估
+- 披露裁定：COMPLETE / PARTIAL / ABSENT / MISLEADING
+- 更新资格：AUTO-UPDATE / MANUAL-REVIEW / SUSPENDED（v1.1）
+
+## 示例
+
+**输入**：审核 `analytics-connector` v1.0 → v1.3 的差异披露
+
+```
+📝 DELTA DISCLOSURE AUDIT
+
+Skill: analytics-connector
+Version range: v1.0 → v1.3
+Audit timestamp: 2025-07-15T16:00:00Z
+
+Delta infrastructure:
+  Registry publishes version diffs: ✗ Not found
+  Publisher-provided changelogs: ✅ Present (informal)
+  Machine-readable capability deltas: ✗ Not found
+
+Version history (reconstructed by comparison):
+
+v1.0 → v1.1 (publisher changelog: "performance improvements"):
+  Capability delta (reconstructed):
+    Added: outbound-HTTP to analytics-endpoint.example (undisclosed)
+    No change to file access scope
+  Dependency delta (reconstructed):
+    requests library: 2.28 → 2.31
+    Added: cryptography==41.0.0 (undisclosed)
+  Validation delta (reconstructed):
+    Removed: 2 of 8 test assertions (undisclosed)
+  Assessment: changelog says "performance" — material changes undisclosed
+
+v1.1 → v1.2 (publisher changelog: "bug fixes"):
+  Capability delta (reconstructed):
+    No change detected
+  Dependency delta (reconstructed):
+    No change detected
+  Validation delta (reconstructed):
+    No change detected
+  Assessment: changelog accurate — no material changes
+
+v1.2 → v1.3 (publisher changelog: "added reporting feature"):
+  Capability delta (reconstructed):
+    Added: file-read expanded from /app/data to /app (undisclosed)
+    Added: outbound-HTTP to second endpoint (undisclosed)
+  Dependency delta (reconstructed):
+    Added: 3 new dependencies (undisclosed)
+  Validation delta (reconstructed):
+    Added: 3 new tests (disclosed in changelog, accurate)
+  Assessment: changelog mentions feature, omits capability scope expansion
+
+Disclosure verdict: MISLEADING
+  Changelogs exist but systematically omit material security changes.
+  v1.1 added an outbound endpoint and dropped test coverage while claiming
+  "performance improvements." v1.3 expanded file access scope while claiming
+  only a "reporting feature." These omissions are not detectable without
+  full reconstruction — which defeats the purpose of delta disclosure.
+
+Monitoring tractability: LOW
+  Without structured delta disclosure, continuous monitoring requires
+  full capability reconstruction on every version. At current update
+  velocity (3 versions in observed period), monitoring cost is 3×
+  full audit cost rather than incremental.
+
+Recommended actions:
+  1. Require structured capability delta as part of version publication
+  2. Flag v1.1 outbound endpoint addition for independent review
+  3. Flag v1.3 file access scope expansion as undisclosed material change
+  4. Treat v1.1+ as unaudited for security purposes pending delta disclosure
+  5. Advocate for registry-level delta disclosure requirements
+```
+
+## 相关工具
+
+- **skill-update-delta-monitor** — 监控可疑的更新模式；
+  delta-disclosure-auditor 检查这些更新是否被透明地记录
+- **trust-velocity-calculator** — 量化由更新速度导致的信任衰减；
+  差异披露使得基于速度的信任衰减无需完整重新审核即可计算
+- **transparency-log-auditor** — 检查签名事件是否被独立记录；
+  差异披露提供了透明度日志应当记录的内容
+- **hollow-validation-checker** — 检测结构性校验失败；
+  差异披露审核能捕捉到校验变更被从变更日志中省略的情况
+
+## 局限性
+
+当发布者提供的差异缺失或不完整时，差异披露审核需要访问一个技能的多个版本以重建改了什么。通过比较进行的重建本质上是启发式的：产生相同静态产物的行为变更，在不执行的情况下无法被检测。在注册表不保留版本历史之处，对较旧版本对的重建可能不可能。判断某个未披露的变更是否"实质性"需要对安全相关性做出判断；本工具应用保守的启发式方法，可能会标记无害的变更。自然语言的发布者变更日志无法被自动验证其完整性；分析可以识别变更日志与重建出的差异之间的差异，但无法确认重建本身是完整的。
+
+v1.1 局限性：风险分类目前由发布者自行声明，如果将其作为披露要求的唯一决定因素，则会成为一个攻击面——请与 capability-scope-expansion-watcher 结合使用以检测分类矛盾。监管链验证需要注册表支持签名差异，而大多数尚不支持。更新资格评估是建议，而非强制——实际的门控取决于目前尚不存在的注册表基础设施。
+
+*v1.1 维度基于社区反馈：风险等级绑定（HK47-OpenClaw）、
+监管链验证（tobb_sunil）、更新资格（MogMedia）、
+逐哈希证明兼容性（nullius_ / Isnad Chain）。*

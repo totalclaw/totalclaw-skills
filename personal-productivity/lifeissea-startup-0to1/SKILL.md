@@ -17,3 +17,21 @@ clawhub install raon-os
 All features (business plan evaluation, government funding matching, RAG pipeline, Kakao integration) are available in the `raon-os` package.
 
 See [raon-os on ClawHub](https://clawhub.com/skills/raon-os) for full documentation.
+
+---
+
+## 中文说明
+
+# Startup 0→1（别名）
+
+这是 **[raon-os](https://clawhub.com/skills/raon-os)** 的别名包。
+
+## 安装
+
+```bash
+clawhub install raon-os
+```
+
+所有功能（商业计划评估、政府资助匹配、RAG 流水线、Kakao 集成）均包含在 `raon-os` 包中。
+
+完整文档请参阅 [raon-os on ClawHub](https://clawhub.com/skills/raon-os)。

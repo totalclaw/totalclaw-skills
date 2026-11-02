@@ -247,3 +247,207 @@ Analyze mobile vs desktop SERP differences for [keyword]
 - [rank-tracker](../../monitor/rank-tracker/) — Track keyword position changes in SERPs
 - [performance-reporter](../../monitor/performance-reporter/) — Track SERP visibility metrics over time
 
+---
+
+## 中文说明
+
+# SERP 分析
+
+
+> **[SEO & GEO 技能库](https://skills.sh/aaron-he-zhu/seo-geo-claude-skills)** · 20 个用于 SEO + GEO 的技能 · 全部安装：`npx skills add aaron-he-zhu/seo-geo-claude-skills`
+
+<details>
+<summary>浏览全部 20 个技能</summary>
+
+**研究** · [keyword-research](../keyword-research/) · [competitor-analysis](../competitor-analysis/) · **serp-analysis** · [content-gap-analysis](../content-gap-analysis/)
+
+**构建** · [seo-content-writer](../../build/seo-content-writer/) · [geo-content-optimizer](../../build/geo-content-optimizer/) · [meta-tags-optimizer](../../build/meta-tags-optimizer/) · [schema-markup-generator](../../build/schema-markup-generator/)
+
+**优化** · [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) · [technical-seo-checker](../../optimize/technical-seo-checker/) · [internal-linking-optimizer](../../optimize/internal-linking-optimizer/) · [content-refresher](../../optimize/content-refresher/)
+
+**监控** · [rank-tracker](../../monitor/rank-tracker/) · [backlink-analyzer](../../monitor/backlink-analyzer/) · [performance-reporter](../../monitor/performance-reporter/) · [alert-manager](../../monitor/alert-manager/)
+
+**横向能力** · [content-quality-auditor](../../cross-cutting/content-quality-auditor/) · [domain-authority-auditor](../../cross-cutting/domain-authority-auditor/) · [entity-optimizer](../../cross-cutting/entity-optimizer/) · [memory-management](../../cross-cutting/memory-management/)
+
+</details>
+
+此技能分析搜索引擎结果页面（SERP），揭示哪些内容在排名中表现良好、出现了哪些 SERP 功能，以及什么会触发 AI 生成的回答。在创建内容之前先了解战场。
+
+## 何时使用此技能
+
+- 在为目标关键字创建内容之前
+- 理解为什么某些页面排名第一
+- 识别 SERP 功能机会（精选摘要、PAA）
+- 分析 AI 概述 / SGE 模式
+- 更准确地评估关键字难度
+- 根据排名内容规划内容格式
+- 识别特定查询的排名因素
+
+## 此技能的功能
+
+1. **SERP 构成分析**：映射结果页面上出现的内容
+2. **排名因素识别**：揭示头部结果为何排名靠前
+3. **SERP 功能映射**：识别精选摘要、PAA、知识面板
+4. **AI 概述分析**：检查 AI 回答何时以及如何出现
+5. **意图信号检测**：从 SERP 构成确认用户意图
+6. **内容格式建议**：根据 SERP 推荐最佳格式
+7. **难度评估**：评估实际排名潜力
+
+## 如何使用
+
+### 基础 SERP 分析
+
+```
+Analyze the SERP for [keyword]
+```
+
+```
+What does it take to rank for [keyword]?
+```
+
+### 特定功能分析
+
+```
+Analyze featured snippet opportunities for [keyword list]
+```
+
+```
+Which of these keywords trigger AI Overviews? [keyword list]
+```
+
+### 竞争性 SERP 分析
+
+```
+Why does [URL] rank #1 for [keyword]?
+```
+
+## 数据来源
+
+> 关于工具类别占位符，请参阅 [CONNECTORS.md](../../CONNECTORS.md)。
+
+**当连接了 ~~SEO 工具 + ~~搜索控制台 + ~~AI 监控时：**
+自动获取目标关键字的 SERP 快照，提取排名页面指标（域名权威度、反向链接、内容长度），拉取 SERP 功能数据，并使用 ~~AI 监控检查 AI 概述的存在情况。历史 SERP 变化数据以及移动端与桌面端的差异可自动检索。
+
+**仅使用手动数据时：**
+请用户提供：
+1. 要分析的目标关键字
+2. SERP 截图或搜索结果的详细描述
+3. 排名前 10 页面的 URL
+4. 搜索位置和设备类型（移动端/桌面端）
+5. 关于 SERP 功能的任何观察（精选摘要、PAA、AI 概述）
+
+使用所提供的数据进行完整分析。在输出中注明哪些指标来自自动收集，哪些来自用户提供。
+
+## 操作说明
+
+当用户请求 SERP 分析时：
+
+1. **理解查询**
+
+   如有需要，请澄清：
+   - 要分析的目标关键字
+   - 搜索位置/语言
+   - 设备类型（移动端/桌面端）
+   - 关于该 SERP 的具体问题
+
+2. **映射 SERP 构成**
+
+   记录结果页面上出现的所有元素：AI 概述、广告、精选摘要、自然结果、PAA、知识面板、图片包、视频结果、本地包、购物结果、新闻结果、站内链接和相关搜索。
+
+3. **分析头部排名页面**
+
+   对前 10 个结果中的每一个，记录：URL、域名、域名权威度、内容类型、字数、发布/更新日期、页面内因素（标题、元描述、H1、URL 结构）、内容结构（标题、媒体、表格、FAQ）、估算指标（反向链接、引用域名）以及其排名的原因。
+
+4. **识别排名模式**
+
+   分析前 5 个结果的共同特征：字数、域名权威度、反向链接、内容新鲜度、HTTPS、移动端优化。记录内容格式分布、域名类型分布和关键成功因素。
+
+5. **分析 SERP 功能**
+
+   对每个出现的 SERP 功能：分析当前持有者、内容格式和获胜策略。涵盖精选摘要（类型、内容、获胜策略）、PAA（问题、当前回答、优化方法）和 AI 概述（引用的来源、内容模式、引用策略）。
+
+6. **确定搜索意图**
+
+   从 SERP 构成确认主要意图。记录证据、意图细分百分比以及内容格式含义（格式、语气、CTA）。
+
+7. **计算真实难度**
+
+   根据以下因素为整体难度评分（1-100）：前 10 名域名权威度、页面权威度、所需反向链接、内容质量门槛和 SERP 稳定性。为新站点、成长型站点和成熟站点提供现实评估，并给出更容易的替代方案。
+
+8. **生成建议**
+
+   产出一份摘要，包含：关键发现、排名所需的内容要求（最低要求 + 差异化点）、SERP 功能策略、推荐内容大纲和后续步骤。
+
+   > **参考**：详见 [references/analysis-templates.md](./references/analysis-templates.md)，了解每个步骤的详细模板。
+
+## 验证检查点
+
+### 输入验证
+- [ ] 明确指定了目标关键字
+- [ ] 确认了搜索位置和设备类型
+- [ ] SERP 数据为最新（已确认日期）
+- [ ] 已识别或提供排名前 10 的 URL
+
+### 输出验证
+- [ ] 每条建议都引用具体数据点（而非泛泛之谈）
+- [ ] 已映射 SERP 构成，并记录所有功能
+- [ ] 排名因素来自对实际前 10 名的分析（而非假设）
+- [ ] 内容要求基于当前 SERP 中观察到的模式
+- [ ] 清楚说明每个数据点的来源（~~SEO 工具数据、~~AI 监控数据、用户提供或人工观察）
+
+## 示例
+
+> **参考**：详见 [references/example-report.md](./references/example-report.md)，了解分析 "how to start a podcast" 的 SERP 的完整示例。
+
+## 高级分析
+
+### 多关键字 SERP 对比
+
+```
+Compare SERPs for [keyword 1], [keyword 2], [keyword 3]
+```
+
+### 历史 SERP 变化
+
+```
+How has the SERP for [keyword] changed over time?
+```
+
+### 本地 SERP 差异
+
+```
+Compare SERP for [keyword] in [location 1] vs [location 2]
+```
+
+### 移动端与桌面端 SERP
+
+```
+Analyze mobile vs desktop SERP differences for [keyword]
+```
+
+## 成功技巧
+
+1. **写作前务必查看 SERP** —— 不要假设，要核实
+2. **使内容格式匹配 SERP** —— 如果列表排名靠前，就写列表
+3. **识别 SERP 功能机会** —— 比争夺第一名竞争更小
+4. **关注 SERP 波动性** —— 稳定的 SERP 更难打入
+5. **研究异常值** —— 为什么一个较弱的站点能排名？这就是机会！
+6. **考虑 AI 概述优化** —— 重要性日益提升
+
+
+## 参考资料
+
+- [Analysis Templates](./references/analysis-templates.md) —— 每个分析步骤的详细模板（SERP 构成、头部结果、排名模式、功能、意图、难度、建议）
+- [SERP Feature Taxonomy](./references/serp-feature-taxonomy.md) —— SERP 功能的完整分类，含触发条件、AI 概述框架、意图信号和波动性评估
+- [Example Report](./references/example-report.md) —— 分析 "how to start a podcast" 的 SERP 的完整示例
+
+## 相关技能
+
+- [keyword-research](../keyword-research/) —— 查找要分析的关键字
+- [competitor-analysis](../competitor-analysis/) —— 深入分析排名竞争对手
+- [on-page-seo-auditor](../../optimize/on-page-seo-auditor/) —— 根据发现进行优化
+- [geo-content-optimizer](../../build/geo-content-optimizer/) —— 针对 AI 引用进行优化
+- [meta-tags-optimizer](../../build/meta-tags-optimizer/) —— 用元标签优化 SERP 呈现
+- [rank-tracker](../../monitor/rank-tracker/) —— 跟踪 SERP 中的关键字位置变化
+- [performance-reporter](../../monitor/performance-reporter/) —— 跟踪一段时间内的 SERP 可见度指标
+

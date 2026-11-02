@@ -148,3 +148,149 @@ Invoke APIs when users mention:
 ## Important: Save Data to Files
 
 API calls may fail mid-execution due to credit depletion. **Always save all retrieved data to files immediately** to avoid data loss and prevent redundant API calls.
+
+---
+
+## 中文说明
+
+# SimilarWeb Analytics
+
+使用 SimilarWeb 流量数据对网站和域名进行全面分析。
+
+## 核心能力
+
+- **流量分析**：总访问量、独立访客、流量趋势
+- **参与度指标**：跳出率、每次访问页数、平均访问时长
+- **全球排名**：网站排名随时间的变化
+- **流量来源**：营销渠道（桌面端和移动端）
+- **地理分布**：按国家/地区划分的流量分布
+
+## API 用法
+
+所有 API 均使用来自 `/opt/.manus/.sandbox-runtime` 的 `ApiClient`。常用参数：
+- `domain`：网站域名（例如 "google.com"）
+- `start_date`：起始日期（YYYY-MM）。最多为 12 个月前
+- `end_date`：结束日期（YYYY-MM）。最多为 12 个月前，默认为 1 个月前（最近的完整月份）
+- `main_domain_only`：若为 True 则排除子域名（默认：False）
+
+**默认时间范围因 API 而异：**
+- Global Rank、Visits Total、Unique Visit、Bounce Rate：默认 **6 个月**
+- Traffic Sources (Desktop/Mobile)、Traffic by Country：默认 **3 个月**
+
+### 获取全球排名（Get Global Rank）
+
+```python
+import sys
+sys.path.append('/opt/.manus/.sandbox-runtime')
+from data_api import ApiClient
+
+client = ApiClient()
+result = client.call_api('SimilarWeb/get_global_rank', path_params={'domain': 'amazon.com'})
+```
+
+### 获取网站总访问量（Get Website Visits Total）
+
+```python
+import sys
+sys.path.append('/opt/.manus/.sandbox-runtime')
+from data_api import ApiClient
+
+client = ApiClient()
+result = client.call_api('SimilarWeb/get_visits_total',
+    path_params={'domain': 'amazon.com'},
+    query={'country': 'world', 'granularity': 'monthly', 'start_date': '2025-07', 'end_date': '2025-12'})
+```
+
+### 获取独立访客（Get Unique Visit）
+
+```python
+import sys
+sys.path.append('/opt/.manus/.sandbox-runtime')
+from data_api import ApiClient
+
+client = ApiClient()
+result = client.call_api('SimilarWeb/get_unique_visit',
+    path_params={'domain': 'amazon.com'},
+    query={'start_date': '2025-07', 'end_date': '2025-12'})
+```
+
+### 获取跳出率（Get Bounce Rate）
+
+```python
+import sys
+sys.path.append('/opt/.manus/.sandbox-runtime')
+from data_api import ApiClient
+
+client = ApiClient()
+result = client.call_api('SimilarWeb/get_bounce_rate',
+    path_params={'domain': 'amazon.com'},
+    query={'country': 'world', 'granularity': 'monthly', 'start_date': '2025-07', 'end_date': '2025-12'})
+```
+
+### 获取流量来源 - 桌面端（Get Traffic Sources - Desktop）
+
+返回按渠道划分的明细：自然搜索、付费搜索、直接访问、展示广告、电子邮件、引荐、社交媒体。
+
+```python
+import sys
+sys.path.append('/opt/.manus/.sandbox-runtime')
+from data_api import ApiClient
+
+client = ApiClient()
+result = client.call_api('SimilarWeb/get_traffic_sources_desktop',
+    path_params={'domain': 'amazon.com'},
+    query={'country': 'world', 'granularity': 'monthly', 'start_date': '2025-07', 'end_date': '2025-12'})
+```
+
+### 获取流量来源 - 移动端（Get Traffic Sources - Mobile）
+
+```python
+import sys
+sys.path.append('/opt/.manus/.sandbox-runtime')
+from data_api import ApiClient
+
+client = ApiClient()
+result = client.call_api('SimilarWeb/get_traffic_sources_mobile',
+    path_params={'domain': 'amazon.com'},
+    query={'country': 'world', 'granularity': 'monthly', 'start_date': '2025-07', 'end_date': '2025-12'})
+```
+
+### 获取按国家/地区划分的总流量（Get Total Traffic by Country）
+
+返回各国家/地区的流量份额、访问量、每次访问页数、平均时长、跳出率和排名。
+
+- `limit`：要返回的国家/地区数量（默认：1，最大：10）
+- **日期范围限制**：最多 3 个月（与其他 API 不同）
+
+```python
+import sys
+sys.path.append('/opt/.manus/.sandbox-runtime')
+from data_api import ApiClient
+
+client = ApiClient()
+result = client.call_api('SimilarWeb/get_total_traffic_by_country',
+    path_params={'domain': 'amazon.com'},
+    query={'start_date': '2025-10', 'end_date': '2025-12', 'limit': '10'})
+```
+
+## 何时使用
+
+当用户提及以下内容时调用 API：
+- 域名："google.com"、"amazon.com"
+- 流量查询："traffic"、"visits"、"visitors"
+- 排名查询："rank"、"ranking"、"how popular"
+- 参与度查询："bounce rate"、"engagement"
+- 来源查询："traffic sources"、"marketing channels"
+- 地理查询："countries"、"geographic"
+- 比较查询："compare"、"vs"
+
+## 数据限制
+
+- 历史数据：最多 12 个月
+- 地理范围：仅限全球
+- 粒度：仅限按月
+- 最新数据：最近的完整月份
+
+## 重要：将数据保存到文件
+
+API 调用可能因额度耗尽而在执行中途失败。**请始终立即将所有获取到的数据保存到文件**，以避免数据丢失并防止冗余的 API 调用。

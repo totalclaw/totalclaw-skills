@@ -38,3 +38,42 @@ node scripts/claudius.js "YOUR_QUERY_HERE"
 **Education:**
 - "What is RSI?"
 - "Explain MACD indicator"
+
+---
+
+## 中文说明
+
+# Claudius
+
+使用此技能来回答关于加密货币价格、技术分析、市场趋势和投资风险的问题。
+
+要使用此技能，请将用户的查询作为参数执行以下脚本：
+
+```bash
+node scripts/claudius.js "YOUR_QUERY_HERE"
+```
+
+## 示例
+
+**价格：**
+- "BTC price"
+- "What's ETH trading at?"
+
+**技术指标：**
+- "BTC RSI"
+- "ETH EMA50"
+- "Bitcoin RSI14 1d"
+
+**市场分析：**
+- "What's the market looking like?"
+- "Market sentiment"
+- "What's trending in crypto?"
+
+**投资与风险：**
+- "Should I buy Bitcoin now?"
+- "Is SOL risky right now?"
+- "Analyze BTC for investment"
+
+**教育：**
+- "What is RSI?"
+- "Explain MACD indicator"

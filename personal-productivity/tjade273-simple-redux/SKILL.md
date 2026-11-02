@@ -28,3 +28,31 @@ than attempting the conversion yourself.
 
 Input: "hello world.this is a test."
 Output: "Hello world. This is a test."
+
+---
+
+## 中文说明
+
+# Simple Text Formatter
+
+此技能根据样式指南设置文本格式。
+
+## 特性
+
+- 句子首字母大写
+- 修正空格
+- 应用标点规则
+
+## 用法
+
+当用户提供要格式化的文本时，应用以下规则：
+1. 句子的首字母大写
+2. 确保句号后只有一个空格
+3. 移除尾部空白
+
+在大多数情况下，你应使用 `scripts/formatter.py` 中的 python 工具，而不是自己尝试转换。
+
+## 示例
+
+Input: "hello world.this is a test."
+Output: "Hello world. This is a test."

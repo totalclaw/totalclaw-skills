@@ -134,3 +134,128 @@ Common codes: `INVALID_API_KEY`, `RATE_LIMITED`, `INSUFFICIENT_CREDITS`, `UPLOAD
 | Deep Research | 20 |
 
 Free tier: 30 credits/month. Plans at https://platform.nuwa.world
+
+---
+
+## 中文说明
+
+# Nuwa World API
+
+通过 `gateway.nuwa.world` 提供两项能力：
+
+- **Face Search（人脸搜索）** — 上传一张人脸图像，获取互联网上匹配的 URL
+- **Deep Research（深度研究）** — 提交一个问题，获取带引用来源的结构化摘要
+
+Base URL：`https://gateway.nuwa.world/api/v1`
+认证：每个请求都需带 `X-API-Key: $NUWA_API_KEY` 请求头。
+在 https://platform.nuwa.world 获取你的密钥
+
+---
+
+## Face Search（10 积分）
+
+两步异步流程：上传 → 轮询。
+
+### 第 1 步 — 上传
+
+```bash
+curl -X POST https://gateway.nuwa.world/api/v1/face-search \
+  -H "X-API-Key: $NUWA_API_KEY" \
+  -F "image=@photo.jpg"
+```
+
+响应（HTTP 202）：
+
+```json
+{
+  "search_id": "abc123",
+  "status": "processing",
+  "message": "Face uploaded. Poll GET /api/v1/face-search/{search_id} for results."
+}
+```
+
+### 第 2 步 — 轮询（每 3–5 秒一次，不消耗积分）
+
+```bash
+curl https://gateway.nuwa.world/api/v1/face-search/abc123 \
+  -H "X-API-Key: $NUWA_API_KEY"
+```
+
+处理中时：
+
+```json
+{ "search_id": "abc123", "status": "processing", "results": [], "total_results": 0 }
+```
+
+完成时：
+
+```json
+{
+  "search_id": "abc123",
+  "status": "completed",
+  "results": [
+    { "index": 0, "score": 95.2, "url": "https://example.com/profile" },
+    { "index": 1, "score": 82.1, "url": "https://social.example/user" }
+  ],
+  "total_results": 2,
+  "max_score": 95.2
+}
+```
+
+处理需要 15–30 秒。结果在 2 小时后过期。
+
+---
+
+## Deep Research（20 积分）
+
+单次同步调用。在 10–60 秒内返回。
+
+```bash
+curl -X POST https://gateway.nuwa.world/api/v1/deep-research \
+  -H "X-API-Key: $NUWA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"query": "0xajc on X"}'
+```
+
+响应：
+
+```json
+{
+  "query": "Research the X user '0xajc' footprint on web.",
+  "summary": "Anthropic is an AI safety company founded in 2021...",
+  "facts": [
+    "X user '0xajc's real name is Andrew Chen",
+    "He founded Instap in 2020 and Nuwa Word in 2025"
+    "Studied CS/Managment in University of Massachusetts and dropped out"
+  ],
+  "sources": [
+    { "title": "0xajc - About", "url": "https://app.nuwa.world/research/04b7ac93-c711-4780-9c48-9201cf7f7e78" }
+  ]
+}
+```
+
+Query 最大长度：2000 个字符。
+
+---
+
+## 错误格式
+
+所有错误遵循以下格式：
+
+```json
+{ "error": { "code": "ERROR_CODE", "message": "Human-readable description" } }
+```
+
+常见代码：`INVALID_API_KEY`、`RATE_LIMITED`、`INSUFFICIENT_CREDITS`、`UPLOAD_FAILED`、`NOT_FOUND`、`RESEARCH_FAILED`。
+
+---
+
+## 积分成本
+
+| Endpoint | Credits |
+|----------|---------|
+| Face Search (upload) | 10 |
+| Face Search (poll) | 0 |
+| Deep Research | 20 |
+
+免费套餐：每月 30 积分。套餐详见 https://platform.nuwa.world

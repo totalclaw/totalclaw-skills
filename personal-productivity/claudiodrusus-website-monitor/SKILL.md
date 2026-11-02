@@ -80,3 +80,78 @@ python main.py https://mysite.com || echo "ALERT: Site is down!" | mail -s "Down
 
 - `0` — All sites are up and match expectations
 - `1` — One or more sites are down or failed checks
+
+---
+
+## 中文说明
+
+# Website Monitor
+
+一个零依赖的 Python 工具，用于检查网站可用性、测量响应时间并检测内容变化。仅使用 Python 标准库（urllib）——无需 requests、aiohttp 或任何外部包。
+
+## 功能
+
+- **正常运行时间检查**：验证任意 URL 是否返回预期的 HTTP 状态码
+- **响应时间测量**：为每个请求提供精确到毫秒的计时
+- **内容变化检测**：基于 SHA-256 的哈希，检测两次检查之间页面内容是否发生变化
+- **文本验证**：确认响应正文中出现特定文本
+- **多 URL 支持**：在单条命令中检查多个站点
+- **JSON 输出**：机器可读的输出，便于与其他工具和仪表盘集成
+- **退出码**：如果任何站点宕机则返回退出码 1，非常适合 shell 脚本和 cron 作业
+
+## 使用示例
+
+简单的正常运行时间检查：
+```bash
+python main.py https://example.com
+# ✅ https://example.com
+#    Status: 200
+#    Response: 142ms
+#    Size: 1256 bytes
+#    Hash: fb91d75a6bb43078
+```
+
+一次性检查多个站点：
+```bash
+python main.py example.com google.com github.com
+```
+
+检测内容变化（与之前的哈希比较）：
+```bash
+python main.py https://example.com --hash-check fb91d75a6bb43078
+# Shows "Changed: YES ⚠️" or "Changed: No"
+```
+
+验证页面包含预期文本：
+```bash
+python main.py https://status.example.com --contains "All Systems Operational"
+```
+
+期望特定状态码（例如重定向）：
+```bash
+python main.py https://old.example.com --expect 301
+```
+
+用于脚本的 JSON 输出：
+```bash
+python main.py example.com github.com --json | jq '.[] | select(.up == false)'
+```
+
+在 cron 作业或脚本中使用：
+```bash
+python main.py https://mysite.com || echo "ALERT: Site is down!" | mail -s "Downtime Alert" admin@example.com
+```
+
+## 命令行选项
+
+- `urls` — 要检查的一个或多个 URL（缺少时自动添加 https:// 前缀）
+- `--timeout N` — 请求超时秒数（默认：10）
+- `--expect N` — 期望的 HTTP 状态码（默认：200）
+- `--contains TEXT` — 验证响应正文包含此字符串
+- `--hash-check HASH` — 用于变化检测的之前的内容哈希
+- `--json` — 以 JSON 数组形式输出结果
+
+## 退出码
+
+- `0` — 所有站点均正常且符合预期
+- `1` — 一个或多个站点宕机或检查失败

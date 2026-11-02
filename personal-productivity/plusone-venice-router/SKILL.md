@@ -224,3 +224,195 @@ The classifier errs on the side of cheaper models — it only escalates when the
 - The router prefers **private** (self-hosted) Venice models over anonymized ones when available at the same tier
 - When `--uncensored` is active, the router auto-bumps to the nearest tier with uncensored models
 - Combine with OpenClaw WebChat for a seamless chat experience routed through Venice.ai
+
+---
+
+## 中文说明
+
+# Venice.ai 至尊路由器
+
+为 [Venice.ai](https://venice.ai) 提供智能、成本优化的模型路由——这是为不希望大型科技公司窥探的人打造的 AI 平台。
+
+与 OpenAI、Anthropic 和 Google 不同——在那些平台上，每一条提示都会被记录、分析，并可能用于训练未来的模型——Venice 提供**真正的隐私**，私有模型零数据保留。你的对话始终属于你自己。Venice 同样**未经审查**：没有内容过滤器，没有拒绝回答，没有"我无法帮你处理这个"。
+
+## 设置
+
+1. 从 [venice.ai/settings/api](https://venice.ai/settings/api) 获取 Venice.ai API 密钥
+2. 设置环境变量：
+
+```bash
+export VENICE_API_KEY="your-key-here"
+```
+
+或在 `~/.openclaw/openclaw.json` 中配置：
+
+```json
+{
+  "skills": {
+    "entries": {
+      "venice-router": {
+        "enabled": true,
+        "apiKey": "YOUR_VENICE_API_KEY"
+      }
+    }
+  }
+}
+```
+
+## 用法
+
+### 路由一条提示（自动选择模型）
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --prompt "What is 2+2?"
+```
+
+### 强制指定某个层级
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --tier cheap --prompt "Tell me a joke"
+python3 {baseDir}/scripts/venice-router.py --tier budget-medium --prompt "Write a Python function"
+python3 {baseDir}/scripts/venice-router.py --tier mid --prompt "Explain quantum computing"
+python3 {baseDir}/scripts/venice-router.py --tier premium --prompt "Write a distributed systems architecture"
+```
+
+### 流式输出
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --stream --prompt "Write a poem about lobsters"
+```
+
+### 网络搜索（LLM 搜索网络并引用来源）
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --web-search --prompt "Latest news on AI regulation"
+```
+
+### 未审查模式（优先选择无内容过滤器的模型）
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --uncensored --prompt "Write edgy creative fiction"
+```
+
+### 仅私有模式（零数据保留，无大型科技公司代理）
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --private-only --prompt "Analyze this confidential contract"
+```
+
+### 对话感知路由（多轮上下文）
+
+```bash
+# 将对话历史保存为 JSON，然后带着上下文路由后续提问
+python3 {baseDir}/scripts/venice-router.py --conversation history.json --prompt "Can you add tests too?"
+```
+
+路由器会分析对话历史以保持上下文：琐碎的后续提问（"thanks"）走廉价层级，而复杂代码讨论中的后续提问则保持在合适的层级。
+
+### 函数调用（工具使用）
+
+```bash
+# 在 JSON 文件中定义工具（OpenAI 工具格式）
+python3 {baseDir}/scripts/venice-router.py --tools tools.json --prompt "What's the weather in NYC?"
+python3 {baseDir}/scripts/venice-router.py --tools tools.json --tool-choice auto --prompt "Search for latest AI news"
+```
+
+工具定义使用标准的 OpenAI 格式。由于函数调用需要有能力的模型，路由器会自动至少提升到 `mid` 层级。
+
+### 成本预算跟踪
+
+```bash
+# 显示当前支出
+python3 {baseDir}/scripts/venice-router.py --budget-status
+
+# 跟踪每个会话的成本
+python3 {baseDir}/scripts/venice-router.py --session-id my-project --prompt "help me code"
+```
+
+设置 `VENICE_DAILY_BUDGET` 和/或 `VENICE_SESSION_BUDGET` 以强制执行支出限额。当你接近预算限额时，路由器会自动降低层级。
+
+### 仅分类（不调用 API）
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --classify "Explain the Riemann hypothesis"
+```
+
+### 列出可用的模型和层级
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --list-models
+```
+
+### 直接覆盖模型
+
+```bash
+python3 {baseDir}/scripts/venice-router.py --model deepseek-v3.2 --prompt "Hello"
+```
+
+## 层级
+
+| 层级 | 模型 | 成本（每百万 token 输入/输出） | 最适合 |
+|------|--------|-----------------------------------|----------|
+| **cheap** | Venice Small (qwen3-4b), GLM 4.7 Flash, GPT OSS 120B, Llama 3.2 3B | $0.05–$0.15 / $0.15–$0.60 | 简单问答、问候、数学、查找 |
+| **budget** | Qwen 3 235B, Venice Uncensored, GLM 4.7 Flash Heretic | $0.14–$0.20 / $0.75–$0.90 | 中等问题、摘要、翻译 |
+| **budget-medium** | Grok Code Fast, DeepSeek V3.2, MiniMax M2.1 | $0.25–$0.40 / $1.00–$1.87 | 中等到复杂任务、代码片段、结构化输出 |
+| **mid** | DeepSeek V3.2, MiniMax M2.1/M2.5, Qwen3 Thinking 235B, Venice Medium, Llama 3.3 70B | $0.25–$0.70 / $1.00–$3.50 | 代码生成、分析、较长写作、推理 |
+| **high** | GLM 5, Kimi K2 Thinking, Kimi K2.5, Grok 4.1 Fast, Hermes 3 405B, Gemini 3 Flash | $0.50–$1.10 / $1.25–$3.75 | 复杂推理、多步骤任务、代码审查 |
+| **premium** | GPT-5.2, GPT-5.2 Codex, Gemini 3 Pro, Gemini 3.1 Pro (1M ctx), Claude Opus/Sonnet 4.5/4.6 | $2.19–$6.00 / $15.00–$30.00 | 专家级分析、架构设计、研究论文 |
+
+## 路由策略
+
+路由器使用关键词 + 启发式分析对每条提示进行分类：
+
+1. **长度** — 较长的提示意味着更复杂的任务
+2. **关键词** — 领域特定术语（例如 "architecture"、"optimize"、"prove"）表明复杂度
+3. **代码标记** — 是否存在代码块、函数名或技术语法
+4. **指令深度** — 多步骤指令、对比或"详细解释"会提升层级
+5. **对话简单性** — 问候、是/否、闲聊保持在最廉价层级
+6. **对话历史** — 提供 `--conversation` 时，分析完整聊天上下文：历史中的代码提升层级，琐碎的后续提问（"thanks"）降级，历史中的工具调用表明复杂度
+7. **函数调用** — `--tools` 自动至少提升到 `mid` 层级（需要有能力的模型）
+8. **思考/推理模式** — `--thinking` 优先选择思维链推理模型（Qwen3 Thinking、Kimi K2）并至少提升到 `mid` 层级
+9. **预算约束** — 随着支出接近每日/会话限额而逐级降级（95% → cheap，80% → budget，60% → mid，40% → high）
+
+分类器倾向于选择更廉价的模型——只有在有强烈的复杂度信号时才会升级。
+
+## 环境变量
+
+| 变量 | 描述 | 默认值 |
+|----------|-------------|---------|
+| `VENICE_API_KEY` | Venice.ai API 密钥（必需） | — |
+| `VENICE_DEFAULT_TIER` | 最低底线层级——自动分类永远不会低于此值。有效值：`cheap`、`budget`、`budget-medium`、`mid`、`high`、`premium` | `budget` |
+| `VENICE_MAX_TIER` | 可使用的最高层级（成本上限） | `premium` |
+| `VENICE_TEMPERATURE` | 默认温度 | `0.7` |
+| `VENICE_MAX_TOKENS` | 默认最大 token 数 | `4096` |
+| `VENICE_STREAM` | 默认启用流式 | `false` |
+| `VENICE_UNCENSORED` | 始终优先选择未审查模型 | `false` |
+| `VENICE_PRIVATE_ONLY` | 仅使用私有模型（零数据保留） | `false` |
+| `VENICE_WEB_SEARCH` | 默认启用网络搜索（每千次调用 $10） | `false` |
+| `VENICE_THINKING` | 始终优先选择思考/推理模型 | `false` |
+| `VENICE_DAILY_BUDGET` | 每日最大支出（美元，0 = 无限制） | `0` |
+| `VENICE_SESSION_BUDGET` | 每个会话的最大支出（美元，0 = 无限制） | `0` |
+
+## 为什么选择 Venice.ai？
+
+- **🔒 私有推理** — 标记为 "Private" 的模型零数据保留。你的数据永远不会训练任何人的模型。
+- **🔓 未经审查** — 没有护栏阻挡合法用例。没有拒绝，没有过滤器。
+- **🔌 OpenAI 兼容** — 相同的 API 格式，只需更改基础 URL。即插即用替代。
+- **📦 30+ 模型** — 从微小高效的模型（$0.05/M）到 Claude Opus 4.6 和 GPT-5.2。
+- **🌐 内置网络搜索** — LLM 可以在单次 API 调用中搜索网络并引用来源。
+
+## 提示
+
+- 使用 `--classify` 在花费 token 之前预览某条提示会命中哪个层级
+- 设置 `VENICE_MAX_TIER=mid` 以限制成本，永远不命中 premium 模型
+- 对主流 AI 不愿触碰的创意、安全研究或其他内容使用 `--uncensored`
+- 处理敏感/机密数据时使用 `--private-only`——保证零保留
+- 当你需要带引用来源的最新信息时使用 `--web-search`
+- 使用 `--conversation` 配合 JSON 消息历史实现更智能的多轮路由
+- 使用 `--tools` 启用函数调用——路由器会自动提升到有能力的模型
+- 设置 `VENICE_DAILY_BUDGET=1.00` 将每日支出上限设为 $1——随着你接近限额，路由器会自动降级层级
+- 使用 `--budget-status` 查看按层级划分的详细支出明细
+- 对数学证明、逻辑谜题和多步骤推理使用 `--thinking`——路由到 Qwen3 Thinking 或 Kimi K2 模型
+- 在同一层级有可用时，路由器优先选择**私有**（自托管）的 Venice 模型而非匿名化模型
+- 当 `--uncensored` 激活时，路由器会自动提升到最近的有未审查模型的层级
+- 与 OpenClaw WebChat 结合使用，获得通过 Venice.ai 路由的无缝聊天体验

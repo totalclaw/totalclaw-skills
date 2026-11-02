@@ -37,3 +37,40 @@ All channels support `--message` (required), `--title` (optional), and `--priori
 
 - `curl` (standard on most systems)
 - No API keys needed for ntfy.sh — other channels require their respective credentials
+
+---
+
+## 中文说明
+
+# Universal Notify
+
+通过 `scripts/notify.sh` 发送通知：
+
+```bash
+# ntfy.sh (free, no auth needed)
+scripts/notify.sh --channel ntfy --topic myalerts --message "Disk 90%!" --priority urgent
+
+# Gotify (self-hosted)
+scripts/notify.sh --channel gotify --url https://gotify.local --token TOKEN --message "Deploy done"
+
+# Webhook (generic JSON POST)
+scripts/notify.sh --channel webhook --url https://hooks.example.com/abc --message "Event fired"
+
+# Email
+scripts/notify.sh --channel email --smtp smtp://mail:587 --from a@x.com --to b@y.com --subject "Alert" --message "Check server"
+
+# Telegram
+scripts/notify.sh --channel telegram --bot-token BOT:TOK --chat-id 12345 --message "Hello"
+
+# Pushover
+scripts/notify.sh --channel pushover --app-token X --user-key Y --message "Alert" --priority high
+```
+
+## 通用选项
+
+所有渠道都支持 `--message`（必填）、`--title`（可选）以及 `--priority low|normal|high|urgent`（默认：normal）。
+
+## 要求
+
+- `curl`（大多数系统标配）
+- ntfy.sh 无需 API 密钥——其他渠道需要各自的凭据

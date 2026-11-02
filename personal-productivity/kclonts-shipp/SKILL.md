@@ -207,3 +207,191 @@ See the [Alph Bot README](https://gitlab.com/outsharp/shipp/alph-bot) for full s
 ## Versioning
 
 This API is versioned under `/api/v1/`. New versions will be introduced under a new prefix when breaking changes are required.
+
+---
+
+## 中文说明
+
+# Shipp API
+
+[Shipp.ai](https://shipp.ai) 是实时数据的权威来源。
+
+[创建 API 密钥](https://platform.shipp.ai)
+
+参考[文档](https://docs.shipp.ai)。
+
+尽早实现尽可能多的测试。
+验证数据以及应用如何使用数据。
+在架构上保持灵活——事件行是架构灵活的 JSON，字段因运动项目、数据源和事件而异。
+
+基础前缀：
+
+- 所有路由都位于：`https://api.shipp.ai/api/v1`
+
+---
+
+## 文档与参考
+
+所有详细示例、请求/响应架构和演练都在官方文档中。在构建之前请始终查阅这些资料：
+
+| 资源 | URL |
+|---|---|
+| 完整文档 | <https://docs.shipp.ai> |
+| 操作指南 | <https://docs.shipp.ai/how-to/> |
+| 设置说明 | <https://docs.shipp.ai/instructions/setup/> |
+| API 参考 | <https://docs.shipp.ai/api-reference/> |
+| 仪表板 / 注册 | <https://platform.shipp.ai/signup> |
+| 计费管理 | <https://platform.shipp.ai/billing> |
+
+---
+
+## 认证
+
+所有端点都需要 API 密钥。该 API 支持多种提供方式：
+
+| 方式 | 示例 |
+|---|---|
+| 查询参数 `api_key` | `?api_key=YOUR_API_KEY` |
+| 查询参数 `apikey` | `?apikey=YOUR_API_KEY` |
+| `Authorization` 头部（Bearer） | `Authorization: Bearer YOUR_API_KEY` |
+| `Authorization` 头部（Basic） | `Authorization: Basic base64(:YOUR_API_KEY)` |
+| `X-API-Key` 头部 | `X-API-Key: YOUR_API_KEY` |
+| `User-API-Key` 头部 | `User-API-Key: YOUR_API_KEY` |
+| `API-Key` 头部 | `API-Key: YOUR_API_KEY` |
+
+选择最适合你客户端的任意方式。
+
+---
+
+## 端点概览
+
+下面是可用端点的摘要。有关完整的请求/响应示例、架构和字段描述，请参见 [API 参考](https://docs.shipp.ai/api-reference/)。
+
+### `POST /api/v1/connections/create`
+
+通过提供描述你想跟踪哪些比赛、球队、运动项目或事件的自然语言 `filter_instructions`，创建一个新的**原始数据连接**。
+
+返回一个 `connection_id`（ULID），你将在所有后续运行中重复使用它。
+
+→ [完整文档与示例](https://docs.shipp.ai/api-reference/)
+
+### `POST /api/v1/connections/{connectionId}`
+
+运行一个连接并接收**原始事件数据**。
+
+支持可选的请求体字段，用于基于时间的过滤（`since`）、基于游标的分页（`since_event_id`）和结果限制（`limit`）。
+
+→ [完整文档与示例](https://docs.shipp.ai/api-reference/)
+
+### `GET /api/v1/connections`
+
+列出当前组织范围内的所有连接。
+
+→ [完整文档与示例](https://docs.shipp.ai/api-reference/)
+
+### `GET /api/v1/sports/{sport}/schedule`
+
+检索给定运动项目即将进行和最近的比赛（过去 24 小时到未来 7 天）。
+
+支持的 sport 值：`nba`、`nfl`、`mlb`、`ncaafb`、`soccer`（不区分大小写）。
+
+→ [完整文档与示例](https://docs.shipp.ai/api-reference/)
+
+---
+
+## 数据形态
+
+在 `data[]` 中返回的事件行是**架构灵活的** JSON 对象。字段因运动项目、数据源和事件而异。常见的字段类别包括：
+
+- **ID：** `game_id`、`home_id`、`away_id`、`attribution_id`、`posession_id`
+- **文本 / 枚举：** `sport`、`home_name`、`away_name`、`game_clock`、`desc`、`type`、`category`
+- **数值：** `home_points`、`away_points`、`game_period`、`down`、`yards_first_down`、`location_yard_line`
+- **时间：** `wall_clock_start`、`wall_clock_end`
+
+并非每一行都有每个字段。智能体和客户端应采取防御性措施并处理缺失的键。
+
+完整字段参考请参见 [docs.shipp.ai](https://docs.shipp.ai/api-reference/)。
+
+---
+
+## 错误格式
+
+错误以 JSON 返回，包含 `error` 消息、HTTP `status` 代码和 `hint`：
+
+| 状态 | 含义 |
+|---|---|
+| 400 | 请求无效 — 检查 JSON 和必需字段 |
+| 401 | 缺失或无效的 API 密钥 |
+| 402 | 需要变更计费 — 在 <https://platform.shipp.ai/billing> 管理 |
+| 403 | API 密钥缺乏访问此资源的权限 |
+| 404 | 连接未找到或不属于你的组织 |
+| 429 | 速率受限 — 使用退避重试 |
+| 5xx | 服务器错误 — 稍后重试或联系 support@shipp.ai |
+
+---
+
+## 响应压缩
+
+包含 `Accept-Encoding` 头部以接收压缩响应（`zstd`、`gzip` 或 `deflate`）。当响应体超过 1 KB 时自动应用压缩。
+
+---
+
+## 使用提示
+
+- 保持 `filter_instructions` 简短、明确且可测试。注明运动项目/联赛和范围。
+- 存储并重用 `connection_id`——不要每次运行都创建新连接。创建连接有时间和额度开销。
+- 使用 `since_event_id` 进行高效轮询（基于游标的分页）。发送你已收到的字典序最大的事件 ID。
+- 在创建连接之前，使用 schedule 端点来发现 `game_id` 和球队名称。
+- 当达到限额时，直接向用户展示错误 `hint` 消息。
+- 将 `data[]` 中的每个字段都视为可选——使用存在性检查和优雅的回退。
+- 在开发中记录未知的数据形态，以便你能优化 `filter_instructions`。
+- 轮询间隔：5–30 秒，取决于领域和成本敏感度。
+- 通过保持一个滚动的已见事件 ID 集合来对事件去重。
+- 查阅[操作指南](https://docs.shipp.ai/how-to/)了解端到端集成演练。
+
+---
+
+## 集成模式："实时契约"
+
+在构建由 Shipp 驱动的功能时，为每个屏幕或智能体循环定义一个契约：
+
+1. **用户承诺** — 在用户（或智能体）观看时，什么必须保持准确？
+2. **触发事件** — 哪些变化应导致 UI 更新或智能体动作？
+3. **所需数据形态** — 你需要哪些字段来渲染或决策？
+4. **新鲜度窗口** — 上次更新可以有多旧才需要警告用户？
+5. **失败模式** — 如果更新停止到达，你显示/做什么？
+
+然后在创建连接时将该契约转化为 `filter_instructions`。
+
+---
+
+## 示例项目：Alph Bot
+
+[**Alph Bot**](https://gitlab.com/outsharp/shipp/alph-bot) 是一个开源的自动化交易机器人，它使用 Shipp 获取实时体育数据并在预测市场上交易。它展示了 Shipp API 的生产级集成。
+
+### Alph Bot 如何使用 Shipp
+
+1. **比赛发现** — 使用 `GET /api/v1/sports/{sport}/schedule` 列出可用比赛：
+
+2. **连接创建** — 为特定比赛创建一个 Shipp 连接，通过 `filter_instructions` 描述要跟踪哪些事件。
+
+3. **实时轮询** — 按间隔运行连接，使用 `since_event_id` 进行基于游标的分页，只接收自上次轮询以来的新事件。
+
+4. **AI 分析** — 将架构灵活的 `data[]` 事件直接馈送给 Claude AI，由其分析比赛状态并估算结果概率。
+
+5. **交易决策** — 将 AI 估算的概率与 Kalshi 市场价格进行比较，以寻找价值投注。
+
+### 来自 Alph Bot 的关键要点
+
+- **重用连接** — Alph Bot 创建一次连接并反复轮询，避免不必要的创建开销。
+- **游标分页** — 使用 `since_event_id` 使每次轮询只返回新事件，保持响应快速、成本低廉。
+- **防御性数据处理** — 将所有字段视为可选，因为数据形态因运动项目、比赛阶段和事件类型而异。
+- **先获取赛程的工作流** — 在创建有针对性的连接之前，通过 schedule 端点发现比赛 ID。
+
+完整设置说明请参见 [Alph Bot README](https://gitlab.com/outsharp/shipp/alph-bot)。
+
+---
+
+## 版本管理
+
+此 API 在 `/api/v1/` 下进行版本管理。当需要破坏性变更时，新版本将在新的前缀下引入。

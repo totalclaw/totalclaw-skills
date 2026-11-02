@@ -47,3 +47,51 @@ cursor-agent -p "Review this code for bugs" --output-format text
 - Run from the project directory when possible
 - Cursor agent may take 30-120 seconds for complex tasks
 - Works best with Cursor Pro for full AI capabilities
+
+---
+
+## 中文说明
+
+# Cursor CLI skill
+
+使用本技能配合 Cursor 编辑器完成编码任务。
+
+## 命令
+
+### 1. 在 Cursor 中打开文件
+```bash
+cursor --goto file.py:line
+```
+
+### 2. 使用 Cursor Agent（AI 编码助手）
+```bash
+cursor-agent -p "your question" --mode=ask --output-format text
+```
+
+### 3. 打开文件之间的差异对比
+```bash
+cursor --diff file1.py file2.py
+```
+
+## 示例
+
+**在指定行打开文件：**
+```
+cursor --goto conftest.py:180
+```
+
+**向 Cursor AI 提问：**
+```
+cursor-agent -p "Explain what recursion is" --mode=ask --output-format text
+```
+
+**审查代码：**
+```
+cursor-agent -p "Review this code for bugs" --output-format text
+```
+
+## 说明
+
+- 尽可能在项目目录下运行
+- 对于复杂任务，Cursor 代理可能需要 30-120 秒
+- 配合 Cursor Pro 使用可获得完整的 AI 能力

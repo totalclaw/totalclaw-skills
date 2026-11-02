@@ -31,3 +31,35 @@ JSON array of results:
   }
 ]
 ```
+
+---
+
+## 中文说明
+
+# Broken Link Checker
+
+验证外部 URL 的可用性。适用于检查文档链接或外部引用。
+
+## 用法
+
+```bash
+node skills/broken-link-checker/index.js <url1> [url2...]
+```
+
+## 输出
+
+结果的 JSON 数组：
+```json
+[
+  {
+    "url": "https://example.com",
+    "valid": true,
+    "status": 200
+  },
+  {
+    "url": "https://example.com/broken",
+    "valid": false,
+    "status": 404
+  }
+]
+```

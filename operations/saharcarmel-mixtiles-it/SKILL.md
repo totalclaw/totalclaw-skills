@@ -54,3 +54,58 @@ When a user sends a photo with intent to mixtile it:
 
 If multiple photos are sent, use `--batch` to create a single cart link with all photos:
 `python3 <skill-dir>/scripts/mixtiles-cart.py --batch <path1> <path2> ...`
+
+---
+
+## 中文说明
+
+# Mixtiles It
+
+将任何照片变成一个 Mixtiles 订购链接。用户发送一张照片（或图像 URL）→ 返回一个可直接下单的 Mixtiles 购物车链接。
+
+## 工作原理
+
+1. 用户发送/转发一张照片或图像 URL
+2. 运行上传脚本以获取一个公开 URL 和 Mixtiles 购物车链接
+3. 将购物车链接发回 —— 用户点击它即可自定义并下单
+
+## 用法
+
+```bash
+# Single photo
+python3 scripts/mixtiles-cart.py <local-file-or-url> [--size SIZE]
+
+# Multiple photos (one cart link with all photos)
+python3 scripts/mixtiles-cart.py --batch <image1> <image2> ... [--size SIZE]
+```
+
+该脚本会处理：
+- **本地文件**：上传到 Cloudinary（Mixtiles 唯一能展示的托管来源）
+- **URL**：先下载，然后上传到 Cloudinary
+- **批量模式**：上传所有图像并构建一个包含多张照片的单一购物车 URL
+- **输出**：将 Mixtiles 购物车 URL 打印到 stdout
+
+### 尺寸选项
+
+默认值是 `RECTANGLE_12X16`。Mixtiles 的其他已知尺寸：
+- `SQUARE_8X8` — 经典方形
+- `RECTANGLE_12X16` — 纵向矩形（默认）
+- `RECTANGLE_16X12` — 横向矩形
+
+### 环境变量（可选）
+
+- `CLOUDINARY_CLOUD` — Cloudinary 云名称（默认：`demo`）
+- `CLOUDINARY_PRESET` — Cloudinary 无签名上传预设（默认：`unsigned`）
+- `MIXTILES_UPLOAD_URL` — 覆盖上传 API 端点（Railway 回退）
+- `MIXTILES_UPLOAD_KEY` — 覆盖上传 API 密钥（Railway 回退）
+
+## 工作流程
+
+当用户发送一张照片并意图将其制成 mixtile 时：
+
+1. 识别图像文件路径（来自媒体附件）或 URL
+2. 运行：`python3 <skill-dir>/scripts/mixtiles-cart.py <path-or-url>`
+3. 将得到的 URL 发送给用户，并附上一句简短消息，例如 "Here's your Mixtiles link! 🖼️ Tap to customize size, frame, and order."
+
+如果发送了多张照片，使用 `--batch` 创建一个包含所有照片的单一购物车链接：
+`python3 <skill-dir>/scripts/mixtiles-cart.py --batch <path1> <path2> ...`

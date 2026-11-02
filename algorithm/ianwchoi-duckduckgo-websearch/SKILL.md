@@ -50,3 +50,51 @@ Trigger examples (see references/usage_examples.md)
 
 
 ---
+
+## 中文说明
+
+# DuckDuckGo 网络搜索技能
+
+目的
+- 提供一个稳定、注重隐私的网络搜索技能，以 DuckDuckGo 的即时答案（Instant Answer）JSON API 作为主要来源，并以轻量级的 HTML SERP 抓取作为回退，以获得更丰富的链接列表。
+- 返回结构化结果：简明摘要（如有）、带标题和摘要的前 5 个链接，以及在需要时对所访问页面的可选简短总结。
+
+何时使用
+- 当用户要求“搜索网络”、“查找关于 X 的链接”、“总结 Y 的搜索结果”，或任何需要快速网络查找而无需付费搜索 API 的任务时，使用此技能。
+- 当可以接受注重隐私的来源，且其他搜索提供商的速率限制 / API 密钥不可用时，优先使用此技能。
+
+设计原则
+- 渐进式披露：SKILL.md 包含触发器和工作流。详细的解析与辅助逻辑放在 scripts/ 中，以便代理无需加载大量文本即可执行。
+- 优雅降级：如果即时答案返回的数据有限，技能会回退到最小化的 HTML 抓取并解析以提取热门结果。
+- 安全性：避免返回原始 HTML；始终对摘要进行净化处理并遵循 robots（基本检查）。
+
+捆绑资源
+- scripts/ddg_search.js — 执行搜索并返回 JSON（summary、links[]）的 Node 脚本。在调用此技能时可由代理执行。
+- references/usage_examples.md — 应触发此技能的提示词简短示例。
+
+输出
+- scripts/ddg_search.js 返回的 JSON 结构：
+  {
+    "query": "...",
+    "summary": "short abstract or empty",
+    "links": [ {"title":"...","url":"...","snippet":"..."}, ... up to 5],
+    "source": "instant-answer|serp-fallback",
+    "notes": "any warnings"
+  }
+
+安全性与限制
+- 该脚本使用 DuckDuckGo 的公开即时答案端点（无需密钥）。对于许多查询而言，这已足够；对于其他查询，SERP 回退将执行一次轻量级的 HTML 请求。请遵守速率限制并避免大量抓取。
+- 不要跟随或抓取那些通过 robots.txt 明确禁止面向自动化用户代理爬取的页面。
+
+安装 / 使用（面向维护者）
+1. 将此技能放置在 ~/.openclaw/workspace/skills/duckduckgo-websearch
+2. 确保 node 可用（Node 18+）。该脚本零外部依赖（使用内置的 https/http 和 node-html-parser）。
+3. 手动测试：
+   node scripts/ddg_search.js "query terms"
+
+触发示例（参见 references/usage_examples.md）
+- "Search DuckDuckGo for recent news about [topic] and give me top links."
+- "Find the best tutorials for Django channels and summarize top results."
+
+
+---

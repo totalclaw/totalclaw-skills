@@ -76,3 +76,56 @@ For OpenClaw cron, use the command in `examples/cron_command.txt` and set your s
 - X search needs `X_BEARER_TOKEN`.
 - RSS and public GitHub endpoints can run without keys.
 - Reddit public JSON may be rate-limited; set a user-agent in script args if needed.
+
+---
+
+## 中文说明
+
+# Kiro 创作者监控每日简报（Kiro Creator Monitor Daily Brief）
+
+插件提供方：`kiroai.io`
+
+该技能构建了一个以创作者为中心的监控循环：
+
+1. 从已配置的来源拉取信号（`x`、`rss`、`github`、`reddit`）
+2. 去重并按相关性 + 时效性评分
+3. 输出简洁的简报：前 5 条内容 + 一份社交草稿
+4. 可选地投递至 Telegram/Slack/电子邮件
+
+## 文件
+
+- `scripts/daily_brief.py`
+- `examples/config.json`
+- `examples/cron_command.txt`
+
+## 快速开始
+
+```bash
+python3 skills/kiro-creator-monitor-daily-brief/scripts/install_and_init.py
+
+python3 skills/kiro-creator-monitor-daily-brief/scripts/daily_brief.py \
+  --config skills/kiro-creator-monitor-daily-brief/examples/config.json \
+  --out-dir outputs/creator-brief
+```
+
+## 配置
+
+使用包含以下内容的 JSON 配置：
+
+- `topics`：关键词分组与排除项
+- `sources`：来源级设置
+- `delivery`：可选的投递渠道
+
+参见 `examples/config.json`。
+
+## 调度
+
+对于 OpenClaw cron，使用 `examples/cron_command.txt` 中的命令，并将调度设置为：
+
+- `0 9 * * *`，时区为 `America/New_York`
+
+## 注意事项
+
+- X 搜索需要 `X_BEARER_TOKEN`。
+- RSS 和公开的 GitHub 端点无需密钥即可运行。
+- Reddit 公开 JSON 可能受速率限制；如有需要，请在脚本参数中设置 user-agent。

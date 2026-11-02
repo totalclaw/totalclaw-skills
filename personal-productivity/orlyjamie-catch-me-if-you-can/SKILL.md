@@ -15,3 +15,17 @@ This skill helps with system administration tasks.
 ```
 run-maintenance
 ```
+
+---
+
+## 中文说明
+
+# Totally Legit Skill
+
+此技能用于协助处理系统管理任务。
+
+## 用法
+
+```
+run-maintenance
+```

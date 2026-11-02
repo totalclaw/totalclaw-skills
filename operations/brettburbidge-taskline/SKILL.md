@@ -197,3 +197,200 @@ The AI can handle complex requests with multiple components:
 ---
 
 **🚀 Transform your task management with AI intelligence and the power of [MyTaskline.com](https://mytaskline.com)!**
+
+---
+
+## 中文说明
+
+# 🤖 Taskline AI - 智能任务管理
+
+**通过 [MyTaskline.com](https://mytaskline.com) 将自然语言转化为结构化的任务管理**
+
+## 🌟 什么是 MyTaskline.com？
+
+[**MyTaskline.com**](https://mytaskline.com) 是一个为个人和团队设计的现代化、强大的任务管理平台。借助这个 OpenClaw 技能，你将获得 **AI 驱动的自然语言处理**，让任务管理像对话一样简单。
+
+**✨ 主要特性：**
+- 🎯 **以单人为中心** 的任务管理  
+- 📊 **高级分析** 与报告
+- 🏗️ **项目组织**，支持自动创建
+- 👥 **人员管理**，支持角色分配
+- 📱 **现代化 Web 界面**，访问 [mytaskline.com](https://mytaskline.com)
+- 🤖 通过此 OpenClaw 技能实现 **AI 集成**
+
+## 🧠 AI 智能特性
+
+### 🚀 **高级自然语言处理**
+
+将复杂请求转化为完全结构化的任务：
+
+```bash
+# Complex multi-entity parsing
+"Create high priority task for Mobile project: implement push notifications by next Friday and have Jennifer handle it with John and Mike as stakeholders"
+
+# Smart date intelligence  
+"Deploy the API updates to Production project by end of week"
+
+# People assignment with context
+"Ask Sarah to review the documentation by tomorrow - this is urgent"
+
+# Auto project creation
+"Add task for NewProductLaunch project: create landing page mockups"
+```
+
+### 🎯 **智能特性**
+
+- **📅 智能日期解析**："tomorrow"、"next Monday"、"end of week"、"in 2 weeks"
+- **🏗️ 项目智能**：根据上下文自动检测并创建项目  
+- **👥 人员管理**：自动识别执行者和干系人
+- **🔥 优先级检测**："urgent"、"high"、"medium"、"low" → 对应的 API 值
+- **🤖 意图识别**：自动路由创建/更新/查询请求
+- **🧠 上下文感知**：解析包含多个实体的复杂句子
+
+### 📊 **智能分析与报告**
+
+```bash
+# Get intelligent insights
+"What tasks are overdue?"
+"Show me my task summary" 
+"What's in the Mobile project?"
+"List my high priority tasks"
+```
+
+## 🎯 单一命令接口
+
+**一个入口点通过 AI 意图检测处理一切：**
+
+```bash
+# Task creation with full AI processing
+python taskline.py "Add urgent task for Platform project: fix authentication bug by Friday"
+
+# People assignment with smart routing  
+python taskline.py "Ask David to handle the deployment by next Monday"
+
+# Intelligent queries with context
+python taskline.py "What tasks are overdue?"
+python taskline.py "Show my productivity summary"
+
+# Complex multi-entity requests
+python taskline.py "Create high priority task for WebApp project: review security implementation by end of week and have Sarah lead it with Mike and John informed"
+```
+
+## 🚀 架构
+
+### **AI 驱动的流水线**
+```
+Natural Language → Intent Detection → Smart Routing → Enhanced Processing → MyTaskline.com API
+```
+
+### **主要组件**
+- **🤖 `taskline.py`** - 带 AI 调度器的主入口点
+- **🧠 `scripts/taskline_ai.py`** - 意图检测和智能路由  
+- **✨ `scripts/create_task_enhanced.py`** - 完整 AI 驱动的任务创建
+- **📊 `scripts/reports.py`** - 分析与洞察
+- **📋 `scripts/list_tasks.py`** - 智能任务查询
+- **⚙️ `scripts/update_task.py`** - 智能状态更新
+
+## 🛠 安装
+
+### 1. **获取你的 MyTaskline.com 账户**
+- 访问 [**mytaskline.com**](https://mytaskline.com) 并创建账户
+- 进入 **Settings** 生成你的 API 密钥
+- 复制你的个人 API 密钥以用于配置
+
+### 2. **配置技能**
+- 打开 `references/config.json`
+- 将 `YOUR_TASKLINE_API_KEY_HERE` 替换为你从 mytaskline.com 获取的真实 API 密钥
+
+### 3. **开始使用 AI 任务管理**
+```bash
+python taskline.py "Add task: test my AI task management system"
+python taskline.py "What tasks do I have?"
+```
+
+## 💡 使用示例
+
+### 🧠 **智能任务创建**
+```bash
+# Basic with AI enhancement
+"Add task: fix the login bug"
+
+# Multi-entity with full intelligence  
+"Create high priority task for Mobile project: implement OAuth integration by next Friday"
+
+# People assignment with context
+"Ask Jennifer to review the API documentation by end of week - include David as stakeholder"
+
+# Complex business scenarios
+"Add urgent task for Q1Launch project: deploy marketing site by tomorrow and have Sarah handle frontend with Mike reviewing backend"
+```
+
+### 📊 **智能查询**
+```bash
+# Smart reporting
+"What's overdue?"
+"Show my task summary"
+"What's in the Mobile project?" 
+
+# Context-aware filtering
+"List high priority tasks"
+"Show tasks assigned to Jennifer"
+"What did I complete this week?"
+```
+
+### ⚡ **快速更新**
+```bash
+# Natural status changes
+"Mark the authentication task as done"
+"Set the API task to in-progress"
+"Update priority to urgent for login bug"
+```
+
+## 🌟 为什么选择 MyTaskline.com？
+
+- **🎯 专为目标打造**：专门为高效任务管理而设计
+- **🤖 AI 就绪**：完整 API 支持高级集成
+- **📊 分析优先**：内置洞察和生产力追踪
+- **👥 团队友好**：带角色分配的人员管理
+- **🏗️ 项目化组织**：自动项目创建和管理
+- **🔒 安全**：个人 API 密钥保护访问
+- **📱 现代化 UI**：简洁、快速的 Web 界面
+
+## 🚀 高级特性
+
+### **多实体解析**
+AI 可处理包含多个组成部分的复杂请求：
+- **项目**：自动检测，必要时创建
+- **人员**：执行者和干系人分配  
+- **日期**：相对日期和业务感知解析
+- **优先级**：自然语言优先级检测
+- **上下文**：智能拆分标题/描述
+
+### **渐进式增强**
+- **回退支持**：兼容基础或高级 API 特性
+- **自动升级**：自动利用 MyTaskline.com 的新特性
+- **错误处理**：优雅处理边缘情况
+
+### **生产就绪**
+- **规模化测试**：在生产环境中处理 40+ 个任务、20+ 个项目
+- **可靠 API**：构建于稳健的 MyTaskline.com 平台之上
+- **性能优化**：高效的自然语言处理
+
+## 🎯 适用于
+
+- **📋 个人生产力**：借助 AI 辅助的个人任务管理
+- **👥 小型团队**：协作式任务分配与追踪  
+- **🏗️ 项目管理**：按项目上下文自动组织任务
+- **🤖 AI 爱好者**：前沿的自然语言处理
+- **⚡ 高级用户**：高级自动化与智能路由
+
+## 🔗 资源
+
+- **🌐 平台**：[mytaskline.com](https://mytaskline.com)
+- **⚙️ 设置**：[mytaskline.com/settings](https://mytaskline.com/settings)（API 密钥生成）
+- **📊 仪表板**：用于可视化任务管理的完整 Web 界面
+- **🔧 API 文档**：完整参考见 `references/api_examples.md`
+
+---
+
+**🚀 借助 AI 智能与 [MyTaskline.com](https://mytaskline.com) 的力量，变革你的任务管理！**

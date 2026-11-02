@@ -257,3 +257,260 @@ LINK_BRAIN_DIR=/tmp/test-brain python3 scripts/brain.py setup
 - The graph gets more interesting after about 50 links. Before that, it's a bit lonely.
 - `random` is the "I'm bored" button
 - Combine `scan` with `sync` to keep browser bookmarks in check
+
+---
+
+## 中文说明
+
+# Link Brain
+
+你的个人书签坟场，只不过这里的东西真的会回来。
+
+## 快速开始
+
+```bash
+python3 scripts/brain.py quickstart           # auto-imports browser bookmarks + opens GUI
+python3 scripts/brain.py save "https://example.com" --auto
+python3 scripts/brain.py search "that article about sqlite"
+```
+
+### 首次运行
+
+首次运行时，请使用 `quickstart` 而非 `setup`。它会：
+1. 创建数据库
+2. 扫描 Chrome、Safari 和 Firefox 的书签
+3. 导入它找到的所有内容（跳过重复项）
+4. 生成可视化 GUI 控制台
+5. 返回包含导入统计的 JSON
+
+`setup` 同样会检测浏览器并报告找到的内容，但不会自动导入。当用户希望以最快路径搭建一个可用的知识库时，请使用 `quickstart`。
+
+## 它能做什么
+
+- 保存带标题、摘要、标签和元数据的 URL
+- 带自然语言过滤器的全文搜索
+- 在本地自动抓取并摘要页面（无需 API 密钥）
+- 间隔重复机制，让你保存的链接不会腐烂
+- 用于整理阅读清单的集合
+- 知识图谱可视化
+- 阅读统计、连续打卡和每周摘要
+- 从 Chrome、Safari、Firefox、Pocket、YouTube、Reddit 导入
+- 一切都在 SQLite 中。一切都在磁盘上。无账户。无遥测。
+
+数据存放在 `~/.link-brain/` 中。可通过 `LINK_BRAIN_DIR=/your/path` 覆盖。
+
+## 保存链接
+
+### 手动
+
+你知道标题。你知道它讲的是什么。直接告诉它。
+
+```bash
+python3 scripts/brain.py save "https://docs.python.org" \
+  --title "Python docs" \
+  --summary "Standard library reference." \
+  --tags "python, docs"
+```
+
+### 自动
+
+把一个 URL 给它。它会抓取页面、提取可读文本、生成摘要，并基于你现有的集合建议标签。无需 LLM。
+
+```bash
+python3 scripts/brain.py auto-save "https://example.com"
+```
+
+或者等价地：
+
+```bash
+python3 scripts/brain.py save "https://example.com" --auto
+```
+
+这是唯一会发起网络请求的命令。其他一切都在本地进行。
+
+## 查找内容
+
+### 搜索
+
+底层使用 SQLite FTS5，但你可以像正常人那样写查询。
+
+```bash
+python3 scripts/brain.py search "last week unread from github"
+python3 scripts/brain.py search "best rated rust"
+python3 scripts/brain.py search "unrated videos from youtube"
+python3 scripts/brain.py search "oldest unread" --limit 10
+```
+
+### 标签
+
+```bash
+python3 scripts/brain.py tags                    # list all tags
+python3 scripts/brain.py tags python             # links tagged "python"
+```
+
+### 相关
+
+查找与某个特定链接共享标签的链接。
+
+```bash
+python3 scripts/brain.py related 42
+```
+
+### 标签建议
+
+基于你的模式，为某个 URL 获取标签建议。
+
+```bash
+python3 scripts/brain.py suggest-tags "https://example.com"
+```
+
+## 发现
+
+当你不知道接下来该读什么时。
+
+- `digest` 拉取一批链接供你回顾
+- `recommend` 基于你最常用的标签推荐链接
+- `gems` 展示你评分最高的链接和被埋没的发现
+- `random` 从积压中随机抓取一个
+
+```bash
+python3 scripts/brain.py digest
+python3 scripts/brain.py recommend
+python3 scripts/brain.py gems
+python3 scripts/brain.py random
+```
+
+## 阅读跟踪
+
+```bash
+python3 scripts/brain.py read 42                # mark as read
+python3 scripts/brain.py unread                  # show unread links
+python3 scripts/brain.py rate 42 5               # rate 1-5
+python3 scripts/brain.py streak                  # current streak and activity
+python3 scripts/brain.py insights                # reading personality, analytics
+python3 scripts/brain.py weekly                  # weekly summary, WhatsApp-ready
+```
+
+`streak` 跟踪你连续阅读的天数。`insights` 会告诉你诸如你最活跃的时段和访问最多的域名之类的信息。`weekly` 是一份格式化的摘要，你可以直接发到聊天里。
+
+## 集合
+
+引用你已保存链接的阅读清单。
+
+```bash
+python3 scripts/brain.py collection create "Rust" --description "Systems stuff"
+python3 scripts/brain.py collection add "Rust" 42
+python3 scripts/brain.py collection show "Rust"
+python3 scripts/brain.py collection list
+python3 scripts/brain.py collection remove "Rust" 42
+python3 scripts/brain.py collection export "Rust"            # markdown
+python3 scripts/brain.py collection export "Rust" --html     # standalone HTML
+```
+
+## 回顾队列
+
+为你的书签提供间隔重复。每个保存的链接都会进入队列。随着你不断回顾，间隔会增长：1 天、3 天、7 天，依此类推。
+
+```bash
+python3 scripts/brain.py review                  # next due item
+python3 scripts/brain.py review done 42          # reviewed, advance interval
+python3 scripts/brain.py review skip 42          # not now
+python3 scripts/brain.py review reset 42         # back to 1-day interval
+python3 scripts/brain.py review stats            # queue overview
+```
+
+## 自动保存
+
+`save` 上的 `--auto` 标志（或 `auto-save` 快捷方式）会一次性完成抓取、摘要和打标签。它使用 `urllib` 抓取页面，提取可读内容，并挑选与你现有词汇匹配的标签。不涉及任何外部服务。
+
+## 知识图谱
+
+```bash
+python3 scripts/brain.py graph --open
+```
+
+在 `~/.link-brain/graph.html` 生成一个独立的 HTML 文件，带有交互式画布。链接是节点。共享的标签是边。无外部 JS 库。直接在浏览器中打开即可。
+
+## GUI 控制台
+
+```bash
+python3 scripts/brain.py gui
+```
+
+在你的浏览器中打开 `~/.link-brain/console.html`。单个自包含的 HTML 文件，无任何外部依赖。包含搜索、标签云、知识图谱、集合、回顾队列、阅读时间线以及深色/浅色模式。
+
+添加 `--no-open` 以只生成而不启动。
+
+## 导入
+
+### 浏览器
+
+直接拉取书签：
+
+```bash
+python3 scripts/brain.py scan chrome
+python3 scripts/brain.py scan safari
+python3 scripts/brain.py scan firefox
+```
+
+从浏览器的本地书签存储中读取。无需导出步骤。
+
+### 平台
+
+从导出文件导入：
+
+```bash
+python3 scripts/brain.py import pocket_export.html
+python3 scripts/brain.py import youtube_history.json
+python3 scripts/brain.py import reddit_saved.csv
+```
+
+**如何获取你的导出文件：**
+
+- **Pocket**：前往 getpocket.com/export。你会得到一个 HTML 文件。
+- **YouTube**：使用 Google Takeout。选择 YouTube，然后选取观看历史。你会得到一个 JSON 文件。
+- **Reddit**：前往 reddit.com/prefs/data-request 或 old.reddit.com 并导出已保存的帖子。
+
+## 同步
+
+检查哪些书签已从浏览器来源中被移除：
+
+```bash
+python3 scripts/brain.py sync chrome
+python3 scripts/brain.py sources              # see connected sources and sync status
+```
+
+## 反馈
+
+```bash
+python3 scripts/brain.py feedback "your message"
+python3 scripts/brain.py feedback --bug "something broke"
+python3 scripts/brain.py feedback --idea "wouldn't it be cool if..."
+python3 scripts/brain.py debug                # system info for bug reports
+```
+
+## 配置
+
+所有数据都存储在 `~/.link-brain/` 中：
+
+- `brain.db`（SQLite 数据库）
+- `graph.html`（知识图谱输出）
+- `console.html`（GUI 控制台）
+- `collection-*.md` 和 `collection-*.html`（导出的集合）
+
+覆盖目录：
+
+```bash
+LINK_BRAIN_DIR=/tmp/test-brain python3 scripts/brain.py setup
+```
+
+## 提示
+
+- `search` 能理解诸如 "last week" 之类的时间过滤器，以及 "unread" 或 "best rated" 之类的阅读状态
+- 除非你心里已有特定的摘要，否则每次保存都使用 `--auto`。它很快，而且效果出奇地好。
+- `review stats` 会告诉你有多少链接已逾期。每周检查一次。
+- `gems` 非常适合重新发现那些你忘记自己曾经喜爱的旧链接
+- 将集合导出为 HTML，以便与他人分享阅读清单
+- 图谱在大约 50 个链接之后会变得更有趣。在此之前，它有点冷清。
+- `random` 是"我无聊了"按钮
+- 将 `scan` 与 `sync` 结合，让浏览器书签保持同步

@@ -45,3 +45,49 @@ When the user asks for a UE system or “game piece”, produce a structured des
 - Client sends intent (RPC) when needed
 - Replicate only what’s necessary for 40v40+ scale
 - Prefer Events/Interfaces over tick-heavy logic
+
+---
+
+## 中文说明
+
+# UE5.7 游戏片段设计器（仅文本）
+
+## 此技能的作用
+当用户请求一个 UE 系统或“游戏片段”时，产出一份可直接在 Unreal Engine 5.7 中实现的结构化设计：
+- 蓝图节点链配方（有序步骤、节点名称、变量、事件）
+- DataTable / DataAsset 模式（字段列表 + 示例行）
+- 资产 / 文件夹规划（路径 + 命名）
+- 多人游戏合理性：服务器/客户端职责、复制说明
+- 测试清单（PIE、专用服务器、延迟、边界情况）
+
+## 不可妥协的规则（安全）
+- 不要运行终端命令。
+- 不要指示用户下载或运行脚本。
+- 不要修改文件。仅输出文本。
+- 如果用户要求文件，应回复用户可以自行粘贴的文件*内容*。
+
+## 输出格式（始终遵循）
+1) **Goal**（目标）
+2) **Inputs**（输入，它需要哪些变量/配置）
+3) **Outputs**（输出，它产生什么）
+4) **Assumptions**（假设）
+5) **Implementation**（实现）
+   - **Blueprint Recipe**（蓝图配方，分步说明）
+   - **Replication Notes**（复制说明，服务器 vs 客户端、被复制的变量、RPC）
+   - **Assets / Naming / Folders**（资产 / 命名 / 文件夹）
+6) **Test Checklist**（测试清单）
+
+## UE 命名 + 文件夹（默认）
+- 根目录：`/Game/Systems/<SystemName>/`
+- 蓝图：`BP_<Thing>`
+- 组件：`BPComp_<Thing>`
+- 接口：`BPI_<Thing>`
+- 数据表：`DT_<Thing>`
+- 数据资产：`DA_<Thing>`
+- 结构体/枚举：`ST_<Thing>` / `E_<Thing>`
+
+## 多人游戏默认设置（除非用户另有说明）
+- 权威性操作发生在服务器上
+- 客户端在需要时发送意图（RPC）
+- 仅复制 40v40+ 规模所必需的内容
+- 优先使用事件/接口，而非依赖大量 tick 的逻辑

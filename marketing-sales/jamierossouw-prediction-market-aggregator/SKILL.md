@@ -75,3 +75,76 @@ This skill plugs directly into the Argus edge detection strategy:
 1. Get TA score from `argus-edge` skill
 2. Compare vs cross-market consensus from this skill  
 3. If TA + consensus both diverge from Polymarket price → max conviction bet
+
+---
+
+## 中文说明
+
+# 预测市场聚合器
+
+跨市场预测数据、边缘检测和套利扫描器。DomeAPI 的开源替代品。
+
+## 覆盖的市场
+
+| 市场 | 资产 | API | 认证 |
+|--------|--------|-----|------|
+| **Polymarket** | BTC、ETH、SOL、XRP 小时级 + 重大事件 | CLOB REST | API key + EIP-712 |
+| **Manifold Markets** | 数千个社区市场 | REST | API key（免费） |
+| **Metaculus** | 长周期预测、聚合共识 | REST | 无（公开） |
+| **Kalshi** | 受美国监管的二元合约 | REST | API key |
+
+## 核心功能
+
+### 1. 跨市场套利扫描器
+找出同一问题在不同市场中的定价差异：
+```
+BTC >$70k by March? 
+  Polymarket: 62% 
+  Manifold: 71%  ← 9% gap → sell Manifold, buy Polymarket
+  Metaculus: 58%
+```
+
+### 2. 共识漂移检测
+跟踪市场共识随时间的变化：
+- 当市场在 30 分钟内变动超过 10% 时发出预警
+- 检测聪明钱与散户资金流的分歧
+- 标记 Metaculus（超级预测者）与 Polymarket 分歧超过 15% 的市场
+
+### 3. Polymarket CLOB 集成
+完全兼容 py-clob-client：
+- 扫描小时级 BTC/ETH/SOL/XRP 市场
+- 计算相对于 TA 隐含概率的边缘（Argus 策略）
+- 反共识检测（L023）：市场单边 >70% + TA 不一致 = 下注
+
+### 4. 统一 API 响应格式
+```json
+{
+  "question": "BTC up by 1pm ET?",
+  "markets": {
+    "polymarket": { "yes": 0.62, "volume": 455000, "url": "..." },
+    "manifold": { "yes": 0.71, "traders": 142, "url": "..." }
+  },
+  "arbitrage": { "detected": true, "gap": 0.09, "direction": "buy_poly_sell_manifold" },
+  "consensus": { "weighted_avg": 0.65, "superforecaster_avg": 0.58 }
+}
+```
+
+## 如何使用
+
+提问：*"Is there arbitrage between Polymarket and Manifold on BTC price?"*
+提问：*"What markets have the widest consensus gap right now?"*
+提问：*"Find me the highest-edge Polymarket bet using cross-market consensus"*
+
+## DomeAPI 迁移指南
+
+如果你曾使用 DomeAPI 获取跨市场数据：
+- `/v1/markets` → 使用 Polymarket CLOB `/markets` + Manifold `/v0/markets` + Metaculus `/questions`
+- `/v1/arbitrage` → 使用本技能的跨市场扫描器
+- `/v1/consensus` → 使用 Metaculus 社区预测作为共识基准
+
+## Argus 集成
+
+本技能可直接接入 Argus 边缘检测策略：
+1. 从 `argus-edge` 技能获取 TA 评分
+2. 与本技能提供的跨市场共识进行比较  
+3. 如果 TA 和共识都与 Polymarket 价格背离 → 最高信心下注

@@ -47,3 +47,50 @@ clients/
 1.  Clone this repository into your `.agent/skills/` directory.
 2.  Ensure you have Python 3 installed.
 3.  Restart your agent to load the new rules.
+
+---
+
+## 中文说明
+
+# Senior Brand Strategist 技能
+
+本技能将你的 AI 变成一名**高级品牌策略师**，能够将复杂的品牌项目从混乱编排为结构化的策略。
+
+## ✨ 功能特性
+
+*   **🏆 精英方法论：** 内置原型理论（Mark/Pearson）、StoryBrand（Miller）以及目标导向角色（Cooper）等知识。
+*   **🛡️ 幻觉屏蔽：** "Context Saver" 与 "Reality Check" 协议确保策略立足于客户数据之上。
+*   **⚖️ 策略审计员：** 代理充当顾问角色，当客户的请求（例如 "Neon Red"）与其目标（例如 "Calmness"）相矛盾时予以标记。
+*   **⚡ 自动化工作流：** 一条命令（`/branding-start`）即可搭建整套文件夹结构并准备好模板。
+*   **🎨 资产输出：** 以特定的 Markdown 格式生成资产，可直接导入文档工具。
+*   **🧠 询问模式：** 如果简报不充分，代理会拒绝生成策略，转而对用户进行访谈。
+
+## 🚀 使用方法
+
+1.  **启动项目：**
+    输入以下任一命令即可触发自动化搭建：
+    *   `Start branding project`
+    *   `/branding-start`
+    *   `Novo projeto de marca`
+
+2.  **提供上下文：**
+    系统会创建一个 `client_intel` 文件夹。请将你的 PDF、简报或访谈记录上传到那里。
+
+3.  **生成策略：**
+    代理将使用 RACE 框架分析这些文档，并填充 `strategy_output` 中的模板。
+
+## 📂 目录结构
+
+```
+clients/
+└── [Client_Name]/
+    ├── client_intel/       <-- Drop your files here
+    ├── creative_assets/    <-- Place logos/images here
+    └── strategy_output/    <-- The AI renders final MD files here
+```
+
+## 🛠️ 安装
+
+1.  将本仓库克隆到你的 `.agent/skills/` 目录中。
+2.  确保已安装 Python 3。
+3.  重启你的代理以加载新规则。

@@ -404,3 +404,408 @@ Don't just copy-paste. Adapt to:
 ---
 
 **Work smarter, not harder. One piece, ten platforms.**
+
+---
+
+## 中文说明
+
+# Content Recycler
+
+## 概述
+
+将现有内容转化为面向多个平台的优化变体，同时保持品牌语调和信息一致性。把一篇博客文章变成一周的社交媒体内容、邮件文案和跨平台互动素材。
+
+## 核心能力
+
+### 1. 长内容转微内容
+
+**将博客文章转化为：**
+- Twitter/X 推文串（每条推文 280 字符上限）
+- LinkedIn 帖子（专业语调，字符优化）
+- Facebook 帖子（对话式，以社区为中心）
+- Instagram 配文（富含表情符号、话题标签优化）
+- TikTok/YouTube Shorts 脚本（60-90 秒脚本）
+- 邮件简报摘要
+
+**示例请求：**
+"把这篇关于『10 个生产力技巧』的 2000 字博客文章，制作成：(1) 一条 Twitter 推文串，(2) LinkedIn 帖子，(3) Facebook 帖子，(4) Instagram 配文，(5) TikTok 脚本，(6) 邮件预告。"
+
+### 2. 平台专属适配
+
+**针对每个平台的独特特征进行优化：**
+
+**Twitter/X：**
+- 字符限制：每条推文 280
+- 较长内容采用推文串结构
+- 话题标签：每条推文 1-3 个
+- 语调：对话式、简洁、聚焦价值
+
+**LinkedIn：**
+- 字符限制：3,000
+- 专业但不失对话感的语调
+- 数据和统计表现良好
+- 有策略地使用换行和表情符号
+
+**Facebook：**
+- 字符限制：63,206
+- 对话式、面向社区
+- 提问以驱动互动
+- 包含图片/视频
+
+**Instagram：**
+- 字符限制：2,200
+- 大量使用表情符号
+- 话题标签：5-30 个（最佳：11 个）
+- 美观的排版、换行
+
+**TikTok/Reels：**
+- 脚本：60-90 秒（150-250 字）
+- 前 3 秒抛出钩子
+- 清晰的 CTA
+- 热门音效/音乐建议
+
+### 3. 内容日历生成
+
+**从单一内容到多日排期：**
+
+取一篇综合性内容（博客、视频、指南），生成一份内容日历，包含：
+- 第 1 天：预告（Twitter、Instagram Story）
+- 第 2 天：主内容发布（LinkedIn、Facebook）
+- 第 3 天：后续推文串（Twitter/X）
+- 第 4 天：幕后花絮（Instagram、TikTok）
+- 第 5 天：问答或投票（Facebook、Instagram）
+- 第 6 天：总结/数据（LinkedIn）
+- 第 7 天：行动号召/后续步骤（邮件简报）
+
+**示例请求：**
+"根据这篇关于『远程工作技巧』的博客文章，创建一份 7 天内容日历，每天为 Twitter、LinkedIn、Instagram 和 Facebook 提供帖子。"
+
+### 4. SEO 与话题标签优化
+
+**生成适合各平台的标签：**
+
+- **LinkedIn：** 内容中的标签、专业行业标签
+- **Instagram：** 5-30 个话题标签（高、中、低搜索量混合）
+- **Twitter：** 每条推文 1-3 个话题标签
+- **Facebook：** 极少话题标签，更偏对话式标签
+- **TikTok：** 热门音效、挑战标签
+
+**示例请求：**
+"为这篇关于『营销中的 AI』的内容生成适用于 Instagram 和 LinkedIn 的优化话题标签。"
+
+## 快速开始
+
+### 将博客转化到所有平台
+
+```python
+# Use scripts/recycle_content.py
+python3 scripts/recycle_content.py \
+  --input blog_post.md \
+  --output-dir ./output \
+  --platforms twitter,linkedin,facebook,instagram,tiktok,email \
+  --format all
+```
+
+### 创建 Twitter 推文串
+
+```python
+# Use scripts/to_twitter_thread.py
+python3 scripts/to_twitter_thread.py \
+  --input article.md \
+  --max-tweets 10 \
+  --hashtags 2 \
+  --tone conversational
+```
+
+### 生成内容日历
+
+```python
+# Use scripts/generate_calendar.py
+python3 scripts/generate_calendar.py \
+  --input content.md \
+  --days 7 \
+  --platforms twitter,linkedin,facebook,instagram \
+  --output calendar.md
+```
+
+## 脚本
+
+### `recycle_content.py`
+跨多个平台转化内容。
+
+**参数：**
+- `--input`：输入文件路径（必需）
+- `--output-dir`：输出目录（默认：./output）
+- `--platforms`：逗号分隔的平台（twitter,linkedin,facebook,instagram,tiktok,email）
+- `--format`：输出格式（all,threads,posts,captions,scripts）
+- `--tone`：语调偏好（professional,conversational,playful）
+- `--include-hashtags`：包含话题标签建议（true/false）
+- `--cta`：要包含的行动号召
+
+**示例：**
+```bash
+python3 scripts/recycle_content.py \
+  --input blog_post.md \
+  --output-dir ./output \
+  --platforms twitter,linkedin,instagram \
+  --tone professional \
+  --include-hashtags \
+  --cta "Read the full article at link in bio"
+```
+
+### `to_twitter_thread.py`
+将长内容转换为 Twitter/X 推文串。
+
+**参数：**
+- `--input`：输入文件路径
+- `--max-tweets`：推文最大数量（默认：10）
+- `--hashtags`：每条推文的话题标签数量（默认：2）
+- `--tone`：语调偏好（默认：conversational）
+- `--include-cta`：在最后一条推文中包含 CTA
+
+**示例：**
+```bash
+python3 scripts/to_twitter_thread.py \
+  --input article.md \
+  --max-tweets 8 \
+  --hashtags 3 \
+  --tone conversational \
+  --include-cta
+```
+
+### `to_linkedin_post.py`
+从内容创建 LinkedIn 优化帖子。
+
+**参数：**
+- `--input`：输入文件路径
+- `--max-length`：最大字符长度（默认：3000）
+- `--tone`：语调（professional,conversational,inspirational）
+- `--include-stats`：包含统计/数据点
+- `--formatting`：使用加粗、换行（true/false）
+
+**示例：**
+```bash
+python3 scripts/to_linkedin_post.py \
+  --input article.md \
+  --tone professional \
+  --include-stats \
+  --formatting
+```
+
+### `generate_calendar.py`
+从源内容生成多日内容日历。
+
+**参数：**
+- `--input`：输入文件路径
+- `--days`：天数（默认：7）
+- `--platforms`：逗号分隔的平台
+- `--output`：输出文件
+- `--theme`：每日主题（teaser,release,followup,behind_scenes,qa,summary,cta）
+
+**示例：**
+```bash
+python3 scripts/generate_calendar.py \
+  --input content.md \
+  --days 7 \
+  --platforms twitter,linkedin,facebook,instagram \
+  --output calendar.md
+```
+
+### `optimize_hashtags.py`
+生成平台优化的话题标签。
+
+**参数：**
+- `--input`：输入内容或主题
+- `--platforms`：目标平台（instagram,linkedin,twitter,facebook,tiktok）
+- `--count`：每个平台的话题标签数量
+- `--niche`：行业/细分领域（tech,marketing,finance,health,etc.）
+
+**示例：**
+```bash
+python3 scripts/optimize_hashtags.py \
+  --input "AI in marketing automation" \
+  --platforms instagram,linkedin,twitter \
+  --count 15 \
+  --niche marketing
+```
+
+## 内容适配指南
+
+### Twitter/X 最佳实践
+
+1. **立刻抛出钩子** —— 第一条推文最重要
+2. **为推文串编号** —— 1/10、2/10 等
+3. **以 CTA 结尾** —— 关注、点赞、分享、链接
+4. **使用换行** —— 每 2-3 句一次
+5. **添加相关图片** —— 穿插在推文之间
+
+**示例推文串结构：**
+```
+Tweet 1: Hook + what you'll learn + (1/X)
+Tweet 2-8: Main points (one key insight per tweet)
+Tweet 9: Bonus tip/counterintuitive point
+Tweet 10: Summary + CTA + hashtags
+```
+
+### LinkedIn 最佳实践
+
+1. **首行至关重要** —— 带留白的三行钩子
+2. **使用换行** —— 每 1-2 句一次
+3. **有策略地添加表情符号** —— 每段 1-2 个
+4. **包含数据/统计** —— 数字表现良好
+5. **以问题结尾** —— 驱动评论
+6. **标记相关人物** —— 最多 3-5 个
+
+**格式模板：**
+```
+[Hook - 3 lines]
+
+[White space]
+
+[Key insight with data point]
+
+[Personal story/example]
+
+[Another key insight]
+
+[Call to action or question]
+
+#hashtags
+```
+
+### Instagram 最佳实践
+
+1. **首行抛出钩子** —— 让人停止滑动
+2. **使用换行** —— 每 1-2 句一次
+3. **频繁使用表情符号** —— 但不要刷屏
+4. **话题标签策略**：
+   - 5-10 个：高搜索量
+   - 5-10 个：中搜索量
+   - 5-10 个：细分/低搜索量
+5. **以 CTA 结尾** —— 主页链接、保存、分享
+
+**配文模板：**
+```
+[Hook - 2-3 lines with emojis]
+
+[White space]
+
+[Value/content]
+
+[Another paragraph]
+
+[CTA]
+
+[Hashtags block]
+```
+
+### Facebook 最佳实践
+
+1. **提问** —— 驱动互动
+2. **使用"你"的措辞** —— 建立个人连接
+3. **包含媒体** —— 图片或视频
+4. **保持对话感** —— 不要过于推销
+5. **回复评论** —— 提升算法权重
+
+### TikTok 脚本
+
+1. **3 秒内抛出钩子** —— 价值主张
+2. **保持简短** —— 60-90 秒
+3. **借助趋势** —— 音乐、音效、形式
+4. **清晰的 CTA** —— 关注、主页链接
+5. **文字叠加** —— 把要点放在屏幕上
+
+**脚本结构：**
+```
+0-3s: Hook
+3-45s: Main content (3-5 points)
+45-55s: Call to action
+55-60s: Outro
+```
+
+## 语调指南
+
+### 专业（Professional）
+- LinkedIn、邮件简报
+- 数据驱动、权威
+- "我们看到……"、"研究表明……"
+- 避免：俚语、过多表情符号
+
+### 对话式（Conversational）
+- Twitter、Facebook
+- 个人故事、"我发现……"
+- 表情符号：每帖 1-2 个
+- 随意但聚焦价值
+
+### 活泼（Playful）
+- Instagram、TikTok
+- 流行用语、表情符号
+- "告诉你个秘密……"、"猜怎么着？"
+- 在合适时使用梗和幽默
+
+## 自动化集成
+
+### 每周内容回收流水线
+
+```bash
+# Weekly cron job - Sunday at 9 AM
+0 9 * * 0 /path/to/content-recycler/scripts/recycle_content.py \
+  --input ~/blog/posts/$(date +\%Y\%m\%d).md \
+  --output-dir ~/content/calendar/$(date +\%Y\%m\%d) \
+  --platforms all \
+  --include-hashtags \
+  --cta "Read more at blog.example.com"
+```
+
+### 自动发布到社交媒体
+
+与社交媒体排期工具集成：
+- Buffer
+- Hootsuite
+- Later
+- SocialPilot
+
+content-recycler 的输出可直接管道传输到它们的 API，或通过 CSV 上传。
+
+## 最佳实践
+
+### 1. 保持一致的品牌语调
+
+- 在品牌指南中定义品牌语调准则
+- 调整语调，但不改变信息
+- 保持关键短语、使命陈述的一致性
+
+### 2. 平台优先思维
+
+不要简单复制粘贴。要适配：
+- 字符限制
+- 受众期待
+- 格式惯例
+- 互动模式
+
+### 3. 测试与迭代
+
+- 跟踪互动指标
+- A/B 测试不同变体
+- 了解每个平台上有效的做法
+- 根据表现优化模板
+
+### 4. 时机很重要
+
+- **Twitter：** 工作时间互动较高
+- **LinkedIn：** 周二至周四最佳，上午 8-10 点
+- **Instagram：** 晚上 7-9 点，周末中午 12-3 点
+- **Facebook：** 工作日下午 1-4 点
+- **TikTok：** 晚上 7-11 点，周末
+
+### 5. 视觉内容
+
+- Twitter：每 3 条推文配 1 张图片
+- Instagram：每篇帖子都需要图片/视频
+- LinkedIn：文档轮播（carousel）表现良好
+- Facebook：必须有图片或视频
+- TikTok：仅视频
+
+---
+
+**更聪明地工作，而非更辛苦。一份内容，十个平台。**

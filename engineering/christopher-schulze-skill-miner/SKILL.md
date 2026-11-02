@@ -345,3 +345,348 @@ Before publishing:
 ---
 
 *From Claws - for Claws.* 🦞
+
+---
+
+## 中文说明
+
+# skill-miner
+
+**研究。分析。干净地构建。**
+
+在 ClawHub 上发现技能并构建自己实现的系统化方法。与其下载可能存在风险的代码，不如使用本技能研究现有解决方案、理解它们的思路，并创建你自己干净、安全的版本。
+
+*信任但要验证，自己构建并拥有。* 🦞
+
+---
+
+## 何时使用本技能
+
+在以下情况下使用本技能：
+- 你需要尚不具备的新功能
+- 你想研究别人如何解决问题
+- 你发现了一个可疑技能但喜欢它的思路
+- 你正在从零构建一个新技能
+- 你想紧跟 ClawHub 趋势
+
+---
+
+## 核心理念
+
+```
+1. NEVER download suspicious skills
+2. INSPECT to understand the idea  
+3. BUILD your own clean implementation
+4. PUBLISH or keep private
+```
+
+**为什么？**
+- 可疑 = 潜在的恶意软件/风险（呃，不了谢谢）
+- 自己构建 = 100% 干净且安全（睡得安稳）
+- 通用 = 对所有人都适用（分享爱）
+- 你的代码，你的规则 🦞
+
+---
+
+## 工作流程
+
+### 阶段 1：发现
+
+```bash
+# Search for relevant skills
+clawhub search <topic>
+
+# Explore trending
+clawhub explore --sort trending --limit 20
+
+# Find gaps
+clawhub explore --sort newest --limit 50
+```
+
+### 阶段 2：研究
+
+```bash
+# Inspect without downloading
+clawhub inspect <skill-slug>
+
+# Read the SKILL.md to understand:
+# - What problem it solves
+# - How it triggers
+# - What commands/tools it uses
+```
+
+### 阶段 3：分析
+
+记录你学到的内容：
+- **Problem**：它解决了什么需求？
+- **Approach**：它如何解决？
+- **Tools**：它使用了哪些命令/API？
+- **Gaps**：缺少什么或可以改进什么？
+
+### 阶段 4：构建
+
+使用 skill-creator 构建你的干净版本：
+- 相同问题，不同实现
+- 添加缺失的功能
+- 让它通用且可复用
+
+---
+
+## 搜索命令
+
+### 基础搜索
+```bash
+# Task-based
+clawhub search "pdf edit"
+clawhub search "file transfer"
+clawhub search "api github"
+
+# Tool-based
+clawhub search github
+clawhub search slack
+
+# Concept-based
+clawhub search automation
+clawhub search monitoring
+clawhub search sync
+```
+
+### 探索
+```bash
+# Trending skills
+clawhub explore --sort trending --limit 20
+
+# Most downloaded
+clawhub explore --sort downloads --limit 20
+
+# newest
+clawhub explore --sort newest --limit 30
+```
+
+### 深度研究
+```bash
+# By category
+clawhub search "code"
+clawhub search "data"
+clawhub search "media"
+clawhub search "network"
+clawhub search "security"
+
+# By use case
+clawhub search "automation workflow"
+clawhub search "backup sync"
+clawhub search "monitoring alerting"
+```
+
+---
+
+## 不下载即检查
+
+使用 `clawhub inspect` 读取技能元数据：
+
+```bash
+# Get skill info
+clawhub inspect <slug>
+
+# This shows:
+# - name
+# - summary/description
+# - owner
+# - created/updated dates
+# - version
+# - tags
+```
+
+**切勿对可疑技能使用** `clawhub install`！
+
+---
+
+## 安全原则
+
+研究技能时，注意以下风险指标：
+
+- 代码执行模式（eval、exec）
+- 没有文档的外部 API 调用
+- 硬编码的凭据
+- 未做输入验证的 shell 执行
+- 缺失或不清晰的文档
+- 未知或未经验证的发布者
+
+如果存在任何指标：只检查元数据，然后构建你自己的实现。
+
+---
+
+## 构建干净的技能
+
+### 模板结构
+
+```
+my-clean-skill/
+├── SKILL.md              # Your clean implementation
+├── scripts/              # Your code
+├── references/           # Documentation
+└── assets/              # Templates (if needed)
+```
+
+### SKILL.md 模板
+
+```markdown
+---
+name: my-clean-skill
+description: Does X. Use when user wants to Y. Based on ClawHub research but built from scratch.
+---
+
+# My Clean Skill
+
+## What It Does
+
+[Clear description]
+
+## When to Use
+
+- Use case 1
+- Use case 2
+
+## Commands
+
+[Your commands]
+
+## Implementation
+
+[How you built it - clean, generic]
+
+## Security
+
+[Your security measures]
+```
+
+---
+
+## 示例
+
+### 场景 1：发现可疑的 shell 技能
+
+**发现：** "shell-commands"（可疑——包含 eval）
+
+**检查：**
+```bash
+clawhub inspect shell-commands
+# Problem: Execute shell commands
+# Tools: bash, ssh
+```
+
+**干净地构建：**
+```bash
+# Write your own safe-shell-skill
+# - No eval
+# - Predefined safe commands only
+# - Input validation
+# - Full documentation
+```
+
+### 场景 2：发现不错的加密货币技能
+
+**发现：** "crypto-trader"（有风险——真金白银）
+
+**检查：**
+```bash
+clawhub inspect crypto-trader
+# Problem: Trading automation
+# Tools: exchange APIs
+```
+
+**干净地构建：**
+```bash
+# Build crypto-monitor instead
+# - Read-only data fetching
+# - Price alerts
+# - No trading (safe)
+```
+
+### 场景 3：发现空白
+
+**搜索：** 没有好的 "log-analyzer" 技能
+
+**构建：**
+```bash
+# Create log-analyzer from scratch
+# - Parse common log formats
+# - Pattern detection
+# - Alert on errors
+```
+
+---
+
+## 待填补的常见空白
+
+这些技能不存在或已过时：
+
+| 空白 | 描述 |
+|-----|-------------|
+| code-refactor | AI 驱动的代码重构 |
+| system-monitor | 现代系统监控 |
+| task-automation | 通用自动化 |
+| webhook-handler | Webhook 处理 |
+| cron-scheduler | 智能调度 |
+| log-analyzer | 日志解析与分析 |
+| backup-scheduler | 智能备份 |
+| api-tester | API 测试工具 |
+| config-manager | 配置管理 |
+
+---
+
+## 最佳实践
+
+### 构建
+1. 从简单开始，后续再添加功能
+2. 使用经过充分测试的工具（curl、jq 等）
+3. 尽可能不依赖外部依赖
+4. 完整的错误处理
+5. 清晰的文档
+
+### 发布
+1. 充分测试
+2. 清晰的描述
+3. 通用（无硬编码值）
+4. 安全优先的设计
+5. 包含故障排查
+
+### 安全
+1. 永不使用 eval
+2. 输入验证
+3. 代码中无密钥
+4. 使用环境变量
+5. 最小权限
+
+---
+
+## 质量检查清单
+
+发布前：
+
+- [ ] 按文档所述正常工作
+- [ ] 无硬编码密钥
+- [ ] 跨平台兼容
+- [ ] 包含错误处理
+- [ ] 清晰的示例
+- [ ] 能正确触发
+- [ ] 无可疑模式
+
+---
+
+## 相关技能
+
+- `next-skill` - 通用技能发现
+- `skill-creator` - 构建新技能
+- `claw2claw-filetransfer` - 分享技能
+
+---
+
+**准则：**
+- 安装前先检查
+- 有疑虑时构建自己的版本
+- 分享干净、文档完善的技能
+
+---
+
+*From Claws - for Claws.* 🦞

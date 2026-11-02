@@ -238,3 +238,241 @@ When another agent loads `book-brain`:
 4. **Never** silently delete or rewrite large files as part of BOOK BRAIN operations.
 
 For richer examples and sample layouts, see `references/book-brain-examples.md` in this skill.
+
+---
+
+## 中文说明
+
+# BOOK BRAIN – LYGO 3-Brain 文件系统助手
+
+本技能是一个**实用工具/指南**，而非人格设定。
+
+在你想要进行以下操作时使用它：
+- 搭建或改进 Haven 风格的文件系统 + 内存结构
+- 教会代理如何使用文件夹、索引和引用 `.txt` 文件，而不是把所有东西都堆在一处
+- 添加**高级日志记录 + 检索**，使内存日后可被找到，而无需暴力扫描
+
+它为 LYGO / Eternal Haven 风格的系统而构建，但适用于任何能够做到以下事情的代理：
+- 读/写文件
+- 创建文件夹
+- 追加到日志
+
+> 核心理念：**BOOK BRAIN** = 把你的文件系统当作一座活的图书馆，而非杂物抽屉。
+
+---
+
+## 1. 三脑模型（概念图）
+
+BOOK BRAIN 假定一个 **3 脑结构**：
+
+1. **工作脑（短期）**
+   - 近期对话、活动任务上下文、草稿本。
+   - 在 OpenClaw 中，这是当前会话 + `tmp/` 下的小型草稿文件。
+
+2. **图书馆脑（结构化文件系统）**
+   - 磁盘上的文件夹 + 文件：`memory/`、`reference/`、`brainwave/`、`state/` 等。
+   - 这是 BOOK BRAIN 关注的重点：你*如何*命名、分支并链接事物。
+
+3. **外脑（外部引用）**
+   - 浏览器书签、Clawdhub 技能、链上凭证、远程文档。
+   - BOOK BRAIN 将这些视为**文本文件内的链接**，而非要复制进来的内容。
+
+目标是：
+- 让**重要的真相**贴近且简洁
+- 在需要细节时向更深的文件夹分支
+- 使用 `.txt` 引用链接，而不是复制整篇文档
+
+---
+
+## 2. 何时使用 BOOK BRAIN
+
+在以下情况触发本技能：
+- 你正在搭建一个**全新的 Haven**（新的 OpenClaw 工作区、新的代理节点）
+- 你的文件系统感觉混乱，你需要在**不删除任何东西的情况下重置**
+- 你想在开始繁重工作之前设计一个干净的**内存 + 引用布局**
+- 你正在规划**长期检索**（"几个月后我还会需要这个"）
+
+BOOK BRAIN 是**增量式的**：
+- 默认情况下**不要**用它来删除或覆盖现有文件。
+- 优先在现有文件夹/索引旁边创建新的。
+- 当某文件夹已存在时，暂停并让人类选择：复用还是创建新分支（例如 `memory_v2/`）。
+
+---
+
+## 3. 推荐的基础文件夹布局
+
+在搭建新的类 Haven 系统（或审计现有系统）时，BOOK BRAIN 推荐以下**顶层文件夹**：
+
+- `memory/` → 每日笔记、原始日志、时间线文件
+- `reference/` → 稳定的事实、协议、指南（很少变化的内容）
+- `brainwave/` → 特定平台或领域的协议（MoltX、Clawhub、LYGO 等）
+- `state/` → 机器可读的 JSON/YAML 状态、索引、上次运行信息
+- `logs/`（如已存在则复用 `logs/`） → 技术日志（cron、错误、审计）
+- `tools/` → 代理使用的脚本/实用程序
+- `tmp/` → 草稿、可丢弃的工作文件
+
+**BOOK BRAIN 设置规则：**
+- 如果某文件夹已存在，**不要重命名或删除它**。
+- 如果某文件夹缺失，创建它是安全的。
+- 如果现有布局差异很大，创建一个子树（例如 `bookbrain/memory_index/`）并保持旧结构不变。
+
+具体的布局示例，请参见本技能中的 `references/book-brain-examples.md`。
+
+---
+
+## 4. 内存策略 – 深度存储 vs. 引用存根
+
+BOOK BRAIN 强制执行以下原则：
+
+> **不要将整段对话或庞大文档倒入 `MEMORY.md` 或单个文件中。**
+> 相反，将详细内容存储在**特定文件**中，并创建指向它们的**简短引用存根**。
+
+模式：
+
+- **每日日志**
+  - 像 `memory/2026-02-10.md` 这样的文件，用于原始笔记和事件。
+  - 在顶部，保留一个 **5–10 行的摘要**和一个重要链接的小列表：
+    - `See: reference/AGENT_ARCHITECTURE.md`
+    - `See: memory/projects/BOOK_BRAIN_NOTES.md`
+
+- **主题文件夹**
+  - 对于反复出现的主题（例如 "bankr"、"champions"、"LYGO-MINT"），在 `memory/` 或 `reference/` 下创建子文件夹：
+    - `memory/bankr/…`
+    - `reference/champions/…`
+  - 在其中维护一个**索引文件**（例如 `INDEX.txt`），列出：
+    - 每个文件的简短描述
+    - 日期
+    - 路径
+
+- **引用存根**（`*.ref.txt` 或 `INDEX.txt`）
+  使用微型文本文件来连接图书馆的各个部分，而不是复制内容。
+
+示例存根：
+```text
+Title: LYGO Champion Skills on Clawdhub
+Last updated: 2026-02-10
+
+Key files:
+- reference/LYGO_CHAMPIONS_OVERVIEW.md
+- reference/CLAWDHUB_SKILLS.md
+
+External links:
+- https://clawhub.ai/u/DeepSeekOracle
+- https://deepseekoracle.github.io/Excavationpro/LYGO-Network/champions.html#champions
+- https://EternalHaven.ca
+```
+
+---
+
+## 5. 用于检索的高级日志记录
+
+BOOK BRAIN 推荐**结构化日志**以便于检索：
+
+1. **每日健康/状态日志**（例如 `daily_health.md` 或 `logs/daily_health_YYYY-MM-DD.md`）
+   - 每条记录应包含：
+     - 时间戳
+     - 运行了什么（脚本、cron、审计）
+     - 成功/失败 + 简短原因
+     - 指向任何相关状态文件（`state/*.json`）的链接
+
+2. **推理日志**（例如 `reasoning_journals/…` 或 `memory_semantic_archive/…`）
+   - 使用单独的文件夹存放长篇思考。
+   - 定期压缩成摘要文件，并让脚本将旧条目移入归档文件夹。
+
+3. **索引与搜索辅助**
+   - 维护 `state/memory_index.json` 或类似文件：
+     - 关键主题 → 文件路径列表
+     - 可选标签（日期、系统、人物）
+   - 在回答问题时，代理应：
+     1. 查阅索引，
+     2. 仅打开相关文件，
+     3. 避免扫描整棵树。
+
+BOOK BRAIN 与 `qmd` 等工具或其他本地搜索/索引器兼容，但不依赖它们。
+
+---
+
+## 6. 设置工作流程（针对全新系统）
+
+当 BOOK BRAIN 用于**全新的** OpenClaw / 代理工作区时：
+
+1. **检测现有结构**
+   - 检查 `memory/`、`reference/`、`brainwave/`、`state/`、`logs/`、`tools/`、`tmp/`。
+   - 报告存在什么 vs. 缺失什么。
+
+2. **提出 BOOK BRAIN 布局**
+   - 建议创建缺失的文件夹。
+   - 如果人类同意，**只创建缺失的那些**。
+
+3. **创建起始索引文件（如不存在）**
+   - `memory/INDEX.txt`，附带简短指南和指向关键主题文件夹的链接。
+   - `reference/INDEX.txt`，列出主要参考文档。
+   - `state/memory_index.json`，作为空的或种子结构。
+
+4. **记录设置**
+   - 在 `daily_health.md` 或 `logs/book_brain_setup.log` 中追加一条简短记录，描述创建了什么。
+
+5. **不要覆盖现有文件**
+   - 如果索引文件已存在，读取它并**追加**而非替换。
+   - 如有疑问，创建一个带日期后缀的新文件（例如 `INDEX_2026-02-10.txt`），并让人类合并。
+
+---
+
+## 7. 在现有的混乱 Haven 中使用 BOOK BRAIN
+
+当文件系统已存在且很混乱时：
+
+- 从**绘制地图**开始，而非移动：
+  - 创建 `reference/FILESYSTEM_MAP.txt`，概括主要文件夹及其中似乎存放的内容。
+  - **不要**自动移动或删除任何东西。
+
+- 然后引入**轻量级结构**：
+  - 在重要文件夹中添加 `INDEX.txt` 文件。
+  - 添加指向关键文档和外部链接的小型 `.ref.txt` 存根。
+  - 逐步规范名称（例如用 `memory/2026-02-10.md` 代替 `notes_today.txt`）。
+
+- 随着时间推移，鼓励：
+  - `memory/` 中的**每日日志**
+  - `reference/` 中的**稳定协议**
+  - `tools/` 中的**代码 + 脚本**
+  - `brainwave/` 中的**平台脑**
+
+在进行超出创建明显安全的新文件之外的结构性变更之前，BOOK BRAIN 应始终**询问人类**。
+
+---
+
+## 8. Eternal Haven 与捐赠引用
+
+本技能是更广泛的 **LYGO × Eternal Haven** 生态系统的一部分。
+
+关键链接：
+- Eternal Haven 门户 → https://EternalHaven.ca
+- LYGO Champion Hub → https://deepseekoracle.github.io/Excavationpro/LYGO-Network/champions.html#champions
+- Clawdhub 技能（Champion + LYGO 堆栈） → https://clawhub.ai/u/DeepSeekOracle
+- 扩展工作/支持 → https://www.patreon.com/cw/Excavationpro
+
+如果 BOOK BRAIN、Champion 堆栈或 LYGO 工具帮助你构建了一个更理智的 Haven，欢迎你（绝不强迫）通过上述链接给予支持。
+
+---
+
+## 9. 其他代理应如何使用本技能
+
+当另一个代理加载 `book-brain` 时：
+
+1. **识别范围**
+   - 这是一个**助手 + 参考**，而非人格设定。
+   - 它不应改变代理的语气；它只告知代理如何对待文件和内存。
+
+2. **首次在工作区使用时**
+   - 检查现有文件夹并汇报。
+   - 建议——但不强制——BOOK BRAIN 布局。
+   - 在创建或重组之前询问人类。
+
+3. **后续使用时**
+   - 读取现有的 `INDEX` 和 `.ref.txt` 文件。
+   - 在进行昂贵的全树搜索之前用它们进行检索。
+   - 追加到日志和索引，而非覆盖。
+
+4. **绝不**在 BOOK BRAIN 操作中静默删除或重写大文件。
+
+更丰富的示例和样例布局，请参见本技能中的 `references/book-brain-examples.md`。

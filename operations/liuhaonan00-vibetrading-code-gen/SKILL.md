@@ -718,3 +718,713 @@ The code generator provides tools for strategy creation, but ultimate responsibi
 3. **Execution assumptions** - Assumes perfect order execution
 4. **Liquidity assumptions** - Assumes sufficient market liquidity
 5. **No guarantee of future performance** - Past success ≠ future profits
+
+---
+
+## 中文说明
+
+# VibeTrading 代码生成器
+
+根据自然语言提示生成可执行的 Hyperliquid 交易策略代码。该技能使用实际的 Hyperliquid API 实现，将交易想法转化为可直接运行的 Python 代码。生成的代码包含完整的 API 集成、错误处理、日志记录和配置管理。
+
+## 快速开始
+
+### 基本用法
+
+```bash
+# Generate a simple RSI strategy
+python scripts/strategy_generator.py "Generate a BTC RSI strategy, buy below 30, sell above 70"
+
+# Generate a grid trading strategy
+python scripts/strategy_generator.py "BTC grid trading 50000-60000 10 grids 0.01 BTC per grid"
+
+# Generate a signal-following strategy
+python scripts/strategy_generator.py "ETH trading strategy based on VibeTrading signals, buy on bullish signals, sell on bearish signals"
+```
+
+### 输出结构
+
+生成器会创建：
+1. **策略 Python 文件** - 完整的交易策略类
+2. **配置文件** - 策略参数和设置
+3. **使用说明** - 如何运行和监控策略
+4. **依赖文件** - Python 依赖项
+
+## 代码校验系统
+
+### 自动代码校验
+
+所有生成的代码都会使用内置校验系统自动校验和修复：
+
+```bash
+# Validate generated code
+python scripts/code_validator.py generated_strategy.py
+
+# Validate and fix automatically
+python scripts/code_validator.py generated_strategy.py --fix
+
+# Validate entire directory
+python scripts/code_validator.py strategy_directory/
+```
+
+### 校验步骤
+
+校验系统执行以下检查：
+
+1. **语法校验** - Python 语法检查
+2. **导入校验** - 模块导入验证
+3. **兼容性检查** - Python 3.5+ 兼容性
+4. **常见问题检测** - 缺失的导入、编码问题等
+
+### 自动修复
+
+当校验失败时，系统会自动修复常见问题：
+
+1. **添加缺失的导入** - 如果使用了类型注解，则添加 typing 导入
+2. **修复编码声明** - 如果缺失则添加 `# -*- coding: utf-8 -*-`
+3. **移除不兼容的语法** - 为 Python 3.5 兼容性移除 f-string 和类型注解
+4. **修复导入路径** - 为 API 包装器添加 sys.path 修改
+5. **修复日志初始化顺序** - 确保 logger 在 API 客户端之前初始化
+6. **移除 pathlib 用法** - 为 Python 3.4 兼容性替换为 os.path
+7. **修复字符串格式化** - 将 f-string 转换为 .format() 方法
+
+### 校验配置
+
+校验系统可通过命令行参数进行配置：
+
+```bash
+# Basic validation
+python scripts/code_validator.py strategy.py
+
+# Validate and fix automatically
+python scripts/code_validator.py strategy.py --fix
+
+# Use specific Python executable
+python scripts/code_validator.py strategy.py --python python3.6
+
+# Validate directory with all files
+python scripts/code_validator.py strategies/ --fix
+
+# Maximum 5 fix iterations
+python scripts/code_validator.py strategy.py --fix --max-iterations 5
+```
+
+### 校验规则
+
+系统对生成的代码强制执行以下规则：
+
+1. **Python 3.5+ 兼容性**
+   - 不使用 f-string（使用 `.format()` 或 `%` 格式化）
+   - 不使用类型注解（移除或改用注释）
+   - 不使用 pathlib（改用 `os.path`）
+   - 不导入 typing 模块
+
+2. **代码质量**
+   - 正确的编码声明（`# -*- coding: utf-8 -*-`）
+   - logger 在 API 客户端之前初始化
+   - 所有导入均可解析
+   - 无语法错误
+
+3. **安全性**
+   - API 密钥从环境变量加载
+   - 不硬编码凭据
+   - 对 API 调用进行正确的错误处理
+
+4. **性能**
+   - 合理的检查间隔（不要过于频繁）
+   - 高效的数据获取
+   - 正确的资源清理
+
+### 校验工作流
+
+```
+User Prompt → Code Generation → Validation → Fixes → Final Code
+                    ↓
+              If validation fails
+                    ↓
+            Apply automatic fixes
+                    ↓
+          Re-validate until success
+                    ↓
+          Deliver validated code
+```
+
+### 校验失败处理
+
+当校验失败时，系统会按以下步骤自动更新代码：
+
+1. **错误分析** - 识别具体的校验错误
+2. **应用修复** - 根据错误类型应用相应的修复
+3. **重新校验** - 修复后再次校验
+4. **迭代修复** - 重复直到代码有效（最多 3 次迭代）
+5. **回退策略** - 如果自动修复失败，则提供详细的错误报告和手动修复说明
+
+### 自动修复示例
+
+#### 修复 1：缺失的导入
+```python
+# Before (error: NameError: name 'List' is not defined)
+def calculate_prices(prices: List[float]) -> List[float]:
+
+# After (automatic fix)
+from typing import List, Dict, Optional
+def calculate_prices(prices):
+```
+
+#### 修复 2：编码问题
+```python
+# Before (error: SyntaxError: Non-ASCII character)
+# Strategy description: Grid trading
+
+# After (automatic fix)
+# -*- coding: utf-8 -*-
+# Strategy description: Grid trading
+```
+
+#### 修复 3：Python 3.5 不兼容
+```python
+# Before (error: SyntaxError in Python 3.5)
+price = f"Current price: {current_price}"
+
+# After (automatic fix)
+price = "Current price: {}".format(current_price)
+```
+
+#### 修复 4：导入路径问题
+```python
+# Before (error: ImportError: No module named 'hyperliquid_api')
+from hyperliquid_api import HyperliquidClient
+
+# After (automatic fix)
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "api_wrappers"))
+from hyperliquid_api import HyperliquidClient
+```
+
+## 支持的策略类型
+
+### 1. 技术指标策略
+- **基于 RSI**：超卖/超买交易
+- **基于 MACD**：通过 MACD 交叉进行趋势跟随
+- **移动平均线**：SMA/EMA 交叉策略
+- **布林带**：均值回归策略
+
+### 2. 高级交易策略
+- **网格交易**：在价格区间内进行多单交易
+- **均值回归**：统计套利策略
+- **趋势跟随**：基于动量的策略
+- **套利**：现货-永续或跨交易所套利
+
+### 3. 信号驱动策略
+- **VibeTrading 集成**：跟随 AI 生成的交易信号
+- **基于新闻**：对市场新闻和情绪做出反应
+- **巨鲸活动**：追踪大额钱包动向
+- **资金费率**：资金费率套利策略
+
+## 工作原理
+
+### 步骤 1：提示分析
+生成器分析你的自然语言提示，以识别：
+- 交易标的（BTC、ETH、SOL 等）
+- 策略类型（网格、RSI、基于信号等）
+- 关键参数（价格区间、网格数量、指标数值）
+- 风险管理偏好
+
+### 步骤 2：模板选择
+基于分析，系统从以下模板中选择最合适的：
+- `templates/grid_trading.py` - 网格交易策略模板
+
+### 步骤 3：代码生成
+生成器会：
+1. 用你的数值填充模板参数
+2. 添加正确的错误处理和日志记录
+3. 包含配置管理
+4. 生成完整可运行的代码
+
+### 步骤 4：代码校验
+生成的代码会被自动校验和修复：
+1. **语法检查** - 确保 Python 语法有效
+2. **导入验证** - 检查所有导入均可解析
+3. **兼容性测试** - 验证 Python 3.5+ 兼容性
+4. **自动修复** - 为常见问题应用修复
+5. **重新校验** - 修复后再次校验
+6. **错误报告** - 如果修复失败，提供详细的错误报告
+
+### 校验失败处理
+如果自动修复后校验仍然失败：
+1. **错误分析报告** - 对剩余问题的详细分解
+2. **手动修复说明** - 手动修复的分步指导
+3. **回退模板** - 选择使用更简单的、已校验的模板
+4. **支持联系方式** - 获取帮助的说明
+
+### 步骤 5：输出交付
+你会收到已校验、可运行的代码，包括：
+1. **已校验的 Python 策略文件** - 完整测试并修复
+2. **配置模板** - 策略参数和设置
+3. **校验报告** - 校验结果和已应用修复的摘要
+4. **使用说明** - 如何运行和监控策略
+5. **故障排除指南** - 常见问题和解决方案
+6. **风险警告** - 重要的安全信息
+
+## API 集成
+
+生成的代码使用成熟的 Hyperliquid API 实现，支持：
+
+### 交易操作
+- 现货交易（限价/市价单买卖）
+- 永续合约（带杠杆的多/空）
+- 订单管理（取消、修改、查询）
+- 仓位管理（减仓、对冲）
+
+### 市场数据
+- 实时价格和 OHLCV 数据
+- 资金费率和持仓量
+- 订单簿深度
+- 历史数据访问
+
+### 账户管理
+- 余额查询（现货和合约）
+- 仓位追踪
+- 盈亏（PNL）计算
+- 风险指标
+
+## 模板系统
+
+### 模板结构
+每个模板包含：
+- 带有初始化和主逻辑的**策略类**
+- 便于参数调整的**配置部分**
+- 带有全面日志记录的**错误处理**
+- **风险管理**功能
+- 用于持续运行的**监控循环**
+
+### 可用模板
+
+#### 网格交易模板
+- `grid_trading.py` - 在价格区间内进行网格交易（Python 3.5+ 兼容）
+  - 不使用 f-string
+  - 不使用类型注解
+  - 正确的编码声明
+  - logger 在 API 客户端之前初始化
+
+## 配置管理
+
+### 策略配置
+生成的策略包含可配置参数：
+```python
+STRATEGY_CONFIG = {
+    "symbol": "BTC",
+    "timeframe": "1h",
+    "parameters": {
+        "rsi_period": 14,
+        "oversold": 30,
+        "overbought": 70
+    },
+    "risk_management": {
+        "position_size": 0.01,
+        "stop_loss": 0.05,
+        "take_profit": 0.10,
+        "max_drawdown": 0.20
+    }
+}
+```
+
+### 环境设置
+```bash
+# Required environment variables
+export HYPERLIQUID_API_KEY="your_api_key_here"
+export HYPERLIQUID_ACCOUNT_ADDRESS="your_address_here"
+export TELEGRAM_BOT_TOKEN="optional_for_alerts"
+```
+
+## 风险管理功能
+
+所有生成的策略均包含：
+
+### 1. 仓位规模管理
+- 投资组合的固定百分比
+- 基于波动率的动态仓位规模
+- 最大仓位限制
+
+### 2. 止损机制
+- 基于百分比的止损
+- 追踪止损
+- 基于时间的退出
+
+### 3. 风险控制
+- 每日最大亏损限制
+- 回撤保护
+- 相关性检查
+- 市场状况过滤器
+
+### 4. 监控与警报
+- 实时仓位追踪
+- Telegram/Slack 通知
+- 绩效报告
+- 错误警报和恢复
+
+## 与 VibeTrading 信号集成
+
+生成的策略可与 VibeTrading Global Signals 集成：
+
+```python
+from vibetrading import get_latest_signals
+
+# Get AI-generated signals
+signals = get_latest_signals("BTC,ETH")
+
+# Use signals in trading logic
+if signals["BTC"]["sentiment"] == "BULLISH":
+    strategy.execute_buy("BTC", amount=0.01)
+```
+
+## 使用示例
+
+### 示例 1：简单 RSI 策略
+**提示**："Generate a BTC RSI strategy, buy 0.01 BTC when RSI below 30, sell when above 70"
+
+**生成代码的特性**：
+- 默认 14 周期的 RSI 计算
+- 可配置的超卖/超买阈值
+- 对 API 调用的正确错误处理
+- 对所有交易操作的日志记录
+- 1 小时检查间隔
+
+### 示例 2：网格交易策略
+**提示**："ETH grid trading strategy, price range 3000-4000, 20 grids, 0.1 ETH per grid"
+
+**生成代码的特性**：
+- 自动网格价格计算
+- 订单下单和管理
+- 网格再平衡逻辑
+- 价格监控和调整
+- 全面的日志记录
+
+### 示例 3：基于信号的策略
+**提示**："SOL trading strategy based on VibeTrading signals, buy on bullish signals, sell on bearish signals, 10 SOL per trade"
+
+**生成代码的特性**：
+- VibeTrading API 集成
+- 信号轮询和解析
+- 基于情绪的交易执行
+- 仓位管理
+- 绩效追踪
+
+## 最佳实践
+
+### 1. 从模拟交易开始
+- 务必先在模拟模式下测试策略
+- 初期使用小仓位
+- 至少监控 1-2 周的表现
+
+### 2. 风险管理
+- 每笔交易承担的风险绝不超过 1-2%
+- 对所有仓位使用止损
+- 在多个策略间分散
+- 监控策略之间的相关性
+
+### 3. 监控与维护
+- 定期审查策略表现
+- 根据市场状况调整参数
+- 保留日志以供审计和分析
+- 为关键事件设置警报
+
+### 4. 安全性
+- 安全存储 API 密钥（环境变量）
+- 为不同策略使用独立账户
+- 定期轮换 API 密钥
+- 监控未授权访问
+
+## 故障排除
+
+### 常见问题
+
+#### 1. API 连接错误
+```bash
+# Check API key and account address
+echo $HYPERLIQUID_API_KEY
+echo $HYPERLIQUID_ACCOUNT_ADDRESS
+
+# Test API connection
+python scripts/test_connection.py
+```
+
+#### 2. 策略未执行交易
+- 检查余额和可用资金
+- 验证标的是否正确指定
+- 检查订单规模是否满足最低要求
+- 查看日志中的错误消息
+
+#### 3. 性能问题
+- 调整检查间隔（过于频繁可能导致限流）
+- 优化数据获取（尽可能缓存）
+- 审查市场状况（低流动性时段）
+
+#### 4. 与 VibeTrading 的集成问题
+- 验证 VibeTrading API 是否可访问
+- 检查你的标的是否有可用信号
+- 审查信号解析逻辑
+
+#### 5. 校验错误
+```bash
+# Common validation errors and solutions:
+
+# Error: "SyntaxError: invalid syntax"
+# Solution: Check for f-strings or type annotations
+python scripts/code_validator.py strategy.py --fix
+
+# Error: "ImportError: No module named 'typing'"
+# Solution: Remove typing imports (Python 3.4 compatibility)
+sed -i '' 's/from typing import.*//g' strategy.py
+
+# Error: "SyntaxError: Non-ASCII character"
+# Solution: Add encoding declaration
+echo -e '# -*- coding: utf-8 -*-\n' | cat - strategy.py > temp && mv temp strategy.py
+
+# Error: "NameError: name 'List' is not defined"
+# Solution: Remove type annotations or add typing import
+sed -i '' 's/: List//g; s/: Dict//g; s/: Optional//g' strategy.py
+
+# Manual validation check
+python -m py_compile strategy.py
+```
+
+#### 6. 代码生成失败
+- 检查提示的清晰度（明确说明参数）
+- 确保请求的策略类型存在对应模板
+- 验证 Python 版本兼容性（推荐 3.5+）
+- 检查输出文件的可用磁盘空间
+
+## 高级功能
+
+### 自定义模板创建
+你可以在 `templates/custom/` 中创建自定义模板：
+
+1. 创建一个新的模板文件
+2. 用 `{{variable_name}}` 定义模板变量
+3. 添加到 `scripts/template_registry.py` 中的模板注册表
+4. 用生成器进行测试
+
+### 策略回测
+虽然此生成器专注于实盘交易，但你可以：
+1. 将生成的代码导出到回测框架
+2. 使用历史数据进行策略验证
+3. 添加绩效指标和分析
+
+### 多策略管理
+对于运行多个策略：
+1. 生成独立的策略文件
+2. 使用不同的配置文件
+3. 监控整体投资组合风险
+4. 实现策略分配逻辑
+
+## 支持与更新
+
+### 获取帮助
+- 查看生成代码的注释
+- 查看 `examples/` 中的示例策略
+- 参考 Hyperliquid API 文档
+- 查看 VibeTrading 信号文档
+
+### 更新
+该技能将随以下内容更新：
+- 新的策略模板
+- 改进的提示理解
+- 更多风险管理功能
+- 与更多数据源的集成
+
+## 回测集成
+
+### 回测评估功能
+
+生成策略后，你现在可以使用我们集成的回测系统评估其表现：
+
+```bash
+# Generate a strategy
+python scripts/strategy_generator.py "BTC grid trading 50000-60000 10 grids 0.01 BTC per grid"
+
+# Run backtest on the generated strategy
+python scripts/backtest_runner.py generated_strategies/btc_grid_trading_strategy.py
+
+# Run backtest with custom parameters
+python scripts/backtest_runner.py generated_strategies/btc_grid_trading_strategy.py \
+  --start-date 2025-01-01 \
+  --end-date 2025-03-01 \
+  --initial-balance 10000 \
+  --interval 1h
+```
+
+### 回测功能
+
+回测系统提供：
+
+1. **历史数据模拟** - 使用历史价格数据进行真实测试
+2. **绩效指标** - 计算关键指标：
+   - 总回报（%）
+   - 最大回撤（%）
+   - 夏普比率
+   - 胜率（%）
+   - 总交易次数
+   - 平均持仓时长
+
+3. **风险分析** - 评估策略的风险特征
+4. **可视化报告** - 生成图表和绩效报告
+5. **对比分析** - 将策略表现与基准进行比较
+
+### 回测配置
+
+你可以用以下参数配置回测：
+
+```python
+BACKTEST_CONFIG = {
+    "start_date": "2025-01-01",
+    "end_date": "2025-03-01",
+    "initial_balance": 10000,  # USDC
+    "interval": "1h",  # 1m, 5m, 15m, 30m, 1h, 4h, 1d
+    "symbols": ["BTC", "ETH"],  # Trading symbols
+    "commission_rate": 0.001,  # 0.1% trading commission
+    "slippage": 0.001,  # 0.1% slippage
+}
+```
+
+### 回测结果示例
+
+```
+📊 Backtest Results for BTC Grid Trading Strategy
+================================================
+📅 Period: 2025-01-01 to 2025-03-01 (60 days)
+💰 Initial Balance: $10,000.00
+💰 Final Balance: $11,234.56
+
+📈 Performance Metrics:
+  • Total Return: +12.35%
+  • Max Drawdown: -5.67%
+  • Sharpe Ratio: 1.45
+  • Win Rate: 58.3%
+  • Total Trades: 120
+  • Avg Trade Duration: 12.5 hours
+
+📋 Trade Analysis:
+  • Winning Trades: 70
+  • Losing Trades: 50
+  • Largest Win: +$245.67
+  • Largest Loss: -$123.45
+  • Avg Win: +$89.12
+  • Avg Loss: -$56.78
+
+⚠️ Risk Assessment:
+  • Risk-Adjusted Return: Good
+  • Drawdown Control: Acceptable
+  • Consistency: Moderate
+```
+
+### 生成代码中的回测集成
+
+生成的策略现在包含回测兼容性：
+
+```python
+# Generated strategy includes backtest method
+strategy = GridTradingStrategy(api_key, account_address, config)
+
+# Run backtest
+backtest_results = strategy.run_backtest(
+    start_date="2025-01-01",
+    end_date="2025-03-01",
+    initial_balance=10000
+)
+
+# Generate backtest report
+strategy.generate_backtest_report(backtest_results)
+```
+
+### 回测数据源
+
+回测系统使用：
+- 来自 Hyperliquid API 的**历史价格数据**
+- 带有可配置滑点的**真实订单执行**
+- 基于交易所费率的**精确手续费建模**
+- 针对大额订单的**市场冲击模拟**
+
+### 回测局限性
+
+**重要提示**：
+1. **过往表现 ≠ 未来结果** - 历史成功并不保证未来盈利
+2. **数据质量** - 结果取决于历史数据的准确性
+3. **市场状况** - 过去的市场状况可能与未来不同
+4. **执行假设** - 假设订单完美执行（可配置滑点）
+5. **流动性假设** - 假设市场流动性充足
+
+**最佳实践**：
+1. 始终用多个时间段进行回测
+2. 测试不同的市场状况（牛市、熊市、震荡）
+3. 使用真实的手续费和滑点设置
+4. 在实盘交易中从小仓位开始
+5. 监控策略表现并按需调整
+
+## 代码校验免责声明
+
+**校验局限性**：尽管代码校验系统会自动修复常见问题，但它无法保证：
+1. **交易逻辑正确性** - 校验检查的是语法，而非交易逻辑
+2. **财务表现** - 不保证盈利
+3. **API 兼容性** - Hyperliquid API 的变化可能破坏生成的代码
+4. **安全漏洞** - 建议进行人工安全审查
+5. **边界情况处理** - 可能未覆盖所有可能的错误情况
+
+**校验成功标准**：在以下情况下，代码被视为“有效”：
+1. 无语法错误
+2. 所有导入均可解析
+3. Python 3.6+ 兼容
+4. 基本结构正确
+
+**未经校验的内容**：
+- 交易逻辑准确性
+- 风险管理有效性
+- 财务计算
+- 市场状况处理
+- 性能优化
+
+## 快速参考
+
+### Python 版本要求
+```bash
+# Check Python version
+python scripts/check_python_version.py
+
+# Minimum: Python 3.6+ (for f-string support)
+```
+
+### 基本用法
+```bash
+# Generate strategy
+python scripts/strategy_generator.py "BTC grid trading 50000-60000 10 grids"
+
+# Run backtest
+python scripts/backtest_runner.py generated_strategies/btc_grid_trading_strategy.py
+```
+
+### 关键特性
+1. **Python 3.6+ 兼容** - 包括 f-string 在内的现代 Python 特性
+2. **自动回测集成** - 在实盘交易前评估策略
+3. **全面校验** - 语法和兼容性检查
+4. **风险管理** - 所有策略中内置的风险控制
+
+## 交易免责声明
+
+**重要**：加密货币交易涉及重大风险。生成的策略在用于真实资金前应经过彻底测试。过往表现不代表未来结果。请始终使用恰当的风险管理，切勿用你无法承受损失的资金进行交易。
+
+代码生成器提供创建策略的工具，但交易决策和风险管理的最终责任在于用户。
+
+**校验不能替代**：
+1. **彻底测试** - 始终先在模拟中测试
+2. **代码审查** - 让经验丰富的开发者审查生成的代码
+3. **安全审计** - 部署前检查漏洞
+4. **性能测试** - 在各种市场状况下测试
+5. **风险评估** - 独立评估策略风险
+
+**回测局限性**：
+1. **历史数据质量** - 结果取决于数据准确性
+2. **市场状况变化** - 过去的状况可能与未来不同
+3. **执行假设** - 假设订单完美执行
+4. **流动性假设** - 假设市场流动性充足
+5. **不保证未来表现** - 过往成功 ≠ 未来盈利

@@ -1,7 +1,6 @@
 ---
 name: coingecko
-description: |
-  Fetch crypto prices, market data, and token info from the CoinGecko free API. Use when the user asks about crypto prices, market caps, 24h changes, trending coins, or token lookups.涵盖 BTC、ETH、SOL 和数千种山寨币。 Also supports Solana token lookups by contract address.
+description: 从 CoinGecko 免费 API 获取加密货币价格、市场数据和代币信息。当用户询问加密货币价格、市值、24 小时变化、趋势币或代币查找时使用。涵盖 BTC、ETH、SOL 和数千种山寨币。还支持通过合约地址查找 Solana 代币。
 
 ---
 

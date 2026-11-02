@@ -108,3 +108,110 @@ See [references/workflows.md](references/workflows.md) for detailed step-by-step
 - Writes respect `readOnly` and `confirmWrites` extension settings
 - Terminal disabled by default, whitelist-only when enabled
 - Each device has unique Ed25519 identity, must be approved by Gateway
+
+---
+
+## 中文说明
+
+# VS Code / Cursor Node Skill
+
+通过 OpenClaw Node 协议远程控制 VS Code 或 Cursor IDE。
+
+## 相关
+
+- **[OpenClaw Node for VS Code](https://marketplace.visualstudio.com/items?itemName=xiaoyaner.openclaw-node-vscode)** — 你需要安装的 VS Code/Cursor 扩展（必需）
+- **[cursor-ide-agent](https://clawhub.ai/xiaoyaner0201/cursor-ide-agent)** — 同时包含 CLI 和 Node 两种路径的组合技能（如果你也使用 Cursor CLI，请改装此技能）
+- **来源**：[github.com/xiaoyaner-home/openclaw-vscode](https://github.com/xiaoyaner-home/openclaw-vscode)
+
+## 先决条件
+
+- 已安装并连接扩展 `openclaw-node-vscode`（状态栏 🟢）
+- 节点在 `nodes status` 中可见
+- 命令在 Gateway 的 `allowCommands` 白名单中
+
+## 调用模式
+
+```
+nodes invoke --node "<name>" --invokeCommand "<cmd>" --invokeParamsJson '{"key":"val"}'
+```
+
+对于长时间操作，`invokeTimeoutMs`（Gateway 内部）和 `timeoutMs`（HTTP 层，必须更大）都是必需的。
+
+**超时指南：**
+
+| 类型 | invokeTimeoutMs | timeoutMs |
+|------|----------------|-----------|
+| 文件/编辑器/语言 | 15000 | 20000 |
+| Git | 30000 | 35000 |
+| 测试 | 60000 | 65000 |
+| Agent plan/ask | 180000 | 185000 |
+| Agent run | 300000 | 305000 |
+
+## 命令类别
+
+| 类别 | 前缀 | 关键命令 | 参考 |
+|----------|--------|-------------|-----------|
+| **文件** | `vscode.file.*` | read, write, edit, delete | [commands/file.md](references/commands/file.md) |
+| **目录** | `vscode.dir.*` | list | [commands/file.md](references/commands/file.md) |
+| **语言** | `vscode.lang.*` | definition, references, hover, symbols, rename, codeActions, format | [commands/language.md](references/commands/language.md) |
+| **编辑器** | `vscode.editor.*` | active, openFiles, selections | [commands/editor.md](references/commands/editor.md) |
+| **诊断** | `vscode.diagnostics.*` | get | [commands/editor.md](references/commands/editor.md) |
+| **Git** | `vscode.git.*` | status, diff, log, blame, stage, commit, stash | [commands/git.md](references/commands/git.md) |
+| **测试** | `vscode.test.*` | list, run, results | [commands/test-debug.md](references/commands/test-debug.md) |
+| **调试** | `vscode.debug.*` | launch, stop, breakpoint, evaluate, stackTrace, variables | [commands/test-debug.md](references/commands/test-debug.md) |
+| **终端** | `vscode.terminal.*` | run（默认禁用） | [commands/terminal.md](references/commands/terminal.md) |
+| **Agent** | `vscode.agent.*` | status, run, setup（仅限 Cursor） | [commands/agent.md](references/commands/agent.md) |
+| **工作区** | `vscode.workspace.*` | info | [commands/editor.md](references/commands/editor.md) |
+
+## 快速示例
+
+### 读取文件
+```
+nodes invoke --node "my-vscode" --invokeCommand "vscode.file.read" --invokeParamsJson '{"path":"src/main.ts"}'
+→ { content, totalLines, language }
+```
+
+### 查找所有引用
+```
+nodes invoke --node "my-vscode" --invokeCommand "vscode.lang.references" --invokeParamsJson '{"path":"src/main.ts","line":10,"character":5}'
+→ { locations: [{ path, line, character }] }
+```
+
+### Git status + commit
+```
+nodes invoke --node "my-vscode" --invokeCommand "vscode.git.status"
+→ { branch, staged, modified, untracked, ahead, behind }
+
+nodes invoke --node "my-vscode" --invokeCommand "vscode.git.stage" --invokeParamsJson '{"paths":["src/main.ts"]}'
+nodes invoke --node "my-vscode" --invokeCommand "vscode.git.commit" --invokeParamsJson '{"message":"fix: resolve type error"}'
+```
+
+### 委托给 Cursor Agent
+```
+nodes invoke --node "my-vscode" --invokeCommand "vscode.agent.run" --invokeParamsJson '{"prompt":"Add error handling to all API endpoints","mode":"plan"}' --invokeTimeoutMs 180000 --timeoutMs 185000
+→ { output, exitCode }
+```
+
+## 常见工作流
+
+详细的分步工作流见 [references/workflows.md](references/workflows.md)：
+- 修复类型错误
+- 安全的跨文件重构
+- 将复杂任务委托给 Cursor Agent
+
+## 错误处理
+
+| 错误 | 原因 | 解决方案 |
+|-------|-------|----------|
+| `node command not allowed` | 不在 Gateway 白名单中 | 添加到 `gateway.nodes.allowCommands` |
+| `node not found` | 扩展未连接 | 检查扩展状态栏 |
+| `timeout` | 操作过长 | 增大两个超时参数 |
+| `path traversal blocked` | 路径在工作区之外 | 仅使用相对路径 |
+| `read-only mode` | 扩展处于只读状态 | 禁用 `openclaw.readOnly` 设置 |
+
+## 安全
+
+- 所有路径都是**相对于工作区根目录的** — 绝对路径和 `../` 被阻止
+- 写入遵循 `readOnly` 和 `confirmWrites` 扩展设置
+- 终端默认禁用，启用时仅限白名单
+- 每台设备都有唯一的 Ed25519 身份，必须经 Gateway 批准

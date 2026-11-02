@@ -391,3 +391,395 @@ API responses vary by endpoint but typically return JSON:
 - Verify domain/URL format
 - Check if domain exists in Ahrefs index
 - Try alternative target formats (with/without www)
+
+---
+
+## 中文说明
+
+# Ahrefs SEO Analysis
+
+使用 Ahrefs API 查询和分析 SEO 数据，涵盖反向链接、关键词、排名和竞争情报。
+
+## 前置条件
+
+### API 访问
+
+你需要一个带 API 访问权限的 Ahrefs 订阅：
+- **Lite**：基础指标，过滤功能有限
+- **Standard**：更多端点，部分过滤功能
+- **Advanced**：高级过滤，更多数据
+- **Enterprise**：完整 API 访问、高级过滤、高速率限制
+
+### 设置
+
+1. **获取你的 API 令牌**，从 [Ahrefs Account Settings](https://ahrefs.com/api)
+
+2. **在 OpenClaw 中配置**：
+   添加到 `~/.openclaw/workspace/.env`：
+   ```bash
+   AHREFS_API_TOKEN=your_api_token_here
+   AHREFS_API_PLAN=enterprise  # Options: lite, standard, advanced, enterprise
+   ```
+
+3. **验证设置**：
+   ```bash
+   grep AHREFS ~/.openclaw/workspace/.env
+   ```
+
+## 套餐专属功能
+
+### 所有套餐
+- Domain Rating 与 Ahrefs Rank
+- 基础反向链接统计（总数）
+- 自然关键词数量
+- 自然流量估算
+- 按流量排序的热门页面
+
+### Standard 及以上
+- 带位置的自然关键词（所有位置）
+- 位于 1-3 名的关键词（通过 `org_keywords_1_3` 指标）
+- 引荐域名列表（基础）
+
+### Advanced 与 Enterprise
+- **高级过滤**：按位置过滤关键词（首页为 1-10）
+- **地理过滤**：按国家/TLD 过滤反向链接（例如 `.au` 域名）
+- **详细关键词数据**：访问 `best_position`、`sum_traffic`、`volume`
+- **详细反向链接数据**：带过滤的完整反向链接列表
+- **更高速率限制**：获取更大的数据集（5000+ 条记录）
+
+## 核心能力
+
+### Site Explorer（域名分析）
+获取任意域名的全面 SEO 指标：
+- Domain Rating (DR) 与 URL Rating (UR)
+- 自然流量估算
+- 引荐域名与反向链接
+- 自然关键词与排名
+- 按流量排序的热门页面
+- 历史数据与趋势
+- **[Advanced/Enterprise]** 按国家/TLD 过滤
+- **[Advanced/Enterprise]** 基于位置的过滤（仅首页）
+
+### Keywords Explorer（关键词研究）
+发现并分析关键词：
+- 搜索量（全球与特定国家）
+- 关键词难度（KD）评分
+- 每次点击成本（CPC）估算
+- SERP 分析与特性
+- 相关关键词与问题
+- 关键词创意与建议
+- 母主题分析
+- 流量潜力估算
+
+### Rank Tracker（位置监控）
+随时间跟踪关键词排名：
+- 位置跟踪与可见度
+- 竞争对手排名对比
+- SERP 特性跟踪
+- 历史位置数据
+- 声量份额（Share of voice）指标
+- **注意：** 需要在 Ahrefs 中预先配置项目
+
+### Site Audit（技术 SEO）
+识别技术 SEO 问题：
+- 抓取数据与站点健康评分
+- 按严重程度划分的页面内问题
+- 内部链接分析
+- 页面性能指标
+- 移动端可用性问题
+- **注意：** 需要在 Ahrefs 中预先配置项目
+
+### SERP Overview（搜索结果）
+分析搜索引擎结果：
+- 任意关键词的前 100 个自然结果
+- 出现的 SERP 特性
+- 排名页面的域名指标
+- 关键词难度拆解
+- 点击率估算
+
+### Batch Analysis（批量处理）
+高效处理多个目标：
+- 每次请求分析多达 100 个域名/URL
+- 批量关键词指标
+- 批量反向链接数据
+- 对大型数据集具成本效益
+
+### Brand Radar（品牌监控）
+跟踪品牌表现：
+- 品牌提及指标
+- 声量份额
+- 竞争对手品牌对比
+- 情感分析准备
+
+### Competitor Analysis（竞争对手分析）
+比较域名并识别机会：
+- 域名并排对比
+- 内容缺口分析
+- 关键词重叠与差异
+- 反向链接缺口分析
+- 流量对比
+- **[Advanced/Enterprise]** 过滤后的对比（首页关键词、本地反向链接）
+
+## API 结构
+
+Ahrefs API 基础 URL：`https://api.ahrefs.com/v3/site-explorer/`
+
+### 身份验证
+所有请求都需要在请求头中携带 API 令牌：
+```
+Authorization: Bearer {AHREFS_API_TOKEN}
+```
+
+**重要：** 使用 `AHREFS_API_TOKEN`，而非 `AHREFS_MCP_TOKEN`。
+
+### 必需参数
+所有 API 调用都需要：
+- `date`：当前日期，格式为 `YYYY-MM-DD`
+- `target`：域名（例如 `example.com`）
+
+### 常用端点
+
+有关详细的端点文档和参数，请参阅 [references/api-endpoints.md](references/api-endpoints.md)。
+
+## API 单元管理
+
+### 理解 API 单元
+- 每个 API 请求都会消耗你每月配额中的单元
+- 成本取决于返回的行数（每次请求最少 50 个单元）
+- Enterprise 套餐包含单元；可额外购买单元
+- 在此跟踪用量：https://app.ahrefs.com/account/limits-and-usage/web
+
+### 成本优化技巧
+1. **限制返回行数**：使用 `limit` 参数降低成本
+2. **选择特定列**：使用 `select` 参数只取所需字段
+3. **批量请求**：在一次调用中处理多个目标（最多 100 个）
+4. **缓存结果**：在本地存储频繁访问的数据
+5. **使用日期范围**：在不需要时限制历史数据
+
+### 速率限制
+- **每分钟 60 个请求**（默认）
+- 超出限制时返回 HTTP 429
+- 为重试实现指数退避
+
+## 用法示例
+
+### Site Explorer - 获取反向链接与引荐域名
+```bash
+DATE=$(date +%Y-%m-%d)
+curl -X GET "https://api.ahrefs.com/v3/site-explorer/backlinks-stats?date=$DATE&target=example.com" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+返回：
+```json
+{
+  "metrics": {
+    "live": 4545,
+    "all_time": 25318,
+    "live_refdomains": 718,
+    "all_time_refdomains": 3272
+  }
+}
+```
+
+### 获取自然关键词与流量
+```bash
+DATE=$(date +%Y-%m-%d)
+curl -X GET "https://api.ahrefs.com/v3/site-explorer/metrics?date=$DATE&target=example.com" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+返回：
+```json
+{
+  "metrics": {
+    "org_keywords": 6925,
+    "org_traffic": 38702,
+    "org_keywords_1_3": 1560,
+    "org_cost": 2372016
+  }
+}
+```
+
+### 获取 Domain Rating
+```bash
+DATE=$(date +%Y-%m-%d)
+curl -X GET "https://api.ahrefs.com/v3/site-explorer/domain-rating?date=$DATE&target=example.com" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+返回：
+```json
+{
+  "domain_rating": {
+    "domain_rating": 43.0,
+    "ahrefs_rank": 1189155
+  }
+}
+```
+
+### 获取热门页面
+```bash
+DATE=$(date +%Y-%m-%d)
+curl -X GET "https://api.ahrefs.com/v3/site-explorer/top-pages?date=$DATE&target=example.com&limit=10&select=url,sum_traffic" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+### Keywords Explorer - 关键词研究
+```bash
+curl -X GET "https://api.ahrefs.com/v3/keywords-explorer/overview?keyword=seo+tools&country=us" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+返回：
+```json
+{
+  "keyword": "seo tools",
+  "volume": 14000,
+  "keyword_difficulty": 75,
+  "cpc": 25.50,
+  "serp_features": ["featured_snippet", "people_also_ask"],
+  "traffic_potential": 18500
+}
+```
+
+### Keywords Explorer - 相关关键词
+```bash
+curl -X GET "https://api.ahrefs.com/v3/keywords-explorer/related-keywords?keyword=seo+tools&country=us&limit=50" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+### SERP Overview - 分析搜索结果
+```bash
+curl -X GET "https://api.ahrefs.com/v3/serp-overview?keyword=seo+tools&country=us" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+返回带域名指标的前 100 个自然结果。
+
+### Rank Tracker - 获取项目排名
+**注意：** 需要在 Ahrefs 网页界面中预先配置项目。
+
+```bash
+curl -X GET "https://api.ahrefs.com/v3/rank-tracker/project?project_id=12345" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+### Site Audit - 获取项目问题
+**注意：** 需要在 Ahrefs 网页界面中预先配置项目。
+
+```bash
+curl -X GET "https://api.ahrefs.com/v3/site-audit/project?project_id=12345" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN"
+```
+
+### Batch Analysis - 多个域名
+```bash
+curl -X POST "https://api.ahrefs.com/v3/site-explorer/batch/metrics" \
+  -H "Authorization: Bearer $AHREFS_API_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "targets": ["example.com", "competitor1.com", "competitor2.com"],
+    "date": "2026-02-18"
+  }'
+```
+
+在一次请求中返回所有域名的指标。
+
+## 常见工作流程
+
+### 关键词研究工作流程
+1. 获取关键词概览（搜索量、难度、CPC）
+2. 获取相关关键词和问题
+3. 分析排名靠前内容的 SERP
+4. 识别关键词难度和流量潜力
+5. 导出排好优先级的关键词列表
+
+### 竞争分析工作流程
+1. 比较域名指标（DR、流量、关键词）
+2. 分析竞争对手的反向链接画像
+3. 识别内容缺口
+4. 找出竞争对手有排名而你没有的关键词
+5. 发现反向链接机会
+
+### 技术 SEO 审核工作流程
+**需要 Site Audit 项目**
+1. 获取站点健康概览
+2. 按严重程度识别关键问题
+3. 分析内部链接结构
+4. 审查页面性能指标
+5. 生成排好优先级的修复列表
+
+### 内容策略工作流程
+1. 研究目标关键词（Keywords Explorer）
+2. 分析排名靠前的内容（SERP Overview）
+3. 识别与竞争对手相比的内容缺口
+4. 基于流量潜力规划内容
+5. 随时间跟踪排名（Rank Tracker）
+
+### 批量域名分析工作流程
+1. 整理目标域名列表
+2. 发起批量 API 请求（最多 100 个域名）
+3. 跨所有域名比较指标
+4. 识别规律与机会
+5. 导出对比分析
+
+## 最佳实践
+
+1. **速率限制**：遵守 API 速率限制（默认 60 请求/分钟）
+2. **API 单元**：监控用量并优化查询（限制行数、选择列）
+3. **缓存**：为频繁访问的数据缓存响应
+4. **分页**：对大型数据集使用 `limit` 和 `offset` 参数
+5. **批量请求**：分析多个目标时使用批量端点
+6. **错误处理**：检查 401（认证）、429（速率限制）、404（未找到）
+7. **项目要求**：Rank Tracker 和 Site Audit 需要预先配置的项目
+
+## 环境变量
+
+从工作区的 `.env` 文件加载令牌：
+```powershell
+# PowerShell
+$env:AHREFS_API_TOKEN = (Get-Content ~/.openclaw/workspace/.env -Raw | Select-String "AHREFS_API_TOKEN=([^\r\n]+)" | ForEach-Object { $_.Matches.Groups[1].Value })
+```
+
+```bash
+# Bash
+export AHREFS_API_TOKEN=$(grep AHREFS_API_TOKEN ~/.openclaw/workspace/.env | cut -d'=' -f2)
+```
+
+## 响应格式
+
+API 响应因端点而异，但通常返回 JSON：
+
+**统计端点**（backlinks-stats、metrics、domain-rating）：
+```json
+{
+  "metrics": { /* metric fields */ },
+  "domain_rating": { /* rating fields */ }
+}
+```
+
+**列表端点**（top-pages、backlinks 等）：
+```json
+{
+  "pages": [ /* array of results */ ],
+  "backlinks": [ /* array of results */ ]
+}
+```
+
+## 故障排查
+
+### 身份验证错误
+- 确认令牌已正确设置在 `.env` 中
+- 检查令牌是否已过期
+- 确保请求头中为 Bearer 令牌格式
+
+### 速率限制
+- 实现指数退避
+- 在适当时缓存响应
+- 在可用时使用批量端点
+
+### 数据未找到
+- 确认域名/URL 格式
+- 检查该域名是否存在于 Ahrefs 索引中
+- 尝试备用的目标格式（带/不带 www）

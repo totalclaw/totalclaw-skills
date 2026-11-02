@@ -61,3 +61,65 @@ Both endpoints return:
 - Simple single-source queries (use dreamer-data instead)
 - You need fine-grained control over individual agent behavior
 - Latency is critical (orchestration takes 10-60 seconds)
+
+---
+
+## 中文说明
+
+# Dreamer Orchestrate
+
+通过 `https://api.dr.eamer.dev` 运行多代理工作流。
+
+## 身份验证
+
+```bash
+export DREAMER_API_KEY=your_key_here
+```
+
+## 端点
+
+### Dream Swarm —— 并行搜索
+```
+POST https://api.dr.eamer.dev/v1/orchestrate/swarm
+Body:
+{
+  "query": "What are the most effective treatments for Type 2 diabetes?",
+  "sources": ["pubmed", "semantic_scholar", "wikipedia"],
+  "num_agents": 5
+}
+```
+跨数据源同时运行多个代理并综合结果。
+
+### Dream Cascade —— 分层综合
+```
+POST https://api.dr.eamer.dev/v1/orchestrate/cascade
+Body:
+{
+  "task": "Analyze the current state of quantum computing hardware",
+  "num_agents": 8,
+  "provider": "anthropic"
+}
+```
+三层工作流：Belter 代理收集原始数据 → Drummer 代理综合各领域 → Camina 生成执行摘要。
+
+## 响应格式
+
+两个端点都返回：
+```json
+{
+  "result": "Synthesized answer...",
+  "sources": [...],
+  "agent_count": 5,
+  "duration_ms": 12450
+}
+```
+
+## 何时使用
+- 需要多种视角的复杂研究问题
+- 本需多次顺序查询才能完成的跨领域综合
+- 并行能节省时间的长程分析
+
+## 何时不要使用
+- 简单的单源查询（改用 dreamer-data）
+- 你需要对单个代理行为进行细粒度控制
+- 延迟至关重要时（编排需要 10-60 秒）

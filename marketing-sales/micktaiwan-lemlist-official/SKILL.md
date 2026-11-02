@@ -166,3 +166,154 @@ Paginated responses include `pagination: { totalRecords, currentPage, nextPage, 
 - **Variable deletion** — `DELETE /leads/:id/variables` deletes vars, not the lead
 - **Sync vs async export** — `/export` returns CSV directly, `/export/start` + poll for large volumes
 - **Limits** — 100 items/page, 200 webhooks/team, 100 API keys/team
+
+---
+
+## 中文说明
+
+# Lemlist
+
+与 Lemlist API 交互，以管理营销活动（campaigns）、潜在客户（leads）、序列（sequences）、时间表（schedules）、活动（activities）、收件箱（inbox）、网络钩子（webhooks）、退订（unsubscribes）、导出（exports）和数据丰富（enrichment）。
+
+完整的端点参考：`references/api-endpoints.md`
+官方 API 文档：https://developer.lemlist.com/api-reference
+
+## Setup
+
+### 1. Get API key
+
+1. 登录 [Lemlist](https://app.lemlist.com)
+2. 进入 **Settings > Integrations > API Keys**
+3. 创建一个新密钥——请立即复制，它**仅显示一次**
+
+### 2. Configure in OpenClaw
+
+添加到 `~/.openclaw/openclaw.json`：
+
+```json
+{
+  "skills": {
+    "entries": {
+      "lemlist": {
+        "apiKey": "your-lemlist-api-key"
+      }
+    }
+  }
+}
+```
+
+另一种显式格式：
+
+```json
+{
+  "skills": {
+    "entries": {
+      "lemlist": {
+        "env": {
+          "LEMLIST_API_KEY": "your-lemlist-api-key"
+        }
+      }
+    }
+  }
+}
+```
+
+### 3. Verify
+
+运行：`Get my Lemlist team info`
+
+### Docker sandbox
+
+显式转发密钥：
+
+```json
+{
+  "agents": {
+    "defaults": {
+      "sandbox": {
+        "docker": {
+          "env": ["LEMLIST_API_KEY"]
+        }
+      }
+    }
+  }
+}
+```
+
+## Authentication
+
+Base URL：`https://api.lemlist.com/api`
+
+使用**空用户名**的 Basic Auth（密钥前的冒号是必需的）：
+
+```
+Authorization: Basic base64(:LEMLIST_API_KEY)
+```
+
+## Python Helper
+
+对所有 API 调用使用此模式：
+
+```python
+import urllib.request, os, json, base64
+
+API_KEY = os.environ["LEMLIST_API_KEY"]
+AUTH = base64.b64encode(f":{API_KEY}".encode()).decode()
+BASE = "https://api.lemlist.com/api"
+
+def api(path, method="GET", data=None):
+    body = json.dumps(data).encode() if data else None
+    req = urllib.request.Request(f"{BASE}{path}", data=body, method=method)
+    req.add_header("Authorization", f"Basic {AUTH}")
+    req.add_header("User-Agent", "OpenClaw/1.0")
+    if data:
+        req.add_header("Content-Type", "application/json")
+    return json.load(urllib.request.urlopen(req))
+```
+
+## Endpoint Summary
+
+| 领域 | 关键端点 |
+|--------|--------------|
+| **Team** | GET `/team`, `/team/members`, `/team/credits`, `/team/senders` |
+| **Campaigns** | GET/POST `/campaigns`, PATCH `/campaigns/:id`, POST `pause`/`start` |
+| **Sequences** | GET `/campaigns/:id/sequences`, POST/PATCH/DELETE steps |
+| **Leads (campaign)** | GET/POST/PATCH/DELETE `/campaigns/:id/leads/:idOrEmail` |
+| **Leads (global)** | GET `/leads`, POST `pause`/`start`/`interested`/`notinterested` |
+| **Lead variables** | POST/PATCH/DELETE `/leads/:id/variables` |
+| **Activities** | GET `/activities`（过滤：`campaignId`、`type`） |
+| **Schedules** | CRUD `/schedules`, POST `/campaigns/:id/schedules` |
+| **Unsubscribes** | GET `/unsubscribes`, POST/DELETE `/unsubscribes/:value` |
+| **Webhooks** | GET/POST/DELETE `/hooks`（每团队最多 200 个） |
+| **Inbox** | GET `/inbox`, POST `email`/`linkedin`/`whatsapp`/`sms` |
+| **Inbox labels** | CRUD `/inbox/labels`，通过 `/conversations/labels/:contactId` 分配 |
+| **Companies** | GET `/companies`, `/companies/:id/notes` |
+| **Contacts** | GET `/contacts`, `/contacts/:idOrEmail` |
+| **Exports** | GET `/campaigns/:id/export`（同步）, `/export/start`（异步） |
+| **Enrichment** | POST `/leads/:id/enrich`, GET `/enrich/:id`, POST `/enrich`（批量） |
+| **Tasks** | GET/POST/PATCH `/tasks`, POST `/tasks/ignore` |
+| **Lemwarm** | POST `start`/`pause`，通过 `/lemwarm/:mailboxId` 进行 GET/PATCH `settings` |
+
+有关请求/响应的详细信息，请阅读 `references/api-endpoints.md`。
+
+## Pagination
+
+参数：`offset`（默认 0）、`limit`（最大 100）、`page`（从 1 开始，覆盖 offset）。
+
+分页响应包含 `pagination: { totalRecords, currentPage, nextPage, totalPage }`。一些较旧的端点返回普通数组。
+
+## ID Prefixes
+
+`cam_` 营销活动，`lea_` 潜在客户，`skd_` 时间表，`seq_` 序列，`tea_` 团队，`usr_` 用户。
+
+## Gotchas
+
+- **需要 User-Agent** —— 设置 `User-Agent: OpenClaw/1.0`，Python 的默认 UA 会被 Cloudflare 阻止（403）
+- **Basic Auth 格式** —— 空用户名是必需的：`base64(":key")`，而非 `base64("key")`
+- **无法删除营销活动** —— 只能通过 API 暂停
+- **邮箱编码** —— URL 路径参数中 `@` → `%40`
+- **网络钩子自动删除** —— 404/410 响应会静默移除该 webhook
+- **无速率限制** —— 公开 API 不进行限流
+- **变量删除** —— `DELETE /leads/:id/variables` 删除的是变量，而非潜在客户
+- **同步 vs 异步导出** —— `/export` 直接返回 CSV，对于大批量数据使用 `/export/start` + 轮询
+- **限制** —— 每页 100 条，每团队 200 个 webhook，每团队 100 个 API 密钥

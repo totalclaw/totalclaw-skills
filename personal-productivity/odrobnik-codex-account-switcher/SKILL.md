@@ -77,3 +77,72 @@ All accounts:
 ## Setup
 
 See [SETUP.md](SETUP.md) for prerequisites and setup instructions.
+
+---
+
+## 中文说明
+
+# Codex 账户切换器
+
+通过替换身份验证令牌文件，管理多个 OpenAI Codex 身份（例如个人与工作）。
+
+## 用法
+
+### 1. 列出账户
+显示已保存的账户（当前活动账户在右侧标记为 `ACTIVE`）。默认输出为精简格式。
+
+- `--verbose` 包含刷新时长 + 令牌 TTL（调试用）
+- `--json` 以 JSON 格式输出详细信息
+```bash
+./codex-accounts.py list
+```
+
+要包含邮箱/诊断信息：
+```bash
+./codex-accounts.py list --verbose
+```
+
+### 2. 添加账户
+交互式向导，用于捕获登录信息。
+
+- **始终启动一次全新的浏览器登录**（`codex logout && codex login`），以便你明确选择要捕获的身份。
+- 每次登录后会保存一份快照。
+- 在交互式终端中，它会询问你是否要再添加一个。
+- 当以非交互方式调用时（例如通过 Moltbot），它以**单次模式**运行（不出现“再添加一个”的提示）。
+- 为账户命名时，**按 Enter** 接受默认名称（检测到的邮箱本地部分，例如从 `oliver@…` 得到 `oliver`）。
+
+```bash
+./codex-accounts.py add
+```
+
+### 3. 切换账户
+即时替换当前活动登录。
+```bash
+./codex-accounts.py use work
+```
+
+### 4. 自动切换到最佳配额
+检查所有账户，并切换到周配额剩余最多的那个。
+```bash
+./codex-accounts.py auto
+./codex-accounts.py auto --json
+```
+
+输出：
+```
+🔄 Checking quota for 2 account(s)...
+
+  → sylvia... weekly 27% used
+  → oliver... weekly 100% used
+
+✅ Switched to: sylvia
+   Weekly quota: 27% used (73% available)
+
+All accounts:
+   sylvia: 27% weekly ←
+   oliver: 100% weekly
+```
+
+## 设置
+
+前置条件和设置说明见 [SETUP.md](SETUP.md)。

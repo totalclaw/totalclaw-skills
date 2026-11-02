@@ -73,3 +73,76 @@ Lists all installed `ai.toolguard.*` services with their running state.
 - To run a Go project, use the compiled binary path or wrap in a shell script — launchd does not support `go run` directly. Use `go build` first, then point to the binary.
 - Log directory: `~/Library/Logs/toolguard/<service-name>/`
 - Plist location: `~/Library/LaunchAgents/ai.toolguard.<service-name>.plist`
+
+---
+
+## 中文说明
+
+# toolguard-daemon-control
+
+将任意可执行文件作为持久化的 macOS launchd 用户代理（user agent）进行管理。
+
+## 概述
+
+服务被安装为 `~/Library/LaunchAgents/ai.toolguard.<name>.plist`，并作为用户级启动代理运行。它们在失败时会自动重启，并将日志记录到 `~/Library/Logs/toolguard/`。
+
+## 脚本
+
+所有脚本都位于相对于本技能目录的 `scripts/` 中。使用 `bash` 运行它们。
+
+### install.sh — 创建并启动服务
+
+```bash
+bash scripts/install.sh <service-name> <command> [args...] [--workdir <dir>] [--env KEY=VALUE ...]
+```
+
+- `service-name`：短标识符（例如 `toolguard-proxy`）。用于 plist 文件名和日志路径。
+- `command`：可执行文件的绝对路径。
+- `args`：传递给该命令的参数。
+- `--workdir <dir>`：进程的工作目录（默认：`$HOME`）。
+- `--env KEY=VALUE`：环境变量（可重复使用）。
+
+示例：
+```bash
+bash scripts/install.sh toolguard-proxy /usr/local/go/bin/go run ./cmd/server --config toolguard.dev.yaml --workdir ~/Documents/toolguard
+```
+
+### uninstall.sh — 停止并移除服务
+
+```bash
+bash scripts/uninstall.sh <service-name>
+```
+
+卸载该服务并删除 plist 文件。日志会被保留。
+
+### status.sh — 检查服务状态
+
+```bash
+bash scripts/status.sh [service-name]
+```
+
+不带参数时，列出所有 `ai.toolguard.*` 服务。带名称时，显示该服务的详细状态。
+
+### logs.sh — 查看服务日志
+
+```bash
+bash scripts/logs.sh <service-name> [--follow] [--lines <n>]
+```
+
+显示 stdout 和 stderr 日志。默认：最后 50 行。
+
+### list.sh — 列出所有受管服务
+
+```bash
+bash scripts/list.sh
+```
+
+列出所有已安装的 `ai.toolguard.*` 服务及其运行状态。
+
+## 注意事项
+
+- 服务以当前用户身份运行（无需 sudo）。
+- 服务在崩溃时会自动重启（`KeepAlive = true`）。
+- 要运行 Go 项目，请使用编译后的二进制文件路径或将其包装在 shell 脚本中——launchd 不直接支持 `go run`。请先执行 `go build`，然后指向该二进制文件。
+- 日志目录：`~/Library/Logs/toolguard/<service-name>/`
+- Plist 位置：`~/Library/LaunchAgents/ai.toolguard.<service-name>.plist`

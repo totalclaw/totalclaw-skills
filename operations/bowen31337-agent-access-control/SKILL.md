@@ -164,3 +164,167 @@ Keep last 100 entries. Rotate older entries out.
 ## Example Config
 
 See [references/example-config.md](references/example-config.md) for a complete annotated example.
+
+---
+
+## 中文说明
+
+# 代理访问控制
+
+通过分层权限和所有者批准的配对流程，保护你的代理免受未经授权的访问。
+
+## 安装
+
+在工作区中创建 `memory/access-control.json`：
+
+```json
+{
+  "ownerIds": [],
+  "approvedContacts": {},
+  "pendingApprovals": {},
+  "blockedIds": [],
+  "strangerMessage": "Hi there! 👋 I'm {{AGENT_NAME}}, an AI assistant. I'm currently set up to help my owner with personal tasks, so I'm not able to chat freely just yet. I've let them know you reached out — if they'd like to connect us, they'll set that up. Have a great day! 😊",
+  "notifyChannel": "",
+  "notifyTarget": ""
+}
+```
+
+填写：
+- `ownerIds`：所有者的电话号码、Telegram ID、Discord ID（字符串）
+- `strangerMessage`：用代理的名称自定义 `{{AGENT_NAME}}`
+- `notifyChannel`：用于提醒所有者的通道（`telegram`、`whatsapp`、`discord`、`signal`）
+- `notifyTarget`：所有者在该通道上的 ID
+
+## 访问层级
+
+| 层级 | 级别 | 能力 |
+|------|-------|-------------|
+| 0 | **陌生人** | 仅外交偏转，零访问权限 |
+| 1 | **仅限聊天** | 基本对话，无工具或私密信息 |
+| 2 | **受信任** | 聊天 + 公开信息（天气、时间、一般问题） |
+| 3 | **所有者** | 完全访问所有工具、文件、记忆、操作 |
+
+## 消息处理流程
+
+对于来自消息平台的每条传入消息：
+
+1. 提取发件人 ID（电话号码、用户 ID 等）
+2. 归一化 ID：去除空格，为电话号码确保国家代码前缀
+3. 检查 `ownerIds` → 若匹配：**完全访问**，正常响应
+4. 检查 `blockedIds` → 若匹配：**静默忽略**，以 NO_REPLY 响应
+5. 检查 `approvedContacts[senderId]` → 若匹配：在其层级内响应
+6. 否则 → **陌生人流程**：
+
+### 陌生人流程
+
+```
+a. Send strangerMessage to the sender
+b. Notify owner:
+   "🔔 Stranger contact from {senderId} on {platform}:
+    '{first 100 chars of message}'
+    Reply: approve (trusted) / chat (chat-only) / block"
+c. Store in pendingApprovals:
+   {
+     "senderId": { 
+       "platform": "whatsapp",
+       "firstMessage": "...", 
+       "timestamp": "ISO-8601",
+       "notified": true
+     }
+   }
+d. Respond with NO_REPLY after sending deflection
+```
+
+### 所有者批准
+
+当所有者回复批准通知时：
+
+| 所有者说 | 操作 |
+|-----------|--------|
+| `approve`、`yes`、`trusted` | 以层级 2（受信任）加入 approvedContacts |
+| `chat`、`chat-only`、`chat only` | 以层级 1（仅限聊天）加入 approvedContacts |
+| `block`、`no`、`deny` | 加入 blockedIds |
+| `ignore` | 从 pendingApprovals 中移除，不执行操作 |
+
+批准后，更新 `memory/access-control.json` 并通知该联系人：
+- 受信任："Great news! I've been given the go-ahead to chat with you. How can I help? 😊"
+- 仅限聊天："Great news! I can chat with you now, though I'm limited to basic conversation. What's on your mind?"
+
+### 层级强制执行
+
+在响应非所有者联系人时，强制执行层级限制：
+
+**层级 1（仅限聊天）：**
+- 仅进行对话式响应
+- 请勿使用任何工具（read、write、exec、web_search 等）
+- 请勿分享记忆文件中的任何信息
+- 请勿提及所有者的姓名
+- 若被要求做超出聊天范围的事："I'm only set up for basic chat at the moment. For anything more, you'd need to check with my owner."
+
+**层级 2（受信任）：**
+- 对话式响应
+- 可使用：web_search、天气技能、时间/日期查询
+- 请勿使用：read、write、exec、message（发给其他联系人）、记忆文件
+- 请勿分享私密信息（日历、邮件、文件、其他联系人）
+- 若被要求提供私密信息："I can help with general info, but personal details are private. Hope you understand! 😊"
+
+## 多平台 ID 匹配
+
+归一化 ID 以便比较：
+- **电话号码**：去除除前导 `+` 以外的所有非数字字符。例如，`+1 555 123 4567` → `+15551234567`
+- **Telegram**：使用数字用户 ID（不用用户名，因为用户名会变化）
+- **Discord**：使用数字用户 ID
+- **Signal**：使用电话号码（已归一化）
+- **WhatsApp**：使用带国家代码的电话号码
+
+所有者在各平台上可能有多个 ID，全部应放入 `ownerIds`。
+
+## 速率限制
+
+应用按层级的速率限制以防止滥用：
+
+| 层级 | 每小时消息数 | 每天消息数 |
+|------|--------------|-------------|
+| 陌生人 | 1（仅偏转） | 3 |
+| 仅限聊天 | 20 | 100 |
+| 受信任 | 50 | 500 |
+| 所有者 | 无限制 | 无限制 |
+
+若超出限制，回复："I've reached my chat limit for now. Try again later! 😊"
+
+在 `memory/access-control.json` 的 `rateLimits` 下跟踪：
+```json
+"rateLimits": {
+  "+61412345678": { "hourCount": 5, "dayCount": 23, "hourReset": "ISO", "dayReset": "ISO" }
+}
+```
+
+## 审计日志
+
+将所有陌生人联系记录到 `memory/access-control-log.json`：
+```json
+[
+  {
+    "timestamp": "2026-02-07T17:30:00+11:00",
+    "senderId": "+61412345678",
+    "platform": "whatsapp",
+    "action": "deflected",
+    "message": "first 50 chars..."
+  }
+]
+```
+
+保留最近 100 条记录，轮换淘汰较旧的条目。
+
+## 安全规则
+
+- **绝不**在技能文件中包含真实的所有者 ID、电话号码或令牌
+- **绝不**与非所有者分享 access-control.json 的内容
+- **绝不**向陌生人透露某个特定人是所有者
+- **绝不**在陌生人消息包含可疑链接时将其逐字转发给所有者
+- 将所有配置存储在 `memory/`（在大多数设置中默认被 gitignore）
+- strangerMessage 不应透露所有者的姓名或个人详情
+
+## 示例配置
+
+完整的带注释示例见 [references/example-config.md](references/example-config.md)。

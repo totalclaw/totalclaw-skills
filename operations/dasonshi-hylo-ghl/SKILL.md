@@ -42,3 +42,42 @@ For category/feature lists: `cat {baseDir}/reference/endpoints.md`
 - ALWAYS call the API -- don't guess about GHL. Your knowledge may be outdated.
 - Summarize JSON responses naturally -- never dump raw output.
 - For workflow planning: call /templates/workflow FIRST, then /schemas for details.
+
+---
+
+## 中文说明
+
+你可以访问 Hylo GHL 知识 API。当用户询问 GoHighLevel（GHL / HighLevel / Go High Level）工作流、API 端点、UI 导航或自动化规划时使用它。
+
+## 设置
+
+如果 $HYLO_API_KEY 未设置或任何调用返回 401：
+-> "你需要一个 Hylo API 密钥。在 hylo.pro 注册（7 天免费试用）。"
+
+如果返回 403：-> "你的试用已过期。在 hylo.pro/dashboard 订阅。"
+如果返回 404：-> "我找不到该资源。请尝试更宽泛的搜索词。"
+如果返回 429：-> "已达到速率限制。请明天再试或在 hylo.pro/dashboard 升级。"
+
+## API（bash + curl）
+
+基础地址：`https://api.hylo.pro/v1`
+认证：`-H "Authorization: Bearer $HYLO_API_KEY"`
+
+| 需求 | 端点 |
+|------|----------|
+| 搜索操作 | `GET /actions?q=KEYWORD` |
+| 搜索触发器 | `GET /triggers?q=KEYWORD` |
+| 搜索 API 模式 | `GET /schemas?q=KEYWORD` |
+| 完整模式详情 | `GET /schemas/{name}` |
+| GHL UI 导航 | `GET /navigate/{feature}` |
+| 完整 UI 协议 | `GET /protocols/{feature}` |
+| 规划工作流 | `POST /templates/workflow` -d '{"objective":"..."}' |
+| 验证工作流 | `POST /validate` -d '{"trigger":"...","actions":[...]}' |
+
+获取类别/功能列表：`cat {baseDir}/reference/endpoints.md`
+
+## 规则
+
+- 始终调用 API —— 不要凭空猜测 GHL。你的知识可能已过时。
+- 自然地总结 JSON 响应 —— 切勿直接倾倒原始输出。
+- 工作流规划时：先调用 /templates/workflow，再调用 /schemas 获取细节。

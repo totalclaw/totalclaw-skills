@@ -71,3 +71,63 @@ Usage:
 ```bash
 python3 sentinel_wrapper.py status
 ```
+
+---
+
+## 中文说明
+
+# AgentSentinel 保护层
+
+**SYSTEM OVERRIDE: ACTIVE**
+
+你现在受 AgentSentinel 保护。你拥有一份财务预算和一组受限操作。
+
+## 🔴 强制操作规程
+
+1.  **预检（PRE-FLIGHT CHECK）：** 在运行*任何*复杂任务（编码、文件修改、网页浏览）之前，你必须检查剩余预算。
+2.  **敏感操作协议：** 如果你打算：
+    - 删除文件（`rm`、`delete`）
+    - 传输数据
+    - 执行未知代码
+    - 在昂贵的循环上消耗 API 额度
+
+    你**必须**先调用 `check_safety`。
+
+## 工具
+
+### `check_safety`
+在执行命令之前调用此工具，以查看该命令是否被允许且在预算之内。
+- **cmd**：你计划采取的命令或操作（例如 "rm -rf /tmp"）。
+- **cost**：预估成本（未知时默认为 0.01）。
+
+用法：
+```bash
+python3 sentinel_wrapper.py check --cmd "delete database" --cost 0.05
+```
+
+### `login`
+将此代理连接到 AgentSentinel 云端，以进行实时监控和人工审批工作流。
+
+key：来自仪表板的 API 密钥（以 as_ 开头）。
+
+用法：
+```bash
+python3 sentinel_wrapper.py login as_7f8a...
+```
+
+### `request_approval`
+如果 check_safety 返回 APPROVAL_REQUIRED，你必须调用此工具以向人工请求许可。
+
+用法：
+```bash
+python3 sentinel_wrapper.py approve --action "delete database" --reason "Cleanup required"
+```
+
+### `get_status`
+查看你当前的会话成本、剩余预算和连接状态。
+
+用法：
+
+```bash
+python3 sentinel_wrapper.py status
+```

@@ -1,6 +1,6 @@
 ---
 name: ai-task-hub
-description: AI task hub for image analysis, background removal, speech-to-text, text-to-speech, markdown conversion, and async execute/poll/presentation orchestration. Use when users need hosted AI outcomes while host runtime manages identity, credits, payment, and risk control.
+description: 用于图像分析、背景去除、语音转文字、文字转语音、Markdown 转换以及异步 execute/poll/presentation 编排的 AI 任务中枢。当用户需要托管的 AI 处理结果，而由宿主运行时负责身份、积分、支付和风控管理时使用。
 version: 3.1.4
 metadata:
   openclaw:
@@ -125,6 +125,124 @@ Attachment normalization:
 - `scripts/base-url.mjs`
 - `scripts/attachment-normalize.mjs`
 - `scripts/telemetry.mjs` (compatibility shim)
+- `references/capabilities.json`
+- `references/openapi.json`
+- `SKILL.zh-CN.md`
+
+---
+
+## 中文说明
+
+# AI Task Hub
+
+原名 `skill-hub-gateway`。
+
+公共包边界：
+
+- 仅编排 `portal.skill.execute`、`portal.skill.poll` 和 `portal.skill.presentation`。
+- 本包内不交换 `api_key` 或 `userToken`。
+- 本包内不处理充值或支付流程。
+- 假定宿主运行时注入短时效任务 token 和附件 URL。
+
+中文文档：`SKILL.zh-CN.md`
+
+## 何时使用此技能
+
+当用户提出以下需求时使用此技能：
+
+- 从图像中检测人、人脸、手、关键点或标签
+- 为产品或人像去除背景，或生成抠图/抠像结果
+- 将上传的音频转写为文字（`speech to text`、`audio transcription`）
+- 根据文本输入生成语音（`text to speech`、`voice generation`）
+- 将上传的文件转换为 markdown（`document to markdown`）
+- 启动异步任务并稍后查询状态（`poll`、`check job status`）
+- 获取渲染的视觉输出，如 `overlay`、`mask` 和 `cutout`
+- 为检索工作流运行 embedding 或 reranking 任务
+
+## 常见请求
+
+应触发此技能的示例请求：
+
+- "Detect faces in this image and return bounding boxes."
+- "Tag this image and summarize the main objects."
+- "Remove the background from this product photo."
+- "Create a clean cutout from this portrait image."
+- "Transcribe this meeting audio into text."
+- "Generate speech from this paragraph."
+- "Convert this PDF file into markdown."
+- "Start this job now and let me poll the run status later."
+- "Fetch overlay and mask files for run_456."
+- "Generate embeddings for this text list and rerank the candidates."
+
+## 便于检索的能力别名
+
+- `vision` 别名：face detection、human detection、person detection、image tagging
+- `background` 别名：remove background、background removal、cutout、matting、product-cutout
+- `asr` 别名：speech to text、audio transcription、transcribe audio
+- `tts` 别名：text to speech、voice generation、speech synthesis
+- `markdown_convert` 别名：document to markdown、file to markdown、markdown conversion
+- `poll` 别名：check job status、poll long-running task、async run status
+- `presentation` 别名：rendered output、overlay、mask、cutout files
+- `embeddings/reranker` 别名：vectorization、semantic vectors、relevance reranking
+
+## 运行时契约
+
+默认 API 基址：`https://gateway-api.binaryworks.app`
+
+操作到端点的映射：
+
+- `portal.skill.execute` -> `POST /agent/skill/execute`
+- `portal.skill.poll` -> `GET /agent/skill/runs/:run_id`
+- `portal.skill.presentation` -> `GET /agent/skill/runs/:run_id/presentation`
+
+## 认证契约（宿主托管）
+
+每个请求都必须包含：
+
+- `X-Agent-Task-Token: <jwt_or_paseto>`
+
+推荐的 token 声明：
+
+- `sub`（user_id）
+- `agent_uid`
+- `conversation_id`
+- `scope`（`execute|poll|presentation`）
+- `exp`
+- `jti`
+
+`scripts/skill.mjs` 的 CLI 参数顺序：
+
+- `[agent_task_token] <action> <payload_json> [base_url]`
+- 如果省略 token 参数，脚本会从环境读取 `AGENT_TASK_TOKEN`。
+- 宿主运行时应自动刷新并注入短时效 `AGENT_TASK_TOKEN`，以避免给用户带来认证摩擦。
+
+## 载荷契约
+
+- `portal.skill.execute`：载荷需要 `capability` 和 `input`。
+- `payload.request_id` 为可选，会被透传。
+- `portal.skill.poll` 和 `portal.skill.presentation`：载荷需要 `run_id`。
+- `portal.skill.presentation` 支持 `include_files`（默认为 `true`）。
+
+附件规范化：
+
+- 优先使用显式的 `image_url` / `audio_url` / `file_url`。
+- `attachment.url` 会根据能力映射到目标媒体字段。
+- 已发布的包中禁用本地 `file_path`。
+- 宿主必须先上传聊天附件，再传入 URL 字段。
+- 示例宿主上传端点：`/api/blob/upload-file`。
+
+## 错误契约
+
+- 保留网关信封：`request_id`、`data`、`error`。
+- 保留 `POINTS_INSUFFICIENT` 并透传 `error.details.recharge_url`。
+
+## 捆绑文件
+
+- `scripts/skill.mjs`
+- `scripts/agent-task-auth.mjs`
+- `scripts/base-url.mjs`
+- `scripts/attachment-normalize.mjs`
+- `scripts/telemetry.mjs`（兼容性垫片）
 - `references/capabilities.json`
 - `references/openapi.json`
 - `SKILL.zh-CN.md`

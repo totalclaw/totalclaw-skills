@@ -61,3 +61,50 @@ uv run python scripts/vault.py mcp --transport stdio
 ## Environment
 
 Requires Python 3.13 and `uv`.
+
+---
+
+## 中文说明
+
+# ResearchVault 🦞
+
+用于智能体研究的自主状态管理器。
+
+## 核心功能
+
+- **The Vault**：用于 `artifacts`、`findings` 和 `links` 的本地 SQLite 持久化。
+- **发散式推理**：创建 `branches` 和 `hypotheses` 以探索并行的研究路径。
+- **综合引擎**：使用本地 embeddings 进行自动化的关联发现。
+- **主动验证**：通过 `verification_missions` 实现自我纠错的智能体。
+- **MCP 服务器**：原生支持跨智能体协作。
+- **看门狗模式（Watchdog Mode）**：对 URL 和查询进行持续的后台监控。
+
+## 工作流
+
+### 1. 项目初始化
+```bash
+uv run python scripts/vault.py init --id "metal-v1" --name "Suomi Metal" --objective "Rising underground bands"
+```
+
+### 2. 多源摄取
+```bash
+uv run python scripts/vault.py scuttle "https://reddit.com/r/metal" --id "metal-v1"
+```
+
+### 3. 综合与验证
+```bash
+# Link related findings
+uv run python scripts/vault.py synthesize --id "metal-v1"
+
+# Plan verification for low-confidence data
+uv run python scripts/vault.py verify plan --id "metal-v1"
+```
+
+### 4. MCP 服务器
+```bash
+uv run python scripts/vault.py mcp --transport stdio
+```
+
+## 环境
+
+需要 Python 3.13 和 `uv`。

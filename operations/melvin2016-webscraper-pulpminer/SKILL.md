@@ -141,3 +141,143 @@ Then use the standard `/external/<apiId>` endpoints for data fetching.
 
 - Website: https://pulpminer.com
 - API Dashboard: https://pulpminer.com/api
+
+---
+
+## 中文说明
+
+# PulpMiner —— AI 网页抓取与 JSON API
+
+PulpMiner 使用 AI 将任何网页转换为结构化 JSON。你提供一个 URL 和可选的 JSON 模板，PulpMiner 会抓取页面、将其通过 LLM 处理，并返回干净的结构化数据。
+
+## 认证
+
+所有 API 调用都需要 `apikey` 请求头：
+
+```
+apikey: <PULPMINER_API_KEY>
+```
+
+从 https://pulpminer.com/api 获取你的 API key——如果没有，点击 "Regenerate Key"。
+
+## 核心工作流
+
+PulpMiner 分两个阶段工作：
+
+1. **创建已保存的 API** —— 在 https://pulpminer.com/api 的 PulpMiner 仪表板中配置 URL、抓取器、LLM 和可选的 JSON 模板
+2. **调用已保存的 API** —— 使用外部端点和你的 API key 来获取结构化 JSON
+
+## 调用已保存的 API
+
+### 静态 API（固定 URL）
+
+```bash
+curl -X GET "https://api.pulpminer.com/external/<apiId>" \
+  -H "apikey: <PULPMINER_API_KEY>"
+```
+
+返回从配置网页中提取的 JSON。
+
+### 动态 API（带变量的 URL）
+
+对于保存了模板 URL（如 `https://example.com/search?q={{query}}&page={{page}}`）的 API：
+
+```bash
+curl -X POST "https://api.pulpminer.com/external/<apiId>" \
+  -H "apikey: <PULPMINER_API_KEY>" \
+  -H "Content-Type: application/json" \
+  -d '{"query": "javascript frameworks", "page": "1"}'
+```
+
+已保存 URL 中的 `{{variable}}` 占位符会被你提供的值替换。
+
+## 响应格式
+
+成功的响应返回：
+
+```json
+{
+  "data": { ... },
+  "errors": null
+}
+```
+
+错误的响应返回：
+
+```json
+{
+  "data": null,
+  "errors": "Error message describing what went wrong"
+}
+```
+
+## 缓存
+
+- 默认情况下，API 响应缓存 **24 小时**
+- 如果缓存超过 15 分钟，PulpMiner 会在后台刷新的同时先返回缓存版本
+- 可在仪表板设置中按 API 禁用缓存
+
+## 配置选项（在仪表板中设置）
+
+在 https://pulpminer.com/api 创建已保存的 API 时，你可以配置：
+
+| 选项 | 说明 |
+|--------|-------------|
+| **URL** | 要抓取的网页 |
+| **JSON Template** | 供 LLM 遵循的可选 JSON 结构（如 `{"name": "", "price": ""}`） |
+| **Render JS** | 为 SPA 和重 JS 页面启用（使用无头浏览器） |
+| **CSS Selector** | 只提取页面的特定部分（如 `.product-list`、`#main-content`） |
+| **Extra Instructions** | 给 AI 的额外指引（如 "Only extract items with prices above $50"） |
+| **Dynamic URL** | 在 URL 中启用 `{{variable}}` 语法的模板变量 |
+| **Cache** | 开/关响应缓存 |
+
+## 与 Zapier 集成
+
+用于 Zapier 工作流中的异步抓取：
+
+```bash
+# Static API
+curl -X POST "https://api.pulpminer.com/external/zapier/get/<apiId>" \
+  -H "apikey: <PULPMINER_API_KEY>" \
+  -d '{"callbackURL": "https://hooks.zapier.com/..."}'
+
+# Dynamic API
+curl -X POST "https://api.pulpminer.com/external/zapier/post/<apiId>" \
+  -H "apikey: <PULPMINER_API_KEY>" \
+  -d '{"callbackURL": "https://hooks.zapier.com/...", "query": "value"}'
+```
+
+立即返回 `201`。完成后将抓取的数据发送到回调 URL。
+
+## 与 n8n 集成
+
+验证认证：
+
+```bash
+curl -X GET "https://api.pulpminer.com/external/n8n/auth" \
+  -H "apikey: <PULPMINER_API_KEY>"
+```
+
+然后使用标准的 `/external/<apiId>` 端点获取数据。
+
+## 额度
+
+- 每次 API 调用消耗 **0.25–0.4 额度**，具体取决于端点
+- JavaScript 渲染额外增加 **0.1 额度**
+- 新用户获得 **5 个免费额度**
+- 在 https://pulpminer.com/credits 购买更多
+
+## 提示
+
+- 使用 **CSS 选择器**缩小抓取内容范围并提高准确性
+- 提供 **JSON 模板**以获得一致、可预测的输出结构
+- 仅在需要时启用 **JS 渲染** —— 静态页面抓取更快、消耗更少额度
+- 使用 **额外指令**引导 AI（如 "Return dates in ISO 8601 format"）
+- 对于监控类用例，保持 **启用缓存**以减少额度消耗
+- 先用 **playground** 验证 URL 是否可抓取，再保存 API 配置
+- 动态 API 非常适合搜索页、分页内容和带参数的 URL
+
+## 链接
+
+- Website: https://pulpminer.com
+- API Dashboard: https://pulpminer.com/api

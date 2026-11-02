@@ -54,3 +54,64 @@ The script prints a formatted report with:
 - If the script fails (e.g., MiniMax rate limit), report the actual error
 - The council runs all 5 advisors in parallel (~10-15 seconds total)
 - Boss Man trusts the council for real decisions — never give him fake analysis
+
+---
+
+## 中文说明
+
+# Skill: advisory-council
+
+## 关键规则 —— 严禁捏造
+**你必须使用 shell/exec 工具真实执行该 Python 命令。** 读取真实的输出。绝不生成虚假的顾问分析、虚假的综合结论或模拟的委员会回复。如果脚本执行失败，请将实际错误报告给 Boss Man。
+
+## 目的
+运行 Advisory Council（顾问委员会）—— 一种多视角市场分析，会生成 5 位 AI 顾问（The Skeptic、The Macro Bull、The Risk Manager、The Technical Analyst、The Contrarian），由 MiniMax M2.5 驱动，然后将他们的观点综合为一份可执行的报告。成本：每次运行约 $0.006。
+
+## 何时使用
+- Boss Man 问 "what does the council think?" 或 "run the advisory council"
+- 任何需要多视角市场分析的请求
+- "Should I buy/sell X?" —— 运行委员会以获得平衡的观点
+- 早盘流程或收盘分析请求
+- Boss Man 要求将分析聚焦于某个特定币种
+
+## 运行完整顾问委员会（所有资产）
+获取 BTC、ETH、XRP、SUI 的实时价格，并运行全部 5 位顾问 + 综合分析。
+```bash
+cd ~/clawd && python3 advisory_council.py
+```
+
+## 聚焦于特定币种运行
+运行完整委员会，但将分析聚焦于单一资产。
+```bash
+cd ~/clawd && python3 advisory_council.py SUI
+```
+```bash
+cd ~/clawd && python3 advisory_council.py BTC
+```
+
+## 委员会返回什么
+脚本会打印一份格式化报告，包含：
+1. 每位顾问的 3-5 条要点分析（带有 emoji 标识）
+2. 一个 SYNTHESIS（综合）部分，包含：
+   - CONSENSUS —— 大多数顾问达成一致的内容
+   - DISSENT —— 值得注意的分歧
+   - VERDICT —— 看涨/看跌/中性，并附带置信度
+   - ACTIONS —— 2-3 条带有价格水平的具体行动项
+
+## 5 位顾问
+| 顾问 | Emoji | 倾向 | 关注点 |
+|---------|-------|------|-------|
+| The Skeptic | 🔴 | 看跌 | 风险、估值过高、炒作识别 |
+| The Macro Bull | 🟢 | 看涨 | 机构资金流、采用度、周期 |
+| The Risk Manager | 🟡 | 中性 | 仓位管理、相关性、止损 |
+| The Technical Analyst | 📊 | 数据 | RSI、斐波那契、形态、价格水平 |
+| The Contrarian | 🔄 | 反共识 | 拥挤交易、情绪极端 |
+
+## 规则
+- **真实执行该 Python 命令** —— 使用你的 shell/exec 工具。绝不模拟委员会输出。
+- 脚本会自动获取实时价格 —— 无需事先单独获取价格
+- 输出已按 Telegram markdown 格式排版 —— 你可以直接发送给 Boss Man
+- 如果 Boss Man 问 "what does the council think about SUI?"，使用聚焦参数：`python3 advisory_council.py SUI`
+- 如果脚本执行失败（例如 MiniMax 触发速率限制），请报告实际错误
+- 委员会会并行运行全部 5 位顾问（总共约 10-15 秒）
+- Boss Man 信赖委员会来做真实决策 —— 绝不要给他虚假分析

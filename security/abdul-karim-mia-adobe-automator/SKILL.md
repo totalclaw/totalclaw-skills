@@ -1,6 +1,6 @@
 ---
 name: adobe-automator
-description: 通过 ExtendScript 桥实现通用 Adob​​e 应用程序自动化。支持 Photoshop、Illustrator、InDesign、Premiere Pro 和 After Effects。
+description: 通过 ExtendScript 桥实现通用 Adob​​​​e 应用程序自动化。支持 Photoshop、Illustrator、InDesign、Premiere Pro 和 After Effects。
 metadata:
   {
     "openclaw":

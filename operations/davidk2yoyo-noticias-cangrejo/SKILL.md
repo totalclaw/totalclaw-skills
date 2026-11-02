@@ -53,3 +53,56 @@ Optional parameters:
 export GNEWS_API_KEY="your_api_key_here"
 python3 scripts/fetch_news.py "global markets" --lang en --max-articles 20 --output ./markets.md
 ```
+
+---
+
+## 中文说明
+
+# NoticiasCangrejo
+
+使用 GNews API 为任意主题生成 Markdown 新闻摘要。
+
+## 何时使用
+
+当用户请求关于任意主题的最新新闻（例如政治、科学、初创公司、健康、金融、体育或本地事件），并希望得到简洁、可链接的摘要时，使用此技能。
+
+## 环境要求
+
+执行前设置以下环境变量：
+
+- `GNEWS_API_KEY`
+
+## 工作流程
+
+1. 从用户处接收一个主题。
+2. 验证 `GNEWS_API_KEY` 是否存在。
+3. 使用主题 + 语言查询 GNews Search API，最多获取 20 篇文章。
+4. 基于主题词与文章标题和描述的重叠度计算相关性。
+5. 保留排名前 15 的文章。
+6. 打印 Markdown 输出，包含：
+   - 日期（`YYYY/MM/DD`）
+   - 西班牙语问候语
+   - 主题行
+   - 带编号的文章标题 + URL 列表
+7. 可选地使用 `--output` 将输出保存到文件。
+
+## 执行
+
+规范的 OpenClaw 执行方式在 `_meta.json` 的 `run` 下定义：
+
+```bash
+python3 scripts/fetch_news.py "<topic>"
+```
+
+可选参数：
+
+- `--lang`（默认：`en`）
+- `--max-articles`（默认：`20`）
+- `--output` 将 Markdown 写入文件
+
+## 使用示例
+
+```bash
+export GNEWS_API_KEY="your_api_key_here"
+python3 scripts/fetch_news.py "global markets" --lang en --max-articles 20 --output ./markets.md
+```

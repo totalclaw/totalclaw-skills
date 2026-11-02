@@ -20,3 +20,30 @@ Autonomous local System Reliability Agent for OpenClaw.
 ## 🚀 Installation
 1. `pip install psutil`
 2. Ensure `docker` and `pm2` are installed and in your PATH.
+
+---
+
+## 中文说明
+
+# Skill: Nexus-Safe (V1.3.0)
+
+为 OpenClaw 提供的自主本地系统可靠性代理。
+
+## 🛡️ 隐私与安全策略
+- **运行时隐私**：严格 100% 本地。任何指标、日志或系统数据都不会离开你的服务器。脚本不执行任何出站网络调用。
+- **设置提示**：**仅在初始设置期间**需要互联网连接，以通过 `pip` 安装 `psutil` 依赖。
+- **默认安全**：恢复操作在明确启用之前处于锁定状态。
+
+## 📋 功能
+- **/nexus-safe status**：实时系统健康状况（CPU、RAM、磁盘、负载）。
+- **/nexus-safe logs <service>**：诊断日志检索（Docker/PM2）。
+- **/nexus-safe recover <service>**：受策略控制的服务重启。
+
+## ⚙️ 逻辑与强制执行
+- **需要允许列表**：重启仅对 `NEXUS_SAFE_ALLOWED_DOCKER/PM2` 中的服务有效。
+- **日志优先策略**：如果在最近 5 分钟内未审查日志，工具将阻止恢复。
+- **速率限制**：滑动窗口保护（每小时最多 3 次重启）。
+
+## 🚀 安装
+1. `pip install psutil`
+2. 确保 `docker` 和 `pm2` 已安装并在你的 PATH 中。

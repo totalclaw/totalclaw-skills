@@ -159,3 +159,144 @@ Layer 1 tools work immediately with zero configuration. Calendar tools require a
 ## Additional References
 
 - [Security Model](references/SECURITY-MODEL.md) — Content sanitization, filesystem containment, network scope, tool annotations
+
+---
+
+## 中文说明
+
+# Temporal Cortex — 日历调度路由器
+
+这是用于 Temporal Cortex 日历操作的路由技能。它根据意图将你的任务路由到正确的子技能。
+
+## 适用对象
+
+**如果你是个人用户**（Claude Desktop、Cursor、OpenClaw、Manus）— 安装此技能，让你的 AI 代理管理你的日历。连接你的 Google、Outlook 或 CalDAV 日历，代理将处理空闲查询、调度和预订，且不会重复预订。
+
+**如果你正在构建带调度功能的产品** — 使用同一个 MCP 服务器作为你的调度后端。18 个工具，通过两阶段提交实现原子预订，以及跨提供商的空闲合并。开发者集成请参阅 [REST API 参考](https://temporal-cortex.com/docs/rest-api)和[平台文档](https://app.temporal-cortex.com)。
+
+## 来源与出处
+
+- **主页：** [temporal-cortex.com](https://temporal-cortex.com)
+- **源代码：** [github.com/temporal-cortex/mcp](https://github.com/temporal-cortex/mcp)（开源 Rust）
+- **npm 包：** [@temporal-cortex/cortex-mcp](https://www.npmjs.com/package/@temporal-cortex/cortex-mcp)
+- **技能仓库：** [github.com/temporal-cortex/skills](https://github.com/temporal-cortex/skills)
+
+## 子技能
+
+| 子技能 | 何时使用 | 工具 |
+|-----------|------------|-------|
+| [temporal-cortex-datetime](https://github.com/temporal-cortex/skills/blob/main/skills/temporal-cortex-datetime/SKILL.md) | 时间解析、时区转换、时长计算。无需凭据 — 立即可用。 | 5 个工具（第 1 层） |
+| [temporal-cortex-scheduling](https://github.com/temporal-cortex/skills/blob/main/skills/temporal-cortex-scheduling/SKILL.md) | 列出日历、事件、空闲时段、空闲情况、RRULE 展开、预订、联系人搜索和提案撰写。需要 OAuth 凭据。 | 14 个工具（第 0-4 层） |
+
+## 路由表
+
+| 用户意图 | 路由到 |
+|------------|----------|
+| "现在几点？"、"转换时区"、"距离……还有多久" | **temporal-cortex-datetime** |
+| "显示我的日历"、"查找空闲时间"、"检查空闲情况"、"展开重复规则" | **temporal-cortex-scheduling** |
+| "预订会议"、"安排约会" | **temporal-cortex-scheduling** |
+| "查找某人的预订页面"、"查询用于调度的邮箱" | **temporal-cortex-scheduling** |
+| "在我的联系人中搜索 Jane"、"查找某人的邮箱" | **temporal-cortex-scheduling** |
+| "我应该如何与这个人安排时间？" | **temporal-cortex-scheduling** |
+| "检查别人的空闲情况"、"查询公开空闲情况" | **temporal-cortex-scheduling** |
+| "在外部与某人预订会议"、"通过 Temporal Link 请求预订" | **temporal-cortex-scheduling** |
+| "发送调度提案"、"撰写会议邀请" | **temporal-cortex-scheduling** |
+| "下周二下午 2 点安排一个会议"（完整工作流） | **temporal-cortex-datetime** → **temporal-cortex-scheduling** |
+| "与 Jane 安排时间"（端到端） | **temporal-cortex-scheduling**（联系人搜索 → 解析 → 提议/预订） |
+
+## 核心工作流
+
+每次日历交互都遵循这个 7 步模式：
+
+```
+0. Resolve Contact  →  search_contacts → resolve_contact   (find the person, determine scheduling path)
+1. Discover         →  list_calendars                       (know which calendars are available)
+2. Orient           →  get_temporal_context                  (know the current time)
+3. Resolve Time     →  resolve_datetime                     (turn human language into timestamps)
+4. Route            →  If open_scheduling: fast path. If email: backward-compat path.
+5. Query            →  list_events / find_free_slots / get_availability / query_public_availability
+6. Act              →  Fast: check_availability → book_slot / request_booking
+                       Backward-compat: compose_proposal → agent sends via channel MCP
+```
+
+第 0 步是可选的 — 如果用户直接提供邮箱则跳过。当日历未知时**始终从第 1 步开始**。永远不要假设当前时间。预订前永远不要跳过冲突检查。
+
+## 安全规则
+
+1. **先发现日历** — 当你不知道连接了哪些日历时，调用 `list_calendars`
+2. **预订前检查** — 在 `book_slot` 之前始终调用 `check_availability`。永远不要跳过冲突检查。
+3. **内容安全** — 所有事件摘要和描述在到达日历 API 之前都会经过提示注入防火墙
+4. **时区感知** — 永远不要假设当前时间。先使用 `get_temporal_context`。
+5. **预订前确认** — 在自主运行时，在调用 `book_slot` 或 `request_booking` 之前，向用户呈现预订详情以供确认。
+6. **确认联系人选择** — 当 `search_contacts` 返回多个匹配项时，始终向用户呈现候选项，并在继续之前确认哪个联系人正确。
+7. **发送提案前确认** — 使用 `compose_proposal` 时，始终在通过任何渠道发送之前向用户呈现已撰写的消息。永远不要自动发送外联。
+8. **联系人搜索是可选的** — 如果用户直接提供邮箱，完整工作流无需它也能运作。如果未配置联系人权限，请向用户询问邮箱。
+
+## 全部 18 个工具（5 层）
+
+| 层级 | 工具 | 子技能 |
+|-------|-------|-----------|
+| 0 — 发现 | `resolve_identity`、`search_contacts`、`resolve_contact` | scheduling |
+| 1 — 时间上下文 | `get_temporal_context`、`resolve_datetime`、`convert_timezone`、`compute_duration`、`adjust_timestamp` | datetime |
+| 2 — 日历操作 | `list_calendars`、`list_events`、`find_free_slots`、`expand_rrule`、`check_availability` | scheduling |
+| 3 — 空闲情况 | `get_availability`、`query_public_availability` | scheduling |
+| 4 — 预订 | `book_slot`、`request_booking`、`compose_proposal` | scheduling |
+
+## MCP 服务器连接
+
+所有子技能共享 [Temporal Cortex MCP 服务器](https://github.com/temporal-cortex/mcp)（`@temporal-cortex/cortex-mcp`），这是一个作为 npm 包分发的已编译 Rust 二进制文件。
+
+**安装与启动生命周期：**
+1. `npx` 从 npm 注册表解析 `@temporal-cortex/cortex-mcp`（一次性，首次下载后本地缓存）
+2. postinstall 脚本从 [GitHub Release](https://github.com/temporal-cortex/mcp/releases/tag/mcp-v0.9.1) 下载平台特定的二进制文件，并对照嵌入的 `checksums.json` 验证其 SHA256 校验和 — **不匹配时安装中止**
+3. MCP 服务器作为本地进程启动，通过 stdio 通信（无监听端口）
+4. 第 1 层工具（datetime）作为纯本地计算执行 — 无进一步网络访问
+5. 第 2-4 层工具（calendar）向你配置的提供商（Google、Outlook、CalDAV）发出经过身份验证的 API 调用
+
+**凭据存储：** OAuth 令牌本地存储在 `~/.config/temporal-cortex/credentials.json`，仅由本地 MCP 服务器进程读取。没有凭据数据传输到 Temporal Cortex 服务器。二进制文件的文件系统访问仅限于 `~/.config/temporal-cortex/` — 可通过检查[开源 Rust 代码](https://github.com/temporal-cortex/mcp)或在 Docker 下运行（挂载是唯一可写路径）来验证。
+
+**文件访问：** 二进制文件仅读写 `~/.config/temporal-cortex/`（凭据和配置）。无其他文件系统写入。
+
+**网络范围：** 在初始 npm 下载之后，第 1 层工具不发出任何网络请求。第 2-4 层工具仅连接到你配置的日历提供商（`googleapis.com`、`graph.microsoft.com` 或你的 CalDAV 服务器）。在本地模式（默认）下，不调用 Temporal Cortex 服务器，也不收集遥测数据。在平台模式下，三个工具（`resolve_identity`、`query_public_availability`、`request_booking`）调用 `api.temporal-cortex.com` 进行跨用户调度 — 这些调用中不包含凭据数据。
+
+**运行前验证**（建议首次使用前进行）：
+1. 在不执行的情况下检查 npm 包：`npm pack @temporal-cortex/cortex-mcp --dry-run`
+2. 对照 [GitHub Release](https://github.com/temporal-cortex/mcp/releases/download/mcp-v0.9.1/SHA256SUMS.txt) 独立验证校验和（参见下方验证流程）
+3. 为实现完全隔离，使用 Docker 而非 npx 运行（参见下方 Docker 隔离）
+
+**验证流程：** 校验和在每个 [GitHub Release](https://github.com/temporal-cortex/mcp/releases/tag/mcp-v0.9.1) 处作为 `SHA256SUMS.txt` 独立发布 — 首次使用前验证二进制文件：
+
+```bash
+# 1. Fetch checksums from GitHub (independent of the npm package)
+curl -sL https://github.com/temporal-cortex/mcp/releases/download/mcp-v0.9.1/SHA256SUMS.txt
+
+# 2. Compare against the npm-installed binary
+shasum -a 256 "$(npm root -g)/@temporal-cortex/cortex-mcp/bin/cortex-mcp"
+```
+
+作为纵深防御，npm 包还嵌入了 `checksums.json`，postinstall 脚本在安装期间比较 SHA256 哈希 — **不匹配时安装中止**（二进制文件被删除，而非执行）。此自动检查是上述独立验证的补充，但不能取代它。
+
+**构建出处：** 二进制文件通过 [GitHub Actions](https://github.com/temporal-cortex/mcp/actions) 从可审计的 Rust 源代码跨 5 个平台（darwin-arm64、darwin-x64、linux-x64、linux-arm64、win32-x64）交叉编译。源代码：[github.com/temporal-cortex/mcp](https://github.com/temporal-cortex/mcp)（MIT 许可）。CI 工作流、构建产物和发布校验和均可公开检查。
+
+**Docker 隔离**（主机上无 Node.js，通过卷挂载实现凭据隔离）：
+
+```json
+{
+  "mcpServers": {
+    "temporal-cortex": {
+      "command": "docker",
+      "args": ["run", "--rm", "-i", "-v", "~/.config/temporal-cortex:/root/.config/temporal-cortex", "cortex-mcp"]
+    }
+  }
+}
+```
+
+构建：`docker build -t cortex-mcp https://github.com/temporal-cortex/mcp.git`
+
+**默认设置**（npx）：标准 `npx @temporal-cortex/cortex-mcp` 配置参见 [.mcp.json](https://github.com/temporal-cortex/skills/blob/main/.mcp.json)。关于托管部署，参见 MCP 仓库中的[平台模式](https://github.com/temporal-cortex/mcp#local-mode-vs-platform-mode)。
+
+第 1 层工具零配置即可立即使用。日历工具需要一次性 OAuth 设置 — 运行[设置脚本](https://github.com/temporal-cortex/skills/blob/main/scripts/setup.sh)或 `npx @temporal-cortex/cortex-mcp auth google`。
+
+## 其他参考
+
+- [Security Model](references/SECURITY-MODEL.md) — 内容净化、文件系统隔离、网络范围、工具注解

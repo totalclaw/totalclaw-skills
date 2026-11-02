@@ -120,3 +120,120 @@ Esta skill no debe hacer en v1:
 - Automatizacion de reserva o compra
 - Alertas push, notificaciones o tracking de cambios
 - Uso de endpoints distintos de `/api/v1/promos`
+
+---
+
+## 中文说明
+
+# 阿根廷旅行促销
+
+查询旅行促销（机票、酒店和套餐），并允许在本地对其进行筛选和排序。
+
+## API 概览
+
+- **Base URL**：`https://anduin.ferminrp.com`
+- **认证**：无需
+- **响应格式**：JSON
+- **主端点**：`/api/v1/promos`
+- **OpenAPI**：`https://anduin.ferminrp.com/docs/openapi.json`
+- **上游来源**：`data.source`
+- **相关时间戳**：
+  - `data.lastUpdated`（促销更新时间）
+  - `timestamp`（服务响应时间）
+- **`/api/v1/promos` 的已记录查询参数**：无
+- **注意**：测试过的查询参数（`category`、`destinationCountry`、`limit`、`q`）不会在源端过滤；请用 `jq` 在本地过滤（已在端点当前响应上验证）。
+
+## 端点
+
+- `GET /api/v1/promos`
+
+使用示例：
+
+```bash
+curl -s "https://anduin.ferminrp.com/api/v1/promos" | jq '.'
+curl -s "https://anduin.ferminrp.com/api/v1/promos" | jq '.data.promos[0:5]'
+curl -s "https://anduin.ferminrp.com/api/v1/promos" | jq '.data.promos | map(select(.category == "vuelos"))'
+curl -s "https://anduin.ferminrp.com/api/v1/promos" | jq '.data.promos | map(select(.category == "autos"))'
+curl -s "https://anduin.ferminrp.com/api/v1/promos" | jq '.data.promos | map(select(.destinationCountry == "brazil"))'
+curl -s "https://anduin.ferminrp.com/api/v1/promos" | jq '.data.promos | sort_by(.date) | reverse | .[0:10]'
+curl -s "https://anduin.ferminrp.com/api/v1/promos" | jq '.data.promos | sort_by(-.score) | .[0:10]'
+```
+
+## 关键字段
+
+- 顶层：
+  - `success` (bool)
+  - `timestamp` (ISO datetime)
+- `data`：
+  - `lastUpdated` (ISO datetime)
+  - `source`（来源 URL）
+  - `totalPromos` (int)
+  - `promos`（数组）
+- `promos[]`：
+  - `id`、`date`、`title`、`permalink`、`thumbnailUrl`
+  - `destinationCountry`（可能为 `null`）
+  - `category`
+  - `score`（用于排名的数值，如果 AI 分类失败可能不会出现）
+- 今日观察到的动态值（示例，非封闭列表）：
+  - `category`：`vuelos`、`hoteles`、`autos`、`paquetes`、`asistencia`、`otros`
+  - `destinationCountry`：`brazil`、`united_states`、`spain`、`dominican_republic`、`aruba`、`mexico`、`japan`、`portugal`、`europe`、`null`
+- 附加语义：
+  - `permalink` 基于请求的主机动态构建为 `/links/viajes/:id`
+
+## 工作流
+
+1. 检测用户意图：
+   - 通用列表
+   - 按类别或国家筛选
+   - 按 score 排名
+   - 最新促销
+2. 用 `curl -s` 查询唯一端点。
+3. 校验 `success == true` 以及 `data.promos` 是否存在。
+4. 用 `jq` 在本地应用筛选和排序：
+   - 按 `category`
+   - 按 `destinationCountry`
+   - 适用时按 `title` 或 `id` 中的文本
+   - 按 `date` 或 `score`
+5. 首先以快照响应：
+   - 总数量（`totalPromos`）
+   - `lastUpdated`
+   - 按 score 或相关性排列的前 3 个促销
+6. 然后显示简短表格（前 5/10 个）：
+   - `date | category | destinationCountry | score | title`
+7. 仅为所展示的促销包含 `permalink`。
+8. 保持响应具有信息性，不提供财务建议，也不保证可用性。
+
+## 错误处理
+
+- **HTTP 不成功**：
+  - 报告 HTTP 代码和所查询的端点。
+- **404（`No promos data available`）**：
+  - 告知此刻没有缓存的促销数据。
+- **`success: false`**：
+  - 如果存在则显示错误负载。
+- **意外 JSON**：
+  - 显示有用的最小化原始数据并阐明不一致。
+- **网络或超时**：
+  - 最多重试 2 次，带短暂等待。
+- **`promos` 为空**：
+  - 告知"目前没有可用的促销"。
+
+## 呈现结果
+
+- 默认格式：
+  - 执行摘要 + 简短表格
+- 优先考虑：
+  - 时效性（`date`）
+  - 相关性（`score`）
+  - 目的地与类别的清晰度
+- 阐明时间戳（`lastUpdated` 和/或 `timestamp`）以及外部来源（`data.source`）。
+- 不发出购买建议；仅告知可用的促销。
+
+## 范围之外
+
+本技能在 v1 中不应做：
+
+- 直接抓取外部网站
+- 自动化预订或购买
+- 推送警报、通知或变更追踪
+- 使用 `/api/v1/promos` 以外的端点

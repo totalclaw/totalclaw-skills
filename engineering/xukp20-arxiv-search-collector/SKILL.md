@@ -241,3 +241,244 @@ Pipeline position:
 3. Step 3 (batch reporting): `arxiv-batch-reporter`
 
 This skill produces the initial paper-set structure and metadata that Stage B and Stage C depend on.
+
+---
+
+## 中文说明
+
+# ArXiv 检索收集器
+
+当你希望由模型主导查询规划和相关性过滤时，使用本技能。
+
+## 核心原则
+
+脚本只是工具。推理与决策由模型完成：
+
+1. 将原始主题扩展为多个聚焦的查询。
+2. 每个查询运行一次抓取命令。
+3. 阅读每个查询的结果列表，并决定保留哪些索引。
+4. 合并保留的条目，并用一个脚本去重。
+
+## 步骤 1：初始化运行
+
+```bash
+python3 scripts/init_collection_run.py \
+  --output-root /path/to/data \
+  --topic "LLM applications in Lean 4 formalization" \
+  --keywords "Lean 4,LLM,formalization" \
+  --categories "cs.AI,cs.LO" \
+  --target-range 5-10 \
+  --lookback 30d \
+  --language English
+```
+
+这会创建一个运行目录，包含 `task_meta.json`、`task_meta.md`、`query_results/` 和 `query_selection/`。
+
+## 语言参数
+
+- 每次收集运行都必须手动设置 `--language`。
+- 在所有收集器脚本中使用相同的语言值以保持一致性。
+- 如果 `--language` 为非英语（例如 `Chinese`），生成的 markdown 文件会以该语言写入：
+  - `task_meta.md`
+  - `query_results/<label>.md`
+  - `<arxiv_id>/metadata.md`
+  - `papers_index.md`
+
+## 查询编写要求
+
+在运行逐查询抓取之前遵循以下规则：
+
+1. 根据最终目标范围确定查询数量。
+- 对于小/中等目标（`2-5`、`5-10`）优先使用 `3` 个查询。
+- 对于较大目标（`10-50` 或以上）优先使用 `4` 个查询。
+- 避免写过多低质量的查询。
+
+2. 将目标预算分配到每个查询，然后过采样。
+- 设 `target_max` 为目标范围的上界。
+- 计算 `target_per_query = ceil(target_max / query_count)`。
+- 每个查询以 `max_results = target_per_query * 2` 抓取（当召回更重要时用 `* 3`）。
+- 示例：目标 `5-10`，查询数量 `3` -> `target_per_query=4` -> 每个查询抓取 `8-12`。
+
+3. 保留一个原始主题的查询，然后添加规范化/同义词扩展。
+- 查询 1 保留原始主题措辞。
+- 其余查询使用规范化术语和相近同义词。
+- 优先使用与 arXiv 索引行为相匹配的简洁名词短语。
+
+4. 在同一语义组内（同义词）使用 `OR`，跨组之间使用 `AND`。
+- 同组同义词应使用 `OR` 连接以提高召回。
+  - 示例组 A（模型术语）：`LLM OR "large language model" OR AI`。
+  - 示例组 B（Lean 术语）：`"Lean 4" OR Lean OR "formal language"`。
+- 不同语义组应使用 `AND` 连接以保持相关性。
+  - 示例：`(LLM-group) AND (Lean-group)`。
+- 推荐模式：
+  - `(<domain terms with OR>) AND (<method/model terms with OR>) [AND <optional constraint terms>]`
+
+### 查询示例（可直接用于 arXiv API）
+
+主题 A：`LLM applications in Lean 4 formalization`
+- `all:"LLM applications in Lean 4 formalization"`
+- `(all:"Lean 4" OR all:"Lean" OR all:"formal language") AND (all:"LLM" OR all:"large language model" OR all:"AI")`
+- `(all:"Lean" OR all:"formalization") AND (all:"LLM" OR all:"large language model") AND all:"theorem proving"`
+- `(all:"Lean" OR all:"proof assistant") AND (all:"AI" OR all:"LLM")`
+
+主题 B：`agentic tool use for code generation`
+- `all:"agentic tool use code generation"`
+- `(all:"agentic" OR all:"autonomous agent") AND (all:"LLM" OR all:"large language model")`
+- `(all:"tool use" OR all:"function calling") AND (all:"coding assistant" OR all:"code generation")`
+
+主题 C：`multimodal reasoning with retrieval`
+- `all:"multimodal reasoning retrieval"`
+- `(all:"multimodal" OR all:"vision language") AND (all:"retrieval" OR all:"RAG")`
+- `(all:"multimodal model" OR all:"vision language model") AND (all:"reasoning" OR all:"tool use")`
+
+## 步骤 2：每次抓取一个查询
+
+模型手动定义查询，例如：
+
+- `all:"Lean 4"`
+- `all:"LLM formalization"`
+- `all:"AI formal verification"`
+
+推荐的批处理模式（安全默认值，串行执行）：
+
+```bash
+python3 scripts/fetch_queries_batch.py \
+  --run-dir /path/to/run-dir \
+  --plan-json /path/to/query_plan.json
+```
+
+在批处理模式下，脚本会自动应用：
+
+- 串行 API 调用
+- `--min-interval-sec 5`
+- `--retry-max 4`
+- `--retry-base-sec 5`
+- `--retry-max-sec 120`
+- `--retry-jitter-sec 1`
+- 用于限流的按运行速率状态文件（`<run_dir>/.runtime/arxiv_api_state.json`）
+- 根据 `target_range` 和查询数量自动计算 `max_results`（默认过采样 `x2`，上限 `60`）
+- 来自 `task_meta.json` 的默认语言/类别
+
+最小的 `query_plan.json` 只需要 `label` 和 `query`。
+参见 `references/query-plan-format.md`。
+通常你无需手动设置抓取控制参数。
+
+如果你需要逐个手动抓取，运行每个查询：
+
+```bash
+python3 scripts/fetch_query_metadata.py \
+  --run-dir /path/to/run-dir \
+  --label lean4 \
+  --query 'all:"Lean 4"' \
+  --max-results 30 \
+  --min-interval-sec 5 \
+  --retry-max 4 \
+  --language English
+```
+
+输出文件：
+
+- `query_results/<label>.json`（带索引的完整元数据列表）
+- `query_results/<label>.md`（人类可读预览）
+
+日期范围通过 `submittedDate:[... TO ...]` 直接应用在 arXiv API 的 `search_query` 中。
+不会执行第二次本地日期过滤。
+
+`fetch_query_metadata.py` 中的速率限制控制：
+
+- `--min-interval-sec`（默认 `5.0`）
+- `--retry-max`（默认 `4`）
+- `--retry-base-sec`（默认 `5.0`）
+- `--retry-max-sec`（默认 `120.0`）
+- `--retry-jitter-sec`（默认 `1.0`）
+- `--rate-state-path`（可选覆盖；默认为 `<run_dir>/.runtime/arxiv_api_state.json`）
+- `--force` 绕过缓存并重新抓取
+
+## 步骤 3：模型过滤相关性
+
+对于每个查询列表，模型阅读带索引的结果并决定保留哪些。
+
+合并时使用按索引和/或 arXiv ID 的保留规范。
+若要在后续迭代中显式丢弃某个弱查询，将该 label 在 `selection-json` 中设置为空的保留列表。
+
+## 步骤 4：合并与去重
+
+```bash
+python3 scripts/merge_selected_papers.py \
+  --run-dir /path/to/run-dir \
+  --keep lean4:0,2,4 \
+  --keep llm-formalization:1,3 \
+  --language English
+```
+
+或使用 `selection-json`：
+
+```json
+{
+  "lean4-round1": [0, 2, 4],
+  "lean4-round2": [],
+  "formalization-round2": [1, 3, 5]
+}
+```
+
+空列表表示该查询 label 被有意丢弃（`keep 0`）。
+
+这会写出最终输出：
+
+- `<arxiv_id>/metadata.json`
+- `<arxiv_id>/metadata.md`
+- `papers_index.json`
+- `papers_index.md`
+
+## 步骤 5：迭代重试循环（增量）
+
+如果在步骤 4 之后相关性较弱或最终数量不足，则进行迭代：
+
+1. 检查 `papers_index.md` 和每篇论文的元数据质量。
+2. 调整查询计划（通常通过添加额外的同义词 `OR` 项来扩大范围，保留跨组的 `AND` 约束）。
+3. 用新的 label 抓取额外的查询结果。
+4. 以增量模式重新运行合并：
+
+```bash
+python3 scripts/merge_selected_papers.py \
+  --run-dir /path/to/run-dir \
+  --incremental \
+  --selection-json /path/to/updated_selection.json \
+  --language English
+```
+
+增量行为：
+
+- 之前的 label 选择从 `query_selection/selected_by_query.json` 加载。
+- 在新的 `selection-json` 中提供的 label 会覆盖这些 label 之前的选择。
+- 可以添加新的 label。
+- 可以通过设置 `[]` 丢弃旧的 label。
+
+何时停止重试：
+
+- 相关性可接受，或
+- 额外扩大范围的查询主要带来低相关性的论文。
+
+如果相关论文确实稀少，最终低于原始最低目标范围也是合理的。
+
+## 注意事项
+
+- 通过控制查询数量和 `--max-results` 保持 API 并发量保守。
+- 保持每个查询的抓取串行（阶段 A 中无并行 API 调用）。
+- 对于相同的查询/日期/请求设置，默认复用缓存；仅在必要时使用 `--force`。
+- 优先使用默认的运行本地速率状态，使同一运行中的所有步骤共享一个冷却/限流状态。
+- 如果 arXiv API 返回 `429 Too Many Requests`，稍后重试并/或增大 `--min-interval-sec`。
+- 优先使用明确、范围窄的查询，并让模型积极过滤。
+- 使用 `references/io-contract.md` 获取精确的文件和模式。
+
+## 相关技能
+
+本技能是 `arxiv-summarizer-orchestrator` 的子技能。
+
+流水线位置：
+
+1. 步骤 1（收集）：`arxiv-search-collector`（本技能）
+2. 步骤 2（逐篇处理）：`arxiv-paper-processor`
+3. 步骤 3（批量报告）：`arxiv-batch-reporter`
+
+本技能生成阶段 B 和阶段 C 所依赖的初始论文集结构和元数据。

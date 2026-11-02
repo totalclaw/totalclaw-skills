@@ -21,3 +21,25 @@ Print the archive path and size.
 ## Notes
 - The backup script already applies safe exclusions (caches/logs).
 - Do not delete older archives.
+
+---
+
+## 中文说明
+
+# 完整备份（本地归档）
+
+## 概述
+运行本地完整备份脚本，并将归档文件存储在 `/root/.openclaw/backups` 中。
+
+## 快速开始
+运行随附的封装脚本：
+```bash
+bash /root/.openclaw/workspace/skills/fullbackup/scripts/full-backup.sh
+```
+
+## 输出
+打印归档文件的路径和大小。
+
+## 注意事项
+- 备份脚本已应用安全排除规则（缓存/日志）。
+- 请勿删除旧的归档文件。

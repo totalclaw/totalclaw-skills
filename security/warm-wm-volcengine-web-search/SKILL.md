@@ -1,7 +1,7 @@
 ---
 name: volcengine-web-search
 description: |
-  使用volcengine web_search.py​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。
+  使用volcengine web_search.py​​​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。
 license: Complete terms in LICENSE.txt
 ---
 

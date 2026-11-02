@@ -68,3 +68,71 @@ node browser.js \
   --content-signal "ai-input=yes, search=yes, ai-train=no" \
   --markdown-tokens "1820"
 ```
+
+---
+
+## 中文说明
+
+# Markdown Browser 技能
+
+本技能是一个编排层，而非替代性的获取器。它始终将官方 `web_fetch` 作为获取的唯一可信来源。
+
+## MECE 架构
+
+1. 获取层（官方、独占）
+- 使用 OpenClaw `web_fetch` 检索页面。
+- 在正常运行中，不要在本技能内部调用直接的 HTTP 获取。
+
+2. 策略层（本技能）
+- 解析 `Content-Signal` 并计算 `policy_action`。
+- 当前操作聚焦于 `ai-input` 语义：`allow_input`、`block_input`、`needs_review`。
+
+3. 隐私层（本技能）
+- 在输出的 URL 字段中编辑（脱敏）path/fragment/query 值。
+- 保持 URL 形态便于调试，同时不泄露敏感值。
+
+4. 规范化层（本技能）
+- 如果 `contentType=text/markdown`，则保持内容原样。
+- 如果 `contentType=text/html`，则使用 `turndown` 进行转换作为回退增强。
+- 对于其他内容类型，按文本直接透传。
+
+## 执行顺序
+
+1. 调用官方 `web_fetch`。
+2. 将结果 JSON 传入本包装器。
+3. 如有可用，可选地传入 `Content-Signal` 和 `x-markdown-tokens` 头部值。
+4. 将返回的规范化对象用于下游代理逻辑。
+
+## 包装器工具
+
+`process_web_fetch_result({ web_fetch_result, content_signal_header, markdown_tokens_header })`
+
+输入：
+- `web_fetch_result`（必填）：OpenClaw `web_fetch` 返回的 JSON 载荷。
+- `content_signal_header`（可选）：原始 `Content-Signal` 头部字符串。
+- `markdown_tokens_header`（可选）：原始 `x-markdown-tokens` 头部值。
+
+输出：
+- `content`
+- `format`（`markdown` | `html-fallback` | `text`）
+- `token_estimate`（`number | null`）
+- `content_signal`
+- `policy_action`
+- `source_url`（已脱敏）
+- `status_code`
+- `fallback_used`
+
+## CLI 用法
+
+```bash
+# Install runtime dependency once inside the skill directory
+npm install --omit=dev
+
+# 1) Obtain a web_fetch payload first (from OpenClaw runtime)
+# 2) Save it as /tmp/web_fetch.json
+# 3) Run wrapper post-processing
+node browser.js \
+  --input /tmp/web_fetch.json \
+  --content-signal "ai-input=yes, search=yes, ai-train=no" \
+  --markdown-tokens "1820"
+```

@@ -74,3 +74,69 @@ node scripts/verk-cli.mjs tasks update task-abc123 --status Done
 # Add a comment
 node scripts/verk-cli.mjs tasks comment task-abc123 --text "Completed the review, looks good"
 ```
+
+---
+
+## 中文说明
+
+# Verk 任务管理
+
+你可以使用 `verk-cli.mjs` CLI 工具在 Verk 中管理任务、项目和自动化流程。
+
+## 可用命令
+
+### 任务
+
+- **列出任务**：`node scripts/verk-cli.mjs tasks list [--status STATUS] [--priority PRIORITY] [--search QUERY]`
+- **获取任务**：`node scripts/verk-cli.mjs tasks get <taskId>`
+- **创建任务**：`node scripts/verk-cli.mjs tasks create --title "Title" [--description "Desc"] [--status STATUS] [--priority PRIORITY] [--assigned userId1,userId2]`
+- **更新任务**：`node scripts/verk-cli.mjs tasks update <taskId> [--title "New Title"] [--status STATUS] [--priority PRIORITY] [--assigned userId1,userId2]`
+- **删除任务**：`node scripts/verk-cli.mjs tasks delete <taskId>`
+- **评论任务**：`node scripts/verk-cli.mjs tasks comment <taskId> --text "Comment text"`
+
+### 项目
+
+- **列出项目**：`node scripts/verk-cli.mjs projects list`
+
+### 流程（自动化工作流）
+
+- **列出流程**：`node scripts/verk-cli.mjs flows list`
+
+## 有效取值
+
+- **Status**：`Backlog`、`Todo`、`In-Progress`、`Review`、`Done`
+- **Priority**：`Urgent`、`High`、`Medium`、`Low`、`None`
+
+## 何时使用每个命令
+
+- 当被要求查看存在哪些任务时，使用 `tasks list`。添加 `--status` 或 `--priority` 来筛选，或用 `--search` 查找特定任务。
+- 当被问及某个特定任务时，使用 `tasks get <taskId>`。
+- 当被要求创建任务时，使用 `tasks create`，至少带 `--title`。
+- 当被要求更新、变更或修改任务时，使用 `tasks update <taskId>` 并带上要更改的字段。
+- 当被要求将任务标记为完成时，使用 `tasks update <taskId> --status Done`。
+- 当被要求分配任务时，使用 `tasks update <taskId> --assigned userId`。
+- 当被要求删除或移除任务时，使用 `tasks delete <taskId>`。
+- 当被要求对任务发表评论或添加备注时，使用 `tasks comment <taskId> --text "..."`。
+- 当被问及项目时，使用 `projects list`。
+- 当被问及自动化工作流时，使用 `flows list`。
+- 要查看任务上的评论，使用 `tasks get <taskId>` —— 评论已包含在任务响应中。
+
+## 输出格式
+
+所有命令返回 JSON。解析输出以为用户提取相关信息。列出任务时，总结关键字段（标题、状态、优先级、负责人），而不是直接倾倒原始 JSON。
+
+## 示例
+
+```bash
+# List all high-priority tasks
+node scripts/verk-cli.mjs tasks list --priority High
+
+# Create a task and assign it
+node scripts/verk-cli.mjs tasks create --title "Review Q2 roadmap" --priority High --status Todo
+
+# Mark a task as done
+node scripts/verk-cli.mjs tasks update task-abc123 --status Done
+
+# Add a comment
+node scripts/verk-cli.mjs tasks comment task-abc123 --text "Completed the review, looks good"
+```

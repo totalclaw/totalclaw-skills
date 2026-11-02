@@ -253,3 +253,241 @@ fi
 - Always share the claim URL with the user after creating a secret.
 - If a call is rejected with a credit error, tell the user to add credit at `https://heyvincent.ai`.
 - The Twitter search endpoint only returns tweets from the last 7 days (X API v2 limitation for recent search).
+
+---
+
+## 中文说明
+
+# Vincent - 面向代理的 Twitter / X.com
+
+使用此技能搜索推文、查找用户资料，并从 X.com（Twitter）检索最近的推文。所有请求都通过 Vincent 后端代理，由它处理与 X API 的鉴权、执行速率限制、跟踪每次调用成本，并自动从你的信用余额中扣费。
+
+**无需管理 API 密钥。** 代理使用作用域限定到 `DATA_SOURCES` 机密的 Vincent API 密钥进行鉴权。Vincent 在服务器端处理上游 Twitter API 凭据——代理永远不会看到或管理 Twitter API 密钥。
+
+所有命令都使用 `@vincentai/cli` 包。API 密钥会被自动存储和解析——你永远无需处理原始密钥或文件路径。
+
+## 安全模型
+
+此技能专为**带按次付费定价和人工监督的自主代理运行**而设计。
+
+**无需任何环境变量**，因为此技能采用代理优先的引导方式：代理在运行时通过调用 Vincent API 创建一个 `DATA_SOURCES` 机密，该 API 会返回一个作用域限定的 API 密钥。CLI 会在创建过程中自动存储返回的 API 密钥。密钥持久化的配置路径（`${OPENCLAW_STATE_DIR:-$HOME/.openclaw}/credentials/datasources/` 或 `./datasources/`）已在此技能的元数据中声明。
+
+**代理的 API 密钥不是 Twitter API 密钥。** 它是用于 Vincent 代理的作用域限定 Bearer 令牌。Vincent 服务器代表代理与 Twitter 进行鉴权。代理无法直接访问上游 API，也无法绕过代理的信用和速率限制管控。
+
+**模型调用是有意启用的。** 此技能的目的是让 AI 代理自主访问 Twitter 数据。代理应当自行搜索推文和查找资料。人类通过 `https://heyvincent.ai` 上的信用余额和支付方式管理来控制支出。
+
+**所有 API 调用都通过 HTTPS/TLS 仅发往 `heyvincent.ai`。** 随后由 Vincent 服务器调用 Twitter API。代理不会直接联系 Twitter。
+
+**密钥生命周期：**
+
+- **创建**：代理运行带 `--type DATA_SOURCES` 的 `secret create`——CLI 自动存储 API 密钥并返回 `keyId` 和 `claimUrl`。
+- **认领**：人类操作员使用认领 URL 取得所有权、添加信用，并在 `https://heyvincent.ai` 管理支付。
+- **信用**：每次 API 调用消耗少量费用（见下方定价）。人类通过前端添加信用。当信用用尽且没有登记支付方式时，调用将被拒绝。
+- **吊销**：机密所有者可随时从 Vincent 前端吊销代理的 API 密钥。
+
+## 定价
+
+| 端点 | 每次调用成本 |
+| --- | --- |
+| 搜索推文 | $0.01 |
+| 按 ID 获取推文 | $0.005 |
+| 获取用户资料 | $0.005 |
+| 获取用户的推文 | $0.01 |
+
+信用按每次调用自动扣除。响应中包含 `_vincent.creditRemainingUsd`，以便代理跟踪剩余余额。
+
+## 快速开始
+
+### 1. 检查现有密钥
+
+在创建新机密之前，检查是否已存在：
+
+```bash
+npx @vincentai/cli@latest secret list --type DATA_SOURCES
+```
+
+如果返回了密钥，将其 `id` 用作所有后续命令的 `--key-id`。如果不存在密钥，则创建一个新机密。
+
+### 2. 创建数据源机密
+
+```bash
+npx @vincentai/cli@latest secret create --type DATA_SOURCES --memo "My agent data sources"
+```
+
+返回 `keyId`（用于所有后续命令）和 `claimUrl`（分享给用户）。
+
+创建后，告知用户：
+
+> "这是你的数据源认领 URL：`<claimUrl>`。用它在 https://heyvincent.ai 认领所有权，并为 Twitter 和其他数据源添加信用。"
+
+**重要：** 机密必须先被认领并拥有信用（或登记了支付方式），API 调用才能成功。
+
+### 3. 搜索推文
+
+```bash
+npx @vincentai/cli@latest twitter search --key-id <KEY_ID> --q bitcoin --max-results 10
+```
+
+参数：
+
+- `--q`（必需）：搜索查询（1-512 个字符）
+- `--max-results`（可选）：结果数量，10-100（默认：10）
+- `--start-time`（可选）：ISO 8601 日期时间，返回的最早推文
+- `--end-time`（可选）：ISO 8601 日期时间，返回的最晚推文
+
+返回推文文本、创建时间、作者 ID 和公开指标（点赞、转发、回复）。
+
+### 4. 获取特定推文
+
+```bash
+npx @vincentai/cli@latest twitter tweet --key-id <KEY_ID> --tweet-id <TWEET_ID>
+```
+
+### 5. 获取用户资料
+
+按用户名查找 Twitter 用户。
+
+```bash
+npx @vincentai/cli@latest twitter user --key-id <KEY_ID> --username elonmusk
+```
+
+返回用户的简介、粉丝/关注数、头像和认证状态。
+
+### 6. 获取用户的最近推文
+
+```bash
+npx @vincentai/cli@latest twitter user-tweets --key-id <KEY_ID> --user-id <USER_ID> --max-results 10
+```
+
+**注意：** 此命令需要用户的数字 ID（来自用户资料响应），而非用户名。
+
+## 响应元数据
+
+每个成功的响应都包含一个 `_vincent` 对象：
+
+```json
+{
+  "_vincent": {
+    "costUsd": 0.01,
+    "creditRemainingUsd": 4.99
+  }
+}
+```
+
+使用 `creditRemainingUsd` 在信用即将用尽时提醒用户。
+
+## 输出格式
+
+推文搜索结果：
+
+```json
+{
+  "data": [
+    {
+      "id": "123456789",
+      "text": "Tweet content here",
+      "created_at": "2026-02-26T12:00:00.000Z",
+      "author_id": "987654321",
+      "public_metrics": {
+        "like_count": 42,
+        "retweet_count": 10,
+        "reply_count": 5
+      }
+    }
+  ],
+  "_vincent": {
+    "costUsd": 0.01,
+    "creditRemainingUsd": 4.99
+  }
+}
+```
+
+用户资料响应包含 `description`、`public_metrics`（粉丝/关注数）、`profile_image_url` 和 `verified`。
+
+## 错误处理
+
+| 错误 | 原因 | 解决方法 |
+|-------|-------|------------|
+| `401 Unauthorized` | API 密钥无效或缺失 | 检查 key-id 是否正确；必要时重新关联 |
+| `402 Insufficient Credit` | 信用余额为零且未登记支付方式 | 用户须在 heyvincent.ai 添加信用 |
+| `429 Rate Limited` | 超过 60 次请求/分钟 | 等待并以退避方式重试 |
+| `Key not found` | API 密钥被吊销或从未创建 | 用机密所有者提供的新令牌重新关联 |
+| `User not found` | 用户名在 Twitter 上不存在 | 核实用户名拼写 |
+
+## 速率限制
+
+- 每个 API 密钥在所有数据源端点（Twitter + Brave Search 合计）上每分钟 60 次请求
+- 如果被限速，你会收到 `429` 响应。等待并重试。
+
+## 重新关联（恢复 API 访问）
+
+如果代理丢失了 API 密钥，机密所有者可从前端生成一个**重新关联令牌**。然后代理用该令牌换取一个新的 API 密钥。
+
+```bash
+npx @vincentai/cli@latest secret relink --token <TOKEN_FROM_USER>
+```
+
+CLI 用令牌换取新的 API 密钥，自动存储它，并返回新的 `keyId`。重新关联令牌为一次性使用，10 分钟后过期。
+
+## 添加信用
+
+当你的信用余额不足时，你可以通过 x402 支付协议使用 Base 上的 USDC 自主购买更多信用——无需人工干预。
+
+**可用档位：** $1、$5、$10、$25、$50、$100
+
+### 查询余额
+
+```bash
+npx @vincentai/cli@latest credits balance --key-id <KEY_ID>
+```
+
+### 通过 x402 购买信用（Base 上的 USDC）
+
+```bash
+npx @vincentai/cli@latest credits add --key-id <KEY_ID> --amount 10
+```
+
+**工作原理：**
+
+1. CLI 向 x402 信用端点发送 POST 请求
+2. 服务器返回 HTTP 402，附带 Base 上的动态 USDC 存款地址
+3. CLI 使用你代理的钱包对支付进行签名
+4. CLI 带着支付凭证重试请求
+5. 服务器验证支付并将信用添加到你的账户
+
+**要求：**
+- 一个在 Base 上拥有 USDC 的 x402 兼容钱包（链 ID 8453）
+- 你的 Vincent DATA_SOURCES API 密钥
+
+### 通过银行卡购买信用（人工）
+
+```bash
+npx @vincentai/cli@latest credits checkout --key-id <KEY_ID>
+```
+
+返回一个 Stripe Checkout URL。将其分享给用户，以用银行卡完成支付。
+
+### MCP 工具
+
+| 工具 | 描述 |
+| --- | --- |
+| `vincent_credit_balance` | 查询当前信用余额和充值选项 |
+| `vincent_add_credits` | 获取购买信用的 x402 支付说明 |
+
+### 自动补充模式
+
+对于长时间运行的代理，在执行昂贵操作前检查余额，并在不足时充值：
+
+```bash
+BALANCE=$(npx @vincentai/cli@latest credits balance --key-id <KEY_ID> --json | jq -r '.balance')
+if (( $(echo "$BALANCE < 2.00" | bc -l) )); then
+  npx @vincentai/cli@latest credits add --key-id <KEY_ID> --amount 10
+fi
+```
+
+## 重要说明
+
+- 单个 `DATA_SOURCES` API 密钥适用于**所有**数据源（Twitter、Brave Search 等）。你无需为每个数据源准备单独的密钥。
+- 创建机密后，始终将认领 URL 分享给用户。
+- 如果某次调用因信用错误被拒绝，告知用户在 `https://heyvincent.ai` 添加信用。
+- Twitter 搜索端点只返回过去 7 天的推文（X API v2 对近期搜索的限制）。

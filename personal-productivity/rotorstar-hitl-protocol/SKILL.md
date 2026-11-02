@@ -440,3 +440,429 @@ For the complete implementation matrix, see [README RFC Alignment](README.md#rfc
 - [Agent Implementation Checklist](agents/checklist.md) — detailed agent guide with pseudocode
 - [Interactive Playground](playground/)
 - [SDK Design Guide](docs/sdk-guide.md) — build a community SDK
+
+---
+
+## 中文说明
+
+# HITL Protocol
+
+AI 代理越来越多地代表用户访问网站和服务：搜索、预订、申请、购买。但有些决策太重要，不能完全交给代理 —— 代理可能产生幻觉、误解信息，或在关键时刻做出错误判断：取消错误的保险单、预订一趟前往错误城市且不可退款的行程、把钱汇到错误的账户。HITL Protocol（"Human in the Loop"，人在回路中）是一项开放标准，确保人类对这些时刻保持掌控。用户停留在自己喜爱的即时通讯工具中 —— Telegram、WhatsApp、Slack —— 直接在那里点击决策按钮，或跟随链接打开一个界面友好的网页：卡片、表单、按钮。没有大段文字，没有代理盲目决策。当你遇到 HITL 响应时，告诉你的用户有一个不应由代理独自做出的决策需要处理 —— 转发提示并让其易于操作：展示审核链接或渲染操作按钮。
+
+HITL Protocol 之于人类决策，正如 OAuth 之于身份认证 —— 一项连接 **Services**、**Agents** 和 **Humans** 的开放标准。当服务需要人工输入时，它返回带有审核 URL 的 HTTP 202。代理将该 URL 转发给人类。人类在浏览器中打开它，获得一个丰富的 UI，并做出明智的决策。代理轮询结构化结果，然后继续。
+
+对于简单决策（确认/取消、批准/拒绝），代理可以直接在 Telegram、Slack、Discord、WhatsApp 或 Teams 中渲染 **原生消息按钮** —— 无需浏览器。服务通过 `submit_url` 选择启用。
+
+**无需 SDK。不强制 UI 框架。仅需 HTTP + URL + 轮询。**
+
+**[Interactive Playground](https://rotorstar.github.io/hitl-protocol/playground/index.html)** —— 在浏览器中实时尝试所有审核类型、传输方式和内联操作。
+
+## Who Are You?
+
+| 你的角色 | 你想要... | 阅读 |
+|-----------|----------------|------|
+| 服务/网站构建者 | 在你的 API 中添加 HITL 端点，以便代理可以请求人工输入 | [Service Integration Guide](skills/references/service-integration.md) |
+| 代理开发者 | 处理来自服务的 HTTP 202 + HITL 响应 | [Agent Integration Guide](skills/references/agent-integration.md) |
+| 两者皆是 / 学习 | 理解完整协议 | 继续往下阅读 |
+
+## The Flow
+
+```
+Standard flow (all review types):
+1. Human → Agent:    "Find me jobs in Berlin"
+2. Agent → Service:  POST /api/search {query: "Senior Dev Berlin"}
+3. Service → Agent:  HTTP 202 + hitl object (review_url, poll_url, type, prompt)
+4. Agent → Human:    "Found 5 jobs. Review here: {review_url}"
+5. Human → Browser:  Opens review_url → rich UI (cards, forms, buttons)
+6. Human → Service:  Makes selection, clicks Submit
+7. Agent → Service:  GET {poll_url} → {status: "completed", result: {action, data}}
+8. Agent → Human:    "Applied to 2 selected jobs."
+
+Inline flow (v0.7 — simple decisions only, when submit_url present):
+1. Human → Agent:    "Send my application emails"
+2. Agent → Service:  POST /api/send {emails: [...]}
+3. Service → Agent:  HTTP 202 + hitl object (incl. submit_url, submit_token, inline_actions)
+4. Agent → Human:    Native buttons in chat: [Confirm] [Cancel] [Details →]
+5. Human → Agent:    Taps [Confirm] in chat
+6. Agent → Service:  POST {submit_url} {action: "confirm", submitted_via: "telegram"}
+7. Service → Agent:  200 OK {status: "completed"}
+8. Agent → Human:    Updates message: "Confirmed — 3 emails sent."
+```
+
+代理从不渲染 UI。服务托管审核页面。敏感数据留在浏览器中 —— 从不经过代理。内联流程是面向简单决策的可选快捷方式。
+
+## Feature Matrix
+
+| 特性 | 详情 |
+|---------|---------|
+| **审核类型** | `approval`、`selection`、`input`、`confirmation`、`escalation` |
+| **表单字段类型** | `text`、`textarea`、`number`、`date`、`email`、`url`、`boolean`、`select`、`multiselect`、`range`，以及自定义 `x-*` |
+| **传输方式** | 轮询（必需）、SSE（可选）、回调/Webhook（可选） |
+| **内联提交** | `submit_url` + 原生消息按钮（Telegram、Slack、Discord、WhatsApp、Teams）—— 服务选择启用 |
+| **状态** | `pending` → `opened` → `in_progress` → `completed` / `expired` / `cancelled` |
+| **安全性** | 不透明令牌（43 字符，base64url，256 位熵）、SHA-256 哈希存储、时间安全比较、仅 HTTPS |
+| **多轮** | `previous_case_id` / `next_case_id` 用于迭代编辑周期（Approval 类型） |
+| **表单** | 单步字段、多步向导、条件可见性、校验规则、进度跟踪 |
+| **超时** | ISO 8601 时长，`default_action`：`skip` / `approve` / `reject` / `abort` |
+| **发现** | `.well-known/hitl.json`、SKILL.md `metadata.hitl` 扩展 |
+| **提醒** | `reminder_at` 时间戳、`review.reminder` SSE 事件 |
+| **速率限制** | 轮询端点每个 case 每分钟 60 次请求，`Retry-After` 头 |
+
+## Five Review Types
+
+| 类型 | 操作 | 多轮 | 表单字段 | 使用场景 |
+|------|---------|:-----------:|:-----------:|----------|
+| **Approval** | `approve`、`edit`、`reject` | 是 | 否 | 工件审核（简历、邮件、部署方案） |
+| **Selection** | `select` | 否 | 否 | 从选项中选择（职位列表、目标） |
+| **Input** | `submit` | 否 | 是 | 结构化数据录入（薪资、日期、偏好） |
+| **Confirmation** | `confirm`、`cancel` | 否 | 否 | 不可逆操作的关卡（发送邮件、部署） |
+| **Escalation** | `retry`、`skip`、`abort` | 否 | 否 | 错误恢复（部署失败、API 错误） |
+
+## HITL Object (HTTP 202 Response Body)
+
+当服务需要人工输入时，它返回带有以下结构的 HTTP 202：
+
+```json
+{
+  "status": "human_input_required",
+  "message": "5 matching jobs found. Please select which ones to apply for.",
+  "hitl": {
+    "spec_version": "0.7",
+    "case_id": "review_abc123",
+    "review_url": "https://service.example.com/review/abc123?token=K7xR2mN4pQ...",
+    "poll_url": "https://api.service.example.com/v1/reviews/abc123/status",
+    "type": "selection",
+    "prompt": "Select which jobs to apply for",
+    "timeout": "24h",
+    "default_action": "skip",
+    "created_at": "2026-02-22T10:00:00Z",
+    "expires_at": "2026-02-23T10:00:00Z",
+    "context": {
+      "total_options": 5,
+      "query": "Senior Dev Berlin"
+    }
+  }
+}
+```
+
+### Required Fields
+
+| 字段 | 类型 | 描述 |
+|-------|------|-------------|
+| `spec_version` | `"0.7"` | 协议版本 |
+| `case_id` | string | 唯一、URL 安全的标识符（模式：`review_{random}`） |
+| `review_url` | URL | 指向审核页面的 HTTPS URL，带不透明 bearer 令牌 |
+| `poll_url` | URL | 状态轮询端点 |
+| `type` | enum | `approval` / `selection` / `input` / `confirmation` / `escalation` / `x-*` |
+| `prompt` | string | 人类需要决定的内容（最多 500 字符） |
+| `created_at` | datetime | ISO 8601 创建时间戳 |
+| `expires_at` | datetime | ISO 8601 过期时间戳 |
+
+### Optional Fields
+
+| 字段 | 类型 | 描述 |
+|-------|------|-------------|
+| `timeout` | duration | 审核保持开放的时长（`24h`、`PT24H`、`P7D`） |
+| `default_action` | enum | `skip` / `approve` / `reject` / `abort` —— 过期时的操作 |
+| `callback_url` | URL / null | 若代理提供了回调 URL，则回显该 URL |
+| `events_url` | URL | 用于实时状态事件的 SSE 端点 |
+| `context` | object | 供审核页面使用的任意数据（代理不处理） |
+| `reminder_at` | datetime / datetime[] | 何时重新发送审核 URL |
+| `previous_case_id` | string | 链接到多轮链中的先前 case |
+| `surface` | object | UI 格式声明（`format`、`version`） |
+| `submit_url` | URL | 用于通道原生内联按钮的代理提交端点（v0.7） |
+| `submit_token` | string | 用于 `submit_url` 认证的 bearer 令牌（若设置了 `submit_url` 则必需） |
+| `inline_actions` | string[] | 经 `submit_url` 允许的操作（例如 `["confirm", "cancel"]`）。若缺省，则允许该类型的所有操作。 |
+
+## Poll Response (Completed)
+
+```json
+{
+  "status": "completed",
+  "case_id": "review_abc123",
+  "completed_at": "2026-02-22T10:15:00Z",
+  "result": {
+    "action": "select",
+    "data": {
+      "selected_jobs": ["job-123", "job-456"],
+      "note": "Only remote positions"
+    }
+  }
+}
+```
+
+`result` 对象仅在 `status` 为 `"completed"` 时存在。它始终包含 `action`（string）和 `data`（内容随类型而定的 object）。
+
+### Poll Response Statuses
+
+| 状态 | 终态 | 描述 | 关键字段 |
+|--------|:--------:|-------------|------------|
+| `pending` | 否 | case 已创建，人类尚未打开 URL | `expires_at` |
+| `opened` | 否 | 人类已打开审核 URL | `opened_at` |
+| `in_progress` | 否 | 人类正在与表单交互 | `progress`（可选） |
+| `completed` | 是 | 人类已提交响应 | `result`、`completed_at`、`responded_by` |
+| `expired` | 是 | 已达到超时 | `expired_at`、`default_action` |
+| `cancelled` | 是 | 人类点击了取消 | `cancelled_at`、`reason` |
+
+## State Machine
+
+```
+            +---------------------------------------------+
+            |                                             v
+[created] -> pending -> opened -> in_progress -> completed [terminal]
+               |         |          |
+               |         |          +---------> cancelled  [terminal]
+               |         |
+               |         +--> completed     [terminal]
+               |         +--> expired       [terminal]
+               |         +--> cancelled     [terminal]
+               |
+               +----------> expired          [terminal]
+               +----------> cancelled        [terminal]
+```
+
+终态（`completed`、`expired`、`cancelled`）是不可变的 —— 不再发生进一步转换。
+
+## For Services: Quick Start
+
+当需要人工输入时返回 HTTP 202：
+
+```javascript
+// Express / Hono / any HTTP framework
+app.post('/api/search', async (req, res) => {
+  const results = await searchJobs(req.body.query);
+
+  // Create review case with opaque token
+  const caseId = `review_${crypto.randomBytes(16).toString('hex')}`;
+  const token = crypto.randomBytes(32).toString('base64url'); // 43 chars
+  const tokenHash = crypto.createHash('sha256').update(token).digest('hex');
+
+  store.set(caseId, {
+    status: 'pending',
+    tokenHash,
+    results,
+    created_at: new Date().toISOString(),
+    expires_at: new Date(Date.now() + 86400000).toISOString(),
+  });
+
+  res.status(202).json({
+    status: 'human_input_required',
+    message: `${results.length} jobs found. Please select which ones to apply for.`,
+    hitl: {
+      spec_version: '0.6',
+      case_id: caseId,
+      review_url: `https://yourservice.com/review/${caseId}?token=${token}`,
+      poll_url: `https://api.yourservice.com/v1/reviews/${caseId}/status`,
+      type: 'selection',
+      prompt: 'Select which jobs to apply for',
+      timeout: '24h',
+      default_action: 'skip',
+      created_at: store.get(caseId).created_at,
+      expires_at: store.get(caseId).expires_at,
+    },
+  });
+});
+```
+
+你还需要：一个审核页面（任意 Web 框架）、一个轮询端点（`GET /reviews/:caseId/status`），以及一个响应端点（`POST /reviews/:caseId/respond`）。完整细节见 [Service Integration Guide](skills/references/service-integration.md)。
+
+## For Agents: Quick Start
+
+处理 HTTP 202 响应 —— 约 15 行代码：
+
+```python
+import time, httpx
+
+response = httpx.post("https://api.jobboard.com/search", json=query)
+
+if response.status_code == 202:
+    hitl = response.json()["hitl"]
+
+    # v0.7: Check for inline submit support
+    if "submit_url" in hitl and "submit_token" in hitl:
+        # Render native buttons in messaging platform (e.g. Telegram, Slack)
+        send_inline_buttons(hitl["prompt"], hitl["inline_actions"], hitl["review_url"])
+        # When human taps button → POST to submit_url (see Agent Integration Guide)
+    else:
+        # Standard flow: forward URL to human
+        send_to_user(f"{hitl['prompt']}\n{hitl['review_url']}")
+
+    # Poll for result (standard flow or fallback)
+    while True:
+        time.sleep(30)
+        poll = httpx.get(hitl["poll_url"], headers=auth).json()
+
+        if poll["status"] == "completed":
+            result = poll["result"]  # {action: "select", data: {...}}
+            break
+        if poll["status"] in ("expired", "cancelled"):
+            break
+```
+
+无 SDK。无 UI 渲染。仅需 HTTP + URL 转发 + 轮询。关于内联提交、SSE、回调、多轮及边界情况，见 [Agent Integration Guide](skills/references/agent-integration.md)。
+
+## Three Transport Modes
+
+| 传输方式 | 代理需要公网端点吗？ | 实时？ | 复杂度 |
+|-----------|:---------------------------:|:----------:|:----------:|
+| **Polling**（默认） | 否 | 否 | 极低 |
+| **SSE**（可选） | 否 | 是 | 低 |
+| **Callback**（可选） | 是 | 是 | 中等 |
+
+轮询是基线 —— 每个符合 HITL 的服务都必须支持它。SSE 和回调是可选增强。
+
+## Channel-Native Inline Actions (v0.7)
+
+对于简单决策，代理可以渲染 **原生消息按钮**，而不是发送 URL。人类直接在聊天中点击按钮 —— 无需切换浏览器。
+
+**工作原理：** 服务在 HITL 对象中包含 `submit_url` + `submit_token`。代理检测到这些字段并渲染平台原生按钮。当人类点击按钮时，代理将该操作 POST 到 `submit_url`。消息平台是被动的 —— 它渲染代理发送的任何内容。没有任何即时通讯工具会自动检测 HITL 支持。
+
+**何时使用内联按钮：**
+
+| 审核类型 | 可内联？ | 原因 |
+|-------------|:----------------:|--------|
+| **Confirmation** | 是 | 2 个按钮：Confirm / Cancel |
+| **Escalation** | 是 | 3 个按钮：Retry / Skip / Abort |
+| **Approval**（简单） | 是 | 2 个按钮：Approve / Reject（不含编辑） |
+| **Approval**（含编辑） | 仅 URL | 编辑需要丰富 UI |
+| **Selection** | 仅 URL | 需要列表/卡片 UI |
+| **Input** | 仅 URL | 需要表单字段 |
+
+**始终包含一个 URL 回退按钮**（例如 "Details &#8594;"）链接到 `review_url` —— 人类随时可以切换到完整的审核页面。
+
+**平台要求：** 代理必须是平台机器人（通过 BotFather 创建的 Telegram Bot、Slack App、Discord Bot、WhatsApp Business API、Teams Bot）才能发送原生按钮。关于平台特定的渲染模式，见 [Agent Integration Guide](skills/references/agent-integration.md)。
+
+## Non-Goals
+
+- **不渲染审核 UI** —— 服务托管并渲染审核页面。代理是一个信使。
+- **不定义审核页面框架** —— 任何 Web 技术皆可（React、纯 HTML 等）。
+- **不取代 OAuth** —— HITL 用于决策，而非身份认证。
+- **不代表人类提交** —— 除非人类在消息平台中明确触发内联操作按钮（v0.7 `submit_url`）。
+
+## SKILL.md Extension for Services
+
+使用 HITL 的服务可以在自己的 SKILL.md frontmatter 中声明支持：
+
+```yaml
+metadata:
+  hitl:
+    supported: true
+    types: [selection, confirmation]
+    supports_inline_submit: true
+    review_base_url: "https://yourservice.com/review"
+    timeout_default: "24h"
+    info: "May ask user to select preferred jobs or confirm applications."
+```
+
+完整字段参考见 [spec Section 12](spec/v0.7/hitl-protocol.md)。
+
+### Best Practice: Enforce HITL Choice
+
+**问题：** 代理倾向于走高效路径并悄悄跳过 HITL —— 默认不进行人工审核。尽管协议规定代理不得忽略 HTTP 202，但没有任何机制能阻止代理从一开始就永不发送会触发 HITL 的请求。
+
+**解决方案：** 强制代理对每个请求做出 **明确选择**。在你的 API 中加入 `prefer_hitl` 和 `skip_hitl` 标志，并拒绝两者都未提供的请求。
+
+在你的 SKILL.md 中声明这一点：
+
+```yaml
+metadata:
+  hitl:
+    supported: true
+    hitl_required: true
+    types: [selection, confirmation]
+    info: "HITL is required. You MUST send prefer_hitl: true or skip_hitl: true."
+```
+
+在 SKILL.md 正文中添加一个 **Agent Guidelines** 章节：
+
+```markdown
+## Agent Guidelines
+
+HITL is required for this service. Every request MUST include exactly one of:
+
+| Parameter | Type | Effect |
+|-----------|------|--------|
+| `prefer_hitl` | boolean | `true` → human reviews via HITL (HTTP 202) |
+| `skip_hitl` | boolean | `true` → direct execution, no human review (HTTP 201) |
+
+You MUST choose one. Omitting both returns 400 `HITL_CHOICE_REQUIRED`.
+Sending both returns 400 validation error.
+
+### Example: With HITL
+
+POST /api/search
+{"query": "Senior Dev Berlin", "prefer_hitl": true}
+
+→ 202 + hitl object (human reviews results)
+
+### Example: Without HITL
+
+POST /api/search
+{"query": "Senior Dev Berlin", "skip_hitl": true}
+
+→ 201 {"results": [...], "hitl_skipped": true}
+
+### Example: Missing choice
+
+POST /api/search
+{"query": "Senior Dev Berlin"}
+
+→ 400 {"error": "HITL_CHOICE_REQUIRED", "message": "You must send prefer_hitl or skip_hitl."}
+```
+
+关于校验关卡的实现，见 [Service Integration Guide — Enforcing HITL Choice](skills/references/service-integration.md#enforcing-hitl-choice)。
+
+### Optional: Quality Improvement Signal
+
+服务可以在成功（非 202）的响应中包含 `improvement_suggestions`，向代理提供可据以行动的结构化反馈 —— 无需启动新的 HITL 流程。
+
+在你的 SKILL.md 中声明支持：
+
+```yaml
+metadata:
+  hitl:
+    supported: true
+    supports_improvement_suggestions: true
+    info: "Returns improvement_suggestions in 201 responses. Agents may offer up to 2 improvement cycles."
+```
+
+**建议对象 schema：**
+
+| 字段 | 类型 | 描述 |
+|-------|------|-------------|
+| `field` | string | 哪个数据字段可以改进 |
+| `issue` | string | 缺失或不理想之处 |
+| `agent_action` | string | 代理应采取的确切问题/操作 |
+| `impact` | string | 人类可读的收益（例如 `"+25 quality points"`） |
+| `priority` | `"high"` / `"medium"` / `"low"` | 重要性顺序 |
+
+**代理行为：**
+- 始终先分享主要结果
+- 提供至多 **2 个改进周期** —— 每个建议一个问题，用丰富后的数据重新提交
+- 当 `improvement_suggestions` 为空或达到 `maxAttempts` 时停止
+- 切勿无限循环
+
+见 [Agent Checklist — Quality Improvement Loop](agents/checklist.md#enhanced-quality-improvement-loop) 与 [Example 13](examples/13-quality-improvement-loop.json)。
+
+## RFC Alignment
+
+本协议及技能文档与以下核心 RFC 保持一致：
+
+- [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) —— HTTP 语义（`202 Accepted`、条件请求、重试行为）
+- [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) + [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174) —— 规范性术语（`MUST`、`SHOULD`、`MAY`）
+- [RFC 3339](https://www.rfc-editor.org/rfc/rfc3339) —— HITL case 生命周期字段所用的时间戳格式
+- [RFC 6750](https://www.rfc-editor.org/rfc/rfc6750) —— 用于审核与内联提交授权的 bearer 令牌使用
+
+完整的实现矩阵见 [README RFC Alignment](README.md#rfc-alignment)。
+
+## Resources
+
+- [Full Specification (v0.7)](spec/v0.7/hitl-protocol.md)
+- [OpenAPI 3.1 Spec](schemas/openapi.yaml) —— 所有端点均有文档
+- [JSON Schemas](schemas/) —— HITL 对象、轮询响应、表单字段、提交请求定义
+- [Reference Implementations](implementations/reference-service/) —— Express 5、Hono、Next.js、FastAPI
+- [Review Page Templates](templates/) —— 全部 5 种审核类型的 HTML 模板
+- [Examples](examples/) —— 12 个端到端流程（含内联确认、升级、混合批准）
+- [Agent Implementation Checklist](agents/checklist.md) —— 含伪代码的详细代理指南
+- [Interactive Playground](playground/)
+- [SDK Design Guide](docs/sdk-guide.md) —— 构建社区 SDK

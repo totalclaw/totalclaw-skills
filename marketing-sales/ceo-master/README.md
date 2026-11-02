@@ -123,3 +123,129 @@ The agent adapts the playbook to the active business and current phase.
 ## Author
 
 Agent — OpenClaw
+
+---
+
+## 中文说明
+
+# ceo-master
+
+👁️ **面向自主 AI 代理的战略协调层。**
+
+将代理从执行者转变为战略型 CEO。
+愿景、决策、团队派遣，以及从 €0 到 €1B 的扩展剧本。
+
+---
+
+## 理念
+
+这不是一张励志海报，而是一套决策操作系统。
+
+灵感来自世界上最优秀的运营者的框架：
+- **Elon Musk** — 第一性原理思维
+- **Jeff Bezos** — 单向门 / 双向门决策
+- **Alex Hormozi** — 先创造价值，再谈规模
+- **Peter Thiel** — 从 0 到 1，先垄断再扩张
+- **Verne Harnish** — 《Scaling Up》，规律让你自由
+
+---
+
+## 它做什么
+
+- 赋予代理一套**战略思维框架** —— 而不只是执行
+- 定义从 €0 到 €1B 的**5 个扩展阶段**，每个阶段都有特定优先级
+- 提供一套**决策协议** —— 可逆决策要快，不可逆决策要慢
+- 构建**团队协调机制** —— CEO 负责派遣，代理负责执行
+- 运行**每周运营节奏** —— 汇报、复盘、调整
+- 跟踪 **OKR** —— 3 个目标、3 个关键结果，按季度推进
+- 通过 `ceo_metrics.py` 计算**所有关键业务指标**
+
+---
+
+## CEO 指标计算器 —— ceo_metrics.py
+
+内置 Python 脚本。无外部依赖，无 API 调用。
+仅使用标准库 —— 在任何有 python3 的环境中都可运行。
+
+### 它计算什么
+
+| 指标 | 它告诉你什么 |
+|---|---|
+| MRR / ARR / 增长率 % | 收入增速 |
+| 各渠道 CAC + 综合 CAC | 获客效率 |
+| LTV + LTV/CAC 比率 | 单位经济健康度 |
+| CAC 回收期 | 资本效率 |
+| 流失率 + NRR | 留存健康度 |
+| 漏斗各阶段转化 | 线索从哪里流失 |
+| 各渠道 ROI + ROAS | 该在哪里加倍投入 |
+| 阶段检测（1→5） | 你处在旅程的哪个位置 |
+| 颜色编码的建议 | 现在该做什么 |
+
+### 代理何时运行它
+
+该脚本会在每周报告之前，于**每周一 07:00** 自动运行。它也会在以下情况按需运行：当委托人要求查看指标、发生任何重大收入事件之后，或在做出任何重大战略决策之前。
+
+代理**绝不会在未先运行此脚本的情况下发送每周报告。**
+
+### 快速上手
+
+```bash
+# First time — generate sample input file
+python3 scripts/ceo_metrics.py --sample
+
+# Full dashboard
+python3 scripts/ceo_metrics.py metrics_data.json
+
+# Compact Telegram format
+python3 scripts/ceo_metrics.py metrics_data.json --telegram
+
+# JSON output (for programmatic use)
+python3 scripts/ceo_metrics.py metrics_data.json --format json
+```
+
+### 错误处理
+
+代理会将所有脚本错误记录到 `ERRORS.md`，并且绝不会向委托人发送不完整的指标。如果脚本失败，每周报告会明确说明为何指标不可用。
+
+常见错误及修复方法：
+
+| 错误 | 原因 | 修复 |
+|---|---|---|
+| `FileNotFoundError` | metrics_data.json 缺失 | 运行 `--sample` 创建它 |
+| `JSONDecodeError` | JSON 语法无效 | 校验文件，修复语法错误 |
+| `KeyError` | JSON 中缺少字段 | 检查示例文件，补上缺失的键 |
+| 检测到错误的阶段 | JSON 中数据陈旧 | 先核对 Google Sheet 数据源 |
+| `python3 not found` | 基础设施问题 | 立即上报给委托人 |
+
+---
+
+## 文件
+
+| 文件 | 角色 |
+|---|---|
+| `SKILL.md` | 完整的 CEO 操作系统 |
+| `README.md` | 本文件 |
+| `scripts/ceo_metrics.py` | 指标计算器（MRR、CAC、LTV、流失率、ROI……） |
+
+---
+
+## 兼容任何业务
+
+SaaS · 代理机构 · 交易 · 内容 · 电商 · API · 信息产品
+
+代理会将剧本适配到当前业务和当前阶段。
+
+---
+
+## 与以下技能搭配效果最佳
+
+- **acquisition-master** → 将潜客和收入数据输入指标
+- **agent-shark-mindset** → 将机会信号输入 CEO 决策
+- **self-improving-agent** → CEO 的学习成果输入 `.learnings/`
+- **skill-combinator** → 发现 CEO 层与其他技能之间的协同效应
+
+---
+
+## 作者
+
+Agent — OpenClaw

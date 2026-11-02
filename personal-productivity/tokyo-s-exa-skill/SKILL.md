@@ -32,3 +32,36 @@ description: 当任务需要 Exa MCP 进行网络或人员研究时，或者使�
 
 ## Config Reference
 - Read `references/exa-mcp-setup.md` for URL templates and generic MCP snippets.
+
+---
+
+## 中文说明
+
+# Exa MCP Skill
+
+## 工作流程
+1. 明确研究目标、范围和输出格式。
+2. 使用下方指南选择一个已启用的工具：`web_search_exa`、`web_search_advanced_exa`、`people_search_exa`。
+3. 优先使用托管的 Exa MCP 端点，并在 URL 查询中固定工具集。
+4. 返回简洁的研究结果，附带链接并明确说明未知项。
+5. 遇到速率限制（`429`）时，缩小查询范围或要求提供 API 密钥。
+
+## 工具策略
+- 当前已启用：`web_search_exa`、`web_search_advanced_exa`、`people_search_exa`。
+- 除非用户明确要求扩展，否则保持所有其他 Exa 工具禁用。
+
+## 工具选择指南
+- 当用户要求进行通用网络研究时，使用 `web_search_exa` 进行快速、广泛的发现。
+  示例意图："查找关于 X 的最新文档和公告。"
+- 当你必须按域名、时效性、深度或更丰富的查询控制进行约束时，使用 `web_search_advanced_exa` 进行精确研究。
+  示例意图："仅搜索关于 X 的官方文档和近期来源。"
+- 当任务是识别人物、角色、背景或个人资料类信息时，使用 `people_search_exa`。
+  示例意图："查找在 Y 公司从事 X 工作的人员。"
+
+## 选择规则
+- 当速度和覆盖面比严格筛选更重要时，从 `web_search_exa` 开始。
+- 当 `web_search_exa` 返回的结果嘈杂或针对性不足时，选择 `web_search_advanced_exa`。
+- 仅在以人物为中心的请求时选择 `people_search_exa`，而非通用主题研究。
+
+## 配置参考
+- 阅读 `references/exa-mcp-setup.md` 获取 URL 模板和通用 MCP 代码片段。

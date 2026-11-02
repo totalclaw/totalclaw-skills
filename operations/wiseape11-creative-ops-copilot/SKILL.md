@@ -103,3 +103,106 @@ Then edit:
 
 - Keep outputs concise, clean, and client-ready.
 - When anything is missing/ambiguous, surface it under **Open questions** instead of guessing.
+
+---
+
+## 中文说明
+
+# Creative Ops Copilot
+
+## 要做什么
+
+1) 索取（或推断）输入简报：
+- 直接粘贴文本，或
+- 提供简报/电子邮件/聊天记录导出文件的路径。
+
+2) 产出以下输出（始终生成）：
+- `docs/creative-ops/plan.md`（可直接交付客户）
+- `docs/creative-ops/estimate.json`（结构化的报价行项）
+- `docs/creative-ops/invoice-draft.json`（便于后续通过 API 导入）
+
+3) 如果 Chris 需要，还可以：
+- 创建一个项目文件夹骨架（适配 AE/C4D/Octane），并附带 `docs/README.md`。
+- 将发票草稿 POST 到本地发票 API（仅当配置了 base URL 且 Chris 明确说“push it”时）。
+
+## 标准输出结构（plan.md）
+
+- 项目摘要（一段话）
+- 目标 / 成功标准
+- 可交付成果（矩阵）
+  - 格式、时长、画面比例、版本、音频交付物
+- 工作流假设
+  - 包含什么、不包含什么、审查轮次数量
+- 待解决问题（你仍需获得答复的事项）
+- 制作计划
+  - 阶段 + 里程碑 + 审查窗口
+- 风险 / 依赖
+- 估算
+  - 行项 + 工时 + 费率 + 小计 + 应急预留
+- 后续动作
+
+## 如何稳定地生成
+
+优先先生成结构化数据，再进行渲染：
+
+1) 提取实体
+- 客户名称
+- 项目名称
+- 截止日期/日期约束
+- 可交付成果清单
+- 约束条件（品牌、法律、素材供给、审批）
+
+2) 确定制作方式
+- 模板驱动 vs 定制
+- 2D AE vs 3D C4D vs 混合
+
+3) 以动效/视觉特效的真实成本进行估算
+- 前期（简报、风格帧、分镜）
+- 制作（动画、3D、合成）
+- 音频/音乐/授权（如适用）
+- 渲染、导出、版本管理
+- 项目管理/行政缓冲
+
+## 脚本（推荐）
+
+使用随附脚本以生成一致的输出：
+
+```powershell
+python skills/creative-ops-copilot/scripts/creative_ops_copilot.py --brief "<paste brief>" --out .
+```
+
+如果简报是一个文件：
+
+```powershell
+python skills/creative-ops-copilot/scripts/creative_ops_copilot.py --brief-file "C:\path\to\brief.txt" --out .
+```
+
+同时创建项目骨架：
+
+```powershell
+python skills/creative-ops-copilot/scripts/creative_ops_copilot.py --brief "..." --out . --skeleton
+```
+
+尝试将发票草稿 push 到本地发票 API（仅当已配置时）：
+
+```powershell
+python skills/creative-ops-copilot/scripts/creative_ops_copilot.py --brief "..." --out . --push-invoice
+```
+
+## 配置
+
+可选配置文件：
+- `skills/creative-ops-copilot/references/config.example.json`
+
+复制为：
+- `skills/creative-ops-copilot/references/config.json`
+
+然后编辑：
+- `invoicingApi.baseUrl`
+- `invoicingApi.apiKey`（如需要）
+- `rateCard` 默认值
+
+## 注意事项
+
+- 保持输出简洁、整洁、可直接交付客户。
+- 当任何信息缺失/含糊时，将其列在 **Open questions** 下，而非凭空猜测。

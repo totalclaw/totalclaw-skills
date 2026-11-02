@@ -105,3 +105,108 @@ Agents should respond to:
 ## References
 
 See `references/greptile-patterns.md` for common Greptile feedback patterns and fix strategies.
+
+---
+
+## 中文说明
+
+# PR Review Loop
+
+自主循环：Greptile 审查 PR → 代理修复反馈 → 推送 → 重新触发 → 重复，直到分数 ≥ 4/5 或达到最大轮数。
+
+## 快速开始
+
+当被 PR URL 或审查载荷触发时：
+
+```bash
+# 运行审查循环
+bash scripts/pr-review-loop.sh <owner/repo> <pr-number>
+```
+
+或者手动调用各步骤——参见下文。
+
+## 工作流程
+
+### 1. 获取审查
+
+```bash
+# 获取最新的 Greptile 审查
+gh api "/repos/{owner}/{repo}/pulls/{pr}/reviews" \
+  --jq '[.[] | select(.user.login == "greptile-apps[bot]")] | last'
+
+# 获取行内评论
+gh api "/repos/{owner}/{repo}/pulls/{pr}/comments" \
+  --jq '[.[] | select(.user.login == "greptile-apps[bot]")]'
+```
+
+### 2. 解析分数
+
+在审查正文中查找置信度/质量分数。Greptile 通常会包含类似 `Score: X/5` 或 `Confidence: X/5` 的分数。提取它：
+
+- **分数 ≥ 4/5** → 自动合并
+- **分数 < 4/5** → 修复问题
+- **未找到分数** → 如果有评论则视为需要修复，否则合并
+
+### 3. 自动合并（分数 ≥ 4）
+
+```bash
+gh pr merge <number> --merge --delete-branch --repo <owner/repo>
+```
+
+### 4. 修复问题（分数 < 4）
+
+对于每条 Greptile 评论：
+1. 阅读引用的文件和行
+2. 理解反馈
+3. 应用修复
+4. 暂存更改
+
+用列出每项修复的描述性消息提交：
+```
+Address Greptile review feedback (round N)
+
+- Fix X in path/to/file.ts
+- Fix Y in path/to/other.ts
+- Improve Z per reviewer suggestion
+```
+
+推送并重新触发：
+```bash
+git push
+gh pr comment <number> --repo <owner/repo> --body "@greptileai review"
+```
+
+### 5. 跟踪状态
+
+在工作区维护 `review-state.json`：
+```json
+{
+  "owner/repo#123": {
+    "rounds": 2,
+    "maxRounds": 5,
+    "lastScore": 3,
+    "sameScoreCount": 1
+  }
+}
+```
+
+每轮后更新。检查退出条件：
+- **rounds ≥ 5** → 无论如何合并，通知 Master
+- **sameScoreCount ≥ 2**（连续两轮相同分数）→ 无论如何合并，通知 Master
+
+### 6. 升级
+
+- **架构决策**（审查提及架构、设计模式、破坏性更改）→ 在 Telegram 上提醒 Master，不要自动修复
+- **达到最大轮数** → 合并 + 附摘要通知 Master
+- **反馈不明确** → 询问 Master
+
+## 命令接口
+
+代理应响应：
+- `pr review <url>` — 在某 PR 上启动审查循环
+- `pr review <owner/repo#number>` — 同上，按引用
+- `pr status` — 显示活动的审查循环及其状态
+
+## 参考
+
+参见 `references/greptile-patterns.md` 了解常见的 Greptile 反馈模式和修复策略。

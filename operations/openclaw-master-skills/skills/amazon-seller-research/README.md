@@ -93,3 +93,103 @@ Clone this repo or download the files directly into your agent's skill directory
 ## License
 
 MIT
+
+---
+
+## 中文说明
+
+# APIClaw Analysis Skill
+
+> 用 14 套久经考验的选品策略和 6 维风险评估，找到亚马逊爆款产品。背靠 2 亿+ 商品数据库。由 [APIClaw API](https://apiclaw.io) 提供支持。
+
+## 功能介绍
+
+赋予 AI 智能体执行实时亚马逊产品调研的能力：
+
+- 🔍 **市场验证** — 类目规模、集中度、新品率
+- 🎯 **产品选品** — 14 个内置筛选预设（新手、快销、新兴等）
+- 📊 **竞品分析** — 品牌/卖家格局，中国卖家案例
+- ⚠️ **风险评估** — 带合规预警的 6 维风险矩阵
+- 💰 **定价策略** — 价格带分析、利润估算
+- ✍️ **Listing 优化** — 竞品 Listing 分析、文案生成、诊断
+- 📈 **日常运营** — 市场监控、预警信号
+
+## 结构
+
+```
+apiclaw-analysis-skill/
+├── SKILL.md                  # Main entry — intent routing, usage, evaluation criteria
+├── references/
+│   ├── reference.md            # API endpoints, fields, filters, scoring criteria
+│   ├── scenarios-composite.md  # Comprehensive recommendations & Chinese seller cases
+│   ├── scenarios-eval.md       # Product evaluation, risk, review analysis
+│   ├── scenarios-pricing.md    # Pricing strategy, profit estimation, listing
+│   ├── scenarios-ops.md        # Market monitoring, anomaly alerts
+│   ├── scenarios-expand.md     # Expansion, trends, discontinuation
+│   └── scenarios-listing.md   # Listing writing, optimization, diagnosis
+└── scripts/
+    └── apiclaw.py            # CLI script — 8 subcommands, 14 preset modes
+```
+
+## 安装
+
+### 方式 1：ClawHub（推荐给 OpenClaw 用户）
+
+```bash
+npx clawhub install Amazon-analysis-skill
+```
+
+这会将技能安装到当前目录下的 `./skills/Amazon-analysis-skill/`。
+
+**对于 OpenClaw：** 在你的 OpenClaw 工作区目录（通常是 `~/.openclaw/workspace`）运行此命令。技能将在你的下一个会话中自动加载 — 无需额外设置。
+
+**对于其他 AI 智能体（Claude Code 等）：** 安装后，将你的智能体指向已安装目录中的 `SKILL.md` 文件。
+
+### 方式 2：手动安装
+
+克隆此仓库或直接将文件下载到你智能体的技能目录中。
+
+## 设置
+
+1. 在 [apiclaw.io/api-keys](https://apiclaw.io/api-keys) 获取 API Key（格式：`hms_live_xxx`）
+2. 配置你的密钥（任选其一）：
+   - **环境变量（推荐）：** `export APICLAW_API_KEY='hms_live_xxx'`
+   - **配置文件：** 把密钥告诉你的 AI 智能体 — 它会自动保存到 `config.json`
+
+## 脚本命令
+
+| 命令 | 描述 |
+|------|------|
+| `categories` | 查询亚马逊类目树 |
+| `market` | 市场层级的聚合数据 |
+| `products` | 带筛选的产品搜索（14 个预设模式） |
+| `competitors` | 按关键词/品牌/ASIN 查找竞品 |
+| `product` | 实时获取单个 ASIN 详情 |
+| `report` | 完整市场报告（组合工作流） |
+| `opportunity` | 产品机会发现（组合工作流） |
+| `check` | API 连通性自检 |
+
+## 选品模式
+
+`products --mode` 的 14 个内置预设：
+
+`beginner` · `fast-movers` · `emerging` · `high-demand-low-barrier` · `single-variant` · `long-tail` · `underserved` · `new-release` · `fbm-friendly` · `low-price` · `broad-catalog` · `selective-catalog` · `speculative` · `top-bsr`
+
+## 环境要求
+
+- Python 3.8+（仅标准库，无 pip 依赖）
+- APIClaw API Key（[点此获取](https://apiclaw.io/api-keys)）
+
+## API 覆盖范围
+
+| 接口 | 描述 |
+|------|------|
+| `categories` | 亚马逊类目树导航 |
+| `markets/search` | 市场层级指标（集中度、品牌数量等） |
+| `products/search` | 带 20+ 筛选参数的产品搜索 |
+| `products/competitor-lookup` | 按关键词/品牌/ASIN 发现竞品 |
+| `realtime/product` | 实时产品详情（评论、特性、变体） |
+
+## 许可证
+
+MIT
