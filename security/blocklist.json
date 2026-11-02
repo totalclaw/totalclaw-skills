@@ -1,0 +1,29 @@
+{
+  "_comment": "已下架技能的封禁表：这些路径再出现就拦（发布门禁 scripts/skill-guard.mjs 与桌面端技能医生都读这份）。paths = 仓库内相对路径 category/skill（可指到聚合包子技能）；sha256 = 任一文件原始字节的 sha256。改动走 PR，见 SECURITY-GATE.md。",
+  "paths": [
+    "personal-productivity/ttboy-deeps",
+    "engineering/iqbalnaveliano-bird-su",
+    "algorithm/linkedin-job-application",
+    "operations/openclaw-master-skills/skills/linkedin-job-application",
+    "personal-productivity/seyhunak-govpredict",
+    "marketing-sales/stveenli-ytwatchervideo",
+    "personal-productivity/stveenli-airbnb",
+    "personal-productivity/kenblive-communicate",
+    "algorithm/anisafifi-web-search-hub",
+    "personal-productivity/anisafifi-web-search-hub",
+    "engineering/anisafifi-dataset-finder",
+    "personal-productivity/anisafifi-academic-research-hub",
+    "algorithm/qr-code-generator",
+    "operations/openclaw-master-skills/skills/qr-code-generator",
+    "operations/openclaw-master-skills/skills/dataset-finder",
+    "frontend/document-parser",
+    "operations/openclaw-master-skills/skills/document-parser",
+    "engineering/agentossoftware-agentos",
+    "personal-productivity/agentossoftware-agentos-sdk",
+    "algorithm/rustchain-mcp",
+    "operations/openclaw-master-skills/skills/rustchain-mcp",
+    "algorithm/lattice-reasoning-engine",
+    "operations/openclaw-master-skills/skills/lattice-reasoning-engine"
+  ],
+  "sha256": []
+}
