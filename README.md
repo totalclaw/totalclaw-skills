@@ -2,46 +2,46 @@
 
 > 由 [claw-skills/workspace](../claw-skills/workspace) 按职业分类同步，`description` 已译为简体中文。生成时间：2026-05-25 14:55 UTC。
 
-**技能总数：7045** · **分类数：36**
+**技能总数：6599** · **分类数：36**
 
 ## 目录
 
 - [行政、前台、后勤（admin）](#admin) — 22 个
-- [行政 / 财务（admin-finance）](#admin-finance) — 78 个
-- [机器学习、深度学习、NLP（ai-ml）](#ai-ml) — 206 个
-- [算法 / AI（algorithm）](#algorithm) — 608 个
-- [后端 / 全栈（backend）](#backend) — 573 个
+- [行政 / 财务（admin-finance）](#admin-finance) — 74 个
+- [机器学习、深度学习、NLP（ai-ml）](#ai-ml) — 199 个
+- [算法 / AI（algorithm）](#algorithm) — 578 个
+- [后端 / 全栈（backend）](#backend) — 548 个
 - [商业（business）](#business) — 22 个
-- [咨询、顾问（consulting）](#consulting) — 7 个
-- [文案（copywriting）](#copywriting) — 46 个
-- [客服（customer-service）](#customer-service) — 129 个
-- [数据分析师、BI、ETL（data）](#data) — 12 个
-- [设计师（design）](#design) — 96 个
-- [DevOps / 运维（devops）](#devops) — 174 个
+- [咨询、顾问（consulting）](#consulting) — 6 个
+- [文案（copywriting）](#copywriting) — 44 个
+- [客服（customer-service）](#customer-service) — 121 个
+- [数据分析师、BI、ETL（data）](#data) — 10 个
+- [设计师（design）](#design) — 92 个
+- [DevOps / 运维（devops）](#devops) — 163 个
 - [培训、教育（education）](#education) — 2 个
-- [研发 / 工程（engineering）](#engineering) — 1209 个
-- [前端（frontend）](#frontend) — 136 个
-- [硬件工程师、嵌入式（hardware）](#hardware) — 9 个
-- [医疗、制药（healthcare）](#healthcare) — 8 个
-- [人力资源（hr）](#hr) — 84 个
-- [投资、融资（investment）](#investment) — 58 个
-- [法务（legal）](#legal) — 89 个
-- [生产管理、制造（manufacturing）](#manufacturing) — 8 个
-- [市场 / 销售（marketing-sales）](#marketing-sales) — 262 个
-- [网络工程师、通信（network）](#network) — 181 个
-- [运营（operations）](#operations) — 270 个
+- [研发 / 工程（engineering）](#engineering) — 1157 个
+- [前端（frontend）](#frontend) — 130 个
+- [硬件工程师、嵌入式（hardware）](#hardware) — 8 个
+- [医疗、制药（healthcare）](#healthcare) — 6 个
+- [人力资源（hr）](#hr) — 80 个
+- [投资、融资（investment）](#investment) — 48 个
+- [法务（legal）](#legal) — 82 个
+- [生产管理、制造（manufacturing）](#manufacturing) — 7 个
+- [市场 / 销售（marketing-sales）](#marketing-sales) — 240 个
+- [网络工程师、通信（network）](#network) — 160 个
+- [运营（operations）](#operations) — 245 个
 - [未分类（other）](#other) — 2 个
-- [个人效率（personal-productivity）](#personal-productivity) — 2364 个
+- [个人效率（personal-productivity）](#personal-productivity) — 2197 个
 - [演示文稿（presentation）](#presentation) — 8 个
-- [产品经理（product）](#product) — 93 个
-- [公关、媒体（public-relations）](#public-relations) — 37 个
-- [测试工程师、QA（quality）](#quality) — 10 个
-- [研究（research）](#research) — 17 个
-- [安全（security）](#security) — 174 个
-- [芯片设计、IC半导体（semiconductor）](#semiconductor) — 4 个
-- [采购、物流、供应链（supply-chain）](#supply-chain) — 25 个
-- [商标、品牌（trademark）](#trademark) — 18 个
-- [翻译（translation）](#translation) — 4 个
+- [产品经理（product）](#product) — 88 个
+- [公关、媒体（public-relations）](#public-relations) — 32 个
+- [测试工程师、QA（quality）](#quality) — 8 个
+- [研究（research）](#research) — 14 个
+- [安全（security）](#security) — 163 个
+- [芯片设计、IC半导体（semiconductor）](#semiconductor) — 3 个
+- [采购、物流、供应链（supply-chain）](#supply-chain) — 22 个
+- [商标、品牌（trademark）](#trademark) — 15 个
+- [翻译（translation）](#translation) — 3 个
 
 ---
 
@@ -76,7 +76,7 @@
 
 ## admin-finance
 
-**行政 / 财务** · 共 78 个技能
+**行政 / 财务** · 共 74 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -157,7 +157,7 @@
 
 ## ai-ml
 
-**机器学习、深度学习、NLP** · 共 206 个技能
+**机器学习、深度学习、NLP** · 共 199 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -363,7 +363,7 @@
 
 ## algorithm
 
-**算法 / AI** · 共 605 个技能
+**算法 / AI** · 共 578 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -948,7 +948,7 @@
 
 ## backend
 
-**后端 / 全栈** · 共 573 个技能
+**后端 / 全栈** · 共 548 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -1532,7 +1532,7 @@
 
 ## consulting
 
-**咨询、顾问** · 共 7 个技能
+**咨询、顾问** · 共 6 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -1545,7 +1545,7 @@
 
 ## copywriting
 
-**文案** · 共 46 个技能
+**文案** · 共 44 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -1596,7 +1596,7 @@
 
 ## customer-service
 
-**客服** · 共 129 个技能
+**客服** · 共 121 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -1724,7 +1724,7 @@
 
 ## data
 
-**数据分析师、BI、ETL** · 共 12 个技能
+**数据分析师、BI、ETL** · 共 10 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -1741,7 +1741,7 @@
 
 ## design
 
-**设计师** · 共 96 个技能
+**设计师** · 共 92 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -1840,7 +1840,7 @@
 
 ## devops
 
-**DevOps / 运维** · 共 174 个技能
+**DevOps / 运维** · 共 163 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -2019,7 +2019,7 @@
 
 ## engineering
 
-**研发 / 工程** · 共 1207 个技能
+**研发 / 工程** · 共 1157 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3183,7 +3183,7 @@
 
 ## frontend
 
-**前端** · 共 136 个技能
+**前端** · 共 130 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3320,7 +3320,7 @@
 
 ## hardware
 
-**硬件工程师、嵌入式** · 共 9 个技能
+**硬件工程师、嵌入式** · 共 8 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3335,7 +3335,7 @@
 
 ## healthcare
 
-**医疗、制药** · 共 8 个技能
+**医疗、制药** · 共 6 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3348,7 +3348,7 @@
 
 ## hr
 
-**人力资源** · 共 84 个技能
+**人力资源** · 共 80 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3407,6 +3407,7 @@
 | `oyi77-joko-jobhunter` | oyi77-joko-jobhunter | — |
 | `podcasting101-chrome-devtools` | chrome-devtools | 通过 MCP 使用 Chrome DevTools 进行高效调试、故障排除和浏览器自动化。在调试网页、自动化浏览器交互、分析性能或检查网络请求时使用。 |
 | `product-strategist` | product-strategist | 产品主管的战略产品领导力工具包，涵盖 OKR 级联生成、季度规划、竞争格局分析、产品愿景文档和团队扩展建议。在创建季度 OKR 文档、定义产品目标或 KPI、构建产品路线图、运行竞争分析、起草团队结构或招聘计划、跨工程和设计调整产品策略或生成从公司到团队级别的级联目标层次结构时使用。 |
+| `resume-screening` | resume-screening | 简历筛选 skill。触发：筛简历、简历筛选、简历初筛、按JD筛简历、招聘筛选、简历打分、简历排名、批量看简历、HR筛人、resume screening、简历评估、匹配岗位、简历对比。 能做：给一个 JD（岗位描述，文本或文件）+ 一个简历文件夹（PDF/Word/图片/txt 混装都行）→ 逐份读取解析 → 按 JD 硬性/加分/排除项逐条打分匹配 → 排名 + 每人结论(推荐/待定/不… |
 | `rhlsthrm-lifi-crosschain` | lifi | 通过 LI.FI 协议进行跨链代币交换和桥接。获取报价、执行转账、跟踪进度并在超过 35 个区块链上进行 DeFi 操作。 |
 | `rhlsthrm-lifi-orchestrator` | lifi-orchestrator | 通过 LI.FI 进行跨链桥接和交换，LI.FI 是领先的桥接聚合器，可跨 30 多个桥接和 DEX 进行路由，以实现最佳速率。当您需要：(1) 获取在链之间移动代币的报价，(2) 以最佳定价执行跨链交换，(3) 跟踪桥接交易状态，(4) 比较 Stargate、Across、Hop、Celer 等协议之间的路由。支持以太坊、Polygon、Arbitrum、Optimism、Base、BS… |
 | `rhlsthrm-telegram-history` | telegram-history | 通过 MTProto 用户 API (Telethon) 获取 Telegram 聊天消息历史记录。当需要从机器人 API 无法访问的任何 Telegram 聊天、群组或论坛主题中读取旧消息时使用。支持按聊天 ID、论坛主题/线程、消息计数、分页和 JSON 输出获取。需要用户使用电话号码 + 2FA 一次性登录。 |
@@ -3434,7 +3435,7 @@
 
 ## investment
 
-**投资、融资** · 共 58 个技能
+**投资、融资** · 共 48 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3489,7 +3490,7 @@
 
 ## legal
 
-**法务** · 共 89 个技能
+**法务** · 共 82 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3578,7 +3579,7 @@
 
 ## manufacturing
 
-**生产管理、制造** · 共 8 个技能
+**生产管理、制造** · 共 7 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3592,7 +3593,7 @@
 
 ## marketing-sales
 
-**市场 / 销售** · 共 261 个技能
+**市场 / 销售** · 共 240 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -3813,6 +3814,7 @@
 | `thendcn-mdnew` | mdnew | 使用 markdown.new 服务从任何 URL 获取干净、经过代理优化的 Markdown。当 web_fetch 或浏览器无法提供干净的内容时，或者当您需要网页的令牌有效版本进行深入分析时使用。 |
 | `timexicali-emotionwise` | emotionwise | 使用 EmotionWise API（28 个标签，EN/ES）分析文本中的情绪和讽刺。 |
 | `tobihagemann-say` | say | 通过 macOS 使用 Siri 自然语音说出命令进行文本转语音。用于在 macOS 上生成语音音频、TTS 剪辑或大声朗读文本。 |
+| `totalclaw-video-studio` | totalclaw-video-studio | 视频创作 + 三平台一键发布 skill。触发：剪视频、做视频、配音视频、幻灯片视频、视频剪辑、video studio、小红书视频、抖音视频、视频号视频、探店视频、引流视频、发小红书、发抖音、发视频号、AI 生成视频、AI 视频、Seedance、豆包视频、火山引擎视频、image-to-video、图生视频、动态视频、吸引眼球的视频。能做：(A) 图片→竖屏幻灯片视频(配音+BGM+字幕… |
 | `traderhc123-agenthc-market-intelligence` | agenthc-market-intelligence | AI 代理的市场数据 API。股票、固定收益、加密货币和宏观经济。比特币闪电小额支付。 |
 | `trebuhs-apple-search-ads-skill` | Apple-Search-Ads | 通过 asa-cli 工具管理 Apple Search Ads 广告系列、广告组、关键字和报告。当用户询问 Apple Search Ads 管理、广告系列运营、关键字出价、ASA 报告或广告效果时使用。 |
 | `trypto1019-arc-skill-differ` | skill-differ | 比较 OpenClaw 技能的两个版本以检测与安全相关的更改。在从 ClawHub 更新任何技能之前使用。突出显示新功能、更改的模式，并建议更新是否安全。 |
@@ -3838,7 +3840,7 @@
 
 ## network
 
-**网络工程师、通信** · 共 181 个技能
+**网络工程师、通信** · 共 160 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -4005,7 +4007,7 @@
 
 ## operations
 
-**运营** · 共 270 个技能
+**运营** · 共 245 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -4266,7 +4268,7 @@
 
 ## personal-productivity
 
-**个人效率** · 共 2358 个技能
+**个人效率** · 共 2197 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6485,7 +6487,7 @@
 
 ## product
 
-**产品经理** · 共 93 个技能
+**产品经理** · 共 88 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6580,7 +6582,7 @@
 
 ## public-relations
 
-**公关、媒体** · 共 37 个技能
+**公关、媒体** · 共 32 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6619,7 +6621,7 @@
 
 ## quality
 
-**测试工程师、QA** · 共 10 个技能
+**测试工程师、QA** · 共 8 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6634,7 +6636,7 @@
 
 ## research
 
-**研究** · 共 17 个技能
+**研究** · 共 14 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6655,7 +6657,7 @@
 
 ## security
 
-**安全** · 共 174 个技能
+**安全** · 共 163 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6825,7 +6827,7 @@
 
 ## semiconductor
 
-**芯片设计、IC半导体** · 共 4 个技能
+**芯片设计、IC半导体** · 共 3 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6835,7 +6837,7 @@
 
 ## supply-chain
 
-**采购、物流、供应链** · 共 25 个技能
+**采购、物流、供应链** · 共 22 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6864,7 +6866,7 @@
 
 ## trademark
 
-**商标、品牌** · 共 18 个技能
+**商标、品牌** · 共 15 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
@@ -6881,11 +6883,12 @@
 | `dimitripantzos-brand-voice-profile` | brand-voice | 定义并存储您的品牌声音配置文件，以生成一致的内容。捕捉写作风格、词汇模式、语气偏好和内容规则。在生成与您的声音相匹配的内容、加入新的内容工作流程或确保跨平台的一致性时使用。 |
 | `fbrandel-wallabag` | wallabag | 通过具有 OAuth2 身份验证的 Wallabag 开发者 API 管理 Wallabag 书签，包括创建、读取、更新、删除、搜索和标签管理。当用户想要与 Wallabag 交谈、存储链接、检索条目、按搜索或标签过滤或修改书签元数据时使用。 |
 | `pauldelavallaz-ai-brand-analyzer` | brand-analyzer | 分析品牌以生成全面的品牌标识配置文件 (JSON)。当用户想要分析品牌、创建品牌档案或需要品牌数据来生成广告时使用。存储配置文件以便在 Ad-Ready、Morpheus 和其他创意工作流程中重复使用。可以列出现有的配置文件并更新它们。 |
+| `trademark-registration` | trademark-registration | 商标注册代办全流程 skill（中国大陆）。触发：办商标、商标注册、注册商标、代办商标、商标申请、递交商标、商标局申请、商标全流程、trademark registration、跟进商标进度、上传受理通知书、上传初审公告、商标证书下发。 能做：材料目录录入与人工审核（不齐则卡住反复追问）→ 前台打开谷歌浏览器登录中国商标网(sbj.cnipa.gov.cn 商标网上服务系统) 由用户人工登录… |
 | `vansearch-flwr-branding-studio-kit` | Senior Brand Strategist | 高级人工智能代理，充当高级品牌策略师。它自动化项目设置，应用精英市场方法（原型、故事品牌、角色），并生成结构化品牌资产，同时通过严格的上下文屏蔽防止幻觉。 |
 
 ## translation
 
-**翻译** · 共 4 个技能
+**翻译** · 共 3 个技能
 
 | 目录 | 名称 | 简介（中文） |
 |------|------|--------------|
