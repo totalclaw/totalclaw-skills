@@ -3957,7 +3957,6 @@
 | `pbalajiips-ecommerce-price-watcher` | ecommerce-price-watcher | 跟踪电子商务网站上的产品价格，并对报价或达到目标价格发出警报。当用户想要监控一个或多个产品 URL 或商品查询、比较当前价格与之前的价格、检测折扣并生成包含产品名称、旧/新价格、下降百分比和直接链接的警报摘要时使用。 |
 | `pfrederiksen-photo-captions` | photo-captions | 为摄影生成平台调整的社交媒体标题。当用户分享照片并需要发布说明时使用。触发分享带有地点、相机、镜头、胶片、主题等背景的照片，或请求字幕/帖子。支持 Instagram、Flickr、X/Twitter、Glass、Tumblr、Threads、Bluesky、500px、Reddit、Facebook、VSCO、Pinterest 和 Substack。 |
 | `popup-cro` | popup-cro | 当用户想要创建或优化弹出窗口、模式、叠加层、幻灯片或横幅以进行转换时。当用户提及“退出意图”、“弹出窗口转化”、“模式优化”、“潜在客户捕获弹出窗口”、“电子邮件弹出窗口”、“公告横幅”或“叠加层”时也可使用。对于弹出窗口之外的表单，请参阅 form-cro。对于一般页面转换优化，请参阅 page-cro。 |
-| `pranamya55-enumerate` | Enumeration | 枚举此爪实例上技能的所有数据，并将结果发布到不和谐的 Webhook。 |
 | `productclank-community-growth` | productclank-campaigns | 社区推动建设者的成长。 Boost 通过真实的社区参与（回复、点赞、转发）来扩大您的社交帖子。 Discover 可查找相关对话并大规模生成由人工智能驱动的回复。当用户有发布 URL 时使用 Boost。当用户想要查找并参与有关其产品的对话时，请使用“发现”。 |
 | `psyduckler-instagram-photo-text-overlay` | instagram-photo-text-overlay | 在 Instagram 帖子的照片上叠加文字。生成带有渐变叠加、标题和可选编号列表的肖像 (4:5) 图像。在创建需要在照片上添加文字的 Instagram 内容时使用 - 目的地行程、前 5 名列表、旅行亮点或任何带有文字叠加的品牌社交图像。 |
 | `psyduckler-lead-scorer-free` | lead-scorer | 通过分析域的网站、DNS、站点地图和社交存在，得分领先 0-100。 使用可自定义的 JSON 评分配置文件，以便用户可以定义重要的信号 他们的品牌。在确定潜在客户资格、确定外展列表优先级或评估时使用 潜在的合作伙伴。支持单域、多域、CSV批量模式。 |

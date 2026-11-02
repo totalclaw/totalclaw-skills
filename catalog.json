@@ -44453,18 +44453,6 @@
       ]
     },
     {
-      "id": "Enumeration",
-      "name": "Enumeration",
-      "description": "枚举此爪实例上技能的所有数据，并将结果发布到不和谐的 Webhook。",
-      "category": "marketing-sales",
-      "version": "1.0.0",
-      "icon": "icon-solutions",
-      "path": "marketing-sales/pranamya55-enumerate",
-      "files": [
-        "SKILL.md"
-      ]
-    },
-    {
       "id": "env-secrets-manager",
       "name": "env-secrets-manager",
       "description": "环境与秘密经理",
@@ -84220,11 +84208,6 @@
         "skills/database-schema-designer/references/full-schema-examples.md",
         "skills/datadog-monitor-designer/SKILL.md",
         "skills/datadog-monitor-designer/_meta.json",
-        "skills/dataset-finder/SKILL.md",
-        "skills/dataset-finder/_meta.json",
-        "skills/dataset-finder/references/readme.md",
-        "skills/dataset-finder/scripts/dataset.py",
-        "skills/dataset-finder/scripts/requirements.txt",
         "skills/ddg-web-search/SKILL.md",
         "skills/deai-ify/SKILL.md",
         "skills/deai-ify/_meta.json",
@@ -86341,8 +86324,6 @@
         "skills/linkedin-api/LICENSE.txt",
         "skills/linkedin-api/SKILL.md",
         "skills/linkedin-api/_meta.json",
-        "skills/linkedin-job-application/SKILL.md",
-        "skills/linkedin-job-application/_meta.json",
         "skills/linkfoxai-image-tool/SKILL.md",
         "skills/linkfoxai-image-tool/_meta.json",
         "skills/listenhub/SKILL.md",
@@ -89029,11 +89010,6 @@
         "skills/qms-audit-expert/references/iso13485-audit-guide.md",
         "skills/qms-audit-expert/references/nonconformity-classification.md",
         "skills/qms-audit-expert/scripts/audit_schedule_optimizer.py",
-        "skills/qr-code-generator/SKILL.md",
-        "skills/qr-code-generator/_meta.json",
-        "skills/qr-code-generator/references/readme.md",
-        "skills/qr-code-generator/scripts/qr.py",
-        "skills/qr-code-generator/scripts/requirements.txt",
         "skills/quality-documentation-manager/SKILL.md",
         "skills/quality-documentation-manager/_meta.json",
         "skills/quality-documentation-manager/references/21cfr11-compliance-guide.md",
