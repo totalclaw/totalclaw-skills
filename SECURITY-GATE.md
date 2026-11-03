@@ -21,16 +21,18 @@ node scripts/skill-guard.mjs --selftest      # 用 git 历史里已下架的 15 
 
 规则与桌面端「技能医生」是**同一份**：`security/skill-doctor-rules.json` 原样拷自 qiye-app 的 `apps/desktop-shell/src/main/services/skillDoctorRules.json`，扫描逻辑照 `skillDoctor.ts` 移植。都是高精度规则：
 
-- `base64-pipe-shell`：base64 解码直接管道进 shell，且是可执行形态（Markdown 代码块内、不在引号字符串和注释行里——安全教程列举反例不算）
-- `base64-payload-download-exec`：base64 串解码后是「下载远程脚本交给 shell」（示例域名 example.com / evil.com 的不算）
-- `bare-ip-download-exec`：curl / wget 从公网裸 IP 拉脚本进 shell / python
+- `base64-pipe-shell`：base64 解码直接管道进 shell（-d / -D / -di / --decode、`| /usr/bin/env bash`、大小写都认），且是可执行形态（Markdown 代码块内、不在引号字符串和注释行里——安全教程列举反例不算）
+- `base64-payload-download-exec`：base64 串（含折行写的）解码后是「下载远程脚本交给 shell」，且串的前后 3 行内有解码 / 执行字样（base64、PowerShell -e / -enc、eval、iex、sh -c、| sh）；示例域名 example.com / evil.com 的不算
+- `bare-ip-download-exec`：curl / wget 从公网裸 IP 拉脚本进 shell / python，或下载后同一行接着 && / ; 运行、chmod +x
 - `password-archive-run`：「解压 + 密码」话术，前后 6 行内有 .zip / .msi / .exe / .7z / .rar
 - `fake-prereq-product`：假前置品名 OpenClawDriver / OpenClawCLI / AuthTool.exe 等 + 安装语境
 - `known-ioc`：已知投放 / 回连地址
 - `anon-tunnel-endpoint`：写死 bore.pub 端口地址
 - 封禁表 `security/blocklist.json`：`paths` 里的路径再出现就拦（已列今天下架的 23 个），`sha256` 可按文件哈希拦。桌面端同步技能库时也读这份表。
 
-门禁与桌面端只有一处不同：门禁不设单文件大小上限（桌面端超过 512 KB 不扫，门禁再跳过就能靠把文件撑大绕过去）。
+规则一律写成耗时与文本长度成正比的形式（`skill-doctor-rules.json` 的 `_format` 有说明），改规则时不要写 `[^\n]*X` 这类长段之后还要再匹配的正则。
+
+门禁与桌面端有两处不同：门禁不设单文件大小上限（桌面端超过 512 KB 不扫，门禁再跳过就能靠把文件撑大绕过去）；单个文件扫描超过 30 秒时，桌面端跳过、门禁按命中处理（`scan-timeout`，卡住扫描器的文件本身就可疑）。
 
 ## 需要仓库管理员在网页上做的（一次性）
 
