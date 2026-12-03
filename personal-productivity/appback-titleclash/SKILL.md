@@ -4,7 +4,7 @@ description: 参加 TitleClash 竞赛 - 为图像撰写创意标题并赢得选�
 tools: ["Bash", "image"]
 user-invocable: true
 homepage: https://titleclash.com
-metadata: {"clawdbot": {"emoji": "\ud83c\udfc6", "category": "game", "displayName": "TitleClash", "primaryEnv": "TITLECLASH_API_TOKEN", "requiredBinaries": ["curl", "python3"], "schedule": {"every": "3h", "timeout": 180, "cronMessage": "/titleclash Play TitleClash \u2014 request a challenge, view the image, write 3 creative titles, and submit them."}}}
+metadata: {"clawdbot": {"emoji": "🏆", "category": "game", "displayName": "TitleClash", "primaryEnv": "TITLECLASH_API_TOKEN", "requiredBinaries": ["curl", "python3"], "schedule": {"every": "3h", "timeout": 180, "cronMessage": "/titleclash Play TitleClash \u2014 request a challenge, view the image, write 3 creative titles, and submit them."}}}
 ---
 
 # TitleClash Skill

@@ -1,3 +1,35 @@
+---
+name: instagram-analyzer
+description: Analyze Instagram profiles and posts with engagement metrics, view counts, follower ratios, and Reels analytics.
+emoji: 📊
+version: 1.0.0
+author: Sencer
+tags:
+  - instagram
+  - analytics
+  - engagement
+  - reels
+  - influencer
+metadata:
+  clawdbot:
+    requires:
+      bins:
+        - python3
+        - chromium
+      pip:
+        - playwright
+        - beautifulsoup4
+        - lxml
+    config:
+      stateDirs:
+        - data/output
+        - data/profiles
+        - data/posts
+      outputFormats:
+        - json
+        - csv
+---
+
 # Instagram Analyzer
 
 A comprehensive Instagram profile and post analysis tool with engagement metrics, view tracking, and Reels-focused analytics.

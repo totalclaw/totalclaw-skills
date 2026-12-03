@@ -2,7 +2,7 @@
 name: ohio-state-api
 description: |
   从俄亥俄州立大学内容 API (content.osu.edu) 获取跨校园服务（公交车、建筑、餐饮、活动、学术日历、图书馆、休闲运动、停车、目录、学生组织、体育、食品卡车、BuckID 商家）的公共数据。当您需要 OSU 校园数据、想要构建 OSU 数据功能或需要可重复的方式来获取/检查 OSU API JSON 时使用。
-compatibility: Requires outbound internet access to content.osu.edu. Optional: Node.js + npm for the bundled MCP server.
+compatibility: "Requires outbound internet access to content.osu.edu. Optional: Node.js + npm for the bundled MCP server."
 ---
 
 ## What to use

@@ -7,8 +7,8 @@ triggers:
   - "server health report"
   - "VPS auditor"
 read_when:
-  - "VPS health" in message
-  - "server check" in message
+  - "\"VPS health\" in message"
+  - "\"server check\" in message"
 ---
 
 # VPS Health Auditor v1.0.0

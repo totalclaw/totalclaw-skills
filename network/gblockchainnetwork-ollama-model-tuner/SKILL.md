@@ -7,8 +7,8 @@ triggers:
   - "fine-tune local LLM"
   - "ollama prompt engineer"
 read_when:
-  - "ollama tune" in message
-  - "model fine-tune" in message
+  - "\"ollama tune\" in message"
+  - "\"model fine-tune\" in message"
 ---
 
 # Ollama Model Tuner v1.0.0

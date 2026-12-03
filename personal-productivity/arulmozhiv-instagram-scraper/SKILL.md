@@ -1,3 +1,31 @@
+---
+name: instagram-scraper
+description: Discover and scrape Instagram profiles from your browser.
+emoji: 📸
+version: 1.0.6
+author: influenza
+tags:
+  - instagram
+  - scraping
+  - social-media
+  - influencer-discovery
+metadata:
+  clawdbot:
+    requires:
+      bins:
+        - python3
+        - chromium
+
+    config:
+      stateDirs:
+        - data/output
+        - data/queue
+        - thumbnails
+      outputFormats:
+        - json
+        - csv
+---
+
 # Instagram Profile Scraper
 
 A browser-based Instagram profile discovery and scraping tool.

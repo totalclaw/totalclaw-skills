@@ -5,7 +5,7 @@ license: MIT
 homepage: https://memepickup.com
 compatibility: Requires internet access plus curl or python3. Works in OpenClaw (on-device) and Manus (Ubuntu sandbox/browser automation).
 user-invocable: true
-metadata: {"author":"memepickup","version":"1.1.0","openclaw":{"emoji":"\ud83c\udfaf","primaryEnv":"MEMEPICKUP_API_KEY","requires":{"env":["MEMEPICKUP_API_KEY"]},"files":["scripts/*"]},"manus":{"category":"dating","env":["MEMEPICKUP_API_KEY"]}}
+metadata: {"author":"memepickup","version":"1.1.0","openclaw":{"emoji":"🎯","primaryEnv":"MEMEPICKUP_API_KEY","requires":{"env":["MEMEPICKUP_API_KEY"]},"files":["scripts/*"]},"manus":{"category":"dating","env":["MEMEPICKUP_API_KEY"]}}
 ---
 
 # MemePickup Wingman

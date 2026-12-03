@@ -7,7 +7,7 @@ triggers:
   - "VPS cost save"
   - "hostinger performance"
 read_when:
-  - "hostinger VPS" in message
+  - "\"hostinger VPS\" in message"
 ---
 
 # Hostinger VPS Optimizer v1.0.0

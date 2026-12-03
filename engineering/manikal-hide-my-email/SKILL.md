@@ -5,7 +5,7 @@ version: "1.0.1"
 homepage: https://github.com/manikal/hide-my-email
 metadata:
   openclaw:
-    emoji: "\U+1F4E7"
+    emoji: "📧"
     os: ["macos"]
     requires:
       bins: ["hme"]

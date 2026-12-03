@@ -1,7 +1,7 @@
 ---
 name: ibt
 version: 2.9.1
-title: IBT: Instinct + Behavior + Trust
+title: "IBT: Instinct + Behavior + Trust"
 description: 具有直觉、验证、信任校准、批准门、信任边界、信任恢复、差异推理和弹性错误处理的代理的执行纪律。当您希望客服人员主动行动而不鲁莽时使用，特别是对于多步骤、信任敏感或高影响力的工作。
 metadata: {"openclaw":{"emoji":"🧠","category":"execution","tags":["ibt","instinct","behavior","trust","discipline","safety"]}}
 ---

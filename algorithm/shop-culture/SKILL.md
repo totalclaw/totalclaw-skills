@@ -3,7 +3,7 @@ name: shop-culture
 description: |
   For the Cult 商店的代理商务技能。使代理商能够浏览和搜索优质生活方式、健康、智能家居和长寿产品，查看详细信息和变体，通过多链支付（Solana、Ethereum、Base、Polygon、Arbitrum、比特币、Dogecoin、Monero）或 x402 结账 (USDC) 创建订单，应用 CULT 代币持有者折扣，并跟踪从付款到交货的订单。当用户想要购买产品、浏览商店、寻找礼物、下订单或跟踪发货时使用。
 license: MIT
-compatibility: Requires network access and an HTTP client (fetch, curl, requests). No API key or env vars required. Browsing, search, checkout, and order status need no authentication. Optional: agent runtimes may supply X-Moltbook-Identity for agent-only endpoints (/agent/me, /agent/me/orders, /agent/me/preferences); do not send or infer identity tokens—use only if the runtime explicitly provides one. Works with Claude, ChatGPT, Cursor, GitHub Copilot, Gemini, Windsurf, Goose, Cline, Roo Code, Molt, OpenClaw, LangChain, and all AgentSkills-compatible agents.
+compatibility: "Requires network access and an HTTP client (fetch, curl, requests). No API key or env vars required. Browsing, search, checkout, and order status need no authentication. Optional: agent runtimes may supply X-Moltbook-Identity for agent-only endpoints (/agent/me, /agent/me/orders, /agent/me/preferences); do not send or infer identity tokens—use only if the runtime explicitly provides one. Works with Claude, ChatGPT, Cursor, GitHub Copilot, Gemini, Windsurf, Goose, Cline, Roo Code, Molt, OpenClaw, LangChain, and all AgentSkills-compatible agents."
 metadata:
   author: forthecult
   version: "1.0.8"

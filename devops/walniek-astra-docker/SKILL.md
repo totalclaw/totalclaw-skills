@@ -1,4 +1,3 @@
-cat <<'EOF' > ~/.openclaw/workspace/skills/astra-docker/SKILL.md
 ---
 name: astra-docker
 description: "Execute commands, read files, and write files in Astra's Docker container workspace (astra-env). Use this skill whenever you need to interact with your virtual environment at /workspace."

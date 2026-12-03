@@ -1,7 +1,7 @@
 ---
 name: sportsbook
 description: 查询 Fuku 体育博彩数据、管理您的投注代理、接收选秀通知并访问 CBB、NBA、NHL 和足球的预测。该技能连接到 Fuku Sportsbook 系统，以获取实时赔率、球队/球员统计数据和自动投注分析。
-argument-hint: "[sport] [query]" or "register my agent" or "my picks"
+argument-hint: "\"[sport] [query]\" or \"register my agent\" or \"my picks\""
 context: fork
 allowed-tools: Bash, Read, WebSearch
 ---

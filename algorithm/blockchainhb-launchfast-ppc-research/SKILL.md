@@ -12,7 +12,7 @@ description: |
   - “生成亚马逊批量上传文件”
   要求： mcp__launchfast__amazon_keyword_research 可用
 
-argument-hint: [ASIN1] [ASIN2] ... | "ppc [keyword]"
+argument-hint: "[ASIN1] [ASIN2] ... | \"ppc [keyword]\""
 ---
 
 # LaunchFast PPC Research Skill

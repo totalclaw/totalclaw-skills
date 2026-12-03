@@ -12,7 +12,7 @@ description: |
   - “寻找新的利基市场”
   要求：mcp__launchfast__research_products可用
 
-argument-hint: [keyword1] [keyword2] [keyword3] ...
+argument-hint: "[keyword1] [keyword2] [keyword3] ..."
 ---
 
 # LaunchFast Product Research Skill

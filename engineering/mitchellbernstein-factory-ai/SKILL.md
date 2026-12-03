@@ -1,7 +1,7 @@
 ---
 name: factory-ai
 description: 使用 Factory AI 的 droid CLI 执行软件工程任务。支持交互模式、执行模式、MCP 服务器和插件。
-metadata: {"clawdbot":{"emoji":"🤖","requires":{"bins":["droid"]}}
+metadata: {"clawdbot":{"emoji":"🤖","requires":{"bins":["droid"]}}}
 ---
 
 # Factory AI Droid CLI

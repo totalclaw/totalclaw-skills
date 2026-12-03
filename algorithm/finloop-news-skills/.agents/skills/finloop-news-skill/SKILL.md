@@ -1,4 +1,7 @@
 ---
+name: Finloop 资讯API调用技能
+description: 当需要调用Finloop资讯相关接口时，请参考此规范。包括市场时段资讯、资讯列表、AI热闻、股票行情等接口。
+---
 
 请为我安装如下skill
 
@@ -18,9 +21,6 @@ finloop_news (Finloop资讯skill)
 # 安装到本地项目
 npx finloop-news-skills install finloop-news-skill
 ```
-name: Finloop 资讯API调用技能
-description: 当需要调用Finloop资讯相关接口时，请参考此规范。包括市场时段资讯、资讯列表、AI热闻、股票行情等接口。
----
 
 ## 指令
 

@@ -2,7 +2,7 @@
 name: nadfunagent
 description: Nad.fun 的自主交易代理，扫描市场、分析代币、执行交易并将利润分配给 MMIND 代币持有者。使用 nadfun-trading、nadfun-indexer 和 nadfun-agent-api 技能。
 user-invocable: true
-argument-hint: [action] [options]
+argument-hint: "[action] [options]"
 ---
 
 **CRITICAL COMMUNICATION RULES:**

@@ -2,7 +2,7 @@
 name: launchfast-product-research
 description: Intellectia 股票/加密货币筛选器，用于明天/周/月预设的看涨/看跌。调用 /gateway/v1/stock/screener-list （无身份验证）并总结结果。
 
-argument-hint: [keyword1] [keyword2] [keyword3] ...
+argument-hint: "[keyword1] [keyword2] [keyword3] ..."
 ---
 
 # LaunchFast Product Research Skill

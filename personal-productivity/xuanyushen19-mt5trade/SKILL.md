@@ -4,7 +4,7 @@ name: mt5-http-trader
 
 description: 调用本地MT5交易HTTP API（信号→草稿→确认）并进行安全确认
 
-metadata: { "openclaw": { "os": \["win32"], "emoji": "📈" } }
+metadata: { "openclaw": { "os": ["win32"], "emoji": "📈" } }
 
 ---
 

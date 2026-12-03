@@ -9,7 +9,7 @@ description: |
   - “查看我的阿里巴巴消息”/“有回复吗？”
   -“与[供应商]跟进”/“与供应商谈判”
 
-argument-hint: [product keyword] | "check replies" | "follow up [supplier name]"
+argument-hint: "[product keyword] | \"check replies\" | \"follow up [supplier name]\""
 ---
 
 # Alibaba Supplier Outreach Skill

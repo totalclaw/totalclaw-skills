@@ -10,7 +10,7 @@ requires:
     - npm
   env:
     - PRIVATE_KEY: Ethereum wallet private key for signing transactions
-    - RPC_URL: Base Sepolia JSON-RPC endpoint (default: https://sepolia.base.org)
+    - RPC_URL: "Base Sepolia JSON-RPC endpoint (default: https://sepolia.base.org)"
   contracts:
     - ShakeEscrow: "0xa33F9fA90389465413FFb880FD41e914b7790C61"
     - AgentRegistry: "0xdF3484cFe3C31FE00293d703f30da1197a16733E"

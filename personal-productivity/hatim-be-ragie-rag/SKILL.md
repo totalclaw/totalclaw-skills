@@ -12,22 +12,22 @@ description: |
   该技能管理整个 Ragie.ai API 生命周期，包括摄取、
   检索和接地答案构建。
 metadata:
-{
-    "openclaw":
-      {
-        "requires":
-          {
-            "bins": ["python3"],
-            "env": ["RAGIE_API_KEY"],
-            "python": ["requests", "python-dotenv"]
-          },
-        "credentials":
-          {
-            "primary": "RAGIE_API_KEY",
-            "description": "API key from https://app.ragie.ai"
-          }
-      }
-  }
+  {
+      "openclaw":
+        {
+          "requires":
+            {
+              "bins": ["python3"],
+              "env": ["RAGIE_API_KEY"],
+              "python": ["requests", "python-dotenv"]
+            },
+          "credentials":
+            {
+              "primary": "RAGIE_API_KEY",
+              "description": "API key from https://app.ragie.ai"
+            }
+        }
+    }
 ---
 
 # Ragie.ai RAG Skill (OpenClaw Optimized)

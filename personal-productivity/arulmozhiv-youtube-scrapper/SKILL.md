@@ -1,3 +1,32 @@
+---
+name: youtube-scrapper
+description: Discover and scrape YouTube channels from your browser.
+emoji: 📺
+version: 1.0.2
+author: influenza
+tags:
+  - youtube
+  - scraping
+  - social-media
+  - channel-discovery
+  - influencer-discovery
+metadata:
+  clawdbot:
+    requires:
+      bins:
+        - python3
+        - chromium
+
+    config:
+      stateDirs:
+        - data/output
+        - data/queue
+        - thumbnails
+      outputFormats:
+        - json
+        - csv
+---
+
 # YouTube Channel Scraper
 
 A browser-based YouTube channel discovery and scraping tool.

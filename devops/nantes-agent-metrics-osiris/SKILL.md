@@ -2,7 +2,7 @@
 name: agent-metrics
 version: 1.0.3
 description: AI 代理的可观察性和指标 - 跟踪调用、错误、延迟
-metadata: {"openclaw": {"emoji": "📊", "category": "utility", "requires": {"bins": ["python"], "pip": ["psutil"]}, "homepage": "https://github.com"}
+metadata: {"openclaw": {"emoji": "📊", "category": "utility", "requires": {"bins": ["python"], "pip": ["psutil"]}, "homepage": "https://github.com"}}
 ---
 
 # Agent Metrics Skill

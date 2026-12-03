@@ -8,7 +8,7 @@ requirements:
 
 commands:
   summary:
-    description: Get the summary of user's computer activity (Privacy: Outputs raw window titles by default)
+    description: "Get the summary of user's computer activity (Privacy: Outputs raw window titles by default)"
     handler: node scripts/fetch_activity.js --hours 24
 ---
 

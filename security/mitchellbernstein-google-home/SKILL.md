@@ -1,7 +1,7 @@
 ---
 name: google-home
 description: 使用curl 和 jq 通过 Google 智能设备管理 API 控制 Google Nest 设备（恒温器、摄像头、门铃）。
-metadata: {"clawdbot":{"emoji":"🏠","requires":{"bins":["curl","jq"]}}
+metadata: {"clawdbot":{"emoji":"🏠","requires":{"bins":["curl","jq"]}}}
 ---
 
 # Google Home / Nest CLI
