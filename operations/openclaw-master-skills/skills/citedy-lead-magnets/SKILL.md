@@ -5,6 +5,10 @@ description: >
   Generate AI-powered lead magnets — checklists, swipe files, and frameworks
   that convert visitors into subscribers. PDF generation with optional AI
   illustrations. No competitors in any MCP/skill store. Powered by Citedy.
+description_zh: "生成 AI 驱动的潜在客户磁石——将访客转化为订阅者的清单、话术文件和框架。支持 PDF 生成，可选 AI 插图。在任何 MCP/技能商店中都没有竞争对手。由 Citedy 提供支持。"
+description_ar: "أنشئ مغناطيسات عملاء مدعومة بالذكاء الاصطناعي — قوائم مراجعة وملفات swipe وأطر تحوّل الزوار إلى مشتركين. إنشاء PDF مع رسوم توضيحية اختيارية بالذكاء الاصطناعي. لا منافسين في أي متجر MCP أو مهارات. مدعوم بـ Citedy."
+description_ms: "Jana magnet petunjuk berkuasa AI — senarai semak, fail swipe, dan rangka kerja yang menukar pelawat menjadi pelanggan. Penjanaan PDF dengan ilustrasi AI pilihan. Tiada pesaing dalam mana-mana kedai MCP/kemahiran. Dikuasakan oleh Citedy."
+description_vi: "Tạo lead magnet bằng AI — danh sách kiểm tra, swipe file và khung chuyển đổi khách truy cập thành người đăng ký. Tạo PDF với hình minh họa AI tùy chọn. Không có đối thủ trong bất kỳ cửa hàng MCP/kỹ năng nào. Được cung cấp bởi Citedy."
 version: "1.0.0"
 author: Citedy
 tags:

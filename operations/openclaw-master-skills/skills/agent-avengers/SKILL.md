@@ -4,6 +4,10 @@ description: |
   올인원 멀티에이전트 오케스트레이션. 복잡한 태스크를 자동으로 분해하고, 전문 에이전트들을 즉석에서 생성/스폰하여 병렬 처리 후 결과를 통합합니다.
   
   TRIGGERS: avengers assemble, 어벤저스, agent-avengers, 멀티에이전트 자동화, 에이전트 팀 구성, 자동 에이전트
+description_zh: "一体化多智能体编排。自动分解复杂任务，即时创建/生成专业智能体，并行处理后整合结果。触发词：avengers assemble、复仇者、agent-avengers、多智能体自动化、智能体团队组建、自动智能体"
+description_ar: "تنسيق متعدد الوكلاء شامل في حزمة واحدة. يقسّم المهام المعقدة تلقائيًا، وينشئ وكلاء متخصصين ويشغّلهم فورًا لمعالجتها بالتوازي، ثم يدمج النتائج. TRIGGERS: avengers assemble، Avengers، agent-avengers، أتمتة متعددة الوكلاء، تكوين فريق وكلاء، وكيل تلقائي"
+description_ms: "Orkestrasi berbilang ejen semua-dalam-satu. Memecahkan tugas kompleks secara automatik, mencipta/melancarkan ejen pakar serta-merta untuk pemprosesan selari, kemudian menggabungkan hasilnya. TRIGGERS: avengers assemble, Avengers, agent-avengers, automasi berbilang ejen, pembentukan pasukan ejen, ejen automatik"
+description_vi: "Điều phối đa tác tử tất cả trong một. Tự động phân rã các tác vụ phức tạp, tạo/khởi chạy ngay các tác tử chuyên biệt để xử lý song song rồi tổng hợp kết quả. TRIGGERS: avengers assemble, Avengers, agent-avengers, tự động hóa đa tác tử, lập đội tác tử, tác tử tự động"
 version: 1.0.0
 author: 카라얀
 ---

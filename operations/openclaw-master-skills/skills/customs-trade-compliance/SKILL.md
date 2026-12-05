@@ -8,6 +8,10 @@ description: >
   FTA utilisation, and penalty mitigation. Use when handling customs clearance,
   tariff classification, trade compliance, import/export documentation, or
   duty optimisation.
+description_zh: "涵盖多司法管辖区的海关单证、关税归类、关税优化、受限方筛查和监管合规的体系化专业知识。由拥有 15 年以上经验的贸易合规专家提供。包括 HS 归类逻辑、Incoterms 应用、FTA 利用和处罚缓解。适用于处理清关、关税归类、贸易合规、进出口单证或关税优化。"
+description_ar: "خبرة مقننة في التوثيق الجمركي وتصنيف التعريفات وتحسين الرسوم وفحص الأطراف المحظورة والامتثال التنظيمي عبر ولايات قضائية متعددة. مستمدة من متخصصي امتثال تجاري بخبرة تزيد على 15 عامًا. تشمل منطق تصنيف HS وتطبيق Incoterms واستخدام اتفاقيات التجارة الحرة وتخفيف العقوبات. استخدمها عند التعامل مع التخليص الجمركي أو تصنيف التعريفات أو الامتثال التجاري أو توثيق الاستيراد والتصدير أو تحسين الرسوم."
+description_ms: "Kepakaran terkodifikasi untuk dokumentasi kastam, klasifikasi tarif, pengoptimuman duti, saringan pihak terhad, dan pematuhan kawal selia merentas pelbagai bidang kuasa. Berdasarkan pakar pematuhan perdagangan berpengalaman 15+ tahun. Merangkumi logik klasifikasi HS, penggunaan Incoterms, pemanfaatan FTA, dan pengurangan penalti. Gunakan apabila mengendalikan pelepasan kastam, klasifikasi tarif, pematuhan perdagangan, dokumentasi import/eksport, atau pengoptimuman duti."
+description_vi: "Chuyên môn được hệ thống hóa về chứng từ hải quan, phân loại thuế quan, tối ưu thuế, sàng lọc bên bị hạn chế và tuân thủ quy định trên nhiều khu vực pháp lý. Được xây dựng từ các chuyên gia tuân thủ thương mại với hơn 15 năm kinh nghiệm. Bao gồm logic phân loại HS, áp dụng Incoterms, sử dụng FTA và giảm thiểu hình phạt. Dùng khi xử lý thông quan, phân loại thuế quan, tuân thủ thương mại, chứng từ xuất nhập khẩu hoặc tối ưu thuế."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

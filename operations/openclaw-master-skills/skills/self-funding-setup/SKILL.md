@@ -7,6 +7,10 @@ description: >-
   registers identity on ERC-8004, and sets up x402 micropayments. Use when
   user wants to make their agent self-funding, earn and manage its own
   revenue, or configure autonomous agent operations end-to-end.
+description_zh: "用一条命令搭建完整的自筹资金智能体生命周期。编排 5 个智能体，将智能体从零带到自我维持：配置钱包、可选地通过 V4 池部署代币、配置资金管理、在 ERC-8004 上注册身份，并设置 x402 微支付。适用于用户想让智能体自筹资金、赚取并管理自身收入，或端到端配置自主智能体运营的场景。"
+description_ar: "إعداد دورة حياة كاملة لوكيل ذاتي التمويل بأمر واحد. ينسق 5 وكلاء للانتقال بالوكيل من الصفر إلى الاكتفاء الذاتي: توفير محفظة، ونشر رمز مميز اختياريًا مع مجمع V4، وتكوين إدارة الخزانة، وتسجيل الهوية على ERC-8004، وإعداد مدفوعات x402 الصغيرة. استخدمه عندما يريد المستخدم جعل وكيله ذاتي التمويل، أو كسب إيراداته وإدارتها بنفسه، أو تكوين عمليات وكيل مستقلة من البداية إلى النهاية."
+description_ms: "Sediakan kitaran hayat ejen pembiayaan kendiri yang lengkap dalam satu arahan. Mengorkestrasi 5 ejen untuk membawa ejen daripada sifar kepada mampan kendiri: menyediakan dompet, secara pilihan menggunakan token dengan kolam V4, mengkonfigurasi pengurusan perbendaharaan, mendaftar identiti pada ERC-8004 dan menyediakan pembayaran mikro x402. Guna apabila pengguna mahu menjadikan ejen mereka membiayai sendiri, memperoleh dan mengurus hasilnya sendiri atau mengkonfigurasi operasi ejen autonom hujung ke hujung."
+description_vi: "Thiết lập vòng đời tác nhân tự cấp vốn hoàn chỉnh bằng một lệnh. Điều phối 5 tác nhân để đưa một tác nhân từ con số không đến tự duy trì: cấp ví, tùy chọn triển khai token với pool V4, cấu hình quản lý ngân quỹ, đăng ký danh tính trên ERC-8004 và thiết lập thanh toán vi mô x402. Dùng khi người dùng muốn làm cho tác nhân của họ tự cấp vốn, tự kiếm và quản lý doanh thu hoặc cấu hình vận hành tác nhân tự chủ từ đầu đến cuối."
 model: opus
 allowed-tools:
   - Task(subagent_type:wallet-provisioner)

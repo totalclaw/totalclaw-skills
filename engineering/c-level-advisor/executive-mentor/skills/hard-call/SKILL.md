@@ -1,10 +1,10 @@
 ---
 name: "hard-call"
 description: "/em -hard-call — Framework for Decisions With No Good Options"
-description_zh: "/em -hard-call — 无优选项决策框架"
-description_ar: "/em -hard-call — إطار للقرارات التي لا خيارات جيدة لها"
+description_zh: "/em -hard-call — 没有好选项的决策框架"
+description_ar: "/em -hard-call — إطار للقرارات التي لا خيارات جيدة فيها"
 description_ms: "/em -hard-call — Rangka Kerja untuk Keputusan Tanpa Pilihan Baik"
-description_vi: "/em -hard-call — Khung cho các quyết định không có lựa chọn tốt"
+description_vi: "/em -hard-call — Khung cho quyết định không có lựa chọn tốt"
 ---
 
 # /em:hard-call — Framework for Decisions With No Good Options

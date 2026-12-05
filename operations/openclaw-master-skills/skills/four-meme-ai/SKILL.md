@@ -2,6 +2,10 @@
 name: four-meme-ai
 description: |
   CLI tool for creating and trading meme tokens on Four.Meme (BSC), with structured JSON outputs for config, token details, pricing quotes, on-chain events, and TaxToken fee configuration.
+description_zh: "用于在Four.Meme（BSC）上创建和交易模因代币的CLI工具，提供结构化JSON输出，涵盖配置、代币详情、价格报价、链上事件和TaxToken费用配置。"
+description_ar: "أداة سطر أوامر لإنشاء رموز meme الميمية وتداولها على Four.Meme (BSC)، مع مخرجات JSON منظمة للإعدادات وتفاصيل الرموز وعروض الأسعار وأحداث السلسلة وإعداد رسوم TaxToken."
+description_ms: "Alat CLI untuk mencipta dan berdagang token meme di Four.Meme (BSC), dengan output JSON berstruktur untuk konfigurasi, butiran token, sebut harga harga, peristiwa on-chain dan konfigurasi yuran TaxToken."
+description_vi: "Công cụ CLI để tạo và giao dịch token meme trên Four.Meme (BSC), với đầu ra JSON có cấu trúc cho cấu hình, chi tiết token, báo giá, sự kiện on-chain và cấu hình phí TaxToken."
 
   
 

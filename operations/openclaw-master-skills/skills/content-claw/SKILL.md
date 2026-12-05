@@ -2,6 +2,14 @@
 name: contentclaw
 description: |
   Turn papers, podcasts, and case studies into publish-ready social posts, infographics, and diagrams. Discovers trending topics via Exa, generates content with spec-first recipes, and creates images with fal.ai. Trigger on: "make a post from this", "turn this into content", "generate content", "discover topics", content recipes, brand graphs.
+description_zh: >-
+  将论文、播客和案例研究转化为可直接发布的社交帖子、信息图和图表。通过 Exa 发现热门话题，使用规格优先的配方生成内容，并用 fal.ai 创建图像。触发词："make a post from this"、"turn this into content"、"generate content"、"discover topics"、内容配方、品牌图谱。
+description_ar: >-
+  حوّل الأوراق والبودكاست ودراسات الحالة إلى منشورات اجتماعية جاهزة للنشر ورسوم معلوماتية ومخططات. يكتشف الموضوعات الرائجة عبر Exa، وينشئ المحتوى بوصفات تبدأ بالمواصفات، ويصنع الصور باستخدام fal.ai. فعّله عند: "make a post from this"، "turn this into content"، "generate content"، "discover topics"، وصفات المحتوى، رسوم العلامة التجارية.
+description_ms: >-
+  Tukar kertas, podcast dan kajian kes menjadi catatan sosial sedia terbit, infografik dan rajah. Menemui topik trending melalui Exa, menjana kandungan dengan resipi spec-first, dan mencipta imej dengan fal.ai. Cetusan pada: "make a post from this", "turn this into content", "generate content", "discover topics", resipi kandungan, graf jenama.
+description_vi: >-
+  Biến bài báo, podcast và nghiên cứu điển hình thành bài đăng xã hội, đồ họa thông tin và sơ đồ sẵn sàng xuất bản. Khám phá chủ đề thịnh hành qua Exa, tạo nội dung với công thức ưu tiên thông số kỹ thuật và tạo hình ảnh với fal.ai. Kích hoạt khi: "make a post from this", "turn this into content", "generate content", "discover topics", công thức nội dung, đồ thị thương hiệu.
 version: 0.0.1
 metadata:
   openclaw:

@@ -4,6 +4,10 @@ description: >
   Search for people using natural language queries with the Nyne Search API. Find professionals by
   role, company, location, industry, or any combination. Supports custom filters, AI relevance scoring,
   contact enrichment (emails + phones), pagination, and three search tiers (light, medium, premium). Async with polling.
+description_zh: "使用Nyne Search API通过自然语言查询来搜索人员。可按职位、公司、地点、行业或任意组合查找专业人士。支持自定义筛选、AI相关性评分、联系人信息补充（邮箱+电话）、分页，以及三个搜索层级（轻量、中等、高级）。异步并轮询。"
+description_ar: "ابحث عن الأشخاص باستخدام استعلامات باللغة الطبيعية عبر Nyne Search API. اعثر على المهنيين حسب الدور أو الشركة أو الموقع أو القطاع أو أي مزيج منها. يدعم عوامل تصفية مخصصة وتقييم الصلة بالذكاء الاصطناعي وإثراء بيانات الاتصال (البريد الإلكتروني والهاتف) وتقسيم الصفحات وثلاثة مستويات بحث (خفيف ومتوسط ومميز). غير متزامن مع الاستطلاع."
+description_ms: "Cari individu menggunakan pertanyaan bahasa semula jadi dengan API Nyne Search. Cari profesional mengikut peranan, syarikat, lokasi, industri atau mana-mana gabungan. Menyokong penapis tersuai, penilaian kerelevanan AI, pengayaan kenalan (e-mel + telefon), penomboran halaman dan tiga tahap carian (ringan, sederhana, premium). Asinkron dengan pengundian."
+description_vi: "Tìm kiếm người bằng truy vấn ngôn ngữ tự nhiên với Nyne Search API. Tìm chuyên gia theo vai trò, công ty, địa điểm, ngành hoặc bất kỳ kết hợp nào. Hỗ trợ bộ lọc tùy chỉnh, chấm điểm liên quan bằng AI, làm giàu thông tin liên hệ (email + số điện thoại), phân trang và ba cấp tìm kiếm (light, medium, premium). Bất đồng bộ kèm polling."
 ---
 
 # Nyne Search Skill

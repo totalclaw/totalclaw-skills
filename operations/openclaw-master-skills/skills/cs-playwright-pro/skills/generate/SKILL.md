@@ -4,6 +4,14 @@ description: >-
   Generate Playwright tests. Use when user says "write tests", "generate tests",
   "add tests for", "test this component", "e2e test", "create test for",
   "test this page", or "test this feature".
+description_zh: >-
+  生成 Playwright 测试。当用户说 "write tests"、"generate tests"、"add tests for"、"test this component"、"e2e test"、"create test for"、"test this page" 或 "test this feature" 时使用。
+description_ar: >-
+  أنشئ اختبارات Playwright. استخدمه عندما يقول المستخدم "write tests"، "generate tests"، "add tests for"، "test this component"، "e2e test"، "create test for"، "test this page"، أو "test this feature".
+description_ms: >-
+  Jana ujian Playwright. Gunakan apabila pengguna berkata "write tests", "generate tests", "add tests for", "test this component", "e2e test", "create test for", "test this page", atau "test this feature".
+description_vi: >-
+  Tạo bài kiểm thử Playwright. Dùng khi người dùng nói "write tests", "generate tests", "add tests for", "test this component", "e2e test", "create test for", "test this page" hoặc "test this feature".
 ---
 
 # Generate Playwright Tests

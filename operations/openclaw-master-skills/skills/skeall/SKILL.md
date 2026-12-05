@@ -4,6 +4,13 @@ description: |
   Agent Skills (SKILL.md) builder, auditor, and improver for cross-platform LLM agents.
   Use for "skeall", "build a skill", "create skill", "improve skill", "audit skill",
   "skill review", or any SKILL.md question. Follows agentskills.io standard.
+description_zh: "面向跨平台 LLM 智能体的 Agent Skills（SKILL.md）构建器、审计器和改进器。适用于“skeall”、“build a skill”、“create skill”、“improve skill”、“audit skill”、“skill review”或任何 SKILL.md 相关问题。遵循 agentskills.io 标准。"
+description_ar: >-
+  أداة بناء وتدقيق وتحسين مهارات الوكلاء (SKILL.md) لوكلاء نماذج اللغة الكبيرة عبر المنصات. استخدمها لـ "skeall"، "build a skill"، "create skill"، "improve skill"، "audit skill"، "skill review"، أو أي سؤال عن SKILL.md. تتبع معيار agentskills.io.
+description_ms: >-
+  Pembina, pengaudit dan penambah baik Agent Skills (SKILL.md) untuk agen LLM merentas platform. Digunakan untuk "skeall", "build a skill", "create skill", "improve skill", "audit skill", "skill review", atau sebarang soalan SKILL.md. Mengikut standard agentskills.io.
+description_vi: >-
+  Trình xây dựng, kiểm toán và cải thiện Agent Skills (SKILL.md) cho các tác nhân LLM đa nền tảng. Dùng cho "skeall", "build a skill", "create skill", "improve skill", "audit skill", "skill review" hoặc bất kỳ câu hỏi nào về SKILL.md. Tuân theo tiêu chuẩn agentskills.io.
 ---
 
 # Skeall

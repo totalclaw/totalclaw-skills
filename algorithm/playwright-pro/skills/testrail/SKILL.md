@@ -4,6 +4,13 @@ description: >-
   Sync tests with TestRail. Use when user mentions "testrail", "test management",
   "test cases", "test run", "sync test cases", "push results to testrail",
   or "import from testrail".
+description_zh: "将测试与 TestRail 同步。当用户提到“testrail”、“测试管理”、“测试用例”、“测试运行”、“同步测试用例”、“将结果推送到 testrail”或“从 testrail 导入”时使用。"
+description_ar: >-
+  مزامنة الاختبارات مع TestRail. استخدمه عندما يذكر المستخدم "testrail" أو "test management" أو "test cases" أو "test run" أو "sync test cases" أو "push results to testrail" أو "import from testrail".
+description_ms: >-
+  Segerakkan ujian dengan TestRail. Gunakan apabila pengguna menyebut "testrail", "test management", "test cases", "test run", "sync test cases", "push results to testrail", atau "import from testrail".
+description_vi: >-
+  Đồng bộ bài kiểm thử với TestRail. Dùng khi người dùng nhắc đến "testrail", "test management", "test cases", "test run", "sync test cases", "push results to testrail" hoặc "import from testrail".
 ---
 
 # TestRail Integration

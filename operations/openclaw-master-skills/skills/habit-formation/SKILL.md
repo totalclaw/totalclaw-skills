@@ -2,6 +2,10 @@
 name: habit-formation
 description: >-
   Evidence-based techniques for building habits and changing behavior. Use when someone wants to start exercising, quit a bad habit, build a daily practice, or has repeatedly failed to make a change stick.
+description_zh: "基于证据的习惯养成和行为改变技巧。当有人想要开始锻炼、戒除坏习惯、建立日常练习，或反复无法坚持改变时使用。"
+description_ar: "تقنيات قائمة على الأدلة لبناء العادات وتغيير السلوك. استخدمها عندما يريد شخص بدء التمرين، أو الإقلاع عن عادة سيئة، أو بناء ممارسة يومية، أو فشل مرارًا في تثبيت تغيير."
+description_ms: "Teknik berasaskan bukti untuk membina tabiat dan mengubah tingkah laku. Gunakan apabila seseorang mahu mula bersenam, berhenti daripada tabiat buruk, membina amalan harian atau telah berulang kali gagal mengekalkan perubahan."
+description_vi: "Các kỹ thuật dựa trên bằng chứng để xây dựng thói quen và thay đổi hành vi. Dùng khi ai đó muốn bắt đầu tập thể dục, từ bỏ thói quen xấu, xây dựng thói quen hàng ngày hoặc đã nhiều lần thất bại trong việc duy trì thay đổi."
 metadata:
   category: mind
   tagline: >-

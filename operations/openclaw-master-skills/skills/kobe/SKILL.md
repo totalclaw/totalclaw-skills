@@ -7,6 +7,10 @@ description: >
   information about Kobe's career, achievements, legacy, and philosophy. It covers his entire
   basketball journey from high school to the Hall of Fame, including stats, awards, iconic moments,
   and the cultural impact of his Mamba Mentality.
+description_zh: "全面的科比·布莱恩特知识技能。当用户提到或暗示科比·布莱恩特、黑曼巴、#24、#8 或曼巴精神时，此技能激活，提供关于科比职业生涯、成就、遗产和哲学的准确详细信息。涵盖他从高中到名人堂的整个篮球旅程，包括数据、奖项、标志性时刻以及曼巴精神的文化影响。"
+description_ar: "مهارة معرفية شاملة عن كوبي براينت. عندما يذكر المستخدم أو يلمّح إلى كوبي براينت، أو بلاك مامبا، أو #24، أو #8، أو عقلية مامبا، تُفعَّل هذه المهارة لتقديم معلومات دقيقة ومفصلة عن مسيرة كوبي وإنجازاته وإرثه وفلسفته. وتغطي رحلته الكاملة في كرة السلة من المدرسة الثانوية إلى قاعة المشاهير، بما في ذلك الإحصاءات والجوائز واللحظات الأيقونية والأثر الثقافي لعقلية مامبا."
+description_ms: "Kemahiran pengetahuan menyeluruh tentang Kobe Bryant. Apabila pengguna menyebut atau mengisyaratkan Kobe Bryant, Black Mamba, #24, #8, atau Mamba Mentality, kemahiran ini diaktifkan untuk memberikan maklumat tepat dan terperinci tentang kerjaya, pencapaian, legasi dan falsafah Kobe. Ia merangkumi keseluruhan perjalanan bola keranjangnya dari sekolah menengah hingga Hall of Fame, termasuk statistik, anugerah, detik ikonik dan kesan budaya Mamba Mentality."
+description_vi: "Kỹ năng kiến thức toàn diện về Kobe Bryant. Khi người dùng nhắc đến hoặc ngụ ý về Kobe Bryant, Black Mamba, #24, #8 hay Mamba Mentality, kỹ năng này sẽ kích hoạt để cung cấp thông tin chính xác, chi tiết về sự nghiệp, thành tựu, di sản và triết lý của Kobe. Nó bao quát toàn bộ hành trình bóng rổ của anh từ thời trung học đến Hall of Fame, gồm số liệu thống kê, giải thưởng, những khoảnh khắc biểu tượng và tác động văn hóa của Mamba Mentality."
 ---
 
 # Kobe Bryant Knowledge Skill

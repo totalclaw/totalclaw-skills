@@ -5,6 +5,10 @@ description: >
   with safety enforcement, webhooks, inventory generation, and a full CLI wrapper.
   Lights, climate, locks, presence, weather, calendars, notifications, TTS, scripts,
   automations, and more.
+description_zh: "面向 AI 代理的权威 Home Assistant 技能。通过 REST API 控制 25+ 实体域，具备安全强制执行、webhook、清单生成和完整的 CLI 封装。灯光、气候、门锁、存在检测、天气、日历、通知、TTS、脚本、自动化等。"
+description_ar: "مهارة Home Assistant المرجعية لوكلاء الذكاء الاصطناعي. تحكم في أكثر من 25 نطاق كيان عبر REST API مع إنفاذ السلامة وخطافات الويب وإنشاء الجرد ومغلّف سطر أوامر كامل. الإضاءة والمناخ والأقفال والحضور والطقس والتقويمات والإشعارات وTTS والسكربتات والأتمتات والمزيد."
+description_ms: "Kemahiran Home Assistant muktamad untuk ejen AI. Kawal lebih 25 domain entiti melalui REST API dengan penguatkuasaan keselamatan, webhook, penjanaan inventori dan pembalut CLI penuh. Lampu, iklim, kunci, kehadiran, cuaca, kalendar, pemberitahuan, TTS, skrip, automasi dan banyak lagi."
+description_vi: "Kỹ năng Home Assistant tối thượng cho các tác nhân AI. Điều khiển hơn 25 miền thực thể qua REST API với thực thi an toàn, webhook, tạo kiểm kê và trình bao CLI đầy đủ. Đèn, khí hậu, khóa, hiện diện, thời tiết, lịch, thông báo, TTS, script, tự động hóa và hơn thế nữa."
 metadata: {"openclaw":{"emoji":"🏠","requires":{"env":["HA_URL","HA_TOKEN"],"bins":["curl","jq"]},"optionalBins":["node"],"primaryEnv":"HA_TOKEN","configPaths":["$HOME/.config/homeassistant/config.json",".env"]}}
 ---
 

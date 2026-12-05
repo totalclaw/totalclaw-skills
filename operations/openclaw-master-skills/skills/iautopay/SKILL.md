@@ -7,6 +7,10 @@ description: |
   - Checking user account information and usage statistics
   - Checking server information and pricing
   - Integrating crypto payments for API access
+description_zh: "使用 Base 链上的 USDC 从 iAutoPay Fact API 购买 API 密钥。在以下情况使用此技能：- 为 AI 代理支付服务购买 API 密钥 - 管理 API 密钥订阅（1/7/30 天）- 检查用户账户信息和使用统计 - 检查服务器信息和定价 - 集成加密货币支付以获取 API 访问权限"
+description_ar: "شراء مفاتيح API من iAutoPay Fact API باستخدام USDC على سلسلة Base. استخدم هذه المهارة عند: - شراء مفاتيح API لخدمات دفع وكلاء الذكاء الاصطناعي - إدارة اشتراكات مفاتيح API (1/7/30 يومًا) - التحقق من معلومات حساب المستخدم وإحصاءات الاستخدام - التحقق من معلومات الخادم والتسعير - دمج مدفوعات العملات المشفرة للوصول إلى API"
+description_ms: "Beli kunci API daripada iAutoPay Fact API menggunakan USDC pada rantaian Base. Gunakan kemahiran ini apabila: - Membeli kunci API untuk perkhidmatan pembayaran ejen AI - Mengurus langganan kunci API (1/7/30 hari) - Menyemak maklumat akaun pengguna dan statistik penggunaan - Menyemak maklumat pelayan dan harga - Menyepadukan pembayaran kripto untuk akses API"
+description_vi: "Mua khóa API từ iAutoPay Fact API bằng USDC trên chuỗi Base. Dùng kỹ năng này khi: - Mua khóa API cho dịch vụ thanh toán tác nhân AI - Quản lý đăng ký khóa API (1/7/30 ngày) - Kiểm tra thông tin tài khoản người dùng và thống kê sử dụng - Kiểm tra thông tin máy chủ và giá cả - Tích hợp thanh toán crypto để truy cập API"
 ---
 
 # iAutoPay Fact API

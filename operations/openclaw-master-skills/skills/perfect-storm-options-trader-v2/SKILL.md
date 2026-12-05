@@ -10,6 +10,13 @@ description: >
   decision. Relevant when integrating OpenClaw with Alpaca (paper) via API/MCP,
   when writing/validating risk_config.yaml constraints, and when producing
   auditable trade decision objects (ENTER / HOLD / EXIT / SKIP).
+description_zh: "面向“完美风暴”策略的自主但风险受限的期权交易智能体规范（仅限模拟交易）。适用于配置、运营或评估基于 TotalClaw 的自主期权交易者，该交易者扫描经批准的标的范围、评定 PS+/PS- 形态、选择流动性好的多头看涨/看跌合约、保守确定仓位规模、执行严格的每日风险控制，并记录每项决策。适用于通过 API/MCP 将 TotalClaw 与 Alpaca（模拟）集成、编写/验证 risk_config.yaml 约束，以及生成可审计的交易决策对象（ENTER / HOLD / EXIT / SKIP）时。"
+description_ar: >-
+  مواصفات وكيل تداول خيارات مستقل لكن محدود المخاطر لاستراتيجية "Perfect Storm" (التداول الورقي فقط). استخدمها عند تهيئة أو تشغيل أو تقييم متداول خيارات تقديري قائم على TotalClaw يمسح كونًا معتمدًا، ويقيّم إعدادات PS+/PS-، ويختار عقود شراء/بيع طويلة سائلة، ويحدد الأحجام بشكل متحفظ، ويفرض ضوابط مخاطر يومية صارمة، ويسجل كل قرار. ذات صلة عند دمج TotalClaw مع Alpaca (ورقي) عبر API/MCP، وعند كتابة/التحقق من قيود risk_config.yaml، وعند إنتاج كائنات قرارات تداول قابلة للتدقيق (ENTER / HOLD / EXIT / SKIP).
+description_ms: >-
+  Spesifikasi ejen dagangan opsyen autonomi tetapi terikat risiko untuk strategi "Perfect Storm" (dagangan kertas sahaja). Guna apabila mengkonfigurasi, mengendalikan, atau menilai pedagang opsyen budi bicara berasaskan TotalClaw yang mengimbas alam semesta yang diluluskan, menilai persediaan PS+/PS-, memilih kontrak panggilan/letak panjang yang likuid, menetapkan saiz secara konservatif, menguatkuasakan kawalan risiko harian yang ketat, dan merekod setiap keputusan. Relevan apabila menyepadukan TotalClaw dengan Alpaca (kertas) melalui API/MCP, apabila menulis/mengesahkan kekangan risk_config.yaml, dan apabila menghasilkan objek keputusan dagangan boleh audit (ENTER / HOLD / EXIT / SKIP).
+description_vi: >-
+  Đặc tả tác nhân giao dịch quyền chọn tự động nhưng giới hạn rủi ro cho chiến lược "Perfect Storm" (chỉ giao dịch giấy). Dùng khi cấu hình, vận hành hoặc đánh giá nhà giao dịch quyền chọn tùy ý dựa trên TotalClaw, quét danh mục được phê duyệt, chấm điểm thiết lập PS+/PS-, chọn hợp đồng call/put mua dài hạn có thanh khoản, định cỡ thận trọng, thực thi kiểm soát rủi ro hàng ngày nghiêm ngặt và ghi nhật ký mọi quyết định. Liên quan khi tích hợp TotalClaw với Alpaca (giấy) qua API/MCP, khi viết/xác thực ràng buộc risk_config.yaml, và khi tạo đối tượng quyết định giao dịch có thể kiểm toán (ENTER / HOLD / EXIT / SKIP).
 tags:
   - trading
   - options

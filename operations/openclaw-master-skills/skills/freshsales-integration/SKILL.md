@@ -2,6 +2,10 @@
 name: freshsales
 description: |
   Freshsales integration. Manage crm and sales data, records, and workflows. Use when the user wants to interact with Freshsales data.
+description_zh: "Freshsales集成。管理CRM和销售数据、记录及工作流。适用于用户希望与Freshsales数据交互的情况。"
+description_ar: "تكامل Freshsales. إدارة بيانات CRM والمبيعات والسجلات وسير العمل. استخدمها عندما يريد المستخدم التفاعل مع بيانات Freshsales."
+description_ms: "Integrasi Freshsales. Urus data CRM dan jualan, rekod dan aliran kerja. Gunakan apabila pengguna mahu berinteraksi dengan data Freshsales."
+description_vi: "Tích hợp Freshsales. Quản lý dữ liệu CRM và bán hàng, bản ghi và quy trình làm việc. Dùng khi người dùng muốn tương tác với dữ liệu Freshsales."
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

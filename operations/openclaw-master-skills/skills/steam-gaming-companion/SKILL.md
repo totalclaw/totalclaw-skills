@@ -4,6 +4,10 @@ description: >
   Steam & PC Gaming Companion — full Steam Web API integration for library management,
   play recommendations, wishlist sale monitoring, achievement tracking, and game info lookup.
   The first real Steam API skill on ClawHub.
+description_zh: "Steam 与 PC 游戏伴侣——完整的 Steam Web API 集成，用于库管理、游玩推荐、愿望单促销监控、成就跟踪和游戏信息查询。ClawHub 上首个真正的 Steam API 技能。"
+description_ar: "رفيق Steam وألعاب الكمبيوتر — تكامل كامل مع Steam Web API لإدارة المكتبة، وتوصيات اللعب، ومراقبة تخفيضات قائمة الرغبات، وتتبع الإنجازات، والبحث عن معلومات الألعاب. أول مهارة حقيقية لـ Steam API على ClawHub."
+description_ms: "Rakan Steam & Permainan PC — integrasi penuh Steam Web API untuk pengurusan pustaka, cadangan permainan, pemantauan jualan senarai hasrat, penjejakan pencapaian dan carian maklumat permainan. Kemahiran Steam API sebenar pertama di ClawHub."
+description_vi: "Bạn đồng hành Steam & PC Gaming — tích hợp đầy đủ Steam Web API để quản lý thư viện, gợi ý chơi, theo dõi giảm giá danh sách mong muốn, theo dõi thành tích và tra cứu thông tin trò chơi. Kỹ năng Steam API thực sự đầu tiên trên ClawHub."
 version: 1.0.0
 tags:
   - gaming

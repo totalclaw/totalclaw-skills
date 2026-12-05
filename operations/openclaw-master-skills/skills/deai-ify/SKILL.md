@@ -8,6 +8,14 @@ description: |
   Covers: perplexity/burstiness metrics, Unicode artifacts, 24+ AI vocabulary
   patterns, structural tells, and surgical humanization techniques. Includes
   detection benchmarks for GPT-4o, Claude, Gemini models.
+description_zh: >-
+  去除文本中 AI 生成写作的痕迹。在编辑或审阅文本、使其听起来更自然、更像人类所写时使用。结合维基百科的"AI 写作迹象"指南与 2025-2026 年取证检测研究。涵盖：困惑度/突发性指标、Unicode 痕迹、24 种以上 AI 词汇模式、结构性破绽，以及精准的人性化技巧。包含针对 GPT-4o、Claude、Gemini 模型的检测基准。
+description_ar: >-
+  إزالة آثار الكتابة المولدة بالذكاء الاصطناعي من النص. استخدمها عند تحرير أو مراجعة نص لجعله يبدو أكثر طبيعية وكأنه مكتوب بشريًا. تجمع بين دليل ويكيبيديا "علامات الكتابة بالذكاء الاصطناعي" وأبحاث الكشف الجنائي 2025-2026. تغطي: مقاييس الحيرة/التفاوت، والآثار اليونيكودية، وأكثر من 24 نمطًا من مفردات الذكاء الاصطناعي، والدلائل البنيوية، وتقنيات الأنسنة الجراحية. تشمل معايير كشف لنماذج GPT-4o وClaude وGemini.
+description_ms: >-
+  Buang tanda-tanda tulisan janaan AI daripada teks. Gunakan apabila menyunting atau menyemak teks supaya kedengaran lebih semula jadi dan ditulis manusia. Menggabungkan panduan Wikipedia "Signs of AI writing" dengan penyelidikan pengesanan forensik 2025-2026. Merangkumi: metrik perplexity/burstiness, artifak Unicode, 24+ corak kosa kata AI, petunjuk struktur, dan teknik pemanusiaan bersasar. Termasuk penanda aras pengesanan untuk model GPT-4o, Claude, Gemini.
+description_vi: >-
+  Loại bỏ dấu hiệu văn bản do AI tạo ra. Dùng khi chỉnh sửa hoặc đánh giá văn bản để khiến nó tự nhiên và giống người viết hơn. Kết hợp hướng dẫn "Signs of AI writing" của Wikipedia với nghiên cứu phát hiện pháp y 2025-2026. Bao gồm: chỉ số perplexity/burstiness, dấu vết Unicode, hơn 24 mẫu từ vựng AI, dấu hiệu cấu trúc và kỹ thuật nhân bản chính xác. Có điểm chuẩn phát hiện cho các mô hình GPT-4o, Claude, Gemini.
 allowed-tools:
   - AskUserQuestion
 ---

@@ -2,6 +2,10 @@
 name: electrical-backup-power
 description: >-
   Electrical fundamentals and backup power systems. Use when someone needs to understand their electrical panel, safely connect a generator, evaluate solar options, or prepare for extended power outages.
+description_zh: "电气基础与备用电源系统。适用于需要了解自家配电盘、安全连接发电机、评估太阳能方案，或为长时间停电做准备的情况。"
+description_ar: "أساسيات الكهرباء وأنظمة الطاقة الاحتياطية. استخدمها عندما يحتاج شخص إلى فهم لوحة الكهرباء لديه، أو توصيل مولد بأمان، أو تقييم خيارات الطاقة الشمسية، أو الاستعداد لانقطاعات كهرباء ممتدة."
+description_ms: "Asas elektrik dan sistem kuasa sandaran. Gunakan apabila seseorang perlu memahami panel elektrik mereka, menyambung penjana dengan selamat, menilai pilihan solar, atau bersedia untuk gangguan bekalan elektrik berpanjangan."
+description_vi: "Kiến thức cơ bản về điện và hệ thống điện dự phòng. Dùng khi ai đó cần hiểu bảng điện của mình, kết nối máy phát điện an toàn, đánh giá phương án năng lượng mặt trời hoặc chuẩn bị cho sự cố mất điện kéo dài."
 metadata:
   category: skills
   tagline: >-

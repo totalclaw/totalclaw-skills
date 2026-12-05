@@ -10,6 +10,14 @@ description: >
   or audit PR/issue relationships. Also useful when the user says things like
   "find related PRs", "which PRs fix this issue", "are there duplicate PRs",
   "link issues and PRs", or "audit cross-references".
+description_zh: >-
+  交叉比对 GitHub PR 和 issue，找出重复项和缺失的关联。启动并行的 Sonnet 子智能体，对最近 N 个 PR 和 issue 进行语义分析，找出解决同一问题的 PR（重复项）以及已被开放 PR 解决但尚未关联的 issue。将发现按主题聚类，按可操作性评分，并提供限速的评论或批量操作（关闭、打标签）。当用户想查找重复 PR、将 issue 关联到 PR、清理仓库的交叉引用或审计 PR/issue 关系时，使用此技能。当用户说"find related PRs"、"which PRs fix this issue"、"are there duplicate PRs"、"link issues and PRs" 或 "audit cross-references" 时也很有用。
+description_ar: >-
+  قارن طلبات السحب (PRs) والقضايا في GitHub للعثور على التكرارات والروابط المفقودة. يشغّل وكلاء فرعيين متوازيين من Sonnet لتحليل آخر N من طلبات السحب والقضايا دلاليًا، وإيجاد طلبات سحب تحل المشكلة نفسها (تكرارات) وقضايا حُلّت بطلبات سحب مفتوحة لكن لم تُربط بعد. يجمع النتائج في مجموعات موضوعية، ويقيّمها حسب قابلية التنفيذ، ويقدم تعليقًا محدود المعدل أو إجراءات جماعية (إغلاق، وسم). استخدم هذه المهارة عندما يريد المستخدم إيجاد طلبات سحب مكررة، أو ربط القضايا بطلبات السحب، أو تنظيف المراجع المتقاطعة في مستودع، أو تدقيق علاقات PR/القضية. مفيدة أيضًا عندما يقول المستخدم أشياء مثل "find related PRs"، "which PRs fix this issue"، "are there duplicate PRs"، "link issues and PRs"، أو "audit cross-references".
+description_ms: >-
+  Rujuk silang PR dan isu GitHub untuk mencari pendua dan pautan yang hilang. Menjana subejen Sonnet selari untuk menganalisis secara semantik N PR dan isu terakhir, mencari PR yang menyelesaikan masalah sama (pendua) dan isu yang diselesaikan oleh PR terbuka tetapi belum dipautkan. Mengelompokkan penemuan ke dalam kluster tematik, menilai mengikut keboleh tindakan, dan menawarkan pengulasan terhad kadar atau tindakan pukal (tutup, label). Gunakan kemahiran ini apabila pengguna ingin mencari PR pendua, memautkan isu kepada PR, membersihkan rujukan silang repo, atau mengaudit hubungan PR/isu. Berguna juga apabila pengguna berkata seperti "find related PRs", "which PRs fix this issue", "are there duplicate PRs", "link issues and PRs", atau "audit cross-references".
+description_vi: >-
+  Đối chiếu chéo PR và issue trên GitHub để tìm bản trùng lặp và liên kết thiếu. Sinh các tác nhân con Sonnet song song để phân tích ngữ nghĩa N PR và issue gần nhất, tìm PR giải quyết cùng vấn đề (trùng lặp) và issue được PR mở giải quyết nhưng chưa được liên kết. Nhóm phát hiện thành cụm chủ đề, chấm điểm theo khả năng hành động và cung cấp bình luận có giới hạn tốc độ hoặc thao tác hàng loạt (đóng, gắn nhãn). Dùng kỹ năng này khi người dùng muốn tìm PR trùng lặp, liên kết issue với PR, dọn dẹp tham chiếu chéo của kho hoặc kiểm tra mối quan hệ PR/issue. Cũng hữu ích khi người dùng nói những câu như "find related PRs", "which PRs fix this issue", "are there duplicate PRs", "link issues and PRs" hoặc "audit cross-references".
 ---
 
 # Cross-Ref: PR & Issue Linker

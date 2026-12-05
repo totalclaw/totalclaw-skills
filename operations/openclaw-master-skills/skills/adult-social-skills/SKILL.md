@@ -2,6 +2,10 @@
 name: adult-social-skills
 description: >-
   作为成年人建立并维系社交关系。当某人感到孤独、刚搬到一座新城市、想交朋友、在群体场合中感到吃力，或需要重建社交生活时使用。
+description_en: "Build and maintain social relationships as an adult. Use when someone feels lonely, has just moved to a new city, wants to make friends, struggles in group settings, or needs to rebuild their social life."
+description_ar: "بناء علاقات اجتماعية والحفاظ عليها كشخص بالغ. يُستخدم عندما يشعر شخص ما بالوحدة، أو انتقل حديثاً إلى مدينة جديدة، أو يرغب في تكوين صداقات، أو يجد صعوبة في المواقف الجماعية، أو يحتاج إلى إعادة بناء حياته الاجتماعية."
+description_ms: "Bina dan kekalkan hubungan sosial sebagai orang dewasa. Gunakan apabila seseorang berasa sunyi, baru berpindah ke bandar baharu, ingin berkawan, berasa kekok dalam situasi berkumpulan, atau perlu membina semula kehidupan sosial."
+description_vi: "Xây dựng và duy trì các mối quan hệ xã hội với tư cách người trưởng thành. Dùng khi ai đó cảm thấy cô đơn, vừa chuyển đến thành phố mới, muốn kết bạn, thấy khó khăn trong các tình huống nhóm, hoặc cần xây dựng lại đời sống xã hội."
 metadata:
   category: life
   tagline: >-

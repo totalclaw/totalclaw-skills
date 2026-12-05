@@ -4,6 +4,10 @@ type: technique
 description: >
   Techniques for writing effective fuzzing harnesses across languages.
   Use when creating new fuzz targets or improving existing harness code.
+description_zh: "跨语言编写有效模糊测试框架的技巧。在创建新的模糊测试目标或改进现有框架代码时使用。"
+description_ar: "تقنيات لكتابة أُطر اختبار fuzzing فعّالة عبر اللغات. استخدمها عند إنشاء أهداف fuzz جديدة أو تحسين كود إطار قائم."
+description_ms: "Teknik untuk menulis harness fuzzing yang berkesan merentas bahasa. Gunakan apabila mencipta sasaran fuzz baharu atau menambah baik kod harness sedia ada."
+description_vi: "Các kỹ thuật viết khung fuzzing hiệu quả trên nhiều ngôn ngữ. Dùng khi tạo mục tiêu fuzz mới hoặc cải thiện mã khung hiện có."
 ---
 
 # Writing Fuzzing Harnesses

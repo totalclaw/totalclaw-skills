@@ -9,6 +9,10 @@ description: >
   Dasha, Muhurta, Choghadiya, Compatibility, Transits, Vrata calendar, Remedies, Pancha Pakshi Shastra,
   Webhook subscriptions, Panchanga Search, and more.
   All calculations use Lahiri ayanamsha and sidereal zodiac.
+description_zh: "由 Swiss Ephemeris 驱动的吠陀占星（Jyotish）REST API。26 个端点：Panchanga、Kundali（300+ Yogas、Ashtakavarga、Shodhya Pinda、Doshas）、KP 体系（249 个子主星 + 主星）、相位（Graha Drishti + Rashi Drishti）、按 BPHS 的 11 个 Upagrahas、Dasha、Muhurta、Choghadiya、合盘、行运、Vrata 日历、补救措施、Pancha Pakshi Shastra、Webhook 订阅、Panchanga 搜索等。所有计算均使用 Lahiri 岁差和恒星黄道。"
+description_ar: "واجهة برمجة تطبيقات REST لعلم التنجيم الفيدي (Jyotish) مدعومة بـ Swiss Ephemeris. 26 نقطة نهاية: Panchanga، Kundali (أكثر من 300 يوغا، Ashtakavarga، Shodhya Pinda، Doshas)، نظام KP (249 سيدًا فرعيًا + الكواكب الحاكمة)، الجوانب (Graha Drishti + Rashi Drishti)، 11 Upagraha وفق BPHS، Dasha، Muhurta، Choghadiya، التوافق، العبور، تقويم Vrata، العلاجات، Pancha Pakshi Shastra، اشتراكات Webhook، البحث في Panchanga، والمزيد. تستخدم جميع الحسابات ayanamsha Lahiri والبرج الفلكي النجمي."
+description_ms: "API REST astrologi Veda (Jyotish) dikuasakan oleh Swiss Ephemeris. 26 titik akhir: Panchanga, Kundali (300+ Yoga, Ashtakavarga, Shodhya Pinda, Dosha), sistem KP (249 sub-lord + planet pemerintah), Aspek (Graha Drishti + Rashi Drishti), 11 Upagraha mengikut BPHS, Dasha, Muhurta, Choghadiya, Keserasian, Transit, kalendar Vrata, Remedis, Pancha Pakshi Shastra, langganan Webhook, Carian Panchanga dan banyak lagi. Semua pengiraan menggunakan ayanamsha Lahiri dan zodiak sidereal."
+description_vi: "API REST chiêm tinh Vệ Đà (Jyotish) sử dụng Swiss Ephemeris. 26 điểm cuối: Panchanga, Kundali (hơn 300 Yoga, Ashtakavarga, Shodhya Pinda, Dosha), hệ thống KP (249 phân chủ tinh + hành tinh cai quản), Góc chiếu (Graha Drishti + Rashi Drishti), 11 Upagraha theo BPHS, Dasha, Muhurta, Choghadiya, Tương hợp, Quá cảnh, Lịch Vrata, Biện pháp khắc phục, Pancha Pakshi Shastra, Đăng ký webhook, Tìm kiếm Panchanga, và nhiều hơn nữa. Mọi phép tính đều dùng ayanamsha Lahiri và hoàng đạo thiên văn."
 homepage: "https://api.moon-bot.cc"
 author: moon-bot
 privacy: "https://api.moon-bot.cc/terms"

@@ -1,7 +1,7 @@
 ---
 name: "postmortem"
 description: "/em -postmortem — Honest Analysis of What Went Wrong"
-description_zh: "/em -postmortem — 对问题所在进行诚实分析"
+description_zh: "/em -postmortem — 对问题根源的诚实分析"
 description_ar: "/em -postmortem — تحليل صادق لما حدث من خطأ"
 description_ms: "/em -postmortem — Analisis Jujur tentang Apa yang Silap"
 description_vi: "/em -postmortem — Phân tích trung thực về những gì đã sai"

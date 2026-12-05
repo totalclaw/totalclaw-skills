@@ -13,6 +13,14 @@ description: |
   2. Researches company and industry
   3. Finds founder/employee backgrounds
   4. Generates a comprehensive coffee chat playbook with detailed research
+description_zh: >-
+  为社交对话生成个性化的咖啡聊天剧本。使用场景：- 用户想为与在 LinkedIn 上认识的人进行的咖啡聊天做准备 - 需要在会面前收集某位专业人士的背景信息 - 为社交会面创建对话指南 触发词："coffee chat"、"networking prep"、"coffee chat prep"、"chat playbook"、"meeting prep" 此技能：1. 收集目标人物的姓名和 LinkedIn URL 2. 调研其公司和行业 3. 查找创始人/员工的背景 4. 生成包含详细调研的完整咖啡聊天剧本
+description_ar: >-
+  إنشاء دليل محادثة قهوة مخصص لمحادثات التواصل المهني. استخدمه عندما: - يريد المستخدم التحضير لمحادثة قهوة مع شخص التقاه على LinkedIn - الحاجة لجمع معلومات استخبارية عن جهة اتصال مهنية قبل اللقاء - إنشاء أدلة محادثة للاجتماعات الشبكية المحفزات: "coffee chat"، "networking prep"، "coffee chat prep"، "chat playbook"، "meeting prep" هذه المهارة: 1. تجمع اسم الشخص المستهدف ورابط LinkedIn 2. تبحث في الشركة والقطاع 3. تجد خلفيات المؤسسين/الموظفين 4. تنشئ دليل محادثة قهوة شاملًا مع بحث مفصّل
+description_ms: >-
+  Jana playbook sembang kopi peribadi untuk perbualan rangkaian. Gunakan apabila: - Pengguna ingin bersedia untuk sembang kopi dengan seseorang yang ditemui di LinkedIn - Perlu mengumpul risikan tentang kenalan profesional sebelum bertemu - Mencipta panduan perbualan untuk mesyuarat rangkaian Cetusan: "coffee chat", "networking prep", "coffee chat prep", "chat playbook", "meeting prep" Kemahiran ini: 1. Mengumpul nama dan URL LinkedIn orang sasaran 2. Menyelidik syarikat dan industri 3. Mencari latar belakang pengasas/pekerja 4. Menjana playbook sembang kopi menyeluruh dengan penyelidikan terperinci
+description_vi: >-
+  Tạo một cẩm nang trò chuyện cà phê cá nhân hóa cho các cuộc trò chuyện kết nối. Dùng khi: - Người dùng muốn chuẩn bị cho một cuộc trò chuyện cà phê với người họ gặp trên LinkedIn - Cần thu thập thông tin về một liên hệ chuyên nghiệp trước khi gặp - Tạo hướng dẫn trò chuyện cho các cuộc họp kết nối Kích hoạt: "coffee chat", "networking prep", "coffee chat prep", "chat playbook", "meeting prep" Kỹ năng này: 1. Thu thập tên và URL LinkedIn của người mục tiêu 2. Nghiên cứu công ty và ngành 3. Tìm hiểu lý lịch nhà sáng lập/nhân viên 4. Tạo cẩm nang trò chuyện cà phê toàn diện với nghiên cứu chi tiết
 ---
 
 # Coffee Chat Playbook Generator

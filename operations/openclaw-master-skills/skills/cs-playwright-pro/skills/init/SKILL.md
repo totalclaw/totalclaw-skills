@@ -4,6 +4,14 @@ description: >-
   Set up Playwright in a project. Use when user says "set up playwright",
   "add e2e tests", "configure playwright", "testing setup", "init playwright",
   or "add test infrastructure".
+description_zh: >-
+  在项目中配置 Playwright。当用户说 "set up playwright"、"add e2e tests"、"configure playwright"、"testing setup"、"init playwright" 或 "add test infrastructure" 时使用。
+description_ar: >-
+  أعدّ Playwright في مشروع. استخدمه عندما يقول المستخدم "set up playwright"، "add e2e tests"، "configure playwright"، "testing setup"، "init playwright"، أو "add test infrastructure".
+description_ms: >-
+  Sediakan Playwright dalam projek. Gunakan apabila pengguna berkata "set up playwright", "add e2e tests", "configure playwright", "testing setup", "init playwright", atau "add test infrastructure".
+description_vi: >-
+  Thiết lập Playwright trong dự án. Dùng khi người dùng nói "set up playwright", "add e2e tests", "configure playwright", "testing setup", "init playwright" hoặc "add test infrastructure".
 ---
 
 # Initialize Playwright Project

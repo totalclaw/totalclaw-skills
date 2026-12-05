@@ -5,6 +5,10 @@ description: >-
   chains, evaluates profitability after all costs (gas, bridge fees, slippage),
   assesses risk, and executes if profitable. Uses ERC-7683 for cross-chain
   settlement. Supports scan-only mode for research without execution.
+description_zh: "发现并执行跨链套利机会。扫描所有链上的价格，在计入所有成本（gas、跨链桥费用、滑点）后评估盈利能力，评估风险，若有利可图则执行。使用 ERC-7683 进行跨链结算。支持仅扫描模式，用于只研究不执行。"
+description_ar: "ابحث عن فرص المراجحة عبر السلاسل ونفّذها. يمسح الأسعار عبر جميع السلاسل، ويقيّم الربحية بعد كل التكاليف (الغاز ورسوم الجسور والانزلاق)، ويقيّم المخاطر، وينفّذ إن كانت مربحة. يستخدم ERC-7683 للتسوية عبر السلاسل. يدعم وضع المسح فقط للبحث دون تنفيذ."
+description_ms: "Cari dan laksanakan peluang arbitraj merentas rantaian. Mengimbas harga merentas semua rantaian, menilai keuntungan selepas semua kos (gas, yuran jambatan, slippage), menilai risiko, dan melaksanakan jika menguntungkan. Menggunakan ERC-7683 untuk penyelesaian merentas rantaian. Menyokong mod imbas sahaja untuk penyelidikan tanpa pelaksanaan."
+description_vi: "Tìm và thực thi cơ hội chênh lệch giá xuyên chuỗi. Quét giá trên tất cả chuỗi, đánh giá lợi nhuận sau mọi chi phí (gas, phí cầu, trượt giá), đánh giá rủi ro và thực thi nếu có lợi nhuận. Dùng ERC-7683 để thanh toán xuyên chuỗi. Hỗ trợ chế độ chỉ quét để nghiên cứu mà không thực thi."
 model: opus
 allowed-tools:
   - Task(subagent_type:opportunity-scanner)

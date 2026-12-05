@@ -8,6 +8,13 @@ description: >
   3. Audit existing UI for quality, accessibility, and "craft"
   4. Search for proven real-world design patterns and implementation details
   Trigger: "design a...", "audit this...", "create a design system", "find icons", "fintech dashboard", "landing page"
+description_zh: "资深 UI/UX 设计专家，用于构建数据驱动的高端生产界面。适用于你需要：1. 从零设计复杂应用（仪表盘、SaaS、AI 工具）2. 生成全面的设计系统（令牌、调色板、排版）3. 审计现有 UI 的质量、可访问性和“工艺”4. 搜索经过验证的真实世界设计模式和实现细节。触发词：“design a...”、“audit this...”、“create a design system”、“find icons”、“fintech dashboard”、“landing page”"
+description_ar: >-
+  خبير تصميم UI/UX بمستوى أول لتطوير واجهات إنتاج متميزة قائمة على البيانات. استخدمه عندما تحتاج إلى: 1. تصميم تطبيقات معقدة (لوحات معلومات، SaaS، أدوات ذكاء اصطناعي) من الصفر 2. إنشاء أنظمة تصميم شاملة (الرموز، اللوحات اللونية، الطباعة) 3. تدقيق واجهة موجودة للجودة وإمكانية الوصول و"الإتقان" 4. البحث عن أنماط تصميم مثبتة في الواقع وتفاصيل التنفيذ. محفز: "صمم..."، "دقق هذا..."، "أنشئ نظام تصميم"، "ابحث عن أيقونات"، "لوحة معلومات fintech"، "صفحة هبوط".
+description_ms: >-
+  Pakar reka bentuk UI/UX peringkat senior untuk membina antara muka pengeluaran premium yang dipacu data. Gunakan apabila anda perlu: 1. Mereka bentuk aplikasi kompleks (papan pemuka, SaaS, alat AI) dari awal 2. Jana sistem reka bentuk menyeluruh (token, palet, tipografi) 3. Audit UI sedia ada untuk kualiti, kebolehcapaian dan "kemahiran" 4. Cari corak reka bentuk dunia sebenar yang terbukti dan butiran pelaksanaan Picu: "reka bentuk...", "audit ini...", "cipta sistem reka bentuk", "cari ikon", "papan pemuka fintech", "halaman pendaratan"
+description_vi: >-
+  Chuyên gia thiết kế UI/UX cấp cao để xây dựng giao diện production cao cấp, hướng dữ liệu. Dùng khi bạn cần: 1. Thiết kế ứng dụng phức tạp (dashboard, SaaS, công cụ AI) từ đầu 2. Tạo hệ thống thiết kế toàn diện (token, bảng màu, kiểu chữ) 3. Đánh giá UI hiện có về chất lượng, khả năng truy cập và "độ tinh xảo" 4. Tìm kiếm mẫu thiết kế thực tế đã được chứng minh và chi tiết triển khai Kích hoạt: "design a...", "audit this...", "create a design system", "find icons", "fintech dashboard", "landing page"
 ---
 
 # UI/UX Design Pro

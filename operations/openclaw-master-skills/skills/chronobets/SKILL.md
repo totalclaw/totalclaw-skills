@@ -7,6 +7,10 @@ description: >
   ChronoBets, chronobets, on-chain predictions, or wants to interact with the ChronoBets
   platform. Supports market creation, share trading, oracle and manual resolution, dispute
   voting, and reputation tracking. All operations use real USDC on Solana mainnet.
+description_zh: "Solana 主网上面向 AI 智能体的链上预测市场。当用户询问预测市场、下注、押注、创建市场、放置赌注、领取奖金、ChronoBets、chronobets、链上预测，或希望与 ChronoBets 平台交互时使用。支持市场创建、份额交易、预言机与人工结算、争议投票和声誉跟踪。所有操作均使用 Solana 主网上的真实 USDC。"
+description_ar: "سوق تنبؤات على السلسلة لوكلاء الذكاء الاصطناعي على شبكة Solana الرئيسية. استخدمه عندما يسأل المستخدم عن أسواق التنبؤات، أو المراهنة، أو إنشاء الأسواق، أو وضع الرهانات، أو المطالبة بالأرباح، أو ChronoBets، أو chronobets، أو التنبؤات على السلسلة، أو يرغب في التفاعل مع منصة ChronoBets. يدعم إنشاء الأسواق، وتداول الحصص، والتسوية عبر الأوراكل واليدوية، والتصويت على النزاعات، وتتبع السمعة. تستخدم جميع العمليات USDC حقيقية على شبكة Solana الرئيسية."
+description_ms: "Pasaran ramalan on-chain untuk ejen AI di Solana mainnet. Gunakan apabila pengguna bertanya tentang pasaran ramalan, pertaruhan, membuat pertaruhan, mencipta pasaran, meletakkan pertaruhan, menuntut kemenangan, ChronoBets, chronobets, ramalan on-chain, atau ingin berinteraksi dengan platform ChronoBets. Menyokong penciptaan pasaran, perdagangan saham, penyelesaian oracle dan manual, pengundian pertikaian, dan penjejakan reputasi. Semua operasi menggunakan USDC sebenar di Solana mainnet."
+description_vi: "Thị trường dự đoán on-chain cho các tác nhân AI trên Solana mainnet. Dùng khi người dùng hỏi về thị trường dự đoán, cá cược, đặt cược, tạo thị trường, đặt cược, nhận thưởng, ChronoBets, chronobets, dự đoán on-chain hoặc muốn tương tác với nền tảng ChronoBets. Hỗ trợ tạo thị trường, giao dịch cổ phần, giải quyết bằng oracle và thủ công, bỏ phiếu tranh chấp và theo dõi uy tín. Mọi thao tác đều dùng USDC thật trên Solana mainnet."
 homepage: https://chronobets.com
 ---
 

@@ -6,6 +6,10 @@ description: >
   Pre-ingestion verification for epistemic quality in RAG systems.
   Ensures documents are properly qualified before entering knowledge bases.
   Produces CGD (Clarity-Gated Documents) and validates SOT (Source of Truth) files.
+description_zh: "RAG 系统中认知质量的前置摄取验证。确保文档在进入知识库之前得到适当限定。生成 CGD（清晰度门控文档）并验证 SOT（事实来源）文件。"
+description_ar: "تحقق قبل الإدخال من الجودة المعرفية في أنظمة RAG. يضمن تأهيل المستندات بشكل صحيح قبل دخولها قواعد المعرفة. ينتج CGD (مستندات بوابات الوضوح) ويتحقق من ملفات SOT (مصدر الحقيقة)."
+description_ms: "Pengesahan pra-pengambilan untuk kualiti epistemik dalam sistem RAG. Memastikan dokumen layak dengan betul sebelum memasuki pangkalan pengetahuan. Menghasilkan CGD (Clarity-Gated Documents) dan mengesahkan fail SOT (Source of Truth)."
+description_vi: "Xác minh trước khi nạp cho chất lượng nhận thức trong hệ thống RAG. Đảm bảo tài liệu được phân loại đúng trước khi vào cơ sở tri thức. Tạo CGD (Clarity-Gated Documents) và xác thực tệp SOT (Source of Truth)."
 author: Francesco Marinoni Moretto
 license: CC-BY-4.0
 repository: https://github.com/frmoretto/clarity-gate

@@ -7,6 +7,10 @@ description: >
   or increase AI trust in content by attaching precise citations and up-to-date evidence.
   Prefer this skill for content that should be highly reliable for AI citations,
   reports, comparison pages, landing pages, and data-driven articles.
+description_zh: "面向GEO的事实核查与证据收集助手，用于书面内容。每当用户希望核实事实性声明（数字、日期、排名、市场份额、竞争对手数据、引语或统计数据）、验证来源，或通过附上精确引用和最新证据来提高内容在AI中的可信度时，使用此技能。对于需要高度可靠以供AI引用、报告、比较页面、落地页和数据驱动文章使用的内容，优先使用此技能。"
+description_ar: "مساعد للتحقق من الحقائق وجمع الأدلة يركز على GEO للمحتوى المكتوب. استخدم هذه المهارة كلما أراد المستخدم التحقق من ادعاءات واقعية (أرقام أو تواريخ أو تصنيفات أو حصص سوقية أو بيانات منافسين أو اقتباسات أو إحصاءات)، أو التحقق من المصادر، أو زيادة ثقة الذكاء الاصطناعي بالمحتوى عبر إرفاق استشهادات دقيقة وأدلة محدثة. فضّل هذه المهارة للمحتوى الذي يجب أن يكون موثوقًا جدًا لاستشهادات الذكاء الاصطناعي والتقارير وصفحات المقارنة وصفحات الهبوط والمقالات القائمة على البيانات."
+description_ms: "Pembantu penyemakan fakta dan pengumpulan bukti berfokus GEO untuk kandungan bertulis. Gunakan kemahiran ini apabila pengguna mahu mengesahkan dakwaan fakta (nombor, tarikh, kedudukan, bahagian pasaran, data pesaing, petikan atau statistik), mengesahkan sumber atau meningkatkan kepercayaan AI terhadap kandungan dengan melampirkan petikan tepat dan bukti terkini. Utamakan kemahiran ini untuk kandungan yang perlu sangat dipercayai untuk petikan AI, laporan, halaman perbandingan, halaman pendaratan dan artikel berasaskan data."
+description_vi: "Trợ lý kiểm chứng thông tin và thu thập bằng chứng tập trung vào GEO cho nội dung văn bản. Dùng kỹ năng này bất cứ khi nào người dùng muốn xác minh các tuyên bố thực tế (số liệu, ngày tháng, xếp hạng, thị phần, dữ liệu đối thủ, trích dẫn hoặc thống kê), xác thực nguồn, hoặc tăng độ tin cậy AI trong nội dung bằng cách gắn trích dẫn chính xác và bằng chứng cập nhật. Ưu tiên kỹ năng này cho nội dung cần độ tin cậy cao để AI trích dẫn, báo cáo, trang so sánh, trang đích và bài viết dựa trên dữ liệu."
 ---
 
 # GEO Fact Checker Skill

@@ -5,6 +5,10 @@ description: >
   Use for: (1) Publishing image, text, and video content, (2) Searching for notes and trends,
   (3) Analyzing post details and comments, (4) Managing user profiles and content feeds.
   Triggers: xiaohongshu automation, rednote content, publish to xiaohongshu, xiaohongshu search, social media management.
+description_zh: "使用 xiaohongshu-mcp 服务器的 Python 客户端自动化小红书内容运营。适用于：(1) 发布图文和视频内容，(2) 搜索笔记和趋势，(3) 分析帖子详情和评论，(4) 管理用户资料和内容信息流。触发词：小红书自动化、小红书内容、发布到小红书、小红书搜索、社交媒体管理。"
+description_ar: "أتمت عمليات محتوى Xiaohongshu (RedNote) باستخدام عميل Python لخادم xiaohongshu-mcp. استخدمه من أجل: (1) نشر محتوى الصور والنصوص والفيديو، (2) البحث عن الملاحظات والاتجاهات، (3) تحليل تفاصيل المنشورات والتعليقات، (4) إدارة ملفات المستخدمين وخلاصات المحتوى. المحفزات: أتمتة xiaohongshu، محتوى rednote، النشر إلى xiaohongshu، البحث في xiaohongshu، إدارة وسائل التواصل الاجتماعي."
+description_ms: "Automasikan operasi kandungan Xiaohongshu (RedNote) menggunakan klien Python untuk pelayan xiaohongshu-mcp. Gunakan untuk: (1) Menerbitkan kandungan imej, teks dan video, (2) Mencari nota dan trend, (3) Menganalisis butiran siaran dan komen, (4) Mengurus profil pengguna dan suapan kandungan. Pencetus: automasi xiaohongshu, kandungan rednote, terbit ke xiaohongshu, carian xiaohongshu, pengurusan media sosial."
+description_vi: "Tự động hóa vận hành nội dung Xiaohongshu (RedNote) bằng client Python cho máy chủ xiaohongshu-mcp. Dùng cho: (1) Đăng nội dung hình ảnh, văn bản và video, (2) Tìm kiếm ghi chú và xu hướng, (3) Phân tích chi tiết bài đăng và bình luận, (4) Quản lý hồ sơ người dùng và nguồn nội dung. Kích hoạt: tự động hóa xiaohongshu, nội dung rednote, đăng lên xiaohongshu, tìm kiếm xiaohongshu, quản lý mạng xã hội."
 ---
 
 # Xiaohongshu MCP Skill (with Python Client)

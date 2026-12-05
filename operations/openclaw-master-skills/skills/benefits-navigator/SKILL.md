@@ -2,6 +2,10 @@
 name: benefits-navigator
 description: >-
   Comprehensive guide to every major US government assistance program: SNAP, Medicaid, unemployment, LIHEAP, TANF, WIC, Section 8, Lifeline, SSDI, SSI, and more. Covers eligibility, application process, processing times, and approval tips for each program.
+description_zh: "全面指南，涵盖美国所有主要政府援助项目：SNAP、Medicaid、失业保险、LIHEAP、TANF、WIC、Section 8、Lifeline、SSDI、SSI 等。涵盖每个项目的资格、申请流程、处理时间和获批技巧。"
+description_ar: "دليل شامل لكل برنامج مساعدة حكومي أمريكي رئيسي: SNAP وMedicaid وإعانات البطالة وLIHEAP وTANF وWIC وSection 8 وLifeline وSSDI وSSI وغيرها. يغطي الأهلية وإجراءات التقديم وأوقات المعالجة ونصائح الموافقة لكل برنامج."
+description_ms: "Panduan menyeluruh untuk setiap program bantuan kerajaan AS yang utama: SNAP, Medicaid, insurans pengangguran, LIHEAP, TANF, WIC, Section 8, Lifeline, SSDI, SSI dan banyak lagi. Merangkumi kelayakan, proses permohonan, masa pemprosesan dan petua kelulusan bagi setiap program."
+description_vi: "Hướng dẫn toàn diện về mọi chương trình hỗ trợ lớn của chính phủ Hoa Kỳ: SNAP, Medicaid, trợ cấp thất nghiệp, LIHEAP, TANF, WIC, Section 8, Lifeline, SSDI, SSI, và nhiều hơn nữa. Bao gồm điều kiện đủ điều kiện, quy trình đăng ký, thời gian xử lý và mẹo phê duyệt cho từng chương trình."
 metadata:
   category: money
   tagline: >-

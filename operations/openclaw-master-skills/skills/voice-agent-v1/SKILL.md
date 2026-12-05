@@ -8,6 +8,10 @@ description: >
   by navigating elevenlabs.io autonomously via virtual-desktop — no manual
   API key setup required. Use when the agent needs to speak, call leads,
   answer prospects, or produce audio content at scale.
+description_zh: "使用 ElevenLabs 为智能体提供完整的语音层。克隆委托人的声音，从任意文本（VSL、播客、视频脚本、培育序列）生成 MP3 音频，并部署对话式 AI 智能体，通过 Twilio 自动处理呼入和呼出电话。通过虚拟桌面自主浏览 elevenlabs.io 完成自我配置——无需手动设置 API 密钥。适用于智能体需要发声、致电潜在客户、接听潜在客户咨询或大规模制作音频内容的场景。"
+description_ar: "يمنح الوكيل طبقة صوتية كاملة باستخدام ElevenLabs. يستنسخ صوت العميل، ويولّد صوتًا بصيغة MP3 من أي نص (رسائل بيع بالفيديو، بودكاست، نصوص فيديو، تسلسلات رعاية)، وينشر وكيل ذكاء اصطناعي محادثيًا لإجراء مكالمات واردة وصادرة آلية عبر Twilio. يضبط نفسه ذاتيًا بالتنقل في elevenlabs.io بشكل مستقل عبر سطح مكتب افتراضي — دون الحاجة إلى إعداد مفتاح API يدويًا. استخدمه عندما يحتاج الوكيل إلى التحدث، أو الاتصال بالعملاء المحتملين، أو الرد على المهتمين، أو إنتاج محتوى صوتي على نطاق واسع."
+description_ms: "Memberi ejen lapisan suara lengkap menggunakan ElevenLabs. Mengklon suara prinsipal, menjana audio MP3 daripada sebarang teks (VSL, podcast, skrip video, jujukan nurturing), dan menggunakan ejen AI perbualan untuk panggilan masuk dan keluar automatik melalui Twilio. Mengkonfigurasi sendiri dengan menavigasi elevenlabs.io secara autonomi melalui desktop maya — tiada persediaan kunci API manual diperlukan. Gunakan apabila ejen perlu bercakap, menghubungi prospek, menjawab bakal pelanggan, atau menghasilkan kandungan audio secara besar-besaran."
+description_vi: "Cung cấp cho agent một lớp giọng nói hoàn chỉnh bằng ElevenLabs. Sao chép giọng của người chủ, tạo âm thanh MP3 từ bất kỳ văn bản nào (VSL, podcast, kịch bản video, chuỗi nuôi dưỡng khách hàng) và triển khai một agent AI hội thoại để tự động gọi điện đến và đi qua Twilio. Tự cấu hình bằng cách điều hướng elevenlabs.io một cách tự chủ qua virtual-desktop — không cần thiết lập API key thủ công. Dùng khi agent cần nói, gọi khách hàng tiềm năng, trả lời khách hàng triển vọng hoặc tạo nội dung âm thanh ở quy mô lớn."
 version: 1.0.0
 author: Wesley Armando (Georges Andronescu)
 license: MIT

@@ -5,6 +5,10 @@ description: >
   Turn any URL into structured content — YouTube videos (via Gemini Video API),
   web articles, PDFs, and audio files. Extract transcripts, summaries, and metadata
   for use in any LLM pipeline. Powered by Citedy.
+description_zh: "将任意 URL 转换为结构化内容——YouTube 视频（通过 Gemini Video API）、网络文章、PDF 和音频文件。提取转录文本、摘要和元数据，以供任何 LLM 流水线使用。由 Citedy 提供支持。"
+description_ar: "حوّل أي رابط إلى محتوى منظم — فيديوهات YouTube (عبر Gemini Video API)، ومقالات ويب، وملفات PDF، وملفات صوتية. استخرج النصوص والملخصات والبيانات الوصفية لاستخدامها في أي خط معالجة LLM. مدعوم بـ Citedy."
+description_ms: "Tukar mana-mana URL menjadi kandungan berstruktur — video YouTube (melalui Gemini Video API), artikel web, PDF, dan fail audio. Ekstrak transkrip, ringkasan, dan metadata untuk digunakan dalam mana-mana saluran LLM. Dikuasakan oleh Citedy."
+description_vi: "Biến bất kỳ URL nào thành nội dung có cấu trúc — video YouTube (qua Gemini Video API), bài viết web, PDF và tệp âm thanh. Trích xuất bản ghi, tóm tắt và siêu dữ liệu để dùng trong mọi pipeline LLM. Được cung cấp bởi Citedy."
 version: "1.0.0"
 author: Citedy
 tags:

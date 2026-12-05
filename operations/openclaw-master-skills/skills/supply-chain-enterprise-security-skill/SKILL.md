@@ -8,6 +8,10 @@ description: >
   from third-party sources. Produces a structured assessment mapped to OWASP
   LLM03:2025, SLSA v1.0 supply chain levels, and MITRE ATLAS poisoning and
   supply chain techniques.
+description_zh: "审查 AI/ML 模型供应链的安全风险，包括模型来源验证、训练数据谱系、微调流水线完整性、推理依赖审查和后门检测。在审查下载预训练模型、微调基础模型或部署第三方来源模型的系统时自动调用。生成结构化评估，映射到 OWASP LLM03:2025、SLSA v1.0 供应链级别以及 MITRE ATLAS 投毒和供应链技术。"
+description_ar: "يراجع سلاسل توريد نماذج الذكاء الاصطناعي/التعلم الآلي بحثًا عن مخاطر أمنية تشمل التحقق من مصدر النموذج، ونسب بيانات التدريب، وسلامة خط أنابيب الضبط الدقيق، ومراجعة تبعيات الاستدلال، وكشف الأبواب الخلفية. يُستدعى تلقائيًا عند مراجعة أنظمة تُنزّل نماذج مدربة مسبقًا، أو تضبط نماذج أساسية بدقة، أو تنشر نماذج من مصادر خارجية. يُنتج تقييمًا منظمًا مطابقًا لـ OWASP LLM03:2025 ومستويات سلسلة التوريد SLSA v1.0 وتقنيات التسميم وسلسلة التوريد في MITRE ATLAS."
+description_ms: "Menyemak rantaian bekalan model AI/ML untuk risiko keselamatan termasuk pengesahan asal usul model, keturunan data latihan, integriti saluran penalaan halus, semakan kebergantungan inferens dan pengesanan pintu belakang. Dipanggil secara automatik apabila menyemak sistem yang memuat turun model terlatih, menala halus model asas, atau menggunakan model daripada sumber pihak ketiga. Menghasilkan penilaian berstruktur yang dipetakan kepada OWASP LLM03:2025, tahap rantaian bekalan SLSA v1.0, dan teknik keracunan serta rantaian bekalan MITRE ATLAS."
+description_vi: "Đánh giá chuỗi cung ứng mô hình AI/ML về rủi ro bảo mật bao gồm xác minh nguồn gốc mô hình, dấu vết dữ liệu huấn luyện, tính toàn vẹn của pipeline tinh chỉnh, đánh giá phụ thuộc suy luận và phát hiện backdoor. Tự động kích hoạt khi đánh giá các hệ thống tải mô hình đã huấn luyện trước, tinh chỉnh mô hình nền tảng hoặc triển khai mô hình từ nguồn bên thứ ba. Tạo đánh giá có cấu trúc ánh xạ tới OWASP LLM03:2025, cấp chuỗi cung ứng SLSA v1.0 và các kỹ thuật đầu độc và chuỗi cung ứng của MITRE ATLAS."
 tags: [ai-security, supply-chain, model-provenance]
 role: [security-engineer, ml-engineer, appsec-engineer]
 phase: [build, review, operate]

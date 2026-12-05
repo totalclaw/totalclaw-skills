@@ -3,6 +3,14 @@ name: "report"
 description: >-
   Generate test report. Use when user says "test report", "results summary",
   "test status", "show results", "test dashboard", or "how did tests go".
+description_zh: >-
+  生成测试报告。当用户说 "test report"、"results summary"、"test status"、"show results"、"test dashboard" 或 "how did tests go" 时使用。
+description_ar: >-
+  أنشئ تقرير اختبار. استخدمه عندما يقول المستخدم "test report"، "results summary"، "test status"، "show results"، "test dashboard"، أو "how did tests go".
+description_ms: >-
+  Jana laporan ujian. Gunakan apabila pengguna berkata "test report", "results summary", "test status", "show results", "test dashboard", atau "how did tests go".
+description_vi: >-
+  Tạo báo cáo kiểm thử. Dùng khi người dùng nói "test report", "results summary", "test status", "show results", "test dashboard" hoặc "how did tests go".
 ---
 
 # Smart Test Reporting

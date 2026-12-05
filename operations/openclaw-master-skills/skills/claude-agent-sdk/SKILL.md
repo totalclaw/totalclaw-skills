@@ -4,6 +4,10 @@ description: |
   Build autonomous AI agents with Claude Agent SDK. Structured outputs guarantee JSON schema validation, with plugins system and hooks for event-driven workflows. Prevents 14 documented errors.
 
   Use when: building coding agents, SRE systems, security auditors, or troubleshooting CLI not found, structured output validation, session forking errors, MCP config issues, subagent cleanup.
+description_zh: "使用 Claude Agent SDK 构建自主 AI 智能体。结构化输出保证 JSON schema 验证，并配有插件系统和用于事件驱动工作流的钩子。可防止 14 个已记录的错误。适用场景：构建编码智能体、SRE 系统、安全审计器，或排查 CLI 未找到、结构化输出验证、会话分叉错误、MCP 配置问题、子智能体清理。"
+description_ar: "ابنِ وكلاء ذكاء اصطناعي مستقلين باستخدام Claude Agent SDK. تضمن المخرجات المنظمة التحقق من مخطط JSON، مع نظام إضافات وخطافات لسير عمل مدفوع بالأحداث. يمنع 14 خطأ موثقًا. استخدمه عند: بناء وكلاء البرمجة، أو أنظمة SRE، أو مدققي الأمن، أو استكشاف أخطاء CLI غير موجود، أو التحقق من المخرجات المنظمة، أو أخطاء تفرع الجلسات، أو مشكلات إعداد MCP، أو تنظيف الوكلاء الفرعيين."
+description_ms: "Bina ejen AI autonomi dengan Claude Agent SDK. Output berstruktur menjamin pengesahan skema JSON, dengan sistem pemalam dan cangkuk untuk aliran kerja dipacu peristiwa. Menghalang 14 ralat terdokumentasi. Gunakan apabila: membina ejen pengekodan, sistem SRE, juruaudit keselamatan, atau menyelesaikan masalah CLI not found, pengesahan output berstruktur, ralat session forking, isu konfigurasi MCP, pembersihan subagent."
+description_vi: "Xây dựng tác nhân AI tự động với Claude Agent SDK. Đầu ra có cấu trúc đảm bảo xác thực lược đồ JSON, với hệ thống plugin và hook cho quy trình hướng sự kiện. Ngăn ngừa 14 lỗi đã được ghi nhận. Dùng khi: xây dựng tác nhân lập trình, hệ thống SRE, kiểm toán bảo mật hoặc khắc phục lỗi CLI not found, xác thực đầu ra có cấu trúc, lỗi phân nhánh phiên, sự cố cấu hình MCP, dọn dẹp tác nhân con."
 user-invocable: true
 ---
 

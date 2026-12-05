@@ -5,6 +5,10 @@ description: >
   Find what your audience is searching for right now — scout X/Twitter and Reddit
   for trending topics, discover and deep-analyze competitors, and find content gaps.
   Combine social signals with SEO intelligence. Powered by Citedy.
+description_zh: "发现你的受众此刻正在搜索什么——在 X/Twitter 和 Reddit 上侦察热门话题，发现并深入分析竞争对手，找出内容空白。将社交信号与 SEO 情报相结合。由 Citedy 提供支持。"
+description_ar: "اكتشف ما يبحث عنه جمهورك الآن — استكشف X/Twitter وReddit للمواضيع الرائجة، واكتشف المنافسين وحلّلهم بعمق، واعثر على فجوات المحتوى. اجمع الإشارات الاجتماعية مع ذكاء SEO. مدعوم بـ Citedy."
+description_ms: "Cari apa yang audiens anda sedang cari sekarang — tinjau X/Twitter dan Reddit untuk topik trending, temui dan analisis pesaing secara mendalam, dan cari jurang kandungan. Gabungkan isyarat sosial dengan risikan SEO. Dikuasakan oleh Citedy."
+description_vi: "Tìm hiểu khán giả của bạn đang tìm kiếm gì ngay lúc này — khảo sát X/Twitter và Reddit để tìm chủ đề thịnh hành, khám phá và phân tích sâu đối thủ, đồng thời tìm khoảng trống nội dung. Kết hợp tín hiệu xã hội với thông tin SEO. Được cung cấp bởi Citedy."
 version: "1.0.0"
 author: Citedy
 tags:

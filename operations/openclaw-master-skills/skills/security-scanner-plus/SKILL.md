@@ -6,6 +6,10 @@ description: >
   static code analysis, and permission auditing. Returns structured JSON risk 
   report. Use when the user asks to scan a skill for security issues, check 
   for vulnerabilities, audit permissions, or assess skill safety.
+description_zh: "扫描 AI 代理技能的安全漏洞、危险代码模式和未声明的权限。三层分析：依赖 CVE 扫描、静态代码分析和权限审计。返回结构化 JSON 风险报告。当用户要求扫描技能的安全问题、检查漏洞、审计权限或评估技能安全性时使用。"
+description_ar: "فحص مهارات وكلاء الذكاء الاصطناعي بحثًا عن ثغرات أمنية وأنماط كود خطرة وأذونات غير معلنة. تحليل من ثلاث طبقات: فحص CVEs للاعتماديات، وتحليل الكود الساكن، وتدقيق الأذونات. يعيد تقرير مخاطر JSON منظمًا. استخدمه عندما يطلب المستخدم فحص مهارة بحثًا عن مشكلات أمنية أو التحقق من الثغرات أو تدقيق الأذونات أو تقييم سلامة المهارة."
+description_ms: "Imbas kemahiran ejen AI untuk kelemahan keselamatan, corak kod berbahaya dan kebenaran yang tidak diisytiharkan. Analisis tiga lapisan: pengimbasan CVE kebergantungan, analisis kod statik dan audit kebenaran. Mengembalikan laporan risiko JSON berstruktur. Guna apabila pengguna meminta untuk mengimbas kemahiran bagi isu keselamatan, menyemak kelemahan, mengaudit kebenaran atau menilai keselamatan kemahiran."
+description_vi: "Quét kỹ năng tác nhân AI để tìm lỗ hổng bảo mật, mẫu mã nguy hiểm và quyền không được khai báo. Phân tích ba lớp: quét CVE phụ thuộc, phân tích mã tĩnh và kiểm toán quyền. Trả về báo cáo rủi ro JSON có cấu trúc. Dùng khi người dùng yêu cầu quét kỹ năng để tìm vấn đề bảo mật, kiểm tra lỗ hổng, kiểm toán quyền hoặc đánh giá độ an toàn của kỹ năng."
 metadata:
   requires:
     env:

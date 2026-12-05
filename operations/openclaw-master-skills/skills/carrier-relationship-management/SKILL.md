@@ -7,6 +7,10 @@ description: >
   experience. Includes scorecarding frameworks, RFP processes, market intelligence,
   and compliance vetting. Use when managing carriers, negotiating rates, evaluating
   carrier performance, or building freight strategies.
+description_zh: "管理承运商组合、谈判运费、跟踪承运商绩效、分配货运以及维护战略承运商关系的系统化专业知识。由拥有 15 年以上经验的运输经理提供。包括评分卡框架、RFP 流程、市场情报和合规审查。适用于管理承运商、谈判费率、评估承运商绩效或制定货运策略。"
+description_ar: "خبرة مقننة لإدارة محافظ شركات النقل، والتفاوض على أسعار الشحن، وتتبع أداء شركات النقل، وتوزيع الشحنات، والحفاظ على علاقات استراتيجية مع شركات النقل. مستمدة من مديري نقل بخبرة تزيد على 15 عامًا. تشمل أطر بطاقات الأداء، وعمليات طلب العروض، والاستخبارات السوقية، والتحقق من الامتثال. استخدمها عند إدارة شركات النقل، أو التفاوض على الأسعار، أو تقييم أداء شركات النقل، أو بناء استراتيجيات الشحن."
+description_ms: "Kepakaran terkodifikasi untuk menguruskan portfolio pembawa, merundingkan kadar pengangkutan, menjejak prestasi pembawa, memperuntukkan pengangkutan, dan mengekalkan hubungan strategik dengan pembawa. Berdasarkan input pengurus pengangkutan berpengalaman lebih 15 tahun. Merangkumi rangka kerja kad skor, proses RFP, risikan pasaran, dan penilaian pematuhan. Gunakan apabila menguruskan pembawa, merundingkan kadar, menilai prestasi pembawa, atau membina strategi pengangkutan."
+description_vi: "Chuyên môn được hệ thống hóa để quản lý danh mục hãng vận chuyển, đàm phán cước vận tải, theo dõi hiệu suất hãng vận chuyển, phân bổ hàng hóa và duy trì quan hệ chiến lược với hãng vận chuyển. Được xây dựng từ kinh nghiệm của các quản lý vận tải với hơn 15 năm. Bao gồm khung đánh giá điểm, quy trình RFP, thông tin thị trường và thẩm định tuân thủ. Dùng khi quản lý hãng vận chuyển, đàm phán cước, đánh giá hiệu suất hãng vận chuyển hoặc xây dựng chiến lược vận tải."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

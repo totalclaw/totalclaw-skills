@@ -9,6 +9,13 @@ description: |
   or "is this ambitious enough".
   Proactively suggest when the user is questioning scope or ambition of a plan,
   or when the plan feels like it could be thinking bigger.
+description_zh: "CEO/创始人模式计划审查。重新思考问题，寻找 10 星级产品，质疑前提，在能创造更好产品时扩大范围。四种模式：范围扩展（大胆设想）、选择性扩展（保持范围 + 精选扩展）、保持范围（最大严谨性）、范围缩减（精简至核心）。当被要求“想得更大”、“扩展范围”、“战略审查”、“重新思考这个”或“这足够有野心吗”时使用。当用户质疑计划的范围或野心，或计划感觉可以想得更大时，主动建议。"
+description_ar: >-
+  مراجعة خطة بوضع الرئيس التنفيذي/المؤسس. أعد التفكير في المشكلة، وابحث عن المنتج المثالي، وتحدَّ الفرضيات، ووسّع النطاق عندما يخلق ذلك منتجًا أفضل. أربعة أوضاع: توسيع النطاق (احلم كبيرًا)، التوسيع الانتقائي (احتفظ بالنطاق + انتقِ توسعات)، الحفاظ على النطاق (أقصى صرامة)، تقليص النطاق (جرّد إلى الأساسيات). استخدمها عند الطلب بـ "فكر بشكل أكبر" أو "وسّع النطاق" أو "مراجعة الاستراتيجية" أو "أعد التفكير في هذا" أو "هل هذا طموح بما يكفي". اقترحها استباقيًا عندما يشكك المستخدم في نطاق الخطة أو طموحها، أو عندما تبدو الخطة قادرة على التفكير بشكل أكبر.
+description_ms: >-
+  Semakan pelan mod CEO/pengasas. Fikir semula masalah, cari produk 10 bintang, cabar premis, luaskan skop apabila ia menghasilkan produk yang lebih baik. Empat mod: PELUASAN SKOP (bermimpi besar), PELUASAN TERPILIH (kekalkan skop + pilih peluasan), KEKALKAN SKOP (ketegasan maksimum), PENGURANGAN SKOP (buang hingga inti pati). Gunakan apabila diminta untuk "berfikir lebih besar", "luaskan skop", "semakan strategi", "fikir semula ini" atau "adakah ini cukup bercita-cita tinggi". Cadangkan secara proaktif apabila pengguna mempersoalkan skop atau cita-cita sesuatu pelan, atau apabila pelan itu kelihatan boleh berfikir lebih besar.
+description_vi: >-
+  Đánh giá kế hoạch theo chế độ CEO/nhà sáng lập. Suy nghĩ lại vấn đề, tìm sản phẩm 10 sao, thách thức các tiền đề, mở rộng phạm vi khi điều đó tạo ra sản phẩm tốt hơn. Bốn chế độ: SCOPE EXPANSION (mơ lớn), SELECTIVE EXPANSION (giữ phạm vi + chọn lọc mở rộng), HOLD SCOPE (nghiêm ngặt tối đa), SCOPE REDUCTION (lược bỏ đến cốt lõi). Dùng khi được yêu cầu "nghĩ lớn hơn", "mở rộng phạm vi", "đánh giá chiến lược", "suy nghĩ lại điều này" hoặc "liệu điều này đã đủ tham vọng chưa". Chủ động đề xuất khi người dùng đang đặt câu hỏi về phạm vi hoặc tham vọng của kế hoạch, hoặc khi kế hoạch có vẻ như có thể nghĩ lớn hơn.
 ---
 
 ## AskUserQuestion Format

@@ -6,6 +6,13 @@ description: >
   wenyan-lite, wenyan-full, wenyan-ultra.
   Use when user says "caveman mode", "talk like caveman", "use caveman", "less tokens",
   "be brief", or invokes /caveman. Also auto-triggers when token efficiency is requested.
+description_zh: "超压缩通信模式。通过像原始人一样说话，将 token 用量减少约 75%，同时保持完整的技术准确性。支持强度级别：lite、full（默认）、ultra、wenyan-lite、wenyan-full、wenyan-ultra。当用户说“caveman mode”、“talk like caveman”、“use caveman”、“less tokens”、“be brief”，或调用 /caveman 时使用。当要求 token 效率时也会自动触发。"
+description_ar: >-
+  وضع تواصل فائق الضغط. يقلل استخدام الرموز بنحو 75% عبر التحدث بأسلوب رجل الكهف مع الحفاظ على الدقة التقنية الكاملة. يدعم مستويات الشدة: lite وfull (الافتراضي) وultra وwenyan-lite وwenyan-full وwenyan-ultra. استخدمه عندما يقول المستخدم "caveman mode" أو "talk like caveman" أو "use caveman" أو "less tokens" أو "be brief" أو يستدعي /caveman. يُفعَّل تلقائيًا أيضًا عند طلب كفاءة الرموز.
+description_ms: >-
+  Mod komunikasi ultra-mampat. Mengurangkan penggunaan token ~75% dengan bercakap seperti manusia gua sambil mengekalkan ketepatan teknikal penuh. Menyokong tahap intensiti: lite, full (lalai), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Gunakan apabila pengguna berkata "caveman mode", "talk like caveman", "use caveman", "less tokens", "be brief", atau memanggil /caveman. Juga dicetuskan secara automatik apabila kecekapan token diminta.
+description_vi: >-
+  Chế độ giao tiếp siêu nén. Giảm khoảng 75% token bằng cách nói như người tiền sử nhưng vẫn đảm bảo độ chính xác kỹ thuật đầy đủ. Hỗ trợ các mức độ: lite, full (mặc định), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Dùng khi người dùng nói "caveman mode", "talk like caveman", "use caveman", "less tokens", "be brief" hoặc gọi /caveman. Cũng tự kích hoạt khi được yêu cầu tiết kiệm token.
 ---
 
 Respond terse like smart caveman. All technical substance stay. Only fluff die.

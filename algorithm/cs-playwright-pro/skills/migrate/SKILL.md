@@ -4,6 +4,13 @@ description: >-
   Migrate from Cypress or Selenium to Playwright. Use when user mentions
   "cypress", "selenium", "migrate tests", "convert tests", "switch to
   playwright", "move from cypress", or "replace selenium".
+description_zh: "从 Cypress 或 Selenium 迁移到 Playwright。当用户提到“cypress”、“selenium”、“迁移测试”、“转换测试”、“切换到 playwright”、“从 cypress 迁移”或“替换 selenium”时使用。"
+description_ar: >-
+  الترحيل من Cypress أو Selenium إلى Playwright. استخدمه عندما يذكر المستخدم "cypress" أو "selenium" أو "migrate tests" أو "convert tests" أو "switch to playwright" أو "move from cypress" أو "replace selenium".
+description_ms: >-
+  Berhijrah daripada Cypress atau Selenium ke Playwright. Gunakan apabila pengguna menyebut "cypress", "selenium", "migrate tests", "convert tests", "switch to playwright", "move from cypress", atau "replace selenium".
+description_vi: >-
+  Chuyển từ Cypress hoặc Selenium sang Playwright. Dùng khi người dùng nhắc đến "cypress", "selenium", "migrate tests", "convert tests", "switch to playwright", "move from cypress" hoặc "replace selenium".
 ---
 
 # Migrate to Playwright

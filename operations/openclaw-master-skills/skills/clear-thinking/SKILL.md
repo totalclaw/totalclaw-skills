@@ -2,6 +2,10 @@
 name: clear-thinking
 description: >-
   Critical thinking skills and decision-making frameworks. Use when someone needs to evaluate conflicting information, make a difficult decision, spot manipulation or misinformation, or wants to think more clearly about problems.
+description_zh: "批判性思维技能和决策框架。适用于需要评估相互冲突的信息、做出艰难决定、识别操控或错误信息，或希望更清晰地思考问题的情况。"
+description_ar: "مهارات التفكير النقدي وأطر اتخاذ القرار. استخدمها عندما يحتاج شخص إلى تقييم معلومات متعارضة، أو اتخاذ قرار صعب، أو اكتشاف التلاعب أو المعلومات المضللة، أو التفكير بوضوح أكبر في المشكلات."
+description_ms: "Kemahiran pemikiran kritis dan rangka kerja membuat keputusan. Gunakan apabila seseorang perlu menilai maklumat yang bercanggah, membuat keputusan sukar, mengenal pasti manipulasi atau maklumat salah, atau ingin berfikir dengan lebih jelas tentang masalah."
+description_vi: "Kỹ năng tư duy phản biện và các khung ra quyết định. Dùng khi ai đó cần đánh giá thông tin mâu thuẫn, đưa ra quyết định khó khăn, phát hiện thao túng hoặc thông tin sai lệch, hoặc muốn suy nghĩ rõ ràng hơn về vấn đề."
 metadata:
   category: mind
   tagline: >-

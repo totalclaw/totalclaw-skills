@@ -2,6 +2,10 @@
 name: outdoor-recreation-skills
 description: >-
   Practical skills for camping, hiking, and outdoor recreation. Use when someone wants to start camping, plan a hiking trip, learn outdoor cooking, or build confidence in nature without prior experience.
+description_zh: "露营、徒步和户外休闲的实用技能。当有人想开始露营、规划徒步旅行、学习户外烹饪，或想在无经验的情况下建立亲近自然的信心时使用。"
+description_ar: "مهارات عملية للتخييم والمشي لمسافات طويلة والأنشطة الترفيهية في الهواء الطلق. استخدمها عندما يرغب شخص في بدء التخييم أو التخطيط لرحلة مشي أو تعلم الطبخ في الهواء الطلق أو بناء الثقة في الطبيعة دون خبرة سابقة."
+description_ms: "Kemahiran praktikal untuk berkhemah, mendaki dan rekreasi luar. Guna apabila seseorang ingin mula berkhemah, merancang perjalanan mendaki, mempelajari masakan luar, atau membina keyakinan dalam alam semula jadi tanpa pengalaman terdahulu."
+description_vi: "Kỹ năng thực tế cho cắm trại, đi bộ đường dài và giải trí ngoài trời. Dùng khi ai đó muốn bắt đầu cắm trại, lên kế hoạch cho chuyến đi bộ đường dài, học nấu ăn ngoài trời hoặc xây dựng sự tự tin trong thiên nhiên mà chưa có kinh nghiệm trước đó."
 metadata:
   category: skills
   tagline: >-

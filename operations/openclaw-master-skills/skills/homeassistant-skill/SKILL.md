@@ -4,6 +4,10 @@ description: >
   Control Home Assistant devices and automations via REST API. 25 entity domains
   including lights, climate, locks, presence, weather, calendars, notifications,
   scripts, and more. Use when the user asks about their smart home, devices, or automations.
+description_zh: "通过 REST API 控制 Home Assistant 设备和自动化。25 个实体域，包括灯光、气候、门锁、存在检测、天气、日历、通知、脚本等。当用户询问其智能家居、设备或自动化时使用。"
+description_ar: "تحكم في أجهزة وأتمتات Home Assistant عبر REST API. أكثر من 25 نطاق كيان تشمل الإضاءة والمناخ والأقفال والحضور والطقس والتقويمات والإشعارات والسكربتات والمزيد. استخدمها عندما يسأل المستخدم عن منزله الذكي أو أجهزته أو أتمتاته."
+description_ms: "Kawal peranti dan automasi Home Assistant melalui REST API. 25 domain entiti termasuk lampu, iklim, kunci, kehadiran, cuaca, kalendar, pemberitahuan, skrip dan banyak lagi. Gunakan apabila pengguna bertanya tentang rumah pintar, peranti atau automasi mereka."
+description_vi: "Điều khiển thiết bị và tự động hóa Home Assistant qua REST API. 25 miền thực thể bao gồm đèn, khí hậu, khóa, hiện diện, thời tiết, lịch, thông báo, script và hơn thế nữa. Dùng khi người dùng hỏi về nhà thông minh, thiết bị hoặc tự động hóa của họ."
 license: MIT
 homepage: https://github.com/anotb/homeassistant-skill
 compatibility: Requires curl and jq. Network access to Home Assistant instance.

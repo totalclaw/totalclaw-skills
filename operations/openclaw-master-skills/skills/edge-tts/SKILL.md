@@ -4,6 +4,14 @@ description: |
   Text-to-speech conversion using node-edge-tts npm package for generating audio from text.
   Supports multiple voices, languages, speed adjustment, pitch control, and subtitle generation.
   Use when: (1) User requests audio/voice output with the "tts" trigger or keyword. (2) Content needs to be spoken rather than read (multitasking, accessibility, driving, cooking). (3) User wants a specific voice, speed, pitch, or format for TTS output.
+description_zh: >-
+  使用node-edge-tts npm包进行文本转语音转换，从文本生成音频。支持多种语音、语言、速度调整、音调控制和字幕生成。适用于：(1) 用户通过"tts"触发词或关键词请求音频/语音输出。(2) 内容需要朗读而非阅读（多任务处理、无障碍、驾驶、烹饪）。(3) 用户希望为TTS输出指定语音、速度、音调或格式。
+description_ar: >-
+  تحويل النص إلى كلام باستخدام حزمة npm ‏node-edge-tts لتوليد صوت من النص. تدعم أصواتًا ولغات متعددة وضبط السرعة والتحكم في النغمة وتوليد الترجمة النصية. استخدمها عندما: (1) يطلب المستخدم إخراجًا صوتيًا بمحفز "tts" أو كلمة مفتاحية. (2) يحتاج المحتوى إلى أن يُسمع بدلًا من قراءته (تعدد المهام، إمكانية الوصول، القيادة، الطبخ). (3) يريد المستخدم صوتًا أو سرعة أو نغمة أو تنسيقًا محددًا لإخراج TTS.
+description_ms: >-
+  Penukaran teks-ke-ucapan menggunakan pakej npm node-edge-tts untuk menjana audio daripada teks. Menyokong pelbagai suara, bahasa, pelarasan kelajuan, kawalan pic, dan penjanaan sari kata. Gunakan apabila: (1) Pengguna meminta output audio/suara dengan pencetus atau kata kunci "tts". (2) Kandungan perlu dituturkan dan bukan dibaca (multitugas, kebolehcapaian, memandu, memasak). (3) Pengguna mahukan suara, kelajuan, pic, atau format tertentu untuk output TTS.
+description_vi: >-
+  Chuyển văn bản thành giọng nói bằng gói npm node-edge-tts để tạo âm thanh từ văn bản. Hỗ trợ nhiều giọng, ngôn ngữ, điều chỉnh tốc độ, kiểm soát cao độ và tạo phụ đề. Dùng khi: (1) Người dùng yêu cầu đầu ra âm thanh/giọng nói với từ khóa "tts". (2) Nội dung cần được đọc thành tiếng thay vì đọc (đa nhiệm, trợ năng, lái xe, nấu ăn). (3) Người dùng muốn giọng, tốc độ, cao độ hoặc định dạng cụ thể cho đầu ra TTS.
 ---
 
 # Edge-TTS Skill

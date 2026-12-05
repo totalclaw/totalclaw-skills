@@ -4,6 +4,14 @@ description: >-
   Fix failing or flaky Playwright tests. Use when user says "fix test",
   "flaky test", "test failing", "debug test", "test broken", "test passes
   sometimes", or "intermittent failure".
+description_zh: >-
+  修复失败或不稳定的 Playwright 测试。当用户说 "fix test"、"flaky test"、"test failing"、"debug test"、"test broken"、"test passes sometimes" 或 "intermittent failure" 时使用。
+description_ar: >-
+  أصلح اختبارات Playwright الفاشلة أو المتقلبة. استخدمه عندما يقول المستخدم "fix test"، "flaky test"، "test failing"، "debug test"، "test broken"، "test passes sometimes"، أو "intermittent failure".
+description_ms: >-
+  Betulkan ujian Playwright yang gagal atau tidak stabil. Gunakan apabila pengguna berkata "fix test", "flaky test", "test failing", "debug test", "test broken", "test passes sometimes", atau "intermittent failure".
+description_vi: >-
+  Sửa các bài kiểm thử Playwright thất bại hoặc không ổn định. Dùng khi người dùng nói "fix test", "flaky test", "test failing", "debug test", "test broken", "test passes sometimes" hoặc "intermittent failure".
 ---
 
 # Fix Failing or Flaky Tests

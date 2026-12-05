@@ -2,6 +2,10 @@
 name: caregiving-physical-skills
 description: >-
   Physical caregiving techniques for assisting elderly, disabled, or recovering family members. Use when someone is caring for an aging parent, disabled family member, or recovering patient and needs hands-on physical care skills.
+description_zh: "协助老年人、残障人士或康复中家庭成员的身体照护技巧。适用于正在照护年迈父母、残障家庭成员或康复期患者，并需要实操性身体照护技能的情况。"
+description_ar: "تقنيات رعاية جسدية لمساعدة أفراد الأسرة المسنين أو ذوي الإعاقة أو المتعافين. استخدمها عندما يعتني شخص بوالد مسن أو فرد من الأسرة ذي إعاقة أو مريض متعافٍ ويحتاج إلى مهارات رعاية جسدية عملية."
+description_ms: "Teknik penjagaan fizikal untuk membantu ahli keluarga warga emas, kurang upaya atau dalam pemulihan. Gunakan apabila seseorang menjaga ibu bapa yang semakin tua, ahli keluarga kurang upaya atau pesakit dalam pemulihan dan memerlukan kemahiran penjagaan fizikal secara langsung."
+description_vi: "Kỹ thuật chăm sóc thể chất để hỗ trợ người cao tuổi, người khuyết tật hoặc thành viên gia đình đang hồi phục. Dùng khi ai đó đang chăm sóc cha mẹ già, thành viên gia đình khuyết tật hoặc bệnh nhân đang hồi phục và cần kỹ năng chăm sóc thể chất trực tiếp."
 metadata:
   category: life
   tagline: >-

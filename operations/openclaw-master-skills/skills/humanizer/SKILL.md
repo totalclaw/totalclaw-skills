@@ -8,6 +8,13 @@ description: |
   inflated symbolism, promotional language, superficial -ing analyses, vague
   attributions, em dash overuse, rule of three, AI vocabulary words, negative
   parallelisms, and excessive conjunctive phrases.
+description_zh: "去除文本中 AI 生成写作的痕迹。在编辑或审阅文本使其听起来更自然、更像人写的时候使用。基于维基百科全面的“AI 写作迹象”指南。检测并修复以下模式：夸大的象征意义、宣传性语言、肤浅的 -ing 分析、模糊的归因、破折号过度使用、三连排比、AI 词汇、否定平行结构和过多的连接短语。"
+description_ar: >-
+  إزالة آثار الكتابة المولدة بالذكاء الاصطناعي من النص. استخدمها عند تحرير أو مراجعة نص لجعله يبدو أكثر طبيعية وكأنه مكتوب بشريًا. مبنية على دليل Wikipedia الشامل "علامات الكتابة بالذكاء الاصطناعي". تكشف وتصلح أنماطًا تشمل: الرمزية المتضخمة، واللغة الترويجية، وتحليلات -ing السطحية، والإسنادات الغامضة، والإفراط في الشرطات الطويلة، وقاعدة الثلاثة، ومفردات الذكاء الاصطناعي، والتوازيات السلبية، والعبارات الربطية المفرطة.
+description_ms: >-
+  Buang tanda-tanda penulisan janaan AI daripada teks. Gunakan apabila menyunting atau menyemak teks untuk menjadikannya kedengaran lebih semula jadi dan ditulis manusia. Berdasarkan panduan menyeluruh Wikipedia "Signs of AI writing". Mengesan dan membetulkan corak termasuk: simbolisme melambung, bahasa promosi, analisis -ing cetek, atribusi kabur, penggunaan berlebihan sengkang panjang, peraturan tiga, perkataan kosa kata AI, paralelisme negatif dan frasa konjungtif berlebihan.
+description_vi: >-
+  Loại bỏ dấu hiệu văn bản do AI tạo khỏi văn bản. Dùng khi chỉnh sửa hoặc đánh giá văn bản để làm cho nó tự nhiên và giống người viết hơn. Dựa trên hướng dẫn toàn diện "Signs of AI writing" của Wikipedia. Phát hiện và sửa các mẫu bao gồm: biểu tượng phóng đại, ngôn ngữ quảng cáo, phân tích -ing hời hợt, quy gán mơ hồ, lạm dụng dấu gạch ngang dài, quy tắc ba, từ vựng AI, song song phủ định và cụm liên từ quá mức.
 allowed-tools:
   - Read
   - Write

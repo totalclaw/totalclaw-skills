@@ -8,6 +8,13 @@ description: |
   Tailwind, Skeleton + Bits UI components, testing, linting, and Vercel deployment.
   Generates a PRD with user stories for review, then upon user approval, builds through
   development, staging, and production with user approval at each stage.
+description_zh: "搭建并配置一个生产就绪、带明确默认值的 SvelteKit PWA。适用场景：创建新的 Web 应用、设置 SvelteKit 项目、构建 PWA，或用户要求“build me an app/site/webapp”。处理完整设置，包括 TypeScript、Tailwind、Skeleton + Bits UI 组件、测试、代码检查和 Vercel 部署。生成带用户故事的产品需求文档供审阅，然后在用户批准后，依次经过开发、预发布和生产阶段构建，每个阶段都需用户批准。"
+description_ar: >-
+  أنشئ واجهة SvelteKit PWA جاهزة للإنتاج بإعدادات افتراضية محددة وتهيئتها. استخدمها عند: إنشاء تطبيق ويب جديد، أو إعداد مشروع SvelteKit، أو بناء PWA، أو عندما يطلب المستخدم "ابنِ لي تطبيقًا/موقعًا/تطبيق ويب". تتولى الإعداد الكامل بما في ذلك TypeScript وTailwind ومكوّنات Skeleton + Bits UI والاختبار والفحص والنشر على Vercel. تُنشئ وثيقة متطلبات المنتج (PRD) بقصص المستخدم للمراجعة، ثم بعد موافقة المستخدم تبني عبر مراحل التطوير والاختبار والإنتاج بموافقة المستخدم في كل مرحلة.
+description_ms: >-
+  Menyediakan dan mengkonfigurasi SvelteKit PWA sedia produksi dengan tetapan lalai yang berpendapat. Digunakan apabila: mencipta aplikasi web baharu, menyediakan projek SvelteKit, membina PWA, atau apabila pengguna meminta "build me an app/site/webapp". Mengendalikan persediaan penuh termasuk TypeScript, Tailwind, komponen Skeleton + Bits UI, ujian, linting dan penggunaan Vercel. Menjana PRD dengan cerita pengguna untuk semakan, kemudian selepas kelulusan pengguna, membina melalui pembangunan, staging dan produksi dengan kelulusan pengguna pada setiap peringkat.
+description_vi: >-
+  Tạo khung và cấu hình một PWA SvelteKit sẵn sàng cho production với các mặc định được định hướng sẵn. Dùng khi: tạo ứng dụng web mới, thiết lập dự án SvelteKit, xây dựng PWA, hoặc khi người dùng yêu cầu "build me an app/site/webapp". Xử lý toàn bộ thiết lập bao gồm TypeScript, Tailwind, thành phần Skeleton + Bits UI, kiểm thử, linting và triển khai Vercel. Tạo PRD với user story để xem xét, sau đó khi người dùng phê duyệt, xây dựng qua các giai đoạn phát triển, staging và production với sự phê duyệt của người dùng ở mỗi giai đoạn.
 requires_tools: [exec, Write, Edit, browser]
 safety_notes: |
   This skill executes shell commands to scaffold and deploy web applications.

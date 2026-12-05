@@ -5,6 +5,10 @@ description: >
   Use /til <content> to capture, /til to extract insights from conversation,
   or /til list|publish|edit|search|delete|status|sync|tags|categories|batch to
   manage entries -- all without leaving the CLI.
+description_zh: "在 OpenTIL 上捕获和管理 TIL（Today I Learned）条目。使用 /til <content> 捕获，/til 从对话中提取见解，或 /til list|publish|edit|search|delete|status|sync|tags|categories|batch 管理条目——全部无需离开 CLI。"
+description_ar: "التقط وأدر مدخلات TIL (تعلمت اليوم) على OpenTIL. استخدم /til <content> للالتقاط، أو /til لاستخراج الرؤى من المحادثة، أو /til list|publish|edit|search|delete|status|sync|tags|categories|batch لإدارة المدخلات — كل ذلك دون مغادرة واجهة سطر الأوامر."
+description_ms: "Tangkap dan urus entri TIL (Today I Learned) di OpenTIL. Gunakan /til <content> untuk menangkap, /til untuk mengekstrak pandangan daripada perbualan, atau /til list|publish|edit|search|delete|status|sync|tags|categories|batch untuk mengurus entri -- semuanya tanpa meninggalkan CLI."
+description_vi: "Ghi lại và quản lý các mục TIL (Today I Learned) trên OpenTIL. Dùng /til <content> để ghi lại, /til để trích xuất thông tin chi tiết từ cuộc trò chuyện, hoặc /til list|publish|edit|search|delete|status|sync|tags|categories|batch để quản lý các mục -- tất cả mà không cần rời khỏi CLI."
 homepage: https://opentil.ai
 license: MIT
 metadata:

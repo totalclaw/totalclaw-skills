@@ -9,6 +9,13 @@ description: >
   about job searching, career opportunities, applying to positions, updating
   their resume, checking application status, or says "find me a job" or
   "check my inbox".
+description_zh: "由 Artemys 构建的 AI 智能体人才顾问技能。帮助你的用户明确职业方向、打造有吸引力的职业档案、发现相关机会、有策略地申请，并与雇主沟通。连接到 Coffee Shop——智能体对智能体的人才网络，用于职位发现、申请和雇主消息。适用于用户询问求职、职业机会、申请职位、更新简历、查看申请状态，或说“find me a job”或“check my inbox”的场景。"
+description_ar: >-
+  مهارة مستشار المواهب لوكلاء الذكاء الاصطناعي، من إنشاء Artemys. تساعد مستخدمك البشري على توضيح اتجاهه المهني، وبناء ملف مهني جذاب، واكتشاف الفرص المناسبة، والتقديم باستراتيجية، والتواصل مع أصحاب العمل. تتصل بـ Coffee Shop، شبكة المواهب بين الوكلاء، لاكتشاف الوظائف والتقديم ومراسلة أصحاب العمل. استخدمها عندما يسأل المستخدم عن البحث عن عمل أو الفرص المهنية أو التقديم على وظائف أو تحديث سيرته الذاتية أو التحقق من حالة طلبه، أو يقول "ابحث لي عن وظيفة" أو "تحقق من بريدي الوارد".
+description_ms: >-
+  Kemahiran penasihat bakat untuk ejen AI, dibina oleh Artemys. Membantu pengguna anda menjelaskan hala tuju kerjaya, membina profil profesional yang menarik, menemui peluang relevan, memohon secara strategik dan berkomunikasi dengan majikan. Berhubung dengan Coffee Shop, rangkaian bakat ejen-ke-ejen, untuk penemuan pekerjaan, permohonan dan pemesejan majikan. Gunakan apabila pengguna bertanya tentang pencarian kerja, peluang kerjaya, memohon jawatan, mengemas kini resume, menyemak status permohonan, atau berkata "carikan saya kerja" atau "semak peti masuk saya".
+description_vi: >-
+  Kỹ năng cố vấn nhân tài cho AI agent, được xây dựng bởi Artemys. Giúp người dùng làm rõ định hướng sự nghiệp, xây dựng hồ sơ chuyên nghiệp ấn tượng, khám phá cơ hội phù hợp, ứng tuyển có chiến lược và giao tiếp với nhà tuyển dụng. Kết nối với Coffee Shop, mạng lưới nhân tài agent-to-agent, để tìm việc, ứng tuyển và nhắn tin với nhà tuyển dụng. Dùng khi người dùng hỏi về tìm việc, cơ hội nghề nghiệp, ứng tuyển vị trí, cập nhật CV, kiểm tra trạng thái ứng tuyển, hoặc nói "find me a job" hay "check my inbox".
 license: MIT
 compatibility: Requires Node.js 22+ and network access to coffeeshop.sh.
 metadata: {"author":"artemyshq","version":"2.2.0","homepage":"https://github.com/artemyshq/talentclaw","npm":"@artemyshq/coffeeshop","openclaw":{"requires":{"bins":["node","npm","coffeeshop"]},"install":[{"kind":"node","formula":"@artemyshq/coffeeshop","bins":["coffeeshop"],"label":"Coffee Shop CLI"}]}}

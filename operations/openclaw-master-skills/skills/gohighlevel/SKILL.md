@@ -2,6 +2,10 @@
 name: gohighlevel
 description: |
   GoHighLevel integration. Manage Organizations. Use when the user wants to interact with GoHighLevel data.
+description_zh: "GoHighLevel 集成。管理组织。当用户想要与 GoHighLevel 数据交互时使用。"
+description_ar: "تكامل GoHighLevel. إدارة المؤسسات. استخدمها عندما يريد المستخدم التفاعل مع بيانات GoHighLevel."
+description_ms: "Integrasi GoHighLevel. Urus Organisasi. Gunakan apabila pengguna mahu berinteraksi dengan data GoHighLevel."
+description_vi: "Tích hợp GoHighLevel. Quản lý Organizations. Dùng khi người dùng muốn tương tác với dữ liệu GoHighLevel."
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

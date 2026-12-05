@@ -2,6 +2,10 @@
 name: sharpening
 description: >-
   Sharpening techniques for knives, tools, and bladed implements. Use when someone has dull kitchen knives, needs to maintain garden tools, axes, or shop tools, or wants to learn the foundational maintenance skill for all cutting implements.
+description_zh: "刀具、工具和带刃器具的磨锐技巧。适用于有人厨房刀具变钝、需要维护园艺工具、斧头或车间工具，或想学习所有切割器具的基础维护技能的场景。"
+description_ar: "تقنيات شحذ السكاكين والأدوات والأدوات ذات الشفرات. استخدمه عندما تكون لدى شخص سكاكين مطبخ غير حادة، أو يحتاج إلى صيانة أدوات الحديقة أو الفؤوس أو أدوات الورشة، أو يريد تعلم مهارة الصيانة الأساسية لجميع أدوات القطع."
+description_ms: "Teknik mengasah untuk pisau, alat dan implement bermata. Guna apabila seseorang mempunyai pisau dapur tumpul, perlu menyelenggara alat taman, kapak atau alat bengkel, atau ingin mempelajari kemahiran penyelenggaraan asas untuk semua implement pemotong."
+description_vi: "Kỹ thuật mài sắc cho dao, dụng cụ và vật dụng có lưỡi. Dùng khi ai đó có dao bếp cùn, cần bảo trì dụng cụ làm vườn, rìu hoặc dụng cụ xưởng, hoặc muốn học kỹ năng bảo trì nền tảng cho mọi dụng cụ cắt."
 metadata:
   category: skills
   tagline: >-

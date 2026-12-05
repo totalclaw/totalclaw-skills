@@ -4,6 +4,14 @@ description: >-
   Review Playwright tests for quality. Use when user says "review tests",
   "check test quality", "audit tests", "improve tests", "test code review",
   or "playwright best practices check".
+description_zh: >-
+  审查 Playwright 测试的质量。当用户说 "review tests"、"check test quality"、"audit tests"、"improve tests"、"test code review" 或 "playwright best practices check" 时使用。
+description_ar: >-
+  راجع اختبارات Playwright من حيث الجودة. استخدمه عندما يقول المستخدم "review tests"، "check test quality"، "audit tests"، "improve tests"، "test code review"، أو "playwright best practices check".
+description_ms: >-
+  Semak kualiti ujian Playwright. Gunakan apabila pengguna berkata "review tests", "check test quality", "audit tests", "improve tests", "test code review", atau "playwright best practices check".
+description_vi: >-
+  Xem xét chất lượng bài kiểm thử Playwright. Dùng khi người dùng nói "review tests", "check test quality", "audit tests", "improve tests", "test code review" hoặc "playwright best practices check".
 ---
 
 # Review Playwright Tests

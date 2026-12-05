@@ -3,6 +3,10 @@ name: strategic-decision
 version: 1.2.0
 description: |
   CEO/executive-mode strategic decision making. Challenge premises, diagnose problems, design definitive strategies. Four modes: AGGRESSIVE (dream big), SELECTIVE (hold baseline + cherry-pick expansions), DIAGNOSTIC (maximum rigor), VALIDATION (strip to essentials). Use when founders, executives, or product leaders need strategic decisions on product, growth, market, technology, or resource allocation.
+description_zh: "CEO/高管模式的战略决策。质疑前提，诊断问题，设计决定性战略。四种模式：激进（大胆设想）、选择性（保持基线 + 精选扩展）、诊断（最大严谨性）、验证（精简至核心）。当创始人、高管或产品负责人需要就产品、增长、市场、技术或资源分配做出战略决策时使用。"
+description_ar: "اتخاذ قرارات استراتيجية بوضع الرئيس التنفيذي/التنفيذي. تحدَّ الفرضيات، وشخّص المشكلات، وصمم استراتيجيات حاسمة. أربعة أوضاع: عدواني (احلم كبيرًا)، انتقائي (احتفظ بالأساس + انتقِ توسعات)، تشخيصي (أقصى صرامة)، تحقّق (جرّد إلى الأساسيات). استخدمها عندما يحتاج المؤسسون أو التنفيذيون أو قادة المنتج إلى قرارات استراتيجية بشأن المنتج أو النمو أو السوق أو التقنية أو تخصيص الموارد."
+description_ms: "Pembuatan keputusan strategik mod CEO/eksekutif. Cabar premis, diagnosis masalah, reka strategi muktamad. Empat mod: AGRESIF (bermimpi besar), TERPILIH (kekalkan garis dasar + pilih peluasan), DIAGNOSTIK (ketegasan maksimum), PENGESAHAN (buang hingga inti pati). Gunakan apabila pengasas, eksekutif atau pemimpin produk memerlukan keputusan strategik tentang produk, pertumbuhan, pasaran, teknologi atau peruntukan sumber."
+description_vi: "Ra quyết định chiến lược theo chế độ CEO/điều hành. Thách thức tiền đề, chẩn đoán vấn đề, thiết kế chiến lược dứt khoát. Bốn chế độ: AGGRESSIVE (mơ lớn), SELECTIVE (giữ đường cơ sở + chọn lọc mở rộng), DIAGNOSTIC (nghiêm ngặt tối đa), VALIDATION (lược bỏ đến cốt lõi). Dùng khi nhà sáng lập, lãnh đạo điều hành hoặc lãnh đạo sản phẩm cần quyết định chiến lược về sản phẩm, tăng trưởng, thị trường, công nghệ hoặc phân bổ nguồn lực."
 benefits-from: [office-hours]
 ---
 

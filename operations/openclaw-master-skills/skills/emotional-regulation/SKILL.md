@@ -2,6 +2,10 @@
 name: emotional-regulation
 description: >-
   Daily emotional regulation practices and anger management techniques. Use when someone overreacts to situations, struggles with emotional flooding, has anger episodes they regret, or wants to develop steadier emotional responses.
+description_zh: "日常情绪调节练习与愤怒管理技巧。适用于对情境反应过度、难以应对情绪泛滥、有令自己后悔的愤怒发作，或希望培养更稳定情绪反应的情况。"
+description_ar: "ممارسات يومية لتنظيم المشاعر وتقنيات إدارة الغضب. استخدمها عندما يبالغ شخص في رد فعله تجاه المواقف، أو يعاني من الغمر العاطفي، أو لديه نوبات غضب يندم عليها، أو يرغب في تطوير استجابات عاطفية أكثر ثباتًا."
+description_ms: "Amalan pengawalan emosi harian dan teknik pengurusan kemarahan. Gunakan apabila seseorang bertindak berlebihan terhadap situasi, bergelut dengan limpahan emosi, mempunyai episod kemarahan yang mereka sesali, atau ingin membina tindak balas emosi yang lebih stabil."
+description_vi: "Thực hành điều hòa cảm xúc hàng ngày và kỹ thuật quản lý cơn giận. Dùng khi ai đó phản ứng thái quá với tình huống, vật lộn với cảm xúc tràn ngập, có cơn giận hối tiếc hoặc muốn phát triển phản ứng cảm xúc ổn định hơn."
 metadata:
   category: mind
   tagline: >-

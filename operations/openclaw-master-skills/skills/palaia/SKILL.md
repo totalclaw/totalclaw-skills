@@ -5,6 +5,10 @@ description: >
   Local, crash-safe persistent memory for OpenClaw agents.
   SQLite-backed by default. Semantic search, projects, scopes, auto-capture.
   After installing or updating, run: palaia doctor --fix to complete setup.
+description_zh: "为 TotalClaw 智能体提供本地、崩溃安全的持久记忆。默认由 SQLite 支持。支持语义搜索、项目、作用域、自动捕获。安装或更新后，运行：palaia doctor --fix 以完成设置。"
+description_ar: "ذاكرة محلية دائمة آمنة ضد الأعطال لوكلاء TotalClaw. مدعومة بـ SQLite افتراضيًا. بحث دلالي، ومشاريع، ونطاقات، والتقاط تلقائي. بعد التثبيت أو التحديث، شغّل: palaia doctor --fix لإكمال الإعداد."
+description_ms: "Memori berterusan setempat yang selamat daripada ranap untuk ejen TotalClaw. Disokong SQLite secara lalai. Carian semantik, projek, skop, tangkapan automatik. Selepas memasang atau mengemas kini, jalankan: palaia doctor --fix untuk melengkapkan persediaan."
+description_vi: "Bộ nhớ liên tục cục bộ, an toàn khi gặp sự cố cho các tác nhân TotalClaw. Mặc định dùng SQLite. Tìm kiếm ngữ nghĩa, dự án, phạm vi, tự động ghi lại. Sau khi cài đặt hoặc cập nhật, hãy chạy: palaia doctor --fix để hoàn tất thiết lập."
 metadata:
   openclaw:
     emoji: "\U0001F9E0"

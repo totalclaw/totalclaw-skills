@@ -10,6 +10,10 @@ description: >
   growth within active learning sessions.
   Gets smarter about you over time — records your learning preferences and always
   teaches in the way that works best for you.
+description_zh: "🎓 你的个人学习助手——以清晰和深度讲解任何概念，通过图表和类比让复杂想法变得直观。自动归档笔记，跟踪每个子概念的掌握程度，并用真实的面试风格问题测试理解。跨会话记住你的学习进度，根据遗忘曲线安排复习，并在主动学习会话中被动感知知识增长。随着时间推移越来越了解你——记录你的学习偏好，并始终以最适合你的方式教学。"
+description_ar: "🎓 مساعدك الشخصي للتعلّم — يشرح أي مفهوم بوضوح وعمق، ويجعل الأفكار المعقدة بديهية عبر المخططات والقياسات. يؤرشف الملاحظات تلقائيًا، ويتتبع إتقان كل مفهوم فرعي، ويختبر الفهم بأسئلة حقيقية على نمط المقابلات. يتذكر تقدمك في التعلّم عبر الجلسات، ويجدول المراجعات وفق منحنى النسيان، ويستشعر نمو المعرفة بشكل سلبي داخل جلسات التعلّم النشطة. يصبح أكثر ذكاءً بشأنك مع الوقت — يسجل تفضيلاتك في التعلّم ويدرّسك دائمًا بالطريقة الأنسب لك."
+description_ms: "🎓 Pembantu pembelajaran peribadi anda — menerangkan sebarang konsep dengan jelas dan mendalam, menjadikan idea kompleks intuitif melalui rajah dan analogi. Mengarkib nota secara automatik, menjejak penguasaan setiap sub-konsep, dan menguji pemahaman dengan soalan gaya temu duga sebenar. Mengingati kemajuan pembelajaran anda merentas sesi, menjadualkan ulang kaji berdasarkan keluk lupa, dan secara pasif mengesan pertumbuhan pengetahuan dalam sesi pembelajaran aktif. Semakin bijak tentang anda dari semasa ke semasa — merekod keutamaan pembelajaran anda dan sentiasa mengajar dengan cara yang paling berkesan untuk anda."
+description_vi: "🎓 Trợ lý học tập cá nhân của bạn — giải thích bất kỳ khái niệm nào với sự rõ ràng và chiều sâu, làm cho ý tưởng phức tạp trở nên trực quan qua sơ đồ và phép loại suy. Tự động lưu trữ ghi chú, theo dõi mức độ thành thạo từng khái niệm con và kiểm tra hiểu biết bằng câu hỏi kiểu phỏng vấn thực tế. Ghi nhớ tiến độ học tập của bạn qua các phiên, lên lịch ôn tập dựa trên đường cong quên lãng và cảm nhận thụ động sự phát triển kiến thức trong các phiên học tập chủ động. Ngày càng hiểu bạn hơn theo thời gian — ghi lại sở thích học tập của bạn và luôn giảng dạy theo cách hiệu quả nhất với bạn."
 version: 1.0.2
 file_access:
   read:

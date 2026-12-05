@@ -4,6 +4,14 @@ description: >-
   Run tests on BrowserStack. Use when user mentions "browserstack",
   "cross-browser", "cloud testing", "browser matrix", "test on safari",
   "test on firefox", or "browser compatibility".
+description_zh: >-
+  在 BrowserStack 上运行测试。当用户提到 "browserstack"、"cross-browser"、"cloud testing"、"browser matrix"、"test on safari"、"test on firefox" 或 "browser compatibility" 时使用。
+description_ar: >-
+  شغّل الاختبارات على BrowserStack. استخدمه عندما يذكر المستخدم "browserstack"، "cross-browser"، "cloud testing"، "browser matrix"، "test on safari"، "test on firefox"، أو "browser compatibility".
+description_ms: >-
+  Jalankan ujian pada BrowserStack. Gunakan apabila pengguna menyebut "browserstack", "cross-browser", "cloud testing", "browser matrix", "test on safari", "test on firefox", atau "browser compatibility".
+description_vi: >-
+  Chạy kiểm thử trên BrowserStack. Dùng khi người dùng đề cập "browserstack", "cross-browser", "cloud testing", "browser matrix", "test on safari", "test on firefox" hoặc "browser compatibility".
 ---
 
 # BrowserStack Integration

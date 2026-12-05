@@ -13,6 +13,13 @@ description: |
   - "memory not working"
   - "import memories"
   - "upload sessions"
+description_zh: "为TotalClaw智能体提供持久化云端记忆。当用户说以下内容时使用：-“安装mem9”-“设置记忆”-“添加记忆插件”-“TotalClaw记忆”-“mem9入门引导”-“记忆不工作”-“导入记忆”-“上传会话”"
+description_ar: >-
+  ذاكرة سحابية دائمة لوكلاء TotalClaw. استخدمه عندما يقول المستخدمون: - "تثبيت mem9" - "إعداد الذاكرة" - "إضافة مكوّن الذاكرة" - "ذاكرة TotalClaw" - "الإعداد الأولي لـ mem9" - "الذاكرة لا تعمل" - "استيراد الذكريات" - "رفع الجلسات"
+description_ms: >-
+  Memori awan berterusan untuk ejen TotalClaw. Digunakan apabila pengguna berkata: - "pasang mem9" - "sediakan memori" - "tambah pemalam memori" - "memori TotalClaw" - "onboarding mem9" - "memori tidak berfungsi" - "import memori" - "muat naik sesi"
+description_vi: >-
+  Bộ nhớ đám mây lâu dài cho các agent TotalClaw. Dùng khi người dùng nói: - "cài mem9" - "thiết lập bộ nhớ" - "thêm plugin bộ nhớ" - "bộ nhớ TotalClaw" - "khởi tạo mem9" - "bộ nhớ không hoạt động" - "nhập bộ nhớ" - "tải lên phiên"
 
 keywords:
   - mem9

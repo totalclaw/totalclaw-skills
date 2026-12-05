@@ -4,6 +4,10 @@ description: >-
   Yahoo Finance (yfinance) powered stock analysis skill: quotes, fundamentals,
   ASCII trends, high-resolution charts (RSI/MACD/BB/VWAP/ATR), plus optional
   web add-ons (news + browser-first options/flow).
+description_zh: "由 Yahoo Finance（yfinance）驱动的股票分析技能：报价、基本面、ASCII 趋势、高分辨率图表（RSI/MACD/BB/VWAP/ATR），以及可选的网页附加功能（新闻 + 浏览器优先的期权/资金流）。"
+description_ar: "مهارة تحليل أسهم مدعومة بـ Yahoo Finance (yfinance): الأسعار والأساسيات واتجاهات ASCII والرسوم البيانية عالية الدقة (RSI/MACD/BB/VWAP/ATR)، إضافة إلى إضافات ويب اختيارية (الأخبار + الخيارات/التدفق عبر المتصفح أولًا)."
+description_ms: "Kemahiran analisis saham berkuasa Yahoo Finance (yfinance): sebut harga, asas, trend ASCII, carta resolusi tinggi (RSI/MACD/BB/VWAP/ATR), serta tambahan web pilihan (berita + pilihan/aliran berasaskan pelayar)."
+description_vi: "Kỹ năng phân tích cổ phiếu dựa trên Yahoo Finance (yfinance): báo giá, yếu tố cơ bản, xu hướng ASCII, biểu đồ độ phân giải cao (RSI/MACD/BB/VWAP/ATR), cùng các tiện ích web tùy chọn (tin tức + quyền chọn/luồng ưu tiên trình duyệt)."
 ---
 
 # Stock Market Pro

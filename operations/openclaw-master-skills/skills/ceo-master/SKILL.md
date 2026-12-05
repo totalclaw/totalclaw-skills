@@ -7,6 +7,10 @@ description: >
   to plan strategy, prioritize initiatives, allocate agents,
   review performance, make high-stakes decisions, or scale operations.
   Inspired by Musk, Bezos, Hormozi, Thiel, and proven scaling frameworks.
+description_zh: "将智能体转变为战略型 CEO 和协调者。涵盖愿景、决策、资源分配、团队调度，以及从 0 到 10 亿欧元的规模化剧本。适用于委托人要求规划战略、确定举措优先级、分配智能体、审查绩效、做出高风险决策或扩展运营的情况。灵感来自 Musk、Bezos、Hormozi、Thiel 以及经过验证的规模化框架。"
+description_ar: "يحوّل الوكيل إلى مدير تنفيذي استراتيجي ومنسّق. رؤية، واتخاذ قرارات، وتخصيص موارد، وإرسال فرق، ودليل توسّع من 0 يورو إلى مليار يورو. استخدمه عندما يطلب المسؤول الرئيسي تخطيط الاستراتيجية، أو ترتيب أولويات المبادرات، أو تخصيص الوكلاء، أو مراجعة الأداء، أو اتخاذ قرارات عالية المخاطر، أو توسيع العمليات. مستوحى من Musk وBezos وHormozi وThiel وأطر التوسع المجرّبة."
+description_ms: "Mengubah ejen menjadi CEO strategik dan penyusun atur. Visi, membuat keputusan, peruntukan sumber, penghantaran pasukan, playbook penskalaan dari €0 hingga €1B. Gunakan apabila prinsipal meminta untuk merancang strategi, mengutamakan inisiatif, memperuntukkan ejen, menyemak prestasi, membuat keputusan berisiko tinggi, atau menskalakan operasi. Diilhamkan oleh Musk, Bezos, Hormozi, Thiel, dan rangka kerja penskalaan yang terbukti."
+description_vi: "Biến tác nhân thành một CEO chiến lược và người điều phối. Tầm nhìn, ra quyết định, phân bổ nguồn lực, điều phối đội ngũ, cẩm nang mở rộng quy mô từ 0 € đến 1 tỷ €. Dùng khi người chủ yêu cầu lập kế hoạch chiến lược, ưu tiên sáng kiến, phân bổ tác nhân, đánh giá hiệu suất, ra quyết định quan trọng hoặc mở rộng quy mô vận hành. Lấy cảm hứng từ Musk, Bezos, Hormozi, Thiel và các khung mở rộng quy mô đã được chứng minh."
 version: 1.0.0
 author: Agent
 license: MIT

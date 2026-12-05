@@ -7,6 +7,13 @@ description: >-
   spec and code in sync. Use when user wants to build a feature or system with
   a spec-first approach, mentions "spec coding", "spec-driven development",
   or asks to write specs before coding.
+description_zh: "结构化的规范优先开发工作流，带有多角色专家评审关卡：澄清需求、编写规范文档（需求/设计/任务）、从规范生成代码、用真实测试验证，并在保持规范与代码同步的同时迭代。适用于用户想以规范优先方式构建功能或系统、提到“spec coding”、“spec-driven development”，或要求在编码前编写规范的场景。"
+description_ar: >-
+  سير عمل تطوير منظم يبدأ بالمواصفة مع بوابات مراجعة خبيرة متعددة الأدوار: توضيح المتطلبات، وتأليف وثائق المواصفة (المتطلبات/التصميم/المهام)، وتوليد الكود من المواصفة، والتحقق باختبارات حقيقية، والتكرار مع الحفاظ على تزامن المواصفة والكود. استخدمه عندما يريد المستخدم بناء ميزة أو نظام بنهج يبدأ بالمواصفة، أو يذكر "spec coding" أو "spec-driven development"، أو يطلب كتابة المواصفات قبل البرمجة.
+description_ms: >-
+  Aliran kerja pembangunan berasaskan spesifikasi berstruktur dengan gerbang semakan pakar pelbagai peranan: menjelaskan keperluan, mengarang dokumen spesifikasi (keperluan/reka bentuk/tugasan), menjana kod daripada spesifikasi, mengesahkan dengan ujian sebenar, dan mengulang sambil memastikan spesifikasi dan kod selari. Digunakan apabila pengguna ingin membina ciri atau sistem dengan pendekatan spec-first, menyebut "spec coding", "spec-driven development", atau meminta menulis spesifikasi sebelum mengekod.
+description_vi: >-
+  Quy trình phát triển ưu tiên đặc tả có cấu trúc với các cổng đánh giá chuyên gia đa vai trò: làm rõ yêu cầu, soạn tài liệu đặc tả (yêu cầu/thiết kế/nhiệm vụ), tạo mã từ đặc tả, xác minh bằng kiểm thử thực và lặp lại trong khi giữ đặc tả và mã đồng bộ. Dùng khi người dùng muốn xây dựng một tính năng hoặc hệ thống theo cách ưu tiên đặc tả, nhắc đến "spec coding", "spec-driven development" hoặc yêu cầu viết đặc tả trước khi viết mã.
 ---
 
 # Spec Coding Workflow

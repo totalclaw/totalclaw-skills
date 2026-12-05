@@ -2,6 +2,10 @@
 name: fermentation-food-preservation
 description: >-
   Food preservation techniques including fermentation, pickling, canning, drying, and smoking. Use when someone wants to preserve harvests, extend food shelf life, reduce waste, make fermented foods (kimchi, sauerkraut, yogurt, bread), or build food resilience.
+description_zh: "食品保存技术，包括发酵、腌制、罐装、干燥和熏制。适用于希望保存收成、延长食品保质期、减少浪费、制作发酵食品（泡菜、酸菜、酸奶、面包），或增强食品韧性的人。"
+description_ar: "تقنيات حفظ الطعام بما فيها التخمير والتخليل والتعليب والتجفيف والتدخين. استخدمها عندما يرغب شخص في حفظ المحاصيل، أو إطالة عمر الطعام، أو تقليل الهدر، أو صنع أطعمة مخمرة (الكيمتشي، الملفوف المخلل، الزبادي، الخبز)، أو بناء مرونة غذائية."
+description_ms: "Teknik pengawetan makanan termasuk penapaian, penjerukan, pengalengan, pengeringan, dan pengasapan. Gunakan apabila seseorang ingin mengawet hasil tuaian, memanjangkan jangka hayat makanan, mengurangkan pembaziran, membuat makanan terfermentasi (kimchi, sauerkraut, yogurt, roti), atau membina ketahanan makanan."
+description_vi: "Kỹ thuật bảo quản thực phẩm bao gồm lên men, ngâm giấm, đóng hộp, sấy khô và hun khói. Dùng khi ai đó muốn bảo quản thu hoạch, kéo dài thời hạn sử dụng thực phẩm, giảm lãng phí, làm thực phẩm lên men (kimchi, dưa cải, sữa chua, bánh mì) hoặc xây dựng khả năng phục hồi thực phẩm."
 metadata:
   category: skills
   tagline: >-

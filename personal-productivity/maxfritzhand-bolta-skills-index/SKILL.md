@@ -1,3 +1,11 @@
+---
+description: "Registry and orchestration layer for all Bolta skills: indexes the available skills, recommends install sets based on workspace policy and role, guides multi-skill workflows, checks skill compatibility with workspace settings and helps new workspaces get started. It does not run content operations itself."
+description_zh: "所有 Bolta 技能的注册与编排层：索引可用技能，根据工作区策略和角色推荐安装集，指导多技能工作流，检查技能与工作区设置的兼容性，并帮助新工作区快速上手。它本身不执行内容操作。"
+description_ar: "طبقة تسجيل وتنسيق لجميع مهارات Bolta: تفهرس المهارات المتاحة، وتوصي بحزم التثبيت بناءً على سياسة مساحة العمل والدور، وتوجّه سير العمل متعدد المهارات، وتتحقق من توافق المهارات مع إعدادات مساحة العمل وتساعد مساحات العمل الجديدة على البدء. لا تنفّذ عمليات المحتوى بنفسها."
+description_ms: "Lapisan pendaftaran dan orkestrasi untuk semua kemahiran Bolta: mengindeks kemahiran yang tersedia, mengesyorkan set pemasangan berdasarkan dasar ruang kerja dan peranan, membimbing aliran kerja berbilang kemahiran, menyemak keserasian kemahiran dengan tetapan ruang kerja dan membantu ruang kerja baharu bermula. Ia tidak menjalankan operasi kandungan itu sendiri."
+description_vi: "Lớp đăng ký và điều phối cho tất cả kỹ năng Bolta: lập chỉ mục các kỹ năng sẵn có, đề xuất bộ cài đặt dựa trên chính sách workspace và vai trò, hướng dẫn quy trình nhiều kỹ năng, kiểm tra tính tương thích của kỹ năng với cài đặt workspace và giúp các workspace mới bắt đầu. Bản thân nó không thực hiện các thao tác nội dung."
+---
+
 # SKILL: bolta.skills.index
 
 Display name: Bolta Skills Registry

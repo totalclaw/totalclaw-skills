@@ -2,6 +2,10 @@
 name: public-speaking-embodied
 description: >-
   Physical presence and delivery skills for public speaking and presentations. Use when someone needs to present at work, speak at an event, lead a meeting, or wants to develop commanding physical presence in group settings.
+description_zh: "用于公开演讲和演示的现场气场与表达技能。当有人需要在工作中做演示、在活动中演讲、主持会议，或希望在群体场合中培养强大的现场气场时使用。"
+description_ar: "مهارات الحضور الجسدي والتقديم للخطابة العامة والعروض التقديمية. استخدمها عندما يحتاج شخص ما إلى التقديم في العمل، أو الخطابة في فعالية، أو قيادة اجتماع، أو يريد تطوير حضور جسدي آمر في المواقف الجماعية."
+description_ms: "Kemahiran kehadiran fizikal dan penyampaian untuk ucapan awam dan pembentangan. Guna apabila seseorang perlu membentang di tempat kerja, berucap di acara, memimpin mesyuarat, atau ingin membangunkan kehadiran fizikal yang berwibawa dalam tetapan berkumpulan."
+description_vi: "Kỹ năng hiện diện thể chất và thuyết trình cho nói trước công chúng và thuyết trình. Dùng khi ai đó cần thuyết trình tại nơi làm việc, phát biểu tại sự kiện, dẫn dắt cuộc họp, hoặc muốn phát triển phong thái chỉ huy trong môi trường nhóm."
 metadata:
   category: skills
   tagline: >-

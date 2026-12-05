@@ -2,6 +2,10 @@
 name: debt-survival
 description: >-
   Survival protocol for when income drops and debts pile up. Covers payment priority hierarchy, creditor negotiation, collector defense using FDCPA rights, validation letters, statute of limitations, settlement strategies, and what actually happens if you stop paying.
+description_zh: "收入下降且债务堆积时的生存方案。涵盖付款优先级层级、与债权人协商、利用FDCPA权利应对催收、验证信函、诉讼时效、和解策略，以及停止还款后实际会发生什么。"
+description_ar: "بروتوكول نجاة لانخفاض الدخل وتكدس الديون. يغطي تسلسل أولوية السداد، والتفاوض مع الدائنين، والدفاع ضد المحصلين باستخدام حقوق FDCPA، وخطابات التحقق، وتقادم الدعوى، واستراتيجيات التسوية، وما يحدث فعليًا إذا توقفت عن السداد."
+description_ms: "Protokol kelangsungan hidup apabila pendapatan menurun dan hutang bertimbun. Merangkumi hierarki keutamaan pembayaran, rundingan pemiutang, pertahanan terhadap penagih menggunakan hak FDCPA, surat pengesahan, statut had masa, strategi penyelesaian, dan apa yang sebenarnya berlaku jika anda berhenti membayar."
+description_vi: "Giao thức sinh tồn khi thu nhập giảm và nợ chồng chất. Bao gồm thứ tự ưu tiên thanh toán, đàm phán với chủ nợ, phòng vệ trước người đòi nợ bằng quyền theo FDCPA, thư xác nhận, thời hiệu khởi kiện, chiến lược dàn xếp và điều thực sự xảy ra nếu bạn ngừng trả nợ."
 metadata:
   category: money
   tagline: >-

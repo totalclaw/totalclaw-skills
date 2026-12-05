@@ -6,6 +6,10 @@ description: >
   Detects reentrancy, integer overflow, access control issues, and more.
   Supports Slither/Aderyn static analysis and Foundry testing.
   Triggers: smart contract audit, solidity audit, security review, vulnerability assessment.
+description_zh: "遵循 EEA EthTrust V3 规范的 Solidity 智能合约安全审计助手。执行结构化审计工作流：漏洞扫描、安全分析、审计报告。检测重入、整数溢出、访问控制问题等。支持 Slither/Aderyn 静态分析和 Foundry 测试。触发词：智能合约审计、solidity 审计、安全审查、漏洞评估。"
+description_ar: "مساعد تدقيق أمان عقود Solidity الذكية وفق مواصفة EEA EthTrust V3. ينفذ سير عمل تدقيق منظم: فحص الثغرات، والتحليل الأمني، وتقارير التدقيق. يكتشف إعادة الدخول وطفح الأعداد الصحيحة ومشكلات التحكم في الوصول وغيرها. يدعم التحليل الساكن Slither/Aderyn واختبار Foundry. يُفعّل عند: تدقيق العقود الذكية، تدقيق Solidity، مراجعة الأمان، تقييم الثغرات."
+description_ms: "Pembantu audit keselamatan kontrak pintar Solidity mengikut spesifikasi EEA EthTrust V3. Melaksanakan aliran kerja audit berstruktur: pengimbasan kerentanan, analisis keselamatan, laporan audit. Mengesan reentrancy, limpahan integer, isu kawalan akses dan banyak lagi. Menyokong analisis statik Slither/Aderyn dan ujian Foundry. Pencetus: smart contract audit, solidity audit, security review, vulnerability assessment."
+description_vi: "Trợ lý kiểm toán bảo mật hợp đồng thông minh Solidity theo đặc tả EEA EthTrust V3. Thực hiện quy trình kiểm toán có cấu trúc: quét lỗ hổng, phân tích bảo mật, báo cáo kiểm toán. Phát hiện tấn công tái nhập, tràn số nguyên, vấn đề kiểm soát truy cập và hơn thế nữa. Hỗ trợ phân tích tĩnh Slither/Aderyn và kiểm thử Foundry. Kích hoạt: smart contract audit, solidity audit, security review, vulnerability assessment."
 ---
 
 # Solidity Smart Contract Audit Assistant

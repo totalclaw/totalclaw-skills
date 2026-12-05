@@ -8,6 +8,10 @@ description: >
   seasonal transition management, and vendor negotiation frameworks.
   Use when forecasting demand, setting safety stock, planning replenishment,
   managing promotions, or optimising inventory levels.
+description_zh: "面向多门店零售商的需求预测、安全库存优化、补货计划和促销提升估算的规范化专业知识。由拥有 15 年以上经验、管理数百个 SKU 的需求规划师提供。包括预测方法选择、ABC/XYZ 分析、季节性过渡管理和供应商谈判框架。在预测需求、设定安全库存、规划补货、管理促销或优化库存水平时使用。"
+description_ar: "خبرة مقننة للتنبؤ بالطلب وتحسين مخزون الأمان وتخطيط إعادة التعبئة وتقدير أثر العروض الترويجية لدى تجار التجزئة متعددي المواقع. مستمدة من مخططي طلب بخبرة تزيد على 15 عامًا في إدارة مئات من وحدات SKU. تشمل اختيار طريقة التنبؤ وتحليل ABC/XYZ وإدارة الانتقالات الموسمية وأطر التفاوض مع الموردين. استخدمها عند التنبؤ بالطلب أو تحديد مخزون الأمان أو تخطيط إعادة التعبئة أو إدارة العروض الترويجية أو تحسين مستويات المخزون."
+description_ms: "Kepakaran terkodifikasi untuk ramalan permintaan, pengoptimuman stok keselamatan, perancangan penambahan semula dan anggaran kenaikan promosi di peruncit berbilang lokasi. Dimaklumkan oleh perancang permintaan berpengalaman lebih 15 tahun mengurus ratusan SKU. Termasuk pemilihan kaedah ramalan, analisis ABC/XYZ, pengurusan peralihan bermusim dan rangka kerja rundingan vendor. Gunakan apabila meramal permintaan, menetapkan stok keselamatan, merancang penambahan semula, mengurus promosi atau mengoptimumkan tahap inventori."
+description_vi: "Chuyên môn được hệ thống hóa cho dự báo nhu cầu, tối ưu tồn kho an toàn, lập kế hoạch bổ sung hàng và ước tính mức tăng do khuyến mãi tại các nhà bán lẻ nhiều địa điểm. Được định hình bởi các nhà lập kế hoạch nhu cầu với hơn 15 năm kinh nghiệm quản lý hàng trăm SKU. Bao gồm lựa chọn phương pháp dự báo, phân tích ABC/XYZ, quản lý chuyển mùa và khung đàm phán nhà cung cấp. Dùng khi dự báo nhu cầu, đặt tồn kho an toàn, lập kế hoạch bổ sung hàng, quản lý khuyến mãi hoặc tối ưu mức tồn kho."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

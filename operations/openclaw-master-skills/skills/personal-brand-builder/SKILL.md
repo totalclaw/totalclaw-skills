@@ -8,6 +8,10 @@ description: >
   expansion. Three autonomous engines: Identity (who you are), Presence
   (how you show up), and Authority (why people trust you). Designed for
   entrepreneurs at the intersection of business, trading, and AI automation.
+description_zh: "将任何 TotalClaw 智能体转变为个人品牌权威引擎。定义主体的独特定位，管理在 Twitter/X、LinkedIn、Instagram、YouTube、TikTok 和播客上的形象，并通过战略性内容、社会证明和人脉拓展建立权威。三个自主引擎：身份（你是谁）、形象（你如何呈现）、权威（人们为何信任你）。专为处于商业、交易和 AI 自动化交叉领域的创业者设计。"
+description_ar: "يحوّل أي وكيل TotalClaw إلى محرك سلطة للعلامة الشخصية. يحدد التموضع الفريد للعميل الرئيسي، ويدير الحضور عبر Twitter/X وLinkedIn وInstagram وYouTube وTikTok والبودكاست، ويبني السلطة عبر المحتوى الاستراتيجي والدليل الاجتماعي وتوسيع الشبكة. ثلاثة محركات مستقلة: الهوية (من أنت)، الحضور (كيف تظهر)، والسلطة (لماذا يثق الناس بك). مصمم لرواد الأعمال عند تقاطع الأعمال والتداول وأتمتة الذكاء الاصطناعي."
+description_ms: "Mengubah mana-mana ejen TotalClaw menjadi enjin autoriti jenama peribadi. Mentakrifkan kedudukan unik prinsipal, mengurus kehadiran merentas Twitter/X, LinkedIn, Instagram, YouTube, TikTok, dan Podcast, serta membina autoriti melalui kandungan strategik, bukti sosial, dan pengembangan rangkaian. Tiga enjin autonomi: Identiti (siapa anda), Kehadiran (bagaimana anda tampil), dan Autoriti (mengapa orang mempercayai anda). Direka untuk usahawan di persimpangan perniagaan, dagangan, dan automasi AI."
+description_vi: "Biến bất kỳ tác nhân TotalClaw nào thành cỗ máy uy tín thương hiệu cá nhân. Xác định định vị độc đáo của chủ thể, quản lý hiện diện trên Twitter/X, LinkedIn, Instagram, YouTube, TikTok và Podcast, và xây dựng uy tín qua nội dung chiến lược, bằng chứng xã hội và mở rộng mạng lưới. Ba cỗ máy tự động: Bản sắc (bạn là ai), Hiện diện (bạn xuất hiện thế nào) và Uy tín (vì sao người ta tin bạn). Thiết kế cho doanh nhân ở giao điểm kinh doanh, giao dịch và tự động hóa AI."
 version: 1.0.0
 author: Wesley Armando (Georges Andronescu)
 license: MIT

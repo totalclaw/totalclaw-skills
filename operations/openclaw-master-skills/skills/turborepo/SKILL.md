@@ -8,6 +8,13 @@ description: |
   Use when user: configures tasks/workflows/pipelines, creates packages, sets up
   monorepo, shares code between apps, runs changed/affected packages, debugs cache,
   or has apps/packages directories.
+description_zh: "Turborepo monorepo 构建系统指南。触发于：turbo.json、任务流水线、dependsOn、缓存、远程缓存、“turbo”CLI、--filter、--affected、CI 优化、环境变量、内部包、monorepo 结构/最佳实践和边界。适用于用户：配置任务/工作流/流水线、创建包、设置 monorepo、在应用间共享代码、运行已更改/受影响的包、调试缓存，或拥有 apps/packages 目录的场景。"
+description_ar: >-
+  إرشادات نظام بناء Turborepo monorepo. محفزات على: turbo.json، خطوط أنابيب المهام، dependsOn، التخزين المؤقت، التخزين المؤقت البعيد، واجهة سطر الأوامر "turbo"، --filter، --affected، تحسين CI، متغيرات البيئة، الحزم الداخلية، بنية monorepo/أفضل الممارسات، والحدود. استخدمها عندما: يهيئ المستخدم المهام/سير العمل/خطوط الأنابيب، أو ينشئ حزمًا، أو يعدّ monorepo، أو يشارك الكود بين التطبيقات، أو يشغّل الحزم المتغيرة/المتأثرة، أو يصحح التخزين المؤقت، أو لديه أدلة apps/packages.
+description_ms: >-
+  Panduan sistem binaan monorepo Turborepo. Picu pada: turbo.json, saluran tugas, dependsOn, caching, cache jauh, CLI "turbo", --filter, --affected, pengoptimuman CI, pemboleh ubah persekitaran, pakej dalaman, struktur/amalan terbaik monorepo dan sempadan. Gunakan apabila pengguna: mengkonfigurasi tugas/aliran kerja/saluran, mencipta pakej, menyediakan monorepo, berkongsi kod antara aplikasi, menjalankan pakej yang berubah/terjejas, menyahpepijat cache, atau mempunyai direktori apps/packages.
+description_vi: >-
+  Hướng dẫn hệ thống build monorepo Turborepo. Kích hoạt khi: turbo.json, pipeline tác vụ, dependsOn, caching, remote cache, CLI "turbo", --filter, --affected, tối ưu CI, biến môi trường, gói nội bộ, cấu trúc/thực tiễn tốt nhất monorepo và ranh giới. Dùng khi người dùng: cấu hình tác vụ/quy trình/pipeline, tạo gói, thiết lập monorepo, chia sẻ mã giữa các ứng dụng, chạy các gói đã thay đổi/bị ảnh hưởng, gỡ lỗi cache hoặc có thư mục apps/packages.
 metadata:
   version: 2.8.13-canary.8
 ---

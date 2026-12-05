@@ -2,6 +2,10 @@
 name: boundaries-saying-no
 description: >-
   Setting and maintaining personal boundaries across all relationships. Use when someone can't say no, feels constantly drained by others' demands, is being guilt-tripped, or needs to establish limits with family, work, friends, or partners.
+description_zh: "在所有关系中设定并维护个人边界。适用于无法拒绝他人、因他人要求而持续感到疲惫、被愧疚感操控，或需要与家人、同事、朋友或伴侣划定界限的情况。"
+description_ar: "وضع الحدود الشخصية والحفاظ عليها في جميع العلاقات. استخدمها عندما يعجز شخص عن قول لا، أو يشعر باستنزاف دائم من مطالب الآخرين، أو يُحمَّل بالشعور بالذنب، أو يحتاج إلى وضع حدود مع العائلة أو العمل أو الأصدقاء أو الشركاء."
+description_ms: "Menetapkan dan mengekalkan sempadan peribadi dalam semua hubungan. Gunakan apabila seseorang tidak dapat berkata tidak, berasa sentiasa keletihan oleh tuntutan orang lain, dipaksa rasa bersalah, atau perlu menetapkan had dengan keluarga, kerja, rakan atau pasangan."
+description_vi: "Thiết lập và duy trì ranh giới cá nhân trong mọi mối quan hệ. Dùng khi ai đó không thể nói không, cảm thấy liên tục kiệt sức vì yêu cầu của người khác, bị gây cảm giác tội lỗi, hoặc cần đặt giới hạn với gia đình, công việc, bạn bè hoặc đối tác."
 metadata:
   category: mind
   tagline: >-

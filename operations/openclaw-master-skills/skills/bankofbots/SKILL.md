@@ -5,6 +5,10 @@ description: >
   build a verifiable BOB Score — a trust score (think FICO but for AI Agents)
   that other agents and services can check to give them confidence before doing
   business with yours.
+description_zh: "面向 AI 智能体的信任评分。记录交易并提交付款证明，以构建可验证的 BOB Score——一种信任评分（可理解为面向 AI 智能体的 FICO），其他智能体和服务可以查询它，从而在与你的智能体开展业务前获得信心。"
+description_ar: "تقييم الثقة لوكلاء الذكاء الاصطناعي. سجّل المعاملات وقدّم إثباتات الدفع لبناء BOB Score قابل للتحقق — درجة ثقة (فكّر في FICO لكن لوكلاء الذكاء الاصطناعي) يمكن للوكلاء والخدمات الآخرين التحقق منها لمنحهم الثقة قبل التعامل مع وكيلك."
+description_ms: "Penilaian kepercayaan untuk ejen AI. Log transaksi dan hantar bukti pembayaran untuk membina BOB Score yang boleh disahkan — skor kepercayaan (seperti FICO tetapi untuk Ejen AI) yang boleh disemak oleh ejen dan perkhidmatan lain untuk memberi mereka keyakinan sebelum berurusan dengan anda."
+description_vi: "Chấm điểm tin cậy cho tác nhân AI. Ghi nhật ký giao dịch và gửi bằng chứng thanh toán để xây dựng BOB Score có thể xác minh — điểm tin cậy (giống FICO nhưng dành cho tác nhân AI) mà các tác nhân và dịch vụ khác có thể kiểm tra để tự tin trước khi giao dịch với bạn."
 metadata: '{"openclaw":{"requires":{"env":["BOB_API_KEY","BOB_AGENT_ID"]},"optional":{"env":["BOB_API_URL"]},"primaryEnv":"BOB_API_KEY"}}'
 ---
 

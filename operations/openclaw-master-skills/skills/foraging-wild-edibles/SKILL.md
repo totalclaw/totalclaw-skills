@@ -2,6 +2,10 @@
 name: foraging-wild-edibles
 description: >-
   Safe identification and harvesting of common wild edible plants. Use when someone wants to supplement food supply with wild plants, learn plant identification skills, or understand what's safe vs dangerous in their local environment.
+description_zh: "安全识别和采集常见野生食用植物。适用于希望通过野生植物补充食物供应、学习植物识别技能，或了解当地环境中哪些安全、哪些危险的情况。"
+description_ar: "تحديد آمن وحصاد للنباتات البرية الصالحة للأكل الشائعة. استخدمها عندما يرغب شخص في تعزيز إمداداته الغذائية بالنباتات البرية، أو تعلم مهارات تحديد النباتات، أو فهم ما هو آمن مقابل ما هو خطير في بيئته المحلية."
+description_ms: "Pengenalpastian dan penuaian selamat tumbuhan liar yang boleh dimakan biasa. Gunakan apabila seseorang ingin menambah bekalan makanan dengan tumbuhan liar, mempelajari kemahiran pengenalpastian tumbuhan, atau memahami apa yang selamat berbanding berbahaya dalam persekitaran tempatan mereka."
+description_vi: "Nhận dạng và thu hoạch an toàn các loại cây dại ăn được phổ biến. Dùng khi ai đó muốn bổ sung nguồn thực phẩm bằng cây dại, học kỹ năng nhận dạng cây hoặc hiểu điều gì an toàn và nguy hiểm trong môi trường địa phương."
 metadata:
   category: skills
   tagline: >-

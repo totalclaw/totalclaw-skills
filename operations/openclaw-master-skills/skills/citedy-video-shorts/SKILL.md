@@ -4,6 +4,10 @@ title: "AI Video Shorts"
 description: >
   Generate branded AI avatar lip-sync video shorts for TikTok, Reels, and YouTube Shorts.
   Create 15-second talking-head videos with custom avatars, auto-generated scripts, and burned-in subtitles for $1.85.
+description_zh: "为 TikTok、Reels 和 YouTube Shorts 生成品牌化 AI 虚拟人口型同步短视频。以 1.85 美元创建 15 秒的虚拟人出镜视频，包含自定义虚拟人、自动生成的脚本和烧录字幕。"
+description_ar: "أنشئ مقاطع فيديو قصيرة متزامنة الشفاه بصورة رمزية بالذكاء الاصطناعي لـ TikTok وReels وYouTube Shorts. أنشئ فيديوهات 15 ثانية برأس متحدث بصور رمزية مخصصة ونصوص مولّدة تلقائيًا وترجمات مدمجة مقابل 1.85 دولار."
+description_ms: "Jana video pendek avatar AI berjenama dengan penyegerakan bibir untuk TikTok, Reels, dan YouTube Shorts. Cipta video kepala bercakap 15 saat dengan avatar tersuai, skrip dijana automatik, dan sari kata terbakar pada harga $1.85."
+description_vi: "Tạo video ngắn avatar AI lip-sync có thương hiệu cho TikTok, Reels và YouTube Shorts. Tạo video talking-head 15 giây với avatar tùy chỉnh, kịch bản tự động và phụ đề ghi sẵn với giá 1,85 $."
 version: "1.0.0"
 author: Citedy
 tags:

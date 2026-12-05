@@ -8,6 +8,10 @@ description: >
   frameworks, and ERP/MES interaction patterns. Use when scheduling production,
   resolving bottlenecks, optimising changeovers, responding to disruptions,
   or balancing manufacturing lines.
+description_zh: "面向离散制造和批量制造的生产排程、作业排序、产线平衡、换型优化和瓶颈解决的专业知识。由拥有 15 年以上经验的生产排程人员提供。包括 TOC/鼓-缓冲-绳、SMED、OEE 分析、中断响应框架以及 ERP/MES 交互模式。当进行生产排程、解决瓶颈、优化换型、响应中断或平衡制造产线时使用。"
+description_ar: "خبرة مقننة لجدولة الإنتاج وتسلسل المهام وموازنة الخطوط وتحسين التغييرات وحل الاختناقات في التصنيع المتقطع والدفعي. مستمدة من مجدولي إنتاج بخبرة تزيد على 15 عامًا. تشمل TOC/drum-buffer-rope وSMED وتحليل OEE وأطر الاستجابة للاضطرابات وأنماط التفاعل مع ERP/MES. استخدمها عند جدولة الإنتاج أو حل الاختناقات أو تحسين التغييرات أو الاستجابة للاضطرابات أو موازنة خطوط التصنيع."
+description_ms: "Kepakaran terkodifikasi untuk penjadualan pengeluaran, penjujukan kerja, pengimbangan barisan, pengoptimuman pertukaran, dan penyelesaian kesesakan dalam pembuatan diskret dan kelompok. Berdasarkan penjadual pengeluaran berpengalaman 15+ tahun. Termasuk TOC/drum-buffer-rope, SMED, analisis OEE, rangka kerja tindak balas gangguan, dan corak interaksi ERP/MES. Guna apabila menjadualkan pengeluaran, menyelesaikan kesesakan, mengoptimumkan pertukaran, bertindak balas terhadap gangguan, atau mengimbangi barisan pembuatan."
+description_vi: "Chuyên môn được hệ thống hóa cho lập lịch sản xuất, sắp xếp thứ tự công việc, cân bằng dây chuyền, tối ưu chuyển đổi và giải quyết điểm nghẽn trong sản xuất rời rạc và theo lô. Dựa trên kinh nghiệm của các chuyên gia lập lịch sản xuất hơn 15 năm. Bao gồm TOC/drum-buffer-rope, SMED, phân tích OEE, khung ứng phó gián đoạn và mẫu tương tác ERP/MES. Dùng khi lập lịch sản xuất, giải quyết điểm nghẽn, tối ưu chuyển đổi, ứng phó gián đoạn hoặc cân bằng dây chuyền sản xuất."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

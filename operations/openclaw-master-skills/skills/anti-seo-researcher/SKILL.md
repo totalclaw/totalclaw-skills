@@ -4,6 +4,10 @@ description: >
   反 SEO 深度消费者研究工具。当用户想要购买产品或做出消费决策时，使用本技能。
   自动检测用户语言，并适配各地区的平台和搜索策略。
   无论是否有 web_search 均可工作——当 web_search 不可用时会优雅降级为内置的 Bing 抓取。
+description_en: "Anti-SEO deep consumer research tool. Use this skill when users want to buy a product or make a purchasing decision. Automatically detects the user's language and adapts platforms and search strategies to each region. Works with or without web_search—gracefully degrades to built-in Bing scraping when web_search is unavailable."
+description_ar: "أداة بحث معمّق عن المستهلكين مضادة لتحسين محركات البحث. تُستخدم هذه المهارة عندما يريد المستخدم شراء منتج أو اتخاذ قرار استهلاكي. تكتشف لغة المستخدم تلقائيًا وتكيّف المنصات واستراتيجيات البحث حسب المنطقة. تعمل سواء توفر web_search أم لا — وعند عدم توفره تتراجع بسلاسة إلى استخراج Bing المدمج."
+description_ms: "Alat penyelidikan pengguna mendalam anti-SEO. Gunakan kemahiran ini apabila pengguna ingin membeli produk atau membuat keputusan pembelian. Mengesan bahasa pengguna secara automatik dan menyesuaikan platform serta strategi carian mengikut wilayah. Berfungsi dengan atau tanpa web_search — apabila web_search tidak tersedia, ia akan beralih secara lancar kepada pengikisan Bing terbina dalam."
+description_vi: "Công cụ nghiên cứu người tiêu dùng chuyên sâu chống SEO. Dùng khi người dùng muốn mua sản phẩm hoặc đưa ra quyết định tiêu dùng. Tự động phát hiện ngôn ngữ người dùng và thích ứng nền tảng, chiến lược tìm kiếm theo khu vực. Hoạt động cả khi có hoặc không có web_search — khi web_search không khả dụng sẽ tự động hạ cấp mượt mà sang thu thập Bing tích hợp."
 allowed-tools:
   - execute_command
   - read_file

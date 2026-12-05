@@ -2,6 +2,10 @@
 name: hygiene-without-infrastructure
 description: >-
   Maintaining hygiene and sanitation when normal infrastructure fails. Use when someone faces a water outage, sewer backup, extended power outage, camping without facilities, or any situation where normal plumbing and sanitation are unavailable.
+description_zh: "在正常基础设施失效时保持卫生和清洁。当有人面临停水、下水道倒灌、长时间停电、无设施露营，或任何正常管道和卫生设施不可用的情况时使用。"
+description_ar: "الحفاظ على النظافة والصرف الصحي عند تعطل البنية التحتية العادية. استخدمها عندما يواجه شخص انقطاع مياه أو ارتداد مجاري أو انقطاع كهرباء ممتدًا أو تخييمًا بلا مرافق أو أي حالة تكون فيها السباكة والصرف الصحي العاديان غير متاحين."
+description_ms: "Menjaga kebersihan dan sanitasi apabila infrastruktur biasa gagal. Gunakan apabila seseorang menghadapi gangguan bekalan air, air limbah melimpah, gangguan elektrik berpanjangan, berkhemah tanpa kemudahan atau apa-apa situasi di mana paip dan sanitasi biasa tidak tersedia."
+description_vi: "Duy trì vệ sinh và thoát nước khi hạ tầng thông thường bị hỏng. Dùng khi ai đó đối mặt với mất nước, tắc cống, mất điện kéo dài, cắm trại không có tiện nghi hoặc bất kỳ tình huống nào mà hệ thống ống nước và vệ sinh thông thường không khả dụng."
 metadata:
   category: skills
   tagline: >-

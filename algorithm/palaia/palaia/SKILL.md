@@ -5,6 +5,10 @@ description: >
   Local, crash-safe persistent memory for OpenClaw agents.
   Replaces built-in memory-core with semantic search, projects, and scope-based access control.
   After installing or updating, run: palaia doctor --fix to complete setup.
+description_zh: "为 TotalClaw 代理提供本地、崩溃安全的持久记忆。用语义搜索、项目和基于范围的访问控制替代内置的 memory-core。安装或更新后，运行：palaia doctor --fix 以完成设置。"
+description_ar: "ذاكرة دائمة محلية مقاومة للأعطال لوكلاء TotalClaw. تستبدل memory-core المدمجة بالبحث الدلالي والمشاريع والتحكم في الوصول القائم على النطاق. بعد التثبيت أو التحديث، شغّل: palaia doctor --fix لإكمال الإعداد."
+description_ms: "Memori berterusan setempat yang tahan ranap untuk ejen TotalClaw. Menggantikan memory-core terbina dalam dengan carian semantik, projek dan kawalan akses berasaskan skop. Selepas memasang atau mengemas kini, jalankan: palaia doctor --fix untuk melengkapkan persediaan."
+description_vi: "Bộ nhớ lưu trữ liên tục cục bộ, an toàn khi gặp sự cố cho các agent TotalClaw. Thay thế memory-core tích hợp bằng tìm kiếm ngữ nghĩa, dự án và kiểm soát truy cập theo phạm vi. Sau khi cài đặt hoặc cập nhật, hãy chạy: palaia doctor --fix để hoàn tất thiết lập."
 metadata:
   openclaw:
     emoji: 🧠

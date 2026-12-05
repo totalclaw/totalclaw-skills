@@ -8,6 +8,10 @@ description: |
   - 设计基于评分量表或 LLM-as-judge 的评估系统
   - 为智能体输出（代码、报告、分析）添加迭代改进
   - 度量并改进智能体的响应质量
+description_en: "Patterns and techniques for evaluating and improving AI agent output. Use this skill when: - Implementing self-critique and reflection loops - Building evaluator-optimizer pipelines for quality-critical generation - Creating test-driven code refinement workflows - Designing rubric-based or LLM-as-judge evaluation systems - Adding iterative improvement to agent outputs (code, reports, analysis) - Measuring and improving agent response quality"
+description_ar: "أنماط وتقنيات لتقييم مخرجات وكلاء الذكاء الاصطناعي وتحسينها. استخدم هذه المهارة في الحالات التالية: - تنفيذ حلقات النقد الذاتي والتأمل - بناء خطوط تقييم-تحسين للتوليد الحساس للجودة - إنشاء سير عمل لتحسين الكود قائم على الاختبار أولًا - تصميم أنظمة تقييم قائمة على سلالم التقييم أو LLM-as-judge - إضافة تحسين تكراري لمخرجات الوكلاء (الكود والتقارير والتحليلات) - قياس جودة استجابة الوكيل وتحسينها"
+description_ms: "Corak dan teknik untuk menilai dan menambah baik output ejen AI. Gunakan kemahiran ini apabila: - melaksanakan gelung kritik kendiri dan refleksi - membina saluran penilai-pengoptimum untuk penjanaan yang mementingkan kualiti - mencipta aliran kerja penghalusan kod berasaskan ujian - mereka bentuk sistem penilaian berasaskan rubrik atau LLM-as-judge - menambah penambahbaikan berulang pada output ejen (kod, laporan, analisis) - mengukur dan menambah baik kualiti respons ejen"
+description_vi: "Các mẫu và kỹ thuật để đánh giá và cải thiện đầu ra của AI agent. Dùng skill này khi: - Triển khai vòng lặp tự phê bình và phản tư - Xây dựng pipeline evaluator-optimizer cho các tác vụ sinh nội dung quan trọng về chất lượng - Tạo quy trình tinh chỉnh mã dựa trên kiểm thử - Thiết kế hệ thống đánh giá dựa trên rubric hoặc LLM-as-judge - Thêm cải tiến lặp lại cho đầu ra của agent (mã, báo cáo, phân tích) - Đo lường và cải thiện chất lượng phản hồi của agent"
 ---
 
 # Agentic Evaluation Patterns

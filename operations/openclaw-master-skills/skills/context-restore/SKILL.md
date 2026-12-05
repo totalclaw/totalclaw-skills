@@ -4,6 +4,14 @@ description: |
   Skill that restores conversation context when users want to "continue where we left off".
   Reads compressed context files, extracts key information (recent operations, projects, tasks),
   and provides structured output to help users quickly resume their work.
+description_zh: >-
+  当用户想要"从上次中断的地方继续"时，恢复对话上下文的技能。读取压缩的上下文文件，提取关键信息（近期操作、项目、任务），并提供结构化输出，帮助用户快速恢复工作。
+description_ar: >-
+  مهارة تستعيد سياق المحادثة عندما يريد المستخدمون "المتابعة من حيث توقفنا". تقرأ ملفات السياق المضغوطة، وتستخرج المعلومات الأساسية (العمليات الأخيرة والمشاريع والمهام)، وتقدم مخرجات منظمة لمساعدة المستخدمين على استئناف عملهم بسرعة.
+description_ms: >-
+  Kemahiran yang memulihkan konteks perbualan apabila pengguna ingin "sambung dari tempat kita berhenti". Membaca fail konteks termampat, mengekstrak maklumat penting (operasi terkini, projek, tugasan), dan menyediakan output berstruktur untuk membantu pengguna menyambung semula kerja mereka dengan pantas.
+description_vi: >-
+  Kỹ năng khôi phục ngữ cảnh hội thoại khi người dùng muốn "tiếp tục nơi chúng ta đã dừng". Đọc tệp ngữ cảnh nén, trích xuất thông tin chính (thao tác gần đây, dự án, tác vụ) và cung cấp đầu ra có cấu trúc để giúp người dùng nhanh chóng tiếp tục công việc.
 ---
 
 # Context Restore Skill

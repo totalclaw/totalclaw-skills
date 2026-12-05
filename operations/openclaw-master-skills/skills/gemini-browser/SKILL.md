@@ -4,6 +4,10 @@ description: >-
   Query Google Gemini via browser automation using OpenClaw's Browser Relay.
   Use when you need to ask Gemini questions and get AI responses.
   Requires OpenClaw with Browser Relay Chrome extension configured.
+description_zh: "通过浏览器自动化使用TotalClaw的Browser Relay查询Google Gemini。适用于需要向Gemini提问并获取AI回答的情况。需要配置了Browser Relay Chrome扩展的TotalClaw。"
+description_ar: "استعلام Google Gemini عبر أتمتة المتصفح باستخدام Browser Relay من TotalClaw. استخدمها عندما تحتاج إلى طرح أسئلة على Gemini والحصول على ردود الذكاء الاصطناعي. تتطلب TotalClaw مع إضافة Browser Relay في Chrome مهيأة."
+description_ms: "Tanya Google Gemini melalui automasi pelayar menggunakan Browser Relay TotalClaw. Gunakan apabila anda perlu bertanya kepada Gemini dan mendapatkan respons AI. Memerlukan TotalClaw dengan sambungan Chrome Browser Relay yang dikonfigurasikan."
+description_vi: "Truy vấn Google Gemini qua tự động hóa trình duyệt bằng Browser Relay của TotalClaw. Dùng khi bạn cần đặt câu hỏi cho Gemini và nhận phản hồi AI. Yêu cầu TotalClaw với tiện ích Chrome Browser Relay đã được cấu hình."
 ---
 
 # Gemini Browser Skill

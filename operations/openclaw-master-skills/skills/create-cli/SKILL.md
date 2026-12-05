@@ -6,6 +6,10 @@ description: >
   precedence, and safe/dry-run behavior. Use when you’re designing a CLI spec
   (before implementation) or refactoring an existing CLI’s surface area for
   consistency, composability, and discoverability.
+description_zh: "设计命令行界面参数和用户体验：参数、标志、子命令、帮助文本、输出格式、错误消息、退出码、提示、配置/环境变量优先级，以及安全/试运行行为。适用于设计 CLI 规格（实现之前）或重构现有 CLI 的接口面，以提升一致性、可组合性和可发现性。"
+description_ar: "صمّم معاملات واجهة سطر الأوامر وتجربة المستخدم: الوسائط والأعلام والأوامر الفرعية ونص المساعدة وتنسيقات المخرجات ورسائل الأخطاء ورموز الخروج والمطالبات وأسبقية الإعدادات/البيئة والسلوك الآمن/التجريبي. استخدمه عندما تصمم مواصفات CLI (قبل التنفيذ) أو تعيد هيكلة سطح CLI قائم لتحقيق الاتساق وقابلية التركيب وقابلية الاكتشاف."
+description_ms: "Reka parameter dan UX antara muka baris arahan: argumen, bendera, subperintah, teks bantuan, format output, mesej ralat, kod keluar, gesaan, keutamaan konfigurasi/env, dan tingkah laku selamat/dry-run. Gunakan apabila anda mereka bentuk spesifikasi CLI (sebelum pelaksanaan) atau membina semula permukaan CLI sedia ada untuk konsistensi, kebolehgubahan dan kebolehpenemuan."
+description_vi: "Thiết kế tham số và UX giao diện dòng lệnh: đối số, cờ, lệnh con, văn bản trợ giúp, định dạng đầu ra, thông báo lỗi, mã thoát, lời nhắc, ưu tiên cấu hình/env và hành vi an toàn/chạy thử. Dùng khi bạn đang thiết kế đặc tả CLI (trước khi triển khai) hoặc tái cấu trúc bề mặt CLI hiện có để nhất quán, có thể kết hợp và dễ khám phá."
 ---
 
 # Create CLI

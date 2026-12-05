@@ -6,6 +6,10 @@ description: >-
   any needed swaps, enters the position, and reports portfolio impact. Use when
   user has capital and wants end-to-end LP management. Most complex multi-agent
   orchestration in the system.
+description_zh: "从机会扫描到仓位进入的完整LP工作流。自主寻找最佳LP机会、设计策略、评估风险、执行所需兑换、进入仓位，并报告投资组合影响。适用于用户拥有资金并希望端到端LP管理的情况。系统中最为复杂的多代理编排。"
+description_ar: "سير عمل كامل لتوفير السيولة من مسح الفرص إلى دخول المركز. يجد أفضل فرصة توفير سيولة بشكل مستقل، ويصمم استراتيجية، ويقيّم المخاطر، وينفذ أي مقايضات لازمة، ويدخل المركز، ويقدم تقريرًا عن أثر المحفظة. استخدمها عندما يملك المستخدم رأس مال ويريد إدارة شاملة لتوفير السيولة. وهي أكثر تنسيق متعدد الوكلاء تعقيدًا في النظام."
+description_ms: "Aliran kerja LP penuh daripada pengimbasan peluang hingga kemasukan posisi. Secara autonomi mencari peluang LP terbaik, merangka strategi, menilai risiko, melaksanakan sebarang swap yang diperlukan, memasuki posisi dan melaporkan kesan portfolio. Gunakan apabila pengguna mempunyai modal dan mahu pengurusan LP hujung ke hujung. Orkestrasi berbilang ejen paling kompleks dalam sistem."
+description_vi: "Quy trình LP đầy đủ từ quét cơ hội đến vào vị thế. Tự động tìm cơ hội LP tốt nhất, thiết kế chiến lược, đánh giá rủi ro, thực hiện các giao dịch hoán đổi cần thiết, vào vị thế và báo cáo tác động danh mục. Dùng khi người dùng có vốn và muốn quản lý LP đầu-cuối. Điều phối đa tác nhân phức tạp nhất trong hệ thống."
 model: opus
 allowed-tools:
   - Task(subagent_type:opportunity-scanner)

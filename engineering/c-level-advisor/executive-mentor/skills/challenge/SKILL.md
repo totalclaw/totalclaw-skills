@@ -1,10 +1,10 @@
 ---
 name: "challenge"
 description: "/em -challenge — Pre-Mortem Plan Analysis"
-description_zh: "/em -challenge — 事前验尸计划分析"
-description_ar: "/em -challenge — تحليل الخطة الاستباقي"
+description_zh: "/em -challenge — 事前-mortem 计划分析"
+description_ar: "/em -challenge — تحليل الخطة بالتشريح المسبق"
 description_ms: "/em -challenge — Analisis Pelan Pra-Mortem"
-description_vi: "/em -challenge — Phân tích kế hoạch trước khi triển khai"
+description_vi: "/em -challenge — Phân tích kế hoạch trước khi xảy ra sự cố"
 ---
 
 # /em:challenge — Pre-Mortem Plan Analysis

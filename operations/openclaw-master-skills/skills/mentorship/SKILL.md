@@ -2,6 +2,10 @@
 name: mentorship
 description: >-
   Finding, maintaining, and providing mentorship relationships. Use when someone wants guidance in career or skill development, wants to find a mentor, has been asked to mentor someone, or values cross-generational knowledge transfer.
+description_zh: "寻找、维护并提供导师关系。当有人希望在职业或技能发展方面获得指导、想寻找导师、被要求指导他人，或重视跨代知识传承时使用。"
+description_ar: "إيجاد علاقات الإرشاد والحفاظ عليها وتقديمها. استخدمه عندما يريد شخص ما إرشادًا في مساره المهني أو تطوير مهاراته، أو يريد العثور على مرشد، أو طُلب منه إرشاد شخص ما، أو يقدّر نقل المعرفة بين الأجيال."
+description_ms: "Mencari, mengekalkan dan menyediakan hubungan bimbingan. Digunakan apabila seseorang mahukan bimbingan dalam kerjaya atau pembangunan kemahiran, ingin mencari mentor, telah diminta membimbing seseorang, atau menghargai pemindahan pengetahuan merentas generasi."
+description_vi: "Tìm kiếm, duy trì và cung cấp các mối quan hệ cố vấn. Dùng khi ai đó muốn được hướng dẫn phát triển sự nghiệp hoặc kỹ năng, muốn tìm người cố vấn, được nhờ cố vấn cho người khác hoặc coi trọng việc truyền đạt kiến thức giữa các thế hệ."
 metadata:
   category: life
   tagline: >-

@@ -1,6 +1,10 @@
 ---
 name: agentwalletapi
 description: OpenclawCash crypto wallet API for AI agents (also called openclawcash). Use when an agent needs to send native or token transfers, check balances, list wallets, or interact with EVM and Solana wallets programmatically via OpenclawCash.
+description_zh: "用于 AI 代理的 OpenclawCash 加密钱包 API（也称为 openclawcash）。当代理需要通过 OpenclawCash 以编程方式发送原生或代币转账、查询余额、列出钱包，或与 EVM 和 Solana 钱包交互时使用。"
+description_ar: "واجهة برمجة تطبيقات محفظة العملات المشفرة OpenclawCash لوكلاء الذكاء الاصطناعي (تُسمى أيضاً openclawcash). تُستخدم عندما يحتاج الوكيل إلى إرسال تحويلات أصلية أو تحويلات رموز، أو التحقق من الأرصدة، أو سرد المحافظ، أو التفاعل برمجياً مع محافظ EVM وSolana عبر OpenclawCash."
+description_ms: "API dompet kripto OpenclawCash untuk ejen AI (juga dipanggil openclawcash). Gunakan apabila ejen perlu menghantar pemindahan asli atau token, menyemak baki, menyenaraikan dompet, atau berinteraksi dengan dompet EVM dan Solana secara pengaturcaraan melalui OpenclawCash."
+description_vi: "API ví tiền mã hóa OpenclawCash dành cho AI agent (còn gọi là openclawcash). Dùng khi agent cần gửi chuyển khoản native hoặc token, kiểm tra số dư, liệt kê ví, hoặc tương tác với ví EVM và Solana theo cách lập trình qua OpenclawCash."
 license: Proprietary
 compatibility: Requires network access to https://openclawcash.com
 metadata:

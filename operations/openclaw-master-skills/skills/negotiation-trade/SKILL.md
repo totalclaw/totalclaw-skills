@@ -2,6 +2,10 @@
 name: negotiation-trade
 description: >-
   In-person negotiation skills and barter/trade techniques. Use when someone needs to negotiate a price, hire a contractor, dispute a bill, buy or sell used goods, or wants to trade skills and labor instead of money.
+description_zh: "面对面谈判技巧和以物易物/交易技巧。当有人需要谈判价格、聘请承包商、对账单提出异议、买卖二手商品，或希望用技能和劳动而非金钱进行交换时使用。"
+description_ar: "مهارات التفاوض المباشر وتقنيات المقايضة والتبادل. استخدمها عندما يحتاج شخص ما إلى التفاوض على سعر، أو توظيف متعاقد، أو الاعتراض على فاتورة، أو شراء أو بيع سلع مستعملة، أو يرغب في تبادل المهارات والعمل بدلًا من المال."
+description_ms: "Kemahiran rundingan bersemuka dan teknik barter/dagang. Digunakan apabila seseorang perlu merundingkan harga, mengupah kontraktor, mempertikaikan bil, membeli atau menjual barang terpakai, atau ingin menukar kemahiran dan tenaga kerja dan bukannya wang."
+description_vi: "Kỹ năng đàm phán trực tiếp và kỹ thuật trao đổi/hàng đổi hàng. Dùng khi ai đó cần đàm phán giá, thuê nhà thầu, tranh chấp hóa đơn, mua hoặc bán đồ đã qua sử dụng, hoặc muốn trao đổi kỹ năng và lao động thay vì tiền."
 metadata:
   category: skills
   tagline: >-

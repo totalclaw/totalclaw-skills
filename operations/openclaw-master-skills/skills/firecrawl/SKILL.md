@@ -10,6 +10,10 @@ description: |
   - Browser automation for interactive pages
 
   Must be pre-installed and authenticated. See rules/install.md for setup, rules/security.md for output handling.
+description_zh: "官方Firecrawl CLI技能，用于网页抓取、搜索、爬取和浏览器自动化。返回针对LLM优化的干净Markdown。用途：- 网页搜索与研究 - 抓取页面、文档和文章 - 站点映射与批量内容提取 - 交互式页面的浏览器自动化 必须预先安装并完成身份验证。安装设置见rules/install.md，输出处理见rules/security.md。"
+description_ar: "مهارة Firecrawl CLI الرسمية لكشط الويب والبحث والزحف وأتمتة المتصفح. تعيد Markdown نظيفًا محسّنًا لنماذج اللغة. استخدمها لـ: - البحث والاستقصاء على الويب - كشط الصفحات والمستندات والمقالات - رسم خرائط المواقع واستخراج المحتوى بالجملة - أتمتة المتصفح للصفحات التفاعلية يجب تثبيتها مسبقًا والمصادقة عليها. راجع rules/install.md للإعداد، وrules/security.md لمعالجة المخرجات."
+description_ms: "Kemahiran CLI Firecrawl rasmi untuk pengikisan web, carian, perayauan, dan automasi pelayar. Memulangkan markdown bersih yang dioptimumkan untuk LLM. GUNAKAN UNTUK: - Carian dan penyelidikan web - Mengikis halaman, dokumen, dan artikel - Pemetaan tapak dan pengekstrakan kandungan pukal - Automasi pelayar untuk halaman interaktif Mesti dipasang terlebih dahulu dan disahkan. Lihat rules/install.md untuk persediaan, rules/security.md untuk pengendalian output."
+description_vi: "Kỹ năng Firecrawl CLI chính thức để thu thập dữ liệu web, tìm kiếm, thu thập thông tin và tự động hóa trình duyệt. Trả về markdown sạch được tối ưu cho LLM. DÙNG CHO: - Tìm kiếm và nghiên cứu web - Thu thập trang, tài liệu và bài viết - Lập bản đồ trang và trích xuất nội dung hàng loạt - Tự động hóa trình duyệt cho trang tương tác Phải được cài đặt trước và xác thực. Xem rules/install.md để thiết lập, rules/security.md để xử lý đầu ra."
 allowed-tools:
   - Bash(firecrawl *)
   - Bash(npx firecrawl *)

@@ -13,6 +13,13 @@ description: |
   Output: Bug summary + verification report + code review + self-reflection score.
   Not for: new features (use fullstack-developer); pure review (use code-review);
   optimization (use performance-optimization).
+description_zh: "零回归缺陷修复工作流：分诊 → 复现 → 根因 → 影响分析 → 修复 → 验证 → 知识沉淀 → 自我反思。适用场景：- 功能损坏、行为异常、输出错误、报错/异常 - 功能看似正常但存在控制台错误/警告 - 回归、超时、性能下降 - 关键词：“修复缺陷”、“调试”、“无法运行”、“错误”、“损坏” 输出：缺陷摘要 + 验证报告 + 代码审查 + 自我反思评分。不适用：新功能（使用 fullstack-developer）；纯审查（使用 code-review）；优化（使用 performance-optimization）。"
+description_ar: >-
+  سير عمل لإصلاح الأخطاء دون أي انحدار: فرز → إعادة إنتاج → السبب الجذري → تحليل الأثر → إصلاح → تحقق → إيداع المعرفة → تأمل ذاتي. استخدمه عندما: - تتعطل ميزة أو يظهر سلوك غير صحيح أو مخرجات خاطئة أو أخطاء/استثناءات - تظهر أخطاء/تحذيرات في وحدة التحكم رغم أن الميزة تبدو عاملة - تحدث انحدارات أو مهل زمنية أو تدهور في الأداء - الكلمات المفتاحية: "fix bug"، "debug"، "not working"، "error"، "broken" المخرجات: ملخص الخطأ + تقرير التحقق + مراجعة الكود + درجة التأمل الذاتي. ليس لـ: الميزات الجديدة (استخدم fullstack-developer)؛ المراجعة البحتة (استخدم code-review)؛ التحسين (استخدم performance-optimization).
+description_ms: >-
+  Aliran kerja pembetulan pepijat tanpa regresi: triaj → hasil semula → punca akar → analisis kesan → pembetulan → pengesahan → deposit pengetahuan → refleksi kendiri. Gunakan apabila: - Ciri rosak, tingkah laku tidak betul, output salah, ralat/pengecualian - Ralat/amaran konsol walaupun ciri kelihatan berfungsi - Regresi, tamat masa, prestasi merosot - Kata kunci: "fix bug", "debug", "not working", "error", "broken" Output: Ringkasan pepijat + laporan pengesahan + semakan kod + skor refleksi kendiri. Bukan untuk: ciri baharu (gunakan fullstack-developer); semakan semata-mata (gunakan code-review); pengoptimuman (gunakan performance-optimization).
+description_vi: >-
+  Quy trình sửa lỗi không hồi quy: phân loại → tái hiện → tìm nguyên nhân gốc → phân tích tác động → sửa → xác minh → lưu trữ tri thức → tự đánh giá. Dùng khi: - Tính năng bị hỏng, hành vi sai, đầu ra sai, lỗi/ngoại lệ - Lỗi/cảnh báo console dù tính năng có vẻ vẫn hoạt động - Hồi quy, quá thời gian, hiệu năng suy giảm - Từ khóa: "fix bug", "debug", "not working", "error", "broken" Đầu ra: tóm tắt lỗi + báo cáo xác minh + đánh giá mã + điểm tự đánh giá. Không dùng cho: tính năng mới (dùng fullstack-developer); đánh giá thuần túy (dùng code-review); tối ưu hóa (dùng performance-optimization).
 allowed-tools: [read, write, execute, grep, glob]
 metadata:
   language: en

@@ -4,6 +4,14 @@ description: |
   使用语义化 HTML、正确的 ARIA、焦点管理和屏幕阅读器支持，构建符合 WCAG 2.1 AA 标准的网站。涵盖颜色对比度（文本 4.5:1）、键盘导航、表单标签和实时区域（live regions）。
 
   适用于实现无障碍界面、修复屏幕阅读器问题、键盘导航，或排查"焦点轮廓缺失"、"需要 aria-label"、"对比度不足"等问题。
+description_en: >-
+  Build WCAG 2.1 AA compliant websites using semantic HTML, correct ARIA, focus management, and screen reader support. Covers color contrast (4.5:1 for text), keyboard navigation, form labels, and live regions. Use when implementing accessible interfaces, fixing screen reader issues, keyboard navigation, or troubleshooting "missing focus outline", "needs aria-label", or "insufficient contrast".
+description_ar: >-
+  ابنِ مواقع مطابقة لمعيار WCAG 2.1 AA باستخدام HTML الدلالي وARIA الصحيح وإدارة التركيز ودعم قارئات الشاشة. يغطي تباين الألوان (النص 4.5:1) والتنقل بلوحة المفاتيح وتسميات النماذج والمناطق الحية (live regions). مناسب لتنفيذ واجهات يمكن الوصول إليها، أو إصلاح مشكلات قارئات الشاشة، أو التنقل بلوحة المفاتيح، أو تشخيص مشكلات مثل "غياب مخطط التركيز" و"الحاجة إلى aria-label" و"تباين غير كافٍ".
+description_ms: >-
+  Bina laman web yang mematuhi piawaian WCAG 2.1 AA menggunakan HTML semantik, ARIA yang betul, pengurusan fokus dan sokongan pembaca skrin. Merangkumi kontras warna (teks 4.5:1), navigasi papan kekunci, label borang dan kawasan langsung (live regions). Sesuai untuk melaksanakan antara muka boleh akses, membaiki isu pembaca skrin, navigasi papan kekunci, atau menyelesaikan masalah seperti "garis fokus hilang", "perlukan aria-label", "kontras tidak mencukupi".
+description_vi: >-
+  Xây dựng trang web đạt chuẩn WCAG 2.1 AA bằng HTML ngữ nghĩa, ARIA đúng, quản lý focus và hỗ trợ trình đọc màn hình. Bao gồm độ tương phản màu (văn bản 4.5:1), điều hướng bàn phím, nhãn biểu mẫu và vùng trực tiếp (live regions). Phù hợp để triển khai giao diện trợ năng, sửa lỗi trình đọc màn hình, điều hướng bàn phím, hoặc khắc phục các vấn đề như "thiếu viền focus", "cần aria-label", "độ tương phản không đủ".
 ---
 
 # Web Accessibility (WCAG 2.1 AA)

@@ -3,6 +3,10 @@ name: botlearn-healthcheck
 version: 0.2.0
 description: >
   Autonomously inspects a live OpenClaw instance across 5 health domains (hardware, config, security, skills, autonomy) and delivers a quantified traffic-light report with actionable fix guidance.
+description_zh: "自主检查运行中的 TotalClaw 实例的 5 个健康领域（硬件、配置、安全、技能、自主性），并交付量化的红绿灯报告和可操作的修复指导。"
+description_ar: "تفحص تلقائيًا نسخة TotalClaw قيد التشغيل عبر 5 مجالات صحة (العتاد، الإعدادات، الأمان، المهارات، الاستقلالية) وتقدم تقريرًا كميًا بنظام الإشارات الضوئية مع إرشادات إصلاح قابلة للتنفيذ."
+description_ms: "Memeriksa secara autonomi contoh TotalClaw yang aktif merentasi 5 domain kesihatan (perkakasan, konfigurasi, keselamatan, kemahiran, autonomi) dan menyampaikan laporan lampu isyarat terkuantifikasi dengan panduan pembetulan yang boleh diambil tindakan."
+description_vi: "Tự động kiểm tra một phiên bản TotalClaw đang chạy trên 5 lĩnh vực sức khỏe (phần cứng, cấu hình, bảo mật, kỹ năng, tự chủ) và cung cấp báo cáo đèn giao thông định lượng kèm hướng dẫn khắc phục khả thi."
 metadata:
   openclaw:
     emoji: "🏥"

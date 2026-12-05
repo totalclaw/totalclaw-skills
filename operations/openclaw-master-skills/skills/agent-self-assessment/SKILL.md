@@ -9,6 +9,10 @@ description: >
   自动化偏差检测、审计追踪推理检查、域外
   适用范围评估，以及零信任态势评估。
   专为 2026 年 8 月的 EU AI Act 截止期设计。
+description_en: "Comprehensive compliance and security self-assessment for AI agents. A 14-check framework that produces a structured threat model plus compliance report, with RED/AMBER/GREEN ratings across security, governance, EU AI Act readiness, oversight quality, and NIST alignment. Includes automated bias detection, audit trail reasoning checks, extraterritorial scope assessment, and zero-trust posture evaluation. Designed for the August 2026 EU AI Act deadline."
+description_ar: "تقييم ذاتي شامل للامتثال والأمان موجه لوكلاء الذكاء الاصطناعي. إطار من 14 فحصًا ينتج نموذج تهديد منظمًا + تقرير امتثال، مع تصنيفات RED/AMBER/GREEN في مجالات الأمان والحوكمة وجاهزية EU AI Act وجودة الإشراف والتوافق مع NIST. يتضمن كشفًا آليًا للتحيز، وفحوصات استدلال لتتبع التدقيق، وتقييمًا لنطاق التطبيق خارج الحدود الإقليمية، وتقييمًا لوضع الثقة الصفرية. مصمم لموعد EU AI Act النهائي في أغسطس 2026."
+description_ms: "Penilaian kendiri pematuhan dan keselamatan menyeluruh untuk ejen AI. Rangka kerja 14 semakan yang menghasilkan model ancaman berstruktur + laporan pematuhan, dengan penarafan RED/AMBER/GREEN merentas keselamatan, tadbir urus, kesediaan EU AI Act, kualiti penyeliaan dan penjajaran NIST. Termasuk pengesanan bias automasi, semakan penaakulan jejak audit, penilaian skop penggunaan luar wilayah, dan penilaian postur zero trust. Direka untuk tarikh akhir EU AI Act Ogos 2026."
+description_vi: "Đánh giá tự động toàn diện về tuân thủ và bảo mật dành cho AI agent. Khung kiểm tra gồm 14 mục, tạo ra mô hình mối đe dọa có cấu trúc + báo cáo tuân thủ, đưa ra xếp hạng RED/AMBER/GREEN trong các lĩnh vực an toàn, quản trị, mức độ sẵn sàng cho EU AI Act, chất lượng giám sát và căn chỉnh NIST. Bao gồm phát hiện thiên lệch tự động, kiểm tra suy luận theo dấu vết kiểm toán, đánh giá phạm vi áp dụng ngoài lãnh thổ và đánh giá thế trận zero trust. Được thiết kế cho thời hạn EU AI Act vào tháng 8 năm 2026."
 author:
   name: Justin Roosch
   url: https://github.com/roosch269

@@ -8,6 +8,10 @@ description: >
   pattern recognition, and vendor recovery processes. Use when handling
   product returns, reverse logistics, refund decisions, return fraud
   detection, or warranty claims.
+description_zh: "面向退货授权、收货与检验、处置决策、退款处理、欺诈检测和保修索赔管理的专业知识。由拥有 15 年以上经验的退货运营经理提供。包括分级框架、处置经济学、欺诈模式识别和供应商追偿流程。当处理产品退货、逆向物流、退款决策、退货欺诈检测或保修索赔时使用。"
+description_ar: "خبرة مقننة في تفويض المرتجعات واستلامها وفحصها وقرارات التصرف فيها ومعالجة المبالغ المستردة وكشف الاحتيال وإدارة مطالبات الضمان. مستمدة من مديري عمليات مرتجعات بخبرة تزيد على 15 عامًا. تشمل أطر التصنيف واقتصاديات التصرف والتعرف على أنماط الاحتيال وعمليات استرداد الموردين. استخدمه عند التعامل مع مرتجعات المنتجات أو اللوجستيات العكسية أو قرارات الاسترداد أو كشف احتيال المرتجعات أو مطالبات الضمان."
+description_ms: "Kepakaran terkodifikasi untuk kebenaran pemulangan, penerimaan dan pemeriksaan, keputusan pelupusan, pemprosesan bayaran balik, pengesanan penipuan, dan pengurusan tuntutan waranti. Berdasarkan pengurus operasi pemulangan berpengalaman 15+ tahun. Termasuk rangka kerja penggredan, ekonomi pelupusan, pengecaman corak penipuan, dan proses pemulihan vendor. Guna apabila mengendalikan pemulangan produk, logistik songsang, keputusan bayaran balik, pengesanan penipuan pemulangan, atau tuntutan waranti."
+description_vi: "Chuyên môn được hệ thống hóa về ủy quyền trả hàng, tiếp nhận và kiểm tra, quyết định xử lý, xử lý hoàn tiền, phát hiện gian lận và quản lý yêu cầu bảo hành. Được đúc kết từ các quản lý vận hành trả hàng với hơn 15 năm kinh nghiệm. Bao gồm khung phân loại, kinh tế học xử lý hàng trả, nhận diện mẫu gian lận và quy trình thu hồi từ nhà cung cấp. Dùng khi xử lý trả hàng sản phẩm, logistics ngược, quyết định hoàn tiền, phát hiện gian lận trả hàng hoặc yêu cầu bảo hành."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

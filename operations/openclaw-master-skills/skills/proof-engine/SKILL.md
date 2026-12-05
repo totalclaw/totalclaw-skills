@@ -9,6 +9,10 @@ description: >
   financial dashboard. Scans high-potential business opportunities for
   2026. Deploys proof automatically into funnels, brand, outreach, and
   VSL scripts. The credibility engine that makes everything else convert.
+description_zh: "将 [PRINCIPAL_NAME] 取得的每一项成果转化为可部署的证明，覆盖所有业务领域。捕获损益、代理绩效、漏斗收入、客户评价、里程碑和媒体报道。通过 Storytelling Engine 将原始数据转化为引人入胜的故事。生成适用于所有平台的基于证明的内容。跟踪多渠道财务仪表板。扫描 2026 年高潜力商业机会。将证明自动部署到漏斗、品牌、外联和 VSL 脚本中。让其他一切实现转化的可信度引擎。"
+description_ar: "يحوّل كل نتيجة يحققها [PRINCIPAL_NAME] إلى دليل قابل للنشر عبر جميع مجالات الأعمال. يلتقط الأرباح والخسائر وأداء الوكلاء وإيرادات القمع والشهادات والإنجازات والإشارات الإعلامية. يحوّل البيانات الخام إلى قصص مقنعة عبر محرك السرد. يولّد محتوى قائمًا على الدليل جاهزًا لجميع المنصات. يتتبع لوحة مالية متعددة القنوات. يمسح فرص الأعمال عالية الإمكانات لعام 2026. ينشر الدليل تلقائيًا في القمع والعلامة والتواصل ونصوص VSL. محرك المصداقية الذي يجعل كل شيء آخر يحوّل."
+description_ms: "Mengubah setiap hasil yang dicapai [PRINCIPAL_NAME] menjadi bukti boleh guna merentas semua domain perniagaan. Menangkap P&L, prestasi ejen, hasil funnel, testimoni, pencapaian, dan sebutan media. Menukar data mentah menjadi cerita menarik melalui Enjin Bercerita. Menjana kandungan berasaskan bukti sedia untuk semua platform. Menjejak papan pemuka kewangan berbilang saluran. Mengimbas peluang perniagaan berpotensi tinggi untuk 2026. Menggunakan bukti secara automatik ke dalam funnel, jenama, jangkauan, dan skrip VSL. Enjin kredibiliti yang menjadikan segala-galanya menukar."
+description_vi: "Biến mọi thành quả [PRINCIPAL_NAME] đạt được thành bằng chứng có thể triển khai trên mọi lĩnh vực kinh doanh. Ghi nhận P&L, hiệu suất tác nhân, doanh thu phễu, lời chứng thực, cột mốc và đề cập truyền thông. Chuyển dữ liệu thô thành câu chuyện hấp dẫn qua Cỗ máy Kể chuyện. Tạo nội dung dựa trên bằng chứng sẵn sàng cho mọi nền tảng. Theo dõi bảng điều khiển tài chính đa kênh. Quét cơ hội kinh doanh tiềm năng cao cho 2026. Triển khai bằng chứng tự động vào phễu, thương hiệu, tiếp cận và kịch bản VSL. Cỗ máy uy tín giúp mọi thứ khác chuyển đổi."
 version: 1.1.0
 author: Wesley Armando (Georges Andronescu)
 license: MIT

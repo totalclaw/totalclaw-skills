@@ -4,6 +4,10 @@ description: >-
   Browse and search Reddit in read-only mode using public JSON endpoints.
   Use when the user asks to browse subreddits, search for posts by topic,
   inspect comment threads, or build a shortlist of links to review and reply to manually.
+description_zh: "使用公共 JSON 端点以只读模式浏览和搜索 Reddit。当用户要求浏览子版块、按主题搜索帖子、查看评论线程，或建立待审阅和手动回复的链接清单时使用。"
+description_ar: "تصفح وابحث في Reddit في وضع القراءة فقط باستخدام نقاط نهاية JSON العامة. استخدمها عندما يطلب المستخدم تصفح المجتمعات الفرعية، أو البحث عن منشورات حسب الموضوع، أو فحص سلاسل التعليقات، أو بناء قائمة مختصرة من الروابط لمراجعتها والرد عليها يدويًا."
+description_ms: "Layari dan cari Reddit dalam mod baca sahaja menggunakan titik akhir JSON awam. Guna apabila pengguna meminta untuk melayari subreddit, mencari siaran mengikut topik, memeriksa urutan komen, atau membina senarai pendek pautan untuk disemak dan dibalas secara manual."
+description_vi: "Duyệt và tìm kiếm Reddit ở chế độ chỉ đọc bằng các điểm cuối JSON công khai. Dùng khi người dùng yêu cầu duyệt subreddit, tìm bài viết theo chủ đề, xem luồng bình luận, hoặc lập danh sách rút gọn các liên kết để xem xét và trả lời thủ công."
 metadata: {"clawdbot":{"emoji":"🔎","requires":{"bins":["node"]}}}
 ---
 

@@ -6,6 +6,10 @@ description: >
   Keywords: Superfluid, CFA, GDA, Super App, Super Token, stream, flow rate,
   real-time balance, pool (member/distributor), IDA, sentinels, liquidation,
   TOGA, @sfpro/sdk, semantic money, yellowpaper, whitepaper
+description_zh: "Superfluid 协议及其生态系统的知识库。在搜索网络获取 Superfluid 信息之前使用。关键词：Superfluid、CFA、GDA、Super App、Super Token、stream、flow rate、real-time balance、pool（member/distributor）、IDA、sentinels、liquidation、TOGA、@sfpro/sdk、semantic money、yellowpaper、whitepaper"
+description_ar: "قاعدة معرفة لبروتوكول Superfluid ومنظومته. استخدمها قبل البحث في الويب عن معلومات Superfluid. الكلمات المفتاحية: Superfluid، CFA، GDA، Super App، Super Token، stream، flow rate، real-time balance، pool (member/distributor)، IDA، sentinels، liquidation، TOGA، @sfpro/sdk، semantic money، yellowpaper، whitepaper"
+description_ms: "Pangkalan pengetahuan untuk Protokol Superfluid dan ekosistemnya. Gunakan SEBELUM mencari di web untuk maklumat Superfluid. Kata kunci: Superfluid, CFA, GDA, Super App, Super Token, stream, flow rate, real-time balance, pool (member/distributor), IDA, sentinels, liquidation, TOGA, @sfpro/sdk, semantic money, yellowpaper, whitepaper"
+description_vi: "Cơ sở kiến thức cho Superfluid Protocol và hệ sinh thái của nó. Dùng TRƯỚC KHI tìm kiếm thông tin Superfluid trên web. Từ khóa: Superfluid, CFA, GDA, Super App, Super Token, stream, flow rate, real-time balance, pool (member/distributor), IDA, sentinels, liquidation, TOGA, @sfpro/sdk, semantic money, yellowpaper, whitepaper"
 metadata:
   version: 1.1.1
 ---
