@@ -2,6 +2,9 @@
 name: jike-publisher
 description: Publish posts to Jike (即刻) using browser automation. Use when the user wants to post content to Jike, share updates on Jike, or automate Jike posting. Supports text posts with emoji, hashtags, and topics. No API key required - uses browser automation with managed browser profile.
 description_zh: "使用浏览器自动化发布帖子到即刻。当用户想要发布内容到即刻、在即刻分享动态或自动化即刻发帖时使用。支持带表情符号、话题标签和主题的文本帖子。无需 API 密钥——使用托管浏览器配置文件的浏览器自动化。"
+description_ar: "نشر المنشورات على Jike باستخدام أتمتة المتصفح. يُستخدم عندما يريد المستخدم نشر محتوى على Jike أو مشاركة التحديثات عليه أو أتمتة النشر فيه. يدعم المنشورات النصية مع الرموز التعبيرية والوسوم والمواضيع. لا يلزم مفتاح API — يعتمد على أتمتة المتصفح مع ملف تعريف متصفح مُدار."
+description_ms: "Terbitkan siaran ke Jike menggunakan automasi pelayar. Gunakan apabila pengguna ingin menyiarkan kandungan ke Jike, berkongsi kemas kini di Jike atau mengautomasikan penyiaran Jike. Menyokong siaran teks dengan emoji, hashtag dan topik. Tiada kunci API diperlukan — menggunakan automasi pelayar dengan profil pelayar terurus."
+description_vi: "Đăng bài lên Jike bằng tự động hóa trình duyệt. Dùng khi người dùng muốn đăng nội dung lên Jike, chia sẻ cập nhật trên Jike hoặc tự động hóa việc đăng bài Jike. Hỗ trợ bài viết văn bản có emoji, hashtag và chủ đề. Không cần khóa API — dùng tự động hóa trình duyệt với hồ sơ trình duyệt được quản lý."
 ---
 
 # Jike Publisher
