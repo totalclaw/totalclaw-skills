@@ -3,10 +3,10 @@ name: ai-shifu-course-creator
 description: 将原始课程材料转换为优化的、可运行的 MarkdownFlow
   teaching scripts and deploy them as live courses through a five-phase pipeline
   covering segmentation, orchestration, generation, optimization, and deployment.
-description_en: "Convert raw course materials into optimized, runnable MarkdownFlow"
-description_ar: "تحويل مواد الدورة التدريبية الخام إلى MarkdownFlow محسّنة وقابلة للتشغيل"
-description_ms: "Tukar bahan kursus mentah kepada MarkdownFlow yang dioptimumkan dan boleh dijalankan"
-description_vi: "Chuyển tài liệu khóa học thô thành MarkdownFlow tối ưu, có thể chạy được"
+description_en: "Convert raw course materials into optimized, runnable MarkdownFlow teaching scripts and deploy them as live courses through a five-phase pipeline covering segmentation, orchestration, generation, optimization, and deployment."
+description_ar: "حوّل مواد الدورة الخام إلى نصوص تعليمية MarkdownFlow محسّنة وقابلة للتشغيل، وانشرها كدورات مباشرة عبر خط أنابيب من خمس مراحل يغطي التقسيم والتنسيق والتوليد والتحسين والنشر."
+description_ms: "Menukar bahan kursus mentah kepada skrip pengajaran MarkdownFlow yang dioptimumkan dan boleh dijalankan serta melancarkannya sebagai kursus langsung melalui saluran paip lima fasa yang merangkumi pembahagian, orkestrasi, penjanaan, pengoptimuman dan pelancaran."
+description_vi: "Chuyển đổi tài liệu khóa học thô thành các script giảng dạy MarkdownFlow đã tối ưu, có thể chạy được và triển khai chúng thành khóa học trực tiếp qua quy trình năm giai đoạn gồm phân đoạn, điều phối, tạo, tối ưu hóa và triển khai."
 ---
 
 # Course Creator

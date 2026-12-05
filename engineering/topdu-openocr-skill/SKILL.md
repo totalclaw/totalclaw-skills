@@ -5,10 +5,10 @@ description: 使用 OpenOCR 从图像、文档和扫描的 PDF 中提取文本
   only 0.1B parameters, capable of running recognition on personal PCs. Supports
   text detection, recognition, universal VLM recognition, and document parsing 
   with layout analysis
-description_en: "Extract text from images, documents, and scanned PDFs using OpenOCR"
-description_ar: "استخرج النص من الصور والمستندات وملفات PDF الممسوحة ضوئيًا باستخدام OpenOCR"
-description_ms: "Ekstrak teks daripada imej, dokumen dan PDF yang diimbas menggunakan OpenOCR"
-description_vi: "Trích xuất văn bản từ hình ảnh, tài liệu và PDF quét bằng OpenOCR"
+description_en: "Extract text from images, documents, and scanned PDFs with OpenOCR - a lightweight and efficient OCR system with a document parsing model requiring only 0.1B parameters, capable of running recognition on personal PCs. Supports text detection, recognition, universal VLM recognition, and document parsing with layout analysis."
+description_ar: "استخرج النصوص من الصور والمستندات وملفات PDF الممسوحة ضوئياً باستخدام OpenOCR - نظام OCR خفيف وفعال مع نموذج تحليل مستندات يتطلب 0.1B معلمة فقط، قادر على تشغيل التعرف على أجهزة الكمبيوتر الشخصية. يدعم كشف النصوص والتعرف عليها والتعرف الشامل عبر VLM وتحليل المستندات مع تحليل التخطيط."
+description_ms: "Mengekstrak teks daripada imej, dokumen dan PDF imbasan menggunakan OpenOCR - sistem OCR ringan dan cekap dengan model penghuraian dokumen yang hanya memerlukan 0.1B parameter, mampu menjalankan pengecaman pada PC peribadi. Menyokong pengesanan teks, pengecaman, pengecaman VLM universal dan penghuraian dokumen dengan analisis susun atur"
+description_vi: "Trích xuất văn bản từ hình ảnh, tài liệu và PDF quét bằng OpenOCR - một hệ thống OCR nhẹ và hiệu quả với mô hình phân tích tài liệu chỉ cần 0,1B tham số, có thể chạy nhận dạng trên PC cá nhân. Hỗ trợ phát hiện văn bản, nhận dạng, nhận dạng VLM phổ quát và phân tích tài liệu với phân tích bố cục"
 author: openocr
 version: 0.1.4
 tags: [ocr, text-detection, text-recognition, document-parsing, vlm, unirec, 

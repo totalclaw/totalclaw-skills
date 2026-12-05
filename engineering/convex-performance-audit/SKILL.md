@@ -3,10 +3,10 @@ name: convex-performance-audit
 description: 审核 Convex 的读取、订阅、写入争用等性能
   function limits. Use for slow features, insights findings, OCC conflicts, or
   read amplification.
-description_en: "Audit Convex performance for reads, subscriptions, write contention, etc."
-description_ar: "تدقيق الأداء المحدب للقراءات والاشتراكات وتنافس الكتابة وما إلى ذلك."
-description_ms: "Semak prestasi bacaan, langganan dan pertikaian penulisan Convex"
-description_vi: "Xét duyệt hiệu năng đọc, đăng ký, tranh chấp ghi của Convex"
+description_en: "Audit Convex performance for reads, subscriptions, write contention, and function limits. Use for slow features, insights findings, OCC conflicts, or read amplification."
+description_ar: "راجع أداء Convex وحدود الدوال مثل القراءة والاشتراكات وتنازع الكتابة. استخدمه للميزات البطيئة أو نتائج الرؤى أو تعارضات OCC أو تضخيم القراءة."
+description_ms: "Menyemak prestasi Convex termasuk had fungsi baca, langganan dan pertikaian tulis. Gunakan untuk ciri perlahan, penemuan pandangan, konflik OCC atau amplifikasi baca."
+description_vi: "Kiểm tra hiệu năng Convex về đọc, đăng ký và tranh chấp ghi function limits. Dùng cho tính năng chậm, phát hiện insight, xung đột OCC hoặc khuếch đại đọc."
 ---
 
 # Convex Performance Audit

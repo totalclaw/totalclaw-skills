@@ -4,10 +4,10 @@ description: 预测 ADME（吸收、分布、代谢、排泄）特性
   for drug candidates using cheminformatics models and molecular descriptors. 
   Evaluates drug-likeness, bioavailability, and pharmacokinetic profile to guide 
   lead optimization and candidate selection in drug discovery.
-description_en: "Predict ADME (absorption, distribution, metabolism, excretion) properties"
-description_ar: "توقع خصائص ADME (الامتصاص والتوزيع والتمثيل الغذائي والإفراز)."
-description_ms: "Ramal ciri ADME (penyerapan, taburan, metabolisme, perkumuhan)"
-description_vi: "Dự đoán đặc tính ADME (hấp thu, phân bố, chuyển hóa, thải trừ)"
+description_en: "Predict ADME (absorption, distribution, metabolism, excretion) properties for drug candidates using cheminformatics models and molecular descriptors. Evaluates drug-likeness, bioavailability, and pharmacokinetic profile to guide lead optimization and candidate selection in drug discovery."
+description_ar: "توقع خصائص ADME (الامتصاص والتوزيع والاستقلاب والإخراج) للمرشحين الدوائيين باستخدام نماذج المعلوماتية الكيميائية والواصفات الجزيئية. يقيّم قابلية الدواء للاستخدام والتوافر الحيوي والملف الحركي الدوائي لتوجيه تحسين المركبات الرائدة واختيار المرشحين في اكتشاف الأدوية."
+description_ms: "Meramal sifat ADME (penyerapan, taburan, metabolisme, perkumuhan) untuk calon ubat menggunakan model kimioinformatik dan deskriptor molekul. Menilai keserupaan ubat, bioketersediaan dan profil farmakokinetik untuk membimbing pengoptimuman plumbum dan pemilihan calon dalam penemuan ubat."
+description_vi: "Dự đoán đặc tính ADME (hấp thu, phân bố, chuyển hóa, thải trừ) cho các ứng viên thuốc bằng mô hình tin học hóa học và mô tả phân tử. Đánh giá khả năng giống thuốc, sinh khả dụng và đặc tính dược động học để hướng dẫn tối ưu hóa hợp chất dẫn đầu và lựa chọn ứng viên trong khám phá thuốc."
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

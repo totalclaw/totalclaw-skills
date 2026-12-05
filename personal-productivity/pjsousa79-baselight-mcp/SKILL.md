@@ -7,10 +7,10 @@ description: 连接到 Baselight MCP（模型上下文协议）
   (soccer, basketball, fantasy football), weather (Open-Meteo), crypto
   (XrpScan, XRPL, CoinDesk), and education/health statistics. Run live
   SQL queries against structured data from AI tools.
-description_en: "Connect to Baselight MCP (Model Context Protocol)"
-description_ar: "الاتصال بـ Baselight MCP (بروتوكول السياق النموذجي)"
-description_ms: "Sambung ke Baselight MCP (Protokol Konteks Model)"
-description_vi: "Kết nối tới Baselight MCP (Giao thức ngữ cảnh mô hình)"
+description_en: "Connect to the Baselight MCP (Model Context Protocol) server to discover and query 50+ premium dataset sources including Kaggle, OWID, World Bank, Data Commons, Eurostat, FiveThirtyEight, DefiLlama, EVM blockchains, Polymarket, NFLverse, Yahoo Finance, FRED, IMF, SEC filings, OECD, US Census, CDC, FBI Crime, CIA World Factbook, sports (soccer, basketball, fantasy football), weather (Open-Meteo), crypto (XrpScan, XRPL, CoinDesk), and education/health statistics. Run live SQL queries against structured data from AI tools."
+description_ar: "اتصل بخادم Baselight MCP (بروتوكول سياق النموذج) لاكتشاف أكثر من 50 مصدر بيانات متميز والاستعلام عنها، بما في ذلك Kaggle وOWID والبنك الدولي وData Commons وEurostat وFiveThirtyEight وDefiLlama وسلاسل كتل EVM وPolymarket وNFLverse وYahoo Finance وFRED وصندوق النقد الدولي وإيداعات SEC ومنظمة التعاون الاقتصادي والتنمية وتعداد الولايات المتحدة وCDC وجرائم FBI وكتاب حقائق العالم لوكالة المخابرات المركزية والرياضة (كرة القدم وكرة السلة وكرة القدم الخيالية) والطقس (Open-Meteo) والعملات المشفرة (XrpScan وXRPL وCoinDesk) وإحصاءات التعليم والصحة. شغّل استعلامات SQL مباشرة على بيانات منظمة من أدوات الذكاء الاصطناعي."
+description_ms: "Menyambung ke pelayan Baselight MCP (Protokol Konteks Model) untuk menemui dan menanyakan lebih 50 sumber set data premium termasuk Kaggle, OWID, World Bank, Data Commons, Eurostat, FiveThirtyEight, DefiLlama, rantaian blok EVM, Polymarket, NFLverse, Yahoo Finance, FRED, IMF, pemfailan SEC, OECD, US Census, CDC, FBI Crime, CIA World Factbook, sukan (bola sepak, bola keranjang, bola sepak fantasi), cuaca (Open-Meteo), kripto (XrpScan, XRPL, CoinDesk) dan statistik pendidikan/kesihatan. Jalankan pertanyaan SQL langsung terhadap data berstruktur daripada alat AI."
+description_vi: "Kết nối đến máy chủ Baselight MCP (Giao thức ngữ cảnh mô hình) để khám phá và truy vấn hơn 50 nguồn dữ liệu cao cấp bao gồm Kaggle, OWID, World Bank, Data Commons, Eurostat, FiveThirtyEight, DefiLlama, chuỗi khối EVM, Polymarket, NFLverse, Yahoo Finance, FRED, IMF, hồ sơ SEC, OECD, US Census, CDC, FBI Crime, CIA World Factbook, thể thao (bóng đá, bóng rổ, fantasy football), thời tiết (Open-Meteo), tiền mã hóa (XrpScan, XRPL, CoinDesk) và thống kê giáo dục/sức khỏe. Chạy truy vấn SQL trực tiếp trên dữ liệu có cấu trúc từ các công cụ AI."
 homepage: "https://baselight.ai/docs/connecting-to-the-baselight-mcp-server/"
 metadata:
   openclaw:

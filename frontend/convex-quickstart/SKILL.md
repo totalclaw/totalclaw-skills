@@ -2,10 +2,10 @@
 name: convex-quickstart
 description: 创建 Convex 或将其添加到应用程序中。用于新的 Convex 项目，npm create
   convex@latest, frontend setup, env vars, or the first npx convex dev run.
-description_en: "Create a Convex or add it to your application. For new Convex projects, npm create"
-description_ar: "قم بإنشاء محدب أو قم بإضافته إلى تطبيقك. بالنسبة للمشاريع المحدبة الجديدة، قم بإنشاء npm"
-description_ms: "Cipta Convex atau tambahkannya ke dalam aplikasi. Untuk projek Convex baharu, npm create"
-description_vi: "Tạo Convex hoặc thêm vào ứng dụng. Dùng cho dự án Convex mới, npm create"
+description_en: "Create Convex or add it to an app. Use for new Convex projects, npm create convex@latest, frontend setup, env vars, or the first npx convex dev run."
+description_ar: "أنشئ Convex أو أضفه إلى تطبيق. استخدمه لمشاريع Convex الجديدة أو npm create convex@latest أو إعداد الواجهة الأمامية أو متغيرات البيئة أو أول تشغيل لـ npx convex dev."
+description_ms: "Mencipta Convex atau menambahnya pada aplikasi. Gunakan untuk projek Convex baharu, npm create convex@latest, persediaan frontend, pemboleh ubah env atau larian npx convex dev pertama."
+description_vi: "Tạo Convex hoặc thêm nó vào ứng dụng. Dùng cho dự án Convex mới, npm create convex@latest, thiết lập frontend, biến môi trường hoặc lần chạy npx convex dev đầu tiên."
 ---
 
 # Convex Quickstart

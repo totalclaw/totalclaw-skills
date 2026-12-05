@@ -1,15 +1,15 @@
 ---
 name: content-generation
 version: "1.0.0"
-description: 生成多种格式的高质量内容。创建具有专业品质和一致性的文章、报告、社交媒体帖子、营销文案和其他内容类型。 \n
+description: 生成多种格式的高质量内容。创建具有专业品质和一致性的文章、报告、社交媒体帖子、营销文案和其他内容类型。
 description_en: >-
-  Generate high-quality content in multiple formats. Create articles, reports, social media posts, marketing copy, and other content types with professional quality and consistency. \n
+  Generate high-quality content in multiple formats. Create articles, reports, social media posts, marketing copy, and other content types with professional quality and consistency.
 description_ar: >-
-  إنشاء محتوى عالي الجودة بتنسيقات متعددة. قم بإنشاء المقالات والتقارير ومنشورات وسائل التواصل الاجتماعي والنسخ التسويقية وأنواع المحتوى الأخرى بجودة واتساق احترافيين. \n
+  إنشاء محتوى عالي الجودة بتنسيقات متعددة. قم بإنشاء المقالات والتقارير ومنشورات وسائل التواصل الاجتماعي والنسخ التسويقية وأنواع المحتوى الأخرى بجودة واتساق احترافيين.
 description_ms: >-
-  Jana kandungan berkualiti tinggi dalam pelbagai format. Cipta artikel, laporan, siaran media sosial, teks pemasaran dan jenis kandungan lain dengan kualiti profesional dan konsisten. \n
+  Jana kandungan berkualiti tinggi dalam pelbagai format. Cipta artikel, laporan, siaran media sosial, teks pemasaran dan jenis kandungan lain dengan kualiti profesional dan konsisten.
 description_vi: >-
-  Tạo nội dung chất lượng cao ở nhiều định dạng. Tạo bài viết, báo cáo, bài đăng mạng xã hội, văn bản tiếp thị và các loại nội dung khác với chất lượng chuyên nghiệp và tính nhất quán. \n
+  Tạo nội dung chất lượng cao ở nhiều định dạng. Tạo bài viết, báo cáo, bài đăng mạng xã hội, văn bản tiếp thị và các loại nội dung khác với chất lượng chuyên nghiệp và tính nhất quán.
 metadata:
   openclaw:
     emoji: "📝"

@@ -5,10 +5,10 @@ description: Transform unstructured clinical input (dictation, transcripts, or r
   documentation. Use ONLY for initial documentation draft generation; ALL output 
   requires physician review before entering patient records. Not for complex cases 
   requiring nuanced clinical reasoning.
-description_zh: "将非结构化临床输入（口述、转录稿或粗略"
-description_ar: "تحويل المدخلات السريرية غير المنظمة (إملاء أو نصوص مفرغة أو مسودات)"
-description_ms: "Ubah input klinikal tidak berstruktur (dikte, transkrip atau draf kasar"
-description_vi: "Chuyển đổi đầu vào lâm sàng phi cấu trúc (đọc chính tả, bản ghi hoặc bản nháp)"
+description_zh: "将非结构化的临床输入（口述、转录或粗略笔记）转换为标准化的SOAP（主观、客观、评估、计划）医疗文档。仅用于初始文档草稿生成；所有输出在录入患者记录前均需医生审核。不适用于需要细致临床推理的复杂病例。"
+description_ar: "حوّل المدخلات السريرية غير المنظمة (الإملاء أو النصوص المنسوخة أو الملاحظات الخام) إلى توثيق طبي موحد بصيغة SOAP (الذاتي والموضوعي والتقييم والخطة). استخدمه فقط لإنشاء المسودة الأولية للتوثيق؛ تتطلب جميع المخرجات مراجعة الطبيب قبل إدخالها في سجلات المريض. غير مخصص للحالات المعقدة التي تتطلب استدلالاً سريرياً دقيقاً."
+description_ms: "Menukar input klinikal tidak berstruktur (dikte, transkrip atau nota kasar) kepada dokumentasi perubatan SOAP (Subjektif, Objektif, Penilaian, Pelan) yang piawai. Gunakan HANYA untuk penjanaan draf dokumentasi awal; SEMUA output memerlukan semakan doktor sebelum dimasukkan ke dalam rekod pesakit. Bukan untuk kes kompleks yang memerlukan penaakulan klinikal yang halus."
+description_vi: "Chuyển đổi đầu vào lâm sàng phi cấu trúc (đọc chính tả, bản ghi hoặc ghi chú thô) thành tài liệu y khoa SOAP chuẩn hóa (Subjective, Objective, Assessment, Plan). CHỈ dùng để tạo bản nháp tài liệu ban đầu; MỌI đầu ra đều cần bác sĩ xem xét trước khi nhập vào hồ sơ bệnh nhân. Không dùng cho các ca phức tạp cần lập luận lâm sàng tinh tế."
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

@@ -1,15 +1,15 @@
 ---
 name: autonomous-research
 version: "1.0.0"
-description: 独立开展综合研究。查找信息、分析来源、综合结果并创建详细报告，无需人工指导。 \n
+description: 独立开展综合研究。查找信息、分析来源、综合结果并创建详细报告，无需人工指导。
 description_en: >-
-  Independently conduct comprehensive research. Find information, analyze sources, synthesize results, and create detailed reports without human guidance. \n
+  Independently conduct comprehensive research. Find information, analyze sources, synthesize results, and create detailed reports without human guidance.
 description_ar: >-
-  إجراء بحث شامل بشكل مستقل. ابحث عن المعلومات، وقم بتحليل المصادر، وتجميع النتائج، وإنشاء تقارير مفصلة دون توجيه بشري. \n
+  إجراء بحث شامل بشكل مستقل. ابحث عن المعلومات، وقم بتحليل المصادر، وتجميع النتائج، وإنشاء تقارير مفصلة دون توجيه بشري.
 description_ms: >-
-  Jalankan penyelidikan menyeluruh secara bebas. Cari maklumat, analisis sumber, gabungkan hasil dan hasilkan laporan terperinci tanpa bimbingan manusia. \n
+  Jalankan penyelidikan menyeluruh secara bebas. Cari maklumat, analisis sumber, gabungkan hasil dan hasilkan laporan terperinci tanpa bimbingan manusia.
 description_vi: >-
-  Thực hiện nghiên cứu tổng hợp độc lập. Tìm kiếm thông tin, phân tích nguồn, tổng hợp kết quả và tạo báo cáo chi tiết mà không cần hướng dẫn thủ công. \n
+  Thực hiện nghiên cứu tổng hợp độc lập. Tìm kiếm thông tin, phân tích nguồn, tổng hợp kết quả và tạo báo cáo chi tiết mà không cần hướng dẫn thủ công.
 metadata:
   openclaw:
     emoji: "🔍"

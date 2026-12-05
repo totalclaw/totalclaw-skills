@@ -3,10 +3,10 @@ name: convex-migration-helper
 description: 通过加宽-迁移-缩小和缩小来规划凸架构和数据迁移
   @convex-dev/migrations. Use for breaking schema changes, backfills, table
   reshaping, or zero-downtime rollouts.
-description_en: "Plan convex architecture and data migration by widening-migrating-shrinking and shrinking"
-description_ar: "تخطيط بنية محدبة وترحيل البيانات عن طريق التوسيع والترحيل والانكماش والانكماش"
-description_ms: "Rancang seni bina cembung dan migrasi data melalui pelebaran-migrasi-penyempitan dan penyempitan"
-description_vi: "Lập kế hoạch kiến trúc lồi và di chuyển dữ liệu thông qua mở rộng-di chuyển-thu hẹp và thu hẹp"
+description_en: "Plan convex schema and data migrations via widen-migrate-narrow and narrowing @convex-dev/migrations. Use for breaking schema changes, backfills, table reshaping, or zero-downtime rollouts."
+description_ar: "خطط لهندسة محدبة وترحيل بيانات عبر التوسيع والترحيل والتصغير والتصغير باستخدام @convex-dev/migrations. استخدمه لتغييرات المخطط الكاسرة أو التعبئة الخلفية أو إعادة تشكيل الجداول أو عمليات النشر دون توقف."
+description_ms: "Merancang seni bina cembung dan migrasi data melalui perluas-migrasi-kecil dan kecilkan @convex-dev/migrations. Gunakan untuk perubahan skema yang memecahkan, pengisian semula, pembentukan semula jadual atau pelancaran tanpa henti."
+description_vi: "Lập kế hoạch kiến trúc lồi và di chuyển dữ liệu thông qua mở rộng-di chuyển-thu hẹp và thu hẹp @convex-dev/migrations. Dùng cho thay đổi lược đồ phá vỡ, điền bù dữ liệu, tái cấu trúc bảng hoặc triển khai không gián đoạn."
 ---
 
 # Convex Migration Helper

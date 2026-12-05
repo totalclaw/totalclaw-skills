@@ -2,10 +2,10 @@
 name: convex
 description: 将一般 Convex 请求路由至正确的项目技能。当用户询问该使用哪个
   Convex 技能，或提出一个未充分说明的 Convex 应用任务时使用。
-description_en: "Route general Convex requests to the correct project skill. When the user asks which"
-description_ar: "توجيه طلبات Convex العامة إلى مهارة المشروع الصحيحة. عندما يسأل المستخدم أي"
-description_ms: "Halakan permintaan Convex umum ke kemahiran projek yang betul. Apabila pengguna bertanya yang mana untuk digunakan"
-description_vi: "Định tuyến các yêu cầu Convex chung đến đúng kỹ năng dự án. Khi người dùng hỏi nên dùng cái nào"
+description_en: "Route general Convex requests to the correct project skill. Use when the user asks which Convex skill to use, or poses an underspecified Convex app task."
+description_ar: "وجّه طلبات Convex العامة إلى مهارة المشروع الصحيحة. استخدمه عندما يسأل المستخدم عن مهارة Convex التي ينبغي استخدامها أو يطرح مهمة تطبيق Convex غير محددة بشكل كافٍ."
+description_ms: "Menghalakan permintaan Convex umum ke kemahiran projek yang betul. Gunakan apabila pengguna bertanya kemahiran Convex mana yang perlu digunakan, atau mengemukakan tugas aplikasi Convex yang kurang dijelaskan."
+description_vi: "Định tuyến yêu cầu Convex chung đến kỹ năng dự án phù hợp. Dùng khi người dùng hỏi nên dùng kỹ năng Convex nào hoặc đưa ra nhiệm vụ ứng dụng Convex chưa được mô tả đầy đủ."
 ---
 
 # Convex
