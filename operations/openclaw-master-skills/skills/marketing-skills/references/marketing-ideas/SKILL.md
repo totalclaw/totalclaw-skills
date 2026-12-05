@@ -1,11 +1,10 @@
 ---
 name: marketing-ideas
 description: "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketing ideas,' 'growth ideas,' 'how to market,' 'marketing strategies,' 'marketing tactics,' 'ways to promote,' or 'ideas to grow.' This skill provides 140 proven marketing approaches organized by category."
-description_zh: "当用户需要为其 SaaS 或软件产品获取营销创意、灵感或策略时使用。当用户询问“营销创意”“增长创意”“如何营销”“营销策略”“营销战术”“推广方式”或“增长想法”时也使用。该技能提供 140 种经过验证的营销方法，按类别组织。"
-description_ar: >-
-  عندما يحتاج المستخدم إلى أفكار تسويقية أو إلهام أو استراتيجيات لمنتج SaaS أو منتج برمجي. استخدمه أيضاً عندما يطلب المستخدم "أفكار تسويقية" أو "أفكار نمو" أو "كيف أسوّق" أو "استراتيجيات تسويقية" أو "تكتيكات تسويقية" أو "طرق الترويج" أو "أفكار للنمو". توفّر هذه المهارة 140 نهجاً تسويقياً مجرّباً منظّماً حسب الفئة.
-description_ms: "Apabila pengguna memerlukan idea pemasaran, inspirasi atau strategi untuk produk SaaS atau perisian mereka. Juga digunakan apabila pengguna bertanya tentang 'idea pemasaran,' 'idea pertumbuhan,' 'cara memasarkan,' 'strategi pemasaran,' 'taktik pemasaran,' 'cara mempromosi,' atau 'idea untuk berkembang.' Kemahiran ini menyediakan 140 pendekatan pemasaran terbukti yang disusun mengikut kategori."
-description_vi: "Khi người dùng cần ý tưởng tiếp thị, cảm hứng hoặc chiến lược cho sản phẩm SaaS hoặc phần mềm của họ. Cũng dùng khi người dùng hỏi về 'ý tưởng tiếp thị', 'ý tưởng tăng trưởng', 'cách tiếp thị', 'chiến lược tiếp thị', 'chiến thuật tiếp thị', 'cách quảng bá' hoặc 'ý tưởng để phát triển'. Kỹ năng này cung cấp 140 cách tiếp thị đã được chứng minh, sắp xếp theo danh mục."
+description_zh: "当用户需要为其 SaaS 或软件产品获取营销创意、灵感或策略时使用。当用户询问“营销创意”、“增长创意”、“如何营销”、“营销策略”、“营销战术”、“推广方式”或“增长创意”时也使用。此技能提供按类别组织的 140 种经过验证的营销方法。"
+description_ar: "عندما يحتاج المستخدم إلى أفكار تسويقية أو إلهام أو استراتيجيات لمنتج SaaS أو منتج برمجي. استخدمها أيضًا عندما يطلب المستخدم «أفكار تسويقية» أو «أفكار نمو» أو «كيف أسوّق» أو «استراتيجيات تسويقية» أو «تكتيكات تسويقية» أو «طرق الترويج» أو «أفكار للنمو». توفر هذه المهارة 140 نهجًا تسويقيًا مجربًا منظمة حسب الفئة."
+description_ms: "Apabila pengguna memerlukan idea pemasaran, inspirasi atau strategi untuk produk SaaS atau perisian mereka. Juga gunakan apabila pengguna bertanya tentang 'marketing ideas,' 'growth ideas,' 'how to market,' 'marketing strategies,' 'marketing tactics,' 'ways to promote,' atau 'ideas to grow.' Kemahiran ini menyediakan 140 pendekatan pemasaran terbukti yang disusun mengikut kategori."
+description_vi: "Khi người dùng cần ý tưởng tiếp thị, cảm hứng hoặc chiến lược cho sản phẩm SaaS hoặc phần mềm của họ. Cũng dùng khi người dùng hỏi về 'marketing ideas,' 'growth ideas,' 'how to market,' 'marketing strategies,' 'marketing tactics,' 'ways to promote' hoặc 'ideas to grow.' Kỹ năng này cung cấp 140 cách tiếp thị đã được chứng minh, sắp xếp theo danh mục."
 ---
 
 # Marketing Ideas for SaaS

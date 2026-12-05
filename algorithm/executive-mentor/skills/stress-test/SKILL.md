@@ -4,7 +4,7 @@ description: "/em -stress-test — Business Assumption Stress Testing"
 description_zh: "/em -stress-test — 业务假设压力测试"
 description_ar: "/em -stress-test — اختبار ضغط افتراضات العمل"
 description_ms: "/em -stress-test — Ujian Tekanan Andaian Perniagaan"
-description_vi: "/em -stress-test — Kiểm thử áp lực các giả định kinh doanh"
+description_vi: "/em -stress-test — Kiểm tra áp lực giả định kinh doanh"
 ---
 
 # /em:stress-test — Business Assumption Stress Testing

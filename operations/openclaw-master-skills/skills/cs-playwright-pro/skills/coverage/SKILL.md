@@ -4,10 +4,9 @@ description: >-
   Analyze test coverage gaps. Use when user says "test coverage",
   "what's not tested", "coverage gaps", "missing tests", "coverage report",
   or "what needs testing".
-description_zh: >-
-  分析测试覆盖缺口。当用户说 "test coverage"、"what's not tested"、"coverage gaps"、"missing tests"、"coverage report" 或 "what needs testing" 时使用。
+description_zh: "分析测试覆盖缺口。当用户说“测试覆盖率”、“哪些没被测试”、“覆盖缺口”、“缺失测试”、“覆盖率报告”或“需要测试什么”时使用。"
 description_ar: >-
-  حلّل فجوات تغطية الاختبارات. استخدمه عندما يقول المستخدم "test coverage"، "what's not tested"، "coverage gaps"، "missing tests"، "coverage report"، أو "what needs testing".
+  حلّل فجوات تغطية الاختبارات. استخدمه عندما يقول المستخدم "test coverage" أو "what's not tested" أو "coverage gaps" أو "missing tests" أو "coverage report" أو "what needs testing".
 description_ms: >-
   Analisis jurang liputan ujian. Gunakan apabila pengguna berkata "test coverage", "what's not tested", "coverage gaps", "missing tests", "coverage report", atau "what needs testing".
 description_vi: >-

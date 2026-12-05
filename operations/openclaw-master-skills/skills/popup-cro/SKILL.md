@@ -1,11 +1,11 @@
 ---
 name: popup-cro
 description: When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user mentions "exit intent," "popup conversions," "modal optimization," "lead capture popup," "email popup," "announcement banner," or "overlay." For forms outside of popups, see form-cro. For general page conversion optimization, see page-cro.
-description_zh: "当用户想要为提升转化率而创建或优化弹窗、模态框、浮层、滑入式提示或横幅时使用。也适用于用户提到“退出意图”“弹窗转化”“模态框优化”“潜在客户捕获弹窗”“邮件弹窗”“公告横幅”或“浮层”时。对于弹窗之外的表单，请参阅 form-cro。对于一般页面转化优化，请参阅 page-cro。"
+description_zh: "当用户想要为转化目的创建或优化弹窗、模态框、覆盖层、滑入式或横幅时使用。也适用于用户提到“退出意图”“弹窗转化”“模态框优化”“线索捕获弹窗”“邮件弹窗”“公告横幅”或“覆盖层”时。关于弹窗以外的表单，请参见 form-cro。关于一般页面转化优化，请参见 page-cro。"
 description_ar: >-
-  عندما يريد المستخدم إنشاء أو تحسين النوافذ المنبثقة أو الوسائط أو الطبقات العلوية أو الشرائح المنزلقة أو اللافتات لأغراض التحويل. استخدم أيضاً عندما يذكر المستخدم "exit intent" أو "popup conversions" أو "modal optimization" أو "lead capture popup" أو "email popup" أو "announcement banner" أو "overlay". للنماذج خارج النوافذ المنبثقة، راجع form-cro. لتحسين تحويل الصفحات عموماً، راجع page-cro.
+  عندما يريد المستخدم إنشاء أو تحسين النوافذ المنبثقة أو النوافذ العائمة أو الطبقات العلوية أو الشرائح المنزلقة أو اللافتات لأغراض التحويل. يُستخدم أيضًا عندما يذكر المستخدم "نية الخروج" أو "تحويلات النوافذ المنبثقة" أو "تحسين النوافذ" أو "نافذة التقاط العملاء المحتملين" أو "نافذة البريد الإلكتروني" أو "لافتة الإعلان" أو "الطبقة العلوية". وللنماذج خارج النوافذ المنبثقة، راجع form-cro. وللتحسين العام لتحويل الصفحات، راجع page-cro.
 description_ms: >-
-  Apabila pengguna ingin mencipta atau mengoptimumkan popup, modal, overlay, slide-in atau sepanduk untuk tujuan penukaran. Gunakan juga apabila pengguna menyebut "exit intent," "popup conversions," "modal optimization," "lead capture popup," "email popup," "announcement banner," atau "overlay." Untuk borang di luar popup, lihat form-cro. Untuk pengoptimuman penukaran halaman umum, lihat page-cro.
+  Apabila pengguna ingin mencipta atau mengoptimumkan popup, modal, lapisan atas, slide-in atau sepanduk untuk tujuan penukaran. Juga digunakan apabila pengguna menyebut "niat keluar," "penukaran popup," "pengoptimuman modal," "popup tangkapan petunjuk," "popup e-mel," "sepanduk pengumuman" atau "lapisan atas." Untuk borang selain popup, lihat form-cro. Untuk pengoptimuman penukaran halaman umum, lihat page-cro.
 description_vi: >-
   Khi người dùng muốn tạo hoặc tối ưu popup, modal, lớp phủ, slide-in hoặc banner cho mục đích chuyển đổi. Cũng dùng khi người dùng nhắc đến "exit intent", "chuyển đổi popup", "tối ưu modal", "popup thu thập lead", "popup email", "banner thông báo" hoặc "lớp phủ". Với biểu mẫu ngoài popup, xem form-cro. Với tối ưu chuyển đổi trang nói chung, xem page-cro.
 metadata:

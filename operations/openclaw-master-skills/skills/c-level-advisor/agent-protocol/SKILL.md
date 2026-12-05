@@ -1,10 +1,10 @@
 ---
 name: "agent-protocol"
 description: "Inter-agent communication protocol for C-suite agent teams. Defines invocation syntax, loop prevention, isolation rules, and response formats. Use when C-suite agents need to query each other, coordinate cross-functional analysis, or run board meetings with multiple agent roles."
-description_zh: "面向高管智能体团队的智能体间通信协议。定义调用语法、循环预防、隔离规则和响应格式。适用于高管智能体需要相互查询、协调跨职能分析，或运行包含多个智能体角色的董事会会议时。"
-description_ar: "بروتوكول تواصل بين الوكلاء لفرق وكلاء المستوى التنفيذي. يحدد صيغة الاستدعاء وقواعد منع الحلقات وقواعد العزل وصيغ الاستجابة. يُستخدم عندما يحتاج وكلاء المستوى التنفيذي إلى الاستعلام من بعضهم البعض أو تنسيق التحليل الشامل أو إدارة اجتماعات مجلس الإدارة بأدوار وكيل متعددة."
-description_ms: "Protokol komunikasi antara ejen untuk pasukan ejen C-suite. Mentakrifkan sintaks pemanggilan, pencegahan gelung, peraturan pengasingan dan format respons. Gunakan apabila ejen C-suite perlu menyoal satu sama lain, menyelaras analisis merentas fungsi atau menjalankan mesyuarat lembaga dengan berbilang peranan ejen."
-description_vi: "Giao thức giao tiếp giữa các tác nhân cho đội ngũ tác nhân cấp C. Định nghĩa cú pháp gọi, ngăn vòng lặp, quy tắc cô lập và định dạng phản hồi. Dùng khi các tác nhân cấp C cần truy vấn lẫn nhau, phối hợp phân tích chức năng chéo hoặc chạy cuộc họp hội đồng với nhiều vai trò tác nhân."
+description_zh: "面向高管代理团队的代理间通信协议。定义调用语法、循环预防、隔离规则和响应格式。适用于高管代理需要相互查询、协调跨职能分析或运行多代理角色董事会会议的场景。"
+description_ar: "بروتوكول تواصل بين الوكلاء لفرق الوكلاء التنفيذيين. يحدد صيغة الاستدعاء، ومنع الحلقات، وقواعد العزل، وصيغ الاستجابة. استخدمه عندما يحتاج الوكلاء التنفيذيون إلى الاستعلام من بعضهم البعض، أو تنسيق التحليل متعدد الوظائف، أو إدارة اجتماعات مجلس الإدارة بأدوار وكيل متعددة."
+description_ms: "Protokol komunikasi antara ejen untuk pasukan ejen C-suite. Mentakrifkan sintaks pemanggilan, pencegahan gelung, peraturan pengasingan dan format respons. Gunakan apabila ejen C-suite perlu menyoal satu sama lain, menyelaras analisis merentas fungsi, atau menjalankan mesyuarat lembaga dengan pelbagai peranan ejen."
+description_vi: "Giao thức giao tiếp giữa các tác nhân cho nhóm tác nhân cấp C. Định nghĩa cú pháp gọi, ngăn vòng lặp, quy tắc cách ly và định dạng phản hồi. Dùng khi các tác nhân cấp C cần truy vấn lẫn nhau, phối hợp phân tích chức năng chéo, hoặc tổ chức họp hội đồng với nhiều vai trò tác nhân."
 license: MIT
 metadata:
   version: 1.0.0

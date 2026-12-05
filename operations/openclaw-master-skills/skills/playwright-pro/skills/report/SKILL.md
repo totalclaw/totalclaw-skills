@@ -3,11 +3,11 @@ name: "report"
 description: >-
   Generate test report. Use when user says "test report", "results summary",
   "test status", "show results", "test dashboard", or "how did tests go".
-description_zh: "生成测试报告。当用户说“测试报告”、“结果摘要”、“测试状态”、“显示结果”、“测试仪表板”或“测试进行得怎么样”时使用。"
+description_zh: "生成测试报告。当用户说“测试报告”、“结果摘要”、“测试状态”、“显示结果”、“测试仪表板”或“测试进行得如何”时使用。"
 description_ar: >-
-  ولّد تقرير اختبار. استخدمها عندما يقول المستخدم "test report" أو "results summary" أو "test status" أو "show results" أو "test dashboard" أو "how did tests go".
+  إنشاء تقرير اختبار. استخدمه عندما يقول المستخدم "test report" أو "results summary" أو "test status" أو "show results" أو "test dashboard" أو "how did tests go".
 description_ms: >-
-  Jana laporan ujian. Guna apabila pengguna berkata "test report", "results summary", "test status", "show results", "test dashboard", atau "how did tests go".
+  Jana laporan ujian. Gunakan apabila pengguna berkata "test report", "results summary", "test status", "show results", "test dashboard", atau "how did tests go".
 description_vi: >-
   Tạo báo cáo kiểm thử. Dùng khi người dùng nói "test report", "results summary", "test status", "show results", "test dashboard" hoặc "how did tests go".
 ---

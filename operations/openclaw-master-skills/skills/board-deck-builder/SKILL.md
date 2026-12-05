@@ -1,10 +1,10 @@
 ---
 name: "board-deck-builder"
 description: "Assembles comprehensive board and investor update decks by pulling perspectives from all C-suite roles. Use when preparing board meetings, investor updates, quarterly business reviews, or fundraising narratives. Covers structure, narrative framework, bad news delivery, and common mistakes."
-description_zh: "通过汇集所有 C-suite 角色的视角，汇编全面的董事会和投资者更新演示文稿。适用于准备董事会会议、投资者更新、季度业务回顾或融资叙事。涵盖结构、叙事框架、坏消息传达和常见错误。"
-description_ar: "يجمع عروضًا شاملة لمجلس الإدارة وتحديثات المستثمرين من خلال استخلاص وجهات النظر من جميع أدوار الإدارة التنفيذية. استخدمه عند التحضير لاجتماعات مجلس الإدارة أو تحديثات المستثمرين أو مراجعات الأعمال الربع سنوية أو روايات جمع التمويل. يغطي الهيكل وإطار السرد وتوصيل الأخبار السيئة والأخطاء الشائعة."
-description_ms: "Menyusun dek kemas kini lembaga dan pelabur yang komprehensif dengan menarik perspektif daripada semua peranan C-suite. Gunakan semasa menyediakan mesyuarat lembaga, kemas kini pelabur, semakan perniagaan suku tahunan atau naratif pengumpulan dana. Merangkumi struktur, rangka naratif, penyampaian berita buruk dan kesilapan biasa."
-description_vi: "Tổng hợp bộ tài liệu cập nhật toàn diện cho hội đồng quản trị và nhà đầu tư bằng cách thu thập góc nhìn từ tất cả vai trò C-suite. Dùng khi chuẩn bị họp hội đồng, cập nhật nhà đầu tư, đánh giá kinh doanh hàng quý hoặc kể chuyện gây quỹ. Bao gồm cấu trúc, khung tường thuật, cách truyền đạt tin xấu và các lỗi thường gặp."
+description_zh: "通过汇集所有高管角色的视角，组装全面的董事会和投资者更新演示文稿。适用于准备董事会会议、投资者更新、季度业务回顾或融资叙述。涵盖结构、叙事框架、坏消息传达和常见错误。"
+description_ar: "يجمّع عروضًا شاملة لمجلس الإدارة والمستثمرين من خلال استقاء وجهات النظر من جميع الأدوار التنفيذية. استخدمه عند التحضير لاجتماعات مجلس الإدارة، أو تحديثات المستثمرين، أو مراجعات الأعمال الربعية، أو سرديات جمع التمويل. يغطي الهيكل، وإطار السرد، وتوصيل الأخبار السيئة، والأخطاء الشائعة."
+description_ms: "Menyusun dek kemas kini lembaga dan pelabur yang menyeluruh dengan menarik perspektif daripada semua peranan C-suite. Gunakan semasa menyediakan mesyuarat lembaga, kemas kini pelabur, semakan perniagaan suku tahunan atau naratif pengumpulan dana. Merangkumi struktur, rangka kerja naratif, penyampaian berita buruk dan kesilapan biasa."
+description_vi: "Tổng hợp bộ tài liệu cập nhật toàn diện cho hội đồng và nhà đầu tư bằng cách thu thập góc nhìn từ tất cả vai trò cấp C. Dùng khi chuẩn bị họp hội đồng, cập nhật nhà đầu tư, đánh giá kinh doanh hàng quý, hoặc xây dựng câu chuyện gọi vốn. Bao gồm cấu trúc, khung tường thuật, cách truyền đạt tin xấu và các lỗi thường gặp."
 license: MIT
 metadata:
   version: 1.0.0

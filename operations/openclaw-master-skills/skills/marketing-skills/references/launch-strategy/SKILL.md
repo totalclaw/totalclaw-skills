@@ -1,11 +1,10 @@
 ---
 name: launch-strategy
 description: "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' or 'product update.' This skill covers phased launches, channel strategy, and ongoing launch momentum."
-description_zh: "当用户想规划产品发布、功能公告或发布策略时使用。当用户提到“发布”“Product Hunt”“功能发布”“公告”“上市”“测试版发布”“抢先体验”“等候名单”或“产品更新”时也使用。该技能涵盖分阶段发布、渠道策略和持续发布势头。"
-description_ar: >-
-  عندما يرغب المستخدم في تخطيط إطلاق منتج أو إعلان ميزة أو استراتيجية إصدار. استخدمه أيضاً عندما يذكر المستخدم "إطلاق" أو "Product Hunt" أو "إصدار ميزة" أو "إعلان" أو "الوصول إلى السوق" أو "إطلاق تجريبي" أو "وصول مبكر" أو "قائمة انتظار" أو "تحديث المنتج". تغطي هذه المهارة الإطلاقات المرحلية واستراتيجية القنوات وزخم الإطلاق المستمر.
-description_ms: "Apabila pengguna ingin merancang pelancaran produk, pengumuman ciri, atau strategi pelepasan. Juga digunakan apabila pengguna menyebut 'pelancaran,' 'Product Hunt,' 'pelepasan ciri,' 'pengumuman,' 'go-to-market,' 'pelancaran beta,' 'akses awal,' 'senarai menunggu,' atau 'kemas kini produk.' Kemahiran ini merangkumi pelancaran berfasa, strategi saluran, dan momentum pelancaran berterusan."
-description_vi: "Khi người dùng muốn lập kế hoạch ra mắt sản phẩm, công bố tính năng hoặc chiến lược phát hành. Cũng dùng khi người dùng nhắc đến 'ra mắt', 'Product Hunt', 'phát hành tính năng', 'công bố', 'đưa ra thị trường', 'ra mắt bản beta', 'truy cập sớm', 'danh sách chờ' hoặc 'cập nhật sản phẩm'. Kỹ năng này bao gồm ra mắt theo giai đoạn, chiến lược kênh và đà ra mắt liên tục."
+description_zh: "当用户希望规划产品发布、功能公告或发布策略时使用。当用户提到“发布”、“Product Hunt”、“功能发布”、“公告”、“上市”、“测试版发布”、“抢先体验”、“等候名单”或“产品更新”时也使用。此技能涵盖分阶段发布、渠道策略和持续的发布势头。"
+description_ar: "عندما يرغب المستخدم في تخطيط إطلاق منتج أو إعلان ميزة أو استراتيجية إصدار. استخدمها أيضًا عندما يذكر المستخدم «إطلاق» أو «Product Hunt» أو «إصدار ميزة» أو «إعلان» أو «الذهاب إلى السوق» أو «إطلاق تجريبي» أو «وصول مبكر» أو «قائمة انتظار» أو «تحديث المنتج». تغطي هذه المهارة عمليات الإطلاق المرحلية واستراتيجية القنوات وزخم الإطلاق المستمر."
+description_ms: "Apabila pengguna ingin merancang pelancaran produk, pengumuman ciri atau strategi pelepasan. Juga gunakan apabila pengguna menyebut 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' atau 'product update.' Kemahiran ini merangkumi pelancaran berfasa, strategi saluran dan momentum pelancaran berterusan."
+description_vi: "Khi người dùng muốn lập kế hoạch ra mắt sản phẩm, công bố tính năng hoặc chiến lược phát hành. Cũng dùng khi người dùng nhắc đến 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist' hoặc 'product update.' Kỹ năng này bao gồm ra mắt theo giai đoạn, chiến lược kênh và đà ra mắt liên tục."
 ---
 
 # Launch Strategy

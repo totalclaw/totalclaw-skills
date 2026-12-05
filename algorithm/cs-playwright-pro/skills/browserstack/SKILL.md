@@ -8,7 +8,7 @@ description_zh: "在 BrowserStack 上运行测试。当用户提到“browsersta
 description_ar: >-
   شغّل الاختبارات على BrowserStack. استخدمه عندما يذكر المستخدم "browserstack" أو "cross-browser" أو "cloud testing" أو "browser matrix" أو "test on safari" أو "test on firefox" أو "browser compatibility".
 description_ms: >-
-  Jalankan ujian pada BrowserStack. Gunakan apabila pengguna menyebut "browserstack", "rentas pelayar", "ujian awan", "matriks pelayar", "uji pada safari", "uji pada firefox", atau "keserasian pelayar".
+  Jalankan ujian pada BrowserStack. Gunakan apabila pengguna menyebut "browserstack", "cross-browser", "cloud testing", "browser matrix", "test on safari", "test on firefox", atau "browser compatibility".
 description_vi: >-
   Chạy kiểm thử trên BrowserStack. Dùng khi người dùng nhắc đến "browserstack", "cross-browser", "cloud testing", "browser matrix", "test on safari", "test on firefox" hoặc "browser compatibility".
 ---

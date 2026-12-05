@@ -4,11 +4,11 @@ description: "小红书全链路运营：账号定位、选题、内容生产、
 description_en: >-
   Full-funnel Xiaohongshu operations: account positioning, topic selection, content production, publishing and review; also integrates ClawHub xiaohongshu-cn's trending note discovery, keyword monitoring and trend analysis. Browsing/searching/publishing/commenting use the TotalClaw built-in browser profile="openclaw" by default.
 description_ar: >-
-  تشغيل Xiaohongshu الشامل: تحديد هوية الحساب واختيار المواضيع وإنتاج المحتوى والنشر والمراجعة؛ مع دمج اكتشاف المنشورات الرائجة ومراقبة الكلمات المفتاحية وتحليل الاتجاهات من ClawHub xiaohongshu-cn. يُستخدم التصفح/البحث/النشر/التعليق افتراضيًا عبر المتصفح المدمج في TotalClaw بالملف الشخصي="openclaw".
+  تشغيل شامل على Xiaohongshu: تحديد هوية الحساب واختيار الموضوعات وإنتاج المحتوى ومراجعة النشر؛ مع دمج اكتشاف المنشورات الرائجة ومراقبة الكلمات المفتاحية وتحليل الاتجاهات من ClawHub xiaohongshu-cn. التصفح/البحث/النشر/التعليق يستخدم افتراضيًا المتصفح المدمج في TotalClaw profile="openclaw".
 description_ms: >-
-  Operasi penuh Xiaohongshu: kedudukan akaun, pemilihan topik, penghasilan kandungan, semakan selepas terbitan; serta menyepadukan penemuan nota popular, pemantauan kata kunci dan analisis trend ClawHub xiaohongshu-cn. Pelayaran/carian/terbitan/komen menggunakan profil pelayar terbina dalam TotalClaw secara lalai profile="openclaw".
+  Operasi menyeluruh Xiaohongshu: kedudukan akaun, pemilihan topik, penghasilan kandungan, semakan selepas terbitan; serta menyepadukan penemuan nota popular, pemantauan kata kunci dan analisis trend ClawHub xiaohongshu-cn. Layari/cari/terbit/komentar secara lalai menggunakan pelayar terbina dalam TotalClaw profile="openclaw".
 description_vi: >-
-  Vận hành toàn diện Xiaohongshu: định vị tài khoản, chọn chủ đề, sản xuất nội dung, đăng và đánh giá; đồng thời tích hợp tính năng khám phá ghi chú phổ biến, giám sát từ khóa và phân tích xu hướng của ClawHub xiaohongshu-cn. Duyệt/tìm kiếm/đăng/bình luận mặc định dùng trình duyệt tích hợp của TotalClaw với profile="openclaw".
+  Vận hành toàn chuỗi Xiaohongshu: định vị tài khoản, chọn chủ đề, sản xuất nội dung, đăng và đánh giá; đồng thời tích hợp phát hiện ghi chú hot, giám sát từ khóa và phân tích xu hướng của ClawHub xiaohongshu-cn. Duyệt/tìm kiếm/đăng/bình luận mặc định dùng trình duyệt tích hợp TotalClaw profile="openclaw".
 metadata:
   openclaw:
     emoji: "📕"

@@ -2,9 +2,9 @@
 name: "resume"
 description: "Resume a paused experiment. Checkout the experiment branch, read results history, continue iterating."
 description_zh: "恢复已暂停的实验。检出实验分支，读取结果历史，继续迭代。"
-description_ar: "استئناف تجربة متوقفة مؤقتًا. ينتقل إلى فرع التجربة ويقرأ سجل النتائج ويواصل التكرار."
+description_ar: "استأنف تجربة متوقفة مؤقتًا. انتقل إلى فرع التجربة واقرأ سجل النتائج وواصل التكرار."
 description_ms: "Sambung semula eksperimen yang dijeda. Checkout cawangan eksperimen, baca sejarah keputusan, teruskan lelaran."
-description_vi: "Tiếp tục một thử nghiệm đã tạm dừng. Checkout nhánh thử nghiệm, đọc lịch sử kết quả, tiếp tục lặp."
+description_vi: "Tiếp tục một thử nghiệm đã tạm dừng. Checkout nhánh thử nghiệm, đọc lịch sử kết quả, tiếp tục lặp lại."
 command: /ar:resume
 ---
 

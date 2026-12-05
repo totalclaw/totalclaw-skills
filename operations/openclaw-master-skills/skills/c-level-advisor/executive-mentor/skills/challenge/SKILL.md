@@ -4,7 +4,7 @@ description: "/em -challenge — Pre-Mortem Plan Analysis"
 description_zh: "/em -challenge — 事前验尸计划分析"
 description_ar: "/em -challenge — تحليل الخطة بالتشريح المسبق"
 description_ms: "/em -challenge — Analisis Pelan Pre-Mortem"
-description_vi: "/em -challenge — Phân tích kế hoạch tiền hậu sự"
+description_vi: "/em -challenge — Phân tích kế hoạch trước khi triển khai"
 ---
 
 # /em:challenge — Pre-Mortem Plan Analysis
