@@ -1,6 +1,10 @@
 ---
 name: renzo
 description: 查询 Renzo 加密液体重新抵押协议 — DeFi 金库收益率、TVL、ezETH 汇率、EigenLayer 运营商、支持的区块链网络、用户代币余额和提款状态。
+description_en: "Inquire about Renzo Crypto Liquid Recollateralization Protocol - DeFi Vault Yield, TVL, ezETH Exchange Rate, EigenLayer Operators, Supported Blockchain Networks, User Token Balances and Withdrawal Status."
+description_ar: "استفسر عن بروتوكول إعادة الضمانات السائلة لـ Renzo Crypto - DeFi Vault Yield وTVL وسعر صرف ezETH ومشغلي EigenLayer وشبكات Blockchain المدعومة وأرصدة الرموز المميزة للمستخدم وحالة السحب."
+description_ms: "Cari protokol penjamin gadai semula cecair kripto Renzo — hasil perbendaharaan DeFi, TVL, kadar pertukaran ezETH, pengendali EigenLayer, rangkaian blokchain yang disokong, baki token pengguna dan status pengeluaran."
+description_vi: "Truy vấn giao thức tái thế chấp thanh khoản mã hóa Renzo — lợi suất kho bạc DeFi, TVL, tỷ giá ezETH, nhà vận hành EigenLayer, mạng blockchain được hỗ trợ, số dư token người dùng và trạng thái rút tiền."
 homepage: https://github.com/Renzo-Protocol/openclaw-skill
 metadata:
   clawdbot:

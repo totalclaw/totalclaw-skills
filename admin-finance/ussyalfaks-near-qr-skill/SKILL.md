@@ -1,6 +1,10 @@
 ---
 name: near-qr-code
 description: 生成 NEAR 地址和付款请求的二维码，并从图像中读取 NEAR 二维码。
+description_en: "Generate QR codes for NEAR addresses and payment requests, and read NEAR QR codes from images."
+description_ar: "أنشئ رموز QR لعناوين NEAR وطلبات الدفع، واقرأ رموز NEAR QR من الصور."
+description_ms: "Jana kod QR untuk alamat NEAR dan permintaan pembayaran, serta baca kod QR NEAR daripada imej."
+description_vi: "Tạo mã QR cho địa chỉ NEAR và yêu cầu thanh toán, đồng thời đọc mã QR NEAR từ hình ảnh."
 version: 1.0.0
 author: humanAgent
 tags:

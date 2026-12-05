@@ -1,6 +1,10 @@
 ---
 name: clawshake
 description: 无需信任的 USDC 托管，用于 Base L2 上的自主代理商务。递归租赁链，具有级联解决、争议级联、会话密钥、CCTP 跨链、加密可交付成果、闲置托管收益和 x402 支付协议。 7 个部署的合约，127 项测试（57 项针对安全）。
+description_en: "Trustless USDC escrow for autonomous agent commerce on Base L2. Recursive lease chain with cascade resolution, dispute cascading, Session keys, CCTP cross-chain, cryptographic deliverables, idle escrow earnings, and x402 payment protocol. 7 deployed contracts, 127 tests (57 for security)."
+description_ar: "ضمان USDC غير موثوق به لتجارة الوكيل المستقل على Base L2. سلسلة إيجار متكررة مع حل متتالي، وتسلسل نزاعات، ومفاتيح جلسة، وسلسلة CCTP المتقاطعة، وتسليمات التشفير، وأرباح الضمان الخاملة، وبروتوكول الدفع x402. تم نشر 7 عقود، و127 اختبارًا (57 للأمان)."
+description_ms: "Kustodian USDC tanpa kepercayaan untuk perdagangan ejen autonomi di Base L2. Rantaian pajakan rekursif dengan penyelesaian berlatarkan, lata pertikaian, kunci Sesi, CCTP merentas rantaian, hasil boleh serah berenkripsi, hasil kustodian terbiar dan protokol pembayaran x402. 7 kontrak digunakan, 127 ujian (57 untuk keselamatan)."
+description_vi: "Ký quỹ USDC không cần tin cậy cho thương mại đại lý tự chủ trên Base L2. Chuỗi cho thuê đệ quy với giải quyết theo tầng, phân tầng tranh chấp, khóa Phiên, CCTP xuyên chuỗi, sản phẩm bàn giao được mã hóa, lợi nhuận ký quỹ nhàn rỗi và giao thức thanh toán x402. 7 hợp đồng đã triển khai, 127 bài kiểm tra (57 bài về bảo mật)."
 source: https://github.com/star-ga/clawshake
 install: npm install @clawshake/sdk
 runtime: node

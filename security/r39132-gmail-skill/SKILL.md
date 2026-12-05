@@ -1,6 +1,10 @@
 ---
 name: gmail-skill
 description: Gmail 自动化：摘要、标签、垃圾邮件清除、归档、删除、永久删除
+description_en: "Gmail automation: summaries, labels, spam removal, archiving, deletion, permanent deletion"
+description_ar: "أتمتة Gmail: الملخصات، التصنيفات، إزالة البريد العشوائي، الأرشفة، الحذف، الحذف الدائم"
+description_ms: "Automasi Gmail: ringkasan, label, hapus spam, arkib, padam, padam kekal"
+description_vi: "Tự động hóa Gmail: tóm tắt, gắn nhãn, dọn thư rác, lưu trữ, xóa, xóa vĩnh viễn"
 requires:
   binaries: ["gog"]
   env: ["GMAIL_ACCOUNT"]

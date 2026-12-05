@@ -1,6 +1,10 @@
 ---
 name: call-gemini-2-5-pro-llm
 description: 用于呼叫 Gemini 2 5 Pro LLM 任务的 AI 代理
+description_en: "AI agent for calling Gemini 2 5 Pro LLM task"
+description_ar: "وكيل الذكاء الاصطناعي للاتصال بمهمة Gemini 2 5 Pro LLM"
+description_ms: "Ejen AI untuk memanggil tugas LLM Gemini 2 5 Pro"
+description_vi: "Tác nhân AI dùng để gọi tác vụ LLM Gemini 2 5 Pro"
 
 ---
 

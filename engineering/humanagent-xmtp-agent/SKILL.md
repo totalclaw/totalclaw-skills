@@ -3,6 +3,10 @@ name: xmtp-agents
 description: |
   使用 Agent SDK 构建和扩展 XMTP 代理。
   在以下情况下使用：(1) 创建或配置 XMTP 代理，(2) 实施代理功能（命令、附件、反应、组、事务、内联操作或域解析）。
+description_en: "Build and extend XMTP agents with Agent SDK. Use when: (1) creating or configuring an XMTP agent, (2) implementing agent features (commands, attachments, reactions, groups, transactions, inline actions, or domain resolution)."
+description_ar: "استخدم Agent SDK لبناء وكلاء XMTP وتوسيعهم. استخدمه في الحالات التالية: (1) إنشاء وكيل XMTP أو تكوينه، (2) تنفيذ ميزات الوكيل (الأوامر، والمرفقات، والتفاعلات، والمجموعات، والمعاملات، والإجراءات المضمنة، أو تحليل النطاقات)."
+description_ms: "Bina dan kembangkan ejen XMTP menggunakan Agent SDK. Gunakan apabila: (1) mencipta atau mengkonfigurasi ejen XMTP, (2) melaksanakan ciri ejen (arahan, lampiran, reaksi, kumpulan, transaksi, tindakan sebaris atau penyelesaian domain)."
+description_vi: "Xây dựng và mở rộng tác nhân XMTP bằng Agent SDK. Sử dụng khi: (1) tạo hoặc cấu hình tác nhân XMTP, (2) triển khai các tính năng của tác nhân (lệnh, tệp đính kèm, phản ứng, nhóm, giao dịch, hành động nội tuyến hoặc phân giải miền)."
 license: MIT
 metadata:
   author: xmtp

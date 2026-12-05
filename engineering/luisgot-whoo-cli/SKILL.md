@@ -5,6 +5,10 @@ description: |
   质量、应变、SpO2 和身体测量。当用户询问他们的 WHOOP 时调用
   指标、准备情况、健身恢复、睡眠表现、可穿戴健康数据或想要
   提取或分析任何日期范围的 WHOOP 数据。
+description_en: "Use whoo CLI to retrieve and interpret WHOOP health data: recovery scores, HRV, sleep quality, strain, SpO2, and body measurements. Invoke when users ask about their WHOOP metrics, readiness, fitness recovery, sleep performance, wearable health data, or want to extract or analyze WHOOP data for any date range."
+description_ar: "استخدم whoo CLI لاسترداد وتفسير بيانات WHOOP الصحية: درجة التعافي، وHRV، وجودة النوم، والإجهاد، وSpO2، وقياسات الجسم. استدعِه عندما يسأل المستخدم عن مؤشرات WHOOP الخاصة به، أو الجاهزية، أو تعافي اللياقة، أو أداء النوم، أو بيانات الصحة القابلة للارتداء، أو يريد استخراج أو تحليل أي بيانات WHOOP لفترة زمنية."
+description_ms: "Dapatkan dan tafsir data kesihatan WHOOP menggunakan whoo CLI: skor pemulihan, HRV, kualiti tidur, beban, SpO2 dan ukuran badan. Panggil apabila pengguna bertanya tentang metrik WHOOP mereka, kesediaan, pemulihan kecergasan, prestasi tidur, data kesihatan boleh pakai atau ingin mengekstrak atau menganalisis data WHOOP bagi mana-mana julat tarikh."
+description_vi: "Truy xuất và diễn giải dữ liệu sức khỏe WHOOP bằng whoo CLI: điểm phục hồi, HRV, chất lượng giấc ngủ, strain, SpO2 và số đo cơ thể. Gọi khi người dùng hỏi về chỉ số WHOOP, mức sẵn sàng, phục hồi thể lực, hiệu suất giấc ngủ, dữ liệu sức khỏe thiết bị đeo hoặc muốn trích xuất hay phân tích dữ liệu WHOOP trong bất kỳ khoảng ngày nào."
 
 ---
 

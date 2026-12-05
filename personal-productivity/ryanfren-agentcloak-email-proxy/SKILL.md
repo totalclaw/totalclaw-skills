@@ -1,6 +1,10 @@
 ---
 name: agentcloak
 description: AI 代理的安全电子邮件代理。通过 MCP 搜索、阅读和起草电子邮件，并提供服务器端凭据隔离、PII 编辑、提示注入检测和内容过滤。与原始 Gmail/IMAP 技能不同，您的代理永远不会看到密码或未经过滤的内容。自托管或使用托管版本。
+description_en: "Secure email proxy for AI agents. Search, read and draft emails via MCP and provide server-side credential isolation, PII editing, prompt injection detection and content filtering. Unlike original Gmail/IMAP Skill, your agent will never see passwords or unfiltered content. Self-host or use the hosted version."
+description_ar: "وكيل البريد الإلكتروني الآمن لوكلاء الذكاء الاصطناعي. يمكنك البحث عن رسائل البريد الإلكتروني وقراءتها وصياغتها عبر MCP وتوفير عزل بيانات الاعتماد من جانب الخادم وتحرير PII والكشف الفوري عن الإدخال وتصفية المحتوى. على عكس Gmail/IMAP مهارة الأصلي، لن يرى وكيلك أبدًا كلمات المرور أو المحتوى الذي لم تتم تصفيته. استضافة ذاتية أو استخدم النسخة المستضافة."
+description_ms: "Ejen e-mel selamat untuk ejen AI. Cari, baca dan draf e-mel melalui MCP, dengan pengasingan kelayakan sebelah pelayan, penyuntingan PII, pengesanan suntikan gesaan dan penapisan kandungan. Berbeza daripada Gmail/IMAP Kemahiran asli, ejen anda tidak akan pernah melihat kata laluan atau kandungan yang tidak ditapis. Hos sendiri atau gunakan versi terhos."
+description_vi: "Tác nhân email bảo mật cho tác nhân AI. Tìm kiếm, đọc và soạn email qua MCP, với cách ly thông tin xác thực phía máy chủ, chỉnh sửa PII, phát hiện chèn lệnh và lọc nội dung. Khác với Gmail/IMAP Kỹ năng gốc, tác nhân của bạn sẽ không bao giờ thấy mật khẩu hay nội dung chưa lọc. Tự lưu trữ hoặc dùng bản lưu trữ."
 homepage: https://github.com/ryanfren/AgentCloak
 user-invocable: true
 metadata:

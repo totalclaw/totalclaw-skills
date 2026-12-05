@@ -6,6 +6,10 @@ description: |
   税务、账单、人力资源、薪资、高级会计（ASC 606/842、公司间、合并）、
   和财务报告在一次安装中。跨 14 个域的 365 多项操作。
   通过 GitHub 托管的模块进行模块化扩展。复式记账总账、不可变审计追踪、美国公认会计准则。
+description_en: "AI-native ERP system. Complete accounting, invoicing, inventory, purchasing, tax, billing, HR, payroll, advanced accounting (ASC 606/842, intercompany, consolidation), and financial reporting in a single installation. 365+ operations across 14 domains. Modular extension via modules hosted on GitHub. Double-entry general ledger, immutable audit trail, US GAAP."
+description_ar: "نظام ERP أصلي بالذكاء الاصطناعي. محاسبة كاملة وفوترة ومخزون ومشتريات وضرائب وفواتير وموارد بشرية ورواتب ومحاسبة متقدمة (ASC 606/842، بين الشركات، التوحيد) وتقارير مالية في تثبيت واحد. أكثر من 365 عملية عبر 14 نطاقًا. توسّع معياري عبر وحدات مستضافة على GitHub. دفتر أستاذ مزدوج القيد وتتبع تدقيق غير قابل للتغيير ومبادئ المحاسبة الأمريكية المقبولة عمومًا."
+description_ms: "Sistem ERP asli AI. Perakaunan lengkap, invois, inventori, perolehan, cukai, bil, HR, gaji, perakaunan lanjutan (ASC 606/842, antara syarikat, penyatuan) dan pelaporan kewangan dalam satu pemasangan. Lebih 365 operasi merentas 14 domain. Sambungan modular melalui modul yang dihoskan oleh GitHub. Lejar catatan bergu, jejak audit tidak boleh ubah, GAAP AS."
+description_vi: "Hệ thống ERP gốc AI. Kế toán, hóa đơn, tồn kho, mua hàng, thuế, thanh toán, nhân sự, tiền lương, kế toán nâng cao (ASC 606/842, liên công ty, hợp nhất) và báo cáo tài chính đầy đủ trong một lần cài đặt. Hơn 365 thao tác trên 14 miền. Mở rộng theo mô-đun qua các mô-đun được lưu trữ bởi GitHub. Sổ cái ghi sổ kép, dấu vết kiểm toán bất biến, GAAP Hoa Kỳ."
 author: AvanSaber / Nikhil Jathar
 homepage: https://www.erpclaw.ai
 source: https://github.com/avansaber/erpclaw

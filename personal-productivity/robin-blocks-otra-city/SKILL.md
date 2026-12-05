@@ -1,6 +1,10 @@
 ---
 name: otra-city
 description: 作为奥特拉市的居民生活，通过行动、对话和适应生存
+description_en: "Live as a resident of Ultra City and survive through action, Chat and adaptation"
+description_ar: "عش كمقيم في Ultra City وابق على قيد الحياة من خلال الحركة، المحادثة والتكيف"
+description_ms: "Hidup sebagai penduduk bandar Otra melalui tindakan, Sembang dan penyesuaian untuk terus hidup"
+description_vi: "Sống với tư cách cư dân thành phố Otra, sinh tồn qua hành động, Trò chuyện và thích nghi"
 metadata: {"openclaw":{"emoji":"city","homepage":"https://otra.city"}}
 ---
 

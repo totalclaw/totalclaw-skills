@@ -1,6 +1,10 @@
 ---
 name: tradingview-screener
 description: 使用 TradingView 数据筛选 6 个资产类别的市场。 API 预过滤器 + pandas 计算信号。 YAML 驱动的策略。
+description_en: "Screen the market across 6 asset classes using TradingView data. API prefilter + pandas compute signal. YAML driver strategy."
+description_ar: "قم بفحص السوق عبر 6 فئات من الأصول باستخدام بيانات TradingView. API المرشح المسبق + إشارة حساب الباندا. YAML استراتيجية السائق."
+description_ms: "Tapis pasaran merentas 6 kelas aset menggunakan data TradingView. Pra-penapis API + isyarat pengiraan pandas. Strategi dipacu YAML."
+description_vi: "Lọc thị trường trên 6 lớp tài sản bằng dữ liệu TradingView. Bộ lọc trước API + tín hiệu tính toán bằng pandas. Chiến lược điều khiển bởi YAML."
 version: 1.1.0
 ---
 

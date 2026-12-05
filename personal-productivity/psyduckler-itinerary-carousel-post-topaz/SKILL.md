@@ -2,6 +2,10 @@
 name: itinerary-carousel-post-topaz
 description: |
   使用 Topaz Labs AI 图像增强功能，根据 tabiji.ai 行程创建并发布 Instagram 轮播帖子。与 itinerary-carousel-post 相同，但在照片查找之后和文本覆盖之前添加了 Topaz 升级/增强步骤。当要求创建具有 Topaz 增强功能的 Instagram 轮播时使用。
+description_en: "Create and publish Instagram carousel posts from tabiji.ai itineraries with Topaz Labs AI image enhancement. Same as itinerary-carousel-post, but adds a Topaz upscale/enhance step after photo lookup and before text overlay. Use when asked to create an Instagram carousel with Topaz enhancement."
+description_ar: "أنشئ منشورات carousel على Instagram وانشرها من مسار رحلة tabiji.ai باستخدام تحسين صور Topaz Labs AI. مثل itinerary-carousel-post، لكنه يضيف خطوة ترقية/تحسين Topaz بعد البحث عن الصور وقبل تراكب النص. استخدمه عند طلب إنشاء carousel على Instagram مع تحسين Topaz."
+description_ms: "Cipta dan terbitkan siaran karusel Instagram daripada itinerari tabiji.ai menggunakan peningkatan imej Topaz Labs AI. Sama seperti itinerary-carousel-post, tetapi menambah langkah peningkatan/penambahbaikan Topaz selepas carian foto dan sebelum tindanan teks. Gunakan apabila diminta mencipta karusel Instagram dengan peningkatan Topaz."
+description_vi: "Tạo và đăng bài carousel Instagram từ lịch trình tabiji.ai bằng tính năng nâng cao hình ảnh AI của Topaz Labs. Giống với itinerary-carousel-post, nhưng thêm bước nâng cấp/cải thiện Topaz sau khi tìm ảnh và trước khi phủ văn bản. Dùng khi được yêu cầu tạo carousel Instagram có tính năng nâng cao Topaz."
 
 ---
 

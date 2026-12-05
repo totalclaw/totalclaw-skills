@@ -1,6 +1,10 @@
 ---
 name: market-snapshot
 description: 获取代币市场快照（价格/流动性/交易量）并返回稳定的 JSON（由 Jupiter 支持）。
+description_en: "Gets a token market snapshot (price/liquidity/volume) and returns stable JSON (powered by Jupiter)."
+description_ar: "الحصول على لمحة سريعة عن سوق الرمز المميز (السعر/السيولة/الحجم) وإرجاع مستقر JSON (مدعوم من Jupiter)."
+description_ms: "Dapatkan syot kilat pasaran token (harga/likuiditi/volum) dan pulangkan JSON yang stabil (dikuasakan oleh Jupiter)."
+description_vi: "Lấy ảnh chụp nhanh thị trường token (giá/thanh khoản/khối lượng) và trả về JSON ổn định (được hỗ trợ bởi Jupiter)."
 homepage: https://app.vecstack.com
 ---
 

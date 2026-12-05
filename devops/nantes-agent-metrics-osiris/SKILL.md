@@ -2,6 +2,10 @@
 name: agent-metrics
 version: 1.0.3
 description: AI 代理的可观察性和指标 - 跟踪调用、错误、延迟
+description_en: "Observability and Metrics for AI Agents - Track calls, errors, latency"
+description_ar: "إمكانية المراقبة والمقاييس لوكلاء الذكاء الاصطناعي - تتبع المكالمات والأخطاء ووقت الاستجابة"
+description_ms: "Kebolehperhatian dan metrik untuk Ejen AI - jejak panggilan, ralat, kependaman"
+description_vi: "Khả năng quan sát và số liệu của đại lý AI - theo dõi cuộc gọi, lỗi, độ trễ"
 metadata: {"openclaw": {"emoji": "📊", "category": "utility", "requires": {"bins": ["python"], "pip": ["psutil"]}, "homepage": "https://github.com"}}
 ---
 

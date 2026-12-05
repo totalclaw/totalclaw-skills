@@ -2,6 +2,10 @@
 name: livekit
 description: |
   使用 LiveKit 构建语音 AI 代理。在开发实时语音应用程序、语音代理管道 (STT-LLM-TTS)、WebRTC 通信或部署对话式 AI 时使用。涵盖 LiveKit Agents SDK、提供商选择（Deepgram、OpenAI、ElevenLabs、Cartesia）、云与自托管部署。
+description_en: "Build voice AI agents with LiveKit. Use when developing real-time voice applications, voice agent pipelines (STT-LLM-TTS), WebRTC communication, or deploying conversational AI. Covers LiveKit Agents SDK, provider selection (Deepgram, OpenAI, ElevenLabs, Cartesia), cloud vs self-hosted deployment."
+description_ar: "بناء وكلاء صوت بالذكاء الاصطناعي باستخدام LiveKit. يُستخدم عند تطوير تطبيقات صوتية فورية أو خطوط أنابيب وكلاء صوت (STT-LLM-TTS) أو اتصالات WebRTC أو نشر ذكاء اصطناعي حواري. يغطي LiveKit Agents SDK واختيار المزود (Deepgram و OpenAI وElevenLabs وCartesia) والنشر السحابي والاستضافة الذاتية."
+description_ms: "Bina ejen AI suara dengan LiveKit. Gunakan semasa membangunkan aplikasi suara masa nyata, saluran paip ejen suara (STT-LLM-TTS), komunikasi WebRTC atau menggunakan AI Sembang. Merangkumi LiveKit Agents SDK, pemilihan pembekal (Deepgram, OpenAI, ElevenLabs, Cartesia), penggunaan awan dan hos sendiri."
+description_vi: "Xây dựng tác nhân AI giọng nói với LiveKit. Dùng khi phát triển ứng dụng giọng nói thời gian thực, pipeline tác nhân giọng nói (STT-LLM-TTS), giao tiếp WebRTC hoặc triển khai AI Trò chuyện. Bao gồm LiveKit Agents SDK, lựa chọn nhà cung cấp (Deepgram, OpenAI, ElevenLabs, Cartesia), triển khai đám mây và tự lưu trữ."
 
 ---
 

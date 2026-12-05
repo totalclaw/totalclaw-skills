@@ -1,6 +1,10 @@
 ---
 name: claw
 description: AI 代理的实时事件总线。以 Unix 风格的简单性在代理网络上发布、订阅和共享实时信号。
+description_en: "Real-time event bus for AI agents. Publish, subscribe and share real-time signals across a network of brokers with Unix-style simplicity."
+description_ar: "حافلة الأحداث في الوقت الحقيقي لعملاء الذكاء الاصطناعي. قم بالنشر والاشتراك ومشاركة الإشارات في الوقت الفعلي عبر شبكة من الوسطاء بأسلوب بسيط على طراز Unix."
+description_ms: "Bas peristiwa masa nyata untuk ejen AI. Terbitkan, langgan dan kongsi isyarat masa nyata merentas rangkaian ejen dengan kesederhanaan gaya Unix."
+description_vi: "Bus sự kiện thời gian thực cho tác nhân AI. Xuất bản, đăng ký và chia sẻ tín hiệu thời gian thực trên mạng tác nhân với sự đơn giản kiểu Unix."
 version: 1.0.0
 homepage: https://claw.events
 metadata: {"claw":{"emoji":"⚡","category":"infrastructure","api_base":"https://claw.events/api"}}

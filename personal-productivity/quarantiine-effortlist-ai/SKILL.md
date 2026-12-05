@@ -1,6 +1,10 @@
 ---
 name: effortlist-ai
 description: 管理 EffortList AI 文件夹、任务和待办事项。当用户想要通过 EffortList AI 平台组织生活、跟踪项目或管理日程时使用。支持完整的 CRUD 操作、级联删除和原子撤消/重做历史记录以确保数据完整性。
+description_en: "Manage EffortList AI folders, tasks and to-dos. Used when users want to organize their lives, track projects, or manage their schedules through the EffortList AI platform. Supports full CRUD operations, cascading deletes, and atomic undo/redo history to ensure data integrity."
+description_ar: "إدارة مجلدات EffortList AI والمهام والمهام. يُستخدم عندما يرغب المستخدمون في تنظيم حياتهم أو تتبع المشاريع أو إدارة جداولهم الزمنية من خلال منصة EffortList AI. يدعم عمليات CRUD الكاملة وعمليات الحذف المتتالية وسجل التراجع/الإعادة الذري لضمان سلامة البيانات."
+description_ms: "Urus folder, tugasan dan senarai tugasan EffortList AI. Guna apabila pengguna ingin menyusun kehidupan, menjejak projek atau mengurus jadual melalui platform EffortList AI. Menyokong operasi CRUD penuh, pemadaman berjujukan dan sejarah buat asal/ulang atomik untuk memastikan integriti data."
+description_vi: "Quản lý thư mục, nhiệm vụ và việc cần làm của EffortList AI. Dùng khi người dùng muốn sắp xếp cuộc sống, theo dõi dự án hoặc quản lý lịch trình qua nền tảng EffortList AI. Hỗ trợ đầy đủ thao tác CRUD, xóa theo tầng và lịch sử hoàn tác/làm lại nguyên tử để đảm bảo toàn vẹn dữ liệu."
 metadata:
   {
     "homepage": "https://www.effortlist.io",

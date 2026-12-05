@@ -2,6 +2,10 @@
 name: database-operations
 version: 1.0.0
 description: 在设计数据库架构、编写迁移、优化 SQL 查询、修复 N+1 问题、创建索引、设置 PostgreSQL、配置 EF Core、实现缓存、分区表或任何数据库性能问题时使用。
+description_en: "Used when designing database schema, writing migrations, optimizing SQL queries, fixing N+1 issues, creating indexes, Settings PostgreSQL, configuring EF Core, implementing caches, partitioned tables, or any database performance issues."
+description_ar: "يُستخدم عند تصميم مخطط قاعدة البيانات، أو كتابة عمليات الترحيل، أو تحسين استعلامات SQL، أو إصلاح مشكلات N+1، أو إنشاء الفهارس، الإعدادات PostgreSQL، أو تكوين EF Core، أو تنفيذ ذاكرة التخزين المؤقت، أو الجداول المقسمة، أو أي مشكلات في أداء قاعدة البيانات."
+description_ms: "Gunakan semasa mereka bentuk skema pangkalan data, menulis migrasi, mengoptimumkan pertanyaan SQL, membaiki isu N+1, mencipta indeks, Tetapan PostgreSQL, mengkonfigurasi EF Core, melaksanakan cache, jadual berpartisi atau sebarang isu prestasi pangkalan data."
+description_vi: "Sử dụng khi thiết kế lược đồ cơ sở dữ liệu, viết migration, tối ưu truy vấn SQL, sửa vấn đề N+1, tạo chỉ mục, Cài đặt PostgreSQL, cấu hình EF Core, triển khai bộ nhớ đệm, bảng phân vùng hoặc bất kỳ vấn đề hiệu năng cơ sở dữ liệu nào."
 triggers:
   - database
   - schema

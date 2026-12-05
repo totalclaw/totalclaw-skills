@@ -5,6 +5,14 @@ description: |
   在单个持久队列文件中并通过子代理异步执行。心跳/cron
   调度程序定期唤醒以检查待处理的任务、生成工作人员并报告完成情况。
   系统永远不会“完成”——它总是为下一个任务做好准备。
+description_en: >-
+  Persistent task queue system. Users add tasks at any time via natural language; tasks are stored in a single persistent queue file and executed asynchronously via subagents. A heartbeat/cron scheduler wakes periodically to check pending tasks, spawn workers, and report completion. The system is never "done" — it is always ready for the next task.
+description_ar: >-
+  نظام طابور مهام دائم. يضيف المستخدم المهام بلغة طبيعية في أي وقت؛ تُخزَّن المهام في ملف طابور دائم واحد وتُنفَّذ بشكل غير متزامن عبر وكلاء فرعيين. يستيقظ مجدول نبضة/cron دوريًا لفحص المهام المعلقة وإنشاء عمال وتقرير الإنجاز. النظام لا "ينتهي" أبدًا — إنه دائمًا مستعد للمهمة التالية.
+description_ms: >-
+  Sistem baris gilir tugas berterusan. Pengguna menambah tugas pada bila-bila masa melalui bahasa semula jadi; tugas disimpan dalam satu fail baris gilir berterusan dan dilaksanakan secara tak segerak melalui sub-ejen. Penjadual denyutan/cron bangun secara berkala untuk menyemak tugas tertunggak, menjana pekerja dan melaporkan penyiapan. Sistem tidak pernah "selesai" — ia sentiasa bersedia untuk tugas seterusnya.
+description_vi: >-
+  Hệ thống hàng đợi tác vụ bền vững. Người dùng thêm tác vụ bất cứ lúc nào bằng ngôn ngữ tự nhiên; tác vụ được lưu trong một tệp hàng đợi bền vững duy nhất và thực thi bất đồng bộ qua tác nhân con. Bộ lập lịch nhịp tim/cron định kỳ thức dậy để kiểm tra tác vụ đang chờ, tạo nhân viên và báo cáo hoàn thành. Hệ thống không bao giờ "hoàn tất" — nó luôn sẵn sàng cho tác vụ tiếp theo.
 metadata:
   author: skill-engineer
   version: 2.1.0

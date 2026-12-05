@@ -2,6 +2,10 @@
 name: countries
 version: 1.0.0
 description: CLI 供 AI 代理为其人类查找国家/地区信息。使用 REST 国家/地区 API。无需授权。
+description_en: "CLI is used by AI agents to find country information for their humans. Use REST country API. No authorization required."
+description_ar: "يتم استخدام CLI بواسطة عملاء الذكاء الاصطناعي للعثور على معلومات عن البلد لبشرهم. استخدم بلد REST API. لا يوجد إذن مطلوب."
+description_ms: "CLI untuk ejen AI mencari maklumat negara/wilayah untuk manusia. Menggunakan API negara REST. Tiada kebenaran diperlukan."
+description_vi: "CLI cho AI agent tìm kiếm thông tin quốc gia/khu vực cho con người. Sử dụng REST quốc gia API. Không cần ủy quyền."
 homepage: https://restcountries.com
 metadata:
   openclaw:

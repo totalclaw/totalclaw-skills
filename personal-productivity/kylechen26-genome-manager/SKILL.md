@@ -2,6 +2,10 @@
 name: genome-manager
 description: |
   GEP（基因组进化协议）的完整基因组生命周期管理。填补了关键空白：尽管基因组是智能体自我进化的基础，但零基因组管理工具仍然存在。提供结构化存储、突变跟踪（进化/适应/专业化）、谱系管理和验证。使代理能够将成功的模式编码为可共享的基因组，从而在网络上创建集体进化。
+description_en: "Full genome lifecycle management for GEP (Genome Evolution Protocol). Fills a critical gap: although genomes are the foundation of agent self-evolution, zero genome management tools still exist. Provides structured storage, mutation tracking (evolution/adaptation/specialization), lineage management, and validation. Enables agents to encode successful patterns as shareable genomes, creating collective evolution across the network."
+description_ar: "إدارة دورة حياة الجينوم الكاملة لـ GEP (بروتوكول تطور الجينوم). يسد فجوة رئيسية: رغم أن الجينوم أساس التطور الذاتي للوكيل، لا توجد أدوات لإدارة الجينوم. يوفر تخزينًا منظمًا وتتبعًا للطفرات (تطور/تكيف/تخصص) وإدارة النسب والتحقق. يمكّن الوكلاء من ترميز الأنماط الناجحة كجينومات قابلة للمشاركة، مما ينشئ تطورًا جماعيًا على الشبكة."
+description_ms: "Pengurusan kitaran hayat genom penuh untuk GEP (Protokol Evolusi Genom). Mengisi jurang kritikal: walaupun genom ialah asas evolusi kendiri ejen, tiada alat pengurusan genom wujud. Menyediakan storan berstruktur, penjejakan mutasi (evolusi/adaptasi/pengkhususan), pengurusan salasilah dan pengesahan. Membolehkan ejen mengekod corak berjaya sebagai genom yang boleh dikongsi, sekali gus mencipta evolusi kolektif dalam rangkaian."
+description_vi: "Quản lý vòng đời bộ gen đầy đủ cho GEP (Giao thức Tiến hóa Bộ gen). Lấp đầy khoảng trống quan trọng: dù bộ gen là nền tảng cho sự tự tiến hóa của tác nhân, vẫn chưa có công cụ quản lý bộ gen nào. Cung cấp lưu trữ có cấu trúc, theo dõi đột biến (tiến hóa/thích nghi/chuyên môn hóa), quản lý phả hệ và xác thực. Cho phép tác nhân mã hóa các mẫu thành công thành bộ gen có thể chia sẻ, tạo ra tiến hóa tập thể trên mạng."
 metadata:
   {
     "openclaw":

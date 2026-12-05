@@ -2,6 +2,10 @@
 name: azure-ai-agents-py
 description: |
   使用 Azure AI 代理 Python SDK (azure-ai-agents) 构建 AI 代理。使用工具（文件搜索、代码解释器、Bing Grounding、Azure AI 搜索、函数调用、OpenAPI、MCP）创建托管在 Azure AI Foundry 上的代理、管理线程和消息、实施流式响应或使用矢量存储时使用。这是低级 SDK - 对于更高级别的抽象，请改用代理框架技能。
+description_en: "Build AI agents with Azure AI Agents Python SDK (azure-ai-agents). Use when creating agents hosted on Azure AI Foundry with tools (file search, code interpreter, Bing Grounding, Azure AI Search, function calling, OpenAPI, MCP), managing threads and messages, implementing streaming responses, or using vector stores. This is the low-level SDK—for higher-level abstractions, use the agent framework skill instead."
+description_ar: "استخدم Azure AI Agents Python SDK (azure-ai-agents) لبناء وكلاء ذكاء اصطناعي. استخدمه عند إنشاء وكلاء مستضافين على Azure AI Foundry باستخدام الأدوات (البحث في الملفات، ومفسّر الشيفرة، وBing Grounding، وبحث Azure AI، واستدعاء الدوال، وOpenAPI، و MCP)، وإدارة الخيوط والرسائل، وتنفيذ الاستجابات المتدفقة، أو استخدام مخازن المتجهات. هذا SDK منخفض المستوى — للتجريدات الأعلى مستوى، استخدم مهارة إطار عمل الوكلاء بدلًا من ذلك."
+description_ms: "Bina ejen AI menggunakan Azure AI Agent Python SDK (azure-ai-agents). Gunakan semasa mencipta ejen yang dihoskan pada Azure AI Foundry dengan alat (carian fail, penterjemah kod, Bing Grounding, Azure AI Search, panggilan fungsi, OpenAPI, MCP), mengurus benang dan mesej, melaksanakan respons penstriman atau menggunakan stor vektor. Ini ialah SDK peringkat rendah - untuk abstraksi peringkat lebih tinggi, gunakan Kemahiran rangka kerja ejen sebaliknya."
+description_vi: "Sử dụng Azure AI Agent Python SDK (azure-ai-agents) để xây dựng tác nhân AI. Sử dụng khi tạo tác nhân được lưu trữ trên Azure AI Foundry với các công cụ (tìm kiếm tệp, trình thông dịch mã, Bing Grounding, Azure AI Search, gọi hàm, OpenAPI, MCP), quản lý luồng và tin nhắn, triển khai phản hồi dạng luồng hoặc sử dụng kho vectơ. Đây là SDK cấp thấp - để có mức trừu tượng cao hơn, hãy dùng Kỹ năng khung tác nhân."
 package: azure-ai-agents
 ---
 

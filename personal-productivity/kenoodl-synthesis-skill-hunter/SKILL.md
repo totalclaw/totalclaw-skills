@@ -1,6 +1,10 @@
 ---
 name: skill-hunter
 description: 查找、评估和安装 ClawHub 技能。对 10,000 多种技能进行语义搜索，安装前进行安全审查，并排比较。使技能变得有用的技能。
+description_en: "Find, evaluate, and install ClawHub Skill. Semantic search of over 10,000 Skill, security review before installation, and side-by-side comparisons. Skill that makes Skill useful."
+description_ar: "ابحث عن ClawHub وتقييمه وتثبيته مهارة. البحث الدلالي لأكثر من 10,000 مهارة، ومراجعة الأمان قبل التثبيت، والمقارنات جنبًا إلى جنب. مهارة الذي يجعل مهارة مفيدًا."
+description_ms: "Cari, nilai dan pasang ClawHub Kemahiran. Carian semantik merentas lebih 10,000 Kemahiran, semakan keselamatan sebelum pemasangan, dan bandingkan secara selari. Kemahiran yang menjadikan Kemahiran berguna."
+description_vi: "Tìm kiếm, đánh giá và cài đặt ClawHub Kỹ năng. Tìm kiếm ngữ nghĩa trên hơn 10.000 Kỹ năng, đánh giá bảo mật trước khi cài đặt và so sánh song song. Kỹ năng khiến Kỹ năng trở nên hữu ích."
 metadata:
   openclaw:
     tags:

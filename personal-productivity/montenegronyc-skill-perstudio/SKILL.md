@@ -1,6 +1,10 @@
 ---
 name: perstudio
 description: 工作室级人工智能图像和视频生成——逼真的肖像、产品照片、贴纸、动画等。只需描述您想要什么。
+description_en: "Studio-grade AI image and video generation—photorealistic portraits, product photos, stickers, animations, and more. Just describe what you want."
+description_ar: "إنشاء صور ومقاطع فيديو بتقنية الذكاء الاصطناعي على مستوى الاستوديو — صور شخصية واقعية، وصور المنتجات، والملصقات، والرسوم المتحركة، والمزيد. فقط قم بوصف ما تريد."
+description_ms: "Penjanaan imej dan video AI peringkat studio — potret realistik, foto produk, pelekat, animasi dan lain-lain. Cukup terangkan apa yang anda mahukan."
+description_vi: "Tạo hình ảnh và video bằng AI cấp studio — chân dung chân thực, ảnh sản phẩm, nhãn dán, hoạt ảnh, v.v. Chỉ cần mô tả điều bạn muốn."
 user-invocable: true
 homepage: https://perstudio.ai
 repository: https://github.com/montenegronyc/perstudio-openclaw

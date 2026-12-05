@@ -1,6 +1,10 @@
 ---
 name: add-educational-comments
 description: 将教育评论添加到指定的文件中，或者如果未提供，则提示要求文件进行评论。
+description_en: "Adds educational comments to the specified file, or prompts for a file to be commented on if not provided."
+description_ar: "إضافة تعليقات تعليمية إلى الملف المحدد، أو المطالبة بالتعليق على ملف إذا لم يتم توفيره."
+description_ms: "Tambahkan ulasan pendidikan kepada fail yang ditentukan, atau jika tidak diberikan, minta fail untuk diulas."
+description_vi: "Thêm nhận xét giáo dục vào tệp được chỉ định, hoặc nếu không được cung cấp, hãy nhắc yêu cầu tệp để nhận xét."
 
 ---
 

@@ -7,6 +7,10 @@ description: |
   包括全面的可靠性测试套件。
   这是带有 AI ASSISTANCE 的 ms-todo-sync 的基于 OAUTH2 的修订版。
   所有版权归原作者所有。
+description_en: "Powerful CLI skill to manage Microsoft To Do tasks via Microsoft Graph API. Supports full task lifecycle management, including lists, tasks with priorities, due dates, reminders, recurrence patterns, views, search, and data export. Includes a comprehensive reliability test suite. This is an OAUTH2-based revision of ms-todo-sync with AI ASSISTANCE. All copyright belongs to the original author."
+description_ar: "مهارة CLI قوية لإدارة مهام Microsoft To Do عبر Microsoft Graph API. تدعم إدارة دورة حياة المهام الكاملة، بما في ذلك القوائم والمهام ذات الأولويات ومواعيد الاستحقاق والتذكيرات وأنماط التكرار وطرق العرض والبحث وتصدير البيانات. تتضمن مجموعة اختبارات موثوقية شاملة. هذه نسخة منقحة قائمة على OAUTH2 من ms-todo-sync مع مساعدة الذكاء الاصطناعي. جميع الحقوق محفوظة للمؤلف الأصلي."
+description_ms: "CLI Kemahiran yang berkuasa, boleh mengurus tugasan Microsoft To Do melalui Microsoft Graph API. Menyokong pengurusan kitaran hayat tugasan penuh, termasuk senarai, tugasan berkeutamaan, tarikh akhir, peringatan, corak berulang, paparan, carian dan eksport data. Termasuk suite ujian kebolehpercayaan yang menyeluruh. Ini ialah versi semakan berasaskan OAUTH2 bagi ms-todo-sync dengan BANTUAN AI. Semua hak cipta milik pengarang asal."
+description_vi: "Mạnh mẽ CLI Kỹ năng, có thể quản lý tác vụ Microsoft To Do qua Microsoft Graph API. Hỗ trợ quản lý toàn bộ vòng đời tác vụ, bao gồm danh sách, tác vụ có mức ưu tiên, ngày đến hạn, nhắc nhở, mẫu lặp lại, chế độ xem, tìm kiếm và xuất dữ liệu. Bao gồm bộ kiểm thử độ tin cậy toàn diện. Đây là phiên bản sửa đổi dựa trên OAUTH2 của ms-todo-sync với AI ASSISTANCE. Mọi bản quyền thuộc về tác giả gốc."
 metadata:
   version: 1.0.3
   author: yalonghan@gmaill.com

@@ -1,6 +1,10 @@
 ---
 name: remove-metadata-from-pdf
 description: 将一个或多个 PDF 上传到解决方案 API，轮询直至完成，然后返回已清理 PDF 的下载 URL（如果有多个，则返回 ZIP），从而从一个或多个 PDF 中删除元数据。
+description_en: "Removes metadata from one or more PDFs by uploading them to resolve Solution API, polling until completion, and then returning a download of the cleaned PDFs URL (or ZIP if there are multiple)."
+description_ar: "إزالة البيانات التعريفية من ملف PDF واحد أو أكثر عن طريق تحميلها لحل حل API، والاستقصاء حتى الاكتمال، ثم إعادة تنزيل ملفات PDF التي تم تنظيفها URL (أو ZIP إذا كان هناك عدة)."
+description_ms: "Muat naik satu atau lebih PDF ke Penyelesaian API penyelesaian, tinjau sehingga selesai, kemudian kembalikan URL muat turun PDF yang telah dibersihkan (atau ZIP jika terdapat berbilang), sekali gus membuang metadata daripada satu atau lebih PDF."
+description_vi: "Tải một hoặc nhiều PDF lên API giải pháp, thăm dò cho đến khi hoàn tất, sau đó trả về URL tải xuống của PDF đã làm sạch (hoặc ZIP nếu có nhiều), từ đó loại bỏ siêu dữ liệu khỏi một hoặc nhiều PDF."
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

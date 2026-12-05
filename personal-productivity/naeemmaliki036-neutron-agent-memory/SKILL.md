@@ -1,6 +1,10 @@
 ---
 name: neutron-agent-memory
 description: 使用 Neutron API 存储和检索代理内存。用于通过语义搜索保存信息，并在会话之间保留代理上下文。
+description_en: "Use Neutron API to store and retrieve agent memory. Used to save information via semantic search and preserve agent context between Session."
+description_ar: "استخدم النيوترون API لتخزين واسترداد ذاكرة الوكيل. يُستخدم لحفظ المعلومات عبر البحث الدلالي والحفاظ على سياق الوكيل بين جلسة."
+description_ms: "Simpan dan ambil memori ejen menggunakan storan Neutron API. Digunakan untuk menyimpan maklumat melalui carian semantik dan mengekalkan konteks ejen antara Sesi."
+description_vi: "Lưu trữ và truy xuất bộ nhớ tác nhân bằng Neutron API. Dùng để lưu thông tin qua tìm kiếm ngữ nghĩa và giữ ngữ cảnh tác nhân giữa Phiên."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🧠", "requires": {"env": ["NEUTRON_API_KEY", "NEUTRON_APP_ID"]}, "primaryEnv": "NEUTRON_API_KEY"}}
 ---

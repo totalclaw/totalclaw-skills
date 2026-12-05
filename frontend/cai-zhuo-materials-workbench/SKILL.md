@@ -1,6 +1,10 @@
 ---
 name: materials-workbench
 description: 材质编辑器工作台 — React UI 和 Express 服务器将 JSON 模式渲染为图像并使用 AI 生成模式（声明渲染 + 材料代理）。
+description_en: "Material Editor Workbench - React UI and Express Server render JSON patterns as images and use AI generated patterns (declarative rendering + material proxies)."
+description_ar: "Material Editor Workbench - تعرض واجهة مستخدم React وExpress Server أنماط JSON كصور وتستخدم الأنماط التي تم إنشاؤها بواسطة الذكاء الاصطناعي (العرض التعريفي + وكلاء المواد)."
+description_ms: "Ruang kerja editor bahan — UI React dan pelayan Express memaparkan corak JSON sebagai imej dan menggunakan AI untuk menjana corak (paparan deklaratif + proksi bahan)."
+description_vi: "Bảng làm việc trình soạn chất liệu — React UI và máy chủ Express kết xuất chế độ JSON thành hình ảnh và dùng AI tạo mẫu (kết xuất khai báo + proxy chất liệu)."
 version: 1.0.0
 metadata:
   clawdbot:

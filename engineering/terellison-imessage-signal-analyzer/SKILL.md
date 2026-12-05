@@ -2,6 +2,10 @@
 name: imessage-signal-analyzer
 description: |
   分析 iMessage (macOS) 和 Signal 对话历史记录，以揭示关系动态 — 消息量、发起模式、沉默间隙、语气样本和最近的交流。当要求分析消息、阅读消息历史记录、检查对话模式或根据文本历史记录评估关系时使用。适用于 macOS（iMessage + Signal）、Linux/Windows（仅限 Signal）。
+description_en: "Analyze iMessage (macOS) and Signal conversation histories to reveal relationship dynamics — message volume, initiation patterns, silence gaps, tone samples, and recent exchanges. Use when asked to analyze messages, read message history, examine conversation patterns, or assess a relationship based on text history. Works with macOS (iMessage + Signal), Linux/Windows (Signal only)."
+description_ar: "تحليل سجل محادثات iMessage (macOS) وSignal للكشف عن ديناميكيات العلاقة — حجم الرسائل وأنماط البدء وفجوات الصمت وعينات النبرة والتواصل الأخير. يُستخدم عند طلب تحليل الرسائل أو قراءة سجل الرسائل أو فحص أنماط المحادثة أو تقييم العلاقة بناءً على السجل النصي. يعمل مع macOS (iMessage + Signal) و Linux/Windows (Signal فقط)."
+description_ms: "Analisis sejarah mesej iMessage (macOS) dan Signal (Sembang) untuk mendedahkan dinamik hubungan — jumlah mesej, corak permulaan, jurang senyap, sampel nada dan komunikasi terkini. Gunakan apabila diminta menganalisis mesej, membaca sejarah mesej, menyemak corak Sembang atau menilai hubungan berdasarkan sejarah teks. Sesuai untuk macOS (iMessage + Signal), Linux/Windows (Signal sahaja)."
+description_vi: "Phân tích lịch sử iMessage (macOS) và Signal Trò chuyện để làm rõ động lực quan hệ — khối lượng tin nhắn, mẫu khởi tạo, khoảng lặng, mẫu giọng điệu và các trao đổi gần đây. Sử dụng khi được yêu cầu phân tích tin nhắn, đọc lịch sử tin nhắn, kiểm tra mẫu Trò chuyện hoặc đánh giá mối quan hệ dựa trên lịch sử văn bản. Áp dụng cho macOS (iMessage + Signal), Linux/Windows (chỉ Signal)."
 
 ---
 

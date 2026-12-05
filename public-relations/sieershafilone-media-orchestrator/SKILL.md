@@ -1,6 +1,10 @@
 ---
 name: media-orchestrator
 description: 解析、下载媒体（音频/视频）并将其传送到聊天平台的统一技能。集成 yt-dlp 以实现分辨率并处理 Spotify 元数据同步。
+description_en: "Unified Skill that parses, downloads and delivers media (audio/video) to chat platforms. Integrate yt-dlp to implement resolution and handle Spotify metadata synchronization."
+description_ar: "مهارة الموحد الذي يقوم بتوزيع وتنزيل وتسليم الوسائط (الصوت/الفيديو) لمنصات الدردشة. قم بدمج yt-dlp لتنفيذ الحل والتعامل مع مزامنة البيانات الوصفية لـ Spotify."
+description_ms: "Kemahiran bersepadu untuk menghuraikan, memuat turun media (audio/video) dan menghantarnya ke platform sembang. Integrasi yt-dlp untuk peleraian dan pengendalian penyegerakan metadata Spotify."
+description_vi: "Kỹ năng thống nhất để phân tích, tải xuống phương tiện (âm thanh/video) và truyền đến nền tảng trò chuyện. Tích hợp yt-dlp để xử lý độ phân giải và đồng bộ siêu dữ liệu Spotify."
 
 ---
 

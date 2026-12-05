@@ -1,6 +1,10 @@
 ---
 name: mac-use
 description: 直观地控制 macOS GUI 应用程序 — 截取屏幕截图、单击、滚动、键入。当用户请求与任何 Mac 桌面应用程序的图形界面交互时使用。
+description_en: "Intuitively control macOS GUI applications—take screenshots, click, scroll, type. Used when the user requests interaction with the graphical interface of any Mac desktop application."
+description_ar: "تحكم بشكل حدسي في تطبيقات واجهة المستخدم الرسومية macOS - التقط لقطات شاشة، وانقر، وقم بالتمرير، والكتابة. يتم استخدامه عندما يطلب المستخدم التفاعل مع الواجهة الرسومية لأي تطبيق لسطح مكتب Mac."
+description_ms: "Kawal aplikasi GUI macOS secara visual — tangkap skrin, klik, tatal, taip. Gunakan apabila pengguna meminta interaksi dengan antara muka grafik mana-mana aplikasi desktop Mac."
+description_vi: "Điều khiển trực quan các ứng dụng GUI macOS — chụp màn hình, nhấp, cuộn, gõ phím. Dùng khi người dùng yêu cầu tương tác với giao diện đồ họa của bất kỳ ứng dụng máy tính Mac nào."
 metadata: {"openclaw":{"emoji":"🖥️","requires":{"bins":["python3"]},"os":["darwin"],"install":[{"id":"python-brew","kind":"brew","formula":"python","bins":["python3"],"label":"Install Python 3 (brew)"}]}}
 ---
 

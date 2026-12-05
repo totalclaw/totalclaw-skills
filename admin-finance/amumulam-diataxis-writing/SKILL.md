@@ -1,6 +1,10 @@
 ---
 name: diataxis-writing
 description: Diataxis 文档框架实践指南。提供四种文档类型（教程/操作方法/参考/解释）的诊断、分类、模板和质量评估。
+description_en: "A practical guide to the Diataxis document framework. Provides diagnostics, classification, templates, and quality assessment for four document types (tutorial/how-to/reference/explanation)."
+description_ar: "دليل عملي لإطار وثيقة Diataxis. يوفر التشخيص والتصنيف والقوالب وتقييم الجودة لأربعة أنواع من المستندات (البرنامج التعليمي/الكيفية/المرجع/الشرح)."
+description_ms: "Panduan amalan rangka kerja dokumentasi Diataxis. Menyediakan diagnosis, klasifikasi, templat dan penilaian kualiti untuk empat jenis dokumentasi (tutorial/cara kerja/rujukan/penjelasan)."
+description_vi: "Hướng dẫn thực hành khung tài liệu Diataxis. Cung cấp chẩn đoán, phân loại, mẫu và đánh giá chất lượng cho bốn loại tài liệu (hướng dẫn/thao tác/tham chiếu/giải thích)."
 
 ---
 

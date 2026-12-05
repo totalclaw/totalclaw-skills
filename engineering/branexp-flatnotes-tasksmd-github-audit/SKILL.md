@@ -1,6 +1,10 @@
 ---
 name: flatnotes-tasksmd-github-audit
 description: 彻底审核 Tasks.md + Flatnotes 的偏差和准确性；使用 GitHub (gh CLI) 作为事实来源来检测过时的笔记/卡片和丢失的链接。生成报告和可选的修复计划。
+description_en: "Thoroughly audit Tasks.md + Flatnotes for bias and accuracy; use GitHub (gh CLI) as source of truth to detect outdated notes/cards and missing links. Generate reports and optional remediation plans."
+description_ar: "قم بمراجعة Tasks.md + الحواشي التفصيلية للتأكد من التحيز والدقة؛ استخدم GitHub (gh CLI) كمصدر للحقيقة لاكتشاف الملاحظات/البطاقات القديمة والروابط المفقودة. إنشاء التقارير وخطط العلاج الاختيارية."
+description_ms: "Semak sepenuhnya sisihan dan ketepatan Tasks.md + Flatnotes; gunakan GitHub (gh CLI) sebagai sumber fakta untuk mengesan nota/kad lapuk dan pautan hilang. Jana laporan dan pelan pembaikan pilihan."
+description_vi: "Rà soát toàn diện độ lệch và độ chính xác của Tasks.md + Flatnotes; dùng GitHub (gh CLI) làm nguồn sự thật để phát hiện ghi chú/thẻ lỗi thời và liên kết bị mất. Tạo báo cáo và kế hoạch sửa chữa tùy chọn."
 
 ---
 

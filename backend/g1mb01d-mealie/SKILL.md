@@ -1,6 +1,10 @@
 ---
 name: mealie
 description: 通过其 REST API 与自托管 Mealie 实例（食谱管理器和膳食计划器）进行交互。用于添加、更新、检索食谱、膳食计划和生成购物清单。当用户提及他们的 Mealie URL、想要导入食谱、创建膳食计划或获取购物清单时触发。
+description_en: "Interact with the self-hosted Mealie instances (recipe manager and meal planner) via its REST API. Used to add, update, retrieve recipes, meal plans and generate shopping lists. Triggered when a user mentions their Mealie URL, wants to import a recipe, create a meal plan, or get a shopping list."
+description_ar: "تفاعل مع مثيلات Mealie المستضافة ذاتيًا (مدير الوصفات ومخطط الوجبات) عبر REST API. يستخدم لإضافة وتحديث واسترجاع الوصفات وخطط الوجبات وإنشاء قوائم التسوق. يتم تشغيله عندما يذكر المستخدم Mealie URL، أو يريد استيراد وصفة، أو إنشاء خطة وجبات، أو الحصول على قائمة تسوق."
+description_ms: "Berinteraksi dengan instans Mealie yang dihoskan sendiri (pengurus resipi dan perancang hidangan) melalui REST APInya. Digunakan untuk menambah, mengemas kini, mendapatkan resipi, pelan hidangan dan menjana senarai beli-belah. Dicetuskan apabila pengguna menyebut URL Mealie mereka, ingin mengimport resipi, mencipta pelan hidangan atau mendapatkan senarai beli-belah."
+description_vi: "Tương tác với phiên bản Mealie tự lưu trữ (trình quản lý công thức và lập kế hoạch bữa ăn) thông qua REST API của nó. Dùng để thêm, cập nhật, truy xuất công thức, kế hoạch bữa ăn và tạo danh sách mua sắm. Kích hoạt khi người dùng nhắc đến URL Mealie của họ, muốn nhập công thức, tạo kế hoạch bữa ăn hoặc lấy danh sách mua sắm."
 
 ---
 

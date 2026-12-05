@@ -1,6 +1,10 @@
 ---
 name: threshold-keel
 description: 自主代理的安全护栏。拦截破坏性行为，在不可逆转的操作之前需要结构化批准，并具有 CLI 支持的加密审计跟踪和策略执行。你的龙虾有爪子。龙骨就是橡皮筋。
+description_en: "Safety guardrails for autonomous agents. Blocks destructive behavior, requiring structured approvals before irreversible actions, with encrypted audit trails and policy enforcement supported by CLI. Your lobster has claws. The keel is the rubber band."
+description_ar: "حواجز السلامة للوكلاء المستقلين. يحظر السلوك المدمر، الذي يتطلب موافقات منظمة قبل اتخاذ إجراءات لا رجعة فيها، من خلال مسارات التدقيق المشفرة وتنفيذ السياسة المدعومة بواسطة CLI. جراد البحر الخاص بك لديه مخالب. العارضة هي الشريط المطاطي."
+description_ms: "Pagar keselamatan untuk ejen autonomi. Menyekat tindakan merosakkan, memerlukan kelulusan berstruktur sebelum operasi tidak boleh balik, dengan jejak audit kriptografi dan penguatkuasaan dasar yang disokong CLI. Lobster anda mempunyai cakar. Lunas ialah gelang getah."
+description_vi: "Rào chắn an toàn cho đại lý tự chủ. Chặn hành vi phá hoại, yêu cầu phê duyệt có cấu trúc trước thao tác không thể đảo ngược, với dấu vết kiểm toán mã hóa và thực thi chính sách được hỗ trợ bởi CLI. Tôm hùm của bạn có càng. Sống lưng là dây cao su."
 version: 0.2.5
 author: threshold-signalworks
 homepage: https://thresholdsignalworks.com/keel

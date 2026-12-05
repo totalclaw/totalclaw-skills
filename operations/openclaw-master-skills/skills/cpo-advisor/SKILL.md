@@ -1,6 +1,10 @@
 ---
 name: "cpo-advisor"
 description: "Product leadership for scaling companies. Product vision, portfolio strategy, product-market fit, and product org design. Use when setting product vision, managing a product portfolio, measuring PMF, designing product teams, prioritizing at the portfolio level, reporting to the board on product, or when user mentions CPO, product strategy, product-market fit, product organization, portfolio prioritization, or roadmap strategy."
+description_zh: "面向扩张型公司的产品领导力。产品愿景、产品组合策略、产品市场契合度和产品组织设计。适用于设定产品愿景、管理产品组合、衡量 PMF、设计产品团队、在产品组合层面排定优先级、向董事会汇报产品，或用户提到 CPO、产品策略、产品市场契合度、产品组织、组合优先级或路线图策略时。"
+description_ar: "قيادة المنتج للشركات الآخذة في التوسع. رؤية المنتج، واستراتيجية المحفظة، وملاءمة المنتج للسوق، وتصميم تنظيم المنتج. يُستخدم عند وضع رؤية المنتج، أو إدارة محفظة المنتجات، أو قياس PMF، أو تصميم فرق المنتج، أو تحديد الأولويات على مستوى المحفظة، أو تقديم تقارير إلى مجلس الإدارة عن المنتج، أو عندما يذكر المستخدم CPO أو استراتيجية المنتج أو ملاءمة المنتج للسوق أو تنظيم المنتج أو أولويات المحفظة أو استراتيجية خارطة الطريق."
+description_ms: "Kepimpinan produk untuk syarikat yang berkembang pesat. Visi produk, strategi portfolio, kesesuaian produk-pasaran dan reka bentuk organisasi produk. Gunakan semasa menetapkan visi produk, mengurus portfolio produk, mengukur PMF, mereka bentuk pasukan produk, mengutamakan pada peringkat portfolio, melaporkan kepada lembaga tentang produk atau apabila pengguna menyebut CPO, strategi produk, kesesuaian produk-pasaran, organisasi produk, keutamaan portfolio atau strategi peta jalan."
+description_vi: "Lãnh đạo sản phẩm cho các công ty đang mở rộng quy mô. Tầm nhìn sản phẩm, chiến lược danh mục, phù hợp sản phẩm-thị trường và thiết kế tổ chức sản phẩm. Dùng khi thiết lập tầm nhìn sản phẩm, quản lý danh mục sản phẩm, đo lường PMF, thiết kế đội ngũ sản phẩm, ưu tiên ở cấp danh mục, báo cáo hội đồng quản trị về sản phẩm, hoặc khi người dùng nhắc đến CPO, chiến lược sản phẩm, phù hợp sản phẩm-thị trường, tổ chức sản phẩm, ưu tiên danh mục hoặc chiến lược lộ trình."
 license: MIT
 metadata:
   version: 1.0.0

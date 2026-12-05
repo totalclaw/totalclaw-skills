@@ -1,6 +1,10 @@
 ---
 name: wahoo-cloud
 description: Wahoo Fitness Cloud API — fetch workouts, download FIT files, parse power/HR/cadence/GPS into local SQLite for analysis
+description_zh: "Wahoo Fitness Cloud API — 获取锻炼数据、下载 FIT 文件，将功率/心率/踏频/GPS 解析到本地 SQLite 以供分析"
+description_ar: "واجهة Wahoo Fitness Cloud API — اجلب التمارين ونزّل ملفات FIT وحلّل القدرة ومعدل النبض والإيقاع وGPS إلى SQLite محلي للتحليل"
+description_ms: "API Wahoo Fitness Cloud — ambil senaman, muat turun fail FIT, huraikan kuasa/HR/kadens/GPS ke SQLite tempatan untuk analisis"
+description_vi: "API Wahoo Fitness Cloud - lấy bài tập, tải tệp FIT, phân tích công suất/nhịp tim/nhịp guồng/GPS vào SQLite cục bộ để phân tích"
 homepage: https://cloud-api.wahooligan.com/
 metadata: {"clawdbot":{"emoji":"🚴","requires":{"bins":["python3"],"env":["WAHOO_CLIENT_ID","WAHOO_CLIENT_SECRET"]},"primaryEnv":"WAHOO_CLIENT_ID"}}
 ---

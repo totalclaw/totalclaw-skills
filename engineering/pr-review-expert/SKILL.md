@@ -1,6 +1,10 @@
 ---
 name: "pr-review-expert"
 description: 公关审核专家
+description_en: "Public relations review expert"
+description_ar: "خبير مراجعة العلاقات العامة"
+description_ms: "Pakar semakan PR"
+description_vi: "Chuyên gia rà soát PR"
 
 ---
 

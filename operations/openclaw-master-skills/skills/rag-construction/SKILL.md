@@ -1,6 +1,10 @@
 ---
 name: "rag-construction"
 description: "Build RAG systems for construction knowledge bases. Create searchable AI-powered construction document systems"
+description_zh: "为建筑知识库构建 RAG 系统。创建可搜索的 AI 驱动建筑文档系统"
+description_ar: "بناء أنظمة RAG لقواعد المعرفة في مجال البناء. إنشاء أنظمة مستندات بناء مدعومة بالذكاء الاصطناعي وقابلة للبحث"
+description_ms: "Bina sistem RAG untuk pangkalan pengetahuan pembinaan. Cipta sistem dokumen pembinaan berkuasa AI yang boleh dicari"
+description_vi: "Xây dựng hệ thống RAG cho cơ sở tri thức xây dựng. Tạo hệ thống tài liệu xây dựng có thể tìm kiếm được hỗ trợ bởi AI"
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw": {"emoji": "🐼", "os": ["darwin", "linux", "win32"], "homepage": "https://datadrivenconstruction.io", "requires": {"bins": ["python3"]}}}
 ---

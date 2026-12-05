@@ -8,6 +8,14 @@ description: |
   夸大的象征意义、宣传语言、肤浅的分析、含糊不清
   归因、em dash 过度使用、三法则、AI 词汇、负面
   排比和过多的连词。
+description_en: >-
+  Remove AI-generated writing traces from text. Use when editing or reviewing text to make it sound more natural and human. Based on Wikipedia's comprehensive "Signs of AI writing" guide. Detects and fixes patterns including: inflated symbolism, promotional language, superficial analysis, vague attribution, em dash overuse, rule of three, AI vocabulary, negative parallelisms, and excessive conjunctions.
+description_ar: >-
+  إزالة آثار النص المولّد بالذكاء الاصطناعي من النص. يُستخدم عند تحرير أو مراجعة النص لجعله يبدو أكثر طبيعية وإنسانية. بناءً على دليل ويكيبيديا الشامل "علامات الكتابة بالذكاء الاصطناعي". اكتشاف وإصلاح الأنماط تشمل: الرمزية المبالغ فيها، اللغة الدعائية، التحليل السطحي، الإسناد الغامض، الإفراط في استخدام الشرطة الطويلة، قاعدة الثلاثة، مفردات الذكاء الاصطناعي، التوازي السلبي وأدوات الربط المفرطة.
+description_ms: >-
+  Buang kesan tulisan yang dijana AI daripada teks. Gunakan teks semasa menyunting atau menyemak supaya kedengaran lebih semula jadi dan manusiawi. Berdasarkan panduan menyeluruh Wikipedia "Tanda-tanda penulisan AI". Kesan dan betulkan corak termasuk: simbolisme berlebihan, bahasa propaganda, analisis cetek, atribusi kabur, penggunaan berlebihan em dash, peraturan tiga, kosa kata AI, paralelisme negatif dan kata hubung berlebihan.
+description_vi: >-
+  Loại bỏ dấu vết văn bản do AI tạo ra khỏi văn bản. Dùng khi chỉnh sửa hoặc duyệt văn bản để nghe tự nhiên và giống người hơn. Dựa trên hướng dẫn toàn diện "Dấu hiệu của văn bản AI" của Wikipedia. Phát hiện và sửa các mẫu gồm: biểu tượng phóng đại, ngôn ngữ tuyên truyền, phân tích hời hợt, quy kết mơ hồ, lạm dụng dấu gạch ngang dài, quy tắc ba, từ vựng AI, song hành phủ định và quá nhiều liên từ.
 allowed-tools:
   - Read
   - Write

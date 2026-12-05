@@ -1,6 +1,10 @@
 ---
 name: product-discovery
 description: 在投入交付资源之前验证产品机会、映射假设、规划发现冲刺或测试问题解决方案的适用性时使用。
+description_en: "Use when validating a product opportunity, mapping assumptions, planning a discovery sprint, or testing the applicability of problem solving Solution before committing resources to delivery."
+description_ar: "يُستخدم عند التحقق من صحة فرصة المنتج، أو تعيين الافتراضات، أو التخطيط لسباق الاكتشاف، أو اختبار مدى ملاءمة الحل للمشكلة قبل تخصيص الموارد للتسليم."
+description_ms: "Gunakan apabila mengesahkan peluang produk, memetakan andaian, merancang sprint penemuan atau menguji kesesuaian Penyelesaian penyelesaian masalah sebelum melabur sumber penghantaran."
+description_vi: "Dùng khi xác minh cơ hội sản phẩm, lập bản đồ giả định, lập kế hoạch sprint khám phá hoặc kiểm tra tính phù hợp của Giải pháp giải quyết vấn đề trước khi đầu tư nguồn lực giao hàng."
 
 ---
 

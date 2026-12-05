@@ -1,6 +1,10 @@
 ---
 name: "mdr-745-specialist"
 description: EU MDR 2017/745 compliance specialist for medical device classification, technical documentation, clinical evidence, and post-market surveillance. Covers Annex VIII classification rules, Annex II/III technical files, Annex XIV clinical evaluation, and EUDAMED integration.
+description_zh: "EU MDR 2017/745 合规专家，负责医疗器械分类、技术文档、临床证据和上市后监督。涵盖附录 VIII 分类规则、附录 II/III 技术文件、附录 XIV 临床评估和 EUDAMED 集成。"
+description_ar: "متخصص امتثال EU MDR 2017/745 لتصنيف الأجهزة الطبية والتوثيق الفني والأدلة السريرية والمراقبة بعد التسويق. يغطي قواعد التصنيف في الملحق VIII وملفات الملحق II/III الفنية والتقييم السريري في الملحق XIV والتكامل مع EUDAMED."
+description_ms: "Pakar pematuhan EU MDR 2017/745 untuk klasifikasi peranti perubatan, dokumentasi teknikal, bukti klinikal dan pemantauan pasca pasaran. Merangkumi peraturan klasifikasi Lampiran VIII, fail teknikal Lampiran II/III, penilaian klinikal Lampiran XIV dan integrasi EUDAMED."
+description_vi: "Chuyên gia tuân thủ EU MDR 2017/745 về phân loại thiết bị y tế, tài liệu kỹ thuật, bằng chứng lâm sàng và giám sát sau khi lưu hành. Bao gồm quy tắc phân loại Phụ lục VIII, hồ sơ kỹ thuật Phụ lục II/III, đánh giá lâm sàng Phụ lục XIV và tích hợp EUDAMED."
 triggers:
   - MDR compliance
   - EU MDR

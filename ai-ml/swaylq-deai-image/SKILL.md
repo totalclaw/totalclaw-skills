@@ -1,6 +1,10 @@
 ---
 name: deai-image
 description: 从 AI 生成的图像中检测并删除 AI 指纹。剥离元数据、添加胶片颗粒、重新压缩并绕过 AI 图像检测器。适用于 Midjourney、DALL-E、稳定扩散、通量输出。
+description_en: "Detect and remove AI fingerprints from AI-generated images. Strip metadata, add film grain, recompress and bypass AI image detectors. Available for Midjourney, DALL-E, Stable Diffusion, Flux Output."
+description_ar: "اكتشف بصمات الذكاء الاصطناعي وقم بإزالتها من الصور التي تم إنشاؤها بواسطة الذكاء الاصطناعي. قم بإزالة البيانات الوصفية، وأضف حبيبات الفيلم، وأعد ضغط وتجاوز أجهزة كشف الصور المدعومة بالذكاء الاصطناعي. متاح للرحلة المتوسطة، DALL-E، الانتشار المستقر، إخراج التدفق."
+description_ms: "Kesan dan hapuskan cap jari AI daripada imej janaan AI. Buang metadata, tambah butiran filem, mampat semula dan elakkan pengesan imej AI. Sesuai untuk output Midjourney, DALL-E, Stable Diffusion dan Flux."
+description_vi: "Phát hiện và xóa dấu vân tay AI khỏi hình ảnh do AI tạo. Loại bỏ siêu dữ liệu, thêm nhiễu phim, nén lại và vượt qua bộ phát hiện ảnh AI. Phù hợp với đầu ra của Midjourney, DALL-E, Stable Diffusion, Flux."
 allowed-tools:
   - Read
   - Write

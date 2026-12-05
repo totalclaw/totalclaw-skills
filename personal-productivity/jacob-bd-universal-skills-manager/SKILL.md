@@ -2,6 +2,10 @@
 name: universal-skills-manager
 description: |
   AI技能的总协调员。从多个来源（SkillsMP.com、SkillHub 和 ClawHub）发现技能，管理 Claude Code、Gemini CLI、Google Anti-Gravity、OpenCode 和其他 AI 工具的安装和同步。处理用户级（全局）和项目级（本地）范围。
+description_en: "The chief coordinator for AI skills. Discovers skills from multiple sources (SkillsMP.com, SkillHub, and ClawHub), manages installation and synchronization for Claude Code, Gemini CLI, Google Anti-Gravity, OpenCode, and other AI tools. Handles both user-level (global) and project-level (local) scopes."
+description_ar: "المنسق العام لمهارات الذكاء الاصطناعي. يكتشف المهارات من مصادر متعددة (SkillsMP.com وSkillHub وClawHub) ويدير تثبيت ومزامنة Claude Code و Gemini CLI وGoogle Anti-Gravity وOpenCode وأدوات الذكاء الاصطناعي الأخرى. يتعامل مع النطاق على مستوى المستخدم (عام) وعلى مستوى المشروع (محلي)."
+description_ms: "Penyelaras utama Kemahiran AI. Temui Kemahiran daripada pelbagai sumber (SkillsMP.com, SkillHub dan ClawHub), urus pemasangan dan penyegerakan Claude Code, Gemini CLI, Google Anti-Gravity, OpenCode dan alat AI lain. Kendalikan skop peringkat pengguna (global) dan peringkat projek (tempatan)."
+description_vi: "Điều phối viên chính của Kỹ năng AI. Khám phá Kỹ năng từ nhiều nguồn (SkillsMP.com, SkillHub và ClawHub), quản lý cài đặt và đồng bộ hóa Claude Code, Gemini CLI, Google Anti-Gravity, OpenCode và các công cụ AI khác. Xử lý phạm vi cấp người dùng (toàn cầu) và cấp dự án (cục bộ)."
 compatibility: "Requires python3, curl, and network access to skillsmp.com, skills.palebluedot.live, clawhub.ai, and github.com"
 metadata:
   homepage: https://github.com/jacob-bd/universal-skills-manager

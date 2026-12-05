@@ -2,6 +2,10 @@
 name: "ms365-tenant-manager"
 description: |
   全局管理员的 Microsoft 365 租户管理。自动化 M365 租户设置、Office 365 管理任务、Azure AD 用户管理、Exchange Online 配置、团队管理和安全策略。生成用于批量操作、条件访问策略、许可证管理和合规性报告的 PowerShell 脚本。用于 M365 租户经理、Office 365 管理员、Azure AD 用户、全局管理员、租户配置或 Microsoft 365 自动化。
+description_en: "Microsoft 365 tenant management for global administrators. Automate M365 tenant setup, Office 365 admin tasks, Azure AD user management, Exchange Online configuration, Teams management, and security policies. Generate PowerShell scripts for bulk operations, conditional access policies, license management, and compliance reporting. Use for M365 tenant manager, Office 365 admin, Azure AD users, global administrator, tenant configuration, or Microsoft 365 automation."
+description_ar: "إدارة مستأجري Microsoft 365 لمسؤولي النظام العام. أتمت إعداد مستأجري M365، ومهام إدارة Office 365، وإدارة مستخدمي Azure AD، وتكوين Exchange Online، وإدارة Teams، وسياسات الأمان. أنشئ نصوص PowerShell للعمليات المجمعة، وسياسات الوصول الشرطي، وإدارة التراخيص، وتقارير الامتثال. استخدمها لمديري مستأجري M365، أو مسؤولي Office 365، أو مستخدمي Azure AD، أو المسؤول العام، أو تكوين المستأجر، أو أتمتة Microsoft 365."
+description_ms: "Pengurusan penyewa Microsoft 365 untuk pentadbir global. Automasi penyewa M365 Tetapan, tugas pentadbiran Office 365, pengurusan pengguna Azure AD, konfigurasi Exchange Online, pengurusan pasukan dan dasar keselamatan. Hasilkan skrip PowerShell untuk operasi pukal, dasar akses bersyarat, pengurusan lesen dan laporan pematuhan. Untuk pengurus penyewa M365, pentadbir Office 365, pengguna Azure AD, pentadbir global, konfigurasi penyewa atau automasi Microsoft 365."
+description_vi: "Quản lý tenant Microsoft 365 của quản trị viên toàn cục. Tự động hóa tenant M365 Cài đặt, tác vụ quản trị Office 365, quản lý người dùng Azure AD, cấu hình Exchange Online, quản lý nhóm và chính sách bảo mật. Tạo script PowerShell cho thao tác hàng loạt, chính sách truy cập có điều kiện, quản lý giấy phép và báo cáo tuân thủ. Dùng cho quản lý tenant M365, quản trị viên Office 365, người dùng Azure AD, quản trị viên toàn cục, cấu hình tenant hoặc tự động hóa Microsoft 365."
 
 ---
 

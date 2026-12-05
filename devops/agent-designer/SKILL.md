@@ -1,6 +1,10 @@
 ---
 name: "agent-designer"
 description: Agent Designer - 多Agent系统架构
+description_en: "Agent Designer - Multi-Agent system architecture"
+description_ar: "مصمم الوكيل - بنية نظام متعدد الوكلاء"
+description_ms: "Pereka Ejen - Seni Bina Sistem Multi-Ejen"
+description_vi: "Agent Designer - Kiến trúc hệ thống đa Agent"
 
 ---
 

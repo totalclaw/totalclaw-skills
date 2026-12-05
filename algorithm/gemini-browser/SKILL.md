@@ -4,6 +4,10 @@ description: |
   使用 OpenClaw 的浏览器中继通过浏览器自动化查询 Google Gemini。
   当您需要向 Gemini 提出问题并获得 AI 答复时使用。
   需要配置了浏览器中继 Chrome 扩展的 OpenClaw。
+description_en: "Query Google Gemini via browser automation using OpenClaw's browser relay. Use when you need to ask Gemini a question and get an AI answer. Requires OpenClaw with the browser relay Chrome extension configured."
+description_ar: "استعلم عن Google Gemini عبر أتمتة المتصفح باستخدام مرحّل المتصفح في OpenClaw. يُستخدم عندما تحتاج إلى طرح سؤال على Gemini والحصول على رد بالذكاء الاصطناعي. يتطلب OpenClaw مع إضافة Chrome لمرحّل المتصفح."
+description_ms: "Gunakan geganti pelayar dalam OpenClaw untuk menanyakan Google Gemini melalui automasi pelayar. Gunakan apabila anda perlu bertanya soalan kepada Gemini dan mendapatkan jawapan AI. Memerlukan OpenClaw dengan sambungan Chrome geganti pelayar dikonfigurasikan."
+description_vi: "Sử dụng chuyển tiếp trình duyệt trong OpenClaw để truy vấn Google Gemini qua tự động hóa trình duyệt. Dùng khi bạn cần đặt câu hỏi cho Gemini và nhận câu trả lời AI. Yêu cầu OpenClaw đã cấu hình tiện ích mở rộng Chrome chuyển tiếp trình duyệt."
 
 ---
 

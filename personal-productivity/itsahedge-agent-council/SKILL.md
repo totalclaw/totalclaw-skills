@@ -1,6 +1,10 @@
 ---
 name: agent-council
 description: 用于创建自主 AI 代理和管理 OpenClaw 的 Discord 通道的完整工具包。在设置多代理系统、创建新代理或管理 Discord 渠道组织时使用。
+description_en: "A complete toolkit for creating autonomous AI agents and managing the Discord channel of OpenClaw. Used when Settings multi-agent systems, creating new agents, or managing Discord channel organizations."
+description_ar: "مجموعة أدوات كاملة لإنشاء وكلاء الذكاء الاصطناعي المستقلين وإدارة قناة Discord الخاصة بـ OpenClaw. يُستخدم عند أنظمة الإعدادات متعددة الوكلاء، أو إنشاء وكلاء جدد، أو إدارة مؤسسات قنوات Discord."
+description_ms: "Kit alat lengkap untuk mencipta ejen AI autonomi dan mengurus saluran Discord OpenClaw. Gunakan semasa Tetapan sistem berbilang ejen, mencipta ejen baharu atau mengurus organisasi saluran Discord."
+description_vi: "Bộ công cụ đầy đủ để tạo tác nhân AI tự chủ và quản lý các kênh Discord của OpenClaw. Sử dụng khi Cài đặt hệ thống đa tác nhân, tạo tác nhân mới hoặc quản lý tổ chức kênh Discord."
 
 ---
 

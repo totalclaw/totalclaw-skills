@@ -1,6 +1,10 @@
 ---
 name: "pr-review-expert"
 description: "PR Review Expert"
+description_zh: "PR 审查专家"
+description_ar: "خبير مراجعة طلبات السحب"
+description_ms: "Pakar Semakan PR"
+description_vi: "Chuyên gia đánh giá PR"
 ---
 
 # PR Review Expert

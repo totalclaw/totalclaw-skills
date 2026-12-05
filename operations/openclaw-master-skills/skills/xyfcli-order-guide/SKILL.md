@@ -1,6 +1,10 @@
 ---
 name: xyfcli-order-guide
 description: 肥料订单下单与客户/供应商管理技能。使用 xyfcli CLI 执行：(1) 下单/订货/采购肥料；(2) 查询产品信息/价格/库存；(3) 查询客户/供应商/经销商信息；(4) 解析订货单图片。触发词：下单、订货、买肥料、查产品、查客户、供应商信息、产品列表、客户编码。
+description_en: "Fertilizer order placement and customer/supplier management skill. Use xyfcli CLI to execute: (1) place an order/order/purchase fertilizer; (2) query product information/price/stock; (3) query customer/supplier/dealer information; (4) parse order order images. Trigger words: place an order, place an order, buy fertilizer, check products, check customers, supplier information, product list, customer code."
+description_ar: "مهارة طلب الأسمدة وإدارة العملاء/الموردين. استخدم xyfcli CLI لتنفيذ: (1) تقديم طلب/طلب توريد/شراء سماد؛ (2) الاستعلام عن معلومات المنتج/السعر/المخزون؛ (3) الاستعلام عن معلومات العميل/المورد/التاجر؛ (4) تحليل صور نماذج الطلب. الكلمات المحفزة: تقديم طلب، طلب توريد، شراء الأسمدة، التحقق من المنتجات، التحقق من العملاء، معلومات المورد، قائمة المنتجات، رمز العميل."
+description_ms: "Pesanan baja dan pengurusan pelanggan/pembekal Kemahiran. Gunakan xyfcli CLI untuk melaksanakan: (1) membuat pesanan/pesanan/pembelian baja; (2) menyemak maklumat produk/harga/stok; (3) menyemak maklumat pelanggan/pembekal/pengedar; (4) menghuraikan imej pesanan. Kata kunci pencetus: buat pesanan, pesan, beli baja, semak produk, semak pelanggan, maklumat pembekal, senarai produk, kod pelanggan."
+description_vi: "Đặt hàng phân bón và quản lý khách hàng/nhà cung cấp Kỹ năng. Dùng xyfcli CLI để thực hiện: (1) đặt hàng/đặt mua/thu mua phân bón; (2) tra cứu thông tin sản phẩm/giá/tồn kho; (3) tra cứu thông tin khách hàng/nhà cung cấp/đại lý; (4) phân tích ảnh đơn đặt hàng. Từ kích hoạt: đặt hàng, đặt mua, mua phân bón, tra sản phẩm, tra khách hàng, thông tin nhà cung cấp, danh sách sản phẩm, mã khách hàng."
 metadata:
   {
     "openclaw":

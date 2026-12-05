@@ -1,6 +1,10 @@
 ---
 name: "agent-protocol"
 description: "Inter-agent communication protocol for C-suite agent teams. Defines invocation syntax, loop prevention, isolation rules, and response formats. Use when C-suite agents need to query each other, coordinate cross-functional analysis, or run board meetings with multiple agent roles."
+description_zh: "面向高管智能体团队的智能体间通信协议。定义调用语法、循环预防、隔离规则和响应格式。适用于高管智能体需要相互查询、协调跨职能分析，或运行包含多个智能体角色的董事会会议时。"
+description_ar: "بروتوكول تواصل بين الوكلاء لفرق وكلاء الإدارة التنفيذية. يحدد صيغة الاستدعاء، ومنع الحلقات، وقواعد العزل، وصيغ الاستجابة. يُستخدم عندما يحتاج وكلاء الإدارة التنفيذية إلى الاستعلام من بعضهم البعض، أو تنسيق التحليل متعدد الوظائف، أو إدارة اجتماعات مجلس الإدارة بأدوار وكلاء متعددة."
+description_ms: "Protokol komunikasi antara agen untuk pasukan agen peringkat C. Mentakrifkan sintaks pemanggilan, pencegahan gelung, peraturan pengasingan dan format respons. Gunakan apabila agen peringkat C perlu membuat pertanyaan sesama sendiri, menyelaraskan analisis merentas fungsi atau menjalankan mesyuarat lembaga dengan pelbagai peranan agen."
+description_vi: "Giao thức giao tiếp giữa các tác nhân cho đội ngũ tác nhân cấp C. Định nghĩa cú pháp gọi, ngăn vòng lặp, quy tắc cách ly và định dạng phản hồi. Dùng khi các tác nhân cấp C cần truy vấn lẫn nhau, phối hợp phân tích chức năng chéo hoặc tổ chức họp hội đồng với nhiều vai trò tác nhân."
 license: MIT
 metadata:
   version: 1.0.0

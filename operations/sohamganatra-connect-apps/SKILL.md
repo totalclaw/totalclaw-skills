@@ -1,6 +1,10 @@
 ---
 name: connect-apps
 description: 将 Claude 连接到 Gmail、Slack、GitHub 等外部应用程序。当用户想要发送电子邮件、创建问题、发布消息或在外部服务中执行操作时，请使用此技能。
+description_en: "Connect Claude to external applications such as Gmail, Slack, GitHub, etc. Use this Skill when the user wants to send an email, create a question, post a message, or perform an action in an external service."
+description_ar: "قم بتوصيل Claude بالتطبيقات الخارجية مثل Gmail، Slack، GitHub، وما إلى ذلك. استخدم مهارة عندما يريد المستخدم إرسال بريد إلكتروني، أو إنشاء سؤال، أو نشر رسالة، أو تنفيذ إجراء في خدمة خارجية."
+description_ms: "Sambungkan Claude ke aplikasi luaran seperti Gmail, Slack, GitHub. Gunakan Kemahiran ini apabila pengguna ingin menghantar e-mel, mencipta isu, menyiarkan mesej atau melakukan tindakan dalam perkhidmatan luaran."
+description_vi: "Kết nối Claude với các ứng dụng bên ngoài như Gmail, Slack, GitHub. Dùng Kỹ năng này khi người dùng muốn gửi email, tạo vấn đề, đăng tin nhắn hoặc thực hiện hành động trong dịch vụ bên ngoài."
 
 ---
 

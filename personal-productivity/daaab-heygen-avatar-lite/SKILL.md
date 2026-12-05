@@ -1,6 +1,10 @@
 ---
 name: heygen-avatar-lite
 description: 使用 HeyGen API 创建 AI 数字人类视频。免费入门指南。
+description_en: "Create AI digital human videos using HeyGen API. Free Getting Started Guide."
+description_ar: "أنشئ مقاطع فيديو بشرية رقمية مدعمة بالذكاء الاصطناعي باستخدام HeyGen API. دليل البدء المجاني."
+description_ms: "Cipta video manusia digital AI dengan HeyGen API. Panduan permulaan percuma."
+description_vi: "Tạo video người ảo AI với HeyGen API. Hướng dẫn miễn phí cho người mới."
 version: 1.0.0
 author: LittleLobster
 license: MIT

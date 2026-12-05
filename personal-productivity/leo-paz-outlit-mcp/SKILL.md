@@ -1,6 +1,10 @@
 ---
 name: outlit-mcp
 description: "通过 MCP 工具 (outlit_*) 查询 Outlit 客户数据时使用。触发客户分析、收入指标、活动时间表、同期群分析、流失风险评估、针对分析数据的 SQL 查询或任何 Outlit 数据探索任务。"
+description_en: "Used when querying Outlit customer data via the MCP tools (outlit_*). Trigger customer analytics, revenue metrics, campaign timelines, cohort analytics, churn risk assessments, SQL queries against analytics data, or any Outlit data exploration task."
+description_ar: "يُستخدم عند الاستعلام عن بيانات عميل Outlit عبر أدوات MCP (outlit_*). قم بتشغيل تحليلات العملاء، ومقاييس الإيرادات، والجداول الزمنية للحملة، وتحليلات المجموعة، وتقييمات مخاطر التغيير، واستعلامات SQL مقابل بيانات التحليلات، أو أي مهمة استكشاف بيانات خارجية."
+description_ms: "Gunakan apabila menanyakan data pelanggan Outlit melalui alat MCP (outlit_*). Mencetuskan analisis pelanggan, metrik hasil, jadual aktiviti, analisis kohort, penilaian risiko churn, pertanyaan SQL terhadap data analitik atau sebarang tugasan penerokaan data Outlit."
+description_vi: "Sử dụng khi truy vấn dữ liệu khách hàng Outlit thông qua công cụ MCP (outlit_*). Kích hoạt phân tích khách hàng, chỉ số doanh thu, lịch hoạt động, phân tích cohort, đánh giá rủi ro rời bỏ, truy vấn SQL trên dữ liệu phân tích hoặc bất kỳ tác vụ khám phá dữ liệu Outlit nào."
 
 ---
 

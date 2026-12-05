@@ -2,6 +2,14 @@
 name: ai-discoverability-audit
 description: |
   审核品牌在人工智能驱动的搜索中的显示方式（ChatGPT、Perplexity、Claude、Gemini）。当用户提及“AI 搜索”、“我如何出现在 ChatGPT 中”、“AI 可发现性”、“AEO”、“LLM 可见性”或想要了解其品牌的 AI 存在时使用。
+description_en: >-
+  Audit how a brand appears in AI-powered search (ChatGPT, Perplexity, Claude, Gemini). Use when the user mentions "AI search", "how do I show up in ChatGPT", "AI discoverability", "AEO", "LLM visibility", or wants to understand their brand's AI presence.
+description_ar: >-
+  مراجعة كيفية ظهور العلامة التجارية في البحث المدعوم بالذكاء الاصطناعي (ChatGPT، Perplexity، Claude، Gemini). استخدمها عندما يذكر المستخدم "البحث بالذكاء الاصطناعي"، أو "كيف أظهر في ChatGPT"، أو "قابلية الاكتشاف بالذكاء الاصطناعي"، أو "AEO"، أو "ظهور LLM"، أو يريد معرفة الحضور الذكي لعلامته التجارية.
+description_ms: >-
+  Semak cara jenama dipaparkan dalam carian berkuasa AI (ChatGPT, Perplexity, Claude, Gemini). Gunakan apabila pengguna menyebut "carian AI", "bagaimana saya muncul dalam ChatGPT", "kebolehkesanan AI", "AEO", "keterlihatan LLM" atau ingin mengetahui kehadiran AI jenama mereka.
+description_vi: >-
+  Đánh giá cách thương hiệu hiển thị trong tìm kiếm do AI dẫn dắt (ChatGPT, Perplexity, Claude, Gemini). Dùng khi người dùng nhắc đến "tìm kiếm AI", "làm sao tôi xuất hiện trong ChatGPT", "khả năng khám phá AI", "AEO", "khả năng hiển thị LLM" hoặc muốn biết sự hiện diện AI của thương hiệu mình.
 
 ---
 

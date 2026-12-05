@@ -2,6 +2,14 @@
 name: "competitor-alternatives"
 description: |
   当用户想要创建竞争对手比较或替代页面以进行 SEO 和销售支持时。当用户提及“替代页面”、“与页面”、“竞争对手比较”、“比较页面”、“[产品] 与 [产品]”、“[产品] 替代”、“竞争性着陆页”、“从竞争对手切换”或“比较内容”时也可使用。涵盖四种格式：单数替代、复数替代、您与竞争对手、以及竞争对手与竞争对手。强调深入研究、模块化内容架构以及功能表之外的各种部分类型。
+description_en: >-
+  Use when the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions "alternative pages", "vs pages", "competitor comparison", "comparison pages", "[product] vs [product]", "[product] alternative", "competitive landing pages", "switch from competitor", or "comparison content". Covers four formats: singular alternative, plural alternative, you vs competitor, and competitor vs competitor. Emphasizes deep research, modular content architecture, and various section types beyond feature tables.
+description_ar: >-
+  عندما يريد المستخدم إنشاء صفحات مقارنة المنافسين أو البدائل لـ SEO ودعم المبيعات. تُستخدم أيضًا عندما يذكر المستخدم "صفحات البدائل" أو "صفحات مقابل" أو "مقارنة المنافسين" أو "صفحات المقارنة" أو "[منتج] مقابل [منتج]" أو "بديل [منتج]" أو "صفحة هبوط تنافسية" أو "التبديل من منافس" أو "محتوى المقارنة". تغطي أربعة أشكال: بديل مفرد وبديل جمع و"أنت مقابل المنافس" و"منافس مقابل منافس". تؤكد على البحث المتعمق وهندسة المحتوى المعيارية وأنواع الأقسام المتنوعة خارج جداول الميزات.
+description_ms: >-
+  Apabila pengguna ingin mencipta halaman perbandingan pesaing atau halaman alternatif untuk SEO dan sokongan jualan. Boleh juga digunakan apabila pengguna menyebut "halaman alternatif", "halaman vs", "perbandingan pesaing", "halaman perbandingan", "[produk] vs [produk]", "alternatif [produk]", "halaman pendaratan kompetitif", "beralih daripada pesaing" atau "kandungan perbandingan". Merangkumi empat format: alternatif tunggal, alternatif jamak, anda vs pesaing, dan pesaing vs pesaing. Menekankan penyelidikan mendalam, seni bina kandungan modular dan pelbagai jenis bahagian di luar jadual ciri.
+description_vi: >-
+  Khi người dùng muốn tạo trang so sánh đối thủ cạnh tranh hoặc trang thay thế cho SEO và hỗ trợ bán hàng. Cũng có thể dùng khi người dùng đề cập đến "trang thay thế", "trang so với", "so sánh đối thủ cạnh tranh", "trang so sánh", "[sản phẩm] so với [sản phẩm]", "[sản phẩm] thay thế", "trang đích cạnh tranh", "chuyển từ đối thủ cạnh tranh" hoặc "nội dung so sánh". Bao gồm bốn định dạng: thay thế số ít, thay thế số nhiều, bạn so với đối thủ cạnh tranh, và đối thủ cạnh tranh so với đối thủ cạnh tranh. Nhấn mạnh nghiên cứu chuyên sâu, kiến trúc nội dung mô-đun và các loại phần khác nhau ngoài bảng tính năng.
 license: MIT
 metadata:
   version: 1.0.0

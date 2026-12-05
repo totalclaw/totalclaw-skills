@@ -1,6 +1,10 @@
 ---
 name: xanlens-geo
 description: AI 搜索可见性的 GEO 审核。在 ChatGPT、Gemini、Grok 等方面为您的品牌打分 0-100 分。 0.99 美元/审核或使用优惠券免费。
+description_en: "A GEO audit of AI search visibility. Score your brand from 0-100 on ChatGPT, Gemini, Grok, and more. $0.99/review or free with coupon."
+description_ar: "مراجعة جغرافية لرؤية بحث الذكاء الاصطناعي. سجل علامتك التجارية من 0 إلى 100 على ChatGPT وGemini وGrok والمزيد. 0.99 دولار/مراجعة أو مجانًا مع قسيمة."
+description_ms: "Audit GEO untuk keterlihatan carian AI. Skor jenama anda 0-100 pada ChatGPT, Gemini, Grok dan lain-lain. $0.99/audit atau percuma dengan kupon."
+description_vi: "Đánh giá GEO về khả năng hiển thị tìm kiếm AI. Chấm điểm thương hiệu của bạn từ 0-100 trên ChatGPT, Gemini, Grok, v.v. 0,99 USD/đánh giá hoặc miễn phí với mã giảm giá."
 version: 3.0.2
 tags: geo, seo, ai-visibility, brand, optimization
 ---

@@ -1,6 +1,10 @@
 ---
 name: local-system-info
 description: 使用 psutil 返回系统指标（CPU、RAM、磁盘、进程）。
+description_en: "Use psutil to return system metrics (CPU, RAM, disk, processes)."
+description_ar: "استخدم psutil لإرجاع مقاييس النظام (وحدة المعالجة المركزية، ذاكرة الوصول العشوائي، القرص، العمليات)."
+description_ms: "Gunakan psutil untuk memulangkan metrik sistem (CPU, RAM, cakera, proses)."
+description_vi: "Trả về các chỉ số hệ thống (CPU, RAM, đĩa, tiến trình) bằng psutil."
 metadata:
   {
     "openclaw":

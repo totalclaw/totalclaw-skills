@@ -1,6 +1,10 @@
 ---
 name: xiaomi-air-purifier
 description: 通过小米云监控小米空气净化器4 Lite。当被要求检查空气质量、湿度、净化器状态、打开/关闭空气净化器或更改风扇模式/级别时使用。支持多房间设置。
+description_en: "Monitor Xiaomi Air Purifier 4 Lite via Xiaomi Cloud. Use when asked to check air quality, humidity, purifier status, turn air purifier on/off or change fan mode/level. Supports multi-room Settings."
+description_ar: "مراقبة جهاز Xiaomi Air Purifier 4 Lite عبر Xiaomi Cloud. استخدمه عندما يُطلب منك التحقق من جودة الهواء والرطوبة وحالة جهاز تنقية الهواء أو تشغيل/إيقاف تشغيل جهاز تنقية الهواء أو تغيير وضع/مستوى المروحة. يدعم إعداد غرف متعددة."
+description_ms: "Pantau Xiaomi Air Purifier 4 Lite melalui Xiaomi Cloud. Gunakan apabila diminta menyemak kualiti udara, kelembapan, status penulen, menghidupkan/mematikan penulen udara atau menukar mod/tahap kipas. Menyokong Tetapan berbilang bilik."
+description_vi: "Giám sát Xiaomi Mi Air Purifier 4 Lite qua Xiaomi Cloud. Sử dụng khi được yêu cầu kiểm tra chất lượng không khí, độ ẩm, trạng thái máy lọc, bật/tắt máy lọc không khí hoặc thay đổi chế độ/mức quạt. Hỗ trợ nhiều Cài đặt."
 
 ---
 

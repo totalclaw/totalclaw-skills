@@ -1,6 +1,10 @@
 ---
 name: skill-releaser
 description: 通过完整的发布管道向 ClawhHub 发布技能 — 自动脚手架、OPSEC 扫描、双重审核（代理 + 用户）、强制推送发布、安全扫描验证。在发布技能、准备发布技能、审查发布技能或检查发布准备情况时使用。
+description_en: "Release Skill to ClawhHub via the complete release pipeline — automated scaffolding, OPSEC scanning, dual auditing (agent + user), forced push release, security scan verification. Used when releasing Skill, preparing to release Skill, reviewing release Skill, or checking readiness for release."
+description_ar: "قم بإصدار المهارات إلى ClawhHub عبر مسار الإصدار الكامل - السقالات الآلية، ومسح OPSEC، والتدقيق المزدوج (الوكيل + المستخدم)، وإصدار الدفع القسري، والتحقق من الفحص الأمني. يُستخدم عند إصدار مهارة، أو التحضير لإصدار مهارة، أو مراجعة إصدار مهارة، أو التحقق من الاستعداد للإصدار."
+description_ms: "Terbitkan Kemahiran ke ClawhHub melalui saluran pelepasan penuh — perancah automatik, imbasan OPSEC, semakan dua kali (ejen + pengguna), terbitan tolak paksa, pengesahan imbasan keselamatan. Gunakan semasa menerbitkan Kemahiran, menyediakan terbitan Kemahiran, menyemak terbitan Kemahiran atau memeriksa kesediaan terbitan."
+description_vi: "Xuất bản Kỹ năng lên ClawhHub thông qua quy trình phát hành hoàn chỉnh — tạo khung tự động, quét OPSEC, đánh giá kép (tác nhân + người dùng), xuất bản đẩy bắt buộc, xác minh quét bảo mật. Sử dụng khi xuất bản Kỹ năng, chuẩn bị xuất bản Kỹ năng, đánh giá xuất bản Kỹ năng hoặc kiểm tra mức độ sẵn sàng xuất bản."
 version: 1.5.0
 triggers:
   - release skill

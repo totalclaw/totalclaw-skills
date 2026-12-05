@@ -1,6 +1,10 @@
 ---
 name: anxiety-relief
 description: 通过基础练习、呼吸技巧和思维重构来控制焦虑
+description_en: "Manage anxiety with foundational exercises, breathing techniques, and thinking reframing"
+description_ar: "يمكنك إدارة القلق من خلال التمارين الأساسية وتقنيات التنفس وإعادة صياغة التفكير"
+description_ms: "Kawal kebimbangan melalui latihan asas, teknik pernafasan dan penstrukturan semula pemikiran"
+description_vi: "Kiểm soát lo âu thông qua bài tập nền tảng, kỹ thuật thở và tái cấu trúc suy nghĩ"
 author: clawd-team
 version: 1.0.0
 triggers:

@@ -1,6 +1,10 @@
 ---
 name: veed-ugc
 description: 通过 AI 口型同步生成 UGC 风格的宣传视频。拍摄图像（带有 Morpheus/Ad-Ready 产品的人）和脚本（纯对话），创建该人讲话的视频。使用 ElevenLabs 进行语音合成。
+description_en: "Generate UGC-style promotional videos with AI lip sync. Take an image (a person with a Morpheus/Ad-Ready product) and a script (plain Chat) to create a video of the person speaking. Speech synthesis using ElevenLabs."
+description_ar: "قم بإنشاء مقاطع فيديو ترويجية بنمط UGC باستخدام مزامنة الشفاه بالذكاء الاصطناعي. التقط صورة (شخصًا لديه منتج Morpheus/Ad-Ready) ونصًا (عادي المحادثة) لإنشاء مقطع فيديو للشخص الذي يتحدث. تركيب الكلام باستخدام ElevenLabs."
+description_ms: "Jana video promosi gaya UGC melalui penyegerakan bibir AI. Ambil imej (orang dengan produk Morpheus/Ad-Ready) dan skrip (teks biasa Sembang), cipta video orang itu bercakap. Gunakan ElevenLabs untuk sintesis suara."
+description_vi: "Tạo video quảng cáo phong cách UGC bằng đồng bộ khẩu hình AI. Nhận hình ảnh (người có sản phẩm Morpheus/Ad-Ready) và kịch bản (văn bản thuần Trò chuyện), tạo video người đó đang nói. Sử dụng ElevenLabs để tổng hợp giọng nói."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: kenoodl-synthesis
 description: kenoodl 是一个正交注入引擎——它从代理训练数据之外的领域合成模式，并将它们映射到它正在处理的任何问题上。当你的代理的输出开始循环、走向安全或对冲时，kenoodl 会为其提供无法自行生成的结构。
+description_en: "kenoodl is an orthogonal injection Engine - it synthesizes patterns from domains outside the agent's training data and maps them onto whatever problem it is working on. When your agent's output starts to cycle, go to safety, or hedge, kenoodl gives it structure that it can't generate on its own."
+description_ar: "kenoodl عبارة عن حقنة متعامدة محرك - فهي تقوم بتجميع أنماط من مجالات خارج بيانات تدريب العميل وتعيينها لأي مشكلة تعمل عليها. عندما يبدأ مخرجات وكيلك في الدوران، أو الانتقال إلى الأمان، أو التحوط، فإن kenoodl يمنحه هيكلًا لا يمكنه إنشاؤه بمفرده."
+description_ms: "kenoodl ialah suntikan ortogon Enjin—ia mensintesis corak daripada domain di luar data latihan ejen dan memetakannya kepada sebarang masalah yang sedang dikendalikannya. Apabila output ejen anda mula berulang, menuju ke arah selamat atau berlingkar, kenoodl membekalkannya dengan struktur yang tidak dapat dijana sendiri."
+description_vi: "kenoodl là một Công cụ tiêm trực giao—nó tổng hợp các mẫu từ các lĩnh vực ngoài dữ liệu huấn luyện của tác nhân và ánh xạ chúng vào bất kỳ vấn đề nào nó đang xử lý. Khi đầu ra của tác nhân bắt đầu lặp lại, đi theo hướng an toàn hoặc phòng ngừa, kenoodl sẽ cung cấp cho nó cấu trúc mà nó không thể tự tạo ra."
 metadata:
   openclaw:
     tags:

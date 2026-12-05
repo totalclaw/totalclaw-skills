@@ -1,6 +1,10 @@
 ---
 name: parallel-agents
 description: 同时调度多个子代理执行独立任务。当面临 2 个以上不相关的任务时使用，这些任务可以在没有共享状态或顺序依赖关系的情况下继续进行。通过并行工作最大化吞吐量。
+description_en: "Schedule multiple subagents to perform independent tasks simultaneously. Used when faced with more than 2 unrelated tasks that can continue without shared state or sequential dependencies. Maximize throughput by working in parallel."
+description_ar: "جدولة وكلاء فرعيين متعددين لأداء مهام مستقلة في وقت واحد. يتم استخدامه عند مواجهة أكثر من مهمتين غير مرتبطتين ويمكن الاستمرار بدون حالة مشتركة أو تبعيات تسلسلية. تعظيم الإنتاجية من خلال العمل بالتوازي."
+description_ms: "Jadualkan berbilang sub-ejen untuk melaksanakan tugas bebas secara serentak. Gunakan apabila berhadapan dengan 2 atau lebih tugas tidak berkaitan yang boleh diteruskan tanpa keadaan dikongsi atau kebergantungan urutan. Maksimumkan daya pemprosesan melalui kerja selari."
+description_vi: "Đồng thời điều phối nhiều sub-agent thực hiện tác vụ độc lập. Dùng khi đối mặt với từ 2 tác vụ không liên quan trở lên, các tác vụ này có thể tiếp tục mà không có trạng thái chia sẻ hoặc phụ thuộc thứ tự. Tối đa hóa thông lượng thông qua làm việc song song."
 metadata:
   author: misskim
   version: "1.0"

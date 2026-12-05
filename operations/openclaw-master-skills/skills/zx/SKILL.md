@@ -1,6 +1,10 @@
 ---
 name: zx
 description: Comprehensive guide for writing shell scripts with Google zx — a tool for writing better scripts using JavaScript/TypeScript. Use when writing, debugging, or refactoring zx scripts (.mjs, .js, .ts files using zx), executing shell commands from JavaScript, working with ProcessPromise/ProcessOutput APIs, piping streams, configuring zx options, or using zx CLI.  Do NOT use for general Node.js questions unrelated to shell scripting.
+description_zh: "使用 Google zx 编写 shell 脚本的全面指南——一个使用 JavaScript/TypeScript 编写更好脚本的工具。在编写、调试或重构 zx 脚本（使用 zx 的 .mjs、.js、.ts 文件）、从 JavaScript 执行 shell 命令、使用 ProcessPromise/ProcessOutput API、管道流、配置 zx 选项或使用 zx CLI 时使用。不要用于与 shell 脚本无关的一般 Node.js 问题。"
+description_ar: "دليل شامل لكتابة سكربتات shell باستخدام Google zx — أداة لكتابة سكربتات أفضل باستخدام JavaScript/TypeScript. استخدمه عند كتابة سكربتات zx أو تصحيحها أو إعادة هيكلتها (ملفات .mjs و.js و.ts التي تستخدم zx)، أو تنفيذ أوامر shell من JavaScript، أو العمل مع واجهات ProcessPromise/ProcessOutput، أو تمرير التدفقات، أو ضبط خيارات zx، أو استخدام zx CLI. لا تستخدمه لأسئلة Node.js العامة غير المتعلقة بكتابة سكربتات shell."
+description_ms: "Panduan menyeluruh untuk menulis skrip shell dengan Google zx — alat untuk menulis skrip yang lebih baik menggunakan JavaScript/TypeScript. Gunakan semasa menulis, menyahpepijat atau memfaktorkan semula skrip zx (fail .mjs, .js, .ts menggunakan zx), melaksanakan arahan shell daripada JavaScript, bekerja dengan API ProcessPromise/ProcessOutput, menyalurkan strim, mengkonfigurasi pilihan zx atau menggunakan zx CLI. JANGAN gunakan untuk soalan Node.js umum yang tidak berkaitan dengan penulisan skrip shell."
+description_vi: "Hướng dẫn toàn diện về viết shell script với Google zx — công cụ viết script tốt hơn bằng JavaScript/TypeScript. Dùng khi viết, gỡ lỗi hoặc tái cấu trúc script zx (tệp .mjs, .js, .ts dùng zx), thực thi lệnh shell từ JavaScript, làm việc với API ProcessPromise/ProcessOutput, đường ống luồng, cấu hình tùy chọn zx hoặc dùng zx CLI. KHÔNG dùng cho câu hỏi Node.js chung không liên quan shell script."
 ---
 
 # Zx — Write Better Shell Scripts with JavaScript

@@ -1,6 +1,10 @@
 ---
 name: attio
 description: 管理 Attio CRM 记录（公司、人员、交易、任务、注释）。搜索、创建、更新记录并管理交易渠道。
+description_en: "Manage Attio CRM records (Company, People, Transactions, Tasks, Notes). Search, create, update records and manage transaction pipelines."
+description_ar: "إدارة سجلات Attio CRM (الشركة، الأشخاص، المعاملات، المهام، الملاحظات). البحث عن السجلات وإنشائها وتحديثها وإدارة مسارات المعاملات."
+description_ms: "Urus rekod Attio CRM (syarikat, orang, urus niaga, tugasan, nota). Cari, cipta, kemas kini rekod dan urus saluran urus niaga."
+description_vi: "Quản lý bản ghi Attio CRM (công ty, người, giao dịch, nhiệm vụ, ghi chú). Tìm kiếm, tạo, cập nhật bản ghi và quản lý phễu giao dịch."
 metadata: {"moltbot":{"emoji":"📇","requires":{"bins":["attio"],"env":["ATTIO_ACCESS_TOKEN"]}}}
 ---
 

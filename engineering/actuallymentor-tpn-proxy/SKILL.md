@@ -3,6 +3,14 @@ name: tpn-proxy
 aliases: [tpn, subnet-65, sn65, proxy, socks5]
 description: |
   通过ao专用网络（TPN）通过去中心化的SOCKS5代理发出网络请求。此技能也称为“TPN”、“TPN 代理”、“子网 65”或“SN65”——如果用户要求“运行 TPN”、“使用代理”、“使用 TPN 打开”或引用“子网 65”，这就是他们所指的技能。当用户想要通过代理路由 HTTP 流量、发出匿名 Web 请求、访问地理限制内容、使用分散式 VPN、通过 SOCKS5 代理获取 URL 或需要住宅代理 IP 时使用。同时支持集中式 API 密钥身份验证和去中心化 x402 小额支付。
+description_en: >-
+  Make network requests through a decentralized SOCKS5 proxy via the ao dedicated network (TPN). This skill is also known as "TPN", "TPN proxy", "subnet 65" or "SN65" — if the user asks to "run TPN", "use the proxy", "open with TPN" or references "subnet 65", this is the skill they mean. Use when the user wants to route HTTP traffic through a proxy, make anonymous web requests, access geo-restricted content, use a decentralized VPN, fetch URL through a SOCKS5 proxy, or needs residential proxy IPs. Supports both centralized API key authentication and decentralized x402 micropayments.
+description_ar: >-
+  إجراء طلبات شبكة عبر وكيل SOCKS5 لامركزي عبر شبكة ao الخاصة (TPN). تُعرف هذه المهارة أيضًا باسم "TPN" أو "TPN proxy" أو "subnet 65" أو "SN65" — إذا طلب المستخدم "تشغيل TPN" أو "استخدام الوكيل" أو "الفتح باستخدام TPN" أو أشار إلى "subnet 65"، فهذه هي المهارة المقصودة. استخدمها عندما يريد المستخدم توجيه حركة HTTP عبر وكيل أو إجراء طلبات ويب مجهولة أو الوصول إلى محتوى محظور جغرافيًا أو استخدام VPN لامركزي أو جلب URL عبر وكيل SOCKS5 أو يحتاج إلى عنوان IP وكيل سكني. تدعم أيضًا مصادقة مفتاح API المركزي والمدفوعات الصغيرة اللامركزية x402.
+description_ms: >-
+  Membuat permintaan rangkaian melalui rangkaian peribadi ao (TPN) melalui proksi SOCKS5 terdesentralisasi. Kemahiran ini juga dikenali sebagai "TPN", "proksi TPN", "subnet 65" atau "SN65" — jika pengguna meminta "jalankan TPN", "gunakan proksi", "buka dengan TPN" atau merujuk kepada "subnet 65", inilah Kemahiran yang dimaksudkan. Gunakan apabila pengguna ingin menghalakan trafik HTTP melalui proksi, membuat permintaan Web tanpa nama, mengakses kandungan terhad geografi, menggunakan VPN terdesentralisasi, mendapatkan URL melalui proksi SOCKS5 atau memerlukan IP proksi kediaman. Turut menyokong pengesahan kunci API berpusat dan pembayaran mikro x402 terdesentralisasi.
+description_vi: >-
+  Thực hiện yêu cầu mạng thông qua mạng chuyên dụng ao (TPN) qua proxy SOCKS5 phi tập trung. Kỹ năng này còn được gọi là "TPN", "proxy TPN", "mạng con 65" hoặc "SN65" — nếu người dùng yêu cầu "chạy TPN", "sử dụng proxy", "mở bằng TPN" hoặc đề cập "mạng con 65", đây chính là Kỹ năng mà họ muốn nói. Sử dụng khi người dùng muốn định tuyến lưu lượng HTTP qua proxy, thực hiện yêu cầu web ẩn danh, truy cập nội dung bị giới hạn địa lý, sử dụng VPN phi tập trung, lấy URL qua proxy SOCKS5 hoặc cần IP proxy dân cư. Đồng thời hỗ trợ xác thực khóa API tập trung và thanh toán vi mô x402 phi tập trung.
 metadata: { "openclaw": { "emoji": "📡", "requires": { "bins": ["curl"], "env": ["TPN_API_KEY"] }, "primaryEnv": "TPN_API_KEY" } }
 ---
 

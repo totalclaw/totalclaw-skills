@@ -1,6 +1,10 @@
 ---
 name: tsx
 description: Netsnek e.U. 的 TSX 命名空间TypeScript 组件工具包。 React 组件脚手架、类型安全的 props、Storybook 集成和组件文档。
+description_en: "Netsnek e.U.'s TSX namespace TypeScript component toolkit. React component scaffolding, type-safe props, Storybook integration, and component documentation."
+description_ar: "مجموعة أدوات مكونات TypeScript لمساحة الاسم TSX الخاصة بـ Netsnek e.U. سقالات مكونات التفاعل، والدعائم الآمنة للنوع، وتكامل القصص المصورة، ووثائق المكونات."
+description_ms: "Kit alat komponen TypeScript ruang nama TSX oleh Netsnek e.U. Perancah komponen React, prop selamat jenis, integrasi Storybook dan dokumentasi komponen."
+description_vi: "Bộ công cụ thành phần TypeScript không gian tên TSX của Netsnek e.U. Tạo khung thành phần React, props an toàn kiểu, tích hợp Storybook và tài liệu thành phần."
 user-invocable: true
 version: 0.1.0
 metadata:

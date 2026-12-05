@@ -2,6 +2,10 @@
 name: frontend-slides
 description: |
   从头开始或通过转换 PowerPoint 文件创建令人惊叹的、动画丰富的 HTML 演示文稿。用于解决方案、售前/销售推介、客户提案、推介、教学教程、会议演讲和内部演示。销售和售前团队的理想选择。帮助非设计师通过视觉探索而不是抽象选择来发现他们的审美。
+description_en: "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use for solutions, pre-sales/sales pitches, client proposals, pitches, teaching tutorials, conference talks, and internal presentations. Ideal for sales and pre-sales teams. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices."
+description_ar: "إنشاء عروض تقديمية HTML مذهلة وغنية بالرسوم المتحركة من الصفر أو بتحويل ملفات PowerPoint. تُستخدم للحلول، عروض ما قبل البيع/البيع، مقترحات العملاء، العروض الترويجية، الدروس التعليمية، محاضرات المؤتمرات والعروض الداخلية. مثالية لفرق البيع وما قبل البيع. تساعد غير المصممين على اكتشاف ذوقهم الجمالي عبر الاستكشاف البصري بدلاً من الخيارات المجردة."
+description_ms: "Cipta pembentangan HTML yang menakjubkan dan beranimasi dari awal atau dengan menukar fail PowerPoint. Untuk menyelesaikan Penyelesaian, pembentangan pra-jualan/jualan, cadangan pelanggan, pitch, tutorial pengajaran, ucapan mesyuarat dan pembentangan dalaman. Pilihan ideal untuk pasukan jualan dan pra-jualan. Bantu bukan pereka menemui estetika mereka melalui penerokaan visual dan bukan pilihan abstrak."
+description_vi: "Tạo bản trình bày HTML ấn tượng, giàu hoạt ảnh từ đầu hoặc bằng cách chuyển đổi tệp PowerPoint. Dùng cho trình bày giải pháp, chào hàng trước bán hàng/bán hàng, đề xuất khách hàng, chào hàng, hướng dẫn giảng dạy, bài phát biểu hội nghị và thuyết trình nội bộ. Lựa chọn lý tưởng cho đội bán hàng và trước bán hàng. Giúp người không chuyên thiết kế khám phá thẩm mỹ của họ qua khám phá trực quan thay vì lựa chọn trừu tượng."
 
 ---
 

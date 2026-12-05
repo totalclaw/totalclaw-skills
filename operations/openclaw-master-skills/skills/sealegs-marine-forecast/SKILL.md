@@ -1,6 +1,10 @@
 ---
 name: sealegs-marine-forecast
 description: Get AI-powered marine weather forecasts for any location worldwide
+description_zh: "获取全球任意地点的 AI 驱动海洋天气预报"
+description_ar: "احصل على توقعات طقس بحري مدعومة بالذكاء الاصطناعي لأي موقع حول العالم"
+description_ms: "Dapatkan ramalan cuaca marin berkuasa AI untuk mana-mana lokasi di seluruh dunia"
+description_vi: "Nhận dự báo thời tiết biển được hỗ trợ bởi AI cho mọi địa điểm trên toàn thế giới"
 homepage: https://developer.sealegs.ai
 metadata: {"openclaw": {"requires": {"env": ["SEALEGS_API_KEY"], "bins": ["curl"]}, "primaryEnv": "SEALEGS_API_KEY"}, "emoji": "⛵", "tags": ["weather", "marine", "forecast", "boating", "sailing", "ocean", "waves", "wind"]}
 ---

@@ -2,6 +2,13 @@
 name: phone-caller
 description: |
   使用 ElevenLabs 语音 + GPT Brain + Twilio 拨打由 AI 驱动的拨出电话。支持单向预先录制的消息和实时双向对话，其中人工智能实时聆听、思考和响应。 Use when asked to call someone, leave a voice message, schedule a morning call, have an AI make a reservation or appointment, run a voice campaign, or set up interactive phone conversations.需要 Twilio + ElevenLabs 凭据。触发“呼叫”、“电话”、“语音留言”、“预订”、“电话预订”、“安排通话”、“打电话并告诉他们”。
+description_en: >-
+  Make AI-powered outbound calls with ElevenLabs Voice + GPT Brain + Twilio. Supports one-way pre-recorded messages and real-time two-way conversations where the AI listens, thinks, and responds live. Use when asked to call someone, leave a voice message, schedule a morning call, have an AI make a reservation or appointment, run a voice campaign, or set up interactive phone conversations. Requires Twilio + ElevenLabs credentials. Triggers "call", "phone", "voice message", "reservation", "phone booking", "schedule a call", "call and tell them".
+description_ar: >-
+  استخدم ElevenLabs Voice + GPT Brain + Twilio لإجراء مكالمات صادرة مدعومة بالذكاء الاصطناعي. يدعم الرسائل المسجلة مسبقًا أحادية الاتجاه والمحادثات الثنائية في الوقت الفعلي، حيث يستمع الذكاء الاصطناعي ويفكر ويستجيب في الوقت الفعلي. استخدمه عند طلب الاتصال بشخص ما، أو ترك رسالة صوتية، أو جدولة مكالمة صباحية، أو جعل الذكاء الاصطناعي يجري حجزًا أو موعدًا، أو تشغيل حملة صوتية، أو إعداد محادثات هاتفية تفاعلية. يتطلب بيانات اعتماد Twilio + ElevenLabs. يُفعَّل لـ "اتصل"، و"هاتف"، و"رسالة صوتية"، و"حجز"، و"حجز هاتفي"، و"جدولة مكالمة"، و"اتصل وأخبرهم".
+description_ms: "Buat panggilan keluar dikuasakan AI menggunakan ElevenLabs Voice + GPT Brain + Twilio. Menyokong mesej pra-rakaman sehala dan Sembang dua hala masa nyata di mana AI mendengar, berfikir dan bertindak balas secara langsung. Gunakan apabila diminta menghubungi seseorang, meninggalkan mesej suara, menjadualkan panggilan pagi, meminta AI membuat tempahan atau janji temu, menjalankan kempen suara atau menyediakan perbualan telefon interaktif. Memerlukan kelayakan Twilio + ElevenLabs. Pencetus: 'hubungi', 'telefon', 'mesej suara', 'tempahan', 'tempahan telefon', 'jadualkan panggilan', 'telefon dan beritahu mereka'."
+description_vi: >-
+  Thực hiện cuộc gọi đi do AI điều khiển bằng ElevenLabs Voice + GPT Brain + Twilio. Hỗ trợ tin nhắn ghi sẵn một chiều và Trò chuyện hai chiều trực tiếp, trong đó AI lắng nghe, suy nghĩ và phản hồi theo thời gian thực. Dùng khi được yêu cầu gọi cho ai đó, để lại tin nhắn thoại, lên lịch cuộc gọi buổi sáng, để AI đặt chỗ hoặc hẹn, chạy chiến dịch thoại hoặc thiết lập hội thoại điện thoại tương tác. Cần thông tin xác thực Twilio + ElevenLabs. Kích hoạt "gọi", "điện thoại", "tin nhắn thoại", "đặt chỗ", "đặt chỗ qua điện thoại", "lên lịch cuộc gọi", "gọi và nói với họ".
 
 ---
 

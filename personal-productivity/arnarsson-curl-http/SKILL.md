@@ -1,6 +1,10 @@
 ---
 name: curl-http
 description: 用于 HTTP 请求、API 测试和文件传输的基本curl 命令。
+description_en: "Basic curl commands for HTTP requests, API tests, and file transfers."
+description_ar: "أوامر الضفيرة الأساسية لطلبات HTTP واختبارات API ونقل الملفات."
+description_ms: "Perintah curl asas untuk permintaan HTTP, ujian API dan pemindahan fail."
+description_vi: "Các lệnh curl cơ bản cho yêu cầu HTTP, kiểm thử API và truyền tệp."
 homepage: https://curl.se/
 metadata: {"clawdbot":{"emoji":"🌐","requires":{"bins":["curl"]}}}
 ---

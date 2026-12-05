@@ -1,6 +1,10 @@
 ---
 name: workflow-orchestrator
 description: 工作流上下文中队列驱动编排的结构奇偶校验框架。
+description_en: "Workflow A structural parity framework for queue-driven orchestration in context."
+description_ar: "سير العمل إطار عمل تكافؤ بنيوي للتنسيق القائم على قائمة الانتظار في السياق."
+description_ms: "Aliran Kerja Rangka kerja semakan pariti struktur untuk orkestrasi dipacu baris gilir dalam konteks."
+description_vi: "Quy trình Khung kiểm tra tính chẵn lẻ cấu trúc của điều phối hướng hàng đợi trong ngữ cảnh."
 user-invocable: true
 version: "0.1"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash

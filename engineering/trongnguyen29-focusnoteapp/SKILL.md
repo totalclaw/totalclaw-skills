@@ -1,6 +1,10 @@
 ---
 name: focusnote-add-to-daily-note
 description: 在 FocusNote 中将文本添加到今天的每日笔记中作为新的要点
+description_en: "Add text to today's daily note as a new bullet point in FocusNote"
+description_ar: "أضف نصًا إلى مذكرة اليوم اليومية كنقطة نقطية جديدة في FocusNote"
+description_ms: "Dalam FocusNote, tambah teks ke nota harian hari ini sebagai poin baharu"
+description_vi: "Thêm văn bản vào ghi chú hàng ngày hôm nay trong FocusNote dưới dạng gạch đầu dòng mới"
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: ergocare-coach
 description: 您的私人办公桌健康教练，带有自动休息提醒功能。生成特定于平台的脚本 (bash/PowerShell)，用于 20-20-20 眼部护理、下背部锻炼和 RSI 预防。为计算机专业人员提供全面的锻炼程序、人体工程学指导和可定制的通知系统。
+description_en: "Your personal desk health coach with automatic break reminders. Generate platform-specific scripts (bash/PowerShell) for 20-20-20 eye care, lower back exercises, and RSI prevention. Comprehensive exercise routines, ergonomic guidance, and a customizable notification system for computing professionals."
+description_ar: "مدرب الصحة المكتبي الشخصي الخاص بك مع تذكير تلقائي بالاستراحة. قم بإنشاء نصوص برمجية خاصة بالمنصة (bash/PowerShell) للعناية بالعيون 20-20-20 وتمارين أسفل الظهر والوقاية من مؤشر القوة النسبية (RSI). إجراءات تمرين شاملة، وإرشادات مريحة، ونظام إعلام قابل للتخصيص لمحترفي الكمبيوتر."
+description_ms: "Jurulatih kesihatan meja peribadi anda dengan peringatan rehat automatik. Jana skrip khusus platform (bash/PowerShell) untuk penjagaan mata 20-20-20, senaman bahagian bawah belakang dan pencegahan RSI. Sediakan rutin senaman menyeluruh, panduan ergonomik dan sistem pemberitahuan boleh ubah suai untuk profesional komputer."
+description_vi: "Huấn luyện viên sức khỏe bàn làm việc riêng của bạn, với nhắc nhở nghỉ tự động. Tạo script theo nền tảng (bash/PowerShell) cho chăm sóc mắt 20-20-20, bài tập lưng dưới và phòng ngừa RSI. Cung cấp chương trình tập toàn diện, hướng dẫn ergonomics và hệ thống thông báo tùy chỉnh cho chuyên gia máy tính."
 metadata:
   openclaw:
     emoji: "👁️"

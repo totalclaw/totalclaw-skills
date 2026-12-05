@@ -1,6 +1,10 @@
 ---
 name: slybroadcast-voicemail
 description: 使用 CLI 或 MCP 从 OpenClaw/LLM 发送 Slybroadcast 无环语音邮件活动，包括 AI 语音生成（ElevenLabs 或通用 HTTP 语音 API）和活动控制。
+description_en: "Send Slybroadcast loopless voicemail campaigns from OpenClaw/LLM using CLI or MCP, including AI speech generation (ElevenLabs or generic HTTP speech API) and campaign control."
+description_ar: "أرسل حملات بريد صوتي غير متكررة من Slybroadcast من OpenClaw/LLM باستخدام CLI أو MCP، بما في ذلك إنشاء خطاب الذكاء الاصطناعي (ElevenLabs أو خطاب HTTP العام API) والتحكم في الحملة."
+description_ms: "Hantar kempen mel suara tanpa dering Slybroadcast daripada OpenClaw/LLM menggunakan CLI atau MCP, termasuk penjanaan suara AI (ElevenLabs atau API suara HTTP generik) dan kawalan kempen."
+description_vi: "Gửi chiến dịch thư thoại không vòng lặp Slybroadcast từ OpenClaw/LLM bằng CLI hoặc MCP, bao gồm tạo giọng nói AI (ElevenLabs hoặc HTTP giọng nói API chung) và điều khiển chiến dịch."
 
 ---
 

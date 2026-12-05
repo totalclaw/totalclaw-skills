@@ -1,6 +1,10 @@
 ---
 name: qmd
 description: Local search/indexing CLI (BM25 + vectors + rerank) with MCP mode.
+description_zh: "本地搜索/索引 CLI（BM25 + 向量 + 重排序），支持 MCP 模式。"
+description_ar: "أداة سطر أوامر للبحث/الفهرسة المحلية (BM25 + متجهات + إعادة ترتيب) مع وضع MCP."
+description_ms: "CLI carian/pengindeksan setempat (BM25 + vektor + rerank) dengan mod MCP."
+description_vi: "CLI tìm kiếm/lập chỉ mục cục bộ (BM25 + vector + rerank) với chế độ MCP."
 homepage: https://tobi.lutke.com
 metadata: {"clawdbot":{"emoji":"📝","requires":{"bins":["qmd"]},"install":[{"id":"node","kind":"node","package":"https://github.com/tobi/qmd","bins":["qmd"],"label":"Install qmd (node)"}]}}
 ---

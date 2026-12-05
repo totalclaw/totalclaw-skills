@@ -1,6 +1,10 @@
 ---
 name: elevenlabs-transcribe
 description: 使用 ElevenLabs Scribe 将音频转录为文本。支持批量转录、来自 URL 的实时流式传输、麦克风输入和本地文件。
+description_en: "Transcribe audio to text using ElevenLabs Scribe. Supports batch transcription, live streaming from URL, microphone input, and local files."
+description_ar: "قم بنسخ الصوت إلى نص باستخدام ElevenLabs Scribe. يدعم النسخ المجمع والبث المباشر من URL وإدخال الميكروفون والملفات المحلية."
+description_ms: "Transkripsi audio kepada teks menggunakan ElevenLabs Scribe. Menyokong transkripsi kelompok, penstriman masa nyata daripada URL, input mikrofon dan fail tempatan."
+description_vi: "Phiên âm âm thanh thành văn bản bằng ElevenLabs Scribe. Hỗ trợ phiên âm hàng loạt, truyền trực tiếp từ URL, đầu vào micrô và tệp cục bộ."
 homepage: https://elevenlabs.io/speech-to-text
 metadata: {"clawdbot":{"emoji":"🎙️","requires":{"bins":["ffmpeg","python3"],"env":["ELEVENLABS_API_KEY"]},"primaryEnv":"ELEVENLABS_API_KEY"}}
 ---

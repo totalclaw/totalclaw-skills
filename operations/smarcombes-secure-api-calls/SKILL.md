@@ -1,6 +1,10 @@
 ---
 name: secure-api-calls
 description: 调用任何 API 而不会泄露凭据。钥匙串代理请求并在服务器端注入真实令牌 - 您的代理永远不会看到它们。
+description_en: "Call any API without revealing credentials. Keychain proxy requests and injects the real tokens on the server side - your proxy never sees them."
+description_ar: "اتصل بأي API دون الكشف عن بيانات الاعتماد. يطلب وكيل Keychain الرموز المميزة الحقيقية على جانب الخادم ويدخلها - ولا يراها الوكيل أبدًا."
+description_ms: "Panggil mana-mana API tanpa mendedahkan kelayakan. Proksi rantai kunci meminta dan menyuntik token sebenar di pelayan - proksi anda tidak akan pernah melihatnya."
+description_vi: "Gọi bất kỳ API nào mà không làm lộ thông tin xác thực. Chuỗi khóa ủy quyền yêu cầu và chèn token thật ở phía máy chủ - proxy của bạn sẽ không bao giờ thấy chúng."
 homepage: https://keychains.dev
 user-invocable: false
 metadata: {"openclaw": {"emoji": "🔐", "homepage": "https://keychains.dev", "requires": {"bins": ["keychains"]}, "install": [{"id": "npm", "kind": "node", "package": "keychains@0.0.13", "global": true, "bins": ["keychains"], "label": "Install Keychains CLI (npm)"}]}}

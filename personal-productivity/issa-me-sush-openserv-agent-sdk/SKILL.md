@@ -2,6 +2,10 @@
 name: openserv-agent-sdk
 description: |
   使用 OpenServ SDK (@openserv-labs/sdk) 构建和部署自主 AI 代理。重要信息 - 请务必阅读此技能旁边的配套技能 openserv-client，因为构建和运行代理都需要这两个包。 openserv-client 涵盖了用于多代理工作流程和 ERC-8004 链上身份的完整平台 API。阅读 Reference.md 以获取完整的 API 参考。
+description_en: "Build and deploy autonomous AI agents using OpenServ SDK (@openserv-labs/sdk). Important - be sure to read the companion skill openserv-client next to this skill, as both packages are required to build and run agents. openserv-client covers the full platform API for multi-agent workflows and ERC-8004 on-chain identity. Read Reference.md for the full API reference."
+description_ar: "بناء ونشر وكلاء ذكاء اصطناعي مستقلين باستخدام OpenServ SDK (@openserv-labs/sdk). معلومات مهمة - تأكد من قراءة المهارة المرافقة openserv-client بجانب هذه المهارة، لأن بناء وتشغيل الوكلاء يتطلب هاتين الحزمتين. يغطي openserv-client API الكامل للمنصة لسير عمل الوكلاء المتعددين والهوية على السلسلة ERC-8004. اقرأ Reference.md للحصول على مرجع API الكامل."
+description_ms: "Bina dan gunakan ejen AI autonomi menggunakan OpenServ SDK (@openserv-labs/sdk). Maklumat penting - pastikan anda membaca Kemahiran pendamping openserv-client di sebelah Kemahiran ini, kerana kedua-dua pakej diperlukan untuk membina dan menjalankan ejen. openserv-client merangkumi platform API penuh untuk Aliran Kerja proses berbilang ejen dan identiti rantaian ERC-8004. Baca Reference.md untuk rujukan API penuh."
+description_vi: "Xây dựng và triển khai tác nhân AI tự chủ bằng OpenServ SDK (@openserv-labs/sdk). Thông tin quan trọng - hãy nhớ đọc Kỹ năng đồng hành openserv-client bên cạnh Kỹ năng này, vì cần cả hai gói để xây dựng và chạy tác nhân. openserv-client bao gồm toàn bộ nền tảng API cho Quy trình trình đa tác nhân và danh tính on-chain ERC-8004. Đọc Reference.md để có tham chiếu API đầy đủ."
 
 ---
 

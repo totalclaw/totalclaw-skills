@@ -1,6 +1,10 @@
 ---
 name: portfolio-manager
 description: Comprehensive portfolio analysis using Alpaca MCP Server integration to fetch holdings and positions, then analyze asset allocation, risk metrics, individual stock positions, diversification, and generate rebalancing recommendations. Use when user requests portfolio review, position analysis, risk assessment, performance evaluation, or rebalancing suggestions for their brokerage account.
+description_zh: "通过 Alpaca MCP Server 集成获取持仓和头寸，进行全面的投资组合分析，然后分析资产配置、风险指标、个股头寸、分散化程度，并生成再平衡建议。当用户请求对其经纪账户进行投资组合审查、头寸分析、风险评估、绩效评估或再平衡建议时使用。"
+description_ar: "تحليل شامل للمحفظة باستخدام تكامل Alpaca MCP Server لجلب الممتلكات والمراكز، ثم تحليل توزيع الأصول ومقاييس المخاطر ومراكز الأسهم الفردية والتنويع، وإنشاء توصيات إعادة التوازن. استخدم عندما يطلب المستخدم مراجعة المحفظة أو تحليل المراكز أو تقييم المخاطر أو تقييم الأداء أو اقتراحات إعادة التوازن لحسابه الوسيط."
+description_ms: "Analisis portfolio menyeluruh menggunakan integrasi Alpaca MCP Server untuk mendapatkan pegangan dan posisi, kemudian menganalisis peruntukan aset, metrik risiko, posisi saham individu, kepelbagaian, dan menjana cadangan pengimbangan semula. Gunakan apabila pengguna meminta semakan portfolio, analisis posisi, penilaian risiko, penilaian prestasi, atau cadangan pengimbangan semula untuk akaun broker mereka."
+description_vi: "Phân tích danh mục đầu tư toàn diện bằng tích hợp Alpaca MCP Server để lấy các khoản nắm giữ và vị thế, sau đó phân tích phân bổ tài sản, chỉ số rủi ro, vị thế từng cổ phiếu, đa dạng hóa và tạo khuyến nghị tái cân bằng. Dùng khi người dùng yêu cầu đánh giá danh mục, phân tích vị thế, đánh giá rủi ro, đánh giá hiệu suất hoặc gợi ý tái cân bằng cho tài khoản môi giới của họ."
 ---
 
 # Portfolio Manager

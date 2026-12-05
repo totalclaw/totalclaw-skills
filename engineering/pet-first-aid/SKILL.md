@@ -1,6 +1,10 @@
 ---
 name: pet-first-aid
 description: 狗和猫的紧急急救和健康评估。当某人的宠物受伤、窒息、可能吃了有毒的东西、过热时，或者当主人需要决定是紧急就医还是可以等待时，请使用。
+description_en: "Emergency first aid and health assessment for dogs and cats. Use when someone's pet is injured, choking, may have eaten something poisonous, overheated, or when the owner needs to decide whether emergency medical attention is needed or if it can wait."
+description_ar: "الإسعافات الأولية الطارئة والتقييم الصحي للكلاب والقطط. يُستخدم عندما يتعرض حيوان أليف لشخص ما للإصابة، أو الاختناق، أو تناول شيء سام، أو ارتفاع درجة حرارته، أو عندما يحتاج المالك إلى اتخاذ قرار بشأن ما إذا كانت هناك حاجة إلى رعاية طبية طارئة أو ما إذا كان يمكنه الانتظار."
+description_ms: "Pertolongan cemas kecemasan dan penilaian kesihatan untuk anjing dan kucing. Gunakan apabila haiwan peliharaan seseorang cedera, tercekik, mungkin termakan benda beracun, terlalu panas, atau apabila pemilik perlu memutuskan sama ada perlu rawatan kecemasan atau boleh tunggu."
+description_vi: "Sơ cứu khẩn cấp và đánh giá sức khỏe cho chó và mèo. Sử dụng khi thú cưng của ai đó bị thương, nghẹt thở, có thể đã ăn phải chất độc, bị quá nhiệt, hoặc khi chủ nuôi cần quyết định nên đi cấp cứu ngay hay có thể chờ đợi."
 metadata:
   category: life
   tagline: >-

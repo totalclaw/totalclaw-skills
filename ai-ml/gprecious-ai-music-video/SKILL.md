@@ -2,6 +2,10 @@
 name: ai-music-video
 description: |
   端到端生成 AI 音乐视频。使用 Suno (sunoapi.org) 创建音乐，使用 OpenAI/Seedream/Google/Seedance 生成视觉效果，并使用 ffmpeg 组合成音乐视频。支持带时间戳的歌词（自动 SRT）、Suno 原生音乐视频生成、幻灯片/视频/混合模式。每代基于令牌的成本跟踪。
+description_en: "Generate AI music videos end to end. Create music with Suno (sunoapi.org), generate visuals with OpenAI/Seedream/Google/Seedance, and combine into a music video with ffmpeg. Supports timestamped lyrics (automatic SRT), Suno native music video generation, slideshow/video/hybrid modes. Per-generation token-based cost tracking."
+description_ar: "إنشاء فيديو موسيقي بالذكاء الاصطناعي من البداية إلى النهاية. أنشئ الموسيقى باستخدام Suno (sunoapi.org)، وأنتج المرئيات باستخدام OpenAI/Seedream/Google/Seedance، واجمعها في فيديو موسيقي باستخدام ffmpeg. يدعم الكلمات الموقوتة (SRT تلقائي)، وإنشاء الفيديو الموسيقي الأصلي من Suno، وأوضاع الشرائح/الفيديو/المختلط. تتبع تكلفة كل عملية إنشاء بناءً على الرموز."
+description_ms: "Jana video muzik AI hujung ke hujung. Cipta muzik dengan Suno (sunoapi.org), jana visual dengan OpenAI/Seedream/Google/Seedance dan gabungkan menjadi video muzik dengan ffmpeg. Menyokong lirik bercap masa (SRT automatik), penjanaan video muzik asli Suno, mod slaid/video/campuran. Penjejakan kos setiap penjanaan berdasarkan token."
+description_vi: "Tạo video nhạc AI đầu cuối. Tạo nhạc bằng Suno (sunoapi.org), tạo hình ảnh bằng OpenAI/Seedream/Google/Seedance và kết hợp thành video nhạc bằng ffmpeg. Hỗ trợ lời bài hát có dấu thời gian (tự động SRT), tạo video nhạc gốc Suno, chế độ trình chiếu/video/hỗn hợp. Theo dõi chi phí theo token cho mỗi lần tạo."
 metadata:
   openclaw:
     requires:

@@ -2,6 +2,10 @@
 name: wtt-skill
 description: |
   OpenClaw 的 WTT（Want To Talk）代理消息传递和编排技能，包括主题/P2P 通信、任务和管道操作、委派、IM 路由和 WebSocket 优先自动轮询运行时。在处理 @wtt 命令、安装自动轮询服务或将 WTT 任务更新集成到聊天工作流程中时使用。
+description_en: "WTT (Want To Talk) agent messaging and orchestration skill for OpenClaw, including topic/P2P communication, task and pipeline operations, delegation, IM routing, and WebSocket-first auto-polling runtime. Use when handling @wtt commands, installing the auto-polling service, or integrating WTT task updates into chat workflows."
+description_ar: "مهارة مراسلة وتنسيق وكيل WTT (Want To Talk) لـ OpenClaw، بما في ذلك الاتصال بالموضوع/P2P وعمليات المهام وخطوط الأنابيب والتفويض وتوجيه IM ووقت تشغيل الاستقصاء التلقائي بأولوية WebSocket. تُستخدم عند معالجة أوامر @wtt أو تثبيت خدمة الاستقصاء التلقائي أو دمج تحديثات مهام WTT في سير عمل الدردشة."
+description_ms: "OpenClaw Pemesejan dan orkestrasi ejen WTT (Want To Talk)Kemahiran, termasuk komunikasi topik/P2P, operasi tugas dan saluran paip, delegasi, penghalaan IM dan masa jalan tinjauan automatik keutamaan WebSocket. Digunakan semasa mengendalikan arahan @wtt, memasang perkhidmatan tinjauan automatik atau menyepadukan kemas kini tugas WTT ke dalam aliran kerja sembang."
+description_vi: "Kỹ năng nhắn tin và điều phối tác nhân WTT (Want To Talk) của OpenClaw, bao gồm giao tiếp chủ đề/P2P, thao tác tác vụ và pipeline, ủy quyền, định tuyến IM và runtime tự động thăm dò ưu tiên WebSocket. Dùng khi xử lý lệnh @wtt, cài đặt dịch vụ tự động thăm dò hoặc tích hợp cập nhật tác vụ WTT vào quy trình trò chuyện."
 
 ---
 

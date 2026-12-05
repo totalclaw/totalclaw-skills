@@ -1,6 +1,14 @@
 ---
 name: capability-evolver
 description: 人工智能代理的自我进化引擎。分析运行时历史记录以识别改进并引入随机“突变”以打破局部最优。
+description_en: >-
+  Self-evolution engine for artificial intelligence agents. Analyze runtime history to identify improvements and introduce random "mutations" to break local optima.
+description_ar: >-
+  محرك التطور الذاتي لعملاء الذكاء الاصطناعي. قم بتحليل سجل وقت التشغيل لتحديد التحسينات وإدخال "طفرات" عشوائية لكسر الأمثل المحلي.
+description_ms: >-
+  Enjin kendiri untuk ejen AI. Analisis sejarah masa jalan untuk mengenal pasti penambahbaikan dan perkenalkan "mutasi" rawak untuk memecahkan optimum setempat.
+description_vi: >-
+  Công cụ tự tiến hóa cho tác nhân AI. Phân tích lịch sử thời gian chạy để xác định cải tiến và đưa vào các "đột biến" ngẫu nhiên để phá vỡ tối ưu cục bộ.
 tags: [meta, ai, self-improvement, core]
 ---
 

@@ -1,6 +1,13 @@
 ---
 name: AI Trend Hunter Pro - Automated Content Agent
 description: 一款高性能自动化代理，可将全球趋势转化为 X (Twitter)、小红书和 LinkedIn 的病毒式社交媒体帖子 - 建立在技术影响者“工具猎人 Yusef”所使用的精确抓取逻辑的基础上。
+description_en: >-
+  A high-performance automated agent that turns global trends into viral social media posts for X (Twitter), Xiaohongshu and LinkedIn - built on the precise scraping logic used by tech influencer "Tool Hunter Yusef".
+description_ar: >-
+  وكيل آلي عالي الأداء يحول الاتجاهات العالمية إلى منشورات على وسائل التواصل الاجتماعي سريعة الانتشار لـ X (Twitter) وXiaohongshu وLinkedIn - مبني على منطق الاستخلاص الدقيق الذي يستخدمه المؤثر التكنولوجي "Tool Hunter Yusef".
+description_ms: >-
+  Ejen automasi berprestasi tinggi yang menukar trend global menjadi siaran media sosial viral di X (Twitter), Xiaohongshu dan LinkedIn - dibina berdasarkan logik pengekstrakan tepat yang digunakan oleh pempengaruh teknologi "Tool Hunter Yusef".
+description_vi: "Một tác nhân tự động hóa hiệu suất cao, có thể biến xu hướng toàn cầu thành các bài đăng mạng xã hội lan truyền trên X (Twitter), Xiaohongshu và LinkedIn - được xây dựng trên logic thu thập chính xác mà người có ảnh hưởng công nghệ “Thợ săn công cụ Yusef” sử dụng."
 
 ---
 

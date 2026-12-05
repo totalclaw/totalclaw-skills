@@ -3,6 +3,14 @@ name: serp-analysis
 version: "3.0.0"
 description: |
   当用户要求“分析搜索结果”、“SERP 分析”、“排名是什么”、“SERP 功能”、“为什么此页面排名”、“此查询的第一页是什么”、“谁对此关键字排名”或“Google 显示什么”时，应使用此技能。分析搜索引擎结果页面 (SERP)，以了解排名因素、SERP 功能、用户意图模式和 AI 概述触发器。对于理解排名所需的内容至关重要。要跟踪一段时间内的排名，请参阅排名跟踪器。有关关键字发现，请参阅关键字研究。
+description_en: >-
+  Use this skill when the user asks to "analyze search results," "SERP analysis," "what are the rankings," "SERP features," "why does this page rank," "what's on the first page for this query," "who ranks for this keyword," or "what does Google show." Analyze search engine results pages (SERPs) to understand ranking factors, SERP features, user intent patterns, and AI Overview triggers. Essential for understanding what content is needed to rank. To track rankings over time, see rank-tracker. For keyword discovery, see keyword-research.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تحليل نتائج البحث" أو "تحليل SERP" أو "ما هو الترتيب" أو "ميزات SERP" أو "لماذا تترتب هذه الصفحة" أو "ما هي الصفحة الأولى لهذا الاستعلام" أو "من يترتب لهذه الكلمة المفتاحية" أو "ماذا يعرض Google". تحليل صفحات نتائج محركات البحث (SERP) لفهم عوامل الترتيب وميزات SERP وأنماط نية المستخدم ومحفزات النظرة العامة بالذكاء الاصطناعي. أمر بالغ الأهمية لفهم المحتوى المطلوب للترتيب. لتتبع الترتيب بمرور الوقت، راجع متتبع الترتيب. لاكتشاف الكلمات المفتاحية، راجع بحث الكلمات المفتاحية.
+description_ms: >-
+  Apabila pengguna meminta "analisis hasil carian", "analisis SERP", "apakah kedudukan", "ciri SERP", "mengapa halaman ini menduduki tempat", "apakah halaman pertama untuk pertanyaan ini", "siapa menduduki tempat untuk kata kunci ini" atau "apa yang dipaparkan Google", gunakan Kemahiran ini. Analisis halaman hasil carian Enjin (SERP) untuk memahami faktor kedudukan, ciri SERP, corak niat pengguna dan pencetus gambaran keseluruhan AI. Penting untuk memahami kandungan yang diperlukan untuk kedudukan. Untuk menjejak kedudukan dari semasa ke semasa, rujuk penjejak kedudukan. Untuk penemuan kata kunci, rujuk penyelidikan kata kunci.
+description_vi: >-
+  Khi người dùng yêu cầu "phân tích kết quả tìm kiếm", "phân tích SERP", "thứ hạng là gì", "tính năng SERP", "tại sao trang này xếp hạng", "trang đầu tiên cho truy vấn này là gì", "ai xếp hạng cho từ khóa này" hoặc "Google hiển thị gì", hãy sử dụng Kỹ năng này. Phân tích trang kết quả tìm kiếm Công cụ (SERP) để hiểu các yếu tố xếp hạng, tính năng SERP, mẫu ý định người dùng và yếu tố kích hoạt AI Overview. Rất quan trọng để hiểu nội dung cần thiết cho xếp hạng. Để theo dõi thứ hạng theo thời gian, hãy xem trình theo dõi thứ hạng. Để khám phá từ khóa, hãy xem nghiên cứu từ khóa.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 allowed-tools: WebFetch

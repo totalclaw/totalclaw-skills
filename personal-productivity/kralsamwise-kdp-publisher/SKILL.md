@@ -1,6 +1,10 @@
 ---
 name: kdp-publisher
 description: 帮助代理创建、格式化儿童书籍和活动书籍并将其发布到 Amazon KDP。涵盖从故事提示到 PDF 组装、封面创建和上传指导的完整流程。触发 KDP 出版、儿童图书创作、活动图书生成、图书格式化、亚马逊自助出版和图书封面设计。
+description_en: "Help agents create, format, and publish children's and activity books to Amazon KDP. Covering the entire process from story prompt to PDF assembly, cover creation, and uploading instructions. Trigger KDP publishing, children's book creation, active book generation, book formatting, Amazon self-publishing and book cover design."
+description_ar: "ساعد الوكلاء في إنشاء كتب الأطفال والأنشطة وتنسيقها ونشرها على Amazon KDP. تغطية العملية بأكملها بدءًا من مطالبة القصة وحتى تجميع PDF وإنشاء الغلاف وتعليمات التحميل. إطلاق نشر KDP، وإنشاء كتب الأطفال، وتوليد الكتب النشطة، وتنسيق الكتب، والنشر الذاتي على موقع أمازون، وتصميم أغلفة الكتب."
+description_ms: "Bantu ejen mencipta, memformat buku kanak-kanak dan buku aktiviti serta menerbitkannya ke Amazon KDP. Merangkumi aliran kerja penuh daripada gesaan cerita hingga pemasangan PDF, penciptaan kulit dan panduan muat naik. Mencetuskan penerbitan KDP, penciptaan buku kanak-kanak, penjanaan buku aktiviti, pemformatan buku, penerbitan sendiri Amazon dan reka bentuk kulit buku."
+description_vi: "Giúp tác nhân tạo, định dạng sách thiếu nhi và sách hoạt động rồi xuất bản lên Amazon KDP. Bao gồm toàn bộ quy trình từ gợi ý câu chuyện đến lắp ghép PDF, tạo bìa và hướng dẫn tải lên. Kích hoạt khi xuất bản KDP, sáng tác sách thiếu nhi, tạo sách hoạt động, định dạng sách, tự xuất bản Amazon và thiết kế bìa sách."
 
 ---
 

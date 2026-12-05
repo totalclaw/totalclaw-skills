@@ -1,6 +1,10 @@
 ---
 name: gutcheck
 description: GutCheck - 消化健康跟踪应用程序，具有个性化见解和数据驱动的建议。帮助用户了解食物敏感性并优化肠道健康。
+description_en: "GutCheck - Digestive health tracking app with personalized insights and data-driven recommendations. Help users understand food sensitivities and optimize gut health."
+description_ar: "GutCheck - تطبيق لتتبع صحة الجهاز الهضمي مع رؤى مخصصة وتوصيات تعتمد على البيانات. ساعد المستخدمين على فهم الحساسيات الغذائية وتحسين صحة الأمعاء."
+description_ms: "GutCheck - Aplikasi penjejakan kesihatan pencernaan dengan pandangan peribadi dan cadangan berasaskan data. Membantu pengguna memahami sensitiviti makanan dan mengoptimumkan kesihatan usus."
+description_vi: "GutCheck - Ứng dụng theo dõi sức khỏe tiêu hóa với thông tin chi tiết cá nhân hóa và đề xuất dựa trên dữ liệu. Giúp người dùng hiểu độ nhạy cảm với thực phẩm và tối ưu sức khỏe đường ruột."
 metadata:
   {
     "openclaw":

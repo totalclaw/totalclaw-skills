@@ -2,6 +2,10 @@
 name: self-improvement
 description: |
   护根自我改进 — 让您的代理成长🌱。通过 Mulch 记录学习内容，从而使专业知识在各个课程中得到复合。在以下情况下使用：命令/工具失败、用户纠正您、缺少功能、API 失败、知识错误或找到更好的方法。在会话开始时运行覆盖物；完成前覆盖记录。好处：更好、更一致的编码、改进的体验、更少的幻觉。
+description_en: "Mulch self-improvement — let your agent grow 🌱. Record learnings through Mulch so expertise compounds across sessions. Use when: a command/tool fails, the user corrects you, a feature is missing, API fails, knowledge is wrong, or a better way is found. Run mulch at session start; record mulch before finishing. Benefits: better, more consistent coding, improved experience, fewer hallucinations."
+description_ar: "التحسين الذاتي بالـ mulch — دع وكيلك ينمو 🌱. سجّل الدروس عبر Mulch لتتراكم الخبرة عبر الدورات. يُستخدم عندما: تفشل أمر/أداة، أو يصححك المستخدم، أو تنقص ميزة، أو يفشل API، أو تكون المعرفة خاطئة، أو تجد طريقة أفضل. شغّل mulch في بداية الجلسة؛ وسجّل قبل الإنهاء. الفوائد: برمجة أفضل وأكثر اتساقًا، وتجربة محسّنة، وهلوسة أقل."
+description_ms: "Penambahbaikan kendiri Mulch — biarkan ejen anda berkembang🌱. Rekod pembelajaran melalui Mulch supaya kepakaran terkumpul merentas kursus. Gunakan apabila: arahan/alat gagal, pengguna membetulkan anda, ciri tiada, API gagal, pengetahuan salah atau cara lebih baik ditemui. Jalankan mulch pada permulaan Sesi; rekod mulch sebelum selesai. Faedah: pengekodan lebih baik dan konsisten, pengalaman lebih baik, kurang halusinasi."
+description_vi: "Tự cải thiện lớp phủ — giúp tác nhân của bạn phát triển🌱. Ghi lại nội dung học được qua Mulch để kiến thức chuyên môn tích lũy qua các khóa học. Dùng khi: lệnh/công cụ thất bại, người dùng sửa bạn, thiếu tính năng, API thất bại, kiến thức sai hoặc tìm được cách tốt hơn. Chạy lớp phủ khi bắt đầu Phiên; ghi lớp phủ trước khi hoàn thành. Lợi ích: viết mã tốt hơn, nhất quán hơn, trải nghiệm cải thiện, ít ảo giác hơn."
 metadata:
 ---
 

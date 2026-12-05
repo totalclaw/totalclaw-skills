@@ -1,6 +1,10 @@
 ---
 name: product-analytics
 description: 在定义产品 KPI、构建指标仪表板、运行群组或保留分析或解释跨产品阶段的功能采用趋势时使用。
+description_en: "Use when defining product KPIs, building metric dashboards, running cohort or retention analytics, or interpreting feature adoption trends across product stages."
+description_ar: "يُستخدم عند تحديد مؤشرات الأداء الرئيسية للمنتج، أو إنشاء لوحات معلومات مترية، أو تشغيل تحليلات المجموعة أو الاحتفاظ، أو تفسير اتجاهات اعتماد الميزات عبر مراحل المنتج."
+description_ms: "Gunakan semasa mentakrifkan KPI produk, membina papan pemuka metrik, menjalankan analisis kohort atau pengekalan, atau menerangkan trend penggunaan ciri merentas peringkat produk."
+description_vi: "Sử dụng khi xác định KPI sản phẩm, xây dựng bảng điều khiển chỉ số, chạy phân tích nhóm hoặc giữ chân, hoặc giải thích xu hướng áp dụng tính năng qua các giai đoạn sản phẩm."
 
 ---
 

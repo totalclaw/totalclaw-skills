@@ -1,6 +1,10 @@
 ---
 name: markdown-fetch
 description: "使用 Cloudflare 的 Markdown for Agents 优化 Web 获取，将令牌消耗减少约 80%"
+description_en: "Optimize web fetching using Cloudflare's Markdown for Agents, reducing token consumption by ~80%"
+description_ar: "تحسين جلب الويب باستخدام Markdown الخاص بـ Cloudflare للوكلاء، مما يقلل من استهلاك الرمز المميز بنسبة 80% تقريبًا"
+description_ms: "Optimumkan pengambilan Web menggunakan Markdown for Agents Cloudflare, mengurangkan penggunaan token kira-kira 80%"
+description_vi: "Sử dụng Markdown Cloudflare for Agents để tối ưu hóa việc tìm nạp Web, giảm mức tiêu thụ token khoảng 80%"
 version: 1.0.0
 author: howtimeschange
 ---

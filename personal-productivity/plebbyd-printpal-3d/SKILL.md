@@ -2,6 +2,10 @@
 name: printpal-3d
 description: |
   使用 PrintPal API 根据图像或文本提示生成用于 3D 打印的 3D 模型。当用户想要创建 3D 可打印模型、将图像转换为 STL/GLB/OBJ 文件或从文本描述生成 3D 资源时使用。配置 WAVESPEED_API_KEY 时，支持通过 WaveSpeed 进行文本到图像转换。适用于直接粘贴到聊天中的文件路径、URL 或图像。
+description_en: "Generate 3D models for 3D printing from images or text prompts with the PrintPal API. Use when the user wants to create 3D printable models, convert images to STL/GLB/OBJ files, or generate 3D assets from text descriptions. Supports text-to-image conversion via WaveSpeed when WAVESPEED_API_KEY is configured. Works with file paths pasted directly into chat, URL, or images."
+description_ar: "أنشئ نماذج ثلاثية الأبعاد للطباعة ثلاثية الأبعاد من صورة أو تلميح نصي باستخدام PrintPal API. يُستخدم عندما يريد المستخدم إنشاء نماذج ثلاثية الأبعاد قابلة للطباعة أو تحويل صور إلى ملفات STL/GLB/OBJ أو توليد أصول ثلاثية الأبعاد من وصف نصي. عند تكوين WAVESPEED_API_KEY، يدعم تحويل النص إلى صورة عبر WaveSpeed. مناسب لمسارات الملفات الملصقة مباشرة في الدردشة أو URL أو الصور."
+description_ms: "Gunakan PrintPal API untuk menjana model 3D bagi percetakan 3D berdasarkan imej atau gesaan teks. Gunakan apabila pengguna ingin mencipta model 3D boleh cetak, menukar imej kepada fail STL/GLB/OBJ atau menjana aset 3D daripada penerangan teks. Apabila mengkonfigurasi WAVESPEED_API_KEY, sokongan penukaran teks ke imej melalui WaveSpeed. Sesuai untuk laluan fail yang ditampal terus ke sembang, URL atau imej."
+description_vi: "Sử dụng PrintPal API để tạo mô hình 3D cho in 3D từ hình ảnh hoặc gợi ý văn bản. Sử dụng khi người dùng muốn tạo mô hình in 3D, chuyển hình ảnh thành tệp STL/GLB/OBJ hoặc tạo tài nguyên 3D từ mô tả văn bản. Khi cấu hình WAVESPEED_API_KEY, hỗ trợ chuyển văn bản thành hình ảnh qua WaveSpeed. Phù hợp với đường dẫn tệp dán trực tiếp vào trò chuyện, URL hoặc hình ảnh."
 credentials:
   - name: PRINTPAL_API_KEY
     required: true

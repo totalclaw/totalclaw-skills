@@ -1,6 +1,10 @@
 ---
 name: swiftscholar-skill
 description: 集成 SwiftScholar HTTP API，用于搜索、提交和分析学术论文。当用户想要搜索文献、提交 PDF/URL 进行解析、检索分析、管理收藏夹或以编程方式检查 SwiftScholar 帐户使用情况时使用。
+description_en: "Integrated SwiftScholar HTTP API for searching, submitting and analyzing academic papers. Used when the user wants to search for literature, submit PDF/URL for parsing, retrieve for analysis, manage favorites, or programmatically check SwiftScholar account usage."
+description_ar: "SwiftScholar المتكامل HTTP API للبحث عن الأوراق الأكاديمية وتقديمها وتحليلها. يُستخدم عندما يريد المستخدم البحث عن الأدبيات، أو إرسال PDF/URL للتحليل، أو الاسترداد للتحليل، أو إدارة المفضلة، أو التحقق برمجيًا من استخدام حساب SwiftScholar."
+description_ms: "Integrasikan SwiftScholar HTTP API untuk mencari, menyerahkan dan menganalisis kertas akademik. Gunakan apabila pengguna ingin mencari literatur, menyerahkan PDF/URL untuk penghuraian, mendapatkan semula analisis, mengurus kegemaran atau menyemak penggunaan akaun SwiftScholar secara program."
+description_vi: "Tích hợp SwiftScholar HTTP API để tìm kiếm, gửi và phân tích bài báo học thuật. Sử dụng khi người dùng muốn tìm kiếm tài liệu, gửi PDF/URL để phân tích, truy xuất phân tích, quản lý mục yêu thích hoặc kiểm tra mức sử dụng tài khoản SwiftScholar theo chương trình."
 
 ---
 

@@ -2,6 +2,10 @@
 name: wind-site
 version: 1.1.1
 description: 风玫瑰图、某个地点的风速/风向；支持场地和城市风评估（仅数据；详细的 CFD 超出范围）。
+description_en: "Wind rose, wind speed/direction at a location; supports site and urban wind assessment (data only; detailed CFD out of scope)."
+description_ar: "ارتفاع الرياح، وسرعة/اتجاه الرياح في موقع ما؛ يدعم تقييم الموقع والرياح الحضرية (البيانات فقط؛ عقود الفروقات المفصلة خارج النطاق)."
+description_ms: "Carta angin mawar, kelajuan/arah angin di lokasi; menyokong penilaian angin tapak dan bandar (data sahaja; CFD terperinci di luar skop)."
+description_vi: "Biểu đồ hoa gió, tốc độ/hướng gió tại một địa điểm; hỗ trợ đánh giá gió cho địa điểm và thành phố (chỉ dữ liệu; CFD chi tiết nằm ngoài phạm vi)."
 author: qrost
 permissions:
   - shell:exec

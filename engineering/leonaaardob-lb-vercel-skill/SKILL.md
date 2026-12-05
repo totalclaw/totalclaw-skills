@@ -1,6 +1,10 @@
 ---
 name: vercel
 description: 使用完整的 CLI 参考来部署应用程序并管理项目。用于部署、项目、域、环境变量和实时文档访问的命令。
+description_en: "Use the complete CLI reference to deploy applications and manage projects. Commands for deployment, project, domain, environment variables, and live document access."
+description_ar: "استخدم مرجع CLI الكامل لنشر التطبيقات وإدارة المشاريع. أوامر النشر والمشروع والمجال ومتغيرات البيئة والوصول إلى المستندات المباشرة."
+description_ms: "Gunakan rujukan CLI penuh untuk menggunakan aplikasi dan mengurus projek. Arahan untuk penggunaan, projek, domain, pemboleh ubah persekitaran dan akses dokumentasi langsung."
+description_vi: "Triển khai ứng dụng và quản lý dự án bằng tài liệu tham khảo CLI đầy đủ. Các lệnh dùng để triển khai, dự án, miền, biến môi trường và truy cập tài liệu trực tiếp."
 metadata: {"clawdbot":{"emoji":"▲","requires":{"bins":["vercel","curl"]}}}
 ---
 

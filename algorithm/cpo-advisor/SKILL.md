@@ -2,6 +2,10 @@
 name: "cpo-advisor"
 description: |
   规模化公司的产品领先地位。产品愿景、产品组合策略、产品市场契合度和产品组织设计。在设定产品愿景、管理产品组合、衡量 PMF、设计产品团队、在产品组合级别确定优先级、向董事会报告产品时，或者在用户提及 CPO、产品策略、产品市场契合度、产品组织、产品组合优先级或路线图策略时使用。
+description_en: "Product leadership for scaling companies. Product vision, portfolio strategy, product-market fit, and product org design. Use when setting product vision, managing a product portfolio, measuring PMF, designing product teams, prioritizing at the portfolio level, reporting to the board on product, or when the user mentions CPO, product strategy, product-market fit, product org, portfolio prioritization, or roadmap strategy."
+description_ar: "الريادة في المنتجات للشركات النامية. رؤية المنتج، استراتيجية المحفظة، ملاءمة المنتج للسوق، وتصميم تنظيم المنتج. استخدمها عند تحديد رؤية المنتج، أو إدارة محفظة المنتجات، أو قياس PMF، أو تصميم فرق المنتج، أو تحديد الأولويات على مستوى المحفظة، أو تقديم تقارير المنتج إلى مجلس الإدارة، أو عندما يذكر المستخدم CPO أو استراتيجية المنتج أو ملاءمة المنتج للسوق أو تنظيم المنتج أو أولويات محفظة المنتجات أو استراتيجية خارطة الطريق."
+description_ms: "Kepimpinan produk syarikat berskala besar. Visi produk, strategi portfolio produk, kesesuaian pasaran produk dan reka bentuk organisasi produk. Digunakan semasa menetapkan visi produk, mengurus portfolio produk, mengukur PMF, mereka bentuk pasukan produk, menetapkan keutamaan di peringkat portfolio produk, melaporkan produk kepada lembaga pengarah, atau apabila pengguna menyebut CPO, strategi produk, kesesuaian pasaran produk, organisasi produk, keutamaan portfolio produk atau strategi peta jalan."
+description_vi: "Vị thế dẫn đầu sản phẩm của công ty quy mô lớn. Tầm nhìn sản phẩm, chiến lược danh mục sản phẩm, độ phù hợp sản phẩm - thị trường và thiết kế tổ chức sản phẩm. Dùng khi đặt tầm nhìn sản phẩm, quản lý danh mục sản phẩm, đo lường PMF, thiết kế đội ngũ sản phẩm, xác định ưu tiên ở cấp danh mục sản phẩm, báo cáo sản phẩm lên hội đồng quản trị, hoặc khi người dùng nhắc đến CPO, chiến lược sản phẩm, độ phù hợp sản phẩm - thị trường, tổ chức sản phẩm, ưu tiên danh mục sản phẩm hay chiến lược lộ trình."
 license: MIT
 metadata:
   version: 1.0.0

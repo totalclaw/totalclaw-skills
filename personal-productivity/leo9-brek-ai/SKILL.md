@@ -1,6 +1,10 @@
 ---
 name: brek-ai-skill
 description: 与 Brek Partner Core Chat API 集成，实现酒店搜索和预订助理流程。当客服人员需要创建或继续 Brek 聊天会话、安全发送用户事件、实施反滥用呼叫控制以及运行付款设置或付款确认而不收集原始卡数据时使用。
+description_en: "Integrates with Brek Partner Core Chat API for hotel search and booking assistant processes. Used when agents need to create or continue a chat chat, send user events securely, implement anti-abuse call controls, and run payments or payment confirmations without collecting original card data."
+description_ar: "يتكامل مع Brek Partner Core Chat API لعمليات البحث عن الفنادق ومساعد الحجز. يتم استخدامه عندما يحتاج الوكلاء إلى إنشاء محادثة دردشة أو متابعتها، وإرسال أحداث المستخدم بشكل آمن، وتنفيذ ضوابط الاتصال لمكافحة إساءة الاستخدام، وتشغيل المدفوعات أو تأكيدات الدفع دون جمع بيانات البطاقة الأصلية."
+description_ms: "Bersepadu dengan Brek Partner Core Chat API untuk aliran pembantu carian dan tempahan hotel. Digunakan apabila kakitangan perkhidmatan perlu mencipta atau meneruskan Sesi sembang Brek, menghantar peristiwa pengguna dengan selamat, melaksanakan kawalan panggilan anti-penyalahgunaan dan menjalankan Tetapan pembayaran atau pengesahan pembayaran tanpa mengumpul data kad mentah."
+description_vi: "Tích hợp với Brek Partner Core Chat API để thực hiện quy trình trợ lý tìm kiếm và đặt phòng khách sạn. Dùng khi nhân viên hỗ trợ cần tạo hoặc tiếp tục Phiên trò chuyện Brek, gửi sự kiện người dùng an toàn, triển khai kiểm soát cuộc gọi chống lạm dụng và chạy Cài đặt thanh toán hoặc xác nhận thanh toán mà không thu thập dữ liệu thẻ gốc."
 metadata:
   required_env_vars: BREK_BASE_URL,BREK_PARTNER_API_KEY
   primary_credential: BREK_PARTNER_API_KEY

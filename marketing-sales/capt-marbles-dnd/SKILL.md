@@ -1,6 +1,10 @@
 ---
 name: dnd
 description: "适用于玩家和 DM 的 D&D 5e 工具包。掷骰子、查找咒语和怪物、生成角色、创造遭遇并生成 NPC。使用官方 D&D 5e SRD API。"
+description_en: "A D&D 5e toolkit for players and DMs. Roll dice, find spells and monsters, spawn Role, create encounters, and spawn NPCs. Use the official D&D 5e SRD API."
+description_ar: "مجموعة أدوات D&D 5e للاعبين والرسائل المباشرة. قم برمي النرد، وابحث عن التعاويذ والوحوش، وانشر دور، وأنشئ لقاءات، وأنشئ الشخصيات غير القابلة للعب. استخدم D&D 5e SRD الرسمي API."
+description_ms: "Kit alat D&D 5e untuk pemain dan DM. Lempar dadu, cari mantera dan raksasa, jana Peranan, cipta pertemuan dan jana NPC. Menggunakan API SRD D&D 5e rasmi."
+description_vi: "Bộ công cụ D&D 5e cho người chơi và DM. Tung xúc xắc, tra cứu phép thuật và quái vật, tạo Vai trò, tạo cuộc gặp gỡ và sinh NPC. Sử dụng API SRD D&D 5e chính thức."
 version: 1.0.0
 author: captmarbles
 ---

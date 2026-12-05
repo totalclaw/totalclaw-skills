@@ -1,6 +1,10 @@
 ---
 name: arxiv-paper-processor
 description: 带有手动语言参数的纯工具论文处理技能：支持多篇论文的批量工件下载或单篇论文下载，然后模型手动读取源文件/PDF并以所选语言编写summary.md。当每篇论文的理解应该由模型驱动而不是脚本生成时使用。
+description_en: "Pure tool paper processing Skill with manual language parameters: supports batch artifact download of multiple papers or single paper download, then the model manually reads the source file/PDF and writes summary.md in the selected language. Used when the understanding of each paper should be model-driven rather than script-generated."
+description_ar: "معالجة الورق بأداة خالصة مهارة بمعلمات اللغة اليدوية: تدعم تنزيل مجموعة من الأوراق المتعددة أو تنزيل ورقة واحدة، ثم يقرأ النموذج الملف المصدر/PDF يدويًا ويكتب Summary.md باللغة المحددة. يتم استخدامه عندما يجب أن يكون فهم كل ورقة مستندًا إلى النموذج بدلاً من إنشاء البرنامج النصي."
+description_ms: "Pemprosesan kertas alat tulen dengan parameter bahasa manual Kemahiran: menyokong muat turun artifak kelompok berbilang kertas atau muat turun kertas tunggal, kemudian model membaca fail sumber/PDF secara manual dan menulis summary.md dalam bahasa yang dipilih. Digunakan apabila pemahaman setiap kertas harus dipacu oleh model dan bukan dijana oleh skrip."
+description_vi: "Xử lý bài báo thuần công cụ với tham số ngôn ngữ thủ công Kỹ năng: hỗ trợ tải xuống hàng loạt tạo phẩm của nhiều bài báo hoặc tải xuống một bài báo, sau đó mô hình đọc thủ công tệp nguồn/PDF và viết summary.md bằng ngôn ngữ đã chọn. Dùng khi việc hiểu từng bài báo nên do mô hình dẫn dắt thay vì do script tạo ra."
 
 ---
 

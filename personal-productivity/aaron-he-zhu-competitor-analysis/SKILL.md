@@ -3,6 +3,14 @@ name: competitor-analysis
 version: "3.0.0"
 description: |
   当用户要求“分析竞争对手”、“竞争对手 SEO”、“谁排名”、“竞争分析”、“我的竞争对手在做什么”、“他们做了什么不同”、“为什么他们排名更高”或“监视竞争对手 SEO”时，应该使用此技能。分析竞争对手的 SEO 和 GEO 策略，包括其排名关键词、内容方法、反向链接配置文件和 AI 引用模式。揭示超越竞争对手的机会。对于以内容为中心的差距分析，请参阅内容差距分析。有关链接配置文件的详细信息，请参阅反向链接分析器。
+description_en: >-
+  Use this skill when the user asks to "analyze competitors," "competitor SEO," "who ranks," "competitive analysis," "what are my competitors doing," "what did they do differently," "why do they rank higher," or "monitor competitor SEO." Analyze competitors' SEO and GEO strategies, including their ranking keywords, content approaches, backlink profiles, and AI citation patterns. Reveal opportunities to outperform competitors. For content-focused gap analysis, see content-gap-analysis. For link profile details, see backlink-analyzer.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تحليل المنافسين" أو "SEO المنافسين" أو "من يترتب" أو "تحليل المنافسة" أو "ماذا يفعل منافسي" أو "ما الذي فعلوه بشكل مختلف" أو "لماذا يترتبون أعلى" أو "مراقبة SEO المنافسين". تحليل استراتيجيات SEO وGEO للمنافسين، بما في ذلك كلماتهم المفتاحية المرتبة ونهج المحتوى وملفات الروابط الخلفية وأنماط الاستشهاد بالذكاء الاصطناعي. كشف الفرص للتغلب على المنافسين. لتحليل الفجوات المتمركز حول المحتوى، راجع تحليل فجوات المحتوى. لتفاصيل ملفات الروابط، راجع محلل الروابط الخلفية.
+description_ms: >-
+  Apabila pengguna meminta "analisis pesaing", "SEO pesaing", "siapa menduduki tempat", "analisis persaingan", "apa yang pesaing saya lakukan", "apa yang mereka lakukan berbeza", "mengapa mereka menduduki tempat lebih tinggi" atau "pantau SEO pesaing", gunakan Kemahiran ini. Analisis strategi SEO dan GEO pesaing, termasuk kata kunci kedudukan mereka, pendekatan kandungan, profil backlink dan corak petikan AI. Dedahkan peluang untuk mengatasi pesaing. Untuk analisis jurang berfokus kandungan, rujuk analisis jurang kandungan. Untuk butiran profil pautan, rujuk penganalisis backlink.
+description_vi: >-
+  Khi người dùng yêu cầu "phân tích đối thủ", "SEO đối thủ", "ai xếp hạng", "phân tích cạnh tranh", "đối thủ của tôi đang làm gì", "họ làm khác gì", "tại sao họ xếp hạng cao hơn" hoặc "giám sát SEO đối thủ", hãy sử dụng Kỹ năng này. Phân tích chiến lược SEO và GEO của đối thủ, bao gồm từ khóa xếp hạng, cách tiếp cận nội dung, hồ sơ backlink và mẫu trích dẫn AI. Khám phá cơ hội vượt qua đối thủ. Để phân tích khoảng cách tập trung vào nội dung, hãy xem phân tích khoảng cách nội dung. Để biết chi tiết hồ sơ liên kết, hãy xem trình phân tích backlink.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

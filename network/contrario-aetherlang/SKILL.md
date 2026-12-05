@@ -1,6 +1,10 @@
 ---
 name: aetherlang
 description: 使用 AetherLang Ω DSL 执行 AI 工作流程编排流程。运行用于食谱、业务策略、市场分析、分子美食等的多步骤 AI 管道。
+description_en: "Use AetherLang Ω DSL to execute the AI Workflow programming process. Run multi-step AI pipelines for recipes, business strategies, market analysis, molecular gastronomy, and more."
+description_ar: "استخدم AetherLang Ω DSL لتنفيذ عملية برمجة AI سير العمل. قم بتشغيل مسارات الذكاء الاصطناعي متعددة الخطوات للوصفات واستراتيجيات الأعمال وتحليل السوق وفن الطهي الجزيئي والمزيد."
+description_ms: "Gunakan AetherLang Ω DSL untuk melaksanakan aliran orkestrasi AI Aliran Kerja. Jalankan saluran AI berbilang langkah untuk resipi, strategi perniagaan, analisis pasaran, gastronomi molekul dan lain-lain."
+description_vi: "Thực thi quy trình điều phối AI bằng AetherLang Ω DSL. Chạy các pipeline AI đa bước cho công thức nấu ăn, chiến lược kinh doanh, phân tích thị trường, ẩm thực phân tử, v.v."
 version: 9.9.11
 author: contrario
 homepage: https://masterswarm.net

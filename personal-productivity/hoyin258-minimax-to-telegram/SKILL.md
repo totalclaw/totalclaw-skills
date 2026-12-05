@@ -3,6 +3,10 @@ name: minimax-to-telegram
 description: |
   使用 MiniMax MCP 生成图像、音频、视频并发送到 Telegram。 
   当用户想要使用 MiniMax 创建媒体并通过 Telegram 传送时使用。
+description_en: "Generate images, audio, and video with MiniMax MCP and send to Telegram. Use when users want to create media with MiniMax and deliver it via Telegram."
+description_ar: "أنشئ صورًا وصوتًا وفيديو باستخدام MiniMax MCP وأرسلها إلى Telegram. يُستخدم عندما يريد المستخدم إنشاء وسائط باستخدام MiniMax وتسليمها عبر Telegram."
+description_ms: "Jana imej, audio, video menggunakan MiniMax MCP dan hantar ke Telegram. Gunakan apabila pengguna ingin mencipta media dengan MiniMax dan menyampaikannya melalui Telegram."
+description_vi: "Tạo hình ảnh, âm thanh, video bằng MiniMax MCP và gửi đến Telegram. Dùng khi người dùng muốn tạo phương tiện bằng MiniMax và truyền qua Telegram."
 
 ---
 

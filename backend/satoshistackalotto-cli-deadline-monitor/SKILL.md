@@ -1,6 +1,10 @@
 ---
 name: cli-deadline-monitor
 description: 用于跟踪希腊纳税截止日期的 CLI 工具（AADE、EFKA）。通过 Slack、短信、电子邮件或本地文件进行实时监控和可配置警报。
+description_en: "CLI Tool for tracking Greek tax deadlines (AADE, EFKA). Real-time monitoring and configurable alerts via Slack, SMS, email or local file."
+description_ar: "CLI أداة لتتبع المواعيد النهائية الضريبية اليونانية (AADE، EFKA). المراقبة في الوقت الفعلي والتنبيهات القابلة للتكوين عبر Slack أو الرسائل القصيرة أو البريد الإلكتروني أو الملف المحلي."
+description_ms: "Alat CLI untuk menjejak tarikh akhir cukai Greece (AADE, EFKA). Pemantauan masa nyata dan amaran boleh dikonfigurasi melalui Slack, SMS, e-mel atau fail tempatan."
+description_vi: "Công cụ CLI để theo dõi hạn nộp thuế Hy Lạp (AADE, EFKA). Giám sát thời gian thực và cảnh báo có thể cấu hình qua Slack, SMS, email hoặc tệp cục bộ."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

@@ -2,6 +2,12 @@
 name: appletv
 version: 1.0.0
 description: 通过 pyatv 控制 Apple TV。用于播放/暂停、导航、音量、启动应用程序、电源控制以及检查正在播放的内容。在“Apple TV”、“电视”、“正在播放的内容”、“暂停电视”、“播放电视”、“关闭电视”上触发。
+description_en: "Control Apple TV via pyatv. Used for play/pause, navigation, volume, launching apps, power control, and checking what's playing. Fires on Apple TV, TV, Now Playing, Pause TV, Play TV, Turn Off TV."
+description_ar: "التحكم في Apple TV عبر pyatv. يستخدم للتشغيل/الإيقاف المؤقت، والتنقل، ومستوى الصوت، وإطلاق التطبيقات، والتحكم في الطاقة، والتحقق من ما يتم تشغيله. يتم تشغيله على Apple TV، والتلفزيون، والتشغيل الآن، وإيقاف التلفزيون مؤقتًا، وتشغيل التلفزيون، وإيقاف تشغيل التلفزيون."
+description_ms: >-
+  Kawal Apple TV melalui pyatv. Untuk main/jeda, navigasi, kelantangan, lancar aplikasi, kawalan kuasa dan semak kandungan yang sedang dimainkan. Dicetuskan pada "Apple TV", "TV", "kandungan sedang dimainkan", "jeda TV", "main TV", "tutup TV".
+description_vi: >-
+  Điều khiển Apple TV qua pyatv. Dùng để phát/tạm dừng, điều hướng, âm lượng, khởi chạy ứng dụng, điều khiển nguồn và kiểm tra nội dung đang phát. Kích hoạt khi "Apple TV", "tivi", "nội dung đang phát", "tạm dừng tivi", "phát tivi", "tắt tivi".
 license: MIT
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: agentguard
 description: GoPlus AgentGuard — AI agent security guard. Automatically blocks dangerous commands, prevents data leaks, and protects secrets. Use when reviewing third-party code, auditing skills, checking for vulnerabilities, evaluating action safety, running security patrols, or viewing security logs.
+description_zh: "GoPlus AgentGuard——AI 智能体安全防护。自动拦截危险命令、防止数据泄露并保护机密。适用于审查第三方代码、审计技能、检查漏洞、评估操作安全性、运行安全巡检或查看安全日志。"
+description_ar: "GoPlus AgentGuard — حارس أمني لوكلاء الذكاء الاصطناعي. يحجب الأوامر الخطرة تلقائيًا، ويمنع تسريب البيانات، ويحمي الأسرار. استخدمه عند مراجعة شيفرة طرف ثالث، أو تدقيق المهارات، أو فحص الثغرات، أو تقييم سلامة الإجراءات، أو تشغيل دوريات أمنية، أو عرض سجلات الأمان."
+description_ms: "GoPlus AgentGuard — pengawal keselamatan ejen AI. Menyekat arahan berbahaya secara automatik, menghalang kebocoran data, dan melindungi rahsia. Gunakan semasa menyemak kod pihak ketiga, mengaudit kemahiran, menyemak kelemahan, menilai keselamatan tindakan, menjalankan rondaan keselamatan, atau melihat log keselamatan."
+description_vi: "GoPlus AgentGuard — bảo vệ an ninh cho AI agent. Tự động chặn lệnh nguy hiểm, ngăn rò rỉ dữ liệu và bảo vệ bí mật. Dùng khi xem xét mã bên thứ ba, kiểm toán kỹ năng, kiểm tra lỗ hổng, đánh giá an toàn hành động, chạy tuần tra an ninh hoặc xem nhật ký bảo mật."
 license: MIT
 compatibility: Requires Node.js 18+. Optional GoPlus API credentials for enhanced Web3 simulation.
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: twitter
 description: "!!在使用该技能之前，请确保您已经安装了所需的库！撰写病毒式、有说服力、引人入胜的推文和话题。使用网络研究在您的利基市场中找到病毒式传播的示例，然后根据经过验证的公式和 X 算法优化对写作进行建模。在创建推文、话题或 X 内容策略时使用。"
+description_en: "!!Before using this Skill, please make sure you have installed the required libraries! Write viral, persuasive, and engaging tweets and topics. Use web research to find viral examples in your niche, then model your writing based on proven formulas and X-Algorithm optimization. Use when creating tweets, topics, or X content strategies."
+description_ar: "!!قبل استخدام هذا مهارة، يرجى التأكد من تثبيت المكتبات المطلوبة! اكتب تغريدات ومواضيع فيروسية ومقنعة وجذابة. استخدم البحث على الويب للعثور على أمثلة واسعة الانتشار في مجال تخصصك، ثم قم بتصميم كتابتك بناءً على الصيغ المثبتة وتحسين خوارزمية X. يُستخدم عند إنشاء تغريدات أو مواضيع أو إستراتيجيات محتوى X."
+description_ms: "!!Sebelum menggunakan Kemahiran ini, pastikan anda telah memasang pustaka yang diperlukan! Tulis tweet dan thread yang viral, persuasif dan menarik. Gunakan penyelidikan web untuk mencari contoh viral dalam niche anda, kemudian modelkan penulisan berdasarkan formula yang terbukti dan algoritma X. Gunakan semasa mencipta tweet, thread atau strategi kandungan X."
+description_vi: "!!Trước khi sử dụng Kỹ năng này, hãy đảm bảo bạn đã cài đặt các thư viện cần thiết! Viết các tweet và chủ đề lan truyền, thuyết phục, hấp dẫn. Sử dụng nghiên cứu web để tìm các ví dụ lan truyền trong thị trường ngách của bạn, sau đó mô hình hóa bài viết dựa trên các công thức đã được chứng minh và tối ưu hóa thuật toán X. Sử dụng khi tạo tweet, chủ đề hoặc chiến lược nội dung X."
 
 ---
 

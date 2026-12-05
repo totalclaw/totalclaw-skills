@@ -5,6 +5,10 @@ description: |
   对于候选药物。用于评估药物相似性、PK 特性和
   药物发现早期的安全风险。
   关键词：ADMET、PK、毒性、药物相似性、DILI、hERG、生物利用度
+description_en: "ADMET (Absorption, Distribution, Metabolism, Excretion, Toxicity) prediction for drug candidates. Use to assess drug-likeness, PK properties, and safety risks early in drug discovery. Keywords: ADMET, PK, toxicity, drug-likeness, DILI, hERG, bioavailability"
+description_ar: "التنبؤ بـ ADMET (الامتصاص، التوزيع، الأيض، الإخراج، السمية) للمرشحين الدوائيين. يُستخدم لتقييم التشابه الدوائي وخصائص PK ومخاطر السلامة في مراحل اكتشاف الدواء المبكرة. الكلمات المفتاحية: ADMET، PK، السمية، التشابه الدوائي، DILI، hERG، التوافر الحيوي"
+description_ms: "Ramalan ADMET (penyerapan, taburan, metabolisme, perkumuhan, ketoksikan) untuk calon ubat. Digunakan untuk menilai keserupaan ubat, sifat PK dan risiko keselamatan pada peringkat awal penemuan ubat. Kata kunci: ADMET, PK, ketoksikan, keserupaan ubat, DILI, hERG, bioketersediaan"
+description_vi: "Dự đoán ADMET (hấp thụ, phân bố, chuyển hóa, thải trừ, độc tính) cho ứng viên thuốc. Dùng để đánh giá tương đồng thuốc, đặc tính PK và rủi ro an toàn giai đoạn đầu khám phá thuốc. Từ khóa: ADMET, PK, độc tính, tương đồng thuốc, DILI, hERG, sinh khả dụng"
 category: DMPK
 tags: [admet, pk, toxicity, drug-likeness, safety]
 version: 1.0.0

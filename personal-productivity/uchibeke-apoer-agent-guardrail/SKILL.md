@@ -1,6 +1,10 @@
 ---
 name: aport-guardrail
 description: AI 代理的行动前授权。在运行每个工具（shell、消息传递、git、MCP、数据导出）之前验证权限。适用于 OpenClaw、IronClaw、PicoClaw。 APort策略引擎确定性地允许或拒绝每个工具调用；代理无法跳过它。
+description_en: "Pre-action authorization for AI agents. Verify permissions before running each tool (shell, messaging, git, MCP, data export). Applies to OpenClaw, IronClaw, PicoClaw. The APort policy Engine deterministically allows or denies each tool call; the agent cannot skip it."
+description_ar: "تصريح مسبق لعملاء الذكاء الاصطناعي. تحقق من الأذونات قبل تشغيل كل أداة (shell، المراسلة، git، MCP، تصدير البيانات). ينطبق على OpenClaw، IronClaw، PicoClaw. تسمح سياسة APort محرك بشكل قاطع بكل استدعاء أداة أو ترفضه؛ لا يمكن للوكيل تخطيها."
+description_ms: "Kebenaran tindakan sebelum tindakan untuk ejen AI. Sahkan kebenaran sebelum menjalankan setiap alat (shell, pemesejan, git, MCP, eksport data). Serasi dengan OpenClaw, IronClaw, PicoClaw. Dasar APort Enjin membenarkan atau menolak setiap panggilan alat secara deterministik; ejen tidak boleh melangkaunya."
+description_vi: "Ủy quyền trước hành động cho tác nhân AI. Xác minh quyền trước khi chạy mỗi công cụ (shell, nhắn tin, git, MCP, xuất dữ liệu). Áp dụng cho OpenClaw, IronClaw, PicoClaw. Chính sách APort Công cụ cho phép hoặc từ chối mỗi lệnh gọi công cụ một cách xác định; tác nhân không thể bỏ qua nó."
 homepage: https://aport.io
 metadata: {"openclaw":{"requires":{"bins":["jq"]}}}
 ---

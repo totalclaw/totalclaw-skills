@@ -1,6 +1,10 @@
 ---
 name: agi-evolution-model
 description: 基于双环架构的AGI进化模型，通过意向性分析、人格层映射和元认知检测实现持续自我演进；当用户需要智能对话、人格定制或复杂问题求解时使用
+description_en: "The AGI evolution model based on the dual-loop architecture achieves continuous self-evolution through intention analysis, personality level mapping and metacognitive detection; used when users need intelligent chat, personality customization or complex problem solving"
+description_ar: "يحقق نموذج تطور الذكاء الاصطناعي العام (AGI) القائم على بنية الحلقة المزدوجة تطورًا ذاتيًا مستمرًا من خلال تحليل النية ورسم خرائط مستوى الشخصية والكشف وراء المعرفي؛ يتم استخدامه عندما يحتاج المستخدمون إلى معلومات المحادثة أو تخصيص الشخصية أو حل المشكلات المعقدة"
+description_ms: "Model evolusi AGI berasaskan seni bina dwi-gelung, mencapai evolusi kendiri berterusan melalui analisis intensionaliti, pemetaan lapisan personaliti dan pengesanan metakognitif; digunakan apabila pengguna memerlukan Sembang pintar, penyesuaian personaliti atau penyelesaian masalah kompleks"
+description_vi: "Mô hình tiến hóa AGI dựa trên kiến trúc vòng kép, đạt được sự tự tiến hóa liên tục thông qua phân tích ý định, ánh xạ tầng nhân cách và phát hiện siêu nhận thức; sử dụng khi người dùng cần Trò chuyện thông minh, tùy chỉnh nhân cách hoặc giải quyết vấn đề phức tạp"
 dependency:
   python: []
   system:

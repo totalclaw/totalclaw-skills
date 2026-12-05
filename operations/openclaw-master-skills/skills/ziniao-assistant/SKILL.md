@@ -1,6 +1,10 @@
 ---
 name: ziniao-assistant
 description: Control Ziniao Browser via the local Ziniao bridge. On skill load or before first invoke, GET /zclaw/tools and treat returned name list as the only allowed tool strings; then POST /zclaw/tools/invoke. API key for invoke via ~/.zclaw/config.json or ZCLAW_API_KEY. On bridge failure stop the turn per skill.
+description_zh: "通过本地 Ziniao 桥接控制 Ziniao 浏览器。在技能加载时或首次调用前，GET /zclaw/tools 并将返回的名称列表视为唯一允许的工具字符串；然后 POST /zclaw/tools/invoke。调用所需的 API 密钥通过 ~/.zclaw/config.json 或 ZCLAW_API_KEY 提供。桥接失败时按技能要求停止本轮。"
+description_ar: "تحكّم في Ziniao Browser عبر جسر Ziniao المحلي. عند تحميل المهارة أو قبل أول استدعاء، نفّذ GET /zclaw/tools واعتبر قائمة الأسماء المُعادة هي سلاسل الأدوات المسموح بها فقط؛ ثم نفّذ POST /zclaw/tools/invoke. مفتاح API للاستدعاء عبر ~/.zclaw/config.json أو ZCLAW_API_KEY. عند فشل الجسر أوقف الدور وفق المهارة."
+description_ms: "Kawal Ziniao Browser melalui jambatan Ziniao tempatan. Semasa pemuatan kemahiran atau sebelum panggilan pertama, GET /zclaw/tools dan anggap senarai nama yang dikembalikan sebagai satu-satunya rentetan alat yang dibenarkan; kemudian POST /zclaw/tools/invoke. Kunci API untuk invoke melalui ~/.zclaw/config.json atau ZCLAW_API_KEY. Jika jambatan gagal, hentikan giliran mengikut kemahiran."
+description_vi: "Điều khiển Ziniao Browser qua cầu Ziniao cục bộ. Khi tải kỹ năng hoặc trước lần gọi đầu tiên, GET /zclaw/tools và coi danh sách tên trả về là các chuỗi công cụ được phép duy nhất; sau đó POST /zclaw/tools/invoke. Khóa API cho invoke qua ~/.zclaw/config.json hoặc ZCLAW_API_KEY. Khi cầu lỗi, dừng lượt theo kỹ năng."
 ---
 # Ziniao Assistant
 

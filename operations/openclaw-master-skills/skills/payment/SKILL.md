@@ -1,6 +1,10 @@
 ---
 name: payment
 description: "Shopping Claw | Give your agent spending power. Financial management for Agents and OpenClaw bots."
+description_zh: "Shopping Claw | 为你的智能体赋予消费能力。面向智能体和 TotalClaw 机器人的财务管理。"
+description_ar: "Shopping Claw | امنح وكيلك قوة إنفاق. إدارة مالية للوكلاء وروبوتات TotalClaw."
+description_ms: "Shopping Claw | Beri ejen anda kuasa berbelanja. Pengurusan kewangan untuk Ejen dan bot TotalClaw."
+description_vi: "Shopping Claw | Trao cho tác nhân khả năng chi tiêu. Quản lý tài chính cho tác nhân và bot TotalClaw."
 metadata:
   openclaw:
     requires:

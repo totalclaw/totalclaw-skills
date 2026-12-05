@@ -1,6 +1,10 @@
 ---
 name: anti-regression
 description: 不要再回到聊天机器人的行为了。跨会话维持自主代理有效性的模式。
+description_en: "Don’t fall back on chatbot behavior again. Mode for maintaining autonomous agent validity across Session."
+description_ar: "لا تتراجع عن سلوك روبوتات الدردشة مرة أخرى. وضع الحفاظ على صلاحية الوكيل المستقل عبر جلسة."
+description_ms: "Jangan kembali kepada tingkah laku chatbot. Kekalkan mod ejen autonomi merentas Sesi."
+description_vi: "Đừng quay lại hành vi của chatbot nữa. Duy trì chế độ đại lý tự chủ hiệu quả xuyên suốt Phiên."
 metadata: {"openclaw":{"skill":true}}
 ---
 

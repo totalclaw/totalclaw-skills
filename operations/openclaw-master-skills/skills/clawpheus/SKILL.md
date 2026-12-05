@@ -1,6 +1,10 @@
 ---
 name: clawpheus
 description: Generate AI dream sequences from previous day's memories for cross-model reflection and introspection
+description_zh: "根据前一天的记忆生成 AI 梦境序列，用于跨模型反思和内省"
+description_ar: "أنشئ تسلسلات أحلام بالذكاء الاصطناعي من ذكريات اليوم السابق للتأمل والاستبطان عبر النماذج"
+description_ms: "Jana urutan mimpi AI daripada memori hari sebelumnya untuk refleksi dan introspeksi merentas model"
+description_vi: "Tạo chuỗi giấc mơ AI từ ký ức ngày hôm trước để phản tư và nội quan liên mô hình"
 user-invocable: true
 metadata: {"openclaw": {"always": false, "emoji": "🌙", "os": ["darwin", "linux", "win32"], "homepage": "https://www.clawpheus.com"}}
 ---

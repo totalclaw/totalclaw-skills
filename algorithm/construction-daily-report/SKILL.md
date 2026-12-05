@@ -1,6 +1,10 @@
 ---
 name: construction-daily-report
 description: 从非结构化输入（例如语音转录、粗略笔记或对话消息）生成结构化每日站点进度报告。
+description_en: "Generate structured daily site progress reports from unstructured input such as speech transcriptions, rough notes, or Chat messages."
+description_ar: "قم بإنشاء تقارير تقدم يومية منظمة للموقع من مدخلات غير منظمة مثل نسخ الكلام أو الملاحظات التقريبية أو رسائل المحادثة."
+description_ms: "Hasilkan laporan kemajuan tapak harian berstruktur daripada input tidak berstruktur (contohnya transkripsi suara, nota kasar atau mesej Sembang)."
+description_vi: "Tạo báo cáo tiến độ công trường hàng ngày có cấu trúc từ đầu vào phi cấu trúc (ví dụ: bản ghi âm giọng nói, ghi chú thô hoặc tin nhắn Trò chuyện)."
 version: 1.0.0
 tags: [construction, reporting, engineering, daily-report, site-engineer]
 ---

@@ -1,6 +1,10 @@
 ---
 name: pr-risk-analyzer
 description: 分析 GitHub 拉取请求的安全风险并确定 PR 是否可以安全合并。
+description_en: "Analyze the security risks of the GitHub pull request and determine whether the PR can be safely merged."
+description_ar: "قم بتحليل المخاطر الأمنية لطلب السحب GitHub وحدد ما إذا كان من الممكن دمج العلاقات العامة بأمان."
+description_ms: "Analisis risiko keselamatan permintaan tarik GitHub dan tentukan sama ada PR selamat untuk digabungkan."
+description_vi: "Phân tích rủi ro bảo mật của pull request GitHub và xác định PR có thể hợp nhất an toàn không."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: credential-manager
 description: MANDATORY security foundation for OpenClaw. Consolidate scattered API keys and credentials into a secure .env file with proper permissions. Includes GPG encryption for high-value secrets, credential rotation tracking, deep scanning, and backup hardening. Use when setting up OpenClaw, migrating credentials, auditing security, or enforcing the .env standard. This is not optional — centralized credential management is a core requirement for secure OpenClaw deployments.
+description_zh: "TotalClaw 的强制性安全基础。将分散的 API 密钥和凭据整合到具有适当权限的安全 .env 文件中。包括针对高价值密钥的 GPG 加密、凭据轮换跟踪、深度扫描和备份加固。在设置 TotalClaw、迁移凭据、审计安全性或强制执行 .env 标准时使用。这不是可选项——集中式凭据管理是安全部署 TotalClaw 的核心要求。"
+description_ar: "أساس أمني إلزامي لـ TotalClaw. اجمع مفاتيح API وبيانات الاعتماد المتناثرة في ملف .env آمن بأذونات مناسبة. يتضمن تشفير GPG للأسرار عالية القيمة، وتتبع تدوير بيانات الاعتماد، والفحص العميق، وتقوية النسخ الاحتياطي. استخدمه عند إعداد TotalClaw، أو ترحيل بيانات الاعتماد، أو تدقيق الأمان، أو فرض معيار .env. هذا ليس اختياريًا — فإدارة بيانات الاعتماد المركزية متطلب أساسي لنشر TotalClaw بشكل آمن."
+description_ms: "Asas keselamatan WAJIB untuk TotalClaw. Satukan kunci API dan kelayakan yang bertaburan ke dalam fail .env yang selamat dengan kebenaran yang betul. Termasuk penyulitan GPG untuk rahsia bernilai tinggi, penjejakan putaran kelayakan, pengimbasan mendalam, dan pengukuhan sandaran. Gunakan apabila menyediakan TotalClaw, berhijrah kelayakan, mengaudit keselamatan, atau menguatkuasakan standard .env. Ini bukan pilihan — pengurusan kelayakan berpusat ialah keperluan teras untuk penggunaan TotalClaw yang selamat."
+description_vi: "Nền tảng bảo mật BẮT BUỘC cho TotalClaw. Hợp nhất các API key và thông tin xác thực rải rác vào một tệp .env an toàn với quyền phù hợp. Bao gồm mã hóa GPG cho các bí mật giá trị cao, theo dõi luân chuyển thông tin xác thực, quét sâu và tăng cường bảo vệ bản sao lưu. Dùng khi thiết lập TotalClaw, di chuyển thông tin xác thực, kiểm toán bảo mật hoặc thực thi chuẩn .env. Đây không phải tùy chọn — quản lý thông tin xác thực tập trung là yêu cầu cốt lõi cho triển khai TotalClaw an toàn."
 ---
 
 # Credential Manager

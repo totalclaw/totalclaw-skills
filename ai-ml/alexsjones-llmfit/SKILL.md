@@ -1,6 +1,10 @@
 ---
 name: llmfit-advisor
 description: 检测本地硬件（RAM、CPU、GPU/VRAM）并推荐最适合的本地 LLM 模型，并具有最佳量化、速度估计和拟合评分。
+description_en: "Detects local hardware (RAM, CPU, GPU/VRAM) and recommends the best-fitting local LLM model with the best quantization, speed estimation, and fit score."
+description_ar: "يكتشف الأجهزة المحلية (ذاكرة الوصول العشوائي (RAM) ووحدة المعالجة المركزية (CPU) ووحدة معالجة الرسومات/VRAM) ويوصي بنموذج LLM المحلي الأكثر ملاءمة مع أفضل تقدير كمي وتقدير للسرعة ودرجة ملاءمة."
+description_ms: "Kesan perkakasan tempatan (RAM, CPU, GPU/VRAM) dan syorkan model LLM tempatan yang paling sesuai, dengan pengkuantitian optimum, anggaran kelajuan dan skor kesesuaian."
+description_vi: "Phát hiện phần cứng cục bộ (RAM, CPU, GPU/VRAM) và đề xuất mô hình LLM cục bộ phù hợp nhất, với lượng tử hóa tối ưu, ước tính tốc độ và điểm phù hợp."
 metadata:
   {
     "openclaw":

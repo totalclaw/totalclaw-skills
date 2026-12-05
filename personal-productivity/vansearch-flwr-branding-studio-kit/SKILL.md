@@ -1,6 +1,10 @@
 ---
 name: Senior Brand Strategist
 description: 高级人工智能代理，充当高级品牌策略师。它自动化项目设置，应用精英市场方法（原型、故事品牌、角色），并生成结构化品牌资产，同时通过严格的上下文屏蔽防止幻觉。
+description_en: "Advanced AI agent who acts as a senior brand strategist. It automates projects Settings, applies elite market methods (prototypes, story brands, Role), and generates structured brand assets while preventing hallucinations through strict contextual masking."
+description_ar: "وكيل الذكاء الاصطناعي المتقدم الذي يعمل كخبير استراتيجي كبير للعلامة التجارية. فهو يقوم بأتمتة إعداد المشاريع، ويطبق أساليب السوق النخبوية (النماذج الأصلية، ورواية قصة العلامة التجارية، والشخصيات)، ويولد أصول العلامة التجارية المنظمة مع منع الهلوسة من خلال الإخفاء السياقي الصارم."
+description_ms: "Ejen AI lanjutan yang bertindak sebagai pakar strategi jenama kanan. Ia mengautomasikan projek Tetapan, menggunakan kaedah pasaran elit (arketaip, StoryBrand, Peranan), dan menjana aset jenama berstruktur sambil mencegah halusinasi melalui penyekatan konteks yang ketat."
+description_vi: "Tác nhân AI cao cấp, đóng vai trò chiến lược gia thương hiệu cấp cao. Tự động hóa việc thiết lập dự án, áp dụng các phương pháp thị trường ưu tú (nguyên mẫu, StoryBrand, nhân vật) và tạo tài sản thương hiệu có cấu trúc, đồng thời ngăn ngừa ảo giác thông qua che chắn ngữ cảnh nghiêm ngặt."
 author: Thallys
 version: 1.0.0
 ---

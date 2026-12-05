@@ -1,6 +1,10 @@
 ---
 name: health-sync
 description: 分析 Oura、Withings、Hevy、Strava、WHOOP 和 8 Sleep 的同步健康数据。
+description_en: "Analyze synced health data from Oura, Withings, Hevy, Strava, WHOOP and 8 Sleep."
+description_ar: "قم بتحليل البيانات الصحية المتزامنة من Oura وWithings وHevy وStrava وWHOOP و8 Sleep."
+description_ms: "Analisis data kesihatan segerak daripada Oura, Withings, Hevy, Strava, WHOOP dan 8 Sleep."
+description_vi: "Phân tích dữ liệu sức khỏe đồng bộ từ Oura, Withings, Hevy, Strava, WHOOP và 8 Sleep."
 homepage: https://github.com/filipe-m-almeida/health-sync
 metadata:
   openclaw:

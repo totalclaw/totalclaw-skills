@@ -1,6 +1,10 @@
 ---
 name: gas-price-alert
 description: 通过每日通知查找和监控天然气价格。在搜索特定区域最便宜的汽油、跟踪 Costco 和其他折扣加油站或设置每日汽油价格警报时使用。支持具有可配置半径和燃料类型的任何美国位置。
+description_en: "Find and monitor natural gas prices with daily notifications. Use when searching for the cheapest gas in a specific area, tracking Costco and other discount gas stations, or Settings daily gas price alerts. Supports any US location with configurable radius and fuel type."
+description_ar: "البحث عن أسعار الغاز الطبيعي ومراقبتها من خلال الإخطارات اليومية. استخدمه عند البحث عن أرخص غاز في منطقة معينة، أو تتبع كوستكو ومحطات الوقود الأخرى المخفضة، أو الإعدادات تنبيهات أسعار الغاز اليومية. يدعم أي موقع في الولايات المتحدة مع نصف قطر قابل للتكوين ونوع الوقود."
+description_ms: "Cari dan pantau harga gas melalui pemberitahuan harian. Gunakan semasa mencari petrol termurah di kawasan tertentu, menjejak Costco dan stesen minyak diskaun lain, atau Tetapan amaran harga petrol harian. Menyokong mana-mana lokasi AS dengan jejari dan jenis bahan api yang boleh dikonfigurasikan."
+description_vi: "Tìm và theo dõi giá xăng dầu qua thông báo hàng ngày. Dùng khi tìm xăng rẻ nhất ở khu vực cụ thể, theo dõi Costco và các trạm xăng giảm giá khác hoặc thiết lập cảnh báo giá xăng hàng ngày. Hỗ trợ mọi vị trí tại Hoa Kỳ với bán kính và loại nhiên liệu có thể cấu hình."
 
 ---
 

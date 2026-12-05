@@ -2,6 +2,10 @@
 name: renderkit
 version: "1.4.0"
 description: 使用 RenderKit API 将结构化数据呈现为精美的托管网页，并创建用于数据收集的托管表单。将其用于可视页面、调查、RSVP、反馈表或任何结构化数据。
+description_en: "Use RenderKit API to render structured data into beautiful hosted web pages and create hosted forms for data collection. Use it for visual pages, surveys, RSVPs, feedback forms, or any structured data."
+description_ar: "استخدم RenderKit API لعرض البيانات المنظمة في صفحات ويب مستضافة جميلة وإنشاء نماذج مستضافة لجمع البيانات. استخدمه للصفحات المرئية أو الاستطلاعات أو الردود على الدعوات أو نماذج التعليقات أو أي بيانات منظمة."
+description_ms: "Persembahkan data berstruktur sebagai halaman web terhos yang cantik dan cipta borang terhos untuk pengumpulan data menggunakan RenderKit API. Gunakan untuk halaman visual, tinjauan, RSVP, borang maklum balas atau sebarang data berstruktur."
+description_vi: "Sử dụng RenderKit API để hiển thị dữ liệu có cấu trúc thành trang web được lưu trữ đẹp mắt và tạo biểu mẫu được lưu trữ để thu thập dữ liệu. Dùng cho trang trực quan, khảo sát, RSVP, biểu mẫu phản hồi hoặc bất kỳ dữ liệu có cấu trúc nào."
 metadata:
   openclaw:
     requires:

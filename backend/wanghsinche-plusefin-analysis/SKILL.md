@@ -1,6 +1,10 @@
 ---
 name: plusefin-analysis
 description: 具有财务数据、期权、情绪和结构化研究框架的人工智能股票分析
+description_en: "AI stock analysis with financial data, options, sentiment and structured research framework"
+description_ar: "تحليل أسهم الذكاء الاصطناعي مع البيانات المالية والخيارات والمشاعر وإطار البحث المنظم"
+description_ms: "Analisis saham AI dengan data kewangan, opsyen, sentimen dan rangka kerja penyelidikan berstruktur"
+description_vi: "Phân tích cổ phiếu AI với dữ liệu tài chính, quyền chọn, cảm xúc và khung nghiên cứu có cấu trúc"
 metadata:
   clawdbot:
     emoji: "📈"

@@ -2,6 +2,10 @@
 name: cacheforge-setup
 version: 1.0.0
 description: 设置 CacheForge — 注册、配置上游，在 30 秒内获取您的 API 密钥。一行配置，零代码更改。
+description_en: "Settings CacheForge — Register, configure upstream, and get your API key in under 30 seconds. One line of configuration, zero code changes."
+description_ar: "الإعدادات CacheForge — سجل، وقم بتكوين المنبع، واحصل على مفتاح API في أقل من 30 ثانية. سطر واحد من التكوين، بدون تغييرات في التعليمات البرمجية."
+description_ms: "Tetapan CacheForge — daftar, konfigurasikan huluan, dapatkan kunci API anda dalam 30 saat. Satu baris konfigurasi, sifar perubahan kod."
+description_vi: "Cài đặt CacheForge — đăng ký, cấu hình upstream, nhận khóa API của bạn trong 30 giây. Một dòng cấu hình, không thay đổi mã."
 author: CacheForge
 license: MIT
 homepage: https://app.anvil-ai.io

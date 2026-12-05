@@ -5,6 +5,14 @@ description: |
   当用户要求“配置机密”、“设置 fnox”、“infisical”时使用
   "mise env", "秘密管理", "秘密的环境变量",
   或者提到秘密注入、秘密提供者或环境变量卫生。
+description_en: >-
+  Knowledge and guardrails for the mise + fnox + infisical Secrets toolchain. Use when the user asks to "configure secrets", "set up fnox", "infisical", "mise env", "secret management", "secret environment variables", or mentions secret injection, secret providers, or environment variable hygiene.
+description_ar: >-
+  معرفة وضوابط سلسلة أدوات mise + fnox + infisical Secrets. تُستخدم عندما يطلب المستخدم "تكوين الأسرار" أو "إعداد fnox" أو "infisical" أو "mise env" أو "إدارة الأسرار" أو "متغيرات بيئة الأسرار"، أو عند ذكر حقن الأسرار أو موفري الأسرار أو نظافة متغيرات البيئة.
+description_ms: >-
+  Pengetahuan dan garis panduan untuk rantaian alat mise + fnox + infisical Secrets. Gunakan apabila pengguna meminta "konfigurasi rahsia", "Tetapan fnox", "infisical", atau menyebut "mise env", "pengurusan rahsia", "pembolehubah persekitaran rahsia", suntikan rahsia, pembekal rahsia atau kebersihan pembolehubah persekitaran.
+description_vi: >-
+  Kiến thức và rào chắn về chuỗi công cụ mise + fnox + infisical Secrets. Dùng khi người dùng yêu cầu "cấu hình bí mật", "Cài đặt fnox", "infisical" thì dùng "mise env", "quản lý bí mật", "biến môi trường bí mật", hoặc nhắc đến chèn bí mật, nhà cung cấp bí mật hoặc vệ sinh biến môi trường.
 
 ---
 

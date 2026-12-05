@@ -1,6 +1,10 @@
 ---
 name: payment
 description: "购物爪|赋予您的代理人消费能力。代理和 OpenClaw 机器人的财务管理。"
+description_en: "Shopping Claw | Empower your agents with spending power. Financial management of agents and OpenClaw robots."
+description_ar: "مخلب التسوق | قم بتمكين وكلائك من خلال القدرة الشرائية. الإدارة المالية للوكلاء وروبوتات OpenClaw."
+description_ms: "Cakar Beli-belah|Berikan kuasa perbelanjaan kepada ejen anda. Pengurusan kewangan ejen dan robot OpenClaw."
+description_vi: "Móng mua sắm|Trao quyền chi tiêu cho đại lý của bạn. Quản lý tài chính cho đại lý và robot OpenClaw."
 metadata:
   openclaw:
     requires:

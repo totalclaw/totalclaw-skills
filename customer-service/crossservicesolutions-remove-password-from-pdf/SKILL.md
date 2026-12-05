@@ -1,6 +1,10 @@
 ---
 name: remove-password-from-pdf
 description: 将 PDF（及其当前密码）上传到解决方案 API，轮询直至完成，然后返回解锁 PDF 的下载 URL，从而删除 PDF 的密码保护。
+description_en: "Upload the PDF (and its current password) to resolve Solution API, poll until completion, and then return to unlock the PDF's download URL, thereby removing the PDF's password protection."
+description_ar: "قم بتحميل ملف PDF (وكلمة المرور الحالية الخاصة به) لحل حل API، وقم بالاستقصاء حتى الانتهاء، ثم قم بالعودة لفتح تنزيل ملف PDF URL، وبالتالي إزالة حماية كلمة المرور الخاصة بملف PDF."
+description_ms: "Muat naik PDF (dan kata laluan semasanya) ke Penyelesaian API penyelesaian, tinjau sehingga selesai, kemudian kembalikan URL muat turun PDF yang tidak berkunci, sekali gus membuang perlindungan kata laluan PDF."
+description_vi: "Tải PDF (và mật khẩu hiện tại của nó) lên API giải pháp, thăm dò cho đến khi hoàn tất, sau đó trả về URL tải xuống của PDF đã mở khóa, từ đó loại bỏ bảo vệ mật khẩu của PDF."
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

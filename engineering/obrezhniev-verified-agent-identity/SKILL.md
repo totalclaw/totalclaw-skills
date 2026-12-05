@@ -1,6 +1,10 @@
 ---
 name: verified-agent-identity
 description: 数十亿代理商的去中心化身份。使用 Billions ERC-8004 和证明注册表将代理与人类身份关联起来。验证并生成身份验证证明。基于iden3自主主权身份协议。
+description_en: "Decentralized identity for billions of agents. Use Billions ERC-8004 and attestation registries to associate agents with human identities. Verify and generate proof of authentication. Based on iden3 self-sovereign identity protocol."
+description_ar: "الهوية اللامركزية لمليارات الوكلاء. استخدم Billions ERC-8004 وسجلات الشهادات لربط الوكلاء بالهويات البشرية. التحقق وإنشاء دليل على المصادقة. استنادًا إلى بروتوكول الهوية ذات السيادة الذاتية Iden3."
+description_ms: "Identiti terdesentralisasi untuk berbilion ejen. Gunakan Billions ERC-8004 dan daftar bukti untuk mengaitkan ejen dengan identiti manusia. Sahkan dan jana bukti pengesahan identiti. Berdasarkan protokol identiti berdaulat iden3."
+description_vi: "Danh tính phi tập trung cho hàng tỷ đại lý. Sử dụng Billions ERC-8004 và sổ đăng ký chứng minh để liên kết đại lý với danh tính con người. Xác minh và tạo chứng minh xác thực danh tính. Dựa trên giao thức danh tính tự chủ iden3."
 metadata: { "category": "identity", "clawdbot": { "requires": { "bins": ["node"] }, "config": { "optionalEnv": ["BILLIONS_NETWORK_MASTER_KMS_KEY"] } } }
 homepage: https://billions.network/
 ---

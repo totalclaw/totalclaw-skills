@@ -1,6 +1,10 @@
 ---
 name: jules
 description: 通过 Jules REST API 创建和管理 Google Jules AI 编码会话。启动任务、监控进度、批准计划、发送消息、列出源/存储库以及检索会话活动/工件。
+description_en: "Create and manage Google Jules AI codes Session via Jules REST API. Start tasks, monitor progress, approve plans, send messages, list sources/repositories, and retrieve Session activities/artifacts."
+description_ar: "قم بإنشاء وإدارة رموز Google Jules AI جلسة عبر Jules REST API. بدء المهام ومراقبة التقدم والموافقة على الخطط وإرسال الرسائل وسرد المصادر/المستودعات واسترداد جلسة الأنشطة/العناصر."
+description_ms: "Cipta dan urus Sesi pengekodan Google Jules AI melalui Jules REST API. Mulakan tugas, pantau kemajuan, luluskan pelan, hantar mesej, senaraikan sumber/repositori dan dapatkan aktiviti/artifak Sesi."
+description_vi: "Tạo và quản lý Phiên mã hóa AI Google Jules qua Jules REST API. Khởi chạy tác vụ, theo dõi tiến độ, phê duyệt kế hoạch, gửi tin nhắn, liệt kê nguồn/kho lưu trữ và truy xuất hoạt động/artefact của Phiên."
 metadata: {"openclaw":{"requires":{"env":["JULES_API_KEY"],"bins":["curl"]},"primaryEnv":"JULES_API_KEY","emoji":"🤖","homepage":"https://jules.google/docs/api/reference/"}}
 ---
 

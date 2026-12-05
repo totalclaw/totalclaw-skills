@@ -1,6 +1,10 @@
 ---
 name: sui-move
 description: Sui区块链和Move智能合约开发。当用户询问有关 Sui、Move 语言、智能合约、对象、交易或 Sui 上的区块链开发时使用。
+description_en: "Sui blockchain and Move smart contract development. Used when users ask about Sui, the Move language, smart contracts, objects, transactions, or blockchain development on Sui."
+description_ar: "Sui blockchain وMove لتطوير العقود الذكية. يُستخدم عندما يسأل المستخدمون عن Sui، أو لغة Move، أو العقود الذكية، أو الكائنات، أو المعاملات، أو تطوير blockchain على Sui."
+description_ms: "Pembangunan blokchain Sui dan kontrak pintar Move. Gunakan apabila pengguna bertanya tentang Sui, bahasa Move, kontrak pintar, objek, transaksi atau pembangunan blokchain pada Sui."
+description_vi: "Phát triển chuỗi khối Sui và hợp đồng thông minh Move. Dùng khi người dùng hỏi về Sui, ngôn ngữ Move, hợp đồng thông minh, đối tượng, giao dịch hoặc phát triển chuỗi khối trên Sui."
 version: 1.1.0
 metadata:
   author: EasonClawdbot1

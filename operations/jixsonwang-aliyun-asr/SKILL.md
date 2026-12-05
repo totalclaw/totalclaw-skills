@@ -1,6 +1,10 @@
 ---
 name: aliyun-asr
 description: 纯阿里云ASR技术语音转录，支持飞书等多种渠道
+description_en: "Pure Alibaba Cloud ASR technology voice transcription, supporting Feishu and other channels"
+description_ar: "النسخ الصوتي بتقنية Alibaba Cloud ASR النقية، يدعم Feishu والقنوات الأخرى"
+description_ms: "Transkripsi suara teknologi ASR Alibaba Cloud tulen, menyokong Feishu dan pelbagai saluran lain"
+description_vi: "Chuyển âm thanh thành văn bản hoàn toàn bằng công nghệ ASR của Alibaba Cloud, hỗ trợ nhiều kênh như Feishu"
 metadata:
   {
     "openclaw":

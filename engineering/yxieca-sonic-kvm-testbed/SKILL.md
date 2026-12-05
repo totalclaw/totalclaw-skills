@@ -2,6 +2,10 @@
 name: sonic-kvm-testbed
 description: |
   与 cEOS 邻居一起部署和管理 SONiC sonic-mgmt KVM 虚拟测试床，以运行基于 pytest 的网络测试。在设置本地 KVM 测试台、使用融合的 cEOS 对等点部署 T0/T1/T1-LAG 拓扑、对 testbed-cli.sh 或部署-mg 问题进行故障排除、拆除和重新部署测试台或针对虚拟 SONiC 交换机 (sonic-vs) 运行 sonic-mgmt 测试用例时使用。
+description_en: "Deploy and manage SONiC sonic-mgmt KVM virtual testbeds with cEOS neighbors to run pytest-based network tests. Use when setting up a local KVM testbed, deploying T0/T1/T1-LAG topologies with converged cEOS peers, troubleshooting testbed-cli.sh or deploy-mg issues, tearing down and redeploying testbeds, or running sonic-mgmt test cases against virtual SONiC switches (sonic-vs)."
+description_ar: "نشر وإدارة مختبرات اختبار SONiC sonic-mgmt KVM الافتراضية مع جيران cEOS لتشغيل اختبارات شبكة قائمة على pytest. يُستخدم عند إعداد مختبر KVM محلي، أو نشر طوبولوجيا T0/T1/T1-LAG مع أقران cEOS المدمجة، أو استكشاف مشكلات testbed-cli.sh أو deploy-mg، أو تفكيك المختبر وإعادة نشره، أو تشغيل حالات اختبار sonic-mgmt على محوّلات SONiC الافتراضية (sonic-vs)."
+description_ms: "Deploy dan urus katil ujian maya SONiC sonic-mgmt KVM bersama jiran cEOS untuk menjalankan ujian rangkaian berasaskan pytest. Gunakan semasa Tetapan katil ujian KVM tempatan, deploy topologi T0/T1/T1-LAG dengan rakan setara cEOS bergabung, menyelesaikan masalah testbed-cli.sh atau deploy-mg, membongkar dan deploy semula katil ujian atau menjalankan kes ujian sonic-mgmt terhadap suis maya SONiC (sonic-vs)."
+description_vi: "Triển khai và quản lý môi trường kiểm thử ảo SONiC sonic-mgmt KVM cùng các láng giềng cEOS để chạy kiểm thử mạng dựa trên pytest. Dùng khi cần dựng môi trường kiểm thử KVM cục bộ Cài đặt, triển khai cấu trúc liên kết T0/T1/T1-LAG với các điểm ngang hàng cEOS hợp nhất, khắc phục sự cố testbed-cli.sh hoặc deploy-mg, tháo dỡ và triển khai lại môi trường kiểm thử, hoặc chạy ca kiểm thử sonic-mgmt trên switch SONiC ảo (sonic-vs)."
 
 ---
 

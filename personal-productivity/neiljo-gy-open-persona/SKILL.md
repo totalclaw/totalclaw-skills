@@ -8,6 +8,10 @@ description: >
   into generated packs by the framework; publish/ACN/register require explicit user CLI.  
   Use when the user wants to create a new agent persona, install/manage  
   existing personas, or publish persona skill packs to OpenPersona.  
+description_zh: "用于构建和管理代理人格技能包的元技能（仅指令；不包含捆绑安装程序或自动下载的二进制文件）。框架绝不会将凭据写入生成的技能包；发布/ACN/注册需要用户显式使用 CLI。适用于用户想要创建新的代理人格、安装/管理现有人格，或将人格技能包发布到 OpenPersona 的场景。"
+description_ar: "مهارة وصفية لبناء وإدارة حزم مهارات شخصية الوكيل (تعليمات فقط؛ لا مثبّت مرفق ولا ملفات ثنائية تُنزَّل تلقائياً). لا يكتب الإطار أبداً بيانات الاعتماد في الحزم المولّدة؛ يتطلب النشر/ACN/التسجيل أمر CLI صريحاً من المستخدم. استخدمها عندما يريد المستخدم إنشاء شخصية وكيل جديدة، أو تثبيت/إدارة شخصيات موجودة، أو نشر حزم مهارات الشخصية إلى OpenPersona."
+description_ms: "Meta-kemahiran untuk membina dan mengurus pek kemahiran persona ejen (arahan sahaja; tiada pemasang terbina dalam atau binari yang dimuat turun secara automatik). Kredensial tidak pernah ditulis ke dalam pek yang dijana oleh rangka kerja; terbit/ACN/daftar memerlukan CLI pengguna secara eksplisit. Gunakan apabila pengguna ingin mencipta persona ejen baharu, memasang/mengurus persona sedia ada, atau menerbitkan pek kemahiran persona ke OpenPersona."
+description_vi: "Siêu kỹ năng để xây dựng và quản lý các gói kỹ năng nhân cách tác nhân (chỉ hướng dẫn; không có trình cài đặt đi kèm hay tệp nhị phân tự động tải xuống). Thông tin xác thực không bao giờ được framework ghi vào các gói được tạo; publish/ACN/register yêu cầu CLI rõ ràng từ người dùng. Dùng khi người dùng muốn tạo nhân cách tác nhân mới, cài đặt/quản lý nhân cách hiện có, hoặc xuất bản gói kỹ năng nhân cách lên OpenPersona."
 license: MIT  
 compatibility: Generated skill packs work with any SKILL.md-compatible agent. CLI management (install/switch) defaults to OpenClaw.  
 allowed-tools: Bash(npx openpersona:*) Bash(npx clawhub@latest:*) Bash(openclaw:*) Bash(gh:*) Read Write WebFetch

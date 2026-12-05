@@ -1,6 +1,10 @@
 ---
 name: game-developer
 description: 在构建游戏系统、实现 Unity/Unreal 功能或优化游戏性能时使用。调用 Unity、Unreal、游戏模式、ECS、物理、网络、性能优化。
+description_en: "Use when building game systems, implementing Unity/Unreal features, or optimizing game performance. Call Unity, Unreal, game mode, ECS, physics, network, performance optimization."
+description_ar: "يُستخدم عند إنشاء أنظمة ألعاب، أو تنفيذ ميزات Unity/Unreal، أو تحسين أداء اللعبة. Call Unity، Unreal، وضع اللعبة، ECS، الفيزياء، الشبكة، تحسين الأداء."
+description_ms: "Gunakan semasa membina sistem permainan, melaksanakan fungsi Unity/Unreal atau mengoptimumkan prestasi permainan. Panggil Unity, Unreal, corak permainan, ECS, fizik, rangkaian, pengoptimuman prestasi."
+description_vi: "Sử dụng khi xây dựng hệ thống trò chơi, triển khai tính năng Unity/Unreal hoặc tối ưu hiệu suất trò chơi. Gọi Unity, Unreal, mẫu trò chơi, ECS, vật lý, mạng, tối ưu hiệu suất."
 license: MIT
 metadata:
   author: https://github.com/Jeffallan

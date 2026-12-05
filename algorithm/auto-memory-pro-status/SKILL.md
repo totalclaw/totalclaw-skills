@@ -1,6 +1,10 @@
 ---
 name: status
 description: 内存运行状况仪表板显示行数、主题文件、容量、过时条目和建议。
+description_en: "The memory health dashboard shows row count, theme files, capacity, stale entries, and recommendations."
+description_ar: "تعرض لوحة معلومات صحة الذاكرة عدد الصفوف وملفات السمات والسعة والإدخالات القديمة والتوصيات."
+description_ms: "Papan pemuka kesihatan memori memaparkan bilangan baris, fail topik, kapasiti, entri lapuk dan cadangan."
+description_vi: "Bảng điều khiển tình trạng bộ nhớ hiển thị số dòng, tệp chủ đề, dung lượng, mục lỗi thời và đề xuất."
 command: /si:status
 ---
 

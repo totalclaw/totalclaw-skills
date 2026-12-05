@@ -1,6 +1,10 @@
 ---
 name: instruments-profiling
 description: 使用 Instruments/xctrace 分析本机 macOS 或 iOS 应用程序时使用。涵盖正确的二进制选择、CLI 参数、导出和常见问题。
+description_en: "Use when profiling native macOS or iOS applications using Instruments/xctrace. Covers correct binary selection, CLI parameters, exports, and FAQs."
+description_ar: "يُستخدم عند إنشاء ملف تعريف لتطبيقات macOS الأصلية أو تطبيقات iOS باستخدام Instruments/xctrace. يغطي التحديد الثنائي الصحيح ومعلمات CLI والصادرات والأسئلة الشائعة."
+description_ms: "Gunakan semasa menganalisis aplikasi macOS asli atau iOS dengan Instruments/xctrace. Merangkumi pemilihan binari yang betul, parameter CLI, eksport dan isu biasa."
+description_vi: "Dùng khi phân tích ứng dụng macOS gốc hoặc iOS bằng Instruments/xctrace. Bao gồm chọn nhị phân đúng, tham số CLI, xuất và các vấn đề thường gặp."
 metadata:
   short-description: Instruments profiling for macOS/iOS apps
 ---

@@ -2,6 +2,10 @@
 name: dxf-to-image
 version: 1.0.0
 description: 将 DXF 转换为 PNG、JPG 或 SVG 以进行共享（例如 Telegram）或进一步编辑。
+description_en: "Convert DXF to PNG, JPG or SVG for sharing (e.g. Telegram) or further editing."
+description_ar: "قم بتحويل DXF إلى PNG أو JPG أو SVG للمشاركة (على سبيل المثال Telegram) أو إجراء المزيد من التحرير."
+description_ms: "Tukar DXF kepada PNG, JPG atau SVG untuk perkongsian (contohnya Telegram) atau penyuntingan lanjut."
+description_vi: "Chuyển DXF sang PNG, JPG hoặc SVG để chia sẻ (ví dụ Telegram) hoặc chỉnh sửa thêm."
 author: qrost
 permissions:
   - shell:exec

@@ -1,6 +1,14 @@
 ---
 name: solo-review
 description: 最终代码审查和质量门 - 运行测试、检查覆盖范围、审核安全性、验证规范的验收标准并生成可交付的报告。当用户说“审查代码”、“质量检查”、“是否准备好发货”、“最终审查”或/部署完成后使用。请勿用于规划（使用/计划）或构建（使用/构建）。
+description_en: >-
+  Final Code Review and Quality Gate - Run tests, check coverage, audit security, verify specification acceptance criteria and generate deliverable reports. Used when the user says "Review code", "QA", "Ready to ship", "Final review" or/after deployment is complete. Do not use for planning (use/plan) or building (use/build).
+description_ar: >-
+  مراجعة الكود النهائي وبوابة الجودة - إجراء الاختبارات والتحقق من التغطية وأمن التدقيق والتحقق من معايير قبول المواصفات وإنشاء تقارير قابلة للتسليم. يتم استخدامه عندما يقول المستخدم "مراجعة الكود" أو "ضمان الجودة" أو "جاهز للشحن" أو "المراجعة النهائية" أو/بعد اكتمال النشر. لا تستخدم للتخطيط (الاستخدام/التخطيط) أو البناء (الاستخدام/البناء).
+description_ms: >-
+  Semakan kod akhir dan gerbang kualiti - jalankan ujian, semak liputan, audit keselamatan, sahkan kriteria penerimaan spesifikasi dan jana laporan boleh serah. Gunakan apabila pengguna berkata "semak kod", "semakan kualiti", "sedia untuk dihantar", "semakan akhir" atau /selepas deploy selesai. Jangan gunakan untuk perancangan (guna /rancang) atau pembinaan (guna /bina).
+description_vi: >-
+  Đánh giá mã cuối cùng và cổng chất lượng - chạy kiểm thử, kiểm tra độ phủ, đánh giá bảo mật, xác minh tiêu chí nghiệm thu của đặc tả và tạo báo cáo bàn giao. Dùng khi người dùng nói "đánh giá mã", "kiểm tra chất lượng", "sẵn sàng phát hành chưa", "đánh giá cuối cùng" hoặc sau khi /triển khai hoàn tất. Không dùng để lập kế hoạch (dùng /kế hoạch) hoặc xây dựng (dùng /xây dựng).
 license: MIT
 metadata:
   author: fortunto2

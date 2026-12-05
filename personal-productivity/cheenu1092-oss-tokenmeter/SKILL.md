@@ -1,6 +1,10 @@
 ---
 name: tokenmeter
 description: 跟踪提供商之间的 AI 代币使用情况和成本。导入会话、查看仪表板、成本明细并比较最大计划节省。
+description_en: "Track AI token usage and costs across providers. Import Session, view dashboards, cost breakdowns and compare maximum planned savings."
+description_ar: "تتبع استخدام رمز الذكاء الاصطناعي وتكاليفه عبر مقدمي الخدمة. قم باستيراد جلسة وعرض لوحات المعلومات وتفاصيل التكلفة ومقارنة الحد الأقصى من المدخرات المخططة."
+description_ms: "Jejak penggunaan dan kos token AI merentas penyedia. Import Sesi, lihat papan pemuka, pecahan kos dan bandingkan penjimatan pelan maksimum."
+description_vi: "Theo dõi mức sử dụng token AI và chi phí giữa các nhà cung cấp. Nhập Phiên, xem bảng điều khiển, phân tích chi phí và so sánh mức tiết kiệm tối đa của các gói."
 user-invocable: true
 metadata: {"openclaw":{"emoji":"📊"}}
 ---

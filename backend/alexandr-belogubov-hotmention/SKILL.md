@@ -1,6 +1,10 @@
 ---
 name: hotmention
 description: 查找在 Reddit、X、LinkedIn、Quora 和 Threads 上积极寻找类似产品的用户。免费模式使用web_search；付费模式使用 HotMention API。
+description_en: "Find users actively looking for similar products on Reddit, X, LinkedIn, Quora, and Threads. Free mode uses web_search; paid mode uses HotMention API."
+description_ar: "العثور على مستخدمين يبحثون بنشاط عن منتجات مشابهة على Reddit وX وLinkedIn وQuora وThreads. يستخدم الوضع المجاني web_search؛ ويستخدم الوضع المدفوع HotMention API."
+description_ms: "Cari pengguna di Reddit, X, LinkedIn, Quora dan Threads yang aktif mencari produk serupa. Mod percuma menggunakan web_search; mod berbayar menggunakan HotMention API."
+description_vi: "Tìm người dùng đang tích cực tìm kiếm sản phẩm tương tự trên Reddit, X, LinkedIn, Quora và Threads. Chế độ miễn phí sử dụng web_search; chế độ trả phí sử dụng HotMention API."
 homepage: https://hotmention.com
 metadata:
   openclaw:

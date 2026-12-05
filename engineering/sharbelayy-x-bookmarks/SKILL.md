@@ -8,6 +8,14 @@ description: |
   已保存推文的摘要，(3) 用户想要对其书签进行分类、搜索或分析，
   (4) 通过 cron 安排书签摘要。
   Auth：带有浏览器cookie的bird CLI，或带有OAuth 2.0令牌的X API v2。
+description_en: >-
+  Fetch, summarize and manage X/Twitter bookmarks via bird CLI or X API v2. Use when: (1) the user says "check my bookmarks", "what did I bookmark", "bookmark summary", "summarize my bookmarks", "x bookmarks", "twitter bookmarks", (2) the user wants a recurring summary of saved tweets, (3) the user wants to categorize, search or analyze their bookmarks, (4) scheduling bookmark summaries via cron. Auth: bird CLI with browser cookies, or X API v2 with a OAuth 2.0 token.
+description_ar: >-
+  جلب إشارات X/Twitter المرجعية وتلخيصها وإدارتها عبر bird CLI أو X API v2. استخدمها في الحالات التالية: (1) يقول المستخدم "فحص إشاراتي المرجعية" أو "ما الإشارات التي أضفتها" أو "ملخص الإشارات المرجعية" أو "لخّص إشاراتي المرجعية" أو "x إشارات مرجعية" أو "إشارات twitter المرجعية"، (2) يريد المستخدم ملخصًا دوريًا للتغريدات المحفوظة، (3) يريد المستخدم تصنيف إشاراته المرجعية أو البحث فيها أو تحليلها، (4) جدولة ملخص الإشارات المرجعية عبر cron. المصادقة: bird CLI مع ملفات تعريف ارتباط المتصفح، أو X API v2 مع رمز OAuth 2.0.
+description_ms: >-
+  Dapatkan, ringkaskan dan urus penanda buku X/Twitter melalui bird CLI atau X API v2. Gunakan apabila: (1) pengguna berkata "semak penanda buku saya", "penanda buku apa yang saya tambah", "ringkasan penanda buku", "ringkaskan penanda buku saya", "x penanda buku", "penanda buku twitter", (2) pengguna mahukan ringkasan berkala tweet yang disimpan, (3) pengguna ingin mengkategorikan, mencari atau menganalisis penanda buku mereka, (4) menjadualkan ringkasan penanda buku melalui cron. Auth: bird CLI dengan kuki pelayar, atau X API v2 dengan token OAuth 2.0.
+description_vi: >-
+  Lấy, tóm tắt và quản lý dấu trang X/Twitter thông qua bird CLI hoặc X API v2. Sử dụng khi: (1) người dùng nói "kiểm tra dấu trang của tôi", "tôi đã thêm những dấu trang nào", "tóm tắt dấu trang", "tóm tắt dấu trang của tôi", "x dấu trang", "dấu trang twitter", (2) người dùng muốn tóm tắt định kỳ các tweet đã lưu, (3) người dùng muốn phân loại, tìm kiếm hoặc phân tích dấu trang của mình, (4) lên lịch tóm tắt dấu trang qua cron. Auth: bird CLI với cookie trình duyệt, hoặc X API v2 với token OAuth 2.0.
 requires:
   env:
     - AUTH_TOKEN: "X/Twitter auth token (from browser cookies, for bird CLI auth)"

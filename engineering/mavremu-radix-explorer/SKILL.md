@@ -2,6 +2,10 @@
 name: emily-radix-assistant
 description: |
   查询 Radix DLT 区块链数据，包括钱包余额和性能、代币价格和市场动向、验证者质押信息、交易历史、网络统计、生态系统新闻、DeFi 收益池、XRD 交易场所、dApp 目录和开发者资源。当用户询问 Radix、XRD、以 account_rdx 开头的钱包、以 Resource_rdx 开头的代币、质押、Radix 上的 DeFi、.xrd 域、Attos Earn 或购买/桥接 XRD 时使用。
+description_en: "Query Radix DLT blockchain data, including wallet balances and performance, token prices and market movements, validator staking info, transaction history, network stats, ecosystem news, DeFi yield pools, XRD trading venues, dApp directory, and developer resources. Use when users ask about Radix, XRD, wallets starting with account_rdx, tokens starting with Resource_rdx, staking, DeFi on Radix, .xrd domains, Attos Earn, or buying/bridging XRD."
+description_ar: "الاستعلام عن بيانات سلسلة كتل Radix DLT، بما في ذلك أرصدة المحافظ وأدائها، وأسعار الرموز واتجاهات السوق، ومعلومات تجميد المدققين، وسجل المعاملات، وإحصاءات الشبكة، وأخبار المنظومة، ومجمعات عائد DeFi، وأماكن تداول XRD، ودليل dApp، وموارد المطورين. يُستخدم عندما يسأل المستخدم عن Radix أو XRD أو محفظة تبدأ بـ account_rdx أو رمز يبدأ بـ Resource_rdx أو التجميد أو DeFi على Radix أو نطاقات .xrd أو Attos Earn أو شراء/جسر XRD."
+description_ms: "Kueri data blok rantai Radix DLT, termasuk baki dan prestasi dompet, harga token dan pergerakan pasaran, maklumat pertaruhan pengesah, sejarah transaksi, statistik rangkaian, berita ekosistem, kolam hasil DeFi, tempat dagangan XRD, direktori dApp dan sumber pembangun. Gunakan apabila pengguna bertanya tentang Radix, XRD, dompet bermula dengan account_rdx, token bermula dengan Resource_rdx, pertaruhan, DeFi pada Radix, domain .xrd, Attos Earn atau membeli/menjambat XRD."
+description_vi: "Truy vấn dữ liệu blockchain Radix DLT, gồm số dư và hiệu suất ví, giá token và xu hướng thị trường, thông tin stake của validator, lịch sử giao dịch, thống kê mạng, tin tức hệ sinh thái, pool lợi suất DeFi, sàn giao dịch XRD, danh mục dApp và tài nguyên nhà phát triển. Dùng khi người dùng hỏi về Radix, XRD, ví bắt đầu bằng account_rdx, token bắt đầu bằng Resource_rdx, stake, DeFi trên Radix, miền .xrd, Attos Earn hoặc mua/cầu nối XRD."
 metadata:
   {
     "openclaw":

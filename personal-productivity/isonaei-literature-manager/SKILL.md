@@ -1,6 +1,10 @@
 ---
 name: literature-manager
 description: 搜索、下载、转换、组织和审核学术文献集。当被要求查找论文、建立文献库、将论文添加到参考文献、下载 PDF、将论文转换为 Markdown、按类别组织参考文献、审核参考文献集或收集论文中提到的工具的代码/数据集链接时使用。
+description_en: "Search, download, convert, organize and review scholarly literature collections. Use when asked to find a paper, build a bibliography, add a paper to references, download a PDF, convert a paper to Markdown, organize references by category, review a reference set, or collect code/dataset links for tools mentioned in the paper."
+description_ar: "بحث وتنزيل وتحويل وتنظيم ومراجعة مجموعات الأدب العلمي. استخدمه عند مطالبتك بالعثور على مستند، أو إنشاء قائمة مراجع، أو إضافة مستند إلى المراجع، أو تنزيل ملف PDF، أو تحويل مستند إلى Markdown، أو تنظيم المراجع حسب الفئة، أو مراجعة مجموعة مرجعية، أو جمع روابط التعليمات البرمجية/مجموعة البيانات للأدوات المذكورة في المستند."
+description_ms: "Cari, muat turun, tukar, susun dan semak koleksi literatur akademik. Gunakan apabila diminta untuk mencari kertas, membina pustaka rujukan, menambah kertas ke rujukan, memuat turun PDF, menukar kertas kepada Markdown, menyusun rujukan mengikut kategori, menyemak set rujukan atau mengumpul pautan kod/dataset alat yang disebut dalam kertas."
+description_vi: "Tìm kiếm, tải xuống, chuyển đổi, tổ chức và xem xét bộ tài liệu học thuật. Sử dụng khi được yêu cầu tìm bài báo, xây dựng thư viện tài liệu, thêm bài báo vào tài liệu tham khảo, tải xuống PDF, chuyển đổi bài báo sang Markdown, tổ chức tài liệu tham khảo theo danh mục, xem xét bộ tài liệu tham khảo hoặc thu thập liên kết mã/dữ liệu của các công cụ được đề cập trong bài báo."
 
 ---
 

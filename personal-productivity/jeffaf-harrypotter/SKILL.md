@@ -2,6 +2,10 @@
 name: harrypotter
 version: 1.0.0
 description: CLI 让 AI 代理为人类查找哈利波特宇宙信息。使用 HP-API。无需授权。
+description_en: "CLI Let an AI agent find information about the Harry Potter universe for humans. Use HP-API. No authorization required."
+description_ar: "CLI اسمح لأحد عملاء الذكاء الاصطناعي بالعثور على معلومات حول عالم هاري بوتر للبشر. استخدم HP-API. لا يوجد إذن مطلوب."
+description_ms: "CLI membolehkan ejen AI mencari maklumat alam semesta Harry Potter untuk manusia. Menggunakan HP-API. Tiada kebenaran diperlukan."
+description_vi: "CLI cho AI agent tìm kiếm thông tin vũ trụ Harry Potter cho con người. Sử dụng HP-API. Không cần ủy quyền."
 homepage: https://hp-api.onrender.com
 metadata:
   openclaw:

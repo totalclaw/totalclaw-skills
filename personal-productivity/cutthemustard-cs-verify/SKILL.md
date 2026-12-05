@@ -1,6 +1,10 @@
 ---
 name: verify-claim
 description: 根据实时数据源验证事实声明。返回带有置信度分数的结构化判决。
+description_en: "Verify factual claims against real-time data sources. Returns a structured verdict with a confidence score."
+description_ar: "التحقق من الادعاءات الواقعية ضد مصادر البيانات في الوقت الحقيقي. إرجاع حكم منظم مع درجة الثقة."
+description_ms: "Sahkan dakwaan fakta berdasarkan sumber data masa nyata. Kembalikan keputusan berstruktur dengan skor keyakinan."
+description_vi: "Xác minh các tuyên bố thực tế dựa trên nguồn dữ liệu thời gian thực. Trả về phán quyết có cấu trúc kèm điểm tin cậy."
 version: 1.0.0
 metadata:
   openclaw:

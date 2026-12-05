@@ -3,6 +3,10 @@ name: calendar-scheduling
 description: |
   通过 Google、Outlook 和 CalDAV 安排会议、检查空闲情况并管理日历。路由到日期时间解析和日历调度的重点子技能。
   也可用作颞皮质。两个列表都安装相同的 MCP 服务器并共享相同的源代码。
+description_en: "Schedule meetings, check availability and manage calendars via Google, Outlook and CalDAV. Routes to focused sub-skills for datetime parsing and calendar scheduling. Also usable as temporal cortex. Both listings install the same MCP server and share the same source code."
+description_ar: "جدولة الاجتماعات وفحص التوفر وإدارة التقويم عبر Google وOutlook وCalDAV. التوجيه إلى المهارات الفرعية المركزة على تحليل التاريخ والوقت وجدولة التقويم. تُستخدم أيضًا كقشرة زمنية. تُثبّت كلتا القائمتين خادم MCP نفسه وتتشاركان الشيفرة المصدرية نفسها."
+description_ms: "Jadualkan mesyuarat, semak ketersediaan dan urus kalendar melalui Google, Outlook dan CalDAV. Halakan ke sub-Kemahiran fokus untuk penghuraian tarikh-masa dan penjadualan kalendar. Juga boleh digunakan sebagai korteks temporal. Kedua-dua senarai memasang pelayan MCP yang sama dan berkongsi kod sumber yang sama."
+description_vi: "Lên lịch cuộc họp, kiểm tra thời gian trống và quản lý lịch qua Google, Outlook và CalDAV. Định tuyến đến Kỹ năng con trọng tâm về phân tích ngày giờ và lập lịch. Cũng dùng được như vỏ thời gian. Cả hai danh sách đều cài cùng MCP máy chủ và chia sẻ cùng mã nguồn."
 license: MIT
 compatibility: |-
   Requires npx (Node.js 18+) or Docker to install the MCP server binary. python3 optional (configure/status scripts). Stores OAuth credentials at ~/.config/temporal-cortex/. Works with Claude Code, Claude Desktop, Cursor, Windsurf, and any MCP-compatible client.

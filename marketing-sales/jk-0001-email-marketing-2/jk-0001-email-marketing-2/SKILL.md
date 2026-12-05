@@ -1,6 +1,12 @@
 ---
 name: email-marketing
 description: Build and execute email marketing campaigns for a solopreneur business. Use when building an email list, writing email sequences (welcome, nurture, sales), designing broadcast campaigns, improving open and click rates, or setting up email automation. Covers list building, segmentation, email copywriting, sequence design, deliverability, and metrics. Trigger on "email marketing", "email campaign", "email sequence", "email list", "newsletter", "email automation", "improve email open rates", "nurture emails", "welcome email".
+description_zh: "为个体创业者业务构建和执行电子邮件营销活动。当构建电子邮件列表、撰写电子邮件序列（欢迎、培育、销售）、设计广播活动、提高打开率和点击率，或设置电子邮件自动化时使用。涵盖列表构建、细分、电子邮件文案撰写、序列设计、送达率和指标。触发词：“电子邮件营销”、“电子邮件活动”、“电子邮件序列”、“电子邮件列表”、“新闻通讯”、“电子邮件自动化”、“提高电子邮件打开率”、“培育电子邮件”、“欢迎电子邮件”。"
+description_ar: "بناء وتنفيذ حملات التسويق عبر البريد الإلكتروني لأعمال رائد أعمال فردي. استخدمها عند بناء قائمة بريدية أو كتابة تسلسلات بريدية (ترحيب، رعاية، بيع) أو تصميم حملات بث أو تحسين معدلات الفتح والنقر أو إعداد أتمتة البريد الإلكتروني. تغطي بناء القوائم والتقسيم وكتابة نصوص البريد وتصميم التسلسلات وقابلية التسليم والمقاييس. تُفعّل عند «التسويق عبر البريد الإلكتروني» أو «حملة بريدية» أو «تسلسل بريدي» أو «قائمة بريدية» أو «نشرة إخبارية» أو «أتمتة البريد الإلكتروني» أو «تحسين معدلات فتح البريد» أو «رسائل الرعاية» أو «بريد الترحيب»."
+description_ms: >-
+  Bina dan laksanakan kempen pemasaran e-mel untuk perniagaan solopreneur. Gunakan apabila membina senarai e-mel, menulis urutan e-mel (aluan, pemupukan, jualan), mereka bentuk kempen siaran, meningkatkan kadar buka dan klik, atau menyediakan automasi e-mel. Merangkumi pembinaan senarai, segmentasi, penulisan salinan e-mel, reka bentuk urutan, kebolehhantaran dan metrik. Cetusan pada "email marketing", "email campaign", "email sequence", "email list", "newsletter", "email automation", "improve email open rates", "nurture emails", "welcome email".
+description_vi: >-
+  Xây dựng và thực thi chiến dịch tiếp thị qua email cho doanh nghiệp một người. Dùng khi xây dựng danh sách email, viết chuỗi email (chào mừng, nuôi dưỡng, bán hàng), thiết kế chiến dịch broadcast, cải thiện tỷ lệ mở và nhấp, hoặc thiết lập tự động hóa email. Bao gồm xây dựng danh sách, phân khúc, viết nội dung email, thiết kế chuỗi, khả năng gửi đến và các chỉ số. Kích hoạt khi gặp "email marketing", "email campaign", "email sequence", "email list", "newsletter", "email automation", "improve email open rates", "nurture emails", "welcome email".
 ---
 
 # Email Marketing

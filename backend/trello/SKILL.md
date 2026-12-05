@@ -1,6 +1,10 @@
 ---
 name: trello
 description: 通过 Trello REST API 管理 Trello 看板、列表和卡片。
+description_en: "Manage Trello boards, lists, and cards with Trello REST API."
+description_ar: "قم بإدارة لوحات وقوائم وبطاقات Trello باستخدام Trello REST API."
+description_ms: "Urus papan, senarai dan kad Trello melalui Trello REST API."
+description_vi: "Quản lý bảng, danh sách và thẻ Trello qua Trello REST API."
 homepage: https://developer.atlassian.com/cloud/trello/rest/
 metadata: {"clawdbot":{"emoji":"📋","requires":{"bins":["jq"],"env":["TRELLO_API_KEY","TRELLO_TOKEN"]}}}
 ---

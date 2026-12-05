@@ -5,6 +5,10 @@ license: MIT
 description: |
   提供最佳实践编码约定并生成符合标准的代码
   打字稿代码。
+description_en: "Provide best-practice coding conventions and generate standards-compliant TypeScript code."
+description_ar: "تقديم اصطلاحات البرمجة وفق أفضل الممارسات وإنشاء تعليمات برمجية TypeScript متوافقة مع المعايير."
+description_ms: "Sediakan konvensyen pengekodan amalan terbaik dan jana kod TypeScript yang mematuhi piawaian."
+description_vi: "Cung cấp quy ước mã hóa thực hành tốt nhất và tạo mã TypeScript đạt chuẩn."
 
 ---
 

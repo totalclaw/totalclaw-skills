@@ -1,6 +1,10 @@
 ---
 name: vydra
 description: 通过 Vydra.ai API 生成 AI 图像和视频。通过一个 API 密钥访问 Grok Imagine、Gemini、Flux、Veo 3、Kling 和 ElevenLabs。代理可以自行注册并自动生成图像。
+description_en: "Generate AI images and videos with Vydra.ai API. Access Grok Imagine, Gemini, Flux, Veo 3, Kling and ElevenLabs via a API key. Agents can register themselves and automatically generate images."
+description_ar: "قم بإنشاء صور ومقاطع فيديو بتقنية الذكاء الاصطناعي باستخدام Vydra.ai API. قم بالوصول إلى Grok Imagine وGemini وFlux وVeo 3 وKling وElevenLabs عبر مفتاح API. يمكن للوكلاء تسجيل أنفسهم وإنشاء الصور تلقائيًا."
+description_ms: "Jana imej dan video AI melalui Vydra.ai API. Akses Grok Imagine, Gemini, Flux, Veo 3, Kling dan ElevenLabs melalui satu kunci API. Ejen boleh mendaftar sendiri dan menjana imej secara automatik."
+description_vi: "Tạo hình ảnh và video AI qua Vydra.ai API. Truy cập Grok Imagine, Gemini, Flux, Veo 3, Kling và ElevenLabs bằng một khóa API. Tác nhân có thể tự đăng ký và tự động tạo hình ảnh."
 homepage: https://vydra.ai
 metadata:
   {

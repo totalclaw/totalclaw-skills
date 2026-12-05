@@ -3,6 +3,10 @@ name: camoufox
 version: 1.0.0
 description: |
   使用 Camoufox（基于 Firefox）进行反检测浏览器自动化。对于 X/Twitter、Naver 和其他受保护网站等机器人检测较多的网站，请使用而不是 Chrome/Playwright。通过操作系统/浏览器指纹欺骗、人性化鼠标移动和持久会话提供隐秘浏览。
+description_en: "Anti-detection browser automation with Camoufox (Firefox-based). Use instead of Chrome/Playwright for sites with heavy bot detection, such as X/Twitter, Naver, and other protected sites. Provides stealth browsing via OS/browser fingerprint spoofing, humanized mouse movement, and persistent sessions."
+description_ar: "استخدم Camoufox (المبني على Firefox) لأتمتة المتصفح المضادة للكشف. استخدمه بدلًا من Chrome/Playwright للمواقع ذات الكشف العالي عن الروبوتات مثل X/Twitter وNaver وغيرها من المواقع المحمية. يوفر تصفحًا خفيًا عبر تمويه بصمات نظام التشغيل/المتصفح، وحركات فأرة شبيهة بالبشر، وجلسات دائمة."
+description_ms: "Gunakan Camoufox (berasaskan Firefox) untuk automasi pelayar anti-pengesanan. Gunakan ini dan bukannya Chrome/Playwright untuk laman web yang banyak mengesan bot seperti X/Twitter, Naver dan laman terlindung lain. Sediakan pelayaran tersembunyi melalui penipuan cap jari OS/pelayar, pergerakan tetikus seperti manusia dan Sesi berterusan."
+description_vi: "Sử dụng Camoufox (dựa trên Firefox) để tự động hóa trình duyệt chống phát hiện. Sử dụng thay vì Chrome/Playwright cho các trang web có nhiều phát hiện bot như X/Twitter, Naver và các trang web được bảo vệ khác. Cung cấp duyệt web kín đáo thông qua giả mạo dấu vân tay hệ điều hành/trình duyệt, di chuyển chuột tự nhiên và Phiên liên tục."
 
 ---
 

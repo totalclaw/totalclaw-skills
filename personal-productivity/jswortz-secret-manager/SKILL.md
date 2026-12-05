@@ -1,6 +1,10 @@
 ---
 name: secret-manager
 description: 通过 GNOME 密钥环安全地管理 API 密钥并将其注入 OpenClaw 配置中。
+description_en: "Securely manage API keys through GNOME Keyring and inject them into OpenClaw configurations."
+description_ar: "إدارة مفاتيح API بشكل آمن من خلال GNOME Keyring وإدخالها في تكوينات OpenClaw."
+description_ms: "Urus kunci API dengan selamat melalui gelang kunci GNOME dan suntikkan ke dalam konfigurasi OpenClaw."
+description_vi: "Quản lý an toàn khóa API qua GNOME Keyring và đưa chúng vào cấu hình OpenClaw."
 homepage: https://github.com/openclaw/skills
 metadata: {"clawdbot":{"emoji":"🔐","requires":{"bins":["secret-tool","systemctl","python3"]},"install":[{"id":"bash","kind":"bash","bin":"secret-manager.sh","label":"Install Secret Manager (bash)"}]}}
 ---

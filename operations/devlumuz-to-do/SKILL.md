@@ -1,6 +1,10 @@
 ---
 name: to-do
 description: 赋予您的人工智能未来行动的能力。安排延迟提示和一次性提醒，在准确的时刻自动唤醒客服人员以执行工作流程、检查系统或发送通知。
+description_en: "Empower your AI to act in the future. Schedule delayed alerts and one-time reminders to automatically wake agents at the precise moment to perform a Workflow process, check the system, or send a notification."
+description_ar: "قم بتمكين الذكاء الاصطناعي الخاص بك من التصرف في المستقبل. قم بجدولة التنبيهات المتأخرة والتذكيرات لمرة واحدة لتنبيه العملاء تلقائيًا في اللحظة المحددة لإجراء عملية سير العمل أو التحقق من النظام أو إرسال إشعار."
+description_ms: "Berikan keupayaan kepada AI anda untuk tindakan masa depan. Jadualkan gesaan tertunda dan peringatan sekali sahaja, bangunkan ejen khidmat pelanggan secara automatik pada saat yang tepat untuk melaksanakan Aliran Kerja, menyemak sistem atau menghantar pemberitahuan."
+description_vi: "Trao cho AI của bạn khả năng hành động trong tương lai. Lên lịch nhắc nhở trễ và nhắc nhở một lần, tự động đánh thức tác nhân dịch vụ khách hàng vào đúng thời điểm để thực hiện Quy trình trình, kiểm tra hệ thống hoặc gửi thông báo."
 metadata: {"clawdbot":{"emoji":"⏰","requires":{"bins":["node"],"env":["OPENCLAW_BIN","OPENCLAW_TZ"]}}}
 ---
 

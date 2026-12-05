@@ -2,6 +2,10 @@
 name: ii-irc
 description: |
   使用 ii（基于文件的极简 IRC 客户端）和事件驱动的提及检测来保持 IRC 存在。在 IRC 上设置 AI 代理、监控 IRC 通道、发送 IRC 消息或通过 ii. 将 OpenClaw 与 IRC 集成时使用。涵盖 ii 设置、提及观察程序、systemd 服务和消息发送/读取。
+description_en: "Maintain IRC presence using ii (a minimal file-based IRC client) and event-driven mention detection. Use when setting up an AI agent on IRC, monitoring IRC channels, sending IRC messages, or integrating OpenClaw with IRC via ii. Covers ii setup, mention watchers, systemd services, and message sending/reading."
+description_ar: "حافظ على حضور IRC باستخدام ii (عميل IRC بسيط قائم على الملفات) وكشف الإشارات المدفوع بالأحداث. استخدمه عند إعداد وكيل ذكاء اصطناعي على IRC، أو مراقبة قنوات IRC، أو إرسال رسائل IRC، أو دمج OpenClaw مع IRC عبر ii. يغطي إعداد ii، ومراقب الإشارات، وخدمات systemd، وإرسال/قراءة الرسائل."
+description_ms: "Gunakan ii (klien IRC minimalis berasaskan fail) dan pengesanan sebutan dipacu peristiwa untuk mengekalkan kehadiran IRC. Gunakan apabila berinteraksi dengan ejen AI Tetapan di IRC, memantau saluran IRC, menghantar mesej IRC atau menyepadukan OpenClaw dengan IRC melalui ii. Merangkumi ii Tetapan, pemerhati sebutan, perkhidmatan systemd dan penghantaran/pembacaan mesej."
+description_vi: "Sử dụng ii (một ứng dụng IRC tối giản dựa trên tệp) và phát hiện đề cập dựa trên sự kiện để duy trì hiện diện IRC. Dùng khi Cài đặt tác nhân AI trên IRC, giám sát kênh IRC, gửi tin nhắn IRC hoặc tích hợp OpenClaw với IRC qua ii. Bao gồm ii Cài đặt, trình quan sát đề cập, dịch vụ systemd và gửi/đọc tin nhắn."
 metadata: {"openclaw":{"os":["linux"],"requires":{"bins":["ii"]},"install":[{"id":"pacman","kind":"shell","command":"sudo pacman -S ii","bins":["ii"],"label":"Install ii via pacman (Arch)"},{"id":"apt","kind":"apt","packages":["ii"],"bins":["ii"],"label":"Install ii via apt (Debian/Ubuntu)"},{"id":"source","kind":"shell","command":"git clone https://git.suckless.org/ii && cd ii && make && sudo make install","bins":["ii"],"label":"Build ii from source"}]}}
 ---
 

@@ -2,6 +2,14 @@
 name: legal-essentials
 description: |
   了解并处理个体企业家企业的基本法律事务。在组建商业实体、保护知识产权、撰写合同、了解责任或满足基本法律要求时使用。涵盖业务结构选择、合同和服务条款、知识产权保护基础知识以及何时聘请律师。不是法律建议——具体情况请咨询律师。触发“法律”、“商业实体”、“有限责任公司”、“合同”、“服务条款”、“知识产权”、“责任”、“法律保护”。
+description_en: >-
+  Understand and handle the essential legal matters of a solo entrepreneur business. Use when forming a business entity, protecting intellectual property, writing contracts, understanding liability, or meeting basic legal requirements. Covers business structure selection, contracts and terms of service, IP protection basics, and when to hire a lawyer. Not legal advice—consult a lawyer for your specific situation. Triggers: "legal," "business entity," "LLC," "contract," "terms of service," "intellectual property," "liability," "legal protection."
+description_ar: >-
+  فهم ومعالجة المسائل القانونية الأساسية لأعمال رواد الأعمال الأفراد. يُستخدم عند تأسيس كيان تجاري، حماية الملكية الفكرية، كتابة العقود، فهم المسؤولية أو تلبية المتطلبات القانونية الأساسية. يغطي اختيار هيكل العمل، العقود وشروط الخدمة، أساسيات حماية الملكية الفكرية ومتى تستعين بمحامٍ. ليس نصيحة قانونية — استشر محاميًا للحالات المحددة. المحفزات "قانوني"، "كيان تجاري"، "شركة ذات مسؤولية محدودة"، "عقد"، "شروط الخدمة"، "ملكية فكرية"، "مسؤولية"، "حماية قانونية".
+description_ms: >-
+  Memahami dan mengendalikan urusan undang-undang asas entiti perniagaan individu. Gunakan semasa membentuk entiti perniagaan, melindungi harta intelek, menggubal kontrak, memahami liabiliti atau memenuhi keperluan undang-undang asas. Merangkumi pemilihan struktur perniagaan, kontrak dan terma perkhidmatan, asas perlindungan harta intelek serta bila untuk melantik peguam. Bukan nasihat undang-undang — sila rujuk peguam untuk keadaan khusus. Mencetuskan "undang-undang", "entiti perniagaan", "syarikat liabiliti terhad", "kontrak", "terma perkhidmatan", "harta intelek", "liabiliti", "perlindungan undang-undang".
+description_vi: >-
+  Hiểu và xử lý các vấn đề pháp lý cơ bản của doanh nghiệp tư nhân. Sử dụng khi thành lập thực thể kinh doanh, bảo vệ sở hữu trí tuệ, soạn thảo hợp đồng, tìm hiểu về trách nhiệm pháp lý hoặc đáp ứng các yêu cầu pháp lý cơ bản. Bao gồm lựa chọn cấu trúc doanh nghiệp, hợp đồng và điều khoản dịch vụ, kiến thức cơ bản về bảo vệ sở hữu trí tuệ và khi nào cần thuê luật sư. Không phải tư vấn pháp lý — hãy tham khảo luật sư cho các tình huống cụ thể. Kích hoạt "pháp lý", "thực thể kinh doanh", "công ty trách nhiệm hữu hạn", "hợp đồng", "điều khoản dịch vụ", "sở hữu trí tuệ", "trách nhiệm pháp lý", "bảo vệ pháp lý".
 
 ---
 

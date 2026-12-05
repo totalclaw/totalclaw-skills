@@ -1,6 +1,10 @@
 ---
 name: pear-apple
 description: 通过 Pear 的 iCloud 日历、提醒和联系人。管理事件、提醒、联系人、每日简报和 AI 调度。通过 CalDAV/CardDAV 用于 Apple iCloud 的 27 种工具。
+description_en: "iCloud calendar, reminders and contacts via Pear. Manage events, reminders, contacts, daily briefings and AI scheduling. 27 Tools for Apple iCloud via CalDAV/CardDAV."
+description_ar: "تقويم iCloud والتذكيرات وجهات الاتصال عبر Pear. إدارة الأحداث والتذكيرات وجهات الاتصال والإحاطات اليومية وجدولة الذكاء الاصطناعي. 27 أداة لـ Apple iCloud عبر CalDAV/CardDAV."
+description_ms: "Kalendar, peringatan dan kenalan iCloud melalui Pear. Urus acara, peringatan, kenalan, taklimat harian dan penjadualan AI. 27 alat untuk Apple iCloud melalui CalDAV/CardDAV."
+description_vi: "Lịch iCloud, nhắc nhở và danh bạ qua Pear. Quản lý sự kiện, nhắc nhở, danh bạ, bản tin hàng ngày và lập lịch AI. 27 công cụ cho Apple iCloud qua CalDAV/CardDAV."
 homepage: https://pearmcp.com
 metadata:
   openclaw:

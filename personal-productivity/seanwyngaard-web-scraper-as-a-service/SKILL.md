@@ -1,6 +1,10 @@
 ---
 name: web-scraper-as-a-service
 description: 构建具有干净数据输出的客户端就绪网络抓取工具。在为客户创建抓取工具、从网站提取数据或交付抓取项目时使用。
+description_en: "Build client-ready web scraping tools with clean data output. Used when creating crawlers for clients, extracting data from websites, or delivering crawling projects."
+description_ar: "أنشئ أدوات تجريف ويب جاهزة للعميل من خلال إخراج بيانات نظيفة. يُستخدم عند إنشاء برامج الزحف للعملاء، أو استخراج البيانات من مواقع الويب، أو تسليم مشاريع الزحف."
+description_ms: "Bina alat pengekstrakan web sedia klien dengan output data yang bersih. Digunakan semasa mencipta alat pengekstrakan untuk pelanggan, mengekstrak data daripada laman web atau menyampaikan projek pengekstrakan."
+description_vi: "Xây dựng công cụ thu thập dữ liệu web sẵn sàng cho khách hàng với đầu ra dữ liệu sạch. Dùng khi tạo công cụ thu thập cho khách hàng, trích xuất dữ liệu từ trang web hoặc bàn giao dự án thu thập dữ liệu."
 argument-hint: "[target-url-or-brief]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
 ---

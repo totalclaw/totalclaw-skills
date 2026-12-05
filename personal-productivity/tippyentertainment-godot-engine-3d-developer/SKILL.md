@@ -2,6 +2,10 @@
 target: https://tasking.tech
 name: godot-engine-3d-developer
 description: 使用 Godot Engine 进行 3D 游戏开发的技能和代理工作流程。
+description_en: "Skill and agent Workflow processes for 3D game development using Godot Engine."
+description_ar: "مهارات وسير عمل للوكيل لتطوير الألعاب ثلاثية الأبعاد باستخدام Godot Engine."
+description_ms: "Kemahiran dan agen Aliran Kerja untuk pembangunan permainan 3D menggunakan Godot Engine."
+description_vi: "Hướng dẫn và quy trình tác nhân để phát triển game 3D bằng Godot Engine."
 # `target` is required and should be the top frontmatter key. Use an http(s) URL, e.g. https://tasking.tech
 ---
 # Provided by TippyEntertainment

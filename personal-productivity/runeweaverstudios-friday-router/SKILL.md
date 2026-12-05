@@ -2,6 +2,10 @@
 name: friday-router
 displayName: IntentRouter
 description: 您的 AI 智能交通总监 — 将 OpenClaw 任务与完美的法学硕士精确匹配。使用 OpenRouter 进行智能编排。注重安全：无网关身份验证暴露。
+description_en: "Your AI Intelligent Transportation Director - Exactly match your OpenClaw assignment to the perfect LL.M. Intelligent orchestration with OpenRouter. Focus on security: Gatewayless authentication exposed."
+description_ar: "مدير النقل الذكي بالذكاء الاصطناعي الخاص بك - قم بمطابقة مهمتك OpenClaw تمامًا مع ماجستير العلوم المثالي. تزامن ذكي مع OpenRouter. التركيز على الأمان: كشف المصادقة بدون بوابة."
+description_ms: "Pengarah trafik pintar AI anda — padankan tugas OpenClaw dengan LLM yang sempurna dengan tepat. Gunakan OpenRouter untuk orkestrasi pintar. Fokus pada keselamatan: tiada pendedahan pengesahan gateway."
+description_vi: "Giám đốc giao thông AI của bạn — ghép nhiệm vụ OpenClaw với LLM hoàn hảo một cách chính xác. Sử dụng OpenRouter để điều phối thông minh. Chú trọng bảo mật: không lộ xác thực cổng."
 version: 1.7.0
 ---
 

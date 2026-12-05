@@ -2,6 +2,10 @@
 name: clawsec-feed
 version: 0.0.5
 description: Security advisory feed with automated NVD CVE polling for OpenClaw-related vulnerabilities. Updated daily.
+description_zh: "安全公告源，自动轮询 NVD CVE 以获取与 TotalClaw 相关的漏洞。每日更新。"
+description_ar: "تغذية تنبيهات أمنية مع استطلاع آلي لثغرات NVD CVE المتعلقة بـ TotalClaw. تُحدَّث يوميًا."
+description_ms: "Suapan nasihat keselamatan dengan pengundian CVE NVD automatik untuk kelemahan berkaitan TotalClaw. Dikemas kini setiap hari."
+description_vi: "Nguồn tin bảo mật với tự động thăm dò CVE từ NVD cho các lỗ hổng liên quan đến TotalClaw. Cập nhật hàng ngày."
 homepage: https://clawsec.prompt.security
 metadata: {"openclaw":{"emoji":"📡","category":"security"}}
 clawdis:

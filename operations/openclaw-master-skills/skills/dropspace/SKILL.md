@@ -1,6 +1,10 @@
 ---
 name: dropspace
 description: Create and publish social media launches via the Dropspace API. Use when user wants to post to social media, create launches, manage personas, generate media, track post analytics, schedule content, or anything Dropspace-related. Supports 10 platforms (Twitter, LinkedIn, Reddit, Instagram, TikTok, Facebook, YouTube, Substack, Product Hunt, Hacker News) with per-post analytics and AI content generation.
+description_zh: "通过 Dropspace API 创建并发布社交媒体内容。当用户想要发布到社交媒体、创建发布内容、管理角色人设、生成媒体、跟踪帖子分析、安排内容或任何与 Dropspace 相关的操作时使用。支持 10 个平台（Twitter、LinkedIn、Reddit、Instagram、TikTok、Facebook、YouTube、Substack、Product Hunt、Hacker News），提供逐帖分析和 AI 内容生成。"
+description_ar: "إنشاء ونشر إطلاقات وسائل التواصل الاجتماعي عبر واجهة Dropspace API. يُستخدم عندما يريد المستخدم النشر على وسائل التواصل الاجتماعي أو إنشاء إطلاقات أو إدارة الشخصيات أو توليد الوسائط أو تتبع تحليلات المنشورات أو جدولة المحتوى أو أي شيء متعلق بـ Dropspace. يدعم 10 منصات (Twitter وLinkedIn وReddit وInstagram وTikTok وFacebook وYouTube وSubstack وProduct Hunt وHacker News) مع تحليلات لكل منشور وتوليد محتوى بالذكاء الاصطناعي."
+description_ms: "Cipta dan terbitkan pelancaran media sosial melalui API Dropspace. Gunakan apabila pengguna ingin menyiarkan ke media sosial, mencipta pelancaran, mengurus persona, menjana media, menjejak analitik siaran, menjadualkan kandungan atau apa-apa berkaitan Dropspace. Menyokong 10 platform (Twitter, LinkedIn, Reddit, Instagram, TikTok, Facebook, YouTube, Substack, Product Hunt, Hacker News) dengan analitik setiap siaran dan penjanaan kandungan AI."
+description_vi: "Tạo và đăng bài ra mắt trên mạng xã hội qua API Dropspace. Dùng khi người dùng muốn đăng lên mạng xã hội, tạo bài ra mắt, quản lý persona, tạo media, theo dõi phân tích bài đăng, lên lịch nội dung hoặc bất kỳ việc gì liên quan đến Dropspace. Hỗ trợ 10 nền tảng (Twitter, LinkedIn, Reddit, Instagram, TikTok, Facebook, YouTube, Substack, Product Hunt, Hacker News) với phân tích từng bài và tạo nội dung bằng AI."
 homepage: https://www.dropspace.dev/docs
 source: https://github.com/joshchoi4881/dropspace-agents
 metadata:

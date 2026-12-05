@@ -1,6 +1,10 @@
 ---
 name: canvas-lms
 description: 访问 Canvas LMS（Instruction）以获取课程数据、作业、成绩和提交内容。在检查截止日期、查看成绩、列出课程或从 Canvas 获取课程材料时使用。
+description_en: "Access Canvas LMS (Instruction) for course data, assignments, grades, and submissions. Use when checking due dates, viewing grades, listing courses, or getting course materials from Canvas."
+description_ar: "قم بالوصول إلى Canvas LMS (التعليمات) للحصول على بيانات الدورة التدريبية والواجبات والدرجات والطلبات المرسلة. يُستخدم عند التحقق من تواريخ الاستحقاق، أو عرض التقديرات، أو إدراج المقررات الدراسية، أو الحصول على مواد المقرر الدراسي من Canvas."
+description_ms: "Akses Canvas LMS (Instruction) untuk data kursus, tugasan, gred dan penyerahan. Gunakan semasa menyemak tarikh akhir, melihat gred, menyenaraikan kursus atau mendapatkan bahan kursus daripada Canvas."
+description_vi: "Truy cập Canvas LMS (Instruction) để lấy dữ liệu khóa học, bài tập, điểm số và nội dung nộp bài. Sử dụng khi kiểm tra hạn chót, xem điểm, liệt kê khóa học hoặc lấy tài liệu khóa học từ Canvas."
 
 ---
 

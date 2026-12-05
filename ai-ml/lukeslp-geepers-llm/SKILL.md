@@ -1,6 +1,10 @@
 ---
 name: geepers-llm
 description: 向 dr.eamer.dev LLM API 发送请求，以跨 12 个模型提供商进行聊天完成、视觉分析、图像生成、文本转语音和视频生成。当您需要调用外部 LLM 端点或想要比较不同提供商的响应时使用。
+description_en: "Send a request to dr.eamer.dev LLM API for chat completion, visual analysis, image generation, text-to-speech, and video generation across 12 model providers. Use when you need to call an external LLM endpoint or want to compare responses from different providers."
+description_ar: "أرسل طلبًا إلى dr.eamer.dev LLM API لإكمال الدردشة والتحليل المرئي وإنشاء الصور وتحويل النص إلى كلام وإنشاء الفيديو عبر 12 مزودًا للنماذج. استخدمه عندما تحتاج إلى الاتصال بنقطة نهاية LLM خارجية أو تريد مقارنة الاستجابات من مقدمي خدمات مختلفين."
+description_ms: "Hantar permintaan kepada dr.eamer.dev LLM API untuk penyiapan perbualan, analisis visual, penjanaan imej, teks ke pertuturan dan penjanaan video merentas 12 penyedia model. Gunakan apabila anda perlu memanggil titik akhir LLM luaran atau ingin membandingkan respons daripada penyedia berbeza."
+description_vi: "Gửi yêu cầu đến dr.eamer.dev LLM API để hoàn thành trò chuyện, phân tích hình ảnh, tạo hình ảnh, chuyển văn bản thành giọng nói và tạo video trên 12 nhà cung cấp mô hình. Sử dụng khi bạn cần gọi điểm cuối LLM bên ngoài hoặc muốn so sánh phản hồi từ các nhà cung cấp khác nhau."
 
 ---
 

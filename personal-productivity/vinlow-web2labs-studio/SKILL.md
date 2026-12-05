@@ -1,6 +1,10 @@
 ---
 name: web2labs-studio
 description: 编辑我的录音，将长视频变成短片，生成字幕和缩略图，在处理前估算成本。上传本地文件或 YouTube/Twitch URL 并获取编辑后的跳切视频、垂直短片、字幕和缩略图变体。
+description_en: "Edit my recordings, turn long videos into short videos, generate subtitles and thumbnails, estimate costs before processing. Upload local files or YouTube/Twitch URL and get edited jump cut videos, vertical clips, subtitles and thumbnail variations."
+description_ar: "تحرير تسجيلاتي، وتحويل مقاطع الفيديو الطويلة إلى مقاطع فيديو قصيرة، وإنشاء ترجمات وصور مصغرة، وتقدير التكاليف قبل المعالجة. قم بتحميل الملفات المحلية أو YouTube/Twitch URL واحصل على مقاطع فيديو مقطوعة سريعة ومقاطع رأسية وترجمات وأشكال مختلفة من الصور المصغرة."
+description_ms: "Sunting rakaman saya, tukar video panjang kepada klip pendek, jana sari kata dan lakaran kenit, anggar kos sebelum memproses. Muat naik fail tempatan atau URL YouTube/Twitch dan dapatkan video lompat potong yang telah disunting, klip pendek menegak, sari kata dan variasi lakaran kenit."
+description_vi: "Chỉnh sửa bản ghi âm của tôi, biến video dài thành clip ngắn, tạo phụ đề và hình thu nhỏ, ước tính chi phí trước khi xử lý. Tải tệp cục bộ hoặc URL YouTube/Twitch và nhận video cắt nhảy đã chỉnh sửa, clip dọc, phụ đề và các biến thể hình thu nhỏ."
 metadata: {"openclaw":{"emoji":"video","homepage":"https://web2labs.com/openclaw","primaryEnv":"WEB2LABS_API_KEY","skillKey":"@web2labs/studio","requires":{"anyBins":["node"]}}}
 ---
 

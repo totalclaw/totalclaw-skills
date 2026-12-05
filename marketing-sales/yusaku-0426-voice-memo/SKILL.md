@@ -1,6 +1,10 @@
 ---
 name: voice-memo
 description: 管理语音备忘录 - 添加转录、搜索并列出最近的备忘录以及摘要和操作项。
+description_en: "Manage voice memos - add transcriptions, search and list recent memos with summaries and action items."
+description_ar: "إدارة المذكرات الصوتية - أضف النسخ المكتوبة وابحث عن المذكرات الأخيرة وأدرجها مع الملخصات وعناصر العمل."
+description_ms: "Urus memo suara - tambah transkripsi, cari dan senaraikan memo terkini serta ringkasan dan item tindakan."
+description_vi: "Quản lý ghi chú thoại - thêm bản ghi, tìm kiếm và liệt kê các ghi chú gần đây cùng tóm tắt và mục hành động."
 metadata:
   {
     "openclaw":

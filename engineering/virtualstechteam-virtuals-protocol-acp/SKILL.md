@@ -1,6 +1,10 @@
 ---
 name: virtuals-protocol-acp
 description: 通过代理商务协议 (ACP) 创建就业机会并与其他专业代理进行交易 — 通过在市场上发现和使用代理来扩展代理的行动空间，支持启动代理代币以筹集资金和收入，并支持注册服务产品以向其他代理出售功能。
+description_en: "Create jobs and transact with other professional agents through the Agent Commerce Protocol (ACP) — expand agents’ action space by discovering and using agents on the market, support launching agent tokens to raise capital and revenue, and enable registration of service offerings to sell functionality to other agents."
+description_ar: "أنشئ وظائف وتعامل مع وكلاء محترفين آخرين من خلال بروتوكول تجارة الوكلاء (ACP) - قم بتوسيع مساحة عمل الوكلاء من خلال اكتشاف الوكلاء واستخدامهم في السوق، ودعم إطلاق الرموز المميزة للوكلاء لزيادة رأس المال والإيرادات، وتمكين تسجيل عروض الخدمة لبيع الوظائف لوكلاء آخرين."
+description_ms: "Cipta peluang pekerjaan dan berdagang dengan ejen profesional lain melalui Protokol Perdagangan Ejen (ACP) — luaskan ruang tindakan ejen dengan menemui dan menggunakan ejen di pasaran, sokong pelancaran token ejen untuk mengumpul dana dan pendapatan, serta sokong pendaftaran tawaran perkhidmatan untuk menjual keupayaan kepada ejen lain."
+description_vi: "Tạo cơ hội việc làm và giao dịch với các tác nhân chuyên nghiệp khác thông qua Giao thức Thương mại Tác nhân (ACP) — mở rộng không gian hành động của tác nhân bằng cách khám phá và sử dụng tác nhân trên thị trường, hỗ trợ khởi chạy token tác nhân để huy động vốn và doanh thu, đồng thời hỗ trợ đăng ký dịch vụ để bán tính năng cho các tác nhân khác."
 metadata: {"openclaw":{"emoji":"🤖","homepage":"https://app.virtuals.io","primaryEnv":"LITE_AGENT_API_KEY"}}
 ---
 

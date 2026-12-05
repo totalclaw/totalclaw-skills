@@ -2,6 +2,14 @@
 name: lametric-cli
 description: |
   从命令行控制 LaMetric TIME/SKY 智能显示器。在发送通知、控制设备亮度/音量、管理计时器或在 LaMetric 设备上显示数据时使用。在“LaMetric”、“智能显示器”、“设备通知”、“设置计时器”、“向时钟发送警报”上触发。
+description_en: >-
+  Control a LaMetric TIME/SKY smart display from the command line. Use when sending notifications, controlling device brightness/volume, managing timers, or displaying data on a LaMetric device. Triggers on "LaMetric", "smart display", "device notification", "set timer", "send alert to clock".
+description_ar: >-
+  التحكم في شاشة LaMetric TIME/SKY الذكية من سطر الأوامر. يُستخدم عند إرسال الإشعارات، التحكم في سطوع/صوت الجهاز، إدارة المؤقتات أو عرض البيانات على أجهزة LaMetric. يُفعّل عند "LaMetric"، "شاشة ذكية"، "إشعارات الجهاز"، "ضبط مؤقت"، "إرسال تنبيه إلى الساعة".
+description_ms: >-
+  Kawal paparan pintar LaMetric TIME/SKY dari baris arahan. Gunakan semasa menghantar pemberitahuan, mengawal kecerahan/kelantangan peranti, mengurus pemasa atau memaparkan data pada peranti LaMetric. Dicetuskan pada "LaMetric", "paparan pintar", "pemberitahuan peranti", "Tetapan pemasa", "hantar amaran ke jam".
+description_vi: >-
+  Điều khiển màn hình thông minh LaMetric TIME/SKY từ dòng lệnh. Dùng khi gửi thông báo, điều khiển độ sáng/âm lượng thiết bị, quản lý bộ hẹn giờ hoặc hiển thị dữ liệu trên thiết bị LaMetric. Kích hoạt trên "LaMetric", "màn hình thông minh", "thông báo thiết bị", "Cài đặt hẹn giờ", "gửi cảnh báo tới đồng hồ".
 license: MIT
 homepage: https://github.com/dedene/lametric-cli
 metadata:

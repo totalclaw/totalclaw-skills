@@ -2,6 +2,10 @@
 name: inkdrop
 description: |
   通过本地 HTTP 服务器 API 读取、创建、更新、搜索和删除 Inkdrop 中的注释。当用户要求记笔记、保存想法、管理项目笔记、阅读笔记、搜索笔记或以任何方式与 Inkdrop 交互时使用。还可以在组织应保留在 Inkdrop 中的想法、项目待办事项或任务列表时使用。
+description_en: "Read, create, update, search, and delete notes in Inkdrop through a local HTTP server API. Use when the user asks to take notes, save ideas, manage project notes, read notes, search notes, or interact with Inkdrop in any way. Also use when organizing ideas, project to-dos, or task lists that should be kept in Inkdrop."
+description_ar: "يقرأ الملاحظات في Inkdrop وينشئها ويحدّثها ويبحث فيها ويحذفها عبر خادم HTTP المحلي API. استخدمه عندما يطلب المستخدم تدوين ملاحظة أو حفظ فكرة أو إدارة ملاحظات المشروع أو قراءة ملاحظات أو البحث في الملاحظات أو التفاعل مع Inkdrop بأي شكل. استخدمه أيضًا عند تنظيم أفكار أو مهام مشروع أو قوائم مهام يجب أن تبقى في Inkdrop."
+description_ms: "Baca, cipta, kemas kini, cari dan padam nota dalam Inkdrop melalui pelayan HTTP setempat API. Gunakan apabila pengguna meminta untuk mencatat nota, menyimpan idea, mengurus nota projek, membaca nota, mencari nota atau berinteraksi dengan Inkdrop dalam apa jua cara. Juga gunakan apabila menyusun idea, senarai tugasan projek atau senarai tugas yang perlu disimpan dalam Inkdrop."
+description_vi: "Đọc, tạo, cập nhật, tìm kiếm và xóa ghi chú trong Inkdrop thông qua máy chủ HTTP cục bộ API. Sử dụng khi người dùng yêu cầu ghi chú, lưu ý tưởng, quản lý ghi chú dự án, đọc ghi chú, tìm kiếm ghi chú hoặc tương tác với Inkdrop theo bất kỳ cách nào. Cũng có thể dùng khi tổ chức các ý tưởng, việc cần làm của dự án hoặc danh sách tác vụ nên được giữ trong Inkdrop."
 env:
   INKDROP_AUTH:
     required: true

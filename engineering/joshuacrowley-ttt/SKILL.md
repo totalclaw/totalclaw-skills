@@ -1,6 +1,10 @@
 ---
 name: ttt
 description: 通过 ttt CLI 管理 TinyTalkingTodos 列表和项目
+description_en: "Manage TinyTalkingTodos lists and projects via ttt CLI"
+description_ar: "إدارة قوائم ومشاريع TinyTalkingTodos عبر ttt CLI"
+description_ms: "Urus senarai dan projek TinyTalkingTodos melalui ttt CLI"
+description_vi: "Quản lý danh sách và dự án TinyTalkingTodos qua ttt CLI"
 metadata: {"openclaw": {"emoji": "✅", "requires": {"bins": ["ttt"]}, "homepage": "https://tinytalkingtodos.com"}}
 ---
 

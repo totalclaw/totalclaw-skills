@@ -4,6 +4,10 @@ description: |
   吉萨的自主 DeFi 收益管理——入职、投资组合审查、提款、
   奖励和教育。连接到 Giza MCP 服务器以获取自治稳定币
   Base、Arbitrum、Plasma 和 HyperEVM 的收益率。
+description_en: "Autonomous DeFi yield management on Giza — onboarding, portfolio review, withdrawals, rewards, and education. Connects to the Giza MCP server for autonomous stablecoin yield on Base, Arbitrum, Plasma, and HyperEVM."
+description_ar: "إدارة عوائد DeFi ذاتية التشغيل في Giza — التسجيل ومراجعة المحفظة والسحب والمكافآت والتعليم. يتصل بخادم Giza MCP للحصول على عوائد العملات المستقرة ذاتية التشغيل على Base وArbitrum وPlasma وHyperEVM."
+description_ms: "Pengurusan hasil DeFi autonomi Giza——onboarding, semakan portfolio, pengeluaran, ganjaran dan pendidikan. Sambung ke pelayan Giza MCP untuk mendapatkan hasil stablecoin autonomi Base, Arbitrum, Plasma dan HyperEVM."
+description_vi: "Quản lý lợi nhuận DeFi tự chủ của Giza — tiếp nhận, xem xét danh mục đầu tư, rút tiền, phần thưởng và đào tạo. Kết nối với máy chủ Giza MCP để lấy lợi suất của stablecoin tự trị Base, Arbitrum, Plasma và HyperEVM."
 user-invocable: true
 disable-model-invocation: false
 ---

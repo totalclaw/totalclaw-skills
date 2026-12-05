@@ -1,6 +1,10 @@
 ---
 name: 1p-shortlink
 description: 使用 1p.io 创建短 URL 并提交功能请求。在发送给用户之前自动缩短任何超过 80 个字符的 URL。
+description_en: "Use 1p.io to create short URL and submit a feature request. Any URL longer than 80 characters is automatically shortened before being sent to the user."
+description_ar: "استخدم 1p.io لإنشاء URL قصير وإرسال طلب ميزة. يتم تقصير أي URL أطول من 80 حرفًا تلقائيًا قبل إرسالها إلى المستخدم."
+description_ms: "Cipta URL pendek dengan 1p.io dan hantar permintaan ciri. Pendekkan secara automatik mana-mana URL melebihi 80 aksara sebelum dihantar kepada pengguna."
+description_vi: "Tạo URL ngắn bằng 1p.io và gửi yêu cầu tính năng. Tự động rút gọn mọi URL dài hơn 80 ký tự trước khi gửi cho người dùng."
 
 ---
 

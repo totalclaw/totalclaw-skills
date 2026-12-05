@@ -1,6 +1,10 @@
 ---
 name: youtube-hook
 description: 从任何主题或内容生成高性能的 YouTube 视频脚本、标题、缩略图、描述和章节标记
+description_en: "Generate high-performance YouTube video transcripts, titles, thumbnails, descriptions and chapter markers from any topic or content"
+description_ar: "قم بإنشاء نصوص فيديو YouTube عالية الأداء والعناوين والصور المصغرة والأوصاف وعلامات الفصل من أي موضوع أو محتوى"
+description_ms: "Hasilkan skrip video YouTube, tajuk, imej kecil, penerangan dan penanda bab berprestasi tinggi daripada mana-mana topik atau kandungan"
+description_vi: "Tạo kịch bản video YouTube, tiêu đề, hình thu nhỏ, mô tả và dấu chương chất lượng cao từ bất kỳ chủ đề hoặc nội dung nào"
 homepage: https://github.com/markusmikely/youtube-hook
 metadata:
   clawdbot:

@@ -1,6 +1,10 @@
 ---
 name: clickup-mcp
 description: 通过官方 MCP 管理 ClickUp 任务、文档、时间跟踪、评论、聊天和搜索。需要 OAuth 身份验证。
+description_en: "Manage ClickUp tasks, documents, time tracking, comments, chat and search with the official MCP. Requires OAuth authentication."
+description_ar: "قم بإدارة مهام ClickUp والمستندات وتتبع الوقت والتعليقات والدردشة والبحث مع MCP الرسمي. يتطلب مصادقة OAuth."
+description_ms: "Urus tugasan, dokumen, penjejakan masa, komen, sembang dan carian ClickUp melalui MCP rasmi. Memerlukan pengesahan OAuth."
+description_vi: "Quản lý tác vụ, tài liệu, theo dõi thời gian, nhận xét, trò chuyện và tìm kiếm ClickUp thông qua MCP chính thức. Yêu cầu xác thực OAuth."
 homepage: https://clickup.com
 metadata: {"clawdbot":{"emoji":"✅","requires":{"bins":["mcporter"],"env":["CLICKUP_TOKEN"]}}}
 ---

@@ -2,6 +2,10 @@
 name: fin-cog
 description: |
   由 CellCog 提供支持的人工智能财务分析和股票研究。股票分析、估值模型、投资组合优化、盈利细分、投资研究、财务报表、税务规划和 DCF 建模。华尔街级的交付成果 — 交互式仪表板、PDF 报告、Excel 模型。 DeepResearch Bench 排名第一（2026 年 2 月）。
+description_en: "AI financial analysis and equity research powered by CellCog. Stock analysis, valuation models, portfolio optimization, earnings breakdowns, investment research, financial statements, tax planning, and DCF modeling. Wall Street-grade deliverables — interactive dashboards, PDF reports, Excel models. Ranked #1 on DeepResearch Bench (Feb 2026)."
+description_ar: "تحليل مالي وبحث أسهم بالذكاء الاصطناعي بدعم من CellCog. تحليل الأسهم ونماذج التقييم وتحسين المحافظ وتفصيل الأرباح وبحوث الاستثمار والبيانات المالية والتخطيط الضريبي ونمذجة DCF. مخرجات بمستوى وول ستريت — لوحات معلومات تفاعلية وتقارير PDF ونماذج Excel. المرتبة الأولى في DeepResearch Bench (فبراير 2026)."
+description_ms: "Analisis kewangan AI dan penyelidikan saham yang dikuasakan oleh CellCog. Analisis saham, model penilaian, pengoptimuman portfolio, pecahan pendapatan, penyelidikan pelaburan, penyata kewangan, perancangan cukai dan pemodelan DCF. Hasil gred Wall Street — papan pemuka interaktif, laporan PDF, model Excel. Kedudukan pertama DeepResearch Bench (Februari 2026)."
+description_vi: "Phân tích tài chính và nghiên cứu cổ phiếu bằng AI được cung cấp bởi CellCog. Phân tích cổ phiếu, mô hình định giá, tối ưu hóa danh mục đầu tư, phân tích lợi nhuận, nghiên cứu đầu tư, báo cáo tài chính, lập kế hoạch thuế và mô hình DCF. Sản phẩm cấp Phố Wall — bảng điều khiển tương tác, báo cáo PDF, mô hình Excel. Đứng đầu DeepResearch Bench (tháng 2/2026)."
 metadata:
   openclaw:
     emoji: "💰"

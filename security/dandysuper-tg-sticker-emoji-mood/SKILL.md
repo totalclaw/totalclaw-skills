@@ -1,6 +1,10 @@
 ---
 name: telegram-sticker-vibes
 description: 自动发送与对话情绪和氛围相匹配的 Telegram 贴纸和表情符号。在每条 Telegram 消息上激活，无需询问即可添加富有表现力的、类似人类的贴纸和表情符号反应。每当您在 Telegram 上聊天时，请使用此技巧，让对话变得生动有趣。
+description_en: "Automatically send Telegram stickers and emoticons that match the Chat mood and vibe. Activate on every Telegram message to add expressive, human-like sticker and emoji reactions without asking. Whenever you chat on Telegram, use this trick to liven up Chat."
+description_ar: "أرسل تلقائيًا ملصقات Telegram والرموز التعبيرية التي تتوافق مع مزاج المحادثة وأجواءه. قم بالتنشيط في كل رسالة Telegram لإضافة ملصقات معبرة تشبه الإنسان وتفاعلات الرموز التعبيرية دون طلب ذلك. عندما تقوم بالدردشة على Telegram، استخدم هذه الخدعة لإضفاء الحيوية على المحادثة."
+description_ms: "Hantar secara automatik pelekat dan emoji Telegram yang sepadan dengan Sembang dan suasana. Aktif pada setiap mesej Telegram, tambah reaksi pelekat dan emoji ekspresif seperti manusia tanpa bertanya. Gunakan helah ini setiap kali anda berbual di Telegram untuk menjadikan Sembang hidup dan menyeronokkan."
+description_vi: "Tự động gửi nhãn dán và biểu tượng cảm xúc Telegram phù hợp với cảm xúc và không khí của Trò chuyện. Kích hoạt trên mọi tin nhắn Telegram, thêm nhãn dán và biểu tượng cảm xúc biểu cảm giống con người mà không cần hỏi. Sử dụng thủ thuật này mỗi khi bạn trò chuyện trên Telegram để làm cho Trò chuyện trở nên sống động và thú vị."
 metadata:
   openclaw:
     emoji: "🎭"

@@ -1,6 +1,10 @@
 ---
 name: clawd-docs-v2
 description: 通过本地搜索索引、缓存片段和按需获取进行智能 ClawdBot 文档访问。令牌效率和新鲜度意识。
+description_en: "Intelligent ClawdBot document access with local search indexing, cached snippets, and on-demand fetching. Token efficiency and freshness awareness."
+description_ar: "الوصول الذكي إلى مستندات ClawdBot من خلال فهرسة البحث المحلي والمقتطفات المخزنة مؤقتًا والجلب عند الطلب. كفاءة الرمز والوعي بالنضارة."
+description_ms: "Akses dokumen ClawdBot pintar melalui indeks carian tempatan, coretan cache dan pengambilan atas permintaan. Kecekapan token dan kesedaran kesegaran."
+description_vi: "Truy cập tài liệu ClawdBot thông minh qua chỉ mục tìm kiếm cục bộ, đoạn trích được lưu trong bộ nhớ đệm và tìm nạp theo yêu cầu. Hiệu quả token và nhận thức về độ mới."
 homepage: https://docs.clawd.bot/
 metadata: {"clawdbot":{"emoji":"📚"}}
 version: 2.2.0

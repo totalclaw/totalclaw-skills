@@ -2,6 +2,10 @@
 name: sandboxer
 version: 1.0.0
 description: 通过 Sandboxer 将编码任务分派到 tmux 会话。当您需要在工作区存储库中生成 Claude Code、Gemini、OpenCode、bash 或lazygit 会话、监视其进度或向其发送命令时使用。
+description_en: "Dispatching encoding tasks to tmux Session via Sandboxer. Use when you need to generate Claude Code, Gemini, OpenCode, bash or lazygit Session in the Workspace repository, monitor its progress, or send commands to it."
+description_ar: "إرسال مهام التشفير إلى tmux جلسة عبر Sandboxer. استخدمه عندما تحتاج إلى إنشاء كود Claude أو Gemini أو OpenCode أو bash أو Lazygit جلسة في مستودع مساحة العمل أو مراقبة تقدمه أو إرسال أوامر إليه."
+description_ms: "Hantar tugasan pengekodan ke tmux Sesi melalui Sandboxer. Gunakan apabila anda perlu menjana Claude Code, Gemini, OpenCode, bash atau lazygit Sesi dalam repositori Ruang Kerja, memantau kemajuannya atau menghantar arahan kepadanya."
+description_vi: "Phân phối tác vụ lập trình tới tmux Phiên qua Sandboxer. Dùng khi bạn cần tạo Claude Code, Gemini, OpenCode, bash hoặc lazygit Phiên trong kho lưu trữ Không gian làm việc, theo dõi tiến độ hoặc gửi lệnh tới đó."
 
 ---
 

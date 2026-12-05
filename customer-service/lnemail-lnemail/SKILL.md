@@ -1,6 +1,10 @@
 ---
 name: lnemail
 description: 使用比特币闪电支付在 LNemail.net 上设置和使用匿名电子邮件帐户。当代理需要电子邮件功能进行 2FA、通知或无需 KYC 或个人信息的通信时使用。
+description_en: "Use Bitcoin Lightning payments at LNemail.net Settings and use an anonymous email account. Used when an agent requires email functionality for 2FA, notifications, or communications that do not require KYC or personal information."
+description_ar: "استخدم مدفوعات Bitcoin Lightning على LNemail.net الإعدادات واستخدم حساب بريد إلكتروني مجهول. يتم استخدامه عندما يطلب الوكيل وظيفة البريد الإلكتروني للمصادقة الثنائية أو الإشعارات أو الاتصالات التي لا تتطلب KYC أو معلومات شخصية."
+description_ms: "Tetapan dan gunakan akaun e-mel tanpa nama di LNemail.net dengan pembayaran Lightning Bitcoin. Gunakan apabila egen memerlukan fungsi e-mel untuk 2FA, pemberitahuan atau komunikasi tanpa KYC atau maklumat peribadi."
+description_vi: "Cài đặt và sử dụng tài khoản email ẩn danh trên LNemail.net bằng thanh toán Lightning Bitcoin. Sử dụng khi tác nhân cần chức năng email cho 2FA, thông báo hoặc liên lạc không cần KYC hoặc thông tin cá nhân."
 
 ---
 

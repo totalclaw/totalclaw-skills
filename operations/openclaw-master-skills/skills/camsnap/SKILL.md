@@ -1,6 +1,10 @@
 ---
 name: camsnap
 description: Capture frames or clips from RTSP/ONVIF cameras.
+description_zh: "从 RTSP/ONVIF 摄像头捕获帧或片段。"
+description_ar: "التقاط إطارات أو مقاطع من كاميرات RTSP/ONVIF."
+description_ms: "Tangkap bingkai atau klip daripada kamera RTSP/ONVIF."
+description_vi: "Chụp khung hình hoặc clip từ camera RTSP/ONVIF."
 homepage: https://camsnap.ai
 metadata: {"clawdbot":{"emoji":"📸","requires":{"bins":["camsnap"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/camsnap","bins":["camsnap"],"label":"Install camsnap (brew)"}]}}
 ---

@@ -3,6 +3,10 @@ name: publora-youtube
 description: |
   使用 Publora API 将视频内容上传并发布到 YouTube。用这个
   当用户想要通过 Publora 上传或安排 YouTube 视频时的技能。
+description_en: "Upload and publish video content to YouTube with the Publora API. Use this skill when the user wants to upload or schedule YouTube videos via Publora."
+description_ar: "استخدم Publora API لتحميل محتوى الفيديو ونشره على YouTube. استخدم هذه المهارة عندما يريد المستخدم تحميل فيديو YouTube أو جدولته عبر Publora."
+description_ms: "Gunakan Publora API untuk memuat naik dan menerbitkan kandungan video ke YouTube. Gunakan Kemahiran ini apabila pengguna ingin memuat naik atau menjadualkan video YouTube melalui Publora."
+description_vi: "Sử dụng Publora API để tải lên và đăng nội dung video lên YouTube. Dùng Kỹ năng này khi người dùng muốn tải lên hoặc lên lịch video YouTube qua Publora."
 
 ---
 

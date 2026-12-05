@@ -1,6 +1,10 @@
 ---
 name: facebook-page
 description: 通过 Meta Graph API 管理 Facebook 页面。发布内容（文本、照片、链接）、列出帖子、管理评论（列表/回复/隐藏/删除）。当用户想要发布到 Facebook 页面、检查页面帖子或处理评论时使用。
+description_en: "Manage Facebook page via Meta Graph API. Post content (text, photos, links), list posts, manage comments (list/reply/hide/delete). Used when a user wants to post to a Facebook page, check page posts, or handle comments."
+description_ar: "إدارة صفحة الفيسبوك عبر Meta Graph API. نشر المحتوى (نص، صور، روابط)، إدراج المشاركات، إدارة التعليقات (قائمة/رد/إخفاء/حذف). يُستخدم عندما يريد المستخدم النشر على صفحة فيسبوك، أو التحقق من منشورات الصفحة، أو التعامل مع التعليقات."
+description_ms: "Urus Halaman Facebook melalui Meta Graph API. Terbitkan kandungan (teks, foto, pautan), senaraikan siaran, urus komen (senarai/balas/sembunyi/padam). Gunakan apabila pengguna ingin menyiarkan ke Halaman Facebook, menyemak siaran halaman atau mengendalikan komen."
+description_vi: "Quản lý Trang Facebook qua Meta Graph API. Đăng nội dung (văn bản, ảnh, liên kết), liệt kê bài viết, quản lý bình luận (liệt kê/trả lời/ẩn/xóa). Sử dụng khi người dùng muốn đăng lên Trang Facebook, kiểm tra bài viết trên trang hoặc xử lý bình luận."
 
 ---
 

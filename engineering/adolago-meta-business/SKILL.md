@@ -1,6 +1,10 @@
 ---
 name: meta-business
 description: 元业务 CLI 技能。通过 Graph API 完成 WhatsApp、Instagram、Facebook Pages 和 Messenger 自动化。支持消息传递、媒体、模板、分析、Webhooks 和 systemd 服务管理。
+description_en: "MetaBusiness CLI Skill. Complete WhatsApp, Instagram, Facebook Pages and Messenger automation via Graph API. Supports messaging, media, templates, analytics, webhooks and systemd service management."
+description_ar: "ميتا بيزنس CLI مهارة. أكمل WhatsApp وInstagram وFacebook Pages وMessenger تلقائيًا عبر الرسم البياني API. يدعم المراسلة والوسائط والقوالب والتحليلات وخطافات الويب وإدارة خدمة systemd."
+description_ms: "CLI perniagaan Yuan Kemahiran. Automasi WhatsApp, Instagram, Facebook Pages dan Messenger melalui Graph API. Menyokong pemesejan, media, templat, analitik, Webhooks dan pengurusan perkhidmatan systemd."
+description_vi: "Dịch vụ CLI Kỹ năng. Tự động hóa WhatsApp, Instagram, Facebook Pages và Messenger qua Graph API. Hỗ trợ nhắn tin, phương tiện, mẫu, phân tích, Webhooks và quản lý dịch vụ systemd."
 version: 1.2.0
 author: adolago
 tags:

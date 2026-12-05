@@ -6,6 +6,10 @@ description: |
   当信心不足时，克劳德会自动回退。将结果保存到 Google 日历
   （事件）或 Google 任务（提醒和任务）。如果信心高则默默保存；
   如果不确定，则要求确认。
+description_en: "Use when the user sends a screenshot via Telegram, parse it with Gemini (fast, default). Claude automatically falls back when confidence is low. Save results to Google Calendar (events) or Google Tasks (reminders and tasks). Save silently if confidence is high; ask for confirmation if unsure."
+description_ar: "عندما يرسل المستخدم لقطة شاشة عبر Telegram، استخدم Gemini لتحليلها (سريع، افتراضي) يعود Claude تلقائيًا عند انخفاض الثقة. احفظ النتائج في Google Calendar (أحداث) أو Google Tasks (تذكيرات ومهام). احفظ بصمت إذا كانت الثقة عالية؛ اطلب التأكيد إذا لم تكن متأكدًا."
+description_ms: "Apabila pengguna menghantar tangkapan skrin melalui Telegram, gunakan Gemini untuk menghuraikannya (pantas, lalai). Apabila keyakinan rendah, Claude akan berpatah balik secara automatik. Simpan hasil ke Google Calendar (acara) atau Google Tasks (peringatan dan tugasan). Jika keyakinan tinggi, simpan secara senyap; jika tidak pasti, minta pengesahan."
+description_vi: "Khi người dùng gửi ảnh chụp màn hình qua Telegram, hãy dùng Gemini để phân tích (nhanh, mặc định). Khi độ tin cậy thấp, Claude sẽ tự động chuyển sang phương án dự phòng. Lưu kết quả vào Google Lịch (sự kiện) hoặc Google Tác vụ (nhắc nhở và tác vụ). Nếu độ tin cậy cao thì lưu im lặng; nếu không chắc chắn thì yêu cầu xác nhận."
 author: your-name
 metadata:
   openclaw:

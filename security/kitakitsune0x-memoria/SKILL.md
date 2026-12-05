@@ -1,6 +1,10 @@
 ---
 name: memoria
 description: 人工智能代理的结构化记忆系统。当用户想要存储、调用或搜索记忆、管理会话生命周期（唤醒/睡眠/检查点）、同步到 Notion 或当用户共享应记住的重要信息（事实、决策、偏好、课程、承诺、关系、项目）时使用。
+description_en: "Structured Memory system for artificial intelligence agents. Used when users want to store, recall or search Memory, manage Session lifecycle (wake/sleep/checkpoint), sync to Notion, or when users share important information that should be remembered (facts, decisions, preferences, courses, commitments, relationships, projects)."
+description_ar: "نظام منظم الذاكرة لعملاء الذكاء الاصطناعي. يُستخدم عندما يرغب المستخدمون في تخزين الذاكرة أو استرجاعه أو البحث فيه، أو إدارة دورة حياة جلسة (التنبيه/السكون/نقطة التفتيش)، أو المزامنة مع Notion، أو عندما يشارك المستخدمون معلومات مهمة يجب تذكرها (الحقائق، والقرارات، والتفضيلات، والدورات التدريبية، والالتزامات، والعلاقات، والمشاريع)."
+description_ms: "Sistem Memori berstruktur untuk ejen AI. Gunakan apabila pengguna ingin menyimpan, memanggil atau mencari Memori, mengurus kitaran hayat Sesi (bangun/tidur/titik semak), menyegerak ke Notion atau apabila pengguna berkongsi maklumat penting yang perlu diingati (fakta, keputusan, keutamaan, pelajaran, janji, hubungan, projek)."
+description_vi: "Hệ thống Bộ nhớ có cấu trúc cho tác nhân AI. Sử dụng khi người dùng muốn lưu trữ, gọi lại hoặc tìm kiếm Bộ nhớ, quản lý vòng đời Phiên (đánh thức/ngủ/điểm kiểm tra), đồng bộ với Notion hoặc khi người dùng chia sẻ thông tin quan trọng cần ghi nhớ (sự kiện, quyết định, sở thích, bài học, cam kết, mối quan hệ, dự án)."
 
 ---
 

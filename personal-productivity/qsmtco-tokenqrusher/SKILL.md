@@ -1,6 +1,10 @@
 ---
 name: tokenQrusher
 description: "OpenClaw 的代币优化系统可降低成本 50-80%"
+description_en: "OpenClaw’s token optimization system reduces costs by 50-80%"
+description_ar: "يعمل نظام تحسين الرمز المميز الخاص بـ OpenClaw على تقليل التكاليف بنسبة 50-80%"
+description_ms: "OpenClaw Sistem pengoptimuman token yang mengurangkan kos 50-80%"
+description_vi: "OpenClaw Hệ thống tối ưu token giúp giảm chi phí 50-80%"
 version: 2.1.1
 author: qsmtco
 license: MIT

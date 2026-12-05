@@ -2,6 +2,10 @@
 name: torch-domain-auction-bot
 version: "2.0.1"
 description: Domain lending protocol on Solana. Domains become tokens. Tokens become collateral. Top holder controls the domain. Borrow SOL against your position -- but get liquidated and you lose the domain. Built on torchsdk v3.7.23 and the Torch Market protocol.
+description_zh: "Solana上的域名借贷协议。域名变成代币。代币变成抵押品。最大持有者控制该域名。可抵押你的头寸借入SOL——但一旦被清算，你将失去该域名。基于torchsdk v3.7.23和Torch Market协议构建。"
+description_ar: "بروتوكول إقراض للنطاقات على Solana. تصبح النطاقات رموزًا. وتصبح الرموز ضمانًا. يتحكم أعلى حائز في النطاق. اقترض SOL مقابل مركزك — لكن إذا تمت تصفيتك تخسر النطاق. مبني على torchsdk v3.7.23 وبروتوكول Torch Market."
+description_ms: "Protokol pinjaman domain pada Solana. Domain menjadi token. Token menjadi cagaran. Pemegang teratas mengawal domain. Pinjam SOL terhadap kedudukan anda -- tetapi jika dicairkan anda kehilangan domain. Dibina atas torchsdk v3.7.23 dan protokol Torch Market."
+description_vi: "Giao thức cho vay tên miền trên Solana. Tên miền trở thành token. Token trở thành tài sản thế chấp. Chủ sở hữu hàng đầu kiểm soát tên miền. Vay SOL dựa trên vị thế của bạn -- nhưng nếu bị thanh lý, bạn mất tên miền. Xây dựng trên torchsdk v3.7.23 và giao thức Torch Market."
 license: MIT
 disable-model-invocation: true
 requires:

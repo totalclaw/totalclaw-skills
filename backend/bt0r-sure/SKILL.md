@@ -1,6 +1,10 @@
 ---
 name: sure
 description: 从 Sure 个人财务委员会获取报告
+description_en: "Get a report from the Sure Personal Finance Council"
+description_ar: "احصل على تقرير من مجلس التمويل الشخصي المؤكد"
+description_ms: "Dapatkan laporan daripada lembaga kewangan peribadi Sure"
+description_vi: "Lấy báo cáo từ hội đồng tài chính cá nhân Sure"
 homepage: https://sure.am
 metadata: {"clawdbot":{"emoji":"📈","requires":{"bin": ["curl"],"env":["SURE_API_KEY", "SURE_BASE_URL"]}}}
 ---

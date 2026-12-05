@@ -1,6 +1,10 @@
 ---
 name: posthog-query
 description: 使用 PostHog CLI 对 PostHog 产品分析数据运行 SQL 查询。在检查浏览量、事件计数、趋势或来自 PostHog 的任何分析数据时使用。
+description_en: "Use PostHog CLI to run the SQL query against PostHog Product Analytics data. Use when checking page views, event counts, trends, or any analytics data from PostHog."
+description_ar: "استخدم PostHog CLI لتشغيل الاستعلام SQL مقابل بيانات PostHog Product Analytics. يُستخدم عند التحقق من مشاهدات الصفحة أو عدد الأحداث أو الاتجاهات أو أي بيانات تحليلية من PostHog."
+description_ms: "Gunakan PostHog CLI untuk menjalankan pertanyaan SQL pada data analitik produk PostHog. Gunakan apabila menyemak paparan halaman, kiraan peristiwa, trend atau sebarang data analitik daripada PostHog."
+description_vi: "Sử dụng PostHog CLI để chạy truy vấn SQL trên dữ liệu phân tích sản phẩm PostHog. Sử dụng khi kiểm tra lượt xem, số lượng sự kiện, xu hướng hoặc bất kỳ dữ liệu phân tích nào từ PostHog."
 metadata: {"openclaw": {"emoji": "🦔", "requires": {"bins": ["posthog-cli"]}, "install": "npm install -g posthog-cli"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: json-render-table
 description: 使用 json-render-cli 将紧凑的通用数据表渲染为 PNG 图像。当用户要求将任意结构化行/列（非特定于票据）可视化为具有可控布局的干净表格屏幕截图时使用。
+description_en: "Render a compact generic data table to a PNG image using json-render-cli. Used when the user requires visualizing arbitrary structured rows/columns (not ticket specific) into a clean table screenshot with a controllable layout."
+description_ar: "قم بعرض جدول بيانات عام مضغوط إلى صورة PNG باستخدام json-render-cli. يتم استخدامه عندما يحتاج المستخدم إلى تصور صفوف/أعمدة منظمة عشوائيًا (ليست خاصة بالتذكرة) في لقطة شاشة جدول نظيفة مع تخطيط يمكن التحكم فيه."
+description_ms: "Gunakan json-render-cli untuk memaparkan jadual data generik padat sebagai imej PNG. Gunakan apabila pengguna meminta baris/lajur berstruktur sewenang-wenangnya (bukan khusus tiket) divisualkan sebagai tangkapan skrin jadual bersih dengan susun atur yang boleh dikawal."
+description_vi: "Sử dụng json-render-cli để kết xuất bảng dữ liệu chung dạng gọn thành hình ảnh PNG. Dùng khi người dùng yêu cầu trực quan hóa các hàng/cột có cấu trúc tùy ý (không dành riêng cho vé) thành ảnh chụp màn hình bảng sạch với bố cục có thể kiểm soát."
 user-invocable: false
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: coda-ai
 description: 用于阅读 Coda.io 文档和页面的 CLI。列出文档、列出页面、读取 markdown/json/html 中的内容。
+description_en: "CLI for reading Coda.io documentation and pages. List documents, list pages, and read content in markdown/json/html."
+description_ar: "CLI لقراءة وثائق وصفحات Coda.io. قم بإدراج المستندات وسرد الصفحات وقراءة المحتوى بتنسيق markdown/json/html."
+description_ms: "CLI untuk membaca dokumen dan halaman Coda.io. Senaraikan dokumen, senaraikan halaman, baca kandungan dalam markdown/json/html."
+description_vi: "CLI dùng để đọc tài liệu và trang Coda.io. Liệt kê tài liệu, liệt kê trang, đọc nội dung trong markdown/json/html."
 homepage: https://www.npmjs.com/package/coda-ai
 metadata: {"openclaw":{"requires":{"bins":["coda-ai"],"env":["CODA_API_TOKEN"]},"primaryEnv":"CODA_API_TOKEN","install":[{"id":"node","kind":"node","package":"coda-ai","bins":["coda-ai"],"label":"Install coda-ai (npm)"}]}}
 ---

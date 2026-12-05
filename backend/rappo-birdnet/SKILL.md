@@ -2,6 +2,10 @@
 name: birdnet
 version: 1.0.0
 description: 查询 BirdNET-Go 鸟类检测。查看最近的鸟类，按物种搜索，获取检测详细信息。
+description_en: "Query BirdNET-Go Bird Detection. View recent birds, search by species, and get detection details."
+description_ar: "الاستعلام عن BirdNET-Go كشف الطيور. عرض الطيور الحديثة، والبحث حسب الأنواع، والحصول على تفاصيل الكشف."
+description_ms: "Kueri pengesanan burung BirdNET-Go. Lihat burung terkini, cari mengikut spesies, dapatkan butiran pengesanan."
+description_vi: "Tra cứu phát hiện chim BirdNET-Go. Xem chim gần đây, tìm theo loài, lấy chi tiết phát hiện."
 metadata: {"openclaw":{"emoji":"🐦","requires":{"bins":["curl","jq"]}}}
 ---
 

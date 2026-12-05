@@ -1,6 +1,10 @@
 ---
 name: autonomous-brain
 description: 先进的自主人工智能大脑，具有主动监控、智能决策、情境感知和无缝任务执行功能。使 OpenClaw 能够独立思考、预测需求并在没有用户持续指导的情况下采取行动。
+description_en: "Advanced autonomous artificial intelligence Brain with active monitoring, intelligent decision-making, situational awareness and seamless task execution. Enables OpenClaw to think independently, anticipate needs, and take action without constant guidance from the user."
+description_ar: "عقل ذكاء اصطناعي مستقل ومتقدم مع المراقبة النشطة واتخاذ القرارات الذكية والوعي الظرفي والتنفيذ السلس للمهام. تمكين OpenClaw من التفكير بشكل مستقل وتوقع الاحتياجات واتخاذ الإجراءات دون توجيه مستمر من المستخدم."
+description_ms: "AI autonomi termaju Otak dengan pemantauan proaktif, membuat keputusan pintar, kesedaran konteks dan pelaksanaan tugasan lancar. Membolehkan OpenClaw berfikir secara bebas, menjangka keperluan dan bertindak tanpa bimbingan berterusan pengguna."
+description_vi: "AI tự chủ tiên tiến Bộ não, với giám sát chủ động, ra quyết định thông minh, nhận thức ngữ cảnh và thực thi nhiệm vụ liền mạch. Cho phép OpenClaw suy nghĩ độc lập, dự đoán nhu cầu và hành động mà không cần hướng dẫn liên tục từ người dùng."
 metadata: { "openclaw": { "emoji": "🧠", "priority": "critical", "category": "intelligence", "autonomy": "high" } }
 ---
 

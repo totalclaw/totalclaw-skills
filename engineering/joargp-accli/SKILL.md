@@ -2,6 +2,14 @@
 name: accli
 description: |
   在 macOS 上与 Apple 日历交互时应使用此技能。使用它来列出日历、查看事件、创建/更新/删除日历事件以及检查可用性/忙/闲时间。触发诸如“检查我的日历”、“安排会议”、“我的日程安排是什么”、“我明天有空吗”或任何与日历相关的操作等请求。
+description_en: >-
+  Use this skill when interacting with Apple Calendar on macOS. Use it to list calendars, view events, create/update/delete calendar events, and check availability/busy/free time. Triggers on requests such as "check my calendar", "schedule a meeting", "what's my schedule", "am I free tomorrow", or any calendar-related action.
+description_ar: >-
+  استخدم هذه المهارة عند التفاعل مع تقويم Apple على macOS. استخدمها لسرد التقاويم، وعرض الأحداث، وإنشاء/تحديث/حذف أحداث التقويم، والتحقق من التوفر/أوقات الانشغال/الفراغ. تُفعَّل عند طلبات مثل "تحقق من تقويمي"، "جدول اجتماعًا"، "ما هو جدولي"، "هل أنا متفرغ غدًا" أو أي إجراء متعلق بالتقويم.
+description_ms: >-
+  Gunakan Kemahiran ini apabila berinteraksi dengan Apple Calendar pada macOS. Gunakannya untuk menyenaraikan kalendar, melihat acara, mencipta/mengemas kini/memadam acara kalendar serta menyemak ketersediaan/sibuk/lapang. Cetuskannya untuk permintaan seperti "semak kalendar saya", "jadualkan mesyuarat", "apakah jadual saya", "adakah saya lapang esok" atau sebarang tindakan berkaitan kalendar.
+description_vi: >-
+  Trên macOS, hãy dùng Kỹ năng này khi tương tác với Lịch Apple. Dùng nó để liệt kê lịch, xem sự kiện, tạo/cập nhật/xóa sự kiện lịch và kiểm tra thời gian rảnh/bận. Kích hoạt với các yêu cầu như "kiểm tra lịch của tôi", "lên lịch họp", "lịch trình của tôi là gì", "tôi có rảnh vào ngày mai không" hoặc bất kỳ thao tác nào liên quan đến lịch.
 
 ---
 

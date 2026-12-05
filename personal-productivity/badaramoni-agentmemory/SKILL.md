@@ -2,6 +2,10 @@
 name: agentmemory
 version: 1.3.0
 description: 人工智能代理的端到端加密云内存。 100GB 免费存储空间。安全地存储记忆、文件和秘密。
+description_en: "End-to-end encrypted cloud memory for AI agents. 100GB free storage. Securely store Memory, files and secrets."
+description_ar: "ذاكرة سحابية مشفرة شاملة لوكلاء الذكاء الاصطناعي. مساحة تخزينية مجانية تبلغ 100 جيجابايت. قم بتخزين الذاكرة والملفات والأسرار بشكل آمن."
+description_ms: "Memori awan disulitkan hujung-ke-hujung untuk ejen AI. 100GB storan percuma. Simpan Memori, fail dan rahsia dengan selamat."
+description_vi: "Bộ nhớ đám mây mã hóa đầu cuối cho tác nhân AI. 100GB dung lượng miễn phí. Lưu trữ Bộ nhớ, tệp và bí mật một cách an toàn."
 homepage: https://agentmemory.cloud
 metadata: {"emoji":"🧠","category":"memory","api_base":"https://agentmemory.cloud/api"}
 ---

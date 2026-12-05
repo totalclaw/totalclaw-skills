@@ -2,6 +2,10 @@
 name: daily-questions
 description: |
   每日自我完善调查问卷，了解用户并完善客服人员行为。设置为一项 cron 作业，通过 Telegram 内联按钮一次提出一个问题，并提供多项选择答案 — 首先是关于用户（更新 USER.md），然后是关于代理行为（更新 SOUL.md）。在设置、修改或运行日常问题例程时使用。
+description_en: "Daily self-improvement questionnaire that learns about the user and refines agent behavior. Set up as a cron job that asks one question at a time via Telegram inline buttons with multiple-choice answers — first about the user (updates USER.md), then about agent behavior (updates SOUL.md). Use when setting up, modifying, or running a daily question routine."
+description_ar: "استبيان التحسين الذاتي اليومي، للتعرّف على المستخدم وتحسين سلوك وكيل خدمة العملاء. يُعدّ كمهمة cron، ويطرح سؤالاً واحداً في كل مرة عبر أزرار Telegram المضمّنة، مع إجابات متعددة الخيارات — أولاً عن المستخدم (تحديث USER.md)، ثم عن سلوك الوكيل (تحديث SOUL.md). يُستخدم عند إعداد أو تعديل أو تشغيل روتين الأسئلة اليومي."
+description_ms: "Soal selidik penambahbaikan diri harian untuk mengenali pengguna dan memperhalus tingkah laku ejen khidmat pelanggan. Tetapan ialah tugasan cron yang mengemukakan satu soalan pada satu masa melalui butang sebaris Telegram, dengan pilihan jawapan berbilang — pertama tentang pengguna (kemas kini USER.md), kemudian tentang tingkah laku ejen (kemas kini SOUL.md). Digunakan semasa Tetapan, mengubah suai atau menjalankan rutin soalan harian."
+description_vi: "Bảng câu hỏi tự hoàn thiện hàng ngày để hiểu người dùng và cải thiện hành vi của trợ lý. Cài đặt là một tác vụ cron, đặt từng câu hỏi một thông qua nút nội tuyến Telegram và cung cấp câu trả lời trắc nghiệm — trước tiên về người dùng (cập nhật USER.md), sau đó về hành vi của tác nhân (cập nhật SOUL.md). Sử dụng khi Cài đặt, chỉnh sửa hoặc chạy quy trình câu hỏi hàng ngày."
 
 ---
 

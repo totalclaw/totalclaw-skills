@@ -1,6 +1,10 @@
 ---
 name: "hard-call"
 description: /em -hard-call — 没有好的选择的决策框架
+description_en: "/em -hard-call — Decision-making framework without good alternatives"
+description_ar: "/em -hard-call — إطار عمل اتخاذ القرار دون وجود بدائل جيدة"
+description_ms: "/em -hard-call — Rangka kerja keputusan tanpa pilihan yang baik"
+description_vi: "/em -hard-call — Khung quyết định khi không có lựa chọn tốt"
 
 ---
 

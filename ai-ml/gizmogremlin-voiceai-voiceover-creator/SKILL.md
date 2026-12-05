@@ -1,6 +1,10 @@
 ---
 name: voiceai-creator-voiceover-pipeline
 description: 使用 Voice.ai TTS 将脚本转换为可发布的配音，包括片段、章节、字幕和视频混合。
+description_en: "Use Voice.ai TTS to convert scripts into publishable voiceovers, including segments, chapters, subtitles, and video mixes."
+description_ar: "استخدم Voice.ai TTS لتحويل النصوص البرمجية إلى تعليقات صوتية قابلة للنشر، بما في ذلك المقاطع والفصول والترجمات ومزيج الفيديو."
+description_ms: "Tukar skrip kepada alih suara sedia terbit menggunakan Voice.ai TTS, termasuk klip, bab, sari kata dan campuran video."
+description_vi: "Sử dụng Voice.ai TTS để chuyển kịch bản thành bản lồng tiếng sẵn sàng xuất bản, bao gồm clip, chương, phụ đề và trộn video."
 version: 0.2.1
 env:
   - VOICE_AI_API_KEY

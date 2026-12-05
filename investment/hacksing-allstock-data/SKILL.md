@@ -1,6 +1,10 @@
 ---
 name: allstock-data
 description: 中国A股、香港、美国市场的股市数据查询技巧。默认使用腾讯财经HTTP API（轻量级，无需安装），可选配adata SDK，数据更全面。支持实时行情、历史K线、订单分析等。
+description_en: "Stock market data query skills for China's A-shares, Hong Kong, and US markets. Tencent Finance HTTP API (lightweight, no installation required) is used by default, and adata SDK is optional for more comprehensive data. Supports real-time market conditions, historical K-lines, order analysis, etc."
+description_ar: "مهارات الاستعلام عن بيانات سوق الأوراق المالية للأسهم الصينية وهونج كونج والأسواق الأمريكية. يتم استخدام Tencent Finance HTTP API (خفيف الوزن، لا يتطلب التثبيت) بشكل افتراضي، وتكون البيانات SDK اختيارية للحصول على بيانات أكثر شمولاً. يدعم ظروف السوق في الوقت الحقيقي، وخطوط K التاريخية، وتحليل الطلبات، وما إلى ذلك."
+description_ms: "Petua pertanyaan data saham untuk pasaran A-share China, Hong Kong dan AS. Lalai menggunakan Tencent Finance HTTP API (ringan, tanpa pemasangan), pilihan adata SDK, data lebih menyeluruh. Menyokong sebut harga masa nyata, K-line sejarah, analisis pesanan dan lain-lain."
+description_vi: "Mẹo truy vấn dữ liệu chứng khoán thị trường Trung Quốc A-share, Hồng Kông, Mỹ. Mặc định dùng Tencent Finance HTTP API (nhẹ, không cần cài đặt), có thể tùy chọn adata SDK, dữ liệu toàn diện hơn. Hỗ trợ báo giá thời gian thực, K-line lịch sử, phân tích lệnh, v.v."
 
 ---
 

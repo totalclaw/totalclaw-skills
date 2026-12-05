@@ -1,6 +1,10 @@
 ---
 name: hebrew-nikud
 description: AI 代理的希伯来语 nikud（元音点）参考。纠正动词变形 (binyanim)、dagesh、性别后缀、同形异义词和常见错误的 nikud 规则。在将 nikud 添加到希伯来语文本（尤其是 TTS）之前使用。
+description_en: "Hebrew nikud (vowel point) reference for AI agents. nikud rules that correct verb conjugations (binyanim), dagesh, gender suffixes, homographs, and common errors. Used before adding nikud to a Hebrew text (especially TTS)."
+description_ar: "مرجع عبري nikud (حرف علة) لوكلاء الذكاء الاصطناعي. قواعد النكود التي تصحح تصريفات الأفعال (بنيانيم)، والداغيش، ولاحقات الجنس، والتجانس، والأخطاء الشائعة. يُستخدم قبل إضافة النكود إلى النص العبري (خاصة تحويل النص إلى كلام)."
+description_ms: "Rujukan nikud (titik vokal) Ibrani untuk ejen AI. Betulkan konjugasi kata kerja (binyanim), dagesh, akhiran jantina, homograf dan peraturan nikud yang lazim salah. Gunakan sebelum menambah nikud pada teks Ibrani (terutamanya TTS)."
+description_vi: "Tham chiếu nikud (dấu nguyên âm) tiếng Do Thái cho tác nhân AI. Sửa quy tắc nikud cho biến đổi động từ (binyanim), dagesh, hậu tố giống, từ đồng âm và lỗi phổ biến. Dùng trước khi thêm nikud vào văn bản tiếng Do Thái (đặc biệt là TTS)."
 tags: [hebrew, nikud, vowels, pronunciation, tts, language, reference]
 allowed-tools: []
 ---

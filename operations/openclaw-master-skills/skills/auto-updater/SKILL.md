@@ -1,6 +1,10 @@
 ---
 name: auto-updater
 description: "Automatically update Clawdbot and all installed skills once daily. Runs via cron, checks for updates, applies them, and messages the user with a summary of what changed."
+description_zh: "每天自动更新 Clawdbot 和所有已安装技能一次。通过 cron 运行，检查更新、应用更新，并向用户发送变更摘要消息。"
+description_ar: "تحديث Clawdbot وجميع المهارات المثبتة تلقائيًا مرة واحدة يوميًا. يعمل عبر cron، ويتحقق من التحديثات ويطبقها ويرسل للمستخدم رسالة بملخص ما تغير."
+description_ms: "Kemas kini Clawdbot dan semua kemahiran yang dipasang secara automatik sekali sehari. Dijalankan melalui cron, menyemak kemas kini, menerapkannya dan menghantar mesej kepada pengguna dengan ringkasan perubahan."
+description_vi: "Tự động cập nhật Clawdbot và tất cả kỹ năng đã cài đặt mỗi ngày một lần. Chạy qua cron, kiểm tra bản cập nhật, áp dụng chúng và nhắn tin cho người dùng kèm tóm tắt những gì đã thay đổi."
 metadata: {"version":"1.0.0","clawdbot":{"emoji":"🔄","os":["darwin","linux"]}}
 ---
 

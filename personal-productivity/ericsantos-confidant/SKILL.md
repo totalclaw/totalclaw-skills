@@ -1,6 +1,10 @@
 ---
 name: confidant
 description: AI 代理的安全秘密移交和凭证设置向导。当您需要用户的敏感信息（API 密钥、密码、令牌）或需要将凭据保存到配置文件时使用。切勿通过聊天询问秘密——请使用 Confidant。
+description_en: "Secure secret handover and credentials for AI agents Settings Wizard. Use when you need sensitive information from a user (API keys, passwords, tokens) or need to save credentials to a configuration file. Never ask for secrets over chat - use Confidant."
+description_ar: "التسليم الآمن للأسرار ومعالج إعداد بيانات الاعتماد لوكلاء الذكاء الاصطناعي. يُستخدم عندما تحتاج إلى معلومات حساسة من مستخدم (مفاتيح API وكلمات مرور ورموز مميزة) أو تحتاج إلى حفظ بيانات الاعتماد في ملف تكوين. لا تطلب أبدًا أسرارًا عبر الدردشة - استخدم Confidant."
+description_ms: "Wizard penyerahan rahsia selamat dan Tetapan kelayakan untuk ejen AI. Gunakan apabila anda memerlukan maklumat sensitif pengguna (kunci API, kata laluan, token) atau perlu menyimpan kelayakan ke fail konfigurasi. Jangan sekali-kali meminta rahsia melalui sembang — gunakan Confidant."
+description_vi: "Trình hướng dẫn bàn giao bí mật và thông tin xác thực Cài đặt an toàn cho tác nhân AI. Dùng khi bạn cần thông tin nhạy cảm của người dùng (khóa API, mật khẩu, token) hoặc cần lưu thông tin xác thực vào tệp cấu hình. Không bao giờ hỏi bí mật qua trò chuyện - hãy dùng Confidant."
 homepage: https://github.com/aiconnect-cloud/confidant
 user-invocable: true
 disable-model-invocation: false

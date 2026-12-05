@@ -1,6 +1,10 @@
 ---
 name: gmail-oauth
 description: 通过 gog CLI 使用手动 OAuth 流程设置 Gmail API 访问。在设置 Gmail 集成、续订过期的 OAuth 令牌或对无头服务器上的 Gmail 身份验证进行故障排除时使用。
+description_en: "Accessed via gog CLI using the manual OAuth process Settings Gmail API. Use when Settings Gmail integration, renewing expired OAuth tokens, or troubleshooting Gmail authentication on a headless server."
+description_ar: "يتم الوصول إليه عبر gog CLI باستخدام العملية اليدوية OAuth الإعدادات Gmail API. يُستخدم عند تكامل الإعدادات Gmail، أو تجديد الرموز المميزة OAuth منتهية الصلاحية، أو استكشاف أخطاء مصادقة Gmail وإصلاحها على خادم بدون رأس."
+description_ms: "Akses Gmail API melalui gog CLI menggunakan proses manual OAuth Tetapan. Gunakan semasa menyediakan integrasi Gmail Tetapan, memperbaharui token OAuth yang tamat tempoh atau menyelesaikan masalah pengesahan Gmail pada pelayan tanpa kepala."
+description_vi: "Truy cập Gmail API qua gog CLI bằng quy trình OAuth thủ công. Dùng khi Cài đặt tích hợp Gmail, gia hạn token OAuth hết hạn hoặc khắc phục xác thực Gmail trên máy chủ không giao diện."
 
 ---
 

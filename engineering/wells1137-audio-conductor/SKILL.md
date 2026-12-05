@@ -1,6 +1,10 @@
 ---
 name: audio-conductor
 description: 智能地将请求分派到适当的音频生成模型（音乐、音效或 TTS）。将此作为满足所有音频生成需求的统一入口点。
+description_en: "Intelligently dispatch requests to the appropriate audio generation model (music, sound effects, or TTS). Use this as a unified entry point for all your audio generation needs."
+description_ar: "إرسال الطلبات بذكاء إلى نموذج توليد الصوت المناسب (الموسيقى أو المؤثرات الصوتية أو تحويل النص إلى كلام). استخدم هذا كنقطة دخول موحدة لجميع احتياجات توليد الصوت الخاصة بك."
+description_ms: "Hantar permintaan secara pintar kepada model penjanaan audio yang sesuai (muzik, kesan bunyi atau TTS). Gunakan ini sebagai titik masuk bersatu untuk semua keperluan penjanaan audio."
+description_vi: "Phân phối thông minh yêu cầu đến mô hình tạo âm thanh phù hợp (nhạc, hiệu ứng âm thanh hoặc TTS). Dùng làm điểm vào thống nhất cho mọi nhu cầu tạo âm thanh."
 version: 1.0.0
 metadata:
   openclaw:

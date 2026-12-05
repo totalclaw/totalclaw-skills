@@ -1,6 +1,10 @@
 ---
 name: kagi-fastgpt
 description: 通过 Kagi 的 FastGPT API 提出问题并获得由实时网络搜索支持的人工智能合成答案。返回带有引用参考文献的直接答案。当您需要快速、权威的答案而不是原始搜索结果时使用。
+description_en: "Ask questions and get AI-synthesized answers powered by real-time web search with Kagi's FastGPT API. Returns a direct answer with cited references. Use when you need quick, authoritative answers instead of raw search results."
+description_ar: "اطرح الأسئلة واحصل على إجابات مركبة بالذكاء الاصطناعي مدعومة ببحث الويب في الوقت الفعلي باستخدام FastGPT من Kagi API. إرجاع إجابة مباشرة مع المراجع المذكورة. استخدمه عندما تحتاج إلى إجابات سريعة وموثوقة بدلاً من نتائج البحث الأولية."
+description_ms: "Ajukan soalan melalui FastGPT API Kagi dan dapatkan jawapan sintesis AI yang disokong carian web masa nyata. Mengembalikan jawapan langsung dengan rujukan. Digunakan apabila anda memerlukan jawapan pantas dan berwibawa dan bukan hasil carian mentah."
+description_vi: "Đặt câu hỏi và nhận câu trả lời tổng hợp AI được hỗ trợ bởi tìm kiếm web trực tiếp qua FastGPT API của Kagi. Trả về câu trả lời trực tiếp kèm tài liệu tham khảo trích dẫn. Dùng khi bạn cần câu trả lời nhanh, có thẩm quyền thay vì kết quả tìm kiếm thô."
 
 ---
 

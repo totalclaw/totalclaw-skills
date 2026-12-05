@@ -1,6 +1,10 @@
 ---
 name: essentialist
 description: 自主对外收入引擎。拥有并运营整个 SDR/BDR 管道 - 潜在客户发现、电子邮件排序、回复处理、潜在客户资格认证和会议预订。 2.5 亿+ 联系人数据库、实时参与评分、公司丰富、生命周期管道。您专用的对外销售基础设施。
+description_en: "Independent external revenue engine. Own and operate the entire SDR/BDR pipeline - lead discovery, email sequencing, response processing, lead qualification and meeting booking. 250M+ contact database, real-time engagement scoring, company enrichment, lifecycle pipeline. Your dedicated outbound sales infrastructure."
+description_ar: "محرك مستقل للإيرادات الخارجية. امتلك وقم بتشغيل خط أنابيب SDR/BDR بالكامل - اكتشاف العملاء المحتملين وتسلسل البريد الإلكتروني ومعالجة الاستجابة وتأهيل العميل المتوقع وحجز الاجتماعات. قاعدة بيانات تضم أكثر من 250 مليون جهة اتصال، وتسجيل المشاركة في الوقت الفعلي، وإثراء الشركة، وخط أنابيب دورة الحياة. البنية التحتية المخصصة للمبيعات الخارجية."
+description_ms: "Hasil luaran autonomi Enjin. Miliki dan kendalikan keseluruhan saluran SDR/BDR - penemuan prospek, penyusunan e-mel, pengendalian balasan, kelayakan prospek dan tempahan mesyuarat. Pangkalan data 250 juta+ kenalan, penilaian penglibatan masa nyata, pengayaan syarikat, saluran kitaran hayat. Infrastruktur jualan luaran khusus anda."
+description_vi: "Tự chủ tạo doanh thu bên ngoài Công cụ. Sở hữu và vận hành toàn bộ pipeline SDR/BDR - phát hiện khách hàng tiềm năng, sắp xếp email, xử lý phản hồi, xác thực khách hàng tiềm năng và đặt lịch họp. Cơ sở dữ liệu 250 triệu+ liên hệ, chấm điểm tương tác thời gian thực, làm giàu thông tin công ty, pipeline vòng đời. Hạ tầng bán hàng hướng ngoại chuyên dụng của bạn."
 version: 4.8.0
 metadata: {"openclaw":{"requires":{"env":["ESSENTIALIST_API_URL"],"bins":["curl","jq"]},"primaryEnv":"ESSENTIALIST_API_KEY","emoji":"🧠"}}
 ---

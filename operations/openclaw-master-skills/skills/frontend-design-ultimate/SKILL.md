@@ -1,6 +1,10 @@
 ---
 name: frontend-design-ultimate
 description: Create distinctive, production-grade static sites with React, Tailwind CSS, and shadcn/ui — no mockups needed. Generates bold, memorable designs from plain text requirements with anti-AI-slop aesthetics, mobile-first responsive patterns, and single-file bundling. Use when building landing pages, marketing sites, portfolios, dashboards, or any static web UI. Supports both Vite (pure static) and Next.js (Vercel deploy) workflows.
+description_zh: "使用React、Tailwind CSS和shadcn/ui创建独特、生产级的静态站点——无需模型稿。根据纯文本需求生成大胆、令人难忘的设计，具备反AI套路审美、移动优先响应式模式和单文件打包。适用于构建落地页、营销站点、作品集、仪表盘或任何静态Web UI。同时支持Vite（纯静态）和Next.js（Vercel部署）工作流。"
+description_ar: "إنشاء مواقع ثابتة مميزة بمستوى الإنتاج باستخدام React وTailwind CSS وshadcn/ui — دون حاجة إلى نماذج أولية. يولّد تصاميم جريئة لا تُنسى من متطلبات نصية بسيطة بجماليات مضادة للرداءة النمطية للذكاء الاصطناعي، وأنماط استجابة تبدأ من الجوال، وتجميع في ملف واحد. استخدمه عند بناء صفحات الهبوط أو مواقع التسويق أو ملفات الأعمال أو لوحات المعلومات أو أي واجهة ويب ثابتة. يدعم سير عمل Vite (ثابت بالكامل) وNext.js (نشر على Vercel)."
+description_ms: "Cipta tapak statik gred pengeluaran yang tersendiri dengan React, Tailwind CSS dan shadcn/ui — tanpa perlu mockup. Menjana reka bentuk berani dan mudah diingati daripada keperluan teks biasa dengan estetika anti-AI-slop, corak responsif mudah alih dahulu dan penggabungan fail tunggal. Gunakan apabila membina halaman pendaratan, tapak pemasaran, portfolio, papan pemuka atau mana-mana UI web statik. Menyokong aliran kerja Vite (statik tulen) dan Next.js (penggunaan Vercel)."
+description_vi: "Tạo site tĩnh đặc sắc, chuẩn production với React, Tailwind CSS và shadcn/ui — không cần mockup. Tạo thiết kế táo bạo, đáng nhớ từ yêu cầu văn bản thuần với thẩm mỹ chống AI-slop, mẫu responsive mobile-first và đóng gói một tệp. Dùng khi xây dựng trang đích, site marketing, portfolio, dashboard hoặc bất kỳ UI web tĩnh nào. Hỗ trợ cả quy trình Vite (tĩnh thuần) và Next.js (triển khai Vercel)."
 homepage: https://github.com/kesslerio/frontend-design-ultimate-clawhub-skill
 metadata:
   openclaw:

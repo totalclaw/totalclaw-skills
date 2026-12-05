@@ -1,6 +1,10 @@
 ---
 name: lulu-monitor
 description: 适用于 macOS 的 AI 支持的 LuLu 防火墙伴侣。监控防火墙警报，分析与 AI 的连接，使用允许/阻止按钮发送 Telegram 通知。在设置 LuLu 集成、处理防火墙回调或对 LuLu Monitor 问题进行故障排除时使用。
+description_en: "AI-powered LuLu firewall companion for macOS. Monitor firewall alerts, analyze connections to AI, use allow/block buttons to send Telegram notifications. Used when Settings LuLu integration, handling firewall callbacks, or troubleshooting LuLu Monitor issues."
+description_ar: "رفيق جدار الحماية LuLu المدعوم بالذكاء الاصطناعي لـ macOS. مراقبة تنبيهات جدار الحماية، وتحليل الاتصالات بالذكاء الاصطناعي، واستخدام أزرار السماح/الحظر لإرسال إشعارات Telegram. يُستخدم عند الإعدادات تكامل LuLu، أو التعامل مع عمليات رد اتصال جدار الحماية، أو استكشاف مشكلات LuLu Monitor وإصلاحها."
+description_ms: "Rakan LuLu Firewall disokong AI untuk macOS. Pantau amaran firewall, analisis sambungan dengan AI, hantar pemberitahuan Telegram dengan butang benarkan/sekat. Gunakan semasa integrasi LuLu Tetapan, mengendalikan panggilan balik firewall atau menyelesaikan masalah LuLu Monitor."
+description_vi: "Trình đồng hành tường lửa LuLu hỗ trợ AI cho macOS. Giám sát cảnh báo tường lửa, phân tích kết nối bằng AI, gửi thông báo Telegram với nút cho phép/chặn. Sử dụng khi tích hợp LuLu Cài đặt, xử lý callback tường lửa hoặc khắc phục sự cố LuLu Monitor."
 
 ---
 

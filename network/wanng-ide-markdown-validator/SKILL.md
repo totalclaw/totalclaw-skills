@@ -1,6 +1,10 @@
 ---
 name: markdown-validator
 description: 验证 Markdown 文件是否存在损坏的本地链接。
+description_en: "Verify the Markdown file for broken local links."
+description_ar: "تحقق من الملف Markdown بحثًا عن الروابط المحلية المعطلة."
+description_ms: "Sahkan sama ada fail Markdown mengandungi pautan tempatan yang rosak."
+description_vi: "Xác minh tệp Markdown có liên kết cục bộ bị hỏng hay không."
 
 ---
 

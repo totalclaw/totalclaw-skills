@@ -1,6 +1,10 @@
 ---
 name: deslop
 description: 通过检查差异、删除不一致的防御噪音以及保留行为和本地风格，从分支中删除 AI 风格的代码溢出。
+description_en: "Remove AI-style code spills from branches by checking for differences, removing inconsistent defense noise, and preserving behavior and local style."
+description_ar: "قم بإزالة تسرب التعليمات البرمجية بنمط الذكاء الاصطناعي من الفروع عن طريق التحقق من الاختلافات وإزالة ضوضاء الدفاع غير المتسقة والحفاظ على السلوك والنمط المحلي."
+description_ms: "Buang limpahan kod gaya AI daripada cawangan dengan menyemak perbezaan, membuang bunyi pertahanan yang tidak konsisten dan mengekalkan tingkah laku serta gaya tempatan."
+description_vi: "Loại bỏ mã thừa kiểu AI khỏi nhánh bằng cách kiểm tra khác biệt, xóa nhiễu phòng thủ không nhất quán và giữ nguyên hành vi cùng phong cách cục bộ."
 allowed-tools: [Bash]
 ---
 

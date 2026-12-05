@@ -1,6 +1,10 @@
 ---
 name: curriculum-generator
 description: 智能教育课程生成系统，严格步骤执行和人性化升级政策
+description_en: "Intelligent education course generation system, strict step execution and humanized upgrade policy"
+description_ar: "نظام ذكي لتوليد الدورات التعليمية، وتنفيذ صارم للخطوات، وسياسة ترقية إنسانية"
+description_ms: "Sistem penjanaan kursus pendidikan pintar, pelaksanaan langkah ketat dan dasar peningkatan berperikemanusiaan"
+description_vi: "Hệ thống tạo khóa học giáo dục thông minh, thực thi bước nghiêm ngặt và chính sách nâng cấp thân thiện"
 metadata:
   openclaw:
     requires:

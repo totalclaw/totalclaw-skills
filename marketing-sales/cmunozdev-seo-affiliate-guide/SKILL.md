@@ -2,6 +2,13 @@
 name: seo-affiliate-guide
 description: |
   为西班牙语联属帖子创建优化的 SEO 购买指南。每当用户想要编写、生成或改进购买指南、产品比较、最佳 X 排名、附属帖子、有购买意向的评论或任何旨在通过附属链接获利的内容时，都可以使用它。如果用户提到：“购买指南”、“最佳[产品]”、“比较”、“搜索引擎优化评论”、“附属帖子”、“亚马逊内容”、“附属文章”、“最佳 X”或类似短语，也请激活它。这项技能涵盖 SEO 结构、搜索意图、有说服力的文案和良好的 E-E-A-T 实践。
+description_en: >-
+  Create optimized SEO buying guides for Spanish affiliate posts. Use whenever a user wants to write, generate, or improve a buying guide, product comparison, best X ranking, affiliate post, purchase-intent review, or any content designed to monetize through affiliate links. Also activate if the user mentions: "buying guide," "best [product]," "comparison," "SEO review," "affiliate post," "Amazon content," "affiliate article," "best X," or similar phrases. This skill covers SEO structure, search intent, persuasive copywriting, and good E-E-A-T practices.
+description_ar: >-
+  إنشاء أدلة شراء محسّنة لتحسين محركات البحث (SEO) لمنشورات التسويق بالعمولة باللغة الإسبانية. يمكن استخدامه كلما أراد المستخدم كتابة أو توليد أو تحسين دليل شراء، مقارنة منتجات، ترتيب أفضل X، منشور تابع، مراجعة بنية شرائية أو أي محتوى يهدف إلى الربح عبر الروابط التابعة. إذا ذكر المستخدم: "دليل شراء"، "أفضل [منتج]"، "مقارنة"، "مراجعة SEO"، "منشور تابع"، "محتوى أمازون"، "مقال تابع"، "أفضل X" أو عبارات مشابهة، فعّله أيضًا. تغطي هذه المهارة هيكل SEO، نية البحث، نصوص إعلانية مقنعة وممارسات E-E-A-T الجيدة.
+description_ms: "Cipta panduan pembelian SEO yang dioptimumkan untuk siaran ahli gabungan bahasa Sepanyol. Boleh digunakan setiap kali pengguna ingin menulis, menjana atau menambah baik panduan pembelian, perbandingan produk, kedudukan terbaik X, siaran gabungan, ulasan berniat beli atau apa-apa kandungan yang bertujuan menjana wang melalui pautan gabungan. Jika pengguna menyebut: 'panduan pembelian', 'terbaik [produk]', 'perbandingan', 'ulasan dioptimumkan Enjin carian', 'siaran gabungan', 'kandungan Amazon', 'artikel gabungan', 'terbaik X' atau frasa serupa, aktifkannya juga. Kemahiran ini merangkumi struktur SEO, niat carian, penulisan persuasif dan amalan E-E-A-T yang baik."
+description_vi: >-
+  Tạo hướng dẫn mua hàng SEO tối ưu cho bài đăng liên kết tiếng Tây Ban Nha. Dùng bất cứ khi nào người dùng muốn viết, tạo hoặc cải thiện hướng dẫn mua hàng, so sánh sản phẩm, xếp hạng X tốt nhất, bài đăng liên kết, đánh giá có ý định mua hoặc bất kỳ nội dung nào nhằm kiếm tiền qua liên kết liên kết. Cũng kích hoạt nếu người dùng đề cập: "hướng dẫn mua hàng", "[sản phẩm] tốt nhất", "so sánh", "đánh giá tối ưu Công cụ tìm kiếm", "bài đăng liên kết", "nội dung Amazon", "bài viết liên kết", "X tốt nhất" hoặc cụm từ tương tự. Kỹ năng này bao gồm cấu trúc SEO, ý định tìm kiếm, văn bản thuyết phục và thực hành E-E-A-T tốt.
 
 ---
 

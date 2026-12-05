@@ -8,6 +8,10 @@ description: |
   框架和 ERP/MES 交互模式。安排生产时使用，
   解决瓶颈、优化转换、响应中断、
   或平衡生产线。
+description_en: "Codified expertise in production scheduling, job sequencing, production line balancing, changeover optimization for discrete and batch manufacturing, and bottleneck resolution. Informed by production schedulers with 15+ years of experience. Includes TOC/drum-buffer-rope, SMED, OEE analysis, disruption response frameworks, and ERP/MES interaction patterns. Use when scheduling production, resolving bottlenecks, optimizing changeovers, responding to disruptions, or balancing production lines."
+description_ar: "خبرة مُدونة في جدولة الإنتاج وتسلسل المهام وموازنة خطوط الإنتاج وتحسين التحويلات للدفعات المتقطعة والمتتابعة وحل الاختناقات في التصنيع. مستندة إلى خبراء جدولة إنتاج بخبرة تتجاوز 15 عاماً. تشمل TOC/الطبل-المخزن-الحبل، وSMED، وتحليل OEE، وأطر الاستجابة للانقطاعات وأنماط التفاعل مع ERP/MES. تُستخدم عند جدولة الإنتاج، أو حل الاختناقات، أو تحسين التحويلات، أو الاستجابة للانقطاعات، أو موازنة خطوط الإنتاج."
+description_ms: "Kepakaran dalam penjadualan pengeluaran, penjujukan kerja, pengimbangan barisan pengeluaran dan lain-lain dikodkan Pengoptimuman penukaran kelompok dan diskret serta penyelesaian kesesakan dalam pembuatan. Dimaklumkan oleh penjadual pengeluaran dengan pengalaman lebih 15 tahun. Termasuk TOC/dram-buffer-tali, SMED, analisis OEE, rangka kerja tindak balas gangguan dan corak interaksi ERP/MES. Digunakan semasa menjadualkan pengeluaran, menyelesaikan kesesakan, mengoptimumkan penukaran, bertindak balas terhadap gangguan, atau mengimbangi barisan pengeluaran."
+description_vi: "Chuyên môn về lập lịch sản xuất, xếp thứ tự công việc, cân bằng dây chuyền sản xuất được mã hóa. Tối ưu chuyển đổi theo lô và rời rạc, giải quyết điểm nghẽn trong sản xuất. Được cung cấp bởi chuyên gia lập lịch sản xuất hơn 15 năm kinh nghiệm. Bao gồm TOC/trống-đệm-dây, SMED, phân tích OEE, khung phản ứng gián đoạn và mẫu tương tác ERP/MES. Dùng khi lập lịch sản xuất, giải quyết điểm nghẽn, tối ưu chuyển đổi, phản ứng gián đoạn hoặc cân bằng dây chuyền sản xuất."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

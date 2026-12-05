@@ -1,6 +1,10 @@
 ---
 name: tex-render
 description: "使用 MathJax (TeX→SVG) 和 @svg-fns/svg2img 将 LaTeX 数学渲染为 PNG、JPEG、WebP 或 AVIF 图像。每当代理需要将 LaTeX 输出为可视图像（方程、公式、符号）时调用。"
+description_en: "Render LaTeX math to PNG, JPEG, WebP or AVIF images using MathJax (TeX→SVG) and @svg-fns/svg2img. Called whenever the agent needs to output LaTeX as a visual image (equations, formulas, symbols)."
+description_ar: "قم بعرض رياضيات LaTeX على صور PNG أو JPEG أو WebP أو AVIF باستخدام MathJax (TeX→SVG) و@svg-fns/svg2img. يتم استدعاؤه عندما يحتاج الوكيل إلى إخراج LaTeX كصورة مرئية (المعادلات والصيغ والرموز)."
+description_ms: "Render matematik LaTeX kepada imej PNG, JPEG, WebP atau AVIF menggunakan MathJax (TeX→SVG) dan @svg-fns/svg2img. Panggil apabila ejen perlu mengeluarkan LaTeX sebagai imej visual (persamaan, formula, simbol)."
+description_vi: "Kết xuất toán LaTeX thành hình ảnh PNG, JPEG, WebP hoặc AVIF bằng MathJax (TeX→SVG) và @svg-fns/svg2img. Gọi bất cứ khi nào tác nhân cần xuất LaTeX thành hình ảnh trực quan (phương trình, công thức, ký hiệu)."
 metadata:
   openclaw:
     emoji: 📐

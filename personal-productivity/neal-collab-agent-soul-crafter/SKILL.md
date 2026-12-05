@@ -2,6 +2,10 @@
 name: agent-soul-crafter
 version: 1.1.0
 description: 使用结构化 SOUL.md 模板设计引人注目的 AI 代理个性 — 语气、规则、专业知识和响应行为
+description_en: "Design a compelling AI agent personality—tone, rules, expertise, and responsive behaviors—using the structured SOUL.md template"
+description_ar: "صمم شخصية جذابة لعامل الذكاء الاصطناعي - الأسلوب والقواعد والخبرة والسلوكيات سريعة الاستجابة - باستخدام قالب SOUL.md المنظم"
+description_ms: "Reka personaliti agen AI yang menarik menggunakan templat SOUL.md berstruktur — nada, peraturan, kepakaran dan tingkah laku respons"
+description_vi: "Thiết kế tính cách AI agent ấn tượng bằng mẫu SOUL.md có cấu trúc — giọng điệu, quy tắc, chuyên môn và hành vi phản hồi"
 emoji: 🧬
 tags:
   - soul

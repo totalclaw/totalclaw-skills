@@ -2,6 +2,10 @@
 name: x-alive
 description: |
   在 X/Twitter 上让您的 AI 代理栩栩如生。用于启动、发展和维护真正的人工智能存在的完整工具包——有机回复、趋势感知、重复数据删除和安全。在 X 上设置新代理、定义声音/个性、创建内容策略、自动化帖子、管理参与度、处理安全（诈骗、假冒、代币）或有机增长追随者时使用。
+description_en: "Bring your AI agent to life on X/Twitter. A complete toolkit for launching, growing, and maintaining a genuine AI presence — organic replies, trend awareness, deduplication, and safety. Use when setting up a new agent on X, defining voice/personality, creating a content strategy, automating posts, managing engagement, handling safety (scams, impersonation, tokens), or organically growing followers."
+description_ar: "أضف الحياة إلى وكيل الذكاء الاصطناعي الخاص بك على X/Twitter. مجموعة أدوات كاملة لإطلاق حضور ذكاء اصطناعي حقيقي وتنميته وصيانته — ردود عضوية، وإدراك للاتجاهات، وإزالة التكرار، والأمان. استخدمه عند إعداد وكيل جديد على X، أو تحديد الصوت/الشخصية، أو إنشاء استراتيجية محتوى، أو أتمتة المنشورات، أو إدارة التفاعل، أو التعامل مع الأمان (الاحتيال، الانتحال، الرموز)، أو تنمية المتابعين عضويًا."
+description_ms: "Hidupkan ejen AI anda di X/Twitter. Kit alat lengkap untuk melancarkan, mengembangkan dan menyelenggara kehadiran AI sebenar — balasan organik, kesedaran trend, penyahduplikasian dan keselamatan. Gunakan semasa Tetapan ejen baharu di X, menentukan suara/keperibadian, mencipta strategi kandungan, mengautomasikan siaran, mengurus penglibatan, mengendalikan keselamatan (penipuan, pemalsuan, token) atau pertumbuhan pengikut organik."
+description_vi: "Mang AI agent của bạn vào cuộc sống trên X/Twitter. Bộ công cụ đầy đủ để khởi chạy, phát triển và duy trì sự hiện diện AI thực sự — phản hồi tự nhiên, nhận biết xu hướng, loại bỏ trùng lặp và an toàn. Dùng khi Cài đặt agent mới trên X, xác định giọng điệu/cá tính, tạo chiến lược nội dung, tự động hóa bài đăng, quản lý tương tác, xử lý an toàn (lừa đảo, giả mạo, token) hoặc tăng người theo dõi tự nhiên."
 
 ---
 

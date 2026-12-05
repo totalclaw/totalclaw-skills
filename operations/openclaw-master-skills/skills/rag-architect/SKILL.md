@@ -1,6 +1,10 @@
 ---
 name: "rag-architect"
 description: "RAG Architect - POWERFUL"
+description_zh: "RAG 架构师——强大"
+description_ar: "مهندس RAG — قوي"
+description_ms: "Arkitek RAG - BERKUASA"
+description_vi: "Kiến trúc sư RAG - MẠNH MẼ"
 ---
 
 # RAG Architect - POWERFUL

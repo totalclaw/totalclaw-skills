@@ -1,6 +1,10 @@
 ---
 name: ai-agent-card-payments
 description: 人工智能代理的虚拟卡支付。创建意图，在政策范围内发卡，并在获得高价值支出批准的情况下进行自主购买。
+description_en: "Virtual card payments with AI agents. Create intent, issue cards within policy, and make discretionary purchases with approval for high-value spend."
+description_ar: "مدفوعات البطاقة الافتراضية مع وكلاء الذكاء الاصطناعي. قم بإنشاء النية، وإصدار البطاقات ضمن السياسة، وإجراء عمليات شراء تقديرية مع الموافقة على الإنفاق عالي القيمة."
+description_ms: "Pembayaran kad maya untuk ejen AI. Cipta niat, keluarkan kad dalam had dasar, dan buat pembelian autonomi dengan kelulusan perbelanjaan bernilai tinggi."
+description_vi: "Thanh toán bằng thẻ ảo cho tác nhân AI. Tạo ý định, phát hành thẻ trong phạm vi chính sách và thực hiện mua hàng tự động khi được phê duyệt chi tiêu giá trị cao."
 
 ---
 

@@ -5,6 +5,14 @@ description: |
   自动起草技能，改进现有技能，并随着时间的推移学习您的风格。
   在每次谈话中都是被动的。积极使用“分析我的技能”
   或“我应该培养什么技能？”
+description_en: >-
+  Smart skill creation assistant that detects workflow patterns, auto-drafts skills, improves existing skills, and learns your style over time. Passive in every conversation. Actively use "analyze my skills" or "what skill should I develop?"
+description_ar: >-
+  مساعد ذكي لإنشاء المهارات يكتشف أنماط سير العمل، ويصوغ المهارات تلقائيًا، ويحسّن المهارات الحالية، ويتعلم أسلوبك مع الوقت. يكون سلبيًا في كل محادثة. استخدمه بنشاط عبر "حلّل مهاراتي" أو "ما المهارة التي ينبغي أن أطوّرها؟"
+description_ms: >-
+  Pembantu penciptaan Kemahiran pintar, boleh mengesan corak Aliran Kerja, merangka Kemahiran secara automatik, menambah baik Kemahiran sedia ada, dan mempelajari gaya anda dari semasa ke semasa. Pasif dalam setiap perbualan. Gunakan secara aktif "analisis Kemahiran saya" atau "Kemahiran apa yang patut saya bina?"
+description_vi: >-
+  Trợ lý tạo Kỹ năng thông minh, có thể phát hiện mẫu Quy trình trình, tự động soạn Kỹ năng, cải thiện Kỹ năng hiện có và học phong cách của bạn theo thời gian. Thụ động trong mỗi cuộc trò chuyện. Chủ động dùng "phân tích Kỹ năng của tôi" hoặc "tôi nên phát triển Kỹ năng nào?"
 
 ---
 

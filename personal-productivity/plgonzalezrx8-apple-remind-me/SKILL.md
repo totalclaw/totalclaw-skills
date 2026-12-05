@@ -1,6 +1,10 @@
 ---
 name: apple-remind-me
 description: 创建实际 Apple Reminders.app 条目的自然语言提醒（macOS 原生）
+description_en: "Create natural language reminders of actual Apple Reminders.app entries (macOS native)"
+description_ar: "إنشاء تذكيرات باللغة الطبيعية لإدخالات تطبيق Apple Reminders.app الفعلية (macOS الأصلية)"
+description_ms: "Peringatan bahasa semula jadi yang mencipta entri Apple Reminders.app sebenar (macOS asli)"
+description_vi: "Tạo nhắc nhở ngôn ngữ tự nhiên cho mục Apple Reminders.app thực tế (macOS gốc)"
 metadata: {"openclaw":{"emoji":"⏰","os":["darwin"],"requires":{"bins":["remindctl","date"]}}}
 ---
 

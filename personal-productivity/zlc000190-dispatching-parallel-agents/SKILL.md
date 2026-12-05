@@ -1,6 +1,10 @@
 ---
 name: dispatching-parallel-agents
 description: 当面临 2 个以上独立任务且无需共享状态或顺序依赖关系即可完成时使用
+description_en: "Use when faced with more than 2 independent tasks that can be completed without shared state or sequential dependencies"
+description_ar: "يُستخدم عند مواجهة أكثر من مهمتين مستقلتين يمكن إكمالهما بدون حالة مشتركة أو تبعيات تسلسلية"
+description_ms: "Digunakan apabila menghadapi lebih daripada 2 tugas bebas yang boleh diselesaikan tanpa keadaan dikongsi atau kebergantungan urutan"
+description_vi: "Dùng khi có từ 2 tác vụ độc lập trở lên và có thể hoàn thành mà không cần chia sẻ trạng thái hoặc phụ thuộc thứ tự"
 
 ---
 

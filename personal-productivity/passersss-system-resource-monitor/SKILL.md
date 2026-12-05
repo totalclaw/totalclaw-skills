@@ -1,6 +1,10 @@
 ---
 name: system_resource_monitor
 description: 干净、可靠的系统资源监视器，用于监控 CPU 负载、RAM、交换和磁盘使用情况。针对 OpenClaw 进行了优化。
+description_en: "Clean, reliable system resource monitor for monitoring CPU load, RAM, swap and disk usage. Optimized for OpenClaw."
+description_ar: "مراقبة موارد النظام النظيفة والموثوقة لمراقبة تحميل وحدة المعالجة المركزية وذاكرة الوصول العشوائي والمبادلة واستخدام القرص. الأمثل لـ OpenClaw."
+description_ms: "Pemantau sumber sistem yang bersih dan boleh dipercayai untuk memantau beban CPU, RAM, swap dan penggunaan cakera. Dioptimumkan untuk OpenClaw."
+description_vi: "Trình giám sát tài nguyên hệ thống sạch sẽ, đáng tin cậy để theo dõi tải CPU, RAM, swap và dung lượng đĩa. Được tối ưu cho OpenClaw."
 version: 1.0.0
 author: Yennefer & Geralt
 ---

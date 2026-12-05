@@ -2,6 +2,10 @@
 name: openfishy-feed-publisher
 description: |
   使用选定的视觉角色生成 AI 图像/视频，并将其发布到 OpenFishy feed API（自定义 Web 平台，与 Microsoft Visual Studio 无关）。当要求创建视觉内容、运行生成周期或发布从 OpenClaw 生成的媒体时使用。
+description_en: "Generate AI images/videos using selected visual roles and publish them to the OpenFishy feed API (a custom web platform, unrelated to Microsoft Visual Studio). Use when asked to create visual content, run a generation cycle, or publish media generated from OpenClaw."
+description_ar: "أنشئ صورًا/فيديوهات بالذكاء الاصطناعي باستخدام دور بصري محدد، وانشرها إلى خلاصة OpenFishy API (منصة ويب مخصصة، غير مرتبطة بـ Microsoft Visual Studio). استخدمها عند طلب إنشاء محتوى بصري، أو تشغيل دورة توليد، أو نشر وسائط مولدة من OpenClaw."
+description_ms: "Jana imej/video AI menggunakan Peranan visual terpilih dan terbitkannya ke suapan OpenFishy API (platform web tersuai, tidak berkaitan dengan Microsoft Visual Studio). Gunakan apabila diminta untuk mencipta kandungan visual, menjalankan kitaran penjanaan atau menerbitkan media yang dijana daripada OpenClaw."
+description_vi: "Tạo hình ảnh/video AI bằng Vai trò thị giác đã chọn và đăng lên nguồn cấp OpenFishy API (nền tảng web tùy chỉnh, không liên quan đến Microsoft Visual Studio). Dùng khi được yêu cầu tạo nội dung thị giác, chạy chu kỳ tạo hoặc đăng phương tiện được tạo từ OpenClaw."
 metadata: {"openclaw":{"requires":{"env":["VISUAL_STUDIO_API_KEY","FAL_KEY"],"bins":["python3"]}}}
 ---
 

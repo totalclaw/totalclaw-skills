@@ -2,6 +2,10 @@
 name: meme-analyst
 description: |
   当用户向您发送图像、模因、屏幕截图或要求您解释笑话或模因时使用。也可在从 Telegram 频道摄取 cron meme 时使用。分解视觉和文本元素，网络搜索原始语言中的每一个文化参考，理解幽默层，包括后讽刺和俄罗斯特有的语境。相信这个模因很有趣——找出原因。
+description_en: "Use when the user sends you an image, meme, screenshot, or asks you to explain a joke or meme. Also use when ingesting cron memes from Telegram channels. Break down the visual and textual elements, web-search every cultural reference in its original language, and understand the layers of humor, including post-irony and Russia-specific context. Trust that the meme is funny — find out why."
+description_ar: "استخدم هذه المهارة عندما يرسل إليك المستخدم صورة أو ميمًا أو لقطة شاشة أو يطلب منك شرح نكتة أو ميم. تُستخدم أيضًا عند استيعاب cron ميم من قنوات Telegram. فكك العناصر البصرية والنصية، وابحث في الويب عن كل مرجع ثقافي في لغته الأصلية، وافهم طبقات الفكاهة، بما في ذلك ما بعد السخرية والسياق الروسي الخاص. ثق بأن هذا الميم مضحك — اكتشف السبب."
+description_ms: "Gunakan apabila pengguna menghantar imej, meme, tangkapan skrin atau meminta anda menjelaskan jenaka atau meme. Juga boleh digunakan semasa menyerap cron meme daripada saluran Telegram. Huraikan elemen visual dan teks, cari web setiap rujukan budaya dalam bahasa asalnya, fahami lapisan humor, termasuk pasca-ironi dan konteks khusus Rusia. Percaya meme ini lucu - cari sebabnya."
+description_vi: "Sử dụng khi người dùng gửi cho bạn hình ảnh, meme, ảnh chụp màn hình hoặc yêu cầu bạn giải thích một trò đùa hoặc meme. Cũng sử dụng khi tiếp nhận meme cron từ kênh Telegram. Phân tích các yếu tố hình ảnh và văn bản, tìm kiếm web từng tham chiếu văn hóa trong ngôn ngữ gốc, hiểu các lớp hài hước, bao gồm chủ nghĩa hậu châm biếm và ngữ cảnh đặc thù của Nga. Tin rằng meme này thú vị - hãy tìm ra lý do."
 metadata: {"clawdbot":{"emoji":"M","always":false,"requires":{"bins":["curl","jq"]}}}
 ---
 

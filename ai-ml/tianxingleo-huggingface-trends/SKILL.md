@@ -1,6 +1,10 @@
 ---
 name: huggingface-trends
 description: 从 Hugging Face 监控和获取趋势模型，支持按任务、库和流行度指标进行过滤。当用户想要检查趋势 AI 模型、比较模型受欢迎程度或按任务或库探索流行模型时使用。支持导出为 JSON 和格式化输出。
+description_en: "Monitor and get trending models from Hugging Face, with support for filtering by tasks, libraries, and popularity metrics. Used when users want to examine trending AI models, compare model popularity, or explore popular models by task or library. Supports export to JSON and formatted output."
+description_ar: "يمكنك مراقبة النماذج الشائعة والحصول عليها من Hugging Face، مع دعم التصفية حسب المهام والمكتبات ومقاييس الشعبية. يُستخدم عندما يرغب المستخدمون في فحص نماذج الذكاء الاصطناعي الشائعة، أو مقارنة شعبية النماذج، أو استكشاف النماذج الشائعة حسب المهمة أو المكتبة. يدعم التصدير إلى JSON والإخراج المنسق."
+description_ms: "Pantau dan dapatkan model trending daripada Hugging Face, dengan sokongan penapisan mengikut tugas, pustaka dan metrik populariti. Gunakan apabila pengguna ingin menyemak model AI trending, membandingkan populariti model atau meneroka model popular mengikut tugas atau pustaka. Menyokong eksport ke JSON dan output berformat."
+description_vi: "Giám sát và lấy các mô hình xu hướng từ Hugging Face, hỗ trợ lọc theo tác vụ, thư viện và chỉ số phổ biến. Sử dụng khi người dùng muốn kiểm tra các mô hình AI xu hướng, so sánh mức độ phổ biến của mô hình hoặc khám phá các mô hình phổ biến theo tác vụ hoặc thư viện. Hỗ trợ xuất sang JSON và định dạng đầu ra."
 
 ---
 

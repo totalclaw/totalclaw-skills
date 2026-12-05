@@ -1,6 +1,10 @@
 ---
 name: system-health-check
 description: 系统健康验证器 - 检查技能文件、路径、权限、二进制文件、备份新鲜度和加密。生成通过/失败报告。
+description_en: "System Health Validator - Checks Skill files, paths, permissions, binaries, backup freshness and encryption. Generate pass/fail reports."
+description_ar: "أداة التحقق من صحة النظام - تتحقق من ملفات مهارة والمسارات والأذونات والثنائيات وحداثة النسخ الاحتياطي والتشفير. إنشاء تقارير النجاح/الفشل."
+description_ms: "Pengesah kesihatan sistem - menyemak fail Kemahiran, laluan, kebenaran, binari, kesegaran sandaran dan penyulitan. Menjana laporan lulus/gagal."
+description_vi: "Trình xác thực tình trạng hệ thống - kiểm tra tệp Kỹ năng, đường dẫn, quyền, tệp nhị phân, độ mới của bản sao lưu và mã hóa. Tạo báo cáo đạt/không đạt."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

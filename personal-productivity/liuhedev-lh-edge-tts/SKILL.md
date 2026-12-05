@@ -4,6 +4,13 @@ description: |
   使用 Python edge-tts 进行文本到语音转换，从文本生成音频。
   支持多种语音、语言、速度调节、音调控制、字幕生成。
   在以下情况下使用： (1) 用户使用“tts”触发器或关键字请求音频/语音输出。 (2) 内容需要说出来而不是阅读（多任务处理、无障碍、驾驶、烹饪）。 (3) 用户想要特定的语音、速度、音调或格式进行 TTS 输出。
+description_en: >-
+  Text-to-speech conversion with Python edge-tts to generate audio from text. Supports multiple voices, languages, speed adjustment, pitch control, and subtitle generation. Use when: (1) the user requests audio/voice output using the "tts" trigger or keyword. (2) content needs to be spoken rather than read (multitasking, accessibility, driving, cooking). (3) the user wants a specific voice, speed, pitch, or format for TTS output.
+description_ar: >-
+  استخدم Python edge-tts لتحويل النص إلى كلام وتوليد الصوت من النص. يدعم أصواتًا متعددة ولغات متعددة وضبط السرعة والتحكم في النغمة وإنشاء الترجمة. استخدمه عندما: (1) يطلب المستخدم إخراجًا صوتيًا باستخدام مشغّل "tts" أو كلمة مفتاحية. (2) يحتاج المحتوى إلى أن يُقال بدلًا من قراءته (تعدد المهام، إمكانية الوصول، القيادة، الطبخ). (3) يريد المستخدم صوتًا أو سرعة أو نغمة أو تنسيقًا محددًا لإخراج TTS.
+description_ms: "Gunakan Python edge-tts untuk penukaran teks ke pertuturan, menjana audio daripada teks. Menyokong pelbagai suara, bahasa, pelarasan kelajuan, kawalan nada, penjanaan sari kata. Gunakan apabila: (1) Pengguna meminta output audio/pertuturan menggunakan pencetus atau kata kunci 'tts'. (2) Kandungan perlu dipertuturkan dan bukan dibaca (multitugas, kebolehcapaian, memandu, memasak). (3) Pengguna mahukan suara, kelajuan, nada atau format tertentu untuk output TTS."
+description_vi: >-
+  Sử dụng Python edge-tts để chuyển văn bản thành giọng nói, tạo âm thanh từ văn bản. Hỗ trợ nhiều giọng nói, ngôn ngữ, điều chỉnh tốc độ, kiểm soát cao độ, tạo phụ đề. Dùng khi: (1) Người dùng yêu cầu đầu ra âm thanh/giọng nói bằng từ khóa hoặc trình kích hoạt "tts". (2) Nội dung cần được nói thay vì đọc (đa nhiệm, trợ năng, lái xe, nấu ăn). (3) Người dùng muốn giọng nói, tốc độ, cao độ hoặc định dạng cụ thể cho đầu ra TTS.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: neonous
 description: Operate the Neonous AI agent platform — create agents, chat, manage tools, run workflows.
+description_zh: "操作 Neonous AI 智能体平台——创建智能体、聊天、管理工具、运行工作流。"
+description_ar: "شغّل منصة وكيل Neonous AI — أنشئ وكلاء، تحدّث، أدِر الأدوات، نفّذ سير العمل."
+description_ms: "Kendalikan platform ejen AI Neonous — cipta ejen, berbual, urus alat, jalankan aliran kerja."
+description_vi: "Vận hành nền tảng tác nhân AI Neonous — tạo tác nhân, trò chuyện, quản lý công cụ, chạy quy trình."
 version: 1.0.0
 metadata:
   openclaw:

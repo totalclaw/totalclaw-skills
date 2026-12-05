@@ -1,6 +1,10 @@
 ---
 name: agent-card-provisioning
 description: 按需为人工智能代理提供虚拟支付卡。创建具有支出控制、商家限制和自动过期功能的一次性或有限卡。当政策允许时，卡会立即发行。
+description_en: "Provide AI agents with virtual payment cards on demand. Create single-use or limited-time cards with spending controls, merchant restrictions, and auto-expiration. Cards are issued immediately when policy allows."
+description_ar: "تزويد وكلاء الذكاء الاصطناعي ببطاقات الدفع الافتراضية عند الطلب. قم بإنشاء بطاقات للاستخدام الفردي أو محدودة الوقت مع ضوابط الإنفاق، وقيود التجار، وانتهاء الصلاحية التلقائي. يتم إصدار البطاقات على الفور عندما تسمح السياسة بذلك."
+description_ms: "Sediakan kad pembayaran maya atas permintaan untuk ejen AI. Cipta kad sekali guna atau terhad dengan kawalan perbelanjaan, sekatan peniaga dan tamat tempoh automatik. Kad dikeluarkan serta-merta apabila polisi membenarkan."
+description_vi: "Cung cấp thẻ thanh toán ảo theo yêu cầu cho đại lý AI. Tạo thẻ dùng một lần hoặc có hạn với kiểm soát chi tiêu, giới hạn nhà cung cấp và tự động hết hạn. Khi chính sách cho phép, thẻ được phát hành ngay."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: building-native-ui
 description: 使用 Expo Router 构建精美应用程序的完整指南。涵盖基础知识、样式、组件、导航、动画、模式和本机选项卡。
+description_en: "A complete guide to building beautiful apps with Expo Router. Covers the basics, styles, components, navigation, animations, modals, and native tabs."
+description_ar: "دليل كامل لبناء تطبيقات جميلة باستخدام Expo Router. يغطي الأساسيات والأنماط والمكونات والتنقل والرسوم المتحركة والنماذج وعلامات التبويب الأصلية."
+description_ms: "Panduan lengkap untuk membina aplikasi menarik menggunakan Expo Router. Merangkumi asas, gaya, komponen, navigasi, animasi, corak dan tab asli."
+description_vi: "Hướng dẫn đầy đủ để xây dựng ứng dụng đẹp bằng Expo Router. Bao gồm kiến thức cơ bản, tạo kiểu, thành phần, điều hướng, hoạt ảnh, mẫu và tab native."
 version: 1.0.1
 license: MIT
 ---

@@ -3,6 +3,10 @@ name: self-reflection
 slug: agent-self-reflection
 version: 1.0.0
 description: 定期对最近的会议进行自我反思。分析哪些进展顺利，哪些出了问题，并将简洁、可操作的见解写入适当的工作区文件。设计为作为 cron 作业运行。
+description_en: "Periodically engage in self-reflection on recent meetings. Analyze what went well and what went wrong and write concise, actionable insights into appropriate Workspace documents. Designed to run as a cron job."
+description_ar: "الانخراط بشكل دوري في التأمل الذاتي في الاجتماعات الأخيرة. قم بتحليل ما سار بشكل جيد والخطأ الذي حدث واكتب رؤى موجزة وقابلة للتنفيذ في مستندات مساحة العمل المناسبة. مصممة للتشغيل كمهمة cron."
+description_ms: "Refleksi kendiri secara berkala terhadap mesyuarat terkini. Analisis apa yang berjalan lancar, apa yang bermasalah, dan tulis pandangan ringkas yang boleh diambil tindakan ke dalam fail Ruang Kerja yang sesuai. Direka untuk dijalankan sebagai kerja cron."
+description_vi: "Định kỳ tự phản tư về các cuộc họp gần đây. Phân tích những gì diễn ra tốt, những gì gặp vấn đề, và ghi các nhận định ngắn gọn, khả thi vào tệp Không gian làm việc thích hợp. Được thiết kế để chạy như tác vụ cron."
 
 ---
 

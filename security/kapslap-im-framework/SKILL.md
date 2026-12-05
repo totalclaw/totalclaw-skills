@@ -8,6 +8,14 @@ description: |
   白皮书。触发点：“内在形而上学”、“IM 框架”、模态问题、公理
   参考资料、ICT、对称性/连续性伦理、有效选择、正确行动路径或任何
   要求在框架内提出索赔。
+description_en: >-
+  Reference, explain, and apply the Forrest Landry Intrinsic Metaphysics (IM) framework. Uses a structured ontology of 767 entities (concepts, axioms, theorems, terms, aphorisms, implications) linked directly to the source text at mflb.com. Use when asked to explain IM concepts, apply the framework to a situation, trace derivation chains, look up source references, or connect ideas to the whitepaper. Triggers: "intrinsic metaphysics", "IM framework", modal questions, axiom references, ICT, symmetry/continuity ethics, valid choice, right action path, or any request to make a claim within the framework.
+description_ar: >-
+  الرجوع إلى إطار الميتافيزيقا الجوهرية (IM) لـ Forrest Landry وشرحه وتطبيقه. يستخدم أنطولوجيا منظمة من 767 كيانًا (مفاهيم وبديهيات ونظريات ومصطلحات وأقوال ومعانٍ) مرتبطة مباشرة بالنص المصدر على mflb.com. يُستخدم عند طلب شرح مفاهيم IM أو تطبيق الإطار على موقف أو تتبع سلاسل الاستنتاج أو البحث عن مراجع المصدر أو ربط الأفكار بالورقة البيضاء. المحفزات: "الميتافيزيقا الجوهرية"، "إطار IM"، المشكلات النمطية، مراجع البديهيات، ICT، أخلاقيات التماثل/الاستمرارية، الاختيار الفعال، مسار العمل الصحيح، أو أي طلب لتقديم ادعاء داخل الإطار.
+description_ms: >-
+  Rujuk, jelaskan dan gunakan rangka kerja Metafizik Intrinsik (IM) Forrest Landry. Gunakan ontologi berstruktur 767 entiti (konsep, aksiom, teorem, istilah, pepatah, makna) yang dipautkan terus kepada teks sumber di mflb.com. Gunakan apabila diminta menjelaskan konsep IM, menggunakan rangka kerja pada situasi, menjejak rantaian terbitan, mencari rujukan sumber atau menghubungkan idea dengan kertas putih. Pencetus: "Metafizik Intrinsik", "rangka kerja IM", soalan modal, rujukan aksiom, ICT, etika simetri/kesinambungan, pilihan berkesan, laluan tindakan betul atau sebarang permintaan untuk membuat dakwaan dalam rangka kerja.
+description_vi: >-
+  Tham khảo, giải thích và áp dụng khung Siêu hình học Nội tại (IM) của Forrest Landry. Sử dụng bản thể luận có cấu trúc gồm 767 thực thể (khái niệm, tiên đề, định lý, thuật ngữ, châm ngôn, ý nghĩa) liên kết trực tiếp đến văn bản nguồn trên mflb.com. Dùng khi được yêu cầu giải thích khái niệm IM, áp dụng khung vào tình huống, truy vết chuỗi suy diễn, tra cứu tham chiếu nguồn hoặc liên kết ý tưởng với sách trắng. Điểm kích hoạt: "Siêu hình học Nội tại", "khung IM", câu hỏi mô thái, tham chiếu tiên đề, ICT, đạo đức đối xứng/liên tục, lựa chọn hiệu quả, con đường hành động đúng hoặc bất kỳ yêu cầu nào đưa ra luận điểm trong khung.
 
 ---
 

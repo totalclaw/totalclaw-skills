@@ -2,6 +2,10 @@
 name: web-pilot
 description: |
   无需 API 密钥即可搜索网络并阅读页面内容。当您需要通过 DuckDuckGo/Brave/Google（多页）进行搜索、从 URL 中提取可读文本、使用持久可见浏览器进行交互浏览（使用选项卡、单击、屏幕截图、文本搜索）、下载文件/PDF 或关闭 cookie 横幅时使用。支持 JSON/markdown/文本输出。由 Playwright + Chromium 提供支持。
+description_en: "Search the web and read page content without a API key. Use when you need to search via DuckDuckGo/Brave/Google (multi-page), extract readable text from URL, interactively browse with a persistent visible browser (use tabs, click, screenshot, text search), download files/PDFs, or dismiss cookie banners. Supports JSON/markdown/text output. Powered by Playwright + Chromium."
+description_ar: "ابحث في الويب واقرأ محتوى الصفحات دون الحاجة إلى مفتاح API. استخدمه عندما تحتاج إلى البحث عبر DuckDuckGo/Brave/Google (صفحات متعددة)، أو استخراج نص قابل للقراءة من URL، أو التصفح التفاعلي بمتصفح مرئي دائم (استخدام علامات التبويب، النقر، لقطات الشاشة، البحث النصي)، أو تنزيل الملفات/PDF، أو إغلاق لافتات ملفات تعريف الارتباط. يدعم إخراج JSON/markdown/نص. مدعوم بـ Playwright + Chromium."
+description_ms: "Cari web dan baca kandungan halaman tanpa memerlukan kunci API. Gunakan apabila anda perlu mencari melalui DuckDuckGo/Brave/Google (berbilang halaman), mengekstrak teks boleh baca daripada URL, melayari secara interaktif dengan pelayar kekal yang kelihatan (menggunakan tab, klik, tangkapan skrin, carian teks), memuat turun fail/PDF atau menutup sepanduk cookie. Menyokong output JSON/markdown/teks. Dikuasakan oleh Playwright + Chromium."
+description_vi: "Tìm kiếm web và đọc nội dung trang mà không cần khóa API. Dùng khi bạn cần tìm kiếm qua DuckDuckGo/Brave/Google (nhiều trang), trích xuất văn bản dễ đọc từ URL, duyệt tương tác bằng trình duyệt hiển thị liên tục (dùng tab, nhấp, chụp màn hình, tìm văn bản), tải xuống tệp/PDF hoặc đóng biểu ngữ cookie. Hỗ trợ đầu ra JSON/markdown/văn bản. Được cung cấp bởi Playwright + Chromium."
 
 ---
 

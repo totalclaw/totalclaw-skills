@@ -2,6 +2,10 @@
 name: slack-actions
 summary: Control Slack messaging, reactions, pins, and member information using Clawdbot.
 description: 允许与 Slack 进行经过身份验证的交互，以便通过安全机器人令牌发送、编辑、删除、响应和管理消息和 pin。
+description_en: "Allows authenticated interaction with Slack to send, edit, delete, respond to, and manage messages and pins via secure bot tokens."
+description_ar: "يسمح بالتفاعل المصادق عليه مع Slack لإرسال الرسائل والدبابيس وتعديلها وحذفها والرد عليها وإدارتها عبر رموز الروبوت المميزة."
+description_ms: "Benarkan interaksi yang disahkan identiti dengan Slack untuk menghantar, menyunting, memadam, membalas dan mengurus mesej serta pin melalui token bot selamat."
+description_vi: "Cho phép tương tác đã xác thực với Slack để gửi, chỉnh sửa, xóa, phản hồi và quản lý tin nhắn và pin qua token bot an toàn."
 tags: ["slack","automation","collaboration","productivity","chatops"]
 version: 1.2.0
 author: Rayen Kamta / GEEKSDOBYTE LLC / GEEKSDOBYTE.COM

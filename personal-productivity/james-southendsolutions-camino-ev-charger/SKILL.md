@@ -1,6 +1,10 @@
 ---
 name: ev-charger
 description: 使用 Camino AI 的位置智能和 OpenStreetMap 数据，查找路线沿线或目的地附近的电动汽车充电站。
+description_en: "Use Camino AI's location intelligence and OpenStreetMap data to find electric vehicle charging stations along your route or near your destination."
+description_ar: "استخدم معلومات موقع Camino AI وبيانات OpenStreetMap للعثور على محطات شحن السيارات الكهربائية على طول طريقك أو بالقرب من وجهتك."
+description_ms: "Cari stesen pengecasan EV di sepanjang laluan atau berhampiran destinasi menggunakan kecerdasan lokasi Camino AI dan data OpenStreetMap."
+description_vi: "Sử dụng trí tuệ vị trí và dữ liệu OpenStreetMap của Camino AI để tìm trạm sạc xe điện dọc tuyến đường hoặc gần điểm đến."
 metadata: {"clawdbot":{"emoji":"⚡","requires":{"env":["CAMINO_API_KEY"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

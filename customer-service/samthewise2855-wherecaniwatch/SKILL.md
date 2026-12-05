@@ -2,6 +2,14 @@
 name: wherecaniwatch
 description: |
   使用WhereCanIWatch.tv API 查找在美国哪里可以播放任何电影或电视节目。当用户询问“我在哪里可以观看[标题]？”、想要流媒体可用性、需要比较不同服务的价格或想知道 Netflix/Hulu/Disney+/等上是否有某些内容时使用。支持按用户订阅进行过滤。
+description_en: >-
+  Use WhereCanIWatch.tv API to find where to stream any movie or TV show in the US. Use when users ask "Where can I watch [title]?", want streaming availability, need to compare prices across services, or want to know if something is on Netflix/Hulu/Disney+/etc. Supports filtering by user subscriptions.
+description_ar: >-
+  اعثر على مكان بث أي فيلم أو برنامج تلفزيوني في الولايات المتحدة باستخدام WhereCanIWatch.tv API. استخدمه عندما يسأل المستخدم "أين يمكنني مشاهدة [العنوان]؟"، أو يريد توفر البث، أو يحتاج إلى مقارنة أسعار الخدمات المختلفة، أو يريد معرفة ما إذا كان شيء ما متاحًا على Netflix/Hulu/Disney+/إلخ. يدعم التصفية حسب اشتراكات المستخدم.
+description_ms: >-
+  Gunakan API WhereCanIWatch.tv untuk mencari di mana mana-mana filem atau rancangan TV boleh ditonton di AS. Gunakan apabila pengguna bertanya "Di mana saya boleh tonton [tajuk]?", mahukan ketersediaan penstriman, perlu membandingkan harga merentas perkhidmatan atau ingin tahu sama ada sesuatu tersedia di Netflix/Hulu/Disney+/dsb. Menyokong penapisan mengikut langganan pengguna.
+description_vi: >-
+  Sử dụng WhereCanIWatch.tv API để tìm nơi có thể phát bất kỳ phim hoặc chương trình TV nào tại Hoa Kỳ. Dùng khi người dùng hỏi "Tôi có thể xem [tiêu đề] ở đâu?", muốn biết khả năng phát trực tuyến, cần so sánh giá giữa các dịch vụ hoặc muốn biết nội dung nào đó có trên Netflix/Hulu/Disney+/v.v. không. Hỗ trợ lọc theo gói đăng ký của người dùng.
 
 ---
 

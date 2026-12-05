@@ -1,6 +1,10 @@
 ---
 name: token-saver-75plus
 description: "永远在线的代币优化+模型路由协议。自动分类请求（T1-T4），通过session_spawn将执行路由到最便宜的模型，并应用最大输出压缩。目标：节省 75% 以上的代币。"
+description_en: "Always-on token optimization + model routing protocol. Automatically classify requests (T1-T4), route execution to the cheapest model via session_spawn, and apply maximum output compression. Goal: Save more than 75% of tokens."
+description_ar: "تحسين الرمز المميز دائمًا + بروتوكول توجيه النموذج. تصنيف الطلبات تلقائيًا (T1-T4)، وتوجيه التنفيذ إلى النموذج الأرخص عبر session_spawn، وتطبيق أقصى ضغط للمخرجات. الهدف: توفير أكثر من 75% من الرموز."
+description_ms: "Protokol pengoptimuman token + penghalaan model yang sentiasa aktif. Klasifikasi automatik permintaan (T1-T4), halakan pelaksanaan ke model termurah melalui session_spawn, dan gunakan pemampatan output maksimum. Sasaran: jimat lebih 75% token."
+description_vi: "Giao thức tối ưu token + định tuyến mô hình luôn trực tuyến. Tự động phân loại yêu cầu (T1-T4), định tuyến thực thi đến mô hình rẻ nhất qua session_spawn và áp dụng nén đầu ra tối đa. Mục tiêu: tiết kiệm hơn 75% token."
 
 ---
 

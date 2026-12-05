@@ -2,6 +2,10 @@
 name: side-quests
 version: 1.0.2
 description: 完整的创意综合——将歌曲、视觉概念和 TED 演讲从单一的技术洞察中结合起来
+description_en: "Complete creative synthesis – combining songs, visual concepts and TED Talks from a single technical insight"
+description_ar: "التوليف الإبداعي الكامل - الجمع بين الأغاني والمفاهيم المرئية ومحادثات TED من رؤية تقنية واحدة"
+description_ms: "Sintesis kreatif lengkap — menggabungkan lagu, konsep visual dan ceramah TED daripada satu cerapan teknikal"
+description_vi: "Tổng hợp sáng tạo hoàn chỉnh — kết hợp bài hát, khái niệm hình ảnh và bài nói TED từ một insight kỹ thuật duy nhất"
 author: Live Neon <hello@liveneon.ai>
 homepage: https://github.com/live-neon/skills/tree/main/creative/side-quests
 repository: leegitw/side-quests

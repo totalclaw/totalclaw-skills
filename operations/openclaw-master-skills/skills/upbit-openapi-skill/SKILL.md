@@ -1,6 +1,10 @@
 ---
 name: upbit-openapi-skill
 description: Operate Upbit public exchange market APIs through UXC with a curated OpenAPI schema, market-first discovery, and explicit private-auth boundary notes.
+description_zh: "通过 UXC 操作 Upbit 公共交易所市场 API，提供精选 OpenAPI schema、市场优先发现和明确的私有鉴权边界说明。"
+description_ar: "تشغيل واجهات سوق بورصة Upbit العامة عبر UXC بمخطط OpenAPI منسق واكتشاف يبدأ بالسوق وملاحظات صريحة حول حدود المصادقة الخاصة."
+description_ms: "Kendalikan API pasaran bursa awam Upbit melalui UXC dengan skema OpenAPI terpilih, penemuan berasaskan pasaran, dan nota sempadan pengesahan peribadi yang jelas."
+description_vi: "Vận hành API thị trường công khai của sàn Upbit qua UXC với schema OpenAPI được tuyển chọn, khám phá ưu tiên thị trường và ghi chú rõ ranh giới xác thực riêng tư."
 ---
 
 # Upbit Open API Skill

@@ -1,6 +1,10 @@
 ---
 name: nuxt
 description: Nuxt 全栈 Vue 框架，具有 SSR、自动导入和基于文件的路由。在使用 Nuxt 应用程序、服务器路由、useFetch、中间件或混合渲染时使用。
+description_en: "Nuxt full-stack Vue framework with SSR, auto-import and file-based routing. Use when using Nuxt applications, server routing, useFetch, middleware or hybrid rendering."
+description_ar: "إطار عمل Nuxt full-stack Vue مع SSR والاستيراد التلقائي والتوجيه القائم على الملفات. يُستخدم عند استخدام تطبيقات Nuxt أو توجيه الخادم أو useFetch أو البرامج الوسيطة أو العرض المختلط."
+description_ms: "Rangka kerja Vue timbunan penuh Nuxt dengan SSR, import automatik dan penghalaan berasaskan fail. Gunakan apabila bekerja dengan aplikasi Nuxt, penghalaan pelayan, useFetch, middleware atau rendering hibrid."
+description_vi: "Khung Vue full-stack Nuxt với SSR, tự động import và định tuyến dựa trên tệp. Dùng khi làm việc với ứng dụng Nuxt, tuyến máy chủ, useFetch, middleware hoặc kết xuất hỗn hợp."
 metadata:
   author: Anthony Fu
   version: "2026.1.28"

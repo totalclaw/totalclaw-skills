@@ -1,6 +1,10 @@
 ---
 name: upgrading-expo
 description: Guidelines for upgrading Expo SDK versions and fixing dependency issues
+description_zh: "升级 Expo SDK 版本并修复依赖问题的指南"
+description_ar: "إرشادات لترقية إصدارات Expo SDK وإصلاح مشكلات التبعيات"
+description_ms: "Garis panduan untuk menaik taraf versi Expo SDK dan membetulkan isu kebergantungan"
+description_vi: "Hướng dẫn nâng cấp phiên bản Expo SDK và khắc phục sự cố phụ thuộc"
 version: 1.0.0
 license: MIT
 ---

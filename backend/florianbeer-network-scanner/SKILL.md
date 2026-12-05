@@ -1,6 +1,10 @@
 ---
 name: network-scanner
 description: 扫描网络以发现设备、收集 MAC 地址、供应商和主机名。包括安全检查，以防止意外扫描公共网络。
+description_en: "Scans the network to discover devices, collecting MAC addresses, vendors, and hostnames. Includes security checks to prevent accidental scanning of public networks."
+description_ar: "يقوم بمسح الشبكة لاكتشاف الأجهزة وجمع عناوين MAC والموردين وأسماء المضيفين. يتضمن فحوصات أمنية لمنع المسح العرضي للشبكات العامة."
+description_ms: "Imbas rangkaian untuk menemui peranti, kumpul alamat MAC, vendor dan nama hos. Termasuk semakan keselamatan untuk mengelakkan imbasan rangkaian awam secara tidak sengaja."
+description_vi: "Quét mạng để phát hiện thiết bị, thu thập địa chỉ MAC, nhà cung cấp và tên máy chủ. Bao gồm kiểm tra an toàn để tránh quét nhầm mạng công cộng."
 homepage: https://clawhub.com/skills/network-scanner
 metadata:
   openclaw:

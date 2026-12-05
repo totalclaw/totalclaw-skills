@@ -1,6 +1,10 @@
 ---
 name: "ux-researcher-designer"
 description: 面向高级用户体验设计师/研究员的用户体验研究和设计工具包，包括数据驱动的角色生成、旅程映射、可用性测试框架和研究综合。用于用户研究、角色创建、旅程映射和设计验证。
+description_en: "UX research and design toolkit for advanced UX designers/researchers, including data-driven Role generation, journey mapping, usability testing framework, and research synthesis. For user research, Role creation, journey mapping, and design validation."
+description_ar: "مجموعة أدوات البحث والتصميم في تجربة المستخدم لمصممي/باحثي تجربة المستخدم المتقدمين، بما في ذلك إنشاء دور المستند إلى البيانات، ورسم خرائط الرحلات، وإطار اختبار قابلية الاستخدام، وتوليف الأبحاث. لأبحاث المستخدم، إنشاء دور ورسم خرائط الرحلة والتحقق من صحة التصميم."
+description_ms: "Kit alat penyelidikan dan reka bentuk pengalaman pengguna untuk pereka/penyelidik UX kanan, termasuk penjanaan Peranan dipacu data, pemetaan perjalanan, rangka kerja ujian kebolehgunaan dan sintesis penyelidikan. Digunakan untuk penyelidikan pengguna, penciptaan Peranan, pemetaan perjalanan dan pengesahan reka bentuk."
+description_vi: "Bộ công cụ nghiên cứu và thiết kế trải nghiệm người dùng dành cho nhà thiết kế/nghiên cứu UX cao cấp, gồm tạo Vai trò dựa trên dữ liệu, lập bản đồ hành trình, khung kiểm thử khả dụng và tổng hợp nghiên cứu. Dùng cho nghiên cứu người dùng, tạo Vai trò, lập bản đồ hành trình và xác thực thiết kế."
 
 ---
 

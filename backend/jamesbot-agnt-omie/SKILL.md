@@ -1,6 +1,10 @@
 ---
 name: omie
 description: 通过 API 集成 Omie ERP。管理客户、产品、订单、发票 (NF-e)、财务（包含收据/pagar）和库存。当用户询问 Omie 的 ERP 数据、财务、订单、发票、库存或客户时使用。还处理实时事件的网络钩子。
+description_en: "Integrate Omie ERP via API. Manage customers, products, orders, invoices (NF-e), financials (including receipts/pagar) and inventory. Used when users query Omie for ERP data, financials, orders, invoices, inventory or customers. Also handles webhooks for real-time events."
+description_ar: "دمج Omie ERP عبر API. إدارة العملاء والمنتجات والأوامر والفواتير (NF-e) والبيانات المالية (بما في ذلك الإيصالات/الباجار) والمخزون. يُستخدم عندما يقوم المستخدمون بالاستعلام عن Omie للحصول على بيانات ERP أو البيانات المالية أو الطلبات أو الفواتير أو المخزون أو العملاء. يتعامل أيضًا مع خطافات الويب للأحداث في الوقت الفعلي."
+description_ms: "Integrasi Omie ERP melalui API. Urus pelanggan, produk, pesanan, invois (NF-e), kewangan (termasuk resit/pagar) dan inventori. Gunakan apabila pengguna bertanya tentang data ERP, kewangan, pesanan, invois, inventori atau pelanggan Omie. Turut mengendalikan webhook untuk peristiwa masa nyata."
+description_vi: "Tích hợp Omie ERP qua API. Quản lý khách hàng, sản phẩm, đơn hàng, hóa đơn (NF-e), tài chính (các khoản phải thu/phải trả) và tồn kho. Dùng khi người dùng hỏi về dữ liệu ERP, tài chính, đơn hàng, hóa đơn, tồn kho hoặc khách hàng của Omie. Cũng xử lý webhook cho sự kiện thời gian thực."
 
 ---
 

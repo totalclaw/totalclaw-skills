@@ -1,6 +1,10 @@
 ---
 name: amazon
 description: 使用浏览器自动化在亚马逊上购买和退货。用于采购、重新订购、检查订单历史记录和处理退货。
+description_en: "Use browser automation to buy and return items on Amazon. Used for purchasing, reordering, checking order history, and processing returns."
+description_ar: "استخدم أتمتة المتصفح لشراء العناصر وإرجاعها على أمازون. يُستخدم للشراء وإعادة الطلب والتحقق من سجل الطلبات ومعالجة المرتجعات."
+description_ms: "Beli dan pulangkan barang di Amazon menggunakan automasi pelayar. Gunakan untuk perolehan, pesanan semula, semak sejarah pesanan dan proses pemulangan."
+description_vi: "Mua và trả hàng trên Amazon bằng tự động hóa trình duyệt. Dùng để mua sắm, đặt lại hàng, kiểm tra lịch sử đơn hàng và xử lý trả hàng."
 compatibility: Requires agent-browser CLI with Chrome DevTools Protocol (CDP). Chrome must be running with --remote-debugging-port. Optional VNC for headless setups.
 ---
 

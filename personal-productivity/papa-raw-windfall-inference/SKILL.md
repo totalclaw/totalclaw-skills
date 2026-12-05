@@ -1,6 +1,10 @@
 ---
 name: windfall-inference
 description: 空间路由 LLM 推理，价格为 0.004 美元/要求。通往最便宜、最绿色能源的路线。 200 多个型号。兼容 OpenAI。 Base 上的链上证明。
+description_en: "Spatial routing LLM inference, priced at $0.004/req. The route to the cheapest, greenest energy. More than 200 models. Compatible with OpenAI. On-chain proof on Base."
+description_ar: "استدلال التوجيه المكاني LLM، بسعر 0.004 دولار/الطلب. الطريق إلى الطاقة الأرخص والأكثر خضرة. أكثر من 200 موديل. متوافق مع OpenAI. دليل على السلسلة على القاعدة."
+description_ms: "Penaklukan LLM penghalaan spatial pada harga $0.004/permintaan. Laluan kepada tenaga termurah dan paling hijau. Lebih 200 model. Serasi dengan OpenAI. Bukti on-chain pada Base."
+description_vi: "Suy luận LLM định tuyến không gian với giá 0,004 USD/yêu cầu. Con đường đến năng lượng rẻ nhất và xanh nhất. Hơn 200 mô hình. Tương thích với OpenAI. Bằng chứng on-chain trên Base."
 homepage: https://windfall.ecofrontiers.xyz
 user-invocable: true
 metadata: {"openclaw":{"emoji":"⚡","requires":{"env":["WINDFALL_API_KEY"]},"primaryEnv":"WINDFALL_API_KEY","os":["darwin","linux","win32"]}}

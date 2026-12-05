@@ -1,6 +1,10 @@
 ---
 name: comfyui-tts
 description: 使用 ComfyUI Qwen-TTS 服务生成语音音频。当用户需要通过 ComfyUI 进行文本到语音转换或生成语音时调用。
+description_en: "Use the ComfyUI Qwen-TTS service to generate speech audio. Called when the user needs text-to-speech conversion or speech generation via ComfyUI."
+description_ar: "استخدم خدمة ComfyUI Qwen-TTS لإنشاء صوت الكلام. يتم استدعاؤه عندما يحتاج المستخدم إلى تحويل النص إلى كلام أو إنشاء الكلام عبر ComfyUI."
+description_ms: "Hasilkan audio pertuturan menggunakan perkhidmatan ComfyUI Qwen-TTS. Panggil apabila pengguna memerlukan penukaran teks kepada pertuturan atau penjanaan pertuturan melalui ComfyUI."
+description_vi: "Tạo âm thanh giọng nói bằng dịch vụ ComfyUI Qwen-TTS. Dùng khi người dùng cần chuyển văn bản thành giọng nói hoặc tạo giọng nói qua ComfyUI."
 metadata:
   {
     "openclaw":

@@ -2,6 +2,10 @@
 name: eve-esi
 description: |
   通过 ESI（EVE Swagger Interface）REST API 查询和管理 EVE Online 角色。当用户询问 EVE Online 角色数据、钱包余额、ISK 交易、资产、技能队列、技能点、克隆位置、植入物、配件、合同、市场订单、邮件、行业工作、killmails、行星交互、忠诚度积分或任何其他 EVE 帐户管理任务时使用。
+description_en: "Query and manage EVE Online characters via ESI (EVE Swagger Interface) REST API. Use when users ask about EVE Online character data, wallet balance, ISK transactions, assets, skill queue, skill points, clone locations, implants, fittings, contracts, market orders, mail, industry jobs, killmails, planetary interaction, loyalty points or any other EVE account management task."
+description_ar: "الاستعلام عن شخصيات EVE Online وإدارتها عبر ESI (EVE Swagger Interface) REST API. استخدمها عندما يسأل المستخدم عن بيانات شخصية EVE Online، أو رصيد المحفظة، أو معاملات ISK، أو الأصول، أو قائمة المهارات، أو نقاط المهارة، أو موقع الاستنساخ، أو الغرسات، أو الملحقات، أو العقود، أو أوامر السوق، أو البريد، أو أعمال الصناعة، أو killmails، أو التفاعل الكوكبي، أو نقاط الولاء، أو أي مهمة أخرى لإدارة حساب EVE."
+description_ms: "Kuiri dan urus Peranan EVE Online melalui ESI (EVE Swagger Interface) REST API. Gunakan apabila pengguna bertanya tentang data Peranan EVE Online, baki dompet, transaksi ISK, aset, baris gilir Kemahiran, mata Kemahiran, lokasi klon, implan, aksesori, kontrak, pesanan pasaran, mel, kerja industri, killmails, interaksi planet, mata kesetiaan atau apa-apa tugas pengurusan akaun EVE yang lain."
+description_vi: "Truy vấn và quản lý Vai trò EVE Online qua ESI (EVE Swagger Interface) REST API. Dùng khi người dùng hỏi về dữ liệu Vai trò EVE Online, số dư ví, giao dịch ISK, tài sản, hàng đợi Kỹ năng, điểm Kỹ năng, vị trí nhân bản, implant, phụ kiện, hợp đồng, lệnh thị trường, thư, công việc công nghiệp, killmails, tương tác hành tinh, điểm trung thành hoặc bất kỳ tác vụ quản lý tài khoản EVE nào khác."
 env:
   - name: EVE_CLIENT_ID
     description: "EVE Developer Application Client ID (from https://developers.eveonline.com/applications). Optional: only needed if using $ENV: references in your dashboard config instead of passing --client-id to auth_flow.py directly."

@@ -1,6 +1,10 @@
 ---
 name: journey
 description: 通过路线优化、可行性分析和时间预算限制来规划多路径点旅程。当您需要计划多个站点的行程或检查行程是否可以实现时使用。
+description_en: "Plan multi-waypoint journeys with route optimization, feasibility analysis and time budget constraints. Use when you need to plan a trip with multiple stops or check if the trip is achievable."
+description_ar: "خطط لرحلات متعددة نقاط الطريق مع تحسين المسار وتحليل الجدوى وقيود الميزانية الزمنية. استخدمه عندما تحتاج إلى التخطيط لرحلة تتضمن محطات توقف متعددة أو التحقق مما إذا كانت الرحلة قابلة للتحقيق."
+description_ms: "Rancang perjalanan berbilang titik melalui pengoptimuman laluan, analisis kebolehlaksanaan dan kekangan belanjawan masa. Gunakan apabila anda perlu merancang perjalanan dengan berbilang perhentian atau menyemak sama ada perjalanan itu boleh dilaksanakan."
+description_vi: "Lập kế hoạch hành trình nhiều điểm dừng với tối ưu hóa tuyến đường, phân tích khả thi và giới hạn ngân sách thời gian. Dùng khi bạn cần lập kế hoạch chuyến đi nhiều điểm dừng hoặc kiểm tra xem hành trình có khả thi không."
 metadata: {"clawdbot":{"emoji":"🗺️","requires":{"env":["CAMINO_API_KEY"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

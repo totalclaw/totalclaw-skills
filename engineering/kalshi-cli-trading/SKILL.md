@@ -2,6 +2,14 @@
 name: kalshi-trading
 description: |
   使用 kalshi-cli 命令行工具在 Kalshi 上进行贸易预测市场。当用户想要交易事件合约、浏览预测市场、下订单、管理头寸、实时价格或查看烛台图时使用。当他们提到“预测市场”、“事件合约”、“kalshi”、“是/否”、“订单簿”、“限价订单”、“市场订单”、“对冲”、“套利”或“流动性奖励”时也可以使用。
+description_en: >-
+  Use the kalshi-cli command-line tool to trade prediction markets on Kalshi. Use when users want to trade event contracts, browse prediction markets, place orders, manage positions, get real-time prices, or view candlestick charts. Also use when they mention "prediction markets", "event contracts", "kalshi", "yes/no", "order book", "limit order", "market order", "hedging", "arbitrage", or "liquidity rewards".
+description_ar: >-
+  استخدم أداة سطر الأوامر kalshi-cli لتداول أسواق التنبؤات على Kalshi. استخدمه عندما يريد المستخدم تداول عقود الأحداث، أو تصفح أسواق التنبؤات، أو تقديم أوامر، أو إدارة المراكز، أو الأسعار الفورية، أو عرض مخططات الشموع. يمكن استخدامه أيضًا عند ذكر "أسواق التنبؤات" أو "عقود الأحداث" أو "kalshi" أو "نعم/لا" أو "دفتر الأوامر" أو "أمر محدد" أو "أمر سوق" أو "التحوط" أو "المراجحة" أو "مكافآت السيولة".
+description_ms: >-
+  Gunakan alat baris arahan kalshi-cli untuk berdagang pasaran ramalan di Kalshi. Gunakan apabila pengguna ingin berdagang kontrak peristiwa, melayari pasaran ramalan, membuat pesanan, mengurus kedudukan, harga masa nyata atau melihat carta candlestick. Juga boleh digunakan apabila mereka menyebut "pasaran ramalan", "kontrak peristiwa", "kalshi", "ya/tidak", "buku pesanan", "pesanan had", "pesanan pasaran", "lindung nilai", "arbitraj" atau "ganjaran kecairan".
+description_vi: >-
+  Sử dụng công cụ dòng lệnh kalshi-cli để giao dịch thị trường dự đoán trên Kalshi. Dùng khi người dùng muốn giao dịch hợp đồng sự kiện, duyệt thị trường dự đoán, đặt lệnh, quản lý vị thế, giá thời gian thực hoặc xem biểu đồ nến. Cũng có thể dùng khi họ đề cập đến "thị trường dự đoán", "hợp đồng sự kiện", "kalshi", "có/không", "sổ lệnh", "lệnh giới hạn", "lệnh thị trường", "phòng ngừa rủi ro", "chênh lệch giá" hoặc "phần thưởng thanh khoản".
 metadata:
   openclaw:
     emoji: "📊"

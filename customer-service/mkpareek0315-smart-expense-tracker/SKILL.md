@@ -2,6 +2,14 @@
 name: expense-tracker
 description: |
   当用户想要跟踪费用、记录支出、管理预算、查看支出报告、设置储蓄目标、拆分账单、跟踪收入、查看净储蓄、记录定期付款、获取支出见解、导出财务数据或任何个人财务任务时。具有 25 个功能的人工智能费用跟踪器，具有智能分类、预算提醒、储蓄目标、分摊费用、支出洞察、条纹和游戏化功能。通过自然语言进行工作 - 只需输入“在食物上花费 50”即可完成。 Mint、YNAB、PocketGuard 的免费替代品。所有数据都保留在本地。
+description_en: >-
+  Use when the user wants to track expenses, record spending, manage budgets, view spending reports, set savings goals, split bills, track income, view net savings, record recurring payments, get spending insights, export financial data, or any personal finance task. An AI expense tracker with 25 features, including smart categorization, budget reminders, savings goals, bill splitting, spending insights, streaks, and gamification. Works via natural language — just type "spend 50 on food" and it's done. A free alternative to Mint, YNAB, and PocketGuard. All data stays local.
+description_ar: >-
+  عندما يريد المستخدم تتبع النفقات أو تسجيل المصروفات أو إدارة الميزانية أو عرض تقارير النفقات أو تحديد أهداف الادخار أو تقسيم الفواتير أو تتبع الدخل أو عرض صافي الادخار أو تسجيل المدفوعات الدورية أو الحصول على رؤى النفقات أو تصدير البيانات المالية أو أي مهمة مالية شخصية. متتبع نفقات بالذكاء الاصطناعي بـ 25 ميزة، مع تصنيف ذكي وتنبيهات الميزانية وأهداف الادخار وتقسيم النفقات ورؤى النفقات وميزات Stripe والتلعيب. يعمل باللغة الطبيعية — ما عليك سوى كتابة "أنفق 50 على الطعام" لإتمام الأمر. بديل مجاني لـ Mint وYNAB وPocketGuard. تبقى جميع البيانات محليًا.
+description_ms: >-
+  Apabila pengguna ingin menjejak perbelanjaan, merekod perbelanjaan, mengurus belanjawan, melihat laporan perbelanjaan, Tetapan sasaran simpanan, membahagikan bil, menjejak pendapatan, melihat simpanan bersih, merekod pembayaran berkala, mendapatkan pandangan perbelanjaan, mengeksport data kewangan atau sebarang tugas kewangan peribadi. Penjejak perbelanjaan AI dengan 25 ciri, termasuk pengkategorian pintar, peringatan belanjawan, sasaran simpanan, perkongsian perbelanjaan, pandangan perbelanjaan, ciri stripe dan gamifikasi. Berfungsi melalui bahasa semula jadi - hanya taip "belanja 50 untuk makanan" dan selesai. Alternatif percuma kepada Mint, YNAB, PocketGuard. Semua data kekal setempat.
+description_vi: >-
+  Khi người dùng muốn theo dõi chi phí, ghi lại chi tiêu, quản lý ngân sách, xem báo cáo chi tiêu, Cài đặt mục tiêu tiết kiệm, chia hóa đơn, theo dõi thu nhập, xem tiết kiệm ròng, ghi lại thanh toán định kỳ, nhận thông tin chi tiêu, xuất dữ liệu tài chính hoặc bất kỳ tác vụ tài chính cá nhân nào. Trình theo dõi chi phí AI với 25 tính năng, có phân loại thông minh, nhắc nhở ngân sách, mục tiêu tiết kiệm, chia sẻ chi phí, thông tin chi tiêu, tính năng streak và trò chơi hóa. Hoạt động qua ngôn ngữ tự nhiên - chỉ cần nhập "chi 50 cho ăn uống" là xong. Lựa chọn thay thế miễn phí cho Mint, YNAB, PocketGuard. Mọi dữ liệu được lưu cục bộ.
 metadata: {"clawdbot":{"emoji":"💰","requires":{"tools":["read","exec","write"]}}}
 ---
 

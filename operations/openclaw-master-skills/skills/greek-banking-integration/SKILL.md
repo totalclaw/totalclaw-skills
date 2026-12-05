@@ -1,6 +1,10 @@
 ---
 name: greek-banking-integration
 description: Parses bank statements from all major Greek banks (Alpha, NBG, Eurobank, Piraeus). File-based CSV/Excel import with transaction reconciliation.
+description_zh: "解析所有主要希腊银行（Alpha、NBG、Eurobank、Piraeus）的银行对账单。基于文件的 CSV/Excel 导入，并进行交易对账。"
+description_ar: "تحلل كشوف الحسابات المصرفية من جميع البنوك اليونانية الكبرى (Alpha، NBG، Eurobank، Piraeus). استيراد CSV/Excel من الملفات مع مطابقة المعاملات."
+description_ms: "Menghurai penyata bank daripada semua bank utama Greece (Alpha, NBG, Eurobank, Piraeus). Import CSV/Excel berasaskan fail dengan penyesuaian transaksi."
+description_vi: "Phân tích sao kê ngân hàng từ mọi ngân hàng lớn của Hy Lạp (Alpha, NBG, Eurobank, Piraeus). Nhập CSV/Excel từ tệp với đối soát giao dịch."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

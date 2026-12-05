@@ -3,6 +3,10 @@ name: imessage-voice-reply
 version: 1.0.1
 description: |
   使用本地 Kokoro-ONNX TTS 在 iMessage 中发送语音消息回复。生成与波形内联播放的原生 iMessage 语音气泡 (CAF/Opus)，而不是文件附件。当在 iMessage 中接收语音消息并想要通过语音回复、启用语音间 iMessage 对话或发送音频响应时使用。零成本——所有 TTS 在本地运行。需要在 OpenClaw 中配置 BlueBubbles 通道。
+description_en: "Send voice message replies in iMessage using local Kokoro-ONNX TTS. Generates native iMessage voice bubbles (CAF/Opus) that play inline with the waveform, rather than file attachments. Use when receiving voice messages in iMessage and wanting to reply by voice, enabling voice-to-voice iMessage conversations, or sending audio responses. Zero cost — all TTS runs locally. Requires the BlueBubbles channel configured in OpenClaw."
+description_ar: "أرسل ردودًا صوتية في iMessage باستخدام Kokoro-ONNX TTS المحلي. أنشئ فقاعات صوتية أصلية في iMessage (CAF/Opus) تُشغّل مضمّنة مع الموجة الصوتية بدلًا من مرفقات الملفات. استخدمه عند تلقي رسالة صوتية في iMessage والرغبة في الرد بالصوت أو تمكين محادثات iMessage الصوتية أو إرسال ردود صوتية. بتكلفة صفرية — كل TTS يعمل محليًا. يتطلب قناة BlueBubbles مهيأة في OpenClaw."
+description_ms: "Gunakan Kokoro-ONNX TTS tempatan untuk menghantar balasan mesej suara dalam iMessage. Menjana gelembung suara iMessage asli (CAF/Opus) yang dimainkan sebaris dengan bentuk gelombang, bukan lampiran fail. Digunakan apabila menerima mesej suara dalam iMessage dan ingin membalas melalui suara, mendayakan Sembang iMessage antara suara atau menghantar respons audio. Kos sifar—semua TTS berjalan secara tempatan. Memerlukan saluran BlueBubbles dikonfigurasikan dalam OpenClaw."
+description_vi: "Sử dụng Kokoro-ONNX TTS cục bộ để gửi trả lời bằng tin nhắn thoại trong iMessage. Tạo bong bóng thoại iMessage gốc (CAF/Opus) phát nội tuyến với dạng sóng, thay vì tệp đính kèm. Dùng khi nhận tin nhắn thoại trong iMessage và muốn trả lời bằng giọng nói, bật Trò chuyện iMessage giữa các tin nhắn thoại hoặc gửi phản hồi âm thanh. Không tốn phí — mọi TTS chạy cục bộ. Cần cấu hình kênh BlueBubbles trong OpenClaw."
 
 ---
 

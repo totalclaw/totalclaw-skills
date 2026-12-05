@@ -1,6 +1,10 @@
 ---
 name: apify-competitor-intelligence
 description: 分析 Google 地图、Booking.com、Facebook、Instagram、YouTube 和 TikTok 上的竞争对手策略、内容、定价、广告和市场定位。
+description_en: "Analyze competitor strategies, content, pricing, advertising and market positioning on Google Maps, Booking.com, Facebook, Instagram, YouTube and TikTok."
+description_ar: "قم بتحليل استراتيجيات المنافسين والمحتوى والتسعير والإعلانات وتحديد المواقع في السوق على خرائط Google وBooking.com وFacebook وInstagram وYouTube وTikTok."
+description_ms: "Analisis strategi pesaing, kandungan, harga, pengiklanan dan kedudukan pasaran di Google Maps, Booking.com, Facebook, Instagram, YouTube dan TikTok."
+description_vi: "Phân tích chiến lược đối thủ, nội dung, giá, quảng cáo và định vị thị trường trên Google Maps, Booking.com, Facebook, Instagram, YouTube và TikTok."
 version: 1.0.1
 source: https://github.com/apify/agent-skills
 homepage: https://apify.com

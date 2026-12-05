@@ -1,6 +1,11 @@
 ---
 name: openra-rl
 description: 玩《命令与征服红色警戒》RTS — 使用 48 个 MCP 工具建造基地、训练军队并击败 AI 对手。
+description_en: "Play Command & Conquer Red Alert RTS — Build a base, train your army, and defeat AI opponents using 48 MCP tools."
+description_ar: "العب Command & Conquer Red Alert RTS - قم ببناء قاعدة ودرب جيشك وهزيمة خصوم الذكاء الاصطناعي باستخدام 48 أداة MCP."
+description_ms: >-
+  Main "Command & Conquer Red Alert" RTS — gunakan 48 alat MCP untuk membina pangkalan, melatih tentera dan menewaskan lawan AI.
+description_vi: "Chơi Command & Conquer Red Alert RTS — dùng 48 công cụ MCP để xây căn cứ, huấn luyện quân đội và đánh bại đối thủ AI."
 version: 1.1.0
 metadata:
   openclaw:

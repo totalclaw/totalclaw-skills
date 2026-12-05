@@ -1,6 +1,10 @@
 ---
 name: bitwarden
 description: 设置并使用 Bitwarden CLI (bw)。在安装 CLI、身份验证（登录/解锁）或从保管库读取机密时使用。支持电子邮件/密码、API 密钥和 SSO 身份验证方法。
+description_en: "Settings and use Bitwarden CLI (bw). Used when installing CLI, authentication (login/unlock), or reading secrets from the vault. Supports email/password, API keys, and SSO authentication methods."
+description_ar: "الإعدادات واستخدم Bitwarden CLI (وزن الجسم). يُستخدم عند تثبيت CLI، أو المصادقة (تسجيل الدخول/فتح القفل)، أو قراءة الأسرار من المخزن. يدعم البريد الإلكتروني/كلمة المرور، ومفاتيح API، وطرق مصادقة SSO."
+description_ms: "Tetapan dan gunakan Bitwarden CLI (bw). Gunakan semasa memasang CLI, pengesahan (log masuk/buka kunci) atau membaca rahsia daripada peti besi. Menyokong e-mel/kata laluan, kunci API dan kaedah pengesahan SSO."
+description_vi: "Cài đặt và dùng Bitwarden CLI (bw). Dùng khi cài CLI, xác thực (đăng nhập/mở khóa) hoặc đọc bí mật từ kho. Hỗ trợ phương thức xác thực email/mật khẩu, khóa API và SSO."
 homepage: https://bitwarden.com/help/cli/
 metadata: {"clawdbot":{"emoji":"🔒","requires":{"bins":["bw"]},"install":[{"id":"npm","kind":"npm","package":"@bitwarden/cli","bins":["bw"],"label":"Install Bitwarden CLI (npm)"},{"id":"brew","kind":"brew","formula":"bitwarden-cli","bins":["bw"],"label":"Install Bitwarden CLI (brew)"},{"id":"choco","kind":"choco","package":"bitwarden-cli","bins":["bw"],"label":"Install Bitwarden CLI (choco)"}]}}
 ---

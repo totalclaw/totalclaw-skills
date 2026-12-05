@@ -1,6 +1,10 @@
 ---
 name: yandex-tracker-cli
 description: Yandex Tracker 的 CLI（bash + curl）。队列、问题、评论、工作日志、附件、YQL。
+description_en: "CLI for Yandex Tracker (bash + curl). Queues, questions, comments, work logs, attachments, YQL."
+description_ar: "CLI لـ Yandex Tracker (bash + curl). قوائم الانتظار، الأسئلة، التعليقات، سجلات العمل، المرفقات، YQL."
+description_ms: "CLI Yandex Tracker (bash + curl). Baris gilir, isu, komen, log kerja, lampiran, YQL."
+description_vi: "CLI của Yandex Tracker (bash + curl). Hàng đợi, vấn đề, bình luận, nhật ký công việc, tệp đính kèm, YQL."
 homepage: https://github.com/bkamuz/yandex-tracker-cli
 metadata:
   clawdbot:

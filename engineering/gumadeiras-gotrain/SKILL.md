@@ -1,6 +1,10 @@
 ---
 name: gotrain
 description: MTA 系统火车出发（纽约地铁、LIRR、Metro-North）。当用户想要了解 MTA 交通的列车时间、时刻表或服务提醒时使用。覆盖整个纽约地区的 MTA 地铁、LIRR 和 Metro-North。
+description_en: "MTA system train departures (New York Subway, LIRR, Metro-North). Used when users want to know train times, schedules, or service alerts for MTA Transit. MTA subway, LIRR and Metro-North covering the entire New York area."
+description_ar: "مغادرة قطار نظام MTA (مترو أنفاق نيويورك، LIRR، مترو الشمال). يُستخدم عندما يريد المستخدمون معرفة مواعيد القطارات أو الجداول الزمنية أو تنبيهات الخدمة لـ MTA Transit. مترو أنفاق MTA وLIRR وMetro-North يغطيان منطقة نيويورك بأكملها."
+description_ms: "Waktu berlepas kereta api sistem MTA (New York Subway, LIRR, Metro-North). Digunakan apabila pengguna ingin mengetahui waktu kereta api, jadual atau makluman perkhidmatan pengangkutan MTA. Meliputi MTA Subway, LIRR dan Metro-North di seluruh kawasan New York."
+description_vi: "Giờ tàu khởi hành của hệ thống MTA (tàu điện ngầm New York, LIRR, Metro-North). Dùng khi người dùng muốn biết giờ tàu, lịch trình hoặc thông báo dịch vụ của giao thông MTA. Bao gồm tàu điện ngầm MTA, LIRR và Metro-North trên toàn khu vực New York."
 metadata: {"clawdbot":{"requires":{"bins":["gotrain"]},"install":[{"id":"node","kind":"node","package":"gotrain-cli","bins":["gotrain"],"label":"Install gotrain CLI (npm)"}]}}
 ---
 

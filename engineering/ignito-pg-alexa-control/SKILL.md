@@ -1,6 +1,10 @@
 ---
 name: alexa-remote
 description: 通过 CLI 控制 Alexa 设备 - 设置闹钟、播放音乐、闪光简报、智能家居命令。当被要求设置闹钟、在 Echo 上播放某些内容、控制智能家居设备或向 Alexa 发送语音命令时使用。
+description_en: "Control Alexa devices via CLI - Settings Alarm clock, play music, flash briefings, smart home commands. Use when asked to Settings the alarm, play something on your Echo, control smart home devices, or send a voice command to Alexa."
+description_ar: "التحكم في أجهزة Alexa عبر CLI - الإعدادات المنبه وتشغيل الموسيقى وإحاطات الفلاش وأوامر المنزل الذكي. استخدمه عند مطالبتك بـ الإعدادات المنبه، أو تشغيل شيء ما على جهاز Echo، أو التحكم في الأجهزة المنزلية الذكية، أو إرسال أمر صوتي إلى Alexa."
+description_ms: "Kawal peranti Alexa melalui CLI - Tetapan penggera, mainkan muzik, taklimat kilat, arahan rumah pintar. Gunakan apabila diminta untuk Tetapan penggera, memainkan sesuatu pada Echo, mengawal peranti rumah pintar atau menghantar arahan suara kepada Alexa."
+description_vi: "Điều khiển thiết bị Alexa thông qua CLI - Cài đặt báo thức, phát nhạc, flash briefing, lệnh nhà thông minh. Sử dụng khi được yêu cầu Cài đặt báo thức, phát nội dung trên Echo, điều khiển thiết bị nhà thông minh hoặc gửi lệnh thoại đến Alexa."
 
 ---
 

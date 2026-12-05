@@ -2,6 +2,10 @@
 name: mcp-client
 version: 1.0.0
 description: 模型上下文协议 (MCP) 客户端 - 连接到工具、数据源和服务
+description_en: "Model Context Protocol (MCP) Client - Connect to tools, data sources, and services"
+description_ar: "عميل بروتوكول السياق النموذجي (MCP) - الاتصال بالأدوات ومصادر البيانات والخدمات"
+description_ms: "Klien Protokol Konteks Model (MCP) - sambung ke alat, sumber data dan perkhidmatan"
+description_vi: "Máy khách Giao thức Ngữ cảnh Mô hình (MCP) - Kết nối tới công cụ, nguồn dữ liệu và dịch vụ"
 metadata: {"openclaw": {"emoji": "🔌", "category": "integration", "requires": {"bins": ["python"], "pip": ["requests"]}, "homepage": "https://modelcontextprotocol.io"}}
 ---
 

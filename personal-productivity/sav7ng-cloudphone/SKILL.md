@@ -1,6 +1,10 @@
 ---
 name: cloudphone
 description: 使用 mcporter 调用 cpc-mcp-server AutoJS Agent 工具进行云端 Android 任务执行和结果检索。
+description_en: "Use mcporter to call the cpc-mcp-server AutoJS Agent tool for cloud Android task execution and result retrieval."
+description_ar: "استخدم mcporter لاستدعاء أداة AutoJS Agent cpc-mcp-server لتنفيذ مهام Android السحابية واسترجاع النتائج."
+description_ms: "Gunakan mcporter untuk memanggil alat cpc-mcp-server AutoJS Agent untuk pelaksanaan tugas Android awan dan pengambilan keputusan."
+description_vi: "Sử dụng mcporter để gọi công cụ AutoJS Agent của cpc-mcp-server nhằm thực thi tác vụ Android trên đám mây và truy xuất kết quả."
 metadata:
   {
     "openclaw":

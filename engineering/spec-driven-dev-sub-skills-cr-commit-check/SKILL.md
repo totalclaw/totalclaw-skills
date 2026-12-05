@@ -1,6 +1,10 @@
 ---
 name: cr-commit-check
 description: 【Code Review 子 Agent · 门控一】校验本迭代所有 commit 是否符合 Conventional Commits 规范及项目可追溯性格式。输入 git log 片段和项目元数据，输出结构化校验报告并以 STATUS=OK|FAIL 结尾。由 spec-driven-dev 的 code_review 阶段自动调用，不建议单独触发。
+description_en: "[Code Review Sub-Agent · Gate 1] Verify whether all commits in this iteration comply with Conventional Commits specifications and project traceability format. Input git log fragments and project metadata, output a structured verification report and end with STATUS=OK|FAIL. It is automatically called by the code_review phase of spec-driven-dev and is not recommended to be triggered separately."
+description_ar: "[الوكيل الفرعي لمراجعة الكود · البوابة 1] تحقق مما إذا كانت جميع الالتزامات في هذا التكرار تتوافق مع مواصفات الالتزامات التقليدية وتنسيق تتبع المشروع. أدخل أجزاء سجل git وبيانات تعريف المشروع، وأخرج تقرير تحقق منظم وانتهى بـ STATUS=OK|FAIL. يتم استدعاؤه تلقائيًا بواسطة مرحلة code_review الخاصة بـ spec-driven-dev ولا يوصى بتشغيله بشكل منفصل."
+description_ms: "[Sub-Agen Code Review · Gerbang Satu] Sahkan sama ada semua commit dalam iterasi ini mematuhi spesifikasi Conventional Commits dan format kebolehkesanan projek. Masukkan coretan git log dan metadata projek, keluarkan laporan pengesahan berstruktur dan akhiri dengan STATUS=OK|FAIL. Dipanggil secara automatik oleh fasa code_review spec-driven-dev, tidak disyorkan untuk dicetuskan secara berasingan."
+description_vi: "[Code Review Sub-Agent · Gate 1] Xác minh xem tất cả các commit trong vòng lặp này có tuân thủ đặc tả Conventional Commits và định dạng truy xuất nguồn gốc của dự án hay không. Nhập các đoạn git log và siêu dữ liệu dự án, xuất báo cáo xác minh có cấu trúc và kết thúc bằng STATUS=OK|FAIL. Nó được gọi tự động bởi giai đoạn code_review của spec-driven-dev và không khuyến nghị kích hoạt riêng lẻ."
 user-invocable: false
 metadata: {"openclaw": {"emoji": "📝", "requires": {"bins": ["git"]}, "calledBy": ["spec-driven-dev"]}}
 ---

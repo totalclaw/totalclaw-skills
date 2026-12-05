@@ -1,6 +1,10 @@
 ---
 name: zapier-mcp
 description: 通过 Zapier MCP 连接 8,000 多个应用程序。包括 Clawdbot 网关仪表板的完整 UI 集成。在设置 Zapier 集成、连接应用程序或通过 mcporter 使用 Zapier 工具时使用。
+description_en: "Connect to 8,000+ apps with Zapier MCP. Includes full UI integration for Clawdbot gateway dashboard. Used when Settings Zapier integration, connecting apps, or using Zapier tools through mcporter."
+description_ar: "اتصل بأكثر من 8000 تطبيق باستخدام Zapier MCP. يتضمن تكاملًا كاملاً لواجهة المستخدم للوحة تحكم بوابة Clawdbot. يُستخدم عند الإعدادات تكامل Zapier أو توصيل التطبيقات أو استخدام أدوات Zapier من خلال mcporter."
+description_ms: "Sambung lebih 8,000 aplikasi melalui Zapier MCP. Termasuk integrasi UI penuh papan pemuka gerbang Clawdbot. Gunakan semasa Tetapan integrasi Zapier, menyambung aplikasi atau menggunakan alat Zapier melalui mcporter."
+description_vi: "Kết nối hơn 8.000 ứng dụng qua Zapier MCP. Bao gồm tích hợp UI đầy đủ của bảng điều khiển cổng Clawdbot. Sử dụng khi Cài đặt tích hợp Zapier, kết nối ứng dụng hoặc dùng công cụ Zapier qua mcporter."
 metadata: {"clawdbot":{"emoji":"⚡","requires":{"bins":["mcporter"],"clawdbot":">=2026.1.0"},"category":"integrations"}}
 ---
 

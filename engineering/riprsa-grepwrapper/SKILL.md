@@ -1,6 +1,10 @@
 ---
 name: grepwrapper
 description: 通过 grepwrapper CLI 使用 grep.app 在公共 GitHub 存储库中搜索精确的代码匹配。
+description_en: "Search the public GitHub repository for exact code matches using grep.app via grepwrapper CLI."
+description_ar: "ابحث في مستودع GitHub العام عن التطابقات الدقيقة للتعليمات البرمجية باستخدام grep.app عبر grepwrapper CLI."
+description_ms: "Cari padanan kod tepat dalam repositori awam GitHub menggunakan grep.app melalui grepwrapper CLI."
+description_vi: "Tìm kiếm khớp mã chính xác trong các kho GitHub công khai bằng grep.app qua grepwrapper CLI."
 metadata: {"openclaw":{"emoji":"🔎","requires":{"bins":["grepwrapper"],"env":[]},"install":[{"id":"npm","kind":"node","package":"git+https://github.com/riprsa/grepwrapper.git","bins":["grepwrapper"],"label":"Install grepwrapper CLI"}]}}
 ---
 

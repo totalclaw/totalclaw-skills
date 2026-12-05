@@ -1,6 +1,10 @@
 ---
 name: dashlane
 description: 从 Dashlane 保险库访问密码、安全笔记、机密和 OTP 代码。
+description_en: "Access passwords, secure notes, secrets, and OTP codes from your Dashlane vault."
+description_ar: "قم بالوصول إلى كلمات المرور والملاحظات الآمنة والأسرار ورموز OTP من قبو Dashlane الخاص بك."
+description_ms: "Akses kata laluan, nota selamat, rahsia dan kod OTP daripada peti besi Dashlane."
+description_vi: "Truy cập mật khẩu, ghi chú bảo mật, thông tin bí mật và mã OTP từ kho Dashlane."
 homepage: https://cli.dashlane.com
 metadata: {"clawdbot":{"emoji":"🔐","requires":{"bins":["dcli"]}}}
 ---

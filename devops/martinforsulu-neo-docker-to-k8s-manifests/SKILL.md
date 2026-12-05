@@ -1,6 +1,10 @@
 ---
 name: docker-to-k8s-manifests
 description: 通过 Dockerfile 和 docker-compose 配置自动生成优化的 Kubernetes 部署清单，并进行适当的资源限制和运行状况检查。
+description_en: "Automatically generate optimized Kubernetes deployment manifests with appropriate resource limits and health checks via Dockerfile and docker-compose configuration."
+description_ar: "يمكنك إنشاء بيانات نشر Kubernetes محسنة تلقائيًا مع حدود الموارد المناسبة وعمليات التحقق من السلامة عبر Dockerfile وتكوين docker-compose."
+description_ms: "Jana manifes penggunaan Kubernetes yang dioptimumkan secara automatik melalui konfigurasi Dockerfile dan docker-compose, dengan had sumber dan pemeriksaan kesihatan yang sesuai."
+description_vi: "Tự động tạo manifest triển khai Kubernetes tối ưu từ cấu hình Dockerfile và docker-compose, với giới hạn tài nguyên và kiểm tra tình trạng phù hợp."
 version: 1.0.0
 triggers:
   - "Convert my Dockerfile to Kubernetes manifests"

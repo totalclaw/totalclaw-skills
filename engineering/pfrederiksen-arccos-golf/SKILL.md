@@ -2,6 +2,10 @@
 name: arccos-golf
 license: MIT
 description: 分析 Arccos Golf 表现数据，包括球杆距离、击球数指标、得分模式和逐轮表现。当用户询问高尔夫统计数据、球杆推荐、表现趋势或希望通过 Arccos Golf 传感器进行详细分析时使用。
+description_en: "Analyze Arccos Golf performance data including club distance, stroke count metrics, scoring patterns and round-by-round performance. Used when users ask for golf statistics, club recommendations, performance trends or want detailed analysis from the Arccos Golf sensor."
+description_ar: "قم بتحليل بيانات أداء Arccos Golf بما في ذلك مسافة المضرب ومقاييس عدد الضربات وأنماط التسجيل والأداء جولة تلو الأخرى. يُستخدم عندما يطلب المستخدمون إحصائيات لعبة الجولف أو توصيات النادي أو اتجاهات الأداء أو يريدون تحليلاً تفصيليًا من مستشعر Arccos Golf."
+description_ms: "Analisis data prestasi Arccos Golf, termasuk jarak kayu, metrik pukulan, corak skor dan prestasi setiap pusingan. Digunakan apabila pengguna bertanya tentang statistik golf, cadangan kayu, trend prestasi atau analisis terperinci melalui sensor Arccos Golf."
+description_vi: "Phân tích dữ liệu hiệu suất Arccos Golf, gồm khoảng cách gậy, chỉ số số cú đánh, mô hình điểm và hiệu suất từng vòng. Dùng khi người dùng hỏi về thống kê golf, gợi ý gậy, xu hướng hiệu suất hoặc muốn phân tích chi tiết qua cảm biến Arccos Golf."
 
 ---
 

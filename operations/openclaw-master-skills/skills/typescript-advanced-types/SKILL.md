@@ -1,6 +1,10 @@
 ---
 name: typescript-advanced-types
 description: Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for building type-safe applications. Use when implementing complex type logic, creating reusable type utilities, or ensuring compile-time type safety in TypeScript projects.
+description_zh: "精通 TypeScript 高级类型系统，包括泛型、条件类型、映射类型、模板字面量和工具类型，用于构建类型安全的应用。适用于实现复杂类型逻辑、创建可复用类型工具或确保 TypeScript 项目编译期类型安全。"
+description_ar: "إتقان نظام الأنواع المتقدم في TypeScript بما يشمل الأنواع العامة والشرطية والمخططة وقوالب النصوص الحرفية والأنواع المساعدة لبناء تطبيقات آمنة الأنواع. يُستخدم عند تنفيذ منطق أنواع معقد أو إنشاء أدوات أنواع قابلة لإعادة الاستخدام أو ضمان أمان الأنواع وقت الترجمة في مشاريع TypeScript."
+description_ms: "Kuasai sistem jenis lanjutan TypeScript termasuk generik, jenis bersyarat, jenis terpeta, literal templat, dan jenis utiliti untuk membina aplikasi selamat jenis. Gunakan apabila melaksanakan logik jenis kompleks, mencipta utiliti jenis boleh guna semula, atau memastikan keselamatan jenis masa kompilasi dalam projek TypeScript."
+description_vi: "Thành thạo hệ thống kiểu nâng cao của TypeScript gồm generics, conditional types, mapped types, template literals và utility types để xây dựng ứng dụng an toàn kiểu. Dùng khi triển khai logic kiểu phức tạp, tạo tiện ích kiểu tái sử dụng hoặc đảm bảo an toàn kiểu lúc biên dịch trong dự án TypeScript."
 ---
 
 # TypeScript Advanced Types

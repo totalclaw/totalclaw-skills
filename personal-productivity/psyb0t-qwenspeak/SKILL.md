@@ -1,6 +1,10 @@
 ---
 name: qwenspeak
 description: 通过 SSH 上的 Qwen3-TTS 生成文本到语音。预设声音、声音克隆、声音设计。当用户想要生成语音音频、克隆语音或使用 TTS 时使用。
+description_en: "Generate text-to-speech via Qwen3-TTS over SSH. Preset sounds, sound clones, sound design. Used when the user wants to generate speech audio, clone speech, or use TTS."
+description_ar: "قم بإنشاء تحويل النص إلى كلام عبر Qwen3-TTS عبر SSH. الأصوات المحددة مسبقًا واستنساخ الصوت وتصميم الصوت. يُستخدم عندما يريد المستخدم إنشاء صوت الكلام أو استنساخ الكلام أو استخدام تحويل النص إلى كلام (TTS)."
+description_ms: "Jana teks ke pertuturan melalui Qwen3-TTS melalui SSH. Suara pratetap, pengklonan suara, reka bentuk suara. Gunakan apabila pengguna ingin menjana audio pertuturan, mengklon suara atau menggunakan TTS."
+description_vi: "Tạo chuyển văn bản thành giọng nói qua Qwen3-TTS trên SSH. Giọng đặt trước, nhân bản giọng nói, thiết kế giọng nói. Dùng khi người dùng muốn tạo âm thanh giọng nói, nhân bản giọng nói hoặc dùng TTS."
 compatibility: Requires ssh and a running qwenspeak instance. QWENSPEAK_HOST and QWENSPEAK_PORT env vars must be set.
 metadata:
   author: psyb0t

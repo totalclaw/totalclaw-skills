@@ -1,6 +1,10 @@
 ---
 name: outlook
 description: Read, search, and manage Outlook emails and calendar via Microsoft Graph API. Use when the user asks about emails, inbox, Outlook, Microsoft mail, calendar events, or scheduling.
+description_zh: "通过 Microsoft Graph API 读取、搜索和管理 Outlook 邮件与日历。适用于用户询问邮件、收件箱、Outlook、Microsoft 邮件、日历事件或日程安排时。"
+description_ar: "قراءة رسائل Outlook والبريد الإلكتروني والتقويم والبحث فيها وإدارتها عبر Microsoft Graph API. يُستخدم عندما يسأل المستخدم عن رسائل البريد أو صندوق الوارد أو Outlook أو بريد Microsoft أو أحداث التقويم أو الجدولة."
+description_ms: "Baca, cari dan urus e-mel serta kalendar Outlook melalui Microsoft Graph API. Gunakan apabila pengguna bertanya tentang e-mel, peti masuk, Outlook, mel Microsoft, acara kalendar atau penjadualan."
+description_vi: "Đọc, tìm kiếm và quản lý email Outlook và lịch qua Microsoft Graph API. Dùng khi người dùng hỏi về email, hộp thư đến, Outlook, thư Microsoft, sự kiện lịch hoặc lên lịch."
 version: 1.3.0
 author: jotamed
 ---

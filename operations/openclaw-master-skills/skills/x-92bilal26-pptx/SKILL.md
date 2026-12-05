@@ -1,6 +1,10 @@
 ---
 name: pptx
 description: "Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks"
+description_zh: "演示文稿的创建、编辑和分析。当 Claude 需要处理演示文稿（.pptx 文件）以进行以下操作时使用：(1) 创建新演示文稿，(2) 修改或编辑内容，(3) 处理布局，(4) 添加评论或演讲者备注，或任何其他演示文稿任务"
+description_ar: "إنشاء العروض التقديمية وتحريرها وتحليلها. عندما يحتاج Claude إلى العمل مع العروض التقديمية (ملفات .pptx) من أجل: (1) إنشاء عروض تقديمية جديدة، (2) تعديل المحتوى أو تحريره، (3) العمل مع التخطيطات، (4) إضافة تعليقات أو ملاحظات المتحدث، أو أي مهام أخرى متعلقة بالعروض التقديمية"
+description_ms: "Penciptaan, penyuntingan dan analisis pembentangan. Apabila Claude perlu bekerja dengan pembentangan (fail .pptx) untuk: (1) Mencipta pembentangan baharu, (2) Mengubah suai atau menyunting kandungan, (3) Bekerja dengan susun atur, (4) Menambah komen atau nota penceramah, atau sebarang tugasan pembentangan lain"
+description_vi: "Tạo, chỉnh sửa và phân tích bài thuyết trình. Khi Claude cần làm việc với bài thuyết trình (tệp .pptx) để: (1) Tạo bài thuyết trình mới, (2) Sửa đổi hoặc chỉnh sửa nội dung, (3) Làm việc với bố cục, (4) Thêm bình luận hoặc ghi chú diễn giả, hoặc bất kỳ tác vụ thuyết trình nào khác"
 license: Proprietary. LICENSE.txt has complete terms
 ---
 

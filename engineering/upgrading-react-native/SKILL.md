@@ -2,6 +2,10 @@
 name: upgrading-react-native
 description: |
   通过应用 rn-diff-purge 模板差异、更新 package.json 依赖项、迁移本机 iOS 和 Android 配置、解决 CocoaPods 和 Gradle 更改以及处理重大 API 更新，将 React Native 应用程序升级到新版本。在升级 React Native、提升 RN 版本、从 RN 0.x 更新到 0.y 或在 React Native 升级的同时迁移 Expo SDK 时使用。
+description_en: "Upgrade React Native apps to new versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and Android config, resolving CocoaPods and Gradle changes, and handling breaking API updates. Use when upgrading React Native, bumping the RN version, updating from RN 0.x to 0.y, or migrating Expo SDK alongside a React Native upgrade."
+description_ar: "يرقّي تطبيقات React Native إلى إصدارات جديدة عبر تطبيق فروق قوالب rn-diff-purge وتحديث تبعيات package.json وترحيل إعدادات iOS وAndroid الأصلية وحل تغييرات CocoaPods وGradle ومعالجة تحديثات API الرئيسية. استخدمه عند ترقية React Native أو رفع إصدار RN أو التحديث من RN 0.x إلى 0.y أو ترحيل Expo SDK أثناء ترقية React Native."
+description_ms: "Naik taraf aplikasi React Native ke versi baharu dengan menggunakan perbezaan templat rn-diff-purge, mengemas kini kebergantungan package.json, memigrasi konfigurasi iOS dan Android asli, menyelesaikan perubahan CocoaPods dan Gradle serta mengendalikan kemas kini API yang besar. Gunakan semasa menaik taraf React Native, meningkatkan versi RN, mengemas kini daripada RN 0.x ke 0.y atau memigrasi Expo SDK serentak dengan naik taraf React Native."
+description_vi: "Nâng cấp ứng dụng React Native lên phiên bản mới bằng cách áp dụng khác biệt mẫu rn-diff-purge, cập nhật phụ thuộc package.json, di chuyển cấu hình iOS và Android gốc, giải quyết thay đổi CocoaPods và Gradle, và xử lý cập nhật API lớn. Sử dụng khi nâng cấp React Native, tăng phiên bản RN, cập nhật từ RN 0.x lên 0.y hoặc di chuyển Expo SDK cùng lúc với nâng cấp React Native."
 license: MIT
 metadata:
   author: Callstack

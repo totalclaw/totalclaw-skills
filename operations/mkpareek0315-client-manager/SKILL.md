@@ -1,6 +1,10 @@
 ---
 name: client-manager
 description: 跟踪自由职业者的客户、项目、发票、付款、收入、销售线索和时间。本地客户关系管理。
+description_en: "Track freelance clients, projects, invoices, payments, revenue, leads and time. Local customer relationship management."
+description_ar: "تتبع العملاء المستقلين والمشاريع والفواتير والمدفوعات والإيرادات والعملاء المتوقعين والوقت. إدارة علاقات العملاء المحليين."
+description_ms: "Jejak pelanggan, projek, invois, pembayaran, pendapatan, petunjuk jualan dan masa pemberi kerja bebas. Pengurusan hubungan pelanggan setempat."
+description_vi: "Theo dõi khách hàng, dự án, hóa đơn, thanh toán, doanh thu, khách hàng tiềm năng và thời gian của người làm nghề tự do. Quản lý quan hệ khách hàng cục bộ."
 version: "2.2.0"
 metadata: {"openclaw":{"emoji":"briefcase","requires":{"tools":["read","write","exec"]}}}
 ---

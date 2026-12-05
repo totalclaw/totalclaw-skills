@@ -2,6 +2,14 @@
 name: marketing-psychology
 description: |
   当用户想要将心理学原理、心理模型或行为科学应用于营销时。当用户提到“心​​理学”、“心理模型”、“认知偏见”、“说服”、“行为科学”、“人们为什么购买”、“决策”、“消费者行为”、“锚定”、“社会证明”、“稀缺性”、“损失厌恶”、“框架”或“推动”时也可以使用。每当有人想要了解或利用人们在营销环境中如何思考和做出决策时，就可以使用此功能。
+description_en: >-
+  Use when the user wants to apply psychology principles, mental models, or behavioral science to marketing. Also use when the user mentions "psychology", "mental models", "cognitive biases", "persuasion", "behavioral science", "why people buy", "decision making", "consumer behavior", "anchoring", "social proof", "scarcity", "loss aversion", "framing", or "nudges". Use this whenever someone wants to understand or leverage how people think and make decisions in marketing contexts.
+description_ar: >-
+  عندما يريد المستخدم تطبيق مبادئ علم النفس أو النماذج الذهنية أو علوم السلوك على التسويق. تُستخدم أيضًا عندما يذكر المستخدم "علم النفس" أو "النماذج الذهنية" أو "التحيزات المعرفية" أو "الإقناع" أو "علوم السلوك" أو "لماذا يشتري الناس" أو "القرار" أو "سلوك المستهلك" أو "الارتساء" أو "الدليل الاجتماعي" أو "الندرة" أو "النفور من الخسارة" أو "التأطير" أو "الدفع". تُستخدم كلما أراد أحدهم فهم أو استغلال كيفية تفكير الناس واتخاذهم القرارات في سياق التسويق.
+description_ms: >-
+  Apabila pengguna ingin menggunakan prinsip psikologi, model mental atau sains tingkah laku dalam pemasaran. Juga boleh digunakan apabila pengguna menyebut "psikologi", "model mental", "bias kognitif", "pemujukan", "sains tingkah laku", "mengapa orang membeli", "keputusan", "tingkah laku pengguna", "penambatan", "bukti sosial", "kekurangan", "keengganan kerugian", "pembingkaian" atau "nudge". Boleh digunakan setiap kali seseorang ingin memahami atau memanfaatkan cara orang berfikir dan membuat keputusan dalam konteks pemasaran.
+description_vi: >-
+  Khi người dùng muốn áp dụng nguyên lý tâm lý học, mô hình tâm lý hoặc khoa học hành vi vào tiếp thị. Cũng dùng khi người dùng đề cập "tâm lý học", "mô hình tâm lý", "thiên kiến nhận thức", "thuyết phục", "khoa học hành vi", "tại sao người ta mua", "ra quyết định", "hành vi người tiêu dùng", "neo", "bằng chứng xã hội", "khan hiếm", "ác cảm mất mát", "đóng khung" hoặc "thúc đẩy". Dùng bất cứ khi nào ai đó muốn hiểu hoặc tận dụng cách con người suy nghĩ và ra quyết định trong bối cảnh tiếp thị.
 metadata:
   version: 1.1.0
 ---

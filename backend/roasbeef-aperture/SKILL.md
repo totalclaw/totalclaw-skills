@@ -1,6 +1,10 @@
 ---
 name: aperture
 description: 安装并运行 Aperture（来自 Lightning Labs 的 L402 Lightning 反向代理）。在创建 L402 付费墙、配置付费 API 端点、为其他代理托管付费内容或测试 L402 身份验证流程时使用。
+description_en: "Install and run Aperture (L402 Lightning reverse proxy from Lightning Labs). Use when creating an L402 paywall, configuring the paid API endpoint, hosting paid content for other proxies, or testing the L402 authentication flow."
+description_ar: "تثبيت وتشغيل Aperture (الوكيل العكسي L402 Lightning من Lightning Labs). يُستخدم عند إنشاء نظام حظر الاشتراك غير المدفوع L402، أو تكوين نقطة النهاية المدفوعة API، أو استضافة محتوى مدفوع لوكلاء آخرين، أو اختبار تدفق مصادقة L402."
+description_ms: "Pasang dan jalankan Aperture (proksi songsang L402 Lightning daripada Lightning Labs). Gunakan semasa mencipta dinding berbayar L402, mengkonfigurasi titik akhir berbayar API, menghos kandungan berbayar untuk proksi lain atau menguji aliran pengesahan L402."
+description_vi: "Cài đặt và chạy Aperture (proxy ngược L402 Lightning từ Lightning Labs). Sử dụng khi tạo tường trả phí L402, cấu hình điểm cuối API trả phí, lưu trữ nội dung trả phí cho các proxy khác hoặc kiểm thử luồng xác thực L402."
 
 ---
 

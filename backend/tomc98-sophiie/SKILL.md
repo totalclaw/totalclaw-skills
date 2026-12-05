@@ -1,6 +1,10 @@
 ---
 name: sophiie
 description: 通过 Sophiie REST API 管理您的 Sophiie 销售渠道 - 潜在客户、查询、预约、常见问题解答、政策、短信和电话。
+description_en: "Manage your Sophie sales pipeline - leads, inquiries, appointments, FAQs, policies, SMS and phone calls with Sophiie REST API."
+description_ar: "قم بإدارة مسار مبيعات Sophie الخاص بك - العملاء المتوقعون والاستفسارات والمواعيد والأسئلة الشائعة والسياسات والرسائل النصية القصيرة والمكالمات الهاتفية مع Sophie REST API."
+description_ms: "Urus saluran jualan Sophiie anda melalui Sophiie REST API - petunjuk, pertanyaan, temujanji, Soalan Lazim, polisi, SMS dan panggilan."
+description_vi: "Quản lý kênh bán hàng Sophiie của bạn qua Sophiie REST API - khách hàng tiềm năng, yêu cầu, cuộc hẹn, câu hỏi thường gặp, chính sách, SMS và cuộc gọi."
 metadata:
   openclaw:
     requires:

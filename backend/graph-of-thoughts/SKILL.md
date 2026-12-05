@@ -2,6 +2,10 @@
 name: graph-of-thoughts
 version: "2.0.0"
 description: 具有思维组合和反馈循环的基于图的推理。同时探索多个解决方案路径，结合见解并综合最佳解决方案。用于：综合问题、优化、创意组合、复杂多维问题。
+description_en: "Graph-based reasoning with thought combinations and feedback loops. Explore multiple solution paths simultaneously, combine insights and synthesize the best solution. Used for: comprehensive problems, optimization, creative combination, complex multi-dimensional problems."
+description_ar: "المنطق القائم على الرسم البياني مع مجموعات الفكر وحلقات ردود الفعل. استكشف مسارات حلول متعددة في وقت واحد، واجمع الرؤى وركّب أفضل حل. يستخدم من أجل: المشكلات الشاملة، والتحسين، والجمع الإبداعي، والمشكلات المعقدة متعددة الأبعاد."
+description_ms: "Penaakulan berasaskan graf dengan gabungan pemikiran dan gelung maklum balas. Terokai berbilang laluan penyelesaian Penyelesaian serentak, gabungkan pandangan dan sintesis penyelesaian Penyelesaian terbaik. Untuk: masalah sintesis, pengoptimuman, gabungan kreatif, masalah kompleks berbilang dimensi."
+description_vi: "Suy luận dựa trên đồ thị với tổ hợp tư duy và vòng phản hồi. Khám phá đồng thời nhiều đường dẫn giải pháp, kết hợp hiểu biết và tổng hợp giải pháp tốt nhất. Dùng cho: vấn đề tổng hợp, tối ưu hóa, tổ hợp sáng tạo, vấn đề đa chiều phức tạp."
 metadata:
   openclaw:
     emoji: "🕸️"

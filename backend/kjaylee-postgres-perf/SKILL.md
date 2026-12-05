@@ -1,6 +1,10 @@
 ---
 name: postgres-perf
 description: PostgreSQL 性能优化和最佳实践。在编写 SQL 查询、设计架构、实施索引或调试数据库性能时使用。涵盖查询优化、连接管理、模式设计和 RLS。
+description_en: "PostgreSQL Performance optimizations and best practices. Use when writing SQL queries, designing schemas, implementing indexes, or debugging database performance. Covers query optimization, connection management, schema design, and RLS."
+description_ar: "PostgreSQL تحسينات الأداء وأفضل الممارسات. يُستخدم عند كتابة استعلامات SQL، أو تصميم المخططات، أو تنفيذ الفهارس، أو تصحيح أداء قاعدة البيانات. يغطي تحسين الاستعلام وإدارة الاتصال وتصميم المخطط وRLS."
+description_ms: "Pengoptimuman prestasi dan amalan terbaik PostgreSQL. Gunakan semasa menulis pertanyaan SQL, mereka bentuk skema, melaksanakan indeks atau menyahpepijat prestasi pangkalan data. Merangkumi pengoptimuman pertanyaan, pengurusan sambungan, reka bentuk skema dan RLS."
+description_vi: "Tối ưu hiệu năng và thực hành tốt nhất cho PostgreSQL. Dùng khi viết truy vấn SQL, thiết kế schema, triển khai chỉ mục hoặc gỡ lỗi hiệu năng cơ sở dữ liệu. Bao gồm tối ưu truy vấn, quản lý kết nối, thiết kế schema và RLS."
 metadata:
   author: misskim
   version: "1.0"

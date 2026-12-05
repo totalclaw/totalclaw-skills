@@ -2,6 +2,10 @@
 name: reelwords-captions
 description: |
   使用 ReelWords (reelwords.ai) Caption API 生成短视频的字幕。当用户要求创建字幕作业、为 Reels/TikTok/Shorts 渲染风格化字幕、轮询字幕作业状态或使用 x-api-key (rw_...) 通过 ReelWords REST API 端点 (/api/v1/caption-jobs) 下载渲染的字幕视频时使用。
+description_en: "Generate captions for short videos with the ReelWords (reelwords.ai) Caption API. Use when the user asks to create caption jobs, render stylized captions for Reels/TikTok/Shorts, poll caption job status, or download rendered captioned videos via the ReelWords REST API endpoint (/api/v1/caption-jobs) using an x-api-key (rw_...)."
+description_ar: "استخدم ReelWords (reelwords.ai) Caption API لتوليد ترجمات للفيديوهات القصيرة. استخدمه عندما يطلب المستخدم إنشاء مهام ترجمة، أو عرض ترجمات منسّقة لـ Reels/TikTok/Shorts، أو الاستعلام عن حالة مهام الترجمة، أو تنزيل فيديوهات الترجمة المعروضة عبر نقاط نهاية ReelWords REST API (/api/v1/caption-jobs) باستخدام x-api-key (rw_...)."
+description_ms: "Jana sari kata untuk video pendek menggunakan ReelWords (reelwords.ai) Caption API. Gunakan apabila pengguna meminta untuk mencipta tugas sari kata, memaparkan sari kata bergaya untuk Reels/TikTok/Shorts, menyemak status tugas sari kata atau memuat turun video sari kata yang dipaparkan menggunakan x-api-key (rw_...) melalui titik akhir ReelWords REST API (/api/v1/caption-jobs)."
+description_vi: "Tạo phụ đề cho video ngắn bằng ReelWords (reelwords.ai) Caption API. Dùng khi người dùng yêu cầu tạo tác vụ phụ đề, kết xuất phụ đề có phong cách cho Reels/TikTok/Shorts, thăm dò trạng thái tác vụ phụ đề hoặc tải xuống video phụ đề đã kết xuất qua các điểm cuối ReelWords REST API (/api/v1/caption-jobs) với x-api-key (rw_...)."
 metadata: {"clawdbot":{"emoji":"📝","requires":{"bins":["python3"],"env":["REELWORDS_API_KEY"]}}}
 ---
 

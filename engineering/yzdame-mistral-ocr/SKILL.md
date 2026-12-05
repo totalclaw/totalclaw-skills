@@ -1,6 +1,10 @@
 ---
 name: mistral-ocr
 description: 使用 Mistral OCR API 将 PDF/图像转换为 Markdown/JSON/HTML。支持图像提取、表格识别、页眉/页脚处理和多列布局。用法：上传一个文件并说使用 Mistral OCR 来处理该文件。
+description_en: "Convert PDF/image to Markdown/JSON/HTML using Mistral OCR API. Supports image extraction, table recognition, header/footer processing and multi-column layout. Usage: Upload a file and say use Mistral OCR to process the file."
+description_ar: "تحويل PDF/صورة إلى Markdown/JSON/HTML باستخدام Mistral OCR API. يدعم استخراج الصور والتعرف على الجدول ومعالجة الرأس/التذييل والتخطيط متعدد الأعمدة. الاستخدام: قم بتحميل ملف وقل استخدم Mistral OCR لمعالجة الملف."
+description_ms: "Tukar PDF/imej kepada Markdown/JSON/HTML menggunakan Mistral OCR API. Menyokong pengekstrakan imej, pengecaman jadual, pengendalian pengepala/kaki dan susun atur berbilang lajur. Penggunaan: muat naik fail dan nyatakan untuk memproses fail tersebut dengan Mistral OCR."
+description_vi: "Chuyển PDF/hình ảnh sang Markdown/JSON/HTML bằng Mistral OCR API. Hỗ trợ trích xuất hình ảnh, nhận dạng bảng, xử lý đầu trang/chân trang và bố cục nhiều cột. Cách dùng: tải lên một tệp và nói dùng Mistral OCR để xử lý tệp đó."
 registry:
   homepage: https://github.com/YZDame/Mistral-OCR-SKILL
   author: YZDame

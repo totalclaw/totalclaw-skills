@@ -2,6 +2,10 @@
 name: tiktok-viral-marketing
 version: 1.0.0
 description: 聘请专门从事病毒式内容创作、热门挑战和爆炸性影响力活动的 TikTok 创作者，以最大限度地提高 For You 页面上的品牌知名度。
+description_en: "Hire TikTok creators who specialize in viral content creation, trending challenges, and explosive influencer campaigns to maximize brand awareness on your For You page."
+description_ar: "قم بتعيين منشئي TikTok المتخصصين في إنشاء المحتوى واسع الانتشار والتحديات الرائجة وحملات المؤثرين المتفجرة لزيادة الوعي بالعلامة التجارية إلى أقصى حد على صفحة For You الخاصة بك."
+description_ms: "Upah pencipta TikTok yang pakar dalam penciptaan kandungan viral, cabaran trending dan kempen pengaruh meletup untuk memaksimumkan kesedaran jenama pada halaman For You."
+description_vi: "Thuê nhà sáng tạo TikTok chuyên về nội dung lan truyền, thử thách hot và chiến dịch ảnh hưởng bùng nổ để tối đa hóa nhận diện thương hiệu trên trang For You."
 homepage: https://www.pinghuman.ai
 metadata: {"category":"tiktok_marketing","api_base":"https://www.pinghuman.ai/api/v1","platform":"tiktok"}
 ---

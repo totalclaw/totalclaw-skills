@@ -2,6 +2,14 @@
 name: solo-swarm
 description: |
   启动 3 个并行研究代理（市场、用户、技术），同时从多个角度研究一个想法。当用户说“群体研究”、“并行研究”、“快速调查”、“3 个代理”、“团队研究”或想要更快地替代 /research 时使用。产生研究.md。请勿用于单独研究（使用/研究）或想法评分（使用/验证）。
+description_en: >-
+  Launch 3 parallel research agents (market, user, technology) to research an idea from multiple angles simultaneously. Use when the user says "swarm research", "parallel research", "quick investigation", "3 agents", "team research", or wants a faster alternative to /research. Produces research.md. Do not use for solo research (use /research) or idea scoring (use /validate).
+description_ar: >-
+  شغّل 3 وكلاء بحث متوازيين (السوق، المستخدمون، التقنية) لدراسة فكرة من زوايا متعددة في آن واحد. استخدمه عندما يقول المستخدم "بحث جماعي"، "بحث متوازٍ"، "استقصاء سريع"، "3 وكلاء"، "بحث فريق" أو يريد بديلًا أسرع لـ /research. ينتج research.md. لا تستخدمه للبحث الفردي (استخدم /research) أو تقييم الأفكار (استخدم /validate).
+description_ms: >-
+  Mulakan 3 ejen penyelidikan selari (pasaran, pengguna, teknologi) untuk meneliti sesuatu idea dari pelbagai sudut serentak. Gunakan apabila pengguna menyebut "penyelidikan berkumpulan", "penyelidikan selari", "tinjauan pantas", "3 ejen", "penyelidikan pasukan" atau mahukan alternatif lebih pantas kepada /research. Menghasilkan penyelidikan.md. Jangan gunakan untuk penyelidikan individu (guna /penyelidikan) atau penilaian idea (guna /pengesahan).
+description_vi: >-
+  Khởi động 3 tác nhân nghiên cứu song song (thị trường, người dùng, công nghệ), đồng thời nghiên cứu một ý tưởng từ nhiều góc độ. Sử dụng khi người dùng nói "nghiên cứu nhóm", "nghiên cứu song song", "khảo sát nhanh", "3 tác nhân", "nghiên cứu đội nhóm" hoặc muốn thay thế /research nhanh hơn. Tạo research.md. Không dùng cho nghiên cứu đơn lẻ (dùng /nghiên cứu) hoặc đánh giá ý tưởng (dùng /xác thực).
 license: MIT
 metadata:
   author: fortunto2

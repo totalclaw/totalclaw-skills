@@ -2,6 +2,10 @@
 name: cacheforge
 version: 1.0.0
 description: "CacheForge 的主要技能 — OpenAI 兼容令牌优化网关的引导引导 + 操作 + 统计数据。将您的 LLM 费用削减高达 30%（结果因提供商/工作量而异）。"
+description_en: "CacheForge's main Skill — OpenAI Compatible token-optimized gateway's bootstrap + operations + statistics. Cut your LLM fees by up to 30% (results vary by provider/workload)."
+description_ar: "مهارة الرئيسي لـ CacheForge — OpenAI التمهيد + العمليات + الإحصائيات المتوافقة مع البوابة المحسنة للرمز المميز. قم بتخفيض رسوم LLM الخاصة بك بنسبة تصل إلى 30% (تختلف النتائج حسب المزود/عبء العمل)."
+description_ms: "Kemahiran utama CacheForge — panduan, operasi dan statistik untuk gerbang pengoptimuman token serasi OpenAI. Kurangkan kos LLM anda sehingga 30% (hasil berbeza mengikut pembekal/beban kerja)."
+description_vi: "Hướng dẫn chính của CacheForge — hướng dẫn + thao tác + thống kê cho cổng tối ưu hóa token tương thích OpenAI. Giảm chi phí LLM của bạn tới 30% (kết quả tùy nhà cung cấp/khối lượng công việc)."
 author: CacheForge
 license: MIT
 homepage: https://app.anvil-ai.io

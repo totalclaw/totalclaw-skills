@@ -1,6 +1,10 @@
 ---
 name: ka88-agent-shield
 description: Professional security audit for AI agents. Checks URLs for SSRF, analyzes content for prompt injection, validates commands for shell injection, integrates with skill-scanner for deep analysis.
+description_zh: "面向 AI 代理的专业安全审计。检查 URL 的 SSRF 风险、分析内容中的提示注入、验证命令中的 shell 注入，并与 skill-scanner 集成以进行深度分析。"
+description_ar: "تدقيق أمني احترافي لوكلاء الذكاء الاصطناعي. يفحص عناوين URL بحثًا عن SSRF، ويحلل المحتوى بحثًا عن حقن الأوامر النصية، ويتحقق من الأوامر بحثًا عن حقن الصدفة، ويتكامل مع skill-scanner للتحليل العميق."
+description_ms: "Audit keselamatan profesional untuk ejen AI. Menyemak URL untuk SSRF, menganalisis kandungan untuk suntikan gesaan, mengesahkan arahan untuk suntikan shell, berintegrasi dengan skill-scanner untuk analisis mendalam."
+description_vi: "Kiểm toán bảo mật chuyên nghiệp cho AI agent. Kiểm tra URL cho SSRF, phân tích nội dung cho prompt injection, xác thực lệnh cho shell injection, tích hợp với skill-scanner để phân tích sâu."
 compatibility: Python 3.10+, skill-scanner (optional), LM Studio (optional for LLM analysis)
 metadata:
   author: https://github.com/Danilka88

@@ -1,6 +1,10 @@
 ---
 name: nuwa-world-api
 description: 通过 Nuwa World API 进行人脸搜索和深度研究——来自开放网络的视觉识别智能和知识合成。
+description_en: "Face search and deep research with Nuwa World API - visual recognition intelligence and knowledge synthesis from the open web."
+description_ar: "البحث عن الوجه والبحث العميق مع Nuwa World API - ذكاء التعرف البصري وتوليف المعرفة من الويب المفتوح."
+description_ms: "Carian muka dan penyelidikan mendalam melalui Nuwa World API — kecerdasan pengecaman visual dan sintesis pengetahuan daripada web terbuka."
+description_vi: "Tìm kiếm khuôn mặt và nghiên cứu chuyên sâu thông qua Nuwa World API — trí tuệ nhận diện thị giác và tổng hợp kiến thức từ web mở."
 version: 1.0.0
 metadata:
   openclaw:

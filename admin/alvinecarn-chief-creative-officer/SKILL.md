@@ -1,6 +1,10 @@
 ---
 name: chief-creative-officer
 description: 执行首席创意官任务的人工智能代理
+description_en: "An AI agent that performs the tasks of the chief creative officer"
+description_ar: "وكيل الذكاء الاصطناعي الذي يقوم بمهام المسؤول الإبداعي الرئيسي"
+description_ms: "Ejen AI yang melaksanakan tugas Ketua Pegawai Kreatif"
+description_vi: "Đại lý AI thực hiện nhiệm vụ Giám đốc Sáng tạo"
 
 ---
 

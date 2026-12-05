@@ -2,6 +2,14 @@
 name: skill-namer
 description: |
   当使用明显的单词时，为技能、ENS 域和代理经济原语生成简短的、原生的名称。生成高牵引力的“新原始”名称（通常是直观的组合，如 workmesh/workcrew/bountyhq/gigmesh），过滤它们以使其清晰+可发音+不畏缩，并在约束下输出快速替代（例如，<10 个字符、1 个单词、禁止单词）。
+description_en: >-
+  Generate short, native-sounding names for skills, ENS domains, and agent economy primitives when obvious words are used. Generate high-traction "new primitive" names (often intuitive compounds like workmesh/workcrew/bountyhq/gigmesh), filter them to be clear + pronounceable + not cringe, and output quick alternatives under constraints (e.g., <10 characters, 1 word, banned words).
+description_ar: >-
+  ولّد أسماء قصيرة وأصلية للمهارات ونطاقات ENS وبدائيات اقتصاد الوكلاء عند استخدام كلمات واضحة. ولّد أسماء "بدائية جديدة" عالية الجذب (غالبًا تركيبات بديهية مثل workmesh/workcrew/bountyhq/gigmesh)، وصفّها لتكون واضحة + قابلة للنطق + غير منفّرة، وأخرج بدائل سريعة ضمن قيود (مثل <10 أحرف، كلمة واحدة، كلمات محظورة).
+description_ms: >-
+  Hasilkan nama pendek dan asli untuk Kemahiran, domain ENS dan primitif ekonomi ejen apabila menggunakan perkataan yang jelas. Hasilkan nama "primitif baharu" berdaya tarikan tinggi (biasanya gabungan intuitif seperti workmesh/workcrew/bountyhq/gigmesh), tapis supaya jelas+ boleh disebut+ tidak menjijikkan, dan keluarkan alternatif pantas di bawah kekangan (contohnya, <10 aksara, 1 perkataan, perkataan larangan).
+description_vi: >-
+  Khi dùng các từ rõ ràng, hãy tạo tên ngắn, gốc cho Kỹ năng, miền ENS và các nguyên thủy kinh tế tác nhân. Tạo tên "nguyên thủy mới" có lực kéo cao (thường là kết hợp trực quan như workmesh/workcrew/bountyhq/gigmesh), lọc để rõ ràng + dễ phát âm + không ngại, và xuất nhanh phương án thay thế trong ràng buộc (ví dụ <10 ký tự, 1 từ, từ bị cấm).
 
 ---
 

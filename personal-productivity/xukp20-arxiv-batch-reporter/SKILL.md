@@ -1,6 +1,10 @@
 ---
 name: arxiv-batch-reporter
 description: 分两步构建最终的收集报告：模型编写报告模板，然后脚本通过 arXiv-id 占位符注入每篇论文的简要结论和summary.md 中的abs URL。
+description_en: "The final collection report is built in two steps: the model writes the report template, and then the script injects the brief conclusion of each paper and the abs in summary.md via the arXiv-id placeholder URL."
+description_ar: "يتم إنشاء تقرير المجموعة النهائي في خطوتين: يكتب النموذج قالب التقرير، ثم يقوم البرنامج النصي بإدراج الاستنتاج المختصر لكل ورقة وABS في Summary.md عبر العنصر النائب arXiv-id URL."
+description_ms: "Bina laporan pengumpulan akhir dalam dua langkah: model menulis templat laporan, kemudian skrip menyuntikkan kesimpulan ringkas setiap kertas dan abs URL dalam summary.md melalui pemegang tempat arXiv-id."
+description_vi: "Xây dựng báo cáo tổng hợp cuối cùng theo hai bước: mô hình viết mẫu báo cáo, sau đó script chèn kết luận tóm tắt của từng bài báo và abs trong summary.md qua placeholder arXiv-id URL."
 
 ---
 

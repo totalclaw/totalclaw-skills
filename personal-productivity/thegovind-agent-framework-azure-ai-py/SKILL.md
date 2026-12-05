@@ -2,6 +2,10 @@
 name: agent-framework-azure-ai-py
 description: |
   使用 Microsoft 代理框架 Python SDK (agent-framework-azure-ai) 构建 Azure AI Foundry 代理。在使用 AzureAIAgentsProvider 创建持久代理、使用托管工具（代码解释器、文件搜索、Web 搜索）、集成 MCP 服务器、管理对话线程或实现流响应时使用。涵盖功能工具、结构化输出和多工具代理。
+description_en: "Build Azure AI Foundry agents with the Microsoft Agent Framework Python SDK (agent-framework-azure-ai). Use when creating persistent agents with AzureAIAgentsProvider, using hosted tools (code interpreter, file search, web search), integrating MCP servers, managing conversation threads, or implementing streaming responses. Covers function tools, structured outputs, and multi-tool agents."
+description_ar: "بناء وكلاء Azure AI Foundry باستخدام إطار عمل وكلاء Microsoft Python SDK (agent-framework-azure-ai). يُستخدم عند إنشاء وكلاء دائمين باستخدام AzureAIAgentsProvider أو استخدام أدوات مُدارة (مفسر الشيفرة والبحث في الملفات والبحث على الويب) أو تكامل خوادم MCP أو إدارة خيوط المحادثة أو تنفيذ استجابات متدفقة. يغطي الأدوات الوظيفية والمخرجات المنظمة والوكلاء متعددي الأدوات."
+description_ms: "Bina ejen Azure AI Foundry menggunakan Microsoft Agent Framework Python SDK (agent-framework-azure-ai). Gunakan apabila mencipta ejen berterusan dengan AzureAIAgentsProvider, menggunakan alat terurus (penterjemah kod, carian fail, carian web), menyepadukan pelayan MCP, menguruskan Sembang thread atau melaksanakan respons penstriman. Merangkumi alat fungsi, output berstruktur dan ejen berbilang alat."
+description_vi: "Xây dựng tác nhân Azure AI Foundry bằng Microsoft Agent Framework Python SDK (agent-framework-azure-ai). Dùng khi tạo tác nhân bền vững với AzureAIAgentsProvider, dùng công cụ được quản lý (trình thông dịch mã, tìm kiếm tệp, tìm kiếm web), tích hợp máy chủ MCP, quản lý luồng Trò chuyện hoặc triển khai phản hồi dạng luồng. Bao gồm công cụ chức năng, đầu ra có cấu trúc và tác nhân đa công cụ."
 package: agent-framework-azure-ai
 ---
 

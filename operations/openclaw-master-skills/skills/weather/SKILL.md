@@ -1,6 +1,10 @@
 ---
 name: weather
 description: Get current weather and forecasts (no API key required).
+description_zh: "获取当前天气和预报（无需 API 密钥）。"
+description_ar: "احصل على الطقس الحالي والتوقعات (لا حاجة لمفتاح API)."
+description_ms: "Dapatkan cuaca semasa dan ramalan (tiada kunci API diperlukan)."
+description_vi: "Nhận thời tiết hiện tại và dự báo (không cần khóa API)."
 homepage: https://wttr.in/:help
 metadata: {"clawdbot":{"emoji":"🌤️","requires":{"bins":["curl"]}}}
 ---

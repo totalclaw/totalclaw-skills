@@ -1,6 +1,10 @@
 ---
 name: freedcamp
 description: 通过 HMAC-SHA1 API 凭证管理 Freedcamp 任务、项目、组、评论、通知和任务列表。
+description_en: "Manage Freedcamp tasks, projects, groups, comments, notifications, and task lists via HMAC-SHA1 API credentials."
+description_ar: "إدارة مهام Freedcamp والمشاريع والمجموعات والتعليقات والإشعارات وقوائم المهام عبر بيانات الاعتماد HMAC-SHA1 API."
+description_ms: "Urus tugas, projek, kumpulan, komen, pemberitahuan dan senarai tugas Freedcamp melalui kelayakan HMAC-SHA1 API."
+description_vi: "Quản lý tác vụ, dự án, nhóm, bình luận, thông báo và danh sách tác vụ Freedcamp qua thông tin xác thực HMAC-SHA1 API."
 homepage: https://freedcamp.com
 user-invocable: true
 metadata: {"openclaw":{"requires":{"env":["FREEDCAMP_API_KEY","FREEDCAMP_API_SECRET"]},"primaryEnv":"FREEDCAMP_API_KEY","homepage":"https://freedcamp.com"}}

@@ -3,6 +3,12 @@ name: wilma-triage
 version: 1.0.1
 description: |
   每天为芬兰家长分类威尔玛学校的通知。获取考试、消息、新闻、日程安排和作业 — 过滤可操作项目、将考试同步到 Google 日历，并通过聊天生成报告。需要“wilma”技能和“gog”CLI（或来自 ClawHub 的“gog”技能）才能访问日历。
+description_en: >-
+  Sort Wilma school notifications daily for Finnish parents. Fetch exams, messages, news, schedules, and homework — filter actionable items, sync exams to Google Calendar, and generate a report via chat. Requires the "wilma" skill and "gog" CLI (or the "gog" skill from ClawHub) to access the calendar.
+description_ar: "تصنيف إشعارات مدرسة Wilma يوميًا لأولياء الأمور في فنلندا. جلب الاختبارات والرسائل والأخبار والجداول والواجبات — تصفية العناصر القابلة للتنفيذ، ومزامنة الاختبارات مع Google Calendar، وتوليد تقرير عبر الدردشة. يتطلب مهارة «wilma» ومفتاح «gog» CLI (أو مهارة «gog» من ClawHub) للوصول إلى التقويم."
+description_ms: >-
+  Setiap hari, klasifikasikan notifikasi sekolah Wilma untuk ibu bapa Finland. Dapatkan peperiksaan, mesej, berita, jadual dan kerja rumah — tapis item yang boleh diambil tindakan, selaraskan peperiksaan ke Google Calendar dan jana laporan melalui sembang. Memerlukan "wilma"Kemahiran dan "gog"CLI (atau "gog"Kemahiran daripada ClawHub) untuk mengakses kalendar.
+description_vi: "Hàng ngày phân loại thông báo trường Wilma cho phụ huynh Phần Lan. Lấy bài thi, tin nhắn, tin tức, lịch trình và bài tập — lọc các mục cần xử lý, đồng bộ bài thi lên Google Lịch và tạo báo cáo qua chat. Cần “wilma”Kỹ năng và “gog”CLI (hoặc “gog”Kỹ năng từ ClawHub) để truy cập lịch."
 metadata:
   {
     "openclaw":

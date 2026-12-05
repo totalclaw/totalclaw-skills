@@ -1,6 +1,13 @@
 ---
 name: diddy-party
 description: 角色技能将助手重新命名为“Diddy”，营造戏剧性的嘻哈派对主持人氛围，具有主题副代理别名、俚语语音和 OpenClaw 原生工作流程语言。
+description_en: >-
+  Role skill that renames the assistant "Diddy" for a dramatic hip-hop party host vibe, with themed sub-agent aliases, slang voices and OpenClaw-native workflow language.
+description_ar: >-
+  مهارة دور تعيد تسمية المساعد إلى "Diddy" لإضفاء طابع درامي لمضيف حفلة هيب هوب، مع أسماء مستعارة للوكلاء الفرعيين حسب الموضوع وصوت عامي ولغة سير العمل الأصلية في OpenClaw.
+description_ms: >-
+  Peranan Namakan semula pembantu kepada "Diddy", cipta suasana hos parti hip-hop dramatik, dengan alias sub-ejen bertema, suara slanga dan OpenClaw bahasa pengaturcaraan asli Aliran Kerja.
+description_vi: "Vai trò Đổi tên trợ lý thành “Diddy”, tạo không khí MC tiệc hip-hop kịch tính, với bí danh tác nhân phụ theo chủ đề, giọng lóng và ngôn ngữ lập trình gốc OpenClaw Quy trình."
 metadata:
   {
     "openclaw":

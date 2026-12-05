@@ -1,6 +1,10 @@
 ---
 name: minimax-tts
 description: 管理 MiniMax Speech 2.8 T2A（文本到音频）和语音目录查找。当您需要精确的 MiniMax voice_id、Speech 2.8 TTS 请求或列出可用的 MiniMax 系统/克隆/生成的语音时触发。
+description_en: "Manage MiniMax Speech 2.8 T2A (Text to Audio) and speech directory lookups. Triggered when you need an exact MiniMax voice_id, a Speech 2.8 TTS request, or a list of available MiniMax systems/clones/generated voices."
+description_ar: "إدارة MiniMax Speech 2.8 T2A (النص إلى الصوت) وعمليات البحث عن دليل الكلام. يتم تشغيله عندما تحتاج إلى معرف صوت MiniMax دقيق، أو طلب Speech 2.8 TTS، أو قائمة بأنظمة MiniMax/النسخ/الأصوات المولدة المتاحة."
+description_ms: "Urus MiniMax Speech 2.8 T2A (teks ke audio) dan carian direktori suara. Dicetuskan apabila anda memerlukan voice_id MiniMax yang tepat, permintaan TTS Speech 2.8 atau menyenaraikan suara sistem/klon/janaan MiniMax yang tersedia."
+description_vi: "Quản lý MiniMax Speech 2.8 T2A (văn bản thành âm thanh) và tra cứu danh mục giọng nói. Kích hoạt khi bạn cần voice_id MiniMax chính xác, yêu cầu TTS Speech 2.8 hoặc liệt kê các giọng nói hệ thống/nhân bản/tạo sẵn của MiniMax."
 
 ---
 

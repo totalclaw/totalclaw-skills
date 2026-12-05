@@ -1,6 +1,10 @@
 ---
 name: sentinel-shield
 description: OpenClaw 代理的运行时安全性。监控工具调用、实施速率限制、扫描提示注入并对可疑行为发出警报。保护您的网关令牌和代理会话免遭信息窃取者和会话劫持。
+description_en: "OpenClaw Runtime security of the agent. Monitor tool calls, enforce rate limits, scan for tip injections, and alert on suspicious behavior. Protect your gateway tokens and proxies from information stealers and hijackers."
+description_ar: "OpenClaw أمان وقت تشغيل الوكيل. مراقبة مكالمات الأداة، وفرض حدود المعدل، والمسح بحثًا عن إدخالات النصائح، والتنبيه بشأن السلوك المشبوه. قم بحماية رموز البوابة والوكلاء الخاصة بك من سارقي المعلومات والمختطفين."
+description_ms: "Keselamatan masa jalan untuk ejen OpenClaw. Memantau panggilan alat, menguatkuasakan had kadar, mengimbas suntikan gesaan dan memberi amaran tentang tingkah laku mencurigakan. Lindungi token gerbang dan Sesi ejen anda daripada pencuri maklumat dan pembajakan Sesi."
+description_vi: "An ninh lúc chạy cho tác nhân OpenClaw. Giám sát lệnh gọi công cụ, áp đặt giới hạn tốc độ, quét prompt injection và cảnh báo hành vi đáng ngờ. Bảo vệ token gateway và Phiên tác nhân khỏi infostealer và chiếm đoạt Phiên."
 homepage: https://sentinel-algo.com/shield
 triggers:
   - sentinel status

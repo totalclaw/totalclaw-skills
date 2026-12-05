@@ -1,6 +1,10 @@
 ---
 name: "agent-workflow-designer"
 description: 代理工作流程设计器
+description_en: "Agent workflow designer"
+description_ar: "مصمم سير عمل الوكيل"
+description_ms: "Pereka aliran kerja ejen"
+description_vi: "Trình thiết kế quy trình tác nhân"
 
 ---
 

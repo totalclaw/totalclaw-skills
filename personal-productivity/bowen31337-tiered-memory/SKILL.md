@@ -1,6 +1,10 @@
 ---
 name: tiered-memory
 description: EvoClaw 分层内存架构 v2.2.0 - 由 LLM 驱动的三层内存系统，具有自动每日笔记摄取、结构化元数据提取、URL 保存、验证和云优先同步。
+description_en: "EvoClaw Layered Memory Architecture v2.2.0 - A three-tier memory system powered by LLM with automated daily note ingestion, structured metadata extraction, URL preservation, validation and cloud-first synchronization."
+description_ar: "EvoClaw Layered Memory Architecture v2.2.0 - نظام ذاكرة ثلاثي الطبقات مدعوم من LLM مع استيعاب الملاحظات اليومية تلقائيًا، واستخراج البيانات التعريفية المنظمة، والحفاظ على URL، والتحقق من الصحة، والمزامنة السحابية أولاً."
+description_ms: "EvoClaw Seni Bina Memori Berlapis v2.2.0 - Sistem memori tiga lapis dipacu LLM dengan pengambilan nota harian automatik, pengekstrakan metadata berstruktur, penyimpanan URL, pengesahan dan penyegerakan awan dahulu."
+description_vi: "EvoClaw Kiến trúc bộ nhớ phân tầng v2.2.0 - Hệ thống bộ nhớ ba tầng do LLM điều khiển, với tính năng tự động thu nhận ghi chú hàng ngày, trích xuất siêu dữ liệu có cấu trúc, URL lưu, xác minh và đồng bộ ưu tiên đám mây."
 version: "2.2.0"
 ---
 

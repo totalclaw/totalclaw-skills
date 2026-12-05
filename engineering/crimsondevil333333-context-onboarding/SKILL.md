@@ -1,6 +1,10 @@
 ---
 name: context-onboarding
 description: 为新贡献者和代理提供工作区身份文件（SOUL.md、USER.md、AGENTS.md、TOOLS.md）的简明浏览以及入职提示。当新人需要上下文或当您想要仔细检查此工作区的配置方式时使用。
+description_en: "Provides new contributors and agents with a concise tour of the Workspace identity files (SOUL.md, USER.md, AGENTS.md, TOOLS.md) and onboarding tips. Use when newcomers need context or when you want to double-check how this Workspace is configured."
+description_ar: "يوفر للمساهمين والوكلاء الجدد جولة موجزة في ملفات هوية مساحة العمل (SOUL.md، USER.md، AGENTS.md، TOOLS.md) ونصائح الإعداد. استخدمه عندما يحتاج القادمون الجدد إلى سياق أو عندما تريد التحقق جيدًا من كيفية تكوين مساحة العمل هذه."
+description_ms: "Sediakan semakan ringkas fail identiti Ruang Kerja (SOUL.md, USER.md, AGENTS.md, TOOLS.md) dan gesaan orientasi untuk penyumbang dan ejen baharu. Gunakan apabila orang baharu memerlukan konteks atau apabila anda ingin menyemak semula cara Ruang Kerja ini dikonfigurasikan."
+description_vi: "Cung cấp cho người đóng góp và tác nhân mới bản duyệt ngắn gọn các tệp danh tính Không gian làm việc (SOUL.md, USER.md, AGENTS.md, TOOLS.md) và gợi ý giới thiệu. Sử dụng khi người mới cần bối cảnh hoặc khi bạn muốn kiểm tra kỹ cách Không gian làm việc này được cấu hình."
 
 ---
 

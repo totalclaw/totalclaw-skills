@@ -1,6 +1,10 @@
 ---
 name: 1password
 description: 设置并使用 1Password CLI (op)。在安装 CLI、启用桌面应用程序集成、登录（单帐户或多帐户）或通过 op 读取/注入/运行机密时使用。
+description_en: "Settings and use 1Password CLI (op). Used when installing CLI, enabling desktop application integration, logging in (single or multiple accounts), or reading/injecting/running secrets via ops."
+description_ar: "الإعدادات واستخدم كلمة مرور واحدة CLI (المرجع السابق). يُستخدم عند تثبيت CLI، أو تمكين تكامل تطبيقات سطح المكتب، أو تسجيل الدخول (حسابات فردية أو متعددة)، أو قراءة/إدخال/تشغيل الأسرار عبر العمليات."
+description_ms: "Tetapan dan gunakan 1Password CLI (op). Gunakan semasa memasang CLI, mendayakan integrasi aplikasi desktop, log masuk (akaun tunggal atau berbilang) atau membaca/menyuntik/menjalankan rahsia melalui op."
+description_vi: "Cài đặt và dùng 1Password CLI (op). Dùng khi cài CLI, bật tích hợp ứng dụng desktop, đăng nhập (một hoặc nhiều tài khoản) hoặc đọc/chèn/chạy bí mật qua op."
 homepage: https://developer.1password.com/docs/cli/get-started/
 metadata: {"clawdbot":{"emoji":"🔐","requires":{"bins":["op"]},"install":[{"id":"brew","kind":"brew","formula":"1password-cli","bins":["op"],"label":"Install 1Password CLI (brew)"}]}}
 ---

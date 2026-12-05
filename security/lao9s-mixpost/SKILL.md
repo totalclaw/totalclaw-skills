@@ -2,6 +2,10 @@
 name: mixpost
 description: |
   Mixpost 是一款自托管社交媒体管理软件，可帮助您跨多个平台安排和管理社交媒体内容，包括 Facebook、Twitter/X、Instagram、LinkedIn、Pinterest、TikTok、YouTube、Mastodon、Google Business Profile、Threads、Bluesky 等。
+description_en: "Mixpost is self-hosted social media management software that helps you schedule and manage social media content across multiple platforms, including Facebook, Twitter/X, Instagram, LinkedIn, Pinterest, TikTok, YouTube, Mastodon, Google Business Profile, Threads, Bluesky, and more."
+description_ar: "Mixpost هو برنامج إدارة وسائل التواصل الاجتماعي ذاتي الاستضافة يساعدك على جدولة وإدارة محتوى وسائل التواصل الاجتماعي عبر منصات متعددة، بما في ذلك Facebook وTwitter/X وInstagram وLinkedIn وPinterest وTikTok وYouTube وMastodon وGoogle Business Profile وThreads وBluesky وغيرها."
+description_ms: "Mixpost ialah perisian pengurusan media sosial yang dihoskan sendiri, membantu anda menjadualkan dan mengurus kandungan media sosial merentas pelbagai platform, termasuk Facebook, Twitter/X, Instagram, LinkedIn, Pinterest, TikTok, YouTube, Mastodon, Google Business Profile, Threads, Bluesky dan lain-lain."
+description_vi: "Mixpost là phần mềm quản lý mạng xã hội tự lưu trữ, giúp bạn lên lịch và quản lý nội dung mạng xã hội trên nhiều nền tảng, bao gồm Facebook, Twitter/X, Instagram, LinkedIn, Pinterest, TikTok, YouTube, Mastodon, Google Business Profile, Threads, Bluesky, v.v."
 homepage: https://mixpost.app
 metadata: {"openclaw":{"emoji":"🗓️","primaryEnv":"MIXPOST_ACCESS_TOKEN","requires":{"env":["MIXPOST_URL","MIXPOST_ACCESS_TOKEN","MIXPOST_WORKSPACE_UUID"]}}}
 ---

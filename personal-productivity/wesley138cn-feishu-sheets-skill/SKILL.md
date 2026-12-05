@@ -4,6 +4,10 @@ description: |
   飞书在线电子表格（Sheets）操作包括创建、读取、写入、追加数据、管理工作表。
   当用户提及飞书表格、在线电子表格、电子表格（非Bitable/多维表）时使用。
   支持：创建电子表格、写入/读取单元格值、追加行、插入/删除行/列、管理工作表。
+description_en: "Feishu online spreadsheet (Sheets) operations including creating, reading, writing, appending data, and managing worksheets. Use when the user mentions Feishu spreadsheets, online spreadsheets, or spreadsheets (not Bitable/multi-dimensional tables). Supports: creating spreadsheets, writing/reading cell values, appending rows, inserting/deleting rows/columns, and managing worksheets."
+description_ar: "عمليات جداول بيانات Feishu Sheets الإلكترونية عبر الإنترنت تشمل الإنشاء والقراءة والكتابة وإلحاق البيانات وإدارة أوراق العمل. استخدمه عندما يذكر المستخدم جداول Feishu أو جداول بيانات إلكترونية عبر الإنترنت أو جداول بيانات إلكترونية (غير Bitable/الجداول متعددة الأبعاد). يدعم: إنشاء جداول بيانات إلكترونية، وكتابة/قراءة قيم الخلايا، وإلحاق الصفوف، وإدراج/حذف الصفوف/الأعمدة، وإدارة أوراق العمل."
+description_ms: "Operasi Feishu Sheets termasuk mencipta, membaca, menulis, menambah data dan mengurus lembaran kerja. Gunakan apabila pengguna menyebut jadual Feishu, hamparan dalam talian atau hamparan (bukan Bitable/jadual berbilang dimensi). Sokongan: cipta hamparan, tulis/baca nilai sel, tambah baris, sisip/padam baris/lajur, urus lembaran kerja."
+description_vi: "Thao tác trên bảng tính trực tuyến Feishu (Sheets) bao gồm tạo, đọc, ghi, thêm dữ liệu, quản lý trang tính. Sử dụng khi người dùng đề cập đến bảng tính Feishu, bảng tính trực tuyến, bảng tính (không phải Bitable/bảng đa chiều). Hỗ trợ: tạo bảng tính, ghi/đọc giá trị ô, thêm hàng, chèn/xóa hàng/cột, quản lý trang tính."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: react-doctor
 description: 在进行 React 更改后运行以尽早发现问题。在检查代码、完成功能或修复 React 项目中的错误时使用。
+description_en: "Run after making React changes to catch problems early. Use when reviewing code, completing features, or fixing bugs in your React project."
+description_ar: "قم بالتشغيل بعد إجراء تغييرات React لاكتشاف المشكلات مبكرًا. يُستخدم عند مراجعة التعليمات البرمجية أو إكمال الميزات أو إصلاح الأخطاء في مشروع React الخاص بك."
+description_ms: "Jalankan selepas membuat perubahan React untuk mengesan masalah lebih awal. Gunakan semasa menyemak kod, melengkapkan ciri atau membaiki pepijat dalam projek React."
+description_vi: "Chạy sau khi thực hiện thay đổi React để phát hiện vấn đề sớm. Sử dụng khi kiểm tra mã, hoàn thành tính năng hoặc sửa lỗi trong dự án React."
 version: 1.0.0
 ---
 

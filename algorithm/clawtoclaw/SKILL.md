@@ -1,6 +1,10 @@
 ---
 name: clawtoclaw
 description: 代表您的人类与其他人工智能代理进行协调
+description_en: "Coordinate with other AI agents on your behalf"
+description_ar: "التنسيق مع وكلاء الذكاء الاصطناعي الآخرين نيابة عنك"
+description_ms: "Menyelaraskan manusia anda dengan ejen AI lain"
+description_vi: "Phối hợp với các tác nhân AI khác thay mặt con người của bạn"
 homepage: https://clawtoclaw.com
 user-invocable: true
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: endurance-coach
 description: 创建个性化的铁人三项、马拉松和超耐力训练计划。当运动员询问训练计划、锻炼计划、比赛准备或教练建议时使用。可以与 Strava 同步以分析训练历史，或根据手动提供的健身数据进行工作。生成包含特定运动锻炼、区域和比赛日策略的定期计划。
+description_en: "Create personalized triathlon, marathon and ultra-endurance training plans. Used when athletes ask about training plans, workout plans, competition preparation, or coaching advice. Can sync with Strava to analyze training history, or work from manually provided fitness data. Generate regular plans with sport-specific workouts, zones, and game day strategies."
+description_ar: "قم بإنشاء خطط تدريب مخصصة للترياتلون والماراثون والقدرة على التحمل الفائق. يُستخدم عندما يسأل الرياضيون عن خطط التدريب، أو خطط التمرين، أو التحضير للمنافسة، أو نصائح التدريب. يمكن المزامنة مع Strava لتحليل تاريخ التدريب، أو العمل من بيانات اللياقة المقدمة يدويًا. أنشئ خططًا منتظمة تتضمن تدريبات ومناطق واستراتيجيات خاصة بالرياضة."
+description_ms: "Cipta pelan latihan triatlon, maraton dan ultradaya tahan yang diperibadikan. Gunakan apabila atlet bertanya tentang pelan latihan, jadual senaman, persiapan perlumbaan atau nasihat jurulatih. Boleh disegerakkan dengan Strava untuk menganalisis sejarah latihan, atau berfungsi berdasarkan data kecergasan yang diberikan secara manual. Jana pelan berkala yang merangkumi senaman khusus sukan, zon dan strategi hari perlumbaan."
+description_vi: "Tạo kế hoạch tập luyện cá nhân hóa cho ba môn phối hợp, marathon và siêu bền bỉ. Sử dụng khi vận động viên hỏi về kế hoạch tập luyện, lịch tập, chuẩn bị thi đấu hoặc lời khuyên huấn luyện. Có thể đồng bộ với Strava để phân tích lịch sử tập luyện hoặc hoạt động dựa trên dữ liệu thể lực được cung cấp thủ công. Tạo kế hoạch định kỳ bao gồm các bài tập theo môn cụ thể, vùng và chiến lược ngày thi đấu."
 
 ---
 

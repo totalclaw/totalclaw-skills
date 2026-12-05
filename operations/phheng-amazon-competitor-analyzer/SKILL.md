@@ -1,6 +1,10 @@
 ---
 name: amazon-competitor-analyzer
 description: 使用 browseract.com 自动化 API 从 ASIN 中抓取亚马逊产品数据，并执行外科手术竞争分析。比较规格、定价、审查质量和视觉策略，以识别竞争对手的护城河和漏洞。
+description_en: "Use browseract.com to automate API to scrape Amazon product data from ASINs and perform surgical competitive analysis. Compare specs, pricing, review quality, and visual strategies to identify competitor moats and vulnerabilities."
+description_ar: "استخدم browseract.com لأتمتة API لاستخراج بيانات منتجات أمازون من أرقام ASIN وإجراء التحليل التنافسي الجراحي. قارن المواصفات والأسعار وجودة المراجعة والاستراتيجيات المرئية لتحديد خنادق المنافسين ونقاط الضعف."
+description_ms: "Gunakan browseract.com untuk mengautomasikan API bagi mengikis data produk Amazon daripada ASIN dan menjalankan analisis persaingan yang teliti. Bandingkan spesifikasi, harga, kualiti ulasan dan strategi visual untuk mengenal pasti parit dan kelemahan pesaing."
+description_vi: "Sử dụng browseract.com để tự động API thu thập dữ liệu sản phẩm Amazon từ ASIN và thực hiện phân tích cạnh tranh chuyên sâu. So sánh thông số kỹ thuật, giá cả, chất lượng đánh giá và chiến lược hình ảnh để xác định lợi thế và điểm yếu của đối thủ."
 env:
   - BROWSERACT_API_KEY
 ---

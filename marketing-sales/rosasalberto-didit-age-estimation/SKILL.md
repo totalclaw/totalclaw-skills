@@ -6,6 +6,10 @@ description: |
   超过 18/21，执行年龄验证以确保合规性，或使用面部分析进行年龄检测
   使用迪迪特。包括被动活性检查。支持可配置阈值、自适应年龄
   通过身份验证回退和每个国家/地区的年龄限制进行估计。
+description_en: "Integrate the Didit Age Estimation standalone API to estimate a person's age from a facial image. Use when users want to estimate age, verify age, implement age gating, check whether someone is over 18/21, perform age verification for compliance, or do age detection with facial analysis using Didit. Includes passive liveness checks. Supports configurable thresholds, adaptive age estimation with identity verification fallback, and per-country age limits."
+description_ar: "دمج Didit Age Estimation المستقل API لتقدير عمر الشخص من صورة الوجه. يُستخدم عندما يريد المستخدم تقدير العمر، أو التحقق من العمر، أو تنفيذ بوابات العمر، أو التحقق مما إذا كان شخص ما فوق 18/21، أو إجراء التحقق من العمر للامتثال، أو كشف العمر بتحليل الوجه باستخدام Didit. يشمل فحص الحيوية السلبي. يدعم عتبات قابلة للتهيئة، وتقدير العمر التكيفي مع الرجوع إلى التحقق من الهوية، وحدود العمر لكل بلد."
+description_ms: "Integrasikan Didit Age Estimation API kendiri untuk menganggar umur seseorang berdasarkan imej muka. Gunakan apabila pengguna ingin menganggar umur, mengesahkan umur, melaksanakan kawalan umur, menyemak sama ada seseorang melebihi 18/21, melaksanakan pengesahan umur untuk pematuhan atau menggunakan analisis muka untuk pengesanan umur dengan Didit. Termasuk semakan keaktifan pasif. Menyokong ambang boleh dikonfigurasi, anggaran umur adaptif melalui sandaran pengesahan identiti dan had umur setiap negara."
+description_vi: "Tích hợp Didit Age Estimation độc lập API, ước tính tuổi của một người từ hình ảnh khuôn mặt. Sử dụng khi người dùng muốn ước tính tuổi, xác minh tuổi, triển khai kiểm soát độ tuổi, kiểm tra xem ai đó có trên 18/21 tuổi không, thực hiện xác minh tuổi để đảm bảo tuân thủ hoặc phát hiện tuổi bằng phân tích khuôn mặt với Didit. Bao gồm kiểm tra liveness thụ động. Hỗ trợ ngưỡng có thể cấu hình, ước tính tuổi thích ứng thông qua dự phòng xác minh danh tính và giới hạn độ tuổi theo từng quốc gia."
 version: 1.0.0
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: Technical Documentation Engine
 description: 完整的技术文档系统——从规划到维护。涵盖自述文件、API 文档、指南、架构文档、运行手册和开发人员门户。包括模板、质量评分和自动化。
+description_en: "Complete technical documentation system – from planning to maintenance. Covers readme files, API documentation, guides, architecture documentation, runbooks, and developer portal. Includes templates, quality scoring and automation."
+description_ar: "نظام التوثيق الفني الكامل – من التخطيط إلى الصيانة. يغطي الملفات التمهيدية، ووثائق API، والأدلة، ووثائق الهندسة المعمارية، وسجلات التشغيل، وبوابة المطور. يتضمن القوالب وتسجيل الجودة والأتمتة."
+description_ms: "Sistem dokumentasi teknikal lengkap — daripada perancangan hingga penyelenggaraan. Merangkumi fail README, dokumentasi API, panduan, dokumentasi seni bina, buku panduan operasi dan portal pembangun. Termasuk templat, penilaian kualiti dan automasi."
+description_vi: "Hệ thống tài liệu kỹ thuật hoàn chỉnh — từ lập kế hoạch đến bảo trì. Bao gồm tệp README, tài liệu API, hướng dẫn, tài liệu kiến trúc, runbook và cổng thông tin nhà phát triển. Gồm mẫu, chấm điểm chất lượng và tự động hóa."
 metadata:
   category: writing
   skills: ["documentation", "technical-writing", "api-docs", "readme", "devdocs", "runbooks"]

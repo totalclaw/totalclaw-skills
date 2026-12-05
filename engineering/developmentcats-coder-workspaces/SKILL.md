@@ -1,6 +1,10 @@
 ---
 name: coder-workspaces
 description: 通过 CLI 管理 Coder 工作区和 AI 编码代理任务。列出、创建、启动、停止和删除工作区。通过 SSH 进入工作区以运行命令。使用 Claude Code、Aider 或其他代理创建和监控 AI 编码任务。
+description_en: "Coder Workspace and AI coding agent tasks are managed through CLI. List, create, start, stop and delete Workspace. SSH into Workspace to run the command. Create and monitor AI coding tasks using Claude Code, Aider, or other agents."
+description_ar: "تتم إدارة مهام Coder مساحة العمل ووكيل ترميز الذكاء الاصطناعي من خلال CLI. قم بإدراج وإنشاء وبدء وإيقاف وحذف مساحة العمل. SSH إلى مساحة العمل لتشغيل الأمر. قم بإنشاء ومراقبة مهام ترميز الذكاء الاصطناعي باستخدام Claude Code أو Aider أو وكلاء آخرين."
+description_ms: "Urus Coder Ruang Kerja dan tugas ejen pengekodan AI melalui CLI. Senaraikan, cipta, mulakan, hentikan dan padamkan Ruang Kerja. SSH ke dalam Ruang Kerja untuk menjalankan arahan. Cipta dan pantau tugas pengekodan AI menggunakan Claude Code, Aider atau ejen lain."
+description_vi: "Quản lý Coder Không gian làm việc và tác vụ tác nhân mã hóa AI thông qua CLI. Liệt kê, tạo, khởi động, dừng và xóa Không gian làm việc. SSH vào Không gian làm việc để chạy lệnh. Tạo và giám sát tác vụ mã hóa AI bằng Claude Code, Aider hoặc tác nhân khác."
 metadata:
   openclaw:
     emoji: "🏗️"

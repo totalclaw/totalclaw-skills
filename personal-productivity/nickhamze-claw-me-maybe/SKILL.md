@@ -3,6 +3,10 @@ name: claw-me-maybe
 version: 1.2.0
 description: |
   Clawdbot 的蜂鸣器集成。通过 Beeper Desktop API 在 WhatsApp、Telegram、Signal、Discord、Slack、Instagram、iMessage、LinkedIn、Facebook Messenger、Google Messages 上发送消息和搜索聊天。反应、提醒、附件、标记为已读。统一的多平台消息自动化——只需询问即可。
+description_en: "Beeper integration for Clawdbot. Send messages and search chats across WhatsApp, Telegram, Signal, Discord, Slack, Instagram, iMessage, LinkedIn, Facebook Messenger, and Google Messages via Beeper Desktop API. Reactions, reminders, attachments, mark as read. Unified multi-platform messaging automation — just ask."
+description_ar: "تكامل Beeper مع Clawdbot. إرسال الرسائل والبحث في المحادثات عبر WhatsApp و Telegram وSignal و Discord و Slack وInstagram وiMessage وLinkedIn وFacebook Messenger وGoogle Messages عبر Beeper Desktop API. التفاعلات والتذكيرات والمرفقات والعلامة كمقروء. أتمتة موحدة للرسائل عبر منصات متعددة — فقط اسأل."
+description_ms: "Integrasi Beeper untuk Clawdbot. Hantar mesej dan cari sembang merentas WhatsApp, Telegram, Signal, Discord, Slack, Instagram, iMessage, LinkedIn, Facebook Messenger, Google Messages melalui Beeper Desktop API. Reaksi, peringatan, lampiran, tanda sebagai dibaca. Automasi pemesejan berbilang platform bersatu — cukup tanya sahaja."
+description_vi: "Tích hợp Beeper cho Clawdbot. Gửi tin nhắn và tìm kiếm trò chuyện trên WhatsApp, Telegram, Signal, Discord, Slack, Instagram, iMessage, LinkedIn, Facebook Messenger, Google Messages qua Beeper Desktop API. Thả cảm xúc, nhắc nhở, tệp đính kèm, đánh dấu đã đọc. Tự động hóa nhắn tin đa nền tảng thống nhất — chỉ cần hỏi."
 author: nickhamze
 keywords: Beeper, messaging, WhatsApp, Telegram, Signal, Discord, Slack, Instagram, iMessage, LinkedIn, Facebook Messenger, Google Messages, Google Chat, chat automation, unified messaging, Desktop API, send messages, search messages, reactions, reminders, multi-platform, cross-platform messaging, chat search, message history, unread messages
 metadata: {"clawdbot":{"emoji":"📟","skillKey":"claw-me-maybe","requires":{"bins":["curl"]},"homepage":"https://www.beeper.com","defaultEnv":{"BEEPER_API_URL":"http://localhost:23373"}}}

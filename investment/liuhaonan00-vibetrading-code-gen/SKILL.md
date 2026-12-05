@@ -2,6 +2,10 @@
 name: vibetrading-code-gen
 description: |
   根据自然语言提示生成可执行的 Hyperliquid 交易策略代码。当用户想要根据其交易想法、技术指标或 VibeTrading 信号为 Hyperliquid 交易所创建自动交易策略时使用。该技能使用实际的 Hyperliquid API 包装器生成完整的 Python 代码，并具有正确的错误处理、日志记录和配置。
+description_en: "Generate executable Hyperliquid trading strategy code from natural language prompts. Use when users want to create automated trading strategies for the Hyperliquid exchange based on their trading ideas, technical indicators, or VibeTrading signals. This skill generates complete Python code using the actual Hyperliquid API wrapper, with proper error handling, logging, and configuration."
+description_ar: "توليد كود استراتيجية تداول Hyperliquid قابل للتنفيذ بناءً على مطالبة باللغة الطبيعية. يُستخدم عندما يريد المستخدم إنشاء استراتيجية تداول آلية لتبادل Hyperliquid بناءً على أفكاره التداولية أو المؤشرات الفنية أو إشارات VibeTrading. تولّد هذه المهارة كود Python كاملًا باستخدام غلاف API الفعلي لـ Hyperliquid، مع معالجة أخطاء وتسجيل وإعدادات صحيحة."
+description_ms: "Jana kod strategi dagangan Hyperliquid yang boleh dilaksanakan berdasarkan gesaan bahasa semula jadi. Digunakan apabila pengguna ingin mencipta strategi dagangan automatik untuk bursa Hyperliquid berdasarkan idea dagangan, penunjuk teknikal atau isyarat VibeTrading mereka. Kemahiran ini menjana kod Python lengkap menggunakan pembalut API Hyperliquid sebenar, dengan pengendalian ralat, pengelogan dan konfigurasi yang betul."
+description_vi: "Tạo mã chiến lược giao dịch Hyperliquid có thể thực thi dựa trên lời nhắc ngôn ngữ tự nhiên. Sử dụng khi người dùng muốn tạo chiến lược giao dịch tự động cho sàn Hyperliquid dựa trên ý tưởng giao dịch, chỉ báo kỹ thuật hoặc tín hiệu VibeTrading của họ. Kỹ năng này tạo mã Python hoàn chỉnh bằng trình bao API Hyperliquid thực tế, với xử lý lỗi, ghi log và cấu hình đúng đắn."
 metadata:
   {
     "openclaw":

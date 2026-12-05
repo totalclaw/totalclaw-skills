@@ -1,6 +1,10 @@
 ---
 name: supabase
 description: 连接到 Supabase 进行数据库操作、向量搜索和存储。用于存储数据、运行 SQL 查询、使用 pgvector 进行相似性搜索以及管理表。触发涉及数据库、向量存储、嵌入或 Supabase 的请求。
+description_en: "Connect to Supabase for database operations, vector searches and storage. Used to store data, run SQL queries, use pgvector for similarity searches, and manage tables. Trigger requests involving databases, vector stores, embeddings, or Supabase."
+description_ar: "اتصل بـ Supabase لعمليات قاعدة البيانات وعمليات البحث عن المتجهات والتخزين. يُستخدم لتخزين البيانات، وتشغيل استعلامات SQL، واستخدام pgvector لعمليات بحث التشابه، وإدارة الجداول. تشغيل الطلبات التي تتضمن قواعد البيانات أو مخازن المتجهات أو التضمينات أو Supabase."
+description_ms: "Sambung ke Supabase untuk operasi pangkalan data, carian vektor dan storan. Digunakan untuk menyimpan data, menjalankan pertanyaan SQL, menggunakan pgvector untuk carian kesamaan dan mengurus jadual. Mencetuskan permintaan yang melibatkan pangkalan data, storan vektor, embedding atau Supabase."
+description_vi: "Kết nối với Supabase để thao tác cơ sở dữ liệu, tìm kiếm vector và lưu trữ. Dùng để lưu dữ liệu, chạy truy vấn SQL, tìm kiếm tương đồng bằng pgvector và quản lý bảng. Kích hoạt cho các yêu cầu liên quan đến cơ sở dữ liệu, lưu trữ vector, embedding hoặc Supabase."
 metadata: {"clawdbot":{"requires":{"env":["SUPABASE_URL","SUPABASE_SERVICE_KEY"]}}}
 ---
 

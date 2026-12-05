@@ -1,6 +1,10 @@
 ---
 name: youtube-watcher
 description: Fetch and read transcripts from YouTube videos. Use when you need to summarize a video, answer questions about its content, or extract information from it.
+description_zh: "获取并阅读 YouTube 视频的转录文本。当你需要总结视频、回答有关其内容的问题或从中提取信息时使用。"
+description_ar: "اجلب نصوص فيديوهات YouTube واقرأها. استخدمها عندما تحتاج إلى تلخيص فيديو أو الإجابة عن أسئلة حول محتواه أو استخراج معلومات منه."
+description_ms: "Ambil dan baca transkrip daripada video YouTube. Gunakan apabila anda perlu meringkaskan video, menjawab soalan tentang kandungannya atau mengekstrak maklumat daripadanya."
+description_vi: "Tải và đọc bản ghi từ video YouTube. Dùng khi cần tóm tắt video, trả lời câu hỏi về nội dung hoặc trích xuất thông tin từ đó."
 author: michael gathara
 version: 1.0.0
 triggers:

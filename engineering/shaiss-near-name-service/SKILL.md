@@ -1,6 +1,10 @@
 ---
 name: near-name-service
 description: 管理 NEAR 名称服务（.near 域）- 检查可用性、注册、解析和管理名称。
+description_en: "Manage NEAR Name Service (.near domains) - Check availability, register, resolve and manage names."
+description_ar: "إدارة خدمة NEAR Name (النطاقات القريبة) - التحقق من توفر الأسماء وتسجيلها وحلها وإدارتها."
+description_ms: "Urus Perkhidmatan Nama NEAR (domain .near) - semak ketersediaan, daftar, selesaikan dan urus nama."
+description_vi: "Quản lý dịch vụ tên NEAR (tên miền .near) - kiểm tra tính khả dụng, đăng ký, phân giải và quản lý tên."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: arena-system
 description: 人工智能代理的对抗性自我改进。通过特工与反特工辩论循环减少幻觉。
+description_en: "Adversarial self-improvement of artificial intelligence agents. Reducing hallucinations through agent vs. counter-agent debate loops."
+description_ar: "التحسين الذاتي العدائي لعملاء الذكاء الاصطناعي. الحد من الهلوسة من خلال حلقات النقاش بين الوكيل والوكيل المضاد."
+description_ms: "Penambahbaikan kendiri adversari untuk ejen AI. Mengurangkan halusinasi melalui gelung perdebatan ejen lawan ejen."
+description_vi: "Tự cải thiện đối kháng của tác nhân AI. Giảm ảo giác thông qua vòng tranh luận tác nhân và phản tác nhân."
 
 ---
 

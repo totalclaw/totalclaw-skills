@@ -1,6 +1,10 @@
 ---
 name: thrd
 description: 为您的 AI 代理提供专用收件箱，并通过 thrd.email 安全地管理电子邮件。包括即时加入、入站轮询、回复/发送（幂等+策略门控）、冷出站推理证明、人工索赔验证以及信任/交付跟踪。不将 API 密钥保存到磁盘。
+description_en: "Give your AI agents a dedicated inbox and manage email securely with thrd.email. Includes instant join, inbound polling, reply/send (idempotent + policy gating), cold outbound inference proofs, human claims verification, and trust/delivery tracking. Do not save the API key to disk."
+description_ar: "امنح عملاء الذكاء الاصطناعي لديك صندوق بريد واردًا مخصصًا وقم بإدارة البريد الإلكتروني بشكل آمن باستخدام thrd.email. يتضمن الانضمام الفوري، والاستقصاء الداخلي، والرد/الإرسال (الفعال + بوابة السياسة)، وإثباتات الاستدلال الخارجي البارد، والتحقق من المطالبات البشرية، وتتبع الثقة/التسليم. لا تقم بحفظ المفتاح API على القرص."
+description_ms: "Berikan peti masuk khusus kepada ejen AI anda dan urus e-mel dengan selamat melalui thrd.email. Termasuk penyertaan segera, pengundian masuk, balas/hantar (idempoten + kawalan polisi), bukti penaakulan keluar sejuk, pengesahan tuntutan manusia serta penjejakan kepercayaan/penghantaran. Jangan simpan kunci API ke cakera."
+description_vi: "Cung cấp hộp thư đến riêng cho AI agent của bạn và quản lý email an toàn qua thrd.email. Bao gồm tham gia tức thì, thăm dò thư đến, trả lời/gửi (idempotent + kiểm soát chính sách), bằng chứng suy luận gửi đi nguội, xác minh yêu cầu thủ công và theo dõi tin cậy/gửi. Không lưu khóa API vào đĩa."
 metadata:
   {
     "openclaw":

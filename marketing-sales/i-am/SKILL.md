@@ -2,6 +2,10 @@
 name: i-am
 version: 4.0.1
 description: 简单的性格分析。将 SKILL.md 与嵌入式代码合并。 AI引导安装和IM自适应文件发送。
+description_en: "Simple character analysis. Merge SKILL.md with the embedded code. AI guided installation and IM adaptive file sending."
+description_ar: "تحليل بسيط للشخصية قم بدمج SKILL.md مع الكود المضمن. التثبيت الموجه بالذكاء الاصطناعي وإرسال الملفات التكيفية عبر الرسائل الفورية."
+description_ms: "Analisis personaliti ringkas. Gabungkan SKILL.md dengan kod terbenam. Pemasangan berpandu AI dan penghantaran fail adaptif IM."
+description_vi: "Phân tích tính cách đơn giản. Gộp SKILL.md với mã nhúng. AI hướng dẫn cài đặt và gửi tệp thích ứng IM."
 license: MIT
 ---
 

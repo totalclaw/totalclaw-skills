@@ -1,6 +1,10 @@
 ---
 name: meshy-3d-agent
 description: Generate 3D models, textures, images, rig characters, animate them, and prepare for 3D printing using the Meshy AI API. Handles API key detection, task creation, polling, downloading, and full 3D print pipeline with slicer integration. Use when the user asks to create 3D models, convert text/images to 3D, texture models, rig or animate characters, 3D print a model, or interact with the Meshy API.
+description_zh: "使用 Meshy AI API 生成 3D 模型、纹理、图像，为角色绑定骨骼、制作动画，并为 3D 打印做准备。处理 API 密钥检测、任务创建、轮询、下载，以及集成切片软件的完整 3D 打印流程。适用于用户要求创建 3D 模型、将文本/图像转换为 3D、为模型添加纹理、为角色绑定骨骼或制作动画、3D 打印模型，或与 Meshy API 交互。"
+description_ar: "إنشاء نماذج ثلاثية الأبعاد ونسيج وصور، وتجهيز الشخصيات بالهياكل، وتحريكها، والتحضير للطباعة ثلاثية الأبعاد باستخدام واجهة Meshy AI. يتولى كشف مفتاح API، وإنشاء المهام، والاستقصاء الدوري، والتنزيل، وخط إنتاج الطباعة ثلاثية الأبعاد الكامل مع تكامل أداة التقطيع. استخدمه عندما يطلب المستخدم إنشاء نماذج ثلاثية الأبعاد، أو تحويل النص/الصور إلى ثلاثي الأبعاد، أو إضافة نسيج للنماذج، أو تجهيز الشخصيات بالهياكل أو تحريكها، أو طباعة نموذج ثلاثي الأبعاد، أو التفاعل مع واجهة Meshy API."
+description_ms: "Jana model 3D, tekstur, imej, rig watak, animasikan mereka dan sediakan untuk percetakan 3D menggunakan API Meshy AI. Mengendalikan pengesanan kunci API, penciptaan tugas, pengundian, muat turun dan saluran paip percetakan 3D penuh dengan integrasi slicer. Gunakan apabila pengguna meminta untuk mencipta model 3D, menukar teks/imej kepada 3D, tekstur model, rig atau animasi watak, mencetak model 3D atau berinteraksi dengan API Meshy."
+description_vi: "Tạo mô hình 3D, kết cấu, hình ảnh, rig nhân vật, tạo hoạt ảnh và chuẩn bị in 3D bằng API Meshy AI. Xử lý phát hiện khóa API, tạo tác vụ, thăm dò, tải xuống và toàn bộ quy trình in 3D tích hợp slicer. Dùng khi người dùng yêu cầu tạo mô hình 3D, chuyển văn bản/hình ảnh sang 3D, tạo kết cấu mô hình, rig hoặc tạo hoạt ảnh nhân vật, in 3D mô hình hoặc tương tác với API Meshy."
 license: MIT-0
 compatibility: Requires Python 3 with requests package. Compatible with OpenClaw and all Agent Skills tools.
 metadata:

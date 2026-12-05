@@ -1,6 +1,10 @@
 ---
 name: finally-offline-culture
 description: 通过 MCP 浏览文化文章并生成个性化 HTML 新闻通讯
+description_en: "Browse cultural articles and generate a personalized HTML newsletter via MCP"
+description_ar: "تصفح المقالات الثقافية وقم بإنشاء رسالة إخبارية مخصصة بتنسيق HTML عبر MCP"
+description_ms: "Layari artikel budaya dan jana surat berita HTML peribadi melalui MCP"
+description_vi: "Duyệt các bài viết văn hóa và tạo bản tin HTML được cá nhân hóa thông qua MCP"
 
 ---
 

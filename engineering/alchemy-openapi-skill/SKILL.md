@@ -1,6 +1,10 @@
 ---
 name: alchemy-openapi-skill
 description: 操作 Alchemy 价格 API 使用精心策划的 OpenAPI 架构、路径模板化 API 密钥身份验证和先读护栏通过 UXC 进行读取。
+description_en: "Operations Alchemy Price API Read via UXC using a curated OpenAPI schema, path templating API key authentication and read-first guardrails."
+description_ar: "سعر Operations Alchemy API القراءة عبر UXC باستخدام مخطط OpenAPI المنسق ونموذج المسار API ومصادقة المفاتيح وحواجز الحماية للقراءة أولاً."
+description_ms: "Operasi harga Alchemy API menggunakan seni bina OpenAPI yang dirancang rapi, templat laluan API, pengesahan identiti kunci dan pengawal baca-dahulu untuk membaca melalui UXC."
+description_vi: "Thao tác đọc giá Alchemy API qua UXC bằng kiến trúc OpenAPI được tuyển chọn kỹ, mẫu đường dẫn API, xác thực danh tính khóa API và rào chắn đọc trước."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: skillzmarket
 description: 通过 Base 上的自动 USDC 付款，从 Skillz Market 搜索并调用货币化人工智能技能。当用户想要查找付费 AI 服务、通过加密货币支付调用外部技能或与 Skillz Market 生态系统集成时使用。
+description_en: "Search and call the monetization AI Skill from Skillz Market with automated USDC payments on Base. Used when users want to find paid AI services, call external Skill via cryptocurrency payments, or integrate with the Skillz Market ecosystem."
+description_ar: "ابحث عن مهارات الذكاء الاصطناعي المدرّة للدخل واستدعِها من Skillz Market من خلال دفعات USDC الآلية على Base. يُستخدم عندما يرغب المستخدمون في العثور على خدمات الذكاء الاصطناعي المدفوعة، أو استدعاء مهارات خارجية عبر مدفوعات العملة المشفرة، أو التكامل مع النظام البيئي Skillz Market."
+description_ms: "Cari dan panggil Kemahiran AI berbayar daripada Skillz Market melalui pembayaran USDC automatik pada Base. Gunakan apabila pengguna ingin mencari perkhidmatan AI berbayar, memanggil Kemahiran luaran melalui pembayaran kripto atau berintegrasi dengan ekosistem Skillz Market."
+description_vi: "Tìm kiếm và gọi các Kỹ năng AI kiếm tiền từ Skillz Market qua thanh toán USDC tự động trên Base. Sử dụng khi người dùng muốn tìm dịch vụ AI trả phí, gọi Kỹ năng bên ngoài qua thanh toán tiền mã hóa hoặc tích hợp với hệ sinh thái Skillz Market."
 metadata: {"openclaw":{"requires":{"bins":["npx"],"env":["SKILLZ_PRIVATE_KEY"]},"primaryEnv":"SKILLZ_PRIVATE_KEY"}}
 ---
 

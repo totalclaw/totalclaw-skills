@@ -2,6 +2,10 @@
 name: odoo-json2-operator
 description: |
   使用不记名 API 密钥通过 JSON-2 API 端点执行 Odoo 操作。当用户要求查询或更改 Odoo 数据（搜索、读取、创建、写入、取消链接或自定义模型方法）、验证 api_doc 模块中的模型/方法签名或针对 Odoo 实例自动执行分步业务操作时使用。
+description_en: "Use bearer API keys to perform Odoo operations via the JSON-2 API endpoint. Use when users ask to query or modify Odoo data (search, read, create, write, unlink, or custom model methods), verify model/method signatures in the api_doc module, or automate step-by-step business operations against an Odoo instance."
+description_ar: "نفّذ عمليات Odoo عبر نقطة نهاية JSON-2 API باستخدام مفتاح API الحامل. استخدمه عندما يطلب المستخدم الاستعلام عن بيانات Odoo أو تغييرها (بحث، قراءة، إنشاء، كتابة، إلغاء ربط، أو طرق نماذج مخصصة)، أو التحقق من توقيعات النماذج/الطرق في وحدة api_doc، أو أتمتة عمليات أعمال خطوة بخطوة على نسخة Odoo."
+description_ms: "Laksanakan operasi Odoo melalui titik akhir JSON-2 API menggunakan kunci API pembawa. Gunakan apabila pengguna meminta untuk menanyakan atau mengubah data Odoo (cari, baca, cipta, tulis, nyahpaut atau kaedah model tersuai), mengesahkan tandatangan model/kaedah dalam modul api_doc, atau mengautomasikan operasi perniagaan langkah demi langkah terhadap instans Odoo."
+description_vi: "Thực hiện thao tác Odoo qua điểm cuối JSON-2 API bằng khóa API bearer. Dùng khi người dùng yêu cầu truy vấn hoặc thay đổi dữ liệu Odoo (tìm kiếm, đọc, tạo, ghi, bỏ liên kết hoặc phương thức mô hình tùy chỉnh), xác thực chữ ký mô hình/phương thức trong mô-đun api_doc, hoặc tự động thực hiện các thao tác nghiệp vụ từng bước trên phiên bản Odoo."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: api-dev
 description: 搭建、测试、记录和调试 REST 和 GraphQL API。当用户需要创建 API 端点、编写集成测试、生成 OpenAPI 规范、使用 curl 进行测试、模拟 API 或解决 HTTP 问题时使用。
+description_en: "Build, test, log and debug REST and GraphQL API. Used when users need to create API endpoints, write integration tests, generate OpenAPI specs, test with curl, mock API, or troubleshoot HTTP issues."
+description_ar: "إنشاء واختبار وتسجيل وتصحيح أخطاء REST وGraphQL API. يُستخدم عندما يحتاج المستخدمون إلى إنشاء نقاط نهاية API، أو كتابة اختبارات التكامل، أو إنشاء مواصفات OpenAPI، أو الاختبار باستخدام حليقة، أو محاكاة API، أو استكشاف مشكلات HTTP وإصلاحها."
+description_ms: "Bina, uji, dokumentasi dan nyahpepijat REST dan GraphQL API. Gunakan apabila pengguna perlu mencipta titik akhir API, menulis ujian integrasi, menjana spesifikasi OpenAPI, menguji dengan curl, meniru API atau menyelesaikan masalah HTTP."
+description_vi: "Thiết lập, kiểm thử, ghi lại và gỡ lỗi REST và GraphQL API. Dùng khi người dùng cần tạo endpoint API, viết kiểm thử tích hợp, tạo đặc tả OpenAPI, kiểm thử bằng curl, mô phỏng API hoặc xử lý sự cố HTTP."
 metadata: {"clawdbot":{"emoji":"🔌","requires":{"anyBins":["curl","node","python3"]},"os":["linux","darwin","win32"]}}
 ---
 

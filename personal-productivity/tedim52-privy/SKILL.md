@@ -1,6 +1,10 @@
 ---
 name: privy
 description: 使用 Privy 创建和管理代理钱包。用于以太坊、Solana 和其他链上的自主链上交易、钱包创建、策略管理和交易执行。触发涉及人工智能代理的加密钱包、服务器端钱包操作或自主交易执行的请求。
+description_en: "Create and manage proxy wallets using Privy. For autonomous on-chain transactions, wallet creation, strategy management and trade execution on Ethereum, Solana and other chains. Requests that trigger cryptographic wallets, server-side wallet operations, or autonomous transaction execution involving artificial intelligence agents."
+description_ar: "إنشاء وإدارة محافظ الوكيل باستخدام Privy. للمعاملات المستقلة عبر السلسلة وإنشاء المحفظة وإدارة الإستراتيجية وتنفيذ التجارة على Ethereum وSolana والسلاسل الأخرى. الطلبات التي تؤدي إلى تشغيل محافظ التشفير، أو عمليات المحفظة من جانب الخادم، أو تنفيذ المعاملات المستقلة التي تتضمن وكلاء الذكاء الاصطناعي."
+description_ms: "Cipta dan urus dompet agen menggunakan Privy. Untuk transaksi on-chain autonomi pada Ethereum, Solana dan rantaian lain, penciptaan dompet, pengurusan strategi dan pelaksanaan transaksi. Mencetuskan permintaan yang melibatkan dompet kripto agen AI, operasi dompet sebelah pelayan atau pelaksanaan transaksi autonomi."
+description_vi: "Sử dụng Privy để tạo và quản lý ví tác nhân. Dùng cho giao dịch trên chuỗi tự chủ trên Ethereum, Solana và các chuỗi khác, tạo ví, quản lý chính sách và thực thi giao dịch. Kích hoạt các yêu cầu liên quan đến ví tiền mã hóa của tác nhân AI, thao tác ví phía máy chủ hoặc thực thi giao dịch tự chủ."
 
 ---
 

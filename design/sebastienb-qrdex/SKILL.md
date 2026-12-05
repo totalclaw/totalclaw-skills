@@ -2,6 +2,10 @@
 name: qrdex
 description: |
   使用 QRdex.io REST API 创建、管理和跟踪 QR 码。在处理 QR 码生成、使用 QR 码缩短 URL、WiFi QR 码、电子邮件/SMS/WhatsApp QR 码、扫描跟踪或任何 QRdex.io 操作时使用。支持所有 QR 类型（网址、电子邮件、电话、短信、whatsapp、wifi），并具有可定制的颜色和形状。
+description_en: "Create, manage, and track QR codes with the QRdex.io REST API. Use when handling QR code generation, URL shortening with QR codes, WiFi QR codes, email/SMS/WhatsApp QR codes, scan tracking, or any QRdex.io operation. Supports all QR types (URL, email, phone, SMS, WhatsApp, WiFi) with customizable colors and shapes."
+description_ar: "استخدم QRdex.io REST API لإنشاء رموز QR وإدارتها وتتبعها. استخدمه عند التعامل مع إنشاء رموز QR، أو تقصير URL برموز QR، أو رموز QR لـ WiFi، أو رموز QR للبريد الإلكتروني/SMS/WhatsApp، أو تتبع المسح، أو أي عملية على QRdex.io. يدعم جميع أنواع QR (URL، بريد إلكتروني، هاتف، SMS، whatsapp، wifi) مع ألوان وأشكال قابلة للتخصيص."
+description_ms: "Gunakan REST API QRdex.io untuk mencipta, mengurus dan menjejak kod QR. Gunakan semasa mengendalikan penjanaan kod QR, memendekkan URL dengan kod QR, kod QR WiFi, kod QR e-mel/SMS/WhatsApp, penjejakan imbasan atau sebarang operasi QRdex.io. Menyokong semua jenis QR (URL, e-mel, telefon, SMS, whatsapp, wifi) dengan warna dan bentuk yang boleh disesuaikan."
+description_vi: "Sử dụng REST API của QRdex.io để tạo, quản lý và theo dõi mã QR. Dùng khi xử lý tạo mã QR, rút ngắn URL bằng mã QR, mã QR WiFi, mã QR email/SMS/WhatsApp, theo dõi quét hoặc bất kỳ thao tác QRdex.io nào. Hỗ trợ tất cả loại QR (URL, email, điện thoại, SMS, whatsapp, wifi) với màu sắc và hình dạng tùy chỉnh."
 
 ---
 

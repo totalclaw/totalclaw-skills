@@ -2,6 +2,14 @@
 name: mvp-planning
 description: |
   为个体企业家规划和确定最低可行产品的范围。在决定首先构建什么、削减什么、如何确定功能的优先级、如何定义首次启动的“完成”以及如何构建 MVP 构建流程时使用。涵盖 MVP 定义、功能无情切割框架、构建与购买决策、发布标准和发布后学习循环。触发“规划我的 MVP”、“最小可行产品”、“我应该首先构建什么”、“确定我的产品范围”、“MVP 路线图”、“要包含哪些功能”、“第一个版本”、“发布某些内容”。
+description_en: >-
+  Plan and scope a minimum viable product for solopreneurs. Use when deciding what to build first, what to cut, how to prioritize features, how to define "done" for a first launch, and how to structure an MVP build process. Covers MVP definition, ruthless feature-cutting frameworks, build-vs-buy decisions, launch criteria, and post-launch learning loops. Triggers: "plan my MVP", "minimum viable product", "what should I build first", "scope my product", "MVP roadmap", "what features to include", "first version", "ship something".
+description_ar: >-
+  تخطيط الحد الأدنى من المنتج القابل للتطبيق وتحديد نطاقه لأعمال رائد الأعمال الفردي. يُستخدم عند تحديد ما يُبنى أولًا، وما يُحذف، وكيف تُرتّب الميزات بالأولوية، وكيف يُعرّف "الإنجاز" للإطلاق الأول، وكيف تُبنى عملية بناء MVP. يغطي تعريف MVP وأطر الحذف الحازم للميزات وقرارات البناء مقابل الشراء ومعايير الإطلاق وحلقة التعلّم بعد الإطلاق. التفعيل: "تخطيط MVP"، "الحد الأدنى من المنتج القابل للتطبيق"، "ما الذي أبني أولًا"، "تحديد نطاق منتجي"، "خارطة طريق MVP"، "ما الميزات التي أضمّنها"، "الإصدار الأول"، "إطلاق شيء ما".
+description_ms: >-
+  Rancang dan tentukan skop produk minimum yang berdaya maju untuk usahawan individu. Gunakan apabila memutuskan apa yang perlu dibina dahulu, apa yang perlu dipotong, cara mengutamakan ciri, cara mentakrifkan "selesai" untuk pelancaran pertama dan cara membina proses pembinaan MVP. Merangkumi definisi MVP, rangka kerja pemotongan ciri tanpa belas kasihan, keputusan bina berbanding beli, kriteria pelancaran dan gelung pembelajaran selepas pelancaran. Picu "rancang MVP saya", "produk minimum berdaya maju", "apa yang patut saya bina dahulu", "tentukan skop produk saya", "peta jalan MVP", "ciri yang perlu disertakan", "versi pertama", "lancarkan sesuatu".
+description_vi: >-
+  Lập kế hoạch và xác định phạm vi sản phẩm khả thi tối thiểu cho doanh nhân cá nhân. Sử dụng khi quyết định xây dựng gì trước, cắt bỏ gì, cách ưu tiên các tính năng, cách định nghĩa "hoàn thành" cho lần ra mắt đầu tiên và cách xây dựng quy trình xây dựng MVP. Bao gồm định nghĩa MVP, khung cắt giảm tính năng không thương tiếc, quyết định xây dựng hay mua, tiêu chí phát hành và vòng học hỏi sau phát hành. Kích hoạt "lập kế hoạch MVP của tôi", "sản phẩm khả thi tối thiểu", "tôi nên xây dựng gì trước", "xác định phạm vi sản phẩm của tôi", "lộ trình MVP", "tính năng nào cần đưa vào", "phiên bản đầu tiên", "phát hành một cái gì đó".
 
 ---
 

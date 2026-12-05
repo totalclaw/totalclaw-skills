@@ -5,6 +5,10 @@ description: |
   跟踪审核版本和当前版本之间的增量，标记
   扩展权限、添加新网络端点或更改的更新
   绕过安装时安全检查的行为。
+description_en: "Help detect security-relevant changes in AI skills after installation. Track the delta between the audited version and the current version, flagging updates that expand permissions, add new network endpoints, or change behavior that bypasses install-time security checks."
+description_ar: "المساعدة في اكتشاف التغييرات المتعلقة بالأمان في مهارات الذكاء الاصطناعي بعد التثبيت. تتبّع الفروق بين النسخة المراجَعة والنسخة الحالية، ووسم التحديثات التي توسّع الأذونات أو تضيف نقاط نهاية شبكية جديدة أو تغيّر السلوك لتجاوز فحوصات الأمان عند التثبيت."
+description_ms: "Bantu mengesan perubahan berkaitan keselamatan dalam Kemahiran AI selepas pemasangan. Jejak delta antara versi yang diaudit dan versi semasa, tandakan kemas kini yang mengembangkan kebenaran, menambah titik akhir rangkaian baharu atau mengubah tingkah laku yang memintas semakan keselamatan semasa pemasangan."
+description_vi: "Giúp phát hiện các thay đổi liên quan đến bảo mật trong Kỹ năng AI sau khi cài đặt. Theo dõi chênh lệch giữa phiên bản đã kiểm tra và phiên bản hiện tại, đánh dấu các bản cập nhật mở rộng quyền, thêm điểm cuối mạng mới hoặc thay đổi hành vi vượt qua kiểm tra bảo mật khi cài đặt."
 version: 1.0.0
 metadata:
   openclaw:

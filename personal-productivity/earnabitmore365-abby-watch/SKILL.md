@@ -1,6 +1,10 @@
 ---
 name: abby-watch
 description: 艾比的简单时间显示。当您需要知道当前时间或倒计时到特定时间时使用。
+description_en: "Abby's simple time display. Use when you need to know the current time or count down to a specific time."
+description_ar: "عرض الوقت البسيط لآبي. استخدمه عندما تحتاج إلى معرفة الوقت الحالي أو العد التنازلي لوقت محدد."
+description_ms: "Paparan masa ringkas Abby. Gunakan apabila anda perlu tahu masa semasa atau kira detik ke masa tertentu."
+description_vi: "Hiển thị thời gian đơn giản của Abby. Dùng khi bạn cần biết thời gian hiện tại hoặc đếm ngược đến một thời điểm cụ thể."
 
 ---
 

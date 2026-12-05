@@ -6,6 +6,10 @@ description: |
   唤醒词（openWakeWord）→实时VAD→whisper.cpp GPU STT→LLM→Piper TTS。
   包括动态环境噪声校准、对话历史记录和 ReSpeaker LED 反馈。
   使用 ReSpeaker USB 麦克风阵列在 Jetson Xavier NX（sm_72、JetPack 5.1.4）上进行测试。
+description_en: "Fully offline, CUDA-accelerated local voice assistant pipeline for NVIDIA Jetson. Wake word (openWakeWord) → real-time VAD → whisper.cpp GPU STT → LLM → Piper TTS. Includes dynamic ambient noise calibration, conversation history, and ReSpeaker LED feedback. Tested on Jetson Xavier NX (sm_72, JetPack 5.1.4) with ReSpeaker USB mic array."
+description_ar: "خط أنابيب مساعد صوتي محلي مُسرّع بـ CUDA ويعمل دون اتصال بالكامل لـ NVIDIA Jetson. كلمة التنبيه (openWakeWord) → VAD فوري → whisper.cpp GPU STT → LLM → Piper TTS. يشمل معايرة ديناميكية لضوضاء البيئة، وسجل المحادثة، وتغذية راجعة عبر LED لـ ReSpeaker. تم اختباره باستخدام مصفوفة ميكروفون ReSpeaker USB على Jetson Xavier NX (sm_72، JetPack 5.1.4)."
+description_ms: "Saluran pembantu suara setempat yang dipercepat CUDA dan berfungsi sepenuhnya luar talian untuk NVIDIA Jetson. Kata bangun (openWakeWord) → VAD masa nyata → whisper.cpp GPU STT → LLM → Piper TTS. Termasuk penentukuran hingar persekitaran dinamik, sejarah Sembang dan maklum balas LED ReSpeaker. Diuji pada Jetson Xavier NX (sm_72, JetPack 5.1.4) menggunakan tatasusunan mikrofon USB ReSpeaker."
+description_vi: "Đường ống trợ lý giọng nói cục bộ hoàn toàn ngoại tuyến, tăng tốc CUDA cho NVIDIA Jetson. Từ đánh thức (openWakeWord) → VAD thời gian thực → whisper.cpp GPU STT → LLM → Piper TTS. Bao gồm hiệu chuẩn nhiễu môi trường động, lịch sử Trò chuyện và phản hồi LED ReSpeaker. Đã kiểm thử trên Jetson Xavier NX (sm_72, JetPack 5.1.4) với mảng micrô USB ReSpeaker."
 metadata:
   openclaw:
     emoji: "🎙️"

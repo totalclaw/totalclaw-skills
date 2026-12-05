@@ -2,6 +2,10 @@
 name: agent-access-control
 description: |
   AI 代理的分层陌生人访问控制。在设置联系人权限、处理未知发件人、管理批准的联系人或在消息传递平台（WhatsApp、Telegram、Discord、Signal）上配置陌生人偏转时使用。提供外交偏转、所有者批准流程和多层访问（所有者/受信任/仅限聊天/阻止）。
+description_en: "Tiered stranger access control for AI agents. Use when setting up contact permissions, handling unknown senders, managing approved contacts, or configuring stranger deflection on messaging platforms (WhatsApp, Telegram, Discord, Signal). Provides diplomatic deflection, owner approval flows, and multi-tier access (owner/trusted/chat-only/blocked)."
+description_ar: "تحكم هرمي للغرباء لوكلاء الذكاء الاصطناعي. يُستخدم عند إعداد أذونات جهات الاتصال أو التعامل مع مرسلين غير معروفين أو إدارة جهات الاتصال المعتمدة أو تكوين تحويل الغرباء على منصات المراسلة (WhatsApp و Telegram و Discord وSignal). يوفر تحويلًا دبلوماسيًا وعملية موافقة المالك ووصولًا متعدد الطبقات (مالك/موثوق/دردشة فقط/محظور)."
+description_ms: "Kawalan akses orang asing berlapis untuk Ejen AI. Gunakan semasa mengurus kebenaran kenalan Tetapan, mengendalikan penghantar tidak dikenali, mengurus kenalan diluluskan atau mengkonfigurasi pesongan orang asing pada platform pemesejan (WhatsApp, Telegram, Discord, Signal). Menyediakan pesongan diplomatik, aliran kelulusan pemilik dan akses berbilang lapisan (pemilik/dipercayai/sembang sahaja/sekat)."
+description_vi: "Kiểm soát truy cập người lạ theo tầng của đại lý AI. Sử dụng khi cấu hình quyền liên hệ Cài đặt, xử lý người gửi không xác định, quản lý liên hệ đã phê duyệt hoặc định cấu hình chuyển hướng người lạ trên các nền tảng nhắn tin (WhatsApp, Telegram, Discord, Signal). Cung cấp chuyển hướng ngoại giao, quy trình phê duyệt của chủ sở hữu và truy cập nhiều tầng (chủ sở hữu/đáng tin cậy/chỉ trò chuyện/chặn)."
 
 ---
 

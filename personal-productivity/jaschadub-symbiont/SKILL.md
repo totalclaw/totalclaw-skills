@@ -2,6 +2,10 @@
 name: symbiont
 description: |
   OpenClaw 的零信任人工智能代理治理。添加 ORGA 运行时、Cedar 策略执行、SchemaPin 工具验证、ClawHavoc 技能扫描和加密审计跟踪。当您需要代理治理、安全策略、Cedar 授权、MCP 工具验证、审核日志记录时，或者在构建受治理代理项目、扫描恶意模式技能或编写 Symbiont DSL 定义时使用。
+description_en: "Zero-trust AI agent governance for OpenClaw. Adds ORGA runtime, Cedar policy enforcement, SchemaPin tool verification, ClawHavoc skill scanning, and encrypted audit trails. Use when you need agent governance, security policies, Cedar authorization, MCP tool verification, audit logging, or when building governed agent projects, scanning skills for malicious patterns, or writing Symbiont DSL definitions."
+description_ar: "حوكمة وكلاء الذكاء الاصطناعي بنموذج الثقة الصفرية لـ OpenClaw. أضف وقت تشغيل ORGA، وتنفيذ سياسات Cedar، والتحقق من أدوات SchemaPin، وفحص مهارات ClawHavoc، ومسار تدقيق مشفّر. استخدمه عندما تحتاج إلى حوكمة الوكلاء، أو سياسات أمان، أو تفويض Cedar، أو التحقق من أدوات MCP، أو تسجيل سجلات التدقيق، أو عند بناء مشاريع وكلاء محوكمة، أو فحص مهارات الأنماط الخبيثة، أو كتابة تعريفات Symbiont DSL."
+description_ms: "Tadbir urus ejen AI zero-trust OpenClaw. Tambah runtime ORGA, penguatkuasaan dasar Cedar, pengesahan alat SchemaPin, imbasan Kemahiran ClawHavoc dan jejak audit disulitkan. Gunakan apabila anda memerlukan tadbir urus ejen, dasar keselamatan, kebenaran Cedar, pengesahan alat MCP, log audit, atau semasa membina projek ejen bertadbir, mengimbas corak berniat jahat Kemahiran atau menulis definisi Symbiont DSL."
+description_vi: "Quản trị tác nhân AI zero-trust của OpenClaw. Thêm runtime ORGA, thực thi chính sách Cedar, xác minh công cụ SchemaPin, quét Kỹ năng ClawHavoc và nhật ký kiểm toán mã hóa. Dùng khi bạn cần quản trị tác nhân, chính sách bảo mật, ủy quyền Cedar, xác minh công cụ MCP, ghi nhật ký kiểm toán, hoặc khi xây dựng dự án tác nhân được quản trị, quét mẫu độc hại Kỹ năng hoặc viết định nghĩa Symbiont DSL."
 version: 0.1.0
 metadata:
   clawdbot:

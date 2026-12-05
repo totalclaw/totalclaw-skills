@@ -1,6 +1,10 @@
 ---
 name: aliyun-mail
 description: 通过阿里云企业邮箱发送邮件的技巧，支持Markdown、HTML文本、附件、代码块语法高亮。
+description_en: "Tips for sending emails through Alibaba Cloud enterprise mailbox, supporting Markdown, HTML text, attachments, and code block syntax highlighting."
+description_ar: "نصائح لإرسال رسائل البريد الإلكتروني من خلال صندوق بريد مؤسسة Alibaba Cloud، ودعم Markdown، ونص HTML، والمرفقات، وتسليط الضوء على بناء جملة كتلة التعليمات البرمجية."
+description_ms: "Petua menghantar e-mel melalui Alibaba Cloud Enterprise Mail, menyokong Markdown, teks HTML, lampiran dan penyerlahan sintaks blok kod."
+description_vi: "Mẹo gửi email qua Alibaba Cloud Enterprise Mail, hỗ trợ Markdown, văn bản HTML, tệp đính kèm, tô sáng cú pháp khối mã."
 
 ---
 

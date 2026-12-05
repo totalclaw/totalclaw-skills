@@ -2,6 +2,10 @@
 name: snaprender
 description: |
   让您的代理关注网络 - 将任何 URL 截图为图像文件。支持设备模拟（iPhone、iPad、Pixel、MacBook）、深色模式、全页滚动、广告拦截。将 exec 工具与curl 结合使用（切勿使用浏览器工具）。 $SNAPRENDER_API_KEY 已预先设置。请参阅下面的说明。
+description_en: "Keep your agent watching the web - capture any URL as an image file. Supports device emulation (iPhone, iPad, Pixel, MacBook), dark mode, full-page scrolling, ad blocking. Use the exec tool combined with curl (never use the browser tool). $SNAPRENDER_API_KEY is pre-set. See instructions below."
+description_ar: "دع وكيلك يراقب الويب - التقط لقطة شاشة لأي URL كملف صورة. يدعم محاكاة الأجهزة (iPhone، iPad، Pixel، MacBook)، والوضع الداكن، والتمرير بالصفحة الكاملة، وحظر الإعلانات. استخدم أداة exec مع curl (لا تستخدم أداة المتصفح أبدًا). $SNAPRENDER_API_KEY معدّ مسبقًا. راجع التعليمات أدناه."
+description_ms: "Biarkan ejen anda memantau web — tangkap skrin mana-mana URL sebagai fail imej. Menyokong simulasi peranti (iPhone, iPad, Pixel, MacBook), mod gelap, tatal penuh halaman, penyekat iklan. Gunakan alat exec bersama curl (jangan sekali-kali gunakan alat pelayar). $SNAPRENDER_API_KEY telah Tetapan terlebih dahulu. Lihat arahan di bawah."
+description_vi: "Để agent của bạn theo dõi web—chụp ảnh màn hình bất kỳ URL nào thành tệp ảnh. Hỗ trợ giả lập thiết bị (iPhone, iPad, Pixel, MacBook), chế độ tối, cuộn toàn trang, chặn quảng cáo. Dùng công cụ exec kết hợp với curl (tuyệt đối không dùng công cụ trình duyệt). $SNAPRENDER_API_KEY đã được Cài đặt trước. Xem hướng dẫn bên dưới."
 metadata: {"openclaw": {"requires": {"bins": ["curl", "jq"], "env": ["SNAPRENDER_API_KEY"]}}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: real-estate
 description: 评估购房者和租房者的任何地址。使用 Camino AI 的位置智能获取附近的学校、交通、杂货店、公园、餐馆和步行环境。
+description_en: "Evaluate any address for home buyers and renters. Get nearby schools, transit, grocery stores, parks, restaurants, and walkability with Camino AI’s location intelligence."
+description_ar: "تقييم أي عنوان لمشتري المنازل والمستأجرين. احصل على المدارس القريبة ووسائل النقل ومحلات البقالة والمتنزهات والمطاعم وإمكانية المشي باستخدام ذكاء موقع Camino AI."
+description_ms: "Nilai mana-mana alamat pembeli rumah dan penyewa. Gunakan kecerdasan lokasi Camino AI untuk mendapatkan sekolah, pengangkutan, kedai runcit, taman, restoran dan persekitaran berjalan kaki berdekatan."
+description_vi: "Đánh giá mọi địa chỉ của người mua và người thuê. Dùng trí tuệ vị trí của Camino AI để lấy trường học, giao thông, cửa hàng tạp hóa, công viên, nhà hàng và môi trường đi bộ gần đó."
 metadata: {"clawdbot":{"emoji":"🏠","requires":{"env":["CAMINO_API_KEY"],"binaries":["curl","jq"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

@@ -2,6 +2,14 @@
 name: solo-stream
 description: |
   使用 STREAM 6 层框架的交互式决策向导，为面临高风险选择的创始人提供帮助。当用户说“帮我决定”、“我应该这样做”、“评估决策”、“流分析”、“运行决策框架”或“优点和缺点”时使用。不要使用 PRD 进行想法验证（使用 /validate）。
+description_en: >-
+  Interactive decision wizard using the STREAM 6-layer framework to help founders facing high-stakes choices. Use when the user says "help me decide", "should I do this", "evaluate a decision", "stream analysis", "run the decision framework", or "pros and cons". Do not use PRD for idea validation (use /validate).
+description_ar: >-
+  معالج قرار تفاعلي بإطار STREAM المكوّن من 6 طبقات لمساعدة المؤسسين أمام خيارات عالية المخاطر. استخدمه عندما يقول المستخدم "ساعدني في القرار" أو "هل يجب أن أفعل هذا" أو "قيّم القرار" أو "تحليل stream" أو "شغّل إطار القرار" أو "الإيجابيات والسلبيات". لا تستخدمه للتحقق من الأفكار باستخدام PRD (استخدم /validate).
+description_ms: >-
+  Wizard keputusan interaktif menggunakan rangka kerja STREAM 6 lapisan untuk membantu pengasas menghadapi pilihan berisiko tinggi. Digunakan apabila pengguna berkata "bantu saya membuat keputusan", "patutkah saya buat ini", "nilai keputusan", "analisis stream", "jalankan rangka kerja keputusan" atau "kebaikan dan keburukan". Jangan gunakan PRD untuk pengesahan idea (gunakan /validate).
+description_vi: >-
+  Trợ giúp nhà sáng lập đối mặt với lựa chọn rủi ro cao bằng trình hướng dẫn quyết định tương tác theo khung STREAM 6 lớp. Dùng khi người dùng nói "giúp tôi quyết định", "tôi có nên làm vậy", "đánh giá quyết định", "phân tích luồng", "chạy khung quyết định" hoặc "ưu và nhược điểm". Không dùng PRD để kiểm chứng ý tưởng (dùng /validate).
 license: MIT
 metadata:
   author: fortunto2

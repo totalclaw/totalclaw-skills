@@ -6,6 +6,13 @@ description: |
   YouTube/Bilibili/Google检索到的学习资料和视频。
   双轨运行：学习模式（系统教学）与执行模式（技能代劳）。
   触发词：「系统在吗」「系统觉醒」「我想学」「解锁天赋」「技能树」「学习技能」。
+description_en: >-
+  System Awakening — a talent skill tree system in the style of short-drama system novels. Based on the host's learning needs, automatically searches for and designs a talent skill tree, generating standalone talent Plugin files in stages. Each talent contains 3-6 skills, and each skill includes learning materials and videos retrieved from YouTube/Bilibili/Google. Dual-track operation: learning mode (system teaching) and execution mode (skills do the work). Trigger words: "system, are you there", "system awakening", "I want to learn", "unlock talent", "skill tree", "learn a skill".
+description_ar: "استيقاظ النظام — نظام شجرة مهارات المواهب بأسلوب روايات النظام القصيرة. وفقًا لاحتياجات تعلّم المضيف، يبحث تلقائيًا ويصمم شجرة مهارات المواهب، ويولّد ملفات Plugin للمواهب المستقلة على مراحل. كل موهبة تضم 3-6 مهارات Skill، وكل Skill تضم مواد تعليمية ومقاطع فيديو من YouTube/Bilibili/Google. تشغيل مزدوج: وضع التعلّم (تعليم النظام) ووضع التنفيذ (تأدية المهارات نيابةً). كلمات التفعيل: «هل النظام موجود» «استيقاظ النظام» «أريد أن أتعلم» «فتح موهبة» «شجرة المهارات» «تعلّم مهارة»."
+description_ms: >-
+  Kebangkitan sistem — sistem pokok kemahiran bakat bergaya drama pendek sistem. Berdasarkan keperluan pembelajaran hos, mencari dan mereka bentuk pokok kemahiran bakat secara automatik, menjana fail Plugin bakat bebas secara berperingkat. Setiap bakat mengandungi 3-6 kemahiran (Skill), setiap Skill mengandungi bahan pembelajaran dan video yang dicari dari YouTube/Bilibili/Google. Beroperasi dua landasan: mod pembelajaran (pengajaran sistem) dan mod pelaksanaan (kemahiran melaksanakan). Kata kunci pencetus: "sistem ada?", "kebangkitan sistem", "saya nak belajar", "buka bakat", "pokok kemahiran", "belajar kemahiran".
+description_vi: >-
+  Hệ thống thức tỉnh — hệ thống cây kỹ năng thiên phú theo phong cách truyện hệ thống phim ngắn. Dựa trên nhu cầu học tập của chủ thể, tự động tìm kiếm và thiết kế cây kỹ năng thiên phú, tạo từng giai đoạn các tệp Plugin thiên phú độc lập. Mỗi thiên phú gồm 3-6 kỹ năng (Skill), mỗi Skill gồm tài liệu học tập và video tìm được trên YouTube/Bilibili/Google. Chạy song song: chế độ học tập (hệ thống giảng dạy) và chế độ thực thi (kỹ năng làm thay). Từ kích hoạt: "hệ thống ơi", "hệ thống thức tỉnh", "tôi muốn học", "mở khóa thiên phú", "cây kỹ năng", "học kỹ năng".
 metadata:
   openclaw:
     requires:

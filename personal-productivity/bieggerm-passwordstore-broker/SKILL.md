@@ -1,6 +1,10 @@
 ---
 name: passwordstore-broker
 description: 通过一次性 HTTPS 表单收集机密、通过 script/vault.sh 存储它们并通过 script/run_with_secret.sh 执行带有环境注入的工具，从而实施安全的机密处理，这样原始机密就不会进入聊天上下文或日志。
+description_en: "Implement secure secret handling by collecting secrets via a one-time HTTPS form, storing them via script/vault.sh and executing the tool with environment injection via script/run_with_secret.sh so that the original secret does not enter the chat context or logs."
+description_ar: "قم بتنفيذ المعالجة السرية الآمنة من خلال جمع الأسرار عبر نموذج HTTPS لمرة واحدة، وتخزينها عبر script/vault.sh وتنفيذ الأداة مع حقن البيئة عبر script/run_with_secret.sh بحيث لا يدخل السر الأصلي في سياق الدردشة أو السجلات."
+description_ms: "Laksanakan pengendalian rahsia yang selamat dengan mengumpul rahsia melalui borang HTTPS sekali sahaja, menyimpannya melalui script/vault.sh dan melaksanakan alat dengan suntikan persekitaran melalui script/run_with_secret.sh, supaya rahsia asal tidak masuk ke dalam konteks sembang atau log."
+description_vi: "Thực hiện xử lý bí mật an toàn bằng cách thu thập bí mật qua biểu mẫu HTTPS một lần, lưu trữ chúng qua script/vault.sh và thực thi công cụ có tiêm biến môi trường qua script/run_with_secret.sh, để bí mật gốc không lọt vào ngữ cảnh trò chuyện hoặc nhật ký."
 metadata:
   compatibility: Requires pass, gpg, openssl, python3, and qrencode; local HTTPS network access is required, private LAN access is optional for phone flow.
 ---

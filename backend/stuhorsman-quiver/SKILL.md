@@ -1,6 +1,10 @@
 ---
 name: quiver
 description: 从 Quiver Quantitative 查询另类金融数据（国会交易、游说、政府合同、内幕交易）。用它来跟踪政客股票交易或非常规市场信号。
+description_en: "Query alternative finance data (congressional transactions, lobbying, government contracts, insider transactions) from Quiver Quantitative. Use it to track politicians stock trades or unconventional market signals."
+description_ar: "الاستعلام عن بيانات التمويل البديلة (معاملات الكونجرس، وممارسة الضغط، والعقود الحكومية، والمعاملات الداخلية) من Quiver Quantitative. استخدمه لتتبع تداولات أسهم السياسيين أو إشارات السوق غير التقليدية."
+description_ms: "Tanya data kewangan alternatif daripada Quiver Quantitative (dagangan kongres, melobi, kontrak kerajaan, dagangan orang dalam). Gunakan untuk menjejak dagangan saham ahli politik atau isyarat pasaran tidak konvensional."
+description_vi: "Truy vấn dữ liệu tài chính thay thế từ Quiver Quantitative (giao dịch quốc hội, vận động hành lang, hợp đồng chính phủ, giao dịch nội gián). Dùng để theo dõi giao dịch cổ phiếu của chính trị gia hoặc tín hiệu thị trường bất thường."
 
 ---
 

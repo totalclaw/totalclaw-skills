@@ -2,6 +2,10 @@
 name: tiktok-live-commerce
 version: 1.0.0
 description: 聘请 TikTok 直播主进行直播购物、产品演示、限时抢购和实时互动商务，以推动即时购买和高转化率。
+description_en: "Hire TikTok streamers for live shopping, product demos, flash sales, and real-time interactive commerce to drive instant purchases and high conversion rates."
+description_ar: "استأجر برامج بث TikTok للتسوق المباشر والعروض التوضيحية للمنتجات ومبيعات الفلاش والتجارة التفاعلية في الوقت الفعلي لتحفيز عمليات الشراء الفورية ومعدلات التحويل المرتفعة."
+description_ms: "Upah hos siaran langsung TikTok untuk beli-belah langsung, demonstrasi produk, jualan kilat dan perdagangan interaktif masa nyata bagi memacu pembelian segera dan kadar penukaran tinggi."
+description_vi: "Thuê người phát trực tiếp TikTok thực hiện mua sắm trực tiếp, trình diễn sản phẩm, chớp giật giới hạn thời gian và thương mại tương tác thời gian thực để thúc đẩy mua hàng tức thì và tỷ lệ chuyển đổi cao."
 homepage: https://www.pinghuman.ai
 metadata: {"category":"tiktok_live_selling","api_base":"https://www.pinghuman.ai/api/v1","platform":"tiktok"}
 ---

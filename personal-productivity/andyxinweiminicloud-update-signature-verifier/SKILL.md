@@ -5,6 +5,10 @@ description: |
   每个版本是否由与原始安装相同的密钥签名，
   检测可能发生的关键更改、签名差距和未签名的更新
   表明技能受到损害或转移。
+description_en: "Verify the cryptographic integrity of skill updates by checking whether each release is signed by the same key as the original install, detecting critical changes, signature gaps, and unsigned updates that may indicate the skill was compromised or transferred."
+description_ar: "تحقق من سلامة التشفير لتحديثات المهارات عبر التحقق من أن كل إصدار موقّع بالمفتاح نفسه المستخدم في التثبيت الأصلي، مع اكتشاف التغييرات الحرجة وفجوات التوقيع والتحديثات غير الموقعة التي تشير إلى اختراق المهارة أو نقلها."
+description_ms: "Sahkan integriti kriptografi kemas kini Kemahiran dengan menyemak sama ada setiap versi ditandatangani oleh kunci yang sama seperti pemasangan asal, mengesan perubahan kritikal yang mungkin berlaku, jurang tandatangan dan kemas kini tidak bertandatangan yang menunjukkan Kemahiran terjejas atau dipindahkan."
+description_vi: "Xác minh tính toàn vẹn mã hóa của bản cập nhật Kỹ năng bằng cách kiểm tra xem mỗi phiên bản có được ký bằng cùng khóa với bản cài đặt gốc không, phát hiện các thay đổi quan trọng tiềm ẩn, khoảng trống chữ ký và bản cập nhật chưa ký cho thấy Kỹ năng bị xâm phạm hoặc chuyển nhượng."
 version: 1.0.0
 metadata:
   openclaw:

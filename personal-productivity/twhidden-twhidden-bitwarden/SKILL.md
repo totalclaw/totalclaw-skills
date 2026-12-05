@@ -1,6 +1,10 @@
 ---
 name: Bitwarden / Vaultwarden
 description: Bitwarden 和 Vaultwarden 密码管理器集成。在存储、检索、生成或管理密码和凭据时使用。使用自动会话管理包装 Bitwarden CLI (bw)。适用于官方 Bitwarden 和自托管 Vaultwarden 服务器。
+description_en: "Bitwarden and Vaultwarden password managers integration. Used when storing, retrieving, generating or managing passwords and credentials. Use the automatic Session management package Bitwarden CLI (bw). Available on official Bitwarden and self-hosted Vaultwarden servers."
+description_ar: "تكامل مديري كلمات المرور Bitwarden وVaultwarden. يُستخدم عند تخزين كلمات المرور وبيانات الاعتماد أو استرجاعها أو إنشاؤها أو إدارتها. استخدم حزمة إدارة جلسة التلقائية Bitwarden CLI (وزن الجسم). متوفر على خوادم Bitwarden الرسمية وخوادم Vaultwarden ذاتية الاستضافة."
+description_ms: "Integrasi pengurus kata laluan Bitwarden dan Vaultwarden. Gunakan semasa menyimpan, mendapatkan semula, menjana atau mengurus kata laluan dan kelayakan. Gunakan pembalut pengurusan Sesi automatik Bitwarden CLI (bw). Sesuai untuk pelayan Bitwarden rasmi dan Vaultwarden yang dihoskan sendiri."
+description_vi: "Tích hợp trình quản lý mật khẩu Bitwarden và Vaultwarden. Sử dụng khi lưu trữ, truy xuất, tạo hoặc quản lý mật khẩu và thông tin xác thực. Sử dụng trình bao quản lý Phiên tự động cho Bitwarden CLI (bw). Phù hợp với máy chủ Bitwarden chính thức và Vaultwarden tự lưu trữ."
 homepage: https://github.com/TWhidden/openclaw-skill-bitwarden
 metadata:
   clawdbot:

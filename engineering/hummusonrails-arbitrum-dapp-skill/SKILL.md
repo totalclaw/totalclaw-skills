@@ -2,6 +2,10 @@
 name: arbitrum-dapp-skill
 description: |
   使用 Stylus (Rust) 和/或 Solidity 在 Arbitrum 上构建 dApp 的意见指南。涵盖本地 devnode 设置、合约开发、测试、部署以及 React 前端与 viem 的集成。在启动新的 Arbitrum 项目、编写 Stylus 或 Solidity 合约、部署到 Arbitrum 或构建与 Arbitrum 合约交互的前端时使用。
+description_en: "Opinionated guide for building dApps on Arbitrum with Stylus (Rust) and/or Solidity. Covers local devnode setup, contract development, testing, deployment, and React frontend integration with viem. Use when starting a new Arbitrum project, writing Stylus or Solidity contracts, deploying to Arbitrum, or building a frontend that interacts with Arbitrum contracts."
+description_ar: "دليل رأيي لبناء dApp على Arbitrum باستخدام Stylus (Rust) و/أو Solidity. يغطي إعداد devnode المحلي وتطوير العقود واختبارها ونشرها ودمج واجهة React مع viem. استخدمه عند بدء مشروع Arbitrum جديد أو كتابة عقود Stylus أو Solidity أو النشر على Arbitrum أو بناء واجهة تتفاعل مع عقود Arbitrum."
+description_ms: "Panduan pendapat untuk membina dApp pada Arbitrum menggunakan Stylus (Rust) dan/atau Solidity. Merangkumi devnode Tetapan tempatan, pembangunan kontrak, ujian, penggunaan serta integrasi frontend React dengan viem. Digunakan semasa memulakan projek Arbitrum baharu, menulis kontrak Stylus atau Solidity, menggunakan ke Arbitrum atau membina frontend yang berinteraksi dengan kontrak Arbitrum."
+description_vi: "Hướng dẫn quan điểm để xây dựng dApp trên Arbitrum bằng Stylus (Rust) và/hoặc Solidity. Bao gồm devnode Cài đặt cục bộ, phát triển hợp đồng, kiểm thử, triển khai và tích hợp giao diện React với viem. Dùng khi khởi động dự án Arbitrum mới, viết hợp đồng Stylus hoặc Solidity, triển khai lên Arbitrum hoặc xây dựng giao diện tương tác với hợp đồng Arbitrum."
 
 ---
 

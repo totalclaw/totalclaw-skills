@@ -1,6 +1,10 @@
 ---
 name: Zen+ Health
 description: 针对压力、焦虑和倦怠的工作场所健康 - 正念练习、呼吸技巧、情绪检查、通知、时间表和 Zen+ Health 的完整健康目录
+description_en: "Workplace Wellness for Stress, Anxiety, and Burnout - Mindfulness exercises, breathing techniques, mood checks, notifications, schedules, and a complete wellness catalog from Zen+ Health"
+description_ar: "العافية في مكان العمل للتوتر والقلق والإرهاق - تمارين اليقظة الذهنية، وتقنيات التنفس، والتحقق من الحالة المزاجية، والإشعارات، والجداول الزمنية، وكتالوج العافية الكامل من Zen+ Health"
+description_ms: "Kesejahteraan tempat kerja untuk tekanan, kebimbangan dan keletihan - latihan kesedaran, teknik pernafasan, semakan emosi, pemberitahuan, jadual dan katalog kesejahteraan penuh Zen+ Health"
+description_vi: "Sức khỏe nơi làm việc cho căng thẳng, lo lắng và kiệt sức - bài tập chánh niệm, kỹ thuật thở, kiểm tra cảm xúc, thông báo, lịch trình và danh mục sức khỏe đầy đủ của Zen+ Health"
 version: 1.0.4
 author: Zen+ Health
 category: wellness

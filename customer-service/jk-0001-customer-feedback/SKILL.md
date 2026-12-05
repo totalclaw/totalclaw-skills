@@ -2,6 +2,14 @@
 name: customer-feedback
 description: |
   收集、分析客户反馈并采取行动，以改进您的产品和业务。在构建反馈系统、进行客户访谈、分析功能请求、衡量满意度（NPS、CSAT）或关闭反馈循环时使用。涵盖反馈收集方法、访谈技巧、分析框架以及如何决定对哪些反馈采取行动。触发“客户反馈”、“收集反馈”、“用户研究”、“客户访谈”、“NPS”、“功能请求”、“反馈系统”。
+description_en: >-
+  Collect, analyze, and act on customer feedback to improve your product and business. Use when building feedback systems, conducting customer interviews, analyzing feature requests, measuring satisfaction (NPS, CSAT), or closing the feedback loop. Covers feedback collection methods, interview techniques, analysis frameworks, and how to decide which feedback to act on. Triggers: "customer feedback", "collect feedback", "user research", "customer interviews", "NPS", "feature requests", "feedback system".
+description_ar: >-
+  جمع ملاحظات العملاء وتحليلها واتخاذ إجراءات بشأنها لتحسين منتجك وعملك. يُستخدم عند بناء نظام ملاحظات أو إجراء مقابلات مع العملاء أو تحليل طلبات الميزات أو قياس الرضا (NPS، CSAT) أو إغلاق حلقة الملاحظات. يغطي طرق جمع الملاحظات وتقنيات المقابلات وأطر التحليل وكيفية تحديد الملاحظات التي يجب اتخاذ إجراء بشأنها. المحفزات: "ملاحظات العملاء"، "جمع الملاحظات"، "أبحاث المستخدمين"، "مقابلات العملاء"، "NPS"، "طلبات الميزات"، "نظام الملاحظات".
+description_ms: >-
+  Kumpul, analisis maklum balas pelanggan dan ambil tindakan untuk menambah baik produk dan perniagaan anda. Gunakan semasa membina sistem maklum balas, menjalankan temu bual pelanggan, menganalisis permintaan ciri, mengukur kepuasan (NPS, CSAT) atau menutup gelung maklum balas. Merangkumi kaedah pengumpulan maklum balas, teknik temu bual, rangka kerja analisis dan cara memutuskan maklum balas mana yang perlu diambil tindakan. Mencetuskan "maklum balas pelanggan", "kumpul maklum balas", "kajian pengguna", "temu bual pelanggan", "NPS", "permintaan ciri", "sistem maklum balas".
+description_vi: >-
+  Thu thập, phân tích phản hồi khách hàng và hành động để cải thiện sản phẩm và doanh nghiệp của bạn. Dùng khi xây dựng hệ thống phản hồi, phỏng vấn khách hàng, phân tích yêu cầu tính năng, đo lường mức độ hài lòng (NPS, CSAT) hoặc khép kín vòng phản hồi. Bao gồm phương pháp thu thập phản hồi, kỹ năng phỏng vấn, khung phân tích và cách quyết định hành động với phản hồi nào. Kích hoạt "phản hồi khách hàng", "thu thập phản hồi", "nghiên cứu người dùng", "phỏng vấn khách hàng", "NPS", "yêu cầu tính năng", "hệ thống phản hồi".
 
 ---
 

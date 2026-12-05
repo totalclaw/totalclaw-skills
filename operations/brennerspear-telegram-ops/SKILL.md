@@ -1,6 +1,10 @@
 ---
 name: telegram-ops
 description: 用于论坛管理的 Telegram Bot API 操作。用于创建/编辑/存档论坛主题、设置主题图标、通过 Bot API 管理 Telegram 组。在存档频道/主题时使用。需要 OpenClaw 配置中的机器人令牌。
+description_en: "Telegram Bot API action for forum management. Used to create/edit/archive forum topics, Settings topic icons, and manage Telegram groups via Bot API. Used when archiving channels/topics. Requires bot token in OpenClaw configuration."
+description_ar: "عمليات Telegram Bot API لإدارة المنتدى. يُستخدم لإنشاء/تحرير/أرشفة موضوعات المنتدى، وتعيين أيقونات المواضيع، وإدارة مجموعات Telegram عبر Bot API. يستخدم عند أرشفة القنوات/الموضوعات. يتطلب رمز الروبوت المميز في تكوين OpenClaw."
+description_ms: "Operasi Telegram Bot API untuk pengurusan forum. Digunakan untuk mencipta/menyunting/mengarkib topik forum, Tetapan ikon topik, mengurus kumpulan Telegram melalui Bot API. Digunakan semasa mengarkibkan saluran/topik. Memerlukan token bot dalam konfigurasi OpenClaw."
+description_vi: "Thao tác Bot Telegram API dùng cho quản lý diễn đàn. Dùng để tạo/chỉnh sửa/lưu trữ chủ đề diễn đàn, biểu tượng chủ đề Cài đặt, quản lý nhóm Telegram qua Bot API. Dùng khi lưu trữ kênh/chủ đề. Cần mã thông báo bot trong cấu hình OpenClaw."
 
 ---
 

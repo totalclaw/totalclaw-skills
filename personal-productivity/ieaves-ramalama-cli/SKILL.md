@@ -1,6 +1,10 @@
 ---
 name: ramalama-cli
 description: 运行 AI 代理并与之交互。
+description_en: "Run and interact with the AI agent."
+description_ar: "قم بالتشغيل والتفاعل مع وكيل الذكاء الاصطناعي."
+description_ms: "Jalankan ejen AI dan berinteraksi dengannya."
+description_vi: "Chạy và tương tác với AI agent."
 metadata:
   openclaw:
     emoji: "🦙"

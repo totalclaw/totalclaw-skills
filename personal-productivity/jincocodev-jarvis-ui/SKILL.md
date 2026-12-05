@@ -2,6 +2,10 @@
 name: jarvis-ui
 description: |
   OpenClaw 代理的 JARVIS 风格 HUD Web 界面。交互式 Three.js orb，具有代理状态可视化、通过 Gateway WebSocket 进行实时聊天、音频频谱分析仪、系统监视器和 TTS。当您需要 OpenClaw 代理的可视化仪表板时使用。
+description_en: "OpenClaw Agent's JARVIS-style HUD web interface. Interactive Three.js orb with agent status visualization, real-time chat via Gateway WebSocket, audio spectrum analyzer, system monitor, and TTS. Use when you need a visual dashboard for the OpenClaw Agent."
+description_ar: "واجهة ويب HUD بأسلوب JARVIS لوكيل OpenClaw. كرة Three.js تفاعلية مع تصوّر حالة الوكيل، ودردشة مباشرة عبر Gateway WebSocket، ومحلل طيف صوتي، ومراقب نظام، وTTS. استخدمها عندما تحتاج إلى لوحة معلومات مرئية لوكيل OpenClaw."
+description_ms: "Antara muka web HUD gaya JARVIS untuk ejen OpenClaw. Orb Three.js interaktif dengan visualisasi status ejen, sembang masa nyata melalui Gateway WebSocket, penganalisis spektrum audio, pemantau sistem dan TTS. Gunakan apabila anda memerlukan papan pemuka visual untuk ejen OpenClaw."
+description_vi: "Giao diện web HUD kiểu JARVIS cho đại lý OpenClaw. Quả cầu Three.js tương tác với trực quan hóa trạng thái đại lý, trò chuyện thời gian thực qua Gateway WebSocket, máy phân tích phổ âm thanh, giám sát hệ thống và TTS. Sử dụng khi bạn cần bảng điều khiển trực quan cho đại lý OpenClaw."
 metadata: {"openclaw":{"emoji":"🦾","version":"1.0.3","requires":{"bins":["node","npm"]},"homepage":"https://github.com/jincocodev/openclaw-jarvis-ui"}}
 ---
 

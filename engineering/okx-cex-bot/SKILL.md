@@ -1,6 +1,10 @@
 ---
 name: okx-cex-bot
 description: Manage Grid bots (spot/contract/coin-margined) and DCA Martingale bots (Spot DCA 现货马丁 / Contract DCA 合约马丁) on OKX. Covers create, stop, amend, monitor P&L, TP/SL, margin/investment adjustment, and AI-recommended parameters. Requires API credentials. Not for regular orders (okx-cex-trade), market data (okx-cex-market), or account info (okx-cex-portfolio).
+description_en: "Manage Grid bots (spot/contract/coin-margined) and DCA Martingale bots (Spot DCA Spot Martin / Contract DCA Contract Martin) on OKX. Covers create, stop, amend, monitor P&L, TP/SL, margin/investment adjustment, and AI-recommended parameters. Requires API credentials. Not for regular orders (okx-cex-trade), market data (okx-cex-market), or account info (okx-cex-portfolio)."
+description_ar: "إدارة روبوتات الشبكة (الفوري/العقد/الهامش بالعملة المعدنية) وروبوتات DCA Martingale (Spot DCA Spot Martin / Contract DCA Contract Martin) على OKX. يغطي إنشاء وإيقاف وتعديل ومراقبة الربح والخسارة وجني الربح/خسارة الربح وتعديل الهامش/الاستثمار والمعلمات الموصى بها بواسطة الذكاء الاصطناعي. يتطلب بيانات اعتماد API. ليس للطلبات العادية (okx-cex-trade)، أو بيانات السوق (okx-cex-market)، أو معلومات الحساب (okx-cex-portfolio)."
+description_ms: "Urus bot Grid (spot/kontrak/coin-margined) dan bot DCA Martingale (Spot DCA Spot Martin / Contract DCA Contract Martin) di OKX. Merangkumi cipta, henti, pinda, pantau P&L, TP/SL, pelarasan margin/pelaburan, dan parameter yang disyorkan AI. Memerlukan kelayakan API. Bukan untuk pesanan biasa (okx-cex-trade), data pasaran (okx-cex-market), atau maklumat akaun (okx-cex-portfolio)."
+description_vi: "Quản lý bot Grid (spot/contract/coin-margined) và bot DCA Martingale (Spot DCA Spot Martin / Contract DCA Contract Martin) trên OKX. Bao gồm tạo, dừng, sửa đổi, giám sát P&L, TP/SL, điều chỉnh ký quỹ/đầu tư, và tham số do AI đề xuất. Yêu cầu thông tin xác thực API. Không dùng cho lệnh thông thường (okx-cex-trade), dữ liệu thị trường (okx-cex-market), hoặc thông tin tài khoản (okx-cex-portfolio)."
 license: MIT
 metadata:
   author: okx

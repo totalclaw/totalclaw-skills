@@ -1,6 +1,10 @@
 ---
 name: "competitive-intel"
 description: 系统化竞争对手跟踪，为 CMO 定位、CRO 战斗卡和 CPO 路线图决策提供信息。在分析竞争对手、构建销售战卡、跟踪市场动向、针对替代品进行定位时，或者当用户提及竞争情报、竞争分析、竞争对手研究、战卡、赢/输或市场定位时使用。
+description_en: "Systematic competitor tracking to inform CMO positioning, CRO battle cards, and CPO roadmap decisions. Use when analyzing competitors, building sales battle cards, tracking market trends, positioning against alternatives, or when the user refers to competitive intelligence, competitive analysis, competitor research, battle cards, win/loss, or market positioning."
+description_ar: "التتبع المنهجي للمنافسين لإبلاغ تحديد موقع CMO وبطاقات معركة CRO وقرارات خارطة طريق CPO. يُستخدم عند تحليل المنافسين، أو بناء بطاقات معركة المبيعات، أو تتبع اتجاهات السوق، أو تحديد المواقع مقابل البدائل، أو عندما يشير المستخدم إلى الذكاء التنافسي، أو التحليل التنافسي، أو أبحاث المنافسين، أو بطاقات المعركة، أو الفوز/الخسارة، أو تحديد المواقع في السوق."
+description_ms: "Pemantauan pesaing secara sistematik, memaklumkan keputusan kedudukan CMO, kad pertempuran CRO dan peta jalan CPO. Digunakan semasa menganalisis pesaing, membina kad pertempuran jualan, memantau pergerakan pasaran, meletakkan kedudukan terhadap alternatif, atau apabila pengguna menyebut risikan persaingan, analisis persaingan, kajian pesaing, kad pertempuran, menang/kalah atau kedudukan pasaran."
+description_vi: "Theo dõi đối thủ cạnh tranh có hệ thống, cung cấp thông tin cho quyết định định vị của CMO, thẻ chiến đấu của CRO và lộ trình của CPO. Dùng khi phân tích đối thủ, xây dựng thẻ chiến đấu bán hàng, theo dõi xu hướng thị trường, định vị so với sản phẩm thay thế, hoặc khi người dùng đề cập đến tình báo cạnh tranh, phân tích cạnh tranh, nghiên cứu đối thủ, thẻ chiến đấu, thắng/thua hoặc định vị thị trường."
 license: MIT
 metadata:
   version: 1.0.0

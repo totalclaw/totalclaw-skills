@@ -1,6 +1,10 @@
 ---
 name: quotly-style-sticker
 description: 从转发的消息生成 QuotLy 风格的贴纸，并返回一个媒体路径以进行自动发送。当用户要求从选定的转发消息或组中引用的消息创建引用贴纸时使用。
+description_en: "Generates QuotLy style stickers from forwarded messages and returns a media path for automated sending. Used when the user asks for a quote sticker to be created from a selected forwarded message or message quoted in a group."
+description_ar: "يُنشئ ملصقات بنمط QuotLy من الرسائل المعاد توجيهها ويعيد مسار الوسائط للإرسال الآلي. يتم استخدامه عندما يطلب المستخدم إنشاء ملصق اقتباس من رسالة مُعاد توجيهها محددة أو رسالة مقتبسة في مجموعة."
+description_ms: "Jana pelekat gaya QuotLy daripada mesej yang dimajukan dan kembalikan laluan media untuk penghantaran automatik. Gunakan apabila pengguna meminta untuk mencipta pelekat petikan daripada mesej yang dimajukan dipilih atau mesej yang dipetik dalam kumpulan."
+description_vi: "Tạo nhãn dán theo phong cách QuotLy từ tin nhắn được chuyển tiếp và trả về đường dẫn phương tiện để tự động gửi. Dùng khi người dùng yêu cầu tạo nhãn dán trích dẫn từ tin nhắn được chuyển tiếp đã chọn hoặc tin nhắn được trích dẫn trong nhóm."
 
 ---
 

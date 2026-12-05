@@ -7,6 +7,14 @@ description: |
   评论、子任务和用户。触发条件：“创建任务”、“移动任务”、
   “显示看板”、“列出项目”、“添加评论”、“看板”、“看板任务”。
   支持应用程序 API（令牌）和用户 API（登录名/密码）。
+description_en: >-
+  Interact with Kanboard project management via JSON-RPC API. When working with Kanboard tasks, projects, boards, columns, swimlanes, comments, subtasks, and users. Triggers: "create task", "move task", "show board", "list projects", "add comment", "board", "board task". Supports application API (token) and user API (login/password).
+description_ar: >-
+  التفاعل مع إدارة مشاريع Kanboard عبر JSON-RPC API. عند التعامل مع مهام Kanboard والمشاريع ولوحات المهام والأعمدة والممرات والتعليقات والمهام الفرعية والمستخدمين. شروط التفعيل: "إنشاء مهمة"، "نقل مهمة"، "عرض لوحة المهام"، "إدراج المشاريع"، "إضافة تعليق"، "لوحة المهام"، "مهام لوحة المهام". تدعم API التطبيق (الرمز) و API المستخدم (اسم الدخول/كلمة المرور).
+description_ms: >-
+  Berinteraksi dengan pengurusan projek Kanboard melalui JSON-RPC API. Mengendalikan tugas, projek, papan, lajur, lorong, komen, subtugas dan pengguna Kanboard. Pencetus: "cipta tugas", "pindah tugas", "tunjuk papan", "senarai projek", "tambah komen", "papan", "tugas papan". Menyokong API aplikasi (token) dan API pengguna (nama log masuk/kata laluan).
+description_vi: >-
+  Tương tác với quản lý dự án Kanboard qua JSON-RPC API. Xử lý tác vụ, dự án, bảng, cột, làn, bình luận, tác vụ con và người dùng Kanboard. Điều kiện kích hoạt: "tạo tác vụ", "di chuyển tác vụ", "hiển thị bảng", "liệt kê dự án", "thêm bình luận", "bảng", "tác vụ bảng". Hỗ trợ ứng dụng API (token) và người dùng API (tên đăng nhập/mật khẩu).
 metadata:
   clawdbot:
     env:

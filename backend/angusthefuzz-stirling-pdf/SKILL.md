@@ -1,6 +1,10 @@
 ---
 name: stirling-pdf
 description: 通过 Stirling-PDF API 进行 PDF 操作。合并、拆分、转换、OCR、压缩、签名、编辑等。自托管。
+description_en: "PDF manipulation via Stirling-PDF API. Merge, split, convert, OCR, compress, sign, edit and more. Self-hosted."
+description_ar: "معالجة ملفات PDF عبر Stirling-PDF API. الدمج والتقسيم والتحويل والتعرف الضوئي على الحروف والضغط والتوقيع والتحرير والمزيد. استضافة ذاتية."
+description_ms: "Operasi PDF melalui Stirling-PDF API. Gabung, pisah, tukar, OCR, mampat, tandatangan, sunting dan lain-lain. Dihoskan sendiri."
+description_vi: "Thao tác PDF qua Stirling-PDF API. Gộp, tách, chuyển đổi, OCR, nén, ký, chỉnh sửa, v.v. Tự lưu trữ."
 metadata:
   openclaw:
     emoji: 📄

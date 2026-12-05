@@ -1,6 +1,10 @@
 ---
 name: cursor-cloud-agents
 description: 将 Cursor AI 代理部署到 GitHub 存储库。使用现有的 Cursor 订阅自动编写代码、生成测试、创建文档并打开 PR。
+description_en: "Deploy the Cursor AI agent to the GitHub repository. Use your existing Cursor subscription to automatically write code, generate tests, create documentation, and open PRs."
+description_ar: "قم بنشر وكيل Cursor AI إلى مستودع GitHub. استخدم اشتراك Cursor الحالي الخاص بك لكتابة التعليمات البرمجية وإنشاء الاختبارات وإنشاء الوثائق وفتح العلاقات العامة تلقائيًا."
+description_ms: "Deploy ejen Cursor AI ke repositori GitHub. Gunakan langganan Cursor sedia ada untuk menulis kod, menjana ujian, mencipta dokumentasi dan membuka PR secara automatik."
+description_vi: "Triển khai tác nhân Cursor AI vào kho lưu trữ GitHub. Tự động viết mã, tạo kiểm thử, tạo tài liệu và mở PR bằng đăng ký Cursor hiện có."
 requirements:
   env:
     - CURSOR_API_KEY

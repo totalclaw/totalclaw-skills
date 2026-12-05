@@ -1,6 +1,10 @@
 ---
 name: responsive-design
 description: Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first breakpoint strategies. Use when building adaptive interfaces, implementing fluid layouts, or creating component-level responsive behavior.
+description_zh: "使用容器查询、流式排版、CSS Grid 和移动优先断点策略实现现代响应式布局。适用于构建自适应界面、实现流式布局，或创建组件级响应式行为。"
+description_ar: "نفّذ تخطيطات حديثة متجاوبة باستخدام استعلامات الحاوية والطباعة السائلة وCSS Grid واستراتيجيات نقاط التوقف التي تبدأ من الجوال. استخدمه عند بناء واجهات تكيفية، أو تنفيذ تخطيطات سائلة، أو إنشاء سلوك متجاوب على مستوى المكون."
+description_ms: "Laksanakan susun atur responsif moden menggunakan pertanyaan kontena, tipografi bendalir, CSS Grid dan strategi titik putus mudah alih dahulu. Gunakan semasa membina antara muka adaptif, melaksanakan susun atur bendalir atau mencipta tingkah laku responsif peringkat komponen."
+description_vi: "Triển khai bố cục đáp ứng hiện đại bằng container query, kiểu chữ linh hoạt, CSS Grid và chiến lược breakpoint ưu tiên di động. Dùng khi xây dựng giao diện thích ứng, triển khai bố cục linh hoạt hoặc tạo hành vi đáp ứng ở cấp thành phần."
 ---
 
 # Responsive Design

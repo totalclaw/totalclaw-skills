@@ -1,6 +1,10 @@
 ---
 name: filesystem
 description: Advanced filesystem operations - listing, searching, batch processing, and directory analysis for Clawdbot
+description_zh: "高级文件系统操作——为 Clawdbot 提供列出、搜索、批处理和目录分析功能"
+description_ar: "عمليات متقدمة على نظام الملفات - السرد والبحث والمعالجة الدفعية وتحليل الأدلة لـ Clawdbot"
+description_ms: "Operasi sistem fail lanjutan - penyenaraian, carian, pemprosesan kelompok dan analisis direktori untuk Clawdbot"
+description_vi: "Thao tác hệ thống tệp nâng cao - liệt kê, tìm kiếm, xử lý hàng loạt và phân tích thư mục cho Clawdbot"
 homepage: https://github.com/gtrusler/clawdbot-filesystem
 metadata: {"clawdbot":{"emoji":"📁","requires":{"bins":["node"]}}}
 ---

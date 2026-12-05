@@ -1,6 +1,10 @@
 ---
 name: sergei-mikhailov-stt
 description: 使用 Yandex SpeechKit（具有适用于其他提供商的可扩展架构）对语音消息进行语音识别。当您需要将语音消息转换为文本时使用。
+description_en: "Speech recognition of voice messages using Yandex SpeechKit (with extensible architecture for other providers). Use when you need to convert voice messages to text."
+description_ar: "التعرف على الكلام للرسائل الصوتية باستخدام Yandex SpeechKit (مع بنية قابلة للتوسيع لمقدمي الخدمات الآخرين). استخدمه عندما تحتاج إلى تحويل الرسائل الصوتية إلى نص."
+description_ms: "Pengecaman pertuturan untuk mesej suara menggunakan Yandex SpeechKit (dengan seni bina boleh diperluas untuk penyedia lain). Gunakan apabila anda perlu menukar mesej suara kepada teks."
+description_vi: "Nhận dạng giọng nói cho tin nhắn thoại bằng Yandex SpeechKit (với kiến trúc mở rộng cho các nhà cung cấp khác). Dùng khi bạn cần chuyển tin nhắn thoại thành văn bản."
 metadata: {"openclaw": {"requires": {"bins": ["ffmpeg", "python3"], "env": ["YANDEX_API_KEY", "YANDEX_FOLDER_ID"]}, "primaryEnv": "YANDEX_API_KEY"}}
 ---
 

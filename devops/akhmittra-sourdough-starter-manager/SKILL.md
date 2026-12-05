@@ -1,6 +1,10 @@
 ---
 name: sourdough-starter-manager
 description: 通过饲喂计划、水合计算、健康跟踪和烘焙准备来管理酵母发酵剂。当用户想要维护酵母发酵剂、计划喂养、计算比例、解决发酵剂问题或准备烘焙时使用。
+description_en: "Manage your sourdough starter with feeding plans, hydration calculations, health tracking and baking preparation. Use when the user wants to maintain a sourdough starter, plan feedings, calculate proportions, troubleshoot starter problems, or prepare for baking."
+description_ar: "قم بإدارة العجين المخمر الخاص بك من خلال خطط التغذية وحسابات الترطيب وتتبع الصحة وإعداد الخبز. يُستخدم عندما يريد المستخدم الاحتفاظ بالعجين المخمر، أو التخطيط للوجبات، أو حساب النسب، أو استكشاف مشكلات البداية وإصلاحها، أو الاستعداد للخبز."
+description_ms: "Urus pemula yis melalui jadual suapan, pengiraan penghidratan, penjejakan kesihatan dan persediaan pembakaran. Gunakan apabila pengguna ingin menyelenggara pemula yis, merancang suapan, mengira nisbah, menyelesaikan masalah pemula atau bersedia untuk membakar."
+description_vi: "Quản lý men khởi đầu sourdough qua lịch cho ăn, tính toán hydrat hóa, theo dõi sức khỏe và chuẩn bị nướng. Dùng khi người dùng muốn duy trì men khởi đầu, lên lịch cho ăn, tính tỷ lệ, khắc phục sự cố men hoặc chuẩn bị nướng."
 metadata:
   openclaw:
     emoji: "🍞"

@@ -2,6 +2,10 @@
 name: skill-hub
 description: |
   OpenClaw 技能发现、安全审查和安装。从 ClawHub 注册表和 Awesome-openclaw-skills 目录中搜索 3000 多个精选技能。评分可信度、检测即时注入和恶意模式、管理安装。快速检查 GitHub 是否有新技能。
+description_en: "OpenClaw Skill discovery, security review, and installation. Search 3000+ curated skills from the ClawHub registry and Awesome-openclaw-skills directory. Score trustworthiness, detect prompt injection and malicious patterns, manage installation. Quickly check GitHub for new skills."
+description_ar: "اكتشاف المهارات ومراجعتها أمنيًا وتثبيتها OpenClaw. ابحث في أكثر من 3000 مهارة منتقاة من سجل ClawHub ودليل Awesome-openclaw-skills. قيّم الموثوقية، واكشف حقن المطالبات والأنماط الخبيثة، وأدر التثبيت. افحص GitHub سريعًا بحثًا عن مهارات جديدة."
+description_ms: "Penemuan, semakan keselamatan dan pemasangan Kemahiran. Cari lebih 3000 Kemahiran terpilih daripada daftar ClawHub dan direktori Awesome-openclaw-skills. Nilai kebolehpercayaan, kesan suntikan segera dan corak berniat jahat, urus pemasangan. Semak pantas GitHub untuk Kemahiran baharu."
+description_vi: "OpenClaw Kỹ năng Khám phá, đánh giá bảo mật và cài đặt. Tìm kiếm hơn 3000 Kỹ năng tuyển chọn từ sổ đăng ký ClawHub và danh mục Awesome-openclaw-skills. Chấm điểm độ tin cậy, phát hiện tiêm nhiễm tức thời và mẫu độc hại, quản lý cài đặt. Kiểm tra nhanh GitHub xem có Kỹ năng mới không."
 license: MIT
 version: 1.0.0
 homepage: https://github.com/PhenixStar/openclaw-skills-collection

@@ -1,6 +1,10 @@
 ---
 name: expo-dev-client
 description: 在本地或通过 TestFlight 构建和分发 Expo 开发客户端
+description_en: "Build and distribute the Expo development client locally or through TestFlight"
+description_ar: "قم ببناء عميل تطوير Expo وتوزيعه محليًا أو من خلال TestFlight"
+description_ms: "Bina dan edarkan klien pembangunan Expo secara setempat atau melalui TestFlight"
+description_vi: "Xây dựng và phân phối ứng dụng khách phát triển Expo cục bộ hoặc qua TestFlight"
 version: 1.0.0
 license: MIT
 ---

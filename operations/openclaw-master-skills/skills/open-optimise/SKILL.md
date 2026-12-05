@@ -2,6 +2,10 @@
 name: cost-optimizer
 version: 7.0.0
 description: Smart cost optimization skill for OpenClaw. Reduces API costs by 70-97% through intelligent model routing, session management, output efficiency, and free model usage. Includes 29 executable scripts for auditing, monitoring, backup/restore, health checks, and automated reporting. Walks user through setup on first activation.
+description_zh: "为TotalClaw打造的智能成本优化技能。通过智能模型路由、会话管理、输出效率和免费模型使用，将API成本降低70-97%。包含29个可执行脚本，用于审计、监控、备份/恢复、健康检查和自动化报告。首次激活时引导用户完成设置。"
+description_ar: "مهارة تحسين التكلفة الذكية لـ TotalClaw. تقلل تكاليف API بنسبة 70-97% من خلال التوجيه الذكي للنماذج وإدارة الجلسات وكفاءة المخرجات واستخدام النماذج المجانية. تتضمن 29 نصًا برمجيًا قابلًا للتنفيذ للتدقيق والمراقبة والنسخ الاحتياطي والاستعادة وفحوصات السلامة وإعداد التقارير الآلية. ترشد المستخدم خلال الإعداد عند أول تفعيل."
+description_ms: "Kemahiran pengoptimuman kos pintar untuk TotalClaw. Mengurangkan kos API sebanyak 70-97% melalui penghalaan model pintar, pengurusan sesi, kecekapan output dan penggunaan model percuma. Termasuk 29 skrip boleh laku untuk pengauditan, pemantauan, sandaran/pemulihan, pemeriksaan kesihatan dan pelaporan automatik. Membimbing pengguna melalui persediaan pada pengaktifan pertama."
+description_vi: "Kỹ năng tối ưu chi phí thông minh cho TotalClaw. Giảm chi phí API từ 70-97% thông qua định tuyến mô hình thông minh, quản lý phiên, hiệu quả đầu ra và sử dụng mô hình miễn phí. Bao gồm 29 script thực thi để kiểm toán, giám sát, sao lưu/khôi phục, kiểm tra sức khỏe và báo cáo tự động. Hướng dẫn người dùng thiết lập trong lần kích hoạt đầu tiên."
 tags:
   - cost
   - optimization

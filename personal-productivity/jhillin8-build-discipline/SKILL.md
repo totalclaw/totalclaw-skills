@@ -1,6 +1,10 @@
 ---
 name: build-discipline
 description: 通过习惯积累、连续跟踪和问责制建立牢不可破的纪律
+description_en: "Build unbreakable discipline through habit accumulation, consistent tracking, and accountability"
+description_ar: "قم ببناء انضباط غير قابل للكسر من خلال تراكم العادات والتتبع المستمر والمساءلة"
+description_ms: "Bina disiplin yang kukuh melalui pembinaan tabiat, penjejakan rentetan dan akauntabiliti."
+description_vi: "Xây dựng kỷ luật không thể phá vỡ bằng tích lũy thói quen, theo dõi chuỗi và trách nhiệm giải trình"
 author: clawd-team
 version: 1.0.0
 triggers:

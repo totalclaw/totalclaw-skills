@@ -2,6 +2,10 @@
 name: Briefing Room
 description: |
   每日新闻简报生成器 — 生成对话式广播主持人风格的音频简报 + DOCX 文档，涵盖天气、X/Twitter 趋势、网络趋势、世界新闻、政治、科技、当地新闻、体育、市场和加密货币。仅 macOS（使用 Apple TTS 和 afplay）。当用户请求新闻简报、早间简报、每日更新或类似内容时使用。
+description_en: "Daily news briefing generator — produces a conversational broadcast-host-style audio briefing + DOCX document covering weather, X/Twitter trends, web trends, world news, politics, tech, local news, sports, markets, and crypto. macOS only (uses Apple TTS and afplay). Use when the user requests a news briefing, morning briefing, daily update, or similar."
+description_ar: "مولّد النشرة الإخبارية اليومية — يولّد نشرة صوتية بأسلوب مذيع إذاعي حواري + مستند DOCX يغطي الطقس واتجاهات X/Twitter واتجاهات الويب والأخبار العالمية والسياسة والتقنية والأخبار المحلية والرياضة والأسواق والعملات المشفرة. macOS فقط (باستخدام Apple TTS وafplay). يُستخدم عندما يطلب المستخدم نشرة إخبارية أو موجز صباحي أو تحديثًا يوميًا أو ما شابه."
+description_ms: "Penjana taklimat berita harian — menjana taklimat audio gaya penyampai radio Sembang + dokumen DOCX, merangkumi cuaca, trend X/Twitter, trend internet, berita dunia, politik, teknologi, berita tempatan, sukan, pasaran dan mata wang kripto. Hanya macOS (menggunakan Apple TTS dan afplay). Digunakan apabila pengguna meminta taklimat berita, taklimat pagi, kemas kini harian atau seumpamanya."
+description_vi: "Trình tạo bản tin hàng ngày — tạo bản tin âm thanh theo phong cách người dẫn chương trình phát thanh kiểu Trò chuyện + tài liệu DOCX, bao gồm thời tiết, xu hướng X/Twitter, xu hướng mạng, tin tức thế giới, chính trị, công nghệ, tin tức địa phương, thể thao, thị trường và tiền mã hóa. Chỉ macOS (sử dụng Apple TTS và afplay). Sử dụng khi người dùng yêu cầu bản tin, bản tin buổi sáng, cập nhật hàng ngày hoặc nội dung tương tự."
 metadata:
   {
     "openclaw":

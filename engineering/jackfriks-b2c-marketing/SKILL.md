@@ -3,6 +3,10 @@ name: b2c-marketing
 version: 2.0.6
 title: B2C Mobile App Marketing Coach
 description: 超过 30 万次应用下载背后的有机增长手册。您的 AI 会成为一名成长教练，接受过训练的系统正是该系统带来了 5 亿以上的观看次数和 3 万美元以上的收入。
+description_en: "The organic growth playbook behind over 300,000 app downloads. Your AI becomes a growth coach, training the same system that has led to over 500 million views and over $30,000 in revenue."
+description_ar: "دليل النمو العضوي وراء أكثر من 300000 تنزيل للتطبيق. يصبح الذكاء الاصطناعي الخاص بك مدربًا للنمو، حيث يقوم بتدريب نفس النظام الذي أدى إلى أكثر من 500 مليون مشاهدة وأكثر من 30000 دولار من الإيرادات."
+description_ms: "Buku panduan pertumbuhan organik di sebalik lebih 300,000 muat turun aplikasi. AI anda akan menjadi jurulatih pertumbuhan, sistem terlatih itulah yang menjana lebih 500 juta tontonan dan lebih 30,000 dolar pendapatan."
+description_vi: "Cẩm nang tăng trưởng hữu cơ đằng sau hơn 300.000 lượt tải ứng dụng. AI của bạn sẽ trở thành huấn luyện viên tăng trưởng, hệ thống được huấn luyện chính là hệ thống đã mang lại hơn 500 triệu lượt xem và hơn 30.000 USD doanh thu."
 license: MIT
 author: Jack Friks <jack@frikit.net>
 homepage: https://clawhub.ai/jackfriks/b2c-marketing

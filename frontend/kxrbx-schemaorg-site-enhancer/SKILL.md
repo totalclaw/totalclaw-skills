@@ -1,6 +1,10 @@
 ---
 name: schemaorg-site-enhancer
 description: 使用适当的 schema.org 结构化数据增强代理构建的网站，以实现 SEO、丰富的摘要和搜索引擎可见性。在创建或改进网站时使用，为组织、产品、文章、活动等添加 JSON-LD 标记。提供模板、生成器和验证指南。
+description_en: "Enhance agency-built websites with appropriate schema.org structured data for SEO, rich snippets, and search Engine visibility. Use when creating or improving a website to add the JSON-LD tag to organizations, products, articles, events, etc. Provides templates, generators, and validation guides."
+description_ar: "يمكنك تحسين مواقع الويب التي أنشأها الوكيل باستخدام بيانات schema.org المنظمة المناسبة لتحسين محركات البحث والمقتطفات المنسقة والظهور في محركات البحث. يُستخدم عند إنشاء موقع ويب أو تحسينه لإضافة علامة JSON-LD إلى المؤسسات والمنتجات والمقالات والأحداث وما إلى ذلك. يوفر القوالب والمولدات وأدلة التحقق من الصحة."
+description_ms: "Tingkatkan laman web yang dibina oleh ejen dengan data berstruktur schema.org yang sesuai untuk SEO, coretan kaya dan keterlihatan carian Enjin. Gunakan semasa mencipta atau menambah baik laman web, menambah penanda JSON-LD untuk organisasi, produk, artikel, acara dan lain-lain. Sediakan templat, penjana dan panduan pengesahan."
+description_vi: "Tăng cường trang web do tác nhân xây dựng bằng dữ liệu có cấu trúc schema.org phù hợp để cải thiện SEO, đoạn trích phong phú và khả năng hiển thị trên Công cụ tìm kiếm. Dùng khi tạo hoặc cải thiện trang web, thêm đánh dấu JSON-LD cho tổ chức, sản phẩm, bài viết, sự kiện, v.v. Cung cấp mẫu, trình tạo và hướng dẫn xác thực."
 
 ---
 

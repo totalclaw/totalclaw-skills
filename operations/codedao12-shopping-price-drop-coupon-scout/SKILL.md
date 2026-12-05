@@ -1,6 +1,10 @@
 ---
 name: shopping-price-drop-coupon-scout
 description: 无需购买或访问帐户即可跟踪产品价格并查看官方优惠券或折扣。当用户需要特定商品或零售商的价格提醒、交易摘要或优惠券列表时使用。
+description_en: "Track product prices and view official coupons or discounts without making a purchase or accessing an account. Used when users want price alerts, deal summaries, or coupon lists for specific items or retailers."
+description_ar: "تتبع أسعار المنتجات واعرض الكوبونات أو الخصومات الرسمية دون إجراء عملية شراء أو الوصول إلى حساب. يُستخدم عندما يريد المستخدمون تنبيهات الأسعار أو ملخصات الصفقات أو قوائم القسيمة لعناصر أو بائعي تجزئة محددين."
+description_ms: "Jejak harga produk dan lihat kupon atau diskaun rasmi tanpa perlu membeli atau mengakses akaun. Digunakan apabila pengguna memerlukan makluman harga, ringkasan tawaran atau senarai kupon untuk produk atau peruncit tertentu."
+description_vi: "Theo dõi giá sản phẩm và xem phiếu giảm giá hoặc ưu đãi chính thức mà không cần mua hoặc truy cập tài khoản. Dùng khi người dùng cần nhắc giá, tóm tắt ưu đãi hoặc danh sách phiếu giảm giá cho một sản phẩm hoặc nhà bán lẻ cụ thể."
 
 ---
 

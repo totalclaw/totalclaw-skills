@@ -1,6 +1,10 @@
 ---
 name: zyla-api-hub-skill
 description: Zyla API Hub 技能 — 将您的 OpenClaw AI 代理变成现实世界的操作员。通过 Zyla API Hub 中的 10,000 多个生产就绪的 API 为其提供支持 - 即时访问天气、财务、翻译、电子邮件验证、地理位置等。
+description_en: "Zyla API Hub Skill — Turn your OpenClaw AI agents into real-world operators. Power it with over 10,000 production-ready API in the Zyla API Hub - get instant access to weather, finance, translations, email verification, geolocation, and more."
+description_ar: "Zyla API Hub مهارة — حوّل عملاء الذكاء الاصطناعي OpenClaw إلى مشغلين في العالم الحقيقي. قم بتشغيله بأكثر من 10000 API جاهزة للإنتاج في Zyla API Hub - احصل على وصول فوري إلى الطقس والتمويل والترجمات والتحقق من البريد الإلكتروني وتحديد الموقع الجغرافي والمزيد."
+description_ms: "Zyla API Hub Kemahiran — jadikan ejen AI OpenClaw anda sebagai pengendali dunia sebenar. Beri kuasa kepadanya melalui lebih 10,000 API sedia produksi dalam Zyla API Hub - akses segera kepada cuaca, kewangan, terjemahan, pengesahan e-mel, geolokasi dan banyak lagi."
+description_vi: "Zyla API Hub Kỹ năng — biến tác nhân AI OpenClaw của bạn thành người vận hành trong thế giới thực. Cung cấp năng lượng cho nó thông qua hơn 10.000 API sẵn sàng cho sản xuất trong Zyla API Hub - truy cập tức thì thời tiết, tài chính, dịch thuật, xác minh email, vị trí địa lý, v.v."
 metadata: {"openclaw":{"requires":{},"primaryEnv":"ZYLA_API_KEY","homepage":"https://zylalabs.com/openclaw/connect"}}
 ---
 

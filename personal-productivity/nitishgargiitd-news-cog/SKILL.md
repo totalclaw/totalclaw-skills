@@ -2,6 +2,10 @@
 name: news-cog
 description: |
   前沿搜索模型，对每个查询进行多角度研究。 CellCog 将深度推理与 SOTA 搜索相结合，生成准确、全面的新闻简报、报告和摘要，供您的代理使用，而不会淹没其上下文窗口。 AI新闻摘要、每日简报、新闻摘要、时事、趋势监测、竞争情报、市场动态。
+description_en: "A frontier search model that researches every query from multiple angles. CellCog combines deep reasoning with SOTA search to produce accurate, comprehensive news briefs, reports, and summaries for your agent without flooding its context window. AI news summaries, daily briefs, news digests, current events, trend monitoring, competitive intelligence, market dynamics."
+description_ar: "نموذج بحث متقدم يجري بحثًا متعدد الزوايا لكل استعلام. يجمع CellCog بين الاستدلال العميق وبحث SOTA لتوليد نشرات إخبارية وتقارير وملخصات دقيقة وشاملة لوكيلك دون إغراق نافذة سياقه. ملخصات أخبار AI والنشرات اليومية وملخصات الأخبار والأحداث الجارية ومراقبة الاتجاهات والاستخبارات التنافسية وديناميكيات السوق."
+description_ms: "Model carian termaju yang meneliti setiap pertanyaan dari pelbagai sudut. CellCog menggabungkan penaakulan mendalam dengan carian SOTA untuk menghasilkan taklimat berita, laporan dan ringkasan yang tepat serta menyeluruh untuk digunakan oleh ejen anda tanpa membanjiri tetingkap konteksnya. Ringkasan berita AI, taklimat harian, ringkasan berita, hal ehwal semasa, pemantauan trend, risikan persaingan, dinamik pasaran."
+description_vi: "Mô hình tìm kiếm tiên tiến, nghiên cứu đa góc độ cho mỗi truy vấn. CellCog kết hợp suy luận sâu với tìm kiếm SOTA để tạo ra bản tin, báo cáo và tóm tắt chính xác, toàn diện cho agent của bạn mà không làm tràn cửa sổ ngữ cảnh. Tóm tắt tin tức AI, bản tin hàng ngày, tóm tắt tin tức, thời sự, giám sát xu hướng, tình báo cạnh tranh, động thái thị trường."
 metadata:
   openclaw:
     emoji: "📰"

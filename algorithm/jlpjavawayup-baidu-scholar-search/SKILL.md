@@ -1,6 +1,10 @@
 ---
 name: baidu-scholar-search
 description: 百度学术检索工具可检索中英文文献，涵盖学术期刊、会议论文、学位论文等多种类型的文献。
+description_en: "Baidu academic search tool can search Chinese and English documents, covering various types of documents such as academic journals, conference papers, and dissertations."
+description_ar: "يمكن لأداة البحث الأكاديمي Baidu البحث في المستندات الصينية والإنجليزية، والتي تغطي أنواعًا مختلفة من المستندات مثل المجلات الأكاديمية وأوراق المؤتمرات والرسائل العلمية."
+description_ms: "Alat carian Baidu Xueshu boleh mencari literatur Cina dan Inggeris, merangkumi pelbagai jenis literatur seperti jurnal akademik, kertas persidangan dan tesis."
+description_vi: "Công cụ tra cứu Baidu Học thuật có thể tra cứu tài liệu tiếng Trung và tiếng Anh, bao gồm nhiều loại tài liệu như tạp chí học thuật, bài báo hội nghị, luận văn học vị."
 homepage: https://xueshu.baidu.com/
 metadata: { "openclaw": { "emoji": "🔬", "requires": { "bins": ["curl"] } } }
 ---

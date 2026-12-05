@@ -1,6 +1,10 @@
 ---
 name: near-multi-account
 description: 通过加密凭证存储、账户切换和余额聚合，对 NEAR 协议进行安全的多账户管理。
+description_en: "Secure multi-account management of the NEAR protocol with encrypted credential storage, account switching, and balance aggregation."
+description_ar: "إدارة آمنة للحسابات المتعددة لبروتوكول NEAR مع تخزين بيانات الاعتماد المشفرة، وتبديل الحسابات، وتجميع الرصيد."
+description_ms: "Pengurusan berbilang akaun yang selamat untuk protokol NEAR melalui storan kelayakan disulitkan, pertukaran akaun dan pengagregatan baki."
+description_vi: "Quản lý đa tài khoản an toàn cho giao thức NEAR thông qua lưu trữ thông tin xác thực được mã hóa, chuyển đổi tài khoản và tổng hợp số dư."
 
 ---
 

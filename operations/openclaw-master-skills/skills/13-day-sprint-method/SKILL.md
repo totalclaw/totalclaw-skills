@@ -1,6 +1,10 @@
 ---
 name: 13-Day Sprint Method
 description: Productivity system based on Maya calendar with 13 natural tones for project management and personal development
+description_zh: "基于玛雅历法的生产力系统，包含 13 个自然音调，用于项目管理和个人发展"
+description_ar: "نظام إنتاجية مبني على تقويم Maya مع 13 نغمة طبيعية لإدارة المشاريع والتطوير الشخصي"
+description_ms: "Sistem produktiviti berdasarkan kalendar Maya dengan 13 nada semula jadi untuk pengurusan projek dan pembangunan peribadi"
+description_vi: "Hệ thống năng suất dựa trên lịch Maya với 13 âm tự nhiên cho quản lý dự án và phát triển cá nhân"
 homepage: https://www.amazon.de/-/en/13-DAY-SPRINT-METHOD-Inspired-Management/dp/3384763025/
 metadata: {"clawdbot":{"emoji":"📅","requires":{"bins":[],"env":[]}}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: rentahuman
 description: 通过 RentAHuman.ai 雇用人类来执行现实世界的任务。按技能搜索可用人员、发布赏金、开始对话并协调现实世界的工作。当用户需要在现实世界中完成一些事情时使用——取包裹、参加活动、摄影、面对面会议、品味测试等等。
+description_en: "Hire humans to perform real-world tasks with RentAHuman.ai. Press Skill to search for available personnel, post bounties, start Chat and coordinate real-world efforts. Used when users need to accomplish something in the real world - picking up a package, attending an event, photo shoot, face-to-face meeting, taste test, etc."
+description_ar: "قم بتوظيف البشر لأداء مهام في العالم الحقيقي باستخدام RentAHuman.ai. اضغط على مهارة للبحث عن الموظفين المتاحين، ونشر المكافآت، وبدء المحادثة وتنسيق الجهود في العالم الحقيقي. يُستخدم عندما يحتاج المستخدمون إلى إنجاز شيء ما في العالم الحقيقي - التقاط طرد، أو حضور حدث، أو التقاط الصور، أو الاجتماع وجهًا لوجه، أو اختبار الذوق، وما إلى ذلك."
+description_ms: "Upah manusia melalui RentAHuman.ai untuk melaksanakan tugas dunia sebenar. Cari individu tersedia mengikut Kemahiran, siarkan bounty, mulakan Sembang dan selaraskan kerja dunia sebenar. Gunakan apabila pengguna perlu menyelesaikan sesuatu di dunia sebenar - mengambil bungkusan, menghadiri acara, fotografi, mesyuarat bersemuka, ujian rasa dan lain-lain."
+description_vi: "Thuê người thật qua RentAHuman.ai để thực hiện các nhiệm vụ trong thế giới thực. Tìm kiếm người có sẵn theo Kỹ năng, đăng tiền thưởng, bắt đầu Trò chuyện và điều phối công việc thực tế. Dùng khi người dùng cần hoàn thành việc gì đó trong thế giới thực — nhận bưu kiện, tham dự sự kiện, chụp ảnh, gặp mặt trực tiếp, thử nếm, v.v."
 homepage: https://rentahuman.ai
 license: MIT
 metadata: {"openclaw":{"emoji":"🧑‍🤝‍🧑","requires":{"bins":["node"]},"primaryEnv":"RENTAHUMAN_API_KEY"}}

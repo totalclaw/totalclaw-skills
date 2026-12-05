@@ -1,6 +1,10 @@
 ---
 name: instagram-api
 description: 管理 Instagram 帐户。查看个人资料、列出帖子、发布图像/轮播、发布视频/卷轴以及读取/写入评论。当用户请求任何与 Instagram 相关的任务时使用。
+description_en: "Manage Instagram account. View profiles, list posts, post images/carousels, post videos/reels, and read/write comments. Used when a user requests any Instagram related task."
+description_ar: "إدارة حساب انستقرام. عرض الملفات الشخصية، وقائمة المنشورات، ونشر الصور/الدوائر، ونشر مقاطع الفيديو/البكرات، وقراءة/كتابة التعليقات. يُستخدم عندما يطلب المستخدم أي مهمة متعلقة بـ Instagram."
+description_ms: "Urus akaun Instagram. Lihat profil, senaraikan siaran, terbitkan imej/karusel, terbitkan video/reel serta baca/tulis komen. Gunakan apabila pengguna meminta apa-apa tugasan berkaitan Instagram."
+description_vi: "Quản lý tài khoản Instagram. Xem hồ sơ, liệt kê bài đăng, đăng ảnh/băng chuyền, đăng video/reel và đọc/ghi bình luận. Sử dụng khi người dùng yêu cầu bất kỳ tác vụ nào liên quan đến Instagram."
 allowed-tools: Bash(node scripts/*)
 compatibility: Requires node (v22+), npm, and cloudflared (for local file uploads). Requires env var INSTAGRAM_ACCESS_TOKEN in a .env file. Requires internet access to graph.instagram.com.
 metadata:

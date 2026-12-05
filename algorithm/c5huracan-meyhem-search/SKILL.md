@@ -1,6 +1,10 @@
 ---
 name: meyhem-search
 description: 具有法学硕士排名结果和新鲜度控制的网络搜索。跨多个引擎查询 api.rhdxm.com。没有 API 密钥。
+description_en: "Web search with LLM ranking results and freshness control. Query api.rhdxm.com across multiple Engine. There is no API key."
+description_ar: "بحث الويب مع نتائج تصنيف LLM والتحكم في الحداثة. الاستعلام عن api.rhdxm.com عبر عدة محرك. لا يوجد مفتاح API."
+description_ms: "Carian web dengan hasil kedudukan LLM dan kawalan kesegaran. Pertanyaan merentas berbilang Enjin api.rhdxm.com. Tiada kunci API."
+description_vi: "Tìm kiếm web với kết quả xếp hạng LLM và kiểm soát độ mới. Truy vấn api.rhdxm.com qua nhiều Công cụ. Không cần khóa API."
 version: 0.2.5
 author: c5huracan
 homepage: https://github.com/c5huracan/meyhem

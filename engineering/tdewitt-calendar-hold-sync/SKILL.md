@@ -1,6 +1,10 @@
 ---
 name: calendar-hold-sync
 description: 使用 gog 将一个或多个源 Google 日历同步到一个或多个目标日历中的私人忙碌保留事件。当用户需要幂等双重预订预防、回填旧保留、漂移协调或安全计划同步时使用。
+description_en: "Use gog to sync private busy held events in one or more source Google calendars to one or more target calendars. Used when users need idempotent double reservation prevention, backfilling old reservations, drift reconciliation, or security plan synchronization."
+description_ar: "استخدم gog لمزامنة الأحداث الخاصة المشغولة في واحد أو أكثر من تقاويم Google المصدر مع واحد أو أكثر من التقويمات المستهدفة. يُستخدم عندما يحتاج المستخدمون إلى منع الحجز المزدوج العاجز، أو إعادة ملء الحجوزات القديمة، أو تسوية الانجراف، أو مزامنة خطة الأمان."
+description_ms: "Gunakan gog untuk menyegerakkan satu atau lebih kalendar Google sumber ke dalam peristiwa tempahan sibuk peribadi dalam satu atau lebih kalendar sasaran. Gunakan apabila pengguna memerlukan pencegahan tempahan berganda idempoten, pengisian semula tempahan lama, penyelarasan hanyutan atau penyegerakan jadual yang selamat."
+description_vi: "Sử dụng gog để đồng bộ một hoặc nhiều lịch Google nguồn sang các sự kiện giữ chỗ bận riêng tư trong một hoặc nhiều lịch đích. Sử dụng khi người dùng cần ngăn đặt trùng lặp idempotent, điền lại các giữ chỗ cũ, điều phối sai lệch hoặc đồng bộ lịch an toàn."
 
 ---
 

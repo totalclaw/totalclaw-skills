@@ -2,6 +2,14 @@
 name: agent-collaboration-protocol
 description: |
   用于后端+前端构建的结构化多代理协作。当协调器需要就同一功能协调后端工程师和前端工程师时使用。由多角色构建请求触发，例如“使用 API 和 UI 构建仪表板”或“创建全栈功能”或任何需要后端（API、数据、基础设施）和前端（UI、模板、设计）工作的任务。
+description_en: >-
+  Structured multi-agent collaboration for backend + frontend builds. Use when an orchestrator needs to coordinate a backend engineer and a frontend engineer on the same feature. Triggered by multi-role build requests such as "build a dashboard with API and UI" or "create a full-stack feature" or any task requiring backend (API, data, infrastructure) and frontend (UI, templates, design) work.
+description_ar: >-
+  تعاون متعدد الوكلاء منظم لبناء الواجهة الخلفية والواجهة الأمامية. استخدمه عندما يحتاج المنسق إلى تنسيق مهندس الواجهة الخلفية ومهندس الواجهة الأمامية على الميزة نفسها. يُفعَّل بطلبات البناء متعددة الأدوار، مثل "بناء لوحة معلومات باستخدام API وUI" أو "إنشاء ميزة متكاملة" أو أي مهمة تتطلب عمل الواجهة الخلفية (API، البيانات، البنية التحتية) والواجهة الأمامية (UI، القوالب، التصميم).
+description_ms: >-
+  Kerjasama berbilang ejen berstruktur untuk pembinaan backend+frontend. Gunakan apabila penyelaras perlu menyelaraskan jurutera backend dan jurutera frontend untuk ciri yang sama. Dicetuskan oleh permintaan yang dibina oleh berbilang Peranan, contohnya "bina papan pemuka menggunakan API dan UI" atau "cipta ciri full-stack" atau sebarang tugas yang memerlukan kerja backend (API, data, infrastruktur) dan frontend (UI, templat, reka bentuk).
+description_vi: >-
+  Cộng tác đa tác nhân có cấu trúc để xây dựng backend + frontend. Sử dụng khi điều phối viên cần phối hợp kỹ sư backend và kỹ sư frontend cho cùng một tính năng. Kích hoạt bởi yêu cầu xây dựng đa Vai trò, ví dụ "xây dựng bảng điều khiển bằng API và UI" hoặc "tạo tính năng full-stack" hoặc bất kỳ tác vụ nào cần công việc backend (API, dữ liệu, hạ tầng) và frontend (UI, mẫu, thiết kế).
 
 ---
 

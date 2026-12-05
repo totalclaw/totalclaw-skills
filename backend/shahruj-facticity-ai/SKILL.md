@@ -1,6 +1,10 @@
 ---
 name: facticity-ai
 description: 完整的 Factity.AI 集成 - 事实检查声明、从内容中提取声明、转录链接、检查链接可靠性、检查信用和监控任务状态
+description_en: "Complete Factity.AI integration - Fact-check claims, extract claims from content, transcribe links, check link reliability, check credibility and monitor task status"
+description_ar: "التكامل الكامل مع Factity.AI - التحقق من صحة المطالبات واستخراج المطالبات من المحتوى ونسخ الروابط والتحقق من موثوقية الارتباط والتحقق من المصداقية ومراقبة حالة المهمة"
+description_ms: "Integrasi Factity.AI lengkap - semak fakta dakwaan, ekstrak dakwaan daripada kandungan, transkrip pautan, semak kebolehpercayaan pautan, semak kredit dan pantau status tugas"
+description_vi: "Tích hợp Factity.AI hoàn chỉnh - kiểm tra tuyên bố, trích xuất tuyên bố từ nội dung, chép lời liên kết, kiểm tra độ tin cậy liên kết, kiểm tra tín dụng và giám sát trạng thái tác vụ"
 user-invocable: true
 command-dispatch: tool
 command-tool: http.request

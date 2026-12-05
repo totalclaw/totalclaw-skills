@@ -1,6 +1,10 @@
 ---
 name: agents-manager
 description: 管理 Clawdbot 代理：发现、分析、跟踪功能、定义路由层次结构以及分配任务。
+description_en: "Manage Clawdbot agents: discover, analyze, track functionality, define routing hierarchies, and assign tasks."
+description_ar: "إدارة وكلاء Clawdbot: اكتشاف الوظائف وتحليلها وتتبعها وتحديد التسلسلات الهرمية للتوجيه وتعيين المهام."
+description_ms: "Urus ejen Clawdbot: penemuan, analisis, penjejakan ciri, takrif hierarki penghalaan dan pengagihan tugasan."
+description_vi: "Quản lý agent Clawdbot: khám phá, phân tích, theo dõi tính năng, định nghĩa cấu trúc định tuyến và phân công nhiệm vụ."
 homepage: https://www.clawhub.com/skills/agents-manager
 metadata: {"openclaw":{"emoji":"🕵️","requires":{"bins":["node"]}}}
 ---

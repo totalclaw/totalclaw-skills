@@ -1,6 +1,10 @@
 ---
 name: rust-analyzer-lsp
 description: Rust 语言服务器（rust-analyzer）为 .rs 文件提供代码智能和分析。在处理需要自动完成、转到定义、查找引用、错误检测或重构支持的 Rust 代码时使用。
+description_en: "The Rust language server (rust-analyzer) provides code intelligence and analysis for .rs files. Use when working with Rust code that needs autocomplete, go to definition, find references, error detection, or refactoring support."
+description_ar: "يوفر خادم لغة Rust (محلل الصدأ) معلومات حول الكود وتحليله لملفات .rs. يُستخدم عند العمل باستخدام كود Rust الذي يحتاج إلى الإكمال التلقائي، أو الانتقال إلى التعريف، أو البحث عن المراجع، أو اكتشاف الأخطاء، أو دعم إعادة البناء."
+description_ms: "Pelayan bahasa Rust (rust-analyzer) menyediakan kecerdasan kod dan analisis untuk fail .rs. Gunakan apabila bekerja dengan kod Rust yang memerlukan autolengkap, pergi ke definisi, cari rujukan, pengesanan ralat atau sokongan pemfaktoran semula."
+description_vi: "Máy chủ ngôn ngữ Rust (rust-analyzer) cung cấp trí tuệ mã và phân tích cho tệp .rs. Sử dụng khi xử lý mã Rust cần tự động hoàn thành, chuyển đến định nghĩa, tìm tham chiếu, phát hiện lỗi hoặc hỗ trợ tái cấu trúc."
 
 ---
 

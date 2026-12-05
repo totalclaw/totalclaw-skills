@@ -1,6 +1,10 @@
 ---
 name: "atlassian-templates"
 description: Atlassian Template and Files Creator/Modifier expert for creating, modifying, and managing Jira and Confluence templates, blueprints, custom layouts, reusable components, and standardized content structures. Use when building org-wide templates, custom blueprints, page layouts, and automated content generation.
+description_zh: "Atlassian 模板和文件创建/修改专家，负责创建、修改和管理 Jira 与 Confluence 模板、蓝图、自定义布局、可复用组件和标准化内容结构。在构建组织级模板、自定义蓝图、页面布局和自动化内容生成时使用。"
+description_ar: "خبير إنشاء/تعديل قوالب وملفات Atlassian لإنشاء وإدارة وتعديل قوالب Jira وConfluence والمخططات والتخطيطات المخصصة والمكونات القابلة لإعادة الاستخدام وهياكل المحتوى الموحدة. يُستخدم عند بناء قوالب على مستوى المؤسسة ومخططات مخصصة وتخطيطات صفحات وإنشاء محتوى آلي."
+description_ms: "Pakar Pencipta/Pengubah Templat dan Fail Atlassian untuk mencipta, mengubah dan mengurus templat Jira dan Confluence, pelan induk, susun atur tersuai, komponen boleh guna semula dan struktur kandungan piawai. Gunakan apabila membina templat seluruh organisasi, pelan induk tersuai, susun atur halaman dan penjanaan kandungan automatik."
+description_vi: "Chuyên gia tạo/sửa mẫu và tệp Atlassian để tạo, sửa đổi và quản lý mẫu, bản thiết kế, bố cục tùy chỉnh, thành phần tái sử dụng và cấu trúc nội dung chuẩn hóa cho Jira và Confluence. Dùng khi xây dựng mẫu toàn tổ chức, bản thiết kế tùy chỉnh, bố cục trang và tạo nội dung tự động."
 ---
 
 # Atlassian Template & Files Creator Expert

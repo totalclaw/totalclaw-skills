@@ -5,6 +5,10 @@ description: |
   一种技能通过小规模逐渐获得更广泛许可的模式，
   个别合理的更新累积成显着扩展
   攻击面。 v1.1 增加了风险类别矛盾检测。
+description_en: "Help detect incremental capability scope expansion across skill versions - a pattern where a skill gradually gains broader permissions through small, individually reasonable updates that cumulatively expand the attack surface significantly. v1.1 adds risk category contradiction detection."
+description_ar: "المساعدة في اكتشاف التوسّع التدريجي في نطاق القدرات عبر إصدارات المهارة — نمط تكتسب فيه المهارة أذونات أوسع تدريجيًا عبر تحديثات صغيرة فردية معقولة تتراكم إلى توسّع كبير في سطح الهجوم. يضيف الإصدار 1.1 اكتشاف تناقض فئات المخاطر."
+description_ms: "Bantu mengesan pengembangan skop keupayaan secara berperingkat merentas versi Kemahiran—corak di mana Kemahiran memperoleh kebenaran yang lebih luas secara beransur-ansur melalui kemas kini kecil yang munasabah secara individu tetapi terkumpul menjadi pengembangan permukaan serangan yang ketara. v1.1 menambah pengesanan percanggahan kategori risiko."
+description_vi: "Giúp phát hiện mở rộng phạm vi năng lực tăng dần qua các phiên bản Kỹ năng — một mô hình trong đó Kỹ năng dần dần có được quyền rộng hơn qua các bản cập nhật nhỏ, hợp lý riêng lẻ nhưng tích lũy thành mở rộng đáng kể bề mặt tấn công. v1.1 bổ sung phát hiện mâu thuẫn loại rủi ro."
 version: 1.1.0
 metadata:
   openclaw:

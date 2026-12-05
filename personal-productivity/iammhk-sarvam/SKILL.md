@@ -1,6 +1,10 @@
 ---
 name: sarvam
 description: 使用 Sarvam AI 进行印度语言文本转语音 (TTS)、语音转文本 (STT)、翻译和聊天。
+description_en: "Use Sarvam AI for Indian Language Text to Speech (TTS), Speech to Text (STT), Translation and Chat."
+description_ar: "استخدم Sarvam AI لتحويل نص اللغة الهندية إلى كلام (TTS)، وتحويل الكلام إلى نص (STT)، والترجمة والدردشة."
+description_ms: "Gunakan Sarvam AI untuk teks-ke-ucapan (TTS), ucapan-ke-teks (STT), terjemahan dan sembang dalam bahasa India."
+description_vi: "Chuyển văn bản thành giọng nói (TTS), chuyển giọng nói thành văn bản (STT), dịch và trò chuyện bằng tiếng Ấn Độ với Sarvam AI."
 metadata: {"clawdbot":{"emoji":"🧘","requires":{"env":["SARVAM_API_KEY"],"bins":["skills/sarvam/.venv/Scripts/python.exe"]},"primaryEnv":"SARVAM_API_KEY","installNotes":"Requires SARVAM_API_KEY. Local script execution may require explicit pathing (e.g., .\\skills\\sarvam\\.venv\\Scripts\\python.exe) due to current shell environment."}}
 ---
 

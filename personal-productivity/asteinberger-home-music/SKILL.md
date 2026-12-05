@@ -1,6 +1,10 @@
 ---
 name: home-music
 description: 将 Spotify 播放与 Airfoil 扬声器路由相结合，控制全屋音乐场景。快速预设早晨、聚会、放松模式。
+description_en: "Combine Spotify playback with Airfoil speaker routing to control your whole-home music scene. Quickly preset morning, party, and relaxation modes."
+description_ar: "اجمع بين تشغيل Spotify وتوجيه مكبر الصوت Airfoil للتحكم في المشهد الموسيقي في منزلك بالكامل. أوضاع الصباح والحفلات والاسترخاء التي تم ضبطها مسبقًا بسرعة."
+description_ms: "Gabungkan main balik Spotify dengan penghalaan pembesar suara Airfoil, kawal senario muzik seluruh rumah. Pratetap pantas mod pagi, parti, santai."
+description_vi: "Kết hợp phát Spotify với định tuyến loa Airfoil, điều khiển các cảnh âm nhạc toàn nhà. Đặt trước nhanh các chế độ buổi sáng, tiệc tùng, thư giãn."
 homepage: local
 metadata: {"clawdbot":{"emoji":"🏠","os":["darwin"]}}
 triggers:

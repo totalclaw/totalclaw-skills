@@ -1,6 +1,10 @@
 ---
 name: ragora
 description: 使用 Ragora MCP 工具和 REST API 从知识库中发现、搜索和综合答案。当用户要求 Ragora 集合、跨集合比较、来源支持的摘要、尽职调查研究或使用市场数据进行验证时触发。
+description_en: "Discover, search and synthesize answers from the knowledge base using Ragora MCP tools and REST API. Triggered when a user requests Ragora collections, cross-collection comparisons, source-backed summaries, due diligence research, or validation using market data."
+description_ar: "اكتشف الإجابات وابحث عنها وقم بتجميعها من قاعدة المعرفة باستخدام أدوات Ragora MCP وREST API. يتم تشغيله عندما يطلب المستخدم مجموعات Ragora، أو مقارنات بين المجموعات، أو ملخصات مدعومة بالمصادر، أو أبحاث العناية الواجبة، أو التحقق من الصحة باستخدام بيانات السوق."
+description_ms: "Temui, cari dan sintesis jawapan daripada pangkalan pengetahuan menggunakan alat MCP Ragora dan REST API. Dicetuskan apabila pengguna meminta koleksi Ragora, perbandingan merentas koleksi, ringkasan bersumber, penyelidikan usaha wajar atau pengesahan menggunakan data pasaran."
+description_vi: "Khám phá, tìm kiếm và tổng hợp câu trả lời từ cơ sở tri thức bằng công cụ MCP Ragora và REST API. Kích hoạt khi người dùng yêu cầu bộ sưu tập Ragora, so sánh chéo bộ sưu tập, tóm tắt có nguồn hỗ trợ, nghiên cứu thẩm định hoặc xác minh bằng dữ liệu thị trường."
 metadata: {"openclaw": {"emoji": "🔎", "homepage": "https://github.com/velarynai/ragora-openclaw", "requires": {"env": ["RAGORA_API_KEY"]}, "primaryEnv": "RAGORA_API_KEY"}}
 ---
 

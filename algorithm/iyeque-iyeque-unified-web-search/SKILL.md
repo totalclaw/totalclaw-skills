@@ -1,6 +1,10 @@
 ---
 name: unified-web-search
 description: 选择查询的最佳来源（Tavily、Web Search Plus、浏览器或本地文件），运行搜索，并返回带有出处的排名结果。
+description_en: "Choose the best source for your query (Tavily, Web Search Plus, the browser, or a local file), run the search, and return ranked results with provenance."
+description_ar: "اختر أفضل مصدر لاستعلامك (Tavily، أو Web Search Plus، أو المتصفح، أو ملف محلي)، وقم بتشغيل البحث، وإرجاع النتائج المرتبة مع المصدر."
+description_ms: "Pilih sumber terbaik untuk carian (Tavily, Web Search Plus, pelayar atau fail tempatan), jalankan carian dan kembalikan hasil berperingkat dengan sumber"
+description_vi: "Chọn nguồn tốt nhất để truy vấn (Tavily, Web Search Plus, trình duyệt hoặc tệp cục bộ), chạy tìm kiếm và trả về kết quả được xếp hạng kèm nguồn trích dẫn."
 metadata:
   {
     "openclaw":

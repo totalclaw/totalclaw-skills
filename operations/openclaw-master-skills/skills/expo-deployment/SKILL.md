@@ -1,6 +1,10 @@
 ---
 name: expo-deployment
 description: Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes
+description_zh: "将 Expo 应用部署到 iOS App Store、Android Play Store、Web 托管和 API 路由"
+description_ar: "نشر تطبيقات Expo إلى App Store لنظام iOS وPlay Store لنظام Android واستضافة الويب ومسارات API"
+description_ms: "Menggunakan aplikasi Expo ke iOS App Store, Android Play Store, pengehosan web dan laluan API"
+description_vi: "Triển khai ứng dụng Expo lên iOS App Store, Android Play Store, lưu trữ web và tuyến API"
 version: 1.0.0
 license: MIT
 ---

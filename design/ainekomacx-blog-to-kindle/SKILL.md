@@ -2,6 +2,10 @@
 name: blog-to-kindle
 description: |
   抓取博客/论文网站并编译成 Kindle 友好的 EPUB，并带有 AI 生成的封面。用于请求下载 Kindle 博客、将文章编译成电子书或将博客档案发送到 Kindle。支持 Paul Graham、Kevin Kelly、Derek Sivers、Wait But Why、Astral Codex Ten 和自定义站点。
+description_en: "Crawl blog/essay sites and compile them into Kindle-friendly EPUBs with AI-generated covers. Use to request downloading Kindle blogs, compiling articles into an ebook, or sending a blog archive to Kindle. Supports Paul Graham, Kevin Kelly, Derek Sivers, Wait But Why, Astral Codex Ten, and custom sites."
+description_ar: "ازحف مواقع المدونات/الأوراق واجمعها في EPUB متوافق مع Kindle مع غلاف مولّد بالذكاء الاصطناعي. يُستخدم لطلب تنزيل مدونات Kindle، أو تجميع المقالات في كتاب إلكتروني، أو إرسال أرشيف مدونة إلى Kindle. يدعم Paul Graham وKevin Kelly وDerek Sivers وWait But Why وAstral Codex Ten والمواقع المخصصة."
+description_ms: "Raih laman blog/kertas penyelidikan dan kompil menjadi EPUB mesra Kindle, dengan kulit muka depan yang dijana AI. Digunakan untuk meminta muat turun blog Kindle, mengkompil artikel menjadi e-buku atau menghantar arkib blog ke Kindle. Menyokong Paul Graham, Kevin Kelly, Derek Sivers, Wait But Why, Astral Codex Ten dan laman tersuai."
+description_vi: "Lấy trang blog/bài báo và biên dịch thành EPUB thân thiện với Kindle, kèm bìa do AI tạo. Dùng để yêu cầu tải blog Kindle, biên dịch bài viết thành sách điện tử hoặc gửi kho lưu blog đến Kindle. Hỗ trợ Paul Graham, Kevin Kelly, Derek Sivers, Wait But Why, Astral Codex Ten và trang tùy chỉnh."
 
 ---
 

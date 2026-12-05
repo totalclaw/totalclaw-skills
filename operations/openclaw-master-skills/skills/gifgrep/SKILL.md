@@ -1,6 +1,10 @@
 ---
 name: gifgrep
 description: Search GIF providers with CLI/TUI, download results, and extract stills/sheets.
+description_zh: "通过 CLI/TUI 搜索 GIF 提供商，下载结果，并提取静帧/图集。"
+description_ar: "ابحث في مزوّدي GIF عبر CLI/TUI، ونزّل النتائج، واستخرج اللقطات/الألواح."
+description_ms: "Cari penyedia GIF dengan CLI/TUI, muat turun hasil, dan ekstrak bingkai pegun/helaian."
+description_vi: "Tìm kiếm nhà cung cấp GIF bằng CLI/TUI, tải kết quả xuống và trích xuất ảnh tĩnh/bảng ảnh."
 homepage: https://gifgrep.com
 metadata: {"clawdbot":{"emoji":"🧲","requires":{"bins":["gifgrep"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/gifgrep","bins":["gifgrep"],"label":"Install gifgrep (brew)"},{"id":"go","kind":"go","module":"github.com/steipete/gifgrep/cmd/gifgrep@latest","bins":["gifgrep"],"label":"Install gifgrep (go)"}]}}
 ---

@@ -2,6 +2,14 @@
 name: solo-factory
 description: |
   安装完整的 Solo Factory 工具包 — 23 项启动技能 + 独奏 MCP 服务器，用于代码智能、知识库搜索和 Web 搜索。当用户说“安装独奏工厂”、“设置独奏”、“安装所有独奏技能”、“启动工具包”或“独奏工厂设置”时使用。这是整个启动管道的单命令入口点。
+description_en: >-
+  Install the complete Solo Factory toolkit—23 launch skills + a solo MCP server for code intelligence, knowledge base search, and web search. Use when the user says "install solo factory", "set up solo", "install all solo skills", "bootstrap the toolkit", or "solo factory setup". This is the single-command entry point for the entire launch pipeline.
+description_ar: >-
+  تثبيت مجموعة أدوات Solo Factory الكاملة — 23 مهارة إطلاق + خادم MCP منفرد، لذكاء الكود والبحث في قاعدة المعرفة والبحث على الويب. يُستخدم عندما يقول المستخدم "تثبيت Solo Factory" أو "إعداد Solo" أو "تثبيت جميع مهارات Solo" أو "تشغيل المجموعة" أو "إعداد Solo Factory". هذه نقطة الدخول بأمر واحد لخط أنابيب الإطلاق بأكمله.
+description_ms: >-
+  Pasang kit alat Solo Factory penuh — 23 pelancar Kemahiran + pelayan solo MCP untuk kecerdasan kod, carian pangkalan pengetahuan dan carian Web. Gunakan apabila pengguna berkata "pasang solo factory", "Tetapan solo", "pasang semua solo Kemahiran", "lancarkan kit alat" atau "solo factory Tetapan". Ini ialah titik masuk arahan tunggal untuk keseluruhan saluran pelancaran.
+description_vi: >-
+  Cài đặt bộ công cụ Solo Factory đầy đủ — 23 mục khởi động Kỹ năng + máy chủ solo MCP, dùng cho trí tuệ mã nguồn, tìm kiếm cơ sở tri thức và tìm kiếm web. Sử dụng khi người dùng nói "cài đặt nhà máy solo", "Cài đặt solo", "cài đặt tất cả solo Kỹ năng", "khởi động bộ công cụ" hoặc "nhà máy solo Cài đặt". Đây là điểm vào một lệnh cho toàn bộ pipeline khởi động.
 license: MIT
 metadata:
   author: fortunto2

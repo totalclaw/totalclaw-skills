@@ -4,6 +4,14 @@ description: |
   自动处理 Gmail 收件箱 - 对未读电子邮件进行分类，将营销/新闻通讯/促销标记为已读，并显示需要关注的重要电子邮件。
   使用时间：用户要求“检查我的电子邮件”、“处理未读电子邮件”、“清理我的收件箱”、“将新闻通讯标记为已读”或任何 Gmail 自动化任务。
   需要：gog CLI (brew install steipete/tap/gogcli) + Google Cloud OAuth 凭据
+description_en: >-
+  Automatically process your Gmail inbox - triage unread emails, mark marketing/newsletters/promotions as read, and surface important emails that need attention. Use when: the user asks to "check my email", "process unread emails", "clean up my inbox", "mark newsletters as read", or any Gmail automation task. Requires: gog CLI (brew install steipete/tap/gogcli) + Google Cloud OAuth credentials
+description_ar: >-
+  معالجة صندوق وارد Gmail تلقائيًا - تصنيف الرسائل غير المقروءة، ووضع علامة مقروء على التسويق/النشرات الإخبارية/العروض الترويجية، وإظهار الرسائل المهمة التي تحتاج إلى انتباه. الاستخدام: عندما يطلب المستخدم "تحقق من بريدي" أو "عالج الرسائل غير المقروءة" أو "نظف صندوق الوارد" أو "ضع علامة مقروء على النشرات الإخبارية" أو أي مهمة أتمتة لـ Gmail. يتطلب: gog CLI (brew install steipete/tap/gogcli) + بيانات اعتماد Google Cloud OAuth
+description_ms: >-
+  Pemprosesan automatik peti masuk Gmail - mengelaskan e-mel belum dibaca, menandakan pemasaran/buletin/promosi sebagai dibaca, dan memaparkan e-mel penting yang memerlukan perhatian. Masa penggunaan: pengguna meminta "semak e-mel saya", "proses e-mel belum dibaca", "bersihkan peti masuk saya", "tandakan buletin sebagai dibaca" atau sebarang tugas automasi Gmail. Perlu: gog CLI (brew install steipete/tap/gogcli) + kelayakan Google Cloud OAuth
+description_vi: >-
+  Tự động xử lý hộp thư đến Gmail - phân loại email chưa đọc, đánh dấu đã đọc cho tiếp thị/bản tin/quảng cáo và hiển thị các email quan trọng cần chú ý. Thời điểm sử dụng: khi người dùng yêu cầu "kiểm tra email của tôi", "xử lý email chưa đọc", "dọn dẹp hộp thư đến", "đánh dấu bản tin là đã đọc" hoặc bất kỳ tác vụ tự động hóa Gmail nào. Cần: gog CLI (brew install steipete/tap/gogcli) + thông tin xác thực Google Cloud OAuth
 
 ---
 

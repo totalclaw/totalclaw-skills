@@ -2,6 +2,10 @@
 name: katbot-trading
 version: 0.3.1
 description: Live crypto trading on Hyperliquid via Katbot.ai. Includes BMI market analysis, token selection, and AI-powered trade execution.
+description_zh: "通过 Katbot.ai 在 Hyperliquid 上进行实时加密货币交易。包括 BMI 市场分析、代币选择和 AI 驱动的交易执行。"
+description_ar: "تداول العملات المشفرة المباشر على Hyperliquid عبر Katbot.ai. يشمل تحليل سوق BMI، واختيار الرموز، وتنفيذ الصفقات المدعوم بالذكاء الاصطناعي."
+description_ms: "Perdagangan kripto langsung di Hyperliquid melalui Katbot.ai. Termasuk analisis pasaran BMI, pemilihan token dan pelaksanaan dagangan berkuasa AI."
+description_vi: "Giao dịch tiền mã hóa trực tiếp trên Hyperliquid qua Katbot.ai. Bao gồm phân tích thị trường BMI, lựa chọn token và thực thi giao dịch bằng AI."
 # Note: Homepage URL removed to avoid GitHub API rate limit errors during publish
 metadata:
   {

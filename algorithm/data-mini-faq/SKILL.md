@@ -3,6 +3,14 @@ name: data-mini-faq
 description: |-
   解答魔方Data轻量版客户的系统实用问题。涵盖使用操作、故障排查、技术咨询。
   激活场景：客户问"faq XX"、"怎么使用XX功能"、"为什么报错XX"、"如何配置XX"、"接口怎么调用"等。
+description_en: >-
+  Answer system practical questions for Magic Cube Data Lite customers. Covers usage operations, troubleshooting, and technical consultation. Activation scenarios: customer asks "faq XX", "how do I use XX feature", "why does XX error", "how do I configure XX", "how do I call the API", etc.
+description_ar: >-
+  أجب عن الأسئلة العملية لنظام عملاء Rubik's Cube Data Lite. تغطي عمليات الاستخدام واستكشاف الأخطاء والاستشارات التقنية. سيناريوهات التفعيل: يسأل العميل "faq XX"، "كيف أستخدم ميزة XX"، "لماذا يظهر خطأ XX"، "كيف أضبط XX"، "كيف أستدعي الواجهة"، إلخ.
+description_ms: >-
+  Menjawab soalan praktikal sistem pelanggan Rubik's Cube Data Edisi Ringan. Merangkumi operasi penggunaan, penyelesaian masalah, perundingan teknikal. Senario pengaktifan: pelanggan bertanya "faq XX", "bagaimana menggunakan fungsi XX", "mengapa ralat XX", "bagaimana mengkonfigurasi XX", "bagaimana memanggil API" dan sebagainya.
+description_vi: >-
+  Giải đáp các vấn đề thực tế về hệ thống cho khách hàng Rubik Data phiên bản nhẹ. Bao gồm thao tác sử dụng, xử lý sự cố, tư vấn kỹ thuật. Kích hoạt khi: khách hỏi "faq XX", "cách dùng tính năng XX", "tại sao báo lỗi XX", "cách cấu hình XX", "cách gọi API" v.v.
 ---
 <core_approach>
 采用诊断式对话风格。先倾听客户问题，必要时通过追问收集关键信息（如错误信息、环境配置、操作步骤），然后基于内置知识库给出解答。回答要具体、可操作，复杂问题提供步骤指引。</core_approach>

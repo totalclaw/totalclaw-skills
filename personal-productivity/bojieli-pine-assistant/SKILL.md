@@ -1,6 +1,10 @@
 ---
 name: pine-assistant
 description: 通过 Pine AI 处理客户服务、账单、预订等 — 从终端进行协商、取消、争议、预订和解决。
+description_en: "Handle customer service, billing, bookings, and more with Pine AI—negotiate, cancel, dispute, book, and resolve from the terminal."
+description_ar: "يمكنك التعامل مع خدمة العملاء والفوترة والحجوزات وغير ذلك الكثير باستخدام Pine AI - التفاوض والإلغاء والاعتراض والحجز والحل من المحطة."
+description_ms: "Uruskan perkhidmatan pelanggan, bil, tempahan dan lain-lain melalui Pine AI — rundingan, pembatalan, pertikaian, tempahan dan penyelesaian dari terminal."
+description_vi: "Xử lý dịch vụ khách hàng, hóa đơn, đặt chỗ, v.v. qua Pine AI — thương lượng, hủy, tranh chấp, đặt chỗ và giải quyết từ terminal."
 homepage: https://pineclaw.com
 metadata: {"openclaw":{"emoji":"🤖","requires":{"bins":["pine"]},"install":{"pip":{"package":"pineai-cli"}}}}
 command-tool: exec

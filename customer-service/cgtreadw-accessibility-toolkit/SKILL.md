@@ -2,6 +2,10 @@
 name: accessibility-toolkit
 version: 1.0.0
 description: 帮助残疾人的代理的减少摩擦模式。语音优先工作流程、智能家居模板、效率自动化。
+description_en: "Friction reduction model for agents assisting people with disabilities. Voice priority Workflow process, smart home templates, efficiency automation."
+description_ar: "أنماط تقليل الاحتكاك للوكلاء الذين يساعدون الأشخاص ذوي الإعاقة. سير عمل يعتمد الصوت أولاً، قوالب المنزل الذكي، أتمتة الكفاءة."
+description_ms: "Mod pengurangan geseran untuk ejen yang membantu orang kurang upaya. Aliran kerja yang mengutamakan suara, templat rumah pintar, automasi kecekapan."
+description_vi: "Chế độ giảm ma sát cho tác nhân hỗ trợ người khuyết tật. Ưu tiên giọng nói Quy trình trình, mẫu nhà thông minh, tự động hóa hiệu suất."
 author: Egvert
 tags: [accessibility, disability, automation, smart-home, voice, friction-reduction]
 ---

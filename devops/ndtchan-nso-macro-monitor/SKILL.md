@@ -1,6 +1,10 @@
 ---
 name: nso-macro-monitor
 description: 监测越南国家统计局官方每月和每季度的社会经济发布并比较同期趋势；当用户请求官方宏观更新和逐年背景时使用。
+description_en: "Monitors official monthly and quarterly socio-economic releases from the National Bureau of Statistics of Vietnam and compares contemporaneous trends; used when users request official macro updates and year-by-year context."
+description_ar: "يراقب النشرات الاجتماعية والاقتصادية الرسمية الشهرية والفصلية الصادرة عن المكتب الوطني للإحصاء في فيتنام ويقارن الاتجاهات المعاصرة. يتم استخدامه عندما يطلب المستخدمون تحديثات الماكرو الرسمية والسياق السنوي."
+description_ms: "Pantau siaran sosioekonomi bulanan dan suku tahunan rasmi Perangkaan Am Vietnam dan bandingkan trend tempoh sama; gunakan apabila pengguna meminta kemas kini makro rasmi dan konteks tahun ke tahun."
+description_vi: "Theo dõi các bản công bố kinh tế - xã hội hàng tháng và hàng quý chính thức của Tổng cục Thống kê Việt Nam và so sánh xu hướng cùng kỳ; dùng khi người dùng yêu cầu cập nhật vĩ mô chính thức và bối cảnh so với cùng kỳ năm trước."
 compatibility: Requires Brave API access.
 ---
 

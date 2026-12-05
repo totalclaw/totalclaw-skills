@@ -1,6 +1,10 @@
 ---
 name: better-auth-best-practices
 description: Skill for integrating Better Auth - the comprehensive TypeScript authentication framework.
+description_zh: "用于集成 Better Auth 的技能——全面的 TypeScript 认证框架。"
+description_ar: "مهارة لدمج Better Auth — إطار المصادقة الشامل لـ TypeScript."
+description_ms: "Kemahiran untuk menyepadukan Better Auth - rangka kerja pengesahan TypeScript yang menyeluruh."
+description_vi: "Kỹ năng tích hợp Better Auth - khung xác thực TypeScript toàn diện."
 ---
 
 # Better Auth Integration Guide

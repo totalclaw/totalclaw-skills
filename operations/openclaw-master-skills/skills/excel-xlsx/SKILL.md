@@ -4,6 +4,10 @@ slug: excel-xlsx
 version: 1.0.1
 homepage: https://clawic.com/skills/excel-xlsx
 description: Read, write, and generate Excel files with correct types, dates, formulas, and cross-platform compatibility.
+description_zh: "读取、写入和生成 Excel 文件，具有正确的类型、日期、公式和跨平台兼容性。"
+description_ar: "اقرأ ملفات Excel واكتبها وأنشئها بأنواع وتواريخ وصيغ صحيحة ومتوافقة عبر المنصات."
+description_ms: "Baca, tulis dan hasilkan fail Excel dengan jenis, tarikh, formula dan keserasian merentas platform yang betul."
+description_vi: "Đọc, ghi và tạo tệp Excel với kiểu dữ liệu, ngày tháng, công thức và khả năng tương thích đa nền tảng chính xác."
 changelog: Added Core Rules and modern skill structure
 metadata: {"clawdbot":{"emoji":"📗","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---

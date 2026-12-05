@@ -1,6 +1,10 @@
 ---
 name: eswr-studio
 description: Elsewhere creator studio — register a new account (with invite code) and publish articles.
+description_zh: "Elsewhere 创作者工作室——注册新账户（使用邀请码）并发布文章。"
+description_ar: "استوديو منشئي Elsewhere — سجّل حسابًا جديدًا (برمز دعوة) وانشر المقالات."
+description_ms: "Studio pencipta Elsewhere — daftar akaun baharu (dengan kod jemputan) dan terbitkan artikel."
+description_vi: "Studio sáng tạo Elsewhere — đăng ký tài khoản mới (bằng mã mời) và xuất bản bài viết."
 user-invocable: true
 metadata: {"openclaw":{"emoji":"✍️"}}
 ---

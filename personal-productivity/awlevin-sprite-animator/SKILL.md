@@ -1,6 +1,10 @@
 ---
 name: sprite-animator
 description: 使用 AI 从任何图像生成动画像素艺术精灵。发送照片，获取 16 帧动画 GIF。
+description_en: "Use AI to generate animated pixel art sprites from any image. Send a photo and get a 16-frame animated GIF."
+description_ar: "استخدم الذكاء الاصطناعي لإنشاء نقوش متحركة فنية بالبكسل من أي صورة. أرسل صورة واحصل على صورة GIF متحركة مكونة من 16 إطارًا."
+description_ms: "Jana sprite seni piksel beranimasi daripada mana-mana imej menggunakan AI. Hantar foto, dapatkan GIF animasi 16 bingkai."
+description_vi: "Tạo sprite pixel art động từ bất kỳ hình ảnh nào bằng AI. Gửi ảnh, nhận GIF động 16 khung hình."
 metadata:
   {
     "openclaw":

@@ -1,6 +1,10 @@
 ---
 name: "mcp-server-builder"
 description: "MCP Server Builder"
+description_zh: "MCP 服务器构建器"
+description_ar: "باني خادم MCP"
+description_ms: "Pembina Pelayan MCP"
+description_vi: "Trình tạo máy chủ MCP"
 ---
 
 # MCP Server Builder

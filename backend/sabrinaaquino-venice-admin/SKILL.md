@@ -1,6 +1,10 @@
 ---
 name: venice-admin
 description: Venice AI 帐户管理 - 检查余额、查看使用历史记录并管理 API 密钥。需要管理 API 密钥。
+description_en: "Venice AI Account Management - Check balance, view usage history and manage API keys. Requires management of API key."
+description_ar: "إدارة حساب Venice AI - التحقق من الرصيد وعرض سجل الاستخدام وإدارة مفاتيح API. يتطلب إدارة مفتاح API."
+description_ms: "Pengurusan Akaun Venice AI - Semak baki, lihat sejarah penggunaan dan urus kunci API. Perlu urus kunci API."
+description_vi: "Quản lý tài khoản Venice AI - Kiểm tra số dư, xem lịch sử sử dụng và quản lý khóa API. Cần quản lý khóa API."
 homepage: https://venice.ai
 metadata:
   {

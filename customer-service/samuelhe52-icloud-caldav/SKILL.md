@@ -1,6 +1,10 @@
 ---
 name: icloud-caldav
 description: 通过 CalDAV 协议直接集成 iCloud 日历。无需第三方服务即可创建、读取、更新和删除日历事件。当用户想要管理其 iCloud 日历、检查日程、创建活动或寻找空闲时间时使用。需要 Apple ID 和应用专用密码。
+description_en: "Direct iCloud calendar integration via CalDAV protocol. Create, read, update, and delete calendar events without the need for third-party services. Used when users want to manage their iCloud calendar, check schedules, create events, or find free time. Requires Apple ID and app-specific password."
+description_ar: "التكامل المباشر مع تقويم iCloud عبر بروتوكول CalDAV. قم بإنشاء أحداث التقويم وقراءتها وتحديثها وحذفها دون الحاجة إلى خدمات خارجية. يُستخدم عندما يرغب المستخدمون في إدارة تقويم iCloud الخاص بهم، أو التحقق من الجداول الزمنية، أو إنشاء الأحداث، أو العثور على وقت فراغ. يتطلب معرف Apple وكلمة المرور الخاصة بالتطبيق."
+description_ms: "Integrasi terus kalendar iCloud melalui protokol CalDAV. Cipta, baca, kemas kini dan padam acara kalendar tanpa perkhidmatan pihak ketiga. Gunakan apabila pengguna ingin mengurus kalendar iCloud mereka, menyemak jadual, mencipta acara atau mencari masa lapang. Memerlukan Apple ID dan kata laluan khusus aplikasi."
+description_vi: "Tích hợp trực tiếp lịch iCloud thông qua giao thức CalDAV. Tạo, đọc, cập nhật và xóa sự kiện lịch mà không cần dịch vụ bên thứ ba. Sử dụng khi người dùng muốn quản lý lịch iCloud, kiểm tra lịch trình, tạo sự kiện hoặc tìm thời gian rảnh. Yêu cầu Apple ID và mật khẩu dành riêng cho ứng dụng."
 
 ---
 

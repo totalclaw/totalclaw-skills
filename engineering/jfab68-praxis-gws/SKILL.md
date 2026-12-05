@@ -2,6 +2,10 @@
 name: praxis-gws
 description: |
   适用于 Gmail、日历和云端硬盘的 Google Workspace CLI。官方 Google API 包装器，无需第三方代理即可安全、直接访问 API。在管理电子邮件、日历活动或搜索 Google 云端硬盘文件时使用。支持 Gmail 搜索运算符、标签管理、草稿、日历事件创建和云端硬盘文件搜索。
+description_en: "Google Workspace CLI for Gmail, Calendar, and Drive. Official Google API wrapper for secure, direct access to API without third-party proxies. Use when managing emails, calendar events, or searching Google Drive files. Supports Gmail search operators, label management, drafts, calendar event creation, and Drive file search."
+description_ar: "CLI Google Workspace لـ Gmail والتقويم وDrive. غلاف رسمي لـ Google API يتيح وصولًا آمنًا ومباشرًا إلى API دون وكلاء طرف ثالث. يُستخدم عند إدارة البريد الإلكتروني أو أحداث التقويم أو البحث في ملفات Google Drive. يدعم معاملات بحث Gmail، وإدارة التصنيفات، والمسودات، وإنشاء أحداث التقويم، والبحث في ملفات Drive."
+description_ms: "CLI Google Workspace untuk Gmail, Kalendar dan Drive. Pembalut API Google rasmi, akses selamat dan langsung ke API tanpa ejen pihak ketiga. Digunakan semasa mengurus e-mel, acara kalendar atau mencari fail Google Drive. Menyokong pengendali carian Gmail, pengurusan label, draf, penciptaan acara kalendar dan carian fail Drive."
+description_vi: "CLI Google Workspace cho Gmail, Lịch và Drive. Trình bao API chính thức của Google, truy cập trực tiếp an toàn vào API mà không cần tác nhân bên thứ ba. Sử dụng khi quản lý email, sự kiện lịch hoặc tìm kiếm tệp Google Drive. Hỗ trợ toán tử tìm kiếm Gmail, quản lý nhãn, bản nháp, tạo sự kiện lịch và tìm kiếm tệp Drive."
 
 ---
 

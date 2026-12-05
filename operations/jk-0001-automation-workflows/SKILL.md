@@ -2,6 +2,14 @@
 name: automation-workflows
 description: |
   设计和实施自动化工作流程，以节省时间并扩大个体企业家的运营规模。在识别要自动化的重复任务、跨工具构建工作流程、设置触发器和操作或优化现有自动化时使用。涵盖自动化机会识别、工作流程设计、工具选择（Zapier、Make、n8n）、测试和维护。触发“自动化”、“自动化”、“工作流程自动化”、“节省时间”、“减少体力工作”、“自动化我的业务”、“无代码自动化”。
+description_en: >-
+  Design and implement automated workflows to save time and scale a solo entrepreneur's operations. Use when identifying repetitive tasks to automate, building workflows across tools, setting up triggers and actions, or optimizing existing automations. Covers automation opportunity identification, workflow design, tool selection (Zapier, Make, n8n), testing, and maintenance. Triggers on "automation", "automate", "workflow automation", "save time", "reduce manual work", "automate my business", "no-code automation".
+description_ar: >-
+  تصميم وتنفيذ سير عمل مؤتمت لتوفير الوقت وتوسيع عمليات رائد الأعمال الفردي. استخدمه عند تحديد المهام المتكررة للأتمتة، أو بناء سير عمل عبر الأدوات، أو إعداد المشغلات والإجراءات، أو تحسين الأتمتة الحالية. يغطي تحديد فرص الأتمتة، وتصميم سير العمل، واختيار الأدوات (Zapier، Make، n8n)، والاختبار والصيانة. يُفعّل عند "الأتمتة"، "أتمتة"، "أتمتة سير العمل"، "توفير الوقت"، "تقليل العمل اليدوي"، "أتمتة عملي"، "أتمتة بدون شيفرة".
+description_ms: >-
+  Reka dan laksanakan aliran automasi untuk menjimatkan masa dan meluaskan operasi usahawan individu. Gunakan apabila mengenal pasti tugasan berulang untuk diautomasikan, membina aliran merentas alat, mencetuskan pencetus dan tindakan atau mengoptimumkan automasi sedia ada. Merangkumi pengenalpastian peluang automasi, reka bentuk aliran, pemilihan alat (Zapier, Make, n8n), ujian dan penyelenggaraan. Cetusan "automasi", "automasi", "automasi aliran", "jimat masa", "kurangkan kerja manual", "automasikan perniagaan saya", "automasi tanpa kod".
+description_vi: >-
+  Thiết kế và triển khai quy trình tự động hóa Quy trình để tiết kiệm thời gian và mở rộng quy mô vận hành của doanh nghiệp cá nhân. Sử dụng khi xác định nhiệm vụ lặp lại cần tự động hóa, xây dựng quy trình Quy trình xuyên công cụ, Cài đặt trình kích hoạt và hành động hoặc tối ưu tự động hóa hiện có. Bao gồm nhận diện cơ hội tự động hóa, thiết kế quy trình Quy trình, chọn công cụ (Zapier, Make, n8n), kiểm thử và bảo trì. Kích hoạt "tự động hóa", "tự động hóa", "tự động hóa quy trình Quy trình", "tiết kiệm thời gian", "giảm việc thủ công", "tự động hóa doanh nghiệp của tôi", "tự động hóa không mã".
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: webcli
 description: 使用 webcli 无头浏览器浏览网页、阅读页面内容、单击按钮、填写表单、截取屏幕截图以及获取辅助功能快照。当用户请求访问网站、从网页收集信息或与网络应用程序交互时使用。
+description_en: "Use the webcli headless browser to browse the web, read page content, click buttons, fill out forms, take screenshots, and get accessibility snapshots. Used when a user requests access to a website, collects information from a web page, or interacts with a web application."
+description_ar: "استخدم متصفح webcli بدون رأس لتصفح الويب، وقراءة محتوى الصفحة، والنقر على الأزرار، وملء النماذج، والتقاط لقطات الشاشة، والحصول على لقطات إمكانية الوصول. يُستخدم عندما يطلب المستخدم الوصول إلى موقع ويب، أو يجمع معلومات من صفحة ويب، أو يتفاعل مع تطبيق ويب."
+description_ms: "Layari web, baca kandungan halaman, klik butang, isi borang, ambil tangkapan skrin dan dapatkan petikan kebolehcapaian menggunakan pelayar tanpa kepala webcli. Gunakan apabila pengguna meminta untuk melawat laman web, mengumpul maklumat daripada halaman web atau berinteraksi dengan aplikasi web."
+description_vi: "Duyệt web bằng trình duyệt không giao diện webcli, đọc nội dung trang, nhấp nút, điền biểu mẫu, chụp ảnh màn hình và lấy ảnh chụp nhanh trợ năng. Dùng khi người dùng yêu cầu truy cập trang web, thu thập thông tin từ trang web hoặc tương tác với ứng dụng web."
 allowed-tools: Bash(webcli *)
 ---
 

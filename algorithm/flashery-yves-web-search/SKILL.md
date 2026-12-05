@@ -1,6 +1,10 @@
 ---
 name: web-search
 description: 搜索网络并获取网页。当用户想要查找信息、寻找答案或在线搜索任何内容时使用。支持多种免费方法：Jina AI reader、DuckDuckGo Lite、Python ddgs Fallback。基本使用不需要 API 密钥。
+description_en: "Search the web and get web pages. Used when users want to find information, find answers, or search for anything online. Supports multiple free methods: Jina AI reader, DuckDuckGo Lite, Python ddgs Fallback. The API key is not required for basic use."
+description_ar: "ابحث في الويب واحصل على صفحات الويب. يُستخدم عندما يريد المستخدمون العثور على معلومات أو العثور على إجابات أو البحث عن أي شيء عبر الإنترنت. يدعم طرقًا مجانية متعددة: Jina AI Reader، DuckDuckGo Lite، Python ddgs Fallback. المفتاح API غير مطلوب للاستخدام الأساسي."
+description_ms: "Cari web dan dapatkan halaman web. Gunakan apabila pengguna ingin mencari maklumat, mencari jawapan atau mencari apa-apa dalam talian. Menyokong pelbagai kaedah percuma: Jina AI reader, DuckDuckGo Lite, Python ddgs Fallback. Penggunaan asas tidak memerlukan kunci API."
+description_vi: "Tìm kiếm web và lấy trang web. Dùng khi người dùng muốn tìm thông tin, tìm câu trả lời hoặc tìm kiếm bất kỳ nội dung nào trực tuyến. Hỗ trợ nhiều phương thức miễn phí: Jina AI reader, DuckDuckGo Lite, Python ddgs Fallback. Sử dụng cơ bản không cần khóa API."
 metadata:
   {
     "openclaw": {

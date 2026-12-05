@@ -2,6 +2,10 @@
 name: signet-guardian
 description: |
   人工智能代理的支付保护中间件。每当任何技能即将发起付款时使用。根据用户的策略（启用付款、每笔交易限额、每月上限）运行预检。返回 ALLOW、DENY 或 CONFIRM_REQUIRED。其他支持支付的技能必须在继续之前调用signet-preflight，并在成功支付后调用signet-record。
+description_en: "Payment protection middleware for AI agents. Use whenever any skill is about to initiate a payment. Runs a preflight check against the user's policy (payments enabled, per-transaction limit, monthly cap). Returns ALLOW, DENY, or CONFIRM_REQUIRED. Other payment-capable skills must call signet-preflight before proceeding and signet-record after a successful payment."
+description_ar: "برمجية وسيطة لحماية المدفوعات لوكلاء الذكاء الاصطناعي. تُستخدم كلما كانت أي مهارة على وشك بدء دفعة. تشغّل فحصًا مسبقًا وفقًا لسياسة المستخدم (تمكين المدفوعات، الحد لكل معاملة، السقف الشهري). تُرجع ALLOW أو DENY أو CONFIRM_REQUIRED. يجب على المهارات الأخرى الداعمة للمدفوعات استدعاء signet-preflight قبل المتابعة، واستدعاء signet-record بعد الدفع الناجح."
+description_ms: "Perisian tengah perlindungan pembayaran untuk ejen AI. Gunakan setiap kali mana-mana Kemahiran akan memulakan pembayaran. Jalankan pra-semak berdasarkan dasar pengguna (dayakan pembayaran, had setiap transaksi, had bulanan). Kembalikan ALLOW, DENY atau CONFIRM_REQUIRED. Kemahiran lain yang menyokong pembayaran mesti memanggil signet-preflight sebelum meneruskan dan signet-record selepas pembayaran berjaya."
+description_vi: "Phần mềm trung gian bảo vệ thanh toán cho tác nhân AI. Sử dụng mỗi khi bất kỳ Kỹ năng nào sắp khởi tạo thanh toán. Chạy kiểm tra trước theo chính sách của người dùng (bật thanh toán, hạn mức mỗi giao dịch, hạn mức hàng tháng). Trả về ALLOW, DENY hoặc CONFIRM_REQUIRED. Các Kỹ năng hỗ trợ thanh toán khác phải gọi signet-preflight trước khi tiếp tục và gọi signet-record sau khi thanh toán thành công."
 metadata: {"openclaw":{"emoji":"🛡️","homepage":"https://getsignet.xyz"}}
 ---
 

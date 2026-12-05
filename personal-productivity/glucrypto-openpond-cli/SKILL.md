@@ -1,6 +1,10 @@
 ---
 name: openpond-cli
 description: 使用 OpenPond CLI 创建存储库、监视部署并运行工具，无需 Web UI。
+description_en: "Use OpenPond CLI to create repositories, monitor deployments, and run tools without a web UI."
+description_ar: "استخدم OpenPond CLI لإنشاء المستودعات ومراقبة عمليات النشر وتشغيل الأدوات بدون واجهة مستخدم الويب."
+description_ms: "Cipta repositori, pantau penggunaan dan jalankan alat menggunakan OpenPond CLI, tanpa UI Web."
+description_vi: "Tạo kho lưu trữ, giám sát triển khai và chạy công cụ bằng OpenPond CLI mà không cần Web UI."
 metadata:
   short-description: OpenPond CLI workflows
 ---

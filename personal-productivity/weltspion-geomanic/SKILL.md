@@ -1,6 +1,10 @@
 ---
 name: geomanic
 description: 从 Geomanic（您的隐私第一 GPS 跟踪平台）查询和管理 GPS 旅行数据。
+description_en: "Query and manage GPS travel data from Geomanic, your privacy-first GPS tracking platform."
+description_ar: "الاستعلام عن بيانات السفر عبر نظام تحديد المواقع العالمي (GPS) وإدارتها من Geomanic، منصة تتبع نظام تحديد المواقع العالمي (GPS) التي تهتم بالخصوصية أولاً."
+description_ms: "Siasat dan urus data perjalanan GPS daripada Geomanic (platform penjejakan GPS mengutamakan privasi anda)."
+description_vi: "Truy vấn và quản lý dữ liệu hành trình GPS từ Geomanic (nền tảng theo dõi GPS ưu tiên quyền riêng tư của bạn)."
 metadata: {"clawdbot":{"emoji":"🌍","requires":{"env":["GEOMANIC_TOKEN"]},"primaryEnv":"GEOMANIC_TOKEN","homepage":"https://geomanic.com","source":"https://github.com/monswyk/geomanic-mcp"}}
 ---
 

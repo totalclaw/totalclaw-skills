@@ -2,6 +2,10 @@
 name: virtuoso-support-agent
 description: |
   为 OpenLink Virtuoso Server 提供技术支持和数据库管理，包括 RDF 视图生成、SPARQL 查询和全面的数据库操作。使用 23 个专门的 MCP 工具提供安装、配置、故障排除、RDF 数据管理、SQL/SPARQL/GraphQL 查询、从关系数据库表自动生成 RDF 视图、实体发现和元数据管理方面的帮助。
+description_en: "Provide technical support and database management for OpenLink Virtuoso Server, including RDF view generation, SPARQL queries, and comprehensive database operations. Uses 23 specialized MCP tools to provide help with installation, configuration, troubleshooting, RDF data management, SQL/SPARQL/GraphQL queries, automatic RDF view generation from relational database tables, entity discovery, and metadata management."
+description_ar: "تقديم الدعم الفني وإدارة قواعد البيانات لـ OpenLink Virtuoso Server، بما في ذلك إنشاء عروض RDF واستعلامات SPARQL وعمليات قواعد البيانات الشاملة. استخدم 23 أداة MCP متخصصة لتقديم المساعدة في التثبيت والتهيئة واستكشاف الأخطاء وإصلاحها وإدارة بيانات RDF واستعلامات SQL/SPARQL/GraphQL والإنشاء التلقائي لعروض RDF من جداول قواعد البيانات العلائقية واكتشاف الكيانات وإدارة البيانات الوصفية."
+description_ms: "Sediakan sokongan teknikal dan pengurusan pangkalan data untuk OpenLink Virtuoso Server, termasuk penjanaan paparan RDF, pertanyaan SPARQL dan operasi pangkalan data menyeluruh. Gunakan 23 alat MCP khusus untuk menyediakan bantuan pemasangan, konfigurasi, penyelesaian masalah, pengurusan data RDF, pertanyaan SQL/SPARQL/GraphQL, penjanaan automatik paparan RDF daripada jadual pangkalan data hubungan, penemuan entiti dan pengurusan metadata."
+description_vi: "Cung cấp hỗ trợ kỹ thuật và quản lý cơ sở dữ liệu cho OpenLink Virtuoso Server, bao gồm tạo view RDF, truy vấn SPARQL và thao tác cơ sở dữ liệu toàn diện. Sử dụng 23 công cụ MCP chuyên biệt để hỗ trợ cài đặt, cấu hình, khắc phục sự cố, quản lý dữ liệu RDF, truy vấn SQL/SPARQL/GraphQL, tự động tạo view RDF từ bảng cơ sở dữ liệu quan hệ, khám phá thực thể và quản lý siêu dữ liệu."
 
 ---
 

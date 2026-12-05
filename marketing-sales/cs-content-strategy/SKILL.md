@@ -2,6 +2,14 @@
 name: "content-strategy"
 description: |
   当用户想要规划内容策略时，决定要创建哪些内容，或者弄清楚要涵盖哪些主题。当用户提到“内容策略”、“我应该写什么”、“内容创意”、“博客策略”、“主题集群”或“内容规划”时也可以使用。对于撰写单独的作品，请参阅文案写作。对于特定于 SEO 的审核，请参阅 seo-audit。
+description_en: >-
+  Use when the user wants to plan a content strategy, decide what content to create, or figure out which topics to cover. Also use when the user mentions "content strategy", "what should I write", "content ideas", "blog strategy", "topic clusters", or "content planning". To write individual pieces, see copywriting. For SEO-specific audits, see seo-audit.
+description_ar: >-
+  عندما يريد المستخدم تخطيط استراتيجية المحتوى أو تحديد المحتوى الذي يجب إنشاؤه أو معرفة الموضوعات التي يجب تغطيتها. تُستخدم أيضًا عندما يذكر المستخدم "استراتيجية المحتوى" أو "ماذا يجب أن أكتب" أو "أفكار المحتوى" أو "استراتيجية المدونة" أو "مجموعات الموضوعات" أو "تخطيط المحتوى". لكتابة أعمال فردية، راجع كتابة النصوص. لتدقيق خاص بـ SEO، راجع seo-audit.
+description_ms: >-
+  Apabila pengguna ingin merancang strategi kandungan, memutuskan kandungan yang hendak dicipta atau mengetahui topik yang perlu diliputi. Juga boleh digunakan apabila pengguna menyebut "strategi kandungan", "apa yang patut saya tulis", "idea kandungan", "strategi blog", "topik Kluster" atau "perancangan kandungan". Untuk menulis karya individu, rujuk penulisan salinan. Untuk semakan khusus SEO, rujuk seo-audit.
+description_vi: >-
+  Khi người dùng muốn lập kế hoạch chiến lược nội dung, quyết định nội dung nào cần tạo hoặc tìm ra chủ đề nào cần bao quát. Cũng dùng khi người dùng đề cập "chiến lược nội dung", "tôi nên viết gì", "ý tưởng nội dung", "chiến lược blog", "Cụm chủ đề" hoặc "lập kế hoạch nội dung". Đối với viết từng tác phẩm riêng lẻ, xem viết bản sao. Đối với đánh giá dành riêng cho SEO, xem seo-audit.
 license: MIT
 metadata:
   version: 1.0.0

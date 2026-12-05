@@ -1,6 +1,10 @@
 ---
 name: contract-generator
 description: 为客户项目生成专业的自由职业合同、SOW 和 NDA。在为自由职业者创建合同、工作范围文档或法律协议时使用。
+description_en: "Generate professional freelance contracts, SOWs and NDAs for client projects. Use when creating contracts, scope of work documents, or legal agreements for freelancers."
+description_ar: "إنشاء عقود عمل حر احترافية وبيانات العمل واتفاقية عدم الإفصاح لمشاريع العملاء. يُستخدم عند إنشاء العقود أو نطاق مستندات العمل أو الاتفاقيات القانونية للعاملين لحسابهم الخاص."
+description_ms: "Hasilkan kontrak bebas profesional, SOW dan NDA untuk projek pelanggan. Gunakan semasa mencipta kontrak, dokumen skop kerja atau perjanjian undang-undang untuk pekerja bebas."
+description_vi: "Tạo hợp đồng tự do chuyên nghiệp, SOW và NDA cho dự án khách hàng. Dùng khi tạo hợp đồng, tài liệu phạm vi công việc hoặc thỏa thuận pháp lý cho người làm tự do."
 argument-hint: "[contract-type] [project-description]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 disable-model-invocation: true

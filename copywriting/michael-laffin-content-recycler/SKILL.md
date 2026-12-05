@@ -1,6 +1,10 @@
 ---
 name: content-recycler
 description: 跨多个平台（包括 Twitter、LinkedIn、Facebook、Instagram、TikTok 和电子邮件）转换和重新利用内容。在为社交媒体调整长格式内容、创建特定于平台的变体、构建内容日历或跨渠道保持一致的消息传递时使用。
+description_en: "Convert and repurpose content across multiple platforms including Twitter, LinkedIn, Facebook, Instagram, TikTok, and email. Use when adapting long-form content for social media, creating platform-specific variations, building a content calendar, or maintaining consistent messaging across channels."
+description_ar: "قم بتحويل المحتوى وإعادة توظيفه عبر منصات متعددة بما في ذلك Twitter وLinkedIn وFacebook وInstagram وTikTok والبريد الإلكتروني. يُستخدم عند تكييف محتوى طويل لوسائل التواصل الاجتماعي، أو إنشاء تنوعات خاصة بالنظام الأساسي، أو إنشاء تقويم محتوى، أو الحفاظ على رسائل متسقة عبر القنوات."
+description_ms: "Menukar dan menggunakan semula kandungan merentas berbilang platform (termasuk Twitter, LinkedIn, Facebook, Instagram, TikTok dan e-mel). Gunakan apabila menyesuaikan kandungan panjang untuk media sosial, mencipta variasi khusus platform, membina kalendar kandungan atau mengekalkan pemesejan yang konsisten merentas saluran."
+description_vi: "Chuyển đổi và tái sử dụng nội dung trên nhiều nền tảng (bao gồm Twitter, LinkedIn, Facebook, Instagram, TikTok và email). Sử dụng khi điều chỉnh nội dung dài cho mạng xã hội, tạo biến thể riêng cho từng nền tảng, xây dựng lịch nội dung hoặc duy trì thông điệp nhất quán trên các kênh."
 
 ---
 

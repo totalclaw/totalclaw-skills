@@ -1,6 +1,10 @@
 ---
 name: employee-skills-importer
 description: 解析员工技能 CSV 文件，识别技能类别和个人技能，从员工表中查找员工 ID，并为技能类别、技能和员工技能表生成幂等 SQL INSERT 语句。
+description_en: "Parse employee skill CSV files, identify skill categories and individual skills, look up employee IDs in the employee table, and generate idempotent SQL INSERT statements for the skill category, skill, and employee skill tables."
+description_ar: "تحليل ملف CSV لمهارات الموظفين، وتحديد فئات المهارات والمهارات الفردية، والبحث عن معرّفات الموظفين في جدول الموظفين، وإنشاء عبارات SQL INSERT متساوية القوى (idempotent) لجداول فئات المهارات والمهارات ومهارات الموظفين."
+description_ms: "Huraikan fail CSV kemahiran pekerja, kenal pasti kategori kemahiran dan kemahiran peribadi, cari ID pekerja daripada jadual pekerja, dan jana pernyataan INSERT SQL idempoten untuk jadual kategori kemahiran, kemahiran dan kemahiran pekerja."
+description_vi: "Phân tích tệp CSV kỹ năng nhân viên, nhận diện danh mục kỹ năng và kỹ năng cá nhân, tra cứu ID nhân viên từ bảng nhân viên, và tạo câu lệnh INSERT SQL idempotent cho các bảng danh mục kỹ năng, kỹ năng và kỹ năng nhân viên."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: dependency-audit
 description: 智能依赖健康检查——安全审计、过时检测、未使用的依赖、优先更新计划
+description_en: "Intelligent dependency health checks - security audits, obsolescence detection, unused dependencies, prioritized update planning"
+description_ar: "عمليات التحقق من صحة التبعية الذكية - عمليات التدقيق الأمني، واكتشاف التقادم، والتبعيات غير المستخدمة، وتخطيط التحديث حسب الأولوية"
+description_ms: "Pemeriksaan kesihatan kebergantungan pintar—audit keselamatan, pengesanan lapuk, kebergantungan tidak digunakan, pelan kemas kini keutamaan"
+description_vi: "Kiểm tra sức khỏe phụ thuộc thông minh — kiểm toán bảo mật, phát hiện lỗi thời, phụ thuộc chưa dùng, kế hoạch cập nhật ưu tiên"
 version: 1.0.0
 author: Sovereign Skills
 tags: [openclaw, agent-skills, automation, productivity, free, dependencies, security, audit]

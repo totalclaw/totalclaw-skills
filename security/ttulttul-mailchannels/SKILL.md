@@ -1,6 +1,10 @@
 ---
 name: mailchannels-email-api
 description: 通过 MailChannels Email API 发送电子邮件，并将签名的传递事件 Webhook 摄取到 Clawdbot (Moltbot) 中。
+description_en: "Send email via MailChannels Email API and ingest the signed delivery event webhook into Clawdbot (Moltbot)."
+description_ar: "أرسل بريدًا إلكترونيًا عبر البريد الإلكتروني MailChannels API واستوعب الخطاف الإلكتروني لحدث التسليم الموقع في Clawdbot (Moltbot)."
+description_ms: "Hantar e-mel melalui API E-mel MailChannels dan serap peristiwa penghantaran Webhook yang ditandatangani ke dalam Clawdbot (Moltbot)."
+description_vi: "Gửi email thông qua MailChannels Email API và tiếp nhận webhook sự kiện gửi đã ký vào Clawdbot (Moltbot)."
 homepage: https://docs.mailchannels.net/email-api/
 metadata: {"moltbot":{"emoji":"📨","requires":{"env":["MAILCHANNELS_API_KEY","MAILCHANNELS_ACCOUNT_ID"],"bins":["curl"]},"primaryEnv":"MAILCHANNELS_API_KEY"}}
 ---

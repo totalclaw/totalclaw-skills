@@ -1,6 +1,10 @@
 ---
 name: breeze-x402-payment-api
 description: 通过 x402 支付门控 HTTP API 与 Breeze 收益聚合器交互。当用户想要检查 DeFi 余额、存入代币、提取代币或通过 x402 小额支付管理 Solana 收益头寸时使用。
+description_en: "Interact with the Breeze revenue aggregator via x402 payment gating HTTP API. Used when users want to check DeFi balances, deposit tokens, withdraw tokens, or manage Solana yield positions via x402 micropayments."
+description_ar: "تفاعل مع مجمع إيرادات Breeze عبر بوابة الدفع x402 HTTP API. يتم استخدامه عندما يرغب المستخدمون في التحقق من أرصدة DeFi أو إيداع الرموز المميزة أو سحب الرموز المميزة أو إدارة مراكز عائد Solana عبر عمليات الدفع الصغيرة x402."
+description_ms: "Berinteraksi dengan agregator hasil Breeze HTTP API melalui gerbang pembayaran x402. Gunakan apabila pengguna ingin menyemak baki DeFi, mendeposit token, mengeluarkan token atau mengurus kedudukan hasil Solana melalui pembayaran mikro x402."
+description_vi: "Tương tác với HTTP API được kiểm soát thanh toán x402 và trình tổng hợp lợi suất Breeze. Sử dụng khi người dùng muốn kiểm tra số dư DeFi, nạp token, rút token hoặc quản lý vị thế lợi suất Solana qua vi thanh toán x402."
 
 ---
 

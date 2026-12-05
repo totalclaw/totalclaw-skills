@@ -2,6 +2,10 @@
 name: garmin-pulse
 version: 1.3.1
 description: 将 Garmin Connect 中的日常健康和健身数据同步到 Markdown 文件中。提供睡眠、活动、心率、压力、身体电池、HRV、SpO2 和体重数据。
+description_en: "Sync daily health and fitness data from Garmin Connect to a Markdown file. Provides sleep, activity, heart rate, stress, body battery, HRV, SpO2 and weight data."
+description_ar: "مزامنة بيانات الصحة واللياقة البدنية اليومية من Garmin Connect إلى ملف Markdown. يوفر النوم والنشاط ومعدل ضربات القلب والإجهاد وبطارية الجسم وHRV وSpO2 وبيانات الوزن."
+description_ms: "Segerakkan data kesihatan dan kecergasan harian daripada Garmin Connect ke dalam fail Markdown. Menyediakan data tidur, aktiviti, kadar denyutan jantung, tekanan, bateri badan, HRV, SpO2 dan berat badan."
+description_vi: "Đồng bộ dữ liệu sức khỏe và thể dục hàng ngày từ Garmin Connect vào tệp Markdown. Cung cấp dữ liệu giấc ngủ, hoạt động, nhịp tim, căng thẳng, pin cơ thể, HRV, SpO2 và cân nặng."
 homepage: https://github.com/freakyflow/garminskill
 disable-model-invocation: true
 metadata: {"openclaw":{"emoji":"💪","requires":{"bins":["uv"]},"install":[{"id":"uv","kind":"brew","formula":"uv","bins":["uv"],"label":"Install uv via Homebrew"}]}}

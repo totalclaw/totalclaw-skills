@@ -2,6 +2,10 @@
 name: airfrance-afkl
 description: |
   使用法航-荷航开放数据 API（航班状态）跟踪法航航班。当用户提供航班号/日期（例如 2026 年 1 月 29 日的 AF007）并希望进行监控、警报（延误/登机口/飞机变更）或分析（先前航班链、飞机尾号 → 客舱新近度/Wi-Fi）时使用。在 API 速率限制内设置或调整轮询计划时也可使用。
+description_en: "Track Air France flights using the Air France-KLM open data API (flight status). Use when the user provides a flight number/date (e.g., AF007 on January 29, 2026) and wants monitoring, alerts (delays/gate/aircraft changes), or analysis (prior flight chain, aircraft tail number → cabin recency/Wi-Fi). Also use when setting up or adjusting a polling schedule within API rate limits."
+description_ar: "تتبع رحلات Air France باستخدام API المفتوحة لبيانات Air France-KLM (حالة الرحلة). استخدمه عندما يقدم المستخدم رقم رحلة/تاريخًا (مثل AF007 في 29 يناير 2026) ويريد المراقبة أو التنبيهات (تأخير/بوابة/تغيير الطائرة) أو التحليل (سلسلة الرحلات السابقة، رقم ذيل الطائرة ← حداثة المقصورة/Wi-Fi). استخدمه أيضًا عند إعداد أو تعديل جدول استقصاء ضمن حدود معدل API."
+description_ms: "Jejaki penerbangan Air France menggunakan API data terbuka Air France-KLM (status penerbangan). Gunakan apabila pengguna memberikan nombor penerbangan/tarikh (contohnya AF007 pada 29 Januari 2026) dan ingin memantau, menerima amaran (kelewatan/pintu/perubahan pesawat) atau analisis (rantaian penerbangan terdahulu, nombor ekor pesawat → kebaharuan kabin/Wi-Fi). Juga boleh digunakan semasa Tetapan atau melaraskan jadual tinjauan dalam had kadar API."
+description_vi: "Theo dõi chuyến bay Air France bằng cách sử dụng API dữ liệu mở Air France-KLM (trạng thái chuyến bay). Sử dụng khi người dùng cung cấp số hiệu chuyến bay/ngày (ví dụ: AF007 ngày 29 tháng 1 năm 2026) và muốn giám sát, cảnh báo (thay đổi trễ/cổng/máy bay) hoặc phân tích (chuỗi chuyến bay trước đó, số đuôi máy bay → độ mới khoang/Wi-Fi). Cũng sử dụng khi Cài đặt hoặc điều chỉnh lịch thăm dò trong giới hạn tốc độ API."
 
 ---
 

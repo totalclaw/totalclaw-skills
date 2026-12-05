@@ -1,6 +1,10 @@
 ---
 name: conventional-commits
 description: 使用常规提交规范格式化提交消息。在创建提交、编写提交消息或用户提及提交、git 提交或提交消息时使用。确保提交遵循自动化工具、变更日志生成和语义版本控制的标准格式。
+description_en: "Format commit messages using general commit specifications. Used when creating a commit, writing a commit message, or when a user mentions a commit, git commit, or commit message. Ensure commits follow standard formats for automated tools, changelog generation, and semantic versioning."
+description_ar: "تنسيق رسائل الالتزام باستخدام مواصفات الالتزام العامة. يُستخدم عند إنشاء التزام، أو كتابة رسالة التزام، أو عندما يذكر المستخدم التزامًا، أو التزام git، أو رسالة التزام. تأكد من أن الالتزامات تتبع التنسيقات القياسية للأدوات الآلية وإنشاء سجل التغيير والإصدارات الدلالية."
+description_ms: "Format mesej commit menggunakan spesifikasi commit konvensional. Digunakan semasa mencipta commit, menulis mesej commit atau apabila pengguna menyebut commit, git commit atau mesej commit. Pastikan commit mematuhi format standard untuk alat automasi, penjanaan changelog dan kawalan versi semantik."
+description_vi: "Định dạng thông điệp commit theo quy ước Conventional Commits. Dùng khi tạo commit, viết thông điệp commit hoặc người dùng đề cập đến commit, git commit hay thông điệp commit. Đảm bảo commit tuân theo định dạng chuẩn cho công cụ tự động hóa, tạo changelog và kiểm soát phiên bản ngữ nghĩa."
 license: MIT
 metadata:
   author: github.com/bastos

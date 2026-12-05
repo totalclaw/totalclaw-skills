@@ -1,6 +1,10 @@
 ---
 name: excalidraw-creator
 description: 创建手绘风格的 Excalidraw 图表、流程图和建筑视觉效果为 PNG 图像
+description_en: "Create hand-drawn style Excalidraw diagrams, flowcharts and architectural visuals as PNG images"
+description_ar: "قم بإنشاء مخططات Excalidraw ذات نمط مرسوم يدويًا ومخططات انسيابية ومرئيات معمارية كصور PNG"
+description_ms: "Cipta rajah Excalidraw gaya lukisan tangan, carta alir dan visual seni bina sebagai imej PNG"
+description_vi: "Tạo sơ đồ Excalidraw phong cách vẽ tay, lưu đồ và hình ảnh kiến trúc dưới dạng ảnh PNG"
 
 ---
 

@@ -2,6 +2,10 @@
 name: auto-whisper-safe
 version: 1.0.0
 description: 具有自动分块功能的 RAM 安全语音转录 — 可在 16GB 机器上运行而不会崩溃
+description_en: "RAM-safe speech transcription with auto-chunking — runs on 16GB machines without crashing"
+description_ar: "النسخ الصوتي الآمن لذاكرة الوصول العشوائي (RAM) مع التقطيع التلقائي - يعمل على الأجهزة التي تبلغ سعتها 16 جيجابايت دون أن يتعطل"
+description_ms: "Transkripsi suara selamat RAM dengan pemecahan automatik — berjalan pada mesin 16GB tanpa ranap"
+description_vi: "Phiên âm giọng nói an toàn RAM với tự động chia khối — chạy trên máy 16GB mà không bị treo"
 emoji: 🎙️
 tags:
   - whisper

@@ -2,6 +2,10 @@
 name: feed-to-md
 title: Feed to Markdown
 description: 使用捆绑的本地转换器脚本将 RSS 或 Atom feed URL 转换为 Markdown。当用户要求将提要 URL 转换为可读的 Markdown 时使用此选项，可以选择限制项目或写入文件。
+description_en: "Convert RSS or Atom feed URL to Markdown using the bundled native converter script. This option is used when the user requests that the feed URL be converted to a readable Markdown, with the option of limiting the items or writing to a file."
+description_ar: "قم بتحويل موجز RSS أو Atom URL إلى Markdown باستخدام البرنامج النصي للمحول الأصلي المجمع. يتم استخدام هذا الخيار عندما يطلب المستخدم تحويل الموجز URL إلى Markdown قابل للقراءة، مع خيار تحديد العناصر أو الكتابة إلى ملف."
+description_ms: "Tukar suapan RSS atau Atom URL kepada Markdown menggunakan skrip penukar tempatan terbina. Gunakan pilihan ini apabila pengguna meminta untuk menukar suapan URL kepada Markdown yang boleh dibaca, dengan pilihan untuk mengehadkan item atau menulis ke fail."
+description_vi: "Chuyển đổi URL nguồn cấp dữ liệu RSS hoặc Atom thành Markdown bằng tập lệnh chuyển đổi cục bộ đi kèm. Sử dụng tùy chọn này khi người dùng yêu cầu chuyển đổi URL nguồn cấp dữ liệu thành Markdown có thể đọc được, tùy chọn giới hạn mục hoặc ghi vào tệp."
 metadata: {"clawdbot":{"emoji":"📰","requires":{"bins":["python3"]}}}
 ---
 

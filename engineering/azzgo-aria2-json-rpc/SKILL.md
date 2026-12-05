@@ -1,6 +1,10 @@
 ---
 name: aria2-json-rpc
 description: 通过 JSON-RPC 2.0 与 aria2 下载管理器交互。通过自然语言命令管理下载、查询状态和控制任务。在使用 aria2、下载管理或 torrent 操作时使用。
+description_en: "Interacts with the aria2 download manager via JSON-RPC 2.0. Manage downloads, query status, and control tasks through natural language commands. Used when using aria2, download management or torrent operations."
+description_ar: "يتفاعل مع مدير التنزيلات aria2 عبر JSON-RPC 2.0. إدارة التنزيلات وحالة الاستعلام والتحكم في المهام من خلال أوامر اللغة الطبيعية. يُستخدم عند استخدام aria2 أو إدارة التنزيل أو عمليات التورنت."
+description_ms: "Berinteraksi dengan pengurus muat turun aria2 melalui JSON-RPC 2.0. Urus muat turun, siasat status dan kawal tugasan melalui arahan bahasa semula jadi. Gunakan semasa menggunakan aria2, pengurusan muat turun atau operasi torrent."
+description_vi: "Tương tác với trình quản lý tải xuống aria2 qua JSON-RPC 2.0. Quản lý tải xuống, truy vấn trạng thái và điều khiển tác vụ bằng lệnh ngôn ngữ tự nhiên. Dùng khi làm việc với aria2, quản lý tải xuống hoặc thao tác torrent."
 license: MIT
 compatibility: Requires Python 3.6+. WebSocket support requires websockets package (pip install websockets) and Python version must match dependency requirements.
 metadata:

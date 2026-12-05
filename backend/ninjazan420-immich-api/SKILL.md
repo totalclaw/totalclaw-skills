@@ -5,6 +5,10 @@ description: |
   在以下情况下触发：(1) 用户想要管理 Immich 中的照片、相册或资产，(2) 围绕照片备份构建自动化， 
   (3) 搜索或组织媒体，(4) Immich 中的用户管理，(5) 通过 API 上传/下载照片， 
   (6) 获取相册或库信息，(7) 使用 Immich 作业/队列，(8) 任何与 Immich 相关的照片任务
+description_en: "Immich photo management API bridge. Use to interact with a self-hosted Immich instance via the REST API. Trigger when: (1) the user wants to manage photos, albums, or assets in Immich, (2) building automation around photo backup, (3) searching or organizing media, (4) user management in Immich, (5) uploading/downloading photos via API, (6) getting album or library info, (7) using Immich jobs/queues, (8) any Immich-related photo task."
+description_ar: "جسر API لإدارة صور Immich. يُستخدم للتفاعل مع نسخة Immich ذاتية الاستضافة عبر REST API. يُفعَّل في الحالات التالية: (1) يريد المستخدم إدارة الصور أو الألبومات أو الأصول في Immich، (2) بناء أتمتة حول النسخ الاحتياطي للصور، (3) البحث عن الوسائط أو تنظيمها، (4) إدارة المستخدمين في Immich، (5) رفع/تنزيل الصور عبر API، (6) الحصول على معلومات الألبوم أو المكتبة، (7) استخدام مهام/قوائم انتظار Immich، (8) أي مهمة صور متعلقة بـ Immich"
+description_ms: "Jambatan API pengurusan foto Immich. Untuk berinteraksi dengan instans Immich yang dihoskan sendiri melalui REST API. Dicetuskan apabila: (1) pengguna ingin mengurus foto, album atau aset dalam Immich, (2) membina automasi sekitar sandaran foto, (3) mencari atau menyusun media, (4) pengurusan pengguna dalam Immich, (5) memuat naik/memuat turun foto melalui API, (6) mendapatkan maklumat album atau pustaka, (7) menggunakan kerja/baris gilir Immich, (8) sebarang tugas foto berkaitan Immich"
+description_vi: "Cầu nối API quản lý ảnh Immich. Dùng để tương tác với phiên bản Immich tự lưu trữ qua REST API. Kích hoạt khi: (1) người dùng muốn quản lý ảnh, album hoặc tài sản trong Immich, (2) xây dựng tự động hóa sao lưu ảnh, (3) tìm kiếm hoặc sắp xếp phương tiện, (4) quản lý người dùng trong Immich, (5) tải lên/tải xuống ảnh qua API, (6) lấy thông tin album hoặc thư viện, (7) dùng tác vụ/hàng đợi Immich, (8) bất kỳ tác vụ ảnh nào liên quan đến Immich"
 
 ---
 

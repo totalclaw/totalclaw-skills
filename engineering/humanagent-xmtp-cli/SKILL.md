@@ -3,6 +3,10 @@ name: xmtp-cli
 description: |
   运行 XMTP CLI 并编写脚本，以测试、调试 XMTP 对话、组和消息并与之交互。
   当用户需要来自 CLI 的 init、send、list、groups、debug、sync、permissions 或 content 命令时使用。
+description_en: "Run XMTP CLI and write scripts to test, debug, and interact with XMTP conversations, groups, and messages. Use when the user needs init, send, list, groups, debug, sync, permissions, or content commands from CLI."
+description_ar: "تشغيل XMTP CLI وكتابة سكريبتات لاختبار وتصحيح والتفاعل مع محادثات ومجموعات ورسائل XMTP. يُستخدم عندما يحتاج المستخدم إلى أوامر init أو send أو list أو groups أو debug أو sync أو permissions أو content من CLI."
+description_ms: "Jalankan CLI XMTP dan tulis skrip untuk menguji, menyahpepijat dan berinteraksi dengan Sembang, kumpulan dan mesej XMTP. Gunakan apabila pengguna memerlukan arahan init, send, list, groups, debug, sync, permissions atau content daripada CLI."
+description_vi: "Chạy XMTP CLI và viết script để kiểm thử, gỡ lỗi và tương tác với XMTP Trò chuyện, nhóm và tin nhắn. Dùng khi người dùng cần các lệnh init, send, list, groups, debug, sync, permissions hoặc content từ CLI."
 license: MIT
 metadata:
   author: xmtp

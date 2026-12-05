@@ -1,6 +1,10 @@
 ---
 name: pdf-text-extractor
 description: Extract text from PDFs with OCR support. Perfect for digitizing documents, processing invoices, or analyzing content. Zero dependencies required.
+description_zh: "从 PDF 中提取文本，支持 OCR。非常适合数字化文档、处理发票或分析内容。无需任何依赖。"
+description_ar: "استخراج النص من ملفات PDF مع دعم OCR. مثالي لرقمنة المستندات أو معالجة الفواتير أو تحليل المحتوى. لا يتطلب أي تبعيات."
+description_ms: "Ekstrak teks daripada PDF dengan sokongan OCR. Sesuai untuk mendigitalkan dokumen, memproses invois atau menganalisis kandungan. Tiada kebergantungan diperlukan."
+description_vi: "Trích xuất văn bản từ PDF với hỗ trợ OCR. Hoàn hảo để số hóa tài liệu, xử lý hóa đơn hoặc phân tích nội dung. Không cần phụ thuộc nào."
 metadata:
   {
     "openclaw":

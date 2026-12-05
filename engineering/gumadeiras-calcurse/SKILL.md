@@ -1,6 +1,10 @@
 ---
 name: calcurse
 description: 基于文本的日历和日程安排应用程序。严格用于基于 CLI 的日历管理。
+description_en: "Text-based calendar and scheduling application. Strictly for calendar management based on CLI."
+description_ar: "تطبيق التقويم والجدولة القائم على النص. بشكل صارم لإدارة التقويم استنادًا إلى CLI."
+description_ms: "Aplikasi kalendar dan penjadualan berasaskan teks. Dikhususkan untuk pengurusan kalendar berdasarkan CLI."
+description_vi: "Ứng dụng lịch và lập lịch dựa trên văn bản. Chỉ dùng nghiêm ngặt cho quản lý lịch dựa trên CLI."
 metadata: {"clawdbot":{"emoji":"📅","requires":{"bins":["calcurse"]}}}
 ---
 

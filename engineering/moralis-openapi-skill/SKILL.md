@@ -1,6 +1,10 @@
 ---
 name: moralis-openapi-skill
 description: 使用精选的 OpenAPI 架构、API 密钥身份验证和钱包智能护栏，通过 UXC 操作 Moralis EVM 钱包和代币读取。
+description_en: "Operate Moralis EVM wallet and token reading via UXC using select OpenAPI architecture, API key authentication and wallet smart guardrails."
+description_ar: "قم بتشغيل محفظة Moralis EVM وقراءة الرمز المميز عبر UXC باستخدام بنية OpenAPI المحددة، ومصادقة المفاتيح API وحواجز الحماية الذكية للمحفظة."
+description_ms: "Kendalikan pembacaan dompet dan token EVM Moralis melalui UXC menggunakan seni bina OpenAPI, pengesahan kunci API dan pagar keselamatan risikan dompet yang terpilih."
+description_vi: "Vận hành đọc ví và token EVM Moralis qua UXC bằng kiến trúc OpenAPI được tuyển chọn, xác thực khóa API và rào chắn thông minh cho ví."
 
 ---
 

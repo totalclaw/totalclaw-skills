@@ -1,6 +1,10 @@
 ---
 name: PopUp Organizer
 description: 搜索并雇用移动供应商参加 PopUp 上的活动。查找美食车、DJ、照相亭等，创建活动列表、发送预订查询并管理发票。
+description_en: "Search and hire moving vendors for events on PopUp. Find food trucks, DJs, photo booths and more, create event listings, send booking inquiries and manage invoices."
+description_ar: "بحث وتوظيف البائعين المتحركين للأحداث على PopUp. ابحث عن شاحنات الطعام ودي جي وأكشاك التصوير والمزيد، وقم بإنشاء قوائم الأحداث، وأرسل استفسارات الحجز وإدارة الفواتير."
+description_ms: "Cari dan upah vendor mudah alih untuk acara di PopUp. Cari trak makanan, DJ, gerai foto dan lain-lain, buat senarai acara, hantar pertanyaan tempahan dan urus invois."
+description_vi: "Tìm kiếm và thuê nhà cung cấp di động cho sự kiện trên PopUp. Tìm xe bán đồ ăn, DJ, buồng chụp ảnh, v.v., tạo danh sách sự kiện, gửi yêu cầu đặt chỗ và quản lý hóa đơn."
 metadata: {"openclaw":{"requires":{"env":["POPUP_API_KEY"]},"primaryEnv":"POPUP_API_KEY"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: "changelog-generator"
 description: 变更日志生成器
+description_en: "Change log generator"
+description_ar: "تغيير مولد السجل"
+description_ms: "Penjana log perubahan"
+description_vi: "Trình tạo nhật ký thay đổi"
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: expert-finder
 description: 查找任何主题的领域专家、思想领袖和主题权威。在 Twitter 和 Reddit 中搜索在特定领域拥有深厚知识、频繁讨论和高于平均水平的专业知识的人员。专家发现、人才搜寻、研究人员识别和 KOL（关键意见领袖）映射。
+description_en: "Find niche, thought leaders, and subject authorities on any topic. Search Twitter and Reddit for people with deep knowledge, frequent discussions, and above-average expertise in a specific field. Expert Discovery, talent sourcing, researcher identification and KOL (key opinion leader) mapping."
+description_ar: "ابحث عن المتخصصين وقادة الفكر والسلطات الموضوعية في أي موضوع. ابحث في Twitter وReddit عن الأشخاص ذوي المعرفة العميقة والمناقشات المتكررة والخبرة فوق المتوسطة في مجال معين. خبير الاكتشاف وتحديد مصادر المواهب وتحديد الباحثين ورسم خرائط KOL (قائد الرأي الرئيسي)."
+description_ms: "Cari pakar domain Pakar, pemimpin pemikiran dan pihak berkuasa topik bagi mana-mana topik. Cari di Twitter dan Reddit untuk individu yang mempunyai pengetahuan mendalam, perbincangan kerap dan kepakaran melebihi purata dalam bidang tertentu. Penemuan Pakar, pencarian bakat, pengenalpastian penyelidik dan pemetaan KOL (Key Opinion Leader)."
+description_vi: "Tìm chuyên gia lĩnh vực Chuyên gia, người có tư tưởng dẫn đầu và chuyên gia chủ đề cho bất kỳ chủ đề nào. Tìm kiếm trên Twitter và Reddit những người có kiến thức sâu rộng, thảo luận thường xuyên và chuyên môn cao hơn mức trung bình trong một lĩnh vực cụ thể. Chuyên gia khám phá, tìm kiếm nhân tài, xác định nhà nghiên cứu và lập bản đồ KOL (người có ảnh hưởng chính)."
 homepage: https://xpoz.ai
 metadata:
   {

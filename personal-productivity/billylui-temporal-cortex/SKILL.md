@@ -1,6 +1,10 @@
 ---
 name: temporal-cortex
 description: 通过 Google、Outlook 和 CalDAV 安排会议、检查空闲情况并管理日历。路由到日期时间解析和日历调度的重点子技能。
+description_en: "Schedule meetings, check availability, and manage your calendar from Google, Outlook, and CalDAV. Route to the key sub-child Skill for date-time parsing and calendar scheduling."
+description_ar: "قم بجدولة الاجتماعات والتحقق من التوفر وإدارة التقويم الخاص بك من Google وOutlook وCalDAV. قم بالتوجيه إلى المهارات الفرعية المتخصصة لتحليل التاريخ والوقت وجدولة التقويم."
+description_ms: "Jadualkan mesyuarat, semak ketersediaan dan urus kalendar melalui Google, Outlook dan CalDAV. Halakan ke sub-Kemahiran fokus untuk penghuraian tarikh-masa dan penjadualan kalendar."
+description_vi: "Lên lịch cuộc họp, kiểm tra thời gian trống và quản lý lịch qua Google, Outlook và CalDAV. Định tuyến đến Kỹ năng con trọng tâm về phân tích ngày giờ và lập lịch."
 license: MIT
 compatibility: |-
   Requires npx (Node.js 18+) or Docker to install the MCP server binary. python3 optional (configure/status scripts). Stores OAuth credentials at ~/.config/temporal-cortex/. Works with Claude Code, Claude Desktop, Cursor, Windsurf, and any MCP-compatible client.

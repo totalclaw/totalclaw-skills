@@ -1,6 +1,10 @@
 ---
 name: geepers-etymology
 description: 通过 dr.eamer.dev 词源学和历时语言学 API 查找词源学、历史发音变化、语言谱系树和单词演变。用于语言历史研究、写作或探索词语如何随时间变化。
+description_en: "Etymology and Diachronic Linguistics API by dr.eamer.dev Find etymology, historical pronunciation changes, language family trees, and word evolution. Use for language history research, writing, or exploring how words change over time."
+description_ar: "علم أصول الكلمات واللغويات التاريخية API بواسطة dr.eamer.dev ابحث عن أصل الكلمات وتغييرات النطق التاريخية وأشجار عائلة اللغة وتطور الكلمات. يُستخدم للبحث في تاريخ اللغة أو الكتابة أو استكشاف كيفية تغير الكلمات بمرور الوقت."
+description_ms: "Cari etimologi, perubahan sebutan sejarah, pokok salasilah bahasa dan evolusi perkataan melalui etimologi dan linguistik diakronik API dr.eamer.dev. Untuk penyelidikan sejarah bahasa, penulisan atau meneroka bagaimana perkataan berubah mengikut masa."
+description_vi: "Tra cứu từ nguyên, biến đổi phát âm lịch sử, cây phả hệ ngôn ngữ và tiến hóa từ vựng qua API từ nguyên học và ngôn ngữ học lịch đại của dr.eamer.dev. Dùng cho nghiên cứu lịch sử ngôn ngữ, viết lách hoặc khám phá cách từ ngữ thay đổi theo thời gian."
 
 ---
 

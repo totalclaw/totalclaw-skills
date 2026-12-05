@@ -2,6 +2,14 @@
 name: auto-dealer-marketing
 description: |
   当用户想要创建、优化或规划汽车经销商营销时，包括库存推销、VDP 文案、季节性活动、征服广告、服务保留、OEM 合作合规创意、本地 SEO、数据库挖掘或 BDC 脚本。当用户提及“经销商营销”、“VDP”、“车辆列表”、“合作”、“征服活动”、“服务邮件”、“股权挖掘”、“车型年份收尾”、“第 3 级广告”或任何汽车零售营销任务时也可使用。该技能涵盖新车和二手车销售营销、固定运营营销和经销商数字化展示。
+description_en: >-
+  Use when the user wants to create, optimize, or plan automotive dealership marketing, including inventory merchandising, VDP copy, seasonal campaigns, conquest advertising, service retention, OEM co-op compliance creative, local SEO, database mining, or BDC scripts. Also use when the user mentions "dealership marketing", "VDP", "vehicle listings", "co-op", "conquest campaigns", "service emails", "equity mining", "model year closeout", "tier 3 advertising", or any automotive retail marketing task. This skill covers new and used vehicle sales marketing, fixed operations marketing, and dealership digital presence.
+description_ar: >-
+  عندما يريد المستخدم إنشاء أو تحسين أو تخطيط تسويق وكالات السيارات، بما في ذلك الترويج للمخزون وكتابة نصوص VDP والحملات الموسمية وحملات الاستحواذ والاحتفاظ بالخدمة والمواد الإبداعية المتوافقة مع شراكات OEM وSEO المحلي واستخراج قواعد البيانات ونصوص BDC. تُستخدم أيضًا عندما يذكر المستخدم "تسويق الوكالات" أو "VDP" أو "قوائم المركبات" أو "الشراكة" أو "حملة الاستحواذ" أو "بريد الخدمة" أو "استخراج الأسهم" أو "تصفية طراز السنة" أو "إعلانات المستوى 3" أو أي مهمة تسويق لبيع السيارات بالتجزئة. تغطي المهارة تسويق مبيعات السيارات الجديدة والمستعملة وتسويق العمليات الثابتة والعرض الرقمي للوكالات.
+description_ms: >-
+  Apabila pengguna ingin mencipta, mengoptimumkan atau merancang pemasaran pengedar kereta, termasuk promosi inventori, salinan VDP, kempen bermusim, iklan penaklukan, pengekalan perkhidmatan, idea pematuhan kerjasama OEM, SEO tempatan, perlombongan pangkalan data atau skrip BDC. Boleh juga digunakan apabila pengguna menyebut "pemasaran pengedar", "VDP", "penyenaraian kenderaan", "kerjasama", "kempen penaklukan", "e-mel perkhidmatan", "perlombongan ekuiti", "penutupan tahun model", "iklan Tahap 3" atau sebarang tugas pemasaran runcit automotif. Kemahiran ini merangkumi pemasaran jualan kereta baharu dan terpakai, pemasaran operasi tetap dan paparan digital pengedar.
+description_vi: >-
+  Khi người dùng muốn tạo, tối ưu hóa hoặc lập kế hoạch tiếp thị cho đại lý ô tô, bao gồm quảng bá hàng tồn kho, nội dung VDP, chiến dịch theo mùa, quảng cáo chinh phục, giữ chân dịch vụ, ý tưởng tuân thủ hợp tác OEM, SEO địa phương, khai thác cơ sở dữ liệu hoặc kịch bản BDC. Cũng có thể dùng khi người dùng đề cập đến "tiếp thị đại lý", "VDP", "danh sách xe", "hợp tác", "chiến dịch chinh phục", "email dịch vụ", "khai thác vốn chủ sở hữu", "kết thúc năm mẫu xe", "quảng cáo cấp 3" hoặc bất kỳ nhiệm vụ tiếp thị bán lẻ ô tô nào. Kỹ năng này bao gồm tiếp thị bán xe mới và xe đã qua sử dụng, tiếp thị vận hành cố định và trưng bày kỹ thuật số của đại lý.
 version: 1.0.0
 tags:
   - automotive

@@ -2,6 +2,14 @@
 name: git-commit
 description: |
   通过传统的提交消息分析、智能暂存和消息生成来执行 git commit。当用户要求提交更改、创建 git 提交或提及“/commit”时使用。支持：(1) 自动检测更改的类型和范围，(2) 根据差异生成常规提交消息，(3) 具有可选类型/范围/描述覆盖的交互式提交，(4) 用于逻辑分组的智能文件分段
+description_en: >-
+  Perform git commits via conventional commit message analysis, smart staging and message generation. Use when the user asks to commit changes, create a git commit, or mentions "/commit". Supports: (1) automatic detection of change type and scope, (2) generating conventional commit messages from the diff, (3) interactive commits with optional type/scope/description overrides, (4) smart file segmentation for logical grouping.
+description_ar: >-
+  تنفيذ git commit عبر تحليل رسائل الالتزام التقليدية والتحضير الذكي وتوليد الرسائل. استخدمها عندما يطلب المستخدم إيداع التغييرات أو إنشاء التزام git أو يذكر "/commit". تدعم: (1) الكشف التلقائي عن نوع ونطاق التغييرات، (2) توليد رسائل التزام تقليدية بناءً على الفروقات، (3) الالتزام التفاعلي مع تجاوز اختياري للنوع/النطاق/الوصف، (4) التقسيم الذكي للملفات للتجميع المنطقي
+description_ms: >-
+  Laksanakan git commit melalui analisis mesej commit tradisional, pentas pintar dan penjanaan mesej. Digunakan apabila pengguna meminta untuk commit perubahan, mencipta git commit atau menyebut "/commit". Menyokong: (1) pengesanan automatik jenis dan skop perubahan, (2) penjanaan mesej commit konvensional berdasarkan diff, (3) commit interaktif dengan pilihan ganti jenis/skop/keterangan, (4) pemecahan fail pintar untuk pengelompokan logik
+description_vi: >-
+  Thực hiện git commit thông qua phân tích commit message truyền thống, staging thông minh và tạo message. Dùng khi người dùng yêu cầu commit thay đổi, tạo git commit hoặc nhắc đến "/commit". Hỗ trợ: (1) tự động phát hiện loại và phạm vi thay đổi, (2) tạo commit message thông thường dựa trên diff, (3) commit tương tác với tùy chọn ghi đè type/scope/description, (4) phân đoạn tệp thông minh để nhóm logic
 license: MIT
 allowed-tools: Bash
 ---

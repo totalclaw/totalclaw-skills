@@ -2,6 +2,10 @@
 name: feishu-file-sender
 description: |
   飞书文件发送器 — 补齐飞书渠道缺失的文件投递能力，通过飞书 OpenAPI 上传并发送 agent 生成的本地文件。 | Feishu File Sender — Upload & send files via Feishu OpenAPI, filling the channel's missing file delivery.
+description_en: "Feishu File Sender — fills the Feishu channel's missing file delivery capability by uploading and sending agent-generated local files via the Feishu OpenAPI. | Feishu File Sender — Upload & send files via Feishu OpenAPI, filling the channel's missing file delivery."
+description_ar: "مرسل ملفات Feishu — يكمل قدرة تسليم الملفات المفقودة في قناة Feishu، عبر رفع وإرسال الملفات المحلية التي يولّدها الوكيل باستخدام Feishu OpenAPI. | Feishu File Sender — Upload & send files via Feishu OpenAPI, filling the channel's missing file delivery."
+description_ms: "Penghantar fail Feishu — melengkapkan keupayaan penghantaran fail yang tiada pada saluran Feishu, memuat naik dan menghantar fail tempatan yang dijana oleh ejen melalui Feishu OpenAPI. | Feishu File Sender — Upload & send files via Feishu OpenAPI, filling the channel's missing file delivery."
+description_vi: "Trình gửi tệp Feishu — Bổ sung khả năng gửi tệp còn thiếu của kênh Feishu, tải lên và gửi tệp cục bộ do agent tạo qua Feishu OpenAPI. | Feishu File Sender — Upload & send files via Feishu OpenAPI, filling the channel's missing file delivery."
 license: MIT
 compatibility: openclaw
 metadata:

@@ -2,6 +2,14 @@
 name: ulanzi-tc001
 description: |
   通过本地 HTTP 控制 Ulanzi TC001（像素时钟）。用于列出 tc1/tc001 命令、读取状态、启用/禁用小工具（时间/日期/youtube/矩阵/等），或更改亮度、夜间模式、时区、开关速度或滚动速度等设置。在以“tc1”或“tc001”开头的命令上触发。
+description_en: >-
+  Control the Ulanzi TC001 (pixel clock) through a local HTTP. Use to list tc1/tc001 commands, read status, enable/disable widgets (time/date/youtube/matrix/etc.), or change settings like brightness, night mode, timezone, switch speed, or scroll speed. Triggers on commands starting with "tc1" or "tc001".
+description_ar: >-
+  تحكم في Ulanzi TC001 (ساعة البكسل) عبر HTTP المحلي. استخدمه لسرد أوامر tc1/tc001 أو قراءة الحالة أو تمكين/تعطيل الأدوات الصغيرة (الوقت/التاريخ/youtube/المصفوفة/إلخ) أو تغيير إعدادات مثل السطوع والوضع الليلي والمنطقة الزمنية وسرعة التبديل أو سرعة التمرير. يُشغَّل على الأوامر التي تبدأ بـ "tc1" أو "tc001".
+description_ms: >-
+  Kawal Ulanzi TC001 (jam piksel) melalui HTTP setempat. Gunakan untuk menyenaraikan arahan tc1/tc001, membaca status, dayakan/lumpuhkan widget (masa/tarikh/youtube/matriks/dll), atau menukar Tetapan seperti kecerahan, mod malam, zon waktu, kelajuan suis atau kelajuan tatal. Dicetuskan pada arahan yang bermula dengan "tc1" atau "tc001".
+description_vi: >-
+  Điều khiển Ulanzi TC001 (đồng hồ pixel) thông qua HTTP cục bộ. Dùng để liệt kê lệnh tc1/tc001, đọc trạng thái, bật/tắt tiện ích (thời gian/ngày/youtube/ma trận/v.v.), hoặc thay đổi các Cài đặt như độ sáng, chế độ ban đêm, múi giờ, tốc độ chuyển đổi hoặc tốc độ cuộn. Kích hoạt trên các lệnh bắt đầu bằng "tc1" hoặc "tc001".
 
 ---
 

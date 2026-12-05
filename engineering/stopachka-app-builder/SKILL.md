@@ -2,6 +2,10 @@
 name: app-builder
 description: |
   使用 npx instant-cli、create-instant-app (Next.js + Codex)、GitHub (gh) 和 Vercel (vercel) 构建、编辑和部署 Instant 支持的应用程序。当要求创建新应用程序、修改现有应用程序、修复错误、添加功能或部署/更新应用程序时使用。项目位于 ~/apps 下；始终在相关的应用程序文件夹内工作。
+description_en: "Build, edit, and deploy Instant-powered apps using npx instant-cli, create-instant-app (Next.js + Codex), GitHub (gh), and Vercel (vercel). Use when asked to create a new app, modify an existing app, fix bugs, add features, or deploy/update an app. Projects live under ~/apps; always work inside the relevant app folder."
+description_ar: "ابنِ وحرّر وانشر تطبيقات مدعومة بـ Instant باستخدام npx instant-cli وcreate-instant-app (Next.js + Codex) و GitHub (gh) وVercel (vercel). استخدمه عند الطلب لإنشاء تطبيق جديد، أو تعديل تطبيق موجود، أو إصلاح خطأ، أو إضافة ميزة، أو نشر/تحديث تطبيق. توجد المشاريع تحت ~/apps؛ اعمل دائمًا داخل مجلد التطبيق المعني."
+description_ms: "Gunakan npx instant-cli, create-instant-app (Next.js + Codex), GitHub (gh) dan Vercel (vercel) untuk membina, mengedit dan menggunakan aplikasi yang disokong Instant. Gunakan apabila diminta mencipta aplikasi baharu, mengubah suai aplikasi sedia ada, membaiki pepijat, menambah ciri atau menggunakan/mengemas kini aplikasi. Projek terletak di bawah ~/apps; sentiasa bekerja dalam folder aplikasi yang berkaitan."
+description_vi: "Xây dựng, chỉnh sửa và triển khai các ứng dụng được Instant hỗ trợ bằng npx instant-cli, create-instant-app (Next.js + Codex), GitHub (gh) và Vercel (vercel). Sử dụng khi được yêu cầu tạo ứng dụng mới, sửa đổi ứng dụng hiện có, sửa lỗi, thêm tính năng hoặc triển khai/cập nhật ứng dụng. Dự án nằm trong ~/apps; luôn làm việc trong thư mục ứng dụng liên quan."
 
 ---
 

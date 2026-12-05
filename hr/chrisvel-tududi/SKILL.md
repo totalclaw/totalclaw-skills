@@ -1,6 +1,10 @@
 ---
 name: tududi
 description: 在 tududi（自托管任务管理器）中管理任务、项目和笔记。用于待办事项列表、任务管理、项目组织。
+description_en: "Manage tasks, projects and notes in tududi, a self-hosted task manager. Used for to-do lists, task management, project organization."
+description_ar: "قم بإدارة المهام والمشاريع والملاحظات في tududi، وهو مدير مهام مستضاف ذاتيًا. تستخدم لقوائم المهام، وإدارة المهام، وتنظيم المشروع."
+description_ms: "Urus tugas, projek dan nota dalam tududi (pengurus tugas yang dihoskan sendiri). Untuk senarai tugasan, pengurusan tugas, organisasi projek."
+description_vi: "Quản lý nhiệm vụ, dự án và ghi chú trong tududi (trình quản lý nhiệm vụ tự lưu trữ). Dùng cho danh sách việc cần làm, quản lý nhiệm vụ, tổ chức dự án."
 
 ---
 

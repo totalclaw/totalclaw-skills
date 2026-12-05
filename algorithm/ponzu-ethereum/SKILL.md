@@ -1,6 +1,10 @@
 ---
 name: ponzu-launchpad
 description: 部署 Ponzu 代币启动板并与之交互 - 以太坊上的预售、DEX 交换和 LP 挖矿
+description_en: "Deploy and interact with the Ponzu Token Launchpad - Presale, DEX swapping and LP mining on Ethereum"
+description_ar: "النشر والتفاعل مع Ponzu Token Launchpad - البيع المسبق ومبادلة DEX وتعدين LP على Ethereum"
+description_ms: "Deploy dan berinteraksi dengan pelancar token Ponzu - prajualan, pertukaran DEX dan perlombongan LP di Ethereum"
+description_vi: "Triển khai bảng khởi chạy token Ponzu và tương tác với nó - bán trước, hoán đổi DEX và khai thác LP trên Ethereum"
 version: 1.0.1
 metadata:
   openclaw:

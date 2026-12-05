@@ -2,6 +2,10 @@
 name: ai-meeting-notes
 version: 1.0.3
 description: 凌乱的笔记 → 清晰的行动项目。即刻。粘贴任何会议记录、记录或文本。获取摘要、所有者的行动项目和截止日期。自动保存、可搜索、集成待办事项跟踪。没有机器人。没有订阅。无需设置。
+description_en: "Messy notes → clear action items. immediately. Paste any minutes, notes or text. Get a summary, action items for owners, and deadlines. Auto-saved, searchable, integrated to-do tracking. There are no robots. No subscription. No need for Settings."
+description_ar: "ملاحظات فوضوية → عناصر عمل واضحة. في الحال. الصق أي دقائق أو ملاحظات أو نص. احصل على ملخص وعناصر عمل للمالكين والمواعيد النهائية. تتبع المهام المحفوظ تلقائيًا والقابل للبحث والمتكامل. لا توجد الروبوتات. لا يوجد اشتراك. لا حاجة إلى الإعدادات."
+description_ms: "Nota bersepah → item tindakan yang jelas. Segera. Tampal sebarang minit mesyuarat, nota atau teks. Dapatkan ringkasan, item tindakan pemilik dan tarikh akhir. Disimpan automatik, boleh dicari, bersepadu dengan penjejakan tugasan. Tiada bot. Tiada langganan. Tiada Tetapan diperlukan."
+description_vi: "Ghi chú lộn xộn → Mục hành động rõ ràng. Ngay lập tức. Dán bất kỳ biên bản cuộc họp, ghi chú hoặc văn bản nào. Nhận tóm tắt, mục hành động của người phụ trách và thời hạn. Tự động lưu, có thể tìm kiếm, tích hợp theo dõi việc cần làm. Không bot. Không đăng ký. Không cần Cài đặt."
 author: Jeff J Hunter
 homepage: https://jeffjhunter.com
 tags: [meeting-notes, action-items, meeting-assistant, productivity, notes-to-tasks, meeting-summary, transcript, notetaker, follow-up, task-extraction, todo, task-tracker]

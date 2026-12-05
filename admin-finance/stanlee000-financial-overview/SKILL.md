@@ -1,6 +1,13 @@
 ---
 name: financial-overview
 description: 获取企业完整的财务概况，包括余额、最近的交易、未清发票和即将到期的纳税义务。当用户询问其财务状况、仪表板、摘要或“我的业务进展如何？”时使用
+description_en: >-
+  Get a complete financial overview of your business, including balances, recent transactions, outstanding invoices and upcoming tax obligations. Used when users ask about their financials, dashboards, summaries, or "How is my business doing?"
+description_ar: >-
+  احصل على نظرة مالية كاملة لأعمالك، بما في ذلك الأرصدة والمعاملات الأخيرة والفواتير المستحقة والالتزامات الضريبية القادمة. يُستخدم عندما يسأل المستخدمون عن بياناتهم المالية، أو لوحات المعلومات، أو الملخصات، أو "كيف تسير أعمالي؟"
+description_ms: >-
+  Dapatkan gambaran kewangan lengkap perniagaan, termasuk baki, transaksi terkini, invois belum jelas dan obligasi cukai yang hampir tamat tempoh. Gunakan apabila pengguna bertanya tentang keadaan kewangan mereka, papan pemuka, ringkasan atau "bagaimana perniagaan saya?"
+description_vi: "Lấy tổng quan tài chính đầy đủ của doanh nghiệp, bao gồm số dư, giao dịch gần đây, hóa đơn chưa thanh toán và nghĩa vụ thuế sắp đến hạn. Dùng khi người dùng hỏi về tình hình tài chính, bảng điều khiển, tóm tắt hoặc “doanh nghiệp của tôi đang thế nào?”"
 version: 1.0.0
 metadata:
   openclaw:

@@ -3,6 +3,13 @@ name: soulforge
 version: "1.0.0"
 description: |
   根据您的实际身份自动进化您的 SOUL.md，而不是您在编写它时认为自己是谁。观察您在会话中的对话、决定、语气和重复模式。表面见解。建议修改。您的经纪人的灵魂与您一起成长。触发条件：“更新我的灵魂”、“我变成了什么”、“锻造我的灵魂”、“反思我”、“你注意到什么模式”、“进化我的灵魂”，或每 10 次后自动触发。
+description_en: >-
+  Automatically evolve your SOUL.md based on your actual identity, not who you thought you were when you wrote it. Observe your conversations, decisions, tone, and recurring patterns across sessions. Surface insights. Suggest edits. Your agent's soul grows with you. Triggers: "update my soul", "what have I become", "forge my soul", "reflect on me", "what patterns do you notice", "evolve my soul", or auto-trigger every 10 sessions.
+description_ar: "تطوير SOUL.md تلقائيًا بناءً على هويتك الفعلية، لا بناءً على من تظن أنك عليه عند كتابته. راقب محادثاتك وقراراتك ونبرتك وأنماطك المتكررة في الجلسات. اكشف الرؤى. اقترح التعديلات. روح وكيلك تنمو معك. شروط التفعيل: «حدّث روحي»، «ماذا أصبحت»، «اصنع روحي»، «فكّر بي»، «ما الأنماط التي لاحظتها»، «طوّر روحي»، أو التفعيل التلقائي كل 10 مرات."
+description_ms: >-
+  Kembangkan SOUL.md anda secara automatik berdasarkan identiti sebenar anda, bukan siapa yang anda fikirkan diri anda semasa menulisnya. Perhatikan Sembang, keputusan, nada dan corak berulang anda dalam Sesi. Permukaan pandangan. Cadangkan perubahan. Jiwa ejen anda berkembang bersama anda. Pencetus: "kemas kini jiwa saya", "apa yang saya telah jadi", "tempa jiwa saya", "renungkan saya", "corak apa yang anda perhatikan", "kembangkan jiwa saya", atau dicetuskan secara automatik selepas setiap 10 kali.
+description_vi: >-
+  Tự động tiến hóa SOUL.md của bạn dựa trên con người thực tế của bạn, chứ không phải con người bạn nghĩ mình là khi viết nó. Quan sát Trò chuyện, quyết định, giọng điệu và các mẫu lặp lại của bạn trong Phiên. Đưa ra nhận định. Đề xuất chỉnh sửa. Linh hồn của người đại diện phát triển cùng bạn. Điều kiện kích hoạt: "cập nhật linh hồn của tôi", "tôi đã trở thành gì", "rèn luyện linh hồn của tôi", "phản ánh về tôi", "bạn nhận thấy mẫu nào", "tiến hóa linh hồn của tôi", hoặc tự động kích hoạt sau mỗi 10 lần.
 homepage: https://github.com/Taha2053/soulforge
 metadata:
   clawdbot:

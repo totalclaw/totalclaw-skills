@@ -4,6 +4,10 @@ description: |
   Personal X (Twitter) 分析——时间线参与度、提及、关注者跟踪、
   通过 X API v2 阅读任何推文/话题、书签和组合简报。
   通过持久的本地商店和每日预算保护来优化成本。
+description_en: "Personal X (Twitter) analytics—timeline engagement, mentions, follower tracking, read any tweet/thread, bookmarks, and combined briefings via X API v2. Optimize costs with a persistent local store and daily budget guards."
+description_ar: "تحليل Personal X (Twitter) — تفاعل الجدول الزمني والإشارات وتتبع المتابعين، وقراءة أي تغريدة/موضوع عبر X API v2، والعلامات المرجعية والموجزات المجمّعة. حسّن التكلفة عبر مخزن محلي دائم وحمايات ميزانية يومية."
+description_ms: "Analisis X (Twitter) Peribadi — penglibatan garis masa, sebutan, pemantauan pengikut, baca mana-mana tweet/topik melalui X API v2, penanda buku dan ringkasan gabungan. Optimumkan kos melalui storan setempat berterusan dan perlindungan bajet harian."
+description_vi: "Personal X (Twitter) Analytics — theo dõi mức độ tương tác timeline, lượt đề cập, người theo dõi, đọc bất kỳ tweet/chủ đề nào qua X API v2, dấu trang và bản tóm tắt tổng hợp. Tối ưu chi phí với kho lưu trữ cục bộ bền vững và bảo vệ ngân sách hàng ngày."
 metadata: {"openclaw":{"emoji":"𝕏","requires":{"bins":["uv"]}}}
 ---
 

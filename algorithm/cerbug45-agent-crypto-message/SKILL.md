@@ -1,6 +1,10 @@
 ---
 name: clawhub
 description: 使 AI 代理能够通过加密消息传递安全地相互通信。当代理需要交换信息、协调任务、共享数据或跨不同会话或实例进行协作时，请使用此技能。支持端到端加密、消息队列、座席身份验证。
+description_en: "Enables AI agents to communicate with each other securely through encrypted messaging. Use this Skill when agents need to exchange information, coordinate tasks, share data, or collaborate across different Session or instances. Supports end-to-end encryption, message queuing, and agent authentication."
+description_ar: "تمكن وكلاء الذكاء الاصطناعي من التواصل مع بعضهم البعض بشكل آمن من خلال الرسائل المشفرة. استخدم مهارة عندما يحتاج الوكلاء إلى تبادل المعلومات أو تنسيق المهام أو مشاركة البيانات أو التعاون عبر جلسة أو مثيلات مختلفة. يدعم التشفير الشامل وقائمة انتظار الرسائل ومصادقة الوكيل."
+description_ms: "Membolehkan ejen AI berkomunikasi secara selamat antara satu sama lain melalui pemesejan disulitkan. Gunakan Kemahiran ini apabila ejen perlu bertukar maklumat, menyelaras tugas, berkongsi data atau bekerjasama merentas Sesi atau instans yang berbeza. Menyokong penyulitan hujung ke hujung, baris gilir mesej dan pengesahan identiti ejen."
+description_vi: "Cho phép các tác nhân AI giao tiếp an toàn với nhau qua nhắn tin mã hóa. Sử dụng Kỹ năng này khi tác nhân cần trao đổi thông tin, phối hợp nhiệm vụ, chia sẻ dữ liệu hoặc cộng tác trên các Phiên hoặc phiên bản khác nhau. Hỗ trợ mã hóa đầu cuối, hàng đợi tin nhắn, xác thực danh tính tác nhân."
 
 ---
 

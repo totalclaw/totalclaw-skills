@@ -1,6 +1,10 @@
 ---
 name: cli-worker
 description: 将编码任务委托给隔离的 git 工作树中的 Kimi CLI 代理。当用户想要将工作委托给 Kimi、运行无头任务或并行运行独立的编码任务时使用。需要安装 Kimi CLI 并进行身份验证 (kimi /login)。
+description_en: "Delegate coding tasks to the Kimi CLI agent in an isolated git work tree. Used when users want to delegate work to Kimi, run headless tasks, or run independent coding tasks in parallel. Requires Kimi CLI to be installed and authenticated (kimi /login)."
+description_ar: "تفويض مهام البرمجة إلى وكيل Kimi CLI في شجرة عمل git معزولة. يُستخدم عندما يريد المستخدمون تفويض العمل إلى Kimi، أو تشغيل مهام بدون رأس، أو تشغيل مهام ترميز مستقلة بالتوازي. يتطلب تثبيت Kimi CLI والمصادقة عليه (kimi /login)."
+description_ms: "Delegasikan tugas pengekodan kepada ejen Kimi CLI dalam worktree git terasing. Gunakan apabila pengguna ingin mendelegasikan kerja kepada Kimi, menjalankan tugas tanpa kepala atau menjalankan tugas pengekodan bebas secara selari. Memerlukan pemasangan Kimi CLI dan pengesahan (kimi /login)."
+description_vi: "Giao nhiệm vụ lập trình cho tác nhân Kimi CLI trong git worktree biệt lập. Dùng khi người dùng muốn giao việc cho Kimi, chạy nhiệm vụ không giao diện, hoặc chạy song song các nhiệm vụ lập trình độc lập. Cần cài đặt Kimi CLI và xác thực (kimi /login)."
 
 ---
 

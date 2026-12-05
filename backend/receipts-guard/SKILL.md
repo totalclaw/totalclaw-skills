@@ -1,6 +1,10 @@
 ---
 name: receipts-guard
 description: 用于自主代理商务的 ERC-8004 身份、x402 支付和仲裁协议。机器经济的三个轨道。
+description_en: "ERC-8004 identity, x402 payments and arbitration protocols for autonomous agent commerce. Three tracks of machine economy."
+description_ar: "هوية ERC-8004 ومدفوعات x402 وبروتوكولات التحكيم لتجارة الوكلاء المستقلين. ثلاثة مسارات لاقتصاد الآلة."
+description_ms: "Identiti ERC-8004, pembayaran x402 dan protokol timbang tara untuk perdagangan agen autonomi. Tiga landasan ekonomi mesin."
+description_vi: "Giao thức nhận dạng ERC-8004, thanh toán x402 và trọng tài cho thương mại đại lý tự chủ. Ba làn đường của nền kinh tế máy móc."
 metadata: {"openclaw":{"emoji":"⚖️","requires":{"anyBins":["node"]},"version":"0.7.1"}}
 ---
 

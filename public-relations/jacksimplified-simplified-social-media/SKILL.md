@@ -2,6 +2,10 @@
 name: simplified-social
 description: |
   通过 AI 管理您的整个社交媒体 - 在 Facebook、Instagram、TikTok、YouTube、LinkedIn、Pinterest、Threads、Bluesky 和 ​​​​Google Business 上发布、安排和分析
+description_en: "Manage your entire social media with AI - post, schedule and analyze on Facebook, Instagram, TikTok, YouTube, LinkedIn, Pinterest, Threads, Bluesky and Google Business"
+description_ar: "أدر وسائلك الاجتماعية بالكامل عبر الذكاء الاصطناعي — انشر وجدول وحلل على Facebook وInstagram وTikTok وYouTube وLinkedIn وPinterest وThreads وBluesky وGoogle Business"
+description_ms: "Urus seluruh media sosial anda melalui AI - terbitkan, jadualkan dan analisis di Facebook, Instagram, TikTok, YouTube, LinkedIn, Pinterest, Threads, Bluesky dan ​​​​Google Business"
+description_vi: "Quản lý toàn bộ mạng xã hội của bạn bằng AI - đăng, lên lịch và phân tích trên Facebook, Instagram, TikTok, YouTube, LinkedIn, Pinterest, Threads, Bluesky và ​​​​Google Business"
 version: 1.2.2
 homepage: https://simplified.com
 triggers:

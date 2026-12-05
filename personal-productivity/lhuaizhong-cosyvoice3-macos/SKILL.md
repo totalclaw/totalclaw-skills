@@ -7,6 +7,10 @@ description: |
   使用场景： (1) 用户请求本地高品质中/英文语音 TTS。 
   (2) 需要从参考音频克隆语音。 (3) 需要离线/推理TTS。
   (4) 用户想要听起来自然且具有情感/方言控制的语音。
+description_en: "Local text-to-speech using Alibaba's CosyVoice3 on macOS Apple Silicon. Supports Chinese, English, Japanese, Korean, and 18+ Chinese dialects. Provides zero-shot voice cloning, cross-lingual synthesis, and fine-grained control. Use cases: (1) user requests local high-quality Chinese/English TTS. (2) Needs to clone a voice from reference audio. (3) Needs offline/inference TTS. (4) User wants natural-sounding speech with emotion/dialect control."
+description_ar: "تحويل نص إلى كلام محلي باستخدام CosyVoice3 من علي بابا على macOS Apple Silicon. يدعم الصينية والإنجليزية واليابانية والكورية وأكثر من 18 لهجة صينية. يوفر استنساخ الصوت بدون عينات، والتركيب عبر اللغات، والتحكم الدقيق. حالات الاستخدام: (1) يطلب المستخدم TTS محليًا عالي الجودة بالصينية/الإنجليزية. (2) الحاجة إلى استنساخ صوت من صوت مرجعي. (3) الحاجة إلى TTS دون اتصال/استدلالي. (4) يريد المستخدم صوتًا طبيعيًا مع تحكم عاطفي/لهجي."
+description_ms: "Teks-ke-pertuturan tempatan menggunakan CosyVoice3 Alibaba pada macOS Apple Silicon. Menyokong Cina, Inggeris, Jepun, Korea dan 18+ dialek Cina. Menyediakan pengklonan suara sifar-sampel, sintesis silang bahasa dan kawalan terperinci. Senario penggunaan: (1) Pengguna meminta TTS suara Cina/Inggeris berkualiti tinggi tempatan. (2) Perlu mengklon suara daripada audio rujukan. (3) Perlu TTS luar talian/inferens. (4) Pengguna mahukan suara yang kedengaran semula jadi dengan kawalan emosi/dialek."
+description_vi: "Chuyển văn bản thành giọng nói cục bộ bằng CosyVoice3 của Alibaba trên macOS Apple Silicon. Hỗ trợ tiếng Trung, tiếng Anh, tiếng Nhật, tiếng Hàn và hơn 18 phương ngữ tiếng Trung. Cung cấp nhân bản giọng nói zero-shot, tổng hợp đa ngôn ngữ và điều khiển chi tiết. Trường hợp sử dụng: (1) Người dùng yêu cầu TTS cục bộ chất lượng cao tiếng Trung/Anh. (2) Cần nhân bản giọng nói từ âm thanh tham chiếu. (3) Cần TTS ngoại tuyến/suy luận. (4) Người dùng muốn giọng nói tự nhiên với điều khiển cảm xúc/phương ngữ."
 
 ---
 

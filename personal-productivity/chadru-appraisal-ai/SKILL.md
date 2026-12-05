@@ -4,6 +4,10 @@ description: |
   从您的项目工作文件中起草房地产评估报告。
   生成带有跟踪更改和 Excel 调整的 Word 叙述
   来自您自己的主模板的网格。您审查并接受每一项更改。
+description_en: "Draft real estate appraisal reports from your project working files. Generates Word narratives with tracked changes and Excel adjustment grids from your own master templates. You review and accept each change."
+description_ar: "صياغة تقرير تقييم عقاري من ملفات عمل مشروعك. إنشاء سرد Word مع تتبع التغييرات وشبكة تعديلات Excel من قالبك الرئيسي الخاص. أنت تراجع وتقبل كل تغيير."
+description_ms: "Draf laporan penilaian hartanah daripada fail kerja projek anda. Jana naratif Word dengan perubahan yang dijejaki dan grid pelarasan Excel daripada templat induk anda sendiri. Anda menyemak dan menerima setiap perubahan."
+description_vi: "Soạn báo cáo thẩm định bất động sản từ tệp công việc dự án của bạn. Tạo bản tường thuật Word với theo dõi thay đổi và lưới điều chỉnh Excel từ mẫu chính của riêng bạn. Bạn xem xét và chấp nhận từng thay đổi."
 homepage: https://github.com/cruby9/appraisal_ai
 metadata: {"clawdbot":{"emoji":"🏠","requires":{"bins":["python3"]}}}
 ---

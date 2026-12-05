@@ -1,6 +1,14 @@
 ---
 name: awwwards-design
 description: 通过先进的动画、创意交互和独特的视觉体验创建屡获殊荣、令人难忘的网站。在构建需要出色的网站（投资组合网站、代理展示、产品发布或任何“令人惊叹的因素”很重要的项目）时，请使用此技能。
+description_en: >-
+  Create award-winning, memorable websites with advanced animations, creative interactions, and unique visual experiences. Use this Skill when building a project that requires a great website (portfolio website, agency showcase, product launch, or any project where the "wow factor" is important).
+description_ar: >-
+  أنشئ مواقع ويب حائزة على جوائز ولا تُنسى باستخدام رسوم متحركة متقدمة وتفاعلات إبداعية وتجارب مرئية فريدة. استخدم هذا مهارة عند إنشاء مشروع يتطلب موقع ويب رائعًا (موقع الويب الخاص بالمحفظة، أو عرض الوكالة، أو إطلاق المنتج، أو أي مشروع حيث يكون "العامل المذهل" مهمًا).
+description_ms: >-
+  Cipta laman web memenangi anugerah dan tidak dapat dilupakan melalui animasi termaju, interaksi kreatif dan pengalaman visual yang unik. Gunakan Kemahiran ini semasa membina laman web yang memerlukan kecemerlangan (laman portfolio, pameran agensi, pelancaran produk atau mana-mana projek yang "faktor memukau" penting).
+description_vi: >-
+  Tạo các trang web từng đoạt giải thưởng, đáng nhớ với hoạt ảnh tiên tiến, tương tác sáng tạo và trải nghiệm thị giác độc đáo. Dùng Kỹ năng này khi xây dựng các trang web cần nổi bật (trang portfolio, giới thiệu agency, ra mắt sản phẩm hoặc bất kỳ dự án nào mà "yếu tố gây ấn tượng" là quan trọng).
 license: MIT
 ---
 

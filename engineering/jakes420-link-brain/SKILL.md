@@ -2,6 +2,10 @@
 name: link-brain
 version: 4.3.0
 description: 链接的本地知识库。保存带有摘要和标签的 URL，稍后使用自然语言进行搜索，构建集合，并通过间隔重复查看积压工作。包括一个独立的 HTML 图形视图。
+description_en: "Linked local knowledge base. Save URL with summaries and tags to search later using natural language, build collections, and review the backlog with spaced iterations. Includes a standalone HTML graphics view."
+description_ar: "قاعدة المعرفة المحلية المرتبطة. احفظ URL بالملخصات والعلامات للبحث لاحقًا باستخدام اللغة الطبيعية، وقم ببناء المجموعات، ومراجعة الأعمال المتراكمة بتكرارات متباعدة. يتضمن طريقة عرض رسومات HTML مستقلة."
+description_ms: "Pangkalan pengetahuan tempatan yang dipautkan. Simpan URL dengan ringkasan dan tag, cari kemudian menggunakan bahasa semula jadi, bina koleksi, dan semak tunggakan melalui pengulangan berselang. Termasuk paparan grafik HTML berasingan."
+description_vi: "Cơ sở tri thức cục bộ được liên kết. Lưu URL có tóm tắt và nhãn, sau đó tìm kiếm bằng ngôn ngữ tự nhiên, xây dựng bộ sưu tập và xem tồn đọng qua lặp lại ngắt quãng. Bao gồm một chế độ xem đồ họa HTML độc lập."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: merge-pdf
 description: 将多个用户提供的 PDF 文件上传到跨服务解决方案，轮询直至完成，然后返回合并后的 PDF 的下载 URL，从而合并多个用户提供的 PDF 文件。
+description_en: "Merge multiple user-supplied PDF files by uploading them to the cross-service resolver Solution, polling until completion, and then returning a download of the merged PDF URL."
+description_ar: "قم بدمج ملفات PDF المتعددة التي يوفرها المستخدم عن طريق تحميلها إلى حل متعدد الخدمات، والاستقصاء حتى الاكتمال، ثم إرجاع عنوان URL لتنزيل ملف PDF المدمج."
+description_ms: "Gabungkan berbilang fail PDF yang disediakan pengguna dengan memuat naiknya ke Penyelesaian penyelesaian merentas perkhidmatan, meninjau sehingga selesai, kemudian memulangkan URL muat turun PDF bercantum."
+description_vi: "Tải nhiều tệp PDF do người dùng cung cấp lên dịch vụ giải quyết đa dịch vụ Giải pháp, thăm dò cho đến khi hoàn tất, rồi trả về URL tải xuống của PDF đã hợp nhất, qua đó hợp nhất nhiều tệp PDF do người dùng cung cấp."
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

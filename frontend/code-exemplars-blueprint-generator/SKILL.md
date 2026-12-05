@@ -2,6 +2,10 @@
 name: code-exemplars-blueprint-generator
 description: |
   与技术无关的提示生成器，可创建可定制的 AI 提示，用于扫描代码库和识别高质量的代码示例。支持多种编程语言（.NET、Java、JavaScript、TypeScript、React、Angular、Python），具有可配置的分析深度、分类方法和文档格式，以建立编码标准并保持开发团队之间的一致性。
+description_en: "Technology-agnostic prompt generator that creates customizable AI prompts for scanning codebases and identifying high-quality code examples. Supports multiple programming languages (.NET, Java, JavaScript, TypeScript, React, Angular, Python), with configurable analysis depth, categorization methods, and documentation formats to establish coding standards and maintain consistency across development teams."
+description_ar: "مولّد مطالبات لا علاقة له بالتقنية، ينشئ مطالبات AI قابلة للتخصيص لمسح قواعد الشيفرة وتحديد أمثلة الشيفرة عالية الجودة. يدعم لغات برمجة متعددة (.NET وJava وJavaScript وTypeScript وReact وAngular و Python)، مع عمق تحليل وطرق تصنيف وتنسيقات توثيق قابلة للتهيئة، لإنشاء معايير برمجية والحفاظ على الاتساق بين فرق التطوير."
+description_ms: "Penjana gesaan bebas teknologi yang mencipta gesaan AI boleh suai untuk mengimbas pangkalan kod dan mengenal pasti contoh kod berkualiti tinggi. Menyokong pelbagai bahasa pengaturcaraan (.NET, Java, JavaScript, TypeScript, React, Angular, Python), dengan kedalaman analisis, kaedah pengelasan dan format dokumentasi yang boleh dikonfigurasikan untuk menetapkan piawaian pengekodan dan mengekalkan konsistensi dalam pasukan pembangunan."
+description_vi: "Trình tạo gợi ý độc lập với công nghệ, tạo các gợi ý AI có thể tùy chỉnh để quét cơ sở mã và xác định các mẫu mã chất lượng cao. Hỗ trợ nhiều ngôn ngữ lập trình (.NET, Java, JavaScript, TypeScript, React, Angular, Python), với độ sâu phân tích, phương pháp phân loại và định dạng tài liệu có thể cấu hình để thiết lập tiêu chuẩn mã hóa và duy trì tính nhất quán giữa các nhóm phát triển."
 
 ---
 

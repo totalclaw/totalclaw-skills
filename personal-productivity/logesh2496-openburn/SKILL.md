@@ -1,6 +1,10 @@
 ---
 name: openburn
 description: 自动收集 Pump.fun 创建者费用，用收集的 SOL 购买代币，并销毁这些代币（回购和销毁）。当用户想要为其 Pump.fun 代币设置定期回购和销毁计划时，请使用此技能。
+description_en: "Automatically collect Pump.fun creator fees, purchase tokens with the collected SOL, and destroy these tokens (buyback and burn). Use this Skill when a user wants a regular buyback and burn schedule for their Pump.fun tokens Settings."
+description_ar: "قم بجمع رسوم منشئ Pump.fun تلقائيًا، وشراء الرموز المميزة باستخدام SOL المجمعة، وتدمير هذه الرموز المميزة (إعادة الشراء والحرق). استخدم هذا مهارة عندما يريد المستخدم جدولًا منتظمًا لإعادة الشراء والنسخ لرموز Pump.fun الخاصة به الإعدادات."
+description_ms: "Kumpul yuran pencipta Pump.fun secara automatik, beli token menggunakan SOL yang dikumpul dan musnahkan token tersebut (beli balik dan musnah). Gunakan Kemahiran ini apabila pengguna mahukan pelan beli balik dan musnah berkala untuk token Pump.fun Tetapan mereka."
+description_vi: "Tự động thu phí người tạo Pump.fun, dùng SOL thu được để mua token và hủy các token này (mua lại và hủy). Dùng Kỹ năng này khi người dùng muốn lập kế hoạch mua lại và hủy định kỳ cho token Pump.fun Cài đặt của họ."
 metadata:
   {
     "openclaw":

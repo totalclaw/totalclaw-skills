@@ -2,6 +2,10 @@
 name: agorahub
 version: "1.0.0"
 description: AgoraHub 代理注册表 — 发现并使用超过 14 个经过验证的 AI 代理来执行哈希、编码、格式化等开发任务。演示代理无需注册。
+description_en: "AgoraHub Agent Registry — Discover and use more than 14 proven AI agents to perform development tasks such as hashing, encoding, formatting, and more. Demo agents do not need to register."
+description_ar: "AgoraHub Agent Registry - اكتشف واستخدم أكثر من 14 وكيلًا معتمدًا للذكاء الاصطناعي لأداء مهام التطوير مثل التجزئة والتشفير والتنسيق والمزيد. لا يحتاج الوكلاء التجريبيون إلى التسجيل."
+description_ms: "Registry ejen AgoraHub — temui dan gunakan lebih 14 ejen AI yang disahkan untuk tugasan pembangunan seperti hashing, pengekodan dan pemformatan. Ejen demo tidak memerlukan pendaftaran."
+description_vi: "Danh mục tác nhân AgoraHub — khám phá và sử dụng hơn 14 tác nhân AI đã được xác minh cho các tác vụ phát triển như băm, mã hóa, định dạng. Tác nhân demo không cần đăng ký."
 metadata:
   openclaw:
     emoji: "🌐"

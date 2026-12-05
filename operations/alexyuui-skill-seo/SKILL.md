@@ -2,6 +2,14 @@
 name: skill-seo
 description: |
   优化您的 ClawHub 技能以获得最大的可发现性。分析和重写矢量搜索排名的 SKILL.md 描述、建议关键字覆盖范围、检查竞争对手的定位并计划更新节奏。当您想要“提高技能 SEO”、“获得更多下载”、“优化技能描述”、“在搜索中不显示技能”、“提高技能可见性”、“clawhub 排名”、“技能营销”、“技能发现”、“为什么没有人找到我的技能”、“技能描述优化”、“发布策略”、“技能元数据”、“在 clawhub 上获得推荐”时使用。适用于任何技能文件夹 - 只需将其指向您的 SKILL.md 即可。
+description_en: >-
+  Optimize your ClawHub skills for maximum discoverability. Analyze and rewrite SKILL.md descriptions for vector search ranking, suggest keyword coverage, check competitor positioning, and plan update cadence. Use when you want to "improve skill SEO", "get more downloads", "optimize skill description", "skill not showing in search", "improve skill visibility", "clawhub ranking", "skill marketing", "skill discovery", "why nobody finds my skill", "skill description optimization", "publishing strategy", "skill metadata", "get featured on clawhub". Works with any skill folder - just point it at your SKILL.md.
+description_ar: >-
+  تحسين مهارات ClawHub لأقصى قابلية للاكتشاف. تحليل وإعادة كتابة أوصاف SKILL.md لترتيب البحث المتجه، واقتراح تغطية الكلمات المفتاحية، وفحص تموضع المنافسين، وتخطيط إيقاع التحديث. يُستخدم عندما تريد "تحسين SEO للمهارة" أو "الحصول على مزيد من التنزيلات" أو "تحسين وصف المهارة" أو "عدم ظهور المهارة في البحث" أو "زيادة ظهور المهارة" أو "ترتيب clawhub" أو "تسويق المهارة" أو "اكتشاف المهارة" أو "لماذا لا يجد أحد مهارتي" أو "تحسين وصف المهارة" أو "استراتيجية النشر" أو "بيانات المهارة الوصفية" أو "الحصول على توصية على clawhub". ينطبق على أي مجلد مهارة — فقط وجّهه إلى SKILL.md.
+description_ms: >-
+  Optimumkan ClawHub Kemahiran anda untuk kebolehtemuan maksimum. Analisis dan tulis semula penerangan SKILL.md untuk kedudukan carian vektor, cadangkan liputan kata kunci, semak kedudukan pesaing dan rancang kitaran kemas kini. Gunakan apabila anda mahu "tingkatkan SEO Kemahiran", "dapatkan lebih banyak muat turun", "optimumkan penerangan Kemahiran", "Kemahiran tidak muncul dalam carian", "tingkatkan keterlihatan Kemahiran", "kedudukan clawhub", "pemasaran Kemahiran", "penemuan Kemahiran", "mengapa tiada orang jumpa Kemahiran saya", "pengoptimuman penerangan Kemahiran", "strategi penerbitan", "metadata Kemahiran", "mendapatkan paparan pada clawhub". Terpakai untuk mana-mana folder Kemahiran - hanya halakan ke SKILL.md anda.
+description_vi: >-
+  Tối ưu Kỹ năng ClawHub của bạn để có khả năng khám phá tối đa. Phân tích và viết lại mô tả SKILL.md cho xếp hạng tìm kiếm vector, đề xuất phạm vi từ khóa, kiểm tra định vị đối thủ và lập kế hoạch nhịp cập nhật. Dùng khi bạn muốn "cải thiện SEO Kỹ năng", "có thêm lượt tải", "tối ưu mô tả Kỹ năng", "Kỹ năng không hiển thị trong tìm kiếm", "tăng khả năng hiển thị Kỹ năng", "xếp hạng clawhub", "tiếp thị Kỹ năng", "khám phá Kỹ năng", "tại sao không ai tìm thấy Kỹ năng của tôi", "tối ưu mô tả Kỹ năng", "chiến lược phát hành", "siêu dữ liệu Kỹ năng", "được đề xuất trên clawhub". Áp dụng cho mọi thư mục Kỹ năng - chỉ cần trỏ đến SKILL.md của bạn.
 
 ---
 

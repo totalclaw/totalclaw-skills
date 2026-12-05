@@ -2,6 +2,10 @@
 name: microsoft-skill-creator
 description: |
   使用 Learn MCP 工具为 Microsoft 技术创建代理技能。当用户想要创建一项向代理传授任何 Microsoft 技术、库、框架或服务（Azure、.NET、M365、VS Code、Bicep 等）的技能时使用。深入研究主题，然后生成一种混合技能，在本地存储基本知识，同时实现动态更深入的调查。
+description_en: "Use the Learn MCP tool to create agent skills for Microsoft technologies. Use when users want to create a skill that teaches an agent about any Microsoft technology, library, framework, or service (Azure, .NET, M365, VS Code, Bicep, etc.). Research the topic in depth, then generate a hybrid skill that stores essential knowledge locally while enabling dynamic deeper investigation."
+description_ar: "أنشئ مهارات وكيل باستخدام أداة Learn MCP لتقنيات Microsoft. يُستخدم عندما يريد المستخدم إنشاء مهارة تعلّم الوكيل أي تقنية أو مكتبة أو إطار عمل أو خدمة من Microsoft (Azure و.NET وM365 وVS Code وBicep وغيرها). ابحث في الموضوع بعمق، ثم أنشئ مهارة هجينة تخزن المعرفة الأساسية محليًا مع تمكين تحقيق ديناميكي أعمق."
+description_ms: "Gunakan alat Learn MCP untuk mencipta Kemahiran ejen bagi teknologi Microsoft. Gunakan apabila pengguna ingin mencipta Kemahiran yang mengajar ejen tentang mana-mana teknologi, pustaka, rangka kerja atau perkhidmatan Microsoft (Azure, .NET, M365, VS Code, Bicep, dll.). Kaji topik secara mendalam, kemudian jana Kemahiran hibrid yang menyimpan pengetahuan asas secara setempat sambil membolehkan penyiasatan dinamik yang lebih mendalam."
+description_vi: "Sử dụng công cụ Learn MCP để tạo Kỹ năng cho công nghệ Microsoft. Dùng khi người dùng muốn tạo một Kỹ năng dạy cho tác nhân bất kỳ công nghệ, thư viện, khung hoặc dịch vụ Microsoft nào (Azure, .NET, M365, VS Code, Bicep, v.v.). Nghiên cứu sâu chủ đề, sau đó tạo một Kỹ năng lai lưu trữ kiến thức cơ bản cục bộ đồng thời thực hiện điều tra chuyên sâu động."
 context: fork
 compatibility: Works best with Microsoft Learn MCP Server (https://learn.microsoft.com/api/mcp). Can also use the mslearn CLI as a fallback.
 ---

@@ -1,6 +1,10 @@
 ---
 name: pidgesms
 description: 使用 pidge 通过 Android 手机发送和阅读 SMS 文本消息。当要求发送短信、检查短信、阅读短信收件箱或回复短信时使用。
+description_en: "Use pidge to send and read SMS text messages from your Android phone. Use when asked to send a text message, check text messages, read the text message inbox, or reply to a text message."
+description_ar: "استخدم pidge لإرسال وقراءة الرسائل النصية القصيرة من هاتف Android الخاص بك. يُستخدم عندما يُطلب منك إرسال رسالة نصية، أو التحقق من الرسائل النصية، أو قراءة صندوق الرسائل النصية الواردة، أو الرد على رسالة نصية."
+description_ms: "Gunakan pidge untuk menghantar dan membaca mesej teks SMS melalui telefon Android. Gunakan apabila diminta menghantar SMS, menyemak SMS, membaca peti masuk SMS atau membalas SMS."
+description_vi: "Gửi và đọc tin nhắn SMS qua điện thoại Android bằng pidge. Sử dụng khi được yêu cầu gửi SMS, kiểm tra SMS, đọc hộp thư đến SMS hoặc trả lời SMS."
 homepage: https://github.com/typhonius/pidge
 metadata:
   {

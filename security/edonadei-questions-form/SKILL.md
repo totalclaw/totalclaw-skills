@@ -8,6 +8,14 @@ description: |
   逃生舱口。触发时间：收集多方面的需求、入职
   流程、偏好收集或任何需要结构化的场景
   用户通过 Telegram 输入多个问题。
+description_en: >-
+  Ask multiple clarifying questions using an interactive Telegram form with inline buttons. Use when the agent needs to ask the user 2 or more clarifying questions before proceeding with a task and wants to present all questions at once in a structured form layout with selectable options and an "Other" free-text escape hatch. Trigger when: gathering multi-faceted requirements, onboarding flows, preference collection, or any scenario requiring structured user input for multiple questions via Telegram.
+description_ar: >-
+  اطرح عدة أسئلة توضيحية عبر نموذج Telegram تفاعلي بأزرار مضمّنة. استخدمه عندما يحتاج الوكيل إلى سؤال المستخدم عن سؤالين توضيحيين أو أكثر قبل متابعة المهمة، ويريد عرض جميع الأسئلة دفعة واحدة في تخطيط نموذج منظم بخيارات قابلة للاختيار ومخرج نص حر "أخرى". وقت التفعيل: جمع المتطلبات متعددة الجوانب، وعمليات الإعداد، وجمع التفضيلات، أو أي سيناريو يتطلب إدخال المستخدم لعدة أسئلة عبر Telegram.
+description_ms: >-
+  Gunakan borang Telegram interaktif untuk mengemukakan berbilang soalan penjelasan dengan butang sebaris. Gunakan apabila ejen perlu bertanya kepada pengguna 2 atau lebih soalan penjelasan sebelum meneruskan tugas, dan ingin membentangkan semua soalan sekali gus dalam susun atur borang berstruktur dengan pilihan boleh pilih dan pintu keluar teks bebas "Lain-lain". Masa pencetus: mengumpul keperluan pelbagai aspek, proses onboarding, pengumpulan keutamaan atau mana-mana senario yang memerlukan pengguna memasukkan berbilang soalan melalui Telegram.
+description_vi: >-
+  Đặt nhiều câu hỏi làm rõ bằng biểu mẫu Telegram tương tác với nút nội tuyến. Sử dụng khi tác nhân cần hỏi người dùng 2 câu hỏi làm rõ trở lên trước khi tiếp tục thực hiện nhiệm vụ và muốn trình bày tất cả câu hỏi cùng lúc theo bố cục biểu mẫu có cấu trúc, với các tùy chọn và lối thoát văn bản tự do "khác". Thời điểm kích hoạt: thu thập yêu cầu đa chiều, quy trình tiếp nhận, thu thập sở thích hoặc bất kỳ tình huống nào cần người dùng nhập nhiều câu hỏi có cấu trúc qua Telegram.
 
 ---
 

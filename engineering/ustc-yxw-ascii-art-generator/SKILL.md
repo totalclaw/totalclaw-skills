@@ -1,6 +1,10 @@
 ---
 name: ascii-art-generator
 description: 为艺术表达、技术图表或概念插图创建 ASCII 艺术和基于文本的可视化。在创建基于文本的艺术作品、用字符可视化概念、以纯文本生成图表、创建艺术表现形式或无法生成图像时使用。
+description_en: "Create ASCII art and text-based visualizations for artistic expressions, technical diagrams, or conceptual illustrations. Use when creating text-based artwork, visualizing concepts with characters, generating diagrams from plain text, creating artistic expressions, or when images cannot be generated."
+description_ar: "قم بإنشاء تصورات فنية ونصية لـ ASCII للتعبيرات الفنية أو المخططات الفنية أو الرسوم التوضيحية المفاهيمية. يُستخدم عند إنشاء عمل فني قائم على النص، أو تصور المفاهيم باستخدام الأحرف، أو إنشاء مخططات من نص عادي، أو إنشاء تعبيرات فنية، أو عندما لا يمكن إنشاء الصور."
+description_ms: "Cipta seni ASCII dan visualisasi berasaskan teks untuk ekspresi seni, carta teknikal atau ilustrasi konsep. Gunakan semasa mencipta karya seni berasaskan teks, menggambarkan konsep dengan aksara, menjana carta dalam teks biasa, mencipta persembahan seni atau apabila imej tidak dapat dijana."
+description_vi: "Tạo nghệ thuật ASCII và hình ảnh trực quan dựa trên văn bản cho biểu đạt nghệ thuật, sơ đồ kỹ thuật hoặc minh họa khái niệm. Dùng khi tạo tác phẩm nghệ thuật dựa trên văn bản, trực quan hóa khái niệm bằng ký tự, tạo sơ đồ bằng văn bản thuần, tạo hình thức biểu đạt nghệ thuật hoặc khi không thể tạo hình ảnh."
 
 ---
 

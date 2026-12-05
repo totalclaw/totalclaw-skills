@@ -1,6 +1,10 @@
 ---
 name: research-paper-kb
 description: 研究论文的持久跨会话知识库。摄取 arXiv/DOI → 提取方法、差距、威胁级别 → 附加到 PAPERS.md。再也不会在会话中丢失纸张上下文。
+description_en: "Persistence of research papers across the Session knowledge base. Ingest arXiv/DOI → Extraction methods, gaps, threat levels → Attach to PAPERS.md. Never lose paper context in Session again."
+description_ar: "قاعدة معرفة دائمة للأوراق البحثية عبر الجلسات. استوعب arXiv/DOI → استخرج الطرق والفجوات ومستويات التهديد → أرفقها بـ PAPERS.md. لا تفقد أبدًا سياق الأوراق في الجلسات مرة أخرى."
+description_ms: "Pangkalan pengetahuan kekal merentas sesi untuk kertas penyelidikan. Ingest arXiv/DOI → ekstrak kaedah, jurang, tahap ancaman → lampirkan ke PAPERS.md. Tidak akan kehilangan konteks kertas dalam sesi lagi."
+description_vi: "Cơ sở tri thức liên Phiên bền vững cho bài báo nghiên cứu. Thu thập arXiv/DOI → trích xuất phương pháp, khoảng trống, mức độ đe dọa → gắn vào PAPERS.md. Không bao giờ mất ngữ cảnh bài báo trong Phiên nữa."
 homepage: https://github.com/IlkhamFY/stch-botorch
 metadata: {"author":"IlkhamFY","category":"Academic & Research","tags":["research","papers","arxiv","bibtex","knowledge-base","literature","academic","persistent-memory"]}
 ---

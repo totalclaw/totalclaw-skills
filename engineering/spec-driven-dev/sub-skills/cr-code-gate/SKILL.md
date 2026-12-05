@@ -1,6 +1,10 @@
 ---
 name: cr-code-gate
 description: 【Code Review 子 Agent · 门控二】对 git diff 逐项执行代码质量门控检查（运行时异常、性能瓶颈、安全漏洞、权限缺失、破坏性变更等 10 项），按 LOGAF h/m/l 分级输出，h 级清零后方可进入门控三。由 spec-driven-dev 的 code_review 阶段自动调用。
+description_en: "[Code Review Sub-Agent · Gate Control 2] Perform code quality gate inspection on git diff item by item (runtime exceptions, performance bottlenecks, security vulnerabilities, lack of permissions, destructive changes, etc. 10 items), output according to LOGAF h/m/l levels, and enter gate 3 after clearing level h. Automatically called by the code_review phase of spec-driven-dev."
+description_ar: "[الوكيل الفرعي لمراجعة الكود · التحكم في البوابة 2] إجراء فحص بوابة جودة الكود على عنصر git diff حسب العنصر (استثناءات وقت التشغيل، واختناقات الأداء، ونقاط الضعف الأمنية، ونقص الأذونات، والتغييرات المدمرة، وما إلى ذلك. 10 عناصر)، والإخراج وفقًا لمستويات LOGAF h/m/l، وادخل البوابة 3 بعد مسح المستوى h. يتم استدعاؤه تلقائيًا بواسطة مرحلة code_review الخاصة بـ Spec-driven-dev."
+description_ms: "[Sub-Agen Semakan Kod · Gerbang Dua] Laksanakan semakan gerbang kualiti kod item demi item pada git diff (10 item termasuk pengecualian masa jalan, kesesakan prestasi, kelemahan keselamatan, kekurangan kebenaran, perubahan merosakkan, dll.), output mengikut penggredan LOGAF h/m/l, hanya selepas tahap h dikosongkan boleh masuk Gerbang Tiga. Dipanggil secara automatik oleh fasa code_review spec-driven-dev."
+description_vi: "[Code Review Sub-Agent · Gate 2] Thực hiện kiểm tra cổng chất lượng mã từng mục đối với git diff (ngoại lệ khi chạy, điểm nghẽn hiệu năng, lỗ hổng bảo mật, thiếu quyền, thay đổi phá vỡ, v.v. 10 mục), xuất theo phân cấp LOGAF h/m/l, chỉ được vào cổng kiểm soát ba sau khi mức h về không. Được giai đoạn code_review của spec-driven-dev tự động gọi."
 user-invocable: false
 metadata: {"openclaw": {"emoji": "🔬", "requires": {"bins": ["git"]}, "calledBy": ["spec-driven-dev"]}}
 ---

@@ -2,6 +2,14 @@
 name: porkbun
 description: |
   通过 API v3 管理 Porkbun DNS 记录和域。当 Codex 需要在 Porkbun 上创建、读取、更新或删除 DNS 记录时使用；列出域；配置API访问；使用常见记录类型（A、AAAA、CNAME、MX、TXT 等）。该技能包括一个 CLI 工具“scripts/porkbun-dns.js”，用于可靠地执行 DNS 操作。
+description_en: >-
+  Manage Porkbun DNS records and domains via API v3. Use when Codex needs to create, read, update or delete DNS records on Porkbun; list domains; configure API access; use common record types (A, AAAA, CNAME, MX, TXT, etc.). This skill includes a CLI tool "scripts/porkbun-dns.js" for reliable DNS operations.
+description_ar: >-
+  إدارة سجلات DNS ونطاقات Porkbun عبر API v3. يُستخدم عندما يحتاج Codex إلى إنشاء أو قراءة أو تحديث أو حذف سجلات DNS على Porkbun؛ أو سرد النطاقات؛ أو تكوين وصول API؛ أو استخدام أنواع السجلات الشائعة (A، AAAA، CNAME، MX، TXT، إلخ). تتضمن المهارة أداة CLI "scripts/porkbun-dns.js" لتنفيذ عمليات DNS بموثوقية.
+description_ms: >-
+  Urus rekod DNS dan domain Porkbun melalui API v3. Gunakan apabila Codex perlu mencipta, membaca, mengemas kini atau memadam rekod DNS di Porkbun; menyenaraikan domain; mengkonfigurasi akses API; menggunakan jenis rekod biasa (A, AAAA, CNAME, MX, TXT, dll.). Kemahiran ini termasuk alat CLI "scripts/porkbun-dns.js" untuk melaksanakan operasi DNS dengan pasti.
+description_vi: >-
+  Quản lý bản ghi DNS và tên miền Porkbun qua API v3. Dùng khi Codex cần tạo, đọc, cập nhật hoặc xóa bản ghi DNS trên Porkbun; liệt kê tên miền; cấu hình quyền truy cập API; dùng các loại bản ghi phổ biến (A, AAAA, CNAME, MX, TXT, v.v.). Kỹ năng này bao gồm một công cụ CLI "scripts/porkbun-dns.js" để thực thi thao tác DNS một cách đáng tin cậy.
 
 ---
 

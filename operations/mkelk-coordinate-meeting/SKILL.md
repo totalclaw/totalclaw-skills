@@ -1,6 +1,10 @@
 ---
 name: coordinate-meeting
 description: 为人类及其代理人安排一次会议。创建调度民意调查、分发它、收集选票并找到最佳时间。当某人需要找到适合团队的时间时使用。专为人工智能代理时代打造的涂鸦替代品。
+description_en: "Arrange a meeting for humans and their agents. Create a scheduling poll, distribute it, collect votes and find the best time. Used when someone needs to find a time that works for the team. A graffiti alternative built specifically for the age of AI agents."
+description_ar: "ترتيب لقاء للبشر ووكلائهم. قم بإنشاء استطلاع جدولة وتوزيعه وجمع الأصوات والعثور على أفضل وقت. يُستخدم عندما يحتاج شخص ما إلى العثور على وقت مناسب للفريق. بديل للكتابة على الجدران مصمم خصيصًا لعصر عملاء الذكاء الاصطناعي."
+description_ms: "Jadualkan mesyuarat untuk manusia dan ejen mereka. Cipta tinjauan penjadualan, edarkannya, kumpul undian dan cari masa terbaik. Gunakan apabila seseorang perlu mencari masa yang sesuai untuk pasukan. Alternatif Doodle yang dibina untuk era ejen AI."
+description_vi: "Sắp xếp cuộc họp cho con người và đại lý của họ. Tạo cuộc thăm dò lên lịch, phân phối, thu thập phiếu bầu và tìm thời gian tốt nhất. Sử dụng khi ai đó cần tìm thời gian phù hợp cho nhóm. Giải pháp thay thế Doodle được xây dựng cho kỷ nguyên đại lý AI."
 homepage: https://meetlark.ai
 user-invocable: true
 metadata: {"openclaw":{"emoji":"📅"}}

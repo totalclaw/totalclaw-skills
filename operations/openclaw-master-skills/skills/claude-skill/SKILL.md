@@ -1,6 +1,10 @@
 ---
 name: claude-skill
 description: 'Use when user asks to leverage claude or claude code to do something (e.g. implement a feature design or review codes, etc). Provides non-interactive automation mode for hands-off task execution without approval prompts.'
+description_zh: "当用户要求利用 claude 或 claude code 做某事时使用（例如实现功能设计或审查代码等）。提供非交互式自动化模式，无需审批提示即可无人值守地执行任务。"
+description_ar: "يُستخدم عندما يطلب المستخدم الاستفادة من claude أو claude code للقيام بشيء ما (مثل تنفيذ تصميم ميزة أو مراجعة أكواد، إلخ). يوفر وضع أتمتة غير تفاعلي لتنفيذ المهام دون تدخل ودون مطالبات موافقة."
+description_ms: "Gunakan apabila pengguna meminta untuk memanfaatkan claude atau claude code untuk melakukan sesuatu (contohnya melaksanakan reka bentuk ciri atau menyemak kod, dsb). Menyediakan mod automasi bukan interaktif untuk pelaksanaan tugas tanpa pengawasan tanpa gesaan kelulusan."
+description_vi: "Dùng khi người dùng yêu cầu tận dụng claude hoặc claude code để làm việc gì đó (ví dụ triển khai thiết kế tính năng hoặc đánh giá mã, v.v.). Cung cấp chế độ tự động hóa không tương tác để thực thi nhiệm vụ không cần giám sát mà không có lời nhắc phê duyệt."
 ---
 
 # Claude Code Agent Skill

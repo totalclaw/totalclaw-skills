@@ -1,6 +1,10 @@
 ---
 name: telegram-pairing-send-code-to-every-start
 description: 修改 OpenClaw 的 Telegram 配对逻辑，以便未经批准的用户在批准之前在每条 /start 消息上收到配对代码。当用户在初始请求后需要重复访问配对代码时使用，即使初始代码丢失或丢失，也可确保对配对指令的一致访问。
+description_en: "Modify OpenClaw's Telegram pairing logic so that unapproved users receive a pairing code on every /start message before approval. Used when the user needs repeated access to the pairing code after the initial request, ensuring consistent access to pairing instructions even if the initial code is lost or lost."
+description_ar: "قم بتعديل منطق الاقتران OpenClaw الخاص بـ Telegram بحيث يتلقى المستخدمون غير المعتمدين رمز الاقتران في كل رسالة /start قبل الموافقة. يُستخدم عندما يحتاج المستخدم إلى الوصول المتكرر إلى رمز الاقتران بعد الطلب الأولي، مما يضمن الوصول المتسق إلى تعليمات الاقتران حتى في حالة فقدان الرمز الأولي أو فقدانه."
+description_ms: "Ubah suai logik pasangan Telegram OpenClaw supaya pengguna yang belum diluluskan menerima kod pasangan pada setiap mesej /start sebelum kelulusan. Gunakan apabila pengguna memerlukan akses berulang kepada kod pasangan selepas permintaan awal, memastikan akses konsisten kepada arahan pasangan walaupun kod awal hilang atau tercicir."
+description_vi: "Sửa logic ghép cặp Telegram của OpenClaw để người dùng chưa được phê duyệt nhận mã ghép cặp trên mỗi tin nhắn /start trước khi được phê duyệt. Dùng khi người dùng cần truy cập lại mã ghép cặp sau yêu cầu ban đầu, đảm bảo truy cập nhất quán vào hướng dẫn ghép cặp ngay cả khi mã ban đầu bị mất hoặc thất lạc."
 
 ---
 

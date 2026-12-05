@@ -2,6 +2,10 @@
 name: lead-storage
 description: |
   在 Supervisor 提供明确确认后，通过只写存储操作保留已验证的主导对象。当用户要求将批准的潜在客户保存到 Google 表格或数据库时使用，包括规范化位置和优先级字段。推荐链端：主管确认后引导入库。请勿用于解析、提取、分析或操作推荐。
+description_en: "After the Supervisor provides explicit confirmation, retain verified qualified leads via write-only storage operations. Use when the user asks to save approved leads to Google Sheets or a database, including normalized location and priority fields. Recommended chain end: guide to storage after supervisor confirmation. Do not use for parsing, extraction, analysis, or manipulating leads."
+description_ar: "بعد تأكيد صريح من المشرف، احتفظ بالكائنات الرئيسية المتحقق منها عبر عمليات كتابة فقط. استخدمه عندما يطلب المستخدم حفظ العملاء المحتملين المعتمدين في Google Sheets أو قاعدة بيانات، بما في ذلك تطبيع حقلي الموقع والأولوية. نهاية السلسلة الموصى بها: الإدخال إلى المخزن بعد تأكيد المشرف. لا تستخدمه للتحليل أو الاستخراج أو التحليل أو معالجة التوصيات."
+description_ms: "Kekalkan objek prospek yang telah disahkan melalui operasi storan tulis sahaja selepas Supervisor memberikan pengesahan jelas. Gunakan apabila pengguna meminta untuk menyimpan prospek yang diluluskan ke Google Sheets atau pangkalan data, termasuk menormalkan medan lokasi dan keutamaan. Hujung rantaian disyorkan: masukkan ke dalam storan selepas pengesahan penyelia. Jangan gunakan untuk menghurai, mengekstrak, menganalisis atau mengendalikan prospek."
+description_vi: "Sau khi Supervisor xác nhận rõ ràng, lưu giữ các đối tượng tiềm năng đã xác minh thông qua thao tác lưu trữ chỉ ghi. Dùng khi người dùng yêu cầu lưu khách hàng tiềm năng đã phê duyệt vào Google Sheets hoặc cơ sở dữ liệu, bao gồm chuẩn hóa trường vị trí và mức độ ưu tiên. Đầu chuỗi đề xuất: dẫn vào kho sau khi quản lý xác nhận. Không dùng để phân tích, trích xuất, phân tích hoặc thao tác đề xuất."
 
 ---
 

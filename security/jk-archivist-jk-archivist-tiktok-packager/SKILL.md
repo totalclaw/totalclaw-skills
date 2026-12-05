@@ -1,6 +1,10 @@
 ---
 name: jk-archivist-tiktok-skill
 description: 为 TikTok 风格的发布工作流程生成确定性的 6 张幻灯片肖像 PNG 幻灯片资产和标题文本，包括可重复使用的模板和严格的验证管道。
+description_en: "Generate deterministic 6-slide portrait PNG slide assets and title text for TikTok-style publishing, including reusable templates and a rigorous validation pipeline."
+description_ar: "أنشئ أصول شرائح PNG ونص عنوان محددًا مكونًا من 6 شرائح للنشر بأسلوب TikTok، بما في ذلك القوالب القابلة لإعادة الاستخدام وخط أنابيب التحقق الصارم."
+description_ms: "Hasilkan aset slaid PNG potret 6 slaid deterministik dan teks tajuk untuk aliran kerja penerbitan gaya TikTok Aliran Kerja, termasuk templat boleh guna semula dan saluran pengesahan yang ketat."
+description_vi: "Tạo tài sản PNG slide chân dung 6 slide xác định và văn bản tiêu đề cho quy trình đăng kiểu TikTok Quy trình, bao gồm mẫu tái sử dụng và quy trình xác thực nghiêm ngặt."
 homepage: https://github.com/J-a-m-e-s-o-n/jk-archivist-tiktok-skill
 metadata: {"openclaw":{"emoji":"🎬","requires":{"bins":["node","python3"]}}}
 ---

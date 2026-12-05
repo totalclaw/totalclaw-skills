@@ -1,6 +1,10 @@
 ---
 name: materials-cli
 description: 使用声明渲染和 AI 将 JSON 模式渲染为图像并根据提示生成模式。
+description_en: "Use declarative rendering and AI to render the JSON pattern as an image and generate patterns based on prompts."
+description_ar: "استخدم العرض التعريفي والذكاء الاصطناعي لعرض نمط JSON كصورة وإنشاء أنماط بناءً على المطالبات."
+description_ms: "Gunakan pemaparan deklaratif dan AI untuk memaparkan corak JSON sebagai imej dan menjana corak berdasarkan gesaan."
+description_vi: "Kết xuất mẫu JSON thành hình ảnh bằng kết xuất khai báo và AI, đồng thời tạo mẫu dựa trên lời nhắc."
 version: 1.0.0
 metadata:
   openclaw:

@@ -2,6 +2,10 @@
 name: agentskills-io
 description: |
   按照agentskills.io 的官方开放标准创建、验证和发布代理技能。在以下情况下使用：(1) 为 AI 代理创建新技能；(2) 验证技能结构和元数据；(3) 了解代理技能规范；(4) 将现有文档转换为可移植技能；或 (5) 确保与 Claude Code、Cursor、GitHub Copilot 和其他工具的跨平台兼容性。
+description_en: "Create, validate, and publish agent skills following the official open standard from agentskills.io. Use when: (1) creating a new skill for an AI agent; (2) validating skill structure and metadata; (3) learning the agent skills specification; (4) converting existing documentation into a portable skill; or (5) ensuring cross-platform compatibility with Claude Code, Cursor, GitHub Copilot, and other tools."
+description_ar: "أنشئ مهارات الوكلاء وتحقق منها وانشرها وفق المعيار المفتوح الرسمي agentskills.io. يُستخدم في الحالات التالية: (1) إنشاء مهارة جديدة لوكيل ذكاء اصطناعي؛ (2) التحقق من بنية المهارة وبياناتها الوصفية؛ (3) فهم مواصفة مهارات الوكلاء؛ (4) تحويل المستندات الحالية إلى مهارات محمولة؛ أو (5) ضمان التوافق متعدد المنصات مع Claude Code وCursor و GitHub Copilot وأدوات أخرى."
+description_ms: "Cipta, sahkan dan terbitkan Kemahiran ejen mengikut standard terbuka rasmi agentskills.io. Gunakan dalam keadaan berikut: (1) mencipta Kemahiran baharu untuk ejen AI; (2) mengesahkan struktur dan metadata Kemahiran; (3) memahami spesifikasi Kemahiran ejen; (4) menukar dokumen sedia ada kepada Kemahiran mudah alih; atau (5) memastikan keserasian merentas platform dengan Claude Code, Cursor, GitHub Copilot dan alat lain."
+description_vi: "Tạo, xác thực và phát hành agent Kỹ năng theo tiêu chuẩn mở chính thức của agentskills.io. Dùng khi: (1) tạo Kỹ năng mới cho AI agent; (2) xác thực cấu trúc và siêu dữ liệu Kỹ năng; (3) tìm hiểu đặc tả agent Kỹ năng; (4) chuyển tài liệu hiện có thành Kỹ năng di động; hoặc (5) đảm bảo tương thích đa nền tảng với Claude Code, Cursor, GitHub Copilot và các công cụ khác."
 license: Apache-2.0
 metadata:
   author: agentic-insights

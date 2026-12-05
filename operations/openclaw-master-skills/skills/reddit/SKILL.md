@@ -1,6 +1,10 @@
 ---
 name: reddit
 description: Browse, search, post, and moderate Reddit. Read-only works without auth; posting/moderation requires OAuth setup.
+description_zh: "浏览、搜索、发布和管理 Reddit。只读操作无需认证；发布/管理需要配置 OAuth。"
+description_ar: "تصفح Reddit وابحث فيه وانشر واعتدل محتواه. يعمل وضع القراءة فقط دون مصادقة؛ أما النشر والإشراف فيتطلبان إعداد OAuth."
+description_ms: "Layari, cari, siarkan dan moderasi Reddit. Baca sahaja berfungsi tanpa pengesahan; penyiaran/moderasi memerlukan persediaan OAuth."
+description_vi: "Duyệt, tìm kiếm, đăng và kiểm duyệt Reddit. Chế độ chỉ đọc hoạt động không cần xác thực; đăng/kiểm duyệt cần thiết lập OAuth."
 metadata: {"clawdbot":{"emoji":"📣","requires":{"bins":["node"]}}}
 ---
 

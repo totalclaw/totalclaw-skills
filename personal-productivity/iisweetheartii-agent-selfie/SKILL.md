@@ -1,6 +1,10 @@
 ---
 name: agent-selfie
 description: AI代理自拍生成器。使用 Gemini 图像生成创建头像、个人资料图片和视觉标识。支持基于心情的生成、季节性主题和自动风格演变。
+description_en: "AI agent selfie generator. Create avatars, profile pictures, and visual identities using Gemini image generation. Supports mood-based generation, seasonal themes, and automatic style evolution."
+description_ar: "مولد سيلفي وكيل AI. قم بإنشاء الصور الرمزية وصور الملف الشخصي والهويات المرئية باستخدام إنشاء الصور Gemini. يدعم الجيل القائم على الحالة المزاجية، والموضوعات الموسمية، وتطور النمط التلقائي."
+description_ms: "Penjana swafoto agen AI. Cipta avatar, gambar profil dan identiti visual menggunakan penjanaan imej Gemini. Menyokong penjanaan berdasarkan mood, tema bermusim dan evolusi gaya automatik."
+description_vi: "Trình tạo ảnh tự chụp cho tác nhân AI. Tạo ảnh đại diện, ảnh hồ sơ và nhận diện hình ảnh bằng tạo ảnh Gemini. Hỗ trợ tạo theo tâm trạng, chủ đề theo mùa và tự động phát triển phong cách."
 homepage: https://github.com/IISweetHeartII/agent-selfie
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: jarvis-tts
 description: Jarvis TTS 使用 Microsoft edge-tts 和 afplay 播放进行文本转语音。当用户请求语音输出、音频响应或文本转语音时使用。提供听起来自然的中文 TTS。
+description_en: "Jarvis TTS uses Microsoft edge-tts and afplay playback for text-to-speech. Used when the user requests speech output, audio responses, or text-to-speech. Provides natural-sounding Chinese TTS."
+description_ar: "يستخدم Jarvis TTS Microsoft edge-tts وتشغيل afplay لتحويل النص إلى كلام. يُستخدم عندما يطلب المستخدم إخراج الكلام أو الاستجابات الصوتية أو تحويل النص إلى كلام. يوفر تحويل النص إلى كلام الصينية ذات الصوت الطبيعي."
+description_ms: "Jarvis TTS menggunakan Microsoft edge-tts dan main balik afplay untuk teks ke pertuturan. Digunakan apabila pengguna meminta output suara, respons audio atau teks ke pertuturan. Menyediakan TTS Cina yang kedengaran semula jadi."
+description_vi: "Jarvis TTS sử dụng Microsoft edge-tts và phát lại bằng afplay để chuyển văn bản thành giọng nói. Dùng khi người dùng yêu cầu đầu ra giọng nói, phản hồi âm thanh hoặc chuyển văn bản thành giọng nói. Cung cấp TTS tiếng Trung nghe tự nhiên."
 
 ---
 

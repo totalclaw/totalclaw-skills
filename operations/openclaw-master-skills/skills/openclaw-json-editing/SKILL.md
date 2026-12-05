@@ -1,6 +1,10 @@
 ---
 name: openclaw-json-editing
 description: Advanced JSON editing for OpenClaw configuration files, tools, and data structures. Handles JSON5 configs, schema validation, merge patching, env var substitution, and type-safe modifications.
+description_zh: "针对 TotalClaw 配置文件、工具和数据结构的进阶 JSON 编辑。处理 JSON5 配置、模式验证、合并补丁、环境变量替换和类型安全的修改。"
+description_ar: "تحرير JSON متقدم لملفات إعداد TotalClaw وأدواته وبُنى بياناته. يتعامل مع إعدادات JSON5 والتحقق من المخطط والدمج التصحيحي واستبدال متغيرات البيئة والتعديلات الآمنة نوعيًا."
+description_ms: "Penyuntingan JSON lanjutan untuk fail konfigurasi, alat dan struktur data TotalClaw. Mengendalikan konfigurasi JSON5, pengesahan skema, tampalan gabungan, penggantian pemboleh ubah persekitaran dan pengubahsuaian selamat jenis."
+description_vi: "Chỉnh sửa JSON nâng cao cho các tệp cấu hình, công cụ và cấu trúc dữ liệu của TotalClaw. Xử lý cấu hình JSON5, xác thực schema, vá hợp nhất, thay thế biến môi trường và sửa đổi an toàn kiểu."
 metadata:
   openclaw:
     emoji: "📝"

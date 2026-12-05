@@ -2,6 +2,10 @@
 name: ezcto-smart-web-reader
 version: 1.1.1
 description: 代理 Web 访问加速层 — 将任何 URL 读取为结构化 JSON。缓存优先（公共库命中 = 0 令牌）。原始 web_fetch 的明智替代方案。
+description_en: "Proxy Web Access Acceleration Layer — Read any URL as structured JSON. Cache priority (common library hits = 0 tokens). A sensible replacement for the original web_fetch Solution."
+description_ar: "طبقة تسريع الوصول إلى الويب الوكيل - اقرأ أي URL كـ JSON منظم. أولوية ذاكرة التخزين المؤقت (زيارات المكتبة الشائعة = 0 رموز مميزة). بديل معقول لـ web_fetch الأصلي."
+description_ms: "Lapisan pecutan akses Web proksi — baca mana-mana URL sebagai JSON berstruktur. Cache diutamakan (hit pustaka awam = 0 token). Alternatif bijak kepada web_fetch asli."
+description_vi: "Lớp tăng tốc truy cập Web đại lý — đọc bất kỳ URL nào thành JSON có cấu trúc. Ưu tiên bộ nhớ đệm (trúng thư viện công cộng = 0 token). Lựa chọn thay thế khôn ngoan cho web_fetch thô."
 author: pearl799
 license: MIT
 

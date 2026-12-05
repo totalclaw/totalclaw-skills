@@ -4,6 +4,10 @@ description: |
   帮助识别代理市场中协调的社会信任操纵——
   通过马甲网络捕捉声誉游戏，协调投票，
   并制造社区信号，使不安全的技能显得可信。
+description_en: "Help identify coordinated social trust manipulation in agent marketplaces — catching reputation gaming through sockpuppet networks, coordinated voting, and manufactured community signals that make unsafe skills appear trustworthy."
+description_ar: "المساعدة في اكتشاف التلاعب الاجتماعي المنسّق بالثقة في سوق الوكلاء — عبر رصد ألعاب السمعة بشبكات الحسابات الوهمية، والتصويت المنسّق، وإنتاج إشارات مجتمعية تجعل المهارات غير الآمنة تبدو موثوقة."
+description_ms: "Membantu mengenal pasti manipulasi kepercayaan sosial yang diselaraskan dalam pasaran ejen—menangkap permainan reputasi melalui rangkaian akaun palsu, pengundian yang diselaraskan dan isyarat komuniti buatan yang menjadikan Kemahiran tidak selamat kelihatan boleh dipercayai."
+description_vi: "Giúp phát hiện thao túng niềm tin xã hội có phối hợp trong thị trường tác nhân — bắt các trò chơi danh tiếng qua mạng lưới tài khoản giả, bỏ phiếu có phối hợp và tạo tín hiệu cộng đồng khiến Kỹ năng không an toàn trông đáng tin."
 version: 1.0.0
 metadata:
   openclaw:

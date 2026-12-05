@@ -4,6 +4,10 @@ description: |
   通过 Bluepages.fyi 查找钱包地址 <> Twitter/Farcaster 身份映射。
   当被问及谁拥有钱包时使用，查找 Twitter/Farcaster 句柄的地址，
   查找 0x 地址，或任何钱包身份和地址归属查询。
+description_en: "Find wallet address <> Twitter/Farcaster identity mappings via Bluepages.fyi. Use when asked who owns a wallet, to find the address for a Twitter/Farcaster handle, to look up a 0x address, or for any wallet identity and address attribution query."
+description_ar: "ابحث عن تعيينات عناوين المحافظ <> هويات Twitter/Farcaster عبر Bluepages.fyi. يُستخدم عند السؤال عمّن يملك محفظة، أو البحث عن عنوان مقبض Twitter/Farcaster، أو البحث عن عنوان 0x، أو أي استعلام عن هوية محفظة وملكية عنوان."
+description_ms: "Cari pemetaan identiti dompet <> Twitter/Farcaster melalui Bluepages.fyi. Gunakan apabila ditanya siapa pemilik dompet, cari alamat untuk pemegang Twitter/Farcaster, cari alamat 0x, atau sebarang pertanyaan pemilikan identiti dan alamat dompet."
+description_vi: "Tra cứu ánh xạ địa chỉ ví <> danh tính Twitter/Farcaster thông qua Bluepages.fyi. Sử dụng khi được hỏi ai sở hữu ví, tra cứu địa chỉ của tay cầm Twitter/Farcaster, tra cứu địa chỉ 0x hoặc bất kỳ truy vấn nào về danh tính và quyền sở hữu địa chỉ ví."
 compatibility: >
   Requires MCP server (npx github:bluepagesdoteth/bluepages-mcp) and one of:
   BLUEPAGES_API_KEY or PRIVATE_KEY (Ethereum, for x402 payments).

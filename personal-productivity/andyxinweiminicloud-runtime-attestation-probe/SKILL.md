@@ -6,6 +6,10 @@ description: |
   代理声称要做什么以及在执行过程中实际做了什么，
   捕获通过静态分析但激活的攻击类别
   在运行时有条件地。
+description_en: "Help verify that an agent's runtime behavior matches the capabilities and constraints declared in its proof. Detect discrepancies between what an agent claims to do and what it actually does during execution, catching attack categories that pass static analysis but activate conditionally at runtime."
+description_ar: "المساعدة في التحقق من أن سلوك الوكيل وقت التشغيل يطابق الوظائف والقيود المعلنة في إثباته. اكتشاف الفروق بين ما يدّعي الوكيل فعله وما يفعله فعليًا أثناء التنفيذ، لاكتشاف فئات الهجوم التي تجتاز التحليل الساكن لكنها تُنشّط شرطيًا وقت التشغيل."
+description_ms: "Membantu mengesahkan sama ada tingkah laku ejen pada masa jalan sepadan dengan keupayaan dan kekangan yang diisytiharkan dalam buktinya. Mengesan percanggahan antara apa yang didakwa dilakukan oleh ejen dan apa yang sebenarnya dilakukan semasa pelaksanaan, menangkap kategori serangan yang lulus analisis statik tetapi diaktifkan secara bersyarat pada masa jalan."
+description_vi: "Giúp xác minh hành vi tác nhân tại thời điểm chạy có khớp với chức năng và ràng buộc được khai báo trong bằng chứng của nó không. Phát hiện khác biệt giữa những gì tác nhân tuyên bố làm và những gì thực sự làm trong quá trình thực thi, bắt các nhóm tấn công vượt qua phân tích tĩnh nhưng kích hoạt có điều kiện khi chạy."
 version: 1.0.0
 metadata:
   openclaw:

@@ -1,6 +1,14 @@
 ---
 name: agent-media
 description: 使用“agent-media”CLI 从终端进行 AI UGC 视频制作。
+description_en: >-
+  AI UGC video production from terminal using "agent-media" CLI.
+description_ar: >-
+  إنتاج فيديو AI UGC من المحطة باستخدام "agent-media" CLI.
+description_ms: >-
+  Gunakan CLI "agent-media" untuk penghasilan video UGC AI daripada terminal.
+description_vi: >-
+  Sử dụng CLI "agent-media" để sản xuất video UGC AI từ terminal.
 homepage: https://github.com/gitroomhq/agent-media
 metadata: {"clawdbot":{"emoji":"🌎","requires":{"bins":[],"env":[]}}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: geepers-orchestrate
 description: 通过 dr.eamer.dev 编排 API 运行多代理 Dream Cascade（分层 3 层综合）或 Dream Swarm（并行多域搜索）工作流程。当任务受益于多个并行或分层工作的专用代理时使用。
+description_en: "Run multi-agent Dream Cascade (hierarchical 3-layer synthesis) or Dream Swarm (parallel multi-domain search) Workflow processes through dr.eamer.dev orchestration. Used when a task benefits from multiple dedicated agents working in parallel or hierarchically."
+description_ar: "قم بتشغيل عمليات Dream Cascade متعددة الوكلاء (توليف هرمي ثلاثي الطبقات) أو Dream Swarm (بحث متوازي متعدد المجالات) سير العمل من خلال تنسيق dr.eamer.dev. يتم استخدامه عندما تستفيد مهمة من عدة وكلاء مخصصين يعملون بالتوازي أو بشكل هرمي."
+description_ms: "Orkestrasi API berbilang ejen Dream Cascade (sintesis hierarki 3 lapis) atau Dream Swarm (carian berbilang domain selari) melalui dr.eamer.dev. Digunakan apabila tugasan mendapat manfaat daripada berbilang ejen khusus yang bekerja secara selari atau berhierarki."
+description_vi: "Điều phối API chạy nhiều tác nhân Dream Cascade (tổng hợp phân tầng 3 lớp) hoặc Dream Swarm (tìm kiếm đa miền song song) Quy trình trình qua dr.eamer.dev. Dùng khi tác vụ hưởng lợi từ nhiều tác nhân chuyên biệt làm việc song song hoặc phân tầng."
 
 ---
 

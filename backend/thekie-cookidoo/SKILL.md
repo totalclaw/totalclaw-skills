@@ -1,6 +1,10 @@
 ---
 name: cookidoo
 description: 通过非官方的 Cookidoo-api Python 包访问 Cookidoo (Thermomix) 食谱、购物清单和膳食计划。用于查看食谱、每周计划、收藏夹以及将配料同步到购物清单。
+description_en: "Access Cookidoo (Thermomix) recipes, shopping lists, and meal plans through the unofficial Cookidoo-api Python package. Use it to view recipes, weekly planners, favorites, and sync ingredients to your shopping list."
+description_ar: "يمكنك الوصول إلى وصفات Cookidoo (Thermomix) وقوائم التسوق وخطط الوجبات من خلال حزمة Cookidoo-api غير الرسمية Python. استخدمه لعرض الوصفات والمخططات الأسبوعية والمفضلات ومزامنة المكونات مع قائمة التسوق الخاصة بك."
+description_ms: "Akses resipi, senarai beli-belah dan pelan makanan Cookidoo (Thermomix) melalui pakej Python Cookidoo-api tidak rasmi. Untuk melihat resipi, pelan mingguan, kegemaran dan menyegerakkan bahan ke senarai beli-belah."
+description_vi: "Truy cập công thức nấu ăn, danh sách mua sắm và kế hoạch bữa ăn của Cookidoo (Thermomix) qua gói Python Cookidoo-api không chính thức. Dùng để xem công thức, kế hoạch hàng tuần, mục yêu thích và đồng bộ nguyên liệu vào danh sách mua sắm."
 
 ---
 

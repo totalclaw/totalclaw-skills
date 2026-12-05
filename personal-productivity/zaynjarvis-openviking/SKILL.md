@@ -2,6 +2,14 @@
 name: openviking
 description: |
   通过 OpenViking 上下文数据库 MCP 服务器进行 RAG 和语义搜索。查询文档、搜索知识库、将文件/URL 添加到向量内存。用于文档问答、知识管理、AI 代理记忆、文件搜索、语义检索。触发“openviking”、“搜索文档”、“语义搜索”、“知识库”、“矢量数据库”、“RAG”、“查询 pdf”、“文档查询”、“添加资源”。
+description_en: >-
+  RAG and semantic search via the OpenViking context database MCP server. Query documents, search knowledge bases, add files/URL to vector memory. For document Q&A, knowledge management, AI agent memory, file search, semantic retrieval. Triggers "openviking", "search documents", "semantic search", "knowledge base", "vector database", "RAG", "query pdf", "document query", "add resource".
+description_ar: >-
+  البحث الدلالي وRAG عبر خادم قاعدة سياق OpenViking MCP. الاستعلام عن المستندات، والبحث في قواعد المعرفة، وإضافة الملفات/URL إلى الذاكرة المتجهية. يُستخدم لأسئلة وأجوبة المستندات، وإدارة المعرفة، وذاكرة وكلاء الذكاء الاصطناعي، والبحث في الملفات، والاسترجاع الدلالي. المحفزات: "openviking"، "بحث في المستندات"، "بحث دلالي"، "قاعدة معرفة"، "قاعدة بيانات متجهية"، "RAG"، "استعلام pdf"، "استعلام مستند"، "إضافة مورد".
+description_ms: >-
+  RAG dan carian semantik melalui pelayan MCP pangkalan konteks OpenViking. Pertanyaan dokumen, carian pangkalan pengetahuan, tambah fail/URL ke memori vektor. Untuk soal jawab dokumen, pengurusan pengetahuan, Memori agen AI, carian fail, capaian semantik. Pencetus "openviking", "cari dokumen", "carian semantik", "pangkalan pengetahuan", "pangkalan data vektor", "RAG", "pertanyaan pdf", "pertanyaan dokumen", "tambah sumber".
+description_vi: >-
+  RAG và tìm kiếm ngữ nghĩa qua máy chủ cơ sở dữ liệu ngữ cảnh OpenViking MCP. Truy vấn tài liệu, tìm kiếm cơ sở tri thức, thêm tệp/URL vào bộ nhớ vector. Dùng cho hỏi đáp tài liệu, quản lý tri thức, Bộ nhớ AI agent, tìm kiếm tệp, truy xuất ngữ nghĩa. Kích hoạt "openviking", "tìm kiếm tài liệu", "tìm kiếm ngữ nghĩa", "cơ sở tri thức", "cơ sở dữ liệu vector", "RAG", "truy vấn pdf", "truy vấn tài liệu", "thêm tài nguyên".
 
 ---
 

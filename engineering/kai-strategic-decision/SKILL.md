@@ -2,6 +2,10 @@
 name: strategic-decision
 version: 1.2.0
 description: CEO/执行模式战略决策。挑战前提、诊断问题、设计明确的策略。四种模式：积极（梦想远大）、选择性（保持基线+精选扩展）、诊断（最严格）、验证（精简到要点）。当创始人、高管或产品负责人需要就产品、增长、市场、技术或资源分配做出战略决策时使用。
+description_en: "CEO/Executive Model Strategic Decision Making. Challenge premises, diagnose problems, and devise clear strategies. Four modes: Aggressive (dream big), Selective (maintain baseline + select extensions), Diagnostic (most rigorous), Verify (reduce to essentials). Used when founders, executives, or product owners need to make strategic decisions about product, growth, market, technology, or resource allocation."
+description_ar: "الرئيس التنفيذي / النموذج التنفيذي لاتخاذ القرار الاستراتيجي. تحدي المباني وتشخيص المشكلات ووضع استراتيجيات واضحة. أربعة أوضاع: العدواني (الحلم الكبير)، والانتقائي (الحفاظ على خط الأساس + تحديد الامتدادات)، والتشخيص (الأكثر صرامة)، والتحقق (التقليص إلى الأساسيات). يُستخدم عندما يحتاج المؤسسون أو المديرون التنفيذيون أو أصحاب المنتجات إلى اتخاذ قرارات استراتيجية بشأن المنتج أو النمو أو السوق أو التكنولوجيا أو تخصيص الموارد."
+description_ms: "Keputusan strategik mod CEO/eksekutif. Cabar andaian, diagnosis masalah, reka strategi yang jelas. Empat mod: Agresif (bermimpi besar), Terpilih (kekalkan garis dasar + perluasan terpilih), Diagnostik (paling ketat), Pengesahan (ringkaskan kepada inti pati). Gunakan apabila pengasas, eksekutif atau ketua produk perlu membuat keputusan strategik tentang produk, pertumbuhan, pasaran, teknologi atau peruntukan sumber."
+description_vi: "Chế độ CEO/Điều hành cho quyết định chiến lược. Thách thức tiền đề, chẩn đoán vấn đề, thiết kế chiến lược rõ ràng. Bốn chế độ: Tích cực (mơ lớn), Chọn lọc (giữ nền tảng + mở rộng chọn lọc), Chẩn đoán (nghiêm ngặt nhất), Xác thực (tinh gọn đến điểm cốt lõi). Dùng khi nhà sáng lập, lãnh đạo hoặc chủ sản phẩm cần đưa ra quyết định chiến lược về sản phẩm, tăng trưởng, thị trường, công nghệ hoặc phân bổ nguồn lực."
 benefits-from: [office-hours]
 ---
 

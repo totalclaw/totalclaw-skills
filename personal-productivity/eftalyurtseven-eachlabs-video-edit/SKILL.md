@@ -1,6 +1,10 @@
 ---
 name: eachlabs-video-edit
 description: 使用 EachLabs AI 模型编辑、转换、扩展、升级和增强视频。支持口型同步、视频翻译、字幕生成、音频合并、风格转换和视频扩展。当用户想要编辑或转换现有视频内容时使用。
+description_en: "Edit, transform, extend, upgrade and enhance videos with EachLabs AI models. Supports lip sync, video translation, subtitle generation, audio merging, style transfer and video expansion. Used when users want to edit or convert existing video content."
+description_ar: "قم بتحرير مقاطع الفيديو وتحويلها وتوسيعها وترقيتها وتحسينها باستخدام نماذج EachLabs AI. يدعم مزامنة الشفاه وترجمة الفيديو وإنشاء الترجمة ودمج الصوت ونقل النمط وتوسيع الفيديو. يُستخدم عندما يريد المستخدمون تحرير محتوى الفيديو الموجود أو تحويله."
+description_ms: "Edit, tukar, lanjutkan, naik taraf dan tingkatkan video menggunakan model EachLabs AI. Menyokong penyegerakan bibir, terjemahan video, penjanaan sari kata, gabungan audio, pemindahan gaya dan lanjutan video. Gunakan apabila pengguna ingin mengedit atau menukar kandungan video sedia ada."
+description_vi: "Chỉnh sửa, chuyển đổi, mở rộng, nâng cấp và cải thiện video bằng mô hình EachLabs AI. Hỗ trợ đồng bộ khẩu hình, dịch video, tạo phụ đề, ghép âm thanh, chuyển đổi phong cách và mở rộng video. Dùng khi người dùng muốn chỉnh sửa hoặc chuyển đổi nội dung video hiện có."
 metadata:
   author: eachlabs
   version: "1.0"

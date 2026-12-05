@@ -1,6 +1,10 @@
 ---
 name: agent-task-manager
 description: 管理和编排多步骤、有状态的代理工作流程；处理任务依赖性、持久状态、错误恢复和外部速率限制。用于创建新的多代理系统、改进顺序工作流程或管理有时限的操作。
+description_en: "Manage and orchestrate multi-step, stateful agent Workflow processes; handle task dependencies, persistent state, error recovery, and external rate limits. Useful for creating new multi-agent systems, improving sequencing processes, or managing time-bound operations."
+description_ar: "إدارة وتنسيق سير عمل الوكيل متعدد الخطوات وذي الحالة؛ التعامل مع تبعيات المهام والحالة المستمرة واسترداد الأخطاء وحدود المعدل الخارجي. مفيد لإنشاء أنظمة جديدة متعددة الوكلاء، أو تحسين سير العمل التسلسلي، أو إدارة العمليات المرتبطة بالوقت."
+description_ms: "Mengurus dan mengatur ejen berbilang langkah dan berkeadaan Aliran Kerja; mengendalikan kebergantungan tugas, keadaan berterusan, pemulihan ralat dan had kadar luaran. Digunakan untuk mencipta sistem berbilang ejen baharu, menambah baik Aliran Kerja berjujukan atau mengurus operasi terhad masa."
+description_vi: "Quản lý và điều phối các tác nhân có trạng thái, nhiều bước; xử lý phụ thuộc nhiệm vụ, trạng thái bền vững, khôi phục lỗi và giới hạn tốc độ bên ngoài. Dùng để tạo hệ thống đa tác nhân mới, cải thiện quy trình tuần tự hoặc quản lý các thao tác có thời hạn."
 
 ---
 

@@ -2,6 +2,13 @@
 name: macos-calendar
 description: |
   通过 AppleScript 创建、列出和管理 macOS 日历事件。当用户要求添加提醒、安排活动、创建日历条目、设置截止日期或涉及 macOS 上的 Apple 日历的任何内容时使用。触发“3 天后提醒我”、“添加到我的日历”、“安排下周一下午 2 点举行会议”、“创建每周定期活动”等请求。仅限 macOS。
+description_en: >-
+  Create, list and manage macOS Calendar events via AppleScript. Use when users ask to add reminders, schedule events, create calendar entries, set deadlines or anything involving Apple Calendar on macOS. Triggers requests like "remind me in 3 days", "add to my calendar", "schedule a meeting next Monday at 2pm", "create a weekly recurring event". macOS only.
+description_ar: >-
+  إنشاء وإدراج وإدارة أحداث تقويم macOS عبر AppleScript. استخدمها عندما يطلب المستخدم إضافة تذكير، أو جدولة حدث، أو إنشاء إدخال تقويم، أو تعيين موعد نهائي، أو أي شيء يتعلق بتقويم Apple على macOS. تُفعَّل عند طلبات مثل "ذكّرني بعد 3 أيام"، "أضف إلى تقويمي"، "جدول اجتماعًا يوم الاثنين القادم الساعة 2 مساءً"، "أنشئ حدثًا متكررًا أسبوعيًا". فقط على macOS.
+description_ms: >-
+  Cipta, senaraikan dan urus acara kalendar macOS melalui AppleScript. Gunakan apabila pengguna meminta untuk menambah peringatan, menjadualkan acara, mencipta entri kalendar, Tetapan tarikh akhir atau apa-apa yang melibatkan Apple Calendar pada macOS. Mencetuskan permintaan seperti "ingatkan saya dalam 3 hari", "tambah ke kalendar saya", "jadualkan mesyuarat Isnin depan pukul 2 petang", "cipta acara berulang mingguan". Hanya macOS.
+description_vi: "Tạo, liệt kê và quản lý sự kiện macOS lịch qua AppleScript. Sử dụng khi người dùng yêu cầu thêm nhắc nhở, sắp xếp sự kiện, tạo mục lịch, đặt hạn chót hoặc bất kỳ nội dung nào liên quan đến Apple Calendar trên macOS. Kích hoạt các yêu cầu như “nhắc tôi sau 3 ngày”, “thêm vào lịch của tôi”, “sắp xếp cuộc họp vào 2 giờ chiều thứ Hai tới”, “tạo sự kiện định kỳ hàng tuần”. Chỉ dành cho macOS."
 license: MIT
 compatibility: Requires macOS with Calendar.app. Uses osascript (AppleScript) and python3 for JSON parsing.
 metadata:

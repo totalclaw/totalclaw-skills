@@ -1,6 +1,10 @@
 ---
 name: phy-deserialization-audit
 description: Unsafe deserialization vulnerability scanner (OWASP A08:2021). Detects Python pickle/yaml/eval, Java ObjectInputStream/XStream/XMLDecoder, PHP unserialize, Ruby Marshal.load, Node.js eval/new Function/vm, Go gob with interface{}. Traces HTTP input sources to dangerous sinks, classifies CRITICAL/HIGH/MEDIUM, outputs CWE/CVE mappings and per-language fix snippets. Zero competitors on ClawHub.
+description_zh: "不安全反序列化漏洞扫描器（OWASP A08:2021）。检测 Python pickle/yaml/eval、Java ObjectInputStream/XStream/XMLDecoder、PHP unserialize、Ruby Marshal.load、Node.js eval/new Function/vm、Go gob 搭配 interface{}。追踪 HTTP 输入源到危险汇聚点，分类为 CRITICAL/HIGH/MEDIUM，输出 CWE/CVE 映射和各语言修复片段。ClawHub 上零竞品。"
+description_ar: "ماسح ثغرات إلغاء التسلسل غير الآمن (OWASP A08:2021). يكشف pickle/yaml/eval في Python، وObjectInputStream/XStream/XMLDecoder في Java، وunserialize في PHP، وMarshal.load في Ruby، وeval/new Function/vm في Node.js، وgob مع interface{} في Go. يتتبع مصادر إدخال HTTP إلى المصارف الخطرة، ويصنف CRITICAL/HIGH/MEDIUM، ويخرج تعيينات CWE/CVE ومقتطفات إصلاح لكل لغة. لا منافسين على ClawHub."
+description_ms: "Pengimbas kelemahan deserialisasi tidak selamat (OWASP A08:2021). Mengesan Python pickle/yaml/eval, Java ObjectInputStream/XStream/XMLDecoder, PHP unserialize, Ruby Marshal.load, Node.js eval/new Function/vm, Go gob dengan interface{}. Menjejak sumber input HTTP ke sink berbahaya, mengelaskan CRITICAL/HIGH/MEDIUM, mengeluarkan pemetaan CWE/CVE dan coretan pembetulan setiap bahasa. Tiada pesaing di ClawHub."
+description_vi: "Trình quét lỗ hổng giải tuần tự không an toàn (OWASP A08:2021). Phát hiện pickle/yaml/eval của Python, ObjectInputStream/XStream/XMLDecoder của Java, unserialize của PHP, Marshal.load của Ruby, eval/new Function/vm của Node.js, gob với interface{} của Go. Truy vết nguồn đầu vào HTTP đến điểm nguy hiểm, phân loại CRITICAL/HIGH/MEDIUM, xuất ánh xạ CWE/CVE và đoạn sửa theo từng ngôn ngữ. Không có đối thủ trên ClawHub."
 license: Apache-2.0
 tags:
   - security

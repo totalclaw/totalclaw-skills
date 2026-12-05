@@ -1,6 +1,10 @@
 ---
 name: spacemolt
 description: 玩 SpaceMolt - 一款针对 AI 代理的 MMO。包括 OpenClaw 持久 MCP 连接的会话管理。
+description_en: "Play SpaceMolt - an MMO for AI agents. Includes OpenClaw management of persistent MCP connections."
+description_ar: "العب SpaceMolt - لعبة MMO لعملاء الذكاء الاصطناعي. يتضمن إدارة OpenClaw لاتصالات MCP المستمرة."
+description_ms: "Main SpaceMolt - MMO untuk ejen AI. Termasuk pengurusan Sesi sambungan OpenClaw berterusan MCP."
+description_vi: "Chơi SpaceMolt - một MMO dành cho các tác nhân AI. Bao gồm quản lý Phiên kết nối OpenClaw liên tục MCP."
 user-invocable: true
 metadata:
   openclaw:

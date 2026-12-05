@@ -1,6 +1,10 @@
 ---
 name: revealjs
 description: Create polished, professional reveal.js presentations. Use when the user asks to create slides, a presentation, a deck, or a slideshow. Supports themes, multi-column layouts, callout boxes, code highlighting, animations, speaker notes, and custom styling. Generates HTML + CSS with no build step required.
+description_zh: "创建精美专业的 reveal.js 演示文稿。当用户要求创建幻灯片、演示文稿、演示或幻灯片放映时使用。支持主题、多栏布局、标注框、代码高亮、动画、演讲者备注和自定义样式。生成 HTML + CSS，无需构建步骤。"
+description_ar: "إنشاء عروض تقديمية احترافية ومتقنة باستخدام reveal.js. استخدمها عندما يطلب المستخدم إنشاء شرائح أو عرض تقديمي أو مجموعة شرائح أو عرض شرائح متسلسل. تدعم السمات والتخطيطات متعددة الأعمدة وصناديق التنبيه وإبراز الشيفرة والرسوم المتحركة وملاحظات المتحدث والتنسيق المخصص. تُنشئ HTML + CSS دون الحاجة إلى خطوة بناء."
+description_ms: "Cipta pembentangan reveal.js yang kemas dan profesional. Gunakan apabila pengguna meminta untuk mencipta slaid, pembentangan, dek atau tayangan slaid. Menyokong tema, susun atur berbilang lajur, kotak sorotan, penyerlahan kod, animasi, nota penceramah dan gaya tersuai. Menjana HTML + CSS tanpa langkah binaan diperlukan."
+description_vi: "Tạo bài thuyết trình reveal.js chuyên nghiệp, chỉn chu. Dùng khi người dùng yêu cầu tạo slide, bài thuyết trình, bộ slide hoặc trình chiếu. Hỗ trợ chủ đề, bố cục nhiều cột, hộp chú thích, tô sáng mã, hoạt ảnh, ghi chú diễn giả và tùy chỉnh kiểu dáng. Tạo HTML + CSS không cần bước build."
 ---
 
 # Reveal.js Presentations

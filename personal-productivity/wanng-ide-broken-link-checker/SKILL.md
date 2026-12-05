@@ -1,6 +1,10 @@
 ---
 name: broken-link-checker
 description: 验证外部 URL (http/https) 的可用性（200-399 状态代码）。
+description_en: "Verify availability of external URL (http/https) (200-399 status codes)."
+description_ar: "تحقق من توفر URL الخارجي (http/https) (200-399 رموز الحالة)."
+description_ms: "Sahkan ketersediaan URL luaran (http/https) (kod status 200-399)."
+description_vi: "Xác minh tính khả dụng của URL bên ngoài (http/https) (mã trạng thái 200-399)."
 
 ---
 

@@ -2,6 +2,10 @@
 name: quantumos
 description: |
   安装和管理 QuantumOS，这是 OpenClaw 的 AI 命令中心仪表板。当用户想要设置 QuantumOS、启动/停止仪表板、对其进行故障排除或更新时使用。提供实时聊天 UI、任务控制（使用 AI 代理进行看板任务管理）和提要仪表板（Reddit、HN、X、新闻）。
+description_en: "Install and manage QuantumOS, the AI command center dashboard for OpenClaw. Use when the user wants to set up QuantumOS, start/stop the dashboard, troubleshoot it, or update it. Provides a real-time chat UI, task control (kanban task management with AI agents), and a feed dashboard (Reddit, HN, X, news)."
+description_ar: "تثبيت QuantumOS وإدارته، وهي لوحة مركز أوامر الذكاء الاصطناعي لـ OpenClaw. يُستخدم عندما يريد المستخدم إعداد QuantumOS، أو تشغيل/إيقاف اللوحة، أو استكشاف أخطائها وإصلاحها، أو تحديثها. توفّر واجهة دردشة فورية، وتحكمًا بالمهام (إدارة مهام كانبان باستخدام وكلاء الذكاء الاصطناعي)، ولوحة موجزات (Reddit، HN، X، الأخبار)."
+description_ms: "Pasang dan urus QuantumOS, papan pemuka pusat arahan AI untuk OpenClaw. Gunakan apabila pengguna ingin Tetapan QuantumOS, memulakan/menghentikan papan pemuka, menyelesaikan masalah atau mengemas kininya. Menyediakan UI sembang masa nyata, kawalan tugas (pengurusan tugas kanban dengan ejen AI) dan papan pemuka suapan (Reddit, HN, X, berita)."
+description_vi: "Install and manage QuantumOS, the AI command center dashboard for OpenClaw. Use when users want to Cài đặt QuantumOS, start/stop the dashboard, troubleshoot it, or update it. Provides a real-time chat UI, task control (kanban task management with AI agents), and a feed dashboard (Reddit, HN, X, news)."
 
 ---
 

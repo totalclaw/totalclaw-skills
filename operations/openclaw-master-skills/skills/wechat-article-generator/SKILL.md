@@ -1,6 +1,10 @@
 ---
 name: "wechat-article-generator"
 description: "交互式生成公众号文章。当用户需要创作公众号推文时调用，通过步骤化引导收集文章要素，生成符合公众号风格的文章。"
+description_en: "Interactively generate WeChat Official Account articles. It is called when the user needs to create a WeChat Official Account post, and collects article elements through step-by-step guidance to generate an article that conforms to the WeChat Official Account style."
+description_ar: "إنشاء مقالات WeChat Official Account بشكل تفاعلي. يتم استدعاؤه عندما يحتاج المستخدم إلى إنشاء منشور WeChat Official Account، ويجمع عناصر المقالة من خلال إرشادات خطوة بخطوة لإنشاء مقال يتوافق مع نمط WeChat Official Account."
+description_ms: "Penjanaan artikel WeChat Official Account interaktif. Dipanggil apabila pengguna perlu mencipta hantaran WeChat Official Account, kumpulkan elemen artikel melalui panduan berperingkat, jana artikel yang sesuai dengan gaya WeChat Official Account."
+description_vi: "Tạo bài viết WeChat Official Account tương tác. Được gọi khi người dùng cần sáng tác bài đăng WeChat Official Account, thu thập các yếu tố bài viết qua hướng dẫn từng bước, tạo bài viết phù hợp phong cách WeChat Official Account."
 ---
 
 # 微信公众号文章生成器

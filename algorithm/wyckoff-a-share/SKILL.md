@@ -1,6 +1,10 @@
 ---
 name: akshare-online-alpha
 description: 从股票代码、持股（代码/成本/数量）、现金、CSV 数据和可选图表图像运行威科夫大师式分析。当用户需要在线多源数据获取、源切换、严格的北京时间交易时段检查、固定系统提示分析、个股分析、持仓轮换、持仓加减建议或空仓现金配置建议时使用。
+description_en: "Run Wyckoff Masterstyle analysis from ticker, holdings (ticker/cost/volume), cash, CSV data and optional chart images. It is used when users need online multi-source data acquisition, source switching, strict Beijing time trading period inspection, fixed system prompt analysis, individual stock analysis, position rotation, position addition and subtraction suggestions, or short position cash allocation suggestions."
+description_ar: "قم بتشغيل تحليل Wyckoff Masterstyle من المؤشر والمقتنيات (المؤشر/التكلفة/الحجم) والنقود وبيانات CSV وصور المخططات الاختيارية. يتم استخدامه عندما يحتاج المستخدمون إلى الحصول على بيانات متعددة المصادر عبر الإنترنت، أو تبديل المصدر، أو فحص صارم لفترة التداول بتوقيت بكين، أو التحليل الفوري للنظام الثابت، أو تحليل الأسهم الفردية، أو تدوير المراكز، أو اقتراحات إضافة وطرح المراكز، أو اقتراحات تخصيص النقد في المراكز القصيرة."
+description_ms: "Jalankan analisis gaya Wyckoff Master daripada kod saham, pegangan (kod/kos/kuantiti), tunai, data CSV dan imej carta pilihan. Gunakan apabila pengguna memerlukan pemerolehan data berbilang sumber dalam talian, pertukaran sumber, semakan sesi dagangan waktu Beijing yang ketat, analisis gesaan sistem tetap, analisis saham individu, pusingan pegangan, cadangan tambah/kurang pegangan atau cadangan peruntukan tunai tanpa pegangan."
+description_vi: "Chạy phân tích kiểu bậc thầy Wyckoff từ mã cổ phiếu, danh mục nắm giữ (mã/giá vốn/số lượng), tiền mặt, dữ liệu CSV và hình ảnh biểu đồ tùy chọn. Dùng khi người dùng cần lấy dữ liệu đa nguồn trực tuyến, chuyển nguồn, kiểm tra nghiêm ngặt phiên giao dịch giờ Bắc Kinh, phân tích với system prompt cố định, phân tích từng cổ phiếu, luân chuyển danh mục, gợi ý tăng/giảm vị thế hoặc gợi ý phân bổ tiền mặt khi trống vị thế."
 
 ---
 

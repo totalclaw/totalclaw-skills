@@ -2,6 +2,10 @@
 name: duffel
 description: |
   通过 Duffel Flights API 搜索、预订和管理航班。覆盖 300 多家航空公司（NDC、GDS、LCC）。在以下情况下使用：(1) 搜索城市之间的航班，(2) 比较价格和票价舱位，(3) 预订航班，(4) 检查预订状态，(5) 取消预订，(6) 查看座位图，(7) 查找机场/城市 IATA 代码。支持单程、往返、多乘客、舱位过滤和直达偏好。
+description_en: "Search, book and manage flights via Duffel Flights API. Covers 300+ airlines (NDC, GDS, LCC). Use when: (1) searching flights between cities, (2) comparing prices and fare classes, (3) booking flights, (4) checking booking status, (5) canceling bookings, (6) viewing seat maps, (7) finding airport/city IATA codes. Supports one-way, round-trip, multi-passenger, cabin filtering and direct-only preferences."
+description_ar: "البحث عن الرحلات الجوية وحجزها وإدارتها عبر Duffel Flights API. تغطي أكثر من 300 شركة طيران (NDC، GDS، LCC). استخدمها في الحالات التالية: (1) البحث عن رحلات بين المدن، (2) مقارنة الأسعار وفئات التذاكر، (3) حجز الرحلات، (4) فحص حالة الحجز، (5) إلغاء الحجوزات، (6) عرض مخططات المقاعد، (7) البحث عن رموز IATA للمطارات/المدن. تدعم الذهاب فقط، والذهاب والعودة، والركاب المتعددين، وتصفية الفئات، وتفضيل الرحلات المباشرة."
+description_ms: "Cari, tempah dan urus penerbangan melalui Duffel Flights API. Meliputi lebih 300 syarikat penerbangan (NDC, GDS, LCC). Gunakan apabila: (1) mencari penerbangan antara bandar, (2) membandingkan harga dan kelas tambang, (3) menempah penerbangan, (4) menyemak status tempahan, (5) membatalkan tempahan, (6) melihat pelan tempat duduk, (7) mencari kod IATA lapangan terbang/bandar. Menyokong sehala, pergi balik, berbilang penumpang, penapisan kelas dan keutamaan penerbangan terus."
+description_vi: "Tìm kiếm, đặt và quản lý chuyến bay qua Duffel Flights API. Bao phủ hơn 300 hãng hàng không (NDC, GDS, LCC). Dùng khi: (1) tìm chuyến bay giữa các thành phố, (2) so sánh giá và hạng vé, (3) đặt chuyến bay, (4) kiểm tra trạng thái đặt chỗ, (5) hủy đặt chỗ, (6) xem sơ đồ ghế, (7) tìm mã IATA sân bay/thành phố. Hỗ trợ một chiều, khứ hồi, nhiều hành khách, lọc hạng và ưu tiên bay thẳng."
 
 ---
 

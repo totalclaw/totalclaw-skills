@@ -1,6 +1,10 @@
 ---
 name: lygo-universal-cure-system
 description: 适用于所有冠军的通用 LYGO 升级包。提供共享验证+内存压缩+密封协议框架（纯顾问），可增强每个冠军角色而不覆盖它们。包括 LYGO-MINT 出处指南和可重复使用的调用模板。
+description_en: "Universal LYGO upgrade pack for all champions. Provides shared verification + memory compression + sealed protocol framework (pure advisory) that enhances each champion without overriding them. Includes LYGO-MINT provenance guide and reusable calling templates."
+description_ar: "حزمة ترقية LYGO العالمية لجميع الأبطال. يوفر التحقق المشترك + ضغط الذاكرة + إطار بروتوكول مختوم (استشاري خالص) يعزز كل بطل دون تجاوزه. يتضمن دليل مصدر LYGO-MINT وقوالب الاتصال القابلة لإعادة الاستخدام."
+description_ms: "Pakej peningkatan LYGO generik untuk semua juara. Menyediakan rangka kerja pengesahan dikongsi + pemampatan memori + protokol pengedapan (penasihat tulen) yang memperkukuh setiap juara Peranan tanpa menimpanya. Termasuk panduan asal usul LYGO-MINT dan templat pemanggilan boleh guna semula."
+description_vi: "Gói nâng cấp LYGO phổ quát cho mọi champion. Cung cấp khung giao thức xác minh chia sẻ + nén bộ nhớ + niêm phong (thuần tư vấn), tăng cường mọi champion Vai trò mà không ghi đè chúng. Bao gồm hướng dẫn nguồn gốc LYGO-MINT và mẫu gọi có thể tái sử dụng."
 
 ---
 

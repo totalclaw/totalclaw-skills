@@ -1,6 +1,10 @@
 ---
 name: bloom
 description: 发现您的支持者个性并找到您喜欢的人工智能工具。获取个性化推荐，与前 100 位支持者联系，并搜索适合您工作方式的技能。适合独立开发者、氛围编码者和人工智能构建者。
+description_en: "Discover your supporter personalities and find your favorite AI tools. Get personalized recommendations, connect with your top 100 backers, and search for Skill that fits the way you work. Perfect for indie developers, atmosphere coders, and AI builders."
+description_ar: "اكتشف شخصيات الداعمين لديك وابحث عن أدوات الذكاء الاصطناعي المفضلة لديك. احصل على توصيات مخصصة، وتواصل مع أفضل 100 داعم لك، وابحث عن مهارة الذي يناسب طريقة عملك. مثالي للمطورين المستقلين ومبرمجي البيئة ومنشئي الذكاء الاصطناعي."
+description_ms: "Temui personaliti penyokong anda dan cari alat AI yang anda suka. Dapatkan cadangan peribadi, berhubung dengan 100 penyokong teratas, dan cari Kemahiran yang sesuai dengan cara kerja anda. Sesuai untuk pembangun bebas, pengekod vibe dan pembina AI."
+description_vi: "Khám phá tính cách người ủng hộ của bạn và tìm các công cụ AI bạn thích. Nhận đề xuất cá nhân hóa, kết nối với 100 người ủng hộ hàng đầu và tìm kiếm Kỹ năng phù hợp với cách làm việc của bạn. Dành cho nhà phát triển độc lập, người viết mã theo cảm hứng và nhà xây dựng AI."
 user-invocable: true
 command-dispatch: tool
 metadata: {"requires": {"bins": ["node", "npx"]}}

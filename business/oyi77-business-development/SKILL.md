@@ -2,6 +2,10 @@
 name: business-development
 version: 1.0.0
 description: 合作伙伴外展、市场研究、竞争对手分析和提案生成。将您的人工智能代理转变为战略业务发展合作伙伴，以识别和培育增长机会。
+description_en: "Partner outreach, market research, competitor analysis and proposal generation. Transform your AI agents into strategic business development partners to identify and nurture growth opportunities."
+description_ar: "التواصل مع الشركاء وأبحاث السوق وتحليل المنافسين وإنشاء المقترحات. قم بتحويل وكلاء الذكاء الاصطناعي لديك إلى شركاء استراتيجيين في تطوير الأعمال لتحديد فرص النمو وتعزيزها."
+description_ms: "Jangkauan rakan kongsi, penyelidikan pasaran, analisis pesaing dan penjanaan cadangan. Tukar ejen AI anda menjadi rakan kongsi pembangunan perniagaan strategik untuk mengenal pasti dan memupuk peluang pertumbuhan."
+description_vi: "Tiếp cận đối tác, nghiên cứu thị trường, phân tích đối thủ và tạo đề xuất. Biến trợ lý AI của bạn thành đối tác phát triển kinh doanh chiến lược để nhận diện và nuôi dưỡng cơ hội tăng trưởng."
 author: openclaw
 ---
 

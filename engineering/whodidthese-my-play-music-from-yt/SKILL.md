@@ -8,6 +8,14 @@ description: |
   (3) 播放流派或基于情绪的音乐（例如“播放轻松的水疗音乐”、“播放 60 年代的中国老歌”） 
   (4)控制播放——下一首、暂停、继续、停止、跳过广告、换歌、关闭播放器。 
   还可以处理语音转录错误中的歌曲/艺术​​​​家​​名称更正。
+description_en: >-
+  Use playwright-cli to play music on YouTube via browser automation. Use when users want to: (1) play a specific song (e.g. "play Money Money Money by ABBA") (2) play an artist's songs as a playlist or mix (e.g. "play songs by Jay Chou") (3) play genre or mood-based music (e.g. "play relaxing spa music", "play 60s Chinese oldies") (4) control playback - next, pause, resume, stop, skip ads, change song, close player. Also handles song/artist name corrections from voice transcription errors.
+description_ar: >-
+  شغّل الموسيقى على YouTube عبر أتمتة المتصفح باستخدام playwright-cli. استخدمه عندما يريد المستخدم: (1) تشغيل أغنية محددة (مثل "شغّل Money Money Money لـ ABBA") (2) تشغيل أغاني فنان كقائمة تشغيل أو مزيج (مثل "شغّل أغاني جاي تشو") (3) تشغيل موسيقى حسب النوع أو المزاج (مثل "شغّل موسيقى سبا هادئة"، "شغّل أغاني صينية قديمة من الستينيات") (4) التحكم في التشغيل - التالي، إيقاف مؤقت، استئناف، إيقاف، تخطي الإعلانات، تغيير الأغنية، إغلاق المشغل. يمكنه أيضًا التعامل مع تصحيح أسماء الأغاني/الفنانين في أخطاء النسخ الصوتي.
+description_ms: >-
+  Gunakan playwright-cli untuk memainkan muzik di YouTube melalui automasi pelayar. Gunakan apabila pengguna ingin: (1) memainkan lagu tertentu (contohnya "mainkan Money Money Money oleh ABBA") (2) memainkan lagu artis sebagai senarai main atau campuran (contohnya "mainkan lagu Jay Chou") (3) memainkan muzik genre atau berasaskan mood (contohnya "mainkan muzik spa yang menenangkan", "mainkan lagu lama Cina era 60-an") (4) mengawal main balik—seterusnya, jeda, sambung, henti, langkau iklan, tukar lagu, tutup pemain. Juga boleh mengendalikan pembetulan nama lagu/artis daripada ralat transkripsi suara.
+description_vi: >-
+  Phát nhạc trên YouTube bằng tự động hóa trình duyệt qua playwright-cli. Sử dụng khi người dùng muốn: (1) phát một bài hát cụ thể (ví dụ "phát Money Money Money của ABBA") (2) phát nhạc của nghệ sĩ dưới dạng playlist hoặc bản mix (ví dụ "phát các bài hát của Châu Kiệt Luân") (3) phát nhạc theo thể loại hoặc tâm trạng (ví dụ "phát nhạc spa thư giãn", "phát nhạc Trung Quốc thập niên 60") (4) điều khiển phát nhạc — bài tiếp theo, tạm dừng, tiếp tục, dừng, bỏ qua quảng cáo, đổi bài, tắt trình phát. Cũng xử lý việc sửa tên bài hát/nghệ sĩ trong lỗi phiên âm giọng nói.
 allowed-tools: Bash(playwright-cli:*)
 metadata: {"openclaw": {"requires": {"bins": ["playwright-cli"]}, "emoji": "🎵"}}
 ---

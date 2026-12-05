@@ -3,6 +3,10 @@ id: gpt-analyzer
 version: 1.0.0
 name: GPT Analyzer
 description: 具有模型指纹识别和版本识别的 GPT 特定模式检测
+description_en: "GPT-specific pattern detection with model fingerprinting and version identification"
+description_ar: "اكتشاف الأنماط الخاصة بـ GPT مع بصمة النموذج وتحديد الإصدار"
+description_ms: "Pengesanan corak khusus GPT dengan cap jari model dan pengenalan versi"
+description_vi: "Phát hiện mẫu dành riêng cho GPT với nhận dạng vân tay mô hình và nhận diện phiên bản"
 author: NeoClaw Team
 category: detection
 tags:

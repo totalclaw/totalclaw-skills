@@ -1,6 +1,10 @@
 ---
 name: greek-individual-taxes
 description: 针对受雇个人的希腊个人纳税申报综合处理技能。处理 E1 表格准备、个人所得税计算、扣除优化、财产税 (ENFIA) 和个人合规管理。专为拥有就业收入、财产和投资收入的希腊纳税居民而设计。
+description_en: "Comprehensive Greek personal tax return processing skill for employed individuals. Handles E1 form preparation, personal income tax calculations, deduction optimization, property tax (ENFIA) and personal compliance management. Designed for Greek tax residents with employment income, property and investment income."
+description_ar: "مهارة المعالجة الشاملة للإقرارات الضريبية الشخصية اليونانية للأفراد العاملين. يتعامل مع إعداد نموذج E1 وحسابات ضريبة الدخل الشخصية وتحسين الخصم وضريبة الأملاك (ENFIA) وإدارة الامتثال الشخصي. مصممة للمقيمين الضريبيين اليونانيين الذين لديهم دخل من العمل والعقارات ودخل الاستثمار."
+description_ms: "Kemahiran pemprosesan menyeluruh penyata cukai peribadi Yunani untuk individu yang bekerja. Mengendalikan penyediaan borang E1, pengiraan cukai pendapatan peribadi, pengoptimuman potongan, cukai hartanah (ENFIA) dan pengurusan pematuhan peribadi. Direka untuk pemastautin cukai Yunani dengan pendapatan pekerjaan, hartanah dan pelaburan."
+description_vi: "Xử lý toàn diện tờ khai thuế cá nhân Hy Lạp cho cá nhân làm công ăn lương. Xử lý chuẩn bị biểu mẫu E1, tính thuế thu nhập cá nhân, tối ưu hóa khấu trừ, thuế tài sản (ENFIA) và quản lý tuân thủ cá nhân. Được thiết kế cho cư dân thuế Hy Lạp có thu nhập từ việc làm, tài sản và đầu tư."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

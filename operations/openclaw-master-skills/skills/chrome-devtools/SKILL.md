@@ -1,6 +1,10 @@
 ---
 name: chrome-devtools
 description: 'Expert-level browser automation, debugging, and performance analysis using Chrome DevTools MCP. Use for interacting with web pages, capturing screenshots, analyzing network traffic, and profiling performance.'
+description_zh: "使用 Chrome DevTools MCP 进行专家级浏览器自动化、调试和性能分析。适用于与网页交互、截取屏幕截图、分析网络流量和进行性能剖析。"
+description_ar: "أتمتة متصفح وتصحيح أخطاء وتحليل أداء على مستوى الخبراء باستخدام Chrome DevTools MCP. يُستخدم للتفاعل مع صفحات الويب والتقاط لقطات الشاشة وتحليل حركة الشبكة وتوصيف الأداء."
+description_ms: "Automasi pelayar peringkat pakar, penyahpepijatan dan analisis prestasi menggunakan Chrome DevTools MCP. Gunakan untuk berinteraksi dengan halaman web, menangkap tangkapan skrin, menganalisis trafik rangkaian dan memprofil prestasi."
+description_vi: "Tự động hóa trình duyệt, gỡ lỗi và phân tích hiệu năng ở mức chuyên gia bằng Chrome DevTools MCP. Dùng để tương tác với trang web, chụp ảnh màn hình, phân tích lưu lượng mạng và lập hồ sơ hiệu năng."
 license: MIT
 ---
 

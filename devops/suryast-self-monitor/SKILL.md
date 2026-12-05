@@ -10,6 +10,10 @@ description: |
   磁盘/内存/负载、服务运行状况、cron 作业状态、最近的错误。自动修复安全
   问题。触发条件：健康检查、心跳、监控状态、服务状态、
   基础设施检查。
+description_en: "Proactive self-monitoring of infrastructure, services, and health. Tracks disk/memory/load, service health, cron job status, and recent errors. Auto-fixes safe issues. Triggers: health check, heartbeat, monitor status, service status, infrastructure check."
+description_ar: "المراقبة الذاتية الاستباقية للبنية التحتية والخدمات والصحة. تتبّع القرص/الذاكرة/الحمل، وصحة الخدمات، وحالة مهام cron، والأخطاء الأخيرة. إصلاح المشكلات الآمنة تلقائيًا. شروط التشغيل: فحص الصحة، ونبضات القلب، وحالة المراقبة، وحالة الخدمات، وفحص البنية التحتية."
+description_ms: "Pemantauan kendiri proaktif untuk infrastruktur, perkhidmatan dan kesihatan. Jejak cakera/memori/beban, kesihatan perkhidmatan, status kerja cron, ralat terkini. Auto-baiki isu keselamatan. Pencetus: semakan kesihatan, denyutan jantung, status pemantauan, status perkhidmatan, semakan infrastruktur."
+description_vi: "Tự giám sát chủ động hạ tầng, dịch vụ và tình trạng. Theo dõi đĩa/bộ nhớ/tải, tình trạng dịch vụ, trạng thái tác vụ cron, lỗi gần đây. Tự động khắc phục sự cố an toàn. Điều kiện kích hoạt: kiểm tra tình trạng, nhịp tim, trạng thái giám sát, trạng thái dịch vụ, kiểm tra hạ tầng."
 
 ---
 

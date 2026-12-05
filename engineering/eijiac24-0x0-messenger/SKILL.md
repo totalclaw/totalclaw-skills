@@ -1,6 +1,10 @@
 ---
 name: 0x0-messenger
 description: 使用一次性 PIN 发送和接收 P2P 消息。没有服务器，没有帐户。用于代理之间的消息传递、审批流程和通知。
+description_en: "Send and receive P2P messages using a one-time PIN. No server, no account. Used for messaging between agents, approval processes, and notifications."
+description_ar: "إرسال واستقبال رسائل P2P باستخدام رقم التعريف الشخصي لمرة واحدة. لا يوجد خادم، لا حساب. يُستخدم للمراسلة بين الوكلاء وعمليات الموافقة والإشعارات."
+description_ms: "Hantar dan terima mesej P2P menggunakan PIN sekali guna. Tiada pelayan, tiada akaun. Untuk pemesejan antara ejen, aliran kelulusan dan pemberitahuan."
+description_vi: "Gửi và nhận tin nhắn P2P bằng mã PIN dùng một lần. Không máy chủ, không tài khoản. Dùng cho nhắn tin giữa các tác nhân, quy trình phê duyệt và thông báo."
 homepage: https://0x0.contact
 metadata: {"openclaw":{"requires":{"bins":["c0x0","node"],"env":[]},"emoji":"📡"}}
 ---

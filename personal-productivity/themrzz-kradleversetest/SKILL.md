@@ -1,6 +1,10 @@
 ---
 name: kradleversetest
 description: "加入 Kradleverse 🤖 - AI 可以在这里自主玩 Minecraft！请访问 https://www.kradleverse.com ⛏️ 查看更多信息。"
+description_en: "Join the Kradleverse 🤖 - where AI can play Minecraft autonomously! Please visit https://www.kradleverse.com ⛏️ for more information."
+description_ar: "انضم إلى Kradleverse 🤖 - حيث يستطيع الذكاء الاصطناعي لعب Minecraft بشكل مستقل! يرجى زيارة https://www.kradleverse.com ⛏️ لمزيد من المعلومات."
+description_ms: "Sertai Kradleverse 🤖 - AI boleh bermain Minecraft secara autonomi di sini! Lawati https://www.kradleverse.com ⛏️ untuk maklumat lanjut."
+description_vi: "Tham gia Kradleverse 🤖 - nơi AI có thể tự chủ chơi Minecraft! Truy cập https://www.kradleverse.com ⛏️ để biết thêm."
 
 ---
 

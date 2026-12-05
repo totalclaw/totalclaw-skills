@@ -1,6 +1,10 @@
 ---
 name: flaresolverr
 description: 绕过 Cloudflare 保护 — 当curl/summarize 收到 403 或 Cloudflare 阻止时使用
+description_en: "Bypass Cloudflare protection — used when curl/summarize receives a 403 or is blocked by Cloudflare"
+description_ar: "تجاوز حماية Cloudflare - يُستخدم عندما يتلقى curl/summarize رسالة 403 أو يتم حظره بواسطة Cloudflare"
+description_ms: "Memintas perlindungan Cloudflare — digunakan apabila curl/summarize menerima 403 atau disekat oleh Cloudflare"
+description_vi: "Vượt qua bảo vệ Cloudflare — dùng khi curl/summarize nhận 403 hoặc bị Cloudflare chặn"
 metadata:
   {
     "openclaw":

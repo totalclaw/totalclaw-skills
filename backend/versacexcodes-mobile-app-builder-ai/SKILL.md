@@ -2,6 +2,10 @@
 name: launchpulse
 version: 1.1.1
 description: 根据文本描述构建全栈网络和移动应用程序。创建项目、规划功能并启动快速入门构建以进行后台执行。
+description_en: "Build full-stack web and mobile applications based on textual descriptions. Create projects, plan features, and launch quickstart builds for background execution."
+description_ar: "قم ببناء تطبيقات الويب والهواتف المحمولة متكاملة بناءً على الأوصاف النصية. قم بإنشاء المشاريع وتخطيط الميزات وإطلاق تصميمات التشغيل السريع للتنفيذ في الخلفية."
+description_ms: "Bina aplikasi web dan mudah alih timbunan penuh berdasarkan penerangan teks. Cipta projek, rancang ciri dan lancarkan binaan permulaan pantas untuk pelaksanaan latar belakang."
+description_vi: "Xây dựng ứng dụng web và di động full-stack theo mô tả văn bản. Tạo dự án, lập kế hoạch tính năng và khởi chạy bản dựng khởi đầu để chạy nền."
 homepage: https://launchpulse.ai
 license: MIT
 user-invocable: true

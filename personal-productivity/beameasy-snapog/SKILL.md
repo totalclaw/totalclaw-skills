@@ -1,6 +1,10 @@
 ---
 name: snapog
 description: 通过 SnapOG API 从专业模板生成社交图像和 OG 卡。一次 API 调用 = 一张像素完美的 PNG。
+description_en: "Generate social images and OG cards from professional templates with SnapOG API. One call to API = a pixel-perfect PNG."
+description_ar: "أنشئ صورًا اجتماعية وبطاقات OG من قوالب احترافية باستخدام SnapOG API. مكالمة واحدة إلى API = صورة PNG مثالية للبيكسل."
+description_ms: "Jana imej sosial dan kad OG daripada templat profesional melalui SnapOG API. Satu panggilan API = satu PNG sempurna piksel."
+description_vi: "Tạo hình ảnh mạng xã hội và thẻ OG từ mẫu chuyên nghiệp qua SnapOG API. Một lần gọi API = một PNG hoàn hảo từng điểm ảnh."
 homepage: https://snapog.dev
 metadata: {"openclaw":{"emoji":"⚡","primaryEnv":"SNAPOG_API_KEY","requires":{"env":["SNAPOG_API_KEY"]}}}
 ---

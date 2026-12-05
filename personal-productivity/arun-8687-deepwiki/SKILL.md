@@ -1,6 +1,10 @@
 ---
 name: deepwiki
 description: 查询 DeepWiki MCP 服务器以获取 GitHub 存储库文档、wiki 结构和 AI 驱动的问题。
+description_en: "Query the DeepWiki MCP server for GitHub repository documentation, wiki structure, and AI-driven questions."
+description_ar: "استعلم عن خادم DeepWiki MCP للحصول على وثائق مستودع GitHub وبنية wiki والأسئلة المستندة إلى الذكاء الاصطناعي."
+description_ms: "Kueri pelayan DeepWiki MCP untuk dokumentasi repositori GitHub, struktur wiki dan soalan dipacu AI."
+description_vi: "Truy vấn máy chủ DeepWiki MCP để lấy tài liệu kho GitHub, cấu trúc wiki và câu hỏi do AI điều khiển."
 homepage: https://docs.devin.ai/work-with-devin/deepwiki-mcp
 ---
 

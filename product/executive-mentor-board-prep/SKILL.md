@@ -1,6 +1,10 @@
 ---
 name: "board-prep"
 description: /em -board-prep — 董事会会议准备
+description_en: "/em -board-prep — Board meeting preparation"
+description_ar: "/em -board-prep — التحضير لاجتماع مجلس الإدارة"
+description_ms: "/em -board-prep — Persediaan mesyuarat lembaga pengarah"
+description_vi: "/em -board-prep — Chuẩn bị họp hội đồng quản trị"
 
 ---
 

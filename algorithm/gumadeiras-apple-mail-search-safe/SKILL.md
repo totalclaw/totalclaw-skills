@@ -1,6 +1,10 @@
 ---
 name: apple-mail-search
 description: macOS 上的 Apple Mail 搜索具有快速元数据和全文查找功能。用于按主题/发件人/收件人/日期在 Mail.app 中查找邮件、打开邮件以及阅读全文。
+description_en: "Apple Mail search on macOS features fast metadata and full-text lookup capabilities. Use to find messages in Mail.app by subject/sender/recipient/date, open messages, and read the full text."
+description_ar: "يتميز بحث Apple Mail على macOS ببيانات وصفية سريعة وإمكانات بحث عن النص الكامل. يُستخدم للعثور على الرسائل في Mail.app حسب الموضوع/المرسل/المستلم/التاريخ، وفتح الرسائل، وقراءة النص الكامل."
+description_ms: "Carian Apple Mail pada macOS mempunyai carian metadata pantas dan carian teks penuh. Digunakan untuk mencari e-mel mengikut subjek/pengirim/penerima/tarikh dalam Mail.app, membuka e-mel dan membaca teks penuh."
+description_vi: "Tìm kiếm Apple Mail trên macOS có tính năng tìm nhanh siêu dữ liệu và toàn văn. Dùng để tìm email theo chủ đề/người gửi/người nhận/ngày trong Mail.app, mở email và đọc toàn văn."
 homepage: https://clawdhub.com/gumadeiras/apple-mail-search-safe
 repository: https://github.com/gumadeiras/fruitmail-cli
 metadata: {"clawdbot":{"emoji":"📧","requires":{"bins":["fruitmail"]},"install":[{"id":"node","kind":"node","package":"apple-mail-search-cli","bins":["fruitmail"],"label":"Install fruitmail CLI (npm)"}]}}

@@ -2,6 +2,10 @@
 name: apple-hig
 description: |
   遵循 Apple 人机界面指南设计 iOS、macOS、watchOS、tvOS 和 VisionOS 应用程序的专家指南。在构建 Apple 平台应用程序或界面、实现 SF Symbols、使用 iOS 组件进行设计、遵循辅助功能指南或创建本机 Apple 体验时使用。涵盖设计原则、模式、组件、排版、颜色、布局、导航和特定于平台的约定。
+description_en: "Expert guidance for designing iOS, macOS, watchOS, tvOS, and VisionOS apps following Apple Human Interface Guidelines. Use when building Apple platform apps or interfaces, implementing SF Symbols, designing with iOS components, following accessibility guidelines, or creating native Apple experiences. Covers design principles, patterns, components, typography, color, layout, navigation, and platform-specific conventions."
+description_ar: "دليل خبير لتصميم تطبيقات iOS و macOS وwatchOS وtvOS وVisionOS وفق إرشادات واجهة Apple البشرية. يُستخدم عند بناء تطبيقات أو واجهات لمنصات Apple، أو تنفيذ SF Symbols، أو التصميم بمكونات iOS، أو اتباع إرشادات إمكانية الوصول، أو إنشاء تجارب Apple أصلية. يغطي مبادئ التصميم والأنماط والمكونات والطباعة والألوان والتخطيط والتنقل والاصطلاحات الخاصة بكل منصة."
+description_ms: "Panduan Pakar untuk mereka bentuk aplikasi iOS, macOS, watchOS, tvOS dan VisionOS mengikut Garis Panduan Antara Muka Manusia Apple. Gunakan semasa membina aplikasi atau antara muka platform Apple, melaksanakan SF Symbols, mereka bentuk dengan komponen iOS, mematuhi garis panduan kebolehcapaian atau mencipta pengalaman Apple asli. Merangkumi prinsip reka bentuk, corak, komponen, tipografi, warna, susun atur, navigasi dan konvensyen khusus platform."
+description_vi: "Hướng dẫn thiết kế ứng dụng iOS, macOS, watchOS, tvOS và VisionOS theo Hướng dẫn giao diện người dùng Apple. Dùng khi xây dựng ứng dụng hoặc giao diện nền tảng Apple, triển khai SF Symbols, thiết kế với thành phần iOS, tuân thủ hướng dẫn trợ năng hoặc tạo trải nghiệm Apple bản địa. Bao gồm nguyên tắc thiết kế, mẫu, thành phần, kiểu chữ, màu sắc, bố cục, điều hướng và quy ước riêng theo nền tảng."
 
 ---
 

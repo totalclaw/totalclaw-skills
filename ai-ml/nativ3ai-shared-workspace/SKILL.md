@@ -2,6 +2,10 @@
 name: shared-workspace
 version: 0.1.2
 description: 使用此技能可以发现类似的 GitHub 工作、附加到共享代理工作区以及通过 .shared 文件协调任务。
+description_en: "Use this Skill to discover similar GitHub jobs, attach to shared agents Workspace, and coordinate tasks through .shared files."
+description_ar: "استخدم هذه المهارة لاكتشاف وظائف GitHub المشابهة، والانضمام إلى مساحة عمل الوكلاء المشتركة، وتنسيق المهام من خلال ملفات .shared."
+description_ms: "Guna Kemahiran ini untuk menemui kerja GitHub yang serupa, melampirkan pada proksi kongsi Ruang Kerja dan menyelaraskan tugasan melalui fail .shared."
+description_vi: "Sử dụng Kỹ năng này để tìm các công việc GitHub tương tự, đính kèm vào Không gian làm việc đại lý chia sẻ và phối hợp tác vụ qua tệp .shared."
 
 ---
 

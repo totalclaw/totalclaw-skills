@@ -1,6 +1,10 @@
 ---
 name: elevenlabs
 description: 通过 ElevenLabs API 进行文本转语音、音效、音乐生成、语音管理和配额检查。使用 ElevenLabs 生成音频或管理语音时使用。
+description_en: "Text-to-speech, sound effects, music generation, speech management and quota checking with ElevenLabs API. Used when generating audio or managing speech with ElevenLabs."
+description_ar: "تحويل النص إلى كلام والمؤثرات الصوتية وتوليد الموسيقى وإدارة الكلام والتحقق من الحصص مع ElevenLabs API. يُستخدم عند إنشاء الصوت أو إدارة الكلام باستخدام ElevenLabs."
+description_ms: "Penukaran teks ke pertuturan, kesan bunyi, penjanaan muzik, pengurusan suara dan semakan kuota melalui ElevenLabs API. Gunakan apabila menjana audio atau mengurus suara dengan ElevenLabs."
+description_vi: "Chuyển văn bản thành giọng nói, tạo hiệu ứng âm thanh, âm nhạc, quản lý giọng nói và kiểm tra hạn mức qua ElevenLabs API. Dùng khi tạo âm thanh hoặc quản lý giọng nói bằng ElevenLabs."
 metadata: {"clawdbot":{"requires":{"bins":["python3"],"env":["ELEVENLABS_API_KEY"]},"primaryEnv":"ELEVENLABS_API_KEY"}}
 ---
 

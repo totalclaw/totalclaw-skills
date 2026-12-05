@@ -1,6 +1,10 @@
 ---
 name: bird
 description: X/Twitter CLI 用于通过 cookie 或 Sweetistics 阅读、搜索和发布。
+description_en: "X/Twitter CLI for reading, searching and posting via cookies or Sweetistics."
+description_ar: "X/Twitter CLI للقراءة والبحث والنشر عبر ملفات تعريف الارتباط أو Sweetistics."
+description_ms: "X/Twitter CLI untuk membaca, mencari dan menyiarkan melalui cookie atau Sweetistics."
+description_vi: "X/Twitter CLI để đọc, tìm kiếm và đăng bài qua cookie hoặc Sweetistics."
 homepage: https://bird.fast
 metadata: {"clawdbot":{"emoji":"🐦","requires":{"bins":["bird"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/bird","bins":["bird"],"label":"Install bird (brew)"}]}}
 ---

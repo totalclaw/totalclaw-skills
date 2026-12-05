@@ -1,6 +1,10 @@
 ---
 name: semver-helper
 description: 语义版本控制 2.0.0 参考指南。用于选择 MAJOR、MINOR 或 PATCH 版本升级的快速决策树和示例。
+description_en: "Semantic Versioning 2.0.0 Reference Guide. Quick decision tree and example for selecting MAJOR, MINOR or PATCH version upgrade."
+description_ar: "الإصدار الدلالي 2.0.0 الدليل المرجعي. شجرة قرارات سريعة ومثال لاختيار ترقية الإصدار الرئيسي أو الثانوي أو التصحيح."
+description_ms: "Panduan rujukan Kawalan Versi Semantik 2.0.0. Pokok keputusan pantas dan contoh untuk memilih naik taraf versi MAJOR, MINOR atau PATCH."
+description_vi: "Hướng dẫn tham khảo Kiểm soát phiên bản ngữ nghĩa 2.0.0. Cây quyết định nhanh và ví dụ để chọn nâng cấp phiên bản MAJOR, MINOR hoặc PATCH."
 author: Gelmir
 tags: [semver, versioning, release]
 ---

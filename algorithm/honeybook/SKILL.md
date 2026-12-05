@@ -2,6 +2,14 @@
 name: honeybook
 description: |
   当用户询问 HoneyBook 客户端门户数据时，应使用此技能。触发诸如“检查 HoneyBook”、“签署合同”、“支付发票”、“HoneyBook 供应商”、“未签署的合同”、“开具发票”等短语，或任何涉及婚礼供应商合同、发票、小册子、提案或通过 HoneyBook 付款的请求。
+description_en: >-
+  Use this skill when the user asks about HoneyBook client portal data. Triggers on phrases like "check HoneyBook," "sign contract," "pay invoice," "HoneyBook vendors," "unsigned contracts," "send invoice," or any request involving wedding vendor contracts, invoices, brochures, proposals, or payments through HoneyBook.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يسأل المستخدم عن بيانات بوابة عملاء HoneyBook. تُفعّل عبارات مثل "تحقق من HoneyBook" أو "توقيع عقد" أو "دفع فاتورة" أو "مورد HoneyBook" أو "عقود غير موقعة" أو "إصدار فاتورة"، أو أي طلب يتعلق بعقود موردي حفلات الزفاف أو الفواتير أو الكتيبات أو العروض أو الدفع عبر HoneyBook.
+description_ms: >-
+  Apabila pengguna bertanya tentang data portal pelanggan HoneyBook, Kemahiran ini harus digunakan. Mencetuskan frasa seperti "semak HoneyBook", "tandatangan kontrak", "bayar invois", "vendor HoneyBook", "kontrak yang belum ditandatangani", "keluarkan invois", atau sebarang permintaan berkaitan kontrak vendor perkahwinan, invois, risalah, cadangan atau pembayaran melalui HoneyBook.
+description_vi: >-
+  Khi người dùng hỏi về dữ liệu cổng thông tin khách hàng HoneyBook, nên dùng Kỹ năng này. Kích hoạt các cụm từ như "kiểm tra HoneyBook", "ký hợp đồng", "thanh toán hóa đơn", "nhà cung cấp HoneyBook", "hợp đồng chưa ký", "xuất hóa đơn", hoặc bất kỳ yêu cầu nào liên quan đến hợp đồng nhà cung cấp đám cưới, hóa đơn, tài liệu quảng cáo, đề xuất hoặc thanh toán qua HoneyBook.
 
 ---
 

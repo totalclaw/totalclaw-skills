@@ -11,6 +11,13 @@ description: |
   2. 研究公司和行业
   3. 寻找创始人/员工背景
   4. 生成包含详细研究的综合咖啡聊天手册
+description_en: >-
+  Generate a personalized coffee chat playbook for networking conversations. Use when: - A user wants to prepare for a coffee chat with someone they met on LinkedIn - They need to gather intelligence about a professional contact before a meeting - Creating a conversation guide for a networking meeting Triggers: "coffee chat," "networking prep," "coffee chat prep," "chat playbook," "meeting prep" This skill: 1. Collects the target person's name and LinkedIn URL 2. Researches the company and industry 3. Finds founder/employee backgrounds 4. Generates a comprehensive coffee chat playbook with detailed research
+description_ar: >-
+  توليد دليل محادثة قهوة مخصص للمحادثات الشبكية. يُستخدم عندما: - يريد المستخدم التحضير لمحادثة قهوة مع شخص تعرّف عليه على LinkedIn - يحتاج إلى جمع معلومات استخباراتية عن جهة اتصال مهنية قبل الاجتماع - إنشاء دليل محادثة لاجتماعات الشبكة المحفزات: "محادثة قهوة"، "تحضير الشبكة"، "تحضير محادثة القهوة"، "دليل المحادثة"، "تحضير الاجتماع" هذه المهارة: 1. تجمع اسم الشخص المستهدف و URL LinkedIn 2. تبحث في الشركة والصناعة 3. تبحث عن خلفية المؤسسين/الموظفين 4. تولد دليل محادثة قهوة شامل مع بحث مفصل
+description_ms: "Hasilkan buku panduan kopi chat peribadi untuk Sembang rangkaian. Gunakan apabila: - Pengguna ingin bersedia untuk kopi chat dengan seseorang yang dikenali di LinkedIn - Perlu mengumpul risikan tentang kenalan profesional sebelum mesyuarat - Mencipta panduan Sembang untuk mesyuarat rangkaian Pencetus: 'kopi chat', 'persediaan rangkaian', 'persediaan kopi chat', 'buku panduan chat', 'persediaan mesyuarat' Kemahiran ini: 1. Kumpul nama dan URL LinkedIn orang sasaran 2. Kaji syarikat dan industri 3. Cari latar belakang pengasas/Pekerja 4. Hasilkan buku panduan kopi chat komprehensif dengan penyelidikan terperinci"
+description_vi: >-
+  Tạo sổ tay trò chuyện cà phê cá nhân hóa cho Trò chuyện mạng lưới. Dùng khi: - Người dùng muốn chuẩn bị trò chuyện cà phê với người quen trên LinkedIn - Cần thu thập thông tin về liên hệ chuyên môn trước cuộc gặp - Tạo hướng dẫn Trò chuyện cho cuộc họp mạng lưới Từ khóa: "trò chuyện cà phê", "chuẩn bị giao lưu", "chuẩn bị trò chuyện cà phê", "sổ tay trò chuyện", "chuẩn bị cuộc họp" Kỹ năng này: 1. Thu thập tên và LinkedIn URL của người mục tiêu 2. Nghiên cứu công ty và ngành 3. Tìm thông tin nền của nhà sáng lập/Nhân viên 4. Tạo sổ tay trò chuyện cà phê toàn diện kèm nghiên cứu chi tiết
 
 ---
 

@@ -8,6 +8,14 @@ description: |
   事件、书籍/展览、想法或公司。触发短语：“记住”、“注意”、
   “见过这个人”、“拜访过”、“玩过”、“我了解什么”等。
   对于命名实体，大脑条目优先于每日日志。
+description_en: >-
+  Personal knowledge base for capturing and retrieving information about people, places, restaurants, games, technology, events, media, ideas, and organizations. Use when the user mentions a person, place, restaurant, landmark, game, device, event, book/exhibition, idea, or company. Trigger phrases: "remember", "note", "met this person", "visited", "played", "what do I know about", etc. For named entities, brain entries take precedence over daily logs.
+description_ar: >-
+  قاعدة معرفة شخصية لالتقاط واسترجاع المعلومات عن الأشخاص والأماكن والمطاعم والألعاب والتقنيات والفعاليات والوسائط والأفكار والمؤسسات. استخدمها عندما يذكر المستخدم شخصًا أو مكانًا أو مطعمًا أو معلمًا أو لعبة أو جهازًا أو حدثًا أو كتابًا/معرضًا أو فكرة أو شركة. عبارات محفزة: "تذكّر"، "لاحظ"، "قابلت هذا الشخص"، "زرت"، "لعبت"، "ماذا أعرف عن" وغيرها. بالنسبة للكيانات المسماة، تُقدَّم مدخلات العقل على السجلات اليومية.
+description_ms: >-
+  Pangkalan pengetahuan peribadi untuk menangkap dan mendapatkan semula maklumat tentang orang, tempat, restoran, permainan, teknologi, acara, media, idea dan organisasi. Masa penggunaan: apabila pengguna menyebut orang, tempat, restoran, mercu tanda, permainan, peranti, acara, buku/pameran, idea atau syarikat. Frasa pencetus: "ingat", "ambil perhatian", "pernah jumpa orang ini", "pernah melawat", "pernah bermain", "apa yang saya tahu" dan sebagainya. Untuk entiti bernama, entri Otak diutamakan berbanding log harian.
+description_vi: >-
+  Cơ sở tri thức cá nhân để ghi lại và truy xuất thông tin về người, địa điểm, nhà hàng, trò chơi, công nghệ, sự kiện, phương tiện, ý tưởng và tổ chức. Dùng khi: người dùng đề cập đến người, địa điểm, nhà hàng, địa danh, trò chơi, thiết bị, sự kiện, sách/triển lãm, ý tưởng hoặc công ty. Cụm từ kích hoạt: "nhớ", "lưu ý", "đã gặp người này", "đã ghé thăm", "đã chơi", "tôi biết gì về", v.v. Với thực thể có tên, mục Bộ não được ưu tiên hơn nhật ký hàng ngày.
 setup: |
   This skill uses OpenClaw's built-in memory_search and memory_get tools for
   search and retrieval — no external dependencies required.

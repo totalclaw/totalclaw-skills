@@ -1,6 +1,10 @@
 ---
 name: "contract-and-proposal-writer"
 description: 合同和提案撰写者
+description_en: "Contract and Proposal Writer"
+description_ar: "كاتب العقود والمقترحات"
+description_ms: "Penulis kontrak dan cadangan"
+description_vi: "Người soạn thảo hợp đồng và đề xuất"
 
 ---
 

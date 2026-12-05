@@ -1,6 +1,10 @@
 ---
 name: eachlabs-video-generation
 description: 使用 EachLabs AI 模型根据文本提示、图像或参考输入生成新视频。支持文本转视频、图像转视频、转场、动作控制、头部说话和头像生成。当用户想要创建新的视频内容时使用。要编辑现有视频，请参阅eachlabs-video-edit。
+description_en: "Use EachLabs AI models to generate new videos based on text prompts, images, or reference input. Supports text-to-video, image-to-video, transitions, motion control, head talking and avatar generation. Used when the user wants to create new video content. To edit an existing video, see eachlabs-video-edit."
+description_ar: "استخدم نماذج EachLabs AI لإنشاء مقاطع فيديو جديدة بناءً على المطالبات النصية أو الصور أو الإدخال المرجعي. يدعم تحويل النص إلى فيديو، والصورة إلى الفيديو، والانتقالات، والتحكم في الحركة، والتحدث بالرأس وتوليد الصورة الرمزية. يستخدم عندما يريد المستخدم إنشاء محتوى فيديو جديد. لتحرير مقطع فيديو موجود، راجع everylabs-video-edit."
+description_ms: "Jana video baharu daripada gesaan teks, imej atau input rujukan menggunakan model EachLabs AI. Menyokong teks-ke-video, imej-ke-video, peralihan, kawalan gerakan, kepala bercakap dan penjanaan avatar. Gunakan apabila pengguna ingin mencipta kandungan video baharu. Untuk mengedit video sedia ada, rujuk eachlabs-video-edit."
+description_vi: "Tạo video mới từ lời nhắc văn bản, hình ảnh hoặc đầu vào tham chiếu bằng mô hình EachLabs AI. Hỗ trợ văn bản thành video, hình ảnh thành video, chuyển cảnh, điều khiển chuyển động, đầu nói và tạo hình đại diện. Dùng khi người dùng muốn tạo nội dung video mới. Để chỉnh sửa video hiện có, hãy xem eachlabs-video-edit."
 metadata:
   author: eachlabs
   version: "1.0"

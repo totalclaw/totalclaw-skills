@@ -1,6 +1,10 @@
 ---
 name: relationship
 description: 计算两点之间的空间关系，包括距离、方向、行程时间和人类可读的描述。当您需要了解位置之间的相互关系时使用。
+description_en: "Computes the spatial relationship between two points, including distance, direction, travel time, and human-readable description. Use when you need to understand how locations relate to each other."
+description_ar: "يحسب العلاقة المكانية بين نقطتين، بما في ذلك المسافة والاتجاه ووقت السفر والوصف الذي يمكن للإنسان قراءته. يُستخدم عندما تحتاج إلى فهم كيفية ارتباط المواقع ببعضها البعض."
+description_ms: "Kira hubungan spatial antara dua titik, termasuk jarak, arah, masa perjalanan dan penerangan yang boleh dibaca manusia. Gunakan apabila anda perlu memahami hubungan antara lokasi."
+description_vi: "Tính quan hệ không gian giữa hai điểm, bao gồm khoảng cách, hướng, thời gian di chuyển và mô tả dễ đọc cho con người. Dùng khi bạn cần hiểu mối quan hệ giữa các vị trí."
 metadata: {"clawdbot":{"emoji":"📐","requires":{"env":["CAMINO_API_KEY"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

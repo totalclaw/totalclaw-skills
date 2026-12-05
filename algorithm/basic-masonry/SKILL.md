@@ -1,6 +1,10 @@
 ---
 name: basic-masonry
 description: 家庭和房地产项目的基础砖石和具体技能。当有人需要浇筑混凝土板、建造挡土墙、砌砖或砌块、修复破裂的混凝土或建造室外结构时使用。
+description_en: "Foundation masonry and concrete skills for home and real estate projects. Used when someone needs to pour a concrete slab, build a retaining wall, lay bricks or blocks, repair cracked concrete, or build an outdoor structure."
+description_ar: "مهارات أساسية في أعمال البناء والخرسانة للمنازل والمشاريع العقارية. يُستخدم عندما يحتاج شخص ما إلى صب بلاطة خرسانية، أو بناء جدار استنادي، أو وضع الطوب أو الكتل، أو إصلاح الخرسانة المتشققة، أو بناء هيكل خارجي."
+description_ms: "Bata asas dan Kemahiran khusus untuk projek rumah dan hartanah. Digunakan apabila seseorang perlu menuang papak konkrit, membina dinding penahan, memasang bata atau blok, membaiki konkrit yang retak atau membina struktur luar."
+description_vi: "Gạch đá cơ bản và Kỹ năng cụ thể cho các dự án nhà ở và bất động sản. Sử dụng khi ai đó cần đổ tấm bê tông, xây tường chắn, xây gạch hoặc khối, sửa chữa bê tông nứt hoặc xây dựng kết cấu ngoài trời."
 metadata:
   category: skills
   tagline: >-

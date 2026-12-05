@@ -1,6 +1,10 @@
 ---
 name: kibibot
 description: Create tokens on-chain, check fee earnings, check Kibi Credit balance, trigger agent credit reload, and interact with KibiBot's Agent API and Kibi LLM Gateway. Use when asked to create a token via KibiBot, check fee earnings across chains and platforms, check KibiBot Kibi Credit balance, check daily token creation quota, reload credits from trading wallet, or make LLM calls through KibiBot's gateway.
+description_zh: "在链上创建代币、查看手续费收益、查看 Kibi Credit 余额、触发代理额度充值，并与 KibiBot 的 Agent API 和 Kibi LLM Gateway 交互。当被要求通过 KibiBot 创建代币、查看跨链和跨平台的手续费收益、查看 KibiBot Kibi Credit 余额、查看每日代币创建配额、从交易钱包充值额度或通过 KibiBot 的网关进行 LLM 调用时使用。"
+description_ar: "إنشاء رموز مميزة على السلسلة، والتحقق من أرباح الرسوم، والتحقق من رصيد Kibi Credit، وتفعيل إعادة تحميل رصيد الوكيل، والتفاعل مع واجهة Agent API الخاصة بـ KibiBot وبوابة Kibi LLM Gateway. يُستخدم عند طلب إنشاء رمز مميز عبر KibiBot، أو التحقق من أرباح الرسوم عبر السلاسل والمنصات، أو التحقق من رصيد Kibi Credit في KibiBot، أو التحقق من الحصة اليومية لإنشاء الرموز المميزة، أو إعادة تحميل الرصيد من محفظة التداول، أو إجراء استدعاءات LLM عبر بوابة KibiBot."
+description_ms: "Cipta token dalam rantaian, semak pendapatan yuran, semak baki Kibi Credit, cetuskan muat semula kredit ejen dan berinteraksi dengan Agent API KibiBot serta Kibi LLM Gateway. Gunakan apabila diminta mencipta token melalui KibiBot, menyemak pendapatan yuran merentas rantaian dan platform, menyemak baki Kibi Credit KibiBot, menyemak kuota penciptaan token harian, memuat semula kredit daripada dompet dagangan atau membuat panggilan LLM melalui gateway KibiBot."
+description_vi: "Tạo token on-chain, kiểm tra thu nhập phí, kiểm tra số dư Kibi Credit, kích hoạt nạp lại tín dụng agent và tương tác với Agent API cùng Kibi LLM Gateway của KibiBot. Dùng khi được yêu cầu tạo token qua KibiBot, kiểm tra thu nhập phí trên các chuỗi và nền tảng, kiểm tra số dư Kibi Credit của KibiBot, kiểm tra hạn mức tạo token hàng ngày, nạp lại tín dụng từ ví giao dịch hoặc thực hiện gọi LLM qua gateway của KibiBot."
 ---
 
 # KibiBot Skill

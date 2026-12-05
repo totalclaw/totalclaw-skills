@@ -2,6 +2,10 @@
 name: mantis-manager
 description: |
   通过官方 Mantis REST API 管理 Mantis Bug Tracker（问题、项目、用户、过滤器、配置）。支持对问题、项目、用户、附件、注释、标签、关系和配置管理的完整 CRUD 操作。具有上下文感知基本 URL 和令牌解析的动态实例切换功能。
+description_en: "Manage Mantis Bug Tracker (issues, projects, users, filters, config) through the official Mantis REST API. Supports full CRUD operations on issues, projects, users, attachments, notes, tags, relationships, and config management. Dynamic instance switching with context-aware base URL and token resolution."
+description_ar: "يدير Mantis Bug Tracker (المشكلات والمشاريع والمستخدمون والفلاتر والإعدادات) عبر Mantis REST API الرسمي. يدعم عمليات CRUD الكاملة للمشكلات والمشاريع والمستخدمين والمرفقات والتعليقات والوسوم والعلاقات وإدارة الإعدادات. تبديل ديناميكي للمثيلات مع URL أساسي واعٍ بالسياق وتحليل الرموز."
+description_ms: "Urus Mantis Bug Tracker (isu, projek, pengguna, penapis, konfigurasi) melalui Mantis REST API rasmi. Menyokong operasi CRUD penuh untuk isu, projek, pengguna, lampiran, komen, tag, hubungan dan pengurusan konfigurasi. Fungsi pertukaran instans dinamik dengan URL asas sedar konteks dan penyelesaian token."
+description_vi: "Quản lý Mantis Bug Tracker (vấn đề, dự án, người dùng, bộ lọc, cấu hình) thông qua API Mantis REST chính thức. Hỗ trợ thao tác CRUD đầy đủ đối với vấn đề, dự án, người dùng, tệp đính kèm, chú thích, thẻ, quan hệ và quản lý cấu hình. Tính năng chuyển đổi phiên bản động với URL cơ bản nhận biết ngữ cảnh và phân giải mã thông báo."
 homepage: https://www.mantisbt.org/
 metadata: {"openclaw":{"emoji":"🐞","requires":{"env":["MANTIS_BASE_URL","MANTIS_API_TOKEN"]},"primaryEnv":"MANTIS_API_TOKEN"}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: business-card-generation
 description: "使用每个::sense AI 生成专业名片。创建专为标准 3.5 x 2 英寸尺寸打印而优化的企业、创意、简约、奢华和专业名片。"
+description_en: "Generate professional business cards using every ::sense AI. Create corporate, creative, minimalist, luxury and professional business cards optimized for printing in the standard 3.5 x 2 inch size."
+description_ar: "قم بإنشاء بطاقات عمل احترافية باستخدام كل ::sense AI. قم بإنشاء بطاقات عمل مؤسسية وإبداعية وبسيطة وفاخرة واحترافية مُحسَّنة للطباعة بالحجم القياسي 3.5 × 2 بوصة."
+description_ms: "Jana kad perniagaan profesional dengan setiap::sense AI. Cipta kad korporat, kreatif, minimalis, mewah dan profesional yang dioptimumkan untuk dicetak dalam saiz standard 3.5 x 2 inci."
+description_vi: "Tạo danh thiếp chuyên nghiệp bằng AI của mỗi::sense. Tạo danh thiếp doanh nghiệp, sáng tạo, tối giản, sang trọng và chuyên nghiệp được tối ưu hóa để in theo kích thước tiêu chuẩn 3,5 x 2 inch."
 metadata:
   author: eachlabs
   version: "1.0"

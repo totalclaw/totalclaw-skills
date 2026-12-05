@@ -2,6 +2,10 @@
 name: peloton-stats
 description: |
   获取并报告 Peloton 骑行锻炼统计数据。当用户想要查看他们的 Peloton 锻炼数据、每周骑行统计数据、骑行历史或表现指标时使用。直接点击 Peloton API（无依赖性）来提取骑行锻炼的总骑行次数、持续时间、卡路里、输出/功率和教练数据。
+description_en: "Fetch and report Peloton cycling workout stats. Use when the user wants to see their Peloton workout data, weekly cycling stats, ride history, or performance metrics. Hits the Peloton API directly (no dependencies) to extract total ride count, duration, calories, output/power, and instructor data for cycling workouts."
+description_ar: "احصل على إحصاءات تمارين ركوب Peloton وأبلغ عنها. استخدمها عندما يريد المستخدم عرض بيانات تمارين Peloton أو إحصاءات الركوب الأسبوعية أو سجل الركوب أو مقاييس الأداء. استعلم مباشرة من Peloton API (بدون اعتماديات) لاستخراج إجمالي عدد جلسات الركوب والمدة والسعرات والخرج/القدرة وبيانات المدرب."
+description_ms: "Dapatkan dan laporkan statistik senaman berbasikal Peloton. Gunakan apabila pengguna ingin melihat data senaman Peloton mereka, statistik berbasikal mingguan, sejarah berbasikal atau metrik prestasi. Klik terus API Peloton (tanpa kebergantungan) untuk mengekstrak jumlah bilangan berbasikal, tempoh, kalori, output/kuasa dan data jurulatih."
+description_vi: "Lấy và báo cáo số liệu thống kê bài tập đạp xe Peloton. Dùng khi người dùng muốn xem dữ liệu bài tập Peloton, thống kê đạp xe hàng tuần, lịch sử đạp xe hoặc chỉ số hiệu suất. Nhấp trực tiếp vào Peloton API (không phụ thuộc) để trích xuất tổng số lần đạp xe, thời lượng, calo, công suất/đầu ra và dữ liệu huấn luyện viên."
 user-invocable: true
 metadata:
   openclaw:

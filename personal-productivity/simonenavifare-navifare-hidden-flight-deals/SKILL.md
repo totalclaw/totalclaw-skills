@@ -1,6 +1,10 @@
 ---
 name: navifare-flight-validator
 description: 使用 Navifare 验证并比较多个预订网站的航班价格。当用户从任何预订网站（Skyscanner、Kayak 等）分享航班价格或上传航班屏幕截图以查找更优惠的价格时触发。返回带有来自多个提供商的预订链接的排名结果。
+description_en: "Use Navifare to verify and compare flight prices across multiple booking sites. Triggered when a user shares a flight price from any booking website (Skyscanner, Kayak, etc.) or uploads a screenshot of a flight to find a better price. Returns ranked results with booking links from multiple providers."
+description_ar: "استخدم Navifare للتحقق من أسعار رحلات الطيران ومقارنتها عبر مواقع الحجز المتعددة. يتم تشغيله عندما يشارك المستخدم سعر رحلة الطيران من أي موقع ويب للحجز (Skyscanner أو Kayak وما إلى ذلك) أو يقوم بتحميل لقطة شاشة لرحلة طيران للعثور على سعر أفضل. إرجاع النتائج المرتبة مع روابط الحجز من مقدمي خدمات متعددين."
+description_ms: "Sahkan dan bandingkan harga penerbangan merentas berbilang laman tempahan menggunakan Navifare. Dicetuskan apabila pengguna berkongsi harga penerbangan daripada mana-mana laman tempahan (Skyscanner, Kayak, dll.) atau memuat naik tangkapan skrin penerbangan untuk mencari harga yang lebih baik. Mengembalikan hasil berperingkat dengan pautan tempahan daripada berbilang penyedia."
+description_vi: "Xác minh và so sánh giá vé máy bay từ nhiều trang đặt vé bằng Navifare. Kích hoạt khi người dùng chia sẻ giá vé từ bất kỳ trang đặt vé nào (Skyscanner, Kayak, v.v.) hoặc tải lên ảnh chụp màn hình chuyến bay để tìm giá tốt hơn. Trả về kết quả xếp hạng kèm liên kết đặt vé từ nhiều nhà cung cấp."
 license: MIT
 compatibility: Requires Navifare MCP server configured. Access to mcp__navifare-mcp tools required.
 metadata:

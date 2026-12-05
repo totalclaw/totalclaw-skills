@@ -1,6 +1,10 @@
 ---
 name: claw-multi-agent
 description: 面向 OpenClaw 的多智能体并行编排。将多个 AI 代理作为团队启动——并行调研、多模型对比、代码流水线。已验证可节省 50-65% 的时间。触发词：multi-agent, parallel agents, swarm, spawn multiple agents, parallel research, compare models, deep research, comprehensive research, detailed investigation, thorough analysis, research multiple topics, 多智能体, 多个Agent, 并行调研, 并行搜索, 同时搜索, 同时调研, 深度调研, 详细调研, 全面调研, 深度研究, 详细检索, 多角度分析, 全面分析, 多个模型, 让多个AI, 分别搜索, 同时搜索, 组建团队, Agent小队, 多Agent.
+description_en: "Multi-agent parallel orchestration for TotalClaw. Launch several AI agents as a team: parallel research, multi-model comparison, code pipelines. Verified to save 50–65% of the time. Triggers: multi-agent, parallel agents, swarm, spawn multiple agents, parallel research, compare models, deep research, comprehensive research, thorough analysis, research multiple topics."
+description_ar: "تنسيق متوازٍ لعدة وكلاء في TotalClaw: شغّل عدة وكلاء ذكاء اصطناعي كفريق واحد للبحث المتوازي ومقارنة النماذج المتعددة وخطوط معالجة الشيفرة. ثبت أنه يوفّر 50–65% من الوقت. كلمات التشغيل: multi-agent وparallel agents وswarm وparallel research وcompare models وdeep research."
+description_ms: "Orkestrasi selari berbilang ejen untuk TotalClaw. Lancarkan beberapa ejen AI sebagai satu pasukan: penyelidikan selari, perbandingan berbilang model, saluran paip kod. Terbukti menjimatkan 50–65% masa. Kata pencetus: multi-agent, parallel agents, swarm, parallel research, compare models, deep research."
+description_vi: "Điều phối song song nhiều tác tử cho TotalClaw. Khởi chạy nhiều tác tử AI như một nhóm: nghiên cứu song song, so sánh nhiều mô hình, quy trình xử lý mã. Đã kiểm chứng tiết kiệm 50–65% thời gian. Từ khóa kích hoạt: multi-agent, parallel agents, swarm, parallel research, compare models, deep research."
 ---
 
 # claw-multi-agent 🐝

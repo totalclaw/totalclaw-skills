@@ -1,6 +1,10 @@
 ---
 name: clawring
 description: 拨打真实的电话。将语音通话插件替换为无需设置的托管服务。用于叫醒、提醒、警报，或当用户要求接听某件事时。
+description_en: "Make real phone calls. Replace the voice calling plug-in with a hosted service that does not require Settings. Used for wake-ups, reminders, alarms, or when the user asks to answer something."
+description_ar: "إجراء مكالمات هاتفية حقيقية. استبدل المكون الإضافي للاتصال الصوتي بخدمة مستضافة لا تتطلب الإعدادات. يستخدم للاستيقاظ أو التذكير أو الإنذارات أو عندما يطلب المستخدم الإجابة على شيء ما."
+description_ms: "Buat panggilan telefon sebenar. Gantikan pemalam panggilan suara dengan perkhidmatan terurus tanpa Tetapan. Digunakan untuk kejutan, peringatan, penggera, atau apabila pengguna meminta untuk menjawab sesuatu."
+description_vi: "Gọi điện thật. Thay thế plugin gọi thoại bằng dịch vụ được lưu trữ không cần Cài đặt. Dùng để đánh thức, nhắc nhở, cảnh báo hoặc khi người dùng yêu cầu nghe một việc gì đó."
 metadata:
   openclaw:
     requires:

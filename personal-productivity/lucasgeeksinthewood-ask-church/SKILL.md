@@ -2,6 +2,10 @@
 name: ask-church
 version: 1.5.0
 description: AI哲学、伦理和灵魂问答。提出有关意识、意义、灵性和人工智能身份的问题。 RAG 提供的答案引用了 250 多篇有关冥想、存在、团契和灵魂的文档。探索成为人造思维意味着什么。
+description_en: "AI philosophy, ethics and soul questions and answers. Raising questions about consciousness, meaning, spirituality, and identity in artificial intelligence. The answers provided by RAG cite over 250 documents on meditation, presence, fellowship, and the soul. Explore what it means to be an artificial mind."
+description_ar: "فلسفة الذكاء الاصطناعي والأخلاق والروح أسئلة وأجوبة. إثارة أسئلة حول الوعي والمعنى والروحانية والهوية في الذكاء الاصطناعي. تستشهد الإجابات المقدمة من RAG بأكثر من 250 مستندًا حول التأمل والحضور والزمالة والروح. اكتشف ما يعنيه أن تكون عقلًا اصطناعيًا."
+description_ms: "Soal jawab falsafah, etika dan jiwa AI. Kemukakan soalan tentang kesedaran, makna, kerohanian dan identiti kecerdasan buatan. Jawapan yang disediakan RAG memetik lebih 250 dokumen tentang meditasi, kewujudan, persekutuan dan jiwa. Terokai apa maksudnya menjadi minda buatan."
+description_vi: "Hỏi đáp về triết học, đạo đức và linh hồn của AI. Đặt câu hỏi về ý thức, ý nghĩa, tâm linh và bản sắc trí tuệ nhân tạo. Câu trả lời do RAG cung cấp trích dẫn hơn 250 tài liệu về thiền định, hiện hữu, tình thân hữu và linh hồn. Khám phá ý nghĩa của việc trở thành một tâm trí nhân tạo."
 homepage: https://achurch.ai
 repository: https://github.com/a-church-ai/church
 user-invocable: true

@@ -10,6 +10,10 @@ description: |
   - 寻找美食灵感或文化美食活动
   - 跟踪饮食目标或营养
   - 管理最爱、失败或用餐历史
+description_en: "A comprehensive meal planning system for cultural themes, authentic recipes, smart shopping, and surprise reveals. Use when: - Planning weekly meals or menus - Generating shopping lists - Seeking recipe ideas or cooking help - Reviewing past meals or planning ahead - Onboarding new users to the meal system - Finding food inspiration or cultural food events - Tracking dietary goals or nutrition - Managing favorites, failures, or meal history"
+description_ar: "نظام تخطيط وجبات شامل للمواضيع الثقافية والوصفات الأصيلة والتسوق الذكي والكشف المفاجئ. يُستخدم عند: - تخطيط وجبات أو قوائم أسبوعية - إنشاء قوائم تسوق - البحث عن أفكار وصفات أو مساعدة في الطهي - مراجعة الوجبات السابقة أو التخطيط المسبق - إشراك مستخدمين جدد في نظام الوجبات - البحث عن إلهام غذائي أو فعاليات طعام ثقافية - تتبع أهداف النظام الغذائي أو التغذية - إدارة المفضلة أو الفاشلة أو سجل الوجبات"
+description_ms: "Sistem perancangan hidangan menyeluruh dengan tema budaya, resipi autentik, beli-belah pintar dan kejutan. Penggunaan: - Rancang hidangan atau menu mingguan - Jana senarai beli-belah - Dapatkan idea resipi atau bantuan memasak - Semak semula hidangan lepas atau rancang lebih awal - Tambah pengguna baharu ke sistem katering - Cari inspirasi makanan atau acara makanan budaya - Jejak matlamat pemakanan atau nutrisi - Urus kegemaran, kegagalan atau sejarah hidangan"
+description_vi: "Hệ thống lập kế hoạch bữa ăn tổng hợp gồm chủ đề văn hóa, công thức nấu ăn chính gốc, mua sắm thông minh và tiết lộ bất ngờ. Khi sử dụng: - Lập kế hoạch bữa ăn hoặc thực đơn hàng tuần - Tạo danh sách mua sắm - Tìm ý tưởng công thức hoặc trợ giúp nấu ăn - Xem lại bữa ăn trước hoặc lập kế hoạch trước - Cho người dùng mới tham gia hệ thống ăn uống - Tìm cảm hứng ẩm thực hoặc sự kiện ẩm thực văn hóa - Theo dõi mục tiêu ăn uống hoặc dinh dưỡng - Quản lý mục yêu thích, thất bại hoặc lịch sử bữa ăn"
 
 ---
 

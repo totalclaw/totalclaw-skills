@@ -1,6 +1,10 @@
 ---
 name: Founder OS
 description: 完整的创业操作系统——从创意验证到 A 轮融资。涵盖客户发现、PMF 衡量、筹款、团队建设、财务规划和创始人心理学。在构建、启动、转型或扩展初创公司时使用。
+description_en: "The complete operating system for startups—from idea validation to Series A funding. Covers customer discovery, PMF measurement, fundraising, team building, financial planning, and founder psychology. Use when building, launching, transforming, or scaling a startup."
+description_ar: "نظام التشغيل الكامل للشركات الناشئة - بدءًا من التحقق من صحة الفكرة وحتى تمويل السلسلة أ. يغطي اكتشاف العملاء، وقياس PMF، وجمع الأموال، وبناء الفريق، والتخطيط المالي، وعلم نفس المؤسس. يُستخدم عند إنشاء شركة ناشئة أو إطلاقها أو تحويلها أو توسيع نطاقها."
+description_ms: "Sistem pengendalian permulaan perniagaan lengkap — daripada pengesahan idea hingga pembiayaan Siri A. Merangkumi penemuan pelanggan, pengukuran PMF, pengumpulan dana, pembinaan pasukan, perancangan kewangan dan psikologi pengasas. Gunakan semasa membina, melancarkan, berpivot atau mengembangkan syarikat permulaan."
+description_vi: "Hệ điều hành khởi nghiệp hoàn chỉnh — từ xác thực ý tưởng đến gọi vốn vòng A. Bao gồm khám phá khách hàng, đo lường PMF, gây quỹ, xây dựng đội ngũ, lập kế hoạch tài chính và tâm lý nhà sáng lập. Dùng khi xây dựng, ra mắt, chuyển hướng hoặc mở rộng startup."
 metadata: {"clawdbot":{"emoji":"🚀","os":["linux","darwin","win32"]}}
 ---
 

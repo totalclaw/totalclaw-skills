@@ -2,6 +2,13 @@
 name: frappecli
 version: 0.1.0
 description: Frappe 框架/ERPNext 实例的 CLI。当用户询问“Frappe”、“ERPNext”、“doctypes”、“Frappe API”，或需要在 Frappe 站点上管理文档、文件、报告或调用 RPC 方法时使用。
+description_en: >-
+  CLI for Frappe framework/ERPNext instances. Used when the user asks for "Frappe", "ERPNext", "doctypes", "Frappe API", or needs to manage documents, files, reports or call RPC methods on a Frappe site.
+description_ar: >-
+  CLI لمثيلات Frappe Framework/ERPNext. يُستخدم عندما يطلب المستخدم "Frappe" أو "ERPNext" أو "doctypes" أو "Frappe API" أو يحتاج إلى إدارة المستندات أو الملفات أو التقارير أو الاتصال بطرق RPC على موقع Frappe.
+description_ms: "CLI untuk instance Frappe Framework/ERPNext. Gunakan apabila pengguna bertanya tentang 'Frappe', 'ERPNext', 'doctypes', 'Frappe API', atau perlu mengurus dokumen, fail, laporan atau memanggil kaedah RPC pada tapak Frappe."
+description_vi: >-
+  CLI của phiên bản Frappe Framework/ERPNext. Dùng khi người dùng hỏi về "Frappe", "ERPNext", "doctypes", "Frappe API", hoặc cần quản lý tài liệu, tệp, báo cáo hoặc gọi phương thức RPC trên trang Frappe.
 tools: [bash]
 ---
 

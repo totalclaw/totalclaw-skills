@@ -1,6 +1,10 @@
 ---
 name: unity-level-design
 description: 在创建 Unity 游戏场景和原型、构建关卡设计或自动化地形、光照、环境设置和玩家控制器的 Unity 编辑器工作流程时使用。用于后世界末日场景、奇幻森林、地下城爬行者和其他需要快速原型设计的游戏环境。
+description_en: "Use the Unity Editor when creating Unity game scenes and prototypes, building level designs, or automating terrain, lighting, environment, and player controller processes. Used in post-apocalyptic scenarios, fantasy forests, dungeon crawlers, and other game environments that require rapid prototyping."
+description_ar: "استخدم محرر Unity عند إنشاء مشاهد ونماذج أولية لألعاب Unity، أو تصميمات مستويات البناء، أو أتمتة عمليات التضاريس والإضاءة والبيئة ووحدة التحكم باللاعب. تُستخدم في سيناريوهات ما بعد نهاية العالم، والغابات الخيالية، والزواحف المحصنة، وبيئات الألعاب الأخرى التي تتطلب نماذج أولية سريعة."
+description_ms: "Digunakan semasa mencipta senario dan prototaip permainan Unity, membina reka bentuk tahap atau mengautomasikan rupa bumi, pencahayaan, tetapan persekitaran dan pengawal pemain dalam aliran kerja editor Unity. Untuk senario pasca kiamat, hutan fantasi, penjelajah dungeon dan persekitaran permainan lain yang memerlukan prototaip pantas."
+description_vi: "Dùng khi tạo cảnh và nguyên mẫu trò chơi Unity, xây dựng thiết kế màn chơi hoặc tự động hóa địa hình, ánh sáng, môi trường Cài đặt và bộ điều khiển người chơi trong trình soạn thảo Unity Quy trình. Dùng cho cảnh hậu tận thế, rừng kỳ ảo, hầm ngục và các môi trường trò chơi khác cần tạo nguyên mẫu nhanh."
 
 ---
 

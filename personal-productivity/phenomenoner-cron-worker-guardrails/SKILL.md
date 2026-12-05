@@ -8,6 +8,10 @@ description: |
   cwd/env 漂移和错误的管道故障（SIGPIPE、pipefail + head）。
   不要使用when：问题是应用程序逻辑而不是执行包装器的可靠性。
   输出：脚本优先的强化检查表 + 安全模式（成功时静默、确定性 cwd/env、回滚友好）。
+description_en: "When to use: harden OpenClaw cron/background workers (POSIX shell: bash/sh) to prevent fragile quoting, cwd/env drift, and faulty pipe failures (SIGPIPE, pipefail + head). Do not use when: the problem is application logic rather than the reliability of the execution wrapper. Output: script-first hardening checklist + safe patterns (silent on success, deterministic cwd/env, rollback-friendly)."
+description_ar: "متى تستخدمه: لتقوية OpenClaw cron/عامل خلفي (POSIX shell: bash/sh) لمنع الاقتباس الهش وانحراف cwd/env وأعطال الأنابيب الخاطئة (SIGPIPE، pipefail + head). لا تستخدمه عندما: تكون المشكلة في منطق التطبيق وليس في موثوقية غلاف التنفيذ. المخرجات: قائمة تحقق لتقوية تعتمد على السكربتات أولًا + أنماط آمنة (صامت عند النجاح، cwd/env حتمي، صديق للتراجع)."
+description_ms: "Bila hendak guna: perkuat OpenClaw cron/pekerja latar belakang (POSIX shell: bash/sh) untuk mengelakkan petikan rapuh, hanyutan cwd/env dan kegagalan saluran paip yang salah (SIGPIPE, pipefail + head). Jangan guna apabila: masalahnya ialah logik aplikasi dan bukan kebolehpercayaan pembalut pelaksanaan. Output: senarai semak pengukuhan berasaskan skrip + corak selamat (senyap apabila berjaya, cwd/env deterministik, mesra gulung semula)."
+description_vi: "Dùng khi: tăng cường OpenClaw cron/trình xử lý nền (POSIX shell: bash/sh) để tránh trích dẫn dễ vỡ, lệch cwd/env và lỗi đường ống (SIGPIPE, pipefail + head). Không dùng khi: vấn đề là logic ứng dụng chứ không phải độ tin cậy của trình bao thực thi. Đầu ra: danh sách kiểm tra tăng cường ưu tiên script + mẫu an toàn (im lặng khi thành công, cwd/env xác định, thân thiện với hoàn tác)."
 metadata:
   openclaw:
     emoji: "🧯"

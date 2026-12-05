@@ -1,6 +1,10 @@
 ---
 name: snail-mail
 description: 慢速通道收件箱，用于向操作员留下重要消息。当发生值得注意的、异常的或需要决策的事情并且操作员应该看到它时使用，但又不够紧急而无法中断。当操作员要求查看其收件箱、将消息标记为已读或存档项目时也可使用。
+description_en: "Slow channel inbox for leaving important messages to operators. Used when something noteworthy, unusual, or requires a decision occurs and an operator should see it, but is not urgent enough to interrupt. It can also be used when an operator asks to view their inbox, mark a message as read, or archive an item."
+description_ar: "صندوق الوارد للقناة بطيء لترك رسائل مهمة للمشغلين. يُستخدم عند حدوث شيء جدير بالملاحظة أو غير عادي أو يتطلب اتخاذ قرار ويجب على المشغل رؤيته، ولكنه ليس عاجلاً بدرجة كافية لمقاطعته. ويمكن استخدامه أيضًا عندما يطلب عامل التشغيل عرض البريد الوارد الخاص به، أو وضع علامة على رسالة كمقروءة، أو أرشفة عنصر."
+description_ms: "Peti masuk saluran perlahan untuk meninggalkan mesej penting kepada pengendali. Digunakan apabila sesuatu yang patut diberi perhatian, luar biasa atau memerlukan keputusan berlaku dan pengendali patut melihatnya, tetapi tidak cukup mendesak untuk mengganggu. Juga digunakan apabila pengendali meminta untuk melihat peti masuk, menandakan mesej sebagai dibaca atau mengarkibkan item."
+description_vi: "Hộp thư kênh chậm để để lại tin nhắn quan trọng cho người vận hành. Dùng khi có việc đáng chú ý, bất thường hoặc cần quyết định mà người vận hành nên thấy, nhưng chưa đủ khẩn cấp để ngắt. Cũng dùng khi người vận hành yêu cầu xem hộp thư, đánh dấu đã đọc hoặc lưu trữ mục."
 metadata: {"openclaw": {"requires": {"bins": ["node"], "env": ["OPENCLAW_WORKSPACE", "OPENCLAW_CHANNEL"]}}}
 ---
 

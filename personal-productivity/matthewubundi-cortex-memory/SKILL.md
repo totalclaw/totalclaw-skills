@@ -1,6 +1,10 @@
 ---
 name: cortex-memory
 description: OpenClaw 代理的长期记忆 — 轮流前自动调用、轮流后自动捕获、搜索/保存/忘记工具。
+description_en: "OpenClaw Agent's long-term Memory — Auto-call before turn, auto-capture after turn, search/save/forget tools."
+description_ar: "الذاكرة طويلة المدى لوكلاء OpenClaw — الاستدعاء التلقائي قبل الدور، والالتقاط التلقائي بعد الدور، وأدوات البحث/الحفظ/النسيان."
+description_ms: "OpenClaw Memori jangka panjang untuk ejen — panggilan automatik sebelum giliran, tangkapan automatik selepas giliran, alat cari/simpan/lupakan."
+description_vi: "Bộ nhớ dài hạn cho tác nhân OpenClaw — tự động gọi trước lượt, tự động ghi lại sau lượt, công cụ tìm kiếm/lưu/quên."
 
 ---
 

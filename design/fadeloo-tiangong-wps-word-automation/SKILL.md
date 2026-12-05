@@ -1,6 +1,10 @@
 ---
 name: wps-word-automation
 description: 通过 COM 在 Windows 上自动执行常见的 Word/WPS 文档操作（读取文本、替换、插入、标题、页眉/页脚、分页符、合并、拆分、导出到 PDF/TXT、添加/替换图像）。用于单文档操作（无批处理）。
+description_en: "Automate common Word/WPS document operations (read text, replace, insert, header, header/footer, page breaks, merge, split, export to PDF/TXT, add/replace images) on Windows via COM. For single document operations (no batch processing)."
+description_ar: "أتمتة عمليات مستند Word/WPS الشائعة (قراءة النص، الاستبدال، الإدراج، الرأس، الرأس/التذييل، فواصل الصفحات، الدمج، الانقسام، التصدير إلى PDF/TXT، إضافة/استبدال الصور) على Windows عبر COM. لعمليات مستند واحد (بدون معالجة الدفعات)."
+description_ms: "Automasi operasi dokumen Word/WPS biasa pada Windows melalui COM (baca teks, ganti, sisip, tajuk, pengepala/kaki, pemisah halaman, gabung, pisah, eksport ke PDF/TXT, tambah/ganti imej). Untuk operasi dokumen tunggal (tanpa kelompok)."
+description_vi: "Tự động thực hiện các thao tác tài liệu Word/WPS phổ biến trên Windows qua COM (đọc văn bản, thay thế, chèn, tiêu đề, đầu trang/chân trang, ngắt trang, hợp nhất, tách, xuất sang PDF/TXT, thêm/thay thế hình ảnh). Dùng cho thao tác một tài liệu (không xử lý hàng loạt)."
 
 ---
 

@@ -4,6 +4,10 @@ version: 1.0.3
 description: |
   直接通过 Telegram/chat 向 LLM 委员会提出问题 — 获取主席的综合报告
   无需打开 Web UI 即可回答。快速、无头访问多模型共识。
+description_en: "Ask the LLM Council a question directly via Telegram/chat — get the Chairman's synthesized report without opening the Web UI. Fast, headless access to multi-model consensus."
+description_ar: "اطرح سؤالًا مباشرة على لجنة LLM عبر Telegram/chat — واحصل على تقرير الرئيس التجميعي للإجابة دون فتح واجهة الويب. وصول سريع وبلا واجهة إلى إجماع النماذج المتعددة."
+description_ms: "Ajukan soalan kepada jawatankuasa LLM terus melalui Telegram/chat — dapatkan laporan komprehensif pengerusi tanpa membuka Web UI untuk dijawab. Akses pantas dan tanpa kepala kepada konsensus berbilang model."
+description_vi: "Đặt câu hỏi trực tiếp cho hội đồng LLM qua Telegram/chat — nhận báo cáo tổng hợp của chủ tịch mà không cần mở Web UI. Truy cập nhanh, không giao diện, tới đồng thuận đa mô hình."
 slash_command: /council
 metadata: {"category":"productivity","tags":["llm","council","quick","telegram","cli"],"repo":"https://github.com/jeadland/llm-council"}
 ---

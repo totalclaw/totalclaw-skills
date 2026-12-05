@@ -2,6 +2,10 @@
 name: "cro-advisor"
 description: |
   B2B SaaS 公司的收入领先。收入预测、销售模型设计、定价策略、净收入保留和销售团队规模扩展。在设计收入引擎、设置配额、建模 NRR、评估定价、构建板预测时或当用户提及 CRO、首席收入官、收入策略、销售模式、ARR 增长、NRR、扩展收入、客户流失、定价策略或销售能力时使用。
+description_en: "Revenue leader for B2B SaaS companies. Revenue forecasting, sales model design, pricing strategy, net revenue retention, and sales team scaling. Use when designing a revenue engine, setting quotas, modeling NRR, evaluating pricing, building board forecasts, or when the user mentions CRO, Chief Revenue Officer, revenue strategy, sales model, ARR growth, NRR, expansion revenue, churn, pricing strategy, or sales capacity."
+description_ar: "قيادة الإيرادات في شركات B2B SaaS. التنبؤ بالإيرادات، وتصميم نماذج المبيعات، واستراتيجية التسعير، والاحتفاظ بصافي الإيرادات، وتوسيع فريق المبيعات. استخدمه عند تصميم محرك الإيرادات، أو وضع الحصص، أو نمذجة NRR، أو تقييم التسعير، أو بناء توقعات مجلس الإدارة، أو عندما يذكر المستخدم CRO أو رئيس الإيرادات أو استراتيجية الإيرادات أو نموذج المبيعات أو نمو ARR أو NRR أو الإيرادات التوسعية أو تسرّب العملاء أو استراتيجية التسعير أو سعة المبيعات."
+description_ms: "Peneraju hasil syarikat B2B SaaS. Ramalan hasil, reka bentuk model jualan, strategi harga, pengekalan hasil bersih dan penskalaan saiz pasukan jualan. Gunakan semasa mereka bentuk Enjin hasil, kuota Tetapan, memodelkan NRR, menilai harga, membina ramalan papan atau apabila pengguna menyebut CRO, Ketua Pegawai Hasil, strategi hasil, model jualan, pertumbuhan ARR, NRR, hasil pengembangan, churn pelanggan, strategi harga atau keupayaan jualan."
+description_vi: "Dẫn đầu doanh thu của công ty B2B SaaS. Dự báo doanh thu, thiết kế mô hình bán hàng, chiến lược định giá, duy trì doanh thu thuần và mở rộng quy mô đội ngũ bán hàng. Sử dụng khi thiết kế Công cụ doanh thu, hạn ngạch Cài đặt, mô hình hóa NRR, đánh giá định giá, xây dựng dự báo hoặc khi người dùng đề cập đến CRO, Giám đốc doanh thu, chiến lược doanh thu, mô hình bán hàng, tăng trưởng ARR, NRR, doanh thu mở rộng, rời bỏ khách hàng, chiến lược định giá hoặc năng lực bán hàng."
 license: MIT
 metadata:
   version: 1.0.0

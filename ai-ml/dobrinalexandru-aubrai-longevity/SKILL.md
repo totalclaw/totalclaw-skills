@@ -1,6 +1,10 @@
 ---
 name: aubrai-longevity
 description: 使用 Aubrai 的研究引擎和引用的来源回答有关长寿、衰老、延长寿命和抗衰老研究的问题。
+description_en: "Use Aubrai's study Engine and cited sources to answer questions about longevity, aging, life extension, and anti-aging research."
+description_ar: "استخدم دراسة أوبراي محرك والمصادر المذكورة للإجابة على أسئلة حول طول العمر، والشيخوخة، وإطالة العمر، وأبحاث مكافحة الشيخوخة."
+description_ms: "Jawab soalan tentang panjang umur, penuaan, pemanjangan hayat dan penyelidikan anti-penuaan menggunakan Enjin penyelidikan Aubrai dan sumber yang dipetik."
+description_vi: "Sử dụng Công cụ nghiên cứu của Aubrai và các nguồn được trích dẫn để trả lời câu hỏi về tuổi thọ, lão hóa, kéo dài tuổi thọ và nghiên cứu chống lão hóa."
 user-invocable: true
 disable-model-invocation: true
 metadata: {"homepage":"https://apis.aubr.ai/docs","openclaw":{"emoji":"🧬"}}

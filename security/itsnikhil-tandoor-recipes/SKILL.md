@@ -1,6 +1,10 @@
 ---
 name: tandoor-recipes
 description: 在 Tandoor Recipe Manager 中管理食谱、膳食计划和购物清单。当用户想要创建食谱、计划膳食、搜索食谱或管理其购物清单时使用。
+description_en: "Manage recipes, meal plans and shopping lists in Tandoor Recipe Manager. Used when users want to create recipes, plan meals, search for recipes, or manage their shopping lists."
+description_ar: "إدارة الوصفات وخطط الوجبات وقوائم التسوق في Tandoor Recipe Manager. يُستخدم عندما يرغب المستخدمون في إنشاء وصفات أو تخطيط وجبات الطعام أو البحث عن الوصفات أو إدارة قوائم التسوق الخاصة بهم."
+description_ms: "Urus resipi, pelan makan dan senarai beli-belah dalam Tandoor Recipe Manager. Gunakan apabila pengguna ingin mencipta resipi, merancang makan, mencari resipi atau mengurus senarai beli-belah mereka."
+description_vi: "Quản lý công thức, kế hoạch bữa ăn và danh sách mua sắm trong Tandoor Recipe Manager. Dùng khi người dùng muốn tạo công thức, lên kế hoạch bữa ăn, tìm kiếm công thức hoặc quản lý danh sách mua sắm của họ."
 metadata: { "openclaw": { "emoji": "🍽️", "requires": { "bins": ["node"], "env": ["TANDOOR_URL", "TANDOOR_API_TOKEN"] }, "primaryEnv": "TANDOOR_API_TOKEN" } }
 ---
 

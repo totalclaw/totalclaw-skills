@@ -2,6 +2,10 @@
 name: pixel-lobster
 description: |
   像素艺术桌面龙虾与 OpenClaw TTS 语音进行口型同步。在以下情况下使用：(1) 用户想要为其 AI 代理提供视觉化身，(2) 用户想要在代理说话时显示动画的桌面覆盖层，(3) 用户要求设置或配置像素龙虾。指导用户安装、配置和启动捆绑的 Electron 应用程序。
+description_en: "Pixel-art desktop lobster with lip-sync to OpenClaw TTS voice. Use when: (1) users want a visual avatar for their AI agent, (2) users want a desktop overlay that animates while the agent speaks, (3) users ask to set up or configure the pixel lobster. Guide users through installing, configuring, and launching the bundled Electron application."
+description_ar: "كركند سطح مكتب بفن البكسل مع مزامنة شفوية لصوت OpenClaw TTS. استخدمها في الحالات التالية: (1) يريد المستخدم صورة رمزية مرئية لوكيل الذكاء الاصطناعي الخاص به، (2) يريد المستخدم طبقة تراكب على سطح المكتب تتحرك عندما يتحدث الوكيل، (3) يطلب المستخدم إعداد أو تكوين الكركند البكسل. وجّه المستخدم لتثبيت تطبيق Electron المرفق وتكوينه وتشغيله."
+description_ms: "Lobster desktop seni piksel dengan penyegerakan bibir suara TTS OpenClaw. Digunakan apabila: (1) pengguna mahukan avatar visual untuk ejen AI mereka, (2) pengguna mahukan lapisan desktop beranimasi apabila ejen bercakap, (3) pengguna meminta Tetapan atau mengkonfigurasi lobster piksel. Membimbing pengguna untuk memasang, mengkonfigurasi dan melancarkan aplikasi Electron yang dibundel."
+description_vi: "Tôm hùm pixel trên màn hình đồng bộ khẩu hình với giọng TTS OpenClaw. Dùng khi: (1) người dùng muốn có hình đại diện trực quan cho tác nhân AI của mình, (2) người dùng muốn hiển thị lớp phủ màn hình động khi tác nhân nói, (3) người dùng yêu cầu Cài đặt hoặc cấu hình tôm hùm pixel. Hướng dẫn người dùng cài đặt, cấu hình và khởi chạy ứng dụng Electron đi kèm."
 tags: ["avatar", "tts", "desktop", "overlay", "lip-sync", "electron", "xtts", "animation"]
 ---
 

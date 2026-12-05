@@ -5,6 +5,10 @@ description: |
   保留，无授权。当代理需要托管图像 URL 时使用 - 用于共享
   在消息中、嵌入文档、发布到社交平台或任何
   需要图像文件的公共链接的上下文。
+description_en: "Upload images to img402.dev and get a public URL. Free tier: max 1MB, 7-day retention, no auth. Use when an agent needs to host an image URL - for sharing in messages, embedding in documents, posting to social platforms, or any context that needs a public link to an image file."
+description_ar: "رفع الصور إلى img402.dev والحصول على URL عام. الخطة المجانية: بحد أقصى 1MB، وحفظ لمدة 7 أيام، وبدون تفويض. استخدمها عندما يحتاج الوكيل إلى استضافة URL لصورة - للمشاركة في الرسائل، أو التضمين في المستندات، أو النشر على منصات التواصل، أو أي سياق يتطلب رابطًا عامًا لملف صورة."
+description_ms: "Muat naik imej ke img402.dev dan dapatkan URL awam. Pelan percuma: maksimum 1MB, simpanan 7 hari, tanpa kebenaran. Gunakan apabila ejen memerlukan URL imej yang dihoskan - untuk dikongsi dalam mesej, dibenamkan dalam dokumen, diterbitkan ke platform sosial atau mana-mana konteks yang memerlukan pautan awam fail imej."
+description_vi: "Tải hình ảnh lên img402.dev và lấy URL công khai. Gói miễn phí: tối đa 1MB, lưu giữ 7 ngày, không cần ủy quyền. Dùng khi tác nhân cần lưu trữ hình ảnh URL - để chia sẻ trong tin nhắn, nhúng tài liệu, đăng lên nền tảng xã hội hoặc bất kỳ ngữ cảnh nào cần liên kết công khai đến tệp hình ảnh."
 metadata:
   openclaw:
     requires:

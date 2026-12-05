@@ -1,6 +1,10 @@
 ---
 name: q-kdb-code-review
 description: Q/kdb+ 的人工智能代码审查——用金融领域最简洁的语言捕获错误
+description_en: "Artificial intelligence code review with Q/kdb+ - catching errors in the most concise language in finance"
+description_ar: "مراجعة كود الذكاء الاصطناعي باستخدام Q/kdb+ - اكتشاف الأخطاء باللغة الأكثر إيجازًا في مجال التمويل"
+description_ms: "Semakan kod AI untuk Q/kdb+ — tangkap pepijat dengan bahasa paling ringkas dalam domain kewangan"
+description_vi: "AI code review for Q/kdb+ — catching bugs in finance's most concise language"
 version: 1.0.0
 homepage: https://github.com/beee003/astrai-openclaw
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: marktplaats
 description: 通过过滤支持在所有类别中搜索 Marktplaats.nl 分类。
+description_en: "Searching Marktplaats.nl categories in all categories is supported with filtering."
+description_ar: "البحث عن فئات Marktplaats.nl في جميع الفئات مدعوم بالتصفية."
+description_ms: "Cari kategori Marktplaats.nl merentas semua kategori dengan penapisan yang disokong."
+description_vi: "Tìm kiếm trên tất cả danh mục của Marktplaats.nl với hỗ trợ lọc."
 homepage: https://www.marktplaats.nl
 metadata: {"clawdbot":{"emoji":"🇳🇱","requires":{"bins":["node"]}}}
 ---

@@ -9,6 +9,14 @@ description: |
   或者“这是否足够雄心勃勃”。
   当用户质疑计划的范围或目标时主动提出建议，
   或者当计划感觉可以考虑得更大时。
+description_en: >-
+  CEO/founder-mode plan review. Rethink the problem, find the 10-star product, challenge assumptions, and expand scope when a better product is created. Four modes: scope expansion (dream big), selective expansion (keep scope + cherry-pick expansion), keep scope (strictest), narrow scope (trim to essentials). Use when asked to "think bigger", "expand scope", "strategic review", "rethink this", or "is this ambitious enough". Proactively suggest when the user questions the scope or goals of a plan, or when the plan feels like it could be thought bigger.
+description_ar: >-
+  مراجعة خطط وضع الرئيس التنفيذي/المؤسس. أعد التفكير في المشكلة، وابحث عن منتج من 10 نجوم، وتحدَّ الافتراضات ووسّع النطاق عندما يُنشأ منتج أفضل. أربعة أوضاع: توسيع النطاق (احلم كبيرًا)، التوسيع الانتقائي (احتفظ بالنطاق + انتقِ التوسعات)، الحفاظ على النطاق (الأكثر صرامة)، تقليص النطاق (قلّص إلى الجوهر). استخدمه عند الطلب "فكّر بشكل أكبر" أو "وسّع النطاق" أو "مراجعة استراتيجية" أو "أعد التفكير في هذا" أو "هل هذا طموح بما يكفي". اقترحه استباقيًا عندما يشكك المستخدم في نطاق الخطة أو أهدافها، أو عندما تبدو الخطة قابلة للتفكير فيها على نطاق أوسع.
+description_ms: >-
+  Mod semakan pelan CEO/pengasas. Fikir semula masalah, cari produk 10 bintang, cabar andaian dan luaskan skop apabila produk yang lebih baik dicipta. Empat mod: Perluasan skop (bermimpi besar), Perluasan terpilih (kekalkan skop + pilih ceri), Kekalkan skop (paling ketat), Kecilkan skop (ringkaskan kepada inti pati). Gunakan apabila diminta "fikir lebih besar", "luaskan skop", "semakan strategik", "fikir semula perkara ini" atau "adakah ini cukup bercita-cita tinggi". Cadangkan secara proaktif apabila pengguna mempersoalkan skop atau matlamat pelan, atau apabila pelan kelihatan boleh dipertimbangkan dengan lebih besar.
+description_vi: >-
+  Chế độ CEO/Nhà sáng lập để xem xét kế hoạch. Suy nghĩ lại vấn đề, tìm sản phẩm 10 sao, thách thức tiền đề, mở rộng phạm vi khi tạo ra sản phẩm tốt hơn. Bốn chế độ: Mở rộng phạm vi (mơ lớn), Mở rộng chọn lọc (giữ phạm vi + chọn lọc mở rộng), Giữ phạm vi (nghiêm ngặt nhất), Thu hẹp phạm vi (tinh gọn đến điểm cốt lõi). Dùng khi được yêu cầu "nghĩ lớn hơn", "mở rộng phạm vi", "xem xét chiến lược", "suy nghĩ lại điều này" hoặc "liệu điều này có đủ tham vọng không". Chủ động đề xuất khi người dùng đặt câu hỏi về phạm vi hoặc mục tiêu của kế hoạch, hoặc khi kế hoạch có thể được xem xét lớn hơn.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: seo-analyzer
 description: 分析任何网页 URL 的 SEO 问题并获得可行的建议。检查标题标签、元描述、标题结构、关键字密度、图像 alt 标签、开放图谱等。
+description_en: "Analyze any webpage URL for SEO issues and get actionable recommendations. Check title tags, meta descriptions, title structure, keyword density, image alt tags, Open Graph, and more."
+description_ar: "قم بتحليل أي صفحة ويب URL بحثًا عن مشكلات تحسين محركات البحث واحصل على توصيات قابلة للتنفيذ. تحقق من علامات العنوان والأوصاف التعريفية وبنية العنوان وكثافة الكلمات الرئيسية وعلامات الصور البديلة والرسم البياني المفتوح والمزيد."
+description_ms: "Analisis isu SEO mana-mana halaman web URL dan dapatkan cadangan yang boleh dilaksanakan. Semak tag tajuk, meta deskripsi, struktur tajuk, kepadatan kata kunci, tag alt imej, open graph dan lain-lain."
+description_vi: "Phân tích các vấn đề SEO của bất kỳ trang web URL nào và nhận đề xuất khả thi. Kiểm tra thẻ tiêu đề, mô tả meta, cấu trúc tiêu đề, mật độ từ khóa, thẻ alt hình ảnh, Open Graph, v.v."
 triggers:
   - analyze seo
   - check seo

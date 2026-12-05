@@ -1,6 +1,10 @@
 ---
 name: codex-cli
 description: 使用 OpenAI Codex CLI 执行编码任务。触发器：codex、代码审查、修复 CI、重构代码、实现功能、编码代理、gpt-5-codex。使 Clawdbot 能够将编码工作委托给 Codex CLI 作为子代理或直接工具。
+description_en: "Use OpenAI Codex CLI to perform coding tasks. Triggers: codex, code review, fix CI, refactor code, implement feature, coding agent, gpt-5-codex. Enables Clawdbot to delegate coding work to Codex CLI as a subagent or direct tool."
+description_ar: "استخدم OpenAI Codex CLI لتنفيذ مهام الترميز. المشغلات: المخطوطة، مراجعة الكود، إصلاح CI، كود إعادة التصنيع، ميزة التنفيذ، وكيل الترميز، gpt-5-codex. يُمكّن Clawdbot من تفويض عمل البرمجة إلى Codex CLI كوكيل فرعي أو أداة مباشرة."
+description_ms: "Gunakan OpenAI Codex CLI untuk melaksanakan tugas pengekodan. Pencetus: codex, semakan kod, baiki CI, refaktor kod, laksanakan ciri, agen pengekodan, gpt-5-codex. Membolehkan Clawdbot mewakilkan kerja pengekodan kepada Codex CLI sebagai subagen atau alat langsung."
+description_vi: "Sử dụng OpenAI Codex CLI để thực hiện các tác vụ lập trình. Kích hoạt: codex, đánh giá mã, sửa CI, tái cấu trúc mã, triển khai tính năng, tác nhân lập trình, gpt-5-codex. Cho phép Clawdbot ủy thác công việc lập trình cho Codex CLI như một tác nhân con hoặc công cụ trực tiếp."
 
 ---
 

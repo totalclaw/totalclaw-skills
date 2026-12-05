@@ -1,6 +1,10 @@
 ---
 name: supabase-postgres-best-practices
 description: Supabase 的 Postgres 性能优化和最佳实践。在编写、审查或优化 Postgres 查询、模式设计或数据库配置时使用此技能。
+description_en: "Postgres performance optimization and best practices for Supabase. Use this Skill when writing, reviewing, or optimizing Postgres queries, schema design, or database configuration."
+description_ar: "تحسين أداء Postgres وأفضل الممارسات لـ Supabase. استخدم هذا مهارة عند كتابة أو مراجعة أو تحسين استعلامات Postgres أو تصميم المخطط أو تكوين قاعدة البيانات."
+description_ms: "Pengoptimuman prestasi dan amalan terbaik Postgres untuk Supabase. Gunakan Kemahiran ini semasa menulis, menyemak atau mengoptimumkan pertanyaan Postgres, reka bentuk skema atau konfigurasi pangkalan data."
+description_vi: "Tối ưu hiệu năng Postgres và thực tiễn tốt nhất cho Supabase. Dùng Kỹ năng này khi viết, xem xét hoặc tối ưu truy vấn Postgres, thiết kế lược đồ hoặc cấu hình cơ sở dữ liệu."
 license: MIT
 metadata:
   author: supabase

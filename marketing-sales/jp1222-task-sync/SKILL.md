@@ -2,6 +2,10 @@
 name: task-sync
 description: |
   双向同步 TickTick (Dida) 和 Google Tasks，包括列表/项目映射、任务内容同步、完成同步和智能列表导出（今天、未来 7 天、全部）。当用户要求设置 OAuth、运行或安排同步、修复不匹配/已删除/已完成的任务或解决由于截止日期处理导致的 Google 日历重复行为时使用。
+description_en: "Two-way sync between TickTick (Dida) and Google Tasks, including list/project mapping, task content sync, completion sync, and smart list export (Today, Next 7 Days, All). Use when the user asks to set up OAuth, run or schedule a sync, fix mismatched/deleted/completed tasks, or resolve Google Calendar duplicate behavior caused by due date handling."
+description_ar: "مزامنة ثنائية الاتجاه بين TickTick (Dida) وGoogle Tasks، بما في ذلك تعيين القوائم/المشاريع ومزامنة محتوى المهام ومزامنة الإكمال وتصدير القوائم الذكية (اليوم، الأيام السبعة القادمة، الكل). يُستخدم عندما يطلب المستخدم إعداد OAuth أو تشغيل المزامنة أو جدولتها أو إصلاح المهام غير المتطابقة/المحذوفة/المكتملة أو حل سلوك تكرار Google Calendar الناتج عن معالجة تواريخ الاستحقاق."
+description_ms: "Segerak dua hala TickTick (Dida) dan Google Tasks, termasuk pemetaan senarai/projek, penyegerakan kandungan tugasan, penyegerakan selesai dan eksport senarai pintar (hari ini, 7 hari akan datang, semua). Gunakan apabila pengguna meminta Tetapan OAuth, menjalankan atau menjadualkan penyegerakan, membaiki tugasan tidak sepadan/dipadam/selesai atau menyelesaikan tingkah laku pendua Google Calendar akibat pengendalian tarikh akhir."
+description_vi: "Đồng bộ hai chiều TickTick (Dida) và Google Tasks, bao gồm ánh xạ danh sách/dự án, đồng bộ nội dung tác vụ, đồng bộ hoàn thành và xuất danh sách thông minh (Hôm nay, 7 ngày tới, Tất cả). Dùng khi người dùng yêu cầu Cài đặt OAuth, chạy hoặc lên lịch đồng bộ, sửa các tác vụ không khớp/đã xóa/đã hoàn thành hoặc giải quyết hành vi trùng lặp trên Google Lịch do xử lý ngày đến hạn."
 
 ---
 

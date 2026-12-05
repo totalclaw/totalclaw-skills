@@ -1,6 +1,10 @@
 ---
 name: anova-oven
 description: 通过 WiFi WebSocket API 控制 Anova 精密烤箱和精密炊具（真空低温烹调）。启动烹饪模式（真空低温烹调、烘烤、蒸汽）、设置温度、监控状态并远程停止烹饪。
+description_en: "Control Anova precision ovens and precision cookers (sous vide) via WiFi WebSocket API. Start cooking modes (sous vide, bake, steam), Settings temperature, monitor status and stop cooking remotely."
+description_ar: "تحكم في أفران Anova الدقيقة وأجهزة الطهي الدقيقة (sous vide) عبر WiFi WebSocket API. ابدأ أوضاع الطهي (فيديو هادئ، خبز، بخار)، الإعدادات درجة الحرارة، ومراقبة الحالة وإيقاف الطهي عن بعد."
+description_ms: "Kawal ketuhar ketepatan Anova dan periuk ketepatan (sous vide) melalui WiFi WebSocket API. Mulakan mod memasak (sous vide, bakar, stim), Tetapan suhu, pantau status dan hentikan memasak dari jauh."
+description_vi: "Điều khiển lò nướng chính xác Anova và nồi nấu chính xác (sous vide) qua WiFi WebSocket API. Khởi động chế độ nấu (sous vide, nướng, hấp), Cài đặt nhiệt độ, giám sát trạng thái và dừng nấu từ xa."
 license: Apache-2.0
 compatibility: Requires Python 3.7+, websockets library, and internet access to Anova cloud API
 metadata:

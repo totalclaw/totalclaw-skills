@@ -1,6 +1,10 @@
 ---
 name: temporal-cortex-scheduling
 description: 通过 Google 日历、Outlook 和 CalDAV 列出活动、查找空闲时段并预订会议。多日历可用性合并、重复事件扩展以及具有两阶段提交冲突预防的原子预订。
+description_en: "List events, find available slots, and book meetings with Google Calendar, Outlook, and CalDAV. Multi-calendar availability merging, recurring event scaling, and atomic booking with two-phase commit conflict prevention."
+description_ar: "قم بإدراج الأحداث، والعثور على الفترات المتاحة، وحجز الاجتماعات باستخدام تقويم Google، وOutlook، وCalDAV. دمج توفر التقويمات المتعددة، وتوسيع نطاق الأحداث المتكررة، والحجز الذري مع منع تعارض الالتزام على مرحلتين."
+description_ms: "Senaraikan acara, cari slot kosong dan tempah mesyuarat melalui Google Calendar, Outlook dan CalDAV. Gabungan ketersediaan berbilang kalendar, pengembangan acara berulang dan tempahan atom dengan pencegahan konflik dua fasa."
+description_vi: "Liệt kê sự kiện, tìm khoảng thời gian trống và đặt cuộc họp qua Google Calendar, Outlook và CalDAV. Hợp nhất khả dụng nhiều lịch, mở rộng sự kiện lặp lại và đặt chỗ nguyên tử với phòng chống xung đột hai giai đoạn."
 license: MIT
 compatibility: |-
   Requires npx (Node.js 18+) or Docker for the MCP server. Stores OAuth credentials at ~/.config/temporal-cortex/. Works with Claude Code, Claude Desktop, Cursor, Windsurf, and any MCP-compatible client.

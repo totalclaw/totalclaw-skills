@@ -1,6 +1,10 @@
 ---
 name: mlx-stt
 description: 在本地使用 MLX (Apple Silicon) 和开源模型（默认 GLM-ASR-Nano-2512）进行语音转文本。
+description_en: "Speech-to-text natively using MLX (Apple Silicon) and open source models (default GLM-ASR-Nano-2512)."
+description_ar: "تحويل الكلام إلى نص محليًا باستخدام MLX (Apple Silicon) ونماذج مفتوحة المصدر (GLM-ASR-Nano-2512 الافتراضي)."
+description_ms: "Gunakan penukaran suara ke teks secara setempat dengan MLX (Apple Silicon) dan model sumber terbuka (lalai GLM-ASR-Nano-2512)."
+description_vi: "Chuyển giọng nói thành văn bản cục bộ bằng MLX (Apple Silicon) và mô hình mã nguồn mở (mặc định GLM-ASR-Nano-2512)."
 version: 1.0.7
 author: guoqiao
 metadata: {"openclaw":{"always":true,"emoji":"🦞","homepage":"https://github.com/guoqiao/skills/blob/main/mlx-stt/mlx-stt/SKILL.md","os":["darwin"],"requires":{"bins":["brew"]}}}

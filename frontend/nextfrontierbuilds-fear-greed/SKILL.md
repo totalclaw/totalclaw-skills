@@ -1,6 +1,10 @@
 ---
 name: fear-greed
 description: 用于加密仪表板的嵌入式恐惧和贪婪指数。实时情绪指标。嵌入式 React/HTML 组件。与人工智能代理、Claude、Cursor 合作。
+description_en: "Embedded fear and greed index for crypto dashboards. Real-time sentiment indicator. Embedded React/HTML components. Works with AI agent, Claude, Cursor."
+description_ar: "مؤشر الخوف والجشع المضمن للوحات معلومات التشفير. مؤشر المشاعر في الوقت الحقيقي. مكونات React/HTML المضمنة. يعمل مع وكيل الذكاء الاصطناعي، Claude، المؤشر."
+description_ms: "Indeks ketakutan dan ketamakan terbenam untuk papan pemuka kripto. Penunjuk sentimen masa nyata. Komponen React/HTML terbenam. Bekerjasama dengan ejen AI, Claude, Cursor."
+description_vi: "Chỉ số sợ hãi và tham lam nhúng cho bảng điều khiển tiền mã hóa. Chỉ báo cảm xúc thời gian thực. Thành phần React/HTML nhúng. Hợp tác với tác nhân AI, Claude, Cursor."
 version: 1.1.1
 keywords: fear-greed, crypto-sentiment, market-indicator, trading-widget, dashboard-component, react-widget, bitcoin-sentiment, ai, ai-agent, ai-coding, trading-bot, fintech, market-data, openclaw, moltbot, vibe-coding, agentic
 ---

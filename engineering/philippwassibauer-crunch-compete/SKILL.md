@@ -1,6 +1,10 @@
 ---
 name: crunch-compete
 description: 在参加 Crunch 竞赛时使用 - 设置工作区、探索快速入门、本地测试解决方案或提交参赛作品。
+description_en: "Use when entering a Crunch competition - set up a workspace, explore the quick start, test solutions locally, or submit an entry."
+description_ar: "يُستخدم عند المشاركة في مسابقة Crunch - إعداد مساحة العمل، واستكشاف البدء السريع، واختبار الحلول محليًا، أو إرسال المشاركات."
+description_ms: "Digunakan semasa menyertai pertandingan Crunch - sediakan ruang kerja, terokai permulaan pantas, uji penyelesaian secara setempat atau serahkan penyertaan."
+description_vi: "Dùng khi tham gia cuộc thi Crunch - thiết lập không gian làm việc, khám phá hướng dẫn nhanh, kiểm thử cục bộ giải pháp hoặc gửi bài dự thi."
 
 ---
 

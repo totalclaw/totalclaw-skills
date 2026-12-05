@@ -1,6 +1,10 @@
 ---
 name: marp-cli
 description: 通过 CLI 将 Markdown 转换为演示文稿。输出 HTML、PDF、PowerPoint (PPTX) 和图像 (PNG/JPEG)。
+description_en: "Convert Markdown to presentation via CLI. Output HTML, PDF, PowerPoint (PPTX) and images (PNG/JPEG)."
+description_ar: "قم بتحويل Markdown إلى عرض تقديمي عبر CLI. إخراج HTML وPDF وPowerPoint (PPTX) والصور (PNG/JPEG)."
+description_ms: "Tukar Markdown kepada persembahan melalui CLI. Output HTML, PDF, PowerPoint (PPTX) dan imej (PNG/JPEG)."
+description_vi: "Chuyển đổi Markdown thành bản trình bày thông qua CLI. Xuất HTML, PDF, PowerPoint (PPTX) và hình ảnh (PNG/JPEG)."
 homepage: https://github.com/marp-team/marp-cli
 metadata:
   {

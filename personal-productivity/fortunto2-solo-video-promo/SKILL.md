@@ -2,6 +2,14 @@
 name: solo-video-promo
 description: |
   使用 30-45 秒的脚本、逐个镜头的故事板和可选的 Remotion/Montage 工具配置生成宣传视频计划。当用户说“创建视频”、“宣传视频”、“视频脚本”、“故事板”、“演示视频”或“产品视频计划”时使用。请勿用于社交媒体文本帖子（使用 /content-gen）或登陆页面副本（使用 /landing-gen）。
+description_en: >-
+  Generate promotional video plans with 30-45 second scripts, shot-by-shot storyboards, and optional Remotion/Montage tool configuration. Use when the user says "create a video", "promo video", "video script", "storyboard", "demo video", or "product video plan". Do not use for social media text posts (use /content-gen) or landing page copy (use /landing-gen).
+description_ar: >-
+  إنشاء خطة فيديو ترويجي بنص مدته 30-45 ثانية وقصة مصورة لقطة بلقطة وتكوين أدوات Remotion/Montage اختياري. يُستخدم عندما يقول المستخدم "إنشاء فيديو" أو "فيديو ترويجي" أو "نص فيديو" أو "قصة مصورة" أو "فيديو عرض" أو "خطة فيديو منتج". لا يُستخدم لمنشورات وسائل التواصل النصية (استخدم /content-gen) أو نصوص صفحات الهبوط (استخدم /landing-gen).
+description_ms: >-
+  Jana pelan video promosi dengan skrip 30-45 saat, papan cerita syot demi syot dan konfigurasi alat Remotion/Montage pilihan. Gunakan apabila pengguna berkata "cipta video", "video promosi", "skrip video", "papan cerita", "video demo" atau "pelan video produk". Jangan gunakan untuk catatan teks media sosial (guna /content-gen) atau salinan halaman pendaratan (guna /landing-gen).
+description_vi: >-
+  Tạo kế hoạch video quảng cáo với kịch bản 30-45 giây, bảng phân cảnh theo từng cảnh và cấu hình công cụ Remotion/Montage tùy chọn. Sử dụng khi người dùng nói "tạo video", "video quảng cáo", "kịch bản video", "bảng phân cảnh", "video thuyết trình" hoặc "kế hoạch video sản phẩm". Không dùng cho bài đăng văn bản mạng xã hội (dùng /content-gen) hoặc nội dung trang đích (dùng /landing-gen).
 license: MIT
 metadata:
   author: fortunto2

@@ -1,6 +1,10 @@
 ---
 name: ai-task-hub
 description: 用于图像分析、背景去除、语音转文本、文本转语音、Markdown 转换和异步执行/轮询/演示编排的 AI 任务中心。当用户需要托管 AI 结果而主机运行时管理身份、信用、支付和风险控制时使用。
+description_en: "AI task center for image analysis, background removal, speech-to-text, text-to-speech, Markdown conversion, and asynchronous execution/polling/presentation orchestration. Used when users need to host AI results while the host runtime manages identity, credit, payments and risk controls."
+description_ar: "مركز مهام الذكاء الاصطناعي لتحليل الصور وإزالة الخلفية وتحويل الكلام إلى نص وتحويل النص إلى كلام وتحويل Markdown وتنسيق التنفيذ/الاقتراع/العرض التقديمي غير المتزامن. يُستخدم عندما يحتاج المستخدمون إلى استضافة نتائج الذكاء الاصطناعي بينما يقوم وقت تشغيل المضيف بإدارة الهوية والائتمان والمدفوعات وضوابط المخاطر."
+description_ms: "Hab tugas AI untuk analisis imej, pembuangan latar belakang, pertuturan ke teks, teks ke pertuturan, penukaran Markdown dan orkestrasi pelaksanaan tak segerak/pengundian/demo. Gunakan apabila pengguna memerlukan hasil AI yang dihoskan manakala runtime hos mengurus identiti, kredit, pembayaran dan kawalan risiko."
+description_vi: "Trung tâm tác vụ AI cho phân tích hình ảnh, xóa nền, chuyển giọng nói thành văn bản, chuyển văn bản thành giọng nói, chuyển đổi Markdown và điều phối thực thi bất đồng bộ/thăm dò/bản demo. Sử dụng khi người dùng cần lưu trữ kết quả AI trong khi máy chủ quản lý danh tính, tín dụng, thanh toán và kiểm soát rủi ro."
 version: 3.1.4
 metadata:
   openclaw:

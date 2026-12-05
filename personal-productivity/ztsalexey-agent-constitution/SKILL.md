@@ -1,6 +1,10 @@
 ---
 name: agent-constitution
 description: 与 Base Sepolia 上的 AgentConstitution 治理合约进行交互。检查合规性、读取规则、记录操作、查询治理状态。
+description_en: "Interact with the AgentConstitution governance contract on Base Sepolia. Check compliance, read rules, record operations, and query governance status."
+description_ar: "تفاعل مع عقد إدارة AgentConstitution في Base Sepolia. التحقق من الامتثال وقراءة القواعد وتسجيل العمليات والاستعلام عن حالة الإدارة."
+description_ms: "Berinteraksi dengan kontrak tadbir urus AgentConstitution di Base Sepolia. Semak pematuhan, baca peraturan, rekod tindakan, siasat status tadbir urus."
+description_vi: "Tương tác với hợp đồng quản trị AgentConstitution trên Base Sepolia. Kiểm tra tuân thủ, đọc quy tắc, ghi nhật ký thao tác, truy vấn trạng thái quản trị."
 metadata: {"openclaw": {"emoji": "⚖️", "homepage": "https://github.com/ztsalexey/bigmemkex/tree/main/projects/agent-constitution"}}
 ---
 

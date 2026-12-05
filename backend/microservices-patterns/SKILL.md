@@ -1,6 +1,10 @@
 ---
 name: microservices-patterns
 description: 设计具有服务边界、事件驱动的通信和弹性模式的微服务架构。在构建分布式系统、分解整体系统或实现微服务时使用。
+description_en: "Design microservices architecture with service boundaries, event-driven communication, and resiliency patterns. Used when building distributed systems, decomposing monolithic systems, or implementing microservices."
+description_ar: "تصميم بنية الخدمات الصغيرة مع حدود الخدمة، والاتصالات القائمة على الأحداث، وأنماط المرونة. يُستخدم عند بناء الأنظمة الموزعة، أو تفكيك الأنظمة المتجانسة، أو تنفيذ الخدمات الصغيرة."
+description_ms: "Reka seni bina mikroservis dengan sempadan perkhidmatan, komunikasi dipacu peristiwa dan corak ketahanan. Gunakan apabila membina sistem teragih, mengurai sistem monolitik atau melaksanakan mikroservis."
+description_vi: "Thiết kế kiến trúc microservices với ranh giới dịch vụ, giao tiếp hướng sự kiện và mô hình đàn hồi. Sử dụng khi xây dựng hệ thống phân tán, phân rã hệ thống nguyên khối hoặc triển khai microservices."
 
 ---
 

@@ -2,6 +2,14 @@
 name: web-search
 description: |
   使用 DuckDuckGo Instant Answer API 进行网络搜索（无需 API 密钥）。当您需要在网络上搜索信息、定义、计算、转换或速览时使用。当用户提到“搜索”、“查找”、“查找信息”、“是什么”、“如何”或“谷歌某些东西”时也可以使用。该技能提供即时答案、定义、摘要和相关主题，无需外部 API 凭据。
+description_en: >-
+  Web search with DuckDuckGo Instant Answer API (no API key required). Use when you need to search the web for information, definitions, calculations, conversions, or quick facts. Also use when the user mentions "search", "look up", "find information", "what is", "how to", or "google something". This skill provides instant answers, definitions, summaries, and related topics without external API credentials.
+description_ar: >-
+  استخدم DuckDuckGo Instant Answer API للبحث على الويب (دون الحاجة إلى مفتاح API). استخدمه عندما تحتاج إلى البحث على الويب عن معلومات، أو تعريفات، أو حسابات، أو تحويلات، أو لمحات سريعة. استخدمه أيضًا عندما يذكر المستخدم "ابحث"، أو "جد"، أو "ابحث عن معلومات"، أو "ما هو"، أو "كيف"، أو "ابحث في جوجل عن شيء". توفر هذه المهارة إجابات فورية، وتعريفات، وملخصات، وموضوعات ذات صلة، دون الحاجة إلى بيانات اعتماد API خارجية.
+description_ms: >-
+  Lakukan carian web menggunakan DuckDuckGo Instant Answer API (tanpa kunci API). Gunakan apabila anda perlu mencari maklumat, definisi, pengiraan, penukaran atau gambaran pantas di web. Juga boleh digunakan apabila pengguna menyebut "cari", "geledah", "cari maklumat", "apakah", "bagaimana" atau "google sesuatu". Kemahiran ini menyediakan jawapan segera, definisi, ringkasan dan topik berkaitan tanpa kelayakan API luaran.
+description_vi: >-
+  Thực hiện tìm kiếm web bằng DuckDuckGo Instant Answer API (không cần khóa API). Dùng khi bạn cần tìm kiếm thông tin, định nghĩa, tính toán, chuyển đổi hoặc thông tin nhanh trên web. Cũng dùng khi người dùng nói "tìm kiếm", "tra cứu", "tìm thông tin", "là gì", "như thế nào" hoặc "google cái gì đó". Kỹ năng này cung cấp câu trả lời tức thì, định nghĩa, tóm tắt và chủ đề liên quan mà không cần thông tin xác thực API bên ngoài.
 
 ---
 

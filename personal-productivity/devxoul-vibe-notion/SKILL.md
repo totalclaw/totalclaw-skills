@@ -1,6 +1,10 @@
 ---
 name: vibe-notion
 description: 使用非官方私有 API 与 Notion 交互 - 页面、数据库、块、搜索、用户、评论
+description_en: "Interacting with Notion - Pages, Databases, Blocks, Searches, Users, Comments using the unofficial private API"
+description_ar: "التفاعل مع Notion - الصفحات وقواعد البيانات والكتل وعمليات البحث والمستخدمين والتعليقات باستخدام الخصوصية غير الرسمية API"
+description_ms: "Berinteraksi dengan Notion menggunakan API peribadi tidak rasmi - halaman, pangkalan data, blok, carian, pengguna, komen"
+description_vi: "Tương tác với Notion bằng API riêng tư không chính thức - trang, cơ sở dữ liệu, khối, tìm kiếm, người dùng, nhận xét"
 version: 1.3.1
 allowed-tools: Bash(vibe-notion:*)
 metadata:

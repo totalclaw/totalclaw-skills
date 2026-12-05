@@ -1,6 +1,10 @@
 ---
 name: security-dashboard
 description: OpenClaw 和 Linux 服务器基础设施的实时安全监控仪表板。监控网关状态、网络安全、公开暴露、系统更新、SSH 访问、TLS 证书和资源使用情况。
+description_en: "OpenClaw and Linux Real-time security monitoring dashboard for server infrastructure. Monitor gateway status, network security, public exposure, system updates, SSH access, TLS certificates, and resource usage."
+description_ar: "OpenClaw و Linux لوحة معلومات مراقبة الأمان في الوقت الفعلي للبنية الأساسية للخادم. مراقبة حالة البوابة وأمن الشبكة والتعرض العام وتحديثات النظام والوصول إلى SSH وشهادات TLS واستخدام الموارد."
+description_ms: "Papan pemuka pemantauan keselamatan masa nyata untuk infrastruktur pelayan OpenClaw dan Linux. Pantau status gerbang, keselamatan rangkaian, pendedahan awam, kemas kini sistem, akses SSH, sijil TLS dan penggunaan sumber."
+description_vi: "Bảng điều khiển giám sát bảo mật thời gian thực cho cơ sở hạ tầng máy chủ OpenClaw và Linux. Theo dõi trạng thái cổng, bảo mật mạng, phơi nhiễm công khai, cập nhật hệ thống, truy cập SSH, chứng chỉ TLS và mức sử dụng tài nguyên."
 
 ---
 

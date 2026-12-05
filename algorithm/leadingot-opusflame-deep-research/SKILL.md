@@ -2,6 +2,13 @@
 name: deep-research
 description: |
   框架驱动推理的自主多模型深度研究。生成 4 个并行模型代理（Gemini 2.5 Pro、o3、Opus、MiniMax），每个代理都将最佳实践框架应用于问题，然后合并为经过交叉验证的最终报告。在以下情况下使用：(1) 用户要求进行深入研究，(2) “研究 X”或“深入研究 X”，(3) 需要多个来源的复杂问题。不适合：简单的事实查找。
+description_en: >-
+  Autonomous multi-model deep research with framework-driven reasoning. Spawns 4 parallel model agents (Gemini 2.5 Pro, o3, Opus, MiniMax), each applying best-practice frameworks to the question, then merges into a cross-validated final report. Use when: (1) users ask for deep research, (2) "research X" or "deep dive into X", (3) complex questions requiring multiple sources. Not for: simple fact lookups.
+description_ar: "بحث معمق متعدد النماذج مستقل مدفوع بالإطار. يولّد 4 وكلاء نماذج متوازية (Gemini 2.5 Pro وo3 وOpus وMiniMax)، يطبّق كل وكيل أفضل الممارسات الإطارية على المشكلة، ثم تُدمج في تقرير نهائي متحقق منه تبادليًا. يُستخدم في الحالات التالية: (1) يطلب المستخدم بحثًا معمقًا، (2) «ابحث عن X» أو «تعمّق في X»، (3) مشكلة معقدة تحتاج مصادر متعددة. غير مناسب: البحث البسيط عن حقائق."
+description_ms: >-
+  Penyelidikan mendalam berbilang model autonom yang dipacu rangka kerja untuk penaakulan. Menjana 4 ejen model selari (Gemini 2.5 Pro, o3, Opus, MiniMax), setiap ejen menggunakan rangka kerja amalan terbaik pada masalah, kemudian digabungkan menjadi laporan akhir yang disahkan silang. Digunakan apabila: (1) pengguna meminta penyelidikan mendalam, (2) "selidik X" atau "selidik X secara mendalam", (3) masalah kompleks yang memerlukan berbilang sumber. Tidak sesuai untuk: pencarian fakta mudah.
+description_vi: >-
+  Nghiên cứu sâu đa mô hình tự chủ do khung dẫn dắt suy luận. Tạo 4 tác nhân mô hình song song (Gemini 2.5 Pro, o3, Opus, MiniMax), mỗi tác nhân áp dụng khung thực hành tốt nhất cho vấn đề, sau đó hợp nhất thành báo cáo cuối cùng đã được kiểm chứng chéo. Sử dụng khi: (1) người dùng yêu cầu nghiên cứu sâu, (2) "nghiên cứu X" hoặc "nghiên cứu sâu X", (3) vấn đề phức tạp cần nhiều nguồn. Không phù hợp: tra cứu sự kiện đơn giản.
 
 ---
 

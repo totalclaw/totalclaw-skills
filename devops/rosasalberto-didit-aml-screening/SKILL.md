@@ -7,6 +7,10 @@ description: |
   OFAC/UN/EU 观察名单、计算风险评分或执行反洗钱筛查
   使用迪迪特。支持1300+数据库，模糊名称匹配，可配置评分权重，
   和持续监测。
+description_en: "Integrate the Didit AML Screening standalone API to screen individuals or companies against global watchlists. Use when users want to perform AML checks, screen sanctions lists, check PEP status, detect adverse media, implement KYC/AML compliance, screen OFAC/UN/EU watchlists, calculate risk scores, or perform anti-money laundering screening with Didit. Supports 1300+ databases, fuzzy name matching, configurable scoring weights, and continuous monitoring."
+description_ar: "دمج Didit AML Screening المستقل API لفحص الأفراد أو الشركات مقابل قوائم المراقبة العالمية. يُستخدم عندما يريد المستخدم إجراء فحوصات AML، أو فحص قوائم العقوبات، أو التحقق من حالة PEP، أو كشف الإعلام السلبي، أو تنفيذ امتثال KYC/AML، أو فحص قوائم مراقبة OFAC/UN/EU، أو حساب درجة المخاطر، أو إجراء فحص مكافحة غسل الأموال باستخدام Didit. يدعم أكثر من 1300 قاعدة بيانات، ومطابقة الأسماء الضبابية، وأوزان تقييم قابلة للتهيئة، والمراقبة المستمرة."
+description_ms: "Integrasikan Didit AML Screening API kendiri untuk menyaring individu atau syarikat dalam senarai pemerhatian global. Gunakan apabila pengguna ingin melaksanakan semakan AML, menyaring senarai sekatan, menyemak status PEP, mengesan media negatif, melaksanakan pematuhan KYC/AML, menyaring senarai pemerhatian OFAC/UN/EU, mengira skor risiko atau melaksanakan penyaringan anti pengubahan wang haram menggunakan Didit. Menyokong 1300+ pangkalan data, padanan nama kabur, pemberat skor boleh dikonfigurasi dan pemantauan berterusan."
+description_vi: "Tích hợp Didit AML Screening độc lập API để sàng lọc cá nhân hoặc công ty trong danh sách giám sát toàn cầu. Sử dụng khi người dùng muốn thực hiện kiểm tra AML, sàng lọc danh sách trừng phạt, kiểm tra trạng thái PEP, phát hiện phương tiện tiêu cực, triển khai tuân thủ KYC/AML, sàng lọc danh sách giám sát OFAC/UN/EU, tính điểm rủi ro hoặc thực hiện sàng lọc chống rửa tiền với Didit. Hỗ trợ hơn 1300 cơ sở dữ liệu, khớp tên mờ, trọng số điểm có thể cấu hình và giám sát liên tục."
 version: 1.0.0
 metadata:
   openclaw:

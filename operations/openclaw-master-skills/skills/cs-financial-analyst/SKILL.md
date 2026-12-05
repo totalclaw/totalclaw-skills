@@ -1,6 +1,10 @@
 ---
 name: "financial-analyst"
 description: Performs financial ratio analysis, DCF valuation, budget variance analysis, and rolling forecast construction for strategic decision-making. Use when analyzing financial statements, building valuation models, assessing budget variances, or constructing financial projections and forecasts. Also applicable when users mention financial modeling, cash flow analysis, company valuation, financial projections, or spreadsheet analysis.
+description_zh: "执行财务比率分析、DCF估值、预算差异分析和滚动预测构建，以支持战略决策。适用于分析财务报表、构建估值模型、评估预算差异，或构建财务预测和预报时。也适用于用户提及财务建模、现金流分析、公司估值、财务预测或电子表格分析时。"
+description_ar: "يجري تحليل النسب المالية، وتقييم التدفقات النقدية المخصومة، وتحليل انحرافات الميزانية، وبناء التوقعات المتجددة لاتخاذ القرارات الاستراتيجية. يُستخدم عند تحليل البيانات المالية، أو بناء نماذج التقييم، أو تقييم انحرافات الميزانية، أو بناء الإسقاطات والتوقعات المالية. ينطبق أيضًا عندما يذكر المستخدمون النمذجة المالية، أو تحليل التدفق النقدي، أو تقييم الشركة، أو الإسقاطات المالية، أو تحليل جداول البيانات."
+description_ms: "Melakukan analisis nisbah kewangan, penilaian DCF, analisis varians belanjawan, dan pembinaan ramalan bergulir untuk membuat keputusan strategik. Digunakan apabila menganalisis penyata kewangan, membina model penilaian, menilai varians belanjawan, atau membina unjuran dan ramalan kewangan. Juga terpakai apabila pengguna menyebut pemodelan kewangan, analisis aliran tunai, penilaian syarikat, unjuran kewangan, atau analisis hamparan."
+description_vi: "Thực hiện phân tích tỷ số tài chính, định giá DCF, phân tích chênh lệch ngân sách và xây dựng dự báo cuốn chiếu phục vụ ra quyết định chiến lược. Dùng khi phân tích báo cáo tài chính, xây dựng mô hình định giá, đánh giá chênh lệch ngân sách hoặc xây dựng dự phóng và dự báo tài chính. Cũng áp dụng khi người dùng nhắc đến mô hình tài chính, phân tích dòng tiền, định giá công ty, dự phóng tài chính hoặc phân tích bảng tính."
 ---
 
 # Financial Analyst Skill

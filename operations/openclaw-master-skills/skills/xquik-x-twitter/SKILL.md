@@ -1,6 +1,10 @@
 ---
 name: x-twitter-scraper
 description: "X API & Twitter automation skill. Build integrations with the Xquik REST API, MCP server & webhooks: tweet search, user lookup, follower extraction, engagement metrics, giveaway draws, trending topics, account monitoring, reply/retweet/quote extraction, community & Space data, write actions (tweet, like, retweet, follow, DM, profile, media upload), Telegram integrations."
+description_zh: "X API 与 Twitter 自动化技能。使用 Xquik REST API、MCP 服务器和 webhooks 构建集成：推文搜索、用户查询、粉丝提取、互动指标、抽奖开奖、热门话题、账号监控、回复/转推/引用提取、社区与 Space 数据、写入操作（发推、点赞、转推、关注、私信、个人资料、媒体上传）、Telegram 集成。"
+description_ar: "مهارة أتمتة X API وTwitter. ابنِ تكاملات مع Xquik REST API وخادم MCP وwebhooks: البحث عن التغريدات، البحث عن المستخدمين، استخراج المتابعين، مقاييس التفاعل، سحوبات الهدايا، الموضوعات الرائجة، مراقبة الحسابات، استخراج الردود وإعادة التغريدات والاقتباسات، بيانات المجتمعات وSpaces، إجراءات الكتابة (تغريد، إعجاب، إعادة تغريد، متابعة، رسالة مباشرة، الملف الشخصي، رفع وسائط)، تكاملات Telegram."
+description_ms: "Kemahiran automasi X API & Twitter. Bina integrasi dengan Xquik REST API, pelayan MCP & webhook: carian tweet, carian pengguna, pengekstrakan pengikut, metrik penglibatan, cabutan hadiah, topik trending, pemantauan akaun, pengekstrakan balasan/retweet/petikan, data komuniti & Space, tindakan menulis (tweet, suka, retweet, ikut, DM, profil, muat naik media), integrasi Telegram."
+description_vi: "Kỹ năng tự động hóa X API & Twitter. Xây dựng tích hợp với Xquik REST API, máy chủ MCP & webhook: tìm kiếm tweet, tra cứu người dùng, trích xuất người theo dõi, chỉ số tương tác, quay số tặng quà, chủ đề xu hướng, giám sát tài khoản, trích xuất trả lời/đăng lại/trích dẫn, dữ liệu cộng đồng & Space, hành động ghi (tweet, thích, đăng lại, theo dõi, DM, hồ sơ, tải phương tiện), tích hợp Telegram."
 homepage: https://xquik.com
 read_when:
   - Building X/Twitter API integrations or automations

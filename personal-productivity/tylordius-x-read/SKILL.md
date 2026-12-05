@@ -1,6 +1,10 @@
 ---
 name: x-read
 description: 当您需要在不登录的情况下阅读推文/文章内容时，渲染并总结公共 X (Twitter) 链接。
+description_en: "Render and summarize public X (Twitter) links when you need to read tweet/article content without logging in."
+description_ar: "قم بعرض وتلخيص روابط X العامة (Twitter) عندما تحتاج إلى قراءة محتوى التغريدة/المقالة دون تسجيل الدخول."
+description_ms: "Apabila anda perlu membaca kandungan tweet/artikel tanpa log masuk, render dan ringkaskan pautan X (Twitter) awam."
+description_vi: "Dùng khi bạn cần đọc nội dung tweet/bài viết mà không cần đăng nhập, hiển thị và tóm tắt các liên kết X (Twitter) công khai."
 
 ---
 

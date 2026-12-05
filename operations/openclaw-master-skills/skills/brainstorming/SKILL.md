@@ -1,6 +1,10 @@
 ---
 name: brainstorming
 description: "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation."
+description_zh: "你必须在任何创造性工作之前使用此技能——创建功能、构建组件、添加功能或修改行为。在实现之前探索用户意图、需求和设计。"
+description_ar: "يجب عليك استخدام هذا قبل أي عمل إبداعي - إنشاء ميزات أو بناء مكونات أو إضافة وظائف أو تعديل السلوك. يستكشف نية المستخدم ومتطلباته والتصميم قبل التنفيذ."
+description_ms: "Anda MESTI menggunakan ini sebelum sebarang kerja kreatif - mencipta ciri, membina komponen, menambah fungsi atau mengubah tingkah laku. Meneroka niat, keperluan dan reka bentuk pengguna sebelum pelaksanaan."
+description_vi: "Bạn PHẢI dùng công cụ này trước mọi công việc sáng tạo - tạo tính năng, xây dựng thành phần, thêm chức năng hoặc sửa đổi hành vi. Khám phá ý định, yêu cầu và thiết kế của người dùng trước khi triển khai."
 ---
 
 # Brainstorming Ideas Into Designs

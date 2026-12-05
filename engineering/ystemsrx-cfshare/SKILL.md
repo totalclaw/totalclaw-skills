@@ -1,6 +1,10 @@
 ---
 name: cfshare
 description: 使用 cfshare CLI 将本地端口/文件公开为临时 Cloudflare Quick Tunnel URL。当用户需要本地服务的临时公共 URL、需要从终端共享文件/目录或需要检查/导出 cfshare 审核和策略状态时触发。
+description_en: "Use cfshare CLI to expose local ports/files as temporary Cloudflare Quick Tunnel URL. Triggered when a user needs a temporary public URL for a local service, needs to share a file/directory from the terminal, or needs to check/export cfshare audit and policy status."
+description_ar: "استخدم cfshare CLI لكشف المنافذ/الملفات المحلية كنفق Cloudflare السريع المؤقت URL. يتم تشغيله عندما يحتاج المستخدم إلى URL عام مؤقت لخدمة محلية، أو يحتاج إلى مشاركة ملف/دليل من الوحدة الطرفية، أو يحتاج إلى التحقق/تصدير تدقيق cfshare وحالة السياسة."
+description_ms: "Gunakan cfshare CLI untuk mendedahkan port/fail tempatan sebagai URL Cloudflare Quick Tunnel sementara. Dicetuskan apabila pengguna memerlukan URL awam sementara untuk perkhidmatan tempatan, perlu berkongsi fail/direktori daripada terminal atau perlu menyemak/eksport status audit dan dasar cfshare."
+description_vi: "Sử dụng cfshare CLI để công khai cổng/tệp cục bộ dưới dạng URL Cloudflare Quick Tunnel tạm thời. Kích hoạt khi người dùng cần URL công khai tạm thời cho dịch vụ cục bộ, cần chia sẻ tệp/thư mục từ terminal hoặc cần kiểm tra/xuất trạng thái kiểm toán và chính sách của cfshare."
 metadata: { "cfshare": { "emoji": "☁️", "requires": { "bins": ["cfshare", "cloudflared"] }, "author": "ystemsrx" } }
 allowed-tools: Bash(cfshare:*)
 ---

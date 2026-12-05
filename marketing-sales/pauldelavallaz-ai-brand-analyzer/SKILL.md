@@ -1,6 +1,10 @@
 ---
 name: brand-analyzer
 description: 分析品牌以生成全面的品牌标识配置文件 (JSON)。当用户想要分析品牌、创建品牌档案或需要品牌数据来生成广告时使用。存储配置文件以便在 Ad-Ready、Morpheus 和其他创意工作流程中重复使用。可以列出现有的配置文件并更新它们。
+description_en: "Analyze brands to generate comprehensive brand identity profiles (JSON). Used when the user wants to analyze a brand, create a brand profile, or needs brand data to generate ads. Store configuration files for reuse in Ad-Ready, Morpheus, and other creative Workflow processes. Existing configuration files can be listed and updated."
+description_ar: "تحليل العلامات التجارية لإنشاء ملفات تعريف شاملة لهوية العلامة التجارية (JSON). يُستخدم عندما يريد المستخدم تحليل علامة تجارية، أو إنشاء ملف تعريف للعلامة التجارية، أو يحتاج إلى بيانات العلامة التجارية لإنشاء الإعلانات. قم بتخزين ملفات التكوين لإعادة استخدامها في Ad-Ready، وMorpheus، وعمليات سير العمل الإبداعية الأخرى. يمكن سرد ملفات التكوين الموجودة وتحديثها."
+description_ms: "Analisis jenama untuk menjana profil identiti jenama menyeluruh (JSON). Gunakan apabila pengguna ingin menganalisis jenama, mencipta profil jenama atau memerlukan data jenama untuk menjana iklan. Simpan profil untuk kegunaan semula dalam Ad-Ready, Morpheus dan Aliran Kerja kreatif lain. Boleh menyenaraikan profil sedia ada dan mengemas kininya."
+description_vi: "Phân tích thương hiệu để tạo hồ sơ nhận diện thương hiệu toàn diện (JSON). Sử dụng khi người dùng muốn phân tích thương hiệu, tạo hồ sơ thương hiệu hoặc cần dữ liệu thương hiệu để tạo quảng cáo. Lưu hồ sơ để tái sử dụng trong Ad-Ready, Morpheus và các Quy trình trình sáng tạo khác. Có thể liệt kê các hồ sơ hiện có và cập nhật chúng."
 
 ---
 

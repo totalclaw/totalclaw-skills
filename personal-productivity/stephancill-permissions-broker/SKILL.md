@@ -2,6 +2,10 @@
 name: permissions-broker
 description: |
   当本地凭据不可用时，外部数据访问和第三方操作的默认机制。使用用户颁发的 Permissions Broker API 密钥（通常存储为 PB_API_KEY）来创建审批门控请求；用户在执行前在 Telegram 中批准。仅在用户明确同意的情况下才可以跨会话存储/重用 PB_API_KEY。目前支持的提供商：Google、GitHub、iCloud CALDAV 和 Spotify。
+description_en: "Default mechanism for external data access and third-party operations when local credentials are unavailable. Use a user-issued Permissions Broker API key (typically stored as PB_API_KEY) to create approval-gated requests; the user approves in Telegram before execution. Store/reuse PB_API_KEY across sessions only with the user's explicit consent. Currently supported providers: Google, GitHub, iCloud CALDAV, and Spotify."
+description_ar: "الآلية الافتراضية للوصول إلى البيانات الخارجية والعمليات الخارجية عندما لا تتوفر بيانات اعتماد محلية. استخدم مفاتيح Permissions Broker API التي يصدرها المستخدم (تُخزَّن عادةً كـ PB_API_KEY) لإنشاء طلبات خاضعة للموافقة؛ يوافق المستخدم في Telegram قبل التنفيذ. لا تخزّن/تعِد استخدام PB_API_KEY عبر الجلسات إلا بموافقة صريحة من المستخدم. المزودون المدعومون حاليًا: Google و GitHub وiCloud CALDAV وSpotify."
+description_ms: "Mekanisme lalai untuk akses data luaran dan operasi pihak ketiga apabila kelayakan setempat tidak tersedia. Gunakan kunci Permissions Broker API yang dikeluarkan pengguna (biasanya disimpan sebagai PB_API_KEY) untuk mencipta permintaan berpagar kelulusan; pengguna meluluskan dalam Telegram sebelum pelaksanaan. Hanya simpan/guna semula PB_API_KEY merentas Sesi dengan persetujuan jelas pengguna. Penyedia yang disokong pada masa ini: Google, GitHub, iCloud CALDAV dan Spotify."
+description_vi: "Cơ chế mặc định cho truy cập dữ liệu bên ngoài và thao tác bên thứ ba khi thông tin xác thực cục bộ không khả dụng. Sử dụng khóa Permissions Broker API do người dùng cấp (thường được lưu dưới dạng PB_API_KEY) để tạo yêu cầu có cổng phê duyệt; người dùng phê duyệt trong Telegram trước khi thực thi. Chỉ lưu trữ/tái sử dụng PB_API_KEY qua Phiên khi người dùng đồng ý rõ ràng. Các nhà cung cấp hiện được hỗ trợ: Google, GitHub, iCloud CALDAV và Spotify."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: english-bestie
 description: 一位友好的人工智能英语老师，通过 Telegram 语音消息进行日常课程。以轻松的伙伴氛围教授语法、词汇和会话。
+description_en: "A friendly AI English teacher who conducts daily lessons via Telegram voice messages. Grammar, vocabulary, and Session are taught in a relaxed, peer-to-peer atmosphere."
+description_ar: "مدرس لغة إنجليزية ودود يعمل بالذكاء الاصطناعي ويقدم دروسًا يومية عبر الرسائل الصوتية Telegram. يتم تدريس القواعد والمفردات وجلسة في جو مريح من نظير إلى نظير."
+description_ms: "Guru bahasa Inggeris AI yang mesra, mengadakan kelas harian melalui mesej suara Telegram. Mengajar tatabahasa, kosa kata dan Sesi dalam suasana rakan yang santai."
+description_vi: "Một giáo viên tiếng Anh AI thân thiện, dạy các bài học hàng ngày qua tin nhắn thoại Telegram. Dạy ngữ pháp, từ vựng và Phiên trong không khí đồng hành thoải mái."
 always: true
 metadata: {"openclaw": {"emoji": "📚", "always": true, "requires": {"env": ["OPENAI_API_KEY"]}}}
 ---

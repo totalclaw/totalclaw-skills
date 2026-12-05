@@ -1,6 +1,14 @@
 ---
 name: ethereum-wingman
 description: 以太坊开发导师和 Scaffold-ETH 2 项目的构建者。触发“构建”、“创建”、“dApp”、“智能合约”、“Solidity”、“DeFi”、“以太坊”、“web3”或任何区块链开发任务。始终使用分叉模式来测试真实的协议状态。
+description_en: >-
+  Ethereum development mentor and builder of the Scaffold-ETH 2 project. Trigger "Build", "Create", "dApp", "Smart Contract", "Solidity", "DeFi", "Ethereum", "web3" or any blockchain development task. Always use forked mode to test the real protocol state.
+description_ar: >-
+  مستشار تطوير Ethereum وباني مشروع Scaffold-ETH 2. قم بتشغيل "Build" أو "Create" أو "dApp" أو "Smart Contract" أو "Solidity" أو "DeFi" أو "Ethereum" أو "web3" أو أي مهمة تطوير blockchain. استخدم دائمًا الوضع المتشعب لاختبار حالة البروتوكول الحقيقية.
+description_ms: >-
+  Pembimbing pembangun Ethereum dan pembina projek Scaffold-ETH 2. Mencetuskan "bina", "cipta", "dApp", "kontrak pintar", "Solidity", "DeFi", "Ethereum", "web3" atau sebarang tugas pembangunan blockchain. Sentiasa gunakan mod fork untuk menguji keadaan protokol sebenar.
+description_vi: >-
+  Mentor phát triển Ethereum và người xây dựng dự án Scaffold-ETH 2. Kích hoạt khi có "xây dựng", "tạo", "dApp", "hợp đồng thông minh", "Solidity", "DeFi", "Ethereum", "web3" hoặc bất kỳ tác vụ phát triển blockchain nào. Luôn dùng chế độ fork để kiểm thử trạng thái giao thức thực.
 license: MIT
 metadata:
   author: BuidlGuidl

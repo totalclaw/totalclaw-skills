@@ -1,6 +1,10 @@
 ---
 name: tixflow
 description: 由人工智能驱动的活动助手，用于发现、预订和协调活动门票。与 KYD Labs 协议和 Google 日历集成。
+description_en: "An AI-powered event assistant for discovering, booking and coordinating event tickets. Integrates with KYD Labs protocol and Google Calendar."
+description_ar: "مساعد حدث مدعوم بالذكاء الاصطناعي لاكتشاف وحجز وتنسيق تذاكر الحدث. يتكامل مع بروتوكول KYD Labs وتقويم Google."
+description_ms: "Pembantu acara dikuasakan AI untuk menemui, menempah dan menyelaras tiket acara. Bersepadu dengan protokol KYD Labs dan Google Calendar."
+description_vi: "Trợ lý sự kiện do AI hỗ trợ, dùng để khám phá, đặt và điều phối vé sự kiện. Tích hợp với giao thức KYD Labs và Google Lịch."
 metadata:
   openclaw:
     requires:

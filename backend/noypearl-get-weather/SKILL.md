@@ -1,6 +1,10 @@
 ---
 name: weather-data-fetcher
 description: 从免费天气 API (Open-Meteo) 获取当前天气和预报数据。
+description_en: "Get current weather and forecast data from Free Weather API (Open-Meteo)."
+description_ar: "احصل على بيانات الطقس والتنبؤات الحالية من Free Weather API (Open-Meteo)."
+description_ms: "Dapatkan data cuaca semasa dan ramalan daripada API cuaca percuma (Open-Meteo)."
+description_vi: "Lấy dữ liệu thời tiết hiện tại và dự báo từ API thời tiết miễn phí (Open-Meteo)."
 user-invocable: true
 metadata:
   moltbot:

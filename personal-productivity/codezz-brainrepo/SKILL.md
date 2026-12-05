@@ -5,6 +5,14 @@ description: |
   触发条件：“保存此”、“记住”、“笔记”、“捕获”、“大脑转储”、每日/每周
   评论、搜索存储的知识、管理项目/领域/人员。可与任何读取的 AI 代理配合使用
   降价。将所有内容作为 .md 文件存储在 Obsidian、VS Code 或任何编辑器的 Git 存储库中。
+description_en: >-
+  Your personal knowledge base — capture, organize and retrieve everything with PARA + Zettelkasten. Triggers: "save this", "remember", "note", "capture", "brain dump", daily/weekly reviews, searching stored knowledge, managing projects/areas/people. Works with any AI agent that reads Markdown. Stores everything as .md files in a Git repository, in Obsidian, VS Code or any editor.
+description_ar: >-
+  قاعدة معرفتك الشخصية — التقط ونظّم واسترجع كل شيء باستخدام PARA + Zettelkasten. محفزات: "احفظ هذا"، "تذكّر"، "ملاحظة"، "التقط"، "تفريغ ذهني"، مراجعة يومية/أسبوعية، البحث في المعرفة المخزنة، إدارة المشاريع/المجالات/الأشخاص. تعمل مع أي وكيل ذكاء اصطناعي يقرأ Markdown. خزّن كل شيء كملفات .md في مستودع Git على Obsidian أو VS Code أو أي محرر.
+description_ms: >-
+  Pangkalan pengetahuan peribadi anda — tangkap, susun dan dapatkan semula segala-galanya menggunakan PARA + Zettelkasten. Pencetus: "simpan ini", "ingat", "nota", "tangkap", "Otak dump", ulasan harian/mingguan, cari pengetahuan tersimpan, urus projek/bidang/orang. Berfungsi dengan mana-mana ejen AI yang membaca Markdown. Simpan semuanya sebagai fail .md dalam repositori Git di Obsidian, VS Code atau mana-mana editor.
+description_vi: >-
+  Cơ sở kiến thức cá nhân của bạn — ghi lại, tổ chức và truy xuất mọi thứ bằng PARA + Zettelkasten. Điều kiện kích hoạt: "lưu cái này", "ghi nhớ", "ghi chú", "ghi lại", "Bộ não dump", đánh giá hàng ngày/hàng tuần, tìm kiếm kiến thức đã lưu, quản lý dự án/lĩnh vực/người. Hoạt động với bất kỳ tác nhân AI nào đọc markdown. Lưu mọi thứ dưới dạng tệp .md trong kho Git trên Obsidian, VS Code hoặc bất kỳ trình soạn thảo nào.
 
 ---
 

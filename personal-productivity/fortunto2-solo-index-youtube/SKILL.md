@@ -2,6 +2,13 @@
 name: solo-index-youtube
 description: |
   索引 YouTube 频道视频和文字记录以进行语义搜索。当用户说“索引 YouTube”、“添加 YouTube 频道”、“更新视频索引”或“索引文字记录”时使用。与 Solograph MCP（如果可用）一起使用或通过 yt-dlp 独立使用。
+description_en: >-
+  Index YouTube channel videos and transcripts for semantic search. Use when the user says "index YouTube", "add a YouTube channel", "update the video index" or "index transcripts". Works with Solograph MCP (if available) or standalone via yt-dlp.
+description_ar: "فهرسة فيديوهات قنوات YouTube والنصوص المكتوبة للبحث الدلالي. يُستخدم عندما يقول المستخدم «فهرس YouTube» أو «أضف قناة YouTube» أو «حدّث فهرس الفيديو» أو «فهرس النصوص المكتوبة». يُستخدم مع Solograph MCP (إن توفر) أو بشكل مستقل عبر yt-dlp."
+description_ms: >-
+  Indeks video dan transkrip saluran YouTube untuk carian semantik. Gunakan apabila pengguna berkata "indeks YouTube", "tambah saluran YouTube", "kemas kini indeks video" atau "indeks transkrip". Gunakan bersama Solograph MCP (jika tersedia) atau secara berdikari melalui yt-dlp.
+description_vi: >-
+  Lập chỉ mục video và bản ghi văn bản của kênh YouTube để tìm kiếm ngữ nghĩa. Dùng khi người dùng nói "lập chỉ mục YouTube", "thêm kênh YouTube", "cập nhật chỉ mục video" hoặc "lập chỉ mục bản ghi". Dùng cùng Solograph MCP (nếu có) hoặc độc lập qua yt-dlp.
 license: MIT
 metadata:
   author: fortunto2

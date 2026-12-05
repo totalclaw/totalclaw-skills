@@ -1,6 +1,10 @@
 ---
 name: near-phishing-detector
 description: 检测针对 NEAR 用户的潜在网络钓鱼 URL 和可疑合同。
+description_en: "Detect potential phishing URL and suspicious contracts targeting NEAR users."
+description_ar: "اكتشف عمليات التصيد الاحتيالي المحتملة URL والعقود المشبوهة التي تستهدف مستخدمي NEAR."
+description_ms: "Kesan URL pancingan data berpotensi dan kontrak mencurigakan yang menyasarkan pengguna NEAR."
+description_vi: "Phát hiện URL lừa đảo tiềm ẩn và hợp đồng đáng ngờ nhắm vào người dùng NEAR."
 metadata: {"author":"mastrophot","version":"0.1.0","homepage":"https://github.com/mastrophot/near-phishing-detector"}
 ---
 

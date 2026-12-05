@@ -1,6 +1,10 @@
 ---
 name: blackclaw
 description: 实时加密货币风险情报；在事情发生之前和发生时。两种工具：Flare（15 分钟前兆检测、立即警报）和 Core（60 分钟状态综合、情境评估）。免费访问最新分析。无需 API 密钥。升级到 x402 以进行自定义分析。
+description_en: "Real-time cryptocurrency risk intelligence; before and when something happens. Two tools: Flare (15-minute precursor detection, immediate alert) and Core (60-minute status synthesis, situational assessment). Get free access to the latest analysis. No API key is required. Upgrade to x402 for custom analysis."
+description_ar: "استخبارات مخاطر العملات المشفرة في الوقت الفعلي؛ قبل وعندما يحدث شيء ما. أداتان: Flare (الكشف عن السلائف لمدة 15 دقيقة، والتنبيه الفوري) والأساسية (توليف الحالة لمدة 60 دقيقة، وتقييم الموقف). احصل على حرية الوصول إلى أحدث التحليلات. لا يلزم وجود مفتاح API. الترقية إلى x402 للتحليل المخصص."
+description_ms: "Kecerdasan risiko mata wang kripto masa nyata; sebelum dan semasa kejadian berlaku. Dua alat: Flare (pengesanan petanda awal 15 minit, amaran segera) dan Core (sintesis status 60 minit, penilaian konteks). Akses percuma kepada analisis terkini. Tiada kunci API diperlukan. Naik taraf kepada x402 untuk analisis tersuai."
+description_vi: "Tình báo rủi ro crypto thời gian thực; trước và trong khi sự việc xảy ra. Hai công cụ: Flare (phát hiện điềm báo trước 15 phút, cảnh báo tức thì) và Core (tổng hợp trạng thái 60 phút, đánh giá tình huống). Truy cập miễn phí phân tích mới nhất. Không cần khóa API. Nâng cấp lên x402 để phân tích tùy chỉnh."
 homepage: https://github.com/blackswanwtf/blackswan-mcp
 metadata: {"emoji": "🦢", "requires": {"bins": ["curl"]}}
 ---

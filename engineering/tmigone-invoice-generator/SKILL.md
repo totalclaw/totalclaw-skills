@@ -1,6 +1,10 @@
 ---
 name: invoice-generator
 description: 从 JSON 数据生成专业的 PDF 发票。当用户需要创建包含公司/客户详细信息和行项目的发票、开票凭证或付款请求时使用。
+description_en: "Generate professional PDF invoices from JSON data. Used when the user needs to create an invoice, billing voucher or payment request containing company/customer details and line items."
+description_ar: "قم بإنشاء فواتير PDF احترافية من بيانات JSON. يتم استخدامه عندما يحتاج المستخدم إلى إنشاء فاتورة أو قسيمة فواتير أو طلب دفع يحتوي على تفاصيل الشركة/العميل والبنود."
+description_ms: "Jana invois PDF profesional daripada data JSON. Gunakan apabila pengguna perlu mencipta invois, baucar bil atau permintaan pembayaran yang mengandungi butiran syarikat/pelanggan dan item baris."
+description_vi: "Tạo hóa đơn PDF chuyên nghiệp từ dữ liệu JSON. Sử dụng khi người dùng cần tạo hóa đơn, chứng từ thanh toán hoặc yêu cầu thanh toán có thông tin chi tiết công ty/khách hàng và các mục hàng."
 metadata: {"clawdbot":{"emoji":"🧾","requires":{"bins":["node","jq","weasyprint"],"env":["INVOICE_DIR"]},"primaryEnv":"INVOICE_DIR"}}
 ---
 

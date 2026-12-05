@@ -1,6 +1,10 @@
 ---
 name: desearch-x-search
 description: 实时搜索 X (Twitter)。按关键字、用户或主题标签查找帖子。获取用户的时间线、回复、转发者，或通过 ID 或 URL 获取特定帖子。支持高级过滤器，例如日期范围、语言、参与阈值和媒体类型。
+description_en: "Search X (Twitter) in real time. Find posts by keyword, user or hashtag. Get a user's timeline, replies, retweets, or get a specific post by ID or URL. Supports advanced filters such as date range, language, engagement threshold and media type."
+description_ar: "بحث X (تويتر) في الوقت الحقيقي. ابحث عن المشاركات حسب الكلمة الرئيسية أو المستخدم أو الهاشتاج. احصل على الجدول الزمني للمستخدم أو الردود أو إعادة التغريد أو احصل على منشور محدد بواسطة المعرف أو URL. يدعم المرشحات المتقدمة مثل النطاق الزمني واللغة وعتبة المشاركة ونوع الوسائط."
+description_ms: "Cari X (Twitter) secara masa nyata. Cari siaran mengikut kata kunci, pengguna atau hashtag. Dapatkan garis masa pengguna, balasan, penge tweet semula, atau siaran tertentu melalui ID atau URL. Sokong penapis lanjutan seperti julat tarikh, bahasa, ambang penglibatan dan jenis media."
+description_vi: "Tìm kiếm X (Twitter) trong thời gian thực. Tìm bài đăng theo từ khóa, người dùng hoặc hashtag. Lấy dòng thời gian, trả lời, người đăng lại của người dùng, hoặc lấy bài đăng cụ thể theo ID hoặc URL. Hỗ trợ bộ lọc nâng cao như phạm vi ngày, ngôn ngữ, ngưỡng tương tác và loại phương tiện."
 metadata: {"clawdbot":{"emoji":"𝕏","homepage":"https://desearch.ai","requires":{"env":["DESEARCH_API_KEY"]}}}
 ---
 

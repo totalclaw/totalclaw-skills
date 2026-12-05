@@ -1,6 +1,10 @@
 ---
 name: youmind
 description: 当用户需要通过 API 进行 Youmind 板操作（列出/查找/创建板、添加链接/文件、聊天、生成图像/幻灯片/文档、提取工件）时，请使用此技能。浏览器仅用于身份验证引导/刷新。
+description_en: "Use this Skill when user needs to do Youmind board operations (list/find/create boards, add links/files, chat, generate images/slides/documents, extract artifacts) via API. The browser is only used for authentication boot/refresh."
+description_ar: "استخدم مهارة عندما يحتاج المستخدم إلى القيام بعمليات لوحة Youmind (قائمة/بحث/إنشاء لوحات، وإضافة روابط/ملفات، والدردشة، وإنشاء صور/شرائح/مستندات، واستخراج العناصر) عبر API. يتم استخدام المتصفح فقط للتمهيد/التحديث للمصادقة."
+description_ms: "Apabila pengguna perlu melakukan operasi papan Youmind melalui API (senaraikan/cari/cipta papan, tambah pautan/fail, sembang, jana imej/slaid/dokumen, ekstrak artifak), gunakan Kemahiran ini. Pelayar hanya digunakan untuk panduan/pemuatan semula pengesahan identiti."
+description_vi: "Khi người dùng cần thực hiện thao tác bảng Youmind qua API (liệt kê/tìm/tao bảng, thêm liên kết/tệp, trò chuyện, tạo hình ảnh/trang trình chiếu/tài liệu, trích xuất artifact), hãy dùng Kỹ năng này. Trình duyệt chỉ dùng để dẫn/ làm mới xác thực."
 
 ---
 

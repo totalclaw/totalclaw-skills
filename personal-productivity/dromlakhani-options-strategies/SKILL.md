@@ -4,6 +4,10 @@ description: |
   流行期权交易策略的综合指南和执行框架。
   当用户要求解释、设置、分析或比较期权策略时使用
   包括方向性、中性、波动性和基于收入的投资。
+description_en: "Comprehensive guide and execution framework for popular options trading strategies. Use when the user asks to explain, set up, analyze, or compare options strategies, including directional, neutral, volatility, and income-based investments."
+description_ar: "دليل شامل وإطار تنفيذ لاستراتيجيات تداول الخيارات الشائعة. يُستخدم عندما يطلب المستخدم شرح أو إعداد أو تحليل أو مقارنة استراتيجيات الخيارات، بما في ذلك الاستراتيجيات الاتجاهية والمحايدة والتقلبية والقائمة على الدخل."
+description_ms: "Panduan komprehensif dan rangka kerja pelaksanaan strategi dagangan opsyen popular. Digunakan apabila pengguna meminta penjelasan, Tetapan, analisis atau perbandingan strategi opsyen termasuk pelaburan berarah, neutral, volatiliti dan berasaskan pendapatan."
+description_vi: "Hướng dẫn toàn diện và khung thực thi cho các chiến lược giao dịch quyền chọn phổ biến. Sử dụng khi người dùng yêu cầu giải thích, Cài đặt, phân tích hoặc so sánh các chiến lược quyền chọn, bao gồm đầu tư theo hướng, trung tính, biến động và dựa trên thu nhập."
 
 ---
 

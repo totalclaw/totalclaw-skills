@@ -1,6 +1,10 @@
 ---
 name: easy-opencode
 description: opencode可以做所有与代码相关的事情
+description_en: "opencode can do everything related to code"
+description_ar: "يمكن لـ opencode القيام بكل ما يتعلق بالرمز"
+description_ms: "opencode boleh melakukan semua perkara berkaitan kod"
+description_vi: "opencode có thể làm mọi việc liên quan đến mã"
 metadata: {"clawdbot":{"emoji":"💯🚀🎯","requires":{"bins":["opencode"]}}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: nodejs-backend-patterns
 description: Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling, authentication, database integration, and API design best practices. Use when creating Node.js servers, REST APIs, GraphQL backends, or microservices architectures.
+description_zh: "使用 Express/Fastify 构建生产级 Node.js 后端服务，实现中间件模式、错误处理、认证、数据库集成及 API 设计最佳实践。在创建 Node.js 服务器、REST API、GraphQL 后端或微服务架构时使用。"
+description_ar: "ابنِ خدمات خلفية Node.js جاهزة للإنتاج باستخدام Express/Fastify، مع تنفيذ أنماط الوسيط، ومعالجة الأخطاء، والمصادقة، وتكامل قواعد البيانات، وأفضل ممارسات تصميم API. استخدمه عند إنشاء خوادم Node.js أو REST APIs أو خلفيات GraphQL أو بنى الخدمات المصغرة."
+description_ms: "Bina perkhidmatan bahagian belakang Node.js sedia pengeluaran dengan Express/Fastify, melaksanakan corak middleware, pengendalian ralat, pengesahan, integrasi pangkalan data dan amalan terbaik reka bentuk API. Gunakan apabila mencipta pelayan Node.js, API REST, bahagian belakang GraphQL atau seni bina mikroservis."
+description_vi: "Xây dựng dịch vụ backend Node.js sẵn sàng cho môi trường sản xuất với Express/Fastify, triển khai mẫu middleware, xử lý lỗi, xác thực, tích hợp cơ sở dữ liệu và thực hành tốt nhất thiết kế API. Dùng khi tạo máy chủ Node.js, REST API, backend GraphQL hoặc kiến trúc microservice."
 ---
 
 # Node.js Backend Patterns

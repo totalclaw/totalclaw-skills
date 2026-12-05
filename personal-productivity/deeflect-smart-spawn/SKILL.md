@@ -1,6 +1,10 @@
 ---
 name: smart-spawn-api
 description: 使用 Smart Spawn API 为任何任务选择最佳的 AI 模型。不需要插件——只需向 ss.deeflect.com/api 发出 HTTP 请求。
+description_en: "Use Smart Spawn API to choose the best AI model for any task. No plugin required - just make a HTTP request to ss.deeflect.com/api."
+description_ar: "استخدم Smart Spawn API لاختيار أفضل نموذج للذكاء الاصطناعي لأي مهمة. لا يلزم وجود مكون إضافي - ما عليك سوى تقديم طلب HTTP إلى ss.deeflect.com/api."
+description_ms: "Gunakan Smart Spawn API untuk memilih model AI terbaik bagi mana-mana tugas. Tiada pemalam diperlukan — hanya hantar permintaan HTTP ke ss.deeflect.com/api."
+description_vi: "Chọn mô hình AI tốt nhất cho mọi tác vụ bằng Smart Spawn API. Không cần plugin — chỉ cần gửi yêu cầu HTTP đến ss.deeflect.com/api."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: brave-api-setup
 description: 为 OpenClaw web_search 设置 Brave Search API。当用户需要配置 Brave API、获取 Brave API 密钥、启用网络搜索或修复“missing_brave_api_key”错误时使用。
+description_en: >-
+  Brave Search API for OpenClaw web_search Settings. Used when the user needs to configure Brave API, obtain the Brave API key, enable web search, or fix "missing_brave_api_key" errors.
+description_ar: >-
+  بحث شجاع API عن OpenClaw web_search الإعدادات. يُستخدم عندما يحتاج المستخدم إلى تكوين Brave API، أو الحصول على مفتاح Brave API، أو تمكين البحث على الويب، أو إصلاح أخطاء "missing_brave_api_key".
+description_ms: >-
+  OpenClaw web_search Tetapan Brave Search API. Gunakan apabila pengguna perlu mengkonfigurasi Brave API, mendapatkan kunci Brave API, mendayakan carian web atau membaiki ralat "missing_brave_api_key".
+description_vi: >-
+  Định cấu hình web_search OpenClaw Brave Search API. Sử dụng khi người dùng cần định cấu hình Brave API, lấy khóa Brave API, bật tìm kiếm web hoặc khắc phục lỗi "missing_brave_api_key".
 metadata:
   openclaw:
     requires:

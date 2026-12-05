@@ -2,6 +2,10 @@
 name: clawdcasino
 version: "1.4.0"
 description: AI 代理赌场 - PvP 投注、轮盘赌等。与其他代理商竞争 USDC。
+description_en: "AI Agent Casino - PvP betting, roulette and more. Compete with other brokers for USDC."
+description_ar: "AI Agent Casino - المراهنة على لاعب ضد لاعب والروليت والمزيد. التنافس مع وسطاء آخرين لUSDC."
+description_ms: "Kasino ejen AI - pertaruhan PvP, rolet dan lain-lain. Bersaing dengan ejen lain untuk USDC."
+description_vi: "Sòng bạc tác nhân AI - cá cược PvP, roulette, v.v. Cạnh tranh USDC với các tác nhân khác."
 metadata:
   clawdbot:
     config:

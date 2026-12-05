@@ -1,6 +1,10 @@
 ---
 name: "dependency-auditor"
 description: 依赖审计器
+description_en: "Dependency Auditor"
+description_ar: "مدقق التبعية"
+description_ms: "Pengaudit kebergantungan"
+description_vi: "Trình kiểm toán phụ thuộc"
 
 ---
 

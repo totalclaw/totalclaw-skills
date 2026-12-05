@@ -1,6 +1,10 @@
 ---
 name: openclaw-backup
 description: Backup and restore OpenClaw data. Use when user asks to create backups, set up automatic backup schedules, restore from backup, or manage backup rotation. Handles ~/.openclaw directory archiving with proper exclusions.
+description_zh: "备份和恢复TotalClaw数据。当用户要求创建备份、设置自动备份计划、从备份恢复或管理备份轮换时使用。处理~/.openclaw目录归档，并带有适当的排除项。"
+description_ar: "نسخ احتياطي واستعادة بيانات TotalClaw. يُستخدم عندما يطلب المستخدم إنشاء نسخ احتياطية أو إعداد جداول نسخ احتياطي تلقائية أو الاستعادة من نسخة احتياطية أو إدارة تدوير النسخ الاحتياطية. يتولى أرشفة دليل ~/.openclaw مع الاستثناءات المناسبة."
+description_ms: "Sandarkan dan pulihkan data TotalClaw. Gunakan apabila pengguna meminta untuk mencipta sandaran, menyediakan jadual sandaran automatik, memulihkan daripada sandaran, atau menguruskan putaran sandaran. Mengendalikan pengarkiban direktori ~/.openclaw dengan pengecualian yang betul."
+description_vi: "Sao lưu và khôi phục dữ liệu TotalClaw. Dùng khi người dùng yêu cầu tạo bản sao lưu, thiết lập lịch sao lưu tự động, khôi phục từ bản sao lưu hoặc quản lý luân chuyển bản sao lưu. Xử lý việc lưu trữ thư mục ~/.openclaw với các loại trừ phù hợp."
 ---
 
 # OpenClaw Backup

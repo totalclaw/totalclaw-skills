@@ -1,6 +1,10 @@
 ---
 name: spot
 description: 使用币安 API 的币安 Spot 请求。身份验证需要 API 密钥和密钥。支持测试网和主网。
+description_en: "Binance Spot request using Binance API. Authentication requires the API key and key. Supports testnet and mainnet."
+description_ar: "طلب Binance Spot باستخدام Binance API. تتطلب المصادقة استخدام المفتاح والمفتاح API. يدعم testnet والشبكة الرئيسية."
+description_ms: "Permintaan Binance Spot menggunakan Binance API. Pengesahan memerlukan kunci API dan rahsia. Menyokong testnet dan mainnet."
+description_vi: "Yêu cầu Binance Spot bằng Binance API. Xác thực cần khóa và bí mật API. Hỗ trợ testnet và mainnet."
 metadata:
   version: 1.0.1
   author: Binance

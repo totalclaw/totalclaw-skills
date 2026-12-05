@@ -1,6 +1,10 @@
 ---
 name: goal-mode
 description: 动态目标感知浏览助手，可生成清单、评估页面相关性、生成会话总结并将所有会话数据保留到工作区。
+description_en: "A dynamic target-aware browsing assistant that generates lists, evaluates page relevance, generates Session summaries, and retains all Session data to Workspace."
+description_ar: "مساعد تصفح ديناميكي مدرك للهدف يقوم بإنشاء قوائم وتقييم مدى صلة الصفحة وإنشاء ملخصات جلسة والاحتفاظ بجميع بيانات جلسة إلى مساحة العمل."
+description_ms: "Pembantu pelayaran sedar sasaran dinamik, boleh menjana senarai semak, menilai kerelevanan halaman, menjana ringkasan Sesi dan menyimpan semua data Sesi ke Ruang Kerja."
+description_vi: "Trợ lý duyệt web nhận biết mục tiêu linh hoạt, có thể tạo danh sách, đánh giá mức độ liên quan của trang, tạo tóm tắt Phiên và lưu tất cả dữ liệu Phiên vào Không gian làm việc."
 allowed-tools: read write
 ---
 

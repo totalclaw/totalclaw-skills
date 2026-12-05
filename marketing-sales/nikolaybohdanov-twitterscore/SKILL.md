@@ -1,6 +1,10 @@
 ---
 name: twitterscore
 description: 使用 TwitterScore.io API 研究、分析和跟踪 Twitter 影响力。获取分数、分析关注者、跟踪增长并比较帐户。
+description_en: "Research, analyze and track Twitter influence with TwitterScore.io API. Get scores, analyze followers, track growth and compare accounts."
+description_ar: "يمكنك البحث عن تأثير تويتر وتحليله وتتبعه باستخدام TwitterScore.io API. احصل على النتائج، وقم بتحليل المتابعين، وتتبع النمو، وقارن بين الحسابات."
+description_ms: "Gunakan TwitterScore.io API untuk meneliti, menganalisis dan menjejak pengaruh Twitter. Dapatkan skor, analisis pengikut, jejak pertumbuhan dan bandingkan akaun."
+description_vi: "Sử dụng TwitterScore.io API để nghiên cứu, phân tích và theo dõi ảnh hưởng trên Twitter. Nhận điểm số, phân tích người theo dõi, theo dõi tăng trưởng và so sánh các tài khoản."
 
 ---
 

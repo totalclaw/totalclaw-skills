@@ -2,6 +2,10 @@
 name: bitrix24-agent
 description: |
   设计、实施、调试和强化 AI 代理与 Bitrix24 REST API（Webhooks、OAuth 2.0、范围、事件、批处理、限制和 REST 3.0）之间的集成。当要求将 AI 助手/代理连接到 Bitrix24、自动化 CRM/任务/聊天、处理 Bitrix24 事件、选择身份验证模型或解决 Bitrix24 API 错误和性能问题时使用。
+description_en: "Design, implement, debug, and harden integrations between AI agents and Bitrix24 REST API (Webhooks, OAuth 2.0, scopes, events, batch, limits, and REST 3.0). Use when asked to connect an AI assistant/agent to Bitrix24, automate CRM/tasks/chat, handle Bitrix24 events, choose an auth model, or troubleshoot Bitrix24 API errors and performance issues."
+description_ar: "تصميم وتنفيذ وتصحيح وتعزيز التكامل بين وكلاء الذكاء الاصطناعي وBitrix24 REST API (Webhooks، OAuth 2.0، النطاقات، الأحداث، المعالجة الدفعية، الحدود وREST 3.0). استخدمه عند طلب ربط مساعد/وكيل ذكاء اصطناعي بـ Bitrix24، أو أتمتة CRM/المهام/المحادثة، أو معالجة أحداث Bitrix24، أو اختيار نموذج المصادقة، أو حل أخطاء ومشكلات أداء Bitrix24 API."
+description_ms: "Reka, laksana, nyahpepijat dan perkukuh integrasi antara ejen AI dan Bitrix24 REST API (Webhooks, OAuth 2.0, skop, peristiwa, kelompok, had dan REST 3.0). Gunakan apabila diminta menyambungkan pembantu/ejen AI ke Bitrix24, mengautomasikan CRM/tugasan/sembang, mengendalikan peristiwa Bitrix24, memilih model pengesahan atau menyelesaikan ralat dan isu prestasi API Bitrix24."
+description_vi: "Thiết kế, triển khai, gỡ lỗi và tăng cường tích hợp giữa AI agent và Bitrix24 REST API (Webhooks, OAuth 2.0, phạm vi, sự kiện, xử lý hàng loạt, giới hạn và REST 3.0). Sử dụng khi được yêu cầu kết nối trợ lý/agent AI với Bitrix24, tự động hóa CRM/nhiệm vụ/chat, xử lý sự kiện Bitrix24, chọn mô hình xác thực hoặc giải quyết lỗi và vấn đề hiệu năng của Bitrix24 API."
 
 ---
 

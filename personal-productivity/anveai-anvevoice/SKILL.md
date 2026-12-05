@@ -1,6 +1,10 @@
 ---
 name: anvevoice
 description: 将人工智能语音助手添加到您的网站。通过自然的语音对话吸引访客、捕获线索、自动化支持并提高转化率。
+description_en: "Add an AI voice assistant to your website. Engage visitors, capture leads, automate support, and increase conversions with natural voice conversations."
+description_ar: "أضف مساعدًا صوتيًا يعمل بالذكاء الاصطناعي إلى موقع الويب الخاص بك. قم بإشراك الزائرين واجتذاب العملاء المحتملين وتقديم الدعم تلقائيًا وزيادة التحويلات من خلال محادثات صوتية طبيعية."
+description_ms: "Tambah pembantu suara AI ke laman web anda. Tarik pengunjung, tangkap petunjuk, automasikan sokongan dan tingkatkan kadar penukaran melalui Sembang suara semula jadi."
+description_vi: "Thêm trợ lý giọng nói AI vào trang web của bạn. Thu hút khách truy cập bằng giọng nói tự nhiên Trò chuyện, thu thập khách hàng tiềm năng, tự động hóa hỗ trợ và tăng tỷ lệ chuyển đổi."
 metadata:
   openclaw.requires.env:
     - ANVEVOICE_API_KEY

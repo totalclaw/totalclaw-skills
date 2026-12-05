@@ -4,6 +4,14 @@ description: |
   分析测试覆盖率差距。当用户说“测试覆盖率”时使用，
   “未测试的内容”、“覆盖范围差距”、“缺少测试”、“覆盖范围报告”、
   或“什么需要测试”。
+description_en: >-
+  Analyze test coverage gaps. Use when the user says "test coverage", "what's untested", "coverage gaps", "missing tests", "coverage report", or "what needs testing".
+description_ar: >-
+  تحليل فجوات تغطية الاختبار. يُستخدم عندما يقول المستخدم "تغطية الاختبار" أو "ما لم يُختبر" أو "فجوات التغطية" أو "اختبارات مفقودة" أو "تقرير التغطية" أو "ما يحتاج إلى اختبار".
+description_ms: >-
+  Analisis jurang liputan ujian. Gunakan apabila pengguna menyebut "liputan ujian", "perkara yang belum diuji", "jurang liputan", "ujian yang hilang", "laporan liputan" atau "apa yang perlu diuji".
+description_vi: >-
+  Phân tích khoảng trống độ phủ kiểm thử. Dùng khi người dùng nói "độ phủ kiểm thử", "nội dung chưa được kiểm thử", "khoảng trống phạm vi bao phủ", "thiếu kiểm thử", "báo cáo phạm vi bao phủ" hoặc "cần kiểm thử gì".
 
 ---
 

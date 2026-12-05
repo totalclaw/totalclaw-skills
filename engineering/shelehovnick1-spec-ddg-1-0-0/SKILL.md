@@ -2,6 +2,10 @@
 name: ddg
 description: |
   使用 ddgr（来自终端的 DuckDuckGo）从命令行执行注重隐私的 Web 搜索。当用户想要 (1) 从终端搜索网络，(2) 在不打开浏览器的情况下执行 DuckDuckGo 搜索，(3) 以文本格式快速获取搜索结果，(4) 私密搜索而不跟踪，(5) 从终端使用 DuckDuckGo 刘海 (!) 时使用。
+description_en: "Use ddgr (DuckDuckGo from the terminal) to perform privacy-focused web searches from the command line. Use when users want to (1) search the web from the terminal, (2) run DuckDuckGo searches without opening a browser, (3) quickly get search results in text format, (4) search privately without tracking, (5) use DuckDuckGo bangs (!) from the terminal."
+description_ar: "استخدم ddgr (DuckDuckGo من الطرفية) لإجراء بحث ويب يراعي الخصوصية من سطر الأوامر. استخدمه عندما يريد المستخدم (1) البحث في الويب من الطرفية، (2) إجراء بحث DuckDuckGo دون فتح متصفح، (3) الحصول على نتائج البحث بسرعة بصيغة نصية، (4) البحث بشكل خاص دون تتبع، (5) استخدام رموز DuckDuckGo (!) من الطرفية."
+description_ms: "Lakukan carian web yang mengutamakan privasi dari baris arahan menggunakan ddgr (DuckDuckGo dari terminal). Gunakan apabila pengguna mahu (1) mencari web dari terminal, (2) melakukan carian DuckDuckGo tanpa membuka pelayar, (3) mendapatkan hasil carian dengan pantas dalam format teks, (4) mencari secara peribadi tanpa penjejakan, (5) menggunakan bang (!) DuckDuckGo dari terminal."
+description_vi: "Sử dụng ddgr (DuckDuckGo từ terminal) để thực hiện tìm kiếm web chú trọng quyền riêng tư từ dòng lệnh. Sử dụng khi người dùng muốn (1) tìm kiếm web từ terminal, (2) thực hiện tìm kiếm DuckDuckGo mà không mở trình duyệt, (3) nhanh chóng nhận kết quả tìm kiếm ở định dạng văn bản, (4) tìm kiếm riêng tư không bị theo dõi, (5) sử dụng DuckDuckGo bang (!) từ terminal."
 
 ---
 

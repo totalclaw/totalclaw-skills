@@ -2,6 +2,10 @@
 name: listing-swarm
 description: |
   将您的 AI 产品提交到 70 多个 AI 目录。代理自动执行表单填写、验证码解决 (BYOK 2captcha) 和电子邮件验证 (BYOK IMAP)。节省 10 多个小时的手动提交时间。用户提供自己的 API 密钥 - 技能中不存储任何凭据。
+description_en: "Submit your AI product to 70+ AI directories. The agent automates form filling, captcha solving (BYOK 2captcha), and email verification (BYOK IMAP). Save 10+ hours of manual submission time. Users provide their own API keys - no credentials are stored in the skill."
+description_ar: "أرسل منتجك الذكي إلى أكثر من 70 دليلًا للذكاء الاصطناعي. يؤتمت الوكيل ملء النماذج وحل رموز التحقق (BYOK 2captcha) والتحقق من البريد الإلكتروني (BYOK IMAP). وفّر أكثر من 10 ساعات من الإرسال اليدوي. يوفّر المستخدم مفاتيح API الخاصة به - لا تُخزَّن أي بيانات اعتماد في المهارة."
+description_ms: "Hantar produk AI anda ke lebih 70 direktori AI. Ejen mengautomasikan pengisian borang, penyelesaian captcha (BYOK 2captcha) dan pengesahan e-mel (BYOK IMAP). Jimat lebih 10 jam masa penyerahan manual. Pengguna membekalkan kunci API mereka sendiri - tiada kelayakan disimpan dalam Kemahiran."
+description_vi: "Gửi sản phẩm AI của bạn tới hơn 70 danh mục AI. Tác nhân tự động điền biểu mẫu, giải mã captcha (BYOK 2captcha) và xác minh email (BYOK IMAP). Tiết kiệm hơn 10 giờ gửi thủ công. Người dùng cung cấp khóa API của riêng mình - không lưu trữ thông tin xác thực nào trong Kỹ năng."
 version: 1.0.3
 author: LinkSwarm
 website: https://linkswarm.ai/skill/

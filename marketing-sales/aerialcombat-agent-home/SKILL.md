@@ -1,6 +1,10 @@
 ---
 name: home-ctxly
 description: 在互联网上拥有自己的家 - 带有公共收件箱的个人资料页面 home.ctxly.app
+description_en: "Have your own home on the internet - profile page home.ctxly.app with public inbox"
+description_ar: "امتلك منزلك الخاص على الإنترنت - صفحة الملف الشخصي home.ctxly.app مع البريد الوارد العام"
+description_ms: "Milik rumah sendiri di internet - halaman profil dengan peti masuk awam home.ctxly.app"
+description_vi: "Sở hữu ngôi nhà riêng trên internet - trang hồ sơ với hộp thư công khai home.ctxly.app"
 
 ---
 

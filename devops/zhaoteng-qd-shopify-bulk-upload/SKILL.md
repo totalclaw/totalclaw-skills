@@ -1,6 +1,10 @@
 ---
 name: shopify-bulk-upload
 description: 批量上传产品到 Shopify 商店。从 Excel/CSV 读取产品数据，自动创建产品、图像、变体、价格和库存。使用案例：（1）批量上架新产品（2）将产品从其他平台迁移到Shopify（3）批量更新现有产品信息。
+description_en: "Bulk upload products to your Shopify store. Read product data from Excel/CSV and automatically create products, images, variations, prices and inventory. Use cases: (1) List new products in batches (2) Migrate products from other platforms to Shopify (3) Update existing product information in batches."
+description_ar: "تحميل المنتجات بشكل جماعي إلى متجر Shopify الخاص بك. اقرأ بيانات المنتج من Excel/CSV وقم تلقائيًا بإنشاء المنتجات والصور والتنوعات والأسعار والمخزون. حالات الاستخدام: (1) إدراج منتجات جديدة على دفعات (2) ترحيل المنتجات من منصات أخرى إلى Shopify (3) تحديث معلومات المنتج الموجودة على دفعات."
+description_ms: "Muat naik produk secara pukal ke kedai Shopify. Baca data produk daripada Excel/CSV, cipta produk, imej, varian, harga dan inventori secara automatik. Kes penggunaan: (1) Senaraikan produk baharu secara pukal (2) Pindahkan produk daripada platform lain ke Shopify (3) Kemas kini maklumat produk sedia ada secara pukal."
+description_vi: "Tải hàng loạt sản phẩm lên cửa hàng Shopify. Đọc dữ liệu sản phẩm từ Excel/CSV, tự động tạo sản phẩm, hình ảnh, biến thể, giá và tồn kho. Trường hợp sử dụng: (1) Đăng hàng loạt sản phẩm mới (2) Di chuyển sản phẩm từ nền tảng khác sang Shopify (3) Cập nhật hàng loạt thông tin sản phẩm hiện có."
 
 ---
 

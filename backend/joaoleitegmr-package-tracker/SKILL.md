@@ -1,6 +1,10 @@
 ---
 name: package-tracker
 description: 通过 17track API 跟踪包裹和发货。当用户要求跟踪包裹、检查递送状态、添加跟踪号码、列出跟踪的货件或获取递送更新时使用。通过自动运营商检测和跟踪 URL 支持全球 2000 多家运营商。
+description_en: "Track packages and shipments via 17track API. Used when users request to track a package, check delivery status, add a tracking number, list tracked shipments, or get delivery updates. Supports over 2000 carriers worldwide with automatic carrier detection and tracking URL."
+description_ar: "تتبع الطرود والشحنات عبر 17track API. يُستخدم عندما يطلب المستخدمون تتبع طرد ما، أو التحقق من حالة التسليم، أو إضافة رقم تتبع، أو إدراج الشحنات المتعقبة، أو الحصول على تحديثات التسليم. يدعم أكثر من 2000 شركة اتصالات حول العالم من خلال اكتشاف وتتبع شركات الاتصالات تلقائيًا URL."
+description_ms: "Jejak bungkusan dan penghantaran melalui 17track API. Gunakan apabila pengguna meminta untuk menjejak bungkusan, menyemak status penghantaran, menambah nombor jejak, menyenaraikan penghantaran yang dijejak atau mendapatkan kemas kini penghantaran. Menyokong lebih 2000 pembawa di seluruh dunia melalui pengesanan pembawa automatik dan penjejakan URL."
+description_vi: "Theo dõi bưu kiện và lô hàng qua 17track API. Sử dụng khi người dùng yêu cầu theo dõi bưu kiện, kiểm tra trạng thái giao hàng, thêm số theo dõi, liệt kê các lô hàng đang theo dõi hoặc nhận cập nhật giao hàng. Hỗ trợ hơn 2000 hãng vận chuyển toàn cầu thông qua tự động phát hiện và theo dõi URL."
 
 ---
 

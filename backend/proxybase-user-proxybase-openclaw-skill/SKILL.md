@@ -1,6 +1,10 @@
 ---
 name: proxybase
 description: 通过 ProxyBase API 使用加密货币支付购买和管理 SOCKS5 住宅代理。支持订单创建、支付轮询、代理交付、带宽监控、IP轮换和充值。
+description_en: "Purchase and manage SOCKS5 residential proxies with cryptocurrency payments through ProxyBase API. Supports order creation, payment polling, agent delivery, bandwidth monitoring, IP rotation and recharge."
+description_ar: "قم بشراء وإدارة بروكسيات SOCKS5 السكنية من خلال عمليات الدفع بالعملة المشفرة من خلال ProxyBase API. يدعم إنشاء الطلب، واستقصاء الدفع، وتسليم الوكيل، ومراقبة النطاق الترددي، وتناوب IP وإعادة الشحن."
+description_ms: "Beli dan urus proksi kediaman SOCKS5 dengan pembayaran kripto melalui ProxyBase API. Menyokong penciptaan pesanan, tinjauan pembayaran, penghantaran proksi, pemantauan lebar jalur, putaran IP dan tambah nilai."
+description_vi: "Mua và quản lý proxy dân cư SOCKS5 bằng thanh toán tiền mã hóa qua ProxyBase API. Hỗ trợ tạo đơn hàng, thăm dò thanh toán, giao proxy, giám sát băng thông, xoay IP và nạp tiền."
 user-invocable: true
 metadata:
   {"openclaw": {"emoji": "🌐", "homepage": "https://proxybase.xyz", "requires": {"bins": ["curl", "jq"], "env": ["PROXYBASE_API_URL"]}, "primaryEnv": "PROXYBASE_API_KEY", "install": [{"id": "jq-brew", "kind": "brew", "formula": "jq", "bins": ["jq"], "label": "Install jq (brew)", "os": ["darwin", "linux"]}]}}

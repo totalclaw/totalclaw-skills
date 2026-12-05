@@ -1,6 +1,10 @@
 ---
 name: paper-notion-summarizer
 description: 按标题或 arXiv/DOI 链接获取论文元数据，创建深度结构化摘要，并将其发布为概念页面。代理阅读论文并根据用户的语言编写研讨会质量的摘要。
+description_en: "Get paper metadata by title or arXiv/DOI link, create a deep structured summary, and publish it as a concept page. Agents read papers and write seminar-quality summaries in the user's language."
+description_ar: "احصل على البيانات التعريفية الورقية حسب العنوان أو رابط arXiv/DOI، وقم بإنشاء ملخص منظم عميق، وانشره كصفحة مفاهيمية. يقوم الوكلاء بقراءة الأوراق وكتابة ملخصات بجودة الندوات بلغة المستخدم."
+description_ms: "Dapatkan metadata kertas melalui tajuk atau pautan arXiv/DOI, cipta ringkasan berstruktur mendalam dan terbitkan sebagai halaman konsep. Ejen membaca kertas dan menulis ringkasan berkualiti seminar dalam bahasa pengguna."
+description_vi: "Lấy siêu dữ liệu bài báo theo tiêu đề hoặc liên kết arXiv/DOI, tạo tóm tắt có cấu trúc chuyên sâu và xuất bản thành trang khái niệm. Tác nhân đọc bài báo và viết tóm tắt chất lượng hội thảo theo ngôn ngữ của người dùng."
 
 ---
 

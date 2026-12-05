@@ -1,6 +1,10 @@
 ---
 name: crunch-coordinate
 description: 通过 crunch-cli 管理 Crunch 协调员、竞赛（crunches）、奖励、检查点、质押或 Cruncher 帐户时使用。
+description_en: "Used when managing Crunch coordinators, contests (crunches), rewards, checkpoints, staking or Cruncher accounts via crunch-cli."
+description_ar: "يُستخدم عند إدارة منسقي Crunch أو المسابقات (الجرش) أو المكافآت أو نقاط التفتيش أو الستاكينغ أو حسابات Cruncher عبر Crunch-cli."
+description_ms: "Digunakan semasa mengurus penyelaras Crunch, pertandingan (crunches), ganjaran, pusat pemeriksaan, pertaruhan atau akaun Cruncher melalui crunch-cli."
+description_vi: "Dùng khi quản lý điều phối viên Crunch, cuộc thi (crunches), phần thưởng, điểm kiểm tra, staking hoặc tài khoản Cruncher qua crunch-cli."
 
 ---
 

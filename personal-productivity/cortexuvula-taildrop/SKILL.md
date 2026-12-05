@@ -1,6 +1,10 @@
 ---
 name: taildrop
 description: 将文件从 Tailscale Taildrop 收件箱下载到本地存储。当用户想要检索通过 Tailscale 发送的文件或提及 Taildrop 时使用。
+description_en: "Download files from the Tailscale Taildrop inbox to local storage. Used when the user wants to retrieve a file sent via Tailscale or mention Taildrop."
+description_ar: "قم بتنزيل الملفات من صندوق الوارد Tailscale Taildrop إلى وحدة التخزين المحلية. يُستخدم عندما يريد المستخدم استرداد ملف تم إرساله عبر Tailscale أو الإشارة إلى Taildrop."
+description_ms: "Muat turun fail daripada peti masuk Tailscale Taildrop ke storan setempat. Gunakan apabila pengguna ingin mendapatkan semula fail yang dihantar melalui Tailscale atau menyebut Taildrop."
+description_vi: "Tải tệp từ hộp thư đến Tailscale Taildrop về lưu trữ cục bộ. Dùng khi người dùng muốn truy xuất tệp đã gửi qua Tailscale hoặc nhắc đến Taildrop."
 
 ---
 

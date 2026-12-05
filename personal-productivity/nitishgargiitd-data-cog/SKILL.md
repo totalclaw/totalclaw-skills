@@ -2,6 +2,10 @@
 name: data-cog
 description: |
   由 CellCog 提供支持的人工智能数据分析和可视化。上传 CSV 并获取图表、仪表板、统计报告和干净的数据。数据清理、探索性分析、假设检验、ML 模型评估、数据集分析和数据可视化。完整的 Python 访问权限。 DeepResearch Bench 排名第一（2026 年 2 月）。分析一切，精美呈现。
+description_en: "AI data analysis and visualization powered by CellCog. Upload a CSV and get charts, dashboards, statistical reports, and clean data. Data cleaning, exploratory analysis, hypothesis testing, ML model evaluation, dataset analysis, and data visualization. Full Python access. Ranked #1 on DeepResearch Bench (Feb 2026). Analyze anything, present it beautifully."
+description_ar: "تحليل البيانات والتصور بالذكاء الاصطناعي بدعم من CellCog. ارفع ملف CSV واحصل على مخططات ولوحات معلومات وتقارير إحصائية وبيانات نظيفة. تنظيف البيانات والتحليل الاستكشافي واختبار الفرضيات وتقييم نماذج ML وتحليل مجموعات البيانات وتصور البيانات. وصول كامل إلى Python. المرتبة الأولى في DeepResearch Bench (فبراير 2026). حلّل كل شيء واعرضه بشكل جميل."
+description_ms: "Analisis data dan visualisasi AI yang dikuasakan oleh CellCog. Muat naik CSV dan dapatkan carta, papan pemuka, laporan statistik dan data bersih. Pembersihan data, analisis penerokaan, ujian hipotesis, penilaian model ML, analisis set data dan visualisasi data. Akses Python penuh. Kedudukan pertama DeepResearch Bench (Februari 2026). Analisis segala-galanya, persembahkan dengan indah."
+description_vi: "Phân tích và trực quan hóa dữ liệu bằng AI được cung cấp bởi CellCog. Tải lên CSV và nhận biểu đồ, bảng điều khiển, báo cáo thống kê và dữ liệu sạch. Làm sạch dữ liệu, phân tích khám phá, kiểm định giả thuyết, đánh giá mô hình ML, phân tích bộ dữ liệu và trực quan hóa dữ liệu. Toàn quyền truy cập Python. Đứng đầu DeepResearch Bench (tháng 2/2026). Phân tích mọi thứ, trình bày đẹp mắt."
 metadata:
   openclaw:
     emoji: "🔢"

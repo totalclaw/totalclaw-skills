@@ -1,6 +1,10 @@
 ---
 name: architecture-governance-assessment
 description: 架构治理和评估工具。根据最佳实践评估云架构并生成可操作的改进报告。
+description_en: "Architecture governance and assessment tools. Evaluate cloud architecture against best practices and generate actionable reports for improvements."
+description_ar: "أدوات الحوكمة والتقييم في الهندسة المعمارية. تقييم البنية السحابية مقابل أفضل الممارسات وإنشاء تقارير قابلة للتنفيذ من أجل التحسينات."
+description_ms: "Alat tadbir urus dan penilaian seni bina. Nilai seni bina awan mengikut amalan terbaik dan jana laporan penambahbaikan yang boleh diambil tindakan."
+description_vi: "Công cụ quản trị và đánh giá kiến trúc. Đánh giá kiến trúc đám mây theo thực tiễn tốt nhất và tạo báo cáo cải tiến có thể hành động."
 metadata: {"openclaw": {"emoji": "☁️", "requires": {"bins": ["python3"], "env": ["TENCENTCLOUD_SECRET_ID", "TENCENTCLOUD_SECRET_KEY"]}, "permissions": ["network:https://*.tencentcloudapi.com", "network:https://cloud.tencent.com", "fs:~/.tencent-cloudq/"], "security": {"iam_operations": ["cam:GetRole", "cam:CreateRole", "cam:AttachRolePolicy", "cam:DeleteRole", "cam:DescribeRoleList", "sts:AssumeRole", "sts:GetCallerIdentity", "advisor:CreateAdvisorAuthorization"], "iam_note": "角色创建/删除为独立步骤，需用户明确同意后执行：create_role.py 创建角色，cleanup.py --cloud 删除角色；check_env.py 仅做只读检测；CreateAdvisorAuthorization 开通智能顾问需用户明确同意", "data_handling": "临时凭证仅在内存中使用，不持久化存储；配置文件仅保存角色 ARN，不保存密钥"}}}
 ---
 

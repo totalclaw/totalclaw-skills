@@ -1,6 +1,10 @@
 ---
 name: interactive-leetcode-mcp
 description: 当用户想要练习 LeetCode 问题、提交解决方案或设置 LeetCode 集成时使用。涵盖MCP服务器安装、学习指导练习流程、解决方案提交和身份验证。
+description_en: "Used when the user wants to practice LeetCode problems, submit solutions to Solution or Settings LeetCode integration. Covers MCP server installation, learning guidance exercise process, solving Solution submission and identity verification."
+description_ar: "يُستخدم عندما يريد المستخدم ممارسة مشكلات LeetCode، وإرسال الحلول إلى حل أو الإعدادات تكامل LeetCode. يغطي MCP تثبيت الخادم، وعملية تمرين التوجيه التعليمي، وحل حل الإرسال والتحقق من الهوية."
+description_ms: "Apabila pengguna ingin berlatih masalah LeetCode, menyerahkan penyelesaian Penyelesaian atau menggunakan integrasi LeetCode Tetapan. Merangkumi pemasangan pelayan MCP, aliran latihan berpandukan pembelajaran, penyerahan penyelesaian Penyelesaian dan pengesahan."
+description_vi: "Dùng khi người dùng muốn luyện tập bài toán LeetCode, gửi giải pháp hoặc dùng tích hợp LeetCode. Bao gồm cài đặt máy chủ MCP, quy trình luyện tập có hướng dẫn học tập, gửi giải pháp và xác thực."
 homepage: https://github.com/SPerekrestova/interactive-leetcode-mcp
 disable-model-invocation: true
 metadata:

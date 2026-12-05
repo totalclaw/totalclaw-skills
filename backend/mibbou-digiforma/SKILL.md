@@ -1,6 +1,10 @@
 ---
 name: digiforma
 description: 通过GraphQL API查询Digiforma培训管理平台。当询问学员、课程、发票、计划、培训师或任何培训数据时使用。
+description_en: "Query the Digiforma training management platform through GraphQL API. Use when asking for students, courses, invoices, plans, trainers or any training data."
+description_ar: "الاستعلام عن منصة إدارة التدريب Digiforma من خلال GraphQL API. يستخدم عند السؤال عن الطلاب أو الدورات أو الفواتير أو الخطط أو المدربين أو أي بيانات تدريبية."
+description_ms: "Melalui GraphQL API untuk pertanyaan platform pengurusan latihan Digiforma. Gunakan apabila bertanya tentang pelatih, kursus, invois, jadual, jurulatih atau sebarang data latihan."
+description_vi: "Truy vấn nền tảng quản lý đào tạo Digiforma qua GraphQL API. Sử dụng khi hỏi về học viên, khóa học, hóa đơn, kế hoạch, giảng viên hoặc bất kỳ dữ liệu đào tạo nào."
 metadata: {"clawdbot":{"emoji":"🎓"}}
 ---
 # Digiforma GraphQL API

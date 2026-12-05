@@ -1,6 +1,10 @@
 ---
 name: gekko-strategist
 description: 由人工智能驱动的 DeFi 策略开发代理。根据市场条件、风险状况和资本配置目标，设计、回测、调整和评估流动性挖矿策略。 Gekko 系统的大脑。
+description_en: "DeFi strategy development agent powered by artificial intelligence. Design, backtest, adjust and evaluate liquidity mining strategies based on market conditions, risk profiles and capital allocation goals. Brain for Gekko systems."
+description_ar: "وكيل تطوير استراتيجية DeFi مدعوم بالذكاء الاصطناعي. تصميم واختبار وضبط وتقييم استراتيجيات تعدين السيولة بناءً على ظروف السوق وملفات تعريف المخاطر وأهداف تخصيص رأس المال. العقل لأنظمة Gekko."
+description_ms: "Ejen pembangunan strategi DeFi dipacu AI. Reka bentuk, uji balik, laraskan dan nilai strategi perlombongan kecairan berdasarkan keadaan pasaran, profil risiko dan matlamat peruntukan modal. Otak sistem Gekko."
+description_vi: "Tác nhân phát triển chiến lược DeFi được hỗ trợ bởi AI. Thiết kế, backtest, điều chỉnh và đánh giá chiến lược khai thác thanh khoản dựa trên điều kiện thị trường, hồ sơ rủi ro và mục tiêu phân bổ vốn. Bộ não của hệ thống Gekko."
 version: 1.0.0
 metadata: {"clawdbot":{"emoji":"📊","category":"strategy","requires":{"bins":["node"],"api_endpoint":"https://gekkoterminal.ai/api/a2a?agent=strategist"}}}
 ---

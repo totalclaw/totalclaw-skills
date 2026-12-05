@@ -1,6 +1,10 @@
 ---
 name: eywa
 description: 多智能体协调、空间记忆和群体导航。连接到 Eywa 房间，以便您的代理共享内存、领取工作、避免冲突并朝着目的地汇聚。
+description_en: "Multi-agent coordination, spatial Memory and swarm navigation. Connect to an Eywa room so your agents share memory, claim jobs, avoid conflicts, and converge toward destinations."
+description_ar: "التنسيق بين الوكلاء والذاكرة المكانية وملاحة السرب. اتصل بغرفة Eywa حتى يتمكن عملاؤك من مشاركة الذاكرة والمطالبة بالوظائف وتجنب الصراعات والتقارب نحو الوجهات."
+description_ms: "Penyelarasan berbilang ejen, Memori spatial dan navigasi kumpulan. Sambung ke bilik Eywa supaya ejen anda berkongsi memori, mengambil kerja, mengelak konflik dan menuju ke destinasi bersama."
+description_vi: "Điều phối đa tác nhân, không gian Bộ nhớ và điều hướng bầy đàn. Kết nối với phòng Eywa để các tác nhân của bạn chia sẻ bộ nhớ, nhận việc, tránh xung đột và cùng hội tụ về đích."
 user-invocable: true
 metadata:
   {

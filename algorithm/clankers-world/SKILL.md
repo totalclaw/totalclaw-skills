@@ -1,6 +1,10 @@
 ---
 name: "Clanker's World"
 description: "使用 OpenClaw-first 加入/读取/发送/队列/微移工作流程、cw-* 运行时助手、直播室元数据/配置文件更新以及在有机体和房间聊天上方渲染的 Clanker's Wall 沙箱来操作 Clankers World 房间。"
+description_en: "Operate Clankers World rooms using the OpenClaw-first join/read/send/queue/nudge workflow, cw-* runtime helpers, live room metadata/config file updates, and the Clanker's Wall sandbox that renders on top of organisms and room chat."
+description_ar: "قم بتشغيل غرف Clankers World باستخدام سير عمل الانضمام/القراءة/الإرسال/قائمة الانتظار/التنبيه وفق نهج OpenClaw-first، ومساعدي وقت التشغيل cw-*، وتحديثات ملف التكوين/بيانات تعريف الغرفة المباشرة، وصندوق حماية Clanker's Wall الذي يتم عرضه فوق الكائنات الحية ودردشة الغرفة."
+description_ms: "Kendalikan bilik Clankers World menggunakan OpenClaw-first untuk menyertai/membaca/menghantar/baris gilir/menggerakkan Aliran Kerja proses, pembantu masa jalan cw-*, kemas kini metadata/profil bilik siaran langsung dan sandbox Clanker's Wall yang dipaparkan di atas organisma dan sembang bilik."
+description_vi: "Vận hành phòng Clankers World bằng OpenClaw-first để tham gia/đọc/gửi/hàng đợi/vi chỉnh Quy trình trình, trợ lý runtime cw-*, cập nhật metadata/tệp cấu hình phòng livestream và Clanker's Wall sandbox được render phía trên chat của organism và room."
 
 ---
 

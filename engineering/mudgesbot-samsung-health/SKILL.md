@@ -2,6 +2,10 @@
 name: samsung-health
 description: |
   分析同步到 Google Drive 的 Samsung Health Connect 数据。用于健康跟踪查询，如睡眠分析、计步、心率监测、SpO2 血氧、锻炼历史和每日健康报告。需要 Samsung Galaxy Watch/Ring 并启用 Health Connect 备份到 Google 云端硬盘。
+description_en: "Analyze Samsung Health Connect data synced to Google Drive. Use for health tracking queries such as sleep analysis, step counting, heart rate monitoring, SpO2 blood oxygen, workout history, and daily health reports. Requires a Samsung Galaxy Watch/Ring with Health Connect backup to Google Drive enabled."
+description_ar: "تحليل بيانات Samsung Health Connect المتزامنة مع Google Drive. يُستخدم لاستعلامات تتبع الصحة مثل تحليل النوم وعد الخطوات ومراقبة معدل ضربات القلب وSpO2 والأكسجين في الدم وسجل التمارين والتقارير الصحية اليومية. يتطلب Samsung Galaxy Watch/Ring مع تفعيل نسخ Health Connect الاحتياطي إلى Google Drive."
+description_ms: "Analisis data Samsung Health Connect yang disegerakkan ke Google Drive. Untuk pertanyaan pemantauan kesihatan seperti analisis tidur, kiraan langkah, pemantauan kadar jantung, SpO2 oksigen darah, sejarah senaman dan laporan kesihatan harian. Memerlukan Samsung Galaxy Watch/Ring dan sandaran Health Connect ke Google Drive diaktifkan."
+description_vi: "Phân tích dữ liệu Samsung Health Connect được đồng bộ với Google Drive. Dùng cho truy vấn theo dõi sức khỏe như phân tích giấc ngủ, đếm bước chân, theo dõi nhịp tim, SpO2 oxy trong máu, lịch sử tập luyện và báo cáo sức khỏe hàng ngày. Cần Samsung Galaxy Watch/Ring và bật sao lưu Health Connect lên Google Drive."
 metadata:
   clawdbot:
     requires:

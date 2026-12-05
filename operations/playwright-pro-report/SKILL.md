@@ -3,6 +3,14 @@ name: "report"
 description: |
   生成测试报告。当用户说“测试报告”、“结果摘要”时使用
   “测试状态”、“显示结果”、“测试仪表板”或“测试进展如何”。
+description_en: >-
+  Generate test reports. Use when the user says "test report", "results summary", "test status", "show results", "test dashboard", or "how are the tests going".
+description_ar: >-
+  توليد تقارير الاختبار. يُستخدم عندما يقول المستخدم "تقرير الاختبار"، "ملخص النتائج"، "حالة الاختبار"، "اعرض النتائج"، "لوحة الاختبار" أو "كيف تسير الاختبارات".
+description_ms: >-
+  Jana laporan ujian. Gunakan apabila pengguna menyebut "laporan ujian", "ringkasan keputusan", "status ujian", "tunjukkan keputusan", "papan pemuka ujian" atau "bagaimana kemajuan ujian".
+description_vi: >-
+  Tạo báo cáo kiểm thử. Dùng khi người dùng nói "báo cáo kiểm thử", "tóm tắt kết quả" với "trạng thái kiểm thử", "hiển thị kết quả", "bảng điều khiển kiểm thử" hoặc "tiến độ kiểm thử thế nào".
 
 ---
 

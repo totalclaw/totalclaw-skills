@@ -2,6 +2,10 @@
 name: qr-gen
 description: |
   从文本、URL、WiFi 凭证、vCard 或任何数据生成 QR 码。当用户想要创建 QR 码、将链接共享为可扫描代码、生成 WiFi 登录 QR 代码、创建联系人/vCard QR 代码或生成任何可扫描条形码图像时使用。输出 PNG、SVG 或 ASCII 艺术作品。
+description_en: "Generate QR codes from text, URL, WiFi credentials, vCards, or any data. Use when the user wants to create a QR code, share a link as a scannable code, generate a WiFi login QR code, create a contact/vCard QR code, or generate any scannable barcode image. Outputs PNG, SVG, or ASCII art."
+description_ar: "إنشاء رموز QR من النص أو URL أو بيانات اعتماد WiFi أو vCard أو أي بيانات. يُستخدم عندما يريد المستخدم إنشاء رمز QR، مشاركة رابط كرمز قابل للمسح، إنشاء رمز QR لتسجيل الدخول إلى WiFi، إنشاء رمز QR لجهة اتصال/vCard أو إنشاء أي صورة باركود قابلة للمسح. المخرجات PNG أو SVG أو فن ASCII."
+description_ms: "Jana kod QR daripada teks, URL, kelayakan WiFi, vCard atau sebarang data. Gunakan apabila pengguna ingin mencipta kod QR, berkongsi pautan sebagai kod boleh imbas, menjana kod QR log masuk WiFi, mencipta kod QR kenalan/vCard atau menjana sebarang imej kod bar boleh imbas. Output PNG, SVG atau karya seni ASCII."
+description_vi: "Tạo mã QR từ văn bản, URL, thông tin WiFi, vCard hoặc bất kỳ dữ liệu nào. Dùng khi người dùng muốn tạo mã QR, chia sẻ liên kết dưới dạng mã có thể quét, tạo mã QR đăng nhập WiFi, tạo mã QR liên hệ/vCard hoặc tạo bất kỳ hình ảnh mã vạch có thể quét nào. Xuất PNG, SVG hoặc tác phẩm nghệ thuật ASCII."
 
 ---
 

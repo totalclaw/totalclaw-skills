@@ -14,6 +14,14 @@ description: |
   - mcp__launchfast__ip_check_manage
   - mcp__launchfast__supplier_research
   - mcp__launchfast__amazon_keyword_research
+description_en: >-
+  Use LaunchFast MCP to complete the Amazon FBA product research pipeline. Conduct product research, IP checks, supplier sourcing, and PPC keyword research in sequence, then compile everything into a clean, downloadable HTML report. Use this skill to: - "Do comprehensive research on [keyword]" - "Research everything about [product]" - "Give me a complete FBA opportunity report" - "Run the full loop on [keyword]" Requirements: - mcp__launchfast__research_products - mcp__launchfast__ip_check_manage - mcp__launchfast__supplier_research - mcp__launchfast__amazon_keyword_research
+description_ar: >-
+  أكمل خط أنابيب بحث منتجات Amazon FBA باستخدام LaunchFast MCP. أجرِ بحث المنتجات وفحص IP وتوريد الموردين وبحث كلمات PPC المفتاحية بالترتيب، ثم اجمع كل شيء في تقرير HTML نظيف قابل للتنزيل. استخدم هذه المهارة لـ: - "بحث شامل عن [كلمة مفتاحية]" - "ابحث عن كل ما يتعلق بـ[منتج]" - "أعطني تقرير فرصة FBA كاملًا" - "شغّل الدورة الكاملة على [كلمة مفتاحية]" المتطلبات: - mcp__launchfast__research_products - mcp__launchfast__ip_check_manage - mcp__launchfast__supplier_research - mcp__launchfast__amazon_keyword_research
+description_ms: >-
+  Selesaikan saluran penyelidikan produk Amazon FBA dengan LaunchFast MCP. Jalankan penyelidikan produk, semakan IP, perolehan pembekal dan penyelidikan kata kunci PPC secara berturutan, kemudian kompil semua ke dalam laporan HTML boleh dimuat turun yang bersih. Gunakan Kemahiran ini untuk: - "Jalankan penyelidikan menyeluruh tentang [kata kunci]" - "Selidik segala-galanya tentang [produk]" - "Berikan saya laporan peluang FBA lengkap" - "Jalankan kitaran penuh pada [kata kunci]" Keperluan: - mcp__launchfast__research_products - mcp__launchfast__ip_check_manage - mcp__launchfast__supplier_research - mcp__launchfast__amazon_keyword_research
+description_vi: >-
+  Hoàn tất quy trình nghiên cứu sản phẩm Amazon FBA với LaunchFast MCP. Thực hiện nghiên cứu sản phẩm, kiểm tra IP, tìm nguồn nhà cung cấp và nghiên cứu từ khóa PPC theo thứ tự, sau đó biên soạn mọi thứ thành báo cáo HTML sạch có thể tải xuống. Dùng Kỹ năng này để: - "Nghiên cứu toàn diện về [từ khóa]" - "Nghiên cứu mọi thứ về [sản phẩm]" - "Cho tôi báo cáo cơ hội FBA đầy đủ" - "Chạy toàn bộ chu trình trên [từ khóa]" Yêu cầu: - mcp__launchfast__research_products - mcp__launchfast__ip_check_manage - mcp__launchfast__supplier_research - mcp__launchfast__amazon_keyword_research
 
 argument-hint: [product keyword]
 ---

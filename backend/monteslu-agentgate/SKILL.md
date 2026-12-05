@@ -1,6 +1,10 @@
 ---
 name: agentgate
 description: 用于个人数据的 API 网关，具有人机交互写入批准功能。将代理连接到 GitHub、Bluesky、Google Calendar、Home Assistant 等 — 全部通过具有安全控制的单个 API。
+description_en: "API gateway for personal data with human-machine interactive write approval functionality. Connect agents to GitHub, Bluesky, Google Calendar, Home Assistant, and more—all through a single API with secure controls."
+description_ar: "API بوابة للبيانات الشخصية مع وظيفة الموافقة على الكتابة التفاعلية بين الإنسان والآلة. قم بتوصيل الوكلاء بـ GitHub وBluesky وGoogle Calendar وHome Assistant والمزيد - كل ذلك من خلال API واحد مع عناصر تحكم آمنة."
+description_ms: "Gerbang API untuk data peribadi dengan kelulusan penulisan manusia-dalam-gelung. Sambungkan ejen ke GitHub, Bluesky, Google Calendar, Home Assistant dan lain-lain — semuanya melalui satu API dengan kawalan keselamatan."
+description_vi: "Cổng API cho dữ liệu cá nhân với phê duyệt ghi có con người trong vòng lặp. Kết nối agent với GitHub, Bluesky, Google Calendar, Home Assistant, v.v. — tất cả qua một API duy nhất có kiểm soát bảo mật."
 homepage: "https://agentgate.org"
 metadata: { "openclaw": { "emoji": "🚪", "primaryEnv": "AGENT_GATE_TOKEN", "requires": { "env": ["AGENT_GATE_TOKEN", "AGENT_GATE_URL"] } } }
 ---

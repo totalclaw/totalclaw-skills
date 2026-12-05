@@ -1,6 +1,10 @@
 ---
 name: brand-guidelines
 description: Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.
+description_zh: "将 Anthropic 官方品牌颜色和字体应用于任何可能受益于 Anthropic 外观和感觉的产物。适用于品牌颜色或风格指南、视觉格式或公司设计标准适用时。"
+description_ar: "يطبّق ألوان العلامة التجارية الرسمية لـ Anthropic والطباعة على أي منتج قد يستفيد من مظهر Anthropic. استخدمه عند تطبيق ألوان العلامة التجارية أو إرشادات النمط أو التنسيق البصري أو معايير التصميم المؤسسي."
+description_ms: "Menggunakan warna jenama dan tipografi rasmi Anthropic pada sebarang artifak yang mungkin mendapat manfaat daripada rupa dan rasa Anthropic. Gunakan apabila warna jenama atau garis panduan gaya, pemformatan visual atau piawaian reka bentuk syarikat terpakai."
+description_vi: "Áp dụng màu thương hiệu và kiểu chữ chính thức của Anthropic cho bất kỳ sản phẩm nào có thể hưởng lợi từ diện mạo và cảm giác của Anthropic. Dùng khi áp dụng màu thương hiệu hoặc hướng dẫn phong cách, định dạng trực quan hoặc tiêu chuẩn thiết kế công ty."
 license: Complete terms in LICENSE.txt
 ---
 

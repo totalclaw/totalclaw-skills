@@ -1,6 +1,10 @@
 ---
 name: announcer
 description: 使用 Airfoil + ElevenLabs TTS 通过 AirPlay 扬声器在整个房子内播报文本。
+description_en: "Use Airfoil + ElevenLabs TTS to broadcast texts throughout the house via AirPlay speakers."
+description_ar: "استخدم Airfoil + ElevenLabs TTS لبث النصوص في جميع أنحاء المنزل عبر مكبرات الصوت AirPlay."
+description_ms: "Gunakan Airfoil + ElevenLabs TTS untuk menyiarkan teks melalui pembesar suara AirPlay di seluruh rumah."
+description_vi: "Sử dụng Airfoil + ElevenLabs TTS để phát văn bản qua loa AirPlay trong toàn bộ ngôi nhà."
 summary: "House-wide TTS announcements via AirPlay speakers, Airfoil, and ElevenLabs."
 version: 1.2.3
 homepage: https://github.com/odrobnik/announcer-skill

@@ -1,6 +1,10 @@
 ---
 name: EvoWeb.ai Website Builder
 description: 创建一个旨在吸引 ChatGPT、Gemini 和现代搜索客户的网站
+description_en: "Create a website designed to attract ChatGPT, Gemini and modern search customers"
+description_ar: "قم بإنشاء موقع ويب مصمم لجذب عملاء ChatGPT وGemini وعملاء البحث الحديث"
+description_ms: "Cipta laman web yang direka untuk menarik pelanggan ChatGPT, Gemini dan carian moden"
+description_vi: "Tạo trang web nhằm thu hút khách hàng của ChatGPT, Gemini và tìm kiếm hiện đại"
 homepage: https://evoweb.ai/
 metadata: {"clawdbot":{"emoji":"🌐","requires":{"bins":[],"env":["EVOWEB_API_KEY"]}}}
 ---

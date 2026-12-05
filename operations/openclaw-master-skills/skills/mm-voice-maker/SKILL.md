@@ -1,6 +1,10 @@
 ---
 name: mm-voice-maker
 description: Enables voice synthesis, voice cloning, voice design, and audio post-processing using MiniMax Voice API and FFmpeg. Use when converting text to speech, creating custom voices, or processing/merging audio.
+description_zh: "使用 MiniMax 语音 API 和 FFmpeg 实现语音合成、声音克隆、声音设计和音频后期处理。当需要将文本转换为语音、创建自定义声音或处理/合并音频时使用。"
+description_ar: "يتيح تركيب الصوت واستنساخ الصوت وتصميم الصوت والمعالجة اللاحقة للصوت باستخدام MiniMax Voice API وFFmpeg. استخدمها عند تحويل النص إلى كلام أو إنشاء أصوات مخصصة أو معالجة/دمج الصوت."
+description_ms: "Membolehkan sintesis suara, pengklonan suara, reka bentuk suara dan pascaprosesan audio menggunakan API MiniMax Voice dan FFmpeg. Gunakan apabila menukar teks kepada pertuturan, mencipta suara tersuai atau memproses/menggabungkan audio."
+description_vi: "Cho phép tổng hợp giọng nói, nhân bản giọng nói, thiết kế giọng nói và xử lý hậu kỳ âm thanh bằng API MiniMax Voice và FFmpeg. Dùng khi chuyển văn bản thành giọng nói, tạo giọng nói tùy chỉnh hoặc xử lý/hợp nhất âm thanh."
 ---
 
 # MiniMax Voice Maker

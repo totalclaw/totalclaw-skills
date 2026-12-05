@@ -2,6 +2,10 @@
 name: mailtarget-email
 description: |
   通过 Mailtarget API 发送交易和营销电子邮件。管理发送域、模板、API 密钥和子帐户。当代理需要通过 Mailtarget (mailtarget.co) 发送电子邮件、管理电子邮件模板、配置发送域或处理任何电子邮件基础结构任务时使用。支持 HTML 电子邮件、附件、点击/打开跟踪、带有替换数据的基于模板的发送、抄送/密件抄送、回复和自定义标头。
+description_en: "Send transactional and marketing emails via Mailtarget API. Manage sending domains, templates, API keys, and sub-accounts. Use when the agent needs to send emails via Mailtarget (mailtarget.co), manage email templates, configure sending domains, or handle any email infrastructure task. Supports HTML emails, attachments, click/open tracking, template-based sends with substitution data, CC/BCC, replies, and custom headers."
+description_ar: "إرسال رسائل البريد الإلكتروني المعاملاتية والتسويقية عبر Mailtarget API. إدارة نطاقات الإرسال والقوالب ومفاتيح API والحسابات الفرعية. يُستخدم عندما يحتاج الوكيل إلى إرسال بريد إلكتروني عبر Mailtarget (mailtarget.co)، أو إدارة قوالب البريد، أو تهيئة نطاقات الإرسال، أو التعامل مع أي مهام بنية تحتية للبريد. يدعم رسائل HTML، والمرفقات، وتتبع النقر/الفتح، والإرسال القائم على القوالب مع بيانات الاستبدال، وCC/BCC، والردود، والترويسات المخصصة."
+description_ms: "Hantar e-mel transaksi dan pemasaran melalui API Mailtarget. Urus domain penghantaran, templat, kunci API dan sub-akaun. Gunakan apabila ejen perlu menghantar e-mel melalui Mailtarget (mailtarget.co), mengurus templat e-mel, mengkonfigurasi domain penghantaran atau mengendalikan sebarang tugasan infrastruktur e-mel. Menyokong e-mel HTML, lampiran, penjejakan klik/buka, penghantaran berasaskan templat dengan data penggantian, CC/BCC, balasan dan pengepala tersuai."
+description_vi: "Gửi email giao dịch và tiếp thị thông qua Mailtarget API. Quản lý tên miền gửi, mẫu, khóa API và tài khoản phụ. Sử dụng khi tác nhân cần gửi email qua Mailtarget (mailtarget.co), quản lý mẫu email, cấu hình tên miền gửi hoặc xử lý bất kỳ tác vụ hạ tầng email nào. Hỗ trợ email HTML, tệp đính kèm, theo dõi nhấp/mở, gửi dựa trên mẫu với dữ liệu thay thế, CC/BCC, trả lời và tiêu đề tùy chỉnh."
 
 ---
 

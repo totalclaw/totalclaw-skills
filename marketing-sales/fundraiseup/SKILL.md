@@ -1,6 +1,10 @@
 ---
 name: fundraiseup
 description: 与 FundraiseUp REST API 交互以管理捐赠、定期计划、支持者、活动和捐赠者门户访问。处理线上和线下捐款、检索筹款分析并与非营利组织 CRM 系统集成。
+description_en: "Interact with FundraiseUp REST API to manage donations, recurring programs, supporters, events, and donor portal access. Process online and offline donations, retrieve fundraising analytics, and integrate with nonprofit CRM systems."
+description_ar: "تفاعل مع FundraiseUp REST API لإدارة التبرعات والبرامج المتكررة والداعمين والأحداث والوصول إلى بوابة الجهات المانحة. قم بمعالجة التبرعات عبر الإنترنت وخارجها، واسترجاع تحليلات جمع التبرعات، والتكامل مع أنظمة إدارة علاقات العملاء (CRM) غير الربحية."
+description_ms: "Berinteraksi dengan REST API FundraiseUp untuk mengurus derma, pelan berulang, penyokong, kempen dan akses portal penderma. Mengendalikan derma dalam talian dan luar talian, mendapatkan semula analitik pengumpulan dana dan bersepadu dengan sistem CRM organisasi bukan untung."
+description_vi: "Tương tác với FundraiseUp REST API để quản lý quyên góp, kế hoạch định kỳ, người ủng hộ, chiến dịch và quyền truy cập cổng nhà tài trợ. Xử lý quyên góp trực tuyến và ngoại tuyến, truy xuất phân tích gây quỹ và tích hợp với hệ thống CRM của tổ chức phi lợi nhuận."
 compatibility: 
   - bash_tool
   - web_search

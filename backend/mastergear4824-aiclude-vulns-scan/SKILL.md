@@ -1,6 +1,10 @@
 ---
 name: aiclude-vulns-scan
 description: 从 AICLUDE 扫描数据库中搜索 MCP 服务器和 AI 代理技能的安全漏洞扫描结果。
+description_en: "Search the AICLUDE scan database for security vulnerability scan results for MCP server and AI agent Skill."
+description_ar: "ابحث في قاعدة بيانات فحص AICLUDE عن نتائج فحص الثغرات الأمنية لخادم MCP ووكيل AI مهارة."
+description_ms: "Cari hasil imbasan kerentanan keselamatan pelayan MCP dan ejen AI Kemahiran daripada pangkalan data imbasan AICLUDE."
+description_vi: "Tìm kiếm kết quả quét lỗ hổng bảo mật của máy chủ MCP và tác nhân AI Kỹ năng từ cơ sở dữ liệu quét AICLUDE."
 tags: [security, vulnerability, scanner, mcp, ai-agent]
 homepage: https://vs.aiclude.com
 repository: https://github.com/aiclude/asvs

@@ -6,6 +6,10 @@ description: |
   管理多个 OpenAI Codex 帐户。捕获当前登录令牌并切换
   他们之间瞬间。 ⚠️ 读取和写入 ~/.codex/auth.json 和
   ~/.codex/accounts/*.json（敏感身份验证令牌）。
+description_en: "Manage multiple OpenAI Codex accounts. Capture the current login token and switch between them instantly. ⚠️ Reads and writes ~/.codex/auth.json and ~/.codex/accounts/*.json (sensitive authentication tokens)."
+description_ar: "إدارة حسابات OpenAI Codex متعددة. التقط رمز تسجيل الدخول الحالي وبدّل بينها فوراً. ⚠️ يقرأ ويكتب ~/.codex/auth.json و~/.codex/accounts/*.json (رموز مصادقة حساسة)."
+description_ms: "Mengurus berbilang akaun OpenAI Codex. Menangkap token log masuk semasa dan bertukar antara mereka serta-merta. ⚠️ Membaca dan menulis ~/.codex/auth.json dan ~/.codex/accounts/*.json (token pengesahan sensitif)."
+description_vi: "Quản lý nhiều tài khoản OpenAI Codex. Ghi lại mã thông báo đăng nhập hiện tại và chuyển đổi tức thì giữa chúng. ⚠️ Đọc và ghi ~/.codex/auth.json và ~/.codex/accounts/*.json (mã thông báo xác thực nhạy cảm)."
 metadata:
   openclaw:
     emoji: "🎭"

@@ -4,6 +4,10 @@ display_name: AI Video Editor
 description: |
   Sparki Business API 渲染模式技能。上传 MP4，创建渲染项目，
   使用指数退避进行轮询直至完成，然后下载最终的 MP4 结果。
+description_en: "Sparki Business API render mode skill. Upload an MP4, create a render project, poll with exponential backoff until complete, then download the final MP4 result."
+description_ar: "مهارة وضع العرض API في Sparki Business. ارفع ملف MP4، وأنشئ مشروع عرض، واستعلم مع تراجع أُسّي حتى الاكتمال، ثم نزّل ملف MP4 النهائي."
+description_ms: "Sparki Business API mod paparan Kemahiran. Muat naik MP4, cipta projek pemaparan, tinjau dengan backoff eksponen sehingga selesai, kemudian muat turun hasil MP4 akhir."
+description_vi: "Chế độ kết xuất API của Sparki Business Kỹ năng. Tải lên MP4, tạo dự án kết xuất, thăm dò bằng exponential backoff cho đến khi hoàn tất, rồi tải xuống kết quả MP4 cuối cùng."
 version: 1.5.0
 metadata:
   clawdbot:

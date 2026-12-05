@@ -1,6 +1,10 @@
 ---
 name: qa-gate-vercel
 description: Pre-production validation gate for Vercel/Supabase/Firebase stack — generates test plans, executes test suites, validates APIs, UI, toasts, LLM output quality, and produces go/no-go reports
+description_zh: "面向 Vercel/Supabase/Firebase 技术栈的生产前验证关卡——生成测试计划、执行测试套件、验证 API、UI、提示消息、LLM 输出质量，并生成 go/no-go 报告"
+description_ar: "بوابة تحقق قبل الإنتاج لمجموعة Vercel/Supabase/Firebase — تولّد خطط اختبار وتنفذ مجموعات اختبار وتتحقق من واجهات API والواجهة والإشعارات وجودة مخرجات نماذج اللغة الكبيرة وتنتج تقارير المضي/عدم المضي."
+description_ms: "Gerbang pengesahan pra-pengeluaran untuk tindanan Vercel/Supabase/Firebase — menjana pelan ujian, melaksanakan suite ujian, mengesahkan API, UI, toast, kualiti output LLM dan menghasilkan laporan go/no-go"
+description_vi: "Cổng xác thực trước sản xuất cho stack Vercel/Supabase/Firebase — tạo kế hoạch kiểm thử, thực thi bộ kiểm thử, xác thực API, UI, toast, chất lượng đầu ra LLM và tạo báo cáo go/no-go"
 user-invocable: true
 ---
 

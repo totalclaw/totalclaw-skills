@@ -1,6 +1,10 @@
 ---
 name: fzf-fuzzy-finder
 description: 用于交互式过滤和选择的命令行模糊查找器 - 与 shell、vim 和其他工具集成。
+description_en: "Command-line fuzzy finder for interactive filtering and selection - integrates with shell, vim and other tools."
+description_ar: "الباحث الغامض في سطر الأوامر للتصفية والاختيار التفاعلي - يتكامل مع أدوات shell وvim والأدوات الأخرى."
+description_ms: "Pencari kabur baris arahan untuk penapisan dan pemilihan interaktif - berintegrasi dengan shell, vim dan alat lain."
+description_vi: "Trình tìm kiếm mờ dòng lệnh để lọc và chọn tương tác - tích hợp với shell, vim và các công cụ khác."
 homepage: https://github.com/junegunn/fzf
 metadata: {"clawdbot":{"emoji":"🔮","requires":{"bins":["fzf"]},"install":[{"id":"brew","kind":"brew","formula":"fzf","bins":["fzf"],"label":"Install fzf (brew)"},{"id":"apt","kind":"apt","package":"fzf","bins":["fzf"],"label":"Install fzf (apt)"}]}}
 ---

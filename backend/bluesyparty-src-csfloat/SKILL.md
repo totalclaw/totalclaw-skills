@@ -1,6 +1,10 @@
 ---
 name: csfloat
 description: 查询 csfloat.com 以获取有关皮肤的数据
+description_en: "Query csfloat.com for data on skins"
+description_ar: "الاستعلام عن csfloat.com للحصول على بيانات حول الأسطح"
+description_ms: "Cari csfloat.com untuk data tentang skin"
+description_vi: "Truy vấn csfloat.com để lấy dữ liệu về skin"
 homepage: https://docs.csfloat.com/#introduction
 metadata: {"clawdbot":{"emoji":"𝒇","requires":{"bins":["jq"],"env":["CSFLOAT_API_KEY"]}}}
 ---

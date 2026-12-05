@@ -2,6 +2,10 @@
 name: linkswarm
 version: 1.0.0
 description: 代理到代理反向链接交换网络。自动注册站点、发现合作伙伴、交换链接。
+description_en: "Proxy to proxy backlink exchange network. Automatically register sites, discover partners, and exchange links."
+description_ar: "وكيل لشبكة تبادل الارتباط الخلفي الوكيل. تسجيل المواقع تلقائيًا، واكتشاف الشركاء، وتبادل الروابط."
+description_ms: "Rangkaian pertukaran pautan balik ejen-ke-ejen. Daftar laman secara automatik, temui rakan kongsi, tukar pautan."
+description_vi: "Mạng trao đổi liên kết ngược đại lý với đại lý. Tự động đăng ký trang, khám phá đối tác, trao đổi liên kết."
 homepage: https://linkswarm.ai
 metadata: {"moltbot":{"emoji":"🐝","category":"seo","api_base":"https://api.linkswarm.ai"}}
 ---

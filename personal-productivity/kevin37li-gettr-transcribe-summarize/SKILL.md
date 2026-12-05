@@ -2,6 +2,10 @@
 name: gettr-transcribe-summarize
 description: |
   从 GETTR 帖子下载音频（通过 HTML og:video），使用 Apple Silicon 上的 MLX Whisper 进行本地转录（通过 VTT 提供时间戳），并将转录内容总结为要点和/或带时间戳的大纲。当给定 GETTR 帖子 URL 并要求生成文字记录或摘要时使用。
+description_en: "Download audio from a GETTR post (via HTML og:video), transcribe locally using MLX Whisper on Apple Silicon (timestamps via VTT), and summarize the transcript into bullet points and/or a timestamped outline. Use when given a GETTR post URL and asked to produce a transcript or summary."
+description_ar: "تنزيل الصوت من منشورات GETTR (عبر HTML og:video)، والنسخ محليًا باستخدام MLX Whisper على Apple Silicon (مع الطوابع الزمنية عبر VTT)، وتلخيص النص المنسوخ إلى نقاط رئيسية و/أو مخطط زمني. يُستخدم عند إعطاء منشور GETTR URL وطلب نص مكتوب أو ملخص."
+description_ms: "Muat turun audio daripada siaran GETTR (melalui HTML og:video), transkripsi secara setempat menggunakan MLX Whisper pada Apple Silicon (cap masa melalui VTT), dan ringkaskan transkrip kepada poin utama dan/atau garis kasar bercap masa. Gunakan apabila diberi URL siaran GETTR dan diminta menjana transkrip atau ringkasan."
+description_vi: "Tải xuống âm thanh từ bài đăng GETTR (qua HTML og:video), phiên âm cục bộ bằng MLX Whisper trên Apple Silicon (cung cấp dấu thời gian qua VTT), và tóm tắt nội dung phiên âm thành các điểm chính và/hoặc dàn ý có dấu thời gian. Sử dụng khi được cung cấp URL bài đăng GETTR và yêu cầu tạo bản ghi hoặc bản tóm tắt."
 homepage: https://gettr.com
 metadata: {"clawdbot":{"emoji":"📺","requires":{"bins":["mlx_whisper","ffmpeg"]},"install":[{"id":"mlx-whisper","kind":"pip","package":"mlx-whisper","bins":["mlx_whisper"],"label":"Install mlx-whisper (pip)"},{"id":"ffmpeg","kind":"brew","formula":"ffmpeg","bins":["ffmpeg"],"label":"Install ffmpeg (brew)"}]}}
 ---

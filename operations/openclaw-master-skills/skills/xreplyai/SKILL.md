@@ -1,6 +1,10 @@
 ---
 name: xreply
 description: Generate, schedule, and publish posts to X and LinkedIn in your voice using AI. Browse viral content, manage preferences, and track billing.
+description_zh: "使用 AI 以你的口吻生成、安排并发布到 X 和 LinkedIn 的帖子。浏览热门内容、管理偏好设置并跟踪账单。"
+description_ar: "أنشئ منشورات لـ X وLinkedIn وجدولها وانشرها بصوتك باستخدام الذكاء الاصطناعي. تصفّح المحتوى الفيروسي، وأدر التفضيلات، وتتبّع الفوترة."
+description_ms: "Jana, jadualkan dan terbitkan siaran ke X dan LinkedIn dengan suara anda menggunakan AI. Layari kandungan viral, urus keutamaan dan jejak bil."
+description_vi: "Tạo, lên lịch và đăng bài lên X và LinkedIn bằng giọng văn của bạn với AI. Duyệt nội dung lan truyền, quản lý tùy chọn và theo dõi thanh toán."
 slug: xreply
 version: 0.3.11
 license: MIT-0

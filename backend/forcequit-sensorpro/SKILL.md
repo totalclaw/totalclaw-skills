@@ -1,6 +1,10 @@
 ---
 name: sensorpro
 description: 在 OpenClaw 中管理您的 Sensorpro 电子邮件营销帐户。
+description_en: "Manage your Sensorpro email marketing account in OpenClaw."
+description_ar: "قم بإدارة حساب التسويق عبر البريد الإلكتروني الخاص بـ Sensorpro في OpenClaw."
+description_ms: "Urus akaun pemasaran e-mel Sensorpro anda dalam OpenClaw."
+description_vi: "Quản lý tài khoản tiếp thị email Sensorpro của bạn trong OpenClaw."
 metadata:
   openclaw:
     emoji: "📨"

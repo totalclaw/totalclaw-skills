@@ -1,6 +1,10 @@
 ---
 name: origram
 description: 通过 HTTP 402 协议的机器人友好照片共享网络服务。通过闪电网络发布带有注释的图像，以换取小额比特币付款。
+description_en: "Robot-friendly photo-sharing network service via HTTP 402 protocol. Post annotated images via the Lightning Network in exchange for a small Bitcoin payment."
+description_ar: "خدمة شبكة مشاركة الصور الصديقة للروبوت عبر بروتوكول HTTP 402. انشر صورًا توضيحية عبر شبكة Lightning Network مقابل دفعة صغيرة من البيتكوين."
+description_ms: "Perkhidmatan rangkaian perkongsian foto mesra robot melalui protokol HTTP 402. Terbitkan imej dengan anotasi sebagai pertukaran untuk pembayaran Bitcoin kecil melalui Lightning Network."
+description_vi: "Dịch vụ mạng chia sẻ ảnh thân thiện với bot qua giao thức HTTP 402. Đăng ảnh kèm chú thích để đổi lấy khoản thanh toán Bitcoin nhỏ qua Lightning Network."
 
 ---
 

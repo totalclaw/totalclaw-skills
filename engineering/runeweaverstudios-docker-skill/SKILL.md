@@ -2,6 +2,10 @@
 name: docker
 displayName: Docker
 description: 根据官方文档可靠地安装和使用 Docker。在安装 Docker（桌面或引擎）、构建或运行容器、编写 Dockerfile、使用 docker compose 或当用户询问容器、映像或 Docker CLI 时使用。
+description_en: "Install and use Docker reliably according to official documentation. Used when installing Docker (desktop or Engine), building or running a container, writing a Dockerfile, using docker compose, or when the user asks for a container, image, or Docker CLI."
+description_ar: "قم بتثبيت Docker واستخدامه بشكل موثوق وفقًا للوثائق الرسمية. يُستخدم عند تثبيت Docker (سطح المكتب أو محرك)، أو إنشاء حاوية أو تشغيلها، أو كتابة ملف Dockerfile، أو استخدام إنشاء عامل الإرساء، أو عندما يطلب المستخدم حاوية أو صورة أو Docker CLI."
+description_ms: "Pasang dan gunakan Docker dengan pasti berdasarkan dokumentasi rasmi. Gunakan semasa memasang Docker (desktop atau Enjin), membina atau menjalankan kontena, menulis Dockerfile, menggunakan docker compose atau apabila pengguna bertanya tentang kontena, imej atau CLI Docker."
+description_vi: "Cài đặt và sử dụng Docker một cách đáng tin cậy theo tài liệu chính thức. Sử dụng khi cài đặt Docker (desktop hoặc Công cụ), xây dựng hoặc chạy container, viết Dockerfile, dùng docker compose hoặc khi người dùng hỏi về container, image hoặc CLI Docker."
 homepage: https://docs.docker.com/
 metadata: {"openclaw": {"requires": {"anyBins": ["docker"]}, "install": {"brew": "docker"}, "primaryEnv": null}}
 ---

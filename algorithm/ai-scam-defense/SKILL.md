@@ -1,6 +1,12 @@
 ---
 name: ai-scam-defense
 description: 识别并防御人工智能驱动的诈骗，包括深度伪造、语音克隆、人工智能网络钓鱼和虚假工作机会。当有人接到“家庭成员”的可疑电话、收到过于完美的电子邮件、遇到感觉不舒服的视频通话或怀疑存在任何人工智能生成的欺诈行为时使用。
+description_en: "Identify and defend against AI-driven scams, including deepfakes, voice cloning, AI phishing, and fake job opportunities. Use when someone receives a suspicious call from a “family member,” receives a too-perfect email, experiences an uncomfortable video call, or suspects any AI-generated fraud."
+description_ar: >-
+  التعرف على عمليات الاحتيال التي تعتمد على الذكاء الاصطناعي والدفاع عنها، بما في ذلك عمليات التزييف العميق واستنساخ الصوت والتصيد الاحتيالي باستخدام الذكاء الاصطناعي وفرص العمل المزيفة. يُستخدم عندما يتلقى شخص ما مكالمة مشبوهة من "أحد أفراد العائلة"، أو يتلقى بريدًا إلكترونيًا مثاليًا للغاية، أو يواجه مكالمة فيديو غير مريحة، أو يشتبه في أي عملية احتيال ناتجة عن الذكاء الاصطناعي.
+description_ms: >-
+  Kenal pasti dan pertahan daripada penipuan berkuasa AI, termasuk deepfake, klon suara, pancingan data AI dan tawaran kerja palsu. Gunakan apabila seseorang menerima panggilan mencurigakan daripada "ahli keluarga", e-mel yang terlalu sempurna, panggilan video yang meragukan atau mengesyaki sebarang penipuan janaan AI.
+description_vi: "Nhận diện và phòng chống lừa đảo do AI điều khiển, gồm deepfake, nhân bản giọng nói, lừa đảo trực tuyến bằng AI và cơ hội việc làm giả. Dùng khi có người nhận cuộc gọi đáng ngờ từ “người thân”, nhận email quá hoàn hảo, gặp cuộc gọi video thấy không ổn hoặc nghi ngờ bất kỳ hành vi gian lận nào do AI tạo ra."
 metadata:
   category: safety
   tagline: >-

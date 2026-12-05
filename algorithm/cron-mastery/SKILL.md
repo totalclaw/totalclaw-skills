@@ -1,6 +1,10 @@
 ---
 name: cron-mastery
 description: 掌握 OpenClaw 的计时系统。用于安排可靠的提醒、设置定期维护（管理员作业）以及了解何时使用 Cron 与 Heartbeat 来执行时间敏感的任务。
+description_en: "Master the timing system of OpenClaw. Used to schedule reliable reminders, Settings scheduled maintenance (admin jobs), and know when to use Cron with Heartbeat for time-sensitive tasks."
+description_ar: "إتقان نظام التوقيت OpenClaw. يستخدم لجدولة التذكيرات الموثوقة، الإعدادات الصيانة المجدولة (وظائف الإدارة)، ومعرفة متى يتم استخدام Cron مع Heartbeat للمهام الحساسة للوقت."
+description_ms: "Kuasai sistem pemasa OpenClaw. Gunakan untuk menjadualkan peringatan yang boleh dipercayai, penyelenggaraan berkala Tetapan (tugas pentadbir) dan memahami bila hendak menggunakan Cron berbanding Heartbeat untuk tugasan sensitif masa."
+description_vi: "Nắm vững hệ thống hẹn giờ của OpenClaw. Dùng để lên lịch nhắc nhở đáng tin cậy, bảo trì định kỳ Cài đặt (tác vụ quản trị) và hiểu khi nào dùng Cron so với Heartbeat để thực hiện các tác vụ nhạy cảm về thời gian."
 
 ---
 

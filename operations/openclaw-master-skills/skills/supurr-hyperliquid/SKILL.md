@@ -1,6 +1,10 @@
 ---
 name: supurr
 description: Backtest, deploy, and monitor trading bots on Hyperliquid. Supports Grid, DCA, and Spot-Perp Arbitrage strategies across Native Perps, Spot markets (USDC/USDH), and HIP-3 sub-DEXes.
+description_zh: "在 Hyperliquid 上回测、部署和监控交易机器人。支持原生永续合约、现货市场（USDC/USDH）和 HIP-3 子 DEX 上的网格、DCA 和现货-永续套利策略。"
+description_ar: "اختبار رجعي ونشر ومراقبة روبوتات التداول على Hyperliquid. يدعم استراتيجيات Grid وDCA وSpot-Perp Arbitrage عبر Native Perps وأسواق Spot (USDC/USDH) وHIP-3 sub-DEXes."
+description_ms: "Uji balik, gunakan dan pantau bot dagangan di Hyperliquid. Menyokong strategi Grid, DCA dan Arbitraj Spot-Perp merentas Perps Asli, pasaran Spot (USDC/USDH) dan sub-DEX HIP-3."
+description_vi: "Backtest, triển khai và giám sát bot giao dịch trên Hyperliquid. Hỗ trợ chiến lược Grid, DCA và Spot-Perp Arbitrage trên Native Perps, thị trường Spot (USDC/USDH) và các sub-DEX HIP-3."
 ---
 
 # Supurr CLI — Complete Command Reference

@@ -1,6 +1,10 @@
 ---
 name: clawdbot-skill-update
 description: 具有动态工作区检测功能的全面备份、更新和恢复工作流程
+description_en: "Comprehensive backup, update and recovery process with dynamic detection"
+description_ar: "عملية نسخ احتياطي وتحديث واسترداد شاملة مع الكشف الديناميكي"
+description_ms: "Aliran Kerja sandaran, kemas kini dan pemulihan menyeluruh dengan pengesanan Ruang Kerja dinamik"
+description_vi: "Quy trình sao lưu, cập nhật và khôi phục toàn diện với phát hiện Không gian làm việc động"
 homepage: https://github.com/pasogott/clawdbot-skill-update
 metadata: {"clawdbot":{"emoji":"💾","requires":{"bins":["bash","jq","tar","git"]},"tags":["backup","restore","update","multi-agent"]}}
 ---

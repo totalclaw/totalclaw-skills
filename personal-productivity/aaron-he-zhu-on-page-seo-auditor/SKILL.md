@@ -3,6 +3,14 @@ name: on-page-seo-auditor
 version: "3.0.0"
 description: |
   当用户要求“审核页面 SEO”、“页面 SEO 检查”、“SEO 得分”、“页面优化”、“此页面有哪些 SEO 问题”、“此页面 SEO 有什么问题”、“对我的页面进行评分”或“为什么此页面没有排名”时，应该使用此技能。执行全面的页面 SEO 审核，以识别优化机会，包括标题标签、元描述、标题、内容质量、内部链接和图像优化。有关服务器、速度和爬网问题，请参阅 Technical-seo-checker。有关完整的 EEAT 内容质量评分，请参阅 content-quality-auditor。
+description_en: >-
+  Use this skill when the user asks to "audit page SEO," "on-page SEO check," "SEO score," "page optimization," "what SEO issues does this page have," "what's wrong with this page's SEO," "grade my page," or "why isn't this page ranking." Perform a comprehensive on-page SEO audit to identify optimization opportunities, including title tags, meta descriptions, headings, content quality, internal links, and image optimization. For server, speed, and crawl issues, see technical-seo-checker. For full EEAT content quality scoring, see content-quality-auditor.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "مراجعة SEO الصفحة" أو "فحص SEO الصفحة" أو "درجة SEO" أو "تحسين الصفحة" أو "ما مشاكل SEO في هذه الصفحة" أو "ما المشكلة في SEO هذه الصفحة" أو "قيّم صفحتي" أو "لماذا لا تترتب هذه الصفحة". إجراء مراجعة SEO شاملة للصفحة لتحديد فرص التحسين، بما في ذلك علامات العنوان ووصف الميتا والعناوين وجودة المحتوى والروابط الداخلية وتحسين الصور. لمشاكل الخادم والسرعة والزحف، راجع Technical-seo-checker. لتقييم جودة محتوى EEAT الكامل، راجع content-quality-auditor.
+description_ms: >-
+  Apabila pengguna meminta "audit SEO halaman", "semakan SEO halaman", "skor SEO", "pengoptimuman halaman", "apakah isu SEO pada halaman ini", "apa masalah SEO halaman ini", "nilai halaman saya" atau "mengapa halaman ini tidak menduduki tempat", gunakan Kemahiran ini. Laksanakan audit SEO halaman menyeluruh untuk mengenal pasti peluang pengoptimuman, termasuk tag tajuk, meta deskripsi, tajuk, kualiti kandungan, pautan dalaman dan pengoptimuman imej. Untuk isu pelayan, kelajuan dan crawl, rujuk Technical-seo-checker. Untuk penilaian kualiti kandungan EEAT penuh, rujuk content-quality-auditor.
+description_vi: >-
+  Khi người dùng yêu cầu "đánh giá SEO trang", "kiểm tra SEO trang", "điểm SEO", "tối ưu trang", "trang này có vấn đề SEO gì", "SEO trang này có vấn đề gì", "chấm điểm trang của tôi" hoặc "tại sao trang này không xếp hạng", hãy sử dụng Kỹ năng này. Thực hiện đánh giá SEO trang toàn diện để xác định cơ hội tối ưu, bao gồm thẻ tiêu đề, meta description, tiêu đề, chất lượng nội dung, liên kết nội bộ và tối ưu hình ảnh. Để biết vấn đề máy chủ, tốc độ và thu thập dữ liệu, hãy xem Technical-seo-checker. Để chấm điểm chất lượng nội dung EEAT đầy đủ, hãy xem content-quality-auditor.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 allowed-tools: WebFetch

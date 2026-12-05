@@ -1,6 +1,10 @@
 ---
 name: claw-sync
 description: OpenClaw 内存和工作空间的安全同步。使用 /sync 进行推送，使用 /restore 进行拉取，使用 /sync-status 进行检查。支持版本备份和灾难恢复。
+description_en: "OpenClaw Secure sync of memory and workspace. Use /sync to push, /restore to pull, /sync-status to check. Supports versioned backups and disaster recovery."
+description_ar: "مزامنة آمنة لذاكرة OpenClaw ومساحة العمل. استخدم /sync للدفع، و/restore للسحب، و/sync-status للفحص. يدعم النسخ الاحتياطي بالإصدارات والتعافي من الكوارث."
+description_ms: "OpenClaw Penyegerakan selamat memori dan ruang kerja. Gunakan /sync untuk tolak, /restore untuk tarik, /sync-status untuk semak. Menyokong sandaran versi dan pemulihan bencana."
+description_vi: "Đồng bộ an toàn bộ nhớ và không gian làm việc OpenClaw. Dùng /sync để đẩy, /restore để kéo, /sync-status để kiểm tra. Hỗ trợ sao lưu phiên bản và phục hồi thảm họa."
 commands:
   - name: sync
     description: Push memory and skills to remote repository

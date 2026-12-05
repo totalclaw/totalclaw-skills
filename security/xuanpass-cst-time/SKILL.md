@@ -1,6 +1,10 @@
 ---
 name: cst-time
 description: 提供获取本地主机CST（中国标准时间）的方法和工具。当用户需要获取当前 CST 时间、转换时区或在脚本和应用程序中使用中国标准时间时调用。
+description_en: "Provides methods and tools to obtain local host CST (China Standard Time). Called when the user needs to get the current CST time, convert time zones, or use China Standard Time in scripts and applications."
+description_ar: "يوفر أساليب وأدوات للحصول على المضيف المحلي CST (التوقيت الرسمي الصيني). يتم استدعاؤه عندما يحتاج المستخدم إلى الحصول على وقت CST الحالي، أو تحويل المناطق الزمنية، أو استخدام التوقيت الرسمي الصيني في البرامج النصية والتطبيقات."
+description_ms: "Menyediakan kaedah dan alat untuk mendapatkan waktu tempatan CST (Waktu Piawai China). Panggil apabila pengguna perlu mendapatkan masa CST semasa, menukar zon waktu atau menggunakan Waktu Piawai China dalam skrip dan aplikasi."
+description_vi: "Cung cấp phương thức và công cụ để lấy giờ CST (Giờ chuẩn Trung Quốc) của máy chủ cục bộ. Gọi khi người dùng cần lấy giờ CST hiện tại, chuyển đổi múi giờ hoặc sử dụng Giờ chuẩn Trung Quốc trong script và ứng dụng."
 
 ---
 # CST Time (China Standard Time)

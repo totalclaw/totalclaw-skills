@@ -1,6 +1,10 @@
 ---
 name: cicd-pipeline
 description: 使用 GitHub Actions 创建、调试和管理 CI/CD 管道。当用户需要设置自动化测试、部署、发布或工作流程时使用。涵盖工作流语法、常见模式、机密管理、缓存、矩阵构建和故障排除。
+description_en: "Create, debug, and manage CI/CD pipelines using GitHub Actions. Used when users need Settings automated testing, deployment, release or Workflow processes. Covers Workflow syntax, common patterns, secret management, caching, matrix building, and troubleshooting."
+description_ar: "قم بإنشاء خطوط أنابيب CI/CD وتصحيح أخطائها وإدارتها باستخدام GitHub Actions. يتم استخدامه عندما يحتاج المستخدمون إلى إعداد الاختبار الآلي أو النشر أو الإصدار أو سير العمل. يغطي بناء جملة سير العمل والأنماط الشائعة وإدارة الأسرار والتخزين المؤقت وبناء المصفوفة واستكشاف الأخطاء وإصلاحها."
+description_ms: "Cipta, nyahpepijat dan urus saluran CI/CD menggunakan GitHub Actions. Gunakan apabila pengguna memerlukan automasi ujian, penggunaan, pelepasan atau aliran kerja Tetapan. Merangkumi sintaks Aliran Kerja, corak biasa, pengurusan rahsia, cache, binaan matriks dan penyelesaian masalah."
+description_vi: "Tạo, gỡ lỗi và quản lý pipeline CI/CD bằng GitHub Actions. Dùng khi người dùng cần tự động hóa kiểm thử, triển khai, phát hành hoặc quy trình Cài đặt Quy trình. Bao gồm cú pháp Quy trình, mẫu phổ biến, quản lý bí mật, bộ nhớ đệm, ma trận build và khắc phục sự cố."
 metadata: {"clawdbot":{"emoji":"🚀","requires":{"anyBins":["gh","git"]},"os":["linux","darwin","win32"]}}
 ---
 

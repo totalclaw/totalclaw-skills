@@ -1,6 +1,10 @@
 ---
 name: peekaboo
 description: 使用 Peekaboo CLI 捕获并自动化 macOS UI。
+description_en: "Capture and automate the macOS UI using Peekaboo CLI."
+description_ar: "التقط واجهة المستخدم macOS وقم بتشغيلها تلقائيًا باستخدام Peekaboo CLI."
+description_ms: "Tangkap dan automasikan UI macOS menggunakan Peekaboo CLI."
+description_vi: "Chụp và tự động hóa UI macOS bằng Peekaboo CLI."
 homepage: https://peekaboo.boo
 metadata: {"clawdbot":{"emoji":"👀","os":["darwin"],"requires":{"bins":["peekaboo"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/peekaboo","bins":["peekaboo"],"label":"Install Peekaboo (brew)"}]}}
 ---

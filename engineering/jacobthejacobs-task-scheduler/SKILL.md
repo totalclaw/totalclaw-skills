@@ -1,6 +1,10 @@
 ---
 name: scheduler
 description: 安排任务和命令在特定时间运行。按 cron 计划执行 shell 命令、代理任务、API 调用和自动化。在 Telegram 和 Discord 上进行了测试。
+description_en: "Schedule tasks and commands to run at specific times. Execute shell commands, agent tasks, API calls, and automation on a cron schedule. Tested on Telegram and Discord."
+description_ar: "جدولة المهام والأوامر ليتم تشغيلها في أوقات محددة. قم بتنفيذ أوامر shell ومهام الوكيل واستدعاءات API والأتمتة وفقًا لجدول cron. تم الاختبار على Telegram وDiscord."
+description_ms: "Jadualkan tugas dan arahan untuk dijalankan pada masa tertentu. Laksanakan arahan shell, tugas ejen, panggilan API dan automasi mengikut jadual cron. Diuji pada Telegram dan Discord."
+description_vi: "Schedule tasks and commands to run at specific times. Execute shell commands, agent tasks, API calls, and automations on a cron schedule. Tested on Telegram and Discord."
 tags: [cron, scheduler, automation, tasks, commands, telegram, discord]
 metadata:
   openclaw:

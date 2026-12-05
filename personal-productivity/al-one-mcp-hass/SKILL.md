@@ -1,6 +1,10 @@
 ---
 name: mcp-hass
 description: 使用MCP协议控制Home Assistant智能家居设备并查询状态的技能。
+description_en: "Use MCP protocol to control Home Assistant smart home devices and query the status of Skill."
+description_ar: "استخدم بروتوكول MCP للتحكم في الأجهزة المنزلية الذكية Home Assistant والاستعلام عن حالة مهارة."
+description_ms: "Kemahiran untuk mengawal peranti rumah pintar Home Assistant dan menyemak status menggunakan protokol MCP."
+description_vi: "Kỹ năng điều khiển thiết bị nhà thông minh Home Assistant và truy vấn trạng thái bằng giao thức MCP."
 homepage: https://home-assistant.io/integrations/mcp
 metadata:
   {

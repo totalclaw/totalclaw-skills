@@ -1,6 +1,10 @@
 ---
 name: twitter-openclaw
 description: Interact with Twitter/X — read tweets, search, post, like, retweet, and manage your timeline.
+description_zh: "与 Twitter/X 交互——阅读推文、搜索、发帖、点赞、转发并管理你的时间线。"
+description_ar: "تفاعل مع Twitter/X — اقرأ التغريدات وابحث وانشر وأعجب وأعد التغريد وأدر خطك الزمني."
+description_ms: "Berinteraksi dengan Twitter/X — baca tweet, cari, siarkan, suka, retweet dan urus garis masa anda."
+description_vi: "Tương tác với Twitter/X — đọc tweet, tìm kiếm, đăng, thích, đăng lại và quản lý dòng thời gian của bạn."
 user-invocable: true
 metadata: {"openclaw":{"emoji":"🐦‍⬛","skillKey":"twitter-openclaw","primaryEnv":"TWITTER_BEARER_TOKEN","requires":{"bins":["twclaw"],"env":["TWITTER_BEARER_TOKEN"]},"install":[{"id":"npm","kind":"node","package":"twclaw","bins":["twclaw"],"label":"Install twclaw (npm)"}]}}
 ---

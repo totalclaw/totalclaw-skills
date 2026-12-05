@@ -1,6 +1,10 @@
 ---
 name: vue-debug-guides
 description: Vue 3 调试和错误处理，用于运行时错误、警告、异步失败和 SSR/Hydration 问题。在诊断或修复 Vue 问题时使用。
+description_en: "Vue 3 Debugging and error handling for runtime errors, warnings, asynchronous failures, and SSR/Hydration issues. Use when diagnosing or fixing Vue problems."
+description_ar: "Vue 3 تصحيح الأخطاء ومعالجة الأخطاء لأخطاء وقت التشغيل والتحذيرات والفشل غير المتزامن ومشكلات SSR/الترطيب. يُستخدم عند تشخيص مشكلات Vue أو إصلاحها."
+description_ms: "Penyahpepijatan dan pengendalian ralat Vue 3 untuk ralat masa jalan, amaran, kegagalan tak segerak dan isu SSR/Hydration. Gunakan semasa mendiagnosis atau membaiki isu Vue."
+description_vi: "Gỡ lỗi và xử lý lỗi Vue 3 cho lỗi runtime, cảnh báo, lỗi bất đồng bộ và vấn đề SSR/Hydration. Dùng khi chẩn đoán hoặc sửa vấn đề Vue."
 
 ---
 

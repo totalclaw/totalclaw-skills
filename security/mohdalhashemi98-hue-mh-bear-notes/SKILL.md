@@ -1,6 +1,10 @@
 ---
 name: bear-notes
 description: 通过 grizzly CLI 创建、搜索和管理 Bear 笔记。
+description_en: "Create, search and manage Bear notes with grizzly CLI."
+description_ar: "قم بإنشاء ملاحظات الدب والبحث عنها وإدارتها باستخدام أشيب CLI."
+description_ms: "Cipta, cari dan urus nota Bear melalui grizzly CLI."
+description_vi: "Tạo, tìm kiếm và quản lý ghi chú Bear qua grizzly CLI."
 homepage: https://bear.app
 metadata:
   {

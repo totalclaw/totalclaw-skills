@@ -1,6 +1,10 @@
 ---
 name: "performance-profiler"
 description: 性能分析器
+description_en: "Performance Analyzer"
+description_ar: "محلل الأداء"
+description_ms: "Penganalisis prestasi"
+description_vi: "Trình phân tích hiệu năng"
 
 ---
 

@@ -2,6 +2,10 @@
 name: food-cal-order
 description: |
   通过浏览器自动化订购食品配送，由日历事件触发。支持两种模式 - 直接（特定服务 + 餐厅）和发现（跨所有服务的基于标准的搜索）。服务包括 DoorDash、Uber Eats、Grubhub。当日历事件与订餐模式匹配时使用。生成用于浏览器控制的子代理。
+description_en: "Order food delivery through browser automation, triggered by calendar events. Supports two modes - direct (specific service + restaurant) and discovery (criteria-based search across all services). Services include DoorDash, Uber Eats, Grubhub. Use when a calendar event matches an ordering pattern. Spawns a sub-agent for browser control."
+description_ar: "اطلب توصيل الطعام بأتمتة المتصفح، مدفوعًا بأحداث التقويم. يدعم وضعين - مباشر (خدمة محددة + مطعم) واكتشاف (بحث قائم على المعايير عبر جميع الخدمات). تشمل الخدمات DoorDash وUber Eats وGrubhub. استخدمه عندما يطابق حدث تقويم نمط طلب الطعام. ينشئ وكلاء فرعيين للتحكم بالمتصفح."
+description_ms: "Pesan penghantaran makanan melalui automasi pelayar, dicetuskan oleh acara kalendar. Menyokong dua mod - langsung (perkhidmatan tertentu + restoran) dan penemuan (carian berasaskan kriteria merentas semua perkhidmatan). Perkhidmatan termasuk DoorDash, Uber Eats, Grubhub. Gunakan apabila acara kalendar sepadan dengan mod pesanan makanan. Menjana sub-ejen untuk kawalan pelayar."
+description_vi: "Đặt giao đồ ăn qua tự động hóa trình duyệt, được kích hoạt bởi sự kiện lịch. Hỗ trợ hai chế độ - trực tiếp (dịch vụ cụ thể + nhà hàng) và khám phá (tìm kiếm dựa trên tiêu chí trên mọi dịch vụ). Dịch vụ gồm DoorDash, Uber Eats, Grubhub. Dùng khi sự kiện lịch khớp với chế độ đặt món. Tạo tác nhân con để điều khiển trình duyệt."
 
 ---
 

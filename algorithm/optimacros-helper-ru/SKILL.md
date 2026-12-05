@@ -2,6 +2,10 @@
 name: optimacros
 description: |
   Optimacros 帮助：公式语法、模型设计、在目录/属性/多维数据集之间进行选择、使用版本和时间、DCA、UAM/MDP、工作流程、访问、脚本和实用建模模式。当用户在 OM 中寻求有关 Optimacros 公式、模型架构、多维数据集、参考书、访问、阻塞、脚本或错误分析的帮助时使用。
+description_en: "Optimacros help: formula syntax, model design, choosing between dimensions/attributes/cubes, working with versions and time, DCA, UAM/MDP, Workflows, access, scripts, and practical modeling patterns. Use when users ask for help with Optimacros formulas, model architecture, cubes, reference books, access, blocking, scripts, or error analysis in OM."
+description_ar: "مساعدة Optimacros: صياغة الصيغ، وتصميم النماذج، والاختيار بين الأدلة/الخصائص/المكعبات، واستخدام الإصدارات والوقت، وDCA، وUAM/MDP، وسير العمل، والوصول، والنصوص البرمجية وأنماط النمذجة العملية. استخدمه عندما يطلب المستخدم المساعدة في OM بشأن صيغ Optimacros، أو هندسة النماذج، أو المكعبات، أو الكتب المرجعية، أو الوصول، أو الحظر، أو النصوص البرمجية، أو تحليل الأخطاء."
+description_ms: "Bantuan Optimacros: sintaks formula, reka bentuk model, memilih antara direktori/atribut/kubus data, menggunakan versi dan masa, DCA, UAM/MDP, Aliran Kerja proses, akses, skrip dan corak pemodelan praktikal. Gunakan apabila pengguna meminta bantuan dalam OM tentang formula Optimacros, seni bina model, kubus data, buku rujukan, akses, penyekatan, skrip atau analisis ralat."
+description_vi: "Trợ giúp Optimacros: cú pháp công thức, thiết kế mô hình, chọn giữa danh mục/thuộc tính/khối dữ liệu, sử dụng phiên bản và thời gian, DCA, UAM/MDP, Quy trình trình, quyền truy cập, tập lệnh và mẫu mô hình thực dụng. Sử dụng khi người dùng cần trợ giúp trong OM về công thức Optimacros, kiến trúc mô hình, khối dữ liệu, sách tham chiếu, quyền truy cập, chặn, tập lệnh hoặc phân tích lỗi."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: volcengine-video-generate
 description: 使用volcengine video_generate.py脚本生成视频，需要提供文件名和提示，可选提供第一帧图像（URL或本地路径）。
+description_en: "Use the volcengine video_generate.py script to generate a video. You need to provide the file name and prompt. You can optionally provide the first frame image (URL or local path)."
+description_ar: "استخدم البرنامج النصي volcengine video_generate.py لإنشاء مقطع فيديو. تحتاج إلى تقديم اسم الملف والمطالبة. يمكنك اختياريًا توفير صورة الإطار الأول (URL أو المسار المحلي)."
+description_ms: "Gunakan skrip volcengine video_generate.py untuk menjana video; anda perlu memberikan nama fail dan prompt, dan pilihan untuk memberikan imej bingkai pertama (URL atau laluan setempat)."
+description_vi: "Sử dụng script volcengine video_generate.py để tạo video, cần cung cấp tên tệp và gợi ý, tùy chọn cung cấp hình ảnh khung đầu tiên (URL hoặc đường dẫn cục bộ)."
 license: Complete terms in LICENSE.txt
 ---
 

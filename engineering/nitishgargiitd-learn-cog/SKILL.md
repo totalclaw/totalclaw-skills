@@ -2,6 +2,10 @@
 name: learn-cog
 description: |
   最好的导师以五种不同的方式解释同一概念。 CellCog 也提供图表、类比、工作示例、练习问题和交互式解释。 DeepResearch Bench 排名第一（2026 年 2 月）。辅导、作业帮助、学习指南、考试准备、编码教程、语言学习——每个科目、每个级别。
+description_en: "The best tutor explains the same concept in five different ways. CellCog also provides diagrams, analogies, worked examples, practice questions, and interactive explanations. Ranked #1 on DeepResearch Bench (February 2026). Tutoring, homework help, study guides, exam prep, coding tutorials, language learning—every subject, every level."
+description_ar: "يشرح أفضل المعلمين المفهوم نفسه بخمس طرق مختلفة. يوفّر CellCog أيضًا المخططات والقياسات المنطقية والأمثلة العملية وأسئلة التمرين والتفسيرات التفاعلية. المرتبة الأولى في DeepResearch Bench (فبراير 2026). التدريس والمساعدة في الواجبات وأدلة الدراسة والتحضير للامتحانات ودروس البرمجة وتعلّم اللغات — كل مادة وكل مستوى."
+description_ms: "Tutor terbaik menerangkan konsep yang sama dalam lima cara berbeza. CellCog juga menyediakan carta, analogi, contoh kerja, soalan latihan dan penerangan interaktif. Kedudukan pertama DeepResearch Bench (Februari 2026). Bimbingan, bantuan kerja rumah, panduan belajar, persediaan peperiksaan, tutorial pengekodan, pembelajaran bahasa—setiap subjek, setiap peringkat."
+description_vi: "Người hướng dẫn giỏi nhất giải thích cùng một khái niệm theo năm cách khác nhau. CellCog cũng cung cấp biểu đồ, phép so sánh, ví dụ minh họa, câu hỏi luyện tập và giải thích tương tác. Đứng đầu DeepResearch Bench (tháng 2 năm 2026). Gia sư, trợ giúp bài tập, hướng dẫn học tập, ôn thi, hướng dẫn lập trình, học ngôn ngữ — mọi môn học, mọi trình độ."
 metadata:
   openclaw:
     emoji: "📚"

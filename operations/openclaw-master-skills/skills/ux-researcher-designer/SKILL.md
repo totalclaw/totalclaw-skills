@@ -1,6 +1,10 @@
 ---
 name: "ux-researcher-designer"
 description: UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testing frameworks, and research synthesis. Use for user research, persona creation, journey mapping, and design validation.
+description_zh: "面向资深 UX 设计师/研究员的 UX 研究与设计工具包，包括数据驱动的人物画像生成、旅程地图、可用性测试框架和研究综合。用于用户研究、人物画像创建、旅程地图和设计验证。"
+description_ar: "مجموعة أدوات بحث وتصميم UX لمصمم/باحث UX أول. تشمل توليد شخصيات مدفوعًا بالبيانات ورسم خرائط الرحلة وأطر اختبار قابلية الاستخدام وتوليف البحث. تُستخدم لبحث المستخدمين وإنشاء الشخصيات ورسم خرائط الرحلة والتحقق من التصميم."
+description_ms: "Kit alat penyelidikan dan reka bentuk UX untuk Pereka/Penyelidik UX Kanan termasuk penjanaan persona dipacu data, pemetaan perjalanan, rangka kerja ujian kebolehgunaan, dan sintesis penyelidikan. Gunakan untuk penyelidikan pengguna, penciptaan persona, pemetaan perjalanan, dan pengesahan reka bentuk."
+description_vi: "Bộ công cụ nghiên cứu và thiết kế UX cho Senior UX Designer/Researcher gồm tạo persona dựa trên dữ liệu, journey mapping, khung kiểm thử khả dụng và tổng hợp nghiên cứu. Dùng cho nghiên cứu người dùng, tạo persona, journey mapping và xác thực thiết kế."
 ---
 
 # UX Researcher & Designer

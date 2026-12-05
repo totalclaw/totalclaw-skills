@@ -1,6 +1,10 @@
 ---
 name: twitterhdh
 description: 撰写病毒式、有说服力、引人入胜的推文和话题。使用网络研究在您的利基市场中找到病毒式传播的示例，然后根据经过验证的公式和 X 算法优化对写作进行建模。在创建推文、话题或 X 内容策略时使用。
+description_en: "Write viral, persuasive, and engaging tweets and topics. Use web research to find viral examples in your niche, then model your writing based on proven formulas and X-Algorithm optimization. Use when creating tweets, topics, or X content strategies."
+description_ar: "اكتب تغريدات ومواضيع فيروسية ومقنعة وجذابة. استخدم البحث على الويب للعثور على أمثلة واسعة الانتشار في مجال تخصصك، ثم قم بتصميم كتابتك بناءً على الصيغ المثبتة وتحسين خوارزمية X. يُستخدم عند إنشاء تغريدات أو مواضيع أو إستراتيجيات محتوى X."
+description_ms: "Tulis tweet dan topik yang viral, persuasif dan menarik. Gunakan penyelidikan internet untuk mencari contoh viral dalam niche anda, kemudian modelkan penulisan berdasarkan formula yang terbukti dan algoritma X. Gunakan semasa mencipta tweet, topik atau strategi kandungan X."
+description_vi: "Soạn các tweet và chủ đề lan truyền, thuyết phục, hấp dẫn. Dùng nghiên cứu mạng để tìm ví dụ lan truyền trong thị trường ngách của bạn, rồi mô hình hóa cách viết theo các công thức đã được chứng minh và tối ưu theo thuật toán X. Dùng khi tạo tweet, chủ đề hoặc chiến lược nội dung X."
 
 ---
 

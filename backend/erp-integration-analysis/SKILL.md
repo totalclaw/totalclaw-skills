@@ -1,6 +1,10 @@
 ---
 name: "erp-integration-analysis"
 description: 分析施工数据流的 ERP 系统集成。映射和优化 ERP 模块之间的数据流
+description_en: "ERP system integration for analyzing construction data flows. Map and optimize data flow between ERP modules"
+description_ar: "تكامل نظام تخطيط موارد المؤسسات (ERP) لتحليل تدفقات بيانات البناء. تعيين وتحسين تدفق البيانات بين وحدات تخطيط موارد المؤسسات (ERP)."
+description_ms: "Analisis integrasi sistem ERP aliran data pembinaan. Petakan dan optimumkan aliran data antara modul ERP"
+description_vi: "Phân tích tích hợp hệ thống ERP của luồng dữ liệu xây dựng. Ánh xạ và tối ưu luồng dữ liệu giữa các mô-đun ERP"
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw": {"emoji": "🔗", "os": ["win32"], "homepage": "https://datadrivenconstruction.io", "requires": {"bins": ["python3"]}}}
 ---

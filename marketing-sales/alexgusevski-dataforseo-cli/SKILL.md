@@ -2,6 +2,10 @@
 name: dataforseo-cli
 description: |
   适用于 AI 代理的 LLM 友好关键字研究 CLI。通过 DataForSEO API 检查搜索量、CPC、关键字难度和竞争情况。查找相关关键词，分析竞争对手排名。默认情况下输出 TSV（针对代理上下文窗口进行了优化）。在进行 SEO 研究、内容规划或竞争性关键词分析时使用。
+description_en: "LLM-friendly keyword research CLI for AI agents. Check search volume, CPC, keyword difficulty, and competition via DataForSEO API. Find related keywords and analyze competitor rankings. Outputs TSV by default (optimized for agent context windows). Use when doing SEO research, content planning, or competitive keyword analysis."
+description_ar: "CLI بحث كلمات مفتاحية صديق لـ LLM لوكلاء الذكاء الاصطناعي. تحقق من حجم البحث وتكلفة النقرة وصعوبة الكلمة المفتاحية والمنافسة عبر DataForSEO API. ابحث عن كلمات مفتاحية ذات صلة، وحلل ترتيب المنافسين. يُخرج TSV افتراضيًا (محسّن لنافذة سياق الوكيل). يُستخدم في بحث SEO أو تخطيط المحتوى أو تحليل الكلمات المفتاحية التنافسي."
+description_ms: "CLI penyelidikan kata kunci mesra LLM untuk ejen AI. Semak volum carian, CPC, kesukaran kata kunci dan persaingan melalui DataForSEO API. Cari kata kunci berkaitan, analisis kedudukan pesaing. Secara lalai mengeluarkan TSV (dioptimumkan untuk tetingkap konteks ejen). Gunakan semasa penyelidikan SEO, perancangan kandungan atau analisis kata kunci berdaya saing."
+description_vi: "Nghiên cứu từ khóa thân thiện với LLM CLI cho AI agent. Kiểm tra lượng tìm kiếm, CPC, độ khó từ khóa và tình hình cạnh tranh thông qua DataForSEO API. Tìm từ khóa liên quan, phân tích xếp hạng đối thủ. Mặc định xuất TSV (được tối ưu cho cửa sổ ngữ cảnh của agent). Dùng khi nghiên cứu SEO, lập kế hoạch nội dung hoặc phân tích từ khóa cạnh tranh."
 license: MIT
 metadata:
   author: alexgusevski

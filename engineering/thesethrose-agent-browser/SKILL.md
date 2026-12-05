@@ -1,6 +1,10 @@
 ---
 name: Agent Browser
 description: 一个基于 Rust 的快速无头浏览器自动化 CLI，具有 Node.js 后备功能，使 AI 代理能够通过结构化命令导航、单击、键入和快照页面。
+description_en: "A fast headless browser automation based on Rust CLI with fallback Node.js that enables AI agents to navigate, click, type, and snapshot pages via structured commands."
+description_ar: "أتمتة سريعة للمتصفح بدون رأس استنادًا إلى Rust CLI مع خيار احتياطي Node.js يمكّن عملاء الذكاء الاصطناعي من التنقل والنقر والكتابة والتقاط الصفحات عبر أوامر منظمة."
+description_ms: "CLI automasi pelayar tanpa kepala pantas berasaskan Rust dengan keupayaan sandaran Node.js, membolehkan ejen AI menavigasi, mengklik, menaip dan mengambil petikan halaman melalui arahan berstruktur."
+description_vi: "Một CLI tự động hóa trình duyệt không giao diện nhanh dựa trên Rust, với chức năng dự phòng Node.js, cho phép tác nhân AI điều hướng, nhấp, gõ và chụp nhanh trang thông qua các lệnh có cấu trúc."
 read_when:
   - Automating web interactions
   - Extracting structured data from pages

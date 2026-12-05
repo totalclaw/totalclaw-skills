@@ -1,6 +1,10 @@
 ---
 name: wol-sleep-pc
 description: 为特定 PC 发送 LAN 唤醒（魔术数据包）和 LAN 睡眠（反转 MAC）数据包。当用户要求唤醒、检查或让本地 LAN 上的 PC 进入睡眠状态时使用。默认值归零；通过命令行标志或配置文件配置目标 IP、MAC 和反向 MAC。
+description_en: "Sends LAN wake (magic packet) and LAN sleep (reverse MAC) packets for a specific PC. Used when the user requests to wake, check, or put the PC on local LAN to sleep. Default is zero; destination IP, MAC, and reverse MAC are configured via command line flags or configuration files."
+description_ar: "يرسل LAN حزم التنبيه (الحزمة السحرية) و LAN حزم السكون (MAC العكسي) لجهاز كمبيوتر معين. يُستخدم عندما يطلب المستخدم تنبيه الكمبيوتر أو فحصه أو وضعه على LAN المحلي لينام. الافتراضي هو صفر؛ يتم تكوين عنوان IP الوجهة، وMAC، وMAC العكسي عبر علامات سطر الأوامر أو ملفات التكوين."
+description_ms: "Hantar paket bangun (magic packet) LAN dan paket tidur (MAC terbalik) LAN ke PC tertentu. Gunakan apabila pengguna meminta untuk membangunkan, menyemak atau menidurkan PC pada LAN setempat. Nilai lalai sifar; konfigurasikan IP sasaran, MAC dan MAC terbalik melalui bendera baris arahan atau fail konfigurasi."
+description_vi: "Gửi gói đánh thức LAN (magic packet) và gói ngủ LAN (đảo ngược MAC) đến PC cụ thể. Dùng khi người dùng yêu cầu đánh thức, kiểm tra hoặc đưa PC trên LAN cục bộ vào trạng thái ngủ. Giá trị mặc định là 0; cấu hình IP đích, MAC và MAC đảo ngược qua cờ dòng lệnh hoặc tệp cấu hình."
 
 ---
 

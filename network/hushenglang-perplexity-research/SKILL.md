@@ -2,6 +2,10 @@
 name: perplexity-research
 version: 2.0.0
 description: 使用 Perplexity Agent API 进行网络搜索、推理和多模型分析进行深入研究。当用户需要当前信息、市场研究、趋势分析、投资见解或需要网络搜索和推理能力的任何主题的综合研究时使用。
+description_en: "Dive deeper using Perplexity Agent API for web search, inference, and multi-model analysis. Used when the user requires current information, market research, trend analysis, investment insights, or comprehensive research on any topic that requires web search and reasoning capabilities."
+description_ar: "تعمق أكثر باستخدام Perplexity Agent API لبحث الويب والاستدلال والتحليل متعدد النماذج. يتم استخدامه عندما يحتاج المستخدم إلى معلومات حالية، أو أبحاث السوق، أو تحليل الاتجاهات، أو رؤى الاستثمار، أو البحث الشامل حول أي موضوع يتطلب إمكانات البحث والاستدلال على الويب."
+description_ms: "Gunakan Perplexity Agent API untuk carian web, penaakulan dan analisis berbilang model bagi penyelidikan mendalam. Gunakan apabila pengguna memerlukan maklumat semasa, penyelidikan pasaran, analisis trend, pandangan pelaburan atau penyelidikan komprehensif tentang mana-mana topik yang memerlukan keupayaan carian web dan penaakulan."
+description_vi: "Nghiên cứu chuyên sâu bằng Perplexity Agent API với tìm kiếm web, suy luận và phân tích đa mô hình. Dùng khi người dùng cần thông tin hiện tại, nghiên cứu thị trường, phân tích xu hướng, góc nhìn đầu tư hoặc nghiên cứu tổng hợp về bất kỳ chủ đề nào cần khả năng tìm kiếm web và suy luận."
 
 ---
 

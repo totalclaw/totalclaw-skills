@@ -1,6 +1,10 @@
 ---
 name: gog
 description: Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.
+description_zh: "用于 Gmail、日历、云端硬盘、通讯录、表格和文档的 Google Workspace CLI。"
+description_ar: "Google Workspace CLI لـ Gmail وCalendar وDrive وContacts وSheets وDocs."
+description_ms: "Google Workspace CLI untuk Gmail, Calendar, Drive, Contacts, Sheets, dan Docs."
+description_vi: "Google Workspace CLI cho Gmail, Calendar, Drive, Contacts, Sheets và Docs."
 homepage: https://gogcli.sh
 metadata: {"clawdbot":{"emoji":"🎮","requires":{"bins":["gog"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/gogcli","bins":["gog"],"label":"Install gog (brew)"}]}}
 ---

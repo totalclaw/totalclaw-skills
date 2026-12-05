@@ -3,6 +3,14 @@ name: flapskill
 displayName: 蝴蝶技能
 version: 1.8.0
 description: 创建 V5 代币（0 税或税收，四档分配）；USDT 买入、按数量或按比例卖出；做市刷量（每轮 5 买 5 卖，启动销毁 5 万枚，无 USDT 时卖回 funder 后继续，日志北京时间）。说「蝴蝶技能」触发。依赖 BNB Chain MCP。
+description_en: >-
+  Create V5 tokens (0 tax or tax, four levels of distribution); buy USDT, sell by quantity or proportion; market-making brush (5 buys and 5 sells in each round, 50,000 tokens are destroyed at the start, if there is no USDT, sell it back to the funder and continue, log Beijing time). Say "Butterfly skill" to trigger. Depends on BNB Chain MCP.
+description_ar: >-
+  إنشاء رموز V5 (0 ضريبة أو ضريبة، أربعة مستويات للتوزيع)؛ شراء USDT، والبيع بالكمية أو النسبة؛ صناعة السوق وتضخيم حجم التداول (5 عمليات شراء و5 عمليات بيع في كل جولة، يتم تدمير 50000 رمز في البداية، إذا لم يكن هناك USDT، قم ببيعها مرة أخرى إلى الممول واستمر، سجل بتوقيت بكين). قل "مهارة الفراشة" للتشغيل. يعتمد على BNB Chain MCP.
+description_ms: >-
+  Cipta token V5 (0 cukai atau bercukai, peruntukan empat peringkat); beli dengan USDT, jual mengikut kuantiti atau berkadar; pembuatan pasaran (5 beli 5 jual setiap pusingan, bakar 50 ribu semasa pelancaran, jika tiada USDT jual semula kepada funder kemudian teruskan, log waktu Beijing). Sebut "kupu-kupu Kemahiran" untuk mencetuskan. Bergantung pada BNB Chain MCP.
+description_vi: >-
+  Tạo token V5 (0 thuế hoặc có thuế, phân bổ bốn bậc); mua bằng USDT, bán theo số lượng hoặc theo tỷ lệ; tạo thanh khoản giả (mỗi vòng 5 mua 5 bán, khởi tạo đốt 50.000 token, khi không có USDT thì bán lại cho funder rồi tiếp tục, ghi log theo giờ Bắc Kinh). Kích hoạt khi nói "bướm Kỹ năng". Phụ thuộc BNB Chain MCP.
 ---
 
 # 蝴蝶技能：创建代币、买入/卖出代币（USDT）

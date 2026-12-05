@@ -1,6 +1,13 @@
 ---
 name: excalidraw-diagram-generator
 description: 'Generate Excalidraw diagrams from natural language descriptions. Use when asked to "create a diagram", "make a flowchart", "visualize a process", "draw a system architecture", "create a mind map", or "generate an Excalidraw file". Supports flowcharts, relationship diagrams, mind maps, and system architecture diagrams. Outputs .excalidraw JSON files that can be opened directly in Excalidraw.'
+description_zh: "根据自然语言描述生成 Excalidraw 图表。当被要求“创建图表”“制作流程图”“可视化流程”“绘制系统架构”“创建思维导图”或“生成 Excalidraw 文件”时使用。支持流程图、关系图、思维导图和系统架构图。输出可直接在 Excalidraw 中打开的 .excalidraw JSON 文件。"
+description_ar: >-
+  أنشئ مخططات Excalidraw من أوصاف باللغة الطبيعية. استخدمه عند طلب "إنشاء مخطط" أو "عمل مخطط انسيابي" أو "تصور عملية" أو "رسم بنية نظام" أو "إنشاء خريطة ذهنية" أو "توليد ملف Excalidraw". يدعم المخططات الانسيابية ومخططات العلاقات والخرائط الذهنية ومخططات بنية الأنظمة. ينتج ملفات JSON بصيغة .excalidraw يمكن فتحها مباشرة في Excalidraw.
+description_ms: >-
+  Hasilkan gambar rajah Excalidraw daripada penerangan bahasa semula jadi. Gunakan apabila diminta untuk "cipta gambar rajah", "buat carta alir", "gambarkan proses", "lukis seni bina sistem", "cipta peta minda" atau "hasilkan fail Excalidraw". Menyokong carta alir, gambar rajah hubungan, peta minda dan gambar rajah seni bina sistem. Menghasilkan fail JSON .excalidraw yang boleh dibuka terus dalam Excalidraw.
+description_vi: >-
+  Tạo sơ đồ Excalidraw từ mô tả ngôn ngữ tự nhiên. Dùng khi được yêu cầu "tạo sơ đồ", "làm lưu đồ", "trực quan hóa quy trình", "vẽ kiến trúc hệ thống", "tạo sơ đồ tư duy" hoặc "tạo tệp Excalidraw". Hỗ trợ lưu đồ, sơ đồ quan hệ, sơ đồ tư duy và sơ đồ kiến trúc hệ thống. Xuất tệp JSON .excalidraw có thể mở trực tiếp trong Excalidraw.
 ---
 
 # Excalidraw Diagram Generator

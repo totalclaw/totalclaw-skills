@@ -7,6 +7,14 @@ description: |
   状态标签、类别、供应商、维护、报告。
   触发条件：“狙击”、“资产”、“硬件”、“许可证”、“库存”、
   “签出”、“签入”、“IT 资产”、“设备”。
+description_en: >-
+  Interact with Snipe-IT asset management via REST API. When working with assets (hardware), users, licenses, accessories, consumables, components, locations, departments, models, manufacturers, status labels, categories, suppliers, maintenance, reports. Triggers: "snipe", "asset", "hardware", "license", "inventory", "checkout", "checkin", "IT asset", "equipment".
+description_ar: >-
+  التفاعل مع إدارة أصول Snipe-IT عبر REST API. يُستخدم عند التعامل مع الأصول (العتاد)، والمستخدمين، والتراخيص، والملحقات، والمستهلكات، والمكونات، والمواقع، والأقسام، والطرازات، والمصنّعين، وملصقات الحالة، والفئات، والموردين، والصيانة، والتقارير. المحفزات: "snipe"، "أصول"، "عتاد"، "تراخيص"، "مخزون"، "إخراج"، "إدخال"، "أصول IT"، "أجهزة".
+description_ms: >-
+  Berinteraksi dengan pengurusan aset Snipe-IT melalui REST API. Gunakan semasa mengendalikan aset (perkakasan), pengguna, lesen, aksesori, bahan habis pakai, komponen, lokasi, jabatan, model, pengeluar, tag status, kategori, vendor, penyelenggaraan, laporan. Pencetus: "snipe", "aset", "perkakasan", "lesen", "inventori", "daftar keluar", "daftar masuk", "aset IT", "peranti".
+description_vi: >-
+  Tương tác với quản lý tài sản Snipe-IT qua REST API. Sử dụng khi xử lý tài sản (phần cứng), người dùng, giấy phép, phụ kiện, vật tư tiêu hao, thành phần, vị trí, phòng ban, kiểu máy, nhà sản xuất, nhãn trạng thái, danh mục, nhà cung cấp, bảo trì, báo cáo. Điều kiện kích hoạt: "snipe", "tài sản", "phần cứng", "giấy phép", "tồn kho", "checkout", "checkin", "tài sản CNTT", "thiết bị".
 metadata:
   clawdbot:
     env:

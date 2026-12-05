@@ -1,6 +1,12 @@
 ---
 name: content-idea-generator
 description: 产生植根于定位的内容创意。当有人需要“内容创意”、“我应该发布什么”、“博客主题”、“LinkedIn 创意”或不知道要创建什么时使用。
+description_en: "Generate content ideas rooted in positioning. Used when someone needs “content ideas”, “what should I post”, “blog topics”, “LinkedIn ideas” or doesn’t know what to create."
+description_ar: >-
+  قم بإنشاء أفكار محتوى متجذرة في تحديد المواقع. يُستخدم عندما يحتاج شخص ما إلى "أفكار محتوى"، أو "ما الذي يجب أن أنشره"، أو "موضوعات المدونة"، أو "أفكار LinkedIn" أو لا يعرف ما يجب إنشاؤه.
+description_ms: >-
+  Hasilkan idea kandungan berasaskan kedudukan. Digunakan apabila seseorang memerlukan "idea kandungan", "apa yang patut saya terbitkan", "topik blog", "idea LinkedIn" atau tidak tahu apa yang hendak dicipta.
+description_vi: "Tạo ý tưởng nội dung bắt nguồn từ định vị. Dùng khi ai đó cần “ý tưởng nội dung”, “tôi nên đăng gì”, “chủ đề blog”, “ý tưởng LinkedIn” hoặc không biết cần tạo gì."
 
 ---
 

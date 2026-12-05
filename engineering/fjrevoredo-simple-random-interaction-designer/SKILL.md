@@ -1,6 +1,10 @@
 ---
 name: simple-random-interaction-designer
 description: 决定 OpenClaw 是否应在定期检查期间发送自发的休闲消息，以及何时发送，选择自然交互类型以及如何发送的简明指导。在安排或执行类似人类的主动聊天签到时使用。
+description_en: "Decide OpenClaw if and when spontaneous casual messages should be sent during scheduled checks, select natural interaction types, and concise guidance on how to send them. Use when scheduling or performing human-like proactive chat check-ins."
+description_ar: "قرر OpenClaw إذا ومتى يجب إرسال رسائل عفوية غير رسمية أثناء عمليات التحقق المجدولة، وحدد أنواع التفاعل الطبيعي، وإرشادات موجزة حول كيفية إرسالها. يُستخدم عند جدولة أو إجراء عمليات تسجيل دخول استباقية للدردشة تشبه ما يفعله الإنسان."
+description_ms: "Tentukan sama ada OpenClaw patut menghantar mesej santai spontan semasa pemeriksaan berkala, dan bila untuk menghantar, pilih jenis interaksi semula jadi serta panduan ringkas cara menghantar. Gunakan semasa menjadualkan atau melaksanakan sapaan proaktif seperti manusia."
+description_vi: "Quyết định OpenClaw có nên gửi tin nhắn trò chuyện tự phát trong thời gian kiểm tra định kỳ hay không, và khi nào gửi, chọn loại tương tác tự nhiên và hướng dẫn ngắn gọn về cách gửi. Dùng khi lên lịch hoặc thực hiện điểm danh trò chuyện chủ động giống con người."
 metadata: {"homepage":"https://docs.openclaw.ai/tools/skills","env":[],"network":"optional","version":"2.0.0","notes":"Uses local randomness to return only a final yes/no decision and, on yes, an interaction type plus interaction description for natural outreach, including grounded OpenClaw-accessible real-world context when relevant"}
 ---
 

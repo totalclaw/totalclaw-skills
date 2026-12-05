@@ -2,6 +2,10 @@
 name: nano-web-search
 description: |
   通过 NanoGPT API 与多个提供商（linkup、tavily、exa、kagi、perplexity、valyu、brave）进行人工智能驱动的网络搜索。支持 searchResults、sourcedAnswer 和结构化输出格式。
+description_en: "AI-powered web search across multiple providers (linkup, tavily, exa, kagi, perplexity, valyu, brave) via NanoGPT API. Supports searchResults, sourcedAnswer, and structured output formats."
+description_ar: "بحث ويب مدعوم بالذكاء الاصطناعي عبر NanoGPT API مع عدة مزودين (linkup، tavily، exa، kagi، perplexity، valyu، brave). يدعم searchResults وsourcedAnswer وتنسيقات الإخراج المنظمة."
+description_ms: "Carian web dipacu AI merentas berbilang penyedia (linkup, tavily, exa, kagi, perplexity, valyu, brave) melalui NanoGPT API. Menyokong searchResults, sourcedAnswer dan format output berstruktur."
+description_vi: "Tìm kiếm web do AI điều khiển với nhiều nhà cung cấp (linkup, tavily, exa, kagi, perplexity, valyu, brave) thông qua NanoGPT API. Hỗ trợ searchResults, sourcedAnswer và định dạng đầu ra có cấu trúc."
 homepage: https://nano-gpt.com
 metadata: {"clawdbot":{"requires":{"bins":["python3","curl"],"packages":["requests"],"env":["NANOGPT_API_KEY"]},"primaryEnv":"NANOGPT_API_KEY"}}
 ---

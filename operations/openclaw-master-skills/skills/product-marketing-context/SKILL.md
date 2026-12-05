@@ -1,6 +1,11 @@
 ---
 name: product-marketing-context
 description: "When the user wants to create or update their product marketing context document. Also use when the user mentions 'product context,' 'marketing context,' 'set up context,' 'positioning,' or wants to avoid repeating foundational information across marketing tasks. Creates `.agents/product-marketing-context.md` that other marketing skills reference."
+description_zh: "当用户想要创建或更新其产品营销背景文档时使用。也适用于用户提到“产品背景”“营销背景”“设置背景”“定位”，或希望避免在各项营销任务中重复基础信息时。创建 `.agents/product-marketing-context.md`，供其他营销技能引用。"
+description_ar: >-
+  عندما يريد المستخدم إنشاء أو تحديث مستند سياق التسويق للمنتج. يُستخدم أيضًا عندما يذكر المستخدم "سياق المنتج" أو "سياق التسويق" أو "إعداد السياق" أو "تحديد الموضع" أو عندما يريد تجنب تكرار المعلومات الأساسية عبر مهام التسويق. ينشئ `.agents/product-marketing-context.md` الذي تشير إليه مهارات التسويق الأخرى.
+description_ms: "Apabila pengguna ingin mencipta atau mengemas kini dokumen konteks pemasaran produk mereka. Juga gunakan apabila pengguna menyebut 'konteks produk,' 'konteks pemasaran,' 'sediakan konteks,' 'kedudukan,' atau ingin mengelakkan pengulangan maklumat asas merentas tugas pemasaran. Mencipta `.agents/product-marketing-context.md` yang dirujuk oleh kemahiran pemasaran lain."
+description_vi: "Khi người dùng muốn tạo hoặc cập nhật tài liệu bối cảnh tiếp thị sản phẩm. Cũng dùng khi người dùng nhắc đến 'bối cảnh sản phẩm', 'bối cảnh tiếp thị', 'thiết lập bối cảnh', 'định vị' hoặc muốn tránh lặp lại thông tin nền tảng trong các tác vụ tiếp thị. Tạo `.agents/product-marketing-context.md` mà các kỹ năng tiếp thị khác tham chiếu."
 metadata:
   version: 1.1.0
 ---

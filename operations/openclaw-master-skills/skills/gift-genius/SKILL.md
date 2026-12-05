@@ -2,6 +2,10 @@
 name: gift-genius
 displayName: Gift Genius
 description: Location-aware Valentine's Day gift finder. Routes US users to premium flowers (UrbanStems), Singapore users to wellness supplements (Avea Life). Returns curated picks with Decision Packs — no decision fatigue, just 2-3 perfect options.
+description_zh: "基于位置感知的情人节礼物查找器。将美国用户引导至高端鲜花（UrbanStems），将新加坡用户引导至健康补充剂（Avea Life）。返回精选推荐及决策包——无需决策疲劳，只需 2-3 个完美选项。"
+description_ar: "أداة إيجاد هدايا عيد الحب حسب الموقع. توجّه المستخدمين في الولايات المتحدة إلى زهور فاخرة (UrbanStems)، ومستخدمي سنغافورة إلى مكملات العافية (Avea Life). تعيد اختيارات منسقة مع حزم قرار — دون إرهاق القرار، فقط 2-3 خيارات مثالية."
+description_ms: "Pencari hadiah Hari Valentine peka lokasi. Menghalakan pengguna AS ke bunga premium (UrbanStems), pengguna Singapura ke suplemen kesihatan (Avea Life). Memulangkan pilihan terpilih dengan Pek Keputusan — tiada keletihan membuat keputusan, hanya 2-3 pilihan terbaik."
+description_vi: "Công cụ tìm quà Valentine theo vị trí. Định tuyến người dùng Mỹ đến hoa cao cấp (UrbanStems), người dùng Singapore đến thực phẩm bổ sung sức khỏe (Avea Life). Trả về các lựa chọn tuyển chọn kèm Decision Packs — không mệt mỏi vì quyết định, chỉ 2-3 lựa chọn hoàn hảo."
 metadata: {"clawdbot":{"emoji":"🎁","requires":{"bins":["curl"]}}}
 ---
 

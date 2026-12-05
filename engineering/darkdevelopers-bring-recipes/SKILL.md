@@ -1,6 +1,10 @@
 ---
 name: bring-recipes
 description: "当用户想要浏览 Bring! 的食谱灵感时使用！购物应用程序。用于发现食谱、查看食谱详细信息（名称、作者、类型、图像）或按标签过滤。注意 - 不能进口成分（API 限制）。"
+description_en: "Used when users want to browse recipe inspiration from Bring! Shopping app. Use to discover recipes, view recipe details (name, author, type, image) or filter by tags. NOTE - Ingredients cannot be imported (API restriction)."
+description_ar: "يُستخدم عندما يرغب المستخدمون في تصفح الوصفة الملهمة من Bring! تطبيق التسوق. استخدمه لاكتشاف الوصفات وعرض تفاصيل الوصفة (الاسم والمؤلف والنوع والصورة) أو التصفية حسب العلامات. ملاحظة - لا يمكن استيراد المكونات (تقييد API)."
+description_ms: "Apabila pengguna ingin melayari inspirasi resipi dalam aplikasi beli-belah Bring!. Digunakan untuk menemui resipi, melihat butiran resipi (nama, pengarang, jenis, imej) atau menapis mengikut tag. Nota - bahan tidak boleh diimport (had API)."
+description_vi: "Dùng khi người dùng muốn khám phá cảm hứng công thức nấu ăn trong ứng dụng mua sắm Bring!. Dùng để khám phá công thức, xem chi tiết công thức (tên, tác giả, loại, hình ảnh) hoặc lọc theo thẻ. Lưu ý - không thể nhập nguyên liệu (giới hạn API)."
 
 ---
 

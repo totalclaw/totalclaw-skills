@@ -1,6 +1,10 @@
 ---
 name: eachlabs-image-edit
 description: 使用 EachLabs AI 模型编辑、转换、升级和增强图像。支持图像编辑、风格转换、背景去除、放大、修复、换脸、虚拟试穿、3D生成和图像分析。当用户想要编辑或转换现有图像时使用。
+description_en: "Edit, transform, upgrade and enhance images with EachLabs AI models. Supports image editing, style conversion, background removal, enlargement, repair, face replacement, virtual try-on, 3D generation and image analysis. Used when the user wants to edit or convert an existing image."
+description_ar: "قم بتحرير الصور وتحويلها وترقيتها وتحسينها باستخدام نماذج EachLabs AI. يدعم تحرير الصور، وتحويل الأنماط، وإزالة الخلفية، والتكبير، والإصلاح، واستبدال الوجه، والتجربة الافتراضية، وتوليد ثلاثي الأبعاد وتحليل الصور. يستخدم عندما يريد المستخدم تحرير أو تحويل صورة موجودة."
+description_ms: "Edit, tukar, naik taraf dan tingkatkan imej menggunakan model EachLabs AI. Menyokong penyuntingan imej, pemindahan gaya, pembuangan latar belakang, pembesaran, pembaikan, pertukaran muka, cubaan maya, penjanaan 3D dan analisis imej. Gunakan apabila pengguna ingin mengedit atau menukar imej sedia ada."
+description_vi: "Chỉnh sửa, chuyển đổi, nâng cấp và cải thiện hình ảnh bằng mô hình EachLabs AI. Hỗ trợ chỉnh sửa hình ảnh, chuyển đổi phong cách, xóa nền, phóng to, sửa chữa, hoán đổi khuôn mặt, thử đồ ảo, tạo 3D và phân tích hình ảnh. Dùng khi người dùng muốn chỉnh sửa hoặc chuyển đổi hình ảnh hiện có."
 metadata:
   author: eachlabs
   version: "1.0"

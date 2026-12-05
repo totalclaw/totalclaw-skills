@@ -8,6 +8,14 @@ description: |
   社交媒体资料、公司关系、家庭关系和联系方式。
   也可用于“查找有关[人]的所有信息”、“背景检查”、“挖掘有关信息”，
   “你能找到什么”，或任何人员搜索请求。
+description_en: >-
+  Private investigator / people lookup skill. Conduct in-depth background research on any person across public records, court filings, property records, social media, corporate filings and web OSINT. Use when asked to find, investigate, research or look up information about a person — including court records, traffic violations, property ownership, employment history, social media profiles, corporate relationships, family relationships and contact details. Also for "find everything about [person]", "background check", "dig up info", "what can you find out", or any people-search request.
+description_ar: >-
+  مهارة محقق خاص/البحث عن الأشخاص. إجراء بحث معمّق في خلفية أي شخص: السجلات العامة، وملفات المحاكم، وسجلات العقارات، ووسائل التواصل الاجتماعي، والسجلات التجارية، والاستخبارات مفتوحة المصدر على الويب. تُستخدم عند طلب العثور على شخص أو التحقيق فيه أو البحث عنه — بما في ذلك سجلات المحاكم والمخالفات المرورية وملكية العقارات والتاريخ المهني وملفات وسائل التواصل الاجتماعي والعلاقات التجارية والعلاقات الأسرية ومعلومات الاتصال. تُستخدم أيضاً لطلبات مثل "ابحث عن كل المعلومات حول [شخص]" و"فحص الخلفية" و"تنقيب عن معلومات حول" و"ماذا يمكنك أن تجد" أو أي طلب بحث عن شخص.
+description_ms: >-
+  Penyiasat persendirian/ pencarian orang Kemahiran. Menjalankan kajian latar belakang mendalam terhadap mana-mana pengguna: rekod awam, dokumen mahkamah, rekod harta, media sosial, arkib syarikat, serta risikan sumber terbuka internet. Digunakan apabila diminta mencari, menyiasat, mengkaji atau mencari maklumat tentang sesuatu orang—termasuk rekod mahkamah, kesalahan trafik, pemilikan harta, sejarah pekerjaan, profil media sosial, hubungan syarikat, hubungan keluarga dan maklumat hubungan. Juga boleh digunakan untuk "cari semua maklumat tentang [orang]", "semakan latar belakang", "gali maklumat tentang", "apa yang boleh anda jumpa", atau sebarang permintaan carian orang.
+description_vi: >-
+  Điều tra viên tư nhân/tìm kiếm người Kỹ năng. Thực hiện nghiên cứu nền tảng sâu về bất kỳ người dùng nào: hồ sơ công khai, tài liệu tòa án, hồ sơ tài sản, mạng xã hội, hồ sơ công ty, và tình báo nguồn mở trên mạng. Dùng khi được yêu cầu tìm, điều tra, nghiên cứu hoặc tra cứu thông tin về một người nào đó—bao gồm hồ sơ tòa án, vi phạm giao thông, quyền sở hữu tài sản, kinh nghiệm nghề nghiệp, hồ sơ mạng xã hội, quan hệ công ty, quan hệ gia đình và thông tin liên hệ. Cũng dùng cho "tìm mọi thông tin về [người]", "kiểm tra lý lịch", "đào sâu thông tin về", "bạn tìm được gì", hoặc bất kỳ yêu cầu tìm kiếm người nào.
 
 ---
 

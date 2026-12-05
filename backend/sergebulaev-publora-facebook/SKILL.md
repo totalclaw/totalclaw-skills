@@ -3,6 +3,10 @@ name: publora-facebook
 description: |
   使用 Publora API 将内容发布或安排到 Facebook 页面。用这个
   当用户想要通过 Publora 发布或安排 Facebook 帖子时的技能。
+description_en: "Publish or schedule content to Facebook Pages with the Publora API. Use this skill when the user wants to publish or schedule Facebook posts via Publora."
+description_ar: "استخدم Publora API لنشر المحتوى أو جدولته على صفحة Facebook. استخدم هذه المهارة عندما يريد المستخدم نشر منشور Facebook أو جدولته عبر Publora."
+description_ms: "Gunakan Publora API untuk menerbitkan atau menjadualkan kandungan ke halaman Facebook. Gunakan Kemahiran ini apabila pengguna ingin menerbitkan atau menjadualkan siaran Facebook melalui Publora."
+description_vi: "Sử dụng Publora API để đăng hoặc lên lịch nội dung lên Trang Facebook. Dùng Kỹ năng này khi người dùng muốn đăng hoặc lên lịch bài viết Facebook qua Publora."
 
 ---
 

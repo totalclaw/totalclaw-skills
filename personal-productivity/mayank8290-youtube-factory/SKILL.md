@@ -1,6 +1,10 @@
 ---
 name: youtube-factory
 description: "根据单个提示生成完整的 YouTube 视频 - 脚本、画外音、素材、字幕、缩略图。独立，无外部模块。 100% 免费工具。"
+description_en: "Generate complete YouTube videos - script, voiceover, footage, subtitles, thumbnails - from a single prompt. Standalone, no external modules. 100% free tool."
+description_ar: "أنشئ مقاطع فيديو كاملة على YouTube - نصًا وتعليقًا صوتيًا ولقطات وترجمات مصاحبة وصورًا مصغرة - من خلال مطالبة واحدة. مستقل، لا توجد وحدات خارجية. أداة مجانية 100%."
+description_ms: "Jana video YouTube lengkap daripada satu gesaan - skrip, suara latar, aset, sari kata, lakaran kecil. Berdiri sendiri, tanpa modul luaran. 100% alat percuma."
+description_vi: "Tạo video YouTube hoàn chỉnh từ một lời nhắc duy nhất - kịch bản, giọng đọc, tư liệu, phụ đề, hình thu nhỏ. Độc lập, không có mô-đun bên ngoài. Công cụ 100% miễn phí."
 version: 1.3.0
 author: Mayank8290
 homepage: https://github.com/Mayank8290/openclaw-video-skills

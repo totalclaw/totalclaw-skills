@@ -1,6 +1,10 @@
 ---
 name: myvibe-publish
 description: 将静态 HTML、ZIP 存档或目录发布到 MyVibe。当用户想要将 Web 内容发布到 MyVibe 时，请使用此技能。
+description_en: "Publish static HTML, ZIP archives or directories to MyVibe. Use this Skill when the user wants to publish web content to MyVibe."
+description_ar: "انشر أرشيفات HTML أو ZIP أو أدلة ثابتة إلى MyVibe. استخدم هذا مهارة عندما يريد المستخدم نشر محتوى الويب على MyVibe."
+description_ms: "Terbitkan HTML statik, arkib ZIP atau direktori ke MyVibe. Gunakan Kemahiran ini apabila pengguna ingin menerbitkan kandungan web ke MyVibe."
+description_vi: "Xuất bản HTML tĩnh, kho lưu trữ ZIP hoặc thư mục lên MyVibe. Sử dụng Kỹ năng này khi người dùng muốn xuất bản nội dung web lên MyVibe."
 
 ---
 

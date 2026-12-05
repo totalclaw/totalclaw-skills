@@ -3,6 +3,10 @@ name: p-api
 summary: Complete WhatsApp automation API with microservices architecture. Send messages, interactive buttons, lists, carousels, polls, manage instances, groups, catalogs and webhooks. Features Admin Panel (free), Phone Calls, RCS Messaging, SMS, Virtual Numbers (Pro).
 description: |
   与 P-API 集成以实现 WhatsApp 自动化。用于发送消息（文本、图像、视频、音频、文档）、交互式消息（按钮、列表、轮播、民意调查）、管理 WhatsApp 实例、群组、产品目录和 Webhook。触发器：whatsapp、papi、p-api、发送whatsapp消息、创建实例、二维码、whatsapp按钮、whatsapp列表、轮播、民意调查。
+description_en: "Integrate with P-API for WhatsApp automation. Use to send messages (text, image, video, audio, document), interactive messages (buttons, lists, carousels, polls), manage WhatsApp instances, groups, product catalogs, and webhooks. Triggers: whatsapp, papi, p-api, send whatsapp message, create instance, QR code, whatsapp buttons, whatsapp lists, carousel, polls."
+description_ar: "التكامل مع P-API لأتمتة WhatsApp. يُستخدم لإرسال الرسائل (نص، صورة، فيديو، صوت، مستند)، والرسائل التفاعلية (أزرار، قوائم، دوّارات، استطلاعات)، وإدارة مثيلات WhatsApp، والمجموعات، وكتالوجات المنتجات، وWebhooks. المحفّزات: whatsapp، papi، p-api، إرسال رسالة whatsapp، إنشاء مثيل، رمز QR، أزرار whatsapp، قوائم whatsapp، دوّارة، استطلاع."
+description_ms: "Integrasi dengan P-API untuk automasi WhatsApp. Untuk menghantar mesej (teks, imej, video, audio, dokumen), mesej interaktif (butang, senarai, karusel, tinjauan pendapat), mengurus instans WhatsApp, kumpulan, katalog produk dan Webhook. Pencetus: whatsapp, papi, p-api, hantar mesej whatsapp, cipta instans, kod QR, butang whatsapp, senarai whatsapp, karusel, tinjauan pendapat."
+description_vi: "Tích hợp với P-API để tự động hóa WhatsApp. Dùng để gửi tin nhắn (văn bản, hình ảnh, video, âm thanh, tài liệu), tin nhắn tương tác (nút, danh sách, băng chuyền, bình chọn), quản lý phiên bản WhatsApp, nhóm, danh mục sản phẩm và Webhook. Từ khóa kích hoạt: whatsapp, papi, p-api, gửi tin nhắn whatsapp, tạo phiên bản, mã QR, nút whatsapp, danh sách whatsapp, băng chuyền, bình chọn."
 
 ---
 

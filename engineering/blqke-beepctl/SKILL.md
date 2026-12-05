@@ -1,6 +1,10 @@
 ---
 name: beepctl
 description: 通过 Beeper Desktop API 发送消息、搜索聊天或管理跨消息传递平台（Telegram、WhatsApp、Slack、iMessage 等）的对话时使用。
+description_en: "Use Beeper Desktop API when sending messages, searching chats, or managing Chat across messaging platforms (Telegram, WhatsApp, Slack, iMessage, etc.)."
+description_ar: "استخدم Beeper Desktop API عند إرسال الرسائل أو البحث في الدردشات أو إدارة المحادثة عبر منصات المراسلة (Telegram، WhatsApp، Slack، iMessage، وما إلى ذلك)."
+description_ms: "Gunakan apabila menghantar mesej, mencari sembang atau mengurus Sembang merentas platform pemesejan (Telegram, WhatsApp, Slack, iMessage, dll.) melalui Beeper Desktop API."
+description_vi: "Sử dụng khi gửi tin nhắn, tìm kiếm cuộc trò chuyện hoặc quản lý Trò chuyện trên các nền tảng nhắn tin (Telegram, WhatsApp, Slack, iMessage, v.v.) qua Beeper Desktop API."
 homepage: https://github.com/blqke/beepctl
 metadata: {"clawdbot":{"emoji":"🐝","requires":{"bins":["beepctl"]},"install":[{"id":"npm","kind":"npm","package":"beepctl","global":true,"bins":["beepctl"],"label":"Install beepctl (npm)"}]}}
 ---

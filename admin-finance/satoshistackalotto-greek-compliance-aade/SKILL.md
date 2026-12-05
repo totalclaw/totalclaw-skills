@@ -1,6 +1,10 @@
 ---
 name: greek-compliance-aade
 description: 希腊税务合规性与 AADE/TAXIS 集成 — 增值税、工资、EFKA、市政税、印花税。所有提交的人工确认。
+description_en: "Greek Tax Compliance Integrated with AADE/TAXIS – VAT, Payroll, EFKA, Municipal Tax, Stamp Duty. Manual confirmation of all submissions."
+description_ar: "الامتثال الضريبي اليوناني متكامل مع AADE/TAXIS – ضريبة القيمة المضافة، الرواتب، EFKA، الضرائب البلدية، رسوم الطوابع. التأكيد اليدوي لجميع التقديمات."
+description_ms: "Pematuhan cukai Yunani dan integrasi AADE/TAXIS — VAT, gaji, EFKA, cukai perbandaran, duti setem. Pengesahan manual untuk semua penyerahan."
+description_vi: "Tuân thủ thuế Hy Lạp và tích hợp AADE/TAXIS — VAT, tiền lương, EFKA, thuế thành phố, thuế tem. Xác nhận thủ công mọi lần nộp."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

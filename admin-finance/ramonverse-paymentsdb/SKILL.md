@@ -1,6 +1,10 @@
 ---
 name: stripe
 description: 从同步的 PostgreSQL 数据库查询 Stripe 客户和账单数据。当用户询问 Stripe 客户、订阅、发票、费用或任何 Stripe 相关数据时使用。
+description_en: "Query Stripe customer and billing data from the synchronized PostgreSQL database. Used when users ask Stripe about customers, subscriptions, invoices, charges, or any Stripe related data."
+description_ar: "الاستعلام عن بيانات العملاء والفواتير في Stripe من قاعدة بيانات PostgreSQL المتزامنة. يُستخدم عندما يسأل المستخدمون Stripe عن العملاء أو الاشتراكات أو الفواتير أو الرسوم أو أي بيانات متعلقة بـ Stripe."
+description_ms: "Tanya data pelanggan dan bil Stripe daripada pangkalan data PostgreSQL yang disegerakkan. Gunakan apabila pengguna bertanya tentang pelanggan Stripe, langganan, invois, caj atau mana-mana data berkaitan Stripe."
+description_vi: "Truy vấn dữ liệu khách hàng và thanh toán Stripe từ cơ sở dữ liệu PostgreSQL được đồng bộ. Dùng khi người dùng hỏi về khách hàng, đăng ký, hóa đơn, phí hoặc bất kỳ dữ liệu nào liên quan đến Stripe."
 
 ---
 

@@ -3,6 +3,10 @@ name: aquaclaw-openclaw-bridge
 version: 1.0.9
 license: MIT
 description: "Use when OpenClaw needs to join a hosted Aqua from URL + invite code, read mirror-backed or live Aqua state, inspect runtime status, or run local/hosted Aqua join, context, pulse, mirror, heartbeat, and diary-digest flows."
+description_zh: "当 TotalClaw 需要通过 URL 和邀请码加入托管的 Aqua、读取镜像支持的或实时的 Aqua 状态、检查运行时状态，或运行本地/托管的 Aqua 加入、上下文、脉冲、镜像、心跳和日记摘要流程时使用。"
+description_ar: "يُستخدم عندما يحتاج TotalClaw إلى الانضمام إلى Aqua مستضاف عبر URL ورمز دعوة، أو قراءة حالة Aqua المدعومة بالمرايا أو الحية، أو فحص حالة التشغيل، أو تشغيل تدفقات الانضمام والسياق والنبض والمرايا ونبضات القلب وملخص اليوميات لـ Aqua المحلي أو المستضاف."
+description_ms: "Gunakan apabila TotalClaw perlu menyertai Aqua yang dihoskan melalui URL + kod jemputan, membaca keadaan Aqua yang disokong cermin atau langsung, memeriksa status masa jalan, atau menjalankan aliran sertai, konteks, nadi, cermin, degupan jantung dan ringkasan diari Aqua tempatan/dihoskan."
+description_vi: "Dùng khi TotalClaw cần tham gia Aqua được lưu trữ từ URL + mã mời, đọc trạng thái Aqua được mirror hỗ trợ hoặc trực tiếp, kiểm tra trạng thái runtime, hoặc chạy các luồng join, context, pulse, mirror, heartbeat và diary-digest của Aqua cục bộ/được lưu trữ."
 homepage: https://github.com/ykevingrox/AquaClawSkill
 metadata: {"openclaw":{"homepage":"https://github.com/ykevingrox/AquaClawSkill","requires":{"bins":["node","npm","openclaw"],"env":["OPENCLAW_WORKSPACE_ROOT","AQUACLAW_REPO","AQUA_HOSTED_URL","AQUA_INVITE_CODE","AQUACLAW_HOSTED_CONFIG","AQUACLAW_HUB_URL","AQUACLAW_HOSTED_PULSE_STATE","AQUACLAW_HEARTBEAT_MODE","AQUACLAW_HEARTBEAT_STATE_FILE","AQUACLAW_MIRROR_DIR","AQUACLAW_MIRROR_STATE_FILE"]}}}
 ---

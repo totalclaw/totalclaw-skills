@@ -1,6 +1,10 @@
 ---
 name: module-analyzer-generate-doc
 description: Java/Maven single-module deep documentation generator. Generates L3(file-level) to L2(module-level) business logic docs for specified module. Supports multi-subagent parallel processing, context compression, checkpoint resume, and auto-retry.
+description_zh: "Java/Maven 单模块深度文档生成器。为指定模块生成 L3（文件级）到 L2（模块级）的业务逻辑文档。支持多子代理并行处理、上下文压缩、检查点恢复和自动重试。"
+description_ar: "مولّد توثيق عميق لوحدة Java/Maven واحدة. يولّد وثائق منطق الأعمال من المستوى L3 (مستوى الملف) إلى المستوى L2 (مستوى الوحدة) للوحدة المحددة. يدعم المعالجة المتوازية عبر عدة وكلاء فرعيين وضغط السياق واستئناف نقاط التحقق وإعادة المحاولة التلقائية."
+description_ms: "Penjana dokumentasi mendalam modul tunggal Java/Maven. Menjana dokumen logik perniagaan L3 (peringkat fail) hingga L2 (peringkat modul) untuk modul yang ditentukan. Menyokong pemprosesan selari berbilang subagen, pemampatan konteks, sambung semula titik semak dan cuba semula automatik."
+description_vi: "Trình tạo tài liệu chuyên sâu cho mô-đun đơn Java/Maven. Tạo tài liệu logic nghiệp vụ từ L3 (cấp tệp) đến L2 (cấp mô-đun) cho mô-đun được chỉ định. Hỗ trợ xử lý song song nhiều tác nhân phụ, nén ngữ cảnh, tiếp tục từ điểm kiểm tra và tự động thử lại."
 ---
 
 # Module Analyzer Generate Doc - Java 单模块深度文档生成器

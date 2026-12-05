@@ -1,6 +1,10 @@
 ---
 name: xiaohongshu-extract
 description: 通过解析 window.__INITIAL_STATE__ 并返回注释详细信息，从小红书 (XHS) 共享或发现 URL 中提取元数据。当要求从公共 XHS 链接获取 XHS 页面内容、注释元数据、视频信息或参与统计信息时使用。
+description_en: "Extract metadata from Xiaohongshu (XHS) shares or discover URL by parsing window.__INITIAL_STATE__ and returning annotation details. Used when requesting XHS page content, annotation metadata, video information, or participation statistics from a public XHS link."
+description_ar: "استخرج البيانات التعريفية من مشاركات Xiaohongshu (XHS) أو اكتشف URL عن طريق تحليل window.__INITIAL_STATE__ وإرجاع تفاصيل التعليقات التوضيحية. يُستخدم عند طلب محتوى صفحة XHS أو بيانات تعريف التعليقات التوضيحية أو معلومات الفيديو أو إحصائيات المشاركة من رابط XHS عام."
+description_ms: "Ekstrak metadata daripada siaran kongsi atau penemuan Xiaohongshu (XHS) dengan menghuraikan window.__INITIAL_STATE__ dan mengembalikan butiran nota. Gunakan apabila diminta mendapatkan kandungan halaman XHS, metadata nota, maklumat video atau statistik penglibatan daripada pautan XHS awam."
+description_vi: "Trích xuất siêu dữ liệu từ các URL được chia sẻ hoặc khám phá trên Xiaohongshu (XHS) bằng cách phân tích window.__INITIAL_STATE__ và trả về chi tiết ghi chú. Dùng khi được yêu cầu lấy nội dung trang XHS, siêu dữ liệu ghi chú, thông tin video hoặc số liệu tương tác từ liên kết XHS công khai."
 
 ---
 

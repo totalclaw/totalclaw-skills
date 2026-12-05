@@ -1,6 +1,10 @@
 ---
 name: wallet-api
 description: 与 BudgetBakers Wallet API 交互以获取个人财务数据。当用户需要通过 REST API 从其电子钱包应用程序查询帐户、类别、交易（记录）、预算或模板时使用。需要 WALLET_API_TOKEN 环境变量。
+description_en: "Interact with BudgetBakers Wallet API to obtain personal financial data. Used when users need to query accounts, categories, transactions (records), budgets, or templates from their Wallet application via REST API. Requires WALLET_API_TOKEN environment variable."
+description_ar: "تفاعل مع BudgetBakers Wallet API للحصول على البيانات المالية الشخصية. يُستخدم عندما يحتاج المستخدمون إلى الاستعلام عن الحسابات أو الفئات أو المعاملات (السجلات) أو الميزانيات أو القوالب من تطبيق المحفظة الخاص بهم عبر REST API. يتطلب WALLET_API_TOKEN متغير البيئة."
+description_ms: "Berinteraksi dengan BudgetBakers Wallet API untuk mendapatkan data kewangan peribadi. Digunakan apabila pengguna perlu membuat pertanyaan tentang akaun, kategori, transaksi (rekod), belanjawan atau templat daripada aplikasi e-dompet mereka melalui REST API. Memerlukan pemboleh ubah persekitaran WALLET_API_TOKEN."
+description_vi: "Tương tác với BudgetBakers Wallet API để lấy dữ liệu tài chính cá nhân. Dùng khi người dùng cần truy vấn tài khoản, danh mục, giao dịch (bản ghi), ngân sách hoặc mẫu từ ứng dụng ví điện tử của họ qua REST API. Cần biến môi trường WALLET_API_TOKEN."
 
 ---
 

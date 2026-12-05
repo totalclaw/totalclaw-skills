@@ -1,6 +1,10 @@
 ---
 name: prediction-market-bot
 description: 运行完整的 Dawn CLI 策略生命周期，从身份验证和资助到策略创建、启动、监控和终止。当用户要求使用黎明-cli 命令创建、启动、监控、调试或操作策略/代理时使用。
+description_en: "Run the complete Dawn CLI policy lifecycle, from authentication and funding to policy creation, launch, monitoring and termination. Used when users ask to create, start, monitor, debug or operate policies/agents using dawn-cli commands."
+description_ar: "قم بتشغيل دورة حياة سياسة Dawn CLI الكاملة، بدءًا من المصادقة والتمويل وحتى إنشاء السياسة وإطلاقها ومراقبتها وإنهائها. يُستخدم عندما يطلب المستخدمون إنشاء السياسات/الوكلاء أو بدء تشغيلها أو مراقبتها أو تصحيح أخطاءها أو تشغيلها باستخدام أوامر Dawn-cli."
+description_ms: "Jalankan kitaran hayat strategi Dawn CLI penuh, daripada pengesahan identiti dan pembiayaan hingga penciptaan strategi, pelancaran, pemantauan dan penamatan. Gunakan apabila pengguna meminta untuk mencipta, melancarkan, memantau, menyahpepijat atau mengendalikan strategi/ejen menggunakan arahan dawn-cli."
+description_vi: "Chạy toàn bộ vòng đời chiến lược Dawn CLI, từ xác thực và cấp vốn đến tạo, khởi động, giám sát và chấm dứt chiến lược. Dùng khi người dùng yêu cầu tạo, khởi động, giám sát, gỡ lỗi hoặc vận hành chiến lược/agent bằng lệnh dawn-cli."
 tags: [trading, strategy, operations, prediction-market]
 metadata:
   openclaw:

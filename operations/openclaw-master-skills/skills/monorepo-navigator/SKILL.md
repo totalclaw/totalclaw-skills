@@ -1,6 +1,10 @@
 ---
 name: "monorepo-navigator"
 description: "Monorepo Navigator"
+description_zh: "Monorepo 导航器"
+description_ar: "مستكشف المستودعات المتعددة"
+description_ms: "Penavigasi Monorepo"
+description_vi: "Trình điều hướng Monorepo"
 ---
 
 # Monorepo Navigator

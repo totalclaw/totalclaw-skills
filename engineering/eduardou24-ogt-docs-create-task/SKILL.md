@@ -1,6 +1,10 @@
 ---
 name: ogt-docs-create-task
 description: 在 docs/todo/ 工作流程中创建和管理任务文档。在创建新任务、更新任务状态或在工作流程阶段之间移动任务时使用。提供完整的任务生命周期管理和验证。
+description_en: "Create and manage task documents in the docs/todo/ Workflow process. Used when creating a new task, updating task status, or moving tasks between Workflow process stages. Provides complete task lifecycle management and verification."
+description_ar: "قم بإنشاء وإدارة مستندات المهام في عملية docs/todo/ سير العمل. يُستخدم عند إنشاء مهمة جديدة أو تحديث حالة المهمة أو نقل المهام بين مراحل عملية سير العمل. يوفر إدارة كاملة لدورة حياة المهام والتحقق منها."
+description_ms: "Cipta dan urus dokumen tugas dalam Aliran Kerja docs/todo/. Gunakan semasa mencipta tugas baharu, mengemas kini status tugas atau memindahkan tugas antara fasa Aliran Kerja. Menyediakan pengurusan kitaran hayat tugas dan pengesahan lengkap."
+description_vi: "Tạo và quản lý tài liệu tác vụ trong Quy trình trình docs/todo/. Dùng khi tạo tác vụ mới, cập nhật trạng thái tác vụ hoặc di chuyển tác vụ giữa các giai đoạn Quy trình trình. Cung cấp quản lý và xác minh vòng đời tác vụ đầy đủ."
 
 ---
 

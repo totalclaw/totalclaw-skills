@@ -1,6 +1,10 @@
 ---
 name: ncloud-maps
 description: 查询 Naver Cloud Maps API 以进行路线导航。智能路由：默认为 Directions5，对于 5 个以上航点自动切换到 Directions15。
+description_en: "Query Naver Cloud Maps API for route navigation. Smart Routing: Defaults to Directions5, automatically switches to Directions15 for more than 5 waypoints."
+description_ar: "الاستعلام عن خرائط Naver Cloud API للتنقل على الطريق. التوجيه الذكي: الافتراضي هو الاتجاهات 5، ويتحول تلقائيًا إلى الاتجاهات 15 لأكثر من 5 نقاط طريق."
+description_ms: "Kueri Naver Cloud Maps API untuk navigasi laluan. Penghalaan pintar: lalai kepada Directions5, bertukar secara automatik kepada Directions15 untuk lebih 5 titik perjalanan."
+description_vi: "Truy vấn API Naver Cloud Maps để điều hướng tuyến đường. Định tuyến thông minh: mặc định Directions5, tự động chuyển sang Directions15 khi có hơn 5 điểm dừng."
 
 ---
 

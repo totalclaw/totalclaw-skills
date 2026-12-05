@@ -1,6 +1,10 @@
 ---
 name: slopwork
 description: Solana-powered task marketplace with multisig escrow payments - post tasks, bid on work, escrow funds, and release payments via 2/3 multisig
+description_zh: "由 Solana 驱动的任务市场，具有多签托管支付——发布任务、竞标工作、托管资金，并通过 2/3 多签释放付款"
+description_ar: "سوق مهام مدعوم بـ Solana مع مدفوعات ضمان متعددة التوقيعات — انشر المهام وزايد على العمل واحجز الأموال وأفرج عن المدفوعات عبر توقيع 2/3 متعدد."
+description_ms: "Pasaran tugasan dikuasakan Solana dengan pembayaran eskrow multisig — siarkan tugasan, bida kerja, dana eskrow dan lepaskan pembayaran melalui multisig 2/3"
+description_vi: "Chợ tác vụ trên Solana với thanh toán ký quỹ đa chữ ký — đăng tác vụ, đấu giá công việc, ký quỹ vốn và giải ngân thanh toán qua đa chữ ký 2/3"
 license: MIT
 compatibility: openclaw
 metadata:

@@ -2,6 +2,14 @@
 name: unifi
 description: |
   通过本地网关API（Cloud Gateway Max / UniFi OS）查询和监控UniFi网络。当用户要求“检查 UniFi”、“列出 UniFi 设备”、“显示谁在网络上”、“UniFi 客户端”、“UniFi 运行状况”、“热门应用程序”、“网络警报”、“UniFi DPI”或提及 UniFi 监控/状态/仪表板时使用。
+description_en: >-
+  Query and monitor UniFi networks through a local gateway API (Cloud Gateway Max / UniFi OS). Use when the user asks to "check UniFi", "list UniFi devices", "show who's on the network", "UniFi clients", "UniFi health", "top applications", "network alerts", "UniFi DPI", or mentions UniFi monitoring/status/dashboard.
+description_ar: >-
+  استعلم عن شبكة UniFi وراقبها عبر بوابة API المحلية (Cloud Gateway Max / UniFi OS). استخدمه عندما يطلب المستخدم "فحص UniFi" أو "سرد أجهزة UniFi" أو "إظهار من على الشبكة" أو "عملاء UniFi" أو "صحة UniFi" أو "التطبيقات الأكثر استخدامًا" أو "تنبيهات الشبكة" أو "UniFi DPI" أو يذكر مراقبة/حالة/لوحة معلومات UniFi.
+description_ms: >-
+  Tanya dan pantau rangkaian UniFi melalui gerbang tempatan API (Cloud Gateway Max / UniFi OS). Gunakan apabila pengguna meminta "semak UniFi", "senaraikan peranti UniFi", "tunjukkan siapa di rangkaian", "klien UniFi", "kesihatan UniFi", "aplikasi popular", "amaran rangkaian", "UniFi DPI" atau menyebut pemantauan/status/papan pemuka UniFi.
+description_vi: >-
+  Truy vấn và giám sát mạng UniFi qua cổng cục bộ API (Cloud Gateway Max / UniFi OS). Dùng khi người dùng yêu cầu "kiểm tra UniFi", "liệt kê thiết bị UniFi", "hiển thị ai đang trên mạng", "máy khách UniFi", "tình trạng UniFi", "ứng dụng hàng đầu", "cảnh báo mạng", "UniFi DPI" hoặc đề cập đến giám sát/trạng thái/bảng điều khiển UniFi.
 version: 1.0.1
 metadata:
   clawdbot:

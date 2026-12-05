@@ -1,6 +1,10 @@
 ---
 name: clawdhub-contributor
 description: 通过寻找未知技能、报告错误和分享技能配方，为 ClawdHub 生态系统做出贡献。三种模式（被动/主动/完全）让您可以控制自己的贡献量。
+description_en: "Contribute to the ClawdHub ecosystem by finding unknown Skill, reporting bugs, and sharing Skill recipes. Three modes (Passive/Active/Full) let you control how much you contribute."
+description_ar: "ساهم في نظام ClawdHub البيئي من خلال العثور على مهارة غير المعروف، والإبلاغ عن الأخطاء، ومشاركة وصفات مهارة. ثلاثة أوضاع (سلبي/نشط/كامل) تتيح لك التحكم في مقدار مساهمتك."
+description_ms: "Sumbang kepada ekosistem ClawdHub dengan mencari Kemahiran yang tidak diketahui, melaporkan pepijat dan berkongsi resipi Kemahiran. Tiga mod (pasif/aktif/penuh) membolehkan anda mengawal jumlah sumbangan anda."
+description_vi: "Đóng góp cho hệ sinh thái ClawdHub bằng cách tìm Kỹ năng chưa biết, báo cáo lỗi và chia sẻ Kỹ năng công thức. Ba chế độ (thụ động/chủ động/đầy đủ) cho phép bạn kiểm soát mức đóng góp của mình."
 metadata: {"openclaw":{"requires":{"bins":["bash","jq"]}}}
 ---
 

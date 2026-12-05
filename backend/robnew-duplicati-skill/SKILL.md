@@ -1,6 +1,10 @@
 ---
 name: duplicati
 description: 使用安全的承载令牌管理服务器上的 Duplicati 备份。
+description_en: "Duplicati backups on the server are managed using secure bearer tokens."
+description_ar: "تتم إدارة النسخ الاحتياطية المكررة على الخادم باستخدام الرموز المميزة لحاملها."
+description_ms: "Urus sandaran Duplicati pada pelayan menggunakan token pembawa yang selamat."
+description_vi: "Quản lý sao lưu Duplicati trên máy chủ bằng mã thông báo bearer an toàn."
 metadata:
   openclaw:
     requires:

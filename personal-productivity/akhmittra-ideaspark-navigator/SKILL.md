@@ -1,6 +1,10 @@
 ---
 name: ideaspark-navigator
 description: 通过推荐最佳的头脑风暴技术、指导道德问题解决、平衡抽象思维和实践思维以及帮助团队从构思到验证，促进结构化构思和创新会议。根据团队规模、问题类型和约束动态选择正确的方法。
+description_en: "Facilitate structured ideation and innovation sessions by recommending best brainstorming techniques, coaching ethical problem solving, balancing abstract and practical thinking, and helping teams move from ideation to validation. Dynamically choose the right approach based on team size, problem type, and constraints."
+description_ar: "تسهيل جلسات التفكير والابتكار المنظمة من خلال التوصية بأفضل تقنيات العصف الذهني، والتدريب على حل المشكلات الأخلاقية، والموازنة بين التفكير المجرد والعملي، ومساعدة الفرق على الانتقال من التفكير إلى التحقق من الصحة. اختر النهج الصحيح ديناميكيًا بناءً على حجم الفريق ونوع المشكلة والقيود."
+description_ms: "Memudahkan sesi idea dan inovasi berstruktur dengan mengesyorkan teknik sumbang saran terbaik, membimbing penyelesaian masalah beretika, mengimbangi pemikiran abstrak dan praktikal serta membantu pasukan daripada idea hingga pengesahan. Pilih kaedah yang betul secara dinamik berdasarkan saiz pasukan, jenis masalah dan kekangan."
+description_vi: "Thúc đẩy các cuộc họp động não và đổi mới có cấu trúc bằng cách đề xuất kỹ thuật động não tốt nhất, hướng dẫn giải quyết vấn đề có đạo đức, cân bằng tư duy trừu tượng và thực tiễn, đồng thời giúp nhóm đi từ ý tưởng đến xác thực. Chọn phương pháp phù hợp một cách linh hoạt dựa trên quy mô nhóm, loại vấn đề và ràng buộc."
 metadata:
   openclaw:
     emoji: "💡"

@@ -3,6 +3,10 @@ name: bring-rezepte
 version: 1.3.0
 description: |
   运行 OpenClaw/ClawHub Bring 时使用！在网络上搜索菜谱、解析菜谱 URL 中的配料以及将配料添加到 Bring 购物清单中的技能。涵盖通过 web_search 进行菜谱搜索、URL 解析、菜谱批量添加、列表管理和灵感过滤器。
+description_en: "Use when running OpenClaw/ClawHub Bring! Skills for searching recipes on the web, parsing ingredients in recipe URL, and adding ingredients to Bring shopping lists. Covers recipe search via web_search, URL parsing, batch recipe adding, list management, and inspiration filters."
+description_ar: "يُستخدم عند تشغيل OpenClaw/ClawHub Bring! مهارة البحث على الويب عن الوصفات، وتحليل المكونات في الوصفات URL، وإضافة المكونات إلى قائمة تسوق Bring. تشمل البحث عن الوصفات عبر web_search، وتحليل URL، والإضافة المجمعة للوصفات، وإدارة القوائم، ومرشحات الإلهام."
+description_ms: "Gunakan semasa menjalankan OpenClaw/ClawHub Bring! Cari resipi di internet, huraikan bahan dalam resipi URL dan tambah bahan ke senarai beli-belah Bring Kemahiran. Merangkumi carian resipi melalui web_search, penghuraian URL, penambahan resipi pukal, pengurusan senarai dan penapis inspirasi."
+description_vi: "Dùng khi chạy OpenClaw/ClawHub Bring! Tìm công thức nấu ăn trên web, phân tích nguyên liệu trong công thức URL và thêm nguyên liệu vào danh sách mua sắm Bring Kỹ năng. Bao gồm tìm kiếm công thức qua web_search, phân tích URL, thêm hàng loạt công thức, quản lý danh sách và bộ lọc cảm hứng."
 metadata:
   openclaw:
     emoji: "🛒"

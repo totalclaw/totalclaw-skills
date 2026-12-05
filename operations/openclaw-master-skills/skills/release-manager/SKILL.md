@@ -1,6 +1,10 @@
 ---
 name: "release-manager"
 description: "Release Manager"
+description_zh: "发布经理"
+description_ar: "مدير الإصدارات"
+description_ms: "Pengurus Pelepasan"
+description_vi: "Quản lý phát hành"
 ---
 
 # Release Manager

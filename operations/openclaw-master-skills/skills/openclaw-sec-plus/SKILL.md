@@ -1,6 +1,10 @@
 ---
 name: openclaw-sec
 description: AI Agent Security Suite - Real-time protection against prompt injection, command injection, SSRF, path traversal, secrets exposure, and content policy violations
+description_zh: "AI 代理安全套件 - 针对提示注入、命令注入、SSRF、路径遍历、密钥泄露和内容策略违规的实时防护"
+description_ar: "مجموعة أمان وكلاء الذكاء الاصطناعي - حماية فورية ضد حقن الأوامر، وحقن الأوامر البرمجية، وهجمات SSRF، واختراق المسارات، وكشف الأسرار، وانتهاكات سياسة المحتوى"
+description_ms: "Suite Keselamatan Ejen AI - Perlindungan masa nyata terhadap suntikan prompt, suntikan arahan, SSRF, traversal laluan, pendedahan rahsia, dan pelanggaran dasar kandungan"
+description_vi: "Bộ bảo mật AI Agent - Bảo vệ thời gian thực chống prompt injection, command injection, SSRF, path traversal, lộ bí mật và vi phạm chính sách nội dung"
 version: 1.0.2
 author: OpenClaw Security Team
 metadata:

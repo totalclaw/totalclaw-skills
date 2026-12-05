@@ -5,6 +5,10 @@ description: |
   供应商、账户、项目、费用、日记账分录、存款、转账、
   直接通过 Intuit API 进行估算、采购订单和运行财务报告。
   29 个命令组中的 164 个命令。所有命令默认返回 JSON 以供代理使用。
+description_en: "QuickBooks Online CLI tools. Manage customers, invoices, payments, bills, vendors, accounts, projects, expenses, journal entries, deposits, transfers, estimates, purchase orders, and run financial reports directly via the Intuit API. 164 commands across 29 command groups. All commands return JSON by default for agent use."
+description_ar: "أدوات QuickBooks Online CLI. إدارة العملاء والفواتير والمدفوعات والفواتير الواردة والموردين والحسابات والمشاريع والمصروفات وقيود اليومية والإيداعات والتحويلات وتقديرات أوامر الشراء وتشغيل التقارير المالية مباشرة عبر Intuit API. 164 أمرًا في 29 مجموعة أوامر. جميع الأوامر تُرجع JSON افتراضيًا لاستخدام الوكيل."
+description_ms: "Alat CLI dalam talian QuickBooks. Urus pelanggan, invois, pembayaran, bil, pembekal, akaun, projek, perbelanjaan, catatan jurnal, deposit, pemindahan, anggaran, pesanan belian dan jalankan laporan kewangan terus melalui Intuit API. 164 arahan dalam 29 kumpulan arahan. Semua arahan mengembalikan JSON secara lalai untuk kegunaan ejen."
+description_vi: "Công cụ QuickBooks Online CLI. Quản lý khách hàng, hóa đơn, thanh toán, hóa đơn mua, nhà cung cấp, tài khoản, dự án, chi phí, bút toán nhật ký, tiền gửi, chuyển khoản, báo giá, đơn đặt hàng và chạy báo cáo tài chính trực tiếp qua Intuit API. 164 lệnh trong 29 nhóm lệnh. Tất cả lệnh mặc định trả về JSON để tác nhân sử dụng."
 version: 1.0.0
 metadata:
   openclaw:

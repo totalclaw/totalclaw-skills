@@ -2,6 +2,14 @@
 name: grok-imagine-image-pro
 description: |
   使用 xAI Grok/Flux API 生成高质量图像。当用户请求图像生成（“制作...的图像”、“生成 PNG...”、“创建图像”）或图像编辑（“更改图像”、“制作它...”）时使用。处理提示、样式、宽高比、编辑、批量生成。通过 base64 或文件输出 PNG。
+description_en: >-
+  Use xAI Grok/Flux API to generate high-quality images. Use when users request image generation ("make an image of...", "generate a PNG...", "create an image") or image editing ("change the image", "make it..."). Handles prompts, styles, aspect ratios, edits, and batch generation. Outputs PNGs via base64 or files.
+description_ar: >-
+  أنشئ صورًا عالية الجودة باستخدام xAI Grok/Flux API. استخدمه عندما يطلب المستخدم توليد صورة ("اصنع صورة لـ..."، "ولّد PNG..."، "أنشئ صورة") أو تحرير صورة ("غيّر الصورة"، "اجعلها..."). يتعامل مع المطالبات والأنماط ونسب العرض إلى الارتفاع والتحرير والتوليد بالدفعات. يخرج PNG عبر base64 أو ملف.
+description_ms: >-
+  Jana imej berkualiti tinggi menggunakan xAI Grok/Flux API. Gunakan apabila pengguna meminta penjanaan imej ("buat imej...", "jana PNG...", "cipta imej") atau penyuntingan imej ("ubah imej", "jadikan ia..."). Mengendalikan prompt, gaya, nisbah aspek, penyuntingan, penjanaan kelompok. Output PNG melalui base64 atau fail.
+description_vi: >-
+  Tạo hình ảnh chất lượng cao bằng xAI Grok/Flux API. Dùng khi người dùng yêu cầu tạo hình ảnh ("tạo hình ảnh về...", "tạo PNG...", "tạo hình ảnh") hoặc chỉnh sửa hình ảnh ("thay đổi hình ảnh", "làm cho nó..."). Xử lý gợi ý, kiểu, tỷ lệ khung hình, chỉnh sửa, tạo hàng loạt. Xuất PNG qua base64 hoặc tệp.
 metadata:
   openclaw:
     requires:

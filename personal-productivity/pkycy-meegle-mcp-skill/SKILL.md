@@ -1,6 +1,10 @@
 ---
 name: meegle-mcp
 description: 通过MCP协议与Meegle项目管理系统交互
+description_en: "Interacts with the Meegle project management system through the MCP protocol"
+description_ar: "يتفاعل مع نظام إدارة مشروع Meegle من خلال بروتوكول MCP"
+description_ms: "Berinteraksi dengan sistem pengurusan projek Meegle melalui protokol MCP"
+description_vi: "Tương tác với hệ thống quản lý dự án Meegle thông qua giao thức MCP"
 homepage: https://www.meegle.com/
 user-invocable: true
 disable-model-invocation: false

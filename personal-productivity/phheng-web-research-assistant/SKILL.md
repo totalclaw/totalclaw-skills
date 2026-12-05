@@ -1,6 +1,10 @@
 ---
 name: web-research-assistant
 description: 由人工智能驱动的网络研究助理，利用 BrowserAct API 通过搜索互联网获取更多信息来补充受限的网络访问。专为 OpenClaw 和 Claude 代码而设计。
+description_en: "An artificial intelligence-powered web research assistant that leverages BrowserAct API to supplement limited network access by searching the internet for more information. Designed for OpenClaw and Claude codes."
+description_ar: "مساعد أبحاث ويب يعمل بالذكاء الاصطناعي ويستفيد من BrowserAct API لتكملة الوصول المحدود إلى الشبكة من خلال البحث في الإنترنت للحصول على مزيد من المعلومات. مصممة لرموز OpenClaw وClaude."
+description_ms: "Pembantu penyelidikan web dikuasakan AI yang menggunakan BrowserAct API untuk melengkapkan akses web terhad dengan mendapatkan maklumat tambahan daripada internet. Direka untuk kod OpenClaw dan Claude."
+description_vi: "Trợ lý nghiên cứu web do AI hỗ trợ, dùng BrowserAct API để bổ sung quyền truy cập web hạn chế bằng cách tìm kiếm thông tin trên internet. Được thiết kế cho mã OpenClaw và Claude."
 
 ---
 

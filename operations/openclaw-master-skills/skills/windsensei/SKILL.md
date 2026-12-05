@@ -1,6 +1,10 @@
 ---
 name: windsensei
 description: Check wind and weather conditions for wind sports (kitesurfing, wingfoiling, surfing). Get forecasts, find spots nearby, view session history, and request new spots.
+description_zh: "检查风力和天气状况，用于风类运动（风筝冲浪、翼板冲浪、冲浪）。获取预报、查找附近地点、查看活动历史并请求新地点。"
+description_ar: "تحقق من ظروف الرياح والطقس للرياضات الهوائية (التطويف الشراعي والتطويف بالجناح وركوب الأمواج). احصل على التوقعات واعثر على مواقع قريبة واعرض سجل الجلسات واطلب مواقع جديدة."
+description_ms: "Semak keadaan angin dan cuaca untuk sukan angin (kitesurfing, wingfoiling, meluncur). Dapatkan ramalan, cari lokasi berdekatan, lihat sejarah sesi dan minta lokasi baharu."
+description_vi: "Kiểm tra điều kiện gió và thời tiết cho các môn thể thao dùng gió (lướt diều, wingfoil, lướt sóng). Nhận dự báo, tìm điểm gần đó, xem lịch sử phiên và yêu cầu điểm mới."
 homepage: https://windsensei.com
 source: https://github.com/jumptrnr/spotsensei
 user-invocable: true

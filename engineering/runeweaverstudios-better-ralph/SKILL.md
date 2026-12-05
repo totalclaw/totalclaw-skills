@@ -2,6 +2,10 @@
 name: better-ralph
 description: |
   运行一次 Better Ralph 迭代：PRD 驱动的自主编码。读取 prd.json，选择下一个故事，实现它，运行检查，提交，标记故事已通过，附加进度。仅使用标准 OpenClaw 工具（读、写、执行、git）。触发条件：运行更好的 ralph、更好的 ralph 迭代、完成一个 ralph 故事、下一个 prd 故事、ralph 循环。
+description_en: "Run one Better Ralph iteration: PRD-driven autonomous coding. Read prd.json, select the next story, implement it, run checks, commit, mark the story as passed, and append progress. Use only standard OpenClaw tools (read, write, exec, git). Triggers: run better ralph, better ralph iteration, complete a ralph story, next prd story, ralph loop."
+description_ar: "تشغيل تكرار واحد من Better Ralph: ترميز ذاتي مدفوع بـ PRD. يقرأ prd.json، ويختار القصة التالية، وينفذها، ويشغّل الفحوصات، ويلتزم، ويعلّم القصة كمكتملة، ويضيف التقدم. يستخدم فقط أدوات OpenClaw القياسية (قراءة، كتابة، تنفيذ، git). محفزات: تشغيل better ralph، تكرار better ralph، إكمال قصة ralph، قصة prd التالية، حلقة ralph."
+description_ms: "Jalankan satu lelaran Better Ralph: pengekodan autonomi dipacu PRD. Baca prd.json, pilih cerita seterusnya, laksanakannya, jalankan semakan, komit, tandakan cerita lulus, lampirkan kemajuan. Gunakan hanya alat OpenClaw standard (baca, tulis, laksana, git). Pencetus: jalankan better ralph, lelaran better ralph, selesaikan satu cerita ralph, cerita prd seterusnya, gelung ralph."
+description_vi: "Chạy một vòng lặp Better Ralph: lập trình tự chủ dựa trên PRD. Đọc prd.json, chọn câu chuyện tiếp theo, triển khai, chạy kiểm tra, commit, đánh dấu câu chuyện đã đạt, ghi thêm tiến độ. Chỉ dùng các công cụ OpenClaw chuẩn (đọc, ghi, thực thi, git). Điều kiện kích hoạt: chạy better ralph, vòng lặp better ralph, hoàn thành một câu chuyện ralph, câu chuyện prd tiếp theo, vòng lặp ralph."
 user-invocable: true
 ---
 

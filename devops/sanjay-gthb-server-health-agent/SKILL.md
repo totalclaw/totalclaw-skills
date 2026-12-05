@@ -1,6 +1,10 @@
 ---
 name: server-health-agent
 description: 监控 VPS 和服务器运行状况指标，包括实时 CPU 使用率、RAM 使用率、磁盘使用率和 Docker 容器状态。对于 DevOps 监控、性能问题故障排除和基础设施运行状况检查非常有用。
+description_en: "Monitor VPS and server health metrics including real-time CPU usage, RAM usage, disk usage, and Docker container status. Useful for DevOps monitoring, troubleshooting performance issues, and infrastructure health checks."
+description_ar: "مراقبة VPS ومقاييس صحة الخادم بما في ذلك استخدام وحدة المعالجة المركزية في الوقت الفعلي واستخدام ذاكرة الوصول العشوائي واستخدام القرص وحالة حاوية Docker. مفيد لمراقبة DevOps واستكشاف مشكلات الأداء وإصلاحها وفحوصات سلامة البنية التحتية."
+description_ms: "Pantau metrik kesihatan VPS dan pelayan, termasuk penggunaan CPU masa nyata, penggunaan RAM, penggunaan cakera dan status kontena Docker. Sangat berguna untuk pemantauan DevOps, penyelesaian masalah prestasi dan pemeriksaan kesihatan infrastruktur."
+description_vi: "Giám sát các chỉ số tình trạng VPS và máy chủ, bao gồm mức sử dụng CPU, RAM, ổ đĩa theo thời gian thực và trạng thái container Docker. Rất hữu ích cho giám sát DevOps, khắc phục sự cố hiệu suất và kiểm tra tình trạng hạ tầng."
 runtime: node
 entry: skill.js
 permissions:

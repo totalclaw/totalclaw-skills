@@ -1,6 +1,10 @@
 ---
 name: call-doubao1-5-llm
 description: AI代理呼叫doubao1 5 llm任务
+description_en: "AI agent call doubao1 5 llm task"
+description_ar: "وكيل الذكاء الاصطناعي يستدعي doubao1 5 مهمة LLM"
+description_ms: "Tugas LLM panggilan agen AI doubao1 5"
+description_vi: "Tác nhân AI gọi nhiệm vụ doubao1 5 llm"
 
 ---
 

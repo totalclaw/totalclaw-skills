@@ -3,6 +3,10 @@ name: qdrant-advanced
 version: 1.0.0
 description: |
   适用于 AI 代理的高级 Qdrant 矢量数据库操作。语义搜索、使用分块的上下文文档摄取、集合管理、快照和迁移工具。适用于整个 Qdrant 生命周期的生产就绪脚本。在以下情况下使用：(1) 跨集合实现语义搜索，(2) 通过智能分块提取文档，(3) 以编程方式管理集合，(4) 创建备份和迁移。
+description_en: "Advanced Qdrant vector database operations for AI agents. Semantic search, context document ingestion with chunking, collection management, snapshots, and migration tools. Production-ready scripts for the entire Qdrant lifecycle. Use when: (1) implementing semantic search across collections, (2) extracting documents with intelligent chunking, (3) managing collections programmatically, (4) creating backups and migrations."
+description_ar: "عمليات متقدمة لقاعدة بيانات Qdrant المتجهية لوكلاء الذكاء الاصطناعي. بحث دلالي، واستيعاب مستندات سياقية بالتقسيم، وإدارة المجموعات، وأدوات اللقطات والترحيل. سكريبتات جاهزة للإنتاج لكامل دورة حياة Qdrant. يُستخدم عندما: (1) تنفيذ بحث دلالي عبر المجموعات، (2) استخراج المستندات بتقسيم ذكي، (3) إدارة المجموعات برمجيًا، (4) إنشاء نسخ احتياطية وترحيل."
+description_ms: "Operasi pangkalan data vektor Qdrant lanjutan untuk ejen AI. Carian semantik, pengambilan dokumen konteks dengan pemecahan, pengurusan koleksi, sandaran dan alat migrasi. Skrip sedia produksi untuk keseluruhan kitaran hayat Qdrant. Gunakan apabila: (1) melaksanakan carian semantik merentas koleksi, (2) mengekstrak dokumen melalui pemecahan pintar, (3) mengurus koleksi secara pengaturcaraan, (4) mencipta sandaran dan migrasi."
+description_vi: "Thao tác cơ sở dữ liệu vector Qdrant nâng cao cho AI agent. Tìm kiếm ngữ nghĩa, nạp tài liệu ngữ cảnh với phân đoạn, quản lý bộ sưu tập, công cụ sao lưu và di chuyển. Tập lệnh sẵn sàng cho sản xuất trong toàn bộ vòng đời Qdrant. Dùng trong các trường hợp: (1) thực hiện tìm kiếm ngữ nghĩa trên các bộ sưu tập, (2) trích xuất tài liệu thông qua phân đoạn thông minh, (3) quản lý bộ sưu tập theo lập trình, (4) tạo bản sao lưu và di chuyển."
 metadata:
   openclaw:
     requires:

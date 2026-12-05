@@ -1,6 +1,10 @@
 ---
 name: verification-before-completion
 description: 在提交或创建 PR 之前，即将声明工作已完成、修复或通过时使用 - 需要在做出任何成功声明之前运行验证命令并确认输出；证据总是先于断言
+description_en: "Used before submitting or creating a PR, to declare that the work is complete, fixed, or passed - need to run the verify command and confirm the output before making any success claims; evidence always precedes assertions"
+description_ar: "يتم استخدامه قبل إرسال أو إنشاء العلاقات العامة، للإعلان عن اكتمال العمل أو إصلاحه أو تمريره - يلزم تشغيل أمر التحقق وتأكيد الإخراج قبل تقديم أي مطالبات بالنجاح؛ الأدلة دائما تسبق التأكيدات"
+description_ms: "Gunakan sebelum menghantar atau mencipta PR, apabila akan menyatakan kerja telah selesai, dibaiki atau lulus - perlu menjalankan arahan pengesahan dan mengesahkan output sebelum membuat sebarang dakwaan kejayaan; bukti sentiasa mendahului dakwaan"
+description_vi: "Sử dụng trước khi gửi hoặc tạo PR, khi sắp tuyên bố công việc đã hoàn thành, đã sửa hoặc đã vượt qua - cần chạy lệnh xác minh và xác nhận đầu ra trước khi đưa ra bất kỳ tuyên bố thành công nào; bằng chứng luôn đi trước khẳng định"
 
 ---
 

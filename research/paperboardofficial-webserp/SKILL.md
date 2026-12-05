@@ -2,6 +2,14 @@
 name: webserp
 description: |
   跨 7 个引擎的网络搜索与浏览器模拟并行。当代理需要来自网络的最新信息（新闻、文档、最近事件或训练数据之外的任何内容）时使用。返回包含标题、URL 和内容的结构化 JSON（SearXNG 兼容）。使用curl_cffi 模仿真实的浏览器指纹，因此请求不会被阻止。使用“pip install webserp”安装。无需 API 密钥。
+description_en: >-
+  Web search and browser emulation in parallel across 7 engines. Use when an agent needs up-to-date information from the web (news, docs, recent events, or anything beyond training data). Returns structured JSON (SearXNG-compatible) with titles, URL, and content. Uses curl_cffi to mimic real browser fingerprints so requests don't get blocked. Install with "pip install webserp". No API key needed.
+description_ar: >-
+  بحث ويب عبر 7 محركات ومحاكاة متصفح بالتوازي. يُستخدم عندما يحتاج الوكيل إلى أحدث المعلومات من الويب (أخبار أو وثائق أو أحداث حديثة أو أي شيء خارج بيانات التدريب). يعيد JSON منظمًا (متوافق مع SearXNG) يحتوي على العنوان و URL والمحتوى. يستخدم curl_cffi لمحاكاة بصمة متصفح حقيقية حتى لا تُحظر الطلبات. ثبّته بـ "pip install webserp". لا حاجة إلى مفتاح API.
+description_ms: >-
+  Carian web selari merentas 7Enjin dengan simulasi pelayar. Digunakan apabila ejen memerlukan maklumat terkini dari web (berita, dokumen, peristiwa terkini atau apa-apa di luar data latihan). Mengembalikan JSON berstruktur yang mengandungi tajuk, URL dan kandungan (serasi SearXNG). Menggunakan curl_cffi untuk meniru cap jari pelayar sebenar supaya permintaan tidak disekat. Pasang dengan "pip install webserp". Tiada kunci API diperlukan.
+description_vi: >-
+  Tìm kiếm web và mô phỏng trình duyệt song song trên 7 Công cụ. Sử dụng khi tác nhân cần thông tin mới nhất từ web (tin tức, tài liệu, sự kiện gần đây hoặc bất kỳ nội dung nào ngoài dữ liệu huấn luyện). Trả về JSON có cấu trúc bao gồm tiêu đề, URL và nội dung (tương thích SearXNG). Dùng curl_cffi để mô phỏng dấu vết trình duyệt thật, nên yêu cầu không bị chặn. Cài đặt bằng "pip install webserp". Không cần khóa API.
 
 ---
 

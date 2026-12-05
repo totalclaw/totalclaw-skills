@@ -1,6 +1,10 @@
 ---
 name: certificate-generation
 description: "使用每个::sense AI 生成专业证书、文凭和奖项。创建课程结业证书、成就奖、专业认证、学术文凭和定制品牌证书。"
+description_en: "Generate professional certificates, diplomas and awards using every ::sense AI. Create course completion certificates, achievement awards, professional certifications, academic diplomas and custom branded certificates."
+description_ar: "أنشئ شهادات ودبلومات وجوائز احترافية باستخدام كل ::sense AI. أنشئ شهادات إتمام الدورة التدريبية وجوائز الإنجاز والشهادات المهنية والدبلومات الأكاديمية والشهادات ذات العلامات التجارية المخصصة."
+description_ms: "Jana sijil, diploma dan anugerah profesional dengan setiap::sense AI. Cipta sijil penyempurnaan kursus, anugerah pencapaian, pensijilan profesional, diploma akademik dan sijil berjenama tersuai."
+description_vi: "Tạo chứng chỉ, bằng tốt nghiệp và giải thưởng chuyên nghiệp bằng AI của mỗi::sense. Tạo chứng chỉ hoàn thành khóa học, giải thưởng thành tích, chứng nhận chuyên môn, bằng tốt nghiệp học thuật và chứng chỉ thương hiệu tùy chỉnh."
 metadata:
   author: eachlabs
   version: "1.0"

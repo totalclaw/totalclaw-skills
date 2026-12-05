@@ -1,6 +1,10 @@
 ---
 name: foam-notes
 description: 使用 Foam 笔记存储库。创建、编辑、链接和标记注释。获取智能维基链接和标签建议。 Skill 支持反向链接发现、每日笔记、模板、图形可视化、笔记删除和重命名。包含完整的泡沫文档，方便查询。
+description_en: "Use the Foam note repository. Create, edit, link and tag comments. Get smart wiki link and tag suggestions. Skill supports backlink discovery, daily notes, templates, graph visualization, note deletion and renaming. Contains complete foam documentation for easy query."
+description_ar: "استخدم مستودع الملاحظات الرغوية. إنشاء التعليقات وتعديلها وربطها ووضع علامة عليها. احصل على رابط wiki الذكي واقتراحات العلامات. تدعم المهارة اكتشاف الروابط الخلفية والملاحظات اليومية والقوالب وتصور الرسم البياني وحذف الملاحظات وإعادة التسمية. يحتوي على وثائق رغوة كاملة لسهولة الاستعلام."
+description_ms: "Gunakan repositori nota Foam. Cipta, edit, pautkan dan tandakan anotasi. Dapatkan cadangan pautan wiki dan tag pintar. Skill menyokong penemuan pautan balik, nota harian, templat, visualisasi graf, pemadaman dan penamaan semula nota. Termasuk dokumentasi Foam penuh untuk pertanyaan mudah."
+description_vi: "Sử dụng kho ghi chú Foam. Tạo, chỉnh sửa, liên kết và gắn thẻ ghi chú. Nhận gợi ý liên kết wiki và thẻ thông minh. Skill hỗ trợ phát hiện backlink, ghi chú hàng ngày, mẫu, trực quan hóa đồ thị, xóa và đổi tên ghi chú. Bao gồm tài liệu Foam đầy đủ để tra cứu nhanh."
 
 ---
 

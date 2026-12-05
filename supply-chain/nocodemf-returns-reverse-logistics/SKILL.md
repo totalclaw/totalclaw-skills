@@ -8,6 +8,10 @@ description: |
   模式识别和供应商恢复流程。处理时使用
   产品退货、逆向物流、退款决定、退货欺诈
   检测或保修索赔。
+description_en: "Expertise encoding for return authorization, receiving and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. Informed by a returns operations manager with 15+ years of experience. Includes grading frameworks, disposition economics, fraud pattern recognition, and vendor recovery processes. Use when handling product returns, reverse logistics, refund decisions, return fraud detection, or warranty claims."
+description_ar: "خبرة مُشفّرة في تفويض الإرجاع والاستلام والفحص، وقرارات التصرف، ومعالجة المبالغ المستردة، وكشف الاحتيال، وإدارة مطالبات الضمان. مستمدة من مدير عمليات إرجاع بخبرة تزيد عن 15 عامًا. تشمل إطار التصنيف، واقتصاديات التصرف، والتعرف على أنماط الاحتيال، وعمليات استرداد الموردين. تُستخدم عند التعامل مع إرجاعات المنتجات، أو اللوجستيات العكسية، أو قرارات الاسترداد، أو كشف احتيال الإرجاع، أو مطالبات الضمان."
+description_ms: "Pengekodan kepakaran dalam kebenaran pemulangan, penerimaan dan pemeriksaan, keputusan pelupusan, pemprosesan bayaran balik, pengesanan penipuan dan pengurusan tuntutan waranti. Diberikan oleh pengurus operasi pemulangan berpengalaman lebih 15 tahun. Termasuk rangka kerja penggredan, ekonomi pelupusan, pengesanan corak penipuan dan proses pemulihan pembekal. Digunakan semasa mengendalikan pemulangan produk, logistik songsang, keputusan bayaran balik, pengesanan penipuan pemulangan atau tuntutan waranti."
+description_vi: "Mã hóa chuyên môn về ủy quyền trả hàng, nhận hàng và kiểm tra, quyết định xử lý, xử lý hoàn tiền, phát hiện gian lận và quản lý yêu cầu bảo hành. Được truyền đạt bởi quản lý vận hành trả hàng có hơn 15 năm kinh nghiệm. Bao gồm khung phân loại, kinh tế học xử lý, nhận diện mẫu gian lận và quy trình thu hồi từ nhà cung cấp. Sử dụng khi xử lý trả hàng sản phẩm, logistics ngược, quyết định hoàn tiền, phát hiện gian lận trả hàng hoặc yêu cầu bảo hành."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

@@ -1,6 +1,10 @@
 ---
 name: healthcheck
 description: Track water and sleep with JSON file storage
+description_zh: "使用 JSON 文件存储跟踪饮水和睡眠"
+description_ar: "تتبع الماء والنوم بتخزين ملفات JSON"
+description_ms: "Jejak air dan tidur dengan penyimpanan fail JSON"
+description_vi: "Theo dõi nước và giấc ngủ với lưu trữ tệp JSON"
 version: 1.0.2
 tags: health, tracking
 ---

@@ -2,6 +2,14 @@
 name: academic-writer
 description: |
   专业的LaTeX写作助手。功能包括：扫描现有的 LaTeX 模板、阅读参考资料（Word/文本）、严格按照模板起草内容以及编译 PDF。触发器包括：“写论文”、“草稿部分”、“编译 pdf”、“检查 Latex 格式”。旨在与“学术研究中心”协同工作以进行引文检索。
+description_en: >-
+  Professional LaTeX writing assistant. Features include: scanning existing LaTeX templates, reading reference materials (Word/text), drafting content strictly following the template, and compiling PDFs. Triggers include: "write paper", "draft section", "compile pdf", "check Latex format". Designed to work with "Academic Research Center" for citation retrieval.
+description_ar: >-
+  مساعد كتابة LaTeX احترافي. تشمل الوظائف: مسح قوالب LaTeX الموجودة، وقراءة المواد المرجعية (Word/نص)، وصياغة المحتوى بدقة وفق القالب، وتجميع PDF. تشمل محفزات الاستخدام: "اكتب ورقة"، "مسودة قسم"، "جمّع pdf"، "تحقق من تنسيق LaTeX". مصمم للعمل بالتعاون مع "مركز البحث الأكاديمي" لاسترجاع الاقتباسات.
+description_ms: >-
+  Pembantu penulisan LaTeX profesional. Ciri termasuk: mengimbas templat LaTeX sedia ada, membaca bahan rujukan (Word/teks), merangka kandungan dengan ketat mengikut templat dan menyusun PDF. Pencetus termasuk: "tulis kertas", "draf bahagian", "susun pdf", "semak format Latex". Direka untuk bekerjasama dengan "Pusat Penyelidikan Akademik" untuk carian sitasi.
+description_vi: >-
+  Trợ lý viết LaTeX chuyên nghiệp. Các tính năng bao gồm: quét mẫu LaTeX hiện có, đọc tài liệu tham khảo (Word/văn bản), soạn thảo nội dung theo đúng mẫu và biên dịch PDF. Các trình kích hoạt bao gồm: "viết bài báo", "phác thảo phần", "biên dịch pdf", "kiểm tra định dạng Latex". Được thiết kế để phối hợp với "Trung tâm Nghiên cứu Học thuật" nhằm truy xuất trích dẫn.
 license: Proprietary
 permissions:
   - shell:exec

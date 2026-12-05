@@ -6,6 +6,10 @@ description: |
   获取突变的人工智能分析，或查询 Clarity 的聚合数据源。
   需要 CLARITY_WRITE_API_KEY。
   能力：提交分析问题，获得基于 7 个数据源的人工智能答案。
+description_en: "Submit research questions for AI analysis via Clarity Protocol. Use when users ask to analyze protein variants, pose research questions, get AI analysis of mutations or query Clarity's aggregated data sources. Requires CLARITY_WRITE_API_KEY. Capabilities: submit analysis questions, get AI answers based on 7 data sources."
+description_ar: "إرسال أسئلة بحثية للتحليل بالذكاء الاصطناعي عبر Clarity Protocol. استخدمها عندما يطلب المستخدم تحليل متغيرات بروتينية، أو طرح سؤال بحثي، أو الحصول على تحليل بالذكاء الاصطناعي لطفرة، أو الاستعلام عن مصادر بيانات Clarity المجمعة. تتطلب CLARITY_WRITE_API_KEY. القدرات: إرسال أسئلة تحليلية، والحصول على إجابات بالذكاء الاصطناعي مبنية على 7 مصادر بيانات."
+description_ms: "Hantar soalan penyelidikan untuk analisis AI melalui Clarity Protocol. Gunakan apabila pengguna meminta analisis variasi protein, mengemukakan soalan penyelidikan untuk mendapatkan analisis AI mutasi, atau menanyakan sumber data agregat Clarity. Memerlukan CLARITY_WRITE_API_KEY. Keupayaan: hantar soalan analisis, dapatkan jawapan AI berdasarkan 7 sumber data."
+description_vi: "Gửi câu hỏi nghiên cứu phân tích bằng AI qua Clarity Protocol. Dùng khi người dùng yêu cầu phân tích biến thể protein, đặt câu hỏi nghiên cứu, nhận phân tích AI về đột biến hoặc truy vấn nguồn dữ liệu tổng hợp của Clarity. Cần CLARITY_WRITE_API_KEY. Khả năng: gửi câu hỏi phân tích, nhận câu trả lời AI dựa trên 7 nguồn dữ liệu."
 license: MIT
 compatibility: Requires internet access to clarityprotocol.io. Requires CLARITY_WRITE_API_KEY env var. Analysis uses Claude AI on the server side.
 metadata:

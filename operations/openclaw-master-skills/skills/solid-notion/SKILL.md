@@ -1,6 +1,10 @@
 ---
 name: solid-notion
 description: "Read, edit, and write Notion pages as Markdown using the solid-notion CLI. Use when pulling Notion content, editing pages, managing changesets, submitting edits, restoring changes, or setting up Notion API authentication. Keywords: solid-notion, Notion, Notion API, markdown, pull, edit, write, submit, restore, changeset, notion page, notion block."
+description_zh: "使用 solid-notion CLI 以 Markdown 格式读取、编辑和写入 Notion 页面。适用于拉取 Notion 内容、编辑页面、管理变更集、提交编辑、恢复更改或设置 Notion API 身份验证。关键词：solid-notion、Notion、Notion API、markdown、pull、edit、write、submit、restore、changeset、notion page、notion block。"
+description_ar: "اقرأ صفحات Notion وحرّرها واكتبها بصيغة Markdown باستخدام أداة سطر الأوامر solid-notion. استخدمه عند سحب محتوى Notion، أو تحرير الصفحات، أو إدارة مجموعات التغييرات، أو إرسال التعديلات، أو استعادة التغييرات، أو إعداد مصادقة Notion API. كلمات مفتاحية: solid-notion، Notion، Notion API، markdown، pull، edit، write، submit، restore، changeset، notion page، notion block."
+description_ms: "Baca, sunting dan tulis halaman Notion sebagai Markdown menggunakan CLI solid-notion. Gunakan apabila menarik kandungan Notion, menyunting halaman, mengurus set perubahan, menghantar suntingan, memulihkan perubahan atau menyediakan pengesahan API Notion. Kata kunci: solid-notion, Notion, Notion API, markdown, tarik, sunting, tulis, hantar, pulihkan, set perubahan, halaman notion, blok notion."
+description_vi: "Đọc, chỉnh sửa và ghi trang Notion dưới dạng Markdown bằng CLI solid-notion. Dùng khi lấy nội dung Notion, chỉnh sửa trang, quản lý changeset, gửi chỉnh sửa, khôi phục thay đổi hoặc thiết lập xác thực Notion API. Từ khóa: solid-notion, Notion, Notion API, markdown, pull, edit, write, submit, restore, changeset, notion page, notion block."
 metadata:
   author: DZ Chen
   version: "0.1"

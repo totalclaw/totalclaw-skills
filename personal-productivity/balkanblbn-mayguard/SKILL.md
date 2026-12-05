@@ -1,6 +1,10 @@
 ---
 name: mayguard
 description: 代理技能的安全审核员。扫描技能目录中是否存在恶意模式（凭据盗窃、可疑网络调用、破坏性命令）并提供安全评分。在安装未知技能之前使用。
+description_en: "Security auditor acting for Skill. Scans the Skill directory for malicious patterns (credential theft, suspicious network calls, destructive commands) and provides a security score. Use before installing unknown Skill."
+description_ar: "مدقق الأمان لمهارات الوكيل. يقوم بفحص دليل المهارات بحثًا عن الأنماط الضارة (سرقة بيانات الاعتماد، ومكالمات الشبكة المشبوهة، والأوامر المدمرة) ويوفر درجة أمان. استخدمه قبل تثبيت المهارات غير المعروفة."
+description_ms: "Juruaudit keselamatan untuk Kemahiran ejen. Imbas direktori Kemahiran untuk corak berniat jahat (kecurian kelayakan, panggilan rangkaian mencurigakan, arahan merosakkan) dan berikan skor keselamatan. Gunakan sebelum memasang Kemahiran yang tidak diketahui."
+description_vi: "Kiểm toán viên bảo mật cho Kỹ năng đại lý. Quét thư mục Kỹ năng để tìm mẫu độc hại (đánh cắp thông tin xác thực, gọi mạng đáng ngờ, lệnh phá hoại) và cung cấp điểm bảo mật. Dùng trước khi cài Kỹ năng chưa biết."
 
 ---
 

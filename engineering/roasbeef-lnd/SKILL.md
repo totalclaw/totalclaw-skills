@@ -2,6 +2,10 @@
 name: lnd
 description: |
   安装并运行 Lightning Terminal (litd)，它将 lnd、loop、pool、tapd 和 Faraday 捆绑在单个 Docker 容器中。默认为中微子后端，测试网上有 SQLite 存储。支持带有远程签名者的仅观看模式、独立模式和注册测试开发。在设置用于支付、渠道管理、流动性管理（循环）、渠道市场（池）、主根资产（tapd）或启用代理 L402 商务的闪电节点时使用。
+description_en: "Install and run Lightning Terminal (litd), which bundles lnd, loop, pool, tapd, and Faraday in a single Docker container. Defaults to a Neutrino backend with SQLite storage on testnet. Supports watch-only mode with a remote signer, standalone mode, and signet test development. Use when setting up a Lightning node for payments, channel management, liquidity management (loop), channel marketplace (pool), Taproot Assets (tapd), or enabling agent L402 commerce."
+description_ar: "تثبيت وتشغيل Lightning Terminal (litd)، الذي يجمع lnd وloop وpool وtapd وFaraday في حاوية Docker واحدة. يستخدم افتراضيًا خلفية Neutrino، مع تخزين SQLite على شبكة الاختبار. يدعم وضع المراقبة فقط مع موقّع بعيد، والوضع المستقل، وتسجيل test-dev. يُستخدم عند إعداد عقدة Lightning للمدفوعات أو إدارة القنوات أو إدارة السيولة (loop) أو سوق القنوات (pool) أو أصول Taproot (tapd) أو تمكين تجارة L402 للوكلاء."
+description_ms: "Pasang dan jalankan Lightning Terminal (litd), yang menggabungkan lnd, loop, pool, tapd dan Faraday dalam satu bekas Docker. Lalai kepada bahagian belakang Neutrino, dengan storan SQLite pada testnet. Menyokong mod tontonan sahaja dengan penandatangan jauh, mod kendiri dan pembangunan ujian berdaftar. Gunakan untuk nod Lightning dalam Tetapan untuk pembayaran, pengurusan saluran, pengurusan kecairan (loop), pasaran saluran (pool), aset Taproot (tapd) atau perdagangan L402 proksi."
+description_vi: "Cài đặt và chạy Lightning Terminal (litd), gói lnd, loop, pool, tapd và Faraday trong một vùng chứa Docker duy nhất. Mặc định dùng phụ trợ neutrino, có lưu trữ SQLite trên testnet. Hỗ trợ chế độ chỉ xem với người ký từ xa, chế độ độc lập và phát triển thử nghiệm đã đăng ký. Sử dụng khi cần một nút Lightning cho thanh toán, quản lý kênh, quản lý thanh khoản (loop), thị trường kênh (pool), tài sản Taproot (tapd) hoặc bật thương mại L402 qua proxy."
 
 ---
 

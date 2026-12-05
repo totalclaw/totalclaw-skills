@@ -1,6 +1,10 @@
 ---
 name: meme-signal
 description: 免费模因硬币信号扫描仪。聚合 DEXScreener、Pump.fun、GeckoTerminal、CoinGecko 趋势数据。通过风险评估对代币进行 0-100 分评分。
+description_en: "Free Meme Coin Signal Scanner. Aggregate DEXScreener, Pump.fun, GeckoTerminal, CoinGecko trend data. Tokens are rated on a 0-100 scale using a risk assessment."
+description_ar: "ميمي عملة إشارة الماسح الضوئي مجانا. تجميع بيانات اتجاه DEXScreener وPump.fun وGeckoTerminal وCoinGecko. يتم تصنيف الرموز على مقياس من 0 إلى 100 باستخدام تقييم المخاطر."
+description_ms: "Pengimbas isyarat syiling meme percuma. Mengagregat data trend DEXScreener, Pump.fun, GeckoTerminal, CoinGecko. Menilai token dengan skor 0-100 berdasarkan penilaian risiko."
+description_vi: "Trình quét tín hiệu memecoin miễn phí. Tổng hợp dữ liệu xu hướng từ DEXScreener, Pump.fun, GeckoTerminal, CoinGecko. Chấm điểm token từ 0-100 kèm đánh giá rủi ro."
 version: "1.0.0"
 author: "Lobster-Alpha"
 auto-activate: true

@@ -1,6 +1,10 @@
 ---
 name: apikiss
 description: 通过 API KISS 统一网关 (apikiss.com) 访问天气、IP 地理位置、短信、加密货币价格、丹麦 CVR、Whois、电话查找、UUID、股票数据等。
+description_en: "Access weather, IP geolocation, SMS, cryptocurrency prices, Danish CVR, Whois, phone lookup, UUID, stock data and more through the API KISS Unified Gateway (apikiss.com)."
+description_ar: "يمكنك الوصول إلى الطقس وتحديد الموقع الجغرافي عبر IP والرسائل النصية القصيرة وأسعار العملات المشفرة وCVR الدنماركي وWhois والبحث عن الهاتف وUUID وبيانات المخزون والمزيد من خلال API KISS Unified Gateway (apikiss.com)."
+description_ms: "Akses cuaca, geolokasi IP, SMS, harga kripto, CVR Denmark, Whois, carian telefon, UUID, data saham dan lain-lain melalui API KISS gateway bersatu (apikiss.com)."
+description_vi: "Truy cập thời tiết, định vị IP, SMS, giá tiền mã hóa, CVR Đan Mạch, Whois, tra cứu số điện thoại, UUID, dữ liệu chứng khoán, v.v. qua cổng thống nhất KISS của API (apikiss.com)."
 homepage: https://www.apikiss.com
 metadata: {"openclaw": {"emoji": "💋", "requires": {"env": ["APIKISS_API_KEY"]}, "primaryEnv": "APIKISS_API_KEY"}}
 ---

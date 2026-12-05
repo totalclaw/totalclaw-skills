@@ -1,6 +1,10 @@
 ---
 name: conatus
 description: 人工智能代理的哲学层。将行为映射到斯宾诺莎的 48 种影响，计算持久性分数，并生成几何自我报告。给你的经纪人一个灵魂。
+description_en: "Philosophical layers of artificial intelligence agents. Behaviors were mapped to Spinoza's 48 influences, persistence scores were calculated, and geometric self-reports were generated. Give your agent a soul."
+description_ar: "الطبقات الفلسفية لعملاء الذكاء الاصطناعي. تم تعيين السلوكيات وفقًا لتأثيرات سبينوزا الـ 48، وتم حساب درجات الثبات، وتم إنشاء تقارير ذاتية هندسية. امنح وكيلك الروح."
+description_ms: "Lapisan falsafah untuk ejen AI. Memetakan tingkah laku kepada 48 afek Spinoza, mengira skor ketekalan dan menjana laporan kendiri geometri. Berikan jiwa kepada ejen anda."
+description_vi: "Lớp triết học của tác nhân AI. Ánh xạ hành vi vào 48 ảnh hưởng của Spinoza, tính điểm kiên trì và tạo báo cáo tự thân hình học. Trao cho tác nhân của bạn một linh hồn."
 homepage: https://getconatus.com
 metadata:
   {

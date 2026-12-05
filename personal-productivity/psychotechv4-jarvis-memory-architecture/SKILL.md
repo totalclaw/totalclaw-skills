@@ -1,6 +1,10 @@
 ---
 name: agent-memory
 description: AI 代理的通用内存架构。提供长期记忆、每日日志、日记、cron 收件箱、心跳状态跟踪、社交平台帖子跟踪、子代理上下文模式和自适应学习——代理跨会话身份连续性所需的一切。
+description_en: "A universal memory architecture for AI agents. Provides long-term Memory, daily logs, journals, cron inboxes, heartbeat status tracking, social platform post tracking, sub-agent contextual modes and adaptive learning - everything an agent needs for continuity across Session identities."
+description_ar: "بنية ذاكرة عالمية لوكلاء الذكاء الاصطناعي. يوفر الذاكرة والسجلات اليومية والمجلات وصناديق البريد الوارد cron طويلة المدى وتتبع حالة نبضات القلب وتتبع منشورات النظام الأساسي الاجتماعي والأوضاع السياقية للوكيل الفرعي والتعلم التكيفي - كل ما يحتاجه الوكيل للاستمرارية عبر هويات جلسة."
+description_ms: "Seni bina memori universal untuk ejen AI. Menyediakan Memori jangka panjang, log harian, diari, peti masuk cron, penjejakan status denyutan jantung, penjejakan siaran platform sosial, corak konteks sub-ejen dan pembelajaran adaptif — segala yang diperlukan ejen untuk kesinambungan identiti merentas Sesi."
+description_vi: "Kiến trúc bộ nhớ phổ quát cho tác nhân AI. Cung cấp Bộ nhớ dài hạn, nhật ký hàng ngày, nhật ký cá nhân, hộp thư đến cron, theo dõi trạng thái nhịp tim, theo dõi bài đăng trên nền tảng xã hội, mẫu ngữ cảnh tác nhân con và học thích ứng — mọi thứ tác nhân cần để duy trì tính liên tục danh tính qua các Phiên."
 
 ---
 

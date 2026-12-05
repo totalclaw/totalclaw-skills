@@ -1,6 +1,11 @@
 ---
 name: soul-in-sapphire
 description: OpenClaw 的长期记忆、状态跟踪、连续性审查和身份更改支持。用于概念中的持久内存写入/搜索、情绪/状态标记、日志写入、连续性检查、身份差异、内部冲突跟踪以及跨会话保持稳定的自我意识。
+description_en: "Long-term Memory, status tracking, continuity review, and identity change support for OpenClaw. Used in Notions for persistent memory writing/searching, mood/state tagging, log writing, continuity checks, identity differences, internal conflict tracking, and maintaining stable self-awareness across Session."
+description_ar: >-
+  الذاكرة على المدى الطويل، وتتبع الحالة، ومراجعة الاستمرارية، ودعم تغيير الهوية لـ OpenClaw. يُستخدم في "المفاهيم" للكتابة/البحث المستمر عن الذاكرة، ووضع علامات على الحالة المزاجية/الحالة، وكتابة السجل، والتحقق من الاستمرارية، واختلافات الهوية، وتتبع الصراع الداخلي، والحفاظ على الوعي الذاتي المستقر عبر جلسة.
+description_ms: "Sokongan Memori jangka panjang, penjejakan status, semakan kesinambungan dan perubahan identiti untuk OpenClaw. Digunakan untuk penulisan/carian memori berterusan dalam konsep, penandaan emosi/status, penulisan log, semakan kesinambungan, perbezaan identiti, penjejakan konflik dalaman dan kesedaran diri yang stabil merentas Sesi."
+description_vi: "Hỗ trợ Bộ nhớ dài hạn, theo dõi trạng thái, đánh giá tính liên tục và thay đổi danh tính của OpenClaw. Dùng cho ghi/tìm kiếm bộ nhớ bền vững, đánh dấu cảm xúc/trạng thái, ghi nhật ký, kiểm tra tính liên tục, khác biệt danh tính, theo dõi xung đột nội bộ và duy trì ý thức bản thân ổn định qua các Phiên."
 metadata: {"openclaw":{"emoji":"💠","requires":{"bins":["node"],"env":["NOTION_API_KEY"]},"primaryEnv":"NOTION_API_KEY","dependsOnSkills":["notion-api-automation"],"localReads":["~/.config/soul-in-sapphire/config.json"],"optionalEnv":["NOTIONCTL_PATH"]}}
 ---
 

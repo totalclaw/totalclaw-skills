@@ -1,6 +1,10 @@
 ---
 name: elytro
 description: Ethereum EIP-4337 smart contract wallet designed for AI agents. Use this skill whenever the user wants to manage Ethereum accounts, check balances, send ETH/tokens, swap tokens on Uniswap, manage 2FA security hooks, or do anything with their Elytro wallet. Supports gasless transactions via sponsorship. For token swaps, combines with the Uniswap swap-planner skill.
+description_zh: "专为 AI 代理设计的以太坊 EIP-4337 智能合约钱包。每当用户想要管理以太坊账户、查询余额、发送 ETH/代币、在 Uniswap 上兑换代币、管理 2FA 安全钩子，或用其 Elytro 钱包做任何操作时，请使用此技能。支持通过赞助实现免 Gas 交易。代币兑换可与 Uniswap swap-planner 技能配合使用。"
+description_ar: "محفظة عقود ذكية Ethereum EIP-4337 مصممة لوكلاء الذكاء الاصطناعي. استخدم هذه المهارة كلما أراد المستخدم إدارة حسابات Ethereum أو التحقق من الأرصدة أو إرسال ETH/الرموز أو مبادلة الرموز على Uniswap أو إدارة خطافات أمان 2FA أو أي شيء يتعلق بمحفظة Elytro. تدعم المعاملات بدون رسوم غاز عبر الرعاية. لمبادلات الرموز تتحد مع مهارة swap-planner من Uniswap."
+description_ms: "Dompet kontrak pintar Ethereum EIP-4337 yang direka untuk ejen AI. Gunakan kemahiran ini apabila pengguna ingin mengurus akaun Ethereum, menyemak baki, menghantar ETH/token, menukar token di Uniswap, mengurus cangkuk keselamatan 2FA atau melakukan apa-apa dengan dompet Elytro mereka. Menyokong transaksi tanpa gas melalui penajaan. Untuk pertukaran token, bergabung dengan kemahiran swap-planner Uniswap."
+description_vi: "Ví hợp đồng thông minh Ethereum EIP-4337 thiết kế cho tác nhân AI. Dùng kỹ năng này bất cứ khi nào người dùng muốn quản lý tài khoản Ethereum, kiểm tra số dư, gửi ETH/token, hoán đổi token trên Uniswap, quản lý hook bảo mật 2FA hoặc làm bất cứ việc gì với ví Elytro. Hỗ trợ giao dịch không phí gas qua tài trợ. Để hoán đổi token, kết hợp với kỹ năng swap-planner của Uniswap."
 homepage: https://elytro.com
 metadata: {"clawdbot":{"emoji":"💎","requires":{"bins":["elytro"],"node":">=24.0.0"},"install":[{"id":"npm","kind":"npm","package":"@elytro/cli","bins":["elytro"],"label":"Install Elytro CLI (npm)"}]}}
 ---

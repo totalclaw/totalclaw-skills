@@ -1,6 +1,10 @@
 ---
 name: mindkeeper
 description: AI 大脑的时间机器 — 代理上下文文件的版本控制。当用户询问 SOUL.md、AGENTS.md、MEMORY.md 或其他代理上下文文件中的更改时使用；当他们想要撤消、回滚或比较版本时；或者当他们在进行危险编辑之前需要检查点时。
+description_en: "Time Machine for AI Brain — Versioning of agent context files. Use when users interrogate changes in SOUL.md, AGENTS.md, MEMORY.md, or other agent context files; when they want to undo, rollback, or compare versions; or when they need a checkpoint before making dangerous edits."
+description_ar: "Time Machine for AI العقل — إصدار ملفات سياق الوكيل. يُستخدم عندما يستفسر المستخدمون عن التغييرات في SOUL.md، أو AGENTS.md، أو MEMORY.md، أو ملفات سياق الوكيل الأخرى؛ عندما يريدون التراجع عن الإصدارات أو التراجع عنها أو المقارنة بينها؛ أو عندما يحتاجون إلى نقطة تفتيش قبل إجراء تعديلات خطيرة."
+description_ms: "Mesin masa AI Otak — kawalan versi fail konteks ejen. Gunakan apabila pengguna bertanya tentang perubahan dalam SOUL.md, AGENTS.md, MEMORY.md atau fail konteks ejen lain; apabila mereka ingin membatalkan, mengembalikan atau membandingkan versi; atau apabila mereka memerlukan titik semak sebelum suntingan berisiko."
+description_vi: "Cỗ máy thời gian của AI Bộ não — kiểm soát phiên bản tệp ngữ cảnh tác nhân. Dùng khi người dùng hỏi về thay đổi trong SOUL.md, AGENTS.md, MEMORY.md hoặc tệp ngữ cảnh tác nhân khác; khi họ muốn hoàn tác, khôi phục hoặc so sánh phiên bản; hoặc khi họ cần điểm kiểm tra trước khi chỉnh sửa nguy hiểm."
 version: 1.2.2
 homepage: https://github.com/seekcontext/mindkeeper
 repository: https://github.com/seekcontext/mindkeeper

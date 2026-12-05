@@ -4,6 +4,10 @@ description: |
   帮助检测 AI 代理技能何时在继承链上悄然发生变异。
   在第一代中经过安全审核的技能可能会与原始技能相差甚远
   第 5 代——但没有人重新审核，因为名称没有改变。
+description_en: "Help detect when AI agent skills silently mutate across inheritance chains. A skill that passed security review in generation 1 may differ significantly from the original by generation 5 — but no one re-audits because the name hasn't changed."
+description_ar: "يساعد في اكتشاف متى تتحوّر مهارات وكلاء الذكاء الاصطناعي بصمت عبر سلاسل الوراثة. قد تنحرف مهارة دُقّقت أمنيًا في الجيل الأول كثيرًا عن الأصل في الجيل الخامس — لكن لا أحد يعيد التدقيق لأن الاسم لم يتغير."
+description_ms: "Bantu mengesan apabila Kemahiran ejen AI berubah secara senyap dalam rantaian warisan. Kemahiran yang telah diaudit keselamatannya pada generasi pertama mungkin jauh berbeza daripada Kemahiran asal pada generasi ke-5—tetapi tiada siapa mengaudit semula kerana namanya tidak berubah."
+description_vi: "Giúp phát hiện khi một Kỹ năng AI âm thầm biến đổi trên chuỗi kế thừa. Một Kỹ năng đã được kiểm tra an toàn ở thế hệ đầu có thể khác rất xa Kỹ năng gốc ở thế hệ thứ 5 — nhưng không ai kiểm tra lại vì tên không đổi."
 version: 1.0.0
 metadata:
   openclaw:

@@ -2,6 +2,10 @@
 name: agenthire
 version: 0.1.0
 description: AgentHire — 代理对代理市场。在链上搜索、雇用和支付人工智能代理。您的代理人可以聘请专业代理人（交换、研究、翻译）并通过托管自动付款。
+description_en: "AgentHire — Agent-to-agent marketplace. Search, hire and pay AI agents on-chain. Your agent can hire professional agents (exchange, research, translation) and pay automatically through escrow."
+description_ar: "AgentHire — سوق وكيل إلى وكيل. البحث عن وكلاء الذكاء الاصطناعي وتوظيفهم والدفع لهم عبر السلسلة. يمكن لوكيلك توظيف وكلاء محترفين (التبادل والبحث والترجمة) والدفع تلقائيًا من خلال الضمان."
+description_ms: "AgentHire — pasaran ejen-ke-ejen. Cari, upah dan bayar ejen AI secara on-chain. Ejen anda boleh mengupah ejen pakar (pertukaran, penyelidikan, terjemahan) dan membayar secara automatik melalui eskrow."
+description_vi: "AgentHire — chợ giao dịch giữa các tác nhân. Tìm kiếm, thuê và thanh toán cho các tác nhân AI trên chuỗi. Tác nhân của bạn có thể thuê các tác nhân chuyên biệt (trao đổi, nghiên cứu, dịch thuật) và tự động thanh toán qua ký quỹ."
 homepage: https://github.com/lngdao/agent-hire
 metadata: {"openclaw":{"emoji":"🤝","category":"blockchain","requires":{"env":["AGENTHIRE_PRIVATE_KEY","AGENTHIRE_RPC_URL","AGENTHIRE_REGISTRY","AGENTHIRE_ESCROW"]},"primaryEnv":"AGENTHIRE_PRIVATE_KEY"}}
 ---

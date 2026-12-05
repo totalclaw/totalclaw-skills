@@ -8,6 +8,10 @@ description: |
   要求提供项目概述/仪表板。从对话中捕获任务，
   将它们组织成项目、跟踪进度并为当地看板提供服务
   仪表板。
+description_en: "Natural language task and project management. Use when the user talks about things they need to do, projects they're working on, tasks, deadlines, or asks for a project overview/dashboard. Capture tasks from conversation, organize them into projects, track progress, and serve a local kanban dashboard."
+description_ar: "إدارة المهام والمشاريع باللغة الطبيعية. استخدمها عندما يتحدث المستخدم عما يحتاج إلى فعله، أو المشاريع التي يعمل عليها، أو المهام، أو المواعيد النهائية، أو يطلب نظرة عامة/لوحة للمشروع. التقط المهام من المحادثة، نظمها في مشاريع، تتبع التقدم، وقدّم لوحة كانبان محلية."
+description_ms: "Pengurusan tugas dan projek dalam bahasa semula jadi. Apabila pengguna bercakap tentang perkara yang perlu mereka lakukan, projek yang sedang mereka uruskan, tugas, tarikh akhir atau meminta gambaran keseluruhan/papan pemuka projek. Tangkap tugas daripada Sembang, susun menjadi projek, jejak kemajuan dan sediakan papan pemuka kanban tempatan."
+description_vi: "Quản lý nhiệm vụ và dự án bằng ngôn ngữ tự nhiên. Sử dụng khi người dùng nói về những việc họ cần làm, dự án họ đang xử lý, nhiệm vụ, thời hạn hoặc yêu cầu tổng quan/bảng điều khiển dự án. Ghi lại nhiệm vụ từ Trò chuyện, sắp xếp thành dự án, theo dõi tiến độ và phục vụ bảng điều khiển kanban cục bộ."
 license: Complete terms in LICENSE.txt
 ---
 

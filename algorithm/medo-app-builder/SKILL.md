@@ -1,6 +1,10 @@
 ---
 name: medo-app-builder
 description: 使用自然语言指令在百度 Medo 平台上创建、修改、生成和部署网站、Web 应用程序、仪表板、SaaS 产品、内部工具、交互式网页、微信小程序、游戏。
+description_en: "Use natural language instructions to create, modify, generate and deploy websites, web applications, dashboards, SaaS products, internal tools, interactive web pages, WeChat applets, and games on the Baidu Medo platform."
+description_ar: "استخدم تعليمات اللغة الطبيعية لإنشاء وتعديل وإنشاء ونشر مواقع الويب وتطبيقات الويب ولوحات المعلومات ومنتجات SaaS والأدوات الداخلية وصفحات الويب التفاعلية وتطبيقات WeChat والألعاب على منصة Baidu Medo."
+description_ms: "Cipta, ubah suai, jana dan gunakan laman web, aplikasi web, papan pemuka, produk SaaS, alat dalaman, halaman web interaktif, mini program WeChat dan permainan pada platform Baidu Medo menggunakan arahan bahasa semula jadi."
+description_vi: "Tạo, sửa đổi, tạo và triển khai trang web, ứng dụng web, bảng điều khiển, sản phẩm SaaS, công cụ nội bộ, trang web tương tác, tiểu chương trình WeChat, trò chơi trên nền tảng Baidu Medo bằng hướng dẫn ngôn ngữ tự nhiên."
 metadata: { "openclaw": {"requires": { "bins": ["python3"], "env":["MEDO_API_KEY"]},"primaryEnv":"MEDO_API_KEY" } }
 ---
 

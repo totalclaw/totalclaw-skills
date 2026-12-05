@@ -1,6 +1,10 @@
 ---
 name: lmfiles
 description: 将文件上传到 lmfiles.com 并通过 API 返回公共下载链接。当用户需要基于 CLI 的文件托管、快速共享链接、机器人可访问的文件上传、使用引导令牌注册帐户、文件元数据查找、列出帐户文件或删除上传的文件时使用。
+description_en: "Upload the file to lmfiles.com and return the public download link via API. Used when a user needs CLI based file hosting, fast sharing links, bot-accessible file uploads, account registration with bootstrap tokens, file metadata lookup, listing account files, or deleting uploaded files."
+description_ar: "قم بتحميل الملف على lmfiles.com وأعد رابط التنزيل العام عبر API. يُستخدم عندما يحتاج المستخدم إلى استضافة ملفات مستندة إلى CLI، أو روابط مشاركة سريعة، أو تحميلات ملفات يمكن الوصول إليها بواسطة الروبوت، أو تسجيل الحساب باستخدام الرموز المميزة للتمهيد، أو البحث عن بيانات تعريف الملف، أو إدراج ملفات الحساب، أو حذف الملفات التي تم تحميلها."
+description_ms: "Muat naik fail ke lmfiles.com dan kembalikan pautan muat turun awam melalui API. Gunakan apabila pengguna memerlukan pengehosan fail berdasarkan CLI, pautan kongsi pantas, muat naik fail yang boleh diakses bot, pendaftaran akaun menggunakan token panduan, carian metadata fail, senarai fail akaun atau pemadaman fail yang dimuat naik."
+description_vi: "Tải tệp lên lmfiles.com và trả về liên kết tải xuống công khai qua API. Dùng khi người dùng cần lưu trữ tệp dựa trên CLI, liên kết chia sẻ nhanh, tải tệp lên mà bot có thể truy cập, đăng ký tài khoản bằng mã thông báo hướng dẫn, tra cứu siêu dữ liệu tệp, liệt kê tệp của tài khoản hoặc xóa tệp đã tải lên."
 
 ---
 

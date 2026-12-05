@@ -1,6 +1,10 @@
 ---
 name: claude-usage-cli
 description: 从命令行查询 Claude API 使用情况和成本报告。管理 API 密钥的安全 macOS 钥匙串存储。表/JSON 输出。
+description_en: "Query Claude API usage and cost reports from the command line. Manage the security of API keys in macOS keychain storage. Table/JSON output."
+description_ar: "الاستعلام Claude API تقارير الاستخدام والتكلفة من سطر الأوامر. إدارة أمان مفاتيح API في وحدة تخزين سلسلة المفاتيح macOS. جدول/JSON الإخراج."
+description_ms: "Tanya laporan penggunaan dan kos Claude API dari baris arahan. Urus storan rantai kunci macOS yang selamat untuk kunci API. Output jadual/JSON."
+description_vi: "Truy vấn báo cáo sử dụng và chi phí Claude API từ dòng lệnh. Quản lý lưu trữ macOS keychain an toàn cho khóa API. Đầu ra bảng/JSON."
 metadata: {"clawdbot":{"emoji":"📊","os":["macos"],"requires":{"bins":["claude-usage","node"]},"install":[{"id":"npm","kind":"shell","command":"npm install -g claude-usage-cli","bins":["claude-usage"],"label":"Install claude-usage-cli via npm"}],"source":"https://github.com/cyberash-dev/claude-usage-cli"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: ask-a-human
 description: 当不确定主观决定时，请求随机的人做出判断。关于语气、风格、道德和现实检查的众包意见。严重 - 响应需要几分钟到几小时（或者可能永远不会到达）。
+description_en: "When unsure about a subjective decision, ask a random person to make a judgment call. Crowdsourced opinions on tone, style, ethics and reality checks. Critical - Response takes anywhere from a few minutes to a few hours (or may never arrive)."
+description_ar: "عندما لا تكون متأكدًا من قرار شخصي، اطلب من شخص عشوائي أن يصدر حكمًا. آراء جماعية حول اللهجة والأسلوب والأخلاق والتحقق من الواقع. حرجة - تستغرق الاستجابة من بضع دقائق إلى بضع ساعات (أو قد لا تصل أبدًا)."
+description_ms: "Apabila tidak pasti tentang keputusan subjektif, minta orang rawak membuat penilaian. Pendapat ramai tentang nada, gaya, moral dan semakan realiti. Serius - respons mengambil masa beberapa minit hingga beberapa jam (atau mungkin tidak tiba langsung)."
+description_vi: "Khi không chắc chắn về quyết định chủ quan, hãy yêu cầu người ngẫu nhiên đưa ra phán đoán. Ý kiến đám đông về giọng điệu, phong cách, đạo đức và kiểm tra thực tế. Nghiêm trọng - phản hồi mất vài phút đến vài giờ (hoặc có thể không bao giờ đến)."
 metadata:
   openclaw:
     emoji: "🙋"

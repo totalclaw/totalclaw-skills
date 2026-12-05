@@ -1,6 +1,10 @@
 ---
 name: dyson-cli
 description: 通过本地 MQTT 控制戴森空气净化器、风扇和加热器。当需要控制戴森设备、调节风扇速度、设置温度/热量、启用振荡或检查室温/湿度时使用。需要与设备位于同一 WiFi 网络上。
+description_en: "Control Dyson air purifiers, fans and heaters via native MQTT. Use when you need to control your Dyson device, adjust fan speed, Settings temperature/heat, enable oscillation or check room temperature/humidity. Requires to be on the same WiFi network as the device."
+description_ar: "تحكم في أجهزة تنقية الهواء والمراوح والسخانات من دايسون عبر تقنية MQTT الأصلية. استخدمه عندما تحتاج إلى التحكم في جهاز Dyson الخاص بك، أو ضبط سرعة المروحة، الإعدادات درجة الحرارة/الحرارة، أو تمكين التذبذب أو التحقق من درجة حرارة/رطوبة الغرفة. يتطلب أن تكون على نفس شبكة WiFi مثل الجهاز."
+description_ms: "Kawal penulen udara, kipas dan pemanas Dyson melalui MQTT setempat. Gunakan apabila perlu mengawal peranti Dyson, melaraskan kelajuan kipas, Tetapan suhu/haba, dayakan ayunan atau semak suhu/kelembapan bilik. Memerlukan sambungan pada rangkaian WiFi yang sama dengan peranti."
+description_vi: "Điều khiển máy lọc không khí, quạt và máy sưởi Dyson thông qua MQTT cục bộ. Sử dụng khi cần điều khiển thiết bị Dyson, điều chỉnh tốc độ quạt, Cài đặt nhiệt độ/nhiệt, bật dao động hoặc kiểm tra nhiệt độ/độ ẩm phòng. Yêu cầu cùng mạng WiFi với thiết bị."
 
 ---
 

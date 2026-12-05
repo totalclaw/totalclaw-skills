@@ -1,6 +1,10 @@
 ---
 name: achievement-qztc
 description: 课程目标达成情况分析表生成工具。根据Excel学生数据替换Word模板中的课程目标达成情况，生成新的分析表。
+description_en: "Course goal achievement analysis table generation tool. Replace the course goal achievement status in the Word template based on the Excel student data and generate a new analysis table."
+description_ar: "أداة إنشاء جدول تحليل تحقيق أهداف الدورة. استبدل حالة إنجاز هدف الدورة التدريبية في قالب Word بناءً على بيانات الطالب في برنامج Excel وقم بإنشاء جدول تحليل جديد."
+description_ms: "Alat penjanaan jadual analisis pencapaian sasaran kursus. Gantikan pencapaian sasaran kursus dalam templat Word berdasarkan data pelajar Excel untuk menjana jadual analisis baharu."
+description_vi: "Công cụ tạo bảng phân tích mức độ đạt mục tiêu khóa học. Thay thế mục tiêu đạt được trong mẫu Word bằng dữ liệu học sinh từ Excel, tạo bảng phân tích mới."
 ---
 
 # 课程目标达成情况分析表生成工具（QZTC版）

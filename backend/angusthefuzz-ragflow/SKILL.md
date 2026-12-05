@@ -1,6 +1,10 @@
 ---
 name: ragflow
 description: 用于 RAG 操作的通用 Ragflow API 客户端。创建数据集、上传文档、针对知识库运行聊天查询。自托管 RAG 平台集成。
+description_en: "Universal Ragflow API client for RAG operations. Create datasets, upload documents, run chat queries against knowledge bases. Self-hosted RAG platform integration."
+description_ar: "عميل Ragflow API عام لعمليات RAG. إنشاء مجموعات البيانات، ورفع المستندات، وتشغيل استعلامات الدردشة على قواعد المعرفة. تكامل مع منصة RAG ذاتية الاستضافة."
+description_ms: "Klien API Ragflow generik untuk operasi RAG. Cipta set data, muat naik dokumen, jalankan pertanyaan sembang terhadap pangkalan pengetahuan. Integrasi platform RAG yang dihoskan sendiri."
+description_vi: "Client API Ragflow phổ dụng cho các thao tác RAG. Tạo bộ dữ liệu, tải lên tài liệu, chạy truy vấn trò chuyện với cơ sở tri thức. Tích hợp nền tảng RAG tự lưu trữ."
 version: 1.0.2
 author: Ania
 env:

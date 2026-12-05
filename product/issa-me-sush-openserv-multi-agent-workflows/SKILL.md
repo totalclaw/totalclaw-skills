@@ -2,6 +2,10 @@
 name: openserv-multi-agent-workflows
 description: |
   在 OpenServ 平台上协同工作的多代理工作流程示例。涵盖代理发现、多代理工作区、任务依赖关系以及使用平台客户端的工作流程编排。阅读 Reference.md 以获取完整的 API 参考。阅读 openserv-agent-sdk 和 openserv-client 以构建和运行代理。
+description_en: "Multi-agent workflow example working together on the OpenServ platform. Covers agent discovery, multi-agent workspaces, task dependencies, and workflow orchestration using the platform client. Read Reference.md for the full API reference. Read openserv-agent-sdk and openserv-client to build and run agents."
+description_ar: "أمثلة لسير عمل متعدد الوكلاء يعملون معًا على منصة OpenServ. تغطي اكتشاف الوكلاء ومساحات العمل متعددة الوكلاء وتبعيات المهام وتنسيق سير العمل باستخدام عميل المنصة. اقرأ Reference.md للحصول على مرجع API الكامل. اقرأ openserv-agent-sdk وopenserv-client لبناء الوكلاء وتشغيلهم."
+description_ms: "Contoh Aliran Kerja berbilang ejen bekerjasama pada platform OpenServ. Merangkumi penemuan ejen, Ruang Kerja berbilang ejen, kebergantungan tugas dan orkestrasi Aliran Kerja menggunakan klien platform. Baca Reference.md untuk rujukan API penuh. Baca openserv-agent-sdk dan openserv-client untuk membina dan menjalankan ejen."
+description_vi: "Ví dụ về Quy trình trình đa đại lý phối hợp trên nền tảng OpenServ. Bao gồm khám phá đại lý, Không gian làm việc đa đại lý, phụ thuộc tác vụ và điều phối Quy trình trình bằng ứng dụng khách nền tảng. Đọc Reference.md để có tham chiếu API đầy đủ. Đọc openserv-agent-sdk và openserv-client để xây dựng và chạy đại lý."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: internet-lookup-verifier
 description: 在回答问题之前通过互联网查找来验证信息。
+description_en: "Verify the information by doing an Internet search before answering the question."
+description_ar: "تأكد من المعلومات عن طريق إجراء بحث على الإنترنت قبل الإجابة على السؤال."
+description_ms: "Sahkan maklumat melalui carian internet sebelum menjawab soalan."
+description_vi: "Xác minh thông tin bằng cách tìm kiếm trên internet trước khi trả lời."
 
 ---
 # Internet Lookup Verifier

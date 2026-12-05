@@ -1,6 +1,10 @@
 ---
 name: tradekix
 description: 通过 Tradekix API 查询金融市场数据 — 股票价格、加密货币、外汇、指数、市场新闻、收益、经济事件、国会交易和社会情绪。当用户询问市场、股票价格、交易数据、经济日历或财经新闻时使用。还处理 API 密钥注册和升级到 Pro。
+description_en: "Query financial market data with Tradekix API — stock prices, cryptocurrencies, forex, indices, market news, earnings, economic events, congressional transactions and social sentiment. Used when users ask about markets, stock prices, trading data, economic calendars, or financial news. Also handles API key registration and upgrading to Pro."
+description_ar: "استعلم عن بيانات السوق المالية باستخدام Tradekix API — أسعار الأسهم والعملات المشفرة والعملات الأجنبية والمؤشرات وأخبار السوق والأرباح والأحداث الاقتصادية ومعاملات الكونجرس والميول الاجتماعية. يُستخدم عندما يسأل المستخدمون عن الأسواق، أو أسعار الأسهم، أو بيانات التداول، أو التقويمات الاقتصادية، أو الأخبار المالية. يتعامل أيضًا مع تسجيل المفتاح API والترقية إلى Pro."
+description_ms: "Kueri data pasaran kewangan melalui Tradekix API — harga saham, kripto, forex, indeks, berita pasaran, pendapatan, peristiwa ekonomi, dagangan Kongres dan sentimen sosial. Gunakan apabila pengguna bertanya tentang pasaran, harga saham, data dagangan, kalendar ekonomi atau berita kewangan. Turut mengendalikan pendaftaran kunci API dan naik taraf ke Pro."
+description_vi: "Truy vấn dữ liệu thị trường tài chính qua Tradekix API — giá cổ phiếu, tiền mã hóa, ngoại hối, chỉ số, tin tức thị trường, thu nhập, sự kiện kinh tế, giao dịch quốc hội và tâm lý xã hội. Sử dụng khi người dùng hỏi về thị trường, giá cổ phiếu, dữ liệu giao dịch, lịch kinh tế hoặc tin tức tài chính. Cũng xử lý đăng ký khóa API và nâng cấp lên Pro."
 
 ---
 

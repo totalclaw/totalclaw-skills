@@ -4,6 +4,14 @@ description: |
   跨平台 LLM 代理的代理技能 (SKILL.md) 构建者、审核者和改进者。
   用于“基本”、“建立技能”、“创造技能”、“提高技能”、“审核技能”、
   “技能回顾”，或任何 SKILL.md 问题。遵循 Agentskills.io 标准。
+description_en: >-
+  Builder, reviewer, and improver of agent skills (SKILL.md) for cross-platform LLM agents. Use for "basics", "build a skill", "create a skill", "improve a skill", "review a skill", "skill review", or any SKILL.md question. Follows the Agentskills.io standard.
+description_ar: >-
+  منشئ مهارات الوكلاء (SKILL.md) ومراجعها ومحسّنها لوكلاء LLM عبر المنصات. يُستخدم لـ "أساسي" أو "إنشاء مهارة" أو "ابتكار مهارة" أو "تحسين مهارة" أو "مراجعة مهارة" أو "استعراض مهارة" أو أي مسألة تتعلق بـ SKILL.md. يتبع معيار Agentskills.io.
+description_ms: >-
+  Pembina, penyemak dan penambah baik Kemahiran (SKILL.md) proksi LLM merentas platform. Digunakan untuk "asas", "bina Kemahiran", "cipta Kemahiran", "tingkatkan Kemahiran", "semak Kemahiran", "semakan Kemahiran", atau sebarang isu SKILL.md. Ikut standard Agentskills.io.
+description_vi: >-
+  Người xây dựng, người đánh giá và người cải tiến Kỹ năng (SKILL.md) cho tác nhân LLM đa nền tảng. Dùng cho "cơ bản", "tạo Kỹ năng", "sáng tạo Kỹ năng", "cải thiện Kỹ năng", "đánh giá Kỹ năng", "xem lại Kỹ năng" hoặc bất kỳ vấn đề nào về SKILL.md. Tuân theo tiêu chuẩn Agentskills.io.
 
 ---
 

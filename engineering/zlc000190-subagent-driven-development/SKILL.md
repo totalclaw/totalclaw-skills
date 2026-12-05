@@ -1,6 +1,10 @@
 ---
 name: subagent-driven-development
 description: 在当前会话中执行具有独立任务的实施计划时使用
+description_en: "Used when executing an implementation plan with independent tasks in the current Session"
+description_ar: "يُستخدم عند تنفيذ خطة تنفيذ بمهام مستقلة في جلسة الحالي"
+description_ms: "Gunakan apabila melaksanakan pelan pelaksanaan dengan tugasan bebas dalam Sesi semasa"
+description_vi: "Dùng khi thực hiện kế hoạch triển khai có nhiệm vụ độc lập trong Phiên hiện tại"
 
 ---
 

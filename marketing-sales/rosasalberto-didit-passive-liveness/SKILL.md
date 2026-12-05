@@ -6,6 +6,10 @@ description: |
   存在、实施反欺骗或使用 Didit 执行被动活体检测。
   无需用户交互即可分析单个图像。返回活跃度分数、面部质量、
   和亮度指标。检测演示攻击和重复面孔。
+description_en: "Integrate the Didit Passive Liveness standalone API to verify that a user is actually present. Use when users want to check liveness, detect spoofing attempts, verify real-person presence, implement anti-spoofing, or perform passive liveness detection with Didit. Analyzes a single image without user interaction. Returns liveness score, face quality, and brightness metrics. Detects presentation attacks and duplicate faces."
+description_ar: "دمج Didit Passive Liveness المستقل API للتحقق من وجود المستخدم فعليًا. يُستخدم عندما يريد المستخدم فحص الحيوية، أو كشف محاولات الانتحال، أو التحقق من وجود شخص حقيقي، أو تنفيذ مكافحة الانتحال، أو إجراء كشف الحيوية السلبي باستخدام Didit. يحلل صورة واحدة دون تفاعل المستخدم. يعيد درجة الحيوية وجودة الوجه ومقاييس السطوع. يكشف هجمات العرض والوجوه المكررة."
+description_ms: "Integrasikan Didit Passive Liveness API kendiri untuk mengesahkan sama ada pengguna benar-benar hadir. Gunakan apabila pengguna ingin menyemak keaktifan, mengesan percubaan penipuan, mengesahkan kehadiran manusia, melaksanakan anti penipuan atau melakukan pengesanan keaktifan pasif menggunakan Didit. Menganalisis satu imej tanpa interaksi pengguna. Mengembalikan skor keaktifan, kualiti muka dan metrik kecerahan. Mengesan serangan persembahan dan muka berulang."
+description_vi: "Tích hợp Didit Passive Liveness độc lập API để xác minh người dùng thực sự hiện diện. Sử dụng khi người dùng muốn kiểm tra liveness, phát hiện nỗ lực giả mạo, xác minh người thật hiện diện, triển khai chống giả mạo hoặc thực hiện phát hiện liveness thụ động bằng Didit. Phân tích một hình ảnh duy nhất mà không cần tương tác của người dùng. Trả về điểm liveness, chất lượng khuôn mặt và chỉ số độ sáng. Phát hiện tấn công trình diễn và khuôn mặt trùng lặp."
 version: 1.2.0
 metadata:
   openclaw:

@@ -2,6 +2,14 @@
 name: solo-audit
 description: |
   健康检查知识库，了解断开的链接、缺失的标题、标签不一致和覆盖范围差距。当用户说“审核 KB”、“检查 frontmatter”、“查找损坏的链接”、“标签清理”或“知识库质量”时使用。请勿用于 SEO 审核（使用 /seo-audit）或代码审查。
+description_en: >-
+  Health-check the knowledge base for broken links, missing headers, inconsistent tags, and coverage gaps. Use when users say "audit KB", "check frontmatter", "find broken links", "tag cleanup", or "knowledge base quality". Do not use for SEO audits (use /seo-audit) or code review.
+description_ar: >-
+  قاعدة معرفة فحص الصحة للروابط المعطلة، والعناوين المفقودة، والوسوم غير المتسقة، وفجوات التغطية. استخدمها عندما يقول المستخدم "دقق قاعدة المعرفة"، أو "تحقق من frontmatter"، أو "ابحث عن الروابط المعطلة"، أو "تنظيف الوسوم"، أو "جودة قاعدة المعرفة". لا تستخدمها لتدقيق SEO (استخدم /seo-audit) أو مراجعة الكود.
+description_ms: >-
+  Semak kesihatan pangkalan pengetahuan untuk pautan terputus, tajuk hilang, tag tidak konsisten dan jurang liputan. Gunakan apabila pengguna berkata "audit KB", "semak frontmatter", "cari pautan rosak", "pembersihan tag" atau "kualiti pangkalan pengetahuan". Jangan gunakan untuk audit SEO (guna /seo-audit) atau semakan kod.
+description_vi: >-
+  Kiểm tra sức khỏe cơ sở tri thức, tìm liên kết hỏng, tiêu đề thiếu, thẻ không nhất quán và khoảng trống phạm vi. Dùng khi người dùng nói "kiểm duyệt KB", "kiểm tra frontmatter", "tìm liên kết hỏng", "dọn thẻ" hoặc "chất lượng cơ sở tri thức". Không dùng cho kiểm duyệt SEO (dùng /seo-audit) hoặc kiểm duyệt mã.
 license: MIT
 metadata:
   author: fortunto2

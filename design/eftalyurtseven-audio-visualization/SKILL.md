@@ -1,6 +1,10 @@
 ---
 name: audio-visualization
 description: "使用每个::sense AI 生成音频可视化视频。从音频文件创建波形、频谱分析仪、粒子效果、3D 可视化和节拍同步动画。"
+description_en: "Use per::sense AI to generate audio visualization videos. Create waveforms, spectrum analyzers, particle effects, 3D visualizations and beat-synced animations from audio files."
+description_ar: "استخدم per::sense AI لإنشاء مقاطع فيديو مرئية صوتية. قم بإنشاء أشكال موجية، ومحللات الطيف، وتأثيرات الجسيمات، والمرئيات ثلاثية الأبعاد، والرسوم المتحركة المتزامنة من الملفات الصوتية."
+description_ms: "Jana video visualisasi audio dengan setiap::sense AI. Cipta bentuk gelombang, penganalisis spektrum, kesan zarah, visualisasi 3D dan animasi segerak rentak daripada fail audio."
+description_vi: "Tạo video trực quan hóa âm thanh bằng AI của mỗi::sense. Tạo dạng sóng, máy phân tích phổ, hiệu ứng hạt, trực quan hóa 3D và hoạt ảnh đồng bộ nhịp từ tệp âm thanh."
 metadata:
   author: eachlabs
   version: "1.0"

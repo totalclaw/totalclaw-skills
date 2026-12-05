@@ -1,6 +1,10 @@
 ---
 name: localsend
 description: 使用 LocalSend 协议向附近的设备发送和接收文件。使用 /localsend 触发以获得带有真正内联按钮的交互式 Telegram 菜单 - 设备发现、文件发送、文本发送和接收。
+description_en: "Send and receive files to nearby devices using the LocalSend protocol. Use the /localsend trigger to get an interactive Telegram menu with real inline buttons - device discovery, file sending, text sending and receiving."
+description_ar: "إرسال واستقبال الملفات إلى الأجهزة القريبة باستخدام بروتوكول LocalSend. استخدم المشغل /localsend للحصول على قائمة Telegram تفاعلية تحتوي على أزرار مضمّنة حقيقية - اكتشاف الجهاز، وإرسال الملفات، وإرسال الرسائل النصية واستلامها."
+description_ms: "Hantar dan terima fail ke peranti berdekatan menggunakan protokol LocalSend. Gunakan /localsend untuk mencetuskan menu Telegram interaktif dengan butang sebaris sebenar - penemuan peranti, penghantaran fail, penghantaran teks dan penerimaan."
+description_vi: "Gửi và nhận tệp với các thiết bị gần đó bằng giao thức LocalSend. Dùng /localsend để kích hoạt menu Telegram tương tác với các nút nội tuyến thực sự - khám phá thiết bị, gửi tệp, gửi văn bản và nhận."
 metadata:
   openclaw:
     emoji: "📡"

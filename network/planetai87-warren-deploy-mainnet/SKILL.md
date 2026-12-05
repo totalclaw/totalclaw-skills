@@ -1,6 +1,10 @@
 ---
 name: warren-deploy
 description: 使用 SSTORE2 在 MegaETH 主网上永久部署网站和文件。代理商使用自己的钱包并支付汽油费。
+description_en: "Use SSTORE2 to permanently deploy websites and files on the MegaETH mainnet. Agents use their own wallets and pay for gas."
+description_ar: "استخدم SSTORE2 لنشر مواقع الويب والملفات بشكل دائم على شبكة MegaETH الرئيسية. يستخدم الوكلاء محافظهم الخاصة ويدفعون ثمن الغاز."
+description_ms: "Gunakan SSTORE2 untuk menggunakan laman web dan fail secara kekal di rangkaian utama MegaETH. Ejen menggunakan dompet sendiri dan membayar yuran gas."
+description_vi: "Triển khai vĩnh viễn trang web và tệp trên mạng chính MegaETH bằng SSTORE2. Tác nhân dùng ví riêng và trả phí gas."
 metadata: {"openclaw":{"emoji":"⛓️","homepage":"https://thewarren.app","source":"https://github.com/planetai87/warren-tools","requires":{"anyBins":["node"],"env":["PRIVATE_KEY"]},"primaryEnv":"PRIVATE_KEY"}}
 user-invocable: true
 ---

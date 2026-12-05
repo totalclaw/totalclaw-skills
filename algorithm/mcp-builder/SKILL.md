@@ -2,6 +2,10 @@
 name: mcp-builder
 description: |
   创建高质量 MCP（模型上下文协议）服务器的指南，使 LLM 能够通过精心设计的工具与外部服务交互。在构建 MCP 服务器以集成外部 API 或服务时使用，无论是使用 Python (FastMCP) 还是 Node/TypeScript (MCP SDK)。
+description_en: "A guide to creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external API or services, whether using Python (FastMCP) or Node/TypeScript (MCP SDK)."
+description_ar: "دليل إنشاء خوادم MCP عالية الجودة (بروتوكول سياق النموذج) تمكّن LLM من التفاعل مع الخدمات الخارجية عبر أدوات مصممة بعناية. يُستخدم عند بناء خادم MCP لتكامل API أو خدمة خارجية، سواء باستخدام Python (FastMCP) أو Node/TypeScript (MCP SDK)."
+description_ms: "Panduan mencipta pelayan MCP (Protokol Konteks Model) berkualiti tinggi yang membolehkan LLM berinteraksi dengan perkhidmatan luaran melalui alat yang direka dengan teliti. Gunakan semasa membina pelayan MCP untuk menyepadukan API atau perkhidmatan luaran, sama ada menggunakan Python (FastMCP) atau Node/TypeScript (MCP SDK)."
+description_vi: "Hướng dẫn tạo máy chủ MCP (Model Context Protocol) chất lượng cao, cho phép LLM tương tác với dịch vụ bên ngoài qua các công cụ được thiết kế cẩn thận. Sử dụng khi xây dựng máy chủ MCP để tích hợp API hoặc dịch vụ bên ngoài, dù dùng Python (FastMCP) hay Node/TypeScript (MCP SDK)."
 license: Complete terms in LICENSE.txt
 ---
 

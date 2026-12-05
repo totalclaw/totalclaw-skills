@@ -2,6 +2,10 @@
 name: hippius
 description: |
   Bittensor Subnet 75 上的 Hippius 去中心化存储 — 上传文件、查询存储、通过 S3 兼容的 API 管理存储桶。当用户要求上传到 Hippius、检查存储状态、设置 Hippius 凭据、列出存储桶/文件或询问 IPFS 与 S3 选项时使用。
+description_en: "Hippius decentralized storage on Bittensor Subnet 75 — upload files, query storage, and manage buckets via an S3-compatible API. Use when users ask to upload to Hippius, check storage status, set up Hippius credentials, list buckets/files, or ask about IPFS vs S3 options."
+description_ar: "Hippius للتخزين اللامركزي على Bittensor Subnet 75 — ارفع الملفات، واستعلم عن التخزين، وأدر الحزم عبر API المتوافق مع S3. استخدمه عندما يطلب المستخدم الرفع إلى Hippius، أو التحقق من حالة التخزين، أو إعداد بيانات اعتماد Hippius، أو سرد الحزم/الملفات، أو السؤال عن خيارات IPFS مقابل S3."
+description_ms: "Storan terdesentralisasi Hippius pada Bittensor Subnet 75 — muat naik fail, pertanyaan storan, urus baldi melalui API serasi S3. Gunakan apabila pengguna meminta untuk memuat naik ke Hippius, menyemak status storan, Tetapan kelayakan Hippius, menyenaraikan baldi/fail atau bertanya tentang pilihan IPFS dan S3."
+description_vi: "Lưu trữ phi tập trung Hippius trên Bittensor Subnet 75 — tải tệp lên, truy vấn lưu trữ, quản lý nhóm lưu trữ qua API tương thích S3. Sử dụng khi người dùng yêu cầu tải lên Hippius, kiểm tra trạng thái lưu trữ, Cài đặt thông tin xác thực Hippius, liệt kê nhóm lưu trữ/tệp hoặc hỏi về tùy chọn IPFS và S3."
 
 ---
 

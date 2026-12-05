@@ -1,6 +1,10 @@
 ---
 name: wikidata-query-skill
 description: 将自然语言问题转换为 Wiki 数据的 SPARQL 查询并生成漂亮的 HTML 结果页面。使用简单的英语提示查询维基数据知识库。
+description_en: "Convert natural language questions into SPARQL queries on Wiki data and generate beautiful HTML result pages. Query the Wikidata knowledge base using plain English prompts."
+description_ar: "قم بتحويل أسئلة اللغة الطبيعية إلى استعلامات SPARQL على بيانات Wiki وقم بإنشاء صفحات نتائج HTML جميلة. استعلم عن قاعدة معارف ويكي بيانات باستخدام المطالبات الإنجليزية البسيطة."
+description_ms: "Tukar soalan bahasa semula jadi kepada pertanyaan SPARQL untuk data Wiki dan jana halaman hasil HTML yang cantik. Pertanyaan pangkalan pengetahuan Wikidata menggunakan gesaan bahasa Inggeris mudah."
+description_vi: "Chuyển câu hỏi ngôn ngữ tự nhiên thành truy vấn SPARQL cho dữ liệu Wiki và tạo trang kết quả HTML đẹp mắt. Truy vấn cơ sở tri thức Wikidata bằng lời nhắc tiếng Anh đơn giản."
 
 ---
 

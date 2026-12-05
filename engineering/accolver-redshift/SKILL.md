@@ -2,6 +2,10 @@
 name: redshift
 description: |
   使用 Redshift CLI (https://redshiftapp.com) 管理应用程序机密 — 基于 Nostr 构建的分散式加密机密管理。在设置、获取、删除、列出、上传或下载机密、将机密注入命令、配置项目/环境或使用 Nostr 密钥进行身份验证时使用。涵盖 redshift 秘密、redshift 运行、redshift 设置、redshift 登录和相关命令。
+description_en: "Use Redshift CLI (https://redshiftapp.com) to manage application secrets — decentralized encrypted secret management built on Nostr. Use when setting up, getting, deleting, listing, uploading or downloading secrets, injecting secrets into commands, configuring projects/environments, or authenticating with Nostr keys. Covers redshift secret, redshift run, redshift setup, redshift login, and related commands."
+description_ar: "استخدم Redshift CLI (https://redshiftapp.com) لإدارة أسرار التطبيق — إدارة أسرار مشفرة لامركزية مبنية على Nostr. استخدمه عند إعداد الأسرار أو جلبها أو حذفها أو سردها أو رفعها أو تنزيلها، أو حقن الأسرار في الأوامر، أو تهيئة المشروع/البيئة، أو المصادقة بمفاتيح Nostr. يغطي أوامر redshift secrets وredshift run وredshift setup وredshift login والأوامر ذات الصلة."
+description_ms: "Gunakan Redshift CLI (https://redshiftapp.com) aplikasi pengurusan rahsia — pengurusan rahsia penyulitan terdesentralisasi yang dibina atas Nostr. Gunakan semasa Tetapan, mendapatkan, memadam, menyenaraikan, memuat naik atau memuat turun rahsia, menyuntik rahsia ke dalam arahan, mengkonfigurasi projek/persekitaran atau mengesahkan dengan kunci Nostr. Merangkumi rahsia redshift, larian redshift, Tetapan redshift, log masuk redshift dan arahan berkaitan."
+description_vi: "Sử dụng Redshift CLI (https://redshiftapp.com) ứng dụng quản lý bí mật — quản lý bí mật mã hóa phi tập trung xây dựng trên Nostr. Dùng khi Cài đặt, lấy, xóa, liệt kê, tải lên hoặc tải xuống bí mật, chèn bí mật vào lệnh, cấu hình dự án/môi trường hoặc xác thực bằng khóa Nostr. Bao gồm redshift secrets, redshift run, redshift Cài đặt, redshift login và các lệnh liên quan."
 homepage: https://redshiftapp.com
 metadata:
   {

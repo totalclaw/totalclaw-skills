@@ -1,6 +1,10 @@
 ---
 name: cartogopher
 description: 设置 CartoGopher AI 原生代码智能。获取 7 天免费试用 API 密钥并自动配置 MCP 服务器。
+description_en: "Settings CartoGopher AI native code intelligence. Get a 7-day free trial of the API key and automatically configure your MCP server."
+description_ar: "الإعدادات ذكاء الكود الأصلي لـ CartoGopher AI. احصل على نسخة تجريبية مجانية مدتها 7 أيام من المفتاح API وقم بتكوين خادم MCP تلقائيًا."
+description_ms: "Tetapan CartoGopher AI kod asli pintar. Dapatkan percubaan percuma 7 hari API kunci dan konfigurasi automatik pelayan MCP."
+description_vi: "Cài đặt CartoGopher AI mã thông minh gốc. Dùng thử miễn phí 7 ngày API khóa và tự động cấu hình máy chủ MCP."
 homepage: https://cartogopher.com
 emoji: 🦞
 metadata:

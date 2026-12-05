@@ -7,6 +7,10 @@ description: |
   当您需要在安装前审核安全技能时使用，
   根据代理技能标准验证技能包，
   或确保您的技能遵循最佳实践。
+description_en: "Security audit and validation tool for the agent skill ecosystem. Scans skill packages for common vulnerabilities such as credential leaks, unauthorized file access, and Git history secrets. Use when you need to audit a skill for security before installing, validate a skill package against agent skill standards, or ensure your skill follows best practices."
+description_ar: "أداة تدقيق وتحقق أمني لنظام مهارات الوكلاء البيئي. تفحص حزم المهارات بحثًا عن ثغرات شائعة مثل تسرب بيانات الاعتماد، والوصول غير المصرح به إلى الملفات، وأسرار سجل Git. يُستخدم عندما تحتاج إلى تدقيق مهارة أمنية قبل التثبيت، أو التحقق من حزمة مهارة وفق معيار مهارات الوكلاء، أو ضمان اتباع مهاراتك لأفضل الممارسات."
+description_ms: "Alat audit dan pengesahan keselamatan untuk ekosistem Kemahiran ejen. Imbas kelemahan biasa dalam pakej Kemahiran seperti kebocoran kelayakan, akses fail tanpa kebenaran dan rahsia sejarah Git. Gunakan apabila anda perlu mengaudit Kemahiran keselamatan sebelum pemasangan, mengesahkan pakej Kemahiran mengikut piawaian ejen Kemahiran, atau memastikan Kemahiran anda mengikut amalan terbaik."
+description_vi: "Công cụ kiểm tra bảo mật và xác minh cho hệ sinh thái Kỹ năng của tác nhân. Quét các lỗ hổng phổ biến trong gói Kỹ năng như rò rỉ thông tin xác thực, truy cập tệp trái phép và bí mật trong lịch sử Git. Dùng khi bạn cần kiểm tra bảo mật Kỹ năng trước khi cài đặt, xác minh gói Kỹ năng theo tiêu chuẩn Kỹ năng của tác nhân, hoặc đảm bảo Kỹ năng của bạn tuân thủ các thực hành tốt nhất."
 license: MIT
 metadata:
   openclaw:

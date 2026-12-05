@@ -2,6 +2,10 @@
 name: event-watcher
 description: |
   OpenClaw 的事件观察者技能。当您需要订阅事件源（Redis Streams + webhook JSONL）并仅在匹配事件到达时唤醒代理时使用。涵盖过滤、重复数据删除、重试以及通过sessions_send/agent_gate进行会话路由。
+description_en: "Event watcher Skill for OpenClaw. Use when you need to subscribe to event sources (Redis Streams + webhook JSONL) and wake the agent only when matching events arrive. Covers filtering, deduplication, retries, and Session routing via sessions_send/agent_gate."
+description_ar: "مهارة مراقب الأحداث لـ OpenClaw. استخدمها عندما تحتاج إلى الاشتراك في مصدر أحداث (Redis Streams + webhook JSONL) وإيقاظ الوكيل فقط عند وصول حدث مطابق. تغطي التصفية وإزالة التكرار وإعادة المحاولة وتوجيه الجلسات عبر sessions_send/agent_gate."
+description_ms: "Kemahiran pemerhati peristiwa untuk OpenClaw. Digunakan apabila anda perlu melanggan sumber peristiwa (Redis Streams + webhook JSONL) dan hanya bangunkan ejen apabila peristiwa sepadan tiba. Merangkumi penapisan, penyahduaan, cubaan semula dan penghalaan sesi melalui sessions_send/agent_gate."
+description_vi: "Kỹ năng trình quan sát sự kiện của OpenClaw. Dùng khi bạn cần đăng ký nguồn sự kiện (Redis Streams + webhook JSONL) và chỉ đánh thức tác nhân khi sự kiện khớp đến. Bao gồm lọc, loại bỏ trùng lặp, thử lại và định tuyến phiên qua sessions_send/agent_gate."
 metadata: {"openclaw":{"requires":{"python":["redis","pyyaml"]}}}
 ---
 

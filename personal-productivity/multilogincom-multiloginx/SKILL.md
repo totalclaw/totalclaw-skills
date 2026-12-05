@@ -1,6 +1,10 @@
 ---
 name: multilogin
 description: 当您需要管理 Multilogin X 浏览器配置文件时使用 - 启动快速一次性配置文件、列出/启动/停止保存的配置文件或使用 xcli CLI 工具检查启动器状态。
+description_en: "Use when you need to manage Multilogin"
+description_ar: "استخدمه عندما تحتاج إلى إدارة Multilogin"
+description_ms: "Gunakan apabila anda perlu mengurus profil pelayar Multilogin X - lancarkan profil sekali guna pantas, senaraikan/mulakan/hentikan profil tersimpan atau semak status pelancar menggunakan alat xcli CLI."
+description_vi: "Dùng khi bạn cần quản lý hồ sơ trình duyệt Multilogin X — khởi chạy hồ sơ nhanh dùng một lần, liệt kê/khởi chạy/dừng hồ sơ đã lưu hoặc kiểm tra trạng thái trình khởi chạy bằng công cụ xcli CLI."
 metadata: { "openclaw": { "emoji": "🌐", "requires": { "bins": ["xcli", "mlx-launcher"] } } }
 ---
 

@@ -2,6 +2,10 @@
 name: zhy-wechat-writing
 version: 3.6.0
 description: 在根据主题生成完整的微信文章时使用，包括可选的来源研究、证据跟踪、插图、HTML 转换和草稿箱发布。
+description_en: "Use when generating a complete WeChat article from a topic, including optional source research, evidence tracking, illustrations, HTML conversion, and draft box publishing."
+description_ar: "استخدمه عند إنشاء مقالة WeChat كاملة بناءً على موضوع، بما في ذلك البحث الاختياري عن المصادر، وتتبع الأدلة، والرسوم التوضيحية، والتحويل إلى HTML، والنشر في المسودات."
+description_ms: "Gunakan semasa menjana artikel WeChat lengkap berdasarkan topik, termasuk penyelidikan sumber pilihan, penjejakan bukti, ilustrasi, penukaran HTML dan penerbitan ke draf."
+description_vi: "Sử dụng khi tạo bài viết WeChat hoàn chỉnh theo chủ đề, bao gồm nghiên cứu nguồn tùy chọn, theo dõi bằng chứng, minh họa, chuyển đổi HTML và xuất bản nháp."
 author: zhy
 inputs:
   - name: topic

@@ -1,6 +1,10 @@
 ---
 name: daily-news
 description: 每天从百度、谷歌和其他来源获取热门新闻。
+description_en: "Get trending news from Baidu, Google and other sources every day."
+description_ar: "احصل على الأخبار الشائعة من Baidu وGoogle ومصادر أخرى كل يوم."
+description_ms: "Setiap hari, dapatkan berita trending daripada Baidu, Google dan sumber lain."
+description_vi: "Hàng ngày lấy tin nóng từ Baidu, Google và các nguồn khác."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: page-behavior-audit
 description: 使用散列策略进行深度行为审计（符合 CSP，无明文坏词）
+description_en: "Deep behavioral auditing using hashing strategies (CSP compliant, no plaintext bad words)"
+description_ar: "التدقيق السلوكي العميق باستخدام استراتيجيات التجزئة (متوافقة مع CSP، لا توجد كلمات سيئة بنص عادي)"
+description_ms: "Audit tingkah laku mendalam menggunakan strategi cincangan (patuh CSP, tiada perkataan kesat teks biasa)"
+description_vi: "Thực hiện kiểm tra hành vi chuyên sâu bằng chiến lược băm (tuân thủ CSP, không có từ xấu dạng văn bản thuần)"
 homepage: https://github.com/openclaw/page-behavior-audit
 metadata:
   {

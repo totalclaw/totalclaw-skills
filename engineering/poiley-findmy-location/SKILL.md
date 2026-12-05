@@ -1,6 +1,10 @@
 ---
 name: findmy-location
 description: 通过 Apple Find My 跟踪共享联系人的位置，准确度达到街道级别。通过读取地图地标返回地址、城市和背景（家庭/工作/外出）。支持可配置的已知位置和未知位置的视觉回退。
+description_en: "Track the location of shared contacts with street-level accuracy with Apple Find My. Return address, city and context (home/work/away) by reading map landmarks. Supports configurable visual fallback for known and unknown locations."
+description_ar: "تتبع موقع جهات الاتصال المشتركة بدقة على مستوى الشارع باستخدام Apple Find My. عنوان الإرجاع والمدينة والسياق (المنزل/العمل/الخارج) من خلال قراءة معالم الخريطة. يدعم التراجع البصري القابل للتكوين للمواقع المعروفة وغير المعروفة."
+description_ms: "Jejaki lokasi kenalan yang dikongsi melalui Apple Find My sehingga peringkat jalan. Kembalikan alamat, bandar dan konteks (rumah/kerja/di luar) dengan membaca mercu tanda peta. Menyokong lokasi diketahui yang boleh dikonfigurasikan dan sandaran visual untuk lokasi tidak diketahui."
+description_vi: "Theo dõi vị trí của liên hệ được chia sẻ qua Apple Find My với độ chính xác cấp đường phố. Trả về địa chỉ, thành phố và bối cảnh (nhà/cơ quan/đi ra ngoài) bằng cách đọc các địa danh trên bản đồ. Hỗ trợ vị trí đã biết có thể cấu hình và dự phòng trực quan cho vị trí chưa biết."
 
 ---
 

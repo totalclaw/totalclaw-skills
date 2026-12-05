@@ -2,6 +2,10 @@
 name: self-integration
 description: |
   连接到任何外部应用程序并对其执行操作。当用户想要与 Slack、Linear、HubSpot、Salesforce、Jira、GitHub、Google Sheets 或任何其他应用程序等外部服务交互时使用 - 发送消息、创建任务、同步数据、管理联系人或执行任何 API 操作。
+description_en: "Connect to any external application and perform actions on it. Use when the user wants to interact with external services like Slack, Linear, HubSpot, Salesforce, Jira, GitHub, Google Sheets, or any other application - send messages, create tasks, sync data, manage contacts, or perform any API action."
+description_ar: "الاتصال بأي تطبيق خارجي وتنفيذ إجراءات عليه. يُستخدم عندما يريد المستخدم التفاعل مع خدمات خارجية مثل Slack أو Linear أو HubSpot أو Salesforce أو Jira أو GitHub أو Google Sheets أو أي تطبيق آخر — إرسال رسائل، إنشاء مهام، مزامنة بيانات، إدارة جهات اتصال، أو تنفيذ أي عملية API."
+description_ms: "Sambung ke mana-mana aplikasi luaran dan laksanakan tindakan ke atasnya. Digunakan apabila pengguna ingin berinteraksi dengan perkhidmatan luaran seperti Slack, Linear, HubSpot, Salesforce, Jira, GitHub, Google Sheets atau mana-mana aplikasi lain - menghantar mesej, mencipta tugasan, menyegerakkan data, mengurus kenalan atau melaksanakan sebarang operasi API."
+description_vi: "Kết nối và thực hiện thao tác trên bất kỳ ứng dụng bên ngoài nào. Dùng khi người dùng muốn tương tác với các dịch vụ bên ngoài như Slack, Linear, HubSpot, Salesforce, Jira, GitHub, Google Sheets hoặc bất kỳ ứng dụng nào khác - gửi tin nhắn, tạo nhiệm vụ, đồng bộ dữ liệu, quản lý liên hệ hoặc thực hiện bất kỳ thao tác API nào."
 license: MIT
 metadata:
   author: Membrane Inc

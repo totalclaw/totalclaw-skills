@@ -1,6 +1,10 @@
 ---
 name: pdf
 description: Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.
+description_zh: "每当用户需要对 PDF 文件进行任何操作时使用本技能。包括从 PDF 中读取或提取文本/表格、合并多个 PDF、拆分 PDF、旋转页面、添加水印、创建新 PDF、填写 PDF 表单、加密/解密 PDF、提取图像，以及对扫描版 PDF 进行 OCR 使其可搜索。如果用户提到 .pdf 文件或要求生成一个，请使用本技能。"
+description_ar: "استخدم هذه المهارة كلما أراد المستخدم القيام بأي شيء بملفات PDF. يشمل ذلك قراءة النصوص/الجداول أو استخراجها من ملفات PDF، ودمج عدة ملفات PDF في واحد، وتقسيم ملفات PDF، وتدوير الصفحات، وإضافة العلامات المائية، وإنشاء ملفات PDF جديدة، وملء نماذج PDF، وتشفير/فك تشفير ملفات PDF، واستخراج الصور، وإجراء OCR على ملفات PDF الممسوحة ضوئيًا لجعلها قابلة للبحث. إذا ذكر المستخدم ملف .pdf أو طلب إنشاء واحد، فاستخدم هذه المهارة."
+description_ms: "Gunakan kemahiran ini apabila pengguna ingin melakukan apa-apa dengan fail PDF. Ini termasuk membaca atau mengekstrak teks/jadual daripada PDF, menggabungkan atau mencantumkan berbilang PDF menjadi satu, memisahkan PDF, memutar halaman, menambah tera air, mencipta PDF baharu, mengisi borang PDF, menyulitkan/menyahsulitkan PDF, mengekstrak imej dan OCR pada PDF yang diimbas supaya boleh dicari. Jika pengguna menyebut fail .pdf atau meminta menghasilkan satu, gunakan kemahiran ini."
+description_vi: "Dùng kỹ năng này bất cứ khi nào người dùng muốn làm bất cứ điều gì với tệp PDF. Bao gồm đọc hoặc trích xuất văn bản/bảng từ PDF, kết hợp hoặc hợp nhất nhiều PDF thành một, tách PDF, xoay trang, thêm hình mờ, tạo PDF mới, điền biểu mẫu PDF, mã hóa/giải mã PDF, trích xuất hình ảnh và OCR trên PDF quét để có thể tìm kiếm. Nếu người dùng nhắc đến tệp .pdf hoặc yêu cầu tạo một tệp, hãy dùng kỹ năng này."
 license: Proprietary. LICENSE.txt has complete terms
 ---
 

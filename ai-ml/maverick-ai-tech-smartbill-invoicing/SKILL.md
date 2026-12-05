@@ -1,6 +1,10 @@
 ---
 name: smartbill-invoicing
 description: 通过 SmartBill.ro API 本地自动化开具 SmartBill 发票。用于 SmartBill 任务，例如验证发票有效负载、创建发票、列出可用文档系列以及按系列和编号下载发票 PDF。
+description_en: "Automate SmartBill invoicing locally via SmartBill.ro API. Used for SmartBill tasks such as validating invoice payloads, creating invoices, listing available document series, and downloading invoice PDFs by series and number."
+description_ar: "أتمتة فواتير SmartBill محليًا عبر SmartBill.ro API. يُستخدم لمهام SmartBill مثل التحقق من صحة حمولات الفاتورة، وإنشاء الفواتير، وسرد سلسلة المستندات المتاحة، وتنزيل ملفات PDF الخاصة بالفواتير حسب السلسلة والرقم."
+description_ms: "Automasi setempat invois SmartBill melalui SmartBill.ro API. Untuk tugas SmartBill seperti mengesahkan muatan invois, mencipta invois, menyenaraikan siri dokumen tersedia dan memuat turun PDF invois mengikut siri dan nombor."
+description_vi: "Tự động hóa xuất hóa đơn SmartBill cục bộ qua SmartBill.ro API. Dùng cho tác vụ SmartBill như xác thực dữ liệu hóa đơn, tạo hóa đơn, liệt kê chuỗi tài liệu khả dụng và tải PDF hóa đơn theo chuỗi và số."
 metadata:
   openclaw:
     primaryEnv: SMARTBILL_TOKEN

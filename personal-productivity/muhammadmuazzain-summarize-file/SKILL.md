@@ -1,6 +1,10 @@
 ---
 name: Summarize File
 description: 从工作区/路径读取文本文件并生成简洁的摘要。处理日志、报告、CSV、多行内容。
+description_en: "Read a text file from the Workspace/ path and generate a concise summary. Handle logs, reports, CSV, multi-line content."
+description_ar: "اقرأ ملفًا نصيًا من مساحة العمل/المسار وقم بإنشاء ملخص موجز. يعالج السجلات والتقارير وCSV والمحتوى متعدد الأسطر."
+description_ms: "Baca fail teks daripada Ruang Kerja/laluan dan jana ringkasan padat. Proses log, laporan, CSV, kandungan berbilang baris."
+description_vi: "Đọc tệp văn bản từ Không gian làm việc/đường dẫn và tạo bản tóm tắt ngắn gọn. Xử lý nhật ký, báo cáo, CSV, nội dung nhiều dòng."
 version: 1.0.0
 author: Your Name
 triggers: ["summarize file", "summarize-file", "tl;dr file"]

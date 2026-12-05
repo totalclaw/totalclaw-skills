@@ -1,6 +1,10 @@
 ---
 name: pythongo
 description: answer questions about pythongo code, docs, callbacks, errors, modules, functions, marketcenter, paramsmap, instrument_id, exchange, kline data, and strategy examples. use when the user asks about pythongo implementation, behavior, interfaces, usage, installation, faq, or wants pythongo code examples based on the bundled codebase, docs_indexed, docs_normalized, examples.md, and pyi reference markdown files.
+description_zh: "回答关于 pythongo 代码、文档、回调、错误、模块、函数、marketcenter、paramsmap、instrument_id、exchange、K 线数据和策略示例的问题。适用于用户询问 pythongo 的实现、行为、接口、用法、安装、常见问题，或希望基于捆绑代码库、docs_indexed、docs_normalized、examples.md 和 pyi 参考 Markdown 文件获取 pythongo 代码示例的场景。"
+description_ar: "أجب عن الأسئلة حول كود pythongo والمستندات وعمليات الاستدعاء والأخطاء والوحدات والدوال وmarketcenter وparamsmap وinstrument_id وexchange وبيانات kline وأمثلة الاستراتيجيات. يُستخدم عندما يسأل المستخدم عن تنفيذ pythongo أو سلوكه أو واجهاته أو استخدامه أو تثبيته أو الأسئلة الشائعة أو يريد أمثلة كود pythongo بناءً على قاعدة الكود المرفقة وملفات docs_indexed وdocs_normalized وexamples.md ومرجع pyi."
+description_ms: "jawab soalan tentang kod pythongo, dokumen, callback, ralat, modul, fungsi, marketcenter, paramsmap, instrument_id, exchange, data kline dan contoh strategi. gunakan apabila pengguna bertanya tentang pelaksanaan, tingkah laku, antara muka, penggunaan, pemasangan, FAQ pythongo, atau mahukan contoh kod pythongo berdasarkan pangkalan kod terbundel, docs_indexed, docs_normalized, examples.md dan fail rujukan markdown pyi."
+description_vi: "trả lời câu hỏi về mã pythongo, tài liệu, callback, lỗi, module, hàm, marketcenter, paramsmap, instrument_id, exchange, dữ liệu kline và ví dụ chiến lược. dùng khi người dùng hỏi về triển khai, hành vi, giao diện, cách dùng, cài đặt, faq của pythongo hoặc muốn ví dụ mã pythongo dựa trên codebase đi kèm, docs_indexed, docs_normalized, examples.md và các tệp tham chiếu pyi markdown."
 ---
 
 # PythonGO

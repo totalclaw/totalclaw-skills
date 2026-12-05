@@ -1,6 +1,10 @@
 ---
 name: brave-search
 description: Web search and content extraction via Brave Search API. Use for searching documentation, facts, or any web content. Lightweight, no browser required.
+description_zh: "通过 Brave Search API 进行网页搜索和内容提取。用于搜索文档、事实或任何网页内容。轻量级，无需浏览器。"
+description_ar: "البحث على الويب واستخراج المحتوى عبر Brave Search API. استخدمه للبحث في الوثائق أو الحقائق أو أي محتوى ويب. خفيف الوزن، لا يتطلب متصفحًا."
+description_ms: "Carian web dan pengekstrakan kandungan melalui API Brave Search. Gunakan untuk mencari dokumentasi, fakta atau sebarang kandungan web. Ringan, tidak memerlukan pelayar."
+description_vi: "Tìm kiếm web và trích xuất nội dung qua API Brave Search. Dùng để tìm tài liệu, sự kiện hoặc bất kỳ nội dung web nào. Nhẹ, không cần trình duyệt."
 ---
 
 # Brave Search

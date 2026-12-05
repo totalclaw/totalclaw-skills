@@ -1,6 +1,10 @@
 ---
 name: system-integrity-and-backup
 description: Encrypted backups, integrity verification, and data retention enforcement for Greek legal requirements (5-20 year retention). AES-256.
+description_zh: "针对希腊法律要求（5-20 年保留期）的加密备份、完整性验证和数据保留强制执行。AES-256。"
+description_ar: "نسخ احتياطي مشفّر والتحقق من السلامة وإنفاذ الاحتفاظ بالبيانات وفق المتطلبات القانونية اليونانية (احتفاظ من 5 إلى 20 سنة). AES-256."
+description_ms: "Sandaran disulitkan, pengesahan integriti dan penguatkuasaan penyimpanan data untuk keperluan undang-undang Yunani (penyimpanan 5-20 tahun). AES-256."
+description_vi: "Sao lưu mã hóa, xác minh toàn vẹn và thực thi lưu giữ dữ liệu theo yêu cầu pháp lý Hy Lạp (lưu giữ 5-20 năm). AES-256."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

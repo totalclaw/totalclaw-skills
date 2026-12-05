@@ -2,6 +2,10 @@
 name: homey-cli
 description: |
   通过 CLI 控制 Homey 家庭自动化中心。当您需要控制智能家居设备（灯、恒温器、插座等）、检查设备状态、列出区域、触发流量或执行任何 Homey 自动化任务时使用。支持开/关、调光、颜色变化、温度控制和设备检查。仅限安全、功能允许的操作。
+description_en: "Control the Homey home automation hub via CLI. Use when you need to control smart home devices (lights, thermostats, plugs, etc.), check device status, list zones, trigger flows or perform any Homey automation task. Supports on/off, dimming, color changes, temperature control and device checks. Safe, capability-permitted actions only."
+description_ar: "التحكم في مركز أتمتة المنزل Homey عبر CLI. استخدمها عندما تحتاج إلى التحكم في أجهزة المنزل الذكي (الإضاءة، منظمات الحرارة، المقابس، إلخ)، أو فحص حالة الأجهزة، أو إدراج المناطق، أو تفعيل التدفقات، أو تنفيذ أي مهمة أتمتة Homey. تدعم التشغيل/الإيقاف، التعتيم، تغيير الألوان، التحكم في درجة الحرارة وفحص الأجهزة. فقط العمليات الآمنة والمسموح بها وظيفيًا."
+description_ms: "Kawal hab automasi rumah Homey melalui CLI. Gunakan apabila anda perlu mengawal peranti rumah pintar (lampu, termostat, soket dsb.), menyemak status peranti, menyenaraikan zon, mencetuskan aliran atau melaksanakan sebarang tugas automasi Homey. Menyokong hidup/mati, peredupan, perubahan warna, kawalan suhu dan pemeriksaan peranti. Terhad kepada operasi selamat yang dibenarkan oleh ciri."
+description_vi: "Điều khiển trung tâm tự động hóa gia đình Homey thông qua CLI. Sử dụng khi bạn cần điều khiển thiết bị nhà thông minh (đèn, bộ điều nhiệt, ổ cắm, v.v.), kiểm tra trạng thái thiết bị, liệt kê khu vực, kích hoạt luồng hoặc thực hiện bất kỳ tác vụ tự động hóa Homey nào. Hỗ trợ bật/tắt, điều chỉnh độ sáng, thay đổi màu, điều khiển nhiệt độ và kiểm tra thiết bị. Chỉ các thao tác an toàn, được phép về chức năng."
 
 ---
 

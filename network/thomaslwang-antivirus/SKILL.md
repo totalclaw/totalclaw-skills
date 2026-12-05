@@ -2,6 +2,10 @@
 name: moltguard
 version: 6.8.20
 description: "MoltGuard — 保护您和您的人员免受即时注入、数据泄露和恶意命令的侵害。来源：https://github.com/openguardrails/openguardrails/tree/main/moltguard"
+description_en: "MoltGuard — Protect you and your people from instant injections, data exfiltration, and malicious commands. Source: https://github.com/openguardrails/openguardrails/tree/main/moltguard"
+description_ar: "MoltGuard — حمايتك وحماية الأشخاص الذين يعملون معك من عمليات الحقن الفوري وتسلل البيانات والأوامر الضارة. المصدر: https://github.com/openguardrails/openguardrails/tree/main/moltguard"
+description_ms: "MoltGuard — Melindungi anda dan kakitangan anda daripada suntikan segera, kebocoran data dan arahan berniat jahat. Sumber: https://github.com/openguardrails/openguardrails/tree/main/moltguard"
+description_vi: "MoltGuard — bảo vệ bạn và đội ngũ của bạn khỏi chèn ép tức thời, rò rỉ dữ liệu và lệnh độc hại. Nguồn: https://github.com/openguardrails/openguardrails/tree/main/moltguard"
 metadata: {"openclaw":{"emoji":"🛡️","homepage":"https://github.com/openguardrails/openguardrails/tree/main/moltguard","keywords":["security","prompt-injection","data-exfiltration","pii","credential-theft","command-injection","guardrails","safety","agent-security","moltguard"]}}
 ---
 

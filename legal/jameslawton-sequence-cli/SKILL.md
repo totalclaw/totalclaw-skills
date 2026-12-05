@@ -1,6 +1,10 @@
 ---
 name: sequence-builder
 description: 使用 Sequence Builder CLI 管理 Sequence 智能钱包、项目、API 密钥、ERC20 传输并查询区块链数据。当用户询问创建钱包、发送代币、检查余额、管理 Sequence 项目或与 EVM 区块链交互时使用。
+description_en: "Use Sequence Builder CLI to manage Sequence smart wallets, projects, API keys, ERC20 transfers and query blockchain data. Used when users ask to create a wallet, send tokens, check balances, manage Sequence projects, or interact with the EVM blockchain."
+description_ar: "استخدم Sequence Builder CLI لإدارة محافظ Sequence الذكية والمشاريع ومفاتيح API وعمليات نقل ERC20 والاستعلام عن بيانات blockchain. يتم استخدامه عندما يطلب المستخدمون إنشاء محفظة، أو إرسال الرموز، أو التحقق من الأرصدة، أو إدارة مشاريع التسلسل، أو التفاعل مع blockchain EVM."
+description_ms: "Gunakan Sequence Builder CLI untuk mengurus dompet pintar Sequence, projek, kunci API, pemindahan ERC20 dan membuat pertanyaan data blockchain. Digunakan apabila pengguna bertanya tentang mencipta dompet, menghantar token, menyemak baki, mengurus projek Sequence atau berinteraksi dengan blockchain EVM."
+description_vi: "Sử dụng Sequence Builder CLI để quản lý ví thông minh Sequence, dự án, khóa API, chuyển ERC20 và truy vấn dữ liệu chuỗi khối. Dùng khi người dùng hỏi về tạo ví, gửi token, kiểm tra số dư, quản lý dự án Sequence hoặc tương tác với chuỗi khối EVM."
 homepage: https://github.com/0xsequence/builder-cli
 metadata:
   clawdbot:

@@ -1,6 +1,10 @@
 ---
 name: stock-watcher
 description: Manage and monitor a personal stock watchlist with support for adding, removing, listing stocks, and summarizing their recent performance using data from 10jqka.com.cn. Use when the user wants to track specific stocks, get performance summaries, or manage their watchlist.
+description_zh: "管理和监控个人股票自选列表，支持添加、删除、列出股票，并使用 10jqka.com.cn 的数据总结其近期表现。当用户想追踪特定股票、获取表现摘要或管理自选列表时使用。"
+description_ar: "أدر وراقب قائمة مراقبة أسهم شخصية مع دعم إضافة الأسهم وإزالتها وسردها وتلخيص أدائها الأخير باستخدام بيانات من 10jqka.com.cn. استخدمه عندما يريد المستخدم تتبع أسهم محددة، أو الحصول على ملخصات الأداء، أو إدارة قائمة مراقبته."
+description_ms: "Urus dan pantau senarai pantau saham peribadi dengan sokongan untuk menambah, membuang, menyenaraikan saham dan meringkaskan prestasi terkini menggunakan data daripada 10jqka.com.cn. Gunakan apabila pengguna mahu menjejak saham tertentu, mendapatkan ringkasan prestasi atau mengurus senarai pantau mereka."
+description_vi: "Quản lý và giám sát danh sách theo dõi cổ phiếu cá nhân, hỗ trợ thêm, xóa, liệt kê cổ phiếu và tóm tắt hiệu suất gần đây bằng dữ liệu từ 10jqka.com.cn. Dùng khi người dùng muốn theo dõi cổ phiếu cụ thể, nhận tóm tắt hiệu suất hoặc quản lý danh sách theo dõi."
 ---
 
 # Stock Watcher Skill

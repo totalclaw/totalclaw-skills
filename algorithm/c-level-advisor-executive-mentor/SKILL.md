@@ -1,6 +1,10 @@
 ---
 name: "executive-mentor"
 description: 创始人和高管的对抗性思维伙伴。对计划进行压力测试，为残酷的董事会会议做准备，在没有好的选择的情况下剖析决策，并强制进行诚实的事后分析。当您需要有人在董事会之前找到漏洞、做出您一直在避免的决定或了解到底出了什么问题时，请使用此方法。
+description_en: "A confrontational thinking partner for founders and executives. Stress-test plans, prepare for brutal board meetings, dissect decisions when there are no good options, and force honest post-mortems. Use this method when you need someone to find a vulnerability before the board, make a decision you've been avoiding, or understand what exactly went wrong."
+description_ar: "شريك التفكير المواجهة للمؤسسين والمديرين التنفيذيين. خطط اختبار الإجهاد، والاستعداد لاجتماعات مجلس الإدارة القاسية، وتحليل القرارات عندما لا تكون هناك خيارات جيدة، وفرض عمليات تشريح صادقة بعد الوفاة. استخدم هذه الطريقة عندما تحتاج إلى شخص ما للعثور على ثغرة أمنية أمام مجلس الإدارة، أو اتخاذ قرار كنت تتجنبه، أو فهم الخطأ الذي حدث بالضبط."
+description_ms: "Rakan pemikir adversarial untuk pengasas dan eksekutif. Uji tekanan rancangan, bersedia untuk mesyuarat lembaga pengarah yang sengit, bedah keputusan apabila tiada pilihan baik, dan paksa post-mortem yang jujur. Gunakan kaedah ini apabila anda memerlukan seseorang untuk mencari kelemahan sebelum mesyuarat lembaga, membuat keputusan yang anda elakkan, atau mengetahui apa sebenarnya yang berlaku."
+description_vi: "Đối tác tư duy đối kháng cho nhà sáng lập và lãnh đạo. Kiểm thử áp lực kế hoạch, chuẩn bị cho các cuộc họp hội đồng quản trị khắc nghiệt, mổ xẻ quyết định khi không có lựa chọn tốt, và buộc phải phân tích hậu sự trung thực. Dùng khi bạn cần ai đó tìm ra lỗ hổng trước cuộc họp hội đồng, đưa ra quyết định bạn đang né tránh, hoặc hiểu rõ chuyện gì đã thực sự xảy ra."
 license: MIT
 metadata:
   version: 1.0.0

@@ -1,6 +1,10 @@
 ---
 name: valtec-tts
 description: 通过 VITS2 进行本地越南语文本转语音（离线，无云）。支持 5 个内置扬声器语音和从参考音频进行零样本语音克隆。
+description_en: "Native Vietnamese text-to-speech with VITS2 (offline, no cloud). Supports 5 built-in speaker voices and zero-sample voice cloning from reference audio."
+description_ar: "تحويل النص إلى كلام باللغة الفيتنامية الأصلية باستخدام VITS2 (غير متصل بالإنترنت، بدون سحابة). يدعم 5 أصوات مكبرات صوت مدمجة واستنساخ الصوت بدون عينة من الصوت المرجعي."
+description_ms: "Penukaran teks kepada pertuturan bahasa Vietnam secara setempat melalui VITS2 (luar talian, tanpa awan). Menyokong 5 suara pembesar suara terbina dalam dan pengklonan suara zero-shot daripada audio rujukan."
+description_vi: "Chuyển văn bản tiếng Việt thành giọng nói cục bộ (ngoại tuyến, không đám mây) qua VITS2. Hỗ trợ 5 giọng nói tích hợp và nhân bản giọng nói zero-shot từ âm thanh tham chiếu."
 homepage: https://github.com/tronghieuit/valtec-tts
 metadata:
   {

@@ -1,6 +1,10 @@
 ---
 name: joplin-api
 description: 通过 REST API 管理 Joplin 笔记。用于以编程方式创建、阅读、更新、删除或搜索 Joplin 笔记。
+description_en: "Manage Joplin notes via REST API. For programmatically creating, reading, updating, deleting, or searching Joplin notes."
+description_ar: "إدارة ملاحظات Joplin عبر REST API. يُستخدم لإنشاء ملاحظات Joplin أو قراءتها أو تحديثها أو حذفها أو البحث فيها برمجيًا."
+description_ms: "Urus nota Joplin melalui REST API. Untuk mencipta, membaca, mengemas kini, memadam atau mencari nota Joplin secara pengaturcaraan."
+description_vi: "Quản lý ghi chú Joplin qua REST API. Dùng để tạo, đọc, cập nhật, xóa hoặc tìm kiếm ghi chú Joplin theo chương trình."
 allowed-tools: Bash(joplin-api:*)
 homepage: https://joplinapp.org/help/api/references/rest_api/
 metadata:

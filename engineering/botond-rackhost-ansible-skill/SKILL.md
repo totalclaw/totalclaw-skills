@@ -1,6 +1,10 @@
 ---
 name: ansible
 description: 使用 Ansible 实现基础设施自动化。用于服务器配置、配置管理、应用程序部署和多主机编排。包括 OpenClaw VPS 设置、安全强化和常见服务器配置的手册。
+description_en: "Automate your infrastructure with Ansible. Used for server configuration, configuration management, application deployment and multi-host orchestration. Includes manuals for OpenClaw VPS Settings, security hardening, and common server configurations."
+description_ar: "أتمتة البنية التحتية الخاصة بك مع Ansible. يُستخدم لتكوين الخادم وإدارة التكوين ونشر التطبيقات والتنسيق متعدد المضيفين. يتضمن أدلة لـ OpenClaw VPS الإعدادات، وتشديد الأمان، وتكوينات الخادم الشائعة."
+description_ms: "Automasi infrastruktur menggunakan Ansible. Untuk penyediaan pelayan, pengurusan konfigurasi, penggunaan aplikasi dan orkestrasi berbilang hos. Termasuk buku panduan untuk OpenClaw VPS Tetapan, pengukuhan keselamatan dan konfigurasi pelayan biasa."
+description_vi: "Tự động hóa cơ sở hạ tầng bằng Ansible. Dùng cho cấu hình máy chủ, quản lý cấu hình, triển khai ứng dụng và điều phối đa máy chủ. Bao gồm sổ tay Cài đặt VPS OpenClaw, tăng cường bảo mật và cấu hình máy chủ phổ biến."
 metadata: {"openclaw":{"requires":{"bins":["ansible","ansible-playbook"]},"install":[{"id":"ansible","kind":"pip","package":"ansible","bins":["ansible","ansible-playbook"],"label":"Install Ansible (pip)"}]}}
 ---
 

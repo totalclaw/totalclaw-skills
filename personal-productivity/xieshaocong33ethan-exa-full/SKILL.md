@@ -2,6 +2,10 @@
 name: exa-full
 version: 1.2.1
 description: Exa AI 搜索 + 研究 API。支持 Web/代码搜索、内容提取和带有 outputSchema 的异步多步骤研究任务。
+description_en: "Exa AI Search + Research API. Supports web/code search, content extraction, and asynchronous multi-step research tasks with outputSchema."
+description_ar: "Exa AI Search + Research API. يدعم البحث على الويب/الأكواد، واستخراج المحتوى، ومهام البحث غير المتزامنة متعددة الخطوات باستخدام مخطط الإخراج."
+description_ms: "Carian Exa AI + Penyelidikan API. Menyokong carian Web/kod, pengekstrakan kandungan dan tugasan penyelidikan berbilang langkah tak segerak dengan outputSchema."
+description_vi: "Exa AI Tìm kiếm + Nghiên cứu API. Hỗ trợ tìm kiếm Web/mã, trích xuất nội dung và tác vụ nghiên cứu đa bước không đồng bộ với outputSchema."
 homepage: https://exa.ai
 metadata: {"openclaw":{"emoji":"🔍","requires":{"bins":["curl","jq"],"env":["EXA_API_KEY"]}}}
 ---

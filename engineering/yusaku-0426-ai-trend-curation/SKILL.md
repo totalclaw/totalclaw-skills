@@ -1,6 +1,10 @@
 ---
 name: ai-trend-curation
 description: 策划并发布来自 X (Twitter) 的人工智能趋势推文以及引用建议。
+description_en: "Curate and publish AI trending tweets from X (Twitter) with quote suggestions."
+description_ar: "قم بتنظيم ونشر تغريدات الذكاء الاصطناعي الرائجة من X (Twitter) مع اقتراحات الاقتباس."
+description_ms: "Rancang dan terbitkan tweet trend AI daripada X (Twitter) serta cadangan petikan."
+description_vi: "Lập kế hoạch và đăng các tweet xu hướng AI từ X (Twitter) cùng gợi ý trích dẫn."
 metadata:
   {
     "openclaw":

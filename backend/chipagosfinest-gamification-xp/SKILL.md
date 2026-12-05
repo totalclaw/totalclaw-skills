@@ -2,6 +2,10 @@
 name: gamification
 version: 1.1.0
 description: XP 系统通过 ClawdBot 实现生产力游戏化 - 跟踪级别、徽章、条纹和成就
+description_en: "XP system gamifies productivity via ClawdBot - track levels, badges, streaks, and achievements"
+description_ar: "نظام XP يجعل الإنتاجية لعبة عبر ClawdBot - تتبع المستويات والشارات والسلاسل والإنجازات"
+description_ms: "Sistem XP menggamifikasi produktiviti melalui ClawdBot - jejak tahap, lencana, rentetan dan pencapaian"
+description_vi: "Hệ thống XP trò chơi hóa năng suất qua ClawdBot - theo dõi cấp độ, huy hiệu, chuỗi ngày và thành tựu"
 author: ClawdBot
 category: productivity
 tags:

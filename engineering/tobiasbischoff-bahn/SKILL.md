@@ -1,6 +1,13 @@
 ---
 name: bahn
 description: 使用 bahn-cli 工具搜索 Deutsche Bahn 火车连接。当您需要查找德国车站之间的火车连接、检查出发时间或帮助制定旅行计划时使用。适用于“Berlin Hbf”、“München”、“Hannover”等车站名称。
+description_en: >-
+  Use the bahn-cli tool to search for Deutsche Bahn train connections. Use when you need to find train connections between stations in Germany, check departure times or help with travel plans. Applies to station names such as "Berlin Hbf", "München", "Hannover" etc.
+description_ar: >-
+  استخدم أداة bahn-cli للبحث عن وصلات قطار Deutsche Bahn. استخدمها عندما تحتاج إلى العثور على رحلات القطارات بين المحطات في ألمانيا، أو التحقق من أوقات المغادرة أو المساعدة في خطط السفر. ينطبق على أسماء المحطات مثل "Berlin Hbf" و"München" و"Hannover" وما إلى ذلك.
+description_ms: >-
+  Gunakan alat bahn-cli untuk mencari sambungan kereta api Deutsche Bahn. Gunakan apabila anda perlu mencari sambungan kereta api antara stesen di Jerman, menyemak masa berlepas atau membantu merancang perjalanan. Sesuai untuk nama stesen seperti "Berlin Hbf", "München", "Hannover".
+description_vi: "Sử dụng công cụ bahn-cli để tìm kiếm kết nối tàu Deutsche Bahn. Dùng khi bạn cần tìm kết nối tàu giữa các ga ở Đức, kiểm tra giờ khởi hành hoặc hỗ trợ lập kế hoạch chuyến đi. Phù hợp với tên ga như “Berlin Hbf”, “München”, “Hannover”."
 
 ---
 

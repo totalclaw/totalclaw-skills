@@ -2,6 +2,10 @@
 name: starwars
 version: 1.0.0
 description: CLI 供 AI 代理为其人类查找星球大战宇宙信息。使用 SWAPI。无需授权。
+description_en: "CLI is for AI agents to find Star Wars universe information for their humans. Use SWAPI. No authorization required."
+description_ar: "CLI مخصص لعملاء الذكاء الاصطناعي للعثور على معلومات عن عالم Star Wars لبشرهم. استخدم SWAPI. لا يوجد إذن مطلوب."
+description_ms: "CLI untuk ejen AI mencari maklumat alam semesta Star Wars untuk manusia. Menggunakan SWAPI. Tiada kebenaran diperlukan."
+description_vi: "CLI cho AI agent tìm kiếm thông tin vũ trụ Star Wars cho con người. Sử dụng SWAPI. Không cần ủy quyền."
 homepage: https://swapi.dev
 metadata:
   openclaw:

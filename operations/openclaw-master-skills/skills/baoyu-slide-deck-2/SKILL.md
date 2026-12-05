@@ -1,6 +1,13 @@
 ---
 name: baoyu-slide-deck
 description: Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to "create slides", "make a presentation", "generate deck", "slide deck", or "PPT".
+description_zh: "根据内容生成专业幻灯片图像。创建带样式说明的大纲，然后生成单张幻灯片图像。当用户要求“create slides”、“make a presentation”、“generate deck”、“slide deck”或“PPT”时使用。"
+description_ar: >-
+  توليد صور عروض تقديمية احترافية من المحتوى. ينشئ مخططات مع تعليمات النمط، ثم يولّد صور الشرائح الفردية. استخدمه عندما يطلب المستخدم "create slides" أو "make a presentation" أو "generate deck" أو "slide deck" أو "PPT".
+description_ms: >-
+  Menjana imej slaid profesional daripada kandungan. Mencipta rangka dengan arahan gaya, kemudian menjana imej slaid individu. Guna apabila pengguna meminta untuk "create slides", "make a presentation", "generate deck", "slide deck", atau "PPT".
+description_vi: >-
+  Tạo hình ảnh bộ slide chuyên nghiệp từ nội dung. Tạo dàn ý kèm hướng dẫn phong cách, sau đó tạo từng hình ảnh slide. Dùng khi người dùng yêu cầu "create slides", "make a presentation", "generate deck", "slide deck" hoặc "PPT".
 version: 1.56.1
 metadata:
   openclaw:

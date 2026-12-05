@@ -2,6 +2,10 @@
 name: fatsecret
 description: |
   FatSecret 营养 API 集成，用于食物搜索、营养查找、条形码扫描、食谱搜索和食物日记记录。当用户需要查找食物的营养信息、搜索食物数据库、扫描产品条形码、查找卡路里/宏量/微量营养素、搜索健康食谱或将膳食记录到他们的 FatSecret 日记时使用。
+description_en: "FatSecret nutrition API integration for food search, nutrition lookup, barcode scanning, recipe search, and food diary logging. Use when the user needs to find nutrition information for foods, search a food database, scan product barcodes, look up calories/macros/micronutrients, search healthy recipes, or log meals to their FatSecret diary."
+description_ar: "تكامل التغذية FatSecret API للبحث عن الطعام، والبحث عن المعلومات الغذائية، ومسح الباركود، والبحث عن الوصفات، وتسجيل يوميات الطعام. يُستخدم عندما يحتاج المستخدم إلى البحث عن المعلومات الغذائية لطعام ما، أو البحث في قاعدة بيانات الأطعمة، أو مسح باركود المنتجات، أو البحث عن السعرات الحرارية/المغذيات الكبرى/الدقيقة، أو البحث عن وصفات صحية، أو تسجيل الوجبات في يوميات FatSecret الخاصة به."
+description_ms: "Integrasi API pemakanan FatSecret untuk carian makanan, carian pemakanan, imbasan kod bar, carian resipi dan catatan diari makanan. Gunakan apabila pengguna perlu mencari maklumat pemakanan makanan, mencari pangkalan data makanan, mengimbas kod bar produk, mencari kalori/makro/mikronutrien, mencari resipi sihat atau merekod hidangan ke diari FatSecret mereka."
+description_vi: "Tích hợp FatSecret dinh dưỡng API, dùng để tìm kiếm thực phẩm, tra cứu dinh dưỡng, quét mã vạch, tìm kiếm công thức và ghi nhật ký thực phẩm. Sử dụng khi người dùng cần tìm thông tin dinh dưỡng của thực phẩm, tìm kiếm cơ sở dữ liệu thực phẩm, quét mã vạch sản phẩm, tra cứu calo/macro/vi chất, tìm công thức lành mạnh hoặc ghi bữa ăn vào nhật ký FatSecret của họ."
 metadata:
   credentials:
     required:

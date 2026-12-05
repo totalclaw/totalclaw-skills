@@ -1,6 +1,10 @@
 ---
 name: polygon-agent-kit
 description: 完整的 Polygon 代理工具包。基于会话的智能合约钱包（序列）、代币操作（通过 Trails 发送/交换/桥接/存款）、ERC-8004 链上身份 + 声誉、x402 小额支付。单个 CLI 入口点、AES-256-GCM 加密存储。
+description_en: "The complete Polygon proxy toolkit. Smart contract wallet (sequence) based on Session, token operations (send/swap/bridge/deposit via Trails), ERC-8004 on-chain identity + reputation, x402 micropayments. Single CLI entry point, AES-256-GCM encrypted storage."
+description_ar: "مجموعة أدوات وكيل المضلع الكاملة. محفظة العقود الذكية (التسلسل) بناءً على جلسة، وعمليات الرمز المميز (إرسال/مبادلة/جسر/إيداع عبر Trails)، وهوية ERC-8004 على السلسلة + السمعة، والمدفوعات الصغيرة x402. نقطة دخول واحدة CLI، تخزين مشفر AES-256-GCM."
+description_ms: "Kit alat proksi Polygon lengkap. Dompet kontrak pintar berasaskan Sesi (jujukan), operasi token (hantar/tukar/jambatan/deposit melalui Trails), identiti rantaian ERC-8004 + reputasi, pembayaran mikro x402. Titik masuk CLI tunggal, storan penyulitan AES-256-GCM."
+description_vi: "Bộ công cụ tác nhân Polygon hoàn chỉnh. Ví hợp đồng thông minh dựa trên Phiên (chuỗi), thao tác token (gửi/hoán đổi/cầu nối/nạp tiền qua Trails), danh tính trên chuỗi ERC-8004 + uy tín, thanh toán vi mô x402. Điểm vào CLI duy nhất, lưu trữ mã hóa AES-256-GCM."
 
 ---
 

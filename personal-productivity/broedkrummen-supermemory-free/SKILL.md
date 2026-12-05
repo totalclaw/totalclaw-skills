@@ -1,6 +1,10 @@
 ---
 name: supermemory-free
 description: 使用 Supermemory.ai 免费套餐进行云知识备份和检索。将高价值洞察存储到云端，并在本地内存不足时搜索回来。使用标准 /v3/documents 和 /v3/search 端点（没有 Pro-only 功能）。
+description_en: "Cloud knowledge backup and retrieval with Supermemory.ai free tier. Store high-value insights in the cloud and search them back when local memory is insufficient. Uses the standard /v3/documents and /v3/search endpoints (no Pro-only functionality)."
+description_ar: "النسخ الاحتياطي للمعرفة السحابية واسترجاعها باستخدام الطبقة المجانية Supermemory.ai. قم بتخزين الرؤى عالية القيمة في السحابة وابحث عنها مرة أخرى عندما تكون الذاكرة المحلية غير كافية. يستخدم /v3/documents ونقاط النهاية /v3/search القياسية (لا توجد وظيفة Pro فقط)."
+description_ms: "Sandaran dan pengambilan pengetahuan awan menggunakan pelan percuma Supermemory.ai. Simpan cerapan bernilai tinggi ke awan dan cari semula apabila memori tempatan tidak mencukupi. Gunakan titik akhir standard /v3/documents dan /v3/search (tiada ciri Pro-only)."
+description_vi: "Sao lưu và truy xuất tri thức đám mây bằng gói miễn phí Supermemory.ai. Lưu trữ thông tin chi tiết có giá trị cao lên đám mây và tìm kiếm lại khi bộ nhớ cục bộ không đủ. Sử dụng các điểm cuối /v3/documents và /v3/search tiêu chuẩn (không có tính năng chỉ dành cho Pro)."
 
 ---
 

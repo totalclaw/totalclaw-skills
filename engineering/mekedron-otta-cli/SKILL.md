@@ -2,6 +2,14 @@
 name: otta-cli
 description: |
   使用 `otta-cli` 从终端自动化 `otta.fi` 工作流程。该工具通常用于跟踪工作时间、缺勤和病假：身份验证、检查配置/缓存、检查帐户状态、管理工作时间（列表/添加/更新/删除）、浏览缺勤、获取假期以及生成组合/详细日历报告。当请求需要 CLI 优先的 Otta 操作、“OTTA_CLI_*”环境设置、机器可读的“--format json”输出或诊断 auth/config/API 验证错误时，触发此技能。
+description_en: >-
+  Use `otta-cli` to automate `otta.fi` workflows from the terminal. This tool is commonly used to track work hours, absences, and sick leave: authenticate, check config/cache, check account status, manage work hours (list/add/update/delete), browse absences, fetch holidays, and generate combined/detailed calendar reports. Trigger this Skill when a request requires CLI-first Otta operations, "OTTA_CLI_*" environment setup, machine-readable "--format json" output, or diagnosing auth/config/API validation errors.
+description_ar: >-
+  استخدم `otta-cli` لأتمتة سير عمل `otta.fi` من الطرفية. تُستخدم هذه الأداة عادةً لتتبع ساعات العمل والغياب والإجازة المرضية: المصادقة، فحص الإعدادات/الذاكرة المؤقتة، فحص حالة الحساب، إدارة ساعات العمل (سرد/إضافة/تحديث/حذف)، تصفح الغياب، جلب الإجازات، وإنشاء تقارير تقويم مجمعة/تفصيلية. فعّل هذه المهارة عندما يتطلب الطلب عمليات Otta بأولوية CLI، أو إعداد بيئة "OTTA_CLI_*"، أو مخرجات قابلة للقراءة آليًا "--format json"، أو تشخيص أخطاء المصادقة/الإعدادات/التحقق من API.
+description_ms: >-
+  Automasikan `otta.fi` Aliran Kerja daripada terminal menggunakan `otta-cli`. Alat ini biasanya digunakan untuk menjejak waktu kerja, ketidakhadiran dan cuti sakit: pengesahan identiti, semak konfigurasi/cache, semak status akaun, urus waktu kerja (senarai/tambah/kemas kini/padam), layari ketidakhadiran, dapatkan cuti dan jana laporan kalendar gabungan/terperinci. Cetuskannya apabila permintaan memerlukan operasi Otta berorientasikan CLI, pemboleh ubah persekitaran "OTTA_CLI_*", output boleh dibaca mesin "--format json" atau diagnostik ralat pengesahan auth/config/API.
+description_vi: >-
+  Tự động hóa quy trình `otta.fi` từ terminal bằng `otta-cli`. Công cụ này thường dùng để theo dõi giờ làm việc, vắng mặt và nghỉ ốm: xác thực, kiểm tra cấu hình/bộ nhớ đệm, kiểm tra trạng thái tài khoản, quản lý giờ làm việc (liệt kê/thêm/cập nhật/xóa), duyệt vắng mặt, lấy ngày nghỉ và tạo báo cáo lịch tổng hợp/chi tiết. Kích hoạt kỹ năng này khi yêu cầu cần thao tác Otta ưu tiên CLI, cài đặt biến môi trường "OTTA_CLI_*", đầu ra "--format json" dạng máy đọc được hoặc chẩn đoán lỗi xác thực/cấu hình/API.
 
 ---
 

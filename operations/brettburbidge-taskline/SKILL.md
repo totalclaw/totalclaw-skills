@@ -2,6 +2,14 @@
 name: taskline-ai
 description: |
   通过 MyTaskline.com 进行人工智能驱动的自然语言任务管理。通过自动项目创建、人员分配、智能日期解析和优先级检测，将复杂的请求（例如“要求 Sarah 在周五之前以高优先级审查移动项目文档”）转换为完全结构化的任务。具有完整的意图识别、多实体解析以及与 MyTaskline.com 平台的无缝集成，可提高个人和团队的生产力。
+description_en: >-
+  AI-powered natural language task management via MyTaskline.com. Converts complex requests (e.g., "ask Sarah to review the mobile project doc by Friday with high priority") into fully structured tasks with automatic project creation, assignee assignment, smart date parsing, and priority detection. Features full intent recognition, multi-entity parsing, and seamless integration with the MyTaskline.com platform to boost personal and team productivity.
+description_ar: >-
+  إدارة مهام باللغة الطبيعية مدعومة بالذكاء الاصطناعي عبر MyTaskline.com. تحويل الطلبات المعقدة (مثل "اطلب من Sarah مراجعة مستند المشروع المحمول بأولوية عالية قبل الجمعة") إلى مهام منظمة بالكامل عبر إنشاء المشاريع التلقائي، وتعيين الأشخاص، والتحليل الذكي للتواريخ، واكتشاف الأولويات. تتميز بتعرف كامل على النوايا، وتحليل متعدد الكيانات، وتكامل سلس مع منصة MyTaskline.com لتعزيز إنتاجية الأفراد والفرق.
+description_ms: >-
+  Pengurusan tugasan bahasa semula jadi dipacu AI melalui MyTaskline.com. Tukar permintaan kompleks (contohnya "minta Sarah menyemak dokumen projek mudah alih sebelum Jumaat dengan keutamaan tinggi") kepada tugasan berstruktur penuh melalui penciptaan projek automatik, penugasan orang, penghuraian tarikh pintar dan pengesanan keutamaan. Dengan pengecaman niat penuh, penghuraian berbilang entiti dan integrasi lancar dengan platform MyTaskline.com untuk meningkatkan produktiviti individu dan pasukan.
+description_vi: >-
+  Quản lý tác vụ bằng ngôn ngữ tự nhiên do AI điều khiển thông qua MyTaskline.com. Chuyển đổi các yêu cầu phức tạp (ví dụ: "yêu cầu Sarah xem xét tài liệu dự án di động trước thứ Sáu với mức ưu tiên cao") thành các tác vụ có cấu trúc đầy đủ với tính năng tự động tạo dự án, phân công người, phân tích ngày thông minh và phát hiện mức ưu tiên. Với khả năng nhận diện ý định đầy đủ, phân giải đa thực thể và tích hợp liền mạch với nền tảng MyTaskline.com, nâng cao năng suất cá nhân và nhóm.
 
 ---
 

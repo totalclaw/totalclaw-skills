@@ -2,6 +2,14 @@
 name: solo-content-gen
 description: |
   从 PRD 生成社交媒体内容包 — LinkedIn 帖子、Reddit 答案草稿和 Twitter/X 线程。当用户说“创建内容”、“撰写 LinkedIn 帖子”、“社交媒体包”、“营销文案”或“促销内容”时使用。请勿用于社区主题响应（使用 /community-outreach）或视频脚本（使用 /video-promo）。
+description_en: >-
+  Generate a social media content pack from a PRD — LinkedIn posts, Reddit answer drafts, and Twitter/X threads. Use when the user says "create content", "write LinkedIn post", "social media pack", "marketing copy", or "promo content". Do not use for community topic responses (use /community-outreach) or video scripts (use /video-promo).
+description_ar: >-
+  إنشاء حزمة محتوى وسائل التواصل الاجتماعي من PRD — منشورات LinkedIn، مسودات إجابات Reddit وخيوط Twitter/X. يُستخدم عندما يقول المستخدم "إنشاء محتوى"، "كتابة منشور LinkedIn"، "حزمة وسائل التواصل الاجتماعي"، "نص تسويقي" أو "محتوى ترويجي". لا تستخدم للرد على مواضيع المجتمع (استخدم /community-outreach) أو نصوص الفيديو (استخدم /video-promo).
+description_ms: >-
+  Jana pakej kandungan media sosial daripada PRD — siaran LinkedIn, draf jawapan Reddit dan urutan Twitter/X. Gunakan apabila pengguna berkata "cipta kandungan", "tulis siaran LinkedIn", "pakej media sosial", "salinan pemasaran" atau "kandungan promosi". Jangan gunakan untuk respons topik komuniti (gunakan /community-outreach) atau skrip video (gunakan /video-promo).
+description_vi: >-
+  Tạo gói nội dung mạng xã hội từ PRD — bài đăng LinkedIn, bản nháp trả lời Reddit và chuỗi Twitter/X. Dùng khi người dùng nói "tạo nội dung", "viết bài LinkedIn", "gói mạng xã hội", "nội dung tiếp thị" hoặc "nội dung quảng bá". Không dùng để phản hồi chủ đề cộng đồng (dùng /community-outreach) hoặc kịch bản video (dùng /video-promo).
 license: MIT
 metadata:
   author: fortunto2

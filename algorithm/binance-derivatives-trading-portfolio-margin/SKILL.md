@@ -1,6 +1,10 @@
 ---
 name: derivatives-trading-portfolio-margin
 description: 使用币安 API 进行币安衍生品交易投资组合保证金请求。身份验证需要 API 密钥和密钥。支持测试网和主网。
+description_en: "Use Binance API for Binance Derivatives trading portfolio margin requests. Authentication requires the API key and key. Supports testnet and mainnet."
+description_ar: "استخدم Binance API لطلبات هامش محفظة تداول مشتقات Binance. تتطلب المصادقة استخدام المفتاح والمفتاح API. يدعم testnet والشبكة الرئيسية."
+description_ms: "Permintaan margin portfolio dagangan derivatif Binance menggunakan Binance API. Pengesahan memerlukan kunci API dan rahsia. Menyokong testnet dan mainnet."
+description_vi: "Yêu cầu ký quỹ danh mục giao dịch phái sinh Binance bằng Binance API. Xác thực cần khóa và bí mật API. Hỗ trợ testnet và mainnet."
 metadata:
   version: 1.0.0
   author: Binance

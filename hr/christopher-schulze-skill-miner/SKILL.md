@@ -2,6 +2,10 @@
 name: skill-miner
 description: |
   来自 ClawHub 研究的专业技能发现和清洁技能创造。当您需要查找现有功能、研究方法或基于 ClawHub 灵感构建新技能而无需下载外部代码时使用。实现安全的工作流程：搜索 ClawHub → 检查元数据 → 分析方法 → 构建自己的干净实现。防止安全风险，同时实现快速技能开发。
+description_en: "Professional skill discovery and clean skill creation from ClawHub research. Use when you need to find existing capabilities, research methods, or build new skills inspired by ClawHub without downloading external code. Implements a safe workflow: search ClawHub → check metadata → analyze the approach → build your own clean implementation. Prevents security risks while enabling rapid skill development."
+description_ar: "اكتشاف مهارات احترافية وإنشاء مهارات نظيفة من أبحاث ClawHub. يُستخدم عندما تحتاج إلى العثور على وظائف موجودة أو طرق بحث أو بناء مهارات جديدة مستوحاة من ClawHub دون تنزيل تعليمات برمجية خارجية. ينفذ سير عمل آمن: البحث في ClawHub ← فحص البيانات الوصفية ← تحليل الطريقة ← بناء تنفيذك النظيف الخاص. يمنع المخاطر الأمنية مع تمكين تطوير المهارات السريع."
+description_ms: "Penemuan Kemahiran dan penciptaan Kemahiran bersih profesional daripada penyelidikan ClawHub. Gunakan apabila anda perlu mencari fungsi sedia ada, menyelidik kaedah atau membina Kemahiran baharu berdasarkan inspirasi ClawHub tanpa memuat turun kod luaran. Laksanakan Aliran Kerja selamat: cari ClawHub → semak metadata → analisis kaedah → bina pelaksanaan bersih sendiri. Elakkan risiko keselamatan sambil membolehkan pembangunan Kemahiran pantas."
+description_vi: "Khám phá Kỹ năng chuyên nghiệp và tạo Kỹ năng sạch từ nghiên cứu ClawHub. Dùng khi bạn cần tìm chức năng hiện có, nghiên cứu phương pháp hoặc xây dựng Kỹ năng mới dựa trên cảm hứng ClawHub mà không cần tải mã bên ngoài. Triển khai Quy trình trình an toàn: tìm kiếm ClawHub → kiểm tra siêu dữ liệu → phân tích phương pháp → xây dựng triển khai sạch của riêng bạn. Ngăn ngừa rủi ro bảo mật đồng thời đạt được phát triển Kỹ năng nhanh chóng."
 
 ---
 

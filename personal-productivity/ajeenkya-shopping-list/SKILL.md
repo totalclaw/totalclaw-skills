@@ -6,6 +6,13 @@ description: |
   历史。添加项目、勾选它们、按类别整理 — 全部完成
   自然语言。用于任何购物清单、杂货清单、“添加到清单”、
   “我们需要什么”或“我们需要购买”的请求。
+description_en: >-
+  Conversational shopping lists with categories, family sharing, and purchase history. Add items, check them off, organize by category — all done in natural language. Use for any shopping list, grocery list, "add to list", "what do we need", or "what do we need to buy" request.
+description_ar: >-
+  قائمة تسوق محادثية تتضمن الفئات والمشاركة العائلية وسجل المشتريات. أضف عناصر وحددها ونظّمها حسب الفئة — كل ذلك باللغة الطبيعية. تُستخدم لأي طلب قائمة تسوق أو قائمة بقالة أو "أضف إلى القائمة" أو "ماذا نحتاج" أو "ماذا نحتاج أن نشتري".
+description_ms: >-
+  Termasuk sejarah senarai beli Sembang kategori, perkongsian keluarga dan pembelian. Tambah item, tanda item, susun mengikut kategori — semuanya dalam bahasa semula jadi. Untuk sebarang permintaan senarai beli, senarai runcit, "tambah ke senarai", "apa yang kita perlukan" atau "apa yang perlu kita beli".
+description_vi: "Bao gồm lịch sử danh sách mua sắm kiểu Trò chuyện với danh mục, chia sẻ gia đình và mục đã mua. Thêm mục, đánh dấu chúng, sắp xếp theo danh mục — tất cả bằng ngôn ngữ tự nhiên. Dùng cho mọi yêu cầu về danh sách mua sắm, danh sách tạp hóa, «thêm vào danh sách», «chúng ta cần gì» hoặc «chúng ta cần mua gì»."
 
 ---
 

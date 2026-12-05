@@ -1,6 +1,10 @@
 ---
 name: openmeteo-sh-weather-advanced
 description: 来自免费 OpenMeteo API 的高级天气：历史数据、详细变量选择、模型选择、过去几天和深入预报。当用户询问历史天气、特定天气模型、利基变量（压力、露点、雪深等）或需要除简单的当前/预测查询之外的细粒度控制时使用。
+description_en: "Advanced weather from free OpenMeteo API: historical data, detailed variable selection, model selection, past days and in-depth forecasts. Use when the user is asking about historical weather, specific weather models, niche variables (pressure, dew point, snow depth, etc.) or needs fine-grained control beyond simple current/forecast queries."
+description_ar: "الطقس المتقدم من OpenMeteo المجاني API: البيانات التاريخية واختيار متغير مفصل واختيار النموذج والأيام الماضية والتنبؤات المتعمقة. يُستخدم عندما يسأل المستخدم عن الطقس التاريخي، ونماذج الطقس المحددة، والمتغيرات المتخصصة (الضغط، ونقطة الندى، وعمق الثلج، وما إلى ذلك) أو يحتاج إلى تحكم دقيق يتجاوز الاستعلامات الحالية/التوقعات البسيطة."
+description_ms: "Cuaca lanjutan daripada OpenMeteo API percuma: data sejarah, pemilihan pemboleh ubah terperinci, pemilihan model, hari lepas dan ramalan mendalam. Gunakan apabila pengguna bertanya tentang cuaca sejarah, model cuaca tertentu, pemboleh ubah khusus (tekanan, takat embun, kedalaman salji, dll.) atau memerlukan kawalan terperinci selain pertanyaan semasa/ramalan mudah."
+description_vi: "Thời tiết nâng cao từ OpenMeteo API miễn phí: dữ liệu lịch sử, chọn biến chi tiết, chọn mô hình, những ngày qua và dự báo chuyên sâu. Dùng khi người dùng hỏi về thời tiết lịch sử, mô hình thời tiết cụ thể, biến thích hợp (áp suất, điểm sương, độ sâu tuyết, v.v.) hoặc cần kiểm soát chi tiết ngoài truy vấn hiện tại/dự báo đơn giản."
 metadata: {"openclaw":{"emoji":"🌦","requires":{"bins":["openmeteo"]}}}
 homepage: https://github.com/lstpsche/openmeteo-sh
 user-invocable: true

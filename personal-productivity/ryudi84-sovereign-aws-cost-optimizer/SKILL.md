@@ -1,6 +1,10 @@
 ---
 name: AWS Cost Optimizer
 description: 分析 AWS 基础设施以节省成本。调整规模、预留实例、节省计划、未使用的资源。
+description_en: "Analyze AWS infrastructure to save costs. Resizing, Reserved Instances, Savings Plans, Unused Resources."
+description_ar: "تحليل البنية التحتية لـ AWS لتوفير التكاليف. تغيير الحجم، والمثيلات المحجوزة، وخطط التوفير، والموارد غير المستخدمة."
+description_ms: "Analisis infrastruktur AWS untuk jimat kos. Laraskan saiz, reserved instance, savings plan, sumber tidak digunakan."
+description_vi: "Phân tích hạ tầng AWS để tiết kiệm chi phí. Điều chỉnh quy mô, phiên bản dành riêng, gói tiết kiệm, tài nguyên chưa dùng."
 
 ---
 

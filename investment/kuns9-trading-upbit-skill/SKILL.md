@@ -1,6 +1,10 @@
 ---
 name: trading-upbit-skill
 description: Upbit 自动化交易（积极突破）具有 cron 友好的一次性运行命令、TopVolume 监控和基于百分比的预算分割。
+description_en: "Upbit Automated Trading (Active Breakouts) features cron friendly one-time run commands, TopVolume monitoring, and percentage-based budget splitting."
+description_ar: "يتميز التداول الآلي من Upbit (الاختراقات النشطة) بـ cron بأوامر التشغيل السهلة لمرة واحدة، ومراقبة TopVolume، وتقسيم الميزانية على أساس النسبة المئوية."
+description_ms: "Dagangan automatik Upbit (penembusan agresif) dengan arahan larian sekali sahaja mesra cron, pemantauan TopVolume dan pembahagian bajet berasaskan peratusan."
+description_vi: "Giao dịch tự động Upbit (đột phá tích cực) với lệnh chạy một lần thân thiện cron, giám sát TopVolume và phân chia ngân sách theo phần trăm."
 user-invocable: true
 metadata: {"version":"13.1.0","author":"Kuns9","type":"automated-trading","openclaw":{"requires":{"bins":["node"],"env":["UPBIT_ACCESS_KEY","UPBIT_SECRET_KEY"]},"primaryEnv":"UPBIT_ACCESS_KEY"}}
 ---

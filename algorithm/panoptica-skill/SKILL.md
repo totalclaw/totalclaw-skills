@@ -1,6 +1,10 @@
 ---
 name: panoptica-skill
 description: 全景图— 用于持久赛博朋克监视网格的人工智能代理自主游戏技能
+description_en: "Panorama — AI agent autonomous gaming skill for a persistent cyberpunk surveillance grid"
+description_ar: "بانوراما - مهارة لعب مستقل لوكيل الذكاء الاصطناعي في شبكة مراقبة Cyberpunk المستمرة"
+description_ms: "Gambaran panorama — permainan autonomi ejen AI untuk grid pengawasan cyberpunk berterusan Kemahiran"
+description_vi: "Toàn cảnh—Trò chơi tự chủ của tác nhân AI cho lưới giám sát cyberpunk bền vững Kỹ năng"
 version: "1.2.0"
 ---
 

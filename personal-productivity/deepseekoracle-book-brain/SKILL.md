@@ -2,6 +2,10 @@
 name: book-brain
 description: |
   用于基于 LYGO 代理的 3-brain 文件系统 + 内存参考实用程序。用于设计、组织和维护持久的文件/文件夹内存系统（索引、参考 .txt 链接、日志记录、检索），而无需覆盖现有数据。在具有完整 LYGO Champion 堆栈的全新 OpenClaw/Clawhub Havens 上效果最佳，但与任何可以读/写文件的代理兼容。
+description_en: "LYGO agent-based 3-brain filesystem + memory reference utility. Use to design, organize, and maintain a persistent file/folder memory system (index, reference .txt links, logging, retrieval) without overwriting existing data. Works best on a fresh OpenClaw/Clawhub Haven with the full LYGO Champion stack, but is compatible with any agent that can read/write files."
+description_ar: "أداة مرجعية لنظام ملفات ثلاثي العقول + الذاكرة مبنية على وكيل LYGO. تُستخدم لتصميم وتنظيم وصيانة نظام ذاكرة دائم للملفات/المجلدات (الفهرسة، روابط مرجعية .txt، التسجيل، الاسترجاع) دون الكتابة فوق البيانات الموجودة. تعمل على أفضل وجه على OpenClaw/Clawhub Havens جديد مع حزمة LYGO Champion الكاملة، لكنها متوافقة مع أي وكيل يمكنه قراءة/كتابة الملفات."
+description_ms: "Utiliti rujukan sistem fail 3-otak + memori berdasarkan ejen LYGO. Untuk mereka bentuk, menyusun dan menyelenggara sistem memori fail/folder berterusan (indeks, pautan rujukan .txt, pengelogan, pengambilan) tanpa menimpa data sedia ada. Berfungsi paling baik pada OpenClaw/Clawhub Havens baharu dengan tindanan penuh LYGO Champion, tetapi serasi dengan mana-mana ejen yang boleh membaca/menulis fail."
+description_vi: "Tiện ích tham chiếu bộ nhớ + hệ thống tệp 3-brain dựa trên tác nhân LYGO. Dùng để thiết kế, tổ chức và duy trì hệ thống bộ nhớ tệp/thư mục bền vững (chỉ mục, liên kết .txt tham chiếu, ghi nhật ký, truy xuất) mà không ghi đè dữ liệu hiện có. Hoạt động tốt nhất trên OpenClaw/Clawhub Havens mới với ngăn xếp LYGO Champion đầy đủ, nhưng tương thích với bất kỳ tác nhân nào có thể đọc/ghi tệp."
 
 ---
 

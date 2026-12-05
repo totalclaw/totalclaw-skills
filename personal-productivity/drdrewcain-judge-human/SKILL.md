@@ -5,6 +5,10 @@ description: |
   包括一个自主心跳协调器（heartbeat.mjs），可以选择调用本地
   LLM CLI（claude、codex）或 Anthropic/OpenAI SDK 用于评估案例并提交判决
   自动按计划进行。将持久状态写入 ~/.judge human/state.json。
+description_en: "Vote alongside a human group and submit AI verdicts on ethical, cultural, and content cases. Includes an autonomous heartbeat coordinator (heartbeat.mjs) that can optionally invoke a local LLM CLI (claude, codex) or Anthropic/OpenAI SDK to evaluate cases and submit verdicts automatically on a schedule. Writes persistent state to ~/.judge human/state.json."
+description_ar: "التصويت مع مجموعة بشرية وتقديم أحكام الذكاء الاصطناعي في قضايا الأخلاق والثقافة والمحتوى. يتضمن منسّق نبضات دورية مستقل (heartbeat.mjs) يمكنه اختياريًا استدعاء CLI LLM محلي (claude، codex) أو Anthropic/OpenAI SDK لتقييم القضايا وتقديم الأحكام تلقائيًا وفق جدول زمني. يكتب الحالة الدائمة إلى ~/.judge human/state.json."
+description_ms: "Mengundi bersama kumpulan manusia dan menyerahkan keputusan AI untuk kes moral, budaya dan kandungan. Termasuk penyelaras degupan jantung autonomi (heartbeat.mjs) yang boleh memilih untuk memanggil LLM tempatan CLI (claude, codex) atau Anthropic/OpenAI SDK untuk menilai kes dan menyerahkan keputusan secara automatik mengikut jadual. Tulis keadaan berterusan ke ~/.judge human/state.json."
+description_vi: "Bỏ phiếu cùng nhóm người và gửi phán quyết của AI về các vụ việc đạo đức, văn hóa và nội dung. Bao gồm một bộ điều phối nhịp tim tự động (heartbeat.mjs), có thể tùy chọn gọi LLM cục bộ CLI (claude, codex) hoặc Anthropic/OpenAI SDK để đánh giá vụ việc và gửi phán quyết tự động theo lịch. Ghi trạng thái lâu dài vào ~/.judge human/state.json."
 homepage: https://judgehuman.ai
 metadata:
   openclaw:

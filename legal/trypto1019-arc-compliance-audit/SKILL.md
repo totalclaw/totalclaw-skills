@@ -1,6 +1,10 @@
 ---
 name: compliance-audit
 description: 自主代理操作的不可变审计跟踪。使用防篡改哈希记录技能执行、数据访问、决策和预算更改。对于企业治理、事件响应和信任验证至关重要。
+description_en: "Immutable audit trail of autonomous agent operations. Record Skill execution, data access, decisions and budget changes using tamper-proof hashes. Critical for enterprise governance, incident response, and trust verification."
+description_ar: "مسار تدقيق غير قابل للتغيير لعمليات الوكيل المستقل. سجل تنفيذ مهارة والوصول إلى البيانات والقرارات وتغييرات الميزانية باستخدام التجزئة المقاومة للتلاعب. ضروري لحوكمة المؤسسة والاستجابة للحوادث والتحقق من الثقة."
+description_ms: "Jejak audit tidak boleh ubah untuk operasi ejen autonomi. Rekod pelaksanaan Kemahiran, akses data, keputusan dan perubahan belanjawan dengan cincangan kalis gangguan. Penting untuk tadbir urus perusahaan, tindak balas insiden dan pengesahan kepercayaan."
+description_vi: "Dấu vết kiểm toán bất biến cho hoạt động của đại lý tự chủ. Ghi lại việc thực thi Kỹ năng, truy cập dữ liệu, quyết định và thay đổi ngân sách bằng hàm băm chống giả mạo. Thiết yếu cho quản trị doanh nghiệp, ứng phó sự cố và xác minh tin cậy."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "📋", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

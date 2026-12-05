@@ -2,6 +2,10 @@
 name: youtube-summary
 description: |
   使用 youtube2md 将 YouTube 视频总结为结构化 Markdown，包括章节注释、时间戳链接和关键要点。当用户提供一个或多个 YouTube URL 并要求提供摘要、学习笔记、特定于语言的摘要、文本提取或机器可读的 JSON 输出时使用。
+description_en: "Use youtube2md to summarize YouTube videos into structured Markdown, including chapter annotations, timestamp links, and key takeaways. Use when users provide one or more YouTube URL and request summaries, study notes, language-specific summaries, text extraction, or machine-readable JSON output."
+description_ar: "لخّص مقاطع فيديو YouTube إلى Markdown منظمة باستخدام youtube2md، بما في ذلك ملاحظات الفصول وروابط الطوابع الزمنية والنقاط الرئيسية. استخدمه عندما يوفر المستخدم رابطًا واحدًا أو أكثر من URL YouTube ويطلب ملخصًا أو ملاحظات دراسة أو ملخصًا خاصًا بلغة معينة أو استخراج نص أو مخرجات JSON قابلة للقراءة آليًا."
+description_ms: "Ringkaskan video YouTube kepada Markdown berstruktur menggunakan youtube2md, termasuk anotasi bab, pautan cap masa dan perkara utama. Gunakan apabila pengguna memberikan satu atau lebih URL YouTube dan meminta ringkasan, nota pembelajaran, ringkasan khusus bahasa, pengekstrakan teks atau output JSON boleh baca mesin."
+description_vi: "Tóm tắt video YouTube thành Markdown có cấu trúc bằng youtube2md, gồm chú thích chương, liên kết dấu thời gian và điểm chính. Dùng khi người dùng cung cấp một hoặc nhiều URL YouTube và yêu cầu tóm tắt, ghi chú học tập, tóm tắt theo ngôn ngữ cụ thể, trích xuất văn bản hoặc đầu ra JSON dạng máy đọc được."
 env:
   - name: OPENAI_API_KEY
     required: false

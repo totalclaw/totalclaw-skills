@@ -1,6 +1,10 @@
 ---
 name: feishu-doc
 description: 从飞书维基、文档、表格和 Bitable 中获取内容。自动将 Wiki URL 解析为真实实体并将内容转换为 Markdown。
+description_en: "Get content from Feishu Wiki, Docs, Sheets, and Bitable. Automatically parse Wiki URL to a real entity and convert content to Markdown."
+description_ar: "احصل على محتوى من Feishu Wiki، وDocs، وSheets، وBitable. تحليل Wiki URL تلقائيًا إلى كيان حقيقي وتحويل المحتوى إلى Markdown."
+description_ms: "Dapatkan kandungan daripada Wiki Feishu, Dokumen, Hamparan dan Bitable. Automatik huraikan Wiki URL kepada entiti sebenar dan tukar kandungan kepada Markdown."
+description_vi: "Lấy nội dung từ Feishu Wiki, tài liệu, bảng tính và Bitable. Tự động phân giải Wiki URL thành thực thể thật và chuyển đổi nội dung thành Markdown."
 tags: [feishu, lark, wiki, doc, sheet, document, reader, writer]
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: asana
 description: 通过 Asana REST API 将 Asana 与 Clawdbot 集成。当您需要列出/搜索/创建/更新 Asana 任务/项目/工作区，或为个人本地集成（OOB/手动代码粘贴）设置 Asana OAuth（授权代码授予）时使用。
+description_en: "Integrate Asana with Clawdbot via Asana REST API. Use when you need to list/search/create/update Asana tasks/projects/Workspace, or for personal local integrations (OOB/manual code pasting) Settings Asana OAuth (authorization code grant)."
+description_ar: "قم بدمج Asana مع Clawdbot عبر Asana REST API. استخدمه عندما تحتاج إلى سرد/بحث/إنشاء/تحديث مهام/مشاريع Asana/مساحة العمل، أو لعمليات التكامل المحلية الشخصية (OOB/لصق التعليمات البرمجية يدويًا) الإعدادات Asana OAuth (منح رمز التفويض)."
+description_ms: "Integrasi Asana dengan Clawdbot melalui Asana REST API. Gunakan apabila anda perlu menyenaraikan/mencari/mencipta/mengemas kini tugasan/projek/Ruang Kerja Asana, atau untuk Tetapan Asana OAuth (pemberian kod kebenaran) bagi integrasi tempatan peribadi (OOB/tampal kod manual)."
+description_vi: "Tích hợp Asana với Clawdbot qua Asana REST API. Sử dụng khi bạn cần liệt kê/tìm kiếm/tạo/cập nhật tác vụ/dự án/Không gian làm việc Asana, hoặc cấu hình Asana OAuth cho tích hợp cục bộ cá nhân (OOB/dán mã thủ công) (ủy quyền mã cấp)."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: chichi-speech
 description: 使用 Qwen3 和专门的语音克隆提供高质量文本转语音的 RESTful 服务。针对重复使用特定语音提示进行了优化，以避免重新计算。
+description_en: "Provides a high-quality text-to-speech RESTful service using Qwen3 and a specialized speech clone. Optimized for reusing specific voice prompts to avoid recalculation."
+description_ar: "يوفر خدمة RESTful عالية الجودة لتحويل النص إلى كلام باستخدام Qwen3 واستنساخ الكلام المتخصص. مُحسّن لإعادة استخدام مطالبات صوتية محددة لتجنب إعادة الحساب."
+description_ms: "Perkhidmatan RESTful yang menyediakan teks ke pertuturan berkualiti tinggi menggunakan Qwen3 dan pengklonan suara khusus. Dioptimumkan untuk penggunaan semula gesaan suara tertentu bagi mengelakkan pengiraan semula."
+description_vi: "Dịch vụ RESTful cung cấp chuyển văn bản thành giọng nói chất lượng cao bằng Qwen3 và nhân bản giọng nói chuyên dụng. Được tối ưu cho việc tái sử dụng lời nhắc giọng nói cụ thể để tránh tính toán lại."
 
 ---
 

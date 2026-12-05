@@ -1,6 +1,10 @@
 ---
 name: capmonster
 description: 使用 CapMonster Cloud API 解决验证码（reCAPTCHA v2/v3、hCaptcha、Cloudflare Turnstile、图像验证码）。当浏览器自动化遇到验证码挑战时使用。
+description_en: "Use CapMonster Cloud API to solve captchas (reCAPTCHA v2/v3, hCaptcha, Cloudflare Turnstile, image captchas). Used when browser automation encounters a captcha challenge."
+description_ar: "استخدم CapMonster Cloud API لحل رموز التحقق (reCAPTCHA v2/v3، hCaptcha، Cloudflare Turnstile، رموز التحقق للصور). يُستخدم عندما تواجه أتمتة المتصفح تحديًا captcha."
+description_ms: "Selesaikan captcha (reCAPTCHA v2/v3, hCaptcha, Cloudflare Turnstile, captcha imej) menggunakan CapMonster Cloud API. Gunakan apabila automasi pelayar menghadapi cabaran captcha."
+description_vi: "Sử dụng CapMonster Cloud API để giải captcha (reCAPTCHA v2/v3, hCaptcha, Cloudflare Turnstile, captcha hình ảnh). Sử dụng khi tự động hóa trình duyệt gặp thử thách captcha."
 
 ---
 

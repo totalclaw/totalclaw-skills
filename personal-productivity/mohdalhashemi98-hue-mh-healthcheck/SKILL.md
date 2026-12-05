@@ -2,6 +2,10 @@
 name: healthcheck
 description: |
   OpenClaw 部署的主机安全强化和风险容忍配置。当用户要求对运行 OpenClaw 的计算机（笔记本电脑、工作站、Pi、VPS）进行安全审核、防火墙/SSH/更新强化、风险态势、暴露审查、用于定期检查的 OpenClaw cron 调度或版本状态检查时使用。
+description_en: "Host security hardening and risk tolerance configuration for OpenClaw deployments. Use when users request security audits of machines running OpenClaw (laptops, workstations, Pi, VPS), firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks."
+description_ar: "تعزيز أمان المضيف وتهيئة تحمّل المخاطر لنشر OpenClaw. استخدمه عندما يطلب المستخدم تدقيقًا أمنيًا لجهاز كمبيوتر يشغّل OpenClaw (حاسوب محمول، محطة عمل، Pi، VPS)، أو تعزيز الجدار الناري/SSH/التحديثات، أو تقييم وضع المخاطر، أو مراجعة التعرّض، أو جدولة OpenClaw cron للفحوصات الدورية، أو فحص حالة الإصدار."
+description_ms: "Pengukuhan keselamatan hos dan konfigurasi toleransi risiko untuk penggunaan OpenClaw. Gunakan apabila pengguna meminta audit keselamatan, pengukuhan firewall/SSH/kemas kini, postur risiko, semakan pendedahan, penjadualan OpenClaw cron untuk pemeriksaan berkala atau semakan status versi pada komputer yang menjalankan OpenClaw (laptop, workstation, Pi, VPS)."
+description_vi: "Tăng cường bảo mật máy chủ và cấu hình dung sai rủi ro cho triển khai OpenClaw. Dùng khi người dùng yêu cầu kiểm toán bảo mật, tăng cường tường lửa/SSH/cập nhật, đánh giá tư thế rủi ro, xem xét phơi nhiễm, lên lịch OpenClaw cron để kiểm tra định kỳ hoặc kiểm tra trạng thái phiên bản cho máy tính (laptop, máy trạm, Pi, VPS) đang chạy OpenClaw."
 
 ---
 

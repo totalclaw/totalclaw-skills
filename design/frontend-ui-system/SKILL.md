@@ -1,6 +1,10 @@
 ---
 name: frontend_ui_system
 description: 使用 v0.dev 类型的方法设计和实现应用程序、网站和仪表板的高质量界面：清晰的视觉方向、设计系统、强大的视觉层次结构、可重用的组件、移动优先、UI 一致性和迭代审查。
+description_en: "Design and implement high-quality interfaces for apps, websites, and dashboards using a v0.dev-type approach: clear visual direction, design systems, strong visual hierarchy, reusable components, mobile-first, UI consistency, and iterative reviews."
+description_ar: "قم بتصميم وتنفيذ واجهات عالية الجودة للتطبيقات ومواقع الويب ولوحات المعلومات باستخدام نهج من نوع v0.dev: اتجاه مرئي واضح، وأنظمة تصميم، وتسلسل هرمي مرئي قوي، ومكونات قابلة لإعادة الاستخدام، والهواتف المحمولة أولاً، واتساق واجهة المستخدم، والمراجعات المتكررة."
+description_ms: "Reka dan bina antara muka berkualiti tinggi untuk aplikasi, laman web dan papan pemuka menggunakan pendekatan jenis v0.dev: arah visual yang jelas, sistem reka bentuk, hierarki visual yang kukuh, komponen boleh guna semula, mudah alih dahulu, konsistensi UI dan semakan berulang."
+description_vi: "Thiết kế và triển khai giao diện chất lượng cao cho ứng dụng, trang web và bảng điều khiển theo cách tiếp cận kiểu v0.dev: định hướng thị giác rõ ràng, hệ thống thiết kế, phân cấp thị giác mạnh, thành phần tái sử dụng, ưu tiên di động, nhất quán UI và đánh giá lặp lại."
 
 ---
 

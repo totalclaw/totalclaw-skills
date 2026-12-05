@@ -1,6 +1,10 @@
 ---
 name: mineru-pdf-extractor
 description: 使用 MinerU API 将 PDF 内容提取到 Markdown。支持公式、表格、OCR。提供本地文件和在线URL解析两种方式。
+description_en: "Use MinerU API to extract PDF content into Markdown. Supports formulas, tables, OCR. Provides both local file and online URL parsing."
+description_ar: "استخرج محتوى PDF إلى Markdown باستخدام MinerU API. يدعم المعادلات والجداول وOCR. يوفر طريقتين: تحليل الملفات المحلية وتحليل URL عبر الإنترنت."
+description_ms: "Gunakan MinerU API untuk mengekstrak kandungan PDF ke Markdown. Menyokong formula, jadual, OCR. Menyediakan dua kaedah: penghuraian fail tempatan dan URL dalam talian."
+description_vi: "Trích xuất nội dung PDF sang Markdown bằng MinerU API. Hỗ trợ công thức, bảng, OCR. Cung cấp hai cách: tệp cục bộ và phân tích URL trực tuyến."
 author: Community
 version: 1.0.0
 homepage: https://mineru.net/

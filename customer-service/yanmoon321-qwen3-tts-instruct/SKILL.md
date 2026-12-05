@@ -2,6 +2,10 @@
 name: qwen3-tts-instruct
 version: 1.0.0
 description: 阿里云白练Qwen TTS，带语音/情绪预设
+description_en: "Alibaba Cloud Bailian Qwen TTS, with voice/emotion presets"
+description_ar: "Alibaba Cloud BailianQwen TTS، مع إعدادات مسبقة للصوت/العاطفة"
+description_ms: "Alibaba Cloud Bailian Qwen TTS, dengan pratetap suara/emosi"
+description_vi: "Alibaba Cloud Bailian Qwen TTS, có sẵn giọng nói/cảm xúc"
 metadata: {"openclaw":{"emoji":"🔊"},"requires":{"env":["DASHSCOPE_API_KEY"],"bins":["python3"]},"primaryEnv":"DASHSCOPE_API_KEY"}
 tags: [tts, voice, qwen, bailian, aliyun, speech, audio, mood]
 ---

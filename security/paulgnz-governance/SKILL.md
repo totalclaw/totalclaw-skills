@@ -1,6 +1,10 @@
 ---
 name: governance
 description: XPR 网络治理 — 社区、提案、政府合约投票
+description_en: "XPR Network Governance — Community, Proposal, Government Contract Voting"
+description_ar: "حوكمة شبكة XPR — تصويت المجتمع، والاقتراحات، والعقود الحكومية"
+description_ms: "Tadbir urus rangkaian XPR — komuniti, cadangan, undian kontrak kerajaan"
+description_vi: "Quản trị mạng XPR — cộng đồng, đề xuất, bỏ phiếu hợp đồng chính phủ"
 
 ---
 

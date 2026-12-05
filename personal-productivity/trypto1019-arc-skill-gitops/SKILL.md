@@ -1,6 +1,10 @@
 ---
 name: arc-skill-gitops
 description: 针对代理工作流程和技能的自动化部署、回滚和版本管理。
+description_en: "Automated deployment, rollback and version management for agent Workflow and Skill."
+description_ar: "النشر الآلي والتراجع وإدارة الإصدارات لسير عمل الوكيل ومهاراته."
+description_ms: "Penggunaan automatik, pengunduran dan pengurusan versi untuk Aliran Kerja ejen dan Kemahiran."
+description_vi: "Triển khai tự động, khôi phục và quản lý phiên bản cho quy trình agent Quy trình và Kỹ năng."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🚀", "os": ["darwin", "linux"], "requires": {"bins": ["python3", "git"]}}}
 ---

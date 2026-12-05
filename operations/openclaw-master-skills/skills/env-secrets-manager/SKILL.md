@@ -1,6 +1,10 @@
 ---
 name: "env-secrets-manager"
 description: "Env & Secrets Manager"
+description_zh: "环境变量与密钥管理器"
+description_ar: "مدير المتغيرات والأسرار"
+description_ms: "Pengurus Env & Rahsia"
+description_vi: "Trình quản lý biến môi trường và bí mật"
 ---
 
 # Env & Secrets Manager

@@ -2,6 +2,10 @@
 name: game-dev-rust-godot
 description: |
   使用 Rust+WASM 或 Godot 4.x 进行 HTML5 游戏的游戏开发工作流程。在创建新游戏、实施游戏机制或移植现有游戏时使用。遵循基于 TDD 的生产管道 v3.1，采用资产优先方法。涵盖 Rust(Macroquad/Bevy)、Godot HTML5 Export、资产获取、测试用例编写和 QA 自动化。主指令 (2026-02-06) - 仅允许 Rust+WASM 或 Godot，禁止 JS/TS 框架。
+description_en: "Game development workflow for HTML5 games using Rust+WASM or Godot 4.x. Use when creating new games, implementing game mechanics, or porting existing games. Follows a TDD-based production pipeline v3.1 with an asset-first approach. Covers Rust (Macroquad/Bevy), Godot HTML5 Export, asset acquisition, test case writing, and QA automation. Main directive (2026-02-06)—only Rust+WASM or Godot allowed; JS/TS frameworks prohibited."
+description_ar: "سير عمل تطوير ألعاب HTML5 باستخدام Rust+WASM أو Godot 4.x. استخدمه عند إنشاء لعبة جديدة أو تنفيذ آليات اللعبة أو نقل لعبة موجودة. يتبع خط إنتاج TDD الإصدار 3.1 بنهج الأصول أولًا. يغطي Rust (Macroquad/Bevy) وGodot HTML5 Export واكتساب الأصول وكتابة حالات الاختبار وأتمتة QA. التعليمات الرئيسية (2026-02-06) - يُسمح فقط بـ Rust+WASM أو Godot، ويُحظر استخدام أطر JS/TS."
+description_ms: "Pembangunan Aliran Kerja permainan HTML5 menggunakan Rust+WASM atau Godot 4.x. Digunakan semasa mencipta permainan baharu, melaksanakan mekanik permainan atau memindahkan permainan sedia ada. Mengikut saluran pengeluaran berasaskan TDD v3.1 dengan pendekatan aset-dahulu. Merangkumi Rust (Macroquad/Bevy), Godot HTML5 Export, perolehan aset, penulisan kes ujian dan automasi QA. Arahan utama (2026-02-06) - hanya Rust+WASM atau Godot dibenarkan, rangka kerja JS/TS dilarang."
+description_vi: "Phát triển Quy trình trò chơi HTML5 bằng Rust+WASM hoặc Godot 4.x. Dùng khi tạo trò chơi mới, triển khai cơ chế trò chơi hoặc chuyển đổi trò chơi hiện có. Tuân theo quy trình sản xuất dựa trên TDD v3.1 với phương pháp ưu tiên tài sản. Bao gồm Rust (Macroquad/Bevy), Godot HTML5 Export, thu thập tài sản, viết ca kiểm thử và tự động hóa QA. Chỉ thị chính (2026-02-06) - chỉ cho phép Rust+WASM hoặc Godot, cấm khung JS/TS."
 
 ---
 

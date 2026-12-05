@@ -1,6 +1,10 @@
 ---
 name: stellar-cli
 description: 与 Stellar 区块链交互——使用 Stellar CLI 管理密钥、网络和智能合约。
+description_en: "Interact with the Stellar blockchain - Manage keys, networks and smart contracts using Stellar CLI."
+description_ar: "تفاعل مع Stellar blockchain - إدارة المفاتيح والشبكات والعقود الذكية باستخدام Stellar CLI."
+description_ms: "Berinteraksi dengan blok rantai Stellar — gunakan CLI Stellar untuk mengurus kunci, rangkaian dan kontrak pintar."
+description_vi: "Tương tác với blockchain Stellar — dùng Stellar CLI để quản lý khóa, mạng và hợp đồng thông minh."
 user-invocable: true
 metadata: {"openclaw":{"emoji":"🌟","homepage":"https://developers.stellar.org/docs/tools/developer-tools/cli","os":["darwin","linux","win32"],"requires":{"bins":["stellar"]},"install":[{"id":"script","kind":"download","url":"https://github.com/stellar/stellar-cli/raw/main/install.sh","label":"Install Stellar CLI (install script — macOS/Linux)","os":["darwin","linux"],"bins":["stellar"]},{"id":"brew","kind":"brew","formula":"stellar-cli","bins":["stellar"],"label":"Install Stellar CLI (Homebrew — macOS/Linux)","os":["darwin","linux"]},{"id":"cargo","kind":"download","url":"https://crates.io/crates/stellar-cli","label":"Install Stellar CLI from source (cargo install --locked stellar-cli@25.1.0)","os":["darwin","linux","win32"],"bins":["stellar"]},{"id":"winget","kind":"download","url":"https://github.com/stellar/stellar-cli/releases/latest","label":"Install Stellar CLI (winget — Windows)","os":["win32"],"bins":["stellar"]}]}}
 ---

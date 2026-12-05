@@ -2,6 +2,10 @@
 name: content3
 version: 1.0.4
 description: Content3 API，用于创建视频、管理内容、提交评论以及发布到社交媒体。
+description_en: "Content3 API, used to create videos, manage content, submit comments, and post to social media."
+description_ar: "Content3 API، يُستخدم لإنشاء مقاطع فيديو وإدارة المحتوى وإرسال التعليقات والنشر على وسائل التواصل الاجتماعي."
+description_ms: "Content3 API, untuk mencipta video, mengurus kandungan, menghantar komen dan menerbitkan ke media sosial."
+description_vi: "Content3 API, dùng để tạo video, quản lý nội dung, gửi bình luận và đăng lên mạng xã hội."
 homepage: https://content3.app/developers
 metadata: {"clawdbot":{"emoji":"🎬"}}
 ---

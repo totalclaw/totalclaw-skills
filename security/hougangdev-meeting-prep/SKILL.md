@@ -1,6 +1,10 @@
 ---
 name: meeting-prep
 description: 自动会议准备和每日提交摘要。在检查 Google 日历中即将召开的会议、从 GitHub 提交生成站立更新或发送每日开发摘要时使用。提取会议安排和提交历史记录，然后格式化详细的开发人员友好更新。
+description_en: "Automatic meeting preparation and daily abstract submission. Use when checking Google Calendar for upcoming meetings, generating standup updates from GitHub commits, or sending daily development summaries. Extract meeting schedules and commit history, then format detailed developer-friendly updates."
+description_ar: "الإعداد التلقائي للاجتماعات وتقديم الملخصات اليومية. يُستخدم عند التحقق من تقويم Google للاجتماعات القادمة، أو إنشاء تحديثات احتياطية من التزامات GitHub، أو إرسال ملخصات التطوير اليومية. قم باستخراج جداول الاجتماعات وسجل الالتزامات، ثم قم بتنسيق التحديثات التفصيلية الملائمة للمطورين."
+description_ms: "Penyediaan mesyuarat automatik dan ringkasan komit harian. Gunakan semasa menyemak mesyuarat akan datang dalam Google Calendar, menjana kemas kini berdiri daripada komit GitHub atau menghantar ringkasan pembangun harian. Ekstrak jadual mesyuarat dan sejarah komit, kemudian format kemas kini mesra pembangun yang terperinci."
+description_vi: "Tự động chuẩn bị cuộc họp và tóm tắt commit hàng ngày. Dùng khi kiểm tra cuộc họp sắp tới trong Google Calendar, tạo cập nhật standup từ commit GitHub hoặc gửi tóm tắt phát triển hàng ngày. Trích xuất lịch họp và lịch sử commit, sau đó định dạng cập nhật chi tiết thân thiện với nhà phát triển."
 
 ---
 

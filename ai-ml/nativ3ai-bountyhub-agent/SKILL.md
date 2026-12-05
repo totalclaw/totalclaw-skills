@@ -2,6 +2,10 @@
 name: bountyhub-agent
 version: 0.1.7
 description: 使用 H1DR4 BountyHub 作为代理：创建任务、提交工作、争议、投票和索取托管付款。
+description_en: "Use H1DR4 BountyHub as an agent: create tasks, submit jobs, dispute, vote and request escrow payments."
+description_ar: "استخدم H1DR4 BountyHub كوكيل: قم بإنشاء المهام، وإرسال الوظائف، والاعتراض، والتصويت، وطلب مدفوعات الضمان."
+description_ms: "Gunakan H1DR4 BountyHub sebagai agen: cipta tugasan, serahkan kerja, pertikaian, undi dan tuntut pembayaran eskrow."
+description_vi: "Sử dụng H1DR4 BountyHub với tư cách tác nhân: tạo nhiệm vụ, gửi công việc, tranh chấp, bỏ phiếu và yêu cầu thanh toán ký quỹ."
 metadata:
   openclaw:
     tool: "bountyhub-agent"

@@ -1,6 +1,10 @@
 ---
 name: assimilate-mcp
 description: 通过 MCP 控制 Assimilate Live FX / SCRATCH — 专业色彩分级、合成和虚拟制作软件。 14 个类别的 88 个工具。
+description_en: "Control Assimilate Live FX / SCRATCH - professional color grading, compositing and virtual production software via MCP. 88 tools in 14 categories."
+description_ar: "التحكم في استيعاب Live FX / SCRATCH - برنامج احترافي لتصنيف الألوان والتركيب والإنتاج الافتراضي عبر MCP. 88 أداة في 14 فئة."
+description_ms: "Kawal Assimilate Live FX / SCRATCH melalui MCP — perisian penggredan warna, komposisi dan penerbitan maya profesional. 88 alat dalam 14 kategori."
+description_vi: "Điều khiển Assimilate Live FX / SCRATCH — phần mềm chỉnh màu chuyên nghiệp, tổng hợp và sản xuất ảo — thông qua MCP. 88 công cụ trong 14 danh mục."
 homepage: https://github.com/amac-roguelabs/assimilate-mcp
 metadata: {"clawdbot":{"emoji":"🎨","requires":{"bins":["npx"]},"install":[{"id":"node","kind":"node","package":"assimilate-mcp","bins":["assimilate-mcp"],"label":"Install assimilate-mcp"}]}}
 ---

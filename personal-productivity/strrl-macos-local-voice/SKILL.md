@@ -2,6 +2,10 @@
 name: macos-local-voice
 description: |
   macOS 上的本地 STT 和 TTS 使用本机 Apple 功能。通过 yap (Apple Speech.framework) 进行语音转文本，通过 say + ffmpeg 进行文本转语音。完全离线，无需 API 密钥。包括语音质量检测和智能语音选择。
+description_en: "Local STT and TTS on macOS using native Apple features. Speech-to-text via yap (Apple Speech.framework), text-to-speech via say + ffmpeg. Fully offline, no API keys required. Includes voice quality detection and smart voice selection."
+description_ar: "STT وTTS المحليان على macOS باستخدام ميزات Apple الأصلية. تحويل الكلام إلى نص عبر yap (Apple Speech.framework)، وتحويل النص إلى كلام عبر say + ffmpeg. يعمل دون اتصال بالكامل، دون الحاجة إلى مفاتيح API. يشمل اكتشاف جودة الصوت والاختيار الذكي للصوت."
+description_ms: "STT dan TTS setempat pada macOS menggunakan ciri Apple asli. Pertuturan ke teks melalui yap (Apple Speech.framework), teks ke pertuturan melalui say + ffmpeg. Sepenuhnya luar talian, tiada kunci API diperlukan. Termasuk pemeriksaan kualiti suara dan pemilihan suara pintar."
+description_vi: "STT và TTS cục bộ trên macOS dùng tính năng Apple của máy. Chuyển giọng nói thành văn bản qua yap (Apple Speech.framework), chuyển văn bản thành giọng nói qua say + ffmpeg. Hoàn toàn ngoại tuyến, không cần khóa API. Bao gồm kiểm tra chất lượng giọng nói và chọn giọng nói thông minh."
 metadata: { "openclaw": { "emoji": "🎙️", "requires": { "bins": ["yap", "say", "osascript"], "os": ["darwin"] } } }
 ---
 

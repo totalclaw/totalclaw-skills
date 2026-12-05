@@ -1,6 +1,10 @@
 ---
 name: proactive-agent-lite
 description: Transform AI agents from task-followers into proactive partners with memory architecture, reverse prompting, and self-healing patterns. Lightweight version focused on core proactive capabilities.
+description_zh: "将 AI 代理从任务执行者转变为具备记忆架构、反向提示和自我修复模式的主动合作伙伴。轻量版本，聚焦核心主动能力。"
+description_ar: "حوّل وكلاء الذكاء الاصطناعي من متابعي المهام إلى شركاء استباقيين بمعمارية ذاكرة، وتوجيه عكسي، وأنماط إصلاح ذاتي. نسخة خفيفة تركز على القدرات الاستباقية الأساسية."
+description_ms: "Ubah ejen AI daripada pengikut tugas kepada rakan kongsi proaktif dengan seni bina memori, reverse prompting dan corak penyembuhan kendiri. Versi ringan yang memfokuskan keupayaan proaktif teras."
+description_vi: "Biến các AI agent từ những người chỉ làm theo nhiệm vụ thành những đối tác chủ động với kiến trúc bộ nhớ, reverse prompting và các mẫu tự phục hồi. Phiên bản nhẹ tập trung vào các năng lực chủ động cốt lõi."
 metadata:
   {
     "openclaw":

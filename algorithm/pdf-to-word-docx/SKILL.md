@@ -2,6 +2,10 @@
 name: pdf-to-word-docx
 version: 1.0.0
 description: PDF 转换工具包具有 AI 布局分析和 OCR 功能。将 PDF 转换为 Word/Docx、Markdown、JSON、PPT、CSV、HTML 和 XML，以实现无缝的 LLM 数据处理。
+description_en: "PDF conversion toolkit features AI layout analysis and OCR capabilities. Convert PDF to Word/Docx, Markdown, JSON, PPT, CSV, HTML and XML for seamless LLM data processing."
+description_ar: "تتميز مجموعة أدوات تحويل PDF بتحليل تخطيط AI وإمكانيات التعرف الضوئي على الحروف. تحويل PDF إلى Word/Docx، Markdown، JSON، PPT، CSV، HTML وXML لمعالجة بيانات LLM بسلاسة."
+description_ms: "Kit alat penukaran PDF dengan analisis susun atur AI dan fungsi OCR. Tukar PDF kepada Word/Docx, Markdown, JSON, PPT, CSV, HTML dan XML untuk pemprosesan data LLM yang lancar."
+description_vi: "Bộ công cụ chuyển đổi PDF có tính năng phân tích bố cục AI và OCR. Chuyển PDF sang Word/Docx, Markdown, JSON, PPT, CSV, HTML và XML để xử lý dữ liệu LLM liền mạch."
 homepage: https://www.compdf.com
 metadata:
   clawdbot:

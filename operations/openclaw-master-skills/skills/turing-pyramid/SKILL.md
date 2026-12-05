@@ -1,6 +1,10 @@
 ---
 name: turing-pyramid
 description: Prioritized action selection for AI agents. 10 needs with time-decay and tension scoring replace idle heartbeat loops with concrete next actions.
+description_zh: "面向 AI 智能体的优先级动作选择。10 种带时间衰减和张力评分的需求，用具体的下一步动作取代空闲心跳循环。"
+description_ar: "اختيار إجراءات ذي أولوية لوكلاء الذكاء الاصطناعي. 10 احتياجات مع تحلل زمني وتقييم توتر تستبدل حلقات نبض الخمول بإجراءات تالية ملموسة."
+description_ms: "Pemilihan tindakan berprioriti untuk ejen AI. 10 keperluan dengan pereputan masa dan penilaian ketegangan menggantikan gelung denyutan melahu dengan tindakan seterusnya yang konkrit."
+description_vi: "Lựa chọn hành động ưu tiên cho AI agent. 10 nhu cầu với điểm suy giảm theo thời gian và điểm căng thẳng thay thế vòng lặp heartbeat nhàn rỗi bằng các hành động tiếp theo cụ thể."
 metadata:
   clawdbot:
     emoji: "🔺"

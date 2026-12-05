@@ -14,6 +14,10 @@ description: |
 
   Triggers: Feishu doc collaboration, 飞书文档协作, document edit event, in-doc chat, 文档内对话,
   Lark document AI, feishu doc auto-reply, 飞书文档自动回复
+description_en: "Enable real-time AI collaboration in Feishu (Lark) documents. When a user edits a Feishu doc, the agent automatically detects the change, reads the document, and responds inline — turning any Feishu document into a live human-AI conversation. Features: - Feishu document edit event → triggers isolated agent session automatically - Structured in-doc chat protocol (status flags prevent premature AI responses while user is still typing) - Multi-party support: multiple humans + multiple AI agents in one document - Bitable (spreadsheet) task board integration for collaborative task management - Anti-loop: bot's own edits are automatically ignored. Triggers: Feishu doc collaboration, document edit event, in-doc chat, Lark document AI, feishu doc auto-reply"
+description_ar: "تمكين التعاون الفوري بين البشر والذكاء الاصطناعي في مستندات Feishu (Lark). عندما يحرر مستخدم مستند Feishu، يكتشف الوكيل التغيير تلقائيًا، ويقرأ المستند، ويرد داخل المستند — محوّلًا أي مستند Feishu إلى محادثة حية بين الإنسان والذكاء الاصطناعي. الميزات: - حدث تحرير مستند Feishu ← يطلق جلسة وكيل معزولة تلقائيًا - بروتوكول محادثة منظم داخل المستند (علامات الحالة تمنع ردود الذكاء الاصطناعي المبكرة أثناء كتابة المستخدم) - دعم متعدد الأطراف: عدة بشر + عدة وكلاء ذكاء اصطناعي في مستند واحد - تكامل لوحة مهام Bitable (جدول بيانات) لإدارة المهام التعاونية - منع الحلقات: يتم تجاهل تعديلات البوت تلقائيًا المحفزات: التعاون في مستندات Feishu، حدث تحرير المستند، المحادثة داخل المستند، ذكاء اصطناعي لمستندات Lark، الرد التلقائي في مستندات Feishu"
+description_ms: "Kemahiran Feishu Doc Collab untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Skill Feishu Doc Collab để thực thi có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 ---
 
 # Feishu Document Collaboration Skill

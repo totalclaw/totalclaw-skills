@@ -3,6 +3,14 @@ name: content-quality-auditor
 version: "4.0.0"
 description: |
   通过内容类型加权评分、否决检查和优先修复计划，跨 8 个维度运行完整的 80 项 CORE-EEAT 审核。当用户要求“审核内容质量”、“EEAT 分数”、“CORE-EEAT 审核”、“内容质量检查”、“我的内容有多好”、“内容改进计划”、“我的内容是否值得 AI 引用”、“GEO 质量分数”时使用。对于 SEO 页面元素审核，请参阅 on-page-seo-auditor。有关域级别权限，请参阅域权限审核员。
+description_en: >-
+  Run a full 80-item CORE-EEAT audit across 8 dimensions with content-type weighted scoring, veto checks, and a prioritized fix plan. Use when the user asks to "audit content quality", "EEAT score", "CORE-EEAT audit", "content quality check", "how good is my content", "content improvement plan", "is my content worth citing by AI", or "GEO quality score". For SEO page element audits, see on-page-seo-auditor. For domain-level authority, see domain-authority-auditor.
+description_ar: >-
+  قم بتشغيل تدقيق CORE-EEAT الكامل المكوّن من 80 عنصرًا عبر 8 أبعاد، مع تقييم مرجّح حسب نوع المحتوى، وفحوصات الرفض، وخطة إصلاح ذات أولوية. استخدمه عندما يطلب المستخدم "تدقيق جودة المحتوى"، أو "درجة EEAT"، أو "تدقيق CORE-EEAT"، أو "فحص جودة المحتوى"، أو "ما مدى جودة محتواي"، أو "خطة تحسين المحتوى"، أو "هل محتواي جدير بالاستشهاد من الذكاء الاصطناعي"، أو "درجة جودة GEO". لتدقيق عناصر صفحات SEO، راجع on-page-seo-auditor. لصلاحية النطاق، راجع مدقق صلاحية النطاق.
+description_ms: >-
+  Jalankan audit CORE-EEAT lengkap 80 item merentas 8 dimensi melalui penilaian berwajaran jenis kandungan, semakan penolakan dan pelan pembaikan keutamaan. Gunakan apabila pengguna meminta "audit kualiti kandungan", "skor EEAT", "audit CORE-EEAT", "semakan kualiti kandungan", "sejauh mana kualiti kandungan saya", "pelan penambahbaikan kandungan", "adakah kandungan saya layak dipetik oleh AI", "skor kualiti GEO". Untuk audit elemen halaman SEO, rujuk on-page-seo-auditor. Untuk autoriti peringkat domain, rujuk juruaudit autoriti domain.
+description_vi: >-
+  Chạy đánh giá CORE-EEAT đầy đủ 80 mục trên 8 khía cạnh thông qua chấm điểm có trọng số theo loại nội dung, kiểm tra phủ quyết và kế hoạch sửa chữa ưu tiên. Sử dụng khi người dùng yêu cầu "đánh giá chất lượng nội dung", "điểm EEAT", "đánh giá CORE-EEAT", "kiểm tra chất lượng nội dung", "nội dung của tôi tốt đến mức nào", "kế hoạch cải thiện nội dung", "nội dung của tôi có đáng để AI trích dẫn không", "điểm chất lượng GEO". Để đánh giá các yếu tố trang SEO, hãy tham khảo on-page-seo-auditor. Về quyền cấp miền, hãy tham khảo trình đánh giá quyền miền.
 license: Apache-2.0
 allowed-tools: WebFetch
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."

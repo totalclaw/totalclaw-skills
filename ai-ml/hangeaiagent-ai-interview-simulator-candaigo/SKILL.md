@@ -4,6 +4,10 @@ slug: candaigo-interview-simulator
 display_name: Candaigo Interview Simulator
 version: 1.0.0
 description: Candaigo AI Interview Simulator - 基于 AI 的小组面试模拟平台。浏览职位、参加面试、查看历史记录、上传简历。
+description_en: "Candaigo AI Interview Simulator - AI-based group interview simulation platform. Browse jobs, attend interviews, view history, upload resume."
+description_ar: "Candaigo AI Interview Simulator - منصة محاكاة المقابلات الجماعية القائمة على الذكاء الاصطناعي. تصفح الوظائف، وحضور المقابلات، وعرض التاريخ، وتحميل السيرة الذاتية."
+description_ms: "Candaigo AI Interview Simulator - platform simulasi temu duga kumpulan berasaskan AI. Layari jawatan, sertai temu duga, lihat sejarah, muat naik resume."
+description_vi: "Candaigo AI Interview Simulator - Nền tảng mô phỏng phỏng vấn nhóm dựa trên AI. Duyệt vị trí, tham gia phỏng vấn, xem lịch sử, tải lên CV."
 
 ---
 

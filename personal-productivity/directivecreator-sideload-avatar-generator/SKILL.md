@@ -1,6 +1,10 @@
 ---
 name: sideload-avatar-generator
 description: 通过 Sideload.gg 从文本提示或图像生成 3D 头像 (VRM/GLB/MML)。使用任何 x402 钱包（Base 上的 USDC）按使用付费。
+description_en: "Generate 3D avatars (VRM/GLB/MML) from text prompts or images via Sideload.gg. Pay per use with any x402 wallet (USDC on Base)."
+description_ar: "قم بإنشاء صور رمزية ثلاثية الأبعاد (VRM/GLB/MML) من المطالبات النصية أو الصور عبر Sideload.gg. الدفع لكل استخدام مع أي محفظة x402 (USDC on Base)."
+description_ms: "Jana avatar 3D (VRM/GLB/MML) daripada gesaan teks atau imej melalui Sideload.gg. Bayar ikut penggunaan dengan mana-mana dompet x402 (USDC pada Base)."
+description_vi: "Tạo avatar 3D (VRM/GLB/MML) từ lời nhắc văn bản hoặc hình ảnh qua Sideload.gg. Trả phí theo mức sử dụng bằng bất kỳ ví x402 nào (USDC trên Base)."
 metadata: {"openclaw":{"emoji":"🎭","requires":{"bins":["node"]}}}
 ---
 

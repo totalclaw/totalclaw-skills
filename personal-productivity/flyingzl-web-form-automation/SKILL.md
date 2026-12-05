@@ -2,6 +2,10 @@
 name: web-form-automation
 description: |
   使用 Playwright 自动执行 Web 表单交互，包括登录、文件上传、文本输入和表单提交。当用户需要自动化网站交互、将文件上传到 Web 表单、使用文本输入填写表单、单击按钮或向 Web 应用程序提交数据时使用。支持通过 cookie 进行会话管理、压缩图像上传 (webp) 以及适当的事件触发以实现可靠的表单提交。
+description_en: "Automate web form interactions with Playwright, including login, file upload, text input, and form submission. Use when the user needs to automate website interactions, upload files to web forms, fill out forms with text input, click buttons, or submit data to web applications. Supports session management via cookies, compressed image uploads (webp), and proper event triggering for reliable form submission."
+description_ar: "أعد أتمتة تفاعلات نماذج الويب باستخدام Playwright، بما في ذلك تسجيل الدخول ورفع الملفات وإدخال النص وإرسال النماذج. يُستخدم عندما يحتاج المستخدم إلى أتمتة تفاعلات موقع ويب أو رفع ملفات إلى نماذج ويب أو ملء نماذج بإدخال نص أو النقر على أزرار أو إرسال بيانات إلى تطبيق ويب. يدعم إدارة الجلسات عبر ملفات تعريف الارتباط وضغط رفع الصور (webp) وتفعيل الأحداث المناسب لإرسال نماذج موثوق."
+description_ms: "Gunakan Playwright untuk mengautomasikan interaksi borang web, termasuk log masuk, muat naik fail, input teks dan penghantaran borang. Gunakan apabila pengguna perlu mengautomasikan interaksi laman web, memuat naik fail ke borang web, mengisi borang dengan input teks, mengklik butang atau menghantar data ke aplikasi web. Menyokong pengurusan Sesi melalui cookie, muat naik imej termampat (webp) dan pencetus peristiwa yang sesuai untuk penghantaran borang yang boleh dipercayai."
+description_vi: "Sử dụng Playwright để tự động hóa tương tác biểu mẫu web, bao gồm đăng nhập, tải tệp lên, nhập văn bản và gửi biểu mẫu. Sử dụng khi người dùng cần tự động hóa tương tác trang web, tải tệp lên biểu mẫu web, điền biểu mẫu bằng nhập văn bản, nhấp nút hoặc gửi dữ liệu đến ứng dụng web. Hỗ trợ quản lý Phiên qua cookie, nén ảnh tải lên (webp) và kích hoạt sự kiện phù hợp để gửi biểu mẫu đáng tin cậy."
 
 ---
 

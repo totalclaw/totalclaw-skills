@@ -1,6 +1,10 @@
 ---
 name: japanese-tutor
 description: 互动日语学习助手。支持词汇、语法、测验、角色扮演、用于学习/作业帮助的 PDF/DOCX 材料解析以及 OCR 翻译。
+description_en: "Interactive Japanese learning assistant. Supports vocabulary, grammar, quizzes, Role role-playing, PDF/DOCX material parsing for study/homework help, and OCR translation."
+description_ar: "مساعد تعلم اللغة اليابانية التفاعلية. يدعم المفردات والقواعد والاختبارات ولعب الأدوار وتحليل مواد PDF/DOCX للمساعدة في الدراسة/الواجبات المنزلية وترجمة التعرف الضوئي على الحروف."
+description_ms: "Pembantu pembelajaran bahasa Jepun interaktif. Menyokong perbendaharaan kata, tatabahasa, kuiz, main peranan Peranan, penghuraian bahan PDF/DOCX untuk bantuan pembelajaran/kerja rumah serta terjemahan OCR."
+description_vi: "Trợ lý học tiếng Nhật tương tác. Hỗ trợ từ vựng, ngữ pháp, bài kiểm tra, nhập vai Vai trò, phân tích tài liệu PDF/DOCX để học/làm bài tập và dịch OCR."
 
 ---
 

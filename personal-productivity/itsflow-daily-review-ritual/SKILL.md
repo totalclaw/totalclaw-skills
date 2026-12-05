@@ -1,6 +1,10 @@
 ---
 name: daily-review
 description: 日终回顾以获取进展、见解并计划明天
+description_en: "End-of-day review to capture progress, insights, and plan for tomorrow"
+description_ar: "مراجعة نهاية اليوم لتسجيل التقدم والأفكار والتخطيط للغد"
+description_ms: "Semakan hujung hari untuk mendapatkan kemajuan, pandangan dan merancang esok"
+description_vi: "Tổng kết cuối ngày để nắm tiến độ, hiểu biết và lên kế hoạch cho ngày mai"
 version: 1.0.0
 author: theflohart
 tags: [productivity, review, planning, reflection]

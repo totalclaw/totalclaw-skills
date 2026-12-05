@@ -2,6 +2,10 @@
 name: cheese-brain
 description: |
   DuckDB 支持的知识管理系统，可快速检索超过 22 种实体类型（项目、联系人、工具、工作流程、决策等）。当您需要回忆过去项目的上下文、查找配置详细信息、查找工具文档、检索联系信息、搜索工作流程/过程或查询任何跟踪的知识时使用。支持亚毫秒级关键词搜索和具有相关性排名的BM25全文搜索。
+description_en: "DuckDB-powered knowledge management system for fast retrieval across 22+ entity types (projects, contacts, tools, workflows, decisions, etc.). Use when you need to recall context from past projects, find configuration details, look up tool documentation, retrieve contact information, search workflows/processes, or query any tracked knowledge. Supports sub-millisecond keyword search and BM25 full-text search with relevance ranking."
+description_ar: "نظام إدارة معرفة مدعوم بـ DuckDB لاسترجاع سريع لأكثر من 22 نوعًا من الكيانات (المشاريع، جهات الاتصال، الأدوات، سير العمل، القرارات، وغيرها). استخدمه عندما تحتاج إلى استرجاع سياق المشاريع السابقة، أو العثور على تفاصيل التكوين، أو البحث في وثائق الأدوات، أو استرجاع معلومات الاتصال، أو البحث في سير العمل/الإجراءات، أو الاستعلام عن أي معرفة متتبعة. يدعم البحث بالكلمات المفتاحية دون المللي ثانية والبحث النصي الكامل BM25 مع ترتيب الصلة."
+description_ms: "Sistem pengurusan pengetahuan berkuasa DuckDB untuk capaian pantas lebih 22 jenis entiti (projek, kenalan, alat, Aliran Kerja kerja, keputusan dan lain-lain). Gunakan apabila anda perlu mengingati konteks projek lalu, mencari butiran konfigurasi, mencari dokumentasi alat, mendapatkan maklumat kenalan, mencari Aliran Kerja kerja/proses atau membuat pertanyaan tentang pengetahuan yang dijejaki. Menyokong carian kata kunci sub-milisaat dan carian teks penuh BM25 dengan kedudukan kaitan."
+description_vi: "Hệ thống quản lý tri thức hỗ trợ DuckDB, truy xuất nhanh hơn 22 loại thực thể (dự án, liên hệ, công cụ, Quy trình trình, quyết định, v.v.). Dùng khi bạn cần nhớ lại ngữ cảnh dự án trước đây, tìm chi tiết cấu hình, tìm tài liệu công cụ, truy xuất thông tin liên hệ, tìm kiếm Quy trình trình/quy trình hoặc truy vấn bất kỳ tri thức nào được theo dõi. Hỗ trợ tìm kiếm từ khóa dưới mili giây và tìm kiếm toàn văn BM25 có xếp hạng liên quan."
 
 ---
 

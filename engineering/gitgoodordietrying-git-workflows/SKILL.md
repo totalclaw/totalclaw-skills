@@ -1,6 +1,10 @@
 ---
 name: git-workflows
 description: 除了添加/提交/推送之外的高级 git 操作。在变基、平分 bug、使用工作树进行并行开发、使用 reflog 进行恢复、管理子树/子模块、解决合并冲突、跨分支挑选或使用 monorepos 时使用。
+description_en: "Advanced git operations beyond add/commit/push. Use when rebasing, bisecting bugs, using work trees for parallel development, using reflogs for recovery, managing subtrees/submodules, resolving merge conflicts, picking across branches, or using monorepos."
+description_ar: "عمليات git المتقدمة تتجاوز الإضافة/الالتزام/الدفع. يُستخدم عند إعادة التأسيس، أو تقسيم الأخطاء، أو استخدام أشجار العمل للتطوير المتوازي، أو استخدام عمليات إعادة التسجيل للاسترداد، أو إدارة الأشجار الفرعية/الوحدات الفرعية، أو حل تعارضات الدمج، أو الانتقاء عبر الفروع، أو استخدام monorepos."
+description_ms: "Operasi git lanjutan selain tambah/hantar/tolak. Gunakan semasa rebase, bisect pepijat, pembangunan selari dengan worktree, pemulihan dengan reflog, pengurusan subtree/submodul, penyelesaian konflik gabungan, cherry-pick merentas cabang atau penggunaan monorepo."
+description_vi: "Các thao tác git nâng cao ngoài thêm/commit/đẩy. Dùng khi rebase, bisect lỗi, phát triển song song với worktree, khôi phục bằng reflog, quản lý subtree/submodule, giải quyết xung đột hợp nhất, cherry-pick qua nhánh hoặc dùng monorepo."
 metadata: {"clawdbot":{"emoji":"🌿","requires":{"bins":["git"]},"os":["linux","darwin","win32"]}}
 ---
 

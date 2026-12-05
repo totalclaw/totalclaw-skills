@@ -1,6 +1,10 @@
 ---
 name: adwords
 description: "营销文案助手。标题公式(100个)、正文写作、AIDA框架、痛点挖掘、客户证言、落地页文案。Copywriting with 100 headline formulas, body copy, AIDA framework, pain points, testimonials, landing pages. Use when you need adwords capabilities. Triggers on: adwords."
+description_en: "Marketing copywriting assistant. Title formula (100), text writing, AIDA framework, pain point mining, customer testimonials, landing page copywriting. Copywriting with 100 headline formulas, body copy, AIDA framework, pain points, testimonials, landing pages. Use when you need adwords capabilities. Triggers on: adwords."
+description_ar: "مساعد كتابة الإعلانات التسويقية. صيغة العنوان (100)، كتابة النص، إطار AIDA، تعدين نقاط الألم، شهادات العملاء، كتابة نسخ الصفحة المقصودة. كتابة الإعلانات باستخدام 100 صيغة عنوان، ونسخة أساسية، وإطار عمل AIDA، ونقاط الألم، والشهادات، والصفحات المقصودة. استخدمها عندما تحتاج إلى إمكانيات Adwords. المشغلات على: adwords."
+description_ms: "Pembantu penulisan pemasaran. Formula tajuk (100), penulisan badan, rangka AIDA, penggalian titik kesakitan, testimoni pelanggan, teks halaman pendaratan. Copywriting with 100 headline formulas, body copy, AIDA framework, pain points, testimonials, landing pages. Use when you need adwords capabilities. Triggers on: adwords."
+description_vi: "Trợ lý viết nội dung tiếp thị. Công thức tiêu đề (100 mẫu), viết nội dung chính, khung AIDA, khai thác nỗi đau, lời chứng thực khách hàng, nội dung trang đích. Copywriting with 100 headline formulas, body copy, AIDA framework, pain points, testimonials, landing pages. Use when you need adwords capabilities. Triggers on: adwords."
 ---
 
 # Copywriter ✍️

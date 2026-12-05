@@ -1,6 +1,10 @@
 ---
 name: clawpify
 description: 通过 GraphQL 管理 API 查询和管理 Shopify 商店。用于产品、订单、客户、库存、折扣和所有 Shopify 数据操作。
+description_en: "Query and manage Shopify stores via GraphQL management API. Used for products, orders, customers, inventory, discounts, and all Shopify data operations."
+description_ar: "الاستعلام عن متاجر Shopify وإدارتها عبر إدارة GraphQL API. يستخدم للمنتجات والطلبات والعملاء والمخزون والخصومات وجميع عمليات بيانات Shopify."
+description_ms: "Urus API pertanyaan dan urus kedai Shopify melalui GraphQL. Untuk produk, pesanan, pelanggan, inventori, diskaun dan semua operasi data Shopify."
+description_vi: "Quản lý API truy vấn và quản lý cửa hàng Shopify qua GraphQL. Dùng cho sản phẩm, đơn hàng, khách hàng, tồn kho, giảm giá và mọi thao tác dữ liệu Shopify."
 dependencies:
   - Tool: shopify_graphql (from MCP server or custom function)
 ---

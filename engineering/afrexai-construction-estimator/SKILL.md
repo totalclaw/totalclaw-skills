@@ -2,6 +2,14 @@
 name: afrexai-construction-estimator
 description: |
   完整的施工估算和成本管理系统。在准备项目估算、投标建议、成本明细、价值工程、变更单管理或施工预算跟踪时使用。涵盖住宅、商业和基础设施项目。触发“估算”、“施工成本”、“出价”、“起飞”、“成本细目”、“更改订单”、“价值工程”、“施工预算”、“单位定价”、“RSMeans”。
+description_en: >-
+  Complete construction estimating and cost management system. Use when preparing project estimates, bid proposals, cost breakdowns, value engineering, change order management, or construction budget tracking. Covers residential, commercial, and infrastructure projects. Triggers: "estimate", "construction cost", "bid", "takeoff", "cost breakdown", "change order", "value engineering", "construction budget", "unit pricing", "RSMeans".
+description_ar: >-
+  نظام كامل لتقدير التكاليف وإدارة تكاليف البناء. يُستخدم عند إعداد تقديرات المشروع، أو مقترحات العطاء، أو تفصيل التكاليف، أو هندسة القيمة، أو إدارة أوامر التغيير، أو تتبع ميزانية البناء. يغطي المشاريع السكنية والتجارية والبنية التحتية. يُفعّل عند "تقدير"، "تكلفة البناء"، "عطاء"، "حصر كميات"، "تفصيل التكاليف"، "أمر تغيير"، "هندسة القيمة"، "ميزانية البناء"، "التسعير بالوحدة"، "RSMeans".
+description_ms: >-
+  Sistem anggaran dan pengurusan kos pembinaan lengkap. Gunakan semasa menyediakan anggaran projek, cadangan tender, pecahan kos, kejuruteraan nilai, pengurusan pesanan perubahan atau penjejakan belanjawan pembinaan. Merangkumi projek kediaman, komersial dan infrastruktur. Pencetus "anggaran", "kos pembinaan", "bidaan", "takeoff", "pecahan kos", "pesanan perubahan", "kejuruteraan nilai", "belanjawan pembinaan", "penetapan harga unit", "RSMeans".
+description_vi: >-
+  Hệ thống ước tính và quản lý chi phí xây dựng hoàn chỉnh. Dùng khi chuẩn bị ước tính dự án, đề xuất đấu thầu, phân tích chi phí, kỹ thuật giá trị, quản lý lệnh thay đổi hoặc theo dõi ngân sách xây dựng. Bao gồm dự án dân dụng, thương mại và hạ tầng. Kích hoạt "ước tính", "chi phí xây dựng", "báo giá", "bóc tách khối lượng", "phân tích chi phí", "lệnh thay đổi", "kỹ thuật giá trị", "ngân sách xây dựng", "đơn giá", "RSMeans".
 
 ---
 

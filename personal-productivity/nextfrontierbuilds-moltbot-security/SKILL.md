@@ -1,6 +1,10 @@
 ---
 name: moltbot-security
 description: AI 代理的安全强化 - Moltbot、OpenClaw、Cursor、Claude。锁定网关、修复权限、身份验证、防火墙。对于振动编码设置至关重要。
+description_en: "Security hardening of AI agents - Moltbot, OpenClaw, Cursor, Claude. Lock down gateways, fix permissions, authentication, firewalls. Essential for vibration encoding Settings."
+description_ar: "التشديد الأمني لعملاء الذكاء الاصطناعي - Moltbot، OpenClaw، Cursor، Claude. قفل البوابات، وإصلاح الأذونات، والمصادقة، وجدران الحماية. ضروري لإعدادات برمجة Vibe."
+description_ms: "Pengukuhan keselamatan untuk ejen AI - Moltbot, OpenClaw, Cursor, Claude. Kunci gerbang, baiki kebenaran, pengesahan identiti, tembok api. Penting untuk pengekodan getaran Tetapan."
+description_vi: "Tăng cường bảo mật cho tác nhân AI - Moltbot, OpenClaw, Cursor, Claude. Khóa cổng, sửa quyền, xác thực, tường lửa. Cực kỳ quan trọng cho lập trình rung Cài đặt."
 version: 1.0.3
 author: NextFrontierBuilds
 keywords: [moltbot, openclaw, security, hardening, gateway, firewall, tailscale, ssh, authentication, ai-agent, ai-coding, claude, cursor, copilot, github-copilot, chatgpt, devops, infosec, vibe-coding, ai-tools, developer-tools, devtools, typescript, automation, llm]

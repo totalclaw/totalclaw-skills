@@ -1,6 +1,10 @@
 ---
 name: govee-control
 description: 无脚本 Govee OpenAPI 设置和控制指南。当用户想要获取 Govee API 密钥、连接 Govee、列出设备、检查状态或通过安全密钥处理发送电源/亮度/颜色命令时使用。
+description_en: "Scriptless Govee OpenAPI Settings and Control Guide. Used when the user wants to obtain the Govee API key, connect to the Govee, list devices, check status, or send power/brightness/color commands via secure key handling."
+description_ar: "Scriptless Govee افتح API الإعدادات ودليل التحكم. يُستخدم عندما يريد المستخدم الحصول على مفتاح Govee API أو الاتصال بـ Govee أو قائمة الأجهزة أو التحقق من الحالة أو إرسال أوامر الطاقة/السطوع/اللون عبر التعامل الآمن مع المفاتيح."
+description_ms: "Tiada skrip Govee OpenAPI Tetapan dan panduan kawalan. Gunakan apabila pengguna ingin mendapatkan kunci Govee API, menyambung Govee, menyenaraikan peranti, menyemak status atau memproses arahan kuasa/kecerahan/warna melalui kunci keselamatan."
+description_vi: "Không có script Govee OpenAPI Cài đặt và hướng dẫn điều khiển. Dùng khi người dùng muốn lấy khóa Govee API, kết nối Govee, liệt kê thiết bị, kiểm tra trạng thái hoặc gửi lệnh nguồn/độ sáng/màu qua khóa bảo mật."
 metadata:
   clawdbot:
     emoji: 💡

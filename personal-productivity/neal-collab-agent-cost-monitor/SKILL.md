@@ -2,6 +2,10 @@
 name: agent-cost-monitor
 version: 1.1.0
 description: 所有 OpenClaw 代理的实时令牌使用情况和成本跟踪 - 警报、预算和优化提示
+description_en: "Real-time token usage and cost tracking for all OpenClaw brokers - alerts, budgets and optimization tips"
+description_ar: "استخدام الرمز المميز في الوقت الفعلي وتتبع التكلفة لجميع وسطاء OpenClaw - التنبيهات والميزانيات ونصائح التحسين"
+description_ms: "Penggunaan token masa nyata dan penjejakan kos untuk semua ejen OpenClaw - amaran, bajet dan cadangan pengoptimuman"
+description_vi: "Theo dõi thời gian thực mức dùng token và chi phí của tất cả đại lý OpenClaw - cảnh báo, ngân sách và gợi ý tối ưu"
 emoji: 💰
 tags:
   - cost

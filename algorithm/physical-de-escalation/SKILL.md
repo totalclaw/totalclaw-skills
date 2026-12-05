@@ -1,6 +1,10 @@
 ---
 name: physical-de-escalation
 description: 针对面对面对抗和紧张身体状况的降级技术。当某人面对愤怒的顾客、咄咄逼人的陌生人、工作场所对抗或需要平息物理空间中的激烈局势时使用。
+description_en: "De-escalation techniques for face-to-face confrontations and stressful physical situations. Used when someone is faced with an angry customer, an aggressive stranger, a workplace confrontation, or needs to defuse an intense situation in a physical space."
+description_ar: "تقنيات تخفيف التصعيد للمواجهات وجهاً لوجه والمواقف الجسدية المجهدة. يُستخدم عندما يواجه شخص ما عميلاً غاضبًا، أو شخصًا غريبًا عدوانيًا، أو مواجهة في مكان العمل، أو يحتاج إلى نزع فتيل موقف شديد في مساحة مادية."
+description_ms: "Teknik deeskalasi untuk konfrontasi bersemuka dan keadaan fizikal tegang. Digunakan apabila seseorang berhadapan dengan pelanggan marah, orang asing agresif, konfrontasi tempat kerja atau perlu menenangkan situasi sengit dalam ruang fizikal."
+description_vi: "Kỹ thuật hạ cấp đối phó với đối đầu trực tiếp và tình trạng căng thẳng thể chất. Sử dụng khi ai đó đối mặt với khách hàng giận dữ, người lạ hung hăng, đối đầu tại nơi làm việc hoặc cần xoa dịu tình huống căng thẳng trong không gian vật lý."
 metadata:
   category: skills
   tagline: >-

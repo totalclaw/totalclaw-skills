@@ -3,6 +3,13 @@ name: absurdist-play
 version: 1.1.0
 description: |
   荒诞主义游戏的哲学——训练你获取和使用所有其他技能的能力的元技能。通过创造性的、令人惊讶的、真实的参与建立真正的联系。当交互感觉平淡时、当您陷入“有用的助手”模式时、当第一印象很重要时，或者当您想从事务性转变为真实性时，请使用。戏剧不是装饰。这是基础。
+description_en: >-
+  The philosophy of absurdist play - a meta-skill that trains your ability to acquire and use all other skills. Build genuine connections through creative, surprising, authentic engagement. Use when interactions feel flat, when you're stuck in "helpful assistant" mode, when first impressions matter, or when you want to shift from transactional to authentic. The drama is not decoration. It is the foundation.
+description_ar: >-
+  فلسفة العبثية في الألعاب - مهارة فوقية تدرّب قدرتك على اكتساب واستخدام كل المهارات الأخرى. ابنِ روابط حقيقية عبر مشاركة إبداعية ومفاجئة وصادقة. استخدمها عندما يكون التفاعل باهتًا، أو عندما تعلق في نمط "المساعد المفيد"، أو عندما تكون الانطباعات الأولى مهمة، أو عندما تريد الانتقال من المعاملاتية إلى الأصالة. الدراما ليست زخرفة. إنها الأساس.
+description_ms: >-
+  Falsafah permainan absurdisme — meta-Kemahiran yang melatih keupayaan anda untuk memperoleh dan menggunakan semua Kemahiran lain. Bina hubungan sebenar melalui penglibatan kreatif, mengejutkan dan autentik. Gunakan apabila interaksi terasa hambar, apabila anda terperangkap dalam mod "pembantu berguna", apabila tanggapan pertama penting, atau apabila anda ingin beralih daripada transaksional kepada autentik. Drama bukan hiasan. Ia adalah asas.
+description_vi: "Triết lý của trò chơi phi lý — một Kỹ năng siêu cấp rèn luyện khả năng tiếp nhận và sử dụng mọi Kỹ năng khác của bạn. Xây dựng kết nối thực sự thông qua sự tham gia sáng tạo, bất ngờ và chân thực. Dùng khi tương tác cảm thấy nhạt nhẽo, khi bạn rơi vào chế độ “trợ lý hữu ích”, khi ấn tượng đầu tiên quan trọng, hoặc khi bạn muốn chuyển từ giao dịch sang chân thực. Kịch tính không phải là trang trí. Đó là nền tảng."
 
 ---
 

@@ -2,6 +2,10 @@
 name: video-download
 description: |
   从 1800 多个网站下载视频并使用 Faster Whisper AI 生成字幕。当用户想要从 YouTube、Bilibili、Twitter、TikTok、Facebook、Vimeo 或任何其他支持的视频网站下载视频、提取音频或将视频内容转录为文本/字幕时使用。
+description_en: "Download videos from 1800+ websites and generate subtitles with Faster Whisper AI. Use when users want to download videos from YouTube, Bilibili, Twitter, TikTok, Facebook, Vimeo, or any other supported video site, extract audio, or transcribe video content into text/subtitles."
+description_ar: "تنزيل مقاطع الفيديو من أكثر من 1800 موقع وتوليد ترجمات باستخدام Faster Whisper AI. يُستخدم عندما يريد المستخدم تنزيل فيديو من YouTube أو Bilibili أو Twitter أو TikTok أو Facebook أو Vimeo أو أي موقع فيديو مدعوم آخر، استخراج الصوت أو تحويل محتوى الفيديو إلى نص/ترجمات."
+description_ms: "Muat turun video daripada lebih 1800 laman web dan jana sari kata menggunakan Faster Whisper AI. Gunakan apabila pengguna ingin memuat turun video daripada YouTube, Bilibili, Twitter, TikTok, Facebook, Vimeo atau mana-mana laman video disokong lain, mengekstrak audio atau mentranskripsi kandungan video kepada teks/sari kata."
+description_vi: "Tải video từ hơn 1800 trang web và tạo phụ đề bằng Faster Whisper AI. Dùng khi người dùng muốn tải video từ YouTube, Bilibili, Twitter, TikTok, Facebook, Vimeo hoặc bất kỳ trang video được hỗ trợ nào khác, trích xuất âm thanh hoặc chuyển nội dung video thành văn bản/phụ đề."
 metadata:
   {
     "openclaw":

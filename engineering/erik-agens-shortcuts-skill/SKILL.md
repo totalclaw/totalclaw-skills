@@ -2,6 +2,10 @@
 name: shortcuts-generator
 description: |
   通过创建 plist 文件生成 macOS/iOS 快捷方式。当要求创建快捷方式、自动化工作流程、构建 .shortcut 文件或生成快捷方式 plist 时使用。涵盖 1,155 个操作（427 个 WF*Actions + 728 个 AppIntents）、变量引用和控制流。
+description_en: "Generate macOS/iOS shortcuts by creating plist files. Use when asked to create shortcuts, automate workflows, build .shortcut files, or generate shortcut plists. Covers 1,155 actions (427 WF*Actions + 728 AppIntents), variable references, and control flow."
+description_ar: "ينشئ اختصارات macOS/iOS عبر إنشاء ملفات plist. استخدمه عند طلب إنشاء اختصار أو أتمتة سير عمل أو بناء ملف .shortcut أو إنشاء plist اختصار. يغطي 1,155 إجراءً (427 إجراء WF*Actions + 728 AppIntents) ومراجع المتغيرات وتدفق التحكم."
+description_ms: "Jana pintasan macOS/iOS dengan mencipta fail plist. Gunakan apabila diminta mencipta pintasan, mengautomasikan aliran kerja, membina fail .shortcut atau menjana plist pintasan. Meliputi 1,155 tindakan (427 WF*Actions + 728 AppIntents), rujukan pemboleh ubah dan aliran kawalan."
+description_vi: "Tạo phím tắt macOS/iOS thông qua tạo tệp plist. Sử dụng khi được yêu cầu tạo phím tắt, tự động hóa quy trình Quy trình, xây dựng tệp .shortcut hoặc tạo plist phím tắt. Bao gồm 1.155 thao tác (427 WF*Actions + 728 AppIntents), tham chiếu biến và luồng điều khiển."
 allowed-tools: Write, Bash
 ---
 

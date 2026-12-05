@@ -2,6 +2,14 @@
 name: paid-advertising
 description: |
   为个体企业家规划、启动和优化付费广告活动。在 Google、Facebook、LinkedIn 或其他平台上投放广告以增加流量、潜在客户或销售时使用。涵盖平台选择、营销活动结构、广告文案和创意、定位、预算分配、转化跟踪以及基于效果数据的优化。触发“付费广告”、“投放广告”、“Facebook 广告”、“Google 广告”、“广告策略”、“广告活动”、“PPC”、“如何投放广告”。
+description_en: >-
+  Plan, launch, and optimize paid advertising campaigns for solopreneurs. Use when running ads on Google, Facebook, LinkedIn, or other platforms to increase traffic, leads, or sales. Covers platform selection, campaign structure, ad copy and creative, targeting, budget allocation, conversion tracking, and optimization based on performance data. Triggers: "paid ads", "run ads", "Facebook ads", "Google ads", "ad strategy", "ad campaign", "PPC", "how to run ads".
+description_ar: >-
+  تخطيط حملات إعلانات مدفوعة لأعمال رائد الأعمال الفردي وإطلاقها وتحسينها. يُستخدم عند الإعلان على Google أو Facebook أو LinkedIn أو منصات أخرى لزيادة الزيارات أو العملاء المحتملين أو المبيعات. يغطي اختيار المنصة وهيكل الحملة ونصوص الإعلانات والتصاميم والاستهداف وتوزيع الميزانية وتتبع التحويلات والتحسين بناءً على بيانات الأداء. التفعيل: "إعلانات مدفوعة"، "إطلاق إعلانات"، "إعلانات Facebook"، "إعلانات Google"، "استراتيجية إعلانية"، "حملة إعلانية"، "PPC"، "كيف أطلق إعلانات".
+description_ms: >-
+  Rancang, lancarkan dan optimumkan kempen iklan berbayar untuk usahawan individu. Gunakan apabila menyiarkan iklan di Google, Facebook, LinkedIn atau platform lain untuk meningkatkan trafik, prospek atau jualan. Merangkumi pemilihan platform, struktur kempen, teks dan kreatif iklan, penyasaran, peruntukan belanjawan, penjejakan penukaran dan pengoptimuman berdasarkan data prestasi. Picu "iklan berbayar", "siarkan iklan", "iklan Facebook", "iklan Google", "strategi iklan", "kempen iklan", "PPC", "cara menyiarkan iklan".
+description_vi: >-
+  Lập kế hoạch, khởi chạy và tối ưu hóa các chiến dịch quảng cáo trả phí cho doanh nhân cá nhân. Sử dụng khi chạy quảng cáo trên Google, Facebook, LinkedIn hoặc các nền tảng khác để tăng lưu lượng truy cập, khách hàng tiềm năng hoặc doanh số. Bao gồm lựa chọn nền tảng, cấu trúc chiến dịch, nội dung quảng cáo và sáng tạo, nhắm mục tiêu, phân bổ ngân sách, theo dõi chuyển đổi và tối ưu hóa dựa trên dữ liệu hiệu suất. Kích hoạt "quảng cáo trả phí", "chạy quảng cáo", "quảng cáo Facebook", "quảng cáo Google", "chiến lược quảng cáo", "chiến dịch quảng cáo", "PPC", "cách chạy quảng cáo".
 
 ---
 

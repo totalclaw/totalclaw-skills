@@ -1,6 +1,10 @@
 ---
 name: data-validation
 description: 使用跨语言和格式的架构验证数据。在定义 JSON 架构、使用 Zod (TypeScript) 或 Pydantic (Python)、验证 API 请求/响应形状、检查 CSV/JSON 数据完整性或在服务之间设置数据契约时使用。
+description_en: "Validate data using schemas across languages and formats. Use when defining a JSON schema, using Zod (TypeScript) or Pydantic (Python), validating API request/response shapes, checking CSV/JSON data integrity, or in Settings data contracts between services."
+description_ar: "التحقق من صحة البيانات باستخدام المخططات عبر اللغات والتنسيقات. يُستخدم عند تحديد مخطط JSON، باستخدام Zod (TypeScript) أو Pydantic (Python)، أو التحقق من صحة أشكال الطلب/الاستجابة API، أو التحقق من تكامل بيانات CSV/JSON، أو في الإعدادات عقود البيانات بين الخدمات."
+description_ms: "Sahkan data merentas bahasa dan format menggunakan skema. Gunakan semasa mentakrifkan skema JSON, menggunakan Zod (TypeScript) atau Pydantic (Python), mengesahkan bentuk permintaan/respons API, menyemak integriti data CSV/JSON atau Tetapan kontrak data antara perkhidmatan."
+description_vi: "Xác thực dữ liệu bằng lược đồ đa ngôn ngữ và đa định dạng. Dùng khi định nghĩa lược đồ JSON, dùng Zod (TypeScript) hoặc Pydantic (Python), xác thực hình dạng yêu cầu/phản hồi API, kiểm tra tính toàn vẹn dữ liệu CSV/JSON hoặc Cài đặt hợp đồng dữ liệu giữa các dịch vụ."
 metadata: {"clawdbot":{"emoji":"✅","requires":{"anyBins":["node","python3","jq"]},"os":["linux","darwin","win32"]}}
 ---
 

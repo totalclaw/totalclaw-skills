@@ -2,6 +2,10 @@
 name: deep-research
 description: |
   通过 Gemini Interactions API 进行异步深入研究（不依赖 Gemini CLI）。对本地文件进行 RAG 查询 (--context)、预览成本 (--dry-run)、结构化 JSON 输出、自适应轮询。 30 多个 AI 代理的通用技能，包括 Claude Code、Amp、Codex 和 Gemini CLI。
+description_en: "Asynchronous deep research via Gemini Interactions API (no Gemini CLI dependency). RAG queries over local files (--context), cost preview (--dry-run), structured JSON output, adaptive polling. Universal skill for 30+ AI agents including Claude Code, Amp, Codex and Gemini CLI."
+description_ar: "بحث معمّق غير متزامن عبر Gemini Interactions API (دون الاعتماد على Gemini CLI). استعلامات RAG على الملفات المحلية (--context)، معاينة التكلفة (--dry-run)، مخرجات JSON منظمة، استطلاع تكيفي. مهارة عامة لأكثر من 30 وكيل ذكاء اصطناعي، بما في ذلك Claude Code وAmp وCodex و Gemini CLI."
+description_ms: "Lakukan penyelidikan mendalam tak segerak melalui Gemini Interactions API (tanpa bergantung pada Gemini CLI). Lakukan pertanyaan RAG pada fail tempatan (--context), pratonton kos (--dry-run), output JSON berstruktur, pengundian adaptif. Kemahiran universal untuk lebih 30 ejen AI, termasuk Claude Code, Amp, Codex dan Gemini CLI."
+description_vi: "Nghiên cứu chuyên sâu bất đồng bộ qua Gemini Interactions API (không phụ thuộc Gemini CLI). Truy vấn RAG trên tệp cục bộ (--context), xem trước chi phí (--dry-run), đầu ra JSON có cấu trúc, thăm dò thích ứng. Kỹ năng chung cho hơn 30 tác nhân AI, bao gồm Claude Code, Amp, Codex và Gemini CLI."
 license: MIT
 compatibility: "Requires uv and one of GOOGLE_API_KEY / GEMINI_API_KEY / GEMINI_DEEP_RESEARCH_API_KEY. Optional env vars for model config: GEMINI_DEEP_RESEARCH_AGENT, GEMINI_DEEP_RESEARCH_MODEL, GEMINI_MODEL. Network access to Google Gemini API. --context uploads local files to ephemeral stores (auto-deleted)."
 allowed-tools: "Bash(uv:*) Bash(python3:*) Read"

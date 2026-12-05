@@ -1,6 +1,10 @@
 ---
 name: multi-team-coding
 description: '完整的 AI 驱动编程工作流。包含：(1) 多团队并行开发（OpenClaw + Claude Code/Codex/OpenCode），(2) 一人公司模式（单日 90+ 提交），(3) Playwright 自动化测试（E2E/API/视觉/性能），(4) 自动 PR 管理和合并。适用于独立开发者、初创团队、开源项目维护。'
+description_en: "Complete AI-driven programming workflow. Includes: (1) Multi-team parallel development (OpenClaw + Claude Code/Codex/OpenCode), (2) One-person company mode (90+ commits in a single day), (3) Playwright automated testing (E2E/API/Visual/Performance), (4) Automatic PR management and merging. Suitable for independent developers, start-up teams, and open source project maintenance."
+description_ar: "سير عمل برمجة كامل يعتمد على الذكاء الاصطناعي. يتضمن: (1) التطوير الموازي متعدد الفرق (OpenClaw + Claude Code/Codex/OpenCode)، (2) وضع الشركة الفردية (أكثر من 90 التزامًا في يوم واحد)، (3) الاختبار الآلي باستخدام Playwright (E2E/API/Visual/Performance)، (4) إدارة طلبات الدمج (PR) ودمجها تلقائيًا. مناسب للمطورين المستقلين وفرق الشركات الناشئة وصيانة المشاريع مفتوحة المصدر."
+description_ms: "Aliran kerja pengaturcaraan dipacu AI yang lengkap. Termasuk: (1) pembangunan selari berbilang pasukan (OpenClaw + Claude Code/Codex/OpenCode), (2) mod syarikat satu orang (90+ komit sehari), (3) ujian automasi Playwright (E2E/API/visual/prestasi), (4) pengurusan dan penggabungan PR automatik. Sesuai untuk pembangun bebas, pasukan permulaan, penyelenggaraan projek sumber terbuka."
+description_vi: "Quy trình lập trình hoàn chỉnh do AI điều khiển. Bao gồm: (1) Phát triển song song đa nhóm (OpenClaw + Claude Code/Codex/OpenCode), (2) Mô hình công ty một người (90+ commit mỗi ngày), (3) Kiểm thử tự động Playwright (E2E/API/hình ảnh/hiệu năng), (4) Quản lý và hợp nhất PR tự động. Phù hợp cho nhà phát triển độc lập, nhóm khởi nghiệp, bảo trì dự án mã nguồn mở."
 metadata:
   {
     "openclaw": { "emoji": "🚀", "requires": { "anyBins": ["claude", "codex", "opencode"] } },

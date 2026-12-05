@@ -1,6 +1,10 @@
 ---
 name: auto-watchdog
 description: OpenClaw 代理的自动健康状况监控和自我修复。监控 cron 作业、进程、磁盘使用情况和 API 运行状况。自动重启崩溃的服务并就问题发出警报。设置好后就可以忘记它。
+description_en: "Automatic health monitoring and self-healing for OpenClaw agents. Monitor cron jobs, processes, disk usage, and API health. Automatically restart crashed services and alert on problems. Set it up and forget about it."
+description_ar: "OpenClaw المراقبة الصحية التلقائية والشفاء الذاتي للعوامل. مراقبة وظائف cron والعمليات واستخدام القرص وصحة API. إعادة تشغيل الخدمات المتعطلة تلقائيًا والتنبيه بالمشكلات. الإعدادات يمكنك نسيان الأمر بمجرد الانتهاء."
+description_ms: "Pemantauan kesihatan automatik dan pembaikan kendiri untuk ejen OpenClaw. Memantau kerja cron, proses, penggunaan cakera dan kesihatan API. Memulakan semula perkhidmatan yang ranap secara automatik dan memberi amaran tentang masalah. Selepas Tetapan anda boleh melupakannya."
+description_vi: "Giám sát sức khỏe tự động và tự sửa chữa cho tác nhân OpenClaw. Giám sát tác vụ cron, tiến trình, dung lượng đĩa và tình trạng hoạt động API. Tự động khởi động lại dịch vụ bị lỗi và cảnh báo về sự cố. Cài đặt xong là có thể quên đi."
 version: 1.0.0
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: vite
 description: Vite build tool configuration, plugin API, SSR, and Vite 8 Rolldown migration. Use when working with Vite projects, vite.config.ts, Vite plugins, or building libraries/SSR apps with Vite.
+description_zh: "Vite 构建工具配置、插件 API、SSR 以及 Vite 8 Rolldown 迁移。适用于处理 Vite 项目、vite.config.ts、Vite 插件，或使用 Vite 构建库/SSR 应用时。"
+description_ar: "إعداد أداة البناء Vite، وواجهة برمجة الإضافات، وSSR، والانتقال إلى Rolldown في Vite 8. استخدمها عند العمل على مشاريع Vite أو vite.config.ts أو إضافات Vite أو بناء المكتبات/تطبيقات SSR باستخدام Vite."
+description_ms: "Konfigurasi alat bina Vite, API pemalam, SSR dan migrasi Vite 8 Rolldown. Gunakan apabila bekerja dengan projek Vite, vite.config.ts, pemalam Vite atau membina pustaka/aplikasi SSR dengan Vite."
+description_vi: "Cấu hình công cụ build Vite, API plugin, SSR và chuyển đổi Vite 8 Rolldown. Dùng khi làm việc với dự án Vite, vite.config.ts, plugin Vite hoặc xây dựng thư viện/ứng dụng SSR với Vite."
 metadata:
   author: Anthony Fu
   version: "2026.1.31"

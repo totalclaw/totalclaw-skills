@@ -1,6 +1,10 @@
 ---
 name: zhipu-image
 description: 使用Zhipu AI的CogView模型生成图像
+description_en: "Generate images using Zhipu AI’s CogView model"
+description_ar: "قم بإنشاء صور باستخدام نموذج CogView الخاص بـ Zhipu AI"
+description_ms: "Jana imej menggunakan model CogView Zhipu AI"
+description_vi: "Tạo hình ảnh bằng mô hình CogView của Zhipu AI"
 allowed-tools: Bash(curl:*) Bash(jq:*)
 env:
   - ZHIPU_API_KEY

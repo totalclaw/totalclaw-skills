@@ -1,6 +1,10 @@
 ---
 name: anydocs
 description: 通用文档索引和搜索。索引任何文档站点（SPA/静态）并立即搜索。
+description_en: "Universal document indexing and search. Index any documentation site (SPA/static) and search instantly."
+description_ar: "فهرسة وبحث عام للوثائق. فهرس أي موقع وثائق (SPA/ثابت) وابحث فيه فورًا."
+description_ms: "Pengindeksan dan carian dokumen umum. Indeks mana-mana laman dokumen (SPA/statik) dan cari serta-merta."
+description_vi: "Lập chỉ mục và tìm kiếm tài liệu chung. Lập chỉ mục mọi trang tài liệu (SPA/tĩnh) và tìm kiếm ngay lập tức."
 tools:
   - name: anydocs_search
     description: Search indexed documentation profiles. Returns ranked results with snippets.

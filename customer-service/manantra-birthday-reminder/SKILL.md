@@ -2,6 +2,14 @@
 name: birthday-reminder
 description: |
   用自然语言管理生日。将生日存储在 /home/clawd/clawd/data/birthdays.md 中，获取即将到来的提醒，计算年龄。当用户提到生日、想要添加/记住某人的生日、检查即将到来的生日或询问某人的年龄/生日时使用。理解“X hat am DD.MM. Geburtstag”、“Wann hat X Geburtstag？”、“Nächste Geburtstage”等短语。
+description_en: >-
+  Manage birthdays in natural language. Stores birthdays in /home/clawd/clawd/data/birthdays.md, fetches upcoming reminders, calculates ages. Use when the user mentions birthdays, wants to add/remember someone's birthday, checks upcoming birthdays, or asks someone's age/birthday. Understands phrases like "X hat am DD.MM. Geburtstag", "Wann hat X Geburtstag?", "Nächste Geburtstage".
+description_ar: >-
+  إدارة أعياد الميلاد باللغة الطبيعية. خزّن أعياد الميلاد في /home/clawd/clawd/data/birthdays.md، واحصل على التذكيرات القادمة، واحسب الأعمار. استخدمها عندما يذكر المستخدم عيد ميلاد، أو يريد إضافة/تذكر عيد ميلاد شخص ما، أو التحقق من أعياد الميلاد القادمة، أو يسأل عن عمر/عيد ميلاد شخص ما. افهم عبارات مثل "X hat am DD.MM. Geburtstag" و"Wann hat X Geburtstag؟" و"Nächste Geburtstage".
+description_ms: >-
+  Urus hari lahir dalam bahasa semula jadi. Simpan hari lahir dalam /home/clawd/clawd/data/birthdays.md, dapatkan peringatan akan datang, kira umur. Gunakan apabila pengguna menyebut hari lahir, mahu menambah/mengingati hari lahir seseorang, menyemak hari lahir akan datang atau bertanya umur/hari lahir seseorang. Fahami frasa seperti "X hat am DD.MM. Geburtstag", "Wann hat X Geburtstag?", "Nächste Geburtstage".
+description_vi: >-
+  Quản lý sinh nhật bằng ngôn ngữ tự nhiên. Lưu sinh nhật trong /home/clawd/clawd/data/birthdays.md, lấy nhắc nhở sắp tới, tính tuổi. Dùng khi người dùng nhắc đến sinh nhật, muốn thêm/ghi nhớ sinh nhật của ai đó, kiểm tra sinh nhật sắp tới hoặc hỏi tuổi/sinh nhật của ai đó. Hiểu các cụm từ như "X hat am DD.MM. Geburtstag", "Wann hat X Geburtstag?", "Nächste Geburtstage".
 
 ---
 

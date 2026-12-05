@@ -1,6 +1,10 @@
 ---
 name: suisec
 description: Sui Secure - 通过 sui 客户端调用 --dry-run 和 sui 客户端 ptb --dry-run 预模拟交易，将结果与用户意图进行比较以检测恶意合约行为。仅当意图匹配时才执行；否则阻止。
+description_en: "Sui Secure - Pre-simulate transactions via sui client call --dry-run and sui client ptb --dry-run, comparing results with user intent to detect malicious contract behavior. Only executed if the intent matches; blocks otherwise."
+description_ar: "Sui Secure - محاكاة مسبقة للمعاملات من خلال استدعاء عميل sui --dry-run وعميل sui ptb --dry-run، ومقارنة النتائج مع نية المستخدم لاكتشاف سلوك العقد الضار. يتم تنفيذه فقط في حالة تطابق النية؛ كتل خلاف ذلك."
+description_ms: "Sui Secure - panggil --dry-run dan sui client ptb --dry-run melalui klien sui untuk simulasi awal transaksi, bandingkan hasil dengan niat pengguna untuk mengesan tingkah laku kontrak berniat jahat. Laksanakan hanya jika niat sepadan; jika tidak, sekat."
+description_vi: "Sui Secure - gọi trước giao dịch mô phỏng qua sui client --dry-run và sui client ptb --dry-run, so sánh kết quả với ý định của người dùng để phát hiện hành vi hợp đồng độc hại. Chỉ thực thi khi ý định khớp; nếu không thì chặn."
 user-invocable: true
 metadata: {"openclaw":{"emoji":"🛡️","requires":{"bins":["sui","python3"]},"install":[{"kind":"brew","bins":["sui"]}]}}
 ---

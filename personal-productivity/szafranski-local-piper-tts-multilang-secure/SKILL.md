@@ -1,6 +1,10 @@
 ---
 name: local-piper-tts-multilang-secure
 description: 通过 Piper TTS 进行本地离线文本转语音。独立设置、自动语言检测、每次通话语音选择。可扩展到任何语言。将输出写入 OpenClaw 工作区。
+description_en: "Native offline text-to-speech with Piper TTS. Independent Settings, automatic language detection, voice selection for each call. Extensible to any language. Write output to OpenClaw Workspace."
+description_ar: "تحويل النص إلى كلام أصلي دون اتصال بالإنترنت باستخدام Piper TTS. مستقل الإعدادات، اكتشاف تلقائي للغة، اختيار الصوت لكل مكالمة. قابلة للتوسيع إلى أي لغة. اكتب الإخراج إلى OpenClaw مساحة العمل."
+description_ms: "Teks ke pertuturan luar talian setempat melalui Piper TTS. Persediaan berdiri sendiri, pengesanan bahasa automatik, pemilihan suara setiap panggilan. Boleh dikembangkan kepada mana-mana bahasa. Tulis output ke ruang kerja OpenClaw."
+description_vi: "Chuyển văn bản thành giọng nói ngoại tuyến cục bộ qua Piper TTS. Cài đặt độc lập, tự động phát hiện ngôn ngữ, chọn giọng nói mỗi lần gọi. Có thể mở rộng cho mọi ngôn ngữ. Ghi đầu ra vào OpenClaw Không gian làm việc."
 metadata: {"openclaw":{"emoji":"🔊","requires":{"bins":["ffmpeg","python3"]}}}
 ---
 

@@ -4,6 +4,13 @@ description: |
   检查剧作家的质量测试。当用户说“查看测试”时使用，
   “检查测试质量”、“审核测试”、“改进测试”、“测试代码审查”、
   或“剧作家最佳实践检查”。
+description_en: >-
+  Check Playwright test quality. Use when users say "review tests", "check test quality", "audit tests", "improve tests", "test code review", or "Playwright best practices check".
+description_ar: "فحص جودة اختبارات Playwright. يُستخدم عندما يقول المستخدم «افحص الاختبارات»، أو «تحقق من جودة الاختبارات»، أو «دقّق الاختبارات»، أو «حسّن الاختبارات»، أو «مراجعة كود الاختبار»، أو «فحص أفضل ممارسات Playwright»."
+description_ms: >-
+  Semak ujian kualiti Playwright. Guna apabila pengguna berkata "lihat ujian", "semak kualiti ujian", "audit ujian", "perbaiki ujian", "semakan kod ujian" atau "semakan amalan terbaik Playwright".
+description_vi: >-
+  Kiểm tra kiểm thử chất lượng của Playwright. Dùng khi người dùng nói "xem kiểm thử", "kiểm tra chất lượng kiểm thử", "đánh giá kiểm thử", "cải thiện kiểm thử", "rà soát mã kiểm thử" hoặc "kiểm tra thực tiễn tốt nhất Playwright".
 
 ---
 

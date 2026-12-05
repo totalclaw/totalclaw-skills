@@ -1,6 +1,10 @@
 ---
 name: rawugc-api
 description: 调用 RawUGC API 生成 AI 视频/图像/音乐、管理内容（角色、产品、风格、角色）、安排社交媒体帖子、研究 TikTok 内容并分析病毒视频。当用户想要与任何 RawUGC API 端点交互时使用。
+description_en: "Call RawUGC API to generate AI videos/images/music, manage content (Role, products, styles, Role), schedule social media posts, research TikTok content and analyze viral videos. Used when the user wants to interact with any of the RawUGC API endpoints."
+description_ar: "اتصل بـ RawUGC API لإنشاء مقاطع فيديو/صور/موسيقى بتقنية الذكاء الاصطناعي، وإدارة المحتوى (دور، والمنتجات، والأنماط، دور)، وجدولة منشورات الوسائط الاجتماعية، والبحث في محتوى TikTok، وتحليل مقاطع الفيديو سريعة الانتشار. يُستخدم عندما يريد المستخدم التفاعل مع أي من نقاط نهاية RawUGC API."
+description_ms: "Guna RawUGC API untuk menjana video/imej/muzik AI, urus kandungan (Peranan, produk, gaya, Peranan), jadualkan siaran media sosial, kaji kandungan TikTok dan analisis video viral. Digunakan apabila pengguna ingin berinteraksi dengan mana-mana titik akhir RawUGC API."
+description_vi: "Gọi RawUGC API để tạo video/hình ảnh/âm nhạc AI, quản lý nội dung (Vai trò, sản phẩm, phong cách, Vai trò), lên lịch bài đăng mạng xã hội, nghiên cứu nội dung TikTok và phân tích video lan truyền. Dùng khi người dùng muốn tương tác với bất kỳ endpoint RawUGC API nào."
 requires:
   env:
     - RAWUGC_API_KEY

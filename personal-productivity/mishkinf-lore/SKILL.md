@@ -1,6 +1,10 @@
 ---
 name: lore
 description: 从 Lore（带有引文的研究存储库）中搜索和获取知识
+description_en: "Search and acquire knowledge from Lore, a research repository with citations"
+description_ar: "ابحث واكتسب المعرفة من Lore، وهو مستودع أبحاث يحتوي على استشهادات"
+description_ms: "Cari dan dapatkan pengetahuan daripada Lore (repositori penyelidikan dengan petikan)"
+description_vi: "Tìm kiếm và lấy kiến thức từ Lore (kho nghiên cứu có trích dẫn)"
 version: "1.0"
 user-invocable: false
 ---

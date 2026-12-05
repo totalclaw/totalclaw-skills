@@ -1,6 +1,10 @@
 ---
 name: restic-home-backup
 description: 通过 systemd 自动化、保留策略和恢复验证来设计、实施和操作 Linux 主目录的加密静态备份。当用户要求备份 ~/、设置每日/每周/每月备份作业、强化备份安全性或解决恢复/完整性问题时使用。
+description_en: "Design, implement, and operate encrypted static backups of Linux home directories through systemd automation, retention policies, and recovery verification. Used when users require backup ~/, Settings daily/weekly/monthly backup jobs, enhance backup security, or resolve recovery/integrity issues."
+description_ar: "تصميم وتنفيذ وتشغيل النسخ الاحتياطية الثابتة المشفرة لأدلة Linux الرئيسية من خلال أتمتة النظام وسياسات الاستبقاء والتحقق من الاسترداد. يُستخدم عندما يحتاج المستخدمون إلى النسخ الاحتياطي ~/, الإعدادات مهام النسخ الاحتياطي اليومية/الأسبوعية/الشهرية، أو تعزيز أمان النسخ الاحتياطي، أو حل مشكلات الاسترداد/التكامل."
+description_ms: "Reka bentuk, laksana dan kendalikan sandaran statik disulitkan untuk direktori utama Linux melalui automasi systemd, dasar pengekalan dan pengesahan pemulihan. Gunakan apabila pengguna meminta untuk menyandarkan ~/, menjadualkan kerja sandaran harian/mingguan/bulanan Tetapan, mengukuhkan keselamatan sandaran atau menyelesaikan isu pemulihan/integriti."
+description_vi: "Thiết kế, triển khai và vận hành bản sao lưu tĩnh được mã hóa cho thư mục chính Linux thông qua tự động hóa systemd, chính sách lưu giữ và xác minh khôi phục. Sử dụng khi người dùng yêu cầu sao lưu ~/, lên lịch tác vụ sao lưu hàng ngày/hàng tuần/hàng tháng Cài đặt, tăng cường bảo mật sao lưu hoặc khắc phục sự cố khôi phục/toàn vẹn."
 
 ---
 

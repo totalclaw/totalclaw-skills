@@ -1,6 +1,10 @@
 ---
 name: web-markdown-navigator
 description: 获取网页并返回干净的 Markdown 而不是原始 HTML。用于用户想要 Markdown 输出的 URL 读取、提取和摘要任务；当提取很薄时，对 JS 重/SPA 页面使用浏览器回退。
+description_en: "Gets the web page and returns clean Markdown instead of raw HTML. Used for URL reading, extracting, and summarizing tasks where the user wants Markdown output; uses browser fallback for JS-heavy/SPA pages when the extraction is thin."
+description_ar: "يحصل على صفحة الويب ويعيد Markdown نظيفًا بدلاً من HTML الخام. يُستخدم لقراءة URL واستخراجها وتلخيص المهام حيث يريد المستخدم إخراج Markdown؛ يستخدم احتياطي المتصفح لصفحات JS-heavy/SPA عندما يكون الاستخراج ضعيفًا."
+description_ms: "Dapatkan halaman web dan kembalikan Markdown bersih dan bukannya HTML mentah. Untuk tugasan membaca, mengekstrak dan meringkaskan URL apabila pengguna mahukan output Markdown; gunakan sandaran pelayar untuk halaman JS berat/SPA apabila pengekstrakan nipis."
+description_vi: "Lấy trang web và trả về Markdown sạch thay vì HTML thô. Dùng cho các tác vụ đọc, trích xuất và tóm tắt URL khi người dùng muốn đầu ra Markdown; sử dụng dự phòng trình duyệt cho các trang nặng JS/SPA khi trích xuất quá mỏng."
 
 ---
 

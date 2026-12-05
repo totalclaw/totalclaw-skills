@@ -1,6 +1,10 @@
 ---
 name: n2-free-search
 description: 通过 SearXNG 对 AI 代理进行免费、无限制的网络搜索 — 无需 API 密钥。
+description_en: "Free, unlimited web searches for AI agents with SearXNG — no API key required."
+description_ar: "عمليات بحث مجانية وغير محدودة على الويب لوكلاء الذكاء الاصطناعي باستخدام SearXNG — لا يلزم وجود مفتاح API."
+description_ms: "Carian web percuma dan tanpa had untuk ejen AI melalui SearXNG - tanpa kunci API."
+description_vi: "Tìm kiếm web miễn phí, không giới hạn cho tác nhân AI qua SearXNG — không cần khóa API."
 homepage: https://nton2.com
 user-invocable: true
 ---

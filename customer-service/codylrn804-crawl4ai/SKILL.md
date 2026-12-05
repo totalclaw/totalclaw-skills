@@ -1,6 +1,10 @@
 ---
 name: crawl4ai
 description: 由人工智能驱动的网络抓取框架，用于从网站中提取结构化数据。当 Codex 需要使用 AI 支持的解析从网页中爬行、抓取或提取数据、处理动态内容或处理复杂的 HTML 结构时使用。
+description_en: "An AI-powered web scraping framework for extracting structured data from websites. Use Codex when you need to crawl, scrape or extract data from web pages, process dynamic content, or handle complex HTML structures using AI-powered parsing."
+description_ar: "إطار عمل لتجميع الويب مدعوم بالذكاء الاصطناعي لاستخراج البيانات المنظمة من مواقع الويب. استخدم Codex عندما تحتاج إلى الزحف إلى البيانات أو استخراجها أو استخراجها من صفحات الويب أو معالجة المحتوى الديناميكي أو التعامل مع هياكل HTML المعقدة باستخدام التحليل المدعوم بالذكاء الاصطناعي."
+description_ms: "Rangka kerja pengikisan web dikuasakan AI untuk mengekstrak data berstruktur daripada laman web. Gunakan apabila Codex perlu merangkak, mengikis atau mengekstrak data daripada halaman web dengan penghuraian dikuasakan AI, mengendalikan kandungan dinamik atau struktur HTML yang kompleks."
+description_vi: "Khung thu thập dữ liệu web do AI hỗ trợ, dùng để trích xuất dữ liệu có cấu trúc từ website. Dùng khi Codex cần thu thập, cào hoặc trích xuất dữ liệu từ trang web bằng phân tích do AI hỗ trợ, xử lý nội dung động hoặc xử lý cấu trúc HTML phức tạp."
 
 ---
 

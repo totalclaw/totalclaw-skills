@@ -9,6 +9,13 @@ description: |
   4. 用户向马库斯·奥勒留、塞内卡、爱比克泰德或其他斯多葛学派寻求指导
   提供报价时，请务必确认之前已提供报价。
   参考综合报价集合进行选择。
+description_en: >-
+  Provide Stoic philosophy quotes from Marcus Aurelius, Seneca, Epictetus, Cato, and other Stoic philosophers upon user request. Use when: 1. User explicitly requests "Stoic quotes" or "quote from [Stoic philosopher]" 2. User requests philosophical wisdom or inspiration from Stoicism 3. User mentions specific Stoic themes (resilience, control, virtue, acceptance) 4. User seeks guidance from Marcus Aurelius, Seneca, Epictetus, or other Stoics When providing quotes, be sure to confirm that the quote has not been provided before. Refer to the comprehensive quote collection for selection.
+description_ar: "تقديم اقتباسات من الفلسفة الرواقية لماركوس أوريليوس وسينيكا وإبكتيتوس وكاتو وفلاسفة رواقيين آخرين بناءً على طلب المستخدم. يُستخدم عندما: 1. يطلب المستخدم صراحة «اقتباسات رواقية» أو «اقتباس من [فيلسوف رواقي]» 2. يطلب المستخدم حكمة فلسفية رواقية أو إلهامًا 3. يذكر المستخدم موضوعات رواقية محددة (المرونة، التحكم، الفضيلة، القبول) 4. يطلب المستخدم الإرشاد من ماركوس أوريليوس أو سينيكا أو إبكتيتوس أو غيره من الرواقيين عند تقديم اقتباس، تأكد من التحقق من عدم تقديمه سابقًا. ارجع إلى مجموعة الاقتباسات الشاملة للاختيار."
+description_ms: >-
+  Berikan petikan falsafah Stoik daripada Marcus Aurelius, Seneca, Epictetus, Cato dan ahli falsafah Stoik lain atas permintaan pengguna. Bila digunakan: 1. Pengguna secara jelas meminta "petikan Stoik" atau "petikan daripada [ahli falsafah Stoik]" 2. Pengguna meminta kebijaksanaan atau inspirasi falsafah Stoikisme 3. Pengguna menyebut tema Stoik tertentu (ketahanan, kawalan, kebajikan, penerimaan) 4. Pengguna mendapatkan panduan daripada Marcus Aurelius, Seneca, Epictetus atau ahli Stoik lain Semasa memberikan petikan, pastikan untuk mengesahkan sama ada petikan telah diberikan sebelum ini. Rujuk koleksi petikan komprehensif untuk pemilihan.
+description_vi: >-
+  Cung cấp trích dẫn triết học Khắc kỷ của Marcus Aurelius, Seneca, Epictetus, Cato và các nhà triết học Khắc kỷ khác theo yêu cầu người dùng. Khi sử dụng: 1. Người dùng yêu cầu rõ ràng "trích dẫn Khắc kỷ" hoặc "trích dẫn từ [nhà triết học Khắc kỷ]" 2. Người dùng yêu cầu trí tuệ hoặc cảm hứng triết học Khắc kỷ 3. Người dùng nhắc đến chủ đề Khắc kỷ cụ thể (kiên cường, kiểm soát, đức hạnh, chấp nhận) 4. Người dùng tìm kiếm hướng dẫn từ Marcus Aurelius, Seneca, Epictetus hoặc các nhà Khắc kỷ khác Khi cung cấp trích dẫn, hãy đảm bảo xác nhận trích dẫn đó chưa được cung cấp trước đó. Tham khảo bộ sưu tập trích dẫn tổng hợp để chọn lựa.
 
 ---
 

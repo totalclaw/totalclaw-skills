@@ -1,6 +1,10 @@
 ---
 name: bluebubbles
 description: 为 Clawdbot 构建或更新 BlueBubbles 外部通道插件（扩展包、REST 发送/探测、webhook 入站）。
+description_en: "Build or update BlueBubbles external channel plugins (extension packs, REST sending/probes, webhook inbound) for Clawdbot."
+description_ar: "قم ببناء أو تحديث المكونات الإضافية للقناة الخارجية لـ BlueBubbles (حزم الامتداد، إرسال/مسبار REST، خطاف الويب الوارد) لـ Clawdbot."
+description_ms: "Bina atau kemas kini pemalam saluran luaran BlueBubbles untuk Clawdbot (pakej sambungan, penghantaran/probing REST, webhook masuk)."
+description_vi: "Xây dựng hoặc cập nhật plugin kênh ngoài BlueBubbles cho Clawdbot (gói mở rộng, gửi/thăm dò REST, webhook đầu vào)."
 
 ---
 

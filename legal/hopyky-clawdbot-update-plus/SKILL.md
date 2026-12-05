@@ -1,6 +1,10 @@
 ---
 name: clawdbot-update-plus
 description: Clawdbot 的完整备份、更新和恢复 - 配置、工作区和具有自动回滚功能的技能
+description_en: "Full backup, update and restore of Clawdbot - configuration, Workspace and Skill with automatic rollback"
+description_ar: "النسخ الاحتياطي الكامل والتحديث والاستعادة لـ Clawdbot - التكوين، مساحة العمل ومهارة مع التراجع التلقائي"
+description_ms: "Sandaran penuh, kemas kini dan pemulihan Clawdbot - konfigurasi, Ruang Kerja dan Kemahiran dengan rollback automatik"
+description_vi: "Sao lưu, cập nhật và khôi phục đầy đủ cho Clawdbot - cấu hình, Không gian làm việc và Kỹ năng với tính năng tự động hoàn tác"
 version: 2.1.1
 metadata: {"clawdbot":{"emoji":"🔄","requires":{"bins":["git","jq","rsync"],"commands":["clawdbot"]}}}
 ---

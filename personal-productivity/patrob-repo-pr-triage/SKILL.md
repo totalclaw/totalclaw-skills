@@ -2,6 +2,10 @@
 name: pr-triage
 description: |
   使用基于视觉的评分对 GitHub PR 和问题进行分类。当用户想要根据其项目的使命和价值观对开放的拉取请求或问题进行优先级排序、评分、审查、重复数据删除或批量处理时使用。支持入职（采访存储库所有者以构建愿景文档）、扫描（使用标题对 PR 进行评分）和报告（生成可操作的降价报告）。通过 gh CLI 与任何 GitHub 存储库配合使用。
+description_en: "Triage GitHub PRs and issues using vision-based scoring. Use when the user wants to prioritize, score, review, deduplicate, or batch-process open pull requests or issues based on their project's mission and values. Supports onboarding (interview the repository owner to build a vision document), scanning (score PRs using titles), and reporting (generate actionable markdown reports). Works with any GitHub repository via gh CLI."
+description_ar: "استخدم التقييم القائم على الرؤية لتصنيف طلبات السحب (PR) والمسائل في GitHub. استخدمه عندما يريد المستخدم ترتيب أولويات طلبات السحب أو المسائل المفتوحة أو تقييمها أو مراجعتها أو إزالة تكرارها أو معالجتها دفعةً واحدة وفقًا لمهمة مشروعه وقيمه. يدعم الإعداد (مقابلة مالك المستودع لبناء وثيقة الرؤية) والمسح (تقييم طلبات السحب باستخدام العناوين) والتقارير (إنشاء تقارير Markdown قابلة للتنفيذ). يعمل مع أي مستودع GitHub عبر gh CLI."
+description_ms: "Gunakan penarafan berasaskan visual untuk mengelaskan PR dan isu GitHub. Gunakan apabila pengguna ingin mengutamakan, menilai, menyemak, menyahduplikasi atau memproses secara pukal permintaan tarik atau isu terbuka berdasarkan misi dan nilai projek mereka. Menyokong onboarding (menemu bual pemilik repositori untuk membina dokumen visi), pengimbasan (menilai PR menggunakan tajuk) dan pelaporan (menjana laporan penurunan harga yang boleh diambil tindakan). Berfungsi dengan mana-mana repositori GitHub melalui gh CLI."
+description_vi: "Phân loại PR và vấn đề GitHub bằng cách chấm điểm dựa trên hình ảnh. Sử dụng khi người dùng muốn ưu tiên, chấm điểm, xem xét, loại bỏ trùng lặp hoặc xử lý hàng loạt các yêu cầu kéo hoặc vấn đề đang mở dựa trên sứ mệnh và giá trị của dự án. Hỗ trợ giới thiệu (phỏng vấn chủ sở hữu kho lưu trữ để xây dựng tài liệu tầm nhìn), quét (chấm điểm PR bằng tiêu đề) và báo cáo (tạo báo cáo giảm giá có thể hành động). Hoạt động với bất kỳ kho lưu trữ GitHub nào thông qua gh CLI."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: Hyperbot Trading Analytics  
 description: Provides cryptocurrency trading data analytics including smart money tracking, whale monitoring, market data queries, and trader statistics. Use this skill when users need to analyze trading data, track whale movements, evaluate trader performance, or get market insights from the Hyperbot platform.
+description_zh: "提供加密货币交易数据分析，包括聪明钱跟踪、巨鲸监控、市场数据查询和交易者统计。当用户需要分析交易数据、跟踪巨鲸动向、评估交易者表现或从 Hyperbot 平台获取市场洞察时使用此技能。"
+description_ar: "يوفر تحليلات بيانات تداول العملات المشفرة بما في ذلك تتبع الأموال الذكية ومراقبة الحيتان واستعلامات بيانات السوق وإحصاءات المتداولين. استخدم هذه المهارة عندما يحتاج المستخدمون إلى تحليل بيانات التداول أو تتبع تحركات الحيتان أو تقييم أداء المتداولين أو الحصول على رؤى السوق من منصة Hyperbot."
+description_ms: "Menyediakan analitik data dagangan mata wang kripto termasuk penjejakan wang pintar, pemantauan paus, pertanyaan data pasaran, dan statistik pedagang. Gunakan kemahiran ini apabila pengguna perlu menganalisis data dagangan, menjejak pergerakan paus, menilai prestasi pedagang, atau mendapatkan pandangan pasaran daripada platform Hyperbot."
+description_vi: "Cung cấp phân tích dữ liệu giao dịch tiền mã hóa bao gồm theo dõi dòng tiền thông minh, giám sát cá voi, truy vấn dữ liệu thị trường và thống kê nhà giao dịch. Dùng kỹ năng này khi người dùng cần phân tích dữ liệu giao dịch, theo dõi chuyển động của cá voi, đánh giá hiệu suất nhà giao dịch hoặc nhận thông tin thị trường từ nền tảng Hyperbot."
 trigger: 
   - 分析聪明钱
   - 查看鲸鱼持仓

@@ -1,6 +1,10 @@
 ---
 name: flash-redeem-knight
 description: 用于预付费 H5 优惠券兑换（食品、饮料、提货券）的通用浏览器自动化。当用户提供预付费兑换链接并希望自动选择商店、选项选择、最终代码提取和屏幕截图证明时使用，而无需额外的支付风险。
+description_en: "Universal browser automation for prepaid H5 coupon redemption (food, drink, pickup coupons). Used when the user provides a prepaid redemption link and wants automatic store selection, option selection, final code extraction and screenshot proof without additional payment risk."
+description_ar: "أتمتة المتصفح العالمي لاسترداد قسيمة H5 المدفوعة مسبقًا (كوبونات الطعام والشراب والالتقاط). يتم استخدامه عندما يقدم المستخدم رابط استرداد مدفوع مسبقًا ويريد تحديد المتجر تلقائيًا واختيار الخيار واستخراج الكود النهائي وإثبات لقطة الشاشة دون مخاطر دفع إضافية."
+description_ms: "Automasi pelayar generik untuk penebusan kupon H5 prabayar (makanan, minuman, baucar pengambilan). Digunakan apabila pengguna memberikan pautan penebusan prabayar dan ingin memilih kedai secara automatik, pemilihan pilihan, pengekstrakan kod akhir dan bukti tangkapan skrin, tanpa risiko pembayaran tambahan."
+description_vi: "Tự động hóa trình duyệt phổ quát dùng để đổi phiếu ưu đãi H5 trả trước (thực phẩm, đồ uống, phiếu nhận hàng). Dùng khi người dùng cung cấp liên kết đổi trả trước và muốn tự động chọn cửa hàng, chọn tùy chọn, trích xuất mã cuối cùng và ảnh chụp màn hình làm bằng chứng, mà không có thêm rủi ro thanh toán."
 
 ---
 

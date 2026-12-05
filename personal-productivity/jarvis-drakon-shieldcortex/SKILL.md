@@ -2,6 +2,14 @@
 name: shieldcortex
 description: |
   为人工智能代理提供安全保障的持久内存系统。通过知识图、衰减、矛盾检测以及带有 Iron Dome 行为保护的 6 层防御管道来记住跨会话的决策、偏好、架构和上下文。当被要求“记住这一点”、“我们知道什么”、“调用上下文”、“扫描威胁”、“运行安全审核”、“检查内存统计信息”时，或者在开始新会话并需要先前的上下文时使用。
+description_en: >-
+  A persistent memory system that provides security guarantees for AI agents. Remember decisions, preferences, architecture, and context across sessions through knowledge graphs, decay, contradiction detection, and a 6-layer defense pipeline with Iron Dome behavioral protection. Use when asked to "remember this," "what do we know," "recall context," "scan for threats," "run a security audit," "check memory stats," or when starting a new session and needing prior context.
+description_ar: >-
+  نظام ذاكرة دائم آمن لوكلاء الذكاء الاصطناعي. يتذكر القرارات والتفضيلات والبنية والسياق عبر الجلسات بواسطة رسم معرفي وتحلّل التلاشي وكشف التناقضات وخط أنابيب دفاع من 6 طبقات مع حماية سلوك Iron Dome. يُستخدم عند الطلب "تذكّر هذا" أو "ماذا نعرف" أو "استدعِ السياق" أو "افحص التهديدات" أو "شغّل تدقيق أمان" أو "تحقق من إحصاءات الذاكرة"، أو عند بدء جلسة جديدة والحاجة إلى السياق السابق.
+description_ms: >-
+  Sediakan sistem memori berterusan yang selamat untuk ejen AI. Ingat keputusan, keutamaan, seni bina dan konteks merentas Sesi melalui graf pengetahuan, pereputan, pengesanan percanggahan dan saluran pertahanan 6 lapis dengan perlindungan tingkah laku Iron Dome. Gunakan apabila diminta untuk "ingat ini", "apa yang kita tahu", "panggil konteks", "imbas ancaman", "jalankan audit keselamatan", "semak statistik memori", atau apabila memulakan Sesi baharu dan memerlukan konteks terdahulu.
+description_vi: >-
+  Cung cấp hệ thống bộ nhớ liên tục được bảo mật cho đại lý AI. Ghi nhớ các quyết định, sở thích, kiến trúc và ngữ cảnh qua Phiên thông qua đồ thị tri thức, phân rã, phát hiện mâu thuẫn và đường ống phòng thủ 6 lớp với bảo vệ hành vi Iron Dome. Sử dụng khi được yêu cầu "ghi nhớ điều này", "chúng ta biết gì", "gọi ngữ cảnh", "quét mối đe dọa", "chạy kiểm toán bảo mật", "kiểm tra thống kê bộ nhớ" hoặc khi bắt đầu Phiên mới và cần ngữ cảnh trước đó.
 license: MIT
 metadata:
   author: Drakon Systems

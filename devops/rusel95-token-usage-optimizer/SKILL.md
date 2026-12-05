@@ -3,6 +3,10 @@ name: token-usage-optimizer
 version: 1.0.5
 description: |
   通过智能使用监控和燃烧率优化，最大化您的 Claude Code 订阅价值。跟踪 5 小时的会话和 7 天的每周配额，获取一次性提醒以及每日报告，显示您是否未充分/过度使用 20-200 美元/月的计划。超轻量级（10 分钟缓存、最少的 API 调用）。非常适合希望物有所值的 Pro、Max 100 和 Max 200 订户。
+description_en: "Maximize the value of your Claude Code subscription through smart usage monitoring and burn-rate optimization. Tracks the 5-hour session and 7-day weekly quotas, delivers one-off reminders and daily reports showing whether you are under/over-using a $20-200/month plan. Ultra-lightweight (10-minute cache, minimal API calls). Ideal for Pro, Max 100, and Max 200 subscribers who want their money's worth."
+description_ar: "عظّم قيمة اشتراك Claude Code عبر مراقبة الاستخدام بذكاء وتحسين معدل الحرق. تتبع جلسات الـ 5 ساعات والحصة الأسبوعية لـ 7 أيام واحصل على تذكيرات لمرة واحدة وتقارير يومية تُظهر ما إذا كنت تستخدم خطة 20-200 دولار/شهر بأقل من اللازم أو أكثر. خفيف للغاية (تخزين مؤقت 10 دقائق، أقل استدعاءات API). مثالي لمشتركي Pro وMax 100 وMax 200 الذين يريدون قيمة مقابل أموالهم."
+description_ms: "Maksimumkan nilai langganan Claude Code anda melalui pemantauan penggunaan pintar dan pengoptimuman kadar pembakaran. Jejak kuota 5 jam Sesi dan kuota mingguan 7 hari, dapatkan peringatan sekali sahaja serta laporan harian yang menunjukkan sama ada anda kurang/guna berlebihan pelan $20-200/bulan. Sangat ringan (cache 10 minit, panggilan API minimum). Sesuai untuk pelanggan Pro, Max 100 dan Max 200 yang mahukan nilai berbaloi."
+description_vi: "Tối đa hóa giá trị đăng ký Claude Code của bạn thông qua giám sát sử dụng thông minh và tối ưu hóa tỷ lệ đốt. Theo dõi hạn mức Phiên 5 giờ và hạn mức hàng tuần 7 ngày, nhận nhắc nhở một lần và báo cáo hàng ngày cho biết bạn có đang sử dụng thiếu/ quá mức gói 20-200 USD/tháng hay không. Siêu nhẹ (bộ nhớ đệm 10 phút, tối thiểu các lệnh gọi API). Rất phù hợp cho người đăng ký Pro, Max 100 và Max 200 muốn nhận được giá trị xứng đáng."
 metadata:
   clawdbot:
     emoji: "📊"

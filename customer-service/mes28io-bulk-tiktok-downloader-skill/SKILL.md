@@ -1,6 +1,10 @@
 ---
 name: bulk-tiktok-downloader
 description: 使用 yt-dlp 从 URL 文本文件批量下载 TikTok 视频。当用户要求一次下载多个 TikTok 视频、处理 URL 列表文件或从本地终端将 TikTok 视频保存到特定文件夹时使用。
+description_en: "Use yt-dlp to batch download TikTok videos from URL text files. Used when the user asks to download multiple TikTok videos at once, process URL list files, or save TikTok videos to a specific folder from the local terminal."
+description_ar: "استخدم yt-dlp لتنزيل مقاطع فيديو TikTok دفعة واحدة من الملفات النصية URL. يُستخدم عندما يطلب المستخدم تنزيل مقاطع فيديو TikTok متعددة مرة واحدة، أو معالجة ملفات القائمة URL، أو حفظ مقاطع فيديو TikTok في مجلد معين من الجهاز المحلي."
+description_ms: "Muat turun video TikTok secara kelompok daripada fail teks URL menggunakan yt-dlp. Gunakan apabila pengguna meminta untuk memuat turun berbilang video TikTok sekali gus, memproses fail senarai URL atau menyimpan video TikTok ke folder tertentu daripada terminal setempat."
+description_vi: "Tải hàng loạt video TikTok từ tệp văn bản URL bằng yt-dlp. Dùng khi người dùng yêu cầu tải nhiều video TikTok cùng lúc, xử lý tệp danh sách URL hoặc lưu video TikTok vào thư mục cụ thể từ terminal cục bộ."
 
 ---
 

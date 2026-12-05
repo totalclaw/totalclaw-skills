@@ -1,6 +1,10 @@
 ---
 name: citrea-claw-skill
 description: 用于监控 Citrea 比特币 L2 生态系统的 CLI 工具和 OpenClaw 技能
+description_en: "CLI tool and OpenClaw Skill for monitoring the Citrea Bitcoin L2 ecosystem"
+description_ar: "أداة CLI و OpenClaw مهارة لمراقبة النظام البيئي Citrea Bitcoin L2"
+description_ms: "CLI dan OpenClaw Kemahiran alat untuk memantau ekosistem L2 Bitcoin Citrea"
+description_vi: "Công cụ CLI và OpenClaw Kỹ năng để giám sát hệ sinh thái L2 Bitcoin Citrea"
 tags: [citrea, bitcoin, defi, arbitrage, openclaw, cli, web3, cbtc]
 requires:
   bins:

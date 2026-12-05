@@ -1,6 +1,10 @@
 ---
 name: xian-sdk
 description: 使用 xian-py Python SDK 在 Xian 区块链上构建应用程序。在开发与 Xian 交互的应用程序时使用 - 钱包、交易、智能合约、状态查询、代币传输。涵盖同步和异步模式。
+description_en: "Use xian-py Python SDK to build applications on the Xian blockchain. Used when developing applications that interact with Xian - wallets, transactions, smart contracts, status queries, token transfers. Covers both synchronous and asynchronous modes."
+description_ar: "استخدم xian-py Python SDK لإنشاء تطبيقات على Xian blockchain. يُستخدم عند تطوير التطبيقات التي تتفاعل مع Xian - المحافظ والمعاملات والعقود الذكية واستعلامات الحالة وعمليات نقل الرمز المميز. يغطي كلا الوضعين المتزامن وغير المتزامن."
+description_ms: "Bina aplikasi pada blok rantai Xian menggunakan xian-py Python SDK. Gunakan semasa membangunkan aplikasi yang berinteraksi dengan Xian - dompet, transaksi, kontrak pintar, pertanyaan status, pemindahan token. Merangkumi mod segerak dan tak segerak."
+description_vi: "Xây dựng ứng dụng trên blockchain Xian bằng xian-py Python SDK. Dùng khi phát triển ứng dụng tương tác với Xian - ví, giao dịch, hợp đồng thông minh, truy vấn trạng thái, chuyển token. Bao gồm cả mô hình đồng bộ và bất đồng bộ."
 
 ---
 

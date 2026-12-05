@@ -1,6 +1,10 @@
 ---
 name: trifle-auth
 description: 使用以太坊登录 (SIWE) 通过 Trifle API 进行身份验证。管理 Trifle 生态系统基于钱包的身份验证、JWT 令牌存储和会话管理。
+description_en: "Authenticate with Trifle API using Login with Ethereum (SIWE). Manage the Trifle ecosystem with wallet-based authentication, JWT token storage, and Session management."
+description_ar: "قم بالمصادقة باستخدام Trifle API باستخدام تسجيل الدخول باستخدام Ethereum (SIWE). قم بإدارة نظام Trifle البيئي من خلال المصادقة المستندة إلى المحفظة، وتخزين الرمز المميز JWT، وإدارة جلسة."
+description_ms: "Sahkan identiti melalui Ethereum Log Masuk (SIWE) dengan Trifle API. Urus pengesahan identiti berasaskan dompet, storan token JWT dan pengurusan Sesi dalam ekosistem Trifle."
+description_vi: "Xác thực bằng Đăng nhập bằng Ethereum (SIWE) qua Trifle API. Quản lý xác thực dựa trên ví, lưu trữ JWT token và quản lý Phiên trong hệ sinh thái Trifle."
 version: 1.0.0
 metadata:
   clawdhub:

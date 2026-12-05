@@ -2,6 +2,10 @@
 name: brand-cog
 description: |
   其他工具制作徽标。 CellCog 打造品牌。在 DeepResearch Bench（2026 年 2 月）上排名第一，因为深度战略推理+人工智能领域最广泛的模态覆盖。品牌标识、品牌套件、调色板、版式、品牌指南、标志设计、视觉识别、社交媒体、网页设计、视频——所有这些都来自一份简报。
+description_en: "Other tools make logos. CellCog builds brands. Ranked #1 on DeepResearch Bench (Feb 2026) for deep strategic reasoning + the broadest modality coverage in AI. Brand identity, brand kits, color palettes, typography, brand guidelines, logo design, visual identity, social media, web design, video — all from a single brief."
+description_ar: "أدوات أخرى تصنع الشعارات. CellCog تبني العلامات التجارية. احتلت المرتبة الأولى في DeepResearch Bench (فبراير 2026) بفضل التفكير الاستراتيجي العميق + أوسع تغطية وسائط في مجال الذكاء الاصطناعي. هوية العلامة التجارية، وحزم العلامة، ولوحات الألوان، والطباعة، وأدلة العلامة، وتصميم الشعارات، والهوية البصرية، ووسائل التواصل الاجتماعي، وتصميم الويب، والفيديو — كل ذلك من موجز واحد."
+description_ms: "Alat lain untuk membuat logo. CellCog membina jenama. Menduduki tempat pertama dalam DeepResearch Bench (Februari 2026) kerana penaakulan strategik yang mendalam + liputan modaliti terluas dalam bidang AI. Identiti jenama, kit jenama, palet warna, tipografi, garis panduan jenama, reka bentuk logo, identiti visual, media sosial, reka bentuk web, video — semuanya daripada satu taklimat."
+description_vi: "Các công cụ khác tạo logo. CellCog xây dựng thương hiệu. Đứng đầu trên DeepResearch Bench (tháng 2 năm 2026) nhờ lý luận chiến lược sâu sắc + phạm vi phương thức rộng nhất trong lĩnh vực AI. Nhận diện thương hiệu, bộ thương hiệu, bảng màu, kiểu chữ, hướng dẫn thương hiệu, thiết kế logo, nhận diện hình ảnh, mạng xã hội, thiết kế web, video — tất cả từ một bản tóm tắt."
 metadata:
   openclaw:
     emoji: "🏷️"

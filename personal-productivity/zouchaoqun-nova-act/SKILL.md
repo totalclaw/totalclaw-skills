@@ -1,6 +1,10 @@
 ---
 name: nova-act
 description: 使用 Amazon Nova Act 编写和执行 Python 脚本，以执行由 AI 支持的浏览器自动化任务，例如航班搜索、数据提取和表单填写。
+description_en: "Write and execute Python scripts using Amazon Nova Act to perform AI-powered browser automation tasks such as flight searches, data extraction, and form filling."
+description_ar: "قم بكتابة وتنفيذ البرامج النصية Python باستخدام Amazon Nova Act لتنفيذ مهام أتمتة المتصفح التي تعمل بالذكاء الاصطناعي مثل عمليات البحث عن الرحلات الجوية واستخراج البيانات وملء النماذج."
+description_ms: "Gunakan Amazon Nova Act untuk menulis dan melaksanakan skrip Python bagi melaksanakan tugas automasi pelayar berkuasa AI seperti carian penerbangan, pengekstrakan data dan pengisian borang."
+description_vi: "Sử dụng Amazon Nova Act để viết và thực thi các tập lệnh Python nhằm thực hiện các tác vụ tự động hóa trình duyệt được AI hỗ trợ, như tìm kiếm chuyến bay, trích xuất dữ liệu và điền biểu mẫu."
 homepage: https://nova.amazon.com/act
 metadata:
   {

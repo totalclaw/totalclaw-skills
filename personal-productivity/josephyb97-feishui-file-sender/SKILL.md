@@ -1,6 +1,10 @@
 ---
 name: feishu-file-sender
 description: 使用带有 filePath 参数的消息工具通过飞书频道发送文件。
+description_en: "Use the messaging tool with the filePath parameter to send files through the Feishu channel."
+description_ar: "استخدم أداة المراسلة مع معلمة filePath لإرسال الملفات عبر قناة Feishu."
+description_ms: "Hantar fail melalui saluran Feishu menggunakan alat mesej dengan parameter filePath."
+description_vi: "Gửi tệp qua kênh Feishu bằng công cụ nhắn tin với tham số filePath."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: sentry
 description: 为您的 OpenClaw 实例添加可观察性 - 发送到 Sentry 的错误、日志和跟踪。使用 Sentry 插件设置监控，然后使用“sentry”CLI 调查问题。
+description_en: >-
+  Add observability to your OpenClaw instance - errors, logs and traces sent to Sentry. Use the Sentry plugin Settings to monitor, and then use "sentry" CLI to investigate the problem.
+description_ar: >-
+  أضف إمكانية المراقبة إلى مثيل OpenClaw الخاص بك - الأخطاء والسجلات والتتبعات المرسلة إلى Sentry. استخدم ملحق Sentry الإعدادات للمراقبة، ثم استخدم "sentry" CLI للتحقيق في المشكلة.
+description_ms: >-
+  Tambah kebolehcerapan pada instans OpenClaw anda — ralat, log dan jejak yang dihantar ke Sentry. Pantau menggunakan pemalam Sentry Tetapan, kemudian siasat isu menggunakan CLI "sentry".
+description_vi: >-
+  Thêm khả năng quan sát cho phiên bản OpenClaw của bạn - lỗi, log và trace gửi đến Sentry. Thiết lập giám sát bằng plugin Sentry, sau đó điều tra sự cố bằng CLI "sentry".
 metadata:
   {
     "openclaw":

@@ -4,6 +4,13 @@ description: |
   创建、验证、安全扫描并将技能发布到 ClawHub。当要求时使用
   “制作一项技能”、“发布一项技能”、“创建一项新技能”、“搭建一项技能”、
   “将其打包为一项技能”，或任何构建和分发代理功能的请求。
+description_en: "Create, validate, security-scan and publish skills to ClawHub. Use when asked to “make a skill”, “publish a skill”, “create a new skill”, “build a skill”, “package this as a skill”, or for any request to build and distribute agent capabilities."
+description_ar: >-
+  إنشاء المهارات والتحقق منها وفحصها أمنيًا ونشرها إلى ClawHub. يُستخدم عند الطلب بـ "صنع مهارة" أو "نشر مهارة" أو "إنشاء مهارة جديدة" أو "إعداد مهارة" أو "حزمها كمهارة"، أو أي طلب لبناء وتوزيع قدرات الوكيل.
+description_ms: >-
+  Cipta, sahkan, imbas keselamatan dan terbitkan Kemahiran ke ClawHub. Gunakan apabila diminta "buat satu Kemahiran", "terbitkan satu Kemahiran", "cipta Kemahiran baharu", "sediakan satu Kemahiran", "bungkus sebagai satu Kemahiran", atau sebarang permintaan untuk membina dan mengedarkan keupayaan ejen.
+description_vi: >-
+  Tạo, xác minh, quét bảo mật và phát hành Kỹ năng lên ClawHub. Sử dụng khi được yêu cầu "làm một Kỹ năng", "phát hành một Kỹ năng", "tạo một Kỹ năng mới", "thiết lập một Kỹ năng", "đóng gói nó thành một Kỹ năng", hoặc bất kỳ yêu cầu xây dựng và phân phối chức năng tác nhân nào.
 
 ---
 

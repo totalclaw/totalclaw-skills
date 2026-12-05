@@ -3,6 +3,10 @@ name: kameleondb
 version: 0.1.5
 description: |
   存储和查询结构化数据，无需预先规划架构。当您需要记住信息、跟踪对话中的实体、构建知识库、提取 API 数据、存储用户首选项、创建 CRM 系统或维护任何持久状态时使用。当您发现新领域时，自动发展数据结构。无需迁移，无需架构设计 - 只需存储数据并查询它。
+description_en: "Store and query structured data without planning a schema upfront. Use when you need to remember information, track entities in a conversation, build a knowledge base, extract API data, store user preferences, create a CRM system, or maintain any persistent state. Automatically evolves data structures as you discover new domains. No migrations, no schema design—just store data and query it."
+description_ar: "تخزين البيانات المهيكلة والاستعلام عنها دون تخطيط مسبق للمخطط. يُستخدم عندما تحتاج إلى تذكر معلومات، أو تتبع كيانات في المحادثة، أو بناء قاعدة معرفة، أو استخراج بيانات API، أو تخزين تفضيلات المستخدم، أو إنشاء نظام CRM، أو الحفاظ على أي حالة دائمة. يطوّر هياكل البيانات تلقائيًا عند اكتشاف مجالات جديدة. لا ترحيل، لا تصميم مخططات - فقط خزّن البيانات واستعلم عنها."
+description_ms: "Menyimpan dan membuat pertanyaan data berstruktur tanpa perlu merancang seni bina terlebih dahulu. Gunakan apabila anda perlu mengingati maklumat, menjejak entiti dalam Sembang, membina pangkalan pengetahuan, mengekstrak data API, menyimpan keutamaan pengguna, mencipta sistem CRM atau mengekalkan sebarang keadaan berterusan. Apabila anda menemui domain baharu, kembangkan struktur data secara automatik. Tiada migrasi, tiada reka bentuk seni bina - hanya simpan data dan buat pertanyaan."
+description_vi: "Lưu trữ và truy vấn dữ liệu có cấu trúc, không cần lập kế hoạch kiến trúc trước. Dùng khi bạn cần ghi nhớ thông tin, theo dõi thực thể trong Trò chuyện, xây dựng cơ sở tri thức, trích xuất dữ liệu API, lưu tùy chọn người dùng, tạo hệ thống CRM hoặc duy trì bất kỳ trạng thái lâu dài nào. Khi phát hiện lĩnh vực mới, tự động phát triển cấu trúc dữ liệu. Không cần di chuyển, không cần thiết kế kiến trúc - chỉ cần lưu dữ liệu và truy vấn."
 metadata: {"openclaw":{"emoji":"🦎","requires":{"bins":["kameleondb"],"env":["KAMELEONDB_URL"]},"primaryEnv":"KAMELEONDB_URL","homepage":"https://github.com/marcosnataqs/kameleondb"}}
 ---
 

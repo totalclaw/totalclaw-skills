@@ -1,6 +1,10 @@
 ---
 name: affiliate-master
 description: 面向 OpenClaw 代理商的全栈联属营销自动化。通过符合 FTC 规定的披露和多网络支持来生成、跟踪和优化联属链接。
+description_en: "Full stack affiliate marketing automation for OpenClaw agents. Generate, track, and optimize affiliate links with FTC-compliant disclosures and multi-network support."
+description_ar: "أتمتة التسويق بالعمولة الكاملة لوكلاء OpenClaw. قم بإنشاء وتتبع وتحسين الروابط التابعة من خلال الإفصاحات المتوافقة مع FTC ودعم الشبكات المتعددة."
+description_ms: "Automasi pemasaran gabungan penuh untuk ejen OpenClaw. Menjana, menjejak dan mengoptimumkan pautan gabungan melalui pendedahan patuh FTC dan sokongan berbilang rangkaian."
+description_vi: "Tự động hóa tiếp thị liên kết toàn diện cho đại lý OpenClaw. Tạo, theo dõi và tối ưu hóa liên kết tiếp thị liên kết thông qua công bố tuân thủ FTC và hỗ trợ đa mạng."
 metadata:
   {
     "openclaw":

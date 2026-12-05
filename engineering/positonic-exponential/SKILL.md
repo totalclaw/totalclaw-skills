@@ -3,6 +3,14 @@ name: exponential
 version: 1.0.0
 description: |
   通过“exponential”CLI 管理 Exponential 中的任务、项目和工作区。在创建、列出或更新操作/任务、查看项目、检查今天的任务、管理看板或任何指数生产力工作流程时使用。触发“创建任务”、“我的盘子里有什么”、“列出操作”、“更新任务”、“指数”、“每日计划”或项目管理请求。
+description_en: >-
+  Manage tasks, projects and workspaces in Exponential via "exponential" CLI. Use when creating, listing or updating actions/tasks, viewing projects, checking today's tasks, managing boards or any Exponential productivity workflow. Triggers on "create task", "what's on my plate", "list actions", "update task", "exponential", "daily plan" or project management requests.
+description_ar: >-
+  إدارة المهام والمشاريع ومساحات العمل في Exponential عبر "exponential" CLI. استخدمها عند إنشاء أو سرد أو تحديث الإجراءات/المهام أو عرض المشاريع أو فحص مهام اليوم أو إدارة لوحة كانبان أو أي سير عمل إنتاجية في Exponential. تُفعّل مع "إنشاء مهمة" و"ما في صحني" و"سرد الإجراءات" و"تحديث مهمة" و"exponential" و"الخطة اليومية" أو طلبات إدارة المشاريع.
+description_ms: >-
+  Urus tugasan, projek dan Ruang Kerja dalam Exponential melalui "exponential" CLI. Gunakan semasa mencipta, menyenaraikan atau mengemas kini tindakan/tugasan, melihat projek, menyemak tugasan hari ini, mengurus papan kanban atau sebarang Aliran Kerja produktiviti Exponential. Picu "cipta tugasan", "apa dalam pinggan saya", "senaraikan tindakan", "kemas kini tugasan", "exponential", "pelan harian" atau permintaan pengurusan projek.
+description_vi: >-
+  Quản lý tác vụ, dự án và Không gian làm việc trong Exponential thông qua "exponential" CLI. Sử dụng khi tạo, liệt kê hoặc cập nhật thao tác/tác vụ, xem dự án, kiểm tra tác vụ hôm nay, quản lý bảng kanban hoặc bất kỳ quy trình năng suất Exponential Quy trình nào. Kích hoạt "tạo tác vụ", "có gì trong đĩa của tôi", "liệt kê thao tác", "cập nhật tác vụ", "exponential", "kế hoạch hàng ngày" hoặc yêu cầu quản lý dự án.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: ecommerce-price-watcher
 description: 跟踪电子商务网站上的产品价格，并对报价或达到目标价格发出警报。当用户想要监控一个或多个产品 URL 或商品查询、比较当前价格与之前的价格、检测折扣并生成包含产品名称、旧/新价格、下降百分比和直接链接的警报摘要时使用。
+description_en: "Track product prices on e-commerce websites and get alerts when offers are made or when target prices are reached. Used when the user wants to monitor one or more product URL or item queries, compare current price with previous prices, detect discounts and generate an alert summary containing product name, old/new price, drop percentage and direct link."
+description_ar: "تتبع أسعار المنتجات على مواقع التجارة الإلكترونية واحصل على تنبيهات عند تقديم العروض أو عند الوصول إلى الأسعار المستهدفة. يُستخدم عندما يريد المستخدم مراقبة منتج واحد أو أكثر URL أو استعلامات المنتج، ومقارنة السعر الحالي بالأسعار السابقة، واكتشاف الخصومات وإنشاء ملخص تنبيه يحتوي على اسم المنتج، والسعر القديم/الجديد، ونسبة الانخفاض والرابط المباشر."
+description_ms: "Jejak harga produk di laman e-dagang dan beri amaran tentang tawaran atau apabila harga sasaran dicapai. Gunakan apabila pengguna ingin memantau satu atau lebih produk URL atau pertanyaan item, membandingkan harga semasa dengan harga sebelumnya, mengesan diskaun dan menjana ringkasan amaran yang mengandungi nama produk, harga lama/baru, peratus penurunan dan pautan terus."
+description_vi: "Theo dõi giá sản phẩm trên các trang thương mại điện tử và cảnh báo khi có báo giá hoặc đạt giá mục tiêu. Sử dụng khi người dùng muốn giám sát một hoặc nhiều sản phẩm URL hoặc truy vấn hàng hóa, so sánh giá hiện tại với giá trước đó, phát hiện giảm giá và tạo bản tóm tắt cảnh báo bao gồm tên sản phẩm, giá cũ/mới, phần trăm giảm và liên kết trực tiếp."
 
 ---
 

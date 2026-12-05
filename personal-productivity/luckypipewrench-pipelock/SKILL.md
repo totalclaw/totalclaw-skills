@@ -1,6 +1,10 @@
 ---
 name: pipelock
 description: 通过扫描代理保护代理 HTTP 请求，捕获凭证泄漏、SSRF 和提示注入
+description_en: "Protect proxy HTTP requests by scanning the proxy, catching credential leaks, SSRF, and hint injections"
+description_ar: "حماية طلبات الوكيل HTTP عن طريق فحص الوكيل والكشف عن تسرب بيانات الاعتماد وSSRF وإدخال التلميحات"
+description_ms: "Lindungi permintaan HTTP proksi melalui proksi pengimbasan, tangkap kebocoran kelayakan, SSRF dan suntikan gesaan"
+description_vi: "Bảo vệ proxy bằng cách quét các yêu cầu HTTP của agent, bắt rò rỉ thông tin xác thực, SSRF và prompt injection"
 homepage: https://github.com/luckyPipewrench/pipelock
 user-invocable: true
 metadata:

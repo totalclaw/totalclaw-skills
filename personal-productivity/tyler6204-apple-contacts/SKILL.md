@@ -1,6 +1,10 @@
 ---
 name: apple-contacts
 description: 从 macOS Contacts.app 查找联系人。将电话号码解析为姓名、查找联系信息或搜索地址簿时使用。
+description_en: "Find contacts from macOS Contacts.app. Use when parsing phone numbers into names, looking up contact information, or searching the address book."
+description_ar: "ابحث عن جهات الاتصال من macOS Contacts.app. يُستخدم عند تحليل أرقام الهواتف إلى أسماء، أو البحث عن معلومات الاتصال، أو البحث في دفتر العناوين."
+description_ms: "Cari kenalan daripada macOS Contacts.app. Gunakan apabila menyelesaikan nombor telefon kepada nama, mencari maklumat kenalan atau mencari dalam buku alamat."
+description_vi: "Tìm kiếm liên hệ từ macOS Contacts.app. Dùng khi phân giải số điện thoại thành tên, tìm thông tin liên hệ hoặc tìm kiếm trong danh bạ."
 metadata: {"clawdbot":{"emoji":"👤","os":["darwin"]}}
 ---
 

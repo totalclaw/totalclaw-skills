@@ -1,6 +1,10 @@
 ---
 name: browser-use
 description: 自动执行浏览器交互以进行 Web 测试、表单填写、屏幕截图和数据提取。当用户需要浏览网站、与网页交互、填写表单、截取屏幕截图或从网页中提取信息时使用。
+description_en: "Automate browser interactions for web testing, form filling, screenshots, and data extraction. Used when users need to browse a website, interact with web pages, fill out forms, take screenshots, or extract information from web pages."
+description_ar: "أتمتة تفاعلات المتصفح لاختبار الويب وملء النماذج ولقطات الشاشة واستخراج البيانات. يُستخدم عندما يحتاج المستخدمون إلى تصفح موقع ويب، أو التفاعل مع صفحات الويب، أو ملء النماذج، أو التقاط لقطات شاشة، أو استخراج المعلومات من صفحات الويب."
+description_ms: "Laksanakan interaksi pelayar secara automatik untuk ujian Web, pengisian borang, tangkapan skrin dan pengekstrakan data. Gunakan apabila pengguna perlu melayari laman web, berinteraksi dengan halaman web, mengisi borang, menangkap skrin atau mengekstrak maklumat daripada halaman web."
+description_vi: "Tự động thực hiện tương tác trình duyệt để kiểm thử web, điền biểu mẫu, chụp màn hình và trích xuất dữ liệu. Dùng khi người dùng cần duyệt trang web, tương tác với trang web, điền biểu mẫu, chụp màn hình hoặc trích xuất thông tin từ trang web."
 allowed-tools: Bash(browser-use:*)
 ---
 

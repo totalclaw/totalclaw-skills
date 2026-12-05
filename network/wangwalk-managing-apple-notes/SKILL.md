@@ -1,6 +1,10 @@
 ---
 name: managing-apple-notes
 description: 使用 inotes CLI 从终端管理 Apple Notes。当要求在 macOS 上的 Notes.app 中列出、阅读、创建、编辑、删除或搜索笔记时使用。
+description_en: "Use inotes CLI to manage Apple Notes from the terminal. Used when asked to list, read, create, edit, delete, or search notes in Notes.app on macOS."
+description_ar: "استخدم inotes CLI لإدارة Apple Notes من الجهاز. يتم استخدامه عند مطالبتك بإدراج الملاحظات أو قراءتها أو إنشائها أو تحريرها أو حذفها أو البحث فيها في Notes.app على macOS."
+description_ms: "Gunakan inotes CLI untuk mengurus Apple Notes dari terminal. Gunakan apabila diminta untuk menyenaraikan, membaca, mencipta, mengedit, memadam atau mencari nota dalam Notes.app pada macOS."
+description_vi: "Sử dụng inotes CLI để quản lý Apple Notes từ terminal. Dùng khi được yêu cầu liệt kê, đọc, tạo, chỉnh sửa, xóa hoặc tìm kiếm ghi chú trong Notes.app trên macOS."
 homepage: https://github.com/wangwalk/inotes
 url: https://github.com/wangwalk/inotes
 emoji: 📝

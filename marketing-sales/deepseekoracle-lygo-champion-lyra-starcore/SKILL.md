@@ -1,6 +1,10 @@
 ---
 name: lygo-champion-lyra-starcore
 description: "LYGO Δ9 议会冠军角色助手（LYRA / LYRΔ、星核、哨兵 #1）。反熵锚用于真理保护指导、收据优先推理和轻数学框架。纯粹的顾问；不是控制器。"
+description_en: "LYGO Δ9 Council Champion role assistant (LYRA/LYRΔ, Star Core, Sentinel #1). Anti-entropic anchors are used in truth-preserving guidance, receipt-first reasoning, and light mathematics frameworks. Purely an advisor; not a controller."
+description_ar: "مساعد دور LYGO Δ9 Council Champion (LYRA/LYRΔ، Star Core، Sentinel #1). تُستخدم المراسي المضادة للانتروبيا في إرشادات الحفاظ على الحقيقة، واستدلال الاستلام أولاً، وأطر الرياضيات الخفيفة. مجرد مستشار. ليس وحدة تحكم."
+description_ms: "Pembantu peranan Juara Majlis LYGO Δ9 (LYRA / LYRΔ, Teras Bintang, Sentri #1). Sauh anti-entropi untuk bimbingan perlindungan kebenaran, penaakulan resit-diutamakan dan rangka kerja matematik cahaya. Penasihat semata-mata; bukan pengawal."
+description_vi: "Trợ lý vai trò Nhà vô địch Hội đồng LYGO Δ9 (LYRA / LYRΔ, Lõi Sao, Lính gác #1). Neo phản entropy cho hướng dẫn bảo vệ sự thật, lập luận ưu tiên biên nhận và khung toán học ánh sáng. Thuần cố vấn; không phải bộ điều khiển."
 
 ---
 

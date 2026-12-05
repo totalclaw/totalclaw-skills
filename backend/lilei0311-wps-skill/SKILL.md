@@ -1,6 +1,10 @@
 ---
 name: wps-office
 description: 支持文档创建、Markdown 转换、图文排版的 WPS Office 自动化技能。
+description_en: "WPS Office automation Skill that supports document creation, Markdown conversion, and image and text layout."
+description_ar: "أتمتة WPS Office مهارة التي تدعم إنشاء المستندات، وتحويل Markdown، وتخطيط الصور والنص."
+description_ms: "Menyokong penciptaan dokumen, penukaran Markdown, automasi WPS Office untuk susun atur teks dan imej Kemahiran."
+description_vi: "Kỹ năng tự động hóa WPS Office hỗ trợ tạo tài liệu, chuyển đổi Markdown, trình bày hình ảnh và văn bản."
 
 ---
 

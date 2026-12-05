@@ -1,6 +1,10 @@
 ---
 name: jarvis-ci-flake-hunter-01
 description: 通过确定性隔离跟踪和减少片状测试。在处理需要可重复步骤、质量关卡和实际输出的开发工作时使用。
+description_en: "Track and reduce flaky testing with deterministic isolation. Use when working on development work that requires repeatable steps, quality gates, and realistic output."
+description_ar: "تتبع وتقليل الاختبارات غير المستقرة من خلال العزلة الحتمية. استخدمه عند العمل على أعمال التطوير التي تتطلب خطوات متكررة وبوابات عالية الجودة ومخرجات واقعية."
+description_ms: "Jejak pengasingan deterministik dan kurangkan ujian tidak stabil. Gunakan semasa kerja pembangunan yang memerlukan langkah boleh ulang, pusat kualiti dan output sebenar."
+description_vi: "Theo dõi và giảm kiểm thử không ổn định thông qua cách ly xác định. Sử dụng khi xử lý công việc phát triển cần các bước có thể lặp lại, cổng chất lượng và đầu ra thực tế."
 
 ---
 

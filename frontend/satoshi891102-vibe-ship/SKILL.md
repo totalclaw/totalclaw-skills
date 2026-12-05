@@ -2,6 +2,14 @@
 name: vibe-ship
 description: |
   在一个会话中将完整的 Web 应用程序从创意交付到公共部署。当用户说“为我构建一个应用程序”、“发布这个想法”、“氛围代码”、“快速发布”、“部署这个”或描述他们想要构建和部署的任何消费者应用程序、工具或网站时使用。处理验证、技术堆栈选择、构建、测试以及部署到 Vercel 或 GitHub Pages。
+description_en: >-
+  Deliver a complete web app from idea to public deployment in a single session. Use when the user says "build me an app", "ship this idea", "vibe code", "quick launch", "deploy this", or describes any consumer app, tool, or website they want to build and deploy. Handles validation, tech stack selection, building, testing, and deployment to Vercel or GitHub Pages.
+description_ar: >-
+  سلّم تطبيق ويب كاملًا من الفكرة إلى النشر العام في جلسة واحدة. استخدمه عندما يقول المستخدم "ابنِ لي تطبيقًا"، "انشر هذه الفكرة"، "برمجة بالحدس"، "انشر بسرعة"، "انشر هذا" أو يصف أي تطبيق استهلاكي أو أداة أو موقع يريد بناءه ونشره. يتولى التحقق، واختيار الحزمة التقنية، والبناء، والاختبار، والنشر على Vercel أو GitHub Pages.
+description_ms: >-
+  Serahkan aplikasi web lengkap daripada idea kepada penggunaan awam dalam satu Sesi. Gunakan apabila pengguna berkata "bina aplikasi untuk saya", "terbitkan idea ini", "kod vibe", "terbitkan pantas", "gunakan ini" atau menerangkan sebarang aplikasi pengguna, alat atau laman web yang ingin mereka bina dan gunakan. Kendalikan pengesahan, pemilihan tindanan teknologi, pembinaan, ujian dan penggunaan ke Vercel atau GitHub Pages.
+description_vi: >-
+  Giao phó toàn bộ ứng dụng web từ ý tưởng đến triển khai công khai trong một Phiên. Dùng khi người dùng nói "xây dựng ứng dụng cho tôi", "phát hành ý tưởng này", "viết mã theo cảm hứng", "phát hành nhanh", "triển khai cái này" hoặc mô tả bất kỳ ứng dụng tiêu dùng, công cụ hoặc trang web nào họ muốn xây dựng và triển khai. Xử lý xác thực, chọn ngăn xếp công nghệ, xây dựng, kiểm thử và triển khai lên Vercel hoặc GitHub Pages.
 
 ---
 

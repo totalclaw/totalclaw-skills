@@ -1,6 +1,10 @@
 ---
 name: klutch
 description: 用于 Klutch 可编程信用卡 API 集成的 OpenClaw 技能。查看卡、交易、支出类别并分析支出模式。
+description_en: "OpenClaw Skill for Klutch programmable credit card API integration. View cards, transactions, spending categories and analyze spending patterns."
+description_ar: "OpenClaw مهارة لتكامل بطاقة الائتمان القابلة للبرمجة Klutch API. عرض البطاقات والمعاملات وفئات الإنفاق وتحليل أنماط الإنفاق."
+description_ms: "Kemahiran OpenClaw untuk integrasi API kad kredit boleh atur cara Klutch. Lihat kad, transaksi, kategori perbelanjaan dan analisis corak perbelanjaan."
+description_vi: "OpenClaw Kỹ năng dùng cho tích hợp API thẻ tín dụng lập trình được Klutch. Xem thẻ, giao dịch, danh mục chi tiêu và phân tích mẫu chi tiêu."
 metadata:
   openclaw:
     emoji: 💳

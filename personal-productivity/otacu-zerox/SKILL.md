@@ -1,6 +1,10 @@
 ---
 name: zerox
 description: 使用 Zerox 库将文档（PDF、DOCX、PPTX、图像等）转换为 Markdown。当用户需要从文档文件中提取文本内容时使用。
+description_en: "Convert documents (PDF, DOCX, PPTX, images, etc.) to Markdown using the Zerox library. Used when users need to extract text content from document files."
+description_ar: "قم بتحويل المستندات (PDF وDOCX وPPTX والصور وما إلى ذلك) إلى Markdown باستخدام مكتبة Zerox. يُستخدم عندما يحتاج المستخدمون إلى استخراج محتوى نصي من ملفات المستندات."
+description_ms: "Gunakan pustaka Zerox untuk menukar dokumen (PDF, DOCX, PPTX, imej, dll.) kepada Markdown. Gunakan apabila pengguna perlu mengekstrak kandungan teks daripada fail dokumen."
+description_vi: "Sử dụng thư viện Zerox để chuyển đổi tài liệu (PDF, DOCX, PPTX, hình ảnh, v.v.) thành Markdown. Dùng khi người dùng cần trích xuất nội dung văn bản từ tệp tài liệu."
 homepage: https://github.com/getomni-ai/zerox
 metadata: {"clawdbot":{"emoji":"📄","requires":{"bins":["node"],"env":["APIYI_API_KEY"]},"primaryEnv":"APIYI_API_KEY"}}
 ---

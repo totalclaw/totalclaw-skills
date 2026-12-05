@@ -1,6 +1,10 @@
 ---
 name: Her Voice
 description: 让你的代理人有发言权。当用户希望客服人员讲话、朗读或进行语音响应时使用。
+description_en: "Let your agent have a say. Used when the user wants the customer service agent to speak, read aloud, or provide a voice response."
+description_ar: "دع وكيلك يكون له رأي. يتم استخدامه عندما يريد المستخدم من وكيل خدمة العملاء التحدث أو القراءة بصوت عالٍ أو تقديم استجابة صوتية."
+description_ms: "Berikan ejen anda suara. Digunakan apabila pengguna mahu ejen khidmat pelanggan bercakap, membaca dengan kuat atau memberi respons suara."
+description_vi: "Cho agent của bạn quyền phát ngôn. Dùng khi người dùng muốn nhân viên CSKH nói, đọc to hoặc phản hồi bằng giọng nói."
 metadata:
   openclaw:
     emoji: "🎙️"

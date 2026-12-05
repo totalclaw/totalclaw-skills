@@ -2,6 +2,14 @@
 name: managing-apple-music
 description: |
   通过“crawtunes” CLI 控制 macOS 上的 Apple Music（播放歌曲/专辑/播放列表，控制播放、音量、随机播放、重复、搜索、目录查找、AirPlay 和播放列表管理）。当用户要求播放音乐、搜索歌曲、控制音频播放或管理 Apple Music 设置时使用。
+description_en: >-
+  Control Apple Music on macOS via "crawtunes" CLI (play songs/albums/playlists, control playback, volume, shuffle, repeat, search, catalog lookup, AirPlay and playlist management). Use when the user asks to play music, search for songs, control audio playback or manage Apple Music settings.
+description_ar: >-
+  التحكم في Apple Music على macOS عبر "crawtunes" CLI (تشغيل الأغاني/الألبومات/قوائم التشغيل، التحكم في التشغيل ومستوى الصوت والخلط العشوائي والتكرار والبحث وتصفح الكتالوج وAirPlay وإدارة قوائم التشغيل). استخدمها عندما يطلب المستخدم تشغيل الموسيقى أو البحث عن أغنية أو التحكم في تشغيل الصوت أو إدارة إعدادات Apple Music.
+description_ms: >-
+  Kawal Apple Music pada macOS melalui "crawtunes" CLI (mainkan lagu/album/senarai main, kawal main balik, kelantangan, shuffle, ulang, carian, semak imbas katalog, AirPlay dan pengurusan senarai main). Gunakan apabila pengguna meminta untuk memainkan muzik, mencari lagu, mengawal main balik audio atau mengurus Apple Music Tetapan.
+description_vi: >-
+  Điều khiển Apple Music trên macOS thông qua "crawtunes" CLI (phát bài hát/album/danh sách phát, điều khiển phát, âm lượng, phát ngẫu nhiên, lặp lại, tìm kiếm, tra cứu danh mục, AirPlay và quản lý danh sách phát). Sử dụng khi người dùng yêu cầu phát nhạc, tìm kiếm bài hát, điều khiển phát âm thanh hoặc quản lý Apple Music Cài đặt.
 homepage: https://github.com/forketyfork/clawtunes
 metadata: {"clawdbot":{"emoji":"🎵","os":["darwin"],"requires":{"bins":["clawtunes"]},"install":[{"id":"brew","kind":"brew","tap":"forketyfork/tap","formula":"clawtunes","bins":["clawtunes"],"label":"Install clawtunes via Homebrew"}]}}
 ---

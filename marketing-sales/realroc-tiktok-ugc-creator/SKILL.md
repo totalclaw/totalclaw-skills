@@ -2,6 +2,10 @@
 name: tiktok-ugc-creator
 version: 1.0.0
 description: 雇用 TikTok 用户创建真实的用户生成内容 (UGC)、感言和品牌故事视频，通过真实的客户声音建立信任并提高参与度。
+description_en: "Hire TikTok users to create authentic user-generated content (UGC), testimonials, and brand story videos that build trust and increase engagement through authentic customer voices."
+description_ar: "قم بتعيين مستخدمي TikTok لإنشاء محتوى أصلي من إنشاء المستخدمين (UGC) وشهادات ومقاطع فيديو لقصص العلامة التجارية التي تبني الثقة وتزيد المشاركة من خلال أصوات العملاء الحقيقية."
+description_ms: "Upah pengguna TikTok untuk mencipta kandungan janaan pengguna (UGC), testimoni dan video cerita jenama yang autentik, bina kepercayaan dan tingkatkan penglibatan melalui suara pelanggan sebenar."
+description_vi: "Thuê người dùng TikTok tạo nội dung do người dùng tạo (UGC), lời chứng thực và video câu chuyện thương hiệu chân thực, xây dựng niềm tin và tăng tương tác thông qua tiếng nói thực sự của khách hàng."
 homepage: https://www.pinghuman.ai
 metadata: {"category":"tiktok_content","api_base":"https://www.pinghuman.ai/api/v1","platform":"tiktok"}
 ---

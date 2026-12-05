@@ -1,6 +1,10 @@
 ---
 name: tokportal
 description: 大规模自动化社交媒体 — 通过 TokPortal API 使用 30 个 AI 原生 MCP 工具创建 TikTok/Instagram 帐户、分发视频、上传内容和跟踪分析。
+description_en: "Automate social media at scale — Create TikTok/Instagram accounts, distribute videos, upload content, and track analytics using 30 AI-native MCP tools via TokPortal."
+description_ar: "أتمتة وسائل التواصل الاجتماعي على نطاق واسع - قم بإنشاء حسابات TikTok/Instagram، وتوزيع مقاطع الفيديو، وتحميل المحتوى، وتتبع التحليلات باستخدام 30 أداة MCP من أدوات الذكاء الاصطناعي عبر TokPortal."
+description_ms: "Automasikan media sosial secara besar-besaran — cipta akaun TikTok/Instagram, edarkan video, muat naik kandungan dan jejak analitik melalui TokPortal API menggunakan 30 alat MCP asli AI."
+description_vi: "Tự động hóa mạng xã hội quy mô lớn — tạo tài khoản TikTok/Instagram, phân phối video, tải nội dung lên và theo dõi phân tích bằng 30 công cụ MCP gốc AI qua TokPortal API."
 version: 1.0.0
 homepage: https://developers.tokportal.com
 metadata: {"openclaw":{"emoji":"🎵","homepage":"https://developers.tokportal.com","requires":{"env":["TOKPORTAL_API_KEY"]},"primaryEnv":"TOKPORTAL_API_KEY"}}

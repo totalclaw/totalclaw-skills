@@ -8,6 +8,14 @@ description: |
   - “联系供应商获取[产品]”
   - “查看我的阿里巴巴消息”/“有回复吗？”
   -“与[供应商]跟进”/“与供应商谈判”
+description_en: >-
+  Find Alibaba suppliers via LaunchFast, contact them with optimized outreach messages, check their replies, and manage ongoing negotiations. Built for Amazon FBA sellers. Use this skill to: - "find suppliers for [product]"/"source [product]" - "contact suppliers for [product]" - "check my Alibaba messages"/"any replies?" - "follow up with [supplier]"/"negotiate with suppliers"
+description_ar: >-
+  العثور على موردي Alibaba عبر LaunchFast، والتواصل معهم عبر رسائل تواصل محسّنة، وفحص ردودهم وإدارة المفاوضات الجارية. مصمم لبائعي Amazon FBA. استخدم هذه المهارة من أجل: - "العثور على موردي [منتج]" / "توريد [منتج]" - "التواصل مع الموردين للحصول على [منتج]" - "فحص رسائلي على Alibaba" / "هل هناك ردود؟" - "المتابعة مع [مورد]" / "التفاوض مع المورد"
+description_ms: >-
+  Cari pembekal Alibaba melalui LaunchFast, hubungi mereka dengan mesej jangkauan yang dioptimumkan, semak balasan mereka dan urus rundingan yang sedang berjalan. Dibina khas untuk penjual Amazon FBA. Gunakan Kemahiran ini untuk: - "cari pembekal [produk]"/"dapatkan sumber [produk]" - "hubungi pembekal untuk [produk]" - "semak mesej Alibaba saya"/"ada balasan?" - "susuli dengan [pembekal]"/"runding dengan pembekal"
+description_vi: >-
+  Tìm nhà cung cấp Alibaba qua LaunchFast, liên hệ họ qua tin nhắn tiếp cận được tối ưu hóa, kiểm tra phản hồi và quản lý đàm phán đang diễn ra. Được xây dựng cho người bán Amazon FBA. Dùng Kỹ năng này để: - "Tìm nhà cung cấp [sản phẩm]"/"Tìm nguồn [sản phẩm]" - "Liên hệ nhà cung cấp cho [sản phẩm]" - "Xem tin nhắn Alibaba của tôi"/"Có phản hồi không?" - "Theo dõi với [nhà cung cấp]"/"Đàm phán với nhà cung cấp"
 
 argument-hint: [product keyword] | "check replies" | "follow up [supplier name]"
 ---

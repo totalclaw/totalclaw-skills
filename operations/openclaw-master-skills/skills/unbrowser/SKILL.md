@@ -1,6 +1,10 @@
 ---
 name: unbrowser
 description: Cheap first-pass web browsing without launching Chrome — fetch SSR pages, follow links, query the DOM, run JS, detect bot-wall challenges. Escalate to OpenClaw's managed browser when the page can't be served headlessly.
+description_zh: "无需启动 Chrome 的低成本首轮网页浏览——抓取 SSR 页面、跟随链接、查询 DOM、运行 JS、检测机器人拦截挑战。当页面无法无头访问时，升级到 TotalClaw 的托管浏览器。"
+description_ar: "تصفح ويب رخيص للمرور الأول دون تشغيل Chrome — جلب صفحات SSR وتتبع الروابط والاستعلام عن DOM وتشغيل JS وكشف تحديات جدران البوتات. يُصعَّد إلى متصفح TotalClaw المُدار عندما يتعذر تقديم الصفحة بلا واجهة."
+description_ms: "Pelayaran web pas pertama yang murah tanpa melancarkan Chrome — ambil halaman SSR, ikut pautan, tanya DOM, jalankan JS, kesan cabaran dinding bot. Naik taraf ke pelayar terurus TotalClaw apabila halaman tidak dapat dihidangkan secara headless."
+description_vi: "Duyệt web lượt đầu tiết kiệm mà không cần khởi chạy Chrome — tải trang SSR, theo liên kết, truy vấn DOM, chạy JS, phát hiện thử thách bot-wall. Chuyển sang trình duyệt được quản lý của TotalClaw khi trang không thể phục vụ headless."
 version: 0.0.10
 tags:
   - browser

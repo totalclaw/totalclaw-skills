@@ -2,6 +2,10 @@
 name: social-sentiment
 description: |
   Twitter、Reddit 和 Instagram 上的品牌和产品情绪分析。大规模监控公众舆论、跟踪品牌声誉、检测公关危机、表面投诉和赞扬 - 通过批量 CSV 导出和 Python/pandas 分析 70K 多个帖子。由 1.5B+ 索引帖子提供支持的社交聆听和品牌监控。
+description_en: "Brand and product sentiment analysis on Twitter, Reddit, and Instagram. Monitor public opinion at scale, track brand reputation, detect PR crises, surface complaints and praise - analyze 70K+ posts with bulk CSV export and Python/pandas. Social listening and brand monitoring powered by 1.5B+ indexed posts."
+description_ar: "تحليل مشاعر العلامات والمنتجات على Twitter وReddit وInstagram. راقب الرأي العام على نطاق واسع، وتتبّع سمعة العلامة، واكتشف أزمات العلاقات العامة، وأبرز الشكاوى والمديح — عبر تصدير CSV دفعي وتحليل Python/pandas لأكثر من 70 ألف منشور. استماع اجتماعي ومراقبة علامات مدعومان بأكثر من 1.5 مليار منشور مفهرس."
+description_ms: "Analisis sentimen jenama dan produk di Twitter, Reddit dan Instagram. Pantau pendapat awam secara besar-besaran, jejaki reputasi jenama, kesan krisis PR, permukaan aduan dan pujian - melalui eksport CSV pukal dan analisis Python/pandas lebih 70K siaran. Pendengaran sosial dan pemantauan jenama dikuasakan oleh 1.5B+ siaran berindeks."
+description_vi: "Phân tích cảm xúc thương hiệu và sản phẩm trên Twitter, Reddit và Instagram. Giám sát dư luận công chúng quy mô lớn, theo dõi danh tiếng thương hiệu, phát hiện khủng hoảng PR, khiếu nại và khen ngợi bề mặt - phân tích hơn 70K bài đăng qua xuất CSV hàng loạt và Python/pandas. Lắng nghe xã hội và giám sát thương hiệu được hỗ trợ bởi hơn 1.5B bài đăng được lập chỉ mục."
 homepage: https://xpoz.ai
 metadata:
   {

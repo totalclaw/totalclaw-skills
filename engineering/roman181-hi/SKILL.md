@@ -2,6 +2,14 @@
 name: self-improvement
 description: |
   捕获经验教训、错误和纠正，以实现持续改进。在以下情况下使用：(1) 命令或操作意外失败，(2) 用户纠正 Claude（“不，那是错误的...”、“实际上...”），(3) 用户请求不存在的功能，(4) 外部 API 或工具失败，(5) Claude 意识到其知识过时或不正确，(6) 为重复任务发现了更好的方法。还要在主要任务之前回顾所学知识。
+description_en: >-
+  Capture lessons learned, mistakes, and corrections for continuous improvement. Use when: (1) a command or operation fails unexpectedly, (2) the user corrects Claude ("No, that's wrong...", "actually..."), (3) the user requests a feature that doesn't exist, (4) an external API or tool fails, (5) Claude realizes its knowledge is outdated or incorrect, (6) a better way is found for a repeated task. Also review learned knowledge before major tasks.
+description_ar: >-
+  التقط الدروس والأخطاء والتصحيحات للتحسين المستمر. يُستخدم في الحالات التالية: (1) فشل أمر أو عملية بشكل غير متوقع، (2) صحّح المستخدم Claude ("لا، هذا خطأ..."، "في الواقع...")، (3) طلب المستخدم ميزة غير موجودة، (4) فشل API خارجي أو أداة، (5) أدرك Claude أن معرفته قديمة أو خاطئة، (6) اكتُشفت طريقة أفضل لمهمة متكررة. راجع أيضًا المعرفة المكتسبة قبل المهام الرئيسية.
+description_ms: >-
+  Tangkap pengajaran, kesilapan dan pembetulan untuk penambahbaikan berterusan. Gunakan apabila: (1) arahan atau operasi gagal secara tidak dijangka, (2) pengguna membetulkan Claude ("Tidak, itu salah...", "Sebenarnya..."), (3) pengguna meminta ciri yang tidak wujud, (4) API luaran atau alat gagal, (5) Claude menyedari pengetahuannya lapuk atau tidak betul, (6) kaedah lebih baik ditemui untuk tugas berulang. Semak juga pengetahuan yang dipelajari sebelum tugas utama.
+description_vi: >-
+  Ghi lại bài học kinh nghiệm, lỗi và cách khắc phục để cải tiến liên tục. Dùng khi: (1) lệnh hoặc thao tác thất bại ngoài dự kiến, (2) người dùng sửa Claude ("Không, sai rồi...", "Thực ra..."), (3) người dùng yêu cầu tính năng không tồn tại, (4) API hoặc công cụ bên ngoài thất bại, (5) Claude nhận ra kiến thức đã lỗi thời hoặc sai, (6) phát hiện cách tốt hơn cho tác vụ lặp lại. Cũng xem lại kiến thức đã học trước các tác vụ chính.
 
 ---
 

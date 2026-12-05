@@ -1,6 +1,13 @@
 ---
 name: automation-workflows
 description: Design and implement automation workflows to save time and scale operations as a solopreneur. Use when identifying repetitive tasks to automate, building workflows across tools, setting up triggers and actions, or optimizing existing automations. Covers automation opportunity identification, workflow design, tool selection (Zapier, Make, n8n), testing, and maintenance. Trigger on "automate", "automation", "workflow automation", "save time", "reduce manual work", "automate my business", "no-code automation".
+description_zh: "作为独立创业者设计和实施自动化工作流，以节省时间并扩展运营。适用于识别可自动化的重复任务、跨工具构建工作流、设置触发器和操作，或优化现有自动化。涵盖自动化机会识别、工作流设计、工具选择（Zapier、Make、n8n）、测试和维护。触发词：“automate”、“automation”、“workflow automation”、“save time”、“reduce manual work”、“automate my business”、“no-code automation”。"
+description_ar: >-
+  تصميم وتنفيذ سير عمل أتمتة لتوفير الوقت وتوسيع العمليات كرائد أعمال فردي. استخدمه عند تحديد المهام المتكررة لأتمتتها، أو بناء سير عمل عبر الأدوات، أو إعداد المحفزات والإجراءات، أو تحسين الأتمتة القائمة. يغطي تحديد فرص الأتمتة وتصميم سير العمل واختيار الأدوات (Zapier وMake وn8n) والاختبار والصيانة. يُفعَّل عند "automate" أو "automation" أو "workflow automation" أو "save time" أو "reduce manual work" أو "automate my business" أو "no-code automation".
+description_ms: >-
+  Reka dan laksanakan aliran kerja automasi untuk menjimatkan masa dan meluaskan operasi sebagai usahawan solo. Guna apabila mengenal pasti tugas berulang untuk diautomasikan, membina aliran kerja merentas alat, menyediakan pencetus dan tindakan, atau mengoptimumkan automasi sedia ada. Merangkumi pengenalpastian peluang automasi, reka bentuk aliran kerja, pemilihan alat (Zapier, Make, n8n), pengujian dan penyelenggaraan. Picu pada "automate", "automation", "workflow automation", "save time", "reduce manual work", "automate my business", "no-code automation".
+description_vi: >-
+  Thiết kế và triển khai các quy trình tự động hóa để tiết kiệm thời gian và mở rộng quy mô hoạt động với tư cách một doanh nhân độc lập. Dùng khi xác định các tác vụ lặp lại cần tự động hóa, xây dựng quy trình trên nhiều công cụ, thiết lập trình kích hoạt và hành động, hoặc tối ưu hóa các tự động hóa hiện có. Bao gồm nhận diện cơ hội tự động hóa, thiết kế quy trình, lựa chọn công cụ (Zapier, Make, n8n), kiểm thử và bảo trì. Kích hoạt khi "automate", "automation", "workflow automation", "save time", "reduce manual work", "automate my business", "no-code automation".
 ---
 
 # Automation Workflows

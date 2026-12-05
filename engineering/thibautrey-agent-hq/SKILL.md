@@ -1,6 +1,10 @@
 ---
 name: agent-hq
 description: 部署 Agent HQ 任务控制堆栈（Express + React + Telegram 通知程序/Jarvis 摘要），以便其他 Clawdbot 团队可以启动相同的板、高优先级观察程序和警报自动化。包括设置、遥测和自动化挂钩。
+description_en: "Deploy the Agent HQ mission control stack (Express + React + Telegram Notifier/Jarvis summary) so that other Clawdbot teams can launch the same boards, high priority watchers and alert automation. Includes Settings, telemetry and automation hooks."
+description_ar: "انشر حزمة التحكم في مهمة Agent HQ (Express + React + Telegram ملخص Notifier/Jarvis) حتى تتمكن فرق Clawdbot الأخرى من إطلاق نفس اللوحات والمراقبين ذوي الأولوية العالية وأتمتة التنبيه. يتضمن الإعدادات وخطافات القياس عن بعد والأتمتة."
+description_ms: "Deploy timbunan kawalan tugas Agent HQ (Express + React + pemberitahuan Telegram/ringkasan Jarvis) supaya pasukan Clawdbot lain boleh melancarkan papan, pemerhati keutamaan tinggi dan automasi amaran yang sama. Termasuk Tetapan, telemetri dan cangkuk automasi."
+description_vi: "Triển khai ngăn xếp điều khiển nhiệm vụ Agent HQ (Express + React + trình thông báo Telegram/tóm tắt Jarvis) để các nhóm Clawdbot khác có thể khởi chạy cùng bảng, chương trình quan sát ưu tiên cao và tự động hóa cảnh báo. Bao gồm Cài đặt, đo từ xa và các móc tự động hóa."
 
 ---
 

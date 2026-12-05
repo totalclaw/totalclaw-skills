@@ -1,6 +1,10 @@
 ---
 name: media-player
 description: 在主机本地播放音频/视频
+description_en: "Play audio/video locally on host"
+description_ar: "تشغيل الصوت/الفيديو محليًا على المضيف"
+description_ms: "Mainkan audio/video secara setempat pada hos"
+description_vi: "Phát âm thanh/video cục bộ trên máy chủ"
 metadata:
   {
     "openclaw":

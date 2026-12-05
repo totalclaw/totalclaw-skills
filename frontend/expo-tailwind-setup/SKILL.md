@@ -1,6 +1,10 @@
 ---
 name: expo-tailwind-setup
 description: 使用react-native-css和NativeWind v5在Expo中设置Tailwind CSS v4以实现通用样式
+description_en: "Set up Tailwind CSS v4 in Expo using react-native-css and NativeWind v5 for universal styling"
+description_ar: "إعداد Tailwind CSS v4 في Expo باستخدام react-native-css وNativeWind v5 للتصميم العام"
+description_ms: "Gunakan react-native-css dan NativeWind v5 dalam Expo dengan Tetapan Tailwind CSS v4 untuk penggayaan universal"
+description_vi: "Sử dụng react-native-css và NativeWind v5 trong Expo để Cài đặt Tailwind CSS v4 nhằm đạt được kiểu dáng phổ quát"
 version: 1.0.0
 license: MIT
 ---

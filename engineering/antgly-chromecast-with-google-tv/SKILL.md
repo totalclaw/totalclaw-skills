@@ -1,6 +1,10 @@
 ---
 name: chromecast-with-google-tv
 description: 使用 Android TV 将 YouTube 视频、Tubi 电视节目集和其他视频流应用程序中的电视节目集通过 ADB 投射到 Chromecast（支持 Chromecast 4K，Google TV Streamer 支持未知）
+description_en: "Cast YouTube videos, Tubi TV shows, and TV shows from other video streaming apps to Chromecast via ADB using Android TV (Chromecast 4K supported, Google TV Streamer support unknown)"
+description_ar: "إرسال مقاطع فيديو YouTube وعروض Tubi TV والبرامج التلفزيونية من تطبيقات بث الفيديو الأخرى إلى Chromecast عبر ADB باستخدام Android TV (يدعم Chromecast 4K، ودعم Google TV Streamer غير معروف)"
+description_ms: "Gunakan Android TV untuk menghantar episod rancangan TV daripada YouTube, episod rancangan TV Tubi dan aplikasi penstriman video lain ke Chromecast melalui ADB (menyokong Chromecast 4K, sokongan Google TV Streamer tidak diketahui)"
+description_vi: "Sử dụng Android TV để truyền các tập chương trình TV từ video YouTube, tập chương trình TV Tubi và các ứng dụng phát trực tuyến video khác qua ADB tới Chromecast (hỗ trợ Chromecast 4K, hỗ trợ Google TV Streamer chưa rõ)"
 metadata: {"openclaw":{"os":["darwin","linux"],"requires":{"bins":["adb","scrcpy","uv","yt-api"]},"install":[{"id":"brew-adb","kind":"brew","cask":"android-platform-tools","bins":["adb"],"label":"Install adb (android-platform-tools)"},{"id":"brew-scrcpy","kind":"brew","formula":"scrcpy","bins":["scrcpy"],"label":"Install scrcpy"},{"id":"brew-uv","kind":"brew","formula":"uv","bins":["uv"],"label":"Install uv"},{"id":"go-yt-api","kind":"go","module":"github.com/nerveband/youtube-api-cli/cmd/yt-api@latest","bins":["yt-api"],"label":"Install yt-api (go)"}]}}
 ---
 

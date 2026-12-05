@@ -2,6 +2,10 @@
 name: acorn-prover
 description: |
   使用 Acorn 定理证明器验证并编写数学和密码形式化证明。在使用 Acorn 证明文件 (.ac)、验证定理、形式化数学或加密协议或用 Acorn 语言编写证明时使用。触发条件：(1) 创建或编辑 .ac 文件，(2) 运行 acorn verify 命令，(3) 形式化数学或加密证明，(4) 有关 Acorn 语法或标准库的问题。
+description_en: "Verify and write formal mathematical and cryptographic proofs with the Acorn theorem prover. Use when working with Acorn proof files (.ac), verifying theorems, formalizing math or crypto protocols, or writing proofs in the Acorn language. Triggers: (1) creating or editing .ac files, (2) running acorn verify commands, (3) formalizing math or crypto proofs, (4) questions about Acorn syntax or the standard library."
+description_ar: "استخدم مُثبِّت النظريات Acorn للتحقق من البراهين الرياضية والتشفيرية الشكلية وكتابتها. استخدمه عند العمل مع ملفات إثبات Acorn (.ac)، أو التحقق من النظريات، أو إضفاء الطابع الشكلي على الرياضيات أو بروتوكولات التشفير، أو كتابة البراهين بلغة Acorn. شروط التفعيل: (1) إنشاء ملفات .ac أو تحريرها، (2) تشغيل الأمر acorn verify، (3) البراهين الرياضية أو التشفيرية الشكلية، (4) الأسئلة حول صياغة Acorn أو مكتبته القياسية."
+description_ms: "Sahkan dan tulis bukti formal matematik dan kriptografi menggunakan pembuktian teorem Acorn. Gunakan apabila bekerja dengan fail bukti Acorn (.ac), mengesahkan teorem, memformalkan matematik atau protokol kripto, atau menulis bukti dalam bahasa Acorn. Pencetus: (1) mencipta atau menyunting fail .ac, (2) menjalankan arahan acorn verify, (3) bukti formal matematik atau kripto, (4) soalan tentang sintaks atau pustaka standard Acorn."
+description_vi: "Xác minh và viết chứng minh hình thức toán học và mật mã bằng trình chứng minh định lý Acorn. Sử dụng khi làm việc với tệp chứng minh Acorn (.ac), xác minh định lý, hình thức hóa toán học hoặc giao thức mật mã, hoặc viết chứng minh bằng ngôn ngữ Acorn. Điều kiện kích hoạt: (1) tạo hoặc chỉnh sửa tệp .ac, (2) chạy lệnh acorn verify, (3) chứng minh hình thức toán học hoặc mật mã, (4) câu hỏi về cú pháp hoặc thư viện chuẩn của Acorn."
 
 ---
 

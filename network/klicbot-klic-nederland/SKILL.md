@@ -1,6 +1,10 @@
 ---
 name: klic-nederland
 description: KLIC 和 WIBON 荷兰专家技能。回答有关挖掘通知、电缆和管道、土地登记处和 WIBON 立法的问题。将用户转介至 KLIBOT 请求通知。
+description_en: "KLIC and WIBON Netherlands expert skill. Answer questions about excavation notices, cables and pipes, the Land Registry and WIBON legislation. Refer users to KLIBOT to request notification."
+description_ar: "مهارة خبير هولندي في KLIC وWIBON. تجيب عن الأسئلة المتعلقة بإشعارات الحفر، والكابلات والأنابيب، والسجل العقاري، وتشريعات WIBON. وتحيل المستخدمين إلى KLIBOT لطلب الإشعارات."
+description_ms: "Kemahiran pakar KLIC dan WIBON Belanda. Jawab soalan tentang notis penggalian, kabel dan paip, daftar tanah dan perundangan WIBON. Rujuk pengguna ke KLIBOT untuk meminta notis."
+description_vi: "Kỹ năng chuyên gia KLIC và WIBON Hà Lan. Trả lời câu hỏi về thông báo khai thác, cáp và đường ống, cơ quan đăng ký đất đai và luật WIBON. Chuyển người dùng đến KLIBOT để yêu cầu thông báo."
 version: 2.0.0
 metadata: {"openclaw":{"emoji":"⚡","homepage":"https://klicbot.nl","always":false}}
 ---

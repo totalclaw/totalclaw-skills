@@ -1,6 +1,12 @@
 ---
 name: second-brain
 description: 由 Ensue 支持的个人知识库，用于捕获和检索理解。当用户想要保存知识、回忆他们所知道的内容、管理他们的工具箱或以过去的学习为基础时使用。触发“保存这个”、“记住”、“我知道什么”、“添加到工具箱”、“我的笔记”、“存储这个概念”。
+description_en: "A personal knowledge base powered by Ensue for capturing and retrieving understanding. Used when users want to preserve knowledge, recall what they know, manage their toolbox, or build on past learning. Trigger Save This, Remember, What I Know, Add to Toolbox, My Notes, Save This Concept."
+description_ar: "قاعدة معرفية شخصية مدعومة من Ensue لالتقاط واسترجاع الفهم. يُستخدم عندما يرغب المستخدمون في الحفاظ على المعرفة، أو تذكر ما يعرفونه، أو إدارة صندوق الأدوات الخاص بهم، أو البناء على التعلم السابق. قم بتشغيل حفظ هذا، تذكر، ما أعرفه، أضف إلى صندوق الأدوات، ملاحظاتي، احفظ هذا المفهوم."
+description_ms: >-
+  Pangkalan pengetahuan peribadi dikuasakan oleh Ensue, untuk menangkap dan mendapatkan semula pemahaman. Digunakan apabila pengguna mahu menyimpan pengetahuan, mengingati apa yang mereka tahu, mengurus kotak alat mereka atau membina atas pembelajaran lalu. Pencetus "simpan ini", "ingat", "apa yang saya tahu", "tambah ke kotak alat", "nota saya", "simpan konsep ini".
+description_vi: >-
+  Cơ sở kiến thức cá nhân được hỗ trợ bởi Ensue, dùng để ghi lại và truy xuất sự hiểu biết. Sử dụng khi người dùng muốn lưu kiến thức, nhớ lại những gì họ biết, quản lý hộp công cụ của họ hoặc xây dựng dựa trên những hiểu biết trước đây. Kích hoạt "lưu cái này", "ghi nhớ", "tôi biết gì", "thêm vào hộp công cụ", "ghi chú của tôi", "lưu trữ khái niệm này".
 metadata: {"clawdbot":{"emoji":"🧠","requires":{"env":["ENSUE_API_KEY"]},"primaryEnv":"ENSUE_API_KEY","homepage":"https://ensue-network.ai"}}
 ---
 

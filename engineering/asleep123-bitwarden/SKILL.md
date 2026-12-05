@@ -1,6 +1,10 @@
 ---
 name: bitwarden
 description: 使用 rbw CLI 安全地访问和管理 Bitwarden/Vaultwarden 密码。
+description_en: "Securely access and manage Bitwarden/Vaultwarden passwords using rbw CLI."
+description_ar: "الوصول بشكل آمن إلى كلمات مرور Bitwarden/Vaultwarden وإدارتها باستخدام rbw CLI."
+description_ms: "Gunakan rbw CLI untuk mengakses dan mengurus kata laluan Bitwarden/Vaultwarden dengan selamat."
+description_vi: "Truy cập và quản lý mật khẩu Bitwarden/Vaultwarden an toàn bằng rbw CLI."
 metadata: {"clawdbot":{"emoji":"🔒","os":["linux","macos"],"requires":{"bins":["rbw"]}}}
 ---
 

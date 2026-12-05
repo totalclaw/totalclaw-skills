@@ -2,6 +2,10 @@
 name: client-intake-bot
 description: |
   自动化的客户资格和接收系统。通过对话形式捕获潜在客户，根据适合度标准对其进行评分，发送个性化自动回复，并将热门潜在客户引向您的注意。当您需要在无需手动筛选的情况下确定自由职业者/咨询潜在客户的资格时、为服务企业设置自动入职培训时，或者当您想要在安排通话之前筛选潜在客户时，请使用此方法。
+description_en: "Automated client qualification and intake system. Capture leads through conversational forms, score them against fit criteria, send personalized auto-replies, and route hot leads to your attention. Use when you need to qualify freelancer/consulting leads without manual screening, set up automated intake for a service business, or when you want to filter prospects before scheduling calls."
+description_ar: "نظام تلقائي لتأهيل العملاء واستقبالهم. التقط العملاء المحتملين عبر نموذج محادثة، قيّمهم وفق معايير الملاءمة، أرسل ردودًا تلقائية مخصصة، ولفت انتباهك إلى العملاء المحتملين المميزين. استخدمه عندما تحتاج إلى تأهيل عملاء محتملين للمستقلين/الاستشارات دون فرز يدوي، أو إعداد إدماج تلقائي لشركات الخدمات، أو عندما تريد تصفية العملاء المحتملين قبل جدولة مكالمة."
+description_ms: "Sistem kelayakan dan penerimaan pelanggan automatik. Tangkap prospek melalui borang Sembang, nilai mereka berdasarkan kriteria kesesuaian, hantar balasan automatik yang diperibadikan dan tarik prospek hangat kepada perhatian anda. Gunakan ini apabila anda perlu menentukan kelayakan prospek bebas/perunding tanpa penyaringan manual, mengautomasikan onboarding untuk perniagaan perkhidmatan, atau apabila anda ingin menyaring prospek sebelum menjadualkan panggilan."
+description_vi: "Hệ thống tiếp nhận và đánh giá khách hàng tiềm năng tự động. Ghi nhận khách hàng tiềm năng qua biểu mẫu Trò chuyện, chấm điểm theo tiêu chí phù hợp, gửi phản hồi tự động được cá nhân hóa và đưa khách hàng tiềm năng nóng vào sự chú ý của bạn. Sử dụng khi bạn cần đánh giá khách hàng tiềm năng tự do/tư vấn mà không cần sàng lọc thủ công, khi Cài đặt quy trình tiếp nhận tự động cho doanh nghiệp dịch vụ, hoặc khi bạn muốn sàng lọc khách hàng tiềm năng trước khi lên lịch gọi."
 
 ---
 

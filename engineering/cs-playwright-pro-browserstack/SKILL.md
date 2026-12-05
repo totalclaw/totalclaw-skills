@@ -4,6 +4,13 @@ description: |
   在 BrowserStack 上运行测试。当用户提到“browserstack”时使用，
   “跨浏览器”、“云测试”、“浏览器矩阵”、“在 safari 上测试”、
   “在 Firefox 上测试”或“浏览器兼容性”。
+description_en: >-
+  Run tests on BrowserStack. Use when the user mentions "browserstack", "cross-browser", "cloud testing", "browser matrix", "test on safari", "test on Firefox", or "browser compatibility".
+description_ar: >-
+  شغّل الاختبارات على BrowserStack. استخدمه عندما يذكر المستخدم "browserstack"، أو "اختبار متعدد المتصفحات"، أو "اختبار سحابي"، أو "مصفوفة المتصفحات"، أو "الاختبار على safari"، أو "الاختبار على Firefox"، أو "توافق المتصفحات".
+description_ms: >-
+  Jalankan ujian pada BrowserStack. Gunakan apabila pengguna menyebut "browserstack", "ujian merentas pelayar", "ujian awan", "matriks pelayar", "uji pada safari", "uji pada Firefox" atau "keserasian pelayar".
+description_vi: "Chạy kiểm thử trên BrowserStack. Dùng khi người dùng nhắc đến “browserstack”, “kiểm thử đa trình duyệt”, “kiểm thử đám mây”, “ma trận trình duyệt”, “kiểm thử trên safari”, “kiểm thử trên Firefox” hoặc “tương thích trình duyệt”."
 
 ---
 

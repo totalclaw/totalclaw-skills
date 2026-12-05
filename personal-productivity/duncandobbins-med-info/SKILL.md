@@ -1,6 +1,10 @@
 ---
 name: med-info
 description: 有标签支持的药物答案带有引文和可追溯的 ID。 RxCUI/NDC/set_id、关键标签部分、可选召回/短缺/FAERS/交互。
+description_en: "Label-supported drug answers with citations and traceable IDs. RxCUI/NDC/set_id, key tag section, optional recall/shortage/FAERS/interaction."
+description_ar: "إجابات الأدوية المدعومة بالملصقات مع الاستشهادات والمعرفات التي يمكن تتبعها. RxCUI/NDC/set_id، قسم علامة المفتاح، الاستدعاء الاختياري/النقص/FAERS/التفاعل."
+description_ms: "Jawapan ubat yang disokong label disertakan petikan dan ID boleh jejak. RxCUI/NDC/set_id, bahagian label utama, pilihan recall/kekurangan/FAERS/interaksi."
+description_vi: "Câu trả lời về thuốc có hỗ trợ nhãn kèm trích dẫn và ID có thể truy xuất. RxCUI/NDC/set_id, các phần nhãn chính, tùy chọn thu hồi/thiếu hụt/FAERS/tương tác."
 metadata: {"clawdbot": {"emoji": "💊", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---
 

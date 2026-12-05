@@ -2,6 +2,14 @@
 name: verify-claims
 description: |
   使用专业的事实核查服务验证声明和信息。当用户想要验证事实、检查文章/视频/文字记录中的声明、验证新闻真实性、与可信事实检查者交叉引用信息或调查潜在的虚假或误导性内容时，请使用此技能。触发器包括“事实检查”、“验证这一点”、“这是真的”、“检查这是否准确”的请求，或者当用户分享他们希望针对错误信息进行验证的内容时。
+description_en: >-
+  Verify claims and information using a professional fact-checking service. Use this skill when users want to verify facts, check claims in articles/videos/transcripts, verify news authenticity, cross-reference information with trusted fact-checkers, or investigate potentially false or misleading content. Triggers include requests to "fact check", "verify this", "is this true", "check if this is accurate", or when users share content they want verified against misinformation.
+description_ar: >-
+  تحقق من الادعاءات والمعلومات باستخدام خدمة تحقق من الحقائق احترافية. استخدم هذه المهارة عندما يريد المستخدم التحقق من الحقائق، أو فحص الادعاءات في مقال/فيديو/نص مكتوب، أو التحقق من صحة الأخبار، أو مقارنة المعلومات مع مدققي حقائق موثوقين، أو التحقيق في محتوى زائف أو مضلل محتمل. تشمل المحفزات طلبات "تحقق من الحقائق"، "تحقق من هذا"، "هل هذا صحيح"، "تحقق مما إذا كان هذا دقيقًا"، أو عندما يشارك المستخدم محتوى يريد التحقق منه ضد المعلومات المضللة.
+description_ms: >-
+  Gunakan perkhidmatan semakan fakta profesional untuk mengesahkan dakwaan dan maklumat. Gunakan Kemahiran ini apabila pengguna ingin mengesahkan fakta, menyemak dakwaan dalam artikel/video/transkrip, mengesahkan kesahihan berita, merujuk silang maklumat dengan penyemak fakta yang dipercayai, atau menyiasat kandungan palsu atau mengelirukan yang berpotensi. Pencetus termasuk permintaan "semak fakta", "sahkan ini", "adakah ini benar", "semak sama ada ini tepat", atau apabila pengguna berkongsi kandungan yang ingin mereka sahkan terhadap salah maklumat.
+description_vi: >-
+  Sử dụng dịch vụ kiểm chứng thông tin chuyên nghiệp để xác minh các tuyên bố và thông tin. Sử dụng Kỹ năng này khi người dùng muốn xác minh thông tin, kiểm tra các tuyên bố trong bài viết/video/bản ghi, xác minh tính xác thực của tin tức, đối chiếu thông tin với các chuyên gia kiểm chứng đáng tin cậy hoặc điều tra nội dung có khả năng sai lệch hoặc gây nhầm lẫn. Các từ kích hoạt bao gồm yêu cầu "kiểm chứng thông tin", "xác minh điều này", "điều này có đúng không", "kiểm tra xem điều này có chính xác không", hoặc khi người dùng chia sẻ nội dung mà họ muốn xác minh nhằm chống lại thông tin sai lệch.
 
 ---
 

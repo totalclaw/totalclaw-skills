@@ -1,6 +1,10 @@
 ---
 name: bird-dm
 description: Bird 技能的附加组件，可让您的代理检查其 X/Twitter DM 收件箱。当用户要求检查 DM、阅读 Twitter 私信、列出 DM 对话或监控其 X 收件箱时使用。
+description_en: "Add-on for Bird Skill that allows your agents to check their X/Twitter DM inbox. Used when a user asks to check DMs, read Twitter DMs, list DMs Chat, or monitor their X inbox."
+description_ar: "الوظيفة الإضافية لمهارة Bird التي تسمح لوكيلك بالتحقق من صندوق الوارد الخاص به على X/Twitter DM. يتم استخدامه عندما يطلب المستخدم التحقق من الرسائل المباشرة، أو قراءة الرسائل المباشرة على Twitter، أو إدراج محادثات الرسائل المباشرة، أو مراقبة صندوق الوارد X الخاص به."
+description_ms: "Tambahan untuk Bird Kemahiran yang membolehkan ejen anda menyemak peti masuk DM X/Twitter. Gunakan apabila pengguna meminta untuk menyemak DM, membaca mesej peribadi Twitter, menyenaraikan DM Sembang atau memantau peti masuk X mereka."
+description_vi: "Tiện ích bổ sung cho Bird Kỹ năng, cho phép tác nhân của bạn kiểm tra hộp thư đến X/Twitter DM. Sử dụng khi người dùng yêu cầu kiểm tra DM, đọc tin nhắn riêng Twitter, liệt kê DM Trò chuyện hoặc giám sát hộp thư đến X của họ."
 metadata:
   openclaw:
     emoji: "💬"

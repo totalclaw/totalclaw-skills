@@ -1,6 +1,10 @@
 ---
 name: x-to-kindle
 description: 将 X/Twitter 帖子发送到 Kindle 进行无干扰阅读。当用户共享 X/Twitter 链接并想要在 Kindle 上阅读它，或要求将推文/话题发送到其 Kindle 设备时使用。
+description_en: "Send X/Twitter posts to Kindle for distraction-free reading. Used when a user shares an X/Twitter link and wants to read it on their Kindle, or asks for a tweet/thread to be sent to their Kindle device."
+description_ar: "أرسل منشورات X/Twitter إلى Kindle لقراءة خالية من التشتيت. يُستخدم عندما يقوم المستخدم بمشاركة رابط X/Twitter ويريد قراءته على جهاز Kindle الخاص به، أو يطلب إرسال تغريدة/سلسلة رسائل إلى جهاز Kindle الخاص به."
+description_ms: "Hantar siaran X/Twitter ke Kindle untuk bacaan tanpa gangguan. Gunakan apabila pengguna berkongsi pautan X/Twitter dan ingin membacanya di Kindle, atau meminta tweet/benang dihantar ke peranti Kindle mereka."
+description_vi: "Gửi bài đăng X/Twitter đến Kindle để đọc không bị phân tâm. Sử dụng khi người dùng chia sẻ liên kết X/Twitter và muốn đọc trên Kindle, hoặc yêu cầu gửi tweet/chủ đề đến thiết bị Kindle của họ."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: plausible-analytics
 description: 从 Plausible Analytics 查询和分析网站分析。当您需要检查实时访问者、获取一段时间内的页面浏览量和访问者统计数据、分析流量来源或热门页面、检查地理分布或为通过合理分析跟踪的网站生成分析报告和见解时使用。
+description_en: "Query and analyze website analytics from Plausible Analytics. Use when you need to check real-time visitors, get page views and visitor statistics over time, analyze traffic sources or popular pages, check geographic distribution, or generate analytics reports and insights for websites tracked with sound analytics."
+description_ar: "الاستعلام عن تحليلات موقع الويب وتحليلها من Plausible Analytics. استخدمه عندما تحتاج إلى التحقق من الزائرين في الوقت الفعلي، أو الحصول على مشاهدات الصفحة وإحصائيات الزائرين بمرور الوقت، أو تحليل مصادر حركة المرور أو الصفحات الشائعة، أو التحقق من التوزيع الجغرافي، أو إنشاء تقارير تحليلية ورؤى لمواقع الويب التي يتم تتبعها باستخدام التحليلات السليمة."
+description_ms: "Tanya dan analisis analitik laman web daripada Plausible Analytics. Gunakan apabila anda perlu menyemak pelawat langsung, mendapatkan statistik paparan halaman dan pelawat dalam tempoh tertentu, menganalisis sumber trafik atau halaman popular, menyemak taburan geografi atau menjana laporan dan pandangan analitik untuk laman web yang dijejaki melalui Plausible Analytics."
+description_vi: "Truy vấn và phân tích dữ liệu phân tích trang web từ Plausible Analytics. Dùng khi bạn cần kiểm tra khách truy cập trực tiếp, lấy số liệu lượt xem trang và khách truy cập theo thời gian, phân tích nguồn lưu lượng hoặc trang phổ biến, kiểm tra phân bố địa lý hoặc tạo báo cáo và thông tin chi tiết phân tích cho trang web được theo dõi qua Plausible Analytics."
 metadata:
   openclaw:
     requires:

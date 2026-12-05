@@ -1,6 +1,10 @@
 ---
 name: homey
 description: 通过本地 (LAN/VPN) 或云 API 控制 Athom Homey 智能家居设备。列出/控制设备、触发流、查询区域。适用于 Homey Pro、Cloud 和 Bridge。
+description_en: "Control Athom Homey smart home devices via local (LAN/VPN) or cloud API. List/control devices, trigger flows, query regions. Available for Homey Pro, Cloud and Bridge."
+description_ar: "تحكم في أجهزة Athom Homey المنزلية الذكية عبر الشبكة المحلية (LAN/VPN) أو السحابة API. أجهزة القائمة/التحكم، وتدفقات التشغيل، ومناطق الاستعلام. متاح لـ Homey Pro وCloud وBridge."
+description_ms: "Kawal peranti rumah pintar Athom Homey melalui setempat (LAN/VPN) atau awan API. Senaraikan/kawal peranti, cetuskan aliran, siasat zon. Sesuai untuk Homey Pro, Cloud dan Bridge."
+description_vi: "Điều khiển thiết bị nhà thông minh Athom Homey thông qua cục bộ (LAN/VPN) hoặc đám mây API. Liệt kê/điều khiển thiết bị, kích hoạt luồng, truy vấn khu vực. Phù hợp với Homey Pro, Cloud và Bridge."
 metadata: {"clawdbot":{"requires":{"bins":["homeycli"]},"install":[{"id":"homey-npm","kind":"node","package":".","bins":["homeycli"],"label":"Install Homey CLI"}]}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: imaginepro-api
 description: 通过 ImaginePro API 生成 AI 图像（Midjourney、Flux、Nano Banana、Lumi Girl、视频）
+description_en: "AI image generation via ImaginePro API (Midjourney, Flux, Nano Banana, Lumi Girl, Video)"
+description_ar: "توليد صور الذكاء الاصطناعي عبر ImaginePro API (Midjourney، Flux، Nano Banana، Lumi Girl، Video)"
+description_ms: "Jana imej AI (Midjourney, Flux, Nano Banana, Lumi Girl, video) melalui ImaginePro API"
+description_vi: "Tạo hình ảnh AI (Midjourney, Flux, Nano Banana, Lumi Girl, video) qua ImaginePro API"
 version: 1.0.0
 metadata:
   openclaw:

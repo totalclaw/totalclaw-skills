@@ -1,6 +1,10 @@
 ---
 name: wechat-article-extractor
 description: Extract metadata and content from WeChat Official Account articles. Use when user needs to parse WeChat article URLs (mp.weixin.qq.com), extract article info (title, author, content, publish time, cover image), or convert WeChat articles to structured data. Supports various article types including posts, videos, images, voice messages, and reposts.
+description_zh: "从微信公众号文章中提取元数据和内容。当用户需要解析微信公众号文章链接（mp.weixin.qq.com）、提取文章信息（标题、作者、内容、发布时间、封面图），或将微信公众号文章转换为结构化数据时使用。支持多种文章类型，包括图文、视频、图片、语音消息和转载。"
+description_ar: "استخرج البيانات الوصفية والمحتوى من مقالات WeChat Official Account. استخدمها عندما يحتاج المستخدم إلى تحليل روابط مقالات WeChat (mp.weixin.qq.com)، أو استخراج معلومات المقال (العنوان والمؤلف والمحتوى ووقت النشر وصورة الغلاف)، أو تحويل مقالات WeChat إلى بيانات منظمة. تدعم أنواعًا متنوعة من المقالات بما في ذلك المنشورات والفيديوهات والصور والرسائل الصوتية وإعادة النشر."
+description_ms: "Ekstrak metadata dan kandungan daripada artikel WeChat Official Account. Gunakan apabila pengguna perlu menghuraikan URL artikel WeChat (mp.weixin.qq.com), mengekstrak maklumat artikel (tajuk, pengarang, kandungan, masa terbit, imej muka depan) atau menukar artikel WeChat kepada data berstruktur. Menyokong pelbagai jenis artikel termasuk siaran, video, imej, mesej suara dan siaran semula."
+description_vi: "Trích xuất siêu dữ liệu và nội dung từ bài viết WeChat Official Account. Dùng khi người dùng cần phân tích URL bài viết WeChat (mp.weixin.qq.com), trích xuất thông tin bài viết (tiêu đề, tác giả, nội dung, thời gian đăng, ảnh bìa) hoặc chuyển bài viết WeChat thành dữ liệu có cấu trúc. Hỗ trợ nhiều loại bài viết gồm bài đăng, video, hình ảnh, tin nhắn thoại và bài đăng lại."
 ---
 
 # WeChat Article Extractor

@@ -1,6 +1,10 @@
 ---
 name: find-code-tasks
 description: 列出存储库中的所有代码任务及其状态、日期和元数据。对于获取待处理工作的概述或查找特定任务很有用。
+description_en: "Lists all code tasks in the repository with their status, date, and metadata. Useful for getting an overview of pending work or finding a specific task."
+description_ar: "يسرد جميع مهام التعليمات البرمجية الموجودة في المستودع مع حالتها وتاريخها وبيانات التعريف الخاصة بها. مفيد للحصول على نظرة عامة على العمل المعلق أو العثور على مهمة محددة."
+description_ms: "Senaraikan semua tugas kod dalam repositori berserta status, tarikh dan metadata. Berguna untuk mendapatkan gambaran keseluruhan kerja tertunggak atau mencari tugas tertentu."
+description_vi: "Liệt kê tất cả nhiệm vụ mã trong kho lưu trữ cùng trạng thái, ngày và siêu dữ liệu. Hữu ích để lấy tổng quan công việc đang chờ hoặc tìm nhiệm vụ cụ thể."
 type: anthropic-skill
 version: "1.0"
 ---

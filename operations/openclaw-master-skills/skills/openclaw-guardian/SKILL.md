@@ -1,6 +1,10 @@
 ---
 name: openclaw-guardian
 description: Deploy and manage a Guardian watchdog process for OpenClaw Gateway. Provides automated health monitoring, self-repair via `doctor --fix`, git-based workspace rollback, daily snapshots, and optional Discord alerting. Use when a user wants to harden their OpenClaw instance against crashes, config corruption, or bad workspace edits — or when setting up Guardian for the first time on a new server/container.
+description_zh: "为 TotalClaw Gateway 部署和管理 Guardian 看门狗进程。提供自动化健康监控、通过 `doctor --fix` 进行自我修复、基于 git 的工作区回滚、每日快照以及可选的 Discord 告警。当用户想要加固其 TotalClaw 实例以防范崩溃、配置损坏或错误的工作区编辑时，或首次在新服务器/容器上设置 Guardian 时使用。"
+description_ar: "نشر وإدارة عملية مراقبة Guardian لبوابة TotalClaw. يوفر مراقبة صحية آلية، وإصلاحًا ذاتيًا عبر `doctor --fix`، واسترجاع مساحة العمل عبر git، ولقطات يومية، وتنبيهات Discord اختيارية. استخدمه عندما يريد المستخدم تحصين نسخة TotalClaw ضد الأعطال أو تلف الإعدادات أو التعديلات السيئة على مساحة العمل — أو عند إعداد Guardian لأول مرة على خادم أو حاوية جديدة."
+description_ms: "Melaksanakan dan mengurus proses pemantau Guardian untuk TotalClaw Gateway. Menyediakan pemantauan kesihatan automatik, pembaikan kendiri melalui `doctor --fix`, pengembalian semula ruang kerja berasaskan git, syot kilat harian dan pemberitahuan Discord pilihan. Gunakan apabila pengguna mahu mengukuhkan instans TotalClaw mereka terhadap ranap, kerosakan konfigurasi atau suntingan ruang kerja yang tidak betul — atau semasa menyediakan Guardian buat kali pertama pada pelayan/kontena baharu."
+description_vi: "Triển khai và quản lý tiến trình giám sát Guardian cho TotalClaw Gateway. Cung cấp giám sát tình trạng tự động, tự sửa chữa qua `doctor --fix`, khôi phục workspace dựa trên git, ảnh chụp nhanh hàng ngày và cảnh báo Discord tùy chọn. Dùng khi người dùng muốn tăng cường bảo vệ cho phiên bản TotalClaw của họ trước sự cố, hỏng cấu hình hoặc chỉnh sửa workspace sai — hoặc khi thiết lập Guardian lần đầu trên máy chủ/container mới."
 ---
 
 # OpenClaw Guardian

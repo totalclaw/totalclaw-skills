@@ -2,6 +2,10 @@
 name: agentic-governance
 version: 1.3.0
 description: 保持约束健康 - 通过自动过时检测进行生命周期管理
+description_en: "Keep constraints healthy - lifecycle management with automatic staleness detection"
+description_ar: "حافظ على سلامة القيود - إدارة دورة الحياة من خلال الكشف التلقائي عن الركود"
+description_ms: "Kekalkan kesihatan kekangan - pengurusan kitaran hayat melalui pengesanan luput automatik"
+description_vi: "Duy trì ràng buộc lành mạnh - quản lý vòng đời thông qua phát hiện lỗi thời tự động"
 author: Live Neon <contact@liveneon.dev>
 homepage: https://github.com/live-neon/skills/tree/main/agentic/governance
 repository: leegitw/agentic-governance

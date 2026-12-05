@@ -1,6 +1,10 @@
 ---
 name: python-performance-optimization
 description: 使用 cProfile、内存分析器和性能最佳实践来分析和优化 Python 代码。在调试缓慢的 Python 代码、优化瓶颈或提高应用程序性能时使用。
+description_en: "Use cProfile, memory profilers, and performance best practices to profile and optimize Python code. Use when debugging slow Python code, optimizing bottlenecks, or improving application performance."
+description_ar: "استخدم cProfile وملفات تعريف الذاكرة وأفضل ممارسات الأداء لملف تعريف كود Python وتحسينه. يُستخدم عند تصحيح أخطاء التعليمات البرمجية البطيئة Python أو تحسين الاختناقات أو تحسين أداء التطبيق."
+description_ms: "Gunakan cProfile, penganalisis memori dan amalan terbaik prestasi untuk menganalisis dan mengoptimumkan kod Python. Gunakan apabila menyahpepijat kod Python yang perlahan, mengoptimumkan kesesakan atau meningkatkan prestasi aplikasi."
+description_vi: "Sử dụng cProfile, trình phân tích bộ nhớ và các thực hành tốt nhất về hiệu năng để phân tích và tối ưu mã Python. Dùng khi gỡ lỗi mã Python chậm, tối ưu điểm nghẽn hoặc cải thiện hiệu năng ứng dụng."
 
 ---
 

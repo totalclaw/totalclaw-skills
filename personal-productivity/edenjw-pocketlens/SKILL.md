@@ -6,6 +6,10 @@ description: |
   查看卡账单金额，或通过 PocketLens 查询每月费用明细。
   当信用卡对帐单或收据的图像被共享时激活，
   或者当用户询问支出总额、卡账单或类别细分时。
+description_en: "Use when the user wants to track expenses, scan receipts, upload card payments, take screenshots, categorize spending, record transactions, check spending summaries, view card bill amounts, or query monthly expense breakdowns via PocketLens. Activates when an image of a credit card statement or receipt is shared, or when the user asks about total spending, card bills, or category breakdowns."
+description_ar: "تُستخدم عندما يريد المستخدم تتبع النفقات أو مسح الإيصالات أو رفع مدفوعات البطاقة عبر لقطة شاشة أو تصنيف النفقات أو تسجيل المعاملات أو التحقق من ملخص النفقات أو عرض مبلغ فاتورة البطاقة أو الاستعلام عن تفاصيل النفقات الشهرية عبر PocketLens. تُفعَّل عند مشاركة صورة كشف حساب بطاقة ائتمان أو إيصال، أو عندما يسأل المستخدم عن إجمالي النفقات أو فاتورة البطاقة أو تفصيل الفئات."
+description_ms: "Gunakan apabila pengguna ingin menjejak perbelanjaan, mengimbas resit, memuat naik tangkapan skrin pembayaran kad, mengkategorikan perbelanjaan, merekod transaksi, menyemak ringkasan perbelanjaan, melihat jumlah bil kad, atau menyemak pecahan perbelanjaan bulanan melalui PocketLens. Diaktifkan apabila imej penyata kad kredit atau resit dikongsi, atau apabila pengguna bertanya tentang jumlah perbelanjaan, bil kad atau pecahan kategori."
+description_vi: "Dùng khi người dùng muốn theo dõi chi phí, quét biên lai, tải lên ảnh chụp màn hình thanh toán bằng thẻ, phân loại chi tiêu, ghi lại giao dịch, kiểm tra tóm tắt chi tiêu, xem số tiền sao kê thẻ hoặc truy vấn chi tiết chi phí hàng tháng qua PocketLens. Kích hoạt khi hình ảnh sao kê thẻ tín dụng hoặc biên lai được chia sẻ, hoặc khi người dùng hỏi về tổng chi tiêu, sao kê thẻ hoặc phân tích theo danh mục."
 version: 1.0.0
 emoji: "\U0001F4B0"
 homepage: https://pocketlens.app

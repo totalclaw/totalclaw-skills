@@ -1,6 +1,10 @@
 ---
 name: flux
 description: 通过 Flux 状态引擎发布事件并查询共享世界状态。当代理需要共享观察结果、协调共享数据或跨系统跟踪实体状态时使用。
+description_en: "Publish events and query shared world state via Flux state Engine. Used when agents need to share observations, coordinate shared data, or track entity status across systems."
+description_ar: "نشر الأحداث والاستعلام عن حالة العالم المشتركة عبر حالة Flux محرك. يُستخدم عندما يحتاج الوكلاء إلى مشاركة الملاحظات أو تنسيق البيانات المشتركة أو تتبع حالة الكيان عبر الأنظمة."
+description_ms: "Terbitkan peristiwa dan pertanyaan keadaan dunia dikongsi melalui keadaan Flux Enjin. Gunakan apabila ejen perlu berkongsi pemerhatian, menyelaraskan data dikongsi atau menjejak keadaan entiti merentas sistem."
+description_vi: "Phát sự kiện và truy vấn trạng thái thế giới chia sẻ qua công cụ trạng thái Flux. Dùng khi tác nhân cần chia sẻ quan sát, phối hợp dữ liệu chia sẻ hoặc theo dõi trạng thái thực thể giữa các hệ thống."
 metadata:
   {
     "openclaw":

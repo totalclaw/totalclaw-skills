@@ -1,6 +1,10 @@
 ---
 name: add-watermark-to-pdf
 description: 将文本水印添加到一个或多个 PDF，方法是将它们上传到解决方案 API，轮询直至完成，然后返回带水印的 PDF 的下载 URL（如果有多个，则返回 ZIP）。
+description_en: "Add a text watermark to one or more PDFs by uploading them to the resolver Solution API, polling until completion, and then returning a download of the watermarked PDFs URL (or a ZIP if there are more than one)."
+description_ar: "أضف علامة مائية نصية إلى ملف PDF واحد أو أكثر عن طريق تحميلها إلى واجهة API الخاصة بالحل، والاستقصاء حتى الاكتمال، ثم إرجاع عنوان URL لتنزيل ملفات PDF ذات العلامة المائية (أو ملف ZIP إذا كان هناك أكثر من ملف)."
+description_ms: "Tambah tera air teks pada satu atau lebih PDF dengan memuat naiknya ke Penyelesaian API untuk diselesaikan, tinjau sehingga selesai, kemudian kembalikan URL muat turun PDF bertera air (atau ZIP jika terdapat berbilang)."
+description_vi: "Thêm hình mờ văn bản vào một hoặc nhiều PDF bằng cách tải chúng lên dịch vụ Giải pháp API, thăm dò cho đến khi hoàn tất, rồi trả về URL tải xuống của PDF có hình mờ (hoặc ZIP nếu có nhiều tệp)."
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

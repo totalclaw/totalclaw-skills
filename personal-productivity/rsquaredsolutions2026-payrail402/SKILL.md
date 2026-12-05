@@ -1,6 +1,10 @@
 ---
 name: payrail402
 description: 在一个仪表板中对 AI 代理进行跨铁路支出跟踪 — Visa IC、Mastercard Agent Pay、Stripe ACP、x402 和 ACH。
+description_en: "Spend tracking for AI agents across rails—Visa IC, Mastercard Agent Pay, Stripe ACP, x402, and ACH—in one dashboard."
+description_ar: "تتبع الإنفاق لوكلاء الذكاء الاصطناعي عبر القضبان — Visa IC وMastercard Agent Pay وStripe ACP وx402 وACH — في لوحة معلومات واحدة."
+description_ms: "Penjejakan perbelanjaan AI merentas rel dalam satu papan pemuka — Visa IC, Mastercard Agent Pay, Stripe ACP, x402 dan ACH."
+description_vi: "Theo dõi chi tiêu xuyên đường sắt cho tác nhân AI trong một bảng điều khiển — Visa IC, Mastercard Agent Pay, Stripe ACP, x402 và ACH."
 version: 1.0.0
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: skill-health-monitor
 description: 监控已部署技能的性能漂移、错误和意外行为变化。通过警报和趋势跟踪进行持续的部署后运行状况检查。
+description_en: "Monitor deployed Skill for performance drifts, errors, and unexpected behavior changes. Continuous post-deployment health checks with alerts and trend tracking."
+description_ar: "مراقبة المهارات المنشورة لاكتشاف انحرافات الأداء والأخطاء وتغييرات السلوك غير المتوقعة. فحوصات السلامة المستمرة بعد النشر مع التنبيهات وتتبع الاتجاه."
+description_ms: "Pantau hanyutan prestasi, ralat dan perubahan tingkah laku tidak dijangka bagi Kemahiran yang telah digunakan. Semakan kesihatan selepas penggunaan berterusan melalui amaran dan penjejakan trend."
+description_vi: "Theo dõi độ lệch hiệu suất, lỗi và thay đổi hành vi bất ngờ của Kỹ năng đã triển khai. Kiểm tra tình trạng liên tục sau triển khai thông qua cảnh báo và theo dõi xu hướng."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "📊", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

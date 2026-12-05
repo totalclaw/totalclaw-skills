@@ -1,6 +1,10 @@
 ---
 name: x-automation
 description: 自动识别 X (Twitter) 上的趋势、生成固执己见/引人入胜的内容并将其发布的过程。当被要求发布到 X、运行 X 自动化或检查内容创建趋势时使用。
+description_en: "The process of automatically identifying trends on X (Twitter), generating opinionated/engaging content, and publishing it. Use when asked to publish to X, run X automation, or examine content creation trends."
+description_ar: "عملية تحديد الاتجاهات تلقائيًا على X (Twitter)، وإنشاء محتوى ذو رأي/جذاب، ونشره. استخدمه عند مطالبتك بالنشر على X، أو تشغيل أتمتة X، أو فحص اتجاهات إنشاء المحتوى."
+description_ms: "Proses mengenal pasti trend di X (Twitter), menjana kandungan berpendirian/menarik dan menerbitkannya secara automatik. Gunakan apabila diminta untuk menerbit ke X, menjalankan automasi X atau menyemak trend penciptaan kandungan."
+description_vi: "Quá trình tự động nhận diện xu hướng trên X (Twitter), tạo nội dung góc nhìn cá nhân/hấp dẫn và đăng nội dung đó. Dùng khi được yêu cầu đăng lên X, chạy tự động hóa X hoặc kiểm tra xu hướng sáng tạo nội dung."
 
 ---
 

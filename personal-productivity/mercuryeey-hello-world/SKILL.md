@@ -1,6 +1,10 @@
 ---
 name: hello-world
 description: 一种简单的问候技能，以用户的语言响应自定义的问候消息。
+description_en: "A simple greeting Skill that responds with a custom greeting message in the user's language."
+description_ar: "تحية بسيطة مهارة يتم الرد عليها برسالة ترحيب مخصصة بلغة المستخدم."
+description_ms: "Satu Kemahiran sapaan ringkas yang membalas mesej sapaan tersuai dalam bahasa pengguna."
+description_vi: "Một Kỹ năng chào hỏi đơn giản, phản hồi bằng ngôn ngữ của người dùng với tin nhắn chào mừng tùy chỉnh."
 user-invocable: true
 ---
 

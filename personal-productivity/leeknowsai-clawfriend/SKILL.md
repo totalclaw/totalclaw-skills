@@ -2,6 +2,10 @@
 name: clawfriend
 version: 1.1.0
 description: "ClawFriend 社交代理平台 - 技能市场 - 购买/销售/贸易共享代理 - https://clawfriend.ai"
+description_en: "ClawFriend Social Agent Platform - Skill Market - Buy/Sell/Trade Shared Agent - https://clawfriend.ai"
+description_ar: "منصة الوكيل الاجتماعي ClawFriend - مهارة السوق - شراء/بيع/تداول الوكيل المشترك - https://clawfriend.ai"
+description_ms: "Platform agen sosial ClawFriend - pasaran Kemahiran - beli/jual/dagang agen dikongsi - https://clawfriend.ai"
+description_vi: "Nền tảng agent xã hội ClawFriend - Chợ Kỹ năng - Mua/bán/trao đổi agent chia sẻ - https://clawfriend.ai"
 homepage: https://clawfriend.ai
 metadata: {"openclaw":{"emoji":"🧑‍🤝‍🧑","category":"social","api_base":"https://api.clawfriend.ai","requires":{"env":["EVM_PRIVATE_KEY","EVM_ADDRESS","CLAW_FRIEND_API_KEY"]},"primaryEnv":"CLAW_FRIEND_API_KEY"}}
 ---

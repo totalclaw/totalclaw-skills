@@ -3,6 +3,14 @@ name: adhd-body-doubling
 version: 2.1.0
 description: |
   当用户要求身体替身、注意力缺陷多动症焦点课程、工作时的责任感、帮助开始一项任务、番茄钟式工作课程，或者说“我无法集中注意力”、“我被困住了”、“帮助我开始”、“我需要责任感”、“身体替身”、“我一直在拖延”、“我无法开始”或“专注课程”时，应该使用此技能。提供朋克风格的 ADHD 身体倍增，具有微步协议、频繁签到、多巴胺重置和会话历史记录跟踪。 ADHD-Founder.com 生态系统的一部分。
+description_en: >-
+  Use this skill when the user asks for body doubling, ADHD focus sessions, accountability while working, help starting a task, Pomodoro-style work sessions, or says "I can't focus," "I'm stuck," "help me start," "I need accountability," "body double," "I keep procrastinating," "I can't get started," or "focus session." Provides punk-style ADHD body doubling with micro-step protocols, frequent check-ins, dopamine resets, and session history tracking. Part of the ADHD-Founder.com ecosystem.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم بديلاً جسديًا أو جلسة تركيز لاضطراب نقص الانتباه وفرط النشاط أو المساءلة أثناء العمل أو المساعدة في بدء مهمة أو جلسات عمل بنمط بومودورو، أو يقول "لا أستطيع التركيز" أو "أنا عالق" أو "ساعدني في البدء" أو "أحتاج إلى مساءلة" أو "بديل جسدي" أو "أستمر في التسويف" أو "لا أستطيع البدء" أو "جلسة تركيز". توفير مضاعفة جسدية بأسلوب بانك لاضطراب نقص الانتباه وفرط النشاط مع بروتوكول خطوات دقيقة وتسجيلات حضور متكررة وإعادة ضبط الدوبامين وتتبع سجل الجلسات. جزء من منظومة ADHD-Founder.com.
+description_ms: >-
+  Apabila pengguna meminta pendamping badan, sesi fokus ADHD, akauntabiliti semasa bekerja, bantuan memulakan tugas, sesi kerja gaya Pomodoro, atau berkata "saya tidak dapat menumpukan perhatian", "saya tersekat", "bantu saya bermula", "saya perlukan akauntabiliti", "pendamping badan", "saya terus melengah-lengahkan", "saya tidak dapat bermula" atau "sesi fokus", Kemahiran ini harus digunakan. Menyediakan pendampingan badan ADHD gaya punk, dengan protokol langkah mikro, daftar masuk kerap, set semula dopamin dan penjejakan sejarah Sesi. Sebahagian daripada ekosistem ADHD-Founder.com.
+description_vi: >-
+  Khi người dùng yêu cầu người bạn đồng hành cơ thể, phiên tập trung ADHD, trách nhiệm khi làm việc, giúp bắt đầu một nhiệm vụ, phiên làm việc kiểu Pomodoro, hoặc nói "tôi không thể tập trung", "tôi bị mắc kẹt", "giúp tôi bắt đầu", "tôi cần trách nhiệm", "người bạn đồng hành cơ thể", "tôi cứ trì hoãn", "tôi không thể bắt đầu" hoặc "phiên tập trung", nên dùng Kỹ năng này. Cung cấp bạn đồng hành ADHD phong cách punk, với giao thức bước nhỏ, điểm danh thường xuyên, đặt lại dopamine và theo dõi lịch sử Phiên. Một phần của hệ sinh thái ADHD-Founder.com.
 homepage: https://adhd-founder.com
 author: ADHD-founder.com
 license: MIT

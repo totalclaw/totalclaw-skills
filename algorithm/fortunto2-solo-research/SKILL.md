@@ -2,6 +2,14 @@
 name: solo-research
 description: |
   深入的市场研究——竞争对手分析、用户痛点、SEO/ASO 关键词、命名/域名可用性以及 TAM/SAM/SOM 规模。当用户说“研究这个想法”、“寻找竞争对手”、“检查市场”、“域名可用性”、“市场规模”或“分析机会”时使用。请勿用于创意评分（使用 /validate）或 SEO 审核现有页面（使用 /seo-audit）。
+description_en: >-
+  Deep market research — competitor analysis, user pain points, SEO/ASO keywords, naming/domain availability, and TAM/SAM/SOM sizing. Use when the user says "research this idea", "find competitors", "check the market", "domain availability", "market size", or "analyze the opportunity". Do not use for idea scoring (use /validate) or SEO audits of existing pages (use /seo-audit).
+description_ar: >-
+  أبحاث سوق معمّقة — تحليل المنافسين، وآلام المستخدمين، وكلمات SEO/ASO المفتاحية، وتوافر الأسماء/النطاقات، وتقدير TAM/SAM/SOM. يُستخدم عندما يقول المستخدم "ابحث في هذه الفكرة"، "ابحث عن منافسين"، "افحص السوق"، "توافر النطاق"، "حجم السوق"، أو "حلّل الفرصة". لا يُستخدم لتقييم الأفكار (استخدم /validate) أو لتدقيق SEO للصفحات القائمة (استخدم /seo-audit).
+description_ms: >-
+  Penyelidikan pasaran mendalam — analisis pesaing, titik kesakitan pengguna, kata kunci SEO/ASO, ketersediaan penamaan/domain serta saiz TAM/SAM/SOM. Gunakan apabila pengguna berkata "kaji idea ini", "cari pesaing", "semak pasaran", "ketersediaan domain", "saiz pasaran" atau "analisis peluang". Jangan gunakan untuk penilaian idea (gunakan /validate) atau audit SEO halaman sedia ada (gunakan /seo-audit).
+description_vi: >-
+  Nghiên cứu thị trường chuyên sâu——phân tích đối thủ, điểm đau người dùng, từ khóa SEO/ASO, tính khả dụng tên miền/tên gọi và quy mô TAM/SAM/SOM. Dùng khi người dùng nói "nghiên cứu ý tưởng này", "tìm đối thủ", "kiểm tra thị trường", "tính khả dụng tên miền", "quy mô thị trường" hoặc "phân tích cơ hội". Không dùng để chấm điểm ý tưởng (dùng /validate) hoặc kiểm tra SEO trang hiện có (dùng /seo-audit).
 license: MIT
 metadata:
   author: fortunto2

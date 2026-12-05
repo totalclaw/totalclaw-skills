@@ -1,6 +1,10 @@
 ---
 name: chrome-open-tabs
 description: 从 Chrome 或其他 Chromium 浏览器（Arc、Brave、Edge 等）读取当前打开的浏览器选项卡。当您需要知道用户打开了哪些 URL，或者想要列出同步设备（例如手机上的 Chrome）中的选项卡时使用。
+description_en: "Read the currently open browser tab from Chrome or other Chromium browsers (Arc, Brave, Edge, etc.). Use when you need to know which URL the user has open, or want to list the tabs in a synced device (such as Chrome on a phone)."
+description_ar: "اقرأ علامة تبويب المتصفح المفتوحة حاليًا من Chrome أو متصفحات Chromium الأخرى (Arc وBrave وEdge وما إلى ذلك). يُستخدم عندما تحتاج إلى معرفة URL الذي فتحه المستخدم، أو تريد إدراج علامات التبويب في جهاز متزامن (مثل Chrome على الهاتف)."
+description_ms: "Baca tab pelayar yang sedang dibuka daripada Chrome atau pelayar Chromium lain (Arc, Brave, Edge, dll.). Gunakan apabila anda perlu tahu URL yang dibuka oleh pengguna, atau ingin menyenaraikan tab merentas peranti yang disegerakkan (contohnya Chrome pada telefon)."
+description_vi: "Đọc các tab trình duyệt đang mở từ Chrome hoặc trình duyệt Chromium khác (Arc, Brave, Edge, v.v.). Sử dụng khi bạn cần biết người dùng đã mở những URL nào, hoặc muốn liệt kê các tab trên thiết bị đã đồng bộ (ví dụ Chrome trên điện thoại)."
 
 ---
 

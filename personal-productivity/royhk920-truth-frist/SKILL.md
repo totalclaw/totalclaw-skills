@@ -1,6 +1,10 @@
 ---
 name: truth-first
 description: 对状态、配置、文件内容、操作、连接、安装和型号选择进行证据优先验证。在回答任何此类索赔之前使用。
+description_en: "Evidence-first verification of status, configuration, file content, operation, connectivity, installation, and model selection. used before answering any such claim."
+description_ar: "التحقق من الأدلة أولاً من الحالة والتكوين ومحتوى الملف والتشغيل والاتصال والتثبيت واختيار النموذج. تستخدم قبل الرد على أي مطالبة من هذا القبيل."
+description_ms: "Pengesahan berasaskan bukti untuk status, konfigurasi, kandungan fail, operasi, sambungan, pemasangan dan pemilihan model. Gunakan sebelum menjawab sebarang dakwaan sedemikian."
+description_vi: "Xác minh ưu tiên bằng chứng đối với trạng thái, cấu hình, nội dung tệp, thao tác, kết nối, cài đặt và lựa chọn kiểu máy. Dùng trước khi trả lời bất kỳ khẳng định nào như vậy."
 
 ---
 

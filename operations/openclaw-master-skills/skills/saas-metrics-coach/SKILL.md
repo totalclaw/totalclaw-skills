@@ -1,6 +1,10 @@
 ---
 name: saas-metrics-coach
 description: SaaS financial health advisor. Use when a user shares revenue or customer numbers, or mentions ARR, MRR, churn, LTV, CAC, NRR, or asks how their SaaS business is doing.
+description_zh: "SaaS 财务健康顾问。当用户分享收入或客户数据，或提及 ARR、MRR、流失率、LTV、CAC、NRR，或询问其 SaaS 业务状况时使用。"
+description_ar: "مستشار الصحة المالية لـ SaaS. يُستخدم عندما يشارك المستخدم أرقام الإيرادات أو العملاء، أو يذكر ARR أو MRR أو معدل التخلي أو LTV أو CAC أو NRR، أو يسأل عن أداء أعمال SaaS الخاصة به."
+description_ms: "Penasihat kesihatan kewangan SaaS. Gunakan apabila pengguna berkongsi angka hasil atau pelanggan, atau menyebut ARR, MRR, churn, LTV, CAC, NRR, atau bertanya tentang prestasi perniagaan SaaS mereka."
+description_vi: "Cố vấn sức khỏe tài chính SaaS. Dùng khi người dùng chia sẻ số liệu doanh thu hoặc khách hàng, hoặc nhắc đến ARR, MRR, churn, LTV, CAC, NRR, hoặc hỏi về tình hình kinh doanh SaaS của họ."
 license: MIT
 metadata:
   version: 1.0.0

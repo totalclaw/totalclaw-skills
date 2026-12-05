@@ -1,6 +1,10 @@
 ---
 name: gousto
 description: 搜索并浏览 9,000 多个 Gousto 食谱。通过官方 API 获取完整的食材和分步烹饪说明。
+description_en: "Search and browse over 9,000 Gousto recipes. Get complete ingredients and step-by-step cooking instructions via the official API."
+description_ar: "ابحث وتصفح أكثر من 9000 وصفة لغوستو. احصل على المكونات الكاملة وتعليمات الطبخ خطوة بخطوة عبر الموقع الرسمي API."
+description_ms: "Cari dan layari lebih 9,000 resipi Gousto. Dapatkan bahan penuh dan arahan memasak langkah demi langkah melalui API rasmi."
+description_vi: "Tìm kiếm và duyệt hơn 9.000 công thức Gousto. Nhận nguyên liệu đầy đủ và hướng dẫn nấu từng bước qua API chính thức."
 homepage: https://github.com/dhruvkelawala/gousto-agent-skill
 metadata: {"openclaw":{"emoji":"🍳","requires":{"bins":["curl","jq"]}}}
 ---

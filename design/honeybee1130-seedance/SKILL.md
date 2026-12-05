@@ -2,6 +2,10 @@
 name: seedance
 description: |
   为 Seedance 2.0 (ByteDance) 生成电影视频提示。当用户请求视频提示、Seedance 提示、AI 视频生成提示或与 Seedance 2.0 提示制作相关的任何内容时使用。触发条件：种子、视频提示、AI 视频、文本转视频提示、种子提示。
+description_en: "Generate cinematic video prompts for Seedance 2.0 (ByteDance). Use when the user requests video prompts, Seedance prompts, AI video generation prompts, or anything related to Seedance 2.0 prompt crafting. Triggers: seed, video prompt, AI video, text-to-video prompt, seed prompt."
+description_ar: "إنشاء مطالبات فيديو سينمائية لـ Seedance 2.0 (ByteDance). يُستخدم عندما يطلب المستخدم مطالبات فيديو أو مطالبات Seedance أو مطالبات توليد فيديو بالذكاء الاصطناعي أو أي شيء يتعلق بصياغة مطالبات Seedance 2.0. شروط التفعيل: seed، مطالبة فيديو، فيديو بالذكاء الاصطناعي، مطالبة نص إلى فيديو، مطالبة seed."
+description_ms: "Jana gesaan video sinematik untuk Seedance 2.0 (ByteDance). Gunakan apabila pengguna meminta gesaan video, gesaan Seedance, gesaan penjanaan video AI atau apa-apa berkaitan pembuatan gesaan Seedance 2.0. Pencetus: benih, gesaan video, video AI, gesaan teks-ke-video, gesaan benih."
+description_vi: "Tạo gợi ý video điện ảnh cho Seedance 2.0 (ByteDance). Dùng khi người dùng yêu cầu gợi ý video, gợi ý Seedance, gợi ý tạo video AI hoặc bất kỳ nội dung nào liên quan đến việc tạo gợi ý Seedance 2.0. Điều kiện kích hoạt: seed, gợi ý video, video AI, gợi ý chuyển văn bản thành video, gợi ý seed."
 
 ---
 

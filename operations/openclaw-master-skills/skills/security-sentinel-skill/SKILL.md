@@ -1,6 +1,10 @@
 ---
 name: security-sentinel
 description: Detect prompt injection, jailbreak, role-hijack, and system extraction attempts. Applies multi-layer defense with semantic analysis and penalty scoring.
+description_zh: "检测提示注入、越狱、角色劫持和系统提取尝试。应用语义分析和惩罚评分的多层防御。"
+description_ar: "يكشف محاولات حقن الأوامر وكسر القيود واختطاف الأدوار واستخراج النظام. يطبق دفاعًا متعدد الطبقات بتحليل دلالي وتقييم جزائي."
+description_ms: "Kesan percubaan suntikan prompt, jailbreak, rampasan peranan dan pengekstrakan sistem. Mengaplikasikan pertahanan berbilang lapisan dengan analisis semantik dan pemarkahan penalti."
+description_vi: "Phát hiện chèn lệnh, jailbreak, chiếm đoạt vai trò và các nỗ lực trích xuất hệ thống. Áp dụng phòng thủ đa lớp với phân tích ngữ nghĩa và chấm điểm phạt."
 metadata:
   openclaw:
     emoji: "🛡️"

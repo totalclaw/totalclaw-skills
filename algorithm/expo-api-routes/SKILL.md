@@ -1,6 +1,10 @@
 ---
 name: expo-api-routes
 description: 使用 EAS Hosting 在 Expo Router 中创建 API 路由的指南
+description_en: "Guide to creating API route in Expo Router using EAS Hosting"
+description_ar: "دليل لإنشاء مسار API في Expo Router باستخدام استضافة EAS"
+description_ms: "Panduan untuk mencipta laluan API dalam Expo Router menggunakan EAS Hosting"
+description_vi: "Hướng dẫn tạo tuyến API trong Expo Router bằng EAS Hosting"
 version: 1.0.0
 license: MIT
 ---

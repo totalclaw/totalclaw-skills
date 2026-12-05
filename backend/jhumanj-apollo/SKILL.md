@@ -1,6 +1,10 @@
 ---
 name: apollo
 description: 与 Apollo.io REST API 交互（人员/组织充实、搜索、列表）。
+description_en: "Interact with Apollo.io REST API (people/organization enrichment, search, lists)."
+description_ar: "تفاعل مع Apollo.io REST API (إثراء الأشخاص/المؤسسة، والبحث، والقوائم)."
+description_ms: "Berinteraksi dengan REST API Apollo.io (pengayaan orang/organisasi, carian, senarai)."
+description_vi: "Tương tác với Apollo.io REST API (làm giàu người/tổ chức, tìm kiếm, danh sách)."
 metadata: {"clawdbot":{"emoji":"🛰️","os":["darwin","linux"]}}
 ---
 

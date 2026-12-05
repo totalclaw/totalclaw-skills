@@ -1,6 +1,10 @@
 ---
 name: vanar-neutron-memory
 description: 通过语义搜索保存和调用代理记忆。每个会话中持续存在的上下文。
+description_en: "Save and call agents Memory via semantic search. A context that persists in each Session."
+description_ar: "حفظ واستدعاء ذاكرة الوكلاء عبر البحث الدلالي. سياق يستمر في كل جلسة."
+description_ms: "Simpan dan panggil Memori ejen melalui carian semantik. Konteks berterusan merentas setiap Sesi."
+description_vi: "Lưu và gọi lại Bộ nhớ của tác nhân thông qua tìm kiếm ngữ nghĩa. Ngữ cảnh tồn tại liên tục trong mỗi Phiên."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🧠", "requires": {"env": ["API_KEY"]}, "primaryEnv": "API_KEY"}}
 ---

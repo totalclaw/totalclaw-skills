@@ -1,6 +1,10 @@
 ---
 name: detox-counter
 description: 通过可定制的计数器、症状记录和进度里程碑来跟踪任何排毒情况
+description_en: "Track any detox with customizable counters, symptom logging, and progress milestones"
+description_ar: "تتبع أي عملية التخلص من السموم باستخدام عدادات قابلة للتخصيص، وتسجيل الأعراض، ومعالم التقدم"
+description_ms: "Jejaki sebarang detoks melalui pembilang tersuai, log simptom dan pencapaian kemajuan"
+description_vi: "Theo dõi bất kỳ quá trình cai nghiện nào bằng bộ đếm tùy chỉnh, nhật ký triệu chứng và các mốc tiến độ"
 author: clawd-team
 version: 1.0.0
 triggers:

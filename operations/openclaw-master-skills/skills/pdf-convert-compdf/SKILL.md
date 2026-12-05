@@ -2,6 +2,10 @@
 name: pdf-convert-compdf
 version: 1.0.2
 description: PDF conversion toolkit featuring AI layout analysis and OCR. Converts PDFs to Word, Markdown, JSON, PPT, CSV, HTML, and XML for seamless LLM data processing.
+description_zh: "PDF 转换工具包，具备 AI 版面分析和 OCR 功能。可将 PDF 转换为 Word、Markdown、JSON、PPT、CSV、HTML 和 XML，以便无缝进行 LLM 数据处理。"
+description_ar: "مجموعة أدوات تحويل PDF تتميز بتحليل التخطيط بالذكاء الاصطناعي وOCR. تحوّل ملفات PDF إلى Word وMarkdown وJSON وPPT وCSV وHTML وXML لمعالجة بيانات LLM بسلاسة."
+description_ms: "Kit alat penukaran PDF dengan analisis susun atur AI dan OCR. Menukar PDF kepada Word, Markdown, JSON, PPT, CSV, HTML dan XML untuk pemprosesan data LLM yang lancar."
+description_vi: "Bộ công cụ chuyển đổi PDF với phân tích bố cục bằng AI và OCR. Chuyển PDF sang Word, Markdown, JSON, PPT, CSV, HTML và XML để xử lý dữ liệu liền mạch cho LLM."
 homepage: https://www.compdf.com
 metadata:
   clawdbot:

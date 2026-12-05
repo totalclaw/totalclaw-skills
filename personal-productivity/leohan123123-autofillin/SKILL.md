@@ -1,6 +1,10 @@
 ---
 name: autofillin
 description: 通过 Playwright 浏览器自动化实现自动化网络表单填写和文件上传技能。处理登录持久性、表单检测、文件上传，并在提交前等待手动确认。
+description_en: "Automate web form filling and file uploading with a Playwright browser automation skill. Handles login persistence, form detection, file uploads, and waits for manual confirmation before submission."
+description_ar: "مهارة لأتمتة تعبئة نماذج الويب وتحميل الملفات عبر أتمتة متصفح Playwright. يتعامل مع استمرارية تسجيل الدخول واكتشاف النموذج وتحميل الملفات وانتظار التأكيد اليدوي قبل الإرسال."
+description_ms: "Kemahiran automasi pengisian borang web dan muat naik fail melalui automasi pelayar Playwright. Kendalikan kegigihan log masuk, pengesanan borang, muat naik fail dan tunggu pengesahan manual sebelum menghantar."
+description_vi: "Kỹ năng tự động điền biểu mẫu web và tải tệp lên qua tự động hóa trình duyệt Playwright. Xử lý duy trì đăng nhập, phát hiện biểu mẫu, tải tệp lên và chờ xác nhận thủ công trước khi gửi."
 version: 1.2.0
 trigger: autofillin
 author: leohan123123

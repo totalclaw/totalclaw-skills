@@ -1,6 +1,10 @@
 ---
 name: kvcore-mcp-cli
 description: 当用户需要通过 MCP/CLI（联系人、标签、注释、呼叫、电子邮件、文本、活动）进行 KVcore CRM 操作（包括原始端点访问和可选的 Twilio 呼叫回退）时，请使用此技能。
+description_en: "Use this Skill when users need KVcore CRM operations (including raw endpoint access and optional Twilio call fallback) via MCP/CLI (contact, label, note, call, email, text, activity)."
+description_ar: "استخدم مهارة عندما يحتاج المستخدمون إلى عمليات KVcore CRM (بما في ذلك الوصول إلى نقطة النهاية الأولية والاحتياطي الاختياري لمكالمة Twilio) عبر MCP/CLI (جهة الاتصال، والتسمية، والملاحظة، والاتصال، والبريد الإلكتروني، والنص، والنشاط)."
+description_ms: "Apabila pengguna perlu melakukan operasi KVcore CRM melalui MCP/CLI (kenalan, tag, nota, panggilan, e-mel, teks, aktiviti) termasuk akses titik akhir mentah dan panggilan balik Twilio pilihan, gunakan Kemahiran ini."
+description_vi: "Khi người dùng cần thực hiện thao tác KVcore CRM qua MCP/CLI (liên hệ, thẻ, ghi chú, cuộc gọi, email, tin nhắn, hoạt động), bao gồm truy cập endpoint gốc và tùy chọn dự phòng cuộc gọi Twilio, hãy dùng Kỹ năng này."
 
 ---
 

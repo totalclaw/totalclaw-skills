@@ -2,6 +2,10 @@
 name: elite-longterm-memory
 version: 1.2.3
 description: 适用于 Cursor、Claude、ChatGPT 和 Copilot 的终极 AI 代理记忆系统。 WAL协议+矢量搜索+git-notes+云备份。永远不会再失去上下文。 Vibe 编码准备就绪。
+description_en: "The ultimate AI agent Memory system for Cursor, Claude, ChatGPT and Copilot. WAL protocol + vector search + git-notes + cloud backup. Never lose context again. Vibe encoding is ready."
+description_ar: "نظام الذاكرة المطلق لوكلاء الذكاء الاصطناعي لـ Cursor وClaude وChatGPT وCopilot. بروتوكول WAL + بحث المتجهات + git-notes + النسخ الاحتياطي السحابي. لا تفقد السياق مرة أخرى. جاهز لبرمجة Vibe."
+description_ms: "Sistem Memori ejen AI muktamad untuk Cursor, Claude, ChatGPT dan Copilot. Protokol WAL + carian vektor + git-notes + sandaran awan. Tidak akan kehilangan konteks lagi. Sedia untuk pengekodan Vibe."
+description_vi: "Hệ thống Bộ nhớ tác nhân AI tối thượng cho Cursor, Claude, ChatGPT và Copilot. Giao thức WAL + tìm kiếm vector + git-notes + sao lưu đám mây. Không bao giờ mất ngữ cảnh nữa. Sẵn sàng cho Vibe coding."
 author: NextFrontierBuilds
 keywords: [memory, ai-agent, ai-coding, long-term-memory, vector-search, lancedb, git-notes, wal, persistent-context, claude, claude-code, gpt, chatgpt, cursor, copilot, github-copilot, openclaw, moltbot, vibe-coding, agentic, ai-tools, developer-tools, devtools, typescript, llm, automation]
 metadata:

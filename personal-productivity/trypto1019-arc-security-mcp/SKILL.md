@@ -2,6 +2,10 @@
 name: arc-security-mcp
 version: 0.2.1
 description: 人工智能优先的安全智能与法学硕士支持的意图分析。来自 361 多项技能审核、25 种模式规则、22 种攻击类别的 743 多项结果。
+description_en: "AI-first security intelligence with LLM-powered intent analysis. 743+ results from 361+ Skill audits, 25 pattern rules, 22 attack categories."
+description_ar: "الذكاء الأمني الأول القائم على الذكاء الاصطناعي مع تحليل النوايا المدعوم من LLM. أكثر من 743 نتيجة من أكثر من 361 عملية تدقيق مهارة، و25 قاعدة نمطية، و22 فئة هجوم."
+description_ms: "Kecerdasan keselamatan berasaskan AI dengan analisis niat yang disokong LLM. Lebih 743 hasil daripada lebih 361 semakan Kemahiran, 25 peraturan corak, 22 kategori serangan."
+description_vi: "Trí tuệ an ninh ưu tiên AI và phân tích ý định hỗ trợ LLM. Hơn 743 kết quả từ hơn 361 lần đánh giá Kỹ năng, 25 quy tắc mẫu, 22 loại tấn công."
 author: ArcSelf
 tags: [security, audit, mcp, safety, threat-intelligence, intent-analysis]
 ---

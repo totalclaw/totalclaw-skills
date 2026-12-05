@@ -1,6 +1,10 @@
 ---
 name: metrics-dashboard
 description: 跟踪并可视化代理的运营指标。记录 API 调用、任务完成情况、正常运行时间、错误和自定义计数器。生成基于文本的仪表板并导出数据以进行分析。
+description_en: "Track and visualize agency operational metrics. Logs API calls, task completion, uptime, errors, and custom counters. Generate text-based dashboards and export data for analysis."
+description_ar: "تتبع وتصور المقاييس التشغيلية للوكالة. يسجل مكالمات API وإكمال المهام ووقت التشغيل والأخطاء والعدادات المخصصة. قم بإنشاء لوحات معلومات مستندة إلى النص وتصدير البيانات للتحليل."
+description_ms: "Jejak dan visualkan metrik operasi ejen. Rekod panggilan API, penyiapan tugasan, masa operasi, ralat dan pembilang tersuai. Jana papan pemuka berasaskan teks dan eksport data untuk analisis."
+description_vi: "Theo dõi và trực quan hóa chỉ số vận hành của tác nhân. Ghi lệnh gọi API, tình trạng hoàn thành tác vụ, thời gian hoạt động, lỗi và bộ đếm tùy chỉnh. Tạo bảng điều khiển dạng văn bản và xuất dữ liệu để phân tích."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "📊", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

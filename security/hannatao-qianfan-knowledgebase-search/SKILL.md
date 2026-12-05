@@ -1,6 +1,10 @@
 ---
 name: qianfan-knowledgebase-search
 description: 从千帆知识库中搜索知识。当您需要从百度千帆平台上的用户私有知识库中检索信息时，可以使用此功能。
+description_en: "Search knowledge from Qianfan Knowledge Base. You can use this feature when you need to retrieve information from the user's private knowledge base on the Baidu Qianfan platform."
+description_ar: "ابحث عن المعرفة من قاعدة معارف Qianfan. يمكنك استخدام هذه الميزة عندما تحتاج إلى استرداد المعلومات من قاعدة المعرفة الخاصة للمستخدم على منصة Baidu Qianfan."
+description_ms: "Cari pengetahuan daripada pangkalan pengetahuan Qianfan. Gunakan ciri ini apabila anda perlu mendapatkan semula maklumat daripada pangkalan pengetahuan peribadi pengguna di platform Baidu Qianfan."
+description_vi: "Tìm kiếm kiến thức trong kho tri thức Qianfan. Dùng tính năng này khi bạn cần truy xuất thông tin từ kho tri thức riêng tư của người dùng trên nền tảng Baidu Qianfan."
 metadata: { "openclaw": { "emoji": "📚",  "requires": { "bins": ["python3"], "env":["BAIDU_API_KEY", "QIANFAN_KNOWLEDGEBASE_IDS"]},"primaryEnv":"BAIDU_API_KEY" } }
 ---
 

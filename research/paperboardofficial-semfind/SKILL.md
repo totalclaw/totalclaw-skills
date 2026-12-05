@@ -2,6 +2,14 @@
 name: semfind
 description: |
   使用嵌入对本地文本文件进行语义搜索。当 grep/ripgrep 由于确切的措辞未知而无法找到相关结果时，或者根据含义而不是模式进行搜索时使用 - 例如，当实际文本显示“容器构建失败”时，在日志中搜索“部署问题”。使用“pip install semfind”安装。非常适合按含义搜索内存文件、项目文档、日志和注释。
+description_en: >-
+  Semantic search over local text files using embeddings. Use when grep/ripgrep fails to find relevant results because the exact wording is unknown, or when searching by meaning rather than pattern — for example, searching logs for "deployment issue" when the actual text says "container build failed". Install with "pip install semfind". Ideal for searching memory files, project docs, logs, and notes by meaning.
+description_ar: >-
+  ابحث دلاليًا في ملفات النصوص المحلية باستخدام التضمينات. استخدمه عندما يفشل grep/ripgrep في العثور على نتائج ذات صلة لأن الصياغة الدقيقة غير معروفة، أو عند البحث بالمعنى بدلًا من النمط — مثلًا، البحث عن "مشكلة النشر" في السجلات عندما يقول النص الفعلي "فشل بناء الحاوية". ثبّته باستخدام "pip install semfind". مثالي للبحث بالمعنى في ملفات الذاكرة ووثائق المشروع والسجلات والملاحظات.
+description_ms: >-
+  Carian semantik fail teks tempatan menggunakan pembenaman. Digunakan apabila grep/ripgrep gagal menemui hasil yang berkaitan kerana frasa tepat tidak diketahui, atau apabila mencari berdasarkan makna dan bukan corak - contohnya, mencari "masalah penggunaan" dalam log apabila teks sebenar menunjukkan "pembinaan kontena gagal". Pasang dengan "pip install semfind". Sangat sesuai untuk mencari fail memori, dokumentasi projek, log dan nota mengikut makna.
+description_vi: >-
+  Tìm kiếm ngữ nghĩa các tệp văn bản cục bộ bằng embedding. Dùng khi grep/ripgrep không tìm thấy kết quả liên quan do không biết cách diễn đạt chính xác, hoặc khi tìm kiếm theo ý nghĩa thay vì mẫu - ví dụ: tìm "sự cố triển khai" trong nhật ký khi văn bản thực tế ghi "xây dựng container thất bại". Cài đặt bằng "pip install semfind". Rất phù hợp để tìm kiếm theo ý nghĩa trong tệp bộ nhớ, tài liệu dự án, nhật ký và ghi chú.
 
 ---
 

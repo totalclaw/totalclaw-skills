@@ -1,6 +1,10 @@
 ---
 name: finance
 description: 通过缓存+提供商回退跟踪股票、ETF、指数、加密货币（如果可用）和外汇对。
+description_en: "Track stocks, ETFs, indices, cryptocurrencies (when available) and FX pairs with cache + provider fallback."
+description_ar: "تتبع الأسهم وصناديق الاستثمار المتداولة والمؤشرات والعملات المشفرة (عند توفرها) وأزواج العملات الأجنبية باستخدام ذاكرة التخزين المؤقت + مزود الخدمة الاحتياطي."
+description_ms: "Jejak saham, ETF, indeks, mata wang kripto (jika tersedia) dan pasangan forex melalui cache + sandaran penyedia."
+description_vi: "Theo dõi cổ phiếu, ETF, chỉ số, tiền mã hóa (nếu có) và cặp ngoại hối thông qua bộ nhớ đệm + dự phòng nhà cung cấp."
 metadata: {"clawdbot":{"config":{"requiredEnv":["TWELVEDATA_API_KEY","ALPHAVANTAGE_API_KEY"],"stateDirs":[".cache/finance"],"example":"# Optional (only if you add a paid provider later)\n# export TWELVEDATA_API_KEY=\"...\"\n# export ALPHAVANTAGE_API_KEY=\"...\"\n"}}}
 ---
 

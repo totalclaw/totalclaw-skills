@@ -8,6 +8,14 @@ description: |
   “检查我的模型使用情况”、“代理审核”、“成本优化”、（2）用户想知道哪些
   cron 作业是昂贵还是便宜，(3) 用户想要模型任务匹配建议，
   (4) 用户想要对其代理设置进行 ROI 分析，(5) 用户说“我在哪里浪费了代币”。
+description_en: >-
+  Audit your AI agent setup's performance, cost, and ROI. Scan OpenClaw configs, cron jobs, session history, and model usage to find waste and suggest optimizations. Works with any model provider (Anthropic, OpenAI, Google, xAI, etc.). Use when: (1) the user says "audit my agent", "optimize my costs", "am I overspending on AI", "check my model usage", "agent audit", "cost optimization", (2) the user wants to know which cron jobs are expensive or cheap, (3) the user wants model-task matching suggestions, (4) the user wants an ROI analysis of their agent setup, (5) the user says "where am I wasting tokens".
+description_ar: >-
+  مراجعة أداء إعداد وكيل الذكاء الاصطناعي الخاص بك وتكلفته وعائد استثماره. افحص إعدادات OpenClaw، ومهام cron، وسجل الجلسات، واستخدام النماذج لاكتشاف الهدر واقتراح التحسينات. يعمل مع أي مزود نموذج (Anthropic، OpenAI، Google، xAI، إلخ). استخدمها في الحالات التالية: (1) يقول المستخدم "راجع وكيلي"، "حسّن تكلفتي"، "هل أنفق أكثر من اللازم على الذكاء الاصطناعي"، "افحص استخدام النماذج لدي"، "مراجعة الوكيل"، "تحسين التكلفة"، (2) يريد المستخدم معرفة مهام cron المكلفة أو الرخيصة، (3) يريد المستخدم اقتراحات لمطابقة المهام بالنماذج، (4) يريد المستخدم تحليل عائد الاستثمار لإعداد وكيله، (5) يقول المستخدم "أين أهدرت الرموز".
+description_ms: >-
+  Semak prestasi, kos dan ROI Tetapan ejen AI anda. Imbas konfigurasi OpenClaw, kerja cron, sejarah Sesi dan penggunaan model untuk menemui pembaziran dan cadangkan pengoptimuman. Berfungsi dengan mana-mana penyedia model (Anthropic, OpenAI, Google, xAI, dll.). Gunakan apabila: (1) pengguna berkata "semak ejen saya", "optimumkan kos saya", "adakah saya berbelanja berlebihan pada AI", "periksa penggunaan model saya", "semakan ejen", "pengoptimuman kos", (2) pengguna ingin tahu kerja cron mana yang mahal atau murah, (3) pengguna mahukan cadangan padanan tugas model, (4) pengguna mahukan analisis ROI untuk Tetapan ejen mereka, (5) pengguna berkata "di mana saya membazirkan token".
+description_vi: >-
+  Đánh giá hiệu suất, chi phí và ROI của Cài đặt tác nhân AI của bạn. Quét cấu hình OpenClaw, tác vụ cron, lịch sử Phiên và mức sử dụng mô hình để phát hiện lãng phí và đề xuất tối ưu hóa. Hoạt động với mọi nhà cung cấp mô hình (Anthropic, OpenAI, Google, xAI, v.v.). Dùng khi: (1) người dùng nói "đánh giá tác nhân của tôi", "tối ưu chi phí của tôi", "tôi có chi quá nhiều cho AI không", "kiểm tra mức sử dụng mô hình của tôi", "đánh giá tác nhân", "tối ưu chi phí", (2) người dùng muốn biết tác vụ cron nào đắt hay rẻ, (3) người dùng muốn gợi ý ghép mô hình với tác vụ, (4) người dùng muốn phân tích ROI cho Cài đặt tác nhân của mình, (5) người dùng nói "tôi lãng phí token ở đâu".
 
 ---
 

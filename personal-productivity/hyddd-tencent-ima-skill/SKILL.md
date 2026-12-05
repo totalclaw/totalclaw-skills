@@ -1,6 +1,10 @@
 ---
 name: ima-agent-skill
 description: 控制 IMA (ima.copilot) 桌面应用程序进行 AI 搜索和私人知识检索。
+description_en: "Control the IMA (ima.copilot) desktop application for AI search and private knowledge retrieval."
+description_ar: "التحكم في تطبيق سطح المكتب IMA (ima.copilot) للبحث بالذكاء الاصطناعي واسترجاع المعرفة الخاصة."
+description_ms: "Kawal aplikasi desktop IMA (ima.copilot) untuk carian AI dan capaian pengetahuan peribadi."
+description_vi: "Điều khiển ứng dụng máy tính IMA (ima.copilot) để tìm kiếm AI và truy xuất kiến thức riêng tư."
 
 ---
 

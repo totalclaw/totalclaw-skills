@@ -1,6 +1,10 @@
 ---
 name: fathom
 description: 连接到 Fathom AI 以获取通话录音、文字记录和摘要。当用户询问他们的会议、通话历史记录或想要搜索过去的对话时使用。
+description_en: "Connect to Fathom AI for call recordings, transcripts, and summaries. Used when users are asking about their meetings, call history or want to search past Chat."
+description_ar: "اتصل بـ Fathom AI لتسجيلات المكالمات والنصوص والملخصات. يُستخدم عندما يسأل المستخدمون عن اجتماعاتهم أو سجل المكالمات أو يريدون البحث فيما بعد المحادثة."
+description_ms: "Sambung ke Fathom AI untuk mendapatkan rakaman panggilan, transkrip dan ringkasan. Gunakan apabila pengguna bertanya tentang mesyuarat mereka, sejarah panggilan atau ingin mencari Sembang lepas."
+description_vi: "Kết nối tới Fathom AI để lấy bản ghi âm cuộc gọi, bản ghi văn bản và tóm tắt. Dùng khi người dùng hỏi về cuộc họp, lịch sử cuộc gọi hoặc muốn tìm kiếm Trò chuyện trước đây."
 read_when:
   - User asks about their Fathom calls or meetings
   - User wants to search call transcripts

@@ -1,6 +1,10 @@
 ---
 name: falcon
 description: 通过 TwexAPI 搜索、阅读 Twitter/X 并与之交互
+description_en: "Search, read and interact with Twitter/X via TwexAPI"
+description_ar: "ابحث واقرأ وتفاعل مع Twitter/X عبر TwexAPI"
+description_ms: "Cari, baca dan berinteraksi dengan Twitter/X melalui TwexAPI"
+description_vi: "Tìm kiếm, đọc và tương tác với Twitter/X qua TwexAPI"
 user-invocable: true
 command-dispatch: tool
 command-tool: Bash

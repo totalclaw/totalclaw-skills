@@ -1,6 +1,10 @@
 ---
 name: datafast-analytics
 description: 通过 DataFast API 查询 DataFast 网站分析和访客数据，以获取指标、时间序列、实时统计数据、故障、访客详细信息和目标/付款管理。
+description_en: "Query DataFast website analytics and visitor data via DataFast API for metrics, time series, real-time statistics, failures, visitor details, and goal/payment management."
+description_ar: "استعلم عن تحليلات موقع الويب DataFast وبيانات الزائر عبر DataFast API للحصول على المقاييس والسلاسل الزمنية والإحصائيات في الوقت الفعلي والإخفاقات وتفاصيل الزائر وإدارة الهدف/الدفع."
+description_ms: "Kuiri analitik laman web dan data pelawat DataFast melalui DataFast API untuk mendapatkan metrik, siri masa, statistik masa nyata, kegagalan, butiran pelawat dan pengurusan sasaran/pembayaran."
+description_vi: "Truy vấn phân tích trang web và dữ liệu khách truy cập DataFast qua DataFast API để lấy số liệu, chuỗi thời gian, thống kê thời gian thực, sự cố, chi tiết khách truy cập và quản lý mục tiêu/thanh toán."
 metadata: {"openclaw":{"homepage":"https://datafa.st"}}
 ---
 

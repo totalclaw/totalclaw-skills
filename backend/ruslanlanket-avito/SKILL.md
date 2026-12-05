@@ -1,6 +1,10 @@
 ---
 name: avito
 description: 通过 API 管理 Avito.ru 帐户、项目和信使。用于列出项目、检查余额、阅读聊天记录以及获取帐户信息。
+description_en: "Manage Avito.ru accounts, projects and messengers via API. Use to list items, check balances, read chats, and get account information."
+description_ar: "إدارة حسابات Avito.ru والمشاريع والمراسلين عبر API. يُستخدم لسرد العناصر والتحقق من الأرصدة وقراءة الدردشات والحصول على معلومات الحساب."
+description_ms: "Urus akaun, projek dan pemesej Avito.ru melalui API. Gunakan untuk menyenaraikan projek, menyemak baki, membaca sejarah sembang dan mendapatkan maklumat akaun."
+description_vi: "Quản lý tài khoản, dự án và tin nhắn Avito.ru qua API. Dùng để liệt kê dự án, kiểm tra số dư, đọc lịch sử trò chuyện và lấy thông tin tài khoản."
 
 ---
 

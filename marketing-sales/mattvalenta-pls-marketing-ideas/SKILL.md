@@ -1,6 +1,13 @@
 ---
 name: marketing-ideas
 description: 制定超越“购买我的产品”的营销活动概念、病毒式营销策略和营销策略。在以下情况下使用：(1) 规划活动，(2) 创建内容挂钩，(3) 集思广益促销活动，(4) 开发品牌信息。
+description_en: "Develop campaign concepts, viral strategies, and marketing strategies that go beyond “buy my product.” Use when: (1) planning a campaign, (2) creating content hooks, (3) brainstorming promotions, (4) developing brand messaging."
+description_ar: >-
+  قم بتطوير مفاهيم الحملة، واستراتيجيات الانتشار السريع، واستراتيجيات التسويق التي تتجاوز مجرد "شراء منتجي". يُستخدم عندما: (1) التخطيط لحملة، (2) إنشاء روابط للمحتوى، (3) العروض الترويجية للعصف الذهني، (4) تطوير رسائل العلامة التجارية.
+description_ms: >-
+  Rangka konsep kempen pemasaran yang melangkaui "beli produk saya", strategi pemasaran virus dan strategi pemasaran. Gunakan apabila: (1) merancang kempen, (2) mencipta cangkuk kandungan, (3) menjana idea promosi, (4) membangunkan mesej jenama.
+description_vi: >-
+  Xây dựng ý tưởng chiến dịch marketing vượt xa "mua sản phẩm của tôi", chiến lược marketing lan truyền và chiến lược marketing. Sử dụng khi: (1) lập kế hoạch chiến dịch, (2) tạo điểm móc nội dung, (3) động não hoạt động khuyến mãi, (4) phát triển thông điệp thương hiệu.
 
 ---
 

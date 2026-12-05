@@ -1,6 +1,10 @@
 ---
 name: lastfm
 description: 访问 Last.fm 收听历史记录、音乐统计数据和发现。查询最近的曲目、顶级艺术家/专辑/曲目、喜爱的曲目、类似的艺术家和全球排行榜。
+description_en: "Visit Last.fm for listening history, music statistics and discoveries. Check recent tracks, top artists/albums/tracks, favorite tracks, similar artists and global charts."
+description_ar: "قم بزيارة Last.fm للاطلاع على سجل الاستماع وإحصائيات الموسيقى واكتشافاتها. تحقق من المقطوعات الحديثة وأفضل الفنانين/الألبومات/المسارات والمسارات المفضلة والفنانين المماثلين والمخططات العالمية."
+description_ms: "Akses sejarah pendengaran Last.fm, statistik muzik dan penemuan. Query trek terkini, artis/album/trek teratas, trek kegemaran, artis serupa dan carta global."
+description_vi: "Truy cập lịch sử nghe, thống kê âm nhạc và khám phá trên Last.fm. Truy vấn các bản nhạc gần đây, nghệ sĩ/album/bản nhạc hàng đầu, bản nhạc yêu thích, nghệ sĩ tương tự và bảng xếp hạng toàn cầu."
 
 ---
 

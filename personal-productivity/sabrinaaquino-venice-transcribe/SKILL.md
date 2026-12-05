@@ -1,6 +1,10 @@
 ---
 name: venice-transcribe
 description: 使用 Venice AI 基于 Whisper 的语音识别将音频转录为文本。支持 WAV、MP3、FLAC、M4A、AAC 格式，带有可选时间戳。
+description_en: "Transcribe audio to text using Venice AI's Whisper-based speech recognition. Supports WAV, MP3, FLAC, M4A, AAC formats with optional timestamps."
+description_ar: "قم بنسخ الصوت إلى نص باستخدام تقنية التعرف على الكلام المستندة إلى Whisper في Venice AI. يدعم تنسيقات WAV وMP3 وFLAC وM4A وAAC مع طوابع زمنية اختيارية."
+description_ms: "Gunakan pengecaman pertuturan berasaskan Whisper Venice AI untuk mentranskripsi audio ke teks. Menyokong format WAV, MP3, FLAC, M4A, AAC dengan cap masa pilihan."
+description_vi: "Sử dụng nhận dạng giọng nói dựa trên Whisper của Venice AI để chuyển âm thanh thành văn bản. Hỗ trợ định dạng WAV, MP3, FLAC, M4A, AAC, có dấu thời gian tùy chọn."
 homepage: https://venice.ai
 metadata:
   {

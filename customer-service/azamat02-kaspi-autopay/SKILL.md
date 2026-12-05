@@ -2,6 +2,10 @@
 name: kaspi-autopay
 description: |
   哈萨克斯坦市场的 Telegram 机器人自动支付集成（Kaspi Pay）。在 Telegram 机器人中自动执行付款验证、收据检查和产品交付。在为哈萨克斯坦企业、信息产品或电子商务构建支付机器人时使用 - 特别是使用 Kaspi QR/转账。
+description_en: "Telegram bot automated payment integration for the Kazakhstan market (Kaspi Pay). Automates payment verification, receipt checks, and product delivery within Telegram bots. Use when building payment bots for Kazakhstan businesses, info products, or e-commerce — especially with Kaspi QR/transfers."
+description_ar: "تكامل الدفع التلقائي لروبوت Telegram في السوق الكازاخستاني (Kaspi Pay). أتمتة التحقق من الدفع وفحص الإيصالات وتسليم المنتج في روبوت Telegram. استخدمه عند بناء روبوتات دفع للشركات الكازاخستانية أو المنتجات الرقمية أو التجارة الإلكترونية — خاصة باستخدام Kaspi QR/التحويل."
+description_ms: "Integrasi pembayaran automatik robot Telegram (Kaspi Pay) untuk pasaran Kazakhstan. Laksanakan pengesahan pembayaran, semakan resit dan penghantaran produk secara automatik dalam robot Telegram. Gunakan semasa membina robot pembayaran untuk perniagaan, produk maklumat atau e-dagang Kazakhstan - terutamanya dengan Kaspi QR/pemindahan."
+description_vi: "Tích hợp thanh toán tự động của robot Telegram cho thị trường Kazakhstan (Kaspi Pay). Tự động thực hiện xác minh thanh toán, kiểm tra biên lai và giao sản phẩm trong robot Telegram. Dùng khi xây dựng robot thanh toán cho doanh nghiệp, sản phẩm thông tin hoặc thương mại điện tử tại Kazakhstan - đặc biệt là dùng Kaspi QR/chuyển khoản."
 
 ---
 

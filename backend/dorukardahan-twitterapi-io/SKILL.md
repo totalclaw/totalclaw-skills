@@ -1,6 +1,10 @@
 ---
 name: twitterapi-io
 description: 通过 TwitterAPI.io 与 Twitter/X 交互 — 搜索推文、获取用户信息、发布推文、点赞、转发、关注、发送私信等。覆盖所有 58 个端点 (V2)。当用户想要读取或写入 Twitter 数据时使用。
+description_en: "Interact with Twitter/X via TwitterAPI.io — search for tweets, get user information, post tweets, like, retweet, follow, send private messages, and more. Covers all 58 endpoints (V2). Used when the user wants to read or write Twitter data."
+description_ar: "تفاعل مع Twitter/X عبر TwitterAPI.io - ابحث عن التغريدات، واحصل على معلومات المستخدم، وانشر التغريدات، وقم بالإعجاب، وإعادة التغريد، والمتابعة، وإرسال رسائل خاصة، والمزيد. يغطي جميع نقاط النهاية الـ 58 (V2). يستخدم عندما يريد المستخدم قراءة أو كتابة بيانات تويتر."
+description_ms: "Berinteraksi dengan Twitter/X melalui TwitterAPI.io — cari tweet, dapatkan maklumat pengguna, siarkan tweet, suka, siar semula, ikut, hantar mesej terus dan lain-lain. Meliputi kesemua 58 titik akhir (V2). Gunakan apabila pengguna ingin membaca atau menulis data Twitter."
+description_vi: "Tương tác với Twitter/X qua TwitterAPI.io — tìm kiếm tweet, lấy thông tin người dùng, đăng tweet, thích, đăng lại, theo dõi, gửi tin nhắn trực tiếp, v.v. Bao gồm tất cả 58 điểm cuối (V2). Sử dụng khi người dùng muốn đọc hoặc ghi dữ liệu Twitter."
 metadata:
   version: 3.7.2
   updated: 2026-03-22

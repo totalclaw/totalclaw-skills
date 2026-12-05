@@ -1,6 +1,10 @@
 ---
 name: goldenseed
 description: 用于可重复测试和程序生成的确定性熵流。具有哈希验证的完美 50/50 统计分布。不加密安全 - 用于测试、世界生成以及可重复性比不可预测性更重要的场景。
+description_en: "Deterministic entropy flow for repeatable testing and program generation. Perfect 50/50 statistical distribution with hash validation. Unencrypted Security - Used for testing, world generation, and scenarios where repeatability is more important than unpredictability."
+description_ar: "تدفق الانتروبيا الحتمية للاختبار المتكرر وتوليد البرنامج. توزيع إحصائي مثالي بنسبة 50/50 مع التحقق من صحة التجزئة. الأمان غير المشفر - يُستخدم للاختبار والجيل العالمي والسيناريوهات التي تكون فيها التكرار أكثر أهمية من عدم القدرة على التنبؤ."
+description_ms: "Aliran entropi deterministik untuk ujian boleh ulang dan penjanaan prosedur. Taburan statistik 50/50 sempurna dengan pengesahan cincang. Tidak selamat dari segi kripto - untuk ujian, penjanaan dunia dan senario di mana kebolehulangan lebih penting daripada ketidakbolehramalan."
+description_vi: "Luồng entropy xác định có thể kiểm thử lặp lại và tạo bằng chương trình. Phân phối thống kê 50/50 hoàn hảo có xác minh hash. Không an toàn mật mã - dùng cho kiểm thử, tạo thế giới và các tình huống mà khả năng tái lập quan trọng hơn tính không thể đoán trước."
 tags: [testing, procedural-generation, deterministic, reproducibility, golden-ratio]
 version: 1.0.0
 author: beanapologist

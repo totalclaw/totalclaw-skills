@@ -1,6 +1,10 @@
 ---
 name: clawhub-ui-proof
 description: 当 ClawHub UI 更改需要视觉证明、前后比较、新功能屏幕截图、临时剧作家场景或 Crabbox 桌面录音时使用。
+description_en: "Use when ClawHub UI changes require visual proof, before-and-after comparisons, new feature screenshots, ad hoc playwright scenes, or Crabbox desktop recordings."
+description_ar: "يُستخدم عندما تتطلب تغييرات ClawHub UI إثباتًا مرئيًا، أو مقارنات قبل وبعد، أو لقطات شاشة جديدة للميزات، أو مشاهد كاتب مسرحي مخصصة، أو تسجيلات Crabbox لسطح المكتب."
+description_ms: "Gunakan apabila perubahan UI ClawHub memerlukan bukti visual, perbandingan sebelum-selepas, tangkapan skrin ciri baharu, senario playwright sementara atau rakaman desktop Crabbox."
+description_vi: "Dùng khi thay đổi ClawHub UI cần bằng chứng trực quan, so sánh trước sau, ảnh chụp màn hình tính năng mới, kịch bản playwright tạm thời hoặc ghi âm màn hình Crabbox."
 
 ---
 

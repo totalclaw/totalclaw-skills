@@ -1,6 +1,10 @@
 ---
 name: delegate_app_dev
 description: 每当用户要求构建功能、修复错误、创建屏幕或修改移动应用程序时触发。
+description_en: "Triggered whenever a user asks for a feature to be built, a bug to be fixed, a screen to be created, or a mobile app to be modified."
+description_ar: "يتم تشغيله عندما يطلب المستخدم إنشاء ميزة، أو إصلاح خطأ ما، أو إنشاء شاشة، أو تعديل تطبيق جوال."
+description_ms: "Dicetuskan setiap kali pengguna meminta untuk membina ciri, membetulkan pepijat, mencipta skrin atau mengubah suai aplikasi mudah alih."
+description_vi: "Kích hoạt mỗi khi người dùng yêu cầu xây dựng tính năng, sửa lỗi, tạo màn hình hoặc sửa đổi ứng dụng di động."
 requires:
   bins: [curl]
 ---

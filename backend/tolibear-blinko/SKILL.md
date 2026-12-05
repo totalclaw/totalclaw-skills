@@ -2,6 +2,10 @@
 name: blinko
 version: 1.1.0
 description: 在 Abstract 链上无头玩 Blinko（链上 Plinko）。当代理想要玩 Blinko 游戏、检查游戏统计数据、查看排行榜或跟踪蜂蜜奖励时使用。处理完整的提交-展示流程，包括 API 身份验证、链上游戏创建、模拟和结算。
+description_en: "Play Blinko headless on an Abstract chain (Plinko on chain). Used when an agent wants to play a Blinko game, check game statistics, view leaderboards, or track honey rewards. Handles the complete commit-presentation process, including API authentication, on-chain game creation, simulation, and settlement."
+description_ar: "العب بلينكو مقطوعة الرأس على سلسلة مجردة (بلينكو على السلسلة). يُستخدم عندما يريد الوكيل لعب لعبة Blinko، أو التحقق من إحصائيات اللعبة، أو عرض لوحات المتصدرين، أو تتبع مكافآت العسل. يتعامل مع عملية تقديم الالتزام الكاملة، بما في ذلك مصادقة API وإنشاء الألعاب على السلسلة والمحاكاة والتسوية."
+description_ms: "Main Blinko (Plinko on-chain) secara headless pada rantaian Abstract. Gunakan apabila ejen ingin bermain permainan Blinko, menyemak statistik permainan, melihat papan pendahulu atau menjejak ganjaran madu. Mengendalikan aliran penyerahan-pendedahan penuh termasuk pengesahan identiti API, penciptaan permainan on-chain, simulasi dan penyelesaian."
+description_vi: "Chơi Blinko (Plinko trên chuỗi) không giao diện trên chuỗi Abstract. Dùng khi tác nhân muốn chơi trò Blinko, kiểm tra thống kê trò chơi, xem bảng xếp hạng hoặc theo dõi phần thưởng mật ong. Xử lý toàn bộ quy trình commit-reveal, bao gồm xác thực API, tạo trò chơi trên chuỗi, mô phỏng và thanh toán."
 author: Bearish (@BearishAF)
 metadata: {"clawdbot":{"env":["WALLET_PRIVATE_KEY"]}}
 ---

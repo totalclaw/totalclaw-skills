@@ -1,6 +1,10 @@
 ---
 name: remember
 description: "Explicitly save important knowledge to auto-memory with timestamp and context. Use when a discovery is too important to rely on auto-capture."
+description_zh: "使用时间戳和上下文将重要知识显式保存到自动记忆。适用于发现过于重要、不能仅依赖自动捕获的情况。"
+description_ar: "احفظ المعرفة المهمة صراحةً في الذاكرة التلقائية مع الطابع الزمني والسياق. استخدمه عندما يكون اكتشاف ما أهم من الاعتماد على الالتقاط التلقائي."
+description_ms: "Simpan pengetahuan penting secara eksplisit ke auto-memory dengan cap masa dan konteks. Gunakan apabila penemuan terlalu penting untuk bergantung pada tangkapan automatik."
+description_vi: "Lưu rõ ràng kiến thức quan trọng vào auto-memory kèm dấu thời gian và ngữ cảnh. Dùng khi một phát hiện quá quan trọng để dựa vào tự động ghi lại."
 command: /si:remember
 ---
 

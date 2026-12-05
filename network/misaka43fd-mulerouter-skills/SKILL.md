@@ -2,6 +2,10 @@
 name: mulerouter
 description: |
   使用 MuleRouter 或 MuleRun 多模式 API 生成图像和视频。文本到图像、图像到图像、文本到视频、图像到视频、视频编辑（VACE、关键帧插值）。当用户想要使用 Wan2.6、Veo3、Nano Banana Pro、Sora2、Midjourney 等 AI 模型生成、编辑或转换图像和视频时使用。
+description_en: "Generate images and videos with MuleRouter or MuleRun multimodal API. Text-to-image, image-to-image, text-to-video, image-to-video, video editing (VACE, keyframe interpolation). Use when users want to generate, edit, or transform images and videos with AI models like Wan2.6, Veo3, Nano Banana Pro, Sora2, Midjourney."
+description_ar: "أنشئ صورًا وفيديوهات باستخدام API متعدد الأنماط MuleRouter أو MuleRun. نص إلى صورة وصورة إلى صورة ونص إلى فيديو وصورة إلى فيديو وتحرير الفيديو (VACE واستيفاء الإطارات المفتاحية). يُستخدم عندما يريد المستخدم إنشاء أو تحرير أو تحويل صور وفيديوهات باستخدام نماذج ذكاء اصطناعي مثل Wan2.6 وVeo3 وNano Banana Pro وSora2 وMidjourney."
+description_ms: "Jana imej dan video menggunakan MuleRouter atau MuleRun berbilang mod API. Teks ke imej, imej ke imej, teks ke video, imej ke video, penyuntingan video (VACE, interpolasi bingkai utama). Gunakan apabila pengguna ingin menjana, menyunting atau menukar imej dan video menggunakan model AI seperti Wan2.6, Veo3, Nano Banana Pro, Sora2, Midjourney dan lain-lain."
+description_vi: "Tạo hình ảnh và video bằng MuleRouter hoặc MuleRun đa chế độ API. Văn bản sang hình ảnh, hình ảnh sang hình ảnh, văn bản sang video, hình ảnh sang video, chỉnh sửa video (VACE, nội suy keyframe). Dùng khi người dùng muốn tạo, chỉnh sửa hoặc chuyển đổi hình ảnh và video bằng các mô hình AI như Wan2.6, Veo3, Nano Banana Pro, Sora2, Midjourney."
 compatibility: Requires Python 3.10+, uv (or pip), and network access to api.mulerouter.ai or api.mulerun.com
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: cabin
 description: 使用 USDC 付款搜索并预订真实航班。让您的 AI 代理能够查找 500 多家航空公司的航班，并在 Base 上完成以 USDC 支付的预订。没有信用卡，没有银行——加密原生旅游商务。
+description_en: "Search and book real flights with USDC payments. Empower your AI agent to find flights on 500+ airlines and complete bookings paid in USDC on Base. No credit cards, no banks – crypto-native travel commerce."
+description_ar: "ابحث عن رحلات حقيقية واحجزها باستخدام مدفوعات USDC. قم بتمكين وكيل الذكاء الاصطناعي الخاص بك من العثور على رحلات جوية على أكثر من 500 شركة طيران وإكمال الحجوزات المدفوعة بعملة USDC على Base. لا توجد بطاقات ائتمان ولا بنوك - تجارة السفر المشفرة الأصلية."
+description_ms: "Cari dan tempah penerbangan sebenar dengan pembayaran USDC. Benarkan ejen AI anda mencari penerbangan daripada lebih 500 syarikat penerbangan dan melengkapkan tempahan yang dibayar dalam USDC di Base. Tiada kad kredit, tiada bank — perdagangan pelancongan asli kripto."
+description_vi: "Tìm kiếm và đặt chuyến bay thực bằng thanh toán USDC. Cho phép tác nhân AI của bạn tìm chuyến bay của hơn 500 hãng hàng không và hoàn tất đặt chỗ thanh toán bằng USDC trên Base. Không thẻ tín dụng, không ngân hàng — thương mại du lịch thuần crypto."
 metadata: {"clawdbot":{"emoji":"✈️","homepage":"https://github.com/yolo-maxi/cabin","requires":{"bins":["node"]}}}
 ---
 

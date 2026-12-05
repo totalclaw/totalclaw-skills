@@ -2,6 +2,14 @@
 name: jobs-ive
 description: |
   结合史蒂夫·乔布斯和乔尼·艾维的产品理念来制定产品、设计、消息传递、命名、定价和战略决策。当用户想要简化文案、设计界面、命名产品、编写标语、做出战略性产品选择、取消功能、设计入门、制作演示或应用 Apple 级别的思维时使用。触发条件：“史蒂夫会做什么”、“简化这个”、“让它像苹果一样”、“乔布斯/艾维”、“太复杂”、“给这个产品命名”、“写一个口号”、“产品策略”或任何对彻底简化和工艺的要求。
+description_en: >-
+  Combine Steve Jobs' and Jony Ive's product philosophy to make product, design, messaging, naming, pricing and strategy decisions. Use when the user wants to simplify copy, design an interface, name a product, write a tagline, make a strategic product choice, cut a feature, design onboarding, craft a demo, or apply Apple-level thinking. Triggers: "what would Steve do", "simplify this", "make it like Apple", "Jobs/Ive", "too complex", "name this product", "write a slogan", "product strategy", or any request for radical simplification and craft.
+description_ar: >-
+  اجمع بين فلسفات المنتج لدى ستيف جوبز وجوني آيف لاتخاذ قرارات المنتج والتصميم والرسائل والتسمية والتسعير والاستراتيجية. استخدمه عندما يريد المستخدم تبسيط النصوص، أو تصميم الواجهة، أو تسمية منتج، أو كتابة شعار، أو اتخاذ خيارات منتج استراتيجية، أو إلغاء ميزة، أو تصميم الإعداد الأولي، أو إعداد عرض تقديمي، أو تطبيق تفكير بمستوى Apple. محفزات التشغيل: "ماذا سيفعل ستيف"، "بسّط هذا"، "اجعلها مثل Apple"، "جوبز/آيف"، "معقد جدًا"، "سمِّ هذا المنتج"، "اكتب شعارًا"، "استراتيجية المنتج" أو أي طلب للتبسيط الجذري والإتقان.
+description_ms: >-
+  Gabungkan falsafah produk Steve Jobs dan Jony Ive untuk membuat keputusan produk, reka bentuk, pemesejan, penamaan, penetapan harga dan strategi. Gunakan apabila pengguna ingin memudahkan teks, mereka bentuk antara muka, menamakan produk, menulis slogan, membuat pilihan produk strategik, membatalkan ciri, mereka bentuk onboarding, membuat demo atau menggunakan pemikiran bertaraf Apple. Pencetus: "Apa yang Steve akan buat", "ringkaskan ini", "jadikan ia seperti Apple", "Jobs/Ive", "terlalu rumit", "namakan produk ini", "tulis slogan", "strategi produk" atau sebarang permintaan untuk pemudahan dan kraf yang menyeluruh.
+description_vi: >-
+  Kết hợp triết lý sản phẩm của Steve Jobs và Jony Ive để đưa ra quyết định về sản phẩm, thiết kế, thông điệp, đặt tên, định giá và chiến lược. Dùng khi người dùng muốn đơn giản hóa nội dung, thiết kế giao diện, đặt tên sản phẩm, viết khẩu hiệu, đưa ra lựa chọn sản phẩm chiến lược, cắt bỏ tính năng, thiết kế onboarding, làm bản demo hoặc áp dụng tư duy đẳng cấp Apple. Điều kiện kích hoạt: "Steve sẽ làm gì", "đơn giản hóa cái này", "làm cho giống Apple", "Jobs/Ive", "quá phức tạp", "đặt tên cho sản phẩm này", "viết khẩu hiệu", "chiến lược sản phẩm" hoặc bất kỳ yêu cầu nào về đơn giản hóa triệt để và tay nghề.
 
 ---
 

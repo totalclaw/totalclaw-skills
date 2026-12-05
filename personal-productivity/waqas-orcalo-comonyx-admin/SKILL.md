@@ -1,6 +1,10 @@
 ---
 name: comonyx-admin
 description: 登录 Cosmonyx、获取公司、过滤/导出（PDF 或 Excel）、可选择通过电子邮件发送导出或向过滤的公司发送提醒电子邮件的管理技能。
+description_en: "Login to Cosmonyx, get companies, filter/export (PDF or Excel), management with option to email export or send reminder emails to filtered companies Skill."
+description_ar: "قم بتسجيل الدخول إلى Cosmonyx، واحصل على الشركات، وقم بالتصفية/التصدير (PDF أو Excel)، والإدارة مع خيار التصدير عبر البريد الإلكتروني أو إرسال رسائل بريد إلكتروني تذكيرية إلى الشركات التي تمت تصفيتها مهارة."
+description_ms: "Pengurusan untuk log masuk Cosmonyx, dapatkan syarikat, tapis/eksport (PDF atau Excel), pilih untuk hantar eksport melalui e-mel atau hantar e-mel peringatan kepada syarikat yang ditapis Kemahiran."
+description_vi: "Quản trị Kỹ năng đăng nhập Cosmonyx, lấy công ty, lọc/xuất (PDF hoặc Excel), có thể chọn gửi bản xuất qua email hoặc gửi email nhắc nhở đến các công ty đã lọc."
 metadata: {"openclaw":{"emoji":"🛠️"}}
 ---
 

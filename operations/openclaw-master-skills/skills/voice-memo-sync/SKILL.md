@@ -3,6 +3,10 @@ name: voice-memo-sync
 description: |
   Sync, transcribe, and intelligently organize voice memos, audio/video files, and URLs.
   同步、转录、智能整理语音备忘录、音视频文件和视频链接。
+description_en: "Sync, transcribe, and intelligently organize voice memos, audio/video files, and URLs. Sync, transcribe, and intelligently organize voice memos, audio/video files, and video links."
+description_ar: "Sync, transcribe, and intelligently organize voice memos, audio/video files, and URLs. مزامنة المذكرات الصوتية وملفات الصوت/الفيديو وروابط الفيديو ونسخها وتنظيمها بذكاء."
+description_ms: "Sync, transcribe, and intelligently organize voice memos, audio/video files, and URLs. Segerakkan, transkripsi dan susun memo suara, fail audio/video dan pautan video secara pintar."
+description_vi: "Đồng bộ, phiên âm và sắp xếp thông minh ghi chú thoại, tệp âm thanh/video và liên kết video. Đồng bộ, phiên âm, sắp xếp thông minh ghi chú thoại, tệp âm thanh/video và liên kết video."
 version: 1.6.1
 author: Ying Wen
 homepage: https://github.com/ying-wen/voice-memo-sync

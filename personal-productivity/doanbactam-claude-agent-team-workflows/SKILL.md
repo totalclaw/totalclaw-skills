@@ -1,6 +1,10 @@
 ---
 name: agent-team-workflows
 description: 使用 Claude Code Agent Teams 进行通用多代理工作流程编排。当用户要求针对任何领域（软件、内容、数据、策略、研究等）运行团队工作流程、创建代理团队或协调多个团队成员的并行工作时使用。
+description_en: "Use Claude Code Agent Teams for universal multi-agent Workflow program orchestration. Used when a user requests to run a team Workflow process for any domain (software, content, data, strategy, research, etc.), create a team of agents, or coordinate the parallel work of multiple team members."
+description_ar: "استخدم Claude فرق وكيل الكود لتنسيق برنامج سير العمل العالمي متعدد الوكلاء. يُستخدم عندما يطلب المستخدم تشغيل عملية فريق سير العمل لأي مجال (برنامج، محتوى، بيانات، إستراتيجية، بحث، وما إلى ذلك)، أو إنشاء فريق من الوكلاء، أو تنسيق العمل الموازي لأعضاء فريق متعددين."
+description_ms: "Gunakan Claude Code Agent Teams untuk orkestrasi Aliran Kerja berbilang ejen tujuan umum. Gunakan apabila pengguna meminta untuk menjalankan Aliran Kerja pasukan, mencipta pasukan ejen atau menyelaraskan kerja selari berbilang ahli pasukan untuk mana-mana domain (perisian, kandungan, data, strategi, penyelidikan, dsb.)."
+description_vi: "Sử dụng Claude Code Agent Teams để điều phối lập trình Quy trình đa tác nhân tổng quát. Sử dụng khi người dùng yêu cầu chạy lập trình Quy trình nhóm cho bất kỳ lĩnh vực nào (phần mềm, nội dung, dữ liệu, chiến lược, nghiên cứu, v.v.), tạo nhóm tác nhân hoặc điều phối công việc song song của nhiều thành viên trong nhóm."
 
 ---
 

@@ -2,6 +2,10 @@
 name: netlify
 description: |
   使用 Netlify CLI (netlify) 创建/链接 Netlify 站点并从 GitHub 设置 CI/CD（持续部署），特别是对于 monorepos（一个存储库中的多个站点，如站点/<domain> 下的 Hugo 站点）。当 Avery 要求部署新站点、将存储库连接到 Netlify、配置构建/发布设置、设置环境变量、启用部署预览或自动创建 Netlify 站点时使用。
+description_en: "Create/link Netlify sites using Netlify CLI (netlify) and set up CI/CD (continuous deployment) from GitHub, especially for monorepos (multiple sites in one repository, such as Hugo sites under sites/<domain>). Use when Avery asks to deploy a new site, connect a repository to Netlify, configure build/publish settings, set environment variables, enable deploy previews, or automatically create Netlify sites."
+description_ar: "إنشاء/ربط مواقع Netlify وإعداد CI/CD (النشر المستمر) من GitHub باستخدام Netlify CLI (netlify)، خاصة للمستودعات الأحادية (مواقع متعددة في مستودع واحد، مثل مواقع Hugo تحت sites/<domain>). استخدمه عندما يطلب Avery نشر موقع جديد، ربط مستودع بـ Netlify، تكوين إعدادات البناء/النشر، تعيين متغيرات البيئة، تفعيل معاينات النشر أو إنشاء مواقع Netlify تلقائيًا."
+description_ms: "Cipta/pautkan laman Netlify dan CI/CD (penghantaran berterusan) daripada GitHub Tetapan menggunakan Netlify CLI (netlify), terutamanya untuk monorepo (berbilang laman dalam satu repositori, seperti laman Hugo di bawah laman/<domain>). Gunakan apabila Avery meminta untuk menggunakan laman baharu, menyambungkan repositori ke Netlify, mengkonfigurasi Tetapan binaan/terbitan, Tetapan pemboleh ubah persekitaran, mendayakan pratonton penggunaan atau mencipta laman Netlify secara automatik."
+description_vi: "Tạo/liên kết trang Netlify bằng Netlify CLI (netlify) và CI/CD (triển khai liên tục) từ GitHub Cài đặt, đặc biệt cho monorepo (nhiều trang trong một kho lưu trữ, như trang Hugo dưới sites/<domain>). Dùng khi Avery yêu cầu triển khai trang mới, kết nối kho lưu trữ với Netlify, cấu hình Cài đặt build/publish, Cài đặt biến môi trường, bật xem trước triển khai hoặc tự động tạo trang Netlify."
 
 ---
 

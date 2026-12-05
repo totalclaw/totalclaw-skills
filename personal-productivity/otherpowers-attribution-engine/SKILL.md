@@ -6,6 +6,10 @@ description: |
   以某种方式帮助创作者清楚地信任合作者、工具和合作伙伴
   平台了解。减少混乱、遗漏披露和可避免的情况
   内容上线之前出现的问题。
+description_en: "Help creators clearly trust collaborators, tools, and partners in a way the platform understands. Reduce confusion, missed disclosures, and avoidable issues before content goes live."
+description_ar: "مساعدة المبدعين على الوثوق بالمتعاونين والأدوات والشركاء بطريقة واضحة للمنصة. تقليل الارتباك والإفصاحات المفقودة والمشكلات التي يمكن تجنبها قبل نشر المحتوى."
+description_ms: "Bantu pencipta mempercayai kolaborator, alat dan rakan kongsi platform dengan jelas dalam sesuatu cara. Kurangkan kekeliruan, pendedahan yang tertinggal dan isu yang boleh dielakkan sebelum kandungan disiarkan."
+description_vi: "Giúp người sáng tạo tin tưởng rõ ràng vào cộng tác viên, công cụ và đối tác trên nền tảng. Giảm sự lộn xộn, thiếu công bố và các vấn đề có thể tránh được trước khi nội dung lên sóng."
 metadata:
   creator:
     org: OtherPowers.co + MediaBlox

@@ -1,6 +1,10 @@
 ---
 name: add-analytics
 description: 将 Google Analytics 4 跟踪添加到任何项目。检测框架、添加跟踪代码、设置事件并配置隐私设置。
+description_en: "Add Google Analytics 4 tracking to any project. Detect the frame, add tracking code, Settings events and configure privacy Settings."
+description_ar: "أضف تتبع Google Analytics 4 إلى أي مشروع. اكتشف الإطار وأضف رمز التتبع وأعدّ الأحداث وقم بتكوين إعدادات الخصوصية."
+description_ms: "Tambah penjejakan Google Analytics 4 pada mana-mana projek. Kesan rangka kerja, tambah kod penjejakan, Tetapan peristiwa dan konfigurasikan Tetapan privasi."
+description_vi: "Thêm theo dõi Google Analytics 4 vào bất kỳ dự án nào. Phát hiện khung, thêm mã theo dõi, Cài đặt sự kiện và cấu hình Cài đặt quyền riêng tư."
 argument-hint: "<measurement-id> [--events] [--consent] [--debug]"
 ---
 

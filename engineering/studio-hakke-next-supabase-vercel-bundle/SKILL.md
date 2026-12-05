@@ -1,6 +1,10 @@
 ---
 name: next-supabase-vercel-bundle
 description: 真正的编排器，用于完整的全栈开发周期。连接到 Supabase，生成可执行的 SQL 迁移，并逐步指导您。与 Vercel 集成以实现自动部署。
+description_en: "A true orchestrator for the complete full-stack development cycle. Connect to Supabase, build an executable SQL migration, and guide you step-by-step. Integrate with Vercel for automated deployment."
+description_ar: "منسق حقيقي لدورة تطوير المكدس الكامل. اتصل بـ Supabase، وقم بإنشاء ترحيل SQL قابل للتنفيذ، وإرشادك خطوة بخطوة. التكامل مع Vercel للنشر الآلي."
+description_ms: "Orkestrator sebenar untuk kitaran pembangunan full-stack lengkap. Sambung ke Supabase, jana migrasi SQL yang boleh dilaksanakan, dan bimbing anda langkah demi langkah. Bersepadu dengan Vercel untuk penggunaan automatik."
+description_vi: "Trình điều phối thực sự cho toàn bộ chu kỳ phát triển full-stack. Kết nối với Supabase, tạo SQL migration có thể thực thi và hướng dẫn bạn từng bước. Tích hợp với Vercel để triển khai tự động."
 metadata: {
   "clawdbot": {
     "emoji": "🚀",

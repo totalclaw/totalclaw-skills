@@ -1,6 +1,10 @@
 ---
 name: rocketchat
 description: Rocket.Chat 团队消息传递 - 渠道、消息、用户、通过 REST API 集成
+description_en: "Rocket.Chat Team Messaging - Channels, Messages, Users, Integration via REST API"
+description_ar: "مراسلة فريق Rocket.Chat - القنوات والرسائل والمستخدمين والتكامل عبر REST API"
+description_ms: "Pemesejan Pasukan Rocket.Chat - Saluran, Mesej, Pengguna, Integrasi melalui REST API"
+description_vi: "Nhắn tin nhóm Rocket.Chat - kênh, tin nhắn, người dùng, tích hợp qua REST API"
 version: 1.0.0
 metadata:
   openclaw:

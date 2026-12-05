@@ -1,6 +1,10 @@
 ---
 name: ai-talent-hunter
 description: 从 GitHub 找到最匹配的技术人才，生成个性化触达话术。适用于招聘工程师、寻找技术合伙人、猎头交付候选人等场景。
+description_en: "Find the most matching technical talents from GitHub and generate personalized touch words. It is suitable for scenarios such as recruiting engineers, looking for technical partners, headhunting and delivering candidates, etc."
+description_ar: "ابحث عن المواهب التقنية الأكثر توافقًا من GitHub وقم بإنشاء كلمات لمس مخصصة. وهي مناسبة لسيناريوهات مثل تعيين المهندسين، والبحث عن شركاء تقنيين، والبحث عن الكفاءات، وتقديم المرشحين، وما إلى ذلك."
+description_ms: "Cari bakat teknikal paling padan daripada GitHub, jana skrip jangkauan diperibadikan. Sesuai untuk pengambilan jurutera, mencari rakan kongsi teknikal, penghantaran calon oleh headhunter dan senario serupa."
+description_vi: "Tìm nhân tài công nghệ phù hợp nhất từ GitHub, tạo kịch bản tiếp cận được cá nhân hóa. Phù hợp cho các tình huống tuyển kỹ sư, tìm đối tác công nghệ, săn đầu người giao ứng viên, v.v."
 permissions:
   filesystem:
     read:

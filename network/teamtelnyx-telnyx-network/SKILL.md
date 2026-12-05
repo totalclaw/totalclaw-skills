@@ -1,6 +1,10 @@
 ---
 name: telnyx-network
 description: 通过 Telnyx WireGuard 基础设施实现私有网状网络和公共 IP 暴露。安全地连接节点或将服务公开到互联网。
+description_en: "Private mesh and public IP exposure via Telnyx WireGuard infrastructure. Securely connect nodes or expose services to the internet."
+description_ar: "شبكة خاصة وتعرض IP عام عبر البنية التحتية لـ Telnyx WireGuard. قم بتوصيل العقد بشكل آمن أو عرض الخدمات على الإنترنت."
+description_ms: "Rangkaian mesh peribadi dan pendedahan IP awam melalui infrastruktur Telnyx WireGuard. Sambungkan nod atau dedahkan perkhidmatan ke internet dengan selamat."
+description_vi: "Mạng lưới riêng và phơi bày IP công cộng qua hạ tầng Telnyx WireGuard. Kết nối các nút hoặc công khai dịch vụ ra internet một cách an toàn."
 metadata: {"openclaw":{"emoji":"🌐","requires":{"bins":["wg"],"env":["TELNYX_API_KEY"]},"primaryEnv":"TELNYX_API_KEY"}}
 ---
 

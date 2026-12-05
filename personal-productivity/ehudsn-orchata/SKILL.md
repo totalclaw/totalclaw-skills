@@ -1,6 +1,10 @@
 ---
 name: orchata-rag
 description: 具有基于树的文档索引的知识管理和 RAG 平台。使用此技能通过 MCP 工具搜索、浏览和管理 Orchata 知识库。
+description_en: "Knowledge management and RAG platform with tree-based document indexing. Use this Skill tool to search, browse, and manage the Orchata knowledge base."
+description_ar: "إدارة المعرفة ومنصة RAG مع فهرسة المستندات المستندة إلى الشجرة. استخدم أداة مهارة هذه للبحث في قاعدة معارف Orchata وتصفحها وإدارتها."
+description_ms: "Platform pengurusan pengetahuan dan RAG dengan indeks dokumen berasaskan pokok. Gunakan Kemahiran ini untuk mencari, melayari dan mengurus pangkalan pengetahuan Orchata melalui alat MCP."
+description_vi: "Nền tảng quản lý tri thức và RAG với chỉ mục tài liệu dựa trên cây. Dùng Kỹ năng này để tìm kiếm, duyệt và quản lý cơ sở tri thức Orchata qua công cụ MCP."
 metadata:
   version: 1.0.0
   author: Orchata AI

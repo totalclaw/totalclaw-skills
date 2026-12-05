@@ -2,6 +2,14 @@
 name: contentclaw
 description: |
   自动内容生成引擎。使用食谱和品牌图表将源材料（论文、播客、案例研究）转换为平台就绪内容。每当用户想要从 URL、论文、播客、Reddit 线程或 GitHub 存储库生成社交媒体帖子、见解帖子、信息图表、图表或细分时，请使用此技能。当用户提及内容配方、品牌图表、内容管道、“由此发布帖子”、“将其转化为内容”或“从中生成内容”时也会触发。需要 .env 中的 uv、FAL_KEY（图像生成）和 EXA_API_KEY（主题发现）。
+description_en: >-
+  Automated content generation engine. Uses recipes and brand charts to transform source material (papers, podcasts, case studies) into platform-ready content. Use this Skill whenever the user wants to generate social media posts, insight posts, infographics, charts, or breakdowns from URL, papers, podcasts, Reddit threads, or GitHub repositories. Also triggers when the user mentions content recipes, brand charts, content pipelines, "post from this," "turn this into content," or "generate content from this." Requires uv, FAL_KEY (image generation), and EXA_API_KEY (topic discovery) in .env.
+description_ar: >-
+  محرك توليد المحتوى التلقائي. يحوّل المواد المصدرية (الأوراق، البودكاست، دراسات الحالة) إلى محتوى جاهز للمنصات باستخدام الوصفات والمخططات التجارية. استخدم هذه المهارة كلما أراد المستخدم توليد منشورات لوسائل التواصل الاجتماعي أو منشورات رؤى أو إنفوجرافيك أو مخططات أو تقسيمات من URL أو الأوراق أو البودكاست أو سلاسل Reddit أو مستودعات GitHub. تُفعّل أيضًا عندما يذكر المستخدم وصفات المحتوى أو المخططات التجارية أو خط أنابيب المحتوى أو "انشر هذا" أو "حوّله إلى محتوى" أو "ولّد محتوى منه". يتطلب uv وFAL_KEY (توليد الصور) وEXA_API_KEY (اكتشاف الموضوعات) في .env.
+description_ms: >-
+  Ejen penjanaan kandungan automatik Enjin. Tukar bahan sumber (kertas, podcast, kajian kes) kepada kandungan sedia platform menggunakan resipi dan carta jenama. Gunakan ejen ini apabila pengguna ingin menjana catatan media sosial, catatan pandangan, infografik, carta atau segmentasi daripada URL, kertas, podcast, benang Reddit atau repositori GitHub. Juga dicetuskan apabila pengguna menyebut resipi kandungan, carta jenama, saluran kandungan, "siarkan daripada ini", "tukar ini kepada kandungan" atau "jana kandungan daripada ini". Memerlukan uv, FAL_KEY (penjanaan imej) dan EXA_API_KEY (penemuan topik) dalam .env.
+description_vi: >-
+  Tác nhân tạo nội dung tự động Công cụ. Dùng công thức và biểu đồ thương hiệu để chuyển tài liệu nguồn (bài báo, podcast, nghiên cứu tình huống) thành nội dung sẵn sàng cho nền tảng. Dùng tác nhân này mỗi khi người dùng muốn tạo bài đăng mạng xã hội, bài đăng insight, infographic, biểu đồ hoặc phân khúc từ URL, bài báo, podcast, luồng Reddit hoặc kho GitHub. Cũng kích hoạt khi người dùng đề cập công thức nội dung, biểu đồ thương hiệu, pipeline nội dung, "đăng bài từ đây", "chuyển nó thành nội dung" hoặc "tạo nội dung từ đây". Cần uv, FAL_KEY (tạo hình ảnh) và EXA_API_KEY (khám phá chủ đề) trong .env.
 version: 0.0.1
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: "context-engine"
 description: "加载和管理所有高管顾问技能的公司背景。读取 ~/.claude/company-context.md，检测过时的上下文（>90 天），丰富对话期间的上下文，并在外部 API 调用之前强制执行隐私/匿名规则。"
+description_en: "Load and manage the company background of all executive consultants Skill. Read ~/.claude/company-context.md, detect stale contexts (>90 days), enrich contexts for the period Chat, and enforce privacy/anonymity rules before external API calls."
+description_ar: "تحميل وإدارة خلفية الشركة لجميع مهارات المستشارين التنفيذيين. اقرأ ~/.claude/company-context.md، واكتشف السياق القديم (> 90 يومًا)، وإثراء السياق أثناء المحادثة، وفرض قواعد الخصوصية/إخفاء الهوية قبل مكالمات API الخارجية."
+description_ms: "Muat dan urus latar belakang syarikat semua Kemahiran penasihat eksekutif. Baca ~/.claude/company-context.md, kesan konteks lapuk (>90 hari), perkaya konteks semasa Sembang, dan kuatkuasakan peraturan privasi/anonimiti sebelum panggilan API luaran."
+description_vi: "Tải và quản lý bối cảnh công ty của tất cả cố vấn điều hành Kỹ năng. Đọc ~/.claude/company-context.md, phát hiện bối cảnh lỗi thời (>90 ngày), làm phong phú bối cảnh trong Trò chuyện, và thực thi nghiêm ngặt quy tắc riêng tư/ẩn danh trước khi gọi API bên ngoài."
 license: MIT
 metadata:
   version: 1.0.0

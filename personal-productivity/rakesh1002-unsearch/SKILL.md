@@ -2,6 +2,10 @@
 name: unsearch
 version: 1.0.0
 description: 使用 UnSearch API 搜索网络、抓取内容并进行深入研究。当用户需要实时 Web 搜索结果、从 URL 中提取内容、事实验证或多源研究以用于 AI 代理、RAG 管道或 LLM 应用程序时使用。
+description_en: "Use UnSearch API to search the web, crawl content, and delve deeper. Used when users need real-time web search results, content extraction from URL, fact verification, or multi-source research for use in AI agents, RAG pipelines, or LLM applications."
+description_ar: "استخدم UnSearch API للبحث في الويب والزحف إلى المحتوى والتعمق أكثر. يُستخدم عندما يحتاج المستخدمون إلى نتائج بحث الويب في الوقت الفعلي، أو استخراج المحتوى من URL، أو التحقق من الحقائق، أو البحث متعدد المصادر للاستخدام في وكلاء الذكاء الاصطناعي، أو خطوط أنابيب RAG، أو تطبيقات LLM."
+description_ms: "Gunakan UnSearch API untuk mencari web, mengikis kandungan dan menjalankan penyelidikan mendalam. Gunakan apabila pengguna memerlukan hasil carian web masa nyata, mengekstrak kandungan daripada URL, pengesahan fakta atau penyelidikan berbilang sumber untuk ejen AI, saluran RAG atau aplikasi LLM."
+description_vi: "Sử dụng UnSearch API để tìm kiếm web, thu thập nội dung và nghiên cứu chuyên sâu. Dùng khi người dùng cần kết quả tìm kiếm web thời gian thực, trích xuất nội dung từ URL, xác minh sự thật hoặc nghiên cứu đa nguồn cho tác nhân AI, pipeline RAG hoặc ứng dụng LLM."
 metadata: {"openclaw":{"emoji":"🔍","homepage":"https://unsearch.dev","primaryEnv":"UNSEARCH_API_KEY","requires":{"env":["UNSEARCH_API_KEY"]}}}
 ---
 

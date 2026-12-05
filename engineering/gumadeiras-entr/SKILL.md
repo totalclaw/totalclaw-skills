@@ -1,6 +1,10 @@
 ---
 name: entr
 description: 文件更改时运行任意命令。对于监视文件和触发构建或测试很有用。
+description_en: "Run arbitrary commands when files change. Useful for monitoring files and triggering builds or tests."
+description_ar: "تشغيل أوامر عشوائية عند تغيير الملفات. مفيد لمراقبة الملفات وبدء عمليات البناء أو الاختبارات."
+description_ms: "Jalankan sebarang arahan apabila fail berubah. Berguna untuk memantau fail dan mencetuskan binaan atau ujian."
+description_vi: "Chạy lệnh tùy ý khi tệp thay đổi. Hữu ích cho việc theo dõi tệp và kích hoạt build hoặc kiểm thử."
 
 ---
 

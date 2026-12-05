@@ -2,6 +2,10 @@
 name: trash-cli
 version: 1.0.5
 description: 使用trash-cli 通过将文件移动到系统垃圾箱而不是永久删除它们来安全地删除文件。这可以防止意外数据丢失并允许文件恢复。当您想要可恢复的删除时，请使用而不是 rm。
+description_en: "Use trash-cli to safely delete files by moving them to the system trash instead of permanently deleting them. This prevents accidental data loss and allows file recovery. Use instead of rm when you want reversible deletion."
+description_ar: "استخدم Trash-cli لحذف الملفات بأمان عن طريق نقلها إلى سلة مهملات النظام بدلاً من حذفها نهائيًا. وهذا يمنع فقدان البيانات غير المقصود ويسمح باسترداد الملفات. استخدم بدلاً من rm عندما تريد الحذف القابل للعكس."
+description_ms: "Gunakan trash-cli untuk memadam fail dengan selamat dengan memindahkannya ke tong sampah sistem dan bukannya memadamkannya secara kekal. Ini menghalang kehilangan data secara tidak sengaja dan membolehkan pemulihan fail. Gunakan ini dan bukannya rm apabila anda mahukan pemadaman yang boleh dipulihkan."
+description_vi: "Sử dụng trash-cli để xóa tệp an toàn bằng cách chuyển tệp vào thùng rác hệ thống thay vì xóa vĩnh viễn. Điều này ngăn mất dữ liệu ngoài ý muốn và cho phép khôi phục tệp. Dùng thay cho rm khi bạn muốn xóa có thể khôi phục."
 metadata:
   {
     "openclaw":

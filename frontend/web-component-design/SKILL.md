@@ -1,6 +1,10 @@
 ---
 name: web-component-design
 description: 掌握 React、Vue 和 Svelte 组件模式，包括 CSS-in-JS、组合策略和可重用组件架构。在构建 UI 组件库、设计组件 API 或实现前端设计系统时使用。
+description_en: "Master React, Vue, and Svelte component patterns, including CSS-in-JS, composition strategies, and reusable component architecture. Use when building a UI component library, designing component API, or implementing a front-end design system."
+description_ar: "أنماط مكونات Master React وVue وSvelte، بما في ذلك CSS-in-JS واستراتيجيات التركيب وهندسة المكونات القابلة لإعادة الاستخدام. يُستخدم عند إنشاء مكتبة مكونات واجهة المستخدم، أو تصميم المكون API، أو تنفيذ نظام تصميم الواجهة الأمامية."
+description_ms: "Kuasai corak komponen React, Vue dan Svelte, termasuk CSS-in-JS, strategi komposisi dan seni bina komponen boleh guna semula. Gunakan semasa membina pustaka komponen UI, mereka bentuk API komponen atau melaksanakan sistem reka bentuk bahagian hadapan."
+description_vi: "Nắm vững các mẫu component React, Vue và Svelte, bao gồm CSS-in-JS, chiến lược kết hợp và kiến trúc component có thể tái sử dụng. Dùng khi xây dựng thư viện component UI, thiết kế API component hoặc triển khai hệ thống thiết kế frontend."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: bmad-method
 description: "Use BMad (Breakthrough Method of Agile AI Driven Development) framework for AI-driven development. Use for: architecture analysis, sprint planning, story generation, PRD creation, and full development workflows. Requires coding-agent skill with Claude Code."
+description_zh: "使用 BMad（敏捷 AI 驱动开发的突破性方法）框架进行 AI 驱动开发。适用于：架构分析、冲刺规划、故事生成、PRD 创建以及完整开发工作流。需要配合 Claude Code 使用 coding-agent 技能。"
+description_ar: "استخدم إطار BMad (طريقة الاختراق للتطوير الرشيق المدعوم بالذكاء الاصطناعي) للتطوير المدعوم بالذكاء الاصطناعي. يُستخدم لـ: تحليل المعمارية، وتخطيط السبرنت، وتوليد القصص، وإنشاء PRD، وسير عمل التطوير الكامل. يتطلب مهارة coding-agent مع Claude Code."
+description_ms: "Gunakan rangka kerja BMad (Breakthrough Method of Agile AI Driven Development) untuk pembangunan dipacu AI. Gunakan untuk: analisis seni bina, perancangan sprint, penjanaan cerita, penciptaan PRD dan aliran kerja pembangunan penuh. Memerlukan kemahiran coding-agent dengan Claude Code."
+description_vi: "Dùng khung BMad (Breakthrough Method of Agile AI Driven Development) cho phát triển do AI dẫn dắt. Dùng cho: phân tích kiến trúc, lập kế hoạch sprint, tạo story, tạo PRD và toàn bộ quy trình phát triển. Yêu cầu kỹ năng coding-agent với Claude Code."
 ---
 
 # BMad Method Skill

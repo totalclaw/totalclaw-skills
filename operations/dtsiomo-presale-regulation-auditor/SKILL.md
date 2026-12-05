@@ -1,6 +1,10 @@
 ---
 name: presale-regulation-auditor
 description: 审核法规的新鲜度并更新策略驱动的控制，无需硬编码。在检查销售/流程法规是否过时、与操作不一致或需要配置级更新时使用。
+description_en: "Review regulations for freshness and update policy-driven controls without hardcoding. Use when checking whether sales/process regulations are out of date, inconsistent with operations, or require configuration-level updates."
+description_ar: "قم بمراجعة اللوائح الخاصة بالحداثة وتحديث عناصر التحكم المستندة إلى السياسة دون الحاجة إلى ترميز ثابت. يُستخدم عند التحقق مما إذا كانت لوائح المبيعات/العمليات قديمة أو غير متوافقة مع العمليات أو تتطلب تحديثات على مستوى التكوين."
+description_ms: "Semak kesegaran peraturan dan kemas kini kawalan dipacu dasar tanpa pengekodan keras. Gunakan apabila memeriksa sama ada peraturan jualan/proses sudah lapuk, tidak selaras dengan operasi atau memerlukan kemas kini peringkat konfigurasi."
+description_vi: "Đánh giá độ mới của quy định và cập nhật kiểm soát do chính sách dẫn dắt mà không cần mã hóa cứng. Dùng khi kiểm tra quy định bán hàng/quy trình đã lỗi thời, không nhất quán với vận hành hoặc cần cập nhật ở cấp cấu hình."
 
 ---
 

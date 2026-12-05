@@ -2,6 +2,14 @@
 name: bookkeeping-basics
 description: |
   为个体企业家建立和维护基本簿记。在跟踪收入和支出、准备税收、管理发票和收据、了解现金流或生成财务报告时使用。涵盖会计软件选择、会计科目表、费用分类、对账和财务报表。不是专业的会计建议——对于复杂的情况请咨询注册会计师。触发“簿记”、“会计”、“跟踪费用”、“财务记录”、“QuickBooks”、“发票”、“收据”、“损益”。
+description_en: >-
+  Set up and maintain basic bookkeeping for solopreneurs. Use when tracking income and expenses, preparing for taxes, managing invoices and receipts, understanding cash flow, or generating financial reports. Covers accounting software selection, chart of accounts, expense categorization, reconciliation, and financial statements. Not professional accounting advice — consult a CPA for complex situations. Triggers: "bookkeeping", "accounting", "track expenses", "financial records", "QuickBooks", "invoices", "receipts", "profit and loss".
+description_ar: >-
+  إنشاء وصيانة مسك الدفاتر الأساسي لأعمال رائد الأعمال الفردي. يُستخدم عند تتبع الإيرادات والمصروفات، أو الإعداد للضرائب، أو إدارة الفواتير والإيصالات، أو فهم التدفق النقدي، أو إنشاء تقارير مالية. يغطي اختيار برنامج المحاسبة ودليل الحسابات وتصنيف المصروفات والتسوية والقوائم المالية. ليس نصيحة محاسبية مهنية - استشر محاسبًا قانونيًا للحالات المعقدة. التفعيل: "مسك الدفاتر"، "المحاسبة"، "تتبع المصروفات"، "السجلات المالية"، "QuickBooks"، "فواتير"، "إيصالات"، "الأرباح والخسائر".
+description_ms: >-
+  Bina dan selenggara pembukuan asas untuk usahawan individu. Gunakan semasa menjejak pendapatan dan perbelanjaan, menyediakan cukai, mengurus invois dan resit, memahami aliran tunai atau menjana laporan kewangan. Merangkumi pemilihan perisian perakaunan, carta akaun, pengelasan perbelanjaan, penyesuaian dan penyata kewangan. Bukan nasihat perakaunan profesional—rujuk CPA untuk situasi kompleks. Cetusan "pembukuan", "perakaunan", "jejak perbelanjaan", "rekod kewangan", "QuickBooks", "invois", "resit", "untung rugi".
+description_vi: >-
+  Thiết lập và duy trì kế toán cơ bản cho doanh nhân cá nhân. Sử dụng khi theo dõi thu nhập và chi phí, chuẩn bị thuế, quản lý hóa đơn và biên lai, hiểu dòng tiền hoặc tạo báo cáo tài chính. Bao gồm chọn phần mềm kế toán, bảng tài khoản, phân loại chi phí, đối chiếu và báo cáo tài chính. Không phải lời khuyên kế toán chuyên nghiệp — hãy tham khảo CPA cho các tình huống phức tạp. Kích hoạt "kế toán", "kế toán", "theo dõi chi phí", "hồ sơ tài chính", "QuickBooks", "hóa đơn", "biên lai", "lãi lỗ".
 
 ---
 

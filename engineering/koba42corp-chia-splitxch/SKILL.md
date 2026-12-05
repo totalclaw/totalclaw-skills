@@ -2,6 +2,14 @@
 name: splitxch
 description: |
   从简单的语言描述创建 SplitXCH 版税分割地址。当用户想要在多个接收者之间分配 XCH 付款、版税或收入时使用。触发“版税分割”、“版税分割”、“splitxch”、“XCH 之间分割”、“收入分成”、“付款分割”、“基点分割”或任何在钱包之间分割 Chia 付款的请求。支持复杂层次结构和 128 个以上收件人的嵌套/级联拆分。
+description_en: >-
+  Create SplitXCH royalty split addresses from simple language descriptions. Use when the user wants to distribute XCH payments, royalties, or revenue among multiple recipients. Triggers on "royalty split", "royalty splitting", "splitxch", "split between XCH", "revenue share", "payment split", "basis point split", or any request to split Chia payments between wallets. Supports complex hierarchies and nested/cascading splits with 128+ recipients.
+description_ar: >-
+  إنشاء عنوان تقسيم إتاوات SplitXCH من وصف لغوي بسيط. يُستخدم عندما يريد المستخدم توزيع مدفوعات XCH أو الإتاوات أو الإيرادات بين عدة مستلمين. يُفعّل عند "تقسيم الإتاوات"، "تقسيم الإتاوات"، "splitxch"، "التقسيم بين XCH"، "تقسيم الإيرادات"، "تقسيم المدفوعات"، "تقسيم نقاط الأساس" أو أي طلب لتقسيم مدفوعات Chia بين المحافظ. يدعم الهياكل الهرمية المعقدة والتقسيمات المتداخلة/المتسلسلة لأكثر من 128 مستلمًا.
+description_ms: >-
+  Cipta alamat pembahagian royalti SplitXCH daripada penerangan bahasa mudah. Digunakan apabila pengguna ingin mengagihkan pembayaran XCH, royalti atau hasil antara berbilang penerima. Cetusan "pembahagian royalti", "split royalti", "splitxch", "bahagi antara XCH", "perkongsian hasil", "pembahagian bayaran", "pembahagian mata asas" atau sebarang permintaan membahagi pembayaran Chia antara dompet. Menyokong struktur hierarki kompleks dan pembahagian bersarang/bertingkat untuk lebih 128 penerima.
+description_vi: >-
+  Tạo địa chỉ chia bản quyền SplitXCH từ mô tả ngôn ngữ đơn giản. Dùng khi người dùng muốn phân chia thanh toán XCH, bản quyền hoặc doanh thu giữa nhiều người nhận. Kích hoạt "chia bản quyền", "phân chia bản quyền", "splitxch", "chia giữa XCH", "chia doanh thu", "chia thanh toán", "chia điểm cơ bản" hoặc bất kỳ yêu cầu chia thanh toán Chia giữa các ví. Hỗ trợ cấu trúc phân cấp phức tạp và chia lồng nhau/xếp tầng cho hơn 128 người nhận.
 
 ---
 

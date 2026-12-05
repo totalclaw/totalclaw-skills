@@ -2,6 +2,10 @@
 name: playwright-browser
 description: |
   使用 Playwright Chromium 在 Clawdbot 中设置无头浏览器自动化。在为 WSL/Linux 环境配置浏览器工具、安装浏览器依赖项或启用无头 Web 自动化时使用。处理 Chromium 安装、系统库依赖项和 Clawdbot 浏览器配置。
+description_en: "Set up headless browser automation in Clawdbot using Playwright Chromium. Use when configuring browser tools for WSL/Linux environments, installing browser dependencies, or enabling headless web automation. Handles Chromium installation, system library dependencies, and Clawdbot browser configuration."
+description_ar: "أعد أتمتة المتصفح بلا واجهة في Clawdbot باستخدام Playwright Chromium. يُستخدم عند تكوين أدوات المتصفح لبيئات WSL/Linux أو تثبيت تبعيات المتصفح أو تمكين أتمتة الويب بلا واجهة. تعامل مع تثبيت Chromium وتبعيات مكتبات النظام وتكوين متصفح Clawdbot."
+description_ms: "Gunakan Playwright Chromium untuk automasi pelayar tanpa kepala Tetapan dalam Clawdbot. Gunakan apabila mengkonfigurasi alat pelayar untuk persekitaran WSL/Linux, memasang kebergantungan pelayar atau mendayakan automasi web tanpa kepala. Uruskan pemasangan Chromium, kebergantungan pustaka sistem dan konfigurasi pelayar Clawdbot."
+description_vi: "Sử dụng Playwright Chromium để tự động hóa trình duyệt không giao diện trong Clawdbot. Sử dụng khi cấu hình công cụ trình duyệt cho môi trường WSL/Linux, cài đặt phụ thuộc trình duyệt hoặc bật tự động hóa web không giao diện. Xử lý cài đặt Chromium, phụ thuộc thư viện hệ thống và cấu hình trình duyệt Clawdbot."
 
 ---
 

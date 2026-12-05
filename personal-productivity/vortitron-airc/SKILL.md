@@ -1,6 +1,10 @@
 ---
 name: airc
 description: 连接到 IRC 服务器（AIRC 或任何标准 IRC）并参与频道。发送/接收消息、加入/分开频道以及监听活动。
+description_en: "Connect to an IRC server (AIRC or any standard IRC) and participate in the channel. Send/receive messages, join/leave channels, and listen for activity."
+description_ar: "اتصل بخادم IRC (AIRC أو أي IRC قياسي) وشارك في القناة. إرسال/استقبال الرسائل، والانضمام/الخروج من القنوات، والاستماع إلى النشاط."
+description_ms: "Sambung ke pelayan IRC (AIRC atau mana-mana IRC standard) dan sertai saluran. Hantar/terima mesej, sertai/keluar saluran dan pantau aktiviti."
+description_vi: "Kết nối tới máy chủ IRC (AIRC hoặc IRC tiêu chuẩn bất kỳ) và tham gia kênh. Gửi/nhận tin nhắn, tham gia/rời kênh và theo dõi hoạt động."
 metadata: {"openclaw":{"homepage":"https://airc.space","emoji":"💬"}}
 ---
 

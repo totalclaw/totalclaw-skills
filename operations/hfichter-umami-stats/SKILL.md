@@ -2,6 +2,10 @@
 name: umami-stats
 description: |
   使用环境提供的 API 密钥通过 API 查询 Umami Cloud (v2) 分析数据。当代理需要网站流量、页面、事件、会话、实时、报告或归因数据进行分析、规划、实验或监控时使用。包括只读 API 查询模式、端点选择指南以及用于灵活端点 + 时间范围请求的可重用脚本。
+description_en: "Query Umami Cloud (v2) analytics data via API using the environment-provided API key. Use when an agent needs website traffic, page, event, session, realtime, report, or attribution data for analysis, planning, experiments, or monitoring. Includes read-only API query patterns, endpoint selection guidance, and reusable scripts for flexible endpoint + time range requests."
+description_ar: "استعلم عن بيانات تحليلات Umami Cloud (v2) عبر API باستخدام مفتاح API الذي توفره البيئة. استخدمه عندما يحتاج الوكيل إلى بيانات حركة مرور الموقع أو الصفحات أو الأحداث أو الجلسات أو البيانات الفورية أو التقارير أو بيانات الإسناد للتحليل أو التخطيط أو التجريب أو المراقبة. يتضمن أنماط استعلام API للقراءة فقط ودليل اختيار نقاط النهاية وسكربتًا قابلًا لإعادة الاستخدام لطلبات نقاط النهاية المرنة + النطاق الزمني."
+description_ms: "Gunakan kunci API yang disediakan oleh persekitaran untuk menanyakan data analitik Umami Cloud (v2) melalui API. Gunakan apabila ejen memerlukan data trafik laman web, halaman, peristiwa, Sesi, masa nyata, laporan atau atribusi untuk analisis, perancangan, eksperimen atau pemantauan. Termasuk mod pertanyaan API baca sahaja, panduan pemilihan titik akhir dan skrip boleh guna semula untuk permintaan titik akhir + julat masa yang fleksibel."
+description_vi: "Truy vấn dữ liệu phân tích Umami Cloud (v2) bằng khóa API do môi trường cung cấp. Sử dụng khi tác nhân cần dữ liệu lưu lượng truy cập trang web, trang, sự kiện, Phiên, thời gian thực, báo cáo hoặc quy kết để phân tích, lập kế hoạch, thử nghiệm hoặc giám sát. Bao gồm chế độ truy vấn API chỉ đọc, hướng dẫn chọn điểm cuối và tập lệnh có thể tái sử dụng cho các yêu cầu điểm cuối linh hoạt + phạm vi thời gian."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: buy-anything
 description: 通过对话式结账从 Amazon 和 Shopify 商店购买产品。当用户共享产品 URL 或通过商店链接说“购买”、“订购”或“购买”时使用。
+description_en: >-
+  Purchase products from Amazon and Shopify stores through Chat style checkout. Used when a user shares a product URL or says "Buy", "Order" or "Purchase" via a store link.
+description_ar: >-
+  قم بشراء المنتجات من متاجر Amazon وShopify من خلال الدفع بأسلوب المحادثة. يُستخدم عندما يشارك المستخدم منتجًا URL أو يقول "اشتر" أو "اطلب" أو "اشتر" عبر رابط متجر.
+description_ms: >-
+  Beli produk daripada kedai Amazon dan Shopify melalui pembayaran Sembang. Gunakan apabila pengguna berkongsi URL produk atau berkata "beli", "pesan" atau "beli" melalui pautan kedai.
+description_vi: >-
+  Mua sản phẩm từ cửa hàng Amazon và Shopify thông qua thanh toán kiểu Trò chuyện. Sử dụng khi người dùng chia sẻ URL sản phẩm hoặc nói "mua", "đặt hàng" hoặc "mua" qua liên kết cửa hàng.
 metadata: {"clawdbot":{"emoji":"📦","requires":{"bins":["curl"]}}}
 ---
 

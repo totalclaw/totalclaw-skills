@@ -2,6 +2,10 @@
 name: web_search
 description: |
   通过 Perplexity 进行 Web 搜索和 URL 获取（默认：sonar，可选：sonar-pro）。在搜索 Web、查找信息、获取 URL 内容或配置 Web 搜索设置时使用。涵盖 web_search 工具（Perplexity direct API）和 web_fetch 工具（HTML 到 markdown 提取）。
+description_en: "Web search and URL fetching via Perplexity (default: sonar, optional: sonar-pro). Use when searching the web, finding information, fetching URL content, or configuring web search settings. Covers the web_search tool (Perplexity direct API) and the web_fetch tool (HTML to markdown extraction)."
+description_ar: "البحث على الويب وجلب URL عبر Perplexity (الافتراضي: sonar، اختياري: sonar-pro). يُستخدم عند البحث على الويب، أو العثور على معلومات، أو جلب محتوى URL، أو تهيئة إعدادات البحث على الويب. يغطي أداة web_search (Perplexity direct API) وأداة web_fetch (استخراج HTML إلى markdown)."
+description_ms: "Carian Web dan pengambilan URL melalui Perplexity (lalai: sonar, pilihan: sonar-pro). Gunakan semasa mencari Web, mendapatkan maklumat, mengambil kandungan URL atau mengkonfigurasi tetapan carian Web. Merangkumi alat web_search (Perplexity direct API) dan alat web_fetch (pengekstrakan HTML ke markdown)."
+description_vi: "Tìm kiếm web và lấy URL qua Perplexity (mặc định: sonar, tùy chọn: sonar-pro). Dùng khi tìm kiếm web, tìm thông tin, lấy nội dung URL hoặc cấu hình cài đặt tìm kiếm web. Bao gồm công cụ web_search (Perplexity direct API) và công cụ web_fetch (trích xuất HTML sang markdown)."
 homepage: https://github.com/aligurelli/clawd/tree/main/skills/web_search
 metadata: {"clawdbot":{"emoji":"🔎"}}
 ---

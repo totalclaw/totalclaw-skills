@@ -1,6 +1,10 @@
 ---
 name: evidenceops
 description: 通过监管链进行法医媒体分类。在接收需要证据级处理、完整性验证和审计跟踪的图像、视频、音频、PDF 或文档时使用。
+description_en: "Forensic media classification via chain of custody. Use when receiving images, videos, audios, PDFs, or documents that require evidence-level processing, integrity verification, and audit trails."
+description_ar: "تصنيف وسائل الإعلام الجنائية عبر سلسلة الحراسة. يُستخدم عند استلام الصور أو مقاطع الفيديو أو التسجيلات الصوتية أو ملفات PDF أو المستندات التي تتطلب معالجة على مستوى الأدلة والتحقق من النزاهة ومسارات التدقيق."
+description_ms: "Klasifikasi media forensik melalui rantaian jagaan. Gunakan apabila menerima imej, video, audio, PDF atau dokumen yang memerlukan pengendalian gred bukti, pengesahan integriti dan jejak audit."
+description_vi: "Phân loại phương tiện pháp y qua chuỗi giám sát. Sử dụng khi nhận hình ảnh, video, âm thanh, PDF hoặc tài liệu cần xử lý cấp bằng chứng, xác minh tính toàn vẹn và theo dõi kiểm toán."
 version: 1.0.0
 author: OpenClaw Community
 metadata:

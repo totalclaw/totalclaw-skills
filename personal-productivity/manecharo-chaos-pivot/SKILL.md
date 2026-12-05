@@ -1,6 +1,10 @@
 ---
 name: chaos-pivot
 description: 防止法学硕士沉没成本推动破碎的解决方案。当代理卡住、循环或反复失败时触发。强制波普证伪矩，然后生成 3 种受限混沌替代方法并选择最佳方法。像设计思维一样循环，直到解决或升级。
+description_en: "Preventing LLM sunk costs from driving broken solutions. Fired when the agent gets stuck, loops, or fails repeatedly. Force Popper falsification moments, then generate 3 restricted chaos alternatives and choose the best one. Loop like design thinking until solved or escalated."
+description_ar: "منع تكاليف LLM الغارقة من دفع الحلول المعطلة. يتم إطلاقه عندما يتعطل الوكيل أو يتكرر أو يفشل بشكل متكرر. فرض لحظات تزييف بوبر، ثم توليد 3 بدائل للفوضى المقيدة واختيار الأفضل. حلقة مثل التفكير التصميمي حتى يتم الحل أو التصعيد."
+description_ms: "Mencegah kos tenggelam LLM mendorong penyelesaian Penyelesaian yang rosak. Dicetuskan apabila ejen tersekat, gelung atau gagal berulang kali. Memaksa momen pemalsuan Popper, kemudian menjana 3 kaedah alternatif kekacauan terhad dan memilih yang terbaik. Berulang seperti reka bentuk pemikiran sehingga selesai atau dinaik taraf."
+description_vi: "Ngăn chặn chi phí chìm của LLM thúc đẩy giải pháp hỏng Giải pháp. Kích hoạt khi agent bị kẹt, lặp lại hoặc thất bại nhiều lần. Buộc mô men phản chứng Popper, sau đó tạo 3 phương pháp thay thế hỗn loạn có giới hạn và chọn phương pháp tốt nhất. Lặp như tư duy thiết kế cho đến khi giải quyết hoặc leo thang."
 
 ---
 

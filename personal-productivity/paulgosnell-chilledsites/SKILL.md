@@ -2,6 +2,10 @@
 name: chilledsites
 version: 1.0.0
 description: 由人工智能驱动的网站生成和部署。在几秒钟内生成、编辑网站并将其部署到 .chilledsites.com。
+description_en: "Artificial Intelligence powered website generation and deployment. Build, edit, and deploy your website to .chilledsites.com in seconds."
+description_ar: "إنشاء ونشر مواقع الويب المدعومة بالذكاء الاصطناعي. قم بإنشاء موقع الويب الخاص بك وتحريره ونشره على .chilledsites.com في ثوانٍ."
+description_ms: "Penjanaan dan penggunaan laman web dikuasakan AI. Jana, edit dan gunakan laman web ke .chilledsites.com dalam beberapa saat."
+description_vi: "Tạo và triển khai website do AI hỗ trợ. Tạo, chỉnh sửa và triển khai website lên .chilledsites.com trong vài giây."
 homepage: https://chilledsites.com
 metadata: {"openclaw":{"emoji":"CS","category":"creative","api_base":"https://api.chilledsites.com","primaryEnv":"CHILLEDSITES_API_KEY","requires":{"env":["CHILLEDSITES_API_KEY","CHILLEDSITES_API_SECRET"]}}}
 ---

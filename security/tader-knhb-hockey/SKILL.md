@@ -1,6 +1,10 @@
 ---
 name: knhb-hockey
 description: 从 KNHB 比赛中心 (hockeyweerelt.nl) 查询荷兰曲棍球比赛日程和结果。在查找荷兰的曲棍球俱乐部、球队、即将举行的比赛或比赛结果时使用。
+description_en: "Check Dutch hockey match schedules and results from the KNHB Match Center (hockeyweerelt.nl). Use when looking up hockey clubs, teams, upcoming matches or match results in the Netherlands."
+description_ar: "تحقق من جداول مباريات الهوكي الهولندية ونتائجها من مركز مباريات KNHB (hockeyweerelt.nl). يُستخدم عند البحث عن أندية الهوكي أو الفرق أو المباريات القادمة أو نتائج المباريات في هولندا."
+description_ms: "Semak jadual dan keputusan perlawanan hoki Belanda daripada KNHB Match Centre (hockeyweerelt.nl). Gunakan apabila mencari kelab hoki, pasukan, perlawanan akan datang atau keputusan perlawanan di Belanda."
+description_vi: "Tra cứu lịch thi đấu và kết quả khúc côn cầu Hà Lan từ KNHB Match Center (hockeyweerelt.nl). Sử dụng khi tìm câu lạc bộ, đội, trận đấu sắp tới hoặc kết quả khúc côn cầu Hà Lan."
 
 ---
 

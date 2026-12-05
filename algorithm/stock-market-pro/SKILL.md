@@ -4,6 +4,10 @@ description: |
   雅虎财经 (yfinance) 支持股票分析技能：报价、基本面、
   ASCII 趋势、高分辨率图表 (RSI/MACD/BB/VWAP/ATR)，以及可选的
   网络附加组件（新闻+浏览器优先选项/流程）。
+description_en: "Yahoo Finance (yfinance)-powered stock analysis skill: quotes, fundamentals, ASCII trends, high-resolution charts (RSI/MACD/BB/VWAP/ATR), and optional web add-ons (news + browser-first options/flows)."
+description_ar: "مهارة تحليل أسهم مدعومة بـ Yahoo Finance (yfinance): عروض الأسعار، والأساسيات، واتجاهات ASCII، ومخططات عالية الدقة (RSI/MACD/BB/VWAP/ATR)، وإضافات شبكية اختيارية (أخبار + خيارات/تدفقات تفضّل المتصفح)."
+description_ms: "Sokongan analisis saham Yahoo Finance (yfinance)Kemahiran: sebut harga, asas, trend ASCII, carta resolusi tinggi (RSI/MACD/BB/VWAP/ATR), serta pilihan tambahan rangkaian (berita + pilihan/ aliran keutamaan pelayar)."
+description_vi: "Kỹ năng phân tích cổ phiếu dựa trên Yahoo Finance (yfinance): báo giá, dữ liệu cơ bản, xu hướng ASCII, biểu đồ độ phân giải cao (RSI/MACD/BB/VWAP/ATR), và tùy chọn tiện ích mạng bổ sung (tin tức + tùy chọn/quy trình ưu tiên trình duyệt)."
 
 ---
 

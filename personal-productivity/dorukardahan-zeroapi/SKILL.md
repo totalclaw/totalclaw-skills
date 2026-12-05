@@ -7,6 +7,14 @@ description: |
   多模型设置、“为此使用 Codex”、“委托给 Gemini”、“路由到
   最佳模型”、代理委派，或者配置了多个 OpenClaw 代理
   提供商。请勿用于单模型对话或一般聊天。
+description_en: >-
+  Route tasks to the best AI model in your paid subscriptions (Claude, ChatGPT, Codex, Gemini, Kimi) via the OpenClaw gateway. Use when the user mentions model routing, multi-model setups, "use Codex for this", "delegate to Gemini", "route to the best model", agent delegation, or has multiple OpenClaw agent providers configured. Do not use for single-model conversations or general chat.
+description_ar: >-
+  توجيه المهام إلى أفضل نموذج ذكاء اصطناعي في اشتراكاتك المدفوعة (Claude، ChatGPT، Codex، Gemini، Kimi) عبر بوابة OpenClaw. استخدمها عندما يذكر المستخدم توجيه النماذج، أو إعدادات متعددة النماذج، أو "استخدم Codex لهذا"، أو "فوّض إلى Gemini"، أو "وجّه إلى أفضل نموذج"، أو تفويض الوكلاء، أو عند إعداد عدة مزودي وكلاء OpenClaw. لا تستخدمها للمحادثات أحادية النموذج أو الدردشة العامة.
+description_ms: >-
+  Halakan tugas kepada model AI terbaik dalam langganan berbayar (Claude, ChatGPT, Codex, Gemini, Kimi) melalui gerbang OpenClaw. Gunakan apabila pengguna menyebut penghalaan model, Tetapan berbilang model, "gunakan Codex untuk ini", "wakilkan kepada Gemini", "halakan ke model terbaik", pendelegasian ejen, atau apabila berbilang pembekal ejen OpenClaw dikonfigurasikan. Jangan gunakan untuk Sembang model tunggal atau sembang umum.
+description_vi: >-
+  Định tuyến tác vụ đến mô hình AI tốt nhất trong gói đăng ký trả phí (Claude, ChatGPT, Codex, Gemini, Kimi) qua cổng OpenClaw. Dùng khi người dùng đề cập định tuyến mô hình, đa mô hình Cài đặt, "dùng Codex cho việc này", "giao cho Gemini", "định tuyến đến mô hình tốt nhất", ủy quyền tác nhân, hoặc đã cấu hình nhiều nhà cung cấp tác nhân OpenClaw. Không dùng cho Trò chuyện một mô hình hoặc trò chuyện thông thường.
 homepage: https://github.com/dorukardahan/ZeroAPI
 user-invocable: true
 compatibility: Requires OpenClaw 2026.2.6+ with at least one AI subscription. Bootstrap budget config requires 2026.2.14+.

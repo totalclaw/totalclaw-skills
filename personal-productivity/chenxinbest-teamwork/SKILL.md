@@ -1,6 +1,10 @@
 ---
 name: "teamwork"
 description: 动态创建和管理 AI 代理团队来执行复杂的任务。当用户请求多代理协作、复杂的项目执行或任务需要专门的角色和协调的工作流程时调用。
+description_en: "Dynamically create and manage teams of AI agents to perform complex tasks. Called when the user requests multi-agent collaboration, complex project execution, or a task that requires dedicated Role and coordinated Workflow processes."
+description_ar: "قم بإنشاء فرق من وكلاء الذكاء الاصطناعي وإدارتها ديناميكيًا لأداء المهام المعقدة. يتم استدعاؤه عندما يطلب المستخدم تعاونًا متعدد الوكلاء، أو تنفيذ مشروع معقد، أو مهمة تتطلب عمليات دور مخصصة وعمليات سير العمل منسقة."
+description_ms: "Cipta dan urus pasukan ejen AI secara dinamik untuk melaksanakan tugasan kompleks. Dipanggil apabila pengguna meminta kerjasama berbilang ejen, pelaksanaan projek yang kompleks atau tugasan yang memerlukan Peranan khusus dan Aliran Kerja yang diselaraskan."
+description_vi: "Tạo và quản lý linh hoạt nhóm đại lý AI để thực hiện các tác vụ phức tạp. Gọi khi người dùng yêu cầu cộng tác đa đại lý, thực thi dự án phức tạp hoặc tác vụ cần Vai trò chuyên biệt và quy trình Quy trình phối hợp."
 
 ---
 

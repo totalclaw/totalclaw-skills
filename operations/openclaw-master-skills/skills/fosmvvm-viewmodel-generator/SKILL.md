@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-viewmodel-generator
 description: Generate FOSMVVM ViewModels for SwiftUI screens, pages, and components. Scaffolds RequestableViewModel, localization bindings, and stub factories.
+description_zh: "为 SwiftUI 屏幕、页面和组件生成 FOSMVVM ViewModel。搭建 RequestableViewModel、本地化绑定和存根工厂。"
+description_ar: "إنشاء ViewModels من FOSMVVM لشاشات SwiftUI وصفحاتها ومكوناتها. يهيّئ RequestableViewModel وربط التعريب ومصانع العناصر البديلة."
+description_ms: "Jana ViewModel FOSMVVM untuk skrin, halaman dan komponen SwiftUI. Menyediakan RequestableViewModel, pengikatan penyetempatan dan kilang stub."
+description_vi: "Tạo ViewModel FOSMVVM cho màn hình, trang và component SwiftUI. Khởi tạo RequestableViewModel, binding bản địa hóa và factory stub."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "🏗️", "os": ["darwin", "linux"]}}
 ---

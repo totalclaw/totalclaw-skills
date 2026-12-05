@@ -2,6 +2,10 @@
 name: evolution-api-v2
 description: |
   通过 Evolution API v2.3 完成 WhatsApp 自动化 - 实例、消息（文本/媒体/投票/列表/按钮/状态）、组、标签、聊天机器人（Typebot/OpenAI/Dify/Flowise/N8N/EvoAI）、webhooks、代理、S3 存储和 Chatwoot 集成
+description_en: "Complete WhatsApp automation via Evolution API v2.3 - instances, messages (text/media/polls/lists/buttons/status), groups, labels, chatbots (Typebot/OpenAI/Dify/Flowise/N8N/EvoAI), webhooks, proxies, S3 storage and Chatwoot integration"
+description_ar: "إتمام أتمتة WhatsApp عبر Evolution API v2.3 — النسخ، الرسائل (نص/وسائط/استطلاعات/قوائم/أزرار/حالات)، المجموعات، الوسوم، روبوتات الدردشة (Typebot/OpenAI/Dify/Flowise/N8N/EvoAI)، webhooks، الوكلاء، تخزين S3 وتكامل Chatwoot"
+description_ms: "Automasi WhatsApp melalui Evolution API v2.3 - instans, mesej (teks/media/undian/senarai/butang/status), kumpulan, tag, chatbot (Typebot/OpenAI/Dify/Flowise/N8N/EvoAI), webhook, proksi, storan S3 dan integrasi Chatwoot"
+description_vi: "Tự động hóa WhatsApp qua Evolution API v2.3 - phiên bản, tin nhắn (văn bản/phương tiện/bình chọn/danh sách/nút/trạng thái), nhóm, thẻ, chatbot (Typebot/OpenAI/Dify/Flowise/N8N/EvoAI), webhooks, proxy, lưu trữ S3 và tích hợp Chatwoot"
 metadata:
   openclaw:
     requires:

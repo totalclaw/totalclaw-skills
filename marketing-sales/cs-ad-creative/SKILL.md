@@ -2,6 +2,14 @@
 name: "ad-creative"
 description: |
   当用户需要生成、迭代或扩展付费广告的广告创意时。当他们说“编写广告文案”、“生成标题”、“创建广告变体”、“批量创意”、“迭代广告”、“广告文案验证”、“RSA 标题”、“元广告文案”、“LinkedIn 广告”或“创意测试”时使用。这是纯粹的创意制作——与付费广告（营销策略）不同。当您需要文案而不是营销活动计划时，请使用广告创意。
+description_en: >-
+  When the user needs to generate, iterate, or scale ad creative for paid advertising. Use when they say "write ad copy", "generate headlines", "create ad variants", "bulk creative", "iterate ads", "ad copy validation", "RSA headlines", "Meta ad copy", "LinkedIn ads", or "creative testing". This is pure creative production — distinct from Paid Ads (marketing strategy). Use Ad Creative when you need copy rather than a campaign plan.
+description_ar: >-
+  عندما يحتاج المستخدم إلى إنشاء أو تكرار أو توسيع المحتوى الإعلاني للإعلانات المدفوعة. تُستخدم عندما يقول "اكتب نصًا إعلانيًا" أو "أنشئ عناوين" أو "أنشئ أشكالًا إعلانية" أو "محتوى إعلاني بكميات كبيرة" أو "كرر الإعلانات" أو "التحقق من النص الإعلاني" أو "عناوين RSA" أو "نص إعلانات Meta" أو "إعلانات LinkedIn" أو "اختبار المحتوى الإعلاني". هذا إنشاء إبداعي بحت — يختلف عن الإعلانات المدفوعة (استراتيجية التسويق). استخدم المحتوى الإعلاني عندما تحتاج إلى نصوص وليس خطة حملة.
+description_ms: >-
+  Apabila pengguna perlu menjana, mengulang atau mengembangkan kreatif iklan untuk pengiklanan berbayar. Gunakan apabila mereka berkata "tulis teks iklan", "jana tajuk", "cipta variasi iklan", "kreatif pukal", "ulang iklan", "pengesahan teks iklan", "tajuk RSA", "teks iklan Meta", "iklan LinkedIn" atau "ujian kreatif". Ini adalah penghasilan kreatif semata-mata - berbeza daripada pengiklanan berbayar (strategi pemasaran). Gunakan kreatif iklan apabila anda memerlukan teks iklan dan bukan pelan kempen pemasaran.
+description_vi: >-
+  Khi người dùng cần tạo, lặp hoặc mở rộng nội dung quảng cáo cho quảng cáo trả phí. Dùng khi họ nói "viết nội dung quảng cáo", "tạo tiêu đề", "tạo biến thể quảng cáo", "nội dung hàng loạt", "lặp quảng cáo", "kiểm chứng nội dung quảng cáo", "tiêu đề RSA", "nội dung quảng cáo Meta", "quảng cáo LinkedIn" hoặc "kiểm thử nội dung sáng tạo". Đây thuần túy là sản xuất nội dung sáng tạo - khác với quảng cáo trả phí (chiến lược tiếp thị). Dùng nội dung quảng cáo khi bạn cần văn bản chứ không phải kế hoạch chiến dịch tiếp thị.
 license: MIT
 metadata:
   version: 1.0.0

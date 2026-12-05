@@ -1,6 +1,10 @@
 ---
 name: apple-media
 description: 通过 pyatv 控制 Apple TV、HomePod 和 AirPlay 设备（扫描、流媒体、播放、音量、导航）。
+description_en: "Control Apple TV, HomePod and AirPlay devices (scan, stream, play, volume, navigation) via pyatv."
+description_ar: "التحكم في أجهزة Apple TV وHomePod وAirPlay (المسح الضوئي والبث والتشغيل وحجم الصوت والتنقل) عبر pyatv."
+description_ms: "Kawal Apple TV, HomePod dan peranti AirPlay melalui pyatv (imbas, penstriman, main, kelantangan, navigasi)."
+description_vi: "Điều khiển Apple TV, HomePod và thiết bị AirPlay qua pyatv (quét, phát trực tuyến, phát, âm lượng, điều hướng)."
 homepage: https://github.com/aaronn/clawd-apple-media-skill
 metadata: {"clawdbot":{"emoji":"🎛️","requires":{"bins":["atvremote"]},"install":[{"id":"pipx","kind":"shell","command":"pipx install pyatv --python python3.13","bins":["atvremote"],"label":"Install pyatv via pipx (Python 3.13)"}]}}
 ---

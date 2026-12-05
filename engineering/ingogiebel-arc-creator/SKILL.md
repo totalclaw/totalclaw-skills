@@ -2,6 +2,10 @@
 name: arc-creator
 description: |
   遵循 nfdi4plants ARC 规范创建并填充注释研究背景 (ARC)。在创建新 ARC、添加研究/分析/工作流程/运行、注释 ISA 元数据、将研究数据组织到 ARC 结构或将 ARC 推送到 DataHUB 时使用。以交互方式引导用户完成所有必需和可选的元数据字段。
+description_en: "Create and populate an Annotated Research Context (ARC) following the nfdi4plants ARC specification. Use when creating a new ARC, adding studies/assays/workflows/runs, annotating ISA metadata, organizing research data into an ARC structure, or pushing an ARC to DataHUB. Interactively guides the user through all required and optional metadata fields."
+description_ar: "إنشاء وتعبئة سياق بحث مشروح (ARC) وفق مواصفة nfdi4plants ARC. يُستخدم عند إنشاء ARC جديد، أو إضافة دراسة/تحليل/سير عمل/تشغيل، أو شرح بيانات ISA الوصفية، أو تنظيم بيانات البحث في بنية ARC، أو دفع ARC إلى DataHUB. يرشد المستخدم تفاعليًا عبر جميع حقول البيانات الوصفية الإلزامية والاختيارية."
+description_ms: "Cipta dan isi Latar Belakang Penyelidikan Beranotasi (ARC) mengikut spesifikasi nfdi4plants ARC. Gunakan semasa mencipta ARC baharu, menambah kajian/analisis/Aliran Kerja/larian, menganotasi metadata ISA, menyusun data penyelidikan ke dalam struktur ARC atau menolak ARC ke DataHUB. Pandu pengguna secara interaktif melalui semua medan metadata wajib dan pilihan."
+description_vi: "Tạo và điền Bối cảnh nghiên cứu có chú thích (ARC) theo chuẩn nfdi4plants ARC. Dùng khi tạo ARC mới, thêm nghiên cứu/phân tích/quy trình/chạy, chú thích siêu dữ liệu ISA, tổ chức dữ liệu nghiên cứu vào cấu trúc ARC hoặc đẩy ARC lên DataHUB. Hướng dẫn người dùng tương tác qua tất cả các trường siêu dữ liệu bắt buộc và tùy chọn."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: footballbin-predictions
 description: 获取由 AI 支持的英超联赛和冠军联赛比赛预测，包括比分、下一个进球和角球。
+description_en: "Get AI-powered predictions for Premier League and Champions League matches, including scores, next goals and corners."
+description_ar: "احصل على تنبؤات مدعومة بالذكاء الاصطناعي لمباريات الدوري الإنجليزي الممتاز ودوري أبطال أوروبا، بما في ذلك النتائج والأهداف التالية والركلات الركنية."
+description_ms: "Dapatkan ramalan perlawanan Liga Perdana Inggeris dan Liga Juara-Juara yang dikuasakan AI, termasuk skor, jaringan seterusnya dan sepakan sudut."
+description_vi: "Lấy dự đoán trận đấu Ngoại hạng Anh và Championship được AI hỗ trợ, bao gồm tỷ số, bàn thắng tiếp theo và phạt góc."
 homepage: https://apps.apple.com/app/footballbin/id6757111871
 publisher: achan
 metadata: {"clawdbot":{"emoji":"⚽","requires":{"bins":["curl","jq"]},"files":["scripts/*"]}}

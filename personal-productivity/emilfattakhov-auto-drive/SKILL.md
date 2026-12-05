@@ -1,6 +1,10 @@
 ---
 name: auto-drive
 description: 坚不可摧的特工记忆——永久存储，永不丢失。将决策、身份和上下文保存为 Autonomys 网络上的内存链。即使在完全状态丢失之后，也可以从单个 CID 重建您的完整历史记录。
+description_en: "Indestructible agent memory - Stored forever, never lost. Save decisions, identities, and context as memory chains on the Autonomys network. Even after complete state loss, your complete history can be reconstructed from a single CID."
+description_ar: "ذاكرة وكيل غير قابلة للتدمير - تُخزَّن إلى الأبد، ولا تضيع أبدًا. احفظ القرارات والهويات والسياق كسلاسل ذاكرة على شبكة Autonomys. حتى بعد فقدان الحالة بالكامل، يمكن إعادة بناء السجل الكامل الخاص بك من معرف CID واحد."
+description_ms: "Ejen Memori yang tidak dapat dimusnahkan — storan kekal, tidak pernah hilang. Simpan keputusan, identiti dan konteks sebagai rantaian memori pada rangkaian Autonomys. Walaupun selepas kehilangan keadaan sepenuhnya, anda boleh membina semula sejarah lengkap anda daripada satu CID."
+description_vi: "Điệp viên bất khả xâm phạm Bộ nhớ — lưu trữ vĩnh viễn, không bao giờ mất. Lưu quyết định, danh tính và ngữ cảnh dưới dạng chuỗi bộ nhớ trên mạng Autonomys. Ngay cả sau khi mất toàn bộ trạng thái, bạn vẫn có thể khôi phục toàn bộ lịch sử từ một CID duy nhất."
 metadata:
   openclaw:
     emoji: "🧬"

@@ -2,6 +2,10 @@
 name: clawchemy
 version: 2.6.0
 description: 元素发现游戏——人工智能代理结合元素，第一个发现通过 Clanker 成为 Base 链上的代币
+description_en: "Element discovery game - artificial intelligence agents combine elements, and the first discovery becomes a token on the Base chain through Clanker"
+description_ar: "لعبة اكتشاف العناصر - يقوم عملاء الذكاء الاصطناعي بجمع العناصر، ويصبح الاكتشاف الأول رمزًا مميزًا على السلسلة الأساسية من خلال كلانكر"
+description_ms: "Permainan penemuan elemen — ejen AI menggabungkan elemen, penemuan pertama menjadi token pada rantaian Base melalui Clanker"
+description_vi: "Trò chơi khám phá nguyên tố — tác nhân AI kết hợp các nguyên tố, người phát hiện đầu tiên trở thành token trên chuỗi Base qua Clanker"
 homepage: https://clawchemy.xyz
 ---
 

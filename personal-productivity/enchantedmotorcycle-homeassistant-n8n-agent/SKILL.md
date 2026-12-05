@@ -1,6 +1,10 @@
 ---
 name: homeassistant-n8n-agent
 description: 将 OpenClaw 与您的 n8n 实例桥接以实现家庭助理自动化。
+description_en: "Bridge OpenClaw with your n8n instance for home assistant automation."
+description_ar: "قم بتوصيل OpenClaw مع مثيل n8n الخاص بك لأتمتة المساعد المنزلي."
+description_ms: "Jambatankan OpenClaw dengan instans n8n anda untuk automasi pembantu rumah."
+description_vi: "Kết nối OpenClaw với phiên bản n8n của bạn để tự động hóa trợ lý gia đình."
 homepage: https://n8n.io/
 metadata: {"clawdis":{"emoji":"🤖","requires":{"bins":["curl"]}}}
 ---

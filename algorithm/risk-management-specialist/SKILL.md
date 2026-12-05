@@ -2,6 +2,10 @@
 name: "risk-management-specialist"
 description: |
   医疗器械风险管理专家在整个产品生命周期中实施 ISO 14971。提供风险分析、风险评估、风险控制、后期制作信息分析。当用户提及风险管理、ISO 14971、风险分析、FMEA、故障树分析、危害识别、风险控制、风险矩阵、效益-风险分析、剩余风险、风险可接受性或上市后风险时使用。
+description_en: "Medical device risk management expert implementing ISO 14971 throughout the product lifecycle. Provides risk analysis, risk assessment, risk control, and post-production information analysis. Use when the user mentions risk management, ISO 14971, risk analysis, FMEA, fault tree analysis, hazard identification, risk control, risk matrix, benefit-risk analysis, residual risk, risk acceptability, or post-market risk."
+description_ar: "خبير إدارة مخاطر الأجهزة الطبية الذي يطبق ISO 14971 عبر دورة حياة المنتج. يقدم تحليل المخاطر وتقييم المخاطر وضبط المخاطر وتحليل معلومات ما بعد الإنتاج. يُستخدم عندما يذكر المستخدم إدارة المخاطر أو ISO 14971 أو تحليل المخاطر أو FMEA أو تحليل شجرة الأعطال أو تحديد المخاطر أو ضبط المخاطر أو مصفوفة المخاطر أو تحليل المنفعة-المخاطر أو المخاطر المتبقية أو مقبولية المخاطر أو مخاطر ما بعد التسويق."
+description_ms: "Pelaksanaan ISO 14971 pengurusan risiko peranti perubatan sepanjang kitaran hayat produk. Menyediakan analisis risiko, penilaian risiko, kawalan risiko, analisis maklumat selepas pengeluaran. Digunakan apabila pengguna menyebut pengurusan risiko, ISO 14971, analisis risiko, FMEA, analisis pokok kegagalan, pengenalpastian bahaya, kawalan risiko, matriks risiko, analisis manfaat-risiko, risiko sisa, kebolehterimaan risiko atau risiko selepas pasaran."
+description_vi: "Triển khai ISO 14971 trong toàn bộ vòng đời sản phẩm quản lý rủi ro thiết bị y tế. Cung cấp phân tích rủi ro, đánh giá rủi ro, kiểm soát rủi ro, phân tích thông tin sau sản xuất. Sử dụng khi người dùng đề cập quản lý rủi ro, ISO 14971, phân tích rủi ro, FMEA, phân tích cây lỗi, nhận diện mối nguy, kiểm soát rủi ro, ma trận rủi ro, phân tích lợi ích-rủi ro, rủi ro còn lại, khả năng chấp nhận rủi ro hoặc rủi ro sau khi ra thị trường."
 
 ---
 

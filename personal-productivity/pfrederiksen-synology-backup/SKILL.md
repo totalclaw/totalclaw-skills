@@ -2,6 +2,10 @@
 name: synology-backup
 description: |
   通过 SMB 将 OpenClaw 工作区、配置和代理数据备份和恢复到 Synology NAS。使用场合：备份工作区文件、从快照恢复、检查备份状态/运行状况或设置自动备份。支持 Tailscale 以实现安全的远程 VPS 到 NAS 连接。
+description_en: "Back up and restore OpenClaw workspaces, configs, and agent data to a Synology NAS via SMB. Use when: backing up workspace files, restoring from a snapshot, checking backup status/health, or setting up automatic backups. Supports Tailscale for secure remote VPS-to-NAS connections."
+description_ar: "نسخ مساحة عمل OpenClaw وإعداداتها وبيانات الوكيل احتياطيًا واستعادتها إلى Synology NAS عبر SMB. حالات الاستخدام: نسخ ملفات مساحة العمل احتياطيًا، والاستعادة من لقطة، وفحص حالة/صحة النسخ الاحتياطي، أو إعداد نسخ احتياطي تلقائي. يدعم Tailscale لاتصال آمن عن بُعد من VPS إلى NAS."
+description_ms: "Sandarkan dan pulihkan OpenClaw Ruang Kerja, konfigurasi dan data ejen ke Synology NAS melalui SMB. Bila digunakan: sandarkan fail Ruang Kerja, pulihkan daripada syot kilat, semak status/kesehatan sandaran atau Tetapan sandaran automatik. Menyokong Tailscale untuk sambungan VPS ke NAS jauh yang selamat."
+description_vi: "Sao lưu và khôi phục OpenClaw Không gian làm việc, cấu hình và dữ liệu tác nhân lên Synology NAS qua SMB. Trường hợp sử dụng: sao lưu tệp Không gian làm việc, khôi phục từ ảnh chụp nhanh, kiểm tra trạng thái/sức khỏe sao lưu hoặc Cài đặt sao lưu tự động. Hỗ trợ Tailscale để kết nối VPS đến NAS từ xa an toàn."
 
 ---
 

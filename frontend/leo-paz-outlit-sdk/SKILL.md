@@ -2,6 +2,10 @@
 name: outlit-sdk
 description: |
   集成 Outlit SDK 以获取代理的客户背景。当用户需要将 Outlit 添加到任何 Web 框架（React、Next.js、Vue、Nuxt、Svelte、Angular、Astro）、服务器运行时（Node.js、Express、Fastify）、桌面应用程序（Tauri、Electron），或者需要 Outlit 事件跟踪、用户身份、同意管理、分析迁移、激活事件、计费生命周期或对现有 Outlit 安装进行故障排除方面的帮助时触发。
+description_en: "Integrate Outlit SDK to get customer context for agents. Triggers when users need to add Outlit to any web framework (React, Next.js, Vue, Nuxt, Svelte, Angular, Astro), server runtime (Node.js, Express, Fastify), desktop app (Tauri, Electron), or need help with Outlit event tracking, user identity, consent management, analytics migration, activation events, billing lifecycle, or troubleshooting an existing Outlit installation."
+description_ar: "دمج Outlit SDK لجلب سياق العملاء للوكيل. يُفعّل عندما يحتاج المستخدم إلى إضافة Outlit إلى أي إطار ويب (React، Next.js، Vue، Nuxt، Svelte، Angular، Astro)، أو وقت تشغيل خادم (Node.js، Express، Fastify)، أو تطبيق سطح مكتب (Tauri، Electron)، أو يحتاج إلى مساعدة في تتبع أحداث Outlit، أو هوية المستخدم، أو إدارة الموافقة، أو ترحيل التحليلات، أو أحداث التنشيط، أو دورة حياة الفوترة، أو استكشاف مشكلات تثبيت Outlit الحالي وإصلاحها."
+description_ms: "Integrasikan Outlit SDK untuk mendapatkan konteks pelanggan ejen. Dicetuskan apabila pengguna perlu menambah Outlit pada mana-mana rangka kerja web (React, Next.js, Vue, Nuxt, Svelte, Angular, Astro), runtime pelayan (Node.js, Express, Fastify), aplikasi desktop (Tauri, Electron), atau memerlukan bantuan dengan penjejakan peristiwa Outlit, identiti pengguna, pengurusan persetujuan, migrasi analitik, peristiwa pengaktifan, kitaran hayat pengebilan atau penyelesaian masalah pemasangan Outlit sedia ada."
+description_vi: "Tích hợp Outlit SDK để lấy bối cảnh khách hàng của tác nhân. Kích hoạt khi người dùng cần thêm Outlit vào bất kỳ framework web nào (React, Next.js, Vue, Nuxt, Svelte, Angular, Astro), runtime máy chủ (Node.js, Express, Fastify), ứng dụng desktop (Tauri, Electron), hoặc cần trợ giúp về theo dõi sự kiện Outlit, nhận dạng người dùng, quản lý đồng ý, di chuyển phân tích, sự kiện kích hoạt, vòng đời thanh toán hoặc khắc phục sự cố cài đặt Outlit hiện có."
 
 ---
 

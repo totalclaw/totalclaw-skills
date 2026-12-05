@@ -2,6 +2,10 @@
 name: meshy-3d-agent
 description: |
   使用 Meshy AI API 生成 3D 模型、纹理、图像、角色、动画并为 3D 打印做好准备。处理 API 密钥检测、任务创建、轮询、下载以及带有切片器集成的完整 3D 打印管道。当用户要求创建 3D 模型、将文本/图像转换为 3D、纹理模型、装备或动画角色、3D 打印模型或与 Meshy API 交互时使用。
+description_en: "Generate 3D models, textures, images, characters, animations, and prepare for 3D printing with Meshy AI API. Handle API key detection, task creation, polling, downloading, and the full 3D printing pipeline with slicer integration. Use when users ask to create 3D models, convert text/images to 3D, texture models, rig or animate characters, 3D print models, or interact with the Meshy API."
+description_ar: "أنشئ نماذج ثلاثية الأبعاد ونسيجًا وصورًا وشخصيات ورسومًا متحركة وجهّزها للطباعة ثلاثية الأبعاد باستخدام Meshy AI API. تعامل مع اكتشاف مفتاح API وإنشاء المهام والاستقصاء والتنزيل وخط أنابيب طباعة ثلاثية الأبعاد كامل مع تكامل التقطيع. يُستخدم عندما يطلب المستخدم إنشاء نموذج ثلاثي الأبعاد أو تحويل نص/صورة إلى ثلاثي الأبعاد أو تنسيج نموذج أو تجهيز/تحريك شخصية أو طباعة نموذج ثلاثي الأبعاد أو التفاعل مع Meshy API."
+description_ms: "Jana model 3D, tekstur, imej, Peranan, animasi dan sediakan untuk percetakan 3D menggunakan Meshy AI API. Kendalikan pengesanan kunci API, penciptaan tugas, pengundian, muat turun dan saluran paip percetakan 3D lengkap dengan integrasi pemotong. Gunakan apabila pengguna meminta untuk mencipta model 3D, menukar teks/imej kepada 3D, tekstur model, rig atau animasi Peranan, model percetakan 3D atau berinteraksi dengan Meshy API."
+description_vi: "Tạo mô hình 3D, kết cấu, hình ảnh, Vai trò, hoạt ảnh và chuẩn bị cho in 3D bằng Meshy AI API. Xử lý phát hiện khóa API, tạo tác vụ, thăm dò, tải xuống và toàn bộ pipeline in 3D với tích hợp slicer. Dùng khi người dùng yêu cầu tạo mô hình 3D, chuyển văn bản/hình ảnh sang 3D, tạo kết cấu mô hình, gắn xương hoặc tạo hoạt ảnh cho Vai trò, mô hình in 3D hoặc tương tác với Meshy API."
 license: MIT-0
 compatibility: Requires Python 3 with requests package. Compatible with OpenClaw and all Agent Skills tools.
 metadata:

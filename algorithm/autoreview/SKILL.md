@@ -1,6 +1,10 @@
 ---
 name: autoreview
 description: 当 ClawHub 在提交、PR 更新、发布或维护者移交之前需要 Codex 审查、自动审查、第二模型审查或最终咨询审查门时使用。
+description_en: "Used when ClawHub requires a Codex review, automated review, second model review, or final advisory review gate before a commit, PR update, release, or maintainer handover."
+description_ar: "يُستخدم عندما يتطلب ClawHub مراجعة Codex، أو مراجعة آلية، أو مراجعة النموذج الثاني، أو بوابة المراجعة الاستشارية النهائية قبل الالتزام، أو تحديث العلاقات العامة، أو الإصدار، أو تسليم المشرف."
+description_ms: "Gunakan apabila ClawHub memerlukan semakan Codex, semakan automatik, semakan model kedua atau gerbang semakan perundingan akhir sebelum commit, kemas kini PR, pelepasan atau serahan penyelenggara."
+description_vi: "Dùng khi ClawHub cần cổng đánh giá Codex, đánh giá tự động, đánh giá mô hình thứ hai hoặc đánh giá tư vấn cuối cùng trước khi gửi, cập nhật PR, phát hành hoặc chuyển giao người bảo trì."
 
 ---
 

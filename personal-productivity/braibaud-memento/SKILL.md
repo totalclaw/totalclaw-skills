@@ -1,6 +1,10 @@
 ---
 name: memento
 description: OpenClaw 代理的本地持久内存。捕获对话，通过法学硕士提取结构化事实，并在每次轮流之前自动回忆相关知识。隐私第一，所有存储的数据都保留在 SQLite 本地。
+description_en: "OpenClaw The agent's local persistent memory. Capture Chat, extract structured facts with LLM and automatically recall relevant knowledge before each turn. Privacy first, all stored data remains local to SQLite."
+description_ar: "الذاكرة المحلية المستمرة لوكلاء OpenClaw. التقط المحادثات واستخرج الحقائق المنظمة باستخدام LLM واسترجع المعرفة ذات الصلة تلقائيًا قبل كل دور. الخصوصية أولاً، تظل جميع البيانات المخزنة محلية على SQLite."
+description_ms: "Memori berterusan tempatan untuk ejen OpenClaw. Menangkap Sembang, mengekstrak fakta berstruktur melalui LLM dan mengingat semula pengetahuan berkaitan secara automatik sebelum setiap giliran. Privasi diutamakan, semua data yang disimpan kekal setempat dalam SQLite."
+description_vi: "Bộ nhớ liên tục cục bộ cho tác nhân OpenClaw. Ghi lại Trò chuyện, trích xuất sự kiện có cấu trúc qua LLM và tự động gợi lại kiến thức liên quan trước mỗi lượt. Ưu tiên quyền riêng tư, mọi dữ liệu lưu trữ đều ở cục bộ SQLite."
 metadata:
   version: "0.6.0"
   author: braibaud

@@ -2,6 +2,10 @@
 name: gmail-cleaner
 description: |
   批量清理和整理 Gmail 帐户。当要求清理 Gmail、删除垃圾邮件、垃圾通讯/促销电子邮件、按发件人批量删除电子邮件、创建标签、设置自动过滤器或从垃圾箱恢复电子邮件时使用。通过 OAuth 令牌文件处理单个或多个 Gmail 帐户。可与任何使用 Gmail API 的 Gmail 帐户配合使用。
+description_en: "Bulk clean up and organize Gmail accounts. Use when asked to clean up Gmail, delete spam, junk newsletters/promotional emails, bulk delete emails by sender, create labels, set up auto-filters, or restore emails from trash. Handles single or multiple Gmail accounts via OAuth token files. Works with any Gmail account that uses Gmail API."
+description_ar: "نظّف ورتّب حساب Gmail دفعة واحدة. يُستخدم عند طلب تنظيف Gmail، أو حذف البريد العشوائي، أو النشرات/العروض الترويجية المزعجة، أو حذف البريد دفعة واحدة حسب المرسل، أو إنشاء تسميات، أو إعداد مرشحات تلقائية، أو استعادة البريد من سلة المهملات. يتعامل مع حساب Gmail واحد أو عدة حسابات عبر ملفات رموز OAuth. يعمل مع أي حساب Gmail يستخدم Gmail API."
+description_ms: "Bersihkan dan susun akaun Gmail secara pukal. Digunakan apabila diminta membersihkan Gmail, memadam e-mel sampah, e-mel spam/promosi, memadam e-mel mengikut penghantar secara pukal, mencipta label, Tetapan penapis automatik atau memulihkan e-mel daripada tong sampah. Mengendalikan satu atau berbilang akaun Gmail melalui fail token OAuth. Boleh digunakan dengan mana-mana akaun Gmail yang menggunakan Gmail API."
+description_vi: "Dọn dẹp và sắp xếp hàng loạt tài khoản Gmail. Dùng khi được yêu cầu dọn dẹp Gmail, xóa thư rác, email rác/quảng cáo, xóa hàng loạt email theo người gửi, tạo nhãn, Cài đặt bộ lọc tự động hoặc khôi phục email từ thùng rác. Xử lý một hoặc nhiều tài khoản Gmail thông qua tệp token OAuth. Có thể dùng với bất kỳ tài khoản Gmail nào sử dụng Gmail API."
 
 ---
 

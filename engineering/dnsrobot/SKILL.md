@@ -1,6 +1,10 @@
 ---
 name: dnsrobot
 description: 通过 dnsrobot.net API 运行 DNS、电子邮件安全、SSL、WHOIS 和网络工具 — 无需 API 密钥
+description_en: "Run DNS, email security, SSL, WHOIS, and networking tools through dnsrobot.net API — no API key required"
+description_ar: "قم بتشغيل DNS وأمن البريد الإلكتروني وSSL وWHOIS وأدوات الشبكات من خلال dnsrobot.net API - لا يلزم وجود مفتاح API"
+description_ms: "Jalankan alat DNS, keselamatan e-mel, SSL, WHOIS dan rangkaian melalui dnsrobot.net API — tanpa kunci API"
+description_vi: "Chạy công cụ DNS, bảo mật email, SSL, WHOIS và mạng qua dnsrobot.net API — không cần API key"
 version: 1.0.0
 metadata.openclaw.requires.bins: [curl]
 emoji: 🌐

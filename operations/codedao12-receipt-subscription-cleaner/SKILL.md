@@ -1,6 +1,10 @@
 ---
 name: receipt-subscription-cleaner
 description: 从收据或电子邮件导出中识别经常性费用和订阅，并生成包含续订日期、价格变化和取消草稿的清晰摘要。当用户想要审核支出而不发起付款或取消时使用。
+description_en: "Identify recurring charges and subscriptions from receipts or email exports and generate clear summaries with renewal dates, price changes, and cancellation drafts. Used when the user wants to review spending without initiating a payment or cancellation."
+description_ar: "حدد الرسوم والاشتراكات المتكررة من الإيصالات أو عمليات تصدير البريد الإلكتروني وقم بإنشاء ملخصات واضحة مع تواريخ التجديد وتغييرات الأسعار ومسودات الإلغاء. يُستخدم عندما يريد المستخدم مراجعة الإنفاق دون بدء الدفع أو الإلغاء."
+description_ms: "Kenal pasti perbelanjaan berulang dan langganan daripada resit atau eksport e-mel, dan jana ringkasan jelas yang merangkumi tarikh pembaharuan, perubahan harga dan draf pembatalan. Digunakan apabila pengguna ingin menyemak perbelanjaan tanpa memulakan pembayaran atau pembatalan."
+description_vi: "Nhận diện chi phí định kỳ và đăng ký từ biên lai hoặc xuất email, tạo bản tóm tắt rõ ràng gồm ngày gia hạn, thay đổi giá và bản nháp hủy. Dùng khi người dùng muốn rà soát chi tiêu mà không phát sinh thanh toán hoặc hủy."
 
 ---
 

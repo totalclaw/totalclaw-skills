@@ -2,6 +2,10 @@
 name: brave-api-search
 description: |
   使用官方 Brave Search API 进行实时网络搜索、自动建议和人工智能驱动的答案。用于搜索文档、事实、时事或任何网络内容。通过引用和查询自动建议支持基于 AI 的答案。需要 BRAVE_SEARCH_API_KEY 和 BRAVE_ANSWERS_API_KEY。
+description_en: "Use the official Brave Search API for real-time web search, autosuggest, and AI-powered answers. Use to search for documentation, facts, current events, or any web content. Supports AI-based answers with citations and query autosuggest. Requires BRAVE_SEARCH_API_KEY and BRAVE_ANSWERS_API_KEY."
+description_ar: "استخدم API Brave Search الرسمي للبحث الفوري على الويب والاقتراحات التلقائية والإجابات المدعومة بالذكاء الاصطناعي. استخدمه للبحث عن الوثائق أو الحقائق أو الأحداث الجارية أو أي محتوى ويب. يدعم الإجابات القائمة على الذكاء الاصطناعي مع الاستشهادات والاقتراحات التلقائية للاستعلامات. يتطلب BRAVE_SEARCH_API_KEY وBRAVE_ANSWERS_API_KEY."
+description_ms: "Gunakan API Brave Search rasmi untuk carian web masa nyata, cadangan automatik dan jawapan dipacu AI. Digunakan untuk mencari dokumentasi, fakta, peristiwa semasa atau sebarang kandungan web. Menyokong jawapan berasaskan AI melalui petikan dan cadangan automatik pertanyaan. Memerlukan BRAVE_SEARCH_API_KEY dan BRAVE_ANSWERS_API_KEY."
+description_vi: "Tìm kiếm web theo thời gian thực, tự động gợi ý và câu trả lời do AI điều khiển bằng API Brave Search chính thức. Dùng để tìm kiếm tài liệu, sự kiện, tin tức thời sự hoặc bất kỳ nội dung web nào. Hỗ trợ câu trả lời dựa trên AI thông qua trích dẫn và tự động gợi ý truy vấn. Yêu cầu BRAVE_SEARCH_API_KEY và BRAVE_ANSWERS_API_KEY."
 license: MIT
 metadata:
   author: Broedkrummen

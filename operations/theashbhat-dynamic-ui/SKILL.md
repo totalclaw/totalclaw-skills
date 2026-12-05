@@ -1,6 +1,10 @@
 ---
 name: dynamic-ui
 description: 使用 HTML 模板和 wkhtmltoimage 将表格、图表、统计数据、卡片和仪表板渲染为图像。
+description_en: "Rendered tables, charts, statistics, cards and dashboards as images using HTML templates and wkhtmltoimage."
+description_ar: "يتم عرض الجداول والمخططات والإحصائيات والبطاقات ولوحات المعلومات كصور باستخدام قوالب HTML وwkhtmltoimage."
+description_ms: "Paparkan jadual, carta, statistik, kad dan papan pemuka sebagai imej menggunakan templat HTML dan wkhtmltoimage."
+description_vi: "Kết xuất bảng, biểu đồ, số liệu thống kê, thẻ và bảng điều khiển thành hình ảnh bằng mẫu HTML và wkhtmltoimage."
 metadata:
   openclaw:
     requires:

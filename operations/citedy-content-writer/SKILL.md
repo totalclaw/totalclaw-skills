@@ -7,6 +7,10 @@ description: |
   为 9 个平台创建社交媒体改编，设置自动化内容
   会议，并管理产品知识库。端到端博客自动驾驶仪。
   由 Citedy 提供支持。
+description_en: "From topic to published blog post in one conversation — generate SEO- and GEO-optimized articles with AI illustrations and voiceovers in 55 languages, create social media adaptations for 9 platforms, set up automated content meetings, and manage a product knowledge base. End-to-end blog autopilot. Powered by Citedy."
+description_ar: "مقالة مدونة من الموضوع إلى النشر في محادثة واحدة — أنشئ مقالات محسّنة لـ SEO وGEO مع رسوم توضيحية بالذكاء الاصطناعي وتعليق صوتي بـ 55 لغة، وأنشئ نسخًا مخصصة لوسائل التواصل الاجتماعي لـ 9 منصات، وأعدّ اجتماعات محتوى مؤتمتة، وأدر قاعدة معرفة المنتج. طيار آلي للمدونات من البداية إلى النهاية. مدعوم من Citedy."
+description_ms: "Catatan blog daripada topik hingga penerbitan dalam satu Sembang - jana artikel dioptimumkan SEO dan GEO dengan ilustrasi AI dan suara latar dalam 55 bahasa, cipta adaptasi media sosial untuk 9 platform, Tetapan kandungan automatik mesyuarat dan urus pangkalan pengetahuan produk. Autopilot blog hujung ke hujung. Dikuasakan oleh Citedy."
+description_vi: "Bài đăng blog từ chủ đề đến xuất bản trong một Trò chuyện - tạo bài viết tối ưu SEO và GEO với hình minh họa AI và giọng đọc ở 55 ngôn ngữ, tạo bản chuyển thể mạng xã hội cho 9 nền tảng, Cài đặt tự động hóa nội dung cuộc họp và quản lý cơ sở tri thức sản phẩm. Chế độ tự động blog đầu-cuối. Được cung cấp bởi Citedy."
 version: "1.0.0"
 author: Citedy
 tags:

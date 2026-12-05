@@ -2,6 +2,13 @@
 name: customer-onboarding
 description: |
   设计并执行客户引导，以促进激活和保留。在为新用户构建入职流程、减少前 30 天内的流失率、缩短价值实现时间或创建入职序列（电子邮件、应用内或手动）时使用。涵盖激活指标、入职步骤设计、减少摩擦以及衡量入职成功。触发“客户入职”、“入职流程”、“用户入职”、“减少早期流失”、“提高激活”、“入职顺序”、“价值实现时间”。
+description_en: >-
+  Design and execute customer onboarding to drive activation and retention. Use when building an onboarding flow for new users, reducing churn in the first 30 days, shortening time-to-value, or creating onboarding sequences (email, in-app, or manual). Covers activation metrics, onboarding step design, friction reduction, and measuring onboarding success. Triggers on "customer onboarding", "onboarding flow", "user onboarding", "reduce early churn", "improve activation", "onboarding sequence", "time to value".
+description_ar: >-
+  تصميم وتنفيذ تأهيل العملاء لتعزيز التنشيط والاحتفاظ. استخدمه عند بناء تدفق تأهيل للمستخدمين الجدد، أو تقليل التسرّب خلال أول 30 يومًا، أو تقصير وقت تحقيق القيمة، أو إنشاء تسلسل تأهيل (بريد إلكتروني، داخل التطبيق أو يدوي). يغطي مقاييس التنشيط، وتصميم خطوات التأهيل، وتقليل الاحتكاك، وقياس نجاح التأهيل. يُفعّل عند "تأهيل العملاء"، "تدفق التأهيل"، "تأهيل المستخدمين"، "تقليل التسرّب المبكر"، "تحسين التنشيط"، "تسلسل التأهيل"، "وقت تحقيق القيمة".
+description_ms: >-
+  Reka bentuk dan laksanakan panduan pelanggan untuk menggalakkan pengaktifan dan pengekalan. Gunakan semasa membina aliran onboarding untuk pengguna baharu, mengurangkan kadar churn dalam 30 hari pertama, memendekkan masa capai nilai atau mencipta jujukan onboarding (e-mel, dalam aplikasi atau manual). Merangkumi metrik pengaktifan, reka bentuk langkah onboarding, pengurangan geseran dan pengukuran kejayaan onboarding. Mencetuskan "onboarding pelanggan", "aliran onboarding", "onboarding pengguna", "kurangkan churn awal", "tingkatkan pengaktifan", "jujukan onboarding", "masa capai nilai".
+description_vi: "Thiết kế và thực thi việc hướng dẫn khách hàng nhằm thúc đẩy kích hoạt và giữ chân. Sử dụng khi xây dựng quy trình tiếp nhận cho người dùng mới, giảm tỷ lệ rời bỏ trong 30 ngày đầu, rút ngắn thời gian đạt giá trị hoặc tạo chuỗi tiếp nhận (email, trong ứng dụng hoặc thủ công). Bao gồm chỉ số kích hoạt, thiết kế các bước tiếp nhận, giảm ma sát và đo lường thành công của việc tiếp nhận. Kích hoạt với 'tiếp nhận khách hàng', 'quy trình tiếp nhận', 'tiếp nhận người dùng', 'giảm rời bỏ sớm', 'tăng kích hoạt', 'chuỗi tiếp nhận', 'thời gian đạt giá trị'."
 
 ---
 

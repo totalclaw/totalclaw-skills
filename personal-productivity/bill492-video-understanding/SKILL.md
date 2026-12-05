@@ -5,6 +5,10 @@ description: |
   Vimeo、Twitter/X、Instagram、1000 多个网站）并获取文字记录、描述和答案
   问题。当要求观看、分析、总结或转录视频或回答时使用
   有关视频内容的问题。触发视频 URL 或涉及视频理解的请求。
+description_en: "Use Google Gemini multimodal AI to analyze videos. Download from any URL (Loom, YouTube, TikTok, Vimeo, Twitter/X, Instagram, 1000+ sites) and get transcripts, descriptions, and answers to questions. Use when asked to watch, analyze, summarize, or transcribe videos or answer questions about video content. Triggers on video URL or requests involving video understanding."
+description_ar: "استخدم Google Gemini متعدد الوسائط لتحليل الفيديو بالذكاء الاصطناعي. نزّل من أي URL (Loom، وYouTube، وTikTok، وVimeo، وTwitter/X، وInstagram، وأكثر من 1000 موقع) واحصل على النصوص والأوصاف والإجابات عن الأسئلة. استخدمه عند طلب مشاهدة فيديو أو تحليله أو تلخيصه أو نسخه، أو الإجابة عن أسئلة حول محتوى الفيديو. يُفعَّل لـ URL الفيديو أو الطلبات التي تتضمن فهم الفيديو."
+description_ms: "Gunakan Google Gemini AI multimodal untuk menganalisis video. Muat turun daripada mana-mana URL (Loom, YouTube, TikTok, Vimeo, Twitter/X, Instagram, lebih 1000 laman web) dan dapatkan transkrip, penerangan dan jawapan kepada soalan. Gunakan apabila diminta menonton, menganalisis, meringkaskan atau mentranskripsikan video atau menjawab soalan tentang kandungan video. Picu pada URL video atau permintaan yang melibatkan pemahaman video."
+description_vi: "Phân tích video bằng AI đa phương thức Google Gemini. Tải xuống từ bất kỳ URL nào (Loom, YouTube, TikTok, Vimeo, Twitter/X, Instagram, hơn 1000 trang web) và nhận bản ghi, mô tả và câu trả lời cho câu hỏi. Sử dụng khi được yêu cầu xem, phân tích, tóm tắt hoặc phiên âm video hoặc trả lời câu hỏi về nội dung video. Kích hoạt cho các yêu cầu về URL video hoặc liên quan đến hiểu video."
 compatibility: "Requires yt-dlp, ffmpeg, and GEMINI_API_KEY environment variable. Python 3.10+ with uv."
 metadata:
   openclaw:

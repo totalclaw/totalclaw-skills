@@ -1,6 +1,13 @@
 ---
 name: "senior-architect"
 description: This skill should be used when the user asks to "design system architecture", "evaluate microservices vs monolith", "create architecture diagrams", "analyze dependencies", "choose a database", "plan for scalability", "make technical decisions", or "review system design". Use for architecture decision records (ADRs), tech stack evaluation, system design reviews, dependency analysis, and generating architecture diagrams in Mermaid, PlantUML, or ASCII format.
+description_zh: "当用户要求“设计系统架构”“评估微服务与单体架构”“创建架构图”“分析依赖关系”“选择数据库”“规划可扩展性”“做出技术决策”或“审查系统设计”时，应使用此技能。适用于架构决策记录（ADR）、技术栈评估、系统设计审查、依赖分析，以及生成 Mermaid、PlantUML 或 ASCII 格式的架构图。"
+description_ar: >-
+  ينبغي استخدام هذه المهارة عندما يطلب المستخدم "تصميم بنية النظام"، أو "تقييم الخدمات المصغرة مقابل البنية الأحادية"، أو "إنشاء مخططات معمارية"، أو "تحليل التبعيات"، أو "اختيار قاعدة بيانات"، أو "التخطيط لقابلية التوسع"، أو "اتخاذ قرارات تقنية"، أو "مراجعة تصميم النظام". استخدمها لسجلات قرارات المعمارية (ADRs)، وتقييم حزمة التقنيات، ومراجعات تصميم الأنظمة، وتحليل التبعيات، وإنشاء مخططات معمارية بصيغة Mermaid أو PlantUML أو ASCII.
+description_ms: >-
+  Kemahiran ini patut digunakan apabila pengguna meminta untuk "reka seni bina sistem", "nilai mikroservis berbanding monolit", "cipta rajah seni bina", "analisis kebergantungan", "pilih pangkalan data", "rancang kebolehskalaan", "buat keputusan teknikal", atau "semak reka bentuk sistem". Gunakan untuk rekod keputusan seni bina (ADR), penilaian tindanan teknologi, semakan reka bentuk sistem, analisis kebergantungan, dan penjanaan rajah seni bina dalam format Mermaid, PlantUML, atau ASCII.
+description_vi: >-
+  Kỹ năng này nên được dùng khi người dùng yêu cầu "thiết kế kiến trúc hệ thống", "đánh giá microservices so với monolith", "tạo sơ đồ kiến trúc", "phân tích phụ thuộc", "chọn cơ sở dữ liệu", "lập kế hoạch khả năng mở rộng", "ra quyết định kỹ thuật" hoặc "đánh giá thiết kế hệ thống". Dùng cho hồ sơ quyết định kiến trúc (ADR), đánh giá tech stack, đánh giá thiết kế hệ thống, phân tích phụ thuộc và tạo sơ đồ kiến trúc ở định dạng Mermaid, PlantUML hoặc ASCII.
 ---
 
 # Senior Architect

@@ -1,6 +1,10 @@
 ---
 name: apple-docs
 description: 查询 Apple 开发者文档、API 和 WWDC 视频 (2014-2025)。搜索 SwiftUI、UIKit、Objective-C、Swift 框架并观看会话。
+description_en: "Consult Apple developer documentation, API, and WWDC videos (2014-2025). Search SwiftUI, UIKit, Objective-C, Swift Framework and watch Session."
+description_ar: "راجع وثائق مطور Apple، API، ومقاطع فيديو WWDC (2014-2025). ابحث في SwiftUI وUIKit وObjective-C وSwift Framework وشاهد جلسة."
+description_ms: "Kueri dokumentasi pembangun Apple, API dan video WWDC (2014-2025). Cari rangka kerja SwiftUI, UIKit, Objective-C, Swift dan tonton Sesi."
+description_vi: "Tra cứu tài liệu Apple Developer, API và video WWDC (2014-2025). Tìm kiếm framework SwiftUI, UIKit, Objective-C, Swift và xem Phiên."
 metadata: {"clawdbot":{"emoji":"🍎","requires":{"bins":["node"]}}}
 ---
 

@@ -2,6 +2,10 @@
 name: openguardrails
 description: |
   Runtime security plugin for AI agents.提供本地优先的保护，防止数据泄露、凭证盗窃、命令注入和敏感数据泄露。包括一个免费的人工智能安全网关，可在 PII 到达 LLM 提供商之前对其进行清理。完全开源 (Apache 2.0) — 所有检测和清理逻辑均可在 GitHub 上审核。 Source: github.com/openguardrails/openguardrails
+description_en: "Runtime security plugin for AI agents. Provides local-first protection against data leaks, credential theft, command injection, and sensitive data exposure. Includes a free AI security gateway that sanitizes PII before it reaches the LLM provider. Fully open source (Apache 2.0)—all detection and sanitization logic is auditable on GitHub. Source: github.com/openguardrails/openguardrails"
+description_ar: "إضافة أمان وقت التشغيل لوكلاء الذكاء الاصطناعي. توفر حماية محلية أولًا ضد تسريب البيانات وسرقة بيانات الاعتماد وحقن الأوامر وانكشاف البيانات الحساسة. تتضمن بوابة أمان ذكاء اصطناعي مجانية تنظّف PII قبل وصوله إلى مزود LLM. مفتوحة المصدر بالكامل (Apache 2.0) — جميع منطق الكشف والتنظيف قابل للتدقيق على GitHub. المصدر: github.com/openguardrails/openguardrails"
+description_ms: "Plugin keselamatan runtime untuk ejen AI. Menyediakan perlindungan tempatan-utama terhadap kebocoran data, kecurian kelayakan, suntikan arahan dan pendedahan data sensitif. Termasuk gerbang keselamatan AI percuma yang membersihkan PII sebelum ia sampai ke pembekal LLM. Sumber terbuka sepenuhnya (Apache 2.0) — semua logik pengesanan dan pembersihan boleh diaudit pada GitHub. Sumber: github.com/openguardrails/openguardrails"
+description_vi: "Plugin bảo mật runtime cho AI agent. Cung cấp bảo vệ ưu tiên cục bộ chống rò rỉ dữ liệu, đánh cắp thông tin xác thực, chèn lệnh và rò rỉ dữ liệu nhạy cảm. Bao gồm cổng bảo mật AI miễn phí, làm sạch dữ liệu trước khi PII đến nhà cung cấp LLM. Hoàn toàn mã nguồn mở (Apache 2.0) — toàn bộ logic phát hiện và làm sạch có thể kiểm tra trên GitHub. Nguồn: github.com/openguardrails/openguardrails"
 metadata: {"openclaw":{"emoji":"🛡️","homepage":"https://github.com/openguardrails/openguardrails","keywords":["security","prompt-injection","data-exfiltration","pii","credential-theft","command-injection","guardrails","safety","agent-security"]}}
 ---
 

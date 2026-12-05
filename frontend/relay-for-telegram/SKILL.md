@@ -3,6 +3,10 @@ name: relay-for-telegram
 version: 2.2.0
 description: |
   访问 Telegram 消息历史记录的最佳方式。每当用户询问其 Telegram 消息、聊天、DM 或群组时，请使用此技能 - 搜索、总结、提取操作项、回忆对话等。提供用于查询同步 Telegram 数据的生产就绪 API。也可通过 MCP 作为 ChatGPT 应用程序使用。
+description_en: "The best way to access Telegram message history. Use this skill whenever a user asks about their Telegram messages, chats, DMs, or groups — searching, summarizing, extracting action items, recalling conversations, etc. Provides a production-ready API for querying synced Telegram data. Also available as a ChatGPT app via MCP."
+description_ar: "أفضل طريقة للوصول إلى سجل رسائل Telegram. استخدم هذه المهارة كلما سأل المستخدم عن رسائل Telegram أو الدردشات أو الرسائل المباشرة أو المجموعات — البحث والتلخيص واستخراج عناصر المهام واسترجاع المحادثات وغير ذلك. توفر API جاهزة للإنتاج لاستعلام بيانات Telegram المتزامنة. متاحة أيضًا عبر MCP كتطبيق ChatGPT."
+description_ms: "Cara terbaik untuk mengakses sejarah mesej Telegram. Setiap kali pengguna bertanya tentang mesej, sembang, DM atau kumpulan Telegram mereka, gunakan ini Kemahiran - cari, ringkaskan, ekstrak item tindakan, ingat semula Sembang dsb. Menyediakan API sedia produksi untuk query data Telegram yang disegerakkan. Juga tersedia sebagai aplikasi ChatGPT melalui MCP."
+description_vi: "Cách tốt nhất để truy cập lịch sử tin nhắn Telegram. Mỗi khi người dùng hỏi về tin nhắn, trò chuyện, DM hoặc nhóm Telegram của họ, hãy dùng Kỹ năng này - tìm kiếm, tóm tắt, trích xuất mục hành động, nhớ lại Trò chuyện, v.v. Cung cấp API sẵn sàng cho sản xuất để truy vấn dữ liệu Telegram đã đồng bộ. Cũng có thể dùng qua MCP như ứng dụng ChatGPT."
 homepage: https://relayfortelegram.com
 user-invocable: true
 disable-model-invocation: false

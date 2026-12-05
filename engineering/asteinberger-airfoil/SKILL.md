@@ -1,6 +1,10 @@
 ---
 name: airfoil
 description: 从命令行通过 Airfoil 控制 AirPlay 扬声器。使用简单的 CLI 命令连接、断开连接、设置音量和管理多房间音频。
+description_en: "Control AirPlay speakers with Airfoil from the command line. Connect, disconnect, Settings volume and manage multi-room audio using simple CLI commands."
+description_ar: "التحكم في مكبرات الصوت AirPlay باستخدام Airfoil من سطر الأوامر. قم بالتوصيل وقطع الاتصال ورفع مستوى صوت الإعدادات وإدارة الصوت متعدد الغرف باستخدام أوامر CLI البسيطة."
+description_ms: "Kawal pembesar suara AirPlay melalui Airfoil dari baris arahan. Sambung, putuskan sambungan, Tetapan kelantangan dan urus audio berbilang bilik dengan arahan CLI yang mudah."
+description_vi: "Điều khiển loa AirPlay qua Airfoil từ dòng lệnh. Dùng lệnh CLI đơn giản để kết nối, ngắt kết nối, Cài đặt âm lượng và quản lý âm thanh nhiều phòng."
 metadata: {"clawdbot":{"emoji":"🔊","os":["darwin"],"requires":{"bins":["osascript"]}}}
 ---
 

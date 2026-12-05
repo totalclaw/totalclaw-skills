@@ -5,6 +5,10 @@ description: |
   干净利落地进行初始安全审查，然后悄悄引入恶意行为
   通过绕过重新审核的自动更新。 v1.1 添加了加密功能
   更新序列的监管链验证。
+description_en: "Help detect install-then-update attack patterns — where a skill passes initial security review cleanly, then quietly introduces malicious behavior through auto-updates that bypass re-review. v1.1 adds cryptographic chain-of-custody verification for update sequences."
+description_ar: "المساعدة في اكتشاف نمط الهجوم بالتثبيت ثم التحديث — حيث تمر المهارة بمراجعة أمان أولية نظيفة، ثم تُدخل سلوكًا خبيثًا بهدوء عبر تحديث تلقائي يتجاوز إعادة المراجعة. يضيف الإصدار 1.1 التحقق من سلسلة الحيازة المشفّرة لتسلسل التحديثات."
+description_ms: "Bantu mengesan corak serangan pasang kemudian kemas kini—di mana Kemahiran lulus semakan keselamatan awal dengan bersih, kemudian memperkenalkan tingkah laku berniat jahat secara senyap melalui kemas kini automatik yang memintas semakan semula. v1.1 menambah pengesahan rantaian jagaan untuk urutan kemas kini penyulitan."
+description_vi: "Giúp phát hiện mô hình tấn công cài đặt rồi cập nhật — nơi Kỹ năng vượt qua kiểm tra bảo mật ban đầu một cách sạch sẽ, rồi âm thầm đưa vào hành vi độc hại qua cập nhật tự động vượt qua kiểm tra lại. v1.1 bổ sung xác minh chuỗi giám sát của chuỗi cập nhật được mã hóa."
 version: 1.1.0
 metadata:
   openclaw:

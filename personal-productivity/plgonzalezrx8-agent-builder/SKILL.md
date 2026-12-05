@@ -2,6 +2,10 @@
 name: agent-builder
 description: |
   端到端构建高性能 OpenClaw 代理。当您想要设计新代理（角色 + 操作规则）并生成所需的 OpenClaw 工作区文件（SOUL.md、IDENTITY.md、AGENTS.md、USER.md、HEARTBEAT.md、可选 MEMORY.md + 内存/YYYY-MM-DD.md）时使用。还用于迭代现有代理的行为、护栏、自治模型、心跳计划和技能名册。
+description_en: "Build high-performance OpenClaw agents end to end. Use when you want to design a new agent (role + operating rules) and generate the required OpenClaw workspace files (SOUL.md, IDENTITY.md, AGENTS.md, USER.md, HEARTBEAT.md, optional MEMORY.md + memory/YYYY-MM-DD.md). Also for iterating on an existing agent's behavior, guardrails, autonomy model, heartbeat schedule and skill roster."
+description_ar: "بناء وكيل OpenClaw عالي الأداء من البداية إلى النهاية. يُستخدم عندما تريد تصميم وكيل جديد (دور + قواعد عمل) وإنشاء ملفات مساحة العمل المطلوبة لـ OpenClaw (SOUL.md وIDENTITY.md وAGENTS.md وUSER.md وHEARTBEAT.md وMEMORY.md اختياري + memory/YYYY-MM-DD.md). يُستخدم أيضاً لتكرار سلوك وكيل موجود وضوابطه ونموذج استقلاليته وجدول نبضه وقائمة مهاراته."
+description_ms: "Bina ejen OpenClaw berprestasi tinggi hujung ke hujung. Gunakan apabila anda ingin mereka bentuk ejen baharu (Peranan + peraturan tindakan) dan menjana fail OpenClaw Ruang Kerja yang diperlukan (SOUL.md, IDENTITY.md, AGENTS.md, USER.md, HEARTBEAT.md, MEMORY.md pilihan + memori/YYYY-MM-DD.md). Juga digunakan untuk mengulang tingkah laku, pagar keselamatan, model autonomi, jadual denyut jantung dan senarai nama Kemahiran ejen sedia ada."
+description_vi: "Xây dựng tác nhân OpenClaw hiệu suất cao đầu cuối. Dùng khi bạn muốn thiết kế tác nhân mới (Vai trò + quy tắc thao tác) và tạo các tệp OpenClaw Không gian làm việc cần thiết (SOUL.md, IDENTITY.md, AGENTS.md, USER.md, HEARTBEAT.md, tùy chọn MEMORY.md + bộ nhớ/YYYY-MM-DD.md). Cũng dùng để lặp lại hành vi, rào chắn, mô hình tự chủ, lịch nhịp tim và danh sách Kỹ năng của tác nhân hiện có."
 
 ---
 

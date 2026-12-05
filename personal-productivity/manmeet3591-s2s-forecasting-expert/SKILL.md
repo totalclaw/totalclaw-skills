@@ -1,6 +1,10 @@
 ---
 name: s2s-model-builder
 description: 基于人工智能的次季节到季节 (S2S) 预测系统的端到端构建器。为 FuXi 风格、FengWu 风格和 AIFS 启发的模型（包括基于 CRPS 的概率训练）生成可运行的 PyTorch 代码。
+description_en: "An end-to-end builder of artificial intelligence-based subseasonal-to-seasonal (S2S) forecasting systems. Generate runnable PyTorch code for FuXi-style, FengWu-style, and AIFS-inspired models (including CRPS-based probabilistic training)."
+description_ar: "أداة إنشاء شاملة لأنظمة التنبؤ الموسمية إلى الموسمية (S2S) القائمة على الذكاء الاصطناعي. قم بإنشاء كود PyTorch قابل للتشغيل للنماذج المستوحاة من نمط FuXi وFengWu وAIFS (بما في ذلك التدريب الاحتمالي القائم على CRPS)."
+description_ms: "Pembina hujung-ke-hujung sistem ramalan sub-musim hingga musim (S2S) berasaskan AI. Menjana kod PyTorch boleh laku untuk model gaya FuXi, gaya FengWu dan ilham AIFS (termasuk latihan probabilistik berasaskan CRPS)."
+description_vi: "Trình tạo đầu-cuối cho hệ thống dự báo cận mùa đến mùa (S2S) dựa trên trí tuệ nhân tạo. Tạo mã PyTorch có thể chạy được cho các mô hình kiểu FuXi, kiểu FengWu và lấy cảm hứng từ AIFS (bao gồm huấn luyện xác suất dựa trên CRPS)."
 metadata:
   clawdbot:
     emoji: "🌎"

@@ -1,6 +1,14 @@
 ---
 name: scamper
 description: 应用 SCAMPER 创造性思维方法来发展想法、调整框架、生成黑客马拉松概念或在遇到困难时突破。当恩佐说“SCAMPER this”、要求开发/扩展一个想法、想要从现有工具中获得黑客马拉松概念、说他被困住或在想法收件箱中处理新想法时使用。
+description_en: >-
+  Apply the SCAMPER creative thinking method to develop ideas, tweak frameworks, generate hackathon concepts, or break through when stuck. Used when Enzo says "SCAMPER this", asks to develop/extend an idea, wants to get a hackathon concept out of existing tools, says he's stuck, or is working on new ideas in his ideas inbox.
+description_ar: >-
+  قم بتطبيق طريقة التفكير الإبداعي SCAMPER لتطوير الأفكار، أو تعديل أطر العمل، أو توليد مفاهيم الهاكاثون، أو الاختراق عندما تكون عالقًا. يُستخدم عندما يقول Enzo "SCAMPER this"، أو يطلب تطوير/توسيع فكرة، أو يريد الحصول على مفهوم hackathon من الأدوات الموجودة، أو يقول إنه عالق، أو يعمل على أفكار جديدة في صندوق أفكاره الوارد.
+description_ms: >-
+  Gunakan kaedah pemikiran kreatif SCAMPER untuk membangunkan idea, menyesuaikan kerangka, menjana konsep hackathon atau melangkaui halangan apabila menghadapi kesukaran. Gunakan apabila Enzo berkata "SCAMPER this", meminta untuk membangunkan/meluaskan idea, mahukan konsep hackathon daripada alat sedia ada, mengatakan dia tersekat atau memproses idea baharu dalam peti masuk idea.
+description_vi: >-
+  Áp dụng phương pháp tư duy sáng tạo SCAMPER để phát triển ý tưởng, điều chỉnh khung, tạo khái niệm hackathon hoặc đột phá khi gặp khó khăn. Dùng khi Enzo nói "SCAMPER this", yêu cầu phát triển/mở rộng một ý tưởng, muốn có khái niệm hackathon từ công cụ hiện có, nói rằng mình bị bế tắc hoặc xử lý ý tưởng mới trong hộp thư ý tưởng.
 
 ---
 

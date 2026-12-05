@@ -1,6 +1,10 @@
 ---
 name: Data Analysis
 description: Turn raw data into decisions with statistical rigor, proper methodology, and awareness of analytical pitfalls.
+description_zh: "以统计严谨性、恰当方法论和对分析陷阱的警觉，将原始数据转化为决策。"
+description_ar: "حوّل البيانات الخام إلى قرارات بدقة إحصائية ومنهجية سليمة ووعي بمزالق التحليل."
+description_ms: "Tukar data mentah kepada keputusan dengan ketelitian statistik, metodologi yang betul, dan kesedaran tentang perangkap analitik."
+description_vi: "Biến dữ liệu thô thành quyết định với độ chặt chẽ thống kê, phương pháp luận phù hợp và nhận thức về các cạm bẫy phân tích."
 ---
 
 ## When to Load

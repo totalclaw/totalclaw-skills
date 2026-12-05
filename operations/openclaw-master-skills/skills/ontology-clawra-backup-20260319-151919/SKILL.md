@@ -1,6 +1,10 @@
 ---
 name: ontology-clawra
 description: Palantir本体论实践版本 v3.5 - **强制执行版**。结构化知识图谱+规则引擎+科学推理方法论。**每次决策/分析前必须使用**。推理结果必须展示详细推理过程：包含用户需求、规则依据ID、规则内容、置信度标注。
+description_en: "Palantir Ontology Practical Version v3.5 - **Enforcement Version**. Structured knowledge graph + rules Engine + scientific reasoning methodology. **Must be used before every decision/analysis**. The inference results must show the detailed reasoning process: including user requirements, rule basis ID, rule content, and confidence annotation."
+description_ar: "Palantir Ontology الإصدار العملي v3.5 - **إصدار الإنفاذ**. الرسم البياني المعرفي المنظم + محرك القواعد + منهجية التفكير العلمي. **يجب استخدامه قبل كل قرار/تحليل**. يجب أن تُظهر نتائج الاستدلال عملية الاستدلال التفصيلية: بما في ذلك متطلبات المستخدم ومعرف أساس القاعدة ومحتوى القاعدة والتعليق التوضيحي للثقة."
+description_ms: "Versi amalan ontologi Palantir v3.5 - **Versi wajib laksana**. Graf pengetahuan berstruktur + peraturan Enjin + metodologi penaakulan saintifik. **Mesti digunakan sebelum setiap keputusan/analisis**. Hasil penaakulan mesti memaparkan proses penaakulan terperinci: termasuk keperluan pengguna, ID asas peraturan, kandungan peraturan, anotasi keyakinan."
+description_vi: "Phiên bản thực hành bản thể luận Palantir v3.5 - **Bản bắt buộc**. Đồ thị tri thức có cấu trúc + quy tắc Công cụ + phương pháp luận suy luận khoa học. **Phải dùng trước mỗi quyết định/phân tích**. Kết quả suy luận phải trình bày quá trình chi tiết: gồm nhu cầu người dùng, ID căn cứ quy tắc, nội dung quy tắc, đánh dấu độ tin cậy."
 
 **强制执行原则（v3.5 新增）**：
 - **所有推理任务，必须首先使用本技能框架**，禁止凭经验输出

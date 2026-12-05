@@ -1,6 +1,10 @@
 ---
 name: scientific-visualization
 description: Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, significance annotations, error bars, colorblind-safe palettes, and specific journal formatting (Nature, Science, Cell). Orchestrates matplotlib/seaborn/plotly with publication styles. For quick exploration use seaborn or plotly directly.
+description_zh: "用于出版级图表的元技能。当创建需要多面板布局、显著性标注、误差线、色盲友好调色板和特定期刊格式（Nature、Science、Cell）的期刊投稿图表时使用。编排 matplotlib/seaborn/plotly 并应用出版风格。如需快速探索，可直接使用 seaborn 或 plotly。"
+description_ar: "مهارة ميتا لإعداد الأشكال الجاهزة للنشر. تُستخدم عند إنشاء أشكال لتقديمها إلى المجلات تتطلب تخطيطات متعددة اللوحات وتعليقات الدلالة وأشرطة الخطأ ولوحات ألوان آمنة لعمى الألوان وتنسيقًا خاصًا بالمجلة (Nature وScience وCell). تنسق matplotlib/seaborn/plotly بأنماط النشر. للاستكشاف السريع استخدم seaborn أو plotly مباشرة."
+description_ms: "Meta-kemahiran untuk rajah sedia terbitan. Gunakan apabila mencipta rajah penyerahan jurnal yang memerlukan susun atur berbilang panel, anotasi kepentingan, bar ralat, palet selamat buta warna dan pemformatan jurnal tertentu (Nature, Science, Cell). Mengorkestrasi matplotlib/seaborn/plotly dengan gaya penerbitan. Untuk penerokaan pantas, gunakan seaborn atau plotly secara langsung."
+description_vi: "Siêu kỹ năng cho các hình minh họa sẵn sàng xuất bản. Dùng khi tạo hình minh họa nộp tạp chí yêu cầu bố cục nhiều bảng, chú thích ý nghĩa, thanh lỗi, bảng màu an toàn cho người mù màu và định dạng tạp chí cụ thể (Nature, Science, Cell). Điều phối matplotlib/seaborn/plotly với phong cách xuất bản. Để khám phá nhanh, dùng trực tiếp seaborn hoặc plotly."
 license: MIT license
 metadata:
     skill-author: K-Dense Inc.

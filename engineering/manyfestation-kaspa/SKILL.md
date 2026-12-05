@@ -3,6 +3,10 @@ name: kaspa-wallet
 description: |
   Kaspa 区块链的简单钱包。发送 KAS、检查余额、生成支付 URI。
   具有 JSON 输出以实现自动化的自助 CLI 钱包。
+description_en: "Simple wallet for the Kaspa blockchain. Send KAS, check balances, generate payment URI. Self-custodial CLI wallet with JSON output for automation."
+description_ar: "محفظة بسيطة لبلوكشين Kaspa. أرسل KAS، وافحص الرصيد، وأنشئ URI للدفع. محفظة CLI ذاتية الخدمة مع مخرجات JSON للأتمتة."
+description_ms: "Dompet ringkas untuk blok rantai Kaspa. Hantar KAS, semak baki, jana URI pembayaran. Dompet layan diri dengan output JSON untuk automasi."
+description_vi: "Ví đơn giản cho blockchain Kaspa. Gửi KAS, kiểm tra số dư, tạo URI thanh toán. Ví tự phục vụ CLI với đầu ra JSON để tự động hóa."
 keywords:
   - kaspa
   - kas

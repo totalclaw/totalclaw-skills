@@ -2,6 +2,10 @@
 name: xy-pubmed-pdf-downloader
 description: |
   从 PubMed Central (PMC) 和 Europe PMC 下载 PDF。当用户需要使用 PMC ID、PubMed URL、PMID 或 DOI 从 PubMed Central 下载开放获取学术论文时使用。支持单次下载和批量下载模式。由 xuyuan0805 创建。
+description_en: "Download PDFs from PubMed Central (PMC) and Europe PMC. Use when the user needs to download open-access academic papers from PubMed Central using a PMC ID, PubMed URL, PMID, or DOI. Supports single and batch download modes. Created by xuyuan0805."
+description_ar: "تنزيل ملفات PDF من PubMed Central (PMC) وEurope PMC. يُستخدم عندما يحتاج المستخدم إلى تنزيل أوراق أكاديمية مفتوحة الوصول من PubMed Central باستخدام معرف PMC أو URL PubMed أو PMID أو DOI. يدعم أوضاع التنزيل الفردي والجماعي. أنشأه xuyuan0805."
+description_ms: "Muat turun PDF daripada PubMed Central (PMC) dan Europe PMC. Gunakan apabila pengguna perlu memuat turun kertas akademik akses terbuka daripada PubMed Central menggunakan ID PMC, ID PubMed URL, PMID atau DOI. Menyokong mod muat turun tunggal dan pukal. Dicipta oleh xuyuan0805."
+description_vi: "Tải PDF từ PubMed Central (PMC) và Europe PMC. Dùng khi người dùng cần tải bài báo học thuật truy cập mở từ PubMed Central bằng PMC ID, PubMed URL, PMID hoặc DOI. Hỗ trợ chế độ tải đơn và tải hàng loạt. Được tạo bởi xuyuan0805."
 
 ---
 

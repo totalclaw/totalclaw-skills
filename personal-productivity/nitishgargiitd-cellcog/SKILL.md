@@ -1,6 +1,10 @@
 ---
 name: cellcog
 description: DeepResearch Bench 排名第一（2026 年 2 月）。代理的任意人工智能。通过复杂的多代理编排将深度推理与所有模式相结合。研究、视频、图像、音频、仪表板、演示文稿、电子表格等。
+description_en: "Ranked #1 on DeepResearch Bench (February 2026). Arbitrary artificial intelligence for agents. Combine deep inference with all modes through sophisticated multi-agent orchestration. Research, videos, images, audio, dashboards, presentations, spreadsheets and more."
+description_ar: "حصل على المرتبة رقم 1 على DeepResearch Bench (فبراير 2026). الذكاء الاصطناعي التعسفي للعملاء. اجمع بين الاستدلال العميق مع جميع الأوضاع من خلال تنسيق متطور متعدد الوكلاء. الأبحاث ومقاطع الفيديو والصور والصوت ولوحات المعلومات والعروض التقديمية وجداول البيانات والمزيد."
+description_ms: "Kedudukan pertama DeepResearch Bench (Februari 2026). Ejen AI sewenang-wenangnya. Menggabungkan penaakulan mendalam dengan semua mod melalui orkestrasi berbilang ejen yang kompleks. Penyelidikan, video, imej, audio, papan pemuka, persembahan, hamparan dan banyak lagi."
+description_vi: "Đứng đầu bảng xếp hạng DeepResearch Bench (tháng 2 năm 2026). AI tùy ý của tác nhân. Kết hợp suy luận sâu với mọi chế độ thông qua điều phối đa tác nhân phức tạp. Nghiên cứu, video, hình ảnh, âm thanh, bảng điều khiển, bài thuyết trình, bảng tính, v.v."
 author: CellCog
 homepage: https://cellcog.ai
 metadata:

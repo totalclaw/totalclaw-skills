@@ -2,6 +2,10 @@
 name: seedance-video-byteplus
 description: |
   使用 BytePlus Seedance API（国际）生成 AI 视频。当用户想要执行以下操作时使用：(1) 根据文本提示生成视频，(2) 根据图像（第一帧、第一帧+最后一帧、参考图像）生成视频，或 (3) 查询/管理视频生成任务。支持 Seedance 1.5 Pro（带音频和草稿模式）、1.0 Pro、1.0 Pro Fast 和 1.0 Lite 型号。
+description_en: "Generate AI videos with BytePlus Seedance API (international). Use when the user wants to: (1) generate video from a text prompt, (2) generate video from images (first frame, first frame + last frame, reference image), or (3) query/manage video generation tasks. Supports Seedance 1.5 Pro (with audio and draft mode), 1.0 Pro, 1.0 Pro Fast, and 1.0 Lite models."
+description_ar: "استخدم BytePlus Seedance API (الدولي) لتوليد فيديو بالذكاء الاصطناعي. استخدمه عندما يريد المستخدم: (1) توليد فيديو من وصف نصي، (2) توليد فيديو من صورة (الإطار الأول، الإطار الأول+الإطار الأخير، صورة مرجعية)، أو (3) الاستعلام عن مهام توليد الفيديو وإدارتها. يدعم طرازات Seedance 1.5 Pro (مع الصوت ووضع المسودة)، و1.0 Pro، و1.0 Pro Fast، و1.0 Lite."
+description_ms: "Jana video AI menggunakan BytePlus Seedance API (antarabangsa). Gunakan apabila pengguna ingin: (1) menjana video daripada gesaan teks, (2) menjana video daripada imej (bingkai pertama, bingkai pertama+bingkai terakhir, imej rujukan), atau (3) menyemak/mengurus tugas penjanaan video. Menyokong model Seedance 1.5 Pro (dengan audio dan mod draf), 1.0 Pro, 1.0 Pro Fast dan 1.0 Lite."
+description_vi: "Tạo video AI bằng BytePlus Seedance API (quốc tế). Sử dụng khi người dùng muốn: (1) tạo video từ lời nhắc văn bản, (2) tạo video từ hình ảnh (khung đầu, khung đầu+khung cuối, hình ảnh tham chiếu), hoặc (3) truy vấn/quản lý tác vụ tạo video. Hỗ trợ các mẫu Seedance 1.5 Pro (có âm thanh và chế độ nháp), 1.0 Pro, 1.0 Pro Fast và 1.0 Lite."
 version: 1.0.0
 category: file-generation
 argument-hint: "[text prompt or task ID]"

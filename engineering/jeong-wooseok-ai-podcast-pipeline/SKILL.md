@@ -3,6 +3,10 @@ name: ai-podcast-pipeline
 version: 0.1.5
 description: |
   从 QuickView 趋势笔记创建韩国 AI 播客包。用于双主机脚本编写（Callie × Nick）、Gemini 多扬声器 TTS 音频生成、字幕定时/渲染修复、缩略图+MP4 打包以及 YouTube 标题/描述输出。支持完整版（15~20 分钟）和压缩版（5~7 分钟）。
+description_en: "Create Korean AI podcast packs from QuickView trending notes. Used for two-host scripting (Callie × Nick), Gemini multi-speaker TTS audio generation, subtitle timing/rendering fixes, thumbnail + MP4 packaging, and YouTube title/description output. Supports full version (15–20 min) and condensed version (5–7 min)."
+description_ar: "إنشاء حزمة بودكاست كورية بالذكاء الاصطناعي من ملاحظات QuickView الرائجة. يُستخدم لكتابة نصوص ثنائية المضيف (Callie × Nick)، إنشاء صوت TTS متعدد المتحدثين Gemini، إصلاح توقيت/عرض الترجمة، تغليف الصورة المصغرة+MP4 وإخراج عنوان/وصف YouTube. يدعم النسخة الكاملة (15~20 دقيقة) والنسخة المضغوطة (5~7 دقائق)."
+description_ms: "Cipta pakej podcast AI Korea daripada nota trend QuickView. Untuk penulisan skrip dua hos (Callie × Nick), penjanaan audio TTS berbilang pembesar suara Gemini, pembetulan pemasaan/penyampaian sari kata, pembungkusan thumbnail+MP4 serta output tajuk/penerangan YouTube. Menyokong versi penuh (15~20 minit) dan versi padat (5~7 minit)."
+description_vi: "Tạo gói podcast AI Hàn Quốc từ ghi chú xu hướng QuickView. Dùng để viết kịch bản hai người dẫn (Callie × Nick), tạo âm thanh TTS nhiều loa Gemini, sửa căn thời gian/kết xuất phụ đề, đóng gói ảnh thu nhỏ+MP4 và xuất tiêu đề/mô tả YouTube. Hỗ trợ bản đầy đủ (15~20 phút) và bản rút gọn (5~7 phút)."
 
 ---
 

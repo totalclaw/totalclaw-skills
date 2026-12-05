@@ -18,6 +18,10 @@ env:
     - OPENEXEC_ALLOWED_ACTIONS
     - OPENEXEC_DB_URL
 description: 具有固定依赖项的源分布式确定性执行服务。仅使用签名的批准工件（ClawShield 模式）运行并发出可验证的收据。不执行出站 HTTP 或治理调用。不会发生运行时包安装或动态下载。
+description_en: "Source distributed deterministic execution service with fixed dependencies. Run and issue verifiable receipts using only signed approval artifacts (ClawShield mode). No outbound HTTP or governance calls are performed. No runtime package installation or dynamic download occurs."
+description_ar: "خدمة التنفيذ الحتمية الموزعة من المصدر مع التبعيات الثابتة. قم بتشغيل وإصدار إيصالات يمكن التحقق منها باستخدام عناصر الموافقة الموقعة فقط (وضع ClawShield). لم يتم إجراء أي مكالمات صادرة HTTP أو مكالمات إدارية. لا يحدث أي تثبيت لحزمة وقت التشغيل أو التنزيل الديناميكي."
+description_ms: "Perkhidmatan pelaksanaan deterministik teragih sumber dengan kebergantungan tetap. Berjalan hanya menggunakan artifak kelulusan bertandatangan (mod ClawShield) dan mengeluarkan resit yang boleh disahkan. Tidak melaksanakan HTTP keluar atau panggilan tadbir urus. Tiada pemasangan pakej masa jalan atau muat turun dinamik berlaku."
+description_vi: "Dịch vụ thực thi tất định phân tán nguồn với phụ thuộc cố định. Chỉ chạy với các tạo tác được phê duyệt có chữ ký (chế độ ClawShield) và phát hành biên lai có thể xác minh. Không thực hiện HTTP gửi đi hoặc lệnh gọi quản trị. Không xảy ra cài đặt gói hoặc tải xuống động khi chạy."
 
 ---
 

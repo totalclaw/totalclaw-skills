@@ -1,6 +1,10 @@
 ---
 name: bitkit-cli
 description: 面向代理商的比特币闪电支付 CLI。最低的 LSP 费用。具有 LNURL、输入退出代码、JSON 信封输出、加密消息传递和守护程序模式的自助钱包。
+description_en: "Bitcoin Lightning Payments for Agents CLI. Lowest LSP fees. Self-service wallet with LNURL, input exit code, JSON envelope output, encrypted messaging and daemon mode."
+description_ar: "مدفوعات البيتكوين السريعة للوكلاء CLI. أقل رسوم LSP. محفظة الخدمة الذاتية مع LNURL، رمز الخروج المدخل، JSON إخراج المغلف، والرسائل المشفرة ووضع البرنامج الخفي."
+description_ms: "CLI pembayaran kilat Bitcoin untuk broker. Yuran LSP terendah. Dompet layan diri dengan LNURL, kod keluar input, output sampul JSON, pemesejan disulitkan dan mod daemon."
+description_vi: "CLI thanh toán Lightning Bitcoin cho đại lý. Phí LSP thấp nhất. Ví tự phục vụ với LNURL, mã thoát đầu vào, đầu ra phong bì JSON, nhắn tin mã hóa và chế độ daemon."
 version: 0.2.0
 metadata:
   clawdbot:

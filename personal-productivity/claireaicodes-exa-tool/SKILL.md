@@ -1,6 +1,10 @@
 ---
 name: exa-tool
 description: Exa MCP 集成用于高级搜索、研究和爬行。
+description_en: "Exa MCP integration for advanced searching, research, and crawling."
+description_ar: "تكامل Exa MCP للبحث المتقدم والبحث والزحف."
+description_ms: "Integrasi Exa MCP untuk carian lanjutan, penyelidikan dan merangkak."
+description_vi: "Exa MCP tích hợp cho tìm kiếm, nghiên cứu và thu thập nâng cao."
 homepage: https://exa.ai
 metadata:
   {

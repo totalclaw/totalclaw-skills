@@ -1,6 +1,10 @@
 ---
 name: twitter-agent-skill
 description: 适用于 OpenClaw 代理的基于 Cookie 的 Twitter/X 自动化工具包（时间线、通知、发布、关注操作）。
+description_en: "Cookie-based Twitter/X automation toolkit (timeline, notifications, posts, follow actions) for the OpenClaw agent."
+description_ar: "مجموعة أدوات أتمتة Twitter/X المستندة إلى ملفات تعريف الارتباط (المخطط الزمني والإشعارات والمنشورات وإجراءات المتابعة) لوكيل OpenClaw."
+description_ms: "Kit alat automasi Twitter/X berasaskan kuki untuk ejen OpenClaw (garis masa, pemberitahuan, siaran, tindakan ikut)."
+description_vi: "Bộ công cụ tự động hóa Twitter/X dựa trên cookie cho tác nhân OpenClaw (dòng thời gian, thông báo, đăng bài, thao tác theo dõi)."
 metadata:
   openclaw:
     emoji: "🐦"

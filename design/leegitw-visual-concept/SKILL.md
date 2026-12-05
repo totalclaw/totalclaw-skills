@@ -2,6 +2,10 @@
 name: visual-concept
 version: 1.0.1
 description: 将技术见解转化为视觉概念指南——符号图像、色彩弧线和视频创意方向
+description_en: "Translate technical insights into visual concept guides – symbolic imagery, color arcs and video creative direction"
+description_ar: "ترجمة الرؤى الفنية إلى أدلة مفاهيمية مرئية - الصور الرمزية، وأقواس الألوان، والتوجيه الإبداعي للفيديو"
+description_ms: "Tukar pandangan teknikal kepada panduan konsep visual — imejan simbolik, lengkok warna dan arah idea video"
+description_vi: "Chuyển hiểu biết kỹ thuật thành hướng dẫn khái niệm trực quan — hình ảnh biểu tượng, cung màu và định hướng ý tưởng video"
 author: Live Neon <hello@liveneon.ai>
 homepage: https://github.com/live-neon/skills/tree/main/creative/visual-concept
 repository: leegitw/visual-concept

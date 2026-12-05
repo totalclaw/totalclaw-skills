@@ -1,6 +1,10 @@
 ---
 name: manifest
 description: "适用于 OpenClaw 的智能 LLM 路由器。通过将每个请求路由到正确的模型，最多可节省 70%。无需编码。"
+description_en: "Smart LLM Router for OpenClaw. Save up to 70% by routing every request to the correct model. No coding required."
+description_ar: "جهاز التوجيه الذكي LLM لـ OpenClaw. وفر ما يصل إلى 70% عن طريق توجيه كل طلب إلى النموذج الصحيح. لا يوجد ترميز مطلوب."
+description_ms: "Penghala LLM pintar untuk OpenClaw. Jimat sehingga 70% dengan menghalakan setiap permintaan ke model yang betul. Tiada pengekodan diperlukan."
+description_vi: "Bộ định tuyến LLM thông minh cho OpenClaw. Tiết kiệm tới 70% bằng cách định tuyến mỗi yêu cầu đến đúng mô hình. Không cần mã hóa."
 metadata: {"openclaw":{"requires":{"bins":["openclaw"]},"primaryEnv":"MANIFEST_API_KEY","homepage":"https://github.com/mnfst/manifest"}}
 ---
 

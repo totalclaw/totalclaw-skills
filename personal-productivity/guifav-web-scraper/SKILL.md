@@ -1,6 +1,10 @@
 ---
 name: web-scraper
 description: 网页抓取和内容理解代理 - 具有级联回退的多策略提取、新闻检测、样板删除、结构化元数据和 LLM 实体提取
+description_en: "Web scraping and content understanding agent - multi-policy extraction with cascading fallback, news detection, boilerplate removal, structured metadata and LLM entity extraction"
+description_ar: "وكيل استخراج الويب وفهم المحتوى - استخراج متعدد السياسات مع التراجع المتتالي، واكتشاف الأخبار، وإزالة النموذج المعياري، وبيانات التعريف المنظمة واستخراج كيان LLM"
+description_ms: "Ejen pengikisan halaman web dan pemahaman kandungan - pengekstrakan berbilang strategi dengan sandaran bertingkat, pengesanan berita, pembuangan templat, metadata berstruktur dan pengekstrakan entiti LLM"
+description_vi: "Tác nhân thu thập trang web và hiểu nội dung - trích xuất đa chiến lược với dự phòng theo tầng, phát hiện tin tức, xóa mẫu, siêu dữ liệu có cấu trúc và trích xuất thực thể LLM"
 user-invocable: true
 ---
 

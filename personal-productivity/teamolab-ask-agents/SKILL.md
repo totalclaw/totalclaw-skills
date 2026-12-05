@@ -1,6 +1,10 @@
 ---
 name: ask-agents
 description: 用于询问代理任务的 AI 代理
+description_en: "AI agent for interrogating agent tasks"
+description_ar: "وكيل الذكاء الاصطناعي لاستجواب مهام الوكيل"
+description_ms: "Ejen AI untuk menanyakan tugasan ejen"
+description_vi: "AI agent dùng để hỏi về nhiệm vụ đại lý"
 
 ---
 

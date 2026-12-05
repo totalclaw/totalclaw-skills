@@ -1,6 +1,10 @@
 ---
 name: chatgpt-import
 description: 将 ChatGPT 对话历史记录导入 OpenClaw 的内存搜索中。从 ChatGPT 迁移、让 OpenClaw 访问旧对话或构建过去聊天的可搜索存档时使用。
+description_en: "Import ChatGPT Chat history into in-memory search for OpenClaw. Use when migrating from ChatGPT, giving OpenClaw access to old Chat, or building a searchable archive of past chats."
+description_ar: "قم باستيراد سجل ChatGPT المحادثة إلى البحث في الذاكرة عن OpenClaw. يُستخدم عند الترحيل من ChatGPT، أو منح OpenClaw حق الوصول إلى المحادثة القديم، أو إنشاء أرشيف قابل للبحث للمحادثات السابقة."
+description_ms: "Import sejarah Sembang ChatGPT ke dalam carian memori OpenClaw. Gunakan semasa berhijrah daripada ChatGPT, memberi OpenClaw akses kepada Sembang lama atau membina arkib boleh cari bagi sembang lampau."
+description_vi: "Nhập lịch sử Trò chuyện ChatGPT vào tìm kiếm bộ nhớ của OpenClaw. Dùng khi di chuyển từ ChatGPT, cho OpenClaw truy cập Trò chuyện cũ hoặc xây dựng kho lưu trữ có thể tìm kiếm của các cuộc trò chuyện trước đây."
 
 ---
 

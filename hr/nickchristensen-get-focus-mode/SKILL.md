@@ -1,6 +1,10 @@
 ---
 name: get-focus-mode
 description: 获取当前 macOS 焦点模式
+description_en: "Get the current macOS focus mode"
+description_ar: "احصل على وضع التركيز الحالي macOS"
+description_ms: "Dapatkan mod fokus macOS semasa"
+description_vi: "Lấy chế độ tập trung macOS hiện tại"
 
 ---
 

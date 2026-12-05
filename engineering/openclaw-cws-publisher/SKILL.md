@@ -2,6 +2,14 @@
 name: openclaw-cws-publisher
 description: |
   OpenClaw CWS Publisher 是一项公共 ClawHub Chrome Web Store 发布者技能。当用户说“Chrome Web Store 发布者”、“扩展发布发布者”、“CWS 发布者”，或者想要使用 CWS 包、列表、设计、本地 E2E、最新 Chrome、竞争对手、泄漏、GitHub 和 ClawHub 门来打包和强化 Chrome 扩展时，请使用它。
+description_en: >-
+  OpenClaw CWS Publisher is a public ClawHub Chrome Web Store publisher skill. Use it when the user says "Chrome Web Store publisher", "extension publishing publisher", "CWS publisher", or wants to package and harden a Chrome extension using CWS packaging, listing, design, local E2E, latest Chrome, competitors, leaks, GitHub, and ClawHub gates.
+description_ar: >-
+  OpenClaw CWS Publisher هي مهارة ناشر عامة في ClawHub لمتجر Chrome الإلكتروني. استخدمها عندما يقول المستخدم "ناشر متجر Chrome الإلكتروني" أو "ناشر نشر الإضافات" أو "ناشر CWS"، أو عندما يريد حزم وتقوية إضافة Chrome باستخدام حزمة CWS والقوائم والتصميم وE2E المحلي وأحدث Chrome والمنافسين والتسريبات و GitHub وبوابات ClawHub.
+description_ms: >-
+  OpenClaw CWS Publisher ialah Kemahiran penerbit Chrome Web Store ClawHub awam. Gunakan apabila pengguna menyebut "Chrome Web Store publisher", "extension publishing publisher", "CWS publisher", atau ingin membungkus dan mengukuhkan sambungan Chrome menggunakan pakej CWS, senarai, reka bentuk, E2E setempat, Chrome terkini, pesaing, kebocoran, GitHub dan gerbang ClawHub.
+description_vi: >-
+  OpenClaw CWS Publisher là một nhà xuất bản Chrome Web Store công khai của ClawHub Kỹ năng. Dùng khi người dùng nói "nhà xuất bản Chrome Web Store", "nhà xuất bản phát hành tiện ích", "nhà xuất bản CWS", hoặc muốn đóng gói và tăng cường tiện ích Chrome bằng gói CWS, danh sách, thiết kế, E2E cục bộ, Chrome mới nhất, đối thủ, rò rỉ, GitHub và cổng ClawHub.
 version: 0.3.2
 homepage: https://github.com/zack-dev-cm/openclaw-cws-publisher
 license: MIT

@@ -1,6 +1,10 @@
 ---
 name: worldbook
 description: AI 的知识库 CLI - 查询和管理 AI 代理的世界知识。当用户想要搜索知识、添加知识源或与世界书知识库交互时使用。这是一种 CLI 优先的方法，将 AI 代理视为一等公民。
+description_en: "AI's Knowledge Base CLI - Query and manage an AI agent's world knowledge. Used when the user wants to search for knowledge, add a knowledge source, or interact with the World Book knowledge base. This is a CLI-first approach that treats AI agents as first-class citizens."
+description_ar: "قاعدة معارف الذكاء الاصطناعي CLI - الاستعلام عن المعرفة العالمية لوكيل الذكاء الاصطناعي وإدارتها. يُستخدم عندما يريد المستخدم البحث عن المعرفة، أو إضافة مصدر معرفة، أو التفاعل مع قاعدة معارف الكتاب العالمي. هذا هو النهج الأول CLI الذي يعامل عملاء الذكاء الاصطناعي كمواطنين من الدرجة الأولى."
+description_ms: "Pangkalan pengetahuan AI CLI - Menany dan mengurus pengetahuan dunia ejen AI. Digunakan apabila pengguna ingin mencari pengetahuan, menambah sumber pengetahuan atau berinteraksi dengan pangkalan pengetahuan world book. Ini ialah pendekatan mengutamakan CLI yang menganggap ejen AI sebagai warganegara kelas pertama."
+description_vi: "Cơ sở tri thức AI CLI - Truy vấn và quản lý tri thức thế giới của tác nhân AI. Dùng khi người dùng muốn tìm kiếm tri thức, thêm nguồn tri thức hoặc tương tác với cơ sở tri thức sách thế giới. Đây là phương pháp ưu tiên CLI, coi tác nhân AI là công dân hạng nhất."
 
 ---
 

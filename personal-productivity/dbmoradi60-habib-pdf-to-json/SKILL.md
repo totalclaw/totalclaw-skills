@@ -2,6 +2,10 @@
 slug: "pdf-to-structured"
 display_name: "PDF To Structured"
 description: 从施工 PDF 中提取结构化数据。将规格、BOM、明细表和报告从 PDF 转换为 Excel/CSV/JSON。对扫描文档使用 OCR，对本机 PDF 使用 pdfplumber。
+description_en: "Extract structured data from construction PDFs. Convert specifications, BOMs, schedules and reports from PDF to Excel/CSV/JSON. Use OCR for scanned documents and pdfplumber for native PDFs."
+description_ar: "استخراج البيانات المنظمة من ملفات PDF الخاصة بالبناء. تحويل المواصفات وقوائم مكونات الصنف والجداول والتقارير من PDF إلى Excel/CSV/JSON. استخدم OCR للمستندات الممسوحة ضوئيًا وpdfplumber لملفات PDF الأصلية."
+description_ms: "Ekstrak data berstruktur daripada PDF pembinaan. Tukar spesifikasi, BOM, jadual terperinci dan laporan daripada PDF kepada Excel/CSV/JSON. Gunakan OCR untuk dokumen imbas dan pdfplumber untuk PDF asli."
+description_vi: "Trích xuất dữ liệu có cấu trúc từ PDF xây dựng. Chuyển đổi thông số kỹ thuật, BOM, bảng kê và báo cáo từ PDF sang Excel/CSV/JSON. Dùng OCR cho tài liệu quét và pdfplumber cho PDF gốc."
 
 ---
 

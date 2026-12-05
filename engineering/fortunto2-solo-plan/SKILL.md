@@ -2,6 +2,14 @@
 name: solo-plan
 description: |
   探索代码库并通过文件级任务分解创建规范+分阶段实施计划。当用户说“计划此功能”、“创建实施计划”、“编写规范”、“作战计划”或描述功能/错误/重构时使用。零问题——研究代码。请勿用于想法验证（使用/validate）或执行（使用/build）。
+description_en: >-
+  Explore the codebase and create a spec + phased implementation plan through file-level task breakdown. Use when the user says "plan this feature", "create an implementation plan", "write a spec", "battle plan", or describes a feature/bug/refactor. Zero questions—research the code. Do not use for idea validation (use /validate) or execution (use /build).
+description_ar: >-
+  استكشف قاعدة الكود وأنشئ مواصفة + خطة تنفيذ مرحلية عبر تفكيك المهام على مستوى الملفات. يُستخدم عندما يقول المستخدم "خطط لهذه الميزة"، "أنشئ خطة تنفيذ"، "اكتب مواصفة"، "خطة المعركة"، أو يصف ميزة/خطأ/إعادة هيكلة. صفر أسئلة — ابحث في الكود. لا يُستخدم للتحقق من الأفكار (استخدم /validate) أو التنفيذ (استخدم /build).
+description_ms: >-
+  Terokai pangkalan kod dan cipta spesifikasi + pelan pelaksanaan berperingkat melalui pemecahan tugas peringkat fail. Gunakan apabila pengguna berkata "rancang ciri ini", "cipta pelan pelaksanaan", "tulis spesifikasi", "pelan operasi" atau menerangkan ciri/pepijat/refaktor. Sifar isu—kaji kod. Jangan gunakan untuk pengesahan idea (guna /validate) atau pelaksanaan (guna /build).
+description_vi: >-
+  Khám phá cơ sở mã và tạo đặc tả + kế hoạch triển khai theo giai đoạn thông qua phân rã nhiệm vụ cấp tệp. Dùng khi người dùng nói "lập kế hoạch tính năng này", "tạo kế hoạch triển khai", "viết đặc tả", "kế hoạch tác chiến" hoặc mô tả tính năng/lỗi/tái cấu trúc. Không vấn đề—nghiên cứu mã. Không dùng để xác thực ý tưởng (dùng /validate) hoặc thực thi (dùng /build).
 license: MIT
 metadata:
   author: fortunto2

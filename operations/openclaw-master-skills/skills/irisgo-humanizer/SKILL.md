@@ -1,6 +1,13 @@
 ---
 name: humanizer
 description: Remove AI writing patterns based on Wikipedia's "Signs of AI writing" research. 24 pattern detection and rewriting rules for making AI-generated text sound natural.
+description_zh: "基于维基百科“AI 写作迹象”研究，移除 AI 写作模式。24 条模式检测和重写规则，使 AI 生成的文本听起来自然。"
+description_ar: >-
+  إزالة أنماط الكتابة بالذكاء الاصطناعي استنادًا إلى بحث ويكيبيديا "علامات الكتابة بالذكاء الاصطناعي". 24 قاعدة لكشف الأنماط وإعادة الصياغة لجعل النص المولّد بالذكاء الاصطناعي يبدو طبيعيًا.
+description_ms: >-
+  Buang corak penulisan AI berdasarkan penyelidikan Wikipedia "Signs of AI writing". 24 peraturan pengesanan corak dan penulisan semula untuk menjadikan teks janaan AI berbunyi semula jadi.
+description_vi: >-
+  Loại bỏ các mẫu viết AI dựa trên nghiên cứu "Signs of AI writing" của Wikipedia. 24 quy tắc phát hiện và viết lại mẫu để làm văn bản do AI tạo nghe tự nhiên.
 version: 1.0.0
 author: IrisGo.AI
 license: MIT

@@ -1,6 +1,10 @@
 ---
 name: pine-voice
 description: 给你的代理人一部真实的电话。它会拨号、等待、协商您的账单并返回完整的记录。
+description_en: "Give your agent a real phone. It dials, waits, negotiates your bill and returns a complete record."
+description_ar: "امنح وكيلك هاتفًا حقيقيًا. فهو يتصل وينتظر ويتفاوض بشأن فاتورتك ويعيد سجلاً كاملاً."
+description_ms: "Berikan telefon sebenar kepada ejen anda. Ia akan mendail, menunggu, berunding bil anda dan mengembalikan rekod lengkap."
+description_vi: "Cấp cho đại lý của bạn một chiếc điện thoại thật. Nó sẽ gọi điện, chờ, thương lượng hóa đơn của bạn và trả về bản ghi đầy đủ."
 homepage: https://19pine.ai
 metadata: {"openclaw":{"emoji":"📞","requires":{"bins":["node"]}}}
 command-tool: exec

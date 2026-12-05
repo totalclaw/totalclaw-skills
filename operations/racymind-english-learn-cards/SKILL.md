@@ -1,6 +1,10 @@
 ---
 name: english-learn-cards
 description: 使用 SQLite + SRS 进行基于抽认卡的英语词汇学习。与 OpenClaw 代理提示配对时，可与任何聊天平台配合使用。
+description_en: "Flashcard-based English vocabulary learning with SQLite + SRS. Works with any chat platform when paired with the OpenClaw agent prompt."
+description_ar: "تعلم مفردات اللغة الإنجليزية باستخدام البطاقات التعليمية باستخدام SQLite + SRS. يعمل مع أي نظام أساسي للدردشة عند إقرانه بموجه الوكيل OpenClaw."
+description_ms: "Pembelajaran kosa kata bahasa Inggeris berasaskan kad imbas menggunakan SQLite + SRS. Berfungsi dengan mana-mana platform sembang apabila dipasangkan dengan gesaan ejen OpenClaw."
+description_vi: "Học từ vựng tiếng Anh dựa trên thẻ ghi nhớ bằng SQLite + SRS. Khi ghép với lời nhắc tác nhân OpenClaw, có thể dùng với mọi nền tảng trò chuyện."
 
 ---
 

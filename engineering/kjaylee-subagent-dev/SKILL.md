@@ -1,6 +1,10 @@
 ---
 name: subagent-dev
 description: 使用每个任务的新子代理执行实施计划，并进行两阶段审查（规范合规性 + 代码质量）。在执行具有独立工作单元的多任务计划时使用。增强拉尔夫循环方法。
+description_en: "Execute the implementation plan using new sub-agent for each task and conduct a two-phase review (Specification Compliance + Code Quality). Used when executing a multi-task schedule with independent work units. Enhanced Ralph cycle method."
+description_ar: "قم بتنفيذ خطة التنفيذ باستخدام وكيل فرعي جديد لكل مهمة وإجراء مراجعة على مرحلتين (الامتثال للمواصفات + جودة التعليمات البرمجية). يُستخدم عند تنفيذ جدول متعدد المهام مع وحدات عمل مستقلة. طريقة دورة رالف المحسنة."
+description_ms: "Laksanakan pelan pelaksanaan menggunakan sub-ejen baharu bagi setiap tugasan, dengan semakan dua fasa (pematuhan spesifikasi + kualiti kod). Gunakan semasa melaksanakan pelan berbilang tugasan dengan unit kerja bebas. Tingkatkan kaedah gelung Ralph."
+description_vi: "Thực thi kế hoạch triển khai bằng cách sử dụng tác nhân con mới cho mỗi tác vụ, với đánh giá hai giai đoạn (tuân thủ đặc tả + chất lượng mã). Sử dụng khi thực thi kế hoạch đa tác vụ với các đơn vị công việc độc lập. Tăng cường phương pháp vòng lặp Ralph."
 metadata:
   author: misskim
   version: "1.0"

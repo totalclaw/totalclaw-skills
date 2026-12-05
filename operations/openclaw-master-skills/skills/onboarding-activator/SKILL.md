@@ -1,6 +1,10 @@
 ---
 name: onboarding-activator
 description: Guides an AI assistant to redesign SaaS onboarding flows using the Activation Path Method — helping users define their aha moment, map time-to-value, eliminate friction, and produce a concrete minimum viable activation path. Use when a SaaS team wants to improve user activation, reduce time-to-value, or redesign their onboarding experience from first signup to first win.
+description_zh: "引导 AI 助手使用激活路径方法重新设计 SaaS 引导流程——帮助用户定义顿悟时刻、梳理价值实现时间、消除摩擦，并产出具体的最小可行激活路径。适用于 SaaS 团队希望提升用户激活、缩短价值实现时间，或重新设计从首次注册到首次成功的引导体验时使用。"
+description_ar: "يوجّه مساعد الذكاء الاصطناعي إلى إعادة تصميم مسارات الإعداد الأولى في SaaS باستخدام منهجية مسار التنشيط — بمساعدة المستخدمين على تحديد لحظة الإدراك المفاجئ ورسم خريطة زمن الوصول إلى القيمة وإزالة العوائق وإنتاج مسار تنشيط أدنى قابل للتطبيق وملموس. استخدمه عندما يرغب فريق SaaS في تحسين تنشيط المستخدمين أو تقليل زمن الوصول إلى القيمة أو إعادة تصميم تجربة الإعداد الأولى من أول تسجيل حتى أول نجاح."
+description_ms: "Membimbing pembantu AI untuk mereka semula aliran pendaftaran SaaS menggunakan Kaedah Laluan Pengaktifan — membantu pengguna menentukan detik aha mereka, memetakan masa-ke-nilai, menghapuskan geseran, dan menghasilkan laluan pengaktifan minimum yang konkrit. Gunakan apabila pasukan SaaS ingin menambah baik pengaktifan pengguna, mengurangkan masa-ke-nilai, atau mereka semula pengalaman pendaftaran mereka dari pendaftaran pertama hingga kejayaan pertama."
+description_vi: "Hướng dẫn trợ lý AI thiết kế lại quy trình giới thiệu SaaS bằng Phương pháp Đường dẫn Kích hoạt — giúp người dùng xác định khoảnh khắc aha, lập bản đồ thời gian đến giá trị, loại bỏ ma sát và tạo ra đường dẫn kích hoạt tối thiểu khả thi cụ thể. Dùng khi nhóm SaaS muốn cải thiện kích hoạt người dùng, giảm thời gian đến giá trị hoặc thiết kế lại trải nghiệm giới thiệu từ lần đăng ký đầu tiên đến thành công đầu tiên."
 ---
 
 # Onboarding Activator

@@ -2,6 +2,10 @@
 name: local-voice
 description: |
   使用 Apple Silicon 上的 FluidAudio 进行本地文本转语音 (TTS) 和语音转文本 (STT)。亚秒级语音合成和转录完全通过 Apple 神经引擎在设备上运行。在设置本地语音功能、语音助手集成或替换云 TTS/STT 服务时使用。
+description_en: "Local text-to-speech (TTS) and speech-to-text (STT) with FluidAudio on Apple Silicon. Sub-second speech synthesis and transcription run entirely on-device via the Apple Neural Engine. Use when setting up local voice features, voice assistant integration, or replacing cloud TTS/STT services."
+description_ar: "استخدم FluidAudio على Apple Silicon لتحويل النص إلى كلام (TTS) وتحويل الكلام إلى نص (STT) محليًا. يعمل تركيب الكلام والنسخ في أقل من ثانية بالكامل على الجهاز عبر محرك Apple العصبي. استخدمه عند إعداد ميزات صوتية محلية، أو تكامل مساعد صوتي، أو استبدال خدمات TTS/STT السحابية."
+description_ms: "Gunakan FluidAudio pada Apple Silicon untuk penukaran teks ke pertuturan (TTS) dan pertuturan ke teks (STT) setempat. Sintesis dan transkripsi pertuturan bawah sesaat berjalan sepenuhnya pada peranti melalui Enjin neural Apple. Gunakan apabila Tetapan ciri pertuturan setempat, integrasi pembantu suara atau menggantikan perkhidmatan TTS/STT awan."
+description_vi: "Sử dụng FluidAudio trên Apple Silicon để chuyển văn bản thành giọng nói (TTS) và chuyển giọng nói thành văn bản (STT) cục bộ. Tổng hợp và phiên âm giọng nói dưới một giây chạy hoàn toàn trên thiết bị thông qua mạng nơ-ron Apple Công cụ. Sử dụng khi Cài đặt tính năng giọng nói cục bộ, tích hợp trợ lý giọng nói hoặc thay thế dịch vụ TTS/STT đám mây."
 
 ---
 

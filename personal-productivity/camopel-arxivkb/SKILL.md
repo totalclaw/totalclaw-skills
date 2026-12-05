@@ -1,6 +1,10 @@
 ---
 name: arxivkb
 description: 具有语义搜索功能的本地 arXiv 论文管理器。使用 FAISS + Ollama 嵌入抓取 arXiv 类别、下载 PDF、内容块和索引。无需云 API 密钥——一切都在本地运行。
+description_en: "A native arXiv paper manager with semantic search capabilities. Use FAISS + Ollama embed to crawl arXiv categories, download PDFs, content blocks and indexes. No cloud API keys required - everything runs locally."
+description_ar: "مدير ورق أصلي لـ arXiv مزود بإمكانيات البحث الدلالي. استخدم FAISS + Ollama للتضمين للزحف إلى فئات arXiv وتنزيل ملفات PDF وكتل المحتوى والفهارس. لا يلزم وجود مفاتيح سحابية API - كل شيء يعمل محليًا."
+description_ms: "Pengurus kertas arXiv setempat dengan carian semantik. Mengikis kategori arXiv menggunakan FAISS + Ollama embeddings, memuat turun PDF, memecah kandungan dan mengindeks. Tiada kunci API awan — semuanya berjalan setempat."
+description_vi: "Trình quản lý bài báo arXiv cục bộ với tìm kiếm ngữ nghĩa. Dùng FAISS + nhúng Ollama để thu thập danh mục arXiv, tải PDF, chia khối nội dung và lập chỉ mục. Không cần khóa API đám mây — mọi thứ chạy cục bộ."
 metadata: {"openclaw":{"requires":{"bins":["python3","ollama"]}}}
 ---
 

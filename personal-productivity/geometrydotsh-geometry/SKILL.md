@@ -3,6 +3,10 @@ name: Geometry
 slug: geometry
 version: 1.0.0
 description: 根据文本提示生成 AI 图像。通过 x402 在 Solana 上使用 USDC 按请求付款。没有 API 密钥，没有帐户。
+description_en: "Generate AI images based on text prompts. Pay-per-request using USDC on Solana via x402. No API key, no account."
+description_ar: "قم بإنشاء صور AI بناءً على المطالبات النصية. الدفع لكل طلب باستخدام USDC على Solana عبر x402. لا يوجد مفتاح API، ولا يوجد حساب."
+description_ms: "Jana imej AI berdasarkan gesaan teks. Bayar setiap permintaan menggunakan USDC melalui x402 di Solana. Tiada kunci API, tiada akaun."
+description_vi: "Tạo hình ảnh AI theo gợi ý văn bản. Thanh toán theo yêu cầu bằng USDC trên Solana qua x402. Không cần khóa API, không cần tài khoản."
 author: geometry
 tags: [image-generation, ai, solana, x402, usdc, flux, ideogram, imagen]
 homepage: https://geometry.sh

@@ -1,6 +1,13 @@
 ---
 name: "ab-test-setup"
 description: When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test," "split test," "experiment," "test this change," "variant copy," "multivariate test," "hypothesis," "conversion experiment," "statistical significance," or "test this." For tracking implementation, see analytics-tracking.
+description_zh: "当用户想要规划、设计或实施 A/B 测试或实验时使用。也适用于用户提到“A/B 测试”“拆分测试”“实验”“测试这个改动”“变体文案”“多变量测试”“假设”“转化实验”“统计显著性”或“测试这个”时。跟踪实现请参见 analytics-tracking。"
+description_ar: >-
+  عندما يريد المستخدم تخطيط اختبار A/B أو تجربة أو تصميمهما أو تنفيذهما. يُستخدم أيضًا عندما يذكر المستخدم "اختبار A/B" أو "اختبار مقسم" أو "تجربة" أو "اختبر هذا التغيير" أو "نص بديل" أو "اختبار متعدد المتغيرات" أو "فرضية" أو "تجربة تحويل" أو "دلالة إحصائية" أو "اختبر هذا". لتتبع التنفيذ، راجع analytics-tracking.
+description_ms: >-
+  Apabila pengguna ingin merancang, mereka bentuk atau melaksanakan ujian A/B atau eksperimen. Gunakan juga apabila pengguna menyebut "ujian A/B," "ujian terpisah," "eksperimen," "uji perubahan ini," "salinan varian," "ujian multivariat," "hipotesis," "eksperimen penukaran," "kepentingan statistik" atau "uji ini." Untuk pelaksanaan penjejakan, rujuk analytics-tracking.
+description_vi: >-
+  Khi người dùng muốn lập kế hoạch, thiết kế hoặc triển khai thử nghiệm A/B hoặc thử nghiệm. Cũng dùng khi người dùng nhắc đến "thử nghiệm A/B", "thử nghiệm chia tách", "thử nghiệm", "thử thay đổi này", "bản sao biến thể", "thử nghiệm đa biến", "giả thuyết", "thử nghiệm chuyển đổi", "ý nghĩa thống kê" hoặc "thử cái này". Để triển khai theo dõi, xem analytics-tracking.
 license: MIT
 metadata:
   version: 1.0.0

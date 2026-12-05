@@ -1,6 +1,10 @@
 ---
 name: gotchi-channeling
 description: 通过 Bankr 在 Base 上频道 Aavegotchis。检查冷却时间、构建通话数据并安全提交通道交易。
+description_en: "Channel Aavegotchis on Base via Bankr. Check cooldowns, build call data and securely submit channel transactions."
+description_ar: "قناة Aavegotchis على القاعدة عبر Bankr. التحقق من فترات التهدئة، وإنشاء بيانات الاتصال وإرسال معاملات القناة بشكل آمن."
+description_ms: "Salurkan Aavegotchis pada Base melalui Bankr. Semak masa menunggu, bina data panggilan dan hantar transaksi saluran dengan selamat."
+description_vi: "Kênh Aavegotchis trên Base qua Bankr. Kiểm tra thời gian hồi chiêu, xây dựng dữ liệu cuộc gọi và gửi giao dịch kênh một cách an toàn."
 homepage: https://github.com/aaigotchi/gotchi-channeling
 metadata:
   openclaw:

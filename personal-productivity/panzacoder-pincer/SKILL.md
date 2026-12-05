@@ -1,6 +1,14 @@
 ---
 name: pincer
 description: 用于安装代理技能的安全第一包装器。安装前扫描恶意软件、提示注入和可疑模式。使用而不是“clawhub install”以实现更安全的技能管理。
+description_en: >-
+  Security first wrapper for installing agent Skill. Scan for malware, tip injections and suspicious patterns before installation. Use instead of "clawhub install" for more secure Skill management.
+description_ar: >-
+  غلاف يضع الأمان أولًا لتثبيت مهارات الوكيل. قم بالمسح بحثًا عن البرامج الضارة وحقن المطالبات والأنماط المشبوهة قبل التثبيت. استخدمه بدلاً من "clawhub install" لإدارة المهارات بشكل أكثر أمانًا.
+description_ms: >-
+  Pembalut keselamatan diutamakan untuk memasang Kemahiran ejen. Imbas perisian hasad, suntikan gesaan dan corak mencurigakan sebelum pemasangan. Gunakan ini dan bukannya "clawhub install" untuk pengurusan Kemahiran yang lebih selamat.
+description_vi: >-
+  Trình bao bọc ưu tiên an toàn để cài đặt Kỹ năng tác nhân. Quét phần mềm độc hại, chèn lệnh nhắc và mẫu đáng ngờ trước khi cài đặt. Dùng thay cho "clawhub install" để quản lý Kỹ năng an toàn hơn.
 homepage: https://github.com/panzacoder/pincer
 metadata:
   openclaw:

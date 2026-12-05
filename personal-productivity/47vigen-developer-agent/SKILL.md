@@ -1,6 +1,10 @@
 ---
 name: developer-agent
 description: 通过与 Cursor Agent 协调、管理 git 工作流程并确保交付质量来协调软件开发。在实现涉及 git 操作、构建验证和部署管道的开发需求、功能请求、错误修复或重构任务时使用。
+description_en: "Coordinate software development by coordinating with Cursor Agent, managing git Workflow processes and ensuring quality of deliverables. Used when implementing development requirements, feature requests, bug fixes, or refactoring tasks involving git operations, build verification, and deployment pipelines."
+description_ar: "تنسيق تطوير البرامج من خلال التنسيق مع Cursor Agent وإدارة عمليات git سير العمل وضمان جودة التسليمات. يُستخدم عند تنفيذ متطلبات التطوير، أو طلبات الميزات، أو إصلاحات الأخطاء، أو مهام إعادة البناء التي تتضمن عمليات git، والتحقق من البناء، وخطوط أنابيب النشر."
+description_ms: "Selaras pembangunan perisian dengan menyelaras dengan Cursor Agent, mengurus Aliran Kerja git dan memastikan kualiti penghantaran. Gunakan semasa melaksanakan keperluan pembangunan, permintaan ciri, pembaikan pepijat atau tugasan pemfaktoran semula yang melibatkan operasi git, pengesahan binaan dan saluran penggunaan."
+description_vi: "Điều phối phát triển phần mềm bằng cách phối hợp với Cursor Agent, quản lý quy trình git Quy trình và đảm bảo chất lượng bàn giao. Sử dụng khi triển khai yêu cầu phát triển, yêu cầu tính năng, sửa lỗi hoặc tác vụ tái cấu trúc liên quan đến thao tác git, xác minh bản dựng và pipeline triển khai."
 
 ---
 

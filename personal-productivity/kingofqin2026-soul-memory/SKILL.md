@@ -2,6 +2,10 @@
 name: soul-memory
 version: 3.6.1
 description: 智能内存管理系统 v3.6.1 - OpenClaw 的可靠预响应内存注入，具有纯 JSON CLI 输出、最后用户消息查询提取、类型化内存焦点分组、蒸馏摘要和审核日志记录。
+description_en: "Intelligent Memory Management System v3.6.1 - Reliable pre-responsive memory injection of OpenClaw with pure JSON CLI output, last user message query extraction, typed memory focus grouping, distillation summarization and audit logging."
+description_ar: "الإصدار 3.6.1 من نظام إدارة الذاكرة الذكي - حقن ذاكرة موثوق به وسريع الاستجابة لـ OpenClaw مع إخراج JSON CLI النقي واستخراج استعلام رسالة المستخدم الأخيرة وتجميع تركيز الذاكرة المكتوبة وتلخيص التقطير وتسجيل التدقيق."
+description_ms: "Sistem pengurusan memori pintar v3.6.1 - suntikan memori pra-respons yang boleh dipercayai untuk OpenClaw, dengan output JSON CLI tulen, pengekstrakan pertanyaan mesej pengguna terakhir, pengelompokan fokus memori bertaip, ringkasan penyulingan dan pengelogan audit."
+description_vi: "Hệ thống quản lý bộ nhớ thông minh v3.6.1 - tiêm bộ nhớ trước phản hồi đáng tin cậy cho OpenClaw, với đầu ra JSON CLI thuần, trích xuất truy vấn từ tin nhắn người dùng cuối, nhóm tiêu điểm bộ nhớ có kiểu, tóm tắt chưng cất và ghi nhật ký kiểm toán."
 license: MIT
 author: kingofqin2026
 homepage: https://github.com/kingofqin2026/Soul-Memory-

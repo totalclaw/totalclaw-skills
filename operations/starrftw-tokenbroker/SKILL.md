@@ -1,6 +1,10 @@
 ---
 name: tokenbroker
 description: 用于 GitHub 项目分析和 nad.fun 代币发布的 AI 代理技能。分析存储库，生成代币身份/促销，并在 nad.fun 上启动。
+description_en: "AI agent Skill for GitHub project analysis and nad.fun token launch. Analyze repository, generate token identity/promotion, and launch on nad.fun."
+description_ar: "مهارة وكيل الذكاء الاصطناعي لتحليل مشروع GitHub وإطلاق الرمز المميز على nad.fun. تحليل المستودع، وإنشاء هوية/ترويج الرمز المميز، وتشغيله على nad.fun."
+description_ms: "Kemahiran agen AI untuk analisis projek GitHub dan pelancaran token nad.fun. Menganalisis repositori, menjana identiti/promosi token dan melancarkan di nad.fun."
+description_vi: "Tác nhân AI Kỹ năng dùng cho phân tích dự án GitHub và phát hành token nad.fun. Phân tích kho lưu trữ, tạo nhận diện token/quảng cáo và khởi chạy trên nad.fun."
 version: 1.01
 metadata:
   tags: monad, nadfun, token, launch, github, memecoin, autonomous

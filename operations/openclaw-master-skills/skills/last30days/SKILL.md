@@ -1,6 +1,13 @@
 ---
 name: last30days
 description: Research any topic from the last 30 days on Reddit + X + Web, synthesize findings, and write copy-paste-ready prompts. Use when the user wants recent social/web research on a topic, asks "what are people saying about X", or wants to learn current best practices. Requires OPENAI_API_KEY and/or XAI_API_KEY for full Reddit+X access, falls back to web search.
+description_zh: "在 Reddit + X + 网页上研究过去 30 天内任何主题，综合研究发现，并编写可直接复制粘贴的提示词。适用于用户想要关于某主题的近期社交/网页研究、询问“人们对 X 有什么看法”，或想了解当前最佳实践时。需要 OPENAI_API_KEY 和/或 XAI_API_KEY 才能获得完整的 Reddit+X 访问权限，否则回退到网页搜索。"
+description_ar: >-
+  ابحث في أي موضوع من آخر 30 يومًا على Reddit + X + Web، ولخّص النتائج، واكتب مطالبات جاهزة للنسخ واللصق. استخدمها عندما يريد المستخدم بحثًا اجتماعيًا/ويبًا حديثًا حول موضوع ما، أو يسأل "ماذا يقول الناس عن X"، أو يريد تعلّم أفضل الممارسات الحالية. تتطلب OPENAI_API_KEY و/أو XAI_API_KEY للوصول الكامل إلى Reddit+X، مع التراجع إلى البحث على الويب.
+description_ms: >-
+  Kaji mana-mana topik dalam 30 hari lepas di Reddit + X + Web, sintesis penemuan dan tulis gesaan sedia tampal. Gunakan apabila pengguna mahukan penyelidikan sosial/web terkini tentang sesuatu topik, bertanya "apa kata orang tentang X" atau mahu mempelajari amalan terbaik semasa. Memerlukan OPENAI_API_KEY dan/atau XAI_API_KEY untuk akses penuh Reddit+X, kembali kepada carian web jika tiada.
+description_vi: >-
+  Nghiên cứu bất kỳ chủ đề nào trong 30 ngày qua trên Reddit + X + Web, tổng hợp phát hiện và viết prompt sẵn sàng dán. Dùng khi người dùng muốn nghiên cứu mạng xã hội/web gần đây về một chủ đề, hỏi "mọi người đang nói gì về X" hoặc muốn biết thực tiễn tốt nhất hiện tại. Yêu cầu OPENAI_API_KEY và/hoặc XAI_API_KEY để truy cập đầy đủ Reddit+X, nếu không sẽ dùng tìm kiếm web.
 ---
 
 # last30days: Research Any Topic from the Last 30 Days

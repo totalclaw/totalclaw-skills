@@ -1,6 +1,10 @@
 ---
 name: antfarm-workflows
 description: OpenClaw 的多代理工作流程编排。当用户提及 antfarm、要求运行多步骤工作流程（功能开发、错误修复、安全审核）或想要安装/卸载/检查 antfarm 工作流程状态时使用。
+description_en: "Multi-agent Workflow process orchestration for OpenClaw. Used when the user mentions antfarm, asks to run a multi-step Workflow process (feature development, bug fixing, security audit) or wants to install/uninstall/check antfarm Workflow process status."
+description_ar: "تنسيق عملية سير العمل متعدد الوكلاء لـ OpenClaw. يُستخدم عندما يذكر المستخدم antfarm، أو يطلب تشغيل عملية سير العمل متعددة الخطوات (تطوير الميزات، وإصلاح الأخطاء، وتدقيق الأمان) أو يريد تثبيت/إلغاء تثبيت/التحقق من حالة عملية سير العمل antfarm."
+description_ms: "Orkestrasi Aliran Kerja berbilang ejen untuk OpenClaw. Gunakan apabila pengguna menyebut antfarm, meminta menjalankan Aliran Kerja berbilang langkah (pembangunan ciri, pembaikan pepijat, audit keselamatan) atau ingin memasang/menyahpasang/menyemak status Aliran Kerja antfarm."
+description_vi: "Điều phối quy trình đa tác nhân cho OpenClaw. Sử dụng khi người dùng đề cập đến antfarm, yêu cầu chạy quy trình nhiều bước (phát triển tính năng, sửa lỗi, kiểm toán bảo mật) hoặc muốn cài đặt/gỡ cài đặt/kiểm tra trạng thái quy trình antfarm Quy trình."
 user-invocable: false
 ---
 

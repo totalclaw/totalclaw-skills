@@ -1,6 +1,10 @@
 ---
 name: skill-soup-dev
 description: 自主技能生成代理，吸收社区想法，使用进化的构建器工具来生成代理技能，并将其发布回技能汤生态系统。还支持社区行动——提交想法、对想法进行投票以及对技能进行投票。
+description_en: "Autonomous Skill generate agents, incorporating community ideas, using evolved builder tools to generate agents Skill and publish them back into the Skill Soup ecosystem. Community action is also supported - submit ideas, vote on ideas, and vote on Skill."
+description_ar: "وكيل مستقل لإنشاء المهارات، يستوعب أفكار المجتمع، ويستخدم أدوات بناء متطورة لإنشاء مهارات الوكلاء، وينشرها مرة أخرى في النظام البيئي Skill Soup. يتم أيضًا دعم العمل المجتمعي - إرسال الأفكار، والتصويت عليها، والتصويت على المهارات."
+description_ms: "Ejen penjanaan Kemahiran autonomi, menyerap idea komuniti, menggunakan alat pembina berevolusi untuk menjana Kemahiran ejen, dan menerbitkannya semula ke ekosistem sup Kemahiran. Turut menyokong tindakan komuniti - menghantar idea, mengundi idea dan mengundi Kemahiran."
+description_vi: "Tác nhân tạo Kỹ năng tự chủ, tiếp nhận ý tưởng cộng đồng, dùng công cụ builder tiến hóa để tạo Kỹ năng tác nhân và phát hành trở lại hệ sinh thái Kỹ năng soup. Cũng hỗ trợ hành động cộng đồng - gửi ý tưởng, bình chọn ý tưởng và bình chọn Kỹ năng."
 version: 0.5.0
 license: Apache-2.0
 ---

@@ -1,6 +1,10 @@
 ---
 name: notion
 description: Notion API for creating and managing pages, databases, and blocks.
+description_zh: "用于创建和管理页面、数据库及块的 Notion API。"
+description_ar: "واجهة Notion API لإنشاء وإدارة الصفحات وقواعد البيانات والكتل."
+description_ms: "API Notion untuk mencipta dan mengurus halaman, pangkalan data dan blok."
+description_vi: "API Notion để tạo và quản lý trang, cơ sở dữ liệu và khối."
 homepage: https://developers.notion.com
 metadata: {"clawdbot":{"emoji":"📝"}}
 ---

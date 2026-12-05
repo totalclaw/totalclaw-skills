@@ -2,6 +2,10 @@
 name: oktk
 version: 2.4.0
 description: "LLM 令牌优化器 - 将 AI API 成本降低 60-90%。在发送到 GPT-4/Claude 之前压缩 CLI 输出（git、docker、kubectl）。包括人工智能自动学习。作者：布巴·德劳吉利斯🇱🇹"
+description_en: "LLM Token Optimizer - Reduce AI API cost by 60-90%. Compress CLI output before sending to GPT-4/Claude (git, docker, kubectl). Including artificial intelligence automatic learning. Author: Bubba DeLogelis 🇱🇹"
+description_ar: "LLM Token Optimizer - تقليل تكلفة الذكاء الاصطناعي API بنسبة 60-90%. قم بضغط إخراج CLI قبل إرساله إلى GPT-4/Claude (git, docker, kubectl). بما في ذلك التعلم التلقائي الذكاء الاصطناعي. المؤلف: بوبا ديلوجليس 🇱🇹"
+description_ms: "Pengoptimum token LLM - kurangkan kos API AI sebanyak 60-90%. Mampatkan output CLI (git, docker, kubectl) sebelum dihantar ke GPT-4/Claude. Termasuk pembelajaran automatik AI. Oleh: Bubba Delaugilis🇱🇹"
+description_vi: "Trình tối ưu token LLM - giảm 60-90% chi phí API AI. Nén đầu ra CLI (git, docker, kubectl) trước khi gửi đến GPT-4/Claude. Bao gồm tự học AI. Tác giả: Bubba Delaugilis🇱🇹"
 author: Buba Draugelis
 license: MIT
 homepage: https://github.com/satnamra/openclaw-workspace/tree/main/skills/oktk

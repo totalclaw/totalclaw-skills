@@ -1,6 +1,10 @@
 ---
 name: deshell
 description: 以干净的 Markdown 形式获取网页并通过 DeShell 代理搜索网页
+description_en: "Get the web page as a clean Markdown and search the web page via DeShell proxy"
+description_ar: "احصل على صفحة الويب باعتبارها Markdown نظيفة وابحث في صفحة الويب عبر وكيل DeShell"
+description_ms: "Ambil halaman web dalam bentuk Markdown yang bersih dan cari web melalui proksi DeShell"
+description_vi: "Tải trang web dưới dạng Markdown sạch và tìm kiếm web qua proxy DeShell"
 version: 1.5.0
 metadata:
   openclaw:

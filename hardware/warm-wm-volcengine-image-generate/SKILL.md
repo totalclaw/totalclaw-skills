@@ -1,6 +1,14 @@
 ---
 name: volcengine-image-generate
 description: 使用volcengine image_generate.py脚本生成镜像，需要提供清晰具体的“提示”。
+description_en: >-
+  When using the volcengine image_generate.py script to generate an image, you need to provide clear and specific "tips".
+description_ar: >-
+  عند استخدام البرنامج النصي volcengine image_generate.py لإنشاء صورة، فإنك تحتاج إلى تقديم "نصائح" واضحة ومحددة.
+description_ms: >-
+  Gunakan skrip volcengine image_generate.py untuk menjana imej; anda perlu memberikan "prompt" yang jelas dan khusus.
+description_vi: >-
+  Sử dụng script volcengine image_generate.py để tạo hình ảnh, cần cung cấp "gợi ý" rõ ràng và cụ thể.
 license: Complete terms in LICENSE.txt
 ---
 

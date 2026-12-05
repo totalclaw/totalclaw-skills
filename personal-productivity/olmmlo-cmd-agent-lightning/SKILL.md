@@ -1,6 +1,10 @@
 ---
 name: agent-lightning
 description: 微软研究院的代理培训框架。通过强化学习、自动提示优化和监督微调来优化 AI 代理。需要零代码更改。可与 LangChain、AutoGen、CrewAI、OpenAI Agent SDK 配合使用。
+description_en: "Microsoft Research's agent training framework. Optimize AI agents through reinforcement learning, automated prompt optimization, and supervised fine-tuning. Zero code changes required. Can be used with LangChain, AutoGen, CrewAI, OpenAI Agent SDK."
+description_ar: "إطار تدريب وكيل Microsoft Research. قم بتحسين عوامل الذكاء الاصطناعي من خلال التعلم المعزز، والتحسين الفوري الآلي، والضبط الدقيق تحت الإشراف. تغييرات الرمز الصفري مطلوبة. يمكن استخدامه مع LangChain وAutoGen وCrewAI وOpenAI الوكيل SDK."
+description_ms: "Rangka kerja latihan ejen daripada Microsoft Research. Mengoptimumkan ejen AI melalui pembelajaran pengukuhan, pengoptimuman gesaan automatik dan penyelarasan halus penyeliaan. Tiada perubahan kod diperlukan. Berfungsi dengan LangChain, AutoGen, CrewAI, OpenAI Agent SDK."
+description_vi: "Khung đào tạo tác nhân của Microsoft Research. Tối ưu hóa AI agent thông qua học tăng cường, tối ưu gợi ý tự động và tinh chỉnh có giám sát. Không cần thay đổi mã. Hoạt động với LangChain, AutoGen, CrewAI, OpenAI Agent SDK."
 version: "1.0.0"
 author: "Microsoft Research"
 license: "MIT"

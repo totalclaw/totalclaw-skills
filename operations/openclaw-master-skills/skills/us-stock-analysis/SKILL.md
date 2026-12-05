@@ -1,6 +1,13 @@
 ---
 name: us-stock-analysis
 description: Comprehensive US stock analysis including fundamental analysis (financial metrics, business quality, valuation), technical analysis (indicators, chart patterns, support/resistance), stock comparisons, and investment report generation. Use when user requests analysis of US stock tickers (e.g., "analyze AAPL", "compare TSLA vs NVDA", "give me a report on Microsoft"), evaluation of financial metrics, technical chart analysis, or investment recommendations for American stocks.
+description_zh: "全面的美股分析，包括基本面分析（财务指标、业务质量、估值）、技术分析（指标、图表形态、支撑/阻力）、股票对比和投资报告生成。当用户请求分析美股代码（如“分析 AAPL”“对比 TSLA 与 NVDA”“给我一份 Microsoft 的报告”）、评估财务指标、技术图表分析或美股投资建议时使用。"
+description_ar: >-
+  تحليل شامل للأسهم الأمريكية يشمل التحليل الأساسي (المقاييس المالية وجودة الأعمال والتقييم) والتحليل الفني (المؤشرات وأنماط الرسوم البيانية والدعم/المقاومة) ومقارنات الأسهم وتوليد تقارير الاستثمار. يُستخدم عندما يطلب المستخدم تحليل رموز أسهم أمريكية (مثل "حلّل AAPL" أو "قارن TSLA مع NVDA" أو "أعطني تقريرًا عن Microsoft") أو تقييم مقاييس مالية أو تحليل رسوم بيانية فنية أو توصيات استثمارية للأسهم الأمريكية.
+description_ms: >-
+  Analisis saham AS menyeluruh termasuk analisis asas (metrik kewangan, kualiti perniagaan, penilaian), analisis teknikal (penunjuk, corak carta, sokongan/rintangan), perbandingan saham, dan penjanaan laporan pelaburan. Gunakan apabila pengguna meminta analisis ticker saham AS (contohnya, "analisis AAPL", "bandingkan TSLA vs NVDA", "beri saya laporan tentang Microsoft"), penilaian metrik kewangan, analisis carta teknikal, atau cadangan pelaburan untuk saham Amerika.
+description_vi: >-
+  Phân tích cổ phiếu Mỹ toàn diện gồm phân tích cơ bản (chỉ số tài chính, chất lượng kinh doanh, định giá), phân tích kỹ thuật (chỉ báo, mẫu biểu đồ, hỗ trợ/kháng cự), so sánh cổ phiếu và tạo báo cáo đầu tư. Dùng khi người dùng yêu cầu phân tích mã cổ phiếu Mỹ (ví dụ "phân tích AAPL", "so sánh TSLA với NVDA", "cho tôi báo cáo về Microsoft"), đánh giá chỉ số tài chính, phân tích biểu đồ kỹ thuật hoặc khuyến nghị đầu tư cho cổ phiếu Mỹ.
 ---
 
 # US Stock Analysis

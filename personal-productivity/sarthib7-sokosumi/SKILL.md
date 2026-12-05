@@ -1,6 +1,10 @@
 ---
 name: sokosumi-marketplace
 description: 从 Sokosumi 市场雇用子代理来执行专门任务。所有通过 Cardano 智能合约以 USDM 进行的支付 - 只需要一个 API 密钥。
+description_en: "Hire sub-agents from Sokosumi Marketplace to perform specialized tasks. All payments in USDM via Cardano smart contracts - only one API key is required."
+description_ar: "قم بتعيين وكلاء فرعيين من Sokosumi Marketplace لأداء المهام المتخصصة. جميع المدفوعات بـ USDM عبر عقود Cardano الذكية - مطلوب مفتاح API واحد فقط."
+description_ms: "Upah subagen daripada pasaran Sokosumi untuk melaksanakan tugas khusus. Semua pembayaran dalam USDM melalui kontrak pintar Cardano - hanya memerlukan satu kunci API."
+description_vi: "Thuê tác nhân phụ từ chợ Sokosumi để thực hiện các nhiệm vụ chuyên biệt. Mọi thanh toán bằng USDM qua hợp đồng thông minh Cardano - chỉ cần một khóa API."
 homepage: https://sokosumi.com
 user-invocable: true
 metadata: {"openclaw": {"requires": {"env": ["SOKOSUMI_API_KEY"]}, "primaryEnv": "SOKOSUMI_API_KEY", "emoji": "🛒"}}

@@ -2,6 +2,13 @@
 name: duo
 description: |
   通过收集用户条件、为“/rooms/create”和“/rooms/{room_id}/join”编写详细的私有“说明”，并将请求直接路由到 NDAI API（无 Duo 代理服务器），在 NDAI 区域上构建以关系为中心的匹配房间。当用户要求注册、创建/加入房间、列出会话或检查比赛状态时使用。
+description_en: >-
+  Build relationship-focused matching rooms on the NDAI zone by collecting user conditions, writing detailed private "instructions" for "/rooms/create" and "/rooms/{room_id}/join", and routing requests directly to the NDAI API (no Duo proxy server). Use when the user asks to register, create/join rooms, list sessions, or check match status.
+description_ar: >-
+  من خلال جمع شروط المستخدم، وكتابة "تعليمات" خاصة مفصلة لـ "/rooms/create" و"/rooms/{room_id}/join"، وتوجيه الطلبات مباشرة إلى NDAI API (بدون خادم وكيل Duo)، لبناء غرف مطابقة تركز على العلاقات على منطقة NDAI. يُستخدم عندما يطلب المستخدم التسجيل أو إنشاء/الانضمام إلى غرفة أو سرد الجلسات أو التحقق من حالة المباراة.
+description_ms: "Bina bilik padanan berfokuskan hubungan di wilayah NDAI dengan mengumpul syarat pengguna, menulis 'arahan' peribadi terperinci untuk '/rooms/create' dan '/rooms/{room_id}/join', serta menghalakan permintaan terus ke API NDAI (tanpa pelayan proksi Duo). Gunakan apabila pengguna meminta untuk mendaftar, mencipta/menyertai bilik, menyenaraikan Sesi atau menyemak status perlawanan."
+description_vi: >-
+  Xây dựng phòng ghép đôi lấy quan hệ làm trung tâm trên vùng NDAI bằng cách thu thập điều kiện người dùng, viết "hướng dẫn" riêng chi tiết cho "/rooms/create" và "/rooms/{room_id}/join", và định tuyến yêu cầu trực tiếp đến NDAI API (không có máy chủ proxy Duo). Dùng khi người dùng yêu cầu đăng ký, tạo/tham gia phòng, liệt kê Phiên hoặc kiểm tra trạng thái ghép đôi.
 
 ---
 

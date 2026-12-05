@@ -1,6 +1,10 @@
 ---
 name: "board-deck-builder"
 description: 通过汲取所有高管角色的观点，收集全面的董事会和投资者最新信息。在准备董事会会议、投资者更新、季度业务回顾或筹款叙述时使用。涵盖结构、叙述框架、坏消息传递和常见错误。
+description_en: "Collect comprehensive board and investor updates by drawing on the perspectives of all executives. Use when preparing for board meetings, investor updates, quarterly business reviews, or fundraising narratives. Covers structure, narrative framing, bad news delivery, and common mistakes."
+description_ar: "جمع التحديثات الشاملة لمجلس الإدارة والمستثمرين من خلال الاعتماد على وجهات نظر جميع المديرين التنفيذيين. يُستخدم عند التحضير لاجتماعات مجلس الإدارة، أو تحديثات المستثمرين، أو مراجعات الأعمال ربع السنوية، أو روايات جمع التبرعات. يغطي الهيكل، وتأطير السرد، وتسليم الأخبار السيئة، والأخطاء الشائعة."
+description_ms: "Kumpulkan kemas kini lembaga pengarah dan pelabur yang menyeluruh dengan mengambil pandangan semua peranan eksekutif. Gunakan semasa menyediakan mesyuarat lembaga, kemas kini pelabur, semakan perniagaan suku tahunan atau naratif pengumpulan dana. Merangkumi struktur, rangka naratif, penyampaian berita buruk dan kesilapan biasa."
+description_vi: "Thu thập thông tin cập nhật toàn diện về hội đồng quản trị và nhà đầu tư bằng cách tổng hợp quan điểm của tất cả các vai trò giám đốc điều hành. Dùng khi chuẩn bị họp hội đồng, cập nhật nhà đầu tư, đánh giá kinh doanh hàng quý hoặc câu chuyện gọi vốn. Bao gồm cấu trúc, khung tường thuật, truyền đạt tin xấu và các lỗi thường gặp."
 license: MIT
 metadata:
   version: 1.0.0

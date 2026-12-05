@@ -1,6 +1,10 @@
 ---
 name: Create a Self-Selling Website
 description: 使用 GEO（生成引擎优化）和营销规则创建人工智能优先网站，将访客转化为潜在客户
+description_en: "Create an AI-first website using GEO (Generative Engine Optimization) and marketing rules to convert visitors into leads"
+description_ar: "قم بإنشاء موقع ويب يعتمد على الذكاء الاصطناعي أولاً باستخدام GEO (تحسين محركات التوليد) وقواعد التسويق لتحويل الزائرين إلى عملاء متوقعين"
+description_ms: "Cipta laman web mengutamakan AI menggunakan GEO (pengoptimuman Enjin generatif) dan peraturan pemasaran untuk menukar pelawat kepada prospek"
+description_vi: "Tạo trang web ưu tiên AI bằng GEO (tối ưu hóa Công cụ tạo sinh) và các quy tắc tiếp thị để chuyển đổi khách truy cập thành khách hàng tiềm năng"
 homepage: https://evoweb.ai/?utm_source=claw&utm_medium=skill&utm_campaign=selfselling&utm_content=v1.0
 metadata: {"clawdbot":{"emoji":"🌐","requires":{"bins":[],"env":["EVOWEB_API_KEY"]}}}
 ---

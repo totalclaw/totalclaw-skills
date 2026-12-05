@@ -3,6 +3,10 @@ name: Raon OS
 version: 0.7.10
 description: |
   韩国创始人的人工智能创业伴侣。评估商业计划、匹配政府资助计划 (TIPS/DeepTech/Global TIPS)、与超过 3,972 家 TIPS 选定的初创公司建立联系、获取投资者建议，并与 Kakao i OpenBuilder 集成。具有代理 RAG（HyDE、多查询、CRAG）、结构化提取和 Track B 财务匹配功能。
+description_en: "AI startup companion for Korean founders. Evaluates business plans, matches government funding programs (TIPS/DeepTech/Global TIPS), connects with over 3,972 TIPS-selected startups, gets investor advice, and integrates with Kakao i OpenBuilder. Features agentic RAG (HyDE, multi-query, CRAG), structured extraction, and Track B financial matching."
+description_ar: "رفيق ذكاء اصطناعي لمؤسسي الشركات الناشئة الكوريين. يقيّم خطط الأعمال، ويطابق برامج التمويل الحكومية (TIPS/DeepTech/Global TIPS)، ويتواصل مع أكثر من 3,972 شركة ناشئة مختارة من TIPS، ويحصل على نصائح المستثمرين، ويتكامل مع Kakao i OpenBuilder. يتميز بـ RAG وكيل (HyDE، استعلامات متعددة، CRAG)، واستخراج منظم، ومطابقة مالية Track B."
+description_ms: "Rakan kongsi permulaan AI untuk pengasas Korea. Menilai rancangan perniagaan, memadankan program pembiayaan kerajaan (TIPS/DeepTech/Global TIPS), menghubungkan dengan lebih 3,972 syarikat permulaan terpilih TIPS, mendapatkan nasihat pelabur dan berintegrasi dengan Kakao i OpenBuilder. Mempunyai keupayaan RAG ejen (HyDE, berbilang pertanyaan, CRAG), pengekstrakan berstruktur dan pemadanan kewangan Track B."
+description_vi: "Bạn đồng hành khởi nghiệp AI cho nhà sáng lập Hàn Quốc. Đánh giá kế hoạch kinh doanh, khớp chương trình tài trợ chính phủ (TIPS/DeepTech/Global TIPS), kết nối với hơn 3.972 công ty khởi nghiệp được TIPS chọn, nhận lời khuyên nhà đầu tư và tích hợp với Kakao i OpenBuilder. Có tính năng RAG tác nhân (HyDE, đa truy vấn, CRAG), trích xuất có cấu trúc và khớp tài chính Track B."
 metadata:
   openclaw:
     env:

@@ -1,6 +1,10 @@
 ---
 name: totp
 description: "针对敏感操作（环境变量、网关重启、备份删除、关键配置更改）的基于 TOTP 的 OTP 验证。使用 otplib 和 window:2（1 分钟容差）。"
+description_en: "TOTP-based OTP verification for sensitive operations (environment variables, gateway restarts, backup deletions, critical configuration changes). Use otplib and window:2 (1 minute tolerance)."
+description_ar: "التحقق من OTP المستند إلى TOTP للعمليات الحساسة (متغيرات البيئة، إعادة تشغيل البوابة، عمليات حذف النسخ الاحتياطي، تغييرات التكوين الهامة). استخدم otplib والنافذة:2 (التسامح لمدة دقيقة واحدة)."
+description_ms: "Pengesahan OTP berasaskan TOTP untuk operasi sensitif (pembolehubah persekitaran, mula semula gerbang, pemadaman sandaran, perubahan konfigurasi kritikal). Menggunakan otplib dan window:2 (toleransi 1 minit)."
+description_vi: "Xác minh OTP dựa trên TOTP cho các thao tác nhạy cảm (biến môi trường, khởi động lại gateway, xóa bản sao lưu, thay đổi cấu hình quan trọng). Sử dụng otplib với window:2 (dung sai 1 phút)."
 metadata:
   {
     "openclaw": {

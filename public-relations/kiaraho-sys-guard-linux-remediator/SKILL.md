@@ -1,6 +1,10 @@
 ---
 name: sys-guard-linux-remediator
 description: 基于主机的 Linux 事件响应和修复技能侧重于精确的威胁检测、取证安全数据收集、防火墙控制（iptables/nftables）、完整性验证和受控修复，同时保持系统稳定性。
+description_en: "Host-based Linux incident response and remediation Skill focuses on precise threat detection, forensic security data collection, firewall control (iptables/nftables), integrity verification, and controlled remediation while maintaining system stability."
+description_ar: "تركز الاستجابة للحوادث Linux المستندة إلى المضيف ومعالجتها مهارة على الكشف الدقيق عن التهديدات، وجمع بيانات الأمان الجنائي، والتحكم في جدار الحماية (iptables/nftables)، والتحقق من التكامل، والمعالجة الخاضعة للرقابة مع الحفاظ على استقرار النظام."
+description_ms: "Respons tindak balas dan pembaikan insiden Linux berasaskan hos Kemahiran memberi tumpuan kepada pengesanan ancaman yang tepat, pengumpulan data keselamatan forensik, kawalan firewall (iptables/nftables), pengesahan integriti dan pembaikan terkawal sambil mengekalkan kestabilan sistem."
+description_vi: "Phản ứng và khắc phục sự cố Linux dựa trên máy chủ Kỹ năng tập trung vào phát hiện mối đe dọa chính xác, thu thập dữ liệu bảo mật pháp y, kiểm soát tường lửa (iptables/nftables), xác minh tính toàn vẹn và khắc phục có kiểm soát trong khi vẫn duy trì tính ổn định của hệ thống."
 metadata:
   author: Edwin Kairu (ekairu@cmu.edu)
 ---

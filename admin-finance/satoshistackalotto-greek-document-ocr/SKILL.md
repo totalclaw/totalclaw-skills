@@ -1,6 +1,10 @@
 ---
 name: greek-document-ocr
 description: 使用 Tesseract 的希腊语 OCR。处理扫描的发票、收据和政府文件。本地处理，无云 API。
+description_en: "Greek OCR using Tesseract. Process scanned invoices, receipts and government documents. Local processing, no cloud API."
+description_ar: "التعرف الضوئي على الحروف اليوناني باستخدام Tesseract. معالجة الفواتير والإيصالات والمستندات الحكومية الممسوحة ضوئيًا. معالجة محلية، بدون سحابة API."
+description_ms: "OCR bahasa Yunani menggunakan Tesseract. Proses invois, resit dan dokumen kerajaan yang diimbas. Pemprosesan setempat, tanpa awan API."
+description_vi: "OCR tiếng Hy Lạp bằng Tesseract. Xử lý hóa đơn, biên lai và tài liệu chính phủ đã quét. Xử lý cục bộ, không cần đám mây API."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

@@ -1,6 +1,10 @@
 ---
 name: totalreclaw
 description: "End-to-end encrypted memory for AI agents — portable, yours forever. AES-256-GCM E2EE: server never sees plaintext."
+description_zh: "面向AI代理的端到端加密记忆——可移植，永久归你所有。AES-256-GCM端到端加密：服务器永远看不到明文。"
+description_ar: "ذاكرة مشفرة من طرف إلى طرف لوكلاء الذكاء الاصطناعي — قابلة للنقل وملكك للأبد. تشفير E2EE بخوارزمية AES-256-GCM: لا يرى الخادم النص الأصلي أبدًا."
+description_ms: "Memori disulitkan hujung-ke-hujung untuk ejen AI — mudah alih, milik anda selamanya. E2EE AES-256-GCM: pelayan tidak pernah melihat teks biasa."
+description_vi: "Bộ nhớ mã hóa đầu cuối cho agent AI — di động, mãi mãi thuộc về bạn. E2EE AES-256-GCM: máy chủ không bao giờ thấy bản rõ."
 version: 1.5.0
 author: TotalReclaw Team
 license: MIT

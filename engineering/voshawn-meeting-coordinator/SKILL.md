@@ -1,6 +1,10 @@
 ---
 name: meeting-coordinator
 description: 用于会议协调的执行日程安排助理（电子邮件、日历、地点、确认）。
+description_en: "Executive scheduling assistant for meeting coordination (email, calendar, location, confirmations)."
+description_ar: "مساعد الجدولة التنفيذية لتنسيق الاجتماعات (البريد الإلكتروني، التقويم، الموقع، التأكيدات)."
+description_ms: "Pembantu penjadualan eksekutif untuk penyelarasan mesyuarat (e-mel, kalendar, lokasi, pengesahan)."
+description_vi: "Trợ lý lập lịch điều hành để điều phối cuộc họp (email, lịch, địa điểm, xác nhận)."
 metadata:
   openclaw:
     emoji: "📅"

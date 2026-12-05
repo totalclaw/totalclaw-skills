@@ -1,6 +1,10 @@
 ---
 name: linz-public-transport
 description: 查询 Linz Linien 原始 EFA 端点以进行停靠站查找和实时出发。当任务涉及林茨公共交通站点搜索、根据站点名称解析站点 ID 或获取站点即将发车的情况时使用。
+description_en: "Query the Linz Linien original EFA endpoint for stop lookup and live departures. Use when the task involves searching for Linz public transport stops, resolving stop IDs based on stop names, or getting upcoming departures from a stop."
+description_ar: "استعلم عن نقطة نهاية Linz Linien الأصلية لـ EFA للبحث عن التوقف والمغادرة المباشرة. يُستخدم عندما تتضمن المهمة البحث عن محطات النقل العام في Linz، أو حل معرفات التوقف بناءً على أسماء التوقف، أو الحصول على رحلات المغادرة القادمة من المحطة."
+description_ms: "Kueri titik akhir EFA asal Linz Linien untuk carian hentian dan pelepasan masa nyata. Gunakan apabila tugas melibatkan carian hentian pengangkutan awam Linz, penyelesaian ID hentian berdasarkan nama hentian atau mendapatkan pelepasan akan datang dari hentian."
+description_vi: "Truy vấn endpoint EFA gốc của Linz Linien để tìm trạm dừng và giờ khởi hành trực tiếp. Dùng khi tác vụ liên quan đến tìm trạm giao thông công cộng Linz, phân giải ID trạm theo tên trạm hoặc lấy chuyến sắp khởi hành tại trạm."
 metadata: {"homepage":"https://docs.openclaw.ai/tools/skills","env":["LINZ_TRANSPORT_API_BASE_URL"],"network":"required","version":"1.0.1","notes":"Uses Linz EFA endpoints /efa/XML_STOPFINDER_REQUEST and /efa/XML_DM_REQUEST at default base http://www.linzag.at/linz2"}
 ---
 

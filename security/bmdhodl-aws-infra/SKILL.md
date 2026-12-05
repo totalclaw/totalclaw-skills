@@ -2,6 +2,10 @@
 name: aws-infra
 description: |
   使用 AWS CLI 和控制台上下文提供基于聊天的 AWS 基础设施帮助。用于查询、审核和监控 AWS 资源（EC2、S3、IAM、Lambda、ECS/EKS、RDS、CloudWatch、计费等），以及在任何写入/破坏性操作之前提出安全更改并进行明确确认。
+description_en: "Provide chat-based AWS infrastructure help using AWS CLI and console context. Use for querying, auditing, and monitoring AWS resources (EC2, S3, IAM, Lambda, ECS/EKS, RDS, CloudWatch, billing, etc.), and for proposing safe changes with explicit confirmation before any write/destructive operation."
+description_ar: "تقديم مساعدة بنية AWS التحتية عبر الدردشة باستخدام AWS CLI وسياق وحدة التحكم. يُستخدم للاستعلام عن موارد AWS ومراجعتها ومراقبتها (EC2 وS3 وIAM وLambda وECS/EKS وRDS وCloudWatch والفوترة وغيرها)، ولاقتراح تغييرات آمنة قبل أي عملية كتابة/تدميرية مع تأكيد صريح."
+description_ms: "Berikan bantuan infrastruktur AWS berasaskan sembang menggunakan kunci AWS dan konteks konsol. Untuk pertanyaan, audit dan pemantauan sumber AWS (EC2, S3, IAM, Lambda, ECS/EKS, RDS, CloudWatch, bil dan lain-lain), serta mencadangkan perubahan selamat dengan pengesahan jelas sebelum sebarang operasi tulis/memusnah."
+description_vi: "Cung cấp trợ giúp cơ sở hạ tầng AWS dựa trên trò chuyện bằng cách sử dụng ngữ cảnh AWS và bảng điều khiển. Dùng để truy vấn, kiểm tra và giám sát tài nguyên AWS (EC2, S3, IAM, Lambda, ECS/EKS, RDS, CloudWatch, thanh toán, v.v.), đồng thời đề xuất thay đổi an toàn và yêu cầu xác nhận rõ ràng trước bất kỳ thao tác ghi/phá hủy nào."
 
 ---
 

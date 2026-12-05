@@ -1,6 +1,10 @@
 ---
 name: crusty-platform-healthcheck
 description: 代理平台 API 的运行状况检查仪表板。测试 20 多个平台的可用性、响应时间、身份验证状态和 Cloudflare 阻止。运行：python3 script/healthcheck.py 检查
+description_en: "Health check dashboard for agent platform API. Test availability, response times, authentication status, and Cloudflare blocking on 20+ platforms. Run: python3 script/healthcheck.py check"
+description_ar: "لوحة معلومات التحقق من السلامة لمنصة الوكيل API. اختبار التوفر، وأوقات الاستجابة، وحالة المصادقة، وحظر Cloudflare على أكثر من 20 منصة. تشغيل: فحص python3 script/healthcheck.py"
+description_ms: "Papan pemuka semakan kesihatan untuk platform ejen API. Uji ketersediaan, masa tindak balas, status pengesahan dan sekatan Cloudflare bagi lebih 20 platform. Jalankan: python3 script/healthcheck.py untuk menyemak"
+description_vi: "Bảng điều khiển kiểm tra tình trạng của API nền tảng đại lý. Kiểm tra tính khả dụng, thời gian phản hồi, trạng thái xác thực và chặn Cloudflare của hơn 20 nền tảng. Chạy: python3 script/healthcheck.py để kiểm tra"
 version: 1.0.0
 metadata:
   openclaw:

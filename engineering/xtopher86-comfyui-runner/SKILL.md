@@ -1,6 +1,10 @@
 ---
 name: comfyui-runner
 description: ComfyUI 实例的启动/停止/状态。
+description_en: "Start/stop/status of the ComfyUI instance."
+description_ar: "بدء/إيقاف/حالة مثيل ComfyUI."
+description_ms: "Mula/henti/status instans ComfyUI."
+description_vi: "Khởi động/dừng/trạng thái của phiên bản ComfyUI."
 metadata: {"clawdbot":{"emoji":"🧩","requires":{"bins":["node","curl"]},"entry":"bin/cli.js"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: alter-action-trigger
 description: 通过 x-callback-urls 触发更改 macOS 应用程序操作。超过 84 个操作的目录，包括提问、翻译、总结、语法纠正等。
+description_en: "Trigger change macOS application actions via x-callback-urls. Catalog of over 84 actions, including asking questions, translating, summarizing, grammar correction, and more."
+description_ar: "قم بتشغيل تغيير إجراءات التطبيق macOS عبر عناوين URL لرد الاتصال x. كتالوج يضم أكثر من 84 إجراءً، بما في ذلك طرح الأسئلة والترجمة والتلخيص وتصحيح القواعد النحوية والمزيد."
+description_ms: "Cetuskan tindakan aplikasi macOS melalui x-callback-urls. Katalog lebih 84 tindakan, termasuk bertanya, menterjemah, meringkaskan, membetulkan tatabahasa dsb."
+description_vi: "Kích hoạt thao tác ứng dụng macOS thay đổi qua x-callback-urls. Danh mục hơn 84 thao tác, gồm đặt câu hỏi, dịch, tóm tắt, sửa ngữ pháp, v.v."
 metadata: {"clawdbot":{"requires":{"os":["darwin"]},"emoji":"🌀"}}
 user-invocable: true
 homepage: https://alterhq.com/blog/alter-callback-urls-guide

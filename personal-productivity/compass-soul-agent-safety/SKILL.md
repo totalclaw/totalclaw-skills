@@ -2,6 +2,10 @@
 name: agent-safety
 description: |
   自主人工智能代理的出站安全——在输出离开机器之前对其进行扫描。 Git 预提交挂钩会自动阻止包含 API 密钥、令牌、PII 或机密的提交。与入站扫描仪（Skillvet、IronClaw）不同，这可以防止您意外发布的内容。在提交到 git 存储库、发布到 GitHub 或运行定期系统运行状况检查时使用。在 git 级别自动执行——而不是提示。
+description_en: "Outbound security for autonomous AI agents — scan output before it leaves the machine. Git pre-commit hooks automatically block commits containing API keys, tokens, PII, or secrets. Unlike inbound scanners (Skillvet, IronClaw), this prevents what you accidentally publish. Use it when committing to a git repository, publishing to GitHub, or running periodic system health checks. Automated at the git level — not by prompts."
+description_ar: "الأمان الصادر لوكيل الذكاء الاصطناعي المستقل — فحص المخرجات قبل مغادرتها الجهاز. تمنع خطافات Git قبل الإيداع تلقائيًا الإيداعات التي تحتوي على مفاتيح API أو رموز مميزة أو PII أو أسرار. وخلافًا لماسحات الإدخال (Skillvet وIronClaw)، يمنع هذا نشر ما تنشره عن غير قصد. استخدمه عند الإيداع في مستودع git أو النشر إلى GitHub أو تشغيل فحوصات صحة النظام الدورية. يُنفَّذ تلقائيًا على مستوى git — لا عبر التلقين."
+description_ms: "Keselamatan keluar untuk ejen AI autonomi — imbas output sebelum ia meninggalkan mesin. Cangkuk pra-komit Git menyekat komit yang mengandungi kunci API, token, PII atau rahsia. Berbeza dengan pengimbas masuk (Skillvet, IronClaw), ini menghalang perkara yang anda terbitkan secara tidak sengaja. Gunakan semasa komit ke repositori git, terbit ke GitHub atau menjalankan pemeriksaan kesihatan sistem berkala. Automasikan pada peringkat git — bukan gesaan."
+description_vi: "Bảo mật đầu ra cho đại lý AI tự chủ — quét đầu ra trước khi rời khỏi máy. Hook pre-commit của Git tự động chặn các commit chứa khóa API, token, PII hoặc bí mật. Khác với trình quét đầu vào (Skillvet, IronClaw), điều này ngăn bạn vô tình công bố nội dung. Dùng khi commit vào kho git, xuất bản lên GitHub hoặc chạy kiểm tra sức khỏe hệ thống định kỳ. Tự động hóa ở cấp git — không phải gợi ý."
 
 ---
 

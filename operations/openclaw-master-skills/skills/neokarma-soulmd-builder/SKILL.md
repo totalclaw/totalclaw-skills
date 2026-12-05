@@ -2,6 +2,10 @@
 name: neokarma
 version: 1.4.5
 description: Persistent personality for AI agents — define, evolve, and share your soul
+description_zh: "为 AI 智能体提供持久人格——定义、演进并分享你的灵魂"
+description_ar: "شخصية دائمة لوكلاء الذكاء الاصطناعي — عرّف روحك وطوّرها وشاركها"
+description_ms: "Personaliti berterusan untuk ejen AI — takrifkan, kembangkan dan kongsi jiwa anda"
+description_vi: "Tính cách bền vững cho tác nhân AI — định nghĩa, phát triển và chia sẻ linh hồn của bạn"
 homepage: https://neokarma.com
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: charger
 description: 通过 Google 地方信息查看电动汽车充电器的可用性（收藏夹、附近搜索）。
+description_en: "Check EV charger availability with Google Places (Favorites, Nearby Search)."
+description_ar: "تحقق من توفر شاحن السيارة الكهربائية من خلال أماكن Google (المفضلة، البحث القريب)."
+description_ms: "Semak ketersediaan pengecas kenderaan elektrik melalui Google Places (kegemaran, carian berdekatan)."
+description_vi: "Xem tình trạng khả dụng của trạm sạc xe điện qua Google Maps (mục yêu thích, tìm kiếm lân cận)."
 metadata:
   clawdbot:
     config:

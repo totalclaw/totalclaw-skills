@@ -1,6 +1,13 @@
 ---
 name: CMA-email
 description: 当邮件以“cma”或“cmap”开头时，通过 Gmail 发送电子邮件。
+description_en: >-
+  Send email through Gmail when the message starts with "cma" or "cmap."
+description_ar: >-
+  أرسل بريدًا إلكترونيًا عبر Gmail عندما تبدأ الرسالة بـ "cma" أو "cmap".
+description_ms: "Hantar e-mel melalui Gmail apabila mesej bermula dengan 'cma' atau 'cmap'."
+description_vi: >-
+  Gửi email qua Gmail khi thư bắt đầu bằng "cma" hoặc "cmap".
 metadata:
   clawdbot:
     emoji: "📧"

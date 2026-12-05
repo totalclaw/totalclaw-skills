@@ -1,6 +1,10 @@
 ---
 name: vnstock-free-expert
 description: 运行端到端 vnstock 工作流程，用于免费安全的越南股票估值、排名和 API 操作，并具有严格的速率限制控制；当用户在免费套餐限制下请求越南股票分析时使用。
+description_en: "Runs the end-to-end vnstock Workflow process for free and secure Vietnam stock valuation, ranking and API operations with strict rate limiting controls; used when users request Vietnam stock analysis under free tier limits."
+description_ar: "تشغيل سير عمل vnstock الشامل لتقييم الأسهم الفيتنامية وتصنيفها وعمليات API بشكل مجاني وآمن، مع ضوابط صارمة للحد من المعدل؛ يتم استخدامه عندما يطلب المستخدمون تحليل أسهم فيتنام ضمن حدود الطبقة المجانية."
+description_ms: "Jalankan proses Aliran Kerja vnstock hujung ke hujung untuk penilaian, kedudukan dan operasi API saham Vietnam secara percuma dan selamat, dengan kawalan had kadar yang ketat; gunakan apabila pengguna meminta analisis saham Vietnam di bawah had pelan percuma."
+description_vi: "Chạy quy trình vnstock Quy trình đầu cuối, dùng cho định giá, xếp hạng cổ phiếu Việt Nam miễn phí an toàn và thao tác API, với kiểm soát giới hạn tốc độ nghiêm ngặt; dùng khi người dùng yêu cầu phân tích cổ phiếu Việt Nam trong giới hạn gói miễn phí."
 compatibility: Requires Python 3.x, vnstock package, pandas, internet access, and optional VNSTOCK_API_KEY in .env.
 ---
 

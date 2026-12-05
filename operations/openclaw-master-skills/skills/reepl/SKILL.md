@@ -1,6 +1,10 @@
 ---
 name: LinkedIn Content Creation Skill by Reepl
 description: Manage your LinkedIn presence with Reepl -- create drafts, publish and schedule posts, manage contacts and collections, generate AI images, create carousels, post to Twitter/X, and maintain your voice profile. Requires a Reepl account (reepl.io).
+description_zh: "使用 Reepl 管理你的 LinkedIn 形象——创建草稿、发布和排期帖子、管理联系人与集合、生成 AI 图片、创建轮播图、发布到 Twitter/X，并维护你的语气档案。需要 Reepl 账户（reepl.io）。"
+description_ar: "أدر حضورك على LinkedIn باستخدام Reepl -- أنشئ مسودات وانشر وجدول المنشورات، وأدر جهات الاتصال والمجموعات، وأنشئ صورًا بالذكاء الاصطناعي، وأنشئ carousels، وانشر على Twitter/X، وحافظ على ملف صوتك. يتطلب حساب Reepl (reepl.io)."
+description_ms: "Urus kehadiran LinkedIn anda dengan Reepl -- cipta draf, terbitkan dan jadualkan siaran, urus kenalan dan koleksi, jana imej AI, cipta karusel, siarkan ke Twitter/X dan kekalkan profil suara anda. Memerlukan akaun Reepl (reepl.io)."
+description_vi: "Quản lý sự hiện diện LinkedIn của bạn với Reepl -- tạo bản nháp, xuất bản và lên lịch bài đăng, quản lý liên hệ và bộ sưu tập, tạo hình ảnh AI, tạo carousel, đăng lên Twitter/X và duy trì hồ sơ giọng điệu của bạn. Cần tài khoản Reepl (reepl.io)."
 homepage: https://reepl.io
 metadata: {"openclaw":{"requires":{"env":["REEPL_MCP_KEY"]},"primaryEnv":"REEPL_MCP_KEY"}}
 ---

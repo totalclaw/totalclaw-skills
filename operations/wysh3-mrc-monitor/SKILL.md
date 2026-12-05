@@ -2,6 +2,14 @@
 name: mrc-monitor
 description: |
   MRC食堂点餐系统实时令牌监控。监控 Firebase Firestore 的令牌状态并在订单准备就绪时发出通知。当用户发送“mrc 73”、“token 97”或“monitor 42”等命令来监控一个或多个食堂令牌时使用。同时处理多个令牌，为每个令牌发送独立的通知，并在所有令牌准备就绪时自动退出。
+description_en: >-
+  Real-time token monitoring for the MRC cafeteria ordering system. Monitors token status in Firebase Firestore and notifies when an order is ready. Use when the user sends commands like "mrc 73", "token 97", or "monitor 42" to monitor one or more cafeteria tokens. Handles multiple tokens simultaneously, sends independent notifications for each token, and exits automatically when all tokens are ready.
+description_ar: >-
+  مراقبة الرموز في الوقت الفعلي لنظام طلب الطعام في مقصف MRC. راقب حالة الرموز في Firebase Firestore وأرسل إشعارًا عند جاهزية الطلب. يُستخدم عندما يرسل المستخدم أوامر مثل "mrc 73" أو "token 97" أو "monitor 42" لمراقبة رمز أو أكثر في المقصف. يتعامل مع عدة رموز في آن واحد، ويرسل إشعارًا مستقلًا لكل رمز، ويخرج تلقائيًا عند جاهزية جميع الرموز.
+description_ms: >-
+  Pemantauan token masa nyata sistem pesanan kantin MRC. Memantau status token Firebase Firestore dan menghantar pemberitahuan apabila pesanan sedia. Digunakan apabila pengguna menghantar arahan seperti "mrc 73", "token 97" atau "monitor 42" untuk memantau satu atau lebih token kantin. Mengendalikan berbilang token serentak, menghantar pemberitahuan berasingan bagi setiap token, dan keluar secara automatik apabila semua token sedia.
+description_vi: >-
+  Giám sát mã thẻ theo thời gian thực của hệ thống đặt món ăn MRC. Theo dõi trạng thái mã thẻ trên Firebase Firestore và gửi thông báo khi đơn hàng sẵn sàng. Dùng khi người dùng gửi lệnh như "mrc 73", "token 97" hoặc "monitor 42" để theo dõi một hoặc nhiều mã thẻ nhà ăn. Xử lý đồng thời nhiều mã thẻ, gửi thông báo riêng cho từng mã và tự động thoát khi tất cả mã thẻ đã sẵn sàng.
 
 ---
 

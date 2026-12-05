@@ -3,6 +3,10 @@ name: find-my
 version: 1.0.1
 description: |
   通过 Peekaboo 控制 Apple Find My 应用程序来定位人员、设备和物品 (AirTags)。当被要求寻找钥匙、钱包、AirTags、定位家人和朋友、为丢失的物品播放声音或检查设备位置时使用。本机应用程序控制 - 无需第三方 API 或凭证共享。
+description_en: "Control the Apple Find My app via Peekaboo to locate people, devices, and items (AirTags). Use when asked to find keys, wallets, AirTags, locate family and friends, play a sound for a lost item, or check device location. Native app control — no third-party API or credential sharing required."
+description_ar: "التحكم في تطبيق Apple Find My لتحديد مواقع الأشخاص والأجهزة والعناصر (AirTags) عبر Peekaboo. يُستخدم عند الطلب للعثور على المفاتيح أو المحفظة أو AirTags، أو تحديد موقع العائلة والأصدقاء، أو تشغيل صوت للعناصر المفقودة، أو فحص موقع الجهاز. تحكم في التطبيق الأصلي - لا حاجة إلى API لطرف ثالث أو مشاركة بيانات الاعتماد."
+description_ms: "Kawal aplikasi Apple Find My melalui Peekaboo untuk mencari orang, peranti dan item (AirTags). Gunakan apabila diminta mencari kunci, dompet, AirTags, mencari ahli keluarga dan rakan, memainkan bunyi untuk item yang hilang atau menyemak lokasi peranti. Kawalan aplikasi asli - tiada API pihak ketiga atau perkongsian kelayakan."
+description_vi: "Điều khiển ứng dụng Apple Find My qua Peekaboo để định vị người, thiết bị và đồ vật (AirTags). Dùng khi được yêu cầu tìm chìa khóa, ví, AirTags, định vị người thân và bạn bè, phát âm thanh cho đồ vật bị mất hoặc kiểm tra vị trí thiết bị. Điều khiển ứng dụng gốc - không cần API bên thứ ba hoặc chia sẻ thông tin xác thực."
 metadata:
   os: [darwin]
   requires:

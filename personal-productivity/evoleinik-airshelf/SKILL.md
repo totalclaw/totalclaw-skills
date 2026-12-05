@@ -2,6 +2,10 @@
 name: airshelf
 displayName: AirShelf Agentic Commerce Platform
 description: 从经过验证的商家搜索、比较和购买产品。返回包含决策包的结构化产品数据（优点、缺点、最佳用途、过敏原、经过验证的定价），而不是原始网络抓取。无需验证码，无需身份验证。 10 个商家的约 980 种产品。当用户想要查找、比较或购买产品时使用。
+description_en: "Search, compare and buy products from verified merchants. Returns structured product data containing decision packages (pros, cons, best uses, allergens, verified pricing) rather than raw web scraping. No captcha required, no authentication required. About 980 products from 10 merchants. Used when users want to find, compare, or buy products."
+description_ar: "بحث ومقارنة وشراء المنتجات من التجار المعتمدين. إرجاع بيانات المنتج المنظمة التي تحتوي على حزم القرارات (الإيجابيات والسلبيات وأفضل الاستخدامات والمواد المسببة للحساسية والتسعير الذي تم التحقق منه) بدلاً من تجريف الويب الخام. لا يتطلب كلمة التحقق، ولا يتطلب المصادقة. حوالي 980 منتج من 10 تجار. يُستخدم عندما يريد المستخدمون البحث عن المنتجات أو مقارنتها أو شرائها."
+description_ms: "Cari, bandingkan dan beli produk daripada peniaga yang disahkan. Kembalikan data produk berstruktur dengan pek keputusan (kebaikan, keburukan, kegunaan terbaik, alergen, harga disahkan) dan bukan coretan web mentah. Tiada captcha, tiada pengesahan identiti. Kira-kira 980 produk daripada 10 peniaga. Gunakan apabila pengguna ingin mencari, membandingkan atau membeli produk."
+description_vi: "Tìm kiếm, so sánh và mua sản phẩm từ các nhà bán lẻ đã xác minh. Trả về dữ liệu sản phẩm có cấu trúc kèm gói quyết định (ưu điểm, nhược điểm, mục đích tốt nhất, chất gây dị ứng, giá đã xác minh) thay vì thu thập web thô. Không captcha, không xác thực. Khoảng 980 sản phẩm từ 10 nhà bán lẻ. Dùng khi người dùng muốn tìm, so sánh hoặc mua sản phẩm."
 metadata: {"clawdbot":{"emoji":"🛒","requires":{"bins":["curl"]}}}
 ---
 

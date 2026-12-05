@@ -1,6 +1,10 @@
 ---
 name: webmcp
 description: 当浏览或自动化通过 WebMCP API (window.navigator.modelContext) 公开工具的网页时，应使用此技能。它教代理如何发现、检查和调用网站上的 WebMCP 工具，而不是依赖 DOM 抓取或 UI 驱动。
+description_en: "This Skill should be used when browsing or automating web pages that expose tools via WebMCP API (window.navigator.modelContext). It teaches agents how to discover, inspect, and invoke the WebMCP tool on a website, rather than relying on DOM scraping or UI drivers."
+description_ar: "يجب استخدام مهارة عند تصفح أو تشغيل صفحات الويب التي تعرض الأدوات عبر WebMCP API (window.navigator.modelContext). فهو يعلم الوكلاء كيفية اكتشاف أداة WebMCP وفحصها واستدعاءها على موقع ويب، بدلاً من الاعتماد على استخراج DOM أو برامج تشغيل واجهة المستخدم."
+description_ms: "Gunakan Kemahiran ini apabila melayari atau mengautomasikan halaman web yang mendedahkan alat melalui WebMCP API (window.navigator.modelContext). Ia mengajar ejen cara menemui, memeriksa dan memanggil alat WebMCP pada laman web, bukannya bergantung pada pengikisan DOM atau pemacu UI."
+description_vi: "Dùng Kỹ năng này khi duyệt hoặc tự động hóa các trang web công bố công cụ thông qua WebMCP API (window.navigator.modelContext). Nó hướng dẫn tác nhân cách khám phá, kiểm tra và gọi các công cụ WebMCP trên trang web thay vì dựa vào thu thập DOM hoặc điều khiển UI."
 
 ---
 

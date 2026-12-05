@@ -2,6 +2,10 @@
 name: pyzotero-cli
 version: 2.2.0
 description: Zotero 的 Python 脚本 - 支持搜索、浏览、添加项目和完整的集合管理。本地API和在线Web API两种模式。
+description_en: "Zotero's Python script - supports searching, browsing, adding items and complete collection management. There are two modes: local API and online Web API."
+description_ar: "يدعم البرنامج النصي Python الخاص بـ Zotero البحث والتصفح وإضافة العناصر وإدارة المجموعة بالكامل. هناك وضعان: API المحلي والويب عبر الإنترنت API."
+description_ms: "Skrip Python untuk Zotero - menyokong carian, pelayaran, penambahan item dan pengurusan koleksi penuh. Dua mod: API setempat dan API Web dalam talian."
+description_vi: "Tập lệnh Python cho Zotero - hỗ trợ tìm kiếm, duyệt, thêm mục và quản lý bộ sưu tập đầy đủ. Hai chế độ: API cục bộ và API Web trực tuyến."
 homepage: https://github.com/urschrei/pyzotero
 metadata:
   {

@@ -1,6 +1,14 @@
 ---
 name: baoyu-slide-deck
 description: 从内容生成专业的幻灯片图像。使用样式说明创建轮廓，然后生成单独的幻灯片图像。当用户要求“创建幻灯片”、“制作演示文稿”、“生成幻灯片”、“幻灯片”或“PPT”时使用。
+description_en: >-
+  Generate professional slideshow images from content. Create outlines using style instructions and then generate individual slide images. Used when the user asks for "Create Slideshow", "Make Presentation", "Generate Slideshow", "Slideshow" or "PPT".
+description_ar: >-
+  قم بإنشاء صور عرض شرائح احترافية من المحتوى. قم بإنشاء مخططات تفصيلية باستخدام تعليمات النمط ثم قم بإنشاء صور شرائح فردية. يُستخدم عندما يطلب المستخدم "إنشاء عرض شرائح" أو "إنشاء عرض تقديمي" أو "إنشاء عرض شرائح" أو "عرض شرائح" أو "PPT".
+description_ms: >-
+  Hasilkan imej slaid profesional daripada kandungan. Gunakan penerangan gaya untuk mencipta rangka, kemudian hasilkan imej slaid individu. Gunakan apabila pengguna meminta "cipta slaid", "buat pembentangan", "hasilkan slaid", "slaid" atau "PPT".
+description_vi: >-
+  Tạo hình ảnh slide chuyên nghiệp từ nội dung. Tạo dàn ý bằng mô tả kiểu, sau đó tạo từng hình ảnh slide riêng. Dùng khi người dùng yêu cầu "tạo slide", "làm bài thuyết trình", "tạo slide", "slide" hoặc "PPT".
 version: 1.56.1
 metadata:
   openclaw:

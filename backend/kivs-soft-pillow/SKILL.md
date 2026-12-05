@@ -2,6 +2,10 @@
 name: soft-pillow
 version: 1.0.2
 description: 当用户询问其睡眠数据、梦境历史或想要从 Soft Pillow 应用程序查询睡眠条目时使用。
+description_en: "Used when the user is asking for their sleep data, dream history, or wants to query sleep entries from the Soft Pillow app."
+description_ar: "يتم استخدامه عندما يطلب المستخدم بيانات نومه أو سجل أحلامه أو يريد الاستعلام عن إدخالات النوم من تطبيق Soft Pillow."
+description_ms: "Gunakan apabila pengguna bertanya tentang data tidur mereka, sejarah mimpi atau ingin menyemak entri tidur daripada aplikasi Soft Pillow."
+description_vi: "Dùng khi người dùng hỏi về dữ liệu giấc ngủ, lịch sử giấc mơ hoặc muốn truy vấn mục giấc ngủ từ ứng dụng Soft Pillow."
 metadata: {"openclaw":{"requires":{"env":["SOFT_PILLOW_API_KEY"]},"primaryEnv":"SOFT_PILLOW_API_KEY","homepage":"https://paevita.com/en/soft-pillow"}}
 ---
 

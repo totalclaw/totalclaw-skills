@@ -1,6 +1,10 @@
 ---
 name: xiaohongshu-title
 description: 利用情感挂钩和平台算法最大化 CTR（点击率）。
+description_en: "Leverage emotional hooks and platform algorithms to maximize CTR (click-through rate)."
+description_ar: "استفد من الخطافات العاطفية وخوارزميات النظام الأساسي لزيادة نسبة النقر إلى الظهور (CTR)."
+description_ms: "Maksimumkan CTR (kadar klik) menggunakan cangkuk emosi dan algoritma platform."
+description_vi: "Tối đa hóa CTR (tỷ lệ nhấp) bằng móc cảm xúc và thuật toán nền tảng."
 metadata: {"openclaw":{"emoji":"📺"}}
 ---
 

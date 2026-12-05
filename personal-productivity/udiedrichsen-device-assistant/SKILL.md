@@ -3,6 +3,13 @@ name: device-assistant
 version: 1.0.0
 description: |
   个人设备和设备管理器，具有错误代码查找和故障排除功能。跟踪您的所有设备（电器、电子产品、软件）的型号、手册和保修信息。当出现问题时，告诉它错误代码并立即获得解决方案。使用时：设备显示错误、需要手册、保修检查、添加新设备、维护提醒。触发器：/device、/geräte、“mein Geschirrspüler”、“Fehler E24”、“Fehlermeldung”、设备问题、设备问题。
+description_en: >-
+  Personal device and appliance manager with error code lookup and troubleshooting. Track model, manual, and warranty information for all your devices (appliances, electronics, software). When something goes wrong, tell it the error code and get a solution instantly. Use when: a device shows an error, you need a manual, warranty check, adding a new device, maintenance reminders. Triggers: /device, /geräte, "mein Geschirrspüler", "Fehler E24", "Fehlermeldung", device issue, device problem.
+description_ar: "مدير الأجهزة والأجهزة الشخصية مع البحث عن رموز الأخطاء واستكشاف الأخطاء وإصلاحها. تتبّع الطرازات والأدلة ومعلومات الضمان لجميع أجهزتك (الأجهزة المنزلية والإلكترونيات والبرمجيات). عند حدوث مشكلة، أخبره برمز الخطأ واحصل على حل فوري. الاستخدام: ظهور خطأ على الجهاز، الحاجة إلى دليل، فحص الضمان، إضافة جهاز جديد، تذكيرات الصيانة. محفزات: /device، /geräte، «mein Geschirrspüler»، «Fehler E24»، «Fehlermeldung»، مشكلة جهاز، مشاكل الأجهزة."
+description_ms: >-
+  Peranti peribadi dan pengurus peranti, dengan carian kod ralat dan fungsi penyelesaian masalah. Jejak model, manual dan maklumat waranti semua peranti anda (peralatan, elektronik, perisian). Apabila masalah berlaku, beritahu kod ralat dan dapatkan penyelesaian segera Penyelesaian. Semasa digunakan: peranti memaparkan ralat, perlukan manual, semakan waranti, tambah peranti baharu, peringatan penyelenggaraan. Pencetus: /device, /geräte, "mein Geschirrspüler", "Fehler E24", "Fehlermeldung", masalah peranti, isu peranti.
+description_vi: >-
+  Thiết bị cá nhân và trình quản lý thiết bị, có tra cứu mã lỗi và khắc phục sự cố. Theo dõi model, hướng dẫn và thông tin bảo hành của tất cả thiết bị (đồ gia dụng, điện tử, phần mềm). Khi có sự cố, cho biết mã lỗi và nhận ngay cách khắc phục. Khi dùng: thiết bị báo lỗi, cần hướng dẫn, kiểm tra bảo hành, thêm thiết bị mới, nhắc bảo trì. Kích hoạt: /device, /geräte, "mein Geschirrspüler", "Fehler E24", "Fehlermeldung", sự cố thiết bị, vấn đề thiết bị.
 author: clawdbot
 license: MIT
 metadata:

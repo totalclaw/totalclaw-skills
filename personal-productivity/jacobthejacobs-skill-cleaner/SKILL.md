@@ -2,6 +2,14 @@
 name: skill-cleaner
 version: 2.4.0
 description: 通过 VirusTotal 自动验证“可疑”技能，并通过 Bridge 将其添加到安全白名单中。
+description_en: >-
+  Automatically verify "suspicious" Skill via VirusTotal and add it to the security whitelist via Bridge.
+description_ar: >-
+  تحقق تلقائيًا من الحالة "المريبة" مهارة عبر VirusTotal وأضفها إلى القائمة البيضاء للأمان عبر Bridge.
+description_ms: >-
+  Sahkan secara automatik Kemahiran "mencurigakan" melalui VirusTotal, dan tambahkannya ke senarai putih selamat melalui Bridge.
+description_vi: >-
+  Tự động xác minh các mục "đáng ngờ" Kỹ năng qua VirusTotal và thêm chúng vào danh sách trắng an toàn qua Bridge.
 user-invocable: true
 metadata:
   {

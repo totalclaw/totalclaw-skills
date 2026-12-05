@@ -2,6 +2,10 @@
 name: esxi-debian-deploy
 description: |
   在 VMware ESXi 8 上零接触 Debian 13 虚拟机部署。构建自定义预置 ISO，使用串行控制台创建 NVMe+vmxnet3 虚拟机，并运行无人值守安装。在 ESXi 上部署 Debian VM、自动化 VM 配置或为无头 ESXi VM 管理设置串行控制台访问时使用。
+description_en: "Zero-touch Debian 13 VM deployment on VMware ESXi 8. Build a custom preseed ISO, create an NVMe+vmxnet3 VM using the serial console, and run an unattended installation. Use when deploying a Debian VM on ESXi, automating VM provisioning, or setting up serial console access for headless ESXi VM management."
+description_ar: "نشر آلي بالكامل لأجهزة Debian 13 الافتراضية على VMware ESXi 8. أنشئ ISO مخصصًا مُهيأ مسبقًا، وأنشئ جهازًا افتراضيًا NVMe+vmxnet3 باستخدام وحدة التحكم التسلسلية، وشغّل تثبيتًا غير مراقب. استخدمه عند نشر جهاز Debian افتراضي على ESXi، أو أتمتة تهيئة الأجهزة الافتراضية، أو إعداد وصول وحدة التحكم التسلسلية لإدارة الأجهزة الافتراضية بلا واجهة على ESXi."
+description_ms: "Penggunaan mesin maya Debian 13 tanpa sentuh pada VMware ESXi 8. Bina ISO prakonfigurasi tersuai, cipta VM NVMe+vmxnet3 menggunakan konsol bersiri dan jalankan pemasangan tanpa pengawasan. Gunakan semasa menggunakan VM Debian pada ESXi, mengautomasikan konfigurasi VM atau mengurus Tetapan konsol bersiri untuk VM ESXi tanpa kepala."
+description_vi: "Triển khai máy ảo Debian 13 không chạm trên VMware ESXi 8. Xây dựng ISO preseed tùy chỉnh, tạo máy ảo NVMe+vmxnet3 bằng bảng điều khiển nối tiếp và chạy cài đặt không giám sát. Dùng khi triển khai máy ảo Debian trên ESXi, tự động hóa cấu hình máy ảo hoặc quản lý Cài đặt truy cập bảng điều khiển nối tiếp cho máy ảo ESXi không giao diện."
 
 ---
 

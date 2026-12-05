@@ -1,6 +1,10 @@
 ---
 name: security-audit
 description: 对代理的完整技能堆栈进行全面的安全审核。将扫描器、差异器、信任验证器和运行状况监控器链接到单个评估中，并提供优先结果和信任证明。
+description_en: "Conduct a comprehensive security audit of the agent's complete Skill stack. Link scanners, differentiators, trust validators, and health monitors into a single assessment and provide prioritized results and proof of trust."
+description_ar: "قم بإجراء تدقيق أمني شامل لمجموعة مهارة الكاملة للوكيل. قم بربط الماسحات الضوئية وأدوات التفاضل والتحقق من الثقة ومراقبي الصحة في تقييم واحد وتوفير النتائج ذات الأولوية وإثبات الثقة."
+description_ms: "Audit keselamatan menyeluruh bagi keseluruhan tindanan Kemahiran ejen. Pautkan pengimbas, pembeza, pengesah kepercayaan dan pemantau kesihatan ke dalam satu penilaian, dengan keputusan keutamaan dan bukti kepercayaan."
+description_vi: "Kiểm toán bảo mật toàn diện cho toàn bộ ngăn xếp Kỹ năng của agent. Liên kết trình quét, trình so sánh, trình xác minh tin cậy và trình giám sát tình trạng vào một đánh giá duy nhất, kèm kết quả ưu tiên và bằng chứng tin cậy."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🛡️", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

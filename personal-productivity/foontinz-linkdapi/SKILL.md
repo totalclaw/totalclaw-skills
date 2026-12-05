@@ -2,6 +2,10 @@
 name: linkdapi
 description: |
   使用 LinkdAPI Python SDK 访问 LinkedIn 专业档案和公司数据。当您需要获取个人资料信息、公司数据、职位列表或在 LinkedIn 上搜索人员/职位时使用。该技能将 uv 脚本模式用于具有内联依赖项的临时 Python 脚本。
+description_en: "Use LinkdAPI Python SDK to access LinkedIn professional profiles and company data. Use when you need to get profile information, company data, job listings, or search for people/jobs on LinkedIn. This skill uses the uv script pattern for ephemeral Python scripts with inline dependencies."
+description_ar: "الوصول إلى ملفات LinkedIn المهنية وبيانات الشركات باستخدام LinkdAPI Python SDK. يُستخدم عندما تحتاج إلى الحصول على معلومات الملف الشخصي أو بيانات الشركة أو قوائم الوظائف أو البحث عن أشخاص/وظائف على LinkedIn. تستخدم المهارة نمط نص uv لسكربتات Python المؤقتة ذات التبعيات المضمّنة."
+description_ms: "Gunakan LinkdAPI Python SDK untuk mengakses profil profesional dan data syarikat LinkedIn. Gunakan apabila anda perlu mendapatkan maklumat profil, data syarikat, senarai pekerjaan atau mencari orang/pekerjaan di LinkedIn. Kemahiran ini menggunakan mod skrip uv untuk skrip Python sementara dengan kebergantungan sebaris."
+description_vi: "Sử dụng LinkdAPI Python SDK để truy cập hồ sơ chuyên nghiệp LinkedIn và dữ liệu công ty. Dùng khi bạn cần lấy thông tin hồ sơ, dữ liệu công ty, danh sách việc làm hoặc tìm kiếm người/việc làm trên LinkedIn. Kỹ năng này sử dụng mẫu script uv cho các script Python tạm thời với phụ thuộc nội tuyến."
 
 ---
 

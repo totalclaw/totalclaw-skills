@@ -1,6 +1,10 @@
 ---
 name: env-setup
 description: 扫描代码库中的环境变量，生成 .env.example，验证 .env，并确保 .gitignore 安全
+description_en: "Scan the code base for environment variables, generate .env.example, verify .env, and secure .gitignore"
+description_ar: "قم بمسح قاعدة التعليمات البرمجية بحثًا عن متغيرات البيئة، وقم بإنشاء .env.example، والتحقق من .env، وتأمين .gitignore"
+description_ms: "Imbas pemboleh ubah persekitaran dalam pangkalan kod, jana .env.example, sahkan .env dan pastikan .gitignore selamat"
+description_vi: "Quét biến môi trường trong cơ sở mã, tạo .env.example, xác thực .env và đảm bảo .gitignore an toàn"
 version: 1.0.0
 author: Sovereign Skills
 tags: [openclaw, agent-skills, automation, productivity, free, env, environment, configuration, security]

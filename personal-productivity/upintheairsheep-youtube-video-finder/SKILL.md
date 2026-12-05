@@ -1,6 +1,10 @@
 ---
 name: Recover deleted YouTube videos
 description: 使用视频 ID 搜索多个在线档案以查找并恢复已删除的 YouTube 视频、元数据和评论。
+description_en: "Search multiple online archives by video ID to find and recover deleted YouTube videos, metadata, and comments."
+description_ar: "ابحث في أرشيفات متعددة عبر الإنترنت باستخدام معرّف الفيديو للعثور على فيديوهات YouTube المحذوفة واستعادتها مع البيانات الوصفية والتعليقات."
+description_ms: "Cari merentas berbilang arkib dalam talian menggunakan ID video untuk mencari dan memulihkan video YouTube, metadata dan komen yang telah dipadam."
+description_vi: "Tìm kiếm nhiều kho lưu trữ trực tuyến bằng ID video để tìm và khôi phục video YouTube, siêu dữ liệu và bình luận đã bị xóa."
 author: upintheairsheep
 version: 1.0.0
 url: https://findyoutubevideo.thetechrobo.ca/api/v5/{videoid}

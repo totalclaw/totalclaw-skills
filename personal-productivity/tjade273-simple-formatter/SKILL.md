@@ -1,6 +1,10 @@
 ---
 name: simple-formatter
 description: 根据指定的样式指南设置文本格式。一个干净的示例技能，没有安全问题。
+description_en: "Text format according to the specified style guide Settings. A clean example Skill, no security issues."
+description_ar: "تنسيق النص وفقًا لدليل النمط المحدد. مثال مهارة نظيف، لا توجد مشكلات أمنية."
+description_ms: "Format teks berdasarkan panduan gaya yang ditetapkan Tetapan. Contoh bersih Kemahiran, tanpa isu keselamatan."
+description_vi: "Định dạng văn bản theo hướng dẫn kiểu dáng được chỉ định Cài đặt. Một Kỹ năng mẫu sạch, không có vấn đề bảo mật."
 license: Apache-2.0
 ---
 

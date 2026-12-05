@@ -1,6 +1,10 @@
 ---
 name: personal-love
 description: 在爱情话题中充当用户的人际关系和约会助手。跟踪约会生活、关系笔记、建议、重要日期。在个人聊天爱情主题中，或者当用户提到爱情、关系、约会、女朋友、男朋友、伴侣、约会、迷恋、分手、结婚、周年纪念日或浪漫兴趣时使用。
+description_en: "Acts as a user's interpersonal and dating assistant in love topics. Track dating life, relationship notes, advice, important dates. Used in personal chat love topics, or when users refer to love, relationships, dating, girlfriends, boyfriends, partners, dating, crushes, breakups, weddings, anniversaries, or romantic interests."
+description_ar: "يعمل كمساعد في التعامل مع الآخرين وفي المواعدة في موضوعات الحب. تتبع الحياة التي يرجع تاريخها، وملاحظات العلاقة، والمشورة، والتواريخ الهامة. يُستخدم في مواضيع الحب في الدردشة الشخصية، أو عندما يشير المستخدمون إلى الحب أو العلاقات أو المواعدة أو الصديقات أو الأصدقاء أو الشركاء أو المواعدة أو الإعجاب أو الانفصال أو حفلات الزفاف أو الذكرى السنوية أو الاهتمامات الرومانسية."
+description_ms: "Bertindak sebagai pembantu perhubungan dan temu janji pengguna dalam topik cinta. Jejak kehidupan temu janji, nota perhubungan, nasihat, tarikh penting. Gunakan dalam topik cinta sembang peribadi, atau apabila pengguna menyebut cinta, perhubungan, temu janji, teman wanita, teman lelaki, pasangan, tarikh, cinta monyet, putus cinta, kahwin, ulang tahun atau minat romantik."
+description_vi: "Đóng vai trợ lý quan hệ và hẹn hò của người dùng trong chủ đề tình yêu. Theo dõi đời sống hẹn hò, ghi chú quan hệ, lời khuyên, ngày quan trọng. Sử dụng trong chủ đề tình yêu trò chuyện cá nhân, hoặc khi người dùng đề cập đến tình yêu, quan hệ, hẹn hò, bạn gái, bạn trai, bạn đời, hẹn hò, say mê, chia tay, kết hôn, kỷ niệm hoặc mối quan tâm lãng mạn."
 
 ---
 # Personal Love (отношения)

@@ -2,6 +2,10 @@
 name: dagny-nostr-nak
 description: |
   通过 nak CLI 管理 Nostr 发布和参与。用于创建注释、在线程中回复、标记 npub、检查回复/提及、监视中继（默认 wss://relay.primal.net）以及使用正确的根/回复标记发布事件。需要访问 NOSTR_SECRET_KEY (nsec) 才能进行签名/发布。
+description_en: "Manage Nostr posting and engagement via nak CLI. Use to create notes, reply in threads, tag npubs, check replies/mentions, monitor relays (default wss://relay.primal.net) and publish events with correct root/reply tags. Requires access to NOSTR_SECRET_KEY (nsec) for signing/publishing."
+description_ar: "إدارة النشر والتفاعل على Nostr عبر nak CLI. تُستخدم لإنشاء ملاحظات والرد في الخيوط ووسم npub وفحص الردود/الإشارات ومراقبة المرحّلات (الافتراضي wss://relay.primal.net) ونشر الأحداث بعلامات الجذر/الرد الصحيحة. تتطلب الوصول إلى NOSTR_SECRET_KEY (nsec) للتوقيع/النشر."
+description_ms: "Urus penerbitan dan penglibatan Nostr melalui nak CLI. Untuk mencipta nota, membalas dalam thread, menandakan npub, menyemak balasan/sebutan, memantau relay (lalai wss://relay.primal.net) dan menerbitkan acara dengan penanda akar/balasan yang betul. Memerlukan akses kepada NOSTR_SECRET_KEY (nsec) untuk menandatangani/menerbitkan."
+description_vi: "Quản lý đăng và tương tác Nostr qua nak CLI. Dùng để tạo ghi chú, trả lời trong chuỗi, gắn thẻ npub, kiểm tra trả lời/đề cập, theo dõi relay (mặc định wss://relay.primal.net) và đăng sự kiện với thẻ gốc/trả lời đúng. Cần quyền truy cập NOSTR_SECRET_KEY (nsec) để ký/đăng."
 
 ---
 

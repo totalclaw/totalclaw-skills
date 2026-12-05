@@ -3,6 +3,10 @@ id: smart-cache
 version: 1.0.0
 name: Smart Cache
 description: 具有 LRU/LFU 策略和 TTL 管理的智能缓存
+description_en: "Smart caching with LRU/LFU policy and TTL management"
+description_ar: "التخزين المؤقت الذكي مع سياسة LRU/LFU وإدارة TTL"
+description_ms: "Cache pintar dengan strategi LRU/LFU dan pengurusan TTL"
+description_vi: "Bộ nhớ đệm thông minh với chính sách LRU/LFU và quản lý TTL"
 author: NeoClaw Team
 category: utility
 tags:

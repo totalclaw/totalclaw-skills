@@ -2,6 +2,10 @@
 name: sonic-build
 description: |
   从 sonic-buildimage 构建 SONiC（云中开放网络软件）切换镜像。在构建 VS/ASIC 映像、配置构建并行性/内存/缓存、调试构建失败、管理子模块、清理工件或优化构建性能时使用。涵盖所有平台（VS、broadcom、mellanox、marvell、nvidia-bluefield）。
+description_en: "Build SONiC (Software for Open Networking in the Cloud) switch images from sonic-buildimage. Use when building VS/ASIC images, configuring build parallelism/memory/cache, debugging build failures, managing submodules, cleaning artifacts, or optimizing build performance. Covers all platforms (VS, broadcom, mellanox, marvell, nvidia-bluefield)."
+description_ar: "بناء صورة تبديل SONiC (برنامج الشبكات المفتوح في السحابة) من sonic-buildimage. يُستخدم عند بناء صور VS/ASIC، إعداد توازي/ذاكرة/تخزين مؤقت للبناء، تصحيح أخطاء البناء، إدارة الوحدات الفرعية، تنظيف المخرجات أو تحسين أداء البناء. يغطي جميع المنصات (VS، broadcom، mellanox، marvell، nvidia-bluefield)."
+description_ms: "Bina imej suis SONiC (Perisian Rangkaian Terbuka dalam Awan) daripada sonic-buildimage. Gunakan semasa membina imej VS/ASIC, mengkonfigurasi keselarian/memori/cache binaan, menyahpepijat kegagalan binaan, mengurus submodul, membersihkan artifak atau mengoptimumkan prestasi binaan. Meliputi semua platform (VS, broadcom, mellanox, marvell, nvidia-bluefield)."
+description_vi: "Xây dựng hình ảnh chuyển mạch SONiC (Phần mềm mạng mở trong đám mây) từ sonic-buildimage. Dùng khi xây dựng hình ảnh VS/ASIC, cấu hình song song/bộ nhớ/bộ đệm xây dựng, gỡ lỗi lỗi xây dựng, quản lý mô-đun con, dọn dẹp sản phẩm hoặc tối ưu hiệu suất xây dựng. Bao gồm tất cả nền tảng (VS, broadcom, mellanox, marvell, nvidia-bluefield)."
 
 ---
 

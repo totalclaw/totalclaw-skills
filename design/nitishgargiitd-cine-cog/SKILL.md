@@ -2,6 +2,10 @@
 name: cine-cog
 description: |
   如果您能想象得到，CellCog 可以将其拍摄下来。具有一致角色的大宽银幕电影——以前需要数百万美元的制作预算，现在只需一个提示即可生成。短片、音乐视频、品牌电影、电影制作——史诗般的作品、电影灯光、大规模的视觉故事讲述。大型电影院，人人都可以参观。
+description_en: "If you can imagine it, CellCog can film it. Widescreen cinema with consistent characters—previously requiring million-dollar production budgets, now generated from a single prompt. Short films, music videos, brand films, filmmaking—epic productions, cinematic lighting, large-scale visual storytelling. A grand cinema everyone can visit."
+description_ar: "إذا كان بإمكانك تخيّله، يمكن لـ CellCog تصويره. سينما عريضة الشاشة بشخصيات متسقة — كانت تتطلب سابقًا ميزانيات إنتاج بالملايين، والآن تُولَّد بمجرد موجّه واحد. أفلام قصيرة، فيديوهات موسيقية، أفلام علامات تجارية، صناعة أفلام — أعمال ملحمية، إضاءة سينمائية، سرد بصري واسع النطاق. سينما كبيرة يستطيع الجميع زيارتها."
+description_ms: "Jika anda boleh bayangkannya, CellCog boleh merakamnya. Filem skrin lebar besar dengan Peranan yang konsisten — dahulunya memerlukan bajet produksi berjuta dolar, kini dijana dengan satu gesaan sahaja. Filem pendek, video muzik, filem jenama, pembikinan filem — karya epik, pencahayaan sinematik, penceritaan visual berskala besar. Pawagam besar, terbuka untuk semua."
+description_vi: "Nếu bạn có thể tưởng tượng ra, CellCog có thể quay lại được. Phim màn ảnh rộng với Vai trò nhất quán — trước đây cần ngân sách sản xuất hàng triệu đô, giờ chỉ cần một câu lệnh là tạo ra. Phim ngắn, video âm nhạc, phim thương hiệu, sản xuất phim — tác phẩm sử thi, ánh sáng điện ảnh, kể chuyện bằng hình ảnh quy mô lớn. Rạp chiếu phim lớn, ai cũng có thể ghé thăm."
 metadata:
   openclaw:
     emoji: "🎬"

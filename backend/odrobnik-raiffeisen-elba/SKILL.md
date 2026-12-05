@@ -1,6 +1,10 @@
 ---
 name: raiffeisen-elba
 description: 自动化 Raiffeisen ELBA 网上银行：登录/注销、列出帐户以及通过 Playwright 获取交易。
+description_en: "Automate Raiffeisen ELBA Online Banking: login/logout, list accounts and get transactions via Playwright."
+description_ar: "أتمتة الخدمات المصرفية عبر الإنترنت في Raiffeisen ELBA: تسجيل الدخول/الخروج، وقائمة الحسابات والحصول على المعاملات عبر Playwright."
+description_ms: "Automasikan perbankan dalam talian Raiffeisen ELBA: log masuk/keluar, senaraikan akaun dan dapatkan transaksi melalui Playwright."
+description_vi: "Tự động hóa ngân hàng trực tuyến Raiffeisen ELBA: đăng nhập/đăng xuất, liệt kê tài khoản và lấy giao dịch qua Playwright."
 summary: "Raiffeisen ELBA banking automation: login, accounts, transactions."
 version: "1.4.4"
 homepage: https://github.com/odrobnik/raiffeisen-elba-skill

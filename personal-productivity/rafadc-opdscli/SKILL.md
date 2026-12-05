@@ -1,6 +1,10 @@
 ---
 name: opdscli
 description: 使用 opdscli CLI 从 OPDS 目录浏览、搜索和下载电子书。在添加/管理目录、搜索书籍、下载电子书或浏览最新添加内容时使用。
+description_en: "Use opdscli CLI to browse, search, and download ebooks from the OPDS catalog. Use when adding/managing catalogs, searching for books, downloading e-books, or browsing the latest additions."
+description_ar: "استخدم opdscli CLI لتصفح الكتب الإلكترونية والبحث فيها وتنزيلها من كتالوج OPDS. يُستخدم عند إضافة/إدارة الكتالوجات أو البحث عن الكتب أو تنزيل الكتب الإلكترونية أو تصفح أحدث الإضافات."
+description_ms: "Gunakan opdscli CLI untuk melayari, mencari dan memuat turun e-buku daripada katalog OPDS. Gunakan apabila menambah/mengurus katalog, mencari buku, memuat turun e-buku atau melayari kandungan terkini."
+description_vi: "Duyệt, tìm kiếm và tải sách điện tử từ danh mục OPDS bằng opdscli CLI. Sử dụng khi thêm/quản lý danh mục, tìm kiếm sách, tải sách điện tử hoặc duyệt nội dung mới thêm."
 homepage: https://github.com/rafadc/opdscli
 metadata: {"clawdbot":{"emoji":"📚","requires":{"bins":["opdscli"]},"install":[{"id":"brew","kind":"brew","tap":"rafadc/opdscli","formula":"opdscli","bins":["opdscli"],"label":"Install opdscli (brew)"}]}}
 ---

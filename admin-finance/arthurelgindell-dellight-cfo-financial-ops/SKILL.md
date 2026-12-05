@@ -1,6 +1,10 @@
 ---
 name: cfo-financial-ops
 description: Chief Financial Officer operations for DELLIGHT.AI. Use for financial modeling, unit economics analysis, burn rate tracking, runway calculation, revenue forecasting, cost optimization, budget allocation, P&L management, and financial reporting. Activate when discussing finances, budgets, costs, margins, cash flow, pricing economics, or investment decisions. Reports to CEO with dotted line to CRO.
+description_zh: "为 DELLIGHT.AI 提供首席财务官运营支持。用于财务建模、单位经济分析、资金消耗率跟踪、资金跑道计算、收入预测、成本优化、预算分配、损益管理和财务报告。在讨论财务、预算、成本、利润率、现金流、定价经济性或投资决策时激活。向 CEO 汇报，虚线汇报给 CRO。"
+description_ar: "عمليات المدير المالي لـ DELLIGHT.AI. استخدمها للنمذجة المالية وتحليل اقتصاديات الوحدة وتتبع معدل حرق النقد وحساب المدة المتبقية للتمويل والتنبؤ بالإيرادات وتحسين التكاليف وتوزيع الميزانية وإدارة الأرباح والخسائر والتقارير المالية. فعّلها عند مناقشة الشؤون المالية أو الميزانيات أو التكاليف أو الهوامش أو التدفق النقدي أو اقتصاديات التسعير أو قرارات الاستثمار. ترفع تقاريرها إلى المدير التنفيذي مع ارتباط وظيفي ثانوي بمدير الإيرادات."
+description_ms: "Operasi Ketua Pegawai Kewangan untuk DELLIGHT.AI. Gunakan untuk pemodelan kewangan, analisis ekonomi unit, penjejakan kadar pembakaran tunai, pengiraan jangka masa kewangan, ramalan hasil, pengoptimuman kos, peruntukan belanjawan, pengurusan untung rugi, dan pelaporan kewangan. Aktifkan apabila membincangkan kewangan, belanjawan, kos, margin, aliran tunai, ekonomi harga, atau keputusan pelaburan. Melapor kepada CEO dengan garis putus-putus kepada CRO."
+description_vi: "Vận hành Giám đốc Tài chính cho DELLIGHT.AI. Dùng để lập mô hình tài chính, phân tích kinh tế đơn vị, theo dõi tốc độ đốt tiền, tính toán thời gian hoạt động còn lại, dự báo doanh thu, tối ưu chi phí, phân bổ ngân sách, quản lý P&L và báo cáo tài chính. Kích hoạt khi thảo luận về tài chính, ngân sách, chi phí, biên lợi nhuận, dòng tiền, kinh tế định giá hoặc quyết định đầu tư. Báo cáo cho CEO, có quan hệ báo cáo phụ cho CRO."
 ---
 
 # CFO Financial Operations

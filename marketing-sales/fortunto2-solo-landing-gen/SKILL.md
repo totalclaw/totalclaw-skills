@@ -2,6 +2,14 @@
 name: solo-landing-gen
 description: |
   从 PRD 生成登陆页面内容 — 英雄部分、功能、A/B 标题变体、CTA 和 SEO 元标记。当用户说“创建登陆页面”、“编写登陆副本”、“英雄部分”、“A/B 标题”或“登陆内容”时使用。可以为星体静态搭建实际页面。请勿用于 SEO 审核（使用 /seo-audit）。
+description_en: >-
+  Generate landing page content from a PRD — hero section, features, A/B headline variants, CTAs, and SEO meta tags. Use when the user says "create landing page", "write landing copy", "hero section", "A/B headline", or "landing content". Can build the actual page with Astro static. Do not use for SEO audits (use /seo-audit).
+description_ar: >-
+  إنشاء محتوى صفحة الهبوط من PRD — قسم البطل، الميزات، متغيرات العناوين A/B، CTA وعلامات SEO الوصفية. يُستخدم عندما يقول المستخدم "إنشاء صفحة هبوط"، "كتابة نص صفحة الهبوط"، "قسم البطل"، "عنوان A/B" أو "محتوى صفحة الهبوط". يمكنه إنشاء الصفحة الفعلية باستخدام Astro static. لا تستخدم لتدقيق SEO (استخدم /seo-audit).
+description_ms: >-
+  Jana kandungan halaman pendaratan daripada PRD — bahagian hero, ciri, varian tajuk A/B, CTA dan tag meta SEO. Gunakan apabila pengguna berkata "cipta halaman pendaratan", "tulis salinan pendaratan", "bahagian hero", "tajuk A/B" atau "kandungan pendaratan". Boleh membina halaman sebenar untuk Astro statik. Jangan gunakan untuk audit SEO (gunakan /seo-audit).
+description_vi: >-
+  Tạo nội dung trang đích từ PRD — phần hero, tính năng, biến thể tiêu đề A/B, CTA và thẻ meta SEO. Dùng khi người dùng nói "tạo trang đích", "viết nội dung trang đích", "phần hero", "tiêu đề A/B" hoặc "nội dung trang đích". Có thể dựng trang thực tế bằng Astro static. Không dùng để đánh giá SEO (dùng /seo-audit).
 license: MIT
 metadata:
   author: fortunto2

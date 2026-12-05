@@ -2,6 +2,10 @@
 name: agent-autonomy-kit
 version: 1.0.0
 description: 停止等待提示。继续工作。
+description_en: "Stop waiting for prompts. Keep working."
+description_ar: "توقف عن انتظار المطالبات. استمر في العمل."
+description_ms: "Hentikan gesaan menunggu. Teruskan kerja."
+description_vi: "Dừng gợi ý chờ. Tiếp tục làm việc."
 homepage: https://github.com/itskai-dev/agent-autonomy-kit
 metadata:
   openclaw:

@@ -2,6 +2,14 @@
 name: merge-check
 description: |
   分析 GitHub 拉取请求的可合并性 - 根据技术、架构、流程、社交和合规性因素预测它是否会被合并。当要求审查 PR、检查 PR 是否将被合并、评估 PR 质量或预测 PR 接受时使用。通过“owner/repo#number”或 URL 与任何 GitHub PR 配合使用。
+description_en: >-
+  Analyze the mergeability of a GitHub pull request - predict whether it will be merged based on technical, architectural, process, social, and compliance factors. Use when asked to review a PR, check whether a PR will be merged, assess PR quality, or predict PR acceptance. Works with any GitHub PR via "owner/repo#number" or URL.
+description_ar: >-
+  تحليل قابلية دمج طلبات السحب في GitHub - التنبؤ بما إذا كان سيتم دمجها بناءً على عوامل تقنية ومعمارية وإجرائية واجتماعية وامتثال. يُستخدم عند طلب مراجعة PR أو التحقق من دمج PR أو تقييم جودة PR أو التنبؤ بقبول PR. يعمل مع أي PR في GitHub عبر "owner/repo#number" أو URL.
+description_ms: >-
+  Analisis kebolehgabungan permintaan tarik GitHub - ramal sama ada ia akan digabungkan berdasarkan faktor teknikal, seni bina, proses, sosial dan pematuhan. Digunakan apabila diminta menyemak PR, menyemak sama ada PR akan digabungkan, menilai kualiti PR atau meramal penerimaan PR. Berfungsi dengan mana-mana PR GitHub melalui "owner/repo#number" atau URL.
+description_vi: >-
+  Phân tích khả năng hợp nhất của pull request GitHub - dự đoán liệu nó có được hợp nhất dựa trên yếu tố kỹ thuật, kiến trúc, quy trình, xã hội và tuân thủ. Dùng khi được yêu cầu xem xét PR, kiểm tra PR có được hợp nhất không, đánh giá chất lượng PR hoặc dự đoán PR được chấp nhận. Dùng với bất kỳ PR GitHub nào qua "owner/repo#number" hoặc URL.
 
 ---
 

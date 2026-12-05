@@ -2,6 +2,14 @@
 name: "schema-markup"
 description: |
   当用户想要在其网站上实施、审核或验证结构化数据（架构标记）时。当用户提及“结构化数据”、“schema.org”、“JSON-LD”、“丰富结果”、“丰富摘要”、“架构标记”、“常见问题解答架构”、“产品架构”、“HowTo 架构”或“Search Console 中的结构化数据错误”时使用。当有人询问为什么他们的内容没有显示丰富的结果或想要提高人工智能搜索可见性时也可以使用。不适用于一般 SEO 审核（使用 seo-audit）或技术 SEO 抓取问题（使用网站架构）。
+description_en: >-
+  Use when the user wants to implement, audit, or validate structured data (schema markup) on their website. Use when the user mentions "structured data", "schema.org", "JSON-LD", "rich results", "rich snippets", "schema markup", "FAQ schema", "product schema", "HowTo schema", or "structured data errors in Search Console". Also use when someone asks why their content isn't showing rich results or wants to improve AI search visibility. Not for general SEO audits (use seo-audit) or technical SEO crawl issues (use site-architecture).
+description_ar: >-
+  عندما يريد المستخدم تنفيذ أو تدقيق أو التحقق من البيانات المنظمة (علامات المخطط) على موقعه. تُستخدم عندما يذكر المستخدم "البيانات المنظمة" أو "schema.org" أو "JSON-LD" أو "النتائج الغنية" أو "المقتطفات الغنية" أو "علامات المخطط" أو "مخطط الأسئلة الشائعة" أو "مخطط المنتج" أو "مخطط HowTo" أو "أخطاء البيانات المنظمة في Search Console". تُستخدم أيضًا عندما يسأل أحدهم عن سبب عدم ظهور نتائج غنية لمحتواه أو يريد تحسين الظهور في بحث الذكاء الاصطناعي. لا تنطبق على تدقيق SEO العام (استخدم seo-audit) أو مشكلات الزحف التقني لـ SEO (استخدم بنية الموقع).
+description_ms: >-
+  Apabila pengguna ingin melaksanakan, mengaudit atau mengesahkan data berstruktur (penanda skema) di tapak web mereka. Boleh juga digunakan apabila pengguna menyebut "data berstruktur", "schema.org", "JSON-LD", "hasil kaya", "ringkasan kaya", "penanda skema", "skema Soalan Lazim", "skema produk", "skema HowTo" atau "ralat data berstruktur dalam Search Console". Boleh juga digunakan apabila seseorang bertanya mengapa kandungan mereka tidak memaparkan hasil kaya atau ingin meningkatkan keterlihatan carian AI. Tidak sesuai untuk audit SEO umum (gunakan seo-audit) atau isu pengelintaran SEO teknikal (gunakan seni bina tapak web).
+description_vi: >-
+  Khi người dùng muốn triển khai, kiểm tra hoặc xác minh dữ liệu có cấu trúc (thẻ schema) trên trang web của mình. Dùng khi người dùng đề cập đến "dữ liệu có cấu trúc", "schema.org", "JSON-LD", "kết quả phong phú", "đoạn trích phong phú", "thẻ schema", "schema câu hỏi thường gặp", "schema sản phẩm", "schema HowTo" hoặc "lỗi dữ liệu có cấu trúc trong Search Console". Cũng có thể dùng khi ai đó hỏi tại sao nội dung của họ không hiển thị kết quả phong phú hoặc muốn cải thiện khả năng hiển thị tìm kiếm AI. Không áp dụng cho đánh giá SEO nói chung (dùng seo-audit) hoặc vấn đề thu thập SEO kỹ thuật (dùng kiến trúc trang web).
 license: MIT
 metadata:
   version: 1.0.0

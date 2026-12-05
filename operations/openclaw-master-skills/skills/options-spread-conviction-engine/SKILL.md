@@ -1,6 +1,10 @@
 ---
 name: options-spread-conviction-engine
 description: Multi-regime options spread analysis engine with quantitative rigor. Features regime detection (VIX-based), GARCH volatility forecasting, drawdown-constrained Kelly position sizing, and walk-forward backtesting. Scores vertical spreads (bull put, bear call, bull call, bear put) and multi-leg strategies (iron condors, butterflies, calendar spreads) using Ichimoku, RSI, MACD, Bollinger Bands, and IV term structure analysis.
+description_zh: "多策略期权价差分析引擎，具备量化严谨性。功能包括基于VIX的市场状态检测、GARCH波动率预测、受回撤约束的凯利仓位管理以及滚动前向回测。利用一目均衡表、RSI、MACD、布林带和隐含波动率期限结构分析，对垂直价差（牛市看跌、熊市看涨、牛市看涨、熊市看跌）和多腿策略（铁鹰、蝶式、日历价差）进行评分。"
+description_ar: "محرك تحليل فروق الخيارات متعدد الأنظمة بدقة كمية. يتضمن كشف الأنظمة (استنادًا إلى VIX)، والتنبؤ بتقلب GARCH، وتحديد حجم المركز وفق Kelly المقيّد بالسحب، والاختبار الخلفي المتقدم. يقيّم الفروق الرأسية (بيع put صاعد، بيع call هابط، شراء call صاعد، شراء put هابط) والاستراتيجيات متعددة الأرجل (iron condors، butterflies، فروق التقويم) باستخدام Ichimoku وRSI وMACD ونطاقات Bollinger وتحليل هيكل مدة IV."
+description_ms: "Enjin analisis spread opsyen berbilang rejim dengan ketelitian kuantitatif. Ciri pengesanan rejim (berasaskan VIX), ramalan turun naik GARCH, saiz kedudukan Kelly terhad drawdown dan ujian belakang walk-forward. Menilai spread menegak (bull put, bear call, bull call, bear put) dan strategi berbilang kaki (iron condor, rama-rama, spread kalendar) menggunakan Ichimoku, RSI, MACD, Bollinger Bands dan analisis struktur istilah IV."
+description_vi: "Công cụ phân tích chênh lệch quyền chọn đa chế độ với độ chặt chẽ định lượng. Gồm phát hiện chế độ (dựa trên VIX), dự báo biến động GARCH, định cỡ vị thế Kelly ràng buộc drawdown và backtest walk-forward. Chấm điểm chênh lệch dọc (bull put, bear call, bull call, bear put) và chiến lược nhiều chân (iron condor, butterfly, calendar spread) dùng Ichimoku, RSI, MACD, Bollinger Bands và phân tích cấu trúc kỳ hạn IV."
 version: 2.3.0
 author: Leonardo Da Pinchy
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: fred-navigator
 description: 使用 fredapi 导航 FRED 类别和系列，支持具有意图识别和双重验证的自然语言查询。
+description_en: "Use fredapi to navigate FRED categories and series, supporting natural language queries with intent recognition and two-factor authentication."
+description_ar: "استخدم fredapi للتنقل بين فئات وسلاسل FRED، ودعم استعلامات اللغة الطبيعية من خلال التعرف على النية والمصادقة الثنائية."
+description_ms: "Navigasi kategori dan siri FRED menggunakan fredapi, menyokong pertanyaan bahasa semula jadi dengan pengecaman niat dan pengesahan berganda."
+description_vi: "Sử dụng fredapi để điều hướng các danh mục và chuỗi của FRED, hỗ trợ truy vấn ngôn ngữ tự nhiên với nhận diện ý định và xác thực kép."
 metadata:
   short-description: FRED navigation and lookup
 ---

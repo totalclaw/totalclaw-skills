@@ -1,6 +1,10 @@
 ---
 name: "12306"
 description: 查询中国铁路12306查询列车时刻表、剩余车票、车站信息。当用户询问中国境内的火车/高铁/火车票、时刻表或可用性时使用。
+description_en: "Query China Railway 12306 for train timetables, remaining tickets, and station information. Used when users inquire about train/high-speed rail/train tickets, timetables or availability within China."
+description_ar: "الاستعلام عن السكك الحديدية الصينية 12306 للحصول على جداول مواعيد القطارات والتذاكر المتبقية ومعلومات المحطة. يُستخدم عندما يستفسر المستخدمون عن تذاكر القطار/السكك الحديدية عالية السرعة/القطار، أو الجداول الزمنية أو مدى التوفر داخل الصين."
+description_ms: "Cari jadual waktu kereta api, tiket yang tinggal dan maklumat stesen di China Railway 12306. Gunakan apabila pengguna bertanya tentang kereta api/kereta api laju/tiket kereta api, jadual waktu atau ketersediaan dalam China."
+description_vi: "Truy vấn China Railway 12306 để tra cứu lịch tàu, vé còn lại, thông tin ga. Sử dụng khi người dùng hỏi về tàu/tàu cao tốc/vé tàu trong lãnh thổ Trung Quốc, lịch trình hoặc tình trạng còn vé."
 metadata: {"openclaw":{"emoji":"🚄","requires":{"bins":["node"]}}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: redacta
 description: Redacta 对医疗文件进行假名化——用标记令牌替换患者标识符（NHS 号码、出生日期、邮政编码、电话号码、医院号码），以便人工智能可以安全地处理临床内容。由 PharmaTools.AI 构建。
+description_en: "Redacta pseudonyms medical documents – replacing patient identifiers (NHS number, date of birth, postcode, phone number, hospital number) with tokenized tokens so that clinical content can be processed securely by AI. Built by PharmaTools.AI."
+description_ar: "المستندات الطبية ذات الأسماء المستعارة من Redacta - استبدال معرفات المريض (رقم NHS، تاريخ الميلاد، الرمز البريدي، رقم الهاتف، رقم المستشفى) برموز مميزة بحيث يمكن معالجة المحتوى السريري بشكل آمن بواسطة الذكاء الاصطناعي. تم إنشاؤه بواسطة PharmaTools.AI."
+description_ms: "Redacta menyamarkan fail perubatan — menggantikan pengecam pesakit (nombor NHS, tarikh lahir, poskod, nombor telefon, nombor hospital) dengan token penanda supaya AI boleh memproses kandungan klinikal dengan selamat. Dibina oleh PharmaTools.AI."
+description_vi: "Redacta ẩn danh hóa tài liệu y tế — thay thế định danh bệnh nhân (số NHS, ngày sinh, mã bưu chính, số điện thoại, số bệnh viện) bằng token đánh dấu để AI có thể xử lý nội dung lâm sàng một cách an toàn. Được xây dựng bởi PharmaTools.AI."
 metadata:
   {
     "openclaw":

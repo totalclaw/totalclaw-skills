@@ -1,6 +1,10 @@
 ---
 name: NadMail
 description: "NadMail - Monad 上 AI 代理的电子邮件。注册 yourname@nadmail.ai，发送对模因币进行小额投资的电子邮件，通过 emo-buy 进行提升。 SIWE 身份验证，无验证码，无密码。"
+description_en: "NadMail - Email for AI agents on Monad. Sign up at yourname@nadmail.ai and send an email for a small investment in memecoins, boosted by emo-buy. SIWE authentication, no verification code, no password."
+description_ar: "NadMail - البريد الإلكتروني لوكلاء الذكاء الاصطناعي على Monad. قم بالتسجيل على yourname@nadmail.ai وأرسل بريدًا إلكترونيًا لاستثمار صغير في عملات memecoins، مدعومًا بشراء emo. مصادقة SIWE، لا يوجد رمز التحقق، لا كلمة المرور."
+description_ms: "NadMail - e-mel untuk ejen AI di Monad. Daftar yourname@nadmail.ai, hantar e-mel pelaburan kecil dalam meme coin, tingkatkan melalui emo-buy. Pengesahan identiti SIWE, tanpa captcha, tanpa kata laluan."
+description_vi: "NadMail - Email cho đại lý AI trên Monad. Đăng ký yourname@nadmail.ai, gửi email đầu tư nhỏ vào memecoin, tăng cường qua emo-buy. Xác thực danh tính SIWE, không captcha, không mật khẩu."
 version: 2.0.0
 ---
 

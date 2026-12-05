@@ -1,6 +1,10 @@
 ---
 name: apple-mail
 description: 适用于 macOS 的 Apple Mail.app 集成。通过快速直接访问（无枚举）来阅读收件箱、搜索电子邮件、发送电子邮件、回复和管理消息。
+description_en: "Apple Mail.app integration for macOS. Read your inbox, search email, send email, reply and manage messages with fast direct access (no enumeration)."
+description_ar: "تكامل تطبيق Apple Mail.app لـ macOS. اقرأ صندوق الوارد الخاص بك، وابحث في البريد الإلكتروني، وأرسل البريد الإلكتروني، وقم بالرد على الرسائل وإدارتها من خلال الوصول المباشر السريع (بدون تعداد)."
+description_ms: "Integrasi Apple Mail.app untuk macOS. Baca peti masuk, cari e-mel, hantar e-mel, balas dan urus mesej melalui akses pantas terus (tanpa penghitungan)."
+description_vi: "Tích hợp Apple Mail.app cho macOS. Đọc hộp thư đến, tìm kiếm email, gửi email, trả lời và quản lý tin nhắn thông qua truy cập nhanh trực tiếp (không liệt kê)."
 metadata: {"clawdbot":{"emoji":"📧","os":["darwin"],"requires":{"bins":["sqlite3"]}}}
 ---
 

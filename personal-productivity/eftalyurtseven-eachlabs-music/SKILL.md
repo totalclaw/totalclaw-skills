@@ -1,6 +1,10 @@
 ---
 name: eachlabs-music
 description: 使用 EachLabs Mureka AI 模型生成歌曲、乐器、歌词和播客。还支持歌曲扩展、词干分离和歌曲识别。当用户想要创建音乐、歌词或音频内容时使用。
+description_en: "Generate songs, instruments, lyrics, and podcasts using EachLabs Mureka AI models. Song expansion, stemming and song identification are also supported. Used when the user wants to create music, lyrics, or audio content."
+description_ar: "قم بإنشاء الأغاني والآلات الموسيقية وكلمات الأغاني والبودكاست باستخدام نماذج EachLabs Mureka AI. يتم أيضًا دعم توسيع الأغنية وأصلها وتحديد الأغنية. يُستخدم عندما يريد المستخدم إنشاء موسيقى أو كلمات أو محتوى صوتي."
+description_ms: "Jana lagu, instrumental, lirik dan podcast menggunakan model EachLabs Mureka AI. Turut menyokong lanjutan lagu, pemisahan stem dan pengecaman lagu. Gunakan apabila pengguna ingin mencipta muzik, lirik atau kandungan audio."
+description_vi: "Tạo bài hát, nhạc cụ, lời bài hát và podcast bằng mô hình EachLabs Mureka AI. Cũng hỗ trợ mở rộng bài hát, tách stem và nhận diện bài hát. Dùng khi người dùng muốn tạo nhạc, lời bài hát hoặc nội dung âm thanh."
 metadata:
   author: eachlabs
   version: "1.0"

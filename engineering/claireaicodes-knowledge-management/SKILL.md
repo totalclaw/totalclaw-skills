@@ -1,6 +1,10 @@
 ---
 name: knowledge-management
 description: 按内容类型（研究、决策、见解、课程、模式、项目、参考、教程）将 OpenClaw 知识条目组织并分类到本地文件夹中。
+description_en: "Organize and categorize OpenClaw knowledge items into local folders by content type (Research, Decisions, Insights, Courses, Patterns, Projects, References, Tutorials)."
+description_ar: "تنظيم وتصنيف عناصر المعرفة OpenClaw في مجلدات محلية حسب نوع المحتوى (الأبحاث، القرارات، الرؤى، الدورات التدريبية، الأنماط، المشاريع، المراجع، البرامج التعليمية)."
+description_ms: "Susun dan klasifikasikan entri pengetahuan OpenClaw ke dalam folder setempat mengikut jenis kandungan (penyelidikan, keputusan, pandangan, kursus, corak, projek, rujukan, tutorial)."
+description_vi: "Tổ chức và phân loại các mục tri thức OpenClaw vào thư mục cục bộ theo loại nội dung (nghiên cứu, quyết định, hiểu biết, khóa học, mô hình, dự án, tham khảo, hướng dẫn)."
 homepage: https://github.com/ClaireAICodes/openclaw-skill-knowledge-management
 metadata: { "openclaw": { "emoji": "📚", "requires": { "bins": ["km"] } } }
 ---

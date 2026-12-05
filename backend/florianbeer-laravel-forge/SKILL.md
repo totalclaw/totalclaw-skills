@@ -1,6 +1,10 @@
 ---
 name: laravel-forge
 description: 通过 Forge API 管理 Laravel Forge 服务器、站点、部署、数据库、集成等。
+description_en: "Manage Laravel Forge servers, sites, deployments, databases, integrations and more via Forge API."
+description_ar: "إدارة خوادم Laravel Forge والمواقع وعمليات النشر وقواعد البيانات والتكاملات وغيرها عبر Forge API."
+description_ms: "Urus pelayan, laman, penggunaan, pangkalan data, integrasi dan lain-lain Laravel Forge melalui Forge API."
+description_vi: "Quản lý máy chủ, trang, triển khai, cơ sở dữ liệu, tích hợp Laravel Forge, v.v. qua Forge API."
 metadata:
   openclaw:
     requires:

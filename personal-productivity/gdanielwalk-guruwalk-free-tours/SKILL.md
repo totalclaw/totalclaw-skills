@@ -4,6 +4,10 @@ description: |
   通过 GuruWalk MCP 服务器搜索 GuruWalk 免费游览并返回可预订选项
   按城市、日期和语言。当用户要求免费游览、步行时使用此技能
   旅游、带导游的城市旅游、城市计划或特定日期的旅游可用性。
+description_en: "Search GuruWalk free tours and return bookable options by city, date and language via the GuruWalk MCP server. Use this skill when users ask for free tours, walking tours, guided city tours, city plans or tour availability on a specific date."
+description_ar: "البحث عن جولات GuruWalk المجانية وإرجاع الخيارات القابلة للحجز حسب المدينة والتاريخ واللغة عبر خادم GuruWalk MCP. استخدم هذه المهارة عندما يطلب المستخدم جولات مجانية، أو جولات مشي، أو جولات مدينة بمرشد، أو خطط مدينة، أو توفر الجولات في تاريخ محدد."
+description_ms: "Cari lawatan percuma GuruWalk melalui pelayan GuruWalk MCP dan kembalikan pilihan yang boleh ditempah mengikut bandar, tarikh dan bahasa. Gunakan Kemahiran ini apabila pengguna meminta lawatan percuma, lawatan berjalan kaki, lawatan bandar berpemandu, rancangan bandar atau ketersediaan lawatan pada tarikh tertentu."
+description_vi: "Tìm kiếm tour miễn phí GuruWalk qua GuruWalk MCP máy chủ và trả về các lựa chọn có thể đặt theo thành phố, ngày và ngôn ngữ. Dùng Kỹ năng này khi người dùng yêu cầu tour miễn phí, tour đi bộ, tour thành phố có hướng dẫn viên, kế hoạch thành phố hoặc tình trạng tour vào ngày cụ thể."
 
 ---
 

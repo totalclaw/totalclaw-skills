@@ -1,6 +1,10 @@
 ---
 name: u2-tts
 description: 使用 UniSound 的 TTS WebSocket API 进行文本到语音转换，从文本生成高质量的中文普通话音频。支持多种声音、参数可调、实时流媒体合成。
+description_en: "Generate high-quality Chinese Mandarin audio from text using UniSound's TTS WebSocket API for text-to-speech conversion. Supports multiple sounds, adjustable parameters, and real-time streaming synthesis."
+description_ar: "قم بإنشاء صوت لغة الماندرين الصينية عالي الجودة من النص باستخدام UniSound's TTS WebSocket API لتحويل النص إلى كلام. يدعم أصوات متعددة، ومعلمات قابلة للتعديل، وتوليف البث في الوقت الحقيقي."
+description_ms: "Gunakan TTS UniSound WebSocket API untuk penukaran teks ke pertuturan, menjana audio Mandarin Cina berkualiti tinggi daripada teks. Menyokong pelbagai suara, parameter boleh laras, sintesis penstriman masa nyata."
+description_vi: "Sử dụng TTS WebSocket API của UniSound để chuyển văn bản thành giọng nói, tạo âm thanh tiếng Quan Thoại chất lượng cao từ văn bản. Hỗ trợ nhiều giọng, tham số điều chỉnh được, tổng hợp phát trực tuyến thời gian thực."
 metadata:
   openclaw:
     requires:

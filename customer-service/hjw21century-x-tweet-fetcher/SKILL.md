@@ -4,6 +4,10 @@ description: |
   无需登录或 API 密钥即可从 X/Twitter 获取推文。
   支持常规推文、长推文、引用推文和完整 X 文章。
   零依赖，零配置。
+description_en: "Fetch tweets from X/Twitter without login or a API key. Supports regular tweets, long tweets, quote tweets, and full X articles. Zero dependencies, zero configuration."
+description_ar: "اجلب التغريدات من X/Twitter دون تسجيل دخول أو مفتاح API. يدعم التغريدات العادية والطويلة والمقتبسة ومقالات X الكاملة. بلا تبعيات، بلا إعداد."
+description_ms: "Dapatkan tweet daripada X/Twitter tanpa log masuk atau kunci API. Menyokong tweet biasa, tweet panjang, tweet petikan dan artikel X penuh. Sifar kebergantungan, sifar konfigurasi."
+description_vi: "Lấy tweet từ X/Twitter mà không cần đăng nhập hoặc khóa API. Hỗ trợ tweet thường, tweet dài, tweet trích dẫn và toàn bộ bài viết X. Không phụ thuộc, không cấu hình."
 
 ---
 

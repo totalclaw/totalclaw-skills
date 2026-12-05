@@ -4,6 +4,10 @@ description: |
   帮助检测人工智能代理市场中的克隆农业和声誉游戏。
   识别几乎重复的技能，这些技能会清洗 ID、批量发布模式、
   以及通过协调上传人为的声誉膨胀。
+description_en: "Help detect clone farming and reputation gaming in AI agent marketplaces. Identify near-duplicate skills that wash IDs, bulk publishing patterns, and artificial reputation inflation through coordinated uploads."
+description_ar: "يساعد في اكتشاف الزراعة المنسوخة وألعاب السمعة في أسواق وكلاء الذكاء الاصطناعي. يحدد المهارات شبه المكررة التي تغسل المعرّفات، وأنماط النشر بالجملة، وتضخيم السمعة الاصطناعي عبر الرفع المنسّق."
+description_ms: "Bantu mengesan pertanian klon dan permainan reputasi dalam pasaran ejen AI. Kenal pasti Kemahiran yang hampir pendua yang mencuci ID, corak penerbitan pukal dan pembengkakan reputasi buatan melalui muat naik yang diselaraskan."
+description_vi: "Giúp phát hiện nông nghiệp nhân bản và thao túng danh tiếng trên thị trường tác nhân AI. Xác định các Kỹ năng gần như trùng lặp, những Kỹ năng rửa ID, mô hình đăng hàng loạt và thổi phồng danh tiếng nhân tạo qua tải lên phối hợp."
 version: 1.0.0
 metadata:
   openclaw:

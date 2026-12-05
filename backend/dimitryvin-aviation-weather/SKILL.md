@@ -2,6 +2,13 @@
 name: aviation-weather
 description: |
   从 Aviationweather.gov 获取航空天气数据（METAR、TAF、PIREP）。用于飞行计划、天气简报、检查机场状况或任何与飞行员相关的天气查询。在“METAR”、“TAF”、“航班天气”、“机场天气”、“航空天气”、“飞行员报告”、“PIREP”或特定 ICAO 代码上触发。
+description_en: >-
+  Fetch aviation weather data (METAR, TAF, PIREP) from Aviationweather.gov. Use for flight planning, weather briefings, checking airport conditions, or any pilot-related weather query. Triggers on "METAR," "TAF," "flight weather," "airport weather," "aviation weather," "pilot report," "PIREP," or specific ICAO codes.
+description_ar: >-
+  جلب بيانات الطقس الجوي (METAR، TAF، PIREP) من Aviationweather.gov. يُستخدم لتخطيط الرحلات، إحاطات الطقس، فحص ظروف المطار أو أي استعلام طقس متعلق بالطيارين. يُفعّل عند "METAR"، "TAF"، "طقس الرحلة"، "طقس المطار"، "الطقس الجوي"، "تقارير الطيارين"، "PIREP" أو رموز ICAO محددة.
+description_ms: >-
+  Dapatkan data cuaca penerbangan (METAR, TAF, PIREP) daripada Aviationweather.gov. Digunakan untuk perancangan penerbangan, taklimat cuaca, semakan keadaan lapangan terbang atau sebarang pertanyaan cuaca berkaitan juruterbang. Dicetuskan pada "METAR", "TAF", "cuaca penerbangan", "cuaca lapangan terbang", "cuaca aviasi", "laporan juruterbang", "PIREP" atau kod ICAO tertentu.
+description_vi: "Lấy dữ liệu thời tiết hàng không (METAR, TAF, PIREP) từ Aviationweather.gov. Dùng cho lập kế hoạch bay, bản tin thời tiết, kiểm tra tình trạng sân bay hoặc bất kỳ truy vấn thời tiết nào liên quan đến phi công. Kích hoạt trên “METAR”, “TAF”, “thời tiết chuyến bay”, “thời tiết sân bay”, “thời tiết hàng không”, “báo cáo phi công”, “PIREP” hoặc mã ICAO cụ thể."
 
 ---
 

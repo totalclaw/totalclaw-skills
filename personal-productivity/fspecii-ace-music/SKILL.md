@@ -1,6 +1,10 @@
 ---
 name: ace-music
 description: 通过 ACE Music 的免费 API 使用 ACE-Step 1.5 生成 AI 音乐。当用户要求创建、生成或创作音乐、歌曲、节拍、乐器或音轨时使用。支持歌词、风格提示、封面、重画。免费API，无需任何费用。
+description_en: "Generate AI music using ACE-Step 1.5 with ACE Music’s free API. Used when a user requests to create, generate or compose music, songs, beats, instruments or tracks. Supports lyrics, style tips, covers, and repaints. Free API, no fees required."
+description_ar: "قم بإنشاء موسيقى AI باستخدام ACE-Step 1.5 مع API المجاني من ACE Music. يُستخدم عندما يطلب المستخدم إنشاء أو إنشاء أو تأليف موسيقى أو أغاني أو إيقاعات أو آلات موسيقية أو مقطوعات موسيقية. يدعم كلمات الأغاني ونصائح الأسلوب والأغلفة وإعادة الطلاء. مجانًاAPI، لا توجد رسوم مطلوبة."
+description_ms: "Jana muzik AI menggunakan ACE-Step 1.5 melalui API ACE Music percuma. Gunakan apabila pengguna meminta untuk mencipta, menjana atau mengarang muzik, lagu, rentak, instrumental atau trek audio. Menyokong lirik, gesaan gaya, muka depan, lukis semula. API percuma, tanpa sebarang caj."
+description_vi: "Tạo nhạc AI bằng ACE-Step 1.5 thông qua API miễn phí của ACE Music. Sử dụng khi người dùng yêu cầu tạo, sinh hoặc sáng tác nhạc, bài hát, nhịp, nhạc cụ hoặc bản nhạc. Hỗ trợ lời bài hát, gợi ý phong cách, ảnh bìa, vẽ lại. API miễn phí, không mất bất kỳ chi phí nào."
 
 ---
 

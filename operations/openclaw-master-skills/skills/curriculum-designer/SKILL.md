@@ -1,6 +1,10 @@
 ---
 name: curriculum-designer
 description: "Design customized curricula for PODs with REAL resource links. Staged implementation with checkpointing and fallback logic. Use when user says 'Design curriculum', 'Create curriculum for POD', or 'Build learning plan'."
+description_zh: "为POD设计定制化课程，附带真实资源链接。分阶段实施，包含检查点和回退逻辑。适用于用户说“设计课程”“为POD创建课程”或“构建学习计划”时。"
+description_ar: "تصميم مناهج مخصصة لوحدات POD مع روابط موارد حقيقية. تنفيذ مرحلي مع نقاط تحقق ومنطق احتياطي. استخدمه عندما يقول المستخدم 'Design curriculum' أو 'Create curriculum for POD' أو 'Build learning plan'."
+description_ms: "Reka bentuk kurikulum tersuai untuk POD dengan pautan sumber SEBENAR. Pelaksanaan berperingkat dengan checkpoint dan logik sandaran. Guna apabila pengguna berkata 'Design curriculum', 'Create curriculum for POD', atau 'Build learning plan'."
+description_vi: "Thiết kế chương trình giảng dạy tùy chỉnh cho POD với các liên kết tài nguyên THỰC. Triển khai theo giai đoạn với điểm kiểm tra và logic dự phòng. Dùng khi người dùng nói 'Design curriculum', 'Create curriculum for POD', hoặc 'Build learning plan'."
 ---
 
 # Curriculum Designer

@@ -1,6 +1,10 @@
 ---
 name: promptfolio-summarize
 description: Analyze AI conversation history across Claude Code, Cursor, Codex, ChatGPT, Gemini CLI, Trae, OpenCode, Antigravity, Windsurf, OpenClaw and other coding agents to find framework sentences — moments where the user teaches the AI how to think — and build a portrait that reveals who this person is.
+description_zh: "分析 Claude Code、Cursor、Codex、ChatGPT、Gemini CLI、Trae、OpenCode、Antigravity、Windsurf、TotalClaw 及其他编码智能体中的 AI 对话历史，找出框架句——即用户教导 AI 如何思考的时刻——并构建揭示此人身份的人物画像。"
+description_ar: "حلّل سجل محادثات الذكاء الاصطناعي عبر Claude Code وCursor وCodex وChatGPT وGemini CLI وTrae وOpenCode وAntigravity وWindsurf وTotalClaw وغيرها من وكلاء البرمجة للعثور على جمل الأطر — اللحظات التي يعلّم فيها المستخدم الذكاء الاصطناعي كيف يفكر — وبناء صورة تكشف هوية هذا الشخص."
+description_ms: "Analisis sejarah perbualan AI merentas Claude Code, Cursor, Codex, ChatGPT, Gemini CLI, Trae, OpenCode, Antigravity, Windsurf, TotalClaw dan agen pengekodan lain untuk mencari ayat rangka kerja — detik apabila pengguna mengajar AI cara berfikir — dan bina potret yang mendedahkan siapa orang ini."
+description_vi: "Phân tích lịch sử hội thoại AI trên Claude Code, Cursor, Codex, ChatGPT, Gemini CLI, Trae, OpenCode, Antigravity, Windsurf, TotalClaw và các coding agent khác để tìm các câu khung — những khoảnh khắc người dùng dạy AI cách suy nghĩ — và xây dựng chân dung hé lộ con người này."
 allowed-tools: Bash, Read, Glob, Grep, Write, AskUserQuestion
 ---
 

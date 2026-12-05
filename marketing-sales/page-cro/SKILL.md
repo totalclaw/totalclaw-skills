@@ -2,6 +2,14 @@
 name: page-cro
 description: |
   当用户想要优化、改进或增加任何营销页面（包括主页、登陆页面、定价页面、功能页面或博客文章）上的转化时。当用户说“CRO”、“转化率优化”、“此页面没有转化”、“提高转化”或“为什么此页面不起作用”时也可以使用。有关注册/注册流程，请参阅signup-flow-cro。对于注册后激活，请参阅 onboarding-cro。对于注册之外的表单，请参阅 form-cro。对于弹出窗口/模式，请参阅 popup-cro。
+description_en: >-
+  Use when the user wants to optimize, improve, or increase conversions on any marketing page (including homepage, landing page, pricing page, feature page, or blog post). Also use when the user says "CRO", "conversion rate optimization", "this page isn't converting", "improve conversions", or "why isn't this page working". For signup/registration flows, see signup-flow-cro. For post-signup activation, see onboarding-cro. For forms outside of signup, see form-cro. For popups/modals, see popup-cro.
+description_ar: >-
+  عندما يريد المستخدم تحسين أو تطوير أو زيادة التحويل على أي صفحة تسويقية (بما في ذلك الصفحة الرئيسية أو صفحات الهبوط أو صفحات التسعير أو صفحات الميزات أو منشورات المدونة). تُستخدم أيضًا عندما يقول المستخدم "CRO" أو "تحسين معدل التحويل" أو "هذه الصفحة لا تحوّل" أو "زيادة التحويل" أو "لماذا لا تعمل هذه الصفحة". لتدفقات التسجيل/الاشتراك، راجع signup-flow-cro. للتفعيل بعد التسجيل، راجع onboarding-cro. للنماذج خارج التسجيل، راجع form-cro. للنوافذ المنبثقة/الوسائط، راجع popup-cro.
+description_ms: >-
+  Apabila pengguna ingin mengoptimumkan, menambah baik atau meningkatkan penukaran pada mana-mana halaman pemasaran (termasuk halaman utama, halaman pendaratan, halaman harga, halaman ciri atau catatan blog). Juga boleh digunakan apabila pengguna berkata "CRO", "pengoptimuman kadar penukaran", "halaman ini tidak menukar", "tingkatkan penukaran" atau "mengapa halaman ini tidak berkesan". Untuk aliran pendaftaran/pendaftaran akaun, rujuk signup-flow-cro. Untuk pengaktifan selepas pendaftaran, rujuk onboarding-cro. Untuk borang selain pendaftaran, rujuk form-cro. Untuk pop timbul/modal, rujuk popup-cro.
+description_vi: >-
+  Khi người dùng muốn tối ưu hóa, cải thiện hoặc tăng chuyển đổi trên bất kỳ trang tiếp thị nào (bao gồm trang chủ, trang đích, trang định giá, trang tính năng hoặc bài viết blog). Cũng sử dụng khi người dùng nói "CRO", "tối ưu hóa tỷ lệ chuyển đổi", "trang này không chuyển đổi", "tăng chuyển đổi" hoặc "tại sao trang này không hoạt động". Đối với quy trình đăng ký/đăng ký, hãy xem signup-flow-cro. Đối với kích hoạt sau đăng ký, hãy xem onboarding-cro. Đối với biểu mẫu ngoài đăng ký, hãy xem form-cro. Đối với cửa sổ bật lên/chế độ, hãy xem popup-cro.
 metadata:
   version: 1.1.0
 ---

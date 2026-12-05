@@ -2,6 +2,10 @@
 name: letssendit
 version: 1.0.0
 description: 由社区、代理或两者领导的代币发行协调基础设施。力学超越了承诺。
+description_en: "Token issuance coordination infrastructure led by the community, agents, or both. Mechanics exceed promise."
+description_ar: "البنية التحتية لتنسيق إصدار الرمز المميز التي يقودها المجتمع أو الوكلاء أو كليهما. الميكانيكا تتجاوز الوعد."
+description_ms: "Infrastruktur penyelarasan pelancaran token yang dipimpin oleh komuniti, ejen atau kedua-duanya. Mekanik mengatasi janji."
+description_vi: "Hạ tầng điều phối phát hành token do cộng đồng, đại lý hoặc cả hai dẫn dắt. Cơ chế vượt xa lời hứa."
 homepage: https://letssendit.fun
 author: let's send it
 tags: [crypto, solana, token-launch, token, fundraise, vesting, coordination, pump.fun, pump]

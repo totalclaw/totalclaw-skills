@@ -2,6 +2,10 @@
 name: sovereign-project-guardian
 version: 1.0.0
 description: 项目健康和最佳实践执行者。检查安全性、质量、文档、CI/CD 和依赖性。生成带有可操作修复的字母等级 (A-F)。
+description_en: "Project health and best practice enforcer. Check security, quality, documentation, CI/CD and dependencies. Generate letter grades (A-F) with actionable fixes."
+description_ar: "صحة المشروع ومنفذ أفضل الممارسات. تحقق من الأمان والجودة والوثائق وCI/CD والتبعيات. إنشاء درجات الحروف (A-F) مع إصلاحات قابلة للتنفيذ."
+description_ms: "Pelaksana kesihatan dan amalan terbaik projek. Semak keselamatan, kualiti, dokumentasi, CI/CD dan kebergantungan. Hasilkan gred huruf (A-F) dengan pembetulan yang boleh diambil tindakan."
+description_vi: "Người thực thi sức khỏe dự án và các phương pháp hay nhất. Kiểm tra bảo mật, chất lượng, tài liệu, CI/CD và phụ thuộc. Tạo xếp hạng chữ cái (A-F) kèm bản sửa lỗi khả thi."
 homepage: https://github.com/ryudi84/sovereign-tools
 metadata: {"openclaw":{"emoji":"🏗️","category":"productivity","tags":["project-health","best-practices","linting","ci-cd","testing","documentation","secrets","quality"]}}
 ---

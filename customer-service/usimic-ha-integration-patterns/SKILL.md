@@ -1,6 +1,10 @@
 ---
 name: ha-integration-patterns
 description: Home Assistant 自定义集成模式和架构决策。在为 Home Assistant 构建 HACS 集成、自定义组件或 API 桥时使用。涵盖服务响应数据、HTTP 视图、存储 API 和集成架构。
+description_en: "Home Assistant custom integration patterns and architectural decisions. Used when building HACS integrations, custom components, or API bridges for Home Assistant. Covers service response data, HTTP views, storage API and integration architecture."
+description_ar: "أنماط التكامل المخصصة لمساعد المنزل والقرارات المعمارية. يُستخدم عند إنشاء عمليات تكامل HACS أو المكونات المخصصة أو جسور API لـ Home Assistant. يغطي بيانات استجابة الخدمة، HTTP المشاهدات، والتخزين API وبنية التكامل."
+description_ms: "Corak dan keputusan seni bina integrasi tersuai Home Assistant. Gunakan semasa membina integrasi HACS, komponen tersuai atau jambatan API untuk Home Assistant. Meliputi data respons perkhidmatan, paparan HTTP, penyimpanan API dan seni bina integrasi."
+description_vi: "Mẫu tích hợp tùy chỉnh và quyết định kiến trúc cho Home Assistant. Dùng khi xây dựng tích hợp HACS, thành phần tùy chỉnh hoặc cầu nối API cho Home Assistant. Bao gồm dữ liệu phản hồi dịch vụ, chế độ xem HTTP, lưu trữ API và kiến trúc tích hợp."
 
 ---
 

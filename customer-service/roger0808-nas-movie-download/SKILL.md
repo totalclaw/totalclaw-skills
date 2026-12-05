@@ -1,6 +1,10 @@
 ---
 name: nas-movie-download
 description: 通过 Jackett 和 qBittorrent 搜索和下载电影。当用户想要从 torrent 源下载电影或视频、搜索特定电影标题或管理电影下载时使用。现在包括与 SMB 集成的自动字幕下载支持。
+description_en: "Search and download movies via Jackett and qBittorrent. Used when a user wants to download a movie or video from a torrent source, search for a specific movie title, or manage movie downloads. Now includes automatic subtitle download support integrated with SMB."
+description_ar: "البحث عن الأفلام وتنزيلها عبر Jackett وqBittorrent. يُستخدم عندما يريد المستخدم تنزيل فيلم أو مقطع فيديو من مصدر تورنت، أو البحث عن عنوان فيلم معين، أو إدارة تنزيلات الفيلم. يتضمن الآن دعم التنزيل التلقائي للترجمة المتكامل مع الشركات الصغيرة والمتوسطة."
+description_ms: "Cari dan muat turun filem melalui Jackett dan qBittorrent. Digunakan apabila pengguna ingin memuat turun filem atau video daripada sumber torrent, mencari tajuk filem tertentu atau mengurus muat turun filem. Kini termasuk sokongan muat turun sari kata automatik dengan integrasi SMB."
+description_vi: "Tìm kiếm và tải phim qua Jackett và qBittorrent. Dùng khi người dùng muốn tải phim hoặc video từ nguồn torrent, tìm kiếm tiêu đề phim cụ thể hoặc quản lý tải phim. Hiện bao gồm hỗ trợ tải phụ đề tự động tích hợp SMB."
 
 ---
 

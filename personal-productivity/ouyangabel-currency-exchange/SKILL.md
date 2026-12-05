@@ -1,6 +1,10 @@
 ---
 name: exchange-rate
 description: 使用 Exchangerate-api.com 进行货币汇率转换。在以下情况下使用：(1) 在货币之间进行转换，(2) 检查当前汇率，(3) 查看货币换算表，或 (4) 任何外汇/货币相关查询。支持 150 多种货币并提供实时汇率。
+description_en: "Use Exchangerate-api.com for currency exchange rate conversion. Use when: (1) converting between currencies, (2) checking current exchange rates, (3) viewing currency conversion tables, or (4) for any FX/currency related inquiries. Supports over 150 currencies and provides real-time exchange rates."
+description_ar: "استخدم Exchangerate-api.com لتحويل سعر صرف العملة. يُستخدم عندما: (1) التحويل بين العملات، أو (2) التحقق من أسعار الصرف الحالية، أو (3) عرض جداول تحويل العملات، أو (4) لأي استفسارات متعلقة بالعملات الأجنبية. يدعم أكثر من 150 عملة ويوفر أسعار صرف في الوقت الحقيقي."
+description_ms: "Gunakan Exchangerate-api.com untuk penukaran kadar mata wang. Gunakan apabila: (1) menukar antara mata wang, (2) menyemak kadar semasa, (3) melihat jadual penukaran mata wang, atau (4) sebarang pertanyaan berkaitan pertukaran asing/mata wang. Menyokong lebih 150 mata wang dan menyediakan kadar masa nyata."
+description_vi: "Chuyển đổi tỷ giá tiền tệ bằng Exchangerate-api.com. Dùng khi: (1) chuyển đổi giữa các loại tiền tệ, (2) kiểm tra tỷ giá hiện tại, (3) xem bảng quy đổi tiền tệ, hoặc (4) bất kỳ truy vấn nào liên quan đến ngoại hối/tiền tệ. Hỗ trợ hơn 150 loại tiền tệ và cung cấp tỷ giá thời gian thực."
 
 ---
 

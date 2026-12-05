@@ -1,6 +1,10 @@
 ---
 name: skill-creator
 description: Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.
+description_zh: "创建或更新 AgentSkills。适用于使用脚本、参考和资产设计、构建或打包技能时。"
+description_ar: "أنشئ أو حدّث AgentSkills. استخدمها عند تصميم أو هيكلة أو تغليف المهارات بالنصوص البرمجية والمراجع والأصول."
+description_ms: "Cipta atau kemas kini AgentSkills. Digunakan apabila mereka bentuk, menyusun struktur atau membungkus kemahiran dengan skrip, rujukan dan aset."
+description_vi: "Tạo hoặc cập nhật AgentSkills. Dùng khi thiết kế, cấu trúc hoặc đóng gói skill với script, tài liệu tham chiếu và tài nguyên."
 ---
 
 # Skill Creator

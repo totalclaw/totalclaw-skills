@@ -1,6 +1,14 @@
 ---
 name: wikipedia-oc
 description: 使用“wikipedia”Python 模块搜索、检索和总结英语维基百科的内容。在Ubuntu下开发。开发人员很乐意就其是否适合您提供反馈。
+description_en: >-
+  Search, retrieve and summarize the content of the English Wikipedia using the "wikipedia" Python module. Developed under Ubuntu. The developers are happy to provide feedback on whether it works for you.
+description_ar: >-
+  ابحث واستخرج ولخص محتوى ويكيبيديا الإنجليزية باستخدام وحدة "ويكيبيديا" Python. تم تطويره تحت أوبونتو. يسعد المطورون بتقديم تعليقات حول ما إذا كان ذلك يناسبك أم لا.
+description_ms: >-
+  Gunakan modul Python "wikipedia" untuk mencari, mendapatkan semula dan meringkaskan kandungan Wikipedia bahasa Inggeris. Dibangunkan di bawah Ubuntu. Pembangun mengalu-alukan maklum balas tentang kesesuaiannya untuk anda.
+description_vi: >-
+  Sử dụng mô-đun Python "wikipedia" để tìm kiếm, truy xuất và tóm tắt nội dung Wikipedia tiếng Anh. Phát triển trên Ubuntu. Nhà phát triển rất mong nhận phản hồi về mức độ phù hợp với bạn.
 version: 0.1.4
 ---
 

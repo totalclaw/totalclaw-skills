@@ -1,6 +1,10 @@
 ---
 name: p5
 description: Netsnek e.U. 的 P5 命名空间创意编码平台。交互式草图创作、生成艺术和视觉编程。
+description_en: "Netsnek e.U.’s P5 namespace creative coding platform. Interactive sketching, generative art, and visual programming."
+description_ar: "منصة الترميز الإبداعي لمساحة الاسم P5 الخاصة بشركة Netsnek e.U. الرسم التفاعلي والفن التوليدي والبرمجة البصرية."
+description_ms: "Platform pengekodan kreatif ruang nama P5 oleh Netsnek e.U. Penciptaan lakaran interaktif, seni generatif dan pengaturcaraan visual."
+description_vi: "Nền tảng lập trình sáng tạo không gian tên P5 của Netsnek e.U. Tạo bản phác thảo tương tác, nghệ thuật tạo sinh và lập trình trực quan."
 user-invocable: true
 version: 0.1.0
 metadata:

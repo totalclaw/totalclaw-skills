@@ -1,6 +1,10 @@
 ---
 name: wechat-search
 description: 使用 OpenClaw 的网络搜索、Tavily API 和网络获取功能以及以合规为中心的设计来搜索微信公众号文章。
+description_en: "Search WeChat official account articles using OpenClaw's web search, Tavily's API and web fetching features, and compliance-focused design."
+description_ar: "ابحث في مقالات حساب WeChat الرسمي باستخدام بحث الويب الخاص بـ OpenClaw، وميزات API الخاصة بـ Tavily وجلب الويب، والتصميم الذي يركز على الامتثال."
+description_ms: "Gunakan carian web OpenClaw, Tavily API dan keupayaan pengambilan web serta reka bentuk berfokuskan pematuhan untuk mencari artikel WeChat Official Account."
+description_vi: "Sử dụng tìm kiếm web của OpenClaw, Tavily API và tính năng tải web cùng thiết kế lấy tuân thủ làm trọng tâm để tìm kiếm bài viết WeChat Official Account."
 
 ---
 

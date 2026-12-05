@@ -1,6 +1,10 @@
 ---
 name: security-hardener
 description: 审核并强化 OpenClaw 配置以确保安全。扫描 openclaw.json 是否存在漏洞、暴露的凭据、不安全的网关设置、过于宽松的执行规则以及缺少的安全最佳实践。当要求审核安全性、强化配置、检查漏洞或保护 OpenClaw 部署时使用。
+description_en: "Review and harden OpenClaw configuration to ensure security. Scan openclaw.json for vulnerabilities, exposed credentials, insecure gateways Settings, overly lax enforcement rules, and missing security best practices. Use when required to audit security, harden configurations, check for vulnerabilities, or protect OpenClaw deployments."
+description_ar: "قم بمراجعة تكوين OpenClaw وتقويته لضمان الأمان. افحص openclaw.json بحثًا عن الثغرات الأمنية، وبيانات الاعتماد المكشوفة، وإعدادات البوابة غير الآمنة، وقواعد التنفيذ المفرطة في التراخي، وأفضل الممارسات الأمنية المفقودة. استخدمه عند الحاجة لتدقيق الأمان أو تقوية التكوينات أو التحقق من الثغرات الأمنية أو حماية عمليات نشر OpenClaw."
+description_ms: "Semak dan perkukuh konfigurasi OpenClaw untuk keselamatan. Imbas openclaw.json untuk kelemahan, kelayakan terdedah, Tetapan gerbang tidak selamat, peraturan pelaksanaan terlalu longgar dan amalan terbaik keselamatan yang hilang. Gunakan apabila diminta menyemak keselamatan, memperkukuh konfigurasi, memeriksa kelemahan atau melindungi penggunaan OpenClaw."
+description_vi: "Đánh giá và tăng cường cấu hình OpenClaw để đảm bảo an toàn. Quét openclaw.json tìm lỗ hổng, thông tin xác thực bị lộ, Cài đặt cổng không an toàn, quy tắc thực thi quá rộng và thiếu thực hành bảo mật tốt nhất. Dùng khi được yêu cầu đánh giá bảo mật, tăng cường cấu hình, kiểm tra lỗ hổng hoặc bảo vệ triển khai OpenClaw."
 
 ---
 

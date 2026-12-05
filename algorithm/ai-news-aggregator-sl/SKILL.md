@@ -6,6 +6,10 @@ description: |
   默认情况下使用 OpenAI（或 DeepSeek / Claude）进行摘要，然后将其发布到 Discord。
   支持任何时间范围（今天、过去 3 天、上周）。当用户请求时触发
   任何主题的新闻、摘要、热门话题或 YouTube 更新。
+description_en: "Get AI and tech news (default) or any custom topic (crypto, geopolitics, etc.) from RSS feeds, Tavily search, Twitter/X, and YouTube. Write an English editorial summary by default using OpenAI (or DeepSeek / Claude), then post it to Discord. Supports any time range (today, past 3 days, last week). Trigger when the user requests news, summaries, trending topics, or YouTube updates on any topic."
+description_ar: "احصل على أخبار الذكاء الاصطناعي والتقنية (افتراضيًا) أو أي موضوع مخصص (العملات المشفرة، الجيوسياسة، إلخ) من خلاصات RSS وبحث Tavily وTwitter/X وYouTube. اكتب مقالًا افتتاحيًا بالإنجليزية ولخّصه افتراضيًا باستخدام OpenAI (أو DeepSeek / Claude)، ثم انشره على Discord. يدعم أي نطاق زمني (اليوم، آخر 3 أيام، الأسبوع الماضي). يُفعّل عندما يطلب المستخدم أخبارًا أو ملخصات أو مواضيع رائجة أو تحديثات YouTube لأي موضوع."
+description_ms: "Dapatkan berita AI dan teknologi (lalai) atau mana-mana topik tersuai (kripto, geopolitik, dsb.) daripada suapan RSS, carian Tavily, Twitter/X dan YouTube. Tulis editorial bahasa Inggeris dengan ringkasan menggunakan OpenAI (atau DeepSeek / Claude) secara lalai, kemudian terbitkan ke Discord. Menyokong mana-mana julat masa (hari ini, 3 hari lepas, minggu lepas). Dicetuskan apabila pengguna meminta berita, ringkasan, topik hangat atau kemas kini YouTube bagi mana-mana topik."
+description_vi: "Lấy tin tức AI và công nghệ (mặc định) hoặc bất kỳ chủ đề tùy chỉnh nào (tiền mã hóa, địa chính trị, v.v.) từ nguồn cấp RSS, tìm kiếm Tavily, Twitter/X và YouTube. Viết một bài xã luận tiếng Anh, mặc định tóm tắt bằng OpenAI (hoặc DeepSeek / Claude), rồi đăng lên Discord. Hỗ trợ mọi khoảng thời gian (hôm nay, 3 ngày qua, tuần trước). Kích hoạt khi người dùng yêu cầu tin tức, tóm tắt, chủ đề nóng hoặc cập nhật YouTube về bất kỳ chủ đề nào."
 version: 1.5.1
 
 metadata:

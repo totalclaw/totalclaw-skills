@@ -4,6 +4,10 @@ version: 2.3.7
 homepage: https://www.muninn.space
 description: |
   适用于 AI 代理的通用上下文协议 (CXP)。 v2.3.7 包括最新的高性能 CXP 引擎（编译于 2026 年 2 月 13 日），修复了内存失忆症、macOS 二进制支持和 pfeilschnell 索引。由@Blackknight1dev 创建。
+description_en: "Universal Context Protocol (CXP) for AI agents. v2.3.7 includes the latest high-performance CXP engine (compiled on February 13, 2026), fixing memory amnesia, macOS binary support, and pfeilschnell indexing. Created by @Blackknight1dev."
+description_ar: "بروتوكول السياق العام (CXP) لوكلاء الذكاء الاصطناعي. يتضمن الإصدار v2.3.7 أحدث محرك CXP عالي الأداء (مُجمَّع في 13 فبراير 2026)، مع إصلاح فقدان الذاكرة، ودعم macOS الثنائي، وفهرسة pfeilschnell. أنشأه @Blackknight1dev."
+description_ms: "Protokol Konteks Universal (CXP) untuk ejen AI. v2.3.7 termasuk Enjin CXP berprestasi tinggi terkini (dikompil pada 13 Februari 2026), membetulkan amnesia memori, sokongan binari macOS dan pengindeksan pfeilschnell. Dicipta oleh @Blackknight1dev."
+description_vi: "Giao thức ngữ cảnh phổ quát (CXP) cho AI agent. v2.3.7 bao gồm Công cụ CXP hiệu suất cao mới nhất (biên dịch ngày 13 tháng 2 năm 2026), khắc phục chứng mất trí nhớ bộ nhớ, hỗ trợ nhị phân macOS và chỉ mục pfeilschnell. Được tạo bởi @Blackknight1dev."
 metadata: {"clawdbot":{"emoji":"🐦⬛","requires":{"bins":["node"]},"install":[{"id":"npm","kind":"node","package":"muninn-core","version":"2.3.7","bins":["muninn-core"],"label":"Install Muninn Core"}]}}
 ---
 

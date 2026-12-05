@@ -1,6 +1,10 @@
 ---
 name: Buy Amazon
 description: 需要从亚马逊买东西吗？在 Amazon.com 上搜索和购物 — 比较价格和评级、将商品添加到购物车，以及下真实订单并运送到任何美国地址。一个用于 AI 代理的简单电子商务购物 API。
+description_en: "Need to buy something from Amazon? Search and shop on Amazon.com - compare prices and ratings, add items to cart, and place real orders shipped to any US address. A simple e-commerce shopping API for AI agents."
+description_ar: "هل تحتاج إلى شراء شيء من أمازون؟ ابحث وتسوّق على Amazon.com — قارن الأسعار والتقييمات، وأضف المنتجات إلى السلة، وقدّم طلبات حقيقية مع الشحن إلى أي عنوان أمريكي. API تسوق إلكتروني بسيط لوكلاء الذكاء الاصطناعي."
+description_ms: "Perlu beli barang dari Amazon? Cari dan beli-belah di Amazon.com — bandingkan harga dan penilaian, tambah item ke troli, dan buat pesanan sebenar dengan penghantaran ke mana-mana alamat AS. API beli-belah e-dagang mudah untuk ejen AI."
+description_vi: "Cần mua hàng trên Amazon? Tìm kiếm và mua sắm trên Amazon.com — so sánh giá và xếp hạng, thêm sản phẩm vào giỏ hàng, đặt đơn thật và giao đến mọi địa chỉ tại Mỹ. Một API mua sắm thương mại điện tử đơn giản cho AI agent."
 homepage: https://buystuff.ai
 emoji: 📦
 user-invocable: true

@@ -2,6 +2,13 @@
 name: ai-specialists
 description: |
   通过 AI 专家中心 MCP 端点与 AI 专家进行交互。当用户询问他们的任何 AI 专家（例如 Ruby、Peter、Benjamin、Marty）、想要阅读/编写专家文档、管理膳食计划、检查专家工作空间、雇用/解雇专家或与任何 MCP 连接的专家合作时使用。当用户提到“专家”、“AI 专家”、“MCP”或提及专家的名字时也可使用。
+description_en: >-
+  Interact with AI experts through the AI Expert Hub MCP endpoint. Use when the user asks about any of their AI experts (e.g., Ruby, Peter, Benjamin, Marty), wants to read/write expert documents, manage meal plans, check expert workspaces, hire/fire experts, or work with any MCP-connected expert. Also use when the user mentions "expert", "AI expert", "MCP", or names an expert.
+description_ar: >-
+  التفاعل مع خبراء الذكاء الاصطناعي عبر نقاط نهاية مركز الخبراء MCP. يُستخدم عندما يسأل المستخدم عن أي من خبرائه في الذكاء الاصطناعي (مثل Ruby أو Peter أو Benjamin أو Marty)، أو يريد قراءة/كتابة وثائق الخبراء، أو إدارة خطط الوجبات، أو فحص مساحات عمل الخبراء، أو توظيف/إقالة خبراء، أو العمل مع أي خبير متصل بـ MCP. يُستخدم أيضًا عندما يذكر المستخدم "خبير" أو "خبير ذكاء اصطناعي" أو "MCP" أو يذكر اسم خبير.
+description_ms: >-
+  Berinteraksi dengan AI Pakar melalui titik akhir MCP pusat AI Pakar. Gunakan apabila pengguna bertanya tentang mana-mana AI Pakar mereka (contohnya Ruby, Peter, Benjamin, Marty), ingin membaca/menulis dokumen Pakar, mengurus pelan makan, menyemak ruang kerja Pakar, mengupah/memberhentikan Pakar atau bekerjasama dengan mana-mana Pakar yang disambungkan ke MCP. Juga boleh digunakan apabila pengguna menyebut "Pakar", "AI Pakar", "MCP" atau menyebut nama Pakar.
+description_vi: "Tương tác với AI Chuyên gia thông qua điểm cuối MCP của trung tâm AI Chuyên gia. Sử dụng khi người dùng hỏi về bất kỳ AI Chuyên gia nào của họ (ví dụ Ruby, Peter, Benjamin, Marty), muốn đọc/viết tài liệu Chuyên gia, quản lý kế hoạch bữa ăn, kiểm tra không gian làm việc Chuyên gia, thuê/sa thải Chuyên gia hoặc cộng tác với Chuyên gia được kết nối với bất kỳ MCP nào. Cũng sử dụng khi người dùng đề cập đến “Chuyên gia”, “AI Chuyên gia”, “MCP” hoặc nhắc đến tên của Chuyên gia."
 
 ---
 

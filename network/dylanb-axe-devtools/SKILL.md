@@ -2,6 +2,10 @@
 name: axe-accessibility
 description: |
   使用 axe MCP 服务器进行可访问性测试和修复。在创建或修改 UI 代码（HTML、JSX、TSX、Vue、Svelte、CSS）时使用，以确保可访问性合规性。触发涉及网页、组件、表单、导航、模式、表格、图像或任何面向用户的标记的任务。当明确要求检查可访问性或运行斧头扫描时也可使用。
+description_en: "Use the axe MCP server for accessibility testing and remediation. Use when creating or modifying UI code (HTML, JSX, TSX, Vue, Svelte, CSS) to ensure accessibility compliance. Triggers on tasks involving web pages, components, forms, navigation, modals, tables, images, or any user-facing markup. Also use when explicitly asked to check accessibility or run an axe scan."
+description_ar: "استخدم خادم axe MCP لاختبار إمكانية الوصول وإصلاحها. استخدمه عند إنشاء أو تعديل شيفرة واجهة المستخدم (HTML، JSX، TSX، Vue، Svelte، CSS) لضمان الامتثال لإمكانية الوصول. يُشغّل في المهام المتعلقة بصفحات الويب أو المكونات أو النماذج أو التنقل أو النوافذ المنبثقة أو الجداول أو الصور أو أي ترميز موجه للمستخدم. استخدمه أيضًا عند الطلب صراحةً فحص إمكانية الوصول أو تشغيل فحص axe."
+description_ms: "Gunakan pelayan axe MCP untuk ujian dan pembaikan kebolehcapaian. Gunakan semasa mencipta atau mengubah kod UI (HTML, JSX, TSX, Vue, Svelte, CSS) untuk memastikan pematuhan kebolehcapaian. Dicetuskan oleh tugas yang melibatkan halaman web, komponen, borang, navigasi, modal, jadual, imej atau mana-mana penanda berorientasikan pengguna. Juga digunakan apabila diminta secara jelas untuk menyemak kebolehcapaian atau menjalankan imbasan axe."
+description_vi: "Sử dụng máy chủ axe MCP để kiểm thử và khắc phục khả năng truy cập. Dùng khi tạo hoặc sửa mã UI (HTML, JSX, TSX, Vue, Svelte, CSS) để đảm bảo tuân thủ khả năng truy cập. Kích hoạt cho các tác vụ liên quan đến trang web, thành phần, biểu mẫu, điều hướng, hộp thoại, bảng, hình ảnh hoặc bất kỳ đánh dấu nào hướng tới người dùng. Cũng dùng khi được yêu cầu rõ ràng kiểm tra khả năng truy cập hoặc chạy quét axe."
 
 ---
 

@@ -4,6 +4,10 @@ name: android-3d-development
 description: |
   帮助在 Android 上构建和优化 3D 游戏和交互体验，
   使用 Unity、Unreal 或 OpenGL/Vulkan 等引擎和框架。
+description_en: "Help build and optimize 3D games and interactive experiences on Android using engines and frameworks such as Unity, Unreal, or OpenGL/Vulkan."
+description_ar: "يساعد في بناء وتحسين ألعاب ثلاثية الأبعاد وتجارب تفاعلية على Android، باستخدام محركات وأطر مثل Unity وUnreal وOpenGL/Vulkan."
+description_ms: "Bantu membina dan mengoptimumkan permainan 3D dan pengalaman interaktif pada Android, menggunakan Enjin dan rangka kerja seperti Unity, Unreal atau OpenGL/Vulkan."
+description_vi: "Giúp xây dựng và tối ưu trò chơi 3D và trải nghiệm tương tác trên Android, sử dụng Unity, Unreal hoặc OpenGL/Vulkan và các Công cụ và framework."
 # `target` is required and should be the top frontmatter key. Use an http(s) URL, e.g. https://tasking.tech
 ---
 # Provided by TippyEntertainment

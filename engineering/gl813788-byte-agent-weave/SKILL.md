@@ -1,6 +1,10 @@
 ---
 name: agent-weave
 description: 用于并行任务执行的主从代理集群。在构建具有并行处理需求、任务编排或 MapReduce 式工作流的分布式代理系统时使用。
+description_en: "Master-slave agent Cluster for parallel task execution. Use when building distributed agent systems with parallel processing needs, task orchestration, or MapReduce-style Workflow."
+description_ar: "عنقود وكلاء رئيسي/تابع لتنفيذ المهام المتوازية. يُستخدم عند إنشاء أنظمة وكلاء موزعة ذات احتياجات معالجة متوازية أو تنسيق المهام أو سير عمل بنمط MapReduce."
+description_ms: "Kluster ejen induk-hamba untuk pelaksanaan tugas selari. Digunakan semasa membina sistem ejen teragih dengan keperluan pemprosesan selari, orkestrasi tugas atau Aliran Kerja gaya MapReduce."
+description_vi: "Cụm tác nhân chủ-tớ cho thực thi nhiệm vụ song song. Dùng khi xây dựng hệ thống tác nhân phân tán có nhu cầu xử lý song song, điều phối nhiệm vụ hoặc quy trình Quy trình kiểu MapReduce."
 
 ---
 

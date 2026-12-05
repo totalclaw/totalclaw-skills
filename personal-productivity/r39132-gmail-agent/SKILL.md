@@ -1,6 +1,10 @@
 ---
 name: gmail-agent
 description: 汇总未读 Gmail、显示文件夹结构、审核/清理标签以及清除垃圾邮件/垃圾
+description_en: "Summarize unread Gmail, show folder structure, audit/clean labels, and clear spam/trash"
+description_ar: "تلخيص Gmail غير المقروء، وإظهار بنية المجلد، وتدقيق/تنظيف التصنيفات، ومسح البريد العشوائي/المهملات"
+description_ms: "Ringkaskan Gmail belum dibaca, paparkan struktur folder, semak/bersihkan label dan kosongkan spam/junk"
+description_vi: "Tổng hợp Gmail chưa đọc, hiển thị cấu trúc thư mục, duyệt/dọn nhãn và xóa thư rác/spam"
 requires:
   binaries: ["gog"]
   env: ["GMAIL_ACCOUNT"]

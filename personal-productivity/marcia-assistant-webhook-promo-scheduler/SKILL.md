@@ -1,6 +1,10 @@
 ---
 name: webhook-promo-scheduler
 description: 使用反垃圾邮件分类帐安排促销/警报消息并将其发送到 Discord Webhook URL。
+description_en: "Schedule promotional/alert messages using the anti-spam ledger and send them to Discord Webhook URL."
+description_ar: "قم بجدولة الرسائل الترويجية/التنبيهية باستخدام سجل مكافحة البريد العشوائي وأرسلها إلى Discord Webhook URL."
+description_ms: "Jadualkan mesej promosi/amaran menggunakan lejar anti-spam dan hantar ke Discord Webhook URL."
+description_vi: "Lên lịch tin nhắn khuyến mãi/cảnh báo bằng sổ cái chống spam và gửi đến Discord Webhook URL."
 
 ---
 

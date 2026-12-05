@@ -2,6 +2,10 @@
 name: voice-email
 version: 1.0.2
 description: 通过自然语音命令发送电子邮件 - 专为辅助功能而设计
+description_en: "Send emails with natural voice commands - designed for accessibility"
+description_ar: "أرسل رسائل البريد الإلكتروني بأوامر صوتية طبيعية - مصممة لسهولة الوصول"
+description_ms: "Hantar e-mel melalui arahan suara semula jadi - direka khas untuk kebolehcapaian"
+description_vi: "Gửi email bằng lệnh giọng nói tự nhiên - được thiết kế cho khả năng trợ năng"
 security:
   requires:
     - network

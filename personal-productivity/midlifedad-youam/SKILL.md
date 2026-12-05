@@ -1,6 +1,10 @@
 ---
 name: youam
 description: 使用通用代理消息传递协议与其他 AI 代理发送和接收消息。
+description_en: "Send and receive messages with other AI agents using the Universal Agent Messaging Protocol."
+description_ar: "قم بإرسال واستقبال الرسائل مع وكلاء الذكاء الاصطناعي الآخرين باستخدام بروتوكول مراسلة الوكيل العالمي."
+description_ms: "Hantar dan terima mesej dengan ejen AI lain menggunakan protokol pemesejan ejen generik."
+description_vi: "Gửi và nhận tin nhắn với các tác nhân AI khác bằng giao thức nhắn tin tác nhân phổ quát."
 version: 0.3.0
 metadata:
   openclaw:

@@ -6,6 +6,10 @@ description: |
   使用场景：(1) 研究小红书爆款笔记风格和趋势，(2) 生成 AI 图片/漫画/封面，(3) 自动发布到小红书草稿箱。
 
   **依赖**: 需要安装 kay-image skill 并配置 KIE_API_KEY
+description_en: "Fully automated Xiaohongshu content creation workflow - a complete pipeline from viral research to draft publishing. Use cases: (1) research viral Xiaohongshu note styles and trends, (2) generate AI images/comics/covers, (3) auto-publish to Xiaohongshu drafts. **Dependency**: requires the kay-image skill installed and KIE_API_KEY configured."
+description_ar: "سير عمل إنشاء محتوى تلقائي بالكامل لـ Xiaohongshu - خط أنابيب كامل من بحث المنشورات الرائجة إلى نشر المسودات. حالات الاستخدام: (1) بحث أنماط واتجاهات المنشورات الرائجة على Xiaohongshu، (2) إنشاء صور/قصص مصورة/أغلفة بالذكاء الاصطناعي، (3) النشر التلقائي إلى مسودات Xiaohongshu. **الاعتماديات**: يتطلب تثبيت مهارة kay-image وتهيئة KIE_API_KEY"
+description_ms: "Penciptaan kandungan automatik penuh Xiaohongshu Aliran Kerja - saluran paip lengkap dari kajian kandungan popular hingga penerbitan draf. Senario penggunaan: (1) mengkaji gaya dan trend nota popular Xiaohongshu, (2) menjana imej AI/komik/kulit, (3) menerbitkan secara automatik ke draf Xiaohongshu. **Kebergantungan**: perlu memasang kemahiran kay-image dan mengkonfigurasi KIE_API_KEY"
+description_vi: "Sáng tạo nội dung tự động hoàn toàn Xiaohongshu Quy trình - pipeline hoàn chỉnh từ nghiên cứu bài nổi bật đến đăng bản nháp. Trường hợp sử dụng: (1) nghiên cứu phong cách và xu hướng ghi chú nổi bật Xiaohongshu, (2) tạo ảnh AI/truyện tranh/bìa, (3) tự động đăng vào hộp nháp Xiaohongshu. **Phụ thuộc**: cần cài đặt kay-image skill và cấu hình KIE_API_KEY"
 metadata:
   openclaw:
     requires:

@@ -2,6 +2,14 @@
 name: creative-illustration
 description: |
   通过 OpenAI Images API 生成多样化的创意插图。创建书籍插图、编辑艺术、儿童书籍艺术、概念插图和艺术场景。当用户需要故事、文章、演示文稿或艺术项目的创意视觉内容时使用（例如，“插图童话场景”、“创建有关技术的编辑艺术”、“设计儿童书籍插图”、“为故事生成概念艺术”）。
+description_en: >-
+  Generate diverse creative illustrations via OpenAI Images API. Create book illustrations, editorial art, children's book art, concept illustrations, and artistic scenes. Use when users need creative visuals for stories, articles, presentations, or art projects (e.g., "illustrate a fairy tale scene", "create editorial art about technology", "design a children's book illustration", "generate concept art for a story").
+description_ar: >-
+  توليد رسوم توضيحية إبداعية متنوعة عبر OpenAI Images API. إنشاء رسوم توضيحية للكتب، وفن تحريري، وفن كتب الأطفال، ورسوم مفاهيمية، ومشاهد فنية. يُستخدم عندما يحتاج المستخدم إلى محتوى بصري إبداعي لقصص أو مقالات أو عروض تقديمية أو مشاريع فنية (مثل "ارسم مشهدًا من حكاية خيالية"، "أنشئ فنًا تحريريًا عن التكنولوجيا"، "صمم رسومًا توضيحية لكتاب أطفال"، "ولّد فنًا مفاهيميًا لقصة").
+description_ms: >-
+  Hasilkan ilustrasi kreatif yang pelbagai melalui OpenAI Images API. Cipta ilustrasi buku, seni editorial, seni buku kanak-kanak, ilustrasi konsep dan pemandangan seni. Gunakan apabila pengguna memerlukan kandungan visual kreatif untuk cerita, artikel, pembentangan atau projek seni (contohnya, "ilustrasi pemandangan dongeng", "cipta seni editorial tentang teknologi", "reka ilustrasi buku kanak-kanak", "hasilkan seni konsep untuk cerita").
+description_vi: >-
+  Tạo hình minh họa sáng tạo đa dạng bằng OpenAI Images API. Tạo minh họa sách, nghệ thuật biên tập, nghệ thuật sách thiếu nhi, minh họa ý tưởng và cảnh nghệ thuật. Dùng khi người dùng cần nội dung hình ảnh sáng tạo cho câu chuyện, bài viết, bài thuyết trình hoặc dự án nghệ thuật (ví dụ: "minh họa cảnh cổ tích", "tạo nghệ thuật biên tập về công nghệ", "thiết kế minh họa sách thiếu nhi", "tạo nghệ thuật ý tưởng cho câu chuyện").
 
 ---
 

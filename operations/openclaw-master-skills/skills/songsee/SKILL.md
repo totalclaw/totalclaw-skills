@@ -1,6 +1,10 @@
 ---
 name: songsee
 description: Generate spectrograms and feature-panel visualizations from audio with the songsee CLI.
+description_zh: "使用 songsee CLI 从音频生成频谱图和特征面板可视化。"
+description_ar: "أنشئ مخططات طيفية ولوحات عرض للميزات من الصوت باستخدام أداة سطر الأوامر songsee."
+description_ms: "Jana spektrogram dan visualisasi panel ciri daripada audio dengan CLI songsee."
+description_vi: "Tạo ảnh phổ và trực quan hóa bảng đặc trưng từ âm thanh bằng CLI songsee."
 homepage: https://github.com/steipete/songsee
 metadata: {"clawdbot":{"emoji":"🌊","requires":{"bins":["songsee"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/songsee","bins":["songsee"],"label":"Install songsee (brew)"}]}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: lap-account-api
 description: 账户API技能。使用自定义策略、履行策略、付款策略的帐户时使用。覆盖36个端点。
+description_en: "Account API skill. Used when using accounts with custom policies, fulfillment policies, and payment policies. Covers 36 endpoints."
+description_ar: "مهارة API للحسابات. يُستخدم عند استخدام حسابات ذات إستراتيجيات مخصصة وإستراتيجيات التنفيذ وإستراتيجيات الدفع. يغطي 36 نقطة نهاية."
+description_ms: "Kemahiran API akaun. Digunakan apabila menggunakan akaun dengan dasar tersuai, dasar pemenuhan dan dasar pembayaran. Meliputi 36 titik akhir."
+description_vi: "Kỹ năng API tài khoản. Dùng khi áp dụng chính sách tùy chỉnh, chính sách thực hiện đơn hàng, chính sách thanh toán cho tài khoản. Bao phủ 36 điểm cuối."
 version: 1.0.0
 generator: lapsh
 metadata:

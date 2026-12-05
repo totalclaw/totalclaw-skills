@@ -1,6 +1,10 @@
 ---
 name: os-activity
 description: 通过了解您的操作系统活动来个性化您的 openclaw。
+description_en: "Personalize your openclaw by understanding your operating system activity."
+description_ar: "قم بتخصيص المخلب المفتوح الخاص بك من خلال فهم نشاط نظام التشغيل الخاص بك."
+description_ms: "Peribadikan openclaw anda dengan memahami aktiviti sistem pengendalian anda."
+description_vi: "Cá nhân hóa openclaw của bạn bằng cách hiểu hoạt động hệ điều hành của bạn."
 metadata:
   "openclaw": {
     "requires": {

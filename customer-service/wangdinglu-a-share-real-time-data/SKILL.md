@@ -1,6 +1,10 @@
 ---
 name: mootdx-china-stock-data
 description: 通过mootdx/TDX协议获取中国A股市场数据（柱状图、实时报价、逐笔交易）。在处理中国股票数据、mootdx 库、TDX 报价、日内分钟柱线、交易历史或实时 A 股市场数据时使用。
+description_en: "Obtain China A-share market data (bar charts, real-time quotes, transaction-by-transaction) through the mootdx/TDX protocol. Used when processing Chinese stock data, mootdx library, TDX quotes, intraday minute bars, transaction history or real-time A-share market data."
+description_ar: "احصل على بيانات سوق الأسهم الصينية (المخططات الشريطية، وعروض الأسعار في الوقت الفعلي، والمعاملة على حدة) من خلال بروتوكول mootdx/TDX. يُستخدم عند معالجة بيانات الأسهم الصينية، أو مكتبة mootdx، أو عروض أسعار TDX، أو أشرطة الدقائق اللحظية، أو سجل المعاملات، أو بيانات سوق الأسهم A في الوقت الفعلي."
+description_ms: "Dapatkan data pasaran saham A China (carta bar, sebut harga masa nyata, transaksi tick) melalui protokol mootdx/TDX. Gunakan apabila mengendalikan data saham China, pustaka mootdx, sebut harga TDX, bar minit intrahari, sejarah dagangan atau data pasaran saham A masa nyata."
+description_vi: "Lấy dữ liệu thị trường chứng khoán A-share Trung Quốc (biểu đồ nến, báo giá thời gian thực, giao dịch từng lệnh) thông qua giao thức mootdx/TDX. Sử dụng khi xử lý dữ liệu cổ phiếu Trung Quốc, thư viện mootdx, báo giá TDX, nến phút trong ngày, lịch sử giao dịch hoặc dữ liệu thị trường A-share thời gian thực."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: backtest-expert
 description: 交易策略系统回测的专家指导。在开发、测试、压力测试或验证量化交易策略时使用。涵盖“击败想法”方法、参数稳健性测试、滑点建模、偏差预防和解释回测结果。当用户询问回溯测试、策略验证、稳健性测试、避免过度拟合或系统交易开发时适用。
+description_en: >-
+  Expert guidance for trading strategy system backtesting. Used when developing, testing, stress testing or validating quantitative trading strategies. Covers the "beat the idea" approach, parameter robustness testing, slippage modeling, bias prevention, and interpreting backtest results. Applicable when users ask about backtesting, strategy validation, robustness testing, overfitting avoidance or system trading development.
+description_ar: >-
+  خبير إرشادات للاختبار الخلفي لنظام استراتيجية التداول. يستخدم عند تطوير أو اختبار أو اختبار التحمل أو التحقق من صحة استراتيجيات التداول الكمية. يغطي نهج "التغلب على الفكرة"، واختبار قوة المعلمة، ونمذجة الانزلاق، ومنع التحيز، وتفسير نتائج الاختبار الخلفي. ينطبق عندما يسأل المستخدمون عن الاختبار الخلفي، أو التحقق من صحة الإستراتيجية، أو اختبار القوة، أو تجنب التجهيز الزائد، أو تطوير تداول النظام.
+description_ms: >-
+  Panduan Pakar untuk ujian belakang sistem strategi dagangan. Digunakan semasa membangun, menguji, ujian tekanan atau mengesahkan strategi dagangan kuantitatif. Merangkumi kaedah "kalahkan idea", ujian keteguhan parameter, pemodelan gelinciran, pencegahan bias dan tafsiran keputusan ujian belakang. Terpakai apabila pengguna bertanya tentang ujian belakang, pengesahan strategi, ujian keteguhan, mengelakkan padanan berlebihan atau pembangunan dagangan sistem.
+description_vi: >-
+  Hướng dẫn Chuyên gia về hệ thống chiến lược giao dịch trong kiểm thử lại. Dùng khi phát triển, kiểm thử, kiểm thử áp lực hoặc xác minh chiến lược giao dịch định lượng. Bao gồm phương pháp "đánh bại ý tưởng", kiểm thử độ vững của tham số, mô hình hóa trượt giá, phòng ngừa sai lệch và giải thích kết quả kiểm thử lại. Áp dụng khi người dùng hỏi về kiểm thử lại, xác minh chiến lược, kiểm thử độ vững, tránh quá khớp hoặc phát triển giao dịch hệ thống.
 
 ---
 

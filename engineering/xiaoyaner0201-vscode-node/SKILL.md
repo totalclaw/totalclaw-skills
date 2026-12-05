@@ -2,6 +2,10 @@
 name: vscode-node
 description: |
   通过作为 OpenClaw 节点连接的 VS Code/Cursor IDE 对代码进行操作。提供 40 多个命令，用于文件操作、语言智能、git、测试、调试和 Cursor Agent CLI 集成。当您需要读取/写入/编辑代码、导航定义/引用、运行测试、调试或将编码任务委托给光标代理时使用。
+description_en: "Operate on code via a VS Code/Cursor IDE connected as a OpenClaw node. Provides 40+ commands for file operations, language intelligence, git, testing, debugging and Cursor Agent CLI integration. Use when you need to read/write/edit code, navigate definitions/references, run tests, debug, or delegate coding tasks to the Cursor agent."
+description_ar: "العمل على الكود عبر VS Code/Cursor IDE المتصل كعقدة OpenClaw. يوفر أكثر من 40 أمرًا لعمليات الملفات والذكاء اللغوي وgit والاختبارات والتصحيح وتكامل Cursor Agent CLI. استخدمها عندما تحتاج إلى قراءة/كتابة/تحرير الكود أو التنقل بين التعريفات/المراجع أو تشغيل الاختبارات أو التصحيح أو تفويض مهام الترميز إلى وكيل Cursor."
+description_ms: "Kendalikan kod melalui IDE VS Code/Cursor yang disambungkan sebagai nod OpenClaw. Sediakan lebih 40 arahan untuk operasi fail, kecerdasan bahasa, git, ujian, penyahpepijatan dan integrasi CLI Cursor Agent. Digunakan apabila anda perlu membaca/menulis/mengedit kod, menavigasi definisi/rujukan, menjalankan ujian, menyahpepijat atau menyerahkan tugas pengekodan kepada ejen kursor."
+description_vi: "Thao tác trên mã thông qua VS Code/Cursor IDE được kết nối dưới dạng nút OpenClaw. Cung cấp hơn 40 lệnh cho thao tác tệp, trí tuệ ngôn ngữ, git, kiểm thử, gỡ lỗi và tích hợp Cursor Agent CLI. Dùng khi bạn cần đọc/ghi/sửa mã, điều hướng định nghĩa/tham chiếu, chạy kiểm thử, gỡ lỗi hoặc giao nhiệm vụ lập trình cho cursor agent."
 metadata:
   {"openclaw": {"requires": {"tools": ["nodes"]}}}
 ---

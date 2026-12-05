@@ -1,6 +1,10 @@
 ---
 name: hookcatch
 description: 使用 HookCatch 测试 Webhook 并公开本地服务 - 一个开发人员友好的 Webhook 测试工具
+description_en: "Test webhooks and expose local services with HookCatch - a developer-friendly webhook testing tool"
+description_ar: "اختبر خطافات الويب واكشف عن الخدمات المحلية باستخدام HookCatch - وهي أداة اختبار خطافات الويب سهلة الاستخدام للمطورين"
+description_ms: "Uji Webhook dan dedahkan perkhidmatan tempatan dengan HookCatch - alat ujian Webhook mesra pembangun"
+description_vi: "Kiểm thử Webhook và công khai dịch vụ cục bộ với HookCatch - công cụ kiểm thử Webhook thân thiện với lập trình viên"
 user-invocable: true
 metadata: {"openclaw":{"emoji":"🪝","requires":{"bins":["hookcatch"],"env":["HOOKCATCH_API_KEY"]},"primaryEnv":"HOOKCATCH_API_KEY","homepage":"https://hookcatch.dev","install":[{"id":"npm","kind":"node","packages":["hookcatch"],"bins":["hookcatch"],"label":"Install HookCatch CLI (npm)"}]}}
 ---

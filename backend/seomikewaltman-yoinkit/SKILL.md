@@ -1,6 +1,10 @@
 ---
 name: yoinkit
 description: 跨 13 个社交平台搜索、分析和转录内容 - 热门话题、视频转录、帖子元数据和多平台研究工作流程。
+description_en: "Search, analyze and transcribe content across 13 social platforms - trending topics, video transcriptions, post metadata and multi-platform research workflows."
+description_ar: "البحث عن المحتوى وتحليله ونسخه عبر 13 منصة اجتماعية - الموضوعات الشائعة ونسخ الفيديو والبيانات الوصفية للمنشورات وسير عمل البحث متعدد المنصات."
+description_ms: "Cari, analisis dan transkripsikan kandungan merentas 13 platform sosial - topik trending, transkripsi video, metadata siaran dan aliran kerja penyelidikan berbilang platform."
+description_vi: "Tìm kiếm, phân tích và phiên âm nội dung trên 13 nền tảng xã hội - chủ đề nổi bật, phiên âm video, siêu dữ liệu bài đăng và nghiên cứu đa nền tảng Quy trình trình."
 
 ---
 

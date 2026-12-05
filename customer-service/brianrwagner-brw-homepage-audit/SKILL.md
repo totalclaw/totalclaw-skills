@@ -1,6 +1,14 @@
 ---
 name: homepage-audit
 description: 对任何主页或登陆页面进行快速转换审核。当有人要求“查看我的主页”、“审核我的登陆页面”、“为什么我的页面没有转换”、“检查我的网站”、“改进我的主页”或希望获得有关其营销页面的反馈时使用。
+description_en: >-
+  Perform a quick conversion audit on any homepage or landing page. Used when someone asks to "see my homepage," "audit my landing page," "why isn't my page converting," "check out my website," "improve my homepage," or wants feedback on their marketing page.
+description_ar: >-
+  قم بإجراء تدقيق سريع للتحويل على أي صفحة رئيسية أو صفحة مقصودة. يُستخدم عندما يطلب أحد الأشخاص "رؤية صفحتي الرئيسية"، أو "تدقيق صفحتي المقصودة"، أو "لماذا لا يتم تحويل صفحتي"، أو "مراجعة موقع الويب الخاص بي"، أو "تحسين صفحتي الرئيسية"، أو يريد تعليقات على صفحة التسويق الخاصة به.
+description_ms: >-
+  Audit penukaran pantas untuk mana-mana halaman utama atau halaman pendaratan. Gunakan apabila seseorang meminta "lihat halaman utama saya", "audit halaman pendaratan saya", "mengapa halaman saya tidak menukar", "semak laman web saya", "perbaiki halaman utama saya" atau mahukan maklum balas tentang halaman pemasaran mereka.
+description_vi: >-
+  Đánh giá chuyển đổi nhanh cho bất kỳ trang chủ hoặc trang đích nào. Dùng khi ai đó yêu cầu "xem trang chủ của tôi", "đánh giá trang đích của tôi", "tại sao trang của tôi không chuyển đổi", "kiểm tra trang web của tôi", "cải thiện trang chủ của tôi" hoặc muốn phản hồi về trang tiếp thị của họ.
 
 ---
 

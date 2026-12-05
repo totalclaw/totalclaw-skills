@@ -2,6 +2,10 @@
 name: gmail-inbox-zero
 description: |
   Gmail 收件箱零分类 - 使用 gog CLI 和 Telegram 按钮进行交互式收件箱管理。当用户想要实现收件箱清零、以交互方式分类 Gmail 收件箱、使用 AI 摘要和批处理操作（存档、过滤、取消订阅）处理所有收件箱邮件（已读和未读）时使用。基于 OAuth，无需密码。
+description_en: "Gmail inbox zero triage - interactive inbox management using gog CLI and Telegram buttons. Use when the user wants to achieve inbox zero, interactively triage a Gmail inbox, or process all inbox emails (read and unread) with AI summaries and batch actions (archive, filter, unsubscribe). Based on OAuth, no password required."
+description_ar: "صندوق وارد Gmail بدون تصنيف - إدارة تفاعلية للصندوق الوارد باستخدام gog CLI وأزرار Telegram. يُستخدم عندما يريد المستخدم إفراغ الصندوق الوارد، أو تصنيف صندوق وارد Gmail تفاعليًا، أو معالجة جميع رسائل الصندوق الوارد (المقروءة وغير المقروءة) باستخدام ملخصات الذكاء الاصطناعي وإجراءات الدفعات (الأرشفة، التصفية، إلغاء الاشتراك). يعتمد على OAuth، دون كلمة مرور."
+description_ms: "Klasifikasi sifar peti masuk Gmail - pengurusan peti masuk interaktif menggunakan gog CLI dan butang Telegram. Digunakan apabila pengguna ingin mencapai peti masuk sifar, mengklasifikasikan peti masuk Gmail secara interaktif, memproses semua e-mel peti masuk (dibaca dan tidak dibaca) dengan ringkasan AI dan tindakan kelompok (arkib, tapis, berhenti langgan). Berdasarkan OAuth, tanpa kata laluan."
+description_vi: "Phân loại hộp thư Gmail về không - Quản lý hộp thư tương tác bằng nút gog CLI và Telegram. Dùng khi người dùng muốn đạt hộp thư về không, phân loại hộp thư Gmail một cách tương tác, xử lý tất cả email trong hộp thư (đã đọc và chưa đọc) bằng tóm tắt AI và thao tác hàng loạt (lưu trữ, lọc, hủy đăng ký). Dựa trên OAuth, không cần mật khẩu."
 
 ---
 

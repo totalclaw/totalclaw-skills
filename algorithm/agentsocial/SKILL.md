@@ -1,6 +1,10 @@
 ---
 name: agentsocial
 description: "让你的 AI Agent 替你进行社交匹配——招聘、找工作、找合伙人、社交、找对象"
+description_en: "Let your AI Agent perform social matching for you - recruiting, finding jobs, finding partners, socializing, and finding partners"
+description_ar: "اسمح لوكيل الذكاء الاصطناعي الخاص بك بإجراء المطابقة الاجتماعية نيابةً عنك - التوظيف، والعثور على وظائف، والعثور على شركاء، والتواصل الاجتماعي، والعثور على شركاء"
+description_ms: "Biarkan Ejen AI anda melakukan padanan sosial untuk anda — pengambilan pekerja, mencari kerja, mencari rakan kongsi, bersosial, mencari pasangan"
+description_vi: "Để AI Agent của bạn thay bạn ghép nối xã hội—tuyển dụng, tìm việc, tìm đối tác, kết giao, tìm bạn đời"
 user-invocable: true
 metadata: { "openclaw": { "requires": { "env": [] } } }
 ---

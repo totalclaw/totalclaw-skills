@@ -1,6 +1,10 @@
 ---
 name: accountsos
 description: 英国微型企业的人工智能原生会计。当用户想要跟踪交易、管理增值税、检查截止日期或为英国有限公司记账时使用。
+description_en: "AI-native accounting for UK micro-businesses. Used when users want to track transactions, manage VAT, check deadlines or keep accounts for a UK limited company."
+description_ar: "المحاسبة الأصلية بالذكاء الاصطناعي للشركات الصغيرة في المملكة المتحدة. يُستخدم عندما يرغب المستخدمون في تتبع المعاملات أو إدارة ضريبة القيمة المضافة أو التحقق من المواعيد النهائية أو الاحتفاظ بحسابات شركة محدودة في المملكة المتحدة."
+description_ms: "Perakaunan natif AI untuk perniagaan mikro UK. Gunakan apabila pengguna ingin menjejak transaksi, mengurus VAT, menyemak tarikh akhir atau menyimpan akaun untuk syarikat terhad UK."
+description_vi: "Kế toán gốc AI cho doanh nghiệp siêu nhỏ Vương quốc Anh. Dùng khi người dùng muốn theo dõi giao dịch, quản lý VAT, kiểm tra thời hạn hoặc ghi sổ cho công ty TNHH Vương quốc Anh."
 compatibility: Requires ACCOUNTSOS_API_KEY environment variable. Works on all platforms. Network access required to accounts-os.com API.
 metadata:
   author: thriveventurelabs

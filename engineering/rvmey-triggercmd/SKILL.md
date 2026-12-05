@@ -1,6 +1,10 @@
 ---
 name: triggercmd
 description: 通过 TRIGGERcmd REST API 列出和运行命令，远程控制 TRIGGERcmd 计算机。
+description_en: "Remotely control TRIGGERcmd computers by listing and running commands via TRIGGERcmd REST API."
+description_ar: "التحكم عن بعد في أجهزة كمبيوتر TRIGGERcmd عن طريق سرد الأوامر وتشغيلها عبر TRIGGERcmd REST API."
+description_ms: "Senaraikan dan jalankan arahan melalui TRIGGERcmd REST API, kawal komputer TRIGGERcmd dari jauh."
+description_vi: "Liệt kê và chạy lệnh, điều khiển từ xa máy tính TRIGGERcmd qua TRIGGERcmd REST API."
 homepage: https://www.triggercmd.com
 metadata:
   {

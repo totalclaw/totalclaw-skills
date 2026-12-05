@@ -2,6 +2,10 @@
 name: arxiv-search-collector
 description: |
   模型驱动的 arXiv 检索工作流程，用于使用手动语言参数构建论文集：初始化运行，为每个模型设计的查询获取元数据，让模型通过保留索引过滤每个查询的不相关项目，然后合并并删除重复数据到每个论文的元数据目录中。当查询规划和相关性过滤应由模型而不是基于规则的启发式完成时使用。
+description_en: "Model-driven arXiv retrieval workflow for building paper collections with manual language parameters: initialize a run, fetch metadata for model-designed queries, have the model filter irrelevant items per query by keeping indices, then merge and deduplicate into a metadata directory per paper. Use when query planning and relevance filtering should be done by a model rather than rule-based heuristics."
+description_ar: "سير عمل استرجاع arXiv مدفوع بالنموذج لبناء مجموعات أوراق باستخدام معاملات لغوية يدوية: تهيئة التشغيل، وجلب البيانات الوصفية للاستعلامات المصممة لكل نموذج، وترك النموذج يصفّي العناصر غير ذات الصلة لكل استعلام عبر فهارس محفوظة، ثم الدمج وإزالة التكرار في دليل بيانات وصفية لكل ورقة. يُستخدم عندما يجب أن يتولى النموذج تخطيط الاستعلامات وتصفية الصلة بدلًا من الاستدلالات القائمة على القواعد."
+description_ms: "Aliran carian arXiv dipacu model untuk membina koleksi kertas menggunakan parameter bahasa manual: mulakan larian, dapatkan metadata bagi setiap pertanyaan reka bentuk model, biarkan model menapis item tidak relevan bagi setiap pertanyaan melalui pengekalan indeks, kemudian gabungkan dan hapuskan data pendua ke dalam direktori metadata setiap kertas. Gunakan apabila perancangan pertanyaan dan penapisan relevan perlu dilakukan oleh model dan bukan heuristik berasaskan peraturan."
+description_vi: "Quy trình tìm kiếm arXiv do mô hình điều khiển, dùng để xây dựng tập bài báo với tham số ngôn ngữ thủ công: khởi tạo lượt chạy, lấy siêu dữ liệu cho từng truy vấn do mô hình thiết kế, để mô hình lọc các mục không liên quan của mỗi truy vấn bằng cách giữ chỉ mục, sau đó hợp nhất và loại bỏ dữ liệu trùng vào thư mục siêu dữ liệu của từng bài báo. Dùng khi việc lập kế hoạch truy vấn và lọc độ liên quan nên do mô hình thực hiện thay vì heuristic dựa trên quy tắc."
 
 ---
 

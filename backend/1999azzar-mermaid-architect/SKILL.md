@@ -1,6 +1,14 @@
 ---
 name: mermaid-architect
 description: 使用强大的语法（带引号的标签、ELK 布局）生成漂亮的手绘美人鱼图。当用户要求“图表”、“流程图”、“序列图”或“可视化此过程”时，请使用此技能。
+description_en: >-
+  Generate beautiful hand-drawn mermaid illustrations using powerful syntax (quoted tags, ELK layout). Use this Skill when the user asks for a "diagram", "flowchart", "sequence diagram", or "visualize this process".
+description_ar: >-
+  قم بإنشاء رسوم توضيحية جميلة لحورية البحر مرسومة يدويًا باستخدام بناء جملة قوي (العلامات المقتبسة، تخطيط ELK). استخدم هذا مهارة عندما يطلب المستخدم "مخططًا" أو "مخططًا انسيابيًا" أو "مخطط تسلسلي" أو "تصور هذه العملية".
+description_ms: >-
+  Hasilkan gambar ilustrasi duyung yang cantik menggunakan sintaks berkuasa (tag berpetik, susun atur ELK). Gunakan Kemahiran ini apabila pengguna meminta "carta", "carta alir", "rajah jujukan" atau "gambarkan proses ini".
+description_vi: >-
+  Tạo sơ đồ nàng tiên cá vẽ tay đẹp mắt bằng cú pháp mạnh mẽ (nhãn có dấu ngoặc kép, bố cục ELK). Sử dụng Kỹ năng này khi người dùng yêu cầu "biểu đồ", "lưu đồ", "sơ đồ tuần tự" hoặc "trực quan hóa quy trình này".
 
 ---
 

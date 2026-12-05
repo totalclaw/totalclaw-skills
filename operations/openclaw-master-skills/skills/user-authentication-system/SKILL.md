@@ -1,6 +1,10 @@
 ---
 name: user-authentication-system
 description: Role-based access control for Greek accounting firms. Login, role hierarchy, per-client permissions, session management, audit logging.
+description_zh: "面向希腊会计师事务所的基于角色的访问控制。登录、角色层级、按客户权限、会话管理、审计日志。"
+description_ar: "التحكم في الوصول القائم على الأدوار لشركات المحاسبة اليونانية. تسجيل الدخول والتسلسل الهرمي للأدوار وأذونات لكل عميل وإدارة الجلسات وتسجيل التدقيق."
+description_ms: "Kawalan akses berasaskan peranan untuk firma perakaunan Yunani. Log masuk, hierarki peranan, kebenaran setiap klien, pengurusan sesi, pengelogan audit."
+description_vi: "Kiểm soát truy cập dựa trên vai trò cho các công ty kế toán Hy Lạp. Đăng nhập, phân cấp vai trò, quyền theo từng khách hàng, quản lý phiên, ghi log kiểm toán."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

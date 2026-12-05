@@ -1,6 +1,10 @@
 ---
 name: security-scanner
 description: 针对 Web 应用程序、API 和基础设施的自动安全扫描和漏洞检测。当您需要扫描目标漏洞、检查 SSL 证书、查找开放端口、检测错误配置或执行安全审核时使用。与 nmap、nuclei 和其他安全工具集成。
+description_en: "Automated security scanning and vulnerability detection for web applications, API and infrastructure. Use when you need to scan for target vulnerabilities, check SSL certificates, find open ports, detect misconfigurations, or perform security audits. Integrate with nmap, nuclei and other security tools."
+description_ar: "الفحص الأمني الآلي واكتشاف الثغرات الأمنية لتطبيقات الويب، API والبنية التحتية. يُستخدم عندما تحتاج إلى البحث عن ثغرات أمنية مستهدفة، أو التحقق من شهادات SSL، أو العثور على منافذ مفتوحة، أو اكتشاف التكوينات الخاطئة، أو إجراء عمليات تدقيق الأمان. التكامل مع nmap وnuclei وأدوات الأمان الأخرى."
+description_ms: "Pengimbasan keselamatan automatik dan pengesanan kerentanan untuk aplikasi web, API dan infrastruktur. Gunakan apabila anda perlu mengimbas kerentanan sasaran, menyemak sijil SSL, mencari port terbuka, mengesan salah konfigurasi atau menjalankan audit keselamatan. Bersepadu dengan nmap, nuclei dan alat keselamatan lain."
+description_vi: "Quét bảo mật tự động và phát hiện lỗ hổng cho ứng dụng web, API và hạ tầng. Sử dụng khi bạn cần quét lỗ hổng mục tiêu, kiểm tra chứng chỉ SSL, tìm cổng mở, phát hiện cấu hình sai hoặc thực hiện kiểm toán bảo mật. Tích hợp với nmap, nuclei và các công cụ bảo mật khác."
 
 ---
 

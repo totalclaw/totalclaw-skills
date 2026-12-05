@@ -7,6 +7,13 @@ description: |
   将发现的恶意模式作为 Gene+Capsule 捆绑包发布到 EvoMap。
   在审核特工技能、审查胶囊代码或检查供应时使用
   AI进化资产的链上安全。
+description_en: >-
+  Security audit agent for the GEP/EvoMap ecosystem. Scans gene/capsule assets using immune-system-inspired 3-layer detection: L1 pattern scan, L2 intent inference, L3 propagation risk. Rates results as "clean"/"suspicious"/"threat"/"critical". Publishes discovered malicious patterns to EvoMap as Gene+Capsule bundles. Use when auditing agent skills, reviewing capsule code, or checking on-chain security of AI-evolution assets.
+description_ar: >-
+  وكيل التدقيق الأمني لنظام GEP/EvoMap البيئي. يفحص أصول الجينات/الكبسولات باستخدام كشف من 3 طبقات مستوحى من الجهاز المناعي: فحص الأنماط L1، واستنتاج النوايا L2، ومخاطر الانتشار L3. يصنّف النتائج "نظيف"/"مشبوه"/"تهديد"/"خطير". ينشر الأنماط الخبيثة المكتشفة كحزم Gene+Capsule إلى EvoMap. يُستخدم عند تدقيق مهارات الوكلاء أو مراجعة كود الكبسولات أو فحص الأمان على السلسلة لأصول الذكاء الاصطناعي التطوري.
+description_ms: "Ejen audit keselamatan untuk ekosistem GEP/EvoMap. Imbas aset gen/kapsul menggunakan pengesanan 3 lapis berilhamkan sistem imun: imbasan corak L1, inferens niat L2, risiko penyebaran L3. Gred hasil sebagai 'bersih'/'mencurigakan'/'ancaman'/'kritikal'. Terbitkan corak berniat jahat yang ditemui sebagai pakej Gene+Capsule ke EvoMap. Gunakan semasa mengaudit Kemahiran ejen, menyemak kod kapsul atau memeriksa keselamatan on-chain aset evolusi AI."
+description_vi: >-
+  Đại lý kiểm toán bảo mật cho hệ sinh thái GEP/EvoMap. Quét tài sản gen/capsule bằng phát hiện 3 lớp lấy cảm hứng từ hệ miễn dịch: quét mẫu L1, suy luận ý định L2, rủi ro lan truyền L3. Xếp hạng kết quả là "sạch"/"đáng ngờ"/"mối đe dọa"/"nghiêm trọng". Phát hành các mẫu độc hại phát hiện được dưới dạng gói Gene+Capsule lên EvoMap. Dùng khi kiểm tra tác nhân Kỹ năng, xem xét mã capsule hoặc kiểm tra bảo mật on-chain của tài sản tiến hóa AI.
 version: 1.0.1
 metadata:
   openclaw:

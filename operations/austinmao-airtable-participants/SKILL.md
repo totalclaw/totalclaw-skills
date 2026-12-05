@@ -6,6 +6,10 @@ description: |
   出席情况、联系方式、电话号码、电子邮件或捐赠状态。
   也被其他技能（电子邮件新闻通讯、短信外展）用来检索
   收件人列表。默认为只读。
+description_en: "Read and query retreat participant data from the Ceremonia Airtable base. Use this skill when asked about participants, subscriber counts, retreat attendance, contact details, phone numbers, emails, or donation status. Also used by other skills (email newsletters, SMS outreach) to retrieve recipient lists. Defaults to read-only."
+description_ar: "قراءة واستعلام بيانات المشاركين في المعتكف من قاعدة Ceremonia Airtable. تُستخدم هذه المهارة عند السؤال عن المشاركين، عدد المشتركين، حضور المعتكف، معلومات الاتصال، أرقام الهواتف، رسائل البريد الإلكتروني أو حالة التبرع. تُستخدم أيضًا بواسطة مهارات أخرى (النشرات البريدية، التواصل عبر الرسائل النصية) لاسترجاع قوائم المستلمين. الوضع الافتراضي هو القراءة فقط."
+description_ms: "Baca dan siasat data peserta retreat daripada pangkalan Airtable Ceremonia. Gunakan ini apabila ditanya tentang peserta, bilangan pelanggan, kehadiran retreat, maklumat hubungan, nombor telefon, e-mel atau status derma. Juga digunakan oleh Kemahiran lain (surat berita e-mel, jangkauan SMS) untuk mendapatkan senarai penerima. Lalai kepada baca sahaja."
+description_vi: "Đọc và truy vấn dữ liệu người tham gia khóa tu từ cơ sở Airtable của Ceremonia. Sử dụng khi được hỏi về người tham gia, số lượng người đăng ký, khóa tu, tình trạng tham dự, thông tin liên hệ, số điện thoại, email hoặc trạng thái quyên góp. Cũng được các Kỹ năng khác (bản tin email, tiếp cận qua SMS) sử dụng để truy xuất danh sách người nhận. Mặc định chỉ đọc."
 version: 1.0.0
 metadata:
   openclaw:

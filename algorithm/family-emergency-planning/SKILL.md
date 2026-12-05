@@ -1,6 +1,10 @@
 ---
 name: family-emergency-planning
 description: 全面的家庭应急准备计划。当有人想要制定家庭应急计划、为自然灾害做好准备、制作旅行袋或确保家人在危机期间能够沟通和团聚时使用。
+description_en: "A comprehensive home emergency preparedness plan. Used when someone wants to create a family emergency plan, prepare for a natural disaster, create travel bags, or ensure family members can communicate and stay together during a crisis."
+description_ar: "خطة الاستعداد للطوارئ المنزلية الشاملة. يُستخدم عندما يريد شخص ما إنشاء خطة طوارئ عائلية، أو الاستعداد لكارثة طبيعية، أو إنشاء حقائب سفر، أو التأكد من قدرة أفراد الأسرة على التواصل والبقاء معًا أثناء الأزمة."
+description_ms: "Pelan kesiapsiagaan kecemasan keluarga menyeluruh. Digunakan apabila seseorang ingin membuat pelan kecemasan keluarga, bersedia menghadapi bencana alam, menyediakan beg perjalanan atau memastikan keluarga dapat berkomunikasi dan berkumpul semula semasa krisis."
+description_vi: "Kế hoạch chuẩn bị ứng phó khẩn cấp cho gia đình toàn diện. Sử dụng khi ai đó muốn lập kế hoạch khẩn cấp cho gia đình, chuẩn bị cho thiên tai, đóng gói túi đi đường hoặc đảm bảo gia đình có thể liên lạc và đoàn tụ trong khủng hoảng."
 metadata:
   category: safety
   tagline: >-

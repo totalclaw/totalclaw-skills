@@ -2,6 +2,10 @@
 name: copilotkit-agent-patterns
 description: |
   用于构建与 CopilotKit 集成的 AI 代理的模式。在设计代理架构、实现 AG-UI 事件流、管理代理和 UI 之间的共享状态、添加人机循环检查点或从代理发出生成 UI 时使用。在涉及 CopilotKit 运行时、BuiltInAgent 或 AG-UI 协议的代理实施任务上触发。
+description_en: "Patterns for building AI agents integrated with CopilotKit. Use when designing agent architecture, implementing AG-UI event streaming, managing shared state between agent and UI, adding human-in-the-loop checkpoints, or emitting generative UI from the agent. Triggers on agent implementation tasks involving CopilotKit runtime, BuiltInAgent, or the AG-UI protocol."
+description_ar: "نمط لبناء وكلاء ذكاء اصطناعي متكاملين مع CopilotKit. استخدمه عند تصميم بنية الوكيل أو تنفيذ تدفق أحداث AG-UI أو إدارة الحالة المشتركة بين الوكيل والواجهة أو إضافة نقاط تفتيش بشرية أو إصدار واجهة مولدة من الوكيل. يُفعَّل في مهام تنفيذ الوكلاء التي تتضمن CopilotKit runtime أو BuiltInAgent أو بروتوكول AG-UI."
+description_ms: "Corak untuk membina ejen AI yang disepadukan dengan CopilotKit. Digunakan semasa mereka bentuk seni bina ejen, melaksanakan strim peristiwa AG-UI, mengurus keadaan dikongsi antara ejen dan UI, menambah titik semak manusia-dalam-gelung atau mengeluarkan UI terjana daripada ejen. Dicetuskan pada tugasan pelaksanaan ejen yang melibatkan runtime CopilotKit, BuiltInAgent atau protokol AG-UI."
+description_vi: "Mẫu dùng để xây dựng tác nhân AI tích hợp với CopilotKit. Sử dụng khi thiết kế kiến trúc tác nhân, triển khai luồng sự kiện AG-UI, quản lý trạng thái chia sẻ giữa tác nhân và UI, thêm điểm kiểm tra human-in-the-loop hoặc phát UI sinh ra từ tác nhân. Kích hoạt trong các tác vụ triển khai tác nhân liên quan đến runtime CopilotKit, BuiltInAgent hoặc giao thức AG-UI."
 license: MIT
 metadata:
   author: copilotkit

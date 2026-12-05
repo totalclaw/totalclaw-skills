@@ -2,6 +2,10 @@
 name: tappi
 description: |
   适用于 AI 代理的轻量级 CDP 浏览器控件。内置浏览器工具的高效令牌替代方案 — 每次交互所需的令牌数减少 3-10 倍。在浏览网站、单击元素、填写表单、上传文件或提取页面内容时使用。需要使用 --remote-debugging-port 运行的 Chrome/Chromium 浏览器（OpenClaw 浏览器开箱即用）。已登录的会话会自动延续。
+description_en: "Lightweight CDP browser control for AI agents. An efficient token alternative to built-in browser tools — 3-10x fewer tokens per interaction. Use when browsing websites, clicking elements, filling forms, uploading files, or extracting page content. Requires a Chrome/Chromium browser running with --remote-debugging-port (OpenClaw browser works out of the box). Logged-in sessions carry over automatically."
+description_ar: "تحكم خفيف بمتصفح CDP لوكلاء الذكاء الاصطناعي. بديل فعّال للرموز مقارنة بأدوات المتصفح المدمجة — يقلل الرموز المطلوبة لكل تفاعل بمقدار 3-10 أضعاف. يُستخدم عند تصفح المواقع، أو النقر على العناصر، أو ملء النماذج، أو رفع الملفات، أو استخراج محتوى الصفحة. يتطلب متصفح Chrome/Chromium يعمل بـ --remote-debugging-port (متصفح OpenClaw يعمل جاهزًا). تُستأنف الجلسات المسجلة الدخول تلقائيًا."
+description_ms: "Kawalan pelayar CDP ringan untuk ejen AI. Alternatif token cekap kepada alat pelayar terbina dalam — token yang diperlukan setiap interaksi dikurangkan 3-10 kali ganda. Gunakan semasa melayari laman web, mengklik elemen, mengisi borang, memuat naik fail atau mengekstrak kandungan halaman. Memerlukan pelayar Chrome/Chromium yang dijalankan dengan --remote-debugging-port (OpenClaw pelayar berfungsi terus daripada kotak). Sesi yang telah log masuk akan diteruskan secara automatik."
+description_vi: "Điều khiển trình duyệt CDP nhẹ cho AI agent. Thay thế Giải pháp tiết kiệm token cho các công cụ trình duyệt tích hợp — giảm 3-10 lần số token cần thiết cho mỗi tương tác. Dùng khi duyệt trang web, nhấp phần tử, điền biểu mẫu, tải tệp lên hoặc trích xuất nội dung trang. Yêu cầu trình duyệt Chrome/Chromium chạy với --remote-debugging-port (OpenClaw trình duyệt hoạt động ngay). Phiên đã đăng nhập sẽ tự động được tiếp tục."
 
 ---
 

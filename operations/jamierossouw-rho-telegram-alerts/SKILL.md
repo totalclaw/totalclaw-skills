@@ -2,6 +2,10 @@
 name: telegram-alerts
 version: 1.0.0
 description: 通过 Telegram 发送格式化的交易提醒、投资组合更新和市场信号。支持价格警报、止损通知、盈利/亏损报告和计划摘要。当您需要 Telegram 交易通知、价格提醒、投资组合更新或自动交易报告时使用。
+description_en: "Send formatted trade alerts, portfolio updates and market signals via Telegram. Supports price alerts, stop loss notifications, profit/loss reports and plan summaries. Use when you need Telegram trade notifications, price alerts, portfolio updates or automated trade reports."
+description_ar: "أرسل تنبيهات التجارة المنسقة وتحديثات المحفظة وإشارات السوق عبر Telegram. يدعم تنبيهات الأسعار وإخطارات وقف الخسارة وتقارير الربح/الخسارة وملخصات الخطة. استخدمها عندما تحتاج إلى Telegram إشعارات التداول أو تنبيهات الأسعار أو تحديثات المحفظة أو تقارير التداول الآلية."
+description_ms: "Hantar makluman perdagangan berformat, kemas kini portfolio dan isyarat pasaran melalui Telegram. Sokong makluman harga, pemberitahuan stop-loss, laporan untung/rugi dan ringkasan jadual. Gunakan apabila anda memerlukan pemberitahuan perdagangan Telegram, makluman harga, kemas kini portfolio atau laporan perdagangan automatik."
+description_vi: "Gửi cảnh báo giao dịch được định dạng, cập nhật danh mục đầu tư và tín hiệu thị trường qua Telegram. Hỗ trợ cảnh báo giá, thông báo dừng lỗ, báo cáo lãi/lỗ và tóm tắt kế hoạch. Sử dụng khi bạn cần thông báo giao dịch Telegram, nhắc nhở giá, cập nhật danh mục đầu tư hoặc báo cáo giao dịch tự động."
 author: JamieRossouw
 tags: [telegram, alerts, trading, notifications, crypto, automation, bots]
 ---

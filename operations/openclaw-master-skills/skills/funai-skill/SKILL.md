@@ -1,6 +1,10 @@
 ---
 name: Funai-skill
 description: 橙星梦工厂AI视频制作工具，通过对话式操作，用户可以创建项目、配置剧本、生成角色/分镜/视频、查询任务状态。当用户要求使用橙星梦工厂平台、创建 AI 漫剧项目、或通过 API 与平台交互时使用。触发词：橙星梦工厂、ai.fun.tv、漫剧制作、AI漫剧、FunAI。
+description_en: "Orange Star DreamWorks AI video production tool, through Chat-style operations, users can create projects, configure scripts, generate Role/storyboards/videos, and query task status. Used when users request to use the Orange Star DreamWorks platform, create AI comic projects, or interact with the platform through API. Trigger words: Orange Star DreamWorks, ai.fun.tv, comic production, AI comic, FunAI."
+description_ar: "أداة إنتاج الفيديو Orange Star DreamWorks AI، من خلال عمليات بأسلوب المحادثة، يمكن للمستخدمين إنشاء مشاريع، وتكوين البرامج النصية، وإنشاء دور/القصص المصورة/مقاطع الفيديو، والاستعلام عن حالة المهمة. يُستخدم عندما يطلب المستخدمون استخدام منصة Orange Star DreamWorks، أو إنشاء مشاريع كوميدية مدعمة بالذكاء الاصطناعي، أو التفاعل مع المنصة من خلال API. الكلمات المحفزة: Orange Star DreamWorks، ai.fun.tv، الإنتاج الكوميدي، AI comic، FunAI."
+description_ms: "Alat pembuatan video AI Orange Star Dream Factory, melalui operasi gaya Sembang, pengguna boleh mencipta projek, mengkonfigurasi skrip, menjana Peranan/papan cerita/video, menyemak status tugasan. Gunakan apabila pengguna meminta untuk menggunakan platform Orange Star Dream Factory, mencipta projek drama komik AI, atau berinteraksi dengan platform melalui API. Kata kunci pencetus: Orange Star Dream Factory, ai.fun.tv, pembuatan drama komik, drama komik AI, FunAI."
+description_vi: "Công cụ sản xuất video AI Orange Star Dream Factory, thông qua thao tác kiểu Trò chuyện, người dùng có thể tạo dự án, cấu hình kịch bản, tạo Vai trò/phân cảnh/video, truy vấn trạng thái tác vụ. Sử dụng khi người dùng yêu cầu dùng nền tảng Orange Star Dream Factory, tạo dự án phim truyện AI, hoặc tương tác với nền tảng qua API. Từ kích hoạt: Orange Star Dream Factory, ai.fun.tv, sản xuất phim truyện, phim truyện AI, FunAI."
 ---
 
 # 橙星梦工厂 Agent Skill

@@ -2,6 +2,10 @@
 name: viral-video-analysis
 description: |
   分析视频广告效果并向创作者提供可行的反馈。当被要求分析视频表现不佳的原因、为创作者提供指导反馈、比较高投资回报率与低投资回报率的内容或识别视频结构问题时使用。结合了音频转录、视觉分析和性能指标。支持 YouTube、TikTok、Instagram Reels 和 Twitter。
+description_en: "Analyze video ad performance and give creators actionable feedback. Use when asked to analyze why a video underperforms, give coaching feedback to creators, compare high-ROI vs low-ROI content, or identify video structure issues. Combines audio transcription, visual analysis, and performance metrics. Supports YouTube, TikTok, Instagram Reels, and Twitter."
+description_ar: "تحليل أداء إعلانات الفيديو وتقديم ملاحظات قابلة للتنفيذ للمبدعين. يُستخدم عند طلب تحليل أسباب ضعف أداء الفيديو أو تقديم ملاحظات إرشادية للمبدعين أو مقارنة المحتوى عالي العائد مقابل منخفض العائد أو تحديد مشكلات بنية الفيديو. يجمع بين النسخ الصوتي والتحليل البصري ومقاييس الأداء. يدعم YouTube وTikTok وInstagram Reels وTwitter."
+description_ms: "Analisis prestasi iklan video dan berikan maklum balas yang boleh dilaksanakan kepada pencipta. Gunakan apabila diminta menganalisis sebab prestasi video lemah, memberikan maklum balas bimbingan kepada pencipta, membandingkan kandungan ROI tinggi dengan ROI rendah atau mengenal pasti isu struktur video. Menggabungkan transkripsi audio, analisis visual dan metrik prestasi. Menyokong YouTube, TikTok, Instagram Reels dan Twitter."
+description_vi: "Phân tích hiệu quả quảng cáo video và cung cấp phản hồi khả thi cho nhà sáng tạo. Dùng khi được yêu cầu phân tích lý do video kém hiệu quả, cung cấp phản hồi hướng dẫn cho nhà sáng tạo, so sánh nội dung ROI cao với ROI thấp hoặc xác định vấn đề cấu trúc video. Kết hợp chép lời âm thanh, phân tích hình ảnh và chỉ số hiệu suất. Hỗ trợ YouTube, TikTok, Instagram Reels và Twitter."
 metadata: {"openclaw": {"requires": {"env": ["MEMORIES_API_KEY"]}, "primaryEnv": "MEMORIES_API_KEY", "homepage": "https://api-tools.memories.ai"}}
 ---
 

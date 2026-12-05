@@ -2,6 +2,10 @@
 name: mvg
 description: |
   慕尼黑公共交通 (MVG) CLI 和 S-Bahn 实时跟踪。用于出发时间、路线规划、附近车站、服务警报和实时 S-Bahn 位置。当用户提及 MVG、S-Bahn、U-Bahn、慕尼黑公交、出发、转乘、Abfahrten、Verbindungen 或特定线路名称（如 S8、U3 等）时触发。
+description_en: "Munich public transport (MVG) CLI and S-Bahn real-time tracking. Use for departure times, route planning, nearby stations, service alerts, and live S-Bahn locations. Triggers when the user mentions MVG, S-Bahn, U-Bahn, Munich transit, departures, transfers, Abfahrten, Verbindungen, or specific line names (such as S8, U3, etc.)."
+description_ar: "تتبع فوري لوسائل النقل العام في ميونخ (MVG) CLI وS-Bahn. يُستخدم لأوقات المغادرة وتخطيط المسارات والمحطات القريبة وتنبيهات الخدمة وموقع S-Bahn الفوري. يُشغَّل عندما يذكر المستخدم MVG أو S-Bahn أو U-Bahn أو حافلات ميونخ أو المغادرة أو التحويل أو Abfahrten أو Verbindungen أو أسماء خطوط محددة (مثل S8 وU3 وغيرها)."
+description_ms: "Penjejakan masa nyata pengangkutan awam Munich (MVG) CLI dan S-Bahn. Untuk masa berlepas, perancangan laluan, stesen berdekatan, makluman perkhidmatan dan lokasi S-Bahn masa nyata. Dicetuskan apabila pengguna menyebut MVG, S-Bahn, U-Bahn, bas Munich, berlepas, pertukaran, Abfahrten, Verbindungen atau nama laluan tertentu (seperti S8, U3, dll.)."
+description_vi: "Theo dõi thời gian thực giao thông công cộng Munich (MVG) CLI và S-Bahn. Dùng cho giờ khởi hành, lập kế hoạch tuyến, ga gần đó, cảnh báo dịch vụ và vị trí S-Bahn thời gian thực. Kích hoạt khi người dùng nhắc đến MVG, S-Bahn, U-Bahn, xe buýt Munich, khởi hành, chuyển tuyến, Abfahrten, Verbindungen hoặc tên tuyến cụ thể (như S8, U3, v.v.)."
 
 ---
 

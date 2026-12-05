@@ -1,6 +1,10 @@
 ---
 name: extract
 description: "Turn a proven pattern or debugging solution into a standalone reusable skill with SKILL.md, reference docs, and examples."
+description_zh: "将经过验证的模式或调试解决方案转化为独立的可复用技能，包含 SKILL.md、参考文档和示例。"
+description_ar: "حوّل نمطًا مثبتًا أو حل تصحيح أخطاء إلى مهارة مستقلة قابلة لإعادة الاستخدام مع SKILL.md ووثائق مرجعية وأمثلة."
+description_ms: "Tukar corak atau penyelesaian penyahpepijatan yang terbukti menjadi kemahiran boleh guna semula berdiri sendiri dengan SKILL.md, dokumen rujukan dan contoh."
+description_vi: "Biến một mẫu hoặc giải pháp gỡ lỗi đã được chứng minh thành skill tái sử dụng độc lập với SKILL.md, tài liệu tham chiếu và ví dụ."
 command: /si:extract
 ---
 

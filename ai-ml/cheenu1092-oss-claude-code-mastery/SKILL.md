@@ -2,6 +2,10 @@
 name: claude-code-mastery
 version: "1.4.3"
 description: 掌握克劳德代码以完成编码任务。包括设置脚本、开发团队子代理（入门包或完整团队）、自我改进学习系统、诊断和故障排除。
+description_en: "Master Claude Code to complete coding tasks. Includes Settings scripts, development team subagents (starter package or full team), self-improving learning system, diagnostics and troubleshooting."
+description_ar: "Master Claude Code لإكمال مهام الترميز. يتضمن الإعدادات البرامج النصية، والوكلاء الفرعيين لفريق التطوير (حزمة البداية أو الفريق الكامل)، ونظام التعلم المحسن ذاتيًا، والتشخيصات واستكشاف الأخطاء وإصلاحها."
+description_ms: "Kuasai kod Claude untuk menyelesaikan tugas pengekodan. Termasuk skrip Tetapan, sub-ejen pasukan pembangun (pek permulaan atau pasukan penuh), sistem pembelajaran penambahbaikan kendiri, diagnostik dan penyelesaian masalah."
+description_vi: "Nắm vững Claude Code để hoàn thành tác vụ lập trình. Bao gồm script Cài đặt, subagent nhóm phát triển (gói khởi đầu hoặc nhóm đầy đủ), hệ thống học tự cải thiện, chẩn đoán và xử lý sự cố."
 author: "Clawdbot Community"
 license: "MIT"
 metadata: {"openclaw":{"emoji":"🧑‍💻"}}

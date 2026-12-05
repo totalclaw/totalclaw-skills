@@ -1,6 +1,10 @@
 ---
 name: qmd
 description: 使用 qmd 高效搜索 Markdown 知识库。在搜索黑曜石金库或 Markdown 集合时使用此功能，以最少的代币使用量查找相关内容。
+description_en: "Use qmd to efficiently search the Markdown knowledge base. Use this feature when searching the Obsidian Vault or Markdown collection to find relevant content with minimal token usage."
+description_ar: "استخدم qmd للبحث بكفاءة في قاعدة المعرفة Markdown. استخدم هذه الميزة عند البحث في مجموعة Obsidian Vault أو Markdown للعثور على المحتوى ذي الصلة بأقل قدر من استخدام الرمز المميز."
+description_ms: "Gunakan qmd untuk mencari pangkalan pengetahuan Markdown dengan cekap. Gunakan ciri ini apabila mencari dalam vault Obsidian atau koleksi Markdown untuk menemui kandungan berkaitan dengan penggunaan token minimum."
+description_vi: "Tìm kiếm hiệu quả cơ sở tri thức Markdown bằng qmd. Sử dụng tính năng này khi tìm kiếm kho Obsidian hoặc bộ sưu tập Markdown để tìm nội dung liên quan với mức sử dụng token tối thiểu."
 argument-hint: "<search query> [--collection <name>] [--semantic]"
 ---
 

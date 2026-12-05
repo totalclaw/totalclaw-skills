@@ -2,6 +2,10 @@
 name: supermarket
 description: |
   搜索杂货产品、查找商店位置、将商品添加到购物车以及查看所有克罗格家族商店的资料 - Kroger、Ralphs、Fred Meyer、Harris Teeter、King Soopers、Fry's、QFC、Mariano's、Pick 'n Save、Metro Market 等。当用户询问杂货、食品购物、商店位置或想要管理杂货购物车时使用。
+description_en: "Search grocery products, find store locations, add items to cart, and view profiles for all Kroger family stores—Kroger, Ralphs, Fred Meyer, Harris Teeter, King Soopers, Fry's, QFC, Mariano's, Pick 'n Save, Metro Market, and more. Use when the user asks about groceries, food shopping, store locations, or wants to manage a grocery cart."
+description_ar: "البحث عن منتجات البقالة والعثور على مواقع المتاجر وإضافة العناصر إلى السلة وعرض ملفات جميع متاجر عائلة Kroger - Kroger وRalphs وFred Meyer وHarris Teeter وKing Soopers وFry's وQFC وMariano's وPick 'n Save وMetro Market وغيرها. يُستخدم عندما يسأل المستخدم عن البقالة أو التسوق الغذائي أو مواقع المتاجر أو يريد إدارة سلة البقالة."
+description_ms: "Cari produk runcit, cari lokasi kedai, tambah item ke troli dan lihat profil semua kedai keluarga Kroger - Kroger, Ralphs, Fred Meyer, Harris Teeter, King Soopers, Fry's, QFC, Mariano's, Pick 'n Save, Metro Market dan lain-lain. Gunakan apabila pengguna bertanya tentang runcit, beli-belah makanan, lokasi kedai atau ingin mengurus troli runcit."
+description_vi: "Tìm kiếm sản phẩm tạp hóa, tìm vị trí cửa hàng, thêm mặt hàng vào giỏ và xem hồ sơ tất cả cửa hàng thuộc Kroger - Kroger, Ralphs, Fred Meyer, Harris Teeter, King Soopers, Fry's, QFC, Mariano's, Pick 'n Save, Metro Market, v.v. Dùng khi người dùng hỏi về tạp hóa, mua sắm thực phẩm, vị trí cửa hàng hoặc muốn quản lý giỏ hàng tạp hóa."
 user-invocable: true
 read_when:
   - User asks about grocery products or food items

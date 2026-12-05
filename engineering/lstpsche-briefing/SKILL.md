@@ -1,6 +1,10 @@
 ---
 name: briefing
 description: 每日简报：将日历 (gcalcli-calendar)、活动待办事项 (todo-management) 和天气 (openmeteo-sh-weather-simple) 收集成简洁的摘要。
+description_en: "Daily Briefing: Collect calendar (gcalcli-calendar), activity to-do (todo-management) and weather (openmeteo-sh-weather-simple) into concise summaries."
+description_ar: "الإحاطة اليومية: قم بتجميع التقويم (gcalcli-calendar) والأنشطة التي يجب القيام بها (إدارة المهام) والطقس (openmeteo-sh-weather-simple) في ملخصات موجزة."
+description_ms: "Taklimat harian: kumpulkan kalendar (gcalcli-calendar), tugasan acara (todo-management) dan cuaca (openmeteo-sh-weather-simple) menjadi ringkasan padat."
+description_vi: "Bản tin hàng ngày: tổng hợp lịch (gcalcli-calendar), việc cần làm (todo-management) và thời tiết (openmeteo-sh-weather-simple) thành bản tóm tắt ngắn gọn."
 metadata: {"openclaw":{"emoji":"📋"}}
 user-invocable: true
 ---

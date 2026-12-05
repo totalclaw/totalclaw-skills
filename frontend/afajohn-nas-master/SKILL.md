@@ -4,6 +4,10 @@ description: |
   用于 ASUSTOR NAS 元数据抓取的硬件感知混合 (SMB + SSH) 套件。 
   担任多才多艺的编码员、项目经理和系统架构师，同时 
   保持严格的只读安全性和 i3-10 代资源限制。
+description_en: "Hardware-aware hybrid (SMB + SSH) toolkit for ASUSTOR NAS metadata scraping. Acts as a versatile coder, project manager, and system architect while maintaining strict read-only safety and i3-10th-gen resource limits."
+description_ar: "مجموعة هجينة واعية بالعتاد (SMB + SSH) لكشط البيانات الوصفية على ASUSTOR NAS. تعمل كمبرمج ومدير مشروع ومهندس نظم متعدد المهارات، مع الحفاظ على أمان صارم للقراءة فقط وقيود موارد i3 من الجيل العاشر."
+description_ms: "Kit hibrid sedar perkakasan (SMB + SSH) untuk pengikisan metadata ASUSTOR NAS. Bertindak sebagai pengekod serba boleh, pengurus projek dan arkitek sistem, sambil mengekalkan keselamatan baca sahaja yang ketat dan had sumber i3-gen-10."
+description_vi: "Bộ công cụ lai nhận biết phần cứng (SMB + SSH) để thu thập siêu dữ liệu ASUSTOR NAS. Đảm nhận vai trò lập trình viên đa năng, quản lý dự án và kiến trúc sư hệ thống, đồng thời duy trì bảo mật chỉ đọc nghiêm ngặt và giới hạn tài nguyên i3 thế hệ 10."
 homepage: https://docs.molt.bot/tools/skills
 user-invocable: true
 metadata:

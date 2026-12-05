@@ -1,6 +1,10 @@
 ---
 name: boost-prompt
 description: 交互式提示细化工作流程：询问范围、可交付成果、约束；将最终的 Markdown 复制到剪贴板；从不写代码。需要 Joyride 扩展。
+description_en: "Interactive prompts refine the Workflow process: Ask about scope, deliverables, constraints; copy final Markdown to clipboard; never write code. Requires Joyride extension."
+description_ar: "تعمل المطالبات التفاعلية على تحسين عملية سير العمل: اسأل عن النطاق والتسليمات والقيود؛ انسخ Markdown النهائي إلى الحافظة؛ لا تكتب الكود أبدًا. يتطلب تمديد Joyride."
+description_ms: "Aliran penghalusan gesaan interaktif: tanya skop, hasil boleh serah, kekangan; salin Markdown akhir ke papan keratan; tidak pernah menulis kod. Memerlukan sambungan Joyride."
+description_vi: "Quy trình tinh chỉnh lời nhắc tương tác Quy trình: hỏi phạm vi, sản phẩm bàn giao, ràng buộc; sao chép Markdown cuối cùng vào clipboard; không bao giờ viết mã. Cần tiện ích Joyride."
 
 ---
 

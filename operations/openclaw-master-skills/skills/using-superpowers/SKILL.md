@@ -1,6 +1,10 @@
 ---
 name: using-superpowers
 description: Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions
+description_zh: "在开始任何对话时使用——确立如何查找和使用技能，要求在做出任何响应（包括澄清性问题）之前调用 Skill 工具"
+description_ar: "يُستخدم عند بدء أي محادثة — يحدد كيفية العثور على المهارات واستخدامها، ويتطلب استدعاء أداة Skill قبل أي رد بما في ذلك الأسئلة التوضيحية"
+description_ms: "Gunakan apabila memulakan sebarang perbualan - menetapkan cara mencari dan menggunakan kemahiran, memerlukan pemanggilan alat Skill sebelum SEBARANG respons termasuk soalan penjelasan"
+description_vi: "Dùng khi bắt đầu bất kỳ cuộc trò chuyện nào - thiết lập cách tìm và sử dụng skill, yêu cầu gọi công cụ Skill trước MỌI phản hồi kể cả câu hỏi làm rõ"
 ---
 
 <EXTREMELY-IMPORTANT>

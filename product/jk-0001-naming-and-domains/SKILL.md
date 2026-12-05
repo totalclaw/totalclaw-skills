@@ -2,6 +2,14 @@
 name: naming-and-domains
 description: |
   命名企业、产品或服务并确保匹配的域。在集思广益名称、评估名称质量、检查域可用性、在候选名称之间进行选择或规划域策略时使用。涵盖命名框架、名称质量标准、商标基础知识、域名扩展以及完整的名称到域名管道。触发“帮我命名我的公司”、“命名想法”、“查找域名”、“公司名称”、“产品名称”、“域名”、“我应该称呼它什么”、“命名策略”、“检查域名可用性”。
+description_en: >-
+  Name a company, product, or service and secure a matching domain. Use when brainstorming names, evaluating name quality, checking domain availability, choosing between candidate names, or planning domain strategy. Covers naming frameworks, name quality criteria, trademark basics, domain extensions, and the full name-to-domain pipeline. Triggers: "help me name my company", "naming ideas", "find a domain", "company name", "product name", "domain name", "what should I call it", "naming strategy", "check domain availability".
+description_ar: >-
+  سمِّ شركة أو منتجًا أو خدمة وتأكد من تطابق النطاق. استخدمه عند العصف الذهني للأسماء، أو تقييم جودة الاسم، أو التحقق من توفر النطاق، أو الاختيار بين الأسماء المرشحة، أو تخطيط استراتيجية النطاقات. يغطي أطر التسمية ومعايير جودة الأسماء وأساسيات العلامات التجارية وامتدادات النطاقات وخط أنابيب التسمية إلى النطاق الكامل. محفزات: "ساعدني في تسمية شركتي"، "أفكار تسمية"، "ابحث عن نطاق"، "اسم الشركة"، "اسم المنتج"، "نطاق"، "بماذا أسميه"، "استراتيجية التسمية"، "تحقق من توفر النطاق".
+description_ms: >-
+  Namakan perusahaan, produk atau perkhidmatan dan pastikan domain yang sepadan. Gunakan semasa menjana idea nama, menilai kualiti nama, menyemak ketersediaan domain, memilih antara nama calon atau merancang strategi domain. Merangkumi rangka kerja penamaan, piawaian kualiti nama, asas tanda dagangan, sambungan domain dan saluran penuh nama-ke-domain. Picu "bantu saya namakan syarikat saya", "idea nama", "cari domain", "nama syarikat", "nama produk", "domain", "apa yang patut saya panggilnya", "strategi penamaan", "semak ketersediaan domain".
+description_vi: >-
+  Đặt tên doanh nghiệp, sản phẩm hoặc dịch vụ và đảm bảo tên miền phù hợp. Dùng khi động não tên, đánh giá chất lượng tên, kiểm tra tên miền khả dụng, chọn giữa các tên ứng viên hoặc lập chiến lược tên miền. Bao gồm khung đặt tên, tiêu chuẩn chất lượng tên, kiến thức cơ bản về nhãn hiệu, phần mở rộng tên miền và toàn bộ quy trình từ tên đến tên miền. Kích hoạt khi "đặt tên công ty cho tôi", "ý tưởng đặt tên", "tìm tên miền", "tên công ty", "tên sản phẩm", "tên miền", "tôi nên gọi nó là gì", "chiến lược đặt tên", "kiểm tra tên miền khả dụng".
 
 ---
 

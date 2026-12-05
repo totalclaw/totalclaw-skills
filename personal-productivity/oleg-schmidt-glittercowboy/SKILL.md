@@ -1,6 +1,10 @@
 ---
 name: gsd
 description: Get Shit Done - 完整的项目规划和执行工作流程。通过深入的背景收集、自动化研究、路线图创建、阶段规划和验证执行来处理项目初始化。
+description_en: "Get Shit Done - Complete project planning and execution Workflow process. Handle project initialization through in-depth background gathering, automation research, roadmap creation, phase planning, and validated execution."
+description_ar: "احصل على Shit Done - أكمل عملية تخطيط المشروع وتنفيذه سير العمل. التعامل مع تهيئة المشروع من خلال جمع المعلومات الأساسية المتعمقة وأبحاث الأتمتة وإنشاء خارطة الطريق وتخطيط المراحل والتنفيذ المعتمد."
+description_ms: "Get Shit Done - Aliran kerja perancangan dan pelaksanaan projek yang lengkap. Mengendalikan permulaan projek melalui pengumpulan konteks yang mendalam, penyelidikan automatik, penciptaan peta jalan, perancangan fasa dan pelaksanaan pengesahan."
+description_vi: "Get Shit Done - Quy trình lập kế hoạch và thực thi dự án hoàn chỉnh. Xử lý khởi tạo dự án thông qua thu thập bối cảnh chuyên sâu, nghiên cứu tự động, tạo lộ trình, lập kế hoạch theo giai đoạn và thực thi có xác minh."
 user-invocable: true
 ---
 

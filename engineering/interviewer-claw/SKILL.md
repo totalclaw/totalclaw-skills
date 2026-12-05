@@ -1,6 +1,14 @@
 ---
 name: interviewer-claw
 description: 进行严格的结构化访谈，通过遍历决策树的每个分支来对计划、设计或想法进行压力测试，直到达成共识。当用户说“折磨我”、“对我的计划进行压力测试”、“找出其中的漏洞”、“采访我有关我的设计”、“挑战我的假设”或“帮助我思考这个问题”时使用。
+description_en: >-
+  Conduct rigorous structured interviews to stress-test plans, designs, or ideas by walking through each branch of the decision tree until consensus is reached. Use when users say "torture me," "stress test my plan," "find holes in it," "interview me about my design," "challenge my assumptions," or "help me think about this problem."
+description_ar: >-
+  قم بإجراء مقابلات منظمة صارمة لخطط أو تصميمات أو أفكار اختبار الإجهاد من خلال الاطلاع على كل فرع من فروع شجرة القرار حتى يتم التوصل إلى توافق في الآراء. يُستخدم عندما يقول المستخدمون "عذبني"، أو "اختبر الضغط على خطتي"، أو "اعثر على ثغرات فيها"، أو "أجري مقابلة معي حول تصميمي"، أو "تحدى افتراضاتي"، أو "ساعدني في التفكير في هذه المشكلة".
+description_ms: >-
+  Jalankan temu bual berstruktur yang ketat, uji tekanan pelan, reka bentuk atau idea dengan menelusuri setiap cabang pokok keputusan sehingga mencapai persetujuan. Gunakan apabila pengguna menyebut "siksa saya", "uji tekanan pelan saya", "cari kelemahannya", "temu bual saya tentang reka bentuk saya", "cabaran andaian saya" atau "bantu saya memikirkan perkara ini".
+description_vi: >-
+  Thực hiện phỏng vấn có cấu trúc nghiêm ngặt, kiểm tra áp lực kế hoạch, thiết kế hoặc ý tưởng bằng cách duyệt qua từng nhánh của cây quyết định cho đến khi đạt được sự đồng thuận. Sử dụng khi người dùng nói "tra tấn tôi", "kiểm tra áp lực kế hoạch của tôi", "tìm ra lỗ hổng trong đó", "phỏng vấn tôi về thiết kế của tôi", "thách thức giả định của tôi" hoặc "giúp tôi suy nghĩ về vấn đề này".
 
 ---
 

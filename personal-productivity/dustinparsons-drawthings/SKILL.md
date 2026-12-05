@@ -1,6 +1,10 @@
 ---
 name: drawthings
 description: 通过 API 使用 DrawThings（稳定扩散）生成图像。在根据文本提示创建图像、运行图像生成工作流程或批量生成图像时使用。 DrawThings 在 Mac 上本地运行，具有 MLX/CoreML 加速功能。
+description_en: "Generate images using DrawThings (stable diffusion) via API. Use when creating images based on text prompts, running image generation Workflow procedures, or generating images in batches. DrawThings runs natively on Mac with MLX/CoreML acceleration."
+description_ar: "قم بإنشاء الصور باستخدام DrawThings (الانتشار المستقر) عبر API. يُستخدم عند إنشاء صور بناءً على المطالبات النصية، أو تشغيل سير عمل إنشاء الصور، أو إنشاء الصور على دفعات. يتم تشغيل DrawThings أصلاً على نظام Mac مع تسريع MLX/CoreML."
+description_ms: "Jana imej melalui API menggunakan DrawThings (stable diffusion). Gunakan apabila mencipta imej daripada gesaan teks, menjalankan Aliran Kerja penjanaan imej atau menjana imej secara kelompok. DrawThings berjalan secara setempat pada Mac dengan pecutan MLX/CoreML."
+description_vi: "Tạo hình ảnh bằng DrawThings (Stable Diffusion) qua API. Dùng khi tạo hình ảnh từ mô tả văn bản, chạy quy trình tạo hình ảnh hoặc tạo hàng loạt hình ảnh. DrawThings chạy cục bộ trên Mac với tăng tốc MLX/CoreML."
 metadata:
   openclaw:
     emoji: "🎨"

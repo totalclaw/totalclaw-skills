@@ -1,6 +1,10 @@
 ---
 name: leak-buy
 description: 使用预装的泄漏 CLI 从促销或下载链接购买和下载泄漏内容。
+description_en: "Use pre-installed leaks CLI to purchase and download leaks from promotions or download links."
+description_ar: "استخدم التسريبات المثبتة مسبقًا CLI لشراء وتنزيل التسريبات من العروض الترويجية أو روابط التنزيل."
+description_ms: "Beli dan muat turun kandungan bocor daripada pautan promosi atau muat turun menggunakan CLI kebocoran yang dipasang terlebih dahulu."
+description_vi: "Mua và tải xuống nội dung bị rò rỉ từ liên kết khuyến mãi hoặc tải xuống bằng CLI rò rỉ được cài sẵn."
 compatibility: Requires access to the internet
 version: 2026.2.17
 metadata:

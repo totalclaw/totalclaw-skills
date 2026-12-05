@@ -2,6 +2,10 @@
 name: tabstack-extractor
 description: |
   使用 Tabstack API 从网站提取结构化数据。当您需要抓取职位列表、新闻文章、产品页面或任何结构化 Web 内容时使用。提供基于 JSON 模式的提取和干净的 Markdown 转换。需要 TABSTACK_API_KEY 环境变量。
+description_en: "Extract structured data from websites with the Tabstack API. Use when you need to scrape job listings, news articles, product pages, or any structured web content. Provides JSON schema-based extraction and clean Markdown conversion. Requires the TABSTACK_API_KEY environment variable."
+description_ar: "استخدم Tabstack API لاستخراج بيانات منظمة من المواقع. استخدمه عندما تحتاج إلى كشط قوائم الوظائف أو المقالات الإخبارية أو صفحات المنتجات أو أي محتوى ويب منظم. يوفر استخراجًا قائمًا على مخطط JSON وتحويل Markdown نظيف. يتطلب متغير البيئة TABSTACK_API_KEY."
+description_ms: "Ekstrak data berstruktur daripada laman web menggunakan Tabstack API. Gunakan apabila anda perlu mengikis senarai pekerjaan, artikel berita, halaman produk atau mana-mana kandungan web berstruktur. Menyediakan pengekstrakan berasaskan corak JSON dan penukaran Markdown yang bersih. Memerlukan pemboleh ubah persekitaran TABSTACK_API_KEY."
+description_vi: "Trích xuất dữ liệu có cấu trúc từ trang web bằng Tabstack API. Dùng khi bạn cần thu thập danh sách việc làm, bài báo, trang sản phẩm hoặc bất kỳ nội dung web có cấu trúc nào. Cung cấp trích xuất dựa trên mẫu JSON và chuyển đổi Markdown sạch. Yêu cầu biến môi trường TABSTACK_API_KEY."
 
 ---
 

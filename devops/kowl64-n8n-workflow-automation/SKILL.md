@@ -1,6 +1,10 @@
 ---
 name: n8n-workflow-automation
 description: 设计和输出具有强大触发器、幂等性、错误处理、日志记录、重试和人工循环审核队列的 n8n 工作流 JSON。当您需要一个不会默默失败的可审核自动化时使用。
+description_en: "Design and output n8n Workflow JSON with powerful triggers, idempotence, error handling, logging, retries and manual round-robin audit queues. Use when you need an auditable automation that doesn't fail silently."
+description_ar: "تصميم وإخراج n8n سير العمل JSON باستخدام مشغلات قوية، وضعف القدرة، ومعالجة الأخطاء، والتسجيل، وإعادة المحاولة، وقوائم انتظار التدقيق اليدوية المستديرة. استخدمه عندما تحتاج إلى أتمتة قابلة للتدقيق ولا تفشل بصمت."
+description_ms: "Reka dan hasilkan Aliran Kerja JSON n8n dengan pencetus kukuh, idempotensi, pengendalian ralat, pengelogan, cubaan semula dan baris gilir semakan manusia. Gunakan apabila anda memerlukan automasi boleh audit yang tidak gagal secara senyap."
+description_vi: "Thiết kế và xuất Quy trình JSON n8n với trình kích hoạt mạnh mẽ, tính bất biến, xử lý lỗi, ghi log, thử lại và hàng đợi đánh giá có con người trong vòng lặp. Sử dụng khi bạn cần tự động hóa có thể kiểm toán mà không thất bại âm thầm."
 
 ---
 

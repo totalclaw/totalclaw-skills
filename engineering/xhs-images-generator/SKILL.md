@@ -1,6 +1,10 @@
 ---
 name: baoyu-xhs-images
 description: Generates Xiaohongshu (Little Red Book) infographic series with 11 visual styles and 8 layouts. Breaks content into 1-10 cartoon-style images optimized for XHS engagement. Use when user mentions "小红书图片", "XHS images", "RedNote infographics", "小红书种草", or wants social media infographics for Chinese platforms.
+description_en: "Generates Xiaohongshu (Little Red Book) infographic series with 11 visual styles and 8 layouts. Breaks content into 1–10 cartoon-style images optimized for XHS engagement. Use for XHS images, RedNote infographics, product-seeding posts, or social media infographics for Chinese platforms."
+description_ar: "ينشئ سلسلة إنفوجرافيك لمنصة Xiaohongshu بأحد عشر نمطاً مرئياً وثمانية تخطيطات، ويقسّم المحتوى إلى 1–10 صور كرتونية محسّنة للتفاعل. يُستخدم لصور XHS وإنفوجرافيك RedNote ومنشورات الترويج بالمنتجات."
+description_ms: "Menjana siri infografik Xiaohongshu (Little Red Book) dengan 11 gaya visual dan 8 susun atur. Memecahkan kandungan kepada 1–10 imej gaya kartun yang dioptimumkan untuk penglibatan XHS. Gunakan untuk imej XHS, infografik RedNote, siaran penyemaian produk, atau infografik media sosial untuk platform China."
+description_vi: "Tạo loạt infographic Xiaohongshu (Little Red Book) với 11 phong cách hình ảnh và 8 bố cục. Chia nội dung thành 1–10 hình ảnh phong cách hoạt hình được tối ưu cho tương tác XHS. Dùng cho hình ảnh XHS, infographic RedNote, bài đăng gieo mầm sản phẩm, hoặc infographic truyền thông xã hội cho các nền tảng Trung Quốc."
 version: 1.56.1
 metadata:
   openclaw:

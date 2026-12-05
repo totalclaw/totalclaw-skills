@@ -2,6 +2,10 @@
 name: md2pdf-converter
 description: |
   使用 Pandoc + WeasyPrint + 本地 Twemoji 缓存（3660 个彩色表情符号）的离线 Markdown 到 PDF 转换器，具有完整的 Unicode 支持。将 Markdown 文档转换为带有中文字体和彩色表情符号的专业 PDF（包含所有变体的完整版本）。当用户需要将 Markdown 报告或文档转换为 PDF、生成支持表情符号的 PDF、创建具有正确中文字符渲染的 PDF 或初始设置后离线工作时使用。
+description_en: "Offline Markdown to PDF converter using Pandoc + WeasyPrint + local Twemoji cache (3660 color emoji) with full Unicode support. Convert Markdown documents into professional PDFs with Chinese fonts and color emoji (full version with all variants). Use when users need to convert Markdown reports or documents to PDF, generate emoji-capable PDFs, create PDFs with correct Chinese character rendering, or work offline after initial setup."
+description_ar: "محوّل Markdown إلى PDF دون اتصال باستخدام Pandoc + WeasyPrint + ذاكرة Twemoji محلية (3660 رمزًا تعبيريًا ملوّنًا) مع دعم Unicode كامل. حوّل مستندات Markdown إلى PDF احترافي بخطوط صينية ورموز تعبيرية ملوّنة (نسخة كاملة بجميع المتغيرات). يُستخدم عندما يحتاج المستخدم إلى تحويل تقرير أو مستند Markdown إلى PDF أو إنشاء PDF يدعم الرموز التعبيرية أو إنشاء PDF بعرض صحيح للأحرف الصينية أو العمل دون اتصال بعد الإعداد الأولي."
+description_ms: "Penukar Markdown ke PDF luar talian menggunakan Pandoc + WeasyPrint + cache Twemoji tempatan (3660 emoji berwarna), dengan sokongan Unicode penuh. Tukar dokumen Markdown kepada PDF profesional dengan fon Cina dan emoji berwarna (versi lengkap dengan semua varian). Gunakan apabila pengguna perlu menukar laporan atau dokumen Markdown kepada PDF, menjana PDF yang menyokong emoji, mencipta PDF dengan pemaparan aksara Cina yang betul atau bekerja di luar talian selepas Tetapan awal."
+description_vi: "Trình chuyển đổi Markdown sang PDF ngoại tuyến dùng Pandoc + WeasyPrint + bộ nhớ đệm Twemoji cục bộ (3660 emoji màu), hỗ trợ Unicode đầy đủ. Chuyển tài liệu Markdown thành PDF chuyên nghiệp với phông chữ Trung Quốc và emoji màu (bản đầy đủ gồm mọi biến thể). Dùng khi người dùng cần chuyển báo cáo hoặc tài liệu Markdown sang PDF, tạo PDF hỗ trợ emoji, tạo PDF hiển thị đúng ký tự Trung Quốc hoặc làm việc ngoại tuyến sau Cài đặt ban đầu."
 
 ---
 

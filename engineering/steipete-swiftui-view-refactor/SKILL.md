@@ -1,6 +1,10 @@
 ---
 name: swiftui-view-refactor
 description: "重构并审查 SwiftUI 视图文件以实现一致的结构、依赖项注入和观察使用。当被要求清理 SwiftUI 视图的布局/排序、安全地处理视图模型（如果可能时为非可选）或标准化依赖项和 @Observable 状态的初始化和传递方式时使用。"
+description_en: "Refactored and reviewed SwiftUI view files for consistent structure, dependency injection, and observation usage. Use when asked to clean up the layout/ordering of SwiftUI views, handle view models safely (non-optional if possible), or standardize how dependencies and @Observable state are initialized and delivered."
+description_ar: "ملفات عرض SwiftUI المعاد تصميمها ومراجعتها للحصول على بنية متسقة وحقن التبعية واستخدام المراقبة. يُستخدم عندما يُطلب منك تنظيف تخطيط/ترتيب طرق عرض SwiftUI، أو التعامل مع نماذج العرض بأمان (غير اختياري إن أمكن)، أو توحيد كيفية تهيئة التبعيات وحالة @Observable وتسليمها."
+description_ms: "Faktorkan semula dan semak fail paparan SwiftUI untuk struktur yang konsisten, suntikan kebergantungan dan penggunaan pemerhatian. Gunakan apabila diminta membersihkan susun atur/aturan paparan SwiftUI, mengendalikan model paparan dengan selamat (bukan pilihan jika boleh) atau menyeragamkan cara permulaan dan penghantaran kebergantungan serta keadaan @Observable."
+description_vi: "Tái cấu trúc và xem xét các tệp chế độ xem SwiftUI để đạt cấu trúc nhất quán, chèn phụ thuộc và sử dụng quan sát. Dùng khi được yêu cầu dọn dẹp bố cục/sắp xếp chế độ xem SwiftUI, xử lý mô hình chế độ xem an toàn (không tùy chọn khi có thể) hoặc chuẩn hóa cách khởi tạo và truyền phụ thuộc và trạng thái @Observable."
 
 ---
 

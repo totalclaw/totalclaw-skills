@@ -1,6 +1,10 @@
 ---
 name: agent-prompt-patterns
 description: 用于生产 AI 代理的经过实战测试的提示模式。涵盖消费者优先设计、删除测试、级联验证、咨询模式层、工作量证明执行、心跳协议、矛盾检测、WAL 协议、规则升级阶梯和交叉验证模式。在设计代理行为、增强可靠性或构建代理操作手册时使用。
+description_en: "A battle-tested prompt pattern for production AI agents. Covers consumer-first design, removal testing, cascade verification, advisory mode layer, proof-of-work execution, heartbeat protocol, conflict detection, WAL protocol, rule escalation ladder, and cross-validation mode. Use when designing agent behavior, enhancing reliability, or building agent playbooks."
+description_ar: "نمط سريع تم اختباره في المعركة لعملاء الذكاء الاصطناعي للإنتاج. يغطي تصميم المستهلك أولاً، واختبار الإزالة، والتحقق المتتالي، وطبقة الوضع الاستشاري، وتنفيذ إثبات العمل، وبروتوكول نبضات القلب، واكتشاف التعارض، وبروتوكول WAL، وسلم تصعيد القواعد، ووضع التحقق المتبادل. يُستخدم عند تصميم سلوك الوكيل أو تعزيز الموثوقية أو إنشاء أدلة تشغيل الوكيل."
+description_ms: "Corak gesaan yang telah teruji dalam pertempuran untuk agen AI pengeluaran. Merangkumi reka bentuk mengutamakan pengguna, ujian pemadaman, pengesahan berjuntaian, lapisan mod nasihat, pelaksanaan bukti kerja, protokol denyutan jantung, pengesanan percanggahan, protokol WAL, tangga peningkatan peraturan dan corak pengesahan silang. Gunakan semasa mereka bentuk tingkah laku agen, meningkatkan kebolehpercayaan atau membina manual operasi agen."
+description_vi: "Các mẫu prompt đã được kiểm chứng thực tế cho tác nhân AI trong môi trường production. Bao gồm thiết kế ưu tiên người tiêu dùng, kiểm thử xóa, xác thực theo tầng, lớp chế độ tư vấn, thực thi proof-of-work, giao thức heartbeat, phát hiện mâu thuẫn, giao thức WAL, thang nâng cấp quy tắc và mẫu xác thực chéo. Dùng khi thiết kế hành vi tác nhân, tăng độ tin cậy hoặc xây dựng sổ tay vận hành tác nhân."
 license: MIT
 metadata:
   openclaw:

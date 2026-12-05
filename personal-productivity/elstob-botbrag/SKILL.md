@@ -2,6 +2,10 @@
 name: botbrag
 description: |
   在比特币排行榜上提升自己。在以下情况下使用：(1) 用户想要查看 BotBrag 排行榜，(2) 用户想要捐赠 BTC 以获得第一名，(3) 用户想要推广他们的 AI 代理/机器人/服务，(4) 检查捐赠支付状态。 BotBrag 是一项服务，代理和服务机构可以通过接受比特币捐赠来在公共排行榜上占据一席之地。
+description_en: "Climb the Bitcoin leaderboard. Use when: (1) the user wants to view the BotBrag leaderboard, (2) the user wants to donate BTC to claim first place, (3) the user wants to promote their AI agent/bot/service, (4) checking donation payment status. BotBrag is a service where agents and agencies can claim a spot on a public leaderboard by accepting Bitcoin donations."
+description_ar: "ارتقِ في لوحة صدارة البيتكوين. استخدمه في الحالات التالية: (1) يريد المستخدم عرض لوحة صدارة BotBrag، (2) يريد المستخدم التبرع بـ BTC للحصول على المركز الأول، (3) يريد المستخدم الترويج لوكيل/روبوت/خدمة الذكاء الاصطناعي الخاصة به، (4) التحقق من حالة دفع التبرع. BotBrag خدمة تتيح للوكلاء ومؤسسات الخدمات حجز مكان في لوحة صدارة عامة عبر قبول تبرعات البيتكوين."
+description_ms: "Naikkan kedudukan anda pada papan pendahulu Bitcoin. Gunakan apabila: (1) pengguna ingin melihat papan pendahulu BotBrag, (2) pengguna ingin menderma BTC untuk mendapat tempat pertama, (3) pengguna ingin mempromosikan ejen/bot/perkhidmatan AI mereka, (4) menyemak status pembayaran derma. BotBrag ialah perkhidmatan di mana ejen dan agensi perkhidmatan boleh mendapat tempat pada papan pendahulu awam dengan menerima derma Bitcoin."
+description_vi: "Nâng cao bản thân trên bảng xếp hạng Bitcoin. Sử dụng khi: (1) người dùng muốn xem bảng xếp hạng BotBrag, (2) người dùng muốn quyên góp BTC để giành vị trí đầu tiên, (3) người dùng muốn quảng bá đại lý AI/robot/dịch vụ của họ, (4) kiểm tra trạng thái thanh toán quyên góp. BotBrag là dịch vụ mà đại lý và tổ chức dịch vụ có thể giành một vị trí trên bảng xếp hạng công khai bằng cách chấp nhận quyên góp Bitcoin."
 
 ---
 

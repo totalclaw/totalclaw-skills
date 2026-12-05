@@ -1,6 +1,10 @@
 ---
 name: TOKEN节约器
 description: ✂️ TOKEN节约器 - 工作流程控制器。通过问题预检、路径验证、进度检查、错误快速定位，防止重复无效工作，节约TOKEN消耗。兼容Windows/Mac/Linux/MaxClaw/ClawHub。
+description_en: "✂️ TOKEN saver - Workflow program controller. Through problem pre-checking, path verification, progress inspection, and quick error location, we can prevent repeated invalid work and save TOKEN consumption. Compatible with Windows/Mac/Linux/MaxClaw/ClawHub."
+description_ar: "✂️ TOKEN saver - سير العمل وحدة تحكم البرنامج. من خلال الفحص المسبق للمشكلة، والتحقق من المسار، وفحص التقدم، وتحديد موقع الخطأ السريع، يمكننا منع تكرار العمل غير الصالح وتوفير استهلاك الرمز المميز. متوافق مع Windows/Mac/Linux/MaxClaw/ClawHub."
+description_ms: "✂️ Penjimat TOKEN - pengawal proses Aliran Kerja. Melalui semakan awal masalah, pengesahan laluan, pemeriksaan kemajuan dan pengesanan pantas ralat, ia menghalang kerja berulang yang tidak berkesan dan menjimatkan penggunaan TOKEN. Serasi dengan Windows/Mac/Linux/MaxClaw/ClawHub."
+description_vi: "✂️ Trình tiết kiệm TOKEN - Bộ điều khiển quy trình Quy trình. Thông qua kiểm tra sơ bộ vấn đề, xác minh đường dẫn, kiểm tra tiến độ, định vị lỗi nhanh chóng, ngăn chặn công việc lặp lại không hiệu quả, tiết kiệm tiêu thụ TOKEN. Tương thích với Windows/Mac/Linux/MaxClaw/ClawHub."
 tags:
   - workflow
   - productivity

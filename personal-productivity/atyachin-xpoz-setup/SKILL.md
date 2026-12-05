@@ -1,6 +1,10 @@
 ---
 name: xpoz-setup
 description: 设置并验证 Xpoz MCP 服务器以获取社交媒体情报。所有 Xpoz 技能都需要。以最少的用户交互处理服务器配置、OAuth 登录和连接验证。
+description_en: "Settings and verify Xpoz MCP servers for social media intelligence. Required for all Xpoz Skill. Handle server configuration, OAuth login and connection verification with minimal user interaction."
+description_ar: "الإعدادات والتحقق من خوادم Xpoz MCP لذكاء وسائل التواصل الاجتماعي. مطلوب لجميع أجهزة Xpoz مهارة. التعامل مع تكوين الخادم، OAuth تسجيل الدخول والتحقق من الاتصال بأقل قدر من تفاعل المستخدم."
+description_ms: "Tetapan dan sahkan pelayan Xpoz MCP untuk mendapatkan risikan media sosial. Semua Xpoz Kemahiran diperlukan. Kendalikan konfigurasi pelayan, log masuk OAuth dan pengesahan sambungan dengan interaksi pengguna yang minimum."
+description_vi: "Cài đặt và xác minh máy chủ Xpoz MCP để thu thập thông tin tình báo mạng xã hội. Tất cả Xpoz Kỹ năng đều cần thiết. Xử lý cấu hình máy chủ, đăng nhập OAuth và xác minh kết nối với tương tác người dùng tối thiểu."
 homepage: https://xpoz.ai
 metadata:
   {

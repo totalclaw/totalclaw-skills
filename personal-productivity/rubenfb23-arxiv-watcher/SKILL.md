@@ -1,6 +1,10 @@
 ---
 name: arxiv-watcher
 description: 从 ArXiv 搜索并总结论文。当用户询问最新研究、ArXiv 上的特定主题或 AI 论文的每日摘要时使用。
+description_en: "Search and summarize papers from ArXiv. Use when users ask for the latest research, a specific topic on ArXiv, or daily summaries of AI papers."
+description_ar: "بحث وتلخيص الأوراق من ArXiv. يُستخدم عندما يطلب المستخدمون أحدث الأبحاث، أو موضوعًا محددًا على ArXiv، أو ملخصات يومية لأبحاث الذكاء الاصطناعي."
+description_ms: "Cari dan ringkaskan kertas daripada ArXiv. Gunakan apabila pengguna bertanya tentang penyelidikan terkini, topik tertentu di ArXiv atau ringkasan harian kertas AI."
+description_vi: "Tìm kiếm và tóm tắt bài báo từ ArXiv. Dùng khi người dùng hỏi về nghiên cứu mới nhất, chủ đề cụ thể trên ArXiv hoặc bản tóm tắt hàng ngày các bài báo AI."
 
 ---
 

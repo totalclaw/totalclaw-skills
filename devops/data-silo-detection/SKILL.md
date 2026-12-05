@@ -1,6 +1,10 @@
 ---
 name: "data-silo-detection"
 description: 检测并绘制建筑组织中的数据孤岛。识别断开连接的数据源和集成机会
+description_en: "Detect and map data silos in building organizations. Identify disconnected data sources and integration opportunities"
+description_ar: "كشف وتعيين صوامع البيانات في بناء المؤسسات. تحديد مصادر البيانات المنفصلة وفرص التكامل"
+description_ms: "Kesan dan petakan pulau data dalam organisasi bangunan. Kenal pasti sumber data terputus dan peluang integrasi"
+description_vi: "Phát hiện và vẽ đảo dữ liệu trong tổ chức kiến trúc. Nhận diện nguồn dữ liệu bị ngắt kết nối và cơ hội tích hợp"
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw": {"emoji": "🔗", "os": ["win32"], "homepage": "https://datadrivenconstruction.io", "requires": {"bins": ["python3"]}}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: claude-code-usage
 description: 检查 Claude Code OAuth 使用限制（会话和每周配额）。当用户询问 Claude Code 使用情况、剩余限制、速率限制或剩余的 Claude 使用量时使用。包括自动会话刷新提醒和重置检测监控。
+description_en: "Check Claude Code OAuth usage limits (Session and weekly quota). Used when the user is asking about Claude Code usage, remaining limits, rate limits, or remaining Claude usage. Includes automatic Session refresh reminder and reset detection monitoring."
+description_ar: "تحقق من حدود استخدام Claude Code OAuth (الجلسة والحصة الأسبوعية). يتم استخدامه عندما يسأل المستخدم عن استخدام Claude Code أو الحدود المتبقية أو حدود المعدل أو استخدام Claude المتبقي. يتضمن تذكيرًا تلقائيًا بتحديث الجلسة ومراقبة اكتشاف إعادة التعيين."
+description_ms: "Semak had penggunaan Claude Code OAuth (Sesi dan kuota mingguan). Guna apabila pengguna bertanya tentang penggunaan Claude Code, had berbaki, had kadar atau baki penggunaan Claude. Termasuk peringatan muat semula Sesi automatik dan pemantauan pengesanan set semula."
+description_vi: "Kiểm tra giới hạn sử dụng Claude Code OAuth (Phiên và hạn ngạch hàng tuần). Dùng khi người dùng hỏi về mức sử dụng Claude Code, giới hạn còn lại, giới hạn tốc độ hoặc lượng sử dụng Claude còn lại. Bao gồm nhắc nhở làm mới Phiên tự động và giám sát phát hiện đặt lại."
 metadata:
   clawdbot:
     emoji: "📊"

@@ -1,6 +1,10 @@
 ---
 name: lark-calendar
 description: 在飞书中创建、更新和删除日历事件和任务。包括用于自动名称到用户 ID 解析的员工目录。
+description_en: "Create, update and delete calendar events and tasks in Feishu. Includes Employee directory for automatic name-to-user ID resolution."
+description_ar: "إنشاء وتحديث وحذف أحداث ومهام التقويم في Feishu. يتضمن دليل موظف للتحليل التلقائي لمعرف الاسم إلى المستخدم."
+description_ms: "Cipta, kemas kini dan padam acara kalendar dan tugasan dalam Feishu. Termasuk Pekerja direktori untuk penyelesaian automatik nama ke ID pengguna."
+description_vi: "Tạo, cập nhật và xóa sự kiện lịch và tác vụ trong Feishu. Bao gồm thư mục Nhân viên dùng để tự động phân giải tên sang ID người dùng."
 version: 1.0.0
 author: Claw AI
 ---

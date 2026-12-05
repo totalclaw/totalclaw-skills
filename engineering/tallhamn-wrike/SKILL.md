@@ -1,6 +1,10 @@
 ---
 name: wrike
 description: 通过 Wrike REST API 管理 Wrike 任务、项目、文件夹和评论。
+description_en: "Manage Wrike tasks, projects, folders, and comments via Wrike REST API."
+description_ar: "إدارة مهام Wrike والمشاريع والمجلدات والتعليقات عبر Wrike REST API."
+description_ms: "Urus tugas, projek, folder dan komen Wrike melalui Wrike REST API."
+description_vi: "Quản lý nhiệm vụ, dự án, thư mục và nhận xét Wrike qua Wrike REST API."
 metadata: {"openclaw": {"emoji": "📋", "requires": {"bins": ["claw-wrike"], "env": ["WRIKE_TOKEN"]}, "primaryEnv": "WRIKE_TOKEN", "install": [{"id": "npm", "kind": "node", "package": "claw-wrike", "bins": ["claw-wrike"], "label": "Install claw-wrike (npm)"}]}}
 ---
 

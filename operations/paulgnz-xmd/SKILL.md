@@ -1,6 +1,10 @@
 ---
 name: xmd
 description: Metal Dollar (XMD) 稳定币 — 铸造、赎回、供应分析、抵押品储备、预言机价格
+description_en: "Metal Dollar (XMD) Stablecoin — Minting, Redemption, Supply Analysis, Collateral Reserves, Oracle Price"
+description_ar: "العملة المستقرة للدولار المعدني (XMD) — سك العملة، والاسترداد، وتحليل العرض، والاحتياطيات الجانبية، وسعر أوراكل"
+description_ms: "Stablecoin Metal Dollar (XMD) — cetak, tebus, analisis bekalan, rizab cagaran, harga oracle"
+description_vi: "Metal Dollar (XMD) stablecoin — đúc, đổi, phân tích nguồn cung, dự trữ tài sản thế chấp, giá oracle"
 
 ---
 

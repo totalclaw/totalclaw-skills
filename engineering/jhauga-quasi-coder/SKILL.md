@@ -1,6 +1,10 @@
 ---
 name: quasi-coder
 description: 拥有 10 倍的专业工程师技能，可根据速记、准代码和自然语言描述来解释和实现代码。当协作者提供不完整的代码片段、伪代码或可能存在拼写错误或不正确术语的描述时使用。擅长将非技术或半技术描述转化为生产质量的代码。
+description_en: "Have 10x more professional engineers Skill to interpret and implement code based on shorthand, quasi-code, and natural language descriptions. Use when collaborators provide incomplete code snippets, pseudocode, or descriptions that may contain spelling errors or incorrect terminology. Excellent at converting non-technical or semi-technical descriptions into production-quality code."
+description_ar: "يمتلك مهارات تعادل 10 أضعاف مهارات المهندس المحترف لتفسير التعليمات البرمجية وتنفيذها استنادًا إلى الأوصاف المختصرة وشبه التعليمات البرمجية واللغة الطبيعية. يُستخدم عندما يقدم المتعاونون مقتطفات تعليمات برمجية غير كاملة أو كود زائف أو أوصاف قد تحتوي على أخطاء إملائية أو مصطلحات غير صحيحة. ممتاز في تحويل الأوصاف غير الفنية أو شبه الفنية إلى كود بجودة الإنتاج."
+description_ms: "Mempunyai jurutera profesional Kemahiran 10 kali ganda, boleh menerangkan dan melaksanakan kod berdasarkan nota ringkas, kod pseudo dan penerangan bahasa semula jadi. Digunakan apabila kolaborator memberikan coretan kod tidak lengkap, pseudokod atau penerangan yang mungkin mempunyai kesilapan ejaan atau istilah tidak tepat. Mahir menukar penerangan bukan teknikal atau separa teknikal kepada kod berkualiti pengeluaran."
+description_vi: "Sở hữu kỹ sư chuyên môn gấp 10 lần Kỹ năng, có thể giải thích và triển khai mã dựa trên tốc ký, mã gần đúng và mô tả ngôn ngữ tự nhiên. Dùng khi cộng tác viên cung cấp đoạn mã không đầy đủ, mã giả hoặc mô tả có thể có lỗi chính tả hoặc thuật ngữ không chính xác. Thành thạo chuyển mô tả phi kỹ thuật hoặc bán kỹ thuật thành mã chất lượng sản xuất."
 
 ---
 

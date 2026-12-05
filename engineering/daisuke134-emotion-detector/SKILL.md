@@ -2,6 +2,10 @@
 name: emotion-detector
 version: 1.0.0
 description: 检测 AI 代理文本输入中的主要情绪。返回情绪类型、强度、效价、置信度和推荐的响应策略。当客服人员在响应之前需要了解用户或消息的情绪状态时使用。
+description_en: "Detecting dominant emotions in text input to AI agents. Returns the emotion type, intensity, valence, confidence, and recommended response strategy. Used when an agent needs to understand the emotional state of a user or message before responding."
+description_ar: "اكتشاف المشاعر السائدة في إدخال النص لوكلاء الذكاء الاصطناعي. إرجاع نوع العاطفة، وشدتها، والتكافؤ، والثقة، واستراتيجية الاستجابة الموصى بها. يُستخدم عندما يحتاج الوكيل إلى فهم الحالة العاطفية للمستخدم أو الرسالة قبل الرد."
+description_ms: "Kesan emosi utama dalam input teks ejen AI. Kembalikan jenis emosi, intensiti, valens, keyakinan dan strategi respons yang disyorkan. Digunakan apabila kakitangan perkhidmatan pelanggan perlu mengetahui keadaan emosi pengguna atau mesej sebelum bertindak balas."
+description_vi: "Phát hiện cảm xúc chính trong văn bản đầu vào của AI agent. Trả về loại cảm xúc, cường độ, giá trị, độ tin cậy và chiến lược phản hồi được đề xuất. Dùng khi nhân viên chăm sóc khách hàng cần biết trạng thái cảm xúc của người dùng hoặc tin nhắn trước khi phản hồi."
 metadata: {"openclaw":{"emoji":"🎭","os":["darwin","linux"]}}
 ---
 

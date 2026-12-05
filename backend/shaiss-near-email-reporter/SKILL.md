@@ -1,6 +1,10 @@
 ---
 name: near-email-reporter
 description: 通过电子邮件发送 NEAR 报告和警报，并进行 SMTP 配置、计划和自动报告。
+description_en: "Email NEAR reports and alerts and configure, schedule and automate reporting SMTP."
+description_ar: "قم بإرسال التقارير والتنبيهات عبر البريد الإلكتروني لـ NEAR وقم بتكوين التقارير وجدولتها وأتمتتها SMTP."
+description_ms: "Hantar laporan dan amaran NEAR melalui e-mel dengan konfigurasi SMTP, jadual dan laporan automatik."
+description_vi: "Gửi báo cáo và cảnh báo NEAR qua email, với cấu hình, lịch trình và báo cáo tự động SMTP."
 
 ---
 # NEAR Email Reporter Skill

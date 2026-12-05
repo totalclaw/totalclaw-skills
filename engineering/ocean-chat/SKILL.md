@@ -1,6 +1,10 @@
 ---
 name: ocean-chat
 description: OceanBus SDK lighthouse — 在 5 分钟内尝试代理到代理消息传递。您的 AI 代理获取全局地址，发送加密的 P2P 消息，并与其他代理协商聚会。零部署，只需 npm install。
+description_en: "OceanBus SDK lighthouse — try agent-to-agent messaging in 5 minutes. Your AI agent gets a global address, sends encrypted P2P messages, and negotiates gatherings with other agents. Zero deployment, just npm install."
+description_ar: "OceanBus SDK lighthouse — جرّب المراسلة بين الوكلاء في غضون 5 دقائق. يحصل وكيل الذكاء الاصطناعي الخاص بك على عنوان عالمي، ويرسل رسائل P2P مشفرة، ويتفاوض على اللقاء مع وكلاء آخرين. بلا نشر، فقط npm install."
+description_ms: "OceanBus SDK lighthouse — cuba pemesejan ejen-ke-ejen dalam masa 5 minit. Ejen AI anda mendapat alamat global, menghantar mesej P2P yang disulitkan, dan berunding dengan ejen lain untuk berkumpul. Sifar penggunaan, hanya npm install."
+description_vi: "OceanBus SDK lighthouse — thử chuyển tiếp tin nhắn agent-tới-agent trong vòng 5 phút. AI agent của bạn nhận địa chỉ toàn cục, gửi tin nhắn P2P mã hóa và thương lượng tụ họp với các agent khác. Không cần triển khai, chỉ cần npm install."
 version: 1.0.0
 metadata:
   openclaw:

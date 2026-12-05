@@ -1,6 +1,10 @@
 ---
 name: places
 description: 使用灵活的查询格式（自由格式搜索或结构化地址组件）定位地点。返回坐标、地址和可选的街道级照片。用于对地址进行地理编码或查找特定的命名地点。
+description_en: "Locate places using flexible query formats (free-form search or structured address components). Returns coordinates, address, and optional street-level photo. Use to geocode addresses or find specific named places."
+description_ar: "حدد الأماكن باستخدام تنسيقات استعلام مرنة (بحث حر أو مكونات عنوان منظمة). إرجاع الإحداثيات والعنوان وصورة اختيارية على مستوى الشارع. يُستخدم لتشفير العناوين جغرافيًا أو العثور على أماكن محددة محددة."
+description_ms: "Cari lokasi menggunakan format pertanyaan fleksibel (carian bentuk bebas atau komponen alamat berstruktur). Kembalikan koordinat, alamat dan foto aras jalan pilihan. Gunakan untuk geokod alamat atau mencari tempat bernama tertentu."
+description_vi: "Định vị địa điểm bằng định dạng truy vấn linh hoạt (tìm kiếm tự do hoặc thành phần địa chỉ có cấu trúc). Trả về tọa độ, địa chỉ và ảnh cấp đường phố tùy chọn. Dùng để mã hóa địa lý địa chỉ hoặc tìm địa điểm được đặt tên cụ thể."
 metadata: {"clawdbot":{"emoji":"📌","requires":{"env":["CAMINO_API_KEY"],"binaries":["curl","jq"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: atoship
 description: 使用 AI 运送包裹 — 比较 USPS、FedEx 和 UPS 的费率、购买折扣标签、跟踪货件并管理订单。在进行任何购买或影响钱包的操作之前需要用户确认。
+description_en: "Ship packages with AI — Compare USPS, FedEx, and UPS rates, buy discount labels, track shipments, and manage orders. User confirmation is required before making any purchase or action affecting the wallet."
+description_ar: "شحن الطرود باستخدام الذكاء الاصطناعي - قارن أسعار USPS وFedEx وUPS، وقم بشراء ملصقات الخصم، وتتبع الشحنات، وإدارة الطلبات. مطلوب تأكيد المستخدم قبل إجراء أي عملية شراء أو إجراء يؤثر على المحفظة."
+description_ms: "Hantar pakej menggunakan AI — bandingkan kadar USPS, FedEx dan UPS, beli label diskaun, jejak penghantaran dan urus pesanan. Memerlukan pengesahan pengguna sebelum sebarang pembelian atau tindakan yang menjejaskan dompet."
+description_vi: "Gửi gói hàng bằng AI — so sánh giá cước USPS, FedEx và UPS, mua nhãn giảm giá, theo dõi lô hàng và quản lý đơn hàng. Cần người dùng xác nhận trước khi thực hiện bất kỳ giao dịch mua hoặc thao tác ảnh hưởng đến ví."
 user-invokable: true
 license: MIT
 metadata: {"openclaw": {"emoji": "📦", "primaryEnv": "ATOSHIP_API_KEY", "requiredEnv": ["ATOSHIP_API_KEY"], "homepage": "https://atoship.com"}}

@@ -2,6 +2,10 @@
 name: market-research-reports
 description: |
   以顶级咨询公司（麦肯锡、BCG、Gartner）的风格生成全面的市场研究报告（50 多页）。具有专业的 LaTeX 格式、具有科学原理图和生成图像的广泛视觉生成、与数据收集的研究查找的深度集成以及多框架战略分析，包括波特五力、PESTLE、SWOT、TAM/SAM/SOM 和 BCG 矩阵。
+description_en: "Generate comprehensive market research reports (50+ pages) in the style of top consulting firms (McKinsey, BCG, Gartner). Features professional LaTeX formatting, extensive visual generation with scientific diagrams and generated images, deep integration with research lookups for data collection, and multi-framework strategic analysis including Porter's Five Forces, PESTLE, SWOT, TAM/SAM/SOM, and the BCG Matrix."
+description_ar: "إنشاء تقارير أبحاث سوق شاملة (أكثر من 50 صفحة) بأسلوب شركات الاستشارات الرائدة (McKinsey وBCG وGartner). تتميز بتنسيق LaTeX احترافي وتوليد بصري واسع مع مخططات علمية وصور مولدة وتكامل عميق مع البحث لجمع البيانات وتحليل استراتيجي متعدد الأطر يشمل قوى بورتر الخمس وPESTLE وSWOT وTAM/SAM/SOM ومصفوفة BCG."
+description_ms: "Hasilkan laporan penyelidikan pasaran yang komprehensif (lebih 50 halaman) dalam gaya firma perundingan terkemuka (McKinsey, BCG, Gartner). Dengan pemformatan LaTeX profesional, penjanaan visual yang meluas termasuk rajah saintifik dan imej terjana, integrasi mendalam dengan carian penyelidikan untuk pengumpulan data, serta analisis strategik berbilang rangka kerja termasuk Porter's Five Forces, PESTLE, SWOT, TAM/SAM/SOM dan matriks BCG."
+description_vi: "Tạo báo cáo nghiên cứu thị trường toàn diện (hơn 50 trang) theo phong cách công ty tư vấn hàng đầu (McKinsey, BCG, Gartner). Có định dạng LaTeX chuyên nghiệp, tạo hình ảnh phong phú với sơ đồ khoa học và hình ảnh được tạo, tích hợp sâu với tra cứu nghiên cứu để thu thập dữ liệu và phân tích chiến lược đa khung bao gồm Năm lực lượng Porter, PESTLE, SWOT, TAM/SAM/SOM và ma trận BCG."
 allowed-tools: [Read, Write, Edit, Bash]
 ---
 

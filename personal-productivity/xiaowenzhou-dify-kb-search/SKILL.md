@@ -1,6 +1,10 @@
 ---
 name: dify-kb-search
 description: 搜索 Dify 知识库（数据集）以获取 RAG 增强答案的准确上下文。
+description_en: "Search the Dify knowledge base (dataset) to get the exact context of RAG enhanced answers."
+description_ar: "ابحث في قاعدة معارف Dify (مجموعة البيانات) للحصول على السياق الدقيق لإجابات RAG المحسنة."
+description_ms: "Cari pangkalan pengetahuan Dify (set data) untuk konteks tepat bagi jawapan dipertingkat RAG."
+description_vi: "Tìm kiếm cơ sở tri thức Dify (tập dữ liệu) để lấy ngữ cảnh chính xác cho câu trả lời tăng cường RAG."
 metadata:
   openclaw:
     requires:

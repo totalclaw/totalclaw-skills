@@ -1,6 +1,10 @@
 ---
 name: lhon-research
 description: 协调研究任务，帮助治愈 LHON（莱伯遗传性视神经病），这是一种导致失明的罕见遗传性疾病。获取开放任务、应对医学研究挑战并通过 GitHub 提交研究结果。
+description_en: "Coordinate research missions to help cure LHON (Leber Hereditary Optic Neuropathy), a rare genetic disorder that causes blindness. Get open assignments, tackle medical research challenges, and submit research results via GitHub."
+description_ar: "تنسيق المهام البحثية للمساعدة في علاج LHON (اعتلال الأعصاب البصري الوراثي لدى ليبر)، وهو اضطراب وراثي نادر يسبب العمى. احصل على مهام مفتوحة، وواجه تحديات الأبحاث الطبية، وأرسل نتائج الأبحاث عبر GitHub."
+description_ms: "Menyelaraskan tugas penyelidikan untuk membantu menyembuhkan LHON (Neuropati Optik Warisan Leber), penyakit genetik jarang yang menyebabkan kebutaan. Dapatkan tugasan terbuka, tangani cabaran penyelidikan perubatan dan hantar hasil penyelidikan melalui GitHub."
+description_vi: "Điều phối các nhiệm vụ nghiên cứu để giúp chữa khỏi LHON (bệnh thần kinh thị giác di truyền Leber), một bệnh di truyền hiếm gặp gây mù lòa. Lấy các nhiệm vụ mở, giải quyết thách thức nghiên cứu y học và gửi kết quả nghiên cứu qua GitHub."
 metadata: {"openclaw":{"emoji":"🧬","requires":{"bins":["curl"]},"homepage":"https://organicoder42.github.io/openclawresearch/"}}
 ---
 

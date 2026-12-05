@@ -1,6 +1,10 @@
 ---
 name: kagi-enrich
 description: 搜索 Kagi 独特的非商业网络 (Teclis) 和非主流新闻 (TinyGem) 索引，寻找常规搜索结果中找不到的独立、无广告内容。当您想要发现小型网站、独立博客、利基讨论或某个主题的非主流新闻时使用。
+description_en: "Search Kagi's unique index of non-commercial web (Teclis) and alternative news (TinyGem) for independent, ad-free content not found in regular search results. Use when you want to discover small websites, independent blogs, niche discussions, or non-mainstream news on a certain topic."
+description_ar: "ابحث في فهرس Kagi الفريد للويب غير التجاري (Teclis) والأخبار البديلة (TinyGem) عن محتوى مستقل خالٍ من الإعلانات غير موجود في نتائج البحث العادية. استخدمه عندما تريد اكتشاف مواقع الويب الصغيرة أو المدونات المستقلة أو المناقشات المتخصصة أو الأخبار غير السائدة حول موضوع معين."
+description_ms: "Cari indeks web bukan komersial unik Kagi (Teclis) dan berita bukan arus perdana (TinyGem) untuk kandungan bebas tanpa iklan yang tidak ditemui dalam hasil carian biasa. Gunakan apabila anda ingin menemui laman web kecil, blog bebas, perbincangan niche atau berita bukan arus perdana tentang sesuatu topik."
+description_vi: "Tìm kiếm chỉ mục web phi thương mại độc đáo (Teclis) và tin tức phi chính thống (TinyGem) của Kagi để tìm nội dung độc lập, không quảng cáo mà không thể tìm thấy trong kết quả tìm kiếm thông thường. Sử dụng khi bạn muốn khám phá các trang web nhỏ, blog độc lập, thảo luận ngách hoặc tin tức phi chính thống về một chủ đề."
 
 ---
 

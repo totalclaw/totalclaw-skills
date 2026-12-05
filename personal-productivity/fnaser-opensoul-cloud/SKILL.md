@@ -1,6 +1,10 @@
 ---
 name: opensoul
 description: 与 OpenSoul 社区共享匿名 OpenClaw 配置。当用户想要分享他们的代理设置、了解其他人如何使用 OpenClaw 或获得新功能的灵感时使用。
+description_en: "Share anonymous OpenClaw configurations with the OpenSoul community. Use when users want to share their agent Settings, learn how others are using OpenClaw, or get ideas for new features."
+description_ar: "مشاركة تكوينات OpenClaw المجهولة مع مجتمع OpenSoul. يُستخدم عندما يرغب المستخدمون في مشاركة وكيلهم الإعدادات، أو التعرف على كيفية استخدام الآخرين OpenClaw، أو الحصول على أفكار لميزات جديدة."
+description_ms: "Kongsi konfigurasi OpenClaw tanpa nama dengan komuniti OpenSoul. Gunakan apabila pengguna ingin berkongsi Tetapan ejen mereka, mengetahui cara orang lain menggunakan OpenClaw atau mendapat inspirasi untuk ciri baharu."
+description_vi: "Chia sẻ cấu hình OpenClaw ẩn danh với cộng đồng OpenSoul. Dùng khi người dùng muốn chia sẻ Cài đặt của đại lý, tìm hiểu cách người khác dùng OpenClaw, hoặc lấy cảm hứng cho tính năng mới."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: google-maps-search-api
 description: 该技能旨在帮助用户自动从 Google 地图搜索结果中提取商业数据。当用户要求“查找纽约的咖啡店”、“搜索牙科诊所”或“从 Google 地图中提取业务线索”时，客服人员应主动应用此技能。
+description_en: >-
+  The Skill is designed to help users automatically extract business data from Google Maps search results. Agents should proactively apply this Skill when a user asks to "find coffee shops in New York," "search for dental offices," or "extract business leads from Google Maps."
+description_ar: >-
+  تم تصميم مهارة لمساعدة المستخدمين على استخراج بيانات العمل تلقائيًا من نتائج بحث خرائط Google. يجب على الوكلاء تطبيق هذا مهارة بشكل استباقي عندما يطلب المستخدم "العثور على مقاهي في نيويورك"، أو "البحث عن مكاتب طب الأسنان"، أو "استخراج العملاء المحتملين من خرائط Google".
+description_ms: >-
+  Kemahiran ini bertujuan membantu pengguna mengekstrak data perniagaan secara automatik daripada hasil carian Google Maps. Apabila pengguna meminta "cari kedai kopi di New York", "cari klinik pergigian" atau "ekstrak petunjuk perniagaan daripada Google Maps", ejen perkhidmatan hendaklah menggunakan Kemahiran ini secara proaktif.
+description_vi: >-
+  Kỹ năng này nhằm giúp người dùng tự động trích xuất dữ liệu doanh nghiệp từ kết quả tìm kiếm Google Maps. Khi người dùng yêu cầu "tìm quán cà phê ở New York", "tìm phòng khám nha khoa" hoặc "trích xuất khách hàng tiềm năng từ Google Maps", nhân viên hỗ trợ nên chủ động áp dụng Kỹ năng này.
 
 ---
 

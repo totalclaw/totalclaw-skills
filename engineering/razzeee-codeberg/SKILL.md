@@ -1,6 +1,14 @@
 ---
 name: codeberg
 description: 使用“tea” CLI 与 Codeberg 交互。使用“tea issues”、“tea pr”、“tea actions”和“tea api”来处理问题、PR、操作和高级查询。
+description_en: >-
+  Use "tea" CLI to interact with Codeberg. Use "tea issues", "tea pr", "tea actions" and "tea api" to handle issues, PRs, actions and advanced queries.
+description_ar: >-
+  استخدم "tea" CLI للتفاعل مع Codeberg. استخدم "قضايا الشاي" و"العلاقات العامة للشاي" و"إجراءات الشاي" و"واجهة برمجة تطبيقات الشاي" للتعامل مع المشكلات والعلاقات العامة والإجراءات والاستعلامات المتقدمة.
+description_ms: >-
+  Gunakan CLI "tea" untuk berinteraksi dengan Codeberg. Gunakan "tea issues", "tea pr", "tea actions" dan "tea api" untuk mengendalikan isu, PR, tindakan dan pertanyaan lanjutan.
+description_vi: >-
+  Sử dụng CLI "tea" để tương tác với Codeberg. Dùng "tea issues", "tea pr", "tea actions" và "tea api" để xử lý vấn đề, PR, hành động và truy vấn nâng cao.
 metadata:
   {
     "openclaw":

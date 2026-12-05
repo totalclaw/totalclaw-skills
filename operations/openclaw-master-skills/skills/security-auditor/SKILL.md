@@ -2,6 +2,10 @@
 name: security-auditor
 version: 1.0.0
 description: Use when reviewing code for security vulnerabilities, implementing authentication flows, auditing OWASP Top 10, configuring CORS/CSP headers, handling secrets, input validation, SQL injection prevention, XSS protection, or any security-related code review.
+description_zh: "当审查代码中的安全漏洞、实现身份验证流程、审计 OWASP Top 10、配置 CORS/CSP 头、处理密钥、输入验证、SQL 注入防护、XSS 防护或任何安全相关代码审查时使用。"
+description_ar: "يُستخدم عند مراجعة الكود بحثًا عن ثغرات أمنية أو تنفيذ تدفقات المصادقة أو تدقيق OWASP Top 10 أو تكوين ترويسات CORS/CSP أو التعامل مع الأسرار أو التحقق من المدخلات أو منع حقن SQL أو حماية XSS أو أي مراجعة كود متعلقة بالأمان."
+description_ms: "Gunakan apabila menyemak kod untuk kelemahan keselamatan, melaksanakan aliran pengesahan, mengaudit OWASP Top 10, mengkonfigurasi pengepala CORS/CSP, mengendalikan rahsia, pengesahan input, pencegahan suntikan SQL, perlindungan XSS, atau sebarang semakan kod berkaitan keselamatan."
+description_vi: "Dùng khi đánh giá mã để tìm lỗ hổng bảo mật, triển khai luồng xác thực, kiểm toán OWASP Top 10, cấu hình header CORS/CSP, xử lý bí mật, xác thực đầu vào, phòng chống SQL injection, bảo vệ XSS hoặc bất kỳ đánh giá mã liên quan đến bảo mật nào."
 triggers:
   - security
   - vulnerability

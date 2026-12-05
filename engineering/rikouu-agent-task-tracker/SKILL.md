@@ -1,6 +1,10 @@
 ---
 name: task-tracker
 description: 主动任务状态管理。用于每个任务开始、进度更新、完成或失败。跟踪所请求的内容、正在运行的内容（后台进程、SSH 会话）、已完成的内容以及接下来要做什么。会话重置后仍然存在。自动触发——而不是用户调用。
+description_en: "Proactive task status management. Used for every task start, progress update, completion or failure. Keep track of what was requested, what's running (background processes, SSH Session), what's been completed, and what's next. Session persists after reset. Triggered automatically - not called by the user."
+description_ar: "إدارة حالة المهمة الاستباقية. يستخدم لكل بداية مهمة، أو تحديث التقدم، أو إكمالها، أو فشلها. تتبع ما تم طلبه، وما يجري (العمليات الخلفية، SSH جلسة)، وما تم إكماله، وما هو التالي. يستمر جلسة بعد إعادة التعيين. يتم تشغيله تلقائيًا - ولا يتم استدعاؤه بواسطة المستخدم."
+description_ms: "Pengurusan status tugas proaktif. Digunakan pada permulaan, kemas kini kemajuan, penyelesaian atau kegagalan setiap tugas. Jejak perkara yang diminta, yang sedang berjalan (proses latar belakang, SSH Sesi), yang telah selesai dan apa yang perlu dilakukan seterusnya. Kekal selepas set semula Sesi. Picu automatik — bukan panggilan pengguna."
+description_vi: "Quản lý trạng thái tác vụ chủ động. Dùng cho mỗi tác vụ khi bắt đầu, cập nhật tiến độ, hoàn thành hoặc thất bại. Theo dõi nội dung được yêu cầu, nội dung đang chạy (tiến trình nền, SSH Phiên), nội dung đã hoàn thành và việc cần làm tiếp theo. Vẫn tồn tại sau khi Phiên đặt lại. Tự động kích hoạt — không phải do người dùng gọi."
 
 ---
 

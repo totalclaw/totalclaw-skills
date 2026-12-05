@@ -3,6 +3,14 @@ name: frankenstein
 version: 1.2.0
 description: |
   将多种技能的最佳部分合二为一。搜索 ClawHub、GitHub、skills.sh、skillsmp.com 和其他 AI 技能存储库。安全地分析每个技能，比较特征，并结合每个技能的优点来构建组合的“弗兰肯斯坦”技能。使用技能审核器进行安全扫描，并使用沙包进行安全分析。在以下情况下使用：(1) 出于同一目的存在多种技能，(2) 想要最佳组合，(3) 从片段构建综合技能。
+description_en: >-
+  Combine the best parts of multiple skills into one. Search ClawHub, GitHub, skills.sh, skillsmp.com, and other AI skill repositories. Safely analyze each skill, compare features, and combine the strengths of each to build a combined "Frankenstein" skill. Use the skill auditor for security scanning and the sandbox for safety analysis. Use when: (1) multiple skills exist for the same purpose, (2) you want the best combination, (3) building a composite skill from fragments.
+description_ar: >-
+  دمج أفضل ما في مهارات متعددة في مهارة واحدة. ابحث في ClawHub و GitHub وskills.sh وskillsmp.com ومستودعات مهارات الذكاء الاصطناعي الأخرى. حلّل كل مهارة بأمان، وقارن الميزات، واجمع مزايا كل مهارة لبناء مهارة "فرانكنشتاين" مركبة. استخدم مدقق المهارات للفحص الأمني وصندوق الرمل للتحليل الآمن. استخدمها في الحالات التالية: (1) وجود مهارات متعددة لنفس الغرض، (2) الرغبة في أفضل توليفة، (3) بناء مهارة شاملة من أجزاء.
+description_ms: >-
+  Gabungkan bahagian terbaik daripada berbilang Kemahiran menjadi satu. Cari ClawHub, GitHub, skills.sh, skillsmp.com dan repositori Kemahiran AI lain. Analisis setiap Kemahiran dengan selamat, bandingkan ciri dan gabungkan kelebihan setiap Kemahiran untuk membina Kemahiran "Frankenstein" gabungan. Gunakan penyemak Kemahiran untuk imbasan keselamatan dan kotak pasir untuk analisis keselamatan. Gunakan apabila: (1) terdapat berbilang Kemahiran untuk tujuan yang sama, (2) mahukan gabungan terbaik, (3) membina Kemahiran komprehensif daripada serpihan.
+description_vi: >-
+  Kết hợp những phần tốt nhất của nhiều Kỹ năng thành một. Tìm kiếm ClawHub, GitHub, skills.sh, skillsmp.com và các kho Kỹ năng AI khác. Phân tích an toàn từng Kỹ năng, so sánh tính năng và kết hợp ưu điểm của mỗi Kỹ năng để xây dựng Kỹ năng "Frankenstein" tổng hợp. Dùng trình kiểm tra Kỹ năng để quét an toàn và dùng hộp cát để phân tích an toàn. Dùng khi: (1) có nhiều Kỹ năng cho cùng một mục đích, (2) muốn kết hợp tốt nhất, (3) xây dựng Kỹ năng tổng hợp từ các đoạn.
 
 ---
 

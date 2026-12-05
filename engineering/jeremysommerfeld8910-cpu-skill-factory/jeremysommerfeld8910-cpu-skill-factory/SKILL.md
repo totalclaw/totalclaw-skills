@@ -1,6 +1,11 @@
 ---
 name: skill-factory
 description: "Create, evaluate, improve, benchmark, and publish OpenClaw skills. Use when building a new skill from scratch, iterating on an existing skill, running evals to measure quality, comparing skill versions, or analyzing patterns across installed skills to synthesize new ones. Triggers on: 'create a skill', 'build a skill', 'make a skill', 'eval this skill', 'improve this skill', 'benchmark skill versions', 'analyze skill patterns', 'synthesize skill from patterns', 'package skill', 'publish skill'."
+description_zh: "创建、评估、改进、基准测试和发布 TotalClaw 技能。适用于从零构建新技能、迭代现有技能、运行评估以衡量质量、比较技能版本，或分析已安装技能中的模式以合成新技能。触发词：'创建技能'、'构建技能'、'制作技能'、'评估此技能'、'改进此技能'、'基准测试技能版本'、'分析技能模式'、'从模式合成技能'、'打包技能'、'发布技能'。"
+description_ar: >-
+  أنشئ مهارات TotalClaw وقيّمها وحسّنها وقارنها وأصدرها. استخدمها عند بناء مهارة جديدة من الصفر، أو التكرار على مهارة موجودة، أو تشغيل التقييمات لقياس الجودة، أو مقارنة إصدارات المهارات، أو تحليل الأنماط عبر المهارات المثبتة لتوليف مهارات جديدة. تُفعّل عند: "أنشئ مهارة"، "ابنِ مهارة"، "اصنع مهارة"، "قيّم هذه المهارة"، "حسّن هذه المهارة"، "قارن إصدارات المهارات"، "حلّل أنماط المهارات"، "ولّف مهارة من الأنماط"، "حزّم المهارة"، "أصدر المهارة".
+description_ms: "Cipta, nilai, tingkatkan, penanda aras dan terbitkan kemahiran TotalClaw. Gunakan semasa membina kemahiran baharu dari awal, mengulang kemahiran sedia ada, menjalankan penilaian untuk mengukur kualiti, membandingkan versi kemahiran atau menganalisis corak merentas kemahiran terpasang untuk mensintesis yang baharu. Pencetus: 'create a skill', 'build a skill', 'make a skill', 'eval this skill', 'improve this skill', 'benchmark skill versions', 'analyze skill patterns', 'synthesize skill from patterns', 'package skill', 'publish skill'."
+description_vi: "Tạo, đánh giá, cải thiện, đo chuẩn và xuất bản kỹ năng TotalClaw. Dùng khi xây dựng kỹ năng mới từ đầu, lặp cải tiến kỹ năng hiện có, chạy đánh giá để đo chất lượng, so sánh các phiên bản kỹ năng hoặc phân tích các mẫu trên các kỹ năng đã cài để tổng hợp kỹ năng mới. Kích hoạt khi: 'tạo kỹ năng', 'xây dựng kỹ năng', 'làm kỹ năng', 'đánh giá kỹ năng này', 'cải thiện kỹ năng này', 'đo chuẩn các phiên bản kỹ năng', 'phân tích mẫu kỹ năng', 'tổng hợp kỹ năng từ mẫu', 'đóng gói kỹ năng', 'xuất bản kỹ năng'."
 ---
 
 # Skill Creator

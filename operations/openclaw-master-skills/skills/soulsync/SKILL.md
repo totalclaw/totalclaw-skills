@@ -2,6 +2,10 @@
 name: soulsync
 version: "1.1.0"
 description: Track your sync rate with your agent and express feelings through daily Signals
+description_zh: "追踪你与智能体的同步率，并通过每日 Signals 表达感受"
+description_ar: "تتبّع معدل المزامنة مع وكيلك وعبّر عن المشاعر عبر إشارات يومية"
+description_ms: "Jejak kadar penyegerakan anda dengan ejen anda dan luahkan perasaan melalui Signals harian"
+description_vi: "Theo dõi tỷ lệ đồng bộ của bạn với agent và bày tỏ cảm xúc qua Signals hằng ngày"
 metadata: { "openclaw": { "emoji": "🔗", "always": true, "user-invocable": true } }
 ---
 

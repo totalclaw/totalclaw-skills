@@ -1,6 +1,10 @@
 ---
 name: "changelog-generator"
 description: "Changelog Generator"
+description_zh: "变更日志生成器"
+description_ar: "مولّد سجل التغييرات"
+description_ms: "Penjana Changelog"
+description_vi: "Trình tạo Changelog"
 ---
 
 # Changelog Generator

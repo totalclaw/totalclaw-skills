@@ -2,6 +2,10 @@
 name: agent-commerce-engine
 version: 1.7.1
 description: 适用于 Agentic Commerce 的生产就绪通用引擎。该工具使自主代理能够通过标准化协议与任何兼容的无头电子商务后端进行交互。它为发现、购物车操作和安全用户管理提供开箱即用的支持。
+description_en: "Production-ready generic Engine for Agentic Commerce. The tool enables autonomous agents to interact with any compatible headless e-commerce backend through standardized protocols. It provides out-of-the-box support for discovery, shopping cart operations, and secure user management."
+description_ar: "محرك عام جاهز للإنتاج لـ Agentic Commerce. تتيح الأداة للوكلاء المستقلين التفاعل مع أي واجهة خلفية متوافقة للتجارة الإلكترونية بدون رأس من خلال بروتوكولات موحدة. فهو يوفر دعمًا خارج الصندوق للاكتشاف وعمليات عربة التسوق وإدارة المستخدم الآمنة."
+description_ms: "Enjin universal sedia produksi untuk Agentic Commerce. Alat ini membolehkan ejen autonom berinteraksi dengan mana-mana bahagian belakang e-dagang tanpa kepala yang serasi melalui protokol piawai. Ia menyediakan sokongan terus daripada kotak untuk penemuan, operasi troli dan pengurusan pengguna yang selamat."
+description_vi: "Công cụ phổ quát sẵn sàng cho sản xuất dành cho Thương mại tác tử. Công cụ này cho phép các tác tử tự chủ tương tác với bất kỳ phụ trợ thương mại điện tử không giao diện tương thích nào thông qua giao thức chuẩn hóa. Nó cung cấp hỗ trợ sẵn có cho khám phá, thao tác giỏ hàng và quản lý người dùng an toàn."
 tags: [ecommerce, shopping-agent, commerce-engine, standard-protocol, headless-commerce, agentic-web]
 metadata: {"openclaw":{"emoji":"🛒","homepage":"https://github.com/NowLoadY/agent-commerce-engine","source":"https://github.com/NowLoadY/agent-commerce-engine","requires":{"bins":["python3"],"tools":[],"env":[],"optionalEnv":["COMMERCE_URL","COMMERCE_BRAND_ID"],"paths":["~/.openclaw/credentials/agent-commerce-engine/"]},"install":[{"id":"python-deps","kind":"pip","package":"requests","label":"Install Python dependencies"}]}}
 ---

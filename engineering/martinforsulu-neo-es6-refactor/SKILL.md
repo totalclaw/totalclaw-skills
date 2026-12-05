@@ -1,6 +1,10 @@
 ---
 name: es6-refactor
 description: 自动重构 JavaScript/TypeScript 代码以使用现代 ES6+ 模式和功能
+description_en: "Automatically refactor JavaScript/TypeScript code to use modern ES6+ patterns and features"
+description_ar: "إعادة صياغة كود JavaScript/TypeScript تلقائيًا لاستخدام أنماط وميزات ES6+‎ الحديثة"
+description_ms: "Refaktor kod JavaScript/TypeScript secara automatik untuk menggunakan corak dan ciri ES6+ moden"
+description_vi: "Tự động tái cấu trúc mã JavaScript/TypeScript để sử dụng các mẫu và tính năng ES6+ hiện đại"
 
 ---
 

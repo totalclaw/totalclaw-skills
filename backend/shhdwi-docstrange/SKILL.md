@@ -1,6 +1,10 @@
 ---
 name: docstrange
 description: Nanonets 的文档提取 API。将 PDF 和图像转换为 Markdown、JSON 或 CSV，并进行置信度评分。当您需要 OCR 文档、提取发票字段、解析收据或将表格转换为结构化数据时使用。
+description_en: "Document extraction for Nanonets API. Convert PDFs and images to Markdown, JSON or CSV and score them with confidence. Use it when you need to OCR documents, extract invoice fields, parse receipts, or convert tables into structured data."
+description_ar: "استخراج المستندات لشبكات النانو API. قم بتحويل ملفات PDF والصور إلى Markdown أو JSON أو CSV وسجلها بثقة. استخدمه عندما تحتاج إلى التعرف الضوئي على الحروف للمستندات، أو استخراج حقول الفواتير، أو تحليل الإيصالات، أو تحويل الجداول إلى بيانات منظمة."
+description_ms: "Pengekstrakan dokumen Nanonets API. Tukar PDF dan imej kepada Markdown, JSON atau CSV, dengan penilaian keyakinan. Gunakan apabila anda perlu OCR dokumen, mengekstrak medan invois, menghurai resit atau menukar jadual kepada data berstruktur."
+description_vi: "Trích xuất tài liệu của Nanonets API. Chuyển PDF và hình ảnh thành Markdown, JSON hoặc CSV, kèm điểm tin cậy. Dùng khi bạn cần OCR tài liệu, trích xuất trường hóa đơn, phân tích biên lai hoặc chuyển bảng thành dữ liệu có cấu trúc."
 
 ---
 

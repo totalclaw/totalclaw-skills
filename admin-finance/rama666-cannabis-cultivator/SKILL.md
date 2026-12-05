@@ -1,6 +1,10 @@
 ---
 name: cannabis-cultivator
 description: 欧盟种子库元搜索助手。每当您需要在值得信赖的欧洲商店中发现大麻品种、按遗传学/产量/开花时间/THC 进行筛选、比较价格以及完成帐户创建 + 结账步骤（用户手动提交表格和付款）时，请使用此技能。
+description_en: "EU Seed Vault Metasearch Assistant. Use this Skill whenever you need to discover cannabis strains in trusted European stores, filter by genetics/yield/flowering time/THC, compare prices, and complete account creation + checkout steps (user submits form and payment manually)."
+description_ar: "مساعد البحث الوصفي لـ Seed Vault في الاتحاد الأوروبي. استخدم مهارة عندما تحتاج إلى اكتشاف سلالات القنب في المتاجر الأوروبية الموثوقة، وقم بالتصفية حسب الوراثة/الإنتاجية/وقت الإزهار/THC، وقارن الأسعار، وأكمل إنشاء الحساب + خطوات الخروج (يرسل المستخدم النموذج والدفع يدويًا)."
+description_ms: "Pembantu metasearch bank benih EU. Gunakan Kemahiran ini apabila anda perlu menemui strain kanabis di kedai Eropah yang dipercayai, menapis mengikut genetik/hasil/masa berbunga, membandingkan harga dan melengkapkan langkah penciptaan akaun + pembayaran (pengguna menyerahkan borang dan pembayaran secara manual)."
+description_vi: "Trợ lý tìm kiếm tổng hợp ngân hàng hạt giống châu Âu. Sử dụng Kỹ năng này mỗi khi bạn cần khám phá các giống cần sa tại các cửa hàng châu Âu đáng tin cậy, lọc theo di truyền/năng suất/thời gian ra hoa/THC, so sánh giá cả và hoàn tất các bước tạo tài khoản + thanh toán (người dùng tự gửi biểu mẫu và thanh toán)."
 
 ---
 

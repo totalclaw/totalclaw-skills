@@ -1,6 +1,10 @@
 ---
 name: spec-driven-checkpoint
 description: 为 spec-driven-dev 提供流程中断保存与恢复能力。在任意阶段触发 checkpoint 保存当前 Git 快照、迭代状态、Session 元数据和上下文重建包；rollback 命令可将 Git 仓库和 Agent 上下文恢复到任意历史 checkpoint。支持 save_checkpoint-{us_id} 和 rollback {ckpt_id} 触发。
+description_en: "Provides process interruption saving and recovery capabilities for spec-driven-dev. Triggering a checkpoint at any stage saves the current Git snapshot, iteration status, session metadata, and context reconstruction package; the rollback command can restore the Git warehouse and Agent context to any historical checkpoint. Support save_checkpoint-{us_id} and rollback {ckpt_id} triggers."
+description_ar: "يوفر إمكانات حفظ واسترداد انقطاع العملية للمطورين المعتمدين على المواصفات. يؤدي تشغيل نقطة تفتيش في أي مرحلة إلى حفظ لقطة Git الحالية وحالة التكرار وبيانات تعريف الجلسة وحزمة إعادة بناء السياق؛ يمكن لأمر التراجع استعادة مستودع Git وسياق الوكيل إلى أي نقطة تفتيش تاريخية. دعم save_checkpoint-{us_id} ومشغلات التراجع {ckpt_id}."
+description_ms: "Menyediakan keupayaan simpan dan pulih gangguan proses untuk spec-driven-dev. Pada mana-mana peringkat, pencetus checkpoint menyimpan petikan Git semasa, status lelaran, metadata Session dan pakej pembinaan semula konteks; arahan rollback boleh memulihkan repositori Git dan konteks Agent ke mana-mana checkpoint sejarah. Menyokong pencetus save_checkpoint-{us_id} dan rollback {ckpt_id}."
+description_vi: "Cung cấp khả năng lưu và khôi phục khi gián đoạn quy trình cho spec-driven-dev. Kích hoạt checkpoint tại bất kỳ giai đoạn nào để lưu ảnh chụp Git hiện tại, trạng thái lặp, siêu dữ liệu Session và gói tái tạo ngữ cảnh; lệnh rollback có thể khôi phục kho Git và ngữ cảnh Agent về bất kỳ checkpoint lịch sử nào. Hỗ trợ kích hoạt save_checkpoint-{us_id} và rollback {ckpt_id}."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🔖", "requires": {"bins": ["git"]}, "calledBy": ["spec-driven-dev"]}}
 ---

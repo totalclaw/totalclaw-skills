@@ -1,6 +1,10 @@
 ---
 name: curated-search
 description: 对精选技术文档进行域限制全文搜索
+description_en: "Domain-restricted full-text search of selected technical documents"
+description_ar: "البحث عن النص الكامل المقيد بالمجال للمستندات الفنية المحددة"
+description_ms: "Carian teks penuh terhad domain pada dokumen teknikal terpilih"
+description_vi: "Tìm kiếm toàn văn có giới hạn miền đối với tài liệu kỹ thuật chọn lọc"
 version: 1.0.7
 author: qsmtco
 license: MIT

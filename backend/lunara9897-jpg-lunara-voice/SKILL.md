@@ -1,6 +1,10 @@
 ---
 name: lunara-voice
 description: Lunara Voice OpenClaw 插件捆绑包，包含安装和发布帮助程序
+description_en: "Lunara Voice OpenClaw plug-in bundle containing installation and publishing helpers"
+description_ar: "Lunara Voice OpenClaw حزمة المكونات الإضافية التي تحتوي على مساعدي التثبيت والنشر"
+description_ms: "Pakej pemalam Lunara Voice OpenClaw dengan pembantu pemasangan dan penerbitan"
+description_vi: "Gói plugin Lunara Voice OpenClaw, bao gồm trình trợ giúp cài đặt và phát hành"
 metadata: {"openclaw": {"always": true, "emoji": "📞", "homepage": "https://lunaravox.com"}}
 ---
 

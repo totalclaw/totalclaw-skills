@@ -1,6 +1,10 @@
 ---
 name: twitter-post
 description: 通过官方 API v2 (OAuth 1.0a) 将推文发布到 Twitter/X。当用户要求发推文、发布到 Twitter/X、发送话题、回复推文或引用推文时使用。支持单条推文、话题、回复和引用推文，并具有自动字符权重验证功能。
+description_en: "Tweet to Twitter/X via official API v2 (OAuth 1.0a). Used when the user asks to tweet, post to Twitter/X, send a thread, reply to a tweet, or quote a tweet. Supports single tweets, topics, replies and quote tweets, with automatic character weight verification."
+description_ar: "قم بالتغريد على Twitter/X عبر API v2 الرسمي (OAuth 1.0a). يُستخدم عندما يطلب المستخدم التغريد أو النشر على Twitter/X أو إرسال موضوع أو الرد على تغريدة أو اقتباس تغريدة. يدعم التغريدات الفردية والموضوعات والردود والتغريدات المقتبسة، مع التحقق التلقائي من وزن الأحرف."
+description_ms: "Hantar tweet ke Twitter/X melalui API v2 rasmi (OAuth 1.0a). Gunakan apabila pengguna meminta untuk menge-tweet, menyiarkan ke Twitter/X, menghantar thread, membalas tweet atau memetik tweet. Menyokong tweet tunggal, thread, balasan dan tweet petikan dengan pengesahan berat aksara automatik."
+description_vi: "Đăng tweet lên Twitter/X thông qua API v2 chính thức (OAuth 1.0a). Sử dụng khi người dùng yêu cầu tweet, đăng lên Twitter/X, gửi chuỗi tweet, trả lời tweet hoặc trích dẫn tweet. Hỗ trợ tweet đơn, chuỗi tweet, trả lời và trích dẫn tweet với tính năng xác minh trọng số ký tự tự động."
 
 ---
 

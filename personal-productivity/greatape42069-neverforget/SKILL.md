@@ -2,6 +2,10 @@
 name: neverforget
 version: 1.0.4
 description: 自动化主权本地向量内存和 Gemma-300M 嵌入。管理本地向量嵌入、模型配置和内存运行状况监控，无需外部 API 依赖。
+description_en: "Automated sovereign local vector memory and Gemma-300M embedding. Manages local vector embedding, model configuration, and memory health monitoring without external API dependencies."
+description_ar: "ذاكرة متجهة محلية ذات سيادة آلية وتضمين Gemma-300M. يدير تضمين المتجهات المحلية وتكوين النموذج ومراقبة صحة الذاكرة دون تبعيات API الخارجية."
+description_ms: "Automasikan memori vektor tempatan berdaulat dan pembenaman Gemma-300M. Urus pembenaman vektor tempatan, konfigurasi model dan pemantauan kesihatan memori tanpa pergantungan API luaran."
+description_vi: "Tự động hóa bộ nhớ vector cục bộ chủ quyền và nhúng Gemma-300M. Quản lý nhúng vector cục bộ, cấu hình mô hình và giám sát tình trạng bộ nhớ mà không cần phụ thuộc API bên ngoài."
 
 ---
 

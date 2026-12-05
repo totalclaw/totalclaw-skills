@@ -1,6 +1,10 @@
 ---
 name: lily-memory
 description: OpenClaw 代理的持久内存插件。混合 SQLite FTS5 关键字 + Ollama 矢量语义搜索，具有自动捕获、自动调用、卡住检测和内存整合功能。零 npm 依赖。
+description_en: "OpenClaw Persistent memory plugin for the agent. Mixed SQLite FTS5 keyword + Ollama vector semantic search with auto-capture, auto-call, stuck detection and memory consolidation. Zero npm dependencies."
+description_ar: "OpenClaw البرنامج المساعد للذاكرة الدائمة للوكيل. كلمة رئيسية مختلطة SQLite FTS5 + Ollama بحث دلالي متجه مع الالتقاط التلقائي، والاتصال التلقائي، والكشف عن التوقف، وتوحيد الذاكرة. تبعيات npm صفر."
+description_ms: "OpenClaw plugin memori berterusan untuk ejen. Menggabungkan carian kata kunci SQLite FTS5 + carian semantik vektor Ollama, dengan tangkapan automatik, pemanggilan automatik, pengesanan tersekat dan penyatuan memori. Sifar kebergantungan npm."
+description_vi: "Plugin bộ nhớ liên tục cho tác nhân OpenClaw. Kết hợp từ khóa FTS5 SQLite + tìm kiếm ngữ nghĩa vector Ollama, với tự động ghi lại, tự động gọi, phát hiện kẹt và hợp nhất bộ nhớ. Không phụ thuộc npm."
 metadata:
   openclaw:
     requires:

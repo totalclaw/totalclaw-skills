@@ -1,6 +1,10 @@
 ---
 name: abstract-searcher
 description: 通过使用浏览器回退搜索学术数据库（arXiv、Semantic Sc​​holar、CrossRef），将摘要添加到 .bib 文件条目。
+description_en: "Add abstracts to .bib file entries by searching scholarly databases (arXiv, Semantic Scholar, CrossRef) using browser fallback."
+description_ar: "قم بإضافة ملخصات إلى إدخالات ملف .bib من خلال البحث في قواعد البيانات العلمية (arXiv، وSemantic Scholar، وCrossRef) باستخدام الخيار الاحتياطي للمتصفح."
+description_ms: "Tambahkan abstrak pada entri fail .bib dengan mencari pangkalan data akademik (arXiv, Semantic Scholar, CrossRef) menggunakan sandaran pelayar."
+description_vi: "Thêm tóm tắt vào các mục trong tệp .bib bằng cách tìm kiếm các cơ sở dữ liệu học thuật (arXiv, Semantic Scholar, CrossRef) với tính năng tìm kiếm dự phòng qua trình duyệt."
 
 ---
 

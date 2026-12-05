@@ -1,6 +1,10 @@
 ---
 name: researchvault
 description: 本地优先的研究编排引擎。管理状态、综合和可选后台服务（MCP/Watchdog）。
+description_en: "Local-first research orchestration engine. Manages state, synthesis, and optional background services (MCP/Watchdog)."
+description_ar: "محرك تنسيق أبحاث محلي أولاً. يدير الحالة والتجميع والخدمات الخلفية الاختيارية (MCP/Watchdog)."
+description_ms: "Orkestrasi penyelidikan mengutamakan setempat Enjin. Status pengurusan, sintesis dan perkhidmatan latar belakang pilihan (MCP/Watchdog)."
+description_vi: "Điều phối nghiên cứu ưu tiên cục bộ Công cụ. Trạng thái quản lý, tổng hợp và dịch vụ nền tùy chọn (MCP/Watchdog)."
 homepage: https://github.com/lraivisto/ResearchVault
 disable-model-invocation: true
 user-invocable: true

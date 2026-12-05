@@ -10,6 +10,14 @@ description: |
   决定。通过 API/MCP 将 OpenClaw 与 Alpaca（纸质）集成时相关，
   编写/验证risk_config.yaml约束时以及生成时
   可审计的贸易决策对象（进入/保留/退出/跳过）。
+description_en: >-
+  Autonomous but risk-limited options trading agent specification for the "Perfect Storm" strategy (paper trading only). Use when configuring, operating, or evaluating a OpenClaw-based discretionary options trader that scans an approved universe, rates PS+/PS- setups, selects liquid long call/put contracts, sizes conservatively, enforces strict daily risk controls, and logs every decision. Relevant when integrating OpenClaw with Alpaca (paper) via API/MCP, when writing/validating risk_config.yaml constraints, and when generating auditable trade decision objects (enter/hold/exit/skip).
+description_ar: >-
+  مواصفات وكيل تداول خيارات مستقل لكن محدود المخاطر لاستراتيجية "العاصفة المثالية" (تداول ورقي فقط). تُستخدم عند التكوين أو التشغيل أو التقييم لتداول خيارات تقديري قائم على OpenClaw، يمسح الكون المعتمد، ويقيّم إعدادات PS+/PS-، ويختار عقود شراء/بيع ذات سيولة طويلة، ويحدد الحجم بشكل محافظ، وينفذ ضوابط مخاطر يومية صارمة، ويسجل كل قرار. ذات صلة عند دمج OpenClaw مع Alpaca (ورقي) عبر API/MCP، وعند كتابة/التحقق من قيود risk_config.yaml، وعند توليد كائنات قرارات تداول قابلة للتدقيق (دخول/احتفاظ/خروج/تخطي).
+description_ms: >-
+  Spesifikasi ejen dagangan opsyen autonomi tetapi berisiko terhad "Perfect Storm" Strategi (dagangan kertas sahaja). Gunakan semasa mengkonfigurasi, mengendalikan atau menilai seorang pedagang opsyen budi bicara berasaskan OpenClaw yang mengimbas alam semesta yang diluluskan, menilai PS+/PS- Tetapan, memilih kontrak panggilan/letak panjang yang cair, bersaiz secara konservatif, melaksanakan kawalan risiko harian yang ketat, dan merekodkan setiap keputusan. Relevan semasa menyepadukan OpenClaw dengan Alpaca (kertas) melalui API/MCP, semasa menulis/mengesahkan kekangan risk_config.yaml, dan semasa menjana objek keputusan dagangan yang boleh diaudit (masuk/kekal/keluar/langkau).
+description_vi: >-
+  Đặc tả tác nhân giao dịch quyền chọn tự chủ nhưng rủi ro hạn chế của "Cơn bão hoàn hảo" Chiến lược (chỉ giao dịch giấy). Khi cấu hình, vận hành hoặc đánh giá, sử dụng một nhà giao dịch quyền chọn toàn quyền dựa trên OpenClaw, quét vũ trụ đã được phê duyệt, xếp hạng PS+/PS- Cài đặt, chọn hợp đồng mua/bán tăng/giảm có thanh khoản, quy mô một cách thận trọng, thực thi kiểm soát rủi ro hàng ngày nghiêm ngặt và ghi lại mọi quyết định. Liên quan khi tích hợp OpenClaw với Alpaca (giấy) qua API/MCP, khi viết/xác minh ràng buộc risk_config.yaml và khi tạo đối tượng quyết định giao dịch có thể kiểm toán (vào/giữ/thoát/bỏ qua).
 tags:
   - trading
   - options

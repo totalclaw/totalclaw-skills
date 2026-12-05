@@ -1,6 +1,10 @@
 ---
 name: camelcamelcamel-alerts
 description: 通过 RSS 监控 CamelCamelCamel 降价提醒，并在商品打折时发送 Telegram 通知。使用 CamelCamelCamel 价格提醒设置亚马逊产品的自动价格跟踪时使用。
+description_en: "Monitor CamelCamelCamel price drop alerts via RSS and send Telegram notifications when items are on sale. Use when setting up automatic price tracking for Amazon products with CamelCamelCamel price alerts."
+description_ar: "راقب تنبيهات انخفاض أسعار CamelCamelCamel عبر RSS وأرسل إشعارات Telegram عندما تكون العناصر معروضة للبيع. يُستخدم عند إعداد التتبع التلقائي لأسعار منتجات أمازون باستخدام تنبيهات أسعار CamelCamelCamel."
+description_ms: "Pantau makluman penurunan harga CamelCamelCamel melalui RSS dan hantar pemberitahuan Telegram apabila produk diskaun. Gunakan untuk penjejakan harga automatik produk Amazon dengan makluman harga CamelCamelCamel Tetapan."
+description_vi: "Giám sát cảnh báo giảm giá CamelCamelCamel qua RSS và gửi thông báo Telegram khi sản phẩm được giảm giá. Sử dụng khi theo dõi giá tự động cho sản phẩm Amazon với cảnh báo giá CamelCamelCamel Cài đặt."
 
 ---
 

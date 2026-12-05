@@ -1,6 +1,10 @@
 ---
 name: lygo-universal-living-memory-library
 description: 通用 LYGO Living 记忆库升级。提供严格、低噪音的内存索引（最多 20 个文件）、脆弱标记和审核/压缩工作流程，以便冠军可以通过 LYGO-MINT 保持连续性并验证完整性。纯粹的顾问；不是控制器。
+description_en: "Universal LYGO Living Memory library upgrade. Provides strict, low-noise in-memory indexing (up to 20 files), fragility marking, and auditing/compression procedures so that champions can maintain continuity and verify integrity with LYGO-MINT. Purely an advisor; not a controller."
+description_ar: "ترقية مكتبة Universal LYGO Living الذاكرة. يوفر فهرسة صارمة ومنخفضة الضوضاء في الذاكرة (ما يصل إلى 20 ملفًا)، ووضع علامات على الهشاشة، وإجراءات التدقيق/الضغط حتى يتمكن الأبطال من الحفاظ على الاستمرارية والتحقق من التكامل مع LYGO-MINT. مجرد مستشار. ليس وحدة تحكم."
+description_ms: "Naik taraf pustaka Memori LYGO Living umum. Menyediakan indeks memori yang ketat dan rendah bunyi (maksimum 20 fail), penanda rapuh dan proses semakan/mampatan Aliran Kerja supaya juara boleh mengekalkan kesinambungan melalui LYGO-MINT dan mengesahkan integriti. Penasihat semata-mata; bukan pengawal."
+description_vi: "Nâng cấp thư viện LYGO Living Bộ nhớ chung. Cung cấp chỉ mục bộ nhớ nghiêm ngặt, ít nhiễu (tối đa 20 tệp), đánh dấu dễ tổn thương và quy trình kiểm tra/nén Quy trình, để nhà vô địch có thể duy trì tính liên tục và xác minh tính toàn vẹn thông qua LYGO-MINT. Thuần tư vấn; không phải bộ điều khiển."
 
 ---
 

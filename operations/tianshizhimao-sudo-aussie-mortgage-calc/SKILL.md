@@ -1,6 +1,10 @@
 ---
 name: aussie-mortgage-calc
 description: 澳大利亚抵押贷款计算器 — LVR、印花税、LMI、还款和各州对首次购房者的优惠。
+description_en: "Australian mortgage calculator - LVR, stamp duty, LMI, repayments and state-by-state concessions for first home buyers."
+description_ar: "حاسبة الرهن العقاري الأسترالية - LVR، ورسوم الدمغة، وLMI، والسداد، والامتيازات لكل ولاية على حدة لمشتري المنزل الأول."
+description_ms: "Kalkulator gadai janji Australia — LVR, duti setem, LMI, bayaran balik dan insentif pembeli rumah kali pertama setiap negeri."
+description_vi: "Máy tính khoản vay thế chấp Úc — LVR, thuế trước bạ, LMI, khoản trả góp và ưu đãi cho người mua nhà lần đầu theo từng bang."
 homepage: https://oneyco.com.au
 ---
 

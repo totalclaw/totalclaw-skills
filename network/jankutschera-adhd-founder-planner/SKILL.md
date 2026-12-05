@@ -3,6 +3,14 @@ name: adhd-founder-planner
 version: 1.1.0
 description: |
   当用户要求“计划我的一天”、“帮助我计划今天”、“早上计划”、“我今天应该做什么”、“每日计划”、“晚上反思”、“反思我的一天”、“迁移任务”、“推进任务”、“快速记录”、“大脑转储我的任务”或提到 ADHD 友好型计划、时间盲目性、游泳时，应该使用此技能车道、基于能量的任务管理、多动症子弹日记或多巴胺菜单。提供BuJo风格的每日计划系统，包括泳道、迁移、反思和多巴胺奖励。 ADHD-Founder.com 生态系统的一部分。
+description_en: >-
+  Use this skill when the user asks to "plan my day," "help me plan today," "morning plan," "what should I do today," "daily plan," "evening reflection," "reflect on my day," "migrate tasks," "move tasks forward," "quick capture," "brain dump my tasks," or mentions ADHD-friendly planning, time blindness, swim lanes, energy-based task management, ADHD bullet journal, or dopamine menu. Provides a BuJo-style daily planning system with swim lanes, migration, reflection, and dopamine rewards. Part of the ADHD-Founder.com ecosystem.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "خطط ليومي" أو "ساعدني في التخطيط لليوم" أو "خطة الصباح" أو "ماذا يجب أن أفعل اليوم" أو "الخطة اليومية" أو "تأمل المساء" أو "تأمل في يومي" أو "ترحيل المهام" أو "دفع المهام" أو "تدوين سريع" أو "تفريغ دماغي لمهامي" أو عند ذكر التخطيط الملائم لاضطراب نقص الانتباه وفرط النشاط أو العمى الزمني أو أثناء السباحة، حارات أو إدارة المهام القائمة على الطاقة أو يوميات الرصاصة لاضطراب نقص الانتباه وفرط النشاط أو قائمة الدوبامين. توفير نظام تخطيط يومي بأسلوب BuJo، بما في ذلك الحارات والترحيل والتأمل ومكافآت الدوبامين. جزء من منظومة ADHD-Founder.com.
+description_ms: >-
+  Apabila pengguna meminta "rancang hari saya", "bantu saya rancang hari ini", "rancangan pagi", "apa yang patut saya buat hari ini", "rancangan harian", "refleksi malam", "refleksi hari saya", "pindahkan tugas", "bawa tugas ke hadapan", "catatan pantas", "Otak buang tugas saya" atau menyebut perancangan mesra ADHD, buta masa, lorong berenang, pengurusan tugas berasaskan tenaga, jurnal peluru ADHD atau menu dopamin, gunakan Kemahiran ini. Sediakan sistem perancangan harian gaya BuJo termasuk lorong, pemindahan, refleksi dan ganjaran dopamin. Sebahagian daripada ekosistem ADHD-Founder.com.
+description_vi: >-
+  Khi người dùng yêu cầu "lên kế hoạch cho ngày của tôi", "giúp tôi lên kế hoạch hôm nay", "kế hoạch buổi sáng", "hôm nay tôi nên làm gì", "kế hoạch hàng ngày", "suy ngẫm buổi tối", "suy ngẫm về ngày của tôi", "di chuyển nhiệm vụ", "đẩy nhiệm vụ", "ghi chú nhanh", "Bộ não nhiệm vụ của tôi" hoặc đề cập đến lập kế hoạch thân thiện với ADHD, mù thời gian, bơi lội, quản lý nhiệm vụ dựa trên năng lượng, nhật ký bullet ADHD hoặc menu dopamine, hãy sử dụng Kỹ năng này làn đường. Cung cấp hệ thống lập kế hoạch hàng ngày theo phong cách BuJo, bao gồm làn đường, di chuyển, suy ngẫm và phần thưởng dopamine. Một phần của hệ sinh thái ADHD-Founder.com.
 homepage: https://adhd-founder.com
 author: ADHD-founder.com
 license: MIT

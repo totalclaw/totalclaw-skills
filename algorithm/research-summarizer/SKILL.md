@@ -2,6 +2,10 @@
 name: "research-summarizer"
 description: |
   面向非开发用户的结构化研究总结代理技能。处理学术论文、网络文章、报告和文档。提取关键发现，生成比较分析，并生成格式正确的引文。使用时机：用户想要总结研究论文、比较多个来源、从文档中提取引文或创建结构化研究摘要。 Claude Code、Codex、Gemini CLI 和 OpenClaw 的插件。
+description_en: "Structured research summarization agent skill for non-developer users. Processes academic papers, web articles, reports, and documents. Extracts key findings, generates comparative analyses, and produces properly formatted citations. Use when: the user wants to summarize research papers, compare multiple sources, extract citations from documents, or create structured research summaries. Plugin for Claude Code, Codex, Gemini CLI, and OpenClaw."
+description_ar: "مهارة وكيل لتلخيص الأبحاث المنظمة لغير المطورين. تعالج الأوراق الأكاديمية والمقالات الإلكترونية والتقارير والمستندات. تستخرج النتائج الرئيسية، وتنشئ تحليلات مقارنة، وتولد اقتباسات منسقة بشكل صحيح. وقت الاستخدام: عندما يريد المستخدم تلخيص ورقة بحثية، أو مقارنة عدة مصادر، أو استخراج اقتباسات من مستند، أو إنشاء ملخص بحثي منظم. إضافة لـ Claude Code وCodex و Gemini CLI و OpenClaw."
+description_ms: "Kemahiran ejen ringkasan penyelidikan berstruktur untuk pengguna bukan pembangun. Memproses kertas akademik, artikel web, laporan dan dokumen. Mengekstrak penemuan utama, menjana analisis perbandingan dan menghasilkan sitasi berformat betul. Bila digunakan: pengguna ingin merumus kertas penyelidikan, membandingkan pelbagai sumber, mengekstrak sitasi daripada dokumen atau mencipta ringkasan penyelidikan berstruktur. Pemalam untuk Claude Code, Codex, Gemini CLI dan OpenClaw."
+description_vi: "Kỹ năng tóm tắt nghiên cứu có cấu trúc dành cho người dùng không phải lập trình viên. Xử lý bài báo học thuật, bài viết mạng, báo cáo và tài liệu. Trích xuất phát hiện chính, tạo phân tích so sánh và tạo trích dẫn đúng định dạng. Khi nào dùng: người dùng muốn tóm tắt bài nghiên cứu, so sánh nhiều nguồn, trích xuất trích dẫn từ tài liệu hoặc tạo bản tóm tắt nghiên cứu có cấu trúc. Plugin cho Claude Code, Codex, Gemini CLI và OpenClaw."
 license: MIT
 metadata:
   version: 1.0.0

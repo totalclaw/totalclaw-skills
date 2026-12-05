@@ -2,6 +2,14 @@
 name: analytics-tracking
 description: |
   当用户想要设置、改进或审核分析跟踪和测量时。当用户提及“设置跟踪”、“GA4”、“Google Analytics”、“转化跟踪”、“事件跟踪”、“UTM 参数”、“标签管理器”、“GTM”、“分析实施”或“跟踪计划”时也可使用。对于 A/B 测试测量，请参阅 ab-test-setup。
+description_en: >-
+  Use when the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking", "GA4", "Google Analytics", "conversion tracking", "event tracking", "UTM parameters", "tag manager", "GTM", "analytics implementation", or "tracking plan". For A/B test measurement, see ab-test-setup.
+description_ar: >-
+  عندما يريد المستخدم إعداد أو تحسين أو تدقيق تتبع التحليلات والقياس. تُستخدم أيضًا عندما يذكر المستخدم "إعداد التتبع" أو "GA4" أو "Google Analytics" أو "تتبع التحويل" أو "تتبع الأحداث" أو "معلمات UTM" أو "مدير العلامات" أو "GTM" أو "تنفيذ التحليلات" أو "خطة التتبع". لقياس اختبارات A/B، راجع ab-test-setup.
+description_ms: >-
+  Apabila pengguna ingin Tetapan, menambah baik atau mengaudit penjejakan dan pengukuran analitik. Boleh juga digunakan apabila pengguna menyebut "penjejakan Tetapan", "GA4", "Google Analytics", "penjejakan penukaran", "penjejakan peristiwa", "parameter UTM", "pengurus tag", "GTM", "pelaksanaan analitik" atau "pelan penjejakan". Untuk pengukuran ujian A/B, rujuk ab-test-setup.
+description_vi: >-
+  Khi người dùng muốn Cài đặt, cải thiện hoặc đánh giá phân tích theo dõi và đo lường. Cũng có thể dùng khi người dùng đề cập đến "theo dõi Cài đặt", "GA4", "Google Analytics", "theo dõi chuyển đổi", "theo dõi sự kiện", "tham số UTM", "tag manager", "GTM", "triển khai phân tích" hoặc "kế hoạch theo dõi". Để đo lường A/B test, hãy xem ab-test-setup.
 metadata:
   version: 1.1.0
 ---

@@ -1,6 +1,10 @@
 ---
 name: using-superpowers
 description: 开始任何对话时使用 - 确定如何查找和使用技能，要求在任何响应（包括澄清问题）之前调用技能工具
+description_en: "Use when starting any Chat - Determines how to find and use Skill, requires calling the Skill tool before any response (including clarification questions)"
+description_ar: "الاستخدام عند بدء أي المحادثة - يحدد كيفية البحث عن مهارة واستخدامه، ويتطلب الاتصال بأداة مهارة قبل أي استجابة (بما في ذلك أسئلة التوضيح)"
+description_ms: "Gunakan semasa memulakan mana-mana Sembang - tentukan cara mencari dan menggunakan Kemahiran, dan wajibkan alat Kemahiran dipanggil sebelum sebarang respons (termasuk soalan penjelasan)"
+description_vi: "Sử dụng khi bắt đầu bất kỳ Trò chuyện nào - xác định cách tìm và sử dụng Kỹ năng, yêu cầu gọi công cụ Kỹ năng trước mọi phản hồi (bao gồm câu hỏi làm rõ)"
 
 ---
 

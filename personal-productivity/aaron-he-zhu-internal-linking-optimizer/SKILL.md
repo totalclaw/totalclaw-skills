@@ -3,6 +3,14 @@ name: internal-linking-optimizer
 version: "3.0.0"
 description: |
   当用户要求“修复内部链接”、“改进网站架构”、“链接结构”、“分配页面权限”、“内部链接策略”、“孤立页面”、“网站架构混乱”或“页面没有指向它们的链接”时，应该使用此技能。分析和优化内部链接结构，改善网站架构，分配页面权限，帮助搜索引擎理解内容关系。创建战略内部链接计划。有关更广泛的页面审核，请参阅 on-page-seo-auditor。对于外部链接分析，请参阅 backlink-analyzer。
+description_en: >-
+  Use this skill when the user asks to "fix internal links," "improve site architecture," "link structure," "assign page authority," "internal linking strategy," "orphan pages," "messy site architecture," or "pages have no links pointing to them." Analyze and optimize internal link structure, improve site architecture, assign page authority, and help search engines understand content relationships. Create strategic internal linking plans. For broader page audits, see on-page-seo-auditor. For external link analysis, see backlink-analyzer.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "إصلاح الروابط الداخلية" أو "تحسين بنية الموقع" أو "بنية الروابط" أو "توزيع سلطة الصفحة" أو "استراتيجية الروابط الداخلية" أو "الصفحات اليتيمة" أو "بنية الموقع فوضوية" أو "الصفحات لا تحتوي على روابط تشير إليها". تحليل وتحسين بنية الروابط الداخلية، وتحسين بنية الموقع، وتوزيع سلطة الصفحة، ومساعدة محركات البحث على فهم علاقات المحتوى. إنشاء خطة روابط داخلية استراتيجية. لمراجعة أوسع للصفحة، راجع on-page-seo-auditor. لتحليل الروابط الخارجية، راجع backlink-analyzer.
+description_ms: >-
+  Apabila pengguna meminta "baiki pautan dalaman", "tingkatkan seni bina laman web", "struktur pautan", "agihkan kuasa halaman", "strategi pautan dalaman", "halaman yatim", "seni bina laman web bersepah" atau "halaman tiada pautan ke arahnya", gunakan Kemahiran ini. Analisis dan optimumkan struktur pautan dalaman, tingkatkan seni bina laman web, agihkan kuasa halaman dan bantu Enjin carian memahami hubungan kandungan. Cipta pelan pautan dalaman strategik. Untuk audit halaman yang lebih luas, rujuk on-page-seo-auditor. Untuk analisis pautan luaran, rujuk backlink-analyzer.
+description_vi: >-
+  Khi người dùng yêu cầu "sửa liên kết nội bộ", "cải thiện kiến trúc trang web", "cấu trúc liên kết", "phân bổ quyền trang", "chiến lược liên kết nội bộ", "trang mồ côi", "kiến trúc trang web lộn xộn" hoặc "trang không có liên kết trỏ đến", hãy sử dụng Kỹ năng này. Phân tích và tối ưu cấu trúc liên kết nội bộ, cải thiện kiến trúc trang web, phân bổ quyền trang, giúp công cụ tìm kiếm Công cụ hiểu mối quan hệ nội dung. Tạo kế hoạch liên kết nội bộ chiến lược. Để đánh giá trang toàn diện hơn, hãy xem on-page-seo-auditor. Để phân tích liên kết ngoài, hãy xem backlink-analyzer.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

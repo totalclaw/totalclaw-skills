@@ -1,6 +1,10 @@
 ---
 name: "quality-documentation-manager"
 description: Document control system management for medical device QMS. Covers document numbering, version control, change management, and 21 CFR Part 11 compliance. Use for document control procedures, change control workflow, document numbering, version management, electronic signature compliance, or regulatory documentation review.
+description_zh: "面向医疗器械 QMS 的文件控制系统管理。涵盖文件编号、版本控制、变更管理和 21 CFR Part 11 合规。适用于文件控制程序、变更控制工作流、文件编号、版本管理、电子签名合规或法规文档审查。"
+description_ar: "إدارة نظام ضبط المستندات لنظام إدارة الجودة للأجهزة الطبية. يشمل ترقيم المستندات والتحكم في الإصدارات وإدارة التغيير والامتثال لـ 21 CFR Part 11. يُستخدم لإجراءات ضبط المستندات وسير عمل ضبط التغيير وترقيم المستندات وإدارة الإصدارات والامتثال للتوقيع الإلكتروني أو مراجعة الوثائق التنظيمية."
+description_ms: "Pengurusan sistem kawalan dokumen untuk QMS peranti perubatan. Merangkumi penomboran dokumen, kawalan versi, pengurusan perubahan dan pematuhan 21 CFR Part 11. Gunakan untuk prosedur kawalan dokumen, aliran kerja kawalan perubahan, penomboran dokumen, pengurusan versi, pematuhan tandatangan elektronik atau semakan dokumentasi kawal selia."
+description_vi: "Quản lý hệ thống kiểm soát tài liệu cho QMS thiết bị y tế. Bao gồm đánh số tài liệu, kiểm soát phiên bản, quản lý thay đổi và tuân thủ 21 CFR Part 11. Dùng cho quy trình kiểm soát tài liệu, quy trình kiểm soát thay đổi, đánh số tài liệu, quản lý phiên bản, tuân thủ chữ ký điện tử hoặc đánh giá tài liệu quy định."
 triggers:
   - document control
   - document numbering

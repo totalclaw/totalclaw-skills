@@ -2,6 +2,10 @@
 name: checkers-sixty60
 description: |
   通过浏览器自动化在 Checkers.co.za Sixty60 送货服务上购物。当用户要求购买杂货、将商品添加到购物车、从 Checkers 订购或管理其 Checkers 购物篮时使用。处理交付类型选择、产品搜索、备份首选项、定期项目重新排序和交易评估。
+description_en: "Shop on the Checkers.co.za Sixty60 delivery service through browser automation. Use when the user asks to buy groceries, add items to the cart, order from Checkers, or manage their Checkers basket. Handles delivery type selection, product search, backup preferences, recurring item reordering, and deal evaluation."
+description_ar: "تسوّق عبر خدمة توصيل Checkers.co.za Sixty60 بأتمتة المتصفح. استخدمه عندما يطلب المستخدم شراء بقالة أو إضافة عناصر إلى السلة أو الطلب من Checkers أو إدارة سلة Checkers. يتعامل مع اختيار نوع التوصيل والبحث عن المنتجات وتفضيلات النسخ الاحتياطي وإعادة ترتيب العناصر الدورية وتقييم الصفقات."
+description_ms: "Beli-belah di perkhidmatan penghantaran Checkers.co.za Sixty60 melalui automasi pelayar. Gunakan apabila pengguna meminta membeli barangan runcit, menambah item ke troli, membuat pesanan daripada Checkers atau mengurus bakul Checkers mereka. Mengendalikan pemilihan jenis penghantaran, carian produk, keutamaan sandaran, pesanan semula item berkala dan penilaian transaksi."
+description_vi: "Mua sắm trên dịch vụ giao hàng Checkers.co.za Sixty60 qua tự động hóa trình duyệt. Dùng khi người dùng yêu cầu mua tạp hóa, thêm mặt hàng vào giỏ, đặt hàng từ Checkers hoặc quản lý giỏ hàng Checkers. Xử lý chọn loại giao hàng, tìm sản phẩm, tùy chọn dự phòng, đặt lại hàng định kỳ và đánh giá giao dịch."
 
 ---
 

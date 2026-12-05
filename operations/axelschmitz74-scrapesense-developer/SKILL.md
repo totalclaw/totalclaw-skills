@@ -2,6 +2,10 @@
 name: scrapesense-developer
 description: |
   全面的 ScrapeSense 公共 API 开发人员技能，用于扫描编排、地点提取、活动生命周期、电子邮件清理、计费端点和 API 密钥/网络钩子管理。在实现或调试来自 https://scrapesense.com/developer 的 ScrapeSense 开发人员流程、构建自动化、验证 API 负载或为 ClawHub 打包以开发人员为中心的技能时使用。
+description_en: "Comprehensive ScrapeSense public API developer skill for scan orchestration, place extraction, campaign lifecycle, email cleaning, billing endpoints, and API key/webhook management. Use when implementing or debugging ScrapeSense developer flows from https://scrapesense.com/developer, building automations, validating API payloads, or packaging developer-focused skills for ClawHub."
+description_ar: "مهارة Axelschmitz74 Scrapesense Developer تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran pembangun API awam ScrapeSense menyeluruh, untuk orkestrasi pengimbasan, pengekstrakan lokasi, kitaran hayat kempen, pembersihan e-mel, titik akhir pengebilan dan pengurusan kunci/webhook API. Digunakan semasa melaksanakan atau menyahpepijat aliran pembangun ScrapeSense daripada https://scrapesense.com/developer, membina automasi, mengesahkan muatan API atau membungkus Kemahiran berorientasikan pembangun untuk ClawHub."
+description_vi: "Hướng dẫn Kỹ năng toàn diện cho nhà phát triển về API công khai ScrapeSense, dùng cho điều phối quét, trích xuất địa điểm, vòng đời chiến dịch, làm sạch email, điểm cuối thanh toán và quản lý khóa/webhook API. Sử dụng khi triển khai hoặc gỡ lỗi quy trình nhà phát triển ScrapeSense từ https://scrapesense.com/developer, xây dựng tự động hóa, xác thực tải API hoặc đóng gói Kỹ năng hướng nhà phát triển cho ClawHub."
 
 ---
 

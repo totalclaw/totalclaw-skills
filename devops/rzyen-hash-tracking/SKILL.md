@@ -2,6 +2,10 @@
 name: gmgn-base-tracker
 description: |
   通过 GMGN.AI 跟踪 Base 链上的代币。涵盖战壕（几乎绑定和迁移）、趋势（1 小时）、发现（Smart Money、KOL、LIVE、Fresh Wallet、Sniper）和监控（Track Smart 和 KOL 1h）。当用户想要查找趋势代币、发现新推出的代币、关注智能货币或监控 Base 链上的 KOL 活动时使用。
+description_en: "Track tokens on Base chain via GMGN.AI. Covers trenches (near-bonding and migrated), trending (1h), discovery (Smart Money, KOL, LIVE, Fresh Wallet, Sniper) and monitoring (Track Smart and KOL 1h). Use when users want to find trending tokens, discover newly launched tokens, follow smart money or monitor KOL activity on Base chain."
+description_ar: "تتبع الرموز على سلسلة Base عبر GMGN.AI. تغطي الخنادق (شبه المرتبطة والمرحّلة)، والاتجاهات (ساعة واحدة)، والاكتشاف (Smart Money، KOL، LIVE، Fresh Wallet، Sniper) والمراقبة (تتبع Smart وKOL لمدة ساعة). استخدمها عندما يريد المستخدم العثور على رموز رائجة، أو اكتشاف رموز مُطلقة حديثًا، أو متابعة الأموال الذكية، أو مراقبة نشاط KOL على سلسلة Base."
+description_ms: "Jejaki token pada rantaian Base melalui GMGN.AI. Merangkumi parit (hampir terikat dan migrasi), trend (1 jam), penemuan (Smart Money, KOL, LIVE, Fresh Wallet, Sniper) dan pemantauan (Track Smart dan KOL 1j). Gunakan apabila pengguna ingin mencari token trending, menemui token yang baru dilancarkan, mengikuti smart money atau memantau aktiviti KOL pada rantaian Base."
+description_vi: "Theo dõi token trên chuỗi Base qua GMGN.AI. Bao gồm chiến hào (gần như liên kết và di chuyển), xu hướng (1 giờ), khám phá (Smart Money, KOL, LIVE, Fresh Wallet, Sniper) và giám sát (Track Smart và KOL 1h). Dùng khi người dùng muốn tìm token xu hướng, khám phá token mới ra mắt, theo dõi smart money hoặc giám sát hoạt động KOL trên chuỗi Base."
 
 ---
 

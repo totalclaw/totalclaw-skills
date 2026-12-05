@@ -1,6 +1,10 @@
 ---
 name: ros-skill
 description: 通过 rosbridge WebSocket CLI 控制 ROS/ROS2 机器人。当用户询问 ROS 主题、服务、节点、参数、动作、机器人运动、传感器数据或任何 ROS/ROS2 机器人交互时使用。
+description_en: "Control ROS/ROS2 robots via rosbridge WebSocket CLI. Used when the user interrogates ROS topics, services, nodes, parameters, actions, robot motion, sensor data, or any ROS/ROS2 robot interaction."
+description_ar: "التحكم في روبوتات ROS/ROS2 عبر rosbridge WebSocket CLI. يُستخدم عندما يستجوب المستخدم موضوعات ROS أو الخدمات أو العقد أو المعلمات أو الإجراءات أو حركة الروبوت أو بيانات المستشعر أو أي تفاعل روبوت ROS/ROS2."
+description_ms: "Kawal robot ROS/ROS2 melalui WebSocket CLI rosbridge. Gunakan apabila pengguna bertanya tentang topik, perkhidmatan, nod, parameter, tindakan ROS, pergerakan robot, data penderia atau sebarang interaksi robot ROS/ROS2."
+description_vi: "Điều khiển robot ROS/ROS2 qua rosbridge WebSocket CLI. Sử dụng khi người dùng hỏi về chủ đề, dịch vụ, nút, tham số, hành động ROS, chuyển động robot, dữ liệu cảm biến hoặc bất kỳ tương tác robot ROS/ROS2 nào."
 license: Apache-2.0
 compatibility: "Requires python3, websocket-client pip package, and rosbridge running on the robot (default port 9090)"
 user-invocable: true

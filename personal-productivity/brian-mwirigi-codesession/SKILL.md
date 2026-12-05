@@ -2,6 +2,10 @@
 name: codesession
 description: |
   codesession (codesession-cli、code session、code-session) — 跟踪 AI 代理会话成本、令牌、文件更改和 git 提交。可与 Claude Code、OpenClaw、Codex、GPT、Cursor、Windsurf、Cline 和任何 AI 代理配合使用。预算执行、自动定价、MCP 服务器、Web 仪表板、警报、见解。 v2.5.1。
+description_en: "codesession (codesession-cli, code session, code-session) — track AI agent session costs, tokens, file changes, and git commits. Works with Claude Code, OpenClaw, Codex, GPT, Cursor, Windsurf, Cline, and any AI agent. Budget enforcement, automatic pricing, MCP server, web dashboard, alerts, insights. v2.5.1."
+description_ar: "codesession (codesession-cli، code session، code-session) — تتبّع تكاليف جلسات وكلاء الذكاء الاصطناعي والرموز وتغييرات الملفات وعمليات git commit. يعمل مع Claude Code و OpenClaw وCodex وGPT وCursor وWindsurf وCline وأي وكيل ذكاء اصطناعي. تنفيذ الميزانية، التسعير التلقائي، خادم MCP، لوحة تحكم ويب، تنبيهات، رؤى. v2.5.1."
+description_ms: "codesession (codesession-cli, code session, code-session) — jejak kos, token, perubahan fail dan commit git ejen AI Sesi. Boleh digunakan dengan Claude Code, OpenClaw, Codex, GPT, Cursor, Windsurf, Cline dan mana-mana ejen AI. Penguatkuasaan bajet, harga automatik, pelayan MCP, papan pemuka Web, amaran, pandangan. v2.5.1."
+description_vi: "codesession (codesession-cli, code session, code-session) — theo dõi chi phí, token, thay đổi tệp và commit git của AI agent Phiên. Hoạt động với Claude Code, OpenClaw, Codex, GPT, Cursor, Windsurf, Cline và mọi AI agent. Thực thi ngân sách, định giá tự động, máy chủ MCP, bảng điều khiển Web, cảnh báo, thông tin chi tiết. v2.5.1."
 metadata: {"openclaw": {"homepage": "https://github.com/brian-mwirigi/codesession-cli", "requires": {"bins": ["cs"]}, "install": [{"id": "npm", "kind": "node", "package": "codesession-cli", "bins": ["cs"], "label": "Install codesession-cli (npm)"}]}}
 ---
 

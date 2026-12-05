@@ -1,6 +1,13 @@
 ---
 name: apple-notes
 description: 通过 macOS 上的“memo” CLI 管理 Apple Notes（创建、查看、编辑、删除、搜索、移动和导出笔记）。当用户要求 Clawdbot 添加注释、列出注释、搜索注释或管理注释文件夹时使用。
+description_en: >-
+  Manage Apple Notes (create, view, edit, delete, search, move, and export notes) via "memo" on macOS CLI. Used when the user asks Clawdbot to add a note, list notes, search for notes, or manage a note folder.
+description_ar: >-
+  إدارة ملاحظات Apple (إنشاء الملاحظات وعرضها وتعديلها وحذفها والبحث فيها ونقلها وتصديرها) عبر "مذكرة" على macOS CLI. يتم استخدامه عندما يطلب المستخدم من Clawdbot إضافة ملاحظة أو قائمة الملاحظات أو البحث عن الملاحظات أو إدارة مجلد الملاحظات.
+description_ms: >-
+  Urus Apple Notes (cipta, lihat, edit, padam, cari, alih dan eksport nota) melalui "memo" CLI pada macOS. Gunakan apabila pengguna meminta Clawdbot menambah nota, menyenaraikan nota, mencari nota atau mengurus folder nota.
+description_vi: "Quản lý Apple Notes (tạo, xem, sửa, xóa, tìm kiếm, di chuyển và xuất ghi chú) qua “memo” CLI trên macOS. Dùng khi người dùng yêu cầu Clawdbot thêm ghi chú, liệt kê ghi chú, tìm kiếm ghi chú hoặc quản lý thư mục ghi chú."
 homepage: https://github.com/antoniorodr/memo
 metadata: {"clawdbot":{"emoji":"📝","os":["darwin"],"requires":{"bins":["memo"]},"install":[{"id":"brew","kind":"brew","formula":"antoniorodr/memo/memo","bins":["memo"],"label":"Install memo via Homebrew"}]}}
 ---

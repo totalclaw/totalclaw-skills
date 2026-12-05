@@ -1,6 +1,12 @@
 ---
 name: inkjet
 description: 从 MacOS 设备将文本、图像和 QR 码打印到廉价的无线蓝牙热敏打印机。使用“喷墨打印”进行输出，使用“喷墨扫描”来发现打印机。
+description_en: "Print text, images, and QR codes from your MacOS device to an inexpensive wireless Bluetooth thermal printer. Use Inkjet Print for output and Inkjet Scan to discover printers."
+description_ar: "قم بطباعة النصوص والصور ورموز QR من جهاز MacOS الخاص بك إلى طابعة حرارية لاسلكية تعمل بتقنية Bluetooth وغير مكلفة. استخدم Inkjet Print للإخراج والمسح الضوئي بنفث الحبر لاكتشاف الطابعات."
+description_ms: >-
+  Cetak teks, imej dan kod QR daripada peranti MacOS ke pencetak terma Bluetooth wayarles yang murah. Gunakan "jet ink print" untuk output, gunakan "jet ink scan" untuk menemui pencetak.
+description_vi: >-
+  In văn bản, hình ảnh và mã QR từ thiết bị MacOS sang máy in nhiệt Bluetooth không dây giá rẻ. Dùng "in phun" để xuất, dùng "quét phun" để phát hiện máy in.
 homepage: https://pypi.org/project/inkjet/
 metadata:
   openclaw:

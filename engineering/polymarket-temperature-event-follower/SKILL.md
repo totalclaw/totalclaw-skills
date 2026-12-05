@@ -1,6 +1,10 @@
 ---
 name: polymarket-temperature-event-follower
 description: Polymarket 天气最高温度市场的自动交易器。扫描全球天气市场并在当地上午窗口（上午 9 点至 10 点）当 YES 价格有利时执行买入。专为 SkillPay 计费集成而构建，具有强大的错误处理和状态持久性。
+description_en: "Polymarket Automatic trader for the weather maximum temperature market. Scan global weather markets and execute buys when YES prices are favorable during the local morning window (9am-10am). Built specifically for SkillPay billing integration with powerful error handling and state persistence."
+description_ar: "Polymarket تاجر تلقائي لسوق درجة الحرارة القصوى للطقس. قم بمسح أسواق الطقس العالمية وقم بتنفيذ عمليات الشراء عندما تكون أسعار YES مواتية خلال نافذة الصباح المحلية (9 صباحًا - 10 صباحًا). تم تصميمه خصيصًا لتكامل فواتير SkillPay مع معالجة قوية للأخطاء واستمرارية الحالة."
+description_ms: "Pedagang automatik untuk pasaran suhu tertinggi cuaca Polymarket. Imbas pasaran cuaca global dan laksanakan pembelian apabila harga YES menguntungkan dalam tetingkap pagi tempatan (9 pagi hingga 10 pagi). Dibina khas untuk integrasi pengebilan SkillPay, dengan pengendalian ralat dan ketekalan keadaan yang mantap."
+description_vi: "Trình giao dịch tự động cho thị trường nhiệt độ cao nhất thời tiết Polymarket. Quét các thị trường thời tiết toàn cầu và thực hiện mua khi giá YES thuận lợi trong khung giờ buổi sáng địa phương (9–10 giờ sáng). Được xây dựng cho tích hợp thanh toán SkillPay, với xử lý lỗi mạnh mẽ và lưu trạng thái bền vững."
 metadata:
   author: "stefantaylor5"
   version: "1.0.1"

@@ -1,6 +1,10 @@
 ---
 name: morning-routine
 description: 通过习惯检查表、时间安排和连续追踪来建立强大的早晨例行公事
+description_en: "Build a strong morning routine with habit checklists, scheduling, and continuous tracking"
+description_ar: "أنشئ روتينًا صباحيًا قويًا باستخدام قوائم مراجعة العادات والجدولة والتتبع المستمر"
+description_ms: "Bina rutin pagi yang mantap melalui senarai semak tabiat, penjadualan dan penjejakan rentetan."
+description_vi: "Xây dựng thói quen buổi sáng mạnh mẽ bằng danh sách kiểm tra thói quen, lịch trình và theo dõi chuỗi liên tục"
 author: clawd-team
 version: 1.0.0
 triggers:

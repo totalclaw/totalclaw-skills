@@ -1,6 +1,10 @@
 ---
 name: roster
 description: 根据 CSV 可用性数据创建每周轮班表 (KW-JSON)，并将其推送到 GitHub。
+description_en: "Create a weekly shift schedule (KW-JSON) based on CSV availability data and push it to GitHub."
+description_ar: "قم بإنشاء جدول ورديات أسبوعي (KW-JSON) استنادًا إلى بيانات توفر ملف CSV وادفعه إلى GitHub."
+description_ms: "Cipta jadual syif mingguan (KW-JSON) berdasarkan data ketersediaan CSV, dan tolak ke GitHub."
+description_vi: "Tạo lịch phân ca hàng tuần (KW-JSON) dựa trên dữ liệu khả dụng CSV và đẩy lên GitHub."
 user-invocable: true
 version: 1.0.4
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: url2pdf
 description: 将 URL 转换为适合移动阅读的 PDF。
+description_en: "Convert URL to a mobile-friendly PDF."
+description_ar: "قم بتحويل URL إلى ملف PDF متوافق مع الهاتف المحمول."
+description_ms: "Tukar URL kepada PDF yang sesuai untuk bacaan mudah alih."
+description_vi: "Chuyển đổi URL thành PDF phù hợp để đọc trên di động."
 author: guoqiao
 metadata: {"openclaw":{"always":true,"emoji":"🦞","homepage":"https://clawhub.ai/guoqiao/url2pdf","os":["darwin","linux","win32"],"requires":{"bins":["uv"]}}}
 triggers:

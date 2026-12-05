@@ -2,6 +2,14 @@
 name: habitchat
 version: 1.0.0
 description: 个人习惯教练，跟踪日常习惯、连续记录并提供人工智能支持的指导。可以说“追踪一个新习惯”、“记录我的习惯”、“展示我的进步”或“指导我”等。
+description_en: >-
+  Personal Habit Coach that tracks daily habits, records continuously and provides AI-powered guidance. You could say something like "track a new habit," "record my habit," "show my progress," or "coach me."
+description_ar: >-
+  مدرب العادات الشخصية الذي يتتبع العادات اليومية ويسجل بشكل مستمر ويوفر التوجيه المدعوم بالذكاء الاصطناعي. يمكنك أن تقول شيئًا مثل "تتبع عادة جديدة" أو "سجل عادتي" أو "أظهر تقدمي" أو "دربني".
+description_ms: >-
+  Jurulatih tabiat peribadi yang menjejak tabiat harian, rekod berturut-turut dan memberikan bimbingan berkuasa AI. Boleh katakan "jejak tabiat baharu", "rekod tabiat saya", "tunjukkan kemajuan saya" atau "bimbing saya" dan sebagainya.
+description_vi: >-
+  Huấn luyện viên thói quen cá nhân, theo dõi thói quen hàng ngày, chuỗi liên tục và cung cấp hướng dẫn hỗ trợ AI. Có thể nói "theo dõi một thói quen mới", "ghi lại thói quen của tôi", "hiển thị tiến độ của tôi" hoặc "hướng dẫn tôi", v.v.
 author: Dinesh18S
 homepage: https://github.com/Dinesh18S/dailyping
 metadata: {"openclaw": {"emoji": "🔥", "requires": {"bins": ["python3"]}, "homepage": "https://github.com/Dinesh18S/dailyping"}}

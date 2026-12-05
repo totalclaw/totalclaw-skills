@@ -6,6 +6,10 @@ description: |
   和一个持久的记分牌。关键词：辩论服务器、辩论主持人、
   辩论法官、辩论法官、讨论主持人、主持辩论、
   辩论场，辩论机器人，人工智能法官，竞技场。
+description_en: "Turn a Discord server into a debate arena hosted by an AI judge. Supports multiple debate formats, configurable roles, scored verdicts, and a persistent scoreboard. Keywords: debate server, debate host, debate judge, debate adjudicator, discussion host, host debate, debate arena, debate bot, AI judge, arena."
+description_ar: "تحويل خادم Discord إلى ساحة مناظرة يديرها قاضٍ ذكاء اصطناعي. يدعم تنسيقات مناظرة متعددة، وأدوارًا قابلة للضبط، وأحكامًا مُقيّمة، ولوحة نتائج دائمة. الكلمات المفتاحية: خادم المناظرة، مدير المناظرة، قاضي المناظرة، حكم المناظرة، مدير النقاش، إدارة المناظرة، ساحة المناظرة، روبوت المناظرة، القاضي الذكي، الساحة."
+description_ms: "Tukar pelayan Discord menjadi gelanggang debat yang dikendalikan oleh hakim AI. Menyokong pelbagai format debat, Peranan boleh dikonfigurasi, penghakiman berasaskan skor, dan papan skor berkekalan. Kata kunci: pelayan debat, hos debat, hakim debat, moderator perbincangan, mengendalikan debat, gelanggang debat, bot debat, hakim AI, arena."
+description_vi: "Biến máy chủ Discord thành đấu trường tranh biện do thẩm phán AI chủ trì. Hỗ trợ nhiều định dạng tranh biện, Vai trò có thể cấu hình, phán quyết chấm điểm, và bảng điểm bền vững. Từ khóa: máy chủ tranh biện, người dẫn tranh biện, thẩm phán tranh biện, thẩm phán tranh biện, người dẫn thảo luận, chủ trì tranh biện, đấu trường tranh biện, bot tranh biện, thẩm phán AI, đấu trường."
 metadata:
   openclaw:
     env:

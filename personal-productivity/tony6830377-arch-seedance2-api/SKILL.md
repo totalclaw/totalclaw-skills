@@ -2,6 +2,10 @@
 name: seedance2-api
 description: |
   开箱即用的 Seedance 2.0 API 技能 — 只需一个 API 密钥即可生成 AI 视频。构建故事板、使用 Seedream 4.5 生成参考图像、提交视频任务并投票结果。支持 MCP 和独立 Python 脚本模式。当用户提到种子、AI 视频、故事板或视频生成时使用。
+description_en: "Out-of-the-box Seedance 2.0 API skill — generate AI videos with just a API key. Build storyboards, generate reference images with Seedream 4.5, submit video tasks, and poll results. Supports MCP and standalone Python script modes. Use when the user mentions Seedance, AI video, storyboards, or video generation."
+description_ar: "مهارة Seedance 2.0 API الجاهزة للاستخدام — توليد فيديو بالذكاء الاصطناعي بمفتاح API واحد فقط. بناء لوحات القصة، وتوليد صور مرجعية باستخدام Seedream 4.5، وإرسال مهام الفيديو والتصويت على النتائج. تدعم MCP ووضع نص Python المستقل. تُستخدم عندما يذكر المستخدم seed أو فيديو AI أو لوحة قصة أو توليد فيديو."
+description_ms: "Seedance 2.0 API Kemahiran sedia guna — hanya perlu satu kunci API untuk menjana video AI. Bina papan cerita, gunakan Seedream 4.5 untuk menjana imej rujukan, hantar tugas video dan undi hasil. Menyokong MCP dan mod skrip Python berdiri sendiri. Gunakan apabila pengguna menyebut seed, video AI, papan cerita atau penjanaan video."
+description_vi: "Seedance 2.0 API Kỹ năng dùng ngay — chỉ cần một khóa API là có thể tạo video AI. Xây dựng bảng phân cảnh, dùng Seedream 4.5 tạo ảnh tham chiếu, gửi tác vụ video và bình chọn kết quả. Hỗ trợ MCP và chế độ script Python độc lập. Dùng khi người dùng nhắc đến seed, video AI, bảng phân cảnh hoặc tạo video."
 license: MIT
 compatibility: Requires Python 3.8+ with requests. Works with Cursor, Claude Code, or any SKILL.md-compatible agent.
 metadata:

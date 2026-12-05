@@ -2,6 +2,10 @@
 name: literature-review
 description: |
   使用多个学术数据库（PubMed、arXiv、bioRxiv、Semantic Sc​​holar 等）进行全面、系统的文献综述。在跨生物医学、科学和技术领域进行系统文献综述、荟萃分析、研究综合或综合文献检索时，应使用此技能。创建专业格式的 Markdown 文档和 PDF，并以多种引文样式（APA、Nature、Vancouver 等）验证引文。
+description_en: "Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). Use this skill for systematic literature reviews, meta-analyses, research synthesis, or comprehensive literature searches across biomedical, scientific, and technical fields. Creates professionally formatted Markdown documents and PDFs, and verifies citations in multiple citation styles (APA, Nature, Vancouver, etc.)."
+description_ar: "استخدم قواعد بيانات أكاديمية متعددة (PubMed، arXiv، bioRxiv، Semantic Scholar، إلخ) لإجراء مراجعة أدبيات شاملة ومنهجية. استخدم هذه المهارة عند إجراء مراجعات أدبيات منهجية أو تحليلات تلوية أو تركيب أبحاث أو بحث أدبيات شامل عبر المجالات الطبية الحيوية والعلمية والتقنية. أنشئ مستندات Markdown وPDF بتنسيق احترافي، وتحقق من الاستشهادات بأنماط اقتباس متعددة (APA، Nature، Vancouver، إلخ)."
+description_ms: "Gunakan berbilang pangkalan data akademik (PubMed, arXiv, bioRxiv, Semantic Scholar, dll.) untuk tinjauan literatur yang menyeluruh dan sistematik. Gunakan Kemahiran ini semasa menjalankan tinjauan literatur sistematik, meta-analisis, sintesis penyelidikan atau carian literatur komprehensif merentas bidang bioperubatan, sains dan teknologi. Cipta dokumen Markdown dan PDF berformat profesional, dan sahkan sitasi dalam pelbagai gaya petikan (APA, Nature, Vancouver, dll.)."
+description_vi: "Thực hiện đánh giá tài liệu toàn diện, có hệ thống bằng nhiều cơ sở dữ liệu học thuật (PubMed, arXiv, bioRxiv, Semantic Scholar, v.v.). Sử dụng Kỹ năng này khi thực hiện đánh giá tài liệu có hệ thống, phân tích tổng hợp, tổng hợp nghiên cứu hoặc tìm kiếm tài liệu toàn diện trên các lĩnh vực y sinh, khoa học và công nghệ. Tạo tài liệu Markdown và PDF được định dạng chuyên nghiệp, đồng thời xác minh trích dẫn theo nhiều kiểu trích dẫn (APA, Nature, Vancouver, v.v.)."
 allowed-tools: Read Write Edit Bash
 license: MIT license
 metadata:

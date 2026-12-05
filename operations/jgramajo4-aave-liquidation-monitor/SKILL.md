@@ -2,6 +2,10 @@
 name: aave-liquidation-monitor
 description: |
   通过清算警报主动监控 Aave V3 借入头寸。跨链（以太坊、Polygon、Arbitrum 等）查询用户抵押品、债务和健康因素。当健康因素低于可配置阈值（严重为 1.05，警告为 1.2）时，向 Telegram/Discord/Slack 发送紧急警报。当您需要持续监控 Aave 头寸、希望在清算风险发生之前收到警报或需要定期总结借贷状况时使用。
+description_en: "Proactively monitor Aave V3 borrow positions through liquidation alerts. Query user collateral, debt, and health factors across chains (Ethereum, Polygon, Arbitrum, etc.). Send urgent alerts to Telegram/Discord/Slack when the health factor drops below configurable thresholds (1.05 for critical, 1.2 for warning). Use when you need continuous monitoring of Aave positions, want alerts before liquidation risk occurs, or need periodic summaries of borrowing status."
+description_ar: "راقب مراكز الاقتراض في Aave V3 بشكل استباقي عبر تنبيهات التصفية. استعلم عن ضمانات المستخدم وديونه وعامل صحته عبر السلاسل (Ethereum وPolygon وArbitrum وغيرها). أرسل تنبيهات عاجلة إلى Telegram/Discord/Slack عندما ينخفض عامل الصحة عن عتبة قابلة للضبط (1.05 حرج و1.2 تحذير). استخدمه عندما تحتاج إلى مراقبة مستمرة لمراكز Aave أو تريد تنبيهًا قبل خطر التصفية أو تحتاج إلى ملخص دوري لحالة الاقتراض."
+description_ms: "Pantau secara proaktif kedudukan pinjaman Aave V3 melalui amaran pembubaran. Siasat cagaran, hutang dan faktor kesihatan pengguna merentas rantaian (Ethereum, Polygon, Arbitrum, dll.). Apabila faktor kesihatan jatuh di bawah ambang boleh dikonfigurasikan (1.05 untuk kritikal, 1.2 untuk amaran), hantar amaran kecemasan ke Telegram/Discord/Slack. Gunakan apabila anda perlu memantau kedudukan Aave secara berterusan, ingin diberi amaran sebelum risiko pembubaran berlaku atau memerlukan ringkasan berkala status pinjaman."
+description_vi: "Chủ động giám sát vị thế vay Aave V3 qua cảnh báo thanh lý. Truy vấn tài sản thế chấp, khoản nợ và hệ số sức khỏe của người dùng trên các chuỗi (Ethereum, Polygon, Arbitrum, v.v.). Gửi cảnh báo khẩn cấp tới Telegram/Discord/Slack khi hệ số sức khỏe dưới ngưỡng có thể cấu hình (1.05 cho nghiêm trọng, 1.2 cho cảnh báo). Dùng khi bạn cần giám sát liên tục vị thế Aave, muốn nhận cảnh báo trước khi rủi ro thanh lý xảy ra hoặc cần tóm tắt định kỳ tình trạng vay."
 
 ---
 

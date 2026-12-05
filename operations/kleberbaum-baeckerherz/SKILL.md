@@ -1,6 +1,10 @@
 ---
 name: baeckerherz
 description: Netsnek e.U. 的 Baeckerherz 命名空间面包店管理平台。提供 Baeckerherz 产品线的品牌标识和功能概述。
+description_en: "Baeckerherz namespace bakery management platform by Netsnek e.U. Provides an overview of the brand identity and functionality of the Baeckerherz product line."
+description_ar: "منصة إدارة المخابز Baeckerherz من Netsnek e.U. يقدم نظرة عامة على هوية العلامة التجارية ووظائف خط إنتاج Baeckerherz."
+description_ms: "Platform pengurusan kedai roti ruang nama Baeckerherz oleh Netsnek e.U. Menyediakan identiti jenama dan gambaran keseluruhan ciri untuk barisan produk Baeckerherz."
+description_vi: "Nền tảng quản lý tiệm bánh không gian tên Baeckerherz của Netsnek e.U. Cung cấp nhận diện thương hiệu và tổng quan tính năng cho dòng sản phẩm Baeckerherz."
 user-invocable: true
 version: 0.1.0
 metadata:

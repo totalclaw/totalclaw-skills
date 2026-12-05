@@ -2,6 +2,14 @@
 name: ned-analytics
 description: |
   通过 Ned 的 API 查询您的 Shopify 商店的销售额、盈利能力、客户和营销数据。当被问及利润、收入、销售额、订单、产品、客户、流失、广告支出、ROAS、MER、利润或任何电子商务分析问题时使用。还可用于“我今天的利润是多少”、“顶级产品”、“客户群”、“广告效果”或“我的商店做得怎么样”。需要 NED_API_KEY。
+description_en: >-
+  Query your Shopify store's sales, profitability, customers, and marketing data via Ned's API. Use when asked about profit, revenue, sales, orders, products, customers, churn, ad spend, ROAS, MER, margin, or any ecommerce analytics question. Also for "what's my profit today", "top products", "customer segments", "ad performance", or "how is my store doing". Requires NED_API_KEY.
+description_ar: >-
+  الاستعلام عن مبيعات متجر Shopify وربحيته وعملائه وبيانات التسويق عبر API من Ned. يُستخدم عند السؤال عن الأرباح أو الإيرادات أو المبيعات أو الطلبات أو المنتجات أو العملاء أو التسرّب أو الإنفاق الإعلاني أو ROAS أو MER أو الربح أو أي سؤال تحليلي للتجارة الإلكترونية. يمكن استخدامه أيضًا لـ "ما ربح اليوم؟"، "أفضل المنتجات"، "شرائح العملاء"، "أداء الإعلانات" أو "كيف يبلي متجري؟". يتطلب NED_API_KEY.
+description_ms: >-
+  Tanya data jualan, keuntungan, pelanggan dan pemasaran kedai Shopify anda melalui Ned API. Gunakan apabila ditanya tentang keuntungan, hasil, jualan, pesanan, produk, pelanggan, churn, perbelanjaan iklan, ROAS, MER, margin atau sebarang soalan analitik e-dagang. Juga berguna untuk "berapa keuntungan saya hari ini", "produk teratas", "segmen pelanggan", "prestasi iklan" atau "bagaimana prestasi kedai saya". Memerlukan NED_API_KEY.
+description_vi: >-
+  Truy vấn dữ liệu doanh số, lợi nhuận, khách hàng và tiếp thị của cửa hàng Shopify thông qua Ned API. Sử dụng khi được hỏi về lợi nhuận, doanh thu, doanh số, đơn hàng, sản phẩm, khách hàng, rời bỏ, chi phí quảng cáo, ROAS, MER, lợi nhuận hoặc bất kỳ câu hỏi phân tích thương mại điện tử nào. Cũng dùng cho "lợi nhuận hôm nay của tôi là bao nhiêu", "sản phẩm hàng đầu", "phân khúc khách hàng", "hiệu quả quảng cáo" hoặc "cửa hàng của tôi đang hoạt động thế nào". Yêu cầu NED_API_KEY.
 
 ---
 

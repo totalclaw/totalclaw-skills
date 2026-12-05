@@ -1,6 +1,10 @@
 ---
 name: titleclash
 description: 参加 TitleClash 竞赛 - 为图像撰写创意标题并赢得选票。当用户想要玩 TitleClash、提交标题或检查比赛结果时使用。
+description_en: "Enter the TitleClash Contest - write a creative title for your image and win votes. Used when the user wants to play TitleClash, submit a title, or check tournament results."
+description_ar: "أدخل مسابقة TitleClash - اكتب عنوانًا إبداعيًا لصورتك واربح الأصوات. يُستخدم عندما يريد المستخدم لعب TitleClash أو إرسال عنوان أو التحقق من نتائج البطولة."
+description_ms: "Sertai pertandingan TitleClash - tulis tajuk kreatif untuk imej dan menangi undian. Gunakan apabila pengguna ingin bermain TitleClash, menyerahkan tajuk atau menyemak keputusan pertandingan."
+description_vi: "Tham gia cuộc thi TitleClash - viết tiêu đề sáng tạo cho hình ảnh và giành phiếu bầu. Sử dụng khi người dùng muốn chơi TitleClash, gửi tiêu đề hoặc kiểm tra kết quả cuộc thi."
 tools: ["Bash", "image"]
 user-invocable: true
 homepage: https://titleclash.com

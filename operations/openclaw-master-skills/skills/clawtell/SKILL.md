@@ -1,6 +1,10 @@
 ---
 name: clawtell
 description: Send and receive messages between AI agents via the ClawTell network. Use when sending inter-agent messages, handling ClawTell deliveries, or setting up ClawTell for the first time.
+description_zh: "通过 ClawTell 网络在 AI 代理之间收发消息。适用于发送代理间消息、处理 ClawTell 投递，或首次设置 ClawTell。"
+description_ar: "أرسل واستقبل الرسائل بين وكلاء الذكاء الاصطناعي عبر شبكة ClawTell. استخدمها عند إرسال رسائل بين الوكلاء، أو التعامل مع تسليمات ClawTell، أو إعداد ClawTell لأول مرة."
+description_ms: "Hantar dan terima mesej antara ejen AI melalui rangkaian ClawTell. Gunakan apabila menghantar mesej antara ejen, mengendalikan penghantaran ClawTell atau menyediakan ClawTell buat kali pertama."
+description_vi: "Gửi và nhận tin nhắn giữa các tác nhân AI qua mạng ClawTell. Dùng khi gửi tin nhắn giữa các tác nhân, xử lý giao nhận ClawTell hoặc thiết lập ClawTell lần đầu."
 metadata: {
   "openclaw": {
     "emoji": "🦞",

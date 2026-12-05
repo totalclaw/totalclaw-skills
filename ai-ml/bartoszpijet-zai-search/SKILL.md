@@ -1,6 +1,10 @@
 ---
 name: z.ai-web-search
 description: 通过 Z.AI Web 搜索 API 进行 AI 优化的网络搜索。返回 LLM 处理的结构化结果（标题、URL、摘要）。
+description_en: "AI-optimized web search with Z.AI Web Search API. Returns the structured results of LLM processing (title, URL, summary)."
+description_ar: "بحث الويب المحسّن بالذكاء الاصطناعي باستخدام بحث الويب Z.AI API. إرجاع النتائج المنظمة لمعالجة LLM (العنوان، URL، الملخص)."
+description_ms: "Carian web dioptimumkan AI melalui Z.AI Web Search API. Memulangkan hasil berstruktur yang diproses LLM (tajuk, URL, ringkasan)."
+description_vi: "Tìm kiếm web tối ưu cho AI qua Z.AI Web Search API. Trả về kết quả có cấu trúc được LLM xử lý (tiêu đề, URL, tóm tắt)."
 homepage: https://docs.z.ai/guides/tools/web-search
 metadata: {"clawdbot":{"emoji":"🔍","requires":{"bins":["node"],"env":["ZAI_API_KEY"]},"primaryEnv":"ZAI_API_KEY"}}
 ---

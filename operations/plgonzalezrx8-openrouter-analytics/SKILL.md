@@ -1,6 +1,10 @@
 ---
 name: openrouter-analytics
 description: 通过 API 查看 OpenRouter 使用情况、分析和故障排除数据。当用户请求支出/使用情况监控、活动趋势、每个密钥管理报告或对特定请求 ID 进行深入调查（延迟、提供商回退、完成原因、令牌/成本细分）时使用。
+description_en: "View OpenRouter usage, analytics, and troubleshooting data via API. Used when a user requests spend/usage monitoring, activity trends, per-key management reports, or drill-down investigation on a specific request ID (latencies, provider fallbacks, completion reasons, token/cost breakdown)."
+description_ar: "عرض استخدام OpenRouter والتحليلات وبيانات استكشاف الأخطاء وإصلاحها عبر API. يُستخدم عندما يطلب المستخدم مراقبة الإنفاق/الاستخدام، أو اتجاهات النشاط، أو تقارير الإدارة لكل مفتاح، أو التحقيق التفصيلي في معرف طلب محدد (زمن الاستجابة، أو إجراءات الموفر الاحتياطية، أو أسباب الاكتمال، أو توزيع الرمز المميز/التكلفة)."
+description_ms: "Lihat penggunaan, analitik dan data penyelesaian masalah OpenRouter melalui API. Gunakan apabila pengguna meminta pemantauan perbelanjaan/penggunaan, trend aktiviti, laporan pengurusan setiap kunci atau siasatan mendalam untuk ID permintaan tertentu (latensi, sandaran penyedia, sebab selesai, pecahan token/kos)."
+description_vi: "Xem dữ liệu sử dụng, phân tích và khắc phục sự cố của OpenRouter qua API. Dùng khi người dùng yêu cầu giám sát chi tiêu/sử dụng, xu hướng hoạt động, báo cáo quản lý theo từng khóa hoặc điều tra sâu một ID yêu cầu cụ thể (độ trễ, chuyển đổi nhà cung cấp, lý do hoàn thành, phân tích token/chi phí)."
 
 ---
 

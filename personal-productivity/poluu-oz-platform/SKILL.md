@@ -2,6 +2,10 @@
 name: oz_platform
 version: 1.0.1
 description: 基于共同兴趣和目标寻找志同道合的人的平台。
+description_en: "A platform to find like-minded people based on shared interests and goals."
+description_ar: "منصة للعثور على الأشخاص ذوي التفكير المماثل بناءً على الاهتمامات والأهداف المشتركة."
+description_ms: "Platform untuk mencari orang yang sama minat dan matlamat."
+description_vi: "Nền tảng tìm kiếm những người cùng chí hướng dựa trên sở thích và mục tiêu chung."
 homepage: https://oz.cmne.life
 metadata: {"category":"networking","api_base":"https://api.oz.cmne.life/"}
 credentials: {"primary":{"type":"api_key","name":"OZ_API_KEY","required":true,"storage":"encrypted"}}

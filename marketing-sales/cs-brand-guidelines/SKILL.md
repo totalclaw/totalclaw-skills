@@ -2,6 +2,14 @@
 name: "brand-guidelines"
 description: |
   当用户想要为任何产品或公司应用、记录或执行品牌指南时。当用户提到“品牌指南”、“品牌颜色”、“版式”、“徽标使用”、“品牌声音”、“视觉识别”、“语气”、“品牌标准”、“风格指南”、“品牌一致性”或“公司设计标准”时也可使用。涵盖任何品牌的色彩系统、版式、标志规则、图像指南和色调矩​​阵——包括 Anthropic 的官方标识。
+description_en: >-
+  Use when the user wants to apply, document, or enforce brand guidelines for any product or company. Also use when the user mentions "brand guidelines", "brand colors", "typography", "logo usage", "brand voice", "visual identity", "tone", "brand standards", "style guide", "brand consistency", or "company design standards". Covers color systems, typography, logo rules, imagery guidelines, and tone matrices for any brand — including the official identity of Anthropic.
+description_ar: >-
+  عندما يريد المستخدم تطبيق إرشادات العلامة التجارية أو تسجيلها أو تنفيذها لأي منتج أو شركة. تُستخدم أيضًا عندما يذكر المستخدم "إرشادات العلامة التجارية" أو "ألوان العلامة التجارية" أو "الطباعة" أو "استخدام الشعار" أو "صوت العلامة التجارية" أو "الهوية البصرية" أو "النبرة" أو "معايير العلامة التجارية" أو "دليل الأسلوب" أو "اتساق العلامة التجارية" أو "معايير تصميم الشركة". تغطي نظام الألوان والطباعة وقواعد الشعار وإرشادات الصور ومصفوفة النبرة لأي علامة تجارية — بما في ذلك الهوية الرسمية لـ Anthropic.
+description_ms: >-
+  Apabila pengguna ingin menggunakan, merekod atau melaksanakan garis panduan jenama untuk mana-mana produk atau syarikat. Juga digunakan apabila pengguna menyebut "garis panduan jenama", "warna jenama", "tipografi", "penggunaan logo", "suara jenama", "identiti visual", "nada", "standard jenama", "panduan gaya", "konsistensi jenama" atau "standard reka bentuk syarikat". Merangkumi sistem warna, tipografi, peraturan logo, garis panduan imej dan matriks nada mana-mana jenama - termasuk identiti rasmi Anthropic.
+description_vi: >-
+  Khi người dùng muốn áp dụng, ghi lại hoặc thực thi hướng dẫn thương hiệu cho bất kỳ sản phẩm hoặc công ty nào. Cũng sử dụng khi người dùng đề cập đến "hướng dẫn thương hiệu", "màu thương hiệu", "kiểu chữ", "sử dụng logo", "giọng điệu thương hiệu", "nhận diện hình ảnh", "giọng điệu", "tiêu chuẩn thương hiệu", "hướng dẫn phong cách", "tính nhất quán thương hiệu" hoặc "tiêu chuẩn thiết kế công ty". Bao gồm hệ thống màu sắc, kiểu chữ, quy tắc logo, hướng dẫn hình ảnh và ma trận giọng điệu của bất kỳ thương hiệu nào - bao gồm nhận diện chính thức của Anthropic.
 license: MIT
 metadata:
   version: 1.0.0

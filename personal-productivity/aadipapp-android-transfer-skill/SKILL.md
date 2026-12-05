@@ -1,6 +1,10 @@
 ---
 name: android-transfer-secure
 description: 通过校验和验证和路径验证，安全地将文件从 macOS 传输到 Android。
+description_en: "Securely transfer files from macOS to Android with checksum verification and path verification."
+description_ar: "انقل الملفات بأمان من macOS إلى Android من خلال التحقق من المجموع الاختباري والتحقق من المسار."
+description_ms: "Pindahkan fail daripada macOS ke Android dengan selamat melalui pengesahan checksum dan pengesahan laluan."
+description_vi: "Truyền tệp an toàn từ macOS sang Android với xác minh checksum và xác thực đường dẫn."
 author: tempguest
 version: 0.1.0
 license: MIT

@@ -1,6 +1,10 @@
 ---
 name: near-content-creator
 description: 生成 NEAR 重点内容（话题、市场更新、生态系统新闻、教程）。
+description_en: "Generate NEAR focused content (topics, market updates, ecosystem news, tutorials)."
+description_ar: "قم بإنشاء محتوى يركز على NEAR (المواضيع، تحديثات السوق، أخبار النظام البيئي، البرامج التعليمية)."
+description_ms: "Jana kandungan berfokus NEAR (topik, kemas kini pasaran, berita ekosistem, tutorial)."
+description_vi: "Tạo nội dung trọng tâm NEAR (chủ đề, cập nhật thị trường, tin tức hệ sinh thái, hướng dẫn)."
 metadata: {"author":"mastrophot","version":"0.1.0","homepage":"https://github.com/mastrophot/near-content-creator"}
 ---
 

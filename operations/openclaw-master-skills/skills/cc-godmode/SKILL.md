@@ -1,6 +1,10 @@
 ---
 name: cc-godmode
 description: "Self-orchestrating multi-agent development workflows. You say WHAT, the AI decides HOW."
+description_zh: "自我编排的多智能体开发工作流。你说做什么，AI 决定怎么做。"
+description_ar: "سير عمل تطوير متعدد الوكلاء ذاتي التنسيق. أنت تحدد ماذا، والذكاء الاصطناعي يقرر كيف."
+description_ms: "Aliran kerja pembangunan berbilang ejen yang mengorkestrasi sendiri. Anda tentukan APA, AI menentukan BAGAIMANA."
+description_vi: "Quy trình phát triển đa agent tự điều phối. Bạn nói CÁI GÌ, AI quyết định LÀM THẾ NÀO."
 metadata:
   clawdbot:
     emoji: "🚀"

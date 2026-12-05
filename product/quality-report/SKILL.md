@@ -1,6 +1,10 @@
 ---
 name: quality-report
 description: Generates quality daily, weekly, or monthly reports from key figures and events. Outputs both Excel and PPT (or content for both). If the user has no data, generates realistic mock data. Use for 品质日报/周报/月报, quality KPI summaries, or management quality reports.
+description_en: "Generates quality daily, weekly, or monthly reports from key figures and events. Outputs both Excel and PPT (or content for both). If the user has no data, generates realistic mock data. Use for quality daily/weekly/monthly reports, quality KPI summaries, or management quality reports."
+description_ar: "يُنشئ تقارير يومية أو أسبوعية أو شهرية عالية الجودة من الشخصيات والأحداث الرئيسية. إخراج كلاً من Excel وPPT (أو محتوى لكليهما). إذا لم يكن لدى المستخدم أي بيانات، فسيتم إنشاء بيانات وهمية واقعية. يُستخدم للحصول على تقارير يومية/أسبوعية/شهرية عالية الجودة، أو ملخصات مؤشرات الأداء الرئيسية عالية الجودة، أو تقارير جودة الإدارة."
+description_ms: "Menjana laporan harian, mingguan, atau bulanan berkualiti daripada angka dan peristiwa utama. Menghasilkan kedua-dua Excel dan PPT (atau kandungan untuk kedua-duanya). Jika pengguna tiada data, menjana data olok-olok yang realistik. Gunakan untuk laporan kualiti harian/mingguan/bulanan, ringkasan KPI kualiti, atau laporan kualiti pengurusan."
+description_vi: "Tạo báo cáo chất lượng hàng ngày, hàng tuần hoặc hàng tháng từ các số liệu và sự kiện chính. Xuất cả Excel và PPT (hoặc nội dung cho cả hai). Nếu người dùng không có dữ liệu, tạo dữ liệu mô phỏng thực tế. Dùng cho báo cáo chất lượng ngày/tuần/tháng, tóm tắt KPI chất lượng hoặc báo cáo chất lượng cho ban quản lý."
 triggers:
   - quality daily report
   - quality weekly report

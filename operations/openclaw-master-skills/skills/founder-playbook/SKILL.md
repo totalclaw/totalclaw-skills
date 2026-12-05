@@ -1,6 +1,13 @@
 ---
 name: founder-playbook
 description: Decision validation and thinking frameworks for startup founders. Use when you need to pressure-test a decision, validate your next steps, think through strategic options, or sanity-check your approach. Triggers on phrases like "should I", "help me think through", "is this the right move", "validate my thinking", "what am I missing". Covers fundraising, customer development, runway management, prioritization, and crypto/web3 founder challenges.
+description_zh: "面向初创公司创始人的决策验证和思考框架。当你需要对决策进行压力测试、验证下一步行动、梳理战略选项或检查你的方法是否合理时使用。触发短语如“我应该”、“帮我理清思路”、“这是正确的举措吗”、“验证我的想法”、“我遗漏了什么”。涵盖融资、客户开发、资金跑道管理、优先级排序以及加密/web3 创始人挑战。"
+description_ar: >-
+  أطر التحقق من القرارات والتفكير لمؤسسي الشركات الناشئة. استخدمه عندما تحتاج إلى اختبار قرار ما، أو التحقق من خطواتك التالية، أو التفكير في خيارات استراتيجية، أو مراجعة نهجك. يُفعَّل عند عبارات مثل "هل ينبغي لي"، "ساعدني في التفكير"، "هل هذه الخطوة الصحيحة"، "تحقق من تفكيري"، "ما الذي يغيب عني". يغطي جمع التمويل، وتطوير العملاء، وإدارة السيولة، وتحديد الأولويات، وتحديات مؤسسي العملات المشفرة/Web3.
+description_ms: >-
+  Rangka kerja pengesahan keputusan dan pemikiran untuk pengasas permulaan. Gunakan apabila anda perlu menguji keputusan, mengesahkan langkah seterusnya, memikirkan pilihan strategik atau menyemak pendekatan anda. Pencetus pada frasa seperti "patutkah saya", "bantu saya fikirkan", "adakah ini langkah yang betul", "sahkan pemikiran saya", "apa yang saya terlepas". Meliputi pengumpulan dana, pembangunan pelanggan, pengurusan runway, keutamaan dan cabaran pengasas kripto/web3.
+description_vi: >-
+  Khung xác thực quyết định và tư duy cho nhà sáng lập startup. Dùng khi bạn cần kiểm tra áp lực một quyết định, xác thực bước tiếp theo, suy nghĩ về các lựa chọn chiến lược hoặc kiểm tra cách tiếp cận của mình. Kích hoạt khi gặp các cụm như "tôi có nên", "giúp tôi suy nghĩ", "đây có phải bước đi đúng", "xác thực suy nghĩ của tôi", "tôi đang thiếu gì". Bao gồm gọi vốn, phát triển khách hàng, quản lý runway, ưu tiên hóa và thách thức của nhà sáng lập crypto/web3.
 ---
 
 # Founder Playbook

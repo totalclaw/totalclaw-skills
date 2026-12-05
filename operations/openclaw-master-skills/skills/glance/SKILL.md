@@ -1,6 +1,10 @@
 ---
 name: glance
 description: "Create, update, and manage Glance dashboard widgets. Use when user wants to: add something to their dashboard, create a widget, track data visually, show metrics/stats, display API data, or monitor usage."
+description_zh: "创建、更新和管理 Glance 仪表板小部件。当用户想要：向仪表板添加内容、创建小部件、可视化跟踪数据、显示指标/统计、展示 API 数据或监控使用情况时使用。"
+description_ar: "أنشئ أدوات واجهة Glance وحدّثها وأدرها. استخدمها عندما يريد المستخدم: إضافة شيء إلى لوحة معلوماته، أو إنشاء أداة، أو تتبع البيانات بصريًا، أو عرض المقاييس/الإحصاءات، أو عرض بيانات API، أو مراقبة الاستخدام."
+description_ms: "Cipta, kemas kini, dan urus widget papan pemuka Glance. Gunakan apabila pengguna mahu: menambah sesuatu pada papan pemuka mereka, mencipta widget, menjejak data secara visual, memaparkan metrik/statistik, memaparkan data API, atau memantau penggunaan."
+description_vi: "Tạo, cập nhật và quản lý widget bảng điều khiển Glance. Dùng khi người dùng muốn: thêm thứ gì đó vào bảng điều khiển, tạo widget, theo dõi dữ liệu trực quan, hiển thị số liệu/thống kê, hiển thị dữ liệu API hoặc giám sát mức sử dụng."
 metadata:
   openclaw:
     emoji: "🖥️"

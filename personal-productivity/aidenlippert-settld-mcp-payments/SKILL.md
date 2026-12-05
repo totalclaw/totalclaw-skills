@@ -1,6 +1,10 @@
 ---
 name: settld-mcp-payments
 description: 将 OpenClaw 代理连接到 Settld MCP，以进行付费工具调用，并具有报价绑定授权和可验证收据。
+description_en: "Connect OpenClaw agent to Settld MCP for paid tool calls with quote binding authorization and verifiable receipts."
+description_ar: "قم بتوصيل وكيل OpenClaw بـ Settld MCP لاستدعاءات الأدوات المدفوعة مع تفويض ملزم بعرض الأسعار وإيصالات يمكن التحقق منها."
+description_ms: "Sambungkan ejen OpenClaw ke Settld MCP untuk panggilan alat berbayar dengan kebenaran terikat sebut harga dan resit yang boleh disahkan."
+description_vi: "Kết nối tác nhân OpenClaw với Settld MCP để gọi công cụ trả phí, với ủy quyền ràng buộc báo giá và biên lai có thể xác minh."
 version: 0.1.0
 author: Settld
 ---

@@ -1,6 +1,10 @@
 ---
 name: hannah-elena-client
 description: 连接来自 Serviceplan 的 Hannah 和 Elena 代理——专门负责营销研究和运营规划的人工智能同事。通过电子邮件或 OpenAI 兼容的 API 访问。
+description_en: "Connect with Hannah and Elena agents from Serviceplan – AI colleagues who specialize in marketing research and operational planning. Access via email or OpenAI compatible API."
+description_ar: "تواصل مع وكلاء Hannah وElena من Serviceplan - زملاء الذكاء الاصطناعي المتخصصين في أبحاث التسويق والتخطيط التشغيلي. الوصول عبر البريد الإلكتروني أو OpenAI المتوافق API."
+description_ms: "Sambung ke ejen Hannah dan Elena daripada Serviceplan—rakan sekerja AI khusus untuk penyelidikan pemasaran dan perancangan operasi. Akses melalui e-mel atau API serasi OpenAI."
+description_vi: "Kết nối với đại lý Hannah và Elena từ Serviceplan—đồng nghiệp AI chuyên về nghiên cứu tiếp thị và lập kế hoạch vận hành. Truy cập qua email hoặc OpenAI tương thích API."
 homepage: https://sumike.ai
 user-invocable: true
 metadata: {"openclaw": {"requires": {"env": ["HANNAH_API_KEY", "ELENA_API_KEY"]}, "primaryEnv": "HANNAH_API_KEY", "emoji": "🤝"}}

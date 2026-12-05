@@ -1,6 +1,10 @@
 ---
 name: review
 description: 分析自动记忆中的晋升候选人、陈旧条目、整合机会和健康指标。
+description_en: "Analyze promotion candidates, stale entries, integration opportunities, and health indicators in automatic Memory."
+description_ar: "قم بتحليل المرشحين للترقية، والإدخالات القديمة، وفرص التكامل، والمؤشرات الصحية تلقائيًا الذاكرة."
+description_ms: "Analisis calon kenaikan pangkat, entri lapuk, peluang penyatuan dan metrik kesihatan dalam Memori automatik."
+description_vi: "Phân tích ứng viên thăng tiến, mục lỗi thời, cơ hội hợp nhất và chỉ số sức khỏe trong Bộ nhớ tự động."
 command: /si:review
 ---
 

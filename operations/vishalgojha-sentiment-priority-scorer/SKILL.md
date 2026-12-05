@@ -2,6 +2,10 @@
 name: sentiment-priority-scorer
 description: |
   使用情绪、紧迫性、意图、新近度和记录类型对标准化房地产销售线索进行评分，以生成确定性优先级排名和 P1-P3 存储桶。当用户要求对热门线索进行优先级排序、对回调队列进行排名或对后续进行分类而不执行写入或出站发送时使用。推荐链：印度位置标准化器，然后是情绪优先评分器，然后是摘要生成器和行动建议器。
+description_en: "Score standardized real estate sales leads using sentiment, urgency, intent, recency, and record type to generate deterministic priority rankings and P1-P3 buckets. Use when the user asks to prioritize hot leads, rank a callback queue, or triage follow-ups without performing writes or outbound sends. Recommended chain: India location normalizer, then sentiment priority scorer, then summary generator and action recommender."
+description_ar: "قيّم عملاء المبيعات العقارية الموحدين باستخدام المشاعر والإلحاح والنية والحداثة ونوع السجل لإنشاء ترتيب أولوية حتمي ومجموعات P1-P3. استخدمه عندما يطلب المستخدم ترتيب أولويات العملاء المحتملين النشطين أو ترتيب قائمة الانتظار للمكالمات أو تصنيف المتابعات دون تنفيذ كتابات أو إرسال خارجي. سلسلة التوصية: موحّد المواقع الهندي، ثم مُقيّم أولوية المشاعر، ثم مُنشئ الملخص ومقترح الإجراءات."
+description_ms: "Skor petunjuk jualan hartanah ternormal menggunakan sentimen, kesegeraan, niat, kebaharuan dan jenis rekod untuk menghasilkan kedudukan keutamaan deterministik dan baldi P1-P3. Gunakan apabila pengguna meminta keutamaan petunjuk hangat, kedudukan baris gilir panggilan balik atau klasifikasi susulan tanpa melakukan penulisan atau penghantaran keluar. Rantaian disyorkan: penormal lokasi India, kemudian penskor keutamaan sentimen, kemudian penjana ringkasan dan pencadang tindakan."
+description_vi: "Chấm điểm khách hàng tiềm năng bất động sản đã chuẩn hóa bằng cảm xúc, mức độ khẩn cấp, ý định, độ mới và loại bản ghi để tạo xếp hạng ưu tiên xác định và nhóm P1-P3. Sử dụng khi người dùng yêu cầu ưu tiên khách hàng tiềm năng nóng, xếp hạng hàng đợi gọi lại hoặc phân loại theo dõi mà không thực hiện ghi hoặc gửi đi. Chuỗi đề xuất: chuẩn hóa vị trí Ấn Độ, sau đó chấm điểm ưu tiên cảm xúc, sau đó tạo tóm tắt và đề xuất hành động."
 
 ---
 

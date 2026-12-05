@@ -5,6 +5,10 @@ description: |
   在以下情况下使用：(1) 用户想要部署构建的前端项目，(2) 需要将静态文件（dist/build/out/public）上传到 IPFS，(3) 请求已部署站点的预览 URL。
   支持：Vite、React、Vue、Next.js、Angular、Create React App 和静态站点。
   输出：成功上传后的预览 URL (https://pinme.eth.limo/#/preview/*)。
+description_en: "Use PinMe CLI to deploy static websites to IPFS with a single command. Use when: (1) the user wants to deploy a built frontend project, (2) static files (dist/build/out/public) need to be uploaded to IPFS, (3) a preview URL of the deployed site is requested. Supports: Vite, React, Vue, Next.js, Angular, Create React App, and static sites. Output: preview URL after successful upload (https://pinme.eth.limo/#/preview/*)."
+description_ar: "استخدم PinMe CLI لنشر موقع ويب ثابت على IPFS بأمر واحد. استخدمه عندما: (1) يريد المستخدم نشر مشروع واجهة أمامية مبني، (2) تحتاج إلى رفع ملفات ثابتة (dist/build/out/public) إلى IPFS، (3) طلب معاينة URL لموقع منشور. يدعم: Vite وReact و Vue وNext.js وAngular وCreate React App والمواقع الثابتة. المخرجات: معاينة URL بعد الرفع الناجح (https://pinme.eth.limo/#/preview/*)."
+description_ms: "Gunakan PinMe CLI untuk menggunakan laman web statik ke IPFS dengan satu arahan. Gunakan apabila: (1) pengguna ingin menggunakan projek frontend yang telah dibina, (2) perlu memuat naik fail statik (dist/build/out/public) ke IPFS, (3) meminta pratonton URL laman yang telah digunakan. Sokongan: Vite, React, Vue, Next.js, Angular, Create React App dan laman statik. Output: pratonton URL selepas muat naik berjaya (https://pinme.eth.limo/#/preview/*)."
+description_vi: "Dùng PinMe CLI để triển khai trang web tĩnh lên IPFS bằng một lệnh duy nhất. Dùng khi: (1) người dùng muốn triển khai dự án frontend đã build, (2) cần tải tệp tĩnh (dist/build/out/public) lên IPFS, (3) yêu cầu xem trước URL của trang đã triển khai. Hỗ trợ: Vite, React, Vue, Next.js, Angular, Create React App và trang tĩnh. Đầu ra: xem trước URL (https://pinme.eth.limo/#/preview/*)) sau khi tải lên thành công."
 
 ---
 

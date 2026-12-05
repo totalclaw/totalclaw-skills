@@ -1,6 +1,10 @@
 ---
 name: twit-mcp
 description: 通过 x402 小额支付实时 X/Twitter 数据和写入操作。获取文章、推文、用户、列表和社区 - 发布推文、点赞、转发、添加书签、关注 - 按 USDC on Base 请求付费。无需 API 密钥。
+description_en: "Real-time X/Twitter data and write operations via x402 micropayments. Get articles, tweets, users, lists and communities - Tweet, Like, Retweet, Bookmark, Follow - Pay per USDC on Base request. No API key is required."
+description_ar: "بيانات X/Twitter في الوقت الفعلي وكتابة العمليات عبر عمليات الدفع الصغيرة x402. احصل على المقالات والتغريدات والمستخدمين والقوائم والمجتمعات - التغريد، الإعجاب، إعادة التغريد، الإشارة المرجعية، المتابعة - الدفع لكل USDC بناءً على الطلب الأساسي. لا يلزم وجود مفتاح API."
+description_ms: "Data X/Twitter masa nyata dan operasi tulis melalui pembayaran mikro x402. Dapatkan artikel, tweet, pengguna, senarai dan komuniti - siarkan tweet, suka, siarkan semula, tambah penanda buku, ikut - bayar setiap permintaan dengan USDC on Base. Tiada kunci API diperlukan."
+description_vi: "Dữ liệu X/Twitter thời gian thực và thao tác ghi qua vi thanh toán x402. Lấy bài viết, tweet, người dùng, danh sách và cộng đồng - đăng tweet, thích, đăng lại, thêm dấu trang, theo dõi - trả phí theo yêu cầu bằng USDC on Base. Không cần khóa API."
 version: 1.4.1
 homepage: https://twit.sh
 metadata:

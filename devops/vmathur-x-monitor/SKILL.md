@@ -1,6 +1,10 @@
 ---
 name: x-monitor
 description: 监控特定的 X/Twitter 帐户并按照可配置的时间表显示值得注意的推文。过滤有关技术和趋势的高价值内容，排除政治愤怒诱饵。当用户想要管理其 X 帐户列表、运行手动检查或更新过滤条件时使用。
+description_en: "Monitor specific X/Twitter accounts and display noteworthy tweets on a configurable schedule. Filter high-value content about technology and trends, and exclude political outrage bait. Used when users want to manage their X account list, run manual checks, or update filters."
+description_ar: "مراقبة حسابات X/Twitter محددة وعرض التغريدات الجديرة بالملاحظة وفقًا لجدول زمني قابل للتكوين. تصفية المحتوى عالي القيمة حول التكنولوجيا والاتجاهات، واستبعاد طعم الغضب السياسي. يُستخدم عندما يريد المستخدمون إدارة قائمة حسابات X الخاصة بهم، أو إجراء عمليات فحص يدوية، أو تحديث عوامل التصفية."
+description_ms: "Pantau akaun X/Twitter tertentu dan paparkan tweet penting mengikut jadual boleh dikonfigurasi. Tapis kandungan bernilai tinggi tentang teknologi dan trend, kecualikan umpanan kemarahan politik. Gunakan apabila pengguna ingin mengurus senarai akaun X mereka, menjalankan semakan manual atau mengemas kini syarat penapisan."
+description_vi: "Theo dõi các tài khoản X/Twitter cụ thể và hiển thị các tweet đáng chú ý theo lịch có thể cấu hình. Lọc nội dung giá trị cao về công nghệ và xu hướng, loại trừ mồi nhử phẫn nộ chính trị. Dùng khi người dùng muốn quản lý danh sách tài khoản X, chạy kiểm tra thủ công hoặc cập nhật điều kiện lọc."
 
 ---
 

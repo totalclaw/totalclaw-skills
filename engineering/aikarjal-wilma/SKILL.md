@@ -2,6 +2,14 @@
 name: wilma
 version: 1.4.1
 description: 通过人工智能代理访问芬兰威尔玛学校系统。通过 wilma CLI 获取日程安排、作业、考试、成绩、消息和新闻。从“wilma Summary --json”开始获取完整的每日简报，或使用单独的命令深入了解特定数据。
+description_en: >-
+  Access the Finnish school system in Wilma through an artificial intelligence agent. Get schedules, assignments, exams, grades, news and news with wilma CLI. Get the full daily summary starting with "wilma Summary --json", or use individual commands to drill down into specific data.
+description_ar: >-
+  قم بالوصول إلى النظام المدرسي الفنلندي في ويلما من خلال وكيل الذكاء الاصطناعي. احصل على الجداول الزمنية والواجبات والامتحانات والدرجات والأخبار والأخبار مع ويلما CLI. احصل على الملخص اليومي الكامل بدءًا من "wilma Summary --json"، أو استخدم أوامر فردية للتعمق في بيانات محددة.
+description_ms: >-
+  Akses sistem sekolah Wilma Finland melalui ejen AI. Dapatkan jadual, kerja rumah, peperiksaan, gred, mesej dan berita melalui wilma CLI. Mulakan dengan "wilma Summary --json" untuk taklimat harian penuh, atau gunakan arahan berasingan untuk menyelami data tertentu.
+description_vi: >-
+  Truy cập hệ thống trường học Wilma của Phần Lan thông qua tác nhân AI. Lấy lịch trình, bài tập, bài kiểm tra, điểm số, tin nhắn và tin tức qua wilma CLI. Bắt đầu với "wilma Summary --json" để nhận bản tóm tắt hàng ngày đầy đủ, hoặc dùng lệnh riêng để xem chi tiết dữ liệu cụ thể.
 metadata:
   {
     "openclaw":

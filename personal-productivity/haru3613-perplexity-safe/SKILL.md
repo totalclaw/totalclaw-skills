@@ -1,6 +1,10 @@
 ---
 name: perplexity
 description: 使用 Perplexity API 进行基于网络的 AI 搜索。当用户需要包含来源引文、有关当前事件的事实查询或研究式答案的最新信息时使用。当用户提及 Perplexity 或需要带有参考的最新信息时默认。
+description_en: "Web-based AI search using Perplexity API. Use when users need up-to-date information with source citations, factual queries about current events, or research-based answers. Default when the user mentions Perplexity or needs the latest information with a reference."
+description_ar: "بحث الذكاء الاصطناعي على الويب باستخدام Perplexity API. يُستخدم عندما يحتاج المستخدمون إلى معلومات محدثة مع اقتباسات من المصدر، أو استعلامات واقعية حول الأحداث الجارية، أو إجابات قائمة على الأبحاث. الافتراضي عندما يذكر المستخدم الحيرة أو يحتاج إلى أحدث المعلومات مع مرجع."
+description_ms: "Gunakan Perplexity API untuk carian AI berasaskan web. Gunakan apabila pengguna memerlukan maklumat terkini dengan petikan sumber, pertanyaan fakta tentang peristiwa semasa atau jawapan gaya penyelidikan. Lalai apabila pengguna menyebut Perplexity atau memerlukan maklumat terkini dengan rujukan."
+description_vi: "Tìm kiếm AI dựa trên web bằng Perplexity API. Dùng khi người dùng cần thông tin cập nhật kèm trích dẫn nguồn, truy vấn thực tế về sự kiện hiện tại hoặc câu trả lời kiểu nghiên cứu. Mặc định khi người dùng nhắc đến Perplexity hoặc cần thông tin mới nhất kèm tham chiếu."
 
 ---
 

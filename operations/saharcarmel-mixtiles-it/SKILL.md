@@ -1,6 +1,14 @@
 ---
 name: mixtiles-it
 description: 将照片发送至 Mixtiles 以订购墙砖。当用户转发/发送照片并希望将其作为 Mixtile 订购、将其添加到 Mixtiles 购物车或说“混合此图块”、“将其设为图块”或类似命令时使用。还处理图像 URL。
+description_en: >-
+  Send photos to Mixtiles to order wall tiles. Used when a user forwards/sends a photo and wants to order it as a Mixtile, add it to the Mixtiles cart, or say "Mix this tile", "Make this a tile" or similar commands. Also handles image URL.
+description_ar: >-
+  أرسل الصور إلى Mixtiles لطلب بلاط الجدران. يتم استخدامه عندما يقوم المستخدم بإعادة توجيه/إرسال صورة ويريد طلبها كقطعة Mixtile، أو إضافتها إلى عربة Mixtiles، أو قول "امزج هذا المربع"، أو "اجعل هذا مربعًا" أو أوامر مشابهة. يتعامل أيضًا مع الصورة URL.
+description_ms: >-
+  Hantar foto ke Mixtiles untuk memesan jubin dinding. Gunakan apabila pengguna memajukan/menghantar foto dan ingin memesannya sebagai Mixtile, menambahkannya ke troli Mixtiles, atau menyebut "campur jubin ini", "jadikan ia jubin" atau arahan serupa. Turut mengendalikan imej URL.
+description_vi: >-
+  Gửi ảnh đến Mixtiles để đặt gạch tường. Dùng khi người dùng chuyển tiếp/gửi ảnh và muốn đặt làm Mixtile, thêm vào giỏ hàng Mixtiles, hoặc nói "trộn gạch này", "đặt làm gạch" hay lệnh tương tự. Cũng xử lý hình ảnh URL.
 
 ---
 

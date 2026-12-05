@@ -1,6 +1,10 @@
 ---
 name: openclaw-youtube
 description: YouTube SERP 寻找代理商。搜索排名靠前的视频、频道和趋势，以进行内容研究和竞争对手跟踪。
+description_en: "YouTube SERP Looking for an Agency. Search top-ranking videos, channels, and trends for content research and competitor tracking."
+description_ar: "YouTube SERP تبحث عن وكالة. ابحث عن مقاطع الفيديو والقنوات والاتجاهات ذات التصنيف الأعلى لأبحاث المحتوى وتتبع المنافسين."
+description_ms: "YouTube SERP untuk mencari ejen. Cari video, saluran dan trend kedudukan teratas untuk penyelidikan kandungan dan pemantauan pesaing."
+description_vi: "Tìm kiếm đại lý trên YouTube SERP. Xếp hạng video, kênh và xu hướng hàng đầu để nghiên cứu nội dung và theo dõi đối thủ cạnh tranh."
 homepage: https://openclaw.ai
 metadata: {"openclaw":{"emoji":"📺","requires":{"bins":["curl","python3"],"env":["AISA_API_KEY"]},"primaryEnv":"AISA_API_KEY"}}
 ---

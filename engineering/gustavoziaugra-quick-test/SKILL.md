@@ -1,6 +1,10 @@
 ---
 name: quick-test
 description: 快速系统测试以验证 OpenClaw 环境。带有输出验证的简单命令执行。当测试 OpenClaw 是否正常工作、验证命令执行或需要运行简单命令时使用。非常适合调试或确认系统状态。
+description_en: "Quick system test to verify OpenClaw environment. Simple command execution with output validation. Use when testing whether OpenClaw is working properly, verifying command execution, or when you need to run a simple command. Great for debugging or confirming system status."
+description_ar: "اختبار سريع للنظام للتحقق من بيئة OpenClaw. تنفيذ أمر بسيط مع التحقق من صحة الإخراج. يُستخدم عند اختبار ما إذا كان OpenClaw يعمل بشكل صحيح، أو التحقق من تنفيذ الأمر، أو عندما تحتاج إلى تشغيل أمر بسيط. عظيم لتصحيح الأخطاء أو تأكيد حالة النظام."
+description_ms: "Ujian sistem pantas untuk mengesahkan persekitaran OpenClaw. Pelaksanaan arahan mudah dengan pengesahan output. Gunakan apabila menguji sama ada OpenClaw berfungsi, mengesahkan pelaksanaan arahan atau perlu menjalankan arahan mudah. Sangat sesuai untuk nyahpepijat atau mengesahkan status sistem."
+description_vi: "Kiểm tra hệ thống nhanh để xác minh môi trường OpenClaw. Thực thi lệnh đơn giản với xác minh đầu ra. Dùng khi kiểm tra OpenClaw có hoạt động bình thường không, xác minh thực thi lệnh hoặc cần chạy lệnh đơn giản. Rất phù hợp để gỡ lỗi hoặc xác nhận trạng thái hệ thống."
 
 ---
 

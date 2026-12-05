@@ -3,6 +3,10 @@ name: anyskill
 version: 2.0.0
 description: |
   AnySkill — 您的私人技能云。从 GitHub 支持的存储库管理、同步和动态加载代理技能。通过自然语言搜索云技能、按需自动加载提示、上传分享自定义技能、批量安装技能包。适用于 OpenClaw、Antigravity、Claude Code 和 Cursor。
+description_en: "AnySkill — your private skill cloud. Manage, sync, and dynamically load agent skills from a repository backed by GitHub. Search cloud skills via natural language, auto-load prompts on demand, upload and share custom skills, and batch-install skill packs. Works with OpenClaw, Antigravity, Claude Code, and Cursor."
+description_ar: "AnySkill — سحابة مهاراتك الخاصة. إدارة مهارات الوكلاء ومزامنتها وتحميلها ديناميكيًا من مستودعات مدعومة بـ GitHub. ابحث عن مهارات السحابة باللغة الطبيعية، وحمّل المطالبات تلقائيًا عند الطلب، وارفع وشارك مهارات مخصصة، وثبّت حزم المهارات دفعةً واحدة. متوافق مع OpenClaw وAntigravity و Claude Code وCursor."
+description_ms: "AnySkill — Kemahiran peribadi anda. Urus, segerakkan dan muat secara dinamik Kemahiran ejen daripada repositori yang disokong GitHub. Cari Kemahiran melalui bahasa semula jadi, muat automatik prompt atas permintaan, muat naik dan kongsi Kemahiran tersuai, pasang pakej Kemahiran secara pukal. Serasi dengan OpenClaw, Antigravity, Claude Code dan Cursor."
+description_vi: "AnySkill — đám mây Kỹ năng riêng của bạn. Quản lý, đồng bộ và tải động các Kỹ năng tác nhân từ kho lưu trữ được hỗ trợ bởi GitHub. Tìm kiếm Kỹ năng đám mây bằng ngôn ngữ tự nhiên, tự động tải lời nhắc theo nhu cầu, tải lên chia sẻ Kỹ năng tùy chỉnh, cài đặt hàng loạt gói Kỹ năng. Hoạt động với OpenClaw, Antigravity, Claude Code và Cursor."
 metadata:
   openclaw:
     requires:

@@ -2,6 +2,10 @@
 name: Golden Master
 version: 1.0.3
 description: 跟踪文件之间的真实来源关系 - 了解派生内容何时变得过时。
+description_en: "Track true source relationships between files - Know when derived content becomes obsolete."
+description_ar: "تتبع علاقات المصدر الحقيقية بين الملفات - تعرف على الوقت الذي يصبح فيه المحتوى المشتق قديمًا."
+description_ms: "Jejak hubungan sumber sebenar antara fail - ketahui bila kandungan terbitan menjadi lapuk."
+description_vi: "Theo dõi quan hệ nguồn thực giữa các tệp - biết khi nào nội dung dẫn xuất trở nên lỗi thời."
 homepage: https://github.com/live-neon/skills/tree/main/pbd/golden-master
 user-invocable: true
 emoji: 🏆

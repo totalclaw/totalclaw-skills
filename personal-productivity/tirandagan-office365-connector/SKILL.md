@@ -2,6 +2,10 @@
 name: office365-connector
 description: |
   Office 365 / Outlook 连接器，用于使用弹性 OAuth 身份验证的电子邮件（读/发送）、日历（读/写）和联系人（读/写）。现在提供多帐户支持！通过一项技能管理多个 Microsoft 365 身份。解决连接 Office 365 电子邮件、日历和联系人的困难。使用 Microsoft Graph API 和全面的 Azure 应用程序注册设置指南。非常适合从 OpenClaw 访问 Microsoft 365/Outlook 数据。
+description_en: "Office 365 / Outlook connector for email (read/send), calendar (read/write), and contacts (read/write) using resilient OAuth authentication. Multi-account support now available! Manage multiple Microsoft 365 identities through one Skill. Solves the difficulty of connecting Office 365 email, calendar, and contacts. Uses Microsoft Graph API and a comprehensive Azure app registration setup guide. Ideal for accessing Microsoft 365/Outlook data from OpenClaw."
+description_ar: "موصل Office 365 / Outlook للبريد الإلكتروني (قراءة/إرسال) والتقويم (قراءة/كتابة) وجهات الاتصال (قراءة/كتابة) باستخدام مصادقة OAuth المرنة. دعم متعدد الحسابات متاح الآن! إدارة هويات Microsoft 365 متعددة عبر مهارة واحدة. حل صعوبات الاتصال ببريد Office 365 الإلكتروني والتقويم وجهات الاتصال. باستخدام Microsoft Graph API ودليل شامل لإعداد تسجيل تطبيق Azure. مثالي للوصول إلى بيانات Microsoft 365/Outlook من OpenClaw."
+description_ms: "Penyambung Office 365 / Outlook untuk e-mel (baca/hantar), kalendar (baca/tulis) dan kenalan (baca/tulis) menggunakan pengesahan identiti anjal OAuth. Kini menyokong berbilang akaun! Urus berbilang identiti Microsoft 365 melalui satu Kemahiran. Selesaikan kesukaran menyambung e-mel, kalendar dan kenalan Office 365. Gunakan Microsoft Graph API dan panduan pendaftaran aplikasi Azure yang menyeluruh Tetapan. Sangat sesuai untuk mengakses data Microsoft 365/Outlook dari OpenClaw."
+description_vi: "Trình kết nối Office 365 / Outlook dùng cho email (đọc/gửi), lịch (đọc/ghi) và danh bạ (đọc/ghi) với xác thực danh tính linh hoạt OAuth. Hiện hỗ trợ nhiều tài khoản! Quản lý nhiều danh tính Microsoft 365 qua một Kỹ năng. Giải quyết khó khăn khi kết nối email, lịch và danh bạ Office 365. Sử dụng Microsoft Graph API và hướng dẫn đăng ký ứng dụng Azure toàn diện Cài đặt. Rất phù hợp để truy cập dữ liệu Microsoft 365/Outlook từ OpenClaw."
 
 ---
 

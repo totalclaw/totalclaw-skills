@@ -1,6 +1,10 @@
 ---
 name: roadmap-communicator
 description: 在为高管、工程团队和客户准备路线图叙述、发行说明、变更日志或利益相关者更新时使用。
+description_en: "Use when preparing roadmap narratives, release notes, change logs, or stakeholder updates for executives, engineering teams, and customers."
+description_ar: "يُستخدم عند إعداد سرد خارطة الطريق أو ملاحظات الإصدار أو سجلات التغيير أو تحديثات أصحاب المصلحة للمديرين التنفيذيين والفرق الهندسية والعملاء."
+description_ms: "Gunakan semasa menyediakan naratif peta jalan, nota keluaran, log perubahan atau kemas kini pihak berkepentingan untuk eksekutif, pasukan kejuruteraan dan pelanggan."
+description_vi: "Dùng khi chuẩn bị tường thuật lộ trình, ghi chú phát hành, nhật ký thay đổi hoặc cập nhật cho các bên liên quan dành cho lãnh đạo, nhóm kỹ thuật và khách hàng."
 
 ---
 

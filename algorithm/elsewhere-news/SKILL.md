@@ -2,6 +2,10 @@
 name: elsewhere-news
 version: 1.6.0
 description: 浏览和阅读来自 Elsewhere (elsewhere.news) 的文章和播客，这是一个媒体平台，提供来自中国科技和创业生态系统的原创、第一手故事。
+description_en: "Browse and read articles and podcasts from Elsewhere (elsewhere.news), a media platform that delivers original, first-hand stories from China’s tech and startup ecosystem."
+description_ar: "تصفح واقرأ المقالات والبودكاست من Elsewhere (elsewhere.news)، وهي منصة إعلامية تقدم قصصًا أصلية ومباشرة من النظام البيئي للتكنولوجيا والشركات الناشئة في الصين."
+description_ms: "Layari dan baca artikel serta podcast daripada Elsewhere (elsewhere.news), platform media yang menawarkan cerita asli dan tangan pertama daripada ekosistem teknologi dan keusahawanan China."
+description_vi: "Duyệt và đọc các bài viết và podcast từ Elsewhere (elsewhere.news), một nền tảng truyền thông cung cấp những câu chuyện gốc, trực tiếp từ hệ sinh thái công nghệ và khởi nghiệp Trung Quốc."
 user-invocable: true
 metadata: {"openclaw":{"emoji":"📖"}}
 ---

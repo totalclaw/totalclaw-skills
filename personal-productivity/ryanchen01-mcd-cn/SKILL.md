@@ -1,6 +1,10 @@
 ---
 name: mcd-cn
 description: 通过 mcd-cn CLI 查询麦当劳中国 MCP 服务器的活动日历、优惠券和自动领取。用于人性化的优惠券查找或脚本的 JSON 输出。
+description_en: "Use mcd-cn CLI to query the event calendar, coupons and automatic collection of McDonald's China MCP server. JSON output for human-friendly coupon lookups or scripts."
+description_ar: "استخدم mcd-cn CLI للاستعلام عن تقويم الأحداث والكوبونات والتحصيل التلقائي لخادم McDonald's China MCP. JSON إخراج لعمليات البحث عن الكوبونات أو البرامج النصية الملائمة للإنسان."
+description_ms: "Siasat kalendar acara, kupon dan penebusan automatik pelayan MCP McDonald's China melalui mcd-cn CLI. Untuk carian kupon mesra pengguna atau output JSON skrip."
+description_vi: "Truy vấn lịch sự kiện, phiếu giảm giá và tự động nhận phiếu trên máy chủ McDonald's Trung Quốc MCP qua mcd-cn CLI. Dùng cho tra cứu phiếu giảm giá thân thiện hoặc đầu ra JSON của script."
 homepage: https://github.com/ryanchen01/mcd-cn
 metadata: {"clawdbot":{"emoji":"🍟","requires":{"bins":["mcd-cn"],"env":["MCDCN_MCP_TOKEN"]},"primaryEnv":"MCDCN_MCP_TOKEN","install":[{"id":"brew","kind":"brew","formula":"ryanchen01/tap/mcd-cn","bins":["mcd-cn"],"label":"Install mcd-cn (brew)"}]}}
 

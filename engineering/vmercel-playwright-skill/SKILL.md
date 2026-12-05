@@ -2,6 +2,10 @@
 name: playwright-skill
 description: |
   使用 Playwright 完成浏览器自动化。自动检测开发服务器，将干净的测试脚本写入/tmp。测试页面、填写表单、截取屏幕截图、检查响应式设计、验证用户体验、测试登录流程、检查链接、自动执行任何浏览器任务。当用户想要测试网站、自动化浏览器交互、验证 Web 功能或执行任何基于浏览器的测试时使用。
+description_en: "Browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp. Test pages, fill forms, take screenshots, check responsive design, validate UX, test login flows, check links, automate any browser task. Use when the user wants to test websites, automate browser interactions, validate web functionality, or perform any browser-based testing."
+description_ar: "أكمل أتمتة المتصفح باستخدام Playwright. اكتشف خادم التطوير تلقائيًا واكتب نصوص اختبار نظيفة في /tmp. اختبر الصفحات واملأ النماذج والتقط لقطات الشاشة وتحقق من التصميم المتجاوب وتحقق من تجربة المستخدم واختبر تدفقات تسجيل الدخول وافحص الروابط ونفّذ أي مهمة متصفح. يُستخدم عندما يريد المستخدم اختبار موقع ويب أو أتمتة تفاعلات المتصفح أو التحقق من وظائف الويب أو تنفيذ أي اختبار قائم على المتصفح."
+description_ms: "Selesaikan automasi pelayar menggunakan Playwright. Kesan pelayan pembangunan secara automatik, tulis skrip ujian bersih ke /tmp. Uji halaman, isi borang, ambil tangkapan skrin, semak reka bentuk responsif, sahkan pengalaman pengguna, uji aliran log masuk, semak pautan, automasikan sebarang tugas pelayar. Gunakan apabila pengguna ingin menguji laman web, mengautomasikan interaksi pelayar, mengesahkan fungsi web atau menjalankan sebarang ujian berasaskan pelayar."
+description_vi: "Sử dụng Playwright để tự động hóa trình duyệt. Tự động phát hiện máy chủ phát triển, ghi script kiểm thử sạch vào /tmp. Kiểm thử trang, điền biểu mẫu, chụp ảnh màn hình, kiểm tra thiết kế đáp ứng, xác minh trải nghiệm người dùng, kiểm thử luồng đăng nhập, kiểm tra liên kết, tự động hóa mọi tác vụ trình duyệt. Sử dụng khi người dùng muốn kiểm thử trang web, tự động hóa tương tác trình duyệt, xác minh chức năng web hoặc thực hiện bất kỳ kiểm thử dựa trên trình duyệt nào."
 
 ---
 

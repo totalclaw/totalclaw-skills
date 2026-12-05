@@ -3,6 +3,10 @@ name: web-monitor
 version: 3.5.0
 description: |
   监控网页的变化、降价、库存情况和自定义条件。当用户要求观看/跟踪/监控 URL、获取有关价格变化的通知、检查商品是否有货或跟踪任何网站的更新时使用。还处理现有监视器的列表、删除、检查和报告。 v3 添加了更改摘要、视觉差异、价格比较、模板、JS 渲染和 webhooks。
+description_en: "Monitor web page changes, price drops, stock status, and custom conditions. Use when the user asks to watch/track/monitor URL, get notified about price changes, check whether an item is in stock, or track updates on any website. Also handles listing, deleting, checking, and reporting on existing monitors. v3 adds change summaries, visual diffs, price comparisons, templates, JS rendering, and webhooks."
+description_ar: "راقب تغييرات صفحات الويب وانخفاض الأسعار وتوفر المخزون والشروط المخصصة. استخدمه عندما يطلب المستخدم مشاهدة/تتبع/مراقبة URL، أو تلقي إشعارات بتغيرات الأسعار، أو التحقق من توفر منتج، أو تتبع تحديثات أي موقع ويب. يتعامل أيضًا مع سرد المراقبات الحالية وحذفها وفحصها وإعداد تقارير عنها. أضافت v3 ملخصات التغييرات والفروق البصرية ومقارنة الأسعار والقوالب وعرض JS وخطافات الويب."
+description_ms: "Pantau perubahan halaman web, penurunan harga, status stok dan syarat tersuai. Gunakan apabila pengguna meminta untuk menonton/menjejak/memantau URL, mendapat pemberitahuan tentang perubahan harga, menyemak sama ada item dalam stok atau menjejak kemas kini mana-mana laman web. Juga mengendalikan penyenaraian, pemadaman, semakan dan laporan pemantau sedia ada. v3 menambah ringkasan perubahan, perbezaan visual, perbandingan harga, templat, pemaparan JS dan webhooks."
+description_vi: "Theo dõi thay đổi trang web, giảm giá, tình trạng hàng tồn kho và điều kiện tùy chỉnh. Dùng khi người dùng yêu cầu xem/theo dõi/giám sát URL, nhận thông báo về thay đổi giá, kiểm tra hàng có sẵn hoặc theo dõi cập nhật trên bất kỳ trang web nào. Cũng xử lý việc liệt kê, xóa, kiểm tra và báo cáo các trình giám sát hiện có. v3 bổ sung tóm tắt thay đổi, khác biệt trực quan, so sánh giá, mẫu, kết xuất JS và webhook."
 metadata:
   {
     "openclaw":

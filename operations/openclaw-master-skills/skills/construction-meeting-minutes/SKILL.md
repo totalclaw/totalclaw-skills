@@ -1,6 +1,10 @@
 ---
 name: construction-meeting-minutes
 description: Generate structured construction meeting minutes from rough notes or voice transcription, with separated action items, decision tracking, and contractual flagging.
+description_zh: "从粗略笔记或语音转录中生成结构化的建筑会议纪要，包含分离的行动项、决策跟踪和合同标记。"
+description_ar: "إنشاء محاضر اجتماعات بناء منظمة من ملاحظات أولية أو نسخ صوتي، مع فصل بنود العمل وتتبع القرارات ووضع علامات على المسائل التعاقدية."
+description_ms: "Hasilkan minit mesyuarat pembinaan berstruktur daripada nota kasar atau transkripsi suara, dengan item tindakan berasingan, penjejakan keputusan dan penandaan kontraktual."
+description_vi: "Tạo biên bản cuộc họp xây dựng có cấu trúc từ ghi chú thô hoặc bản ghi âm giọng nói, với các mục hành động được tách riêng, theo dõi quyết định và đánh dấu hợp đồng."
 version: 1.0.0
 tags: [construction, meeting-minutes, project-governance, documentation, actions]
 ---

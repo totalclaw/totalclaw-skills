@@ -5,6 +5,14 @@ description: |
   查找新闻文章，或查找当前信息。通过 Vincent 信用系统按次付费。
   触发“搜索网络”、“网络搜索”、“勇敢搜索”、“搜索新闻”、“查找信息”、
   “查找”、“时事”。
+description_en: >-
+  Web and news search powered by Brave Search. Use this Skill when the user wants to search the web, find news articles, or look up current information. Pay-per-use via the Vincent credit system. Triggers "search the web", "web search", "brave search", "search news", "find information", "look up", "current events".
+description_ar: >-
+  بحث الويب والأخبار بدعم من Brave Search. استخدم هذه المهارة عندما يريد المستخدم البحث في الويب، أو العثور على مقالات إخبارية، أو البحث عن معلومات حالية. الدفع لكل استخدام عبر نظام رصيد Vincent. تُفعَّل بعبارات مثل "ابحث في الويب" و"بحث الويب" و"بحث Brave" و"ابحث عن أخبار" و"ابحث عن معلومات" و"ابحث" و"الأحداث الجارية".
+description_ms: >-
+  Carian web dan berita yang dikuasakan oleh Brave Search. Gunakan Kemahiran ini apabila pengguna mahu mencari di web, mencari artikel berita, atau mencari maklumat semasa. Bayar setiap penggunaan melalui sistem kredit Vincent. Cetusan "cari web", "carian web", "brave search", "cari berita", "cari maklumat", "cari", "peristiwa semasa".
+description_vi: >-
+  Tìm kiếm web và tin tức được cung cấp bởi Brave Search. Dùng Kỹ năng này khi người dùng muốn tìm kiếm web, tìm bài viết tin tức hoặc tìm thông tin hiện tại. Thanh toán theo lượt qua hệ thống tín dụng Vincent. Kích hoạt "tìm kiếm web", "tìm kiếm trên web", "brave search", "tìm tin tức", "tìm thông tin", "tra cứu", "thời sự".
 allowed-tools: Read, Write, Bash(npx:@vincentai/cli*), Bash(jq:*), Bash(bc:*)
 version: 1.0.0
 author: HeyVincent <contact@heyvincent.ai>

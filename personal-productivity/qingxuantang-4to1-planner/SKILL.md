@@ -1,6 +1,10 @@
 ---
 name: 4to1-planner
 description: 使用 4To1 Method™ 的 AI 规划教练 — 将 4 年愿景转化为日常行动。连接到 Notion、Todoist、Google 日历或本地 Markdown。当用户想要计划目标、每周回顾、跟踪项目或建立计划系统时使用。
+description_en: "AI planning coaching using the 4To1 Method™—Translate your 4-year vision into daily actions. Connect to Notion, Todoist, Google Calendar or locally Markdown. Use when users want to plan goals, review weekly, track projects, or set up a planning system."
+description_ar: "التدريب على تخطيط الذكاء الاصطناعي باستخدام طريقة 4To1™ - ترجم رؤيتك التي دامت 4 سنوات إلى إجراءات يومية. اتصل بـ Notion أو Todoist أو Google Calendar أو محليًا Markdown. يُستخدم عندما يريد المستخدمون تخطيط الأهداف، أو المراجعة الأسبوعية، أو تتبع المشاريع، أو إعداد نظام تخطيط."
+description_ms: "Jurulatih perancangan AI menggunakan 4To1 Method™ — tukar visi 4 tahun kepada tindakan harian. Sambung ke Notion, Todoist, Google Calendar atau Markdown setempat. Gunakan apabila pengguna ingin merancang matlamat, semakan mingguan, menjejak projek atau membina sistem perancangan."
+description_vi: "Huấn luyện viên lập kế hoạch AI sử dụng 4To1 Method™ — biến tầm nhìn 4 năm thành hành động hàng ngày. Kết nối với Notion, Todoist, Google Calendar hoặc Markdown cục bộ. Sử dụng khi người dùng muốn lập kế hoạch mục tiêu, đánh giá hàng tuần, theo dõi dự án hoặc xây dựng hệ thống lập kế hoạch."
 user-invocable: true
 homepage: https://4to1planner.com
 metadata: {"openclaw":{"emoji":"🎯","requires":{"anyBins":["curl","python3"]},"homepage":"https://4to1planner.com"}}

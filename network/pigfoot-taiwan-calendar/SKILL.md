@@ -1,6 +1,10 @@
 ---
 name: taiwan-calendar
 description: 台湾日历查询准确的工作日/假期信息。当用户询问台湾日期、工作日、假期、补工作日或需要日期计算时使用。解决了克劳德与台湾行政日历的知识切断问题。
+description_en: "Taiwan Calendar Check accurate working day/holiday information. Used when users ask about Taiwan dates, working days, holidays, supplementary working days or need date calculation. Resolved the knowledge cutoff issue between Cloud and the Taiwan administrative calendar."
+description_ar: "تقويم تايوان تحقق من معلومات يوم العمل/العطلة الدقيقة. يُستخدم عندما يسأل المستخدمون عن تواريخ تايوان، أو أيام العمل، أو العطلات، أو أيام العمل التكميلية، أو عندما يحتاجون إلى حساب التاريخ. تم حل مشكلة انقطاع المعرفة بين السحابة والتقويم الإداري لتايوان."
+description_ms: "Pertanyaan kalendar Taiwan untuk maklumat hari bekerja/cuti yang tepat. Digunakan apabila pengguna bertanya tentang tarikh Taiwan, hari bekerja, cuti, hari bekerja ganti atau memerlukan pengiraan tarikh. Menyelesaikan masalah pemutusan pengetahuan Claude dengan kalendar pentadbiran Taiwan."
+description_vi: "Tra cứu lịch Đài Loan với thông tin ngày làm việc/ngày lễ chính xác. Dùng khi người dùng hỏi ngày tháng Đài Loan, ngày làm việc, ngày lễ, ngày làm bù hoặc cần tính toán ngày. Giải quyết vấn đề điểm cắt kiến thức của Claude với lịch hành chính Đài Loan."
 allowed-tools: Bash
 metadata:
   short-description: Query Taiwan government calendar for working days and holidays

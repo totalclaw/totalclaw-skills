@@ -2,6 +2,10 @@
 name: docx
 description: |
   全面的文档创建、编辑和分析，支持跟踪更改、注释、格式保存和文本提取。当 Claude 需要使用专业文档（.docx 文件）来执行以下操作时：(1) 创建新文档，(2) 修改或编辑内容，(3) 使用跟踪的更改，(4) 添加注释或任何其他文档任务
+description_en: "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. Use when Claude needs to work with professional documents (.docx files) to: (1) create new documents, (2) modify or edit content, (3) work with tracked changes, (4) add comments, or any other document task"
+description_ar: "إنشاء المستندات وتحريرها وتحليلها بشكل شامل، مع دعم تتبع التغييرات والتعليقات والحفاظ على التنسيق واستخراج النص. استخدمها عندما يحتاج Claude إلى استخدام مستندات احترافية (ملفات .docx) من أجل: (1) إنشاء مستند جديد، (2) تعديل المحتوى أو تحريره، (3) استخدام التغييرات المتتبعة، (4) إضافة تعليقات أو أي مهمة مستندات أخرى."
+description_ms: "Penciptaan, penyuntingan dan analisis dokumen menyeluruh, menyokong penjejakan perubahan, komen, pemeliharaan format dan pengekstrakan teks. Digunakan apabila Claude perlu menggunakan dokumen profesional (fail .docx) untuk: (1) mencipta dokumen baharu, (2) mengubah atau menyunting kandungan, (3) menggunakan perubahan yang dijejaki, (4) menambah komen atau sebarang tugas dokumen lain"
+description_vi: "Tạo, chỉnh sửa và phân tích tài liệu toàn diện, hỗ trợ theo dõi thay đổi, chú thích, giữ định dạng và trích xuất văn bản. Sử dụng khi Claude cần dùng tài liệu chuyên nghiệp (tệp .docx) để thực hiện các thao tác sau: (1) tạo tài liệu mới, (2) sửa đổi hoặc chỉnh sửa nội dung, (3) sử dụng theo dõi thay đổi, (4) thêm chú thích hoặc bất kỳ tác vụ tài liệu nào khác"
 license: Proprietary. LICENSE.txt has complete terms
 ---
 

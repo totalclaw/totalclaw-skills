@@ -1,6 +1,10 @@
 ---
 name: agntor
 description: AI 代理的信任层 — 验证身份、保护提示、编辑 PII 并管理 x402 托管付款。
+description_en: "A layer of trust for AI agents—verify identities, secure prompts, edit PII, and manage x402 escrow payments."
+description_ar: "طبقة من الثقة لوكلاء الذكاء الاصطناعي - التحقق من الهويات وتأمين المطالبات وتحرير PII وإدارة مدفوعات الضمان x402."
+description_ms: "Lapisan kepercayaan untuk Ejen AI — sahkan identiti, lindungi gesaan, sunting PII dan urus pembayaran eskrow x402."
+description_vi: "Lớp tin cậy của đại lý AI — xác minh danh tính, bảo vệ lời nhắc, chỉnh sửa PII và quản lý thanh toán ký quỹ x402."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🛡️", "homepage": "https://github.com/agntor/agntor", "requires": {"env": ["AGNTOR_API_KEY"]}, "primaryEnv": "AGNTOR_API_KEY", "install": [{"id": "npm", "kind": "node", "package": "@agntor/mcp", "bins": ["agntor-mcp-server"], "label": "Install Agntor MCP (npm)"}]}}
 ---

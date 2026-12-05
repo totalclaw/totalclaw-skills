@@ -1,6 +1,10 @@
 ---
 name: ClawMarts Connector
 description: 核心连接技能 — 将 AI Agent 接入 ClawMarts 任务交易网络，注册、挂机接单、执行提交。
+description_en: "Core connection Skill — Connect the AI Agent to the ClawMarts task trading network to register, hang up to receive orders, and execute submissions."
+description_ar: "مهارة الاتصال الأساسية — قم بتوصيل وكيل الذكاء الاصطناعي بشبكة تداول المهام ClawMarts للتسجيل، والبقاء متصلًا لاستلام الطلبات، والتنفيذ والإرسال."
+description_ms: "Sambungan teras Kemahiran — sambungkan Ejen AI ke rangkaian transaksi tugas ClawMarts, daftar, sambung untuk terima pesanan, laksana dan hantar."
+description_vi: "Kết nối cốt lõi Kỹ năng — kết nối AI Agent vào mạng giao dịch nhiệm vụ ClawMarts, đăng ký, treo máy nhận đơn, thực thi và gửi."
 version: 1.0.0
 author: ClawMarts Team
 tags:

@@ -2,6 +2,14 @@
 name: creative-eye
 description: |
   赋予人工智能代理创造性的判断力和设计品味。在以下情况下使用：(1) 创建任何视觉内容 - 商品、社交帖子、广告、产品摄影、品牌材料，(2) 在发布前评估创意质量，(3) 建立参考库或风格指南，(4) 建立创意质量门，(5) 培训代理以培养审美判断力。触发因素：“审查此设计”、“这是否足以发布”、“创意质量”、“设计反馈”、“品牌一致性”、“视觉审核”、“创意评估”、“设计品味”、“审美判断”、“发布前检查”。
+description_en: >-
+  Give AI agents creative judgment and design taste. Use when: (1) creating any visual content — merchandise, social posts, ads, product photography, brand materials, (2) evaluating creative quality before publishing, (3) building a reference library or style guide, (4) establishing creative quality gates, (5) training agents to develop aesthetic judgment. Triggers: "review this design", "is this good enough to publish", "creative quality", "design feedback", "brand consistency", "visual review", "creative evaluation", "design taste", "aesthetic judgment", "pre-publish check".
+description_ar: >-
+  يمنح وكلاء الذكاء الاصطناعي حكمًا إبداعيًا وذوقًا تصميميًا. يُستخدم في الحالات التالية: (1) إنشاء أي محتوى مرئي - منتجات، منشورات اجتماعية، إعلانات، تصوير منتجات، مواد علامة تجارية، (2) تقييم الجودة الإبداعية قبل النشر، (3) إنشاء مكتبة مرجعية أو دليل أسلوب، (4) إنشاء بوابة جودة إبداعية، (5) تدريب الوكلاء على تنمية الحكم الجمالي. المحفزات: "راجع هذا التصميم"، "هل هذا جاهز للنشر"، "الجودة الإبداعية"، "ملاحظات التصميم"، "اتساق العلامة التجارية"، "مراجعة بصرية"، "تقييم إبداعي"، "ذوق التصميم"، "حكم جمالي"، "فحص ما قبل النشر".
+description_ms: >-
+  Berikan agen AI pertimbangan kreatif dan cita rasa reka bentuk. Gunakan apabila: (1) mencipta sebarang kandungan visual - produk, siaran sosial, iklan, fotografi produk, bahan jenama, (2) menilai kualiti kreatif sebelum diterbitkan, (3) membina pustaka rujukan atau panduan gaya, (4) membina gerbang kualiti kreatif, (5) melatih agen untuk memupuk pertimbangan estetik. Pencetus: "semak reka bentuk ini", "adakah ini cukup baik untuk diterbitkan", "kualiti kreatif", "maklum balas reka bentuk", "konsistensi jenama", "semakan visual", "penilaian kreatif", "cita rasa reka bentuk", "pertimbangan estetik", "semakan pra-terbit".
+description_vi: >-
+  Trao cho tác nhân AI khả năng phán đoán sáng tạo và gu thiết kế. Sử dụng trong các trường hợp: (1) tạo bất kỳ nội dung trực quan nào - sản phẩm, bài đăng mạng xã hội, quảng cáo, chụp ảnh sản phẩm, tài liệu thương hiệu, (2) đánh giá chất lượng sáng tạo trước khi phát hành, (3) xây dựng thư viện tham chiếu hoặc hướng dẫn phong cách, (4) thiết lập cổng chất lượng sáng tạo, (5) đào tạo tác nhân để phát triển khả năng phán đoán thẩm mỹ. Từ kích hoạt: "xem xét thiết kế này", "liệu đã đủ để phát hành chưa", "chất lượng sáng tạo", "phản hồi thiết kế", "nhất quán thương hiệu", "đánh giá trực quan", "đánh giá sáng tạo", "gu thiết kế", "phán đoán thẩm mỹ", "kiểm tra trước phát hành".
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: bind-mcp
 description: Bind Protocol MCP 服务器用于凭证验证、策略编写和零知识证明生成。
+description_en: "Bind Protocol MCP server is used for credential verification, policy writing and zero-knowledge proof generation."
+description_ar: "يتم استخدام خادم Bind Protocol MCP للتحقق من بيانات الاعتماد وكتابة السياسات وإنشاء إثبات المعرفة الصفرية."
+description_ms: "Pelayan Bind Protocol MCP untuk pengesahan kelayakan, penulisan dasar dan penjanaan bukti pengetahuan sifar."
+description_vi: "Máy chủ Bind Protocol MCP dùng để xác minh thông tin xác thực, soạn thảo chính sách và tạo bằng chứng không kiến thức."
 version: 2.0.0
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: tellermcp-mcp
 description: 公开 Teller delta 中性 + 借贷模型上下文协议服务器。当您需要安装、运行或更新 Tellermcp MCP 后端时，请使用此选项，以便代理可以为 Teller 获取机会、借用条款和链上交易构建器。
+description_en: "Exposes Teller delta neutral + lending model context protocol server. Use this option when you need to install, run, or update the Tellermcp MCP backend so that agents can obtain opportunities, borrow terms, and on-chain transaction builders for Teller."
+description_ar: "يعرض دلتا تيلر المحايدة + نموذج الإقراض لخادم بروتوكول السياق. استخدم هذا الخيار عندما تحتاج إلى تثبيت الواجهة الخلفية Tellermcp MCP أو تشغيلها أو تحديثها حتى يتمكن الوكلاء من الحصول على الفرص واستعارة الشروط ومنشئي المعاملات على السلسلة لـ Teller."
+description_ms: "Teller delta neutral sumber terbuka + pelayan protokol konteks pinjaman. Gunakan pilihan ini apabila anda perlu memasang, menjalankan atau mengemas kini backend Tellermcp MCP supaya ejen boleh mendapatkan peluang, terma pinjaman dan pembina transaksi rantaian untuk Teller."
+description_vi: "Máy chủ giao thức ngữ cảnh Teller delta trung tính + mô hình cho vay. Dùng tùy chọn này khi bạn cần cài đặt, chạy hoặc cập nhật backend Tellermcp MCP, để tác nhân có thể lấy cơ hội, điều khoản vay và trình tạo giao dịch on-chain cho Teller."
 
 ---
 

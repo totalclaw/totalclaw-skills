@@ -1,6 +1,10 @@
 ---
 name: snipgrapher
 description: 配置并使用 snipgrapher 生成精美的代码片段图像
+description_en: "Configure and use snipgrapher to generate beautiful code snippet images"
+description_ar: "قم بتكوين واستخدام snipgrapher لإنشاء صور جميلة لمقتطفات التعليمات البرمجية"
+description_ms: "Konfigurasikan dan gunakan snipgrapher untuk menghasilkan imej coretan kod yang cantik"
+description_vi: "Cấu hình và sử dụng snipgrapher để tạo hình ảnh đoạn mã đẹp mắt"
 metadata:
   tags: snipgrapher, snippets, images, svg, png, webp, cli
 ---

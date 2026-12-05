@@ -2,6 +2,10 @@
 name: "aws-solution-architect"
 description: |
   使用无服务器模式和 IaC 模板为初创公司设计 AWS 架构。当需要设计无服务器架构、创建 CloudFormation 模板、优化 AWS 成本、设置 CI/CD 管道或迁移到 AWS 时使用。涵盖 Lambda、API Gateway、DynamoDB、ECS、Aurora 和成本优化。
+description_en: "Design AWS architectures for startups using serverless patterns and IaC templates. Use when you need to design serverless architectures, create CloudFormation templates, optimize AWS costs, set up CI/CD pipelines, or migrate to AWS. Covers Lambda, API Gateway, DynamoDB, ECS, Aurora, and cost optimization."
+description_ar: "صمم بنية AWS للشركات الناشئة باستخدام الأنماط بلا خادم وقوالب IaC. استخدمه عند الحاجة إلى تصميم بنية بلا خادم أو إنشاء قوالب CloudFormation أو تحسين تكاليف AWS أو إعداد خطوط CI/CD أو الانتقال إلى AWS. يغطي Lambda و API Gateway وDynamoDB وECS وAurora وتحسين التكاليف."
+description_ms: "Reka bentuk seni bina AWS untuk syarikat permulaan menggunakan mod tanpa pelayan dan templat IaC. Gunakan apabila perlu merekabentuk seni bina tanpa pelayan, mencipta templat CloudFormation, mengoptimumkan kos AWS, Tetapan saluran CI/CD atau berhijrah ke AWS. Merangkumi Lambda, API Gateway, DynamoDB, ECS, Aurora dan pengoptimuman kos."
+description_vi: "Thiết kế kiến trúc AWS cho công ty khởi nghiệp bằng chế độ không máy chủ và mẫu IaC. Sử dụng khi cần thiết kế kiến trúc không máy chủ, tạo mẫu CloudFormation, tối ưu chi phí AWS, Cài đặt đường ống CI/CD hoặc di chuyển lên AWS. Bao gồm Lambda, API Gateway, DynamoDB, ECS, Aurora và tối ưu chi phí."
 
 ---
 

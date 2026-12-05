@@ -1,6 +1,10 @@
 ---
 name: action-suggester
 description: 从潜在客户摘要或潜在客户列表中生成不具约束力的后续行动建议。当用户询问下一个最佳操作、热门线索的呼叫列表或不自动执行的后续草案计划时使用。推荐链：摘要生成器，然后行动建议，然后主管批准。请勿用于解析、存储或自主操作执行。
+description_en: "Generate non-binding follow-up recommendations from a lead summary or lead list. Use when users ask for the next best action, a call list for top leads, or a follow-up draft plan that doesn't happen automatically. Recommendation chain: summary generator, then action recommendation, then supervisor approval. Do not use for parsing, storage or autonomous operation execution."
+description_ar: "قم بإنشاء توصيات متابعة غير ملزمة من ملخص العملاء المحتملين أو قائمة العملاء المتوقعين. يُستخدم عندما يطلب المستخدمون الإجراء الأفضل التالي، أو قائمة مكالمات لأهم العملاء المتوقعين، أو مسودة خطة المتابعة التي لا تحدث تلقائيًا. سلسلة التوصيات: مولد الملخص، ثم توصية الإجراء، ثم موافقة المشرف. لا تستخدم للتحليل أو التخزين أو تنفيذ العملية المستقلة."
+description_ms: "Jana cadangan tindakan susulan tidak mengikat daripada ringkasan prospek atau senarai prospek. Gunakan apabila pengguna bertanya tindakan terbaik seterusnya, senarai panggilan untuk petunjuk hangat atau pelan draf susulan tanpa pelaksanaan automatik. Rantaian disyorkan: penjana ringkasan, kemudian cadangan tindakan, kemudian kelulusan penyelia. Jangan gunakan untuk penghuraian, penyimpanan atau pelaksanaan tindakan autonomi."
+description_vi: "Tạo đề xuất hành động tiếp theo không ràng buộc từ tóm tắt khách hàng tiềm năng hoặc danh sách khách hàng tiềm năng. Dùng khi người dùng hỏi về hành động tốt nhất tiếp theo, danh sách gọi cho khách hàng tiềm năng nóng hoặc kế hoạch theo dõi nháp không tự động thực thi. Chuỗi đề xuất: trình tạo tóm tắt, rồi đề xuất hành động, rồi phê duyệt của giám sát. Không dùng để phân tích, lưu trữ hoặc thực thi hành động tự chủ."
 
 ---
 

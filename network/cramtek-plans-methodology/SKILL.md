@@ -2,6 +2,10 @@
 name: plans-methodology
 description: |
   使用计划的结构化工作跟踪方法。在创建、管理、审查或委派重要工作的计划时使用。涵盖计划生命周期（草稿、已批准、进行中、已完成、已存档）、文件夹结构、审批权限、跨代理委派和任务跟踪。当用户要求创建计划、跟踪工作、将任务委派给子代理或查看计划状态时使用。
+description_en: "Use a planned, structured approach to work tracking. Use when creating, managing, reviewing, or delegating plans for important work. Covers the plan lifecycle (draft, approved, in progress, completed, archived), folder structure, approval authority, cross-agent delegation, and task tracking. Use when users ask to create a plan, track work, delegate tasks to sub-agents, or view plan status."
+description_ar: "استخدم طريقة منظمة لتتبع العمل عبر الخطط. استخدمها عند إنشاء خطط للعمل المهم أو إدارتها أو مراجعتها أو تفويضها. تغطي دورة حياة الخطة (مسودة، معتمدة، قيد التنفيذ، مكتملة، مؤرشفة)، وهيكل المجلدات، وصلاحيات الموافقة، والتفويض بين الوكلاء، وتتبع المهام. استخدمها عندما يطلب المستخدم إنشاء خطة، أو تتبع عمل، أو تفويض مهام إلى وكلاء فرعيين، أو عرض حالة خطة."
+description_ms: "Kaedah penjejakan kerja berstruktur menggunakan pelan. Gunakan semasa mencipta, mengurus, menyemak atau mewakilkan pelan untuk kerja penting. Meliputi kitaran hayat pelan (draf, diluluskan, dalam proses, selesai, diarkibkan), struktur folder, kebenaran kelulusan, pewakilan merentas ejen dan penjejakan tugas. Gunakan apabila pengguna meminta untuk mencipta pelan, menjejak kerja, mewakilkan tugas kepada sub-ejen atau melihat status pelan."
+description_vi: "Phương pháp theo dõi công việc có cấu trúc bằng kế hoạch sử dụng. Dùng khi tạo, quản lý, xem xét hoặc ủy thác kế hoạch cho công việc quan trọng. Bao gồm vòng đời kế hoạch (bản nháp, đã phê duyệt, đang thực hiện, đã hoàn thành, đã lưu trữ), cấu trúc thư mục, quyền phê duyệt, ủy thác giữa các tác nhân và theo dõi nhiệm vụ. Dùng khi người dùng yêu cầu tạo kế hoạch, theo dõi công việc, ủy thác nhiệm vụ cho tác nhân con hoặc xem trạng thái kế hoạch."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: api-tester
 description: 使用自定义标头和 JSON 正文支持执行结构化 HTTP/HTTPS 请求（GET、POST、PUT、DELETE）。用于 API 测试、运行状况检查或以编程方式与 REST 服务交互，而无需依赖curl。
+description_en: "Support for executing structured HTTP/HTTPS requests (GET, POST, PUT, DELETE) using custom headers and JSON bodies. Used for API testing, health checks, or programmatically interacting with REST services without relying on curl."
+description_ar: "دعم تنفيذ طلبات HTTP/HTTPS المنظمة (GET، POST، PUT، DELETE) باستخدام الرؤوس المخصصة ونصوص JSON. يُستخدم لإجراء اختبار API أو فحوصات السلامة أو التفاعل برمجيًا مع خدمات REST دون الاعتماد على حليقة."
+description_ms: "Laksanakan permintaan HTTP/HTTPS berstruktur (GET, POST, PUT, DELETE) dengan sokongan pengepala tersuai dan badan JSON. Untuk ujian API, semakan kesihatan atau berinteraksi secara pengaturcaraan dengan perkhidmatan REST tanpa bergantung pada curl."
+description_vi: "Thực hiện yêu cầu HTTP/HTTPS có cấu trúc (GET, POST, PUT, DELETE) với hỗ trợ header tùy chỉnh và nội dung JSON. Dùng để kiểm thử API, kiểm tra tình trạng hoặc tương tác với dịch vụ REST theo lập trình mà không phụ thuộc curl."
 
 ---
 

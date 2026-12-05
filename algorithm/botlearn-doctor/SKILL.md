@@ -2,6 +2,10 @@
 name: botlearn-healthcheck
 version: 0.2.0
 description: 自动检查跨 5 个健康领域（硬件、配置、安全、技能、自主）的实时 OpenClaw 实例，并提供量化的红绿灯报告以及可操作的修复指南。
+description_en: "Automatically inspects real-time OpenClaw instances across 5 health areas (Hardware, Configuration, Security, Skill, Autonomous) and provides quantified traffic light reporting with actionable remediation guidance."
+description_ar: "يقوم تلقائيًا بفحص مثيلات OpenClaw في الوقت الفعلي عبر 5 مجالات صحية (الأجهزة، والتكوين، والأمان، مهارة، المستقل) ويوفر تقارير كمية عن إشارات المرور مع إرشادات معالجة قابلة للتنفيذ."
+description_ms: "Semak secara automatik contoh OpenClaw masa nyata merentas 5 domain kesihatan (perkakasan, konfigurasi, keselamatan, Kemahiran, autonomi) dan sediakan laporan lampu isyarat yang terukur serta panduan pembaikan yang boleh diambil tindakan."
+description_vi: "Tự động kiểm tra các phiên bản OpenClaw trực tiếp trên 5 lĩnh vực sức khỏe (phần cứng, cấu hình, bảo mật, Kỹ năng, tự chủ) và cung cấp báo cáo đèn giao thông định lượng cùng hướng dẫn khắc phục khả thi."
 metadata:
   openclaw:
     emoji: "🏥"

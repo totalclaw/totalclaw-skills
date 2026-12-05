@@ -1,6 +1,10 @@
 ---
 name: taobao-mcp-benchmark
 description: 淘宝桌面版MCP工具评测框架。用于系统化测试MCP工具的各项功能，生成专业的技术评测报告。Use when 需要对淘宝MCP工具进行评测、测试、验收、迭代验证。
+description_en: "Taobao desktop version MCP tool evaluation framework. Used to systematically test various functions of the MCP tool and generate professional technical evaluation reports. Use when Taobao MCP tool needs to be evaluated, tested, accepted, and iteratively verified."
+description_ar: "إصدار سطح المكتب من Taobao MCP إطار تقييم الأداة. يُستخدم لاختبار الوظائف المختلفة لأداة MCP بشكل منهجي وإنشاء تقارير تقييم فنية احترافية. يُستخدم عندما تحتاج أداة Taobao MCP إلى التقييم والاختبار والقبول والتحقق من صحتها بشكل متكرر."
+description_ms: "Versi desktop TaobaoMCPrangka kerja penilaian alat. Digunakan untuk menguji secara sistematik pelbagai fungsi alatMCP, menjana laporan penilaian teknikal profesional. Use when perlu menilai, menguji, menerima, dan mengesahkan iterasi alatMCP Taobao."
+description_vi: "Khung đánh giá công cụ Taobao phiên bản máy tínhMCP. Dùng để kiểm thử có hệ thống các chức năng của công cụ MCP, tạo báo cáo đánh giá kỹ thuật chuyên nghiệp. Use when cần đánh giá, kiểm thử, nghiệm thu, xác minh lặp lại công cụ Taobao MCP."
 version: 1.4.1
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: digitalocean
 description: 通过 API 管理 DigitalOcean 资源 — Droplet（创建/销毁/调整大小/电源）、DNS 区域和记录、空间（对象存储）、数据库、防火墙、负载均衡器、Kubernetes 和帐户/计费信息。
+description_en: "Manage DigitalOcean resources via API - Droplets (create/destroy/resize/power), DNS zones and records, spaces (object storage), databases, firewalls, load balancers, Kubernetes and account/billing information."
+description_ar: "إدارة موارد DigitalOcean عبر API - Droplets (إنشاء/تدمير/تغيير الحجم/الطاقة)، ومناطق وسجلات DNS، والمساحات (تخزين الكائنات)، وقواعد البيانات، وجدران الحماية، وموازنات التحميل، وKubernetes، ومعلومات الحساب/الفوترة."
+description_ms: "Urus sumber DigitalOcean melalui API — Droplet (cipta/musnahkan/saiz semula/kuasa), zon dan rekod DNS, Spaces (storan objek), pangkalan data, firewall, pengimbang beban, Kubernetes dan maklumat akaun/bil."
+description_vi: "Quản lý tài nguyên DigitalOcean qua API — Droplet (tạo/hủy/thay đổi kích thước/nguồn), vùng và bản ghi DNS, Spaces (lưu trữ đối tượng), cơ sở dữ liệu, tường lửa, bộ cân bằng tải, Kubernetes và thông tin tài khoản/thanh toán."
 
 ---
 

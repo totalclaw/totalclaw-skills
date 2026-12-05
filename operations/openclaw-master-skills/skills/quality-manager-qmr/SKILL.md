@@ -1,6 +1,10 @@
 ---
 name: "quality-manager-qmr"
 description: Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies. Provides quality system governance, management review leadership, regulatory compliance oversight, and quality performance monitoring per ISO 13485 Clause 5.5.2.
+description_zh: "面向健康科技和医疗科技公司的高级质量经理兼管理者代表（QMR）。依据 ISO 13485 第 5.5.2 条提供质量体系治理、管理评审领导、法规合规监督和质量绩效监控。"
+description_ar: "مدير جودة أول ومسؤول (QMR) لشركات HealthTech وMedTech. يقدم حوكمة نظام الجودة وقيادة المراجعة الإدارية والإشراف على الامتثال التنظيمي ومراقبة أداء الجودة وفق البند 5.5.2 من ISO 13485."
+description_ms: "Pengurus Kualiti Kanan sebagai Orang Bertanggungjawab (QMR) untuk syarikat HealthTech dan MedTech. Menyediakan tadbir urus sistem kualiti, kepimpinan semakan pengurusan, pengawasan pematuhan kawal selia dan pemantauan prestasi kualiti menurut ISO 13485 Klausa 5.5.2."
+description_vi: "Quản lý Chất lượng Cấp cao Người chịu trách nhiệm (QMR) cho các công ty HealthTech và MedTech. Cung cấp quản trị hệ thống chất lượng, lãnh đạo đánh giá quản lý, giám sát tuân thủ quy định và theo dõi hiệu suất chất lượng theo ISO 13485 Điều 5.5.2."
 triggers:
   - management review
   - quality policy

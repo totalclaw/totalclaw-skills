@@ -1,6 +1,10 @@
 ---
 name: filesystem
 description: "Advanced filesystem operations for listing files, searching content, batch processing, and directory analysis. Supports recursive search, file type filtering, size analysis, and batch operations like copy/move/delete. Use when you need to: list directory contents, search for files by name or content, analyze directory structures, perform batch file operations, or analyze file sizes and distribution."
+description_zh: "高级文件系统操作，用于列出文件、搜索内容、批处理和目录分析。支持递归搜索、文件类型过滤、大小分析以及复制/移动/删除等批量操作。当您需要：列出目录内容、按名称或内容搜索文件、分析目录结构、执行批量文件操作或分析文件大小与分布时使用。"
+description_ar: "عمليات متقدمة لنظام الملفات لسرد الملفات والبحث في المحتوى والمعالجة الدفعية وتحليل الأدلة. يدعم البحث التكراري وتصفية أنواع الملفات وتحليل الأحجام والعمليات الدفعية مثل النسخ/النقل/الحذف. استخدمه عندما تحتاج إلى: سرد محتويات دليل، أو البحث عن ملفات بالاسم أو المحتوى، أو تحليل بنية الأدلة، أو تنفيذ عمليات ملفات دفعية، أو تحليل أحجام الملفات وتوزيعها."
+description_ms: "Operasi sistem fail lanjutan untuk menyenaraikan fail, mencari kandungan, pemprosesan kelompok dan analisis direktori. Menyokong carian rekursif, penapisan jenis fail, analisis saiz dan operasi kelompok seperti salin/pindah/padam. Gunakan apabila anda perlu: menyenaraikan kandungan direktori, mencari fail mengikut nama atau kandungan, menganalisis struktur direktori, melakukan operasi fail kelompok atau menganalisis saiz dan taburan fail."
+description_vi: "Thao tác hệ thống tệp nâng cao để liệt kê tệp, tìm kiếm nội dung, xử lý hàng loạt và phân tích thư mục. Hỗ trợ tìm kiếm đệ quy, lọc theo loại tệp, phân tích kích thước và thao tác hàng loạt như sao chép/di chuyển/xóa. Dùng khi bạn cần: liệt kê nội dung thư mục, tìm tệp theo tên hoặc nội dung, phân tích cấu trúc thư mục, thực hiện thao tác tệp hàng loạt hoặc phân tích kích thước và phân bố tệp."
 ---
 
 # Filesystem Operations

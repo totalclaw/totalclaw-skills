@@ -1,6 +1,10 @@
 ---
 name: "run"
 description: "Run a single experiment iteration. Edit the target file, evaluate, keep or discard."
+description_zh: "运行单次实验迭代。编辑目标文件，评估，保留或丢弃。"
+description_ar: "نفّذ تكرارًا واحدًا للتجربة. حرّر الملف الهدف وقيّم واحتفظ أو ألغِ."
+description_ms: "Jalankan satu lelaran eksperimen. Edit fail sasaran, nilai, kekalkan atau buang."
+description_vi: "Chạy một lần lặp thử nghiệm. Chỉnh sửa tệp mục tiêu, đánh giá, giữ hoặc loại bỏ."
 command: /ar:run
 ---
 

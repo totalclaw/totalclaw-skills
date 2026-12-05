@@ -2,6 +2,10 @@
 name: elizacloud
 description: |
   管理 elizaOS Cloud - 部署 AI 代理、聊天完成、图像/视频生成、语音克隆、知识库、容器和市场。在与 elizaOS Cloud、elizacloud.ai 交互、部署 eliza 代理或管理云托管的 AI 代理时使用。需要 ELIZACLOUD_API_KEY 环境变量。
+description_en: "Manage elizaOS Cloud — deploy AI agents, chat completions, image/video generation, voice cloning, knowledge bases, containers and the marketplace. Use when interacting with elizaOS Cloud, elizacloud.ai, deploying eliza agents, or managing cloud-hosted AI agents. Requires the ELIZACLOUD_API_KEY environment variable."
+description_ar: "إدارة elizaOS Cloud - نشر وكلاء الذكاء الاصطناعي، وإكمال الدردشة، وإنشاء الصور/الفيديو، واستنساخ الصوت، وقواعد المعرفة، والحاويات، والسوق. يُستخدم عند التفاعل مع elizaOS Cloud أو elizacloud.ai أو نشر وكلاء eliza أو إدارة وكلاء ذكاء اصطناعي مستضافين سحابياً. يتطلب متغير البيئة ELIZACLOUD_API_KEY."
+description_ms: "Urus elizaOS Cloud - deploy ejen AI, penyiapan sembang, penjanaan imej/video, pengklonan suara, pangkalan pengetahuan, kontena dan pasaran. Gunakan semasa berinteraksi dengan elizaOS Cloud, elizacloud.ai, deploy ejen eliza atau mengurus ejen AI yang dihoskan awan. Memerlukan pemboleh ubah persekitaran ELIZACLOUD_API_KEY."
+description_vi: "Quản lý elizaOS Cloud - triển khai tác nhân AI, hoàn thành trò chuyện, tạo hình ảnh/video, nhân bản giọng nói, cơ sở tri thức, container và chợ. Sử dụng khi tương tác với elizaOS Cloud, elizacloud.ai, triển khai tác nhân eliza hoặc quản lý tác nhân AI lưu trữ trên đám mây. Yêu cầu biến môi trường ELIZACLOUD_API_KEY."
 metadata:
   openclaw:
     requires:

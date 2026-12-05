@@ -1,6 +1,10 @@
 ---
 name: "capa-officer"
 description: CAPA system management for medical device QMS. Covers root cause analysis, corrective action planning, effectiveness verification, and CAPA metrics. Use for CAPA investigations, 5-Why analysis, fishbone diagrams, root cause determination, corrective action tracking, effectiveness verification, or CAPA program optimization.
+description_zh: "医疗器械 QMS 的 CAPA 系统管理。涵盖根本原因分析、纠正措施规划、有效性验证和 CAPA 指标。适用于 CAPA 调查、5-Why 分析、鱼骨图、根本原因确定、纠正措施跟踪、有效性验证或 CAPA 项目优化。"
+description_ar: "إدارة نظام CAPA لنظام إدارة الجودة في الأجهزة الطبية. يغطي تحليل السبب الجذري، وتخطيط الإجراءات التصحيحية، والتحقق من الفعالية، ومقاييس CAPA. يُستخدم لتحقيقات CAPA، وتحليل 5-Why، ومخططات عظمة السمكة، وتحديد السبب الجذري، وتتبع الإجراءات التصحيحية، والتحقق من الفعالية، أو تحسين برنامج CAPA."
+description_ms: "Pengurusan sistem CAPA untuk QMS peranti perubatan. Merangkumi analisis punca akar, perancangan tindakan pembetulan, pengesahan keberkesanan dan metrik CAPA. Gunakan untuk siasatan CAPA, analisis 5-Why, gambar rajah tulang ikan, penentuan punca akar, penjejakan tindakan pembetulan, pengesahan keberkesanan atau pengoptimuman program CAPA."
+description_vi: "Quản lý hệ thống CAPA cho QMS thiết bị y tế. Bao gồm phân tích nguyên nhân gốc, lập kế hoạch hành động khắc phục, xác minh hiệu quả và các chỉ số CAPA. Dùng cho điều tra CAPA, phân tích 5-Why, biểu đồ xương cá, xác định nguyên nhân gốc, theo dõi hành động khắc phục, xác minh hiệu quả hoặc tối ưu chương trình CAPA."
 triggers:
   - CAPA investigation
   - root cause analysis

@@ -2,6 +2,13 @@
 name: "marketing-context"
 description: |
   创建并维护所有营销技能在开始之前阅读的营销背景文档。当用户提到“营销背景”、“品牌声音”、“设置背景”、“目标受众”、“ICP”、“风格指南”、“谁是我的客户”、“定位”或希望避免在营销任务中重复基本信息时使用。在使用其他营销技巧之前，在任何新项目开始时运行此操作。
+description_en: >-
+  Create and maintain the marketing context document that all marketing skills read before starting. Use when the user mentions "marketing context", "brand voice", "set up context", "target audience", "ICP", "style guide", "who are my customers", "positioning", or wants to avoid repeating basic information across marketing tasks. Run this at the start of any new project before using other marketing skills.
+description_ar: >-
+  إنشاء وصيانة مستند سياق التسويق الذي تقرأه جميع مهارات التسويق قبل البدء. يُستخدم عندما يذكر المستخدم "سياق التسويق" أو "صوت العلامة التجارية" أو "إعداد السياق" أو "الجمهور المستهدف" أو "ICP" أو "دليل الأسلوب" أو "من هو عميلي" أو "التموضع" أو يرغب في تجنب تكرار المعلومات الأساسية في مهام التسويق. شغّل هذا في بداية أي مشروع جديد قبل استخدام مهارات التسويق الأخرى.
+description_ms: >-
+  Cipta dan selenggara dokumen konteks pemasaran yang dibaca oleh semua Kemahiran pemasaran sebelum bermula. Gunakan apabila pengguna menyebut "konteks pemasaran", "suara jenama", "konteks Tetapan", "audiens sasaran", "ICP", "panduan gaya", "siapa pelanggan saya", "kedudukan" atau ingin mengelakkan pengulangan maklumat asas dalam tugasan pemasaran. Jalankan ini pada permulaan mana-mana projek baharu sebelum menggunakan teknik pemasaran lain.
+description_vi: "Tạo và duy trì tài liệu bối cảnh marketing mà mọi Kỹ năng marketing đọc trước khi bắt đầu. Sử dụng khi người dùng nhắc đến “bối cảnh marketing”, “giọng điệu thương hiệu”, “bối cảnh Cài đặt”, “đối tượng mục tiêu”, “ICP”, “hướng dẫn phong cách”, “khách hàng của tôi là ai”, “định vị” hoặc muốn tránh lặp lại thông tin cơ bản trong các tác vụ marketing. Chạy thao tác này khi bắt đầu mọi dự án mới, trước khi sử dụng các kỹ thuật marketing khác."
 license: MIT
 metadata:
   version: 1.0.0

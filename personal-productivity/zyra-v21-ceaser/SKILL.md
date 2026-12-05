@@ -2,6 +2,10 @@
 name: ceaser
 description: |
   使用 Ceaser-mcp MCP 工具与 Base L2 上的 Ceaser 隐私协议进行交互。此技能使用 Cecer-mcp npm 包来执行所有操作——屏蔽、取消屏蔽、注释管理和协议查询。所有的 Cecer 工具调用都使用 CLI 子命令 (npx -y Cecer-mcp <子命令>)。 Ceaser 是一种在 Base L2（链 ID 8453）上使用 Noir/UltraHonk 零知识证明的隐私保护 ETH 包装器。
+description_en: "Use the Ceaser-mcp MCP tool to interact with the Ceaser privacy protocol on Base L2. This skill uses the Cecer-mcp npm package to perform all operations—shielding, unshielding, note management, and protocol queries. All Cecer tool calls use the CLI subcommand (npx -y Cecer-mcp <subcommand>). Ceaser is a privacy-preserving ETH wrapper on Base L2 (chain ID 8453) using Noir/UltraHonk zero-knowledge proofs."
+description_ar: "التفاعل مع بروتوكول الخصوصية Ceaser على Base L2 باستخدام أدوات Ceaser-mcp MCP. تستخدم هذه المهارة حزمة npm Cecer-mcp لتنفيذ جميع العمليات - الإخفاء وإلغاء الإخفاء وإدارة الملاحظات والاستعلامات البروتوكولية. تستخدم جميع استدعاءات أدوات Cecer الأمر الفرعي CLI (npx -y Cecer-mcp <الأمر الفرعي>). Ceaser هو غلاف ETH يحافظ على الخصوصية باستخدام إثباتات المعرفة الصفرية Noir/UltraHonk على Base L2 (معرف السلسلة 8453)."
+description_ms: "Gunakan alat Ceaser-mcp MCP untuk berinteraksi dengan protokol privasi Ceaser pada Base L2. Ini Kemahiran menggunakan pakej npm Cecer-mcp untuk melaksanakan semua operasi—shield, unshield, pengurusan nota dan pertanyaan protokol. Semua panggilan alat Cecer menggunakan subperintah CLI (npx -y Cecer-mcp <subperintah>). Ceaser ialah pembalut ETH privasi yang menggunakan bukti sifar pengetahuan Noir/UltraHonk pada Base L2 (ID rantai 8453)."
+description_vi: "Sử dụng công cụ Ceaser-mcp MCP để tương tác với giao thức bảo mật Ceaser trên Base L2. Kỹ năng này sử dụng gói npm Cecer-mcp để thực hiện mọi thao tác — che giấu, bỏ che giấu, quản lý chú thích và truy vấn giao thức. Tất cả các lệnh gọi công cụ Cecer đều sử dụng lệnh con CLI (npx -y Cecer-mcp <lệnh con>). Ceaser là một trình bao bọc ETH bảo vệ quyền riêng tư sử dụng bằng chứng không kiến thức Noir/UltraHonk trên Base L2 (ID chuỗi 8453)."
 user-invocable: true
 allowed-tools: Bash
 homepage: https://ceaser.org

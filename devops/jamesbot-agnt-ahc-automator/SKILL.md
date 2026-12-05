@@ -2,6 +2,14 @@
 name: ahc-automator
 description: |
   Alan Harper Composites 的定制自动化工作流程。自动化电子邮件 → ClickUp → Pipedrive 链、客户引导和项目完成序列。用于 AHC 特定的工作流程、客户管理自动化和复合材料制造业务流程。触发“AHC 工作流程”、“自动化 AHC”、“客户加入”、“项目完成”、“电子邮件自动化 AHC”。
+description_en: >-
+  Custom automation workflows for Alan Harper Composites. Automate the email → ClickUp → Pipedrive chain, client onboarding, and project completion sequences. For AHC-specific workflows, client management automation, and composites manufacturing business processes. Triggers "AHC workflow", "automate AHC", "client onboarding", "project completion", "email automation AHC".
+description_ar: >-
+  سير عمل أتمتة مخصص لـ Alan Harper Composites. أتمتة سلسلة البريد الإلكتروني ← ClickUp ← Pipedrive، وتأهيل العملاء وتسلسلات إنجاز المشاريع. لسير العمل الخاص بـ AHC وأتمتة إدارة العملاء وعمليات تصنيع المواد المركّبة. المحفّزات: "AHC workflow"، "automate AHC"، "client onboarding"، "project completion"، "email automation AHC".
+description_ms: >-
+  Automasi tersuai untuk Alan Harper Composites. Automasi rantaian e-mel → ClickUp → Pipedrive, onboarding pelanggan dan jujukan penyiapan projek. Untuk aliran kerja khusus AHC, automasi pengurusan pelanggan dan proses perniagaan pembuatan komposit. Picu "aliran kerja AHC", "automasi AHC", "onboarding pelanggan", "penyiapan projek", "automasi e-mel AHC".
+description_vi: >-
+  Quy trình tự động hóa tùy chỉnh cho Alan Harper Composites. Chuỗi tự động hóa email → ClickUp → Pipedrive, tiếp nhận khách hàng và chuỗi hoàn thành dự án. Dành cho quy trình AHC cụ thể, tự động hóa quản lý khách hàng và quy trình kinh doanh sản xuất vật liệu composite. Kích hoạt "quy trình AHC", "tự động hóa AHC", "tiếp nhận khách hàng", "hoàn thành dự án", "tự động hóa email AHC".
 compatibility: Requires ClickUp API, Pipedrive API, WhatsApp integration, and email monitoring
 metadata:
   author: Andre Antunes  

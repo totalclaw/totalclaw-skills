@@ -1,6 +1,10 @@
 ---
 name: "AI Image Generation & Editor — Nanobanana, GPT Image, ComfyUI"
 description: Generate images from text with multi-provider routing — supports Nanobanana 2, Seedream 5.0, GPT Image, and local ComfyUI workflows. Includes 1,300+ curated prompts and style-aware prompt enhancement. Use when users want to create images, design assets, enhance prompts, or manage AI art workflows.
+description_zh: "通过多提供商路由从文本生成图像——支持 Nanobanana 2、Seedream 5.0、GPT Image 和本地 ComfyUI 工作流。包含 1,300+ 精选提示词和风格感知的提示词增强。适用于用户想要创建图像、设计素材、增强提示词或管理 AI 艺术工作流时。"
+description_ar: "أنشئ صورًا من النص مع توجيه متعدد المزودين — يدعم Nanobanana 2 وSeedream 5.0 وGPT Image وسير عمل ComfyUI المحلي. يتضمن أكثر من 1,300 موجّه منسق وتحسين موجّه واعٍ بالأسلوب. يُستخدم عندما يريد المستخدمون إنشاء صور أو أصول تصميم أو تحسين موجّهات أو إدارة سير عمل فن الذكاء الاصطناعي."
+description_ms: "Jana imej daripada teks dengan penghalaan berbilang penyedia — menyokong Nanobanana 2, Seedream 5.0, GPT Image dan aliran kerja ComfyUI tempatan. Termasuk 1,300+ prompt terpilih dan penambahbaikan prompt peka gaya. Gunakan apabila pengguna ingin mencipta imej, aset reka bentuk, menambah baik prompt atau mengurus aliran kerja seni AI."
+description_vi: "Tạo hình ảnh từ văn bản với định tuyến đa nhà cung cấp — hỗ trợ Nanobanana 2, Seedream 5.0, GPT Image và quy trình ComfyUI cục bộ. Bao gồm hơn 1.300 lời nhắc được tuyển chọn và tăng cường lời nhắc nhận biết phong cách. Dùng khi người dùng muốn tạo hình ảnh, thiết kế tài sản, tăng cường lời nhắc hoặc quản lý quy trình nghệ thuật AI."
 version: 1.0.14
 homepage: https://github.com/jau123/MeiGen-AI-Design-MCP
 metadata: {"clawdbot":{"emoji":"🎨","requires":{"bins":["mcporter","npx","node"]}}}

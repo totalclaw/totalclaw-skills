@@ -1,6 +1,10 @@
 ---
 name: seedance-prompt-en
 description: "为极萌Seedance 2.0多模态AI视频生成编写有效提示。当用户想要通过 @ 参考系统使用文本、图像、视频和音频输入创建视频提示时使用。涵盖镜头移动、效果复制、视频延伸、剪辑、音乐节拍、电商广告、短剧、教育内容。"
+description_en: "Write effective tips for the extremely cute Seedance 2.0 multi-modal AI video generation. Used when the user wants to create a video prompt using text, image, video, and audio input via the @reference system. Covering camera movement, effect copying, video extension, editing, music beats, e-commerce advertising, short plays, and educational content."
+description_ar: "اكتب نصائح فعالة لإنشاء فيديو Seedance 2.0 اللطيف للغاية والمدعم بالذكاء الاصطناعي متعدد الوسائط. يُستخدم عندما يريد المستخدم إنشاء مطالبة فيديو باستخدام إدخال النص والصورة والفيديو والصوت عبر النظام المرجعي. يغطي حركة الكاميرا، ونسخ التأثيرات، وتمديد الفيديو، والتحرير، وإيقاعات الموسيقى، وإعلانات التجارة الإلكترونية، والمسرحيات القصيرة، والمحتوى التعليمي."
+description_ms: "Tulis gesaan berkesan untuk penjanaan video AI multimodal Jimeng Seedance 2.0. Gunakan apabila pengguna ingin mencipta gesaan video menggunakan input teks, imej, video dan audio melalui sistem rujukan @. Merangkumi pergerakan kamera, peniruan kesan, sambungan video, suntingan, rentak muzik, iklan e-dagang, drama pendek, kandungan pendidikan."
+description_vi: "Viết lời nhắc hiệu quả cho tạo video AI đa phương thức Seedance 2.0 của Jimeng. Sử dụng khi người dùng muốn tạo lời nhắc video bằng đầu vào văn bản, hình ảnh, video và âm thanh thông qua hệ thống tham chiếu @. Bao gồm di chuyển ống kính, sao chép hiệu ứng, mở rộng video, chỉnh sửa, nhịp nhạc, quảng cáo thương mại điện tử, phim ngắn, nội dung giáo dục."
 
 ---
 

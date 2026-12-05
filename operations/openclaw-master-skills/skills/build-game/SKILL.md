@@ -1,6 +1,10 @@
 ---
 name: build-game
 description: Generate and iteratively develop polished 3D browser games from natural language. Supports any genre (FPS, RPG, racing, platformer, tower defense, etc.), custom characters/enemies/settings, reference images, and ongoing iteration. Outputs a single playable HTML file using Three.js with advanced graphics (SSAO, bloom, PBR materials, procedural textures, shader-based particles).
+description_zh: "根据自然语言生成并迭代开发精致的 3D 浏览器游戏。支持任意类型（FPS、RPG、竞速、平台跳跃、塔防等）、自定义角色/敌人/场景、参考图像以及持续迭代。输出单个可玩的 HTML 文件，使用 Three.js 并具备高级图形效果（SSAO、泛光、PBR 材质、程序化纹理、基于着色器的粒子）。"
+description_ar: "إنشاء وتطوير ألعاب ثلاثية الأبعاد مصقولة تعمل في المتصفح انطلاقًا من اللغة الطبيعية، مع دعم أي نوع من الألعاب (تصويب من منظور الشخص الأول، تقمص أدوار، سباقات، منصات، دفاع عن الأبراج، وغيرها)، وتخصيص الشخصيات والأعداء والبيئات، واستخدام صور مرجعية، والتطوير التكراري المستمر. يُخرج ملف HTML واحدًا قابلًا للعب باستخدام Three.js مع رسومات متقدمة (SSAO، وتوهج bloom، ومواد PBR، وتكسيرات إجرائية، وجسيمات قائمة على التظليل shaders)."
+description_ms: "Hasilkan dan kembangkan secara berulang permainan 3D pelayar yang kemas daripada bahasa semula jadi. Menyokong mana-mana genre (FPS, RPG, perlumbaan, platformer, pertahanan menara, dll.), watak/musuh/tetapan tersuai, imej rujukan dan lelaran berterusan. Menghasilkan satu fail HTML yang boleh dimainkan menggunakan Three.js dengan grafik lanjutan (SSAO, bloom, bahan PBR, tekstur prosedur, zarah berasaskan shader)."
+description_vi: "Tạo và phát triển lặp đi lặp lại các trò chơi 3D trên trình duyệt chỉn chu từ ngôn ngữ tự nhiên. Hỗ trợ mọi thể loại (FPS, RPG, đua xe, platformer, tower defense, v.v.), nhân vật/kẻ địch/bối cảnh tùy chỉnh, hình ảnh tham chiếu và lặp đi lặp lại liên tục. Xuất ra một tệp HTML duy nhất có thể chơi được bằng Three.js với đồ họa nâng cao (SSAO, bloom, vật liệu PBR, kết cấu thủ tục, hạt dựa trên shader)."
 argument-hint: [game description or modification, e.g. "a Pokemon game where you catch dragons"]
 allowed-tools: Bash(*), Write, Read, Edit, Glob, Grep
 metadata: {"clawdbot":{"emoji":"🎮","requires":{"bins":["python3"]}}}

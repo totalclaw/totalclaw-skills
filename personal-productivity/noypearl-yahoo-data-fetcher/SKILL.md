@@ -1,6 +1,10 @@
 ---
 name: yahoo-data-fetcher
 description: 从雅虎财经获取实时股票报价。
+description_en: "Get real-time stock quotes from Yahoo Finance."
+description_ar: "احصل على أسعار الأسهم في الوقت الحقيقي من Yahoo Finance."
+description_ms: "Dapatkan sebut harga saham masa nyata daripada Yahoo Finance."
+description_vi: "Lấy báo giá cổ phiếu thời gian thực từ Yahoo Finance."
 user-invocable: true
 metadata:
   moltbot:

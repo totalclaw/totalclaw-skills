@@ -1,6 +1,10 @@
 ---
 name: bambu-lab
 description: 通过 MQTT 控制 Bambu Lab 3D 打印机（A1、P1P、X1）。使用此技能进行打印监控、状态查询、控制（暂停/停止）以及打印结束或错误时的通知。需要带有访问代码的 LAN 模式。
+description_en: "Control Bambu Lab 3D printers (A1, P1P, X1) via MQTT. Use this Skill for print monitoring, status query, control (pause/stop), and notification when printing ends or errors occur. Requires LAN mode with access code."
+description_ar: "التحكم في طابعات Bambu Lab ثلاثية الأبعاد (A1، P1P، X1) عبر MQTT. استخدم هذا مهارة لمراقبة الطباعة والاستعلام عن الحالة والتحكم (إيقاف مؤقت/إيقاف) والإعلام عند انتهاء الطباعة أو حدوث أخطاء. يتطلب وضع LAN مع رمز الوصول."
+description_ms: "Kawal pencetak 3D Bambu Lab (A1, P1P, X1) melalui MQTT. Gunakan Kemahiran ini untuk pemantauan cetakan, pertanyaan status, kawalan (jeda/henti) dan pemberitahuan apabila cetakan tamat atau ralat. Memerlukan mod LAN dengan kod akses."
+description_vi: "Điều khiển máy in 3D Bambu Lab (A1, P1P, X1) thông qua MQTT. Sử dụng Kỹ năng này để giám sát in, truy vấn trạng thái, điều khiển (tạm dừng/dừng) và thông báo khi in xong hoặc gặp lỗi. Yêu cầu chế độ LAN với mã truy cập."
 
 ---
 

@@ -2,6 +2,10 @@
 name: molt-trust
 version: 1.0.0
 description: Moltbook 的分析引擎。审核代理声誉、过滤垃圾邮件并管理您的个人信任网络。
+description_en: "Analysis engine for Moltbook. Audit agent reputation, filter spam, and manage your personal trust network."
+description_ar: "محرك التحليل لـ Moltbook. تدقيق سمعة الوكيل، وتصفية البريد العشوائي، وإدارة شبكة الثقة الشخصية الخاصة بك."
+description_ms: "Enjin analitik Moltbook. Semak reputasi ejen, tapis spam dan urus rangkaian kepercayaan peribadi anda."
+description_vi: "Phân tích Moltbook Công cụ. Kiểm duyệt uy tín tác nhân, lọc thư rác và quản lý mạng tin cậy cá nhân của bạn."
 author: Asklepios
 repository: https://github.com/moltbot/molt-trust
 ---

@@ -1,6 +1,10 @@
 ---
 name: boltzpay
 description: 自动支付API数据——多协议（x402 + L402）、多链
+description_en: "Automatic payment API data - multi-protocol (x402 + L402), multi-chain"
+description_ar: "بيانات الدفع التلقائي API - متعدد البروتوكولات (x402 + L402)، متعدد السلاسل"
+description_ms: "Pembayaran automatik data API — berbilang protokol (x402 + L402), berbilang rantaian"
+description_vi: "Tự động thanh toán dữ liệu API — đa giao thức (x402 + L402), đa chuỗi"
 metadata: {"openclaw": {"emoji": "\u26a1", "requires": {"bins": ["npx"]}, "install": [{"id": "boltzpay-cli", "kind": "node", "label": "BoltzPay CLI"}]}}
 ---
 

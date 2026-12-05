@@ -1,6 +1,10 @@
 ---
 name: garmer
 description: 从 Garmin Connect 中提取健康和健身数据，包括活动、睡眠、心率、压力、步数和身体成分。当用户询问其 Garmin 数据、健身指标、睡眠分析或健康见解时使用。
+description_en: "Pull health and fitness data from Garmin Connect, including activity, sleep, heart rate, stress, steps and body composition. Used when users ask for their Garmin data, fitness metrics, sleep analysis, or health insights."
+description_ar: "سحب بيانات الصحة واللياقة البدنية من Garmin Connect، بما في ذلك النشاط والنوم ومعدل ضربات القلب والضغط والخطوات وتكوين الجسم. يُستخدم عندما يطلب المستخدمون بيانات Garmin أو مقاييس اللياقة البدنية أو تحليل النوم أو الرؤى الصحية."
+description_ms: "Ekstrak data kesihatan dan kecergasan daripada Garmin Connect, termasuk aktiviti, tidur, kadar denyutan jantung, tekanan, langkah dan komposisi badan. Gunakan apabila pengguna bertanya tentang data Garmin, metrik kecergasan, analisis tidur atau pandangan kesihatan mereka."
+description_vi: "Trích xuất dữ liệu sức khỏe và thể dục từ Garmin Connect, bao gồm hoạt động, giấc ngủ, nhịp tim, mức căng thẳng, số bước và thành phần cơ thể. Sử dụng khi người dùng hỏi về dữ liệu Garmin, chỉ số thể dục, phân tích giấc ngủ hoặc thông tin sức khỏe của họ."
 license: MIT
 compatibility: Requires Python 3.10+, pip/uv for installation. Requires Garmin Connect account credentials for authentication.
 metadata:

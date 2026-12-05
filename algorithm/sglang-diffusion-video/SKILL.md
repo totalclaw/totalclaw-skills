@@ -2,6 +2,10 @@
 name: sglang-diffusion-video
 description: |
   使用本地 SGLang-Diffusion 服务器（Wan2.2、Hunyuan、FastWan 等）生成视频。使用时机：用户要求使用本地运行的 SGLang-Diffusion 实例生成、创建或渲染视频。不适用于：云托管视频 API 或图像生成（对图像使用 sglang-diffusion）。需要正在运行的 SGLang-Diffusion 服务器并加载了视频模型。
+description_en: "Generate videos using a local SGLang-Diffusion server (Wan2.2, Hunyuan, FastWan, etc.). When to use: the user asks to generate, create, or render video using a locally running SGLang-Diffusion instance. Not for: cloud-hosted video API or image generation (use sglang-diffusion for images). Requires a running SGLang-Diffusion server with a video model loaded."
+description_ar: "أنشئ فيديوهات باستخدام خادم SGLang-Diffusion المحلي (Wan2.2، Hunyuan، FastWan، إلخ). متى تستخدمه: عندما يطلب المستخدم إنشاء أو توليد أو عرض فيديو باستخدام نسخة SGLang-Diffusion تعمل محليًا. لا تستخدمه مع: فيديوهات مستضافة سحابيًا API أو إنشاء الصور (استخدم sglang-diffusion للصور). يتطلب خادم SGLang-Diffusion قيد التشغيل مع تحميل نموذج فيديو."
+description_ms: "Jana video menggunakan pelayan SGLang-Diffusion tempatan (Wan2.2, Hunyuan, FastWan dsb.). Bila digunakan: pengguna meminta untuk menjana, mencipta atau merender video menggunakan instans SGLang-Diffusion yang berjalan secara tempatan. Tidak sesuai untuk: API video yang dihoskan di awan atau penjanaan imej (gunakan sglang-diffusion untuk imej). Memerlukan pelayan SGLang-Diffusion yang sedang berjalan dengan model video dimuatkan."
+description_vi: "Sử dụng máy chủ SGLang-Diffusion cục bộ (Wan2.2, Hunyuan, FastWan, v.v.) để tạo video. Khi dùng: người dùng yêu cầu tạo, sinh hoặc kết xuất video bằng phiên bản SGLang-Diffusion chạy cục bộ. Không áp dụng cho: API video lưu trữ đám mây hoặc tạo hình ảnh (dùng sglang-diffusion cho hình ảnh). Cần máy chủ SGLang-Diffusion đang chạy và đã tải mô hình video."
 homepage: https://github.com/sgl-project/sglang
 metadata:
  {

@@ -6,6 +6,14 @@ description: |
   “部署此”、“在网络上共享此”、“制作一个网站”、“将其放到网上”、
   “上传到网络”、“创建网页”、“共享链接”、“为该网站提供服务”、
   或“生成 URL”。输出一个实时的、可共享的 URL：{slug}.here.now。
+description_en: >-
+  Publish files and folders to the web instantly. Static hosting for HTML websites, images, PDFs, and any file type. Use when asked to "publish this", "host this", "deploy this", "share this on the web", "make a website", "put it online", "upload to the web", "create a webpage", "share a link", "serve the site", or "generate a URL". Outputs a live, shareable URL: {slug}.here.now.
+description_ar: >-
+  انشر الملفات والمجلدات على الويب فورًا. استضافة ثابتة لمواقع HTML، والصور، وملفات PDF، وأي نوع ملفات. يُستخدم عند الطلب "انشر هذا"، "استضف هذا"، "انشر هذا"، "شارك هذا على الويب"، "أنشئ موقعًا"، "ضعه على الإنترنت"، "ارفع إلى الويب"، "أنشئ صفحة ويب"، "رابط مشاركة"، "قدّم خدمة لهذا الموقع"، أو "أنشئ URL". يُخرج URL مباشرًا قابلًا للمشاركة: {slug}.here.now.
+description_ms: >-
+  Terbitkan fail dan folder ke web dengan segera. Pengehosan statik untuk laman HTML, imej, PDF dan sebarang jenis fail. Gunakan apabila diminta untuk "terbitkan ini", "hoskan ini", "deploy ini", "kongsi ini di web", "buat laman web", "letakkan dalam talian", "muat naik ke web", "cipta halaman web", "kongsi pautan", "sajikan laman web itu", atau "jana URL". Outputkan URL langsung yang boleh dikongsi: {slug}.here.now.
+description_vi: >-
+  Xuất bản tệp và thư mục lên web ngay. Lưu trữ tĩnh cho trang HTML, hình ảnh, PDF và mọi loại tệp. Dùng khi được yêu cầu "xuất bản cái này", "lưu trữ cái này", "triển khai cái này", "chia sẻ cái này trên web", "tạo một trang web", "đưa nó lên mạng", "tải lên web", "tạo trang web", "chia sẻ liên kết", "phục vụ trang web đó" hoặc "tạo URL". Xuất ra một URL trực tiếp, có thể chia sẻ: {slug}.here.now.
 
 ---
 

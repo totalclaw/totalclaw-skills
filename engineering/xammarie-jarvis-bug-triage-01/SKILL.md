@@ -1,6 +1,10 @@
 ---
 name: jarvis-bug-triage-01
 description: 通过重现隔离和风险优先修复来快速分类生产错误。在处理需要可重复步骤、质量关卡和实际输出的开发工作时使用。
+description_en: "Quickly triage production bugs with reproducible isolation and risk-prioritized remediation. Use when working on development work that requires repeatable steps, quality gates, and realistic output."
+description_ar: "فرز أخطاء الإنتاج بسرعة من خلال عزل قابل للتكرار ومعالجة حسب أولويات المخاطر. استخدمه عند العمل على أعمال التطوير التي تتطلب خطوات متكررة وبوابات عالية الجودة ومخرجات واقعية."
+description_ms: "Triaj pepijat pengeluaran dengan pantas melalui pembiakan pengasingan dan pembaikan keutamaan risiko. Gunakan semasa mengendalikan kerja pembangunan yang memerlukan langkah boleh ulang, pusat pemeriksaan kualiti dan output sebenar."
+description_vi: "Phân loại nhanh lỗi sản xuất bằng cách tái hiện cô lập và ưu tiên sửa lỗi theo rủi ro. Dùng khi xử lý công việc phát triển cần các bước có thể lặp lại, cổng chất lượng và đầu ra thực tế."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: cyber-security-engineer
 description: OpenClaw 权限治理和强化的安全工程工作流程。用于最低权限执行、优先批准特权操作、空闲超时控制、端口 + 出口监控以及符合 ISO 27001/NIST 的合规性报告和缓解措施。
+description_en: "OpenClaw Security engineering Workflow for authority management and enhancement. Used for least privilege execution, prior approval of privileged operations, idle timeout control, port + egress monitoring, and ISO 27001/NIST compliant compliance reporting and mitigation."
+description_ar: "سير عمل هندسة الأمان في OpenClaw لحوكمة الأذونات وتعزيزها. يُستخدم لتنفيذ أقل الامتيازات، والموافقة المسبقة على العمليات المميزة، والتحكم في مهلة الخمول، ومراقبة المنفذ + الخروج، وإعداد تقارير الامتثال المتوافقة مع ISO 27001/NIST والتخفيف من آثارها."
+description_ms: "Aliran kerja tadbir urus kebenaran dan kejuruteraan keselamatan yang diperkukuh untuk OpenClaw. Untuk pelaksanaan keistimewaan minimum, kelulusan keutamaan untuk operasi istimewa, kawalan tamat masa melahu, pemantauan port + keluar, serta laporan pematuhan dan langkah mitigasi ISO 27001/NIST."
+description_vi: "Quy trình quản trị quyền và kỹ thuật bảo mật tăng cường của OpenClaw. Dùng cho thực thi đặc quyền tối thiểu, phê duyệt ưu tiên các thao tác đặc quyền, kiểm soát thời gian chờ nhàn rỗi, giám sát cổng + lưu lượng ra và báo cáo tuân thủ ISO 27001/NIST cùng các biện pháp giảm thiểu."
 
 ---
 

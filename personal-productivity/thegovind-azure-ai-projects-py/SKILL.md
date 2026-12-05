@@ -2,6 +2,10 @@
 name: azure-ai-projects-py
 description: |
   使用 Azure AI 项目 Python SDK (azure-ai-projects) 构建 AI 应用程序。在使用 Foundry 项目客户端、使用 PromptAgentDefinition 创建版本化代理、运行评估、管理连接/部署/数据集/索引或使用 OpenAI 兼容客户端时使用。这是高级 Foundry SDK - 对于低级代理操作，请使用 azure-ai-agents-python 技能。
+description_en: "Build AI applications with Azure AI Projects Python SDK (azure-ai-projects). Use when working with the Foundry project client, creating versioned agents with PromptAgentDefinition, running evaluations, managing connections/deployments/datasets/indexes, or using OpenAI-compatible clients. This is the high-level Foundry SDK—for low-level agent operations, use the azure-ai-agents-python skill."
+description_ar: "استخدم Azure AI Projects Python SDK (azure-ai-projects) لبناء تطبيقات ذكاء اصطناعي. استخدمه عند العمل مع عميل مشروع Foundry، أو إنشاء وكلاء مُصدَّرين بإصدارات باستخدام PromptAgentDefinition، أو تشغيل التقييمات، أو إدارة الاتصالات/عمليات النشر/مجموعات البيانات/الفهارس، أو استخدام عميل متوافق مع OpenAI. هذا SDK Foundry عالي المستوى — لعمليات الوكلاء منخفضة المستوى، استخدم مهارة azure-ai-agents-python."
+description_ms: "Bina aplikasi AI menggunakan Azure AI Projects Python SDK (azure-ai-projects). Gunakan semasa menggunakan klien projek Foundry, mencipta ejen berversi dengan PromptAgentDefinition, menjalankan penilaian, mengurus sambungan/penggunaan/dataset/indeks atau menggunakan klien serasi OpenAI. Ini ialah SDK Foundry peringkat tinggi - untuk operasi ejen peringkat rendah, gunakan Kemahiran azure-ai-agents-python."
+description_vi: "Sử dụng Azure AI Project Python SDK (azure-ai-projects) để xây dựng ứng dụng AI. Sử dụng khi dùng ứng dụng khách dự án Foundry, tạo tác nhân có phiên bản bằng PromptAgentDefinition, chạy đánh giá, quản lý kết nối/triển khai/bộ dữ liệu/chỉ mục hoặc dùng ứng dụng khách tương thích OpenAI. Đây là SDK Foundry cấp cao - để thao tác tác nhân cấp thấp, hãy dùng Kỹ năng azure-ai-agents-python."
 package: azure-ai-projects
 ---
 

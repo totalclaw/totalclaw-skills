@@ -1,6 +1,10 @@
 ---
 name: git-changelog
 description: 从 git 历史记录自动生成漂亮的变更日志，并按传统提交类型分组
+description_en: "Automatically generate beautiful changelogs from git history, grouped by traditional commit types"
+description_ar: "إنشاء سجلات تغييرات رائعة تلقائيًا من سجل git، مجمعة حسب أنواع الالتزام التقليدية"
+description_ms: "Jana changelog cantik secara automatik daripada sejarah git, dikumpulkan mengikut jenis commit konvensional"
+description_vi: "Tự động tạo nhật ký thay đổi đẹp mắt từ lịch sử git, nhóm theo loại commit truyền thống"
 version: 1.0.0
 author: Sovereign Skills
 tags: [openclaw, agent-skills, automation, productivity, free, git, changelog, devops]

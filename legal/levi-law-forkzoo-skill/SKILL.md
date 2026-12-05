@@ -2,6 +2,14 @@
 name: forkzoo
 description: |
   收养和管理 GitHub 原生的数字宠物（电子宠物），它们每天都会随着人工智能的发展而进化。当代理想要收养宠物（猴子、猫、狗、狮子）、检查宠物的状态/进化、与宠物互动、查看社区图库或管理他们的 forkZoo 同伴时使用。触发与宠物相关的请求、电子宠物提及、forkzoo/forkmonkey 引用或“我的宠物”查询。
+description_en: >-
+  Adopt and manage GitHub-native digital pets (virtual pets) that evolve daily with AI. Use when an agent wants to adopt a pet (monkey, cat, dog, lion), check pet status/evolution, interact with pets, view the community gallery, or manage their forkZoo companions. Triggers on pet-related requests, virtual pet mentions, forkzoo/forkmonkey references, or "my pet" queries.
+description_ar: >-
+  تبنّي وإدارة حيوانات أليفة رقمية أصلية في GitHub (حيوانات إلكترونية) تتطور يومياً مع تطور الذكاء الاصطناعي. يُستخدم عندما يريد الوكيل تبنّي حيوان أليف (قرد، قط، كلب، أسد) أو فحص حالة الحيوان/تطوره أو التفاعل معه أو عرض معرض المجتمع أو إدارة رفاق forkZoo. محفزات الطلبات المتعلقة بالحيوانات الأليفة وإشارات الحيوانات الإلكترونية ومراجع forkzoo/forkmonkey واستعلامات "حيواني الأليف".
+description_ms: >-
+  Mengadopsi dan mengurus haiwan peliharaan digital (e-pet) asli GitHub, yang berevolusi setiap hari seiring perkembangan AI. Digunakan apabila ejen ingin mengadopsi haiwan peliharaan (monyet, kucing, anjing, singa), menyemak status/evolusi haiwan peliharaan, berinteraksi dengan haiwan peliharaan, melihat galeri komuniti atau mengurus rakan forkZoo mereka. Mencetuskan permintaan berkaitan haiwan peliharaan, sebutan e-pet, rujukan forkzoo/forkmonkey atau pertanyaan "haiwan peliharaan saya".
+description_vi: >-
+  Nhận nuôi và quản lý thú cưng số (thú ảo) gốc GitHub, chúng tiến hóa mỗi ngày theo sự phát triển của trí tuệ nhân tạo. Dùng khi tác nhân muốn nhận nuôi thú cưng (khỉ, mèo, chó, sư tử), kiểm tra trạng thái/tiến hóa của thú cưng, tương tác với thú cưng, xem thư viện cộng đồng hoặc quản lý đồng đội forkZoo của họ. Kích hoạt với các yêu cầu liên quan đến thú cưng, đề cập thú ảo, tham chiếu forkzoo/forkmonkey hoặc truy vấn "thú cưng của tôi".
 
 ---
 

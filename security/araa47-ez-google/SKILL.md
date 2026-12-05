@@ -2,6 +2,10 @@
 name: ez-google
 description: |
   当要求发送电子邮件、检查收件箱、阅读电子邮件、检查日历、安排会议、创建活动、搜索 Google 云端硬盘、创建 Google 文档、读取或编写电子表格、查找联系人或涉及 Gmail、Google 日历、云端硬盘、文档、表格、幻灯片或联系人的任何任务时使用。代理友好，具有托管 OAuth - 无需 API 密钥。
+description_en: "Use when asked to send email, check the inbox, read email, check the calendar, schedule meetings, create events, search Google Drive, create Google Docs, read or write spreadsheets, find contacts, or any task involving Gmail, Google Calendar, Drive, Docs, Sheets, Slides, or Contacts. Agent-friendly, with managed OAuth — no API keys needed."
+description_ar: "يُستخدم عند طلب إرسال بريد إلكتروني أو فحص صندوق الوارد أو قراءة البريد الإلكتروني أو فحص التقويم أو جدولة اجتماع أو إنشاء حدث أو البحث في Google Drive أو إنشاء مستند Google أو قراءة أو كتابة جدول بيانات أو العثور على جهات اتصال أو أي مهمة تتعلق بـ Gmail أو Google Calendar أو Drive أو Docs أو Sheets أو Slides أو جهات الاتصال. صديق للوكيل، مع OAuth مُدار - لا حاجة لمفتاح API."
+description_ms: "Digunakan apabila diminta menghantar e-mel, menyemak peti masuk, membaca e-mel, menyemak kalendar, menjadualkan mesyuarat, mencipta acara, mencari Google Drive, mencipta Google Docs, membaca atau menulis hamparan, mencari kenalan atau sebarang tugas yang melibatkan Gmail, Google Calendar, Drive, Docs, Sheets, Slides atau Contacts. Mesra ejen, dengan OAuth terurus - tidak perlu kunci API."
+description_vi: "Dùng khi được yêu cầu gửi email, kiểm tra hộp thư đến, đọc email, kiểm tra lịch, sắp xếp cuộc họp, tạo sự kiện, tìm kiếm Google Drive, tạo Google Docs, đọc hoặc ghi bảng tính, tìm liên hệ hoặc bất kỳ tác vụ nào liên quan đến Gmail, Google Calendar, Drive, Docs, Sheets, Slides hoặc Danh bạ. Thân thiện với tác nhân, có OAuth được quản lý - không cần khóa API."
 metadata: {"openclaw":{"emoji":"📧"}}
 ---
 

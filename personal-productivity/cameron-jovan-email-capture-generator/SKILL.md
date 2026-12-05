@@ -1,6 +1,10 @@
 ---
 name: email-capture-generator
 description: 使用经过验证的 5 部分转换框架构建高转换率的引导磁铁、挤压页面和电子邮件捕获渠道。包括选择加入表格、感谢页面和交付自动化挂钩。
+description_en: "Build high-converting lead magnets, squeeze pages, and email capture funnels using a proven 5-part conversion framework. Includes opt-in forms, thank you pages, and delivery automation hooks."
+description_ar: "أنشئ مغناطيسات رئيسية عالية التحويل وصفحات الضغط ومسارات التقاط البريد الإلكتروني باستخدام إطار تحويل مثبت مكون من 5 أجزاء. يتضمن نماذج الاشتراك وصفحات الشكر وخطافات أتمتة التسليم."
+description_ms: "Bina magnet petunjuk, halaman squeeze dan saluran tangkapan e-mel berpenukaran tinggi menggunakan rangka kerja penukaran 5 bahagian yang terbukti. Termasuk borang pilih masuk, halaman terima kasih dan cangkuk automasi penghantaran."
+description_vi: "Xây dựng nam châm thu hút, trang squeeze và phễu thu thập email chuyển đổi cao bằng khung chuyển đổi 5 phần đã được kiểm chứng. Bao gồm biểu mẫu đăng ký, trang cảm ơn và các hook tự động hóa giao hàng."
 metadata:
   openclaw:
     requires:

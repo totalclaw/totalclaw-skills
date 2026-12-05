@@ -1,6 +1,10 @@
 ---
 name: clawdbites
 description: 从 Instagram 卷轴中提取食谱。当用户发送 Instagram 卷轴链接并希望从标题中获取食谱时使用。将成分、说明和宏解析为干净的格式。
+description_en: "Pull recipes from Instagram reels. Used when a user sends an Instagram reel link and wants to get the recipe from the caption. Parse ingredients, instructions, and macros into a clean format."
+description_ar: "سحب الوصفات من بكرات Instagram. يتم استخدامه عندما يرسل المستخدم رابط Instagram reel ويريد الحصول على الوصفة من التسمية التوضيحية. تحليل المكونات والتعليمات ووحدات الماكرو إلى تنسيق نظيف."
+description_ms: "Ekstrak resipi daripada reel Instagram. Gunakan apabila pengguna menghantar pautan reel Instagram dan ingin mendapatkan resipi daripada kapsyennya. Huraikan bahan, arahan dan makro ke dalam format yang bersih."
+description_vi: "Trích xuất công thức nấu ăn từ Instagram Reels. Sử dụng khi người dùng gửi liên kết Instagram Reels và muốn lấy công thức từ chú thích. Phân tích nguyên liệu, hướng dẫn và macro thành định dạng gọn gàng."
 homepage: https://github.com/kylelol/ClawdBites
 metadata: {"clawdbot":{"emoji":"🦞","os":["darwin","linux"],"requires":{"bins":["yt-dlp","ffmpeg","whisper"]},"install":[{"id":"yt-dlp","kind":"brew","formula":"yt-dlp","bins":["yt-dlp"],"label":"Install yt-dlp via Homebrew"},{"id":"ffmpeg","kind":"brew","formula":"ffmpeg","bins":["ffmpeg"],"label":"Install ffmpeg via Homebrew"},{"id":"whisper","kind":"shell","command":"pip3 install --user openai-whisper","label":"Install Whisper (local, no API key)"}]}}
 ---

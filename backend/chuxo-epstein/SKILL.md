@@ -5,6 +5,10 @@ description: |
   免费，无需付费。按名称、主题、位置或关键字进行搜索
   解密爱泼斯坦文件的完整 DugganUSA 索引。返回文档预览，
   提到的人物、地点、飞机、证据类型和来源参考。
+description_en: "Search 44,886+ DOJ-released Jeffrey Epstein files (released January 2026). Free, no payment required. Search by name, topic, location, or keyword across the complete DugganUSA index of declassified Epstein files. Returns document previews, mentioned people, locations, aircraft, evidence types, and source references."
+description_ar: "البحث في أكثر من 44,886 وثيقة أصدرتها وزارة العدل عن Jeffrey Epstein (صدرت في يناير 2026). مجاني، دون أي رسوم. ابحث بالاسم أو الموضوع أو الموقع أو الكلمة المفتاحية في فهرس DugganUSA الكامل لوثائق Epstein غير المصنفة. يعيد معاينات الوثائق والأشخاص والأماكن والطائرات وأنواع الأدلة والمراجع المصدرية المذكورة."
+description_ms: "Cari lebih 44,886 dokumen Jeffrey Epstein yang dikeluarkan DOJ (dikeluarkan Januari 2026). Percuma, tiada bayaran. Cari mengikut nama, topik, lokasi atau kata kunci. Indeks DugganUSA lengkap fail Epstein yang dinyahklasifikasi. Kembalikan pratonton dokumen, orang, tempat, pesawat, jenis bukti dan rujukan sumber yang disebut."
+description_vi: "Tìm kiếm hơn 44.886 tài liệu Jeffrey Epstein do DOJ công bố (công bố tháng 1 năm 2026). Miễn phí, không cần trả phí. Tìm kiếm theo tên, chủ đề, vị trí hoặc từ khóa trong chỉ mục DugganUSA đầy đủ của tài liệu Epstein đã giải mật. Trả về bản xem trước tài liệu, các nhân vật, địa điểm, máy bay, loại bằng chứng và tham chiếu nguồn được đề cập."
 metadata:
   author: project-einstein
   version: "1.1.0"

@@ -2,6 +2,10 @@
 name: jina-reader
 description: |
   使用 Jina Reader API 从任何 URL 中提取干净、可读的 Markdown 内容。当您需要获取和解析网页而不处理 HTML、JavaScript 渲染或付费墙时使用。非常适合研究、文章摘要、内容分析以及使用 tavilly-search、web_search 或 searchxng 技能的搜索结果。
+description_en: "Use Jina Reader API to extract clean, readable Markdown content from any URL. Use when you need to fetch and parse web pages without dealing with HTML, JavaScript rendering, or paywalls. Ideal for research, article summaries, content analysis, and search results using tavilly-search, web_search, or searchxng skills."
+description_ar: "استخرج محتوى Markdown نظيفًا وقابلًا للقراءة من أي URL باستخدام Jina Reader API. يُستخدم عندما تحتاج إلى جلب صفحات الويب وتحليلها دون التعامل مع HTML أو عرض JavaScript أو جدران الدفع. مثالي للبحث وملخصات المقالات وتحليل المحتوى ونتائج البحث باستخدام مهارات tavilly-search أو web_search أو searchxng."
+description_ms: "Ekstrak kandungan Markdown yang bersih dan mudah dibaca daripada mana-mana URL menggunakan Jina Reader API. Gunakan apabila anda perlu mendapatkan dan menghuraikan halaman web tanpa mengendalikan HTML, render JavaScript atau paywall. Sangat sesuai untuk penyelidikan, ringkasan artikel, analisis kandungan dan hasil carian menggunakan tavilly-search, web_search atau searchxng Kemahiran."
+description_vi: "Trích xuất nội dung Markdown sạch, dễ đọc từ bất kỳ URL nào bằng Jina Reader API. Dùng khi bạn cần tải và phân tích trang web mà không phải xử lý HTML, kết xuất JavaScript hoặc tường phí. Rất phù hợp cho nghiên cứu, tóm tắt bài viết, phân tích nội dung và kết quả tìm kiếm với tavilly-search, web_search hoặc searchxng Kỹ năng."
 
 ---
 

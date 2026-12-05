@@ -2,6 +2,10 @@
 name: kibibot
 description: |
   在链上创建代币、检查费用收入、检查 Kibi Credit 余额、触发代理信用重新加载，并与 KibiBot 的 Agent API 和 Kibi LLM Gateway 交互。当要求通过 KibiBot 创建代币、检查跨链和平台的费用收入、检查 KibiBot Kibi Credit 余额、检查每日代币创建配额、从交易钱包重新加载积分或通过 KibiBot 网关进行 LLM 调用时使用。
+description_en: "Create tokens on-chain, check fee revenue, check Kibi Credit balance, trigger agent credit reload, and interact with KibiBot's Agent API and Kibi LLM Gateway. Use when asked to create tokens via KibiBot, check cross-chain and platform fee revenue, check KibiBot Kibi Credit balance, check daily token creation quota, reload credits from the trading wallet, or make LLM calls through the KibiBot gateway."
+description_ar: "أنشئ رموزًا على السلسلة، وتحقق من إيرادات الرسوم، وتحقق من رصيد Kibi Credit، وأعد تحميل رصيد الوكيل، وتفاعل مع Agent API من KibiBot وبوابة Kibi LLM. استخدمه عند طلب إنشاء رمز عبر KibiBot، أو التحقق من إيرادات الرسوم عبر السلاسل والمنصات، أو التحقق من رصيد Kibi Credit في KibiBot، أو التحقق من الحصة اليومية لإنشاء الرموز، أو إعادة تحميل الرصيد من محفظة التداول، أو إجراء استدعاءات LLM عبر بوابة KibiBot."
+description_ms: "Cipta token pada rantaian, semak hasil yuran, semak baki Kibi Credit, cetuskan muat semula kredit ejen, dan berinteraksi dengan Ejen API KibiBot dan Kibi LLM Gateway. Gunakan apabila diminta mencipta token melalui KibiBot, menyemak hasil yuran merentas rantaian dan platform, menyemak baki Kibi Credit KibiBot, menyemak kuota penciptaan token harian, memuat semula kredit daripada dompet transaksi, atau membuat panggilan LLM melalui gerbang KibiBot."
+description_vi: "Tạo token trên chuỗi, kiểm tra doanh thu phí, kiểm tra số dư Kibi Credit, kích hoạt tải lại tín dụng đại lý và tương tác với Agent API của KibiBot và Kibi LLM Gateway. Dùng khi được yêu cầu tạo token qua KibiBot, kiểm tra doanh thu phí xuyên chuỗi và nền tảng, kiểm tra số dư Kibi Credit của KibiBot, kiểm tra hạn mức tạo token hàng ngày, tải lại điểm từ ví giao dịch hoặc gọi LLM qua cổng KibiBot."
 
 ---
 

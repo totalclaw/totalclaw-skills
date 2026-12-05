@@ -1,6 +1,10 @@
 ---
 name: client-data-management
 description: 希腊会计师事务所的安全客户数据库。管理配置文件、AFM 编号、加密合规历史记录和 GDPR 合规性。
+description_en: "Secure client database for Greek accounting firms. Manage profiles, AFM numbers, encryption compliance history, and GDPR compliance."
+description_ar: "قاعدة بيانات آمنة للعملاء لشركات المحاسبة اليونانية. إدارة الملفات الشخصية وأرقام AFM وتاريخ الامتثال للتشفير والامتثال للقانون العام لحماية البيانات."
+description_ms: "Pangkalan data klien selamat firma perakaunan Yunani. Urus profil, nombor AFM, sejarah pematuhan penyulitan dan pematuhan GDPR."
+description_vi: "Cơ sở dữ liệu khách hàng an toàn của công ty kế toán Hy Lạp. Quản lý hồ sơ, số AFM, lịch sử tuân thủ được mã hóa và tuân thủ GDPR."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

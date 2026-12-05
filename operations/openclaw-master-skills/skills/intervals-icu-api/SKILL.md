@@ -1,6 +1,10 @@
 ---
 name: intervals-icu-api
 description: Complete guide for accessing and managing training data with the intervals.icu API. Use when working with Intervals.icu athlete profiles, activities, workouts, events, wellness data, and training plans. Covers authentication, retrieving activities with combined data fields, managing calendar events with planned workouts, and creating/updating training data. Includes curl examples for all major operations.
+description_zh: "使用 intervals.icu API 访问和管理训练数据的完整指南。在处理 Intervals.icu 运动员档案、活动、训练、事件、健康数据和训练计划时使用。涵盖身份验证、检索带组合数据字段的活动、管理带计划训练的日历事件，以及创建/更新训练数据。包含所有主要操作的 curl 示例。"
+description_ar: "دليل شامل للوصول إلى بيانات التدريب وإدارتها باستخدام واجهة intervals.icu API. استخدمه عند التعامل مع ملفات رياضيين Intervals.icu والأنشطة والتمارين والأحداث وبيانات العافية وخطط التدريب. يغطي المصادقة، واسترجاع الأنشطة بحقول بيانات مدمجة، وإدارة أحداث التقويم مع التمارين المخططة، وإنشاء/تحديث بيانات التدريب. يتضمن أمثلة curl لجميع العمليات الرئيسية."
+description_ms: "Panduan lengkap untuk mengakses dan mengurus data latihan dengan API intervals.icu. Gunakan apabila bekerja dengan profil atlet Intervals.icu, aktiviti, senaman, acara, data kesihatan, dan pelan latihan. Merangkumi pengesahan, mendapatkan aktiviti dengan medan data gabungan, mengurus acara kalendar dengan senaman terancang, dan mencipta/mengemas kini data latihan. Termasuk contoh curl untuk semua operasi utama."
+description_vi: "Hướng dẫn đầy đủ về truy cập và quản lý dữ liệu huấn luyện với API intervals.icu. Dùng khi làm việc với hồ sơ vận động viên, hoạt động, bài tập, sự kiện, dữ liệu sức khỏe và kế hoạch huấn luyện trên Intervals.icu. Bao gồm xác thực, truy xuất hoạt động với các trường dữ liệu kết hợp, quản lý sự kiện lịch với bài tập dự kiến và tạo/cập nhật dữ liệu huấn luyện. Gồm ví dụ curl cho mọi thao tác chính."
 ---
 
 # Intervals.icu API Skill

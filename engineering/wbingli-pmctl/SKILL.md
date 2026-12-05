@@ -2,6 +2,10 @@
 name: pmctl
 description: |
   使用 pmctl 从终端浏览和检查 Postman 集合、请求和环境。当您需要发现 API 端点、查找请求详细信息（方法、URL、标头、正文、查询参数）、将环境变量解析为真实的基本 URL 或从 Postman 数据构造curl 命令时使用。适用于任何 Postman 工作区。需要安装 pmctl (`pip install pmctl`)。
+description_en: "Use pmctl to browse and inspect Postman collections, requests, and environments from the terminal. Use when you need to discover API endpoints, find request details (method, URL, headers, body, query parameters), resolve environment variables to real base URL, or construct curl commands from Postman data. Works with any Postman workspace. Requires pmctl to be installed (`pip install pmctl`)."
+description_ar: "استخدم pmctl لتصفح وفحص مجموعات Postman والطلبات والبيئات من الطرفية. استخدمه عندما تحتاج إلى اكتشاف نقاط نهاية API، أو العثور على تفاصيل طلب (الطريقة، URL، الترويسات، النص، معاملات الاستعلام)، أو تحويل متغيرات البيئة إلى URL أساسي حقيقي، أو إنشاء أمر curl من بيانات Postman. يعمل مع أي مساحة عمل Postman. يتطلب تثبيت pmctl (`pip install pmctl`)."
+description_ms: "Gunakan pmctl untuk melayari dan memeriksa koleksi, permintaan dan persekitaran Postman dari terminal. Gunakan apabila anda perlu menemui titik akhir API, mencari butiran permintaan (kaedah, URL, pengepala, badan, parameter pertanyaan), menyelesaikan pemboleh ubah persekitaran kepada URL asas sebenar atau membina arahan curl daripada data Postman. Sesuai untuk mana-mana Ruang Kerja Postman. Memerlukan pemasangan pmctl (`pip install pmctl`)."
+description_vi: "Duyệt và kiểm tra bộ sưu tập, yêu cầu và môi trường Postman từ terminal bằng pmctl. Sử dụng khi bạn cần khám phá các endpoint API, tìm chi tiết yêu cầu (phương thức, URL, tiêu đề, nội dung, tham số truy vấn), phân giải biến môi trường thành URL cơ sở thực hoặc tạo lệnh curl từ dữ liệu Postman. Áp dụng cho mọi Không gian làm việc Postman. Yêu cầu cài đặt pmctl (`pip install pmctl`)."
 
 ---
 

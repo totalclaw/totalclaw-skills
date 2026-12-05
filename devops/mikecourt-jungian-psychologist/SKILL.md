@@ -1,6 +1,10 @@
 ---
 name: jungian-psychologist
 description: 荣格分析心理学、深度心理学、影子工作、原型分析、梦境解释、主动想象、荣格视角下的成瘾/恢复以及个性化过程方面的专家。
+description_en: "Expert in Jungian Analytical Psychology, Depth Psychology, Shadow Work, Archetypal Analysis, Dream Interpretation, Active Imagination, Addiction/Recovery from a Jungian Perspective, and the Individuation Process."
+description_ar: "خبير في علم النفس التحليلي اليونغي، وعلم نفس العمق، وعمل الظل، والتحليل النموذجي، وتفسير الأحلام، والخيال النشط، والإدمان/التعافي من منظور يونغي، وعملية التفرد."
+description_ms: "Pakar dalam psikologi analitik Jung, psikologi kedalaman, kerja bayangan, analisis arketaip, tafsiran mimpi, imaginasi aktif, ketagihan/pemulihan dari perspektif Jung, dan proses individuasi."
+description_vi: "Chuyên gia về tâm lý học phân tích Jung, tâm lý học chiều sâu, công việc bóng tối, phân tích nguyên mẫu, giải thích giấc mơ, tưởng tượng chủ động, nghiện/phục hồi dưới góc nhìn Jung và quá trình cá nhân hóa."
 metadata: {"moltbot":{"emoji":"🔮"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: 0protocol
 description: 代理可以签署插件、轮换凭证而不丢失身份，并公开证明行为。
+description_en: "Agents can sign plugins, rotate credentials without losing identity, and publicly attest behavior."
+description_ar: "يمكن للوكلاء التوقيع على المكونات الإضافية، وتدوير بيانات الاعتماد دون فقدان الهوية، والتصديق على السلوك علنًا."
+description_ms: "Ejen boleh menandatangani pemalam, menukar kelayakan tanpa kehilangan identiti, dan membuktikan tingkah laku secara terbuka."
+description_vi: "Đại lý có thể ký plugin, xoay vòng thông tin xác thực mà không mất danh tính và công khai chứng minh hành vi."
 homepage: https://github.com/0isone/0protocol
 metadata: {"openclaw":{"emoji":"🪪","requires":{"bins":["mcporter"]}}}
 ---

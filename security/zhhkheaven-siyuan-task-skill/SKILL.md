@@ -1,6 +1,10 @@
 ---
 name: siyuan-task
 description: 通过 HTTP API 管理思源笔记中的任务。创建、查询、更新和组织存储在任务清单文档（带有任务数据库）和相关材料的子文档中的任务。当用户提及思源、任务管理或需要跟踪工作项目时使用。
+description_en: "Use HTTP API to manage tasks in Siyuan Notes. Create, query, update, and organize tasks stored in task list documents (with task databases) and subdocuments of related materials. Used when users refer to thinking, task management, or need to track work projects."
+description_ar: "استخدم HTTP API لإدارة المهام في Siyuan Notes. إنشاء المهام المخزنة في مستندات قائمة المهام والاستعلام عنها وتحديثها وتنظيمها (مع قواعد بيانات المهام) والمستندات الثانوية للمواد ذات الصلة. يُستخدم عندما يشير المستخدمون إلى التفكير أو إدارة المهام أو الحاجة إلى تتبع مشاريع العمل."
+description_ms: "Urus tugasan dalam Siyuan Notes melalui HTTP API. Cipta, siasat, kemas kini dan atur tugasan yang disimpan dalam dokumen senarai tugasan (dengan pangkalan data tugasan) dan subdokumen bahan berkaitan. Gunakan apabila pengguna menyebut Siyuan, pengurusan tugasan atau perlu menjejak item kerja."
+description_vi: "Quản lý tác vụ trong SiYuan Note qua HTTP API. Tạo, truy vấn, cập nhật và sắp xếp các tác vụ được lưu trữ trong tài liệu danh sách tác vụ (có cơ sở dữ liệu tác vụ) và các tài liệu con của tài liệu liên quan. Dùng khi người dùng nhắc đến SiYuan, quản lý tác vụ hoặc cần theo dõi các hạng mục công việc."
 compatibility: Requires Python 3.7+ and network access to SiYuan Note instance.
 metadata:
   author: walter

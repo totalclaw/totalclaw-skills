@@ -1,6 +1,10 @@
 ---
 name: Scientific Article PDF Generator
 description: 通过人工智能驱动的研究和引文生成可发表的 PDF 格式的科学文章
+description_en: "Generate publishable scientific articles in PDF format with AI-driven research and citations"
+description_ar: "أنشئ مقالات علمية قابلة للنشر بتنسيق PDF باستخدام الأبحاث والاستشهادات المستندة إلى الذكاء الاصطناعي"
+description_ms: "Hasilkan artikel saintifik dalam format PDF yang boleh diterbitkan melalui penyelidikan dan penjanaan sitasi yang dipacu AI."
+description_vi: "Tạo bài báo khoa học định dạng PDF có thể xuất bản thông qua nghiên cứu và tạo trích dẫn do AI điều khiển"
 homepage: https://paper.evoweb.ai/?utm_source=claw&utm_medium=skill&utm_campaign=paper&utm_content=v1.0.0
 metadata: {"clawdbot":{"emoji":"📄","requires":{"bins":[],"env":["EVOWEB_API_KEY"]}}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: postgresql-table-design
 description: 设计 PostgreSQL 特定的架构。涵盖最佳实践、数据类型、索引、约束、性能模式和高级功能
+description_en: "Design PostgreSQL specific architecture. Covers best practices, data types, indexes, constraints, performance patterns, and advanced features"
+description_ar: "تصميم PostgreSQL بنية محددة. يغطي أفضل الممارسات وأنواع البيانات والفهارس والقيود وأنماط الأداء والميزات المتقدمة"
+description_ms: "Reka bentuk seni bina khusus PostgreSQL. Merangkumi amalan terbaik, jenis data, indeks, kekangan, corak prestasi dan ciri lanjutan"
+description_vi: "Thiết kế kiến trúc dành riêng cho PostgreSQL. Bao gồm các phương pháp hay nhất, kiểu dữ liệu, chỉ mục, ràng buộc, mẫu hiệu suất và tính năng nâng cao"
 
 ---
 

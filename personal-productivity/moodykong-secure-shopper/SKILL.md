@@ -1,6 +1,10 @@
 ---
 name: secure-shopper
 description: 使用安全自动填充（1Password 支持的浏览器填充）进行异步购物研究 + 结帐，并将结果记录到工作区工件中。
+description_en: "Conduct asynchronous shopping research + checkout using Secure Autofill (1Password powered browser fill) and log results to Workspace artifact."
+description_ar: "قم بإجراء بحث تسوق غير متزامن + الخروج باستخدام الملء التلقائي الآمن (ملء المتصفح المدعوم بـ 1Password) وتسجيل النتائج إلى قطعة أثرية مساحة العمل."
+description_ms: "Gunakan autofill selamat (isi automatik pelayar yang disokong 1Password) untuk penyelidikan beli-belah tak segerak + pembayaran, dan rekod hasil dalam artifak Ruang Kerja."
+description_vi: "Thực hiện nghiên cứu mua sắm không đồng bộ + thanh toán bằng tính năng tự động điền an toàn (điền trình duyệt được hỗ trợ bởi 1Password) và ghi kết quả vào Không gian làm việc artifact."
 metadata:
   openclaw:
     emoji: "🛒"

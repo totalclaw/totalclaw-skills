@@ -1,6 +1,10 @@
 ---
 name: douyin-upload
 description: 抖音创作者平台视频上传发布。触发条件：用户要求上传视频到抖音、发布抖音视频、自动上传视频到抖音创作者平台
+description_en: "Douyin creator platform video upload and release. Trigger conditions: User requests to upload videos to Douyin, publish Douyin videos, automatically upload videos to Douyin creator platform"
+description_ar: "تحميل وإصدار الفيديو على منصة Douyin Creator. شروط التفعيل: يطلب المستخدم تحميل مقاطع فيديو إلى Douyin، ونشر مقاطع فيديو Douyin، وتحميل مقاطع الفيديو تلقائيًا إلى منصة منشئي Douyin"
+description_ms: "Muat naik dan terbit video platform pencipta Douyin. Syarat pencetus: pengguna meminta muat naik video ke Douyin, terbit video Douyin, muat naik video secara automatik ke platform pencipta Douyin"
+description_vi: "Tải video lên và phát hành trên nền tảng nhà sáng tạo Douyin. Điều kiện kích hoạt: người dùng yêu cầu tải video lên Douyin, phát hành video Douyin, tự động tải video lên nền tảng nhà sáng tạo Douyin"
 ---
 
 # douyin-upload

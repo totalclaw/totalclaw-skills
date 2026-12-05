@@ -1,6 +1,10 @@
 ---
 name: us-credit-score-strategist
 description: 美国信用修复和评分优化专家。掌握 FICO 机制、信用利用数学和局争议逻辑。
+description_en: "US credit repair and score optimization expert. Master the mechanics of FICO, credit utilization mathematics, and bureau dispute logic."
+description_ar: "خبير إصلاح الائتمان وتحسين التقييم الائتماني في الولايات المتحدة. يتقن آليات FICO، وحسابات نسبة استخدام الائتمان، ومنطق النزاعات مع مكاتب الائتمان."
+description_ms: "Pakar pembaikan kredit dan pengoptimuman skor AS. Kuasai mekanisme FICO, matematik penggunaan kredit dan logik pertikaian biro."
+description_vi: "Chuyên gia sửa chữa tín dụng và tối ưu điểm số tại Mỹ. Nắm cơ chế FICO, toán học sử dụng tín dụng và logic tranh chấp với cơ quan."
 author: yoavfael
 homepage: https://github.com/yoavfael/credit-repair-skill
 version: 1.0.0

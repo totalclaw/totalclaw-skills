@@ -1,6 +1,10 @@
 ---
 name: bamboohr-automation
 description: 通过 Rube MCP (Composio) 自动执行 BambooHR 任务：员工、休假、福利、家属、员工更新。始终首先在工具中搜索当前模式。
+description_en: "Automate BambooHR tasks via Rube MCP (Composio): Employee, Leave, Benefits, Dependents, Employee Updates. Always first search the tool for the current pattern."
+description_ar: "أتمتة مهام BambooHR عبر Rube MCP (مركب): موظف، الإجازة، المزايا، المعالون، موظف التحديثات. قم دائمًا بالبحث أولاً في الأداة عن النمط الحالي."
+description_ms: "Automasikan tugasan BambooHR melalui Rube MCP (Composio): Pekerja, cuti, faedah, tanggungan, kemas kini Pekerja. Sentiasa cari mod semasa dalam alat terlebih dahulu."
+description_vi: "Tự động hóa các tác vụ BambooHR qua Rube MCP (Composio): Nhân viên, nghỉ phép, phúc lợi, người phụ thuộc, cập nhật Nhân viên. Luôn tìm kiếm chế độ hiện tại trong công cụ trước tiên."
 requires:
   mcp: [rube]
 ---

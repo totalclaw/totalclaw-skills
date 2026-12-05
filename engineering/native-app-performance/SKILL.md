@@ -2,6 +2,10 @@
 name: native-app-performance
 description: |
   通过 xctrace/Time Profiler 进行本机 macOS/iOS 应用程序性能分析以及仅 CLI 分析仪器跟踪。当要求在不打开 Instruments UI 的情况下分析、附加、记录或分析 Instruments .trace 文件、查找热点或优化本机应用程序性能时使用。
+description_en: "Native macOS/iOS app performance profiling via xctrace/Time Profiler and CLI-only analysis of Instruments traces. Use when asked to profile, attach to, record or analyze Instruments .trace files, find hotspots or optimize native app performance without opening the Instruments UI."
+description_ar: "تحليل أداء تطبيقات macOS/iOS الأصلية عبر xctrace/Time Profiler وتحليل مسارات أدوات Instruments فقط لـ CLI. استخدمها عند الطلب لتحليل أو إرفاق أو تسجيل أو تحليل ملفات Instruments .trace دون فتح واجهة Instruments، أو العثور على النقاط الساخنة أو تحسين أداء التطبيقات الأصلية."
+description_ms: "Analisis prestasi aplikasi macOS/iOS asli melalui xctrace/Time Profiler serta analisis jejak instrumen CLI sahaja. Gunakan apabila diminta untuk menganalisis, melampirkan, merakam atau menganalisis fail .trace Instruments tanpa membuka UI Instruments, mencari titik panas atau mengoptimumkan prestasi aplikasi asli."
+description_vi: "Phân tích hiệu năng ứng dụng gốc macOS/iOS qua xctrace/Time Profiler và phân tích dấu vết công cụ chỉ CLI. Sử dụng khi được yêu cầu phân tích, đính kèm, ghi hoặc phân tích tệp .trace của Instruments, tìm điểm nóng hoặc tối ưu hiệu năng ứng dụng gốc mà không mở giao diện Instruments."
 
 ---
 

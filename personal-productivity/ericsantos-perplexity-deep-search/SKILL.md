@@ -1,6 +1,10 @@
 ---
 name: perplexity
 description: 通过 Perplexity API 进行深度搜索。三种模式：搜索（快速事实）、推理（复杂分析）、研究（深入报告）。返回带有引文的基于 AI 的答案。
+description_en: "Deep search via Perplexity API. Three modes: Search (quick facts), Reasoning (complex analysis), Research (in-depth reporting). Returns AI-based answers with citations."
+description_ar: "بحث عميق عبر الحيرة API. ثلاثة أوضاع: البحث (الحقائق السريعة)، والتفكير (التحليل المعقد)، والبحث (التقارير المتعمقة). إرجاع الإجابات المستندة إلى الذكاء الاصطناعي مع الاستشهادات."
+description_ms: "Carian mendalam melalui Perplexity API. Tiga mod: Carian (fakta pantas), Penaakulan (analisis kompleks), Penyelidikan (laporan mendalam). Memulangkan jawapan berasaskan AI dengan petikan."
+description_vi: "Tìm kiếm chuyên sâu qua Perplexity API. Ba chế độ: Search (sự thật nhanh), Reasoning (phân tích phức tạp), Research (báo cáo chuyên sâu). Trả về câu trả lời dựa trên AI kèm trích dẫn."
 homepage: https://docs.perplexity.ai
 metadata: {"clawdbot":{"emoji":"🔮","requires":{"bins":["curl","jq"]},"primaryEnv":"PERPLEXITY_API_KEY"}}
 ---

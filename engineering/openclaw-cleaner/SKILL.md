@@ -8,6 +8,10 @@ AIGC:
     ReservedCode1: 3044022008f95be176b259fbfb3a949f6958e0b396669a2c888cbc014dd2f4e530fa797a0220104bffedadebe9ed4b19e63d59a7080a0281cae9b97979dcadec6da9e511d9c6
     ReservedCode2: 3046022100b77338c69c1afc4517c82ecb004c8d63b1c4ef4f1d01fbaa78d660eb34fb5a29022100cf452e1faf2d576f12f0395e1b1853cf3800e63f52c485123bc93fd1cf37c17b
 description: OpenClaw清理大师 - 项目目录清理与优化工具。提供快照、Diff、检查点、任务进度等能力，AI 可直接调用自动执行。
+description_en: "OpenClawCleaning Master - Project directory cleaning and optimization tool. Provides snapshots, Diffs, checkpoints, task progress and other capabilities, and AI can be directly called for automatic execution."
+description_ar: "OpenClawCleaning Master - أداة تنظيف وتحسين دليل المشروع. يوفر لقطات، والاختلافات، ونقاط التفتيش، وتقدم المهمة، وإمكانيات أخرى، ويمكن استدعاء الذكاء الاصطناعي مباشرة للتنفيذ التلقائي."
+description_ms: "OpenClawPakar Pembersihan - Alat pembersihan dan pengoptimuman direktori projek. Menyediakan keupayaan seperti syot kilat, Diff, titik semak, kemajuan tugas, AI boleh memanggil dan melaksanakan secara automatik."
+description_vi: "OpenClaw Trình dọn dẹp - Công cụ dọn dẹp và tối ưu thư mục dự án. Cung cấp ảnh chụp nhanh, Diff, điểm kiểm tra, tiến độ tác vụ, AI có thể gọi trực tiếp để tự động thực thi."
 name: openclaw-cleaner
 tags:
     - openclaw

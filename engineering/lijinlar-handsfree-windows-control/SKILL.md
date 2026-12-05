@@ -2,6 +2,12 @@
 name: handsfree-windows-control
 description: |
   指导通过免提 Windows CLI 控制本机 Windows 应用程序 (UIA) 和 Web 浏览器 (Playwright) 的技能。当您需要在 Windows 计算机上自动化或测试桌面应用程序或网站时使用：从“开始”菜单启动应用程序、无需猜测即可发现 UI 控件、在本机应用程序中单击/键入、在浏览器中打开/快照/单击、记录和重播混合桌面和 Web 步骤的 YAML 宏。需要免提 Windows CLI（首次使用时通过 setup.py 自动安装）。
+description_en: "A skill for controlling native Windows applications (UIA) and web browsers (Playwright) hands-free via Windows CLI. Use when you need to automate or test desktop applications or websites on a Windows computer: launch apps from the Start menu, discover UI controls without guessing, click/type in native apps, open/snapshot/click in the browser, record and replay YAML macros that mix desktop and web steps. Requires hands-free Windows CLI (auto-installed via setup.py on first use)."
+description_ar: >-
+  مهارة توجّه التحكم في تطبيقات Windows الأصلية (UIA) ومتصفحات الويب (Playwright) عبر Windows CLI بدون استخدام اليدين. تُستخدم عندما تحتاج إلى أتمتة أو اختبار تطبيقات سطح المكتب أو المواقع على حاسوب Windows: تشغيل التطبيقات من قائمة "ابدأ"، واكتشاف عناصر واجهة المستخدم دون تخمين، والنقر/الكتابة في التطبيقات الأصلية، وفتح/التقاط/النقر في المتصفح، وتسجيل وإعادة تشغيل وحدات ماكرو YAML تمزج خطوات سطح المكتب والويب. يتطلب Windows CLI بدون استخدام اليدين (يُثبَّت تلقائيًا عبر setup.py عند أول استخدام).
+description_ms: "Bimbing Kemahiran kawalan aplikasi Windows asli (UIA) dan pelayar web (Playwright) melalui Windows CLI bebas tangan. Gunakan apabila anda perlu mengautomasi atau menguji aplikasi desktop atau laman web pada komputer Windows: melancarkan aplikasi daripada menu Mula, menemui kawalan UI tanpa meneka, mengklik/menaip dalam aplikasi asli, membuka/snapshot/mengklik dalam pelayar, merakam dan memainkan semula YAML makro yang menggabungkan langkah desktop dan web. Memerlukan Windows CLI bebas tangan (dipasang secara automatik melalui setup.py pada penggunaan pertama)."
+description_vi: >-
+  Hướng dẫn Kỹ năng điều khiển ứng dụng Windows gốc (UIA) và trình duyệt web (Playwright) bằng CLI Windows rảnh tay. Sử dụng khi bạn cần tự động hóa hoặc kiểm thử ứng dụng máy tính hoặc trang web trên máy tính Windows: khởi chạy ứng dụng từ menu "Bắt đầu", phát hiện điều khiển UI mà không cần đoán, nhấp/gõ trong ứng dụng gốc, mở/chụp/nhấp trong trình duyệt, ghi và phát lại macro YAML kết hợp các bước máy tính và web. Cần CLI Windows rảnh tay (tự động cài đặt qua setup.py trong lần sử dụng đầu tiên).
 
 ---
 

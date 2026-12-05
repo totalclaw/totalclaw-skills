@@ -2,6 +2,10 @@
 name: image-utils
 description: |
   使用 Python Pillow 进行经典图像处理 - 调整大小、裁剪、合成、格式转换、水印、亮度/对比度调整和 Web 优化。在对 AI 生成的图像进行后处理、准备用于 Web 交付的图像、批处理图像目录、创建响应式图像变体或执行任何确定性像素级图像操作时，请使用此技能。可以独立工作，也可以与 bria-ai 一起工作，对生成的图像进行后处理。
+description_en: "Classic image processing with Python Pillow—resize, crop, composite, format conversion, watermarking, brightness/contrast adjustment, and web optimization. Use this skill when post-processing AI-generated images, preparing images for web delivery, batch processing image directories, creating responsive image variants, or performing any deterministic pixel-level image operation. Works standalone or alongside bria-ai to post-process generated images."
+description_ar: "استخدم Python Pillow لمعالجة الصور الكلاسيكية - تغيير الحجم، الاقتصاص، التركيب، تحويل التنسيق، العلامات المائية، ضبط السطوع/التباين، وتحسين الويب. استخدم هذه المهارة عند المعالجة اللاحقة للصور المولّدة بالذكاء الاصطناعي، أو إعداد الصور لتسليم الويب، أو معالجة مجلدات الصور دفعةً واحدة، أو إنشاء متغيرات صور متجاوبة، أو تنفيذ أي عمليات صور حتمية على مستوى البكسل. يمكنها العمل بشكل مستقل أو مع bria-ai للمعالجة اللاحقة للصور المولّدة."
+description_ms: "Gunakan Python Pillow untuk pemprosesan imej klasik - saiz semula, potong, komposisi, penukaran format, tera air, pelarasan kecerahan/kontras dan pengoptimuman web. Gunakan Kemahiran ini semasa memproses imej yang dijana AI, menyediakan imej untuk penghantaran web, memproses kelompok direktori imej, mencipta variasi imej responsif atau melakukan sebarang operasi imej piksel deterministik. Boleh berfungsi secara berdikari atau bersama bria-ai untuk memproses imej yang dijana."
+description_vi: "Sử dụng Python Pillow để xử lý hình ảnh cổ điển - thay đổi kích thước, cắt, ghép, chuyển đổi định dạng, tạo hình mờ, điều chỉnh độ sáng/tương phản và tối ưu hóa web. Dùng Kỹ năng này khi hậu xử lý hình ảnh do AI tạo, chuẩn bị hình ảnh để phân phối web, xử lý hàng loạt thư mục hình ảnh, tạo biến thể hình ảnh thích ứng hoặc thực hiện bất kỳ thao tác hình ảnh cấp điểm ảnh xác định nào. Có thể hoạt động độc lập hoặc cùng với bria-ai để hậu xử lý hình ảnh đã tạo."
 license: MIT
 metadata:
   author: Bria AI

@@ -1,6 +1,10 @@
 ---
 name: adversarial-coach
 description: 基于 Block 的 g3 辩证自动编码研究的对抗性实施审查。在以新的客观性根据需求验证实施完整性时使用。
+description_en: "A review of adversarial implementations of Block-based g3 dialectical autoencoding research. Used when validating implementation integrity against requirements with new objectivity."
+description_ar: "مراجعة للتطبيقات العدائية لأبحاث التشفير التلقائي الجدلي g3 المبنية على الكتلة. يُستخدم عند التحقق من سلامة التنفيذ مقابل المتطلبات بموضوعية جديدة."
+description_ms: "Semakan pelaksanaan adversarial bagi kajian autoencoder dialektik g3 berasaskan Block. Digunakan semasa mengesahkan integriti pelaksanaan dengan keperluan asas objektiviti baharu."
+description_vi: "Đánh giá triển khai đối kháng của nghiên cứu tự động mã hóa biện chứng g3 dựa trên Block. Sử dụng khi xác minh tính toàn vẹn triển khai theo yêu cầu với cơ sở khách quan mới."
 
 ---
 

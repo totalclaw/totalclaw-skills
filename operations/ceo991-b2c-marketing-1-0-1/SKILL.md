@@ -2,6 +2,10 @@
 name: b2c-marketing
 description: |
   通过 TikTok、Instagram Reels 和 YouTube Shorts 上的短视频内容进行 B2C 移动应用营销。在为消费者应用程序创建、安排或制定有机社交媒体内容策略时使用。涵盖幻灯片生成、标题编写、格式研究、通过 Post Bridge API 发布以及内容性能分析。
+description_en: "B2C mobile app marketing via short-form video content on TikTok, Instagram Reels and YouTube Shorts. Use when creating, scheduling or planning organic social media content strategy for consumer apps. Covers slideshow generation, caption writing, format research, publishing via Post Bridge API and content performance analysis."
+description_ar: "تسويق تطبيقات الجوال B2C عبر محتوى فيديو قصير على TikTok وInstagram Reels وYouTube Shorts. استخدمها عند إنشاء أو جدولة أو وضع استراتيجية محتوى تسويق اجتماعي عضوي لتطبيقات المستهلكين. تشمل إنشاء الشرائح وكتابة العناوين وبحث التنسيقات والنشر عبر Post Bridge API وتحليل أداء المحتوى."
+description_ms: "Pemasaran aplikasi mudah alih B2C melalui kandungan video pendek di TikTok, Instagram Reels dan YouTube Shorts. Gunakan semasa mencipta, menjadualkan atau merangka strategi kandungan media sosial organik untuk aplikasi pengguna. Merangkumi penjanaan slaid, penulisan tajuk, kajian format, penerbitan melalui Post Bridge API dan analisis prestasi kandungan."
+description_vi: "Tiếp thị ứng dụng di động B2C qua nội dung video ngắn trên TikTok, Instagram Reels và YouTube Shorts. Sử dụng khi tạo, lên lịch hoặc xây dựng chiến lược nội dung mạng xã hội tự nhiên cho ứng dụng dành cho người tiêu dùng. Bao gồm tạo slide, viết tiêu đề, nghiên cứu định dạng, đăng qua Post Bridge API và phân tích hiệu suất nội dung."
 
 ---
 

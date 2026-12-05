@@ -2,6 +2,10 @@
 name: win-terminal
 description: |
   控制 Windows 终端在 Windows 上运行命令、脚本和管理进程。使 AI 代理能够执行 git、npm、pip、node 和任何 CLI 命令。当您需要运行终端命令、管理开发服务器、检查 git 状态、安装依赖项或自动化 Windows 命令行工作流程时使用。
+description_en: "Control the Windows terminal to run commands, scripts, and manage processes on Windows. Enables AI agents to execute git, npm, pip, node, and any CLI command. Use when you need to run terminal commands, manage dev servers, check git status, install dependencies, or automate Windows command-line workflows."
+description_ar: "التحكم في طرفية Windows لتشغيل الأوامر والنصوص البرمجية وإدارة العمليات على Windows. يمكّن وكيل الذكاء الاصطناعي من تنفيذ git وnpm وpip وnode وأي أمر CLI. يُستخدم عندما تحتاج إلى تشغيل أوامر الطرفية أو إدارة خوادم التطوير أو فحص حالة git أو تثبيت التبعيات أو أتمتة سير عمل سطر أوامر Windows."
+description_ms: "Kawal terminal Windows untuk menjalankan arahan, skrip dan mengurus proses pada Windows. Membolehkan ejen AI melaksanakan git, npm, pip, node dan sebarang arahan CLI. Gunakan apabila anda perlu menjalankan arahan terminal, mengurus pelayan pembangunan, menyemak status git, memasang kebergantungan atau mengautomasikan Aliran Kerja baris arahan Windows."
+description_vi: "Điều khiển terminal Windows để chạy lệnh, kịch bản và quản lý tiến trình trên Windows. Cho phép tác nhân AI thực thi git, npm, pip, node và bất kỳ lệnh CLI nào. Dùng khi bạn cần chạy lệnh terminal, quản lý máy chủ phát triển, kiểm tra trạng thái git, cài đặt phụ thuộc hoặc tự động hóa quy trình dòng lệnh Windows."
 
 ---
 

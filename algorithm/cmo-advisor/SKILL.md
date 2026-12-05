@@ -2,6 +2,10 @@
 name: "cmo-advisor"
 description: |
   扩大公司规模的营销领导力。品牌定位、增长模式设计、营销预算分配、营销组织设计。在设计品牌战略、选择增长模式（PLG、销售主导、社区主导）、分配营销预算、建立营销团队，或当用户提及 CMO、品牌战略、增长模式、CAC、LTV、渠道组合或营销 ROI 时使用。
+description_en: "Marketing leadership for scaling companies. Brand positioning, growth model design, marketing budget allocation, marketing organization design. Use when designing brand strategy, choosing a growth model (PLG, sales-led, community-led), allocating marketing budget, building a marketing team, or when the user mentions CMO, brand strategy, growth model, CAC, LTV, channel mix, or marketing ROI."
+description_ar: "القيادة التسويقية لتوسيع الشركة. تحديد موقع العلامة، وتصميم أنماط النمو، وتوزيع ميزانية التسويق، وتصميم تنظيم التسويق. تُستخدم عند تصميم استراتيجية العلامة، أو اختيار نمط النمو (PLG، بقيادة المبيعات، بقيادة المجتمع)، أو توزيع ميزانية التسويق، أو بناء فريق تسويق، أو عندما يذكر المستخدم CMO أو استراتيجية العلامة أو نمط النمو أو CAC أو LTV أو مزيج القنوات أو عائد التسويق."
+description_ms: "Kepimpinan pemasaran untuk memperbesar skala syarikat. Kedudukan jenama, reka bentuk model pertumbuhan, peruntukan belanjawan pemasaran, reka bentuk organisasi pemasaran. Gunakan semasa mereka bentuk strategi jenama, memilih model pertumbuhan (PLG, dipacu jualan, dipacu komuniti), memperuntukkan belanjawan pemasaran, membina pasukan pemasaran, atau apabila pengguna menyebut CMO, strategi jenama, model pertumbuhan, CAC, LTV, campuran saluran atau ROI pemasaran."
+description_vi: "Lãnh đạo marketing để mở rộng quy mô công ty. Định vị thương hiệu, thiết kế mô hình tăng trưởng, phân bổ ngân sách marketing, thiết kế tổ chức marketing. Sử dụng khi thiết kế chiến lược thương hiệu, chọn mô hình tăng trưởng (PLG, dẫn dắt bởi bán hàng, dẫn dắt bởi cộng đồng), phân bổ ngân sách marketing, xây dựng đội ngũ marketing, hoặc khi người dùng đề cập đến CMO, chiến lược thương hiệu, mô hình tăng trưởng, CAC, LTV, kết hợp kênh hoặc ROI marketing."
 license: MIT
 metadata:
   version: 1.0.0

@@ -1,6 +1,10 @@
 ---
 name: elevenlabs-speech
 description: 使用 ElevenLabs AI 进行文本转语音和语音转文本。当用户想要将文本转换为语音、转录语音消息或使用多种语言的语音时使用。支持高品质AI语音，精准转录。
+description_en: "Text-to-speech and speech-to-text with ElevenLabs AI. Used when users want to convert text to speech, transcribe voice messages, or use speech in multiple languages. Supports high-quality AI voice and accurate transcription."
+description_ar: "تحويل النص إلى كلام وتحويل الكلام إلى نص باستخدام ElevenLabs AI. يُستخدم عندما يريد المستخدمون تحويل النص إلى كلام، أو نسخ الرسائل الصوتية، أو استخدام الكلام بلغات متعددة. يدعم صوت AI عالي الجودة والنسخ الدقيق."
+description_ms: "Lakukan teks-ke-ucapan dan ucapan-ke-teks menggunakan ElevenLabs AI. Gunakan apabila pengguna ingin menukar teks kepada ucapan, mentranskripsi mesej suara atau menggunakan suara dalam pelbagai bahasa. Menyokong suara AI berkualiti tinggi dan transkripsi tepat."
+description_vi: "Chuyển văn bản thành giọng nói và giọng nói thành văn bản bằng ElevenLabs AI. Dùng khi người dùng muốn chuyển văn bản thành giọng nói, phiên âm tin nhắn thoại hoặc sử dụng giọng nói đa ngôn ngữ. Hỗ trợ giọng AI chất lượng cao, phiên âm chính xác."
 
 ---
 

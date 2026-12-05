@@ -1,6 +1,10 @@
 ---
 name: feishu-evolver-wrapper
 description: 飞书集成的能力进化器包装器。管理演化循环生命周期（启动/停止/确保），发送丰富的飞书卡片报告，并提供仪表板可视化。当运行带有飞书报告的evolver或管理evolution守护进程时使用。
+description_en: "Feishu integrated capability evolver wrapper. Manage the evolution cycle life cycle (start/stop/ensure), send rich Feishu card reports, and provide dashboard visualization. Used when running evolver with Feishu reports or managing the evolution daemon."
+description_ar: "غلاف Feishu المتطور ذو القدرة المتكاملة. إدارة دورة حياة دورة التطور (بدء/إيقاف/ضمان)، وإرسال تقارير بطاقة Feishu الغنية، وتوفير تصور للوحة المعلومات. يُستخدم عند تشغيل المطوِّر باستخدام تقارير Feishu أو إدارة برنامج التطور."
+description_ms: "Pembalut penambah keupayaan integrasi Feishu. Mengurus kitaran hayat gelung evolusi (mula/henti/pastikan), menghantar laporan kad Feishu yang kaya dan menyediakan visualisasi papan pemuka. Gunakan semasa menjalankan evolver dengan laporan Feishu atau mengurus daemon evolution."
+description_vi: "Trình bao bọc nâng cấp khả năng tích hợp Feishu. Quản lý vòng đời chu trình tiến hóa (khởi động/dừng/đảm bảo), gửi báo cáo thẻ Feishu phong phú và cung cấp trực quan hóa bảng điều khiển. Sử dụng khi chạy evolver có báo cáo Feishu hoặc quản lý tiến trình nền evolution."
 
 ---
 

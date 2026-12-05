@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-serverrequest-test-generator
 description: 使用 VaporTesting 生成 ServerRequest 测试。涵盖显示、创建、更新和删除操作的键入请求/响应验证。
+description_en: "Use VaporTesting to generate ServerRequest tests. Covers typed request/response validation for display, create, update, and delete operations."
+description_ar: "استخدم VaporTesting لإنشاء اختبارات ServerRequest. يغطي التحقق من صحة الطلب/الاستجابة المكتوبة لعمليات العرض والإنشاء والتحديث والحذف."
+description_ms: "Gunakan VaporTesting untuk menjana ujian ServerRequest. Meliputi pengesahan permintaan/respons bertaip untuk operasi papar, cipta, kemas kini dan padam."
+description_vi: "Sử dụng VaporTesting để tạo kiểm thử ServerRequest. Bao gồm xác thực yêu cầu/phản hồi có kiểu cho các thao tác hiển thị, tạo, cập nhật và xóa."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "🧪", "os": ["darwin", "linux"]}}
 ---

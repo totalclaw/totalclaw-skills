@@ -2,6 +2,10 @@
 name: agentshield
 version: 1.0.22
 description: AI 代理的信任基础设施 - 例如用于代理间通信的 SSL/TLS。 77 项安全测试、加密证书和信任握手协议，用于在代理之间建立安全通道。
+description_en: "Trust infrastructure for AI agents - such as SSL/TLS for inter-agent communication. 77 security tests, cryptographic certificates, and trust handshake protocols to establish secure channels between agents."
+description_ar: "البنية التحتية الموثوقة لوكلاء الذكاء الاصطناعي - مثل SSL/TLS للاتصال بين الوكلاء. 77 اختبارًا أمنيًا وشهادات تشفير وبروتوكولات مصافحة الثقة لإنشاء قنوات آمنة بين الوكلاء."
+description_ms: "Infrastruktur kepercayaan untuk Ejen AI - contohnya SSL/TLS untuk komunikasi antara ejen. 77 ujian keselamatan, sijil disulitkan dan protokol jabat tangan kepercayaan untuk mewujudkan saluran selamat antara ejen."
+description_vi: "Cơ sở hạ tầng tin cậy của đại lý AI - ví dụ SSL/TLS cho giao tiếp giữa các đại lý. 77 bài kiểm tra bảo mật, chứng chỉ được mã hóa và giao thức bắt tay tin cậy để thiết lập kênh an toàn giữa các đại lý."
 triggers: ["audit my agent", "get security certificate", "verify agent", "activate AgentShield", "security audit", "trust handshake", "verify peer agent"]
 ---
 

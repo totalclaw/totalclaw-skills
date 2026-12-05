@@ -1,6 +1,10 @@
 ---
 name: v2ex
 description: V2EX API 2.0 集成，用于访问 V2EX 论坛数据、通知、主题、节点和成员资料
+description_en: "V2EX API 2.0 integration for accessing V2EX forum data, notifications, topics, nodes and member profiles"
+description_ar: "تكامل V2EX API 2.0 للوصول إلى بيانات منتدى V2EX والإشعارات والموضوعات والعقد وملفات تعريف الأعضاء"
+description_ms: "Integrasi V2EX API 2.0 untuk mengakses data forum V2EX, pemberitahuan, topik, nod dan profil ahli"
+description_vi: "Tích hợp V2EX API 2.0 để truy cập dữ liệu diễn đàn V2EX, thông báo, chủ đề, nút và hồ sơ thành viên"
 license: MIT
 compatibility: opencode
 metadata:

@@ -2,6 +2,10 @@
 name: swift-architecture-skill
 description: |
   Swift 架构设计和实现模式的代理技能，以及特定于架构的剧本和审查清单。在设计新功能、重构现有模块、审查拉取请求或调试 SwiftUI/UIKit 项目中的可维护性问题时使用，并且您需要 MVVM、MVI、TCA、Clean Architecture、VIPER 或 Reactive 模式的具体指导。
+description_en: "Agent skill for Swift architecture design and implementation patterns, plus architecture-specific playbooks and review checklists. Use when designing new features, refactoring existing modules, reviewing pull requests, or debugging maintainability issues in SwiftUI/UIKit projects, and you need concrete guidance on MVVM, MVI, TCA, Clean Architecture, VIPER, or Reactive patterns."
+description_ar: "مهارة وكيل لأنماط تصميم وتنفيذ بنية Swift، مع أدلة خاصة بالبنية وقوائم مراجعة. تُستخدم عند تصميم ميزة جديدة أو إعادة هيكلة وحدة قائمة أو مراجعة طلب سحب أو تصحيح مشكلات قابلية الصيانة في مشاريع SwiftUI/UIKit، وعندما تحتاج إلى إرشاد محدد حول أنماط MVVM أو MVI أو TCA أو Clean Architecture أو VIPER أو Reactive."
+description_ms: "Kemahiran ejen untuk corak reka bentuk dan pelaksanaan seni bina Swift, serta playbook dan senarai semak khusus seni bina. Gunakan semasa mereka bentuk ciri baharu, membina semula modul sedia ada, menyemak permintaan tarik atau menyahpepijat isu kebolehselenggaraan dalam projek SwiftUI/UIKit, dan anda memerlukan panduan khusus untuk corak MVVM, MVI, TCA, Clean Architecture, VIPER atau Reactive."
+description_vi: "Agent Kỹ năng về thiết kế kiến trúc Swift và mẫu triển khai, cùng các playbook và danh sách kiểm tra dành riêng cho kiến trúc. Dùng khi thiết kế tính năng mới, tái cấu trúc mô-đun hiện có, xem xét pull request hoặc gỡ lỗi các vấn đề bảo trì trong dự án SwiftUI/UIKit, và bạn cần hướng dẫn cụ thể về MVVM, MVI, TCA, Clean Architecture, VIPER hoặc mẫu Reactive."
 
 ---
 

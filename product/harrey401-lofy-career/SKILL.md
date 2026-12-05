@@ -1,6 +1,10 @@
 ---
 name: lofy-career
 description: Lofy AI 助手的求职自动化——申请跟踪、根据职位描述定制简历、通过公司研究准备面试、通过电子邮件草稿进行后续管理以及管道分析。在跟踪工作申请、定制简历、准备面试、管理后续工作或分析求职策略时使用。
+description_en: "Job search automation with Lofy AI assistant – application tracking, resume customization based on job description, interview preparation with company research, follow-up management with email drafts, and pipeline analysis. Use when tracking job applications, customizing resumes, preparing for interviews, managing follow-up work, or analyzing job search strategies."
+description_ar: "أتمتة البحث عن الوظائف باستخدام مساعد Lofy AI - تتبع الطلبات، وتخصيص السيرة الذاتية بناءً على الوصف الوظيفي، والتحضير للمقابلة مع أبحاث الشركة، وإدارة المتابعة بمسودات البريد الإلكتروني، وتحليل خطوط الأنابيب. يُستخدم عند تتبع طلبات العمل، أو تخصيص السيرة الذاتية، أو التحضير للمقابلات، أو إدارة أعمال المتابعة، أو تحليل استراتيجيات البحث عن وظيفة."
+description_ms: "Automasi pencarian kerja pembantu Lofy AI — penjejakan permohonan, penyesuaian resume mengikut penerangan kerja, persediaan temu duga melalui penyelidikan syarikat, pengurusan susulan melalui draf e-mel dan analisis saluran paip. Gunakan semasa menjejak permohonan kerja, menyesuaikan resume, menyediakan temu duga, mengurus susulan atau menganalisis strategi pencarian kerja."
+description_vi: "Tự động hóa tìm việc của trợ lý Lofy AI — theo dõi đơn ứng tuyển, tùy chỉnh CV theo mô tả công việc, chuẩn bị phỏng vấn qua nghiên cứu công ty, quản lý theo dõi qua bản nháp email và phân tích đường ống. Sử dụng khi theo dõi đơn ứng tuyển, tùy chỉnh CV, chuẩn bị phỏng vấn, quản lý theo dõi hoặc phân tích chiến lược tìm việc."
 
 ---
 

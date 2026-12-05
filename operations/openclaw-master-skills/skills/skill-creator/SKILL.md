@@ -1,6 +1,10 @@
 ---
 name: skill-creator
 description: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, update or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
+description_zh: "创建新技能、修改和改进现有技能，并衡量技能表现。适用于用户想要从零创建技能、更新或优化现有技能、运行评估来测试技能、通过方差分析对技能表现进行基准测试，或优化技能描述以获得更好的触发准确性时。"
+description_ar: "أنشئ مهارات جديدة وعدّل وحسّن المهارات الموجودة وقِس أداء المهارات. استخدمها عندما يريد المستخدمون إنشاء مهارة من الصفر أو تحديث أو تحسين مهارة موجودة أو تشغيل تقييمات لاختبار مهارة أو قياس أداء مهارة بتحليل التباين أو تحسين وصف مهارة لدقة تفعيل أفضل."
+description_ms: "Cipta kemahiran baharu, ubah suai dan tingkatkan kemahiran sedia ada, serta ukur prestasi kemahiran. Digunakan apabila pengguna ingin mencipta kemahiran dari awal, mengemas kini atau mengoptimumkan kemahiran sedia ada, menjalankan eval untuk menguji kemahiran, menanda aras prestasi kemahiran dengan analisis varians, atau mengoptimumkan deskripsi kemahiran untuk ketepatan pencetus yang lebih baik."
+description_vi: "Tạo skill mới, sửa đổi và cải thiện skill hiện có, và đo lường hiệu suất skill. Dùng khi người dùng muốn tạo skill từ đầu, cập nhật hoặc tối ưu hóa skill hiện có, chạy đánh giá để kiểm thử skill, đo chuẩn hiệu suất skill với phân tích phương sai, hoặc tối ưu hóa mô tả skill để kích hoạt chính xác hơn."
 ---
 
 # Skill Creator

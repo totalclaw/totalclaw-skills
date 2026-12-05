@@ -2,6 +2,14 @@
 name: torah-scholar
 description: |
   通过 Sefaria API 搜索和探索犹太文本（《托拉》、《塔纳赫》、《塔木德》、《米德拉什》、评论）。在研究《托拉》来源、查找经文、查找评论、交叉引用或准备《托拉》时使用。支持希伯来语和英语。处理诸如“Genesis 1:1”、“Berakhot 2a”、“Mishnah Avot 1:1”等参考文献。
+description_en: >-
+  Search and explore Jewish texts (Torah, Tanakh, Talmud, Midrash, commentaries) via Sefaria API. Use when researching Torah sources, finding verses, looking up commentaries, cross-referencing, or preparing Torah study. Supports Hebrew and English. Handles references like "Genesis 1:1", "Berakhot 2a", "Mishnah Avot 1:1".
+description_ar: >-
+  البحث في النصوص اليهودية واستكشافها (التوراة، التناخ، التلمود، المدراش، التعليقات) عبر Sefaria API. يُستخدم عند البحث في مصادر التوراة، أو العثور على آيات، أو البحث عن تعليقات، أو الإحالات المتبادلة، أو التحضير للتوراة. يدعم العبرية والإنجليزية. يتعامل مع مراجع مثل "Genesis 1:1" و"Berakhot 2a" و"Mishnah Avot 1:1".
+description_ms: >-
+  Cari dan terokai teks Yahudi (Torah, Tanakh, Talmud, Midrash, ulasan) melalui Sefaria API. Gunakan semasa mengkaji sumber Torah, mencari ayat, mencari ulasan, rujukan silang atau menyediakan Torah. Menyokong bahasa Ibrani dan Inggeris. Mengendalikan rujukan seperti "Genesis 1:1", "Berakhot 2a", "Mishnah Avot 1:1".
+description_vi: >-
+  Tìm kiếm và khám phá văn bản Do Thái (Torah, Tanakh, Talmud, Midrash, bình luận) qua Sefaria API. Dùng khi nghiên cứu nguồn Torah, tìm câu Kinh Thánh, tìm bình luận, tham chiếu chéo hoặc chuẩn bị Torah. Hỗ trợ tiếng Do Thái và tiếng Anh. Xử lý các tham chiếu như "Genesis 1:1", "Berakhot 2a", "Mishnah Avot 1:1".
 keywords:
   - torah
   - jewish

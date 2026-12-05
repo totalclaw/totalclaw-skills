@@ -2,6 +2,10 @@
 name: enhanced-memory
 description: |
   通过混合向量+关键字评分、时间路由、文件路径评分、自适应加权、伪相关反馈、显着性评分和知识图交叉引用来增强记忆搜索。用 4 信号融合检索系统替换默认的内存搜索。在搜索内存、索引内存文件、构建交叉引用或对内存显着性进行评分时使用。需要 Ollama 和 nomic-embed-text 模型。
+description_en: "Enhance memory search through hybrid vector+keyword scoring, temporal routing, file path scoring, adaptive weighting, pseudo-relevance feedback, salience scoring, and knowledge graph cross-referencing. Replaces the default memory search with a 4-signal fusion retrieval system. Use when searching memory, indexing memory files, building cross-references, or scoring memory salience. Requires Ollama and the nomic-embed-text model."
+description_ar: "عزّز البحث في الذاكرة عبر تقييم هجين للمتجهات+الكلمات المفتاحية وتوجيه زمني وتقييم مسارات الملفات وترجيح تكيفي وتغذية راجعة ملائمة زائفة وتقييم البروز والمراجع المتقاطعة مع رسم المعرفة. استبدل البحث الافتراضي في الذاكرة بنظام استرجاع يدمج 4 إشارات. استخدمه عند البحث في الذاكرة أو فهرسة ملفات الذاكرة أو بناء مراجع متقاطعة أو تقييم بروز الذاكرة. يتطلب Ollama ونموذج nomic-embed-text."
+description_ms: "Perkukuh carian Memori melalui penilaian vektor+katakunci hibrid, penghalaan masa, penilaian laluan fail, pemberat adaptif, maklum balas berkaitan pseudo, penilaian keterlaluan dan rujukan silang graf pengetahuan. Gantikan carian memori lalai dengan sistem capaian gabungan 4 isyarat. Gunakan semasa mencari memori, mengindeks fail memori, membina rujukan silang atau menilai keterlaluan memori. Memerlukan Ollama dan model nomic-embed-text."
+description_vi: "Tăng cường tìm kiếm Bộ nhớ qua chấm điểm kết hợp vector + từ khóa, định tuyến thời gian, chấm điểm đường dẫn tệp, trọng số thích ứng, phản hồi liên quan giả, chấm điểm độ nổi bật và tham chiếu chéo đồ thị tri thức. Thay thế tìm kiếm bộ nhớ mặc định bằng hệ thống truy xuất hợp nhất 4 tín hiệu. Dùng khi tìm kiếm bộ nhớ, lập chỉ mục tệp bộ nhớ, xây dựng tham chiếu chéo hoặc chấm điểm độ nổi bật bộ nhớ. Cần Ollama và mô hình nomic-embed-text."
 
 ---
 

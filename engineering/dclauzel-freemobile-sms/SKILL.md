@@ -1,6 +1,10 @@
 ---
 name: freemobile-sms
 description: 通过免费手机向您的联系人发送短信
+description_en: "Send text messages to your contacts from a free mobile phone"
+description_ar: "أرسل رسائل نصية إلى جهات الاتصال الخاصة بك من هاتف محمول مجاني"
+description_ms: "Hantar SMS kepada kenalan anda melalui telefon percuma"
+description_vi: "Gửi tin nhắn SMS đến danh bạ của bạn qua điện thoại miễn phí"
 license: FPC (Fais pas chier), https://clauzel.eu/FPC/
 compatibility: nécessite abonnement Free Mobile, python, accès à internet
 metadata: {"author": "https://Damien.Clauzel.eu", "version": "0.1", "openclaw": {"emoji": "💬", "homepage": "https://github.com/dClauzel/freemobile-sms", "requires": {"bins": ["python3"], "env": ["FREEMOBILE_SMS_USER", "FREEMOBILE_SMS_API_KEY"], "install": [{"id": "brew", "kind": "brew", "formula": "python3", "bins": ["python3"], "label": "Installe python3 CLI (brew)"}]}, "primaryEnv": "FREEMOBILE_SMS_API_KEY"}}

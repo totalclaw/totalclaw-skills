@@ -1,6 +1,10 @@
 ---
 name: xian-node
 description: 设置和管理西安区块链节点。在部署Xian节点加入主网/测试网、创建新的Xian网络或管理运行节点时使用。涵盖通过 xian-stack、CometBFT 配置和节点监控进行基于 Docker 的设置。
+description_en: "Settings and manages Xi'an blockchain nodes. Used when deploying line nodes to join the main network/test network, creating a new line network, or managing running nodes. Covers Docker-based Settings with xian-stack, CometBFT configuration, and node monitoring."
+description_ar: "الإعدادات ويدير عقد Xi'an blockchain. يُستخدم عند نشر عقد الخط للانضمام إلى الشبكة الرئيسية/شبكة الاختبار، أو إنشاء شبكة خط جديدة، أو إدارة العقد قيد التشغيل. يغطي الإعدادات القائم على Docker مع xian-stack وتكوين CometBFT ومراقبة العقدة."
+description_ms: "Tetapan dan urus nod blok rantai Xian. Gunakan semasa menggunakan nod Xian untuk menyertai mainnet/testnet, mencipta rangkaian Xian baharu atau mengurus nod yang berjalan. Merangkumi Tetapan berasaskan Docker melalui xian-stack, konfigurasi CometBFT dan pemantauan nod."
+description_vi: "Cài đặt và quản lý nút blockchain Xian. Dùng khi triển khai nút Xian tham gia mainnet/testnet, tạo mạng Xian mới hoặc quản lý nút đang chạy. Bao gồm Cài đặt dựa trên Docker qua xian-stack, cấu hình CometBFT và giám sát nút."
 
 ---
 

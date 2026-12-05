@@ -2,6 +2,10 @@
 name: ragflow-runbook
 version: 0.1.4
 description: End-to-end runbook for deploying, operating, troubleshooting, and monitoring RAGFlow (runtime ops only).
+description_zh: "用于部署、运维、故障排查和监控 RAGFlow 的端到端运行手册（仅限运行时运维）。"
+description_ar: "دليل تشغيل شامل لنشر RAGFlow وتشغيله واستكشاف أعطاله ومراقبته (عمليات التشغيل فقط)."
+description_ms: "Runbook hujung ke hujung untuk menggunakan, mengendalikan, menyahpepijat dan memantau RAGFlow (operasi masa jalan sahaja)."
+description_vi: "Runbook đầu-cuối để triển khai, vận hành, gỡ lỗi và giám sát RAGFlow (chỉ vận hành runtime)."
 
 # Compatibility: some registries/security scanners only detect env vars if they are declared
 # at the document top-level or under `metadata.env`. We keep the OpenClaw namespace too.

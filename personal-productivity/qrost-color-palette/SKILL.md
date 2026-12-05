@@ -2,6 +2,10 @@
 name: color-palette
 version: 1.1.1
 description: 从图像中提取调色板并返回带有可选样本图像的十六进制/RGB 值。
+description_en: "Extracts a color palette from an image and returns hex/RGB values with an optional sample image."
+description_ar: "يستخرج لوحة ألوان من صورة ويعيد قيمًا سداسية/RGB مع صورة عينة اختيارية."
+description_ms: "Ekstrak palet warna daripada imej dan kembalikan nilai hex/RGB dengan imej sampel pilihan."
+description_vi: "Trích xuất bảng màu từ hình ảnh và trả về giá trị hex/RGB kèm hình mẫu tùy chọn."
 author: qrost
 permissions:
   - shell:exec

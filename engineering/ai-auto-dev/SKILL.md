@@ -1,6 +1,10 @@
 ---
 name: ai-auto-dev
 description: "AI全自动化编程,Claude Code作为项目经理指挥Builder自动完成编程任务(需求对齐→指令生成→自动执行→验收→文档归档暂存)"
+description_en: "AI fully automated programming, Claude Code, as the project manager, directs the Builder to automatically complete programming tasks (requirements alignment → command generation → automatic execution → acceptance → document archiving and temporary storage)"
+description_ar: "برمجة مؤتمتة بالكامل للذكاء الاصطناعي، كود Claude، بصفته مدير المشروع، يوجه المنشئ لإكمال مهام البرمجة تلقائيًا (محاذاة المتطلبات ← إنشاء الأوامر ← التنفيذ التلقائي ← القبول ← أرشفة المستندات والتخزين المؤقت)"
+description_ms: "Pengekodan automatik penuh AI, Claude Code sebagai pengurus projek mengarahkan Builder menyelesaikan tugas pengekodan secara automatik (penjajaran keperluan→penjanaan arahan→pelaksanaan automatik→penerimaan→arkib dokumentasi sementara)"
+description_vi: "Lập trình tự động hoàn toàn bằng AI, Claude Code làm quản lý dự án chỉ huy Builder tự động hoàn thành nhiệm vụ lập trình (căn chỉnh yêu cầu→tạo lệnh→tự động thực thi→nghiệm thu→lưu trữ tài liệu tạm thời)"
 ---
 
 # AI 全自动化编程 (ai-auto-dev) v2.2

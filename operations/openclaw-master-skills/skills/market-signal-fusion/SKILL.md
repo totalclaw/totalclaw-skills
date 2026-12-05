@@ -1,6 +1,10 @@
 ---
 name: market-signal-fusion
 description: Adaptive-language stock-analysis skill that interprets macro and political news, fuses it with retail/social sentiment, applies quantified value fallback rules, and outputs machine-readable stock ideas with valuation and technical plans.
+description_zh: "自适应语言的股票分析技能，可解读宏观和政治新闻，将其与散户/社交情绪融合，应用量化的价值回退规则，并输出机器可读的股票建议，附带估值和技术方案。"
+description_ar: "مهارة تحليل أسهم بلغة تكيفية تفسر الأخبار الاقتصادية الكلية والسياسية وتدمجها مع معنويات التجزئة/التواصل الاجتماعي وتطبق قواعد احتياطية للقيمة الكمية وتنتج أفكارًا أسهمية قابلة للقراءة آليًا مع خطط تقييم وتقنية."
+description_ms: "Kemahiran analisis saham bahasa adaptif yang mentafsir berita makro dan politik, menggabungkannya dengan sentimen runcit/sosial, menggunakan peraturan sandaran nilai terkuantifikasi dan mengeluarkan idea saham boleh baca mesin dengan penilaian dan pelan teknikal."
+description_vi: "Kỹ năng phân tích cổ phiếu thích ứng ngôn ngữ, diễn giải tin tức vĩ mô và chính trị, kết hợp với tâm lý bán lẻ/mạng xã hội, áp dụng quy tắc dự phòng giá trị định lượng và xuất ra các ý tưởng cổ phiếu dạng máy đọc được kèm định giá và kế hoạch kỹ thuật."
 homepage: https://clawhub.com
 user-invocable: true
 disable-model-invocation: false

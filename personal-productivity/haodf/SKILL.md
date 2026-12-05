@@ -1,6 +1,10 @@
 ---
 name: haodf
 description: 帮助患者根据症状、专长、地点和医生评级找到合适的医生。当用户想要寻找医生、获得医疗建议或寻求医疗保健提供者信息时使用。
+description_en: "Help patients find the right doctor based on symptoms, expertise, location and doctor ratings. Used when a user wants to find a doctor, get medical advice, or seek information about health care providers."
+description_ar: "ساعد المرضى في العثور على الطبيب المناسب بناءً على الأعراض والخبرة والموقع وتقييمات الطبيب. يُستخدم عندما يريد المستخدم العثور على طبيب، أو الحصول على مشورة طبية، أو طلب معلومات حول مقدمي الرعاية الصحية."
+description_ms: "Bantu pesakit mencari doktor yang sesuai berdasarkan simptom, kepakaran, lokasi dan penilaian doktor. Digunakan apabila pengguna ingin mencari doktor, mendapatkan nasihat perubatan atau mencari maklumat penyedia penjagaan kesihatan."
+description_vi: "Giúp bệnh nhân tìm bác sĩ phù hợp dựa trên triệu chứng, chuyên môn, vị trí và đánh giá bác sĩ. Dùng khi người dùng muốn tìm bác sĩ, nhận lời khuyên y tế hoặc tìm thông tin về nhà cung cấp dịch vụ chăm sóc sức khỏe."
 
 ---
 

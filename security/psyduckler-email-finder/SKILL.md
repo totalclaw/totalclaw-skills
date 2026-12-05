@@ -5,6 +5,10 @@ description: |
   模式猜测、DNS 分析和 SMTP 验证。寻找潜在客户时使用，
   查找用于外展的联系电子邮件，或从公司域构建联系人列表。
   （可选）提供人员姓名以生成和验证常见的电子邮件模式。
+description_en: "Find email addresses for a domain by combining website scraping, search dorking, pattern guessing, DNS analysis, and SMTP verification. Use when prospecting for leads, finding contact emails for outreach, or building contact lists from company domains. (Optional) Provide a person's name to generate and verify common email patterns."
+description_ar: "ابحث عن عناوين البريد الإلكتروني لنطاق عبر الجمع بين كشط الموقع وبحث dorking وتخمين الأنماط وتحليل DNS والتحقق من SMTP. استخدمه عند البحث عن عملاء محتملين أو إيجاد بريد تواصل للتواصل الخارجي أو بناء قائمة جهات اتصال من نطاقات الشركات. (اختياريًا) قدّم أسماء أشخاص لتوليد أنماط بريد شائعة والتحقق منها."
+description_ms: "Cari alamat e-mel domain melalui gabungan pengikisan laman web, carian dorking, tekaan corak, analisis DNS dan pengesahan SMTP. Gunakan semasa mencari prospek, mencari e-mel hubungan untuk jangkauan atau membina senarai kenalan daripada domain syarikat. (Pilihan) Berikan nama orang untuk menjana dan mengesahkan corak e-mel biasa."
+description_vi: "Tìm địa chỉ email của miền bằng cách kết hợp thu thập dữ liệu trang web, tìm kiếm dorking, đoán mẫu, phân tích DNS và xác minh SMTP. Sử dụng khi tìm khách hàng tiềm năng, tìm email liên hệ để tiếp cận hoặc xây dựng danh sách liên hệ từ miền công ty. (Tùy chọn) Cung cấp tên người để tạo và xác minh các mẫu email phổ biến."
 
 ---
 

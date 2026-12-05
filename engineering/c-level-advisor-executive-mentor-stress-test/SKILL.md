@@ -1,6 +1,10 @@
 ---
 name: "stress-test"
 description: /em -stress-test — 业务假设压力测试
+description_en: "/em -stress-test — Business hypothesis stress test"
+description_ar: "/em -stress-test — اختبار إجهاد فرضية الأعمال"
+description_ms: "/em -stress-test — Ujian tekanan andaian perniagaan"
+description_vi: "/em -stress-test — Kiểm tra áp lực giả định kinh doanh"
 
 ---
 

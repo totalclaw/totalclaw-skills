@@ -1,6 +1,10 @@
 ---
 name: art-of-war-agents
 description: Apply Sun Tzu's Art of War to AI agent orchestration. Use for: task assessment (五事七计), deployment decisions, multi-agent strategy, token cost optimization, risk management, and agent collaboration patterns. Maps all 13 chapters to practical agent workflows with decision trees and troubleshooting.
+description_en: "Apply Sun Tzu's Art of War to AI agent orchestration. Use it for task assessment (five factors and seven comparisons), deployment decisions, multi-agent strategy, token cost optimization, risk management, and agent collaboration patterns. Maps all 13 chapters to practical agent workflows with decision trees and troubleshooting."
+description_ar: "يطبّق فن الحرب لصن تزو على تنسيق وكلاء الذكاء الاصطناعي. يُستخدم لتقييم المهام، وقرارات النشر، واستراتيجية الوكلاء المتعددين، وتحسين تكلفة الرموز، وإدارة المخاطر، وأنماط التعاون. ويربط الفصول الثلاثة عشر بسير عمل عملي وأشجار قرار وأساليب لاستكشاف الأخطاء."
+description_ms: "Terapkan Seni Perang Sun Tzu pada orkestrasi agen AI. Gunakannya untuk penilaian tugasan (lima faktor dan tujuh perbandingan), keputusan penggunaan, strategi berbilang agen, pengoptimuman kos token, pengurusan risiko, dan corak kerjasama agen. Memetakan kesemua 13 bab kepada aliran kerja agen praktikal dengan pokok keputusan dan penyelesaian masalah."
+description_vi: "Áp dụng Binh pháp Tôn Tử vào điều phối AI agent. Dùng cho: đánh giá nhiệm vụ (ngũ sự thất kế), quyết định triển khai, chiến lược đa agent, tối ưu chi phí token, quản lý rủi ro và các mẫu cộng tác agent. Ánh xạ cả 13 chương vào quy trình agent thực tế với cây quyết định và xử lý sự cố."
 ---
 
 # 📜 Art of War Agents

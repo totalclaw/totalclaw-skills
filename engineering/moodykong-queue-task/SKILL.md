@@ -1,6 +1,10 @@
 ---
 name: queue-task
 description: 持久队列任务助手，用于任务父任务文件夹中的可恢复、幂等批处理作业。
+description_en: "Persistent queue task helper for resumable, idempotent batch jobs in the task's parent task folder."
+description_ar: "مساعد مهمة قائمة الانتظار المستمرة للمهام المجمعة القابلة للاستئناف وغير الفعالة في مجلد المهام الأصلي للمهمة."
+description_ms: "Pembantu tugas baris gilir berterusan untuk kerja kelompok boleh pulih dan idempoten dalam folder tugas induk."
+description_vi: "Trợ lý tác vụ hàng đợi bền vững, dùng cho các công việc xử lý hàng loạt có thể khôi phục, idempotent trong thư mục tác vụ cha."
 
 ---
 

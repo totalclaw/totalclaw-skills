@@ -1,6 +1,10 @@
 ---
 name: openai-whisper-api
 description: 通过 OpenAI 音频转录 API (Whisper) 转录音频。
+description_en: "Audio Transcription by OpenAI API (Whisper) Transcribe audio."
+description_ar: "النسخ الصوتي بواسطة OpenAI API (Whisper) نسخ الصوت."
+description_ms: "Transkripsikan audio melalui OpenAI Audio Transcription API (Whisper)."
+description_vi: "Chép lời âm thanh bằng OpenAI Audio Transcription API (Whisper)."
 homepage: https://platform.openai.com/docs/guides/speech-to-text
 metadata:
   {

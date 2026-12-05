@@ -1,6 +1,10 @@
 ---
 name: dash-cog
 description: 由 CellCog 提供支持的交互式仪表板和 Web 应用程序。数据可视化、分析仪表板、KPI 跟踪器、图表和图形、交互式 HTML 应用程序、数据浏览器、计算器、游戏。使用 AI 构建 Web 应用程序。实时过滤器，响应式设计。
+description_en: "Interactive dashboard and web application powered by CellCog. Data visualization, analytical dashboards, KPI trackers, charts and graphs, interactive HTML applications, data browsers, calculators, games. Build web applications using AI. Live filters, responsive design."
+description_ar: "لوحة تحكم تفاعلية وتطبيق ويب مدعوم من CellCog. تصور البيانات، ولوحات المعلومات التحليلية، وتتبع مؤشرات الأداء الرئيسية، والمخططات والرسوم البيانية، وتطبيقات HTML التفاعلية، ومتصفحات البيانات، والآلات الحاسبة، والألعاب. بناء تطبيقات الويب باستخدام الذكاء الاصطناعي. مرشحات حية، تصميم سريع الاستجابة."
+description_ms: "Papan pemuka interaktif dan aplikasi web yang dikuasakan oleh CellCog. Visualisasi data, papan pemuka analitik, penjejak KPI, carta dan grafik, aplikasi HTML interaktif, pelayar data, kalkulator, permainan. Bina aplikasi web dengan AI. Penapis masa nyata, reka bentuk responsif."
+description_vi: "Bảng điều khiển tương tác và ứng dụng web được cung cấp bởi CellCog. Trực quan hóa dữ liệu, bảng phân tích, trình theo dõi KPI, biểu đồ và đồ thị, ứng dụng HTML tương tác, trình duyệt dữ liệu, máy tính, trò chơi. Xây dựng ứng dụng web bằng AI. Bộ lọc thời gian thực, thiết kế đáp ứng."
 metadata:
   openclaw:
     emoji: "📊"

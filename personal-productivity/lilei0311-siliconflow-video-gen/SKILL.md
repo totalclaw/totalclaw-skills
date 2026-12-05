@@ -1,6 +1,10 @@
 ---
 name: siliconflow-video-gen
 description: 使用 SiliconFlow API 和 Wan2.2 模型生成视频。支持文本转视频和图像转视频。
+description_en: "Video generation using SiliconFlow API and Wan2.2 models. Support text to video and image to video."
+description_ar: "إنشاء الفيديو باستخدام طرازات SiliconFlow API وWan2.2. دعم النص إلى الفيديو والصورة إلى الفيديو."
+description_ms: "Jana video menggunakan SiliconFlow API dan model Wan2.2. Menyokong teks kepada video dan imej kepada video."
+description_vi: "Tạo video bằng SiliconFlow API và mô hình Wan2.2. Hỗ trợ chuyển văn bản thành video và chuyển hình ảnh thành video."
 env:
   - SILICONFLOW_API_KEY
 files:

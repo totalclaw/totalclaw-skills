@@ -1,6 +1,10 @@
 ---
 name: pinata-api
 description: Pinata IPFS API，用于文件存储、组、网关、签名、x402 支付和文件矢量化。
+description_en: "Pinata IPFS API for file storage, groups, gateways, signatures, x402 payments, and file vectorization."
+description_ar: "Pinata IPFS API لتخزين الملفات والمجموعات والبوابات والتوقيعات ومدفوعات x402 وتوجيه الملفات."
+description_ms: "Pinata IPFS API untuk storan fail, kumpulan, gerbang, tandatangan, pembayaran x402 dan vektorisasi fail."
+description_vi: "Pinata IPFS API, dùng cho lưu trữ tệp, nhóm, gateway, chữ ký, thanh toán x402 và vector hóa tệp."
 homepage: https://pinata.cloud
 metadata: {"openclaw": {"emoji": "📌", "requires": {"env": ["PINATA_JWT", "PINATA_GATEWAY_URL"]}, "primaryEnv": "PINATA_JWT"}}
 ---

@@ -2,6 +2,10 @@
 name: imprettyamazing
 description: |
   与 I'm Pretty Amazing (imprettyamazing.com) 互动——一个跟踪和庆祝成就的平台。使用场合：发布胜利、跟踪成就、管理个人资料、评论或喜欢胜利、关注用户、提交反馈或在用户完成一些值得注意的事情后主动建议胜利。
+description_en: "Interact with I'm Pretty Amazing (imprettyamazing.com) - a platform for tracking and celebrating achievements. Use when: posting wins, tracking achievements, managing profiles, commenting on or liking wins, following users, submitting feedback, or proactively suggesting a win after the user accomplishes something noteworthy."
+description_ar: "التفاعل مع I'm Pretty Amazing (imprettyamazing.com) — منصة لتتبع الإنجازات والاحتفاء بها. حالات الاستخدام: نشر الانتصارات، وتتبع الإنجازات، وإدارة الملف الشخصي، والتعليق على الانتصارات أو الإعجاب بها، ومتابعة المستخدمين، وإرسال الملاحظات، أو اقتراح انتصار بشكل استباقي بعد إنجاز المستخدم لشيء جدير بالملاحظة."
+description_ms: "Berinteraksi dengan I'm Pretty Amazing (imprettyamazing.com) — platform yang menjejak dan meraikan pencapaian. Bila untuk digunakan: menyiarkan kemenangan, menjejak pencapaian, mengurus profil, mengulas atau menyukai kemenangan, mengikuti pengguna, menghantar maklum balas atau mencadangkan kemenangan secara proaktif selepas pengguna melengkapkan sesuatu yang patut diberi perhatian."
+description_vi: "Tương tác với I'm Pretty Amazing (imprettyamazing.com) — nền tảng theo dõi và tôn vinh thành tích. Dùng khi: đăng chiến thắng, theo dõi thành tích, quản lý hồ sơ, bình luận hoặc thích chiến thắng, theo dõi người dùng, gửi phản hồi, hoặc chủ động gợi ý ghi nhận chiến thắng sau khi người dùng hoàn thành điều gì đó đáng chú ý."
 
 ---
 

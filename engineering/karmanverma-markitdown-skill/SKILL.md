@@ -2,6 +2,10 @@
 name: markitdown-skill
 description: |
   用于将文档转换为 Markdown 的 OpenClaw 代理技能。 Microsoft MarkItDown 库的文档和实用程序。支持 PDF、Word、PowerPoint、Excel、图像 (OCR)、音频（转录）、HTML、YouTube。
+description_en: "OpenClaw agent skill for converting documents to Markdown. Document and utility based on the Microsoft MarkItDown library. Supports PDF, Word, PowerPoint, Excel, images (OCR), audio (transcription), HTML, YouTube."
+description_ar: "مهارة وكيل OpenClaw لتحويل المستندات إلى Markdown. مستندات وأدوات مكتبة Microsoft MarkItDown. تدعم PDF وWord وPowerPoint وExcel والصور (OCR) والصوت (النسخ) وHTML وYouTube."
+description_ms: "Ejen OpenClaw Kemahiran untuk menukar dokumen kepada Markdown. Dokumen dan utiliti untuk pustaka Microsoft MarkItDown. Menyokong PDF, Word, PowerPoint, Excel, imej (OCR), audio (transkripsi), HTML, YouTube."
+description_vi: "Kỹ năng tác nhân OpenClaw để chuyển đổi tài liệu sang Markdown. Tài liệu và tiện ích của thư viện Microsoft MarkItDown. Hỗ trợ PDF, Word, PowerPoint, Excel, hình ảnh (OCR), âm thanh (phiên âm), HTML, YouTube."
 metadata:
   openclaw:
     emoji: "📄"

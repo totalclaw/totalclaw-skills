@@ -1,6 +1,10 @@
 ---
 name: receiving-code-review
 description: 在收到代码审查反馈时、在实施建议之前使用，特别是当反馈似乎不清楚或技术上有问题时 - 需要技术严谨和验证，而不是执行协议或盲目实施
+description_en: "Use when receiving code review feedback, before implementing recommendations, especially when the feedback seems unclear or technically problematic - technical rigor and validation is required, not enforcement of protocols or blind implementation"
+description_ar: "يُستخدم عند تلقي تعليقات مراجعة التعليمات البرمجية، قبل تنفيذ التوصيات، خاصة عندما تبدو التعليقات غير واضحة أو بها مشكلات فنية - يلزم الدقة الفنية والتحقق من الصحة، وليس تطبيق البروتوكولات أو التنفيذ الأعمى"
+description_ms: "Gunakan apabila menerima maklum balas semakan kod, sebelum melaksanakan cadangan, terutamanya apabila maklum balas kelihatan tidak jelas atau bermasalah dari segi teknikal - memerlukan ketelitian teknikal dan pengesahan, bukan persetujuan atau pelaksanaan buta"
+description_vi: "Sử dụng khi nhận phản hồi đánh giá mã, trước khi triển khai đề xuất, đặc biệt khi phản hồi có vẻ không rõ ràng hoặc có vấn đề về kỹ thuật - cần sự chặt chẽ kỹ thuật và xác minh, không phải thực thi thỏa thuận hoặc triển khai mù quáng"
 
 ---
 

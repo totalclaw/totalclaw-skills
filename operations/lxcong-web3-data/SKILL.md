@@ -8,6 +8,14 @@ description: |
   “ENS域”、“链上数据”、“区块链查询”、“链上SQL查询”或任何请求
   查找、分析或探索跨以太坊、BSC、Polygon、Arbitrum 的 Web3/区块链数据，
   Optimism、Base、Avalanche、zkSync 和其他 EVM 链。
+description_en: >-
+  Explore Web3 on-chain data with Chainbase API. Use this skill when the user asks about blockchain data, token holders, wallet addresses, token prices, NFTs, ENS domains, transactions, DeFi portfolios, or any on-chain analysis. Triggers include: "top holders", "who holds", "wallet address", "address labels", "token price", "token transfers", "NFT owners", "ENS domain", "on-chain data", "blockchain query", "on-chain SQL query", or any request to find, analyze, or explore Web3/blockchain data across Ethereum, BSC, Polygon, Arbitrum, Optimism, Base, Avalanche, zkSync, and other EVM chains.
+description_ar: >-
+  استخدم Chainbase API لاستكشاف بيانات Web3 على السلسلة. استخدم هذه المهارة عندما يسأل المستخدم عن بيانات البلوكشين، أو حاملي الرموز، أو عناوين المحافظ، أو أسعار الرموز، أو NFT، أو نطاقات ENS، أو المعاملات، أو محافظ DeFi، أو أي تحليل على السلسلة. تشمل شروط التفعيل: "أكبر الحاملين"، و"من يحمل"، و"عنوان المحفظة"، و"تسميات العناوين"، و"سعر الرمز"، و"تحويلات الرموز"، و"مالك NFT"، و"نطاق ENS"، و"بيانات على السلسلة"، و"استعلام بلوكشين"، و"استعلام SQL على السلسلة"، أو أي طلب للعثور على بيانات Web3/البلوكشين عبر Ethereum وBSC وPolygon وArbitrum وOptimism وBase وAvalanche وzkSync وسلاسل EVM الأخرى، أو تحليلها، أو استكشافها.
+description_ms: >-
+  Gunakan Chainbase API untuk meneroka data on-chain Web3. Gunakan ini apabila pengguna bertanya tentang Kemahiran data blockchain, pemegang token, alamat dompet, harga token, NFT, domain ENS, transaksi, portfolio DeFi atau sebarang analisis on-chain. Pencetus termasuk: "pemegang tertinggi", "siapa yang memegang", "alamat dompet", "label alamat", "harga token", "pemindahan token", "pemilik NFT", "domain ENS", "data on-chain", "pertanyaan blockchain", "pertanyaan SQL on-chain" atau sebarang permintaan untuk mencari, menganalisis atau meneroka data Web3/blockchain merentas Ethereum, BSC, Polygon, Arbitrum, Optimism, Base, Avalanche, zkSync dan rantai EVM lain.
+description_vi: >-
+  Sử dụng Chainbase API để khám phá dữ liệu trên chuỗi Web3. Sử dụng Kỹ năng này khi người dùng hỏi về dữ liệu chuỗi khối, người nắm giữ token, địa chỉ ví, giá token, NFT, tên miền ENS, giao dịch, danh mục đầu tư DeFi hoặc bất kỳ phân tích trên chuỗi nào. Các tác nhân kích hoạt bao gồm: "người nắm giữ nhiều nhất", "ai nắm giữ", "địa chỉ ví", "nhãn địa chỉ", "giá token", "chuyển token", "chủ sở hữu NFT", "tên miền ENS", "dữ liệu trên chuỗi", "truy vấn chuỗi khối", "truy vấn SQL trên chuỗi" hoặc bất kỳ yêu cầu nào về tìm, phân tích hoặc khám phá dữ liệu Web3/chuỗi khối trên Ethereum, BSC, Polygon, Arbitrum, Optimism, Base, Avalanche, zkSync và các chuỗi EVM khác.
 
 ---
 

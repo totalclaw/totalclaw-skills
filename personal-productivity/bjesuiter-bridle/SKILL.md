@@ -1,6 +1,10 @@
 ---
 name: bridle
 description: AI 编码助手的统一配置管理器。管理配置文件、安装技能/代理/命令以及跨 Claude Code、OpenCode、Goose 和 Amp 切换配置。
+description_en: "A unified configuration manager for AI coding assistants. Manage configuration files, install Skill/agent/commands, and switch configurations across Claude Code, OpenCode, Goose, and Amp."
+description_ar: "مدير تكوين موحد لمساعدي التشفير بالذكاء الاصطناعي. إدارة ملفات التكوين، وتثبيت مهارة/agent/commands، وتبديل التكوينات عبر Claude Code، وOpenCode، وGoose، وAmp."
+description_ms: "Pengurus konfigurasi bersepadu untuk pembantu pengekodan AI. Urus fail konfigurasi, pasang Kemahiran/ejen/arahan dan tukar konfigurasi merentas Claude Code, OpenCode, Goose dan Amp."
+description_vi: "Trình quản lý cấu hình thống nhất cho trợ lý lập trình AI. Quản lý tệp cấu hình, cài đặt Kỹ năng/tác nhân/lệnh và chuyển đổi cấu hình giữa Claude Code, OpenCode, Goose và Amp."
 author: Benjamin Jesuiter <bjesuiter@gmail.com>
 metadata:
   clawdbot:

@@ -1,6 +1,10 @@
 ---
 name: canonical-data-map
 description: OpenClaw Greek Accounting 系统中所有路径、命名约定和数据格式的单一事实来源。参考文档。
+description_en: "OpenClaw Greek Accounting A single source of truth for all paths, naming conventions, and data formats in your system. Reference documentation."
+description_ar: "OpenClaw المحاسبة اليونانية مصدر واحد للحقيقة لجميع المسارات واصطلاحات التسمية وتنسيقات البيانات في نظامك. الوثائق المرجعية."
+description_ms: "OpenClaw sumber tunggal kebenaran untuk semua laluan, konvensyen penamaan dan format data dalam sistem Perakaunan Greek. Dokumen rujukan."
+description_vi: "OpenClaw nguồn sự thật duy nhất cho mọi đường dẫn, quy ước đặt tên và định dạng dữ liệu trong hệ thống Greek Accounting. Tài liệu tham chiếu."
 version: 1.1.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

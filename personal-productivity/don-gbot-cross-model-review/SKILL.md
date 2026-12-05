@@ -1,6 +1,10 @@
 ---
 name: cross-model-review
 description: "使用两种不同的人工智能模型进行对抗性计划审查。支持静态模式（固定角色）和交替模式（模型每轮交换作者/审阅者，完全自主）。在构建涉及身份验证/支付/数据模型的功能或计划 >1 小时实施时使用。不适用于简单修复、研究任务或快速脚本。"
+description_en: "Adversarial plan review using two different artificial intelligence models. Supports static mode (fixed Role) and alternating mode (model exchanges authors/reviewers every round, fully autonomous). Use when building functionality involving authentication/payment/data models or planning >1 hour implementation. Not suitable for simple fixes, research tasks, or quick scripts."
+description_ar: "مراجعة خطة الخصومة باستخدام نموذجين مختلفين للذكاء الاصطناعي. يدعم الوضع الثابت (دور الثابت) والوضع البديل (نموذج يتبادل المؤلفين/المراجعين في كل جولة، مستقل تمامًا). يُستخدم عند إنشاء وظائف تتضمن نماذج المصادقة/الدفع/البيانات أو التخطيط للتنفيذ لمدة تزيد عن ساعة واحدة. غير مناسب للإصلاحات البسيطة أو مهام البحث أو البرامج النصية السريعة."
+description_ms: "Gunakan dua model AI berbeza untuk semakan pelan secara adversarial. Menyokong mod statik (Peranan tetap) dan mod bergilir (model bertukar peranan pengarang/penyemak setiap pusingan, sepenuhnya autonomi). Gunakan apabila membina ciri atau pelan yang melibatkan pengesahan identiti/pembayaran/model data atau pelaksanaan melebihi 1 jam. Tidak sesuai untuk pembaikan mudah, tugas penyelidikan atau skrip pantas."
+description_vi: "Sử dụng hai mô hình AI khác nhau để đánh giá kế hoạch đối kháng. Hỗ trợ chế độ tĩnh (cố định Vai trò) và chế độ luân phiên (các mô hình hoán đổi vai trò tác giả/người đánh giá mỗi lượt, hoàn toàn tự chủ). Sử dụng khi xây dựng các tính năng hoặc kế hoạch liên quan đến xác thực danh tính/thanh toán/mô hình dữ liệu hoặc khi triển khai >1 giờ. Không phù hợp cho các bản sửa lỗi đơn giản, nhiệm vụ nghiên cứu hoặc script nhanh."
 
 ---
 

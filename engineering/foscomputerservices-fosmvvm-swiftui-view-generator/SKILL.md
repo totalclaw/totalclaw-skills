@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-swiftui-view-generator
 description: 生成呈现 FOSMVVM ViewModel 的 SwiftUI 视图。具有绑定、加载状态和预览的支架 ViewModelView 模式。
+description_en: "Generate a SwiftUI view that renders the FOSMVVM ViewModel. A scaffolded ViewModelView pattern with binding, loading state and preview."
+description_ar: "قم بإنشاء عرض SwiftUI الذي يعرض FOSMVVM ViewModel. نمط ViewModelView مُدرج مع حالة الربط والتحميل والمعاينة."
+description_ms: "Jana paparan SwiftUI yang memaparkan FOSMVVM ViewModel. Corak ViewModelView perancah dengan pengikatan, keadaan pemuatan dan pratonton."
+description_vi: "Tạo chế độ xem SwiftUI hiển thị FOSMVVM ViewModel. Mẫu ViewModelView khung với ràng buộc, trạng thái tải và bản xem trước."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "📱", "os": ["darwin"]}}
 ---

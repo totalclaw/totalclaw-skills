@@ -1,6 +1,10 @@
 ---
 name: SURGE OpenClaw (Dev)
 description: "Create and trade tokens on SURGE via API (DEV). Full lifecycle — wallet setup, one-time free funding, token launch, and trading (pre-DEX + post-DEX). Base URL: back.surgedevs.xyz."
+description_zh: "通过 API 在 SURGE 上创建和交易代币（DEV）。覆盖完整生命周期——钱包设置、一次性免费充值、代币发行和交易（DEX 前 + DEX 后）。基础 URL：back.surgedevs.xyz。"
+description_ar: "أنشئ رموزاً مميزة وتداولها على SURGE عبر API (DEV). دورة حياة كاملة — إعداد المحفظة، تمويل مجاني لمرة واحدة، إطلاق الرمز المميز، والتداول (قبل DEX وبعد DEX). عنوان URL الأساسي: back.surgedevs.xyz."
+description_ms: "Cipta dan dagangkan token di SURGE melalui API (DEV). Kitaran hayat penuh — persediaan dompet, pembiayaan percuma sekali sahaja, pelancaran token dan dagangan (pra-DEX + pasca-DEX). URL asas: back.surgedevs.xyz."
+description_vi: "Tạo và giao dịch token trên SURGE qua API (DEV). Toàn bộ vòng đời — thiết lập ví, nạp tiền miễn phí một lần, ra mắt token và giao dịch (trước DEX + sau DEX). URL gốc: back.surgedevs.xyz."
 author: SURGE
 version: 6.0.0
 tags: [token-launch, trading, defi, evm, solana, base, raydium, launchpad, bonding-curve, aerodrome, post-dex, dev]

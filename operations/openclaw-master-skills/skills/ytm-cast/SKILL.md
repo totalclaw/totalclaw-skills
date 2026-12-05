@@ -1,6 +1,10 @@
 ---
 name: youtube-music-cast
 description: Download music from YouTube/YouTube Music and stream to Chromecast via Home Assistant. Complete CLI toolset with web server integration, configuration wizard, and playback controls.
+description_zh: "从 YouTube/YouTube Music 下载音乐，并通过 Home Assistant 串流到 Chromecast。完整的 CLI 工具集，包含 Web 服务器集成、配置向导和播放控制。"
+description_ar: "نزّل الموسيقى من YouTube/YouTube Music وبثّها إلى Chromecast عبر Home Assistant. مجموعة أدوات CLI كاملة مع تكامل خادم ويب ومعالج إعدادات وتحكم في التشغيل."
+description_ms: "Muat turun muzik daripada YouTube/YouTube Music dan strim ke Chromecast melalui Home Assistant. Set alat CLI lengkap dengan integrasi pelayan web, wizard konfigurasi dan kawalan main balik."
+description_vi: "Tải nhạc từ YouTube/YouTube Music và phát trực tuyến tới Chromecast qua Home Assistant. Bộ công cụ CLI đầy đủ với tích hợp máy chủ web, trình hướng dẫn cấu hình và điều khiển phát lại."
 version: "6.0.0"
 author: Wobo
 license: MIT

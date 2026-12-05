@@ -1,6 +1,10 @@
 ---
 name: telegram-footer-patch
 description: "将 Telegram 私人聊天页脚（`🧠 Model + 💭 Think + 📊 Context`）添加到 OpenClaw 回复中，并提供试运行预览、备份、语法验证、回滚和重新启动指导。"
+description_en: "Added Telegram private chat footer (`🧠 Model + 💭 Think + 📊 Context`) to OpenClaw replies with pilot preview, backup, syntax verification, rollback, and restart guidance."
+description_ar: "تمت إضافة Telegram تذييل الدردشة الخاصة (`🧠 Model + 💭 Think + 📊 Context`) إلى ردود OpenClaw مع المعاينة التجريبية والنسخ الاحتياطي والتحقق من بناء الجملة والتراجع وتوجيهات إعادة التشغيل."
+description_ms: "Tambahkan pengaki sembang peribadi Telegram (`🧠 Model + 💭 Think + 📊 Context`) pada balasan OpenClaw, dengan pratonton percubaan, sandaran, pengesahan sintaks, gulung balik dan panduan mula semula."
+description_vi: "Thêm chân trang trò chuyện riêng tư Telegram (`🧠 Model + 💭 Think + 📊 Context`) vào câu trả lời OpenClaw, kèm theo bản xem trước chạy thử, sao lưu, xác thực cú pháp, khôi phục và hướng dẫn khởi động lại."
 license: MIT
 spdx: MIT
 ---

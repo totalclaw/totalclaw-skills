@@ -1,6 +1,10 @@
 ---
 name: email-intelligence
 description: 通过天气隐喻、垃圾邮件/信号分类、电子邮件债务评分和幽灵检测来分析电子邮件收件箱的健康状况。当用户询问收件箱状态、电子邮件过多、他们的幽灵是谁或电子邮件时间成本时使用。需要使用 IMAP 配置的喜马拉雅 CLI。
+description_en: "Analyze email inbox health with weather metaphors, spam/signal classification, email debt scoring, and ghost detection. Use when users are asking about inbox status, email overload, who their ghost is, or the cost of email time. Requires Himalayan CLI configured with IMAP."
+description_ar: "قم بتحليل سلامة صندوق البريد الإلكتروني باستخدام استعارات الطقس، وتصنيف البريد العشوائي/الإشارات، وتسجيل ديون البريد الإلكتروني، واكتشاف الأشباح. يُستخدم عندما يسأل المستخدمون عن حالة البريد الوارد، أو الحمل الزائد للبريد الإلكتروني، أو من هو شبحهم، أو تكلفة وقت البريد الإلكتروني. يتطلب تكوين الهيمالايا CLI مع IMAP."
+description_ms: "Analisis kesihatan peti masuk e-mel melalui metafora cuaca, pengelasan spam/isyarat, skor hutang e-mel dan pengesanan hantu. Gunakan apabila pengguna bertanya tentang status peti masuk, e-mel berlebihan, siapa hantu mereka atau kos masa e-mel. Memerlukan Himalaya CLI yang dikonfigurasikan dengan IMAP."
+description_vi: "Phân tích tình trạng hộp thư đến email thông qua ẩn dụ thời tiết, phân loại thư rác/tín hiệu, điểm nợ email và phát hiện email ma. Sử dụng khi người dùng hỏi về trạng thái hộp thư đến, quá nhiều email, ai là email ma của họ hoặc chi phí thời gian email. Yêu cầu IMAP được cấu hình cho CLI."
 
 ---
 

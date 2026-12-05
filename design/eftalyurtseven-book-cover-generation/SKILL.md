@@ -1,6 +1,10 @@
 ---
 name: Book Cover Generation
 description: "使用每个::sense API 和人工智能驱动的设计生成专业的书籍封面和电子书封面"
+description_en: "Generate professional book covers and ebook covers using every ::sense API and AI-driven design"
+description_ar: "أنشئ أغلفة كتب احترافية وأغلفة كتب إلكترونية باستخدام كل ::sense API والتصميم القائم على الذكاء الاصطناعي"
+description_ms: "Jana kulit buku dan kulit e-buku profesional dengan setiap::sense API dan reka bentuk berkuasa AI"
+description_vi: "Tạo bìa sách và bìa sách điện tử chuyên nghiệp bằng mỗi::sense API và thiết kế do AI điều khiển"
 metadata:
   category: creative
   subcategory: publishing

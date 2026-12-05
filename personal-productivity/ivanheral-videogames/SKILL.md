@@ -3,6 +3,10 @@ name: videogames
 slug: videogames
 display_name: Video Games
 description: 查找视频游戏信息、价格、兼容性和持续时间的技能。
+description_en: "Find video game information, prices, compatibility and duration for Skill."
+description_ar: "ابحث عن معلومات ألعاب الفيديو والأسعار والتوافق والمدة لـ مهارة."
+description_ms: "Cari Kemahiran maklumat permainan video, harga, keserasian dan tempoh."
+description_vi: "Tìm Kỹ năng thông tin trò chơi điện tử, giá cả, khả năng tương thích và thời lượng."
 author: ivanheral
 version: 1.0.1
 license: MIT

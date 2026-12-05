@@ -1,6 +1,10 @@
 ---
 name: xerolite
 description: 将 OpenClaw 与 Xerolite - IBKR 集成。使用场合：查询Xerolite API、下订单、搜索合约。
+description_en: "Integrate OpenClaw with Xerolite - IBKR. Usage occasions: Query Xerolite API, place orders, search contracts."
+description_ar: "دمج OpenClaw مع Xerolite - IBKR. مناسبات الاستخدام: الاستعلام عن Xerolite API، تقديم الطلبات، عقود البحث."
+description_ms: "Sepadukan OpenClaw dengan Xerolite - IBKR. Bila untuk digunakan: pertanyaan API Xerolite, membuat pesanan, mencari kontrak."
+description_vi: "Tích hợp OpenClaw với Xerolite - IBKR. Trường hợp sử dụng: truy vấn Xerolite API, đặt lệnh, tìm kiếm hợp đồng."
 metadata: {"openclaw":{"requires":{"bins":["node"]}}}
 ---
 

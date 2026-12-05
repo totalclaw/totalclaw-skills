@@ -1,6 +1,10 @@
 ---
 name: duely
 description: 从命令行跟踪重复的维护任务。在计划、检查和记录定期任务（例如备份、审查或任何重复的杂务）时使用。显示逾期项目并保留执行日志。
+description_en: "Track recurring maintenance tasks from the command line. Use when planning, checking, and recording regular tasks such as backups, reviews, or any recurring chores. Display overdue items and keep execution logs."
+description_ar: "تتبع مهام الصيانة المتكررة من سطر الأوامر. يُستخدم عند التخطيط للمهام العادية والتحقق منها وتسجيلها مثل النسخ الاحتياطية أو المراجعات أو أي مهام متكررة. عرض العناصر المتأخرة والاحتفاظ بسجلات التنفيذ."
+description_ms: "Jejak tugas penyelenggaraan berulang dari baris arahan. Gunakan semasa merancang, menyemak dan merekod tugas berkala (contohnya sandaran, semakan atau sebarang kerja berulang). Tunjukkan item tertunggak dan simpan log pelaksanaan."
+description_vi: "Theo dõi các tác vụ bảo trì định kỳ từ dòng lệnh. Dùng khi lập kế hoạch, kiểm tra và ghi lại các tác vụ định kỳ (ví dụ sao lưu, đánh giá hoặc bất kỳ việc vặt lặp lại nào). Hiển thị các mục quá hạn và lưu nhật ký thực thi."
 metadata:
   openclaw:
     emoji: "🔁"

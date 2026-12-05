@@ -1,6 +1,10 @@
 ---
 name: advanced-skill-creator
 description: 高级 OpenClaw 技能创建处理程序，通过全面分析和最佳实践执行官方 5 步研究流程。当用户请求按照官方标准创建或修改 OpenClaw/Moltbot/ClawDBot 技能时，确保采用正确的方法。
+description_en: "Advanced OpenClaw Skill Create handlers that execute the official 5-step research process through comprehensive analysis and best practices. When a user requests to create or modify OpenClaw/Moltbot/ClawDBot Skill according to official standards, ensure the correct method is used."
+description_ar: "متقدم OpenClaw مهارة قم بإنشاء معالجات تنفذ عملية البحث الرسمية المكونة من 5 خطوات من خلال التحليل الشامل وأفضل الممارسات. عندما يطلب المستخدم إنشاء أو تعديل OpenClaw/Moltbot/ClawDBot مهارة وفقًا للمعايير الرسمية، تأكد من استخدام الطريقة الصحيحة."
+description_ms: "OpenClaw Kemahiran lanjutan mencipta pengendali, melaksanakan proses penyelidikan rasmi 5 langkah melalui analisis menyeluruh dan amalan terbaik. Apabila pengguna meminta untuk mencipta atau mengubah suai OpenClaw/Moltbot/ClawDBot Kemahiran mengikut piawaian rasmi, pastikan pendekatan yang betul digunakan."
+description_vi: "Trình xử lý tạo OpenClaw Kỹ năng cao cấp, thực hiện quy trình nghiên cứu 5 bước chính thức thông qua phân tích toàn diện và thực tiễn tốt nhất. Khi người dùng yêu cầu tạo hoặc sửa OpenClaw/Moltbot/ClawDBot Kỹ năng theo tiêu chuẩn chính thức, đảm bảo áp dụng đúng phương pháp."
 when: "When user mentions '写一个触发', '写skill', 'claw skill', 'openclaw skill', 'moltbot skill', '创建技能', '写一个让它...', or any request related to creating or modifying Claw系 skills"
 examples:
   - "写一个触发监控系统"

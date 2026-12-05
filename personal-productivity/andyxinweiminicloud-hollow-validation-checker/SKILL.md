@@ -4,6 +4,10 @@ description: |
   帮助检测人工智能代理技能中的空洞验证——识别虚假测试
   总是在没有实际验证行为（例如验证）的情况下通过
   仅运行 echo 'ok' 或 console.log('passed') 的命令。
+description_en: "Help detect hollow validation in AI agent skills — identifying fake tests that always pass without actually verifying behavior (e.g., commands that only run echo 'ok' or console.log('passed'))."
+description_ar: "يساعد في اكتشاف التحقق الأجوف في مهارات وكلاء الذكاء الاصطناعي — تحديد الاختبارات الوهمية التي تنجح دائمًا دون التحقق الفعلي من السلوك (مثل أوامر تكتفي بتشغيل echo 'ok' أو console.log('passed'))."
+description_ms: "Bantu mengesan pengesahan kosong dalam Kemahiran ejen AI—kenal pasti ujian palsu yang sentiasa lulus tanpa benar-benar mengesahkan tingkah laku (contohnya arahan yang hanya menjalankan echo 'ok' atau console.log('passed'))."
+description_vi: "Giúp phát hiện xác thực rỗng trong Kỹ năng tác nhân AI — xác định các bài kiểm tra giả luôn đạt mà không thực sự xác minh hành vi (ví dụ chỉ chạy lệnh echo 'ok' hoặc console.log('passed'))."
 version: 1.0.0
 metadata:
   openclaw:

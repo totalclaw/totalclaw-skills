@@ -1,6 +1,10 @@
 ---
 name: fabric-api
 description: 通过 Fabric HTTP API 创建、搜索和管理 Fabric 资源（记事本/笔记、文件夹、书签、文件、标签）。
+description_en: "Create, search and manage Fabric resources (notepads/notes, folders, bookmarks, files, tags) via Fabric HTTP API."
+description_ar: "قم بإنشاء موارد Fabric والبحث فيها وإدارتها (دفاتر الملاحظات/الملاحظات والمجلدات والإشارات المرجعية والملفات والعلامات) عبر Fabric HTTP API."
+description_ms: "Cipta, cari dan urus sumber Fabric (nota buku/nota, folder, penanda buku, fail, tag) melalui Fabric HTTP API."
+description_vi: "Tạo, tìm kiếm và quản lý tài nguyên Fabric (sổ ghi chú/ghi chú, thư mục, dấu trang, tệp, thẻ) qua Fabric HTTP API"
 homepage: https://fabric.so
 metadata: {"openclaw":{"emoji":"🧵","homepage":"https://fabric.so","requires":{"env":["FABRIC_API_KEY"],"anyBins":["node","python3","python","curl"]},"primaryEnv":"FABRIC_API_KEY"},"clawdbot":{"emoji":"🧵","homepage":"https://fabric.so","requires":{"env":["FABRIC_API_KEY"],"anyBins":["node","python3","python","curl"]},"primaryEnv":"FABRIC_API_KEY"}}
 ---

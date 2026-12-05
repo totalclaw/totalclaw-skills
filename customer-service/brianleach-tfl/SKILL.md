@@ -1,6 +1,10 @@
 ---
 name: tfl
 description: 伦敦 TfL 交通 — 伦敦地铁、DLR、地上铁、伊丽莎白线和公交车的实时地铁到达、公交车预测、线路状态、服务中断、旅程规划以及路线信息。当用户询问伦敦公共交通、地铁时间、公交车到达或 TfL 服务状态时使用。
+description_en: "TfL Transport for London - Live tube arrivals, bus forecasts, line status, service disruptions, journey planning and route information for London Underground, DLR, Overground, Elizabeth Line and buses. Used when users ask about London public transport, tube times, bus arrivals or TfL service status."
+description_ar: "TfL Transport for London - وصول مباشر للأنفاق، وتوقعات الحافلات، وحالة الخط، وانقطاع الخدمة، وتخطيط الرحلات ومعلومات المسار لمترو أنفاق لندن، وDLR، وأوفرغراوند، وخط إليزابيث والحافلات. يُستخدم عندما يسأل المستخدمون عن وسائل النقل العام في لندن، أو أوقات مترو الأنفاق، أو وصول الحافلات، أو حالة خدمة TfL."
+description_ms: "Pengangkutan TfL London — ketibaan masa nyata kereta api bawah tanah, ramalan bas, status laluan, gangguan perkhidmatan, perancangan perjalanan dan maklumat laluan untuk London Underground, DLR, Overground, Elizabeth line dan bas. Digunakan apabila pengguna bertanya tentang pengangkutan awam London, masa kereta api bawah tanah, ketibaan bas atau status perkhidmatan TfL."
+description_vi: "Giao thông TfL Luân Đôn — thời gian đến tàu điện ngầm, dự báo xe buýt, trạng thái tuyến, gián đoạn dịch vụ, lập kế hoạch hành trình và thông tin tuyến đường theo thời gian thực cho London Underground, DLR, Overground, Elizabeth line và xe buýt. Sử dụng khi người dùng hỏi về giao thông công cộng Luân Đôn, giờ tàu điện ngầm, giờ xe buýt đến hoặc trạng thái dịch vụ TfL."
 homepage: "https://github.com/brianleach/tfl-skill"
 license: MIT
 metadata:

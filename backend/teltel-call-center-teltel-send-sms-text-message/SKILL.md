@@ -1,6 +1,10 @@
 ---
 name: teltel-send-sms-text-message
 description: 使用 REST API (api.teltel.io) 通过 TelTel (teltel.io) 发送 SMS 文本消息。包括批量发送、发送报告和批量短信。
+description_en: "Send SMS text messages via TelTel (teltel.io) using REST API (api.teltel.io). Includes bulk sending, sending reports and bulk text messages."
+description_ar: "أرسل رسائل نصية قصيرة عبر TelTel (teltel.io) باستخدام REST API (api.teltel.io). يشمل الإرسال المجمع وإرسال التقارير والرسائل النصية المجمعة."
+description_ms: "Hantar mesej teks SMS melalui TelTel (teltel.io) menggunakan REST API (api.teltel.io). Termasuk penghantaran pukal, laporan penghantaran dan SMS pukal."
+description_vi: "Gửi tin nhắn văn bản SMS qua TelTel (teltel.io) bằng REST API (api.teltel.io). Bao gồm gửi hàng loạt, báo cáo gửi và SMS hàng loạt."
 metadata: {"openclaw":{"emoji":"💬","homepage":"https://www.teltel.io/","primaryEnv":"TELTEL_API_KEY"}}
 ---
 

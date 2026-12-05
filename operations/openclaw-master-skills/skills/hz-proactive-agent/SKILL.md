@@ -2,6 +2,10 @@
 name: proactive-agent
 version: 3.1.0
 description: "Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Working Buffer, Autonomous Crons, and battle-tested patterns. Part of the Hal Stack 🦞"
+description_zh: "将 AI 代理从任务执行者转变为主动预判需求并持续改进的合作伙伴。现包含 WAL 协议、工作缓冲区、自主 Cron 和久经考验的模式。属于 Hal Stack 🦞"
+description_ar: "حوّل وكلاء الذكاء الاصطناعي من متابعي المهام إلى شركاء استباقيين يتوقعون الاحتياجات ويتحسنون باستمرار. الآن مع بروتوكول WAL وWorking Buffer وAutonomous Crons وأنماط مجرّبة. جزء من Hal Stack 🦞"
+description_ms: "Ubah ejen AI daripada pengikut tugas menjadi rakan proaktif yang menjangka keperluan dan sentiasa menambah baik. Kini dengan Protokol WAL, Penampan Kerja, Cron Autonomi, dan corak yang telah teruji. Sebahagian daripada Hal Stack 🦞"
+description_vi: "Chuyển đổi tác nhân AI từ người theo tác vụ thành đối tác chủ động dự đoán nhu cầu và liên tục cải thiện. Nay có Giao thức WAL, Bộ đệm làm việc, Cron tự động và các mẫu đã được kiểm chứng. Thuộc Hal Stack 🦞"
 author: halthelobster
 ---
 

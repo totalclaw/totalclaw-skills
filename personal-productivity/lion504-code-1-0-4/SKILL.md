@@ -4,6 +4,10 @@ slug: code
 version: 1.0.4
 homepage: https://clawic.com/skills/code
 description: 编码工作流程，包括规划、实施、验证和测试，以实现干净的软件开发。
+description_en: "Coding Workflow process, including planning, implementation, verification, and testing to achieve clean software development."
+description_ar: "سير عمل الترميز، بما في ذلك التخطيط والتنفيذ والتحقق والاختبار لتحقيق تطوير برمجيات نظيفة."
+description_ms: "Pengekodan Aliran Kerja proses, termasuk perancangan, pelaksanaan, pengesahan dan ujian, untuk mencapai pembangunan perisian yang bersih."
+description_vi: "Quy trình mã hóa Quy trình, bao gồm lập kế hoạch, triển khai, xác minh và kiểm thử để phát triển phần mềm sạch."
 changelog: Improved description for better discoverability
 metadata: {"clawdbot":{"emoji":"💻","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---

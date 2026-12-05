@@ -1,6 +1,10 @@
 ---
 name: holded-skill
 description: 通过holdedcli操作Holded ERP，安全地读取和更新数据。当用户要求读取、搜索、创建、更新或删除 Holded 实体（联系人、发票、产品、CRM、项目、团队、会计）或从终端运行 Holded API 端点时使用。
+description_en: "Operate Holded ERP through heldedcli to read and update data securely. Used when the user asks to read, search, create, update or delete a Holded entity (Contact, Invoice, Product, CRM, Project, Team, Accounting) or when running the Holded API endpoint from the terminal."
+description_ar: "قم بتشغيل Holded ERP من خلال Holdedcli لقراءة البيانات وتحديثها بشكل آمن. يتم استخدامه عندما يطلب المستخدم قراءة أو بحث أو إنشاء أو تحديث أو حذف كيان محتفظ به (جهة اتصال، فاتورة، منتج، إدارة علاقات العملاء، مشروع، فريق، محاسبة) أو عند تشغيل نقطة النهاية API الموقوفة من الجهاز الطرفي."
+description_ms: "Kendalikan Holded ERP melalui holdedcli, baca dan kemas kini data dengan selamat. Gunakan apabila pengguna meminta untuk membaca, mencari, mencipta, mengemas kini atau memadam entiti Holded (kenalan, invois, produk, CRM, projek, pasukan, perakaunan) atau menjalankan titik akhir API Holded dari terminal."
+description_vi: "Thao tác Holded ERP thông qua holdedcli, đọc và cập nhật dữ liệu an toàn. Sử dụng khi người dùng yêu cầu đọc, tìm kiếm, tạo, cập nhật hoặc xóa thực thể Holded (liên hệ, hóa đơn, sản phẩm, CRM, dự án, nhóm, kế toán) hoặc chạy điểm cuối Holded API từ terminal."
 metadata: {"openclaw":{"homepage":"https://github.com/jaumecornado/holded-skill","requires":{"bins":["holded"]},"primaryEnv":"HOLDED_API_KEY","install":[{"id":"brew","kind":"brew","formula":"jaumecornado/tap/holded","bins":["holded"],"label":"Install holdedcli (brew)"}]}}
 ---
 

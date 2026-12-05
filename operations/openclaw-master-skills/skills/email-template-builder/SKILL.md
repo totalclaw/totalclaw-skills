@@ -1,6 +1,10 @@
 ---
 name: "email-template-builder"
 description: "Email Template Builder"
+description_zh: "邮件模板构建器"
+description_ar: "أداة إنشاء قوالب البريد الإلكتروني"
+description_ms: "Pembina Templat E-mel"
+description_vi: "Trình tạo mẫu email"
 ---
 
 # Email Template Builder

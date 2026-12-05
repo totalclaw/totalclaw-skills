@@ -2,6 +2,14 @@
 name: regex-visualizer
 description: |
   使用 JavaScript 正则表达式渲染 Regulex 风格的铁路图，并导出与 Regulex-Plus Web UI (docs/index.html)“导出图像”功能完全相同的 SVG/PNG。当用户提供正则表达式并需要图像用于文档、共享、调试或嵌入时使用；输出应该与 Web UI 渲染匹配，而不是重新实现的图表。支持 i/m/g 标志。
+description_en: >-
+  Render Regulex-style railroad diagrams using JavaScript regex, and export SVG/PNG identical to the Regulex-Plus Web UI (docs/index.html) "Export Image" feature. Use when users provide a regex and need an image for documentation, sharing, debugging, or embedding; output should match the Web UI rendering, not a reimplemented diagram. Supports i/m/g flags.
+description_ar: >-
+  عرض مخططات سكك حديدية بنمط Regulex باستخدام تعبيرات JavaScript النمطية، وتصدير SVG/PNG مطابق تمامًا لميزة "تصدير الصورة" في واجهة Regulex-Plus Web UI (docs/index.html). يُستخدم عندما يقدم المستخدم تعبيرًا نمطيًا ويحتاج إلى صورة للتوثيق أو المشاركة أو التصحيح أو التضمين؛ يجب أن يطابق الناتج عرض Web UI، لا مخططًا معاد تنفيذه. يدعم الأعلام i/m/g.
+description_ms: >-
+  Render gambar rajah rel gaya Regulex menggunakan regex JavaScript dan eksport SVG/PNG yang sama tepat dengan ciri "Eksport Imej" UI Web Regulex-Plus (docs/index.html). Gunakan apabila pengguna memberikan regex dan memerlukan imej untuk dokumentasi, perkongsian, penyahpepijatan atau pembenaman; output harus sepadan dengan render UI Web, bukan gambar rajah yang dilaksanakan semula. Menyokong bendera i/m/g.
+description_vi: >-
+  Kết xuất biểu đồ đường sắt kiểu Regulex bằng biểu thức chính quy JavaScript và xuất SVG/PNG giống hệt tính năng "Xuất hình ảnh" của giao diện web Regulex-Plus (docs/index.html). Dùng khi người dùng cung cấp biểu thức chính quy và cần hình ảnh cho tài liệu, chia sẻ, gỡ lỗi hoặc nhúng; đầu ra phải khớp với kết xuất của giao diện web, không phải biểu đồ được triển khai lại. Hỗ trợ cờ i/m/g.
 
 ---
 

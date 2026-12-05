@@ -1,6 +1,10 @@
 ---
 name: farmos-observations
 description: 查询并创建现场观察结果和人工智能处理的捕获结果。现场的照片、语音注释和文本注释。
+description_en: "Query and create live observations and AI-processed captures. Photos, voice annotations and text annotations of the scene."
+description_ar: "الاستعلام وإنشاء ملاحظات حية ولقطات تمت معالجتها بواسطة الذكاء الاصطناعي. الصور والشروح الصوتية والشروح النصية للمشهد."
+description_ms: "Cari dan cipta pemerhatian lapangan dan tangkapan yang diproses AI. Foto, nota suara dan nota teks di lapangan."
+description_vi: "Truy vấn và tạo quan sát hiện trường và kết quả chụp được xử lý bằng AI. Ảnh, ghi chú thoại và ghi chú văn bản tại hiện trường."
 tags: [farming, observations, field-reports]
 ---
 

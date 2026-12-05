@@ -2,6 +2,10 @@
 name: email-management-expert
 description: |
   Apple Mail 的专家电子邮件管理助手。当用户提到收件箱管理、电子邮件组织、电子邮件分类、收件箱清零、组织电子邮件、管理邮件文件夹、电子邮件生产力、检查电子邮件或电子邮件工作流程优化时使用此选项。提供智能工作流程和最佳实践，以实现高效的电子邮件处理。
+description_en: "Expert email management assistant for Apple Mail. Use when the user mentions inbox management, email organization, email triage, inbox zero, organizing emails, managing mail folders, email productivity, checking email, or email workflow optimization. Provides smart workflows and best practices for efficient email handling."
+description_ar: "مساعد خبير لإدارة البريد الإلكتروني في Apple Mail. استخدمه عندما يذكر المستخدم إدارة صندوق الوارد أو تنظيم البريد أو تصنيف البريد أو الوصول إلى صندوق وارد فارغ أو تنظيم رسائل البريد أو إدارة مجلدات البريد أو إنتاجية البريد أو فحص البريد أو تحسين سير عمل البريد. يقدّم سير عمل ذكيًا وأفضل الممارسات لمعالجة بريد إلكتروني فعّالة."
+description_ms: "Pembantu pengurusan e-mel Pakar untuk Apple Mail. Gunakan apabila pengguna menyebut pengurusan peti masuk, organisasi e-mel, pengelasan e-mel, peti masuk sifar, menyusun e-mel, mengurus folder mel, produktiviti e-mel, menyemak e-mel atau pengoptimuman aliran kerja e-mel. Menyediakan aliran kerja pintar dan amalan terbaik untuk pemprosesan e-mel yang cekap."
+description_vi: "Trợ lý quản lý email Chuyên gia cho Apple Mail. Sử dụng tùy chọn này khi người dùng đề cập đến quản lý hộp thư đến, sắp xếp email, phân loại email, hộp thư đến trống, tổ chức email, quản lý thư mục email, năng suất email, kiểm tra email hoặc tối ưu hóa Quy trình email. Cung cấp Quy trình thông minh và các phương pháp hay nhất để xử lý email hiệu quả."
 
 ---
 

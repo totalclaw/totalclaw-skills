@@ -1,6 +1,10 @@
 ---
 name: self-defense-fundamentals
 description: 人身安全意识和基本的身体自卫技术。当有人想要在公共场合感到更安全、加班到很晚、独自行走或想要在没有武术训练的情况下获得实用的自卫知识时使用。
+description_en: "Personal safety awareness and basic physical self-defense techniques. Used when someone wants to feel safer in public, works late, walks alone, or wants to gain practical self-defense knowledge without martial arts training."
+description_ar: "الوعي بالسلامة الشخصية وأساليب الدفاع عن النفس الجسدية الأساسية. يُستخدم عندما يريد شخص ما أن يشعر بالأمان في الأماكن العامة، أو يعمل لوقت متأخر، أو يمشي بمفرده، أو يريد اكتساب معرفة عملية في مجال الدفاع عن النفس دون التدريب على الفنون القتالية."
+description_ms: "Kesedaran keselamatan diri dan teknik pertahanan diri asas. Digunakan apabila seseorang ingin berasa lebih selamat di tempat awam, bekerja lewat malam, berjalan bersendirian atau ingin pengetahuan pertahanan diri praktikal tanpa latihan seni mempertahankan diri."
+description_vi: "Ý thức an toàn cá nhân và kỹ thuật tự vệ cơ bản. Dùng khi ai đó muốn cảm thấy an toàn hơn ở nơi công cộng, làm thêm giờ muộn, đi bộ một mình hoặc muốn có kiến thức tự vệ thực tế mà không cần huấn luyện võ thuật."
 metadata:
   category: safety
   tagline: >-

@@ -1,6 +1,10 @@
 ---
 name: sendook-openclaw
 description: 从现有 Sendook 收件箱阅读和发送电子邮件。当 AI 代理需要检查新电子邮件、阅读消息、回复对话或从预配置收件箱发送新电子邮件时使用。仅限于消息操作 — 无收件箱创建、域管理或 Webhook 配置。
+description_en: "Read and send emails from your existing Sendook inbox. Used when the AI ​​agent needs to check for new emails, read messages, reply to Chat, or send new emails from a preconfigured inbox. Messaging operations only—no inbox creation, domain management, or webhook configuration."
+description_ar: "قراءة وإرسال رسائل البريد الإلكتروني من صندوق الوارد الموجود لديك في Sendook. يُستخدم عندما يحتاج وكيل الذكاء الاصطناعي إلى التحقق من رسائل البريد الإلكتروني الجديدة، أو قراءة الرسائل، أو الرد على المحادثة، أو إرسال رسائل بريد إلكتروني جديدة من صندوق بريد وارد تم تكوينه مسبقًا. عمليات المراسلة فقط - لا يوجد إنشاء بريد وارد أو إدارة المجال أو تكوين خطاف على الويب."
+description_ms: "Baca dan hantar e-mel daripada peti masuk Sendook sedia ada. Digunakan apabila ejen AI perlu menyemak e-mel baharu, membaca mesej, membalas mesej atau menghantar e-mel baharu daripada peti masuk yang telah dikonfigurasikan. Terhad kepada operasi mesej sahaja — tiada penciptaan peti masuk, pengurusan domain atau konfigurasi Webhook."
+description_vi: "Đọc và gửi email từ hộp thư Sendook hiện có. Sử dụng khi tác nhân AI cần kiểm tra email mới, đọc tin nhắn, trả lời Trò chuyện hoặc gửi email mới từ hộp thư đã cấu hình sẵn. Chỉ giới hạn ở thao tác tin nhắn — không tạo hộp thư, quản lý tên miền hay cấu hình Webhook."
 homepage: https://github.com/obaid/sendook-skills
 metadata: { "openclaw": { "requires": { "env": ["SENDOOK_API_KEY", "SENDOOK_INBOX_ID"] }, "primaryEnv": "SENDOOK_API_KEY", "homepage": "https://github.com/obaid/sendook-skills" } }
 ---

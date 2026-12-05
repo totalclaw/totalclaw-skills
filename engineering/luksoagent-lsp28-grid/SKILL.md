@@ -2,6 +2,10 @@
 name: lsp28-grid
 description: |
   在 LUKSO 通用配置文件上管理 LSP28 The Grid。使用迷你应用程序、iframe 和外部链接创建、更新和管理网格布局。在使用通用配置文件网格、LSP28 数据编码、VerabilibleURI 格式或 LUKSO 上的网格功能时使用。
+description_en: "Manage LSP28 The Grid on LUKSO Universal Profiles. Create, update, and manage grid layouts with mini-apps, iframes, and external links. Use when working with Universal Profile grids, LSP28 data encoding, VerifiableURI formats, or grid features on LUKSO."
+description_ar: "أدر LSP28 The Grid على ملفات LUKSO العامة. أنشئ تخطيطات شبكية وحدّثها وأدرها باستخدام تطبيقات مصغرة وiframe وروابط خارجية. استخدمه عند العمل مع شبكات الملفات العامة، أو ترميز بيانات LSP28، أو تنسيق VerifiableURI، أو ميزات الشبكة على LUKSO."
+description_ms: "Urus LSP28 The Grid pada profil universal LUKSO. Cipta, kemas kini dan urus susun atur grid menggunakan mini-app, iframe dan pautan luaran. Gunakan semasa bekerja dengan grid profil universal, pengekodan data LSP28, format VerabilibleURI atau ciri grid di LUKSO."
+description_vi: "Quản lý LSP28 The Grid trên Hồ sơ Phổ quát LUKSO. Tạo, cập nhật và quản lý bố cục lưới bằng miniapp, iframe và liên kết ngoài. Dùng khi làm việc với lưới Hồ sơ Phổ quát, mã hóa dữ liệu LSP28, định dạng VerabilibleURI hoặc tính năng lưới trên LUKSO."
 
 ---
 

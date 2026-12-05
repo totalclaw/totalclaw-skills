@@ -1,6 +1,10 @@
 ---
 name: homeassistant-cli
 description: 使用官方 hass-cli 工具进行高级家庭助理控制。具有自动完成、事件监控、历史查询和丰富的输出格式等功能。基于curl的家庭助手技能的替代方案 - 如果您想要更具交互性的CLI体验以及更好的发现和格式化功能，请选择此技能。
+description_en: "Advanced Home Assistant control using the official hass-cli tool. It has functions such as auto-completion, event monitoring, historical query and rich output formats. An alternative to curl-based home assistant Skill Solution - If you want a more interactive CLI experience with better discovery and formatting capabilities, choose this Skill."
+description_ar: "التحكم المتقدم في Home Assistant باستخدام أداة hass-cli الرسمية. يحتوي على وظائف مثل الإكمال التلقائي ومراقبة الأحداث والاستعلام التاريخي وتنسيقات الإخراج الغنية. بديل لمهارة Home Assistant المستندة إلى curl - إذا كنت تريد تجربة CLI أكثر تفاعلية مع إمكانات اكتشاف وتنسيق أفضل، فاختر هذه المهارة."
+description_ms: "Gunakan alat hass-cli rasmi untuk kawalan Home Assistant lanjutan. Mempunyai ciri autolengkap, pemantauan peristiwa, pertanyaan sejarah dan format output yang kaya. Alternatif kepada Kemahiran Home Assistant berasaskan curl - pilih Kemahiran ini jika anda mahukan pengalaman CLI yang lebih interaktif serta penemuan dan pemformatan yang lebih baik."
+description_vi: "Sử dụng công cụ hass-cli chính thức để điều khiển Home Assistant nâng cao. Có các tính năng như tự động hoàn thành, giám sát sự kiện, truy vấn lịch sử và định dạng đầu ra phong phú. Thay thế Giải pháp cho Kỹ năng Home Assistant dựa trên curl - chọn Kỹ năng này nếu bạn muốn trải nghiệm CLI tương tác hơn cùng khả năng khám phá và định dạng tốt hơn."
 homepage: https://github.com/home-assistant-ecosystem/home-assistant-cli
 metadata:
   {

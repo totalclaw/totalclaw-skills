@@ -1,6 +1,10 @@
 ---
 name: "product-manager-toolkit"
 description: 面向产品经理的综合工具包，包括 RICE 优先级、客户访谈分析、PRD 模板、发现框架和上市策略。用于功能优先级排序、用户研究综合、需求文档和产品策略开发。
+description_en: "A comprehensive toolkit for product managers, including RICE prioritization, customer interview analysis, PRD templates, discovery frameworks, and go-to-market strategies. Used for feature prioritization, user research synthesis, requirements documentation, and product strategy development."
+description_ar: "مجموعة أدوات شاملة لمديري المنتجات، بما في ذلك تحديد أولويات RICE، وتحليل مقابلات العملاء، وقوالب PRD، وأطر الاكتشاف، واستراتيجيات الذهاب إلى السوق. يستخدم لتحديد أولويات الميزات، وتوليف أبحاث المستخدم، وتوثيق المتطلبات، وتطوير استراتيجية المنتج."
+description_ms: "Kit alat komprehensif untuk pengurus produk, termasuk keutamaan RICE, analisis temu bual pelanggan, templat PRD, rangka kerja penemuan dan strategi pelancaran. Digunakan untuk mengutamakan ciri, mensintesis penyelidikan pengguna, dokumen keperluan dan pembangunan strategi produk."
+description_vi: "Bộ công cụ toàn diện cho quản lý sản phẩm, bao gồm ưu tiên RICE, phân tích phỏng vấn khách hàng, mẫu PRD, khung khám phá và chiến lược ra mắt. Dùng để ưu tiên tính năng, tổng hợp nghiên cứu người dùng, tài liệu yêu cầu và phát triển chiến lược sản phẩm."
 
 ---
 

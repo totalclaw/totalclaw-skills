@@ -1,6 +1,10 @@
 ---
 name: memepickup-wingman
 description: 约会僚机，可通过 MemePickup API（Hinge/Tinder/Bumble/Instagram）生成开场白、回复、个人资料分析、约会计划和指导。
+description_en: "Dating wingman that generates openers, replies, profile analysis, date planning and coaching with MemePickup API (Hinge/Tinder/Bumble/Instagram)."
+description_ar: "التعارف طيار الجناح الذي يولد الافتتاحيات والردود وتحليل الملف الشخصي وتخطيط التاريخ والتدريب باستخدام MemePickup API (Hinge/Tinder/Bumble/Instagram)."
+description_ms: "Pembantu temujanji, boleh jana pembuka bicara, balasan, analisis profil, rancangan temujanji dan panduan melalui MemePickup API (Hinge/Tinder/Bumble/Instagram)."
+description_vi: "Trợ thủ hẹn hò, có thể tạo lời mở đầu, câu trả lời, phân tích hồ sơ, kế hoạch hẹn hò và hướng dẫn qua MemePickup API (Hinge/Tinder/Bumble/Instagram)."
 license: MIT
 homepage: https://memepickup.com
 compatibility: Requires internet access plus curl or python3. Works in OpenClaw (on-device) and Manus (Ubuntu sandbox/browser automation).

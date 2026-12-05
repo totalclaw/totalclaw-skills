@@ -2,6 +2,10 @@
 name: error-driven-evolution
 description: |
   人工智能代理的结构化错误规则学习系统。当客服人员犯了错误、收到用户的更正或需要在做出决定之前检查过去的经验教训时激活。将错误转换为可执行规则（而不是反射）存储在 Lessons.md 中，并强制执行决策前规则扫描以防止重复错误。支持将匿名课程共享到社区存储库。
+description_en: "A structured error-rule learning system for AI agents. Activate when an agent makes a mistake, receives a user correction, or needs to check past lessons before making a decision. Converts mistakes into actionable rules (not reflections) stored in Lessons.md, and enforces a pre-decision rule scan to prevent repeated errors. Supports sharing anonymized lessons to a community repository."
+description_ar: "نظام تعلم قواعد الأخطاء المنظم لوكلاء الذكاء الاصطناعي. يُفعّل عندما يرتكب الوكيل خطأً، يتلقى تصحيحًا من المستخدم أو يحتاج إلى التحقق من الدروس السابقة قبل اتخاذ قرار. يحوّل الأخطاء إلى قواعد قابلة للتنفيذ (وليس تأملات) مخزنة في Lessons.md، ويفرض مسحًا للقواعد قبل القرار لمنع تكرار الأخطاء. يدعم مشاركة الدروس المجهولة إلى مستودع المجتمع."
+description_ms: "Sistem pembelajaran peraturan ralat berstruktur untuk ejen AI. Aktifkan apabila ejen membuat kesilapan, menerima pembetulan pengguna atau perlu menyemak pengajaran lalu sebelum membuat keputusan. Tukar kesilapan kepada peraturan boleh laksana (bukan refleks) yang disimpan dalam Lessons.md dan kuatkuasakan imbasan peraturan pra-keputusan untuk mengelakkan ralat berulang. Menyokong perkongsian pelajaran tanpa nama ke repositori komuniti."
+description_vi: "Hệ thống học quy tắc lỗi có cấu trúc cho tác nhân AI. Kích hoạt khi nhân viên hỗ trợ mắc lỗi, nhận chỉnh sửa từ người dùng hoặc cần kiểm tra các bài học trong quá khứ trước khi đưa ra quyết định. Chuyển đổi lỗi thành quy tắc có thể thực thi (thay vì phản xạ) được lưu trong Lessons.md, và thực thi quét quy tắc trước khi quyết định để ngăn lặp lại lỗi. Hỗ trợ chia sẻ bài học ẩn danh đến kho lưu trữ cộng đồng."
 
 ---
 

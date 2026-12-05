@@ -1,6 +1,10 @@
 ---
 name: web-design-pro
 description: 现代网页设计工程技能，包括设计令牌、高级 UI/UX 方法、可访问性和特定于游戏的 UI 模式。用于构建商业级、高性能且可访问的 Web 界面。
+description_en: "Modern web design engineering skill, including design tokens, advanced UI/UX methods, accessibility, and game-specific UI patterns. For building commercial-grade, high-performance, and accessible web interfaces."
+description_ar: "مهارة هندسة تصميم الويب الحديثة، بما في ذلك رموز التصميم وأساليب واجهة المستخدم/تجربة المستخدم المتقدمة وإمكانية الوصول وأنماط واجهة المستخدم الخاصة بالألعاب. لبناء واجهات ويب ذات جودة تجارية وعالية الأداء ويمكن الوصول إليها."
+description_ms: "Kejuruteraan reka bentuk web moden Kemahiran, termasuk token reka bentuk, pendekatan UI/UX lanjutan, kebolehcapaian dan corak UI khusus permainan. Digunakan untuk membina antara muka web gred komersial, berprestasi tinggi dan boleh diakses."
+description_vi: "Kỹ thuật thiết kế web hiện đại Kỹ năng, bao gồm design token, phương pháp UI/UX nâng cao, khả năng truy cập và các mẫu UI đặc thù cho trò chơi. Dùng để xây dựng giao diện web cấp thương mại, hiệu năng cao và dễ truy cập."
 metadata:
   author: misskim
   version: "1.0"

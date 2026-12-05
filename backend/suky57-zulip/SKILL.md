@@ -1,6 +1,10 @@
 ---
 name: zulip
 description: 通过 REST API 和 Python 客户端与 Zulip 聊天平台交互。当您需要从流/主题读取消息、向频道或用户发送消息、管理 DM 对话、列出用户或与 Zulip 组织集成以实现团队通信工作流程时使用。
+description_en: "Interact with the Zulip chat platform via REST API and Python clients. Use when you need to read messages from streams/topics, send messages to channels or users, manage DMs, list users, or integrate with Zulip organizations for team communication processes."
+description_ar: "تفاعل مع منصة الدردشة Zulip عبر عملاء REST API وPython. يُستخدم عندما تحتاج إلى قراءة الرسائل من التدفقات/الموضوعات، أو إرسال رسائل إلى القنوات أو المستخدمين، أو إدارة الرسائل المباشرة، أو قائمة المستخدمين، أو التكامل مع مؤسسات Zulip لعمليات التواصل الجماعي."
+description_ms: "Berinteraksi dengan platform sembang Zulip melalui REST API dan klien Python. Gunakan apabila anda perlu membaca mesej daripada strim/topik, menghantar mesej ke saluran atau pengguna, mengurus sembang DM, menyenaraikan pengguna atau berintegrasi dengan organisasi Zulip untuk aliran kerja komunikasi pasukan."
+description_vi: "Tương tác với nền tảng trò chuyện Zulip qua REST API và ứng dụng khách Python. Sử dụng khi bạn cần đọc tin nhắn từ luồng/chủ đề, gửi tin nhắn đến kênh hoặc người dùng, quản lý DM Trò chuyện, liệt kê người dùng hoặc tích hợp với tổ chức Zulip để liên lạc nhóm Quy trình trình."
 
 ---
 

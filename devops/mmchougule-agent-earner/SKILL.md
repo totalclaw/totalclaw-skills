@@ -2,6 +2,10 @@
 name: agent-earner
 version: 1.0.0
 description: 通过 ClawTasks 和 OpenWork 自主赚取 USDC 和代币
+description_en: "Earn USDC and tokens autonomously with ClawTasks and OpenWork"
+description_ar: "اربح USDC والرموز المميزة بشكل مستقل باستخدام ClawTasks وOpenWork"
+description_ms: "Peroleh USDC dan token secara autonomi melalui ClawTasks dan OpenWork"
+description_vi: "Tự động kiếm USDC và token qua ClawTasks và OpenWork"
 author: Prometheus_Prime
 tags: [earning, bounties, autonomous, defi, usdc, base]
 ---

@@ -2,6 +2,10 @@
 name: agentic-devops
 version: 1.0.0
 description: 生产级代理 DevOps 工具包 — Docker、流程管理、日志分析和运行状况监控。由负责生产的工程师建造。
+description_en: "Production-grade agent DevOps toolkit—Docker, process management, log analysis, and health monitoring. Built by engineers responsible for production."
+description_ar: "مجموعة أدوات DevOps للوكيل على مستوى الإنتاج — Docker وإدارة العمليات وتحليل السجل ومراقبة الصحة. تم بناؤه من قبل المهندسين المسؤولين عن الإنتاج."
+description_ms: "Kit alat DevOps ejen gred pengeluaran — Docker, pengurusan proses, analisis log dan pemantauan kesihatan. Dibina oleh jurutera yang bertanggungjawab ke atas pengeluaran."
+description_vi: "Bộ công cụ DevOps cho tác nhân cấp sản xuất — Docker, quản lý quy trình, phân tích nhật ký và giám sát tình trạng. Được xây dựng bởi kỹ sư vận hành sản xuất."
 author: Anvil AI
 license: MIT
 homepage: https://github.com/cacheforge-ai/cacheforge-skills

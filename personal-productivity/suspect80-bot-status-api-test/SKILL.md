@@ -2,6 +2,10 @@
 name: bot-status-api
 description: |
   部署轻量级状态 API，公开 OpenClaw 机器人的运行时运行状况、服务连接、cron 作业、技能、系统指标等。在为 OpenClaw 代理设置监控仪表板、运行状况端点或状态页面时使用。通过配置支持任何服务（HTTP 检查、CLI 命令、文件检查）。零依赖——仅限 Node.js。
+description_en: "Deploy a lightweight status API exposing the OpenClaw bot's runtime health, service connections, cron jobs, skills, system metrics, and more. Use when setting up a monitoring dashboard, health endpoint, or status page for a OpenClaw agent. Supports any service via configuration (HTTP checks, CLI commands, file checks). Zero dependencies - Node.js only."
+description_ar: "نشر API حالة خفيف يعرض صحة تشغيل روبوت OpenClaw واتصالات الخدمات ومهام cron والمهارات ومقاييس النظام وغيرها. يُستخدم عند إعداد لوحة مراقبة أو نقاط نهاية للصحة أو صفحة حالة لوكيل OpenClaw. يدعم أي خدمة عبر الإعداد (فحوصات HTTP، أوامر CLI، فحوصات الملفات). بلا اعتماديات — Node.js فقط."
+description_ms: "Deploy status ringan API, dedahkan kesihatan masa jalan, sambungan perkhidmatan, kerja cron, Kemahiran, metrik sistem dan lain-lain bagi bot OpenClaw. Gunakan semasa membuat papan pemuka pemantauan, titik akhir kesihatan atau halaman status untuk ejen OpenClaw. Menyokong mana-mana perkhidmatan melalui konfigurasi (semakan HTTP, arahan CLI, semakan fail). Sifar kebergantungan — hanya Node.js."
+description_vi: "Triển khai trạng thái nhẹ API, công khai tình trạng vận hành thời gian chạy, kết nối dịch vụ, tác vụ cron, Kỹ năng, chỉ số hệ thống, v.v. của bot OpenClaw. Sử dụng khi tạo bảng điều khiển giám sát, điểm cuối tình trạng hoặc trang trạng thái cho tác nhân OpenClaw. Hỗ trợ mọi dịch vụ qua cấu hình (kiểm tra HTTP, lệnh CLI, kiểm tra tệp). Không phụ thuộc —— chỉ Node.js."
 
 ---
 

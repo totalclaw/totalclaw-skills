@@ -2,6 +2,10 @@
 name: android-sms-gateway
 description: |
   通过 Android 手机 HTTP API 自托管 SMS。当您需要使用 Android 设备作为网关发送/接收 SMS 消息时使用。支持流行的短信网关应用程序（短信网关API、SMSGate等）。非常适合希望在没有第三方 SMS 提供商的情况下实现完全控制的安全团队。
+description_en: "Self-hosted SMS via Android phone HTTP API. Use when you need to send/receive SMS messages using an Android device as a gateway. Supports popular SMS gateway apps (SMS Gateway API, SMSGate, etc.). Ideal for security teams wanting full control without a third-party SMS provider."
+description_ar: "SMS مستضاف ذاتيًا عبر هاتف Android HTTP API. استخدمها عندما تحتاج إلى إرسال/استقبال رسائل SMS باستخدام جهاز Android كبوابة. تدعم تطبيقات بوابة SMS الشائعة (بوابة SMS API، SMSGate، إلخ). مثالية لفرق الأمان التي ترغب في تحكم كامل دون مزود SMS خارجي."
+description_ms: "SMS kendiri melalui Android telefon HTTP API. Gunakan apabila anda perlu menghantar/terima mesej SMS menggunakan peranti Android sebagai gerbang. Menyokong aplikasi gerbang SMS popular (gerbang SMS API, SMSGate dll.). Sesuai untuk pasukan keselamatan yang mahukan kawalan penuh tanpa penyedia SMS pihak ketiga."
+description_vi: "SMS tự lưu trữ qua HTTP API điện thoại Android. Dùng khi bạn cần gửi/nhận tin nhắn SMS bằng thiết bị Android làm cổng. Hỗ trợ các ứng dụng cổng SMS phổ biến (cổng SMS API, SMSGate, v.v.). Lý tưởng cho các nhóm bảo mật muốn kiểm soát hoàn toàn mà không cần nhà cung cấp SMS bên thứ ba."
 
 ---
 

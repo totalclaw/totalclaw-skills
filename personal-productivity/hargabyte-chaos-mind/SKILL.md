@@ -1,6 +1,10 @@
 ---
 name: chaos-memory
 description: 人工智能代理的混合搜索记忆系统。手动搜索和存储 - 自动捕获只能选择加入。
+description_en: "Hybrid search Memory system for artificial intelligence agents. Manual search and storage - automatic capture is opt-in only."
+description_ar: "نظام ذاكرة بالبحث الهجين لعملاء الذكاء الاصطناعي. البحث والتخزين يدويًا - الالتقاط التلقائي متاح بالاشتراك الاختياري فقط."
+description_ms: "Sistem Memori carian hibrid untuk ejen AI. Carian dan simpanan manual — tangkapan automatik hanya melalui penyertaan."
+description_vi: "Hệ thống Bộ nhớ tìm kiếm kết hợp cho tác nhân AI. Tìm kiếm và lưu trữ thủ công - tính năng tự động ghi chỉ có thể chọn tham gia."
 homepage: https://github.com/hargabyte/Chaos-mind
 metadata:
   {

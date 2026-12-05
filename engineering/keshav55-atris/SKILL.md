@@ -1,6 +1,13 @@
 ---
 name: atris
 description: 代码库智能 - 生成带有文件：行引用的结构化导航地图，以便代理无需在每个会话中重新扫描相同的文件。在探索代码、回答“X 在哪里？”或加入新代码库时使用。
+description_en: >-
+  Code Base Intelligence - Generates a structured navigation map with file:line references so that agents do not need to rescan the same files every Session. Use when exploring code, answering "Where is X?" or joining a new code base.
+description_ar: >-
+  ذكاء قاعدة التعليمات البرمجية - يُنشئ خريطة تنقل منظمة بمراجع الملف: السطر بحيث لا يحتاج الوكلاء إلى إعادة فحص نفس الملفات كل جلسة. يُستخدم عند استكشاف التعليمات البرمجية، والإجابة على "أين هو X؟" أو الانضمام إلى قاعدة التعليمات البرمجية الجديدة.
+description_ms: "Kecerdasan pangkalan kod - menjana peta navigasi berstruktur dengan rujukan fail:baris supaya ejen tidak perlu mengimbas semula fail yang sama dalam setiap Sesi. Digunakan semasa meneroka kod, menjawab 'Di manakah X?' atau menyertai pangkalan kod baharu."
+description_vi: >-
+  Trí tuệ mã nguồn - tạo bản đồ điều hướng có cấu trúc kèm tham chiếu tệp:dòng để tác nhân không phải quét lại cùng các tệp trong mỗi Phiên. Dùng khi khám phá mã, trả lời "X ở đâu?" hoặc tham gia vào mã nguồn mới.
 version: 1.0.0
 requires:
   bins:

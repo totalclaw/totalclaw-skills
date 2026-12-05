@@ -1,6 +1,10 @@
 ---
 name: carddav-contacts
 description: 使用 vdirsyncer + khard 同步和管理 CardDAV 联系人（Google、iCloud、Nextcloud 等）。
+description_en: "Sync and manage CardDAV contacts (Google, iCloud, Nextcloud, etc.) using vdirsyncer + khard."
+description_ar: "مزامنة وإدارة جهات اتصال CardDAV (Google وiCloud وNextcloud وما إلى ذلك) باستخدام vdirsyncer + khard."
+description_ms: "Segerakkan dan urus kenalan CardDAV (Google, iCloud, Nextcloud, dll.) menggunakan vdirsyncer + khard."
+description_vi: "Đồng bộ và quản lý danh bạ CardDAV (Google, iCloud, Nextcloud, v.v.) bằng vdirsyncer + khard."
 metadata: {"clawdbot":{"emoji":"📇","os":["linux"],"requires":{"bins":["vdirsyncer","khard"]},"install":[{"id":"apt","kind":"apt","packages":["vdirsyncer","khard"],"bins":["vdirsyncer","khard"],"label":"Install vdirsyncer + khard via apt"}]}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: skill-vetting
 description: Vet ClawHub skills for security and utility before installation. Use when considering installing a ClawHub skill, evaluating third-party code, or assessing whether a skill adds value over existing tools.
+description_zh: "在安装前审查 ClawHub 技能的安全性和实用性。适用于考虑安装 ClawHub 技能、评估第三方代码，或评估某技能是否比现有工具更有价值时。"
+description_ar: "افحص مهارات ClawHub أمنيًا وعمليًا قبل التثبيت. استخدمها عند التفكير في تثبيت مهارة من ClawHub أو تقييم كود طرف ثالث أو تقدير ما إذا كانت المهارة تضيف قيمة على الأدوات الموجودة."
+description_ms: "Semak kemahiran ClawHub untuk keselamatan dan kegunaan sebelum pemasangan. Digunakan apabila mempertimbangkan pemasangan kemahiran ClawHub, menilai kod pihak ketiga, atau menilai sama ada kemahiran menambah nilai berbanding alat sedia ada."
+description_vi: "Thẩm định skill ClawHub về bảo mật và tính hữu ích trước khi cài đặt. Dùng khi cân nhắc cài đặt skill ClawHub, đánh giá mã bên thứ ba hoặc đánh giá liệu skill có thêm giá trị so với công cụ hiện có."
 ---
 
 # Skill Vetting

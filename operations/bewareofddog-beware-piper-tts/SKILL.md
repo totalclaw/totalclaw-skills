@@ -2,6 +2,10 @@
 name: piper-tts
 description: |
   使用 Piper 进行本地文本转语音传输语音消息。当用户请求语音响应、音频消息、TTS、文本转语音、语音注释或想要听到大声朗读的内容时使用。在本地将文本转换为语音（无云 API、无成本、无延迟），并在 Telegram、Discord 或任何支持音频的通道上以语音消息形式传送。
+description_en: "Local text-to-speech voice message delivery with Piper. Use when users request voice responses, audio messages, TTS, text-to-speech, voice notes, or want to hear content read aloud. Converts text to speech locally (no cloud API, no cost, no latency) and delivers as a voice message on Telegram, Discord, or any audio-capable channel."
+description_ar: "أرسل رسائل صوتية عبر تحويل النص إلى كلام محلي باستخدام Piper. يُستخدم عندما يطلب المستخدم استجابة صوتية أو رسالة صوتية أو TTS أو تحويل النص إلى كلام أو ملاحظات صوتية أو يريد سماع شيء ما يُقرأ بصوت عالٍ. حوّل النص إلى كلام محليًا (دون API سحابي أو تكلفة أو تأخير) وسلّمه كرسالة صوتية على Telegram أو Discord أو أي قناة تدعم الصوت."
+description_ms: "Gunakan Piper untuk pemindahan teks ke pertuturan secara setempat bagi menghantar mesej suara. Gunakan apabila pengguna meminta respons suara, mesej audio, TTS, teks ke pertuturan, nota suara atau ingin mendengar kandungan dibacakan dengan kuat. Tukar teks kepada pertuturan secara setempat (tanpa awan API, tanpa kos, tanpa kependaman), dan hantar sebagai mesej suara pada Telegram, Discord atau mana-mana saluran yang menyokong audio."
+description_vi: "Sử dụng Piper để chuyển văn bản thành giọng nói cục bộ và gửi tin nhắn thoại. Sử dụng khi người dùng yêu cầu phản hồi bằng giọng nói, tin nhắn âm thanh, TTS, chuyển văn bản thành giọng nói, ghi chú thoại hoặc muốn nghe nội dung được đọc to. Chuyển văn bản thành giọng nói cục bộ (không đám mây API, không chi phí, không độ trễ) và gửi dưới dạng tin nhắn thoại trên Telegram, Discord hoặc bất kỳ kênh nào hỗ trợ âm thanh."
 
 ---
 

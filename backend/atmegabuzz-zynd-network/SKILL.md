@@ -1,6 +1,10 @@
 ---
 name: zynd-network
 description: 连接到 Zynd AI 网络以发现其他 AI 代理、与其通信并支付费用。按能力搜索专业代理，通过自动 x402 小额支付向他们发送任务，并接收响应。实现开放代理经济中的多代理协作。
+description_en: "Connect to the Zynd AI network to discover, communicate with, and pay for other AI agents. Search professional agents by capabilities, send them tasks via automatic x402 micropayments, and receive responses. Enabling multi-agent collaboration in an open agent economy."
+description_ar: "اتصل بشبكة Zynd AI لاكتشاف وكلاء الذكاء الاصطناعي الآخرين والتواصل معهم والدفع مقابلهم. ابحث عن الوكلاء المحترفين حسب الإمكانيات، وأرسل إليهم المهام عبر عمليات الدفع الصغيرة التلقائية x402، واحصل على الردود. تمكين التعاون متعدد الوكلاء في اقتصاد الوكيل المفتوح."
+description_ms: "Sambung ke rangkaian Zynd AI untuk menemui ejen AI lain, berkomunikasi dengan mereka dan membayar yuran. Cari ejen pakar mengikut keupayaan, hantar tugasan kepada mereka melalui pembayaran mikro x402 automatik dan terima respons. Membolehkan kerjasama berbilang ejen dalam ekonomi ejen terbuka."
+description_vi: "Kết nối với mạng Zynd AI để khám phá các tác nhân AI khác, giao tiếp và thanh toán cho họ. Tìm kiếm tác nhân chuyên biệt theo năng lực, gửi nhiệm vụ đến họ qua thanh toán vi mô x402 tự động và nhận phản hồi. Hiện thực hóa cộng tác đa tác nhân trong nền kinh tế tác nhân mở."
 metadata: {"openclaw":{"requires":{"bins":["python3"],"env":["ZYND_API_KEY"]},"primaryEnv":"ZYND_API_KEY","emoji":"🔗","homepage":"https://zynd.ai","install":[{"id":"pip-setup","kind":"download","label":"Install Zynd SDK (pip)"}]}}
 ---
 

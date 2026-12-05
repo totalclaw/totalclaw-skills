@@ -1,6 +1,10 @@
 ---
 name: slidev
 description: Create and present web-based slides for developers using Markdown, Vue components, code highlighting, animations, and interactive features. Use when building technical presentations, conference talks, or teaching materials.
+description_zh: "使用 Markdown、Vue 组件、代码高亮、动画和交互功能为开发者创建并展示基于 Web 的幻灯片。适用于构建技术演示、会议演讲或教学材料时。"
+description_ar: "أنشئ واعرض شرائح قائمة على الويب للمطورين باستخدام Markdown ومكونات Vue وإبراز الكود والرسوم المتحركة والميزات التفاعلية. استخدمها عند بناء عروض تقنية أو محادثات مؤتمرات أو مواد تعليمية."
+description_ms: "Cipta dan bentangkan slaid berasaskan web untuk pembangun menggunakan Markdown, komponen Vue, penyerlahan kod, animasi dan ciri interaktif. Digunakan apabila membina pembentangan teknikal, ceramah persidangan atau bahan pengajaran."
+description_vi: "Tạo và trình bày slide trên web cho lập trình viên bằng Markdown, component Vue, tô sáng mã, hoạt hình và tính năng tương tác. Dùng khi xây dựng bài thuyết trình kỹ thuật, bài nói hội nghị hoặc tài liệu giảng dạy."
 ---
 
 # Slidev - Presentation Slides for Developers

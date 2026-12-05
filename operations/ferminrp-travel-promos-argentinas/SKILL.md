@@ -5,6 +5,10 @@ description: |
   当用户请求阿根廷的旅行促销、航班促销、
   酒店或套餐、当天最优惠价格、巴西/美国/欧洲促销、
   按分数或最新空中促销活动排名。
+description_en: "View travel promos from Argentina with Anduin Promos API. Use when the user requests Argentina travel promos, flight deals, hotels or packages, today's best prices, Brazil/US/Europe promos, ranked by score or latest air promo deals."
+description_ar: "استخدم Anduin Promos API لعرض عروض السفر من الأرجنتين. استخدمه عندما يطلب المستخدم عروض سفر من الأرجنتين، أو عروض رحلات جوية، أو فنادق أو باقات، أو أفضل أسعار اليوم، أو عروض البرازيل/الولايات المتحدة/أوروبا، أو المرتبة حسب النقاط أو أحدث العروض الجوية."
+description_ms: "Lihat promosi perjalanan dari Argentina menggunakan Anduin Promos API. Gunakan apabila pengguna meminta promosi perjalanan, promosi penerbangan, hotel atau pakej di Argentina, harga terbaik hari ini, promosi Brazil/AS/Eropah, disusun mengikut skor atau promosi udara terkini."
+description_vi: "Xem khuyến mãi du lịch từ Argentina bằng Anduin Promos API. Sử dụng khi người dùng yêu cầu khuyến mãi du lịch Argentina, khuyến mãi chuyến bay, khách sạn hoặc gói, giá tốt nhất trong ngày, khuyến mãi Brazil/Mỹ/Châu Âu, xếp hạng theo điểm hoặc khuyến mãi hàng không mới nhất."
 
 ---
 

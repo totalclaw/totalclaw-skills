@@ -2,6 +2,10 @@
 name: youtube-downloader
 description: |
   下载具有可自定义质量和格式选项的 YouTube 视频。当用户要求下载、保存或抓取 YouTube 视频时，请使用此技能。支持各种质量设置（最佳、1080p、720p、480p、360p）、多种格式（mp4、webm、mkv）以及仅音频下载为 MP3。
+description_en: "Download YouTube videos with customizable quality and format options. Use this skill when the user asks to download, save, or grab a YouTube video. Supports various quality settings (best, 1080p, 720p, 480p, 360p), multiple formats (mp4, webm, mkv), and audio-only downloads as MP3."
+description_ar: "نزّل فيديوهات YouTube بجودة وتنسيقات قابلة للتخصيص. استخدم هذه المهارة عندما يطلب المستخدم تنزيل فيديو YouTube أو حفظه أو التقاطه. يدعم إعدادات جودة متنوعة (الأفضل، 1080p، 720p، 480p، 360p) وتنسيقات متعددة (mp4، webm، mkv) وتنزيل الصوت فقط بصيغة MP3."
+description_ms: "Muat turun video YouTube dengan pilihan kualiti dan format yang boleh disesuaikan. Gunakan ini apabila pengguna meminta untuk memuat turun, menyimpan atau mengambil video YouTube. Menyokong pelbagai kualiti (terbaik, 1080p, 720p, 480p, 360p), pelbagai format (mp4, webm, mkv) dan muat turun audio sahaja sebagai MP3."
+description_vi: "Tải xuống video YouTube với tùy chọn chất lượng và định dạng có thể tùy chỉnh. Dùng Kỹ năng này khi người dùng yêu cầu tải xuống, lưu hoặc lấy video YouTube. Hỗ trợ nhiều mức chất lượng Cài đặt (tốt nhất, 1080p, 720p, 480p, 360p), nhiều định dạng (mp4, webm, mkv) và tải xuống chỉ âm thanh dưới dạng MP3."
 version: 1.0.0
 metadata:
   openclaw:

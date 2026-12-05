@@ -1,6 +1,10 @@
 ---
 name: todoist
 description: OpenClaw 的 Todoist 任务管理。具有多代理身份、计划检查和提醒的统一待办事项 API。
+description_en: "Todoist task management for OpenClaw. Unified to-do with multi-agent identity, scheduled checks and reminders API."
+description_ar: "إدارة المهام بتودويست لـ OpenClaw. مهمة موحدة مع هوية متعددة الوكلاء وعمليات فحص مجدولة وتذكيرات API."
+description_ms: "OpenClaw Pengurusan tugas Todoist. Senarai tugasan bersatu API dengan identiti berbilang ejen, semakan jadual dan peringatan."
+description_vi: "OpenClaw Quản lý tác vụ Todoist. Danh sách việc cần làm thống nhất API với đa danh tính tác nhân, kiểm tra lịch và nhắc nhở."
 metadata:
   openclaw:
     emoji: "✅"

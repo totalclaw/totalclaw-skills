@@ -2,6 +2,10 @@
 name: elevenlabs-voices
 version: 2.1.6
 description: 使用 ElevenLabs API 进行高质量语音合成，具有 18 种角色、32 种语言、音效、批处理和语音设计。
+description_en: "High-quality speech synthesis with ElevenLabs API, featuring 18 Role, 32 languages, sound effects, batch processing, and voice design."
+description_ar: "تركيب كلام عالي الجودة باستخدام ElevenLabs API، والذي يضم 18 دور و32 لغة وتأثيرات صوتية ومعالجة الدفعات وتصميم الصوت."
+description_ms: "Lakukan sintesis suara berkualiti tinggi menggunakan ElevenLabs API, dengan 18 Peranan, 32 bahasa, kesan bunyi, pemprosesan kelompok dan reka bentuk suara."
+description_vi: "Tổng hợp giọng nói chất lượng cao bằng ElevenLabs API với 18 Vai trò, 32 ngôn ngữ, hiệu ứng âm thanh, xử lý hàng loạt và thiết kế giọng nói."
 tags: [tts, voice, speech, elevenlabs, audio, sound-effects, voice-design, multilingual]
 metadata: {"openclaw":{"requires":{"bins":["python3"],"env":{"ELEVEN_API_KEY":"required","ELEVENLABS_API_KEY":"optional"},"note":"Set ELEVEN_API_KEY. ELEVENLABS_API_KEY is an accepted alias."}}}
 ---

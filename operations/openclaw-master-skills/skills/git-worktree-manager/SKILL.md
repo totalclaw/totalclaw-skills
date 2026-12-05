@@ -1,6 +1,10 @@
 ---
 name: "git-worktree-manager"
 description: "Git Worktree Manager"
+description_zh: "Git Worktree 管理器"
+description_ar: "مدير Git Worktree"
+description_ms: "Pengurus Git Worktree"
+description_vi: "Trình quản lý Git Worktree"
 ---
 
 # Git Worktree Manager

@@ -2,6 +2,10 @@
 name: token-efficiency-guide
 version: 1.1.0
 description: 从周二的每周限额改为周日的每周限额。 10步，一个下午。
+description_en: "Changed from weekly limit on Tuesday to weekly limit on Sunday. 10 steps in one afternoon."
+description_ar: "تم التغيير من الحد الأسبوعي يوم الثلاثاء إلى الحد الأسبوعي يوم الأحد. 10 خطوات في فترة ما بعد الظهر."
+description_ms: "Tukar had mingguan daripada Selasa kepada Ahad. 10 langkah, satu petang."
+description_vi: "Đổi hạn mức hàng tuần từ thứ Ba sang Chủ nhật. 10 bước, một buổi chiều."
 metadata:
   openclaw:
     owner: kn7623hrcwt6rg73a67xw3wyx580asdw

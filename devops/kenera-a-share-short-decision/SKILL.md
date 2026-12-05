@@ -2,6 +2,10 @@
 name: A股短线交易决策 A-Share Short-Term Decision
 slug: a-share-short-decision
 description: A股1-5日短线交易决策技巧。当您需要中国 A 股动量交易的真实数据市场情绪、板块轮动、强势个股扫描、资金流向确认、基于日期的短期信号评分、预测记录和次日市场比较时使用。
+description_en: "A-share 1-5 day short-term trading decision-making skills. Use when you need real data for China A-share momentum trading on market sentiment, sector rotation, strong stock scans, money flow confirmation, date-based short-term signal scoring, forecast history and next-day market comparisons."
+description_ar: "أ-مشاركة مهارات اتخاذ القرار التجاري على المدى القصير لمدة 1-5 أيام. استخدمها عندما تحتاج إلى بيانات حقيقية لتداول زخم أسهم الصين من الفئة A بناءً على معنويات السوق، وتناوب القطاع، وعمليات المسح القوية للأسهم، وتأكيد تدفق الأموال، وتسجيل الإشارات قصيرة المدى بناءً على التاريخ، وتاريخ التوقعات، ومقارنات السوق في اليوم التالي."
+description_ms: "Teknik keputusan dagangan jangka pendek A-share 1-5 hari. Gunakan apabila anda memerlukan sentimen pasaran data sebenar dagangan momentum A-share China, pusingan sektor, imbasan saham kukuh, pengesahan aliran dana, penilaian isyarat jangka pendek berdasarkan tarikh, rekod ramalan dan perbandingan pasaran hari berikutnya."
+description_vi: "Kỹ năng ra quyết định giao dịch ngắn hạn 1-5 ngày cổ phiếu A. Dùng khi bạn cần dữ liệu thực về tâm lý thị trường giao dịch động lượng cổ phiếu A Trung Quốc, luân chuyển ngành, quét cổ phiếu mạnh, xác nhận dòng tiền, chấm điểm tín hiệu ngắn hạn theo ngày, ghi nhận dự đoán và so sánh thị trường ngày hôm sau."
 
 ---
 

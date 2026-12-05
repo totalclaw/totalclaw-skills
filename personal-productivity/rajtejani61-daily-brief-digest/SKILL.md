@@ -1,6 +1,10 @@
 ---
 name: daily-digest
 description: 生成每日简报，包括紧急电子邮件 (himalaya)、即将发生的日历事件 (gog) 和相关新闻。当用户要求提供早晨摘要、每日简报或当天的状态更新时使用。
+description_en: "Generate daily briefings including urgent emails (himalaya), upcoming calendar events (gog) and relevant news. Use when users ask for a morning summary, daily briefing, or status update for the day."
+description_ar: "قم بإنشاء ملخصات يومية بما في ذلك رسائل البريد الإلكتروني العاجلة (الهيمالايا) وأحداث التقويم القادمة (gog) والأخبار ذات الصلة. يُستخدم عندما يطلب المستخدمون ملخصًا صباحيًا أو ملخصًا يوميًا أو تحديث الحالة لهذا اليوم."
+description_ms: "Jana ringkasan harian, termasuk e-mel mendesak (himalaya), acara kalendar akan datang (gog) dan berita berkaitan. Gunakan apabila pengguna meminta ringkasan pagi, ringkasan harian atau kemas kini status hari ini."
+description_vi: "Tạo bản tin hàng ngày, bao gồm email khẩn cấp (himalaya), sự kiện lịch sắp tới (gog) và tin tức liên quan. Dùng khi người dùng yêu cầu tóm tắt buổi sáng, bản tin hàng ngày hoặc cập nhật trạng thái trong ngày."
 
 ---
 

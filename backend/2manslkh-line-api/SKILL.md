@@ -2,6 +2,10 @@
 name: line-client
 description: |
   通过 Chrome 扩展网关集成 LINE 消息传递。发送/读取 LINE 消息、管理联系人、群组、个人资料和反应。使用二维码登录进行身份验证。通过 Chrome 扩展网关 (line-chrome-gw.line-apps.com) 提供 HMAC 签名的 API 访问。
+description_en: "Integrate LINE messaging via the Chrome extension gateway. Send/read LINE messages, manage contacts, groups, profiles and reactions. Authenticate with QR code login. Provides HMAC-signed API access via the Chrome extension gateway (line-chrome-gw.line-apps.com)."
+description_ar: "دمج مراسلة LINE عبر بوابة إضافة Chrome. إرسال/قراءة رسائل LINE، إدارة جهات الاتصال، المجموعات، الملفات الشخصية والتفاعلات. المصادقة عبر تسجيل الدخول برمز QR. توفير وصول API موقّع من HMAC عبر بوابة إضافة Chrome (line-chrome-gw.line-apps.com)."
+description_ms: "Integrasikan pemesejan LINE melalui gerbang sambungan Chrome. Hantar/baca mesej LINE, urus kenalan, kumpulan, profil dan reaksi. Log masuk dengan kod QR untuk pengesahan. Menyediakan akses API yang ditandatangani HMAC melalui gerbang sambungan Chrome (line-chrome-gw.line-apps.com)."
+description_vi: "Tích hợp nhắn tin LINE qua cổng tiện ích mở rộng Chrome. Gửi/đọc tin nhắn LINE, quản lý danh bạ, nhóm, hồ sơ và cảm xúc. Xác thực bằng đăng nhập mã QR. Cung cấp quyền truy cập API được ký bởi HMAC qua cổng tiện ích mở rộng Chrome (line-chrome-gw.line-apps.com)."
 
 ---
 

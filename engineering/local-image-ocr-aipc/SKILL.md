@@ -7,6 +7,10 @@ description: |
   身份识别、截图文本提取、文档数字化。
   使用GLM-OCR模型在Windows本地运行，支持中英文混合文本，
   优先考虑 Intel iGPU 推理，无云 API 调用。
+description_en: "Image OCR, text recognition, extracting text from images, scanning documents, reading image text, invoice OCR, receipt OCR, contract recognition, table extraction, business card OCR, ID recognition, screenshot text extraction, document digitization. Runs locally on Windows using the GLM-OCR model, supports mixed Chinese and English text, prioritizes Intel iGPU inference, and makes no cloud API calls."
+description_ar: "OCR للصور، والتعرف على النصوص، واستخراج النص من الصور، ومسح المستندات، وقراءة نص الصور، وOCR للفواتير، وOCR للإيصالات، والتعرف على العقود، واستخراج الجداول، وOCR لبطاقات الأعمال، والتعرف على الهوية، واستخراج نص لقطات الشاشة، ورقمنة المستندات. يعمل محليًا على Windows باستخدام نموذج GLM-OCR، ويدعم النصوص المختلطة بالصينية والإنجليزية، ويعطي الأولوية لاستدلال Intel iGPU، دون استدعاءات API سحابية."
+description_ms: "OCR imej, pengecaman teks, pengekstrakan teks daripada imej, pengimbasan dokumen, pembacaan teks imej, OCR invois, OCR resit, pengecaman kontrak, pengekstrakan jadual, OCR kad perniagaan, pengecaman identiti, pengekstrakan teks tangkapan skrin, pendigitalan dokumen. Gunakan model GLM-OCR yang berjalan secara setempat pada Windows, menyokong teks campuran Cina-Inggeris, utamakan inferens Intel iGPU, tanpa panggilan API awan."
+description_vi: "OCR hình ảnh, nhận dạng văn bản, trích xuất văn bản từ hình ảnh, quét tài liệu, đọc chữ trong ảnh, OCR hóa đơn, OCR biên lai, nhận dạng hợp đồng, trích xuất bảng, OCR danh thiếp, nhận dạng danh tính, trích xuất văn bản từ ảnh chụp màn hình, số hóa tài liệu. Chạy cục bộ bằng mô hình GLM-OCR trên Windows, hỗ trợ văn bản Trung-Anh hỗn hợp, ưu tiên suy luận bằng Intel iGPU, không gọi API đám mây."
 user-invocable: true
 allowed-tools: Bash(powershell *), Bash(llama-cli *), Read, Write, message
 ---

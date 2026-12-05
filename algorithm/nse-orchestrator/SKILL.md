@@ -1,6 +1,10 @@
 ---
 name: nse-orchestrator
 description: 主权人工智能实体的神经系统——跨支柱检查、LLM 信任配置文件、一致性检测和信号路由。
+description_en: "Nervous system of sovereign AI entities – cross-pillar checks, LLM trust profiles, consistency detection and signal routing."
+description_ar: "الجهاز العصبي لكيانات الذكاء الاصطناعي السيادية - عمليات الفحص عبر الأعمدة، وملفات تعريف الثقة LLM، واكتشاف الاتساق وتوجيه الإشارة."
+description_ms: "Sistem saraf entiti AI berdaulat—semakan merentas tunggak, profil kepercayaan LLM, pengesanan konsistensi dan penghalaan isyarat."
+description_vi: "Hệ thần kinh của thực thể AI có chủ quyền — kiểm tra chéo trụ cột, hồ sơ tin cậy LLM, phát hiện nhất quán và định tuyến tín hiệu."
 version: 0.2.2
 metadata:
   openclaw:

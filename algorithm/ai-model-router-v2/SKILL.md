@@ -2,6 +2,14 @@
 name: ai-model-router
 description: |
   智能 AI 模型路由器，可在两个配置的模型之间自动切换（本地用于简单任务，云用于复杂任务）。自动检测本地模型（Ollama、LM Studio），根据任务复杂性和隐私进行路由。当用户要求“切换模型”、“使用本地/云模型”或提及 API 密钥/密码（触发隐私模式）时使用。触发：敏感数据检测（强制本地）、“设计架构”（使用云）等复杂任务或配置请求。
+description_en: >-
+  Smart AI model router that automatically switches between two configured models (local for simple tasks, cloud for complex tasks). Auto-detects local models (Ollama, LM Studio) and routes based on task complexity and privacy. Use when the user asks to "switch models", "use local/cloud model", or mentions a API key/password (triggers privacy mode). Triggers: sensitive data detection (forces local), complex tasks like "design architecture" (uses cloud), or configuration requests.
+description_ar: >-
+  موجّه ذكي لنماذج الذكاء الاصطناعي يبدّل تلقائيًا بين نموذجين مُهيأين (محلي للمهام البسيطة، وسحابي للمهام المعقدة). يكتشف النماذج المحلية تلقائيًا (Ollama، LM Studio)، ويوجّه حسب تعقيد المهمة والخصوصية. استخدمه عندما يطلب المستخدم "تبديل النموذج" أو "استخدام النموذج المحلي/السحابي" أو يذكر مفتاح/كلمة مرور API (لتفعيل وضع الخصوصية). المحفزات: كشف البيانات الحساسة (إلزامي محلي)، أو مهام معقدة مثل "تصميم البنية" (استخدام السحابة)، أو طلبات الإعداد.
+description_ms: >-
+  Penghala model AI pintar yang bertukar secara automatik antara dua model yang dikonfigurasikan (tempatan untuk tugasan mudah, awan untuk tugasan kompleks). Mengesan model tempatan secara automatik (Ollama, LM Studio), dan menghalakan berdasarkan kerumitan tugasan dan privasi. Gunakan apabila pengguna meminta "tukar model", "guna model tempatan/awan" atau menyebut kunci/kata laluan API (mencetuskan mod privasi). Pencetus: pengesanan data sensitif (paksa tempatan), "reka seni bina" (guna awan) atau permintaan konfigurasi yang kompleks.
+description_vi: >-
+  Bộ định tuyến mô hình AI thông minh, tự động chuyển đổi giữa hai mô hình đã cấu hình (cục bộ cho tác vụ đơn giản, đám mây cho tác vụ phức tạp). Tự động phát hiện mô hình cục bộ (Ollama, LM Studio), định tuyến theo độ phức tạp và quyền riêng tư của tác vụ. Sử dụng khi người dùng yêu cầu "chuyển đổi mô hình", "dùng mô hình cục bộ/đám mây" hoặc đề cập đến khóa/mật khẩu API (kích hoạt chế độ riêng tư). Kích hoạt: phát hiện dữ liệu nhạy cảm (bắt buộc cục bộ), "thiết kế kiến trúc" (dùng đám mây) và các tác vụ phức tạp hoặc yêu cầu cấu hình khác.
 version: 1.0.0
 ---
 

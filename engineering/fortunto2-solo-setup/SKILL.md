@@ -2,6 +2,14 @@
 name: solo-setup
 description: |
   从现有 PRD 和 CLAUDE.md 自动生成项目工作流程配置 (docs/workflow.md)，零问题。当用户说“设置工作流程”、“配置 TDD”、“连接开发工作流程”时或在 /plan 之前运行 /scaffold 后使用。请勿用于创始人设置（使用 /init）或项目脚手架（使用 /scaffold）。
+description_en: >-
+  Auto-generate project workflow configuration (docs/workflow.md) from an existing PRD and CLAUDE.md with zero issues. Use when the user says "set up workflow", "configure TDD", "wire up the dev workflow", or after running /scaffold before /plan. Do not use for founder setup (use /init) or project scaffolding (use /scaffold).
+description_ar: >-
+  إنشاء إعدادات سير عمل المشروع تلقائيًا (docs/workflow.md) من PRD وCLAUDE.md الموجودين، دون مشكلات. يُستخدم عندما يقول المستخدم "إعداد سير العمل"، "تكوين TDD"، "ربط سير عمل التطوير" أو بعد تشغيل /scaffold قبل /plan. لا تستخدم لإعداد المؤسس (استخدم /init) أو سقالة المشروع (استخدم /scaffold).
+description_ms: >-
+  Jana konfigurasi aliran kerja projek (docs/workflow.md) secara automatik daripada PRD sedia ada dan CLAUDE.md, tanpa masalah. Digunakan apabila pengguna menyebut "aliran kerja", "konfigurasi TDD", "sambung aliran kerja pembangunan", atau selepas menjalankan /scaffold sebelum /plan. Jangan gunakan untuk penubuhan (gunakan /init) atau perancah projek (gunakan /scaffold).
+description_vi: >-
+  Tự động tạo cấu hình quy trình dự án (docs/workflow.md) từ PRD và CLAUDE.md hiện có, không cần hỏi gì. Sử dụng khi người dùng nói "thiết lập quy trình", "cấu hình TDD", "kết nối quy trình phát triển" hoặc sau khi chạy /scaffold trước /plan. Không dùng cho thiết lập người sáng lập (dùng /init) hoặc tạo khung dự án (dùng /scaffold).
 license: MIT
 metadata:
   author: fortunto2

@@ -1,6 +1,10 @@
 ---
 name: next-best-practices
 description: Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font optimization, bundling
+description_zh: "Next.js 最佳实践——文件约定、RSC 边界、数据模式、异步 API、元数据、错误处理、路由处理器、图像/字体优化、打包"
+description_ar: "أفضل ممارسات Next.js - اصطلاحات الملفات، حدود RSC، أنماط البيانات، واجهات API غير المتزامنة، البيانات الوصفية، معالجة الأخطاء، معالجات المسارات، تحسين الصور/الخطوط، التجميع"
+description_ms: "Amalan terbaik Next.js - konvensyen fail, sempadan RSC, corak data, API tak segerak, metadata, pengendalian ralat, pengendali laluan, pengoptimuman imej/fon, pembundelan"
+description_vi: "Thực hành tốt nhất Next.js - quy ước tệp, ranh giới RSC, mẫu dữ liệu, API bất đồng bộ, siêu dữ liệu, xử lý lỗi, route handler, tối ưu hình ảnh/phông chữ, đóng gói"
 user-invocable: false
 ---
 

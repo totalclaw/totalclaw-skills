@@ -1,6 +1,10 @@
 ---
 name: n8n
 description: 通过 API 管理 n8n 工作流程和自动化。在处理 n8n 工作流程、执行或自动化任务时使用 - 列出工作流程、激活/停用、检查执行状态、手动触发工作流程或调试自动化问题。
+description_en: "Manage n8n Workflow processes and automation through API. Use when working with n8n Workflow processes, execution or automation tasks - list Workflow processes, activate/deactivate, check execution status, manually trigger Workflow processes or debug automation issues."
+description_ar: "إدارة عمليات n8n سير العمل والأتمتة من خلال API. يُستخدم عند العمل مع عمليات n8n سير العمل أو مهام التنفيذ أو الأتمتة - قم بإدراج عمليات سير العمل، أو التنشيط/إلغاء التنشيط، أو التحقق من حالة التنفيذ، أو تشغيل عمليات سير العمل يدويًا أو تصحيح مشكلات الأتمتة."
+description_ms: "Urus aliran kerja dan automasi n8n melalui API. Gunakan semasa mengendalikan aliran kerja, pelaksanaan atau tugas automasi n8n - senaraikan aliran kerja, aktifkan/nyahaktifkan, semak status pelaksanaan, cetuskan aliran kerja secara manual atau nyahpepijat isu automasi."
+description_vi: "Quản lý quy trình và tự động hóa n8n qua API. Dùng khi làm việc với quy trình, thực thi hoặc tác vụ tự động hóa n8n - liệt kê quy trình, kích hoạt/vô hiệu hóa, kiểm tra trạng thái thực thi, kích hoạt thủ công quy trình hoặc gỡ lỗi vấn đề tự động hóa."
 metadata: {"openclaw":{"emoji":"\u2699\ufe0f","requires":{"env":["N8N_API_KEY","N8N_BASE_URL"]},"primaryEnv":"N8N_API_KEY"}}
 ---
 

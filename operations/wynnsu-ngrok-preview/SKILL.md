@@ -1,6 +1,10 @@
 ---
 name: ngrok-preview
 description: 为本地工件生成短暂的、适合移动设备的 ngrok 预览链接，并在 Telegram 中共享它们。当 OpenClaw 生成用户需要在手机上远程查看的图像/图表/生成文件时使用，并且每个任务的临时链接优于手动文件传输。
+description_en: "Generate ephemeral, mobile-friendly ngrok preview links for local artifacts and share them in Telegram. Used when OpenClaw generates images/charts/generated files that the user needs to view remotely on their phone, and a temporary link per task is preferable to manual file transfer."
+description_ar: "قم بإنشاء روابط معاينة ngrok سريعة الزوال ومتوافقة مع الأجهزة المحمولة للقطع الأثرية المحلية وشاركها في Telegram. يتم استخدامه عندما يقوم OpenClaw بإنشاء صور/مخططات/ملفات تم إنشاؤها والتي يحتاج المستخدم إلى عرضها عن بعد على هواتفه، ويفضل وجود رابط مؤقت لكل مهمة بدلاً من النقل اليدوي للملفات."
+description_ms: "Hasilkan pautan pratonton ngrok sementara yang mesra mudah alih untuk artifak tempatan dan kongsi dalam Telegram. Gunakan apabila OpenClaw menghasilkan imej/carta/fail yang dijana yang pengguna perlu lihat dari jauh pada telefon, dan pautan sementara setiap tugas lebih baik daripada pemindahan fail manual."
+description_vi: "Tạo liên kết xem trước ngrok tạm thời, phù hợp thiết bị di động cho các tạo tác cục bộ và chia sẻ chúng trong Telegram. Sử dụng khi OpenClaw tạo hình ảnh/biểu đồ/tệp được tạo mà người dùng cần xem từ xa trên điện thoại, và liên kết tạm thời cho mỗi nhiệm vụ tốt hơn chuyển tệp thủ công."
 
 ---
 

@@ -2,6 +2,10 @@
 name: monarch-money
 description: |
   用于 Monarch Money 预算管理的 TypeScript 库和 CLI。按日期/商家/金额搜索交易、更新类别、列出帐户和预算、管理身份验证。当用户询问 Monarch Money 交易、想要对支出进行分类、需要查找特定交易或想要自动执行预算任务时使用。
+description_en: "TypeScript library and CLI for Monarch Money budget management. Search transactions by date/merchant/amount, update categories, list accounts and budgets, manage authentication. Use when the user asks about Monarch Money transactions, wants to categorize spending, needs to find specific transactions, or wants to automate budgeting tasks."
+description_ar: "مكتبة TypeScript و CLI لإدارة ميزانية Monarch Money. ابحث في المعاملات حسب التاريخ/التاجر/المبلغ، وحدّث الفئات، واسرد الحسابات والميزانيات، وأدر المصادقة. يُستخدم عندما يسأل المستخدم عن معاملات Monarch Money، أو يريد تصنيف النفقات، أو يحتاج إلى إيجاد معاملة معينة، أو يريد أتمتة مهام الميزانية."
+description_ms: "Pustaka TypeScript dan CLI untuk pengurusan belanjawan Monarch Money. Cari transaksi mengikut tarikh/peniaga/jumlah, kemas kini kategori, senaraikan akaun dan belanjawan, urus pengesahan. Gunakan apabila pengguna bertanya tentang transaksi Monarch Money, mahu mengkategorikan perbelanjaan, perlu mencari transaksi tertentu atau mahu mengautomasikan tugas belanjawan."
+description_vi: "Thư viện TypeScript và CLI dùng cho quản lý ngân sách Monarch Money. Tìm kiếm giao dịch theo ngày/người bán/số tiền, cập nhật danh mục, liệt kê tài khoản và ngân sách, quản lý xác thực. Sử dụng khi người dùng hỏi về giao dịch Monarch Money, muốn phân loại chi tiêu, cần tìm giao dịch cụ thể hoặc muốn tự động hóa tác vụ ngân sách."
 metadata:
   clawdbot:
     requires:

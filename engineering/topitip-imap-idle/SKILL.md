@@ -2,6 +2,10 @@
 name: imap-idle
 description: |
   使用 IMAP IDLE 协议进行事件驱动的电子邮件监控。通过 OpenClaw webhook 将轮询替换为即时推送通知。在设置电子邮件监控、替换每小时电子邮件检查或实施事件驱动的电子邮件处理时使用。监控多个 IMAP 帐户，在新邮件上触发 Webhook，等待时零令牌。
+description_en: "Event-driven email monitoring using the IMAP IDLE protocol. Replace polling with instant push notifications via OpenClaw webhooks. Use when setting up email monitoring, replacing hourly email checks, or implementing event-driven email processing. Monitor multiple IMAP accounts, trigger webhooks on new mail, zero tokens while waiting."
+description_ar: "مراقبة بريد إلكتروني مدفوعة بالأحداث باستخدام بروتوكول IMAP IDLE. استبدل الاستقصاء بإشعارات دفع فورية عبر OpenClaw webhook. يُستخدم عند إعداد مراقبة البريد الإلكتروني أو استبدال فحص البريد كل ساعة أو تنفيذ معالجة بريد إلكتروني مدفوعة بالأحداث. راقب حسابات IMAP متعددة، وأطلق Webhook عند وصول بريد جديد، دون استهلاك رموز أثناء الانتظار."
+description_ms: "Pemantauan e-mel dipacu peristiwa menggunakan protokol IMAP IDLE. Gantikan tinjauan dengan pemberitahuan tolak segera melalui webhook OpenClaw. Gunakan semasa memantau e-mel Tetapan, menggantikan semakan e-mel setiap jam atau melaksanakan pemprosesan e-mel dipacu peristiwa. Pantau berbilang akaun IMAP, cetuskan Webhook pada e-mel baharu, sifar token semasa menunggu."
+description_vi: "Giám sát email hướng sự kiện với giao thức IMAP IDLE. Thay thế việc thăm dò bằng thông báo đẩy tức thời qua webhook OpenClaw. Dùng khi giám sát email Cài đặt, thay thế kiểm tra email hàng giờ hoặc triển khai xử lý email hướng sự kiện. Giám sát nhiều tài khoản IMAP, kích hoạt Webhook khi có thư mới, không tốn token khi chờ."
 
 ---
 

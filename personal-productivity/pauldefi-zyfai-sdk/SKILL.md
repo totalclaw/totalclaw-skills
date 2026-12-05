@@ -1,6 +1,10 @@
 ---
 name: zyfai
 description: 在 Base、Arbitrum 和 Plasma 上的任何以太坊钱包上赚取收益。当用户希望从其资金中获得被动 DeFi 收益时使用。部署与其 EOA 关联的非托管确定性子账户（安全），实现自动收益优化，并允许他们随时存款/取款。
+description_en: "Earn on any Ethereum wallet on Base, Arbitrum and Plasma. Used when users wish to earn passive DeFi returns from their funds. Deploy non-custodial deterministic sub-accounts (security) associated with their EOA, enabling automatic yield optimization and allowing them to deposit/withdraw money at any time."
+description_ar: "اربح من أي محفظة Ethereum على Base وArbitrum وPlasma. يُستخدم عندما يرغب المستخدمون في الحصول على عوائد DeFi سلبية من أموالهم. نشر الحسابات الفرعية الحتمية غير الاحتجازية (الأمان) المرتبطة بـ EOA الخاصة بهم، مما يتيح تحسين العائد التلقائي ويسمح لهم بإيداع/سحب الأموال في أي وقت."
+description_ms: "Peroleh hasil pada mana-mana dompet Ethereum pada Base, Arbitrum dan Plasma. Gunakan apabila pengguna ingin memperoleh hasil DeFi pasif daripada dana mereka. Gunakan subakaun deterministik bukan kustodian (selamat) yang dikaitkan dengan EOA mereka, dayakan pengoptimuman hasil automatik dan benarkan mereka mendeposit/mengeluarkan pada bila-bila masa."
+description_vi: "Kiếm lợi nhuận trên bất kỳ ví Ethereum nào trên Base, Arbitrum và Plasma. Sử dụng khi người dùng muốn nhận lợi nhuận DeFi thụ động từ tiền của họ. Triển khai tài khoản con xác định không giám sát (an toàn) liên kết với EOA của họ, thực hiện tối ưu hóa lợi nhuận tự động và cho phép họ gửi/rút tiền bất cứ lúc nào."
 
 ---
 

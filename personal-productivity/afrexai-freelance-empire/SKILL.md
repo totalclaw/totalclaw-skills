@@ -2,6 +2,10 @@
 name: Freelance Empire
 slug: afrexai-freelance-empire
 description: 完整的自由职业者业务操作系统——从第一个客户到六位数的个人业务。涵盖定位、定价、提案、客户管理、财务、规模化以及从副业到全职的转变。在开始自由职业、提高利率、管理客户、建立经常性收入或在交易时间之外扩大美元规模时使用。
+description_en: "The Complete Freelancer Business Operating System - From First Client to Six-Figure Personal Business. Covering positioning, pricing, proposals, account management, finance, scaling, and transitioning from side hustle to full time. Use when starting a freelance business, raising rates, managing clients, building recurring revenue, or growing dollar size outside of trading hours."
+description_ar: "نظام تشغيل الأعمال الحرة الكامل - من العميل الأول إلى الأعمال الشخصية المكونة من ستة أرقام. تغطية تحديد المواقع والتسعير والمقترحات وإدارة الحسابات والتمويل والتوسع والانتقال من العمل الجانبي إلى الدوام الكامل. يُستخدم عند بدء عمل تجاري مستقل، أو رفع الأسعار، أو إدارة العملاء، أو بناء إيرادات متكررة، أو زيادة حجم الدولار خارج ساعات التداول."
+description_ms: "Sistem pengendalian perniagaan bebas lengkap — daripada pelanggan pertama hingga perniagaan peribadi enam angka. Merangkumi kedudukan, penetapan harga, cadangan, pengurusan pelanggan, kewangan, penskalaan dan peralihan daripada kerja sampingan kepada sepenuh masa. Gunakan semasa memulakan kerja bebas, menaikkan kadar, mengurus pelanggan, membina pendapatan berulang atau mengembangkan dolar di luar masa transaksi."
+description_vi: "Hệ điều hành kinh doanh freelancer hoàn chỉnh — từ khách hàng đầu tiên đến doanh nghiệp cá nhân sáu chữ số. Bao gồm định vị, định giá, đề xuất, quản lý khách hàng, tài chính, mở rộng quy mô và chuyển từ việc phụ sang toàn thời gian. Dùng khi bắt đầu freelancer, tăng giá, quản lý khách hàng, xây dựng thu nhập định kỳ hoặc mở rộng quy mô ngoài giờ làm việc."
 triggers:
   - freelance
   - freelancing

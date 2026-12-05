@@ -2,6 +2,10 @@
 name: endpoints
 description: |
   端点文档管理 API 工具包。使用 AI 提取扫描文档，并将结构化数据组织到分类端点中。当用户要求执行以下操作时使用：扫描文档、上传文件、列出端点、检查端点数据、检查使用情况统计信息、创建或删除端点、获取文件 URL 或管理文档元数据。需要来自endpoints.work仪表板的ENDPOINTS_API_KEY。
+description_en: "Endpoint document management API toolkit. Extract scanned documents with AI and organize structured data into categorized endpoints. Use when the user asks to: scan documents, upload files, list endpoints, check endpoint data, check usage statistics, create or delete endpoints, fetch file URL, or manage document metadata. Requires an ENDPOINTS_API_KEY from the endpoints.work dashboard."
+description_ar: "مجموعة أدوات إدارة مستندات نقاط النهاية API. استخرج المستندات الممسوحة ضوئياً بالذكاء الاصطناعي ونظّم البيانات المهيكلة في نقاط نهاية مصنفة. يُستخدم عندما يطلب المستخدم: مسح مستند، رفع ملف، سرد نقاط النهاية، فحص بيانات نقطة نهاية، فحص إحصاءات الاستخدام، إنشاء أو حذف نقطة نهاية، الحصول على URL ملف، أو إدارة بيانات وصفية للمستند. يتطلب ENDPOINTS_API_KEY من لوحة endpoints.work."
+description_ms: "Pengurusan dokumen titik akhir API kit alat. Gunakan AI untuk mengekstrak dokumen yang diimbas dan menyusun data berstruktur ke dalam titik akhir berkategori. Gunakan apabila pengguna meminta untuk: mengimbas dokumen, memuat naik fail, menyenaraikan titik akhir, menyemak data titik akhir, menyemak statistik penggunaan, mencipta atau memadam titik akhir, mendapatkan fail URL atau mengurus metadata dokumen. Memerlukan ENDPOINTS_API_KEY daripada papan pemuka endpoints.work."
+description_vi: "Bộ công cụ quản lý tài liệu điểm cuối API. Sử dụng AI để trích xuất tài liệu quét và tổ chức dữ liệu có cấu trúc vào các điểm cuối phân loại. Dùng khi người dùng yêu cầu: quét tài liệu, tải tệp lên, liệt kê điểm cuối, kiểm tra dữ liệu điểm cuối, kiểm tra thống kê sử dụng, tạo hoặc xóa điểm cuối, lấy tệp URL hoặc quản lý siêu dữ liệu tài liệu. Cần ENDPOINTS_API_KEY từ bảng điều khiển endpoints.work."
 
 ---
 

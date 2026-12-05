@@ -1,6 +1,10 @@
 ---
 name: playwright-mcp
 description: 通过 Playwright MCP 服务器实现浏览器自动化。浏览网站、单击元素、填写表单、提取数据、截取屏幕截图并执行完整的浏览器自动化工作流程。
+description_en: "Browser automation via Playwright MCP server. Browse websites, click elements, fill out forms, extract data, take screenshots and perform complete browser automation Workflow."
+description_ar: "أتمتة المتصفح عبر خادم Playwright MCP. تصفح مواقع الويب، وانقر على العناصر، واملأ النماذج، واستخرج البيانات، والتقط لقطات شاشة، وقم بتنفيذ سير عمل كامل لأتمتة المتصفح."
+description_ms: "Automasi pelayar melalui pelayan MCP Playwright. Layari laman web, klik elemen, isi borang, ekstrak data, ambil tangkapan skrin dan laksanakan aliran automasi pelayar penuh."
+description_vi: "Tự động hóa trình duyệt qua máy chủ MCP Playwright. Duyệt trang web, nhấp phần tử, điền biểu mẫu, trích xuất dữ liệu, chụp ảnh màn hình và thực hiện toàn bộ quy trình tự động hóa trình duyệt."
 metadata: {"openclaw":{"emoji":"🎭","os":["linux","darwin","win32"],"requires":{"bins":["playwright-mcp","npx"]},"install":[{"id":"npm-playwright-mcp","kind":"npm","package":"@playwright/mcp","bins":["playwright-mcp"],"label":"Install Playwright MCP"}]}}
 ---
 

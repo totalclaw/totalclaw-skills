@@ -1,6 +1,10 @@
 ---
 name: audio-processing
 description: 音频摄取、分析、转换和生成（转录、TTS、VAD、功能）。
+description_en: "Audio ingestion, analysis, conversion and generation (transcription, TTS, VAD, functions)."
+description_ar: "استيعاب الصوت وتحليله وتحويله وتوليده (النسخ، TTS، VAD، الوظائف)."
+description_ms: "Pengambilan, analisis, penukaran dan penjanaan audio (transkripsi, TTS, VAD, fungsi)."
+description_vi: "Thu nhận, phân tích, chuyển đổi và tạo âm thanh (phiên âm, TTS, VAD, chức năng)."
 metadata:
   {
     "openclaw":

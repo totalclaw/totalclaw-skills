@@ -2,6 +2,10 @@
 name: privateapp
 description: |
   带有插件应用程序的个人 PWA 仪表板服务器。在以下情况下使用：(1) 安装或设置 PrivateApp，(2) 启动/停止/重新启动服务，(3) 更改后构建前端，(4) 添加新的应用程序插件，(5) 配置推送通知。需要 Python 3.9+、Node.js 18+。作为 systemd 用户服务或 launchd plist 运行。
+description_en: "Personal PWA dashboard server with plugin apps. Use when: (1) installing or setting up PrivateApp, (2) starting/stopping/restarting the service, (3) building the frontend after changes, (4) adding a new app plugin, (5) configuring push notifications. Requires Python 3.9+ and Node.js 18+. Runs as a systemd user service or launchd plist."
+description_ar: "خادم لوحة تحكم PWA شخصي مع تطبيقات إضافية. يُستخدم عند: (1) تثبيت PrivateApp أو إعداده، (2) تشغيل/إيقاف/إعادة تشغيل الخدمات، (3) بناء الواجهة الأمامية بعد التغييرات، (4) إضافة تطبيق إضافي جديد، (5) تكوين إشعارات الدفع. يتطلب Python 3.9+ و Node.js 18+. يعمل كخدمة مستخدم systemd أو launchd plist."
+description_ms: "Pelayan papan pemuka PWA peribadi dengan aplikasi pemalam. Digunakan apabila: (1) memasang atau Tetapan PrivateApp, (2) memulakan/menghentikan/mulakan semula perkhidmatan, (3) membina bahagian hadapan selepas perubahan, (4) menambah pemalam aplikasi baharu, (5) mengkonfigurasi pemberitahuan tolak. Memerlukan Python 3.9+, Node.js 18+. Dijalankan sebagai perkhidmatan pengguna systemd atau launchd plist."
+description_vi: "Máy chủ bảng điều khiển PWA cá nhân có ứng dụng plugin. Dùng trong các trường hợp: (1) cài đặt hoặc Cài đặt PrivateApp, (2) khởi động/dừng/khởi động lại dịch vụ, (3) xây dựng giao diện sau khi thay đổi, (4) thêm plugin ứng dụng mới, (5) cấu hình thông báo đẩy. Cần Python 3.9+, Node.js 18+. Chạy dưới dạng dịch vụ người dùng systemd hoặc launchd plist."
 
 ---
 

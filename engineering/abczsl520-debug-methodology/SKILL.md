@@ -1,6 +1,14 @@
 ---
 name: debug-methodology
 description: 系统的调试和解决问题的方法。当遇到意外错误、服务故障、回归错误、部署问题或修复尝试两次失败时激活。在提出任何修复方案时也激活以验证它解决了根本原因（不是解决方法）。防止补丁链、错误环境重启、变通方法成瘾和“醉汉”随机修复。
+description_en: >-
+  System debugging and problem solving methods. Activate when encountering an unexpected error, service failure, regression error, deployment issue, or two failed repair attempts. Also activate when proposing any fix, to verify that it addresses the root cause (not a workaround). Prevent patch chains, bad environment restarts, workaround addiction, and "drunkard" random fixes.
+description_ar: >-
+  تصحيح أخطاء النظام وطرق حل المشكلات. قم بالتنشيط عند مواجهة خطأ غير متوقع، أو فشل الخدمة، أو خطأ الانحدار، أو مشكلة النشر، أو محاولتي إصلاح فاشلتين. قم بالتنشيط أيضًا عند اقتراح أي إصلاح، للتحقق من أنه يعالج السبب الجذري (وليس حلاً بديلاً). منع سلاسل التصحيح، وإعادة تشغيل البيئة السيئة، وإدمان الحلول البديلة، والإصلاحات العشوائية "السكير".
+description_ms: >-
+  Kaedah penyahpepijatan dan penyelesaian masalah sistem. Diaktifkan apabila berlaku ralat tidak dijangka, kegagalan perkhidmatan, ralat regresi, masalah penggunaan atau percubaan pembaikan gagal dua kali. Juga diaktifkan apabila mencadangkan sebarang pembaikan Penyelesaian untuk mengesahkan ia menyelesaikan punca akar (bukan penyelesaian sementara). Menghalang rantaian tampalan, permulaan semula persekitaran yang salah, ketagihan penyelesaian sementara dan pembaikan rawak "orang mabuk".
+description_vi: >-
+  Phương pháp gỡ lỗi và khắc phục sự cố của hệ thống. Kích hoạt khi gặp lỗi bất ngờ, sự cố dịch vụ, lỗi hồi quy, vấn đề triển khai hoặc khi nỗ lực sửa chữa thất bại hai lần. Cũng kích hoạt khi đề xuất bất kỳ bản sửa lỗi Giải pháp nào để xác minh nó giải quyết nguyên nhân gốc (không phải cách khắc phục tạm). Ngăn chặn chuỗi bản vá, khởi động lại môi trường sai, nghiện giải pháp tạm và sửa chữa ngẫu nhiên kiểu "kẻ say".
 
 ---
 

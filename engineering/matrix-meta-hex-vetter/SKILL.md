@@ -2,6 +2,10 @@
 name: hex-vetter
 version: 1.0.0
 description: 物理层十六进制技能审核。检测隐藏的二进制数据、控制字符和基于编码的攻击。
+description_en: "Physical layer hex Skill review. Detect hidden binary data, control characters, and encoding-based attacks."
+description_ar: "تدقيق المهارات بالنظام السداسي عشري على مستوى الطبقة المادية. كشف البيانات الثنائية المخفية، وأحرف التحكم، والهجمات القائمة على التشفير."
+description_ms: "Semakan Kemahiran heksadesimal lapisan fizikal. Kesan data binari tersembunyi, aksara kawalan dan serangan berasaskan pengekodan."
+description_vi: "Kiểm tra hex lớp vật lý Kỹ năng. Phát hiện dữ liệu nhị phân ẩn, ký tự điều khiển và tấn công dựa trên mã hóa."
 author: Matrix-Meta
 tags:
   - security

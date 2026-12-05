@@ -2,6 +2,14 @@
 name: revenue-model-design
 description: |
   为个体企业家设计一个收入模型——资金如何流入、来自谁以及以何种节奏流入。在决定如何通过产品或服务货币化、在收入来源之间进行选择、构建经常性收入与一次性收入或实现收入多元化时使用。涵盖所有主要收入模型类型、选择标准、收入流堆叠以及收入模型与产品设计之间的关系。触发“我如何赚钱”、“收入模式”、“货币化策略”、“收入来源”、“经常性收入”、“如何货币化”、“业务收入模式”、“收入多元化”。
+description_en: >-
+  Design a revenue model for solopreneurs — how money flows in, from whom, and at what cadence. Use when deciding how to monetize a product or service, choosing between revenue streams, structuring recurring vs. one-time revenue, or diversifying income. Covers all major revenue model types, selection criteria, revenue stream stacking, and the relationship between revenue model and product design. Triggers: "how do I make money", "revenue model", "monetization strategy", "revenue streams", "recurring revenue", "how to monetize", "business revenue model", "income diversification".
+description_ar: >-
+  تصميم نموذج إيرادات لأعمال رائد الأعمال الفردي - كيف تتدفق الأموال، ومن يدفع، وبأي وتيرة. يُستخدم عند تحديد كيفية تحقيق الدخل من منتج أو خدمة، أو الاختيار بين مصادر الإيرادات، أو بناء إيراد متكرر مقابل لمرة واحدة، أو تنويع الإيرادات. يغطي جميع أنواع نماذج الإيرادات الرئيسية ومعايير الاختيار وتكديس تدفقات الإيرادات والعلاقة بين نموذج الإيرادات وتصميم المنتج. التفعيل: "كيف أربح"، "نموذج الإيرادات"، "استراتيجية تحقيق الدخل"، "مصادر الإيرادات"، "الإيراد المتكرر"، "كيف أحقق الدخل"، "نموذج إيرادات العمل"، "تنويع الإيرادات".
+description_ms: >-
+  Reka model hasil untuk usahawan individu — bagaimana wang masuk, daripada siapa dan pada kadar apa. Gunakan apabila memutuskan cara memonetisasi melalui produk atau perkhidmatan, memilih antara sumber hasil, membina hasil berulang berbanding sekali sahaja atau mempelbagaikan hasil. Merangkumi semua jenis model hasil utama, kriteria pemilihan, tindanan aliran hasil dan hubungan antara model hasil dengan reka bentuk produk. Picu "bagaimana saya menjana wang", "model hasil", "strategi monetisasi", "sumber hasil", "hasil berulang", "cara memonetisasi", "model hasil perniagaan", "kepelbagaian hasil".
+description_vi: >-
+  Thiết kế mô hình doanh thu cho doanh nhân cá nhân — tiền chảy vào như thế nào, từ ai và với nhịp độ nào. Sử dụng khi quyết định cách kiếm tiền từ sản phẩm hoặc dịch vụ, lựa chọn giữa các nguồn doanh thu, xây dựng doanh thu định kỳ so với một lần hoặc đa dạng hóa doanh thu. Bao gồm tất cả các loại mô hình doanh thu chính, tiêu chí lựa chọn, xếp chồng dòng doanh thu và mối quan hệ giữa mô hình doanh thu và thiết kế sản phẩm. Kích hoạt "tôi kiếm tiền như thế nào", "mô hình doanh thu", "chiến lược kiếm tiền", "nguồn doanh thu", "doanh thu định kỳ", "cách kiếm tiền", "mô hình doanh thu kinh doanh", "đa dạng hóa doanh thu".
 
 ---
 

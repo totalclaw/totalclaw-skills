@@ -1,6 +1,10 @@
 ---
 name: coala-client
 description: 如何使用 colona-client CLI 与 LLM、MCP 服务器和技能聊天。当用户询问如何使用 colona、运行 colona 聊天、添加 MCP 服务器、导入 CWL 工具集、列出或调用 MCP 工具或者导入或加载技能时使用。
+description_en: "How to use colona-client CLI to chat with LLM, MCP server and Skill. Used when a user asks how to use colona, ​​run colona chat, add a MCP server, import a CWL toolset, list or call a MCP tool, or import or load Skill."
+description_ar: "كيفية استخدام colona-client CLI للدردشة مع LLM وخوادم MCP والمهارات. يُستخدم عندما يسأل المستخدم عن كيفية استخدام colona، أو تشغيل دردشة colona، أو إضافة خادم MCP، أو استيراد مجموعة أدوات CWL، أو إدراج أدوات MCP أو استدعائها، أو استيراد المهارات أو تحميلها."
+description_ms: "Cara menggunakan colona-client CLI untuk berbual dengan LLM, pelayan MCP dan Kemahiran. Gunakan apabila pengguna bertanya cara menggunakan colona, menjalankan sembang colona, menambah pelayan MCP, mengimport set alat CWL, menyenaraikan atau memanggil alat MCP atau mengimport atau memuatkan Kemahiran."
+description_vi: "Cách sử dụng colona-client CLI để trò chuyện với LLM, máy chủ MCP và Kỹ năng. Dùng khi người dùng hỏi cách sử dụng colona, chạy trò chuyện colona, thêm máy chủ MCP, nhập bộ công cụ CWL, liệt kê hoặc gọi công cụ MCP hoặc nhập hoặc tải Kỹ năng."
 homepage: https://github.com/coala-info/coala_client
 metadata: {"clawdbot":{"emoji":"🧬","requires":{"bins":["coala-client"]},"install":[{"id":"uv","kind":"uv","package":"coala-client","bins":["coala-client"],"label":"Install coala-client (uv)"}]}}
 ---

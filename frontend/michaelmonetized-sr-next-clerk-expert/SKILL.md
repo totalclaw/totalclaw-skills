@@ -2,6 +2,10 @@
 name: sr-next-clerk-expert
 description: |
   Next.js 15/16+ 应用程序的高级职员身份验证专业知识。在实施身份验证、保护路由、修复身份验证错误（500 秒、握手重定向、中间件故障）、与 Convex/Stripe 集成或调试 Clerk 问题时使用。涵盖 proxy.ts 模式、路由组、客户端与服务器身份验证以及防止常见灾难的 12 条戒律。
+description_en: "Advanced staff authentication expertise for Next.js 15/16+ applications. Use when implementing authentication, protecting routes, fixing authentication errors (500s, handshake redirects, middleware failures), integrating with Convex/Stripe, or debugging Clerk issues. Covers proxy.ts patterns, route groups, client vs. server authentication, and the 12 commandments for preventing common disasters."
+description_ar: "خبرة متقدمة في مصادقة الموظفين لتطبيقات Next.js 15/16+. استخدمها عند تنفيذ المصادقة، وحماية المسارات، وإصلاح أخطاء المصادقة (أخطاء 500، إعادة توجيه المصافحة، أعطال الوسيط)، أو التكامل مع Convex/Stripe، أو تصحيح مشكلات Clerk. تغطي أنماط proxy.ts، ومجموعات المسارات، ومصادقة العميل والخادم، والوصايا الاثنتي عشرة لتفادي الكوارث الشائعة."
+description_ms: "Kepakaran pengesahan kakitangan lanjutan untuk aplikasi Next.js 15/16+. Gunakan semasa melaksanakan pengesahan, melindungi laluan, membaiki ralat pengesahan (500 saat, ubah hala jabat tangan, kegagalan middleware), menyepadukan dengan Convex/Stripe atau menyahpepijat isu Clerk. Merangkumi corak proxy.ts, kumpulan laluan, pengesahan klien vs pelayan dan 12 perintah untuk mencegah bencana biasa."
+description_vi: "Chuyên môn xác thực nhân viên nâng cao cho ứng dụng Next.js 15/16+. Dùng khi triển khai xác thực, bảo vệ tuyến, sửa lỗi xác thực (lỗi 500, chuyển hướng bắt tay, sự cố middleware), tích hợp với Convex/Stripe hoặc gỡ lỗi vấn đề Clerk. Bao gồm mẫu proxy.ts, nhóm tuyến, xác thực phía máy khách và máy chủ cùng 12 điều răn phòng tránh thảm họa thường gặp."
 env:
   required:
     - CLERK_SECRET_KEY

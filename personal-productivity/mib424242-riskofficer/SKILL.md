@@ -2,6 +2,10 @@
 name: riskofficer
 description: |
   投资组合风险管理和分析。当用户要求计算 VaR、运行蒙特卡罗、压力测试、使用风险平价/卡尔玛/Black-Litterman 进行优化、运行交易前检查、检查行业集中度、管理投资组合或分析跨投资组合相关性时使用。还包括股票搜索、经纪商同步、批量投资组合创建和投资组合比较。
+description_en: "Portfolio risk management and analysis. Use when the user asks to calculate VaR, run Monte Carlo, stress test, optimize using risk parity/Kelly/Black-Litterman, run pre-trade checks, check sector concentration, manage a portfolio, or analyze cross-portfolio correlations. Also includes stock search, broker sync, bulk portfolio creation, and portfolio comparison."
+description_ar: "إدارة مخاطر المحفظة وتحليلها. يُستخدم عندما يطلب المستخدم حساب VaR، أو تشغيل مونت كارلو، أو اختبار الضغط، أو التحسين باستخدام التكافؤ المخاطري/كالمار/Black-Litterman، أو تشغيل فحوصات ما قبل التداول، أو فحص تركّز القطاعات، أو إدارة المحفظة، أو تحليل الارتباط بين المحافظ. يشمل أيضًا البحث عن الأسهم، والمزامنة مع الوسيط، وإنشاء المحافظ دفعة واحدة، ومقارنة المحافظ."
+description_ms: "Pengurusan risiko dan analisis portfolio pelaburan. Digunakan apabila pengguna meminta pengiraan VaR, menjalankan Monte Carlo, ujian tekanan, pengoptimuman menggunakan pariti risiko/Kalmar/Black-Litterman, menjalankan semakan pra-dagangan, menyemak tumpuan industri, mengurus portfolio atau menganalisis korelasi merentas portfolio. Turut termasuk carian saham, penyegerakan broker, penciptaan portfolio pukal dan perbandingan portfolio."
+description_vi: "Quản lý rủi ro và phân tích danh mục đầu tư. Dùng khi người dùng yêu cầu tính VaR, chạy mô phỏng Monte Carlo, kiểm tra áp lực, tối ưu hóa bằng risk parity/Kalmar/Black-Litterman, chạy kiểm tra trước giao dịch, kiểm tra mức độ tập trung ngành, quản lý danh mục đầu tư hoặc phân tích tương quan giữa các danh mục. Cũng bao gồm tìm kiếm cổ phiếu, đồng bộ nhà môi giới, tạo danh mục hàng loạt và so sánh danh mục."
 metadata: {"openclaw":{"requires":{"env":["RISK_OFFICER_TOKEN"]},"primaryEnv":"RISK_OFFICER_TOKEN","emoji":"📊","homepage":"https://riskofficer.tech"}}
 ---
 

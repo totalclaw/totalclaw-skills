@@ -1,6 +1,10 @@
 ---
 name: open-sentinel
 description: 透明的 LLM 代理，用于监视和执行 AI 代理行为策略 - 在响应到达用户之前，针对幻觉、PII 泄露、提示注入和工作流程违规等可配置规则来评估响应。
+description_en: "Transparent LLM agent for monitoring and enforcing AI agent behavior policies - evaluating responses against configurable rules such as hallucinations, PII leaks, hint injections, and Workflow process violations before they reach the user."
+description_ar: "وكيل LLM شفاف لمراقبة وتنفيذ سياسات سلوك وكيل الذكاء الاصطناعي - تقييم الاستجابات مقابل القواعد القابلة للتكوين مثل الهلوسة، وتسريبات PII، وحقن التلميحات، ومخالفات معالجة سير العمل قبل أن تصل إلى المستخدم."
+description_ms: "Ejen LLM telus untuk memantau dan menguatkuasakan dasar tingkah laku ejen AI - menilai respons terhadap peraturan boleh dikonfigurasi seperti halusinasi, kebocoran PII, suntikan gesaan dan pelanggaran proses Aliran Kerja sebelum respons sampai kepada pengguna."
+description_vi: "Đại lý LLM trong suốt để giám sát và thực thi chính sách hành vi của đại lý AI - đánh giá phản hồi dựa trên các quy tắc có thể cấu hình như ảo giác, rò rỉ PII, tiêm nhiễm gợi ý và vi phạm quy trình Quy trình trước khi phản hồi đến người dùng."
 version: 0.2.1
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: librarian
 description: 用于语义书籍搜索的对话界面（图书馆员项目的配套技能）
+description_en: "Chat Interface for Semantic Book Searching (Companion to the Librarian Project Skill)"
+description_ar: "واجهة محادثة للبحث الدلالي عن الكتب (مهارة مصاحبة لمشروع أمين المكتبة)"
+description_ms: "Antara muka Sembang untuk carian buku semantik (Kemahiran iringan projek pustakawan)"
+description_vi: "Giao diện Trò chuyện dùng để tìm kiếm sách theo ngữ nghĩa (Kỹ năng đi kèm của dự án thư viện)"
 version: 0.15.0
 author: Nicholas Frota
 homepage: https://github.com/nonlinear/librarian

@@ -2,6 +2,10 @@
 name: swiftui-performance-audit
 description: |
   通过代码审查和架构审核和改进 SwiftUI 运行时性能。用于诊断 SwiftUI 应用程序中渲染缓慢、滚动卡顿、CPU/内存使用率高、视图更新过多或布局抖动的请求，并在仅进行代码审查不够时为用户运行的 Instruments 分析提供指导。
+description_en: "Improve SwiftUI runtime performance through code review and architecture audit. Use for requests to diagnose slow rendering, scroll jank, high CPU/memory usage, excessive view updates or layout thrashing in SwiftUI apps, and to guide users running Instruments profiling when code review alone is insufficient."
+description_ar: "تحسين أداء SwiftUI وقت التشغيل عبر مراجعة الكود والمعمارية وتحسينهما. تُستخدم لطلبات تشخيص بطء العرض أو تقطع التمرير أو ارتفاع استخدام CPU/الذاكرة أو تحديثات العرض المفرطة أو اهتزاز التخطيط في تطبيقات SwiftUI، ولإرشاد المستخدم في تحليل Instruments الذي يشغّله عندما لا تكفي مراجعة الكود وحدها."
+description_ms: "Tingkatkan prestasi masa jalan SwiftUI melalui semakan kod dan semakan seni bina serta penambahbaikan. Digunakan untuk permintaan mendiagnosis rendering perlahan, penatalan tersekat-sekat, penggunaan CPU/memori tinggi, kemas kini paparan berlebihan atau gegaran susun atur dalam aplikasi SwiftUI, dan memberi panduan analisis Instruments yang dijalankan oleh pengguna apabila semakan kod sahaja tidak mencukupi."
+description_vi: "Cải thiện hiệu năng runtime của SwiftUI thông qua đánh giá mã và kiểm tra kiến trúc. Dùng cho các yêu cầu chẩn đoán hiện tượng render chậm, cuộn bị giật, sử dụng CPU/bộ nhớ cao, cập nhật view quá nhiều hoặc layout rung lắc trong ứng dụng SwiftUI, và hướng dẫn người dùng phân tích bằng Instruments khi chỉ đánh giá mã là chưa đủ."
 
 ---
 

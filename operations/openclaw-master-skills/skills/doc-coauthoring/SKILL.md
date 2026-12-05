@@ -1,6 +1,10 @@
 ---
 name: doc-coauthoring
 description: Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.
+description_zh: "引导用户通过结构化工作流协作撰写文档。当用户想要编写文档、提案、技术规格、决策文档或类似结构化内容时使用。此工作流帮助用户高效传递上下文、通过迭代完善内容，并验证文档对读者有效。当用户提到编写文档、创建提案、起草规格或类似文档任务时触发。"
+description_ar: "إرشاد المستخدمين عبر سير عمل منظم للتأليف المشترك للوثائق. يُستخدم عندما يريد المستخدم كتابة وثائق أو مقترحات أو مواصفات تقنية أو وثائق قرارات أو محتوى منظم مشابه. يساعد سير العمل هذا المستخدمين على نقل السياق بكفاءة وتحسين المحتوى عبر التكرار والتحقق من أن الوثيقة تعمل للقراء. يُفعَّل عندما يذكر المستخدم كتابة الوثائق أو إنشاء المقترحات أو صياغة المواصفات أو مهام توثيق مشابهة."
+description_ms: "Pandu pengguna melalui aliran kerja berstruktur untuk menulis dokumentasi bersama. Gunakan apabila pengguna ingin menulis dokumentasi, cadangan, spesifikasi teknikal, dokumen keputusan atau kandungan berstruktur yang serupa. Aliran kerja ini membantu pengguna memindahkan konteks dengan cekap, memperhalus kandungan melalui lelaran dan mengesahkan dokumen berfungsi untuk pembaca. Picu apabila pengguna menyebut penulisan dokumen, mencipta cadangan, merangka spesifikasi atau tugasan dokumentasi yang serupa."
+description_vi: "Hướng dẫn người dùng qua quy trình làm việc có cấu trúc để đồng soạn tài liệu. Dùng khi người dùng muốn viết tài liệu, đề xuất, đặc tả kỹ thuật, tài liệu quyết định hoặc nội dung có cấu trúc tương tự. Quy trình này giúp người dùng chuyển giao ngữ cảnh hiệu quả, tinh chỉnh nội dung qua lặp lại và xác minh tài liệu hữu ích với người đọc. Kích hoạt khi người dùng nhắc đến viết tài liệu, tạo đề xuất, soạn đặc tả hoặc các tác vụ tài liệu tương tự."
 ---
 
 # Doc Co-Authoring Workflow

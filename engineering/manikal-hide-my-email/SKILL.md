@@ -1,6 +1,10 @@
 ---
 name: hide-my-email
 description: 从终端生成 Apple 隐藏我的电子邮件地址并复制到剪贴板。
+description_en: "Generate Apple Hide My Email Address from Terminal and copy to clipboard."
+description_ar: "قم بإنشاء Apple Hide My Email Address من المحطة الطرفية وانسخها إلى الحافظة."
+description_ms: "Jana alamat e-mel Apple Sembunyikan E-mel Saya dari terminal dan salin ke papan keratan."
+description_vi: "Tạo địa chỉ Apple Ẩn Email của tôi từ terminal và sao chép vào clipboard."
 version: "1.0.1"
 homepage: https://github.com/manikal/hide-my-email
 metadata:

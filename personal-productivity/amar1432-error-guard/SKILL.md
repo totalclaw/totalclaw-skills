@@ -7,6 +7,10 @@ description: |
   在实施或操作长时间运行的任务、子代理、基准测试时使用
   后台监控（例如 Moltbook、PNR 检查），或者当系统变得
   反应迟钝，需要立即恢复控制。
+description_en: "System safety and control-plane skill that prevents agent deadlocks and freezes. Provides non-LLM control commands to check task status, flush message queues, and cancel long-running work, enabling safe recovery without restarting the container. Use when implementing or operating long-running tasks, sub-agents, benchmark background monitoring (e.g. Moltbook, PNR checks), or when the system becomes unresponsive and needs immediate control recovery."
+description_ar: "مهارة أمان النظام ومستوى التحكم تمنع تجمّد الوكلاء وتعليقهم. توفّر أوامر تحكم غير تابعة لنماذج اللغة لفحص حالة المهام، وتحديث قوائم انتظار الرسائل، وإلغاء الأعمال طويلة التشغيل، والاستعادة الآمنة دون إعادة تشغيل الحاوية. تُستخدم عند تنفيذ أو تشغيل مهام طويلة التشغيل أو وكلاء فرعيين أو اختبارات معيارية مع مراقبة خلفية (مثل Moltbook وفحوصات PNR)، أو عندما يصبح النظام غير مستجيب ويحتاج إلى استعادة السيطرة فورًا."
+description_ms: "Kemahiran keselamatan dan satah kawalan sistem boleh menghalang agen daripada terperangkap dan membeku. Menyediakan arahan kawalan bukan LLM untuk menyemak status tugas, menyegarkan baris gilir mesej, membatalkan kerja yang berjalan lama, dan pulih dengan selamat tanpa memulakan semula kontena. Digunakan semasa melaksanakan atau mengendalikan tugas berjalan lama, sub-agen, penanda aras dengan pemantauan latar belakang (contohnya Moltbook, semakan PNR), atau apabila sistem menjadi tidak responsif dan kawalan perlu dipulihkan segera."
+description_vi: "Mặt phẳng kiểm soát và an toàn hệ thống Kỹ năng ngăn ngừa tác nhân bị khóa cứng và đóng băng. Cung cấp lệnh điều khiển không dùng LLM để kiểm tra trạng thái tác vụ, làm mới hàng đợi tin nhắn, hủy công việc chạy lâu, khôi phục an toàn mà không cần khởi động lại container. Dùng khi triển khai hoặc vận hành tác vụ chạy lâu, tác nhân con, giám sát nền kiểm thử chuẩn (ví dụ Moltbook, kiểm tra PNR), hoặc khi hệ thống trở nên phản hồi chậm và cần khôi phục kiểm soát ngay lập tức."
 
 ---
 

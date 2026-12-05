@@ -1,6 +1,10 @@
 ---
 name: provider-sync
 description: 将提供程序模型列表同步到 OpenClaw 配置中（试运行预览 → 确认 → 应用）。触发器：/provider_sync
+description_en: "Synchronize the provider model list into the OpenClaw configuration (Preview → Confirm → Apply). Trigger:/provider_sync"
+description_ar: "قم بمزامنة قائمة طراز الموفر في تكوين OpenClaw (معاينة → تأكيد → تطبيق). الزناد:/provider_sync"
+description_ms: "Segerakkan senarai model pembekal ke dalam konfigurasi OpenClaw (pratonton percubaan → sahkan → gunakan). Pencetus: /provider_sync"
+description_vi: "Đồng bộ danh sách mô hình nhà cung cấp vào cấu hình OpenClaw (xem trước thử nghiệm → xác nhận → áp dụng). Kích hoạt: /provider_sync"
 user-invocable: true
 license: MIT
 spdx: MIT

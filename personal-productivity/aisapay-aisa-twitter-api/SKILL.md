@@ -1,6 +1,10 @@
 ---
 name: Twitter Command Center (Search + Post)
 description: 实时搜索 X (Twitter)、提取相关帖子并立即发布推文/回复 - 非常适合社交聆听、参与和快速内容操作。
+description_en: "Search X (Twitter) in real time, pull relevant posts and instantly tweet/reply - perfect for social listening, engagement and quick content action."
+description_ar: "ابحث في X (Twitter) في الوقت الفعلي، واسحب المنشورات ذات الصلة وقم بالتغريد/الرد على الفور - وهو مثالي للاستماع الاجتماعي والمشاركة وإجراء المحتوى السريع."
+description_ms: "Cari X (Twitter) secara masa nyata, ekstrak siaran berkaitan dan segera siarkan tweet/balas - sesuai untuk pendengaran sosial, penglibatan dan tindakan kandungan pantas."
+description_vi: "Tìm kiếm X (Twitter) trong thời gian thực, trích xuất bài đăng liên quan và đăng tweet/trả lời ngay lập tức - lý tưởng cho lắng nghe mạng xã hội, tương tác và thao tác nội dung nhanh."
 homepage: https://openclaw.ai
 metadata: {"openclaw":{"emoji":"🐦","requires":{"bins":["curl","python3"],"env":["AISA_API_KEY"]},"primaryEnv":"AISA_API_KEY"}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: ts4
 description: Netsnek e.U. 的 TS4 命名空间TypeScript 测试框架。单元测试、快照测试、覆盖率报告和突变测试。
+description_en: "Netsnek e.U.'s TS4 namespace TypeScript testing framework. Unit testing, snapshot testing, coverage reporting, and mutation testing."
+description_ar: "إطار اختبار TypeScript لمساحة الاسم TS4 الخاص بشركة Netsnek e.U. اختبار الوحدة، واختبار اللقطة، وتقارير التغطية، واختبار الطفرة."
+description_ms: "Rangka kerja ujian TypeScript ruang nama TS4 oleh Netsnek e.U. Ujian unit, ujian petikan, laporan liputan dan ujian mutasi."
+description_vi: "Khung kiểm thử TypeScript không gian tên TS4 của Netsnek e.U. Kiểm thử đơn vị, kiểm thử ảnh chụp nhanh, báo cáo độ phủ và kiểm thử đột biến."
 user-invocable: true
 version: 0.1.0
 metadata:

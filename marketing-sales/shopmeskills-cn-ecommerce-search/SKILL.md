@@ -4,6 +4,10 @@ description: |
   搜索8个中国电子商务平台的产品：淘宝、天猫、京东、拼多多、1688、速卖通、抖音、小HS。
   零配置——无需 API 密钥。由 Shopme 统一产品数据库提供支持。
   当用户要求查找产品、通过 URL 或 ID 获取产品信息、搜索中国供应商或比较价格时使用。
+description_en: "Search products across 8 Chinese e-commerce platforms: Taobao, Tmall, JD, Pinduoduo, 1688, AliExpress, Douyin, and Xiaohongshu. Zero configuration—no API key required. Powered by the Shopme unified product database. Use when the user asks to find products, get product info by URL or ID, search Chinese suppliers, or compare prices."
+description_ar: "البحث عن المنتجات في 8 منصات تجارة إلكترونية صينية: Taobao وTmall وJD وPinduoduo و1688 وAliExpress وDouyin وXiaohongshu. بدون إعداد — لا حاجة لمفتاح API. مدعوم بقاعدة بيانات المنتجات الموحدة Shopme. يُستخدم عندما يطلب المستخدم العثور على منتجات أو الحصول على معلومات منتج عبر URL أو المعرّف أو البحث عن موردين صينيين أو مقارنة الأسعار."
+description_ms: "Cari produk daripada 8 platform e-dagang China: Taobao, Tmall, JD, Pinduoduo, 1688, AliExpress, Douyin, XiaoHS. Konfigurasi sifar—tiada kunci API diperlukan. Dikuasakan oleh pangkalan data produk bersatu Shopme. Gunakan apabila pengguna meminta untuk mencari produk, mendapatkan maklumat produk melalui URL atau ID, mencari pembekal China atau membandingkan harga."
+description_vi: "Tìm kiếm sản phẩm trên 8 nền tảng thương mại điện tử Trung Quốc: Taobao, Tmall, JD, Pinduoduo, 1688, AliExpress, Douyin, Xiaohongshu. Không cần cấu hình — không cần khóa API. Được hỗ trợ bởi cơ sở dữ liệu sản phẩm thống nhất của Shopme. Sử dụng khi người dùng yêu cầu tìm sản phẩm, lấy thông tin sản phẩm qua URL hoặc ID, tìm nhà cung cấp Trung Quốc hoặc so sánh giá."
 license: MIT
 metadata:
   author: shopme

@@ -2,6 +2,10 @@
 name: ipcam
 title: "IP Camera - RTSP & ONVIF Control"
 description: ONVIF PTZ 控制 + RTSP 捕获 + 摄像机发现。可与任何 ONVIF Profile S/T 相机配合使用。使用 TP-Link、海康威视、大华、Reolink、Amcrest、Axis 进行测试。
+description_en: "ONVIF PTZ control + RTSP capture + camera discovery. Works with any ONVIF Profile S/T camera. Tested with TP-Link, Hikvision, Dahua, Reolink, Amcrest, Axis."
+description_ar: "التحكم ONVIF PTZ + التقاط RTSP + اكتشاف الكاميرا. يعمل مع أي كاميرا ONVIF Profile S/T. تم اختباره مع TP-Link، وHikvision، وDahua، وReolink، وAmcrest، وAxis."
+description_ms: "Kawalan ONVIF PTZ + tangkapan RTSP + penemuan kamera. Boleh digunakan dengan mana-mana kamera ONVIF Profile S/T. Diuji dengan TP-Link, Hikvision, Dahua, Reolink, Amcrest, Axis."
+description_vi: "Điều khiển ONVIF PTZ + chụp RTSP + phát hiện camera. Dùng được với mọi camera ONVIF Profile S/T. Đã kiểm thử với TP-Link, Hikvision, Dahua, Reolink, Amcrest, Axis."
 metadata:
   openclaw:
     emoji: "📹"

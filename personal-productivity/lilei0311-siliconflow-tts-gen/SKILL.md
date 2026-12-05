@@ -1,6 +1,10 @@
 ---
 name: siliconflow-tts-gen
 description: 使用 SiliconFlow API (CosyVoice2) 进行文本转语音。支持多种语音、语言和方言。
+description_en: "Text-to-speech using SiliconFlow API (CosyVoice2). Supports multiple voices, languages ​​and dialects."
+description_ar: "تحويل النص إلى كلام باستخدام SiliconFlow API (CosyVoice2). يدعم تعدد الأصوات واللغات واللهجات."
+description_ms: "Gunakan SiliconFlow API (CosyVoice2) untuk penukaran teks kepada pertuturan. Menyokong pelbagai suara, bahasa dan dialek."
+description_vi: "Chuyển văn bản thành giọng nói bằng SiliconFlow API (CosyVoice2). Hỗ trợ nhiều giọng nói, ngôn ngữ và phương ngữ."
 env:
   - SILICONFLOW_API_KEY
 files:

@@ -1,6 +1,10 @@
 ---
 name: creator-alpha-feed
 description: 收集每日 AI 内容并对其进行排名，以实现以创作者为中心的发布工作流程。当用户要求人工智能主题搜寻、KOL 跟踪（尤其是 X/Twitter）、实用教程选择、行业更新或具有可配置模板和时间窗口的自动飞书/黑曜石简报推送时使用。
+description_en: "Collect and rank daily AI content for a creator-centric publishing process. Used when users request AI topic hunting, KOL tracking (especially X/Twitter), practical tutorial selection, industry updates, or automated Feishu/Obsidian briefing push with configurable templates and time windows."
+description_ar: "قم بجمع وتصنيف محتوى الذكاء الاصطناعي اليومي لعملية نشر تتمحور حول منشئ المحتوى. يتم استخدامه عندما يطلب المستخدمون البحث عن موضوعات الذكاء الاصطناعي، أو تتبع KOL (خاصة X/Twitter)، أو اختيار البرنامج التعليمي العملي، أو تحديثات الصناعة، أو دفع ملخص Feishu/Obsidian الآلي باستخدام قوالب قابلة للتكوين ونوافذ زمنية."
+description_ms: "Kumpul kandungan AI harian dan susun kedudukannya untuk penerbitan berpusatkan pencipta Aliran Kerja. Gunakan apabila pengguna meminta carian topik AI, pemantauan KOL (terutamanya X/Twitter), pemilihan tutorial praktikal, kemas kini industri atau tolakan taklimat Feishu/Obsidian automatik dengan templat dan tetingkap masa yang boleh dikonfigurasi."
+description_vi: "Thu thập nội dung AI hằng ngày và xếp hạng để phát hành lấy người sáng tạo làm trung tâm Quy trình trình. Dùng khi người dùng yêu cầu tìm kiếm chủ đề AI, theo dõi KOL (đặc biệt X/Twitter), chọn hướng dẫn thực tế, cập nhật ngành hoặc đẩy bản tin Feishu/Obsidian tự động với mẫu và khung thời gian có thể cấu hình."
 
 ---
 

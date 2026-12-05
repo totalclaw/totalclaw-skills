@@ -3,6 +3,10 @@ name: salute-speech
 description: |
   使用 Sber Salute Speech 异步 API 转录音频文件。
   俄罗斯首个 STT，支持 ru-RU、en-US、kk-KZ、ky-KG、uz-UZ。
+description_en: "Transcribe audio files with Sber Salute Speech asynchronous API. Russia's first STT, supporting ru-RU, en-US, kk-KZ, and ky-KG, uz-UZ."
+description_ar: "استخدم Sber Salute Speech لتحويل API إلى نص بشكل غير متزامن لملفات الصوت. أول STT روسي، يدعم ru-RU وen-US وkk-KZ وky-KG وuz-UZ."
+description_ms: "Transkripsikan fail audio menggunakan Sber Salute Speech API tak segerak. STT pertama Rusia, menyokong ru-RU, en-US, kk-KZ, ky-KG, uz-UZ."
+description_vi: "Phiên âm tệp âm thanh bằng API không đồng bộ Sber Salute Speech. STT đầu tiên của Nga, hỗ trợ ru-RU, en-US, kk-KZ, ky-KG, uz-UZ."
 metadata: { "openclaw": { "requires": { "bins": ["uv"], "env": ["SALUTE_AUTH_DATA"] }, "primaryEnv": "SALUTE_AUTH_DATA" } }
 ---
 

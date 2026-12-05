@@ -2,6 +2,10 @@
 name: kube-medic
 version: 1.0.1
 description: Kubernetes 集群分类和诊断 — 通过 kubectl 进行即时 AI 驱动的事件分类
+description_en: "Kubernetes cluster triage and diagnostics — instant AI-driven incident triage via kubectl"
+description_ar: "تصنيف وتشخيص عنقود Kubernetes — فرز فوري للحوادث مدعوم بالذكاء الاصطناعي عبر kubectl"
+description_ms: "Klasifikasi dan diagnosis Kluster Kubernetes — triaj insiden dipacu AI segera melalui kubectl"
+description_vi: "Phân loại và chẩn đoán Cụm Kubernetes — Phân loại sự cố tức thời do AI điều khiển qua kubectl"
 author: Anvil AI
 license: MIT
 tags:

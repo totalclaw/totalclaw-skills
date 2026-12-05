@@ -6,6 +6,10 @@ description: |
   径向塌陷，低张力）并通过生成有针对性的重新提示
   可配置的运算符。图像生成后运行以诊断和改进
   成分质量。
+description_en: "Measure composition structure in AI-generated images with the Visual Thinking Lens (VTL) framework. Detects default-mode bias (center lock, radial collapse, low tension) and improves composition by generating targeted re-prompts with configurable operators. Run after image generation to diagnose and improve composition quality."
+description_ar: "استخدم إطار Visual Thinking Lens (VTL) لقياس بنية التركيب في الصور المولّدة بالذكاء الاصطناعي. اكتشف تحيز النمط الافتراضي (القفل المركزي، الانهيار الشعاعي، التوتر المنخفض) وأعد التوجيه المستهدف عبر مشغّلات قابلة للتكوين. شغّله بعد توليد الصورة لتشخيص جودة التركيب وتحسينها."
+description_ms: "Gunakan rangka kerja Visual Thinking Lens (VTL) untuk mengukur struktur komposisi dalam imej yang dijana AI. Kesan sisihan mod lalai (kunci tengah, keruntuhan jejari, ketegangan rendah) dan jalankan semula dengan gesaan bersasar melalui pengendali boleh konfigurasi. Jalankan selepas penjanaan imej untuk mendiagnosis dan menambah baik kualiti komposisi."
+description_vi: "Sử dụng khung Visual Thinking Lens (VTL) để đo cấu trúc thành phần trong hình ảnh do AI tạo. Phát hiện thiên lệch mẫu mặc định (khóa tâm, sụp đổ xuyên tâm, độ căng thấp) và cải thiện bằng cách tạo lại lời nhắc có mục tiêu với các toán tử cấu hình được. Chạy sau khi tạo hình ảnh để chẩn đoán và cải thiện chất lượng thành phần."
 metadata:
   openclaw:
     emoji: "🎛️"

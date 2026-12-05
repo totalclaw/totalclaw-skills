@@ -2,6 +2,10 @@
 name: browser-automation
 description: |
   使用 MCP 协议通过 AI 控制 Chrome 浏览器。当用户想要自动执行浏览器任务、截取屏幕截图、填写表单、单击元素、导航页面、搜索浏览历史记录、管理书签或执行任何基于浏览器的自动化时使用。适用于您现有的 Chrome 浏览器和登录会话。
+description_en: "Control the Chrome browser via AI using the MCP protocol. Use when users want to automate browser tasks, capture screenshots, fill out forms, click elements, navigate pages, search browsing history, manage bookmarks, or perform any browser-based automation. Works with your existing Chrome browser and login sessions."
+description_ar: "التحكم في متصفح Chrome بالذكاء الاصطناعي باستخدام بروتوكول MCP. يُستخدم عندما يريد المستخدم أتمتة مهام المتصفح أو التقاط لقطات شاشة أو ملء نماذج أو النقر على عناصر أو التنقل بين الصفحات أو البحث في سجل التصفح أو إدارة الإشارات المرجعية أو تنفيذ أي أتمتة قائمة على المتصفح. مناسب لمتصفح Chrome الحالي وجلسات تسجيل الدخول."
+description_ms: "Kawal pelayar Chrome melalui AI menggunakan protokol MCP. Gunakan apabila pengguna ingin mengautomasikan tugas pelayar, mengambil tangkapan skrin, mengisi borang, mengklik elemen, menavigasi halaman, mencari sejarah pelayaran, mengurus penanda buku atau melakukan sebarang automasi berasaskan pelayar. Sesuai dengan pelayar Chrome sedia ada dan Sesi log masuk anda."
+description_vi: "Sử dụng giao thức MCP để điều khiển trình duyệt Chrome bằng AI. Dùng khi người dùng muốn tự động hóa tác vụ trình duyệt, chụp ảnh màn hình, điền biểu mẫu, nhấp phần tử, điều hướng trang, tìm kiếm lịch sử duyệt web, quản lý dấu trang hoặc thực hiện bất kỳ tự động hóa dựa trên trình duyệt nào. Phù hợp với trình duyệt Chrome và Phiên đăng nhập hiện có của bạn."
 
 ---
 

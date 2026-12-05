@@ -2,6 +2,14 @@
 name: comms-md
 description: |
   创建 COMMS.md — 一个结构化、可查询的文档，表达某人与人类和代理的通信偏好。在以下情况下使用：(1) 有人想要阐明他们的沟通方式（风格、渠道、节奏、语气），(2) 有人想要一份其他人的代理在联系之前可以阅读的文档，(3) 有人说“comms.md”或询问沟通偏好文档。
+description_en: >-
+  Create COMMS.md — a structured, queryable document expressing a person's communication preferences with humans and agents. Use when: (1) someone wants to articulate how they communicate (style, channels, cadence, tone), (2) someone wants a document that other people's agents can read before contacting them, (3) someone says "comms.md" or asks about a communication preferences document.
+description_ar: >-
+  إنشاء COMMS.md — مستند منظم وقابل للاستعلام يعبّر عن تفضيلات تواصل شخص ما مع البشر والوكلاء. يُستخدم في الحالات التالية: (1) يريد شخص توضيح طريقة تواصله (الأسلوب والقنوات والإيقاع والنبرة)، (2) يريد شخص مستندًا يمكن لوكلاء الآخرين قراءته قبل التواصل، (3) يقول شخص "comms.md" أو يسأل عن مستند تفضيلات التواصل.
+description_ms: >-
+  Cipta COMMS.md — dokumen berstruktur yang boleh dipertanyakan yang menyatakan keutamaan komunikasi seseorang dengan manusia dan ejen. Digunakan apabila: (1) seseorang ingin menjelaskan cara komunikasi mereka (gaya, saluran, rentak, nada), (2) seseorang ingin dokumen yang boleh dibaca oleh ejen orang lain sebelum menghubungi, (3) seseorang menyebut "comms.md" atau bertanya tentang dokumen keutamaan komunikasi.
+description_vi: >-
+  Tạo COMMS.md — một tài liệu có cấu trúc, có thể truy vấn thể hiện sở thích giao tiếp của một người với con người và tác nhân. Dùng khi: (1) ai đó muốn làm rõ cách họ giao tiếp (phong cách, kênh, nhịp độ, giọng điệu), (2) ai đó muốn một tài liệu để tác nhân của người khác đọc trước khi liên hệ, (3) ai đó nói "comms.md" hoặc hỏi về tài liệu sở thích giao tiếp.
 metadata:
   openclaw:
     version: "1.0.0"

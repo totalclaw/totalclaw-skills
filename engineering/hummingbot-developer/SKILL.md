@@ -2,6 +2,10 @@
 name: hummingbot-developer
 description: |
   从源代码运行 Hummingbot 和 Gateway、构建轮子和 Docker 映像以及针对从源代码运行的 Hummingbot API 进行测试的开发人员技能。当开发人员想要在本地构建、运行或测试 Hummingbot 组件时，请使用此技能。
+description_en: "Developer skill for running Hummingbot and Gateway from source, building wheels and Docker images, and testing against a Hummingbot API running from source. Use when a developer wants to build, run, or test Hummingbot components locally."
+description_ar: "مهارة مطور لتشغيل Hummingbot وGateway من الكود المصدري، بناء العجلات وصور Docker والاختبار مقابل Hummingbot API الذي يعمل من الكود المصدري. استخدم هذه المهارة عندما يريد المطور بناء أو تشغيل أو اختبار مكونات Hummingbot محليًا."
+description_ms: "Pembangun Kemahiran untuk menjalankan Hummingbot dan Gateway daripada kod sumber, membina wheel dan imej Docker serta menguji terhadap Hummingbot API yang dijalankan daripada kod sumber. Gunakan Kemahiran ini apabila pembangun ingin membina, menjalankan atau menguji komponen Hummingbot secara setempat."
+description_vi: "Kỹ năng dành cho nhà phát triển chạy Hummingbot và Gateway từ mã nguồn, build wheel và Docker image, kiểm thử Hummingbot API chạy từ mã nguồn. Dùng Kỹ năng này khi nhà phát triển muốn build, chạy hoặc kiểm thử cục bộ các thành phần Hummingbot."
 metadata:
   author: hummingbot
 commands:

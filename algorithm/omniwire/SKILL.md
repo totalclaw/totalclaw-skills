@@ -2,6 +2,10 @@
 name: omniwire
 version: 3.5.0
 description: AI 代理群的基础设施层 — 88 个 MCP 工具，用于网格控制、A2A 协议、OmniMesh VPN、Cyber​​Sync、网络抓取、防火墙管理、浏览器自动化等。执行时间约为 80 毫秒。
+description_en: "Infrastructure layer for the AI Agent Swarm — 88 MCP tools for mesh control, A2A protocols, OmniMesh VPN, CyberSync, web scraping, firewall management, browser automation, and more. Execution time is approximately 80 milliseconds."
+description_ar: "طبقة البنية التحتية لـ AI Agent Swarm — 88 أداة MCP للتحكم في الشبكة، وبروتوكولات A2A، وOmniMesh VPN، وCyberSync، واستخراج الويب، وإدارة جدار الحماية، وأتمتة المتصفح، والمزيد. وقت التنفيذ حوالي 80 مللي ثانية."
+description_ms: "Lapisan infrastruktur untuk kumpulan ejen AI — 88 alat MCP untuk kawalan grid, protokol A2A, OmniMesh VPN, CyberSync, pengikisan web, pengurusan tembok api, automasi pelayar dan banyak lagi. Masa pelaksanaan kira-kira 80 ms."
+description_vi: "Lớp hạ tầng cho bầy tác nhân AI — 88 công cụ MCP cho điều khiển lưới, giao thức A2A, VPN OmniMesh, CyberSync, thu thập dữ liệu web, quản lý tường lửa, tự động hóa trình duyệt, v.v. Thời gian thực thi khoảng 80 ms."
 tags: [infrastructure, mesh, ssh, devops, servers, docker, remote, mcp, vpn, wireguard, a2a, cybersync, firewall, scraping, browser, security, arm, monitoring, latest]
 author: VoidChecksum
 homepage: https://github.com/VoidChecksum/omniwire

@@ -5,6 +5,10 @@ description: |
   （\`\`\`美人鱼...\`\`\`）并想要将它们可视化。支持：流程图、状态图、序列图、类图、ER 图。
   特点：超快（100+图表<500ms）、零DOM依赖、15个内置主题、Shiki主题兼容性。
   完美适用于：电报消息、终端输出、Web 界面、CLI 工具。
+description_en: "Ntlx Beautiful Mermaid skill for structured, reliable execution of this type of task."
+description_ar: "مهارة Ntlx Beautiful Mermaid تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Ntlx Beautiful Mermaid untuk pelaksanaan tugas jenis ini secara berstruktur dan boleh dipercayai."
+description_vi: "Kỹ năng Ntlx Beautiful Mermaid để thực thi có cấu trúc, đáng tin cậy loại tác vụ này."
 
 ---
 

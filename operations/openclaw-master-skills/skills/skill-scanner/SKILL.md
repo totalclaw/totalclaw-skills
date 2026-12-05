@@ -1,6 +1,10 @@
 ---
 name: skill-scanner
 description: Scan Clawdbot and MCP skills for malware, spyware, crypto-miners, and malicious code patterns before you install them. Security audit tool that detects data exfiltration, system modification attempts, backdoors, and obfuscation techniques.
+description_zh: "在安装 Clawdbot 和 MCP 技能之前，扫描其中是否存在恶意软件、间谍软件、加密货币挖矿程序和恶意代码模式。安全审计工具，可检测数据外泄、系统修改尝试、后门和混淆技术。"
+description_ar: "افحص مهارات Clawdbot وMCP بحثًا عن البرمجيات الخبيثة وبرامج التجسس ومعدّنات العملات المشفرة وأنماط الكود الضار قبل تثبيتها. أداة تدقيق أمني تكتشف تسريب البيانات ومحاولات تعديل النظام والأبواب الخلفية وتقنيات التمويه."
+description_ms: "Imbas kemahiran Clawdbot dan MCP untuk perisian hasad, perisian pengintip, pelombong kripto dan corak kod berniat jahat sebelum anda memasangnya. Alat audit keselamatan yang mengesan eksfiltrasi data, cubaan pengubahsuaian sistem, pintu belakang dan teknik pengaburan."
+description_vi: "Quét skill Clawdbot và MCP để tìm malware, spyware, crypto-miner và các mẫu mã độc trước khi cài đặt. Công cụ kiểm tra bảo mật phát hiện rò rỉ dữ liệu, nỗ lực sửa đổi hệ thống, backdoor và kỹ thuật làm rối mã."
 ---
 
 # Skill Scanner

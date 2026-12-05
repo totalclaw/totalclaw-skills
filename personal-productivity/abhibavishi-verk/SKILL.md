@@ -1,6 +1,10 @@
 ---
 name: verk
 description: 在 Verk（人工智能驱动的任务管理）中管理任务、项目和工作流程。创建、更新、分配和跟踪任务。添加评论、更改状态、列出自动化流程。
+description_en: "Manage tasks, projects, and processes in Verk, AI-powered task management. Create, update, assign and track tasks. Add comments, change status, list automated processes."
+description_ar: "إدارة المهام والمشاريع والعمليات في Verk، إدارة المهام المدعومة بالذكاء الاصطناعي. إنشاء وتحديث وتعيين وتتبع المهام. إضافة تعليقات، تغيير الحالة، قائمة العمليات الآلية."
+description_ms: "Urus tugas, projek dan Aliran Kerja dalam Verk (pengurusan tugas dipacu AI). Cipta, kemas kini, tetapkan dan jejak tugas. Tambah komen, tukar status, senaraikan aliran automasi."
+description_vi: "Quản lý tác vụ, dự án và Quy trình trình trong Verk (quản lý tác vụ do AI điều khiển). Tạo, cập nhật, gán và theo dõi tác vụ. Thêm bình luận, thay đổi trạng thái, liệt kê quy trình tự động hóa."
 metadata:
   openclaw:
     emoji: "⚡"

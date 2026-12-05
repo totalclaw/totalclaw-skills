@@ -1,6 +1,10 @@
 ---
 name: m3u8-downloader
 description: 使用并行下载下载加密的 m3u8/HLS 视频。在给定 m3u8 URL 时使用来下载视频，尤其是使用 AES-128 加密的 HLS 流。
+description_en: "Download encrypted m3u8/HLS videos using parallel downloads. Use m3u8 URL when given to download videos, especially HLS streams encrypted with AES-128."
+description_ar: "قم بتنزيل مقاطع فيديو m3u8/HLS المشفرة باستخدام التنزيلات المتوازية. استخدم m3u8 URL عندما يُتاح لك تنزيل مقاطع الفيديو، وخاصة تدفقات HLS المشفرة باستخدام AES-128."
+description_ms: "Muat turun video m3u8/HLS tersulit menggunakan muat turun selari. Digunakan apabila diberi URL m3u8 untuk memuat turun video, terutamanya strim HLS yang disulitkan dengan AES-128."
+description_vi: "Tải video m3u8/HLS được mã hóa bằng tải song song. Dùng khi có URL m3u8 để tải video, đặc biệt là luồng HLS mã hóa AES-128."
 
 ---
 

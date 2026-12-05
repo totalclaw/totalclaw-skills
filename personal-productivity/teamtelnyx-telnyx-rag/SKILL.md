@@ -1,6 +1,10 @@
 ---
 name: telnyx-rag
 description: 使用 Telnyx 存储 + AI 嵌入对工作区文件进行语义搜索和问答。索引您的记忆、知识和技能，以进行自然语言检索和人工智能驱动的答案。
+description_en: "Semantic search and Q&A on Workspace files using Telnyx storage + AI embedding. Index your Memory, knowledge, and Skill for natural language retrieval and AI-driven answers."
+description_ar: "البحث الدلالي والأسئلة والأجوبة على ملفات مساحة العمل باستخدام تخزين Telnyx + تضمين الذكاء الاصطناعي. قم بفهرسة الذاكرة ومعرفتك ومهارة لاسترجاع اللغة الطبيعية والإجابات المستندة إلى الذكاء الاصطناعي."
+description_ms: "Gunakan storan Telnyx + pembenaman AI untuk carian semantik dan soal jawab bagi fail Ruang Kerja. Indeks Memori, pengetahuan dan Kemahiran anda untuk pengambilan bahasa semula jadi dan jawapan dipacu AI."
+description_vi: "Tìm kiếm ngữ nghĩa và hỏi đáp trên tệp Không gian làm việc bằng Telnyx Storage + AI embeddings. Lập chỉ mục Bộ nhớ, kiến thức và Kỹ năng của bạn để truy xuất bằng ngôn ngữ tự nhiên và câu trả lời do AI điều khiển."
 metadata: {"openclaw":{"emoji":"🧠","requires":{"bins":["python3"],"env":["TELNYX_API_KEY"]},"primaryEnv":"TELNYX_API_KEY"}}
 ---
 

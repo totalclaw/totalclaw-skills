@@ -1,6 +1,10 @@
 ---
 name: crypto-self-learning
 description: 加密货币交易自学习系统。记录完整背景（指标、市场状况）的交易，分析盈利/亏损模式，并自动更新交易规则。用于记录交易、分析绩效、识别有效/失败的方法，并不断提高交易准确性。
+description_en: "Self-learning system for cryptocurrency trading. Record transactions with full context (indicators, market conditions), analyze profit/loss patterns, and automatically update trading rules. Used to record transactions, analyze performance, identify working/failing methods, and continually improve transaction accuracy."
+description_ar: "نظام التعلم الذاتي لتداول العملات المشفرة. قم بتسجيل المعاملات بسياق كامل (المؤشرات، وظروف السوق)، وتحليل أنماط الربح/الخسارة، وتحديث قواعد التداول تلقائيًا. يستخدم لتسجيل المعاملات، وتحليل الأداء، وتحديد أساليب العمل/الفاشلة، والتحسين المستمر لدقة المعاملات."
+description_ms: "Sistem pembelajaran kendiri dagangan mata wang kripto. Rekod dagangan dengan konteks penuh (penunjuk, keadaan pasaran), analisis corak untung/rugi dan kemas kini peraturan dagangan secara automatik. Untuk merekod dagangan, menganalisis prestasi, mengenal pasti kaedah berkesan/gagal dan terus meningkatkan ketepatan dagangan."
+description_vi: "Hệ thống tự học giao dịch tiền mã hóa. Ghi lại các giao dịch với đầy đủ bối cảnh (chỉ báo, điều kiện thị trường), phân tích mô hình lãi/lỗ và tự động cập nhật quy tắc giao dịch. Dùng để ghi giao dịch, phân tích hiệu suất, nhận diện phương pháp hiệu quả/thất bại và không ngừng nâng cao độ chính xác giao dịch."
 metadata: {"openclaw":{"emoji":"🧠","requires":{"bins":["jq","python3"]}}}
 ---
 

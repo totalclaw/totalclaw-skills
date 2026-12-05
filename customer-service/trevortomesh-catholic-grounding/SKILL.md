@@ -1,6 +1,10 @@
 ---
 name: catholic-grounding
 description: 帮助准确和尊重地回答有关天主教的问题（教义问答优先）。提供结构化响应格式、带有 CCC 参考文献的常见主题图以及简短的祈祷/参考片段。当用户询问天主教教义、天主教实践、圣礼、道德神学基础知识或想要天主教友好的语气指南时使用。
+description_en: "Help answer questions about Catholicism accurately and respectfully (catechism first). Provides a structured response format, common topic maps with CCC references, and short prayer/reference snippets. Use when users ask about Catholic doctrine, Catholic practice, sacraments, basics of moral theology or want a Catholic-friendly tone guide."
+description_ar: "ساعد في الإجابة على الأسئلة حول الكاثوليكية بدقة واحترام (التعليم المسيحي أولاً). يوفر تنسيق استجابة منظم، وخرائط موضوعات شائعة مع مراجع CCC، ومقتطفات قصيرة من الصلاة/المرجع. يُستخدم عندما يسأل المستخدمون عن العقيدة الكاثوليكية، أو الممارسة الكاثوليكية، أو الأسرار المقدسة، أو أساسيات اللاهوت الأخلاقي، أو يريدون دليلًا للنغمة الكاثوليكية."
+description_ms: "Bantu menjawab soalan tentang Katolik dengan tepat dan hormat (katekismus diutamakan). Menyediakan format respons berstruktur, peta topik biasa dengan rujukan CCC dan petikan doa/rujukan ringkas. Digunakan apabila pengguna bertanya tentang ajaran Katolik, amalan Katolik, sakramen, asas teologi moral atau mahukan panduan nada mesra Katolik."
+description_vi: "Giúp trả lời các câu hỏi về Công giáo một cách chính xác và tôn trọng (ưu tiên sách giáo lý). Cung cấp định dạng phản hồi có cấu trúc, sơ đồ chủ đề phổ biến kèm tham chiếu CCC và đoạn kinh nguyện/tham khảo ngắn. Dùng khi người dùng hỏi về giáo lý Công giáo, thực hành Công giáo, bí tích, kiến thức cơ bản về thần học luân lý hoặc muốn hướng dẫn giọng điệu thân thiện với Công giáo."
 
 ---
 

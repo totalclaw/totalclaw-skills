@@ -1,6 +1,10 @@
 ---
 name: agentbench
 description: 在 40 个实际任务中对您的 OpenClaw 代理进行基准测试。测试文件创建、研究、数据分析、多步骤工作流程、内存、错误处理和工具效率。不是编码基准 - 衡量您的代理设置和配置。
+description_en: "Benchmark your OpenClaw agent on 40 real-world tasks. Test file creation, research, data analysis, multi-step Workflow processes, memory, error handling and tool efficiency. Not a coding benchmark - measure against your proxy Settings and configuration."
+description_ar: "قم بقياس وكيل OpenClaw الخاص بك في 40 مهمة في العالم الحقيقي. إنشاء ملف الاختبار والبحث وتحليل البيانات وعمليات سير العمل متعددة الخطوات والذاكرة ومعالجة الأخطاء وكفاءة الأداة. ليس معيارًا للترميز - قم بالقياس وفقًا لوكيلك الإعدادات والتكوين."
+description_ms: "Penanda aras ejen OpenClaw anda merentas 40 tugasan sebenar. Uji penciptaan fail, penyelidikan, analisis data, aliran kerja berbilang langkah, memori, pengendalian ralat dan kecekapan alat. Bukan penanda aras pengekodan - mengukur Tetapan dan konfigurasi ejen anda."
+description_vi: "Đánh giá hiệu năng tác nhân OpenClaw của bạn trên 40 nhiệm vụ thực tế. Kiểm tra việc tạo tệp, nghiên cứu, phân tích dữ liệu, quy trình nhiều bước Quy trình, bộ nhớ, xử lý lỗi và hiệu quả công cụ. Không phải đánh giá mã - đo lường Cài đặt và cấu hình tác nhân của bạn."
 homepage: https://www.agentbench.app
 metadata: { "openclaw": { "emoji": "📊", "requires": { "bins": ["jq", "bash", "python3"] } } }
 ---

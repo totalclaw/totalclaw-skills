@@ -2,6 +2,14 @@
 name: goalgetter
 description: |
   通过简单的 Markdown 文件进行任务和目标管理。通过连续跟踪创建、跟踪和完成任务和目标。将数据存储在 ~/.openclaw/goalgetter/ 中。触发器：“添加任务”、“新目标”、“任务完成”、“显示任务”、“目标连胜”、“完成任务”。
+description_en: >-
+  Task and goal management through a simple Markdown file. Create, track, and complete tasks and goals with continuous tracking. Stores data in ~/.openclaw/goalgetter/. Triggers: "add task", "new goal", "task done", "show tasks", "goal streak", "complete task".
+description_ar: >-
+  إدارة المهام والأهداف عبر ملف Markdown بسيط. أنشئ المهام والأهداف وتتبعها وأكملها بتتبع مستمر. خزّن البيانات في ~/.openclaw/goalgetter/. المشغلات: "إضافة مهمة" و"هدف جديد" و"إنجاز المهمة" و"عرض المهام" و"سلسلة الأهداف" و"إكمال المهمة".
+description_ms: >-
+  Pengurusan tugas dan matlamat melalui fail Markdown yang ringkas. Cipta, jejak dan selesaikan tugas serta matlamat secara berterusan. Simpan data dalam ~/.openclaw/goalgetter/. Pencetus: "tambah tugas", "matlamat baharu", "tugas selesai", "tunjuk tugas", "streak matlamat", "selesai tugas".
+description_vi: >-
+  Quản lý tác vụ và mục tiêu thông qua tệp Markdown đơn giản. Tạo, theo dõi và hoàn thành tác vụ và mục tiêu với theo dõi liên tục. Lưu trữ dữ liệu trong ~/.openclaw/goalgetter/. Trình kích hoạt: "thêm tác vụ", "mục tiêu mới", "hoàn thành tác vụ", "hiển thị tác vụ", "chuỗi mục tiêu", "hoàn thành nhiệm vụ".
 author: DevSef
 version: 1.0.0
 tags: [tasks, goals, productivity, habits, streaks, markdown]

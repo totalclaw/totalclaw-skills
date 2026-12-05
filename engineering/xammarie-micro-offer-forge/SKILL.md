@@ -1,6 +1,10 @@
 ---
 name: micro-offer-forge
 description: 将工作流程、技能或能力转化为可销售的微型产品，并具有定位、定价、包装和发布资产。
+description_en: "Convert Workflow processes, Skill or capabilities into marketable micro-products with positioning, pricing, packaging and launch assets."
+description_ar: "قم بتحويل عمليات سير العمل أو مهارة أو القدرات إلى منتجات صغيرة قابلة للتسويق مع تحديد المواقع والتسعير والتعبئة وأصول الإطلاق."
+description_ms: "Tukar Aliran Kerja proses, Kemahiran atau keupayaan kepada produk mikro yang boleh dijual, dengan kedudukan, harga, pembungkusan dan aset pelancaran."
+description_vi: "Chuyển quy trình, Kỹ năng hoặc năng lực thành sản phẩm siêu nhỏ có thể bán được, với định vị, định giá, đóng gói và tài sản phát hành."
 
 ---
 

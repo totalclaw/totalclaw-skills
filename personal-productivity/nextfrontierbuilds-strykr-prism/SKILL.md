@@ -1,6 +1,10 @@
 ---
 name: strykr-prism
 description: 适用于 AI 代理的实时金融数据 API。股票、加密货币、外汇、ETF。 120 多个端点。 Alpha Vantage 的替代方案是 CoinGecko。与克劳德，光标一起工作。
+description_en: "Real-time financial data for AI agents API. Stocks, Cryptocurrencies, Forex, ETFs. 120+ endpoints. An alternative to Alpha Vantage is CoinGecko. Working with Claude, the cursor."
+description_ar: "البيانات المالية في الوقت الفعلي لوكلاء الذكاء الاصطناعي API. الأسهم، العملات المشفرة، الفوركس، صناديق الاستثمار المتداولة. أكثر من 120 نقطة نهاية. البديل لـ Alpha Vantage هو CoinGecko. العمل مع كلود، المؤشر."
+description_ms: "API data kewangan masa nyata untuk ejen AI. Saham, kripto, forex, ETF. Lebih 120 titik akhir. Alternatif kepada Alpha Vantage ialah CoinGecko. Berfungsi dengan Claude, Cursor."
+description_vi: "Dữ liệu tài chính thời gian thực API cho AI agent. Cổ phiếu, tiền mã hóa, ngoại hối, ETF. Hơn 120 điểm cuối. Thay thế Giải pháp cho Alpha Vantage là CoinGecko. Hoạt động với Claude, Cursor."
 version: 1.1.1
 keywords: finance-api, market-data, stock-api, crypto-api, trading-bot, real-time-data, alpha-vantage-alternative, polygon-alternative, coingecko-alternative, ai-trading, fintech, defi, ai, ai-agent, ai-coding, llm, cursor, claude, claude-code, gpt, copilot, mcp, langchain, vibe-coding, agentic, openclaw
 ---

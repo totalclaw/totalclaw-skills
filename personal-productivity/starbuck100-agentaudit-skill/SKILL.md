@@ -1,6 +1,10 @@
 ---
 name: agentaudit-skill
 description: 自动安全门，在安装前根据漏洞数据库检查软件包。在任何 npm install、pip install、yarn add 或包管理器操作之前使用。
+description_en: "Automatic security gate that checks software packages against a vulnerability database before installation. Use before any npm install, pip install, yarn add, or package manager operation."
+description_ar: "بوابة أمان تلقائية تقوم بفحص حزم البرامج ومقارنتها بقاعدة بيانات الثغرات الأمنية قبل التثبيت. استخدمه قبل أي تثبيت npm أو تثبيت النقطة أو إضافة الغزل أو عملية مدير الحزم."
+description_ms: "Gerbang keselamatan automatik yang menyemak pakej terhadap pangkalan data kerentanan sebelum pemasangan. Gunakan sebelum sebarang npm install, pip install, yarn add atau operasi pengurus pakej."
+description_vi: "Cổng an toàn tự động, kiểm tra gói phần mềm dựa trên cơ sở dữ liệu lỗ hổng trước khi cài đặt. Sử dụng trước bất kỳ lệnh npm install, pip install, yarn add hoặc thao tác trình quản lý gói nào."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: comfyui-request
 description: 向 ComfyUI 发送工作流请求并返回图像结果。
+description_en: "Sends a Workflow request to ComfyUI and returns the image result."
+description_ar: "يرسل طلب سير العمل إلى ComfyUI ويعيد نتيجة الصورة."
+description_ms: "Hantar permintaan Aliran Kerja ke ComfyUI dan kembalikan hasil imej."
+description_vi: "Gửi yêu cầu Quy trình tới ComfyUI và trả về kết quả hình ảnh."
 metadata: {"clawdbot":{"emoji":"🧩","requires":{"bins":["node","curl"]},"entry":"bin/cli.js"}}
 ---
 

@@ -2,6 +2,10 @@
 name: ad-ready
 description: |
   使用 ComfyDeploy 上的 Ad-Ready 管道从产品 URL 生成专业的广告图像。当用户想要通过提供 URL 来为任何产品创建广告时使用，还可以选择提供品牌简介（70 多个品牌）和漏斗阶段定位。支持模特/达人融合、品牌感知创意方向、多格式输出。与 Morpheus（手动时尚摄影）不同，Ad-Ready 是 URL 驱动、品牌智能和漏斗阶段感知的。
+description_en: "Generate professional ad images from product URL using the Ad-Ready pipeline on ComfyDeploy. Use when the user wants to create ads for any product by providing a URL, optionally with a brand brief (70+ brands) and funnel-stage targeting. Supports model/creator fusion, brand-aware creative direction, and multi-format output. Unlike Morpheus (manual fashion photography), Ad-Ready is URL-driven, brand-intelligent, and funnel-stage aware."
+description_ar: "استخدم خط Ad-Ready على ComfyDeploy لتوليد صور إعلانية احترافية من URL المنتج. استخدمه عندما يريد المستخدم إنشاء إعلان لأي منتج عبر تقديم URL، مع إمكانية تقديم موجز علامة تجارية (أكثر من 70 علامة) واستهداف مرحلة القمع. يدعم دمج العارضين/المؤثرين، والتوجيه الإبداعي الواعي بالعلامة التجارية، والمخرجات متعددة التنسيقات. على عكس Morpheus (تصوير أزياء يدوي)، فإن Ad-Ready مدفوع بـ URL وذكي في العلامة التجارية وواعٍ بمرحلة القمع."
+description_ms: "Hasilkan imej iklan profesional daripada produk URL menggunakan saluran Ad-Ready di ComfyDeploy. Gunakan apabila pengguna ingin mencipta iklan untuk mana-mana produk dengan menyediakan URL, dan pilihan untuk menyediakan profil jenama (lebih 70 jenama) serta kedudukan peringkat funnel. Menyokong gabungan model/influencer, arah kreatif peka jenama dan output berbilang format. Berbeza daripada Morpheus (fotografi fesyen manual), Ad-Ready dipacu URL, pintar jenama dan peka peringkat funnel."
+description_vi: "Tạo hình ảnh quảng cáo chuyên nghiệp từ sản phẩm URL bằng quy trình Ad-Ready trên ComfyDeploy. Dùng khi người dùng muốn tạo quảng cáo cho bất kỳ sản phẩm nào bằng cách cung cấp URL, tùy chọn kèm hồ sơ thương hiệu (hơn 70 thương hiệu) và định vị giai đoạn phễu. Hỗ trợ tích hợp người mẫu/KOL, định hướng sáng tạo nhận biết thương hiệu, đầu ra đa định dạng. Khác với Morpheus (nhiếp ảnh thời trang thủ công), Ad-Ready được điều khiển bởi URL, thông minh về thương hiệu và nhận biết giai đoạn phễu."
 
 ---
 

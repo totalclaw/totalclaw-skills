@@ -2,6 +2,14 @@
 name: clawface
 description: |
   AI 代理的浮动头像小部件显示情感、动作和视觉效果。给你的 OpenClaw 一个面孔！当用户需要视觉反馈、浮动状态窗口或在工作时查看座席情绪时使用。触发“显示头像”、“uruchom 头像”、“pokaż 头像”、“代理脸部”、“视觉反馈”。
+description_en: >-
+  Floating avatar widget for AI agents that displays emotions, actions, and visual effects. Give your OpenClaw a face! Use when the user needs visual feedback, a floating status window, or to see agent emotions while working. Triggers "show avatar", "uruchom avatar", "pokaż avatar", "agent face", "visual feedback".
+description_ar: >-
+  أداة صورة رمزية عائمة لوكلاء الذكاء الاصطناعي تعرض المشاعر والأفعال والتأثيرات البصرية. امنح OpenClaw وجهًا! يُستخدم عندما يحتاج المستخدم إلى تغذية راجعة بصرية أو نافذة حالة عائمة أو رؤية مشاعر الوكيل أثناء العمل. محفزات "إظهار الصورة الرمزية" و"uruchom avatar" و"pokaż avatar" و"وجه الوكيل" و"تغذية راجعة بصرية".
+description_ms: >-
+  Widget avatar terapung untuk ejen AI yang memaparkan emosi, tindakan dan kesan visual. Beri OpenClaw anda wajah! Gunakan apabila pengguna memerlukan maklum balas visual, tetingkap status terapung atau melihat emosi ejen semasa bekerja. Pencetus "tunjuk avatar", "uruchom avatar", "pokaż avatar", "wajah ejen", "maklum balas visual".
+description_vi: >-
+  Tiện ích hình đại diện nổi cho tác nhân AI hiển thị cảm xúc, hành động và hiệu ứng hình ảnh. Tặng OpenClaw của bạn một khuôn mặt! Dùng khi người dùng cần phản hồi trực quan, cửa sổ trạng thái nổi hoặc xem cảm xúc tác nhân khi làm việc. Kích hoạt "hiển thị hình đại diện", "uruchom hình đại diện", "pokaż hình đại diện", "khuôn mặt tác nhân", "phản hồi trực quan".
 
 ---
 

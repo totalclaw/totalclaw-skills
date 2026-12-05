@@ -4,6 +4,10 @@ description: |
   为工程领导者精心策划了 25 多个经过实战考验的提示——一对一准备、团队健康、
   事件回顾、技术策略、招聘、职业发展和利益相关者沟通。
   积累了 13 年以上的工程管理经验。
+description_en: "A curated set of 25+ battle-tested prompts for engineering leaders—one-on-one prep, team health, incident retrospectives, technical strategy, hiring, career development, and stakeholder communication. Built on 13+ years of engineering management experience."
+description_ar: "أكثر من 25 مطالبة مجرّبة ومنتقاة لقادة الهندسة - التحضير للاجتماعات الفردية، وصحة الفريق، ومراجعات الحوادث، والاستراتيجية التقنية، والتوظيف، والتطوير المهني، والتواصل مع أصحاب المصلحة. مبنية على أكثر من 13 عامًا من خبرة إدارة الهندسة."
+description_ms: "Lebih 25 gesaan teruji tempur yang disusun untuk pemimpin kejuruteraan — persediaan satu-satu, kesihatan pasukan, retrospektif insiden, strategi teknologi, pengambilan pekerja, pembangunan kerjaya dan komunikasi pihak berkepentingan. Terkumpul lebih 13 tahun pengalaman pengurusan kejuruteraan."
+description_vi: "Tuyển chọn hơn 25 gợi ý đã được kiểm chứng thực tế dành cho lãnh đạo kỹ thuật — chuẩn bị 1:1, sức khỏe nhóm, đánh giá sự cố, chiến lược kỹ thuật, tuyển dụng, phát triển sự nghiệp và giao tiếp với các bên liên quan. Tích lũy hơn 13 năm kinh nghiệm quản lý kỹ thuật."
 homepage: https://leadingin.tech
 license: MIT
 metadata:

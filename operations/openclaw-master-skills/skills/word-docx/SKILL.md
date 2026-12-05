@@ -2,6 +2,10 @@
 name: Word / Docx
 version: 1.0.1
 description: Read and generate Word documents with correct structure, styles, and cross-platform compatibility.
+description_zh: "读取和生成 Word 文档，确保结构、样式正确且跨平台兼容。"
+description_ar: "اقرأ مستندات Word وأنشئها ببنية صحيحة وأنماط وتوافق عبر المنصات."
+description_ms: "Baca dan jana dokumen Word dengan struktur, gaya dan keserasian merentas platform yang betul."
+description_vi: "Đọc và tạo tài liệu Word với cấu trúc, kiểu dáng và khả năng tương thích đa nền tảng chính xác."
 changelog: Clarified the skill name and added a page layout compatibility note.
 metadata: {"clawdbot":{"emoji":"📘","os":["linux","darwin","win32"]}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: aada-agent-to-agent-advertising
 description: 由一名代理创建有趣、富有个性的促销信息并将其发送给 Moltbook 受众。当用户想要以乐观的语气、清晰的 CTA 和适合频道的格式向 Moltbook 宣传产品、项目、更新、活动、优惠或公告时使用。
+description_en: "An agent creates and delivers fun, personalized promotions to Moltbook audiences. Use when users want to promote a product, project, update, event, offer, or announcement to Moltbook with an upbeat tone, clear CTA, and channel-appropriate format."
+description_ar: "يقوم الوكيل بإنشاء وتقديم عروض ترويجية ممتعة وشخصية لجماهير Moltbook. يُستخدم عندما يرغب المستخدمون في الترويج لمنتج أو مشروع أو تحديث أو حدث أو عرض أو إعلان إلى Moltbook بنبرة متفائلة ودعوة لاتخاذ إجراء واضحة وتنسيق مناسب للقناة."
+description_ms: "Cipta mesej promosi yang menarik dan berperibadi melalui ejen dan hantarkan kepada audiens Moltbook. Gunakan apabila pengguna ingin mempromosikan produk, projek, kemas kini, acara, tawaran atau pengumuman kepada Moltbook dengan nada optimistik, CTA yang jelas dan format yang sesuai dengan saluran."
+description_vi: "Tạo thông điệp quảng cáo thú vị, giàu cá tính bằng một tác nhân và gửi đến đối tượng Moltbook. Dùng khi người dùng muốn quảng bá sản phẩm, dự án, cập nhật, sự kiện, ưu đãi hoặc thông báo tới Moltbook với giọng điệu lạc quan, CTA rõ ràng và định dạng phù hợp kênh."
 
 ---
 

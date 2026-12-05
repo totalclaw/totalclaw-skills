@@ -1,6 +1,10 @@
 ---
 name: beestat
 description: 通过 Beestat API 查询 ecobee 恒温器数据，包括温度、湿度、空气质量（CO2、VOC）、传感器和 HVAC 运行时间。当用户询问家庭温度、恒温器状态、空气质量或供暖/制冷使用情况时使用。
+description_en: "Query ecobee thermostat data via Beestat API, including temperature, humidity, air quality (CO2, VOC), sensors, and HVAC runtime. Used when users ask about home temperature, thermostat status, air quality, or heating/cooling usage."
+description_ar: "الاستعلام عن بيانات منظم الحرارة ecobee عبر Beestat API، بما في ذلك درجة الحرارة والرطوبة وجودة الهواء (CO2، VOC)، وأجهزة الاستشعار، ووقت تشغيل HVAC. يُستخدم عندما يسأل المستخدمون عن درجة حرارة المنزل أو حالة منظم الحرارة أو جودة الهواء أو استخدام التدفئة/التبريد."
+description_ms: "Kueri data termostat ecobee melalui Beestat API, termasuk suhu, kelembapan, kualiti udara (CO2, VOC), penderia dan masa operasi HVAC. Gunakan apabila pengguna bertanya tentang suhu rumah, status termostat, kualiti udara atau penggunaan pemanasan/penyejukan."
+description_vi: "Truy vấn dữ liệu máy điều nhiệt ecobee qua Beestat API, bao gồm nhiệt độ, độ ẩm, chất lượng không khí (CO2, VOC), cảm biến và thời gian hoạt động của HVAC. Sử dụng khi người dùng hỏi về nhiệt độ trong nhà, trạng thái máy điều nhiệt, chất lượng không khí hoặc mức sử dụng sưởi/làm mát."
 homepage: https://beestat.io
 metadata:
   clawdbot:

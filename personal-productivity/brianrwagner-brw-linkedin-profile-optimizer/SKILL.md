@@ -2,6 +2,14 @@
 name: linkedin-profile-optimizer
 description: |
   审核并重写您的 LinkedIn 个人资料以吸引合适的人。对每个部分进行评分，重写标题和有关副本，并包含人工智能可见性清单，以便您出现在 ChatGPT、Perplexity 和 Claude 搜索中。当有人说“优化我的 LinkedIn”、“LinkedIn 个人资料帮助”、“重写我的关于部分”或“我如何出现在 AI 搜索中”时使用。
+description_en: >-
+  Audit and rewrite your LinkedIn profile to attract the right people. Score each section, rewrite the headline and about copy, and include an AI visibility checklist so you show up in ChatGPT, Perplexity, and Claude search. Use when someone says "optimize my LinkedIn", "LinkedIn profile help", "rewrite my about section", or "how do I show up in AI search".
+description_ar: >-
+  مراجعة ملفك الشخصي على LinkedIn وإعادة كتابته لجذب الأشخاص المناسبين. قيّم كل قسم، وأعد كتابة العنوان والنص التعريفي، وأدرج قائمة تحقق لظهور الذكاء الاصطناعي لتظهر في عمليات بحث ChatGPT وPerplexity و Claude. استخدمها عندما يقول أحدهم "حسّن LinkedIn الخاص بي"، أو "مساعدة في ملف LinkedIn الشخصي"، أو "أعد كتابة قسم نبذتي"، أو "كيف أظهر في البحث بالذكاء الاصطناعي".
+description_ms: >-
+  Semak dan tulis semula profil LinkedIn anda untuk menarik orang yang sesuai. Nilai setiap bahagian, tulis semula tajuk dan teks perihal, serta sertakan senarai semak keterlihatan AI supaya anda muncul dalam carian ChatGPT, Perplexity dan Claude. Gunakan apabila seseorang berkata "optimumkan LinkedIn saya", "bantuan profil LinkedIn", "tulis semula bahagian perihal saya" atau "bagaimana saya muncul dalam carian AI".
+description_vi: >-
+  Đánh giá và viết lại hồ sơ LinkedIn của bạn để thu hút đúng người. Chấm điểm từng phần, viết lại tiêu đề và phần giới thiệu, đồng thời bao gồm danh sách kiểm tra khả năng hiển thị AI để bạn xuất hiện trong tìm kiếm ChatGPT, Perplexity và Claude. Dùng khi ai đó nói "tối ưu LinkedIn của tôi", "trợ giúp hồ sơ LinkedIn", "viết lại phần giới thiệu của tôi" hoặc "làm sao tôi xuất hiện trong tìm kiếm AI".
 
 ---
 

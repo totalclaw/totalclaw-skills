@@ -1,6 +1,10 @@
 ---
 name: tg-history
 description: 以文本形式高效提取和读取 Telegram 群聊历史记录，绕过屏幕截图/OCR，实现零令牌浪费。
+description_en: "Efficiently extract and read Telegram group chat history in text form, bypassing screenshots/OCR and achieving zero token waste."
+description_ar: "يمكنك استخراج وقراءة Telegram سجل الدردشة الجماعية بكفاءة في شكل نصي، وتجاوز لقطات الشاشة/التعرف الضوئي على الحروف (OCR) وتحقيق عدم إهدار الرموز المميزة."
+description_ms: "Ekstrak dan baca sejarah sembang kumpulan Telegram secara teks dengan cekap, memintas tangkapan skrin/OCR, untuk sifar pembaziran token."
+description_vi: "Trích xuất và đọc lịch sử trò chuyện nhóm Telegram dưới dạng văn bản một cách hiệu quả, bỏ qua ảnh chụp màn hình/OCR, không lãng phí token."
 metadata:
   {
     "openclaw": {

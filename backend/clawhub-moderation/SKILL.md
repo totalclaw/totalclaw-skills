@@ -1,6 +1,10 @@
 ---
 name: clawhub-moderation
 description: 使用 repo-localclawhub-mod 工具进行 ClawHub 员工审核操作：取消隐藏技能、禁止或取消禁止用户、更改角色以及验证审核状态。
+description_en: "Use the repo-localclawhub-mod tool for ClawHub Employee audit operations: unhide Skill, ban or unban users, change Role, and verify audit status."
+description_ar: "استخدم أداة repo-localclawhub-mod لعمليات تدقيق ClawHub موظف: إظهار مهارة، وحظر المستخدمين أو إلغاء حظرهم، وتغيير دور، والتحقق من حالة التدقيق."
+description_ms: "Gunakan alat repo-localclawhub-mod untuk operasi semakan ClawHub Pekerja: nyah sembunyi Kemahiran, larang atau nyah larang pengguna, tukar Peranan dan sahkan status semakan."
+description_vi: "Thực hiện các thao tác kiểm duyệt ClawHub bằng công cụ repo-localclawhub-mod: bỏ ẩn Kỹ năng, cấm hoặc bỏ cấm người dùng, thay đổi Vai trò và xác minh trạng thái kiểm duyệt."
 
 ---
 

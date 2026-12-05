@@ -2,6 +2,10 @@
 name: smart-accounts-kit
 description: |
   使用 MetaMask 智能帐户套件进行 Web3 开发。当用户想要使用 ERC-4337 智能账户构建 dApp、发送用户操作、批量交易、配置签名者（EOA、密钥、多重签名）、通过付款人实施 Gas 抽象、创建委托或请求高级权限 (ERC-7715) 时使用。支持 Viem 集成、多种签名者类型（动态、Web3Auth、Wagmi）、无 Gas 交易和委托框架。
+description_en: "Web3 development with the MetaMask Smart Accounts Kit. Use when users want to build dApps with ERC-4337 smart accounts, send user operations, batch transactions, configure signers (EOA, keys, multisig), implement gas abstraction via paymasters, create delegations, or request advanced permissions (ERC-7715). Supports Viem integration, multiple signer types (Dynamic, Web3Auth, Wagmi), gasless transactions, and the delegation framework."
+description_ar: "تطوير Web3 باستخدام مجموعة حسابات MetaMask الذكية. يُستخدم عندما يريد المستخدم بناء dApp بحسابات ذكية ERC-4337 أو إرسال عمليات مستخدم أو معاملات مجمّعة أو تكوين موقّعين (EOA أو مفاتيح أو توقيع متعدد) أو تنفيذ تجريد الغاز عبر دافعين أو إنشاء تفويض أو طلب أذونات متقدمة (ERC-7715). يدعم تكامل Viem وأنواع موقّعين متعددة (Dynamic وWeb3Auth وWagmi) ومعاملات بدون غاز وإطار تفويض."
+description_ms: "Pembangunan Web3 dengan suite akaun pintar MetaMask. Gunakan apabila pengguna ingin membina dApp dengan akaun pintar ERC-4337, menghantar operasi pengguna, transaksi pukal, mengkonfigurasi penandatangan (EOA, kunci, berbilang tandatangan), melaksanakan abstraksi Gas melalui pembayar, mencipta delegasi atau meminta kebenaran lanjutan (ERC-7715). Menyokong integrasi Viem, pelbagai jenis penandatangan (dinamik, Web3Auth, Wagmi), transaksi tanpa Gas dan rangka kerja delegasi."
+description_vi: "Phát triển Web3 với bộ công cụ tài khoản thông minh MetaMask. Dùng khi người dùng muốn xây dựng dApp với tài khoản thông minh ERC-4337, gửi thao tác người dùng, giao dịch hàng loạt, cấu hình người ký (EOA, khóa, đa chữ ký), triển khai trừu tượng hóa Gas qua người trả tiền, tạo ủy quyền hoặc yêu cầu quyền nâng cao (ERC-7715). Hỗ trợ tích hợp Viem, nhiều loại người ký (Dynamic, Web3Auth, Wagmi), giao dịch không Gas và khung ủy quyền."
 metadata: {"openclaw":{"emoji":"🦊","homepage":"https://docs.metamask.io/smart-accounts-kit"}}
 ---
 ## Quick Reference

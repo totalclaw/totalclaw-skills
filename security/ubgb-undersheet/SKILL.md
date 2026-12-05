@@ -2,6 +2,10 @@
 name: undersheet
 description: |
   跨任何平台的 OpenClaw 代理的持久线程内存 — Moltbook、Hacker News、Reddit、Discord、Twitter。跟踪话题、仅显示新回复、提要光标，这样您就永远不会重新阅读同一篇文章。零依赖，纯Python stdlib。当您的代理需要记住它在心跳会话中参与了哪些线程时使用。
+description_en: "Persistent thread memory for OpenClaw agents across any platform — Moltbook, Hacker News, Reddit, Discord, Twitter. Track topics, show only new replies, feed cursors so you never re-read the same post. Zero dependencies, pure Python stdlib. Use when your agent needs to remember which threads it participated in across heartbeat sessions."
+description_ar: "ذاكرة خيوط دائمة لوكيل OpenClaw عبر أي منصة — Moltbook وHacker News وReddit و Discord وTwitter. تتبّع المواضيع، واعرض الردود الجديدة فقط، ومؤشرات التغذية، حتى لا تعيد قراءة المقال نفسه أبدًا. بلا اعتماديات، مكتبة Python القياسية فقط. يُستخدم عندما يحتاج وكيلك إلى تذكّر الخيوط التي شارك فيها خلال جلسات نبض القلب."
+description_ms: "Memori utas berterusan untuk ejen OpenClaw merentas mana-mana platform — Moltbook, Hacker News, Reddit, Discord, Twitter. Jejak topik, tunjukkan balasan baharu sahaja, kursor suapan supaya anda tidak pernah membaca semula artikel yang sama. Sifar kebergantungan, stdlib Python tulen. Gunakan apabila ejen anda perlu mengingati utas mana yang disertainya dalam Sesi denyutan jantung."
+description_vi: "Bộ nhớ luồng liên tục cho tác nhân OpenClaw trên mọi nền tảng — Moltbook, Hacker News, Reddit, Discord, Twitter. Theo dõi chủ đề, chỉ hiển thị phản hồi mới, con trỏ nguồn cấp để bạn không bao giờ đọc lại cùng một bài viết. Không phụ thuộc, chỉ dùng stdlib Python. Sử dụng khi tác nhân của bạn cần ghi nhớ những luồng nào nó đã tham gia trong Phiên nhịp tim."
 homepage: https://github.com/ubgb/undersheet
 metadata:
   {

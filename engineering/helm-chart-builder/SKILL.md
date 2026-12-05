@@ -2,6 +2,10 @@
 name: "helm-chart-builder"
 description: |
   适用于 Claude Code、Codex、Gemini CLI、Cursor、OpenClaw 的 Helm 图表开发代理技能和插件 — 图表脚手架、值设计、模板模式、依赖性管理、安全强化和图表测试。在以下情况下使用：用户想要创建或改进 Helm 图表、设计 value.yaml 文件、实施模板帮助程序、审核图表安全性（RBAC、网络策略、Pod 安全）、管理子图表或运行 helm lint/测试。
+description_en: "Helm chart development agent skill and plugin for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw — chart scaffolding, values design, template patterns, dependency management, security hardening, and chart testing. Use when: the user wants to create or improve Helm charts, design values.yaml files, implement template helpers, audit chart security (RBAC, network policies, Pod security), manage subcharts, or run helm lint/test."
+description_ar: "مهارة وإضافة وكيل لتطوير مخططات Helm لـ Claude Code وCodex و Gemini CLI وCursor و OpenClaw — هيكلة المخططات، وتصميم القيم، وأنماط القوالب، وإدارة التبعيات، والتعزيز الأمني، واختبار المخططات. يُستخدم عندما: يريد المستخدم إنشاء مخططات Helm أو تحسينها، أو تصميم ملفات value.yaml، أو تنفيذ مساعدات القوالب، أو تدقيق أمان المخططات (RBAC، سياسات الشبكة، أمان Pod)، أو إدارة المخططات الفرعية، أو تشغيل helm lint/test."
+description_ms: "Ejen pembangunan carta Helm dan pemalam untuk Claude Code, Codex, Gemini CLI, Cursor, OpenClaw — perancah carta, reka bentuk nilai, corak templat, pengurusan kebergantungan, pengukuhan keselamatan dan ujian carta. Digunakan apabila: pengguna ingin mencipta atau menambah baik carta Helm, mereka bentuk fail value.yaml, melaksanakan pembantu templat, mengaudit keselamatan carta (RBAC, dasar rangkaian, keselamatan Pod), mengurus subcarta atau menjalankan helm lint/ujian."
+description_vi: "Tác nhân phát triển biểu đồ Helm Kỹ năng và plugin cho Claude Code, Codex, Gemini CLI, Cursor, OpenClaw — tạo khung biểu đồ, thiết kế giá trị, mẫu mẫu, quản lý phụ thuộc, tăng cường bảo mật và kiểm thử biểu đồ. Sử dụng khi: người dùng muốn tạo hoặc cải thiện biểu đồ Helm, thiết kế tệp value.yaml, triển khai trợ giúp mẫu, kiểm tra bảo mật biểu đồ (RBAC, chính sách mạng, bảo mật Pod), quản lý biểu đồ con hoặc chạy helm lint/kiểm thử."
 license: MIT
 metadata:
   version: 1.0.0

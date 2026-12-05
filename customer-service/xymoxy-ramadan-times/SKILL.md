@@ -1,6 +1,10 @@
 ---
 name: ramadan-times
 description: 智能斋月时间技能可自动检测位置，以用户语言提供准确的开斋节/开斋节时间，并支持全球 100 多个城市。支持土耳其语、英语、阿拉伯语等。
+description_en: "Smart Ramadan time skill automatically detects location to provide accurate Eid/Eid times in user language and supports over 100 cities worldwide. Supports Turkish, English, Arabic, etc."
+description_ar: "تكتشف مهارة توقيت رمضان الذكية الموقع تلقائيًا لتوفير أوقات السحور/الإفطار الدقيقة بلغة المستخدم، وتدعم أكثر من 100 مدينة حول العالم. تدعم التركية والإنجليزية والعربية وغيرها."
+description_ms: "Kemahiran masa Ramadan pintar boleh mengesan lokasi secara automatik, menyediakan waktu sahur/berbuka yang tepat dalam bahasa pengguna, dan menyokong lebih 100 bandar di seluruh dunia. Menyokong bahasa Turki, Inggeris, Arab dan lain-lain."
+description_vi: "Kỹ năng giờ Ramadan thông minh tự động phát hiện vị trí, cung cấp giờ Iftar/Eid chính xác bằng ngôn ngữ người dùng, hỗ trợ hơn 100 thành phố toàn cầu. Hỗ trợ tiếng Thổ Nhĩ Kỳ, tiếng Anh, tiếng Ả Rập, v.v."
 triggers:
   - ramazan
   - iftar

@@ -1,6 +1,10 @@
 ---
 name: adobe-automator
 description: 通过 ExtendScript 桥实现通用 Adob​​​​e 应用程序自动化。支持 Photoshop、Illustrator、InDesign、Premiere Pro 和 After Effects。
+description_en: "Automate general Adobe applications through an ExtendScript bridge. Supports Photoshop, Illustrator, InDesign, Premiere Pro, and After Effects."
+description_ar: "أتمتة تطبيقات Adobe العامة عبر جسر ExtendScript. يدعم Photoshop وIllustrator وInDesign وPremiere Pro وAfter Effects."
+description_ms: "Automasikan aplikasi Adobe generik melalui jambatan ExtendScript. Menyokong Photoshop, Illustrator, InDesign, Premiere Pro dan After Effects."
+description_vi: "Tự động hóa các ứng dụng Adobe phổ biến thông qua cầu ExtendScript. Hỗ trợ Photoshop, Illustrator, InDesign, Premiere Pro và After Effects."
 metadata:
   {
     "openclaw":

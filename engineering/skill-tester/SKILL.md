@@ -1,6 +1,10 @@
 ---
 name: "skill-tester"
 description: 技能测试员
+description_en: "Skill tester"
+description_ar: "مختبِر المهارات"
+description_ms: "Penguji kemahiran"
+description_vi: "Kỹ năng người kiểm thử"
 
 ---
 

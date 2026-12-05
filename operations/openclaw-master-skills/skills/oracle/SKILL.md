@@ -1,6 +1,10 @@
 ---
 name: oracle
 description: Use the @steipete/oracle CLI to bundle a prompt plus the right files and get a second-model review (API or browser) for debugging, refactors, design checks, or cross-validation.
+description_zh: "使用 @steipete/oracle CLI 打包提示词及相关文件，获取第二模型评审（API 或浏览器），用于调试、重构、设计检查或交叉验证。"
+description_ar: "استخدم واجهة سطر الأوامر @steipete/oracle لتجميع موجه مع الملفات المناسبة والحصول على مراجعة من نموذج ثانٍ (API أو متصفح) لتصحيح الأخطاء أو إعادة الهيكلة أو فحوصات التصميم أو التحقق المتقاطع."
+description_ms: "Gunakan CLI @steipete/oracle untuk menggabungkan prompt dengan fail yang betul dan dapatkan semakan model kedua (API atau pelayar) untuk nyahpepijat, refaktor, semakan reka bentuk atau pengesahan silang."
+description_vi: "Dùng CLI @steipete/oracle để đóng gói prompt cùng các tệp phù hợp và nhận đánh giá từ mô hình thứ hai (API hoặc trình duyệt) cho gỡ lỗi, tái cấu trúc, kiểm tra thiết kế hoặc đối chiếu chéo."
 ---
 
 # Oracle (CLI) — best use

@@ -2,6 +2,14 @@
 name: "senior-qa"
 description: |
   为 React/Next.js 应用程序生成单元测试、集成测试和 E2E 测试。扫描组件以创建 Jest + React 测试库测试存根，分析 Istanbul/LCOV 覆盖率报告以了解表面间隙，从 Next.js 路由搭建 Playwright 测试文件，使用 MSW 模拟 API 调用，创建测试装置并配置测试运行器。当用户要求“生成测试”、“编写单元测试”、“分析测试覆盖率”、“搭建 E2E 测试”、“设置 Playwright”、“配置 Jest”、“实施测试模式”或“提高测试质量”时使用。
+description_en: >-
+  Generate unit tests, integration tests, and E2E tests for React/Next.js applications. Scan components to create Jest + React Testing Library test stubs, analyze Istanbul/LCOV coverage reports to surface gaps, scaffold Playwright test files from Next.js routes, mock API calls with MSW, create test fixtures, and configure test runners. Use when the user asks to "generate tests", "write unit tests", "analyze test coverage", "scaffold E2E tests", "set up Playwright", "configure Jest", "implement testing patterns", or "improve test quality".
+description_ar: >-
+  إنشاء اختبارات وحدة وتكامل وE2E لتطبيقات React/Next.js. يفحص المكوّنات لإنشاء قوالب اختبار Jest + React Testing Library، ويحلل تقارير التغطية Istanbul/LCOV لمعرفة الفجوات، ويُنشئ ملفات اختبار Playwright من مسارات Next.js، ويحاكي استدعاءات API باستخدام MSW، ويُنشئ تجهيزات الاختبار ويهيّئ مشغّل الاختبارات. يُستخدم عندما يطلب المستخدم "إنشاء اختبارات" أو "كتابة اختبارات وحدة" أو "تحليل تغطية الاختبارات" أو "إعداد اختبارات E2E" أو "تهيئة Playwright" أو "تهيئة Jest" أو "تطبيق أنماط الاختبار" أو "تحسين جودة الاختبار".
+description_ms: >-
+  Jana ujian unit, ujian integrasi dan ujian E2E untuk aplikasi React/Next.js. Imbas komponen untuk mencipta stub ujian Jest + React Testing Library, analisis laporan liputan Istanbul/LCOV untuk mengenal pasti jurang, sediakan fail ujian Playwright daripada laluan Next.js, gunakan MSW untuk meniru panggilan API, cipta fixture ujian dan konfigurasikan pelari ujian. Gunakan apabila pengguna meminta "jana ujian", "tulis ujian unit", "analisis liputan ujian", "sediakan ujian E2E", "Tetapan Playwright", "konfigurasi Jest", "laksanakan corak ujian" atau "tingkatkan kualiti ujian".
+description_vi: >-
+  Tạo unit test, integration test và E2E test cho ứng dụng React/Next.js. Quét component để tạo khung test Jest + React Testing Library, phân tích báo cáo độ phủ Istanbul/LCOV để phát hiện khoảng trống, dựng tệp test Playwright từ route Next.js, dùng MSW mô phỏng lời gọi API, tạo fixture và cấu hình trình chạy test. Dùng khi người dùng yêu cầu "tạo test", "viết unit test", "phân tích độ phủ test", "dựng E2E test", "Cài đặt Playwright", "cấu hình Jest", "triển khai mẫu test" hoặc "nâng cao chất lượng test".
 
 ---
 

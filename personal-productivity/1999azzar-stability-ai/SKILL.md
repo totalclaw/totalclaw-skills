@@ -1,6 +1,14 @@
 ---
 name: stability-ai
 description: 通过 Stability AI API（SDXL、SD3、Stable Image Core）生成高质量图像。当用户要求“生成图像”、“制作图片”或“画这个”时使用。
+description_en: >-
+  Generate high-quality images with Stability AI API (SDXL, SD3, Stable Image Core). Used when the user asks to "generate an image", "make a picture" or "draw this".
+description_ar: >-
+  قم بإنشاء صور عالية الجودة باستخدام Stability AI API (SDXL، SD3، Stable Image Core). يُستخدم عندما يطلب المستخدم "إنشاء صورة" أو "إنشاء صورة" أو "رسم هذا".
+description_ms: >-
+  Jana imej berkualiti tinggi melalui Stability AI API (SDXL, SD3, Stable Image Core). Gunakan apabila pengguna meminta "jana imej", "buat gambar" atau "lukis ini".
+description_vi: >-
+  Tạo hình ảnh chất lượng cao qua Stability AI API (SDXL, SD3, Stable Image Core). Dùng khi người dùng yêu cầu "tạo hình ảnh", "làm ảnh" hoặc "vẽ cái này".
 
 ---
 

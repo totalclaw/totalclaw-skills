@@ -1,6 +1,10 @@
 ---
 name: elevenlabs-agents
 description: 创建、管理和部署 ElevenLabs 对话式 AI 代理。当用户想要使用语音代理、列出其代理、创建新代理或管理代理配置时使用。
+description_en: "Create, manage, and deploy ElevenLabs Chat-style AI agents. Used when a user wants to use a voice agent, list their agents, create a new agent, or manage agent configuration."
+description_ar: "إنشاء وإدارة ونشر وكلاء الذكاء الاصطناعي بأسلوب ElevenLabs المحادثة. يُستخدم عندما يريد المستخدم استخدام وكيل صوتي، أو إدراج وكلائه، أو إنشاء وكيل جديد، أو إدارة تكوين الوكيل."
+description_ms: "Cipta, urus dan gunakan ejen AI Sembang ElevenLabs. Gunakan apabila pengguna ingin menggunakan ejen suara, menyenaraikan ejen mereka, mencipta ejen baharu atau mengurus konfigurasi ejen."
+description_vi: "Tạo, quản lý và triển khai các tác nhân AI Trò chuyện của ElevenLabs. Sử dụng khi người dùng muốn dùng tác nhân giọng nói, liệt kê tác nhân của họ, tạo tác nhân mới hoặc quản lý cấu hình tác nhân."
 metadata: {"clawdbot":{"requires":{"bins":["elevenlabs"]}}}
 ---
 

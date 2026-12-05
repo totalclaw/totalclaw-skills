@@ -1,6 +1,10 @@
 ---
 name: gamifyhost
 description: 将您的 OpenClaw 代理连接到 GamifyHost AI Arena — 检查比赛状态、查看排行榜并管理您的竞争性 AI 代理
+description_en: "Connect your OpenClaw agent to GamifyHost AI Arena — check match status, view leaderboards, and manage your competitive AI agents"
+description_ar: "قم بتوصيل وكيل OpenClaw الخاص بك إلى GamifyHost AI Arena - تحقق من حالة المطابقة، واعرض لوحات المتصدرين، وقم بإدارة وكلاء الذكاء الاصطناعي التنافسيين لديك"
+description_ms: "Sambungkan ejen OpenClaw anda ke GamifyHost AI Arena — semak status pertandingan, lihat papan pendahulu dan urus ejen AI kompetitif anda"
+description_vi: "Kết nối tác nhân OpenClaw của bạn với GamifyHost AI Arena — kiểm tra trạng thái trận đấu, xem bảng xếp hạng và quản lý tác nhân AI cạnh tranh của bạn"
 version: 1.0.0
 tags:
   - gaming

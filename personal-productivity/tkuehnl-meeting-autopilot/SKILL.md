@@ -4,6 +4,10 @@ description: |
   将会议记录转化为运营成果——行动项目、决策、
   后续电子邮件草稿和票据草稿。不是总结者。一个操作员。
   接受 VTT、SRT 或纯文本。多通道LLM提取。
+description_en: "Turn meeting notes into operational outcomes - action items, decisions, follow-up email drafts, and ticket drafts. Not a summarizer. An operator. Accepts VTT, SRT, or plain text. Multi-channel LLM extraction."
+description_ar: "تحويل محاضر الاجتماعات إلى مخرجات تشغيلية - بنود إجراء، وقرارات، ومسودات رسائل متابعة، ومسودات تذاكر. ليس مُلخّصًا. بل مشغّل. يقبل VTT أو SRT أو نصًا عاديًا. استخراج متعدد القنوات عبر LLM."
+description_ms: "Tukar minit mesyuarat kepada hasil operasi—item tindakan, keputusan, draf e-mel susulan dan draf tiket. Bukan peringkas. Operator. Terima VTT, SRT atau teks biasa. Pengekstrakan LLM berbilang saluran."
+description_vi: "Chuyển biên bản cuộc họp thành kết quả vận hành — mục hành động, quyết định, bản nháp email tiếp theo và bản nháp phiếu. Không phải người tóm tắt. Một nhà vận hành. Nhận VTT, SRT hoặc văn bản thuần. Trích xuất LLM đa kênh."
 version: 0.1.1
 author: Anvil AI
 tags: [meetings, productivity, action-items, email-drafts, transcripts, operations, discord, discord-v2]

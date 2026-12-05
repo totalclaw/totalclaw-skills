@@ -1,6 +1,10 @@
 ---
 name: Cubox Integration
 description: 使用 Open API 将网页和备忘录保存到 Cubox
+description_en: "Use Open API to save web pages and notes to Cubox"
+description_ar: "استخدم فتح API لحفظ صفحات الويب والملاحظات في Cubox"
+description_ms: "Gunakan Open API untuk menyimpan halaman web dan memo ke Cubox"
+description_vi: "Sử dụng Open API để lưu trang web và ghi chú vào Cubox"
 
 ---
 

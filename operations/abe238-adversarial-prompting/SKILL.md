@@ -1,6 +1,10 @@
 ---
 name: adversarial-prompting
 description: 应用严格的对抗性分析来生成、批评、修复和巩固任何问题（技术或非技术）的解决方案。当面临需要彻底分析、多种解决方法以及在实施之前验证建议修复的复杂问题时使用。
+description_en: "Apply rigorous adversarial analysis to generate, critique, fix, and solidify solutions to any problem (technical or non-technical)Solution. Use when faced with complex problems that require thorough analysis, multiple workarounds, and validation of proposed fixes before implementation."
+description_ar: "قم بتطبيق تحليل عدائي صارم لإنشاء الحلول وانتقادها وإصلاحها وترسيخها لأي مشكلة (تقنية أو غير تقنية). يُستخدم عند مواجهة مشكلات معقدة تتطلب تحليلًا شاملاً وحلولاً متعددة والتحقق من صحة الإصلاحات المقترحة قبل التنفيذ."
+description_ms: "Gunakan analisis adversari yang ketat untuk menjana, mengkritik, membaiki dan mengukuhkan penyelesaian Penyelesaian bagi sebarang masalah (teknikal atau bukan teknikal). Gunakan apabila berhadapan dengan masalah kompleks yang memerlukan analisis menyeluruh, pelbagai pendekatan penyelesaian dan pengesahan cadangan pembaikan sebelum pelaksanaan."
+description_vi: "Áp dụng phân tích đối kháng nghiêm ngặt để tạo, phê bình, sửa chữa và củng cố giải pháp cho bất kỳ vấn đề nào (kỹ thuật hoặc phi kỹ thuật) Giải pháp. Dùng khi đối mặt với vấn đề phức tạp cần phân tích triệt để, nhiều cách giải quyết và xác thực bản sửa đề xuất trước khi triển khai."
 
 ---
 

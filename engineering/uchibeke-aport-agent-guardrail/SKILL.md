@@ -5,6 +5,10 @@ description: |
   在执行之前根据护照和策略评估每个工具调用。阻止未经授权的
   命令、数据泄露和策略违规。支持本地（离线）和托管
   (API) 护照模式。需要 Node.js 18+ 和 npx。
+description_en: "Pre-action authorization for AI agents. Install the OpenClaw before_tool_call hook to evaluate every tool call against passports and policies before execution. Blocks unauthorized commands, data exfiltration, and policy violations. Supports local (offline) and hosted (API) passport modes. Requires Node.js 18+ and npx."
+description_ar: "تفويض قبل الإجراء لوكلاء الذكاء الاصطناعي. ثبّت خطاف OpenClaw before_tool_call لتقييم كل استدعاء أداة وفق جواز السفر والسياسة قبل التنفيذ. احظر الأوامر غير المصرح بها وتسريب البيانات وانتهاكات السياسة. يدعم أوضاع جواز السفر المحلي (دون اتصال) والمستضاف (API). يتطلب Node.js 18+ وnpx."
+description_ms: "Kebenaran tindakan sebelum tindakan untuk ejen AI. Pasang cangkuk before_tool_call OpenClaw untuk menilai setiap panggilan alat berdasarkan pasport dan dasar sebelum pelaksanaan. Sekat arahan tanpa kebenaran, kebocoran data dan pelanggaran dasar. Menyokong mod pasport setempat (luar talian) dan terurus (API). Memerlukan Node.js 18+ dan npx."
+description_vi: "Ủy quyền trước hành động cho tác nhân AI. Cài đặt OpenClaw hook before_tool_call để đánh giá mỗi lệnh gọi công cụ dựa trên hộ chiếu và chính sách trước khi thực thi. Chặn các lệnh trái phép, rò rỉ dữ liệu và vi phạm chính sách. Hỗ trợ chế độ hộ chiếu cục bộ (ngoại tuyến) và được quản lý (API). Yêu cầu Node.js 18+ và npx."
 metadata:
   author: uchibeke
   version: 1.1.11

@@ -2,6 +2,10 @@
 name: hacker-news-poster
 description: |
   在 Hacker News 上发帖、评论和互动。当用户要求提交显示 HN、发布故事、评论 HN 线程、编辑评论或更新 HN 个人资料时使用。需要 HN_USERNAME 和 HN_PASSWORD 环境变量。将会话cookie保留到~/.hn_cookies.txt（可通过HN_COOKIE_FILE环境变量进行配置）。
+description_en: "Post, comment, and engage on Hacker News. Use when the user asks to submit a Show HN, post a story, comment on an HN thread, edit a comment, or update an HN profile. Requires HN_USERNAME and HN_PASSWORD environment variables. Persists session cookies to ~/.hn_cookies.txt (configurable via the HN_COOKIE_FILE environment variable)."
+description_ar: "انشر وعلّق وتفاعل على Hacker News. استخدمه عندما يطلب المستخدم إرسال Show HN، أو نشر قصة، أو التعليق على موضوع HN، أو تعديل تعليق، أو تحديث ملف HN الشخصي. يتطلب متغيري البيئة HN_USERNAME وHN_PASSWORD. يحفظ ملف تعريف ارتباط الجلسة في ~/.hn_cookies.txt (قابل للتكوين عبر متغير البيئة HN_COOKIE_FILE)."
+description_ms: "Hantar siaran, komen dan berinteraksi di Hacker News. Gunakan apabila pengguna meminta untuk menyerahkan Show HN, menyiarkan cerita, mengulas benang HN, menyunting komen atau mengemas kini profil HN. Memerlukan pemboleh ubah persekitaran HN_USERNAME dan HN_PASSWORD. Simpan cookie Sesi ke ~/.hn_cookies.txt (boleh dikonfigurasikan melalui pemboleh ubah persekitaran HN_COOKIE_FILE)."
+description_vi: "Đăng bài, bình luận và tương tác trên Hacker News. Dùng khi người dùng yêu cầu gửi Show HN, đăng câu chuyện, bình luận luồng HN, sửa bình luận hoặc cập nhật hồ sơ HN. Cần biến môi trường HN_USERNAME và HN_PASSWORD. Lưu cookie Phiên vào ~/.hn_cookies.txt (có thể cấu hình qua biến môi trường HN_COOKIE_FILE)."
 
 ---
 

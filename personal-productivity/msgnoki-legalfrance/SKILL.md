@@ -1,6 +1,10 @@
 ---
 name: legalfrance
 description: 法国 RAG 综合法规和法律法律助理 (LEGI/DILA)。用于法国法律问题、搜索文章、立法文本解释、带有可验证引文的法律摘要。
+description_en: "French RAG General Regulatory and Legal Assistant (LEGI/DILA). For French legal issues, search articles, interpretation of legislative texts, legal summaries with verifiable citations."
+description_ar: "المساعد التنظيمي والقانوني العام الفرنسي RAG (LEGI/DILA). بالنسبة للمسائل القانونية الفرنسية، ابحث عن المقالات، وتفسير النصوص التشريعية، والملخصات القانونية مع الاستشهادات التي يمكن التحقق منها."
+description_ms: "Pembantu undang-undang dan peraturan RAG Perancis (LEGI/DILA). Untuk isu undang-undang Perancis, carian artikel, tafsiran teks perundangan, ringkasan undang-undang dengan petikan yang boleh disahkan."
+description_vi: "Trợ lý pháp lý tổng hợp RAG về luật và quy định Pháp (LEGI/DILA). Dùng cho các vấn đề pháp lý Pháp, tìm kiếm điều luật, giải thích văn bản lập pháp, tóm tắt pháp lý kèm trích dẫn có thể kiểm chứng."
 
 ---
 

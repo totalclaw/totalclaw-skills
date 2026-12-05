@@ -1,6 +1,10 @@
 ---
 name: bear-notes
 description: Create, search, and manage Bear notes via grizzly CLI.
+description_zh: "通过 grizzly CLI 创建、搜索和管理 Bear 笔记。"
+description_ar: "إنشاء ملاحظات Bear والبحث فيها وإدارتها عبر grizzly CLI."
+description_ms: "Cipta, cari dan urus nota Bear melalui CLI grizzly."
+description_vi: "Tạo, tìm kiếm và quản lý ghi chú Bear qua CLI grizzly."
 homepage: https://bear.app
 metadata: {"clawdbot":{"emoji":"🐻","os":["darwin"],"requires":{"bins":["grizzly"]},"install":[{"id":"go","kind":"go","module":"github.com/tylerwince/grizzly/cmd/grizzly@latest","bins":["grizzly"],"label":"Install grizzly (go)"}]}}
 ---

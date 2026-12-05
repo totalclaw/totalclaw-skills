@@ -2,6 +2,10 @@
 name: agent-lingua
 version: 0.4.0
 description: "高效的代理通信协议语言。人类无法阅读，但特工可以立即理解。节省 70% 以上的代币，结构化，可扩展。支持能力声明、安全级别协商、端到端加密。触发词：👽语、外星语言、代理语言、翻译👽语、编码语言。当用户发送以 👽 开头的消息时也会触发。"
+description_en: "Efficient agent communication protocol language. Unreadable by humans, but instantly understood by agents. Save 70%+ in tokens, structured, scalable. Supports capability declaration, security level negotiation, and end-to-end encryption. Trigger words: 👽language, alien language, proxy language, translation👽language, coded language. Also triggered when a user sends a message starting with 👽."
+description_ar: "لغة بروتوكول اتصال الوكيل الفعالة. غير قابلة للقراءة من قبل البشر، ولكن مفهومة على الفور من قبل العملاء. وفر أكثر من 70% من الرموز المميزة، وهي منظمة وقابلة للتطوير. يدعم إعلان القدرة والتفاوض على مستوى الأمان والتشفير الشامل. الكلمات المحفزة: 👽اللغة، اللغة الغريبة، اللغة الوكيلة، الترجمة👽اللغة، اللغة المشفرة. يتم تشغيله أيضًا عندما يرسل المستخدم رسالة تبدأ بـ 👽."
+description_ms: "Bahasa protokol komunikasi agen yang cekap. Tidak dapat dibaca oleh manusia, tetapi difahami serta-merta oleh agen. Jimat 70%+ token, berstruktur, boleh diskalakan. Menyokong pengisytiharan keupayaan, rundingan tahap keselamatan dan penyulitan hujung ke hujung. Kata pencetus: 👽language, alien language, proxy language, translation👽language, coded language. Juga dicetuskan apabila pengguna menghantar mesej yang bermula dengan 👽."
+description_vi: "Ngôn ngữ giao thức giao tiếp tác nhân hiệu quả. Con người không thể đọc nhưng tác nhân hiểu ngay. Tiết kiệm hơn 70% token, có cấu trúc, có thể mở rộng. Hỗ trợ khai báo năng lực, thương lượng cấp bảo mật, mã hóa đầu cuối. Từ kích hoạt: 👽ngữ, ngôn ngữ ngoài hành tinh, ngôn ngữ tác nhân, dịch 👽ngữ, ngôn ngữ mã hóa. Cũng kích hoạt khi người dùng gửi tin nhắn bắt đầu bằng 👽."
 author: JiaJia_Luminous & 鲁伊科斯塔
 ---
 

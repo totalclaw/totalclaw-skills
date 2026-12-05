@@ -6,6 +6,10 @@ description: |
   检测被破坏或一次性的电子邮件，检查电子邮件是否无法送达，或实施
   使用 Didit 基于电子邮件的身份验证。支持欺诈信号（IP、设备、用户代理），
   可配置的代码长度、字母数字代码和基于策略的自动拒绝风险电子邮件。
+description_en: "Integrate the Didit Email Verification standalone API to verify email addresses via OTP. Use when users want to verify emails, send email OTP codes, check email verification codes, detect compromised or disposable emails, check whether an email is undeliverable, or implement email-based identity verification with Didit. Supports fraud signals (IP, device, user agent), configurable code length, alphanumeric codes, and policy-based auto-rejection of risky emails."
+description_ar: "دمج Didit Email Verification المستقل API للتحقق من عناوين البريد الإلكتروني عبر OTP. يُستخدم عندما يريد المستخدم التحقق من بريد إلكتروني، أو إرسال رمز OTP بالبريد، أو فحص رمز التحقق بالبريد، أو كشف البريد المخترق أو المؤقت، أو التحقق مما إذا كان البريد غير قابل للتسليم، أو تنفيذ مصادقة قائمة على البريد باستخدام Didit. يدعم إشارات الاحتيال (IP، الجهاز، وكيل المستخدم)، وأطوال رموز قابلة للتهيئة، ورموز أبجدية رقمية، والرفض التلقائي للبريد عالي المخاطر وفق السياسة."
+description_ms: "Integrasikan Didit Email Verification API kendiri untuk mengesahkan alamat e-mel melalui OTP. Gunakan apabila pengguna ingin mengesahkan e-mel, menghantar kod OTP e-mel, menyemak kod pengesahan e-mel, mengesan e-mel yang terjejas atau sekali guna, menyemak sama ada e-mel tidak dapat dihantar atau melaksanakan pengesahan identiti berasaskan e-mel menggunakan Didit. Menyokong isyarat penipuan (IP, peranti, ejen pengguna), panjang kod boleh dikonfigurasi, kod alfanumerik dan penolakan automatik e-mel berisiko berdasarkan dasar."
+description_vi: "Tích hợp Didit Email Verification độc lập API để xác minh địa chỉ email qua OTP. Sử dụng khi người dùng muốn xác minh email, gửi mã OTP email, kiểm tra mã xác minh email, phát hiện email bị xâm phạm hoặc dùng một lần, kiểm tra email có không thể gửi được không hoặc triển khai xác thực dựa trên email bằng Didit. Hỗ trợ tín hiệu gian lận (IP, thiết bị, user agent), độ dài mã có thể cấu hình, mã chữ và số và tự động từ chối email rủi ro dựa trên chính sách."
 version: 1.2.0
 metadata:
   openclaw:

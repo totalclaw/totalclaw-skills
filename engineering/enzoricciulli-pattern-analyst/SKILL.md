@@ -1,6 +1,10 @@
 ---
 name: pattern-analyst
 description: 分析互动，以确定恩佐分享的内容的模式、他分享的原因以及它如何与他的目标联系起来。当恩佐询问他的模式/兴趣时，或者当共享揭示模式的重要新内容时，在心跳期间使用进行定期分析。
+description_en: "Analyze interactions to identify patterns in what Enzo shares, why he shares it, and how it connects to his goals. Use during heartbeats for regular analysis when Enzo asks about his patterns/interests, or when sharing important new content that reveals patterns."
+description_ar: "قم بتحليل التفاعلات لتحديد أنماط ما يشاركه Enzo، وسبب مشاركته، وكيفية ارتباطه بأهدافه. استخدمه أثناء نبضات القلب للتحليل المنتظم عندما يسأل Enzo عن أنماطه/اهتماماته، أو عند مشاركة محتوى جديد مهم يكشف عن الأنماط."
+description_ms: "Analisis interaksi untuk menentukan corak kandungan yang dikongsi Enzo, sebab dia berkongsi dan bagaimana ia berkait dengan matlamatnya. Gunakan untuk analisis berkala semasa heartbeat apabila Enzo bertanya tentang corak/minatnya, atau apabila kandungan baharu yang penting didedahkan melalui perkongsian."
+description_vi: "Phân tích tương tác để xác định các mẫu nội dung Enzo chia sẻ, lý do anh ấy chia sẻ và cách nó liên kết với mục tiêu của anh ấy. Sử dụng để phân tích định kỳ trong nhịp tim khi Enzo hỏi về các mẫu/sở thích của mình hoặc khi nội dung mới quan trọng được chia sẻ cho thấy các mẫu."
 
 ---
 

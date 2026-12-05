@@ -1,6 +1,10 @@
 ---
 name: content-remix-studio
 description: 将一篇内容转换为适用于 YouTube、TikTok、Twitter/X、LinkedIn、Instagram、时事通讯和博客的平台优化版本。根据每个平台的算法和受众期望调整语气、格式、长度和风格。
+description_en: "Convert a piece of content into a platform-optimized version for YouTube, TikTok, Twitter/X, LinkedIn, Instagram, newsletters, and blogs. Adjust tone, format, length, and style according to each platform’s algorithms and audience expectations."
+description_ar: "قم بتحويل جزء من المحتوى إلى إصدار محسّن للنظام الأساسي لـ YouTube وTikTok وTwitter/X وLinkedIn وInstagram والنشرات الإخبارية والمدونات. اضبط النغمة والتنسيق والطول والأسلوب وفقًا لخوارزميات كل منصة وتوقعات الجمهور."
+description_ms: "Tukar satu kandungan kepada versi dioptimumkan platform untuk YouTube, TikTok, Twitter/X, LinkedIn, Instagram, surat berita dan blog. Sesuaikan nada, format, panjang dan gaya mengikut algoritma dan jangkaan audiens setiap platform."
+description_vi: "Chuyển đổi một nội dung thành các phiên bản tối ưu hóa nền tảng cho YouTube, TikTok, Twitter/X, LinkedIn, Instagram, bản tin và blog. Điều chỉnh giọng điệu, định dạng, độ dài và phong cách theo thuật toán và kỳ vọng của khán giả mỗi nền tảng."
 metadata:
   openclaw:
     emoji: "🎬"

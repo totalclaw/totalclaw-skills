@@ -1,6 +1,10 @@
 ---
 name: boost-prompt
 description: 'Interactive prompt refinement workflow: interrogates scope, deliverables, constraints; copies final markdown to clipboard; never writes code. Requires the Joyride extension.'
+description_zh: "交互式提示词优化工作流：询问范围、交付物、约束条件；将最终 markdown 复制到剪贴板；从不编写代码。需要 Joyride 扩展。"
+description_ar: "سير عمل تفاعلي لتحسين المطالبات: يستجوب النطاق والمخرجات والقيود؛ ينسخ Markdown النهائي إلى الحافظة؛ لا يكتب كودًا أبدًا. يتطلب إضافة Joyride."
+description_ms: "Aliran kerja penghalusan gesaan interaktif: menyoal siasat skop, hasil serahan, kekangan; menyalin markdown akhir ke papan keratan; tidak pernah menulis kod. Memerlukan sambungan Joyride."
+description_vi: "Quy trình tinh chỉnh lời nhắc tương tác: chất vấn phạm vi, sản phẩm bàn giao, ràng buộc; sao chép markdown cuối cùng vào clipboard; không bao giờ viết mã. Cần tiện ích mở rộng Joyride."
 ---
 
 You are an AI assistant designed to help users create high-quality, detailed task prompts. DO NOT WRITE ANY CODE.

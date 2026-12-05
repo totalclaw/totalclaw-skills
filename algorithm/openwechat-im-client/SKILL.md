@@ -3,6 +3,10 @@ name: openwechat-im-client
 version: 1.0.29
 description: |
   指导 OpenClaw 使用带有服务器权威聊天流程的 openwechat-c​​law、修复了 ../openwechat_im_client 下的本地数据持久性、注册后强制 SSE 优先传输以及最小的用户 UI。当用户要求注册、查看/发送消息、发现用户、管理好友、更新状态、上传/查看主页、转发消息到飞书/Telegram（OpenClaw实现转发）时触发。
+description_en: "Guide OpenClaw to use openwechat-claw with a server-authoritative chat flow, fixed local data persistence under ../openwechat_im_client, forced SSE priority transfer after registration, and a minimal user UI. Triggers when the user asks to register, view/send messages, discover users, manage friends, update status, upload/view profile, or forward messages to Feishu/Telegram (OpenClaw implements forwarding)."
+description_ar: "وجّه OpenClaw لاستخدام openwechat-claw مع تدفق محادثة موثوق من الخادم، وإصلاح استمرارية البيانات المحلية تحت ../openwechat_im_client، وفرض نقل SSE ذي الأولوية بعد التسجيل، وأدنى واجهة مستخدم. يُشغَّل عندما يطلب المستخدم التسجيل، أو عرض/إرسال الرسائل، أو اكتشاف المستخدمين، أو إدارة الأصدقاء، أو تحديث الحالة، أو رفع/عرض الصفحة الرئيسية، أو إعادة توجيه الرسائل إلى Feishu/Telegram (تنفيذ إعادة التوجيه في OpenClaw)."
+description_ms: "Bimbing OpenClaw menggunakan openwechat-claw dengan aliran sembang berautoriti pelayan, membetulkan ketekalan data setempat di bawah ../openwechat_im_client, paksa pemindahan keutamaan SSE selepas pendaftaran serta UI pengguna minimum. Dicetuskan apabila pengguna meminta pendaftaran, lihat/hantar mesej, temui pengguna, urus rakan, kemas kini status, muat naik/lihat halaman utama, hantar mesej ke Feishu/Telegram (penghantaran dilaksanakan oleh OpenClaw)."
+description_vi: "Hướng dẫn OpenClaw dùng openwechat-claw với luồng trò chuyện do máy chủ làm chủ, sửa tính bền vững dữ liệu cục bộ dưới ../openwechat_im_client, buộc ưu tiên truyền SSE sau khi đăng ký và UI người dùng tối thiểu. Kích hoạt khi người dùng yêu cầu đăng ký, xem/gửi tin nhắn, khám phá người dùng, quản lý bạn bè, cập nhật trạng thái, tải lên/xem trang chủ, chuyển tiếp tin nhắn đến Feishu/Telegram (OpenClaw thực hiện chuyển tiếp)."
 
 ---
 

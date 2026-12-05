@@ -2,6 +2,10 @@
 name: zen-founder-agent
 emoji: 🦞💰
 description: 分析初创公司的融资演讲稿并与 Zen.GP 投资者数据库中的风险投资人进行匹配
+description_en: "Analyze startup pitch decks and match them with VCs in the Zen.GP investor database"
+description_ar: "قم بتحليل عروض العروض التقديمية الخاصة ببدء التشغيل ومطابقتها مع رؤوس الأموال الاستثمارية الموجودة في قاعدة بيانات مستثمري Zen.GP"
+description_ms: "Analisis pembentangan pembiayaan startup dan padankan dengan pelabur modal teroka dalam pangkalan data pelabur Zen.GP"
+description_vi: "Phân tích bài thuyết trình gọi vốn của startup và ghép với các nhà đầu tư mạo hiểm trong cơ sở dữ liệu nhà đầu tư Zen.GP"
 category: business
 metadata: {"openclaw":{"requires":{"env":["ZEN_FOUNDER_AGENT_API_KEY"],"bins":["curl"]},"primaryEnv":"ZEN_FOUNDER_AGENT_API_KEY"}}
 ---

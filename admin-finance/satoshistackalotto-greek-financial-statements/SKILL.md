@@ -1,6 +1,10 @@
 ---
 name: greek-financial-statements
 description: 希腊财务报表生成 — 损益表、资产负债表、增值税摘要以及 EGLS 集成。完整性门可防止部分输出。
+description_en: "Greek financial statement generation – Profit and Loss Statement, Balance Sheet, VAT Summary, and EGLS integration. Integrity gates prevent partial output."
+description_ar: "إنشاء البيانات المالية اليونانية - بيان الربح والخسارة، والميزانية العمومية، وملخص ضريبة القيمة المضافة، وتكامل EGLS. بوابات النزاهة تمنع الإخراج الجزئي."
+description_ms: "Penjanaan penyata kewangan Yunani — penyata untung rugi, kunci kira-kira, ringkasan VAT dan integrasi EGLS. Gerbang kesempurnaan menghalang output separa."
+description_vi: "Tạo báo cáo tài chính Hy Lạp — báo cáo lãi lỗ, bảng cân đối, tóm tắt VAT và tích hợp EGLS. Cổng kiểm tra đầy đủ ngăn đầu ra một phần."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

@@ -1,6 +1,10 @@
 ---
 name: translink-cli
 description: "使用本地 translink_* 命令或插件斜杠命令查询、排除故障并解释 Translink SEQ GTFS 静态 + 实时数据。用于计划查找、停靠点/路线/行程连接、车辆/行程实时检查、警报、模式漂移审查、PK/FK 推理和分页过滤。"
+description_en: "Query, troubleshoot, and interpret Translink SEQ GTFS static + live data using native translink_* commands or plugin slash commands. Used for plan lookup, stop/route/trip connections, vehicle/trip live inspection, alerts, pattern drift review, PK/FK inference and pagination filtering."
+description_ar: "الاستعلام عن بيانات Translink SEQ GTFS الثابتة + المباشرة واستكشاف الأخطاء وإصلاحها وتفسيرها باستخدام أوامر translink_* الأصلية أو أوامر الشرطة المائلة للمكونات الإضافية. يستخدم للبحث عن الخطة، واتصالات التوقف/المسار/الرحلة، والفحص المباشر للمركبة/الرحلة، والتنبيهات، ومراجعة انحراف النمط، واستدلال PK/FK وتصفية الصفحات."
+description_ms: "Gunakan arahan translink_* tempatan atau arahan slash pemalam untuk menyoal, menyelesaikan masalah dan menerangkan data statik + masa nyata Translink SEQ GTFS. Untuk carian jadual, sambungan hentian/laluan/perjalanan, semakan masa nyata kenderaan/perjalanan, amaran, semakan hanyutan mod, penaakulan PK/FK dan penapisan berhalaman."
+description_vi: "Sử dụng lệnh translink_* cục bộ hoặc lệnh gạch chéo của plugin để truy vấn, khắc phục sự cố và giải thích dữ liệu tĩnh + thời gian thực Translink SEQ GTFS. Dùng cho tra cứu lịch trình, kết nối điểm dừng/tuyến/hành trình, kiểm tra thời gian thực xe/hành trình, cảnh báo, rà soát lệch mẫu, suy luận PK/FK và lọc phân trang."
 
 ---
 

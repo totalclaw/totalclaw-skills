@@ -2,6 +2,10 @@
 name: chart-image
 description: |
   从数据生成出版质量的图表图像。支持折线图、条形图、面积图、点图、烛台图、饼图/圆环图、热图、多系列图和堆积图。在可视化数据、创建图表、绘制时间序列或生成报告/警报的图表图像时使用。专为 Fly.io/VPS 部署而设计 - 无需本机编译，无需 Puppeteer，无需浏览器。带有预构建二进制文件的纯 Node.js。
+description_en: "Generate publication-quality chart images from data. Supports line, bar, area, dot, candlestick, pie/donut, heatmap, multi-series, and stacked charts. Use when visualizing data, creating charts, plotting time series, or generating chart images for reports/alerts. Designed for Fly.io/VPS deployment - no native compilation, no Puppeteer, no browser. Pure Node.js with prebuilt binaries."
+description_ar: "إنشاء صور مخططات بجودة النشر من البيانات. يدعم المخططات الخطية والشريطية والمساحية والنقطية والشموع والكعكية/الدائرية المجوفة والحرارية ومتعددة السلاسل والمكدسة. يُستخدم عند تصور البيانات، إنشاء مخططات، رسم السلاسل الزمنية أو إنشاء صور مخططات للتقارير/التنبيهات. مصمم لنشر Fly.io/VPS - بدون تجميع أصلي، بدون Puppeteer، بدون متصفح. Node.js خالص مع ملفات ثنائية مبنية مسبقًا."
+description_ms: "Jana imej carta berkualiti penerbitan daripada data. Menyokong carta garis, bar, kawasan, titik, candlestick, pai/donat, haba, berbilang siri dan bertindan. Digunakan semasa memvisualisasikan data, mencipta carta, memplot siri masa atau menjana imej carta untuk laporan/amaran. Direka untuk deployment Fly.io/VPS - tiada penyusunan asli, tiada Puppeteer, tiada pelayar. Node.js tulen dengan binari prabina."
+description_vi: "Tạo hình ảnh biểu đồ chất lượng xuất bản từ dữ liệu. Hỗ trợ biểu đồ đường, cột, vùng, điểm, nến, tròn/vành khuyên, bản đồ nhiệt, đa chuỗi và xếp chồng. Dùng khi trực quan hóa dữ liệu, tạo biểu đồ, vẽ chuỗi thời gian hoặc tạo hình ảnh biểu đồ cho báo cáo/cảnh báo. Thiết kế cho triển khai Fly.io/VPS - không cần biên dịch gốc, không cần Puppeteer, không cần trình duyệt. Node.js thuần với tệp nhị phân dựng sẵn."
 
 ---
 

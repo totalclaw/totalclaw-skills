@@ -1,6 +1,10 @@
 ---
 name: aiqbee
 description: 通过 MCP 连接到您的 Aiqbee 知识图。在您的架构、投资组合和数字战略大脑中搜索、创建和链接神经元。
+description_en: "Connect to your Aiqbee knowledge graph via MCP. Search, create and link neurons across your architecture, portfolio and digital strategy brain."
+description_ar: "اتصل بالرسم البياني المعرفي الخاص بـ Aiqbee عبر MCP. ابحث عن الخلايا العصبية وأنشئها واربطها في عقل بنيتك ومحفظتك وإستراتيجيتك الرقمية."
+description_ms: "Sambung ke graf pengetahuan Aiqbee anda melalui MCP. Cari, cipta dan pautkan neuron merentas seni bina, portfolio dan strategi digital Otak anda."
+description_vi: "Kết nối với đồ thị tri thức Aiqbee của bạn thông qua MCP. Tìm kiếm, tạo và liên kết các neuron trong kiến trúc, danh mục đầu tư và Bộ não chiến lược số của bạn."
 homepage: https://aiqbee.com
 metadata: {"clawdbot":{"emoji":"🧠"}}
 ---

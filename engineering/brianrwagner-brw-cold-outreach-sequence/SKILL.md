@@ -1,6 +1,10 @@
 ---
 name: cold-outreach-sequence
 description: 为 LinkedIn 和电子邮件构建个性化冷外展序列。当有人需要接触潜在客户、预热冷门或建立系统的外展引擎时使用。涵盖研究、连接请求、后续行动和转换。
+description_en: "Build personalized cold outreach sequences for LinkedIn and email. Used when someone needs to reach out to a prospect, warm up a cold call, or set up a systematic outreach engine. Covers research, connection requests, follow-up, and conversions."
+description_ar: "أنشئ تسلسلات تواصل باردة مخصصة لـ LinkedIn والبريد الإلكتروني. يُستخدم عندما يحتاج شخص ما إلى التواصل مع عميل محتمل، أو الاستعداد لمكالمة باردة، أو إعداد محرك تواصل منهجي. يغطي البحث وطلبات الاتصال والمتابعة والتحويلات."
+description_ms: "Bina jujukan jangkauan sejuk diperibadikan untuk LinkedIn dan e-mel. Gunakan apabila seseorang perlu menghubungi prospek, memanaskan prospek sejuk atau membina Enjin jangkauan sistematik. Merangkumi penyelidikan, permintaan sambungan, tindakan susulan dan penukaran."
+description_vi: "Xây dựng chuỗi tiếp cận lạnh được cá nhân hóa cho LinkedIn và email. Sử dụng khi ai đó cần tiếp cận khách hàng tiềm năng, làm nóng mối quan hệ lạnh hoặc thiết lập hệ thống tiếp cận Công cụ. Bao gồm nghiên cứu, yêu cầu kết nối, theo dõi và chuyển đổi."
 
 ---
 

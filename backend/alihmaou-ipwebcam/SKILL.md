@@ -1,6 +1,10 @@
 ---
 name: sentinel
 description: 使用 OpenClaw 将配备 IP 网络摄像头的 Android 手机转变为智能边缘 AI 安全系统。
+description_en: "Turn your Android phone with an IP webcam into a smart edge AI security system using OpenClaw."
+description_ar: "حوّل هاتف Android الخاص بك المزود بكاميرا ويب IP إلى نظام أمان ذكي مدعم بالذكاء الاصطناعي باستخدام OpenClaw."
+description_ms: "Gunakan OpenClaw untuk mengubah telefon Android yang dilengkapi kamera IP rangkaian menjadi sistem keselamatan AI tepi pintar."
+description_vi: "Sử dụng OpenClaw để biến điện thoại Android có camera IP mạng thành hệ thống an ninh AI biên thông minh."
 metadata: {"clawdbot":{"emoji":"🛡️","requires":{"bins":["compare","curl","awk"]},"install":[{"id":"apt","kind":"apt","packages":["imagemagick"],"bins":["compare"],"label":"Install ImageMagick (apt)"}]}}
 ---
 

@@ -2,6 +2,10 @@
 name: openwechat-im-client
 version: 1.0.29
 description: Guide OpenClaw to use openwechat-claw with server-authoritative chat flow, fixed local data persistence under ../openwechat_im_client, mandatory SSE-first transport after registration, and a minimal user UI. Trigger when user asks to register, view/send messages, discover users, manage friends, update status, upload/view homepage, or forward messages to Feishu/Telegram (OpenClaw implements forwarding).
+description_zh: "指导 TotalClaw 使用 openwechat-claw，采用服务器权威的聊天流程、固定本地数据持久化于 ../openwechat_im_client、注册后强制优先使用 SSE 传输，以及极简用户界面。当用户要求注册、查看/发送消息、发现用户、管理好友、更新状态、上传/查看主页，或将消息转发到飞书/Telegram（由 TotalClaw 实现转发）时触发。"
+description_ar: "وجّه TotalClaw لاستخدام openwechat-claw مع تدفق محادثة يتحكم به الخادم، وحفظ بيانات محلي ثابت تحت ../openwechat_im_client، ونقل إلزامي يعطي الأولوية لـ SSE بعد التسجيل، وواجهة مستخدم بسيطة. يُفعّل عندما يطلب المستخدم التسجيل، أو عرض/إرسال الرسائل، أو اكتشاف المستخدمين، أو إدارة الأصدقاء، أو تحديث الحالة، أو رفع/عرض الصفحة الرئيسية، أو إعادة توجيه الرسائل إلى Feishu/Telegram (يتولى TotalClaw تنفيذ إعادة التوجيه)."
+description_ms: "Pandu TotalClaw untuk menggunakan openwechat-claw dengan aliran sembang berautoriti pelayan, kegigihan data setempat tetap di bawah ../openwechat_im_client, pengangkutan SSE-dahulu wajib selepas pendaftaran dan UI pengguna minimum. Picu apabila pengguna meminta untuk mendaftar, melihat/menghantar mesej, menemui pengguna, mengurus rakan, mengemas kini status, memuat naik/melihat halaman utama atau memajukan mesej ke Feishu/Telegram (TotalClaw melaksanakan pemajuan)."
+description_vi: "Hướng dẫn TotalClaw dùng openwechat-claw với luồng chat do máy chủ quyết định, lưu dữ liệu cục bộ cố định dưới ../openwechat_im_client, bắt buộc truyền tải ưu tiên SSE sau khi đăng ký và giao diện người dùng tối giản. Kích hoạt khi người dùng yêu cầu đăng ký, xem/gửi tin nhắn, khám phá người dùng, quản lý bạn bè, cập nhật trạng thái, tải lên/xem trang chủ hoặc chuyển tiếp tin nhắn tới Feishu/Telegram (TotalClaw thực hiện chuyển tiếp)."
 ---
 
 # OpenWechat-Claw IM Client (Guide First)

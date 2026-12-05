@@ -9,6 +9,14 @@ description: |
   进步。触发条件：“todo”、“task”、“提醒我”、“due”、“deadline”、
   “付款”、“账单”、“积压”、“我需要做什么”、“逾期什么”、
   “添加到我的列表”。
+description_en: >-
+  Manage Bun-do tasks and projects — add tasks, edit tasks, delete tasks, toggle completion, manage subtasks and log project progress entries. Use when the user says "add a todo", "update task", "delete task", "mark complete", "add subtask", "log progress", "update project" or any variation of managing tasks/projects. Also use when the agent finishes work and needs to log progress. Triggers: "todo", "task", "remind me", "due", "deadline", "payment", "bill", "backlog", "what do I need to do", "what's overdue", "add to my list".
+description_ar: >-
+  إدارة مهام ومشاريع Bun-do - إضافة مهام، تعديل مهام، حذف مهام، تبديل الإنجاز، إدارة المهام الفرعية، وتسجيل إدخالات تقدم المشروع. يُستخدم عندما يقول المستخدم "أضف مهمة" أو "حدّث المهمة" أو "احذف المهمة" أو "علّم كمنجزة" أو "أضف مهمة فرعية" أو "سجّل التقدم" أو "حدّث المشروع" أو أي صيغة لإدارة المهام/المشاريع. يُستخدم أيضاً عندما يكمل وكيل خدمة العملاء عملاً ويحتاج إلى تسجيل التقدم. المحفزات: "todo" و"task" و"ذكّرني" و"due" و"deadline" و"دفعة" و"فاتورة" و"متراكم" و"ما الذي عليّ فعله" و"ما المتأخر" و"أضف إلى قائمتي".
+description_ms: >-
+  Urus tugasan dan projek Bun-do - tambah tugasan, edit tugasan, padam tugasan, togol selesai, urus subtugasan dan rekod entri kemajuan projek. Guna apabila pengguna berkata "tambah tugasan", "kemas kini tugasan", "padam tugasan", "tanda selesai", "tambah subtugasan", "rekod kemajuan", "kemas kini projek" atau sebarang variasi pengurusan tugasan/projek. Juga boleh digunakan apabila ejen perkhidmatan pelanggan selesai kerja dan perlu merekod kemajuan. Pencetus: "todo", "task", "ingatkan saya", "due", "deadline", "bayaran", "bil", "tunggakan", "apa yang perlu saya buat", "apa yang lewat", "tambah ke senarai saya".
+description_vi: >-
+  Quản lý nhiệm vụ và dự án Bun-do - thêm nhiệm vụ, sửa nhiệm vụ, xóa nhiệm vụ, chuyển trạng thái hoàn thành, quản lý nhiệm vụ con và ghi mục tiến độ dự án. Dùng khi người dùng nói "thêm việc cần làm", "cập nhật nhiệm vụ", "xóa nhiệm vụ", "đánh dấu hoàn thành", "thêm nhiệm vụ con", "ghi tiến độ", "cập nhật dự án" hoặc bất kỳ biến thể nào của quản lý nhiệm vụ/dự án. Cũng dùng khi nhân viên hỗ trợ hoàn thành công việc và cần ghi tiến độ. Điều kiện kích hoạt: "todo", "task", "nhắc tôi", "due", "deadline", "thanh toán", "hóa đơn", "tồn đọng", "tôi cần làm gì", "cái gì quá hạn", "thêm vào danh sách của tôi".
 
 ---
 

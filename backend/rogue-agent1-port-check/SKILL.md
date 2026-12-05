@@ -2,6 +2,10 @@
 name: port-check
 version: 1.0.0
 description: 检查服务是否在给定的主机：端口对上响应。支持具有可配置超时的 TCP 和 HTTP 检查。用于服务监控、健康检查和网络调试。
+description_en: "Checks whether the service is responding on the given host:port pair. Supports TCP and HTTP checks with configurable timeouts. Used for service monitoring, health checking and network debugging."
+description_ar: "التحقق مما إذا كانت الخدمة تستجيب على المضيف المحدد: زوج المنفذ. يدعم عمليات التحقق TCP وHTTP مع مهلات قابلة للتكوين. يستخدم لمراقبة الخدمة والتحقق من الصحة وتصحيح أخطاء الشبكة."
+description_ms: "Semak sama ada perkhidmatan bertindak balas pada pasangan hos:port yang diberikan. Menyokong semakan TCP dan HTTP dengan tamat masa boleh dikonfigurasi. Untuk pemantauan perkhidmatan, semakan kesihatan dan penyahpepijatan rangkaian."
+description_vi: "Kiểm tra xem dịch vụ có phản hồi trên cặp máy chủ:cổng đã cho. Hỗ trợ kiểm tra TCP và HTTP với thời gian chờ có thể cấu hình. Dùng cho giám sát dịch vụ, kiểm tra sức khỏe và gỡ lỗi mạng."
 metadata: {"clawdbot":{"emoji":"🔌","requires":{"bins":["nc","curl"]}}}
 ---
 

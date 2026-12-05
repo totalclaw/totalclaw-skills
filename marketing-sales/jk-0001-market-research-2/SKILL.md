@@ -2,6 +2,14 @@
 name: market-research
 description: |
   为个体创业者企业进行结构化市场研究。在确定市场规模、了解行业动态、广泛绘制竞争格局、识别趋势或根据外部数据构建客户角色时使用。涵盖 TAM/SAM/SOM 估算、免费数据源、趋势分析和角色构建。触发“研究这个市场”、“这个市场有多大”、“了解行业”、“市场趋势”、“这个领域的参与者是谁”、“市场分析”。
+description_en: >-
+  Conduct structured market research for solopreneur businesses. Use when sizing a market, understanding industry dynamics, mapping the competitive landscape broadly, identifying trends, or building customer personas from external data. Covers TAM/SAM/SOM estimation, free data sources, trend analysis, and persona construction. Triggers: "research this market", "how big is this market", "understand the industry", "market trends", "who are the players in this space", "market analysis".
+description_ar: >-
+  إجراء بحث سوق منظم لأعمال رائد الأعمال الفردي. يُستخدم عند تحديد حجم السوق، أو فهم ديناميكيات القطاع، أو رسم المشهد التنافسي على نطاق واسع، أو تحديد الاتجاهات، أو بناء شخصيات العملاء من بيانات خارجية. يغطي تقدير TAM/SAM/SOM ومصادر البيانات المجانية وتحليل الاتجاهات وبناء الشخصيات. التفعيل: "ابحث في هذا السوق"، "ما حجم هذا السوق"، "فهم القطاع"، "اتجاهات السوق"، "من هم اللاعبون في هذا المجال"، "تحليل السوق".
+description_ms: >-
+  Jalankan penyelidikan pasaran berstruktur untuk perniagaan usahawan individu. Gunakan apabila menentukan saiz pasaran, memahami dinamik industri, memetakan landskap persaingan secara meluas, mengenal pasti trend atau membina Peranan pelanggan berdasarkan data luaran. Merangkumi anggaran TAM/SAM/SOM, sumber data percuma, analisis trend dan pembinaan Peranan. Picu "kaji pasaran ini", "sebesar mana pasaran ini", "fahami industri", "trend pasaran", "siapa pemain dalam bidang ini", "analisis pasaran".
+description_vi: >-
+  Thực hiện nghiên cứu thị trường có cấu trúc cho doanh nghiệp doanh nhân cá nhân. Sử dụng khi xác định quy mô thị trường, hiểu động lực ngành, vẽ bản đồ cạnh tranh rộng, xác định xu hướng hoặc xây dựng chân dung khách hàng Vai trò dựa trên dữ liệu bên ngoài. Bao gồm ước tính TAM/SAM/SOM, nguồn dữ liệu miễn phí, phân tích xu hướng và xây dựng Vai trò. Kích hoạt "nghiên cứu thị trường này", "thị trường này lớn đến mức nào", "hiểu ngành", "xu hướng thị trường", "ai là người chơi trong lĩnh vực này", "phân tích thị trường".
 
 ---
 

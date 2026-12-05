@@ -1,6 +1,10 @@
 ---
 name: local-llama-tts
 description: 使用 llama-tts (llama.cpp) 和 OuteTTS-1.0-0.6B 模型进行本地文本转语音。
+description_en: "Local text-to-speech using llama-tts (llama.cpp) and the OuteTTS-1.0-0.6B model."
+description_ar: "تحويل النص إلى كلام محلي باستخدام llama-tts (llama.cpp) ونموذج OuteTTS-1.0-0.6B."
+description_ms: "Gunakan llama-tts (llama.cpp) dan model OuteTTS-1.0-0.6B untuk penukaran teks ke pertuturan setempat."
+description_vi: "Sử dụng llama-tts (llama.cpp) và mô hình OuteTTS-1.0-0.6B để chuyển văn bản thành giọng nói cục bộ."
 metadata:
   {
     "openclaw":

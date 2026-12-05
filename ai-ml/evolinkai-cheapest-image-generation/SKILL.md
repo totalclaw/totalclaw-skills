@@ -1,6 +1,10 @@
 ---
 name: cheapest-image-generation
 description: 可能是最便宜的 AI 图像生成（~0.0036 美元/图像）。通过 EvoLink API 进行文本到图像转换。
+description_en: "Probably the cheapest AI image generation (~$0.0036/image). Text to image conversion via EvoLink API."
+description_ar: "ربما يكون أرخص جيل من صور الذكاء الاصطناعي (~ 0.0036 دولار/صورة). تحويل النص إلى صورة عبر EvoLink API."
+description_ms: "Mungkin penjanaan imej AI paling murah (~0.0036 USD/imej). Penukaran teks ke imej melalui EvoLink API."
+description_vi: "Có thể là tính năng tạo ảnh AI rẻ nhất (~0,0036 USD/ảnh). Chuyển văn bản thành ảnh qua EvoLink API."
 homepage: https://evolink.ai
 metadata: {"openclaw": {"emoji": "🖼️", "requires": {"env": ["EVOLINK_API_KEY"]}, "primaryEnv": "EVOLINK_API_KEY"}}
 ---

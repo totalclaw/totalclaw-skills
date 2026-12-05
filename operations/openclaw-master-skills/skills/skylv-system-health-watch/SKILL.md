@@ -1,5 +1,9 @@
 ---
 description: Real-time monitoring of agent memory, API calls, and errors
+description_zh: "实时监控代理内存、API 调用和错误"
+description_ar: "مراقبة فورية لذاكرة الوكيل واستدعاءات API والأخطاء"
+description_ms: "Pemantauan masa nyata memori agen, panggilan API dan ralat"
+description_vi: "Giám sát thời gian thực bộ nhớ agent, lệnh gọi API và lỗi"
 keywords: monitoring, health, metrics, observability
 name: skylv-self-health-monitor
 triggers: self health monitor

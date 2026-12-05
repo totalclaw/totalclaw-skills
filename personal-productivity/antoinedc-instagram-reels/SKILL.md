@@ -2,6 +2,10 @@
 name: instagram-reels
 version: "1.0.0"
 description: 下载 Instagram Reels、转录音频并提取字幕。共享卷轴 URL 并获取包含原始描述的完整记录。
+description_en: "Download Instagram Reels, transcribe audio and extract subtitles. Share scroll URL and get the full log with the original description."
+description_ar: "قم بتنزيل Instagram Reels ونسخ الصوت واستخراج الترجمة. قم بمشاركة التمرير URL واحصل على السجل الكامل مع الوصف الأصلي."
+description_ms: "Muat turun Instagram Reels, transkripsikan audio dan ekstrak sari kata. Kongsi reel URL dan dapatkan rekod lengkap termasuk penerangan asal."
+description_vi: "Tải xuống Instagram Reels, chép lời âm thanh và trích xuất phụ đề. Chia sẻ reel URL và nhận bản ghi đầy đủ kèm mô tả gốc."
 metadata:
   openclaw:
     requires:

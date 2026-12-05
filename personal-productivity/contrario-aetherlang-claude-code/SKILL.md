@@ -1,6 +1,10 @@
 ---
 name: aetherlang-claude-code
 description: 使用九个用于烹饪、商业、研究、营销和战略分析的专用引擎执行 Claude Code 中的 AetherLang V3 AI 工作流程。
+description_en: "Execute AetherLang V3 AI workflows in Claude Code using nine specialized engines for cooking, business, research, marketing, and strategic analysis."
+description_ar: "نفّذ سير عمل AetherLang V3 AI في Claude Code باستخدام تسعة محركات مخصصة للطهي والأعمال والبحث والتسويق والتحليل الاستراتيجي."
+description_ms: "Jalankan aliran kerja AI AetherLang V3 dalam Claude Code menggunakan sembilan enjin khusus untuk masakan, perniagaan, penyelidikan, pemasaran dan analisis strategik."
+description_vi: "Thực thi các Công cụ chuyên dụng cho nấu ăn, kinh doanh, nghiên cứu, tiếp thị và phân tích chiến lược trong AetherLang V3 AI Quy trình trình trên Claude Code."
 version: 1.0.3
 author: contrario
 homepage: https://masterswarm.net

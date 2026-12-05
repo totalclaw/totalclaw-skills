@@ -1,6 +1,10 @@
 ---
 name: awscli
 description: 使用 AWS CLI 管理 AWS Lightsail 和 EC2 实例
+description_en: "Managing AWS Lightsail and EC2 instances using AWS CLI"
+description_ar: "إدارة مثيلات AWS Lightsail وEC2 باستخدام AWS CLI"
+description_ms: "Urus instans AWS Lightsail dan EC2 menggunakan kunci AWS"
+description_vi: "Quản lý phiên bản AWS Lightsail và EC2 bằng AWS"
 version: 1.0.0
 author: RajithSanjaya
 ---

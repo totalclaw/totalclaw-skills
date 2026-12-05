@@ -11,6 +11,14 @@ description: |
   - “竞争对手使用哪些关键词？”
   - “生成亚马逊批量上传文件”
   要求： mcp__launchfast__amazon_keyword_research 可用
+description_en: >-
+  Amazon PPC keyword research using LaunchFast MCP. Analyze up to 15 competitor ASINs at once, extract ranking keywords, break down by match type, and generate an Amazon Sponsored Products bulk operations CSV ready to upload. Use this skill to: - "PPC research for [ASIN]" - "Find keywords for my Amazon listing" - "Build a PPC campaign for [product]" - "What keywords do competitors use?" - "Generate an Amazon bulk upload file" Requirements: mcp__launchfast__amazon_keyword_research available
+description_ar: >-
+  بحث كلمات Amazon PPC المفتاحية باستخدام LaunchFast MCP. حلّل حتى 15 ASIN منافسًا فورًا، واستخرج الكلمات المفتاحية المرتبة، وقسّمها حسب نوع المطابقة، وأنشئ ملف CSV لعمليات Amazon Sponsored Products المجمّعة جاهزًا للتحميل. استخدم هذه المهارة لـ: - "بحث PPC لـ[ASIN]" - "ابحث عن كلمات مفتاحية لقائمتي على Amazon" - "أنشئ حملة PPC لـ[منتج]" - "ما الكلمات المفتاحية التي يستخدمها المنافسون؟" - "أنشئ ملف تحميل مجمّع لـAmazon" المتطلبات: mcp__launchfast__amazon_keyword_research متاح
+description_ms: >-
+  Gunakan LaunchFast MCP untuk penyelidikan kata kunci Amazon PPC. Analisis sehingga 15 ASIN pesaing segera, ekstrak kata kunci kedudukan, pecahkan mengikut jenis padanan, dan jana CSV operasi pukal Amazon Sponsored Products sedia untuk dimuat naik. Gunakan Kemahiran ini untuk: - "Penyelidikan PPC untuk [ASIN]" - "Cari kata kunci untuk penyenaraian Amazon saya" - "Bina kempen PPC untuk [produk]" - "Kata kunci apa yang digunakan oleh pesaing?" - "Jana fail muat naik pukal Amazon" Keperluan: mcp__launchfast__amazon_keyword_research tersedia
+description_vi: >-
+  Sử dụng LaunchFast MCP để nghiên cứu từ khóa Amazon PPC. Phân tích tối đa 15 ASIN của đối thủ cạnh tranh ngay lập tức, trích xuất từ khóa xếp hạng, phân chia theo loại khớp và tạo tệp CSV thao tác hàng loạt Amazon Sponsored Products sẵn sàng để tải lên. Sử dụng Kỹ năng này để: - "Nghiên cứu PPC cho [ASIN]" - "Tìm từ khóa cho danh sách Amazon của tôi" - "Tạo chiến dịch PPC cho [sản phẩm]" - "Đối thủ cạnh tranh sử dụng những từ khóa nào?" - "Tạo tệp tải lên hàng loạt Amazon" Yêu cầu: mcp__launchfast__amazon_keyword_research khả dụng
 
 argument-hint: "[ASIN1] [ASIN2] ... | \"ppc [keyword]\""
 ---

@@ -1,6 +1,10 @@
 ---
 name: immortal-brain
 description: Agent AI Autonom Proactiv v5.0 pentru OpenClaw. Workflow automat cu cercetare, analiză, planificare și execuție. Feedback loop cu timeout 6 minute, conexiuni între task-uri și învățare continuă. Frecvență 2 minute cu raportare procentuală.
+description_zh: "面向 TotalClaw 的 Agent AI Autonom Proactiv v5.0。自动化工作流，包含研究、分析、规划和执行。6 分钟超时的反馈循环、任务间连接和持续学习。2 分钟频率并带百分比报告。"
+description_ar: "وكيل ذكاء اصطناعي مستقل واستباقي الإصدار 5.0 لـ TotalClaw. سير عمل آلي مع البحث والتحليل والتخطيط والتنفيذ. حلقة تغذية راجعة بمهلة 6 دقائق، وروابط بين المهام وتعلّم مستمر. تكرار كل دقيقتين مع تقارير نسبية."
+description_ms: "Ejen AI Autonom Proaktif v5.0 untuk TotalClaw. Aliran kerja automatik dengan penyelidikan, analisis, perancangan dan pelaksanaan. Gelung maklum balas dengan tamat masa 6 minit, sambungan antara tugasan dan pembelajaran berterusan. Kekerapan 2 minit dengan pelaporan peratusan."
+description_vi: "Agent AI tự chủ chủ động v5.0 cho TotalClaw. Quy trình tự động gồm nghiên cứu, phân tích, lập kế hoạch và thực thi. Vòng phản hồi với thời gian chờ 6 phút, liên kết giữa các tác vụ và học liên tục. Tần suất 2 phút với báo cáo theo phần trăm."
 ---
 
 # Immortal Brain v5.0 - AGENT AUTONOM PROACTIV

@@ -2,6 +2,10 @@
 name: bluesky
 version: 1.6.0
 description: 完整的 Bluesky CLI：发帖、回复、点赞、转发、关注、屏蔽、静音、搜索、话题、图片。从终端参与 Bluesky 所需的一切。
+description_en: "Complete Bluesky CLI: post, reply, like, forward, follow, block, mute, search, topics, pictures. Everything you need to participate in Bluesky from your terminal."
+description_ar: "استكمال Bluesky CLI: نشر، رد، إعجاب، إعادة توجيه، متابعة، حظر، كتم الصوت، بحث، مواضيع، صور. كل ما تحتاجه للمشاركة في Bluesky من جهازك الطرفي."
+description_ms: "Bluesky CLI lengkap: siaran, balasan, suka, siaran semula, ikut, sekat, senyap, carian, topik, imej. Segala yang diperlukan untuk menyertai Bluesky dari terminal."
+description_vi: "Bộ công cụ Bluesky CLI hoàn chỉnh: đăng bài, trả lời, thích, đăng lại, theo dõi, chặn, tắt tiếng, tìm kiếm, chủ đề, hình ảnh. Mọi thứ cần thiết để tham gia Bluesky từ terminal."
 homepage: https://bsky.app
 metadata:
   openclaw:

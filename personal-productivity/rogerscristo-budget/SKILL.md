@@ -1,6 +1,10 @@
 ---
 name: budget-tracker
 description: 跟踪代理支出、设置预算和警报并防止意外账单。当客服人员需要记录费用、检查剩余预算、设置支出限额或获取成本摘要时使用。对于拥有真金白银的自主代理来说至关重要。
+description_en: "Track agency expenses, Settings budgets and alerts and prevent unexpected bills. Used when agents need to record charges, check remaining budget, Settings spending limits, or obtain a cost summary. Crucial for autonomous agents with real money."
+description_ar: "تتبع نفقات الوكيل، وحدد الميزانيات والتنبيهات، وامنع الفواتير غير المتوقعة. يُستخدم عندما يحتاج الوكلاء إلى تسجيل الرسوم، أو التحقق من الميزانية المتبقية، أو تعيين حدود الإنفاق، أو الحصول على ملخص التكلفة. أمر بالغ الأهمية للوكلاء المستقلين الذين لديهم أموال حقيقية."
+description_ms: "Jejak perbelanjaan ejen, belanjawan Tetapan dan amaran serta halang bil tidak dijangka. Gunakan apabila ejen perlu merekod perbelanjaan, menyemak baki belanjawan, had perbelanjaan Tetapan atau mendapatkan ringkasan kos. Penting untuk ejen autonom yang memegang wang sebenar."
+description_vi: "Theo dõi chi tiêu tác nhân, ngân sách Cài đặt và cảnh báo, đồng thời ngăn hóa đơn bất ngờ. Dùng khi nhân viên hỗ trợ cần ghi chi phí, kiểm tra ngân sách còn lại, giới hạn chi tiêu Cài đặt hoặc lấy tóm tắt chi phí. Rất quan trọng với tác nhân tự chủ dùng tiền thật."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "💰", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

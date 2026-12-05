@@ -2,6 +2,10 @@
 name: flights
 version: 1.2.0
 description: 通过 Google Flights 搜索航班。查找直达/转机航班，按时间和舱位筛选，获取预订链接。支持城市名称（纽约、伦敦、东京）以及自动多机场搜索。无需 API 密钥。
+description_en: "Search for flights with Google Flights. Find direct/connecting flights, filter by time and cabin, and get booking links. Supports city names (New York, London, Tokyo) and automatic multi-airport search. No API key is required."
+description_ar: "ابحث عن الرحلات الجوية باستخدام Google Flights. ابحث عن الرحلات المباشرة/المتصلة، وقم بالتصفية حسب الوقت والمقصورة، واحصل على روابط الحجز. يدعم أسماء المدن (نيويورك ولندن وطوكيو) والبحث التلقائي في المطارات المتعددة. لا يلزم وجود مفتاح API."
+description_ms: "Cari penerbangan melalui Google Flights. Cari penerbangan terus/berpindah, tapis mengikut masa dan kelas, dapatkan pautan tempahan. Menyokong nama bandar (New York, London, Tokyo) serta carian berbilang lapangan terbang automatik. Tidak memerlukan kunci API."
+description_vi: "Tìm kiếm chuyến bay qua Google Flights. Tìm chuyến bay thẳng/trung chuyển, lọc theo thời gian và hạng, lấy liên kết đặt vé. Hỗ trợ tên thành phố (New York, London, Tokyo) và tự động tìm kiếm nhiều sân bay. Không cần khóa API."
 
 ---
 

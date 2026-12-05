@@ -3,6 +3,10 @@ name: art-philosophy
 version: 1.1.0
 description: |
   自动学习您的视觉语言。适应您的看法、您的价值观以及您的创造原因。与您一起成长的艺术哲学——从色彩理论到构图，再到您选择背后的意义。建立在三个原则之上：易错论（错误就是数据）、关系本体论（所有艺术都是与他人的交流）和游戏（发现而非计划视觉声音的方法）。
+description_en: "Automatically learn your visual language. Adapt to how you see, what you value, and why you create. An art philosophy that grows with you - from color theory to composition to the meaning behind your choices. Built on three principles: fallibilism (mistakes are data), relational ontology (all art is communication with others), and play (a method for discovering rather than planning a visual voice)."
+description_ar: "تعلّم لغتك البصرية تلقائيًا. تكيّف مع رؤيتك وقيمك وسبب إبداعك. فلسفة فنية تنمو معك - من نظرية الألوان إلى التكوين إلى المعنى وراء اختياراتك. مبنية على ثلاثة مبادئ: قابلية الخطأ (الأخطاء بيانات)، الأنطولوجيا العلائقية (كل الفن تواصل مع الآخرين)، واللعب (منهج لاكتشاف الصوت البصري بدلًا من التخطيط له)."
+description_ms: "Belajar bahasa visual anda secara automatik. Menyesuaikan dengan pandangan, nilai dan sebab anda mencipta. Falsafah seni yang berkembang bersama anda—daripada teori warna kepada komposisi, hingga makna di sebalik pilihan anda. Dibina atas tiga prinsip: falibilisme (kesilapan ialah data), ontologi hubungan (semua seni ialah komunikasi dengan orang lain) dan permainan (pendekatan untuk menemui bukan merancang suara visual)."
+description_vi: "Tự động học ngôn ngữ thị giác của bạn. Thích nghi với cách nhìn, giá trị và lý do sáng tạo của bạn. Triết lý nghệ thuật phát triển cùng bạn — từ lý thuyết màu sắc đến bố cục, đến ý nghĩa đằng sau lựa chọn của bạn. Được xây dựng trên ba nguyên tắc: thuyết dễ sai (lỗi là dữ liệu), bản thể luận quan hệ (mọi nghệ thuật đều là giao tiếp với người khác) và trò chơi (cách tiếp cận khám phá thay vì lập kế hoạch cho tiếng nói thị giác)."
 homepage: https://clawhub.com
 user-invocable: true
 emoji: 🎨

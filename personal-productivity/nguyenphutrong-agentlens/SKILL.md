@@ -1,6 +1,10 @@
 ---
 name: agentlens
 description: 使用 agentlens 分层文档导航和理解代码库。在探索新项目、查找模块、在大文件中定位符号、查找 TODO/警告或理解代码结构时使用。
+description_en: "Use agentlens hierarchical documentation to navigate and understand the code base. Use when exploring new projects, finding modules, locating symbols in large files, finding TODOs/warnings, or understanding code structure."
+description_ar: "استخدم الوثائق الهرمية لـ agentlens للتنقل وفهم قاعدة التعليمات البرمجية. يُستخدم عند استكشاف مشاريع جديدة، أو العثور على وحدات نمطية، أو تحديد موقع الرموز في ملفات كبيرة، أو العثور على المهام/التحذيرات، أو فهم بنية التعليمات البرمجية."
+description_ms: "Navigasi dokumentasi berlapis dan fahami pangkalan kod menggunakan agentlens. Gunakan apabila meneroka projek baharu, mencari modul, mencari simbol dalam fail besar, mencari TODO/amaran atau memahami struktur kod."
+description_vi: "Dùng agentlens để điều hướng tài liệu phân tầng và hiểu cơ sở mã. Dùng khi khám phá dự án mới, tìm mô-đun, định vị ký hiệu trong tệp lớn, tìm TODO/cảnh báo hoặc hiểu cấu trúc mã."
 metadata:
   short-description: Codebase navigation with agentlens
   author: agentlens

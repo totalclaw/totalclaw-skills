@@ -1,5 +1,9 @@
 ---
 description: "Anima Avatar - 交互式视频生成引擎。生成带有动态角色精灵（树条）、同步音频（鱼音频）和文本叠加的 16:9 视频。"
+description_en: "Anima Avatar - Interactive video generation engine. Generates 16:9 video with dynamic character sprites (tree strips), synchronized audio (fish audio) and text overlay."
+description_ar: "Anima Avatar - محرك تفاعلي لإنشاء الفيديو. يُنشئ فيديو بنسبة 16:9 مع صور متحركة ديناميكية للشخصيات (شرائط شجرة)، وصوت متزامن (Fish Audio) وتراكب النص."
+description_ms: "Anima Avatar - penjanaan video interaktif Enjin. Menjana video 16:9 dengan sprite Peranan dinamik (jalur pokok), audio segerak (audio ikan) dan tindanan teks."
+description_vi: "Anima Avatar - Công cụ tạo video tương tác. Tạo video 16:9 với sprite động (tree strip), âm thanh đồng bộ (fish audio) và lớp văn bản phủ."
 
 ---
 

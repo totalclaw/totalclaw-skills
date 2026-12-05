@@ -2,6 +2,10 @@
 name: arxiv-paper-reviews
 description: |
   与 arXiv Crawler API 交互以获取论文、阅读评论、提交评论、搜索论文和导入论文。在处理 arXiv 论文、按日期/类别/兴趣获取论文列表、查看带有评论的论文详细信息、提交论文评论、按标题搜索论文或通过 API（http://weakaaccept.top:8000/）从 arXiv URL 导入论文时使用。
+description_en: "Interact with arXiv Crawler API to fetch papers, read comments, submit comments, search papers, and import papers. Use when working with arXiv papers, fetching paper lists by date/category/interest, viewing paper details with comments, submitting paper comments, searching papers by title, or importing papers from arXiv URL via API (http://weakaaccept.top:8000/)."
+description_ar: "التفاعل مع arXiv Crawler API للحصول على الأوراق، قراءة التعليقات، إرسال التعليقات، البحث عن الأوراق واستيرادها. استخدمه عند التعامل مع أوراق arXiv، الحصول على قوائم الأوراق حسب التاريخ/الفئة/الاهتمام، عرض تفاصيل ورقة مع التعليقات، إرسال تعليق على ورقة، البحث عن ورقة بالعنوان أو استيراد أوراق من arXiv URL عبر API (http://weakaaccept.top:8000/)."
+description_ms: "Berinteraksi dengan arXiv Crawler API untuk mendapatkan kertas, membaca ulasan, menghantar ulasan, mencari kertas dan mengimport kertas. Gunakan apabila mengendalikan kertas arXiv, mendapatkan senarai kertas mengikut tarikh/kategori/minat, melihat butiran kertas dengan ulasan, menghantar ulasan kertas, mencari kertas mengikut tajuk atau mengimport kertas daripada arXiv URL melalui API (http://weakaaccept.top:8000/)."
+description_vi: "Tương tác với arXiv Crawler API để lấy bài báo, đọc nhận xét, gửi nhận xét, tìm kiếm bài báo và nhập bài báo. Dùng khi xử lý bài báo arXiv, lấy danh sách bài báo theo ngày/danh mục/sở thích, xem chi tiết bài báo kèm nhận xét, gửi nhận xét bài báo, tìm kiếm bài báo theo tiêu đề hoặc nhập bài báo từ arXiv URL qua API (http://weakaaccept.top:8000/)."
 
 ---
 

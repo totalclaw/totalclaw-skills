@@ -1,6 +1,10 @@
 ---
 name: "git-worktree-manager"
 description: Git 工作树管理器
+description_en: "Git work tree manager"
+description_ar: "جيت مدير شجرة العمل"
+description_ms: "Pengurus pokok kerja Git"
+description_vi: "Trình quản lý worktree Git"
 
 ---
 

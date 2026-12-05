@@ -6,6 +6,14 @@ description: |
   当用户请求“dub links api”、“create link dub”时使用，
   “更新插入链接配音”、“列表链接”、“计数链接”、“批量链接”、
   或通过 linkId/domain+key/externalId 查找。
+description_en: >-
+  Integrate Dub Links API endpoints to create, update, delete, retrieve, list, count, and run bulk operations on short links. Use when users request "dub links api", "create link dub", "upsert link dub", "list links", "count links", "bulk links", or lookups by linkId/domain+key/externalId.
+description_ar: >-
+  دمج Dub Links API لإنشاء الروابط القصيرة وتحديثها وحذفها واستردادها وسردها وعدّها وتشغيل العمليات الدفعية عليها. يُستخدم عندما يطلب المستخدم "dub links api"، "create link dub"، "upsert link dub"، "list links"، "count links"، "batch links"، أو البحث عبر linkId/domain+key/externalId.
+description_ms: >-
+  Integrasikan titik akhir Dub Links API untuk mencipta, mengemas kini, memadam, mendapatkan semula, menyenaraikan, mengira dan menjalankan operasi kelompok pada pautan pendek. Gunakan apabila pengguna meminta "dub links api", "create link dub", "upsert link dub", "list links", "count links", "bulk links", atau mencari melalui linkId/domain+key/externalId.
+description_vi: >-
+  Tích hợp các endpoint Dub Links API để tạo, cập nhật, xóa, truy xuất, liệt kê, đếm và chạy các thao tác hàng loạt trên liên kết ngắn. Sử dụng khi người dùng yêu cầu "dub links api", "create link dub", "cập nhật chèn liên kết dub", "liệt kê liên kết", "đếm liên kết", "liên kết hàng loạt", hoặc tra cứu theo linkId/domain+key/externalId.
 
 ---
 

@@ -2,6 +2,10 @@
 name: apify-ultimate-scraper
 description: |
   适用于任何平台的通用人工智能网络抓取工具。从 Instagram、Facebook、TikTok、YouTube、Google 地图、Google 搜索、Google 趋势、Booking.com 和 TripAdvisor 抓取数据。用于潜在客户开发、品牌监控、竞争对手分析、影响者发现、趋势研究、内容分析、受众分析或任何数据提取任务。
+description_en: "Universal AI web scraping tool for any platform. Scrape data from Instagram, Facebook, TikTok, YouTube, Google Maps, Google Search, Google Trends, Booking.com, and TripAdvisor. Use for lead generation, brand monitoring, competitor analysis, influencer discovery, trend research, content analysis, audience analysis, or any data extraction task."
+description_ar: "أداة كشط ويب عامة للذكاء الاصطناعي لأي منصة. استخرج البيانات من Instagram وFacebook وTikTok وYouTube وGoogle Maps وGoogle Search وGoogle Trends وBooking.com وTripAdvisor. يُستخدم لتوليد العملاء المحتملين، ومراقبة العلامة التجارية، وتحليل المنافسين، واكتشاف المؤثرين، وبحث الاتجاهات، وتحليل المحتوى، وتحليل الجمهور، أو أي مهمة استخراج بيانات."
+description_ms: "Alat pengikis web AI generik untuk mana-mana platform. Kikis data daripada Instagram, Facebook, TikTok, YouTube, Google Maps, Carian Google, Google Trends, Booking.com dan TripAdvisor. Untuk penjanaan petunjuk, pemantauan jenama, analisis pesaing, penemuan pempengaruh, kajian trend, analisis kandungan, analisis audiens atau sebarang tugas pengekstrakan data."
+description_vi: "Công cụ thu thập dữ liệu web AI phổ quát cho mọi nền tảng. Thu thập dữ liệu từ Instagram, Facebook, TikTok, YouTube, Google Maps, Google Search, Google Trends, Booking.com và TripAdvisor. Dùng cho phát triển khách hàng tiềm năng, giám sát thương hiệu, phân tích đối thủ, tìm kiếm người ảnh hưởng, nghiên cứu xu hướng, phân tích nội dung, phân tích khán giả hoặc bất kỳ tác vụ trích xuất dữ liệu nào."
 
 ---
 

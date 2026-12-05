@@ -2,6 +2,14 @@
 name: create-agent-with-telegram-group
 description: |
   创建一个新的 OpenClaw 代理并将其绑定到工作区 ~/claw-<agent-name> 的专用 Telegram 组。当用户请求一代理一组设置、Telegram 组绑定或可重复代理配置时使用。始终询问要使用哪种模型，询问基本的初始化选择（USER.md/IDENTITY.md/SOUL.md），并将群组回复模式设置为“无需提及”。在任何高权限操作之前都需要明确的用户确认：修改 openclaw.json、触发浏览器自动化或重新启动网关。
+description_en: >-
+  Create a new OpenClaw agent and bind it to a dedicated Telegram group in the workspace ~/claw-<agent-name>. Use when the user requests a one-agent-one-group setup, Telegram group binding, or a repeatable agent configuration. Always ask which model to use, ask the basic initialization choices (USER.md/IDENTITY.md/SOUL.md), and set the group reply mode to "no mention required". Require explicit user confirmation before any high-privilege operation: modifying openclaw.json, triggering browser automation, or restarting the gateway.
+description_ar: >-
+  أنشئ وكيل OpenClaw جديدًا واربطه بمجموعة Telegram مخصصة لمساحة العمل ~/claw-<agent-name>. استخدمه عندما يطلب المستخدم إعداد وكيل واحد لكل مجموعة، أو ربط مجموعة Telegram، أو تهيئة وكيل قابلة للتكرار. اسأل دائمًا عن النموذج المطلوب، واسأل عن خيارات التهيئة الأساسية (USER.md/IDENTITY.md/SOUL.md)، واضبط وضع ردود المجموعة على "بدون ذكر". يتطلب تأكيدًا صريحًا من المستخدم قبل أي عملية عالية الصلاحية: تعديل openclaw.json، أو تشغيل أتمتة المتصفح، أو إعادة تشغيل البوابة.
+description_ms: >-
+  Cipta ejen OpenClaw baharu dan ikatkannya pada kumpulan Telegram khusus di ~/claw-<agent-name>. Gunakan apabila pengguna meminta Tetapan satu ejen satu kumpulan, ikatan kumpulan Telegram atau konfigurasi ejen boleh ulang. Sentiasa tanya model mana yang hendak digunakan, tanya pilihan permulaan asas (USER.md/IDENTITY.md/SOUL.md), dan tetapkan mod balasan kumpulan Tetapan kepada "tanpa sebutan". Perlu pengesahan pengguna yang jelas sebelum sebarang operasi berkeistimewaan tinggi: mengubah openclaw.json, mencetuskan automasi pelayar atau memulakan semula gateway.
+description_vi: >-
+  Tạo một tác nhân OpenClaw mới và liên kết nó với nhóm Telegram chuyên dụng tại ~/claw-<agent-name>. Sử dụng khi người dùng yêu cầu một tác nhân một nhóm Cài đặt, liên kết nhóm Telegram hoặc cấu hình tác nhân có thể lặp lại. Luôn hỏi mô hình nào sẽ dùng, hỏi các lựa chọn khởi tạo cơ bản (USER.md/IDENTITY.md/SOUL.md), và đặt chế độ trả lời nhóm Cài đặt thành "không cần đề cập". Cần xác nhận rõ ràng của người dùng trước bất kỳ thao tác quyền cao nào: sửa openclaw.json, kích hoạt tự động hóa trình duyệt hoặc khởi động lại cổng.
 
 ---
 

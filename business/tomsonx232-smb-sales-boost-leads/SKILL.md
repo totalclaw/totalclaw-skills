@@ -2,6 +2,10 @@
 name: smb-sales-boost
 description: |
   从 SMB Sales Boost B2B 潜在客户数据库查询和管理潜在客户。搜索新注册的企业，按位置/行业/关键词过滤，导出潜在客户，管理过滤器预设，并使用人工智能驱动的类别建议。需要 SMB_SALES_BOOST_API_KEY 环境变量（smbk_... 前缀）。导出包含 PII（电话号码、电子邮件）。包括产生真实 Stripe 费用的购买端点 - 始终与用户确认。
+description_en: "Query and manage leads from the SMB Sales Boost B2B lead database. Search newly registered businesses, filter by location/industry/keyword, export leads, manage filter presets, and use AI-driven category suggestions. Requires the SMB_SALES_BOOST_API_KEY environment variable (smbk_... prefix). Exports include PII (phone numbers, emails). Includes purchase endpoints that incur real Stripe charges - always confirm with the user."
+description_ar: "الاستعلام عن العملاء المحتملين وإدارتهم من قاعدة بيانات العملاء المحتملين B2B في SMB Sales Boost. البحث عن الشركات المسجلة حديثًا، التصفية حسب الموقع/الصناعة/الكلمات المفتاحية، تصدير العملاء المحتملين، إدارة إعدادات التصفية المسبقة، واستخدام اقتراحات الفئات المدعومة بالذكاء الاصطناعي. يتطلب متغير البيئة SMB_SALES_BOOST_API_KEY (بادئة smbk_...). يتضمن التصدير PII (أرقام الهواتف، البريد الإلكتروني). يتضمن نقاط نهاية الشراء التي تنتج رسوم Stripe حقيقية - تأكد دائمًا مع المستخدم."
+description_ms: "Tanya dan urus prospek daripada pangkalan data prospek B2B SMB Sales Boost. Cari perniagaan yang baru didaftarkan, tapis mengikut lokasi/industri/kata kunci, eksport prospek, urus pratetap penapis dan gunakan cadangan kategori berkuasa AI. Memerlukan pemboleh ubah persekitaran SMB_SALES_BOOST_API_KEY (awalan smbk_...). Eksport termasuk PII (nombor telefon, e-mel). Termasuk titik akhir pembelian yang menjana caj Stripe sebenar - sentiasa sahkan dengan pengguna."
+description_vi: "Truy vấn và quản lý khách hàng tiềm năng từ cơ sở dữ liệu khách hàng tiềm năng B2B SMB Sales Boost. Tìm kiếm doanh nghiệp mới đăng ký, lọc theo vị trí/ngành/từ khóa, xuất khách hàng tiềm năng, quản lý cài đặt bộ lọc và sử dụng gợi ý danh mục do AI hỗ trợ. Yêu cầu biến môi trường SMB_SALES_BOOST_API_KEY (tiền tố smbk_...). Xuất bao gồm PII (số điện thoại, email). Bao gồm điểm cuối mua hàng phát sinh phí Stripe thực - luôn xác nhận với người dùng."
 metadata:
   {
     "openclaw":

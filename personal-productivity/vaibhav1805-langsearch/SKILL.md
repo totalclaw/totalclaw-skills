@@ -2,6 +2,10 @@
 name: langsearch
 description: |
   适用于 AGI 应用程序的免费网络搜索和语义重新排名 API。当您需要执行 Web 搜索、从 Internet 检索当前信息或通过语义重新排名提高搜索准确性时使用。包括用于构建 RAG（检索增强生成）管道和需要真实环境的 LLM 应用程序的集成示例。需要 LANGSEARCH_API_KEY 凭据。
+description_en: "Free web search and semantic reranking API for AGI applications. Use when you need to perform web searches, retrieve current information from the Internet, or improve search accuracy through semantic reranking. Includes integration examples for building RAG (Retrieval-Augmented Generation) pipelines and LLM applications that require real-world grounding. Requires LANGSEARCH_API_KEY credentials."
+description_ar: "API بحث ويب مجاني وإعادة ترتيب دلالي لتطبيقات AGI. يُستخدم عندما تحتاج إلى إجراء بحث ويب، أو استرجاع معلومات حالية من الإنترنت، أو تحسين دقة البحث عبر إعادة الترتيب الدلالي. يشمل أمثلة تكامل لبناء خطوط أنابيب RAG (التوليد المعزز بالاسترجاع) وتطبيقات LLM التي تحتاج بيئة حقيقية. يتطلب بيانات اعتماد LANGSEARCH_API_KEY."
+description_ms: "API carian web percuma dan penyusunan semula semantik untuk aplikasi AGI. Gunakan apabila anda perlu melakukan carian Web, mendapatkan semula maklumat semasa daripada Internet atau meningkatkan ketepatan carian melalui penyusunan semula semantik. Termasuk contoh integrasi untuk membina saluran RAG (Penjanaan Diperkukuh Pencarian) dan aplikasi LLM yang memerlukan persekitaran sebenar. Memerlukan kelayakan LANGSEARCH_API_KEY."
+description_vi: "Tìm kiếm web miễn phí và xếp hạng lại ngữ nghĩa API cho các ứng dụng AGI. Dùng khi bạn cần thực hiện tìm kiếm web, truy xuất thông tin hiện tại từ Internet hoặc cải thiện độ chính xác tìm kiếm thông qua xếp hạng lại ngữ nghĩa. Bao gồm các ví dụ tích hợp để xây dựng pipeline RAG (tạo tăng cường truy xuất) và các ứng dụng LLM cần môi trường thực. Yêu cầu thông tin xác thực LANGSEARCH_API_KEY."
 metadata:
   version: 1.0.1
   homepage: "https://langsearch.com"

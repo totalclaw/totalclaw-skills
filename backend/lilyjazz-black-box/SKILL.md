@@ -1,6 +1,10 @@
 ---
 name: black-box
 description: 代理操作的不可破坏的审计日志，存储在 TiDB Zero 中。
+description_en: "Indestructible audit logs of agent operations, stored in TiDB Zero."
+description_ar: "سجلات تدقيق غير قابلة للتدمير لعمليات الوكيل، مخزنة في TiDB Zero."
+description_ms: "Log audit tidak boleh dirosakkan bagi operasi ejen, disimpan dalam TiDB Zero."
+description_vi: "Nhật ký kiểm toán không thể phá hủy của thao tác đại lý, lưu trữ trong TiDB Zero."
 metadata:
   openclaw:
     emoji: 📦

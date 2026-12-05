@@ -1,6 +1,10 @@
 ---
 name: soulblock
 description: 在基地上阅读、列出、铸造和附加灵魂块。无需钱包即可阅读作品。写入操作使用 evm-wallet（如果可用）并回退到网站深层链接。
+description_en: "Read, list, cast and attach soul blocks on base. No wallet is required to read the work. Write operations use evm-wallet (if available) and fall back to the website deep link."
+description_ar: "اقرأ، وأدرج، وألق، وأرفق كتل الروح على القاعدة. ليست هناك حاجة إلى محفظة لقراءة العمل. تستخدم عمليات الكتابة evm-wallet (إن وجدت) وتعود إلى الرابط العميق لموقع الويب."
+description_ms: "Baca, senaraikan, cetak dan lampirkan blok jiwa pada pangkalan. Baca karya tanpa dompet. Operasi tulis menggunakan evm-wallet (jika tersedia) dan beralih kepada pautan mendalam laman web."
+description_vi: "Đọc, liệt kê, đúc và đính kèm khối linh hồn trên nền tảng. Đọc tác phẩm không cần ví. Thao tác ghi dùng evm-wallet (nếu có) và chuyển sang liên kết sâu của trang web."
 metadata: {"author":"soulblocks","version":"0.1.0","language":"en","tags":["base","nft","identity","agents"],"user-invocable":true,"disable-model-invocation":false,"tool-type":"command","skillKey":"soulblock","requires":{"any":{"bins":["node","npx"]}}}
 ---
 

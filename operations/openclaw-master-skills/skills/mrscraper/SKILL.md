@@ -1,6 +1,10 @@
 ---
 name: mrscraper
 description: Run AI-powered, unblockable web scraping, data extraction with natural language via the MrScraper API
+description_zh: "通过 MrScraper API 运行 AI 驱动的、无法被封锁的网页抓取，使用自然语言进行数据提取"
+description_ar: "شغّل كشطًا ويبًا مدعومًا بالذكاء الاصطناعي غير قابل للحجب واستخراج بيانات باللغة الطبيعية عبر MrScraper API"
+description_ms: "Jalankan pengekstrakan web berkuasa AI yang tidak boleh disekat, pengekstrakan data dengan bahasa semula jadi melalui API MrScraper"
+description_vi: "Chạy cào web và trích xuất dữ liệu không thể chặn, được hỗ trợ bởi AI, bằng ngôn ngữ tự nhiên qua API MrScraper"
 tags: [scraping, data-extraction, web-crawling, stealth-browser, web-automation]
 
 homepage: https://mrscraper.com/

@@ -1,6 +1,14 @@
 ---
 name: context-compression
 description: 当用户要求“压缩上下文”、“总结对话历史记录”、“实施压缩”、“减少令牌使用”或提及上下文压缩、结构化摘要、每个任务令牌优化或超出上下文限制的长时间运行代理会话时，应使用此技能。
+description_en: >-
+  This should be used when the user asks for "compress context", "summarize Chat history", "implement compression", "reduce token usage" or mention context compression, structured summarization, per-task token optimization, or long-running agents that exceed context limits.
+description_ar: >-
+  يجب استخدام هذا عندما يطلب المستخدم "ضغط السياق"، أو "تلخيص سجل المحادثة"، أو "تنفيذ الضغط"، أو "تقليل استخدام الرمز المميز" أو ذكر ضغط السياق، أو التلخيص المنظم، أو تحسين الرمز المميز لكل مهمة، أو الوكلاء طويلي التشغيل الذين يتجاوزون حدود السياق.
+description_ms: >-
+  Apabila pengguna meminta "mampatkan konteks", "ringkaskan sejarah Sembang", "laksanakan pemampatan", "kurangkan penggunaan token" atau menyebut pemampatan konteks, ringkasan berstruktur, pengoptimuman token setiap tugas atau Sesi agen jangka panjang yang melebihi had konteks, gunakan Kemahiran ini.
+description_vi: >-
+  Khi người dùng yêu cầu "nén ngữ cảnh", "tóm tắt lịch sử Trò chuyện", "triển khai nén", "giảm sử dụng token" hoặc đề cập đến nén ngữ cảnh, tóm tắt có cấu trúc, tối ưu token theo tác vụ hoặc Phiên tác nhân chạy dài vượt giới hạn ngữ cảnh, hãy sử dụng Kỹ năng này.
 
 ---
 

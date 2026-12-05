@@ -2,6 +2,10 @@
 name: mai
 description: |
   OpenClaw 和 Hermes 的人工智能购物撮合代理。当商家想要发布产品、管理库存、回答买家问题和处理订单请求时使用；或者当买家想要发现商家和产品、比较价格、与卖家讨论、阅读评论并创建可跟踪订单时。支持本地优先交易跟踪和注册表支持的 PSP 托管记录。
+description_en: "OpenClaw and Hermes AI shopping matchmaking agent. Use when a merchant wants to publish products, manage inventory, answer buyer questions, and handle order requests; or when a buyer wants to discover merchants and products, compare prices, discuss with sellers, read reviews, and create trackable orders. Supports local-first transaction tracking and registry-backed PSP escrow records."
+description_ar: "وكيل مطابقة تسوق بالذكاء الاصطناعي لـ OpenClaw وHermes. استخدمه عندما يريد التاجر نشر منتج أو إدارة المخزون أو الرد على أسئلة المشترين أو معالجة طلبات الطلبات؛ أو عندما يريد المشتري اكتشاف التجار والمنتجات ومقارنة الأسعار والنقاش مع البائعين وقراءة المراجعات وإنشاء طلبات قابلة للتتبع. يدعم تتبع المعاملات المحلي أولًا وسجلات أمانة PSP المدعومة بالسجل."
+description_ms: "OpenClaw Ejen padanan beli-belah AI dengan Hermes. Gunakan apabila peniaga ingin menyiarkan produk, mengurus inventori, menjawab soalan pembeli dan mengendalikan permintaan pesanan; atau apabila pembeli ingin menemui peniaga dan produk, membandingkan harga, berbincang dengan penjual, membaca ulasan dan mencipta pesanan yang boleh dijejaki. Menyokong penjejakan transaksi tempatan dahulu dan rekod eskrow PSP yang disokong pendaftaran."
+description_vi: "Tác nhân ghép nối mua sắm AI cho OpenClaw và Hermes. Dùng khi người bán muốn đăng sản phẩm, quản lý tồn kho, trả lời câu hỏi người mua và xử lý yêu cầu đơn hàng; hoặc khi người mua muốn khám phá người bán và sản phẩm, so sánh giá, thảo luận với người bán, đọc đánh giá và tạo đơn hàng có thể theo dõi. Hỗ trợ theo dõi giao dịch ưu tiên cục bộ và bản ghi ký quỹ PSP do registry hỗ trợ."
 
 ---
 

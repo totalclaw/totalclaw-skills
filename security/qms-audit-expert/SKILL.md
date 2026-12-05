@@ -1,6 +1,10 @@
 ---
 name: "qms-audit-expert"
 description: ISO 13485 医疗器械质量管理体系内部审核专业知识。涵盖审核计划、执行、不合格品分类和 CAPA 验证。用于内部审计计划、审计执行、发现分类、外部审计准备或审计计划管理。
+description_en: "Expertise in internal audits of ISO 13485 medical device quality management systems. Covers audit planning, execution, classification of nonconformities and CAPA verification. For internal audit planning, audit execution, finding classification, external audit preparation, or audit plan management."
+description_ar: "الخبرة في عمليات التدقيق الداخلي لأنظمة إدارة جودة الأجهزة الطبية ISO 13485. يغطي تخطيط التدقيق والتنفيذ وتصنيف حالات عدم المطابقة والتحقق من CAPA. لتخطيط التدقيق الداخلي، أو تنفيذ التدقيق، أو إيجاد التصنيف، أو إعداد التدقيق الخارجي، أو إدارة خطة التدقيق."
+description_ms: "Pengetahuan profesional audit dalaman sistem pengurusan kualiti peranti perubatan ISO 13485. Merangkumi pelan audit, pelaksanaan, klasifikasi ketidakpatuhan dan pengesahan CAPA. Untuk pelan audit dalaman, pelaksanaan audit, klasifikasi penemuan, persediaan audit luaran atau pengurusan pelan audit."
+description_vi: "Kiến thức chuyên môn về đánh giá nội bộ hệ thống quản lý chất lượng thiết bị y tế ISO 13485. Bao gồm lập kế hoạch đánh giá, thực hiện, phân loại hàng không phù hợp và xác minh CAPA. Dùng cho lập kế hoạch đánh giá nội bộ, thực hiện đánh giá, phân loại phát hiện, chuẩn bị đánh giá bên ngoài hoặc quản lý kế hoạch đánh giá."
 triggers:
   - ISO 13485 audit
   - internal audit

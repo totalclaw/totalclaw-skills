@@ -1,6 +1,10 @@
 ---
 name: himalaya
 description: "CLI to manage emails via IMAP/SMTP. Use `himalaya` to list, read, write, reply, forward, search, and organize emails from the terminal. Supports multiple accounts and message composition with MML (MIME Meta Language)."
+description_zh: "通过 IMAP/SMTP 管理电子邮件的命令行工具。使用 `himalaya` 在终端中列出、读取、撰写、回复、转发、搜索和整理电子邮件。支持多个账户，并使用 MML（MIME Meta Language）撰写邮件。"
+description_ar: "واجهة سطر أوامر لإدارة رسائل البريد الإلكتروني عبر IMAP/SMTP. استخدم `himalaya` لسرد وقراءة وكتابة والرد على وإعادة توجيه والبحث في وتنظيم رسائل البريد الإلكتروني من الطرفية. تدعم حسابات متعددة وتأليف الرسائل باستخدام MML (MIME Meta Language)."
+description_ms: "CLI untuk mengurus e-mel melalui IMAP/SMTP. Gunakan `himalaya` untuk menyenaraikan, membaca, menulis, membalas, memajukan, mencari, dan menyusun e-mel dari terminal. Menyokong berbilang akaun dan gubahan mesej dengan MML (MIME Meta Language)."
+description_vi: "CLI quản lý email qua IMAP/SMTP. Dùng `himalaya` để liệt kê, đọc, viết, trả lời, chuyển tiếp, tìm kiếm và sắp xếp email từ terminal. Hỗ trợ nhiều tài khoản và soạn tin nhắn với MML (MIME Meta Language)."
 homepage: https://github.com/pimalaya/himalaya
 metadata: {"clawdbot":{"emoji":"📧","requires":{"bins":["himalaya"]},"install":[{"id":"brew","kind":"brew","formula":"himalaya","bins":["himalaya"],"label":"Install Himalaya (brew)"}]}}
 ---

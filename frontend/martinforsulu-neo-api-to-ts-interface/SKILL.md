@@ -1,6 +1,10 @@
 ---
 name: api-to-ts-interface
 description: 使用 Storybook 风格的文档 UI 从 REST API 响应自动生成 TypeScript 接口。
+description_en: "Automatically generate TypeScript interfaces from REST API responses using a Storybook style documentation UI."
+description_ar: "قم بإنشاء واجهات TypeScript تلقائيًا من استجابات REST API باستخدام واجهة مستخدم وثائق نمط Storybook."
+description_ms: "Jana antara muka TypeScript secara automatik daripada respons REST API menggunakan UI dokumentasi gaya Storybook."
+description_vi: "Tự động tạo giao diện TypeScript từ phản hồi REST API bằng giao diện tài liệu kiểu Storybook."
 
 ---
 

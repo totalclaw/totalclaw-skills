@@ -9,6 +9,14 @@ description: |
   处理、类型安全、性能、可访问性和代码质量。提供
   具有严重程度级别的结构化反馈（阻止、必需、建议）以及
   具体的、可操作的建议。
+description_en: >-
+  Conduct rigorous, adversarial code reviews with zero tolerance for mediocrity. Use when the user asks to "critically review" my code or PR, "criticize my code", "find issues in my code", or "what's wrong with this code". Identify security vulnerabilities, lazy patterns, edge case failures, and cross-domain bad practices in Python, R, JavaScript/TypeScript, SQL, and frontend code. Review error handling, type safety, performance, accessibility, and code quality. Provide structured feedback with severity levels (blocker, required, suggestion) and specific, actionable recommendations.
+description_ar: >-
+  إجراء مراجعة كود صارمة وتنافسية بعدم تسامح مع الرداءة. يُستخدم عندما يطلب المستخدم "راجع كودي بشكل نقدي" أو طلب سحب، "انتقد كودي"، "ابحث عن مشكلات في كودي"، أو "ما المشكلة في هذا الكود". يحدد الثغرات الأمنية والأنماط الكسولة وأعطال الحالات الحدية والممارسات السيئة عبر Python وR وJavaScript/TypeScript و SQL وكود الواجهة الأمامية. يراجع معالجة الأخطاء وسلامة الأنواع والأداء وإمكانية الوصول وجودة الكود. يقدم ملاحظات منظمة بمستويات خطورة (حاجب، مطلوب، مقترح) وتوصيات محددة وقابلة للتنفيذ.
+description_ms: >-
+  Jalankan semakan kod yang ketat dan bersifat adversarial, tanpa toleransi terhadap kualiti sederhana. Gunakan apabila pengguna meminta "semak secara kritis" kod atau PR saya, "kritik kod saya", "cari masalah dalam kod saya" atau "apa masalah dengan kod ini". Kenal pasti kelemahan keselamatan, corak malas, kegagalan kes tepi dan amalan buruk merentas domain Python, R, JavaScript/TypeScript, SQL dan kod bahagian hadapan. Semak pengendalian ralat, keselamatan jenis, prestasi, kebolehcapaian dan kualiti kod. Berikan maklum balas berstruktur dengan tahap keterukan (Sekat, Wajib, Cadangan) serta cadangan khusus yang boleh diambil tindakan.
+description_vi: >-
+  Thực hiện đánh giá mã nghiêm ngặt, đối kháng, không khoan nhượng với sự tầm thường. Sử dụng khi người dùng yêu cầu "đánh giá một cách phê phán" mã hoặc PR của tôi, "phê bình mã của tôi", "tìm vấn đề trong mã của tôi" hoặc "mã này có vấn đề gì". Xác định lỗ hổng bảo mật, mẫu lười biếng, lỗi trường hợp biên và thực hành kém trên các lĩnh vực Python, R, JavaScript/TypeScript, SQL và mã frontend. Đánh giá xử lý lỗi, an toàn kiểu, hiệu suất, khả năng truy cập và chất lượng mã. Cung cấp phản hồi có cấu trúc với mức độ nghiêm trọng (Chặn, Bắt buộc, Đề xuất) và đề xuất cụ thể, có thể hành động.
 
 ---
 

@@ -2,6 +2,10 @@
 name: vpn
 description: |
   通过编排 shell 脚本、curl-http、wireguard、tailscale、dns、ipinfo 和 moltguard，实现安全网络隧道设置、地理访问诊断和泄漏感知任务恢复的元技能。当用户需要受控 VPN 切换、区域验证、DNS 安全检查以及自动重试之前阻止的工作流程时使用。
+description_en: "Meta-skill for secure network tunnel setup, geo-access diagnostics, and leak-aware task recovery by orchestrating shell scripts, curl-http, wireguard, tailscale, dns, ipinfo, and moltguard. Use when users need controlled VPN switching, region verification, DNS security checks, and automatic retry of previously blocked workflows."
+description_ar: "مهارة وصفية لإعداد أنفاق شبكة آمنة وتشخيص الوصول الجغرافي واستئناف المهام الواعية بالتسرب عبر تنسيق shell script وcurl-http وwireguard وtailscale وdns وipinfo وmoltguard. استخدمها عندما يحتاج المستخدم إلى تبديل VPN مضبوط والتحقق من المنطقة وفحوصات أمان DNS وإعادة محاولة تلقائية لسير عمل كان محظورًا سابقًا."
+description_ms: "Kemahiran meta untuk penyediaan terowong rangkaian selamat, diagnostik akses geo dan pemulihan tugas sedar kebocoran dengan mengatur skrip shell, curl-http, wireguard, tailscale, dns, ipinfo dan moltguard. Gunakan apabila pengguna memerlukan pensuisan VPN terkawal, pengesahan serantau, semakan keselamatan DNS dan percubaan semula automatik bagi aliran kerja yang disekat sebelum ini."
+description_vi: "Siêu Kỹ năng cho Cài đặt đường hầm mạng an toàn, chẩn đoán truy cập địa lý và khôi phục tác vụ nhận biết rò rỉ bằng cách điều phối shell script, curl-http, wireguard, tailscale, dns, ipinfo và moltguard. Sử dụng khi người dùng cần chuyển VPN có kiểm soát, xác minh khu vực, kiểm tra bảo mật DNS và tự động thử lại Quy trình trình đã bị chặn trước đó."
 homepage: https://clawhub.ai
 user-invocable: true
 disable-model-invocation: false

@@ -3,6 +3,10 @@ name: local-file-rag-basic
 version: 1.0.0
 author: wjreliable
 description: 高性能本地文件RAG套件（基础版）。
+description_en: "High-performance local file RAG suite (basic version)."
+description_ar: "مجموعة RAG للملفات المحلية عالية الأداء (الإصدار الأساسي)."
+description_ms: "Kit RAG fail setempat berprestasi tinggi (versi asas)."
+description_vi: "Bộ công cụ RAG tệp cục bộ hiệu năng cao (bản cơ bản)."
 
 ---
 

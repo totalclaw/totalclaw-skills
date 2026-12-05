@@ -1,6 +1,10 @@
 ---
 name: apple-photos
 description: 适用于 macOS 的 Apple Photos.app 集成。列出相册、浏览照片、按日期/人物/内容搜索、导出照片。
+description_en: "Apple Photos.app integration for macOS. List albums, browse photos, search by date/person/content, and export photos."
+description_ar: "تكامل تطبيق Apple Photos.app لـ macOS. قم بإدراج الألبومات وتصفح الصور والبحث حسب التاريخ/الشخص/المحتوى وتصدير الصور."
+description_ms: "Integrasi Apple Photos.app untuk macOS. Senaraikan album, layari foto, cari mengikut tarikh/orang/kandungan, eksport foto."
+description_vi: "Tích hợp Apple Photos.app cho macOS. Liệt kê album, duyệt ảnh, tìm kiếm theo ngày/người/nội dung, xuất ảnh."
 metadata: {"clawdbot":{"emoji":"📷","os":["darwin"]}}
 ---
 

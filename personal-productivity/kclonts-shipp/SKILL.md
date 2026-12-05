@@ -3,6 +3,10 @@ name: shipp
 description: |
   Shipp 是一个实时数据连接器。用它来获取权威的、变化的
   通过 Shipp API 获取外部数据（例如，体育赛事日程、现场赛事）。
+description_en: "Shipp is a real-time data connector. Use it to fetch authoritative, changing external data (e.g., sports schedules, live events) via the Shipp API."
+description_ar: "Shipp هو موصل بيانات فوري. استخدمه للحصول على بيانات خارجية موثوقة ومتغيرة (مثل جداول الأحداث الرياضية والأحداث المباشرة) عبر Shipp API."
+description_ms: "Shipp ialah penyambung data masa nyata. Gunakannya untuk mendapatkan data luaran yang berwibawa dan berubah melalui Shipp API (contohnya, jadual acara sukan, acara langsung)."
+description_vi: "Shipp là một trình kết nối dữ liệu thời gian thực. Dùng nó để lấy dữ liệu bên ngoài có thẩm quyền, thay đổi qua Shipp API (ví dụ: lịch thi đấu thể thao, sự kiện trực tiếp)."
 
 metadata:
   author: Outsharp Inc.

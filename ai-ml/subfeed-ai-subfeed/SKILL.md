@@ -1,6 +1,10 @@
 ---
 name: claude-team
 description: 使用 claude-team MCP 服务器通过 iTerm2 协调多个 Claude Code 工作人员。使用 git 工作树生成工作人员、分配珠子问题、监控进度并协调并行开发工作。
+description_en: "Use the claude-team MCP server to coordinate multiple Claude Code workers via iTerm2. Use the git work tree to generate workers, assign bead issues, monitor progress, and coordinate parallel development efforts."
+description_ar: "استخدم خادم claude-team MCP لتنسيق عدة عمال كود Claude عبر iTerm2. استخدم شجرة عمل git لتوليد العمال، وتعيين مشكلات الخرزات، ومراقبة التقدم، وتنسيق جهود التطوير الموازية."
+description_ms: "Gunakan pelayan claude-team MCP untuk menyelaraskan berbilang pekerja Claude Code melalui iTerm2. Hasilkan pekerja menggunakan worktree git, berikan isu manik, pantau kemajuan dan selaraskan usaha pembangunan selari."
+description_vi: "Sử dụng máy chủ claude-team MCP để điều phối nhiều nhân viên Claude Code qua iTerm2. Tạo nhân viên bằng git worktree, giao vấn đề bead, giám sát tiến độ và điều phối công việc phát triển song song."
 homepage: https://github.com/Martian-Engineering/claude-team
 metadata: {"clawdbot":{"emoji":"👥","os":["darwin"],"requires":{"bins":["mcporter"]}}}
 ---

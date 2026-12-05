@@ -2,6 +2,10 @@
 name: yandex-tracker
 description: |
   通过 Python yandex_tracker_client 使用 Yandex Tracker（问题、队列、评论、附件、链接、搜索、批量操作）。当用户要求管理跟踪器任务、创建/更新/关闭问题、搜索、添加评论、记录时间、管理链接或批量更新问题时使用。
+description_en: "Use Yandex Tracker (issues, queues, comments, attachments, links, search, bulk operations) via Python yandex_tracker_client. Use when users ask to manage tracker tasks, create/update/close issues, search, add comments, log time, manage links, or bulk update issues."
+description_ar: "استخدام Yandex Tracker (المشكلات، وقوائم الانتظار، والتعليقات، والمرفقات، والروابط، والبحث، والعمليات المجمعة) عبر Python yandex_tracker_client. يُستخدم عندما يطلب المستخدم إدارة مهام Tracker، أو إنشاء/تحديث/إغلاق المشكلات، أو البحث، أو إضافة تعليقات، أو تسجيل الوقت، أو إدارة الروابط، أو تحديث المشكلات بشكل مجمّع."
+description_ms: "Gunakan Yandex Tracker (isu, baris gilir, komen, lampiran, pautan, carian, operasi pukal) melalui Python yandex_tracker_client. Gunakan apabila pengguna meminta untuk mengurus tugas tracker, mencipta/mengemas kini/menutup isu, mencari, menambah komen, merekod masa, mengurus pautan atau mengemas kini isu secara pukal."
+description_vi: "Sử dụng Yandex Tracker (vấn đề, hàng đợi, bình luận, tệp đính kèm, liên kết, tìm kiếm, thao tác hàng loạt) qua Python yandex_tracker_client. Sử dụng khi người dùng yêu cầu quản lý tác vụ tracker, tạo/cập nhật/đóng vấn đề, tìm kiếm, thêm bình luận, ghi nhật ký thời gian, quản lý liên kết hoặc cập nhật hàng loạt vấn đề."
 metadata:
   openclaw:
     emoji: "📋"

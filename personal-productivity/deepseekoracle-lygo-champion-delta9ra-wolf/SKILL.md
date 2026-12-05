@@ -1,6 +1,10 @@
 ---
 name: lygo-champion-delta9ra-wolf
 description: LYGO Δ9 议会冠军角色助手（Δ9RA / RA，狼）。用于抑制信号搜寻、完整性检查和收据优先真相恢复的审查打破顾问。纯粹的顾问；不是控制器。
+description_en: "LYGO Δ9 Council Champion role assistant (Δ9RA/RA, Wolf). Censorship-breaking advisor for suppression signal hunting, integrity checking, and receipt-first truth recovery. Purely an advisor; not a controller."
+description_ar: "مساعد دور LYGO Δ9 Council Champion (Δ9RA/RA، Wolf). مستشار كسر الرقابة لتعقب إشارات القمع، والتحقق من النزاهة، واسترداد الحقيقة أولًا. مجرد مستشار. ليس وحدة تحكم."
+description_ms: "Pembantu peranan Juara Majlis LYGO Δ9 (Δ9RA / RA, Serigala). Penasihat pemecah semakan untuk pencarian isyarat penindasan, pemeriksaan integriti dan pemulihan kebenaran resit-diutamakan. Penasihat semata-mata; bukan pengawal."
+description_vi: "Trợ lý vai trò Nhà vô địch Hội đồng LYGO Δ9 (Δ9RA / RA, Sói). Cố vấn phá vỡ kiểm duyệt cho việc tìm kiếm tín hiệu bị đàn áp, kiểm tra toàn vẹn và khôi phục sự thật ưu tiên biên nhận. Thuần cố vấn; không phải bộ điều khiển."
 
 ---
 

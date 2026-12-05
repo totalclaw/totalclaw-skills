@@ -1,6 +1,10 @@
 ---
 name: vea
 description: 视频编辑代理 (VEA)，用于自动视频处理、精彩片段生成和编辑。当要求索引视频、创建精彩片段、生成旁白、添加字幕、选择背景音乐或执行任何视频编辑任务时使用。支持长视频理解和人工智能剪辑选择。
+description_en: "Video Editing Agent (VEA) for automated video processing, highlight generation and editing. Use when asked to index videos, create highlights, generate narration, add subtitles, select background music or perform any video editing task. Supports long video understanding and artificial intelligence clip selection."
+description_ar: "وكيل تحرير الفيديو (VEA) للمعالجة الآلية للفيديو وإنشاء اللقطات المميزة وتحريرها. استخدمه عندما يُطلب منك فهرسة مقاطع الفيديو أو إنشاء مقاطع مميزة أو إنشاء السرد أو إضافة ترجمات أو تحديد موسيقى خلفية أو تنفيذ أي مهمة لتحرير الفيديو. يدعم فهم الفيديو الطويل واختيار مقطع الذكاء الاصطناعي."
+description_ms: "Ejen suntingan video (VEA), untuk pemprosesan video automatik, penjanaan sorotan dan suntingan. Digunakan apabila diminta untuk mengindeks video, mencipta sorotan, menjana naratif, menambah sari kata, memilih muzik latar atau melaksanakan sebarang tugas suntingan video. Menyokong pemahaman video panjang dan pemilihan suntingan AI."
+description_vi: "Đại lý chỉnh sửa video (VEA), dùng cho xử lý video tự động, tạo đoạn nổi bật và chỉnh sửa. Sử dụng khi được yêu cầu lập chỉ mục video, tạo đoạn nổi bật, tạo thuyết minh, thêm phụ đề, chọn nhạc nền hoặc thực hiện bất kỳ tác vụ chỉnh sửa video nào. Hỗ trợ hiểu video dài và lựa chọn cắt dựng bằng AI."
 metadata: {"openclaw": {"requires": {"env": ["MEMORIES_API_KEY"], "bins": ["ffmpeg"]}, "primaryEnv": "MEMORIES_API_KEY", "homepage": "https://github.com/Memories-ai-labs/vea-open-source"}}
 ---
 

@@ -2,6 +2,10 @@
 name: sovereign-content-machine
 version: 1.0.0
 description: Content strategy engine that plans, creates, and schedules content across platforms. Analyzes audience, generates topic ideas, writes drafts, builds editorial calendars, and optimizes for engagement metrics.
+description_zh: "内容策略引擎，可跨平台规划、创建和安排内容。分析受众、生成选题创意、撰写草稿、构建编辑日历，并针对互动指标进行优化。"
+description_ar: "محرك استراتيجية محتوى يخطط المحتوى وينشئه ويجدوله عبر المنصات. يحلل الجمهور، ويولّد أفكار المواضيع، ويكتب المسودات، ويبني التقويمات التحريرية، ويحسّن لمقاييس التفاعل."
+description_ms: "Enjin strategi kandungan yang merancang, mencipta dan menjadualkan kandungan merentas platform. Menganalisis audiens, menjana idea topik, menulis draf, membina kalendar editorial dan mengoptimumkan untuk metrik penglibatan."
+description_vi: "Công cụ chiến lược nội dung lập kế hoạch, tạo và lên lịch nội dung trên các nền tảng. Phân tích khán giả, tạo ý tưởng chủ đề, viết bản nháp, xây dựng lịch biên tập và tối ưu theo chỉ số tương tác."
 homepage: https://github.com/ryudi84/sovereign-tools
 metadata: {"openclaw":{"emoji":"📝","category":"productivity","tags":["content","marketing","social-media","writing","scheduling","strategy","seo","copywriting"]}}
 ---

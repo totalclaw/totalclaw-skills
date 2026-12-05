@@ -2,6 +2,10 @@
 name: cloudflare
 description: |
   通过 Cloudflare API 管理 Cloudflare 域、DNS 记录、SSL 设置、区域配置、防火墙规则、隧道和分析。当用户要求设置域、添加/编辑/删除 DNS 记录、配置 SSL、检查区域设置、管理 Cloudflare 隧道、查看分析或任何 Cloudflare 帐户管理任务时使用。
+description_en: "Manage Cloudflare domains, DNS records, SSL settings, zone configuration, firewall rules, tunnels and analytics via Cloudflare API. Use when users ask to set up domains, add/edit/delete DNS records, configure SSL, check zone settings, manage Cloudflare tunnels, view analytics or any Cloudflare account management task."
+description_ar: "إدارة نطاقات Cloudflare وسجلات DNS وإعدادات SSL وتكوين المناطق وقواعد جدار الحماية والأنفاق والتحليلات عبر Cloudflare API. استخدمها عندما يطلب المستخدم إعداد نطاق، أو إضافة/تحرير/حذف سجلات DNS، أو تكوين SSL، أو فحص إعدادات المنطقة، أو إدارة أنفاق Cloudflare، أو عرض التحليلات، أو أي مهمة إدارة حساب Cloudflare."
+description_ms: "Urus domain Cloudflare, rekod DNS, Tetapan SSL, konfigurasi zon, peraturan firewall, terowong dan analitik melalui Cloudflare API. Gunakan apabila pengguna meminta Tetapan domain, menambah/mengedit/memadam rekod DNS, mengkonfigurasi SSL, menyemak Tetapan zon, mengurus terowong Cloudflare, melihat analitik atau sebarang tugas pengurusan akaun Cloudflare."
+description_vi: "Quản lý tên miền, bản ghi DNS, Cài đặt SSL, cấu hình vùng, quy tắc tường lửa, đường hầm và phân tích Cloudflare qua Cloudflare API. Dùng khi người dùng yêu cầu Cài đặt tên miền, thêm/sửa/xóa bản ghi DNS, cấu hình SSL, kiểm tra Cài đặt vùng, quản lý đường hầm Cloudflare, xem phân tích hoặc bất kỳ tác vụ quản lý tài khoản Cloudflare nào."
 metadata: {"openclaw":{"primaryEnv":"CLOUDFLARE_API_TOKEN","requires":{"env":["CLOUDFLARE_API_TOKEN"],"bins":["curl","jq","openssl"]}}}
 ---
 

@@ -6,6 +6,10 @@ description: |
   （美国队长、钢铁侠、绿巨人、黑寡妇、鹰眼、雷神）通过session_spawn 委托。
   循环调度、回复优先协议、sessionKey 重用。非常适合需要的复杂任务
   多元化的专业知识和协调的团队执行力。
+description_en: "Avengers-themed multi-agent coordination system. Nick Fury orchestrates 6 specialist heroes (Captain America, Iron Man, Hulk, Black Widow, Hawkeye, Thor) delegating via session_spawn. Round-robin scheduling, reply-first protocol, sessionKey reuse. Ideal for complex tasks requiring diverse expertise and coordinated team execution."
+description_ar: "نظام تنسيق متعدد الوكلاء بطابع Avengers. ينظّم نيك فيوري (Nick Fury) 6 أبطال متخصصين (Captain America، Iron Man، Hulk، Black Widow، Hawkeye، Thor) عبر تفويض session_spawn. جدولة دورية، بروتوكول أولوية الرد، إعادة استخدام sessionKey. مثالي للمهام المعقدة التي تتطلب خبرات متنوعة وتنفيذًا جماعيًا منسقًا."
+description_ms: "Sistem penyelarasan berbilang ejen bertemakan Avengers. Nick Fury menyusun 6 wira pakar (Captain America, Iron Man, Hulk, Black Widow, Hawkeye, Thor) melalui delegasi session_spawn. Penjadualan round-robin, protokol keutamaan balasan, penggunaan semula sessionKey. Sangat sesuai untuk tugasan kompleks yang memerlukan kepakaran pelbagai dan pelaksanaan pasukan yang terselaras."
+description_vi: "Hệ thống phối hợp đa tác nhân theo chủ đề Avengers. Nick Fury đã khéo léo điều phối 6 anh hùng chuyên nghiệp (Captain America, Iron Man, Hulk, Black Widow, Hawkeye, Thor) thông qua ủy thác session_spawn. Lập lịch vòng tròn, giao thức ưu tiên phản hồi, tái sử dụng sessionKey. Rất phù hợp cho các tác vụ phức tạp cần chuyên môn đa dạng và khả năng thực thi phối hợp của đội ngũ."
 author: avengers-initiative
 keywords: [multi-agent, avengers, superhero, coordination, sessions_spawn, team-collaboration, task-delegation, marvel]
 ---

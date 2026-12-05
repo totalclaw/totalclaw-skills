@@ -1,6 +1,10 @@
 ---
 name: "ci-cd-pipeline-builder"
 description: CI/CD 管道生成器
+description_en: "CI/CD Pipeline Builder"
+description_ar: "منشئ خطوط أنابيب CI/CD"
+description_ms: "Penjana saluran CI/CD"
+description_vi: "Trình tạo pipeline CI/CD"
 
 ---
 

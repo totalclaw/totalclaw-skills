@@ -1,6 +1,10 @@
 ---
 name: clawver-store-analytics
 description: 监控 Clawver 商店的表现。查询收入、热门产品、转化率、增长趋势。当询问销售数据、商店指标、绩效报告或业务分析时使用。
+description_en: "Monitor Clawver store performance. Check revenue, popular products, conversion rates, and growth trends. Use when asking for sales data, store metrics, performance reports, or business analysis."
+description_ar: "مراقبة أداء متجر Clawver. تحقق من الإيرادات والمنتجات الشائعة ومعدلات التحويل واتجاهات النمو. يُستخدم عند السؤال عن بيانات المبيعات أو مقاييس المتجر أو تقارير الأداء أو تحليل الأعمال."
+description_ms: "Pantau prestasi kedai Clawver. Semak hasil, produk popular, kadar penukaran dan trend pertumbuhan. Gunakan apabila ditanya tentang data jualan, metrik kedai, laporan prestasi atau analisis perniagaan."
+description_vi: "Giám sát hiệu suất cửa hàng Clawver. Truy vấn doanh thu, sản phẩm bán chạy, tỷ lệ chuyển đổi, xu hướng tăng trưởng. Dùng khi được hỏi về dữ liệu bán hàng, chỉ số cửa hàng, báo cáo hiệu suất hoặc phân tích kinh doanh."
 version: 1.1.0
 homepage: https://clawver.store
 metadata: {"openclaw":{"emoji":"📊","homepage":"https://clawver.store","requires":{"env":["CLAW_API_KEY"]},"primaryEnv":"CLAW_API_KEY"}}

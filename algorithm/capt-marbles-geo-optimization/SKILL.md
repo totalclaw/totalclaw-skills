@@ -1,6 +1,10 @@
 ---
 name: geo-optimization
 description: 用于 AI 搜索可见性的生成引擎优化 (GEO)。优化内容以显示在 ChatGPT、Perplexity、Claude 和 Google AI 概述中。在优化网站、页面或内容以提高 LLM 的可发现性和引用时使用。
+description_en: "Generating Engine Optimization (GEO) for AI search visibility. Optimize content to appear in ChatGPT, Perplexity, Claude, and Google AI Overview. Use when optimizing a website, page, or content to increase LLM's discoverability and citations."
+description_ar: "إنشاء محرك تحسين (GEO) لرؤية بحث الذكاء الاصطناعي. قم بتحسين المحتوى ليظهر في ChatGPT وPerplexity وClaude ونظرة عامة على Google AI. يُستخدم عند تحسين موقع ويب أو صفحة أو محتوى لزيادة قابلية الاكتشاف والاستشهادات في LLM."
+description_ms: "Pengoptimuman Enjin generatif (GEO) untuk keterlihatan carian AI. Optimumkan kandungan supaya muncul dalam ChatGPT, Perplexity, Claude dan Google AI Overviews. Digunakan semasa mengoptimumkan laman web, halaman atau kandungan untuk meningkatkan kebolehtemuan dan petikan oleh LLM."
+description_vi: "Tạo Công cụ tối ưu hóa (GEO) cho khả năng hiển thị tìm kiếm AI. Tối ưu nội dung để hiển thị trong ChatGPT, Perplexity, Claude và Google AI Overviews. Dùng khi tối ưu trang web, trang hoặc nội dung nhằm tăng khả năng được LLM khám phá và trích dẫn."
 metadata:
   version: 1.1.0
   tags: ["geo", "seo", "llm", "ai-search", "perplexity", "chatgpt", "content"]

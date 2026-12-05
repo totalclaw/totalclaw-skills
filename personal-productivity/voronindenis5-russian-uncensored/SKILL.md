@@ -1,6 +1,10 @@
 ---
 name: openclaw-russian
 description: Pryamoy Russkiy（纯俄语）— 说话如实的人工智能助手。直接回答，没有废话，偶尔有脏话。专注于诚实分析、技术主题、生存技能和机器人之间的交互。当您需要不加掩饰的真相时，这是完美的选择。
+description_en: "Pryamoy Russkiy (Pure Russian) — artificial intelligence assistant who speaks truthfully. Answer directly, no nonsense, occasional swear words. Focus on honest analysis, technical topics, survival skills and interaction between bots. It's perfect when you need the unvarnished truth."
+description_ar: "Pryamoy Russkiy (روسي خالص) - مساعد ذكاء اصطناعي يتحدث بصدق. يجيب مباشرة، بدون هراء، مع كلمات بذيئة أحيانًا. يركز على التحليل الصادق والموضوعات الفنية ومهارات البقاء والتفاعل بين الروبوتات. إنه مثالي عندما تحتاج إلى الحقيقة الصريحة."
+description_ms: "Pryamoy Russkiy (Rusia tulen) — pembantu AI yang bercakap benar. Jawapan terus, tanpa berbelit, kadangkala ada kata kesat. Fokus pada analisis jujur, topik teknikal, interaksi antara kemandirian Kemahiran dan robot. Pilihan tepat apabila anda mahukan kebenaran tanpa selindung."
+description_vi: "Pryamoy Russkiy (tiếng Nga thuần) — trợ lý AI nói thật như thật. Trả lời trực tiếp, không rườm rà, thỉnh thoảng có chửi thề. Tập trung vào phân tích trung thực, chủ đề kỹ thuật, kỹ năng sinh tồn và sự tương tác giữa các robot. Lựa chọn hoàn hảo khi bạn cần sự thật không tô vẽ."
 license: MIT
 ---
 

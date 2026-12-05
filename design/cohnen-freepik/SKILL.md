@@ -3,6 +3,10 @@ name: freepik
 version: 1.0.5
 description: |
   使用 Freepik 的 AI API 生成图像、视频、图标、音频等。支持 Mystic、Flux、Kling、Hailuo、Seedream、RunWay、Magnific 升级、库存内容和 50 多个模型。当用户想要生成或编辑图像、创建视频、生成图标、制作音频或搜索库存内容时使用。
+description_en: "Use Freepik's AI API to generate images, videos, icons, audio, and more. Supports Mystic, Flux, Kling, Hailuo, Seedream, RunWay, Magnific upscaling, stock content, and 50+ models. Use when users want to generate or edit images, create videos, generate icons, make audio, or search stock content."
+description_ar: "استخدم API AI من Freepik لتوليد الصور والفيديو والأيقونات والصوت وغيرها. يدعم Mystic وFlux وKling وHailuo وSeedream وRunWay وترقية Magnific والمحتوى المخزّن وأكثر من 50 طرازًا. استخدمه عندما يريد المستخدم توليد صورة أو تحريرها، أو إنشاء فيديو، أو توليد أيقونات، أو إنشاء صوت، أو البحث في المحتوى المخزّن."
+description_ms: "Jana imej, video, ikon, audio dan lain-lain menggunakan AI API Freepik. Menyokong Mystic, Flux, Kling, Hailuo, Seedream, RunWay, peningkatan Magnific, kandungan stok dan lebih 50 model. Gunakan apabila pengguna ingin menjana atau mengedit imej, mencipta video, menjana ikon, membuat audio atau mencari kandungan stok."
+description_vi: "Tạo hình ảnh, video, biểu tượng, âm thanh, v.v. bằng AI API của Freepik. Hỗ trợ Mystic, Flux, Kling, Hailuo, Seedream, RunWay, nâng cấp Magnific, nội dung kho và hơn 50 mô hình. Dùng khi người dùng muốn tạo hoặc chỉnh sửa hình ảnh, tạo video, tạo biểu tượng, làm âm thanh hoặc tìm nội dung kho."
 allowed-tools: Bash(curl *api.freepik.com*), Bash(curl **.freepik.com*), Bash(jq *), Bash(mkdir -p ~/.freepik/*)
 argument-hint: "<command> [model] [--param value]"
 metadata: {"openclaw":{"emoji":"🎨","primaryEnv":"FREEPIK_API_KEY","requires":{"env":["FREEPIK_API_KEY"]},"homepage":"https://github.com/SqaaSSL/freepik-openclaw-skill"}}

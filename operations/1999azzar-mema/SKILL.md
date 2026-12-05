@@ -1,6 +1,10 @@
 ---
 name: mema
 description: Mema 的个人大脑 - SQLite 文档元数据索引和 Redis 短期上下文缓冲区。用于组织工作区知识路径和管理临时会话状态。
+description_en: "Mema's personal Brain - SQLite document metadata index and Redis short-term context buffer. Used to organize Workspace knowledge paths and manage temporary Session status."
+description_ar: "العقل الشخصي لـ Mema - فهرس SQLite للبيانات التعريفية للمستندات ومخزن Redis المؤقت للسياق قصير المدى. يُستخدم لتنظيم مسارات المعرفة في مساحة العمل وإدارة حالة الجلسات المؤقتة."
+description_ms: "Otak peribadi Mema - indeks metadata dokumen SQLite dan penimbal konteks jangka pendek Redis. Digunakan untuk menyusun laluan pengetahuan Ruang Kerja dan mengurus keadaan sementara Sesi."
+description_vi: "Bộ não cá nhân của Mema - chỉ mục siêu dữ liệu tài liệu SQLite và bộ đệm ngữ cảnh ngắn hạn Redis. Dùng để tổ chức đường dẫn kiến thức Không gian làm việc và quản lý trạng thái Phiên tạm thời."
 metadata: {"openclaw":{"requires":{"bins":["python3"],"env":["REDIS_HOST","REDIS_PORT"]},"install":[{"id":"pip-deps","kind":"exec","command":"pip install -r requirements.txt"}]}}
 ---
 # Mema Brain (Centralized Memory)

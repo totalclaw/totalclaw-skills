@@ -2,6 +2,10 @@
 name: xproof
 version: 3.0.0
 description: 人工智能代理的证明和问责层。在 MultiversX 上锚定可验证的证明，强制审计日志记录，在 Base 上检测违规行为。 REST API、MCP、x402。没有证据=没有行动。
+description_en: "Proof and accountability layer for AI agents. Anchor verifiable proofs on MultiversX, enforce audit logging, and detect violations on Base. REST API, MCP, x402. No evidence = no action."
+description_ar: "طبقة الإثبات والمساءلة لوكلاء الذكاء الاصطناعي. تثبيت الأدلة التي يمكن التحقق منها على MultiversX، وفرض تسجيل التدقيق، واكتشاف الانتهاكات على Base. الراحة API, MCP, x402. لا يوجد دليل = لا يوجد عمل."
+description_ms: "Lapisan bukti dan akauntabiliti untuk ejen AI. Menambat bukti yang boleh disahkan pada MultiversX, menguatkuasakan log audit, mengesan pelanggaran pada Base. REST API, MCP, x402. Tiada bukti = tiada tindakan."
+description_vi: "Lớp chứng minh và trách nhiệm giải trình cho tác nhân AI. Neo bằng chứng có thể xác minh trên MultiversX, bắt buộc ghi nhật ký kiểm toán, phát hiện vi phạm trên Base. REST API, MCP, x402. Không bằng chứng = không hành động."
 homepage: https://xproof.app
 metadata: {"xproof":{"category":"proof,security,compliance,accountability","api_base":"https://xproof.app"}}
 ---

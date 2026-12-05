@@ -1,6 +1,10 @@
 ---
 name: paythefly
 description: 为您的应用程序创建加密货币支付和提款链接。适用于 BSC、以太坊、波场。用户通过 PayTheFlyPro 网关付款 - 您可以获得带有内置签名验证的可共享 URL。
+description_en: "Create cryptocurrency payment and withdrawal links for your application. Applicable to BSC, Ethereum, TRON. Users pay through the PayTheFlyPro gateway - you get a shareable URL with built-in signature verification."
+description_ar: "قم بإنشاء روابط الدفع والسحب بالعملة المشفرة لتطبيقك. ينطبق على BSC، Ethereum، TRON. يدفع المستخدمون من خلال بوابة PayTheFlyPro - تحصل على URL قابل للمشاركة مع التحقق من التوقيع المدمج."
+description_ms: "Cipta pautan pembayaran dan pengeluaran mata wang kripto untuk aplikasi anda. Serasi dengan BSC, Ethereum, Tron. Pengguna membayar melalui gerbang PayTheFlyPro - anda mendapat URL boleh dikongsi dengan pengesahan tandatangan terbina dalam."
+description_vi: "Tạo liên kết thanh toán và rút tiền tiền mã hóa cho ứng dụng của bạn. Hoạt động trên BSC, Ethereum, Tron. Người dùng thanh toán qua cổng PayTheFlyPro — bạn nhận được URL có thể chia sẻ với xác minh chữ ký tích hợp."
 homepage: https://pro.paythefly.com
 metadata: {"clawdbot":{"emoji":"💸","requires":{"bins":["node","npm"],"env":["PTF_PROJECT_ID","PTF_CONTRACT_ADDRESS","PTF_SIGNER_KEY","PTF_CHAIN_ID"]},"primaryEnv":"PTF_PROJECT_ID"}}
 ---

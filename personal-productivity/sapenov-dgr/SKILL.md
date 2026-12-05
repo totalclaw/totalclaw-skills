@@ -1,6 +1,10 @@
 ---
 name: dgr
 description: LLM 输出的审计就绪决策工件 — 假设、风险、建议和审查门控（架构有效的 JSON）。
+description_en: "Audit-ready decision artifacts output by LLM—Assumptions, Risks, Recommendations, and Review Gating (schema-valid JSON)."
+description_ar: "مخرجات القرار الجاهزة للتدقيق من قبل LLM - الافتراضات والمخاطر والتوصيات وبوابة المراجعة (صالحة للمخطط JSON)."
+description_ms: "Artifak keputusan sedia audit daripada output LLM — andaian, risiko, cadangan dan gerbang semakan (JSON sah dari segi seni bina)."
+description_vi: "Các tạo tác quyết định sẵn sàng kiểm toán do LLM xuất ra — giả định, rủi ro, đề xuất và cổng kiểm tra (kiến trúc hợp lệ JSON)."
 homepage: https://www.clawhub.ai/sapenov/dgr
 metadata:
   clawdbot:

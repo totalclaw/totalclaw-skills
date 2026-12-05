@@ -9,6 +9,10 @@ description: |
   4. 创建数据表用于研究、比较或跟踪目的
   自动处理：空占位符行清理、默认列删除、 
   智能主字段命名，批量记录创建。
+description_en: "Create and populate Feishu (Lark) Bitable (multi-dimensional tables) with automatic cleanup. Use when the user needs to: 1. Create a clean, well-structured new Bitable from scratch (no placeholder rows/columns) 2. Batch-create fields and records in a Bitable 3. Convert structured data into Bitable format 4. Create data tables for research, comparison, or tracking purposes. Automatically handles: empty placeholder row cleanup, default column removal, smart primary field naming, batch record creation."
+description_ar: "إنشاء جداول Feishu (Lark) Bitable (متعددة الأبعاد) وتعبئتها مع تنظيف تلقائي. يُستخدم عندما يحتاج المستخدم إلى: 1. إنشاء Bitable جديد منظم بوضوح من الصفر (دون صفوف/أعمدة عناصر نائبة) 2. إنشاء حقول وسجلات بالجملة في Bitable 3. تحويل البيانات المنظمة إلى تنسيق Bitable 4. إنشاء جداول بيانات لأغراض البحث أو المقارنة أو التتبع. يتعامل تلقائيًا مع: تنظيف صفوف العناصر النائبة الفارغة، وحذف الأعمدة الافتراضية، وتسمية الحقل الرئيسي الذكية، وإنشاء السجلات بالجملة."
+description_ms: "Cipta dan isi Bitable (Jadual Berbilang Dimensi) Lark serta lakukan pembersihan automatik. Gunakan apabila pengguna memerlukan: 1. Cipta Bitable baharu yang tersusun dari awal (tanpa baris/lajur pemegang tempat) 2. Cipta medan dan rekod secara pukal dalam Bitable 3. Tukar data berstruktur kepada format Bitable 4. Cipta jadual data untuk tujuan penyelidikan, perbandingan atau pemantauan. Pengendalian automatik: pembersihan baris pemegang tempat kosong, pemadaman lajur lalai, penamaan medan utama pintar, penciptaan rekod pukal."
+description_vi: "Tạo và điền Bitable (bảng đa chiều) của Feishu (Lark) và tự động dọn dẹp. Sử dụng khi người dùng cần: 1. Tạo mới một Bitable có cấu trúc rõ ràng từ đầu (không có hàng/cột giữ chỗ) 2. Tạo hàng loạt trường và bản ghi trong Bitable 3. Chuyển đổi dữ liệu có cấu trúc sang định dạng Bitable 4. Tạo bảng dữ liệu cho mục đích nghiên cứu, so sánh hoặc theo dõi Tự động xử lý: dọn dẹp hàng giữ chỗ trống, xóa cột mặc định, đặt tên trường chính thông minh, tạo bản ghi hàng loạt."
 metadata:
   openclaw:
     requires:

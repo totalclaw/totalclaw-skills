@@ -1,6 +1,10 @@
 ---
 name: letsclarify
 description: 通过网络表单收集结构化的人工输入——批准、决策、审查、数据。使用 JSON 模式创建表单，向人员发送唯一的 URL，轮询结果。当您的工作流程在继续之前需要有人介入时使用。
+description_en: "Collect structured human input - approvals, decisions, reviews, data - via web forms. Create a form using the JSON schema, send a unique URL to the person, and poll for the results. Use when your Workflow process needs someone to intervene before continuing."
+description_ar: "جمع المدخلات البشرية المنظمة - الموافقات والقرارات والمراجعات والبيانات - عبر نماذج الويب. قم بإنشاء نموذج باستخدام مخطط JSON، وأرسل URL فريدًا إلى الشخص، وقم باستقصاء النتائج. يُستخدم عندما تحتاج عملية سير العمل إلى تدخل شخص ما قبل المتابعة."
+description_ms: "Kumpul input manusia berstruktur melalui borang web — kelulusan, keputusan, semakan, data. Cipta borang menggunakan skema JSON, hantar URL unik kepada orang, tinjau hasil. Gunakan apabila Aliran Kerja anda memerlukan seseorang campur tangan sebelum meneruskan."
+description_vi: "Thu thập đầu vào thủ công có cấu trúc qua biểu mẫu web — phê duyệt, quyết định, đánh giá, dữ liệu. Tạo biểu mẫu bằng lược đồ JSON, gửi URL duy nhất cho người, thăm dò kết quả. Sử dụng khi Quy trình trình của bạn cần ai đó can thiệp trước khi tiếp tục."
 homepage: https://letsclarify.ai
 license: MIT
 metadata: {"clawdbot":{"emoji":"📋","primaryEnv":"LETSCLARIFY_API_KEY"}}

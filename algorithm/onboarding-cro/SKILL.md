@@ -2,6 +2,14 @@
 name: onboarding-cro
 description: |
   当用户想要优化注册后引导、用户激活、首次运行体验或价值实现时间时。当用户提及“入门流程”、“激活率”、“用户激活”、“首次运行体验”、“空状态”、“入门清单”、“顿悟时刻”或“新用户体验”时也可使用。对于注册/注册优化，请参阅signup-flow-cro。有关正在进行的电子邮件序列，请参阅电子邮件序列。
+description_en: >-
+  Use when the user wants to optimize post-signup onboarding, user activation, first-run experience, or time to value. Also use when the user mentions "onboarding flow", "activation rate", "user activation", "first-run experience", "empty states", "onboarding checklist", "aha moment", or "new user experience". For signup/registration optimization, see signup-flow-cro. For ongoing email sequences, see email-sequence.
+description_ar: >-
+  عندما يريد المستخدم تحسين التهيئة بعد التسجيل أو تفعيل المستخدم أو تجربة التشغيل الأولى أو وقت تحقيق القيمة. تُستخدم أيضًا عندما يذكر المستخدم "تدفق التهيئة" أو "معدل التفعيل" أو "تفعيل المستخدم" أو "تجربة التشغيل الأولى" أو "الحالة الفارغة" أو "قائمة التهيئة" أو "لحظة الإلهام" أو "تجربة المستخدم الجديد". لتحسين التسجيل/الاشتراك، راجع signup-flow-cro. لتسلسلات البريد الإلكتروني المستمرة، راجع تسلسل البريد الإلكتروني.
+description_ms: >-
+  Apabila pengguna ingin mengoptimumkan orientasi selepas pendaftaran, pengaktifan pengguna, pengalaman larian pertama atau masa untuk mencapai nilai. Juga boleh digunakan apabila pengguna menyebut "aliran orientasi", "kadar pengaktifan", "pengaktifan pengguna", "pengalaman larian pertama", "keadaan kosong", "senarai semak orientasi", "detik eureka" atau "pengalaman pengguna baharu". Untuk pengoptimuman pendaftaran/pendaftaran akaun, rujuk signup-flow-cro. Untuk urutan e-mel berterusan, rujuk urutan e-mel.
+description_vi: >-
+  Khi người dùng muốn tối ưu hóa hướng dẫn sau đăng ký, kích hoạt người dùng, trải nghiệm lần chạy đầu tiên hoặc thời gian đạt giá trị. Cũng sử dụng khi người dùng đề cập đến "quy trình giới thiệu", "tỷ lệ kích hoạt", "kích hoạt người dùng", "trải nghiệm lần chạy đầu tiên", "trạng thái trống", "danh sách kiểm tra giới thiệu", "khoảnh khắc aha" hoặc "trải nghiệm người dùng mới". Đối với tối ưu hóa đăng ký/đăng ký, hãy xem signup-flow-cro. Đối với chuỗi email đang diễn ra, hãy xem chuỗi email.
 metadata:
   version: 1.1.0
 ---

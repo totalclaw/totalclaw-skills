@@ -1,6 +1,10 @@
 ---
 name: privacy-cards
 description: 创建和管理 Privacy.com 虚拟卡。用于生成一次性卡、商户锁定卡、列表卡、设置支出限额、暂停/关闭卡以及通过 Privacy.com API 查看交易。
+description_en: "Create and manage Privacy.com virtual cards. Used to generate one-time cards, merchant locked cards, list cards, Settings spending limits, pause/close cards, and view transactions via Privacy.com API."
+description_ar: "إنشاء وإدارة بطاقات Privacy.com الافتراضية. تُستخدم لإنشاء بطاقات لمرة واحدة، وبطاقات التاجر المقفلة، وعرض قائمة البطاقات، وتعيين حدود الإنفاق، وإيقاف/إغلاق البطاقات مؤقتًا، وعرض المعاملات عبر Privacy.com API."
+description_ms: "Cipta dan urus kad maya Privacy.com. Gunakan untuk menjana kad sekali guna, kad berkunci pedagang, kad senarai, had perbelanjaan Tetapan, jeda/tutup kad dan lihat transaksi melalui API Privacy.com."
+description_vi: "Tạo và quản lý thẻ ảo Privacy.com. Dùng để tạo thẻ dùng một lần, thẻ khóa thương nhân, liệt kê thẻ, Cài đặt hạn mức chi tiêu, tạm dừng/đóng thẻ và xem giao dịch qua API Privacy.com."
 
 ---
 

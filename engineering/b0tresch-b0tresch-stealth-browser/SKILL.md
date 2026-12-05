@@ -2,6 +2,10 @@
 name: stealth-browser
 description: |
   反检测网页浏览，使用带有隐形插件和可选住宅代理支持的 puppeteer-extra 绕过机器人检测、验证码和 IP 块。在以下情况下使用：(1) 网站阻止无头浏览器或数据中心 IP，(2) 需要绕过 Cloudflare/Vercel 保护，(3) 访问检测自动化的网站（Reddit、Twitter/X、注册流），(4) 抓取受保护的内容，或 (5) 自动化需要类人行为的 Web 任务。
+description_en: "Anti-detection web browsing using puppeteer-extra with stealth plugin and optional residential proxy support to bypass bot detection, captchas, and IP blocks. Use when: (1) a site blocks headless browsers or datacenter IPs, (2) you need to bypass Cloudflare/Vercel protection, (3) accessing sites that detect automation (Reddit, Twitter/X, signup flows), (4) scraping protected content, or (5) automating web tasks that require human-like behavior."
+description_ar: "تصفح ويب مضاد للكشف، باستخدام puppeteer-extra مع إضافات خفية ودعم اختياري لبروكسي سكني لتجاوز كشف الروبوتات ورموز التحقق وحظر IP. استخدمه في الحالات التالية: (1) عندما تحظر المواقع المتصفحات بلا واجهة أو IP مراكز البيانات، (2) عند الحاجة لتجاوز حماية Cloudflare/Vercel، (3) الوصول إلى مواقع تكشف الأتمتة (Reddit، Twitter/X، مسارات التسجيل)، (4) كشط المحتوى المحمي، أو (5) أتمتة مهام ويب تتطلب سلوكًا شبيهًا بالبشر."
+description_ms: "Pelayaran web anti-pengesanan menggunakan puppeteer-extra dengan pemalam halimunan dan sokongan proksi kediaman pilihan untuk memintas pengesanan bot, captcha dan sekatan IP. Gunakan apabila: (1) laman web menyekat pelayar tanpa kepala atau IP pusat data, (2) perlu memintas perlindungan Cloudflare/Vercel, (3) mengakses laman yang mengesan automasi (Reddit, Twitter/X, aliran pendaftaran), (4) mengikis kandungan terlindung, atau (5) mengautomasikan tugas web yang memerlukan tingkah laku seperti manusia."
+description_vi: "Duyệt web chống phát hiện, dùng puppeteer-extra với plugin tàng hình và hỗ trợ proxy dân cư tùy chọn để vượt qua phát hiện bot, captcha và chặn IP. Dùng khi: (1) trang web chặn trình duyệt headless hoặc IP trung tâm dữ liệu, (2) cần vượt qua bảo vệ Cloudflare/Vercel, (3) truy cập trang web phát hiện tự động hóa (Reddit, Twitter/X, luồng đăng ký), (4) thu thập nội dung được bảo vệ, hoặc (5) tự động hóa tác vụ web cần hành vi giống người."
 
 ---
 

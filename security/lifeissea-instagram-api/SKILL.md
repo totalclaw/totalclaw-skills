@@ -1,6 +1,10 @@
 ---
 name: Instagram API
 description: 使用官方 Meta Graph API 发布到 Instagram（Feed、Story、Reels、Carousel）和主题。需要 Imgur 进行媒体托管。
+description_en: "Post to Instagram (Feed, Story, Reels, Carousel) and themes using the official Meta Graph API. Imgur is required for media hosting."
+description_ar: "انشر على Instagram (الخلاصة والقصة والبكرات والعرض الدائري) والموضوعات باستخدام الرسم البياني التعريفي الرسمي API. Imgur مطلوب لاستضافة الوسائط."
+description_ms: "Gunakan API Meta Graph rasmi untuk menyiarkan ke Instagram (Feed, Story, Reels, Carousel) dan Threads. Memerlukan Imgur untuk pengehosan media."
+description_vi: "Đăng lên Instagram (Feed, Story, Reels, Carousel) và Threads bằng Meta Graph API chính thức. Yêu cầu Imgur để lưu trữ phương tiện."
 version: 1.1.1
 author: raon
 requires_env:

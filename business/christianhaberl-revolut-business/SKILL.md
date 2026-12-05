@@ -1,6 +1,10 @@
 ---
 name: revolut
 description: Revolut Business API CLI — 账户、余额、交易、交易对手、付款、外汇兑换、CSV 导出。自动刷新 OAuth 令牌。仅限企业帐户（非个人帐户）。
+description_en: "Revolut Business API CLI — Accounts, Balances, Transactions, Counterparties, Payments, FX Conversion, CSV Export. Automatically refresh OAuth token. Business accounts only (not personal accounts)."
+description_ar: "Revolut Business API CLI — الحسابات، الأرصدة، المعاملات، الأطراف المقابلة، المدفوعات، تحويل العملات الأجنبية، تصدير CSV. تحديث الرمز المميز OAuth تلقائيًا. الحسابات التجارية فقط (وليس الحسابات الشخصية)."
+description_ms: "Revolut Business API CLI — akaun, baki, transaksi, rakan niaga, pembayaran, pertukaran asing, eksport CSV. Muat semula token OAuth secara automatik. Terhad kepada akaun perniagaan (bukan akaun peribadi)."
+description_vi: "Revolut Business API CLI — tài khoản, số dư, giao dịch, đối tác giao dịch, thanh toán, đổi ngoại tệ, xuất CSV. Tự động làm mới token OAuth. Chỉ dành cho tài khoản doanh nghiệp (không phải tài khoản cá nhân)."
 version: 1.0.0
 metadata: {"clawdbot":{"emoji":"💶","requires":{"bins":["python3"]}}}
 ---

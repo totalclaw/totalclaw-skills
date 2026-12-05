@@ -1,6 +1,10 @@
 ---
 name: jupiter-skill
 description: Execute Jupiter API operations on Solana - fetch quotes, sign transactions, execute swaps, prediction markets. Use when implementing token swaps, DCA, limit orders, lending, prediction markets, or any Jupiter integration. Includes scripts for Ultra and Metis swap flows.
+description_zh: "在 Solana 上执行 Jupiter API 操作——获取报价、签署交易、执行兑换、预测市场。适用于实现代币兑换、定投、限价单、借贷、预测市场或任何 Jupiter 集成。包含 Ultra 和 Metis 兑换流程的脚本。"
+description_ar: "تنفيذ عمليات Jupiter API على Solana — جلب عروض الأسعار، وتوقيع المعاملات، وتنفيذ المبادلات، وأسواق التنبؤ. يُستخدم عند تنفيذ مبادلات الرموز، أو DCA، أو الأوامر المحددة، أو الإقراض، أو أسواق التنبؤ، أو أي تكامل مع Jupiter. يتضمن نصوصًا لمسارات مبادلة Ultra وMetis."
+description_ms: "Laksanakan operasi Jupiter API pada Solana - dapatkan sebut harga, tandatangan transaksi, laksanakan pertukaran, pasaran ramalan. Gunakan apabila melaksanakan pertukaran token, DCA, pesanan had, pinjaman, pasaran ramalan atau sebarang integrasi Jupiter. Termasuk skrip untuk aliran pertukaran Ultra dan Metis."
+description_vi: "Thực hiện các thao tác Jupiter API trên Solana - lấy báo giá, ký giao dịch, thực hiện hoán đổi, thị trường dự đoán. Dùng khi triển khai hoán đổi token, DCA, lệnh giới hạn, cho vay, thị trường dự đoán hoặc bất kỳ tích hợp Jupiter nào. Gồm script cho luồng hoán đổi Ultra và Metis."
 metadata:
   primary_credential: JUP_API_KEY
   required_environment_variables:

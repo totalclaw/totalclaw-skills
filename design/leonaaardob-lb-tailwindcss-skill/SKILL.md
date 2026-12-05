@@ -1,6 +1,10 @@
 ---
 name: tailwind
 description: 完整的 Tailwind CSS 文档。在处理 Tailwind CSS 实用程序类、响应式设计、深色模式、动画、自定义配置、插件或样式问题时使用。涵盖所有实用程序类、修饰符、配置选项和最佳实践。
+description_en: "Complete Tailwind CSS documentation. Use when dealing with Tailwind CSS utility classes, responsive design, dark mode, animations, custom configurations, plugins, or styling issues. Covers all utility classes, modifiers, configuration options, and best practices."
+description_ar: "أكمل وثائق Tailwind CSS. يُستخدم عند التعامل مع فئات الأداة المساعدة Tailwind CSS، أو التصميم سريع الاستجابة، أو الوضع المظلم، أو الرسوم المتحركة، أو التكوينات المخصصة، أو المكونات الإضافية، أو مشكلات التصميم. يغطي جميع فئات الأدوات المساعدة والمعدلات وخيارات التكوين وأفضل الممارسات."
+description_ms: "Dokumentasi Tailwind CSS lengkap. Gunakan semasa mengendalikan kelas utiliti Tailwind CSS, reka bentuk responsif, mod gelap, animasi, konfigurasi tersuai, pemalam atau isu penggayaan. Merangkumi semua kelas utiliti, pengubah suai, pilihan konfigurasi dan amalan terbaik."
+description_vi: "Tài liệu Tailwind CSS hoàn chỉnh. Sử dụng khi xử lý các lớp tiện ích Tailwind CSS, thiết kế đáp ứng, chế độ tối, hoạt ảnh, cấu hình tùy chỉnh, plugin hoặc vấn đề tạo kiểu. Bao gồm tất cả các lớp tiện ích, bổ ngữ, tùy chọn cấu hình và thực tiễn tốt nhất."
 
 ---
 

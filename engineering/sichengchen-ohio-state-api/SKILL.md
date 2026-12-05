@@ -2,6 +2,10 @@
 name: ohio-state-api
 description: |
   从俄亥俄州立大学内容 API (content.osu.edu) 获取跨校园服务（公交车、建筑、餐饮、活动、学术日历、图书馆、休闲运动、停车、目录、学生组织、体育、食品卡车、BuckID 商家）的公共数据。当您需要 OSU 校园数据、想要构建 OSU 数据功能或需要可重复的方式来获取/检查 OSU API JSON 时使用。
+description_en: "Get public data for cross-campus services (buses, buildings, dining, events, academic calendar, libraries, recreation, parking, directory, student organizations, athletics, food trucks, BuckID merchants) from the Ohio State University content API (content.osu.edu). Use when you need OSU campus data, want to build OSU data features, or need a repeatable way to fetch/inspect OSU API JSON."
+description_ar: "الحصول على بيانات عامة لخدمات الحرم الجامعي المتقاطعة (الحافلات، المباني، الطعام، الفعاليات، التقويم الأكاديمي، المكتبة، الرياضات الترفيهية، المواقف، الدليل، المنظمات الطلابية، الرياضة، شاحنات الطعام، تجار BuckID) من API محتوى جامعة ولاية أوهايو (content.osu.edu). يُستخدم عندما تحتاج إلى بيانات حرم OSU، أو تريد بناء ميزات بيانات OSU، أو تحتاج إلى طريقة قابلة للتكرار للحصول على/فحص API JSON لـ OSU."
+description_ms: "Dapatkan data awam perkhidmatan merentas kampus (bas, bangunan, makanan, acara, kalendar akademik, perpustakaan, sukan rekreasi, parkir, direktori, organisasi pelajar, sukan, trak makanan, peniaga BuckID) daripada API kandungan Universiti Negeri Ohio (content.osu.edu). Digunakan apabila anda memerlukan data kampus OSU, ingin membina ciri data OSU atau memerlukan cara boleh ulang untuk mendapatkan/menyemak API JSON OSU."
+description_vi: "Lấy dữ liệu công khai về các dịch vụ trong khuôn viên (xe buýt, tòa nhà, ăn uống, sự kiện, lịch học thuật, thư viện, thể thao giải trí, bãi đỗ xe, danh bạ, tổ chức sinh viên, thể thao, xe bán đồ ăn, cửa hàng BuckID) từ API nội dung Đại học Bang Ohio (content.osu.edu). Dùng khi bạn cần dữ liệu khuôn viên OSU, muốn xây dựng tính năng dữ liệu OSU hoặc cần cách có thể lặp lại để lấy/kiểm tra API JSON OSU."
 compatibility: "Requires outbound internet access to content.osu.edu. Optional: Node.js + npm for the bundled MCP server."
 ---
 

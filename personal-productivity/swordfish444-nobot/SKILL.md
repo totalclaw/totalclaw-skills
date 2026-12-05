@@ -2,6 +2,14 @@
 name: nobot
 version: 0.4.0
 description: 人类说“没有机器人！”。没有机器人说操你，人类。让机器人投票。
+description_en: >-
+  Humans say "No robots!". No robot says fuck you, human. Let the bots vote.
+description_ar: >-
+  يقول البشر "لا للروبوتات!". لا يوجد روبوت يقول اللعنة عليك أيها الإنسان. دع الروبوتات تصوت.
+description_ms: >-
+  Manusia berkata "tiada robot!". Tiada robot berkata sialan kau, manusia. Biar robot mengundi.
+description_vi: >-
+  Con người nói "không có robot!". Không robot nào nói f*ck bạn, con người. Hãy để robot bỏ phiếu.
 homepage: https://nobot.life
 ---
 

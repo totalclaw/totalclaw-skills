@@ -1,6 +1,10 @@
 ---
 name: skylv-metacognition-engine
 description: Enables AI agents to reflect on their own reasoning, detect cognitive biases, and improve decision quality through structured self-examination loops.
+description_zh: "使 AI 代理能够反思自身推理、检测认知偏差，并通过结构化自省循环提高决策质量。"
+description_ar: "تتيح لوكلاء الذكاء الاصطناعي التأمل في استدلالهم وكشف التحيزات المعرفية وتحسين جودة القرار عبر حلقات فحص ذاتي منظمة."
+description_ms: "Membolehkan agen AI membuat refleksi terhadap penaakulan sendiri, mengesan bias kognitif dan meningkatkan kualiti keputusan melalui gelung pemeriksaan kendiri berstruktur."
+description_vi: "Cho phép agent AI tự suy ngẫm về lập luận của mình, phát hiện thiên kiến nhận thức và cải thiện chất lượng quyết định thông qua các vòng tự kiểm tra có cấu trúc."
 keywords: metacognition, self-reflection, bias-detection, reasoning, self-improvement, agent-ai
 triggers: metacognition, self-reflection, agent thinking, bias detection, reasoning quality
 ---

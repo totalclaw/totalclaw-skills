@@ -5,6 +5,10 @@ description: |
   自动节点恢复以及跨 Ollama 和 llama.cpp 节点的模型部署。涵盖GPU
   内存规划、大型模型的 Docker 卷策略、顺序启动模式
   避免 CUDA 死锁，并通过 LiteLLM 统一 API 网关。
+description_en: "Manage a homelab's multi-tier AI inference cluster. Health monitoring, expert MoE routing, automatic node recovery, and model deployment across Ollama and llama.cpp nodes. Covers GPU memory planning, Docker volume strategy for large models, sequential startup patterns to avoid CUDA deadlocks, and a unified API gateway via LiteLLM."
+description_ar: "إدارة عنقود استدلال ذكاء اصطناعي متعدد الطبقات للمختبر المنزلي. مراقبة الصحة، وتوجيه خبراء MoE، واستعادة العقد التلقائية، ونشر النماذج عبر عقد Ollama وllama.cpp. يغطي تخطيط ذاكرة GPU، واستراتيجية أحجام Docker للنماذج الكبيرة، وأنماط التشغيل التسلسلي لتجنب الجمود في CUDA، وبوابة API الموحدة عبر LiteLLM."
+description_ms: "Mengurus inferens AI berbilang lapisan makmal rumah Kluster. Pemantauan kesihatan, penghalaan MoE Pakar, pemulihan nod automatik dan penggunaan model merentas nod Ollama dan llama.cpp. Merangkumi perancangan memori GPU, strategi volum Docker untuk model besar, corak permulaan berjujukan untuk mengelakkan kebuntuan CUDA, dan penyatuan API melalui LiteLLM."
+description_vi: "Quản lý cụm suy luận AI nhiều tầng cho phòng thí nghiệm tại nhà. Giám sát tình trạng, định tuyến MoE chuyên gia, tự động khôi phục nút và triển khai mô hình trên các nút Ollama và llama.cpp. Bao gồm lập kế hoạch bộ nhớ GPU, chiến lược ổ đĩa Docker cho mô hình lớn, mẫu khởi động tuần tự tránh khóa chết CUDA và thống nhất cổng API qua LiteLLM."
 version: "1.0.0"
 license: MIT
 metadata:

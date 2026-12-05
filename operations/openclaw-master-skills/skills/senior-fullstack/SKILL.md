@@ -1,6 +1,13 @@
 ---
 name: "senior-fullstack"
 description: Fullstack development toolkit with project scaffolding for Next.js, FastAPI, MERN, and Django stacks, code quality analysis with security and complexity scoring, and stack selection guidance. Use when the user asks to "scaffold a new project", "create a Next.js app", "set up FastAPI with React", "analyze code quality", "audit my codebase", "what stack should I use", "generate project boilerplate", or mentions fullstack development, project setup, or tech stack comparison.
+description_zh: "全栈开发工具包，包含 Next.js、FastAPI、MERN 和 Django 技术栈的项目脚手架、带安全与复杂度评分的代码质量分析，以及技术栈选型指导。当用户要求“搭建新项目”“创建 Next.js 应用”“用 React 搭建 FastAPI”“分析代码质量”“审计我的代码库”“我该用什么技术栈”“生成项目样板”时使用，或涉及全栈开发、项目搭建或技术栈比较时使用。"
+description_ar: >-
+  مجموعة أدوات تطوير متكاملة مع تهيئة المشاريع لحزم Next.js وFastAPI وMERN وDjango، وتحليل جودة الكود مع تقييم الأمان والتعقيد، وإرشادات اختيار الحزمة التقنية. استخدمها عندما يطلب المستخدم "تهيئة مشروع جديد"، أو "إنشاء تطبيق Next.js"، أو "إعداد FastAPI مع React"، أو "تحليل جودة الكود"، أو "تدقيق قاعدة الكود"، أو "أي حزمة تقنية أستخدم"، أو "توليد قالب مشروع"، أو عند ذكر تطوير الواجهة والخلفية معًا، أو إعداد المشروع، أو مقارنة الحزم التقنية.
+description_ms: >-
+  Kit alat pembangunan fullstack dengan penyediaan projek untuk tindanan Next.js, FastAPI, MERN, dan Django, analisis kualiti kod dengan penilaian keselamatan dan kerumitan, serta panduan pemilihan tindanan. Gunakan apabila pengguna meminta untuk "sediakan projek baharu", "cipta aplikasi Next.js", "sediakan FastAPI dengan React", "analisis kualiti kod", "audit pangkalan kod saya", "tindanan apa yang patut saya guna", "jana boilerplate projek", atau menyebut pembangunan fullstack, penyediaan projek, atau perbandingan tindanan teknologi.
+description_vi: >-
+  Bộ công cụ phát triển fullstack với khởi tạo dự án cho các stack Next.js, FastAPI, MERN và Django, phân tích chất lượng mã với điểm bảo mật và độ phức tạp, cùng hướng dẫn chọn stack. Dùng khi người dùng yêu cầu "khởi tạo dự án mới", "tạo ứng dụng Next.js", "thiết lập FastAPI với React", "phân tích chất lượng mã", "kiểm tra codebase của tôi", "tôi nên dùng stack nào", "tạo boilerplate dự án" hoặc đề cập phát triển fullstack, thiết lập dự án hay so sánh tech stack.
 ---
 
 # Senior Fullstack

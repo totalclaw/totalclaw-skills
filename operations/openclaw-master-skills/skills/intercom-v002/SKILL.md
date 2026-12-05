@@ -1,6 +1,10 @@
 ---
 name: intercom
 description: Skill for autonomous agents. Secure & private P2P messaging (sidechannels), sparse state/data + contracts, and optional value transfer. For a true agentic internet.
+description_zh: "面向自主代理的技能。安全且私密的 P2P 消息传递（侧信道）、稀疏状态/数据 + 合约，以及可选的价值转移。面向真正的代理式互联网。"
+description_ar: "مهارة للوكلاء المستقلين. مراسلة P2P آمنة وخاصة (قنوات جانبية)، وحالة/بيانات متفرقة + عقود، ونقل قيمة اختياري. من أجل إنترنت وكيلي حقيقي."
+description_ms: "Kemahiran untuk ejen autonom. Pemesejan P2P selamat & peribadi (sidechannel), keadaan/data jarang + kontrak, dan pemindahan nilai pilihan. Untuk internet agen sebenar."
+description_vi: "Kỹ năng cho agent tự chủ. Nhắn tin P2P bảo mật & riêng tư (sidechannel), trạng thái/dữ liệu thưa + hợp đồng và chuyển giá trị tùy chọn. Cho một internet agentic thực sự."
 ---
 
 # Intercom

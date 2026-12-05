@@ -1,6 +1,10 @@
 ---
 name: MarketPulse
 description: 查询股票和加密货币的实时和历史财务数据——价格、市场走势、指标和趋势，以进行分析、警报和报告。
+description_en: "Query real-time and historical financial data for stocks and cryptocurrencies - prices, market movements, indicators and trends for analysis, alerts and reporting."
+description_ar: "الاستعلام عن البيانات المالية التاريخية واللحظية للأسهم والعملات المشفرة - الأسعار وحركات السوق والمؤشرات والاتجاهات للتحليل والتنبيهات وإعداد التقارير."
+description_ms: "Query real-time and historical financial data for stocks and cryptocurrencies — prices, market movements, indicators and trends — for analysis, alerts and reports."
+description_vi: "Truy vấn dữ liệu tài chính thời gian thực và lịch sử của cổ phiếu và tiền mã hóa — giá, xu hướng thị trường, chỉ số và xu hướng, để phân tích, cảnh báo và báo cáo."
 homepage: https://openclaw.ai
 metadata: {"openclaw":{"emoji":"📊","requires":{"bins":["curl","python3"],"env":["AISA_API_KEY"]},"primaryEnv":"AISA_API_KEY"}}
 ---

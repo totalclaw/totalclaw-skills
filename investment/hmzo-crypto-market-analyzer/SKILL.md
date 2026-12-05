@@ -2,6 +2,10 @@
 name: crypto-market-analyzer
 description: |
   比特币和以太坊的加密货币市场分析。从 Binance API 获取 4 小时（24 小时）和 1 天（30 天）数据，计算技术指标（RSI、SMA、支撑/阻力），并提供看涨/看跌情绪分析和推理。当用户请求加密货币市场报告、BTC/ETH 分析或每日市场摘要时使用。
+description_en: "Cryptocurrency market analysis for Bitcoin and Ethereum. Fetches 4-hour (24h) and 1-day (30d) data from Binance API, calculates technical indicators (RSI, SMA, support/resistance), and provides bullish/bearish sentiment analysis with reasoning. Use when the user requests a crypto market report, BTC/ETH analysis, or daily market summary."
+description_ar: "تحليل سوق العملات المشفرة للبيتكوين والإيثريوم. يجلب بيانات 4 ساعات (24 ساعة) ويوم واحد (30 يوماً) من API Binance، ويحسب المؤشرات الفنية (RSI وSMA والدعم/المقاومة)، ويقدّم تحليلاً للمشاعر الصاعدة/الهابطة مع التبرير. يُستخدم عندما يطلب المستخدم تقرير سوق العملات المشفرة أو تحليل BTC/ETH أو ملخص السوق اليومي."
+description_ms: "Analisis pasaran mata wang kripto Bitcoin dan Ethereum. Dapatkan data 4 jam (24 jam) dan 1 hari (30 hari) daripada Binance API, kira penunjuk teknikal (RSI, SMA, sokongan/rintangan), dan berikan analisis sentimen menaik/menurun berserta penaakulan. Guna apabila pengguna meminta laporan pasaran mata wang kripto, analisis BTC/ETH atau ringkasan pasaran harian."
+description_vi: "Phân tích thị trường tiền mã hóa Bitcoin và Ethereum. Lấy dữ liệu 4 giờ (24 giờ) và 1 ngày (30 ngày) từ Binance API, tính các chỉ báo kỹ thuật (RSI, SMA, hỗ trợ/kháng cự) và đưa ra phân tích tâm lý tăng/giảm kèm lập luận. Dùng khi người dùng yêu cầu báo cáo thị trường tiền mã hóa, phân tích BTC/ETH hoặc tóm tắt thị trường hàng ngày."
 
 ---
 

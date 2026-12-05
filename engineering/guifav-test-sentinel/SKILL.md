@@ -1,6 +1,10 @@
 ---
 name: test-sentinel
 description: 编写并运行测试（单元、集成、E2E）、执行 linting 并自动修复故障
+description_en: "Write and run tests (unit, integration, E2E), perform linting and automate bug fixes"
+description_ar: "كتابة الاختبارات وتشغيلها (الوحدة، التكامل، E2E)، وإجراء الفحص وأتمتة إصلاحات الأخطاء"
+description_ms: "Tulis dan jalankan ujian (unit, integrasi, E2E), laksanakan linting dan baiki kegagalan secara automatik"
+description_vi: "Viết và chạy kiểm thử (đơn vị, tích hợp, E2E), thực thi linting và tự động sửa lỗi"
 user-invocable: true
 ---
 

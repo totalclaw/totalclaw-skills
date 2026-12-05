@@ -1,6 +1,10 @@
 ---
 name: sui-coverage
 description: 分析 Sui Move 测试覆盖率、识别未经测试的代码、编写缺失的测试并执行安全审核。包括用于解析覆盖率输出和生成报告的 Python 工具。
+description_en: "Analyze Sui Move test coverage, identify untested code, write missing tests and perform security audits. Includes Python tool for parsing coverage output and generating reports."
+description_ar: "قم بتحليل تغطية اختبار Sui Move، وحدد التعليمات البرمجية التي لم يتم اختبارها، وكتابة الاختبارات المفقودة وإجراء عمليات تدقيق الأمان. يتضمن أداة Python لتحليل مخرجات التغطية وإنشاء التقارير."
+description_ms: "Analisis liputan ujian Sui Move, kenal pasti kod yang tidak diuji, tulis ujian yang hilang dan jalankan audit keselamatan. Termasuk alat Python untuk menghuraikan output liputan dan menjana laporan."
+description_vi: "Phân tích độ phủ kiểm thử Sui Move, xác định mã chưa được kiểm thử, viết các bài kiểm thử còn thiếu và thực hiện đánh giá bảo mật. Bao gồm công cụ Python để phân tích đầu ra độ phủ và tạo báo cáo."
 
 ---
 

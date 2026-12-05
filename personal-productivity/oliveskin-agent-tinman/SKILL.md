@@ -3,6 +3,10 @@ name: tinman
 version: 0.6.3
 description: |
   具有主动预防功能的 AI 安全扫描器 - 168 种检测模式、288 种攻击探针、更安全/有风险/yolo 模式、通过 /tinman 检查进行代理自我保护、本地 Oilcan 事件流以及通过 /tinman oilcan 进行简单语言仪表板设置
+description_en: "AI security scanner with proactive prevention - 168 detection patterns, 288 attack probes, safer/risky/yolo modes, agent self-protection via /tinman check, local Oilcan event stream, and plain-language dashboard setup via /tinman oilcan"
+description_ar: "ماسح أمان بالذكاء الاصطناعي مع حماية استباقية — 168 نمط كشف، و288 مسبار هجوم، وأوضاع أكثر أمانًا/محفوفة بالمخاطر/yolo، وحماية ذاتية للوكيل عبر فحص /tinman، وتدفق أحداث Oilcan المحلي، وإعداد لوحة معلومات بلغة بسيطة عبر /tinman oilcan."
+description_ms: "Pengimbas keselamatan AI dengan pencegahan proaktif - 168 corak pengesanan, 288 probe serangan, mod lebih selamat/berisiko/yolo, perlindungan kendiri ejen melalui semakan /tinman, strim peristiwa Oilcan tempatan dan papan pemuka bahasa mudah melalui /tinman oilcan Tetapan"
+description_vi: "Trình quét bảo mật AI với phòng ngừa chủ động - 168 mẫu phát hiện, 288 đầu dò tấn công, chế độ an toàn hơn/rủi ro/yolo, tự bảo vệ của tác nhân qua kiểm tra /tinman, luồng sự kiện Oilcan cục bộ và thiết lập bảng điều khiển ngôn ngữ đơn giản qua /tinman oilcan"
 author: oliveskin
 repository: https://github.com/oliveskin/openclaw-skill-tinman
 license: Apache-2.0

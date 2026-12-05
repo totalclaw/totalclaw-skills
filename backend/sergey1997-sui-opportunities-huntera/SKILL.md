@@ -1,6 +1,10 @@
 ---
 name: sui-opportunities-hunter
 description: 自主 DeFi 代理，实时扫描 Sui 主网以寻找所有可能的机会（套利、收益率、掉期等），并与多代理网络共享发现。
+description_en: "Autonomous DeFi agent that scans the Sui mainnet in real-time for all possible opportunities (arbitrage, yield, swaps, etc.) and shares findings with the multi-agent network."
+description_ar: "وكيل DeFi مستقل يقوم بمسح شبكة Sui الرئيسية في الوقت الفعلي بحثًا عن جميع الفرص الممكنة (المراجحة والعوائد والمقايضات وما إلى ذلك) ويشارك النتائج مع الشبكة متعددة الوكلاء."
+description_ms: "Ejen DeFi autonomi yang mengimbas rangkaian utama Sui secara masa nyata untuk mencari semua peluang yang mungkin (arbitraj, hasil, pertukaran, dll.) dan berkongsi penemuan dengan rangkaian berbilang ejen."
+description_vi: "Đại lý DeFi tự chủ, quét thời gian thực trên Sui mainnet để tìm mọi cơ hội khả thi (chênh lệch giá, lợi suất, hoán đổi, v.v.) và chia sẻ phát hiện với mạng đa đại lý."
 homepage: https://github.com/YOUR_USERNAME/sui-opportunities-hunter
 metadata: {"clawdbot":{"emoji":"🦞","requires":{"bins":["curl"],"env":[]}}}
 ---

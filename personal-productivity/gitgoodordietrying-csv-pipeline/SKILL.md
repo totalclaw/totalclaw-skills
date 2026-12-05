@@ -1,6 +1,10 @@
 ---
 name: csv-pipeline
 description: 处理、转换、分析和报告 CSV 和 JSON 数据文件。当用户需要过滤行、连接数据集、计算聚合、转换格式、删除重复或从表格数据生成摘要报告时使用。适用于任何 CSV、TSV 或 JSON Lines 文件。
+description_en: "Process, transform, analyze and report on CSV and JSON data files. Used when users need to filter rows, join datasets, calculate aggregations, convert formats, remove duplicates, or generate summary reports from tabular data. Works with any CSV, TSV or JSON Lines file."
+description_ar: "معالجة وتحويل وتحليل وإعداد التقارير عن ملفات البيانات CSV وJSON. يُستخدم عندما يحتاج المستخدمون إلى تصفية الصفوف، أو الانضمام إلى مجموعات البيانات، أو حساب التجميعات، أو تحويل التنسيقات، أو إزالة التكرارات، أو إنشاء تقارير ملخصة من البيانات الجدولية. يعمل مع أي ملف CSV أو TSV أو JSON Lines."
+description_ms: "Proses, tukar, analisis dan laporkan fail data CSV dan JSON. Digunakan apabila pengguna perlu menapis baris, gabung set data, kira agregat, tukar format, buang pendua atau jana laporan ringkasan daripada data jadual. Sesuai untuk mana-mana fail CSV, TSV atau JSON Lines."
+description_vi: "Xử lý, chuyển đổi, phân tích và báo cáo tệp dữ liệu CSV và JSON. Dùng khi người dùng cần lọc dòng, nối tập dữ liệu, tính tổng hợp, chuyển đổi định dạng, xóa trùng lặp hoặc tạo báo cáo tóm tắt từ dữ liệu bảng. Áp dụng cho mọi tệp CSV, TSV hoặc JSON Lines."
 metadata: {"clawdbot":{"emoji":"📊","requires":{"anyBins":["python3","python","uv"]},"os":["linux","darwin","win32"]}}
 ---
 

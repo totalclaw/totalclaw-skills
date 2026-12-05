@@ -1,6 +1,10 @@
 ---
 name: health-summary
 description: 生成每日/每周/每月健康摘要，其中包含营养总量、目标比较和趋势。
+description_en: "Generate daily/weekly/monthly health summaries with nutrient totals, goal comparisons and trends."
+description_ar: "قم بإنشاء ملخصات صحية يومية / أسبوعية / شهرية تحتوي على إجماليات العناصر الغذائية ومقارنات الأهداف والاتجاهات."
+description_ms: "Jana ringkasan kesihatan harian/mingguan/bulanan, termasuk jumlah pemakanan, perbandingan sasaran dan trend."
+description_vi: "Tạo tóm tắt sức khỏe hàng ngày/hàng tuần/hàng tháng, bao gồm tổng lượng dinh dưỡng, so sánh mục tiêu và xu hướng."
 metadata:
   {
     "openclaw":

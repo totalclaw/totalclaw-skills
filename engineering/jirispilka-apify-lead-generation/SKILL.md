@@ -2,6 +2,10 @@
 name: apify-lead-generation
 description: |
   通过抓取 Google 地图、网站、Instagram、TikTok、Facebook、LinkedIn、YouTube 和 Google 搜索来生成 B2B/B2C 潜在客户。当用户要求查找潜在客户、潜在客户、业务、建立潜在客户列表、丰富联系人或抓取个人资料以进行销售推广时使用。
+description_en: "Generate B2B/B2C leads by scraping Google Maps, websites, Instagram, TikTok, Facebook, LinkedIn, YouTube, and Google Search. Use when the user asks to find leads, prospects, businesses, build a lead list, enrich contacts, or scrape profiles for sales outreach."
+description_ar: "ينشئ عملاء محتملين B2B/B2C عبر كشط Google Maps والمواقع وInstagram وTikTok وFacebook وLinkedIn وYouTube وبحث Google. استخدمه عندما يطلب المستخدم العثور على عملاء محتملين أو عملاء متوقعين أو شركات أو بناء قائمة عملاء محتملين أو إثراء جهات الاتصال أو كشط الملفات الشخصية للتواصل البيعي."
+description_ms: "Hasilkan petunjuk B2B/B2C dengan merangkak Google Maps, laman web, Instagram, TikTok, Facebook, LinkedIn, YouTube dan Carian Google. Gunakan apabila pengguna meminta untuk mencari petunjuk, prospek, perniagaan, membina senarai petunjuk, memperkaya kenalan atau merangkak profil untuk jangkauan jualan."
+description_vi: "Tạo khách hàng tiềm năng B2B/B2C bằng cách thu thập Google Maps, trang web, Instagram, TikTok, Facebook, LinkedIn, YouTube và Google Search. Dùng khi người dùng yêu cầu tìm khách hàng tiềm năng, leads, doanh nghiệp, xây dựng danh sách khách hàng tiềm năng, làm phong phú thông tin liên hệ hoặc thu thập hồ sơ để tiếp thị bán hàng."
 
 ---
 

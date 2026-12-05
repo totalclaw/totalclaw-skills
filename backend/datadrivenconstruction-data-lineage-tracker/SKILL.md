@@ -1,6 +1,10 @@
 ---
 name: "data-lineage-tracker"
 description: 跟踪构建系统中的数据来源、转换和流程。对于审计跟踪、合规性和调试数据问题至关重要。
+description_en: "Track data sources, transformations, and processes in your build system. Critical for audit trails, compliance, and debugging data issues."
+description_ar: "تتبع مصادر البيانات والتحويلات والعمليات في نظام البناء الخاص بك. أمر بالغ الأهمية لمسارات التدقيق والامتثال وتصحيح أخطاء البيانات."
+description_ms: "Jejak asal usul data, transformasi dan aliran dalam sistem binaan. Penting untuk jejak audit, pematuhan dan nyahpepijat isu data."
+description_vi: "Theo dõi nguồn dữ liệu, chuyển đổi và luồng trong hệ thống xây dựng. Rất quan trọng cho dấu vết kiểm toán, tuân thủ và gỡ lỗi vấn đề dữ liệu."
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw": {"emoji": "✔️", "os": ["darwin", "linux", "win32"], "homepage": "https://datadrivenconstruction.io", "requires": {"bins": ["python3"]}}}
 ---

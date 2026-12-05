@@ -2,6 +2,10 @@
 name: vue
 description: |
   Vue 3 Composition API、脚本设置宏、反应系统和内置组件。在编写 Vue SFC、defineProps/defineEmits/defineModel、观察者或使用 Transition/Teleport/Sus​​pense/KeepAlive 时使用。
+description_en: "Vue 3 Composition API, script setup macros, reactivity system, and built-in components. Use when writing Vue SFCs, defineProps/defineEmits/defineModel, watchers, or using Transition/Teleport/Suspense/KeepAlive."
+description_ar: "Vue 3 Composition API، وماكرو إعداد النص البرمجي، ونظام التفاعل، والمكوّنات المدمجة. استخدمها عند كتابة Vue SFC أو defineProps/defineEmits/defineModel أو المراقبات أو عند استخدام Transition/Teleport/Suspense/KeepAlive."
+description_ms: "Vue 3 Composition API, makro skrip Tetapan, sistem reaktif dan komponen terbina dalam. Gunakan semasa menulis SFC Vue, defineProps/defineEmits/defineModel, pemerhati atau menggunakan Transition/Teleport/Suspense/KeepAlive."
+description_vi: "Vue 3 Composition API, macro Cài đặt script, hệ thống phản ứng và component tích hợp. Dùng khi viết SFC Vue, defineProps/defineEmits/defineModel, watcher hoặc dùng Transition/Teleport/Suspense/KeepAlive."
 metadata:
   author: Anthony Fu
   version: "2026.1.31"

@@ -2,6 +2,14 @@
 name: "senior-architect"
 description: |
   当用户要求“设计系统架构”、“评估微服务与整体架构”、“创建架构图”、“分析依赖关系”、“选择数据库”、“规划可扩展性”、“做出技术决策”或“审查系统设计”时，应该使用此技能。用于架构决策记录 (ADR)、技术堆栈评估、系统设计评审、依赖性分析以及生成 Mermaid、PlantUML 或 ASCII 格式的架构图。
+description_en: >-
+  Use this skill when the user asks to "design system architecture," "evaluate microservices vs monolith," "create architecture diagrams," "analyze dependencies," "choose a database," "plan scalability," "make technical decisions," or "review system design." For architecture decision records (ADRs), tech stack evaluation, system design reviews, dependency analysis, and generating architecture diagrams in Mermaid, PlantUML, or ASCII format.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تصميم بنية النظام" أو "تقييم الخدمات المصغرة مقابل البنية المتجانسة" أو "إنشاء مخطط بنية" أو "تحليل التبعيات" أو "اختيار قاعدة بيانات" أو "تخطيط قابلية التوسع" أو "اتخاذ قرارات تقنية" أو "مراجعة تصميم النظام". لسجلات قرارات البنية (ADR) وتقييم حزم التقنيات ومراجعات تصميم النظام وتحليل التبعيات وإنشاء مخططات بنية بصيغة Mermaid أو PlantUML أو ASCII.
+description_ms: >-
+  Apabila pengguna meminta "reka bentuk seni bina sistem", "nilai mikroservis berbanding seni bina monolitik", "cipta rajah seni bina", "analisis kebergantungan", "pilih pangkalan data", "rancang kebolehskalaan", "buat keputusan teknikal" atau "semak reka bentuk sistem", gunakan Kemahiran ini. Untuk rekod keputusan seni bina (ADR), penilaian tindanan teknologi, semakan reka bentuk sistem, analisis kebergantungan serta penjanaan rajah seni bina dalam format Mermaid, PlantUML atau ASCII.
+description_vi: >-
+  Khi người dùng yêu cầu "thiết kế kiến trúc hệ thống", "đánh giá microservices so với kiến trúc nguyên khối", "tạo sơ đồ kiến trúc", "phân tích phụ thuộc", "chọn cơ sở dữ liệu", "lập kế hoạch khả năng mở rộng", "đưa ra quyết định kỹ thuật" hoặc "xem xét thiết kế hệ thống", hãy sử dụng Kỹ năng này. Dùng cho bản ghi quyết định kiến trúc (ADR), đánh giá ngăn xếp công nghệ, đánh giá thiết kế hệ thống, phân tích phụ thuộc và tạo sơ đồ kiến trúc ở định dạng Mermaid, PlantUML hoặc ASCII.
 
 ---
 

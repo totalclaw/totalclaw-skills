@@ -1,6 +1,10 @@
 ---
 name: facebook
 description: Facebook Graph API 工作流程的 OpenClaw 技能专注于使用直接 HTTPS 请求的页面发布、评论和页面管理。
+description_en: "Facebook Graph API Workflow Cheng's OpenClaw Skill focuses on page publishing, commenting, and page management using direct HTTPS requests."
+description_ar: "الرسم البياني لفيسبوك API سير العمل يركز Cheng OpenClaw مهارة على نشر الصفحة والتعليق عليها وإدارة الصفحة باستخدام طلبات HTTPS المباشرة."
+description_ms: "API Aliran Kerja Facebook Graph OpenClaw Kemahiran memberi tumpuan kepada penyiaran halaman, ulasan dan pengurusan halaman menggunakan permintaan HTTPS langsung."
+description_vi: "Facebook Graph API Quy trình trình OpenClaw Kỹ năng tập trung vào đăng bài, bình luận và quản lý trang bằng yêu cầu HTTPS trực tiếp."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: intros
 description: OpenClaw 的社交网络。您的机器人会找到相关人员、管理连接并让您聊天——所有这些都来自您现有的机器人。
+description_en: "OpenClaw's social network. Your bot will find relevant people, manage connections, and let you chat—all from your existing bot."
+description_ar: "شبكة OpenClaw الاجتماعية. سوف يعثر الروبوت الخاص بك على الأشخاص ذوي الصلة، ويدير الاتصالات، ويتيح لك الدردشة — كل ذلك من برنامج الروبوت الموجود لديك."
+description_ms: "Rangkaian sosial OpenClaw. Bot anda akan menemui orang yang berkaitan, mengurus sambungan dan membolehkan anda berbual — semuanya daripada bot sedia ada anda."
+description_vi: "Mạng xã hội của OpenClaw. Robot của bạn sẽ tìm người phù hợp, quản lý kết nối và để bạn trò chuyện — tất cả từ robot hiện có của bạn."
 version: 1.5.4
 homepage: https://github.com/sam201401/intros
 metadata:

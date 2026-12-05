@@ -1,6 +1,10 @@
 ---
 name: video-download-faas
 description: 使用 yt-dlp 和 FaaS（Firecracker/Container）隔离下载 MP4 格式的视频。开始下载、检查状态并终止进程。视频会自动转换为 MP4 格式。
+description_en: "Isolated download of videos in MP4 format using yt-dlp and FaaS (Firecracker/Container). Start the download, check the status and terminate the process. Videos are automatically converted to MP4 format."
+description_ar: "تنزيل منفصل لمقاطع الفيديو بتنسيق MP4 باستخدام yt-dlp وFaaS (Firecracker/Container). ابدأ التنزيل وتحقق من الحالة وقم بإنهاء العملية. يتم تحويل مقاطع الفيديو تلقائيًا إلى تنسيق MP4."
+description_ms: "Muat turun video dalam format MP4 menggunakan yt-dlp dan pengasingan FaaS (Firecracker/Container). Mulakan muat turun, semak status dan tamatkan proses. Video ditukar secara automatik kepada format MP4."
+description_vi: "Tải video định dạng MP4 bằng yt-dlp và FaaS (Firecracker/Container) cách ly. Bắt đầu tải, kiểm tra trạng thái và dừng tiến trình. Video tự động được chuyển đổi sang định dạng MP4."
 
 ---
 

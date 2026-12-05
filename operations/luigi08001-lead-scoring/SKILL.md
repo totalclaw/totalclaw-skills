@@ -2,6 +2,10 @@
 name: lead-scoring
 description: |
   为 HubSpot 和其他 CRM 设置并自动进行潜在客户评分。当用户想要对潜在客户进行评分、定义 MQL/SQL 标准、构建评分矩阵、配置生命周期阶段、实施参与度评分或自动化潜在客户资格时使用。仅具有评分框架和分步 HubSpot 设置指南的指导技能。
+description_en: "Set up and automate lead scoring for HubSpot and other CRMs. Use when the user wants to score leads, define MQL/SQL criteria, build a scoring matrix, configure lifecycle stages, implement engagement scoring, or automate lead qualification. A guidance-only skill with scoring frameworks and step-by-step HubSpot setup guides."
+description_ar: "إعداد وأتمتة تقييم العملاء المحتملين في HubSpot وأنظمة CRM الأخرى. يُستخدم عندما يريد المستخدم تقييم العملاء المحتملين، أو تعريف معايير MQL/SQL، أو بناء مصفوفة تقييم، أو تهيئة مراحل دورة الحياة، أو تطبيق تقييم التفاعل، أو أتمتة تأهيل العملاء المحتملين. مهارة إرشادية تتضمن إطار التقييم ودليل إعداد HubSpot خطوة بخطوة."
+description_ms: "Skor petunjuk secara automatik untuk HubSpot dan CRM lain Tetapan. Gunakan apabila pengguna ingin menilai petunjuk, mentakrifkan kriteria MQL/SQL, membina matriks pemarkahan, mengkonfigurasi peringkat kitaran hayat, melaksanakan pemarkahan penglibatan atau mengautomasikan kelayakan petunjuk. Hanya Kemahiran panduan dengan rangka kerja pemarkahan dan panduan langkah demi langkah HubSpot Tetapan."
+description_vi: "Tích hợp HubSpot và các CRM khác Cài đặt và tự động chấm điểm khách hàng tiềm năng. Sử dụng khi người dùng muốn chấm điểm khách hàng tiềm năng, xác định tiêu chí MQL/SQL, xây dựng ma trận chấm điểm, định cấu hình giai đoạn vòng đời, triển khai chấm điểm mức độ tương tác hoặc tự động hóa việc đủ điều kiện của khách hàng tiềm năng. Chỉ Kỹ năng hướng dẫn với khung chấm điểm và hướng dẫn HubSpot Cài đặt từng bước."
 metadata:
   openclaw:
     requires:

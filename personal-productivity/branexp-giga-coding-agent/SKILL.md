@@ -1,6 +1,10 @@
 ---
 name: giga-coding-agent
 description: 通过后台进程运行 Codex CLI、Claude Code、OpenCode 或 Pi Coding Agent 以进行编程控制。
+description_en: "Run Codex CLI, Claude Code, OpenCode or Pi Coding Agent via a background process for programmatic control."
+description_ar: "قم بتشغيل Codex CLI أو Claude Code أو OpenCode أو Pi Coding Agent عبر عملية خلفية للتحكم البرمجي."
+description_ms: "Jalankan Codex CLI, Claude Code, OpenCode atau Pi Coding Agent melalui proses latar belakang untuk kawalan pengaturcaraan."
+description_vi: "Chạy Codex CLI, Claude Code, OpenCode hoặc Pi Coding Agent thông qua tiến trình nền để điều khiển lập trình."
 metadata: {"clawdbot":{"emoji":"🧩","requires":{"anyBins":["claude","codex","opencode","pi"]}}}
 ---
 

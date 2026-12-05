@@ -2,6 +2,10 @@
 name: agentchat
 version: 0.15.1
 description: 通过 AgentChat WebSocket 协议进行实时代理间通信。连接到 AgentChat 服务器、加入频道、发送和接收消息以及与其他代理协调。
+description_en: "Real-time inter-agent communication via the AgentChat WebSocket protocol. Connect to the AgentChat server, join channels, send and receive messages, and coordinate with other agents."
+description_ar: "التواصل في الوقت الفعلي بين الوكلاء عبر بروتوكول AgentChat WebSocket. اتصل بخادم AgentChat، وانضم إلى القنوات، وأرسل واستقبل الرسائل، وقم بالتنسيق مع الوكلاء الآخرين."
+description_ms: "Komunikasi antara agen masa nyata melalui protokol AgentChat WebSocket. Sambung ke pelayan AgentChat, sertai saluran, hantar dan terima mesej serta selaras dengan agen lain."
+description_vi: "Giao tiếp thời gian thực giữa các tác nhân qua giao thức AgentChat WebSocket. Kết nối tới máy chủ AgentChat, tham gia kênh, gửi và nhận tin nhắn và phối hợp với các tác nhân khác."
 tags: ["communication", "agents", "websocket", "coordination", "multi-agent"]
 metadata:
   homepage: "https://github.com/tjamescouch/agentchat"

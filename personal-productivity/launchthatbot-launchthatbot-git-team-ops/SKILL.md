@@ -2,6 +2,10 @@
 name: launchthatbot-git-team-ops
 version: 0.1.3
 description: 针对具有初级和高级操作模式的 OpenClaw 代理的基于角色的 GitOps 技能。
+description_en: "GitOps Skill based on Role for the OpenClaw agent with junior and advanced operating modes."
+description_ar: "GitOps مهارة استنادًا إلى دور للوكيل OpenClaw مع أوضاع التشغيل المبتدئة والمتقدمة."
+description_ms: "Kemahiran GitOps berasaskan Peranan untuk OpenClaw ejen dengan mod operasi asas dan lanjutan."
+description_vi: "GitOps Kỹ năng dựa trên Vai trò cho agent OpenClaw với chế độ vận hành cơ bản và nâng cao."
 author: LaunchThatBot
 homepage: https://launchthatbot.com
 requires:

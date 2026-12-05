@@ -4,6 +4,10 @@ description: |
   Your on-call DevOps assistant — one-click deploy, monitoring setup, scheduled backups, and fault diagnosis.
   Safety-first design with confirmation prompts, dry-run mode, snapshot rollback, and audit logging.
   (中文) 一键部署、监控搭建、定时备份、故障诊断，安全公约贯穿全局。
+description_en: "Your on-call DevOps assistant — one-click deploy, monitoring setup, scheduled backups, and fault diagnosis. Safety-first design with confirmation prompts, dry-run mode, snapshot rollback, and audit logging. (Chinese) One-click deploy, monitoring setup, scheduled backups, fault diagnosis, with safety conventions applied throughout."
+description_ar: "مساعد DevOps المناوب لديك — نشر بنقرة واحدة، وإعداد المراقبة، ونسخ احتياطي مجدول، وتشخيص الأعطال. تصميم يضع السلامة أولاً مع مطالبات تأكيد، ووضع التشغيل التجريبي، والتراجع عبر اللقطات، وتسجيل التدقيق."
+description_ms: "Kemahiran Devops Agent untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Trợ lý DevOps trực ca của bạn — triển khai một cú nhấp, thiết lập giám sát, sao lưu theo lịch và chẩn đoán sự cố. Thiết kế ưu tiên an toàn với lời nhắc xác nhận, chế độ chạy thử, khôi phục ảnh chụp nhanh và ghi nhật ký kiểm toán."
 user_invocable: true
 argument-hint: "<command> [args...] — deploy|monitor|backup|diagnose"
 allowed-tools:

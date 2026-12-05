@@ -1,6 +1,10 @@
 ---
 name: claw-compactor
 description: "Claw Compactor v6.0 — 通过基于规则的压缩、字典编码、会话观察压缩和渐进式上下文加载，节省 50% 以上。"
+description_en: "Claw Compactor v6.0 — Save over 50% with rule-based compression, dictionary encoding, Session observational compression, and progressive context loading."
+description_ar: "الإصدار 6.0 من Claw Compactor — يمكنك توفير ما يزيد عن 50% من خلال الضغط المستند إلى القواعد، وترميز القاموس، وضغط مراقبة الجلسات، وتحميل السياق التدريجي."
+description_ms: "Claw Compactor v6.0 — jimat lebih 50% melalui pemampatan berasaskan peraturan, pengekodan kamus, pemampatan pemerhatian Sesi dan pemuatan konteks progresif."
+description_vi: "Claw Compactor v6.0 — tiết kiệm hơn 50% nhờ nén dựa trên quy tắc, mã hóa từ điển, nén quan sát Phiên và tải ngữ cảnh dần dần."
 
 ---
 

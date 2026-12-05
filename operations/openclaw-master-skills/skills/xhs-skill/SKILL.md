@@ -1,6 +1,10 @@
 ---
 name: xhs-skill
 description: 小红书（创作者中心）登录拿 cookies、发布笔记、导出数据的单一入口技能（浏览器交互委托 agent-browser-stealth）
+description_en: "Xiaohongshu (Creator Center) is a single entrance to log in to get cookies, publish notes, and export data Skill (browser interaction delegation agent-browser-stealth)"
+description_ar: "مهارة تمثل مدخلًا واحدًا لـ Xiaohongshu (مركز منشئي المحتوى) لتسجيل الدخول للحصول على ملفات تعريف الارتباط ونشر الملاحظات وتصدير البيانات (يتم تفويض تفاعل المتصفح إلى agent-browser-stealth)"
+description_ms: "Xiaohongshu (Pusat Pencipta) log masuk untuk dapatkan cookies, terbitkan nota, eksport data sebagai pintu masuk tunggal Kemahiran (interaksi pelayar diwakilkan kepada agent-browser-stealth)"
+description_vi: "Điểm vào duy nhất để đăng nhập lấy cookies, đăng ghi chú, xuất dữ liệu trên Xiaohongshu (Trung tâm nhà sáng tạo)Kỹ năng (tương tác trình duyệt ủy thác agent-browser-stealth)"
 metadata: {"openclaw":{"emoji":"📌","stage":"workflow"}}
 ---
 

@@ -4,6 +4,10 @@ description: |
   由 Taskwarrior 提供支持的工作区本地任务管理。添加、组织、
   并按项目、标签、截止日期和所有数据的优先级跟踪任务
   存储在活动工作空间内。
+description_en: "Workspace-local task management powered by Taskwarrior. Add, organize, and track tasks by project, tag, due date, and priority with all data stored inside the active Workspace."
+description_ar: "إدارة المهام المحلية لمساحة العمل المدعومة بـ Taskwarrior. أضف المهام ونظّمها وتتبّعها حسب المشروع والوسوم والموعد النهائي والأولوية مع تخزين جميع البيانات داخل مساحة العمل النشطة."
+description_ms: "Pengurusan tugas tempatan Ruang Kerja dikuasakan oleh Taskwarrior. Tambah, susun dan jejak tugas mengikut projek, tag, tarikh akhir dan keutamaan semua data yang disimpan dalam ruang kerja aktif."
+description_vi: "Quản lý tác vụ cục bộ Không gian làm việc được hỗ trợ bởi Taskwarrior. Thêm, sắp xếp và theo dõi tác vụ theo dự án, thẻ, ngày đến hạn và mức độ ưu tiên với tất cả dữ liệu được lưu trữ trong không gian làm việc đang hoạt động."
 
 metadata: |
   {

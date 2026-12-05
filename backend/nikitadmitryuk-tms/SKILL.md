@@ -2,6 +2,10 @@
 name: tms
 version: "1.0.6"
 description: 通过 Telegram Media Server (TMS) REST API 管理下载 — 通过 URL 添加（视频/磁铁/种子）、列出、删除、搜索种子。
+description_en: "Manage downloads via Telegram Media Server (TMS) REST API — Add (videos/magnets/torrents), list, delete, search torrents via URL."
+description_ar: "إدارة التنزيلات عبر Telegram Media Server (TMS) REST API — إضافة (مقاطع فيديو/مغناطيسات/تورنت)، وإدراج، وحذف، والبحث في ملفات تورنت عبر URL."
+description_ms: "Urus muat turun melalui Telegram Media Server (TMS) REST API — tambah melalui URL (video/magnet/torrent), senaraikan, padam, cari torrent."
+description_vi: "Quản lý tải xuống qua Telegram Media Server (TMS) REST API — thêm (video/magnet/torrent), liệt kê, xóa, tìm kiếm torrent qua URL."
 metadata:
   {"openclaw":{"requires":{"env":[]},"primaryEnv":"TMS_API_URL"}}
 ---

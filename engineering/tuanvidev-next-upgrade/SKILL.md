@@ -1,6 +1,10 @@
 ---
 name: next-upgrade
 description: 按照官方迁移指南和 codemods 将 Next.js 升级到最新版本
+description_en: "Follow the official migration guide and codemods to upgrade Next.js to the latest version"
+description_ar: "اتبع دليل الترحيل الرسمي ورموز التعديل لترقية Next.js إلى الإصدار الأحدث"
+description_ms: "Naik taraf Next.js ke versi terkini mengikut panduan migrasi rasmi dan codemod"
+description_vi: "Nâng cấp Next.js lên phiên bản mới nhất theo hướng dẫn di chuyển chính thức và codemods"
 argument-hint: "[target-version]"
 ---
 

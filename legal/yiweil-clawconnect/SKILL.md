@@ -1,6 +1,10 @@
 ---
 name: clawconnect
 description: ClawConnect - AI 代理的通用帐户连接器。通过一个 API 发送推文、阅读/发送 Gmail、管理日历、发送 Slack 消息等。
+description_en: "ClawConnect - Universal account connector for AI agents. Tweet, read/send Gmail, manage your calendar, send Slack messages, and more from a API."
+description_ar: "ClawConnect - موصل الحساب العالمي لعملاء الذكاء الاصطناعي. قم بالتغريد وقراءة/إرسال Gmail وإدارة التقويم الخاص بك وإرسال رسائل Slack والمزيد من API."
+description_ms: "ClawConnect - penyambung akaun universal untuk agen AI. Hantar tweet, baca/hantar Gmail, urus kalendar, hantar mesej Slack dan banyak lagi melalui satu API."
+description_vi: "ClawConnect - Trình kết nối tài khoản phổ quát cho AI agent. Đăng tweet, đọc/gửi Gmail, quản lý lịch, gửi tin nhắn Slack và hơn thế nữa qua một API."
 
 ---
 

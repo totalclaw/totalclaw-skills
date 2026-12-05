@@ -1,6 +1,10 @@
 ---
 name: liblib-ai-gen
 description: 通过 LiblibAI API 使用 Seedream4.5 生成图像并使用 Kling 生成视频。当用户要求使用 LiblibAI、Seedream 或 Kling 模型生成/创建图像、图片、插图或视频时使用。
+description_en: "Image generation using Seedream4.5 via LiblibAI API and video generation using Kling. Used when users ask to generate/create images, pictures, illustrations or videos using LiblibAI, Seedream or Kling models."
+description_ar: "إنشاء الصور باستخدام Seedream4.5 عبر LiblibAI API وإنشاء الفيديو باستخدام Kling. يُستخدم عندما يطلب المستخدمون إنشاء/إنشاء صور أو صور أو رسوم توضيحية أو مقاطع فيديو باستخدام نماذج LiblibAI أو Seedream أو Kling."
+description_ms: "Jana imej dengan Seedream4.5 dan jana video dengan Kling melalui LiblibAI API. Digunakan apabila pengguna meminta untuk menjana/mencipta imej, gambar, ilustrasi atau video menggunakan model LiblibAI, Seedream atau Kling."
+description_vi: "Tạo hình ảnh bằng Seedream4.5 và tạo video bằng Kling qua LiblibAI API. Dùng khi người dùng yêu cầu tạo/khởi tạo hình ảnh, ảnh, minh họa hoặc video bằng mô hình LiblibAI, Seedream hoặc Kling."
 
 ---
 

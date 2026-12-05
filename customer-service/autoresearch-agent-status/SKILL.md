@@ -1,6 +1,10 @@
 ---
 name: "status"
 description: 显示实验仪表板，其中包含结果、活动循环和进度。
+description_en: "Displays the experiment dashboard with results, activity loops, and progress."
+description_ar: "يعرض لوحة معلومات التجربة مع النتائج وحلقات النشاط والتقدم."
+description_ms: "Tunjuk papan pemuka eksperimen, termasuk keputusan, gelung aktiviti dan kemajuan."
+description_vi: "Hiển thị bảng điều khiển thử nghiệm, bao gồm kết quả, vòng hoạt động và tiến độ."
 command: /ar:status
 ---
 

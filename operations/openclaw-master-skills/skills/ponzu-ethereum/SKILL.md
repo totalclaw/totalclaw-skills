@@ -1,6 +1,10 @@
 ---
 name: ponzu-launchpad
 description: Deploy and interact with Ponzu token launchpad — presales, DEX swaps, and LP farming on Ethereum
+description_zh: "部署并与 Ponzu 代币发行平台交互——在以太坊上进行预售、DEX 兑换和 LP 挖矿"
+description_ar: "انشر وتفاعل مع منصة إطلاق الرموز Ponzu — البيع المسبق، ومبادلات DEX، وزراعة LP على Ethereum"
+description_ms: "Guna dan berinteraksi dengan pelancar token Ponzu — pra-jualan, pertukaran DEX dan pertanian LP di Ethereum"
+description_vi: "Triển khai và tương tác với launchpad token Ponzu — bán trước, hoán đổi DEX và canh tác LP trên Ethereum"
 version: 1.0.1
 metadata:
   openclaw:

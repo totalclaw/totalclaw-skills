@@ -2,6 +2,10 @@
 name: ui-designer
 description: |
   使用 16 多个设计系统设计精美的界面，包括 Material You、Fluent Design、Apple HIG、Ant Design、Carbon Design、Shopify Polaris、极简主义、Glassmorphism、Neo-Brutalism、Neumorphism、Skeuomorphism、Claymorphism、Swiss Design 和 Atlassian Design。 Tailwind CSS、色彩和谐、组件主题和可访问性 (WCAG) 方面的专家。
+description_en: "Design beautiful interfaces with 16+ design systems, including Material You, Fluent Design, Apple HIG, Ant Design, Carbon Design, Shopify Polaris, Minimalism, Glassmorphism, Neo-Brutalism, Neumorphism, Skeuomorphism, Claymorphism, Swiss Design, and Atlassian Design. Expert in Tailwind CSS, color harmony, component theming, and accessibility (WCAG)."
+description_ar: "تصميم واجهات جميلة باستخدام أكثر من 16 نظام تصميم، منها Material You وFluent Design وApple HIG وAnt Design وCarbon Design وShopify Polaris والبساطة وGlassmorphism وNeo-Brutalism وNeumorphism وSkeuomorphism وClaymorphism وSwiss Design وAtlassian Design. خبير في Tailwind CSS وتناغم الألوان ومواضيع المكونات وإمكانية الوصول (WCAG)."
+description_ms: "Reka antara muka cantik dengan lebih 16 sistem reka bentuk, termasuk Material You, Fluent Design, Apple HIG, Ant Design, Carbon Design, Shopify Polaris, Minimalisme, Glassmorphism, Neo-Brutalism, Neumorphism, Skeuomorphism, Claymorphism, Swiss Design dan Atlassian Design. Pakar dalam Tailwind CSS, keharmonian warna, tema komponen dan kebolehcapaian (WCAG)."
+description_vi: "Thiết kế giao diện đẹp mắt với hơn 16 hệ thống thiết kế, bao gồm Material You, Fluent Design, Apple HIG, Ant Design, Carbon Design, Shopify Polaris, tối giản, Glassmorphism, Neo-Brutalism, Neumorphism, Skeuomorphism, Claymorphism, Swiss Design và Atlassian Design. Chuyên gia về Tailwind CSS, hài hòa màu sắc, chủ đề thành phần và khả năng truy cập (WCAG)."
 
 ---
 

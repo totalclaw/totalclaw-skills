@@ -1,6 +1,10 @@
 ---
 name: web-artifacts-builder
 description: Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.
+description_zh: "用于借助现代前端 Web 技术（React、Tailwind CSS、shadcn/ui）创建复杂的多组件 claude.ai HTML 制品的工具套件。适用于需要状态管理、路由或 shadcn/ui 组件的复杂制品——不适用于简单的单文件 HTML/JSX 制品。"
+description_ar: "مجموعة أدوات لإنشاء عناصر HTML معقدة متعددة المكونات لـ claude.ai باستخدام تقنيات الواجهة الأمامية الحديثة (React وTailwind CSS وshadcn/ui). استخدمها للعناصر المعقدة التي تتطلب إدارة الحالة أو التوجيه أو مكونات shadcn/ui - وليس لعناصر HTML/JSX البسيطة أحادية الملف."
+description_ms: "Suite alat untuk mencipta artifak HTML claude.ai berbilang komponen yang rumit menggunakan teknologi frontend web moden (React, Tailwind CSS, shadcn/ui). Gunakan untuk artifak kompleks yang memerlukan pengurusan keadaan, penghalaan atau komponen shadcn/ui - bukan untuk artifak HTML/JSX fail tunggal yang ringkas."
+description_vi: "Bộ công cụ tạo artifact HTML claude.ai phức tạp, nhiều thành phần bằng công nghệ frontend hiện đại (React, Tailwind CSS, shadcn/ui). Dùng cho artifact phức tạp cần quản lý trạng thái, định tuyến hoặc component shadcn/ui - không dùng cho artifact HTML/JSX đơn tệp đơn giản."
 license: Complete terms in LICENSE.txt
 ---
 

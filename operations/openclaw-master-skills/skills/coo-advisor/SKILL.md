@@ -1,6 +1,10 @@
 ---
 name: "coo-advisor"
 description: "Operations leadership for scaling companies. Process design, OKR execution, operational cadence, and scaling playbooks. Use when designing operations, setting up OKRs, building processes, scaling teams, analyzing bottlenecks, planning operational cadence, or when user mentions COO, operations, process improvement, OKRs, scaling, operational efficiency, or execution."
+description_zh: "面向扩张型公司的运营领导力。流程设计、OKR 执行、运营节奏和扩张手册。适用于设计运营、设定 OKR、建立流程、扩张团队、分析瓶颈、规划运营节奏，或用户提到 COO、运营、流程改进、OKR、扩张、运营效率或执行时。"
+description_ar: "قيادة العمليات للشركات الآخذة في التوسع. تصميم العمليات، وتنفيذ OKR، والإيقاع التشغيلي، وأدلة التوسع. يُستخدم عند تصميم العمليات، أو إعداد OKR، أو بناء العمليات، أو توسيع الفرق، أو تحليل الاختناقات، أو تخطيط الإيقاع التشغيلي، أو عندما يذكر المستخدم COO أو العمليات أو تحسين العمليات أو OKR أو التوسع أو الكفاءة التشغيلية أو التنفيذ."
+description_ms: "Kepimpinan operasi untuk syarikat yang berkembang pesat. Reka bentuk proses, pelaksanaan OKR, irama operasi dan playbook penskalaan. Gunakan semasa mereka bentuk operasi, menetapkan OKR, membina proses, menskalakan pasukan, menganalisis kesesakan, merancang irama operasi atau apabila pengguna menyebut COO, operasi, penambahbaikan proses, OKR, penskalaan, kecekapan operasi atau pelaksanaan."
+description_vi: "Lãnh đạo vận hành cho các công ty đang mở rộng quy mô. Thiết kế quy trình, thực thi OKR, nhịp vận hành và cẩm nang mở rộng quy mô. Dùng khi thiết kế vận hành, thiết lập OKR, xây dựng quy trình, mở rộng đội ngũ, phân tích điểm nghẽn, lập kế hoạch nhịp vận hành, hoặc khi người dùng nhắc đến COO, vận hành, cải tiến quy trình, OKR, mở rộng quy mô, hiệu quả vận hành hoặc thực thi."
 license: MIT
 metadata:
   version: 1.0.0

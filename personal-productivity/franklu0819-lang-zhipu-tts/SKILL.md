@@ -1,6 +1,10 @@
 ---
 name: zhipu-tts
 description: 使用智普AI（BigModel）GLM-TTS模型进行文本到语音转换。当您需要将文本转换为具有各种语音选项的音频文件时使用。支持多种语音角色、速度控制和输出格式的中文文本合成。
+description_en: "Text-to-speech conversion using BigModel GLM-TTS model. Use when you need to convert text to audio files with various speech options. Supports Chinese text synthesis with multiple voices Role, speed control and output formats."
+description_ar: "تحويل النص إلى كلام باستخدام نموذج BigModel GLM-TTS. استخدمه عندما تحتاج إلى تحويل النص إلى ملفات صوتية باستخدام خيارات الكلام المتنوعة. يدعم تركيب النص الصيني بأصوات متعددة دور والتحكم في السرعة وتنسيقات الإخراج."
+description_ms: "Gunakan penukaran teks kepada pertuturan dengan model GLM-TTS Zhipu AI (BigModel). Digunakan apabila anda perlu menukar teks kepada fail audio dengan pelbagai pilihan suara. Menyokong sintesis teks Cina dengan pelbagai Peranan suara, kawalan kelajuan dan format output."
+description_vi: "Sử dụng chuyển văn bản thành giọng nói với mô hình GLM-TTS của Zhipu AI (BigModel). Dùng khi bạn cần chuyển văn bản thành tệp âm thanh với nhiều tùy chọn giọng nói. Hỗ trợ tổng hợp văn bản tiếng Trung với nhiều giọng nói Vai trò, điều khiển tốc độ và định dạng đầu ra."
 metadata:
   {
     "openclaw":

@@ -2,6 +2,10 @@
 name: openclaw-plus
 description: |
   结合了开发人员和 Web 功能的模块化超级技能。当用户需要Python执行、包管理、git操作、URL获取或API交互时使用。触发器包括运行代码、安装包、检查 git 状态、提交更改、获取 Web 内容或调用 API 的请求。该技能为开发和 Web 自动化任务提供了统一的工作流程。
+description_en: "Modular super-skill combining developer and web capabilities. Use when the user needs Python execution, package management, git operations, URL fetching or API interaction. Triggers include requests to run code, install packages, check git status, commit changes, fetch web content or call API. This skill provides a unified workflow for development and web automation tasks."
+description_ar: "مهارة فائقة معيارية تجمع بين قدرات المطوّر والويب. تُستخدم عندما يحتاج المستخدم إلى تنفيذ Python أو إدارة الحزم أو عمليات git أو جلب URL أو التفاعل مع API. تشمل كلمات التفعيل طلبات تشغيل الشيفرة أو تثبيت الحزم أو فحص حالة git أو إيداع التغييرات أو جلب محتوى الويب أو استدعاء API. توفّر هذه المهارة سير عمل موحّدًا لمهام التطوير وأتمتة الويب."
+description_ms: "Kemahiran modular super yang menggabungkan ciri pembangun dan Web. Gunakan apabila pengguna memerlukan Python pelaksanaan, pengurusan pakej, operasi git, perolehan URL atau interaksi API. Pencetus termasuk permintaan untuk menjalankan kod, memasang pakej, menyemak status git, melakukan perubahan, mendapatkan kandungan Web atau memanggil API. Kemahiran ini menyediakan Aliran Kerja bersatu untuk tugas pembangunan dan automasi Web."
+description_vi: "Mô-đun siêu Kỹ năng kết hợp chức năng nhà phát triển và Web. Dùng khi người dùng cần Python thực thi, quản lý gói, thao tác git, lấy URL hoặc tương tác API. Kích hoạt bao gồm yêu cầu chạy mã, cài gói, kiểm tra trạng thái git, commit thay đổi, lấy nội dung Web hoặc gọi API. Kỹ năng này cung cấp Quy trình trình thống nhất cho tác vụ phát triển và tự động hóa Web."
 license: Complete terms in LICENSE.txt
 ---
 

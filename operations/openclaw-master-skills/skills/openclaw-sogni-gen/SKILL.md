@@ -2,6 +2,13 @@
 name: sogni-gen
 version: "1.5.4"
 description: Generate images **and videos** using Sogni AI's decentralized network. Ask the agent to "draw", "generate", "create an image", or "make a video/animate" from a prompt or reference image.
+description_zh: "使用 Sogni AI 的去中心化网络生成图像**和视频**。让代理根据提示词或参考图像“绘制”、“生成”、“创建图像”或“制作视频/动画”。"
+description_ar: >-
+  أنشئ صوراً وفيديوهات باستخدام شبكة Sogni AI اللامركزية. اطلب من الوكيل أن "يرسم" أو "يولّد" أو "ينشئ صورة" أو "يصنع فيديو/يحرّك" من وصف نصي أو صورة مرجعية.
+description_ms: >-
+  Jana imej **dan video** menggunakan rangkaian terdesentralisasi Sogni AI. Minta ejen untuk "lukis", "jana", "cipta imej", atau "buat video/animasi" daripada prompt atau imej rujukan.
+description_vi: >-
+  Tạo hình ảnh **và video** bằng mạng phi tập trung của Sogni AI. Yêu cầu agent "vẽ", "tạo", "tạo hình ảnh" hoặc "tạo video/hoạt hình" từ câu lệnh hoặc ảnh tham chiếu.
 homepage: https://sogni.ai
 metadata:
   clawdbot:

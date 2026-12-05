@@ -5,6 +5,10 @@ author: contrario
 homepage: https://omnimusmind.com
 license: MIT
 description: 米其林级AI烹饪智能。 17 个强制性部分，涵盖食品成本、HACCP、热曲线、过敏原矩阵、葡萄酒搭配、电镀蓝图等。
+description_en: "Michelin-level AI cooking intelligence. 17 mandatory sections covering food costs, HACCP, thermal profiles, allergen matrices, wine pairings, plating blueprints and more."
+description_ar: "ذكاء الطهي بالذكاء الاصطناعي على مستوى ميشلان. 17 قسمًا إلزاميًا يغطي تكاليف الطعام ونظام تحليل المخاطر ونقاط التحكم الحرجة (HACCP) والملفات الحرارية ومصفوفات الحساسية وأزواج النبيذ ومخططات الطلاء والمزيد."
+description_ms: "Kecerdasan masakan AI bertaraf Michelin. 17 bahagian wajib, merangkumi kos makanan, HACCP, lengkung haba, matriks alergen, padanan wain, pelan penyaduran dan lain-lain."
+description_vi: "Trí tuệ nấu ăn AI chuẩn Michelin. 17 phần bắt buộc, bao gồm chi phí thực phẩm, HACCP, đường cong nhiệt, ma trận chất gây dị ứng, kết hợp rượu vang, bản thiết kế trình bày món ăn, v.v."
 metadata:
   skill_type: api_connector
   external_endpoints:

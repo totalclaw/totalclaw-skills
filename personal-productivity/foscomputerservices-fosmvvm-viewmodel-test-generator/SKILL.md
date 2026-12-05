@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-viewmodel-test-generator
 description: 生成具有可编码往返、版本稳定性和多语言环境翻译验证的 ViewModel 测试。
+description_en: "Generate ViewModel tests with codable round-trips, version stability, and multi-locale translation verification."
+description_ar: "قم بإنشاء اختبارات ViewModel مع رحلات ذهابًا وإيابًا قابلة للتشفير، واستقرار الإصدار، والتحقق من الترجمة متعددة اللغات."
+description_ms: "Jana ujian ViewModel dengan perjalanan pergi balik boleh kod, kestabilan versi dan pengesahan terjemahan persekitaran berbilang bahasa."
+description_vi: "Tạo kiểm thử ViewModel với khứ hồi có thể mã hóa, ổn định phiên bản và xác thực bản dịch đa ngôn ngữ."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "🔬", "os": ["darwin", "linux"]}}
 ---

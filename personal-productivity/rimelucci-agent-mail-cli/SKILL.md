@@ -1,6 +1,10 @@
 ---
 name: agentmail
 description: "AI 代理的电子邮件收件箱。通过您自己的 @agentmail.to 地址检查消息、发送电子邮件和进行交流。"
+description_en: "The AI agent's email inbox. Check messages, send emails and communicate from your own @agentmail.to address."
+description_ar: "صندوق البريد الإلكتروني لوكيل الذكاء الاصطناعي. تحقق من الرسائل وأرسل رسائل البريد الإلكتروني وتواصل من عنوان @agentmail.to الخاص بك."
+description_ms: "Peti masuk e-mel untuk ejen AI. Semak mesej, hantar e-mel dan berkomunikasi melalui alamat @agentmail.to anda sendiri."
+description_vi: "Hộp thư email cho tác nhân AI. Kiểm tra tin nhắn, gửi email và giao tiếp qua địa chỉ @agentmail.to của riêng bạn."
 
 ---
 

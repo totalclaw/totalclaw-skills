@@ -2,6 +2,10 @@
 name: tarkov-api
 description: |
   以安全为中心的 Tarkov.dev + 适合铁杆逃离塔科夫玩家的可选 EFT Wiki 操作。当用户需要可靠的 EFT 数据查找（物品、价格、弹药比较、任务、地图老板、服务状态）、藏品估价快照、交易者翻转检测和地图风险/突袭套件建议时使用。有条件地使用 wiki 查找进行验证或补丁敏感上下文，并具有安全端点和查询控件。
+description_en: "Security-focused Tarkov.dev + optional EFT Wiki operations for hardcore Escape from Tarkov players. Use when the user needs reliable EFT data lookups (items, prices, ammo comparisons, quests, map bosses, service status), stash value snapshots, trader flip detection, and map risk/raid kit recommendations. Conditionally use wiki lookups for verification or patch-sensitive context, with secure endpoints and query controls."
+description_ar: "عمليات Tarkov.dev الأمنية المركزة مع اختيارية EFT Wiki المناسبة للاعبين المتشددين في Escape from Tarkov. تُستخدم عندما يحتاج المستخدم إلى بحث موثوق عن بيانات EFT (العناصر، الأسعار، مقارنة الذخيرة، المهام، زعماء الخرائط، حالة الخدمة)، ولقطات تقييم المجموعات، وكشف تقلبات التجار، ونصائح مخاطر الخرائط/عدة الغارات. تُستخدم Wiki بشكل مشروط للتحقق أو السياق الحساس للتصحيحات، مع نقاط نهاية آمنة وضوابط استعلام."
+description_ms: "Operasi Tarkov.dev berfokuskan keselamatan + Wiki EFT pilihan yang sesuai untuk pemain Escape from Tarkov tegar. Digunakan apabila pengguna memerlukan carian data EFT yang boleh dipercayai (item, harga, perbandingan peluru, tugasan, bos peta, status perkhidmatan), petikan anggaran koleksi, pengesanan flip pedagang dan cadangan risiko peta/kit serbuan. Gunakan carian wiki secara bersyarat untuk pengesahan atau konteks sensitif tampalan, dengan titik akhir selamat dan kawalan pertanyaan."
+description_vi: "Thao tác Tarkov.dev tập trung vào bảo mật + EFT Wiki tùy chọn phù hợp với người chơi Escape from Tarkov hardcore. Dùng khi người dùng cần tra cứu dữ liệu EFT đáng tin cậy (vật phẩm, giá, so sánh đạn, nhiệm vụ, trùm bản đồ, trạng thái dịch vụ), ảnh chụp định giá bộ sưu tập, phát hiện lật kèo thương nhân và gợi ý bộ dụng cụ rủi ro/đột kích bản đồ. Dùng tra cứu wiki có điều kiện để xác minh hoặc ngữ cảnh nhạy cảm với bản vá, với các điểm cuối an toàn và điều khiển truy vấn."
 
 ---
 

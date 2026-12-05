@@ -4,6 +4,14 @@ description: |
   帮助跟踪 AI 技能验证结果如何随着时间的推移而衰减。一个“已验证”
   18 个月前的徽章今天可能毫无意义——依赖项已更新，
   新的攻击媒介出现，生态系统发生变化。信任有半衰期。
+description_en: >-
+  Help track how AI skill verification results decay over time. A "verified" badge from 18 months ago may be meaningless today — dependencies updated, new attack vectors emerged, the ecosystem changed. Trust has a half-life.
+description_ar: >-
+  المساعدة في تتبّع كيفية تحلّل نتائج التحقق من مهارات الذكاء الاصطناعي بمرور الوقت. شارة "تم التحقق" قبل 18 شهرًا قد لا تعني شيئًا اليوم — فقد تحدّثت التبعيات، وظهرت نواقل هجوم جديدة، وتغيّر النظام البيئي. للثقة عمر نصف.
+description_ms: >-
+  Membantu menjejak bagaimana hasil pengesahan Kemahiran AI merosot dari semasa ke semasa. Lencana "disahkan" 18 bulan lalu mungkin tidak bermakna hari ini—kebergantungan telah dikemas kini, vektor serangan baharu muncul, ekosistem berubah. Kepercayaan mempunyai separuh hayat.
+description_vi: >-
+  Giúp theo dõi kết quả xác minh Kỹ năng AI suy giảm như thế nào theo thời gian. Huy hiệu "đã xác minh" từ 18 tháng trước có thể vô nghĩa hôm nay — phụ thuộc đã cập nhật, vectơ tấn công mới xuất hiện, hệ sinh thái thay đổi. Niềm tin có chu kỳ bán rã.
 version: 1.0.0
 metadata:
   openclaw:

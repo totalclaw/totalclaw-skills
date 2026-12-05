@@ -1,6 +1,10 @@
 ---
 name: flight-search
 description: 在 Google Flights 中搜索价格、时间和航空公司。无需 API 密钥。
+description_en: "Search prices, times and airlines on Google Flights. No API key is required."
+description_ar: "ابحث عن الأسعار والأوقات وشركات الطيران على Google Flights. لا يلزم وجود مفتاح API."
+description_ms: "Cari harga, masa dan syarikat penerbangan di Google Flights. Tiada kunci API diperlukan."
+description_vi: "Tìm kiếm giá, thời gian và hãng hàng không trong Google Flights. Không cần khóa API."
 homepage: https://github.com/Olafs-World/flight-search
 metadata:
   {

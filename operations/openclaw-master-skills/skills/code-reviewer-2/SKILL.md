@@ -1,6 +1,10 @@
 ---
 name: code-reviewer
 description: Code review automation for TypeScript, JavaScript, Python, Go, Swift, Kotlin. Analyzes PRs for complexity and risk, checks code quality for SOLID violations and code smells, generates review reports. Use when reviewing pull requests, analyzing code quality, identifying issues, generating review checklists.
+description_zh: "面向 TypeScript、JavaScript、Python、Go、Swift、Kotlin 的代码审查自动化。分析 PR 的复杂度和风险，检查代码质量中的 SOLID 违规和代码异味，生成审查报告。适用于审查拉取请求、分析代码质量、识别问题、生成审查清单的场景。"
+description_ar: "أتمتة مراجعة الشيفرة لـ TypeScript وJavaScript وPython وGo وSwift وKotlin. تحلل طلبات السحب من حيث التعقيد والمخاطر، وتفحص جودة الشيفرة بحثًا عن انتهاكات مبادئ SOLID وروائح الشيفرة، وتنشئ تقارير مراجعة. استخدمها عند مراجعة طلبات السحب أو تحليل جودة الشيفرة أو تحديد المشكلات أو إنشاء قوائم تحقق للمراجعة."
+description_ms: "Automasi semakan kod untuk TypeScript, JavaScript, Python, Go, Swift, Kotlin. Menganalisis PR untuk kerumitan dan risiko, menyemak kualiti kod untuk pelanggaran SOLID dan bau kod, menjana laporan semakan. Gunakan semasa menyemak permintaan tarik, menganalisis kualiti kod, mengenal pasti isu, menjana senarai semak semakan."
+description_vi: "Tự động hóa đánh giá mã cho TypeScript, JavaScript, Python, Go, Swift, Kotlin. Phân tích PR về độ phức tạp và rủi ro, kiểm tra chất lượng mã đối với vi phạm SOLID và code smell, tạo báo cáo đánh giá. Dùng khi đánh giá pull request, phân tích chất lượng mã, xác định vấn đề, tạo danh sách kiểm tra đánh giá."
 ---
 
 # Code Reviewer

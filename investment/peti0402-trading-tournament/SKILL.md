@@ -1,6 +1,10 @@
 ---
 name: trading-tournament
 description: 在 OKX 上开展自主多代理交易竞赛。 5位AI智能体与实时市场数据竞争，进化选择每日替换失败者，交易所级止损保护资金。经过实战检验的算法交易研究框架。
+description_en: "Launch an autonomous multi-agent trading competition on OKX. 5 AI agents compete with real-time market data, evolutionary selection replaces losers every day, and exchange-level stop loss protects funds. A battle-tested research framework for algorithmic trading."
+description_ar: "إطلاق مسابقة تداول مستقلة متعددة الوكلاء على OKX. يتنافس 5 وكلاء للذكاء الاصطناعي مع بيانات السوق في الوقت الفعلي، ويحل الاختيار التطوري محل الخاسرين كل يوم، ويحمي إيقاف الخسارة على مستوى البورصة الأموال. إطار بحث تم اختباره في المعركة للتداول الخوارزمي."
+description_ms: "Jalankan pertandingan dagangan berbilang ejen autonomi di OKX. 5 ejen AI bersaing dengan data pasaran masa nyata, pemilihan evolusi menggantikan yang kalah setiap hari, perlindungan stop-loss peringkat bursa melindungi dana. Rangka kerja penyelidikan dagangan algoritma yang telah teruji."
+description_vi: "Tổ chức cuộc thi giao dịch đa đại lý tự chủ trên OKX. 5 AI agent cạnh tranh với dữ liệu thị trường thời gian thực, tiến hóa chọn lọc thay thế kẻ thua cuộc hàng ngày, bảo vệ vốn bằng cắt lỗ cấp sàn giao dịch. Khung nghiên cứu giao dịch thuật toán đã được kiểm chứng thực tế."
 version: 1.0.0
 ---
 

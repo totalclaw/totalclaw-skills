@@ -2,6 +2,14 @@
 name: ralph-loop
 description: |
   为 Ralph Wiggum/AI 代理循环生成复制粘贴 bash 脚本（Codex、Claude Code、OpenCode、Goose）。当要求“Ralph 循环”、“Ralph Wiggum 循环”或 AI 循环时使用，通过 PROMPT.md + AGENTS.md、SPECS 和 IMPLMENTATION_PLAN.md 来规划/构建代码，包括规划与构建模式、背压、沙箱和完成条件。
+description_en: >-
+  Generate copy-paste bash scripts for Ralph Wiggum/AI agent loops (Codex, Claude Code, OpenCode, Goose). Use when asked for a "Ralph loop", "Ralph Wiggum loop", or AI loop to plan/build code via PROMPT.md + AGENTS.md, SPECS, and IMPLEMENTATION_PLAN.md, including planning vs. build modes, backpressure, sandboxing, and completion conditions.
+description_ar: >-
+  إنشاء برامج نصية bash للنسخ واللصق لحلقة Ralph Wiggum/وكيل الذكاء الاصطناعي (Codex، Claude Code، OpenCode، Goose). يُستخدم عند طلب "حلقة Ralph" أو "حلقة Ralph Wiggum" أو حلقات الذكاء الاصطناعي، لتخطيط/بناء الشيفرة عبر PROMPT.md + AGENTS.md وSPECS وIMPLMENTATION_PLAN.md، بما يشمل أوضاع التخطيط والبناء والضغط العكسي وصندوق العزل وشروط الإنجاز.
+description_ms: >-
+  Jana skrip bash salin-tampal untuk gelung Ralph Wiggum/AI (Codex, Claude Code, OpenCode, Goose). Gunakan apabila diminta "gelung Ralph", "gelung Ralph Wiggum" atau gelung AI, untuk merancang/membina kod melalui PROMPT.md + AGENTS.md, SPECS dan IMPLMENTATION_PLAN.md, termasuk mod perancangan dan pembinaan, tekanan balik, sandbox dan syarat selesai.
+description_vi: >-
+  Tạo script bash sao chép-dán cho vòng lặp tác nhân Ralph Wiggum/AI (Codex, Claude Code, OpenCode, Goose). Dùng khi được yêu cầu "vòng lặp Ralph", "vòng lặp Ralph Wiggum" hoặc vòng lặp AI, lập kế hoạch/xây dựng mã thông qua PROMPT.md + AGENTS.md, SPECS và IMPLMENTATION_PLAN.md, bao gồm chế độ lập kế hoạch và xây dựng, backpressure, sandbox và điều kiện hoàn thành.
 
 ---
 

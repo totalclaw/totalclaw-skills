@@ -2,6 +2,10 @@
 name: askgina-polymarket
 displayName: Polymarket via Gina
 description: 快速设置 Claw 机器人：粘贴您的 Gina MCP 代币并在几分钟内开始在 Polymarket 进行交易。
+description_en: "Fast Settings Claw Bot: Paste your Gina MCP tokens and start trading on Polymarket in minutes."
+description_ar: "بوت Claw Bot الإعدادات السريع: الصق رموز Gina MCP المميزة وابدأ التداول على Polymarket في دقائق."
+description_ms: "Robot Claw Tetapan pantas: tampal token Gina MCP anda dan mula berdagang di Polymarket dalam beberapa minit."
+description_vi: "Bot Claw Cài đặt nhanh: dán mã thông báo Gina MCP của bạn và bắt đầu giao dịch trên Polymarket trong vài phút."
 version: 0.1.2
 metadata:
   tags: polymarket, prediction-markets, trading, betting, gina, mcp, ask gina, crypto, agent, agentic, bot, automated

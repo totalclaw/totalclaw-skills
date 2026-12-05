@@ -1,6 +1,13 @@
 ---
 name: technical-seo-checker
 description: 'Use when the user asks to "technical SEO audit", "check page speed", "crawl issues", "Core Web Vitals", "site indexing problems", "my site is slow", "Google cannot crawl my site", "mobile issues", or "indexing problems". Performs technical SEO audits covering site speed, crawlability, indexability, mobile-friendliness, security, and structured data. Identifies technical issues preventing optimal search performance. For content and heading element issues, see on-page-seo-auditor. For link architecture, see internal-linking-optimizer.'
+description_zh: "当用户要求“技术 SEO 审计”、“检查页面速度”、“抓取问题”、“Core Web Vitals”、“网站索引问题”、“我的网站很慢”、“Google 无法抓取我的网站”、“移动端问题”或“索引问题”时使用。执行技术 SEO 审计，涵盖网站速度、可抓取性、可索引性、移动友好性、安全性和结构化数据。识别阻碍最佳搜索性能的技术问题。关于内容和标题元素问题，请参阅 on-page-seo-auditor。关于链接架构，请参阅 internal-linking-optimizer。"
+description_ar: >-
+  يُستخدم عندما يطلب المستخدم "تدقيق SEO تقني" أو "فحص سرعة الصفحة" أو "مشكلات الزحف" أو "Core Web Vitals" أو "مشكلات فهرسة الموقع" أو "موقعي بطيء" أو "Google لا يستطيع الزحف إلى موقعي" أو "مشكلات الجوال" أو "مشكلات الفهرسة". يجري تدقيقات SEO تقنية تشمل سرعة الموقع وقابلية الزحف وقابلية الفهرسة والتوافق مع الجوال والأمان والبيانات المنظمة. يحدد المشكلات التقنية التي تمنع أداء البحث الأمثل. لمشكلات المحتوى وعناصر العناوين، راجع on-page-seo-auditor. لهندسة الروابط، راجع internal-linking-optimizer.
+description_ms: >-
+  Gunakan apabila pengguna meminta "audit SEO teknikal", "semak kelajuan halaman", "isu crawl", "Core Web Vitals", "masalah pengindeksan laman", "laman saya perlahan", "Google tidak dapat crawl laman saya", "isu mudah alih" atau "masalah pengindeksan". Melakukan audit SEO teknikal merangkumi kelajuan laman, kebolehcrawlan, kebolehindeksan, kesesuaian mudah alih, keselamatan dan data berstruktur. Mengenal pasti isu teknikal yang menghalang prestasi carian optimum. Untuk isu kandungan dan elemen tajuk, lihat on-page-seo-auditor. Untuk seni bina pautan, lihat internal-linking-optimizer.
+description_vi: >-
+  Dùng khi người dùng yêu cầu "kiểm toán SEO kỹ thuật", "kiểm tra tốc độ trang", "vấn đề thu thập dữ liệu", "Core Web Vitals", "vấn đề lập chỉ mục trang", "trang của tôi chậm", "Google không thể thu thập trang của tôi", "vấn đề di động" hoặc "vấn đề lập chỉ mục". Thực hiện kiểm toán SEO kỹ thuật bao gồm tốc độ trang, khả năng thu thập, khả năng lập chỉ mục, thân thiện di động, bảo mật và dữ liệu có cấu trúc. Xác định vấn đề kỹ thuật cản trở hiệu suất tìm kiếm tối ưu. Về vấn đề nội dung và phần tử tiêu đề, xem on-page-seo-auditor. Về kiến trúc liên kết, xem internal-linking-optimizer.
 license: Apache-2.0
 metadata:
   author: aaron-he-zhu

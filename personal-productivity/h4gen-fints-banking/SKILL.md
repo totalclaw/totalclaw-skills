@@ -1,6 +1,10 @@
 ---
 name: fints-banking
 description: 支持遵循 FinTS 银行标准的德国个人网上银行。为许多德国银行提供开箱即用的支持。使用系统钥匙串来保证凭据的安全。交易的原生人机交互体验。内置恢复和入门流程。
+description_en: "Supports German personal online banking following FinTS banking standards. Provides out-of-the-box support for many German banks. Use the system keychain to keep your credentials secure. A native human-computer interaction experience for trading. Built-in recovery and onboarding processes."
+description_ar: "يدعم الخدمات المصرفية الشخصية الألمانية عبر الإنترنت وفقًا لمعايير FinTS المصرفية. يوفر الدعم الجاهز للعديد من البنوك الألمانية. استخدم سلسلة مفاتيح النظام للحفاظ على أمان بيانات الاعتماد الخاصة بك. تجربة التفاعل بين الإنسان والحاسوب الأصلية للتداول. عمليات الاسترداد والتأهيل المضمنة."
+description_ms: "Menyokong perbankan internet peribadi Jerman yang mematuhi standard bank FinTS. Menyediakan sokongan sedia guna untuk banyak bank Jerman. Menggunakan rantai kunci sistem untuk memastikan keselamatan kelayakan. Pengalaman interaksi manusia-komputer asli untuk transaksi. Aliran pemulihan dan permulaan terbina dalam."
+description_vi: "Hỗ trợ ngân hàng trực tuyến cá nhân của Đức theo chuẩn ngân hàng FinTS. Hỗ trợ sẵn sàng cho nhiều ngân hàng Đức. Sử dụng keychain của hệ thống để bảo mật thông tin xác thực. Trải nghiệm tương tác người-máy gốc cho giao dịch. Quy trình khôi phục và bắt đầu tích hợp sẵn."
 metadata: {"openclaw":{"emoji":"🏦","homepage":"https://github.com/h4gen/fints-agent-cli","requires":{"bins":["fints-agent-cli"]},"install":[{"id":"uv","kind":"uv","package":"fints-agent-cli","bins":["fints-agent-cli"],"label":"Install fints-agent-cli (uv)"}]}}
 ---
 

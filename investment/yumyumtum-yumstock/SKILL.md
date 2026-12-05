@@ -1,6 +1,10 @@
 ---
 name: yumstock
 description: 宏观门控美国股票分析将技术指标、基本面和宏观环境与加权评分和买入/持有/卖出判断相结合。
+description_en: "Macro-gated U.S. stock analysis combines technical indicators, fundamentals and the macro environment with weighted scores and buy/hold/sell decisions."
+description_ar: "يجمع تحليل الأسهم الأمريكية الشامل بين المؤشرات الفنية والأساسيات والبيئة الكلية مع النتائج المرجحة وقرارات الشراء/الاحتفاظ/البيع."
+description_ms: "Analisis saham AS berpandukan makro yang menggabungkan penunjuk teknikal, asas dan persekitaran makro dengan penilaian berwajaran serta keputusan beli/pegang/jual."
+description_vi: "Phân tích cổ phiếu Mỹ có cổng vĩ mô kết hợp chỉ báo kỹ thuật, cơ bản và môi trường vĩ mô với điểm số có trọng số và phán quyết mua/giữ/bán."
 
 ---
 

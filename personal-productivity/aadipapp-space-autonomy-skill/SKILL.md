@@ -1,6 +1,10 @@
 ---
 name: space-autonomy-quantum
 description: 使用光学量子内核进行地形分类的自主空间导航代理。
+description_en: "Autonomous spatial navigation agents using optical quantum kernels for terrain classification."
+description_ar: "عوامل الملاحة المكانية المستقلة التي تستخدم حبات الكم الضوئية لتصنيف التضاريس."
+description_ms: "Ejen navigasi spatial autonomi menggunakan kernel kuantum optik untuk klasifikasi rupa bumi."
+description_vi: "Tác nhân điều hướng không gian tự động sử dụng hạt nhân lượng tử quang học để phân loại địa hình."
 author: tempguest
 version: 0.1.0
 license: MIT

@@ -1,6 +1,10 @@
 ---
 name: vercel-react-best-practices
 description: React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.
+description_zh: "来自 Vercel Engineering 的 React 和 Next.js 性能优化指南。在编写、审查或重构 React/Next.js 代码时应使用此技能，以确保最佳性能模式。触发于涉及 React 组件、Next.js 页面、数据获取、打包优化或性能改进的任务。"
+description_ar: "إرشادات تحسين أداء React وNext.js من Vercel Engineering. يُستخدم هذه المهارة عند كتابة أو مراجعة أو إعادة هيكلة شيفرة React/Next.js لضمان أنماط أداء مثالية. تُفعَّل عند المهام المتعلقة بمكوّنات React أو صفحات Next.js أو جلب البيانات أو تحسين الحزمة أو تحسينات الأداء."
+description_ms: "Garis panduan pengoptimuman prestasi React dan Next.js daripada Vercel Engineering. Kemahiran ini harus digunakan apabila menulis, menyemak, atau memfaktor semula kod React/Next.js untuk memastikan corak prestasi optimum. Mencetuskan pada tugasan yang melibatkan komponen React, halaman Next.js, pengambilan data, pengoptimuman bundle, atau penambahbaikan prestasi."
+description_vi: "Hướng dẫn tối ưu hiệu năng React và Next.js từ Vercel Engineering. Skill này nên dùng khi viết, đánh giá hoặc tái cấu trúc mã React/Next.js để đảm bảo mẫu hiệu năng tối ưu. Kích hoạt với tác vụ liên quan component React, trang Next.js, tải dữ liệu, tối ưu bundle hoặc cải thiện hiệu năng."
 license: MIT
 metadata:
   author: vercel

@@ -2,6 +2,10 @@
 name: markdown-converter
 description: |
   使用 markitdown 将文档和文件转换为 Markdown。将 PDF、Word (.docx)、PowerPoint (.pptx)、Excel（.xlsx、.xls）、HTML、CSV、JSON、XML、图像（带 EXIF/OCR）、音频（带转录）、ZIP 存档、YouTube URL 或 EPub 转换为 Markdown 格式以进行 LLM 处理或文本分析时使用。
+description_en: "Use markitdown to convert documents and files to Markdown. Use when converting PDFs, Word (.docx), PowerPoint (.pptx), Excel (.xlsx, .xls), HTML, CSV, JSON, XML, images (with EXIF/OCR), audio (with transcription), ZIP archives, YouTube URL, or EPub to Markdown format for LLM processing or text analysis."
+description_ar: "استخدم markitdown لتحويل المستندات والملفات إلى Markdown. استخدمه عند تحويل PDF أو Word (.docx) أو PowerPoint (.pptx) أو Excel (.xlsx، .xls) أو HTML أو CSV أو JSON أو XML أو الصور (مع EXIF/OCR) أو الصوت (مع النسخ) أو أرشيفات ZIP أو URL YouTube أو EPub إلى صيغة Markdown لمعالجة LLM أو تحليل النص."
+description_ms: "Gunakan markitdown untuk menukar dokumen dan fail kepada Markdown. Gunakan apabila menukar PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx, .xls), HTML, CSV, JSON, XML, imej (dengan EXIF/OCR), audio (dengan transkripsi), arkib ZIP, YouTube URL atau EPub kepada format Markdown untuk pemprosesan LLM atau analisis teks."
+description_vi: "Sử dụng markitdown để chuyển đổi tài liệu và tệp thành Markdown. Dùng khi chuyển đổi PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx, .xls), HTML, CSV, JSON, XML, hình ảnh (có EXIF/OCR), âm thanh (có phiên âm), kho lưu trữ ZIP, URL YouTube hoặc EPub sang định dạng Markdown để xử lý LLM hoặc phân tích văn bản."
 
 ---
 

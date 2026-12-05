@@ -4,6 +4,10 @@ slug: playwright
 version: 1.0.2
 homepage: https://playwright.dev
 description: Browser automation and web scraping with Playwright. Forms, screenshots, data extraction. Works standalone or via MCP. Testing included.
+description_zh: "使用 Playwright 进行浏览器自动化和网页抓取。表单、截图、数据提取。可独立运行或通过 MCP 运行。包含测试。"
+description_ar: "أتمتة المتصفح وكشط الويب باستخدام Playwright. النماذج ولقطات الشاشة واستخراج البيانات. تعمل مستقلة أو عبر MCP. الاختبار مضمّن."
+description_ms: "Automasi pelayar dan pengikisan web dengan Playwright. Borang, tangkapan skrin, pengekstrakan data. Berfungsi secara berdiri sendiri atau melalui MCP. Termasuk ujian."
+description_vi: "Tự động hóa trình duyệt và thu thập dữ liệu web với Playwright. Biểu mẫu, ảnh chụp màn hình, trích xuất dữ liệu. Hoạt động độc lập hoặc qua MCP. Bao gồm kiểm thử."
 changelog: Rewritten with MCP integration and scraping focus. Now covers standalone use and MCP server setup.
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: seedance-guide
 description: "终极 Seedance 2.0 故事板导演。从多模式输入生成电影级 9:16 视频博客、电影提示和自动音频脚本。针对 Claude Code、Cursor 和 OpenClaw 进行了优化。"
+description_en: "The ultimate Seedance 2.0 storyboard director. Generate cinematic 9:16 video blogs, movie cues, and automated audio scripts from multimodal inputs. Optimized for Claude Code, Cursor and OpenClaw."
+description_ar: "مدير القصة المصورة Seedance 2.0 النهائي. قم بإنشاء مدونات فيديو سينمائية 9:16 وإشارات أفلام ونصوص صوتية آلية من مدخلات متعددة الوسائط. محسّن للكود Claude والمؤشر وOpenClaw."
+description_ms: "Pengarah papan cerita Seedance 2.0 muktamad. Menjana vlog video sinematik 9:16, gesaan filem dan skrip audio automatik daripada input berbilang mod. Dioptimumkan untuk Claude Code, Cursor dan OpenClaw."
+description_vi: "Đạo diễn storyboard Seedance 2.0 tối thượng. Tạo vlog video 9:16 chất lượng điện ảnh, gợi ý điện ảnh và kịch bản âm thanh tự động từ đầu vào đa chế độ. Được tối ưu cho Claude Code, Cursor và OpenClaw."
 
 ---
 

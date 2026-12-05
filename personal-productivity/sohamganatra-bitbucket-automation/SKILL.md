@@ -1,6 +1,10 @@
 ---
 name: bitbucket-automation
 description: 通过 Rube MCP (Composio) 自动化 Bitbucket 存储库、拉取请求、分支、问题和工作区管理。始终首先在工具中搜索当前模式。
+description_en: "Automate Bitbucket repository, pull request, branch, issue and Workspace management via Rube MCP (Composio). Always first search the tool for the current pattern."
+description_ar: "أتمتة مستودع Bitbucket وطلب السحب والفرع والإصدار وإدارة مساحة العمل عبر Rube MCP (Composio). قم دائمًا بالبحث أولاً في الأداة عن النمط الحالي."
+description_ms: "Automasikan repositori Bitbucket, permintaan tarik, cawangan, isu dan pengurusan Ruang Kerja melalui Rube MCP (Composio). Sentiasa cari mod semasa dalam alat terlebih dahulu."
+description_vi: "Tự động hóa kho lưu trữ Bitbucket, yêu cầu kéo, nhánh, vấn đề và quản lý Không gian làm việc qua Rube MCP (Composio). Luôn tìm kiếm chế độ hiện tại trong công cụ trước tiên."
 requires:
   mcp: [rube]
 ---

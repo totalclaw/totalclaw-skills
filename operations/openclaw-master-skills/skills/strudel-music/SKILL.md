@@ -1,6 +1,10 @@
 ---
 name: strudel-music
 description: "Audio deconstruction and composition via Strudel live-coding. Decompose any audio into stems, extract samples, compose with the vocabulary, render offline to WAV/MP3."
+description_zh: "通过 Strudel 实时编程进行音频解构与创作。可将任意音频分解为分轨、提取采样、用词汇表作曲，并离线渲染为 WAV/MP3。"
+description_ar: "تفكيك الصوت وتأليفه عبر البرمجة الحية بـ Strudel. فكك أي صوت إلى مسارات، واستخرج العينات، وألّف باستخدام المفردات، وصدّر دون اتصال إلى WAV/MP3."
+description_ms: "Penguraian dan gubahan audio melalui pengekodan langsung Strudel. Uraikan mana-mana audio kepada stem, ekstrak sampel, gubah dengan perbendaharaan kata, jana secara luar talian ke WAV/MP3."
+description_vi: "Phân rã và sáng tác âm thanh qua live-coding Strudel. Phân rã bất kỳ âm thanh thành stem, trích mẫu, sáng tác với từ vựng, kết xuất ngoại tuyến ra WAV/MP3."
 version: 0.3.1
 author: the dandelion cult
 license: MIT

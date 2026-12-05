@@ -1,6 +1,10 @@
 ---
 name: fal-api
 description: 通过 fal.ai API（FLUX、SDXL、Whisper 等）生成图像、视频和音频
+description_en: "Image, video and audio generation via fal.ai API (FLUX, SDXL, Whisper, etc.)"
+description_ar: "إنشاء الصور والفيديو والصوت عبر fal.ai API (FLUX، SDXL، Whisper، إلخ.)"
+description_ms: "Jana imej, video dan audio melalui fal.ai API (FLUX, SDXL, Whisper dan lain-lain)"
+description_vi: "Tạo hình ảnh, video và âm thanh qua fal.ai API (FLUX, SDXL, Whisper, v.v.)"
 version: 0.1.0
 metadata:
   {

@@ -1,6 +1,10 @@
 ---
 name: brand-voice
 description: 定义并存储您的品牌声音配置文件，以生成一致的内容。捕捉写作风格、词汇模式、语气偏好和内容规则。在生成与您的声音相匹配的内容、加入新的内容工作流程或确保跨平台的一致性时使用。
+description_en: "Define and store your brand voice profile to generate consistent content. Capture writing style, vocabulary patterns, tone preferences, and content rules. Use when generating content that matches your voice, adding new content, or ensuring consistency across platforms."
+description_ar: "حدد الملف الصوتي لعلامتك التجارية وقم بتخزينه لإنشاء محتوى متسق. التقط أسلوب الكتابة وأنماط المفردات وتفضيلات النغمات وقواعد المحتوى. استخدمه عند إنشاء محتوى يطابق صوتك، أو إضافة محتوى جديد، أو ضمان الاتساق عبر الأنظمة الأساسية."
+description_ms: "Takrifkan dan simpan profil suara jenama anda untuk menjana kandungan yang konsisten. Tangkap gaya penulisan, corak kosa kata, keutamaan nada dan peraturan kandungan. Gunakan semasa menjana kandungan yang sepadan dengan suara anda, menyertai Aliran Kerja kandungan baharu atau memastikan konsistensi merentas platform."
+description_vi: "Định nghĩa và lưu hồ sơ giọng điệu thương hiệu của bạn để tạo nội dung nhất quán. Ghi lại phong cách viết, mẫu từ vựng, sở thích giọng điệu và quy tắc nội dung. Sử dụng khi tạo nội dung phù hợp với giọng điệu của bạn, thêm quy trình nội dung mới Quy trình hoặc đảm bảo tính nhất quán trên các nền tảng."
 
 ---
 

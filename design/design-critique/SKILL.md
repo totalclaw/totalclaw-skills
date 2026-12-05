@@ -1,6 +1,10 @@
 ---
 name: designers-eye
 description: 获得诚实的设计反馈。上传任何视觉效果 — UI 设计、徽标、照片、图形、PDF — 并获得优先批评：哪些内容有问题、哪些内容有效、哪些内容需要改进。使用 11 个框架进行理论支持的分析。
+description_en: "Get honest design feedback. Upload any visual — UI design, logo, photo, graphic, PDF — and get priority critique: what’s problematic, what’s working, what needs improvement. A theoretically supported analysis was conducted using 11 frameworks."
+description_ar: "احصل على تعليقات صادقة بشأن التصميم. قم بتحميل أي صورة مرئية - تصميم واجهة المستخدم، الشعار، الصورة، الرسم، ملف PDF - واحصل على الأولوية النقدية: ما الذي يمثل مشكلة، وما الذي ينجح، وما الذي يحتاج إلى تحسين. تم إجراء تحليل مدعوم نظريًا باستخدام 11 إطارًا."
+description_ms: "Dapatkan maklum balas reka bentuk yang jujur. Muat naik sebarang visual — reka bentuk UI, logo, foto, grafik, PDF — dan dapatkan kritikan berkeutamaan: apa yang bermasalah, apa yang berkesan, apa yang perlu diperbaiki. Analisis bersokong teori menggunakan 11 rangka kerja."
+description_vi: "Nhận phản hồi thiết kế trung thực. Tải lên bất kỳ hình ảnh trực quan nào — thiết kế UI, logo, ảnh, đồ họa, PDF — và nhận phê bình ưu tiên: những gì có vấn đề, những gì hiệu quả, những gì cần cải thiện. Phân tích được hỗ trợ lý thuyết bằng 11 khung."
 author: Chris Couriard
 version: "2.0.4"
 ---

@@ -1,6 +1,10 @@
 ---
 name: presale-service-bootstrap
 description: 在编码之前搭建一个新的售前服务基础（docs/config/plans/readiness）。在启动新的售前自动化服务、重建项目上下文或准备可重用的一次性执行工件时使用。
+description_en: "Build a new pre-sales service foundation before coding (docs/config/plans/readiness). Use when launching a new pre-sales automation service, rebuilding project context, or preparing reusable one-off execution artifacts."
+description_ar: "أنشئ أساسًا جديدًا لخدمة ما قبل البيع قبل البرمجة (docs/config/plans/readiness). يُستخدم عند إطلاق خدمة أتمتة ما قبل البيع الجديدة، أو إعادة بناء سياق المشروع، أو إعداد عناصر التنفيذ القابلة لإعادة الاستخدام لمرة واحدة."
+description_ms: "Sediakan asas perkhidmatan pra-jualan baharu (docs/config/plans/readiness) sebelum mengekod. Gunakan semasa memulakan perkhidmatan automasi pra-jualan baharu, membina semula konteks projek atau menyediakan artifak pelaksanaan sekali guna yang boleh diguna semula."
+description_vi: "Thiết lập nền tảng dịch vụ tiền bán hàng mới (docs/config/plans/readiness) trước khi viết mã. Sử dụng khi khởi động dịch vụ tự động hóa tiền bán hàng mới, tái tạo ngữ cảnh dự án hoặc chuẩn bị tạo tác thực thi dùng một lần có thể tái sử dụng."
 
 ---
 

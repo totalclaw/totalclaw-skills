@@ -2,6 +2,14 @@
 name: pinchtab
 description: |
   当任务需要通过 PinchTab 进行浏览器自动化时，请使用此技能：打开网站、检查交互元素、单击流程、填写表单、抓取页面文本、使用持久配置文件登录网站、导出屏幕截图或 PDF、管理多个浏览器实例，或者在 CLI 不可用时回退到 HTTP API。对于由稳定的可访问性引用（例如“e5”和“e12”）驱动的令牌高效浏览器工作，首选此技能。
+description_en: >-
+  Use this skill when a task requires browser automation via PinchTab: opening websites, inspecting interactive elements, clicking through flows, filling out forms, scraping page text, logging into sites with persistent profiles, exporting screenshots or PDFs, managing multiple browser instances, or falling back to HTTP API when CLI is unavailable. Prefer this skill for token-efficient browser work driven by stable accessibility references (e.g., "e5" and "e12").
+description_ar: >-
+  استخدم هذه المهارة عندما تتطلب المهمة أتمتة المتصفح عبر PinchTab: فتح مواقع الويب، فحص العناصر التفاعلية، النقر عبر التدفقات، ملء النماذج، استخراج نص الصفحة، تسجيل الدخول إلى المواقع باستخدام ملف تعريف دائم، تصدير لقطات الشاشة أو PDF، إدارة عدة نسخ من المتصفح، أو الرجوع إلى HTTP API عند عدم توفر CLI. فضّل هذه المهارة للعمل في المتصفح بكفاءة رموز مدفوعة بمراجع إمكانية وصول مستقرة (مثل "e5" و"e12").
+description_ms: >-
+  Gunakan Kemahiran ini apabila tugasan memerlukan automasi pelayar melalui PinchTab: membuka laman web, memeriksa elemen interaktif, mengklik aliran, mengisi borang, mengikis teks halaman, log masuk ke laman web dengan profil berterusan, mengeksport tangkapan skrin atau PDF, mengurus berbilang instans pelayar, atau kembali ke HTTP API apabila CLI tidak tersedia. Utamakan Kemahiran ini untuk kerja pelayar cekap token yang dipacu oleh rujukan kebolehcapaian stabil (contohnya "e5" dan "e12").
+description_vi: >-
+  Dùng Kỹ năng này khi tác vụ cần tự động hóa trình duyệt qua PinchTab: mở trang web, kiểm tra phần tử tương tác, nhấp qua luồng, điền biểu mẫu, trích xuất văn bản trang, đăng nhập trang web bằng hồ sơ liên tục, xuất ảnh chụp màn hình hoặc PDF, quản lý nhiều phiên bản trình duyệt, hoặc dự phòng sang HTTP API khi CLI không khả dụng. Ưu tiên Kỹ năng này cho công việc trình duyệt tiết kiệm token dựa trên tham chiếu trợ năng ổn định (ví dụ "e5" và "e12").
 metadata:
   openclaw:
     requires:

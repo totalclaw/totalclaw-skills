@@ -1,6 +1,10 @@
 ---
 name: tutti
 description: 从单个配置中编排多个 AI 编码代理（Claude Code、Codex、Aider）——启动团队、运行工作流程、跟踪容量和管理交接。
+description_en: "Orchestrate multiple AI coding agents (Claude Code, Codex, Aider) from a single configuration - launch teams, run Workflow processes, track capacity and manage handoffs."
+description_ar: "قم بتنسيق العديد من وكلاء ترميز الذكاء الاصطناعي (Claude Code وCodex وAider) من تكوين واحد - إطلاق الفرق وتشغيل عمليات سير العمل وتتبع السعة وإدارة عمليات التسليم."
+description_ms: "Orkestrasi berbilang ejen pengekodan AI (Claude Code, Codex, Aider) daripada satu konfigurasi — lancarkan pasukan, jalankan Aliran Kerja proses, jejak kapasiti dan uruskan serahan."
+description_vi: "Điều phối nhiều agent lập trình AI (Claude Code, Codex, Aider) từ một cấu hình duy nhất — khởi chạy nhóm, chạy Quy trình trình, theo dõi dung lượng và quản lý bàn giao."
 version: 1.1.0
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: 3d-model-generation
 description: "使用每个::sense AI 生成 3D 模型。使用 PBR 纹理从文本或图像为游戏、产品、建筑、角色、车辆等创建 3D 资产。"
+description_en: "Generate 3D models using every ::sense AI. Use PBR textures to create 3D assets from text or images for games, products, buildings, vehicles, and more."
+description_ar: "قم بإنشاء نماذج ثلاثية الأبعاد باستخدام كل ::sense AI. استخدم أنسجة PBR لإنشاء أصول ثلاثية الأبعاد من النصوص أو الصور للألعاب والمنتجات والمباني والمركبات والمزيد."
+description_ms: "Jana model 3D menggunakan each::sense AI. Cipta aset 3D dengan tekstur PBR daripada teks atau imej untuk permainan, produk, seni bina, Peranan, kenderaan dan lain-lain."
+description_vi: "Tạo mô hình 3D với mỗi::sense AI. Tạo tài sản 3D từ văn bản hoặc hình ảnh với kết cấu PBR cho trò chơi, sản phẩm, kiến trúc, Vai trò, xe cộ, v.v."
 metadata:
   author: eachlabs
   version: "1.0"

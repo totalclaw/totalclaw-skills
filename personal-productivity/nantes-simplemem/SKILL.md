@@ -2,6 +2,10 @@
 name: simplemem
 version: 1.0.0
 description: LLM 代理的高效终身记忆 - 语义压缩、跨会话记忆和意图感知检索
+description_en: "Efficient lifelong memory for LLM agents - Semantic compression, cross-session memory and intent-aware retrieval"
+description_ar: "ذاكرة فعالة مدى الحياة لوكلاء LLM - الضغط الدلالي، والذاكرة عبر الجلسات، والاسترجاع المدرك للقصد"
+description_ms: "Memori seumur hidup yang cekap untuk ejen LLM - pemampatan semantik, memori merentas sesi dan pengambilan sedar niat"
+description_vi: "Bộ nhớ trọn đời hiệu quả cho tác nhân LLM - nén ngữ nghĩa, bộ nhớ xuyên phiên và truy xuất nhận biết ý định"
 metadata: {"openclaw": {"emoji": "🧠", "requires": {"bins": ["python"], "env": ["OPENAI_API_KEY"]}, "primaryEnv": "OPENAI_API_KEY", "homepage": "https://github.com/aiming-lab/SimpleMem"}}
 ---
 

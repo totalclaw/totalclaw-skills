@@ -1,6 +1,10 @@
 ---
 name: audio-cog
 description: 由 CellCog 提供支持的 AI 音频生成和文本转语音。三个语音提供程序（OpenAI、ElevenLabs、MiniMax），语音克隆、头像语音、音效生成、音乐创作长达 10 分钟。使用 AI 进行专业配音、旁白和音频制作。
+description_en: "AI audio generation and text-to-speech powered by CellCog. Three voice providers (OpenAI, ElevenLabs, MiniMax), voice cloning, avatar voice, sound effects generation, music creation up to 10 minutes. Use AI for professional voiceover, narration, and audio production."
+description_ar: "توليد الصوت بالذكاء الاصطناعي وتحويل النص إلى كلام مدعوم من CellCog. ثلاثة موفري صوت (OpenAI، ElevenLabs، MiniMax)، استنساخ الصوت، صوت الصورة الرمزية، توليد المؤثرات الصوتية، إنشاء الموسيقى حتى 10 دقائق. استخدم الذكاء الاصطناعي للتعليق الصوتي والسرد والإنتاج الصوتي الاحترافي."
+description_ms: "Penjanaan audio AI dan teks ke pertuturan yang dikuasakan oleh CellCog. Tiga penyedia suara (OpenAI, ElevenLabs, MiniMax), pengklonan suara, suara avatar, penjanaan kesan bunyi, penciptaan muzik sehingga 10 minit. Gunakan AI untuk alih suara profesional, naratif dan penghasilan audio."
+description_vi: "Tạo âm thanh AI và chuyển văn bản thành giọng nói được cung cấp bởi CellCog. Ba nhà cung cấp giọng nói (OpenAI, ElevenLabs, MiniMax), nhân bản giọng nói, giọng nói avatar, tạo hiệu ứng âm thanh, sáng tác nhạc dài tới 10 phút. Lồng tiếng chuyên nghiệp, thuyết minh và sản xuất âm thanh bằng AI."
 metadata:
   openclaw:
     emoji: "🎵"

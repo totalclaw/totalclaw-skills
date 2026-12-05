@@ -2,6 +2,10 @@
 name: bitrefill-website
 description: |
   浏览和探索 Bitrefill (bitrefill.com)：发现礼品卡、移动充值和 eSIM；按品牌、类别或国家/地区搜索；比较产品和面额；了解定价、供货情况以及每种产品类型的工作原理。当用户提到 Bitrefill、礼品卡、手机充值或 eSIM 旅行时使用。
+description_en: "Browse and explore Bitrefill (bitrefill.com): discover gift cards, mobile top-ups, and eSIMs; search by brand, category, or country; compare products and denominations; learn about pricing, availability, and how each product type works. Use when the user mentions Bitrefill, gift cards, mobile top-ups, or eSIM travel."
+description_ar: "تصفّح واستكشف Bitrefill (bitrefill.com): اكتشف بطاقات الهدايا وشحن الهاتف وeSIM؛ ابحث حسب العلامة التجارية أو الفئة أو البلد؛ قارن المنتجات والفئات؛ تعرّف على التسعير والتوافر وكيفية عمل كل نوع من المنتجات. يُستخدم عندما يذكر المستخدم Bitrefill أو بطاقات الهدايا أو شحن الهاتف أو eSIM للسفر."
+description_ms: "Layari dan terokai Bitrefill (bitrefill.com): temui kad hadiah, tambah nilai mudah alih dan eSIM; cari mengikut jenama, kategori atau negara/wilayah; bandingkan produk dan denominasi; ketahui harga, ketersediaan dan cara setiap jenis produk berfungsi. Gunakan apabila pengguna menyebut Bitrefill, kad hadiah, tambah nilai telefon atau eSIM perjalanan."
+description_vi: "Duyệt và khám phá Bitrefill (bitrefill.com): tìm thẻ quà tặng, nạp tiền di động và eSIM; tìm kiếm theo thương hiệu, danh mục hoặc quốc gia/khu vực; so sánh sản phẩm và mệnh giá; tìm hiểu về giá cả, tình trạng cung cấp và cách hoạt động của từng loại sản phẩm. Dùng khi người dùng nhắc đến Bitrefill, thẻ quà tặng, nạp tiền điện thoại hoặc eSIM du lịch."
 compatibility: "No credentials or API access required. Instruction-only skill for navigating bitrefill.com."
 metadata:
   author: bitrefill

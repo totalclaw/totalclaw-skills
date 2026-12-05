@@ -2,6 +2,10 @@
 name: "crif"
 version: "1.0.0"
 description: 交互式加密深度研究框架与人机协作，以获得卓越的研究成果
+description_en: "Interactive cryptographic deep research framework collaborates with humans and machines to achieve superior research results"
+description_ar: "يتعاون إطار البحث العميق المشفر التفاعلي مع البشر والآلات لتحقيق نتائج بحثية متفوقة"
+description_ms: "Rangka kerja penyelidikan mendalam penyulitan interaktif dan kerjasama manusia-mesin untuk memperoleh hasil penyelidikan cemerlang"
+description_vi: "Khung nghiên cứu chuyên sâu mã hóa tương tác và cộng tác người-máy để đạt kết quả nghiên cứu xuất sắc"
 author:
   name: "Kudō"
   social: "https://x.com/kudodefi"

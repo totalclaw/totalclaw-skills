@@ -1,6 +1,10 @@
 ---
 name: rentaunhumano-mcp
 description: 雇用讲西班牙语的人来执行拉丁美洲的现实任务。通过 15 个 MCP 工具创建任务、浏览人员、管理付款、评论和争议。
+description_en: "Hire Spanish speakers to perform real-world tasks in Latin America. Create tasks, browse people, manage payments, comments and disputes with 15 MCP tools."
+description_ar: "قم بتوظيف متحدثين باللغة الإسبانية لأداء مهام واقعية في أمريكا اللاتينية. قم بإنشاء المهام وتصفح الأشخاص وإدارة المدفوعات والتعليقات والنزاعات باستخدام 15 أداة MCP."
+description_ms: "Upah penutur bahasa Sepanyol untuk melaksanakan tugasan sebenar di Amerika Latin. Cipta tugasan, layari orang, urus pembayaran, ulasan dan pertikaian melalui 15 alat MCP."
+description_vi: "Thuê người nói tiếng Tây Ban Nha để thực hiện các nhiệm vụ thực tế tại Mỹ Latinh. Tạo nhiệm vụ, duyệt người, quản lý thanh toán, nhận xét và tranh chấp thông qua 15 công cụ MCP."
 homepage: https://rentaunhumano.com
 metadata: {"openclaw":{"emoji":"🦞","requires":{"bins":["mcporter"],"env":["RENTA_API_KEY"]},"primaryEnv":"RENTA_API_KEY"}}
 ---

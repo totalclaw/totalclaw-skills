@@ -2,6 +2,10 @@
 name: intercomswap
 description: |
   IntercomSwap（OpenClaw 强化）：运营商运行、仅手动的 P2P RFQ 交换，通过 Intercom 侧通道进行协商并通过托管程序结算 BTC (Lightning) <-> USDT (Solana)。高风险的金融操作；任何资金转移行动都需要明确的人为批准。
+description_en: "IntercomSwap (OpenClaw hardened): operator-run, manual-only P2P RFQ exchange that negotiates via an Intercom side channel and settles BTC (Lightning) <-> USDT (Solana) through an escrow program. High-risk financial operations; any fund transfer action requires explicit human approval."
+description_ar: "IntercomSwap (OpenClaw المعزّز): تبادل طلبات عروض أسعار P2P يدوي فقط يديره المشغّل، يُتفاوض عليه عبر قناة Intercom الجانبية ويُسوَّى عبر البرنامج المستضاف BTC (Lightning) <-> USDT (Solana). عمليات مالية عالية المخاطر؛ أي إجراء لتحويل الأموال يتطلب موافقة بشرية صريحة."
+description_ms: "IntercomSwap (OpenClaw diperkukuh): pertukaran RFQ P2P manual sahaja yang dikendalikan oleh pengendali, dirunding melalui saluran sampingan Intercom dan diselesaikan melalui prosedur eskrow BTC (Lightning) <-> USDT (Solana). Operasi kewangan berisiko tinggi; sebarang tindakan pemindahan dana memerlukan kelulusan manusia yang jelas."
+description_vi: "IntercomSwap (OpenClaw tăng cường): sàn RFQ P2P chỉ thủ công do nhà điều hành vận hành, thương lượng qua kênh phụ Intercom và thanh toán qua chương trình được quản lý BTC (Lightning) <-> USDT (Solana). Thao tác tài chính rủi ro cao; mọi hành động chuyển tiền đều cần phê duyệt rõ ràng của con người."
 version: "1.0.6"
 homepage: "https://github.com/TracSystems/intercom-swap"
 source: "https://github.com/TracSystems/intercom-swap"

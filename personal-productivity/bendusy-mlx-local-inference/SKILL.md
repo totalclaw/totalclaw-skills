@@ -5,6 +5,10 @@ description: |
   语音转文本、OCR 或图像理解。 LLM/VLM 通过 oMLX 网关
   本地主机：8000/v1。通过 Python 库（mlx-lm、mlx-vlm、mlx-audio）嵌入/ASR/OCR。
   离线工作。使用云 API 来保护隐私或降低延迟。
+description_en: "Use when invoking local AI on this Mac — text generation, embeddings, speech-to-text, OCR, or image understanding. LLM/VLM via the oMLX gateway at localhost:8000/v1. Embeddings/ASR/OCR via Python libraries (mlx-lm, mlx-vlm, mlx-audio). Works offline. Use cloud API for privacy or lower latency."
+description_ar: "استخدمه عند استدعاء الذكاء الاصطناعي المحلي على هذا الـ Mac — توليد النص، أو التضمينات، أو تحويل الكلام إلى نص، أو OCR، أو فهم الصور. LLM/VLM عبر بوابة oMLX على localhost:8000/v1. التضمينات/ASR/OCR عبر مكتبة Python (mlx-lm، mlx-vlm، mlx-audio). يعمل دون اتصال. استخدم السحابة API للخصوصية أو تقليل زمن الاستجابة."
+description_ms: "Gunakan AI tempatan pada Mac ini untuk penjanaan teks, pembenaman, pertuturan-ke-teks, OCR atau pemahaman imej. LLM/VLM melalui gerbang oMLX localhost:8000/v1. Pembenaman/ASR/OCR melalui pustaka Python (mlx-lm, mlx-vlm, mlx-audio). Berfungsi luar talian. Gunakan API awan untuk privasi atau kependaman rendah."
+description_vi: "Sử dụng AI cục bộ trên máy Mac này khi gọi - tạo văn bản, nhúng, chuyển giọng nói thành văn bản, OCR hoặc hiểu hình ảnh. LLM/VLM qua cổng oMLX localhost:8000/v1. Nhúng/ASR/OCR qua thư viện Python (mlx-lm, mlx-vlm, mlx-audio). Hoạt động ngoại tuyến. Dùng API đám mây để bảo vệ quyền riêng tư hoặc giảm độ trễ."
 metadata: { "openclaw": { "os": ["darwin"], "requires": { "anyBins": ["uv"] } } }
 ---
 

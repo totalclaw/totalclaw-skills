@@ -1,6 +1,10 @@
 ---
 name: zoomin-scraper
 description: 使用 Playwright 浏览器自动化从 Zoomin Software 门户抓取文档内容来处理动态内容加载。当标准 Web 获取（请求/BeautifulSoup）返回通用内容或无法捕获主要文档正文时使用。
+description_en: "Used Playwright browser automation to handle dynamic content loading by scraping document content from the Zoomin Software portal. Used when standard web fetch (Request/BeautifulSoup) returns generic content or cannot capture the main document body."
+description_ar: "تم استخدام أتمتة متصفح Playwright للتعامل مع تحميل المحتوى الديناميكي عن طريق استخراج محتوى المستند من بوابة برنامج Zoomin. يتم استخدامه عندما يقوم جلب الويب القياسي (Request/BeautifulSoup) بإرجاع محتوى عام أو لا يمكنه التقاط نص المستند الرئيسي."
+description_ms: "Gunakan automasi pelayar Playwright untuk mengikis kandungan dokumentasi daripada portal Zoomin Software bagi mengendalikan pemuatan kandungan dinamik. Gunakan apabila pengambilan web standard (requests/BeautifulSoup) memulangkan kandungan generik atau gagal menangkap badan dokumentasi utama."
+description_vi: "Sử dụng tự động hóa trình duyệt Playwright để thu thập nội dung tài liệu từ cổng thông tin Zoomin Software nhằm xử lý tải nội dung động. Sử dụng khi truy xuất web tiêu chuẩn (requests/BeautifulSoup) trả về nội dung chung hoặc không thể nắm bắt phần thân tài liệu chính."
 
 ---
 

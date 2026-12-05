@@ -2,6 +2,14 @@
 name: paid-ads
 description: |
   当用户需要有关 Google Ads、Meta (Facebook/Instagram)、LinkedIn、Twitter/X 或其他广告平台上的付费广告活动的帮助时。当用户提及“PPC”、“付费媒体”、“ROAS”、“CPA”、“广告活动”、“重定向”或“受众群体定位”时也可使用。该技能涵盖活动策略、受众定位和优化。对于批量广告创意的生成和迭代，请参阅广告创意。
+description_en: >-
+  When the user needs help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. Also usable when the user mentions "PPC", "paid media", "ROAS", "CPA", "ad campaign", "retargeting", or "audience targeting". This skill covers campaign strategy, audience targeting, and optimization. For bulk ad creative generation and iteration, see Ad Creative.
+description_ar: >-
+  عندما يحتاج المستخدم إلى مساعدة في حملات الإعلانات المدفوعة على Google Ads أو Meta (Facebook/Instagram) أو LinkedIn أو Twitter/X أو منصات إعلانية أخرى. تُستخدم أيضًا عندما يذكر المستخدم "PPC" أو "الوسائط المدفوعة" أو "ROAS" أو "CPA" أو "حملة إعلانية" أو "إعادة الاستهداف" أو "استهداف الجمهور". تغطي هذه المهارة استراتيجية الحملة واستهداف الجمهور والتحسين. لإنشاء المحتوى الإعلاني وتكراره بكميات كبيرة، راجع المحتوى الإعلاني.
+description_ms: >-
+  Apabila pengguna memerlukan bantuan dengan kempen pengiklanan berbayar di Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X atau platform pengiklanan lain. Boleh juga digunakan apabila pengguna menyebut "PPC", "media berbayar", "ROAS", "CPA", "kempen iklan", "penyasaran semula" atau "penyasaran audiens". Kemahiran ini merangkumi strategi kempen, penyasaran audiens dan pengoptimuman. Untuk penjanaan dan lelaran kreatif iklan pukal, rujuk kreatif iklan.
+description_vi: >-
+  Khi người dùng cần trợ giúp về chiến dịch quảng cáo trả phí trên Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X hoặc nền tảng quảng cáo khác. Cũng dùng khi người dùng nhắc đến "PPC", "phương tiện trả phí", "ROAS", "CPA", "chiến dịch quảng cáo", "nhắm lại" hoặc "nhắm mục tiêu đối tượng". Kỹ năng này bao gồm chiến lược chiến dịch, nhắm mục tiêu đối tượng và tối ưu hóa. Để tạo và lặp nội dung quảng cáo hàng loạt, hãy xem phần nội dung quảng cáo.
 metadata:
   version: 1.1.0
 ---

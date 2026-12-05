@@ -1,6 +1,10 @@
 ---
 name: dizest-summarize
 description: 使用 Dizest API 总结长篇内容 - 文章、播客、研究论文、PDF、笔记等。将您阅读的内容转化为结构化的、可搜索的知识。
+description_en: "Use Dizest API to summarize long-form content - articles, podcasts, research papers, PDFs, notes, and more. Transform what you read into structured, searchable knowledge."
+description_ar: "استخدم Dizest API لتلخيص المحتوى الطويل - المقالات والبودكاست وأوراق البحث وملفات PDF والملاحظات والمزيد. قم بتحويل ما تقرأه إلى معرفة منظمة وقابلة للبحث."
+description_ms: "Ringkaskan kandungan panjang - artikel, podcast, kertas penyelidikan, PDF, nota dan lain-lain menggunakan Dizest API. Tukar apa yang anda baca kepada pengetahuan berstruktur yang boleh dicari."
+description_vi: "Tóm tắt nội dung dài - bài viết, podcast, bài báo nghiên cứu, PDF, ghi chú, v.v. - bằng Dizest API. Biến những gì bạn đọc thành kiến thức có cấu trúc, có thể tìm kiếm."
 metadata: {"openclaw":{"emoji":"📝","requires":{"env":["DIZEST_API_KEY"]}}}
 ---
 

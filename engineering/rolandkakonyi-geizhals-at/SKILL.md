@@ -1,6 +1,10 @@
 ---
 name: geizhals-at
 description: 使用仅 HTTP 自动完成 + 详细信息页面解析（无浏览器自动化）搜索 Geizhals.at（奥地利）。当用户想要从 Geizhals.at 快速查看价格并接受非官方/尽力抓取限制时使用。
+description_en: "Search Geizhals.at (Austria) using only HTTP autocomplete + detail page parsing (no browser automation). Used when the user wants to quickly check prices from Geizhals.at and accept unofficial/best effort crawling restrictions."
+description_ar: "ابحث في Geizhals.at (النمسا) باستخدام HTTP فقط الإكمال التلقائي + تحليل صفحة التفاصيل (بدون أتمتة المتصفح). يتم استخدامه عندما يريد المستخدم التحقق بسرعة من الأسعار من Geizhals.at وقبول قيود الزحف غير الرسمية/بذل أقصى جهد."
+description_ms: "Gunakan carian Geizhals.at (Austria) dengan autolengkap HTTP sahaja + penghuraian halaman butiran (tanpa automasi pelayar). Gunakan apabila pengguna ingin melihat harga dengan pantas daripada Geizhals.at dan menerima had pengikisan tidak rasmi/sebaik mungkin."
+description_vi: "Tìm kiếm trên Geizhals.at (Áo) chỉ bằng tự động hoàn thành HTTP + phân tích trang chi tiết (không tự động hóa trình duyệt). Sử dụng khi người dùng muốn xem nhanh giá từ Geizhals.at và chấp nhận giới hạn thu thập không chính thức/nỗ lực tối đa."
 
 ---
 

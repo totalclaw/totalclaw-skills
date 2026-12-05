@@ -1,6 +1,10 @@
 ---
 name: brighty
 description: 人工智能机器人和自动化的银行界面。获取银行账户、发行万事达卡、买卖加密货币、发送付款和发票——全部通过 API 完成。当用户需要机器人的银行账户、想要管理余额、进行转账、处理付款或操作银行卡时使用。
+description_en: "AI bots and automated banking interfaces. Get a bank account, issue a Mastercard, buy and sell cryptocurrencies, send payments and invoices - all through API. Used when the user needs a bank account with the robot, wants to manage balances, make transfers, process payments or operate bank cards."
+description_ar: "روبوتات الذكاء الاصطناعي والواجهات المصرفية الآلية. احصل على حساب مصرفي، وأصدر بطاقة Mastercard، وقم بشراء وبيع العملات المشفرة، وأرسل المدفوعات والفواتير - كل ذلك من خلال API. يستخدم عندما يحتاج المستخدم إلى حساب مصرفي لدى الروبوت، أو يريد إدارة الأرصدة، أو إجراء التحويلات، أو معالجة المدفوعات، أو تشغيل البطاقات المصرفية."
+description_ms: "Antara muka perbankan untuk robot dan automasi AI. Dapatkan akaun bank, keluarkan kad Mastercard, beli dan jual kripto, hantar pembayaran dan invois — semuanya melalui API. Gunakan apabila pengguna memerlukan akaun bank untuk robot, ingin mengurus baki, membuat pemindahan, memproses pembayaran atau mengendalikan kad bank."
+description_vi: "Giao diện ngân hàng cho robot và tự động hóa AI. Nhận tài khoản ngân hàng, phát hành thẻ Mastercard, mua bán tiền mã hóa, gửi thanh toán và hóa đơn — tất cả qua API. Dùng khi người dùng cần tài khoản ngân hàng cho robot, muốn quản lý số dư, thực hiện chuyển khoản, xử lý thanh toán hoặc vận hành thẻ ngân hàng."
 metadata: {"openclaw":{"requires":{"env":["BRIGHTY_API_KEY"],"bins":["mcporter"]},"primaryEnv":"BRIGHTY_API_KEY","emoji":"🏦","homepage":"https://github.com/Maay/brighty_mcp"}}
 ---
 

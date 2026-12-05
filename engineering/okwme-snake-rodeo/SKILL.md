@@ -4,6 +4,10 @@ description: |
   Trifle Snake Rodeo 游戏的自动播放守护进程。连接到实时游戏服务器，
   通过钱包进行身份验证，并使用可插入的人工智能策略对蛇的方向进行投票。
   当用户想要玩蛇竞技、运行游戏模拟或构建自定义策略时使用。
+description_en: "Auto-play daemon for the Trifle Snake Rodeo game. Connects to the live game server, authenticates via wallet, and votes on snake direction using a pluggable AI strategy. Use when the user wants to play snake competitions, run game simulations, or build custom strategies."
+description_ar: "برنامج خفي للتشغيل التلقائي للعبة Trifle Snake Rodeo. يتصل بخادم اللعبة المباشر، ويوثّق الهوية عبر المحفظة، ويصوّت على اتجاه الأفعى باستراتيجيات ذكاء اصطناعي قابلة للتوصيل. يُستخدم عندما يريد المستخدم لعب سباق الأفاعي أو تشغيل محاكاة اللعبة أو بناء استراتيجية مخصصة."
+description_ms: "Daemon autoplay untuk permainan Trifle Snake Rodeo. Menyambung ke pelayan permainan langsung, mengesahkan identiti melalui dompet, dan mengundi arah ular menggunakan strategi AI yang boleh dipasang. Digunakan apabila pengguna ingin bermain pertandingan ular, menjalankan simulasi permainan atau membina strategi tersuai."
+description_vi: "Trình nền tự động phát cho trò chơi Trifle Snake Rodeo. Kết nối đến máy chủ trò chơi trực tiếp, xác thực danh tính qua ví và bỏ phiếu cho hướng của rắn bằng chiến lược AI có thể cắm vào. Dùng khi người dùng muốn chơi đấu rắn, chạy mô phỏng trò chơi hoặc xây dựng chiến lược tùy chỉnh."
 license: MIT
 compatibility: Requires Node.js 18+. Depends on trifle-auth skill for initial authentication.
 metadata:

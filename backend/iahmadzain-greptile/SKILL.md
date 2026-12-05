@@ -2,6 +2,10 @@
 name: greptile
 description: |
   查询、搜索和管理由 Greptile（AI 代码库智能）索引的存储库。在询问有关代码库的问题、搜索代码模式、为 Greptile 审查编制索引库或检查 Greptile 索引状态时使用。需要 GREPTILE_TOKEN 和 GitHub/GitLab 令牌。
+description_en: "Query, search, and manage repositories indexed by Greptile (AI codebase intelligence). Use when asking questions about a codebase, searching code patterns, indexing repos for Greptile review, or checking Greptile index status. Requires GREPTILE_TOKEN and GitHub/GitLab tokens."
+description_ar: "الاستعلام عن المستودعات المفهرسة بواسطة Greptile (ذكاء قاعدة الكود بالذكاء الاصطناعي) والبحث فيها وإدارتها. يُستخدم عند طرح أسئلة حول قاعدة الكود، أو البحث عن أنماط كود، أو فهرسة مستودع لمراجعة Greptile، أو فحص حالة فهرس Greptile. يتطلب GREPTILE_TOKEN ورموز GitHub/GitLab."
+description_ms: "Cari, gelintar dan urus repositori yang diindeks oleh Greptile (kecerdasan pangkalan kod AI). Gunakan apabila bertanya soalan tentang pangkalan kod, mencari corak kod, menyediakan repositori untuk semakan Greptile atau menyemak status indeks Greptile. Memerlukan GREPTILE_TOKEN dan token GitHub/GitLab."
+description_vi: "Truy vấn, tìm kiếm và quản lý các kho lưu trữ được lập chỉ mục bởi Greptile (trí tuệ cơ sở mã AI). Sử dụng khi hỏi về cơ sở mã, tìm kiếm mẫu mã, lập chỉ mục kho lưu trữ cho đánh giá Greptile hoặc kiểm tra trạng thái chỉ mục Greptile. Cần GREPTILE_TOKEN và token GitHub/GitLab."
 metadata:
   openclaw:
     emoji: "🦎"

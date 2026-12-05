@@ -2,6 +2,10 @@
 name: browser-ladder
 version: 1.0.0
 description: 攀登浏览器阶梯——免费开始，仅在需要时升级。 L1（获取）→ L2（本地剧作家）→ L3（BrowserCat）→ L4（用于验证码/机器人绕过的 Browserless.io）。
+description_en: "Climb the browser ladder—start free, upgrade only when needed. L1 (Fetch) → L2 (local Playwright) → L3 (BrowserCat) → L4 (Browserless.io for CAPTCHA/bot bypass)."
+description_ar: "تسلّق سلّم المتصفحات — ابدأ مجاناً وارتقِ فقط عند الحاجة. L1 (الجلب) → L2 (Playwright المحلي) → L3 (BrowserCat) → L4 (Browserless.io لتجاوز CAPTCHA/البوتات)."
+description_ms: "Naik tangga pelayar — mula percuma, naik taraf hanya apabila perlu. L1 (perolehan) → L2 (Playwright tempatan) → L3 (BrowserCat) → L4 (Browserless.io untuk captcha/pintasan bot)."
+description_vi: "Leo thang trình duyệt — bắt đầu miễn phí, chỉ nâng cấp khi cần. L1 (Truy xuất) → L2 (Playwright cục bộ) → L3 (BrowserCat) → L4 (Browserless.io cho vượt captcha/bot)."
 metadata:
   clawdbot:
     emoji: "🪜"

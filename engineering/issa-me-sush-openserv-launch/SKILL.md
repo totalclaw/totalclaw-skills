@@ -2,6 +2,10 @@
 name: openserv-launch
 description: |
   通过 OpenServ Launch API 在 Base 区块链上启动代币。使用 Aerodrome 集中流动性池创建 ERC-20 代币。在启动代币、部署模因币或构建使用锁定的 LP 创建代币的代理时使用。阅读 Reference.md 以获取完整的 API 参考。阅读 openserv-agent-sdk 和 openserv-client 以构建和运行代理。您可以为 OpenServ 代理启动令牌。
+description_en: "Launch tokens on the Base blockchain via OpenServ Launch API. Create ERC-20 tokens with Aerodrome concentrated liquidity pools. Use when launching tokens, deploying memecoins, or building agents that create tokens with locked LP. Read Reference.md for the full API reference. Read openserv-agent-sdk and openserv-client to build and run agents. You can launch tokens for OpenServ agents."
+description_ar: "إطلاق رمز على سلسلة Base عبر OpenServ Launch API. إنشاء رمز ERC-20 باستخدام مجمع سيولة مركّز Aerodrome. يُستخدم عند إطلاق رمز، أو نشر عملة ميم، أو بناء وكيل ينشئ رموزًا باستخدام LP مقفل. اقرأ Reference.md للحصول على مرجع API الكامل. اقرأ openserv-agent-sdk وopenserv-client لبناء الوكيل وتشغيله. يمكنك إطلاق رمز لوكلاء OpenServ."
+description_ms: "Lancarkan token pada blok rantai Base melalui OpenServ Launch API. Cipta token ERC-20 menggunakan kolam mudah alih tertumpu Aerodrome. Gunakan semasa melancarkan token, menggunakan token meme atau membina agen yang mencipta token dengan LP terkunci. Baca Reference.md untuk rujukan API penuh. Baca openserv-agent-sdk dan openserv-client untuk membina dan menjalankan agen. Anda boleh melancarkan token untuk agen OpenServ."
+description_vi: "Khởi chạy token trên blockchain Base qua OpenServ Launch API. Tạo token ERC-20 bằng pool thanh khoản tập trung Aerodrome. Dùng khi khởi chạy token, triển khai memecoin hoặc xây dựng agent tạo token với LP được khóa. Đọc Reference.md để có tài liệu tham khảo API đầy đủ. Đọc openserv-agent-sdk và openserv-client để xây dựng và chạy agent. Bạn có thể khởi chạy token cho agent OpenServ."
 
 ---
 

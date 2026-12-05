@@ -2,6 +2,10 @@
 name: tech-news-digest
 description: |
   使用统一源模型、质量评分和多格式输出生成科技新闻摘要。来自 RSS 源、Twitter/X KOL、GitHub 发布、GitHub 趋势、Reddit 和网络搜索的六源数据收集。具有重试机制和重复数据删除功能的基于管道的脚本。支持 Discord、电子邮件和 Markdown 模板。
+description_en: "Generate tech news summaries using a unified source model, quality scoring, and multi-format output. Six-source data collection from RSS feeds, Twitter/X KOLs, GitHub posts, GitHub trends, Reddit, and web search. Pipeline-based scripts with retry mechanisms and deduplication. Supports Discord, email, and Markdown templates."
+description_ar: "أنشئ ملخصات أخبار تقنية باستخدام نموذج مصدر موحد وتقييم جودة ومخرجات متعددة التنسيقات. جمع بيانات من ستة مصادر: خلاصات RSS، وKOL على Twitter/X، ومنشورات GitHub، واتجاهات GitHub، وReddit، والبحث على الويب. سكربتات قائمة على خطوط الأنابيب مع آلية إعادة المحاولة وإزالة التكرار. يدعم قوالب Discord والبريد الإلكتروني و Markdown."
+description_ms: "Jana ringkasan berita teknologi menggunakan model sumber bersatu, penilaian kualiti dan output berbilang format. Pengumpulan data enam sumber daripada suapan RSS, KOL Twitter/X, siaran GitHub, trend GitHub, Reddit dan carian web. Skrip berasaskan saluran dengan mekanisme cuba semula dan penyahduplikatan. Menyokong templat Discord, e-mel dan Markdown."
+description_vi: "Tạo bản tóm tắt tin tức công nghệ bằng mô hình nguồn thống nhất, chấm điểm chất lượng và đầu ra đa định dạng. Thu thập dữ liệu sáu nguồn từ nguồn RSS, Twitter/X KOL, bài đăng GitHub, xu hướng GitHub, Reddit và tìm kiếm web. Script dựa trên pipeline với cơ chế thử lại và loại bỏ trùng lặp. Hỗ trợ mẫu Discord, email và Markdown."
 version: "3.15.0"
 homepage: https://github.com/draco-agent/tech-news-digest
 source: https://github.com/draco-agent/tech-news-digest

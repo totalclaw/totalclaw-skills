@@ -2,6 +2,10 @@
 name: moneydevkit
 description: |
   使用 Moneydevkit 在任何网站上接受付款。在构建销售网站、添加结账/付费墙或将付款集成到 Next.js 或 Replit 应用程序时使用。支持固定定价、按需付费、产品、客户、订单。比特币闪电网络的底层——可在全球范围内使用，无需银行账户。
+description_en: "Accept payments on any website with Moneydevkit. Use when building a site that sells, adding checkout/paywalls, or integrating payments into Next.js or Replit apps. Supports fixed pricing, pay-what-you-want, products, customers, orders. Bitcoin Lightning under the hood — works globally without a bank account."
+description_ar: "اقبل المدفوعات على أي موقع ويب باستخدام Moneydevkit. يُستخدم عند بناء موقع مبيعات أو إضافة الدفع/جدار الدفع أو دمج المدفوعات في تطبيقات Next.js أو Replit. يدعم التسعير الثابت والدفع حسب الاستخدام والمنتجات والعملاء والطلبات. الأساس هو شبكة Bitcoin Lightning — متاحة عالميًا دون حساب مصرفي."
+description_ms: "Terima pembayaran di mana-mana laman web dengan Moneydevkit. Gunakan semasa membina laman jualan, menambah pembayaran/paywall atau menyepadukan pembayaran ke dalam aplikasi Next.js atau Replit. Menyokong harga tetap, bayar mengikut kehendak, produk, pelanggan, pesanan. Asas Bitcoin Lightning Network — boleh digunakan di seluruh dunia tanpa akaun bank."
+description_vi: "Chấp nhận thanh toán trên mọi trang web với Moneydevkit. Dùng khi xây dựng trang web bán hàng, thêm thanh toán/tường phí hoặc tích hợp thanh toán vào ứng dụng Next.js hoặc Replit. Hỗ trợ giá cố định, trả tùy ý, sản phẩm, khách hàng, đơn hàng. Nền tảng Bitcoin Lightning Network — dùng được trên toàn cầu, không cần tài khoản ngân hàng."
 metadata:
   openclaw:
     requires:

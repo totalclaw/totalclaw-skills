@@ -1,6 +1,10 @@
 ---
 name: argos-product-research
 description: 使用自然语言查询从 Argos.co.uk 搜索、比较和研究产品
+description_en: "Search, compare and research products from Argos.co.uk using natural language queries"
+description_ar: "ابحث عن المنتجات من Argos.co.uk وقارنها وابحث عنها باستخدام استعلامات اللغة الطبيعية"
+description_ms: "Cari, bandingkan dan kaji produk daripada Argos.co.uk menggunakan pertanyaan bahasa semula jadi"
+description_vi: "Tìm kiếm, so sánh và nghiên cứu sản phẩm từ Argos.co.uk bằng truy vấn ngôn ngữ tự nhiên"
 homepage: https://www.argos.co.uk
 metadata: {"openclaw": {"emoji": "🛒"}}
 ---

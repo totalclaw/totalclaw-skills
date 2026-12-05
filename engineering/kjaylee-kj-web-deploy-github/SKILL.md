@@ -2,6 +2,10 @@
 name: web-deploy-github
 description: |
   使用自主工作流程创建单页静态网站并将其部署到 GitHub Pages。在构建作品集网站、简历页面、登陆页面或任何需要 GitHub Pages 部署的静态 Web 项目时使用。使用 GitHub Actions 自动化处理从项目初始化到实时部署的完整工作流程。
+description_en: "Create a single-page static website using an autonomous workflow and deploy it to GitHub Pages. Use when building portfolio sites, resume pages, landing pages, or any static web project that needs GitHub Pages deployment. Use GitHub Actions to automate the complete workflow from project initialization to live deployment."
+description_ar: "أنشئ موقعًا ثابتًا من صفحة واحدة وانشره على GitHub Pages باستخدام سير عمل مستقل. استخدمه عند بناء موقع معرض أعمال أو صفحة سيرة ذاتية أو صفحة هبوط أو أي مشروع ويب ثابت يحتاج إلى نشر على GitHub Pages. استخدم GitHub Actions لأتمتة سير العمل الكامل من تهيئة المشروع إلى النشر المباشر."
+description_ms: "Cipta laman web statik satu halaman menggunakan aliran kerja autonomi Aliran Kerja dan gunakan pada GitHub Pages. Gunakan semasa membina laman portfolio, halaman resume, halaman pendaratan atau mana-mana projek web statik yang memerlukan penggunaan GitHub Pages. Gunakan GitHub Actions untuk mengautomasikan aliran kerja penuh daripada permulaan projek hingga penggunaan langsung."
+description_vi: "Tạo trang web tĩnh một trang bằng Quy trình trình tự động và triển khai lên GitHub Pages. Dùng khi xây dựng trang portfolio, trang CV, trang đích hoặc bất kỳ dự án web tĩnh nào cần triển khai GitHub Pages. Tự động hóa toàn bộ Quy trình trình từ khởi tạo dự án đến triển khai trực tiếp bằng GitHub Actions."
 
 ---
 

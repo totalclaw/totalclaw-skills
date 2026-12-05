@@ -1,6 +1,13 @@
 ---
 name: text-humanizer-Instruction-based
 description: Detect and rewrite AI-generated writing patterns, em dashes, rule-of-three lists, sycophantic openers, hollow buzzwords like "delve" and "landscape", and replace them with direct, human-sounding prose.
+description_zh: "检测并重写 AI 生成的写作模式、破折号、三连排比列表、谄媚式开场白、诸如“delve”和“landscape”之类的空洞流行词，并将其替换为直接、自然的人类化行文。"
+description_ar: >-
+  اكتشاف أنماط الكتابة المولدة بالذكاء الاصطناعي وإعادة كتابتها، مثل الشرطات الطويلة وقوائم التثليث والافتتاحيات المتزلفة والكلمات الطنانة الفارغة مثل "delve" و"landscape"، واستبدالها بنثر مباشر يبدو بشريًا.
+description_ms: >-
+  Kesan dan tulis semula corak penulisan janaan AI, sengkang em, senarai peraturan-tiga, pembuka yang memuji-muji, kata kunci kosong seperti "delve" dan "landscape", dan gantikannya dengan prosa yang langsung dan berbunyi manusiawi.
+description_vi: >-
+  Phát hiện và viết lại các mẫu văn bản do AI tạo, dấu gạch ngang dài, danh sách ba mục, mở đầu nịnh bợ, từ ngữ sáo rỗng như "delve" và "landscape", rồi thay bằng văn xuôi trực tiếp, tự nhiên như người viết.
 version: 1.0.0
 homepage: https://github.com/arbazex/text-humanizer-Instruction-based
 metadata: {"openclaw":{"emoji":"✍️"}}

@@ -1,6 +1,10 @@
 ---
 name: blueclaw1
 description: 通过 OpenClaw (8004scan.io) API 搜索和发现 AI 代理。当用户提及 OpenClaw、想要查找代理、搜索代理、发现 MCP 服务器、浏览代理注册表时使用。首次使用时，会提示输入 API 密钥并安全存储。
+description_en: "Search and discover AI agents via OpenClaw (8004scan.io) API. Used when the user mentions OpenClaw, wants to find a proxy, searches for a proxy, discovers a MCP server, browses the proxy registry. On first use, you will be prompted for the API key and stored securely."
+description_ar: "ابحث واكتشف عملاء الذكاء الاصطناعي عبر OpenClaw (8004scan.io) API. يُستخدم عندما يذكر المستخدم OpenClaw، ويريد العثور على وكيل، ويبحث عن وكيل، ويكتشف خادم MCP، ويتصفح سجل الوكيل. عند الاستخدام لأول مرة، سيُطلب منك إدخال المفتاح API وسيتم تخزينه بشكل آمن."
+description_ms: "Cari dan temui agen AI melalui OpenClaw (8004scan.io) API. Gunakan apabila pengguna menyebut OpenClaw, ingin mencari agen, mencari agen, menemui pelayan MCP, atau melayari daftar agen. Pada penggunaan pertama, kunci API akan diminta dan disimpan dengan selamat."
+description_vi: "Tìm kiếm và khám phá AI agent bằng OpenClaw (8004scan.io) API. Dùng khi người dùng nhắc đến OpenClaw, muốn tìm agent, tìm kiếm agent, khám phá máy chủ MCP, duyệt registry agent. Lần đầu sử dụng sẽ nhắc nhập khóa API và lưu an toàn."
 
 ---
 

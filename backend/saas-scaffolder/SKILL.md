@@ -2,6 +2,10 @@
 name: "saas-scaffolder"
 description: |
   使用 Next.js 14+ App Router、TypeScript、Tailwind CSS、shadcn/ui、Drizzle ORM 和 Stripe 生成完整的、可用于生产的 SaaS 项目样板，包括身份验证、数据库模式、计费集成、API 路由和工作仪表板。当用户想要创建新的 SaaS 应用程序、启动基于订阅的 Web 项目、构建 Next.js 应用程序或提及入门模板、样板文件、新项目或连接身份验证和付款等术语时使用。
+description_en: "Generate a complete, production-ready SaaS project boilerplate with Next.js 14+ App Router, TypeScript, Tailwind CSS, shadcn/ui, Drizzle ORM, and Stripe, including authentication, database schema, billing integration, API routing, and a working dashboard. Use when users want to create a new SaaS application, launch a subscription-based web project, build a Next.js app, or mention terms like starter template, boilerplate, new project, or connecting auth and payments."
+description_ar: "أنشئ قالب SaaS كاملًا جاهزًا للإنتاج باستخدام Next.js 14+ App Router وTypeScript وTailwind CSS وshadcn/ui وDrizzle ORM وStripe، بما في ذلك المصادقة ومخطط قاعدة البيانات وتكامل الفوترة ومسارات API ولوحة معلومات العمل. يُستخدم عندما يريد المستخدم إنشاء تطبيق SaaS جديد أو بدء مشروع ويب قائم على الاشتراك أو بناء تطبيق Next.js أو يذكر قالب بدء أو نموذجًا أوليًا أو مشروعًا جديدًا أو ربط المصادقة والمدفوعات."
+description_ms: "Jana templat projek SaaS lengkap sedia pengeluaran menggunakan Next.js 14+ App Router, TypeScript, Tailwind CSS, shadcn/ui, Drizzle ORM dan Stripe, termasuk pengesahan, skema pangkalan data, penyepaduan bil, API penghalaan dan papan pemuka kerja. Gunakan apabila pengguna ingin mencipta aplikasi SaaS baharu, memulakan projek web berasaskan langganan, membina aplikasi Next.js atau menyebut istilah seperti templat permulaan, fail boilerplate, projek baharu atau menyambungkan pengesahan dan pembayaran."
+description_vi: "Tạo mẫu dự án SaaS hoàn chỉnh, sẵn sàng sản xuất bằng Next.js 14+ App Router, TypeScript, Tailwind CSS, shadcn/ui, Drizzle ORM và Stripe, bao gồm xác thực, lược đồ cơ sở dữ liệu, tích hợp thanh toán, API tuyến và bảng điều khiển công việc. Dùng khi người dùng muốn tạo ứng dụng SaaS mới, khởi động dự án web dựa trên đăng ký, xây dựng ứng dụng Next.js hoặc đề cập đến mẫu khởi đầu, boilerplate, dự án mới hoặc kết nối xác thực và thanh toán."
 
 ---
 

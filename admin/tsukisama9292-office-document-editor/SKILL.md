@@ -1,6 +1,10 @@
 ---
 name: office-document-editor
 description: 专业 DOCX/PPTX 文档编辑，具有跟踪更改、格式保存、突出显示、删除线和 Git 版本控制。
+description_en: "Professional DOCX/PPTX document editing with track changes, format saving, highlighting, strikethrough and Git version control."
+description_ar: "تحرير مستندات DOCX/PPTX احترافيًا مع تتبع التغييرات وحفظ التنسيق والتمييز والتوسط والتحكم في إصدار Git."
+description_ms: "Penyuntingan dokumen DOCX/PPTX profesional dengan perubahan trek, pemeliharaan format, sorotan, coretan dan kawalan versi Git."
+description_vi: "Chỉnh sửa tài liệu DOCX/PPTX chuyên nghiệp với theo dõi thay đổi, giữ định dạng, đánh dấu, gạch ngang và kiểm soát phiên bản Git."
 license: MIT
 metadata:
   openclaw:

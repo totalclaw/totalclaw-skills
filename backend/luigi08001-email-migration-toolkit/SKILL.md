@@ -2,6 +2,10 @@
 name: email-migration-toolkit
 description: |
   适用于任何提供商到任何提供商的通用电子邮件迁移工具包。在 Yahoo、Zoho、ProtonMail、iCloud、本地 Exchange 或任何支持 IMAP 的电子邮件服务之间迁移时使用。涵盖决策树、备份/导出程序、IMAP 连接测试、故障排除和特定于提供商的配置。对于处理 Google/Microsoft 生态系统之外的各种电子邮件迁移的 IT 专业人员至关重要。
+description_en: "Universal email migration toolkit for any provider to any provider. Use when migrating between Yahoo, Zoho, ProtonMail, iCloud, on-prem Exchange, or any email service that supports IMAP. Covers decision trees, backup/export procedures, IMAP connection testing, troubleshooting, and provider-specific configuration. Essential for IT professionals handling various email migrations outside the Google/Microsoft ecosystems."
+description_ar: "مجموعة ترحيل بريد إلكتروني عامة من أي مزود إلى أي مزود. تُستخدم عند الترحيل بين Yahoo أو Zoho أو ProtonMail أو iCloud أو Exchange المحلي أو أي خدمة بريد تدعم IMAP. تشمل شجرة قرار، وإجراءات النسخ الاحتياطي/التصدير، واختبار اتصال IMAP، واستكشاف الأخطاء، والتكوين الخاص بكل مزود. ضرورية لمتخصصي تقنية المعلومات الذين يتعاملون مع ترحيلات بريد متنوعة خارج نظامي Google/Microsoft البيئيين."
+description_ms: "Kit migrasi e-mel generik untuk mana-mana penyedia ke mana-mana penyedia. Gunakan semasa berhijrah antara Yahoo, Zoho, ProtonMail, iCloud, Exchange tempatan atau mana-mana perkhidmatan e-mel yang menyokong IMAP. Merangkumi pokok keputusan, prosedur sandaran/eksport, ujian sambungan IMAP, penyelesaian masalah dan konfigurasi khusus penyedia. Penting untuk profesional IT yang mengendalikan pelbagai migrasi e-mel di luar ekosistem Google/Microsoft."
+description_vi: "Bộ công cụ di chuyển email phổ quát từ nhà cung cấp này sang nhà cung cấp khác. Dùng khi di chuyển giữa Yahoo, Zoho, ProtonMail, iCloud, Exchange cục bộ hoặc bất kỳ dịch vụ email nào hỗ trợ IMAP. Bao gồm cây quyết định, quy trình sao lưu/xuất, kiểm tra kết nối IMAP, khắc phục sự cố và cấu hình riêng cho từng nhà cung cấp. Thiết yếu cho chuyên viên IT xử lý các cuộc di chuyển email đa dạng ngoài hệ sinh thái Google/Microsoft."
 
 ---
 

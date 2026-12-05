@@ -1,6 +1,10 @@
 ---
 name: conversation-summary
 description: 生成对话内容摘要。通过支持增量更新，帮助用户快速获取聊天历史记录摘要。
+description_en: "Generate Chat content summary. Help users quickly obtain chat history summaries by supporting incremental updates."
+description_ar: "قم بإنشاء ملخص محتوى المحادثة. ساعد المستخدمين في الحصول بسرعة على ملخصات محفوظات الدردشة من خلال دعم التحديثات المتزايدة."
+description_ms: "Jana ringkasan kandungan Sembang. Dengan menyokong kemas kini inkremental, membantu pengguna mendapatkan ringkasan sejarah sembang dengan pantas."
+description_vi: "Tạo tóm tắt nội dung Trò chuyện. Hỗ trợ cập nhật tăng dần, giúp người dùng nhanh chóng nhận được tóm tắt lịch sử trò chuyện."
 license: MIT
 metadata:
   author: dadaliu0121

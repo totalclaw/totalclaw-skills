@@ -1,6 +1,10 @@
 ---
 name: mirroir
 description: 通过 macOS iPhone 镜像控制真实的 iPhone — 屏幕截图、点击、滑动、键入、启动应用程序、录制视频、OCR 以及运行多步骤场景。可与屏幕上的任何应用程序配合使用，无需源代码或越狱。
+description_en: "Control a real iPhone with macOS iPhone Mirroring—take screenshots, tap, swipe, type, launch apps, record video, OCR, and run multi-step scenes. Works with any app on your screen, no source code or jailbreak required."
+description_ar: "تحكم في iPhone حقيقي باستخدام macOS iPhone Mirroring - التقط لقطات شاشة، وانقر، واسحب، واكتب، وقم بتشغيل التطبيقات، وتسجيل الفيديو، والتعرف الضوئي على الحروف، وتشغيل مشاهد متعددة الخطوات. يعمل مع أي تطبيق على شاشتك، دون الحاجة إلى كود مصدر أو كسر حماية."
+description_ms: "Kawal iPhone sebenar melalui cermin iPhone macOS — tangkapan skrin, ketik, leret, taip, lancar aplikasi, rakam video, OCR dan jalankan senario berbilang langkah. Berfungsi dengan mana-mana aplikasi pada skrin, tanpa kod sumber atau jailbreak."
+description_vi: "Điều khiển iPhone thật qua macOS phản chiếu iPhone — chụp ảnh màn hình, nhấp, vuốt, gõ, khởi chạy ứng dụng, quay video, OCR và chạy các kịch bản nhiều bước. Hoạt động với mọi ứng dụng trên màn hình, không cần mã nguồn hay jailbreak."
 homepage: https://mirroir.dev
 metadata:
   {

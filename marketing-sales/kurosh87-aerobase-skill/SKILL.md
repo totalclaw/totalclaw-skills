@@ -1,6 +1,10 @@
 ---
 name: aerobase-flights
 description: 通过时差影响分析来搜索、评分和比较航班。
+description_en: "Search, rate and compare flights with jet lag analysis."
+description_ar: "بحث وتقييم ومقارنة الرحلات الجوية مع تحليل اضطراب الرحلات الجوية الطويلة."
+description_ms: "Cari, nilai dan bandingkan penerbangan melalui analisis kesan perbezaan masa."
+description_vi: "Tìm kiếm, chấm điểm và so sánh chuyến bay thông qua phân tích ảnh hưởng của chênh lệch múi giờ."
 homepage: https://aerobase.app
 metadata:
   openclaw:

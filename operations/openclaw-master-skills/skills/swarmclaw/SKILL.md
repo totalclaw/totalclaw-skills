@@ -1,6 +1,10 @@
 ---
 name: swarmclaw
 description: Manage your SwarmClaw agent fleet, create and assign tasks, check agent and session status, trigger workflows, and orchestrate multi-agent work from chat. Use when asked to dispatch work to other agents, check what agents are doing, run diagnostics, or coordinate across a SwarmClaw dashboard instance.
+description_zh: "管理你的 SwarmClaw 代理集群，创建和分配任务，检查代理和会话状态，触发工作流，并从聊天中编排多代理工作。当被要求向其他代理派发工作、查看代理正在做什么、运行诊断或在 SwarmClaw 仪表盘实例间协调时使用。"
+description_ar: "أدر أسطول وكلاء SwarmClaw الخاص بك، وأنشئ المهام وأسندها، وتحقق من حالة الوكلاء والجلسات، وأطلق سير العمل، ونسّق العمل متعدد الوكلاء من الدردشة. يُستخدم عند طلب إرسال عمل إلى وكلاء آخرين أو التحقق مما يفعلونه أو تشغيل التشخيصات أو التنسيق عبر نسخة لوحة تحكم SwarmClaw."
+description_ms: "Urus armada ejen SwarmClaw anda, cipta dan tetapkan tugasan, semak status ejen dan sesi, cetuskan aliran kerja dan selaraskan kerja berbilang ejen daripada sembang. Gunakan apabila diminta menghantar kerja kepada ejen lain, menyemak apa yang ejen lakukan, menjalankan diagnostik atau menyelaraskan merentas instans papan pemuka SwarmClaw."
+description_vi: "Quản lý đội agent SwarmClaw của bạn, tạo và giao tác vụ, kiểm tra trạng thái agent và phiên, kích hoạt quy trình và điều phối công việc đa agent từ chat. Dùng khi được yêu cầu điều phối công việc cho các agent khác, kiểm tra agent đang làm gì, chạy chẩn đoán hoặc phối hợp trên một phiên bản bảng điều khiển SwarmClaw."
 version: 1.0.2
 metadata:
   openclaw:

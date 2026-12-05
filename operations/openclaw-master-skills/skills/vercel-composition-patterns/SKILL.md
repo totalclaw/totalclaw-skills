@@ -6,6 +6,10 @@ description:
   designing reusable APIs. Triggers on tasks involving compound components,
   render props, context providers, or component architecture. Includes React 19
   API changes.
+description_zh: "可扩展的 React 组合模式。适用于重构存在布尔属性泛滥的组件、构建灵活的组件库或设计可复用 API 时。触发场景包括复合组件、渲染属性、上下文提供者或组件架构相关任务。包含 React 19 API 变更。"
+description_ar: "أنماط تركيب React القابلة للتوسع. استخدمها عند إعادة هيكلة المكونات التي تعاني من تكاثر الخصائص المنطقية، أو بناء مكتبات مكونات مرنة، أو تصميم واجهات برمجة تطبيقات قابلة لإعادة الاستخدام. تُفعّل في المهام المتعلقة بالمكونات المركبة أو خصائص العرض أو مزوّدي السياق أو هندسة المكونات. تشمل تغييرات واجهة React 19."
+description_ms: "Corak komposisi React yang berskala. Gunakan semasa membina semula komponen dengan percambahan prop boolean, membina pustaka komponen yang fleksibel, atau mereka bentuk API boleh guna semula. Dicetuskan oleh tugasan yang melibatkan komponen kompaun, render prop, penyedia konteks atau seni bina komponen. Termasuk perubahan API React 19."
+description_vi: "Các mẫu kết hợp React có thể mở rộng. Dùng khi tái cấu trúc component bị gia tăng prop boolean, xây dựng thư viện component linh hoạt hoặc thiết kế API tái sử dụng. Kích hoạt cho các tác vụ liên quan đến compound component, render props, context provider hoặc kiến trúc component. Bao gồm các thay đổi API của React 19."
 license: MIT
 metadata:
   author: vercel

@@ -1,6 +1,10 @@
 ---
 name: pdf-reader
 description: 提取文本、在 PDF 中搜索并生成摘要。
+description_en: "Extract text, search within PDFs and generate summaries."
+description_ar: "استخراج النص والبحث داخل ملفات PDF وإنشاء ملخصات."
+description_ms: "Ekstrak teks, cari dalam PDF dan jana ringkasan."
+description_vi: "Trích xuất văn bản, tìm kiếm trong PDF và tạo tóm tắt."
 homepage: "https://pymupdf.readthedocs.io"
 metadata:
   {

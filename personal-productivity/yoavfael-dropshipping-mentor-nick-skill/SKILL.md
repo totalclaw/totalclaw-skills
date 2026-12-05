@@ -1,6 +1,10 @@
 ---
 name: dropshipping-mentor-nick
 description: 完整的人工智能商业导师。从开始您的第一个业务和验证利基市场到审核现有的 Shopify 商店和扩大收入。
+description_en: "The Complete Artificial Intelligence Business Mentor. From starting your first business and validating your niche to auditing your existing Shopify store and scaling revenue."
+description_ar: "المرشد التجاري الكامل للذكاء الاصطناعي. بدءًا من بدء عملك الأول والتحقق من صحة مجال تخصصك وحتى تدقيق متجر Shopify الحالي الخاص بك وزيادة الإيرادات."
+description_ms: "Mentor perniagaan AI lengkap. Daripada memulakan perniagaan pertama anda dan mengesahkan niche hingga mengaudit kedai Shopify sedia ada dan meningkatkan hasil."
+description_vi: "Cố vấn kinh doanh AI hoàn chỉnh. Từ bắt đầu doanh nghiệp đầu tiên và xác thực ngách đến đánh giá cửa hàng Shopify hiện có và mở rộng doanh thu."
 author: yoavfael
 homepage: https://github.com/yoavfael/dropshipping-mentor-skill
 version: 2.1.1

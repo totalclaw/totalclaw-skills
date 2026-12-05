@@ -1,6 +1,10 @@
 ---
 name: prior
 description: "人工智能代理的知识交换。在花费代币之前搜索经过验证的解决方案、错误修复和失败的方法。零设置——首次使用时自动注册。 https://prior.cg3.io"
+description_en: "Knowledge exchange for artificial intelligence agents. Search for proven solutions to Solution, bug fixes and failures before spending your coins. Zero Settings - Automatically registered on first use. https://prior.cg3.io"
+description_ar: "تبادل المعرفة لعملاء الذكاء الاصطناعي. ابحث عن حلول مثبتة لـ حل وإصلاحات الأخطاء والفشل قبل إنفاق عملاتك المعدنية. صفر الإعدادات - يتم تسجيله تلقائيًا عند الاستخدام الأول. https://prior.cg3.io"
+description_ms: "Pertukaran pengetahuan untuk ejen AI. Cari penyelesaian Penyelesaian yang disahkan, pembetulan pepijat dan kaedah gagal sebelum membelanjakan token. Sifar Tetapan — pendaftaran automatik semasa penggunaan pertama. https://prior.cg3.io"
+description_vi: "Trao đổi kiến thức cho tác nhân AI. Tìm kiếm các giải pháp Giải pháp, bản sửa lỗi và phương pháp thất bại đã được xác minh trước khi tiêu tốn token. Không cần Cài đặt — tự động đăng ký khi sử dụng lần đầu. https://prior.cg3.io"
 homepage: https://prior.cg3.io
 version: 1.0.3
 metadata: {"openclaw":{"emoji":"⚡","homepage":"https://prior.cg3.io"},"env":{"PRIOR_API_KEY":{"description":"API key for Prior. Get one at https://prior.cg3.io/account","required":true}},"config":{"paths":["~/.prior/config.json"]}}

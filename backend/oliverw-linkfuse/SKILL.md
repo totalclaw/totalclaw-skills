@@ -1,6 +1,14 @@
 ---
 name: Linkfuse
 description: 从任何 URL 创建 Linkfuse 附属短链接。当用户想要创建 Linkfuse 链接、缩短联属 URL 或说“​​​​/linkfuse”时触发此技能。需要 LINKFUSE_TOKEN 环境变量。
+description_en: >-
+  Create Linkfuse affiliate short links from any URL. Trigger this skill when the user wants to create a Linkfuse link, shorten an affiliate URL, or says "/linkfuse". Requires the LINKFUSE_TOKEN environment variable.
+description_ar: >-
+  إنشاء روابط Linkfuse التابعة القصيرة من أي URL. تُفعّل هذه المهارة عندما يريد المستخدم إنشاء رابط Linkfuse، تقصير URL تابع أو يقول "​​​​/linkfuse". يتطلب متغير البيئة LINKFUSE_TOKEN.
+description_ms: >-
+  Cipta pautan pendek affiliate Linkfuse daripada mana-mana URL. Dicetuskan apabila pengguna ingin mencipta pautan Linkfuse, memendekkan URL affiliate, atau menyebut "/linkfuse". Memerlukan pemboleh ubah persekitaran LINKFUSE_TOKEN.
+description_vi: >-
+  Tạo liên kết phụ Linkfuse từ bất kỳ URL nào. Kích hoạt Kỹ năng này khi người dùng muốn tạo liên kết Linkfuse, rút gọn URL liên kết hoặc nói "/linkfuse". Yêu cầu biến môi trường LINKFUSE_TOKEN.
 compatibility: Requires Node.js 18+, network access and valid Linkfuse API key
 metadata:
   source: https://www.linkfuse.net

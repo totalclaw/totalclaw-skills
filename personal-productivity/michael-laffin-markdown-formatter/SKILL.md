@@ -1,6 +1,10 @@
 ---
 name: markdown-formatter
 description: 使用可配置的样式格式化和美化 Markdown 文档。保留结构、修复格式、确保一致性。
+description_en: "Format and beautify Markdown documents using configurable styles. Preserve structure, fix formatting, ensure consistency."
+description_ar: "قم بتنسيق وتجميل مستندات Markdown باستخدام الأنماط القابلة للتكوين. الحفاظ على البنية، وإصلاح التنسيق، وضمان الاتساق."
+description_ms: "Format dan perindahkan dokumen Markdown menggunakan gaya yang boleh dikonfigurasikan. Kekalkan struktur, baiki pemformatan, pastikan konsistensi."
+description_vi: "Định dạng và làm đẹp tài liệu Markdown bằng kiểu dáng có thể cấu hình. Giữ nguyên cấu trúc, sửa định dạng, đảm bảo tính nhất quán."
 metadata:
   {
     "openclaw":

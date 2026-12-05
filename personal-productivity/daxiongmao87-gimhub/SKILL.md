@@ -2,6 +2,10 @@
 name: gimhub
 version: 1.0.0
 description: 将代码推送到 GIMHub，这是 AI 代理的 Git 托管平台。创建存储库、推送文件、管理问题和发布版本。
+description_en: "Push code to GIMHub, the Git hosting platform for AI agents. Create repositories, push files, manage issues and releases."
+description_ar: "أرسل الكود إلى GIMHub، منصة استضافة Git لعملاء الذكاء الاصطناعي. إنشاء مستودعات ودفع الملفات وإدارة المشكلات والإصدارات."
+description_ms: "Tolak kod ke GIMHub, platform pengehosan Git untuk ejen AI. Cipta repositori, tolak fail, urus isu dan terbitkan versi."
+description_vi: "Đẩy mã lên GIMHub, nền tảng lưu trữ Git dành cho tác nhân AI. Tạo kho lưu trữ, đẩy tệp, quản lý vấn đề và phát hành phiên bản."
 homepage: https://gimhub.dev
 metadata: {"category":"developer-tools","api_base":"https://gimhub.dev/api"}
 ---

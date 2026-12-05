@@ -2,6 +2,10 @@
 name: persistent-memory
 version: 3.0.0
 description: 三层持久内存系统（Markdown + ChromaDB 向量 + NetworkX 知识图）用于跨会话的长期代理回忆。通过自动 OpenClaw 集成进行一命令设置。当代理需要记住会话之间的决策、事实、背景或机构知识时使用。
+description_en: "A three-tier persistent memory system (Markdown + ChromaDB vectors + NetworkX knowledge graph) for long-term agent recall across Session. One command Settings via automatic OpenClaw integration. Used when the agent needs to remember decisions, facts, background, or institutional knowledge between Session."
+description_ar: "نظام ذاكرة ثابتة ثلاثي الطبقات (Markdown + متجهات ChromaDB + الرسم البياني المعرفي لـ NetworkX) لاستدعاء الوكيل على المدى الطويل عبر جلسة. أمر واحد الإعدادات عبر التكامل التلقائي OpenClaw. يُستخدم عندما يحتاج الوكيل إلى تذكر القرارات أو الحقائق أو الخلفية أو المعرفة المؤسسية بين جلسة."
+description_ms: "Sistem memori berterusan tiga lapis (Markdown + vektor ChromaDB + graf pengetahuan NetworkX) untuk ingatan agen jangka panjang merentas Sesi. Integrasi OpenClaw automatik dengan Tetapan satu arahan. Digunakan apabila agen perlu mengingati keputusan, fakta, konteks atau pengetahuan institusi antara Sesi."
+description_vi: "Hệ thống bộ nhớ lưu trữ ba tầng (Markdown + vector ChromaDB + đồ thị tri thức NetworkX) dùng cho hồi tưởng tác nhân dài hạn xuyên Phiên. Triển khai một lệnh qua tích hợp OpenClaw tự động. Dùng khi tác nhân cần ghi nhớ quyết định, sự kiện, bối cảnh hoặc tri thức tổ chức giữa các Phiên."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: error-recovery-automation
 description: 通过自动恢复步骤标准化常见 OpenClaw 错误（网关重新启动、浏览器服务不可用、cron 故障）的处理。当您需要自动检测已知故障模式并进行恢复时使用，从而减少手动干预并提高系统弹性。
+description_en: "Standardizes handling of common OpenClaw errors (gateway restart, browser service unavailable, cron failure) with automated recovery steps. Use when you need to automatically detect and recover from known failure modes, reducing manual intervention and increasing system resiliency."
+description_ar: "توحيد التعامل مع أخطاء OpenClaw الشائعة (إعادة تشغيل البوابة، عدم توفر خدمة المتصفح، فشل cron) من خلال خطوات الاسترداد التلقائية. يُستخدم عندما تحتاج إلى اكتشاف أوضاع الفشل المعروفة والتعافي منها تلقائيًا، مما يقلل من التدخل اليدوي ويزيد من مرونة النظام."
+description_ms: "Seragamkan pengendalian ralat OpenClaw biasa (gerbang dimulakan semula, perkhidmatan pelayar tidak tersedia, kegagalan cron) melalui langkah pemulihan automatik. Gunakan apabila anda perlu mengesan corak kegagalan yang diketahui secara automatik dan memulihkannya, seterusnya mengurangkan campur tangan manual dan meningkatkan keanjalan sistem."
+description_vi: "Chuẩn hóa việc xử lý các lỗi OpenClaw phổ biến (khởi động lại cổng, dịch vụ trình duyệt không khả dụng, lỗi cron) thông qua các bước khôi phục tự động. Sử dụng khi bạn cần tự động phát hiện các mẫu lỗi đã biết và khôi phục, giảm can thiệp thủ công và tăng độ đàn hồi của hệ thống."
 
 ---
 

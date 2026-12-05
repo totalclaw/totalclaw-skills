@@ -2,6 +2,10 @@
 name: knuspr
 description: |
   通过 knuspr-cli 管理 Knuspr.de 上的杂货购物。用于产品搜索、购物车管理、送货时段预订、购物清单、订单历史记录、优惠、收藏夹和膳食建议。当用户提及 Knuspr、杂货、Einkauf、Lebensmittel、Warenkorb、Lieferslot 或购物清单任务时触发。
+description_en: "Manage grocery shopping on Knuspr.de via knuspr-cli. Use for product search, cart management, delivery slot booking, shopping lists, order history, offers, favorites and meal suggestions. Triggers when the user mentions Knuspr, groceries, Einkauf, Lebensmittel, Warenkorb, Lieferslot or shopping list tasks."
+description_ar: "إدارة تسوق البقالة على Knuspr.de عبر knuspr-cli. تُستخدم للبحث عن المنتجات وإدارة سلة التسوق وحجز فترات التوصيل وقوائم التسوق وسجل الطلبات والعروض والمفضلة واقتراحات الوجبات. تُفعّل عند ذكر المستخدم Knuspr أو البقالة أو Einkauf أو Lebensmittel أو Warenkorb أو Lieferslot أو مهام قائمة التسوق."
+description_ms: "Urus beli-belah runcit di Knuspr.de melalui knuspr-cli. Untuk carian produk, pengurusan troli, tempahan slot penghantaran, senarai beli-belah, sejarah pesanan, tawaran, kegemaran dan cadangan hidangan. Dicetuskan apabila pengguna menyebut Knuspr, runcit, Einkauf, Lebensmittel, Warenkorb, Lieferslot atau tugas senarai beli-belah."
+description_vi: "Quản lý mua sắm tạp hóa trên Knuspr.de qua knuspr-cli. Dùng cho tìm kiếm sản phẩm, quản lý giỏ hàng, đặt khung giờ giao hàng, danh sách mua sắm, lịch sử đơn hàng, ưu đãi, mục yêu thích và gợi ý bữa ăn. Kích hoạt khi người dùng nhắc đến Knuspr, tạp hóa, Einkauf, Lebensmittel, Warenkorb, Lieferslot hoặc tác vụ danh sách mua sắm."
 
 ---
 

@@ -2,6 +2,10 @@
 name: office-docs
 description: |
   生成和操作 Office 文档（PDF、DOCX、XLSX、PPTX）以进行专业报告、演示和数据导出。在以下情况下使用：(1) 从文本/图像创建 PDF，(2) 生成 Word 文档，(3) 使用公式创建 Excel 电子表格，(4) 构建 PowerPoint 演示文稿，(5) 从 Office 文档中提取内容。
+description_en: "Generate and manipulate Office documents (PDF, DOCX, XLSX, PPTX) for professional reports, presentations, and data exports. Use when: (1) creating PDFs from text/images, (2) generating Word documents, (3) creating Excel spreadsheets with formulas, (4) building PowerPoint presentations, (5) extracting content from Office documents."
+description_ar: "توليد مستندات Office ومعالجتها (PDF وDOCX وXLSX وPPTX) للتقارير الاحترافية والعروض التقديمية وتصدير البيانات. يُستخدم عندما: (1) إنشاء PDF من نص/صور، (2) توليد مستند Word، (3) إنشاء جدول بيانات Excel بالصيغ، (4) بناء عرض PowerPoint، (5) استخراج المحتوى من مستندات Office."
+description_ms: "Jana dan manipulasi dokumen Office (PDF, DOCX, XLSX, PPTX) untuk laporan profesional, pembentangan dan eksport data. Gunakan apabila: (1) mencipta PDF daripada teks/imej, (2) menjana dokumen Word, (3) mencipta hamparan Excel dengan formula, (4) membina pembentangan PowerPoint, (5) mengekstrak kandungan daripada dokumen Office."
+description_vi: "Tạo và thao tác tài liệu Office (PDF, DOCX, XLSX, PPTX) để báo cáo chuyên nghiệp, thuyết trình và xuất dữ liệu. Dùng trong các trường hợp: (1) tạo PDF từ văn bản/hình ảnh, (2) tạo tài liệu Word, (3) tạo bảng tính Excel có công thức, (4) xây dựng bài thuyết trình PowerPoint, (5) trích xuất nội dung từ tài liệu Office."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: parenting-psychology
 description: 0-18 岁的情感和发展育儿指导。当某人正在与儿童行为作斗争、需要适合年龄的期望、想要有效的管教策略或因养育而不知所措时使用。
+description_en: "Emotional and developmental parenting guidance for ages 0-18. Use when someone is struggling with child behavior, needs age-appropriate expectations, wants effective discipline strategies, or is overwhelmed by parenting."
+description_ar: "إرشادات الأبوة والأمومة العاطفية والتنموية للأعمار من 0 إلى 18 عامًا. يُستخدم عندما يعاني شخص ما من سلوك الطفل، أو يحتاج إلى توقعات مناسبة لعمره، أو يريد استراتيجيات انضباط فعالة، أو غارقًا في تربية الأبناء."
+description_ms: "Panduan keibubapaan emosi dan perkembangan untuk usia 0-18 tahun. Gunakan apabila seseorang bergelut dengan tingkah laku kanak-kanak, memerlukan jangkaan sesuai umur, mahukan strategi disiplin yang berkesan atau berasa terbeban dengan penjagaan anak."
+description_vi: "Hướng dẫn nuôi dạy con về cảm xúc và phát triển cho trẻ 0-18 tuổi. Dùng khi ai đó đang vật lộn với hành vi của trẻ, cần kỳ vọng phù hợp độ tuổi, muốn chiến lược kỷ luật hiệu quả hoặc bị choáng ngợp vì việc nuôi con."
 metadata:
   category: life
   tagline: >-

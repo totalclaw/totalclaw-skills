@@ -6,6 +6,10 @@ description: |
   生成结构化威胁模型 + 合规报告的 10 检查框架
   在安全、治理和欧盟人工智能法案方面获得红色/琥珀色/绿色评级
   准备域。专为 2026 年 8 月欧盟人工智能法案截止日期而设计。
+description_en: "Comprehensive compliance and security self-assessment for AI agents. A 10-check framework that generates a structured threat model + compliance report. Get red/amber/green ratings on security, governance, and the EU AI Act. Ready domain. Designed for the August 2026 EU AI Act deadline."
+description_ar: "تقييم ذاتي شامل للامتثال والأمان لوكلاء الذكاء الاصطناعي. إطار من 10 فحوصات يولّد نموذج تهديد منظمًا + تقرير امتثال بتقييمات أحمر/كهرماني/أخضر في الأمان والحوكمة وقانون الذكاء الاصطناعي الأوروبي، جاهز للنطاقات. مصمم للموعد النهائي لقانون الذكاء الاصطناعي الأوروبي في أغسطس 2026."
+description_ms: "Penilaian kendiri pematuhan dan keselamatan menyeluruh untuk agen AI. Menjana model ancaman berstruktur + rangka kerja 10 semakan untuk laporan pematuhan. Mendapat penarafan merah/amber/hijau dalam keselamatan, tadbir urus dan Akta AI EU. Domain kesediaan. Direka untuk tarikh akhir Akta AI EU Ogos 2026."
+description_vi: "Đánh giá toàn diện về tuân thủ và bảo mật của tác nhân AI. Khung 10 bước kiểm tra để tạo mô hình mối đe dọa có cấu trúc + báo cáo tuân thủ. Nhận xếp hạng Đỏ/Hổ phách/Xanh về bảo mật, quản trị và Đạo luật AI của EU. Miền chuẩn bị. Được thiết kế cho thời hạn Đạo luật AI của EU vào tháng 8 năm 2026."
 author:
   name: Justin Roosch
   url: https://github.com/roosch269

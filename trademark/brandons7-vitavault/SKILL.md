@@ -1,6 +1,10 @@
 ---
 name: vitavault
 description: VitaVault iOS 应用程序集成 - 将 Apple 健康数据直接同步到您的 AI 代理。自动设置 Webhook、令牌生成和 HTTPS 公开。适用于任何 iPhone，无需 Mac。
+description_en: "VitaVault iOS App Integration - Sync Apple Health data directly to your AI agent. Automatic Settings webhook, token generation and HTTPS exposure. Works with any iPhone, no Mac required."
+description_ar: "تكامل تطبيق VitaVault iOS - مزامنة بيانات Apple Health مباشرة مع وكيل الذكاء الاصطناعي الخاص بك. الإعداد التلقائي لخطاف الويب وإنشاء الرمز المميز والإتاحة عبر HTTPS. يعمل مع أي جهاز iPhone، ولا يحتاج إلى جهاز Mac."
+description_ms: "Integrasi aplikasi VitaVault iOS - segerakkan data Apple Health terus ke ejen AI anda. Tetapan Webhook automatik, penjanaan token dan HTTPS awam. Berfungsi pada mana-mana iPhone, tanpa perlu Mac."
+description_vi: "Tích hợp ứng dụng VitaVault iOS - đồng bộ dữ liệu Apple Health trực tiếp vào AI agent của bạn. Tự động Cài đặt Webhook, tạo token và HTTPS công khai. Dùng được trên mọi iPhone, không cần Mac."
 license: Apache-2.0
 compatibility: Any OpenClaw agent. Pairs with VitaVault iOS app (free on App Store).
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: noticias-cangrejo
 description: 从 GNews 中获取并总结任何用户提供的主题的最新新闻文章，然后生成包含日期、问候语和热门链接的 Markdown 摘要。
+description_en: "Gets and summarizes the latest news articles from GNews on any user-supplied topic, then generates a Markdown summary containing the date, greeting, and popular links."
+description_ar: "الحصول على أحدث المقالات الإخبارية من GNews وتلخيصها حول أي موضوع يقدمه المستخدم، ثم إنشاء ملخص Markdown يحتوي على التاريخ والترحيب والارتباطات الشائعة."
+description_ms: "Dapatkan dan ringkaskan artikel berita terkini daripada GNews untuk mana-mana topik yang diberikan pengguna, kemudian jana ringkasan Markdown yang mengandungi tarikh, sapaan dan pautan popular."
+description_vi: "Lấy và tóm tắt các bài báo mới nhất về bất kỳ chủ đề nào do người dùng cung cấp từ GNews, sau đó tạo bản tóm tắt Markdown bao gồm ngày, lời chào và các liên kết hàng đầu."
 homepage: https://gnews.io/
 metadata: {"clawdbot":{"emoji":"🦀","requires":{"env":["GNEWS_API_KEY"]}}}
 ---

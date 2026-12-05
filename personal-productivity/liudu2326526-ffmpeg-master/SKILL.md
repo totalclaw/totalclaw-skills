@@ -2,6 +2,10 @@
 name: ffmpeg-master
 version: 1.0.0
 description: 在执行视频/音频处理任务时使用，包括使用 FFmpeg 进行转码、过滤、流式传输、元数据操作或复杂的过滤图操作。
+description_en: "Use when performing video/audio processing tasks, including transcoding, filtering, streaming, metadata manipulation, or complex filter graph manipulation using FFmpeg."
+description_ar: "يُستخدم عند تنفيذ مهام معالجة الفيديو/الصوت، بما في ذلك تحويل الترميز أو التصفية أو التدفق أو معالجة بيانات التعريف أو معالجة الرسم البياني للمرشح المعقد باستخدام FFmpeg."
+description_ms: "Gunakan semasa menjalankan tugasan pemprosesan video/audio, termasuk transkod, penapisan, penstriman, manipulasi metadata atau operasi graf penapis kompleks menggunakan FFmpeg."
+description_vi: "Dùng khi thực hiện tác vụ xử lý video/âm thanh, bao gồm chuyển mã, lọc, truyền phát, thao tác siêu dữ liệu hoặc thao tác đồ thị lọc phức tạp bằng FFmpeg."
 triggers:
   - ffmpeg
   - ffprobe

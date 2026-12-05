@@ -1,6 +1,10 @@
 ---
 name: agent-traffic-analyzer
 description: 分析和可视化 OpenClaw 代理之间的通信模式，以识别瓶颈并提出优化策略。
+description_en: "Analyze and visualize communication patterns between OpenClaw agents to identify bottlenecks and propose optimization strategies."
+description_ar: "تحليل وتصور أنماط الاتصال بين وكلاء OpenClaw لتحديد الاختناقات واقتراح استراتيجيات التحسين."
+description_ms: "Analisis dan visualisasikan corak komunikasi antara ejen OpenClaw untuk mengenal pasti kesesakan dan cadangkan strategi pengoptimuman."
+description_vi: "Phân tích và trực quan hóa các mẫu giao tiếp giữa các tác nhân OpenClaw để xác định điểm nghẽn và đề xuất chiến lược tối ưu hóa."
 version: 1.0.0
 triggers:
   - "analyze agent communication patterns"

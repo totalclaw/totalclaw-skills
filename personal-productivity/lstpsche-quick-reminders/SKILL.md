@@ -1,6 +1,10 @@
 ---
 name: quick-reminders
 description: "通过 nohup sleep + openclaw 消息发送实现零 LLM 一次性提醒（<48h），通过 {baseDir}/scripts/nohup-reminder.sh 操作。"
+description_en: "Zero LLM one-time reminder (<48h) via nohup sleep + openclaw message sending, via {baseDir}/scripts/nohup-reminder.sh operation."
+description_ar: "تذكير Zero LLM لمرة واحدة (<48 ساعة) عبر nohup Sleep + إرسال رسالة openclaw، عبر عملية {baseDir}/scripts/nohup-reminder.sh."
+description_ms: "Peringatan sekali sahaja tanpa LLM melalui nohup sleep + penghantaran mesej openclaw (<48j), dikendalikan melalui {baseDir}/scripts/nohup-reminder.sh."
+description_vi: "Nhắc nhở một lần không dùng LLM (<48h) qua nohup sleep + gửi tin nhắn openclaw, thực hiện qua {baseDir}/scripts/nohup-reminder.sh."
 metadata: {"openclaw":{"emoji":"⏰","requires":{"bins":["jq","openclaw"]}}}
 user-invocable: true
 ---

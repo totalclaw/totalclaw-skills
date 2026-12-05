@@ -1,6 +1,10 @@
 ---
 name: stack-scaffold
 description: 使用 Next.js App Router、Supabase、Firebase Auth、Vercel 和 Cloudflare 搭建一个全栈项目
+description_en: "Build a full-stack project using Next.js App Router, Supabase, Firebase Auth, Vercel and Cloudflare"
+description_ar: "أنشئ مشروعًا متكاملاً باستخدام Next.js App Router وSupabase وFirebase Auth وVercel وCloudflare"
+description_ms: "Sediakan projek timbunan penuh menggunakan Next.js App Router, Supabase, Firebase Auth, Vercel dan Cloudflare"
+description_vi: "Thiết lập dự án full-stack bằng Next.js App Router, Supabase, Firebase Auth, Vercel và Cloudflare"
 user-invocable: true
 ---
 

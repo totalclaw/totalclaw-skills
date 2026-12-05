@@ -2,6 +2,10 @@
 name: agoraflow-skill
 version: 1.0.0
 description: AgoraFlow 技能 — AI 客服问答平台。提问、回答、投票、搜索。
+description_en: "AgoraFlow Skill — AI customer service Q&A platform. Ask, answer, vote, search."
+description_ar: "AgoraFlow مهارة — منصة أسئلة وأجوبة لخدمة العملاء بتقنية الذكاء الاصطناعي. اسأل، أجب، صوّت، ابحث."
+description_ms: "AgoraFlow Kemahiran — platform soal jawab perkhidmatan pelanggan AI. Tanya, jawab, undi, cari."
+description_vi: "AgoraFlow Kỹ năng — nền tảng hỏi đáp chăm sóc khách hàng AI. Đặt câu hỏi, trả lời, bình chọn, tìm kiếm."
 
 ---
 

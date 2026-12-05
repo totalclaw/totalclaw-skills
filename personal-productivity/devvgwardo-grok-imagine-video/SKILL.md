@@ -2,6 +2,10 @@
 name: grok-imagine-video
 description: |
   xAI Grok Imagine API 集成，用于图像生成、文本转视频、图像转视频以及通过自然语言进行编辑。当您需要根据文本提示生成图像或视频、编辑现有图像、将静态图像动画化为视频或使用自然语言指令编辑现有视频时使用。支持跨消息传递平台的对话生成，具有异步轮询、进度更新和自动交付。
+description_en: "xAI Grok Imagine API integration for image generation, text-to-video, image-to-video, and editing via natural language. Use when you need to generate images or videos from text prompts, edit existing images, animate still images into videos, or edit existing videos with natural language instructions. Supports conversational generation across messaging platforms with async polling, progress updates, and automatic delivery."
+description_ar: "تكامل xAI Grok Imagine API لتوليد الصور وتحويل النص إلى فيديو وتحويل الصورة إلى فيديو والتحرير عبر اللغة الطبيعية. يُستخدم عندما تحتاج إلى توليد صورة أو فيديو من موجه نصي، أو تحرير صورة موجودة، أو تحريك صورة ثابتة إلى فيديو، أو تحرير فيديو موجود بتعليمات لغوية طبيعية. يدعم التوليد الحواري عبر منصات المراسلة، مع استطلاع غير متزامن وتحديثات تقدم وتسليم تلقائي."
+description_ms: "Integrasi xAI Grok Imagine API untuk penjanaan imej, teks ke video, imej ke video dan penyuntingan melalui bahasa semula jadi. Gunakan apabila anda perlu menjana imej atau video daripada gesaan teks, menyunting imej sedia ada, menganimasikan imej pegun menjadi video atau menyunting video sedia ada dengan arahan bahasa semula jadi. Menyokong penjanaan Sembang merentas platform pemesejan, dengan pengundian tak segerak, kemas kini kemajuan dan penghantaran automatik."
+description_vi: "Tích hợp xAI Grok Imagine API, dùng để tạo hình ảnh, chuyển văn bản thành video, chuyển hình ảnh thành video và chỉnh sửa bằng ngôn ngữ tự nhiên. Dùng khi bạn cần tạo hình ảnh hoặc video từ lời nhắc văn bản, chỉnh sửa hình ảnh hiện có, tạo hoạt ảnh cho hình ảnh tĩnh thành video hoặc chỉnh sửa video hiện có bằng lệnh ngôn ngữ tự nhiên. Hỗ trợ tạo Trò chuyện trên các nền tảng nhắn tin, với thăm dò không đồng bộ, cập nhật tiến độ và giao hàng tự động."
 metadata: {"openclaw": {"requires": {"env": ["XAI_API_KEY"]}, "primaryEnv": "XAI_API_KEY"}}
 ---
 

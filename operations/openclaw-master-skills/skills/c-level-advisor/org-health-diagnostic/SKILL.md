@@ -1,6 +1,10 @@
 ---
 name: "org-health-diagnostic"
 description: "Cross-functional organizational health check combining signals from all C-suite roles. Scores 8 dimensions on a traffic-light scale with drill-down recommendations. Use when assessing overall company health, preparing for board reviews, identifying at-risk functions, or when user mentions org health, health check, or health dashboard."
+description_zh: "跨职能组织健康检查，汇集所有高管角色的信号。以红绿灯等级对8个维度进行评分，并提供下钻建议。适用于评估整体公司健康、准备董事会审查、识别高风险职能，或当用户提到组织健康、健康检查或健康仪表盘时。"
+description_ar: "فحص صحة تنظيمية متعدد الوظائف يجمع الإشارات من جميع أدوار الإدارة العليا. يقيّم 8 أبعاد على مقياس إشارات المرور مع توصيات تفصيلية. يُستخدم عند تقييم الصحة العامة للشركة أو التحضير لمراجعات مجلس الإدارة أو تحديد الوظائف المعرضة للخطر، أو عندما يذكر المستخدم صحة المؤسسة أو فحص الصحة أو لوحة الصحة."
+description_ms: "Pemeriksaan kesihatan organisasi merentas fungsi yang menggabungkan isyarat daripada semua peranan C-suite. Menilai 8 dimensi pada skala lampu isyarat dengan cadangan terperinci. Gunakan apabila menilai kesihatan keseluruhan syarikat, bersedia untuk semakan lembaga, mengenal pasti fungsi berisiko, atau apabila pengguna menyebut kesihatan organisasi, pemeriksaan kesihatan atau papan pemuka kesihatan."
+description_vi: "Kiểm tra sức khỏe tổ chức liên chức năng kết hợp tín hiệu từ mọi vai trò C-suite. Chấm điểm 8 chiều theo thang đèn giao thông kèm khuyến nghị chi tiết. Dùng khi đánh giá sức khỏe tổng thể công ty, chuẩn bị đánh giá hội đồng, xác định chức năng có rủi ro, hoặc khi người dùng nhắc đến sức khỏe tổ chức, kiểm tra sức khỏe hoặc bảng điều khiển sức khỏe."
 license: MIT
 metadata:
   version: 1.0.0

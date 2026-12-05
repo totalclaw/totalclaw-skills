@@ -2,6 +2,10 @@
 name: photo-captions
 description: |
   为摄影生成平台调整的社交媒体标题。当用户分享照片并需要发布说明时使用。触发分享带有地点、相机、镜头、胶片、主题等背景的照片，或请求字幕/帖子。支持 Instagram、Flickr、X/Twitter、Glass、Tumblr、Threads、Bluesky、500px、Reddit、Facebook、VSCO、Pinterest 和 Substack。
+description_en: "Generate platform-tailored social media captions for photography. Use when users share photos and need post descriptions. Triggers on sharing photos with context such as location, camera, lens, film, subject, or requests for captions/posts. Supports Instagram, Flickr, X/Twitter, Glass, Tumblr, Threads, Bluesky, 500px, Reddit, Facebook, VSCO, Pinterest, and Substack."
+description_ar: "توليد تسميات توضيحية لوسائل التواصل الاجتماعي مكيّفة للمنصات لتصوير الصور. يُستخدم عندما يشارك المستخدم صورة ويحتاج إلى وصف للنشر. المحفزات: مشاركة صورة مع سياق الموقع، الكاميرا، العدسة، الفيلم، الموضوع، أو طلب تسمية توضيحية/منشور. يدعم Instagram وFlickr وX/Twitter وGlass وTumblr وThreads وBluesky و500px وReddit وFacebook وVSCO وPinterest وSubstack."
+description_ms: "Hasilkan kapsyen media sosial yang disesuaikan dengan platform untuk fotografi. Gunakan apabila pengguna berkongsi foto dan memerlukan kapsyen siaran. Pencetus perkongsian foto dengan konteks seperti lokasi, kamera, lensa, filem, subjek, atau permintaan kapsyen/siaran. Menyokong Instagram, Flickr, X/Twitter, Glass, Tumblr, Threads, Bluesky, 500px, Reddit, Facebook, VSCO, Pinterest dan Substack."
+description_vi: "Tạo chú thích mạng xã hội điều chỉnh theo nền tảng cho nhiếp ảnh. Sử dụng khi người dùng chia sẻ ảnh và cần chú thích đăng bài. Kích hoạt khi chia sẻ ảnh có bối cảnh như địa điểm, máy ảnh, ống kính, phim, chủ đề, hoặc yêu cầu chú thích/bài đăng. Hỗ trợ Instagram, Flickr, X/Twitter, Glass, Tumblr, Threads, Bluesky, 500px, Reddit, Facebook, VSCO, Pinterest và Substack."
 
 ---
 

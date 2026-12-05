@@ -2,6 +2,10 @@
 name: Forge
 description: |
   自主质量工程群，通过持续的行为验证、详尽的端到端测试和自我修复修复循环来打造可投入生产的代码。将 DDD+ADR+TDD 方法与 BDD/Gherkin 规范、7 个质量门、缺陷预测、混沌测试和跨上下文依赖感知相结合。与架构无关——适用于单体、微服务、模块化单体和任何有界上下文拓扑。
+description_en: "Autonomous Quality Engineering Group that builds production-ready code through continuous behavior verification, exhaustive end-to-end testing, and self-healing repair loops. Combines DDD+ADR+TDD methodology with BDD/Gherkin specifications, 7 quality gates, defect prediction, chaos testing, and cross-context dependency awareness. Architecture-agnostic—works with monoliths, microservices, modular monoliths, and any bounded context topology."
+description_ar: "مجموعة هندسة الجودة المستقلة، لبناء كود جاهز للإنتاج عبر التحقق السلوكي المستمر، والاختبارات الشاملة من طرف إلى طرف، وحلقات إصلاح ذاتي. تجمع بين منهجية DDD+ADR+TDD ومواصفات BDD/Gherkin، و7 بوابات جودة، والتنبؤ بالعيوب، واختبار الفوضى، والوعي بالاعتماديات عبر السياقات. مستقلة عن البنية - تنطبق على التطبيقات الأحادية والخدمات المصغرة والتطبيقات الأحادية المعيارية وأي طوبولوجيا سياقات محددة."
+description_ms: "Kumpulan kejuruteraan kualiti autonomi, membina kod sedia produksi melalui pengesahan tingkah laku berterusan, ujian hujung-ke-hujung menyeluruh dan gelung pembaikan kendiri. Menggabungkan pendekatan DDD+ADR+TDD dengan spesifikasi BDD/Gherkin, 7 gerbang kualiti, ramalan kecacatan, ujian chaos dan kesedaran kebergantungan merentas konteks. Tidak bergantung pada seni bina - sesuai untuk monolit, mikroservis, monolit modular dan mana-mana topologi konteks terbatas."
+description_vi: "Nhóm kỹ thuật chất lượng tự chủ, tạo mã sẵn sàng cho sản xuất thông qua xác thực hành vi liên tục, kiểm thử đầu-cuối toàn diện và vòng lặp sửa lỗi tự phục hồi. Kết hợp phương pháp DDD+ADR+TDD với đặc tả BDD/Gherkin, 7 cổng chất lượng, dự đoán khiếm khuyết, kiểm thử hỗn loạn và nhận thức phụ thuộc xuyên ngữ cảnh. Độc lập kiến trúc - phù hợp với monolith, microservices, monolith mô-đun và mọi cấu trúc ngữ cảnh giới hạn."
 
 ---
 

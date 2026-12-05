@@ -1,6 +1,10 @@
 ---
 name: afrexai-career-accelerator
 description: 完整的职业加速系统——从自我评估到offer谈判。涵盖职业策略、求职操作、简历优化、面试准备、薪资谈判、职业转型和长期成长规划。适用于任何角色、任何级别、任何行业。
+description_en: "A complete career acceleration system - from self-assessment to offer negotiation. Covers career strategies, job search operations, resume optimization, interview preparation, salary negotiation, career transition and long-term growth planning. Applicable to any Role, any level, any industry."
+description_ar: "نظام متكامل للتسريع الوظيفي - بدءًا من التقييم الذاتي وحتى التفاوض على العرض. يغطي الاستراتيجيات المهنية، وعمليات البحث عن عمل، وتحسين السيرة الذاتية، والتحضير للمقابلات، والتفاوض على الراتب، والانتقال الوظيفي، وتخطيط النمو على المدى الطويل. ينطبق على أي دور، أي مستوى، أي صناعة."
+description_ms: "Sistem pecutan kerjaya lengkap — daripada penilaian kendiri hingga rundingan tawaran. Merangkumi strategi kerjaya, operasi pencarian kerja, pengoptimuman resume, persediaan temu duga, rundingan gaji, peralihan kerjaya dan perancangan pertumbuhan jangka panjang. Sesuai untuk mana-mana Peranan, mana-mana peringkat, mana-mana industri."
+description_vi: "Hệ thống tăng tốc sự nghiệp hoàn chỉnh — từ tự đánh giá đến đàm phán offer. Bao gồm chiến lược sự nghiệp, thao tác tìm việc, tối ưu CV, chuẩn bị phỏng vấn, đàm phán lương, chuyển đổi nghề nghiệp và lập kế hoạch phát triển dài hạn. Áp dụng cho mọi Vai trò, mọi cấp độ, mọi ngành."
 metadata: {"clawdbot":{"emoji":"🚀"}}
 ---
 

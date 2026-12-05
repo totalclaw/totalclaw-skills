@@ -2,6 +2,10 @@
 name: openserv-client
 description: |
   使用 @openserv-labs/client 管理 OpenServ 平台上的代理、工作流程、触发器和任务的完整指南。涵盖配置、身份验证、x402 支付、ERC-8004 链上身份和完整的平台 API。重要信息 - 请务必阅读此技能旁边的配套技能 openserv-agent-sdk，因为构建任何代理都需要这两个包。阅读 Reference.md 以获取完整的 API 参考。
+description_en: "Complete guide to managing agents, workflows, triggers, and tasks on the OpenServ platform using @openserv-labs/client. Covers configuration, authentication, x402 payments, ERC-8004 on-chain identity, and the full platform API. Important - be sure to read the companion skill openserv-agent-sdk next to this skill, as both packages are required to build any agent. Read Reference.md for the full API reference."
+description_ar: "دليل شامل لإدارة الوكلاء وسير العمل والمحفزات والمهام على منصة OpenServ باستخدام @openserv-labs/client. يغطي الإعداد والمصادقة ومدفوعات x402 والهوية على السلسلة ERC-8004 و API الكامل للمنصة. معلومات مهمة - تأكد من قراءة المهارة المرافقة openserv-agent-sdk بجانب هذه المهارة، لأن بناء أي وكيل يتطلب هاتين الحزمتين. اقرأ Reference.md للحصول على مرجع API الكامل."
+description_ms: "Panduan lengkap untuk mengurus ejen, aliran kerja, pencetus dan tugasan di platform OpenServ menggunakan @openserv-labs/client. Merangkumi konfigurasi, pengesahan identiti, pembayaran x402, identiti rantaian ERC-8004 dan rujukan platform penuh. Maklumat penting - pastikan anda membaca SDK pendamping openserv-agent-sdk di sebelah dokumen ini kerana kedua-dua pakej diperlukan untuk membina mana-mana ejen. Baca Reference.md untuk rujukan penuh."
+description_vi: "Hướng dẫn đầy đủ về cách sử dụng @openserv-labs/client để quản lý agent, quy trình, trigger và tác vụ trên nền tảng OpenServ. Bao gồm cấu hình, xác thực, thanh toán x402, danh tính on-chain ERC-8004 và toàn bộ nền tảng. Thông tin quan trọng - hãy nhớ đọc tệp openserv-agent-sdk đi kèm bên cạnh tệp này, vì việc xây dựng bất kỳ agent nào đều cần cả hai gói. Đọc Reference.md để có tài liệu tham khảo đầy đủ."
 
 ---
 

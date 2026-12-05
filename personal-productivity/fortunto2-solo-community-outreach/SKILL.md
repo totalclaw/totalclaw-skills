@@ -2,6 +2,13 @@
 name: solo-community-outreach
 description: |
   查找相关的 Reddit、HN 和 ProductHunt 主题，并通过启动清单起草价值优先的社区回复。当用户说“查找社区”、​​​​“草稿推广”、“Reddit 促销”、“ProductHunt 发布”或“社区营销”时使用。请勿用于社交媒体帖子（使用 /content-gen）或视频脚本（使用 /video-promo）。
+description_en: >-
+  Find relevant Reddit, HN, and ProductHunt threads and draft value-first community replies with a launch checklist. Use when users say "find communities", "draft promotion", "Reddit promotion", "ProductHunt launch", or "community marketing". Do not use for social media posts (use /content-gen) or video scripts (use /video-promo).
+description_ar: "العثور على مواضيع ذات صلة على Reddit وHN وProductHunt، وصياغة ردود مجتمعية تضع القيمة أولًا عبر قائمة إطلاق. يُستخدم عندما يقول المستخدم «ابحث عن مجتمع»، أو «مسودة ترويج»، أو «ترويج Reddit»، أو «إطلاق ProductHunt»، أو «تسويق مجتمعي». لا يُستخدم لمنشورات وسائل التواصل (استخدم /content-gen) أو نصوص الفيديو (استخدم /video-promo)."
+description_ms: >-
+  Cari topik Reddit, HN dan ProductHunt yang berkaitan, dan rangka balasan komuniti yang mengutamakan nilai melalui senarai semak pelancaran. Gunakan apabila pengguna berkata "cari komuniti", "draf promosi", "promosi Reddit", "pelancaran ProductHunt" atau "pemasaran komuniti". Jangan gunakan untuk siaran media sosial (gunakan /content-gen) atau skrip video (gunakan /video-promo).
+description_vi: >-
+  Tìm các chủ đề Reddit, HN và ProductHunt liên quan, rồi soạn thảo phản hồi cộng đồng ưu tiên giá trị thông qua danh sách kiểm tra ra mắt. Sử dụng khi người dùng nói "tìm cộng đồng", "soạn thảo quảng bá", "quảng bá Reddit", "ra mắt ProductHunt" hoặc "tiếp thị cộng đồng". Không dùng cho bài đăng mạng xã hội (dùng /content-gen) hoặc kịch bản video (dùng /video-promo).
 license: MIT
 metadata:
   author: fortunto2

@@ -2,6 +2,10 @@
 name: show-booking
 description: |
   预订显示通过电子邮件发送或粘贴的列表详细信息的旅游的房地产，包括提取列表数据、准备出站呼叫作业、协调呼叫子代理、创建日历邀请和返回确认。当用户要求预订一个或多个房产的看房、协调客户的首选窗口或自动进行办公室呼叫而不是手动 BrokerBay 登录流程时使用。
+description_en: "Real estate for tours where bookings show listing details sent via email or pasted in, including extracting listing data, preparing outbound call jobs, coordinating call sub-agents, creating calendar invites, and returning confirmations. Use when the user asks to book showings for one or more properties, coordinate a client's preferred windows, or automate office calls instead of the manual BrokerBay login flow."
+description_ar: "عقارات للسياحة تحجز العروض التي تُرسل تفاصيل قوائمها عبر البريد الإلكتروني أو تُلصق، بما في ذلك استخراج بيانات القوائم، وإعداد مهام الاتصال الصادرة، وتنسيق الوكلاء الفرعيين للاتصال، وإنشاء دعوات التقويم، وإرجاع التأكيد. استخدمه عندما يطلب المستخدم حجز معاينات لواحد أو أكثر من العقارات، أو تنسيق النوافذ المفضلة للعملاء، أو أتمتة الاتصالات المكتبية بدلًا من عملية تسجيل الدخول اليدوية إلى BrokerBay."
+description_ms: "Tempah hartanah pelancongan yang butirannya ditunjukkan melalui senarai yang dihantar atau ditampal melalui e-mel, termasuk mengekstrak data senarai, menyediakan kerja panggilan keluar, menyelaras sub-ejen panggilan, mencipta jemputan kalendar dan memulangkan pengesahan. Gunakan apabila pengguna meminta untuk menempah lawatan untuk satu atau lebih hartanah, menyelaras tetingkap pilihan pelanggan atau membuat panggilan pejabat secara automatik dan bukannya proses log masuk BrokerBay manual."
+description_vi: "Đặt và hiển thị thông tin chi tiết bất động sản du lịch được gửi qua email hoặc dán vào danh sách, bao gồm trích xuất dữ liệu danh sách, chuẩn bị công việc gọi đi, điều phối đại lý gọi phụ, tạo lời mời lịch và trả về xác nhận. Sử dụng khi người dùng yêu cầu đặt lịch xem một hoặc nhiều bất động sản, điều phối khung giờ ưu tiên của khách hàng hoặc tự động thực hiện cuộc gọi văn phòng thay vì quy trình đăng nhập BrokerBay thủ công."
 
 ---
 

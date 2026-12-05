@@ -1,6 +1,10 @@
 ---
 name: jellyseerr
 description: 通过 Jellyserr 请求电影和电视节目。当用户想要将媒体添加到其 Plex/Jellyfin 服务器、搜索内容可用性或管理媒体请求时使用。
+description_en: "Request movies and TV shows with Jellyserr. Used when users want to add media to their Plex/Jellyfin server, search for content availability, or manage media requests."
+description_ar: "طلب الأفلام والبرامج التلفزيونية مع Jellyserr. يُستخدم عندما يرغب المستخدمون في إضافة الوسائط إلى خادم Plex/Jellyfin الخاص بهم، أو البحث عن توفر المحتوى، أو إدارة طلبات الوسائط."
+description_ms: "Minta filem dan rancangan TV melalui Jellyserr. Digunakan apabila pengguna ingin menambah media ke pelayan Plex/Jellyfin mereka, menyemak ketersediaan kandungan atau mengurus permintaan media."
+description_vi: "Yêu cầu phim và chương trình TV qua Jellyserr. Dùng khi người dùng muốn thêm phương tiện vào máy chủ Plex/Jellyfin, tìm kiếm nội dung có sẵn hoặc quản lý yêu cầu phương tiện."
 
 ---
 

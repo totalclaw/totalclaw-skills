@@ -1,6 +1,10 @@
 ---
 name: remove-analytics
 description: 从项目中安全删除 Google Analytics。清理所有跟踪代码、依赖项和环境变量。
+description_en: "Safely remove Google Analytics from your project. Clean all tracking code, dependencies and environment variables."
+description_ar: "قم بإزالة Google Analytics بأمان من مشروعك. تنظيف جميع أكواد التتبع والتبعيات ومتغيرات البيئة."
+description_ms: "Padam Google Analytics daripada projek dengan selamat. Bersihkan semua kod penjejakan, kebergantungan dan pemboleh ubah persekitaran."
+description_vi: "Xóa an toàn Google Analytics khỏi dự án. Dọn dẹp toàn bộ mã theo dõi, phần phụ thuộc và biến môi trường."
 disable-model-invocation: true
 ---
 

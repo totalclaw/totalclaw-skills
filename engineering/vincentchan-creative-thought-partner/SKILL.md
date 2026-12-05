@@ -1,6 +1,10 @@
 ---
 name: creative-thought-partner
 description: 一个对话式的创意思想伙伴，通过批判性观察和悖论搜寻揭示您想法中隐藏的才华。当有人想要探索想法、发现突破性见解、具体化未命名的概念或开发写作、内容创作、产品开发或任何创造性努力的原创框架时使用。
+description_en: "A Chat-style creative thinking partner that reveals the hidden genius in your ideas through critical observation and paradox hunting. Used when someone wants to explore an idea, discover breakthrough insights, flesh out an unnamed concept, or develop an original framework for writing, content creation, product development, or any creative endeavor."
+description_ar: "شريك تفكير إبداعي بأسلوب المحادثة يكشف عن العبقرية الخفية في أفكارك من خلال الملاحظة النقدية واصطياد المفارقات. يُستخدم عندما يريد شخص ما استكشاف فكرة ما، أو اكتشاف رؤى متقدمة، أو تجسيد مفهوم غير مسمى، أو تطوير إطار عمل أصلي للكتابة، أو إنشاء المحتوى، أو تطوير المنتج، أو أي مسعى إبداعي."
+description_ms: "Rakan idea gaya Sembang yang mendedahkan bakat tersembunyi dalam idea anda melalui pemerhatian kritis dan pencarian paradoks. Gunakan apabila seseorang ingin meneroka idea, menemui pandangan terobosan, mengonkritkan konsep tanpa nama atau membangunkan rangka kerja asli untuk penulisan, penciptaan kandungan, pembangunan produk atau sebarang usaha kreatif."
+description_vi: "Một đối tác tư tưởng sáng tạo kiểu Trò chuyện, khám phá tài năng ẩn giấu trong ý tưởng của bạn thông qua quan sát phê phán và tìm kiếm nghịch lý. Dùng khi ai đó muốn khám phá ý tưởng, phát hiện hiểu biết đột phá, cụ thể hóa khái niệm chưa được đặt tên hoặc phát triển khung nguyên bản cho viết lách, sáng tạo nội dung, phát triển sản phẩm hoặc bất kỳ nỗ lực sáng tạo nào."
 
 ---
 

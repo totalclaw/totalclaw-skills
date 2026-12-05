@@ -1,6 +1,14 @@
 ---
 name: soul-framework
 description: 为人工智能代理提供一致、深刻和固执己见的个性的蓝图。教代理阅读 SOUL.md，保持关系的长期记忆，并摆脱“通用帮助助手”模式。
+description_en: >-
+  A blueprint for giving AI agents a consistent, deep, and opinionated personality. Teach agents to read SOUL.md, maintain long-term relationships Memory, and get out of "generic help assistant" mode.
+description_ar: >-
+  مخطط لمنح عملاء الذكاء الاصطناعي شخصية متسقة وعميقة وعنيدة. قم بتعليم الوكلاء قراءة SOUL.md، والحفاظ على ذاكرة طويلة الأمد للعلاقات، والخروج من وضع "مساعد المساعدة العامة".
+description_ms: >-
+  Cetak biru untuk personaliti yang konsisten, mendalam dan berpendirian tegas bagi ejen AI. Ajar ejen membaca SOUL.md, mengekalkan Memori jangka panjang hubungan dan keluar daripada mod "pembantu serba boleh".
+description_vi: >-
+  Bản thiết kế cho tính cách nhất quán, sâu sắc và có quan điểm của đại lý AI. Dạy đại lý đọc SOUL.md, duy trì Bộ nhớ dài hạn của mối quan hệ và thoát khỏi mô hình "trợ lý trợ giúp chung".
 
 ---
 

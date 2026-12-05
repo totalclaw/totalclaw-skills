@@ -1,6 +1,10 @@
 ---
 name: emblem-ai-agent-wallet
 description: Connect to EmblemVault and manage crypto wallets via Emblem AI - Agent Hustle. Supports Solana, Ethereum, Base, BSC, Polygon, Hedera, and Bitcoin. Use when the user wants to trade crypto, check balances, swap tokens, or interact with blockchain wallets.
+description_zh: "通过 Emblem AI - Agent Hustle 连接 EmblemVault 并管理加密钱包。支持 Solana、Ethereum、Base、BSC、Polygon、Hedera 和 Bitcoin。当用户想要交易加密货币、查询余额、兑换代币或与区块链钱包交互时使用。"
+description_ar: "اتصل بـ EmblemVault وأدر محافظ العملات المشفرة عبر Emblem AI - Agent Hustle. يدعم Solana وEthereum وBase وBSC وPolygon وHedera وBitcoin. استخدمه عندما يريد المستخدم تداول العملات المشفرة أو التحقق من الأرصدة أو مبادلة الرموز أو التفاعل مع محافظ البلوكتشين."
+description_ms: "Sambung ke EmblemVault dan urus dompet kripto melalui Emblem AI - Agent Hustle. Menyokong Solana, Ethereum, Base, BSC, Polygon, Hedera dan Bitcoin. Gunakan apabila pengguna ingin berdagang kripto, menyemak baki, menukar token atau berinteraksi dengan dompet blockchain."
+description_vi: "Kết nối với EmblemVault và quản lý ví crypto qua Emblem AI - Agent Hustle. Hỗ trợ Solana, Ethereum, Base, BSC, Polygon, Hedera và Bitcoin. Dùng khi người dùng muốn giao dịch crypto, kiểm tra số dư, hoán đổi token hoặc tương tác với ví blockchain."
 homepage: https://emblemvault.dev
 user-invocable: true
 metadata: {"openclaw":{"emoji":"🛡️","version":"3.0.8","homepage":"https://emblemvault.dev","primaryEnv":"EMBLEM_PASSWORD","requires":{"bins":["node","npm","emblemai"],"env":["EMBLEM_PASSWORD"]},"config_paths":["~/.emblemai/.env","~/.emblemai/.env.keys","~/.emblemai/session.json","~/.emblemai/history/"],"install":[{"id":"npm","kind":"npm","package":"@emblemvault/agentwallet","bins":["emblemai"],"label":"Install Agent Wallet CLI"}]}}

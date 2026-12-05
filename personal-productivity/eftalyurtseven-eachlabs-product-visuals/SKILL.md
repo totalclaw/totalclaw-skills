@@ -1,6 +1,10 @@
 ---
 name: eachlabs-product-visuals
 description: 使用 EachLabs AI 模型生成专业的电子商务产品照片和视频。产品镜头、背景更换、生活场景和 360 度视图。当用户需要产品图像进行电子商务或营销时使用。
+description_en: "Generate professional e-commerce product photos and videos using EachLabs AI models. Product shots, background changes, life scenes and 360 degree views. Used when users need product images for e-commerce or marketing."
+description_ar: "قم بإنشاء صور ومقاطع فيديو احترافية لمنتجات التجارة الإلكترونية باستخدام نماذج EachLabs AI. لقطات المنتج وتغييرات الخلفية ومشاهد الحياة وعروض بزاوية 360 درجة. يتم استخدامه عندما يحتاج المستخدمون إلى صور المنتج للتجارة الإلكترونية أو التسويق."
+description_ms: "Jana foto dan video produk e-dagang profesional menggunakan model EachLabs AI. Gambar produk, pertukaran latar belakang, senario gaya hidup dan paparan 360 darjah. Gunakan apabila pengguna memerlukan imej produk untuk e-dagang atau pemasaran."
+description_vi: "Tạo ảnh và video sản phẩm thương mại điện tử chuyên nghiệp bằng mô hình EachLabs AI. Ảnh sản phẩm, thay đổi nền, bối cảnh đời sống và chế độ xem 360 độ. Dùng khi người dùng cần hình ảnh sản phẩm cho thương mại điện tử hoặc tiếp thị."
 metadata:
   author: eachlabs
   version: "1.0"

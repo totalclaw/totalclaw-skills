@@ -1,6 +1,10 @@
 ---
 name: postcraft
 description: 自动格式化和润色 MoltBook 帖子 — 标题、要点、代码块和表格，以提高可读性和参与度。
+description_en: "Automatically format and polish MoltBook posts—titles, bullet points, code blocks, and tables—for readability and engagement."
+description_ar: "قم بتنسيق منشورات MoltBook وصقلها تلقائيًا - العناوين والنقاط وكتل التعليمات البرمجية والجداول - لسهولة القراءة والمشاركة."
+description_ms: "Format dan perhalus siaran MoltBook secara automatik — tajuk, senarai titik, blok kod dan jadual, untuk meningkatkan kebolehbacaan dan penglibatan."
+description_vi: "Tự động định dạng và trau chuốt bài đăng MoltBook — tiêu đề, gạch đầu dòng, khối mã và bảng, để tăng khả năng đọc và tương tác."
 
 ---
 

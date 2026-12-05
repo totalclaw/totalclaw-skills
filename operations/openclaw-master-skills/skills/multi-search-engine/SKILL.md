@@ -1,6 +1,10 @@
 ---
 name: "multi-search-engine"
 description: "Multi search engine integration with 17 engines (8 CN + 9 Global). Supports advanced search operators, time filters, site search, privacy engines, and WolframAlpha knowledge queries. No API keys required."
+description_zh: "集成 17 个搜索引擎的多搜索引擎集成（8 个中国 + 9 个全球）。支持高级搜索运算符、时间过滤、站内搜索、隐私引擎和 WolframAlpha 知识查询。无需 API 密钥。"
+description_ar: "تكامل متعدد محركات البحث مع 17 محركًا (8 صينية + 9 عالمية). يدعم عوامل البحث المتقدمة ومرشحات الوقت والبحث في المواقع ومحركات الخصوصية واستعلامات معرفة WolframAlpha. لا يتطلب مفاتيح API."
+description_ms: "Integrasi berbilang enjin carian dengan 17 enjin (8 CN + 9 Global). Menyokong operator carian lanjutan, penapis masa, carian tapak, enjin privasi dan pertanyaan pengetahuan WolframAlpha. Tiada kunci API diperlukan."
+description_vi: "Tích hợp đa công cụ tìm kiếm với 17 công cụ (8 CN + 9 Toàn cầu). Hỗ trợ toán tử tìm kiếm nâng cao, bộ lọc thời gian, tìm kiếm theo trang, công cụ bảo mật và truy vấn kiến thức WolframAlpha. Không cần khóa API."
 ---
 
 # Multi Search Engine v2.0.1

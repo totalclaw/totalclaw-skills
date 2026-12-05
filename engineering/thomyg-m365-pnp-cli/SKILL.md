@@ -1,6 +1,10 @@
 ---
 name: m365-pnp-cli
 description: 适用于 Microsoft 365 的 CLI - 管理 Microsoft 365 租户、SharePoint Online、Teams、OneDrive 等。官方 PnP（模式和实践）CLI。
+description_en: "CLI for Microsoft 365 - Manage Microsoft 365 tenants, SharePoint Online, Teams, OneDrive, and more. Official PnP (Patterns and Practices) CLI."
+description_ar: "CLI لـ Microsoft 365 - إدارة مستأجري Microsoft 365 وSharePoint Online وTeams وOneDrive والمزيد. PnP الرسمي (الأنماط والممارسات) CLI."
+description_ms: "CLI untuk Microsoft 365 - mengurus penyewa Microsoft 365, SharePoint Online, Teams, OneDrive dan lain-lain. CLI PnP (Corak dan Amalan) rasmi."
+description_vi: "CLI cho Microsoft 365 - quản lý thuê Microsoft 365, SharePoint Online, Teams, OneDrive, v.v. CLI PnP (Mẫu và Thực tiễn) chính thức."
 metadata:
   {
     "openclaw":

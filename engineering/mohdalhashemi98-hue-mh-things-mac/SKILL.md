@@ -2,6 +2,14 @@
 name: things-mac
 description: |
   通过 macOS 上的“things” CLI 管理 Things 3（通过 URL 方案添加/更新项目+todos；从本地 Things 数据库读取/搜索/列表）。当用户要求 OpenClaw 将任务添加到事物、列出收件箱/今天/即将到来、搜索任务或检查项目/区域/标签时使用。
+description_en: >-
+  Manage Things 3 via "things" CLI on macOS (add/update projects+todos via URL scheme; read/search/list from the local Things database). Use when the user asks OpenClaw to add tasks to Things, list inbox/today/upcoming, search tasks, or check projects/areas/tags.
+description_ar: >-
+  إدارة Things 3 عبر "things" CLI على macOS (إضافة/تحديث المشاريع والمهام عبر مخطط URL؛ القراءة/البحث/السرد من قاعدة بيانات Things المحلية). استخدمها عندما يطلب المستخدم OpenClaw إضافة مهمة إلى Things أو سرد صندوق الوارد/اليوم/القادم أو البحث عن مهام أو فحص المشاريع/المناطق/الوسوم.
+description_ms: >-
+  Urus Things 3 melalui CLI "things" pada macOS (tambah/kemas kini projek+todos melalui URL Penyelesaian; baca/cari/senaraikan daripada pangkalan data Things setempat). Gunakan apabila pengguna meminta OpenClaw untuk menambah tugasan pada Things, menyenaraikan Inbox/Hari Ini/Akan Datang, mencari tugasan atau menyemak projek/area/tag.
+description_vi: >-
+  Quản lý Things 3 thông qua "things" CLI trên macOS (thêm/cập nhật dự án + todos qua URL Giải pháp; đọc/tìm kiếm/liệt kê từ cơ sở dữ liệu Things cục bộ). Sử dụng khi người dùng yêu cầu OpenClaw thêm tác vụ vào Things, liệt kê hộp thư đến/hôm nay/sắp tới, tìm kiếm tác vụ hoặc kiểm tra dự án/khu vực/thẻ.
 homepage: https://github.com/ossianhempel/things3-cli
 metadata:
   {

@@ -2,6 +2,10 @@
 name: dirigera-control
 description: |
   控制 IKEA Dirigera 智能家居设备（灯光、插座、场景、控制器）。当用户要求控制智能家居设备、检查设备状态、打开/关闭灯、调整亮度/颜色、控制插座、触发场景、检查电池电量或与宜家智能家居自动化配合使用时使用。当用户需要帮助查找 Dirigera 中心 IP 地址或生成 API 令牌时也可使用。可通过 VPS 上的 Cloudflare 隧道访问。
+description_en: "Control IKEA Dirigera smart home devices (lights, outlets, scenes, controllers). Use when the user asks to control smart home devices, check device status, turn lights on/off, adjust brightness/color, control outlets, trigger scenes, check battery levels, or work with IKEA smart home automations. Also use when the user needs help finding the Dirigera hub IP address or generating a API token. Accessible via a Cloudflare tunnel on a VPS."
+description_ar: "التحكم في أجهزة المنزل الذكي IKEA Dirigera (الإضاءة، المقابس، المشاهد، وحدات التحكم). يُستخدم عندما يطلب المستخدم التحكم في أجهزة المنزل الذكي أو فحص حالة الأجهزة أو تشغيل/إطفاء الإضاءة أو ضبط السطوع/اللون أو التحكم في المقابس أو تفعيل المشاهد أو فحص شحن البطارية أو العمل مع أتمتة المنزل الذكي من IKEA. يُستخدم أيضاً عندما يحتاج المستخدم إلى المساعدة في العثور على عنوان IP لمركز Dirigera أو إنشاء رمز API. يمكن الوصول إليه عبر نفق Cloudflare على VPS."
+description_ms: "Kawal peranti rumah pintar IKEA Dirigera (lampu, soket, senario, pengawal). Gunakan apabila pengguna meminta untuk mengawal peranti rumah pintar, menyemak status peranti, menghidupkan/mematikan lampu, melaraskan kecerahan/warna, mengawal soket, mencetuskan senario, menyemak tahap bateri atau bekerjasama dengan automasi rumah pintar IKEA. Juga boleh digunakan apabila pengguna memerlukan bantuan mencari alamat IP hab Dirigera atau menjana token API. Boleh diakses melalui terowong Cloudflare pada VPS."
+description_vi: "Điều khiển thiết bị nhà thông minh IKEA Dirigera (đèn, ổ cắm, cảnh, bộ điều khiển). Dùng khi người dùng yêu cầu điều khiển thiết bị nhà thông minh, kiểm tra trạng thái thiết bị, bật/tắt đèn, điều chỉnh độ sáng/màu, điều khiển ổ cắm, kích hoạt cảnh, kiểm tra pin hoặc phối hợp với tự động hóa nhà thông minh IKEA. Cũng dùng khi người dùng cần trợ giúp tìm địa chỉ IP của trung tâm Dirigera hoặc tạo mã thông báo API. Có thể truy cập qua đường hầm Cloudflare trên VPS."
 
 ---
 

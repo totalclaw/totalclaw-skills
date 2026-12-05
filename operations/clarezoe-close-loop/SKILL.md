@@ -1,6 +1,10 @@
 ---
 name: close-loop
 description: 会议结束工作流程，用于交付变更、巩固记忆、应用自我改进以及通过安全门准备可发布的输出。
+description_en: "The meeting concludes the Workflow process for delivering changes, solidifying Memory, applying self-improvements, and preparing releasable output through the safety gate."
+description_ar: "يختتم الاجتماع عملية سير العمل لتقديم التغييرات، وترسيخ الذاكرة، وتطبيق التحسينات الذاتية، وإعداد المخرجات القابلة للنشر من خلال بوابة الأمان."
+description_ms: "Aliran kerja tamat mesyuarat, digunakan untuk penghantaran perubahan, pengukuhan memori, aplikasi penambahbaikan kendiri serta penyediaan output boleh terbit melalui gerbang keselamatan."
+description_vi: "Quy trình kết thúc cuộc họp Quy trình, dùng để bàn giao thay đổi, củng cố Bộ nhớ, áp dụng tự cải thiện và chuẩn bị đầu ra có thể phát hành qua cổng an toàn."
 license: MIT
 metadata:
   version: 2.1.1

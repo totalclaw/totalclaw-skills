@@ -1,6 +1,10 @@
 ---
 name: imsg-autoresponder
 description: 监控 iMessage/SMS 对话并根据可配置的规则、AI 提示和速率限制条件自动回复。当您需要使用 AI 根据对话上下文生成的响应来自动回复特定联系人时使用。当用户要求管理自动回复设置、联系人、提示或查看状态/历史记录时也可使用。
+description_en: "Monitor iMessage/SMS conversations and automatically reply based on configurable rules, AI prompts, and rate limiting conditions. Use when you need to use AI to automatically reply to a specific contact with a response generated based on the conversation context. Also used when the user asks to manage auto-reply settings, contacts, prompts, or view status/history."
+description_ar: "مراقبة محادثات iMessage/SMS والرد تلقائيًا بناءً على القواعد القابلة للتكوين، ومطالبات الذكاء الاصطناعي، وشروط تحديد المعدل. يُستخدم عندما تحتاج إلى استخدام الذكاء الاصطناعي للرد تلقائيًا على جهة اتصال محددة من خلال استجابة يتم إنشاؤها بناءً على سياق المحادثة. يُستخدم أيضًا عندما يطلب المستخدم إدارة إعدادات الردود التلقائية أو جهات الاتصال أو المطالبات أو عرض الحالة/السجل."
+description_ms: "Pantau Sembang iMessage/SMS dan balas secara automatik mengikut peraturan boleh dikonfigurasi, gesaan AI dan had kadar. Gunakan apabila anda perlu membalas secara automatik kepada kenalan tertentu menggunakan respons yang dijana AI berdasarkan konteks Sembang. Juga digunakan apabila pengguna meminta untuk mengurus balasan automatik Tetapan, kenalan, gesaan atau melihat status/sejarah."
+description_vi: "Theo dõi iMessage/SMS Trò chuyện và tự động trả lời theo quy tắc có thể cấu hình, gợi ý AI và điều kiện giới hạn tốc độ. Dùng khi bạn cần tự động trả lời một liên hệ cụ thể bằng phản hồi do AI tạo dựa trên ngữ cảnh Trò chuyện. Cũng dùng khi người dùng yêu cầu quản lý tự động trả lời Cài đặt, liên hệ, gợi ý hoặc xem trạng thái/lịch sử."
 
 ---
 

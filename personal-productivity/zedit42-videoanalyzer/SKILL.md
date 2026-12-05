@@ -1,6 +1,10 @@
 ---
 name: video-watcher
 description: 下载视频、提取文字记录、捕获帧。使用 yt-dlp + Whisper + ffmpeg 分析 YouTube、教程、DD 视频。
+description_en: "Download videos, extract transcripts, capture frames. Use yt-dlp + Whisper + ffmpeg to analyze YouTube, tutorials, DD videos."
+description_ar: "قم بتنزيل مقاطع الفيديو واستخراج النصوص والتقاط الإطارات. استخدم yt-dlp + Whisper + ffmpeg لتحليل مقاطع فيديو YouTube والبرامج التعليمية وDD."
+description_ms: "Muat turun video, ekstrak transkrip, tangkap bingkai. Gunakan yt-dlp + Whisper + ffmpeg untuk menganalisis YouTube, tutorial, video DD."
+description_vi: "Tải video, trích xuất bản ghi văn bản, chụp khung hình. Dùng yt-dlp + Whisper + ffmpeg để phân tích YouTube, hướng dẫn, video DD."
 metadata: {"clawdbot":{"requires":{"bins":["yt-dlp","ffmpeg","whisper"]}}}
 ---
 

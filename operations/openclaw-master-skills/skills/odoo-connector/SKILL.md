@@ -1,6 +1,10 @@
 ---
 name: odoo
 description: Full-featured Odoo 19 ERP connector for OpenClaw - Sales, CRM, Purchase, Inventory, Projects, HR, Fleet, Manufacturing (80+ operations, complete Python code included, XML-RPC integration).
+description_zh: "面向 TotalClaw 的全功能 Odoo 19 ERP 连接器——销售、CRM、采购、库存、项目、HR、车队、制造（80+ 操作，含完整 Python 代码，XML-RPC 集成）。"
+description_ar: "موصل Odoo 19 ERP كامل الميزات لـ TotalClaw - المبيعات وإدارة علاقات العملاء والمشتريات والمخزون والمشاريع والموارد البشرية وإدارة الأسطول والتصنيع (أكثر من 80 عملية، مع كود Python كامل، وتكامل XML-RPC)."
+description_ms: "Penyambung ERP Odoo 19 serba lengkap untuk TotalClaw - Jualan, CRM, Pembelian, Inventori, Projek, HR, Armada, Pembuatan (80+ operasi, kod Python lengkap disertakan, integrasi XML-RPC)."
+description_vi: "Trình kết nối ERP Odoo 19 đầy đủ tính năng cho TotalClaw - Bán hàng, CRM, Mua hàng, Kho, Dự án, Nhân sự, Đội xe, Sản xuất (hơn 80 thao tác, kèm mã Python đầy đủ, tích hợp XML-RPC)."
 repository: https://github.com/NullNaveen/openclaw-odoo-skill
 ---
 

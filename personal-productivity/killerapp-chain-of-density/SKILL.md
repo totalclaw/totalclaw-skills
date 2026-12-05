@@ -1,6 +1,10 @@
 ---
 name: chain-of-density
 description: 使用密度链技术迭代地致密文本摘要。在压缩冗长的文档、压缩需求或在保留信息密度的同时创建执行摘要时使用。
+description_en: "Iteratively densify text summaries using density chaining techniques. Use when compressing lengthy documents, compression needs, or creating executive summaries while retaining information density."
+description_ar: "تكثيف ملخصات النص بشكل متكرر باستخدام تقنيات تسلسل الكثافة. يُستخدم عند ضغط المستندات الطويلة أو احتياجات الضغط أو إنشاء ملخصات تنفيذية مع الحفاظ على كثافة المعلومات."
+description_ms: "Ringkaskan teks secara berulang menggunakan teknik rantaian ketumpatan. Digunakan semasa memampatkan dokumen panjang, memampatkan keperluan atau mencipta ringkasan eksekutif sambil mengekalkan ketumpatan maklumat."
+description_vi: "Tóm tắt văn bản lặp đi lặp lại bằng kỹ thuật chuỗi mật độ. Dùng khi nén tài liệu dài, nén yêu cầu hoặc tạo bản tóm tắt điều hành trong khi vẫn giữ mật độ thông tin."
 license: Apache-2.0
 compatibility: "Python 3.10+ (for text_metrics.py script via uv run)"
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: yfinance
 description: 访问雅虎财经数据 — 股票价格、历史记录、财务、期权、股息、新闻和市场筛选
+description_en: "Access Yahoo Finance data — stock prices, history, financials, options, dividends, news and market filters"
+description_ar: "قم بالوصول إلى بيانات Yahoo Finance - أسعار الأسهم والتاريخ والبيانات المالية والخيارات والأرباح والأخبار ومرشحات السوق"
+description_ms: "Akses data Yahoo Finance — harga saham, sejarah, kewangan, opsyen, dividen, berita dan penapis pasaran"
+description_vi: "Truy cập dữ liệu Yahoo Finance — giá cổ phiếu, lịch sử, tài chính, quyền chọn, cổ tức, tin tức và bộ lọc thị trường"
 
 ---
 

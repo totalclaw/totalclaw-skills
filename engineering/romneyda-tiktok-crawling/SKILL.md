@@ -1,6 +1,10 @@
 ---
 name: tiktok-scraping-yt-dlp
 description: 用于 TikTok 抓取、内容检索和分析
+description_en: "For TikTok scraping, content retrieval and analysis"
+description_ar: "لتجميع TikTok واسترجاع المحتوى وتحليله"
+description_ms: "Untuk pengikisan, pengambilan kandungan dan analisis TikTok"
+description_vi: "Dùng cho thu thập, truy xuất nội dung và phân tích TikTok"
 
 ---
 

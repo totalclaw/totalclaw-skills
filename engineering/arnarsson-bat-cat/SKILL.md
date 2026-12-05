@@ -1,6 +1,10 @@
 ---
 name: bat-cat
 description: 具有语法突出显示、行号和 Git 集成的 cat 克隆 - cat 的现代替代品。
+description_en: "cat clone with syntax highlighting, line numbers and Git integration - a modern replacement for cat."
+description_ar: "استنساخ cat مع تمييز بناء الجملة وأرقام الأسطر وتكامل Git - بديل حديث لـ cat."
+description_ms: "Klon cat dengan penyerlahan sintaks, nombor baris dan integrasi Git — alternatif moden kepada cat."
+description_vi: "Bản sao cat với tô sáng cú pháp, số dòng và tích hợp Git - lựa chọn thay thế hiện đại cho cat."
 homepage: https://github.com/sharkdp/bat
 metadata: {"clawdbot":{"emoji":"🦇","requires":{"bins":["bat"]},"install":[{"id":"brew","kind":"brew","formula":"bat","bins":["bat"],"label":"Install bat (brew)"},{"id":"apt","kind":"apt","package":"bat","bins":["bat"],"label":"Install bat (apt)"}]}}
 ---

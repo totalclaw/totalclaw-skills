@@ -1,6 +1,10 @@
 ---
 name: outbound-call
 description: 通过 ElevenLabs 语音代理和 Twilio 拨打外线电话
+description_en: "Make outbound calls with ElevenLabs Voice Agent and Twilio"
+description_ar: "قم بإجراء مكالمات صادرة باستخدام ElevenLabs Voice Agent وTwilio"
+description_ms: "Buat panggilan keluar melalui Ejen Suara ElevenLabs dan Twilio"
+description_vi: "Thực hiện cuộc gọi ra ngoài qua đại lý giọng nói ElevenLabs và Twilio"
 metadata:
   clawdbot:
     requires:

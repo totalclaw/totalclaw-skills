@@ -1,6 +1,10 @@
 ---
 name: critpt-solver
 description: 验证并执行 CritPt 基准问题的 Python 解决方案。当用户要求检查生成的解决方案或运行测试用例时使用。
+description_en: "Verify and implement the Python solution to the CritPt benchmark problem Solution. Used when the user asks to inspect the generated solution Solution or run a test case."
+description_ar: "تحقق من الحل Python وقم بتنفيذه لمشكلة قياس CritPt حل. يتم استخدامه عندما يطلب المستخدم فحص الحل الذي تم إنشاؤه حل أو تشغيل حالة اختبار."
+description_ms: "Sahkan dan laksanakan penyelesaian Python bagi soalan penanda aras CritPt. Digunakan apabila pengguna meminta untuk menyemak penyelesaian yang dijana atau menjalankan kes ujian."
+description_vi: "Xác minh và thực thi Python giải pháp Giải pháp cho bài toán chuẩn CritPt. Dùng khi người dùng yêu cầu kiểm tra giải pháp Giải pháp đã tạo hoặc chạy ca kiểm thử."
 
 ---
 

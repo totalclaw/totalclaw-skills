@@ -1,6 +1,10 @@
 ---
 name: universal-video-downloader
 description: 使用 yt-dlp 从 YouTube、Instagram、TikTok、Twitter/X 和 1000 多个其他网站下载视频。支持质量选择和自动清理。当用户提供来自任何平台的视频链接并想要下载时使用。
+description_en: "Use yt-dlp to download videos from YouTube, Instagram, TikTok, Twitter/X and over 1000 other websites. Supports quality selection and automatic cleaning. Used when user provides video link from any platform and wants to download it."
+description_ar: "استخدم yt-dlp لتنزيل مقاطع الفيديو من YouTube وInstagram وTikTok وTwitter/X وأكثر من 1000 موقع ويب آخر. يدعم اختيار الجودة والتنظيف التلقائي. يُستخدم عندما يقدم المستخدم رابط فيديو من أي نظام أساسي ويريد تنزيله."
+description_ms: "Muat turun video daripada YouTube, Instagram, TikTok, Twitter/X dan lebih 1000 laman web lain menggunakan yt-dlp. Menyokong pemilihan kualiti dan pembersihan automatik. Gunakan apabila pengguna memberikan pautan video daripada mana-mana platform dan ingin memuat turunnya."
+description_vi: "Tải video từ YouTube, Instagram, TikTok, Twitter/X và hơn 1000 trang web khác bằng yt-dlp. Hỗ trợ chọn chất lượng và tự động dọn dẹp. Dùng khi người dùng cung cấp liên kết video từ bất kỳ nền tảng nào và muốn tải xuống."
 metadata: {"openclaw":{"emoji":"🎥","requires":{"bins":["yt-dlp","ffmpeg"]}}}
 ---
 

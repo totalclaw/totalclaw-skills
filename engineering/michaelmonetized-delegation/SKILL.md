@@ -1,6 +1,10 @@
 ---
 name: delegation
 description: 用于将复杂项目委托给 AI 编码代理的架构优先工作流程。在编写代码之前确保代码适合系统。
+description_en: "Architecture-first Workflow process for delegating complex projects to AI coding agents. Make sure the code fits the system before writing it."
+description_ar: "عملية سير العمل الأولى للهندسة المعمارية لتفويض المشاريع المعقدة إلى وكلاء ترميز الذكاء الاصطناعي. تأكد من أن الكود يناسب النظام قبل كتابته."
+description_ms: "Aliran Kerja diutamakan seni bina untuk mendelegasikan projek kompleks kepada ejen pengekodan AI. Pastikan kod sesuai dengan sistem sebelum menulis kod."
+description_vi: "Quy trình Quy trình ưu tiên kiến trúc để ủy thác dự án phức tạp cho tác nhân lập trình AI. Đảm bảo mã phù hợp với hệ thống trước khi viết mã."
 
 ---
 

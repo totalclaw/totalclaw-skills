@@ -1,6 +1,10 @@
 ---
 name: self-reflection
 description: Continuous self-improvement through structured reflection and memory
+description_zh: "通过结构化反思与记忆实现持续自我改进"
+description_ar: "تحسين ذاتي مستمر عبر التأمل المنظم والذاكرة"
+description_ms: "Penambahbaikan kendiri berterusan melalui refleksi berstruktur dan memori"
+description_vi: "Tự cải thiện liên tục thông qua phản ánh có cấu trúc và bộ nhớ"
 version: 1.1.1
 metadata: {"openclaw":{"emoji":"🪞","requires":{"bins":["jq","date"]}}}
 ---

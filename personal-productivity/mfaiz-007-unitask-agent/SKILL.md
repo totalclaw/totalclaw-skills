@@ -1,6 +1,10 @@
 ---
 name: "unitask-agent"
 description: 开始完成任务，而不仅仅是组织它们：将您的 OpenClaw 代理连接到 Unitask (unitask.app)，以通过安全的优先级、标签、时间块等来管理和执行您的任务。
+description_en: "Start completing tasks, not just organizing them: Connect your OpenClaw agent to Unitask (unitask.app) to manage and execute your tasks with secure priorities, tags, time blocks, and more."
+description_ar: "ابدأ بإكمال المهام، وليس فقط تنظيمها: قم بتوصيل وكيل OpenClaw الخاص بك بـ Unitask (unitask.app) لإدارة مهامك وتنفيذها باستخدام الأولويات والعلامات والكتل الزمنية الآمنة والمزيد."
+description_ms: "Mula melaksanakan tugasan, bukan sekadar menyusunnya: sambungkan ejen OpenClaw anda ke Unitask (unitask.app) untuk mengurus dan melaksanakan tugasan anda melalui keutamaan, tag, blok masa dan banyak lagi yang selamat."
+description_vi: "Bắt đầu hoàn thành nhiệm vụ, không chỉ tổ chức chúng: kết nối tác nhân OpenClaw của bạn với Unitask (unitask.app) để quản lý và thực thi nhiệm vụ thông qua mức ưu tiên, nhãn, khối thời gian an toàn, v.v."
 homepage: https://unitask.app
 read_when:
   - User wants to manage Unitask tasks from an AI agent

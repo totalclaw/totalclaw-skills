@@ -1,6 +1,10 @@
 ---
 name: adsb-overhead
 description: 当飞机在可配置半径内使用本地 ADS-B SBS/基站馈送（读取端口 30003）时发出通知。在设置或排除飞机头顶警报、配置半径/原点坐标/冷却时间或创建 Clawdbot cron 观察程序以发送附近飞机的 WhatsApp 通知时使用。
+description_en: "Notify when an aircraft is within a configurable radius using a local ADS-B SBS/base feed (read port 30003). Used when Settings or to exclude aircraft overhead alerts, configure radius/origin coordinates/cooldown times, or create a Clawdbot cron observation program to send WhatsApp notifications of nearby aircraft."
+description_ar: "قم بالإبلاغ عندما تكون الطائرة ضمن نصف قطر قابل للتكوين باستخدام تغذية قاعدة ADS-B SBS المحلية (اقرأ المنفذ 30003). يُستخدم عند الإعدادات أو لاستبعاد التنبيهات العلوية للطائرة، أو تكوين إحداثيات نصف القطر/الأصل/أوقات التهدئة، أو إنشاء برنامج مراقبة Clawdbot cron لإرسال إخطارات WhatsApp بالطائرات القريبة."
+description_ms: "Beritahu apabila pesawat menggunakan suapan ADS-B SBS/stesen pangkalan tempatan (baca port 30003) dalam radius boleh konfigurasi. Digunakan dalam Tetapan atau untuk mengecualikan amaran pesawat di atas kepala, mengkonfigurasi radius/koordinat asal/masa menyejuk atau mencipta pemerhati Clawdbot cron untuk menghantar pemberitahuan WhatsApp pesawat berdekatan."
+description_vi: "Thông báo khi máy bay trong bán kính cấu hình được sử dụng nguồn cấp ADS-B SBS/trạm gốc cục bộ (đọc cổng 30003). Dùng khi Cài đặt hoặc loại trừ cảnh báo máy bay trên đầu, cấu hình bán kính/tọa độ gốc/thời gian chờ hoặc tạo trình quan sát cron Clawdbot để gửi thông báo WhatsApp về máy bay gần đó."
 
 ---
 

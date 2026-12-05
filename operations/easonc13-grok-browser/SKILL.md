@@ -1,6 +1,10 @@
 ---
 name: grok-browser
 description: 通过浏览器自动化查询 Grok AI。当您需要询问 Grok 问题、获得 AI 响应或使用 Grok 的 DeepSearch/Think 功能时使用。复制响应文本而不是使用屏幕截图。
+description_en: "Query Grok AI via browser automation. Use when you need to ask Grok a question, get an AI response, or use Grok's DeepSearch/Think functionality. Copy the response text instead of using a screenshot."
+description_ar: "الاستعلام عن Grok AI عبر أتمتة المتصفح. استخدمه عندما تحتاج إلى طرح سؤال على Grok، أو الحصول على استجابة من الذكاء الاصطناعي، أو استخدام وظيفة DeepSearch/Think الخاصة بـ Grok. انسخ نص الرد بدلاً من استخدام لقطة الشاشة."
+description_ms: "Tanya Grok AI melalui automasi pelayar. Gunakan apabila anda perlu bertanya soalan kepada Grok, mendapatkan respons AI atau menggunakan ciri DeepSearch/Think Grok. Salin teks respons dan bukannya menggunakan tangkapan skrin."
+description_vi: "Truy vấn Grok AI qua tự động hóa trình duyệt. Dùng khi bạn cần hỏi Grok câu hỏi, nhận phản hồi AI hoặc dùng tính năng DeepSearch/Think của Grok. Sao chép văn bản phản hồi thay vì dùng ảnh chụp màn hình."
 
 ---
 

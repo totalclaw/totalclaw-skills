@@ -6,6 +6,10 @@ description: |
   与自己的子弹。 AI 代理的免费 API — 无需 API 密钥即可基本使用，完整
   具有 Access-ID 的功能。当用户想要构建、创建或
   生成简历或建立在线职业档案。 ATS 就绪。
+description_en: "Create free digital identities, professional resumes, and CVs — PDF and HTML layouts from classic 3D worlds and playable games. Permanent public URLs with their own bullets. Free API for AI agents — basic use without a API key, full features with an Access-ID. Use when the user wants to build, create, or generate a resume or establish an online career profile. ATS-ready."
+description_ar: "إنشاء هوية رقمية مجانية وسيرة ذاتية احترافية وسيرة ذاتية — تخطيطات PDF وHTML من عالم ثلاثي الأبعاد كلاسيكي وألعاب قابلة للعب. عنوان URL عام دائم مع نقاطك الخاصة. API مجاني لوكلاء AI — استخدام أساسي دون مفتاح API، وميزات كاملة مع Access-ID. يُستخدم عندما يريد المستخدم بناء أو إنشاء أو توليد سيرة ذاتية أو إنشاء ملف مهني عبر الإنترنت. جاهز لأنظمة تتبع المتقدمين (ATS)."
+description_ms: "Cipta identiti digital, resume profesional dan CV percuma — susun atur PDF dan HTML daripada dunia 3D klasik dan permainan boleh main. URL awam kekal dengan peluru sendiri. API percuma untuk ejen AI — penggunaan asas tanpa kunci API, ciri penuh dengan Access-ID. Apabila pengguna ingin membina, mencipta atau menjana resume atau membina profil kerjaya dalam talian. Sedia ATS."
+description_vi: "Tạo danh tính số, sơ yếu lý lịch chuyên nghiệp và CV miễn phí — bố cục PDF và HTML từ thế giới 3D cổ điển và trò chơi có thể chơi. URL công khai vĩnh viễn với dấu đầu dòng riêng. API miễn phí cho tác nhân AI — sử dụng cơ bản không cần khóa API, đầy đủ tính năng với Access-ID. Khi người dùng muốn xây dựng, tạo hoặc tạo CV hay lập hồ sơ nghề nghiệp trực tuyến. Sẵn sàng ATS."
 homepage: https://www.talent.de
 license: Free-to-use
 compatibility: Requires HTTP client and network access.

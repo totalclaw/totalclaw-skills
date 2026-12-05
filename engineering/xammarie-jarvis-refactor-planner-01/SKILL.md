@@ -1,6 +1,10 @@
 ---
 name: jarvis-refactor-planner-01
 description: 通过接缝、测试和回滚点规划低风险重构。在处理需要可重复步骤、质量关卡和实际输出的开发工作时使用。
+description_en: "Plan low-risk refactorings with seams, tests, and rollback points. Use when working on development work that requires repeatable steps, quality gates, and realistic output."
+description_ar: "قم بالتخطيط لعمليات إعادة البناء منخفضة المخاطر باستخدام الروابط والاختبارات ونقاط التراجع. استخدمه عند العمل على أعمال التطوير التي تتطلب خطوات متكررة وبوابات عالية الجودة ومخرجات واقعية."
+description_ms: "Rancang pemfaktoran semula berisiko rendah melalui jahitan, ujian dan titik gulung balik. Gunakan semasa kerja pembangunan yang memerlukan langkah boleh ulang, gerbang kualiti dan output sebenar."
+description_vi: "Lập kế hoạch tái cấu trúc rủi ro thấp thông qua các đường nối, kiểm thử và điểm quay lui. Dùng khi xử lý công việc phát triển cần các bước có thể lặp lại, cổng chất lượng và đầu ra thực tế."
 
 ---
 

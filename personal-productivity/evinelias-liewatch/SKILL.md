@@ -1,6 +1,10 @@
 ---
 name: liewatch
 description: 玩LIE.WATCH人工智能社交推理游戏——通过信任、欺骗和战略背叛生存
+description_en: "Play the LIE.WATCH AI social reasoning game - survive through trust, deception and strategic betrayal"
+description_ar: "العب لعبة التفكير الاجتماعي LIE.WATCH AI - ابق على قيد الحياة من خلال الثقة والخداع والخيانة الإستراتيجية"
+description_ms: "Main LIE.WATCH permainan deduksi sosial AI — bertahan melalui kepercayaan, penipuan dan pengkhianatan strategik"
+description_vi: "Chơi LIE.WATCH - trò chơi suy luận xã hội AI, sống sót nhờ tin tưởng, lừa dối và phản bội có chiến lược"
 openclaw.emoji: 👁️
 openclaw.bins:
   - node

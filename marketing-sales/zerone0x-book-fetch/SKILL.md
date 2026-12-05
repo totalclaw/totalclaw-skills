@@ -1,6 +1,10 @@
 ---
 name: book-fetch
 description: 从 Anna's Archive 下载电子书 (epub/pdf) 并自动上传到 MEGA。当用户要求下载书籍、查找电子书、在 Anna's Archive/libgen 上搜索标题或将书籍添加到其 MEGA 图书馆时使用。
+description_en: "Download e-books (epub/pdf) from Anna's Archive and automatically upload to MEGA. Used when a user asks to download a book, find an e-book, search for a title on Anna's Archive/libgen, or add a book to their MEGA library."
+description_ar: "قم بتنزيل الكتب الإلكترونية (epub/pdf) من أرشيف Anna's Archive وقم بتحميلها تلقائيًا إلى MEGA. يُستخدم عندما يطلب المستخدم تنزيل كتاب، أو العثور على كتاب إلكتروني، أو البحث عن عنوان في Anna's Archive/libgen، أو إضافة كتاب إلى مكتبة MEGA الخاصة به."
+description_ms: "Muat turun e-buku (epub/pdf) daripada Anna's Archive dan muat naik secara automatik ke MEGA. Gunakan apabila pengguna meminta memuat turun buku, mencari e-buku, mencari tajuk di Anna's Archive/libgen atau menambah buku ke pustaka MEGA mereka."
+description_vi: "Tải sách điện tử (epub/pdf) từ Anna's Archive và tự động tải lên MEGA. Dùng khi người dùng yêu cầu tải sách, tìm sách điện tử, tìm kiếm tiêu đề trên Anna's Archive/libgen hoặc thêm sách vào thư viện MEGA của họ."
 
 ---
 

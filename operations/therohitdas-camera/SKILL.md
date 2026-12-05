@@ -1,6 +1,10 @@
 ---
 name: camera
 description: 从 MacBook 网络摄像头拍摄照片。当用户要求拍摄照片、图片、快照或查看它们时使用。两个摄像头可供选择 - Brio（显示器正面）和 FaceTime（MacBook 的侧角）。
+description_en: "Take a photo from your MacBook webcam. Used when the user asks to take photos, pictures, snapshots or view them. There are two cameras to choose from - Brio (front of monitor) and FaceTime (side corners of MacBook)."
+description_ar: "التقط صورة من كاميرا ويب MacBook الخاصة بك. يتم استخدامه عندما يطلب المستخدم التقاط صور أو صور أو لقطات أو عرضها. توجد كاميرتان للاختيار من بينها - Brio (الجزء الأمامي من الشاشة) وFaceTime (الزوايا الجانبية لجهاز MacBook)."
+description_ms: "Ambil gambar daripada kamera web MacBook. Gunakan apabila pengguna meminta untuk mengambil gambar, foto, syot kilat atau melihatnya. Dua kamera tersedia - Brio (hadapan monitor) dan FaceTime (sudut sisi MacBook)."
+description_vi: "Chụp ảnh từ webcam MacBook. Sử dụng khi người dùng yêu cầu chụp ảnh, hình ảnh, ảnh chụp nhanh hoặc xem chúng. Có hai camera để chọn - Brio (mặt trước màn hình) và FaceTime (góc bên của MacBook)."
 
 ---
 

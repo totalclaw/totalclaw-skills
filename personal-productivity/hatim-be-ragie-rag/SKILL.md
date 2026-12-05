@@ -11,6 +11,10 @@ description: |
   - 列出、检查状态或删除 Ragie 文档
   该技能管理整个 Ragie.ai API 生命周期，包括摄取、
   检索和接地答案构建。
+description_en: "Perform retrieval-augmented generation (RAG) with Ragie.ai. Use this skill whenever the user wants to: - search their knowledge base - ask questions about uploaded files - upload files to Ragie - retrieve context from Ragie - get grounded answers using stored documents - list, check status of, or delete Ragie documents. This skill manages the entire Ragie.ai API lifecycle, including ingestion, retrieval, and grounded answer construction."
+description_ar: "استخدم Ragie.ai لتنفيذ التوليد المعزز بالاسترجاع (RAG). استخدم هذه المهارة كلما أراد المستخدم: - البحث في قاعدة معارفه - طرح أسئلة حول الملفات المرفوعة - رفع ملفات إلى Ragie - استرجاع السياق من Ragie - الحصول على إجابات مستندة إلى المستندات المخزنة - سرد مستندات Ragie أو فحص حالتها أو حذفها. تدير هذه المهارة دورة حياة API الكاملة في Ragie.ai، بما في ذلك الاستيعاب والاسترجاع وبناء الإجابات المستندة."
+description_ms: "Laksanakan penjanaan diperkukuh pengambilan (RAG) menggunakan Ragie.ai. Gunakan Kemahiran ini apabila pengguna ingin: - mencari pangkalan pengetahuan mereka - bertanya soalan tentang fail yang dimuat naik - memuat naik fail ke Ragie - mendapatkan konteks daripada Ragie - menjana jawapan berasaskan dokumen tersimpan - menyenaraikan, menyemak status atau memadam dokumen Ragie. Kemahiran ini mengurus keseluruhan kitaran hayat API Ragie.ai, termasuk pengambilan, pengambilan semula dan pembinaan jawapan berasaskan."
+description_vi: "Thực hiện tạo sinh tăng cường truy xuất (RAG) bằng Ragie.ai. Dùng Kỹ năng này bất cứ khi nào người dùng muốn: - tìm kiếm cơ sở tri thức của họ - hỏi về các tệp đã tải lên - tải tệp lên Ragie - truy xuất ngữ cảnh từ Ragie - trả lời có căn cứ bằng tài liệu đã lưu - liệt kê, kiểm tra trạng thái hoặc xóa tài liệu Ragie. Kỹ năng này quản lý toàn bộ vòng đời API của Ragie.ai, bao gồm nạp, truy xuất và xây dựng câu trả lời có căn cứ."
 metadata:
   {
       "openclaw":

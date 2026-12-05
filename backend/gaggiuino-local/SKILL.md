@@ -1,6 +1,10 @@
 ---
 name: gaggiuino-local
 description: Gaggiuino 机器控制、击球表达分析和高性能可视化的分析技能。它通过配置文件意图解释镜头数据，并生成统一的静态/动画图表或同步视频叠加。
+description_en: "Analysis of Gaggiuino machine control, batting expression analysis and high-performance visualization Skill. It interprets shot data via profile intent and generates unified static/animated charts or synchronized video overlays."
+description_ar: "مهارة تحليلية للتحكم في آلة Gaggiuino وتحليل تعبير الضرب والتصور عالي الأداء. فهو يفسر بيانات اللقطة عبر هدف الملف الشخصي وينشئ مخططات ثابتة/رسوم متحركة موحدة أو تراكبات فيديو متزامنة."
+description_ms: "Kemahiran analisis kawalan mesin Gaggiuino, analisis ekspresi pukulan dan visualisasi berprestasi tinggi. Ia mentafsir data lensa melalui niat fail konfigurasi dan menjana carta statik/animasi bersatu atau tindanan video segerak."
+description_vi: "Kỹ năng phân tích điều khiển máy Gaggiuino, phân tích biểu đạt pha và trực quan hóa hiệu năng cao. Nó diễn giải dữ liệu cảnh quay thông qua ý định tệp cấu hình và tạo biểu đồ tĩnh/động thống nhất hoặc lớp phủ video đồng bộ."
 metadata: { "openclaw": { "requires": { "bins": ["curl", "python3", "mktemp", "ffmpeg"] } } }
 ---
 

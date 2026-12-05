@@ -2,6 +2,14 @@
 name: "content-production"
 description: |
   完整的内容制作流程——将主题从空白页面转变为可发布的作品。当您需要执行内容时使用：撰写博客文章、文章或端到端指南。触发器：“写一篇关于”、“起草一篇文章”、“为其创建内容”、“帮助我写作”、“我需要一篇博客文章”。不适用于内容策略或日历规划（使用内容策略）。不适用于重新利用现有内容（使用内容重新利用）。不仅仅适用于社交标题。
+description_en: >-
+  Complete content production pipeline—turning a topic from a blank page into a publishable piece. Use when you need to execute content: write a blog post, article, or end-to-end guide. Triggers: "write a post about", "draft an article", "create content for this", "help me write", "I need a blog post". Not for content strategy or calendar planning (use content strategy). Not for repurposing existing content (use content repurposing). Not just for social captions.
+description_ar: >-
+  خط إنتاج محتوى كامل — يحوّل الموضوع من صفحة فارغة إلى عمل جاهز للنشر. يُستخدم عندما تحتاج إلى تنفيذ المحتوى: كتابة مقال مدونة أو مقالة أو دليل من البداية إلى النهاية. يُفعّل عند: "اكتب عن"، "صِغ مقالة"، "أنشئ محتوى عنه"، "ساعدني في الكتابة"، "أحتاج إلى مقال مدونة". لا يُستخدم لاستراتيجية المحتوى أو تخطيط التقويم (استخدم استراتيجية المحتوى). لا يُستخدم لإعادة توظيف محتوى موجود (استخدم إعادة توظيف المحتوى). لا يقتصر على العناوين الاجتماعية.
+description_ms: >-
+  Aliran kerja penghasilan kandungan lengkap — mengubah topik daripada halaman kosong kepada karya sedia terbit. Gunakan apabila anda perlu melaksanakan kandungan: menulis catatan blog, artikel atau panduan hujung ke hujung. Pencetus: "tulis tentang", "draf artikel", "cipta kandungan untuk", "bantu saya menulis", "saya perlukan catatan blog". Tidak sesuai untuk strategi kandungan atau perancangan kalendar (gunakan Strategi Kandungan). Tidak sesuai untuk penggunaan semula kandungan sedia ada (gunakan Penggunaan Semula Kandungan). Bukan sekadar untuk kapsyen sosial.
+description_vi: >-
+  Quy trình sản xuất nội dung hoàn chỉnh — biến chủ đề từ trang trắng thành tác phẩm có thể xuất bản. Dùng khi bạn cần thực thi nội dung: viết bài blog, bài viết hoặc hướng dẫn từ đầu đến cuối. Từ kích hoạt: "viết một bài về", "soạn một bài viết", "tạo nội dung cho", "giúp tôi viết", "tôi cần một bài blog". Không áp dụng cho chiến lược nội dung hoặc lập kế hoạch lịch (dùng Chiến lược nội dung). Không áp dụng cho tái sử dụng nội dung hiện có (dùng Tái sử dụng nội dung). Không chỉ dành cho tiêu đề mạng xã hội.
 license: MIT
 metadata:
   version: 1.0.0

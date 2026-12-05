@@ -2,6 +2,10 @@
 name: sovereign-api-hardener
 version: 1.0.0
 description: 强化 API 端点以抵御常见攻击。涵盖速率限制、输入验证、身份验证、CORS、标头、注入预防、错误处理和监控。
+description_en: "Harden the API endpoint against common attacks. Covers rate limiting, input validation, authentication, CORS, headers, injection prevention, error handling, and monitoring."
+description_ar: "تقوية نقطة النهاية API ضد الهجمات الشائعة. يغطي تحديد المعدل، والتحقق من صحة الإدخال، والمصادقة، وCORS، والرؤوس، ومنع الحقن، ومعالجة الأخطاء، والمراقبة."
+description_ms: "Kukuhkan titik akhir API terhadap serangan biasa. Merangkumi had kadar, pengesahan input, pengesahan identiti, CORS, pengepala, pencegahan suntikan, pengendalian ralat dan pemantauan."
+description_vi: "Tăng cường điểm cuối API để chống lại các cuộc tấn công phổ biến. Bao gồm giới hạn tốc độ, xác thực đầu vào, xác thực danh tính, CORS, tiêu đề, phòng chống chèn, xử lý lỗi và giám sát."
 homepage: https://github.com/ryudi84/sovereign-tools
 metadata: {"openclaw":{"emoji":"🔒","category":"security","tags":["api","security","hardening","rate-limiting","cors","headers","authentication","input-validation","express","fastify"]}}
 ---

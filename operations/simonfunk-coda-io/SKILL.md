@@ -7,6 +7,14 @@ description: |
   “从 Coda 读取”、“写入 Coda”、“Coda 自动化”、“Coda 页面”、“Coda 公式”、
   “共享 Coda 文档”或“Coda 权限”。涵盖文档、页面、表格、列、行、
   公式、控件、文件夹、权限、发布、自动化和分析。
+description_en: >-
+  Interact with Coda.io docs, tables, rows, pages and automations via Coda REST API v1. Use when users want to read, write, update or delete data in Coda docs. Also use when they mention "Coda", "Coda doc", "Coda table", "Coda row", "Coda API", "sync to Coda", "read from Coda", "write to Coda", "Coda automation", "Coda page", "Coda formula", "share Coda doc" or "Coda permissions". Covers docs, pages, tables, columns, rows, formulas, controls, folders, permissions, publishing, automations and analytics.
+description_ar: >-
+  التفاعل مع مستندات وجداول وصفوف وصفحات وأتمتة Coda.io عبر Coda REST API v1. استخدمها عندما يريد المستخدم قراءة أو كتابة أو تحديث أو حذف بيانات في مستند Coda. تُستخدم أيضًا عندما يذكرون "Coda"، "مستند Coda"، "جدول Coda"، "صف Coda"، "API Coda"، "مزامنة إلى Coda"، "قراءة من Coda"، "كتابة إلى Coda"، "أتمتة Coda"، "صفحة Coda"، "صيغة Coda"، "مشاركة مستند Coda" أو "أذونات Coda". تغطي المستندات والصفحات والجداول والأعمدة والصفوف والصيغ وعناصر التحكم والمجلدات والأذونات والنشر والأتمتة والتحليلات.
+description_ms: >-
+  Berinteraksi dengan dokumen, jadual, baris, halaman dan automasi Coda.io melalui Coda REST API v1. Gunakan apabila pengguna ingin membaca, menulis, mengemas kini atau memadam data dalam dokumen Coda. Juga digunakan apabila mereka menyebut "Coda", "Coda doc", "jadual Coda", "baris Coda", "Coda API", "selaras ke Coda", "baca daripada Coda", "tulis ke Coda", "automasi Coda", "halaman Coda", "formula Coda", "kongsi dokumen Coda" atau "kebenaran Coda". Merangkumi dokumen, halaman, jadual, lajur, baris, formula, kawalan, folder, kebenaran, penerbitan, automasi dan analitik.
+description_vi: >-
+  Tương tác với tài liệu, bảng, hàng, trang và tự động hóa của Coda.io qua Coda REST API v1. Dùng khi người dùng muốn đọc, ghi, cập nhật hoặc xóa dữ liệu trong tài liệu Coda. Cũng dùng khi họ đề cập đến "Coda", "Coda doc", "bảng Coda", "hàng Coda", "Coda API", "đồng bộ sang Coda", "đọc từ Coda", "ghi vào Coda", "tự động hóa Coda", "trang Coda", "công thức Coda", "chia sẻ tài liệu Coda" hoặc "quyền Coda". Bao gồm tài liệu, trang, bảng, cột, hàng, công thức, điều khiển, thư mục, quyền, xuất bản, tự động hóa và phân tích.
 metadata:
   env:
     - CODA_API_TOKEN (required): "Coda API token — get at https://coda.io/account → API settings"

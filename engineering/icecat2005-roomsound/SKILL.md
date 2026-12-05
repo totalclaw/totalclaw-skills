@@ -1,6 +1,10 @@
 ---
 name: roomsound
 description: RoomSound 使您的客服人员能够向您的扬声器播放音频。从 YouTube 到蓝牙扬声器，扩展到本地文件和其他来源。
+description_en: "RoomSound enables your agents to play audio into your speakers. From YouTube to Bluetooth speakers, expand to local files and other sources."
+description_ar: "يمكّن RoomSound وكلاءك من تشغيل الصوت في مكبرات الصوت الخاصة بك. من YouTube إلى مكبرات الصوت التي تعمل بتقنية Bluetooth، قم بالتوسيع إلى الملفات المحلية والمصادر الأخرى."
+description_ms: "RoomSound membolehkan kakitangan sokongan pelanggan anda memainkan audio melalui pembesar suara anda. Daripada YouTube hingga pembesar suara Bluetooth, berkembang ke fail tempatan dan sumber lain."
+description_vi: "RoomSound cho phép nhân viên chăm sóc khách hàng của bạn phát âm thanh qua loa của bạn. Từ YouTube đến loa Bluetooth, mở rộng đến tệp cục bộ và các nguồn khác."
 metadata:
   {
     "openclaw":

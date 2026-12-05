@@ -1,6 +1,14 @@
 ---
 name: add-newcli-provider
 description: 为 OpenClaw 配置 code.newcli.com 作为模型源，包含四个 provider：newcli（Claude 主线路）、newcli-aws（Claude AWS 特价线路，消耗 1/24）、newcli-codex（GPT 系列）、newcli-gemini（Gemini 系列）。适用于需要接入 Claude 或 GPT 模型的场景。包含 provider 注册、模型定义、别名配置、fallback 链接入和验证的完整流程。当管理员说想"加 Claude"、"加 GPT"、"配 newcli"、"加 fox 源"、"接入 Claude 模型"、"接入 GPT 模型"、"加 codex"、"加 aws 线路"时使用此 skill。
+description_en: >-
+  Configure code.newcli.com as the model source for OpenClaw, which contains four providers: newcli (Claude main line), newcli-aws (Claude AWS special price line, consuming 1/24), newcli-codex (GPT series), newcli-gemini (Gemini series). Suitable for scenarios that require access to Claude or GPT models. The complete process includes provider registration, model definition, alias configuration, fallback link connection and verification. Use this skill when the administrator says that he wants to "add Claude", "add GPT", "configure newcli", "add fox source", "connect Claude model", "add GPT model", "add codex", "add aws line".
+description_ar: >-
+  قم بتكوين code.newcli.com كمصدر نموذج لـ OpenClaw، والذي يحتوي على أربعة موفري: newcli (Claude الخط الرئيسي)، newcli-aws (Claude خط أسعار AWS الخاص، يستهلك 1/24)، newcli-codex (سلسلة GPT)، newcli-gemini (سلسلة Gemini). مناسب للسيناريوهات التي تتطلب الوصول إلى نماذج Claude أو GPT. تتضمن العملية الكاملة تسجيل الموفر وتعريف النموذج وتكوين الاسم المستعار واتصال الارتباط الاحتياطي والتحقق. استخدم هذه المهارة عندما يقول المسؤول أنه يريد "إضافة Claude"، "إضافة GPT"، "تكوين newcli"، "إضافة مصدر الثعلب"، "الاتصال بنموذج Claude"، "إضافة نموذج GPT"، "إضافة مخطوطة"، "إضافة سطر aws".
+description_ms: >-
+  Konfigurasikan code.newcli.com sebagai sumber model untuk OpenClaw, dengan empat provider: newcli (laluan utama Claude), newcli-aws (laluan istimewa AWS Claude, guna 1/24), newcli-codex (siri GPT), newcli-gemini (siri Gemini). Sesuai untuk senario yang memerlukan sambungan model Claude atau GPT. Termasuk aliran lengkap pendaftaran provider, definisi model, konfigurasi alias, sambungan fallback dan pengesahan. Gunakan skill ini apabila pentadbir berkata mahu "tambah Claude", "tambah GPT", "konfigurasi newcli", "tambah sumber fox", "sambung model Claude", "sambung model GPT", "tambah codex", "tambah laluan aws".
+description_vi: >-
+  Cấu hình code.newcli.com làm nguồn mô hình cho OpenClaw, gồm bốn provider: newcli (tuyến chính Claude), newcli-aws (tuyến giá đặc biệt Claude AWS, tiêu thụ 1/24), newcli-codex (dòng GPT), newcli-gemini (dòng Gemini). Phù hợp cho các tình huống cần kết nối mô hình Claude hoặc GPT. Bao gồm quy trình đầy đủ: đăng ký provider, định nghĩa mô hình, cấu hình bí danh, kết nối chuỗi fallback và xác minh. Dùng skill này khi quản trị viên nói muốn "thêm Claude", "thêm GPT", "cấu hình newcli", "thêm nguồn fox", "kết nối mô hình Claude", "kết nối mô hình GPT", "thêm codex", "thêm tuyến aws".
 ---
 
 # 配置 NewCLI Provider（code.newcli.com 模型代理源）

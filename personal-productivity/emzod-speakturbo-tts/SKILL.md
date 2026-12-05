@@ -1,6 +1,10 @@
 ---
 name: speakturbo-tts
 description: 让您的代理能够与您实时交谈。和你的克劳德谈谈！超快 TTS、文本转语音、语音合成、延迟约 90 毫秒的音频输出。 8 种内置语音可供即时语音响应。对于语音克隆，请使用说话技能。
+description_en: "Give your agents the ability to chat with you in real time. Talk to your Claude! Ultra-fast TTS, text-to-speech, speech synthesis, audio output with ~90ms latency. 8 built-in voices for instant voice response. For voice cloning, use the speaking skill."
+description_ar: "امنح عملاءك القدرة على الدردشة معك في الوقت الفعلي. تحدث إلى كلود الخاص بك! تحويل النص إلى كلام بسرعة فائقة، وتحويل النص إلى كلام، وتوليف الكلام، وإخراج الصوت مع زمن وصول يصل إلى 90 مللي ثانية. 8 أصوات مدمجة للاستجابة الصوتية الفورية. لاستنساخ الصوت، استخدم مهارة التحدث."
+description_ms: "Biarkan ejen anda bercakap dengan anda secara masa nyata. Bercakap dengan Claude anda! TTS ultra pantas, teks ke pertuturan, sintesis suara, output audio dengan kependaman kira-kira 90 ms. 8 suara terbina untuk respons suara segera. Untuk pengklonan suara, gunakan Kemahiran pertuturan."
+description_vi: "Để agent của bạn trò chuyện với bạn theo thời gian thực. Nói chuyện với Claude của bạn! TTS siêu nhanh, chuyển văn bản thành giọng nói, tổng hợp giọng nói, đầu ra âm thanh độ trễ khoảng 90 ms. 8 giọng có sẵn để phản hồi giọng nói tức thì. Để nhân bản giọng nói, hãy dùng Kỹ năng nói."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: product-dev-ops-team
 description: 产品研发运营协作体系，包含产品经理、架构师、开发助手、运营经理四个角色，支持从需求到上线的全流程协作
+description_en: "Product R&D and operation collaboration system, including product managers, architects, development assistants, and operations managers, supports full-process collaboration from demand to launch"
+description_ar: "يدعم نظام البحث والتطوير والتعاون التشغيلي للمنتج، بما في ذلك مديري المنتجات والمهندسين المعماريين ومساعدي التطوير ومديري العمليات، التعاون الكامل للعملية بدءًا من الطلب وحتى الإطلاق"
+description_ms: "Sistem kerjasama operasi penyelidikan dan pembangunan produk, merangkumi empat Peranan iaitu pengurus produk, arkitek, pembantu pembangunan dan pengurus operasi, menyokong kerjasama aliran penuh dari keperluan hingga pelancaran"
+description_vi: "Hệ thống cộng tác vận hành R&D sản phẩm, gồm bốn Vai trò: quản lý sản phẩm, kiến trúc sư, trợ lý phát triển, quản lý vận hành, hỗ trợ cộng tác toàn quy trình từ yêu cầu đến phát hành"
 version: 3.2.0
 ---
 

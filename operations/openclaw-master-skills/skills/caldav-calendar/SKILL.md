@@ -1,6 +1,10 @@
 ---
 name: caldav-calendar
 description: Sync and query CalDAV calendars (iCloud, Google, Fastmail, Nextcloud, etc.) using vdirsyncer + khal. Works on Linux.
+description_zh: "使用 vdirsyncer + khal 同步和查询 CalDAV 日历（iCloud、Google、Fastmail、Nextcloud 等）。可在 Linux 上运行。"
+description_ar: "مزامنة تقاويم CalDAV والاستعلام عنها (iCloud وGoogle وFastmail وNextcloud وغيرها) باستخدام vdirsyncer + khal. يعمل على Linux."
+description_ms: "Segerakkan dan soal selidik kalendar CalDAV (iCloud, Google, Fastmail, Nextcloud, dll.) menggunakan vdirsyncer + khal. Berfungsi pada Linux."
+description_vi: "Đồng bộ và truy vấn lịch CalDAV (iCloud, Google, Fastmail, Nextcloud, v.v.) bằng vdirsyncer + khal. Hoạt động trên Linux."
 metadata: {"clawdbot":{"emoji":"📅","os":["linux"],"requires":{"bins":["vdirsyncer","khal"]},"install":[{"id":"apt","kind":"apt","packages":["vdirsyncer","khal"],"bins":["vdirsyncer","khal"],"label":"Install vdirsyncer + khal via apt"}]}}
 ---
 

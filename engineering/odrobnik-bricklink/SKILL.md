@@ -1,6 +1,10 @@
 ---
 name: bricklink
 description: BrickLink Store API 帮助程序/CLI（OAuth 1.0 请求签名）。涵盖订单、商店库存（读+写）、目录、类别、颜色、反馈和推送通知。
+description_en: "BrickLink Store API Helper/CLI (OAuth 1.0 Request Signature). Covers orders, store inventory (read+write), catalog, categories, colors, feedback and push notifications."
+description_ar: "متجر BrickLink API المساعد/CLI (OAuth 1.0 توقيع الطلب). يغطي الطلبات ومخزون المتجر (قراءة + كتابة) والكتالوج والفئات والألوان والتعليقات وإشعارات الدفع."
+description_ms: "Pembantu BrickLink Store API/CLI (tandatangan permintaan OAuth 1.0). Merangkumi pesanan, inventori kedai (baca+tulis), katalog, kategori, warna, maklum balas dan pemberitahuan push."
+description_vi: "Trình trợ giúp Cửa hàng BrickLink API/CLI (OAuth 1.0 yêu cầu chữ ký). Bao gồm đơn hàng, tồn kho cửa hàng (đọc+ghi), danh mục, thể loại, màu sắc, phản hồi và thông báo đẩy."
 summary: "BrickLink Store API CLI: orders, inventory, catalog, pricing, feedback."
 version: 1.4.2
 homepage: https://github.com/odrobnik/bricklink-skill

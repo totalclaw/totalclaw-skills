@@ -3,6 +3,10 @@ name: Git (Essentials + Workflows + Advanced)
 slug: git
 version: 1.0.7
 description: 完整的版本控制覆盖范围，包括基本命令、团队工作流程、分支策略和恢复技术。
+description_en: "Complete version control coverage, including basic commands, team processes, branching strategies, and recovery techniques."
+description_ar: "تغطية كاملة للتحكم في الإصدار، بما في ذلك الأوامر الأساسية وعمليات الفريق واستراتيجيات التفرع وتقنيات الاسترداد."
+description_ms: "Liputan kawalan versi lengkap termasuk arahan asas, aliran kerja pasukan, strategi cawangan dan teknik pemulihan."
+description_vi: "Phạm vi kiểm soát phiên bản hoàn chỉnh, gồm lệnh cơ bản, quy trình nhóm Quy trình, chiến lược nhánh và kỹ thuật khôi phục."
 homepage: https://clawic.com/skills/git
 changelog: Translated all auxiliary files to English
 metadata: {"clawdbot":{"emoji":"📚","requires":{"bins":["git"]},"os":["linux","darwin","win32"]}}

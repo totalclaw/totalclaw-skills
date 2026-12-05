@@ -2,6 +2,14 @@
 name: gcal-pro
 description: |
   Google 日历集成，用于查看、创建和管理日历事件。当用户询问他们的日程安排、想要添加/编辑/删除事件、检查可用性或需要晨间简报时使用。支持自然语言，例如“明天我的日历上有什么？”或“安排周五中午与亚历克斯共进午餐。”免费套餐提供读取访问权限；专业级（12 美元）增加了创建/编辑/删除和晨间简报。
+description_en: >-
+  Google Calendar integration for viewing, creating, and managing calendar events. Use when the user asks about their schedule, wants to add/edit/delete events, check availability, or needs a morning briefing. Supports natural language such as "what's on my calendar tomorrow?" or "schedule lunch with Alex at noon on Friday." The free tier provides read access; Pro ($12) adds create/edit/delete and morning briefings.
+description_ar: >-
+  تكامل Google Calendar لعرض أحداث التقويم وإنشائها وإدارتها. استخدمه عندما يسأل المستخدم عن جدوله الزمني أو يريد إضافة/تعديل/حذف أحداث أو التحقق من التوفر أو يحتاج إلى إحاطة صباحية. يدعم اللغة الطبيعية، مثل "ماذا يوجد في تقويمي غدًا؟" أو "رتّب غداءً مع أليكس يوم الجمعة ظهرًا." توفر الخطة المجانية صلاحية القراءة؛ بينما يضيف المستوى الاحترافي (12 دولارًا) الإنشاء/التعديل/الحذف والإحاطة الصباحية.
+description_ms: >-
+  Integrasi Google Kalendar untuk melihat, mencipta dan mengurus acara kalendar. Gunakan apabila pengguna bertanya tentang jadual mereka, ingin menambah/mengedit/memadam acara, menyemak ketersediaan atau memerlukan taklimat pagi. Menyokong bahasa semula jadi, contohnya "apa yang ada dalam kalendar saya esok?" atau "jadualkan makan tengah hari dengan Alex pada tengah hari Jumaat." Pelan percuma menyediakan akses baca; peringkat pro (12 dolar) menambah cipta/edit/padam dan taklimat pagi.
+description_vi: >-
+  Tích hợp Google Lịch để xem, tạo và quản lý sự kiện lịch. Sử dụng khi người dùng hỏi về lịch trình của họ, muốn thêm/sửa/xóa sự kiện, kiểm tra tình trạng rảnh hoặc cần bản tin buổi sáng. Hỗ trợ ngôn ngữ tự nhiên, ví dụ "Ngày mai lịch của tôi có gì?" hoặc "Lên lịch ăn trưa với Alex vào trưa thứ Sáu." Gói miễn phí cung cấp quyền đọc; gói chuyên nghiệp (12 đô la) bổ sung tạo/sửa/xóa và bản tin buổi sáng.
 
 ---
 

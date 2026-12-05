@@ -1,6 +1,10 @@
 ---
 name: telegram-context
 description: 启用切换的技能，可在会话开始时获取 Telegram 消息历史记录，以实现对话的连续性。维护跨会话的上下文，而无需仅依赖内存文件。
+description_en: "With switch-enabled Skill, the Telegram message history can be obtained at the beginning of Session for continuity with Chat. Maintain context across Session without relying solely on memory files."
+description_ar: "مع تمكين مهارة التبديل، يمكن الحصول على سجل رسائل Telegram في بداية الجلسة للاستمرار في المحادثة. حافظ على السياق عبر الجلسات دون الاعتماد فقط على ملفات الذاكرة."
+description_ms: "Dayakan Kemahiran bertukar, boleh dapatkan sejarah mesej Telegram pada permulaan Sesi untuk kesinambungan Sembang. Kekalkan konteks merentas Sesi tanpa bergantung hanya pada fail memori."
+description_vi: "Bật Kỹ năng đã chuyển đổi, có thể lấy lịch sử tin nhắn Telegram khi bắt đầu Phiên để đảm bảo tính liên tục của Trò chuyện. Duy trì ngữ cảnh xuyên suốt Phiên mà không cần chỉ dựa vào tệp bộ nhớ."
 homepage: https://github.com/openclaw/skills
 metadata:
   openclaw:

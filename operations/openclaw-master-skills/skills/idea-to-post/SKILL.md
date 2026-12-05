@@ -1,6 +1,13 @@
 ---
 name: idea-to-post
 description: Expand scattered ideas into in-depth posts. Use this skill when users need to "expand ideas," "generate posts," "brainstorm content," "writing assistance," "enrich thoughts," "deepen thinking," or provide scattered ideas that need systematic expression.
+description_zh: "将零散想法扩展为深度帖子。当用户需要“扩展想法”“生成帖子”“头脑风暴内容”“写作辅助”“丰富思路”“深化思考”，或提供需要系统化表达的零散想法时使用此技能。"
+description_ar: >-
+  وسّع الأفكار المتناثرة إلى منشورات معمّقة. استخدم هذه المهارة عندما يحتاج المستخدمون إلى "توسيع الأفكار" أو "توليد منشورات" أو "عصف ذهني للمحتوى" أو "مساعدة في الكتابة" أو "إثراء الأفكار" أو "تعميق التفكير" أو تقديم أفكار متناثرة تحتاج إلى تعبير منهجي.
+description_ms: >-
+  Kembangkan idea yang bersepah menjadi catatan mendalam. Gunakan kemahiran ini apabila pengguna perlu "kembangkan idea," "jana catatan," "cetus idea kandungan," "bantuan penulisan," "perkaya pemikiran," "perdalam pemikiran," atau memberikan idea bersepah yang memerlukan penyampaian sistematik.
+description_vi: >-
+  Mở rộng các ý tưởng rời rạc thành bài đăng chuyên sâu. Dùng kỹ năng này khi người dùng cần "mở rộng ý tưởng", "tạo bài đăng", "động não nội dung", "hỗ trợ viết", "làm phong phú suy nghĩ", "đào sâu tư duy", hoặc cung cấp các ý tưởng rời rạc cần diễn đạt có hệ thống.
 version: 1.5.0
 allowed-tools: AskUserQuestion, WebSearch, mcp__web_reader__webReader
 model: claude-sonnet-4-20250514

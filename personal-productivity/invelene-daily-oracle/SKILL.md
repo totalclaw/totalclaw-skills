@@ -2,6 +2,10 @@
 name: daily-oracle
 version: 1.1.0
 description: 通过分析本地数据和社交信号生成日常生活预测的后台代理。
+description_en: "A backend agent that generates predictions about daily life by analyzing local data and social signals."
+description_ar: "وكيل خلفي يقوم بإنشاء تنبؤات حول الحياة اليومية من خلال تحليل البيانات المحلية والإشارات الاجتماعية."
+description_ms: "Ejen latar belakang yang menjana ramalan kehidupan harian melalui analisis data tempatan dan isyarat sosial."
+description_vi: "Tác nhân nền tạo dự báo cuộc sống hàng ngày thông qua phân tích dữ liệu cục bộ và tín hiệu xã hội."
 author: https://github.com/Invelene
 repository: https://github.com/Invelene/Futurizzm/daily-oracle
 requirements:

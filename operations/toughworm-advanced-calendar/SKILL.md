@@ -1,6 +1,10 @@
 ---
 name: advanced-calendar
 description: 具有自然语言处理、自动提醒和多渠道通知的高级日历技能
+description_en: "Advanced calendar skill with natural language processing, automated reminders and multi-channel notifications"
+description_ar: "مهارة تقويم متقدمة مزودة بمعالجة اللغة الطبيعية والتذكيرات التلقائية والإشعارات متعددة القنوات"
+description_ms: "Kemahiran kalendar lanjutan dengan pemprosesan bahasa semula jadi, peringatan automatik dan pemberitahuan berbilang saluran"
+description_vi: "Lịch Kỹ năng nâng cao với xử lý ngôn ngữ tự nhiên, nhắc nhở tự động và thông báo đa kênh"
 author: 小机与老板
 version: 1.0.2
 license: MIT

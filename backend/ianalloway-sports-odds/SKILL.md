@@ -1,6 +1,10 @@
 ---
 name: sports-odds
 description: 获取实时体育博彩赔率并比较各个体育博彩公司的赔率。支持 NFL、NBA、MLB、NHL 等。
+description_en: "Get live sports betting odds and compare odds from various sportsbooks. Supports NFL, NBA, MLB, NHL and more."
+description_ar: "احصل على احتمالات المراهنة الرياضية المباشرة وقارن الاحتمالات من مختلف المراهنات الرياضية. يدعم NFL وNBA وMLB وNHL والمزيد."
+description_ms: "Dapatkan odds pertaruhan sukan masa nyata dan bandingkan odds merentas pembuat taruhan sukan. Menyokong NFL, NBA, MLB, NHL dan lain-lain."
+description_vi: "Lấy tỷ lệ cược thể thao trực tiếp và so sánh tỷ lệ cược giữa các nhà cái. Hỗ trợ NFL, NBA, MLB, NHL, v.v."
 homepage: https://the-odds-api.com/
 metadata:
   {

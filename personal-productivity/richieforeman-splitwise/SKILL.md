@@ -1,6 +1,10 @@
 ---
 name: splitwise
 description: 在 Splitwise 上创建和管理费用。当用户想要记录新费用、拆分账单或检查其拆分余额时，请使用此技能。
+description_en: "Create and manage expenses on Splitwise. Use this Skill when a user wants to record a new charge, split a bill, or check their split balance."
+description_ar: "إنشاء وإدارة النفقات على Splitwise. استخدم هذا مهارة عندما يريد المستخدم تسجيل رسوم جديدة، أو تقسيم الفاتورة، أو التحقق من رصيده المقسم."
+description_ms: "Cipta dan urus perbelanjaan di Splitwise. Gunakan Kemahiran ini apabila pengguna ingin merekod perbelanjaan baharu, membahagikan bil atau menyemak baki Splitwise mereka."
+description_vi: "Tạo và quản lý chi phí trên Splitwise. Dùng Kỹ năng này khi người dùng muốn ghi chi phí mới, chia hóa đơn hoặc kiểm tra số dư chia tiền của họ."
 homepage: https://github.com/richieforeman/openclaw-splitwise-skill
 metadata:
   clawdbot:

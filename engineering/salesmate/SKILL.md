@@ -1,6 +1,10 @@
 ---
 name: salesmate
 description: 销售员整合。管理组织、管道、用户、过滤器、项目。当用户想要与 Salesmate 数据交互时使用。
+description_en: "Salesperson integration. Manage organizations, pipelines, users, filters, projects. Used when the user wants to interact with Salesmate data."
+description_ar: "تكامل مندوبي المبيعات. إدارة المنظمات وخطوط الأنابيب والمستخدمين والمرشحات والمشاريع. يُستخدم عندما يريد المستخدم التفاعل مع بيانات Salesmate."
+description_ms: "Integrasi jurujual. Urus organisasi, saluran, pengguna, penapis, projek. Gunakan apabila pengguna ingin berinteraksi dengan data Salesmate."
+description_vi: "Tích hợp nhân viên bán hàng. Quản lý tổ chức, pipeline, người dùng, bộ lọc, dự án. Dùng khi người dùng muốn tương tác với dữ liệu Salesmate."
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

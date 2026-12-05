@@ -1,6 +1,10 @@
 ---
 name: agent-browser
 description: 自动执行浏览器交互以进行 Web 测试、表单填写、屏幕截图和数据提取。当用户需要导航网站、与网页交互、填写表单、截取屏幕截图、测试 Web 应用程序或从网页中提取信息时使用。
+description_en: "Automate browser interactions for web testing, form filling, screenshots, and data extraction. Used when users need to navigate a website, interact with web pages, fill out forms, take screenshots, test web applications, or extract information from web pages."
+description_ar: "أتمتة تفاعلات المتصفح لاختبار الويب وملء النماذج ولقطات الشاشة واستخراج البيانات. يُستخدم عندما يحتاج المستخدمون إلى التنقل في موقع ويب، أو التفاعل مع صفحات الويب، أو ملء النماذج، أو التقاط لقطات شاشة، أو اختبار تطبيقات الويب، أو استخراج المعلومات من صفحات الويب."
+description_ms: "Laksanakan interaksi pelayar secara automatik untuk ujian Web, pengisian borang, tangkapan skrin dan pengekstrakan data. Gunakan apabila pengguna perlu menavigasi laman web, berinteraksi dengan halaman web, mengisi borang, menangkap skrin, menguji aplikasi Web atau mengekstrak maklumat daripada halaman web."
+description_vi: "Tự động thực hiện tương tác trình duyệt để kiểm thử web, điền biểu mẫu, chụp màn hình và trích xuất dữ liệu. Dùng khi người dùng cần điều hướng trang web, tương tác với trang web, điền biểu mẫu, chụp màn hình, kiểm thử ứng dụng web hoặc trích xuất thông tin từ trang web."
 allowed-tools: Bash(agent-browser:*)
 ---
 

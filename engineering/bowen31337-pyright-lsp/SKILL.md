@@ -1,6 +1,10 @@
 ---
 name: pyright-lsp
 description: Python 语言服务器 (Pyright) 为 .py 和 .pyi 文件提供静态类型检查、代码智能和 LSP 诊断。在处理需要类型检查、自动完成建议、错误检测或代码导航的 Python 代码时使用。
+description_en: "Python Language Server (Pyright) provides static type checking, code intelligence, and LSP diagnostics for .py and .pyi files. Use when working with Python code that requires type checking, autocomplete suggestions, error detection, or code navigation."
+description_ar: "Python يوفر خادم اللغة (Pyright) التحقق من النوع الثابت وذكاء التعليمات البرمجية وتشخيصات LSP لملفات .py و.pyi. يُستخدم عند العمل مع كود Python الذي يتطلب التحقق من النوع، أو اقتراحات الإكمال التلقائي، أو اكتشاف الأخطاء، أو التنقل في التعليمات البرمجية."
+description_ms: "Python pelayan bahasa (Pyright) menyediakan semakan jenis statik, kecerdasan kod dan diagnostik LSP untuk fail .py dan .pyi. Gunakan semasa bekerja dengan kod Python yang memerlukan semakan jenis, cadangan autolengkap, pengesanan ralat atau navigasi kod."
+description_vi: "Python language server (Pyright) provides static type checking, code intelligence, and LSP diagnostics for .py and .pyi files. Use when working with Python code that needs type checking, autocomplete suggestions, error detection, or code navigation."
 
 ---
 

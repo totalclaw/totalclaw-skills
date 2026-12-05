@@ -1,6 +1,10 @@
 ---
 name: wechat-md-publisher
 description: 发布 Markdown 文章到微信公众号，支持草稿管理、多主题、智能图片处理、自动封面图。推荐与 news-to-markdown-skill 配合使用实现一键转载（支持本地图片）。
+description_en: "Publish Markdown articles to the WeChat Official Account, supporting draft management, multiple themes, intelligent image processing, and automatic cover images. It is recommended to use it with news-to-markdown-skill to achieve one-click reprinting (local images are supported)."
+description_ar: "انشر مقالات Markdown على حساب WeChat العام، مما يدعم إدارة المسودة والموضوعات المتعددة والمعالجة الذكية للصور وصور الغلاف التلقائية. يوصى باستخدامه مع مهارة تخفيض الأخبار لتحقيق إعادة الطباعة بنقرة واحدة (الصور المحلية مدعومة)."
+description_ms: "Terbitkan artikel Markdown ke WeChat Official Account, menyokong pengurusan draf, berbilang tema, pemprosesan imej pintar, imej muka depan automatik. Disyorkan digunakan bersama news-to-markdown-skill untuk penyiaran semula sekali klik (menyokong imej setempat)."
+description_vi: "Xuất bản bài viết Markdown lên WeChat Official Account, hỗ trợ quản lý bản nháp, nhiều chủ đề, xử lý hình ảnh thông minh, tự động tạo ảnh bìa. Khuyến nghị dùng cùng news-to-markdown-skill để chuyển tiếp một chạm (hỗ trợ ảnh cục bộ)."
 version: 0.8.15
 author: Ping Si <sipingme@gmail.com>
 user-invocable: true

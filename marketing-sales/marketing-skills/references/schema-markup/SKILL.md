@@ -1,6 +1,13 @@
 ---
 name: schema-markup
 description: When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user mentions "schema markup," "structured data," "JSON-LD," "rich snippets," "schema.org," "FAQ schema," "product schema," "review schema," or "breadcrumb schema." For broader SEO issues, see seo-audit.
+description_zh: "当用户想要在其网站上添加、修复或优化 schema 标记和结构化数据时使用。也适用于用户提到“schema 标记”“结构化数据”“JSON-LD”“富媒体摘要”“schema.org”“FAQ schema”“产品 schema”“评论 schema”或“面包屑 schema”时。关于更广泛的 SEO 问题，请参见 seo-audit。"
+description_ar: >-
+  عندما يريد المستخدم إضافة أو إصلاح أو تحسين ترميز المخطط والبيانات المنظمة على موقعه. يُستخدم أيضًا عندما يذكر المستخدم "ترميز المخطط" أو "البيانات المنظمة" أو "JSON-LD" أو "المقتطفات الغنية" أو "schema.org" أو "مخطط الأسئلة الشائعة" أو "مخطط المنتج" أو "مخطط المراجعات" أو "مخطط مسار التنقل". ولمشكلات SEO الأوسع، راجع seo-audit.
+description_ms: >-
+  Apabila pengguna ingin menambah, membetulkan atau mengoptimumkan penanda skema dan data berstruktur di laman mereka. Juga digunakan apabila pengguna menyebut "penanda skema," "data berstruktur," "JSON-LD," "petikan kaya," "schema.org," "skema FAQ," "skema produk," "skema ulasan" atau "skema jejak remah." Untuk isu SEO yang lebih luas, lihat seo-audit.
+description_vi: >-
+  Khi người dùng muốn thêm, sửa hoặc tối ưu đánh dấu schema và dữ liệu có cấu trúc trên trang của họ. Cũng dùng khi người dùng nhắc đến "đánh dấu schema", "dữ liệu có cấu trúc", "JSON-LD", "đoạn trích phong phú", "schema.org", "schema FAQ", "schema sản phẩm", "schema đánh giá" hoặc "schema breadcrumb". Với vấn đề SEO rộng hơn, xem seo-audit.
 ---
 
 # Schema Markup

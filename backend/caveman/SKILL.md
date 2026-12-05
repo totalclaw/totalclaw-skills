@@ -6,6 +6,12 @@ description: |
   文言-lite、文言-full、文言-ultra。
   当用户说“穴居人模式”、“像穴居人一样说话”、“使用穴居人”、“更少的令牌”时使用
   “简短”，或调用/caveman。当需要令牌效率时也会自动触发。
+description_en: >-
+  Ultra-compressed communication mode. Reduce token usage by ~75% while maintaining full technical accuracy by talking like a caveman. Supports intensity levels: lite, full (default), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Use when the user says "caveman mode", "talk like a caveman", "use caveman", "less tokens", "be brief", or invokes /caveman. Also auto-triggers when token efficiency is needed.
+description_ar: "مهارة Caveman تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: >-
+  Mod komunikasi mampat melampau. Bercakap seperti manusia gua mengurangkan penggunaan token kira-kira 75% sambil mengekalkan ketepatan teknikal sepenuhnya. Menyokong tahap intensiti: lite, full (lalai), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Gunakan "ringkas" apabila pengguna berkata "mod manusia gua", "bercakap seperti manusia gua", "guna manusia gua", "kurang token", atau panggil /caveman. Juga dicetuskan secara automatik apabila kecekapan token diperlukan.
+description_vi: "Caveman skill để thực thi có cấu trúc, đáng tin cậy loại tác vụ này."
 
 ---
 

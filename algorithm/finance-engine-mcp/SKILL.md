@@ -1,6 +1,10 @@
 ---
 name: "finance-engine-mcp"
 description: "调用Finance Engine MCP服务器执行量化策略。当用户需要运行因子表达式策略、回测交易策略或执行金融分析时调用此技能。基于MCP Server工具的实际默认值设置。"
+description_en: "Call the Finance Engine MCP server to execute the quantitative strategy. This Skill is called when the user needs to run factor expression strategies, backtest trading strategies, or perform financial analysis. Based on the actual default value of MCP Server tool Settings."
+description_ar: "اتصل بخادم Finance Engine MCP لتنفيذ الإستراتيجية الكمية. يتم استدعاء مهارة عندما يحتاج المستخدم إلى تشغيل استراتيجيات التعبير عن العوامل، أو استراتيجيات التداول باكتست، أو إجراء التحليل المالي. استنادًا إلى القيمة الافتراضية الفعلية لأداة الخادم MCP الإعدادات."
+description_ms: "Panggil pelayan Finance Engine MCP untuk melaksanakan strategi kuantitatif. Panggil Kemahiran ini apabila pengguna perlu menjalankan strategi ekspresi faktor, ujian balik strategi dagangan atau analisis kewangan. Berdasarkan nilai lalai sebenar alat MCP Server Tetapan."
+description_vi: "Gọi Finance Engine MCP server để thực thi chiến lược định lượng. Gọi Kỹ năng này khi người dùng cần chạy chiến lược biểu thức nhân tố, backtest chiến lược giao dịch hoặc thực thi phân tích tài chính. Dựa trên giá trị mặc định thực tế Cài đặt của công cụ MCP Server."
 ---
 
 # Finance Engine MCP 服务器调用指南 v2.9

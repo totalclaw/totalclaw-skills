@@ -1,6 +1,10 @@
 ---
 name: gh-extract
 description: 从 GitHub url 中提取内容。
+description_en: "Extract content from GitHub url."
+description_ar: "استخرج المحتوى من عنوان URL GitHub."
+description_ms: "Ekstrak kandungan daripada GitHub url."
+description_vi: "Trích xuất nội dung từ GitHub url."
 metadata: {"openclaw":{"always":false,"emoji":"🦞","homepage":"https://clawhub.ai/guoqiao/gh-extract","os":["darwin","linux","win32"],"requires":{"bins":["uv"]}}}
 triggers:
 - "/gh-extract <url>"

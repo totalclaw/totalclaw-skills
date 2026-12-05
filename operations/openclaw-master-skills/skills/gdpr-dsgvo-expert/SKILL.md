@@ -1,6 +1,10 @@
 ---
 name: "gdpr-dsgvo-expert"
 description: GDPR and German DSGVO compliance automation. Scans codebases for privacy risks, generates DPIA documentation, tracks data subject rights requests. Use for GDPR compliance assessments, privacy audits, data protection planning, DPIA generation, and data subject rights management.
+description_zh: "GDPR 和德国 DSGVO 合规自动化。扫描代码库中的隐私风险，生成 DPIA 文档，跟踪数据主体权利请求。用于 GDPR 合规评估、隐私审计、数据保护规划、DPIA 生成和数据主体权利管理。"
+description_ar: "أتمتة الامتثال للائحة GDPR والقانون الألماني DSGVO. تفحص قواعد الشيفرة بحثًا عن مخاطر الخصوصية، وتولّد وثائق DPIA، وتتتبع طلبات حقوق أصحاب البيانات. استخدمها لتقييمات الامتثال لـ GDPR، وتدقيقات الخصوصية، وتخطيط حماية البيانات، وتوليد DPIA، وإدارة حقوق أصحاب البيانات."
+description_ms: "Automasi pematuhan GDPR dan DSGVO Jerman. Mengimbas pangkalan kod untuk risiko privasi, menjana dokumentasi DPIA, menjejak permintaan hak subjek data. Gunakan untuk penilaian pematuhan GDPR, audit privasi, perancangan perlindungan data, penjanaan DPIA, dan pengurusan hak subjek data."
+description_vi: "Tự động hóa tuân thủ GDPR và DSGVO của Đức. Quét cơ sở mã để tìm rủi ro quyền riêng tư, tạo tài liệu DPIA, theo dõi yêu cầu về quyền của chủ thể dữ liệu. Dùng cho đánh giá tuân thủ GDPR, kiểm toán quyền riêng tư, lập kế hoạch bảo vệ dữ liệu, tạo DPIA và quản lý quyền của chủ thể dữ liệu."
 ---
 
 # GDPR/DSGVO Expert

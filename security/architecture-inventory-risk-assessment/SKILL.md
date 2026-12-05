@@ -1,6 +1,10 @@
 ---
 name: architecture-inventory-risk-assessment
 description: 盘点您的云架构并评估风险。查询架构蓝图、评估架构良好的分数并识别治理差距。
+description_en: "Take inventory of your cloud architecture and assess risks. Query architectural blueprints, assess well-architected scores, and identify governance gaps."
+description_ar: "قم بجرد البنية السحابية الخاصة بك وقم بتقييم المخاطر. الاستعلام عن المخططات المعمارية، وتقييم النتائج المصممة جيدًا، وتحديد فجوات الإدارة."
+description_ms: "Audit seni bina awan anda dan nilai risiko. Tanya pelan tindakan seni bina, nilai skor seni bina baik dan kenal pasti jurang tadbir urus."
+description_vi: "Kiểm kê kiến trúc đám mây của bạn và đánh giá rủi ro. Truy vấn bản thiết kế kiến trúc, đánh giá điểm kiến trúc tốt và xác định khoảng trống quản trị."
 metadata: {"openclaw": {"emoji": "☁️", "requires": {"bins": ["python3"], "env": ["TENCENTCLOUD_SECRET_ID", "TENCENTCLOUD_SECRET_KEY"]}, "permissions": ["network:https://*.tencentcloudapi.com", "network:https://cloud.tencent.com", "fs:~/.tencent-cloudq/"], "security": {"iam_operations": ["cam:GetRole", "cam:CreateRole", "cam:AttachRolePolicy", "cam:DeleteRole", "cam:DescribeRoleList", "sts:AssumeRole", "sts:GetCallerIdentity", "advisor:CreateAdvisorAuthorization"], "iam_note": "角色创建/删除为独立步骤，需用户明确同意后执行：create_role.py 创建角色，cleanup.py --cloud 删除角色；check_env.py 仅做只读检测；CreateAdvisorAuthorization 开通智能顾问需用户明确同意", "data_handling": "临时凭证仅在内存中使用，不持久化存储；配置文件仅保存角色 ARN，不保存密钥"}}}
 ---
 

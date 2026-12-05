@@ -1,6 +1,10 @@
 ---
 name: virtual-remote-desktop
 description: 基于 KasmVNC 的无头 Linux 虚拟桌面，具有人工智能优先的自动化和人工切换。当大多数步骤都是自动化的，但用户必须手动干预验证码/风险控制/登录批准，然后返回自动化时使用。包括移动/桌面接管和浏览器移动/桌面渲染的需求驱动设置。
+description_en: "Headless Linux virtual desktop based on KasmVNC with AI-first automated and manual switching. Used when most steps are automated but the user has to manually intervene with captcha/risk control/login approval and then go back to automation. Includes demand-driven Settings for mobile/desktop takeover and browser mobile/desktop rendering."
+description_ar: "سطح مكتب افتراضي Linux بدون رأس يعتمد على KasmVNC مع التبديل الآلي واليدوي لأول مرة بواسطة الذكاء الاصطناعي. يتم استخدامه عندما تكون معظم الخطوات مؤتمتة ولكن يتعين على المستخدم التدخل يدويًا من خلال اختبار captcha/التحكم في المخاطر/الموافقة على تسجيل الدخول ثم العودة إلى التشغيل الآلي. يتضمن الإعدادات المستند إلى الطلب للاستيلاء على الهاتف المحمول/سطح المكتب وعرض الهاتف المحمول/سطح المكتب للمتصفح."
+description_ms: "Desktop maya tanpa kepala Linux berasaskan KasmVNC, dengan automasi mengutamakan AI dan pengambilalihan manual. Digunakan apabila kebanyakan langkah diautomasikan tetapi pengguna perlu campur tangan secara manual untuk captcha/kawalan risiko/pengesahan log masuk, kemudian kembali kepada automasi. Termasuk keperluan dipacu permintaan untuk pengambilalihan mudah alih/desktop dan pemaparan mudah alih/desktop pelayar Tetapan."
+description_vi: "Máy tính để bàn ảo không giao diện Linux dựa trên KasmVNC, với tự động hóa ưu tiên AI và chuyển đổi thủ công. Sử dụng khi hầu hết các bước được tự động hóa nhưng người dùng phải can thiệp thủ công vào captcha/kiểm soát rủi ro/phê duyệt đăng nhập, sau đó quay lại tự động hóa. Bao gồm Cài đặt theo nhu cầu cho tiếp quản di động/máy tính để bàn và kết xuất trình duyệt di động/máy tính để bàn."
 
 ---
 

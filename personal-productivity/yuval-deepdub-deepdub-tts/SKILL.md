@@ -2,6 +2,10 @@
 name: Deepdub TTS
 version: 0.1.0
 description: 使用 Deepdub 生成语音音频并将其附加为媒体文件（与 Telegram 兼容）。
+description_en: "Use Deepdub to generate speech audio and attach it as a media file (compatible with Telegram)."
+description_ar: "استخدم Deepdub لإنشاء صوت الكلام وإرفاقه كملف وسائط (متوافق مع Telegram)."
+description_ms: "Hasilkan audio pertuturan dengan Deepdub dan lampirkan sebagai fail media (serasi dengan Telegram)."
+description_vi: "Tạo âm thanh giọng nói bằng Deepdub và đính kèm dưới dạng tệp phương tiện (tương thích với Telegram)."
 tags: [tts, deepdub, audio, telegram]
 metadata: {"clawdbot":{"requires":{"bins":["python3"],"env":["DEEPDUB_API_KEY","DEEPDUB_VOICE_PROMPT_ID"]},"primaryEnv":"DEEPDUB_API_KEY"}}
 ---

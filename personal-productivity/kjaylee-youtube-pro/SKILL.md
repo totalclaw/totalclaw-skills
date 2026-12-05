@@ -1,6 +1,10 @@
 ---
 name: youtube-pro
 description: 高级 YouTube 分析、文字记录和元数据提取。
+description_en: "Advanced YouTube analytics, transcripts, and metadata extraction."
+description_ar: "تحليلات YouTube المتقدمة والنصوص واستخراج البيانات الوصفية."
+description_ms: "Analisis YouTube lanjutan, transkrip dan pengekstrakan metadata."
+description_vi: "Phân tích YouTube, bản ghi và trích xuất siêu dữ liệu cao cấp."
 metadata: {"clawdbot":{"emoji":"📺"}}
 ---
 

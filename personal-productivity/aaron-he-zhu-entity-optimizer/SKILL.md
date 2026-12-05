@@ -3,6 +3,14 @@ name: entity-optimizer
 version: "3.0.0"
 description: |
   当用户要求“优化实体存在”、“构建知识图谱”、“改进知识面板”、“实体审核”、“建立品牌实体”、“Google不知道我的品牌”、“没有知识面板”或“将我的品牌建立为实体”时，应该使用此技能。与公共搜索和人工智能查询测试独立工作；当您连接 ~~知识图 + ~~SEO 工具 + ~~用于自动实体分析的 AI 监视器时，效果会增强。对于结构化数据实现，请参阅 schema-markup-generator。对于内容级 AI 优化，请参阅 geo-content-optimizer。
+description_en: >-
+  Use this skill when the user asks to "optimize entity presence," "build a knowledge graph," "improve the knowledge panel," "entity audit," "establish a brand entity," "Google doesn't know my brand," "no knowledge panel," or "establish my brand as an entity." Works independently with public search and AI query testing; enhanced when you connect ~~Knowledge Graph + ~~SEO tools + ~~AI monitor for automated entity analysis. For structured data implementation, see schema-markup-generator. For content-level AI optimization, see geo-content-optimizer.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تحسين وجود الكيان" أو "بناء رسم بياني للمعرفة" أو "تحسين لوحة المعرفة" أو "تدقيق الكيان" أو "بناء كيان العلامة التجارية" أو "Google لا يعرف علامتي التجارية" أو "لا توجد لوحة معرفة" أو "تأسيس علامتي التجارية ككيان". تعمل بشكل مستقل مع اختبارات البحث العام واستعلامات الذكاء الاصطناعي؛ وتتعزز عند ربط ~~رسم المعرفة + ~~أدوات SEO + ~~مراقب الذكاء الاصطناعي لتحليل الكيانات تلقائيًا. لتنفيذ البيانات المنظمة، راجع schema-markup-generator. لتحسين المحتوى على مستوى الذكاء الاصطناعي، راجع geo-content-optimizer.
+description_ms: >-
+  Kemahiran ini harus digunakan apabila pengguna meminta "optimumkan kehadiran entiti", "bina graf pengetahuan", "perbaiki panel pengetahuan", "audit entiti", "bina entiti jenama", "Google tidak mengenali jenama saya", "tiada panel pengetahuan" atau "jadikan jenama saya sebagai entiti". Berfungsi secara bebas dengan carian awam dan ujian pertanyaan AI; keberkesanan meningkat apabila anda menyambungkan ~~graf pengetahuan + ~~alat SEO + ~~pemantau AI untuk analisis entiti automatik. Untuk pelaksanaan data berstruktur, rujuk schema-markup-generator. Untuk pengoptimuman AI peringkat kandungan, rujuk geo-content-optimizer.
+description_vi: >-
+  Nên dùng Kỹ năng này khi người dùng yêu cầu "tối ưu hóa sự hiện diện thực thể", "xây dựng knowledge graph", "cải thiện knowledge panel", "kiểm tra thực thể", "xây dựng thực thể thương hiệu", "Google không biết thương hiệu của tôi", "không có knowledge panel" hoặc "xây dựng thương hiệu của tôi thành thực thể". Hoạt động độc lập với tìm kiếm công khai và truy vấn AI; tăng cường khi bạn kết nối ~~công cụ knowledge graph + ~~SEO + ~~AI monitor để phân tích thực thể tự động. Để triển khai dữ liệu có cấu trúc, hãy xem schema-markup-generator. Để tối ưu hóa AI cấp nội dung, hãy xem geo-content-optimizer.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

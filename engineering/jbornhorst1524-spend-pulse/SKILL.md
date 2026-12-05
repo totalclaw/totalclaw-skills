@@ -1,6 +1,10 @@
 ---
 name: spend-pulse
 description: 通过 Plaid 主动发出支出提醒。通过基于速度的警报，根据每月预算跟踪信用卡支出。
+description_en: "Send proactive spend reminders with Plaid. Track credit card spending against your monthly budget with speed-based alerts."
+description_ar: "أرسل تذكيرات استباقية للإنفاق باستخدام Plaid. تتبع إنفاق بطاقة الائتمان مقابل ميزانيتك الشهرية من خلال التنبيهات المستندة إلى السرعة."
+description_ms: "Hantar peringatan perbelanjaan secara proaktif melalui Plaid. Jejak perbelanjaan kad kredit berbanding belanjawan bulanan dengan amaran berasaskan halaju."
+description_vi: "Chủ động gửi nhắc nhở chi tiêu qua Plaid. Theo dõi chi tiêu thẻ tín dụng theo ngân sách hàng tháng với cảnh báo dựa trên tốc độ."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: crawl-for-ai
 description: 使用本地 Crawl4AI 实例进行网页抓取。用于通过 JavaScript 渲染获取整页内容。对于复杂的页面，比 Tavilly 更好。无限制使用。
+description_en: "Use a local Crawl4AI instance for web scraping. Used to get full page content via JavaScript rendering. For complex pages, better than Tavilly. Unlimited use."
+description_ar: "استخدم مثيل Crawl4AI المحلي لتجريد الويب. يُستخدم للحصول على محتوى الصفحة بالكامل عبر عرض JavaScript. للصفحات المعقدة، أفضل من Tavilly. استخدام غير محدود."
+description_ms: "Gunakan instans Crawl4AI tempatan untuk pengikisan halaman web. Digunakan untuk mendapatkan kandungan halaman penuh melalui paparan JavaScript. Lebih baik daripada Tavilly untuk halaman kompleks. Penggunaan tanpa had."
+description_vi: "Sử dụng phiên bản Crawl4AI cục bộ để thu thập trang web. Dùng để lấy toàn bộ nội dung trang qua kết xuất JavaScript. Tốt hơn Tavilly với các trang phức tạp. Sử dụng không giới hạn."
 version: 1.0.1
 author: Ania
 requiresEnv:

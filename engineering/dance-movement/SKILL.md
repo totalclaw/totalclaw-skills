@@ -1,6 +1,10 @@
 ---
 name: dance-movement
 description: 适合从未跳舞过的人的社交舞基础知识和动作技巧。当有人想要在活动中跳舞而不尴尬、通过运动来缓解压力、通过身体活动与他人联系或建立身体意识时使用。
+description_en: "Social dance basics and movement techniques for people who have never danced before. Used when someone wants to dance at an event without embarrassment, relieve stress through movement, connect with others through physical activity, or build body awareness."
+description_ar: "أساسيات الرقص الاجتماعي وتقنيات الحركة للأشخاص الذين لم يرقصوا من قبل. يُستخدم عندما يريد شخص ما الرقص في حدث ما دون إحراج، أو تخفيف التوتر من خلال الحركة، أو التواصل مع الآخرين من خلال النشاط البدني، أو بناء الوعي الجسدي."
+description_ms: "Pengetahuan asas dan teknik pergerakan tarian sosial untuk orang yang tidak pernah menari. Digunakan apabila seseorang ingin menari di majlis tanpa kekok, melepaskan tekanan melalui senaman, berhubung dengan orang lain melalui aktiviti fizikal atau membina kesedaran badan."
+description_vi: "Kiến thức cơ bản và kỹ thuật động tác khiêu vũ xã hội dành cho người chưa từng khiêu vũ. Sử dụng khi ai đó muốn khiêu vũ tại sự kiện mà không ngại ngùng, giảm căng thẳng qua vận động, kết nối với người khác qua hoạt động thể chất hoặc xây dựng nhận thức cơ thể."
 metadata:
   category: life
   tagline: >-

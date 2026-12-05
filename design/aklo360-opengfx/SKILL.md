@@ -1,6 +1,10 @@
 ---
 name: opengfx-logo
 description: 生成带有图标+文字标记+锁定的完整徽标系统。根据自然语言提示创建可用于生产的 SVG 矢量徽标。当用户请求徽标、品牌标志、图标设计或视觉识别基础时使用。
+description_en: "Generate a complete logo system with icon + text mark + lock. Create production-ready SVG vector logos based on natural language cues. Used when a user requests a logo, brand mark, icon design, or visual identity foundation."
+description_ar: "إنشاء نظام شعار كامل مع أيقونة + علامة نصية + قفل. قم بإنشاء شعارات SVG متجهة جاهزة للإنتاج بناءً على إشارات اللغة الطبيعية. يُستخدم عندما يطلب المستخدم شعارًا أو علامة تجارية أو تصميم أيقونة أو أساس هوية بصرية."
+description_ms: "Jana sistem lencana lengkap dengan ikon + tanda teks + kunci. Cipta lencana vektor SVG sedia produksi berdasarkan gesaan bahasa semula jadi. Digunakan apabila pengguna meminta lencana, logo jenama, reka bentuk ikon atau asas identiti visual."
+description_vi: "Tạo hệ thống biểu trưng hoàn chỉnh với biểu tượng + nhãn văn bản + khóa. Tạo biểu trưng vector SVG sẵn sàng sản xuất theo gợi ý ngôn ngữ tự nhiên. Dùng khi người dùng yêu cầu biểu trưng, logo thương hiệu, thiết kế biểu tượng hoặc nền tảng nhận diện thị giác."
 version: 1.3.0
 note: This is the INTERNAL implementation skill for OpenGFX. For the external SERVICE documentation (ACP/x402 API), see clawhub.com/skills/opengfx.
 ---

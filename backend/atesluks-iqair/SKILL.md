@@ -2,6 +2,14 @@
 name: iqair
 description: |
   从 IQAir API 获取全球任何地点的实时空气质量数据。返回带有视觉指示器和质量级别的 AQI（空气质量指数）。当被问及特定城市/地点的空气质量、污染水平或 AQI 时使用（例如，“里加的空气怎么样？”、“北京外出安全吗？”、“空气质量怎么样？”）。当被问及一般天气时，也可以使用空气质量信息来补充天气数据（例如，“布达佩斯的天气怎么样？”、“今天的天气怎么样？”）。
+description_en: >-
+  Get real-time air quality data for any location worldwide from IQAir API. Returns AQI (Air Quality Index) with visual indicators and quality levels. Use when asked about air quality, pollution levels, or AQI for a specific city/location (e.g., "How's the air in Riga?", "Is it safe to go out in Beijing?", "What's the air quality like?"). Can also supplement weather data with air quality info when asked about general weather (e.g., "What's the weather like in Budapest?", "How's the weather today?").
+description_ar: >-
+  الحصول على بيانات جودة الهواء الفورية لأي موقع في العالم من IQAir API. إرجاع مؤشر جودة الهواء (AQI) مع مؤشرات بصرية ومستويات الجودة. يُستخدم عند السؤال عن جودة الهواء أو مستويات التلوث أو AQI لمدينة/موقع محدد (مثل "كيف هو الهواء في ريغا؟"، "هل الخروج آمن في بكين؟"، "كيف جودة الهواء؟"). عند السؤال عن الطقس العام، يمكن أيضًا استخدام معلومات جودة الهواء لتكملة بيانات الطقس (مثل "كيف هو الطقس في بودابست؟"، "كيف هو الطقس اليوم؟").
+description_ms: >-
+  Dapatkan data kualiti udara masa nyata untuk mana-mana lokasi di dunia daripada IQAir API. Kembalikan AQI (Indeks Kualiti Udara) dengan penunjuk visual dan tahap kualiti. Gunakan apabila ditanya tentang kualiti udara, tahap pencemaran atau AQI bagi bandar/lokasi tertentu (contohnya, "Bagaimana udara di Riga?", "Adakah selamat untuk keluar di Beijing?", "Bagaimana kualiti udara?"). Boleh juga digunakan untuk melengkapkan data cuaca dengan maklumat kualiti udara apabila ditanya tentang cuaca umum (contohnya, "Bagaimana cuaca di Budapest?", "Bagaimana cuaca hari ini?").
+description_vi: >-
+  Lấy dữ liệu chất lượng không khí thời gian thực cho bất kỳ địa điểm nào trên toàn cầu từ IQAir API. Trả về AQI (Chỉ số chất lượng không khí) kèm chỉ báo trực quan và mức chất lượng. Sử dụng khi được hỏi về chất lượng không khí, mức ô nhiễm hoặc AQI của một thành phố/địa điểm cụ thể (ví dụ: "Không khí ở Riga thế nào?", "Có an toàn khi ra ngoài ở Bắc Kinh không?", "Chất lượng không khí thế nào?"). Cũng có thể dùng thông tin chất lượng không khí để bổ sung dữ liệu thời tiết khi được hỏi về thời tiết chung (ví dụ: "Thời tiết ở Budapest thế nào?", "Thời tiết hôm nay thế nào?").
 metadata:
   openclaw:
     homepage: https://github.com/atesluks/openclaw-skill-iqair

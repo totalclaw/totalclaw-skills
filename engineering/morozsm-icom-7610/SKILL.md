@@ -1,6 +1,10 @@
 ---
 name: icom-7610
 description: 通过 USB/LAN 控制 Icom IC-7610 收发器。获取/设置频率、模式、功率、S-meter、SWR。 CW 键控和信标模式。远程电源开/关。
+description_en: "Controls the Icom IC-7610 transceiver via USB/LAN. Get /Settings frequency, mode, power, S-meter, SWR. CW keying and beacon modes. Remote power on/off."
+description_ar: "يتحكم في جهاز الإرسال والاستقبال Icom IC-7610 عبر USB/LAN. احصل على /الإعدادات التردد، الوضع، الطاقة، S-meter، SWR. مفاتيح CW وأوضاع المنارة. تشغيل/إيقاف الطاقة عن بعد."
+description_ms: "Kawal transceiver Icom IC-7610 melalui USB/LAN. Dapatkan/Tetapan frekuensi, mod, kuasa, S-meter, SWR. Penguncian CW dan mod suar. Hidup/mati kuasa jauh."
+description_vi: "Điều khiển bộ thu phát Icom IC-7610 qua USB/LAN. Lấy/Cài đặt tần số, chế độ, công suất, S-meter, SWR. Điều khiển phím CW và chế độ beacon. Bật/tắt nguồn từ xa."
 metadata: {"openclaw":{"emoji":"📻","homepage":"https://clawhub.ai/morozsm/icom-7610","requires":{"bins":["rigctl","curl","python3"]},"install":[{"id":"hamlib","kind":"brew","formula":"hamlib","bins":["rigctl"],"label":"Install Hamlib (rigctl)"}]}}
 ---
 

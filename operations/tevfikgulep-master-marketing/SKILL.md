@@ -1,6 +1,10 @@
 ---
 name: master-marketing
 description: 集增长策略、内容重组和趋势监控于一体的一体化营销引擎。通过数据驱动的策略、跨所有平台重新调整内容以及实时趋势分析来推动增长。
+description_en: "Integrated marketing engine that combines growth strategy, content restructuring and trend monitoring. Drive growth with data-driven strategies, repurposed content across all platforms, and real-time trend analysis."
+description_ar: "محرك تسويق متكامل يجمع بين استراتيجية النمو وإعادة هيكلة المحتوى ومراقبة الاتجاهات. قم بقيادة النمو من خلال الاستراتيجيات المستندة إلى البيانات، والمحتوى المُعاد توجيهه عبر جميع الأنظمة الأساسية، وتحليل الاتجاهات في الوقت الفعلي."
+description_ms: "Pemasaran bersepadu Enjin yang menggabungkan strategi pertumbuhan, penyusunan semula kandungan dan pemantauan trend. Memacu pertumbuhan melalui strategi dipacu data, penyesuaian semula kandungan merentas semua platform dan analisis trend masa nyata."
+description_vi: "Một công cụ marketing tích hợp hợp nhất chiến lược tăng trưởng, tái cấu trúc nội dung và giám sát xu hướng. Thúc đẩy tăng trưởng thông qua chiến lược dựa trên dữ liệu, tái điều chỉnh nội dung trên mọi nền tảng và phân tích xu hướng theo thời gian thực."
 metadata:
   openclaw:
     emoji: "🚀"

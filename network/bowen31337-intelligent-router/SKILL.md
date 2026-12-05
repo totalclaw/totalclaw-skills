@@ -1,6 +1,10 @@
 ---
 name: intelligent-router
 description: 用于子代理任务委派的智能模型路由。根据任务复杂度、成本和能力要求选择最佳模型。通过将简单的任务转移到更便宜的模型来降低成本，同时保持复杂工作的质量。
+description_en: "Smart model routing for subagent task delegation. Select the best model based on task complexity, cost and capability requirements. Reduce costs by offloading simple tasks to cheaper models while maintaining quality for complex jobs."
+description_ar: "توجيه النموذج الذكي لتفويض مهام الوكيل الفرعي. حدد أفضل نموذج بناءً على تعقيد المهمة والتكلفة ومتطلبات القدرة. يمكنك تقليل التكاليف عن طريق تفريغ المهام البسيطة إلى نماذج أرخص مع الحفاظ على الجودة بالنسبة للوظائف المعقدة."
+description_ms: "Penghalaan model pintar untuk pendelegasian tugas sub-ejen. Pilih model terbaik berdasarkan kerumitan tugas, kos dan keperluan keupayaan. Kurangkan kos dengan memindahkan tugas mudah kepada model yang lebih murah sambil mengekalkan kualiti kerja kompleks."
+description_vi: "Định tuyến mô hình thông minh cho ủy thác nhiệm vụ tác nhân con. Chọn mô hình tốt nhất dựa trên độ phức tạp, chi phí và yêu cầu năng lực. Giảm chi phí bằng cách chuyển nhiệm vụ đơn giản sang mô hình rẻ hơn trong khi vẫn giữ chất lượng cho công việc phức tạp."
 version: 3.2.0
 core: true
 ---

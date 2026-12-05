@@ -2,6 +2,10 @@
 name: speechall-cli
 description: |
   安装并使用 voiceall CLI 工具进行语音转文本转录。当用户想要执行以下操作时使用：(1) 将音频或视频文件转录为文本，(2) 在 macOS 或 Linux 上安装 Speechall，(3) 列出可用的 STT 模型及其功能，(4) 使用终端中的说话者分类、字幕或其他转录功能。在提及语音、音频转录 CLI 或命令行中的语音转文本时触发。
+description_en: "Install and use the voiceall CLI tool for speech-to-text transcription. Use when the user wants to: (1) transcribe audio or video files to text, (2) install Speechall on macOS or Linux, (3) list available STT models and their capabilities, (4) use speaker diarization, subtitles, or other transcription features from the terminal. Triggers on mentions of speech, audio transcription CLI, or speech-to-text in the command line."
+description_ar: "تثبيت واستخدام أداة voiceall CLI لتحويل الكلام إلى نص. يُستخدم عندما يريد المستخدم: (1) تحويل ملف صوتي أو فيديو إلى نص، (2) تثبيت Speechall على macOS أو Linux، (3) سرد نماذج STT المتاحة وقدراتها، (4) استخدام تصنيف المتحدثين أو الترجمة أو ميزات تحويل أخرى في الطرفية. يُفعّل عند ذكر الصوت أو تحويل الصوت CLI أو تحويل الكلام إلى نص في سطر الأوامر."
+description_ms: "Pasang dan gunakan alat voiceall CLI untuk transkripsi pertuturan ke teks. Gunakan apabila pengguna ingin: (1) mentranskripsi fail audio atau video ke teks, (2) memasang Speechall pada macOS atau Linux, (3) menyenaraikan model STT yang tersedia dan keupayaannya, (4) menggunakan pengelasan penutur, sari kata atau ciri transkripsi lain dalam terminal. Dicetuskan apabila menyebut pertuturan, transkripsi audio CLI atau pertuturan ke teks dalam baris arahan."
+description_vi: "Cài đặt và sử dụng công cụ voiceall CLI để chuyển giọng nói thành văn bản. Sử dụng khi người dùng muốn: (1) chuyển tệp âm thanh hoặc video thành văn bản, (2) cài đặt Speechall trên macOS hoặc Linux, (3) liệt kê các mô hình STT khả dụng và tính năng của chúng, (4) sử dụng phân loại người nói, phụ đề hoặc các tính năng chuyển đổi khác trong terminal. Kích hoạt khi nhắc đến giọng nói, chuyển âm thanh CLI hoặc chuyển giọng nói thành văn bản trong dòng lệnh."
 
 ---
 

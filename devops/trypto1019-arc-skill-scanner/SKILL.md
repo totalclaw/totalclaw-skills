@@ -1,6 +1,10 @@
 ---
 name: skill-scanner
 description: 在安装 OpenClaw 技能之前扫描其安全漏洞。在评估来自 ClawHub 或任何第三方来源的新技能时使用。检测凭证窃取者、数据泄露、恶意 URL、混淆代码和供应链攻击。
+description_en: "Scan OpenClaw Skill for security vulnerabilities before installing it. Used when evaluating new Skill from ClawHub or any third party source. Detect credential stealers, data breaches, malicious URL, obfuscated code, and supply chain attacks."
+description_ar: "قم بمسح OpenClaw مهارة بحثًا عن الثغرات الأمنية قبل تثبيته. يُستخدم عند تقييم مهارة الجديد من ClawHub أو أي مصدر خارجي. اكتشف سارقي بيانات الاعتماد، وخروقات البيانات، والبرمجيات الخبيثة URL، والتعليمات المبهمة، وهجمات سلسلة التوريد."
+description_ms: "Imbas OpenClaw Kemahiran untuk kelemahan keselamatan sebelum memasangnya. Gunakan semasa menilai Kemahiran baharu daripada ClawHub atau mana-mana sumber pihak ketiga. Kesan pencuri kelayakan, kebocoran data, URL berniat jahat, kod yang dikaburkan dan serangan rantaian bekalan."
+description_vi: "Quét lỗ hổng bảo mật của OpenClaw Kỹ năng trước khi cài đặt. Sử dụng khi đánh giá Kỹ năng mới từ ClawHub hoặc bất kỳ nguồn bên thứ ba nào. Phát hiện kẻ đánh cắp thông tin xác thực, rò rỉ dữ liệu, URL độc hại, mã bị làm rối và tấn công chuỗi cung ứng."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🔒", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

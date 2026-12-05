@@ -1,6 +1,10 @@
 ---
 name: civitai-ai-art
 description: 使用 CivitAI 的 JavaScript SDK 生成 AI 艺术作品。当用户想要使用 CivitAI 的稳定扩散模型创建 AI 生成的图像时使用，包括动漫风格的插图、角色艺术或具有特定提示、负面提示、种子和采样设置的自定义生成。
+description_en: "Generate AI artwork using CivitAI’s JavaScript SDK. Used when users want to create AI-generated images using CivitAI's stable diffusion model, including anime-style illustrations, Role art, or custom generation with specific cues, negative cues, seeds, and sampling Settings."
+description_ar: "قم بإنشاء عمل فني بتقنية الذكاء الاصطناعي باستخدام JavaScript الخاص بـ CivitAI SDK. يُستخدم عندما يرغب المستخدمون في إنشاء صور تم إنشاؤها بواسطة الذكاء الاصطناعي باستخدام نموذج الانتشار المستقر لـ CivitAI، بما في ذلك الرسوم التوضيحية بنمط الرسوم المتحركة أو فن دور أو إنشاء مخصص بإشارات محددة وإشارات سلبية وبذور وأخذ عينات الإعدادات."
+description_ms: "Gunakan SDK JavaScript CivitAI untuk menjana karya seni AI. Gunakan apabila pengguna ingin mencipta imej janaan AI menggunakan model penyebaran stabil CivitAI, termasuk ilustrasi gaya anime, seni Peranan atau penjanaan tersuai dengan prompt, prompt negatif, benih dan Tetapan pensampelan tertentu."
+description_vi: "Sử dụng SDK JavaScript của CivitAI để tạo tác phẩm nghệ thuật AI. Sử dụng khi người dùng muốn tạo hình ảnh do AI tạo bằng mô hình stable diffusion của CivitAI, bao gồm minh họa phong cách anime, nghệ thuật Vai trò hoặc tạo tùy chỉnh với lời nhắc cụ thể, lời nhắc phủ định, seed và Cài đặt lấy mẫu."
 
 ---
 

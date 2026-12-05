@@ -2,6 +2,10 @@
 name: convex-setup-auth
 description: 设置 Convex 身份验证、身份映射和访问控制。用于登录、验证
   providers, users tables, protected functions, or roles in a Convex app.
+description_en: "Settings Convex authentication, identity mapping and access control. Used for login and verification"
+description_ar: "الإعدادات المصادقة المحدبة ورسم خرائط الهوية والتحكم في الوصول. تستخدم لتسجيل الدخول والتحقق"
+description_ms: "Tetapan Pengesahan identiti Convex, pemetaan identiti dan kawalan akses. Untuk log masuk, pengesahan"
+description_vi: "Cài đặt Xác thực Convex, ánh xạ danh tính và kiểm soát truy cập. Dùng để đăng nhập, xác minh"
 ---
 
 # Convex Authentication Setup

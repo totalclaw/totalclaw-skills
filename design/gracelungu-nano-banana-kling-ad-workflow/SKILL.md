@@ -2,6 +2,10 @@
 name: nano-banana-kling-ad-workflow
 description: |
   使用 Nano Banana 图像生成加上带有对话的 Kling 3.0 视频合成，重新创建低预算的 AI 视频广告工作流程，包括提示设计、场景规划、成本控制和导出切换。当用户想要用少量信用预算快速（通常在几个小时内）制作电影广告，或需要 Deon 风格的 Nano Banana + Kling 管道时使用。
+description_en: "Recreate a low-budget AI video ad workflow with Nano Banana image generation plus Kling 3.0 video synthesis with dialogue, including prompt design, scene planning, cost control, and export handoff. Use when users want to produce a cinematic ad quickly (often within hours) on a small credit budget, or need a Deon-style Nano Banana + Kling pipeline."
+description_ar: "أعد إنشاء سير عمل إعلانات فيديو بالذكاء الاصطناعي بميزانية منخفضة باستخدام توليد صور Nano Banana مع تركيب فيديو Kling 3.0 الحواري، بما في ذلك تصميم التلميحات وتخطيط المشاهد والتحكم في التكلفة والتبديل عند التصدير. يُستخدم عندما يريد المستخدم إنتاج إعلان سينمائي بسرعة (عادة خلال ساعات) بميزانية رصيد صغيرة، أو يحتاج إلى خط أنابيب Nano Banana + Kling بأسلوب Deon."
+description_ms: "Cipta semula aliran kerja iklan video AI bajet rendah menggunakan penjanaan imej Nano Banana serta sintesis video Kling 3.0 dengan Sembang, termasuk reka bentuk gesaan, perancangan babak, kawalan kos dan pertukaran eksport. Gunakan apabila pengguna ingin menghasilkan iklan sinematik dengan cepat (biasanya dalam beberapa jam) dengan bajet kredit kecil, atau memerlukan saluran Nano Banana + Kling gaya Deon."
+description_vi: "Tạo lại quy trình quảng cáo video AI ngân sách thấp bằng tạo hình ảnh Nano Banana kết hợp tổng hợp video Kling 3.0 với Trò chuyện, bao gồm thiết kế gợi ý, lập kế hoạch cảnh, kiểm soát chi phí và chuyển đổi xuất. Dùng khi người dùng muốn tạo quảng cáo điện ảnh nhanh (thường trong vài giờ) với ngân sách tín dụng nhỏ, hoặc cần pipeline Nano Banana + Kling kiểu Deon."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: add-wish
 description: 将任何产品保存到通用愿望清单中。将任何产品 URL 转换为一键式“保存以供以后使用”链接。与任何零售商、任何人工智能平台合作，零设置。
+description_en: >-
+  Save any product to a universal wish list. Convert any product URL to a one-click "Save for later" link. Work with any retailer, any AI platform, zero Settings.
+description_ar: >-
+  احفظ أي منتج في قائمة الرغبات العالمية. قم بتحويل أي منتج URL إلى رابط "حفظ لوقت لاحق" بنقرة واحدة. اعمل مع أي بائع تجزئة، أو أي نظام أساسي للذكاء الاصطناعي، صفر الإعدادات.
+description_ms: >-
+  Simpan mana-mana produk ke senarai hasrat universal. Tukar mana-mana produk URL kepada pautan "simpan untuk kemudian" satu klik. Berfungsi dengan mana-mana peruncit, mana-mana platform AI, sifar Tetapan.
+description_vi: >-
+  Lưu bất kỳ sản phẩm nào vào danh sách mong muốn phổ quát. Chuyển đổi bất kỳ sản phẩm URL nào thành liên kết "lưu để dùng sau" một cú nhấp. Hoạt động với mọi nhà bán lẻ, mọi nền tảng AI, không cần Cài đặt.
 version: 1.1.0
 author: wishfinity
 tags: [shopping, wishlist, ecommerce, gifts, gift-ideas, product-recommendations, save-for-later, add-to-wishlist, add-to-cart, cart, bookmark, favorites, gift-registry, wish-list, price-tracking, deal-finder, shopping-agent, ai-commerce, product-discovery, retail, compare-products, gift-coordination, shopping-cart, checkout, buy-later, product-metadata, product-enrichment, purchase-intent, social-commerce, gifting, demand-signal, conversion, shopper-acquisition, viral-commerce]

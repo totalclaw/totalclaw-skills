@@ -1,6 +1,10 @@
 ---
 name: "ceo-advisor"
 description: 战略决策、组织发展和利益相关者管理的行政领导指导。在规划战略、准备董事会演示、管理投资者、发展组织文化、制定执行决策、筹款时使用，或者当用户提及首席执行官、战略规划、董事会会议、投资者更新、组织领导力或执行战略时使用。
+description_en: "Executive leadership guidance on strategic decision-making, organizational development and stakeholder management. Use when planning strategy, preparing board presentations, managing investors, developing organizational culture, making executive decisions, fundraising, or when the user refers to the CEO, strategic planning, board meetings, investor updates, organizational leadership, or executive strategy."
+description_ar: "توجيهات القيادة التنفيذية بشأن اتخاذ القرارات الاستراتيجية والتطوير التنظيمي وإدارة أصحاب المصلحة. يُستخدم عند تخطيط الإستراتيجية، أو إعداد العروض التقديمية لمجلس الإدارة، أو إدارة المستثمرين، أو تطوير الثقافة التنظيمية، أو اتخاذ القرارات التنفيذية، أو جمع الأموال، أو عندما يشير المستخدم إلى الرئيس التنفيذي، أو التخطيط الاستراتيجي، أو اجتماعات مجلس الإدارة، أو تحديثات المستثمرين، أو القيادة التنظيمية، أو الاستراتيجية التنفيذية."
+description_ms: "Bimbingan kepimpinan eksekutif untuk keputusan strategik, pembangunan organisasi dan pengurusan pihak berkepentingan. Gunakan semasa merancang strategi, menyediakan pembentangan lembaga, mengurus pelabur, membangunkan budaya organisasi, membuat keputusan eksekutif, mengumpul dana, atau apabila pengguna menyebut ketua pegawai eksekutif, perancangan strategik, mesyuarat lembaga, kemas kini pelabur, kepimpinan organisasi atau strategi eksekutif."
+description_vi: "Hướng dẫn lãnh đạo hành chính về ra quyết định chiến lược, phát triển tổ chức và quản lý các bên liên quan. Dùng khi lập kế hoạch chiến lược, chuẩn bị thuyết trình hội đồng quản trị, quản lý nhà đầu tư, phát triển văn hóa tổ chức, đưa ra quyết định điều hành, gây quỹ, hoặc khi người dùng nhắc đến CEO, lập kế hoạch chiến lược, họp hội đồng quản trị, cập nhật nhà đầu tư, lãnh đạo tổ chức hoặc chiến lược điều hành."
 license: MIT
 metadata:
   version: 2.0.0

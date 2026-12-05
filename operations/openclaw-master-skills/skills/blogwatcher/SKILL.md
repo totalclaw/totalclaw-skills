@@ -1,6 +1,10 @@
 ---
 name: blogwatcher
 description: Monitor blogs and RSS/Atom feeds for updates using the blogwatcher CLI.
+description_zh: "使用 blogwatcher CLI 监控博客和 RSS/Atom 订阅源的更新。"
+description_ar: "راقب المدونات وتغذيات RSS/Atom للتحديثات باستخدام واجهة سطر الأوامر blogwatcher."
+description_ms: "Pantau blog dan suapan RSS/Atom untuk kemas kini menggunakan CLI blogwatcher."
+description_vi: "Theo dõi blog và feed RSS/Atom để cập nhật bằng CLI blogwatcher."
 homepage: https://github.com/Hyaxia/blogwatcher
 metadata: {"clawdbot":{"emoji":"📰","requires":{"bins":["blogwatcher"]},"install":[{"id":"go","kind":"go","module":"github.com/Hyaxia/blogwatcher/cmd/blogwatcher@latest","bins":["blogwatcher"],"label":"Install blogwatcher (go)"}]}}
 ---

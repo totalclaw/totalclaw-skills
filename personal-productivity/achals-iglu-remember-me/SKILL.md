@@ -1,6 +1,10 @@
 ---
 name: remember-me
 description: 记住这个触发器：记忆更新+回忆偏好、目标、界限、之前的工作、决定、日期和待办事项。当用户要求记住、继续之前的上下文、个性化行为或检索之前决定的内容时使用。
+description_en: "Remember this trigger: memory update + recall preferences, goals, boundaries, previous work, decisions, dates, and to-dos. Used when the user asks to remember, continue previous context, personalize behavior, or retrieve previously decided content."
+description_ar: "تذكر هذا المشغل: تحديث الذاكرة + استدعاء التفضيلات والأهداف والحدود والعمل السابق والقرارات والتواريخ والمهام. يتم استخدامه عندما يطلب المستخدم التذكر أو متابعة السياق السابق أو تخصيص السلوك أو استرجاع ما تقرر سابقًا."
+description_ms: "Ingat pencetus ini: Memori kemas kini + ingat semula keutamaan, matlamat, had, kerja terdahulu, keputusan, tarikh dan tugasan. Gunakan apabila pengguna meminta untuk mengingati, menyambung konteks terdahulu, memperibadikan tingkah laku atau mendapatkan semula keputusan terdahulu."
+description_vi: "Ghi nhớ trình kích hoạt này: Bộ nhớ cập nhật + nhớ lại sở thích, mục tiêu, giới hạn, công việc trước đây, quyết định, ngày tháng và việc cần làm. Sử dụng khi người dùng yêu cầu ghi nhớ, tiếp tục ngữ cảnh trước đó, cá nhân hóa hành vi hoặc truy xuất nội dung đã quyết định trước đây."
 
 ---
 

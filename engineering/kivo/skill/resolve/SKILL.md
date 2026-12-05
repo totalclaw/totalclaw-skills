@@ -1,6 +1,10 @@
 ---
 name: conflict-resolve
 description: "处理知识冲突的人工裁决请求。展示冲突详情，支持用户选择保留策略（新覆旧、保留旧、合并、标记待定）。"
+description_en: "Handle human adjudication requests for knowledge conflicts. Display conflict details and allow users to select retention strategies (overwrite old, retain old, merge, mark pending)."
+description_ar: "التعامل مع طلبات التحكيم البشري للصراعات المعرفية. عرض تفاصيل التعارض والسماح للمستخدمين بتحديد استراتيجيات الاحتفاظ (الكتابة فوق القديم، والاحتفاظ بالقديم، والدمج، ووضع علامة معلق)."
+description_ms: "Memproses permintaan keputusan manusia untuk konflik pengetahuan. Paparkan butiran konflik, benarkan pengguna memilih strategi penyimpanan (baharu ganti lama, kekalkan lama, gabung, tanda belum selesai)."
+description_vi: "Xử lý yêu cầu phán quyết thủ công đối với xung đột tri thức. Hiển thị chi tiết xung đột, hỗ trợ người dùng chọn chiến lược lưu giữ (mới ghi đè cũ, giữ cũ, hợp nhất, đánh dấu chờ xử lý)."
 ---
 
 # ConflictResolveSkill — 冲突裁决

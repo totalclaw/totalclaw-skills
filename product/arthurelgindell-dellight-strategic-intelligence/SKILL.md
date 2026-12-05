@@ -1,6 +1,10 @@
 ---
 name: cio-intelligence
 description: Chief Intelligence Officer analytical framework for AI startups. Use for competitive analysis, technology trend assessment, signal classification, opportunity scoring, threat identification, and strategic intelligence briefings.
+description_zh: "面向 AI 初创公司的首席情报官分析框架。用于竞争分析、技术趋势评估、信号分类、机会评分、威胁识别和战略情报简报。"
+description_ar: "إطار تحليلي لمسؤول الاستخبارات لشركات الذكاء الاصطناعي الناشئة. استخدمه للتحليل التنافسي وتقييم اتجاهات التقنية وتصنيف الإشارات وتقييم الفرص وتحديد التهديدات وإحاطات الاستخبارات الاستراتيجية."
+description_ms: "Rangka kerja analitik Ketua Pegawai Perisikan untuk permulaan AI. Gunakan untuk analisis persaingan, penilaian trend teknologi, klasifikasi isyarat, pemarkahan peluang, pengenalpastian ancaman dan taklimat perisikan strategik."
+description_vi: "Khung phân tích của Giám đốc Tình báo cho các công ty khởi nghiệp AI. Dùng cho phân tích cạnh tranh, đánh giá xu hướng công nghệ, phân loại tín hiệu, chấm điểm cơ hội, nhận diện mối đe dọa và báo cáo tình báo chiến lược."
 ---
 
 # CIO Intelligence Operations

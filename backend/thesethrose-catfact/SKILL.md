@@ -1,6 +1,10 @@
 ---
 name: Cat Fact
 description: 来自 catfact.ninja 的随机猫事实和品种信息（免费，无 API 密钥）
+description_en: "Random cat facts and breed information from catfact.ninja (free, no API key)"
+description_ar: "حقائق عشوائية عن القطط ومعلومات عن السلالات من catfact.ninja (مجانًا، بدون مفتاح API)"
+description_ms: "Fakta kucing rawak dan maklumat baka daripada catfact.ninja (percuma, tanpa kunci API)"
+description_vi: "Sự thật ngẫu nhiên về mèo và thông tin giống mèo từ catfact.ninja (miễn phí, không cần khóa API)"
 read_when:
   - Wanting random cat facts
   - Looking up cat breeds

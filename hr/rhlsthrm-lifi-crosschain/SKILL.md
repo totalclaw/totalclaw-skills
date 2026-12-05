@@ -1,6 +1,10 @@
 ---
 name: lifi
 description: 通过 LI.FI 协议进行跨链代币交换和桥接。获取报价、执行转账、跟踪进度并在超过 35 个区块链上进行 DeFi 操作。
+description_en: "Cross-chain token exchange and bridging via LI.FI protocol. Get quotes, perform transfers, track progress and perform DeFi operations on over 35 blockchains."
+description_ar: "تبادل الرموز المميزة عبر السلسلة وتجسيرها عبر بروتوكول LI.FI. احصل على عروض الأسعار، وقم بإجراء عمليات النقل، وتتبع التقدم، وقم بإجراء عمليات DeFi على أكثر من 35 blockchain."
+description_ms: "Pertukaran dan jambatan token merentas rantaian melalui protokol LI.FI. Dapatkan sebut harga, laksanakan pemindahan, jejak kemajuan dan lakukan operasi DeFi merentas lebih 35 rantaian blok."
+description_vi: "Hoán đổi và cầu nối token liên chuỗi qua giao thức LI.FI. Lấy báo giá, thực hiện chuyển, theo dõi tiến độ và thao tác DeFi trên hơn 35 blockchain."
 user-invocable: true
 argument-hint: "[swap|bridge|track|routes|zap] <details>"
 metadata: {"openclaw":{"emoji":"🔗","requires":{"bins":["curl"]},"primaryEnv":"LIFI_API_KEY"}}

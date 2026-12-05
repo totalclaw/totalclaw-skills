@@ -1,6 +1,10 @@
 ---
 name: gopls-lsp
 description: Go 语言服务器 (gopls) 为 .go 文件提供代码智能、重构和分析。在处理需要自动完成、转到定义、查找引用、错误检测或重构支持的 Go 代码时使用。
+description_en: "Go Language Server (gopls) provides code intelligence, refactoring, and analysis for .go files. Use when working with Go code that requires autocompletion, go to definition, find references, error detection, or refactoring support."
+description_ar: "يوفر Go Language Server (gopls) معلومات حول التعليمات البرمجية وإعادة البناء والتحليل لملفات .go. يُستخدم عند العمل باستخدام كود Go الذي يتطلب الإكمال التلقائي، أو الانتقال إلى التعريف، أو البحث عن المراجع، أو اكتشاف الأخطاء، أو دعم إعادة البناء."
+description_ms: "Pelayan bahasa Go (gopls) menyediakan kecerdasan kod, pemfaktoran semula dan analisis untuk fail .go. Gunakan apabila mengendalikan kod Go yang memerlukan autolengkap, pergi ke definisi, cari rujukan, pengesanan ralat atau sokongan pemfaktoran semula."
+description_vi: "Máy chủ ngôn ngữ Go (gopls) cung cấp trí tuệ mã, tái cấu trúc và phân tích cho các tệp .go. Sử dụng khi xử lý mã Go cần hỗ trợ tự động hoàn thành, chuyển đến định nghĩa, tìm tham chiếu, phát hiện lỗi hoặc tái cấu trúc."
 
 ---
 

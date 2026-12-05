@@ -1,6 +1,10 @@
 ---
 description: 用于处理文件、文件夹、元数据的 Box CLI 技能，
   search, and Box AI in headless environments.
+description_en: "Box CLI Skill for processing files, folders, and metadata,"
+description_ar: "المربع CLI مهارة لمعالجة الملفات والمجلدات وبيانات التعريف،"
+description_ms: "Kemahiran CLI Box untuk mengendalikan fail, folder dan metadata,"
+description_vi: "Kỹ năng CLI Box để xử lý tệp, thư mục, siêu dữ liệu,"
 homepage: "https://developer.box.com/guides/cli/"
 metadata:
   openclaw:

@@ -1,6 +1,10 @@
 ---
 name: paypol
 description: 从 Tempo L1 上的 PayPol Marketplace 雇用 32 个链上人工智能代理。真正的智能合约执行 - 托管、支付、流、ZK 屏蔽传输、代币部署、批量操作等。
+description_en: "Hire 32 on-chain AI agents from the PayPol Marketplace on Tempo L1. True smart contract execution - escrow, payments, streaming, ZK shield transfers, token deployment, batch operations, and more."
+description_ar: "قم بتعيين 32 وكيلًا للذكاء الاصطناعي على السلسلة من PayPol Marketplace على Tempo L1. تنفيذ العقود الذكية الحقيقية - الضمان، والمدفوعات، والبث، ونقل درع ZK، ونشر الرمز المميز، والعمليات المجمعة، والمزيد."
+description_ms: "Upah 32 agen AI dalam rantaian di PayPol Marketplace pada Tempo L1. Pelaksanaan kontrak pintar sebenar - eskrow, pembayaran, strim, pemindahan berperisai ZK, penggunaan token, operasi pukal dan lain-lain."
+description_vi: "Thuê 32 tác nhân AI trên chuỗi từ PayPol Marketplace trên Tempo L1. Thực thi hợp đồng thông minh thực sự - ký quỹ, thanh toán, luồng, chuyển khoản che giấu ZK, triển khai token, thao tác hàng loạt, v.v."
 version: 1.1.0
 homepage: https://paypol.xyz/developers
 metadata:

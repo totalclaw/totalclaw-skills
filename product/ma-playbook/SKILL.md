@@ -1,6 +1,10 @@
 ---
 name: "ma-playbook"
 description: 收购公司或被收购的并购策略。尽职调查、估值、整合和交易结构。在评估收购、准备收购、并购尽职调查、整合规划或交易谈判时使用。
+description_en: "M&A strategies for acquiring companies or being acquired. Due diligence, valuation, integration and transaction structuring. Use when evaluating acquisitions, preparing for acquisitions, M&A due diligence, integration planning, or transaction negotiations."
+description_ar: "استراتيجيات الاندماج والاستحواذ للاستحواذ على الشركات أو الاستحواذ عليها. العناية الواجبة والتقييم والتكامل وهيكلة المعاملات. يُستخدم عند تقييم عمليات الاستحواذ، أو التحضير لعمليات الاستحواذ، أو العناية الواجبة لعمليات الاندماج والاستحواذ، أو تخطيط التكامل، أو مفاوضات المعاملات."
+description_ms: "Strategi M&A syarikat pemeroleh atau sasaran. Usaha wajar, penilaian, integrasi dan struktur transaksi. Digunakan semasa menilai pemerolehan, menyediakan pemerolehan, usaha wajar M&A, perancangan integrasi atau rundingan transaksi."
+description_vi: "Chiến lược M&A mua lại hoặc bị mua lại. Thẩm định, định giá, tích hợp và cấu trúc giao dịch. Sử dụng khi đánh giá thương vụ mua lại, chuẩn bị mua lại, thẩm định M&A, lập kế hoạch tích hợp hoặc đàm phán giao dịch."
 license: MIT
 metadata:
   version: 1.0.0

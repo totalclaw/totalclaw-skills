@@ -1,6 +1,10 @@
 ---
 name: rapay
 description: 通过 Ra Pay CLI 发送合规的法定美元付款——第一个 CLI 原生人工智能支付平台
+description_en: "Send compliant fiat USD payments with Ra Pay CLI - the first CLI native AI payments platform"
+description_ar: "أرسل مدفوعات متوافقة بالعملات الورقية بالدولار الأمريكي باستخدام Ra Pay CLI - أول منصة مدفوعات تعمل بالذكاء الاصطناعي CLI"
+description_ms: "Hantar pembayaran dolar fiat yang mematuhi peraturan melalui Ra Pay CLI — platform pembayaran AI asli CLI pertama"
+description_vi: "Gửi thanh toán pháp định bằng USD tuân thủ qua Ra Pay CLI — nền tảng thanh toán AI gốc CLI đầu tiên"
 homepage: https://rapay.ai
 user-invocable: true
 metadata: {"openclaw": {"emoji": "💸", "requires": {"bins": ["node", "npm"]}, "os": ["darwin", "linux", "win32"], "install": [{"node": "@rapay/cli"}]}}

@@ -1,6 +1,10 @@
 ---
 name: graphql-ts-generator
 description: 通过 CLI 集成，为开发人员和 AI 代理自动从 GraphQL 模式文件生成 TypeScript 类型。
+description_en: "Automatically generate TypeScript types from GraphQL schema files for developers and AI agents via the CLI integration."
+description_ar: "يمكنك إنشاء أنواع TypeScript تلقائيًا من ملفات مخطط GraphQL للمطورين ووكلاء الذكاء الاصطناعي عبر التكامل CLI."
+description_ms: "Jana jenis TypeScript secara automatik daripada fail skema GraphQL untuk pembangun dan ejen AI melalui integrasi CLI."
+description_vi: "Tự động tạo kiểu TypeScript từ tệp lược đồ GraphQL cho nhà phát triển và tác nhân AI thông qua tích hợp CLI."
 
 ---
 

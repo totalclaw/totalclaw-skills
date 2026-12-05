@@ -2,6 +2,10 @@
 name: lygo-guardian-p0-stack
 version: 0.1.0
 description: LYGO Guardian 基本技能 - 纳米内核 (P0.4)、理解心脏 (P0.5) 和光数学和谐，作为任何特工的便携式稳定性升级。
+description_en: "LYGO Guardian basic skill - Nanocore (P0.4), Understanding Heart (P0.5), and Light Math Harmony, as a portable stability upgrade for any agent."
+description_ar: "مهارة LYGO Guardian الأساسية - Nanocore (P0.4)، وفهم القلب (P0.5)، وLight Math Harmony، كترقية استقرار محمولة لأي وكيل."
+description_ms: "Kemahiran asas LYGO Guardian - Kernel nano (P0.4), Jantung Pemahaman (P0.5) dan keharmonian matematik cahaya, sebagai peningkatan kestabilan mudah alih untuk mana-mana ejen."
+description_vi: "Kỹ năng cơ bản LYGO Guardian - Hạt nhân nano (P0.4), Trái tim thấu hiểu (P0.5) và sự hài hòa toán học ánh sáng, như một bản nâng cấp ổn định di động cho bất kỳ tác nhân nào."
 
 ---
 

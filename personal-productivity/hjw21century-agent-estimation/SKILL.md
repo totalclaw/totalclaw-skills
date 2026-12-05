@@ -2,6 +2,10 @@
 name: agent-estimation
 description: |
   使用代理自己的操作单位（工具调用轮次）而不是人工时间来准确估计 AI 代理的工作量。当被要求估计、范围、计划或评估编码任务将花费多长时间时使用。防止代理锚定人类开发人员时间表并严重高估的常见故障模式。输出包含轮数、风险因素和最终挂钟转换的结构化细分。
+description_en: "Accurately estimate AI agent effort using the agent's own unit of work (tool-call rounds) instead of human time. Use when asked to estimate, scope, plan, or assess how long a coding task will take. Prevents the common failure mode where agents anchor on human developer timelines and grossly overestimate. Outputs a structured breakdown with round counts, risk factors, and a final wall-clock conversion."
+description_ar: "قدّر عبء عمل وكيل الذكاء الاصطناعي بدقة باستخدام وحدات عمله الخاصة (جولات استدعاء الأدوات) بدلًا من الوقت البشري. استخدمه عند الطلب لتقدير أو تحديد نطاق أو تخطيط أو تقييم المدة التي ستستغرقها مهمة برمجة. يمنع نمط الفشل الشائع حيث يرتكز الوكيل على جداول مطوري البشر ويبالغ في التقدير. يخرج تفصيلًا منظمًا يتضمن عدد الجولات وعوامل المخاطر والتحويل النهائي للوقت الفعلي."
+description_ms: "Anggarkan beban kerja ejen AI dengan tepat menggunakan unit operasi ejen sendiri (pusingan panggilan alat) dan bukannya masa manusia. Gunakan apabila diminta untuk menganggar, menetapkan skop, merancang atau menilai berapa lama tugas pengekodan akan diambil. Elakkan corak kegagalan biasa di mana ejen berpaut pada jadual pembangun manusia dan terlebih anggar dengan teruk. Output pecahan berstruktur yang mengandungi bilangan pusingan, faktor risiko dan penukaran masa dinding akhir."
+description_vi: "Ước tính chính xác khối lượng công việc của tác nhân AI bằng đơn vị thao tác riêng của tác nhân (số lượt gọi công cụ) thay vì thời gian của con người. Sử dụng khi được yêu cầu ước tính, xác định phạm vi, lập kế hoạch hoặc đánh giá thời gian thực hiện nhiệm vụ lập trình. Ngăn chặn mô hình lỗi phổ biến khi tác nhân neo vào lịch trình của nhà phát triển con người và ước tính quá cao. Xuất ra phân tích có cấu trúc gồm số lượt, yếu tố rủi ro và chuyển đổi thời gian thực cuối cùng."
 
 ---
 

@@ -2,6 +2,10 @@
 name: instagram-marketing
 description: |
   从产品 URL 生成 Instagram 营销内容。提取产品信息并创建引人入胜的 Instagram 帖子，其中包含针对参与度进行优化的图像建议、标题和主题标签。当用户提供来自亚马逊、Shopify、淘宝等电子商务网站的产品 URL，并希望获得 Instagram 营销内容（例如图像/文本帖子创意、带有 CTA 的标题、主题标签策略或故事/卷轴内容建议）时使用。
+description_en: "Generate Instagram marketing content from a product URL. Extract product information and create engaging Instagram posts with image suggestions, captions, and hashtags optimized for engagement. Use when the user provides a product URL from an e-commerce site such as Amazon, Shopify, or Taobao and wants Instagram marketing content (e.g. image/text post ideas, captions with CTAs, hashtag strategy, or story/reel content suggestions)."
+description_ar: "إنشاء محتوى تسويقي على Instagram من URL المنتج. استخراج معلومات المنتج وإنشاء منشورات Instagram جذابة تتضمن اقتراحات صور وعناوين ووسوم موضوعية محسّنة للتفاعل. يُستخدم عندما يقدم المستخدم URL منتج من مواقع التجارة الإلكترونية مثل Amazon أو Shopify أو Taobao ويريد محتوى تسويقي على Instagram (مثل أفكار منشورات صور/نصوص، عناوين مع CTA، استراتيجية وسوم موضوعية أو اقتراحات محتوى قصص/ريلز)."
+description_ms: "Jana kandungan pemasaran Instagram daripada URL produk. Ekstrak maklumat produk dan cipta siaran Instagram yang menarik dengan cadangan imej, kapsyen dan hashtag yang dioptimumkan untuk penglibatan. Gunakan apabila pengguna memberikan URL produk daripada laman e-dagang seperti Amazon, Shopify, Taobao dan ingin mendapatkan kandungan pemasaran Instagram (contohnya idea siaran imej/teks, kapsyen dengan CTA, strategi hashtag atau cadangan kandungan cerita/reel)."
+description_vi: "Tạo nội dung tiếp thị Instagram từ URL sản phẩm. Trích xuất thông tin sản phẩm và tạo bài đăng Instagram hấp dẫn với gợi ý hình ảnh, chú thích và hashtag được tối ưu cho tương tác. Dùng khi người dùng cung cấp URL sản phẩm từ các trang thương mại điện tử như Amazon, Shopify, Taobao và muốn nội dung tiếp thị Instagram (ví dụ: ý tưởng bài đăng hình ảnh/văn bản, chú thích có CTA, chiến lược hashtag hoặc gợi ý nội dung story/reel)."
 
 ---
 

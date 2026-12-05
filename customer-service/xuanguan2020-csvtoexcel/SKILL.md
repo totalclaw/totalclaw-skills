@@ -2,6 +2,10 @@
 name: csv-to-excel
 description: |
   将 CSV 文件转换为专业格式的 Excel 工作簿，并具有中文字符支持、自动格式设置和多表功能。当用户需要执行以下操作时使用：(1) 将单个 CSV 转换为 Excel，(2) 将多个 CSV 文件合并为一个带有单独工作表的 Excel，(3) 使用标题、边框和自动调整列设置 CSV 数据格式，(4) 处理 CSV 文件中的中文或其他非 ASCII 字符，或 (5) 从 CSV 数据创建专业的 Excel 报告。
+description_en: "Convert CSV files into professionally formatted Excel workbooks with Chinese character support, auto-formatting, and multi-sheet capabilities. Use when the user needs to: (1) convert a single CSV to Excel, (2) merge multiple CSV files into one Excel with separate sheets, (3) format CSV data with headers, borders, and auto-fit columns, (4) handle Chinese or other non-ASCII characters in CSV files, or (5) create professional Excel reports from CSV data."
+description_ar: "تحويل ملفات CSV إلى مصنفات Excel بتنسيق احترافي مع دعم الأحرف الصينية والتنسيق التلقائي وتعدد الجداول. استخدمها عندما يحتاج المستخدم إلى: (1) تحويل CSV واحد إلى Excel، (2) دمج عدة ملفات CSV في مصنف Excel واحد بأوراق منفصلة، (3) تنسيق بيانات CSV بالعناوين والحدود وضبط الأعمدة تلقائيًا، (4) معالجة الأحرف الصينية أو غير ASCII الأخرى في ملفات CSV، أو (5) إنشاء تقارير Excel احترافية من بيانات CSV."
+description_ms: "Tukar fail CSV kepada buku kerja Excel berformat profesional dengan sokongan aksara Cina, pemformatan automatik Tetapan dan fungsi berbilang helaian. Gunakan apabila pengguna perlu: (1) menukar satu CSV kepada Excel, (2) menggabungkan berbilang fail CSV menjadi satu Excel dengan helaian berasingan, (3) memformat data CSV dengan tajuk, sempadan dan pelarasan automatik lajur Tetapan, (4) mengendalikan aksara Cina atau bukan ASCII lain dalam fail CSV, atau (5) mencipta laporan Excel profesional daripada data CSV."
+description_vi: "Chuyển tệp CSV thành sổ làm việc Excel định dạng chuyên nghiệp với hỗ trợ ký tự tiếng Trung, tự động định dạng Cài đặt và tính năng nhiều trang. Dùng khi người dùng cần: (1) chuyển một CSV sang Excel, (2) gộp nhiều tệp CSV thành một Excel với các trang riêng, (3) định dạng dữ liệu CSV bằng tiêu đề, đường viền và tự động điều chỉnh cột Cài đặt, (4) xử lý ký tự tiếng Trung hoặc không phải ASCII khác trong tệp CSV, hoặc (5) tạo báo cáo Excel chuyên nghiệp từ dữ liệu CSV."
 
 ---
 

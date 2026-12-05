@@ -1,6 +1,10 @@
 ---
 name: embodied-ai-news
 description: 聚合来自精选来源（机器人媒体、arXiv、公司博客）的公开可用的 Embodied AI 和机器人新闻。提供有关人形机器人、基础模型、硬件、部署和资金的结构化简报，并提供原始文章的直接链接。
+description_en: "Aggregates publicly available Embodied AI and robotics news from curated sources (Robotics Media, arXiv, company blogs). Provides a structured briefing on humanoid robots, basic models, hardware, deployment, and funding, with a direct link to the original article."
+description_ar: "تجميع أخبار الذكاء الاصطناعي المتجسد والروبوتات المتاحة للجمهور من مصادر منظمة (Robotics Media وarXiv ومدونات الشركة). يقدم ملخصًا منظمًا عن الروبوتات البشرية، والنماذج الأساسية، والأجهزة، والنشر، والتمويل، مع رابط مباشر للمقال الأصلي."
+description_ms: "Agregasi berita Embodied AI dan robotik yang tersedia secara awam daripada sumber terpilih (media robot, arXiv, blog syarikat). Sediakan ringkasan berstruktur tentang robot humanoid, model asas, perkakasan, penggunaan dan pembiayaan, serta pautan terus ke artikel asal."
+description_vi: "Tổng hợp tin tức Embodied AI và robot công khai từ các nguồn chọn lọc (truyền thông robot, arXiv, blog công ty). Cung cấp bản tin tóm tắt có cấu trúc về robot hình người, mô hình nền tảng, phần cứng, triển khai và tài trợ, kèm liên kết trực tiếp đến bài viết gốc."
 homepage: https://github.com/HeXavi8/skills
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: verify-before-done
 description: 在声称工作完成之前需要新的验证证据。在任何完成声明、提交、推送、PR 或状态报告之前使用 ALWAYS。防止错误的完成声明。
+description_en: "New verification evidence is required before work can be claimed as completed. Use ALWAYS before any completed statement, commit, push, PR or status report. Prevent false completion statements."
+description_ar: "مطلوب أدلة تحقق جديدة قبل أن يتم المطالبة بأن العمل قد اكتمل. استخدم دائمًا قبل أي بيان مكتمل أو التزام أو دفع أو علاقات عامة أو تقرير حالة. منع بيانات الإكمال الخاطئة."
+description_ms: "Perlukan bukti pengesahan baharu sebelum mendakwa kerja selesai. Gunakan SENTIASA sebelum sebarang pengisytiharan selesai, komit, tolak, PR atau laporan status. Elakkan pengisytiharan selesai yang salah."
+description_vi: "Cần bằng chứng xác minh mới trước khi tuyên bố công việc hoàn thành. LUÔN sử dụng trước mọi tuyên bố hoàn thành, commit, push, PR hoặc báo cáo trạng thái. Ngăn chặn tuyên bố hoàn thành sai."
 metadata:
   author: misskim
   version: "1.0"

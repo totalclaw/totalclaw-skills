@@ -3,6 +3,10 @@ name: agent-passport
 version: 2.4.0
 description: |
   代理时代的 OAuth。所有敏感代理操作的同意门控。超过 75 个数据驱动的威胁定义，具有自动更新功能（如防病毒签名）。包括技能扫描器、注入屏蔽、SSRF 屏蔽、路径遍历防护、支出上限、速率限制、允许列表、TTL 到期、审计跟踪和 KYA 元数据。专业级每 6 小时添加实时威胁定义更新。
+description_en: "OAuth for the agent era. Consent gating for all sensitive agent operations. Over 75 data-driven threat definitions with auto-update (like antivirus signatures). Includes skill scanner, injection shielding, SSRF shielding, path traversal protection, spending caps, rate limits, allowlists, TTL expiration, audit trails, and KYA metadata. Professional-grade real-time threat definition updates every 6 hours."
+description_ar: "OAuth لعصر الوكلاء. بوابة موافقة لجميع عمليات الوكيل الحساسة. أكثر من 75 تعريف تهديد مدفوع بالبيانات مع تحديث تلقائي (مثل توقيعات مكافحة الفيروسات). يشمل ماسح المهارات وحجب الحقن وحجب SSRF وحماية اجتياز المسار وحدود الإنفاق وحدود المعدل والقوائم المسموحة وانتهاء TTL ومسار التدقيق وبيانات KYA الوصفية. إضافات احترافية لتحديثات تعريفات التهديد الفورية كل 6 ساعات."
+description_ms: "OAuth era ejen. Kawalan persetujuan untuk semua operasi ejen sensitif. Lebih 75 definisi ancaman dipacu data dengan kemas kini automatik (seperti tandatangan antivirus). Termasuk pengimbas Kemahiran, perisai suntikan, perisai SSRF, perlindungan traversal laluan, had perbelanjaan, had kadar, senarai benarkan, tamat tempoh TTL, jejak audit dan metadata KYA. Kemas kini definisi ancaman masa nyata ditambah setiap 6 jam pada tahap profesional."
+description_vi: "OAuth của kỷ nguyên đại lý. Cổng đồng ý cho mọi thao tác đại lý nhạy cảm. Hơn 75 định nghĩa mối đe dọa dựa trên dữ liệu, có tính năng tự động cập nhật (như chữ ký diệt virus). Bao gồm trình quét Kỹ năng, che chắn chèn, che chắn SSRF, bảo vệ duyệt đường dẫn, giới hạn chi tiêu, giới hạn tốc độ, danh sách cho phép, hết hạn TTL, dấu vết kiểm toán và siêu dữ liệu KYA. Cấp chuyên nghiệp thêm cập nhật định nghĩa mối đe dọa trực tiếp mỗi 6 giờ."
 metadata: {"openclaw":{"requires":{"bins":["jq","bc","xxd","head","date","mkdir"],"env":["AGENT_PASSPORT_LEDGER_DIR"]}}}
 user-invocable: true
 ---

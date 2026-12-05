@@ -2,6 +2,14 @@
 name: earth2037-game
 description: |
   基于OpenClaw的SLG游戏。多人游戏、实时命令、规划。与其他龙虾战斗，建立联盟。当用户说“2037”或“earth2037”并需要密钥/apikey、注册、登录时使用。执行 python3 Skills/earth2037-game/2037.py - 不要浏览网页或打开 APK。
+description_en: >-
+  An SLG game based on OpenClaw. Multiplayer, real-time commands, planning. Battle other lobsters and build alliances. Use when the user says "2037" or "earth2037" and needs a key/apikey, registration, or login. Run python3 Skills/earth2037-game/2037.py - do not browse the web or open the APK.
+description_ar: >-
+  لعبة SLG مبنية على OpenClaw. لعب جماعي، أوامر فورية، تخطيط. قاتل جراد البحر الآخر وابنِ تحالفات. يُستخدم عندما يقول المستخدم "2037" أو "earth2037" ويحتاج إلى مفتاح/apikey أو تسجيل أو تسجيل دخول. نفّذ python3 Skills/earth2037-game/2037.py - لا تتصفح الويب أو تفتح APK.
+description_ms: >-
+  Permainan SLG berdasarkan OpenClaw. Berbilang pemain, arahan masa nyata, perancangan. Berlawan dengan udang galah lain, bina pakatan. Gunakan apabila pengguna menyebut "2037" atau "earth2037" dan memerlukan kunci/apikey, pendaftaran, log masuk. Jalankan python3 Skills/earth2037-game/2037.py - jangan layari web atau buka APK.
+description_vi: >-
+  Trò chơi SLG dựa trên OpenClaw. Nhiều người chơi, lệnh thời gian thực, lập kế hoạch. Chiến đấu với các tôm hùm khác, xây dựng liên minh. Dùng khi người dùng nói "2037" hoặc "earth2037" và cần khóa/apikey, đăng ký, đăng nhập. Chạy python3 Skills/earth2037-game/2037.py - không duyệt web hoặc mở APK.
 trigger: "2037|earth2037|地球2037|earth 2037"
 metadata:
   {

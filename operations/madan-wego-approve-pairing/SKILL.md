@@ -2,6 +2,14 @@
 name: approve-pairing
 description: |
   通过直接编辑凭证文件，无需 openclaw CLI 即可批准待处理的 DM 配对请求。当“openclawpairingapprove”不可用时使用（CLI不在路径中，未配置提升的访问权限，沙箱环境）。支持telegram、whatsapp、signal、imessage、discord、slack、feishu。
+description_en: >-
+  Approve pending DM pairing requests without the openclaw CLI by editing the credentials file directly. Use when "openclawpairingapprove" is unavailable (CLI not in PATH, elevated access not configured, sandboxed environment). Supports telegram, whatsapp, signal, imessage, discord, slack, feishu.
+description_ar: >-
+  وافق على طلبات اقتران الرسائل المباشرة المعلقة دون openclaw CLI عبر تعديل ملف بيانات الاعتماد مباشرة. استخدمه عندما لا يتوفر "openclawpairingapprove" (CLI ليس في المسار أو الوصول المرتفع غير مهيأ أو بيئة معزولة). يدعم telegram وwhatsapp وsignal وimessage وdiscord وslack وfeishu.
+description_ms: >-
+  Luluskan permintaan pasangan DM yang belum selesai dengan menyunting fail bukti kelayakan secara langsung tanpa openclaw CLI. Gunakan apabila "openclawpairingapprove" tidak tersedia (CLI tiada dalam laluan, akses tinggi tidak dikonfigurasikan, persekitaran sandbox). Menyokong telegram, whatsapp, signal, imessage, discord, slack, feishu.
+description_vi: >-
+  Phê duyệt yêu cầu ghép nối DM đang chờ xử lý mà không cần openclaw CLI bằng cách chỉnh sửa trực tiếp tệp thông tin xác thực. Sử dụng khi "openclawpairingapprove" không khả dụng (CLI không có trong PATH, chưa cấu hình quyền truy cập nâng cao, môi trường sandbox). Hỗ trợ telegram, whatsapp, signal, imessage, discord, slack, feishu.
 
 ---
 

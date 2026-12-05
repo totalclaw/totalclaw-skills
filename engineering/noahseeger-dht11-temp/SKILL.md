@@ -1,6 +1,10 @@
 ---
 name: dht11-temp
 description: 从 DHT11 传感器读取温度和湿度。通过 CLI 参数或环境变量支持自定义 GPIO 引脚。
+description_en: "Read temperature and humidity from DHT11 sensor. Custom GPIO pins are supported via the CLI parameter or environment variable."
+description_ar: "قراءة درجة الحرارة والرطوبة من جهاز استشعار DHT11. يتم دعم دبابيس GPIO المخصصة عبر المعلمة CLI أو متغير البيئة."
+description_ms: "Baca suhu dan kelembapan daripada penderia DHT11. Menyokong pin GPIO tersuai melalui parameter CLI atau pemboleh ubah persekitaran."
+description_vi: "Đọc nhiệt độ và độ ẩm từ cảm biến DHT11. Hỗ trợ chân GPIO tùy chỉnh qua tham số CLI hoặc biến môi trường."
 metadata: {"openclaw": {"emoji": "🌡️", "requires": {"bins": ["python3", "sudo", "RPi.GPIO"]}}}
 ---
 

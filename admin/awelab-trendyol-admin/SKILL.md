@@ -1,6 +1,10 @@
 ---
 name: trendyol-admin
 description: 通过 API v2.0 全面管理 Trendyol 市场。包括产品生命周期（创建、更新、删除、存档）、库存/价格管理、订单处理（状态更新、运输）、退货和客户问题。使用此技能作为知识库来构建正确的 API 请求。
+description_en: "Fully manage Trendyol Market with API v2.0. Includes product lifecycle (create, update, delete, archive), inventory/price management, order processing (status updates, shipping), returns, and customer issues. Use this Skill as a knowledge base to build the correct API request."
+description_ar: "إدارة سوق Trendyol بالكامل مع API v2.0. يتضمن دورة حياة المنتج (الإنشاء والتحديث والحذف والأرشفة)، وإدارة المخزون/الأسعار، ومعالجة الطلبات (تحديثات الحالة، والشحن)، والمرتجعات، ومشكلات العملاء. استخدم مهارة هذا كقاعدة معرفية لإنشاء طلب API الصحيح."
+description_ms: "Urus pasaran Trendyol secara menyeluruh melalui API v2.0. Termasuk kitaran hayat produk (cipta, kemas kini, padam, arkib), pengurusan stok/harga, pemprosesan pesanan (kemas kini status, penghantaran), pemulangan dan isu pelanggan. Gunakan Kemahiran ini sebagai pangkalan pengetahuan untuk membina permintaan API yang betul."
+description_vi: "Quản lý toàn diện sàn Trendyol qua API v2.0. Bao gồm vòng đời sản phẩm (tạo, cập nhật, xóa, lưu trữ), quản lý tồn kho/giá, xử lý đơn hàng (cập nhật trạng thái, vận chuyển), trả hàng và vấn đề khách hàng. Dùng Kỹ năng này làm cơ sở kiến thức để xây dựng yêu cầu API chính xác."
 
 ---
 

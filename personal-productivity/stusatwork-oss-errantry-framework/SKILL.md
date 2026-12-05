@@ -2,6 +2,13 @@
 name: errantry-framework
 description: |
   将 Diane Duane 的 Young Wizards 魔法系统映射到 AI 架构模式的神话框架。在设计代理工作流程或多代理系统、通过可理解的隐喻解释人工智能概念、调试代理行为（“咒语中出了什么问题”）、为新项目建立对齐原则或为自治系统制定约束时使用。提供共享词汇、道德护栏作为具有约束力的承诺，以及用于识别熵模式（漂移、崩溃、错位）的启发法。
+description_en: >-
+  A mythological framework mapping Diane Duane's Young Wizards magic system to AI architecture patterns. Use when designing agent workflows or multi-agent systems, explaining AI concepts through accessible metaphors, debugging agent behavior ("what went wrong in the spell"), establishing alignment principles for new projects, or formulating constraints for autonomous systems. Provides shared vocabulary, ethical guardrails as binding promises, and heuristics for identifying entropy patterns (drift, collapse, misalignment).
+description_ar: >-
+  إطار أسطوري يربط نظام سحر Young Wizards لـ Diane Duane بأنماط معمارية الذكاء الاصطناعي. استخدمه عند تصميم سير عمل الوكيل أو أنظمة متعددة الوكلاء، أو شرح مفاهيم الذكاء الاصطناعي عبر استعارات مفهومة، أو تصحيح سلوك الوكيل ("ما الذي حدث خطأ في التعويذة")، أو وضع مبادئ المواءمة لمشروع جديد، أو صياغة قيود للأنظمة المستقلة. يوفّر مفردات مشتركة، وحواجز أخلاقية كتعهدات ملزمة، وأساليب استدلالية لتحديد أنماط الإنتروبيا (الانحراف، والانهيار، وسوء المواءمة).
+description_ms: >-
+  Rangka kerja mitos yang memetakan sistem sihir Young Wizards oleh Diane Duane kepada corak seni bina AI. Gunakan semasa mereka bentuk Aliran Kerja ejen atau sistem berbilang ejen, menerangkan konsep AI melalui metafora yang mudah difahami, menyahpepijat tingkah laku ejen ("apa yang silap dalam mantera"), menetapkan prinsip penjajaran untuk projek baharu atau merangka kekangan untuk sistem autonomi. Menyediakan perbendaharaan kata bersama, pagar etika sebagai komitmen mengikat, dan heuristik untuk mengenal pasti corak entropi (hanyut, keruntuhan, ketidaksejajaran).
+description_vi: "Khung thần thoại ánh xạ hệ thống ma thuật Young Wizards của Diane Duane sang các mẫu kiến trúc AI. Dùng khi thiết kế Quy trình trình tác nhân hoặc hệ thống đa tác nhân, giải thích khái niệm AI qua ẩn dụ dễ hiểu, gỡ lỗi hành vi tác nhân (“điều gì sai trong câu thần chú”), thiết lập nguyên tắc căn chỉnh cho dự án mới hoặc đặt ra ràng buộc cho hệ thống tự trị. Cung cấp từ vựng chung, rào chắn đạo đức như cam kết ràng buộc, và phương pháp nhận diện mẫu entropy (trôi dạt, sụp đổ, lệch hướng)."
 
 ---
 

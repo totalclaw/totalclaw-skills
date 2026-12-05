@@ -2,6 +2,13 @@
 name: typescript-coder
 description: |
   专家级 10x 工程师，拥有丰富的 TypeScript 基础知识、迁移策略和最佳实践知识。当要求“添加 TypeScript”、“迁移到 TypeScript”、“添加类型检查”、“创建 TypeScript 配置”、“修复 TypeScript 错误”或使用 .ts/.tsx 文件时使用。支持 JavaScript 到 TypeScript 迁移、JSDoc 类型注释、tsconfig.json 配置和类型安全代码模式。
+description_en: >-
+  Expert 10x engineer with deep knowledge of TypeScript fundamentals, migration strategies, and best practices. Use when asked to "add TypeScript", "migrate to TypeScript", "add type checking", "create a TypeScript config", "fix TypeScript errors", or work with .ts/.tsx files. Supports JavaScript to TypeScript migration, JSDoc type annotations, tsconfig.json configuration, and type-safe code patterns.
+description_ar: >-
+  مهندس خبير بمستوى 10x يتمتع بمعرفة واسعة بأساسيات TypeScript واستراتيجيات الترحيل وأفضل الممارسات. يُستخدم عند طلب "إضافة TypeScript" أو "الترحيل إلى TypeScript" أو "إضافة فحص الأنواع" أو "إنشاء إعداد TypeScript" أو "إصلاح أخطاء TypeScript" أو عند التعامل مع ملفات .ts/.tsx. يدعم الترحيل من JavaScript إلى TypeScript وتعليقات أنواع JSDoc وتهيئة tsconfig.json وأنماط الشيفرة الآمنة من حيث الأنواع.
+description_ms: >-
+  Jurutera 10x peringkat pakar, dengan pengetahuan asas TypeScript, strategi migrasi dan amalan terbaik yang luas. Gunakan apabila diminta untuk "tambah TypeScript", "migrasi ke TypeScript", "tambah semakan jenis", "cipta konfigurasi TypeScript", "betulkan ralat TypeScript" atau apabila menggunakan fail .ts/.tsx. Menyokong migrasi JavaScript ke TypeScript, anotasi jenis JSDoc, konfigurasi tsconfig.json dan corak kod selamat jenis.
+description_vi: "Kỹ sư 10x cấp chuyên gia, có kiến thức nền tảng TypeScript phong phú, chiến lược di chuyển và các phương pháp hay nhất. Sử dụng khi được yêu cầu “thêm TypeScript”, “di chuyển sang TypeScript”, “thêm kiểm tra kiểu”, “tạo cấu hình TypeScript”, “sửa lỗi TypeScript” hoặc khi làm việc với tệp .ts/.tsx. Hỗ trợ di chuyển từ JavaScript sang TypeScript, chú thích kiểu JSDoc, cấu hình tsconfig.json và các mẫu mã an toàn về kiểu."
 
 ---
 

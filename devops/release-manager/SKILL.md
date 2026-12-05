@@ -1,6 +1,10 @@
 ---
 name: "release-manager"
 description: 发布经理
+description_en: "Release Manager"
+description_ar: "مدير الافراج"
+description_ms: "Pengurus terbitan"
+description_vi: "Quản lý phát hành"
 
 ---
 

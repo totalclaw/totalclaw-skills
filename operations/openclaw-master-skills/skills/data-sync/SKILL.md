@@ -1,6 +1,10 @@
 ---
 name: data-sync
 description: "重要数据同步工具。通过云服务器中转站在多台电脑间同步 Claude Code 关键配置（skills、hooks、记忆库、skill-factory），GitHub 作为大版本归档。支持 init/pull/push/backup/status 五个子命令。"
+description_en: "Important data synchronization tool. Claude Code key configurations (skills, hooks, Memory library, skill-factory) are synchronized between multiple computers through the cloud server transfer station, and GitHub is archived as a major version. Supports five subcommands init/pull/push/backup/status."
+description_ar: "أداة هامة لمزامنة البيانات. Claude تتم مزامنة تكوينات مفاتيح التعليمات البرمجية (المهارات، والخطافات، ومكتبة الذاكرة، ومصنع المهارات) بين أجهزة كمبيوتر متعددة من خلال محطة نقل الخادم السحابي، ويتم أرشفة GitHub كإصدار رئيسي. يدعم خمسة أوامر فرعية init/pull/push/backup/status."
+description_ms: "Alat penyegerakan data penting. Menyegerakkan konfigurasi utama Claude Code (skills, hooks, pustaka Memori, skill-factory) antara berbilang komputer melalui stesen geganti pelayan awan, GitHub sebagai arkib versi utama. Menyokong lima subperintah init/pull/push/backup/status."
+description_vi: "Công cụ đồng bộ dữ liệu quan trọng. Đồng bộ cấu hình quan trọng của Claude Code (skills, hooks, thư viện Bộ nhớ, skill-factory) giữa nhiều máy tính thông qua trạm trung chuyển máy chủ đám mây, GitHub dùng làm lưu trữ phiên bản lớn. Hỗ trợ năm lệnh con init/pull/push/backup/status."
 ---
 
 # 重要数据同步 Skill（data-sync）

@@ -1,6 +1,10 @@
 ---
 name: vet-repo
 description: 扫描存储库代理配置文件中的已知恶意模式
+description_en: "Scan repository agent configuration files for known malicious patterns"
+description_ar: "فحص ملفات تكوين وكيل المستودع بحثًا عن الأنماط الضارة المعروفة"
+description_ms: "Imbas fail konfigurasi ejen repositori untuk corak berniat jahat yang diketahui"
+description_vi: "Quét tệp cấu hình tác nhân kho lưu trữ để tìm mẫu độc hại đã biết"
 disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, Bash
 context: fork

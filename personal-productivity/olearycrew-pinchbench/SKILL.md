@@ -1,6 +1,10 @@
 ---
 name: pinchbench
 description: 运行 PinchBench 基准测试来评估 OpenClaw 代理在实际任务中的性能。在测试模型功能、比较模型、向排行榜提交基准结果或检查 OpenClaw 设置处理日历、电子邮件、研究、编码和多步骤工作流程的情况时使用。
+description_en: "Run the PinchBench benchmark to evaluate the performance of the OpenClaw agent on real-world tasks. Use when testing model functionality, comparing models, submitting benchmark results to leaderboards, or checking how well OpenClaw Settings handles calendaring, email, research, coding, and multi-step Workflow processes."
+description_ar: "قم بتشغيل اختبار PinchBench لتقييم أداء وكيل OpenClaw في المهام الواقعية. يُستخدم عند اختبار وظائف النموذج، أو مقارنة النماذج، أو إرسال نتائج قياس الأداء إلى لوحات الصدارة، أو التحقق من مدى جودة تعامل OpenClaw الإعدادات مع التقويم والبريد الإلكتروني والبحث والترميز وعمليات سير العمل متعددة الخطوات."
+description_ms: "Jalankan penanda aras PinchBench untuk menilai prestasi ejen OpenClaw dalam tugasan sebenar. Gunakan semasa menguji keupayaan model, membandingkan model, menghantar keputusan penanda aras ke papan pendahulu atau menyemak cara tetapan OpenClaw mengendalikan kalendar, e-mel, penyelidikan, pengekodan dan aliran kerja berbilang langkah."
+description_vi: "Chạy benchmark PinchBench để đánh giá hiệu suất của agent OpenClaw trong các tác vụ thực tế. Dùng khi kiểm tra khả năng mô hình, so sánh mô hình, gửi kết quả benchmark lên bảng xếp hạng hoặc kiểm tra cách OpenClaw Cài đặt xử lý lịch, email, nghiên cứu, lập trình và quy trình nhiều bước Quy trình."
 metadata:
   author: pinchbench
   version: "1.0.0"

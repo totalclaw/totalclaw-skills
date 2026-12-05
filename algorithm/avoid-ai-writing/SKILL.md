@@ -1,6 +1,14 @@
 ---
 name: avoid-ai-writing
 description: 审核并重写内容以消除人工智能写作模式（“人工智能主义”）。当被要求“删除人工智能主义”、“清理人工智能写作”、“编辑人工智能模式的写作”、“审核人工智能讲述的写作”或“让这听起来不像人工智能”时，请使用此技能。
+description_en: >-
+  Review and rewrite content to eliminate AI writing patterns (“AIism”). Use this Skill when asked to "remove AI-isms," "clean up AI writing," "edit writing for AI mode," "moderate AI-narrated writing," or "make this sound less like AI."
+description_ar: >-
+  قم بمراجعة المحتوى وإعادة كتابته للتخلص من أنماط كتابة الذكاء الاصطناعي ("AIism"). استخدم مهارة عندما يُطلب منك "إزالة مفاهيم الذكاء الاصطناعي" أو "تنظيف كتابة الذكاء الاصطناعي" أو "تحرير الكتابة لوضع الذكاء الاصطناعي" أو "الكتابة المعتدلة التي يرويها الذكاء الاصطناعي" أو "جعل هذا الصوت أقل شبهاً بالذكاء الاصطناعي."
+description_ms: >-
+  Semak dan tulis semula kandungan untuk menghapuskan corak penulisan AI ("AI-isme"). Gunakan Kemahiran ini apabila diminta "buang AI-isme", "bersihkan penulisan AI", "sunting penulisan bercorak AI", "semak penulisan naratif AI" atau "buat ini tidak kedengaran seperti AI".
+description_vi: >-
+  Đánh giá và viết lại nội dung để loại bỏ các mẫu văn phong do AI viết ("chủ nghĩa AI"). Dùng Kỹ năng này khi được yêu cầu "xóa chủ nghĩa AI", "dọn dẹp văn phong AI", "biên tập các mẫu văn phong AI", "đánh giá văn bản do AI kể" hoặc "làm cho đoạn này không giống AI viết".
 version: 3.0.0
 license: MIT
 compatibility: Any AI coding assistant that supports agentskills.io SKILL.md format (Claude Code, Cursor, VS Code Copilot, Hermes Agent, OpenHands, etc.) or OpenClaw. No external tools or APIs required.

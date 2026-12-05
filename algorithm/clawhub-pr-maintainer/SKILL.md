@@ -1,6 +1,10 @@
 ---
 name: clawhub-pr-maintainer
 description: 在审查、分类、验证或讨论 ClawHub GitHub 问题或拉取请求时使用，包括作者上下文、CI、UI 证明、证据、标签、关闭决策和维护者移交。
+description_en: "Used when reviewing, triaging, validating, or discussing ClawHub GitHub issues or pull requests, including author context, CI, UI proofs, evidence, tags, closure decisions, and maintainer handoffs."
+description_ar: "يُستخدم عند مراجعة مشكلات ClawHub GitHub أو طلبات السحب، أو فرزها، أو التحقق من صحتها، أو مناقشتها، بما في ذلك سياق المؤلف، وCI، وإثباتات واجهة المستخدم، والأدلة، والعلامات، وقرارات الإغلاق، وعمليات تسليم المشرف."
+description_ms: "Gunakan semasa menyemak, mengelaskan, mengesahkan atau membincangkan isu atau permintaan tarik GitHub ClawHub, termasuk konteks pengarang, CI, bukti UI, bukti, label, keputusan penutupan dan penyerahan penyelenggara."
+description_vi: "Sử dụng khi xem xét, phân loại, xác minh hoặc thảo luận về vấn đề hoặc yêu cầu kéo GitHub của ClawHub, bao gồm ngữ cảnh tác giả, CI, bằng chứng UI, bằng chứng, nhãn, quyết định đóng và bàn giao người bảo trì."
 
 ---
 

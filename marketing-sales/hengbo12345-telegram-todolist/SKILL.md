@@ -2,6 +2,10 @@
 name: telegram-todolist
 description: |
   Telegram 机器人待办事项列表管理器。三个命令：/todo 查询（显示任务）、/todo 组织（添加/删除/编辑任务）、/todo 执行（完成任务）。使用 TODO.md 文件。非常适合 Telegram 中的任务跟踪。支持统计、进度跟踪和有组织的任务管理。
+description_en: "Telegram bot to-do list manager. Three commands: /todo query (show tasks), /todo organize (add/remove/edit tasks), /todo execute (complete tasks). Uses a TODO.md file. Great for task tracking in Telegram. Supports stats, progress tracking, and organized task management."
+description_ar: "مدير قائمة مهام روبوت Telegram. ثلاثة أوامر: /todo استعلام (عرض المهام)، /todo تنظيم (إضافة/حذف/تعديل المهام)، /todo تنفيذ (إكمال المهام). يستخدم ملف TODO.md. مثالي لتتبع المهام في Telegram. يدعم الإحصاءات وتتبع التقدم وإدارة المهام المنظمة."
+description_ms: "Pengurus senarai tugasan bot Telegram. Tiga arahan: /todo semak (papar tugasan), /todo urus (tambah/padam/sunting tugasan), /todo selesai (selesaikan tugasan). Menggunakan fail TODO.md. Sangat sesuai untuk penjejakan tugasan dalam Telegram. Menyokong statistik, penjejakan kemajuan dan pengurusan tugasan tersusun."
+description_vi: "Trình quản lý danh sách việc cần làm cho bot Telegram. Ba lệnh: /todo truy vấn (hiển thị tác vụ), /todo tổ chức (thêm/xóa/sửa tác vụ), /todo thực thi (hoàn thành tác vụ). Sử dụng tệp TODO.md. Rất phù hợp để theo dõi tác vụ trong Telegram. Hỗ trợ thống kê, theo dõi tiến độ và quản lý tác vụ có tổ chức."
 
 ---
 

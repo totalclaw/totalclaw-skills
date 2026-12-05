@@ -1,6 +1,10 @@
 ---
 name: react-perf
 description: React 和 Next.js 性能优化模式。在为 Web 应用程序、Remotion 视频或任何基于 React 的 UI 编写、审查或优化 React 代码时使用。涵盖瀑布消除、捆绑优化、重新渲染预防和服务器端模式。
+description_en: "React and Next.js performance optimization patterns. Use when writing, reviewing, or optimizing React code for web applications, Remotion videos, or any React-based UI. Covers waterfall elimination, bundle optimization, re-render prevention, and server-side patterns."
+description_ar: "أنماط تحسين أداء React وNext.js. يُستخدم عند كتابة كود React أو مراجعته أو تحسينه لتطبيقات الويب أو مقاطع فيديو Remotion أو أي واجهة مستخدم تعتمد على React. يغطي إزالة الشلال، وتحسين الحزمة، ومنع إعادة العرض، والأنماط من جانب الخادم."
+description_ms: "Corak pengoptimuman prestasi React dan Next.js. Digunakan semasa menulis, menyemak atau mengoptimumkan kod React untuk aplikasi web, video Remotion atau mana-mana UI berasaskan React. Merangkumi penghapusan air terjun, pengoptimuman bundel, pencegahan render semula dan corak bahagian pelayan."
+description_vi: "Mẫu tối ưu hiệu năng React và Next.js. Sử dụng khi viết, xem xét hoặc tối ưu mã React cho ứng dụng web, video Remotion hoặc bất kỳ giao diện dựa trên React nào. Bao gồm loại bỏ thác nước, tối ưu gói, ngăn ngừa kết xuất lại và các mẫu phía máy chủ."
 metadata:
   author: misskim
   version: "1.0"

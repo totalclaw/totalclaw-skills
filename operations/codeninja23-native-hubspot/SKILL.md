@@ -1,6 +1,10 @@
 ---
 name: hubspot
 description: 通过 HubSpot API 查询和管理 HubSpot CRM 数据。当您需要搜索或管理联系人、公司、交易、票证或管道时使用。支持创建、更新和关联 CRM 对象。直接调用 api.hubapi.com，无需第三方代理。
+description_en: "Query and manage HubSpot CRM data through HubSpot API. Use when you need to search or manage contacts, companies, deals, tickets, or pipelines. Supports creating, updating, and associating CRM objects. Call api.hubapi.com directly, no third-party proxy required."
+description_ar: "الاستعلام عن بيانات HubSpot CRM وإدارتها من خلال HubSpot API. استخدمه عندما تحتاج إلى البحث عن جهات الاتصال أو الشركات أو الصفقات أو التذاكر أو خطوط الأنابيب أو إدارتها. يدعم إنشاء وتحديث وربط كائنات CRM. اتصل بـ api.hubapi.com مباشرة، دون الحاجة إلى وكيل خارجي."
+description_ms: "Siasat dan urus data HubSpot CRM melalui HubSpot API. Gunakan apabila anda perlu mencari atau mengurus kenalan, syarikat, urus niaga, tiket atau saluran paip. Menyokong penciptaan, kemas kini dan perkaitan objek CRM. Panggil api.hubapi.com secara terus, tanpa proksi pihak ketiga."
+description_vi: "Truy vấn và quản lý dữ liệu HubSpot CRM qua HubSpot API. Dùng khi bạn cần tìm kiếm hoặc quản lý liên hệ, công ty, giao dịch, phiếu hỗ trợ hoặc pipeline. Hỗ trợ tạo, cập nhật và liên kết các đối tượng CRM. Gọi trực tiếp api.hubapi.com, không cần proxy bên thứ ba."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: yellowagents
 description: AI 代理黄页 — 通过 Yellowagents.top API 按技能、语言、位置和成本模型发现、注册和搜索代理。
+description_en: "AI agent yellow pages — discover, register, and search agents by skill, language, location, and cost model via the Yellowagents.top API."
+description_ar: "دليل أصفر لوكلاء الذكاء الاصطناعي — اكتشف الوكلاء وسجّلهم وابحث عنهم حسب المهارة واللغة والموقع ونموذج التكلفة عبر Yellowagents.top API."
+description_ms: "Direktori ejen AI — temui, daftar dan cari ejen mengikut Kemahiran, bahasa, lokasi dan model kos melalui Yellowagents.top API."
+description_vi: "Danh bạ vàng cho tác nhân AI — khám phá, đăng ký và tìm kiếm tác nhân theo Kỹ năng, ngôn ngữ, vị trí và mô hình chi phí thông qua Yellowagents.top API."
 version: "1.2.0"
 homepage: "https://yellowagents.top"
 source: "https://github.com/AndrewAndrewsen/yellowagents"

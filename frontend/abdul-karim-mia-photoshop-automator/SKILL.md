@@ -1,6 +1,10 @@
 ---
 name: photoshop-automator
 description: 通过 COM/ExtendScript 桥实现专业 Adob​​​​e Photoshop 自动化。支持文本更新、过滤器和动作回放。
+description_en: "Professional Adobe Photoshop automation with the COM/ExtendScript bridge. Supports text updates, filters and action playback."
+description_ar: "أتمتة Adobe Photoshop احترافية باستخدام جسر COM/ExtendScript. يدعم تحديثات النص والمرشحات وتشغيل الإجراء."
+description_ms: "Automasi Adobe Photoshop profesional melalui jambatan COM/ExtendScript. Menyokong kemas kini teks, penapis dan main balik tindakan."
+description_vi: "Tự động hóa Adobe Photoshop chuyên nghiệp thông qua cầu nối COM/ExtendScript. Hỗ trợ cập nhật văn bản, bộ lọc và phát lại hành động."
 metadata:
   {
     "openclaw":

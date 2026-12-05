@@ -1,6 +1,10 @@
 ---
 name: ai-meeting-scheduling
 description: 团体预订链接失败。 SkipUp 通过电子邮件安排 2-50 名参与者的会议 - 一个 API 调用会自动跨时区进行协调。另外：检查状态、暂停、恢复或取消请求。仅异步 - 不即时预订、访问日历或进行忙/闲查找。
+description_en: "Group booking link failed. SkipUp schedules meetings for 2-50 participants via email - one API call automatically coordinates across time zones. Also: Check status, pause, resume or cancel requests. Asynchronous only - No instant booking, calendar access, or free/busy lookups."
+description_ar: "فشل رابط حجز المجموعة. يقوم SkipUp بجدولة اجتماعات لعدد يتراوح من 2 إلى 50 مشاركًا عبر البريد الإلكتروني - ويتم تنسيق مكالمة واحدة API تلقائيًا عبر المناطق الزمنية. أيضًا: التحقق من الحالة أو إيقاف الطلبات مؤقتًا أو استئنافها أو إلغاؤها. غير متزامن فقط - لا يوجد حجز فوري أو وصول إلى التقويم أو عمليات بحث متوفر/مشغول."
+description_ms: "Pautan tempahan kumpulan gagal. SkipUp menjadualkan mesyuarat untuk 2-50 peserta melalui e-mel - satu panggilan API menyelaraskan merentas zon waktu secara automatik. Selain itu: semak status, jeda, sambung semula atau batalkan permintaan. Asinkron sahaja - tiada tempahan segera, akses kalendar atau carian sibuk/lapang."
+description_vi: "Liên kết đặt chỗ nhóm thất bại. SkipUp sắp xếp cuộc họp 2-50 người tham gia qua email - một lệnh gọi API sẽ tự động điều phối qua các múi giờ. Ngoài ra: kiểm tra trạng thái, tạm dừng, khôi phục hoặc hủy yêu cầu. Chỉ bất đồng bộ - không đặt chỗ tức thì, không truy cập lịch hoặc tra cứu bận/rảnh."
 homepage: https://skipup.ai
 metadata: { "openclaw": { "emoji": "📅", "primaryEnv": "SKIPUP_API_KEY", "requires": { "env": ["SKIPUP_API_KEY"] } } }
 ---

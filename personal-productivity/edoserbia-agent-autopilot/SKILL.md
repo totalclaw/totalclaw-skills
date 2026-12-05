@@ -1,6 +1,10 @@
 ---
 name: agent-autopilot
 description: 自动驾驶代理工作流程，具有心跳驱动的任务执行、日/夜进度报告和长期内存整合。与待办事项管理集成以进行任务跟踪。
+description_en: "Autonomous driving agent Workflow process with heartbeat-driven task execution, day/night progress reporting, and long-term memory consolidation. Integrate with to-do management for task tracking."
+description_ar: "سير عمل وكيل القيادة المستقلة، مع تنفيذ المهام المستند إلى نبضات القلب، وإعداد تقارير التقدم ليلاً/نهارًا، وتوحيد الذاكرة طويلة المدى. التكامل مع إدارة المهام لتتبع المهام."
+description_ms: "Ejen pandu automatik Aliran Kerja dengan pelaksanaan tugas dipacu denyutan jantung, laporan kemajuan siang/malam dan penyatuan memori jangka panjang. Bersepadu dengan pengurusan senarai tugasan untuk penjejakan tugas."
+description_vi: "Tác nhân tự hành Quy trình trình, với thực thi tác vụ dựa trên nhịp tim, báo cáo tiến độ ngày/đêm và tích hợp bộ nhớ dài hạn. Tích hợp với quản lý việc cần làm để theo dõi tác vụ."
 metadata: {"openclaw":{"emoji":"🚀","requires":{"skills":["todo-management"]}}}
 ---
 

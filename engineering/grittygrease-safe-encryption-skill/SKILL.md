@@ -1,6 +1,10 @@
 ---
 name: safe-encryption
 description: 使用 SAFE CLI 加密、解密和管理密钥 — 一种具有后量子支持的现代 GPG 替代方案。
+description_en: "Encrypt, decrypt, and manage keys using SAFE CLI — a modern GPG alternative to Solution with post-quantum support."
+description_ar: "قم بتشفير المفاتيح وفك تشفيرها وإدارتها باستخدام SAFE CLI — وهو بديل GPG حديث لـ حل مع دعم ما بعد الكم."
+description_ms: "Gunakan SAFE CLI untuk penyulitan, penyahsulitan dan pengurusan kunci — alternatif GPG moden dengan sokongan pasca-kuantum."
+description_vi: "Mã hóa, giải mã và quản lý khóa bằng SAFE CLI — một Giải pháp thay thế GPG hiện đại có hỗ trợ hậu lượng tử."
 
 ---
 

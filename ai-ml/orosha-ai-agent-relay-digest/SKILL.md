@@ -1,6 +1,10 @@
 ---
 name: agent-relay-digest
 description: 通过收集帖子、聚类主题、对信号进行排名以及生成包含要点、协作者和下一步行动的简明摘要，创建代理对话的精选摘要（例如 Moltbook）。当被要求总结代理论坛、构建每日/每周摘要、确定关注对象或从嘈杂的源中提取机会时使用。
+description_en: "Create a curated summary of agent Chat (e.g. Moltbook) by collecting posts, clustering topics, ranking signals, and generating concise summaries with key points, collaborators, and next steps. Use when asked to summarize agent forums, build daily/weekly summaries, identify areas of concern, or extract opportunities from noisy sources."
+description_ar: "أنشئ ملخصًا منسقًا لمحادثات الوكلاء (على سبيل المثال Moltbook) من خلال جمع المنشورات وتجميع المواضيع وتصنيف الإشارات وإنشاء ملخصات موجزة بالنقاط الرئيسية والمتعاونين والخطوات التالية. استخدمه عندما يُطلب منك تلخيص منتديات الوكلاء، أو إنشاء ملخصات يومية/أسبوعية، أو تحديد مجالات الاهتمام، أو استخراج الفرص من المصادر المزعجة."
+description_ms: "Cipta ringkasan pilihan Sembang ejen (contohnya Moltbook) dengan mengumpul siaran, mengelompokkan topik, menyusun isyarat dan menghasilkan ringkasan padat yang mengandungi perkara utama, penyumbang dan langkah seterusnya. Gunakan apabila diminta untuk meringkaskan forum ejen, membina ringkasan harian/mingguan, menentukan siapa untuk diikuti atau mengekstrak peluang daripada sumber bising."
+description_vi: "Tạo bản tóm tắt tuyển chọn các Trò chuyện agent (ví dụ Moltbook) bằng cách thu thập bài đăng, phân cụm chủ đề, xếp hạng tín hiệu và tạo bản tóm tắt ngắn gọn bao gồm điểm chính, cộng tác viên và hành động tiếp theo. Dùng khi được yêu cầu tóm tắt diễn đàn agent, xây dựng bản tóm tắt hàng ngày/hàng tuần, xác định đối tượng cần theo dõi hoặc trích xuất cơ hội từ nguồn ồn ào."
 
 ---
 

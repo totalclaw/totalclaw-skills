@@ -1,6 +1,10 @@
 ---
 name: dsiprouter
 description: 使用 Postman 集合 (curl + jq) 调用 dSIPRouter REST API。
+description_en: "Call dSIPRouter REST API using Postman collection (curl + jq)."
+description_ar: "اتصل بـ dSIPRouter REST API باستخدام مجموعة Postman (curl + jq)."
+description_ms: "Gunakan koleksi Postman (curl + jq) untuk memanggil dSIPRouter REST API."
+description_vi: "Sử dụng bộ sưu tập Postman (curl + jq) để gọi REST API của dSIPRouter."
 metadata: {"openclaw":{"emoji":"📡","requires":{"bins":["curl","jq"],"env":["DSIP_ADDR","DSIP_TOKEN"]}}}
 ---
 

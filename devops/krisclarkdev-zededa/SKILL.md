@@ -1,6 +1,10 @@
 ---
 name: zededa
 description: 完整的ZEDEDA边缘管理API客户端——跨11个服务域的473个端点，用于边缘节点、应用程序、集群、存储、网络、Kubernetes、诊断和用户管理。
+description_en: "Complete ZEDEDA Edge Management Client - 473 endpoints across 11 service domains for edge nodes, applications, storage, networking, Kubernetes, diagnostics and user management."
+description_ar: "عميل ZEDEDA Edge Management Client الكامل - 473 نقطة نهاية عبر 11 مجال خدمة لعقد الحافة والتطبيقات والتخزين والشبكات وKubernetes والتشخيصات وإدارة المستخدم."
+description_ms: "Klien API pengurusan tepi ZEDEDA lengkap — 473 titik akhir merentas 11 domain perkhidmatan, untuk nod tepi, aplikasi, Kluster, storan, rangkaian, Kubernetes, diagnostik dan pengurusan pengguna."
+description_vi: "API ứng dụng khách quản lý biên ZEDEDA hoàn chỉnh — 473 endpoint trên 11 miền dịch vụ, cho nút biên, ứng dụng, Cụm, lưu trữ, mạng, Kubernetes, chẩn đoán và quản lý người dùng."
 author: Kristopher Clark
 version: 1.0.0
 homepage: https://github.com/krisclarkdev/zededa

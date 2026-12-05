@@ -1,6 +1,10 @@
 ---
 name: task-experience-summaries
 description: OpenClaw 任务的经验总结，包括常见安装问题、故障排除步骤以及软件包、配置和工具的最佳实践。当遇到安装问题、面临未知错误消息或需要包名称和配置方法指导时使用。也可以在记录新经验以供将来参考时使用。
+description_en: "OpenClaw A summary of lessons learned on the task, including common installation issues, troubleshooting steps, and best practices for packages, configurations, and tools. Use when you encounter installation problems, face unknown error messages, or need guidance on package names and configuration methods. It can also be used when recording new experiences for future reference."
+description_ar: "OpenClaw ملخص للدروس المستفادة بشأن المهمة، بما في ذلك مشكلات التثبيت الشائعة وخطوات استكشاف الأخطاء وإصلاحها وأفضل الممارسات للحزم والتكوينات والأدوات. يُستخدم عندما تواجه مشكلات في التثبيت، أو تواجه رسائل خطأ غير معروفة، أو تحتاج إلى إرشادات حول أسماء الحزم وطرق التكوين. ويمكن استخدامه أيضًا عند تسجيل تجارب جديدة للرجوع إليها في المستقبل."
+description_ms: "OpenClaw Ringkasan pengalaman tugasan, termasuk isu pemasangan biasa, langkah penyelesaian masalah serta amalan terbaik untuk pakej, konfigurasi dan alat. Gunakan apabila menghadapi isu pemasangan, mesej ralat tidak diketahui atau memerlukan panduan nama pakej dan kaedah konfigurasi. Boleh juga digunakan semasa merekod pengalaman baharu untuk rujukan masa hadapan."
+description_vi: "Tổng kết kinh nghiệm cho tác vụ OpenClaw, gồm các vấn đề cài đặt phổ biến, bước khắc phục sự cố và thực hành tốt nhất cho gói, cấu hình và công cụ. Dùng khi gặp vấn đề cài đặt, gặp thông báo lỗi lạ hoặc cần hướng dẫn tên gói và cách cấu hình. Cũng dùng khi ghi lại kinh nghiệm mới để tham khảo sau này."
 
 ---
 

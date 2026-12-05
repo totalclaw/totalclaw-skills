@@ -2,6 +2,10 @@
 name: pi-workflow
 description: |
   Pi 的任务管理、自我改进和代码质量标准的工作流程编排。在开始新项目、管理多步骤任务（3 个以上步骤或架构决策）、从错误中吸取教训、编写可验证的代码或在完成之前建立质量关卡时使用。包括计划模板、进度跟踪、错误修复自主性以及防止重复错误的经验教训捕获系统。
+description_en: "Workflow orchestration for Pi's task management, self-improvement, and code quality standards. Use when starting a new project, managing multi-step tasks (3+ steps or architecture decisions), learning from mistakes, writing verifiable code, or establishing quality gates before completion. Includes plan templates, progress tracking, error-fix autonomy, and a lessons-captured system to prevent recurring errors."
+description_ar: "تنسيق سير العمل لإدارة مهام Pi والتحسين الذاتي ومعايير جودة الشيفرة. استخدمه عند بدء مشروع جديد، أو إدارة مهام متعددة الخطوات (3 خطوات أو أكثر أو قرارات هندسية)، أو التعلم من الأخطاء، أو كتابة شيفرة قابلة للتحقق، أو إنشاء بوابات جودة قبل الإنجاز. يشمل قوالب التخطيط، وتتبع التقدم، واستقلالية إصلاح الأخطاء، ونظام التقاط الدروس لمنع تكرار الأخطاء."
+description_ms: "Orkestrasi Aliran Kerja pengurusan tugas, penambahbaikan kendiri dan standard kualiti kod Pi. Gunakan apabila memulakan projek baharu, mengurus tugas berbilang langkah (3+ langkah atau keputusan seni bina), belajar daripada kesilapan, menulis kod yang boleh disahkan atau menetapkan gerbang kualiti sebelum selesai. Termasuk templat pelan, penjejakan kemajuan, autonomi pembaikan pepijat dan sistem tangkapan pengajaran untuk mengelakkan kesilapan berulang."
+description_vi: "Điều phối Quy trình trình cho quản lý tác vụ, tự cải thiện và tiêu chuẩn chất lượng mã của Pi. Dùng khi bắt đầu dự án mới, quản lý tác vụ nhiều bước (3+ bước hoặc quyết định kiến trúc), rút kinh nghiệm từ lỗi, viết mã có thể kiểm chứng hoặc thiết lập cổng chất lượng trước khi hoàn thành. Bao gồm mẫu kế hoạch, theo dõi tiến độ, tính tự chủ sửa lỗi và hệ thống ghi nhận bài học để ngăn lỗi lặp lại."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: firefly-iii
 description: 通过 Firefly III API 管理个人财务。当用户询问预算、交易、帐户、类别、存钱罐、订阅、经常性交易或财务报告时使用。支持创建、列出、更新交易；管理账户和余额；制定预算；跟踪储蓄目标。
+description_en: "Manage your personal finances with Firefly III API. Used when users ask about budgets, transactions, accounts, categories, piggy banks, subscriptions, recurring transactions, or financial reports. Create, list, and update transactions; manage accounts and balances; create budgets; and track savings goals."
+description_ar: "قم بإدارة شؤونك المالية الشخصية مع Firefly III API. يُستخدم عندما يسأل المستخدمون عن الميزانيات، أو المعاملات، أو الحسابات، أو الفئات، أو الخنازير، أو الاشتراكات، أو المعاملات المتكررة، أو التقارير المالية. إنشاء المعاملات وإدراجها وتحديثها؛ إدارة الحسابات والأرصدة؛ إنشاء الميزانيات. وتتبع أهداف الادخار."
+description_ms: "Urus kewangan peribadi melalui Firefly III API. Gunakan apabila pengguna bertanya tentang belanjawan, transaksi, akaun, kategori, tabung simpanan, langganan, transaksi berulang atau laporan kewangan. Menyokong penciptaan, penyenaraian, pengemaskinian transaksi; pengurusan akaun dan baki; penyediaan belanjawan; penjejakan sasaran simpanan."
+description_vi: "Quản lý tài chính cá nhân qua Firefly III API. Dùng khi người dùng hỏi về ngân sách, giao dịch, tài khoản, danh mục, hũ tiết kiệm, đăng ký, giao dịch định kỳ hoặc báo cáo tài chính. Hỗ trợ tạo, liệt kê, cập nhật giao dịch; quản lý tài khoản và số dư; lập ngân sách; theo dõi mục tiêu tiết kiệm."
 
 ---
 

@@ -2,6 +2,10 @@
 name: encrypted docs
 description: |
   供代理和人员协作的端到端加密 .md 文档。这是 gog 和 Google Docs 的多人替代品，让人们（通过 CLI）和代理创建、搜索和同步加密的 Markdown 文档。该服务利用 https://ddocs.new，可以在本地或通过您首选的云设置启用，使文档可以在完全隐私的情况下通过任何设备或聊天机器人界面访问。
+description_en: "End-to-end encrypted .md documents for agents and people to collaborate on. This is a multiplayer alternative to gog and Google Docs, letting people (via CLI) and agents create, search, and sync encrypted Markdown documents. The service leverages https://ddocs.new, which can be enabled locally or via your preferred cloud setup, making documents accessible from any device or chatbot interface with full privacy."
+description_ar: "مهارة Vijaykrishnavanshi Encrypted Docs تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Dokumen .md penyulitan hujung ke hujung untuk kerjasama antara ejen dan pekerja. Ini ialah alternatif berbilang pengguna kepada gog dan Google Docs, membolehkan pekerja (melalui CLI) dan ejen mencipta, mencari dan menyegerakkan dokumen Markdown yang disulitkan. Perkhidmatan ini menggunakan https://ddocs.new, yang boleh didayakan secara setempat atau melalui persediaan awan pilihan anda, membolehkan dokumen diakses dengan privasi penuh melalui mana-mana peranti atau antara muka chatbot."
+description_vi: "Tài liệu .md mã hóa đầu cuối để tác nhân và con người cộng tác. Đây là giải pháp thay thế đa người dùng cho gog và Google Docs, cho phép mọi người (qua CLI) và tác nhân tạo, tìm kiếm và đồng bộ tài liệu Markdown được mã hóa. Dịch vụ tận dụng https://ddocs.new, có thể bật cục bộ hoặc qua đám mây ưa thích của bạn, giúp tài liệu truy cập được trên mọi thiết bị hoặc giao diện chatbot với sự riêng tư hoàn toàn."
 
 ---
 

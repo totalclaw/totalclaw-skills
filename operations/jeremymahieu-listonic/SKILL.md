@@ -2,6 +2,10 @@
 name: listonic
 version: 1.0.0
 description: 访问 Listonic 购物清单：列出列表/项目、添加/检查/删除项目以及管理列表。
+description_en: "Access Listonic shopping lists: list lists/items, add/check/remove items, and manage lists."
+description_ar: "الوصول إلى قوائم التسوق Listonic: قوائم القوائم/العناصر، إضافة/فحص/إزالة العناصر، وإدارة القوائم."
+description_ms: "Akses senarai beli-belah Listonic: senaraikan senarai/item, tambah/semak/padam item dan urus senarai."
+description_vi: "Truy cập danh sách mua sắm Listonic: liệt kê danh sách/mục, thêm/đánh dấu/xóa mục và quản lý danh sách."
 metadata: {"clawdbot":{"emoji":"🛒","requires":{"bins":["python3"]}}}
 ---
 

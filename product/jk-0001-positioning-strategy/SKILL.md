@@ -2,6 +2,14 @@
 name: positioning-strategy
 description: |
   为个体企业家制定竞争定位战略。在决定如何与竞争对手区分开来、拥有什么市场地位、如何针对替代品构建您的产品以及如何传达该地位时使用。涵盖定位框架（待完成的工作、反对/支持、类别创建）、定位声明以及将定位转化为消息传递。触发“我如何差异化”、“定位策略”、“如何脱颖而出”、“与竞争对手区分开来”、“市场定位”、“是什么让我与众不同”、“竞争定位”、“拥有自己的地位”。
+description_en: >-
+  Develop competitive positioning strategies for solopreneurs. Use when deciding how to differentiate from competitors, what market position to own, how to frame your product against alternatives, and how to communicate that position. Covers positioning frameworks (jobs-to-be-done, against/for, category creation), positioning statements, and translating positioning into messaging. Triggers: "how do I differentiate", "positioning strategy", "how to stand out", "differentiate from competitors", "market positioning", "what makes me different", "competitive positioning", "own my position".
+description_ar: >-
+  تطوير استراتيجية تموضع تنافسي لأعمال رائد الأعمال الفردي. يُستخدم عند تحديد كيفية التميّز عن المنافسين، وما المكانة السوقية التي تريدها، وكيف تبني منتجك مقابل البدائل، وكيف توصل تلك المكانة. يغطي أطر التموضع (المهام المطلوب إنجازها، ضد/مع، إنشاء الفئة)، وبيان التموضع، وتحويل التموضع إلى رسائل. التفعيل: "كيف أتميّز"، "استراتيجية التموضع"، "كيف أبرز"، "التميّز عن المنافسين"، "التموضع السوقي"، "ما الذي يميّزني"، "التموضع التنافسي"، "امتلاك مكانتي".
+description_ms: >-
+  Rangka strategi kedudukan kompetitif untuk usahawan individu. Gunakan semasa memutuskan cara membezakan diri daripada pesaing, kedudukan pasaran yang ingin dimiliki, cara membina produk berbanding alternatif dan cara menyampaikan kedudukan itu. Merangkumi rangka kerja kedudukan (kerja yang perlu disiapkan, menentang/menyokong, penciptaan kategori), pernyataan kedudukan dan menterjemah kedudukan kepada pemesejan. Cetusan "bagaimana saya membezakan diri", "strategi kedudukan", "cara menonjol", "membezakan daripada pesaing", "kedudukan pasaran", "apa yang membezakan saya", "kedudukan kompetitif", "miliki kedudukan sendiri".
+description_vi: >-
+  Xây dựng chiến lược định vị cạnh tranh cho doanh nhân cá nhân. Sử dụng khi quyết định cách khác biệt với đối thủ, vị thế thị trường nào cần nắm giữ, cách xây dựng sản phẩm của bạn so với sản phẩm thay thế và cách truyền đạt vị thế đó. Bao gồm khung định vị (công việc cần hoàn thành, phản đối/ủng hộ, tạo danh mục), tuyên bố định vị và chuyển định vị thành thông điệp. Kích hoạt "tôi khác biệt thế nào", "chiến lược định vị", "cách nổi bật", "khác biệt với đối thủ", "định vị thị trường", "điều gì làm tôi khác biệt", "định vị cạnh tranh", "sở hữu vị thế của mình".
 
 ---
 

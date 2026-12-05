@@ -5,6 +5,10 @@ description: |
   Use when: 需要远程配置萤石设备参数、修改设备布防状态、调整设备功能开关。
   
   ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。
+description_en: "EZVIZ device configuration skill. Supports 9 device configuration API, including arm/disarm, lens masking, all-day recording, motion detection sensitivity, and more. Use when: you need to remotely configure EZVIZ device parameters, change device arm status, or adjust device feature toggles. ⚠️ Security requirement: EZVIZ_APP_KEY and EZVIZ_APP_SECRET environment variables must be set, using least-privilege credentials."
+description_ar: "مهارة تكوين أجهزة EZVIZ. تدعم تكوين 9 إعدادات للأجهزة API، بما في ذلك التسليح/نزع التسليح، وحجب العدسة، والتسجيل على مدار الساعة، وحساسية اكتشاف الحركة، إلخ. الاستخدام: عند الحاجة إلى تكوين معلمات أجهزة EZVIZ عن بُعد، أو تغيير حالة تسليح الجهاز، أو ضبط مفاتيح ميزات الجهاز. ⚠️ متطلبات الأمان: يجب تعيين متغيري البيئة EZVIZ_APP_KEY وEZVIZ_APP_SECRET، واستخدام بيانات اعتماد بأقل صلاحيات."
+description_ms: "Kemahiran konfigurasi peranti EZVIZ. Menyokong 9 API konfigurasi peranti, termasuk arm/disarm, tutup kanta, rakaman sepanjang hari, sensitiviti pengesanan gerakan dan lain-lain. Use when: perlu mengkonfigurasi parameter peranti EZVIZ dari jauh, mengubah status arm peranti, melaraskan suis fungsi peranti. ⚠️ Keperluan keselamatan: wajib menetapkan pemboleh ubah persekitaran EZVIZ_APP_KEY dan EZVIZ_APP_SECRET, gunakan kelayakan keistimewaan minimum."
+description_vi: "Kỹ năng cấu hình thiết bị Ezviz. Hỗ trợ 9 API cấu hình thiết bị, bao gồm bật/tắt bảo vệ, che ống kính, ghi hình cả ngày, độ nhạy phát hiện chuyển động, v.v. Use when: Cần cấu hình từ xa tham số thiết bị Ezviz, thay đổi trạng thái bảo vệ thiết bị, điều chỉnh công tắc chức năng thiết bị. ⚠️ Yêu cầu bảo mật: Bắt buộc đặt biến môi trường EZVIZ_APP_KEY và EZVIZ_APP_SECRET, sử dụng thông tin xác thực quyền tối thiểu."
 metadata:
   openclaw:
     emoji: "⚙️"

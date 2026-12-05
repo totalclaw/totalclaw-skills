@@ -1,6 +1,10 @@
 ---
 name: apple-calendar
 description: 适用于 macOS 的 Apple Calendar.app 集成。用于事件、搜索和多日历支持的 CRUD 操作。
+description_en: "Apple Calendar.app integration for macOS. CRUD operations for events, search, and multiple calendar support."
+description_ar: "تكامل تطبيق Apple Calendar.app لـ macOS. عمليات CRUD للأحداث والبحث ودعم التقويم المتعدد."
+description_ms: "Integrasi Apple Calendar.app untuk macOS. Operasi CRUD untuk acara, carian dan sokongan berbilang kalendar."
+description_vi: "Tích hợp Apple Calendar.app cho macOS. Thao tác CRUD cho sự kiện, tìm kiếm và hỗ trợ nhiều lịch."
 metadata: {"clawdbot":{"emoji":"📅","os":["darwin"]}}
 ---
 

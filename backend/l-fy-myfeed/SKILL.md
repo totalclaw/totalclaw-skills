@@ -1,6 +1,10 @@
 ---
 name: my-life-feed
 description: 通过 MyFeed REST API 管理 MyFeed 事物和组。
+description_en: "Manage MyFeed things and groups via MyFeed REST API."
+description_ar: "إدارة أشياء ومجموعات MyFeed عبر MyFeed REST API."
+description_ms: "Urus perkara dan kumpulan MyFeed melalui MyFeed REST API."
+description_vi: "Quản lý các mục và nhóm MyFeed thông qua MyFeed REST API."
 homepage: https://myfeed.life
 metadata: {"clawdbot":{"emoji":"📋","requires":{"bins":["jq"],"env":["Myfeed_API_KEY"]}}}
 ---

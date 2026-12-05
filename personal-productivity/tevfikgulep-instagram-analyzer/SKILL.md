@@ -1,6 +1,10 @@
 ---
 name: instagram-analyzer
 description: Analyze Instagram profiles and posts with engagement metrics, view counts, follower ratios, and Reels analytics.
+description_zh: "分析Instagram个人资料和帖子，包含互动指标、观看次数、粉丝比例和Reels分析。"
+description_ar: "حلّل ملفات Instagram الشخصية والمنشورات بمقاييس التفاعل وعدد المشاهدات ونسب المتابعين وتحليلات Reels."
+description_ms: "Analisis profil dan siaran Instagram dengan metrik penglibatan, kiraan tontonan, nisbah pengikut dan analitik Reels."
+description_vi: "Phân tích hồ sơ và bài đăng Instagram với chỉ số tương tác, lượt xem, tỷ lệ người theo dõi và phân tích Reels."
 emoji: 📊
 version: 1.0.0
 author: Sencer

@@ -2,6 +2,10 @@
 name: twitter-autopilot
 description: |
   自动化 OpenClaw AI 代理的 Twitter/X 发布、参与和发展。在设置代理的 Twitter 状态、发布推文、运行参与计划、管理草稿、关注帐户或构建 Twitter 增长策略时使用。处理 OAuth 设置、线程分割、草稿工作流程和参与自动化。
+description_en: "Automate Twitter/X posting, engagement, and growth for OpenClaw AI agents. Use when setting up an agent's Twitter presence, posting tweets, running engagement plans, managing drafts, following accounts, or building Twitter growth strategies. Handles OAuth setup, thread splitting, draft workflows, and engagement automation."
+description_ar: "أتمتة النشر والتفاعل والنمو على Twitter/X لوكيل OpenClaw الذكي. استخدمها عند إعداد حالة Twitter للوكيل، أو نشر التغريدات، أو تشغيل خطط التفاعل، أو إدارة المسودات، أو متابعة الحسابات، أو بناء استراتيجية نمو على Twitter. تتعامل مع إعداد OAuth، وتقسيم السلاسل، وسير عمل المسودات، وأتمتة التفاعل."
+description_ms: "Automasikan penyiaran, penglibatan dan pertumbuhan Twitter/X untuk ejen AI OpenClaw. Gunakan apabila menyiarkan status Twitter ejen Tetapan, menyiarkan tweet, menjalankan pelan penglibatan, mengurus draf, mengikuti akaun atau membina strategi pertumbuhan Twitter. Mengendalikan OAuth Tetapan, pemisahan urutan, aliran draf Aliran Kerja dan automasi penglibatan."
+description_vi: "Tự động hóa đăng bài, tương tác và phát triển Twitter/X cho tác nhân AI OpenClaw. Sử dụng khi kiểm tra trạng thái Twitter của tác nhân Cài đặt, đăng tweet, chạy kế hoạch tương tác, quản lý bản nháp, theo dõi tài khoản hoặc xây dựng chiến lược phát triển Twitter. Xử lý OAuth Cài đặt, chia luồng, quy trình bản nháp Quy trình và tự động hóa tương tác."
 
 ---
 

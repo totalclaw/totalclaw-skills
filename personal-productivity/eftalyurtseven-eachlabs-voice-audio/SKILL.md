@@ -1,6 +1,10 @@
 ---
 name: eachlabs-voice-audio
 description: 使用 EachLabs AI 模型进行文本到语音、语音到文本、语音转换和音频处理。支持 ElevenLabs TTS、带分类的 Whisper 转录和 RVC 语音转换。当用户需要 TTS、转录或语音转换时使用。
+description_en: "Use EachLabs AI models for text-to-speech, speech-to-text, speech conversion, and audio processing. Supports ElevenLabs TTS, Whisper Transcription with Classification, and RVC Speech Conversion. Used when users require TTS, transcription or speech conversion."
+description_ar: "استخدم نماذج EachLabs AI لتحويل النص إلى كلام، وتحويل الكلام إلى نص، وتحويل الكلام، ومعالجة الصوت. يدعم ElevenLabs TTS وWhisper Transcription مع التصنيف وتحويل الكلام RVC. يُستخدم عندما يحتاج المستخدمون إلى تحويل النص إلى كلام (TTS) أو النسخ أو تحويل الكلام."
+description_ms: "Lakukan teks-ke-ucapan, ucapan-ke-teks, penukaran suara dan pemprosesan audio menggunakan model EachLabs AI. Menyokong ElevenLabs TTS, transkripsi Whisper dengan pengelasan dan penukaran suara RVC. Gunakan apabila pengguna memerlukan TTS, transkripsi atau penukaran suara."
+description_vi: "Chuyển văn bản thành giọng nói, giọng nói thành văn bản, chuyển đổi giọng nói và xử lý âm thanh bằng mô hình EachLabs AI. Hỗ trợ ElevenLabs TTS, phiên âm Whisper có phân loại và chuyển đổi giọng nói RVC. Dùng khi người dùng cần TTS, phiên âm hoặc chuyển đổi giọng nói."
 metadata:
   author: eachlabs
   version: "1.0"

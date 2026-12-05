@@ -1,6 +1,10 @@
 ---
 name: gcalcli-calendar
 description: "Google Calendar via gcalcli: today-only agenda by default, bounded meaning-first lookup via agenda scans, and fast create/delete with verification--optimized for low tool calls and minimal output."
+description_zh: "通过gcalcli使用Google日历：默认仅显示今日议程，通过议程扫描进行有界、意义优先的查找，以及带验证的快速创建/删除——针对低工具调用和最少输出进行优化。"
+description_ar: "Google Calendar عبر gcalcli: جدول اليوم فقط افتراضيًا، وبحث محدود يبدأ بالمعنى عبر مسح الجدول، وإنشاء/حذف سريع مع التحقق — مُحسَّن لعدد قليل من استدعاءات الأدوات وأقل إخراج."
+description_ms: "Google Calendar melalui gcalcli: agenda hari ini sahaja secara lalai, carian berbatas berorientasikan makna melalui imbasan agenda, dan cipta/padam pantas dengan pengesahan — dioptimumkan untuk panggilan alat rendah dan output minimum."
+description_vi: "Google Calendar qua gcalcli: mặc định chỉ lịch hôm nay, tra cứu có giới hạn ưu tiên ý nghĩa qua quét agenda và tạo/xóa nhanh có xác minh — tối ưu cho ít lệnh gọi công cụ và đầu ra tối thiểu."
 metadata: {"openclaw":{"emoji":"📅","requires":{"bins":["gcalcli"]}}}
 ---
 

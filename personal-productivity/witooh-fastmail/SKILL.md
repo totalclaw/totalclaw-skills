@@ -1,6 +1,10 @@
 ---
 name: fastmail
 description: 通过 JMAP 和 CalDAV API 管理 Fastmail 电子邮件和日历。用于电子邮件（阅读、发送、回复、搜索、组织、批量操作、线程）或日历（活动、提醒、RSVP 邀请）。从系统自动检测时区。
+description_en: "Manage Fastmail email and calendaring via JMAP and CalDAV API. For email (read, send, reply, search, organize, bulk actions, threads) or calendar (events, reminders, RSVP invitations). Automatically detect time zone from system."
+description_ar: "إدارة البريد الإلكتروني والتقويم في Fastmail عبر JMAP وCalDAV API. للبريد الإلكتروني (القراءة، الإرسال، الرد، البحث، التنظيم، الإجراءات المجمعة، سلاسل الرسائل) أو التقويم (الأحداث، التذكيرات، دعوات الرد على الدعوة). اكتشاف المنطقة الزمنية تلقائيًا من النظام."
+description_ms: "Urus e-mel dan kalendar Fastmail melalui JMAP dan CalDAV API. Untuk e-mel (baca, hantar, balas, cari, atur, operasi pukal, urutan) atau kalendar (acara, peringatan, jemputan RSVP). Kesan zon waktu secara automatik daripada sistem."
+description_vi: "Quản lý email và lịch Fastmail qua JMAP và CalDAV API. Dùng cho email (đọc, gửi, trả lời, tìm kiếm, sắp xếp, thao tác hàng loạt, chuỗi thư) hoặc lịch (sự kiện, nhắc nhở, lời mời RSVP). Tự động phát hiện múi giờ từ hệ thống."
 compatibility: opencode
 metadata:
   author: witooh

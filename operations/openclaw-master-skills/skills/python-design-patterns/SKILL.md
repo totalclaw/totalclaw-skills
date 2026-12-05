@@ -1,6 +1,10 @@
 ---
 name: python-design-patterns
 description: Python design patterns including KISS, Separation of Concerns, Single Responsibility, and composition over inheritance. Use when making architecture decisions, refactoring code structure, or evaluating when abstractions are appropriate.
+description_zh: "Python 设计模式，包括 KISS、关注点分离、单一职责和组合优于继承。适用于做架构决策、重构代码结构或评估抽象是否合适的场景。"
+description_ar: "أنماط تصميم Python بما فيها KISS وفصل الاهتمامات والمسؤولية الواحدة والتكوين بدل الوراثة. يُستخدم عند اتخاذ قرارات معمارية أو إعادة هيكلة الكود أو تقييم متى تكون التجريدات مناسبة."
+description_ms: "Corak reka bentuk Python termasuk KISS, Separation of Concerns, Single Responsibility dan komposisi berbanding pewarisan. Gunakan apabila membuat keputusan seni bina, menyusun semula struktur kod atau menilai bila abstraksi sesuai."
+description_vi: "Các mẫu thiết kế Python bao gồm KISS, Tách biệt mối quan tâm, Trách nhiệm đơn nhất và thành phần hơn kế thừa. Dùng khi đưa ra quyết định kiến trúc, tái cấu trúc mã hoặc đánh giá khi nào trừu tượng hóa là phù hợp."
 ---
 
 # Python Design Patterns

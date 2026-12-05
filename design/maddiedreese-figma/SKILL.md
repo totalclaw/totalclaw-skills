@@ -1,6 +1,10 @@
 ---
 name: figma
 description: 专业Figma设计分析和资产导出。用于提取设计数据、以多种格式导出资产、审核可访问性合规性、分析设计系统以及生成全面的设计文档。具有强大的导出和报告功能对 Figma 文件进行只读分析。
+description_en: "Professional Figma design analysis and asset export. Use it to extract design data, export assets in multiple formats, review accessibility compliance, analyze design systems, and generate comprehensive design documentation. Read-only analysis of Figma files with powerful export and reporting capabilities."
+description_ar: "تحليل تصميم Figma الاحترافي وتصدير الأصول. استخدمها لاستخراج بيانات التصميم، وتصدير الأصول بتنسيقات متعددة، ومراجعة الامتثال لإمكانية الوصول، وتحليل أنظمة التصميم، وإنشاء وثائق تصميم شاملة. تحليل للقراءة فقط لملفات Figma مع إمكانات تصدير وإعداد تقارير قوية."
+description_ms: "Analisis reka bentuk Figma profesional dan eksport aset. Untuk mengekstrak data reka bentuk, mengeksport aset dalam pelbagai format, mengaudit pematuhan kebolehcapaian, menganalisis sistem reka bentuk dan menjana dokumentasi reka bentuk yang menyeluruh. Analisis baca sahaja fail Figma dengan keupayaan eksport dan pelaporan yang mantap."
+description_vi: "Phân tích thiết kế Figma chuyên nghiệp và xuất tài nguyên. Dùng để trích xuất dữ liệu thiết kế, xuất tài nguyên ở nhiều định dạng, kiểm tra tuân thủ khả năng truy cập, phân tích hệ thống thiết kế và tạo tài liệu thiết kế toàn diện. Phân tích chỉ đọc tệp Figma với khả năng xuất và báo cáo mạnh mẽ."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: lobsterguard
 description: OpenClaw 的双语安全审核员。 6 个类别的 68 项检查、11 项自动修复、OWASP Agentic AI Top 10 覆盖范围、取证检测、实时威胁拦截和引导强化。
+description_en: "Bilingual Security Auditor for OpenClaw. 68 checks in 6 categories, 11 automatic remediations, OWASP Agentic AI Top 10 coverage, forensic detection, real-time threat blocking, and boot hardening."
+description_ar: "مدقق أمان ثنائي اللغة لـ OpenClaw. 68 فحصًا في 6 فئات، و11 معالجة تلقائية، وتغطية OWASP Agentic AI لأفضل 10، واكتشاف الطب الشرعي، وحظر التهديدات في الوقت الفعلي، وتقوية التمهيد."
+description_ms: "Juruaudit keselamatan dwibahasa untuk OpenClaw. 68 semakan dalam 6 kategori, 11 pembaikan automatik, liputan OWASP Agentic AI Top 10, pengesanan forensik, pemintasan ancaman masa nyata dan pengukuhan berpandu."
+description_vi: "Kiểm toán viên bảo mật song ngữ cho OpenClaw. 68 kiểm tra trong 6 danh mục, 11 tự động sửa lỗi, phạm vi bao phủ OWASP Agentic AI Top 10, phát hiện pháp y, chặn mối đe dọa thời gian thực và tăng cường có hướng dẫn."
 version: 6.1.0
 metadata:
   openclaw:

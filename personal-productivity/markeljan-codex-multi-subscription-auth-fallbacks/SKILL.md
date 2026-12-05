@@ -2,6 +2,10 @@
 name: codex-auth-fallback
 description: |
   使用 OpenAI Codex OAuth 后备配置文件和自动模型切换设置 OpenClaw 多提供商身份验证。在配置多个 OpenAI Codex 帐户进行速率限制故障转移、通过设备流添加新的 Codex OAuth 配置文件或设置 cron 作业以在提供程序冷却时自动切换模型时使用。
+description_en: "Set up OpenClaw multi-provider authentication with OpenAI Codex OAuth fallback profiles and automatic model switching. Use when configuring multiple OpenAI Codex accounts for rate-limit failover, adding a new Codex OAuth profile via device flow, or setting up a cron job to automatically switch models when a provider is cooling down."
+description_ar: "إعداد مصادقة متعددة المزودين لـ OpenClaw باستخدام ملفات تعريف احتياطية لـ OpenAI Codex OAuth والتبديل التلقائي للنماذج. يُستخدم عند تكوين حسابات OpenAI Codex متعددة لتجاوز حدود المعدل أو إضافة ملف تعريف Codex OAuth جديد عبر تدفق الجهاز أو إعداد مهام cron للتبديل التلقائي للنماذج عند تبريد المزود."
+description_ms: "Sediakan pengesahan berbilang pembekal OpenClaw menggunakan profil sandaran OpenAI Codex OAuth dan pensuisan model automatik. Gunakan apabila mengkonfigurasi berbilang akaun OpenAI Codex untuk pemindahan kegagalan had kadar, menambah profil Codex OAuth baharu melalui aliran peranti atau menyediakan tugas cron untuk menukar model secara automatik apabila pembekal menyejuk."
+description_vi: "Thiết lập xác thực đa nhà cung cấp cho OpenClaw bằng cấu hình dự phòng OpenAI Codex OAuth và tự động chuyển đổi mô hình. Dùng khi cấu hình nhiều tài khoản OpenAI Codex để chuyển đổi khi giới hạn tốc độ, thêm cấu hình Codex OAuth mới qua luồng thiết bị hoặc thiết lập tác vụ cron để tự động chuyển đổi mô hình khi nhà cung cấp đang nguội."
 requires:
   - codex  # OpenAI Codex CLI (npm i -g @openai/codex) — also provides node
 files_read:

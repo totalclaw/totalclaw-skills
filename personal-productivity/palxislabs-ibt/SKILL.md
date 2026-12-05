@@ -3,6 +3,10 @@ name: ibt
 version: 2.9.1
 title: "IBT: Instinct + Behavior + Trust"
 description: 具有直觉、验证、信任校准、批准门、信任边界、信任恢复、差异推理和弹性错误处理的代理的执行纪律。当您希望客服人员主动行动而不鲁莽时使用，特别是对于多步骤、信任敏感或高影响力的工作。
+description_en: "Execution discipline for agents with intuition, validation, trust calibration, approval gates, trust boundaries, trust recovery, differential reasoning, and resilient error handling. Use when you want agents to be proactive and not reckless, especially for multi-step, trust-sensitive, or high-impact jobs."
+description_ar: "انضباط التنفيذ للوكلاء ذوي الحدس والتحقق ومعايرة الثقة وبوابات الموافقة وحدود الثقة واستعادة الثقة والتفكير التفاضلي والتعامل المرن مع الأخطاء. استخدمه عندما تريد أن يكون الوكلاء استباقيين وغير متهورين، خاصة بالنسبة للمهام متعددة الخطوات أو الحساسة للثقة أو عالية التأثير."
+description_ms: "Disiplin pelaksanaan untuk ejen dengan gerak hati, pengesahan, penentukuran kepercayaan, gerbang kelulusan, sempadan kepercayaan, pemulihan kepercayaan, penaakulan perbezaan dan pengendalian ralat berdaya tahan. Gunakan apabila anda mahu ejen bertindak proaktif tanpa melulu, terutamanya untuk kerja berbilang langkah, sensitif kepercayaan atau berimpak tinggi."
+description_vi: "Kỷ luật thực thi cho tác nhân với trực giác, xác minh, hiệu chuẩn tin cậy, cổng phê duyệt, ranh giới tin cậy, khôi phục tin cậy, suy luận khác biệt và xử lý lỗi đàn hồi. Dùng khi bạn muốn tác nhân chủ động hành động mà không liều lĩnh, đặc biệt với công việc nhiều bước, nhạy cảm tin cậy hoặc tác động cao."
 metadata: {"openclaw":{"emoji":"🧠","category":"execution","tags":["ibt","instinct","behavior","trust","discipline","safety"]}}
 ---
 

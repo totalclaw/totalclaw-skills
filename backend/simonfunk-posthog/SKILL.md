@@ -7,6 +7,14 @@ description: |
   “PostHog 事件”、“PostHog 功能标志”、“PostHog 见解”、“PostHog 查询”、“HogQL”、
   “PostHog 人”、“PostHog 仪表板”、“PostHog 实验”、“PostHog 调查”、
   “PostHog 队列”、“PostHog 记录”、“捕获事件 PostHog”或“PostHog 分析”。
+description_en: >-
+  Interact with PostHog analytics through its REST API. Capture events, evaluate feature flags, query data with HogQL, and manage persons, insights, dashboards, experiments, surveys, cohorts, annotations, and session recordings. Use when the user mentions "PostHog", "PostHog API", "PostHog events", "PostHog feature flags", "PostHog insights", "PostHog query", "HogQL", "PostHog persons", "PostHog dashboards", "PostHog experiments", "PostHog surveys", "PostHog cohorts", "PostHog recordings", "capture event PostHog", or "PostHog analytics".
+description_ar: >-
+  التفاعل مع تحليلات PostHog عبر REST API. التقاط الأحداث وتقييم أعلام الميزات والاستعلام عن البيانات باستخدام HogQL وإدارة الأشخاص والرؤى ولوحات المعلومات والتجارب والاستبيانات والمجموعات والتعليقات وتسجيلات الجلسات. استخدمها عندما يذكر المستخدم "PostHog" أو "PostHog API" أو "أحداث PostHog" أو "أعلام ميزات PostHog" أو "رؤى PostHog" أو "استعلام PostHog" أو "HogQL" أو "أشخاص PostHog" أو "لوحات PostHog" أو "تجارب PostHog" أو "استبيانات PostHog" أو "مجموعات PostHog" أو "تسجيلات PostHog" أو "التقاط حدث PostHog" أو "تحليلات PostHog".
+description_ms: >-
+  Berinteraksi dengan analitik PostHog melalui REST APInya. Tangkap peristiwa, nilai bendera ciri, siasat data menggunakan HogQL, urus orang, pandangan, papan pemuka, eksperimen, tinjauan, kohort, anotasi dan rakaman sesi. Digunakan apabila pengguna menyebut "PostHog", "PostHog API", "peristiwa PostHog", "bendera ciri PostHog", "pandangan PostHog", "pertanyaan PostHog", "HogQL", "orang PostHog", "papan pemuka PostHog", "eksperimen PostHog", "tinjauan PostHog", "kohort PostHog", "rakaman PostHog", "tangkap peristiwa PostHog" atau "analitik PostHog".
+description_vi: >-
+  Tương tác với phân tích PostHog thông qua REST API của nó. Ghi nhận sự kiện, đánh giá feature flag, truy vấn dữ liệu bằng HogQL, quản lý người, insight, dashboard, thử nghiệm, khảo sát, cohort, chú thích và bản ghi Phiên. Dùng khi người dùng nhắc đến "PostHog", "PostHog API", "sự kiện PostHog", "feature flag PostHog", "insight PostHog", "truy vấn PostHog", "HogQL", "người PostHog", "dashboard PostHog", "thử nghiệm PostHog", "khảo sát PostHog", "cohort PostHog", "bản ghi PostHog", "ghi nhận sự kiện PostHog" hoặc "phân tích PostHog".
 metadata:
   env:
     - POSTHOG_API_KEY (required): "Personal API key — create at https://us.posthog.com/settings/user-api-keys"

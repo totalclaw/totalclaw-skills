@@ -2,6 +2,14 @@
 name: solo-init
 description: |
   一次性创始人入职培训 — 生成个性化清单、STREAM 校准、开发原则和堆栈选择。当用户说“设置单独工厂”、“初始化配置文件”、“配置默认值”、“首次设置”或“加入我”时使用。可以安全地重新运行。请勿用于项目脚手架（使用 /scaffold）。
+description_en: >-
+  One-time founder onboarding — generates a personalized checklist, STREAM calibration, development principles, and stack selection. Use when the user says "set up solo factory", "initialize config file", "configure defaults", "first-time setup", or "onboard me". Safe to re-run. Do not use for project scaffolding (use /scaffold).
+description_ar: >-
+  تأهيل أولي للمؤسسين — يولّد قوائم تحقق مخصصة، ومعايرة STREAM، ومبادئ التطوير، واختيار الحزمة التقنية. يُستخدم عندما يقول المستخدم "إعداد المصنع المنفصل"، "تهيئة ملف التعريف"، "تكوين الإعدادات الافتراضية"، "الإعداد الأول" أو "ضمّني". يمكن إعادة تشغيله بأمان. لا تستخدمه لهيكلة المشاريع (استخدم /scaffold).
+description_ms: >-
+  Onboarding pengasas sekali sahaja — jana senarai semak peribadi, penentukuran STREAM, prinsip pembangunan dan pemilihan stok. Digunakan apabila pengguna berkata "Tetapan kilang berasingan", "inisialisasi fail konfigurasi", "konfigurasi nilai lalai", "Tetapan kali pertama" atau "sertai saya". Selamat dijalankan semula. Jangan gunakan untuk perancah projek (gunakan /scaffold).
+description_vi: >-
+  Đào tạo nhập môn cho nhà sáng lập một lần — tạo danh sách cá nhân hóa, hiệu chỉnh STREAM, nguyên tắc phát triển và chọn stack. Dùng khi người dùng nói "Cài đặt nhà máy riêng", "khởi tạo tệp cấu hình", "cấu hình giá trị mặc định", "Cài đặt lần đầu" hoặc "tham gia cùng tôi". Có thể chạy lại an toàn. Không dùng để tạo khung dự án (dùng /scaffold).
 license: MIT
 metadata:
   author: fortunto2

@@ -1,6 +1,10 @@
 ---
 name: tavily
 description: AI-optimized web search using Tavily Search API. Use when you need comprehensive web research, current events lookup, domain-specific search, or AI-generated answer summaries. Tavily is optimized for LLM consumption with clean structured results, answer generation, and raw content extraction. Best for research tasks, news queries, fact-checking, and gathering authoritative sources.
+description_zh: "使用 Tavily Search API 进行 AI 优化的网络搜索。当你需要全面的网络研究、时事查询、特定领域搜索或 AI 生成的答案摘要时使用。Tavily 针对 LLM 消费进行了优化，提供清晰的结构化结果、答案生成和原始内容提取。最适合研究任务、新闻查询、事实核查和收集权威来源。"
+description_ar: "بحث ويب محسّن بالذكاء الاصطناعي باستخدام Tavily Search API. يُستخدم عند الحاجة إلى بحث ويب شامل أو البحث عن أحداث جارية أو بحث خاص بمجال معين أو ملخصات إجابات مولّدة بالذكاء الاصطناعي. Tavily محسّن لاستهلاك نماذج اللغة الكبيرة بنتائج منظمة نظيفة وتوليد إجابات واستخراج محتوى خام. الأفضل لمهام البحث واستعلامات الأخبار والتحقق من الحقائق وجمع المصادر الموثوقة."
+description_ms: "Carian web dioptimumkan AI menggunakan Tavily Search API. Gunakan apabila anda memerlukan penyelidikan web menyeluruh, carian peristiwa semasa, carian khusus domain atau ringkasan jawapan yang dijana AI. Tavily dioptimumkan untuk penggunaan LLM dengan hasil berstruktur yang bersih, penjanaan jawapan dan pengekstrakan kandungan mentah. Terbaik untuk tugasan penyelidikan, pertanyaan berita, semakan fakta dan pengumpulan sumber berwibawa."
+description_vi: "Tìm kiếm web tối ưu cho AI bằng API Tavily Search. Dùng khi cần nghiên cứu web toàn diện, tra cứu sự kiện hiện tại, tìm kiếm theo lĩnh vực hoặc tóm tắt câu trả lời do AI tạo. Tavily được tối ưu cho LLM với kết quả có cấu trúc sạch, tạo câu trả lời và trích xuất nội dung thô. Phù hợp nhất cho tác vụ nghiên cứu, truy vấn tin tức, kiểm chứng thông tin và thu thập nguồn có thẩm quyền."
 ---
 
 # Tavily AI Search

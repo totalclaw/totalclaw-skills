@@ -1,6 +1,10 @@
 ---
 name: local-vosk
 description: 使用 Vosk 进行本地语音转文本。轻量、快速、完全离线。非常适合转录 Telegram 语音消息、音频文件或任何无需云 API 的语音转文本任务。
+description_en: "Use Vosk for native speech-to-text. Lightweight, fast, and completely offline. Ideal for transcribing Telegram voice messages, audio files, or any speech-to-text task that doesn't require the cloud API."
+description_ar: "استخدم Vosk لتحويل الكلام إلى نص أصلي. خفيف الوزن وسريع وغير متصل بالإنترنت تمامًا. مثالي لنسخ الرسائل الصوتية Telegram أو الملفات الصوتية أو أي مهمة تحويل الكلام إلى نص لا تتطلب السحابة API."
+description_ms: "Gunakan Vosk untuk penukaran pertuturan kepada teks secara setempat. Ringan, pantas, sepenuhnya luar talian. Sangat sesuai untuk mentranskripsi mesej suara Telegram, fail audio atau sebarang tugas pertuturan kepada teks yang tidak memerlukan awan API."
+description_vi: "Sử dụng Vosk để chuyển giọng nói thành văn bản cục bộ. Nhẹ, nhanh, hoàn toàn ngoại tuyến. Lý tưởng để chuyển tin nhắn thoại Telegram, tệp âm thanh hoặc bất kỳ tác vụ chuyển giọng nói thành văn bản nào không cần API đám mây."
 
 ---
 

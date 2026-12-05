@@ -1,6 +1,10 @@
 ---
 name: "cmo-advisor"
 description: "Marketing leadership for scaling companies. Brand positioning, growth model design, marketing budget allocation, and marketing org design. Use when designing brand strategy, selecting growth models (PLG vs sales-led vs community-led), allocating marketing budgets, building marketing teams, or when user mentions CMO, brand strategy, growth model, CAC, LTV, channel mix, or marketing ROI."
+description_zh: "面向扩张型公司的营销领导力。品牌定位、增长模型设计、营销预算分配和营销组织设计。适用于设计品牌战略、选择增长模型（PLG vs 销售主导 vs 社区主导）、分配营销预算、组建营销团队，或用户提及 CMO、品牌战略、增长模型、CAC、LTV、渠道组合或营销 ROI 时。"
+description_ar: "قيادة تسويقية للشركات سريعة النمو. تحديد موقع العلامة التجارية، وتصميم نموذج النمو، وتخصيص ميزانية التسويق، وتصميم هيكل التسويق. استخدمها عند تصميم استراتيجية العلامة التجارية، أو اختيار نماذج النمو (PLG مقابل قيادة المبيعات مقابل قيادة المجتمع)، أو تخصيص ميزانيات التسويق، أو بناء فرق التسويق، أو عندما يذكر المستخدم CMO أو استراتيجية العلامة التجارية أو نموذج النمو أو CAC أو LTV أو مزيج القنوات أو عائد الاستثمار التسويقي."
+description_ms: "Kepimpinan pemasaran untuk syarikat yang berkembang pesat. Kedudukan jenama, reka bentuk model pertumbuhan, peruntukan belanjawan pemasaran dan reka bentuk organisasi pemasaran. Gunakan apabila mereka bentuk strategi jenama, memilih model pertumbuhan (PLG vs dipacu jualan vs dipacu komuniti), memperuntukkan belanjawan pemasaran, membina pasukan pemasaran atau apabila pengguna menyebut CMO, strategi jenama, model pertumbuhan, CAC, LTV, campuran saluran atau ROI pemasaran."
+description_vi: "Lãnh đạo marketing cho các công ty đang mở rộng. Định vị thương hiệu, thiết kế mô hình tăng trưởng, phân bổ ngân sách marketing và thiết kế tổ chức marketing. Dùng khi thiết kế chiến lược thương hiệu, chọn mô hình tăng trưởng (PLG vs bán hàng dẫn dắt vs cộng đồng dẫn dắt), phân bổ ngân sách marketing, xây dựng đội marketing hoặc khi người dùng nhắc đến CMO, chiến lược thương hiệu, mô hình tăng trưởng, CAC, LTV, kết hợp kênh hoặc ROI marketing."
 license: MIT
 metadata:
   version: 1.0.0

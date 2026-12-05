@@ -1,6 +1,10 @@
 ---
 name: sparkey
 description: "Time-limited, self-destructing SSH access for AI agents. Four-layer defense-in-depth: certificate TTL, OS account expiry, command-restricted dispatch, and automated cleanup. Zero session artifacts survive."
+description_zh: "为 AI 智能体提供限时、自毁的 SSH 访问权限。四层纵深防御：证书 TTL、操作系统账户过期、命令受限调度和自动清理。会话结束后不留任何痕迹。"
+description_ar: "وصول SSH محدود زمنيًا وذاتي التدمير لوكلاء الذكاء الاصطناعي. دفاع متعدد الطبقات بأربع طبقات: مدة صلاحية الشهادة، وانتهاء حساب نظام التشغيل، والإرسال المقيّد بالأوامر، والتنظيف الآلي. لا تبقى أي آثار للجلسة."
+description_ms: "Akses SSH terhad masa dan memusnahkan diri untuk ejen AI. Pertahanan berlapis empat secara mendalam: TTL sijil, tamat tempoh akaun OS, penghantaran terhad arahan dan pembersihan automatik. Tiada artifak sesi yang kekal."
+description_vi: "Truy cập SSH tự hủy, có thời hạn cho agent AI. Phòng thủ bốn lớp theo chiều sâu: TTL chứng chỉ, tài khoản OS hết hạn, điều phối giới hạn lệnh và dọn dẹp tự động. Không lưu lại dấu vết phiên nào."
 license: MIT
 homepage: https://github.com/sanjeevneo/sparkey
 files:

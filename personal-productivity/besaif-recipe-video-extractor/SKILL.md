@@ -1,6 +1,14 @@
 ---
 name: recipe-video-extractor
 description: "当用户发送“recipe <url>”时，从共享视频 URL 中提取结构化烹饪食谱。通过浏览器自动化优先考虑标题/描述和评论，然后使用网络搜索/获取作为后备，并具有明确的来源归属。"
+description_en: >-
+  Extract structured cooking recipe from shared video URL when user sends "recipe <url>". Prioritize titles/descriptions and reviews via browser automation, then use web search/fetch as a fallback, with clear source attribution.
+description_ar: >-
+  استخرج وصفة الطبخ المنظمة من الفيديو المشترك URL عندما يرسل المستخدم "الوصفة <url>". قم بإعطاء الأولوية للعناوين/الأوصاف والمراجعات عبر أتمتة المتصفح، ثم استخدم بحث/جلب الويب كبديل، مع إسناد واضح للمصدر.
+description_ms: >-
+  Apabila pengguna menghantar "recipe <url>", ekstrak resipi masakan berstruktur daripada video kongsi URL. Utamakan tajuk/penerangan dan ulasan melalui automasi pelayar, kemudian gunakan carian/ambil web sebagai sandaran, dengan atribusi sumber yang jelas.
+description_vi: >-
+  Khi người dùng gửi "recipe <url>", hãy trích xuất công thức nấu ăn có cấu trúc từ video được chia sẻ URL. Ưu tiên tiêu đề/mô tả và nhận xét thông qua tự động hóa trình duyệt, sau đó sử dụng tìm kiếm/truy xuất web làm dự phòng, với ghi nguồn rõ ràng.
 
 ---
 

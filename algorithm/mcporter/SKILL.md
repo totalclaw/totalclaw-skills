@@ -1,6 +1,10 @@
 ---
 name: mcporter
 description: 使用 mcporter CLI 直接列出、配置、验证和调用 MCP 服务器/工具（HTTP 或 stdio），包括临时服务器、配置编辑和 CLI/类型生成。
+description_en: "Use mcporter CLI to directly list, configure, verify, and invoke MCP servers/tools (HTTP or stdio), including staging servers, configuration editing, and CLI/type generation."
+description_ar: "استخدم mcporter CLI لإدراج خوادم/أدوات MCP وتكوينها والتحقق منها واستدعائها مباشرةً (HTTP أو stdio)، بما في ذلك الخوادم المرحلية وتحرير التكوين وإنشاء CLI/النوع."
+description_ms: "Gunakan mcporter CLI untuk menyenaraikan, mengkonfigurasi, mengesahkan dan memanggil pelayan/alat MCP secara langsung (HTTP atau stdio), termasuk pelayan sementara, penyuntingan konfigurasi dan penjanaan CLI/jenis."
+description_vi: "Sử dụng mcporter CLI để liệt kê, cấu hình, xác thực và gọi trực tiếp các máy chủ/công cụ MCP (HTTP hoặc stdio), bao gồm máy chủ tạm thời, chỉnh sửa cấu hình và tạo CLI/kiểu."
 homepage: http://mcporter.dev
 metadata: {"clawdbot":{"emoji":"📦","requires":{"bins":["mcporter"]},"install":[{"id":"node","kind":"node","package":"mcporter","bins":["mcporter"],"label":"Install mcporter (node)"}]}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: signet-api
 description: 注册 Signet 以接收信任评分和 API 密钥。查找代理信任评分、报告事务并管理代理配置。当您需要建立信任身份、验证其他代理的可信度或与 Signet 信任评分平台交互时使用。
+description_en: "Sign up for Signet to receive the trust score and API key. Find agent trust scores, report transactions, and manage agent configurations. Use when you need to establish a trusted identity, verify the trustworthiness of another agent, or interact with the Signet Trust Scoring Platform."
+description_ar: "قم بالتسجيل في Signet لتلقي درجة الثقة ومفتاح API. ابحث عن درجات ثقة الوكيل، وقم بالإبلاغ عن المعاملات، وإدارة تكوينات الوكيل. استخدمه عندما تحتاج إلى إنشاء هوية موثوقة، أو التحقق من مصداقية وكيل آخر، أو التفاعل مع Signet Trust Score Platform."
+description_ms: "Daftar dengan Signet untuk menerima skor kepercayaan dan kunci API. Cari skor kepercayaan ejen, laporkan transaksi dan urus konfigurasi ejen. Digunakan apabila anda perlu mewujudkan identiti kepercayaan, mengesahkan kebolehpercayaan ejen lain atau berinteraksi dengan platform skor kepercayaan Signet."
+description_vi: "Đăng ký Signet để nhận điểm tin cậy và khóa API. Tra cứu điểm tin cậy của tác nhân, báo cáo giao dịch và quản lý cấu hình tác nhân. Sử dụng khi bạn cần thiết lập danh tính tin cậy, xác minh độ tin cậy của tác nhân khác hoặc tương tác với nền tảng điểm tin cậy Signet."
 version: "1.2.0"
 metadata:
   author: DeepCapt - Jeff Hubrig

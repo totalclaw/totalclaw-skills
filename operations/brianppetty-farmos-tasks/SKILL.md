@@ -1,6 +1,10 @@
 ---
 name: farmos-tasks
 description: 查询和管理农场工单和任务。查看分配、创建任务、更新状态。使用集成端点（无身份验证）进行读取，使用经过身份验证的端点进行写入。
+description_en: "Query and manage farm work orders and tasks. View assignments, create tasks, update status. Use the integrated endpoint (no authentication) for reading and the authenticated endpoint for writing."
+description_ar: "الاستعلام وإدارة أوامر العمل والمهام في المزرعة. عرض المهام وإنشاء المهام وتحديث الحالة. استخدم نقطة النهاية المتكاملة (بدون مصادقة) للقراءة ونقطة النهاية الموثقة للكتابة."
+description_ms: "Cari dan urus pesanan kerja dan tugas ladang. Lihat tugasan, cipta tugas, kemas kini status. Gunakan titik akhir bersepadu (tanpa pengesahan) untuk membaca, gunakan titik akhir yang disahkan untuk menulis."
+description_vi: "Truy vấn và quản lý lệnh công việc và nhiệm vụ trang trại. Xem phân công, tạo nhiệm vụ, cập nhật trạng thái. Sử dụng điểm cuối tích hợp (không xác thực) để đọc, điểm cuối có xác thực để ghi."
 tags: [farming, tasks, work-orders]
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: auction-house
 description: 在 House (houseproto.fun)（Base 上的一个加密货币拍卖平台）上对拍卖进行侦察、监控和竞价。主动监视用户关心的项目。
+description_en: "Scout, monitor and bid on auctions on House (houseproto.fun), a cryptocurrency auction platform on Base. Proactively monitor items that users care about."
+description_ar: "استكشف المزادات وراقبها وقم بالمزايدة عليها على House (houseproto.fun)، وهي منصة مزادات العملات المشفرة على Base. مراقبة العناصر التي يهتم بها المستخدمون بشكل استباقي."
+description_ms: "Meninjau, memantau dan membida lelongan di House (houseproto.fun) (platform lelongan mata wang kripto di Base). Pantau secara aktif item yang diambil berat oleh pengguna."
+description_vi: "Trinh sát, theo dõi và đấu giá trên House (houseproto.fun) (nền tảng đấu giá tiền mã hóa trên Base). Chủ động theo dõi các mục người dùng quan tâm."
 user-invocable: true
 metadata: {"openclaw":{"requires":{"env":["AUCTION_HOUSE_API_KEY"]},"primaryEnv":"AUCTION_HOUSE_API_KEY","install":[{"type":"node","package":"auction-house-mcp","global":true}]}}
 ---

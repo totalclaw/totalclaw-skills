@@ -1,6 +1,10 @@
 ---
 name: satgate
 description: 从终端管理 API 的经济防火墙。铸造代币、跟踪支出、撤销代理、执行预算。 lnget 的服务器端对应项。
+description_en: "Manage the economical firewall of API from the terminal. Mint tokens, track spending, revoke proxies, enforce budgets. Server-side counterpart of lnget."
+description_ar: "إدارة جدار الحماية الاقتصادي لـ API من المحطة. رموز النعناع، ​​وتتبع الإنفاق، وإلغاء الوكلاء، وفرض الميزانيات. النظير من جانب الخادم لـ lnget."
+description_ms: "Urus tembok api ekonomi API dari terminal. Cetak token, jejak perbelanjaan, batalkan ejen, laksanakan belanjawan. Pasangan sebelah pelayan untuk lnget."
+description_vi: "Quản lý tường lửa kinh tế API từ terminal. Đúc token, theo dõi chi tiêu, thu hồi đại lý, thực thi ngân sách. Đối tác phía máy chủ của lnget."
 homepage: https://satgate.io
 ---
 

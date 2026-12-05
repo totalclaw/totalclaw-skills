@@ -1,6 +1,10 @@
 ---
 name: todo-tracker-safe
 description: 通过输入验证和安全文件操作来保护 TODO 跟踪器。用于跨会话的任务管理。
+description_en: "Protect TODO trackers with input validation and secure file operations. For task management across Session."
+description_ar: "قم بحماية أجهزة تعقب TODO من خلال التحقق من صحة الإدخال وعمليات الملفات الآمنة. لإدارة المهام عبر جلسة."
+description_ms: "Lindungi penjejak TODO melalui pengesahan input dan operasi fail yang selamat. Digunakan untuk pengurusan tugasan merentas Sesi."
+description_vi: "Bảo vệ trình theo dõi TODO bằng xác thực đầu vào và thao tác tệp an toàn. Dùng để quản lý tác vụ xuyên Phiên."
 homepage: https://github.com/openclaw/openclaw
 metadata:
   openclaw:

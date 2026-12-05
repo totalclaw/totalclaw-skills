@@ -1,6 +1,10 @@
 ---
 name: microsoft365
 description: 通过 Microsoft Graph API 与 Outlook、日历、联系人和 OneDrive 进行 Microsoft 365 集成。支持阅读/发送电子邮件、管理日历事件和访问文件。
+description_en: "Microsoft 365 integration with Outlook, Calendar, Contacts, and OneDrive via Microsoft Graph API. Supports reading/sending emails, managing calendar events and accessing files."
+description_ar: "تكامل Microsoft 365 مع Outlook والتقويم وجهات الاتصال وOneDrive عبر Microsoft Graph API. يدعم قراءة/إرسال رسائل البريد الإلكتروني وإدارة أحداث التقويم والوصول إلى الملفات."
+description_ms: "Integrasi Microsoft 365 dengan Outlook, Kalendar, Kenalan dan OneDrive melalui Microsoft Graph API. Menyokong membaca/menghantar e-mel, mengurus acara kalendar dan mengakses fail."
+description_vi: "Tích hợp Microsoft 365 với Outlook, Lịch, Danh bạ và OneDrive qua Microsoft Graph API. Hỗ trợ đọc/gửi email, quản lý sự kiện lịch và truy cập tệp."
 metadata:
   {
     "openclaw": {

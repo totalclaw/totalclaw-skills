@@ -1,6 +1,10 @@
 ---
 name: memory-manager
 description: 基础设施、项目和工具的自动会话日志记录和内存管理。在包含服务器、服务、部署、cron 作业、存储库、API、集成或凭据更改的会话结束时使用。确保文档一致，不会出现上下文膨胀。
+description_en: "Automatic Session logging and memory management for infrastructure, projects and tools. Used at the end of a Session that contains a server, service, deployment, cron job, repository, API, integration, or credential change. Ensure documents are consistent and don't suffer from context bloat."
+description_ar: "التسجيل التلقائي لسجلات الجلسات وإدارة الذاكرة للبنية التحتية والمشاريع والأدوات. يُستخدم في نهاية الجلسة التي تتضمن تغييرات في الخوادم أو الخدمات أو النشر أو مهام cron أو المستودعات أو API أو التكاملات أو بيانات الاعتماد. تأكد من أن المستندات متسقة ولا تعاني من تضخم السياق."
+description_ms: "Pencatatan log dan pengurusan memori automatik untuk infrastruktur, projek dan alat. Gunakan pada akhir Sesi yang melibatkan pelayan, perkhidmatan, penggunaan, kerja cron, repositori, API, integrasi atau perubahan kelayakan. Pastikan dokumentasi konsisten tanpa pengembangan konteks."
+description_vi: "Tự động ghi nhật ký và quản lý bộ nhớ cho cơ sở hạ tầng, dự án và công cụ. Dùng khi kết thúc Phiên bao gồm máy chủ, dịch vụ, triển khai, tác vụ cron, kho lưu trữ, API, tích hợp hoặc thay đổi thông tin xác thực. Đảm bảo tài liệu nhất quán, không bị phình ngữ cảnh."
 
 ---
 

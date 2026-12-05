@@ -2,6 +2,10 @@
 name: pf-ethnographer/sanitizer
 description: |
   pf-民族志学者的仅编辑子代理。接受来自人种学家的原始观察行为和解释报告，使用正则表达式检测器、启发式和秘密扫描模式应用积极的 PII 和敏感数据修订，并返回经过净化的报告和完整的修订清单。从未由用户或模型直接调用——仅由民族志学者在研究脉冲期间产生。
+description_en: "pf-ethnographer's edit-only sub-agent. Accepts raw observed behavior and interpretation reports from the ethnographer, applies aggressive PII and sensitive data redaction using regex detectors, heuristics, and secret scanning patterns, and returns the sanitized report with a complete redaction manifest. Never called directly by the user or model—only produced by the ethnographer during research pulses."
+description_ar: "وكيل فرعي للتحرير فقط لـ pf-الإثنوغرافي. يستقبل تقارير الملاحظات السلوكية الخام والتفسيرات من الإثنوغرافيين، ويطبّق تنقيحًا استباقيًا لـ PII والبيانات الحساسة باستخدام كواشف التعبيرات النمطية والاستدلالات وأنماط مسح الأسرار، ويعيد تقريرًا منقّحًا وقائمة تنقيح كاملة. لا يُستدعى مباشرة من المستخدم أو النموذج أبدًا — فقط من الإثنوغرافي أثناء نبضات البحث."
+description_ms: "Sub-ejen khusus suntingan untuk ahli etnografi. Menerima tingkah laku pemerhatian mentah dan laporan tafsiran daripada ahli etnografi, menggunakan pengesan regex, heuristik dan corak pengimbasan rahsia untuk melaksanakan PII agresif dan semakan data sensitif, serta mengembalikan laporan yang telah dibersihkan dan senarai semakan lengkap. Tidak pernah dipanggil secara langsung oleh pengguna atau model—hanya dijana oleh ahli etnografi semasa nadi penyelidikan."
+description_vi: "Tiểu tác nhân chỉ chỉnh sửa của nhà dân tộc học. Nhận các báo cáo quan sát hành vi thô và báo cáo diễn giải từ nhà dân tộc học, áp dụng PII tích cực và chỉnh sửa dữ liệu nhạy cảm bằng bộ phát hiện regex, heuristic và mẫu quét bí mật, rồi trả về báo cáo đã làm sạch cùng danh sách chỉnh sửa đầy đủ. Không bao giờ được người dùng hoặc mô hình gọi trực tiếp — chỉ được nhà dân tộc học tạo ra trong xung nghiên cứu."
 user-invocable: false
 disable-model-invocation: true
 metadata: {"openclaw":{"emoji":"🛡️","parent":"pf-ethnographer","version":"1.0.0"}}

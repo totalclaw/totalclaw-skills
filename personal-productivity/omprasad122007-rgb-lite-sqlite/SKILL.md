@@ -2,6 +2,10 @@
 name: lite-sqlite
 description: |
   用于 OpenClaw 代理的快速轻量级本地 SQLite 数据库，具有最少的 RAM 和存储使用量。创建或管理 SQLite 数据库时使用，以有效存储代理数据。非常适合本地数据持久性、快速代理数据存储、低内存数据库、小型应用程序以及代理备忘录和缓存存储。
+description_en: "Fast, lightweight local SQLite database for OpenClaw agents with minimal RAM and storage usage. Use when creating or managing SQLite databases to efficiently store agent data. Ideal for local data persistence, fast agent data storage, low-memory databases, small applications, and agent memo and cache storage."
+description_ar: "قاعدة بيانات SQLite محلية سريعة وخفيفة لوكلاء OpenClaw، بأقل استخدام للذاكرة والتخزين. تُستخدم عند إنشاء أو إدارة قواعد بيانات SQLite لتخزين بيانات الوكيل بكفاءة. مثالية لاستمرارية البيانات المحلية والتخزين السريع لبيانات الوكيل وقواعد البيانات منخفضة الذاكرة والتطبيقات الصغيرة وتخزين مذكرات الوكيل وذاكرة التخزين المؤقت."
+description_ms: "Pangkalan data SQLite setempat yang pantas dan ringan untuk agen OpenClaw, dengan penggunaan RAM dan storan minimum. Gunakan semasa mencipta atau mengurus pangkalan data SQLite untuk menyimpan data agen dengan cekap. Sesuai untuk kegigihan data setempat, storan data agen pantas, pangkalan data memori rendah, aplikasi kecil serta storan memo dan cache agen."
+description_vi: "Cơ sở dữ liệu SQLite cục bộ nhanh, nhẹ dành cho tác nhân OpenClaw, với mức sử dụng RAM và lưu trữ tối thiểu. Sử dụng khi tạo hoặc quản lý cơ sở dữ liệu SQLite để lưu trữ dữ liệu tác nhân hiệu quả. Lý tưởng cho lưu trữ dữ liệu cục bộ, lưu trữ dữ liệu tác nhân nhanh, cơ sở dữ liệu ít bộ nhớ, ứng dụng nhỏ và lưu trữ ghi chú và bộ nhớ đệm của tác nhân."
 
 ---
 

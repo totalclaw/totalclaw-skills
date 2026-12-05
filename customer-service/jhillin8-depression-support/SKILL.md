@@ -1,6 +1,10 @@
 ---
 name: depression-support
 description: 通过情绪追踪、行为激活和自我护理为抑郁症提供日常支持
+description_en: "Daily support for depression through mood tracking, behavioral activation and self-care"
+description_ar: "الدعم اليومي للاكتئاب من خلال تتبع الحالة المزاجية والتنشيط السلوكي والرعاية الذاتية"
+description_ms: "Sokongan harian untuk kemurungan melalui penjejakan mood, pengaktifan tingkah laku dan penjagaan diri"
+description_vi: "Hỗ trợ hàng ngày cho trầm cảm thông qua theo dõi tâm trạng, kích hoạt hành vi và tự chăm sóc"
 author: clawd-team
 version: 1.0.0
 triggers:

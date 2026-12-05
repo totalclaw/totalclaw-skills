@@ -4,6 +4,10 @@ description: |
   基于 XMTP 加密传输的 A2A 代理到代理协议。发送和接收
   结构化消息，按技能发现代理，检查声誉分数，以及
   管理您的代理网络。
+description_en: "A2A agent-to-agent protocol over XMTP encrypted transport. Send and receive structured messages, discover agents by skill, check reputation scores, and manage your agent network."
+description_ar: "بروتوكول وكيل إلى وكيل A2A عبر نقل XMTP المشفر. أرسل واستقبل رسائل منظمة، واكتشف الوكلاء حسب المهارة، وتحقق من درجات السمعة، وأدر شبكة وكلائك."
+description_ms: "Protokol ejen-ke-ejen A2A melalui penghantaran disulitkan XMTP. Hantar dan terima mesej berstruktur, temui ejen mengikut Kemahiran, semak skor reputasi, dan urus rangkaian ejen anda."
+description_vi: "Giao thức tác nhân-tới-tác nhân A2A dựa trên truyền tải mã hóa XMTP. Gửi và nhận tin nhắn có cấu trúc, khám phá tác nhân theo Kỹ năng, kiểm tra điểm uy tín và quản lý mạng lưới tác nhân của bạn."
 license: MIT
 compatibility:
   - internet

@@ -6,6 +6,10 @@ description: |
   特点：2层防御（静态+运行时）、灵魂锁、内存卫士、
   通过 SoulRegistry V2 进行链上身份验证。
   在 Polygon 主网上需要 $GUAVA 代币。
+description_en: "Advanced security suite for AI agents. Adds $GUAVA token-gated strict mode protection on top of the guard scanner. Features: 2-layer defense (static + runtime), soul lock, memory guard, on-chain identity verification via SoulRegistry V2. Requires $GUAVA tokens on Polygon mainnet."
+description_ar: "حزمة أمان متقدمة لوكلاء الذكاء الاصطناعي. تضيف حماية وضع صارم مقيدة برمز $GUAVA فوق ماسح الحماية. الميزات: دفاع بطبقتين (ثابت + وقت التشغيل)، قفل الروح، حارس الذاكرة، تحقق هوية على السلسلة عبر SoulRegistry V2. يتطلب رمز $GUAVA على شبكة Polygon الرئيسية."
+description_ms: "Suite keselamatan lanjutan untuk ejen AI. Menambah perlindungan mod ketat berpagar token $GUAVA di atas pengimbas perisai. Ciri: pertahanan 2 lapis (statik + masa jalan), kunci jiwa, penjaga memori, pengesahan identiti on-chain melalui SoulRegistry V2. Memerlukan token $GUAVA pada rangkaian utama Polygon."
+description_vi: "Bộ bảo mật nâng cao cho AI agent. Thêm chế độ bảo vệ nghiêm ngặt có kiểm soát token $GUAVA trên trình quét bảo vệ. Tính năng: phòng thủ 2 lớp (tĩnh + thời gian chạy), khóa linh hồn, trình bảo vệ bộ nhớ, xác thực danh tính trên chuỗi thông qua SoulRegistry V2. Yêu cầu token $GUAVA trên mạng chính Polygon."
 homepage: https://github.com/koatora20/guava-suite
 metadata:
   openclaw:

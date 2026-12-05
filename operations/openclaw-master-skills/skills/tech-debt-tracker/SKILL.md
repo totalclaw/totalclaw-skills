@@ -1,6 +1,10 @@
 ---
 name: tech-debt-tracker
 description: Scan codebases for technical debt, score severity, track trends, and generate prioritized remediation plans. Use when users mention tech debt, code quality, refactoring priority, debt scoring, cleanup sprints, or code health assessment. Also use for legacy code modernization planning and maintenance cost estimation.
+description_zh: "扫描代码库以发现技术债务、评定严重程度、跟踪趋势并生成按优先级排序的修复计划。当用户提到技术债务、代码质量、重构优先级、债务评分、清理冲刺或代码健康评估时使用。也用于遗留代码现代化规划和维护成本估算。"
+description_ar: "امسح قواعد الكود بحثاً عن الدين التقني وقيّم الخطورة وتتبع الاتجاهات وأنشئ خطط معالجة مرتبة حسب الأولوية. يُستخدم عندما يذكر المستخدمون الدين التقني أو جودة الكود أو أولوية إعادة الهيكلة أو تقييم الدين أو دورات التنظيف أو تقييم صحة الكود. يُستخدم أيضاً لتخطيط تحديث الكود القديم وتقدير تكاليف الصيانة."
+description_ms: "Imbas pangkalan kod untuk hutang teknikal, nilai keterukan, jejak trend dan jana pelan pembaikan mengikut keutamaan. Gunakan apabila pengguna menyebut hutang teknikal, kualiti kod, keutamaan pembinaan semula, penilaian hutang, sprint pembersihan atau penilaian kesihatan kod. Juga digunakan untuk perancangan pemodenan kod legasi dan anggaran kos penyelenggaraan."
+description_vi: "Quét mã nguồn để tìm nợ kỹ thuật, chấm điểm mức độ nghiêm trọng, theo dõi xu hướng và tạo kế hoạch khắc phục ưu tiên. Dùng khi người dùng nhắc đến nợ kỹ thuật, chất lượng mã, ưu tiên tái cấu trúc, chấm điểm nợ, sprint dọn dẹp hoặc đánh giá sức khỏe mã. Cũng dùng cho lập kế hoạch hiện đại hóa mã cũ và ước tính chi phí bảo trì."
 ---
 
 # Tech Debt Tracker

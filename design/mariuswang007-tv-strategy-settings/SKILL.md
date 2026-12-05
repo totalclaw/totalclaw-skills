@@ -2,6 +2,14 @@
 name: tv-strategy-settings
 description: |
   在当前图表页面上打开并修改TradingView策略设置。使用时机：用户想要更改策略参数、调整止损/止盈/周期/金额等输入、修改初始资本/佣金/滑点等策略属性，或调整 TradingView 上的任何策略设置。支持自然语言（例如“把止损改成2%”）和精确的参数名称。不适合：创建新策略、编写 Pine 脚本代码或绘制图表。
+description_en: >-
+  Open and modify TradingView strategy settings on the current chart page. Use when: the user wants to change strategy parameters, adjust inputs like stop loss/take profit/period/amount, modify strategy properties like initial capital/commission/slippage, or adjust any strategy setting on TradingView. Supports natural language (e.g., "change the stop loss to 2%") and exact parameter names. Not for: creating new strategies, writing Pine script code, or drawing charts.
+description_ar: >-
+  افتح وعدّل إعدادات استراتيجية TradingView على صفحة المخطط الحالية. وقت الاستخدام: عندما يريد المستخدم تغيير معاملات الاستراتيجية، أو ضبط مدخلات مثل وقف الخسارة/جني الأرباح/الفترة/المبلغ، أو تعديل خصائص الاستراتيجية مثل رأس المال الأولي/العمولة/الانزلاق، أو ضبط أي إعداد استراتيجية على TradingView. يدعم اللغة الطبيعية (مثل "غيّر وقف الخسارة إلى 2%") وأسماء المعاملات الدقيقة. لا يصلح لـ: إنشاء استراتيجيات جديدة، أو كتابة كود Pine، أو رسم المخططات.
+description_ms: >-
+  Buka dan ubah suai Tetapan strategi TradingView pada halaman carta semasa. Bila untuk guna: pengguna ingin menukar parameter strategi, melaraskan input seperti henti rugi/ambil untung/kitaran/jumlah, mengubah sifat strategi seperti modal awal/komisen/slip, atau melaraskan mana-mana Tetapan strategi pada TradingView. Menyokong bahasa semula jadi (contohnya "tukar henti rugi kepada 2%") dan nama parameter tepat. Tidak sesuai untuk: mencipta strategi baharu, menulis kod skrip Pine atau melukis carta.
+description_vi: >-
+  Mở và sửa Cài đặt chiến lược TradingView trên trang biểu đồ hiện tại. Khi dùng: người dùng muốn thay đổi tham số chiến lược, điều chỉnh đầu vào như dừng lỗ/chốt lời/chu kỳ/số tiền, sửa thuộc tính chiến lược như vốn ban đầu/hoa hồng/trượt giá, hoặc điều chỉnh bất kỳ Cài đặt chiến lược nào trên TradingView. Hỗ trợ ngôn ngữ tự nhiên (ví dụ "đổi dừng lỗ thành 2%") và tên tham số chính xác. Không phù hợp: tạo chiến lược mới, viết mã script Pine hoặc vẽ biểu đồ.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: samma-suit
 description: 向您的 OpenClaw 代理添加 8 个安全治理层 - 预算控制、权限、审核日志记录、终止开关、身份签名、技能审查、进程隔离和网关保护。
+description_en: "Add 8 layers of security governance to your OpenClaw agent - budget controls, permissions, audit logging, kill switch, identity signing, Skill auditing, process isolation and gateway protection."
+description_ar: "أضف 8 طبقات من إدارة الأمان إلى وكيل OpenClaw - ضوابط الميزانية، والأذونات، وتسجيل التدقيق، ومفتاح الإيقاف، وتوقيع الهوية، وتدقيق مهارة، وعزل العمليات، وحماية البوابة."
+description_ms: "Tambah 8 lapisan tadbir urus keselamatan kepada ejen OpenClaw anda - kawalan belanjawan, kebenaran, log audit, suis mati, tandatangan identiti, semakan Kemahiran, pengasingan proses dan perlindungan gerbang."
+description_vi: "Thêm 8 lớp quản trị bảo mật vào tác nhân OpenClaw của bạn - kiểm soát ngân sách, quyền hạn, ghi nhật ký kiểm toán, công tắc dừng, chữ ký danh tính, đánh giá Kỹ năng, cách ly quy trình và bảo vệ cổng."
 metadata:
   openclaw:
     emoji: "🛡️"

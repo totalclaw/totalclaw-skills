@@ -1,6 +1,10 @@
 ---
 name: brew-install
 description: 通过 dnf（Fedora/Bazzite 包管理器）安装缺少的二进制文件
+description_en: "Install missing binaries via dnf (Fedora/Bazzite package manager)"
+description_ar: "تثبيت الثنائيات المفقودة عبر dnf (مدير الحزم Fedora/Bazzite)"
+description_ms: "Pasang binari yang hilang melalui dnf (pengurus pakej Fedora/Bazzite)"
+description_vi: "Cài đặt các binary còn thiếu qua dnf (trình quản lý gói Fedora/Bazzite)"
 metadata:
   {
     "openclaw":

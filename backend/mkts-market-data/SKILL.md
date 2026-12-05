@@ -1,6 +1,10 @@
 ---
 name: mkts-market-data
 description: 股票、加密货币、ETF、大宗商品和外汇的实时市场数据、投资组合跟踪、交易日志、筛选和新闻 — 无需 API 密钥即可启动
+description_en: "Live market data, portfolio tracking, trading logs, filters and news for stocks, crypto, ETFs, commodities and FX — no API key required to launch"
+description_ar: "بيانات السوق المباشرة وتتبع المحفظة وسجلات التداول والمرشحات والأخبار الخاصة بالأسهم والعملات المشفرة وصناديق الاستثمار المتداولة والسلع والعملات الأجنبية - لا يلزم وجود مفتاح API للإطلاق"
+description_ms: "Data pasaran masa nyata, penjejakan portfolio, jurnal dagangan, penyaring dan berita untuk saham, mata wang kripto, ETF, komoditi dan forex — mula tanpa kunci API"
+description_vi: "Dữ liệu thị trường thời gian thực, theo dõi danh mục, nhật ký giao dịch, sàng lọc và tin tức về cổ phiếu, tiền mã hóa, ETF, hàng hóa và ngoại hối — khởi động mà không cần khóa API"
 metadata: {"openclaw":{"requires":{"bins":["curl"]},"optionalEnv":["MKTS_API_KEY"],"emoji":"📊"}}
 ---
 

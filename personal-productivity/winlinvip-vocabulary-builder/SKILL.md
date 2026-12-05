@@ -1,6 +1,10 @@
 ---
 name: vocabulary-builder
 description: 从书籍、播客和日常接触中构建和复习词汇。当用户想要阅读一本书、分享一个新单词、在阅读书籍时询问单词、请求词汇测验、询问单词进度或当 cron/heartbeat 触发预定测验时使用。处理阅读课程、单词收集、三步学习、间隔重复和进度跟踪。
+description_en: "Build and review vocabulary from books, podcasts, and everyday exposure. Used when the user wants to read a book, share a new word, ask for a word while reading a book, request a vocabulary quiz, ask for word progress, or when cron/heartbeat triggers a scheduled quiz. Tackles reading lessons, word collection, three-step learning, spaced repetition, and progress tracking."
+description_ar: "قم ببناء ومراجعة المفردات من الكتب والبودكاست والتعرض اليومي. يُستخدم عندما يريد المستخدم قراءة كتاب، أو مشاركة كلمة جديدة، أو طلب كلمة أثناء قراءة كتاب، أو طلب اختبار مفردات، أو طلب تقدم الكلمات، أو عندما يقوم cron/heartbeat بتشغيل اختبار مجدول. يتناول دروس القراءة، وجمع الكلمات، والتعلم بثلاث خطوات، والتكرار المتباعد، وتتبع التقدم."
+description_ms: "Bina dan ulang kaji perbendaharaan kata daripada buku, podcast dan pendedahan harian. Gunakan apabila pengguna ingin membaca buku, berkongsi perkataan baharu, bertanya tentang perkataan semasa membaca buku, meminta kuiz perbendaharaan kata, bertanya kemajuan perkataan atau apabila cron/heartbeat mencetuskan kuiz berjadual. Uruskan pelajaran bacaan, pengumpulan perkataan, pembelajaran tiga langkah, pengulangan berjarak dan penjejakan kemajuan."
+description_vi: "Xây dựng và ôn tập từ vựng từ sách, podcast và tiếp xúc hàng ngày. Dùng khi người dùng muốn đọc một cuốn sách, chia sẻ một từ mới, hỏi về từ khi đọc sách, yêu cầu bài kiểm tra từ vựng, hỏi tiến độ từ vựng hoặc khi cron/heartbeat kích hoạt bài kiểm tra theo lịch. Xử lý bài học đọc, thu thập từ, học ba bước, lặp lại ngắt quãng và theo dõi tiến độ."
 metadata: {"url": "https://youtu.be/wjWrVpZZXSg", "files": {"vocabFile": "memory/vocabulary.md", "audioDir": "docs/tts-fr"}}
 ---
 

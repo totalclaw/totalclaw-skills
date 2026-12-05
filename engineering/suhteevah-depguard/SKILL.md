@@ -1,6 +1,10 @@
 ---
 name: depguard
 description: 依赖性审计、漏洞扫描和许可证合规性。免费漏洞检查 + 通过 git hooks 付费持续监控。
+description_en: "Dependency auditing, vulnerability scanning and license compliance. Free vulnerability checks + paid continuous monitoring via git hooks."
+description_ar: "تدقيق التبعية وفحص الثغرات الأمنية والامتثال للترخيص. اختبارات الثغرات المجانية + المراقبة المستمرة المدفوعة عبر git Hooks."
+description_ms: "Audit kebergantungan, pengimbasan kerentanan dan pematuhan lesen. Semakan kerentanan percuma + pemantauan berterusan berbayar melalui git hooks."
+description_vi: "Kiểm toán phụ thuộc, quét lỗ hổng và tuân thủ giấy phép. Kiểm tra lỗ hổng miễn phí + giám sát liên tục trả phí qua git hooks."
 homepage: https://depguard.pages.dev
 metadata:
   {

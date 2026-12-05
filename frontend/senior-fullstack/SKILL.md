@@ -2,6 +2,14 @@
 name: "senior-fullstack"
 description: |
   全栈开发工具包，包含 Next.js、FastAPI、MERN 和 Django 堆栈的项目脚手架、具有安全性和复杂性评分的代码质量分析以及堆栈选择指南。当用户要求“搭建新项目”、“创建 Next.js 应用程序”、“使用 React 设置 FastAPI”、“分析代码质量”、“审核我的代码库”、“我应该使用什么堆栈”、“生成项目样板”或提及全栈开发、项目设置或技术堆栈比较时使用。
+description_en: >-
+  Full-stack development toolkit with project scaffolding for Next.js, FastAPI, MERN, and Django stacks, code quality analysis with security and complexity scoring, and stack selection guidance. Use when users ask to "scaffold a new project", "create a Next.js app", "set up FastAPI with React", "analyze code quality", "audit my codebase", "what stack should I use", "generate project boilerplate", or mention full-stack development, project setup, or tech stack comparison.
+description_ar: >-
+  مجموعة أدوات تطوير متكاملة تشمل سقالات مشاريع Next.js وFastAPI وMERN وDjango، وتحليل جودة الكود مع تقييم الأمان والتعقيد، وأدلة اختيار الحزمة التقنية. استخدمها عندما يطلب المستخدم "إعداد مشروع جديد"، أو "إنشاء تطبيق Next.js"، أو "إعداد FastAPI مع React"، أو "تحليل جودة الكود"، أو "تدقيق قاعدة الكود الخاصة بي"، أو "ما الحزمة التقنية التي يجب أن أستخدمها"، أو "إنشاء نموذج مشروع"، أو يذكر التطوير المتكامل أو إعداد المشروع أو مقارنة الحزم التقنية.
+description_ms: >-
+  Kit pembangun full-stack dengan perancah projek untuk Next.js, FastAPI, timbunan MERN dan Django, analisis kualiti kod dengan penilaian keselamatan dan kerumitan, serta panduan pemilihan timbunan. Gunakan apabila pengguna meminta "sediakan projek baharu", "cipta aplikasi Next.js", "gunakan React Tetapan FastAPI", "analisis kualiti kod", "audit pangkalan kod saya", "timbunan apa yang patut saya guna", "jana boilerplate projek" atau menyebut pembangunan full-stack, Tetapan projek atau perbandingan timbunan teknologi.
+description_vi: >-
+  Bộ công cụ phát triển toàn diện, bao gồm giàn giáo dự án cho Next.js, FastAPI, MERN và Django, phân tích chất lượng mã với điểm bảo mật và độ phức tạp, cùng hướng dẫn chọn ngăn xếp. Sử dụng khi người dùng yêu cầu "dựng dự án mới", "tạo ứng dụng Next.js", "dùng React Cài đặt FastAPI", "phân tích chất lượng mã", "kiểm tra kho mã của tôi", "tôi nên dùng ngăn xếp nào", "tạo mẫu dự án" hoặc đề cập đến phát triển toàn diện, dự án Cài đặt hoặc so sánh ngăn xếp công nghệ.
 
 ---
 

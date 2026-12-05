@@ -1,6 +1,10 @@
 ---
 name: windsor-ai
 description: 连接到 Windsor.ai MCP，以自然语言访问 325 多个数据源，包括 Facebook Ads、GA4、HubSpot、Shopify 等。
+description_en: "Connect to Windsor.ai MCP to access 325+ data sources in natural language, including Facebook Ads, GA4, HubSpot, Shopify, and more."
+description_ar: "اتصل بـ Windsor.ai MCP للوصول إلى أكثر من 325 مصدر بيانات باللغة الطبيعية، بما في ذلك Facebook Ads وGA4 وHubSpot وShopify والمزيد."
+description_ms: "Sambung ke Windsor.ai MCP untuk mengakses lebih 325 sumber data dalam bahasa semula jadi, termasuk Facebook Ads, GA4, HubSpot, Shopify dan lain-lain."
+description_vi: "Kết nối với Windsor.ai MCP để truy cập hơn 325 nguồn dữ liệu bằng ngôn ngữ tự nhiên, bao gồm Facebook Ads, GA4, HubSpot, Shopify, v.v."
 metadata: {"clawdbot":{"emoji":"📊","requires":{"bins":["mcporter","npx","node"],"env":["WINDSOR_API_KEY"]}},"openclaw":{"primaryEnv":"WINDSOR_API_KEY"}}
 ---
 

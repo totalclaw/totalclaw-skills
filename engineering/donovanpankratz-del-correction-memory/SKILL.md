@@ -3,6 +3,14 @@ name: correction-memory
 version: 1.1.0
 description: |
   使代理更正持久且可重用。当您覆盖、拒绝或更正代理的输出时，此技能会记录更正并自动将其注入到相同代理类型的未来生成中。解决“代理在各个会话中不断犯同样的错误”的问题。将 Correction-Tracker lib + Injection hook 安装到 Agent-Context-Loader 中。可以独立工作，也可以与意图工程技能一起工作。
+description_en: >-
+  Make agent corrections persistent and reusable. When you override, reject, or correct an agent's output, this skill records the correction and automatically injects it into future generations for the same agent type. Solves the problem of "agents keep making the same mistakes across sessions". Installs the Correction-Tracker lib + Injection hook into Agent-Context-Loader. Works standalone or with the intent engineering skill.
+description_ar: >-
+  جعل تصحيحات الوكيل دائمة وقابلة لإعادة الاستخدام. عندما تتجاوز مخرجات الوكيل أو ترفضها أو تصححها، تسجل هذه المهارة التصحيح وتحقه تلقائيًا في التوليدات المستقبلية لنفس نوع الوكيل. تحل مشكلة "الوكيل يكرر نفس الأخطاء في كل الجلسات". ثبّت مكتبة Correction-Tracker + خطاف الحقن في Agent-Context-Loader. يمكن أن تعمل مستقلة أو مع مهارة هندسة النوايا.
+description_ms: >-
+  Jadikan pembetulan ejen kekal dan boleh diguna semula. Apabila anda menimpa, menolak atau membetulkan output ejen, Kemahiran ini merekodkan pembetulan dan menyuntiknya secara automatik ke dalam penjanaan masa hadapan bagi jenis ejen yang sama. Menyelesaikan masalah "ejen terus melakukan kesilapan yang sama merentas Sesi". Pasang Correction-Tracker lib + Injection hook ke dalam Agent-Context-Loader. Boleh berfungsi secara berdikari atau bersama Kemahiran kejuruteraan niat.
+description_vi: >-
+  Giúp việc sửa lỗi tác nhân trở nên bền vững và tái sử dụng. Khi bạn ghi đè, từ chối hoặc sửa đầu ra của tác nhân, Kỹ năng này sẽ ghi lại sửa lỗi và tự động chèn vào các lần tạo sau của cùng loại tác nhân. Giải quyết vấn đề "tác nhân liên tục mắc cùng lỗi trên các Phiên khác nhau". Cài đặt Correction-Tracker lib + Injection hook vào Agent-Context-Loader. Có thể hoạt động độc lập hoặc cùng với Kỹ năng kỹ thuật ý định.
 
 ---
 

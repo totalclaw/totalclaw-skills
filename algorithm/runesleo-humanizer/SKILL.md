@@ -7,6 +7,14 @@ description: |
   分析、模糊归因、em dash 过度使用、三法则、AI 词汇
   词语、负面排比和阿谀奉承的语气。基于维基百科的
   “AI 写作的迹象”指南由 WikiProject AI Cleanup 维护。
+description_en: >-
+  Remove AI-generated writing traces from text. Detects and fixes 24 common AI patterns including inflated symbolism, promotional language, superficial analysis, vague attribution, em dash overuse, rule of three, AI vocabulary words, negative parallelisms, and sycophantic tone. Based on Wikipedia's "Signs of AI writing" guide maintained by WikiProject AI Cleanup.
+description_ar: >-
+  إزالة آثار النص المولّد بالذكاء الاصطناعي من النص. اكتشاف وإصلاح 24 نمطًا شائعًا للذكاء الاصطناعي تشمل الرمزية المتضخمة، اللغة الترويجية، التحليل السطحي، الإسناد الغامض، الإفراط في استخدام الشرطة الطويلة، قاعدة الثلاثة، مفردات الذكاء الاصطناعي، التوازي السلبي والنبرة المتزلفة. بناءً على دليل ويكيبيديا "علامات الكتابة بالذكاء الاصطناعي" الذي يديره WikiProject AI Cleanup.
+description_ms: >-
+  Buang kesan tulisan yang dijana AI daripada teks. Kesan dan betulkan 24 corak AI lazim termasuk simbolisme melambung, bahasa promosi, analisis cetek, atribusi kabur, penggunaan berlebihan em dash, peraturan tiga, perkataan kosa kata AI, paralelisme negatif dan nada memuji. Berdasarkan panduan Wikipedia "Tanda-tanda penulisan AI" yang diselenggara oleh WikiProject AI Cleanup.
+description_vi: >-
+  Loại bỏ dấu vết văn bản do AI tạo ra khỏi văn bản. Phát hiện và sửa 24 mẫu AI phổ biến gồm biểu tượng phóng đại, ngôn ngữ quảng cáo, phân tích hời hợt, quy kết mơ hồ, lạm dụng dấu gạch ngang dài, quy tắc ba, từ vựng AI, song hành phủ định và giọng điệu nịnh bợ. Dựa trên hướng dẫn "Dấu hiệu của văn bản AI" của Wikipedia do WikiProject AI Cleanup duy trì.
 when_to_use: when editing or reviewing text to make it sound more natural and human-written
 languages: all
 attribution: Based on Wikipedia "Signs of AI writing" (CC BY-SA 4.0). Patterns and examples adapted for skill format.

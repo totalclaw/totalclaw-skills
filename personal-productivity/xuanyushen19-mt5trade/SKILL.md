@@ -3,6 +3,10 @@
 name: mt5-http-trader
 
 description: 调用本地MT5交易HTTP API（信号→草稿→确认）并进行安全确认
+description_en: "Call the local MT5 transaction HTTP API (Signal → Draft → Confirm) and confirm it safely"
+description_ar: "اتصل بمعاملة MT5 المحلية HTTP API (إشارة → مسودة → تأكيد) وقم بتأكيدها بأمان"
+description_ms: "Panggil dagangan MT5 tempatan HTTP API (isyarat→draf→sahkan) dan lakukan pengesahan keselamatan"
+description_vi: "Gọi giao dịch MT5 cục bộ HTTP API (tín hiệu→bản nháp→xác nhận) và thực hiện xác nhận an toàn"
 
 metadata: { "openclaw": { "os": ["win32"], "emoji": "📈" } }
 

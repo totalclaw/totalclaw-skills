@@ -2,6 +2,10 @@
 name: email-security
 description: |
   保护 AI 代理免受基于电子邮件的攻击，包括提示注入、发件人欺骗、恶意附件和社会工程。在处理电子邮件、阅读电子邮件内容、执行基于电子邮件的命令或与电子邮件数据的任何交互时使用。为 Gmail、AgentMail、Proton Mail 和任何 IMAP/SMTP 电子邮件系统提供发件人验证、内容清理和威胁检测。
+description_en: "Protect AI agents from email-based attacks, including prompt injection, sender spoofing, malicious attachments, and social engineering. Use when handling email, reading email content, executing email-based commands, or any interaction with email data. Provides sender verification, content sanitization, and threat detection for Gmail, AgentMail, Proton Mail, and any IMAP/SMTP email system."
+description_ar: "احمِ وكلاء الذكاء الاصطناعي من الهجمات القائمة على البريد الإلكتروني، بما في ذلك حقن التعليمات، وانتحال المرسل، والمرفقات الخبيثة، والهندسة الاجتماعية. استخدمها عند التعامل مع البريد الإلكتروني، أو قراءة محتوى البريد، أو تنفيذ أوامر قائمة على البريد، أو أي تفاعل مع بيانات البريد الإلكتروني. توفر التحقق من المرسل، وتنقية المحتوى، وكشف التهديدات لأنظمة Gmail وAgentMail وProton Mail وأي نظام بريد إلكتروني IMAP/SMTP."
+description_ms: "Lindungi ejen AI daripada serangan berasaskan e-mel, termasuk suntikan gesaan, penipuan penghantar, lampiran berniat jahat dan kejuruteraan sosial. Gunakan semasa memproses e-mel, membaca kandungan e-mel, melaksanakan arahan berasaskan e-mel atau sebarang interaksi dengan data e-mel. Sediakan pengesahan penghantar, pembersihan kandungan dan pengesanan ancaman untuk Gmail, AgentMail, Proton Mail dan mana-mana sistem e-mel IMAP/SMTP."
+description_vi: "Bảo vệ tác nhân AI khỏi các cuộc tấn công qua email, bao gồm chèn lệnh, giả mạo người gửi, tệp đính kèm độc hại và kỹ thuật xã hội. Sử dụng khi xử lý email, đọc nội dung email, thực thi lệnh dựa trên email hoặc bất kỳ tương tác nào với dữ liệu email. Cung cấp xác minh người gửi, làm sạch nội dung và phát hiện mối đe dọa cho Gmail, AgentMail, Proton Mail và mọi hệ thống email IMAP/SMTP."
 
 ---
 

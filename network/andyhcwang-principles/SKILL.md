@@ -2,6 +2,10 @@
 name: principles
 description: |
   Ray Dalio 启发的个人知识系统。随着时间的推移，捕捉想法、跟踪来源可信度、检测与现有信念的冲突，并将智慧转化为原则。当用户说 /reflect、/inbox、/principles、/wisdom、/questions 或要求捕捉想法、处理收件箱、回顾原则或记录智慧时使用。
+description_en: "Ray Dalio-inspired personal knowledge system. Capture ideas over time, track source credibility, detect conflicts with existing beliefs, and turn wisdom into principles. Use when the user says /reflect, /inbox, /principles, /wisdom, /questions, or asks to capture ideas, process the inbox, review principles, or record wisdom."
+description_ar: "نظام معرفة شخصي مستوحى من Ray Dalio. يلتقط الأفكار بمرور الوقت، ويتتبع موثوقية المصادر، ويكتشف التعارضات مع المعتقدات القائمة، ويحوّل الحكمة إلى مبادئ. يُستخدم عندما يقول المستخدم /reflect أو /inbox أو /principles أو /wisdom أو /questions أو يطلب التقاط أفكار أو معالجة صندوق الوارد أو مراجعة المبادئ أو تسجيل الحكمة."
+description_ms: "Sistem pengetahuan peribadi yang diilhamkan oleh Ray Dalio. Lama-kelamaan, tangkap idea, jejaki kebolehpercayaan sumber, kesan konflik dengan kepercayaan sedia ada, dan tukar kebijaksanaan menjadi prinsip. Digunakan apabila pengguna menyebut /reflect, /inbox, /principles, /wisdom, /questions atau meminta untuk menangkap idea, memproses peti masuk, menyemak prinsip atau merekod kebijaksanaan."
+description_vi: "Hệ thống tri thức cá nhân lấy cảm hứng từ Ray Dalio. Theo thời gian, ghi lại ý tưởng, theo dõi độ tin cậy của nguồn, phát hiện xung đột với niềm tin hiện có và chuyển hóa trí tuệ thành nguyên tắc. Sử dụng khi người dùng nói /reflect, /inbox, /principles, /wisdom, /questions hoặc yêu cầu ghi lại ý tưởng, xử lý hộp thư đến, xem lại nguyên tắc hoặc ghi lại trí tuệ."
 
 ---
 

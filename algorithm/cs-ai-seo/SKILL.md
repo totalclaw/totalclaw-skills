@@ -2,6 +2,14 @@
 name: "ai-seo"
 description: |
   优化内容以被 AI 搜索引擎引用 - ChatGPT、Perplexity、Google AI Overviews、Claude、Gemini、Copilot。当您希望内容出现在人工智能生成的答案中，而不仅仅是在蓝色链接中排名时使用。触发器：“优化 AI 搜索”、“被 ChatGPT 引用”、“AI 概述”、“困惑引用”、“AI SEO”、“生成搜索”、“LLM 可见性”、“GEO”（生成引擎优化）。不适用于传统的 SEO 排名（使用 seo-audit）。不适用于内容创建（使用内容制作）。
+description_en: >-
+  Optimize content to be cited by AI search engines - ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, Copilot. Use when you want content to appear in AI-generated answers, not just rank in blue links. Triggers: "optimize AI search", "get cited by ChatGPT", "AI Overviews", "Perplexity citations", "AI SEO", "generative search", "LLM visibility", "GEO" (Generative Engine Optimization). Not for traditional SEO ranking (use seo-audit). Not for content creation (use content production).
+description_ar: >-
+  تحسين المحتوى ليُستشهد به في محركات البحث بالذكاء الاصطناعي — ChatGPT وPerplexity وGoogle AI Overviews و Claude و Gemini وCopilot. يُستخدم عندما تريد ظهور المحتوى في إجابات الذكاء الاصطناعي المولدة، وليس فقط الترتيب في الروابط الزرقاء. تُفعَّل عند "تحسين البحث بالذكاء الاصطناعي" و"الاستشهاد بواسطة ChatGPT" و"نظرات AI" و"استشهادات Perplexity" و"AI SEO" و"البحث التوليدي" و"ظهور LLM" و"GEO" (تحسين المحرك التوليدي). لا يُستخدم لترتيب SEO التقليدي (استخدم seo-audit). لا يُستخدم لإنشاء المحتوى (استخدم إنتاج المحتوى).
+description_ms: >-
+  Optimumkan kandungan untuk dipetik oleh carian AI Enjin - ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, Copilot. Gunakan apabila anda mahu kandungan muncul dalam jawapan yang dijana AI, bukan sekadar kedudukan dalam pautan biru. Pencetus: "optimumkan carian AI", "dipetik oleh ChatGPT", "AI Overviews", "petikan Perplexity", "SEO AI", "carian generatif", "keterlihatan LLM", "GEO" (pengoptimuman carian generatif Enjin). Tidak terpakai untuk kedudukan SEO tradisional (gunakan seo-audit). Tidak terpakai untuk penciptaan kandungan (gunakan penghasilan kandungan).
+description_vi: >-
+  Tối ưu nội dung để được AI tìm kiếm Công cụ trích dẫn - ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, Copilot. Dùng khi bạn muốn nội dung xuất hiện trong câu trả lời do AI tạo, không chỉ xếp hạng trong liên kết xanh. Kích hoạt: "tối ưu tìm kiếm AI", "được ChatGPT trích dẫn", "AI tổng quan", "Perplexity trích dẫn", "AI SEO", "tìm kiếm tạo sinh", "khả năng hiển thị LLM", "GEO" (tối ưu Công cụ tạo sinh). Không áp dụng cho xếp hạng SEO truyền thống (dùng seo-audit). Không áp dụng cho tạo nội dung (dùng sản xuất nội dung).
 license: MIT
 metadata:
   version: 1.0.0

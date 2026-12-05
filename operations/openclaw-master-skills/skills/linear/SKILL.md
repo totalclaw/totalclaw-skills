@@ -1,6 +1,10 @@
 ---
 name: linear
 description: Query and manage Linear issues, projects, and team workflows.
+description_zh: "查询和管理 Linear 问题、项目和团队工作流。"
+description_ar: "استعلام وإدارة مسائل Linear ومشاريعه وسير عمل الفريق."
+description_ms: "Tanya dan urus isu, projek dan aliran kerja pasukan Linear."
+description_vi: "Truy vấn và quản lý issue, dự án và quy trình làm việc nhóm trên Linear."
 homepage: https://linear.app
 metadata: {"clawdis":{"emoji":"📊","requires":{"env":["LINEAR_API_KEY"]}}}
 ---

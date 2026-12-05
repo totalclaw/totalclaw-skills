@@ -2,6 +2,10 @@
 name: silk
 version: 1.0.4
 description: Agent banking and payments on Solana. Send and receive stablecoins with cancellable escrow transfers. Optional on-chain accounts with policy-enforced spending limits for human-delegated automation.
+description_zh: "在 Solana 上进行代理银行和支付。使用可取消的托管转账收发稳定币。可选的链上账户，带有策略强制执行的支出限额，用于人工委托的自动化。"
+description_ar: "الخدمات المصرفية والمدفوعات للوكلاء على Solana. أرسل واستقبل العملات المستقرة بتحويلات ضمان قابلة للإلغاء. حسابات اختيارية على السلسلة بحدود إنفاق مفروضة بالسياسة للأتمتة المفوّضة من البشر."
+description_ms: "Perbankan dan pembayaran agen pada Solana. Hantar dan terima stablecoin dengan pemindahan eskrow yang boleh dibatalkan. Akaun on-chain pilihan dengan had perbelanjaan yang dikuatkuasakan polisi untuk automasi yang diwakilkan kepada manusia."
+description_vi: "Ngân hàng và thanh toán cho agent trên Solana. Gửi và nhận stablecoin với chuyển khoản ký quỹ có thể hủy. Tài khoản on-chain tùy chọn với hạn mức chi tiêu được thực thi theo chính sách cho tự động hóa do con người ủy quyền."
 homepage: https://silkyway.ai
 metadata: {"category":"payments","api_base":"https://api.silkyway.ai","author":"silkysquad","openclaw":{"requires":{"bins":["silk"]},"install":[{"id":"silk-npm","kind":"node","label":"Silk CLI","package":"@silkysquad/silk"}]}}
 ---

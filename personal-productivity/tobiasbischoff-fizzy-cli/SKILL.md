@@ -1,6 +1,10 @@
 ---
 name: fizzy-cli
 description: 使用 fizzy-cli 工具从命令行验证和管理 Fizzy 看板、卡片、评论、标签、列、用户和通知。当您需要列出、创建、更新或删除 Fizzy 资源或编写 Fizzy 工作流程脚本时，请应用此技能。
+description_en: "Verify and manage Fizzy boards, cards, comments, tags, columns, users and notifications from the command line using the fizzy-cli tool. Apply this when you need to list, create, update, or delete Fizzy resources or script Fizzy Workflow processes."
+description_ar: "يمكنك التحقق من اللوحات والبطاقات والتعليقات والعلامات والأعمدة والمستخدمين والإشعارات وإدارتها من سطر الأوامر باستخدام أداة fizzy-cli. قم بتطبيق ذلك عندما تحتاج إلى سرد الموارد Fizzy أو إنشائها أو تحديثها أو حذفها أو عمليات البرنامج النصي Fizzy سير العمل."
+description_ms: "Sahkan dan urus papan, kad, komen, tag, lajur, pengguna dan pemberitahuan Fizzy dari baris arahan menggunakan alat fizzy-cli. Gunakan ini apabila anda perlu menyenaraikan, mencipta, mengemas kini atau memadam sumber Fizzy atau menulis skrip aliran Fizzy Aliran Kerja."
+description_vi: "Sử dụng công cụ fizzy-cli để xác thực và quản lý bảng, thẻ, bình luận, thẻ tag, cột, người dùng và thông báo của Fizzy từ dòng lệnh. Áp dụng quy trình này khi bạn cần liệt kê, tạo, cập nhật hoặc xóa tài nguyên Fizzy hoặc viết script quy trình Fizzy Quy trình."
 metadata:
   author: tobiasbischoff
   version: "1.0"

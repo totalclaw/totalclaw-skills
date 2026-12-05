@@ -1,6 +1,10 @@
 ---
 name: line-rich-messages
 description: LINE Rich UI 功能（Flex Messages、按钮、快速回复和 Markdown 自动转换）的综合指南。使用此技能为 LINE 用户提供专业、低摩擦的体验，优先考虑交互元素而不是手动文本输入。
+description_en: "A comprehensive guide to LINE Rich UI features (Flex Messages, Buttons, Quick Replies, and Markdown automatic transitions). Use this Skill to provide LINE users with a professional, low-friction experience that prioritizes interactive elements over manual text entry."
+description_ar: "دليل شامل لميزات LINE Rich UI (الرسائل المرنة والأزرار والردود السريعة والانتقالات التلقائية Markdown). استخدم هذا مهارة لتزويد مستخدمي LINE بتجربة احترافية منخفضة الاحتكاك تعطي الأولوية للعناصر التفاعلية على الإدخال اليدوي للنص."
+description_ms: "Panduan komprehensif ciri LINE Rich UI (Flex Messages, butang, balasan pantas dan penukaran automatik Markdown). Gunakan Kemahiran ini untuk memberikan pengalaman profesional dan lancar kepada pengguna LINE, utamakan elemen interaktif berbanding input teks manual."
+description_vi: "Hướng dẫn toàn diện về tính năng LINE Rich UI (Flex Messages, nút, trả lời nhanh và tự động chuyển đổi Markdown). Sử dụng Kỹ năng này để mang lại trải nghiệm chuyên nghiệp, ít ma sát cho người dùng LINE, ưu tiên các yếu tố tương tác thay vì nhập văn bản thủ công."
 metadata:
   {
     "openclaw":

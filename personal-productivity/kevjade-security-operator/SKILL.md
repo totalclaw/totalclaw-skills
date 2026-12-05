@@ -2,6 +2,10 @@
 name: security-operator
 version: 2.0.0
 description: OpenClaw 代理的运行时安全护栏。防止快速注入、过度代理、成本失控、凭证泄露和级联效应。包括设置向导和定期审核。
+description_en: "OpenClaw Runtime safety guardrails for agents. Prevent rapid injection, over-proxying, runaway costs, compromised credentials, and cascading effects. Includes Settings wizard and periodic audits."
+description_ar: "حواجز حماية السلامة أثناء التشغيل لوكلاء OpenClaw. منع الحقن السريع، والإفراط في التفويض، والتكاليف الجامحة، وبيانات الاعتماد المخترقة، والتأثيرات المتتالية. يتضمن معالج الإعداد وعمليات التدقيق الدورية."
+description_ms: "OpenClaw Pagar keselamatan masa jalan untuk ejen. Mencegah suntikan segera, ejen berlebihan, kos tidak terkawal, kebocoran kelayakan dan kesan berantai. Termasuk Tetapan wizard dan audit berkala."
+description_vi: "Rào chắn an ninh lúc chạy cho tác nhân OpenClaw. Ngăn prompt injection, vượt quyền, chi phí mất kiểm soát, lộ thông tin xác thực và hiệu ứng dây chuyền. Bao gồm trình hướng dẫn Cài đặt và kiểm toán định kỳ."
 author: The Operator Vault
 homepage: https://theoperatorvault.io
 metadata:

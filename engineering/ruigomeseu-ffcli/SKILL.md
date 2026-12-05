@@ -1,6 +1,14 @@
 ---
 name: ffcli
 description: 查询Fireflies.ai会议数据。在搜索会议、查看记录、阅读 AI 摘要、提取操作项或查找通话中讨论的内容时使用。触发“会议记录”、“记录”、“会议行动项目”、“讨论内容”、“萤火虫”、“会议摘要”。
+description_en: >-
+  Query Fireflies.ai meeting data. Use when searching for meetings, viewing transcripts, reading AI summaries, extracting action items, or finding what was discussed in the call. Trigger "Meeting Minutes", "Records", "Meeting Action Items", "Discussion Content", "Fireflies", "Meeting Summary".
+description_ar: >-
+  الاستعلام عن بيانات اجتماع Fireflies.ai. يُستخدم عند البحث عن الاجتماعات، أو عرض النصوص، أو قراءة ملخصات الذكاء الاصطناعي، أو استخراج عناصر العمل، أو العثور على ما تمت مناقشته في المكالمة. قم بتشغيل "محضر الاجتماع"، "السجلات"، "بنود إجراءات الاجتماع"، "محتوى المناقشة"، "اليراعات"، "ملخص الاجتماع".
+description_ms: >-
+  Cari data mesyuarat Fireflies.ai. Gunakan semasa mencari mesyuarat, melihat transkrip, membaca ringkasan AI, mengekstrak item tindakan atau mencari kandungan yang dibincangkan dalam panggilan. Pencetus "nota mesyuarat", "transkrip", "item tindakan mesyuarat", "kandungan perbincangan", "fireflies", "ringkasan mesyuarat".
+description_vi: >-
+  Truy vấn dữ liệu cuộc họp Fireflies.ai. Sử dụng khi tìm kiếm cuộc họp, xem bản ghi, đọc tóm tắt AI, trích xuất mục hành động hoặc tìm nội dung được thảo luận trong cuộc gọi. Kích hoạt "biên bản cuộc họp", "bản ghi", "mục hành động cuộc họp", "nội dung thảo luận", "fireflies", "tóm tắt cuộc họp".
 metadata: {"openclaw":{"requires":{"bins":["ffcli"],"env":["FIREFLIES_API_KEY"]},"primaryEnv":"FIREFLIES_API_KEY","install":[{"id":"brew","kind":"brew","formula":"ruigomeseu/tap/ffcli","bins":["ffcli"],"label":"Install ffcli (Homebrew tap)"},{"id":"npm","kind":"node","package":"@ruigomeseu/ffcli","bins":["ffcli"],"label":"Install ffcli (npm)"}]}}
 ---
 

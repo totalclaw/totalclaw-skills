@@ -1,6 +1,10 @@
 ---
 name: Crypto & Stock Market Data (Node.js)
 description: 免费套餐不需要 API KEY。专业级加密货币和股票市场数据集成，用于实时价格、公司概况和全球分析。由 Node.js 提供支持，零外部依赖。
+description_en: "Free tier does not require API KEY. Professional-grade cryptocurrency and stock market data integration for real-time prices, company profiles and global analysis. Powered by Node.js with zero external dependencies."
+description_ar: "لا تتطلب الطبقة المجانية API KEY. تكامل العملات المشفرة وبيانات سوق الأوراق المالية على المستوى الاحترافي للحصول على الأسعار في الوقت الفعلي وملفات تعريف الشركة والتحليل العالمي. مدعوم من Node.js بدون أي تبعيات خارجية."
+description_ms: "Pelan percuma tidak memerlukan KEY API. Integrasi data pasaran kripto dan saham gred profesional untuk harga masa nyata, profil syarikat dan analisis global. Dikuasakan oleh Node.js, sifar kebergantungan luaran."
+description_vi: "Gói miễn phí không cần API KEY. Tích hợp dữ liệu thị trường tiền mã hóa và chứng khoán cấp chuyên nghiệp cho giá thời gian thực, hồ sơ công ty và phân tích toàn cầu. Được hỗ trợ bởi Node.js, không phụ thuộc bên ngoài."
 
 ---
 

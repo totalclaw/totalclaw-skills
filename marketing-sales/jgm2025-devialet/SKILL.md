@@ -2,6 +2,10 @@
 name: devialet
 description: |
   通过 HTTP API 控制 Devial​​​​et Phantom 扬声器。用于：播放/暂停、音量控制、静音/取消静音、源选择和扬声器状态。需要 DOS 2.14+ 固件。适用于 Phantom I、Phantom II、Phantom Reactor 和 Dialog。
+description_en: "Control Devialet Phantom speakers via HTTP API. For: play/pause, volume control, mute/unmute, source selection and speaker status. Requires DOS 2.14+ firmware. Works with Phantom I, Phantom II, Phantom Reactor and Dialog."
+description_ar: "التحكم في مكبرات صوت Devialet Phantom عبر HTTP API. تُستخدم لـ: التشغيل/الإيقاف المؤقت، التحكم في مستوى الصوت، كتم/إلغاء كتم الصوت، اختيار المصدر وحالة مكبر الصوت. تتطلب برنامجًا ثابتًا DOS 2.14+. مناسبة لـ Phantom I وPhantom II وPhantom Reactor وDialog."
+description_ms: "Kawal pembesar suara Devialet Phantom melalui HTTP API. Untuk: main/jeda, kawalan kelantangan, senyap/batal senyap, pemilihan sumber dan status pembesar suara. Memerlukan firmware DOS 2.14+. Serasi dengan Phantom I, Phantom II, Phantom Reactor dan Dialog."
+description_vi: "Điều khiển loa Devialet Phantom qua HTTP API. Dùng cho: phát/tạm dừng, điều chỉnh âm lượng, tắt/bật tiếng, chọn nguồn và trạng thái loa. Yêu cầu firmware DOS 2.14+. Áp dụng cho Phantom I, Phantom II, Phantom Reactor và Dialog."
 
 ---
 

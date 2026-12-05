@@ -2,6 +2,10 @@
 name: ua1-validator-agent
 description: |
   使用来自 AI 编码代理（OpenClaw、Claude Code、Codex、OpenCode）的 ua1.dev 或 api.ua1.dev 根据 PDF/UA-1 验证 PDF。当代理需要确定性可访问性检查、紧凑的机器可读判决、CI 门控或 PDF 文件的结构化修复循环时使用。
+description_en: "Validate PDFs against PDF/UA-1 using ua1.dev or api.ua1.dev from AI coding agents (OpenClaw, Claude Code, Codex, OpenCode). Use when an agent needs deterministic accessibility checks, compact machine-readable verdicts, CI gating, or structured remediation loops for PDF files."
+description_ar: "تحقق من ملفات PDF وفق PDF/UA-1 باستخدام ua1.dev أو api.ua1.dev من وكلاء البرمجة بالذكاء الاصطناعي (OpenClaw، Claude Code، Codex، OpenCode). استخدمه عندما يحتاج الوكيل إلى فحوصات إمكانية وصول حتمية أو حكم مقروء آليًا ومضغوط أو بوابات CI أو حلقة إصلاح منظمة لملفات PDF."
+description_ms: "Sahkan PDF mengikut PDF/UA-1 menggunakan ua1.dev atau api.ua1.dev daripada ejen pengekodan AI (OpenClaw, Claude Code, Codex, OpenCode). Digunakan apabila ejen memerlukan semakan kebolehcapaian deterministik, keputusan boleh dibaca mesin yang padat, gating CI atau gelung pembaikan berstruktur fail PDF."
+description_vi: "Sử dụng ua1.dev hoặc api.ua1.dev từ tác nhân lập trình AI (OpenClaw, Claude Code, Codex, OpenCode) để xác thực PDF theo PDF/UA-1. Dùng khi tác nhân cần kiểm tra khả năng truy cập xác định, phán quyết máy đọc gọn, cổng CI hoặc vòng sửa cấu trúc tệp PDF."
 
 ---
 

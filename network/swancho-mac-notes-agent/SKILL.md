@@ -4,6 +4,10 @@ description: |
   与 macOS Notes 应用程序 (Apple Notes) 集成。
   支持创建、列出、阅读、更新、删除和搜索笔记
   通过桥接 AppleScript 的简单 Node.js CLI。
+description_en: "Integrate with the macOS Notes app (Apple Notes). Supports creating, listing, reading, updating, deleting, and searching notes via a simple Node.js CLI bridging AppleScript."
+description_ar: "التكامل مع تطبيق macOS Notes (Apple Notes). يدعم إنشاء الملاحظات وسردها وقراءتها وتحديثها وحذفها والبحث فيها عبر Node.js CLI بسيط يربط AppleScript."
+description_ms: "Integrasi dengan aplikasi macOS Notes (Apple Notes). Menyokong penciptaan, penyenaraian, pembacaan, pengemaskinian, pemadaman dan pencarian nota melalui Node.js CLI ringkas yang menjembatani AppleScript."
+description_vi: "Tích hợp với ứng dụng macOS Notes (Apple Notes). Hỗ trợ tạo, liệt kê, đọc, cập nhật, xóa và tìm kiếm ghi chú qua Node.js CLI đơn giản cầu nối AppleScript."
 version: 1.1.0
 author: swancho
 license: CC-BY-NC-4.0

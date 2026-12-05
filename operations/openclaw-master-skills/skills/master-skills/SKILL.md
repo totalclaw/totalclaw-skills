@@ -2,6 +2,10 @@
 name: bagman
 version: 1.0.0
 description: Secure key management for AI agents. Use when handling private keys, API secrets, wallet credentials, or when building systems that need agent-controlled funds. Covers secure storage, session keys, leak prevention, and prompt injection defense.
+description_zh: "面向 AI 代理的安全密钥管理。在处理私钥、API 密钥、钱包凭证，或构建需要由代理控制资金的系统时使用。涵盖安全存储、会话密钥、防泄漏和提示注入防御。"
+description_ar: "إدارة مفاتيح آمنة لوكلاء الذكاء الاصطناعي. استخدمها عند التعامل مع المفاتيح الخاصة أو أسرار API أو بيانات اعتماد المحافظ، أو عند بناء أنظمة تحتاج إلى أموال يتحكم بها الوكيل. تغطي التخزين الآمن ومفاتيح الجلسات ومنع التسريب والدفاع ضد حقن الأوامر."
+description_ms: "Pengurusan kunci selamat untuk ejen AI. Digunakan apabila mengendalikan kunci peribadi, rahsia API, kelayakan dompet, atau apabila membina sistem yang memerlukan dana dikawal ejen. Merangkumi penyimpanan selamat, kunci sesi, pencegahan kebocoran, dan pertahanan suntikan gesaan."
+description_vi: "Quản lý khóa an toàn cho tác nhân AI. Dùng khi xử lý khóa riêng tư, bí mật API, thông tin xác thực ví hoặc khi xây dựng hệ thống cần quỹ do tác nhân kiểm soát. Bao gồm lưu trữ an toàn, khóa phiên, ngăn ngừa rò rỉ và phòng chống tấn công chèn lệnh."
 homepage: https://numbergroup.xyz
 metadata:
   {

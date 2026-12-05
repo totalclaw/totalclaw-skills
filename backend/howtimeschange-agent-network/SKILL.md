@@ -1,6 +1,10 @@
 ---
 name: agent-network
 description: "受钉钉/Lark启发的多Agent群聊协作系统。使人工智能代理能够分组聊天、互相@提及、分配任务、通过投票做出决策以及协作。在构建需要结构化通信、任务委派、决策或群体协调的多代理系统时使用。"
+description_en: "A multi-Agent group chat collaboration system inspired by DingTalk/Lark. Enable AI agents to chat in groups, @mention each other, assign tasks, make decisions through voting, and collaborate. Use when building multi-agent systems that require structured communication, task delegation, decision-making, or group coordination."
+description_ar: "نظام تعاون للدردشة الجماعية متعدد الوكلاء مستوحى من DingTalk/Lark. تمكين وكلاء الذكاء الاصطناعي من الدردشة في مجموعات، والإشارة إلى بعضهم البعض، وتعيين المهام، واتخاذ القرارات من خلال التصويت، والتعاون. يُستخدم عند إنشاء أنظمة متعددة الوكلاء تتطلب اتصالاً منظمًا أو تفويض المهام أو اتخاذ القرار أو التنسيق الجماعي."
+description_ms: "Sistem kerjasama sembang kumpulan berbilang Ejen yang diilhamkan oleh DingTalk/Lark. Membolehkan ejen AI bersembang secara berkumpulan, menyebut satu sama lain, memberikan tugasan, membuat keputusan melalui pengundian dan bekerjasama. Digunakan semasa membina sistem berbilang ejen yang memerlukan komunikasi berstruktur, pendelegasian tugas, membuat keputusan atau penyelarasan kumpulan."
+description_vi: "Hệ thống cộng tác nhóm nhiều tác nhân lấy cảm hứng từ DingTalk/Lark. Cho phép các tác nhân AI trò chuyện theo nhóm, @nhắc nhau, phân công nhiệm vụ, ra quyết định bằng bỏ phiếu và cộng tác. Dùng khi xây dựng hệ thống đa tác nhân cần giao tiếp có cấu trúc, ủy thác nhiệm vụ, ra quyết định hoặc phối hợp nhóm."
 
 ---
 

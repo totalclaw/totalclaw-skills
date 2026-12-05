@@ -1,6 +1,7 @@
 ---
 name: jike-publisher
 description: Publish posts to Jike (即刻) using browser automation. Use when the user wants to post content to Jike, share updates on Jike, or automate Jike posting. Supports text posts with emoji, hashtags, and topics. No API key required - uses browser automation with managed browser profile.
+description_zh: "使用浏览器自动化发布帖子到即刻。当用户想要发布内容到即刻、在即刻分享动态或自动化即刻发帖时使用。支持带表情符号、话题标签和主题的文本帖子。无需 API 密钥——使用托管浏览器配置文件的浏览器自动化。"
 ---
 
 # Jike Publisher

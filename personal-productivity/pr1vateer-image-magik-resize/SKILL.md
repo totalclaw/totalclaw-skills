@@ -3,6 +3,10 @@ name: resize-magic
 version: 0.1.0
 author: Stenkil <you@example.com>
 description: 使用 ImageMagick (CLI) 调整图像大小。入口点是一个 Bash 脚本。
+description_en: "Resize images using ImageMagick (CLI). The entry point is a Bash script."
+description_ar: "تغيير حجم الصور باستخدام ImageMagick (CLI). نقطة الدخول هي نص Bash."
+description_ms: "Ubah saiz imej dengan ImageMagick (CLI). Titik masuk ialah skrip Bash."
+description_vi: "Thay đổi kích thước ảnh với ImageMagick (CLI). Điểm vào là một script Bash."
 entrypoint: scripts/resize.sh
 metadata: { "openclaw": { "emoji": "🖼️", "requires": { "bins": ["bash"], "anyBins": ["magick","convert"] }, "install": [ { "id": "brew", "kind": "brew", "formula": "imagemagick", "bins": ["magick","convert"], "label": "Install ImageMagick (brew)" } ] } }
 user-invocable: true

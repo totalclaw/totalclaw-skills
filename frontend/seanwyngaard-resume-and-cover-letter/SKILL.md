@@ -1,6 +1,10 @@
 ---
 name: resume-and-cover-letter
 description: 生成 ATS 优化的简历和与特定职位描述相匹配的定制求职信。在创建简历、简历、求职信或职业文档时使用。
+description_en: "Generate ATS-optimized resumes and customized cover letters that match specific job descriptions. Use when creating a resume, resume, cover letter or professional document."
+description_ar: "أنشئ سيرة ذاتية مُحسّنة لـ ATS ورسائل تعريفية مخصصة تتوافق مع الأوصاف الوظيفية المحددة. يُستخدم عند إنشاء سيرة ذاتية أو سيرة ذاتية أو خطاب تقديمي أو مستند احترافي."
+description_ms: "Jana resume dioptimumkan ATS dan surat iringan tersuai yang sepadan dengan penerangan jawatan tertentu. Digunakan semasa mencipta resume, CV, surat iringan atau dokumen kerjaya."
+description_vi: "Tạo CV tối ưu ATS và thư xin việc tùy chỉnh khớp với mô tả công việc cụ thể. Dùng khi tạo CV, sơ yếu lý lịch, thư xin việc hoặc tài liệu nghề nghiệp."
 argument-hint: "[job-description-or-url]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 ---

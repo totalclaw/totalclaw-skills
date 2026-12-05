@@ -1,6 +1,10 @@
 ---
 name: claude-tmux-runner
 description: Claude Code 具有 tmux 后端的并行任务管理器。用于同时运行多个 Claude Code 任务、监控进度和管理后台作业。当用户提到：Claude Code、后台任务、并行、tmux 时激活。
+description_en: "Claude Code Parallel task manager with tmux backend. Used to run multiple Claude Code tasks at the same time, monitor progress and manage background jobs. Activate when user mentions: Claude Code, background tasks, parallel, tmux."
+description_ar: "Claude مدير المهام الموازي للرمز مع الواجهة الخلفية tmux. يُستخدم لتشغيل مهام التعليمات البرمجية المتعددة Claude في نفس الوقت ومراقبة التقدم وإدارة وظائف الخلفية. يتم التنشيط عندما يذكر المستخدم: Claude الكود، مهام الخلفية، الموازي، tmux."
+description_ms: "Pengurus tugas selari Claude Code dengan backend tmux. Digunakan untuk menjalankan berbilang tugas Claude Code serentak, memantau kemajuan dan mengurus tugas latar belakang. Aktif apabila pengguna menyebut: Claude Code, tugas latar belakang, selari, tmux."
+description_vi: "Claude Code Trình quản lý tác vụ song song với backend tmux. Dùng để chạy đồng thời nhiều tác vụ Claude Code, theo dõi tiến độ và quản lý công việc nền. Kích hoạt khi người dùng nhắc đến: Claude Code, tác vụ nền, song song, tmux."
 tools: Bash, Read, Write
 ---
 

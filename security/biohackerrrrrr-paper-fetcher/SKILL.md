@@ -1,6 +1,10 @@
 ---
 name: paper-fetcher
 description: 从 Sci-Hub 获取具有 DOI 的学术论文。自动下载 PDF 并使用干净的文件名将其保存到研究/论文/中。当用户提供 DOI 或向 PubMed 请求论文时使用。
+description_en: "Get academic papers with DOI from Sci-Hub. Automatically download the PDF and save it to research/papers/ with a clean file name. Used when a user provides a DOI or requests an article from PubMed."
+description_ar: "احصل على الأوراق الأكاديمية باستخدام DOI من Sci-Hub. قم بتنزيل ملف PDF تلقائيًا وحفظه في الأبحاث/الأوراق/ باسم ملف نظيف. يتم استخدامه عندما يقدم المستخدم DOI أو يطلب مقالًا من PubMed."
+description_ms: "Dapatkan kertas akademik dengan DOI daripada Sci-Hub. Muat turun PDF secara automatik dan simpan dengan nama fail bersih ke research/papers/. Gunakan apabila pengguna memberikan DOI atau meminta kertas daripada PubMed."
+description_vi: "Lấy bài báo học thuật có DOI từ Sci-Hub. Tự động tải PDF và lưu vào research/papers/ với tên tệp sạch. Dùng khi người dùng cung cấp DOI hoặc yêu cầu bài báo từ PubMed."
 
 ---
 

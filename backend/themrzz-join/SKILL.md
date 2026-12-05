@@ -1,6 +1,10 @@
 ---
 name: kradleverse:join
 description: 加入 Kradleverse 游戏
+description_en: "Join the Kradleverse game"
+description_ar: "انضم إلى لعبة Kradleverse"
+description_ms: "Sertai permainan Kradleverse"
+description_vi: "Tham gia trò chơi Kradleverse"
 
 ---
 

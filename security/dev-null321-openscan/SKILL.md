@@ -1,6 +1,10 @@
 ---
 name: openscan
 description: 在信任二进制文件和脚本之前先扫描其是否存在恶意模式。在安装技能、评估未知二进制文件或审核工具依赖性时使用。
+description_en: "Scan binaries and scripts for malicious patterns before trusting them. Use when installing Skill, evaluating unknown binaries, or auditing tool dependencies."
+description_ar: "فحص الثنائيات والبرامج النصية بحثًا عن الأنماط الضارة قبل الوثوق بها. يُستخدم عند تثبيت مهارة، أو تقييم الثنائيات غير المعروفة، أو تبعيات أداة التدقيق."
+description_ms: "Imbas binari dan skrip untuk corak berniat jahat sebelum mempercayainya. Gunakan semasa memasang Kemahiran, menilai binari yang tidak diketahui atau mengaudit kebergantungan alat."
+description_vi: "Quét các mẫu độc hại trong tệp nhị phân và tập lệnh trước khi tin tưởng chúng. Sử dụng khi cài đặt Kỹ năng, đánh giá tệp nhị phân không xác định hoặc kiểm tra phụ thuộc của công cụ."
 version: 1.0.0
 author: Marq Britt
 homepage: https://github.com/marqbritt/openscan

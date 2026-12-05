@@ -1,6 +1,10 @@
 ---
 name: writing-plans
 description: 当您在接触代码之前对多步骤任务有规范或要求时使用
+description_en: "Use when you have specifications or requirements for a multi-step task before touching code"
+description_ar: "استخدمه عندما يكون لديك مواصفات أو متطلبات لمهمة متعددة الخطوات قبل لمس الرمز"
+description_ms: "Gunakan apabila anda mempunyai spesifikasi atau keperluan untuk tugasan berbilang langkah sebelum menyentuh kod"
+description_vi: "Dùng khi bạn có đặc tả hoặc yêu cầu cho một nhiệm vụ nhiều bước trước khi chạm vào mã"
 
 ---
 

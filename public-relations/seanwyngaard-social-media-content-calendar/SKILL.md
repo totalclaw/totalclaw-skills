@@ -1,6 +1,10 @@
 ---
 name: social-media-content-calendar
 description: 使用特定于平台的帖子、主题标签和日程安排生成结构化的社交媒体内容日历。在为客户创建社交媒体计划、内容日历或社交媒体管理交付成果时使用。
+description_en: "Generate a structured social media content calendar with platform-specific posts, hashtags, and schedules. Use when creating social media plans, content calendars, or social media management deliverables for clients."
+description_ar: "أنشئ تقويمًا منظمًا لمحتوى الوسائط الاجتماعية يتضمن منشورات وعلامات تصنيف وجداول زمنية خاصة بالنظام الأساسي. يُستخدم عند إنشاء خطط الوسائط الاجتماعية أو تقويمات المحتوى أو تسليمات إدارة الوسائط الاجتماعية للعملاء."
+description_ms: "Hasilkan kalendar kandungan media sosial berstruktur menggunakan siaran khusus platform, hashtag dan penjadualan. Gunakan semasa mencipta pelan media sosial, kalendar kandungan atau hasil kerja pengurusan media sosial untuk pelanggan."
+description_vi: "Tạo lịch nội dung truyền thông xã hội có cấu trúc với bài đăng, hashtag và lịch trình dành riêng cho từng nền tảng. Sử dụng khi tạo kế hoạch truyền thông xã hội, lịch nội dung hoặc sản phẩm bàn giao quản lý truyền thông xã hội cho khách hàng."
 argument-hint: "[niche-or-brand] [platforms] [timeframe]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, WebSearch
 ---

@@ -1,6 +1,10 @@
 ---
 name: backend-patterns
 description: Node.js、Express 和 Next.js API 路由的后端架构模式、API 设计、数据库优化和服务器端最佳实践。
+description_en: "Backend architectural patterns for Node.js, Express, and Next.js API routing, API design, database optimization, and server-side best practices."
+description_ar: "الأنماط المعمارية للواجهة الخلفية لتوجيه Node.js وExpress وNext.js API وتصميم API وتحسين قاعدة البيانات وأفضل الممارسات من جانب الخادم."
+description_ms: "Corak seni bina bahagian belakang Node.js, Express dan penghalaan API Next.js, reka bentuk API, pengoptimuman pangkalan data dan amalan terbaik bahagian pelayan."
+description_vi: "Mẫu kiến trúc backend, thiết kế API, tối ưu cơ sở dữ liệu và thực tiễn tốt nhất phía máy chủ cho Node.js, Express và định tuyến API của Next.js."
 
 ---
 

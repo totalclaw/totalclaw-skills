@@ -4,6 +4,10 @@ displayName: Crypto Scam Detector
 version: 2.0.0
 author: Trust Claw Team
 description: 采用数据库优先架构的实时加密货币诈骗检测。保护用户免受网络钓鱼、蜜罐、诈骗和庞氏骗局的侵害。检查期间没有外部 API 调用！
+description_en: "Real-time cryptocurrency fraud detection using a database-first architecture. Protect users from phishing, honeypots, scams and Ponzi schemes. There are no external API calls during the check!"
+description_ar: "الكشف عن الاحتيال في العملات المشفرة في الوقت الفعلي باستخدام بنية قاعدة البيانات الأولى. حماية المستخدمين من التصيد الاحتيالي ومصائد الجذب والحيل ومخططات بونزي. لا توجد مكالمات خارجية API أثناء الفحص!"
+description_ms: "Pengesanan penipuan mata wang kripto masa nyata dengan seni bina keutamaan pangkalan data. Melindungi pengguna daripada pancingan data, honeypot, penipuan dan skim Ponzi. Tiada panggilan API luaran semasa pemeriksaan!"
+description_vi: "Phát hiện lừa đảo tiền mã hóa thời gian thực với kiến trúc ưu tiên cơ sở dữ liệu. Bảo vệ người dùng khỏi lừa đảo trực tuyến, bẫy honeypot, lừa đảo và mô hình Ponzi. Không có lệnh gọi API bên ngoài trong quá trình kiểm tra!"
 category: security
 tags: [crypto, scam-detection, ethereum, blockchain, security, fraud-prevention, web3, defi, database, etherscan]
 license: MIT

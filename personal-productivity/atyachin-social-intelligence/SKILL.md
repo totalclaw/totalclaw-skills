@@ -2,6 +2,10 @@
 name: social-intelligence
 description: |
   社交智能——人工智能驱动的 Twitter、Instagram 和 Reddit 社交媒体研究。 1.5B+ 帖子被索引。寻找专家、发掘潜在客户、监控品牌、分析情绪、发现影响者并导出数据。通过 MCP 为 AI 代理提供完整的社交智能工具包。
+description_en: "Social intelligence — AI-powered Twitter, Instagram and Reddit social media research. 1.5B+ posts indexed. Find experts, discover leads, monitor brands, analyze sentiment, spot influencers and export data. A complete social intelligence toolkit for AI agents via MCP."
+description_ar: "الذكاء الاجتماعي — أبحاث وسائل التواصل الاجتماعي المدعومة بالذكاء الاصطناعي على Twitter وInstagram وReddit. أكثر من 1.5 مليار منشور مفهرس. ابحث عن الخبراء، واكتشف العملاء المحتملين، وراقب العلامات التجارية، وحلل المشاعر، واكتشف المؤثرين، وصدّر البيانات. مجموعة أدوات ذكاء اجتماعي كاملة لوكلاء الذكاء الاصطناعي عبر MCP."
+description_ms: "Risikan sosial — penyelidikan media sosial Twitter, Instagram dan Reddit dikuasakan AI. 1.5B+ siaran diindeks. Cari Pakar, temui prospek, pantau jenama, analisis sentimen, temui pempengaruh dan eksport data. Menyediakan kit alat risikan sosial lengkap untuk ejen AI melalui MCP."
+description_vi: "Tình báo xã hội — nghiên cứu truyền thông xã hội trên Twitter, Instagram và Reddit do AI hỗ trợ. Hơn 1,5 tỷ bài đăng được lập chỉ mục. Tìm Chuyên gia, khám phá khách hàng tiềm năng, giám sát thương hiệu, phân tích cảm xúc, phát hiện người có ảnh hưởng và xuất dữ liệu. Bộ công cụ tình báo xã hội đầy đủ cho tác nhân AI thông qua MCP."
 homepage: https://xpoz.ai
 metadata:
   {

@@ -1,6 +1,10 @@
 ---
 name: product-research
 description: 基于Sorftime MCP的深度选品调研。通过LLM Agent执行多维度分析：数据采集→属性标注→交叉分析→竞品VOC→壁垒评估→选品决策评估。交互式执行，输出Markdown报告和Dashboard看板。
+description_en: "In-depth product selection research based on Sorftime MCP. Perform multi-dimensional analysis through LLM Agent: data collection → attribute annotation → cross analysis → competing product VOC → barrier evaluation → product selection decision evaluation. Interactive execution, output Markdown report and Dashboard."
+description_ar: "بحث متعمق في اختيار المنتجات استنادًا إلى Sorftime MCP. إجراء تحليل متعدد الأبعاد من خلال وكيل LLM: جمع البيانات ← شرح السمة ← التحليل المتقاطع ← المنتج المنافس للمركبات العضوية المتطايرة ← تقييم الحاجز ← تقييم قرار اختيار المنتج. التنفيذ التفاعلي، وإخراج تقرير Markdown ولوحة المعلومات."
+description_ms: "Penyelidikan pemilihan produk mendalam berdasarkan Sorftime MCP. Laksanakan analisis berbilang dimensi melalui LLM Agent: pengumpulan data→pelabelan atribut→analisis silang→VOC pesaing→penilaian halangan→penilaian keputusan pemilihan produk. Pelaksanaan interaktif, output laporan Markdown dan papan pemuka Dashboard."
+description_vi: "Nghiên cứu chọn sản phẩm chuyên sâu dựa trên Sorftime MCP. Thực hiện phân tích đa chiều qua LLM Agent: thu thập dữ liệu→gắn nhãn thuộc tính→phân tích chéo→VOC đối thủ→đánh giá rào cản→đánh giá quyết định chọn sản phẩm. Thực thi tương tác, xuất báo cáo Markdown và bảng điều khiển Dashboard."
 argument-hint: "[产品/类目关键词] [站点]"
 user-invocable: true
 ---

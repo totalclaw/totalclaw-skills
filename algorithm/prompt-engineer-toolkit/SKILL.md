@@ -2,6 +2,13 @@
 name: "prompt-engineer-toolkit"
 description: |
   分析和重写提示以实现更好的 AI 输出，为营销用例（广告文案、电子邮件营销活动、社交媒体）创建可重复使用的提示模板，并构建端到端 AI 内容工作流程。当用户想要改进 AI 辅助营销的提示、构建提示模板或优化 AI 内容工作流程时使用。当用户提及“提示工程”、“改进我的提示”、“AI 写作质量”、“提示模板”或“AI 内容工作流程”时也可使用。
+description_en: >-
+  Analyze and rewrite prompts for better AI output, create reusable prompt templates for marketing use cases (ad copy, email campaigns, social media), and build end-to-end AI content workflows. Use when the user wants to improve prompts for AI-assisted marketing, build prompt templates, or optimize AI content workflows. Also use when the user mentions "prompt engineering", "improve my prompt", "AI writing quality", "prompt templates", or "AI content workflow".
+description_ar: >-
+  تحليل وإعادة كتابة المطالبات لتحقيق مخرجات AI أفضل، وإنشاء قوالب مطالبات قابلة لإعادة الاستخدام لحالات التسويق (نصوص الإعلانات وحملات البريد الإلكتروني ووسائل التواصل الاجتماعي)، وبناء سير عمل محتوى AI من البداية إلى النهاية. يُستخدم عندما يريد المستخدم تحسين مطالبات التسويق بمساعدة AI أو بناء قوالب مطالبات أو تحسين سير عمل محتوى AI. يُستخدم أيضًا عندما يذكر المستخدم "هندسة المطالبات" أو "تحسين مطالبتي" أو "جودة كتابة AI" أو "قوالب المطالبات" أو "سير عمل محتوى AI".
+description_ms: "Analisis dan tulis semula gesaan untuk output AI yang lebih baik, cipta templat gesaan boleh guna semula untuk kes penggunaan pemasaran (teks iklan, kempen e-mel, media sosial), dan bina Aliran Kerja kandungan AI hujung ke hujung. Gunakan apabila pengguna ingin menambah baik gesaan pemasaran berbantukan AI, membina templat gesaan atau mengoptimumkan Aliran Kerja kandungan AI. Juga digunakan apabila pengguna menyebut 'kejuruteraan gesaan', 'tambah baik gesaan saya', 'kualiti penulisan AI', 'templat gesaan' atau 'Aliran Kerja kandungan AI'."
+description_vi: >-
+  Phân tích và viết lại lời nhắc để có đầu ra AI tốt hơn, tạo mẫu lời nhắc có thể tái sử dụng cho các trường hợp tiếp thị (văn bản quảng cáo, chiến dịch email, mạng xã hội) và xây dựng Quy trình trình nội dung AI đầu cuối. Sử dụng khi người dùng muốn cải thiện lời nhắc cho tiếp thị hỗ trợ AI, xây dựng mẫu lời nhắc hoặc tối ưu hóa Quy trình trình nội dung AI. Cũng sử dụng khi người dùng đề cập đến "kỹ thuật lời nhắc", "cải thiện lời nhắc của tôi", "chất lượng viết AI", "mẫu lời nhắc" hoặc "Quy trình trình nội dung AI".
 license: MIT
 metadata:
   version: 1.0.0

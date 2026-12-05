@@ -1,6 +1,14 @@
 ---
 name: table-mountain-status
 description: 通过官方天气 API 获取并报告桌山空中索道状态。当 Master 要求“Tafelberg”更新、需要有关开放/关闭的警报或需要有关状态、天气和等待时间的自动 Telegram 报告时使用。
+description_en: >-
+  Get and report Table Mountain Aerial Cableway status via official weather API. Used when the Master requires "Tafelberg" updates, requires alerts regarding opening/closing, or requires automated Telegram reporting on status, weather, and wait times.
+description_ar: >-
+  احصل على حالة Table Mountain Aerial Cableway والإبلاغ عنها عبر الطقس الرسمي API. يتم استخدامه عندما يتطلب Master تحديثات "Tafelberg"، أو يتطلب تنبيهات بخصوص الفتح/الإغلاق، أو يتطلب إعداد تقارير آلية Telegram عن الحالة والطقس وأوقات الانتظار.
+description_ms: >-
+  Dapatkan dan laporkan status Table Mountain Aerial Cableway melalui API cuaca rasmi. Gunakan apabila Master meminta kemas kini "Tafelberg", memerlukan makluman tentang buka/tutup atau memerlukan laporan Telegram automatik tentang status, cuaca dan masa menunggu.
+description_vi: >-
+  Lấy và báo cáo trạng thái Cáp treo Table Mountain thông qua API thời tiết chính thức. Sử dụng khi Master yêu cầu cập nhật "Tafelberg", cần cảnh báo về việc mở/đóng hoặc cần báo cáo Telegram tự động về trạng thái, thời tiết và thời gian chờ.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: lyrion-music
 description: 通过 JSON-RPC API 控制 Lyrion 音乐服务器 (LMS)。使用此技能进行播放控制（播放/暂停/停止）、音量、播放列表管理、播放器选择和音乐数据库查询。需要端口 9000 上的 LMS。
+description_en: "Control Lyrion Music Server (LMS) via JSON-RPC API. Use this Skill for playback control (play/pause/stop), volume, playlist management, player selection and music database queries. Requires LMS on port 9000."
+description_ar: "التحكم في خادم موسيقى Lyrion (LMS) عبر JSON-RPC API. استخدم هذا مهارة للتحكم في التشغيل (تشغيل/إيقاف مؤقت/إيقاف) ومستوى الصوت وإدارة قائمة التشغيل واختيار المشغل واستعلامات قاعدة بيانات الموسيقى. يتطلب LMS على المنفذ 9000."
+description_ms: "Kawal pelayan muzik Lyrion (LMS) melalui JSON-RPC API. Gunakan Kemahiran ini untuk kawalan main balik (main/jeda/henti), kelantangan, pengurusan senarai main, pemilihan pemain dan pertanyaan pangkalan data muzik. Memerlukan LMS pada port 9000."
+description_vi: "Điều khiển máy chủ nhạc Lyrion (LMS) qua JSON-RPC API. Dùng Kỹ năng này để điều khiển phát (phát/tạm dừng/dừng), âm lượng, quản lý danh sách phát, chọn trình phát và truy vấn cơ sở dữ liệu nhạc. Cần LMS trên cổng 9000."
 
 ---
 

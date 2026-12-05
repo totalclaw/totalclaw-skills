@@ -1,6 +1,10 @@
 ---
 name: nextjs-app-router-patterns
 description: Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js applications, implementing SSR/SSG, or optimizing React Server Components.
+description_zh: "精通 Next.js 14+ App Router，包括服务端组件、流式渲染、并行路由和高级数据获取。在构建 Next.js 应用、实现 SSR/SSG 或优化 React 服务端组件时使用。"
+description_ar: "أتقن Next.js 14+ App Router مع مكونات الخادم، والبث، والمسارات المتوازية، وجلب البيانات المتقدم. استخدمه عند بناء تطبيقات Next.js، أو تنفيذ SSR/SSG، أو تحسين مكونات خادم React."
+description_ms: "Kuasai Next.js 14+ App Router dengan Komponen Pelayan, penstriman, laluan selari dan pengambilan data lanjutan. Gunakan apabila membina aplikasi Next.js, melaksanakan SSR/SSG atau mengoptimumkan Komponen Pelayan React."
+description_vi: "Thành thạo Next.js 14+ App Router với Server Components, streaming, route song song và truy xuất dữ liệu nâng cao. Dùng khi xây dựng ứng dụng Next.js, triển khai SSR/SSG hoặc tối ưu React Server Components."
 ---
 
 # Next.js App Router Patterns

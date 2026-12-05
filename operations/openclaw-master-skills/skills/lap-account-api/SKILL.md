@@ -1,6 +1,10 @@
 ---
 name: lap-account-api
 description: "Account API skill. Use when working with Account for custom_policy, fulfillment_policy, payment_policy. Covers 36 endpoints."
+description_zh: "Account API 技能。适用于处理 Account 的 custom_policy、fulfillment_policy、payment_policy。涵盖 36 个端点。"
+description_ar: "مهارة Account API. استخدمها عند العمل مع Account من أجل custom_policy وfulfillment_policy وpayment_policy. تغطي 36 نقطة نهاية."
+description_ms: "Kemahiran Account API. Gunakan apabila bekerja dengan Account untuk custom_policy, fulfillment_policy, payment_policy. Meliputi 36 titik akhir."
+description_vi: "Kỹ năng API Account. Dùng khi làm việc với Account cho custom_policy, fulfillment_policy, payment_policy. Bao gồm 36 endpoint."
 version: 1.0.0
 generator: lapsh
 metadata:

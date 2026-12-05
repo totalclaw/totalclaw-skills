@@ -1,6 +1,10 @@
 ---
 name: zod
 description: 完整的 Zod 验证库文档。在处理 Zod 模式验证、TypeScript 类型推断、表单验证、API 验证、错误处理或数据解析时使用。涵盖模式定义、细化、转换、错误定制和生态系统集成。
+description_en: "Complete Zod validation library documentation. Use when dealing with Zod schema validation, TypeScript type inference, form validation, API validation, error handling, or data parsing. Covers pattern definition, refinement, transformation, error customization, and ecosystem integration."
+description_ar: "أكمل وثائق مكتبة التحقق من Zod. يُستخدم عند التعامل مع التحقق من صحة مخطط Zod، أو استدلال نوع TypeScript، أو التحقق من صحة النموذج، أو التحقق من صحة API، أو معالجة الأخطاء، أو تحليل البيانات. يغطي تعريف النمط والتحسين والتحويل وتخصيص الأخطاء وتكامل النظام البيئي."
+description_ms: "Dokumentasi pustaka pengesahan Zod lengkap. Guna semasa mengendalikan pengesahan skema Zod, inferens jenis TypeScript, pengesahan borang, pengesahan API, pengendalian ralat atau penghuraian data. Merangkumi definisi skema, penghalusan, transformasi, penyesuaian ralat dan integrasi ekosistem."
+description_vi: "Tài liệu thư viện xác thực Zod hoàn chỉnh. Sử dụng khi xử lý xác thực lược đồ Zod, suy luận kiểu TypeScript, xác thực biểu mẫu, xác thực API, xử lý lỗi hoặc phân tích dữ liệu. Bao gồm định nghĩa lược đồ, tinh chỉnh, chuyển đổi, tùy chỉnh lỗi và tích hợp hệ sinh thái."
 
 ---
 

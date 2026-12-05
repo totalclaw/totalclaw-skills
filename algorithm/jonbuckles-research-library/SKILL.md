@@ -1,6 +1,10 @@
 ---
 name: research-library
 description: 本地首个硬件项目多媒体研究图书馆。捕获代码、CAD、PDF、图像。使用材料类型加权进行搜索。通过交叉引用进行项目隔离。异步提取。备份+恢复。
+description_en: "The first local hardware project, the Multimedia Research Library. Capture code, CAD, PDF, images. Search using material type weighting. Project isolation through cross-references. Asynchronous extraction. Backup + restore."
+description_ar: "أول مشروع أجهزة محلي، مكتبة أبحاث الوسائط المتعددة. رمز التقاط، CAD، PDF، الصور. البحث باستخدام ترجيح نوع المادة. عزل المشروع من خلال المراجع الترافقية. استخراج غير متزامن النسخ الاحتياطي + الاستعادة."
+description_ms: "Perpustakaan penyelidikan multimedia projek perkakasan pertama tempatan. Tangkap kod, CAD, PDF, imej. Cari menggunakan pemberat jenis bahan. Pengasingan projek melalui rujukan silang. Pengekstrakan tak segerak. Sandaran+pemulihan."
+description_vi: "Thư viện nghiên cứu đa phương tiện của dự án phần cứng đầu tiên tại địa phương. Ghi lại mã, CAD, PDF, hình ảnh. Tìm kiếm có trọng số theo loại vật liệu. Cô lập dự án bằng tham chiếu chéo. Trích xuất bất đồng bộ. Sao lưu + khôi phục."
 version: 0.1.0
 author: Sage (for Jon Buckles)
 license: MIT

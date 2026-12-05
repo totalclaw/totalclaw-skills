@@ -1,6 +1,10 @@
 ---
 name: executing-plans
 description: Use when you have a written implementation plan to execute in a separate session with review checkpoints
+description_zh: "当你有一份书面实施计划，需要在单独的会话中执行并设有审查检查点时使用"
+description_ar: "استخدمه عندما تكون لديك خطة تنفيذ مكتوبة لتنفيذها في جلسة منفصلة مع نقاط مراجعة"
+description_ms: "Gunakan apabila anda mempunyai pelan pelaksanaan bertulis untuk dilaksanakan dalam sesi berasingan dengan pusat semakan."
+description_vi: "Dùng khi bạn có kế hoạch triển khai bằng văn bản để thực thi trong một phiên riêng với các điểm kiểm tra đánh giá"
 ---
 
 # Executing Plans

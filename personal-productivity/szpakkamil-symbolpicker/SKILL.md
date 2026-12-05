@@ -2,6 +2,10 @@
 name: SymbolPicker
 description: |
   SymbolPicker（原生 SwiftUI SF 符号选择器）的专家指导。当开发人员提及以下内容时使用：(1) SymbolPicker、(2) 选择 SF 符号、(3) 使用颜色选取符号、(4) 自定义符号选择器外观、(5) 跨平台符号选择（iOS、macOS、visionOS）、(6) 特定修饰符，例如 .symbolPickerSymbolsStyle 或 .symbolPickerDismiss。
+description_en: "Expert guidance for SymbolPicker (a native SwiftUI SF Symbols picker). Use when developers mention: (1) SymbolPicker, (2) picking SF Symbols, (3) picking symbols with colors, (4) customizing symbol picker appearance, (5) cross-platform symbol selection (iOS, macOS, visionOS), (6) specific modifiers such as .symbolPickerSymbolsStyle or .symbolPickerDismiss."
+description_ar: "إرشاد خبير حول SymbolPicker (منتقي رموز SF الأصلي في SwiftUI). يُستخدم عندما يذكر المطورون: (1) SymbolPicker، (2) اختيار رموز SF، (3) اختيار الرموز بالألوان، (4) تخصيص مظهر منتقي الرموز، (5) اختيار الرموز عبر المنصات (iOS، macOS، visionOS)، (6) معدّلات محددة مثل .symbolPickerSymbolsStyle أو .symbolPickerDismiss."
+description_ms: "Panduan Pakar untuk SymbolPicker (pemilih simbol SF asli SwiftUI). Gunakan apabila pembangun menyebut perkara berikut: (1) SymbolPicker, (2) memilih simbol SF, (3) memilih simbol dengan warna, (4) menyesuaikan rupa pemilih simbol, (5) pemilihan simbol merentas platform (iOS, macOS, visionOS), (6) pengubah suai tertentu seperti .symbolPickerSymbolsStyle atau .symbolPickerDismiss."
+description_vi: "Hướng dẫn Chuyên gia về SymbolPicker (bộ chọn ký hiệu SF gốc của SwiftUI). Dùng khi nhà phát triển đề cập đến: (1) SymbolPicker, (2) chọn ký hiệu SF, (3) chọn ký hiệu bằng màu, (4) tùy chỉnh giao diện bộ chọn ký hiệu, (5) chọn ký hiệu đa nền tảng (iOS, macOS, visionOS), (6) các modifier cụ thể như .symbolPickerSymbolsStyle hoặc .symbolPickerDismiss."
 
 ---
 # SymbolPicker Skill

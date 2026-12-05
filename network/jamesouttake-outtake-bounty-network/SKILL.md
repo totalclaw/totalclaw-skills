@@ -1,6 +1,10 @@
 ---
 name: outtake-bounty-network
 description: 每个经过验证的恶意域可赚取 5 USDC。使用场合：构建威胁搜寻代理、通过网络钓鱼/诈骗/恶意软件发现获利、参与 Outtake 赏金计划。不适用于：检查 URL 是否安全（使用域信任检查）。
+description_en: "Earn 5 USDC per verified malicious domain. Use cases: Building threat hunting agents, monetizing phishing/scam/malware discovery, participating in the Outtake bounty program. Not applicable to: Check if URL is safe (use domain trust check)."
+description_ar: "اربح 5 USDC لكل نطاق ضار تم التحقق منه. حالات الاستخدام: بناء وكلاء لصيد التهديدات، وتحقيق الدخل من التصيد الاحتيالي/الاحتيال/اكتشاف البرامج الضارة، والمشاركة في برنامج مكافآت Outtake. لا ينطبق على: التحقق مما إذا كان URL آمنًا (استخدم التحقق من ثقة المجال)."
+description_ms: "Setiap domain berniat jahat yang disahkan boleh memperoleh 5 USDC. Penggunaan: membina ejen pemburuan ancaman, memperoleh keuntungan melalui penemuan pancingan data/penipuan/perisian hasad, menyertai program ganjaran Outtake. Tidak terpakai untuk: menyemak sama ada URL selamat (gunakan semakan kepercayaan domain)."
+description_vi: "Mỗi tên miền độc hại đã xác minh có thể kiếm 5 USDC. Trường hợp sử dụng: xây dựng tác nhân săn lùng mối đe dọa, kiếm lợi từ phát hiện lừa đảo/giả mạo/mã độc qua lừa đảo trực tuyến, tham gia chương trình tiền thưởng Outtake. Không áp dụng cho: kiểm tra xem URL có an toàn không (dùng kiểm tra độ tin cậy tên miền)."
 metadata: { "openclaw": { "emoji": "💰", "requires": { "env": ["OUTTAKE_API_KEY"], "bins": ["curl"] }, "primaryEnv": "OUTTAKE_API_KEY", "homepage": "https://bounty.outtake.ai" } }
 ---
 

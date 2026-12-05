@@ -1,6 +1,14 @@
 ---
 name: font-interceptor
 description: 使用 MSCHF 字体拦截器从任何网站提取字体 (TTF/OTF)。当用户删除 URL 并想要从该网站识别/提取/下载字体，或询问“该网站使用什么字体”或类似的字体提取请求时使用。
+description_en: >-
+  Extract fonts (TTF/OTF) from any website using MSCHF Font Blocker. Used when the user removes URL and wants to identify/extract/download fonts from the website, or asks "what fonts does this website use" or similar font extraction request.
+description_ar: >-
+  قم باستخراج الخطوط (TTF/OTF) من أي موقع ويب باستخدام MSCHF Font Blocker. يُستخدم عندما يقوم المستخدم بإزالة URL ويريد تحديد/استخراج/تنزيل الخطوط من موقع الويب، أو يسأل "ما الخطوط التي يستخدمها موقع الويب هذا" أو طلب استخراج خطوط مشابه.
+description_ms: >-
+  Gunakan pemintas fon MSCHF untuk mengekstrak fon (TTF/OTF) daripada mana-mana laman web. Gunakan apabila pengguna membuang URL dan ingin mengenal pasti/mengekstrak/memuat turun fon daripada laman web itu, atau bertanya "fon apa yang digunakan oleh laman web ini" atau permintaan pengekstrakan fon yang serupa.
+description_vi: >-
+  Trích xuất phông chữ (TTF/OTF) từ bất kỳ trang web nào bằng trình chặn phông chữ MSCHF. Dùng khi người dùng xóa URL và muốn nhận diện/trích xuất/tải xuống phông chữ từ trang web đó, hoặc hỏi "trang web này dùng phông chữ gì" hoặc các yêu cầu trích xuất phông chữ tương tự.
 
 ---
 

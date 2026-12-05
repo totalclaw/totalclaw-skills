@@ -1,6 +1,10 @@
 ---
 name: file-management
 description: 使用 gog CLI 进行 OpenClaw 的 Google Drive 文件管理。上传、下载、列出、搜索和组织文件。
+description_en: "Use gog CLI for Google Drive file management of OpenClaw. Upload, download, list, search and organize files."
+description_ar: "استخدم gog CLI لإدارة ملفات Google Drive لـ OpenClaw. تحميل وتنزيل وقائمة والبحث وتنظيم الملفات."
+description_ms: "Gunakan gog CLI untuk pengurusan fail Google Drive OpenClaw. Muat naik, muat turun, senaraikan, cari dan susun fail."
+description_vi: "Sử dụng gog CLI để quản lý tệp trên Google Drive OpenClaw. Tải lên, tải xuống, liệt kê, tìm kiếm và sắp xếp tệp."
 license: MIT
 metadata:
   author: Rhandus Malpica

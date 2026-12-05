@@ -1,6 +1,10 @@
 ---
 name: clash-node-manager
 description: 管理 Clash 代理节点。允许列出当前节点的连接状态、列出可用节点以及切换到指定节点。当用户要求管理 Clash 代理设置、查看可用节点或在节点之间切换时使用。
+description_en: "Manage Clash proxy nodes. Allows listing the connection status of the current node, listing available nodes, and switching to a specified node. Used when the user asks to manage Clash proxy settings, view available nodes, or switch between nodes."
+description_ar: "إدارة عقد وكيل Clash. يسمح بسرد حالة الاتصال للعقدة الحالية، وسرد العقد المتاحة، والتبديل إلى عقدة محددة. يُستخدم عندما يطلب المستخدم إدارة إعدادات وكيل Clash أو عرض العقد المتاحة أو التبديل بين العقد."
+description_ms: "Urus nod proksi Clash. Benarkan senarai status sambungan nod semasa, senarai nod tersedia dan tukar ke nod yang ditentukan. Guna apabila pengguna meminta mengurus Tetapan proksi Clash, melihat nod tersedia atau bertukar antara nod."
+description_vi: "Quản lý nút proxy Clash. Cho phép liệt kê trạng thái kết nối của nút hiện tại, liệt kê các nút khả dụng và chuyển sang nút chỉ định. Dùng khi người dùng yêu cầu quản lý Cài đặt proxy Clash, xem các nút khả dụng hoặc chuyển đổi giữa các nút."
 
 ---
 

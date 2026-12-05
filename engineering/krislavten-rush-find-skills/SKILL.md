@@ -1,6 +1,14 @@
 ---
 name: clawdhub-find-skills
 description: 当用户提出诸如“我如何做 X”、“为 X 找到一项技能”、“是否有一项技能可以...”或表达对扩展功能的兴趣等问题时，帮助用户发现并安装代理技能。使用 reskill 作为包管理器。
+description_en: >-
+  Help users discover and install the agent Skill when they ask questions such as "How do I do Use reskill as your package manager.
+description_ar: >-
+  ساعد المستخدمين على اكتشاف مهارات الوكيل وتثبيتها عندما يطرحون أسئلة مثل "كيف أفعل X" أو "ابحث عن مهارة لـ X" أو "هل توجد مهارة يمكنها..." أو يبدون اهتمامًا بتوسيع الإمكانات. استخدم reskill كمدير للحزم.
+description_ms: >-
+  Apabila pengguna mengemukakan soalan seperti "bagaimana saya melakukan X", "cari Kemahiran untuk X", "adakah terdapat Kemahiran yang boleh..." atau menyatakan minat terhadap ciri lanjutan, bantu pengguna menemui dan memasang Kemahiran ejen. Gunakan reskill sebagai pengurus pakej.
+description_vi: >-
+  Khi người dùng đặt câu hỏi như "Làm thế nào để làm X", "Tìm một Kỹ năng cho X", "Có Kỹ năng nào có thể..." hoặc bày tỏ quan tâm đến tính năng mở rộng, hãy giúp người dùng khám phá và cài đặt Kỹ năng agent. Sử dụng reskill làm trình quản lý gói.
 version: 0.4.0
 author: reskill
 tags:

@@ -4,6 +4,14 @@ description: |
   生成剧作家测试。当用户说“编写测试”、“生成测试”时使用
   “添加测试”，“测试此组件”，“e2e 测试”，“创建测试”，
   “测试此页面”或“测试此功能”。
+description_en: >-
+  Generate Playwright tests. Use when the user says "write tests", "generate tests", "add tests", "test this component", "e2e test", "create tests", "test this page", or "test this feature".
+description_ar: >-
+  توليد اختبارات Playwright. يُستخدم عندما يقول المستخدم "اكتب اختباراً"، "ولّد اختباراً"، "أضف اختباراً"، "اختبر هذا المكوّن"، "اختبار e2e"، "أنشئ اختباراً"، "اختبر هذه الصفحة" أو "اختبر هذه الميزة".
+description_ms: >-
+  Jana ujian penulis drama. Gunakan "Tambah ujian", "Uji komponen ini", "ujian e2e", "Cipta ujian", "Uji halaman ini" atau "Uji ciri ini" apabila pengguna berkata "tulis ujian" atau "jana ujian".
+description_vi: >-
+  Tạo kiểm thử Playwright. Dùng khi người dùng nói "viết kiểm thử", "tạo kiểm thử", "thêm kiểm thử", "kiểm thử thành phần này", "kiểm thử e2e", "tạo kiểm thử", "kiểm thử trang này" hoặc "kiểm thử tính năng này".
 
 ---
 

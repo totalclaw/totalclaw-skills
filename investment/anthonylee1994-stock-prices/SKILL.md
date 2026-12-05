@@ -1,6 +1,10 @@
 ---
 name: stock-prices
 description: "使用股票价格 API 查询实时股票价格和市场数据。响应采用 TOON 格式 - 使用 @toon-format/toon 进行解码。在获取股票报价、分析市场数据或使用 AAPL、NVDA、GOOGL 等代码或任何股票代码时使用。"
+description_en: "Query real-time stock prices and market data using Stock Price API. Response is in TOON format - use @toon-format/toon to decode. Use when getting stock quotes, analyzing market data, or using symbols like AAPL, NVDA, GOOGL, or any stock symbol."
+description_ar: "الاستعلام عن أسعار الأسهم وبيانات السوق في الوقت الفعلي باستخدام سعر السهم API. الرد بتنسيق TOON - استخدم @toon-format/toon لفك التشفير. يُستخدم عند الحصول على أسعار الأسهم أو تحليل بيانات السوق أو استخدام رموز مثل AAPL أو NVDA أو GOOGL أو أي رمز سهم."
+description_ms: "Gunakan API harga saham untuk menanyakan harga saham dan data pasaran masa nyata. Respons dalam format TOON - gunakan @toon-format/toon untuk menyahkod. Gunakan semasa mendapatkan sebut harga saham, menganalisis data pasaran atau menggunakan simbol seperti AAPL, NVDA, GOOGL atau mana-mana ticker saham."
+description_vi: "Truy vấn giá cổ phiếu trực tiếp và dữ liệu thị trường bằng API giá cổ phiếu. Phản hồi ở định dạng TOON - giải mã bằng @toon-format/toon. Dùng khi lấy báo giá cổ phiếu, phân tích dữ liệu thị trường hoặc dùng mã như AAPL, NVDA, GOOGL hoặc bất kỳ mã chứng khoán nào."
 
 ---
 

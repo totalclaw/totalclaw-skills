@@ -1,6 +1,10 @@
 ---
 name: signal-pipeline
 description: 营销情报管道 - 从 RSS、X/Twitter、Telegram 和 Gmail 时事通讯收集信号。生成每日帖子、每周摘要和每月深入探讨内容创建。当您需要构建内容智能系统或跟踪营销/技术趋势时使用。
+description_en: "Marketing Intelligence Pipeline - Gathers signals from RSS, X/Twitter, Telegram, and Gmail newsletters. Generating daily posts, weekly digests, and monthly deep dives into content creation. Use when you need to build a content intelligence system or track marketing/tech trends."
+description_ar: "خط أنابيب الاستخبارات التسويقية - يجمع الإشارات من رسائل RSS وX/Twitter وTelegram والنشرات الإخبارية لـ Gmail. إنشاء منشورات يومية وملخصات أسبوعية وتعمق شهريًا في إنشاء المحتوى. استخدمه عندما تحتاج إلى إنشاء نظام ذكاء للمحتوى أو تتبع اتجاهات التسويق/التقنية."
+description_ms: "Saluran risikan pemasaran - kumpul isyarat daripada RSS, X/Twitter, Telegram dan surat berita Gmail. Hasilkan siaran harian, ringkasan mingguan dan penciptaan kandungan perbincangan mendalam bulanan. Gunakan apabila anda perlu membina sistem risikan kandungan atau menjejak trend pemasaran/teknologi."
+description_vi: "Kênh thông tin tiếp thị - Thu thập tín hiệu từ RSS, X/Twitter, Telegram và bản tin Gmail. Tạo bài đăng hàng ngày, tóm tắt hàng tuần và nội dung chuyên sâu hàng tháng. Sử dụng khi bạn cần xây dựng hệ thống thông tin nội dung hoặc theo dõi xu hướng tiếp thị/công nghệ."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: codex-orchestrator
 description: Methodical end-to-end software delivery orchestrator for Codex CLI with dual project modes (greenfield for new builds, brownfield for existing systems) and dual execution modes (autonomous and gated). Use when users want full lifecycle delivery with strict stage gates, progress tracking, per-step manual/automated testing, continuous docs updates, change-impact management, and a reusable AGENTS.md workflow for any coding agent.
+description_zh: "面向 Codex CLI 的严谨端到端软件交付编排器，具备双项目模式（greenfield 用于全新构建，brownfield 用于现有系统）和双执行模式（自主与门控）。适用于用户需要完整生命周期交付的场景，包括严格阶段门禁、进度跟踪、每步手动/自动化测试、持续文档更新、变更影响管理，以及可供任何编码代理复用的 AGENTS.md 工作流。"
+description_ar: "منسّق تسليم برمجيات شامل ومنهجي لواجهة Codex CLI مع وضعي مشروع (greenfield للبناء الجديد، brownfield للأنظمة القائمة) ووضعي تنفيذ (مستقل ومقيّد). استخدمه عندما يريد المستخدمون تسليمًا كاملًا لدورة الحياة مع بوابات مراحل صارمة وتتبع للتقدم واختبار يدوي/آلي لكل خطوة وتحديثات مستمرة للوثائق وإدارة تأثير التغيير وسير عمل AGENTS.md قابل لإعادة الاستخدام لأي وكيل برمجة."
+description_ms: "Orkestrator penyampaian perisian hujung ke hujung yang sistematik untuk Codex CLI dengan dwi mod projek (greenfield untuk binaan baharu, brownfield untuk sistem sedia ada) dan dwi mod pelaksanaan (autonomi dan berpagar). Gunakan apabila pengguna mahukan penyampaian kitaran hayat penuh dengan gerbang peringkat ketat, penjejakan kemajuan, ujian manual/automatik setiap langkah, kemas kini dokumen berterusan, pengurusan kesan perubahan dan aliran kerja AGENTS.md boleh guna semula untuk mana-mana agen pengekodan."
+description_vi: "Bộ điều phối phân phối phần mềm đầu-cuối có phương pháp cho Codex CLI với hai chế độ dự án (greenfield cho xây dựng mới, brownfield cho hệ thống hiện có) và hai chế độ thực thi (tự chủ và có cổng kiểm soát). Dùng khi người dùng muốn phân phối toàn vòng đời với cổng giai đoạn nghiêm ngặt, theo dõi tiến độ, kiểm thử thủ công/tự động từng bước, cập nhật tài liệu liên tục, quản lý tác động thay đổi và quy trình AGENTS.md có thể tái sử dụng cho bất kỳ tác nhân lập trình nào."
 ---
 
 # Codex Orchestrator

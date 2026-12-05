@@ -1,6 +1,10 @@
 ---
 name: cal-com-automation
 description: 通过 Rube MCP (Composio) 自动执行 Cal.com 任务：管理预订、检查可用性、配置 Webhook 和处理团队。始终首先在工具中搜索当前模式。
+description_en: "Automate Cal.com tasks via Rube MCP (Composio): manage bookings, check availability, configure webhooks, and handle teams. Always first search the tool for the current pattern."
+description_ar: "أتمتة مهام Cal.com عبر Rube MCP (Composio): إدارة الحجوزات، والتحقق من التوفر، وتكوين خطافات الويب، والتعامل مع الفرق. قم دائمًا بالبحث أولاً في الأداة عن النمط الحالي."
+description_ms: "Automasikan tugasan Cal.com melalui Rube MCP (Composio): urus tempahan, semak ketersediaan, konfigurasikan Webhook dan urus pasukan. Sentiasa cari mod semasa dalam alat terlebih dahulu."
+description_vi: "Tự động hóa các tác vụ Cal.com qua Rube MCP (Composio): quản lý đặt chỗ, kiểm tra tình trạng sẵn có, cấu hình Webhook và xử lý nhóm. Luôn tìm kiếm chế độ hiện tại trong công cụ trước tiên."
 requires:
   mcp: [rube]
 ---

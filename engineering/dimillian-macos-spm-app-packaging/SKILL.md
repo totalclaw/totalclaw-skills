@@ -2,6 +2,10 @@
 name: macos-spm-app-packaging
 description: |
   无需 Xcode 项目即可搭建、构建和打包基于 SwiftPM 的 macOS 应用程序。当您需要从头开始的 macOS 应用程序布局、SwiftPM 目标/资源、自定义 .app 捆绑程序集脚本或 Xcode 外部的签名/公证/appcast 步骤时使用。
+description_en: "Set up, build, and package SwiftPM-based macOS apps without an Xcode project. Use when you need a from-scratch macOS app layout, SwiftPM targets/resources, custom .app bundle assembly scripts, or signing/notarization/appcast steps outside Xcode."
+description_ar: "أنشئ وابنِ وحزم تطبيقات macOS القائمة على SwiftPM دون مشروع Xcode. استخدمه عندما تحتاج إلى تخطيط تطبيق macOS من الصفر، أو أهداف/موارد SwiftPM، أو نصوص تجميع حزمة .app مخصصة، أو خطوات التوقيع/التوثيق/appcast خارج Xcode."
+description_ms: "Sediakan, bina dan pakejkan aplikasi macOS berasaskan SwiftPM tanpa projek Xcode. Gunakan apabila anda memerlukan susun atur aplikasi macOS dari awal, sasaran/sumber SwiftPM, skrip pemasangan bundle .app tersuai atau langkah tandatangan/notari/appcast di luar Xcode."
+description_vi: "Thiết lập, xây dựng và đóng gói ứng dụng macOS dựa trên SwiftPM mà không cần dự án Xcode. Dùng khi bạn cần bố cục ứng dụng macOS từ đầu, mục tiêu/tài nguyên SwiftPM, tập lệnh lắp gói .app tùy chỉnh hoặc các bước ký/notarization/appcast bên ngoài Xcode."
 
 ---
 

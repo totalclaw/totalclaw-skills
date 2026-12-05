@@ -2,6 +2,10 @@
 name: braindb
 version: 0.5.0
 description: "人工智能代理的持久语义记忆。为您的 AI 提供长期回忆，在压缩和会话重置后仍然有效 — 98% 的准确度，20 毫秒的延迟。"
+description_en: "Persistent semantic memory for AI agents. Provides your AI with long-term recall that survives compression and session resets — 98% accuracy, 20ms latency."
+description_ar: "ذاكرة دلالية دائمة لوكلاء الذكاء الاصطناعي. يزود الذكاء الاصطناعي الخاص بك باستدعاء طويل الأمد يصمد بعد الضغط وإعادة تعيين الجلسة - دقة بنسبة 98%، وزمن انتقال يبلغ 20 مللي ثانية."
+description_ms: "Memori semantik kekal untuk ejen AI. Beri AI anda ingatan jangka panjang yang kekal selepas pemampatan dan set semula Sesi — 98% ketepatan, kependaman 20 ms."
+description_vi: "Bộ nhớ ngữ nghĩa bền vững Bộ nhớ cho tác nhân AI. Cung cấp khả năng nhớ lại dài hạn cho AI của bạn, vẫn hoạt động sau khi nén và đặt lại Phiên — độ chính xác 98%, độ trễ 20 ms."
 homepage: https://github.com/Chair4ce/braindb
 license: MIT
 author: Oaiken LLC

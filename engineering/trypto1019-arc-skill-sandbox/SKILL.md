@@ -1,6 +1,10 @@
 ---
 name: skill-sandbox
 description: 安装前在隔离环境中测试不受信任的技能。监视网络访问、文件系统写入、环境变量读取和子进程调用。安全地运行任何技能，而不会危及代理的数据或凭据。
+description_en: "Test untrusted Skill in an isolated environment before installation. Monitor network access, file system writes, environment variable reads, and subprocess calls. Safely run any Skill without compromising the agent's data or credentials."
+description_ar: "اختبر مهارة غير الموثوق به في بيئة معزولة قبل التثبيت. مراقبة الوصول إلى الشبكة، وكتابة نظام الملفات، وقراءات متغيرات البيئة، واستدعاءات العمليات الفرعية. قم بتشغيل أي مهارة بأمان دون المساس ببيانات الوكيل أو بيانات اعتماده."
+description_ms: "Uji Kemahiran tidak dipercayai dalam persekitaran terasing sebelum pemasangan. Pantau akses rangkaian, penulisan sistem fail, pembacaan pemboleh ubah persekitaran dan panggilan subproses. Jalankan mana-mana Kemahiran dengan selamat tanpa membahayakan data atau kelayakan ejen."
+description_vi: "Test untrusted Kỹ năng in an isolated environment before installation. Monitor network access, filesystem writes, environment variable reads, and subprocess calls. Run any Kỹ năng safely without compromising the agent's data or credentials."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🏖️", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

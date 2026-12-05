@@ -6,6 +6,10 @@ description: |
   消息或修改电报数据。当用户要求阅读时使用
   Telegram 聊天、获取消息、下载媒体或自动化
   电报数据提取。
+description_en: "Read-only Telegram CLI via MTProto. List chats, fetch messages, download media, manage local accounts/sessions. Does not send messages or modify Telegram data. Use when users ask to read Telegram chats, fetch messages, download media, or automate Telegram data extraction."
+description_ar: "CLI للقراءة فقط عبر MTProto لـ Telegram. سرد سجلات المحادثات، والحصول على الرسائل، وتنزيل الوسائط، وإدارة الحسابات/الجلسات المحلية. لا يرسل رسائل أو يعدّل بيانات Telegram. يُستخدم عندما يطلب المستخدم قراءة محادثات Telegram، أو الحصول على الرسائل، أو تنزيل الوسائط، أو أتمتة استخراج بيانات Telegram."
+description_ms: "CLI Telegram baca sahaja melalui MTProto. Senaraikan sejarah sembang, dapatkan mesej, muat turun media, urus akaun/Sesi setempat. Tidak menghantar mesej atau mengubah data Telegram. Gunakan apabila pengguna meminta untuk membaca sembang Telegram, mendapatkan mesej, memuat turun media atau mengautomasikan pengekstrakan data Telegram."
+description_vi: "CLI Telegram chỉ đọc qua MTProto. Liệt kê lịch sử trò chuyện, lấy tin nhắn, tải xuống phương tiện, quản lý tài khoản/Phiên cục bộ. Không gửi tin nhắn hoặc sửa đổi dữ liệu Telegram. Sử dụng khi người dùng yêu cầu đọc trò chuyện Telegram, lấy tin nhắn, tải xuống phương tiện hoặc tự động hóa việc trích xuất dữ liệu Telegram."
 required_binaries:
   - name: tg
     package: tg-mtproto-cli

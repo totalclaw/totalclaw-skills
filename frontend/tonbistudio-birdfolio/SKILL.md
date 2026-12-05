@@ -8,6 +8,13 @@ description: |
   “展示我的生活清单”，询问“我最稀有的鸟是什么”，或询问“告诉我关于
   [鸟类种类]”。处理从首次设置到持续设置的所有事务
   生活清单跟踪和可视化交易卡生成。
+description_en: >-
+  Bird identification, life list tracking, and trading card generation. Use when the user sends bird photos for identification and says "set up my Birdfolio" or "set up my region", asks "how's my list", asks "Birdfolio progress", asks "how many birds have I found", asks "show my Birdfolio" or "show my life list", asks "what's my rarest bird", or asks "tell me about [bird species]". Handles everything from first-time setup to ongoing life list tracking and visual trading card generation.
+description_ar: >-
+  التعرف على الطيور وتتبع قائمة الحياة وإنشاء بطاقات التداول. استخدمه عندما يرسل المستخدم صور طيور للتعرف عليها ويقول "إعداد Birdfolio الخاص بي" أو "إعداد منطقتي"، أو يسأل "كيف حال قائمتي"، أو يسأل "تقدم Birdfolio"، أو يسأل "كم عدد الطيور التي وجدتها"، أو يسأل "اعرض Birdfolio الخاص بي" أو "اعرض قائمة حياتي"، أو يسأل "ما أندر طائر لدي"، أو يسأل "أخبرني عن [نوع الطائر]". يتناول كل شيء من الإعداد الأولي إلى التتبع المستمر لقائمة الحياة وإنشاء بطاقات التداول المرئية.
+description_ms: >-
+  Pengecaman burung, penjejakan senarai hidupan dan penjanaan kad dagangan. Apabila pengguna menghantar foto burung untuk pengecaman dan berkata "Tetapan Birdfolio saya" atau "Tetapan kawasan saya", bertanya "Bagaimana senarai saya", bertanya "Kemajuan Birdfolio", bertanya "Berapa banyak burung yang saya temui", bertanya "Tunjukkan Birdfolio saya" atau "Tunjukkan senarai hidup saya", bertanya "Apakah burung paling jarang saya", atau bertanya "Beritahu saya tentang [spesies burung]". Kendalikan semua urusan daripada Tetapan pertama hingga Tetapan berterusan. Penjejakan senarai hidup dan penjanaan kad dagangan visual.
+description_vi: "Nhận diện chim, theo dõi danh sách sự sống và tạo thẻ giao dịch. Khi người dùng gửi ảnh chim để nhận diện và nói “Cài đặt Birdfolio của tôi” hoặc “Cài đặt khu vực của tôi”, hỏi “Danh sách của tôi thế nào”, hỏi “Tiến độ Birdfolio”, hỏi “Tôi đã tìm được bao nhiêu con chim”, hỏi “Hiển thị Birdfolio của tôi” hoặc “Hiển thị danh sách sự sống của tôi”, hỏi “Con chim hiếm nhất của tôi là gì”, hoặc hỏi “Cho tôi biết về [loài chim]”. Xử lý mọi tác vụ từ lần Cài đặt đầu tiên đến Cài đặt liên tục, theo dõi danh sách sự sống và tạo thẻ giao dịch trực quan."
 
 ---
 

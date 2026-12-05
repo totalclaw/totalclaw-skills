@@ -2,6 +2,10 @@
 name: muninn-memory
 version: "1.0.5"
 description: AI 代理的记忆系统。通过语义搜索、实体提取和显着性评分来存储、调用和管理记忆。在本地与 SQLite 和 Ollama 配合使用。免费套餐：功能齐全，无限制。
+description_en: "Memory system for AI agents. Store, recall, and manage Memory with semantic search, entity extraction, and saliency scoring. Used locally with SQLite and Ollama. Free plan: full-featured, unlimited."
+description_ar: "الذاكرة نظام وكلاء الذكاء الاصطناعي. قم بتخزين واستدعاء وإدارة الذاكرة من خلال البحث الدلالي واستخراج الكيانات وتسجيل النقاط البارزة. يُستخدم محليًا مع SQLite وOllama. خطة مجانية: كاملة المواصفات وغير محدودة."
+description_ms: "Sistem Memori untuk ejen AI. Simpan, panggil dan urus Memori melalui carian semantik, pengekstrakan entiti dan penilaian kepentingan. Berfungsi secara setempat dengan SQLite dan Ollama. Pelan percuma: ciri penuh, tanpa had."
+description_vi: "Hệ thống Bộ nhớ cho tác nhân AI. Lưu trữ, truy xuất và quản lý Bộ nhớ thông qua tìm kiếm ngữ nghĩa, trích xuất thực thể và chấm điểm độ nổi bật. Hoạt động cục bộ với SQLite và Ollama. Gói miễn phí: đầy đủ tính năng, không giới hạn."
 install: "clawhub install muninn-memory"
 type: skill
 repository: https://github.com/openclaw/muninn-memory

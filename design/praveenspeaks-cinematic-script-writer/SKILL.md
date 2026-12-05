@@ -3,6 +3,10 @@ name: cinematic-script-writer
 version: 1.4.0
 description: |
   利用角色一致性和电影摄影知识，为人工智能视频生成创建专业的电影脚本。当用户想要编写电影脚本、用角色创建故事背景、为 AI 视频工具（Midjourney、Sora、Veo）生成图像提示或需要电影摄影指导（摄像机角度、灯光、色彩分级）时使用。还可用于字符一致性表、语音配置文件、时代错误检测以及将脚本保存到 Google Drive。
+description_en: "Create professional cinematic scripts for AI video generation using character consistency and cinematography knowledge. Use when the user wants to write a cinematic script, create a story background with characters, generate image prompts for AI video tools (Midjourney, Sora, Veo), or needs cinematography direction (camera angles, lighting, color grading). Also works for character consistency sheets, voice profiles, anachronism detection, and saving scripts to Google Drive."
+description_ar: "إنشاء نصوص سينمائية احترافية لتوليد فيديو AI باستخدام اتساق الشخصيات ومعرفة التصوير السينمائي. يُستخدم عندما يريد المستخدم كتابة نص سينمائي أو إنشاء خلفية قصة بشخصيات أو توليد مطالبات صور لأدوات فيديو AI (Midjourney وSora وVeo) أو يحتاج إلى إرشاد تصوير سينمائي (زوايا الكاميرا والإضاءة وتدرج الألوان). يُستخدم أيضًا لجداول اتساق الشخصيات وملفات الصوت وكشف المفارقات الزمنية وحفظ النصوص إلى Google Drive."
+description_ms: "Cipta skrip filem profesional untuk penjanaan video AI menggunakan Peranan konsistensi dan pengetahuan sinematografi. Gunakan apabila pengguna mahu menulis skrip filem, mencipta latar cerita dengan Peranan, menjana gesaan imej untuk alat video AI (Midjourney, Sora, Veo) atau memerlukan bimbingan sinematografi (sudut kamera, pencahayaan, penggredan warna). Juga berguna untuk jadual konsistensi watak, profil suara, pengesanan anakronisme dan menyimpan skrip ke Google Drive."
+description_vi: "Tạo kịch bản điện ảnh chuyên nghiệp cho tạo video AI bằng cách sử dụng tính nhất quán Vai trò và kiến thức quay phim. Dùng khi người dùng muốn viết kịch bản điện ảnh, tạo bối cảnh câu chuyện bằng Vai trò, tạo gợi ý hình ảnh cho công cụ video AI (Midjourney, Sora, Veo) hoặc cần hướng dẫn quay phim (góc máy, ánh sáng, phân loại màu). Cũng dùng cho bảng nhất quán nhân vật, hồ sơ giọng nói, phát hiện lỗi thời đại và lưu kịch bản vào Google Drive."
 metadata:
   openclaw:
     emoji: "🎬"

@@ -2,6 +2,10 @@
 name: knowledge-base-collector
 description: |
   从URL（web/X/微信）和截图中收集并整理个人知识库。当用户说他们想要保存 URL、提取链接、将内容存档到知识库、标记/分类笔记、存储屏幕截图或在 Telegram 中搜索他们保存的知识时使用。当云获取被阻止时，通过连接的 macOS 节点支持微信。
+description_en: "Collect and organize a personal knowledge base from URL (web/X/WeChat) and screenshots. Use when the user says they want to save URL, extract links, archive content to the knowledge base, tag/categorize notes, store screenshots, or search their saved knowledge in Telegram. Supports WeChat via a connected macOS node when cloud fetching is blocked."
+description_ar: "جمع وتنظيم قاعدة المعرفة الشخصية من URL (web/X/WeChat) ولقطات الشاشة. يُستخدم عندما يقول المستخدم إنه يريد حفظ URL، استخراج الروابط، أرشفة المحتوى في قاعدة المعرفة، وسم/تصنيف الملاحظات، تخزين لقطات الشاشة أو البحث في Telegram عن المعرفة المحفوظة. يدعم WeChat عبر عقدة macOS المتصلة عندما يكون الجلب السحابي محظورًا."
+description_ms: "Kumpul dan susun pangkalan pengetahuan peribadi daripada URL (web/X/WeChat) dan tangkapan skrin. Gunakan apabila pengguna menyatakan mereka mahu menyimpan URL, mengekstrak pautan, mengarkib kandungan ke pangkalan pengetahuan, menanda/mengelaskan nota, menyimpan tangkapan skrin atau mencari pengetahuan tersimpan mereka dalam Telegram. Apabila pengambilan awan disekat, sokong WeChat melalui nod macOS yang disambungkan."
+description_vi: "Thu thập và sắp xếp cơ sở tri thức cá nhân từ URL (web/X/WeChat) và ảnh chụp màn hình. Sử dụng khi người dùng nói họ muốn lưu URL, trích xuất liên kết, lưu trữ nội dung vào cơ sở tri thức, gắn thẻ/phân loại ghi chú, lưu ảnh chụp màn hình hoặc tìm kiếm tri thức đã lưu trong Telegram. Hỗ trợ WeChat qua các nút macOS được kết nối khi việc truy xuất đám mây bị chặn."
 
 ---
 

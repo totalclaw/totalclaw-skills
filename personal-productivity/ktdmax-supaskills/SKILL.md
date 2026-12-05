@@ -1,6 +1,10 @@
 ---
 name: supaskills
 description: 从 SupaSkills.ai 搜索并加载 1,000 多种经过质量评分的专家技能
+description_en: "Search and load over 1,000 quality-rated expert skills from SupaSkills.ai"
+description_ar: "البحث عن أكثر من 1,000 مهارة خبراء مقيّمة بالجودة وتحميلها من SupaSkills.ai"
+description_ms: "Cari dan muatkan lebih 1,000 kemahiran pakar yang dinilai kualitinya daripada SupaSkills.ai"
+description_vi: "Tìm kiếm và tải hơn 1.000 Kỹ năng được chấm điểm chất lượng từ SupaSkills.ai"
 user-invocable: true
 env:
   - SUPASKILLS_API_KEY

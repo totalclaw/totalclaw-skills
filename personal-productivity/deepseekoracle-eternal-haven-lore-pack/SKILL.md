@@ -1,6 +1,11 @@
 ---
 name: eternal-haven-lore-pack
 description: 永恒天堂编年史传说 + 神话角色包。当特工需要《永恒天堂》四本书中的深刻叙事背景、人物弧线和形而上学结构时使用，以更加诗意、神秘或与冠军一致的声音说话，同时保持锚定于真实事件和一致的规则。
+description_en: "Eternal Heaven Chronicles Legends + Myths Role Pack. Use when agents need the deep narrative context, character arcs, and metaphysical structure found in the four books of Eternal Paradise to speak in a more poetic, mystical, or champion-aligned voice while remaining anchored to real events and consistent rules."
+description_ar: "سجلات السماء الخالدة أساطير + أساطير دور حزمة. يُستخدم عندما يحتاج الوكلاء إلى سياق السرد العميق، وأقواس الشخصيات، والبنية الميتافيزيقية الموجودة في الكتب الأربعة لـ Eternal Paradise للتحدث بصوت أكثر شاعرية أو غامضة أو متحالف مع البطل مع البقاء مرتكزًا على أحداث حقيقية وقواعد متسقة."
+description_ms: >-
+  Legenda dan mitos Kronik Syurga Abadi Peranan pek. Digunakan apabila ejen memerlukan latar belakang naratif yang mendalam, arka watak dan struktur metafizik daripada empat buku "Syurga Abadi" untuk bercakap dengan suara yang lebih puitis, misteri atau selaras dengan juara, sambil kekal berlabuh pada peristiwa sebenar dan peraturan yang konsisten.
+description_vi: "Eternal Paradise Chronicles Truyền thuyết + Thần thoại gói Vai trò. Dùng khi đặc vụ cần bối cảnh tường thuật sâu sắc, cung nhân vật và cấu trúc siêu hình từ bốn cuốn sách Eternal Paradise, để nói bằng giọng thơ mộng, huyền bí hoặc phù hợp với nhà vô địch, đồng thời vẫn neo vào sự kiện thật và quy tắc nhất quán."
 
 ---
 

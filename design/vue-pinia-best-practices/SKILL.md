@@ -1,6 +1,10 @@
 ---
 name: vue-pinia-best-practices
 description: Pinia 商店、状态管理模式、商店设置以及商店的反应性。
+description_en: "Pinia stores, state management patterns, store setup, and store reactivity."
+description_ar: "متاجر Pinia وأنماط إدارة الحالة وإعداد المتجر وتفاعلية المتجر."
+description_ms: "Kedai Pinia, corak pengurusan keadaan, kedai Tetapan dan kereaktifan kedai."
+description_vi: "Pinia store, mô hình quản lý trạng thái, Cài đặt store và tính phản ứng của store."
 version: 1.0.0
 license: MIT
 author: github.com/vuejs-ai

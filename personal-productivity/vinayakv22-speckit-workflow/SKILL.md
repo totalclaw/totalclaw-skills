@@ -1,6 +1,10 @@
 ---
 name: speckit-workflow
 description: 适用于 OpenClaw 的完整规范驱动开发 (SDD) 协调器。初始化 SpecKit 并管理整个工程生命周期。
+description_en: "Complete specification-driven development (SDD) coordinator for OpenClaw. Initialize SpecKit and manage the entire project life cycle."
+description_ar: "منسق التطوير الكامل المعتمد على المواصفات (SDD) لـ OpenClaw. قم بتهيئة SpecKit وإدارة دورة حياة المشروع بأكملها."
+description_ms: "Penyelaras pembangunan dipacu spesifikasi (SDD) lengkap untuk OpenClaw. Mulakan SpecKit dan urus keseluruhan kitaran hayat kejuruteraan."
+description_vi: "Điều phối viên phát triển theo đặc tả (SDD) hoàn chỉnh cho OpenClaw. Khởi tạo SpecKit và quản lý toàn bộ vòng đời kỹ thuật."
 compatibility: Requires OpenClaw and a project repository
 metadata:
   author: vinayak

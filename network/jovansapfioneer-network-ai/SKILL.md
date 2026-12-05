@@ -2,6 +2,10 @@
 name: Network-AI
 description: |
   Python 编排技能：通过黑板文件、权限门控和令牌预算脚本实现本地多代理工作流程。所有执行都是本地的——无需网络调用，无需 Node.js。 TypeScript/Node.js 功能（HMAC 令牌、AES-256、MCP 服务器、14 个适配器、CLI）位于单独的配套 npm 包 (npm install -g network-ai) 中，并且不属于此技能包的一部分。
+description_en: "Python orchestration skill: local multi-agent workflows via blackboard files, permission gating, and token budget scripts. All execution is local—no network calls, no Node.js. TypeScript/Node.js features (HMAC tokens, AES-256, MCP server, 14 adapters, CLI) live in a separate companion npm package (npm install -g network-ai) and are not part of this skill package."
+description_ar: "مهارة تنسيق Python: تنفيذ سير عمل محلي متعدد الوكلاء عبر ملفات السبورة وبوابات الأذونات ونصوص ميزانية الرموز. كل التنفيذ محلي — لا استدعاءات شبكة، ولا Node.js. ميزات TypeScript/Node.js (رموز HMAC، AES-256، خادم MCP، 14 محولًا، CLI) موجودة في حزمة npm مرافقة منفصلة (npm install -g network-ai) وليست جزءًا من حزمة هذه المهارة."
+description_ms: "Kemahiran orkestrasi Python: aliran kerja berbilang ejen tempatan melalui fail papan hitam, kawalan kebenaran dan skrip belanjawan token. Semua pelaksanaan adalah tempatan—tiada panggilan rangkaian, tiada Node.js. Ciri TypeScript/Node.js (token HMAC, AES-256, pelayan MCP, 14 penyesuai, CLI) terletak dalam pakej npm pendamping berasingan (npm install -g network-ai) dan bukan sebahagian daripada pakej kemahiran ini."
+description_vi: "Python orchestration Kỹ năng: local multi-agent Quy trình via blackboard files, permission gating, and token budget scripts. All execution is local — no network calls, no Node.js. TypeScript/Node.js features (HMAC tokens, AES-256, MCP server, 14 adapters, CLI) live in a separate companion npm package (npm install -g network-ai) and are not part of this Kỹ năng package."
 metadata:
   openclaw:
     emoji: "\U0001F41D"

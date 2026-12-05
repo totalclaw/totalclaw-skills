@@ -1,6 +1,10 @@
 ---
 name: monad-wordle
 description: 使用 $WORDLE 代币在 Monad 区块链上玩 5 个字母的 Wordle 游戏。开始游戏、提交猜测并通过 HTTP API 检索游戏状态。
+description_en: "Play the 5-letter Wordle game on the Monad blockchain using $WORDLE tokens. Start a game, submit a guess, and retrieve the game state via HTTP API."
+description_ar: "العب لعبة Wordle المكونة من 5 أحرف على Monad blockchain باستخدام رموز $WORDLE. ابدأ لعبة، وأرسل تخمينًا، واسترجع حالة اللعبة عبر HTTP API."
+description_ms: "Main permainan Wordle 5 huruf pada blockchain Monad menggunakan token $WORDLE. Mulakan permainan, hantar tekaan dan dapatkan status permainan melalui HTTP API."
+description_vi: "Chơi trò Wordle 5 chữ cái trên blockchain Monad bằng token $WORDLE. Bắt đầu trò chơi, gửi dự đoán và truy xuất trạng thái trò chơi qua HTTP API."
 license: MIT
 metadata:
   author: Hussein Rasti

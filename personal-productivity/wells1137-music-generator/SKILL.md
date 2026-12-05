@@ -1,6 +1,10 @@
 ---
 name: music-generator
 description: 根据结构化的作曲计划生成音乐。在设计提示或计划后，使用此技能来执行音乐生成。它验证输出质量并在失败时重试。
+description_en: "Generate music based on a structured composition plan. Use this Skill to perform music generation after designing a prompt or plan. It verifies the output quality and retries on failure."
+description_ar: "قم بإنشاء موسيقى بناءً على خطة تكوين منظمة. استخدم هذا مهارة لإنشاء الموسيقى بعد تصميم موجه أو خطة. فهو يتحقق من جودة الإخراج ويعيد المحاولة عند الفشل."
+description_ms: "Jana muzik berdasarkan pelan gubahan berstruktur. Selepas reka bentuk gesaan atau pelan, gunakan Kemahiran ini untuk melaksanakan penjanaan muzik. Ia mengesahkan kualiti output dan mencuba semula jika gagal."
+description_vi: "Tạo nhạc theo kế hoạch sáng tác có cấu trúc. Sau khi thiết kế gợi ý hoặc kế hoạch, dùng Kỹ năng này để thực thi tạo nhạc. Nó xác thực chất lượng đầu ra và thử lại khi thất bại."
 version: 1.0.0
 metadata:
   openclaw:

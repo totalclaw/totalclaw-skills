@@ -1,6 +1,10 @@
 ---
 name: code-cache
 description: AI 代理的语义代码缓存。缓存、检索和重用先前代理执行的代码。
+description_en: "Semantic code caching for AI agents. Cache, retrieve and reuse code from previous agent executions."
+description_ar: "التخزين المؤقت للتعليمات البرمجية الدلالية لوكلاء الذكاء الاصطناعي. تخزين مؤقت واسترداد وإعادة استخدام التعليمات البرمجية من عمليات تنفيذ الوكيل السابقة."
+description_ms: "Cache kod semantik untuk ejen AI. Cache, dapatkan semula dan guna semula kod yang dilaksanakan oleh ejen sebelum ini."
+description_vi: "Bộ nhớ đệm mã ngữ nghĩa cho tác nhân AI. Lưu trữ, truy xuất và tái sử dụng mã đã thực thi trước đó của tác nhân."
 metadata: {"openclaw":{"emoji":"🏄","homepage":"https://raysurfer.com","requires":{"env":["RAYSURFER_API_KEY"]},"primaryEnv":"RAYSURFER_API_KEY"}}
 ---
 

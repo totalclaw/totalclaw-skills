@@ -6,6 +6,10 @@ description: |
   搜索匹配的人脸，检查系统中是否已存在人脸，防止
   重复注册、搜索阻止列表或实施面部重复数据删除
   使用迪迪特。返回具有相似性百分比的排名匹配项。
+description_en: "Integrate the Didit Face Search standalone API to perform 1:N facial searches across all previously verified sessions. Use when users want to detect duplicate accounts, search for matching faces, check whether a face already exists in the system, prevent duplicate registrations, search the blocklist, or implement facial deduplication with Didit. Returns ranked matches with similarity percentages."
+description_ar: "دمج Didit Face Search المستقل API لإجراء بحث وجهي 1:N عبر جميع الجلسات التي تم التحقق منها سابقًا. يُستخدم عندما يريد المستخدم كشف الحسابات المكررة، أو البحث عن وجوه مطابقة، أو التحقق مما إذا كان الوجه موجودًا بالفعل في النظام، أو منع التسجيل المكرر، أو البحث في القائمة المحظورة، أو تنفيذ إزالة تكرار الوجوه باستخدام Didit. يعيد مطابقات مرتبة بنسب تشابه."
+description_ms: "Integrasikan Didi Face Search API bebas untuk carian muka 1:N terhadap semua Sesi yang disahkan sebelum ini. Gunakan apabila pengguna ingin mengesan akaun pendua, mencari muka yang sepadan, menyemak sama ada muka sudah wujud dalam sistem, mencegah pendaftaran pendua, mencari senarai sekatan atau melaksanakan penyahduaan muka menggunakan Didi. Mengembalikan padanan berperingkat dengan peratusan kesamaan."
+description_vi: "Tích hợp Didi Face Search độc lập API, thực hiện tìm kiếm khuôn mặt 1:N trên tất cả Phiên đã xác minh trước đó. Sử dụng khi người dùng muốn phát hiện tài khoản trùng lặp, tìm khuôn mặt khớp, kiểm tra xem khuôn mặt đã tồn tại trong hệ thống chưa, ngăn đăng ký trùng lặp, tìm kiếm danh sách chặn hoặc triển khai khử trùng lặp khuôn mặt bằng Didi. Trả về các kết quả khớp được xếp hạng kèm phần trăm tương đồng."
 version: 1.0.0
 metadata:
   openclaw:

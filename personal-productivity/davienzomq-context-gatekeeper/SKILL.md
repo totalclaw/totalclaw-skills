@@ -1,6 +1,10 @@
 ---
 name: context-gatekeeper
 description: 通过总结最近的交流、显示待处理的操作以及在调用模型之前为每个回合提供简洁的简报，保持对话令牌友好。每当您需要修剪臃肿的线程或保持下一个提示精简时，请触发此技能。
+description_en: "Keep Chat token-friendly by summarizing recent communications, showing pending actions, and providing a concise briefing for each turn before calling the model. Fire this Skill whenever you need to trim bloated threads or keep the next tip lean."
+description_ar: "حافظ على المحادثة سهل الاستخدام للرمز المميز من خلال تلخيص الاتصالات الأخيرة وإظهار الإجراءات المعلقة وتوفير ملخص موجز لكل دورة قبل استدعاء النموذج. أطلق هذا مهارة عندما تحتاج إلى قص الخيوط المتضخمة أو إبقاء الطرف التالي مائلاً."
+description_ms: "Kekalkan Sembang mesra token dengan meringkaskan komunikasi terkini, memaparkan tindakan tertunda dan memberikan taklimat ringkas untuk setiap pusingan sebelum memanggil model. Cetusan ini apabila anda perlu memangkas benang yang membengkak atau memastikan gesaan seterusnya ringkas."
+description_vi: "Giữ thân thiện với token Trò chuyện bằng cách tóm tắt các trao đổi gần đây, hiển thị hành động đang chờ xử lý và cung cấp bản tóm tắt ngắn gọn cho mỗi lượt trước khi gọi mô hình. Kích hoạt Kỹ năng này mỗi khi bạn cần cắt tỉa luồng cồng kềnh hoặc giữ prompt tiếp theo gọn gàng."
 author: Davi Marques
 ---
 

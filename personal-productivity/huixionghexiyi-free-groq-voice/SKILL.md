@@ -1,6 +1,10 @@
 ---
 name: free-groq-voice
 description: 使用 Groq 的免费 Whisper API 进行免费语音识别。免费将 50 多种语言的音频消息转录为文本。非常适合语音到文本自动化、会议转录和辅助功能。需要免费的 Groq API 密钥。
+description_en: "Use Groq's free Whisper API for free speech recognition. Transcribe audio messages to text in 50+ languages ​​for free. Ideal for speech-to-text automation, meeting transcription, and accessibility. Requires free Groq API key."
+description_ar: "استخدم Whisper المجاني الخاص بـ Groq API للتعرف على الكلام مجانًا. قم بنسخ الرسائل الصوتية إلى نص بأكثر من 50 لغة مجانًا. مثالية لأتمتة تحويل الكلام إلى نص، ونسخ الاجتماعات، وإمكانية الوصول. يتطلب مفتاح Groq API المجاني."
+description_ms: "Gunakan API Whisper percuma Groq untuk pengecaman pertuturan percuma. Transkripsikan mesej audio dalam lebih 50 bahasa ke teks secara percuma. Sangat sesuai untuk automasi pertuturan-ke-teks, transkripsi mesyuarat dan kebolehcapaian. Memerlukan API kunci Groq percuma."
+description_vi: "Nhận dạng giọng nói miễn phí bằng API Whisper miễn phí của Groq. Phiên âm tin nhắn âm thanh sang văn bản miễn phí bằng hơn 50 ngôn ngữ. Lý tưởng cho tự động hóa giọng nói sang văn bản, phiên âm cuộc họp và trợ năng. Cần khóa API Groq miễn phí."
 
 ---
 

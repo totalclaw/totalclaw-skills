@@ -1,6 +1,10 @@
 ---
 name: odoo
 description: 适用于 OpenClaw 的全功能 Odoo 17/18/19 ERP 连接器 — 销售、CRM、采购、库存、项目、HR、车队、制造（80 多种操作、TypeScript 插件、XML-RPC 集成）。
+description_en: "Full-featured Odoo 17/18/19 ERP connector for OpenClaw - Sales, CRM, Procurement, Inventory, Projects, HR, Fleet, Manufacturing (80+ operations, TypeScript plugin, XML-RPC integration)."
+description_ar: "موصل Odoo 17/18/19 ERP كامل المواصفات لـ OpenClaw - المبيعات، وإدارة علاقات العملاء، والمشتريات، والمخزون، والمشاريع، والموارد البشرية، والأسطول، والتصنيع (+80 عملية، وملحق TypeScript الإضافي، وتكامل XML-RPC)."
+description_ms: "Penyambung Odoo 17/18/19 ERP serba lengkap untuk OpenClaw — jualan, CRM, perolehan, inventori, projek, HR, armada, pembuatan (lebih 80 operasi, pemalam TypeScript, integrasi XML-RPC)."
+description_vi: "Trình kết nối ERP Odoo 17/18/19 đầy đủ tính năng cho OpenClaw — bán hàng, CRM, mua hàng, kho, dự án, HR, đội xe, sản xuất (hơn 80 thao tác, plugin TypeScript, tích hợp XML-RPC)."
 repository: https://github.com/tuanle96/openclaw-odoo
 ---
 

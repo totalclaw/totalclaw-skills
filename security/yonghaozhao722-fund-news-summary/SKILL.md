@@ -1,6 +1,10 @@
 ---
 name: fund-news-summary
 description: "自动收集并汇总美国、欧洲、日本股市、黄金、预测市场的最新核心新闻。当用户询问基金新闻、市场更新、投资研究或每日财务摘要时使用。也通过 cron 作业在北京时间每天 11:00 自动触发。"
+description_en: "Automatically collect and summarize the latest core news on US, European, Japanese stock markets, gold, and prediction markets. Used when users ask for fund news, market updates, investment research or daily financial summaries. It is also automatically triggered every day at 11:00 Beijing time through the cron job."
+description_ar: "قم تلقائيًا بجمع وتلخيص آخر الأخبار الأساسية في أسواق الأسهم الأمريكية والأوروبية واليابانية وأسواق الذهب والتنبؤ. يتم استخدامه عندما يطلب المستخدمون أخبار الصندوق أو تحديثات السوق أو أبحاث الاستثمار أو الملخصات المالية اليومية. يتم أيضًا تشغيله تلقائيًا كل يوم في الساعة 11:00 بتوقيت بكين من خلال مهمة cron."
+description_ms: "Kumpul dan ringkaskan berita teras terkini pasaran saham AS, Eropah dan Jepun, emas serta pasaran ramalan secara automatik. Gunakan apabila pengguna bertanya tentang berita dana, kemas kini pasaran, penyelidikan pelaburan atau ringkasan kewangan harian. Juga dicetuskan secara automatik melalui tugas cron pada 11:00 waktu Beijing setiap hari."
+description_vi: "Tự động thu thập và tổng hợp tin tức cốt lõi mới nhất về thị trường chứng khoán Mỹ, châu Âu, Nhật Bản, vàng và thị trường dự đoán. Dùng khi người dùng hỏi về tin tức quỹ, cập nhật thị trường, nghiên cứu đầu tư hoặc tóm tắt tài chính hàng ngày. Cũng tự động kích hoạt qua tác vụ cron lúc 11:00 giờ Bắc Kinh hàng ngày."
 
 ---
 

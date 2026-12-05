@@ -1,6 +1,10 @@
 ---
 name: portfolio-watcher
 description: 监控股票/加密货币持有量、获取价格警报、跟踪投资组合表现
+description_en: "Monitor stock/crypto holdings, get price alerts, track portfolio performance"
+description_ar: "مراقبة مقتنيات الأسهم/التشفير، والحصول على تنبيهات الأسعار، وتتبع أداء المحفظة"
+description_ms: "Pantau pegangan saham/kripto, dapatkan amaran harga, jejak prestasi portfolio"
+description_vi: "Theo dõi lượng nắm giữ cổ phiếu/tiền mã hóa, nhận cảnh báo giá, theo dõi hiệu suất danh mục đầu tư"
 author: clawd-team
 version: 1.0.0
 triggers:

@@ -2,6 +2,13 @@
 name: nova-act-usability
 version: 1.0.5
 description: AI-orchestrated usability testing using Amazon Nova Act. The agent generates personas, runs tests to collect raw data, interprets responses to determine goal achievement, and generates HTML reports. Tests real user workflows (booking, checkout, posting) with safety guardrails. Use when asked to "test website usability", "run usability test", "generate usability report", "evaluate user experience", "test checkout flow", "test booking process", or "analyze website UX".
+description_zh: "使用 Amazon Nova Act 进行 AI 编排的可用性测试。智能体生成用户画像、运行测试以收集原始数据、解读响应以判断目标达成情况，并生成 HTML 报告。在安全护栏下测试真实用户工作流（预订、结账、发帖）。当被要求“测试网站可用性”“运行可用性测试”“生成可用性报告”“评估用户体验”“测试结账流程”“测试预订流程”或“分析网站 UX”时使用。"
+description_ar: >-
+  اختبار قابلية الاستخدام المنسّق بالذكاء الاصطناعي باستخدام Amazon Nova Act. يولّد الوكيل شخصيات، ويجري اختبارات لجمع البيانات الخام، ويفسّر الردود لتحديد تحقيق الهدف، ويولّد تقارير HTML. يختبر سير عمل المستخدمين الحقيقي (الحجز، الدفع، النشر) مع ضوابط أمان. استخدمه عند طلب "اختبار قابلية استخدام موقع"، "إجراء اختبار قابلية استخدام"، "توليد تقرير قابلية استخدام"، "تقييم تجربة المستخدم"، "اختبار تدفق الدفع"، "اختبار عملية الحجز"، أو "تحليل تجربة موقع".
+description_ms: >-
+  Ujian kebolehgunaan yang diorkestrasi AI menggunakan Amazon Nova Act. Ejen menjana persona, menjalankan ujian untuk mengumpul data mentah, mentafsir respons untuk menentukan pencapaian matlamat dan menjana laporan HTML. Menguji aliran kerja pengguna sebenar (tempahan, pembayaran, pengeposan) dengan pagar keselamatan. Gunakan apabila diminta untuk "uji kebolehgunaan laman web", "jalankan ujian kebolehgunaan", "jana laporan kebolehgunaan", "nilai pengalaman pengguna", "uji aliran pembayaran", "uji proses tempahan" atau "analisis UX laman web".
+description_vi: >-
+  Kiểm thử khả dụng do AI điều phối bằng Amazon Nova Act. Tác nhân tạo persona, chạy kiểm thử để thu dữ liệu thô, diễn giải phản hồi để xác định mức đạt mục tiêu và tạo báo cáo HTML. Kiểm thử quy trình người dùng thực (đặt chỗ, thanh toán, đăng bài) với rào chắn an toàn. Dùng khi được yêu cầu "kiểm thử khả dụng trang web", "chạy kiểm thử khả dụng", "tạo báo cáo khả dụng", "đánh giá trải nghiệm người dùng", "kiểm thử luồng thanh toán", "kiểm thử quy trình đặt chỗ" hoặc "phân tích UX trang web".
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: "stripe-integration-expert"
 description: Stripe 集成专家
+description_en: "Stripe integration expert"
+description_ar: "خبير تكامل Stripe"
+description_ms: "Pakar integrasi Stripe"
+description_vi: "Chuyên gia tích hợp Stripe"
 
 ---
 

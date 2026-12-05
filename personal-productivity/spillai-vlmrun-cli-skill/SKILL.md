@@ -2,6 +2,14 @@
 name: vlmrun-cli-skill
 description: |
   使用 VLM Run CLI (`vlmrun`) 与 Orion 视觉 AI 代理交互。使用自然语言处理图像、视频和文档。触发器：图像理解/生成、对象检测、OCR、视频摘要、文档提取、图像生成、视觉 AI 聊天、“生成图像/视频”、“分析此图像/视频”、“从中提取文本”、“总结此视频”、“处理此 PDF”。
+description_en: >-
+  Use VLM Run CLI (`vlmrun`) to interact with the Orion visual AI agent. Process images, videos, and documents using natural language. Triggers: image understanding/generation, object detection, OCR, video summarization, document extraction, image generation, visual AI chat, "generate image/video", "analyze this image/video", "extract text from this", "summarize this video", "process this PDF".
+description_ar: >-
+  استخدم VLM Run CLI (`vlmrun`) للتفاعل مع وكيل Orion للذكاء الاصطناعي البصري. عالج الصور والفيديو والمستندات باللغة الطبيعية. المحفزات: فهم/توليد الصور، كشف الكائنات، OCR، تلخيص الفيديو، استخراج المستندات، توليد الصور، محادثة الذكاء الاصطناعي البصري، "توليد صورة/فيديو"، "تحليل هذه الصورة/الفيديو"، "استخراج النص منها"، "تلخيص هذا الفيديو"، "معالجة هذا PDF".
+description_ms: >-
+  Gunakan VLM Run CLI (`vlmrun`) untuk berinteraksi dengan ejen AI visual Orion. Proses imej, video dan dokumen dengan bahasa semula jadi. Pencetus: pemahaman/penjanaan imej, pengesanan objek, OCR, ringkasan video, pengekstrakan dokumen, penjanaan imej, sembang AI visual, "jana imej/video", "analisis imej/video ini", "ekstrak teks daripadanya", "ringkaskan video ini", "proses PDF ini".
+description_vi: >-
+  Sử dụng VLM Run CLI (`vlmrun`) để tương tác với tác nhân AI thị giác Orion. Xử lý hình ảnh, video và tài liệu bằng ngôn ngữ tự nhiên. Kích hoạt: hiểu/tạo hình ảnh, phát hiện đối tượng, OCR, tóm tắt video, trích xuất tài liệu, tạo hình ảnh, trò chuyện AI thị giác, "tạo hình ảnh/video", "phân tích hình ảnh/video này", "trích xuất văn bản từ đó", "tóm tắt video này", "xử lý PDF này".
 
 ---
 

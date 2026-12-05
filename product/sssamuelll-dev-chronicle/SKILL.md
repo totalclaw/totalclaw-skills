@@ -1,6 +1,14 @@
 ---
 name: dev-chronicle
 description: 从 git 历史记录、会话记录和内存文件生成开发人员工作的叙述性编年史。当用户询问“我今天/本周做了什么”，想要工作总结、每日/每周记录、站立笔记或作品集叙述时使用。还会触发“编年史”、“开发日记”、“工作故事”、“回顾”或“站立”。
+description_en: >-
+  Generates a narrative chronicle of developer Employee's work from git history, Session records, and memory files. Use it when users ask "What did I do today/this week" and want work summaries, daily/weekly records, standing notes, or portfolio narratives. Also triggers "Chronicle", "Development Diary", "Work Story", "Retrospective" or "Stand Up".
+description_ar: >-
+  يُنشئ سجلًا سرديًا لأعمال المطور من سجل git، وسجلات الجلسات، وملفات الذاكرة. استخدمه عندما يسأل المستخدمون "ماذا فعلت اليوم/هذا الأسبوع" ويريدون ملخصات العمل، أو السجلات اليومية/الأسبوعية، أو ملاحظات الاجتماع اليومي، أو سرد المحفظة. يتم أيضًا تشغيل "Chronicle" أو "يوميات التطوير" أو "قصة العمل" أو "المراجعة" أو "الاجتماع اليومي".
+description_ms: >-
+  Jana kronik naratif kerja pembangun daripada sejarah git, rekod Sesi dan fail memori. Gunakan apabila pengguna bertanya "apa yang saya buat hari ini/minggu ini", mahukan ringkasan kerja, rekod harian/mingguan, nota berdiri atau naratif portfolio. Juga dicetuskan oleh "kronik", "diari pembangun", "kisah kerja", "semakan semula" atau "berdiri".
+description_vi: >-
+  Tạo biên niên sử tường thuật về công việc của nhà phát triển từ lịch sử git, bản ghi Phiên và tệp bộ nhớ. Dùng khi người dùng hỏi "hôm nay/tuần này tôi đã làm gì", muốn tóm tắt công việc, bản ghi hàng ngày/hàng tuần, ghi chú đứng hoặc tường thuật hồ sơ. Cũng kích hoạt với "biên niên sử", "nhật ký phát triển", "câu chuyện công việc", "hồi tưởng" hoặc "đứng".
 
 ---
 

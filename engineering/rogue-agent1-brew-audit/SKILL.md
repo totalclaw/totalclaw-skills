@@ -2,6 +2,10 @@
 name: brew-audit
 version: 1.0.0
 description: 审核 Homebrew 安装 — 过时的软件包、清理机会和运行状况检查。当询问 macOS 上的 brew 更新、系统维护或软件包运行状况时使用。
+description_en: "Audit Homebrew installations—outdated packages, cleanup opportunities, and health checks. Used when asking about brew updates, system maintenance, or package health on macOS."
+description_ar: "تدقيق عمليات تثبيت Homebrew - الحزم القديمة وفرص التنظيف والفحوصات الصحية. يُستخدم عند السؤال عن تحديثات التحضير أو صيانة النظام أو سلامة الحزمة على macOS."
+description_ms: "Semak pemasangan Homebrew — pakej lapuk, peluang pembersihan dan pemeriksaan kesihatan. Gunakan apabila bertanya tentang kemas kini brew, penyelenggaraan sistem atau kesihatan pakej pada macOS."
+description_vi: "Xét duyệt cài đặt Homebrew — gói lỗi thời, cơ hội dọn dẹp và kiểm tra tình trạng hoạt động. Dùng khi hỏi về cập nhật brew, bảo trì hệ thống hoặc tình trạng gói trên macOS."
 metadata: {"clawdbot":{"emoji":"🍺","homepage":"https://brew.sh","requires":{"bins":["brew"],"os":["darwin"]}}}
 ---
 

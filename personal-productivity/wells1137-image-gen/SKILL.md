@@ -1,6 +1,10 @@
 ---
 name: image-gen
 description: 使用多种 AI 模型生成图像 - Midjourney（来自 Legnext.ai）、Flux、Nano Banana Pro（Gemini）、Ideogram、Recraft 等（来自 fal.ai）。根据用例智能路由到最佳模型。
+description_en: "Generate images using multiple AI models - Midjourney (from Legnext.ai), Flux, Nano Banana Pro (Gemini), Ideogram, Recraft and more (from fal.ai). Intelligent routing to the best model based on use case."
+description_ar: "قم بإنشاء صور باستخدام نماذج الذكاء الاصطناعي المتعددة - Midjourney (من Legnext.ai)، وFlux، وNano Banana Pro (Gemini)، وIdeogram، وRecraft والمزيد (من fal.ai). التوجيه الذكي لأفضل نموذج بناءً على حالة الاستخدام."
+description_ms: "Jana imej menggunakan pelbagai model AI - Midjourney (daripada Legnext.ai), Flux, Nano Banana Pro (Gemini), Ideogram, Recraft dan lain-lain (daripada fal.ai). Halakan secara pintar kepada model terbaik berdasarkan kes penggunaan."
+description_vi: "Tạo hình ảnh bằng nhiều mô hình AI - Midjourney (từ Legnext.ai), Flux, Nano Banana Pro (Gemini), Ideogram, Recraft, v.v. (từ fal.ai). Định tuyến thông minh đến mô hình tốt nhất dựa trên trường hợp sử dụng."
 homepage: https://legnext.ai
 metadata: {"openclaw":{"emoji":"🎨","primaryEnv":"FAL_KEY","requires":{"env":["FAL_KEY","LEGNEXT_KEY"]},"install":[{"id":"node","kind":"node","package":"@fal-ai/client","label":"Install fal.ai client (npm)"}]}}
 ---

@@ -2,6 +2,10 @@
 name: calmly
 description: |
   使用 EventKit 从命令行管理 macOS 日历事件。在没有 AppleScript 对话框或 UI 提示的 macOS 上创建、列出或查看日历事件时使用。支持全天事件、多日事件和定时事件。适用于 iCloud、本地和 CalDAV 日历。
+description_en: "Manage macOS calendar events from the command line with EventKit. Use when creating, listing, or viewing calendar events on macOS without AppleScript dialogs or UI prompts. Supports all-day events, multi-day events, and timed events. Works with iCloud, local, and CalDAV calendars."
+description_ar: "استخدم EventKit لإدارة أحداث تقويم macOS من سطر الأوامر. استخدمه عند إنشاء أحداث التقويم أو سردها أو عرضها على macOS دون مربعات حوار AppleScript أو مطالبات واجهة المستخدم. يدعم الأحداث طوال اليوم، والأحداث متعددة الأيام، والأحداث الموقوتة. يعمل مع تقاويم iCloud والمحلية وCalDAV."
+description_ms: "Urus acara kalendar macOS daripada baris arahan menggunakan EventKit. Gunakan apabila mencipta, menyenaraikan atau melihat acara kalendar pada macOS tanpa kotak Sembang AppleScript atau gesaan UI. Menyokong acara seharian, berbilang hari dan acara berjadual. Serasi dengan kalendar iCloud, setempat dan CalDAV."
+description_vi: "Quản lý sự kiện lịch macOS từ dòng lệnh bằng EventKit. Dùng khi tạo, liệt kê hoặc xem sự kiện lịch trên macOS mà không cần hộp thoại AppleScript Trò chuyện hay lời nhắc UI. Hỗ trợ sự kiện cả ngày, nhiều ngày và sự kiện có giờ. Phù hợp với lịch iCloud, cục bộ và CalDAV."
 metadata:
   openclaw:
     emoji: "📅"

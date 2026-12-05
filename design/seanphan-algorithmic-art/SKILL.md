@@ -1,6 +1,10 @@
 ---
 name: algorithmic-art
 description: 使用具有种子随机性和交互式参数探索的 p5.js 创建算法艺术。当用户请求使用代码、生成艺术、算法艺术、流场或粒子系统创建艺术时，请使用此选项。创建原创的算法艺术而不是复制现有艺术家的作品，以避免侵犯版权。
+description_en: "Create algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this option when the user requests art created using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying the work of existing artists to avoid copyright infringement."
+description_ar: "قم بإنشاء فن خوارزمي باستخدام p5.js مع العشوائية المصنفة واستكشاف المعلمات التفاعلية. استخدم هذا الخيار عندما يطلب المستخدم عملاً فنيًا تم إنشاؤه باستخدام التعليمات البرمجية أو الفن التوليدي أو الفن الخوارزمي أو حقول التدفق أو أنظمة الجسيمات. قم بإنشاء فن خوارزمي أصلي بدلاً من نسخ أعمال الفنانين الحاليين لتجنب انتهاك حقوق الطبع والنشر."
+description_ms: "Cipta seni algoritma menggunakan p5.js dengan rawak benih dan penerokaan parameter interaktif. Gunakan ini apabila pengguna meminta untuk mencipta seni menggunakan kod, seni generatif, seni algoritma, medan aliran atau sistem zarah. Cipta seni algoritma asli dan bukan meniru karya artis sedia ada untuk mengelakkan pelanggaran hak cipta."
+description_vi: "Tạo nghệ thuật thuật toán bằng p5.js với tính ngẫu nhiên có hạt giống và khám phá tham số tương tác. Dùng khi người dùng yêu cầu tạo nghệ thuật bằng mã, nghệ thuật tạo sinh, nghệ thuật thuật toán, trường dòng chảy hoặc hệ hạt. Tạo nghệ thuật thuật toán nguyên bản thay vì sao chép tác phẩm của nghệ sĩ hiện có để tránh vi phạm bản quyền."
 license: Complete terms in LICENSE.txt
 ---
 

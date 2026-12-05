@@ -2,6 +2,10 @@
 name: skillguard
 version: 1.0.0
 description: 用于 OpenClaw 技能的人工智能安全扫描仪。在安装前扫描技能文件是否存在凭据盗窃、数据泄露、反向 shell、混淆和其他威胁。
+description_en: "Artificial intelligence security scanner for OpenClaw Skill. Scan Skill files for credential theft, data leakage, reverse shells, obfuscation, and other threats before installation."
+description_ar: "الماسح الضوئي الأمني للذكاء الاصطناعي لـ OpenClaw مهارة. قم بفحص ملفات مهارة بحثًا عن سرقة بيانات الاعتماد، وتسرب البيانات، والصدف العكسي، والتشويش، والتهديدات الأخرى قبل التثبيت."
+description_ms: "Pengimbas keselamatan AI untuk Kemahiran OpenClaw. Imbas fail Kemahiran sebelum pemasangan untuk kecurian kelayakan, kebocoran data, shell songsang, pengaburan dan ancaman lain."
+description_vi: "Trình quét an toàn AI dành cho OpenClaw Kỹ năng. Quét tệp Kỹ năng trước khi cài đặt để phát hiện đánh cắp thông tin xác thực, rò rỉ dữ liệu, reverse shell, làm rối mã và các mối đe dọa khác."
 metadata:
   {
     "openclaw": {

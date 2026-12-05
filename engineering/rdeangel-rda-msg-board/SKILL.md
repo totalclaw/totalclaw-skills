@@ -1,6 +1,10 @@
 ---
 name: rda-msg-board
 description: 通过 HTTP/JSON 向 RDA MSG Board 发送滚动文本消息。用于物理 LED 矩阵上的通知、警报或状态更新。
+description_en: "Send a rolling text message to the RDA MSG Board via HTTP/JSON. For notifications, alerts or status updates on the physical LED matrix."
+description_ar: "أرسل رسالة نصية متجددة إلى لوحة RDA MSG عبر HTTP/JSON. للإخطارات أو التنبيهات أو تحديثات الحالة على مصفوفة LED الفعلية."
+description_ms: "Hantar mesej teks bergulir ke RDA MSG Board melalui HTTP/JSON. Untuk pemberitahuan, amaran atau kemas kini status pada matriks LED fizikal."
+description_vi: "Gửi tin nhắn văn bản cuộn đến RDA MSG Board qua HTTP/JSON. Dùng cho thông báo, cảnh báo hoặc cập nhật trạng thái trên ma trận LED vật lý."
 metadata:
   {
     "openclaw":

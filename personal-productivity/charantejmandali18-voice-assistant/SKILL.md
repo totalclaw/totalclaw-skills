@@ -2,6 +2,10 @@
 name: voice-assistant
 description: |
   OpenClaw 的实时语音助手。通过可配置的 STT（Deepgram 或 ElevenLabs）将麦克风音频传输到您的 OpenClaw 代理，然后通过可配置的 TTS（Deepgram Aura 或 ElevenLabs）说出响应。首次播放音频的时间不到 2 秒，每个阶段都有完整的流媒体播放。
+description_en: "Real-time voice assistant for OpenClaw. Streams microphone audio to your OpenClaw agent via configurable STT (Deepgram or ElevenLabs), then speaks responses via configurable TTS (Deepgram Aura or ElevenLabs). Time to first audio under 2 seconds, with full streaming at every stage."
+description_ar: "مساعد صوتي فوري لـ OpenClaw. بث صوت الميكروفون إلى وكيل OpenClaw عبر STT قابل للتهيئة (Deepgram أو ElevenLabs)، ثم نطق الرد عبر TTS قابل للتهيئة (Deepgram Aura أو ElevenLabs). زمن أول تشغيل للصوت أقل من ثانيتين، مع بث كامل في كل مرحلة."
+description_ms: "Pembantu suara masa nyata untuk OpenClaw. Strim audio mikrofon ke ejen OpenClaw anda melalui STT boleh konfigurasi (Deepgram atau ElevenLabs), kemudian sebut respons melalui TTS boleh konfigurasi (Deepgram Aura atau ElevenLabs). Masa ke audio pertama kurang daripada 2 saat, dengan strim penuh pada setiap peringkat."
+description_vi: "Trợ lý giọng nói thời gian thực cho OpenClaw. Truyền âm thanh micrô đến tác nhân OpenClaw của bạn thông qua STT có thể cấu hình (Deepgram hoặc ElevenLabs), sau đó phát âm phản hồi thông qua TTS có thể cấu hình (Deepgram Aura hoặc ElevenLabs). Thời gian phát âm thanh đầu tiên dưới 2 giây, phát trực tuyến đầy đủ ở mỗi giai đoạn."
 metadata:
   openclaw:
     emoji: "🎙️"

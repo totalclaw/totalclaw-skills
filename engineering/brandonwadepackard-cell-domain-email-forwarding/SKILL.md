@@ -2,6 +2,10 @@
 name: domain-email-forwarding
 description: |
   为自定义域设置电子邮件转发，以在您拥有但不主动用于电子邮件的域中接收验证码、密码重置和其他电子邮件。涵盖 GoDaddy、Namecheap、Cloudflare 电子邮件路由和 ImprovMX。在恢复链接到非活动域电子邮件的帐户、设置全部转发或将域电子邮件路由到 Gmail/Outlook（无需支付电子邮件托管费用）时使用。
+description_en: "Set up email forwarding for a custom domain to receive verification codes, password resets, and other emails at a domain you own but don't actively use for email. Covers GoDaddy, Namecheap, Cloudflare Email Routing, and ImprovMX. Use when recovering accounts linked to an inactive domain email, setting up catch-all forwarding, or routing domain email to Gmail/Outlook (without paying for email hosting)."
+description_ar: "إعداد إعادة توجيه البريد الإلكتروني لنطاق مخصص لاستقبال رموز التحقق وإعادة تعيين كلمة المرور ورسائل البريد الإلكتروني الأخرى في نطاق تملكه ولكن لا تستخدمه بنشاط للبريد الإلكتروني. يغطي GoDaddy وNamecheap وCloudflare Email Routing وImprovMX. يُستخدم عند استعادة حساب مرتبط ببريد إلكتروني لنطاق غير نشط، إعداد إعادة توجيه شاملة أو توجيه بريد النطاق إلى Gmail/Outlook (دون دفع تكاليف استضافة البريد الإلكتروني)."
+description_ms: "Konfigurasikan pemajuan e-mel untuk domain tersuai Tetapan untuk menerima kod pengesahan, set semula kata laluan dan e-mel lain dalam domain yang anda miliki tetapi tidak aktif digunakan untuk e-mel. Merangkumi GoDaddy, Namecheap, Cloudflare Email Routing dan ImprovMX. Gunakan apabila memulihkan akaun yang dipautkan kepada e-mel domain tidak aktif, memajukan semua Tetapan atau menghalakan e-mel domain ke Gmail/Outlook (tanpa membayar pengehosan e-mel)."
+description_vi: "Chuyển tiếp email cho miền tùy chỉnh Cài đặt để nhận mã xác minh, đặt lại mật khẩu và email khác tại miền bạn sở hữu nhưng không dùng chủ động cho email. Bao gồm GoDaddy, Namecheap, Cloudflare Email Routing và ImprovMX. Dùng khi khôi phục tài khoản gắn với email miền không hoạt động, chuyển tiếp toàn bộ Cài đặt hoặc định tuyến email miền đến Gmail/Outlook (không cần trả phí lưu trữ email)."
 
 ---
 

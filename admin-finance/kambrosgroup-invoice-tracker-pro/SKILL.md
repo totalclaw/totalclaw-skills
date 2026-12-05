@@ -1,6 +1,10 @@
 ---
 name: invoice-tracker
 description: 完整的自由计费工作流程 - 生成专业发票、跟踪付款状态、发送自动提醒以及核对付款。当您需要向客户开具账单、跟进逾期付款、整理财务记录或为自由职业收入准备税务文件时使用。
+description_en: "The Complete Free Billing Workflow Process - Generate professional invoices, track payment status, send automated reminders, and reconcile payments. Use it when you need to bill clients, follow up on overdue payments, organize financial records, or prepare tax documents for your freelance income."
+description_ar: "سير عمل كامل لفوترة العمل الحر - إنشاء فواتير احترافية وتتبع حالة الدفع وإرسال تذكيرات تلقائية وتسوية المدفوعات. استخدمه عندما تحتاج إلى إصدار فواتير للعملاء، أو متابعة الدفعات المتأخرة، أو تنظيم السجلات المالية، أو إعداد المستندات الضريبية لدخل عملك المستقل."
+description_ms: "Aliran kerja pengebilan bebas lengkap — jana invois profesional, jejak status pembayaran, hantar peringatan automatik dan sahkan pembayaran. Gunakan apabila anda perlu mengebil pelanggan, menyusuli pembayaran tertunggak, menyusun rekod kewangan atau menyediakan dokumen cukai untuk pendapatan kerja bebas."
+description_vi: "Quy trình thanh toán tự do hoàn chỉnh - tạo hóa đơn chuyên nghiệp, theo dõi trạng thái thanh toán, gửi nhắc nhở tự động và đối soát thanh toán. Dùng khi bạn cần xuất hóa đơn cho khách hàng, theo dõi thanh toán quá hạn, sắp xếp hồ sơ tài chính hoặc chuẩn bị tài liệu thuế cho thu nhập freelancer."
 
 ---
 

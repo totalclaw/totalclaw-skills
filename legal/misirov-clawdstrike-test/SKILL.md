@@ -1,6 +1,10 @@
 ---
 name: clawstrike
 description: OpenClaw 网关主机的安全审计和威胁模型。用于验证 OpenClaw 配置、暴露、技能/插件、文件系统卫生，并生成包含证据和修复的 OK/VULNERABLE 报告。
+description_en: "OpenClaw Security audit and threat model for gateway hosts. Used to verify OpenClaw configurations, exposures, Skill/plugins, file system hygiene, and generate OK/VULNERABLE reports with evidence and fixes."
+description_ar: "OpenClaw نموذج التدقيق الأمني والتهديد لمضيفي البوابة. يُستخدم للتحقق من تكوينات OpenClaw والتعرضات ومهارة/المكونات الإضافية ونظافة نظام الملفات وإنشاء تقارير OK/VULNERABLE مع الأدلة والإصلاحات."
+description_ms: "Audit keselamatan dan model ancaman hos gerbang OpenClaw. Digunakan untuk mengesahkan konfigurasi, pendedahan, Kemahiran/pemalam, kebersihan sistem fail OpenClaw, dan menjana laporan OK/VULNERABLE dengan bukti dan pembaikan."
+description_vi: "Kiểm toán bảo mật và mô hình mối đe dọa cho máy chủ gateway OpenClaw. Dùng để xác minh cấu hình, mức phơi nhiễm, Kỹ năng/plugin, vệ sinh hệ thống tệp của OpenClaw, và tạo báo cáo OK/VULNERABLE kèm bằng chứng và cách khắc phục."
 
 ---
 

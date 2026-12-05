@@ -1,6 +1,10 @@
 ---
 name: "senior-security"
 description: Security engineering toolkit for threat modeling, vulnerability analysis, secure architecture, and penetration testing. Includes STRIDE analysis, OWASP guidance, cryptography patterns, and security scanning tools. Use when the user asks about security reviews, threat analysis, vulnerability assessments, secure coding practices, security audits, attack surface analysis, CVE remediation, or security best practices.
+description_zh: "安全工程工具包，涵盖威胁建模、漏洞分析、安全架构和渗透测试。包含 STRIDE 分析、OWASP 指南、密码学模式和安全扫描工具。适用于用户询问安全审查、威胁分析、漏洞评估、安全编码实践、安全审计、攻击面分析、CVE 修复或安全最佳实践。"
+description_ar: "مجموعة أدوات هندسة الأمان لنمذجة التهديدات، وتحليل الثغرات، والمعمارية الآمنة، واختبار الاختراق. تشمل تحليل STRIDE، وإرشادات OWASP، وأنماط التشفير، وأدوات الفحص الأمني. استخدمها عندما يسأل المستخدم عن المراجعات الأمنية، أو تحليل التهديدات، أو تقييمات الثغرات، أو ممارسات الترميز الآمن، أو التدقيقات الأمنية، أو تحليل سطح الهجوم، أو معالجة CVE، أو أفضل ممارسات الأمان."
+description_ms: "Kit alat kejuruteraan keselamatan untuk pemodelan ancaman, analisis kerentanan, seni bina selamat, dan ujian penembusan. Termasuk analisis STRIDE, panduan OWASP, corak kriptografi, dan alat pengimbasan keselamatan. Gunakan apabila pengguna bertanya tentang semakan keselamatan, analisis ancaman, penilaian kerentanan, amalan pengekodan selamat, audit keselamatan, analisis permukaan serangan, pembaikan CVE, atau amalan terbaik keselamatan."
+description_vi: "Bộ công cụ kỹ thuật bảo mật cho mô hình hóa mối đe dọa, phân tích lỗ hổng, kiến trúc an toàn và kiểm thử xâm nhập. Gồm phân tích STRIDE, hướng dẫn OWASP, mẫu mật mã và công cụ quét bảo mật. Dùng khi người dùng hỏi về đánh giá bảo mật, phân tích mối đe dọa, đánh giá lỗ hổng, thực hành lập trình an toàn, kiểm toán bảo mật, phân tích bề mặt tấn công, khắc phục CVE hoặc thực hành bảo mật tốt nhất."
 triggers:
   - security architecture
   - threat modeling

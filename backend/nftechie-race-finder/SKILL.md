@@ -1,6 +1,10 @@
 ---
 name: race-finder
 description: 查找即将举行的比赛——跑步、越野、铁人三项、自行车、游泳和障碍赛。按位置、距离、运动和日期搜索。返回带有注册链接的比赛详细信息。
+description_en: "Find upcoming races - running, cross country, triathlon, cycling, swimming and obstacle courses. Search by location, distance, sport and date. Returns contest details with registration link."
+description_ar: "ابحث عن السباقات القادمة - الجري وعبر الضاحية والترياتلون وركوب الدراجات والسباحة ودورات العوائق. البحث حسب الموقع والمسافة والرياضة والتاريخ. إرجاع تفاصيل المسابقة مع رابط التسجيل."
+description_ms: "Cari perlumbaan akan datang — larian, trail, triatlon, berbasikal, renang dan obstacle race. Cari mengikut lokasi, jarak, sukan dan tarikh. Kembalikan butiran perlumbaan dengan pautan pendaftaran."
+description_vi: "Tìm các cuộc thi sắp diễn ra — chạy bộ, chạy địa hình, ba môn phối hợp, đạp xe, bơi lội và chạy vượt chướng ngại vật. Tìm kiếm theo vị trí, khoảng cách, môn thể thao và ngày. Trả về thông tin chi tiết cuộc thi kèm liên kết đăng ký."
 
 ---
 

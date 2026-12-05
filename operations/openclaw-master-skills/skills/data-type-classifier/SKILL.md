@@ -1,6 +1,10 @@
 ---
 name: "data-type-classifier"
 description: "Classify construction data by type (structured, unstructured, semi-structured). Analyze data sources and recommend appropriate storage/processing methods"
+description_zh: "按类型（结构化、非结构化、半结构化）对建筑数据分类。分析数据源并推荐合适的存储/处理方法"
+description_ar: "تصنيف بيانات البناء حسب النوع (منظمة وغير منظمة وشبه منظمة). تحليل مصادر البيانات والتوصية بطرق التخزين والمعالجة المناسبة"
+description_ms: "Mengelaskan data pembinaan mengikut jenis (berstruktur, tidak berstruktur, separa berstruktur). Menganalisis sumber data dan mengesyorkan kaedah penyimpanan/pemprosesan yang sesuai"
+description_vi: "Phân loại dữ liệu xây dựng theo loại (có cấu trúc, phi cấu trúc, bán cấu trúc). Phân tích nguồn dữ liệu và đề xuất phương pháp lưu trữ/xử lý phù hợp"
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw": {"emoji": "🏷️", "os": ["win32"], "homepage": "https://datadrivenconstruction.io", "requires": {"bins": ["python3"], "anyBins": ["tesseract", "ifcopenshell"]}}}
 ---

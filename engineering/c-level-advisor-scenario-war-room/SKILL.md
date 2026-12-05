@@ -1,6 +1,13 @@
 ---
 name: "scenario-war-room"
 description: 用于级联多变量场景的跨职能假设建模。与单一假设压力测试不同，它同时对所有业务职能的复合逆境进行建模。当面临复杂的风险场景、具有重大不利影响的战略决策时，或者当用户询问“如果 X 和 Y 都发生怎么办？”时使用
+description_en: "Cross-functional hypothetical modeling for cascading multivariate scenarios. Unlike single-hypothesis stress testing, it models compound adversities across all business functions simultaneously. Used when faced with complex risk scenarios, strategic decisions with significant adverse consequences, or when users ask “What if both X and Y happen?”"
+description_ar: >-
+  النمذجة الافتراضية متعددة الوظائف للسيناريوهات المتتالية متعددة المتغيرات. وعلى عكس اختبار تحمل الفرضية الواحدة، فإنه يضع نموذجًا للشدائد المركبة في جميع وظائف العمل في وقت واحد. يُستخدم عند مواجهة سيناريوهات مخاطر معقدة، أو قرارات استراتيجية ذات عواقب سلبية كبيرة، أو عندما يسأل المستخدمون "ماذا لو حدث كل من X وY؟"
+description_ms: >-
+  Pemodelan hipotesis merentas fungsi untuk senario berbilang pemboleh ubah berjuntaian. Berbeza daripada ujian tekanan hipotesis tunggal, ia memodelkan kesukaran kompaun merentas semua fungsi perniagaan secara serentak. Gunakan apabila menghadapi senario risiko kompleks, keputusan strategik dengan kesan buruk yang ketara, atau apabila pengguna bertanya "bagaimana jika X dan Y berlaku serentak?"
+description_vi: >-
+  Mô hình hóa giả thuyết đa chức năng cho các kịch bản đa biến theo tầng. Khác với kiểm thử áp lực giả thuyết đơn lẻ, nó mô hình hóa đồng thời nghịch cảnh phức hợp trên tất cả chức năng kinh doanh. Dùng khi đối mặt với kịch bản rủi ro phức tạp, quyết định chiến lược có tác động tiêu cực lớn, hoặc khi người dùng hỏi "nếu cả X và Y cùng xảy ra thì sao?"
 license: MIT
 metadata:
   version: 1.0.0

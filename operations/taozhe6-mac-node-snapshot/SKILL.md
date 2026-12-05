@@ -1,6 +1,10 @@
 ---
 name: mac-node-snapshot
 description: 一种强大的、权限友好的方法，用于通过 OpenClaw screen.record 捕获 macOS 屏幕。非常适合无头环境或确保捕获可靠性。
+description_en: "A powerful, permission-friendly method for capturing macOS screens via OpenClaw screen.record. Ideal for headless environments or ensuring capture reliability."
+description_ar: "طريقة قوية وسهلة الاستخدام لالتقاط شاشات macOS عبر OpenClaw screen.record. مثالية للبيئات مقطوعة الرأس أو ضمان موثوقية الالتقاط."
+description_ms: "Kaedah berkuasa yang mesra kebenaran untuk menangkap skrin macOS melalui OpenClaw screen.record. Sesuai untuk persekitaran tanpa kepala atau memastikan kebolehpercayaan tangkapan."
+description_vi: "Một phương pháp mạnh mẽ, thân thiện với quyền, để ghi lại màn hình macOS thông qua OpenClaw screen.record. Rất phù hợp cho môi trường không giao diện hoặc để đảm bảo độ tin cậy khi ghi."
 
 ---
 

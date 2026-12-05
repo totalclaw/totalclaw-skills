@@ -1,6 +1,10 @@
 ---
 name: CurlShip Directory Submission
 description: 将产品提交到 CurlShip（机器人友好的 SaaS 目录）。一个curl命令即可列出您的产品，包括OG标签抓取、基于徽章的dofollow链接和等级升级。
+description_en: "Submit your product to CurlShip, a bot-friendly SaaS directory. One curl command to list your products, including OG tag grabbing, badge-based dofollow links and level upgrades."
+description_ar: "أرسل منتجك إلى CurlShip، وهو دليل SaaS صديق للروبوتات. أمر تجعيد واحد لسرد منتجاتك، بما في ذلك الاستيلاء على علامة OG وروابط dofollow المستندة إلى الشارة وترقيات المستوى."
+description_ms: "Hantar produk anda ke CurlShip (direktori SaaS mesra bot). Satu arahan curl untuk menyenaraikan produk anda, termasuk pengikisan tag OG, pautan dofollow berasaskan lencana dan peningkatan tahap."
+description_vi: "Gửi sản phẩm lên CurlShip (danh mục SaaS thân thiện với bot). Chỉ một lệnh curl là có thể liệt kê sản phẩm của bạn, bao gồm thu thập thẻ OG, liên kết dofollow dựa trên huy hiệu và nâng cấp cấp bậc."
 version: 1.0.0
 homepage: https://curlship.com
 credentials_required: false

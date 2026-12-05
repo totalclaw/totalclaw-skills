@@ -1,6 +1,10 @@
 ---
 name: self-reflection
 description: "三省吾身 - 深度自我审视与进化系统。基于角色理论、系统思维、认知偏差三大框架，通过五阶段闭环（反思→计划→执行→验证→固化）实现真正的自我进化。适用于任何需要深度反思的场景：项目复盘、工作改进、能力提升、习惯养成。"
+description_en: "Three self-examinations - a system of deep self-examination and evolution. Based on the three major frameworks of Role theory, systems thinking, and cognitive bias, true self-evolution is achieved through a five-stage closed loop (reflection → planning → execution → verification → solidification). Suitable for any scenario that requires in-depth reflection: project review, work improvement, ability improvement, and habit development."
+description_ar: "ثلاثة اختبارات ذاتية - نظام للفحص الذاتي العميق والتطور. استنادًا إلى الأطر الرئيسية الثلاثة لنظرية دور، والتفكير المنظومي، والتحيز المعرفي، يتم تحقيق التطور الذاتي الحقيقي من خلال حلقة مغلقة من خمس مراحل (التفكير ← التخطيط ← التنفيذ ← التحقق ← الترسيخ). مناسب لأي سيناريو يتطلب تفكيرًا متعمقًا: مراجعة المشروع، وتحسين العمل، وتحسين القدرة، وتطوير العادات."
+description_ms: "Renungkan diri tiga kali - sistem introspeksi dan evolusi mendalam. Berdasarkan teori Peranan, pemikiran sistem dan tiga kerangka utama bias kognitif, melalui gelung lima peringkat (refleksi→perancangan→pelaksanaan→pengesahan→pemantapan) untuk mencapai evolusi diri sebenar. Sesuai untuk mana-mana senario yang memerlukan refleksi mendalam: semakan projek, penambahbaikan kerja, peningkatan keupayaan, pembentukan tabiat."
+description_vi: "Tam tỉnh ngô thân - Hệ thống tự nhìn nhận và tiến hóa sâu sắc. Dựa trên ba khung lý thuyết Vai trò, tư duy hệ thống và thiên lệch nhận thức, thực hiện tiến hóa bản thân thực sự qua vòng lặp năm giai đoạn (phản tư → lập kế hoạch → thực thi → xác minh → cố định). Phù hợp với mọi tình huống cần phản tư sâu: tổng kết dự án, cải tiến công việc, nâng cao năng lực, hình thành thói quen."
 ---
 
 # 三省吾身 - 深度自我审视与进化系统

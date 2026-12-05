@@ -1,6 +1,14 @@
 ---
 name: plati-mcp-search
 description: 使用本地 MCP 服务器从 Plati 查找最便宜的可靠订阅优惠。当用户询问“claude code”或“chatgpt plus”等产品关键字的最佳价格选项、可靠卖家、PRO/Plus 订阅比较或前 N 个最便宜报价时使用。
+description_en: >-
+  Find the cheapest reliable subscription offers from Plati using local MCP server. Used when users ask for best price options, reliable sellers, PRO/Plus subscription comparisons or top N cheapest offers for product keywords like "claude code" or "chatgpt plus".
+description_ar: >-
+  ابحث عن أرخص عروض الاشتراك الموثوقة من Plati باستخدام خادم MCP المحلي. يتم استخدامه عندما يطلب المستخدمون خيارات أفضل الأسعار أو البائعين الموثوقين أو مقارنات اشتراكات PRO/Plus أو أفضل عروض N الأرخص للكلمات الرئيسية للمنتج مثل "كلود كود" أو "chatgpt plus".
+description_ms: >-
+  Gunakan pelayan MCP tempatan untuk mencari tawaran langganan boleh dipercayai termurah daripada Plati. Digunakan apabila pengguna bertanya tentang pilihan harga terbaik untuk kata kunci produk seperti "claude code" atau "chatgpt plus", penjual boleh dipercayai, perbandingan langganan PRO/Plus atau N tawaran termurah teratas.
+description_vi: >-
+  Sử dụng máy chủ MCP cục bộ để tìm ưu đãi đăng ký đáng tin cậy rẻ nhất từ Plati. Dùng khi người dùng hỏi về lựa chọn giá tốt nhất cho từ khóa sản phẩm như "claude code" hoặc "chatgpt plus", người bán đáng tin cậy, so sánh đăng ký PRO/Plus hoặc N ưu đãi rẻ nhất.
 
 ---
 

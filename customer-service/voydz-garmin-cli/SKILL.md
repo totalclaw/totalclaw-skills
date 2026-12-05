@@ -1,6 +1,10 @@
 ---
 name: garmin
 description: 通过非交互式 CLI 访问 Garmin Connect 健康、健身和活动数据。
+description_en: "Access Garmin Connect health, fitness and activity data via non-interactive CLI."
+description_ar: "قم بالوصول إلى بيانات الصحة واللياقة البدنية والنشاط من Garmin Connect عبر CLI غير التفاعلي."
+description_ms: "Akses data kesihatan, kecergasan dan aktiviti Garmin Connect melalui CLI bukan interaktif."
+description_vi: "Truy cập dữ liệu sức khỏe, thể dục và hoạt động của Garmin Connect qua CLI không tương tác."
 metadata: {"clawdbot":{"emoji":"⌚","requires":{"bins":["gc"]}}}
 ---
 

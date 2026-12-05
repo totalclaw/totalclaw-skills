@@ -1,6 +1,10 @@
 ---
 name: backup-recovery
 description: 使用 rClone 实现 OpenClaw 的备份和恢复自动化。每日备份到 Google 云端硬盘，每 20 天轮换一次。
+description_en: "Automate backup and recovery of OpenClaw using rClone. Daily backups to Google Drive, rotated every 20 days."
+description_ar: "أتمتة النسخ الاحتياطي والاسترداد لـ OpenClaw باستخدام rClone. نسخ احتياطية يومية إلى Google Drive، بالتناوب كل 20 يومًا."
+description_ms: "Gunakan rClone untuk mengautomasikan sandaran dan pemulihan OpenClaw. Sandaran harian ke Google Drive, diputar setiap 20 hari."
+description_vi: "Tự động hóa sao lưu và khôi phục OpenClaw bằng rClone. Sao lưu hàng ngày lên Google Drive, luân chuyển mỗi 20 ngày."
 metadata:
   openclaw:
     emoji: "🔄"

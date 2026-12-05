@@ -1,6 +1,10 @@
 ---
 name: benderstack-integration
 description: AI 代理与 BenderStack API 交互的综合指南和规则，包括 5 层写入操作安全性。
+description_en: "Comprehensive guidance and rules for AI agents interacting with BenderStack API, including layer 5 security for write operations."
+description_ar: "إرشادات وقواعد شاملة لوكلاء الذكاء الاصطناعي الذين يتفاعلون مع BenderStack API، بما في ذلك أمان الطبقة الخامسة لعمليات الكتابة."
+description_ms: "Panduan dan peraturan menyeluruh untuk interaksi Ejen AI dengan BenderStack API, termasuk keselamatan operasi tulis 5 lapisan."
+description_vi: "Hướng dẫn và quy tắc toàn diện để tác nhân AI tương tác với BenderStack API, bao gồm an toàn thao tác ghi 5 lớp."
 version: 1.0.0
 tags: [api, benderstack, security, q&a, agent]
 ---

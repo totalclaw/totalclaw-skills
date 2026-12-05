@@ -2,6 +2,10 @@
 name: hype-scanner
 description: |
   使用 Reddit、CoinGecko、DEXScreener 和 StockTwits 进行实时加密货币和股票炒作检测。使用本地 Ollama 模型进行人工智能驱动的信号验证。只有真正的炒作才会过去——零噪音。当您希望在病毒式代币、模因硬币或股票成为主流之前发出早期信号时使用。
+description_en: "Real-time crypto and stock hype detection using Reddit, CoinGecko, DEXScreener, and StockTwits. AI-driven signal validation with a local Ollama model. Only genuine hype gets through—zero noise. Use when you want early signals on viral tokens, meme coins, or stocks before they go mainstream."
+description_ar: "استخدم Reddit وCoinGecko وDEXScreener وStockTwits للكشف الفوري عن الضجيج في العملات المشفرة والأسهم. استخدم طراز Ollama المحلي للتحقق من الإشارات المدعومة بالذكاء الاصطناعي. لا يمر إلا الضجيج الحقيقي — بلا ضوضاء. استخدمه عندما تريد إشارات مبكرة قبل أن تصبح العملات الفيروسية أو عملات الميم أو الأسهم شائعة."
+description_ms: "Pengesanan gembar-gembur kripto dan saham masa nyata menggunakan Reddit, CoinGecko, DEXScreener dan StockTwits. Pengesahan isyarat berkuasa AI menggunakan model Ollama tempatan. Hanya gembar-gembur sebenar yang lulus — sifar bunyi bising. Gunakan apabila anda mahukan isyarat awal sebelum token viral, syiling meme atau saham menjadi arus perdana."
+description_vi: "Phát hiện cường điệu tiền mã hóa và cổ phiếu theo thời gian thực bằng Reddit, CoinGecko, DEXScreener và StockTwits. Xác minh tín hiệu bằng AI với mô hình Ollama cục bộ. Chỉ cường điệu thực sự mới vượt qua — không nhiễu. Dùng khi bạn muốn tín hiệu sớm trước khi token lan truyền, memecoin hoặc cổ phiếu trở nên phổ biến."
 version: 1.0.0
 ---
 

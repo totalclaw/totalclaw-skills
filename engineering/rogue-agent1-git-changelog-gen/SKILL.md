@@ -1,6 +1,10 @@
 ---
 name: git-changelog
 description: 从 git 提交生成变更日志。支持带有日期范围和基于标签的过滤的 Markdown、纯文本和 JSON 输出。
+description_en: "Generate changelog from git commits. Supports Markdown, plain text, and JSON output with date range and tag-based filtering."
+description_ar: "إنشاء سجل التغيير من التزامات git. يدعم Markdown، والنص العادي، وإخراج JSON مع النطاق الزمني والتصفية القائمة على العلامات."
+description_ms: "Jana changelog daripada commit git. Menyokong output Markdown, teks biasa dan JSON dengan julat tarikh dan penapisan berasaskan tag."
+description_vi: "Tạo nhật ký thay đổi từ commit git. Hỗ trợ đầu ra Markdown, văn bản thuần và JSON với phạm vi ngày và lọc dựa trên thẻ."
 
 ---
 

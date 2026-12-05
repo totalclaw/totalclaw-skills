@@ -2,6 +2,10 @@
 name: feishu-memory-recall
 version: 2.0.0
 description: OpenClaw飞书代理的跨组内存、搜索和事件共享
+description_en: "OpenClaw Feishu agent’s cross-group memory, search and event sharing"
+description_ar: "OpenClaw الذاكرة المشتركة بين المجموعات لوكيل Feishu والبحث ومشاركة الأحداث"
+description_ms: "OpenClawMemori merentas kumpulan, carian dan perkongsian acara untuk proksi Feishu"
+description_vi: "OpenClaw Bộ nhớ, tìm kiếm và chia sẻ sự kiện xuyên nhóm của proxy Feishu"
 tags: [feishu, memory, cross-session, search, digest]
 ---
 

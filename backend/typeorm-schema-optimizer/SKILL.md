@@ -1,6 +1,10 @@
 ---
 name: typeorm-schema-optimizer
 description: 优化 TypeORM 实体的性能、查询效率、迁移安全性和关系设计——分析装饰器、索引、预加载和连接池。
+description_en: "Optimize TypeORM entities for performance, query efficiency, migration safety, and relational design—analyzing decorators, indexes, preloading, and connection pooling."
+description_ar: "قم بتحسين كيانات TypeORM للأداء وكفاءة الاستعلام وأمان الترحيل والتصميم العلائقي - تحليل أدوات الديكور والفهارس والتحميل المسبق وتجميع الاتصالات."
+description_ms: "Optimumkan prestasi entiti TypeORM, kecekapan pertanyaan, keselamatan migrasi dan reka bentuk hubungan — analisis penghias, indeks, pramuat dan pengumpulan sambungan."
+description_vi: "Tối ưu hiệu năng, hiệu quả truy vấn, an toàn di chuyển và thiết kế quan hệ của thực thể TypeORM — phân tích decorator, chỉ mục, tải trước và nhóm kết nối."
 metadata:
   tags: ["typeorm", "orm", "database", "typescript", "optimization"]
 ---

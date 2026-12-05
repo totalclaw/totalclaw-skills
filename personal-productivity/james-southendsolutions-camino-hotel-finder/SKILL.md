@@ -1,6 +1,10 @@
 ---
 name: hotel-finder
 description: 使用 Camino AI 的位置智能和人工智能排名来搜索地标、会议场所或社区附近的酒店、旅馆和住宿。
+description_en: "Use Camino AI's location intelligence and AI rankings to search for hotels, hostels, and accommodations near landmarks, meeting spaces, or neighborhoods."
+description_ar: "استخدم ذكاء موقع Camino AI وتصنيفات الذكاء الاصطناعي للبحث عن الفنادق وبيوت الشباب وأماكن الإقامة بالقرب من المعالم أو أماكن الاجتماعات أو الأحياء."
+description_ms: "Cari hotel, rumah tumpangan dan penginapan berhampiran mercu tanda, tempat mesyuarat atau kejiranan menggunakan kecerdasan lokasi Camino AI dan kedudukan dipacu AI."
+description_vi: "Sử dụng trí tuệ vị trí và xếp hạng AI của Camino AI để tìm khách sạn, nhà nghỉ và chỗ lưu trú gần địa danh, địa điểm hội nghị hoặc cộng đồng."
 metadata: {"clawdbot":{"emoji":"🏨","requires":{"env":["CAMINO_API_KEY"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

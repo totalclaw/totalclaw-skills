@@ -2,6 +2,14 @@
 name: intent-engineering
 description: |
   向 OpenClaw 代理添加机器可读的意图层。创建 INTENT.md（优化优先级、权衡、委托规则），通过 agent-context-loader 将其连接到子代理生成中，并确保每个子代理知道您正在优化什么 - 而不仅仅是要做什么。解决“Klarna 故障模式”：人工智能优化可衡量的指标而不是实际目标。当设置新的 OpenClaw 工作区、子代理不断做出错误的权衡时，或者当您想要明确控制成本/质量/速度优先级时，请使用。
+description_en: >-
+  Add a machine-readable intent layer to OpenClaw agents. Creates INTENT.md (optimization priorities, tradeoffs, delegation rules), wires it into subagent spawning via agent-context-loader, and ensures every subagent knows what you're optimizing for — not just what to do. Solves the "Klarna failure mode": AI optimizing a measurable metric instead of the actual goal. Use when setting up a new OpenClaw workspace, when subagents keep making wrong tradeoffs, or when you want explicit control over cost/quality/speed priorities.
+description_ar: >-
+  أضف طبقة نوايا قابلة للقراءة آليًا إلى وكيل OpenClaw. أنشئ INTENT.md (أولويات التحسين والمقايضات وقواعد التفويض)، واربطه بتوليد الوكلاء الفرعيين عبر agent-context-loader، وتأكد من أن كل وكيل فرعي يعرف ما الذي تحسّنه — وليس فقط ما يجب فعله. يعالج "نمط فشل Klarna": تحسين الذكاء الاصطناعي لمقاييس قابلة للقياس بدلًا من الهدف الفعلي. استخدمه عند إعداد مساحة عمل OpenClaw جديدة، أو عندما يستمر الوكلاء الفرعيون في اتخاذ مقايضات خاطئة، أو عندما تريد تحكمًا صريحًا في أولويات التكلفة/الجودة/السرعة.
+description_ms: >-
+  Tambah lapisan niat boleh dibaca mesin kepada ejen OpenClaw. Cipta INTENT.md (keutamaan pengoptimuman, pertukaran, peraturan delegasi), sambungkannya ke penjanaan sub-ejen melalui agent-context-loader, dan pastikan setiap sub-ejen tahu apa yang anda optimumkan - bukan sekadar apa yang perlu dilakukan. Selesaikan "mod kegagalan Klarna": AI mengoptimumkan metrik yang boleh diukur dan bukannya matlamat sebenar. Gunakan apabila Tetapan OpenClaw Ruang Kerja baharu, sub-ejen terus membuat pertukaran yang salah, atau apabila anda mahu kawalan jelas ke atas keutamaan kos/kualiti/kelajuan.
+description_vi: >-
+  Thêm lớp ý định máy đọc được vào proxy OpenClaw. Tạo INTENT.md (ưu tiên tối ưu hóa, đánh đổi, quy tắc ủy thác), kết nối nó vào việc tạo tác nhân con thông qua agent-context-loader, và đảm bảo mỗi tác nhân con biết bạn đang tối ưu hóa điều gì - chứ không chỉ cần làm gì. Giải quyết "chế độ lỗi Klarna": AI tối ưu hóa các chỉ số đo lường được thay vì mục tiêu thực tế. Dùng khi Cài đặt OpenClaw mới Không gian làm việc, tác nhân con liên tục đưa ra đánh đổi sai, hoặc khi bạn muốn kiểm soát rõ ràng ưu tiên chi phí/chất lượng/tốc độ.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: prism-scanner
 description: 对任何令牌进行即时地毯拉力检测。持有人集中度、流动性锁定、合约风险。 DYOR 在你猿之前。与人工智能代理合作。
+description_en: "Instant carpet pull detection on any token. Holder concentration, liquidity lock-in, and contract risk. DYOR before you ape. Work with AI agents."
+description_ar: "الكشف الفوري عن سحب السجاد على أي رمز مميز. تركيز حاملي الأسهم، وتأمين السيولة، ومخاطر العقود. DYOR قبل أن تكون قردًا. العمل مع وكلاء الذكاء الاصطناعي."
+description_ms: "Pengesanan tarik permaidani segera untuk mana-mana token. Kepekatan pemegang, kunci mudah tunai, risiko kontrak. DYOR sebelum anda ape. Bekerjasama dengan ejen AI."
+description_vi: "Phát hiện rug pull tức thời cho bất kỳ token nào. Tập trung người nắm giữ, khóa thanh khoản, rủi ro hợp đồng. DYOR trước khi ape. Hợp tác với AI agent."
 version: 1.1.1
 keywords: rug-pull, token-scanner, crypto-safety, scam-detector, dyor, holder-analysis, liquidity-checker, solana-scanner, defi-security, ai, ai-agent, ai-coding, llm, cursor, claude, trading-bot, memecoin, web3, openclaw, moltbot, vibe-coding, agentic
 ---

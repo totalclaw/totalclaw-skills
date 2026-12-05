@@ -1,6 +1,10 @@
 ---
 name: evolution-state-analyzer
 description: 分析进化记忆图的停滞模式、反复出现的失败和成功停滞期。生成可操作的见解来指导未来的演化周期。
+description_en: "Analyze evolutionary Memory diagrams for patterns of stagnation, recurring periods of failure and successful stagnation. Generate actionable insights to guide future evolution cycles."
+description_ar: "قم بتحليل مخطط الذاكرة التطورية بحثًا عن أنماط الركود والإخفاقات المتكررة وفترات ركود النجاح. توليد رؤى قابلة للتنفيذ لتوجيه دورات التطور المستقبلية."
+description_ms: "Analisis corak genangan, kegagalan berulang dan tempoh genangan kejayaan dalam graf evolusi Memori. Hasilkan pandangan boleh tindakan untuk membimbing kitaran evolusi masa hadapan."
+description_vi: "Phân tích các mô hình trì trệ, thất bại lặp lại và giai đoạn trì trệ thành công trong biểu đồ tiến hóa Bộ nhớ. Tạo ra các hiểu biết có thể hành động để hướng dẫn các chu kỳ tiến hóa trong tương lai."
 
 ---
 

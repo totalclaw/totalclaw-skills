@@ -2,6 +2,10 @@
 name: social-media-agent
 description: |
   仅使用 OpenClaw 本机工具对 X/Twitter 进行自主社交媒体管理。当用户想要自动进​​​​行 X 发布、生成内容、跟踪参与度或建立受众群体时使用。触发有关推文、社交媒体策略、X 参与度、内容日历或增加关注者的请求。无需 API 密钥 — 使用浏览器自动化和 web_fetch。
+description_en: "Autonomous social media management for X/Twitter using only OpenClaw native tools. Use when users want to automate X posting, generate content, track engagement, or build an audience. Triggers on requests about tweets, social media strategy, X engagement, content calendars, or growing followers. No API key required—uses browser automation and web_fetch."
+description_ar: "إدارة مستقلة لوسائل التواصل الاجتماعي على X/Twitter باستخدام أدوات OpenClaw الأصلية فقط. يُستخدم عندما يريد المستخدم أتمتة النشر على X، توليد المحتوى، تتبع التفاعل أو بناء جمهور. يُفعّل عند الطلبات المتعلقة بالتغريدات، استراتيجية وسائل التواصل الاجتماعي، تفاعل X، تقويم المحتوى أو زيادة المتابعين. لا حاجة لمفتاح API — استخدم أتمتة المتصفح وweb_fetch."
+description_ms: "Pengurusan media sosial autonomi untuk X/Twitter menggunakan hanya alat tempatan OpenClaw. Digunakan apabila pengguna ingin menyiarkan di X secara automatik, menjana kandungan, menjejak penglibatan atau membina audiens. Mencetuskan permintaan tentang tweet, strategi media sosial, penglibatan X, kalendar kandungan atau menambah pengikut. Tiada kunci API diperlukan — menggunakan automasi pelayar dan web_fetch."
+description_vi: "Quản lý mạng xã hội tự động cho X/Twitter chỉ bằng công cụ bản địa OpenClaw. Dùng khi người dùng muốn tự động đăng bài trên X, tạo nội dung, theo dõi tương tác hoặc xây dựng đối tượng. Kích hoạt các yêu cầu về tweet, chiến lược mạng xã hội, tương tác trên X, lịch nội dung hoặc tăng người theo dõi. Không cần khóa API — dùng tự động hóa trình duyệt và web_fetch."
 
 ---
 

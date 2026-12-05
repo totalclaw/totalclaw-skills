@@ -4,6 +4,10 @@ version: 1.0.0
 license: MIT
 author: github.com/vuejs-ai
 description: 用于 Vue.js 测试。涵盖 Vitest、Vue Test Utils、组件测试、模拟、测试模式和用于 E2E 测试的 Playwright。
+description_en: "Used for Vue.js testing. Covers Vitest, Vue Test Utils, component testing, mocking, test patterns and Playwright for E2E testing."
+description_ar: "يُستخدم لاختبار Vue.js. يغطي Vitest، Vue أدوات الاختبار واختبار المكونات والسخرية وأنماط الاختبار والكاتب المسرحي لاختبار E2E."
+description_ms: "Untuk ujian Vue.js. Merangkumi Vitest, Vue Test Utils, ujian komponen, mock, mod ujian dan Playwright untuk ujian E2E."
+description_vi: "Dùng cho kiểm thử Vue.js. Bao gồm Vitest, Vue Test Utils, kiểm thử thành phần, mô phỏng, chế độ kiểm thử và Playwright cho kiểm thử E2E."
 
 ---
 

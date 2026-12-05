@@ -1,6 +1,10 @@
 ---
 name: maven-central-publish
 description: 使用现代 Central Portal (central.sonatype.com) 工作流程将 Java 工件发布到 Maven Central 的综合指南和工具包。
+description_en: "Comprehensive guide and toolkit for publishing Java artifacts to Maven Central using the modern Central Portal (central.sonatype.com) Workflow process."
+description_ar: "دليل شامل ومجموعة أدوات لنشر عناصر Java إلى Maven Central باستخدام عملية البوابة المركزية الحديثة (central.sonatype.com) سير العمل."
+description_ms: "Panduan dan kit alat menyeluruh untuk menerbitkan artifak Java ke Maven Central menggunakan Aliran Kerja Central Portal moden (central.sonatype.com)."
+description_vi: "Hướng dẫn toàn diện và bộ công cụ để xuất các hiện vật Java lên Maven Central bằng quy trình Quy trình Central Portal hiện đại (central.sonatype.com)."
 version: 1.0.0
 metadata:
   openclaw:

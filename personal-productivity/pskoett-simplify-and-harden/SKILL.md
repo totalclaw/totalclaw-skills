@@ -1,6 +1,10 @@
 ---
 name: simplify-and-harden
 description: 运行简化、强化和微文档的编码代理的完成后自我审查会传递重要的代码更改。使用时间：编码任务在一般代理会话中完成，并且您希望在完成信令之前进行有限的质量和安全扫描。对于 CI 管道执行，请使用 Simply-and-harden-ci。
+description_en: "Post-completion self-reviews of coding agents that run simplification, enhancement, and microdocumentation deliver important code changes. When to use: The encoding task is done in the general agent Session and you want to do limited quality and security scanning before completing the signaling. For CI pipeline execution, use Simply-and-harden-ci."
+description_ar: "توفر المراجعات الذاتية بعد الإكمال لوكلاء الترميز الذين يقومون بالتبسيط والتحسين والوثائق الدقيقة تغييرات مهمة في التعليمات البرمجية. متى يتم الاستخدام: تكتمل مهمة الترميز في جلسة وكيل عامة وتريد إجراء فحص محدود للجودة والأمان قبل الإشارة إلى الاكتمال. لتنفيذ خط أنابيب CI، استخدم Simply-and-harden-ci."
+description_ms: "Semakan kendiri selepas selesai bagi ejen pengekodan yang menjalankan penyederhanaan, pengukuhan dan mikro-dokumen akan menyampaikan perubahan kod penting. Masa penggunaan: tugas pengekodan diselesaikan dalam Sesi ejen umum, dan anda mahu imbasan kualiti dan keselamatan terhad sebelum isyarat selesai. Untuk pelaksanaan saluran CI, gunakan Simply-and-harden-ci."
+description_vi: "Tự đánh giá sau khi hoàn thành của tác nhân mã hóa đơn giản hóa, tăng cường và micro-doc sẽ truyền các thay đổi mã quan trọng. Thời điểm sử dụng: nhiệm vụ mã hóa hoàn thành trong Phiên tác nhân chung và bạn muốn quét chất lượng và an toàn có giới hạn trước khi hoàn thành tín hiệu. Đối với thực thi đường ống CI, hãy dùng Simply-and-harden-ci."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: tencent-meeting-export
 description: 从公共共享链接导出腾讯会议录音笔录。当用户需要从腾讯会议云录音中提取会议转录数据、AI摘要、智能章节或关键事件时使用。支持导出为 Markdown 或 JSON 格式，并带有说话者识别和时间戳。
+description_en: "Export Tencent meeting recording transcripts from public shared links. It is used when users need to extract meeting transcription data, AI summaries, smart chapters or key events from Tencent Conference Cloud recordings. Supports export to Markdown or JSON format with speaker identification and timestamp."
+description_ar: "تصدير نصوص تسجيل اجتماع Tencent من الروابط المشتركة العامة. يتم استخدامه عندما يحتاج المستخدمون إلى استخراج بيانات نسخ الاجتماعات أو ملخصات الذكاء الاصطناعي أو الفصول الذكية أو الأحداث الرئيسية من تسجيلات Tencent Conference Cloud. يدعم التصدير إلى تنسيق Markdown أو JSON مع تعريف المتحدث والطابع الزمني."
+description_ms: "Eksport transkrip rakaman Tencent Meeting daripada pautan kongsi awam. Digunakan apabila pengguna perlu mengekstrak data transkrip mesyuarat, ringkasan AI, bab pintar atau peristiwa penting daripada rakaman awan Tencent Meeting. Menyokong eksport ke format Markdown atau JSON, dengan pengenalan penutur dan cap masa."
+description_vi: "Xuất bản ghi âm cuộc họp Tencent Meeting từ liên kết chia sẻ công khai. Dùng khi người dùng cần trích xuất dữ liệu bản ghi cuộc họp, tóm tắt AI, chương thông minh hoặc sự kiện chính từ bản ghi âm đám mây Tencent Meeting. Hỗ trợ xuất sang định dạng Markdown hoặc JSON, có nhận diện người nói và dấu thời gian."
 
 ---
 

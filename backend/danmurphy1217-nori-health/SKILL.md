@@ -1,6 +1,10 @@
 ---
 name: nori-health
 description: 查询您的个人健康数据并获得您的人工智能健康教练 Nori 的指导。当用户询问睡眠、锻炼、营养、体重、心率、HRV 或想要了解健康见解时使用。不适用于：医疗诊断、处方或紧急健康情况。
+description_en: "Query your personal health data and get guidance from Nori, your AI health coach. Use when users ask about sleep, exercise, nutrition, weight, heart rate, HRV or want health insights. Not suitable for: medical diagnoses, prescriptions, or health emergencies."
+description_ar: "استعلم عن بياناتك الصحية الشخصية واحصل على إرشادات من نوري، مدرب الصحة الذي يعمل بتقنية الذكاء الاصطناعي. يُستخدم عندما يسأل المستخدمون عن النوم أو التمارين أو التغذية أو الوزن أو معدل ضربات القلب أو معدل ضربات القلب أو يريدون رؤى صحية. غير مناسب لـ: التشخيص الطبي أو الوصفات الطبية أو حالات الطوارئ الصحية."
+description_ms: "Cari data kesihatan peribadi anda dan dapatkan bimbingan daripada jurulatih kesihatan AI anda Nori. Gunakan apabila pengguna bertanya tentang tidur, senaman, pemakanan, berat badan, kadar denyutan jantung, HRV atau ingin mengetahui pandangan kesihatan. Tidak sesuai untuk: diagnosis perubatan, preskripsi atau keadaan kesihatan kecemasan."
+description_vi: "Truy vấn dữ liệu sức khỏe cá nhân của bạn và nhận hướng dẫn từ huấn luyện viên sức khỏe AI Nori của bạn. Sử dụng khi người dùng hỏi về giấc ngủ, tập thể dục, dinh dưỡng, cân nặng, nhịp tim, HRV hoặc muốn hiểu thông tin chi tiết về sức khỏe. Không áp dụng cho: chẩn đoán y tế, kê đơn hoặc tình huống sức khỏe khẩn cấp."
 homepage: https://nori.health
 metadata: {"openclaw":{"emoji":"🌿","requires":{"env":["NORI_API_KEY"],"bins":["curl","jq"]},"primaryEnv":"NORI_API_KEY"}}
 ---

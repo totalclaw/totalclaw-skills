@@ -1,6 +1,10 @@
 ---
 name: aetherlang-strategy
 description: 诺贝尔级战略商业智能，包括博弈论、蒙特卡罗模拟、市场分析和实施路线图。
+description_en: "Nobel-level strategic business intelligence, including game theory, Monte Carlo simulation, market analysis and implementation roadmaps."
+description_ar: "ذكاء الأعمال الاستراتيجي على مستوى نوبل، بما في ذلك نظرية الألعاب ومحاكاة مونت كارلو وتحليل السوق وخرائط طريق التنفيذ."
+description_ms: "Kecerdasan perniagaan strategik bertaraf Nobel, termasuk teori permainan, simulasi Monte Carlo, analisis pasaran dan peta jalan pelaksanaan."
+description_vi: "Trí tuệ kinh doanh chiến lược cấp Nobel, bao gồm lý thuyết trò chơi, mô phỏng Monte Carlo, phân tích thị trường và lộ trình triển khai."
 version: 2.0.0
 author: contrario
 homepage: https://masterswarm.net

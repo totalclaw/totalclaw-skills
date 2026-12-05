@@ -2,6 +2,10 @@
 name: bug-audit
 description: |
   Node.js Web 项目的全面错误审核。当用户要求审核、审查、检查错误、查找漏洞或对项目进行安全/质量审查时激活。通过剖析项目的实际代码来构建特定于项目的检查矩阵，然后详尽地验证每个项目 - 而不是通过运行通用检查表来工作。支持游戏、数据工具、微信应用、API服务、机器人和仪表板。
+description_en: "Node.js Comprehensive error audit for Web projects. Activated when users request an audit, review, error check, vulnerability search, or security/quality review of a project. Build a project-specific inspection matrix by dissecting the project's actual code, then exhaustively verify each item - rather than working through a generic checklist. Supports games, data tools, WeChat apps, API services, bots, and dashboards."
+description_ar: "Node.js تدقيق شامل للأخطاء في مشاريع الويب. يُفعَّل عندما يطلب المستخدم تدقيقًا أو مراجعة أو فحصًا للأخطاء أو البحث عن ثغرات أو إجراء مراجعة أمنية/جودة للمشروع. يبني مصفوفة فحص خاصة بالمشروع عبر تحليل الشيفرة الفعلية للمشروع، ثم يتحقق من كل بند بشكل شامل - بدلًا من العمل عبر تشغيل قائمة فحص عامة. يدعم الألعاب وأدوات البيانات وتطبيقات WeChat وخدمات API والروبوتات ولوحات المعلومات."
+description_ms: "Audit ralat menyeluruh untuk projek web Node.js. Diaktifkan apabila pengguna meminta audit, semakan, pemeriksaan ralat, pencarian kelemahan atau semakan keselamatan/kualiti projek. Berfungsi dengan membina matriks semakan khusus projek dengan menganalisis kod sebenar projek, kemudian mengesahkan setiap item secara menyeluruh - bukan dengan menjalankan senarai semak generik. Menyokong permainan, alat data, aplikasi WeChat, perkhidmatan API, bot dan papan pemuka."
+description_vi: "Kiểm tra lỗi toàn diện cho dự án web Node.js. Kích hoạt khi người dùng yêu cầu kiểm tra, đánh giá, tìm lỗi, tìm lỗ hổng hoặc đánh giá bảo mật/chất lượng dự án. Xây dựng ma trận kiểm tra riêng cho dự án bằng cách phân tích mã thực tế của dự án, sau đó xác minh kỹ lưỡng từng mục - thay vì chạy danh sách kiểm tra chung. Hỗ trợ trò chơi, công cụ dữ liệu, ứng dụng WeChat, dịch vụ API, bot và bảng điều khiển."
 
 ---
 

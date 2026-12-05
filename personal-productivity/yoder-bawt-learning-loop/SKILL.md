@@ -3,6 +3,10 @@ name: learning-loop
 version: 1.4.0
 description: |
   人工智能代理的结构化自我改进系统，具有置信度衰减、跨代理共享和异常检测功能。在以下情况下使用：(1) 在调试会话之后以获取经验教训，(2) 在收到用户的反馈或更正时，(3) 在进行危险操作之前检查相关规则，(4) 每周检查指标并将经过验证的模式推广为强制规则，(5) 设置在会话压缩中幸存的持久内存。
+description_en: "A structured self-improvement system for AI agents with confidence decay, cross-agent sharing, and anomaly detection. Use when: (1) after a debugging session to capture lessons learned, (2) when receiving user feedback or corrections, (3) before performing risky operations to check relevant rules, (4) weekly to review metrics and promote validated patterns into mandatory rules, (5) to set up persistent memory that survives session compaction."
+description_ar: "نظام تحسين ذاتي منظم لوكلاء الذكاء الاصطناعي، مع اضمحلال الثقة، المشاركة بين الوكلاء واكتشاف الشذوذ. يُستخدم في الحالات التالية: (1) بعد جلسة تصحيح لأخذ الدروس المستفادة، (2) عند تلقي ملاحظات أو تصحيح من المستخدم، (3) قبل إجراء عمليات خطرة للتحقق من القواعد ذات الصلة، (4) فحص أسبوعي للمقاييس وتعزيز الأنماط المتحقق منها إلى قواعد إلزامية، (5) إعداد ذاكرة دائمة تنجو من ضغط الجلسة."
+description_ms: "Sistem penambahbaikan kendiri berstruktur untuk ejen AI dengan pereputan keyakinan, perkongsian merentas ejen dan pengesanan anomali. Gunakan apabila: (1) selepas menyahpepijat Sesi untuk memperoleh pengajaran, (2) apabila menerima maklum balas atau pembetulan pengguna, (3) menyemak peraturan berkaitan sebelum melakukan operasi berisiko, (4) menyemak metrik setiap minggu dan mempromosikan corak disahkan sebagai peraturan wajib, (5) Tetapan memori kekal yang bertahan dalam pemampatan Sesi."
+description_vi: "Hệ thống tự cải thiện có cấu trúc cho tác nhân AI, với tính năng giảm độ tin cậy, chia sẻ giữa các tác nhân và phát hiện bất thường. Sử dụng khi: (1) sau khi gỡ lỗi Phiên để rút ra bài học, (2) khi nhận phản hồi hoặc chỉnh sửa từ người dùng, (3) kiểm tra các quy tắc liên quan trước khi thực hiện thao tác nguy hiểm, (4) kiểm tra chỉ số hàng tuần và thăng cấp các mẫu đã xác minh thành quy tắc bắt buộc, (5) Cài đặt bộ nhớ bền vững tồn tại qua quá trình nén Phiên."
 metadata:
   openclaw:
     requires:

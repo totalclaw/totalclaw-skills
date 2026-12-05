@@ -1,6 +1,10 @@
 ---
 name: pilt
 description: 访问 Pilt 筹款数据——投资者匹配、竞选统计数据、外展活动和套牌分析。
+description_en: "Access Pilt fundraising data – investor matching, campaign statistics, outreach and deck analysis."
+description_ar: "الوصول إلى بيانات جمع التبرعات من Pilt - مطابقة المستثمرين وإحصائيات الحملة والتوعية وتحليل المجموعة."
+description_ms: "Akses data pengumpulan dana Pilt — padanan pelabur, statistik kempen, aktiviti jangkauan dan analisis dek."
+description_vi: "Truy cập dữ liệu gây quỹ Pilt — ghép nhà đầu tư, thống kê chiến dịch, hoạt động tiếp cận và phân tích bộ hồ sơ."
 metadata: {"openclaw":{"requires":{"env":["PILT_API_KEY"],"bins":["curl"]},"primaryEnv":"PILT_API_KEY","emoji":"🦞","homepage":"https://pilt.ai"}}
 ---
 

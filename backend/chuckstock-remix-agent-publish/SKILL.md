@@ -1,6 +1,10 @@
 ---
 name: remix-agent-publish
 description: 使用 server-api v1 代理 REST API 和 Farcade 游戏 SDK 要求为 remix.gg 构建 Remix 游戏。
+description_en: "Remix games are required to be built for remix.gg using server-api v1 proxy REST API and Farcade game SDK."
+description_ar: "يلزم إنشاء ألعاب Remix لـ remix.gg باستخدام خادم API v1 proxy REST API ولعبة Farcade SDK."
+description_ms: "Gunakan server-api v1 untuk proksi REST API dan keperluan permainan Farcade SDK bagi membina permainan Remix untuk remix.gg."
+description_vi: "Xây dựng trò chơi Remix cho remix.gg bằng server-api v1 proxy REST API và yêu cầu trò chơi Farcade SDK."
 metadata:
   tags: remix, games, api, agent, publishing
 ---

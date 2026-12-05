@@ -12,6 +12,14 @@ description: |
   - “内存不工作”
   - “导入记忆”
   - “上传会话”
+description_en: >-
+  OpenClaw Agent's persistent cloud memory. When the user says: - "install mem9" - "set up memory" - "add memory plugin" — "Zhangzhao Memory" - "mem9 getting started" - "memory not working" - "import memory" - "upload session"
+description_ar: >-
+  ذاكرة سحابية دائمة لوكيل OpenClaw. استخدمها عندما يقول المستخدم: - "ثبّت mem9" - "إعداد الذاكرة" - "أضف إضافة الذاكرة" —— "ذاكرة Zhang Claw" - "البدء مع mem9" - "الذاكرة لا تعمل" - "استيراد الذاكرة" - "رفع الجلسات"
+description_ms: >-
+  Memori awan berterusan untuk ejen OpenClaw. Apabila pengguna berkata: - "pasang mem9" - "sediakan memori" - "tambah pemalam memori" - "Memori Zhang Zhua" - "mula dengan mem9" - "memori tidak berfungsi" - "import memori" - "muat naik sesi"
+description_vi: >-
+  Bộ nhớ đám mây bền vững cho tác nhân OpenClaw. Khi người dùng nói: - "cài đặt mem9" - "thiết lập bộ nhớ" - "thêm plugin bộ nhớ" - "Bộ nhớ Zhangzhuo" - "bắt đầu với mem9" - "bộ nhớ không hoạt động" - "nhập bộ nhớ" - "tải lên phiên"
 
 keywords:
   - mem9

@@ -1,6 +1,10 @@
 ---
 name: odoo
 description: 查询 Odoo 数据，包括销售人员绩效、客户分析、订单、发票、CRM、会计、增值税、库存和 AR/AP。生成 WhatsApp 卡片、PDF、Excel。当用户明确提及 Odoo 或要求 Odoo 数据时使用。
+description_en: "Query Odoo data including sales force performance, customer analytics, orders, invoicing, CRM, accounting, VAT, inventory and AR/AP. Generate WhatsApp Cards, PDF, Excel. Used when the user explicitly mentions Odoo or requests Odoo data."
+description_ar: "الاستعلام عن بيانات Odoo بما في ذلك أداء قوة المبيعات، وتحليلات العملاء، والأوامر، والفواتير، وإدارة علاقات العملاء، والمحاسبة، وضريبة القيمة المضافة، والمخزون، والواقع المعزز/AP. إنشاء WhatsApp بطاقات، PDF، Excel. يُستخدم عندما يذكر المستخدم صراحةً Odoo أو يطلب بيانات Odoo."
+description_ms: "Kueri data Odoo, termasuk prestasi jurujual, analisis pelanggan, pesanan, invois, CRM, perakaunan, VAT, inventori dan AR/AP. Jana kad WhatsApp, PDF, Excel. Gunakan apabila pengguna menyebut Odoo secara jelas atau meminta data Odoo."
+description_vi: "Truy vấn dữ liệu Odoo, gồm hiệu suất nhân viên kinh doanh, phân tích khách hàng, đơn hàng, hóa đơn, CRM, kế toán, VAT, tồn kho và AR/AP. Tạo thẻ WhatsApp, PDF, Excel. Dùng khi người dùng đề cập rõ Odoo hoặc yêu cầu dữ liệu Odoo."
 
 ---
 

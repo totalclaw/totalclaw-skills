@@ -1,6 +1,10 @@
 ---
 name: instagram-reel-downloader-whatsapp
 description: 通过 sssinstagram.com 下载 Instagram Reel 并将其作为 WhatsApp 就绪的视频文件返回。当提供了卷 URL 并且 yt-dlp 被阻止或不首选时使用。
+description_en: "Download Instagram Reel via sssinstagram.com and return it as a WhatsApp ready video file. Used when volume URL is provided and yt-dlp is blocked or not preferred."
+description_ar: "قم بتنزيل Instagram Reel عبر sssinstagram.com وأعده كملف فيديو جاهز WhatsApp. يُستخدم عند توفير المجلد URL ويكون yt-dlp محظورًا أو غير مفضل."
+description_ms: "Muat turun Instagram Reel melalui sssinstagram.com dan kembalikan sebagai fail video sedia WhatsApp. Gunakan apabila URL reel diberikan dan yt-dlp disekat atau tidak diutamakan."
+description_vi: "Tải Instagram Reel qua sssinstagram.com và trả về dưới dạng tệp video sẵn sàng cho WhatsApp. Sử dụng khi cung cấp URL cuộn URL và yt-dlp bị chặn hoặc không được ưu tiên."
 
 ---
 

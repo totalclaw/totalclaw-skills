@@ -3,6 +3,10 @@ name: publora-bluesky
 description: |
   使用 Publora API 将内容发布或安排到 Bluesky。使用这个技能
   当用户想要通过 Publora 发布或安排 Bluesky 帖子时。
+description_en: "Publish or schedule content to Bluesky with the Publora API. Use this skill when the user wants to publish or schedule Bluesky posts via Publora."
+description_ar: "استخدم Publora API لنشر المحتوى أو جدولته على Bluesky. استخدم هذه المهارة عندما يريد المستخدم نشر منشور Bluesky أو جدولته عبر Publora."
+description_ms: "Gunakan Publora API untuk menerbitkan atau menjadualkan kandungan ke Bluesky. Gunakan Kemahiran ini apabila pengguna ingin menerbitkan atau menjadualkan siaran Bluesky melalui Publora."
+description_vi: "Sử dụng Publora API để đăng hoặc lên lịch nội dung lên Bluesky. Dùng Kỹ năng này khi người dùng muốn đăng hoặc lên lịch bài viết Bluesky qua Publora."
 
 ---
 

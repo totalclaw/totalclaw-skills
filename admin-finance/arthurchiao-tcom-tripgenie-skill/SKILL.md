@@ -1,6 +1,10 @@
 ---
 name: tripgenie
 description: TripGenie技能——处理酒店预订、航班搜索、景点推荐和旅行咨询
+description_en: "TripGenie skill - handles hotel bookings, flight searches, attraction recommendations and travel inquiries"
+description_ar: "مهارة TripGenie - يتعامل مع حجوزات الفنادق وعمليات البحث عن الرحلات الجوية وتوصيات المعالم السياحية واستفسارات السفر"
+description_ms: "Kemahiran TripGenie — mengendalikan tempahan hotel, carian penerbangan, cadangan tarikan dan pertanyaan perjalanan"
+description_vi: "Kỹ năng TripGenie — xử lý đặt phòng khách sạn, tìm kiếm chuyến bay, gợi ý điểm tham quan và tư vấn du lịch"
 homepage: https://www.trip.com/tripgenie
 metadata:
   openclaw:

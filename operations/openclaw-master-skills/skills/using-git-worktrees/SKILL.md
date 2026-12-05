@@ -1,6 +1,10 @@
 ---
 name: using-git-worktrees
 description: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification
+description_zh: "当开始需要与当前工作区隔离的功能开发，或在执行实施计划之前使用——创建隔离的 git worktree，并具备智能目录选择和安全校验"
+description_ar: "يُستخدم عند بدء عمل على ميزة تحتاج إلى عزلة عن مساحة العمل الحالية أو قبل تنفيذ خطط التنفيذ — ينشئ أشجار عمل git معزولة مع اختيار ذكي للدلائل وتحقق أمني"
+description_ms: "Gunakan apabila memulakan kerja ciri yang memerlukan pengasingan daripada ruang kerja semasa atau sebelum melaksanakan pelan pelaksanaan - mencipta worktree git terasing dengan pemilihan direktori pintar dan pengesahan keselamatan"
+description_vi: "Dùng khi bắt đầu công việc tính năng cần tách biệt khỏi workspace hiện tại hoặc trước khi thực thi kế hoạch triển khai - tạo git worktree tách biệt với lựa chọn thư mục thông minh và xác minh an toàn"
 ---
 
 # Using Git Worktrees

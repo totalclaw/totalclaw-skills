@@ -1,6 +1,10 @@
 ---
 name: fieldy
 description: 将 Fieldy webhook 转换为 Moltbot hook。
+description_en: "Convert Fieldy webhook to Moltbot hook."
+description_ar: "تحويل خطاف الويب Fieldy إلى خطاف Moltbot."
+description_ms: "Tukar webhook Fieldy kepada hook Moltbot."
+description_vi: "Chuyển webhook Fieldy thành hook Moltbot."
 
 ---
 

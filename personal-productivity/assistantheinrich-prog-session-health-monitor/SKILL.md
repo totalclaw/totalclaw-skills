@@ -1,6 +1,10 @@
 ---
 name: session-health-monitor
 description: OpenClaw 代理的上下文窗口健康状况监控 - 通过 Telegram、预压缩快照和内存轮换发出阈值警告。
+description_en: "OpenClaw Context window health monitoring for agents - Threshold warnings via Telegram, precompressed snapshots, and memory rotation."
+description_ar: "OpenClaw مراقبة صحة نافذة السياق للوكلاء - تحذيرات العتبة عبر Telegram، واللقطات المضغوطة مسبقًا، وتدوير الذاكرة."
+description_ms: "Pemantauan kesihatan tetingkap konteks untuk ejen OpenClaw - amaran ambang melalui Telegram, syot kilat prapemampatan dan putaran memori."
+description_vi: "Giám sát tình trạng cửa sổ ngữ cảnh của đại lý OpenClaw - cảnh báo ngưỡng qua Telegram, ảnh chụp nhanh trước nén và luân chuyển bộ nhớ."
 allowed-tools:
   - Bash
   - Read

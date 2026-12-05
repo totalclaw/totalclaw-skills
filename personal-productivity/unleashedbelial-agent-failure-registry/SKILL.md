@@ -1,6 +1,10 @@
 ---
 name: failure-registry
 description: 在代理故障注册表中搜索已知的代理故障、解决方案和经验教训。当遇到错误、调试问题或想要从其他代理记录的事后分析中学习时使用。还支持通过 GitHub PR 提交新的失败事后分析。
+description_en: "Search the agent fault registry for known agent faults, resolutions Solution, and lessons learned. Use when you encounter a bug, debug a problem, or want to learn from postmortems recorded by other agents. Submission of new failure postmortems via GitHub PR is also supported."
+description_ar: "ابحث في سجل أخطاء الوكيل عن أخطاء الوكيل المعروفة والحلول والدروس المستفادة. يُستخدم عندما تواجه خطأً ما، أو تصحح مشكلة ما، أو تريد التعلم من تحليلات ما بعد الحادث التي سجلها وكلاء آخرون. يتم أيضًا دعم إرسال تحليلات ما بعد الحادث لإخفاقات جديدة عبر GitHub PR."
+description_ms: "Cari kegagalan ejen yang diketahui, penyelesaian Penyelesaian dan pengajaran dalam daftar kegagalan ejen. Gunakan apabila menemui ralat, masalah nyahpepijat atau ingin belajar daripada analisis pasca-insiden yang direkodkan oleh ejen lain. Juga menyokong penghantaran analisis pasca-kegagalan baharu melalui PR GitHub."
+description_vi: "Tìm kiếm các sự cố tác nhân đã biết, cách giải quyết và bài học kinh nghiệm trong sổ đăng ký sự cố tác nhân. Dùng khi gặp lỗi, gỡ lỗi hoặc muốn học từ phân tích sau sự cố do các tác nhân khác ghi lại. Cũng hỗ trợ gửi phân tích sau sự cố thất bại mới qua PR GitHub."
 
 ---
 

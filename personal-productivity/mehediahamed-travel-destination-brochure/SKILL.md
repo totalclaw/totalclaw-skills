@@ -2,6 +2,10 @@
 name: travel-destination-brochure
 description: |
   根据城市名称构建旅游目的地场景和宣传册。从 OpenStreetCam 和 Wikimedia Commons 获取街道级别和地标图像，然后使用 VLM Run (vlmrun) 生成旅行视频和旅行计划。当用户想要一个城市的旅行手册、目的地指南、旅行视频或旅行计划时使用。
+description_en: "Build travel destination scenes and brochures from a city name. Fetch street-level and landmark images from OpenStreetCam and Wikimedia Commons, then generate travel videos and travel plans using VLM Run (vlmrun). Use when users want a travel brochure, destination guide, travel video, or travel plan for a city."
+description_ar: "بناء مشاهد وجهات سياحية وكتيبات بناءً على اسم المدينة. الحصول على صور على مستوى الشارع ومعالم من OpenStreetCam وWikimedia Commons، ثم استخدام VLM Run (vlmrun) لإنشاء فيديو سفر وخطة سفر. يُستخدم عندما يريد المستخدم كتيب سفر لمدينة، أو دليل وجهة، أو فيديو سفر، أو خطة سفر."
+description_ms: "Bina senario destinasi pelancongan dan buku panduan berdasarkan nama bandar. Dapatkan imej peringkat jalan dan mercu tanda daripada OpenStreetCam dan Wikimedia Commons, kemudian gunakan VLM Run (vlmrun) untuk menjana video perjalanan dan pelan perjalanan. Digunakan apabila pengguna mahukan buku panduan perjalanan, panduan destinasi, video perjalanan atau pelan perjalanan untuk sesuatu bandar."
+description_vi: "Xây dựng bối cảnh điểm đến du lịch và sách giới thiệu dựa trên tên thành phố. Lấy hình ảnh đường phố và địa danh từ OpenStreetCam và Wikimedia Commons, sau đó dùng VLM Run (vlmrun) để tạo video du lịch và kế hoạch du lịch. Sử dụng khi người dùng muốn có sách hướng dẫn du lịch, hướng dẫn điểm đến, video du lịch hoặc kế hoạch du lịch cho một thành phố."
 
 ---
 

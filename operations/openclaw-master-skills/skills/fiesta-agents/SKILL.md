@@ -1,6 +1,10 @@
 ---
 name: fiesta-agents
 description: "64 specialized AI agents across 11 departments — your complete AI agency with built-in certification, licensing, and payroll. Use individual agents for focused tasks or the orchestrator for complex multi-agent projects."
+description_zh: "跨 11 个部门的 64 个专业 AI 代理——您完整的 AI 机构，内置认证、许可和薪资功能。使用单个代理处理专注任务，或使用编排器处理复杂的多代理项目。"
+description_ar: "64 وكيل ذكاء اصطناعي متخصصًا عبر 11 قسمًا — وكالتك الكاملة للذكاء الاصطناعي مع شهادات وتراخيص ورواتب مدمجة. استخدم وكلاء فرديين للمهام المركزة أو المنسّق للمشاريع المعقدة متعددة الوكلاء."
+description_ms: "64 ejen AI khusus merentas 11 jabatan — agensi AI lengkap anda dengan pensijilan, pelesenan dan gaji terbina dalam. Gunakan ejen individu untuk tugasan fokus atau pengorkestra untuk projek berbilang ejen yang kompleks."
+description_vi: "64 tác nhân AI chuyên biệt trên 11 phòng ban — cơ quan AI hoàn chỉnh của bạn với chứng nhận, cấp phép và bảng lương tích hợp. Dùng từng tác nhân cho tác vụ tập trung hoặc trình điều phối cho dự án đa tác nhân phức tạp."
 version: 2.0.0
 author: Fiesta
 license: UNLICENSED

@@ -1,6 +1,10 @@
 ---
 name: airtable-automation
 description: 通过 Rube MCP (Composio) 自动执行 Airtable 任务：记录、库、表、字段、视图。始终首先在工具中搜索当前模式。
+description_en: "Automate Airtable tasks: records, libraries, tables, fields, views via Rube MCP (Composio). Always first search the tool for the current pattern."
+description_ar: "أتمتة مهام Airtable: السجلات والمكتبات والجداول والحقول وطرق العرض عبر Rube MCP (Composio). قم دائمًا بالبحث أولاً في الأداة عن النمط الحالي."
+description_ms: "Automasikan tugasan Airtable melalui Rube MCP (Composio): rekod, pangkalan, jadual, medan, paparan. Sentiasa cari mod semasa dalam alat terlebih dahulu."
+description_vi: "Tự động hóa các tác vụ Airtable qua Rube MCP (Composio): bản ghi, cơ sở, bảng, trường, chế độ xem. Luôn tìm kiếm chế độ hiện tại trong công cụ trước tiên."
 requires:
   mcp: [rube]
 ---

@@ -1,6 +1,10 @@
 ---
 name: agent-rate-limiter
 description: 通过基于层级的自动限制和指数退避来防止 429 错误。零依赖。作者：The Agent Wire (theagentwire.ai)
+description_en: "Prevent 429 errors with automatic tier-based throttling and exponential backoff. Zero dependencies. Author: The Agent Wire (theagentwire.ai)"
+description_ar: "منع حدوث 429 خطأ من خلال التقييد التلقائي المستند إلى الطبقة والتراجع الأسي. التبعيات صفر. المؤلف: سلك الوكيل (theagentwire.ai)"
+description_ms: "Elakkan ralat 429 melalui had automatik berasaskan hierarki dan pengunduran eksponen. Sifar kebergantungan. Oleh The Agent Wire (theagentwire.ai)"
+description_vi: "Ngăn lỗi 429 thông qua giới hạn tự động dựa trên tầng và giãn cách lũy thừa. Không phụ thuộc. Tác giả: The Agent Wire (theagentwire.ai)"
 homepage: https://theagentwire.ai
 metadata: { "openclaw": { "emoji": "⚡" } }
 ---

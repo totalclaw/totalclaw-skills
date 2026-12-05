@@ -1,6 +1,10 @@
 ---
 name: recruiter-assistant
 description: 专业的招聘流程助手。根据动态要求和人工智能熟练程度评估简历，提供关键的优缺点分析，并执行深圳特定的市场薪资基准（Boss直聘2026标准）。用于：(1) 严格的候选人筛选，(2) 关键技术评估，(3) 符合市场的薪资评估。
+description_en: "Professional recruitment process assistant. Evaluate resumes based on dynamic requirements and AI proficiency, provide key strengths and weaknesses analysis, and implement Shenzhen-specific market salary benchmarks (Boss Direct Recruitment 2026 Standards). Used for: (1) rigorous candidate screening, (2) critical skills assessment, (3) market-aligned salary evaluation."
+description_ar: "مساعد عملية التوظيف المهنية. قم بتقييم السير الذاتية بناءً على المتطلبات الديناميكية وكفاءة الذكاء الاصطناعي، وتوفير تحليل نقاط القوة والضعف الرئيسية، وتنفيذ معايير الرواتب الخاصة بالسوق في Shenzhen (معايير Boss Direct Recruitment 2026). يُستخدم في: (1) الفحص الدقيق للمرشحين، (2) تقييم المهارات المهمة، (3) تقييم الرواتب المتوافق مع السوق."
+description_ms: "Pembantu proses pengambilan profesional. Menilai resume berdasarkan keperluan dinamik dan kemahiran AI, memberikan analisis kekuatan dan kelemahan utama, serta melaksanakan penanda aras gaji pasaran khusus Shenzhen (standard Boss Zhipin 2026). Digunakan untuk: (1) penyaringan calon yang ketat, (2) penilaian teknikal utama, (3) penilaian gaji yang sepadan dengan pasaran."
+description_vi: "Trợ lý quy trình tuyển dụng chuyên nghiệp. Đánh giá sơ yếu lý lịch dựa trên yêu cầu động và mức độ thành thạo AI, cung cấp phân tích điểm mạnh và điểm yếu chính, và triển khai chuẩn lương thị trường đặc thù Thâm Quyến (Tiêu chuẩn Boss Direct Recruitment 2026). Dùng cho: (1) sàng lọc ứng viên nghiêm ngặt, (2) đánh giá kỹ năng quan trọng, (3) đánh giá lương phù hợp thị trường."
 
 ---
 

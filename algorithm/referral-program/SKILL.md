@@ -1,6 +1,14 @@
 ---
 name: referral-program
 description: 当用户想要创建、优化或分析推荐计划、联属计划或口碑策略时。当用户提及“推荐”、“附属机构”、“大使”、“口碑传播”、“病毒式传播”、“推荐朋友”或“合作伙伴计划”时也可使用。该技能涵盖项目设计、激励结构和增长优化。
+description_en: >-
+  When users want to create, optimize or analyze referral programs, affiliate programs or word-of-mouth strategies. Also used when users refer to "referral," "affiliate," "ambassador," "word of mouth," "viral," "refer a friend," or "partner program." This Skill covers project design, incentive structures, and growth optimization.
+description_ar: >-
+  عندما يرغب المستخدمون في إنشاء أو تحسين أو تحليل برامج الإحالة أو البرامج التابعة أو استراتيجيات الحديث الشفهي. يُستخدم أيضًا عندما يشير المستخدمون إلى "إحالة"، أو "شركة تابعة"، أو "سفير"، أو "الحديث الشفهي"، أو "الفيروسي"، أو "إحالة صديق"، أو "برنامج شريك". يغطي هذا مهارة تصميم المشروع وهياكل الحوافز وتحسين النمو.
+description_ms: >-
+  Apabila pengguna ingin mencipta, mengoptimumkan atau menganalisis program rujukan, program ahli gabungan atau strategi dari mulut ke mulut. Boleh juga digunakan apabila pengguna menyebut "rujukan", "ahli gabungan", "duta", "penyebaran dari mulut ke mulut", "penyebaran viral", "rujuk rakan" atau "program rakan kongsi". Kemahiran ini merangkumi reka bentuk program, struktur insentif dan pengoptimuman pertumbuhan.
+description_vi: >-
+  Khi người dùng muốn tạo, tối ưu hóa hoặc phân tích chương trình giới thiệu, chương trình liên kết hoặc chiến lược truyền miệng. Cũng có thể dùng khi người dùng đề cập đến "giới thiệu", "liên kết", "đại sứ", "truyền miệng", "lan truyền", "giới thiệu bạn bè" hoặc "chương trình đối tác". Kỹ năng này bao gồm thiết kế chương trình, cấu trúc khuyến khích và tối ưu hóa tăng trưởng.
 metadata:
   version: 1.1.0
 ---

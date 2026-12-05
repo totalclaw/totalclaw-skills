@@ -2,6 +2,10 @@
 name: lofy-projects
 description: |
   Lofy AI 助手的项目管理 — 通过里程碑、优先级评分引擎（紧迫性 × 工作相关性 × 动力 × 能量匹配）、会议准备自动化、时间记录、过时项目警报和工作会议建议来跟踪多个项目。在管理项目、确定工作优先级、准备会议或跟踪里程碑和截止日期时使用。
+description_en: "Project management for the Lofy AI assistant — track multiple projects via milestones, a priority scoring engine (urgency × work relevance × motivation × energy match), meeting prep automation, time logging, stale project alerts, and work meeting suggestions. Use when managing projects, prioritizing work, preparing for meetings, or tracking milestones and deadlines."
+description_ar: "إدارة المشاريع لمساعد Lofy AI — تتبّع مشاريع متعددة عبر المعالم ومحرك تقييم الأولويات (الإلحاح × صلة العمل × الدافع × مطابقة الطاقة)، وأتمتة التحضير للاجتماعات، وتسجيل الوقت، وتنبيهات المشاريع المتقادمة، واقتراحات اجتماعات العمل. يُستخدم عند إدارة المشاريع أو تحديد أولويات العمل أو التحضير للاجتماعات أو تتبّع المعالم والمواعيد النهائية."
+description_ms: "Pengurusan projek pembantu Lofy AI — menjejak berbilang projek melalui pencapaian, skor keutamaan Enjin (keterdesakan × kaitan kerja × motivasi × padanan tenaga), automasi persediaan mesyuarat, perekodan masa, amaran projek lapuk dan cadangan sesi kerja. Gunakan semasa mengurus projek, mengutamakan kerja, menyediakan mesyuarat atau menjejak pencapaian dan tarikh akhir."
+description_vi: "Quản lý dự án của trợ lý Lofy AI — theo dõi nhiều dự án qua cột mốc, công cụ chấm điểm ưu tiên (mức độ khẩn cấp × mức liên quan công việc × động lực × mức phù hợp năng lượng), tự động hóa chuẩn bị cuộc họp, ghi nhật ký thời gian, cảnh báo dự án quá hạn và đề xuất cuộc họp công việc. Sử dụng khi quản lý dự án, ưu tiên công việc, chuẩn bị cuộc họp hoặc theo dõi cột mốc và thời hạn."
 
 ---
 

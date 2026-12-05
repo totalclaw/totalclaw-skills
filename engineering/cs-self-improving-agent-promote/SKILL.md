@@ -1,6 +1,10 @@
 ---
 name: "promote"
 description: 将经过验证的模式从自动记忆 (MEMORY.md) 升级到 CLAUDE.md 或 .claude/rules/ 以便永久执行。
+description_en: "Upgrade validated modes from automatic Memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent execution."
+description_ar: "قم بترقية الأوضاع التي تم التحقق منها من الذاكرة التلقائي (MEMORY.md) إلى CLAUDE.md أو .claude/rules/ للتنفيذ الدائم."
+description_ms: "Naik taraf corak yang telah disahkan daripada Memori automatik (MEMORY.md) ke CLAUDE.md atau .claude/rules/ untuk pelaksanaan kekal."
+description_vi: "Nâng cấp các mẫu đã được xác minh từ Bộ nhớ tự động (MEMORY.md) lên CLAUDE.md hoặc .claude/rules/ để thực thi vĩnh viễn."
 command: /si:promote
 ---
 

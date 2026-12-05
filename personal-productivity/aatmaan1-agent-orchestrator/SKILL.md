@@ -3,6 +3,10 @@ name: agent-orchestrator
 description: |
   通过自主子代理协调复杂任务的元代理技能。将宏任务分解为子任务，使用动态生成的 SKILL.md 文件生成专门的子代理，协调基于文件的通信，合并结果，并在完成后解散代理。
   强制触发器：编排、多代理、分解任务、派生代理、子代理、并行代理、代理协调、任务分解、元代理、代理工厂、委托任务
+description_en: "Meta-agent skill for coordinating complex tasks through autonomous sub-agents. Decompose macro tasks into subtasks, spawn specialized sub-agents using dynamically generated SKILL.md files, coordinate file-based communication, merge results, and disband agents on completion. Mandatory triggers: orchestration, multi-agent, decompose task, spawn agent, sub-agent, parallel agents, agent coordination, task decomposition, meta-agent, agent factory, delegate task"
+description_ar: "مهارة وكيل ميتا لتنسيق المهام المعقدة عبر وكلاء فرعيين مستقلين. تفكك المهام الكبيرة إلى مهام فرعية، وتولّد وكلاء فرعيين متخصصين باستخدام ملفات SKILL.md المُنشأة ديناميكيًا، وتنسق التواصل القائم على الملفات، وتدمج النتائج، وتحل الوكلاء عند الانتهاء. محفزات إلزامية: التنسيق، الوكلاء المتعددون، تفكيك المهام، توليد الوكلاء، الوكلاء الفرعيون، الوكلاء المتوازون، تنسيق الوكلاء، تفكيك المهام، وكيل ميتا، مصنع الوكلاء، تفويض المهام"
+description_ms: "Meta-agen Kemahiran untuk menyelaras tugas kompleks melalui subagen autonomi. Pecahkan tugas makro kepada subtugas, jana subagen khusus menggunakan fail SKILL.md yang dijana secara dinamik, selaraskan komunikasi berasaskan fail, gabungkan hasil dan bubarkan agen selepas selesai. Pencetus wajib: orkestrasi, berbilang agen, pecah tugas, jana agen, subagen, agen selari, penyelarasan agen, penguraian tugas, meta-agen, kilang agen, delegasi tugas"
+description_vi: "Siêu tác nhân Kỹ năng điều phối các tác vụ phức tạp thông qua các tác nhân con tự chủ. Phân rã tác vụ vĩ mô thành tác vụ con, tạo tác nhân con chuyên biệt bằng tệp SKILL.md được tạo động, điều phối giao tiếp dựa trên tệp, hợp nhất kết quả và giải tán tác nhân khi hoàn thành. Trình kích hoạt bắt buộc: điều phối, đa tác nhân, phân rã tác vụ, tạo tác nhân, tác nhân con, tác nhân song song, điều phối tác nhân, phân rã tác vụ, siêu tác nhân, nhà máy tác nhân, ủy thác tác vụ"
 
 ---
 

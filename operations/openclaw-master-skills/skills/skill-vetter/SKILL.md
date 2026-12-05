@@ -2,6 +2,10 @@
 name: skill-vetter
 version: 1.0.0
 description: Security-first skill vetting for AI agents. Use before installing any skill from ClawdHub, GitHub, or other sources. Checks for red flags, permission scope, and suspicious patterns.
+description_zh: "面向 AI 代理的安全优先技能审查。在安装来自 ClawdHub、GitHub 或其他来源的任何技能之前使用。检查危险信号、权限范围和可疑模式。"
+description_ar: "فحص المهارات الأمني أولًا لوكلاء الذكاء الاصطناعي. استخدمها قبل تثبيت أي مهارة من ClawdHub أو GitHub أو مصادر أخرى. تفحص العلامات الحمراء ونطاق الأذونات والأنماط المشبوهة."
+description_ms: "Penyemakan kemahiran mengutamakan keselamatan untuk agen AI. Digunakan sebelum memasang mana-mana kemahiran daripada ClawdHub, GitHub atau sumber lain. Menyemak tanda bahaya, skop kebenaran dan corak mencurigakan."
+description_vi: "Thẩm định skill ưu tiên bảo mật cho agent AI. Dùng trước khi cài đặt bất kỳ skill nào từ ClawdHub, GitHub hoặc nguồn khác. Kiểm tra các dấu hiệu cảnh báo, phạm vi quyền và mẫu đáng ngờ."
 ---
 
 # Skill Vetter 🔒

@@ -1,6 +1,10 @@
 ---
 name: lieutenant
 description: AI代理安全和信任验证。扫描消息、代理卡和 A2A 通信以发现提示注入、越狱和恶意模式。在保护代理免受攻击、验证外部代理或扫描不受信任的内容时使用。
+description_en: "AI agent security and trust verification. Scan messages, proxy cards, and A2A communications for tip injection, jailbreaks, and malicious patterns. Use when protecting proxies from attacks, authenticating external proxies, or scanning for untrusted content."
+description_ar: "أمان وكيل الذكاء الاصطناعي والتحقق من الثقة. قم بمسح الرسائل وبطاقات الوكيل واتصالات A2A بحثًا عن المعلومات وكسر الحماية والأنماط الضارة. يُستخدم عند حماية الوكلاء من الهجمات، أو مصادقة الوكلاء الخارجيين، أو البحث عن محتوى غير موثوق به."
+description_ms: "Pengesahan keselamatan dan kepercayaan agen AI. Imbas mesej, kad agen dan komunikasi A2A untuk mengesan suntikan gesaan, jailbreak dan corak berniat jahat. Gunakan semasa melindungi agen daripada serangan, mengesahkan agen luaran atau mengimbas kandungan tidak dipercayai."
+description_vi: "Xác minh an toàn và tin cậy của tác nhân AI. Quét tin nhắn, thẻ tác nhân và giao tiếp A2A để phát hiện chèn lệnh, thoát khỏi hộp cát và các mẫu độc hại. Sử dụng khi bảo vệ tác nhân khỏi tấn công, xác minh tác nhân bên ngoài hoặc quét nội dung không đáng tin cậy."
 
 ---
 

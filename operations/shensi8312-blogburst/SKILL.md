@@ -2,6 +2,10 @@
 name: BlogBurst - Virtual CMO Agent
 description: |
   您的人工智能首席营销官。运行整个营销的自主代理 — 自动发布到 Twitter/X、Bluesky、Telegram、Discord、自动与受众互动（回复、点赞、关注）、运行 SEO/GEO 审核、跟踪竞争对手、扫描社区寻找机会、了解有效方法并持续优化。 50 多个国家/地区，发布了 1000 多个帖子。提供免费套餐。
+description_en: "Your AI Chief Marketing Officer. An autonomous agent that runs all of marketing — auto-posts to Twitter/X, Bluesky, Telegram, Discord, auto-engages with the audience (replies, likes, follows), runs SEO/GEO audits, tracks competitors, scans communities for opportunities, learns what works, and continuously optimizes. 50+ countries, 1000+ posts published. Free tier available."
+description_ar: "مدير التسويق التنفيذي بالذكاء الاصطناعي. وكيل مستقل يدير التسويق كاملًا — ينشر تلقائيًا على Twitter/X وBluesky و Telegram و Discord، ويتفاعل تلقائيًا مع الجمهور (ردود، إعجابات، متابعات)، ويجري تدقيق SEO/GEO، ويتتبع المنافسين، ويمسح المجتمعات بحثًا عن الفرص، ويتعلم ما ينجح ويحسّن باستمرار. أكثر من 50 دولة، وأكثر من 1000 منشور. تتوفر خطة مجانية."
+description_ms: "Ketua pegawai pemasaran AI anda. Ejen autonomi yang menjalankan keseluruhan pemasaran — siarkan secara automatik ke Twitter/X, Bluesky, Telegram, Discord, berinteraksi secara automatik dengan audiens (balas, suka, ikut), jalankan audit SEO/GEO, jejak pesaing, imbas komuniti untuk peluang, pelajari apa yang berkesan dan optimumkan secara berterusan. Lebih 50 negara, lebih 1000 siaran diterbitkan. Pelan percuma tersedia."
+description_vi: "Giám đốc tiếp thị AI của bạn. Tác nhân tự chủ vận hành toàn bộ tiếp thị — tự động đăng lên Twitter/X, Bluesky, Telegram, Discord, tự động tương tác với khán giả (trả lời, thích, theo dõi), chạy kiểm toán SEO/GEO, theo dõi đối thủ, quét cộng đồng tìm cơ hội, học điều hiệu quả và liên tục tối ưu. Hơn 50 quốc gia, hơn 1000 bài đăng đã xuất bản. Có gói miễn phí."
 homepage: https://blogburst.ai
 metadata:
   {"openclaw": {"emoji": "🤖", "requires": {"env": ["BLOGBURST_API_KEY"]}, "primaryEnv": "BLOGBURST_API_KEY"}}

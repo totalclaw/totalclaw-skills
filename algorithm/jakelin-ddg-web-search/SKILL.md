@@ -2,6 +2,10 @@
 name: ddg-search
 description: |
   通过 web_fetch 使用 DuckDuckGo Lite 进行无需 API 密钥的 Web 搜索。当 web_search 因 Missing_brave_api_key 错误而失败时，或者当您需要搜索 Web 并且未配置搜索 API 时，可用作后备。提供研究查询的标题、URL 和片段。零依赖性——仅适用于内置的 web_fetch 工具。
+description_en: "Web search without a API key using DuckDuckGo Lite via web_fetch. Use as a fallback when web_search fails with a Missing_brave_api_key error, or when you need to search the web and no search API is configured. Provides titles, URL and snippets for research queries. Zero dependencies — works with only the built-in web_fetch tool."
+description_ar: "بحث ويب عبر DuckDuckGo Lite باستخدام web_fetch دون الحاجة إلى مفتاح API. يُستخدم كبديل احتياطي عندما يفشل web_search بخطأ Missing_brave_api_key، أو عندما تحتاج إلى البحث في الويب ولم يُضبط مفتاح البحث API. يوفر العناوين و URL والمقتطفات لاستعلامات البحث. بلا اعتماديات — يعمل فقط مع أداة web_fetch المدمجة."
+description_ms: "Lakukan carian Web tanpa kunci API menggunakan DuckDuckGo Lite melalui web_fetch. Gunakan sebagai sandaran apabila web_search gagal disebabkan ralat Missing_brave_api_key, atau apabila anda perlu mencari Web dan kunci carian API belum dikonfigurasikan. Menyediakan tajuk, URL dan coretan untuk pertanyaan penyelidikan. Sifar kebergantungan—hanya berfungsi dengan alat web_fetch terbina dalam."
+description_vi: "Tìm kiếm Web không cần khóa API bằng DuckDuckGo Lite qua web_fetch. Dùng làm dự phòng khi web_search thất bại do lỗi Missing_brave_api_key hoặc khi bạn cần tìm kiếm Web mà chưa cấu hình API tìm kiếm. Cung cấp tiêu đề, URL và đoạn trích cho truy vấn nghiên cứu. Không phụ thuộc — chỉ dùng công cụ web_fetch tích hợp."
 
 ---
 

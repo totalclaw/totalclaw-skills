@@ -1,6 +1,10 @@
 ---
 name: repliz
 description: Repliz 社交媒体管理 API 集成。使用 Repliz 来管理社交媒体帐户、日程和评论。需要 REPLIZ_ACCESS_KEY 和 REPLIZ_SECRET_KEY 环境变量。
+description_en: "Repliz Social Media Management API integration. Use Repliz to manage your social media accounts, schedule, and comments. Requires REPLIZ_ACCESS_KEY and REPLIZ_SECRET_KEY environment variables."
+description_ar: "Repliz إدارة وسائل التواصل الاجتماعي API التكامل. استخدم Repliz لإدارة حساباتك على وسائل التواصل الاجتماعي وجدولك الزمني وتعليقاتك. يتطلب متغيرات البيئة REPLIZ_ACCESS_KEY وREPLIZ_SECRET_KEY."
+description_ms: "Integrasi pengurusan media sosial Repliz API. Gunakan Repliz untuk mengurus akaun media sosial, jadual dan komen. Memerlukan pemboleh ubah persekitaran REPLIZ_ACCESS_KEY dan REPLIZ_SECRET_KEY."
+description_vi: "Tích hợp quản lý mạng xã hội Repliz API. Sử dụng Repliz để quản lý tài khoản mạng xã hội, lịch trình và bình luận. Cần biến môi trường REPLIZ_ACCESS_KEY và REPLIZ_SECRET_KEY."
 homepage: https://repliz.com
 metadata: {"clawdbot":{"emoji":"📱","requires":{"bins":["curl"],"env":["REPLIZ_ACCESS_KEY","REPLIZ_SECRET_KEY"]},"primaryEnv":"REPLIZ_ACCESS_KEY"}}
 ---

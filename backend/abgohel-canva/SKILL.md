@@ -2,6 +2,10 @@
 name: canva
 version: 1.0.0
 description: 通过 Connect API 创建、导出和管理 Canva 设计。以编程方式生成社交帖子、轮播和图形。
+description_en: "Create, export, and manage Canva designs with Connect API. Programmatically generate social posts, carousels, and graphics."
+description_ar: "قم بإنشاء تصميمات Canva وتصديرها وإدارتها باستخدام Connect API. إنشاء منشورات اجتماعية ودوامات ورسومات برمجيًا."
+description_ms: "Cipta, eksport dan urus reka bentuk Canva melalui Connect API. Jana siaran sosial, karusel dan grafik secara pengaturcaraan."
+description_vi: "Tạo, xuất và quản lý thiết kế Canva qua Connect API. Tạo bài đăng xã hội, băng chuyền và đồ họa theo cách lập trình."
 homepage: https://github.com/abgohel/canva-skill
 metadata: {"clawdbot":{"emoji":"🎨","category":"design","requires":{"env":["CANVA_CLIENT_ID","CANVA_CLIENT_SECRET"]}}}
 ---

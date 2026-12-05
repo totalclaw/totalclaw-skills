@@ -1,6 +1,10 @@
 ---
 name: skill-search
 description: 使用关键字搜索、语义搜索或法学硕士支持的任务匹配来查找和检索可用技能。当代理需要发现、搜索技能或将技能与任务智能匹配时使用。支持混合搜索（BM25+语义）、自然语言任务描述、智能技能推荐。
+description_en: "Find and retrieve available Skill using keyword search, semantic search, or LLM supported task matching. Used when an agent needs to discover, search for, or intelligently match Skill to a task. Supports hybrid search (BM25+semantics), natural language task description, and intelligent Skill recommendation."
+description_ar: "ابحث عن المهارات المتاحة واسترجعها باستخدام البحث عن الكلمات الرئيسية، أو البحث الدلالي، أو مطابقة المهام المدعومة من LLM. يُستخدم عندما يحتاج الوكيل إلى اكتشاف المهارات أو البحث عنها أو مطابقتها بذكاء مع مهمة ما. يدعم البحث المختلط (BM25+دلالات)، ووصف المهام باللغة الطبيعية، والتوصية الذكية بالمهارات."
+description_ms: "Gunakan carian kata kunci, carian semantik atau padanan tugas yang disokong LLM untuk mencari dan mendapatkan Kemahiran yang tersedia. Gunakan apabila ejen perlu menemui, mencari Kemahiran atau memadankan Kemahiran secara pintar dengan tugas. Menyokong carian hibrid (BM25+semantik), penerangan tugas bahasa semula jadi, cadangan Kemahiran pintar."
+description_vi: "Sử dụng tìm kiếm từ khóa, tìm kiếm ngữ nghĩa hoặc khớp tác vụ hỗ trợ LLM để tìm và truy xuất Kỹ năng khả dụng. Dùng khi tác nhân cần khám phá, tìm kiếm Kỹ năng hoặc khớp thông minh Kỹ năng với tác vụ. Hỗ trợ tìm kiếm kết hợp (BM25+ngữ nghĩa), mô tả tác vụ bằng ngôn ngữ tự nhiên, gợi ý Kỹ năng thông minh."
 triggers:
   - "search skills"
   - "find a skill"

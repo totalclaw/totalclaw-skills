@@ -2,6 +2,10 @@
 name: neolata-mem
 version: 0.8.4
 description: 用于人工智能代理的图本机内存引擎 - 混合向量+关键字搜索、生物衰退、Zettelkasten 链接、信任门控冲突解决、可解释性、事件、压缩和整合。零依赖。 npm 安装并运行。
+description_en: "Graph-native memory for artificial intelligence agents Engine - Hybrid vector + keyword search, biological decay, Zettelkasten linking, trust-gated conflict resolution, interpretability, events, compression and integration. Zero dependencies. npm install and run."
+description_ar: "محرك ذاكرة أصلي للرسوم البيانية لعملاء الذكاء الاصطناعي - بحث هجين بالمتجهات + الكلمات الرئيسية، والتحلل البيولوجي، وربط Zettelkasten، وحل النزاعات عن طريق الثقة، وقابلية التفسير، والأحداث، والضغط والتكامل. التبعيات صفر. تثبيت وتشغيل npm."
+description_ms: "Memori asli graf untuk ejen AI Enjin - carian hibrid vektor+kata kunci, pereputan biologi, pautan Zettelkasten, penyelesaian konflik berpagar kepercayaan, kebolehtafsiran, peristiwa, pemampatan dan penyatuan. Sifar kebergantungan. npm install dan jalankan."
+description_vi: "Bộ nhớ gốc đồ thị Công cụ cho AI agent - tìm kiếm kết hợp vector + từ khóa, phân rã sinh học, liên kết Zettelkasten, giải quyết xung đột có cổng tin cậy, khả năng giải thích, sự kiện, nén và củng cố. Không phụ thuộc. Cài đặt npm và chạy."
 metadata:
   openclaw:
     requires:

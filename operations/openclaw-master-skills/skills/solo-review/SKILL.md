@@ -1,6 +1,13 @@
 ---
 name: solo-review
 description: Final code review and quality gate — run tests, check coverage, audit security, verify acceptance criteria from spec, and generate ship-ready report. Use when user says "review code", "quality check", "is it ready to ship", "final review", or after /deploy completes. Do NOT use for planning (use /plan) or building (use /build).
+description_zh: "最终代码审查与质量把关——运行测试、检查覆盖率、审计安全性、验证规格中的验收标准，并生成可发布报告。当用户说“审查代码”“质量检查”“可以发布了吗”“最终审查”时，或在 /deploy 完成后使用。不要用于规划（使用 /plan）或构建（使用 /build）。"
+description_ar: >-
+  مراجعة الكود النهائية وبوابة الجودة — شغّل الاختبارات، وتحقق من التغطية، ودقّق الأمان، وتحقق من معايير القبول في المواصفات، وأنشئ تقريرًا جاهزًا للإطلاق. استخدمه عندما يقول المستخدم "review code" أو "quality check" أو "is it ready to ship" أو "final review" أو بعد اكتمال /deploy. لا تستخدمه للتخطيط (استخدم /plan) أو البناء (استخدم /build).
+description_ms: >-
+  Semakan kod akhir dan gerbang kualiti — jalankan ujian, semak liputan, audit keselamatan, sahkan kriteria penerimaan daripada spesifikasi dan jana laporan sedia penghantaran. Gunakan apabila pengguna berkata "review code", "quality check", "is it ready to ship", "final review" atau selepas /deploy selesai. JANGAN gunakan untuk perancangan (guna /plan) atau pembinaan (guna /build).
+description_vi: >-
+  Đánh giá mã cuối cùng và cổng chất lượng — chạy kiểm thử, kiểm tra độ phủ, kiểm toán bảo mật, xác minh tiêu chí chấp nhận từ đặc tả và tạo báo cáo sẵn sàng phát hành. Dùng khi người dùng nói "review code", "quality check", "is it ready to ship", "final review" hoặc sau khi /deploy hoàn tất. KHÔNG dùng để lập kế hoạch (dùng /plan) hoặc xây dựng (dùng /build).
 license: MIT
 metadata:
   author: fortunto2

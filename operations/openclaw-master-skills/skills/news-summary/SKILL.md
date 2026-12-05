@@ -1,6 +1,10 @@
 ---
 name: news-summary
 description: This skill should be used when the user asks for news updates, daily briefings, or what's happening in the world. Fetches news from trusted international RSS feeds and can create voice summaries.
+description_zh: "当用户要求新闻更新、每日简报或了解世界动态时应使用此技能。从可信的国际 RSS 源获取新闻，并可生成语音摘要。"
+description_ar: "يجب استخدام هذه المهارة عندما يطلب المستخدم تحديثات الأخبار أو إحاطات يومية أو ما يحدث في العالم. تجلب الأخبار من خلاصات RSS الدولية الموثوقة ويمكنها إنشاء ملخصات صوتية."
+description_ms: "Kemahiran ini harus digunakan apabila pengguna meminta kemas kini berita, taklimat harian atau apa yang berlaku di dunia. Mengambil berita daripada suapan RSS antarabangsa yang dipercayai dan boleh mencipta ringkasan suara."
+description_vi: "Kỹ năng này nên dùng khi người dùng yêu cầu cập nhật tin tức, bản tin hằng ngày hoặc tình hình thế giới. Lấy tin từ các nguồn RSS quốc tế đáng tin cậy và có thể tạo tóm tắt bằng giọng nói."
 ---
 
 # News Summary

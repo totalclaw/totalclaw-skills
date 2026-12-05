@@ -2,6 +2,10 @@
 name: youtube-downloader
 description: |
   从 YouTube URL 下载音频 (MP3) 和视频 (MP4) 文件。当用户想要将 YouTube 视频转换为文件、提取音乐/歌曲、下载视频以供离线观看、保存教育内容或处理播放列表时使用。处理单个视频、播放列表和带有质量选项的批量下载。
+description_en: "Download audio (MP3) and video (MP4) files from YouTube URL. Use when the user wants to convert a YouTube video to a file, extract music/songs, download a video for offline viewing, save educational content, or process playlists. Handles single videos, playlists, and batch downloads with quality options."
+description_ar: "تنزيل ملفات الصوت (MP3) والفيديو (MP4) من YouTube URL. يُستخدم عندما يريد المستخدم تحويل فيديو YouTube إلى ملف، استخراج الموسيقى/الأغاني، تنزيل الفيديو للمشاهدة دون اتصال، حفظ المحتوى التعليمي أو معالجة قوائم التشغيل. يتعامل مع الفيديوهات الفردية وقوائم التشغيل والتنزيلات الجماعية مع خيارات الجودة."
+description_ms: "Muat turun fail audio (MP3) dan video (MP4) daripada URL YouTube. Gunakan apabila pengguna ingin menukar video YouTube kepada fail, mengekstrak muzik/lagu, memuat turun video untuk tontonan luar talian, menyimpan kandungan pendidikan atau memproses senarai main. Mengendalikan video tunggal, senarai main dan muat turun pukal dengan pilihan kualiti."
+description_vi: "Tải xuống tệp âm thanh (MP3) và video (MP4) từ URL YouTube. Dùng khi người dùng muốn chuyển video YouTube thành tệp, trích xuất nhạc/bài hát, tải video để xem ngoại tuyến, lưu nội dung giáo dục hoặc xử lý danh sách phát. Xử lý video đơn lẻ, danh sách phát và tải hàng loạt với tùy chọn chất lượng."
 
 ---
 

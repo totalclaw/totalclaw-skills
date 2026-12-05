@@ -3,6 +3,10 @@ name: skillsentry
 display_name: SkillSentry
 version: 1.1.0
 description: OpenClaw安全审计+提示注入检测器。扫描网关/漏洞/cron/PI 模式。用于防疯狂安装。
+description_en: "OpenClaw Security audit + prompt injection detector. Scan for gateway/vulnerabilities/cron/PI mode. Used to prevent crazy installation."
+description_ar: "OpenClaw التدقيق الأمني + كاشف الحقن الفوري. البحث عن البوابة/نقاط الضعف/cron/وضع PI. يستخدم لمنع التثبيت المجنون."
+description_ms: "OpenClawJuruaudit keselamatan + pengesan suntikan gesaan. Imbas get/kerentanan/cron/corak PI. Untuk pemasangan anti-gila."
+description_vi: "OpenClaw Kiểm tra bảo mật + phát hiện chèn lệnh. Quét cổng/lỗ hổng/cron/mẫu PI. Dùng để chống cài đặt điên rồ."
 category: security
 author: Jeffrey Coleman (smallbizailab79@gmail.com)
 price: 9.99

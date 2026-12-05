@@ -3,6 +3,14 @@ name: serp-analysis
 version: "4.0.0"
 description: |
   分析搜索引擎结果页面以了解排名因素、SERP 功能、用户意图模式和 AI 概述触发器。当用户要求“分析搜索结果”、“SERP 分析”、“排名是什么”、“SERP 功能”、“为什么此页面排名”、“特色片段”、“AI 概述”或“Google 显示什么”时使用。要跟踪一段时间内的排名，请参阅排名跟踪器。有关关键字发现，请参阅关键字研究。
+description_en: >-
+  Analyze search engine results pages to understand ranking factors, SERP features, user intent patterns, and AI overview triggers. Use when the user asks to "analyze search results", "SERP analysis", "what ranks", "SERP features", "why does this page rank", "featured snippet", "AI overview", or "what does Google show". To track rankings over time, see the rank tracker. For keyword discovery, see keyword research.
+description_ar: >-
+  تحليل صفحات نتائج محركات البحث لفهم عوامل الترتيب وميزات SERP وأنماط نية المستخدم ومحفزات نظرة AI العامة. يُستخدم عندما يطلب المستخدم "تحليل نتائج البحث" أو "تحليل SERP" أو "ما هو الترتيب" أو "ميزات SERP" أو "لماذا تترتب هذه الصفحة" أو "المقتطف المميز" أو "نظرة AI العامة" أو "ماذا يعرض Google". لتتبع الترتيب عبر الوقت، راجع متتبع الترتيب. لاكتشاف الكلمات المفتاحية، راجع بحث الكلمات المفتاحية.
+description_ms: >-
+  Analisis halaman hasil carian Enjin untuk memahami faktor kedudukan, ciri SERP, corak niat pengguna dan pencetus ringkasan AI. Gunakan apabila pengguna meminta "analisis hasil carian", "analisis SERP", "apakah kedudukan", "ciri SERP", "mengapa halaman ini berada dalam kedudukan", "petikan pilihan", "ringkasan AI" atau "apa yang dipaparkan Google". Untuk menjejak kedudukan dari semasa ke semasa, rujuk Penjejak Kedudukan. Untuk penemuan kata kunci, rujuk Penyelidikan Kata Kunci.
+description_vi: >-
+  Phân tích trang kết quả tìm kiếm Công cụ để hiểu các yếu tố xếp hạng, tính năng SERP, mô hình ý định người dùng và yếu tố kích hoạt tổng quan AI. Dùng khi người dùng yêu cầu "phân tích kết quả tìm kiếm", "phân tích SERP", "xếp hạng là gì", "tính năng SERP", "tại sao trang này xếp hạng", "đoạn trích nổi bật", "tổng quan AI" hoặc "Google hiển thị gì". Để theo dõi xếp hạng theo thời gian, hãy xem Trình theo dõi xếp hạng. Về khám phá từ khóa, hãy xem Nghiên cứu từ khóa.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 allowed-tools: WebFetch

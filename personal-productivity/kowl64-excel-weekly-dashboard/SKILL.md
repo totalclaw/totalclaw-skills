@@ -1,6 +1,10 @@
 ---
 name: excel-weekly-dashboard
 description: 设计可刷新的 Excel 仪表板（Power Query + 结构化表 + 验证 + 数据透视报告）。当您需要可重复的每周 KPI 工作簿并通过最少的手动工作从文件进行更新时使用。
+description_en: "Design refreshable Excel dashboards (Power Query + Structured Tables + Validation + Pivot Reports). Use when you need a weekly KPI workbook that is repeatable and updated from a file with minimal manual work."
+description_ar: "تصميم لوحات معلومات Excel قابلة للتحديث (Power Query + الجداول المنظمة + التحقق من الصحة + التقارير المحورية). استخدمه عندما تحتاج إلى مصنف KPI أسبوعي قابل للتكرار وتحديثه من ملف بأقل قدر من العمل اليدوي."
+description_ms: "Reka papan pemuka Excel yang boleh dimuat semula (Power Query + jadual berstruktur + pengesahan + laporan pivot). Gunakan apabila anda memerlukan buku kerja KPI mingguan yang boleh diulang dan dikemas kini daripada fail dengan kerja manual minimum."
+description_vi: "Thiết kế bảng điều khiển Excel có thể làm mới (Power Query + bảng có cấu trúc + xác thực + báo cáo pivot). Sử dụng khi bạn cần sổ KPI hàng tuần có thể lặp lại và cập nhật từ tệp với thao tác thủ công tối thiểu."
 
 ---
 

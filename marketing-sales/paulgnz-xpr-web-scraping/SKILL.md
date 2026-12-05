@@ -1,6 +1,10 @@
 ---
 name: web-scraping
 description: 用于从网页获取和提取数据的网络抓取工具
+description_en: "Web scraping tools for getting and extracting data from web pages"
+description_ar: "أدوات تجريف الويب للحصول على البيانات واستخراجها من صفحات الويب"
+description_ms: "Alat pengikisan web untuk mendapatkan dan mengekstrak data daripada halaman web"
+description_vi: "Công cụ thu thập dữ liệu web để lấy và trích xuất dữ liệu từ trang web"
 
 ---
 

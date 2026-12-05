@@ -2,6 +2,10 @@
 name: lightning-mcp-server
 description: |
   为 Lightning Node Connect (LNC) 构建并配置 MCP 服务器。使用配对短语通过加密的 WebSocket 隧道将 AI 助手连接到 lnd 节点 - 无需直接网络访问或 TLS 证书。默认只读（18 个用于查询节点状态、通道、支付、发票、节点、链上数据的工具）。
+description_en: "Build and configure a MCP server for Lightning Node Connect (LNC). Connect an AI assistant to an lnd node through an encrypted WebSocket tunnel using a pairing phrase — no direct network access or TLS certificates required. Read-only by default (18 tools for querying node status, channels, payments, invoices, nodes, and on-chain data)."
+description_ar: "إنشاء وتكوين خادم MCP لـ Lightning Node Connect (LNC). استخدم عبارة الاقتران لتوصيل مساعد AI بعقدة lnd عبر نفق WebSocket مشفّر - دون الحاجة إلى وصول شبكي مباشر أو شهادات TLS. للقراءة فقط افتراضيًا (18 أداة للاستعلام عن حالة العقدة والقنوات والمدفوعات والفواتير والعقد وبيانات السلسلة)."
+description_ms: "Bina dan konfigurasikan pelayan MCP untuk Lightning Node Connect (LNC). Sambungkan pembantu AI ke nod lnd melalui terowong WebSocket yang disulitkan menggunakan frasa berpasangan - tanpa akses rangkaian langsung atau sijil TLS. Lalai baca sahaja (18 alat untuk pertanyaan status nod, saluran, pembayaran, invois, nod, data rantaian)."
+description_vi: "Xây dựng và định cấu hình máy chủ MCP cho Lightning Node Connect (LNC). Kết nối trợ lý AI với nút lnd qua đường hầm WebSocket được mã hóa bằng cụm từ ghép nối - không cần truy cập mạng trực tiếp hoặc chứng chỉ TLS. Mặc định chỉ đọc (18 công cụ để truy vấn trạng thái nút, kênh, thanh toán, hóa đơn, nút, dữ liệu trên chuỗi)."
 
 ---
 

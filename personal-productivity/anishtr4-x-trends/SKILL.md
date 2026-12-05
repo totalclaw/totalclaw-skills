@@ -1,6 +1,10 @@
 ---
 name: x-trends
 description: 使用公共聚合器获取任何国家/地区 X (Twitter) 上当前最热门的主题。
+description_en: "Get the hottest topics currently trending on X (Twitter) in any country using a public aggregator."
+description_ar: "احصل على أهم المواضيع المتداولة حاليًا على X (Twitter) في أي بلد باستخدام مجمع عام."
+description_ms: "Gunakan agregator awam untuk mendapatkan topik paling hangat semasa di X (Twitter) bagi mana-mana negara/wilayah."
+description_vi: "Sử dụng trình tổng hợp công khai để lấy các chủ đề đang thịnh hành nhất trên X (Twitter) cho bất kỳ quốc gia/khu vực nào."
 version: 1.2.0
 author: Ani
 license: MIT

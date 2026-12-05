@@ -1,6 +1,10 @@
 ---
 name: image-enhancer
 description: 通过增强分辨率、清晰度和清晰度来提高图像质量，尤其是屏幕截图的质量。非常适合为演示文稿、文档或社交媒体帖子准备图像。
+description_en: "Improve image quality, especially screenshots, by enhancing resolution, sharpness and sharpness. Ideal for preparing images for presentations, documents or social media posts."
+description_ar: "تحسين جودة الصورة، وخاصة لقطات الشاشة، من خلال تحسين الدقة والوضوح. مثالية لإعداد الصور للعروض التقديمية أو المستندات أو منشورات الوسائط الاجتماعية."
+description_ms: "Tingkatkan kualiti imej, terutamanya tangkapan skrin, melalui peningkatan resolusi, kejelasan dan ketajaman. Sesuai untuk menyediakan imej bagi pembentangan, dokumen atau siaran media sosial."
+description_vi: "Cải thiện chất lượng hình ảnh, đặc biệt là ảnh chụp màn hình, bằng cách tăng độ phân giải, độ rõ nét và độ sắc nét. Lý tưởng để chuẩn bị hình ảnh cho bài thuyết trình, tài liệu hoặc bài đăng mạng xã hội."
 version: 1.0.0
 metadata:
   openclaw:

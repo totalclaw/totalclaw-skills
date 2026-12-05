@@ -1,6 +1,10 @@
 ---
 name: appdeploy
 description: 使用后端 API、数据库、文件存储、AI 操作、身份验证、实时和 cron 作业部署 Web 应用程序。当用户请求部署或发布网站或 Web 应用程序并需要公共 URL 时使用。通过curl 使用HTTP API。
+description_en: "Deployed web applications using backend API, database, file storage, AI operations, authentication, real-time and cron jobs. Used when a user requests to deploy or publish a website or web application and requires public URL. Use HTTP API via curl."
+description_ar: "تم نشر تطبيقات الويب باستخدام الواجهة الخلفية API وقاعدة البيانات وتخزين الملفات وعمليات الذكاء الاصطناعي والمصادقة والوقت الحقيقي ووظائف cron. يُستخدم عندما يطلب المستخدم نشر أو نشر موقع ويب أو تطبيق ويب ويتطلب URL عامًا. استخدم HTTP API عبر الضفيرة."
+description_ms: "Deploy aplikasi web menggunakan API bahagian belakang, pangkalan data, storan fail, operasi AI, pengesahan identiti, masa nyata dan cron tugas. Gunakan apabila pengguna meminta untuk deploy atau terbitkan laman web atau aplikasi web dan memerlukan URL awam. Gunakan HTTP API melalui curl."
+description_vi: "Triển khai ứng dụng web với backend API, cơ sở dữ liệu, lưu trữ tệp, thao tác AI, xác thực, thời gian thực và tác vụ cron. Dùng khi người dùng yêu cầu triển khai hoặc xuất bản trang web hay ứng dụng web và cần URL công khai. Dùng HTTP API qua curl."
 allowed-tools:
   - Bash
 metadata:

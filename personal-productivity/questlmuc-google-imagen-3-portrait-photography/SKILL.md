@@ -1,6 +1,10 @@
 ---
 name: google-imagen-3-portrait-photography
 description: 使用 Google Imagen 3 生成专业的肖像摄影。在使用专业灯光和构图创建逼真的肖像、头像或艺术人物摄影时使用。
+description_en: "Generate professional portrait photography with Google Imagen 3. Use when creating realistic portraits, headshots, or artistic figure photography using professional lighting and composition."
+description_ar: "أنشئ صورًا فوتوغرافية احترافية باستخدام Google Imagen 3. استخدمها عند إنشاء صور شخصية واقعية أو لقطات للرأس أو تصوير فوتوغرافي لشخصيات فنية باستخدام الإضاءة والتركيبات الاحترافية."
+description_ms: "Gunakan Google Imagen 3 untuk menjana fotografi potret profesional. Gunakan semasa mencipta potret realistik, avatar atau fotografi figura artistik dengan pencahayaan dan komposisi profesional."
+description_vi: "Tạo ảnh chân dung chuyên nghiệp bằng Google Imagen 3. Sử dụng khi tạo ảnh chân dung, ảnh đại diện hoặc ảnh chụp người nghệ thuật chân thực với ánh sáng và bố cục chuyên nghiệp."
 
 ---
 

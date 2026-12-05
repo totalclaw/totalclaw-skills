@@ -1,6 +1,10 @@
 ---
 name: knot-tying-rope-work
 description: 适合日常和户外使用的实用打结和绳索技巧。当有人需要固定负载、搭建营地、绑住东西、连接绳索或想要学习跨每个手动领域的基本身体技能时使用。
+description_en: "Practical knotting and roping tips for everyday and outdoor use. Used when someone needs to secure loads, set up camp, tie things down, connect ropes or wants to learn the basic physical Skill across every manual field."
+description_ar: "نصائح عملية للعقد والحبال للاستخدام اليومي والخارجي. يُستخدم عندما يحتاج شخص ما إلى تأمين الأحمال، أو إقامة المعسكر، أو ربط الأشياء، أو توصيل الحبال، أو عندما يريد تعلم المهارات البدنية الأساسية عبر كل مجال يدوي."
+description_ms: "Teknik ikatan dan tali yang praktikal untuk kegunaan harian dan luar. Gunakan apabila seseorang perlu mengikat beban, mendirikan khemah, mengikat barang, menyambung tali atau ingin mempelajari kemahiran Kemahiran asas merentas setiap bidang manual."
+description_vi: "Các kỹ thuật thắt nút và dây thừng thực tế phù hợp cho sử dụng hàng ngày và ngoài trời. Dùng khi ai đó cần cố định tải trọng, dựng trại, buộc đồ vật, nối dây thừng hoặc muốn học các kỹ năng cơ bản Kỹ năng trong mọi lĩnh vực thủ công."
 metadata:
   category: skills
   tagline: >-

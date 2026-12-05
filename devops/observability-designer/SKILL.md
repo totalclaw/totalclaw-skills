@@ -1,6 +1,10 @@
 ---
 name: "observability-designer"
 description: 可观察性设计师（强大）
+description_en: "Observability designer (powerful)"
+description_ar: "مصمم إمكانية الملاحظة (قوي)"
+description_ms: "Pereka kebolehperhatian (berkuasa)"
+description_vi: "Nhà thiết kế khả năng quan sát (mạnh)"
 
 ---
 

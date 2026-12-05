@@ -1,6 +1,10 @@
 ---
 name: video-sourcing
 description: 使用固定的自引导运行时，为 /video_source 运行具有确定性、简洁的聊天 UX 的视频源代理。
+description_en: "Runs a video source agent with a deterministic, clean chat UX for /video_source using a fixed bootstrap runtime."
+description_ar: "تشغيل وكيل مصدر فيديو باستخدام تجربة مستخدم محددة ونظيفة للدردشة لـ /video_source باستخدام وقت تشغيل ثابت للتمهيد."
+description_ms: "Jalankan ejen sumber video dengan UX sembang deterministik dan ringkas untuk /video_source menggunakan masa jalan berpandu kendiri tetap."
+description_vi: "Chạy tác nhân nguồn video cho /video_source với UX trò chuyện ngắn gọn, xác định bằng runtime tự dẫn hướng cố định."
 user-invocable: true
 metadata: {"openclaw":{"os":["darwin","linux"],"homepage":"https://github.com/Memories-ai-labs/video-sourcing-agent","requires":{"bins":["git","uv"],"env":["GOOGLE_API_KEY","YOUTUBE_API_KEY"]}}}
 ---

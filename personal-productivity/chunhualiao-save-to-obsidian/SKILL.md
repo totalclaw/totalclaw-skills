@@ -1,6 +1,10 @@
 ---
 name: save-to-obsidian
 description: 通过 SSH 将 Markdown 内容保存到远程 ObsidianVault
+description_en: "Save Markdown contents to remote ObsidianVault via SSH"
+description_ar: "احفظ محتويات Markdown إلى ObsidianVault البعيد عبر SSH"
+description_ms: "Simpan kandungan Markdown ke ObsidianVault jauh melalui SSH"
+description_vi: "Lưu nội dung Markdown vào ObsidianVault từ xa qua SSH"
 version: 1.0.0
 ---
 

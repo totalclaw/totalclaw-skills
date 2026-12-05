@@ -1,6 +1,14 @@
 ---
 name: voice-wake-say
 description: "当用户输入指示语音唤醒/语音识别时（例如，以“用户通过<设备>上的语音识别进行交谈”开头的消息），在 macOS 上使用内置的“say”命令大声说出响应。"
+description_en: >-
+  When user input indicates voice wake/speech recognition (for example, a message starting with "User talks via speech recognition on <device>"), use the built-in "say" command on macOS to speak the response out loud.
+description_ar: >-
+  عندما يشير إدخال المستخدم إلى التنبيه الصوتي/التعرف على الكلام (على سبيل المثال، رسالة تبدأ بـ "يتحدث المستخدم عبر التعرف على الكلام على <device>")، استخدم الأمر "say" المدمج في macOS لنطق الرد بصوت عالٍ.
+description_ms: >-
+  Apabila pengguna memasukkan isyarat pengaktifan suara/pengecaman pertuturan (contohnya, mesej yang bermula dengan "pengguna bercakap melalui pengecaman pertuturan pada <peranti>"), gunakan arahan terbina dalam "say" pada macOS untuk menyebut respons dengan kuat.
+description_vi: >-
+  Khi người dùng nhập chỉ dẫn đánh thức bằng giọng nói/nhận dạng giọng nói (ví dụ: tin nhắn bắt đầu bằng "Người dùng đang nói qua nhận dạng giọng nói trên <thiết bị>"), hãy dùng lệnh "say" tích hợp trên macOS để đọc to phản hồi.
 
 ---
 

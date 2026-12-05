@@ -1,6 +1,10 @@
 ---
 name: password-protect-pdf
 description: 通过将 PDF 上传到解决方案 API、轮询直至完成，然后返回受保护 PDF 的下载 URL，为 PDF 添加密码保护。
+description_en: "Add password protection to a PDF by uploading it to resolve Solution API, polling until completion, and then returning the download of the protected PDF URL."
+description_ar: "أضف حماية بكلمة مرور إلى ملف PDF عن طريق تحميله لحل حل API، والاستقصاء حتى الاكتمال، ثم إعادة تنزيل ملف PDF المحمي URL."
+description_ms: "Tambah perlindungan kata laluan pada PDF dengan memuat naik PDF ke API penyelesaian Penyelesaian, meninjau sehingga selesai, kemudian memulangkan URL muat turun PDF yang dilindungi."
+description_vi: "Thêm mật khẩu bảo vệ cho PDF bằng cách tải PDF lên API giải pháp, thăm dò cho đến khi hoàn tất, rồi trả về URL tải xuống của PDF được bảo vệ."
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

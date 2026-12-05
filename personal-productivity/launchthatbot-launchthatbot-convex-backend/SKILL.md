@@ -2,6 +2,10 @@
 name: convex-backend
 version: 1.0.3
 description: 在 Convex 后端而不是本地文件中存储秘密、长期记忆、每日日志和任何自定义内容
+description_en: "Store secrets, long-term Memory, daily logs, and any custom content in the Convex backend instead of local files"
+description_ar: "تخزين الأسرار والذاكرة طويلة المدى والسجلات اليومية وأي محتوى مخصص في الواجهة الخلفية المحدبة بدلاً من الملفات المحلية"
+description_ms: "Simpan rahsia, Memori jangka panjang, log harian dan sebarang kandungan tersuai dalam backend Convex dan bukannya fail tempatan"
+description_vi: "Lưu trữ bí mật, Bộ nhớ dài hạn, nhật ký hàng ngày và mọi nội dung tùy chỉnh trong backend Convex thay vì tệp cục bộ"
 author: LaunchThatBot
 requires:
   mcp: convex

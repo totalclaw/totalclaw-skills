@@ -1,6 +1,10 @@
 ---
 name: m2wise
 description: 用于人工智能代理的记忆到智慧引擎。使用此技能可以为自己提供长期记忆，从对话中提取用户偏好/事实，并跟踪智慧的演变。
+description_en: "Memory for artificial intelligence agents to smart Engine. Use this Skill to provide yourself with a long-term Memory, extract user preferences/facts from Chat, and track the evolution of wisdom."
+description_ar: "الذاكرة لعملاء الذكاء الاصطناعي إلى محرك الذكية. استخدم هذا مهارة لتزويد نفسك بـ الذاكرة على المدى الطويل، واستخراج تفضيلات/حقائق المستخدم من المحادثة، وتتبع تطور الحكمة."
+description_ms: "Memori kepada kebijaksanaan untuk ejen AI Enjin. Gunakan Kemahiran ini untuk menyediakan Memori jangka panjang untuk diri sendiri, mengekstrak keutamaan/fakta pengguna daripada Sembang, dan menjejak evolusi kebijaksanaan."
+description_vi: "Bộ nhớ đến trí tuệ Công cụ cho AI agent. Dùng Kỹ năng này để tự cung cấp Bộ nhớ dài hạn, trích xuất sở thích/sự kiện của người dùng từ Trò chuyện và theo dõi sự phát triển của trí tuệ."
 emoji: 🧠
 requires:
   bins: [python3, pip, m2wise-mcp]

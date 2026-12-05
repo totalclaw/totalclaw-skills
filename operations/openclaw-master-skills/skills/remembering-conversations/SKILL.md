@@ -1,6 +1,10 @@
 ---
 name: remembering-conversations
 description: Use when user asks 'how should I...' or 'what's the best approach...' after exploring code, OR when you've tried to solve something and are stuck, OR for unfamiliar workflows, OR when user references past work. Searches conversation history.
+description_zh: "当用户在探索代码后问“我该怎么做……”或“最佳方法是什么……”，或当你尝试解决某问题却陷入困境，或面对不熟悉的工作流，或用户提及过往工作时使用。会搜索对话历史。"
+description_ar: "استخدمه عندما يسأل المستخدم 'كيف ينبغي أن...' أو 'ما أفضل نهج...' بعد استكشاف الشيفرة، أو عندما تكون قد حاولت حل شيء ما وعلقت، أو لسير عمل غير مألوف، أو عندما يشير المستخدم إلى عمل سابق. يبحث في سجل المحادثات."
+description_ms: "Gunakan apabila pengguna bertanya 'bagaimana saya patut...' atau 'apakah pendekatan terbaik...' selepas meneroka kod, ATAU apabila anda telah cuba menyelesaikan sesuatu dan tersekat, ATAU untuk aliran kerja yang tidak biasa, ATAU apabila pengguna merujuk kerja lampau. Mencari sejarah perbualan."
+description_vi: "Dùng khi người dùng hỏi 'tôi nên...' hoặc 'cách tiếp cận tốt nhất là gì...' sau khi khám phá mã, HOẶC khi bạn đã thử giải quyết vấn đề và bị mắc kẹt, HOẶC với quy trình làm việc lạ, HOẶC khi người dùng nhắc đến công việc trước đây. Tìm kiếm lịch sử hội thoại."
 ---
 
 # Remembering Conversations

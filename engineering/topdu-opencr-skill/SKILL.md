@@ -1,6 +1,10 @@
 ---
 name: openocr-skills
 description: 使用 OpenOCR 从图像、文档和扫描的 PDF 中提取文本 - 支持文本检测、识别、通用 VLM 识别以及通过布局分析进行文档解析
+description_en: "Extract text from images, documents and scanned PDFs using OpenOCR - supports text detection, recognition, generic VLM recognition and document parsing with layout analysis"
+description_ar: "استخراج النص من الصور والمستندات وملفات PDF الممسوحة ضوئيًا باستخدام OpenOCR - يدعم اكتشاف النص والتعرف عليه والتعرف على VLM العام وتحليل المستندات باستخدام تحليل التخطيط"
+description_ms: "Ekstrak teks daripada imej, dokumen dan PDF yang diimbas menggunakan OpenOCR - menyokong pengesanan teks, pengecaman, pengecaman VLM umum serta penghuraian dokumen melalui analisis susun atur"
+description_vi: "Trích xuất văn bản từ hình ảnh, tài liệu và PDF quét bằng OpenOCR - hỗ trợ phát hiện văn bản, nhận dạng, nhận dạng VLM tổng quát và phân tích tài liệu qua phân tích bố cục"
 author: openocr
 version: "0.1.4"
 tags: [ocr, text-detection, text-recognition, document-parsing, vlm, unirec, layout-analysis, formula, table]

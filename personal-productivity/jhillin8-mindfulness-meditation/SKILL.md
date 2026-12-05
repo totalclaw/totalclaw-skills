@@ -1,6 +1,10 @@
 ---
 name: mindfulness-meditation
 description: 通过指导课程、连续练习和正念提醒来建立冥想练习
+description_en: "Build a meditation practice with guided sessions, ongoing exercises, and mindfulness reminders"
+description_ar: "قم ببناء ممارسة التأمل من خلال جلسات موجهة وتمارين مستمرة وتذكيرات لليقظة الذهنية"
+description_ms: "Bina amalan meditasi melalui pelajaran berpandu, latihan berterusan dan peringatan kesedaran"
+description_vi: "Xây dựng thói quen thiền với các bài học có hướng dẫn, thực hành liên tục và nhắc nhở chánh niệm"
 author: clawd-team
 version: 1.0.0
 triggers:

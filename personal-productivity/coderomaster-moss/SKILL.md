@@ -2,6 +2,10 @@
 name: moss-docs
 description: Moss 语义搜索的文档和功能参考。
   Use for understanding Moss APIs, SDKs, and integration patterns.
+description_en: "Documentation and feature reference for Moss semantic search."
+description_ar: "مرجع المستندات والميزات للبحث الدلالي في Moss."
+description_ms: "Rujukan dokumentasi dan ciri untuk carian semantik Moss."
+description_vi: "Tài liệu và tham chiếu tính năng cho tìm kiếm ngữ nghĩa Moss."
 metadata:
   author: usemoss
   version: "1.0"

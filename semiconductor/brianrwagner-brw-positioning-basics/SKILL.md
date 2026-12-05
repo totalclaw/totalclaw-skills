@@ -1,6 +1,12 @@
 ---
 name: positioning-basics
 description: 帮助创始人和营销人员确定他们的定位。当有人提到“定位”、“价值主张”、“这是给谁的”、“我如何描述我的产品”、“消息传递”、“ICP”、“理想客户”或正在努力阐明其产品的不同之处时使用。
+description_en: "Help founders and marketers determine their positioning. Use when someone mentions “positioning”, “value proposition”, “who is this for”, “how do I describe my product”, “messaging”, “ICP”, “ideal customer” or is trying to articulate what makes their product different."
+description_ar: >-
+  ساعد المؤسسين والمسوقين على تحديد مواقعهم. يُستخدم عندما يذكر شخص ما "تحديد المواقع"، أو "عرض القيمة"، أو "من هو هذا"، أو "كيف أصف منتجي"، أو "المراسلة"، أو "برنامج المقارنات الدولية"، أو "العميل المثالي" أو عندما يحاول توضيح ما يجعل منتجهم مختلفًا.
+description_ms: >-
+  Bantu pengasas dan pemasar menentukan kedudukan mereka. Digunakan apabila seseorang menyebut "kedudukan", "cadangan nilai", "untuk siapa ini", "bagaimana saya menerangkan produk saya", "pemesejan", "ICP", "pelanggan ideal" atau sedang berusaha menjelaskan keunikan produk mereka.
+description_vi: "Giúp nhà sáng lập và nhà tiếp thị xác định định vị của họ. Dùng khi ai đó nhắc đến “định vị”, “tuyên bố giá trị”, “cái này dành cho ai”, “tôi mô tả sản phẩm của mình thế nào”, “truyền thông điệp”, “ICP”, “khách hàng lý tưởng” hoặc đang gặp khó khăn trong việc làm rõ sự khác biệt của sản phẩm."
 
 ---
 

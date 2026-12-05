@@ -1,6 +1,10 @@
 ---
 name: google-workspace
 description: Gmail、日历、云端硬盘、文档、表格 — 无需 Google Cloud Console。只需 OAuth 登录即可。与传统的 Google API 集成相比，设置复杂性为零。
+description_en: "Gmail, Calendar, Drive, Docs, Sheets—no Google Cloud Console required. Just log in with OAuth. Compared to traditional Google API integration, Settings has zero complexity."
+description_ar: "Gmail، والتقويم، وDrive، والمستندات، وجداول البيانات - لا يلزم وجود Google Cloud Console. ما عليك سوى تسجيل الدخول باستخدام OAuth. بالمقارنة مع تكامل Google API التقليدي، فإن الإعدادات ليس به أي تعقيد."
+description_ms: "Gmail, Kalendar, Drive, Dokumen, Sheets — tanpa Google Cloud Console. Hanya log masuk OAuth. Sifar kerumitan Tetapan berbanding integrasi Google API tradisional."
+description_vi: "Gmail, Lịch, Drive, Tài liệu, Trang tính — không cần Google Cloud Console. Chỉ cần đăng nhập bằng OAuth. Không có độ phức tạp Cài đặt so với tích hợp Google API truyền thống."
 metadata: {"clawdbot":{"emoji":"📬","requires":{"bins":["mcporter"]}}}
 ---
 

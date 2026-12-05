@@ -2,6 +2,10 @@
 name: Core Refinery
 version: 1.0.4
 description: 找到贯穿一切的核心——在所有来源中生存的想法。
+description_en: "Find the core that runs through it all—the idea that survives all sources."
+description_ar: "ابحث عن الجوهر الذي يمر عبر كل ذلك - الفكرة التي تنجو من جميع المصادر."
+description_ms: "Cari teras yang merentasi segala-galanya — idea yang bertahan dalam semua sumber."
+description_vi: "Tìm ra ý tưởng cốt lõi xuyên suốt — ý tưởng tồn tại qua mọi nguồn."
 homepage: https://github.com/live-neon/skills/tree/main/pbd/core-refinery
 user-invocable: true
 emoji: 💎

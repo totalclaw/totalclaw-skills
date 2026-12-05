@@ -1,6 +1,10 @@
 ---
 name: "codebase-onboarding"
 description: "Codebase Onboarding"
+description_zh: "代码库入门"
+description_ar: "تهيئة قاعدة الشيفرة"
+description_ms: "Pengenalan Pangkalan Kod"
+description_vi: "Làm quen cơ sở mã"
 ---
 
 # Codebase Onboarding

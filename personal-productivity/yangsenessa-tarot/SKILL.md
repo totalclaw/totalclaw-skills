@@ -1,6 +1,10 @@
 ---
 name: tarot
 description: 用于情感支持的反思性塔罗牌抽签（存在优先、非临床、非预测）。
+description_en: "Reflective tarot card drawing for emotional support (existential first, non-clinical, non-predictive)."
+description_ar: "رسم بطاقة التارو العاكسة للدعم العاطفي (الوجودي أولاً، غير السريري، غير التنبؤي)."
+description_ms: "Cabutan tarot reflektif untuk sokongan emosi (mengutamakan kehadiran, bukan klinikal, bukan ramalan)."
+description_vi: "Rút bài tarot phản tư cho hỗ trợ cảm xúc (ưu tiên hiện diện, phi lâm sàng, phi dự đoán)."
 when:
   - "User asks to draw tarot / draw a card / tarot reading"
   - "User wants clarity, meaning, or gentle guidance"

@@ -1,6 +1,10 @@
 ---
 name: exa-web-search-free
 description: 通过 Exa MCP 进行免费 AI 搜索。网络搜索新闻/信息，代码搜索 GitHub/StackOverflow 中的文档/示例，公司研究商业英特尔。无需 API 密钥。
+description_en: "Free AI search via Exa MCP. Web search for news/information, code search for documentation/examples in GitHub/StackOverflow, company research for commercial intel. No API key is required."
+description_ar: "بحث مجاني بالذكاء الاصطناعي عبر Exa MCP. البحث على الويب عن الأخبار/المعلومات، والبحث عن الكود عن الوثائق/الأمثلة في GitHub/StackOverflow، أبحاث الشركات المتعلقة بالمعلومات التجارية. لا يلزم وجود مفتاح API."
+description_ms: "Carian AI percuma melalui Exa MCP. Carian web berita/maklumat, carian kod untuk dokumentasi/contoh dalam GitHub/StackOverflow, risikan perniagaan penyelidikan syarikat. Tanpa kunci API."
+description_vi: "Tìm kiếm AI miễn phí qua Exa MCP. Tìm kiếm web tin tức/thông tin, tìm kiếm mã tài liệu/ví dụ trong GitHub/StackOverflow, nghiên cứu công ty thông tin kinh doanh. Không cần khóa API."
 metadata: {"clawdbot":{"emoji":"🔍","requires":{"bins":["mcporter"]}}}
 ---
 

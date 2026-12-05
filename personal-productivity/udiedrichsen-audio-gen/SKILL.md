@@ -2,6 +2,10 @@
 name: audio-gen
 description: |
   按需生成有声读物、播客或教育音频内容。用户提供想法或主题，Claude AI 编写脚本，ElevenLabs 将其转换为高质量音频。支持多种格式（有声读物、播客、教育）、自定义长度和语音效果。当要求创建音频内容、制作播客、生成有声读物或制作教育音频时使用。通过 MEDIA 令牌返回 MP3 音频文件。
+description_en: "Generate audiobooks, podcasts, or educational audio content on demand. The user provides an idea or topic, Claude AI writes the script, and ElevenLabs turns it into high-quality audio. Supports multiple formats (audiobook, podcast, educational), custom lengths, and voice effects. Use when asked to create audio content, produce a podcast, generate an audiobook, or make educational audio. Returns MP3 audio files via MEDIA tokens."
+description_ar: "أنشئ كتبًا صوتية أو بودكاست أو محتوى صوتيًا تعليميًا عند الطلب. يقدّم المستخدم فكرة أو موضوعًا، ويكتب Claude AI النص، ويحوّله ElevenLabs إلى صوت عالي الجودة. يدعم صيغًا متعددة (كتب صوتية، بودكاست، تعليمي)، وأطوالًا مخصصة، وتأثيرات صوتية. يُستخدم عند طلب إنشاء محتوى صوتي، أو إنتاج بودكاست، أو إنشاء كتاب صوتي، أو إنتاج صوت تعليمي. يُرجع ملف صوتي MP3 عبر رمز MEDIA."
+description_ms: "Hasilkan buku audio, podcast atau kandungan audio pendidikan mengikut permintaan. Pengguna memberikan idea atau topik, Claude AI menulis skrip, ElevenLabs menukarkannya kepada audio berkualiti tinggi. Menyokong pelbagai format (buku audio, podcast, pendidikan), panjang tersuai dan kesan suara. Gunakan apabila diminta mencipta kandungan audio, menghasilkan podcast, menjana buku audio atau menghasilkan audio pendidikan. Kembalikan fail audio MP3 melalui token MEDIA."
+description_vi: "Tạo sách nói, podcast hoặc nội dung âm thanh giáo dục theo yêu cầu. Người dùng cung cấp ý tưởng hoặc chủ đề, Claude AI viết kịch bản, ElevenLabs chuyển thành âm thanh chất lượng cao. Hỗ trợ nhiều định dạng (sách nói, podcast, giáo dục), độ dài tùy chỉnh và hiệu ứng giọng nói. Dùng khi được yêu cầu tạo nội dung âm thanh, sản xuất podcast, tạo sách nói hoặc làm âm thanh giáo dục. Trả về tệp âm thanh MP3 qua token MEDIA."
 homepage: https://github.com/clawdbot/clawdbot
 metadata: {"clawdbot":{"emoji":"🎙️","requires":{"skills":["sag"],"env":["ANTHROPIC_API_KEY","ELEVENLABS_API_KEY"]},"primaryEnv":"ANTHROPIC_API_KEY"}}
 ---

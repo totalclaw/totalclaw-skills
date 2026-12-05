@@ -2,6 +2,10 @@
 name: wahlu
 description: |
   人工智能代理的社交媒体自动化。创建帖子、安排内容、上传媒体、管理队列、跟踪出版物、组织想法以及在 Instagram、TikTok、LinkedIn、Facebook 和 YouTube 上发布。由 AI 驱动的社交媒体管理器，具有完整的 API 访问权限。
+description_en: "Social media automation for AI agents. Create posts, schedule content, upload media, manage queues, track publications, organize ideas, and publish on Instagram, TikTok, LinkedIn, Facebook, and YouTube. An AI-powered social media manager with full API access."
+description_ar: "أتمتة وسائل التواصل الاجتماعي لوكلاء الذكاء الاصطناعي. أنشئ منشورات، جدول المحتوى، ارفع الوسائط، أدر قائمة الانتظار، تتبع المنشورات، نظم الأفكار وانشر على Instagram وTikTok وLinkedIn وFacebook وYouTube. مدير وسائل تواصل اجتماعي مدعوم بالذكاء الاصطناعي مع وصول كامل إلى API."
+description_ms: "Automasi media sosial untuk ejen AI. Cipta siaran, jadualkan kandungan, muat naik media, urus baris gilir, jejak penerbitan, susun idea dan terbitkan di Instagram, TikTok, LinkedIn, Facebook dan YouTube. Pengurus media sosial berkuasa AI dengan akses API penuh."
+description_vi: "Tự động hóa mạng xã hội cho tác nhân AI. Tạo bài đăng, lên lịch nội dung, tải lên phương tiện, quản lý hàng đợi, theo dõi ấn phẩm, sắp xếp ý tưởng và đăng trên Instagram, TikTok, LinkedIn, Facebook và YouTube. Trình quản lý mạng xã hội do AI điều khiển với toàn quyền truy cập API."
 homepage: https://wahlu.com/openclaw
 metadata: {"openclaw":{"emoji":"🦐","requires":{"env":["WAHLU_API_KEY"]},"primaryEnv":"WAHLU_API_KEY","install":[{"id":"npm","kind":"node","pkg":"@wahlu/cli","bins":["wahlu"],"label":"Install Wahlu CLI"}]}}
 ---

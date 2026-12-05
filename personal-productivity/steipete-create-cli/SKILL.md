@@ -6,6 +6,10 @@ description: |
   优先级和安全/空运行行为。在设计 CLI 规范时使用
   （实施之前）或重构现有 CLI 的表面积
   一致性、可组合性和可发现性。
+description_en: "Design command-line interface parameters and user experience: arguments, flags, subcommands, help text, output formats, error messages, exit codes, prompts, config/env precedence, and safety/dry-run behavior. Use when designing a CLI spec (before implementation) or refactoring an existing CLI for surface consistency, composability, and discoverability."
+description_ar: "تصميم معاملات واجهة سطر الأوامر وتجربة المستخدم: المعاملات، الأعلام، الأوامر الفرعية، نص المساعدة، تنسيقات الإخراج، رسائل الخطأ، رموز الخروج، المطالبات، أولوية الإعدادات/البيئة وسلوك الأمان/التشغيل التجريبي. استخدمه عند تصميم مواصفات CLI (قبل التنفيذ) أو إعادة هيكلة سطح CLI الحالي للاتساق وقابلية التركيب والاكتشاف."
+description_ms: "Reka parameter antara muka baris arahan dan pengalaman pengguna: parameter, bendera, subperintah, teks bantuan, format output, mesej ralat, kod keluar, gesaan, keutamaan konfigurasi/persekitaran dan tingkah laku selamat/larian kering. Gunakan semasa mereka bentuk spesifikasi CLI (sebelum pelaksanaan) atau membina semula permukaan CLI sedia ada untuk konsistensi, kebolehgabungan dan kebolehtemuan."
+description_vi: "Thiết kế tham số giao diện dòng lệnh và trải nghiệm người dùng: tham số, cờ, lệnh con, văn bản trợ giúp, định dạng đầu ra, thông báo lỗi, mã thoát, gợi ý, ưu tiên cấu hình/môi trường và hành vi an toàn/chạy thử. Sử dụng khi thiết kế đặc tả CLI (trước khi triển khai) hoặc tái cấu trúc bề mặt CLI hiện có để nhất quán, khả năng kết hợp và khả năng khám phá."
 
 ---
 

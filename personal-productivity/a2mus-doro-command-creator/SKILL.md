@@ -6,6 +6,14 @@ description: |
   内容：创建 Claude Code 斜杠命令 - 使用 /command-name 调用的可重用 Markdown 工作流程。
   何时：用户想要创建、制作或添加斜杠命令。用户希望自动化重复的工作流程或记录一致的流程以供重用。
   关键词：“创建命令”、“创建斜线命令”、“添加命令”、“新命令”、“/command”、“自动化此工作流程”、“使其可重复”
+description_en: >-
+  Content: Create a Claude Code slash command - a reusable Markdown workflow invoked with /command-name. When: the user wants to create, make, or add a slash command. The user wants to automate a repetitive workflow or document a consistent process for reuse. Keywords: "create command", "create slash command", "add command", "new command", "/command", "automate this workflow", "make it repeatable"
+description_ar: >-
+  المحتوى: إنشاء أمر شرطة مائلة Claude Code - سير عمل Markdown قابل لإعادة الاستخدام يُستدعى عبر /command-name. متى: يريد المستخدم إنشاء أو صنع أو إضافة أمر شرطة مائلة. يريد المستخدم أتمتة سير عمل متكرر أو تسجيل عملية متسقة لإعادة استخدامها. الكلمات المفتاحية: "إنشاء أمر"، "إنشاء أمر شرطة مائلة"، "إضافة أمر"، "أمر جديد"، "/command"، "أتمتة سير العمل هذا"، "اجعله قابلًا للتكرار"
+description_ms: >-
+  Kandungan: Cipta arahan slash Claude Code - aliran kerja Markdown Aliran Kerja boleh guna semula yang dipanggil dengan /command-name. Bila: pengguna ingin mencipta, membuat atau menambah arahan slash. Pengguna ingin mengautomasikan aliran kerja Aliran Kerja berulang atau merekodkan proses konsisten untuk kegunaan semula. Kata kunci: "cipta arahan", "cipta arahan slash", "tambah arahan", "arahan baharu", "/command", "automasikan aliran kerja Aliran Kerja ini", "jadikan boleh guna semula"
+description_vi: >-
+  Nội dung: Tạo lệnh gạch chéo Claude Code - quy trình Quy trình có thể tái sử dụng được gọi bằng /command-name. Khi nào: người dùng muốn tạo, làm hoặc thêm lệnh gạch chéo. Người dùng muốn tự động hóa quy trình Quy trình lặp lại hoặc ghi lại quy trình nhất quán để tái sử dụng. Từ khóa: "tạo lệnh", "tạo lệnh gạch chéo", "thêm lệnh", "lệnh mới", "/command", "tự động hóa quy trình này", "làm cho có thể lặp lại"
 
 ---
 

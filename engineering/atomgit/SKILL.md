@@ -1,6 +1,10 @@
 ---
 name: atomgit
 description: AtomGit/GitCode 仓库管理技能，提供用户、仓库、Issue、PR、文件、分支等 API 操作。AtomGit 和 GitCode 是同一平台的不同域名（atomgit.com / gitcode.com），共享相同的 API 后端。
+description_en: "AtomGit/GitCode warehouse management Skill, providing API operations for users, warehouses, Issues, PRs, files, branches, etc. AtomGit and GitCode are different domains for the same platform (atomgit.com / gitcode.com), sharing the same API backend."
+description_ar: "إدارة مستودعات AtomGit/GitCode مهارة، وتوفير عمليات API للمستخدمين والمستودعات والمشكلات والعلاقات العامة والملفات والفروع وما إلى ذلك. AtomGit وGitCode هما نطاقان مختلفان لنفس النظام الأساسي (atomgit.com / gitcode.com)، ويتشاركان في نفس الواجهة الخلفية API."
+description_ms: "Kemahiran pengurusan repositori AtomGit/GitCode, menyediakan operasi API untuk pengguna, repositori, Issue, PR, fail, cawangan dan lain-lain. AtomGit dan GitCode ialah domain berbeza bagi platform yang sama (atomgit.com / gitcode.com), berkongsi backend API yang sama."
+description_vi: "Kỹ năng quản lý kho AtomGit/GitCode, cung cấp các thao tác API cho người dùng, kho, Issue, PR, tệp, nhánh, v.v. AtomGit và GitCode là các tên miền khác nhau của cùng một nền tảng (atomgit.com / gitcode.com), dùng chung phần backend API."
 metadata: {"openclaw":{"requires":{"env":["ATOMGIT_TOKEN"]},"primaryEnv":"ATOMGIT_TOKEN"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: Docker Manager
 description: 使机器人能够管理 Docker 容器、映像和堆栈。
+description_en: "Enable bots to manage Docker containers, images, and stacks."
+description_ar: "تمكين الروبوتات من إدارة حاويات Docker والصور والمكدسات."
+description_ms: "Membolehkan bot mengurus kontena, imej dan tindanan Docker."
+description_vi: "Cho phép bot quản lý container, image và stack Docker."
 author: YourName
 version: 1.0.0
 bins: ["docker"]

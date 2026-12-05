@@ -1,6 +1,10 @@
 ---
 name: control4-home
 description: 使用本地 Python 包装器通过 pyControl4（灯、继电器、房间媒体）控制 Control4 智能家居。当用户请求控制设备、设置级别、切换继电器、切换房间媒体源或检查 Control4 设备映射时使用。
+description_en: "Control a Control4 smart home via pyControl4 (lights, relays, room media) using the native Python wrapper. Used when the user requests a control device, Settings level, toggle relays, switch room media sources, or check Control4 device mapping."
+description_ar: "تحكم في المنزل الذكي Control4 عبر pyControl4 (الأضواء والمرحلات ووسائط الغرفة) باستخدام غلاف Python الأصلي. يُستخدم عندما يطلب المستخدم جهاز تحكم، مستوى الإعدادات، أو تبديل المرحلات، أو تبديل مصادر وسائط الغرفة، أو التحقق من تعيين جهاز Control4."
+description_ms: "Gunakan pembalut Python tempatan untuk mengawal rumah pintar Control4 melalui pyControl4 (lampu, geganti, media bilik). Digunakan apabila pengguna meminta kawalan peranti, tahap Tetapan, togol geganti, tukar sumber media bilik atau semak pemetaan peranti Control4."
+description_vi: "Sử dụng trình bao bọc Python cục bộ để điều khiển nhà thông minh Control4 qua pyControl4 (đèn, rơ-le, phương tiện trong phòng). Dùng khi người dùng yêu cầu điều khiển thiết bị, mức Cài đặt, chuyển rơ-le, chuyển nguồn phương tiện trong phòng hoặc kiểm tra ánh xạ thiết bị Control4."
 metadata:
   {
     "openclaw":

@@ -2,6 +2,10 @@
 name: "senior-computer-vision"
 description: |
   用于目标检测、图像分割和视觉人工智能系统的计算机视觉工程技能。涵盖 CNN 和 Vision Transformer 架构、YOLO/Faster R-CNN/DETR 检测、Mask R-CNN/SAM 分割以及使用 ONNX/TensorRT 的生产部署。包括 PyTorch、torchvision、Ultralytics、Detectron2 和 MMDetection 框架。在构建检测管道、训练自定义模型、优化推理或部署视觉系统时使用。
+description_en: "Computer vision engineering skill for object detection, image segmentation, and visual AI systems. Covers CNN and Vision Transformer architectures, YOLO/Faster R-CNN/DETR detection, Mask R-CNN/SAM segmentation, and production deployment with ONNX/TensorRT. Includes PyTorch, torchvision, Ultralytics, Detectron2, and MMDetection frameworks. Use when building detection pipelines, training custom models, optimizing inference, or deploying vision systems."
+description_ar: "مهارة هندسة رؤية حاسوبية لكشف الأجسام وتقسيم الصور وأنظمة الذكاء الاصطناعي البصري. تشمل معماريات CNN وVision Transformer وكشف YOLO/Faster R-CNN/DETR وتقسيم Mask R-CNN/SAM والنشر الإنتاجي باستخدام ONNX/TensorRT. تشمل أطر PyTorch وtorchvision وUltralytics وDetectron2 وMMDetection. استخدمها عند بناء خطوط أنابيب الكشف أو تدريب نماذج مخصصة أو تحسين الاستدلال أو نشر أنظمة بصرية."
+description_ms: "Kemahiran kejuruteraan penglihatan komputer untuk pengesanan objek, segmentasi imej dan sistem AI visual. Merangkumi seni bina CNN dan Vision Transformer, pengesanan YOLO/Faster R-CNN/DETR, segmentasi Mask R-CNN/SAM serta penggunaan pengeluaran menggunakan ONNX/TensorRT. Termasuk rangka kerja PyTorch, torchvision, Ultralytics, Detectron2 dan MMDetection. Gunakan semasa membina saluran pengesanan, melatih model tersuai, mengoptimumkan inferens atau menggunakan sistem visual."
+description_vi: "Kỹ năng kỹ thuật thị giác máy tính cho phát hiện đối tượng, phân đoạn ảnh và hệ thống AI thị giác. Bao gồm kiến trúc CNN và Vision Transformer, phát hiện YOLO/Faster R-CNN/DETR, phân đoạn Mask R-CNN/SAM và triển khai production với ONNX/TensorRT. Gồm các framework PyTorch, torchvision, Ultralytics, Detectron2 và MMDetection. Dùng khi xây dựng pipeline phát hiện, huấn luyện mô hình tùy chỉnh, tối ưu suy luận hoặc triển khai hệ thống thị giác."
 
 ---
 

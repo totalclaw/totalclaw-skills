@@ -2,6 +2,10 @@
 name: faster-whisper
 description: |
   使用 Fast-Whisper 进行本地语音转文本。比 OpenAI Whisper 快 4-6 倍，且精度相同； GPU 加速可实现约 20 倍的实时转录。 SRT/VTT/TTML/CSV 字幕、说话者分类、URL/YouTube 输入、ETA 批处理、转录搜索、章节检测、每个文件语言映射。
+description_en: "Local speech-to-text with Fast-Whisper. 4-6x faster than OpenAI Whisper with the same accuracy; GPU acceleration enables ~20x real-time transcription. SRT/VTT/TTML/CSV subtitles, speaker diarization, URL/YouTube input, ETA batching, transcript search, chapter detection, per-file language mapping."
+description_ar: "استخدم Fast-Whisper لتحويل الكلام إلى نص محليًا. أسرع بـ 4-6 مرات من OpenAI Whisper وبنفس الدقة؛ ويتيح تسريع GPU نسخًا فوريًا بنحو 20 ضعفًا. ترجمات SRT/VTT/TTML/CSV، وتصنيف المتحدثين، ومدخلات URL/YouTube، والمعالجة الدفعية مع ETA، والبحث في النصوص، وكشف الفصول، وتعيين اللغة لكل ملف."
+description_ms: "Gunakan Fast-Whisper untuk penukaran pertuturan kepada teks setempat. 4-6 kali lebih pantas daripada OpenAI Whisper dengan ketepatan yang sama; pecutan GPU membolehkan transkripsi masa nyata kira-kira 20 kali ganda. Sari kata SRT/VTT/TTML/CSV, pengelasan penutur, input URL/YouTube, pemprosesan kelompok ETA, carian transkripsi, pengesanan bab, pemetaan bahasa setiap fail."
+description_vi: "Chuyển giọng nói thành văn bản cục bộ bằng Fast-Whisper. Nhanh hơn OpenAI Whisper 4-6 lần với độ chính xác tương đương; tăng tốc GPU cho phép phiên âm thời gian thực khoảng 20 lần. Phụ đề SRT/VTT/TTML/CSV, phân loại người nói, đầu vào URL/YouTube, xử lý hàng loạt với ETA, tìm kiếm bản ghi, phát hiện chương, ánh xạ ngôn ngữ theo từng tệp."
 version: 1.5.1
 author: ThePlasmak
 homepage: https://github.com/ThePlasmak/faster-whisper

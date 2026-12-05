@@ -4,6 +4,10 @@ displayName: Crypto Genie
 version: 2.0.0
 author: Trust Claw Team
 description: 具有数据库优先架构的人工智能加密货币安全助手。保护用户免受网络钓鱼、蜜罐、诈骗和庞氏骗局的侵害。检查期间没有外部 API 调用！
+description_en: "An AI-powered cryptocurrency security assistant with a database-first architecture. Protect users from phishing, honeypots, scams and Ponzi schemes. There are no external API calls during the check!"
+description_ar: "مساعد أمان للعملات المشفرة مدعوم بالذكاء الاصطناعي مع بنية قاعدة البيانات الأولى. حماية المستخدمين من التصيد الاحتيالي ومصائد الجذب والحيل ومخططات بونزي. لا توجد مكالمات خارجية API أثناء الفحص!"
+description_ms: "Pembantu keselamatan kripto AI dengan seni bina berasaskan pangkalan data. Lindungi pengguna daripada pancingan data, balang madu, penipuan dan skim Ponzi. Tiada panggilan API luaran semasa semakan!"
+description_vi: "Trợ lý bảo mật tiền mã hóa AI với kiến trúc ưu tiên cơ sở dữ liệu. Bảo vệ người dùng khỏi lừa đảo trực tuyến, honeypot, lừa đảo và Ponzi. Không có lệnh gọi API bên ngoài trong quá trình kiểm tra!"
 category: security
 tags: [crypto, scam-detection, ethereum, blockchain, security, fraud-prevention, web3, defi, database, etherscan, ai-assistant]
 license: MIT

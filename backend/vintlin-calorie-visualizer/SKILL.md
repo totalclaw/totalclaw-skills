@@ -1,6 +1,10 @@
 ---
 name: calorie-visualizer
 description: 本地卡路里记录和可视化报告（每次记录后自动刷新并返回报告图像）
+description_en: "Local calorie recording and visual reporting (automatically refreshes and returns report image after each recording)"
+description_ar: "تسجيل السعرات الحرارية المحلية وإعداد التقارير المرئية (يتم التحديث تلقائيًا وإرجاع صورة التقرير بعد كل تسجيل)"
+description_ms: "Rekod kalori setempat dan laporan visual (auto muat semula dan pulangkan imej laporan selepas setiap rekod)"
+description_vi: "Ghi nhật ký calo cục bộ và báo cáo trực quan (tự động làm mới và trả về hình ảnh báo cáo sau mỗi lần ghi)"
 metadata:
   openclaw:
     emoji: "📊"

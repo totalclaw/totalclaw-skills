@@ -2,6 +2,10 @@
 name: klientenportal
 description: |
   自动化 RZL Klientenportal.at — RZL Software 提供的基于 Web 的门户，用于与您的税务会计师交换收据、发票和报告。登录/注销、上传文档 (Belegübergabe)、列出已发布的文件以及通过 Playwright 下载 Kanzleidokumente。
+description_en: "Automate RZL Klientenportal.at — the web-based portal from RZL Software for exchanging receipts, invoices, and reports with your tax accountant. Log in/out, upload documents (Belegübergabe), list published files, and download Kanzleidokumente via Playwright."
+description_ar: "أتمتة RZL Klientenportal.at — بوابة ويب مقدمة من RZL Software لتبادل الإيصالات والفواتير والتقارير مع محاسبك الضريبي. تسجيل الدخول/الخروج، رفع المستندات (Belegübergabe)، سرد الملفات المنشورة، وتنزيل Kanzleidokumente عبر Playwright."
+description_ms: "Automasikan RZL Klientenportal.at — portal berasaskan web oleh RZL Software untuk pertukaran resit, invois dan laporan dengan akauntan cukai anda. Log masuk/keluar, muat naik dokumen (Belegübergabe), senaraikan fail yang diterbitkan dan muat turun Kanzleidokumente melalui Playwright."
+description_vi: "Tự động hóa RZL Klientenportal.at — cổng thông tin dựa trên web của RZL Software để trao đổi biên lai, hóa đơn và báo cáo với kế toán viên thuế của bạn. Đăng nhập/đăng xuất, tải lên tài liệu (Belegübergabe), liệt kê tệp đã phát hành và tải xuống Kanzleidokumente qua Playwright."
 summary: "RZL Klientenportal automation: upload receipts, download reports."
 version: 1.5.1
 homepage: https://github.com/odrobnik/klientenportal-skill

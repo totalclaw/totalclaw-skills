@@ -3,6 +3,14 @@ name: alert-manager
 version: "3.0.0"
 description: |
   当用户要求“设置 SEO 警报”、“监控排名”、“排名下降时通知我”、“流量警报”、“观察竞争对手的变化”、“如果排名下降时提醒我”、“通知我流量变化”或“观察我的关键字变化”时，应该使用此技能。设置和管理关键 SEO 和 GEO 指标的警报，包括排名下降、流量变化、技术问题和竞争对手动向。实现主动监控和快速响应问题。有关详细的排名分析，请参阅排名跟踪器。有关综合报告，请参阅绩效报告者。
+description_en: >-
+  Use this skill when the user asks to "set up SEO alerts," "monitor rankings," "notify me when rankings drop," "traffic alerts," "watch competitor changes," "alert me if rankings drop," "notify me of traffic changes," or "watch my keyword changes." Set up and manage alerts for key SEO and GEO metrics, including ranking drops, traffic changes, technical issues, and competitor movements. Enable proactive monitoring and rapid response to issues. For detailed ranking analysis, see rank-tracker. For comprehensive reporting, see performance-reporter.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "إعداد تنبيهات SEO" أو "مراقبة الترتيب" أو "أبلغني عند تراجع الترتيب" أو "تنبيهات حركة المرور" أو "راقب تغييرات المنافسين" أو "نبّهني إذا تراجع الترتيب" أو "أبلغني بتغيرات حركة المرور" أو "راقب تغيرات كلماتي المفتاحية". إعداد وإدارة تنبيهات لمقاييس SEO وGEO الرئيسية، بما في ذلك تراجع الترتيب وتغيرات حركة المرور والمشكلات التقنية وتححركات المنافسين. تحقيق مراقبة استباقية واستجابة سريعة للمشكلات. لتحليل الترتيب المفصل، راجع متتبع الترتيب. للتقارير الشاملة، راجع مُعدّ تقارير الأداء.
+description_ms: >-
+  Apabila pengguna meminta "Tetapan amaran SEO", "pantau kedudukan", "beritahu saya apabila kedudukan menurun", "amaran trafik", "perhatikan perubahan pesaing", "ingatkan saya jika kedudukan menurun", "beritahu saya perubahan trafik" atau "perhatikan perubahan kata kunci saya", gunakan Kemahiran ini. Tetapan dan urus amaran untuk metrik SEO dan GEO utama termasuk penurunan kedudukan, perubahan trafik, isu teknikal dan pergerakan pesaing. Laksanakan pemantauan proaktif dan respons pantas terhadap isu. Untuk analisis kedudukan terperinci, rujuk penjejak kedudukan. Untuk laporan menyeluruh, rujuk pelapor prestasi.
+description_vi: >-
+  Khi người dùng yêu cầu "Cài đặt cảnh báo SEO", "giám sát thứ hạng", "thông báo cho tôi khi thứ hạng giảm", "cảnh báo lưu lượng truy cập", "theo dõi thay đổi của đối thủ", "nhắc tôi nếu thứ hạng giảm", "thông báo cho tôi về thay đổi lưu lượng truy cập" hoặc "theo dõi thay đổi từ khóa của tôi", hãy sử dụng Kỹ năng này. Cài đặt và quản lý cảnh báo cho các chỉ số SEO và GEO quan trọng, bao gồm giảm thứ hạng, thay đổi lưu lượng truy cập, vấn đề kỹ thuật và động thái của đối thủ. Thực hiện giám sát chủ động và phản hồi nhanh vấn đề. Về phân tích thứ hạng chi tiết, hãy xem trình theo dõi thứ hạng. Về báo cáo toàn diện, hãy xem trình báo cáo hiệu suất.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

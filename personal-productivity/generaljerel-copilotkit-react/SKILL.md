@@ -2,6 +2,10 @@
 name: copilotkit-react-patterns
 description: |
   CopilotKit React 代理应用程序的最佳实践。在编写、审查或重构使用 CopilotKit 挂钩（useAgent、useFrontendTool、useRenderTool、useCopilotAction、useCopilotReadable）、提供程序 (CopilotKit) 或聊天 UI 组件（CopilotChat、CopilotSidebar、CopilotPopup）的 React 代码时使用。触发涉及 React 中的代理集成、工具渲染、共享状态或生成 UI 的任务。
+description_en: "Best practices for CopilotKit React agent applications. Use when writing, reviewing, or refactoring React code that uses CopilotKit hooks (useAgent, useFrontendTool, useRenderTool, useCopilotAction, useCopilotReadable), providers (CopilotKit), or chat UI components (CopilotChat, CopilotSidebar, CopilotPopup). Triggers on tasks involving agent integration in React, tool rendering, shared state, or generative UI."
+description_ar: "أفضل الممارسات لتطبيقات وكيل CopilotKit React. استخدمها عند كتابة أو مراجعة أو إعادة هيكلة شيفرة React التي تستخدم خطافات CopilotKit (useAgent، useFrontendTool، useRenderTool، useCopilotAction، useCopilotReadable)، أو المزوّد (CopilotKit)، أو مكوّنات واجهة الدردشة (CopilotChat، CopilotSidebar، CopilotPopup). تُستدعى للمهام المتعلقة بتكامل الوكلاء في React، أو عرض الأدوات، أو الحالة المشتركة، أو توليد واجهة المستخدم."
+description_ms: "Amalan terbaik untuk aplikasi React CopilotKit Agent. Gunakan semasa menulis, menyemak atau membina semula kod React yang menggunakan cangkuk CopilotKit (useAgent, useFrontendTool, useRenderTool, useCopilotAction, useCopilotReadable), penyedia (CopilotKit) atau komponen UI sembang (CopilotChat, CopilotSidebar, CopilotPopup). Dicetuskan oleh tugasan yang melibatkan integrasi ejen dalam React, pemaparan alat, keadaan dikongsi atau penjanaan UI."
+description_vi: "Thực tiễn tốt nhất cho ứng dụng tác nhân React CopilotKit. Sử dụng khi viết, xem xét hoặc tái cấu trúc mã React dùng hook CopilotKit (useAgent, useFrontendTool, useRenderTool, useCopilotAction, useCopilotReadable), nhà cung cấp (CopilotKit) hoặc thành phần UI trò chuyện (CopilotChat, CopilotSidebar, CopilotPopup). Kích hoạt các tác vụ liên quan đến tích hợp tác nhân trong React, kết xuất công cụ, trạng thái chia sẻ hoặc UI được tạo."
 license: MIT
 metadata:
   author: copilotkit

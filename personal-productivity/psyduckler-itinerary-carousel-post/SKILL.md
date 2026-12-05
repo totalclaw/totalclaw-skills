@@ -2,6 +2,10 @@
 name: itinerary-carousel-post
 description: |
   根据 tabiji.ai 行程创建并发布 Instagram 轮播帖子。给定行程 URL，查找值得在 Instagram 上展示的目的地 + 热门景点照片，应用文本叠加，并以轮播形式发布。当要求为 tabiji 目的地或行程创建 Instagram 帖子、轮播或社交内容时使用。
+description_en: "Create and publish Instagram carousel posts from tabiji.ai itineraries. Given an itinerary URL, find Instagram-worthy destinations + popular attraction photos, apply text overlays, and publish as a carousel. Use when asked to create Instagram posts, carousels, or social content for tabiji destinations or itineraries."
+description_ar: "إنشاء منشور Instagram دوّار ونشره بناءً على مسار tabiji.ai. عند إعطاء مسار URL، ابحث عن وجهات جديرة بالعرض على Instagram + صور معالم شهيرة، وطبّق تراكب النص، وانشرها كدوّار. يُستخدم عند طلب إنشاء منشور Instagram أو دوّار أو محتوى اجتماعي لوجهة أو مسار tabiji."
+description_ms: "Cipta dan terbitkan siaran karusel Instagram berdasarkan itinerari tabiji.ai. Diberi itinerari URL, cari destinasi yang sesuai untuk Instagram + foto tarikan popular, gunakan tindanan teks dan terbitkan sebagai karusel. Gunakan apabila diminta mencipta siaran Instagram, karusel atau kandungan sosial untuk destinasi atau itinerari tabiji."
+description_vi: "Tạo và đăng bài carousel Instagram dựa trên hành trình tabiji.ai. Với hành trình URL, tìm điểm đến đáng đăng Instagram + ảnh địa điểm nổi bật, áp dụng lớp phủ văn bản và đăng dưới dạng carousel. Sử dụng khi được yêu cầu tạo bài đăng Instagram, carousel hoặc nội dung mạng xã hội cho điểm đến hoặc hành trình tabiji."
 
 ---
 

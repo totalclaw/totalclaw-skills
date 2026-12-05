@@ -2,6 +2,14 @@
 name: vajra
 description: |
   使用 Vajra API (vajra.to) 分析 URL、YouTube 视频、推文或文本的质量、偏差和可靠性。当用户要求对任何网络内容、文章、视频、推文或文本进行事实检查、分析、评估、评分或质量/偏见/可靠性评估时使用。当被要求“金刚”某些东西或通过信号过滤器运行内容时也可以使用。
+description_en: >-
+  Analyze the quality, bias, and reliability of URL, YouTube videos, tweets, or text with Vajra API (vajra.to). Use when the user asks to fact-check, analyze, evaluate, rate, or assess the quality/bias/reliability of any web content, article, video, tweet, or text. Also use when asked to "vajra" something or run content through a signal filter.
+description_ar: >-
+  استخدم Vajra API (vajra.to) لتحليل جودة URL وفيديوهات YouTube والتغريدات أو النصوص وتحيزها وموثوقيتها. استخدمه عندما يطلب المستخدم تدقيق الحقائق أو التحليل أو التقييم أو التسجيل أو تقييم الجودة/التحيز/الموثوقية لأي محتوى ويب أو مقال أو فيديو أو تغريدة أو نص. استخدمه أيضًا عند الطلب "vajra" لشيء ما أو تشغيل المحتوى عبر مرشح الإشارات.
+description_ms: >-
+  Gunakan Vajra API (vajra.to) untuk menganalisis kualiti, berat sebelah dan kebolehpercayaan URL, video YouTube, tweet atau teks. Gunakan apabila pengguna meminta semakan fakta, analisis, penilaian, pemarkahan atau penilaian kualiti/berat sebelah/kebolehpercayaan untuk sebarang kandungan web, artikel, video, tweet atau teks. Boleh juga digunakan apabila diminta untuk "vajra" sesuatu atau menjalankan kandungan melalui penapis isyarat.
+description_vi: >-
+  Sử dụng Vajra API (vajra.to) để phân tích chất lượng, thiên lệch và độ tin cậy của URL, video YouTube, tweet hoặc văn bản. Dùng khi người dùng yêu cầu kiểm chứng, phân tích, đánh giá, chấm điểm hoặc đánh giá chất lượng/thiên lệch/độ tin cậy của bất kỳ nội dung web, bài viết, video, tweet hoặc văn bản nào. Cũng có thể dùng khi được yêu cầu "vajra" một thứ gì đó hoặc chạy nội dung qua bộ lọc tín hiệu.
 metadata:
   {
     "openclaw":

@@ -2,6 +2,10 @@
 name: kiro-x-hot-publisher
 version: 1.1.0
 description: 发现 X 上的热门话题，逐一丰富推文，对信号进行评分和总结，生成一份推文草稿，并可选择按计划发布。
+description_en: "Discover trending topics on X, enrich tweets one by one, score and summarize signals, generate a draft of tweets and optionally publish on a schedule."
+description_ar: "اكتشف الموضوعات الشائعة على X، وقم بإثراء التغريدات واحدة تلو الأخرى، وقم بتسجيل الإشارات وتلخيصها، وإنشاء مسودة من التغريدات والنشر بشكل اختياري وفقًا لجدول زمني."
+description_ms: "Temui topik hangat di X, perkaya setiap tweet, nilai dan ringkaskan isyarat, jana draf tweet, dan pilih untuk terbit mengikut jadual."
+description_vi: "Khám phá các chủ đề thịnh hành trên X, làm phong phú từng tweet, chấm điểm và tóm tắt tín hiệu, tạo bản nháp tweet và tùy chọn đăng theo lịch."
 homepage: https://x.com
 metadata:
   {

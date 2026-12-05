@@ -1,6 +1,10 @@
 ---
 name: linkedin
 description: LinkedIn 自动化技能 - 搜索人员和公司、获取个人资料、发送消息和 InMail、管理连接、创建帖子、反应、评论。支持销售导航。
+description_en: "LinkedIn automation skill - Search people and companies, get profiles, send messages and InMails, manage connections, create posts, reactions, comments. Support sales navigation."
+description_ar: "مهارة أتمتة LinkedIn - البحث عن الأشخاص والشركات، والحصول على الملفات الشخصية، وإرسال الرسائل ورسائل InMails، وإدارة الاتصالات، وإنشاء المشاركات، والتفاعلات، والتعليقات. يدعم Sales Navigator."
+description_ms: "Automasi LinkedIn Kemahiran - cari orang dan syarikat, dapatkan profil, hantar mesej dan InMail, urus sambungan, cipta siaran, reaksi, komen. Menyokong Sales Navigator."
+description_vi: "Kỹ năng tự động hóa LinkedIn - Tìm kiếm người và công ty, lấy hồ sơ, gửi tin nhắn và InMail, quản lý kết nối, tạo bài đăng, phản ứng, bình luận. Hỗ trợ Sales Navigator."
 
 ---
 

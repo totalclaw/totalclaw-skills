@@ -2,6 +2,10 @@
 name: masterswarm
 description: |
   通过 MasterSwarm 云 API 使用 15 个并行 AI 引擎分析任何文档。上传收据、合同、实验室结果，或询问业务/加密/法律问题 - 获取专业情报报告。需要从 masterswarm.net 购买付费的 MasterSwarm API 密钥。
+description_en: "Analyze any document with 15 parallel AI engines via MasterSwarm cloud API. Upload receipts, contracts, lab results, or ask business/crypto/legal questions — get expert intelligence reports. Requires a paid MasterSwarm API key from masterswarm.net."
+description_ar: "تحليل أي مستند باستخدام 15 محرك ذكاء اصطناعي متوازٍ عبر سحابة MasterSwarm API. ارفع الإيصالات أو العقود أو نتائج المختبرات، أو اسأل أسئلة تجارية/عملات مشفرة/قانونية - واحصل على تقارير استخباراتية احترافية. يتطلب مفتاح MasterSwarm API المدفوع من masterswarm.net."
+description_ms: "Gunakan MasterSwarm Cloud API untuk menganalisis mana-mana dokumen dengan 15 AI selari Enjin. Muat naik resit, kontrak, keputusan makmal, atau tanya soalan perniagaan/kripto/perundangan - dapatkan laporan risikan profesional. Kunci MasterSwarm API berbayar diperlukan daripada masterswarm.net."
+description_vi: "Phân tích bất kỳ tài liệu nào bằng MasterSwarm cloud API với 15 AI song song Công cụ. Tải lên biên lai, hợp đồng, kết quả phòng thí nghiệm hoặc hỏi các câu hỏi về kinh doanh/tiền mã hóa/pháp lý - nhận báo cáo thông tin chuyên sâu. Cần mua khóa MasterSwarm API trả phí từ masterswarm.net."
 version: 1.1.2
 author: contrario
 homepage: https://masterswarm.net

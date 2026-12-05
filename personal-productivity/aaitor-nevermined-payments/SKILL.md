@@ -5,6 +5,10 @@ description: |
   Google A2A 代理和 REST API。处理 x402 协议、信用计费、
   付款计划以及 TypeScript 的 SDK 集成 (@nevermined-io/ payment)
   和Python（付款-py）。
+description_en: "Integrate Nevermined payment infrastructure into AI agents, MCP servers, Google A2A agents, and REST API. Handle the x402 protocol, credit billing, payment plans, and SDK integration in TypeScript (@nevermined-io/payment) and Python (payments-py)."
+description_ar: "دمج البنية التحتية لمدفوعات Nevermined في وكلاء الذكاء الاصطناعي وخوادم MCP ووكلاء Google A2A وREST API. تعامل مع بروتوكول x402 والفوترة بالرصيد وخطط الدفع وتكاملات SDK في TypeScript (@nevermined-io/payment) و Python (payments-py)."
+description_ms: "Sepadukan infrastruktur pembayaran Nevermined ke dalam ejen AI, pelayan MCP, ejen Google A2A dan REST API. Kendalikan protokol x402, pengebilan kredit, pelan pembayaran serta penyepaduan SDK TypeScript (@nevermined-io/payment) dan Python (payment-py)."
+description_vi: "Tích hợp hạ tầng thanh toán Nevermined vào tác nhân AI, máy chủ MCP, tác nhân Google A2A và REST API. Xử lý giao thức x402, tính phí tín dụng, kế hoạch thanh toán và tích hợp SDK của TypeScript (@nevermined-io/ payment) và Python (payment-py)."
 
 ---
 

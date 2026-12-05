@@ -1,6 +1,10 @@
 ---
 name: digital-twin-generation
 description: "使用每个::sense AI 生成逼真的数字双胞胎和化身克隆。为视频通话、企业通信、客户服务和多语言内容创建人工智能驱动的数字表示。"
+description_en: "Generate realistic digital twins and avatar clones using every ::sense AI. Create AI-powered digital representations for video calls, enterprise communications, customer service, and multilingual content."
+description_ar: "أنشئ توائم رقمية واقعية واستنساخًا للصور الرمزية باستخدام كل ::sense AI. قم بإنشاء تمثيلات رقمية مدعومة بالذكاء الاصطناعي لمكالمات الفيديو واتصالات المؤسسات وخدمة العملاء والمحتوى متعدد اللغات."
+description_ms: "Jana kembar digital dan klon avatar yang realistik dengan setiap::sense AI. Cipta perwakilan digital berkuasa AI untuk panggilan video, komunikasi korporat, perkhidmatan pelanggan dan kandungan berbilang bahasa."
+description_vi: "Tạo bản sao kỹ thuật số và bản sao hình đại diện chân thực bằng AI của mỗi::sense. Tạo biểu diễn kỹ thuật số do AI điều khiển cho cuộc gọi video, liên lạc doanh nghiệp, dịch vụ khách hàng và nội dung đa ngôn ngữ."
 metadata:
   author: eachlabs
   version: "1.0"

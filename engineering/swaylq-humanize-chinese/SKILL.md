@@ -1,6 +1,10 @@
 ---
 name: humanize-chinese
 description: 检测人工智能生成的中文文本并将其人性化。 20+检测类别，句子级分析的加权0-100评分，7种风格转换（休闲/知乎/小红书/微信/学术/文学/微博），句子重组，上下文感知替换。纯Python，无依赖。 v2.0.0
+description_en: "Detect and humanize AI-generated Chinese text. 20+ detection categories, weighted 0-100 scoring for sentence-level analysis, 7 style conversions (casual/Zhihu/Xiaohongshu/WeChat/academic/literary/Weibo), sentence reorganization, context-aware replacement. Pure Python, no dependencies. v2.0.0"
+description_ar: "كشف وإضفاء الطابع الإنساني على النص الصيني الذي تم إنشاؤه بواسطة الذكاء الاصطناعي. أكثر من 20 فئة اكتشاف، درجة مرجحة من 0 إلى 100 للتحليل على مستوى الجملة، 7 تحويلات للأسلوب (عادي/Zhihu/Xiaohongshu/WeChat/أكاديمي/أدبي/Weibo)، إعادة تنظيم الجملة، الاستبدال المراعي للسياق. نقي Python، لا توجد تبعيات. v2.0.0"
+description_ms: "Kesan dan humanisasi teks Cina yang dijana AI. 20+ kategori pengesanan, skor berwajaran 0-100 dengan analisis peringkat ayat, 7 gaya transformasi (santai/Zhihu/Xiaohongshu/WeChat/akademik/sastera/Weibo), penyusunan semula ayat, penggantian sedar konteks. Python tulen, tanpa kebergantungan. v2.0.0"
+description_vi: "Phát hiện văn bản tiếng Trung do AI tạo và nhân bản hóa. Hơn 20 danh mục phát hiện, chấm điểm có trọng số 0-100 ở cấp độ câu, 7 kiểu chuyển đổi phong cách (thoải mái/Zhihu/Xiaohongshu/WeChat/học thuật/văn học/Weibo), tái cấu trúc câu, thay thế theo ngữ cảnh. Thuần Python, không phụ thuộc. v2.0.0"
 allowed-tools:
   - Read
   - Write

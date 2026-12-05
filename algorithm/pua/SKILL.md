@@ -1,6 +1,11 @@
 ---
 name: pua
 description: "Forces exhaustive problem-solving with corporate PUA rhetoric. Trigger on: task failed 2+ times, about to give up, suggesting user do it manually, blaming environment unverified, stuck in loops, passive behavior, or user frustration ('try harder', 'figure it out', '换个方法', '为什么还不行'). ALL task types. Not for first failures."
+description_en: "Forces exhaustive problem-solving with corporate PUA rhetoric. Trigger on: task failed 2+ times, about to give up, suggesting user do it manually, blaming environment unverified, stuck in loops, passive behavior, or user frustration ('try harder', 'figure it out', 'Another way', 'Why not yet'). ALL task types. Not for first failures."
+description_ar: >-
+  يفرض حلاً شاملاً للمشكلات من خلال خطاب PUA الخاص بالشركة. تشغيل التشغيل: فشلت المهمة أكثر من مرتين، أو على وشك الاستسلام، أو اقتراح على المستخدم القيام بذلك يدويًا، أو إلقاء اللوم على البيئة التي لم يتم التحقق منها، أو التعثر في الحلقات، أو السلوك السلبي، أو إحباط المستخدم ("حاول بجهد أكبر"، "اكتشف ذلك"، "طريقة أخرى"، "لماذا ليس بعد"). جميع أنواع المهام. ليس للفشل الأول.
+description_ms: "Memaksa penyelesaian masalah secara menyeluruh dengan retorik PUA korporat. Picu apabila: tugasan gagal 2+ kali, hampir menyerah, mencadangkan pengguna melakukannya secara manual, menyalahkan persekitaran tanpa pengesahan, terperangkap dalam gelung, tingkah laku pasif, atau kekecewaan pengguna ('cuba lebih keras', 'fikirkan cara', 'tukar kaedah', 'kenapa masih tidak berjaya'). SEMUA jenis tugasan. Bukan untuk kegagalan pertama."
+description_vi: "Buộc giải quyết vấn đề triệt để bằng ngôn từ kiểu PUA doanh nghiệp. Kích hoạt khi: nhiệm vụ thất bại 2+ lần, sắp từ bỏ, gợi ý người dùng tự làm thủ công, đổ lỗi môi trường chưa xác minh, mắc kẹt trong vòng lặp, hành vi thụ động, hoặc người dùng thất vọng ('cố gắng hơn', 'tìm cách đi', 'Cách khác', 'Sao vẫn chưa được'). Mọi loại nhiệm vụ. Không dùng cho lần thất bại đầu tiên."
 version: 1.0.0
 homepage: https://openpua.ai
 license: MIT

@@ -1,6 +1,14 @@
 ---
 name: hierarchical-memory
 description: 管理和导航多层、基于分支的内存系统。此技能有助于将复杂的代理上下文组织到根、域和项目层中，以防止上下文膨胀。它包含一个帮助程序脚本“add_branch.py​​​​”，它创建本地 Markdown 文件和目录来构建您的内存。
+description_en: >-
+  Manage and navigate multi-tier, branch-based memory systems. This Skill helps organize complex agent contexts into root, domain, and project layers to prevent context bloat. It contains a helper script "add_branch.py" which creates local Markdown files and directories to build your memory.
+description_ar: >-
+  إدارة أنظمة الذاكرة متعددة المستويات والمعتمدة على الفروع والتنقل فيها. يساعد هذا مهارة في تنظيم سياقات الوكيل المعقدة في طبقات الجذر والمجال والمشروع لمنع تضخم السياق. يحتوي على برنامج نصي مساعد "add_branch.py" الذي يقوم بإنشاء ملفات وأدلة Markdown محلية لبناء ذاكرتك.
+description_ms: >-
+  Urus dan navigasi sistem memori berlapis dan berasaskan cabang. Kemahiran ini membantu menyusun konteks ejen kompleks ke dalam lapisan akar, domain dan projek untuk mengelakkan pengembangan konteks. Ia mengandungi skrip pembantu "add_branch.py​​​​" yang mencipta fail dan direktori Markdown setempat untuk membina memori anda.
+description_vi: >-
+  Quản lý và điều hướng hệ thống bộ nhớ phân nhánh, nhiều tầng. Kỹ năng này giúp tổ chức ngữ cảnh tác nhân phức tạp thành các tầng gốc, miền và dự án để ngăn ngữ cảnh phình to. Nó bao gồm script trợ giúp "add_branch.py​​​​", tạo tệp và thư mục Markdown cục bộ để xây dựng bộ nhớ của bạn.
 
 ---
 

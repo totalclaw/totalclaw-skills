@@ -5,6 +5,14 @@ description: |
   （API 规范、决策、怪癖、偏好）并保存会话摘要。搜索过去的知识
   在开始新任务之前。对诸如“记住这一点”、“你知道什么”之类的短语做出自然的反应
   关于...”、“保存本次会话”或“我们上次做了什么”。全部本地化，零网络。
+description_en: >-
+  Persistent memory that survives across conversations. Automatically remembers important context (API specs, decisions, quirks, preferences) and saves session summaries. Search past knowledge before starting a new task. Responds naturally to phrases like "remember this", "what do you know about...", "save this session", or "what did we do last time". Fully local, zero network.
+description_ar: >-
+  ذاكرة دائمة تستمر عبر المحادثات. تتذكر تلقائيًا السياق المهم (مواصفات API، القرارات، الخصائص، التفضيلات) وتحفظ ملخصات الجلسات. ابحث في المعرفة السابقة قبل بدء مهمة جديدة. تتفاعل طبيعيًا مع عبارات مثل "تذكر هذا"، "ماذا تعرف عن..."، "احفظ هذه الجلسة" أو "ماذا فعلنا آخر مرة". كل شيء محلي، دون شبكة.
+description_ms: >-
+  Konteks berterusan yang kekal dalam Sembang. Ingat secara automatik konteks penting (spesifikasi API, keputusan, keanehan, keutamaan) dan simpan ringkasan Sesi. Cari pengetahuan lalu sebelum memulakan tugasan baharu. Bertindak balas secara semula jadi terhadap frasa seperti "ingat ini", "apa yang anda tahu tentang...", "simpan Sesi ini" atau "apa yang kita lakukan kali lepas". Semuanya setempat, sifar rangkaian.
+description_vi: >-
+  Các Bộ nhớ liên tục tồn tại trong Trò chuyện. Tự động ghi nhớ ngữ cảnh quan trọng (quy ước API, quyết định, thói quen, sở thích) và lưu bản tóm tắt Phiên. Tìm kiếm kiến thức trong quá khứ trước khi bắt đầu nhiệm vụ mới. Phản hồi tự nhiên với các cụm từ như "ghi nhớ điều này", "bạn biết gì về...", "lưu Phiên này" hoặc "lần trước chúng ta đã làm gì". Tất cả được bản địa hóa, không cần mạng.
 
 ---
 

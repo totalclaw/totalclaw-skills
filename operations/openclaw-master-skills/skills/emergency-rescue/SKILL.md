@@ -1,6 +1,13 @@
 ---
 name: emergency-rescue
 description: Recover from developer disasters. Use when someone force-pushed to main, leaked credentials in git, ran out of disk space, killed the wrong process, corrupted a database, broke a deploy, locked themselves out of SSH, lost commits after a bad rebase, or hit any other "oh no" moment that needs immediate, calm, step-by-step recovery.
+description_zh: "从开发者灾难中恢复。当有人强制推送到 main、在 git 中泄露凭据、磁盘空间耗尽、杀错进程、损坏数据库、破坏部署、把自己锁在 SSH 外、因糟糕的 rebase 丢失提交，或遇到任何其他需要立即、冷静、分步恢复的“糟糕”时刻时使用。"
+description_ar: >-
+  تعافَ من كوارث المطورين. استخدمه عندما يدفع أحدهم قسرًا إلى main، أو يسرب بيانات اعتماد في git، أو ينفد مساحة القرص، أو يقتل العملية الخاطئة، أو يفسد قاعدة بيانات، أو يعطل عملية نشر، أو يقفل نفسه خارج SSH، أو يفقد commits بعد rebase سيئ، أو يواجه أي لحظة "يا إلهي" أخرى تحتاج إلى تعافٍ فوري وهادئ وخطوة بخطوة.
+description_ms: >-
+  Pulih daripada bencana pembangun. Gunakan apabila seseorang melakukan force-push ke main, membocorkan kelayakan dalam git, kehabisan ruang cakera, membunuh proses yang salah, merosakkan pangkalan data, memecahkan deploy, terkunci daripada SSH, kehilangan commit selepas rebase yang buruk, atau menghadapi sebarang detik "oh tidak" lain yang memerlukan pemulihan segera dan tenang langkah demi langkah.
+description_vi: >-
+  Phục hồi sau thảm họa của lập trình viên. Dùng khi ai đó force-push lên main, làm lộ thông tin xác thực trong git, hết dung lượng ổ đĩa, kill nhầm tiến trình, làm hỏng cơ sở dữ liệu, làm hỏng bản deploy, tự khóa mình khỏi SSH, mất commit sau một lần rebase hỏng, hoặc gặp bất kỳ khoảnh khắc "ôi không" nào khác cần phục hồi ngay lập tức, bình tĩnh, từng bước.
 metadata: {"clawdbot":{"emoji":"🚨","requires":{"anyBins":["git","bash"]},"os":["linux","darwin","win32"]}}
 ---
 

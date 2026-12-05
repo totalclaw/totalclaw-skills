@@ -1,6 +1,10 @@
 ---
 name: x-cli
 description: 功能齐全的 X/Twitter 工具包 — 阅读、搜索、发布、互动、私信、列表、民意调查、趋势。 Cookie 身份验证、代理支持、无需 API 密钥。
+description_en: "Full-featured X/Twitter toolkit — read, search, post, interact, direct messages, lists, polls, trends. Cookie authentication, proxy support, no API key required."
+description_ar: "مجموعة أدوات X/Twitter كاملة الميزات - القراءة والبحث والنشر والتفاعل والرسائل المباشرة والقوائم واستطلاعات الرأي والاتجاهات. مصادقة ملفات تعريف الارتباط ودعم الوكيل، لا يلزم وجود مفتاح API."
+description_ms: "Kit alat X/Twitter lengkap — baca, cari, siarkan, berinteraksi, mesej terus, senarai, tinjauan pendapat, trend. Pengesahan identiti Cookie, sokongan proksi, tiada kunci API diperlukan."
+description_vi: "Bộ công cụ X/Twitter đầy đủ chức năng — đọc, tìm kiếm, đăng, tương tác, tin nhắn riêng, danh sách, thăm dò ý kiến, xu hướng. Xác thực bằng Cookie, hỗ trợ proxy, không cần khóa API."
 homepage: https://github.com/ignsoftwarellc/x-cli
 metadata: {"clawdbot":{"emoji":"𝕏","requires":{"python":">=3.10","pip":["twikit"]}}}
 ---

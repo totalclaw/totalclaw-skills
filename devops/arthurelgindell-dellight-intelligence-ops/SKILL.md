@@ -1,6 +1,10 @@
 ---
 name: cio-intelligence
 description: Chief Intelligence Officer operations for AI startups. Use for market intelligence gathering, competitive analysis, technology trend monitoring, signal detection, opportunity assessment, threat identification, and strategic intelligence briefings.
+description_zh: "面向 AI 初创公司的首席情报官运营。用于市场情报收集、竞争分析、技术趋势监测、信号检测、机会评估、威胁识别和战略情报简报。"
+description_ar: "عمليات رئيس قسم الاستخبارات لشركات الذكاء الاصطناعي الناشئة. استخدمها لجمع استخبارات السوق والتحليل التنافسي ومراقبة اتجاهات التقنية وكشف الإشارات وتقييم الفرص وتحديد التهديدات وإعداد إحاطات استخباراتية استراتيجية."
+description_ms: "Operasi Pegawai Perisikan Utama untuk startup AI. Gunakan untuk pengumpulan perisikan pasaran, analisis persaingan, pemantauan trend teknologi, pengesanan isyarat, penilaian peluang, pengenalpastian ancaman dan taklimat perisikan strategik."
+description_vi: "Hoạt động của Giám đốc Tình báo cho các startup AI. Dùng để thu thập tình báo thị trường, phân tích cạnh tranh, theo dõi xu hướng công nghệ, phát hiện tín hiệu, đánh giá cơ hội, nhận diện mối đe dọa và báo cáo tình báo chiến lược."
 ---
 
 # CIO Intelligence Operations

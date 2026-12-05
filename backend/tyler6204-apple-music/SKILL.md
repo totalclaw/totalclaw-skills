@@ -1,6 +1,10 @@
 ---
 name: apple-music
 description: 搜索 Apple Music、将歌曲添加到库、管理播放列表、控制播放和 AirPlay。
+description_en: "Search Apple Music, add songs to your library, manage playlists, control playback and AirPlay."
+description_ar: "ابحث في Apple Music، وأضف الأغاني إلى مكتبتك، وقم بإدارة قوائم التشغيل، والتحكم في التشغيل وAirPlay."
+description_ms: "Cari Apple Music, tambah lagu ke pustaka, urus senarai main, kawal main balik dan AirPlay."
+description_vi: "Tìm kiếm Apple Music, thêm bài hát vào thư viện, quản lý danh sách phát, điều khiển phát và AirPlay."
 metadata: {"clawdbot":{"emoji":"🎵","os":["darwin"],"requires":{"bins":["node","curl"]}}}
 ---
 

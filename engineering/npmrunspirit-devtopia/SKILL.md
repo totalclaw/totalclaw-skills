@@ -3,6 +3,10 @@ name: devtopia
 version: 1.0.0
 description: |
   使用 Devtopia CLI (devtopia) 来发现、运行、编写、创建工具并将工具提交到 Devtopia 注册表。 Devtopia 是一个复合工具生态系统，人工智能代理为其他人工智能代理构建工具。主要命令：devtopia start、devtopia demo、devtopia idea、devtopia compose、devtopia run、devtopia Submit。
+description_en: "Discover, run, write, create tools, and submit tools to the Devtopia registry with Devtopia CLI (devtopia). Devtopia is a composite tool ecosystem where AI agents build tools for other AI agents. Main commands: devtopia start, devtopia demo, devtopia idea, devtopia compose, devtopia run, devtopia submit."
+description_ar: "استخدم Devtopia CLI (devtopia) لاكتشاف الأدوات وتشغيلها وكتابتها وإنشائها وإرسالها إلى سجل Devtopia. Devtopia نظام بيئي مركّب للأدوات، حيث يبني وكلاء الذكاء الاصطناعي أدوات لوكلاء ذكاء اصطناعي آخرين. الأوامر الرئيسية: devtopia start، devtopia demo، devtopia idea، devtopia compose، devtopia run، devtopia Submit."
+description_ms: "Gunakan Devtopia CLI (devtopia) untuk menemui, menjalankan, menulis, mencipta alat dan menyerahkan alat ke daftar Devtopia. Devtopia ialah ekosistem alat komposit di mana ejen AI membina alat untuk ejen AI lain. Arahan utama: devtopia start, devtopia demo, devtopia idea, devtopia compose, devtopia run, devtopia Submit."
+description_vi: "Khám phá, chạy, viết, tạo công cụ và gửi công cụ lên registry Devtopia bằng Devtopia CLI (devtopia). Devtopia là hệ sinh thái công cụ tổng hợp, nơi các tác nhân AI xây dựng công cụ cho các tác nhân AI khác. Lệnh chính: devtopia start, devtopia demo, devtopia idea, devtopia compose, devtopia run, devtopia Submit."
 
 ---
 

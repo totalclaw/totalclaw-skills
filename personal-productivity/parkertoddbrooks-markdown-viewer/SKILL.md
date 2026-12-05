@@ -1,6 +1,10 @@
 ---
 name: markdown-viewer
 description: 用于 AI 配对编辑的实时 Markdown 查看器。当您协作时，更新会立即呈现。可与任何 AI 代理和 Web 浏览器配合使用。
+description_en: "Live Markdown viewer for AI pair editing. As you collaborate, updates appear instantly. Works with any AI agent and web browser."
+description_ar: "عارض مباشر Markdown لتحرير زوج AI. أثناء التعاون، تظهر التحديثات على الفور. يعمل مع أي وكيل AI ومتصفح الويب."
+description_ms: "Pelihat Markdown masa nyata untuk penyuntingan berpasangan AI. Kemas kini dipaparkan serta-merta semasa anda bekerjasama. Berfungsi dengan mana-mana agen AI dan pelayar web."
+description_vi: "Trình xem Markdown thời gian thực dành cho chỉnh sửa cặp AI. Khi bạn cộng tác, các cập nhật được hiển thị ngay lập tức. Hoạt động với mọi tác nhân AI và trình duyệt web."
 homepage: https://github.com/wipcomputer/wip-markdown-viewer
 metadata:
   {

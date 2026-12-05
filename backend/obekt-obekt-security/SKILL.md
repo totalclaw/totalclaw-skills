@@ -1,6 +1,10 @@
 ---
 name: obekt-security
 description: 针对代码、文件和代理技能的基本威胁检测和安全分析。当您需要扫描漏洞、验证安全模式、检测恶意模式或审核代码库是否存在安全问题时使用。
+description_en: "Basic threat detection and security analysis for code, files, and agent skills. Use when you need to scan for vulnerabilities, verify security patterns, detect malicious patterns, or audit your code base for security issues."
+description_ar: "الكشف الأساسي عن التهديدات والتحليل الأمني للتعليمات البرمجية والملفات ومهارات الوكيل. استخدمه عندما تحتاج إلى البحث عن الثغرات الأمنية، أو التحقق من أنماط الأمان، أو اكتشاف الأنماط الضارة، أو تدقيق قاعدة التعليمات البرمجية الخاصة بك بحثًا عن مشكلات الأمان."
+description_ms: "Pengesanan ancaman asas dan analisis keselamatan untuk kod, fail dan Kemahiran ejen. Gunakan apabila anda perlu mengimbas kerentanan, mengesahkan corak keselamatan, mengesan corak berniat jahat atau mengaudit pangkalan kod untuk isu keselamatan."
+description_vi: "Phát hiện mối đe dọa cơ bản và phân tích bảo mật cho mã, tệp và agent Kỹ năng. Sử dụng khi bạn cần quét lỗ hổng, xác minh mẫu bảo mật, phát hiện mẫu độc hại hoặc kiểm toán cơ sở mã về vấn đề bảo mật."
 
 ---
 

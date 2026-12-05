@@ -1,6 +1,10 @@
 ---
 name: things-mac
 description: Manage Things 3 via the `things` CLI on macOS (add/update projects+todos via URL scheme; read/search/list from the local Things database). Use when a user asks Clawdbot to add a task to Things, list inbox/today/upcoming, search tasks, or inspect projects/areas/tags.
+description_zh: "在 macOS 上通过 `things` CLI 管理 Things 3（通过 URL scheme 添加/更新项目与待办；从本地 Things 数据库读取/搜索/列出）。当用户要求 Clawdbot 向 Things 添加任务、列出收件箱/今天/即将到来、搜索任务，或查看项目/领域/标签时使用。"
+description_ar: "إدارة Things 3 عبر واجهة `things` الطرفية على macOS (إضافة/تحديث المشاريع والمهام عبر مخطط URL؛ القراءة والبحث والسرد من قاعدة بيانات Things المحلية). استخدمها عندما يطلب المستخدم من Clawdbot إضافة مهمة إلى Things، أو سرد صندوق الوارد/اليوم/القادم، أو البحث عن مهام، أو فحص المشاريع/المناطق/الوسوم."
+description_ms: "Urus Things 3 melalui CLI `things` pada macOS (tambah/kemas kini projek+todo melalui skema URL; baca/cari/senaraikan daripada pangkalan data Things setempat). Guna apabila pengguna meminta Clawdbot menambah tugasan ke Things, menyenaraikan peti masuk/hari ini/akan datang, mencari tugasan, atau memeriksa projek/kawasan/tag."
+description_vi: "Quản lý Things 3 qua CLI `things` trên macOS (thêm/cập nhật dự án và việc cần làm qua URL scheme; đọc/tìm kiếm/liệt kê từ cơ sở dữ liệu Things cục bộ). Dùng khi người dùng yêu cầu Clawdbot thêm tác vụ vào Things, liệt kê hộp thư đến/hôm nay/sắp tới, tìm kiếm tác vụ hoặc xem dự án/khu vực/thẻ."
 homepage: https://github.com/ossianhempel/things3-cli
 metadata: {"clawdbot":{"emoji":"✅","os":["darwin"],"requires":{"bins":["things"]},"install":[{"id":"go","kind":"go","module":"github.com/ossianhempel/things3-cli/cmd/things@latest","bins":["things"],"label":"Install things3-cli (go)"}]}}
 ---

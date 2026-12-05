@@ -2,6 +2,14 @@
 name: cloud-backup
 description: |
   备份和恢复 OpenClaw 状态。创建本地档案并上传到 S3 兼容的云存储（AWS S3、Cloudflare R2、Backblaze B2、MinIO、DigitalOcean Spaces 等）。当用户说“备份”、“备份”、“进行备份”、“恢复”或任何有关备份 OpenClaw 的内容时使用。
+description_en: >-
+  Back up and restore OpenClaw state. Create local archives and upload to S3-compatible cloud storage (AWS S3, Cloudflare R2, Backblaze B2, MinIO, DigitalOcean Spaces, etc.). Use when the user says "backup", "back up", "make a backup", "restore", or anything about backing up OpenClaw.
+description_ar: >-
+  نسخ احتياطي واستعادة حالة OpenClaw. إنشاء أرشيف محلي ورفعه إلى تخزين سحابي متوافق مع S3 (AWS S3، Cloudflare R2، Backblaze B2، MinIO، DigitalOcean Spaces، إلخ). يُستخدم عندما يقول المستخدم "نسخ احتياطي" أو "نسخ" أو "إجراء نسخ احتياطي" أو "استعادة" أو أي شيء يتعلق بالنسخ الاحتياطي لـ OpenClaw.
+description_ms: >-
+  Sandarkan dan pulihkan keadaan OpenClaw. Cipta arkib tempatan dan muat naik ke storan awan serasi S3 (AWS S3, Cloudflare R2, Backblaze B2, MinIO, DigitalOcean Spaces, dll.). Digunakan apabila pengguna berkata "sandaran", "sandarkan", "buat sandaran", "pulihkan" atau apa-apa berkaitan sandaran OpenClaw.
+description_vi: >-
+  Sao lưu và khôi phục trạng thái OpenClaw. Tạo kho lưu trữ cục bộ và tải lên lưu trữ đám mây tương thích S3 (AWS S3, Cloudflare R2, Backblaze B2, MinIO, DigitalOcean Spaces, v.v.). Dùng khi người dùng nói "sao lưu", "sao lưu", "thực hiện sao lưu", "khôi phục" hoặc bất kỳ nội dung nào liên quan đến sao lưu OpenClaw.
 metadata: {"openclaw":{"emoji":"☁️","requires":{"bins":["bash","tar","jq","aws"]}}}
 ---
 

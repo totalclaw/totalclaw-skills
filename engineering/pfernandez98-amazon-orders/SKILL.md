@@ -1,6 +1,10 @@
 ---
 name: amazon-orders
 description: 通过非官方的 Python API 和 CLI 下载并查询您的亚马逊订单历史记录。
+description_en: "Download and check your Amazon order history via unofficial Python API and CLI."
+description_ar: "قم بتنزيل سجل طلبات أمازون الخاص بك والتحقق منه عبر Python API وCLI غير الرسميين."
+description_ms: "Muat turun dan semak sejarah pesanan Amazon anda melalui Python API dan CLI tidak rasmi."
+description_vi: "Tải xuống và tra cứu lịch sử đơn hàng Amazon của bạn qua Python API và CLI không chính thức."
 homepage: https://github.com/alexdlaird/amazon-orders
 metadata: {"clawdbot":{"emoji":"📦","requires":{"bins":["python3","pip3"],"env":["AMAZON_USERNAME", "AMAZON_PASSWORD", "AMAZON_OTP_SECRET_KEY"]}}}
 ---

@@ -8,6 +8,10 @@ description: |
   LLM — 使用纯 Python 在 CPU 上本地运行。模拟 150 次日常脉冲
   涵盖昼夜节律、情绪调节和短期的 9 个类别
   记忆影响。
+description_en: "A biomimetic emotional thinking engine for AI agents. Provides human-like emotional responses through a 5-layer neural conduction pipeline (L0 random noise → L1 sensor perception → L2 subconscious impulse → L3 personality gate → L4 decision output) plus 5 psychodynamic patches. Fully decoupled from any LLM—runs locally on CPU using pure Python. Simulates 150 daily pulses covering circadian rhythms, mood regulation, and short-term memory effects across 9 categories."
+description_ar: "محرك تفكير عاطفي محاكي حيوي لوكلاء الذكاء الاصطناعي. يوفر استجابات شبيهة بالبشر عبر خط نقل عصبي من 5 طبقات (L0 ضوضاء عشوائية → L1 إدراك حسي → L2 دافع لاشعوري → L3 بوابة الشخصية → L4 مخرجات القرار) بالإضافة إلى 5 رقع نفسية ديناميكية. منفصل تمامًا عن LLM — يعمل محليًا على CPU باستخدام Python خالص. يحاكي 150 نبضة يومية تغطي الإيقاع اليومي، تنظيم المشاعر وتأثيرات الذاكرة قصيرة المدى في 9 فئات."
+description_ms: "Enjin pemikiran emosi bionik untuk ejen AI. Menyediakan respons emosi seperti manusia melalui saluran pengaliran saraf 5 lapis (L0 hingar rawak → L1 persepsi sensor → L2 impuls bawah sedar → L3 gerbang personaliti → L4 output keputusan) serta 5 tampalan psikodinamik. Dipisahkan sepenuhnya daripada mana-mana LLM — berjalan secara setempat pada CPU menggunakan Python tulen. Mensimulasikan 150 denyutan harian merangkumi irama sirkadian, pengawalan emosi dan 9 kategori kesan Memori jangka pendek."
+description_vi: "Công cụ tư duy cảm xúc phỏng sinh học của tác nhân AI. Cung cấp phản hồi cảm xúc giống con người thông qua đường dẫn dẫn truyền thần kinh 5 lớp (L0 nhiễu ngẫu nhiên → L1 nhận thức cảm biến → L2 xung tiềm thức → L3 cổng nhân cách → L4 đầu ra quyết định) cộng với 5 bản vá tâm động học. Hoàn toàn tách rời khỏi LLM — chạy cục bộ trên CPU bằng Python thuần. Mô phỏng 150 xung hàng ngày bao gồm nhịp sinh học, điều chỉnh cảm xúc và 9 loại ảnh hưởng Bộ nhớ ngắn hạn."
 
 ---
 

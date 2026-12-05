@@ -1,6 +1,10 @@
 ---
 name: clinkding
 description: 管理链接书签 - 保存 URL、搜索、标记、组织和检索您的个人书签集合。当用户想要保存链接、搜索书签、管理标签或组织阅读列表时使用。
+description_en: "Manage Link Bookmarks - Save, search, tag, organize and retrieve your personal collection of bookmarks. Used when users want to save links, search bookmarks, manage tags, or organize reading lists."
+description_ar: "إدارة إشارات الارتباط - قم بحفظ مجموعتك الشخصية من الإشارات المرجعية والبحث فيها ووضع علامة عليها وتنظيمها واستردادها. يُستخدم عندما يريد المستخدمون حفظ الروابط أو البحث في الإشارات المرجعية أو إدارة العلامات أو تنظيم قوائم القراءة."
+description_ms: "Urus penanda buku pautan - simpan URL, cari, tanda, susun dan dapatkan semula koleksi penanda buku peribadi anda. Gunakan apabila pengguna ingin menyimpan pautan, mencari penanda buku, mengurus tag atau menyusun senarai bacaan."
+description_vi: "Quản lý dấu trang liên kết - lưu URL, tìm kiếm, gắn thẻ, sắp xếp và truy xuất bộ sưu tập dấu trang cá nhân của bạn. Sử dụng khi người dùng muốn lưu liên kết, tìm kiếm dấu trang, quản lý thẻ hoặc sắp xếp danh sách đọc."
 homepage: https://github.com/daveonkels/clinkding
 metadata: {"clawdis":{"emoji":"🔖","requires":{"bins":["clinkding"]},"install":[{"id":"homebrew","kind":"brew","formula":"daveonkels/tap/clinkding","bins":["clinkding"],"label":"Install clinkding (Homebrew)"},{"id":"go","kind":"go","module":"github.com/daveonkels/clinkding@latest","bins":["clinkding"],"label":"Install clinkding (Go)"}]}}
 ---

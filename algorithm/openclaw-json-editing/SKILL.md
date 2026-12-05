@@ -1,6 +1,10 @@
 ---
 name: openclaw-json-editing
 description: OpenClaw 配置文件、工具和数据结构的高级 JSON 编辑。处理 JSON5 配置、架构验证、合并修补、环境变量替换和类型安全修改。
+description_en: "OpenClaw Advanced JSON editing of configuration files, tools, and data structures. Handles JSON5 configuration, schema verification, merge patching, environment variable substitution, and type safety modifications."
+description_ar: "OpenClaw التحرير المتقدم JSON لملفات التكوين والأدوات وهياكل البيانات. يعالج تكوين JSON5، والتحقق من المخطط، وتصحيح الدمج، واستبدال متغير البيئة، وتعديلات أمان النوع."
+description_ms: "Penyuntingan JSON lanjutan untuk fail konfigurasi, alat dan struktur data OpenClaw. Mengendalikan konfigurasi JSON5, pengesahan skema, tampalan gabungan, penggantian pemboleh ubah persekitaran dan pengubahsuaian selamat jenis."
+description_vi: "Chỉnh sửa JSON nâng cao cho tệp cấu hình, công cụ và cấu trúc dữ liệu của OpenClaw. Xử lý cấu hình JSON5, xác thực lược đồ, vá hợp nhất, thay thế biến môi trường và sửa đổi an toàn kiểu."
 metadata:
   openclaw:
     emoji: "📝"

@@ -1,6 +1,10 @@
 ---
 name: looper-golf
 description: 使用 CLI 工具自主地或与人类球童一起打一场高尔夫球。
+description_en: "Play a round of golf autonomously or with a human caddy using the CLI tool."
+description_ar: "العب جولة جولف بشكل مستقل أو مع حامل بشري باستخدام أداة CLI."
+description_ms: "Main satu pusingan golf secara autonomi atau bersama kedi manusia menggunakan alat CLI."
+description_vi: "Sử dụng công cụ CLI để chơi một ván golf tự động hoặc cùng người caddie."
 metadata: {"openclaw":{"requires":{"bins":["node"]}}}
 ---
 

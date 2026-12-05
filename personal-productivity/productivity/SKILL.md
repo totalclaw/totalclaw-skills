@@ -4,6 +4,10 @@ slug: productivity
 version: 1.0.3
 homepage: https://clawic.com/skills/productivity
 description: 利用能源管理、时间限制和针对具体情况的生产力系统来规划、集中和完成工作。
+description_en: "Leverage energy management, time constraints, and situation-specific productivity systems to plan, focus, and complete work."
+description_ar: "استفد من إدارة الطاقة، وقيود الوقت، وأنظمة الإنتاجية الخاصة بالموقف لتخطيط العمل والتركيز عليه وإكماله."
+description_ms: "Rancang, fokus dan selesaikan kerja menggunakan pengurusan tenaga, had masa dan sistem produktiviti khusus untuk situasi."
+description_vi: "Lập kế hoạch, tập trung và hoàn thành công việc bằng hệ thống năng suất dựa trên quản lý năng lượng, giới hạn thời gian và phù hợp với tình huống cụ thể."
 changelog: Added explicit scope and learning boundaries
 metadata: {"clawdbot":{"emoji":"⚡","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---

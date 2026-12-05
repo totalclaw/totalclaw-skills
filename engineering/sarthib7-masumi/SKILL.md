@@ -1,6 +1,10 @@
 ---
 name: masumi-payments
 description: 通过部署自己的支付服务，使人工智能代理能够通过去中心化的 Masumi 网络接受 Cardano 区块链支付
+description_en: "Enables AI agents to accept Cardano blockchain payments via the decentralized Masumi network by deploying its own payment service"
+description_ar: "تمكن وكلاء الذكاء الاصطناعي من قبول مدفوعات Cardano blockchain عبر شبكة Masumi اللامركزية من خلال نشر خدمة الدفع الخاصة بها"
+description_ms: "Dayakan ejen AI menerima pembayaran blockchain Cardano melalui rangkaian Masumi terdesentralisasi dengan menggunakan perkhidmatan pembayaran sendiri"
+description_vi: "Cho phép tác nhân AI chấp nhận thanh toán trên blockchain Cardano qua mạng Masumi phi tập trung bằng cách triển khai dịch vụ thanh toán riêng"
 homepage: https://docs.masumi.network
 user-invocable: true
 metadata: {"openclaw": {"requires": {"bins": ["node", "npm", "git"], "env": ["MASUMI_PAYMENT_SERVICE_URL"]}, "primaryEnv": "MASUMI_PAYMENT_SERVICE_URL", "emoji": "💰"}}

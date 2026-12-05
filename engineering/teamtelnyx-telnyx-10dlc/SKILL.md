@@ -1,6 +1,10 @@
 ---
 name: 10dlc-registration
 description: 以独资经营者身份注册 10DLC，以便在美国启用短信功能。在设置 A2P SMS、注册品牌/活动或分配电话号码以进行合规的美国消息传递时使用。需要 Telnyx CLI。
+description_en: "Register 10DLC as a sole proprietor to enable text messaging in the United States. Used when Settings A2P SMS, registering a brand/campaign, or assigning a phone number for compliant US messaging. Requires Telnyx CLI."
+description_ar: "قم بتسجيل 10DLC كمالك وحيد لتمكين المراسلة النصية في الولايات المتحدة. يتم استخدامه عند الإعدادات A2P SMS، أو تسجيل علامة تجارية/حملة، أو تعيين رقم هاتف للمراسلة الأمريكية المتوافقة. يتطلب Telnyx CLI."
+description_ms: "Daftarkan 10DLC sebagai pemilik tunggal untuk mendayakan SMS di AS. Digunakan semasa Tetapan A2P SMS, mendaftar jenama/kempen atau memperuntukkan nombor telefon untuk pemesejan AS yang patuh. Memerlukan Telnyx CLI."
+description_vi: "Đăng ký 10DLC với tư cách chủ doanh nghiệp độc lập để bật SMS tại Hoa Kỳ. Dùng khi đăng ký A2P SMS Cài đặt, đăng ký thương hiệu/chiến dịch hoặc gán số điện thoại cho nhắn tin Hoa Kỳ tuân thủ. Cần CLI Telnyx."
 metadata: {"openclaw":{"emoji":"📱","requires":{"bins":["telnyx"],"env":["TELNYX_API_KEY"]},"primaryEnv":"TELNYX_API_KEY"}}
 ---
 

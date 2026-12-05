@@ -2,6 +2,10 @@
 name: unipile-linkedin
 description: |
   通过 Unipile API 与 LinkedIn 交互 - 发送消息、查看个人资料、管理连接、创建帖子、对内容做出反应。当用户要求在 LinkedIn 上向某人发送消息、检查 LinkedIn 消息、查看 LinkedIn 个人资料、发送连接请求、创建 LinkedIn 帖子或与 LinkedIn 内容交互时使用。
+description_en: "Interact with LinkedIn via Unipile API - send messages, view profiles, manage connections, create posts, react to content. Use when the user asks to message someone on LinkedIn, check LinkedIn messages, view a LinkedIn profile, send connection requests, create LinkedIn posts, or interact with LinkedIn content."
+description_ar: "التفاعل مع LinkedIn عبر مفتاح Unipile API - إرسال الرسائل، عرض الملفات الشخصية، إدارة الاتصالات، إنشاء المنشورات، التفاعل مع المحتوى. استخدمها عندما يطلب المستخدم إرسال رسالة إلى شخص على LinkedIn، أو فحص رسائل LinkedIn، أو عرض ملف LinkedIn، أو إرسال طلب اتصال، أو إنشاء منشور LinkedIn، أو التفاعل مع محتوى LinkedIn."
+description_ms: "Berinteraksi dengan LinkedIn melalui Unipile API - hantar mesej, lihat profil, urus sambungan, cipta siaran, bertindak balas terhadap kandungan. Gunakan apabila pengguna meminta untuk menghantar mesej kepada seseorang di LinkedIn, menyemak mesej LinkedIn, melihat profil LinkedIn, menghantar permintaan sambungan, mencipta siaran LinkedIn atau berinteraksi dengan kandungan LinkedIn."
+description_vi: "Tương tác với LinkedIn qua Unipile API - gửi tin nhắn, xem hồ sơ, quản lý kết nối, tạo bài đăng, phản ứng với nội dung. Sử dụng khi người dùng yêu cầu gửi tin nhắn cho ai đó trên LinkedIn, kiểm tra tin nhắn LinkedIn, xem hồ sơ LinkedIn, gửi lời mời kết nối, tạo bài đăng LinkedIn hoặc tương tác với nội dung LinkedIn."
 
 ---
 

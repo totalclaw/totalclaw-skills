@@ -2,6 +2,10 @@
 name: compaction-ui
 version: 2.3.0
 description: 后台内存压缩，具有自动触发功能、聊天摘要段落、可配置阈值、模型选择器、设置选项卡以及 OpenClaw Control UI 的结果存储。
+description_en: "Background memory compression with auto-triggering, chat summary paragraphs, configurable thresholds, model selector, Settings tab, and result storage for OpenClaw Control UI."
+description_ar: "ضغط الذاكرة الخلفية مع التشغيل التلقائي، وفقرات ملخص الدردشة، والحدود القابلة للتكوين، ومحدد النموذج، وعلامة تبويب الإعدادات، وتخزين النتائج لواجهة OpenClaw Control UI."
+description_ms: "Pemampatan memori latar belakang dengan pencetus automatik, perenggan ringkasan sembang, ambang boleh dikonfigurasikan, pemilih model, tab Tetapan dan storan hasil OpenClaw Control UI."
+description_vi: "Nén bộ nhớ nền, có tính năng tự động kích hoạt, đoạn tóm tắt trò chuyện, ngưỡng có thể cấu hình, bộ chọn mô hình, tab Cài đặt và lưu trữ kết quả của OpenClaw Control UI."
 
 ---
 

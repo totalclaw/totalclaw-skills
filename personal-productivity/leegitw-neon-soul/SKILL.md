@@ -2,6 +2,10 @@
 name: NEON-SOUL
 version: 0.4.5
 description: "AI 代理的自动灵魂合成。从内存文件中提取身份，将重复模式提升为公理 (N>=3)，生成具有完整来源跟踪的 SOUL.md。捆绑处理引擎——无需手动问答。"
+description_en: "Automatic soul synthesis for AI agents. Extract identities from memory files, promote recurring patterns to axioms (N>=3), and generate SOUL.md with full provenance tracking. Bundle handling Engine - no manual Q&A required."
+description_ar: "التوليف التلقائي للروح لعملاء الذكاء الاصطناعي. استخراج الهويات من ملفات الذاكرة، وتعزيز الأنماط المتكررة إلى البديهيات (N>=3)، وإنشاء SOUL.md مع تتبع المصدر الكامل. محرك معالجة الحزم - لا يلزم وجود أسئلة وأجوبة يدوية."
+description_ms: "Sintesis jiwa automatik untuk ejen AI. Ekstrak identiti daripada fail memori, tingkatkan corak berulang kepada aksiom (N>=3), jana SOUL.md dengan penjejakan sumber penuh. Mengendalikan Enjin secara terbina — tiada soal jawab manual."
+description_vi: "Tổng hợp linh hồn tự động cho tác nhân AI. Trích xuất danh tính từ tệp bộ nhớ, nâng mẫu lặp lại thành tiên đề (N>=3), tạo SOUL.md với theo dõi nguồn đầy đủ. Xử lý gói Công cụ — không cần hỏi đáp thủ công."
 homepage: https://liveneon.ai
 user-invocable: true
 emoji: "\U0001F52E"

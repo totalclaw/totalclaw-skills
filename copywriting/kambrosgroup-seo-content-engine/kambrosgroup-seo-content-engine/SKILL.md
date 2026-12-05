@@ -1,6 +1,10 @@
 ---
 name: seo-content-engine
 description: End-to-end SEO content creation workflow. Researches keywords, analyzes search intent, generates optimized outlines, and produces draft content with on-page SEO best practices. Use when creating blog posts, landing pages, or cornerstone content that needs to rank in search engines, when refreshing old content for better performance, or when building a content strategy from scratch.
+description_zh: "端到端 SEO 内容创建工作流。研究关键词、分析搜索意图、生成优化大纲，并产出符合页面 SEO 最佳实践的草稿内容。适用于创建需要在搜索引擎中排名的博客文章、落地页或核心内容，为提升效果而更新旧内容，或从零构建内容策略。"
+description_ar: "سير عمل شامل لإنشاء محتوى SEO. يبحث عن الكلمات المفتاحية ويحلل نية البحث ويولّد مخططات محسّنة وينتج مسودات محتوى بأفضل ممارسات SEO على الصفحة. استخدمه عند إنشاء منشورات مدونة أو صفحات هبوط أو محتوى أساسي يحتاج إلى التصدر في محركات البحث، أو عند تحديث محتوى قديم لتحسين الأداء، أو عند بناء استراتيجية محتوى من الصفر."
+description_ms: "Aliran kerja penciptaan kandungan SEO hujung ke hujung. Menyelidik kata kunci, menganalisis niat carian, menjana rangka yang dioptimumkan dan menghasilkan draf kandungan dengan amalan terbaik SEO dalam halaman. Gunakan apabila mencipta catatan blog, halaman pendaratan atau kandungan asas yang perlu menduduki kedudukan dalam enjin carian, apabila menyegarkan kandungan lama untuk prestasi lebih baik, atau apabila membina strategi kandungan dari awal."
+description_vi: "Quy trình tạo nội dung SEO từ đầu đến cuối. Nghiên cứu từ khóa, phân tích ý định tìm kiếm, tạo dàn ý tối ưu và tạo nội dung nháp với các thực hành SEO on-page tốt nhất. Dùng khi tạo bài blog, trang đích hoặc nội dung trụ cột cần xếp hạng trên công cụ tìm kiếm, khi làm mới nội dung cũ để hiệu quả hơn, hoặc khi xây dựng chiến lược nội dung từ đầu."
 ---
 
 # SEO Content Engine

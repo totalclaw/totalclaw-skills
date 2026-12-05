@@ -2,6 +2,10 @@
 name: eastmoney_stock_simulator
 title: 妙想模拟组合管理 skill
 description: 妙想提供的股票模拟组合管理系统，支持持仓查询、买卖操作、撤单、委托查询、历史成交查询和资金查询等功能。通过安全认证的API接口实现真实交易体验。
+description_en: "Stock simulated portfolio management system provided by Miaoxiang, supporting position queries, buy/sell operations, order cancellation, order queries, historical trade queries, and fund queries. Delivers a real trading experience through securely authenticated API interfaces."
+description_ar: "نظام إدارة محفظة محاكاة للأسهم تقدمه Miaoxiang، يدعم الاستعلام عن المراكز وعمليات الشراء والبيع وإلغاء الأوامر والاستعلام عن الأوامر والاستعلام عن الصفقات السابقة والاستعلام عن الأموال وغيرها. يوفّر تجربة تداول حقيقية عبر واجهة API المعتمدة أمنيًا."
+description_ms: "Sistem pengurusan portfolio simulasi saham yang disediakan oleh Miaoxiang, menyokong pertanyaan pegangan, operasi beli jual, pembatalan pesanan, pertanyaan pesanan, pertanyaan transaksi sejarah dan pertanyaan dana. Pengalaman dagangan sebenar melalui antara muka API yang disahkan selamat."
+description_vi: "Hệ thống quản lý danh mục mô phỏng cổ phiếu do Miaoxiang cung cấp, hỗ trợ tra cứu vị thế, thao tác mua bán, hủy lệnh, tra cứu ủy thác, tra cứu giao dịch lịch sử và tra cứu vốn. Trải nghiệm giao dịch thực tế thông qua API được xác thực an toàn."
 required_env_vars:
   - MX_APIKEY
   - MX_API_URL

@@ -1,6 +1,10 @@
 ---
 name: anti-amnesia
 description: OpenClaw 特工的完整反失忆系统。通过结构化状态文件、自动会话保存、运行状况监控和决策跟踪，防止会话之间的上下文丢失。你的经纪人每次醒来都会知道一切。
+description_en: "OpenClaw The agent's complete anti-amnesia system. Prevent context loss between Session with structured state files, automatic Session saving, health monitoring, and decision tracking. Your agent will know everything every time he wakes up."
+description_ar: "النظام الكامل لمكافحة فقدان الذاكرة لوكلاء OpenClaw. منع فقدان السياق بين الجلسات باستخدام ملفات الحالة المنظمة والحفظ التلقائي للجلسات ومراقبة السلامة وتتبع القرار. سيعرف وكيلك كل شيء في كل مرة يستيقظ فيها."
+description_ms: "OpenClaw Sistem anti-amnesia lengkap untuk ejen. Melalui fail keadaan berstruktur, penyimpanan auto Sesi, pemantauan kesihatan dan penjejakan keputusan, halang kehilangan konteks antara Sesi. Ejen anda akan tahu segala-galanya setiap kali bangun."
+description_vi: "OpenClaw Hệ thống chống mất trí nhớ hoàn chỉnh cho tác nhân. Ngăn mất ngữ cảnh giữa các Phiên thông qua tệp trạng thái có cấu trúc, tự động lưu Phiên, giám sát tình trạng và theo dõi quyết định. Tác nhân của bạn sẽ biết mọi thứ mỗi khi thức dậy."
 version: 1.0.0
 ---
 

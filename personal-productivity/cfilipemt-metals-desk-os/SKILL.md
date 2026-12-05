@@ -1,6 +1,10 @@
 ---
 name: metals-desk-os
 description: XAU/USD 和 XAG/USD 机构桌面级全自动交易操作系统。事件驱动、风险优先的多引擎架构，在 OpenClaw 的交易代理内部作为连续分析和执行管道运行。
+description_en: "XAU/USD and XAG/USD institutional desktop-level fully automated trading operating systems. An event-driven, risk-first multi-Engine architecture that runs as a continuous analytics and execution pipeline within OpenClaw's trading agents."
+description_ar: "أنظمة تشغيل تداول مؤسسية مؤتمتة بالكامل على مستوى سطح المكتب XAU/USD وXAG/USD. بنية متعددة محرك تعتمد على الأحداث والمخاطر أولاً وتعمل كتحليل مستمر وخط أنابيب التنفيذ داخل وكلاء التداول لدى OpenClaw."
+description_ms: "Sistem operasi dagangan automatik sepenuhnya peringkat meja institusi XAU/USD dan XAG/USD. Seni bina berbilang Enjin dipacu peristiwa dan mengutamakan risiko, beroperasi sebagai saluran analisis dan pelaksanaan berterusan dalam ejen dagangan OpenClaw."
+description_vi: "Hệ điều hành giao dịch tự động hoàn toàn cấp chuyên gia cho XAU/USD và XAG/USD. Kiến trúc đa Công cụ ưu tiên rủi ro, hướng sự kiện, hoạt động bên trong agent giao dịch của OpenClaw như một đường ống phân tích và thực thi liên tục."
 
 ---
 

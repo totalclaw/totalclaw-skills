@@ -1,6 +1,10 @@
 ---
 name: synth-data
 description: 从 Synthdata.co 查询加密货币、商品和股票的波动性预测。比较资产并运行蒙特卡罗模拟。
+description_en: "Get volatility forecasts for cryptocurrencies, commodities and stocks from Synthdata.co. Compare assets and run Monte Carlo simulations."
+description_ar: "احصل على توقعات التقلبات للعملات المشفرة والسلع والأسهم من Synthdata.co. قارن الأصول وقم بتشغيل عمليات محاكاة مونت كارلو."
+description_ms: "Tanya ramalan turun naik mata wang kripto, komoditi dan saham daripada Synthdata.co. Bandingkan aset dan jalankan simulasi Monte Carlo."
+description_vi: "Truy vấn dự báo biến động của tiền mã hóa, hàng hóa và cổ phiếu từ Synthdata.co. So sánh tài sản và chạy mô phỏng Monte Carlo."
 metadata:
   {
     "openclaw":

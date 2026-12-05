@@ -2,6 +2,10 @@
 name: turkey-news
 version: 1.0.0
 description: 通过 RSS 捕获和总结来自土耳其的重要新闻的技能。它通过 Cron 发出自动通知。
+description_en: "Skill that captures and summarizes important news from Türkiye via RSS. It issues automatic notifications via Cron."
+description_ar: "مهارة الذي يلتقط ويلخص الأخبار المهمة من تركيا عبر خدمة RSS. يصدر إشعارات تلقائية عبر Cron."
+description_ms: "Tangkap dan ringkaskan Kemahiran berita penting dari Turki melalui RSS. Ia menghantar pemberitahuan automatik melalui Cron."
+description_vi: "Nắm bắt và tóm tắt Kỹ năng tin tức quan trọng từ Thổ Nhĩ Kỳ qua RSS. Nó gửi thông báo tự động qua Cron."
 author: dias
 tags: [news, turkey, rss, turkish]
 ---

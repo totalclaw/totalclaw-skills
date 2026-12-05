@@ -1,6 +1,14 @@
 ---
 name: beads
 description: Git 支持的 AI 代理问题跟踪器。在管理任务、依赖关系或多步骤工作时使用。触发任务跟踪、问题管理、依赖图、就绪工作队列或提及“beads”/“bd”CLI。
+description_en: >-
+  Git-powered AI agent issue tracker. Use when managing tasks, dependencies, or multi-step work. Trigger task tracking, issue management, dependency graph, ready work queue or mention of "beads"/"bd"CLI.
+description_ar: >-
+  أداة تعقب مشكلات وكيل الذكاء الاصطناعي المدعومة بـ Git. يُستخدم عند إدارة المهام أو التبعيات أو العمل متعدد الخطوات. تتبع مهام التشغيل، أو إدارة المشكلات، أو الرسم البياني للتبعية، أو قائمة انتظار العمل الجاهزة أو ذكر "الخرز"/"bd"CLI.
+description_ms: >-
+  Penjejak isu ejen AI yang disokong Git. Gunakan semasa mengurus tugasan, kebergantungan atau kerja berbilang langkah. Mencetuskan penjejakan tugasan, pengurusan isu, graf kebergantungan, baris gilir kerja sedia atau sebutan "beads"/"bd"CLI.
+description_vi: >-
+  Trình theo dõi vấn đề cho AI agent được hỗ trợ bởi Git. Dùng khi quản lý tác vụ, phụ thuộc hoặc công việc nhiều bước. Kích hoạt theo dõi tác vụ, quản lý vấn đề, đồ thị phụ thuộc, hàng đợi công việc sẵn sàng hoặc khi nhắc đến "beads"/"bd"CLI.
 metadata:
   openclaw:
     emoji: 📿

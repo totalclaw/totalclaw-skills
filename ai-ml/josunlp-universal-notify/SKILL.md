@@ -2,6 +2,10 @@
 name: universal-notify
 description: |
   使用单个脚本通过多个渠道发送通知。支持 ntfy.sh（免费，无需注册）、Gotify（自托管）、通用 Webhooks、电子邮件 (SMTP/curl)、Telegram Bot API 和 Pushover。在发送警报、监控通知、部署通知或任何需要通过人员的首选渠道到达人员的事件时使用。具有优先级（低/正常/高/紧急）的统一接口。
+description_en: "Send notifications through multiple channels with a single script. Supports ntfy.sh (free, no signup), Gotify (self-hosted), generic Webhooks, email (SMTP/curl), Telegram Bot API, and Pushover. Use when sending alerts, monitoring notifications, deployment notifications, or any event that needs to reach people via their preferred channel. Unified interface with priority levels (low/normal/high/urgent)."
+description_ar: "أرسل إشعارات عبر قنوات متعددة بسكربت واحد. يدعم ntfy.sh (مجاني، دون تسجيل)، وGotify (استضافة ذاتية)، وWebhooks عامة، والبريد الإلكتروني (SMTP/curl)، و Telegram Bot API، وPushover. استخدمه عند إرسال التنبيهات أو إشعارات المراقبة أو إشعارات النشر أو أي حدث يتطلب الوصول إلى الأشخاص عبر قنواتهم المفضلة. واجهة موحدة مع أولويات (منخفضة/عادية/عالية/عاجلة)."
+description_ms: "Hantar pemberitahuan melalui berbilang saluran dengan satu skrip. Menyokong ntfy.sh (percuma, tanpa pendaftaran), Gotify (swa-hos), Webhook generik, e-mel (SMTP/curl), Bot Telegram API dan Pushover. Gunakan semasa menghantar amaran, pemberitahuan pemantauan, pemberitahuan penggunaan atau sebarang peristiwa yang perlu sampai kepada orang melalui saluran pilihan mereka. Antara muka bersatu dengan keutamaan (rendah/normal/tinggi/kecemasan)."
+description_vi: "Gửi thông báo qua nhiều kênh bằng một script duy nhất. Hỗ trợ ntfy.sh (miễn phí, không cần đăng ký), Gotify (tự lưu trữ), Webhooks chung, email (SMTP/curl), Telegram Bot API và Pushover. Dùng khi gửi cảnh báo, thông báo giám sát, thông báo triển khai hoặc bất kỳ sự kiện nào cần đến người nhận qua kênh ưa thích của họ. Giao diện thống nhất với mức ưu tiên (thấp/bình thường/cao/khẩn cấp)."
 
 ---
 

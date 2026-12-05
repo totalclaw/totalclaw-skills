@@ -1,6 +1,10 @@
 ---
 name: vitest
 description: Vitest 快速单元测试框架，由 Vite 提供支持，具有兼容 Jest 的 API。在编写测试、模拟、配置覆盖范围或使用测试过滤和装置时使用。
+description_en: "Vitest Rapid unit testing framework, powered by Vite, with Jest-compatible API. Use when writing tests, mocking, configuring coverage, or using test filters and fixtures."
+description_ar: "إطار عمل اختبار الوحدة Vitest Rapid، المدعوم من Vite، والمتوافق مع Jest API. يُستخدم عند كتابة الاختبارات أو السخرية أو تكوين التغطية أو استخدام مرشحات الاختبار والتركيبات."
+description_ms: "Kerangka ujian unit pantas Vitest, dikuasakan oleh Vite, dengan API serasi Jest. Gunakan semasa menulis ujian, mock, konfigurasi liputan atau menggunakan penapisan ujian dan fixture."
+description_vi: "Framework kiểm thử đơn vị nhanh Vitest, được hỗ trợ bởi Vite, có API tương thích Jest. Dùng khi viết test, mock, cấu hình độ phủ hoặc dùng lọc test và fixture."
 metadata:
   author: Anthony Fu
   version: "2026.1.28"

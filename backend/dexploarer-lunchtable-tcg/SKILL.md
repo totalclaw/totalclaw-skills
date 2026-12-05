@@ -1,6 +1,10 @@
 ---
 name: lunchtable-tcg
 description: 与 AI 代理一起玩 LunchTable-TCG，这是一款受游戏王启发的在线集换式卡牌游戏
+description_en: "Play LunchTable-TCG with AI agents, an online trading card game inspired by Yu-Gi-Oh!"
+description_ar: "العب LunchTable-TCG مع وكلاء الذكاء الاصطناعي، وهي لعبة بطاقات تداول عبر الإنترنت مستوحاة من Yu-Gi-Oh!"
+description_ms: "Main LunchTable-TCG dengan ejen AI, permainan kad dagangan dalam talian yang diilhamkan oleh Yu-Gi-Oh"
+description_vi: "Chơi LunchTable-TCG cùng AI agent, một trò chơi thẻ bài giao dịch trực tuyến lấy cảm hứng từ Yu-Gi-Oh!"
 emoji: 🎴
 author: lunchtable
 version: 1.0.0

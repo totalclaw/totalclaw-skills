@@ -1,6 +1,10 @@
 ---
 name: apple-appstore-reviewer
 description: 'Serves as a reviewer of the codebase with instructions on looking for Apple App Store optimizations or rejection reasons.'
+description_zh: "作为代码库审查者，提供查找 Apple App Store 优化机会或拒绝原因的指导。"
+description_ar: "يعمل كمراجع لقاعدة الكود مع تعليمات للبحث عن تحسينات Apple App Store أو أسباب الرفض."
+description_ms: "Bertindak sebagai penyemak pangkalan kod dengan arahan untuk mencari pengoptimuman Apple App Store atau sebab penolakan."
+description_vi: "Đóng vai người đánh giá codebase với hướng dẫn tìm kiếm tối ưu hóa hoặc lý do từ chối trên Apple App Store."
 ---
 
 # Apple App Store Review Specialist

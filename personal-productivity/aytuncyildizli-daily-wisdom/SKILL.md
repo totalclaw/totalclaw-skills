@@ -5,6 +5,13 @@ description: |
   使用时：“每日轶事”、“每日智慧”、“智慧cron”、“每日故事”、“晨间智慧”，设置重复的文化/历史内容投放。
   不要在以下情况下使用：一次性琐事（直接回答）、新闻摘要、社交媒体帖子。
   输出：包含原始语言引用、故事和现代联系的丰富日常信息。写入历史文件以防止重复。
+description_en: >-
+  Deliver daily wisdom, anecdotes and historical stories via cron. Use for: "daily anecdote", "daily wisdom", "wisdom cron", "daily story", "morning wisdom", setting up recurring cultural/historical content delivery. Do not use for: one-off trivia (answer directly), news summaries, social media posts. Output: rich daily message with original-language quote, story and modern connection. Writes to a history file to prevent repeats.
+description_ar: >-
+  تقديم حكمة يومية وحكايات وقصص تاريخية عبر cron. استخدمها مع: "حكاية يومية"، "حكمة يومية"، "حكمة cron"، "قصة يومية"، "حكمة الصباح"، لإعداد نشر متكرر لمحتوى ثقافي/تاريخي. لا تستخدمها مع: طرائف لمرة واحدة (أجب مباشرة)، ملخصات الأخبار، منشورات التواصل الاجتماعي. المخرجات: معلومات يومية غنية تتضمن اقتباسات باللغة الأصلية وقصصًا وروابط حديثة. اكتب إلى ملف تاريخي لمنع التكرار.
+description_ms: >-
+  Sampaikan kebijaksanaan harian, anekdot dan kisah sejarah melalui cron. Apabila digunakan: "anekdot harian", "kebijaksanaan harian", "cron kebijaksanaan", "kisah harian", "kebijaksanaan pagi", penyampaian kandungan budaya/sejarah berulang Tetapan. Jangan gunakan untuk: trivia sekali sahaja (jawab terus), ringkasan berita, siaran media sosial. Output: maklumat harian yang kaya dengan petikan dalam bahasa asal, kisah dan kaitan moden. Tulis ke fail sejarah untuk mengelakkan pengulangan.
+description_vi: "Truyền tải trí tuệ, giai thoại và câu chuyện lịch sử hằng ngày qua cron. Dùng khi: “giai thoại hằng ngày”, “trí tuệ hằng ngày”, “trí tuệ cron”, “câu chuyện hằng ngày”, “trí tuệ buổi sáng”, Cài đặt nội dung văn hóa/lịch sử lặp lại. Không dùng khi: thông tin vụn vặt một lần (trả lời trực tiếp), tóm tắt tin tức, bài đăng mạng xã hội. Đầu ra: thông tin hằng ngày phong phú gồm trích dẫn nguyên ngữ, câu chuyện và liên hệ hiện đại. Ghi vào tệp lịch sử để tránh lặp lại."
 metadata:
   emoji: 📜
   category: content

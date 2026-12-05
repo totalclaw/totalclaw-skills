@@ -1,6 +1,10 @@
 ---
 name: comfyui
 description: 使用本地 ComfyUI 实例生成高质量图像。当用户想要通过自己的硬件和自定义工作流程生成私密、强大的图像时使用。需要可在本地网络上访问的正在运行的 ComfyUI 服务器。
+description_en: "Generate high-quality images using a local ComfyUI instance. Used when users want to generate private, powerful images with their own hardware and custom Workflow processes. Requires a running ComfyUI server accessible on the local network."
+description_ar: "قم بإنشاء صور عالية الجودة باستخدام مثيل ComfyUI المحلي. يُستخدم عندما يريد المستخدمون إنشاء صور خاصة وقوية باستخدام أجهزتهم الخاصة وعمليات سير العمل المخصصة. يتطلب خادم ComfyUI قيد التشغيل ويمكن الوصول إليه على الشبكة المحلية."
+description_ms: "Gunakan instans ComfyUI tempatan untuk menjana imej berkualiti tinggi. Digunakan apabila pengguna ingin menjana imej peribadi yang berkuasa melalui perkakasan sendiri dan Aliran Kerja tersuai. Memerlukan pelayan ComfyUI yang berjalan dan boleh diakses pada rangkaian tempatan."
+description_vi: "Sử dụng phiên bản ComfyUI cục bộ để tạo hình ảnh chất lượng cao. Dùng khi người dùng muốn tạo hình ảnh riêng tư, mạnh mẽ bằng phần cứng của riêng họ và quy trình Quy trình tùy chỉnh. Cần máy chủ ComfyUI đang chạy và truy cập được trên mạng cục bộ."
 metadata:
   {
     "openclaw":

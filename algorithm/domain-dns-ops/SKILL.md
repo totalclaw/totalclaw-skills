@@ -2,6 +2,10 @@
 name: domain-dns-ops
 description: |
   Peter 的跨 Cloudflare、DNSimple、Namecheap 的域/DNS 操作。用于将区域加入 Cloudflare、翻转名称服务器、设置重定向（页面规则/规则集/工作人员）、更新重定向工作人员映射以及验证 DNS/HTTP。事实来源：~/Projects/manager。
+description_en: "Peter's domain/DNS operations across Cloudflare, DNSimple, and Namecheap. Use to add zones to Cloudflare, flip nameservers, set up redirects (page rules/rulesets/workers), update redirect worker mappings, and verify DNS/HTTP. Source of truth: ~/Projects/manager."
+description_ar: "عمليات النطاقات/DNS الخاصة بـ Peter عبر Cloudflare وDNSimple وNamecheap. تُستخدم لإضافة المناطق إلى Cloudflare، وتبديل خوادم الأسماء، وإعداد إعادة التوجيه (قواعد الصفحات/مجموعات القواعد/العمال)، وتحديث تعيينات عمال إعادة التوجيه، والتحقق من DNS/HTTP. مصدر الحقيقة: ~/Projects/manager."
+description_ms: "Operasi domain/DNS Peter merentas Cloudflare, DNSimple, Namecheap. Untuk menambah zon ke Cloudflare, menukar nameserver, Tetapan ubah hala (peraturan halaman/set peraturan/pekerja), mengemas kini pemetaan pekerja ubah hala dan mengesahkan DNS/HTTP. Sumber kebenaran: ~/Projects/manager."
+description_vi: "Thao tác tên miền/DNS của Peter trên Cloudflare, DNSimple, Namecheap. Dùng để thêm zone vào Cloudflare, chuyển nameserver, Cài đặt chuyển hướng (page rules/rulesets/workers), cập nhật ánh xạ worker chuyển hướng và xác minh DNS/HTTP. Nguồn sự thật: ~/Projects/manager."
 
 ---
 

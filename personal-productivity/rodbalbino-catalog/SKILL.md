@@ -1,6 +1,10 @@
 ---
 name: catalog
 description: 简单的工作室目录（hello world）
+description_en: "Simple studio directory (hello world)"
+description_ar: "دليل الاستوديو البسيط (مرحبا بالعالم)"
+description_ms: "Direktori studio ringkas (hello world)"
+description_vi: "Thư mục studio đơn giản (hello world)"
 user-invocable: true
 ---
 

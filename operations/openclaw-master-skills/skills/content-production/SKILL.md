@@ -1,6 +1,11 @@
 ---
 name: "content-production"
 description: "Full content production pipeline — takes a topic from blank page to published-ready piece. Use when you need to execute content: write a blog post, article, or guide end-to-end. Triggers: 'write a post about', 'draft an article', 'create content for', 'help me write', 'I need a blog post'. NOT for content strategy or calendar planning (use content-strategy). NOT for repurposing existing content (use content-repurposing). NOT for social captions only."
+description_zh: "完整内容生产流程——将主题从空白页面推进到可发布成稿。当你需要执行内容创作时使用：端到端撰写博客文章、文章或指南。触发词：'写一篇关于……的文章'、'起草一篇文章'、'为……创建内容'、'帮我写'、'我需要一篇博客文章'。不适用于内容策略或内容日历规划（请使用 content-strategy）。不适用于改造已有内容（请使用 content-repurposing）。不适用于仅生成社交媒体配文。"
+description_ar: >-
+  خط إنتاج محتوى كامل — يأخذ موضوعًا من صفحة فارغة إلى قطعة جاهزة للنشر. استخدمها عندما تحتاج إلى تنفيذ المحتوى: كتابة منشور مدونة أو مقال أو دليل من البداية إلى النهاية. المحفزات: "اكتب منشورًا عن"، "صغ مقالًا"، "أنشئ محتوى لـ"، "ساعدني في الكتابة"، "أحتاج منشور مدونة". ليست لاستراتيجية المحتوى أو تخطيط التقويم (استخدم content-strategy). ليست لإعادة توظيف محتوى موجود (استخدم content-repurposing). ليست لتعليقات التواصل الاجتماعي فقط.
+description_ms: "Saluran paip pengeluaran kandungan penuh — membawa topik daripada halaman kosong kepada karya sedia terbit. Gunakan apabila anda perlu melaksanakan kandungan: menulis catatan blog, artikel atau panduan dari hujung ke hujung. Pencetus: 'write a post about', 'draft an article', 'create content for', 'help me write', 'I need a blog post'. BUKAN untuk strategi kandungan atau perancangan kalendar (gunakan content-strategy). BUKAN untuk penggunaan semula kandungan sedia ada (gunakan content-repurposing). BUKAN untuk kapsyen sosial sahaja."
+description_vi: "Quy trình sản xuất nội dung đầy đủ — đưa một chủ đề từ trang trắng đến bài viết sẵn sàng xuất bản. Dùng khi bạn cần thực thi nội dung: viết bài blog, bài viết hoặc hướng dẫn từ đầu đến cuối. Kích hoạt: 'write a post about', 'draft an article', 'create content for', 'help me write', 'I need a blog post'. KHÔNG dùng cho chiến lược nội dung hoặc lập kế hoạch lịch (dùng content-strategy). KHÔNG dùng cho việc tái sử dụng nội dung hiện có (dùng content-repurposing). KHÔNG chỉ dùng cho chú thích mạng xã hội."
 license: MIT
 metadata:
   version: 1.0.0

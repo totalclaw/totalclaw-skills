@@ -1,6 +1,10 @@
 ---
 name: breakdown-feature-implementation
 description: 'Prompt for creating detailed feature implementation plans, following Epoch monorepo structure.'
+description_zh: "用于创建详细功能实现计划的提示词，遵循 Epoch monorepo 结构。"
+description_ar: "مطالبة لإنشاء خطط تنفيذ مفصلة للميزات، وفقًا لهيكل Epoch monorepo."
+description_ms: "Gesaan untuk mencipta pelan pelaksanaan ciri terperinci, mengikut struktur monorepo Epoch."
+description_vi: "Lời nhắc để tạo kế hoạch triển khai tính năng chi tiết, theo cấu trúc monorepo Epoch."
 ---
 
 # Feature Implementation Plan Prompt

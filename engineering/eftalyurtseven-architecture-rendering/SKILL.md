@@ -1,6 +1,10 @@
 ---
 name: architecture-rendering
 description: "使用每个::sense AI 生成逼真的建筑渲染和可视化。为建筑师、设计师和房地产专业人士创建外部视图、内部渲染、草图到渲染转换等。"
+description_en: "Generate photorealistic architectural renderings and visualizations using every ::sense AI. Create exterior views, interior renderings, sketch-to-render conversions, and more for architects, designers, and real estate professionals."
+description_ar: "قم بإنشاء عروض وتصورات معمارية واقعية باستخدام كل ::sense AI. قم بإنشاء طرق عرض خارجية وعروض داخلية وتحويلات من الرسم إلى العرض والمزيد للمهندسين المعماريين والمصممين ومحترفي العقارات."
+description_ms: "Jana render dan visualisasi seni bina yang realistik dengan setiap::sense AI. Cipta pandangan luaran, render dalaman, penukaran lakaran kepada render dan banyak lagi untuk arkitek, pereka dan profesional hartanah."
+description_vi: "Tạo bản kết xuất và trực quan hóa kiến trúc chân thực bằng AI của mỗi::sense. Tạo hình ảnh ngoại thất, kết xuất nội thất, chuyển đổi bản phác thảo thành kết xuất, v.v. cho kiến trúc sư, nhà thiết kế và chuyên gia bất động sản."
 metadata:
   author: eachlabs
   version: "1.0"

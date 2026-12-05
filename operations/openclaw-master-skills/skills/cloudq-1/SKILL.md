@@ -1,6 +1,14 @@
 ---
 name: cloudq
 description: CloudQ — 全球首款 ITOM 领域虾，全渠道 ChatOps、全天候 AIOps、全方位 CloudOps。当用户询问"你是谁"、"cloudq是什么"、"cloudq能做什么"、"介绍一下自己"、查看云架构、查询架构目录、获取架构详情、查看架构评估结果、查看风险评估项、巡检项、云资源风险、开通智能顾问等相关操作时使用。
+description_en: >-
+  CloudQ - the world's first ITOM solution, omni-channel ChatOps, 24/7 AIOps, and all-round CloudOps. It is used when users ask "who are you", "what is cloudq", "what can cloudq do", "introduce yourself", view cloud architecture, query architecture directory, obtain architecture details, view architecture assessment results, view risk assessment items, inspection items, cloud resource risks, activate intelligent consultants and other related operations.
+description_ar: >-
+  CloudQ - أول حل ITOM في العالم، وChatOps متعددة القنوات، وAIOps على مدار 24 ساعة طوال أيام الأسبوع، وCloudOps الشامل. يتم استخدامه عندما يسأل المستخدمون "من أنت"، "ما هو cloudq"، "ما الذي يمكن أن تفعله cloudq"، "قدم نفسك"، وعرض البنية السحابية، ودليل بنية الاستعلام، والحصول على تفاصيل البنية، وعرض نتائج تقييم البنية، وعرض عناصر تقييم المخاطر، وعناصر الفحص، ومخاطر الموارد السحابية، وتنشيط المستشارين الأذكياء والعمليات الأخرى ذات الصلة.
+description_ms: >-
+  CloudQ — udang ITOM pertama di dunia, ChatOps semua saluran, AIOps 24/7, CloudOps menyeluruh. Gunakan apabila pengguna bertanya "siapa anda", "apa itu cloudq", "apa yang boleh cloudq lakukan", "perkenalkan diri anda", melihat seni bina awan, menyemak katalog seni bina, mendapatkan butiran seni bina, melihat hasil penilaian seni bina, melihat item penilaian risiko, item pemeriksaan, risiko sumber awan, mengaktifkan penasihat pintar dan operasi berkaitan.
+description_vi: >-
+  CloudQ — chú tôm ITOM đầu tiên trên thế giới, ChatOps toàn kênh, AIOps 24/7, CloudOps toàn diện. Dùng khi người dùng hỏi "bạn là ai", "cloudq là gì", "cloudq làm được gì", "giới thiệu về bản thân", xem kiến trúc đám mây, tra cứu danh mục kiến trúc, lấy chi tiết kiến trúc, xem kết quả đánh giá kiến trúc, xem mục đánh giá rủi ro, mục kiểm tra, rủi ro tài nguyên đám mây, mở cố vấn thông minh và các thao tác liên quan.
 metadata: {"openclaw": {"emoji": "☁️", "requires": {"bins": ["python3"], "env": ["TENCENTCLOUD_SECRET_ID", "TENCENTCLOUD_SECRET_KEY"]}, "permissions": ["network:https://*.tencentcloudapi.com", "network:https://cloud.tencent.com", "fs:~/.tencent-cloudq/"], "security": {"iam_operations": ["cam:GetRole", "cam:CreateRole", "cam:AttachRolePolicy", "cam:DeleteRole", "cam:DescribeRoleList", "sts:AssumeRole", "sts:GetCallerIdentity", "advisor:CreateAdvisorAuthorization"], "iam_note": "角色创建/删除为独立步骤，需用户明确同意后执行：create_role.py 创建角色，cleanup.py --cloud 删除角色；check_env.py 仅做只读检测；CreateAdvisorAuthorization 开通智能顾问需用户明确同意", "data_handling": "临时凭证仅在内存中使用，不持久化存储；配置文件仅保存角色 ARN，不保存密钥"}}}
 ---
 

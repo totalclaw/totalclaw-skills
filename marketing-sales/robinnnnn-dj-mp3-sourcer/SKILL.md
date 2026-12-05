@@ -7,6 +7,14 @@ description: |
   或者从混合源批量下载曲目时。处理单个曲目或批次列表。
   Surfaces 付费平台的购买链接，直接从免费来源下载。
   默认输出为 MP3 320k。支持完全跳过付费平台的“仅限免费”模式。
+description_en: >-
+  Download music from links (YouTube, Spotify, etc.) by finding the best available source. Searches across platforms in priority order: Bandcamp, Beatport, Amazon Music, Spotify (via spotdl), YouTube (via yt-dlp). Use when the user sends a music link and wants to download high-quality audio files, or batch-downloads tracks from mixed sources. Handles single tracks or batch lists. Surfaces purchase links for paid platforms and downloads directly from free sources. Default output is MP3 320k. Supports a "free-only" mode that skips paid platforms entirely.
+description_ar: >-
+  نزّل الموسيقى من الروابط (YouTube وSpotify وغيرها) عبر إيجاد أفضل مصدر متاح. ابحث عبر المنصات بالترتيب: Bandcamp وBeatport وAmazon Music وSpotify (عبر spotdl) وYouTube (عبر yt-dlp). استخدمه عندما يرسل المستخدم رابط موسيقى ويريد تنزيل ملف صوتي عالي الجودة أو تنزيل مقاطع دفعةً من مصادر مختلطة. يتعامل مع مقطع واحد أو قائمة دفعات. يعرض روابط الشراء للمنصات المدفوعة وينزّل مباشرة من المصادر المجانية. الإخراج الافتراضي MP3 320k. يدعم وضع "المجاني فقط" لتخطي المنصات المدفوعة بالكامل.
+description_ms: >-
+  Muat turun muzik daripada pautan (YouTube, Spotify dsb.) dengan mencari sumber terbaik yang tersedia. Cari merentas platform mengikut keutamaan: Bandcamp, Beatport, Amazon Music, Spotify (melalui spotdl), YouTube (melalui yt-dlp). Gunakan apabila pengguna menghantar pautan muzik dan ingin memuat turun fail audio berkualiti tinggi, atau memuat turun trek secara pukal daripada sumber bercampur. Mengendalikan trek tunggal atau senarai pukal. Memaparkan pautan pembelian platform berbayar, memuat turun terus daripada sumber percuma. Output lalai ialah MP3 320k. Menyokong mod "percuma sahaja" yang melangkau sepenuhnya platform berbayar.
+description_vi: >-
+  Tải nhạc từ liên kết (YouTube, Spotify, v.v.) bằng cách tìm nguồn tốt nhất hiện có. Tìm kiếm đa nền tảng theo thứ tự ưu tiên: Bandcamp, Beatport, Amazon Music, Spotify (qua spotdl), YouTube (qua yt-dlp). Dùng khi người dùng gửi liên kết nhạc và muốn tải tệp âm thanh chất lượng cao, hoặc tải hàng loạt bản nhạc từ nhiều nguồn. Xử lý một bản nhạc hoặc danh sách hàng loạt. Hiển thị liên kết mua từ nền tảng trả phí, tải trực tiếp từ nguồn miễn phí. Đầu ra mặc định là MP3 320k. Hỗ trợ chế độ "chỉ miễn phí" bỏ qua hoàn toàn nền tảng trả phí.
 
 ---
 

@@ -5,6 +5,10 @@ description: |
   Use when: 需要向萤石设备发送语音通知、广播、提醒等音频内容。
   
   ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。
+description_en: "EZVIZ voice broadcast skill. Supports uploading local audio files or text-to-speech to deliver voice content for playback on devices. Use when: you need to send voice notifications, broadcasts, reminders, or other audio content to EZVIZ devices. ⚠️ Security requirement: EZVIZ_APP_KEY and EZVIZ_APP_SECRET environment variables must be set, using least-privilege credentials."
+description_ar: "مهارة البث الصوتي لأجهزة EZVIZ. تدعم رفع ملفات صوتية محلية أو تحويل النص إلى كلام، لإرسال المحتوى الصوتي إلى الجهاز لتشغيله. الاستخدام: عند الحاجة إلى إرسال إشعارات صوتية أو بث أو تذكيرات أو محتوى صوتي آخر إلى أجهزة EZVIZ. ⚠️ متطلبات الأمان: يجب تعيين متغيري البيئة EZVIZ_APP_KEY وEZVIZ_APP_SECRET، واستخدام بيانات اعتماد بأقل صلاحيات."
+description_ms: "Kemahiran siaran suara EZVIZ. Menyokong muat naik fail audio setempat atau teks ke suara, melaksanakan penghantaran kandungan suara ke peranti untuk dimainkan. Use when: perlu menghantar pemberitahuan suara, siaran, peringatan dan kandungan audio lain ke peranti EZVIZ. ⚠️ Keperluan keselamatan: wajib menetapkan pemboleh ubah persekitaran EZVIZ_APP_KEY dan EZVIZ_APP_SECRET, gunakan kelayakan keistimewaan minimum."
+description_vi: "Kỹ năng phát thanh giọng nói cho thiết bị Ezviz. Hỗ trợ tải lên tệp âm thanh cục bộ hoặc chuyển văn bản thành giọng nói, phát nội dung giọng nói đến thiết bị. Use when: Cần gửi thông báo giọng nói, phát thanh, nhắc nhở và nội dung âm thanh khác đến thiết bị Ezviz. ⚠️ Yêu cầu bảo mật: Bắt buộc đặt biến môi trường EZVIZ_APP_KEY và EZVIZ_APP_SECRET, sử dụng thông tin xác thực quyền tối thiểu."
 metadata:
   openclaw:
     emoji: "🔊"

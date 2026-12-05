@@ -1,6 +1,10 @@
 ---
 name: hergunmac
 description: 从hergunmac.com 访问人工智能支持的足球比赛预测。当用户询问足球比赛预测、投注技巧、比赛分析、球队统计、对阵数据或即将举行的比赛见解时使用。涵盖全球联赛的置信度评分、人工智能推理和历史表现跟踪。
+description_en: "Access AI-powered football match predictions from hergunmac.com. Used when users ask for football match predictions, betting tips, match analysis, team statistics, head-to-head statistics or insights for upcoming matches. Covering confidence scoring, AI inference and historical performance tracking for global leagues."
+description_ar: "يمكنك الوصول إلى تنبؤات مباريات كرة القدم المدعومة بالذكاء الاصطناعي من موقع hergunmac.com. يُستخدم عندما يطلب المستخدمون تنبؤات مباريات كرة القدم، أو نصائح الرهان، أو تحليل المباريات، أو إحصائيات الفريق، أو إحصائيات المواجهات المباشرة، أو رؤى للمباريات القادمة. تغطية نقاط الثقة واستدلال الذكاء الاصطناعي وتتبع الأداء التاريخي للبطولات العالمية."
+description_ms: "Akses ramalan perlawanan bola sepak dikuasakan AI daripada hergunmac.com. Gunakan apabila pengguna bertanya tentang ramalan perlawanan bola sepak, tip pertaruhan, analisis perlawanan, statistik pasukan, data pertembungan atau pandangan perlawanan akan datang. Merangkumi skor keyakinan, penaakulan AI dan penjejakan prestasi sejarah untuk liga global."
+description_vi: "Truy cập dự đoán trận bóng đá do AI hỗ trợ từ hergunmac.com. Sử dụng khi người dùng hỏi về dự đoán trận bóng đá, mẹo cá cược, phân tích trận đấu, thống kê đội, dữ liệu đối đầu hoặc nhận định về các trận sắp diễn ra. Bao gồm điểm tin cậy, lập luận của AI và theo dõi hiệu suất lịch sử trên các giải đấu toàn cầu."
 
 ---
 

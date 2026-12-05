@@ -2,6 +2,13 @@
 name: nova-app-builder
 description: |
   构建和部署 Nova 平台应用程序（Sparsity Nova / sparsity.cloud 上的 TEE 应用程序）。当用户想要创建 Nova 应用程序、编写 enclave 应用程序代码、将其构建到 Docker 映像并将其部署到 Nova 平台以获得实时运行的 URL 时使用。处理完整的生命周期：脚手架、代码、构建、推送、部署、验证运行。触发“为我构建一个 Nova 应用程序”、“部署到 Nova 平台”、“在 sparsity.cloud 上创建 TEE 应用程序”、“我想在 Nova 上运行一个 enclave 应用程序”等请求。
+description_en: >-
+  Build and deploy Nova platform apps (TEE apps on Sparsity Nova / sparsity.cloud). Use when users want to create a Nova app, write enclave app code, build it into a Docker image, and deploy it to the Nova platform for a live running URL. Handles the full lifecycle: scaffold, code, build, push, deploy, verify running. Triggers on requests like "build me a Nova app", "deploy to Nova platform", "create a TEE app on sparsity.cloud", "I want to run an enclave app on Nova".
+description_ar: "بناء ونشر تطبيقات منصة Nova (تطبيقات TEE على Sparsity Nova / sparsity.cloud). يُستخدم عندما يريد المستخدم إنشاء تطبيق Nova، أو كتابة كود تطبيق enclave، أو بنائه إلى صورة Docker ونشره على منصة Nova للحصول على URL يعمل مباشرة. يتعامل مع دورة الحياة الكاملة: التهيئة، والكود، والبناء، والدفع، والنشر، والتحقق من التشغيل. يُفعَّل عند طلبات مثل «ابنِ لي تطبيق Nova»، أو «انشر على منصة Nova»، أو «أنشئ تطبيق TEE على sparsity.cloud»، أو «أريد تشغيل تطبيق enclave على Nova»."
+description_ms: >-
+  Bina dan gunakan aplikasi platform Nova (aplikasi TEE pada Sparsity Nova / sparsity.cloud). Digunakan apabila pengguna ingin mencipta aplikasi Nova, menulis kod aplikasi enclave, membinanya menjadi imej Docker dan menggunakannya pada platform Nova untuk mendapatkan URL yang berjalan secara langsung. Mengendalikan kitaran hayat penuh: perancah, kod, bina, tolak, gunakan, sahkan berjalan. Mencetuskan permintaan seperti "bina aplikasi Nova untuk saya", "gunakan pada platform Nova", "cipta aplikasi TEE pada sparsity.cloud", "saya ingin menjalankan aplikasi enclave pada Nova".
+description_vi: >-
+  Xây dựng và triển khai ứng dụng nền tảng Nova (ứng dụng TEE trên Sparsity Nova / sparsity.cloud). Dùng khi người dùng muốn tạo ứng dụng Nova, viết mã ứng dụng enclave, build thành Docker image và triển khai lên nền tảng Nova để có URL chạy thực tế. Xử lý toàn bộ vòng đời: khởi tạo khung, viết mã, build, push, triển khai, xác minh chạy. Kích hoạt các yêu cầu như "xây dựng cho tôi một ứng dụng Nova", "triển khai lên nền tảng Nova", "tạo ứng dụng TEE trên sparsity.cloud", "tôi muốn chạy ứng dụng enclave trên Nova".
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: session-cost
 description: 分析 OpenClaw 会话日志以报告令牌使用情况、成本以及按代理和模型分组的性能​​​​指标。当用户询问 API 支出、令牌使用情况、会话成本或想要使用情况摘要时使用。
+description_en: "Analyze OpenClaw Session logs to report token usage, cost, and performance metrics grouped by agent and model. Used when the user is asking about API spending, token usage, Session costs or wants a summary of usage."
+description_ar: "قم بتحليل سجلات OpenClaw جلسة للإبلاغ عن استخدام الرمز المميز والتكلفة ومقاييس الأداء المجمعة حسب الوكيل والنموذج. يتم استخدامه عندما يسأل المستخدم عن إنفاق API أو استخدام الرمز المميز أو تكاليف جلسة أو يريد ملخصًا للاستخدام."
+description_ms: "Analisis log OpenClaw Sesi untuk melaporkan penggunaan token, kos dan metrik prestasi dikumpulkan mengikut agen dan model. Digunakan apabila pengguna bertanya tentang perbelanjaan API, penggunaan token, kos Sesi atau mahu ringkasan penggunaan."
+description_vi: "Phân tích nhật ký OpenClaw Phiên để báo cáo mức dùng token, chi phí và chỉ số hiệu suất nhóm theo tác nhân và mô hình. Dùng khi người dùng hỏi về chi tiêu API, mức dùng token, chi phí Phiên hoặc muốn tóm tắt mức dùng."
 metadata: {"openclaw":{"emoji":"📊","requires":{"bins":["node"]}}}
 ---
 

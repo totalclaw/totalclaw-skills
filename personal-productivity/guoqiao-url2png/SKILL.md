@@ -1,6 +1,10 @@
 ---
 name: url2png
 description: 将 URL 转换为适合移动阅读的 PNG。
+description_en: "Convert URL to a PNG suitable for mobile reading."
+description_ar: "قم بتحويل URL إلى ملف PNG مناسب للقراءة على الهاتف المحمول."
+description_ms: "Tukar URL kepada PNG yang sesuai untuk bacaan mudah alih."
+description_vi: "Chuyển đổi URL thành PNG phù hợp để đọc trên di động."
 metadata: {"openclaw":{"always":true,"emoji":"🦞","homepage":"https://clawhub.ai/guoqiao/url2png","os":["darwin","linux"],"requires":{"bins":["uv"]}}}
 triggers:
 - "/url2png <url>"

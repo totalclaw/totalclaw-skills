@@ -2,6 +2,10 @@
 name: toutiao-publish
 version: 6.1.0
 description: 自动发布内容到今日头条（微头条/文章）。触发词：发头条、发布头条、微头条、今日头条、发文章、写头条。支持 AI 推荐图片插入正文、免费正版图片库封面、完整文章自动化发布。
+description_en: "Automatically publish content to Toutiao (micro headlines/articles). Trigger words: post headlines, post headlines, micro headlines, today's headlines, post articles, write headlines. Supports AI-recommended pictures to be inserted into the text, free genuine picture library covers, and automatic publishing of complete articles."
+description_ar: "نشر المحتوى تلقائيًا إلى Toutiao (العناوين/المقالات الصغيرة). الكلمات المحفزة: نشر العناوين، العناوين الرئيسية، العناوين الصغيرة، عناوين اليوم، نشر المقالات، كتابة العناوين الرئيسية. يدعم إدراج الصور الموصى بها بواسطة الذكاء الاصطناعي في النص، وأغلفة مكتبة الصور الأصلية المجانية، والنشر التلقائي للمقالات الكاملة."
+description_ms: "Terbitkan kandungan secara automatik ke Toutiao (Wei Toutiao/artikel). Kata kunci pencetus: terbit Toutiao, terbitkan Toutiao, Wei Toutiao, Toutiao, terbit artikel, tulis Toutiao. Menyokong sisipan imej cadangan AI ke dalam teks, kulit pustaka imej percuma berhak cipta dan penerbitan artikel automatik penuh."
+description_vi: "Tự động đăng nội dung lên Toutiao (Weitoutiao/bài viết). Từ kích hoạt: đăng Toutiao, xuất bản Toutiao, Weitoutiao, Toutiao, viết bài, viết Toutiao. Hỗ trợ chèn ảnh do AI đề xuất vào nội dung, ảnh bìa từ thư viện ảnh miễn phí bản quyền, tự động xuất bản toàn bộ bài viết."
 author: axdlee (https://github.com/axdlee)
 category: Content Automation
 trustScore: 90

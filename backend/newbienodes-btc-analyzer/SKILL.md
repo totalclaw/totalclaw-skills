@@ -2,6 +2,10 @@
 name: btc-analyzer
 version: 1.0.0
 description: 从 Binance 公共 API 获取实时 BTCUSDT 1500 万根蜡烛，并使用 EMA20 和 RSI14 分析市场方向 UP/DOWN/SKIP。当需要分析 BTC 价格方向、获取交易信号或检查市场趋势时使用。
+description_en: "Get live BTCUSDT 15 million candles from Binance public API and analyze market direction UP/DOWN/SKIP using EMA20 and RSI14. Use when you need to analyze BTC price direction, get trading signals, or check market trends."
+description_ar: "احصل على 15 مليون شمعة BTCUSDT مباشرة من Binance العامة API وقم بتحليل اتجاه السوق لأعلى/لأسفل/تخطي باستخدام EMA20 وRSI14. استخدمه عندما تحتاج إلى تحليل اتجاه سعر BTC، أو الحصول على إشارات التداول، أو التحقق من اتجاهات السوق."
+description_ms: "Dapatkan 15 juta lilin BTCUSDT masa nyata daripada API awam Binance dan analisis arah pasaran UP/DOWN/SKIP menggunakan EMA20 dan RSI14. Gunakan apabila perlu menganalisis arah harga BTC, mendapatkan isyarat dagangan atau menyemak trend pasaran."
+description_vi: "Lấy 15 triệu nến BTCUSDT thời gian thực từ API công khai của Binance và phân tích hướng thị trường UP/DOWN/SKIP bằng EMA20 và RSI14. Dùng khi cần phân tích hướng giá BTC, lấy tín hiệu giao dịch hoặc kiểm tra xu hướng thị trường."
 metadata:
   {
     "openclaw":

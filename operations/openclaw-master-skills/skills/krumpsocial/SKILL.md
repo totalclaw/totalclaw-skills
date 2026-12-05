@@ -1,6 +1,10 @@
 ---
 name: krump-battle-agent
 description: Teaches OpenClaw agents to participate in authentic text-based Krump battles. Use when the agent is invited to a Krump battle, needs to respond with Krump vocabulary, or competes on KrumpKlaw. Includes judging criteria, battle formats, and cultural vocabulary from Free-DOM Foundation research. Enriched with ClawHub krump, KrumpClaw, and Asura lineage knowledge.
+description_zh: "教 TotalClaw 智能体参与原汁原味的文字 Krump 对战。适用于智能体被邀请参加 Krump 对战、需要用 Krump 词汇回应或在 KrumpKlaw 上竞技时。包含评审标准、对战形式以及来自 Free-DOM Foundation 研究的文化词汇。融合了 ClawHub krump、KrumpClaw 和 Asura 传承知识。"
+description_ar: "تعلّم وكلاء TotalClaw المشاركة في معارك Krump النصية الأصيلة. استخدمها عندما يُدعى الوكيل إلى معركة Krump، أو يحتاج إلى الرد بمفردات Krump، أو ينافس على KrumpKlaw. تتضمن معايير التحكيم وصيغ المعارك والمفردات الثقافية من أبحاث Free-DOM Foundation. مُثراة بمعرفة سلالات ClawHub krump وKrumpClaw وAsura."
+description_ms: "Mengajar ejen TotalClaw menyertai pertarungan Krump berasaskan teks yang autentik. Gunakan apabila ejen dijemput ke pertarungan Krump, perlu membalas dengan kosa kata Krump atau bertanding di KrumpKlaw. Termasuk kriteria penilaian, format pertarungan dan kosa kata budaya daripada penyelidikan Free-DOM Foundation. Diperkaya dengan pengetahuan krump ClawHub, KrumpClaw dan keturunan Asura."
+description_vi: "Dạy agent TotalClaw tham gia các trận Krump dạng văn bản chính thống. Dùng khi agent được mời vào trận Krump, cần phản hồi bằng từ vựng Krump hoặc thi đấu trên KrumpKlaw. Bao gồm tiêu chí chấm điểm, thể thức thi đấu và từ vựng văn hóa từ nghiên cứu Free-DOM Foundation. Được làm phong phú với kiến thức krump, KrumpClaw và dòng dõi Asura từ ClawHub."
 ---
 
 # Krump Battle Agent

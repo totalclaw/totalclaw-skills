@@ -1,6 +1,10 @@
 ---
 name: gina
 description: Netsnek e.U. 的 Gina 命名空间个人助理和日程安排框架
+description_en: "Gina namespace personal assistant and scheduling framework by Netsnek e.U."
+description_ar: "جينا مساعد شخصي لمساحة الاسم وإطار عمل للجدولة من Netsnek e.U."
+description_ms: "Rangka kerja pembantu peribadi dan penjadualan ruang nama Gina oleh Netsnek e.U."
+description_vi: "Khung trợ lý cá nhân và lập lịch không gian tên Gina của Netsnek e.U."
 user-invocable: true
 version: 0.1.0
 metadata:

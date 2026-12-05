@@ -2,6 +2,10 @@
 name: shortcut
 description: |
   访问和管理 Shortcut.com（以前称为 Clubhouse）项目管理。当用户要求执行以下操作时使用：列出故事、查看待办事项、搜索问题、检查史诗、更新故事状态、创建故事或史诗、添加评论、连接故事依赖项或获取/分类故事。触发关键词：快捷方式、故事、待办事项、sc-XXXX、冲刺、史诗、票证。
+description_en: "Access and manage Shortcut.com (formerly Clubhouse) project management. Use when the user asks to: list stories, view to-dos, search issues, check epics, update story status, create stories or epics, add comments, link story dependencies, or fetch/triage stories. Trigger keywords: shortcut, story, to-do, sc-XXXX, sprint, epic, ticket."
+description_ar: "الوصول إلى إدارة مشاريع Shortcut.com (المعروفة سابقًا بـ Clubhouse) وإدارتها. تُستخدم عندما يطلب المستخدم: سرد القصص، أو عرض المهام المعلقة، أو البحث عن مشكلات، أو التحقق من الملاحم، أو تحديث حالة قصة، أو إنشاء قصة أو ملحمة، أو إضافة تعليقات، أو ربط تبعيات القصص، أو جلب/تصنيف القصص. كلمات التشغيل: shortcut، stories، to-dos، sc-XXXX، sprint، epic، ticket."
+description_ms: "Akses dan urus pengurusan projek Shortcut.com (dahulunya Clubhouse). Gunakan apabila pengguna meminta untuk: menyenaraikan cerita, melihat tugasan, mencari isu, menyemak epik, mengemas kini status cerita, mencipta cerita atau epik, menambah komen, menyambung kebergantungan cerita atau mendapatkan/mengelaskan cerita. Kata kunci pencetus: shortcut, cerita, tugasan, sc-XXXX, sprint, epik, tiket."
+description_vi: "Truy cập và quản lý quản lý dự án Shortcut.com (trước đây là Clubhouse). Sử dụng khi người dùng yêu cầu: liệt kê câu chuyện, xem việc cần làm, tìm kiếm vấn đề, kiểm tra epic, cập nhật trạng thái câu chuyện, tạo câu chuyện hoặc epic, thêm bình luận, liên kết phụ thuộc câu chuyện hoặc lấy/phân loại câu chuyện. Từ khóa kích hoạt: shortcut, câu chuyện, việc cần làm, sc-XXXX, sprint, epic, phiếu."
 metadata:
   {
     "openclaw": {

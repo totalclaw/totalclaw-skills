@@ -7,6 +7,14 @@ description: |
   当用户提到“轮播”、“Instagram 幻灯片”、“IG 帖子”、“可滑动幻灯片”时也会触发
   “Instagram 内容”，或要求设计具有多张幻灯片的社交媒体图形。
   请勿触发 PowerPoint 演示文稿、PDF 幻灯片或非 Instagram 内容。
+description_en: >-
+  Generate professional Instagram carousels as standalone HTML using exportable 4:5 slides. Use whenever the user wants to create an Instagram carousel, social media carousel, swipeable post, slides for Instagram, or any multi-slide visual content for social media. Also triggers when the user mentions "carousel", "Instagram slides", "IG post", "swipeable slides", "Instagram content", or asks to design social media graphics with multiple slides. Do not trigger for PowerPoint presentations, PDF slides, or non-Instagram content.
+description_ar: >-
+  أنشئ دوّارات Instagram احترافية كـ HTML مستقل باستخدام شرائح 4:5 قابلة للتصدير. استخدمه كلما أراد المستخدم إنشاء دوّار Instagram، أو دوّار وسائل التواصل الاجتماعي، أو منشور قابل للتمرير، أو شرائح لـ Instagram، أو أي محتوى بصري متعدد الشرائح لوسائل التواصل الاجتماعي. يُفعَّل أيضًا عندما يذكر المستخدم "دوّار"، "شرائح Instagram"، "منشور IG"، "شرائح قابلة للتمرير"، "محتوى Instagram"، أو يطلب تصميم رسومات تواصل اجتماعي متعددة الشرائح. لا تُفعّله لعروض PowerPoint التقديمية أو شرائح PDF أو محتوى غير خاص بـ Instagram.
+description_ms: >-
+  Jana karusel Instagram profesional sebagai HTML kendiri menggunakan slaid 4:5 yang boleh dieksport. Setiap kali pengguna ingin mencipta karusel Instagram, karusel media sosial, siaran boleh leret, slaid untuk Instagram atau sebarang kandungan visual berbilang slaid untuk media sosial. Juga dicetuskan apabila pengguna menyebut "karusel", "slaid Instagram", "siaran IG", "slaid boleh leret", "kandungan Instagram", atau meminta reka bentuk grafik media sosial dengan berbilang slaid. Jangan cetuskan untuk pembentangan PowerPoint, slaid PDF atau kandungan bukan Instagram.
+description_vi: >-
+  Tạo carousel Instagram chuyên nghiệp dưới dạng HTML độc lập với slide 4:5 có thể xuất. Dùng bất cứ khi nào người dùng muốn tạo carousel Instagram, carousel mạng xã hội, bài đăng vuốt được, slide Instagram hoặc bất kỳ nội dung hình ảnh nhiều slide nào cho mạng xã hội. Cũng kích hoạt khi người dùng nhắc đến "carousel", "slide Instagram", "bài đăng IG", "slide vuốt được", "nội dung Instagram", hoặc yêu cầu thiết kế đồ họa mạng xã hội có nhiều slide. Không kích hoạt cho bản trình bày PowerPoint, slide PDF hoặc nội dung không phải Instagram.
 
 ---
 

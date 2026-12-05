@@ -2,6 +2,10 @@
 name: SearchBar
 description: |
   关于 SearchBar（可定制的 SwiftUI 搜索组件）的专家指导。当开发人员提到：(1) SearchBar、(2) SwiftUI 中的自定义搜索栏、(3) 搜索标记或建议、(4) 样式搜索栏（玻璃、胶囊）、(5) 跨平台搜索（iOS、macOS、visionOS）、(6) 特定 SearchBar 修饰符（如 .searchBarStyle 或 .searchBarSuggestions）时使用。
+description_en: "Expert guidance on SearchBar (a customizable SwiftUI search component). Use when developers mention: (1) SearchBar, (2) custom search bars in SwiftUI, (3) search tokens or suggestions, (4) styled search bars (glass, capsule), (5) cross-platform search (iOS, macOS, visionOS), (6) specific SearchBar modifiers (like .searchBarStyle or .searchBarSuggestions)."
+description_ar: "إرشاد خبير حول SearchBar (مكوّن بحث SwiftUI قابل للتخصيص). استخدمها عندما يذكر المطورون: (1) SearchBar، (2) شريط بحث مخصص في SwiftUI، (3) علامات أو اقتراحات البحث، (4) شريط بحث منسق (زجاجي، كبسولي)، (5) بحث عبر المنصات (iOS، macOS، visionOS)، (6) معدّلات SearchBar محددة (مثل .searchBarStyle أو .searchBarSuggestions)."
+description_ms: "Panduan Pakar tentang SearchBar (komponen carian SwiftUI yang boleh disesuaikan). Gunakan apabila pembangun menyebut: (1) SearchBar, (2) bar carian tersuai dalam SwiftUI, (3) token carian atau cadangan, (4) bar carian bergaya (kaca, kapsul), (5) carian merentas platform (iOS, macOS, visionOS), (6) pengubah suai SearchBar tertentu (seperti .searchBarStyle atau .searchBarSuggestions)."
+description_vi: "Hướng dẫn Chuyên gia về SearchBar (thành phần tìm kiếm SwiftUI có thể tùy chỉnh). Dùng khi nhà phát triển đề cập đến: (1) SearchBar, (2) thanh tìm kiếm tùy chỉnh trong SwiftUI, (3) thẻ hoặc gợi ý tìm kiếm, (4) thanh tìm kiếm có kiểu dáng (kính, viên nang), (5) tìm kiếm đa nền tảng (iOS, macOS, visionOS), (6) các modifier SearchBar cụ thể (như .searchBarStyle hoặc .searchBarSuggestions)."
 
 ---
 # SearchBar Skill

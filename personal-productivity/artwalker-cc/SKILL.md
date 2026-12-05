@@ -2,6 +2,10 @@
 name: cc
 description: |
   Claude 中继会话的短斜杠命令包装器。当用户需要简洁的 /cc 命令（如 /ccprojects、/cc on <project>、/cc tail、/cc off 或 /cc <message>）以继续在当前项目会话中与 Claude Code 对话时使用。
+description_en: "Short slash-command wrapper for Claude relay sessions. Use when the user needs concise /cc commands (such as /ccprojects, /cc on <project>, /cc tail, /cc off, or /cc <message>) to continue chatting with Claude Code in the current project session."
+description_ar: "غلاف أوامر شرطة مائلة قصيرة لجلسات ترحيل Claude. استخدمه عندما يحتاج المستخدم إلى أوامر /cc موجزة (مثل /ccprojects، /cc on <project>، /cc tail، /cc off أو /cc <message>) لمواصلة المحادثة مع Claude Code في جلسة المشروع الحالية."
+description_ms: "Claude pembalut arahan slash pendek untuk Sesi. Gunakan apabila pengguna memerlukan arahan /cc ringkas (seperti /ccprojects, /cc on <project>, /cc tail, /cc off atau /cc <message>) untuk meneruskan dengan Claude Code Sembang dalam projek semasa Sesi."
+description_vi: "Trình bao lệnh gạch chéo ngắn của Claude chuyển tiếp Phiên. Dùng khi người dùng cần lệnh /cc ngắn gọn (như /ccprojects, /cc on <project>, /cc tail, /cc off hoặc /cc <message>) để tiếp tục làm việc với Claude Code Trò chuyện trong dự án hiện tại Phiên."
 metadata: {"openclaw":{"emoji":"⚡","requires":{"bins":["tmux","claude"],"skills":["claude-relay"]}}}
 ---
 

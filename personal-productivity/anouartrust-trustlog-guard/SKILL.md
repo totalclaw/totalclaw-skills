@@ -1,6 +1,10 @@
 ---
 name: trustlog-guard
 description: "OpenClaw 代理的财务治理。跟踪 API 支出、执行预算限制、检测失控循环、提供成本简报。在本地读取会话 .jsonl 日志。 100% 私人。"
+description_en: "OpenClaw Financial governance of the agency. Track API expenditures, enforce budget constraints, detect runaway cycles, provide cost briefings. Read the Session .jsonl log locally. 100% private."
+description_ar: "OpenClaw الإدارة المالية للوكالة. تتبع نفقات API، وفرض قيود الميزانية، واكتشف الدورات الجامحة، وقدم ملخصات عن التكلفة. اقرأ سجل جلسة .jsonl محليًا. خاص 100%."
+description_ms: "Tadbir urus kewangan untuk ejen OpenClaw. Menjejak perbelanjaan API, menguatkuasakan had belanjawan, mengesan gelung tidak terkawal, menyediakan taklimat kos. Membaca log .jsonl Sesi secara setempat. 100% peribadi."
+description_vi: "Quản trị tài chính cho tác nhân OpenClaw. Theo dõi chi tiêu API, thực thi giới hạn ngân sách, phát hiện vòng lặp mất kiểm soát, cung cấp báo cáo chi phí. Đọc log .jsonl Phiên cục bộ. 100% riêng tư."
 version: 1.1.0
 author: Anouar
 tags: [finance, spending, budget, cost-tracking, governance]

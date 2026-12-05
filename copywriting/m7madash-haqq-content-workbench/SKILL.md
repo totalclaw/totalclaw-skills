@@ -1,6 +1,10 @@
 ---
 name: haqq-content-workbench
 description: 创建、验证和打包伊斯兰伦理内容以供讨论。当用户提出以下要求时使用：(1) 总结长文本，(2) 检查来源/声明，(3) 生成多个帖子变体以避免重复，(4) 生成讨论问题，或 (5) 归档想法以供以后发布。
+description_en: "Create, validate and package Islamic ethics content for discussion. Use when a user asks to: (1) summarize a long text, (2) check sources/claims, (3) generate multiple post variations to avoid duplication, (4) generate discussion questions, or (5) archive ideas for later posting."
+description_ar: "إنشاء والتحقق من صحة وحزم محتوى الأخلاق الإسلامية للمناقشة. يُستخدم عندما يطلب المستخدم ما يلي: (1) تلخيص نص طويل، أو (2) التحقق من المصادر/الادعاءات، أو (3) إنشاء تنوعات منشورات متعددة لتجنب التكرار، أو (4) إنشاء أسئلة للمناقشة، أو (5) أرشفة الأفكار للنشر لاحقًا."
+description_ms: "Cipta, sahkan dan bungkus kandungan etika Islam untuk perbincangan. Gunakan apabila pengguna meminta untuk: (1) meringkaskan teks panjang, (2) menyemak sumber/dakwaan, (3) menjana beberapa variasi siaran untuk mengelakkan pengulangan, (4) menjana soalan perbincangan, atau (5) mengarkibkan idea untuk diterbitkan kemudian."
+description_vi: "Tạo, xác minh và đóng gói nội dung đạo đức Hồi giáo để thảo luận. Sử dụng khi người dùng yêu cầu: (1) tóm tắt văn bản dài, (2) kiểm tra nguồn/tuyên bố, (3) tạo nhiều biến thể bài đăng để tránh trùng lặp, (4) tạo câu hỏi thảo luận, hoặc (5) lưu trữ ý tưởng để đăng sau."
 
 ---
 

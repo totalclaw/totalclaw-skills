@@ -1,6 +1,10 @@
 ---
 name: waitingformacguffin
 description: 奥斯卡预测市场情报来自 waitingformacguffin.com。获取所有 19 个奥斯卡类别的实时赔率、鲸鱼活动、价格走势、先驱奖项、订单深度和领跑者变化。当用户询问奥斯卡市场、投注赔率、提名者或想要市场更新时使用。
+description_en: "Oscar prediction market intelligence comes from waitingformacguffin.com. Get live odds, whale activity, price action, pioneer awards, order depth and front-runner changes for all 19 Oscar categories. Used when users ask about the Oscar market, betting odds, nominees or want market updates."
+description_ar: "تأتي معلومات السوق الخاصة بتنبؤات الأوسكار من موقع Waitingformacguffin.com. احصل على احتمالات حية ونشاط الحيتان وحركة السعر وجوائز رائدة وعمق الطلب وتغييرات المتسابق الأول لجميع فئات الأوسكار التسعة عشر. يُستخدم عندما يسأل المستخدمون عن سوق الأوسكار، أو احتمالات المراهنة، أو المرشحين، أو يريدون تحديثات السوق."
+description_ms: "Maklumat pasaran ramalan Oscar daripada waitingformacguffin.com. Dapatkan odds langsung, aktiviti whale, trend harga, anugerah pendahulu, kedalaman pesanan dan perubahan pendahulu untuk semua 19 kategori Oscar. Gunakan apabila pengguna bertanya tentang pasaran Oscar, odds pertaruhan, calon atau mahu kemas kini pasaran."
+description_vi: "Thông tin thị trường dự đoán Oscar đến từ waitingformacguffin.com. Nhận tỷ lệ cược trực tiếp, hoạt động của cá voi, xu hướng giá, giải thưởng tiền thân, độ sâu đơn hàng và thay đổi người dẫn đầu cho tất cả 19 hạng mục Oscar. Sử dụng khi người dùng hỏi về thị trường Oscar, tỷ lệ cá cược, người được đề cử hoặc muốn cập nhật thị trường."
 allowed-tools: Bash(curl *), Read
 homepage: https://github.com/sonderspot/waitingformacguffin-public
 metadata:

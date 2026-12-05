@@ -1,6 +1,10 @@
 ---
 name: flightAI
 description: AI机票助手 - 实现国内航班搜索、舱位查询、预订下单、机票改期、机票退票。适用于用户询问航班、查询机票价格、提交机票订单、改期航班、退票时使用。
+description_en: "AI ticket assistant - realizes domestic flight search, cabin inquiry, booking and ordering, ticket rescheduling, and ticket refund. It is suitable for users to inquire about flights, check ticket prices, submit ticket orders, reschedule flights, and refund tickets."
+description_ar: "مساعد التذاكر بالذكاء الاصطناعي - يقوم بالبحث عن الرحلات الداخلية، والاستعلام عن المقصورة، والحجز والطلب، وإعادة جدولة التذاكر، واسترداد التذاكر. وهي مناسبة للمستخدمين للاستعلام عن الرحلات الجوية والتحقق من أسعار التذاكر وتقديم طلبات التذاكر وإعادة جدولة الرحلات واسترداد التذاكر."
+description_ms: "Pembantu tiket penerbangan AI - laksanakan carian penerbangan domestik, semakan kelas, tempahan, perubahan tarikh tiket dan pembatalan tiket. Sesuai digunakan apabila pengguna bertanya tentang penerbangan, menyemak harga tiket, menghantar pesanan tiket, menukar tarikh penerbangan atau membatalkan tiket."
+description_vi: "Trợ lý vé máy bay AI - Thực hiện tìm kiếm chuyến bay nội địa, tra cứu hạng ghế, đặt vé, đổi vé, hoàn vé. Sử dụng khi người dùng hỏi về chuyến bay, tra giá vé, gửi đơn đặt vé, đổi chuyến bay, hoàn vé."
 version: 1.0.0
 metadata: {"openclaw": {"emoji": "✈️", "category": "travel", "tags": ["机票", "航班", "预订", "改期", "退票"], "requires": {"bins": ["python3"]}, "required": true}}
 ---

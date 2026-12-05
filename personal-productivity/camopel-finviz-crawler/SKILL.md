@@ -1,6 +1,10 @@
 ---
 name: finviz-crawler
 description: finviz.com 的连续财经新闻爬虫，带有 SQLite 存储、文章提取和查询工具。在监控金融市场、构建新闻摘要或需要本地财经新闻数据库时使用。作为后台守护程序或 systemd 服务运行。
+description_en: "Continuous financial news crawler for finviz.com with SQLite storage, article extraction and query tools. Use when monitoring financial markets, building news summaries or when you need a local financial news database. Runs as a background daemon or systemd service."
+description_ar: "زاحف الأخبار المالية المستمر لموقع finviz.com مع أدوات تخزين SQLite واستخراج المقالات والاستعلام. استخدمه عند مراقبة الأسواق المالية أو إنشاء ملخصات الأخبار أو عندما تحتاج إلى قاعدة بيانات أخبار مالية محلية. يعمل كخدمة خلفية أو خدمة systemd."
+description_ms: "Perangkak berita kewangan berterusan dari finviz.com, dengan storan SQLite, pengekstrakan artikel dan alat pertanyaan. Digunakan semasa memantau pasaran kewangan, membina ringkasan berita atau memerlukan pangkalan data berita kewangan tempatan. Berjalan sebagai daemon latar belakang atau perkhidmatan systemd."
+description_vi: "Trình thu thập tin tức tài chính liên tục từ finviz.com, có lưu trữ SQLite, trích xuất bài viết và công cụ truy vấn. Dùng khi giám sát thị trường tài chính, xây dựng bản tóm tắt tin tức hoặc cần cơ sở dữ liệu tin tức tài chính cục bộ. Chạy như daemon nền hoặc dịch vụ systemd."
 metadata: {"openclaw":{"requires":{"bins":["python3"]}}}
 ---
 

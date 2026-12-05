@@ -1,6 +1,10 @@
 ---
 name: mini-diary
 description: 由人工智能驱动的最小日记，具有智能自动标记和可选的云同步功能。非常适合日常日记、工作日志或项目跟踪。
+description_en: "Minimal diary powered by AI with smart auto-tagging and optional cloud sync. Perfect for daily journaling, work logs or project tracking."
+description_ar: "الحد الأدنى من المذكرات المدعومة بالذكاء الاصطناعي مع وضع العلامات التلقائي الذكي والمزامنة السحابية الاختيارية. مثالية لليوميات اليومية، وسجلات العمل أو تتبع المشروع."
+description_ms: "Diari mini dikuasakan AI dengan penandaan automatik pintar dan penyegerakan awan pilihan. Sesuai untuk diari harian, log kerja atau penjejakan projek."
+description_vi: "Nhật ký tối giản do AI hỗ trợ, có gắn thẻ tự động thông minh và đồng bộ đám mây tùy chọn. Rất phù hợp cho nhật ký hằng ngày, nhật ký công việc hoặc theo dõi dự án."
 allowed-tools: Bash(mini-diary:*)
 ---
 

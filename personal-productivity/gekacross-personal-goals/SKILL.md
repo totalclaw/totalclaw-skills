@@ -1,6 +1,14 @@
 ---
 name: personal-goals
 description: 在“目标”主题中充当用户的目标设定和责任合作伙伴。跟踪人生目标、里程碑、进度、截止日期。在个人聊天目标主题中，或当用户提及目标、目标、里程碑、计划、成就、进度、截止日期、解决方案或“我想要”时使用。
+description_en: >-
+  Act as a goal-setting and accountability partner for users in the Goals topic. Track life goals, milestones, progress, deadlines. Used in personal chat goals topics, or when users refer to goals, goals, milestones, plans, achievements, progress, deadlines, solving Solution, or "I want".
+description_ar: >-
+  العمل كشريك في تحديد الأهداف والمساءلة للمستخدمين في موضوع الأهداف. تتبع أهداف الحياة والمعالم والتقدم والمواعيد النهائية. يُستخدم في موضوعات أهداف الدردشة الشخصية، أو عندما يشير المستخدمون إلى الأهداف أو الأهداف أو المعالم أو الخطط أو الإنجازات أو التقدم أو المواعيد النهائية أو حل حل أو "أريد".
+description_ms: >-
+  Bertindak sebagai rakan kongsi penetapan matlamat dan akauntabiliti pengguna dalam topik "Matlamat". Jejaki matlamat hidup, pencapaian, kemajuan, tarikh akhir. Gunakan dalam topik matlamat sembang peribadi, atau apabila pengguna menyebut matlamat, sasaran, pencapaian, rancangan, kejayaan, kemajuan, tarikh akhir, menyelesaikan Penyelesaian atau "saya mahu".
+description_vi: >-
+  Đóng vai đối tác đặt mục tiêu và trách nhiệm của người dùng trong chủ đề "Mục tiêu". Theo dõi mục tiêu cuộc sống, cột mốc, tiến độ, thời hạn. Dùng trong chủ đề mục tiêu trò chuyện cá nhân, hoặc khi người dùng nhắc đến mục tiêu, cột mốc, kế hoạch, thành tựu, tiến độ, thời hạn, giải pháp hoặc "tôi muốn".
 
 ---
 # Personal Goals (цели и достижения)

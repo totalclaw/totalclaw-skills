@@ -1,6 +1,9 @@
 ---
 name: "skill-tester"
 description: "Skill Tester"
+description_zh: "技能测试器"
+description_ar: "اختبار المهارات"
+description_ms: "Penguji Kemahiran"
 ---
 
 # Skill Tester

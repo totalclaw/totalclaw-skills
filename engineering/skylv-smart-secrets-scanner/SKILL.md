@@ -1,5 +1,9 @@
 ---
 description: 智能秘密检测和预防 - 扫描代码、配置和 git 历史记录以获取暴露的 API 密钥、密码、令牌和凭证
+description_en: "Intelligent secret detection and prevention - scan code, configuration and git history for exposed API keys, passwords, tokens and credentials"
+description_ar: "الكشف عن الأسرار الذكية ومنعها - مسح الرمز والتكوين وسجل git للمفاتيح وكلمات المرور والرموز المميزة وبيانات الاعتماد المكشوفة API"
+description_ms: "Pengesanan dan pencegahan rahsia pintar - imbas kod, konfigurasi dan sejarah git untuk API kunci, kata laluan, token dan kelayakan yang terdedah"
+description_vi: "Phát hiện và phòng ngừa bí mật thông minh - quét mã, cấu hình và lịch sử git để tìm API khóa, mật khẩu, token và thông tin xác thực bị lộ"
 keywords: openclaw, skill, automation, ai-agent, secrets, scanner, security, credential, api-key, token-detection, leak-prevention
 name: smart-secrets-scanner
 triggers: secrets scanner, credential leak, API key detection, token exposure, security scan, secret detection

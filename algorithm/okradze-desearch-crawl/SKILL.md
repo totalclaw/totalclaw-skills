@@ -1,6 +1,10 @@
 ---
 name: desearch-crawl
 description: 从任何网页 URL 中抓取/抓取并提取内容。以纯文本或原始 HTML 形式返回页面内容。当您需要阅读特定网页的完整内容时，请使用此选项。
+description_en: "Crawl/crawl and extract content from any web page URL. Returns the page content as plain text or raw HTML. Use this option when you need to read the complete content of a specific web page."
+description_ar: "الزحف/الزحف واستخراج المحتوى من أي صفحة ويب URL. إرجاع محتوى الصفحة كنص عادي أو HTML خام. استخدم هذا الخيار عندما تحتاج إلى قراءة المحتوى الكامل لصفحة ويب معينة."
+description_ms: "Ambil/scrape dan ekstrak kandungan daripada mana-mana URL halaman web. Kembalikan kandungan halaman sebagai teks biasa atau HTML mentah. Gunakan pilihan ini apabila anda perlu membaca kandungan penuh halaman web tertentu."
+description_vi: "Cào/trích xuất và lấy nội dung từ bất kỳ URL trang web nào. Trả về nội dung trang dưới dạng văn bản thuần hoặc HTML thô. Dùng tùy chọn này khi bạn cần đọc toàn bộ nội dung của một trang web cụ thể."
 metadata: {"clawdbot":{"emoji":"🕷️","homepage":"https://desearch.ai","requires":{"env":["DESEARCH_API_KEY"]}}}
 ---
 

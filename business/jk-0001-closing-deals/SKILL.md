@@ -2,6 +2,14 @@
 name: closing-deals
 description: |
   作为个体企业家始终如一地完成销售交易。当潜在客户处于决策阶段并且您需要将他们转变为“是”时，当交易陷入停滞或变冷时，当您需要关闭脚本或技术时，或者当您想要构建一个可重复的流程将提案转化为已签署的合同时，请使用。涵盖决策阶段心理学、成交技巧、失速恢复、合同到付款流程以及成交后关系建立。触发“如何完成交易”、“完成交易”、“交易停滞”、“潜在客户没有回应”、“如何让他们同意”、“完成销售”、“将提案转换给客户”、“销售结束”。
+description_en: >-
+  Consistently close sales deals as a solopreneur. Use when a prospect is in the decision stage and you need to turn them into a "yes", when a deal is stalled or going cold, when you need closing scripts or techniques, or when you want to build a repeatable process to convert proposals into signed contracts. Covers decision-stage psychology, closing techniques, stall recovery, contract-to-payment processes, and post-close relationship building. Triggers on "how to close a deal", "close the deal", "deal stalled", "prospect not responding", "how to get them to agree", "finish the sale", "convert proposal to client", "sales closing".
+description_ar: >-
+  إتمام صفقات البيع باستمرار كرائد أعمال فردي. يُستخدم عندما يكون العميل المحتمل في مرحلة القرار وتحتاج إلى تحويله إلى "نعم"، أو عندما تتعثر الصفقة أو تبرد، أو عندما تحتاج إلى نصوص إغلاق وتقنيات، أو عندما تريد بناء عملية قابلة للتكرار تحول العروض إلى عقود موقعة. يغطي سيكولوجية مرحلة القرار وتقنيات الإغلاق واسترداد التعثر وعملية العقد إلى الدفع وبناء العلاقة بعد الإغلاق. تُفعَّل عند "كيفية إتمام الصفقة" و"إتمام الصفقة" و"تعثر الصفقة" و"العميل المحتمل لا يرد" و"كيف أجعلهم يوافقون" و"إغلاق البيع" و"تحويل العرض إلى عميل" و"إغلاق المبيعات".
+description_ms: >-
+  Selesaikan transaksi jualan secara konsisten sebagai usahawan individu. Gunakan apabila prospek berada dalam fasa keputusan dan anda perlu menukar mereka kepada "ya", apabila transaksi terhenti atau menjadi sejuk, apabila anda perlu menutup skrip atau teknik, atau apabila anda ingin membina proses boleh ulang untuk menukar cadangan kepada kontrak yang ditandatangani. Merangkumi psikologi fasa keputusan, teknik menutup, pemulihan daripada genangan, proses kontrak hingga pembayaran, dan pembinaan hubungan selepas tutup. Pencetus "cara menutup transaksi", "tutup transaksi", "transaksi terhenti", "prospek tidak membalas", "cara membuat mereka bersetuju", "selesaikan jualan", "tukar cadangan kepada pelanggan", "tamat jualan".
+description_vi: >-
+  Hoàn thành giao dịch bán hàng một cách nhất quán với tư cách doanh nhân cá nhân. Dùng khi khách hàng tiềm năng đang ở giai đoạn quyết định và bạn cần chuyển họ thành "đồng ý", khi giao dịch bị đình trệ hoặc nguội đi, khi bạn cần kịch bản chốt hoặc kỹ thuật, hoặc khi bạn muốn xây dựng quy trình lặp lại để chuyển đề xuất thành hợp đồng đã ký. Bao gồm tâm lý giai đoạn quyết định, kỹ thuật chốt, phục hồi đình trệ, quy trình từ hợp đồng đến thanh toán và xây dựng quan hệ sau chốt. Kích hoạt "cách chốt giao dịch", "chốt giao dịch", "giao dịch đình trệ", "khách hàng tiềm năng không phản hồi", "cách khiến họ đồng ý", "hoàn tất bán hàng", "chuyển đề xuất cho khách hàng", "kết thúc bán hàng".
 
 ---
 

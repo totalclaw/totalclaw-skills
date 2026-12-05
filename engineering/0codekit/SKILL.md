@@ -1,6 +1,10 @@
 ---
 name: 0codekit
 description: 0codekit 集成。管理工作区。当用户想要与 0codekit 数据交互时使用。
+description_en: "0codekit integration. Manages workspaces. Used when the user wants to interact with 0codekit data."
+description_ar: "تكامل 0codekit. إدارة مساحات العمل. يُستخدم عندما يريد المستخدم التفاعل مع بيانات 0codekit."
+description_ms: "Integrasi 0codekit. Urus Ruang Kerja. Digunakan apabila pengguna ingin berinteraksi dengan data 0codekit."
+description_vi: "Tích hợp 0codekit. Quản lý Không gian làm việc. Dùng khi người dùng muốn tương tác với dữ liệu 0codekit."
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

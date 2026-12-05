@@ -1,6 +1,10 @@
 ---
 name: "ontology-mapper"
 description: "Map construction data to standard ontologies. Create semantic mappings between different data schemas"
+description_zh: "将构建数据映射到标准本体。在不同数据模式之间创建语义映射"
+description_ar: "ربط بيانات البناء بالأنطولوجيات القياسية. إنشاء تعيينات دلالية بين مخططات البيانات المختلفة"
+description_ms: "Petakan data pembinaan kepada ontologi standard. Cipta pemetaan semantik antara skema data yang berbeza"
+description_vi: "Ánh xạ dữ liệu xây dựng sang các ontology chuẩn. Tạo ánh xạ ngữ nghĩa giữa các lược đồ dữ liệu khác nhau"
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw": {"emoji": "🌐", "os": ["darwin", "linux", "win32"], "homepage": "https://datadrivenconstruction.io", "requires": {"bins": ["python3"]}}}
 ---

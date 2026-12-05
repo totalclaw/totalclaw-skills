@@ -2,6 +2,14 @@
 name: amadeus-hotels
 description: |
   通过 Amadeus API 搜索酒店价格和供应情况。按城市、坐标或设施查找度假酒店。比较价格、查看评级、获取优惠详情。通过警报跟踪价格。当用户要求“查找酒店”、“搜索[城市]的酒店”、“酒店价格”、“度假住宿”、“酒店优惠”、“跟踪酒店价格”时使用。
+description_en: >-
+  Search hotel prices and availability via Amadeus API. Find resort hotels by city, coordinates or amenities. Compare prices, view ratings, get offer details. Track prices via alerts. Use when users ask to "find a hotel", "search hotels in [city]", "hotel prices", "vacation stays", "hotel deals", "track hotel prices".
+description_ar: >-
+  البحث عن أسعار الفنادق وتوفرها عبر Amadeus API. العثور على فنادق العطلات حسب المدينة أو الإحداثيات أو المرافق. مقارنة الأسعار، عرض التقييمات، الحصول على تفاصيل العروض. تتبع الأسعار عبر التنبيهات. استخدمها عندما يطلب المستخدم "العثور على فندق"، "البحث عن فنادق في [مدينة]"، "أسعار الفنادق"، "أماكن إقامة العطلات"، "عروض الفنادق"، "تتبع أسعار الفنادق".
+description_ms: >-
+  Cari harga dan ketersediaan hotel melalui Amadeus API. Cari hotel percutian mengikut bandar, koordinat atau kemudahan. Bandingkan harga, lihat penarafan, dapatkan butiran tawaran. Jejak harga melalui amaran. Gunakan apabila pengguna meminta "cari hotel", "cari hotel di [bandar]", "harga hotel", "penginapan percutian", "tawaran hotel", "jejak harga hotel".
+description_vi: >-
+  Tìm kiếm giá và tình trạng phòng khách sạn qua API Amadeus. Tìm khách sạn nghỉ dưỡng theo thành phố, tọa độ hoặc tiện nghi. So sánh giá, xem đánh giá, lấy chi tiết ưu đãi. Theo dõi giá qua cảnh báo. Dùng khi người dùng yêu cầu "tìm khách sạn", "tìm khách sạn ở [thành phố]", "giá khách sạn", "chỗ nghỉ dưỡng", "ưu đãi khách sạn", "theo dõi giá khách sạn".
 homepage: https://github.com/kesslerio/amadeus-hotels-clawhub-skill
 metadata:
   {

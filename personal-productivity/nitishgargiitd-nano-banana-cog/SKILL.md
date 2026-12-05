@@ -2,6 +2,10 @@
 name: nano-banana-cog
 description: |
   纳米香蕉 × CellCog。通过地球上最强大的人工智能代理之一体验纳米香蕉图像生成。字符一致性、多图像合成和逼真编辑 - 任何 OpenClaw 代理都可以在单个提示中访问。 Nano Banana AI、Nano Banana Pro、Gemini 图像生成。
+description_en: "Nano Banana × CellCog. Experience Nano Banana image generation through one of the most powerful AI agents on the planet. Character consistency, multi-image composition and realistic editing — accessible to any OpenClaw agent in a single prompt. Nano Banana AI, Nano Banana Pro, Gemini image generation."
+description_ar: "الموزة النانوية × CellCog. جرّب توليد الصور بالموزة النانوية عبر أحد أقوى وكلاء الذكاء الاصطناعي على وجه الأرض. اتساق الشخصيات وتركيب الصور المتعددة والتحرير الواقعي — يمكن لأي وكيل OpenClaw الوصول إليها في مطالبة واحدة. Nano Banana AI وNano Banana Pro وتوليد صور Gemini."
+description_ms: "Nano Banana × CellCog. Alami penjanaan imej Nano Banana melalui salah satu agen AI paling berkuasa di dunia. Konsistensi watak, sintesis berbilang imej dan suntingan realistik - mana-mana agen OpenClaw boleh diakses dalam satu gesaan. Nano Banana AI, Nano Banana Pro, penjanaan imej Gemini."
+description_vi: "Nano Banana × CellCog. Trải nghiệm tạo ảnh Nano Banana thông qua một trong những tác nhân AI mạnh nhất hành tinh. Nhất quán ký tự, tổng hợp nhiều ảnh và chỉnh sửa chân thực - bất kỳ tác nhân OpenClaw nào cũng có thể truy cập trong một lời nhắc duy nhất. Nano Banana AI, Nano Banana Pro, tạo ảnh Gemini."
 metadata:
   openclaw:
     emoji: "🍌"

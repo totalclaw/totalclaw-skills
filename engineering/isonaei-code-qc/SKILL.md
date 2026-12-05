@@ -2,6 +2,13 @@
 name: code-qc
 description: |
   对任何代码库运行结构化质量控制审计。当被要求对项目进行质量控制、审计、审查或检查代码质量时使用。支持 Python、TypeScript、GDScript 和一般项目。生成带有“通过”/“警告”/“失败”判定的标准化报告，涵盖测试、导入、类型检查、静态分析、冒烟测试和文档。当要求比较一段时间内的 QC 结果时也可使用。
+description_en: "Run a structured quality control audit on any codebase. Use when asked to QC, audit, review, or check the code quality of a project. Supports Python, TypeScript, GDScript, and general projects. Generates standardized reports with PASS/WARN/FAIL verdicts covering tests, imports, type checking, static analysis, smoke tests, and documentation. Also use when asked to compare QC results over time."
+description_ar: >-
+  تشغيل تدقيق منظم لمراقبة الجودة على أي قاعدة شيفرة. استخدمها عند الطلب لمراقبة الجودة أو التدقيق أو المراجعة أو فحص جودة الشيفرة لمشروع. يدعم Python وTypeScript وGDScript والمشاريع العامة. يُنشئ تقارير موحدة بحكم "ناجح"/"تحذير"/"فاشل" تغطي الاختبارات والاستيرادات وفحص الأنواع والتحليل الساكن واختبارات الدخان والتوثيق. استخدمها أيضًا عند طلب مقارنة نتائج مراقبة الجودة عبر فترة زمنية.
+description_ms: >-
+  Jalankan audit kawalan kualiti berstruktur pada mana-mana pangkalan kod. Gunakan apabila diminta untuk kawalan kualiti, audit, semak atau periksa kualiti kod projek. Menyokong Python, TypeScript, GDScript dan projek umum. Hasilkan laporan piawai dengan keputusan "Lulus"/"Amaran"/"Gagal" merangkumi ujian, import, semakan jenis, analisis statik, ujian asap dan dokumentasi. Juga boleh digunakan apabila diminta membandingkan keputusan QC dari semasa ke semasa.
+description_vi: >-
+  Chạy kiểm toán kiểm soát chất lượng có cấu trúc trên bất kỳ cơ sở mã nào. Dùng khi được yêu cầu kiểm soát chất lượng, kiểm toán, xem xét hoặc kiểm tra chất lượng mã cho một dự án. Hỗ trợ Python, TypeScript, GDScript và dự án tổng quát. Tạo báo cáo chuẩn hóa với kết luận "Đạt"/"Cảnh báo"/"Thất bại", bao gồm kiểm thử, import, kiểm tra kiểu, phân tích tĩnh, kiểm thử khói và tài liệu. Cũng dùng khi được yêu cầu so sánh kết quả QC theo thời gian.
 
 ---
 

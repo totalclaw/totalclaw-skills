@@ -1,6 +1,10 @@
 ---
 name: longevity
 description: 使用证据层次评估长寿干预措施。提供研究评估框架并策划有关补充剂、睡眠、锻炼和方案的高价值见解。激活用于抗衰老、健康寿命、补充剂评估或研究论文分析。
+description_en: "Evaluating longevity interventions using the hierarchy of evidence. Provides a research evaluation framework and curates high-value insights on supplements, sleep, exercise, and Solution. Activate for use in anti-aging, healthspan, supplement evaluation, or research paper analysis."
+description_ar: "تقييم تدخلات طول العمر باستخدام التسلسل الهرمي للأدلة. يوفر إطارًا لتقييم الأبحاث وينظم رؤى عالية القيمة حول المكملات الغذائية والنوم والتمارين الرياضية والبروتوكولات. يتم تنشيطه للاستخدام في مكافحة الشيخوخة أو العمر الصحي أو تقييم المكملات أو تحليل الأوراق البحثية."
+description_ms: "Nilai intervensi panjang umur menggunakan hierarki bukti. Sediakan rangka kerja penilaian penyelidikan dan kurasikan pandangan bernilai tinggi tentang suplemen, tidur, senaman dan Penyelesaian. Aktifkan untuk anti-penuaan, jangka hayat sihat, penilaian suplemen atau analisis kertas penyelidikan."
+description_vi: "Đánh giá các can thiệp trường thọ bằng thang bậc bằng chứng. Cung cấp khung đánh giá nghiên cứu và tuyển chọn hiểu biết giá trị cao về thực phẩm bổ sung, giấc ngủ, tập luyện và Giải pháp. Kích hoạt cho chống lão hóa, tuổi thọ khỏe mạnh, đánh giá thực phẩm bổ sung hoặc phân tích bài báo nghiên cứu."
 license: MIT
 metadata:
   version: "2.0"

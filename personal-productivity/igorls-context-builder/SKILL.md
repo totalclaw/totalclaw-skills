@@ -1,6 +1,10 @@
 ---
 name: context-builder
 description: 使用 context-builder CLI 从任何目录生成 LLM 优化的代码库上下文
+description_en: "Use context-builder CLI to generate an LLM-optimized codebase context from any directory"
+description_ar: "استخدم منشئ السياق CLI لإنشاء سياق قاعدة تعليمات برمجية محسّنة لـ LLM من أي دليل"
+description_ms: "Jana konteks pangkalan kod yang dioptimumkan LLM daripada mana-mana direktori menggunakan context-builder CLI"
+description_vi: "Sử dụng context-builder CLI để tạo ngữ cảnh cơ sở mã tối ưu cho LLM từ bất kỳ thư mục nào"
 homepage: https://github.com/igorls/context-builder
 version: 0.8.3
 requires:

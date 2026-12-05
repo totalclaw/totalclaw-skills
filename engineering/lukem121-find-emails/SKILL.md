@@ -2,6 +2,10 @@
 name: find-emails
 description: |
   使用crawl4ai在本地抓取网站以提取联系电子邮件。接受多个 URL 并输出按域分组的结果，以实现清晰的归属。使用带有 URL 过滤器（联系人、关于、支持）的深度爬行来查找相关页面上的电子邮件。从网站提取电子邮件、查找联系信息或抓取电子邮件地址时使用。
+description_en: "Use crawl4ai to crawl websites locally and extract contact emails. Accepts multiple URL and outputs results grouped by domain for clear attribution. Uses deep crawling with URL filters (contact, about, support) to find emails on relevant pages. Use when extracting emails from websites, finding contact information, or scraping email addresses."
+description_ar: "ازحف المواقع محليًا باستخدام crawl4ai لاستخراج عناوين البريد الإلكتروني للتواصل. يقبل عدة URL ويخرج نتائج مجمعة حسب النطاق لإسناد واضح. استخدم الزحف العميق مع مرشحات URL (اتصال، حول، دعم) للعثور على عناوين البريد الإلكتروني في الصفحات ذات الصلة. استخدمه عند استخراج عناوين البريد الإلكتروني من المواقع، أو العثور على معلومات الاتصال، أو زحف عناوين البريد الإلكتروني."
+description_ms: "Crawl laman web secara setempat menggunakan crawl4ai untuk mengekstrak e-mel hubungan. Menerima berbilang URL dan mengeluarkan hasil yang dikumpulkan mengikut domain untuk atribusi yang jelas. Gunakan crawl mendalam dengan penapis URL (contact, about, support) untuk mencari e-mel pada halaman berkaitan. Gunakan apabila mengekstrak e-mel daripada laman web, mencari maklumat hubungan atau crawling alamat e-mel."
+description_vi: "Sử dụng crawl4ai để thu thập trang web cục bộ nhằm trích xuất email liên hệ. Chấp nhận nhiều URL và xuất kết quả được nhóm theo tên miền để phân bổ rõ ràng. Sử dụng thu thập sâu với bộ lọc URL (liên hệ, giới thiệu, hỗ trợ) để tìm email trên các trang liên quan. Dùng khi trích xuất email từ trang web, tìm thông tin liên hệ hoặc thu thập địa chỉ email."
 allowed-tools:
   - Read
   - Write

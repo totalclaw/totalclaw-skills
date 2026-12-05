@@ -1,6 +1,10 @@
 ---
 name: local-coding-orchestrator
 description: Use OpenClaw as a supervisor-driven orchestration scaffold for local coding CLIs such as Codex, Claude Code, and OpenCode. Supports task records, lifecycle transitions, worker launch and reconcile, retry briefs, pipeline presets, and environment-aware blocking for local coding workflows.
+description_zh: "将 TotalClaw 用作监督者驱动的编排脚手架，用于本地编码 CLI，如 Codex、Claude Code 和 OpenCode。支持任务记录、生命周期转换、工作器启动与协调、重试简报、流水线预设，以及面向本地编码工作流的环境感知阻塞。"
+description_ar: "استخدم TotalClaw كسقالة تنسيق مدفوعة بمشرف لواجهات سطر أوامر البرمجة المحلية مثل Codex وClaude Code وOpenCode. يدعم سجلات المهام وانتقالات دورة الحياة وإطلاق العمال ومطابقتهم وملخصات إعادة المحاولة وإعدادات خطوط الأنابيب المسبقة والحجب الواعي بالبيئة لسير عمل البرمجة المحلية."
+description_ms: "Gunakan TotalClaw sebagai perancah orkestrasi dipacu penyelia untuk CLI pengekodan tempatan seperti Codex, Claude Code dan OpenCode. Menyokong rekod tugasan, peralihan kitaran hayat, pelancaran dan penyelarasan pekerja, ringkasan cubaan semula, pratetap saluran paip dan penyekatan sedar persekitaran untuk aliran kerja pengekodan tempatan."
+description_vi: "Sử dụng TotalClaw làm khung điều phối do giám sát viên điều khiển cho các CLI lập trình cục bộ như Codex, Claude Code và OpenCode. Hỗ trợ bản ghi tác vụ, chuyển đổi vòng đời, khởi chạy và đồng bộ worker, tóm tắt thử lại, cấu hình sẵn pipeline và chặn theo môi trường cho quy trình lập trình cục bộ."
 ---
 
 # Local Coding Orchestrator

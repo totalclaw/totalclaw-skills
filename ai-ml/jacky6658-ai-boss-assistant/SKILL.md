@@ -1,6 +1,10 @@
 ---
 name: ai-boss-assistant
 description: 将任何人工智能转变为具有经过实战考验的角色和工作流程的专业行政助理。用于 Google Workspace 集成（Gmail、日历、云端硬盘）、里程碑交付系统和安全准则的完整模板。
+description_en: "Transform any artificial intelligence into a professional administrative assistant with battle-tested Role and Workflow processes. Complete template for Google Workspace integration (Gmail, Calendar, Drive), milestone delivery system, and security guidelines."
+description_ar: "قم بتحويل أي ذكاء اصطناعي إلى مساعد إداري محترف من خلال عمليات دور وسير العمل التي تم اختبارها في المعركة. نموذج كامل لتكامل Google Workspace (Gmail والتقويم وDrive) ونظام تسليم المعالم وإرشادات الأمان."
+description_ms: "Tukar mana-mana AI kepada pembantu eksekutif profesional dengan Peranan dan Aliran Kerja proses yang telah terbukti. Templat lengkap untuk integrasi Google Workspace (Gmail, Kalendar, Drive), sistem penghantaran pencapaian dan garis panduan keselamatan."
+description_vi: "Chuyển đổi bất kỳ AI nào thành trợ lý hành chính chuyên nghiệp với Vai trò và Quy trình trình đã được kiểm chứng thực tế. Mẫu đầy đủ cho tích hợp Google Workspace (Gmail, Lịch, Drive), hệ thống giao mốc và hướng dẫn an toàn."
 homepage: https://github.com/jacky6658/ai-boss-assistant
 metadata:
   {

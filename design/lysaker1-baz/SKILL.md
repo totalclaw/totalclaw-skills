@@ -1,6 +1,10 @@
 ---
 name: baz
 description: 从终端创建专业的动态图形和视频。由 AI 驱动的作曲，具有多轨分层、编排、画外音和 Lambda 渲染。门控 5 阶段工作流程可确保质量。
+description_en: "Create professional motion graphics and videos from the terminal. AI-driven composition with multi-track layering, orchestration, voiceovers, and Lambda rendering. Gated 5-stage Workflow process ensures quality."
+description_ar: "قم بإنشاء رسومات متحركة ومقاطع فيديو احترافية من المحطة. تركيبة تعتمد على الذكاء الاصطناعي مع طبقات متعددة المسارات، والتنسيق، والتعليقات الصوتية، وعرض Lambda. عملية سير العمل ذات 5 مراحل تضمن الجودة."
+description_ms: "Cipta grafik bergerak dan video profesional dari terminal. Gubahan dipacu AI dengan lapisan berbilang trek, orkestrasi, suara latar dan penyampaian Lambda. Proses 5 fasa berpagar Aliran Kerja memastikan kualiti."
+description_vi: "Tạo đồ họa động và video chuyên nghiệp từ terminal. Soạn nhạc do AI điều khiển với phân lớp đa rãnh, dàn dựng, lồng tiếng và kết xuất Lambda. Quy trình 5 giai đoạn có kiểm soát Quy trình đảm bảo chất lượng."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: alerting-system
 description: OpenClaw 的集中式警报和通知系统。多渠道警报、智能规则、升级和审核。
+description_en: "Centralized alerting and notification system for OpenClaw. Multi-channel alerts, smart rules, escalations and audits."
+description_ar: "نظام التنبيه والإخطار المركزي لـ OpenClaw. تنبيهات متعددة القنوات، وقواعد ذكية، وعمليات تصعيد، وعمليات تدقيق."
+description_ms: "Sistem amaran dan pemberitahuan berpusat OpenClaw. Amaran berbilang saluran, peraturan pintar, eskalasi dan audit."
+description_vi: "Hệ thống cảnh báo và thông báo tập trung của OpenClaw. Cảnh báo đa kênh, quy tắc thông minh, leo thang và kiểm toán."
 license: MIT
 metadata:
   author: Rhandus Malpica

@@ -1,6 +1,10 @@
 ---
 name: "challenge"
 description: /em -challenge — 事前计划分析
+description_en: "/em -challenge — advance planning analysis"
+description_ar: "/em -challenge - تحليل التخطيط المسبق"
+description_ms: "/em -challenge — Analisis pelan awal"
+description_vi: "/em -challenge — Phân tích kế hoạch trước"
 
 ---
 

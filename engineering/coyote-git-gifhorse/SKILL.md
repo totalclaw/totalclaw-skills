@@ -1,6 +1,10 @@
 ---
 name: gifhorse
 description: 搜索视频对话并创建带有定时字幕的反应 GIF。非常适合从电影和电视节目中创建具有模因价值的剪辑。
+description_en: "Search for the video Chat and create a reaction GIF with timed captions. Great for creating meme-worthy clips from movies and TV shows."
+description_ar: "ابحث عن حوارات الفيديو وأنشئ صورة GIF للتفاعل مع تسميات توضيحية محددة بوقت. رائعة لإنشاء مقاطع جديرة بالاهتمام من الأفلام والبرامج التلفزيونية."
+description_ms: "Cari video Sembang dan buat GIF tindak balas dengan sari kata bermasa. Sesuai untuk menghasilkan klip bernilai meme daripada filem dan rancangan TV."
+description_vi: "Tìm kiếm video Trò chuyện và tạo GIF phản ứng kèm phụ đề theo thời gian. Rất phù hợp để tạo các clip mang giá trị meme từ phim và chương trình truyền hình."
 homepage: https://github.com/Coyote-git/gifhorse
 metadata: {"clawdbot":{"emoji":"🐴","requires":{"bins":["gifhorse","ffmpeg"]},"install":[{"id":"gifhorse-setup","kind":"shell","command":"git clone https://github.com/Coyote-git/gifhorse.git ~/gifhorse && cd ~/gifhorse && python3 -m venv venv && source venv/bin/activate && pip install -e .","bins":["gifhorse"],"label":"Install gifhorse CLI tool"},{"id":"ffmpeg-full","kind":"shell","command":"brew install ffmpeg-full","bins":["ffmpeg"],"label":"Install FFmpeg-full (macOS)"}],"config":{"examples":[{"GIFHORSE_DB":"~/gifhorse/transcriptions.db"}]}}}
 ---

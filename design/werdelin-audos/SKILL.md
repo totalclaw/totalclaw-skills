@@ -2,6 +2,13 @@
 name: Audos
 description: |
   通过 Audos API 创建人工智能驱动的启动工作区。当用户想要创业、构建 MVP、验证创业想法、创建公司工作空间、推出产品或踏上创业之旅时使用。触发诸如“我有一个商业想法”、“帮助我创办一家公司”、“创建一个启动工作区”或“我想构建[产品]”等请求。
+description_en: >-
+  Create AI-powered startup workspaces via Audos API. Use when users want to start a business, build an MVP, validate a startup idea, create a company workspace, launch a product or embark on an entrepreneurial journey. Triggers requests like "I have a business idea", "help me start a company", "create a startup workspace" or "I want to build [product]".
+description_ar: >-
+  إنشاء مساحات عمل ناشئة مدعومة بالذكاء الاصطناعي عبر Audos API. استخدمها عندما يريد المستخدم تأسيس شركة، أو بناء MVP، أو التحقق من فكرة ناشئة، أو إنشاء مساحة عمل شركة، أو إطلاق منتج، أو بدء رحلة ريادة الأعمال. تُفعَّل عند طلبات مثل "لدي فكرة تجارية"، "ساعدني في تأسيس شركة"، "أنشئ مساحة عمل ناشئة" أو "أريد بناء [منتج]".
+description_ms: >-
+  Cipta Ruang Kerja permulaan dipacu AI melalui Audos API. Gunakan apabila pengguna ingin memulakan perniagaan, membina MVP, mengesahkan idea permulaan, mencipta ruang kerja syarikat, melancarkan produk atau memulakan perjalanan keusahawanan. Mencetuskan permintaan seperti "saya ada idea perniagaan", "bantu saya menubuhkan syarikat", "cipta Ruang Kerja permulaan" atau "saya ingin membina [produk]".
+description_vi: "Tạo Không gian làm việc khởi nghiệp do AI điều khiển qua Audos API. Sử dụng khi người dùng muốn khởi nghiệp, xây dựng MVP, xác thực ý tưởng khởi nghiệp, tạo không gian làm việc công ty, ra mắt sản phẩm hoặc bắt đầu hành trình khởi nghiệp. Kích hoạt các yêu cầu như “tôi có ý tưởng kinh doanh”, “giúp tôi thành lập công ty”, “tạo Không gian làm việc khởi nghiệp” hoặc “tôi muốn xây dựng [sản phẩm]”."
 
 ---
 

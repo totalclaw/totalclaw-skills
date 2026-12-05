@@ -1,6 +1,10 @@
 ---
 name: telcall-twilio
 description: 通过 Twilio 拨打紧急电话。当您需要呼叫某人并以编程方式播放语音消息时使用（例如，服务器关闭警报、安全通知）。
+description_en: "Make emergency calls with Twilio. Use when you need to call someone and play a voice message programmatically (e.g. server shutdown alert, security notification)."
+description_ar: "قم بإجراء مكالمات الطوارئ مع Twilio. يُستخدم عندما تحتاج إلى الاتصال بشخص ما وتشغيل رسالة صوتية برمجيًا (على سبيل المثال، تنبيه إيقاف تشغيل الخادم، إشعار الأمان)."
+description_ms: "Buat panggilan telefon kecemasan melalui Twilio. Gunakan apabila anda perlu menghubungi seseorang dan memainkan mesej suara secara pengaturcaraan (contohnya, amaran pelayan mati, pemberitahuan keselamatan)."
+description_vi: "Thực hiện cuộc gọi khẩn cấp qua Twilio. Sử dụng khi bạn cần gọi cho ai đó và phát tin nhắn thoại theo lập trình (ví dụ: cảnh báo máy chủ ngừng hoạt động, thông báo bảo mật)."
 metadata:
   {
     "openclaw":

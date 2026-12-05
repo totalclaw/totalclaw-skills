@@ -1,6 +1,10 @@
 ---
 name: decision-mental-models
 description: Apply the most relevant mental models (First Principles, Inversion, Second-Order Thinking, Occam's Razor, and 16 others) to any problem or decision, surfaces non-obvious insights by explicitly matching and working through 2-3 models per query.
+description_zh: "将最相关的思维模型（第一性原理、逆向思维、二阶思维、奥卡姆剃刀以及其他 16 种）应用于任何问题或决策，通过每次查询明确匹配并运用 2-3 个模型来揭示非显而易见的洞见。"
+description_ar: "طبّق النماذج الذهنية الأكثر ملاءمة (المبادئ الأولى، والعكس، والتفكير من الدرجة الثانية، وموس أوكام، و16 نموذجًا آخر) على أي مشكلة أو قرار، وتكشف رؤى غير بديهية عبر مطابقة صريحة والعمل من خلال 2-3 نماذج لكل استعلام."
+description_ms: "Guna model mental paling relevan (First Principles, Inversion, Second-Order Thinking, Occam's Razor, dan 16 lagi) pada sebarang masalah atau keputusan, memunculkan pandangan tidak jelas dengan memadankan dan menghuraikan 2-3 model secara eksplisit setiap pertanyaan."
+description_vi: "Áp dụng các mô hình tư duy phù hợp nhất (Nguyên tắc đầu tiên, Đảo ngược, Tư duy bậc hai, Dao cạo Occam và 16 mô hình khác) cho bất kỳ vấn đề hoặc quyết định nào, làm nổi bật những hiểu biết không hiển nhiên bằng cách khớp rõ ràng và xử lý 2-3 mô hình cho mỗi truy vấn."
 version: 1.0.0
 homepage: https://github.com/arbazex/decision-mental-models
 metadata: {"openclaw":{"emoji":"🧠"}}

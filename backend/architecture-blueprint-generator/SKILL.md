@@ -1,6 +1,10 @@
 ---
 name: architecture-blueprint-generator
 description: 综合项目架构蓝图生成器，可分析代码库以创建详细的架构文档。自动检测技术栈和架构模式，生成可视化图表，记录实现模式，并提供可扩展的蓝图，用于维护架构一致性和指导新的开发。
+description_en: "Comprehensive project architecture blueprint generator that analyzes the code base to create detailed architectural documentation. Automatically detect technology stack and architectural patterns, generate visual diagrams, record implementation patterns, and provide extensible blueprints for maintaining architectural consistency and guiding new development."
+description_ar: "مولد مخطط معماري شامل للمشروع يقوم بتحليل قاعدة التعليمات البرمجية لإنشاء وثائق معمارية مفصلة. اكتشاف مكدس التكنولوجيا والأنماط المعمارية تلقائيًا، وإنشاء مخططات مرئية، وتسجيل أنماط التنفيذ، وتوفير مخططات قابلة للتوسيع للحفاظ على الاتساق المعماري وتوجيه التطوير الجديد."
+description_ms: "Penjana pelan induk seni bina projek menyeluruh yang boleh menganalisis pangkalan kod untuk mencipta dokumentasi seni bina terperinci. Mengesan secara automatik tindanan teknologi dan corak seni bina, menjana carta visual, mendokumenkan corak pelaksanaan, dan menyediakan pelan induk yang boleh dikembangkan untuk mengekalkan konsistensi seni bina dan membimbing pembangunan baharu."
+description_vi: "Trình tạo bản thiết kế kiến trúc dự án tổng hợp, có thể phân tích cơ sở mã để tạo tài liệu kiến trúc chi tiết. Tự động phát hiện ngăn xếp công nghệ và mẫu kiến trúc, tạo biểu đồ trực quan, ghi lại các mẫu triển khai và cung cấp bản thiết kế có thể mở rộng để duy trì tính nhất quán của kiến trúc và hướng dẫn phát triển mới."
 
 ---
 

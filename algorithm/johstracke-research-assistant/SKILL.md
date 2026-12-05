@@ -2,6 +2,10 @@
 name: research-assistant
 description: |
   为代理商组织研究和知识管理。当您需要跨主题构建、存储、检索和导出研究笔记时使用。支持添加带有标签的笔记、列出主题、搜索所有笔记以及导出到 Markdown。安全性：文件导出仅限于安全目录（工作区、主目录、/tmp）。非常适合多会话项目、跟踪想法和维护结构化知识。
+description_en: "Organize research and knowledge management for agents. Use when you need to build, store, retrieve, and export research notes across topics. Supports adding notes with tags, listing topics, searching all notes, and exporting to Markdown. Security: file export is restricted to safe directories (workspace, home directory, /tmp). Ideal for multi-session projects, tracking ideas, and maintaining structured knowledge."
+description_ar: "تنظيم البحث وإدارة المعرفة لأعمال الوكالة. يُستخدم عندما تحتاج إلى بناء ملاحظات بحثية وتخزينها واسترجاعها وتصديرها عبر الموضوعات. يدعم إضافة ملاحظات بوسوم، وسرد الموضوعات، والبحث في جميع الملاحظات، والتصدير إلى Markdown. الأمان: تصدير الملفات مقتصر على أدلة آمنة (مساحة العمل، الدليل الرئيسي، /tmp). مثالي للمشاريع متعددة الجلسات وتتبع الأفكار والحفاظ على معرفة منظمة."
+description_ms: "Atur penyelidikan dan pengurusan pengetahuan untuk ejen. Gunakan apabila anda perlu membina, menyimpan, mendapatkan semula dan mengeksport nota penyelidikan merentas topik. Menyokong penambahan nota bertag, penyenaraian topik, carian semua nota dan eksport ke Markdown. Keselamatan: eksport fail terhad kepada direktori selamat (Ruang Kerja, direktori utama, /tmp). Sesuai untuk projek berbilang Sesi, menjejak idea dan mengekalkan pengetahuan berstruktur."
+description_vi: "Tổ chức nghiên cứu và quản lý tri thức cho đại lý. Sử dụng khi bạn cần xây dựng, lưu trữ, truy xuất và xuất ghi chú nghiên cứu theo chủ đề. Hỗ trợ thêm ghi chú có thẻ, liệt kê chủ đề, tìm kiếm tất cả ghi chú và xuất sang Markdown. Bảo mật: xuất tệp chỉ giới hạn ở thư mục an toàn (Không gian làm việc, thư mục chính, /tmp). Lý tưởng cho dự án đa Phiên, theo dõi ý tưởng và duy trì tri thức có cấu trúc."
 
 ---
 

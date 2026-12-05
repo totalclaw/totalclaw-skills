@@ -3,6 +3,10 @@ name: "soccer-cli"
 version: "1.0.0"
 author: "J R"
 description: 用于从终端检查足球比分、比赛详细信息和球员统计数据的 CLI。
+description_en: "CLI for checking football scores, match details and player statistics from the terminal."
+description_ar: "CLI للتحقق من نتائج كرة القدم وتفاصيل المباراة وإحصائيات اللاعبين من الجهاز."
+description_ms: "CLI untuk menyemak skor bola sepak, butiran perlawanan dan statistik pemain dari terminal."
+description_vi: "CLI để kiểm tra tỷ số bóng đá, chi tiết trận đấu và thống kê cầu thủ từ terminal."
 requires:
   bins:
     - name: "go"

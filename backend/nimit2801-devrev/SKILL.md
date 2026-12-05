@@ -2,6 +2,10 @@
 name: devrev
 description: |
   与 DevRev 交互以创建/更新问题和票证，以及搜索/查询作品和零件。当要求创建 DevRev 问题或票证、更新现有工作项、搜索问题或票证、列出开放/已关闭的工作、按 ID 获取有关特定工作项的详细信息或执行任何 DevRev API 操作时使用。需要 DEVREV_TOKEN 环境变量。
+description_en: "Interact with DevRev to create/update issues and tickets, and search/query works and parts. Use when asked to create DevRev issues or tickets, update existing work items, search issues or tickets, list open/closed works, get details about a specific work item by ID, or perform any DevRev API operation. Requires the DEVREV_TOKEN environment variable."
+description_ar: "التفاعل مع DevRev لإنشاء/تحديث المشكلات والتذاكر، والبحث/الاستعلام عن الأعمال والأجزاء. يُستخدم عند طلب إنشاء مشكلة أو تذكرة DevRev، أو تحديث عنصر عمل موجود، أو البحث عن مشكلات أو تذاكر، أو سرد الأعمال المفتوحة/المغلقة، أو الحصول على تفاصيل عن عنصر عمل محدد بواسطة المعرّف، أو تنفيذ أي عملية API في DevRev. يتطلب متغير البيئة DEVREV_TOKEN."
+description_ms: "Berinteraksi dengan DevRev untuk mencipta/mengemas kini isu dan tiket, serta mencari/pertanyaan kerja dan bahagian. Digunakan apabila diminta mencipta isu atau tiket DevRev, mengemas kini item kerja sedia ada, mencari isu atau tiket, menyenaraikan kerja terbuka/tertutup, mendapatkan butiran tentang item kerja tertentu mengikut ID atau melaksanakan sebarang operasi API DevRev. Memerlukan pemboleh ubah persekitaran DEVREV_TOKEN."
+description_vi: "Tương tác với DevRev để tạo/cập nhật issue và ticket, cũng như tìm kiếm/truy vấn work và part. Dùng khi được yêu cầu tạo issue hoặc ticket DevRev, cập nhật mục công việc hiện có, tìm kiếm issue hoặc ticket, liệt kê công việc đang mở/đã đóng, lấy chi tiết về một mục công việc cụ thể theo ID hoặc thực hiện bất kỳ thao tác API DevRev nào. Cần biến môi trường DEVREV_TOKEN."
 
 ---
 

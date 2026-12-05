@@ -1,6 +1,14 @@
 ---
 name: launch-strategy
 description: 当用户想要计划产品发布、功能公告或发布策略时。当用户提及“发布”、“产品搜寻”、“功能发布”、“公告”、“上市”、“测试版发布”、“抢先体验”、“候补名单”或“产品更新”时也可使用。该技能涵盖分阶段发布、渠道策略和持续发布动力。
+description_en: >-
+  When users want to plan a product launch, feature announcement, or release strategy. Also used when the user refers to "release," "product search," "feature release," "announcement," "availability," "beta release," "early access," "waitlist," or "product update." This Skill covers staged releases, channel strategies and ongoing release dynamics.
+description_ar: >-
+  عندما يريد المستخدمون التخطيط لإطلاق منتج أو إعلان عن ميزة أو استراتيجية إصدار. يُستخدم أيضًا عندما يشير المستخدم إلى "الإصدار"، أو "البحث عن المنتج"، أو "إصدار الميزات"، أو "الإعلان"، أو "التوفر"، أو "الإصدار التجريبي"، أو "الوصول المبكر"، أو "قائمة الانتظار"، أو "تحديث المنتج". يغطي هذا مهارة الإصدارات المرحلية وإستراتيجيات القناة وديناميكيات الإصدار المستمرة.
+description_ms: >-
+  Apabila pengguna ingin merancang pelancaran produk, pengumuman ciri atau strategi pelancaran. Boleh juga digunakan apabila pengguna menyebut "pelancaran", "product hunt", "pelancaran ciri", "pengumuman", "ketersediaan", "pelancaran beta", "akses awal", "senarai menunggu" atau "kemas kini produk". Kemahiran merangkumi pelancaran berperingkat, strategi saluran dan momentum pelancaran berterusan.
+description_vi: >-
+  Khi người dùng muốn lập kế hoạch ra mắt sản phẩm, thông báo tính năng hoặc chiến lược phát hành. Cũng có thể dùng khi người dùng đề cập đến "ra mắt", "Product Hunt", "phát hành tính năng", "thông báo", "niêm yết", "phát hành beta", "truy cập sớm", "danh sách chờ" hoặc "cập nhật sản phẩm". Kỹ năng này bao gồm phát hành theo giai đoạn, chiến lược kênh và động lực phát hành liên tục.
 metadata:
   version: 1.1.0
 ---

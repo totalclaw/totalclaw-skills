@@ -1,6 +1,10 @@
 ---
 name: quotewise
 description: 具有源透明度的语义引用搜索。按含义查找引文，而不是关键字。
+description_en: "Semantic reference search with source transparency. Find quotes by meaning, not keywords."
+description_ar: "البحث المرجعي الدلالي مع شفافية المصدر. ابحث عن علامات الاقتباس حسب المعنى وليس الكلمات الرئيسية."
+description_ms: "Carian petikan semantik dengan ketelusan sumber. Cari petikan mengikut makna, bukan kata kunci."
+description_vi: "Tìm kiếm trích dẫn ngữ nghĩa với tính minh bạch nguồn. Tìm trích dẫn theo ý nghĩa, không theo từ khóa."
 metadata: {"openclaw":{"emoji":"📚","homepage":"https://quotewise.io","primaryEnv":"QUOTEWISE_API_KEY"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: markdown-exporter
 description: 将 Markdown 文本转换为 DOCX、PPTX、XLSX、PDF、PNG、HTML、IPYNB、MD、CSV、JSON、JSONL、XML 文件，并将 Markdown 中的代码块提取为 Python、Bash、JS 等文件。
+description_en: "Convert Markdown text to DOCX, PPTX, XLSX, PDF, PNG, HTML, IPYNB, MD, CSV, JSON, JSONL, XML files and extract code blocks in Markdown to Python, Bash, JS, etc. files."
+description_ar: "قم بتحويل النص Markdown إلى ملفات DOCX وPPTX وXLSX وPDF وPNG وHTML وIPYNB وMD وCSV وJSON وJSONL وملفات XML واستخرج كتل التعليمات البرمجية في Markdown إلى ملفات Python وBash وJS وما إلى ذلك."
+description_ms: "Tukar teks Markdown kepada fail DOCX, PPTX, XLSX, PDF, PNG, HTML, IPYNB, MD, CSV, JSON, JSONL, XML, dan ekstrak blok kod dalam Markdown kepada fail Python, Bash, JS dan sebagainya."
+description_vi: "Chuyển đổi văn bản Markdown sang tệp DOCX, PPTX, XLSX, PDF, PNG, HTML, IPYNB, MD, CSV, JSON, JSONL, XML và trích xuất các khối mã trong Markdown thành tệp Python, Bash, JS, v.v."
 license: Apache-2.0
 metadata:
    author: bowenliang123

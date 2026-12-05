@@ -1,6 +1,10 @@
 ---
 name: pulpminer
 description: 使用 AI 将任何网页转换为结构化 JSON 数据。抓取网站、将数据提取到自定义 JSON 模式中，并以编程方式调用保存的 API。对于网络抓取、数据提取、内容监控、潜在客户生成、价格跟踪和构建数据管道很有用。
+description_en: "Use AI to transform any web page into structured JSON data. Crawl the website, extract the data into a custom JSON schema, and programmatically call the saved API. Useful for web scraping, data extraction, content monitoring, lead generation, price tracking, and building data pipelines."
+description_ar: "استخدم الذكاء الاصطناعي لتحويل أي صفحة ويب إلى بيانات منظمة JSON. قم بالزحف إلى موقع الويب، واستخرج البيانات إلى مخطط JSON مخصص، واستدعاء API المحفوظ برمجيًا. مفيد في تجريف الويب واستخراج البيانات ومراقبة المحتوى وتوليد العملاء المحتملين وتتبع الأسعار وبناء خطوط أنابيب البيانات."
+description_ms: "Tukar mana-mana halaman web kepada data berstruktur menggunakan AI. Kikis laman web, ekstrak data ke dalam skema tersuai dan panggil aliran tersimpan secara pengaturcaraan. Berguna untuk pengikisan web, pengekstrakan data, pemantauan kandungan, penjanaan prospek, penjejakan harga dan pembinaan saluran data."
+description_vi: "Chuyển đổi bất kỳ trang web nào thành dữ liệu có cấu trúc bằng AI. Thu thập dữ liệu từ trang web, trích xuất dữ liệu vào lược đồ tùy chỉnh và gọi các quy trình đã lưu theo cách lập trình. Hữu ích cho thu thập dữ liệu web, trích xuất dữ liệu, giám sát nội dung, tạo khách hàng tiềm năng, theo dõi giá và xây dựng đường ống dữ liệu."
 emoji: ⛏️
 homepage: https://pulpminer.com
 metadata: {"clawdbot":{"requires":{"env":["PULPMINER_API_KEY"]},"config":["pulpminer_api_key"]}}

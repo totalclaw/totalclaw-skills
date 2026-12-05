@@ -1,6 +1,10 @@
 ---
 name: buildlog
 description: 将您的 AI 编码会话记录、导出和共享为可重播的构建日志
+description_en: "Log, export and share your AI coding as replayable build logs"
+description_ar: "قم بتسجيل وتصدير ومشاركة ترميز الذكاء الاصطناعي الخاص بك كسجلات بناء قابلة لإعادة التشغيل"
+description_ms: "Rakam, eksport dan kongsi sesi pengekodan AI anda sebagai log binaan yang boleh dimainkan semula"
+description_vi: "Ghi lại, xuất và chia sẻ các Phiên mã hóa AI của bạn dưới dạng nhật ký xây dựng có thể phát lại"
 version: 1.0.0
 author: buildlog.ai
 repository: https://github.com/buildlog/openclaw-skill

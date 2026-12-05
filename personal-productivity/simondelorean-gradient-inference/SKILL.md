@@ -4,6 +4,10 @@ description: |
   DigitalOcean Gradient AI 无服务器推理的社区技能（非官方）。
   发现可用的模型和定价，运行聊天完成或响应 API
   带有提示缓存，并生成图像。兼容 OpenAI。
+description_en: "Community skill (unofficial) for DigitalOcean Gradient AI serverless inference. Discover available models and pricing, run chat completions or responses with API with prompt caching, and generate images. Compatible with OpenAI."
+description_ar: "مهارة مجتمعية (غير رسمية) لاستدلال DigitalOcean Gradient AI بدون خادم. اكتشف النماذج والأسعار المتاحة، وشغّل إكمال المحادثة أو استجابات API مع التخزين المؤقت للمطالبات، وأنشئ الصور. متوافقة مع OpenAI."
+description_ms: "Kemahiran komuniti untuk inferens tanpa pelayan DigitalOcean Gradient AI (tidak rasmi). Temui model dan harga yang tersedia, jalankan penyiapan sembang atau respons API dengan cache gesaan, dan jana imej. Serasi dengan OpenAI."
+description_vi: "Kỹ năng cộng đồng (không chính thức) cho suy luận không máy chủ DigitalOcean Gradient AI. Khám phá các mô hình và giá khả dụng, chạy hoàn thành trò chuyện hoặc phản hồi API với bộ nhớ đệm gợi ý, và tạo hình ảnh. Tương thích OpenAI."
 files: ["scripts/*"]
 homepage: https://github.com/Rogue-Iteration/TheBigClaw
 metadata:

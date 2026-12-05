@@ -1,6 +1,10 @@
 ---
 name: 2captcha
 description: 通过 CLI 使用 2Captcha 服务解决验证码问题。用于在 Web 自动化、帐户创建或表单提交期间绕过验证码。
+description_en: "Use the 2Captcha service to resolve captcha issues via CLI. Used to bypass CAPTCHAs during web automation, account creation, or form submission."
+description_ar: "استخدم خدمة 2Captcha لحل مشكلات captcha عبر CLI. يُستخدم لتجاوز اختبارات CAPTCHA أثناء أتمتة الويب أو إنشاء الحساب أو إرسال النموذج."
+description_ms: "Selesaikan cabaran captcha menggunakan perkhidmatan 2Captcha melalui CLI. Digunakan untuk memintas captcha semasa automasi Web, penciptaan akaun atau penyerahan borang."
+description_vi: "Giải quyết vấn đề captcha bằng dịch vụ 2Captcha thông qua CLI. Dùng để vượt qua captcha trong quá trình tự động hóa web, tạo tài khoản hoặc gửi biểu mẫu."
 homepage: https://github.com/adinvadim/2captcha-cli
 ---
 

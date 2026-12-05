@@ -1,6 +1,10 @@
 ---
 name: python-testing-patterns
 description: Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.
+description_zh: "使用 pytest、fixture、mock 和测试驱动开发实施全面的测试策略。适用于编写 Python 测试、搭建测试套件或实施测试最佳实践的场景。"
+description_ar: "نفّذ استراتيجيات اختبار شاملة باستخدام pytest والتركيبات والمحاكاة والتطوير المدفوع بالاختبار. يُستخدم عند كتابة اختبارات Python أو إعداد مجموعات اختبار أو تنفيذ أفضل ممارسات الاختبار."
+description_ms: "Laksanakan strategi pengujian menyeluruh dengan pytest, fixture, mocking dan pembangunan dipacu ujian. Gunakan apabila menulis ujian Python, menyediakan suite ujian atau melaksanakan amalan terbaik pengujian."
+description_vi: "Triển khai chiến lược kiểm thử toàn diện với pytest, fixture, mocking và phát triển hướng kiểm thử. Dùng khi viết kiểm thử Python, thiết lập bộ kiểm thử hoặc triển khai thực hành kiểm thử tốt nhất."
 ---
 
 # Python Testing Patterns

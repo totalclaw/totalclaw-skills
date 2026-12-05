@@ -1,6 +1,10 @@
 ---
 name: xrpl-tx-builder
 description: 构建并签署 XRP 账本交易。用于：(1) 创建支付交易，(2) 构建 NFT 铸币/销毁交易，(3) 使用 Xaman 钱包签名，(4) 提交到 XRPL。
+description_en: "Construct and sign XRP ledger transactions. Used to: (1) create payment transactions, (2) construct NFT mint/burn transactions, (3) sign using a Xaman wallet, (4) submit to XRPL."
+description_ar: "إنشاء وتوقيع معاملات دفتر الأستاذ XRP. يُستخدم من أجل: (1) إنشاء معاملات الدفع، (2) إنشاء معاملات NFT Mint/Burn، (3) التوقيع باستخدام محفظة Xaman، (4) الإرسال إلى XRPL."
+description_ms: "Bina dan tandatangani transaksi lejar XRP. Untuk: (1) cipta transaksi pembayaran, (2) bina transaksi cetak/bakar NFT, (3) tandatangan dengan dompet Xaman, (4) hantar ke XRPL."
+description_vi: "Xây dựng và ký giao dịch sổ cái XRP. Dùng để: (1) tạo giao dịch thanh toán, (2) xây dựng giao dịch đúc/hủy NFT, (3) ký bằng ví Xaman, (4) gửi lên XRPL."
 
 ---
 

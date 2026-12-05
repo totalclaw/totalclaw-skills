@@ -2,6 +2,14 @@
 name: mobb-vulnerabilities-fixer
 description: |
   使用 Mobb MCP/CLI 扫描、修复和补救本地代码存储库中的安全漏洞。当用户要求扫描漏洞、运行安全检查、自动修复问题、修复发现的问题或应用 Mobb 修复时使用（例如，“扫描此存储库”、“修复安全问题”、“修复漏洞”、“在我的更改上运行 Mobb”​​​​）。
+description_en: >-
+  Scan, fix, and remediate security vulnerabilities in local code repositories with Mobb MCP/CLI. Use when users ask to scan for vulnerabilities, run security checks, auto-fix issues, remediate findings, or apply Mobb fixes (e.g., "scan this repo", "fix security issues", "fix vulnerabilities", "run Mobb on my changes").
+description_ar: >-
+  افحص وأصلح وعالج الثغرات الأمنية في مستودعات الشيفرة المحلية باستخدام Mobb MCP/CLI. يُستخدم عندما يطلب المستخدم فحص الثغرات أو تشغيل فحوصات أمنية أو إصلاح المشكلات تلقائيًا أو معالجة النتائج أو تطبيق إصلاحات Mobb (مثل "افحص هذا المستودع" أو "أصلح المشكلات الأمنية" أو "أصلح الثغرات" أو "شغّل Mobb على تغييراتي").
+description_ms: >-
+  Imbas, baiki dan pulihkan kelemahan keselamatan dalam repositori kod tempatan menggunakan Mobb MCP/CLI. Gunakan apabila pengguna meminta untuk mengimbas kelemahan, menjalankan semakan keselamatan, membaiki isu secara automatik, membetulkan penemuan atau menggunakan pembaikan Mobb (contohnya, "imbas repositori ini", "baiki isu keselamatan", "baiki kelemahan", "jalankan Mobb pada perubahan saya").
+description_vi: >-
+  Quét, sửa và khắc phục lỗ hổng bảo mật trong kho mã cục bộ bằng Mobb MCP/CLI. Dùng khi người dùng yêu cầu quét lỗ hổng, chạy kiểm tra bảo mật, tự động sửa vấn đề, khắc phục phát hiện hoặc áp dụng bản sửa Mobb (ví dụ: "quét kho lưu trữ này", "sửa vấn đề bảo mật", "khắc phục lỗ hổng", "chạy Mobb trên thay đổi của tôi").
 
 ---
 

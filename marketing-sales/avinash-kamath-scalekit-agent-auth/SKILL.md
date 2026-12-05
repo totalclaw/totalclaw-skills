@@ -7,6 +7,10 @@ description: |
   |用户询问 |使用提供商 |
   |---|---|
   | LinkedIn — 个人资料、职位、公司、帖子、人员搜索、广告、群组 | `收获API` |
+description_en: "Avinash Kamath Scalekit Agent Auth skill for structured, reliable execution of this type of task."
+description_ar: "مهارة Avinash Kamath Scalekit Agent Auth تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Avinash Kamath Scalekit Agent Auth untuk pelaksanaan tugas jenis ini secara berstruktur dan boleh dipercayai."
+description_vi: "Avinash Kamath Scalekit Agent Auth skill để thực thi có cấu trúc, đáng tin cậy loại tác vụ này."
 homepage: https://github.com/scalekit-inc/openclaw-skill
 metadata:
   openclaw:

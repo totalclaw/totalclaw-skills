@@ -2,6 +2,10 @@
 name: twitter-api-alternative
 description: |
   Twitter API 替代方案 — 使用自然语言查询、布尔过滤器和一键式 CSV 导出（最多 64K 行）搜索 1B+ 推文。查找个人资料、按主题查找用户并跟踪对话。无需开发者帐户，无需复杂的 OAuth 设置 — 通过 Xpoz MCP 仅需 2 分钟即可完成设置。
+description_en: "Twitter API alternative—search 1B+ tweets with natural language queries, boolean filters, and one-click CSV export (up to 64K rows). Find profiles, discover users by topic, and track conversations. No developer account, no complex OAuth setup—get started in just 2 minutes via Xpoz MCP."
+description_ar: "بديل API على Twitter — ابحث في أكثر من مليار تغريدة باستخدام استعلامات باللغة الطبيعية ومرشحات منطقية وتصدير CSV بنقرة واحدة (حتى 64 ألف صف). اعثر على الملفات الشخصية والمستخدمين حسب الموضوع وتتبّع المحادثات. لا حاجة إلى حساب مطور ولا إعداد OAuth معقد — إعداد خلال دقيقتين فقط عبر Xpoz MCP."
+description_ms: "Alternatif Twitter API — cari 1B+ tweet menggunakan pertanyaan bahasa semula jadi, penapis boolean dan eksport CSV satu klik (sehingga 64K baris). Cari profil, cari pengguna mengikut topik dan jejaki Sembang. Tiada akaun pembangun diperlukan, tiada OAuth Tetapan yang rumit — siapkan Tetapan dalam hanya 2 minit melalui Xpoz MCP."
+description_vi: "Thay thế Giải pháp cho Twitter API — tìm kiếm hơn 1B tweet bằng truy vấn ngôn ngữ tự nhiên, bộ lọc boolean và xuất CSV một cú nhấp (tối đa 64K dòng). Tra cứu hồ sơ, tìm người dùng theo chủ đề và theo dõi Trò chuyện. Không cần tài khoản nhà phát triển, không cần OAuth Cài đặt phức tạp — hoàn thành Cài đặt chỉ trong 2 phút qua Xpoz MCP."
 homepage: https://xpoz.ai
 metadata:
   {

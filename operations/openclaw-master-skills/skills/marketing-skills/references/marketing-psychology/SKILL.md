@@ -1,6 +1,11 @@
 ---
 name: marketing-psychology
 description: "When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when the user mentions 'psychology,' 'mental models,' 'cognitive bias,' 'persuasion,' 'behavioral science,' 'why people buy,' 'decision-making,' or 'consumer behavior.' This skill provides 70+ mental models organized for marketing application."
+description_zh: "当用户想将心理学原理、心智模型或行为科学应用于营销时使用。当用户提到“心理学”“心智模型”“认知偏差”“说服”“行为科学”“人们为何购买”“决策”或“消费者行为”时也使用。该技能提供 70 多个为营销应用而组织的心智模型。"
+description_ar: >-
+  عندما يرغب المستخدم في تطبيق مبادئ نفسية أو نماذج ذهنية أو علوم سلوكية على التسويق. استخدمه أيضاً عندما يذكر المستخدم "علم النفس" أو "النماذج الذهنية" أو "التحيز المعرفي" أو "الإقناع" أو "العلوم السلوكية" أو "لماذا يشتري الناس" أو "اتخاذ القرار" أو "سلوك المستهلك". توفّر هذه المهارة أكثر من 70 نموذجاً ذهنياً منظّماً للتطبيق التسويقي.
+description_ms: "Apabila pengguna ingin menerapkan prinsip psikologi, model mental atau sains tingkah laku dalam pemasaran. Juga digunakan apabila pengguna menyebut 'psikologi,' 'model mental,' 'bias kognitif,' 'pemujukan,' 'sains tingkah laku,' 'mengapa orang membeli,' 'membuat keputusan,' atau 'tingkah laku pengguna.' Kemahiran ini menyediakan 70+ model mental yang disusun untuk aplikasi pemasaran."
+description_vi: "Khi người dùng muốn áp dụng nguyên lý tâm lý, mô hình tư duy hoặc khoa học hành vi vào tiếp thị. Cũng dùng khi người dùng nhắc đến 'tâm lý học', 'mô hình tư duy', 'thiên kiến nhận thức', 'thuyết phục', 'khoa học hành vi', 'tại sao người ta mua', 'ra quyết định' hoặc 'hành vi người tiêu dùng'. Kỹ năng này cung cấp hơn 70 mô hình tư duy được sắp xếp để áp dụng vào tiếp thị."
 ---
 
 # Marketing Psychology & Mental Models

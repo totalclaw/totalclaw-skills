@@ -2,6 +2,10 @@
 name: lead-extractor
 description: |
   从解析的消息对象中提取结构化的房地产潜在客户记录。当用户要求在 WhatsApp 导出中查找潜在客户、提取姓名-电话-预算或对列表与需求帖子进行分类时使用。推荐链：在 message-parser 之后和 india-location-normalizer 之前运行。请勿用于存储、摘要、出站消息传递或操作执行。
+description_en: "Extract structured real estate lead records from parsed message objects. Use when the user asks to find leads in a WhatsApp export, extract name-phone-budget, or classify listings vs. requirement posts. Recommended chain: run after message-parser and before india-location-normalizer. Do not use for storage, summarization, outbound messaging, or action execution."
+description_ar: "استخراج سجلات عملاء محتملين عقاريين منظمة من كائنات رسائل محللة. يُستخدم عندما يطلب المستخدم البحث عن عملاء محتملين في تصدير WhatsApp، أو استخراج الاسم-الهاتف-الميزانية، أو تصنيف القوائم ومنشورات الاحتياجات. سلسلة التوصية: يُشغَّل بعد message-parser وقبل india-location-normalizer. لا يُستخدم للتخزين أو التلخيص أو المراسلة الصادرة أو تنفيذ العمليات."
+description_ms: "Ekstrak rekod prospek hartanah berstruktur daripada objek mesej yang dihuraikan. Gunakan apabila pengguna meminta mencari prospek dalam eksport WhatsApp, mengekstrak nama-telefon-bajet atau mengklasifikasikan senarai dan siaran keperluan. Rantaian disyorkan: jalankan selepas message-parser dan sebelum india-location-normalizer. Jangan gunakan untuk penyimpanan, ringkasan, pemesejan keluar atau pelaksanaan tindakan."
+description_vi: "Trích xuất bản ghi khách hàng tiềm năng bất động sản có cấu trúc từ đối tượng tin nhắn đã phân tích. Dùng khi người dùng yêu cầu tìm khách hàng tiềm năng trong bản xuất WhatsApp, trích xuất tên-điện thoại-ngân sách hoặc phân loại danh sách so với bài đăng nhu cầu. Chuỗi gợi ý: chạy sau message-parser và trước india-location-normalizer. Không dùng để lưu trữ, tóm tắt, nhắn tin đi hoặc thực thi hành động."
 
 ---
 

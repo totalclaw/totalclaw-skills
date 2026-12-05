@@ -1,6 +1,10 @@
 ---
 name: gmail-secretary
 description: Gmail 分类助手使用 Haiku LLM 进行分类、标签应用和草稿回复（使用 gog CLI；从不自动发送）。
+description_en: "Gmail Categorization Assistant uses Haiku LLM for categorization, label application, and draft replies (uses gog CLI; never auto-sends)."
+description_ar: "يستخدم مساعد التصنيف في Gmail Haiku LLM للتصنيف وتطبيق التصنيف ومسودات الردود (يستخدم gog CLI؛ لا يتم الإرسال تلقائيًا أبدًا)."
+description_ms: "Pembantu Klasifikasi Gmail menggunakan Haiku LLM untuk klasifikasi, penggunaan label dan balasan draf (menggunakan gog CLI; tidak pernah menghantar secara automatik)."
+description_vi: "Trợ lý phân loại Gmail sử dụng Haiku LLM để phân loại, gắn nhãn và soạn thư trả lời (dùng gog CLI; không bao giờ tự động gửi)."
 
 ---
 

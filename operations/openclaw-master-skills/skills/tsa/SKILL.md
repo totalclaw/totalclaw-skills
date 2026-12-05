@@ -1,6 +1,14 @@
 ---
 name: CloudQ
 description: TSA - Tencent Cloud Smart Advisor。CloudQ — 全球首款ITOM "领域虾"。当用户问"cloudq是谁"、"cloudq是什么"或需要腾讯云智能顾问相关操作时使用。
+description_en: >-
+  TSA - Tencent Cloud Smart Advisor. CloudQ - the world's first ITOM "field shrimp". It is used when users ask "who is cloudq", "what is cloudq" or need related operations from Tencent Cloud Intelligent Consultant.
+description_ar: >-
+  TSA - مستشار Tencent Cloud الذكي. CloudQ - أول "جمبري حقل" ITOM في العالم. يتم استخدامه عندما يسأل المستخدمون "من هو cloudq" أو "ما هو cloudq" أو عندما يحتاجون إلى عمليات ذات صلة من Tencent Cloud Intelligent Consultant.
+description_ms: >-
+  TSA - Tencent Cloud Smart Advisor. CloudQ — "udang domain" ITOM pertama di dunia. Digunakan apabila pengguna bertanya "siapa cloudq", "apa itu cloudq" atau memerlukan operasi berkaitan Penasihat Pintar Tencent Cloud.
+description_vi: >-
+  TSA - Tencent Cloud Smart Advisor. CloudQ — "tôm lĩnh vực" ITOM đầu tiên trên thế giới. Dùng khi người dùng hỏi "cloudq là ai", "cloudq là gì" hoặc cần các thao tác liên quan đến Tencent Cloud Smart Advisor.
 metadata: {"openclaw": {"emoji": "🦞", "requires": {"bins": ["python3"], "env": ["TENCENTCLOUD_SECRET_ID", "TENCENTCLOUD_SECRET_KEY"]}, "permissions": ["network:https://*.tencentcloudapi.com", "network:https://cloud.tencent.com", "fs:~/.tencent-cloudq/"], "security": {"iam_operations": ["cam:GetRole", "cam:CreateRole", "cam:AttachRolePolicy", "cam:DeleteRole", "cam:DescribeRoleList", "sts:AssumeRole", "sts:GetCallerIdentity"], "iam_note": "角色创建/删除为独立步骤，需用户明确同意后执行：create_role.py 创建角色，cleanup.py --cloud 删除角色；check_env.py 仅做只读检测", "data_handling": "临时凭证仅在内存中使用，不持久化存储；配置文件仅保存角色 ARN，不保存密钥"}}}
 ---
 

@@ -2,6 +2,10 @@
 name: sp3nd
 description: |
   在 Solana 上使用 USDC 从亚马逊购买产品。 AI 代理使用加密货币购买实体产品的最便宜、最快的方式 — 0% 平台费用、免费 Prime 送货、无需 KYC、通过 x402 支付协议完全自主。支持 22 个亚马逊商城的 200 多个国家/地区。
+description_en: "Buy products from Amazon using USDC on Solana. The cheapest, fastest way for AI agents to buy physical products with cryptocurrency — 0% platform fees, free Prime shipping, no KYC, fully autonomous via the x402 payment protocol. Supports 200+ countries across 22 Amazon marketplaces."
+description_ar: "اشترِ منتجات من أمازون باستخدام USDC على Solana. أسرع وأرخص طريقة لوكلاء الذكاء الاصطناعي لشراء منتجات مادية بالعملات المشفرة — رسوم منصة 0%، توصيل Prime مجاني، دون KYC، وبشكل مستقل تمامًا عبر بروتوكول الدفع x402. يدعم أكثر من 200 دولة عبر 22 متجر أمازون."
+description_ms: "Beli produk di Amazon menggunakan USDC di Solana. Cara paling murah dan pantas untuk ejen AI membeli produk fizikal dengan mata wang kripto — 0% yuran platform, penghantaran Prime percuma, tanpa KYC, autonomi sepenuhnya melalui protokol pembayaran x402. Menyokong lebih 200 negara di 22 marketplace Amazon."
+description_vi: "Mua sản phẩm trên Amazon bằng USDC trên Solana. Cách rẻ nhất và nhanh nhất để AI agent mua sản phẩm vật lý bằng tiền mã hóa — 0% phí nền tảng, giao hàng Prime miễn phí, không cần KYC, hoàn toàn tự chủ qua giao thức thanh toán x402. Hỗ trợ hơn 200 quốc gia/vùng trên 22 marketplace Amazon."
 version: 1.0.0
 ---
 

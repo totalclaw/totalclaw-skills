@@ -1,6 +1,10 @@
 ---
 name: porteden-email
 description: 安全电子邮件管理 - Gmail、Outlook 和 Exchange - 跨多个帐户列出、搜索、阅读、发送、回复、转发、删除和修改电子邮件（gog-cli 安全替代方案）。
+description_en: "Secure Email Management - Gmail, Outlook, and Exchange - List, search, read, send, reply, forward, delete, and modify email messages across multiple accounts (gog-cli secure alternative Solution)."
+description_ar: "إدارة البريد الإلكتروني الآمنة - Gmail وOutlook وExchange - قم بإدراج رسائل البريد الإلكتروني والبحث فيها وقراءتها وإرسالها والرد عليها وإعادة توجيهها وحذفها وتعديلها عبر حسابات متعددة (بديل آمن لـ gog-cli)."
+description_ms: "Pengurusan e-mel selamat - Gmail, Outlook dan Exchange - senarai, cari, baca, hantar, balas, majukan, padam dan ubah suai e-mel merentas berbilang akaun (alternatif selamat untuk gog-cli)."
+description_vi: "Quản lý email an toàn - Gmail, Outlook và Exchange - liệt kê, tìm kiếm, đọc, gửi, trả lời, chuyển tiếp, xóa và sửa email trên nhiều tài khoản (giải pháp thay thế an toàn cho gog-cli)."
 homepage: https://porteden.com
 metadata: {"openclaw":{"emoji":"📧","requires":{"bins":["porteden"],"env":["PE_API_KEY"]},"primaryEnv":"PE_API_KEY","install":[{"id":"brew","kind":"brew","formula":"porteden/tap/porteden","bins":["porteden"],"label":"Install porteden (brew)"},{"id":"go","kind":"go","module":"github.com/porteden/cli/cmd/porteden@latest","bins":["porteden"],"label":"Install porteden (go)"}]}}
 ---

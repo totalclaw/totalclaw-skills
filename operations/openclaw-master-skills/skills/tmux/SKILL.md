@@ -1,6 +1,10 @@
 ---
 name: tmux
 description: Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.
+description_zh: "通过发送按键和抓取窗格输出，远程控制tmux会话以操作交互式CLI。"
+description_ar: "تحكّم عن بُعد في جلسات tmux لواجهات CLI التفاعلية عبر إرسال ضغطات المفاتيح واستخراج مخرجات الجزء."
+description_ms: "Kawal sesi tmux dari jauh untuk CLI interaktif dengan menghantar ketukan kekunci dan mengikis output panel."
+description_vi: "Điều khiển từ xa các phiên tmux cho CLI tương tác bằng cách gửi phím và đọc đầu ra của pane."
 metadata: {"clawdbot":{"emoji":"🧵","os":["darwin","linux"],"requires":{"bins":["tmux"]}}}
 ---
 

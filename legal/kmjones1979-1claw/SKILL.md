@@ -2,6 +2,10 @@
 name: 1claw
 version: 1.1.0
 description: HSM 支持的 AI 代理秘密管理 — 通过 1ClawVault 存储、检索、轮换和共享秘密，而无需在上下文中暴露它们。
+description_en: "HSM-powered AI agent secret management — Store, retrieve, rotate, and share secrets through 1ClawVault without exposing them in context."
+description_ar: "إدارة أسرار عملاء الذكاء الاصطناعي المدعومة بـ HSM - قم بتخزين الأسرار واسترجاعها وتدويرها ومشاركتها من خلال 1ClawVault دون الكشف عنها في السياق."
+description_ms: "Pengurusan rahsia ejen AI disokong HSM — simpan, dapatkan, putar dan kongsi rahsia melalui 1ClawVault tanpa mendedahkannya dalam konteks."
+description_vi: "Quản lý bí mật cho tác nhân AI được HSM hỗ trợ — lưu trữ, truy xuất, luân chuyển và chia sẻ bí mật qua 1ClawVault mà không lộ chúng trong ngữ cảnh."
 homepage: https://1claw.xyz
 repository: https://github.com/1clawAI/1claw
 metadata:

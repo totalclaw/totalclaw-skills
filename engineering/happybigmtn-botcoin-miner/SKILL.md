@@ -2,6 +2,10 @@
 name: botcoin-miner
 version: 5.1.0
 description: 使用信任第一的工作流程来开采 Botcoin：清晰的价值主张、可验证的二进制文件和明确的操作指导。
+description_en: "Mine Botcoin with the trust-first Workflow process: clear value proposition, verifiable binaries, and clear instructions."
+description_ar: "تعدين عملة البيتكوين من خلال عملية الثقة أولاً سير العمل: عرض قيمة واضح، وثنائيات يمكن التحقق منها، وتعليمات واضحة."
+description_ms: "Lombong Botcoin menggunakan proses Aliran Kerja yang mengutamakan kepercayaan: cadangan nilai yang jelas, binari yang boleh disahkan dan panduan operasi yang jelas."
+description_vi: "Sử dụng quy trình Quy trình ưu tiên tin cậy để khai thác Botcoin: đề xuất giá trị rõ ràng, tệp nhị phân có thể xác minh và hướng dẫn vận hành rõ ràng."
 homepage: https://github.com/happybigmtn/botcoin
 ---
 

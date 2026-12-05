@@ -2,6 +2,10 @@
 name: Pattern Finder
 version: 1.0.1
 description: 发现两个来源的一致之处——在噪音中找到信号。
+description_en: "Discover what two sources agree on—finding the signal in the noise."
+description_ar: "اكتشف ما يتفق عليه المصدران: العثور على الإشارة في الضوضاء."
+description_ms: "Temui persamaan antara dua sumber—cari isyarat dalam bunyi bising."
+description_vi: "Tìm điểm nhất quán giữa hai nguồn — tìm tín hiệu trong nhiễu."
 homepage: https://github.com/live-neon/skills/tree/main/pbd/pattern-finder
 user-invocable: true
 emoji: 🧭

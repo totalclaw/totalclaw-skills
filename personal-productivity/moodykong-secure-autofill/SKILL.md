@@ -1,6 +1,10 @@
 ---
 name: secure-autofill
 description: 1通过vault_suggest/vault_fill（插件工具）填充密码支持的凭据。
+description_en: "1 Fill password supported credentials via vault_suggest/vault_fill (plugin tool)."
+description_ar: "1 قم بملء بيانات الاعتماد المدعومة بكلمة المرور عبر vault_suggest/vault_fill (أداة البرنامج المساعد)."
+description_ms: "1 Isi kelayakan yang disokong kata laluan melalui vault_suggest/vault_fill (alat pemalam)."
+description_vi: "1 Điền thông tin đăng nhập được hỗ trợ mật khẩu qua vault_suggest/vault_fill (công cụ plugin)."
 homepage: https://github.com/openclaw/openclaw
 metadata:
   openclaw:

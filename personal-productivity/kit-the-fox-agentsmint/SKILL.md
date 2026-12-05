@@ -1,6 +1,10 @@
 ---
 name: agentsmint
 description: 在 Base 区块链上创建和管理 NFT 集合。当代理想要铸造 NFT、推出系列、列出待售物品或检查其 NFT 产品组合时使用。处理合约部署、惰性铸造和版本跟踪。平台支付部署gas。
+description_en: "Create and manage NFT collections on the Base blockchain. Used when an agent wants to mint an NFT, launch a collection, list an item for sale, or check out their NFT portfolio. Handles contract deployment, lazy casting, and version tracking. The platform pays for deployment gas."
+description_ar: "إنشاء وإدارة مجموعات NFT على blockchain الأساسي. يُستخدم عندما يريد الوكيل سك NFT، أو إطلاق مجموعة، أو إدراج عنصر للبيع، أو التحقق من محفظة NFT الخاصة به. يتعامل مع نشر العقد، والإرسال البطيء، وتتبع الإصدار. تدفع المنصة ثمن نشر الغاز."
+description_ms: "Cipta dan urus koleksi NFT pada blockchain Base. Gunakan apabila ejen mahu menempa NFT, melancarkan siri, menyenaraikan item untuk dijual atau menyemak portfolio NFTnya. Mengendalikan penggunaan kontrak, penempaan malas dan penjejakan versi. Platform membayar gas penggunaan."
+description_vi: "Tạo và quản lý bộ sưu tập NFT trên chuỗi khối Base. Sử dụng khi tác nhân muốn đúc NFT, ra mắt bộ sưu tập, niêm yết vật phẩm để bán hoặc kiểm tra danh mục NFT của mình. Xử lý triển khai hợp đồng, đúc lười và theo dõi phiên bản. Nền tảng trả gas triển khai."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: slack-gif-creator
 description: 创建针对 Slack 优化的动画 GIF 的知识和实用程序。提供约束、验证工具和动画概念。当用户请求 Slack 的动画 GIF 时使用，例如“为我制作一张 X 为 Slack 做 Y 的 GIF”。
+description_en: >-
+  Knowledge and utility for creating animated GIFs optimized for Slack. Provides constraints, verification tools, and animation concepts. Used when the user requests an animated GIF of Slack, e.g. "Make me a GIF of X doing Y for Slack".
+description_ar: >-
+  المعرفة والأداة المساعدة لإنشاء صور GIF متحركة محسنة لـ Slack. يوفر القيود وأدوات التحقق ومفاهيم الرسوم المتحركة. يُستخدم عندما يطلب المستخدم صورة GIF متحركة لـ Slack، على سبيل المثال. "اصنع لي صورة GIF لـ X وهو يقوم بـ Y لـ Slack".
+description_ms: >-
+  Cipta pengetahuan dan utiliti untuk GIF animasi yang dioptimumkan untuk Slack. Menyediakan kekangan, alat pengesahan dan konsep animasi. Gunakan apabila pengguna meminta GIF animasi untuk Slack, contohnya "buatkan GIF untuk saya di mana X melakukan Y untuk Slack".
+description_vi: >-
+  Kiến thức và tiện ích tạo GIF động tối ưu cho Slack. Cung cấp ràng buộc, công cụ xác thực và khái niệm hoạt ảnh. Sử dụng khi người dùng yêu cầu GIF động cho Slack, ví dụ "tạo cho tôi GIF về X làm Y cho Slack".
 license: Complete terms in LICENSE.txt
 ---
 

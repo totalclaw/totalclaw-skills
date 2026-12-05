@@ -2,6 +2,14 @@
 name: financial-planning
 description: |
   规划和管理个体企业家的财务。在创建预算、预测收入和支出、建立损益表、规划现金流、设定财务目标或准备财务决策时使用。涵盖预算框架、现金流管理、利润率、费用跟踪类别和财务仪表板。触发“财务计划”、“预算我的业务”、“现金流量计划”、“损益表”、“损益”、“财务预测”、“我需要多少”、“企业财务”、“财务预测”。
+description_en: >-
+  Plan and manage the finances of a sole proprietor. Use when creating budgets, forecasting income and expenses, building profit and loss statements, planning cash flow, setting financial goals, or preparing for financial decisions. Covers budgeting frameworks, cash flow management, profit margins, expense tracking categories, and financial dashboards. Triggers on "financial plan", "budget my business", "cash flow plan", "profit and loss statement", "P&L", "financial forecast", "how much do I need", "business finance", "financial projections".
+description_ar: >-
+  تخطيط وإدارة الشؤون المالية للمؤسسين الأفراد. استخدمها عند إنشاء الميزانيات، أو توقع الإيرادات والنفقات، أو إعداد قوائم الدخل، أو تخطيط التدفق النقدي، أو تحديد الأهداف المالية، أو التحضير لقرارات مالية. تغطي أطر الميزانية، وإدارة التدفق النقدي، وهوامش الربح، وفئات تتبع النفقات، ولوحات المعلومات المالية. تُفعّل بـ"خطة مالية"، "ميزانية عملي"، "خطة التدفق النقدي"، "قائمة الدخل"، "الأرباح والخسائر"، "التوقعات المالية"، "كم أحتاج"، "مالية الأعمال"، "التنبؤ المالي".
+description_ms: >-
+  Merancang dan mengurus kewangan usahawan individu. Gunakan semasa mencipta belanjawan, meramal pendapatan dan perbelanjaan, membina penyata untung rugi, merancang aliran tunai, menetapkan sasaran kewangan atau menyediakan keputusan kewangan. Merangkumi rangka kerja belanjawan, pengurusan aliran tunai, margin keuntungan, kategori penjejakan perbelanjaan dan papan pemuka kewangan. Pencetus "pelan kewangan", "belanjawan perniagaan saya", "pelan aliran tunai", "penyata untung rugi", "untung rugi", "ramalan kewangan", "berapa yang saya perlukan", "kewangan perniagaan", "ramalan kewangan perniagaan".
+description_vi: >-
+  Quy hoạch và quản lý tài chính của doanh nghiệp cá nhân. Dùng khi lập ngân sách, dự báo thu nhập và chi phí, lập báo cáo lãi lỗ, quy hoạch dòng tiền, đặt mục tiêu tài chính hoặc chuẩn bị quyết định tài chính. Bao gồm khung ngân sách, quản lý dòng tiền, biên lợi nhuận, danh mục theo dõi chi phí và bảng điều khiển tài chính. Kích hoạt "kế hoạch tài chính", "lập ngân sách doanh nghiệp tôi", "kế hoạch dòng tiền", "báo cáo lãi lỗ", "lãi lỗ", "dự báo tài chính", "tôi cần bao nhiêu", "tài chính doanh nghiệp", "dự báo tài chính".
 
 ---
 

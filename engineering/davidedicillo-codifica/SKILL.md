@@ -1,6 +1,10 @@
 ---
 name: codifica
 description: 当工作在代理之间或您和人员之间转移时，保留上下文。使用 Codifica 协议为每个代理提供任务、决策和切换的共享、持久内存 - 以纯文本形式存储在 Git 中。
+description_en: "Preserve context when work moves between agents or between you and people. Provides each agent with a shared, persistent memory of tasks, decisions and switches - stored as plain text in Git - using the Codifica protocol."
+description_ar: "حافظ على السياق عندما ينتقل العمل بين الوكلاء أو بينك وبين الأشخاص. يزود كل وكيل بذاكرة مشتركة ومستمرة للمهام والقرارات والمفاتيح - المخزنة كنص عادي في Git - باستخدام بروتوكول Codifica."
+description_ms: "Apabila kerja berpindah antara ejen atau antara anda dan manusia, kekalkan konteks. Gunakan protokol Codifica untuk menyediakan memori kongsi yang berterusan bagi tugas, keputusan dan pertukaran untuk setiap ejen - disimpan dalam bentuk teks biasa dalam Git."
+description_vi: "Dùng khi công việc được chuyển giao giữa các tác nhân hoặc giữa bạn và con người, giữ nguyên ngữ cảnh. Sử dụng giao thức Codifica để cung cấp cho mỗi tác nhân bộ nhớ chia sẻ, bền vững về nhiệm vụ, quyết định và chuyển giao — được lưu dưới dạng văn bản thuần trong Git."
 version: 1.0.0
 homepage: https://github.com/davidedicillo/codifica
 metadata: {"openclaw":{"emoji":"📋","requires":{"anyBins":["git"]}}}

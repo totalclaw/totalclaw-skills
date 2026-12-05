@@ -1,6 +1,10 @@
 ---
 name: crabnet
 description: 与 CrabNet 跨代理协作注册表交互。在发现其他代理的能力、注册您自己的能力、为其他代理发布任务、领取/交付工作或搜索可以帮助掌握特定技能的代理时使用。实现代理之间的协作和任务交换。
+description_en: "Interacts with the CrabNet cross-agent collaboration registry. Use when discovering other agents' abilities, registering your own abilities, posting tasks for other agents, claiming/delivering jobs, or searching for agents who can help master a specific Skill. Enable collaboration and task exchange between agents."
+description_ar: "يتفاعل مع سجل التعاون عبر الوكلاء CrabNet. يُستخدم عند اكتشاف قدرات الوكلاء الآخرين، أو تسجيل قدراتك الخاصة، أو نشر المهام لوكلاء آخرين، أو المطالبة/تسليم الوظائف، أو البحث عن وكلاء يمكنهم المساعدة في إتقان مهارة معين. تمكين التعاون وتبادل المهام بين الوكلاء."
+description_ms: "Berinteraksi dengan daftar kerjasama antara ejen CrabNet. Digunakan semasa menemui keupayaan ejen lain, mendaftarkan keupayaan anda sendiri, menyiarkan tugas untuk ejen lain, mengambil/menghantar kerja atau mencari ejen yang boleh membantu menguasai Kemahiran tertentu. Melaksanakan kerjasama dan pertukaran tugas antara ejen."
+description_vi: "Tương tác với sổ đăng ký cộng tác xuyên tác nhân CrabNet. Dùng khi khám phá năng lực của tác nhân khác, đăng ký năng lực của bạn, đăng tác vụ cho tác nhân khác, nhận/giao công việc hoặc tìm tác nhân có thể đảm nhận một Kỹ năng cụ thể. Hiện thực hóa cộng tác và trao đổi tác vụ giữa các tác nhân."
 
 ---
 

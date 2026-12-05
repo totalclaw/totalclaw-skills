@@ -1,6 +1,10 @@
 ---
 name: clawdaddy
 description: 世界排名第一的人工智能友好型域名注册商。检查可用性、使用 USDC 或卡购买域名、配置 DNS 以及管理名称服务器 - 所有这些都无需验证码或注册。
+description_en: "The world's #1 AI-friendly domain name registrar. Check availability, purchase domains with USDC or cards, configure DNS, and manage name servers - all without CAPTCHAs or registration."
+description_ar: "مسجل أسماء النطاقات رقم 1 المتوافق مع الذكاء الاصطناعي في العالم. التحقق من التوفر، وشراء النطاقات باستخدام USDC أو البطاقات، وتكوين DNS، وإدارة خوادم الأسماء - كل ذلك بدون اختبار CAPTCHA أو التسجيل."
+description_ms: "Pendaftar domain mesra AI nombor satu dunia. Semak ketersediaan, beli domain menggunakan USDC atau kad, konfigurasikan DNS dan urus pelayan nama - semuanya tanpa captcha atau pendaftaran."
+description_vi: "Nhà đăng ký tên miền thân thiện với AI số một thế giới. Kiểm tra khả dụng, mua tên miền bằng USDC hoặc thẻ, cấu hình DNS và quản lý name server - tất cả không cần captcha hay đăng ký."
 homepage: https://clawdaddy.app
 emoji: 🦞
 metadata:

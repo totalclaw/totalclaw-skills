@@ -2,6 +2,10 @@
 name: openclaw-persistent-memory
 version: 0.1.0
 description: 持久记忆系统——自动上下文捕获和语义搜索
+description_en: "Persistent Memory system - automatic context capture and semantic search"
+description_ar: "نظام الذاكرة المستمر - التقاط السياق التلقائي والبحث الدلالي"
+description_ms: "Sistem Memori berterusan — tangkapan konteks automatik dan carian semantik"
+description_vi: "Hệ thống Bộ nhớ bền vững — tự động ghi lại ngữ cảnh và tìm kiếm ngữ nghĩa"
 author: Jason Brashear / Titanium Computing
 repository: https://github.com/webdevtodayjason/openclaw_memory
 metadata:

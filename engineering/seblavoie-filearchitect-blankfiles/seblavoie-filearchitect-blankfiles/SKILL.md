@@ -1,6 +1,10 @@
 ---
 name: "blankfiles"
 description: "Use blankfiles.com as a binary test-file gateway: discover formats, filter by type/category, and return direct download URLs from the public API."
+description_zh: "将 blankfiles.com 用作二进制测试文件网关：发现格式、按类型/类别筛选，并从公共 API 返回直接下载 URL。"
+description_ar: "استخدم blankfiles.com كبوابة لملفات الاختبار الثنائية: اكتشف الصيغ، وصفِّ حسب النوع/الفئة، وأعد روابط التنزيل المباشرة من API العام."
+description_ms: "Gunakan blankfiles.com sebagai gerbang fail ujian binari: temui format, tapis mengikut jenis/kategori dan pulangkan URL muat turun terus daripada API awam."
+description_vi: "Dùng blankfiles.com làm cổng tệp kiểm thử nhị phân: khám phá định dạng, lọc theo loại/danh mục và trả về URL tải xuống trực tiếp từ API công khai."
 homepage: "https://blankfiles.com"
 metadata: {"openclaw":{"homepage":"https://blankfiles.com","always":true}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: call-claude-sonnet-4-agent
 description: 用于呼叫克劳德十四行诗 4 代理任务的 AI 代理
+description_en: "AI agent for calling Claude Sonnet 4 agent task"
+description_ar: "وكيل الذكاء الاصطناعي لاستدعاء مهمة وكيل Claude Sonnet 4"
+description_ms: "Ejen AI untuk memanggil tugas ejen claude sonnet 4"
+description_vi: "Tác nhân AI dùng để gọi tác vụ tác nhân Claude Sonnet 4"
 
 ---
 

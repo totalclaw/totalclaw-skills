@@ -2,6 +2,10 @@
 name: clipboard-knowledge-capture
 version: 1.0.0
 description: "把剪贴板片段沉淀到本地知识库，自动补来源、标签和后续行动。；use for clipboard, knowledge, capture workflows；do not use for 保存敏感密钥明文, 忽略来源信息."
+description_en: "Precipitate clipboard fragments into the local knowledge base and automatically add sources, tags and follow-up actions. ; use for clipboard, knowledge, capture workflows; do not use for saving sensitive keys in clear text, ignoring source information."
+description_ar: "قم بترسيب أجزاء الحافظة في قاعدة المعرفة المحلية وإضافة المصادر والعلامات وإجراءات المتابعة تلقائيًا. ; استخدامها للحافظة والمعرفة والتقاط سير العمل؛ لا تستخدم لحفظ المفاتيح الحساسة في نص واضح، وتجاهل معلومات المصدر."
+description_ms: "Simpan coretan papan keratan ke pangkalan pengetahuan tempatan, dan isi sumber, tag dan tindakan susulan secara automatik.; use for clipboard, knowledge, capture workflows; do not use for menyimpan kunci rahsia dalam teks biasa, mengabaikan maklumat sumber."
+description_vi: "Lưu đoạn clipboard vào cơ sở tri thức cục bộ, tự động bổ sung nguồn, thẻ và hành động tiếp theo.; use for clipboard, knowledge, capture workflows; do not use for lưu khóa bí mật dạng văn bản thuần, bỏ qua thông tin nguồn."
 author: OpenClaw Skill Bundle
 homepage: https://example.invalid/skills/clipboard-knowledge-capture
 tags: [clipboard, knowledge, capture, notes]

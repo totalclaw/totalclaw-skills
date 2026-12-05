@@ -1,6 +1,14 @@
 ---
 name: swiftui-empty-app-init
 description: 通过使用 XcodeGen 生成单个“.xcodeproj”，在当前目录中初始化一个最小的 SwiftUI iOS 应用程序（除非明确请求，否则没有工作区、包或测试）。
+description_en: >-
+  Initializes a minimal SwiftUI iOS application in the current directory by using XcodeGen to generate a single ".xcodeproj" (no Workspace, packages, or tests unless explicitly requested).
+description_ar: >-
+  تهيئة الحد الأدنى من تطبيق SwiftUI iOS في الدليل الحالي باستخدام XcodeGen لإنشاء ".xcodeproj" واحد (لا يوجد مساحة العمل أو حزم أو اختبارات ما لم يتم طلب ذلك صراحة).
+description_ms: >-
+  Mulakan aplikasi iOS SwiftUI minimum dalam direktori semasa menggunakan XcodeGen untuk menjana satu ".xcodeproj" tunggal (tanpa ruang kerja, pakej atau ujian melainkan diminta secara jelas).
+description_vi: >-
+  Khởi tạo một ứng dụng SwiftUI iOS tối giản trong thư mục hiện tại bằng cách dùng XcodeGen tạo một ".xcodeproj" duy nhất (không có Không gian làm việc, gói hay kiểm thử trừ khi được yêu cầu rõ ràng).
 
 ---
 

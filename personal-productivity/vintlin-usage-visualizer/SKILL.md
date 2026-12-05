@@ -1,6 +1,10 @@
 ---
 name: usage-visualizer
 description: "OpenClaw 的高级使用统计和高保真可视化报告。 100%本地加工。经过审计验证的隐私（不存储凭据）。"
+description_en: "Advanced usage statistics and high-fidelity visual reporting for OpenClaw. 100% local processing. Audit-verified privacy (no credentials stored)."
+description_ar: "إحصائيات الاستخدام المتقدمة والتقارير المرئية عالية الدقة لـ OpenClaw. معالجة محلية 100%. الخصوصية التي تم التحقق منها بالتدقيق (لا توجد بيانات اعتماد مخزنة)."
+description_ms: "Statistik penggunaan lanjutan dan laporan visualisasi fideliti tinggi OpenClaw. Pemprosesan 100% setempat. Privasi disahkan audit (tiada kelayakan disimpan)."
+description_vi: "Thống kê sử dụng nâng cao và báo cáo trực quan hóa độ trung thực cao của OpenClaw. Xử lý cục bộ 100%. Quyền riêng tư được xác minh qua kiểm toán (không lưu trữ thông tin xác thực)."
 metadata:
   openclaw:
     emoji: "📊"

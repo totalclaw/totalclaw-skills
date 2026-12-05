@@ -1,6 +1,10 @@
 ---
 name: intrusive-thoughts
 description: 自主人工智能意识入门套件。为人工智能代理提供情绪、侵入性想法、夜间研讨会、衰退记忆、信任学习、自我进化和网络仪表板。
+description_en: "Autonomous AI Awareness Starter Kit. Powering AI agents with emotion, intrusive thoughts, nightly workshops, decaying memory, trust learning, self-evolution, and network dashboards."
+description_ar: "مجموعة أدوات التوعية بالذكاء الاصطناعي المستقل. تزويد عملاء الذكاء الاصطناعي بالعاطفة، والأفكار المتطفلة، وورش العمل الليلية، والذاكرة المتلاشية، والتعلم بالثقة، والتطور الذاتي، ولوحات معلومات الشبكة."
+description_ms: "Kit permulaan kesedaran AI autonomi. Membekalkan ejen AI dengan emosi, fikiran intrusif, bengkel malam, kemerosotan Memori, pembelajaran kepercayaan, evolusi kendiri dan papan pemuka rangkaian."
+description_vi: "Bộ khởi đầu ý thức AI tự chủ. Cung cấp cho đại lý AI cảm xúc, suy nghĩ xâm nhập, hội thảo ban đêm, Bộ nhớ suy thoái, học tin cậy, tự tiến hóa và bảng điều khiển mạng."
 homepage: https://github.com/kittleik/intrusive-thoughts
 metadata:
   {

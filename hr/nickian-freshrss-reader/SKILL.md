@@ -1,6 +1,10 @@
 ---
 name: freshrss
 description: 从自托管的 FreshRSS 实例查询标题和文章。当用户请求 RSS 新闻、最新头条新闻、提要更新或想要从 FreshRSS 阅读器浏览文章时使用。支持按类别、时间范围、数量进行过滤。
+description_en: "Query titles and articles from a self-hosted FreshRSS instance. Used when the user requests RSS news, latest headlines, feed updates or wants to browse articles from the FreshRSS reader. Supports filtering by category, time range, and quantity."
+description_ar: "عناوين الاستعلام والمقالات من مثيل FreshRSS مستضاف ذاتيًا. يتم استخدامه عندما يطلب المستخدم أخبار RSS أو أحدث العناوين أو تحديثات الموجز أو عندما يريد تصفح المقالات من قارئ FreshRSS. يدعم التصفية حسب الفئة والنطاق الزمني والكمية."
+description_ms: "Tanya tajuk dan artikel daripada instans FreshRSS yang dihoskan sendiri. Gunakan apabila pengguna meminta berita RSS, tajuk berita terkini, kemas kini suapan atau ingin melayari artikel daripada pembaca FreshRSS. Menyokong penapisan mengikut kategori, julat masa dan kuantiti."
+description_vi: "Truy vấn tiêu đề và bài viết từ phiên bản FreshRSS tự lưu trữ. Dùng khi người dùng yêu cầu tin tức RSS, tin nổi bật mới nhất, cập nhật nguồn cấp hoặc muốn duyệt bài viết từ trình đọc FreshRSS. Hỗ trợ lọc theo danh mục, khoảng thời gian, số lượng."
 
 ---
 

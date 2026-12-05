@@ -1,6 +1,10 @@
 ---
 name: unocss
 description: UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, shortcuts, or working with presets like Wind, Icons, Attributify.
+description_zh: "UnoCSS 即时原子化 CSS 引擎，Tailwind CSS 的超集。用于配置 UnoCSS、编写工具规则、快捷方式，或使用 Wind、Icons、Attributify 等预设。"
+description_ar: "محرك UnoCSS الفوري لـ CSS الذري، وهو مجموعة شاملة من Tailwind CSS. يُستخدم عند إعداد UnoCSS أو كتابة قواعد أدوات مساعدة أو اختصارات أو العمل مع إعدادات مسبقة مثل Wind وIcons وAttributify."
+description_ms: "Enjin CSS atomik segera UnoCSS, superset Tailwind CSS. Gunakan apabila mengkonfigurasi UnoCSS, menulis peraturan utiliti, pintasan, atau bekerja dengan pratetap seperti Wind, Icons, Attributify."
+description_vi: "UnoCSS - engine CSS nguyên tử tức thời, superset của Tailwind CSS. Dùng khi cấu hình UnoCSS, viết utility rule, shortcut hoặc làm việc với preset như Wind, Icons, Attributify."
 metadata:
   author: Anthony Fu
   version: "2026.1.28"

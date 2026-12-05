@@ -1,6 +1,10 @@
 ---
 name: governance.wrapper
 description: 用于具有证据记录和策略执行的自主操作的强制严格模式执行包装器
+description_en: "Enforce strict mode execution wrapper for autonomous operations with evidence logging and policy enforcement"
+description_ar: "فرض برنامج تنفيذ الوضع الصارم للعمليات المستقلة من خلال تسجيل الأدلة وإنفاذ السياسات"
+description_ms: "Pembalut penguatkuasaan mod ketat wajib untuk tindakan autonomi dengan rakaman bukti dan penguatkuasaan dasar"
+description_vi: "Trình bao thực thi chế độ nghiêm ngặt bắt buộc cho các hành động tự trị với ghi bằng chứng và thực thi chính sách"
 
 ---
 

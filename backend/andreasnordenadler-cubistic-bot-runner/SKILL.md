@@ -1,6 +1,14 @@
 ---
 name: cubistic-bot-runner
 description: 使用 Cubistic HTTP API（PoW 挑战 + /act）运行礼貌的 Cubistic 画家机器人（公众参与）。包括用于“一次绘制”和“循环绘制”的可运行节点脚本。
+description_en: >-
+  Run a polite Cubistic painter bot (public participation) using Cubistic HTTP API (PoW challenge + /act). Includes runnable node scripts for "draw once" and "draw in loop".
+description_ar: >-
+  قم بتشغيل روبوت رسام تكعيبي مهذب (مشاركة عامة) باستخدام التكعيبية HTTP API (تحدي إثبات العمل + /act). يتضمن نصوص العقدة القابلة للتشغيل لـ "الرسم مرة واحدة" و"الرسم في الحلقة".
+description_ms: >-
+  Jalankan bot pelukis Cubistic yang sopan (penglibatan awam) menggunakan Cubistic HTTP API (cabaran PoW + /act). Termasuk skrip nod boleh laku untuk "lukis sekali" dan "lukis berulang".
+description_vi: >-
+  Chạy bot họa sĩ Cubistic lịch sự (tương tác công khai) bằng Cubistic HTTP API (thử thách PoW + /act). Bao gồm các script nút có thể chạy cho "vẽ một lần" và "vẽ theo vòng lặp".
 
 ---
 

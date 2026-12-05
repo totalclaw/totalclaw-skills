@@ -2,6 +2,10 @@
 name: minecraft-monitor
 description: |
   通过使用服务器列表 Ping 协议检查在线状态、玩家数量、延迟和版本信息来监控 Minecraft 服务器。当用户要求检查 Minecraft 服务器状态、监视 Minecraft 服务器、验证服务器是否在线、获取玩家计数或提及 Minecraft 服务器监视时使用。示例服务器包括 corejourney.org。
+description_en: "Monitor Minecraft servers by checking online status, player count, latency and version info using the Server List Ping protocol. Use when the user asks to check Minecraft server status, monitor a Minecraft server, verify a server is online, get player counts, or mentions Minecraft server monitoring. Example servers include corejourney.org."
+description_ar: "مراقبة خوادم Minecraft عبر فحص حالة الاتصال وعدد اللاعبين وزمن الاستجابة ومعلومات الإصدار باستخدام بروتوكول قائمة الخوادم Ping. استخدمها عندما يطلب المستخدم فحص حالة خادم Minecraft أو مراقبة خادم Minecraft أو التحقق من أن الخادم متصل أو الحصول على عدد اللاعبين أو يذكر مراقبة خادم Minecraft. تشمل الخوادم المثالية corejourney.org."
+description_ms: "Pantau pelayan Minecraft dengan menyemak status dalam talian, bilangan pemain, kependaman dan maklumat versi menggunakan protokol Ping senarai pelayan. Digunakan apabila pengguna meminta untuk menyemak status pelayan Minecraft, memantau pelayan Minecraft, mengesahkan sama ada pelayan dalam talian, mendapatkan kiraan pemain atau menyebut pemantauan pelayan Minecraft. Contoh pelayan termasuk corejourney.org."
+description_vi: "Giám sát máy chủ Minecraft bằng cách kiểm tra trạng thái trực tuyến, số lượng người chơi, độ trễ và thông tin phiên bản qua giao thức Ping danh sách máy chủ. Dùng khi người dùng yêu cầu kiểm tra trạng thái máy chủ Minecraft, theo dõi máy chủ Minecraft, xác minh máy chủ có trực tuyến không, lấy số lượng người chơi hoặc nhắc đến giám sát máy chủ Minecraft. Máy chủ ví dụ bao gồm corejourney.org."
 
 ---
 

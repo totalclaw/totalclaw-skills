@@ -2,6 +2,10 @@
 name: "revenue-operations"
 description: |
   分析销售渠道健康状况、收入预测准确性和上市效率指标，以优化 SaaS 收入。在分析销售渠道覆盖范围、预测收入、评估上市绩效、审查销售指标、评估渠道分析、使用 MAPE 跟踪预测准确性、计算 GTM 效率或衡量 SaaS 团队的销售效率和单位经济效益时使用。
+description_en: "Analyze sales pipeline health, revenue forecast accuracy, and go-to-market efficiency metrics to optimize SaaS revenue. Use when analyzing pipeline coverage, forecasting revenue, assessing go-to-market performance, reviewing sales metrics, evaluating pipeline analytics, tracking forecast accuracy with MAPE, calculating GTM efficiency, or measuring sales efficiency and unit economics for SaaS teams."
+description_ar: "تحليل صحة خط أنابيب المبيعات ودقة توقعات الإيرادات ومقاييس كفاءة الذهاب إلى السوق لتحسين إيرادات SaaS. يُستخدم عند تحليل تغطية خط أنابيب المبيعات أو توقع الإيرادات أو تقييم أداء الذهاب إلى السوق أو مراجعة مقاييس المبيعات أو تقييم تحليل خط الأنابيب أو تتبع دقة التوقعات باستخدام MAPE أو حساب كفاءة GTM أو قياس كفاءة المبيعات والاقتصاد الوحدوي لفرق SaaS."
+description_ms: "Analisis kesihatan saluran jualan, ketepatan ramalan hasil dan metrik kecekapan pasaran untuk mengoptimumkan hasil SaaS. Gunakan semasa menganalisis liputan saluran jualan, meramal hasil, menilai prestasi pasaran, menyemak metrik jualan, menilai analisis saluran, menjejak ketepatan ramalan dengan MAPE, mengira kecekapan GTM atau mengukur kecekapan jualan dan ekonomi unit pasukan SaaS."
+description_vi: "Phân tích tình trạng kênh bán hàng, độ chính xác dự báo doanh thu và các chỉ số hiệu quả tiếp cận thị trường để tối ưu hóa doanh thu SaaS. Sử dụng khi phân tích phạm vi bao phủ kênh bán hàng, dự báo doanh thu, đánh giá hiệu suất tiếp cận thị trường, xem xét chỉ số bán hàng, đánh giá phân tích kênh, theo dõi độ chính xác dự báo bằng MAPE, tính toán hiệu quả GTM hoặc đo lường hiệu quả bán hàng và kinh tế đơn vị của đội ngũ SaaS."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: frontend-design
 description: 用于创建美观、现代 UI 的专家前端设计指南。在构建登陆页面、仪表板或任何用户界面时使用。
+description_en: "Expert Front-end design guide for creating beautiful, modern UIs. Use when building landing pages, dashboards, or any user interface."
+description_ar: "خبير دليل تصميم الواجهة الأمامية لإنشاء واجهات مستخدم جميلة وحديثة. يُستخدم عند إنشاء الصفحات المقصودة أو لوحات المعلومات أو أي واجهة مستخدم."
+description_ms: "Panduan reka bentuk frontend Pakar untuk mencipta UI yang cantik dan moden. Gunakan semasa membina halaman log masuk, papan pemuka atau mana-mana antara muka pengguna."
+description_vi: "Hướng dẫn thiết kế frontend Chuyên gia để tạo UI đẹp và hiện đại. Sử dụng khi xây dựng trang đăng nhập, bảng điều khiển hoặc bất kỳ giao diện người dùng nào."
 metadata: {"clawdbot":{"emoji":"🎨"}}
 ---
 

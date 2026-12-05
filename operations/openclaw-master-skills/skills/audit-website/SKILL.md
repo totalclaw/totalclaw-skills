@@ -1,6 +1,10 @@
 ---
 name: audit-website
 description: Audit websites for SEO, performance, security, technical, content, and 15 other issue cateories with 230+ rules using the squirrelscan CLI. Returns LLM-optimized reports with health scores, broken links, meta tag analysis, and actionable recommendations. Use to discover and asses website or webapp issues and health.
+description_zh: "使用 squirrelscan CLI 以 230 多条规则审计网站在 SEO、性能、安全、技术、内容及其他 15 个问题类别方面的问题。返回针对 LLM 优化的报告，包含健康评分、失效链接、元标签分析和可操作建议。用于发现和评估网站或 Web 应用的问题与健康状况。"
+description_ar: "دقّق مواقع الويب في مجالات SEO والأداء والأمان والجوانب التقنية والمحتوى و15 فئة مشكلات أخرى بأكثر من 230 قاعدة باستخدام أداة squirrelscan CLI. يعيد تقارير محسّنة لنماذج اللغة مع درجات صحة وتحليل الروابط المعطلة ووسوم الميتا وتوصيات قابلة للتنفيذ. يُستخدم لاكتشاف وتقييم مشكلات وصحة المواقع أو تطبيقات الويب."
+description_ms: "Audit laman web untuk SEO, prestasi, keselamatan, teknikal, kandungan dan 15 kategori isu lain dengan lebih 230 peraturan menggunakan CLI squirrelscan. Mengembalikan laporan dioptimumkan LLM dengan skor kesihatan, pautan rosak, analisis tag meta dan cadangan boleh diambil tindakan. Gunakan untuk menemui dan menilai isu serta kesihatan laman web atau aplikasi web."
+description_vi: "Kiểm tra website về SEO, hiệu năng, bảo mật, kỹ thuật, nội dung và 15 hạng mục vấn đề khác với hơn 230 quy tắc bằng CLI squirrelscan. Trả về báo cáo tối ưu cho LLM với điểm sức khỏe, liên kết hỏng, phân tích thẻ meta và khuyến nghị có thể hành động. Dùng để phát hiện và đánh giá vấn đề cùng sức khỏe của website hoặc webapp."
 license: See LICENSE file in repository root
 compatibility: Requires squirrel CLI installed and accessible in PATH
 metadata:

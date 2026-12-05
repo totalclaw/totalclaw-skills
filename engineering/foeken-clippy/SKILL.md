@@ -1,6 +1,10 @@
 ---
 name: clippy
 description: 用于日历和电子邮件的 Microsoft 365 / Outlook CLI。在管理 Outlook 日历（查看、创建、更新、删除事件、查找会议时间、回复邀请）、发送/阅读电子邮件或搜索组织中的人员/房间时使用。
+description_en: "Microsoft 365/Outlook CLI for calendar and email. Use when managing your Outlook calendar (view, create, update, delete events, find meeting times, respond to invitations), send/read emails, or search for people/rooms in your organization."
+description_ar: "Microsoft 365/Outlook CLI للتقويم والبريد الإلكتروني. يُستخدم عند إدارة تقويم Outlook الخاص بك (عرض الأحداث أو إنشائها أو تحديثها أو حذفها أو البحث عن أوقات الاجتماعات أو الرد على الدعوات) أو إرسال/قراءة رسائل البريد الإلكتروني أو البحث عن الأشخاص/الغرف في مؤسستك."
+description_ms: "Microsoft 365 / Outlook CLI untuk kalendar dan e-mel. Digunakan semasa mengurus kalendar Outlook (lihat, cipta, kemas kini, padam acara, cari masa mesyuarat, balas jemputan), menghantar/membaca e-mel atau mencari orang/bilik dalam organisasi."
+description_vi: "Microsoft 365 / Outlook CLI dùng cho lịch và email. Sử dụng khi quản lý lịch Outlook (xem, tạo, cập nhật, xóa sự kiện, tìm thời gian họp, trả lời lời mời), gửi/đọc email hoặc tìm kiếm người/phòng trong tổ chức."
 metadata: {"clawdbot":{"requires":{"bins":["clippy"]}}}
 ---
 

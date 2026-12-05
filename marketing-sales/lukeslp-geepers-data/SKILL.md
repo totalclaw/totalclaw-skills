@@ -1,6 +1,10 @@
 ---
 name: geepers-data
 description: 通过单个端点从 17 个权威 API（arXiv、人口普查局、GitHub、NASA、维基百科、PubMed、新闻、天气、金融、FEC 等）获取结构化数据。当您需要来自权威来源的真实数据进行研究、可视化或分析时使用。
+description_en: "Get structured data from 17 authorities (arXiv, Census Bureau, GitHub, NASA, Wikipedia, PubMed, News, Weather, Finance, FEC, etc.) through a single endpoint. Use when you need real data from authoritative sources for research, visualization, or analysis."
+description_ar: "احصل على بيانات منظمة من 17 هيئة (arXiv، Census Bureau، GitHub، NASA، Wikipedia، PubMed، News، Weather، Finance، FEC، وما إلى ذلك) من خلال نقطة نهاية واحدة. استخدمها عندما تحتاج إلى بيانات حقيقية من مصادر موثوقة للبحث أو التصور أو التحليل."
+description_ms: "Dapatkan data berstruktur daripada 17 API berwibawa (arXiv, Biro Banci, GitHub, NASA, Wikipedia, PubMed, berita, cuaca, kewangan, FEC dan lain-lain) melalui satu titik akhir. Gunakan apabila anda memerlukan data sebenar daripada sumber berwibawa untuk penyelidikan, visualisasi atau analisis."
+description_vi: "Lấy dữ liệu có cấu trúc từ 17 API có thẩm quyền (arXiv, Cục Điều tra Dân số, GitHub, NASA, Wikipedia, PubMed, tin tức, thời tiết, tài chính, FEC, v.v.) thông qua một điểm cuối duy nhất. Sử dụng khi bạn cần dữ liệu thực từ các nguồn có thẩm quyền để nghiên cứu, trực quan hóa hoặc phân tích."
 
 ---
 

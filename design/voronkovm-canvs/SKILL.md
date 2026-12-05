@@ -1,6 +1,10 @@
 ---
 name: canvs
 description: 使用 Canvs.io 工具创建和操作协作白板和图表。当用户要求在画布上绘制、图表、草图、线框图或可视化任何内容时使用。
+description_en: "Create and manipulate collaborative whiteboards and diagrams using Canvs.io tools. Used when the user asks to draw, diagram, sketch, wireframe or visualize anything on canvas."
+description_ar: "قم بإنشاء لوحات المعلومات والرسوم البيانية التعاونية ومعالجتها باستخدام أدوات Canvs.io. يُستخدم عندما يطلب المستخدم رسم رسم تخطيطي أو رسم تخطيطي أو رسم تخطيطي أو إطار سلكي أو تصور أي شيء على القماش."
+description_ms: "Cipta dan kendalikan papan putih kolaboratif dan gambar rajah menggunakan alat Canvs.io. Gunakan apabila pengguna meminta untuk melukis, membuat gambar rajah, lakaran, rangka wayar atau menggambarkan apa-apa pada kanvas."
+description_vi: "Sử dụng công cụ Canvs.io để tạo và thao tác bảng trắng cộng tác và sơ đồ. Sử dụng khi người dùng yêu cầu vẽ, lập sơ đồ, phác thảo, wireframe hoặc trực quan hóa bất kỳ nội dung nào trên canvas."
 user-invocable: true
 argument-hint: "[description of what to draw]"
 homepage: https://canvs.io

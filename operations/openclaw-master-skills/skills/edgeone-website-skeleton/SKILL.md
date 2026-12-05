@@ -1,6 +1,10 @@
 ---
 name: 建站骨架 (EdgeOne Pages)
 description: 一句话说需求，AI 生成完整前后端网站并自动部署到 EdgeOne Pages。支持电商栈（Auth/购物车/支付）、AI 栈（SSE 流式对话）、管理后台。触发词：帮我建网站、建一个电商网站、做 AI 客服站、建管理后台、EdgeOne Pages 建站
+description_en: "In a nutshell, AI generates a complete front-end and back-end website and automatically deploys it to EdgeOne Pages. Supports e-commerce stack (Auth/shopping cart/payment), AI stack (SSE streaming Chat), and management backend. Trigger words: Help me build a website, build an e-commerce website, build an AI customer service station, build a management backend, build a website with EdgeOne Pages"
+description_ar: "صِف احتياجك بجملة واحدة، وسيقوم الذكاء الاصطناعي بإنشاء موقع ويب كامل للواجهة الأمامية والخلفية ونشره تلقائيًا على EdgeOne Pages. يدعم مكدس التجارة الإلكترونية (المصادقة/عربة التسوق/الدفع)، ومكدس الذكاء الاصطناعي (محادثة متدفقة عبر SSE)، والواجهة الخلفية للإدارة. كلمات التحفيز: ساعدني في إنشاء موقع ويب، وإنشاء موقع ويب للتجارة الإلكترونية، وإنشاء موقع خدمة عملاء يعمل بالذكاء الاصطناعي، وإنشاء واجهة خلفية للإدارة، وإنشاء موقع ويب باستخدام EdgeOne Pages"
+description_ms: "Nyatakan keperluan dalam satu ayat, AI menjana laman web frontend dan backend lengkap serta menggunakan secara automatik ke EdgeOne Pages. Menyokong stok e-dagang (Auth/troli/pembayaran), stok AI (SSE penstriman Sembang), panel pentadbir. Kata kunci pencetus: bina laman web untuk saya, bina laman web e-dagang, bina laman khidmat pelanggan AI, bina panel pentadbir, bina laman dengan EdgeOne Pages"
+description_vi: "Nêu yêu cầu trong một câu, AI tạo website full-stack hoàn chỉnh và tự động triển khai lên EdgeOne Pages. Hỗ trợ stack thương mại điện tử (Auth/Giỏ hàng/Thanh toán), stack AI (SSE streaming Trò chuyện), trang quản trị. Từ kích hoạt: giúp tôi tạo website, tạo website thương mại điện tử, làm trang CSKH AI, tạo trang quản trị, tạo website với EdgeOne Pages"
 ---
 
 # 建站 Skill — EdgeOne Pages 全栈网站骨架

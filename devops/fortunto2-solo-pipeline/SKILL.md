@@ -1,6 +1,14 @@
 ---
 name: solo-pipeline
 description: 启动自动化多技能管道，将技能链接到一个循环中。当用户说“运行管道”、“自动研究 PRD”、“完整管道”、“研究和验证”、“构建支架”、“循环直到完成”或“链技能”时使用。请勿用于单一技能（直接使用该技能）。
+description_en: >-
+  Start an automated multi-skill pipeline that chains skills into a loop. Used when the user says "run pipeline", "auto-study PRD", "complete pipeline", "study and validation", "build scaffold", "loop until complete", or "chain skills". Do not use for a single skill (use that skill directly).
+description_ar: >-
+  بدء تشغيل خط أنابيب آلي متعدد المهارات، يربط المهارات في حلقة. يُستخدم عندما يقول المستخدم "تشغيل خط الأنابيب"، أو "دراسة تلقائية لـ PRD"، أو "خط أنابيب كامل"، أو "دراسة والتحقق من الصحة"، أو "إنشاء سقالة"، أو "حلقة حتى اكتمال"، أو "سلسلة المهارات". لا تستخدمه لمهارة واحدة (استخدم تلك المهارة مباشرةً).
+description_ms: >-
+  Mulakan saluran berbilang Kemahiran automatik, pautkan Kemahiran ke dalam gelung. Gunakan apabila pengguna berkata "jalankan saluran", "penyelidikan automatik PRD", "saluran penuh", "penyelidikan dan pengesahan", "bina perancah", "gelung sehingga selesai" atau "rantaian Kemahiran". Jangan gunakan untuk Kemahiran tunggal (gunakan Kemahiran itu secara langsung).
+description_vi: >-
+  Khởi động pipeline đa Kỹ năng tự động, liên kết Kỹ năng vào một vòng lặp. Dùng khi người dùng nói "chạy pipeline", "tự động nghiên cứu PRD", "pipeline đầy đủ", "nghiên cứu và xác minh", "xây dựng giàn giáo", "lặp cho đến khi hoàn thành" hoặc "chuỗi Kỹ năng". Không dùng cho một Kỹ năng đơn lẻ (hãy dùng trực tiếp Kỹ năng đó).
 license: MIT
 metadata:
   author: fortunto2

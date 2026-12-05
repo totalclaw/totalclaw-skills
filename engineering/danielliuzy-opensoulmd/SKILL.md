@@ -1,6 +1,10 @@
 ---
 name: opensoulmd
 description: 使用 OpenSOUL.md 注册表中的 SOUL.md 个性文件搜索、召唤并拥有您的特工
+description_en: "Search, summon and own your agents using the SOUL.md personality file in the OpenSOUL.md registry"
+description_ar: "ابحث عن وكلائك واستدعهم وامتلكهم باستخدام ملف الشخصية SOUL.md الموجود في سجل OpenSOUL.md"
+description_ms: "Cari, panggil dan miliki ejen anda menggunakan fail personaliti SOUL.md dalam daftar OpenSOUL.md"
+description_vi: "Tìm kiếm, triệu hồi và sở hữu tác nhân của bạn bằng tệp cá tính SOUL.md trong sổ đăng ký OpenSOUL.md"
 metadata:
   {
     "openclaw": { "requires": { "bins": ["soul"] }, "primaryEnv": null },

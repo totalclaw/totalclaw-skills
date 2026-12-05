@@ -1,6 +1,10 @@
 ---
 name: readme-generator
 description: 通过分析项目结构、框架和代码生成生产质量的 README.md
+description_en: "Generate production-quality README.md by analyzing project structure, framework and code"
+description_ar: "قم بإنشاء README.md بجودة الإنتاج من خلال تحليل هيكل المشروع وإطار العمل والتعليمات البرمجية"
+description_ms: "Dengan menganalisis struktur projek, rangka kerja dan kod, jana README.md berkualiti pengeluaran"
+description_vi: "Tạo README.md chất lượng sản xuất thông qua phân tích cấu trúc dự án, khung và mã"
 version: 1.0.0
 author: Sovereign Skills
 tags: [openclaw, agent-skills, automation, productivity, free, readme, documentation, generator]

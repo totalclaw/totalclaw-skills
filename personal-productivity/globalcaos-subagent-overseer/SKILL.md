@@ -2,6 +2,10 @@
 name: subagent-overseer
 version: 1.1.0
 description: 您产生了 4 个子特工。其中一人于 20 分钟前死亡。你还在等。监督者会监视它们，因此您不必这样做 - 零令牌，纯粹的操作系统级进程检查。没有轮询循环，没有浪费的心跳。
+description_en: "You spawn 4 sub-agents. One of them died 20 minutes ago. You are still waiting. Supervisors monitor them so you don't have to - zero tokens, pure OS-level process checking. No polling loops, no wasted heartbeats."
+description_ar: "أنت تفرخ 4 وكلاء فرعيين. توفي واحد منهم منذ 20 دقيقة. أنت لا تزال تنتظر. يقوم المشرفون بمراقبتها حتى لا تضطر إلى القيام بذلك - صفر رموز مميزة، وفحص كامل للعملية على مستوى نظام التشغيل. لا توجد حلقات اقتراع، ولا نبضات قلب ضائعة."
+description_ms: "Anda telah menjana 4 sub-ejen. Salah seorang daripada mereka mati 20 minit lalu. Anda masih menunggu. Penyelia akan memantau mereka, jadi anda tidak perlu berbuat demikian - sifar token, semakan proses peringkat OS semata-mata. Tiada gelung tinjauan, tiada denyutan jantung yang terbuang."
+description_vi: "Bạn đã tạo 4 tác nhân con. Một trong số đó đã chết 20 phút trước. Bạn vẫn đang chờ. Giám sát viên sẽ theo dõi chúng nên bạn không cần làm vậy - không tốn token, kiểm tra tiến trình thuần ở cấp hệ điều hành. Không vòng lặp thăm dò, không lãng phí nhịp tim."
 metadata:
   openclaw:
     emoji: "👁️"

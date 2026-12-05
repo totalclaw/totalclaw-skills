@@ -1,6 +1,10 @@
 ---
 name: cherry-mcp
 description: HTTP 桥接器使 MCP 服务器保持活动状态并通过 REST 公开它们。专为需要 MCP 工具而没有本机 MCP 支持的 OpenClaw 代理而构建。
+description_en: "The HTTP bridge keeps MCP servers alive and exposes them via REST. Built for OpenClaw agents that require the MCP tools but do not have native MCP support."
+description_ar: "يحافظ الجسر HTTP على خوادم MCP حية ويكشفها عبر REST. مصمم لوكلاء OpenClaw الذين يحتاجون إلى أدوات MCP ولكن ليس لديهم دعم MCP الأصلي."
+description_ms: "Jambatan HTTP memastikan pelayan MCP kekal aktif dan mendedahkannya melalui REST. Dibina khas untuk ejen OpenClaw yang memerlukan alat MCP tanpa sokongan MCP asli."
+description_vi: "Cầu nối HTTP giữ máy chủ MCP hoạt động và công khai chúng qua REST. Được xây dựng cho các tác nhân OpenClaw cần công cụ MCP mà không có hỗ trợ MCP gốc."
 tags: mcp, bridge, rest, api, openclaw, http, tools, automation, stdio
 ---
 

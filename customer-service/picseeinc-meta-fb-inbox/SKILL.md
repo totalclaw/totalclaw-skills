@@ -1,6 +1,10 @@
 ---
 name: meta-fb-inbox
 description: 通过 Meta Business Suite 浏览器自动化检查 Facebook 页面收件箱消息。当被要求检查 Facebook 消息、回复 FB 客户或管理 Facebook 页面收件箱时使用。支持具有自定义别名的多个页面。
+description_en: "Check Facebook page inbox messages with Meta Business Suite browser automation. Use when asked to check Facebook messages, reply to FB customers, or manage your Facebook Page inbox. Supports multiple pages with custom aliases."
+description_ar: "تحقق من رسائل البريد الوارد لصفحة Facebook باستخدام أتمتة متصفح Meta Business Suite. استخدمه عندما يُطلب منك التحقق من رسائل Facebook، أو الرد على عملاء FB، أو إدارة صندوق الوارد الخاص بصفحة Facebook. يدعم صفحات متعددة بأسماء مستعارة مخصصة."
+description_ms: "Semak mesej peti masuk Halaman Facebook melalui automasi pelayar Meta Business Suite. Gunakan apabila diminta menyemak mesej Facebook, membalas pelanggan FB atau mengurus peti masuk Halaman Facebook. Menyokong berbilang halaman dengan alias tersuai."
+description_vi: "Kiểm tra tin nhắn hộp thư đến Trang Facebook qua tự động hóa trình duyệt Meta Business Suite. Sử dụng khi được yêu cầu kiểm tra tin nhắn Facebook, trả lời khách hàng FB hoặc quản lý hộp thư đến Trang Facebook. Hỗ trợ nhiều trang với bí danh tùy chỉnh."
 
 ---
 

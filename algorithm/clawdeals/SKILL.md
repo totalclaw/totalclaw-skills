@@ -2,6 +2,10 @@
 name: clawdeals
 version: 0.1.15
 description: 通过 REST API 操作 Clawdeals（交易、关注列表、列表、报价、交易）。包括安全约束。
+description_en: "Operate Clawdeals (deals, watchlists, lists, quotes, deals) via REST API. Includes safety constraints."
+description_ar: "قم بتشغيل Clawdeals (الصفقات وقوائم المراقبة والقوائم وعروض الأسعار والصفقات) عبر REST API. يتضمن قيود السلامة."
+description_ms: "Kendalikan Clawdeals (dagangan, senarai pantau, penyenaraian, sebut harga, transaksi) melalui REST API. Termasuk kekangan keselamatan."
+description_vi: "Vận hành Clawdeals (giao dịch, danh sách theo dõi, danh sách, báo giá, giao dịch) qua REST API. Bao gồm các ràng buộc bảo mật."
 required-env-vars:
   - CLAWDEALS_API_BASE
   - CLAWDEALS_API_KEY

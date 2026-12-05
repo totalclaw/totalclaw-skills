@@ -1,6 +1,10 @@
 ---
 name: hackmd
 description: 使用 HackMD 文档。在 HackMD 上阅读、创建、更新或删除笔记时使用。支持更改跟踪以检测自上次检查以来的文档修改。支持个人和团队工作空间。
+description_en: "Use HackMD documentation. Use when reading, creating, updating or deleting notes on HackMD. Change tracking is supported to detect document modifications since the last check. Supports individual and team workspaces."
+description_ar: "استخدم وثائق HackMD. يُستخدم عند قراءة الملاحظات أو إنشائها أو تحديثها أو حذفها على HackMD. يتم دعم تتبع التغييرات لاكتشاف تعديلات المستند منذ آخر فحص. يدعم مساحات العمل الفردية والجماعية."
+description_ms: "Gunakan dokumen HackMD. Gunakan semasa membaca, mencipta, mengemas kini atau memadam nota pada HackMD. Menyokong penjejakan perubahan untuk mengesan pengubahsuaian dokumen sejak semakan terakhir. Menyokong ruang kerja peribadi dan pasukan."
+description_vi: "Sử dụng tài liệu HackMD. Sử dụng khi đọc, tạo, cập nhật hoặc xóa ghi chú trên HackMD. Hỗ trợ theo dõi thay đổi để phát hiện sửa đổi tài liệu kể từ lần kiểm tra trước. Hỗ trợ không gian làm việc cá nhân và nhóm."
 metadata:
     {
         "clawdbot":

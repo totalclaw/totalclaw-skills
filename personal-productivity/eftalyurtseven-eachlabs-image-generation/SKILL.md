@@ -2,6 +2,10 @@
 name: eachlabs-image-generation
 description: |
   使用 EachLabs AI 模型根据文本提示生成新图像。支持多种模型系列的文本到图像，包括 Flux、GPT Image、Gemini、Imagen、Seedream 等。当用户想要从文本创建新图像时使用。要编辑现有图像，请参阅eachlabs-image-edit。
+description_en: "Generate new images from text prompts with EachLabs AI models. Supports text-to-image across multiple model families, including Flux, GPT Image, Gemini, Imagen, Seedream, and more. Use when the user wants to create new images from text. To edit existing images, see eachlabs-image-edit."
+description_ar: "استخدم نماذج EachLabs AI لتوليد صور جديدة من أوصاف نصية. يدعم التحويل من نص إلى صورة عبر عدة عائلات نماذج، بما في ذلك Flux وGPT Image و Gemini وImagen وSeedream وغيرها. استخدمه عندما يريد المستخدم إنشاء صورة جديدة من نص. لتحرير صورة موجودة، راجع eachlabs-image-edit."
+description_ms: "Jana imej baharu daripada gesaan teks menggunakan model EachLabs AI. Menyokong teks-ke-imej merentas pelbagai keluarga model, termasuk Flux, GPT Image, Gemini, Imagen, Seedream dan lain-lain. Gunakan apabila pengguna ingin mencipta imej baharu daripada teks. Untuk mengedit imej sedia ada, rujuk eachlabs-image-edit."
+description_vi: "Tạo hình ảnh mới từ lời nhắc văn bản bằng mô hình EachLabs AI. Hỗ trợ văn bản thành hình ảnh với nhiều dòng mô hình, bao gồm Flux, GPT Image, Gemini, Imagen, Seedream, v.v. Dùng khi người dùng muốn tạo hình ảnh mới từ văn bản. Để chỉnh sửa hình ảnh hiện có, hãy xem eachlabs-image-edit."
 metadata:
   author: eachlabs
   version: "1.0"

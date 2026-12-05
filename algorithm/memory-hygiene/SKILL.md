@@ -1,6 +1,10 @@
 ---
 name: memory-hygiene
 description: 审核、清理和优化 Clawdbot 的矢量内存 (LanceDB)。当内存因垃圾而膨胀、令牌使用率因不相关的自动调用或设置内存维护自动化而很高时使用。
+description_en: "Audit, clean, and optimize Clawdbot's vector memory (LanceDB). Use when memory is bloated with garbage, token usage is high due to irrelevant automatic calls, or Settings memory maintenance automation."
+description_ar: "تدقيق وتنظيف وتحسين ذاكرة المتجهات الخاصة بـ Clawdbot (LanceDB). يُستخدم عندما تكون الذاكرة متضخمة بالقمامة، أو يكون استخدام الرمز المميز مرتفعًا بسبب المكالمات التلقائية غير ذات الصلة، أو الإعدادات أتمتة صيانة الذاكرة."
+description_ms: "Semak, bersihkan dan optimumkan memori vektor Clawdbot (LanceDB). Gunakan apabila memori membengkak dengan sampah, penggunaan token tinggi akibat panggilan automatik tidak berkaitan atau automasi penyelenggaraan memori Tetapan."
+description_vi: "Xét duyệt, dọn dẹp và tối ưu bộ nhớ vector (LanceDB) của Clawdbot. Dùng khi bộ nhớ phình to do rác, tỷ lệ dùng token cao do các lần gọi tự động không liên quan hoặc tự động bảo trì bộ nhớ Cài đặt."
 homepage: https://github.com/xdylanbaker/memory-hygiene
 ---
 

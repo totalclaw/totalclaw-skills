@@ -1,6 +1,10 @@
 ---
 name: solar-weather
 description: 监测太阳天气状况，包括地磁风暴、太阳耀斑、极光预报和太阳风数据。使用 NOAA 空间天气预报中心实时数据。
+description_en: "Monitor solar weather conditions, including geomagnetic storms, solar flares, auroral forecasts and solar wind data. Using real-time data from the NOAA Space Weather Prediction Center."
+description_ar: "مراقبة الظروف الجوية الشمسية، بما في ذلك العواصف المغناطيسية الأرضية والتوهجات الشمسية والتنبؤات الشفقية وبيانات الرياح الشمسية. استخدام البيانات في الوقت الحقيقي من مركز التنبؤ بالطقس الفضائي التابع لـ NOAA."
+description_ms: "Pantau keadaan cuaca suria termasuk ribut geomagnet, suar suria, ramalan aurora dan data angin suria. Gunakan data masa nyata Pusat Ramalan Cuaca Angkasa NOAA."
+description_vi: "Theo dõi điều kiện thời tiết mặt trời, bao gồm bão địa từ, bùng phát mặt trời, dự báo cực quang và dữ liệu gió mặt trời. Sử dụng dữ liệu thời gian thực từ Trung tâm Dự báo Thời tiết Không gian NOAA."
 version: 1.0.0
 author: captmarbles
 ---

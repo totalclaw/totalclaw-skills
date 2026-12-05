@@ -2,6 +2,10 @@
 name: token-optimizer
 description: |
   通过智能模型路由、心跳优化、预算跟踪和多提供商回退，减少 OpenClaw 令牌使用和 API 成本。当令牌成本很高、达到 API 速率限制或大规模托管多个代理时使用。包括用于任务分类、使用情况监控和优化的心跳调度的即用型脚本。所有操作仅是本地文件分析 - 没有网络请求，没有代码执行。有关详细信息，请参阅 SECURITY.md。
+description_en: "Reduce OpenClaw token usage and API costs through smart model routing, heartbeat optimization, budget tracking, and multi-provider fallback. Use when token costs are high, API rate limits are hit, or hosting multiple agents at scale. Includes ready-to-use scripts for task classification, usage monitoring, and optimized heartbeat scheduling. All operations are local file analysis only - no network requests, no code execution. See SECURITY.md for details."
+description_ar: "قلل استخدام رموز OpenClaw وتكلفة API عبر توجيه ذكي للنماذج وتحسين النبضات وتتبع الميزانية والرجوع الاحتياطي متعدد المزودين. استخدمه عندما تكون تكاليف الرموز مرتفعة أو تصل إلى حدود معدل API أو تستضيف عدة وكلاء على نطاق واسع. يتضمن سكربتات جاهزة لتصنيف المهام ومراقبة الاستخدام وتحسين جدولة النبضات. جميع العمليات تحليل ملفات محلي فقط - بلا طلبات شبكة وبلا تنفيذ شيفرة. راجع SECURITY.md للتفاصيل."
+description_ms: "Kurangkan penggunaan token OpenClaw dan kos API melalui penghalaan model pintar, pengoptimuman denyutan jantung, penjejakan bajet dan sandaran berbilang pembekal. Gunakan apabila kos token tinggi, had kadar API dicapai atau menghoskan berbilang ejen secara besar-besaran. Termasuk skrip sedia guna untuk pengelasan tugas, pemantauan penggunaan dan penjadualan denyutan jantung yang dioptimumkan. Semua operasi hanyalah analisis fail setempat - tiada permintaan rangkaian, tiada pelaksanaan kod. Lihat SECURITY.md untuk butiran."
+description_vi: "Giảm sử dụng token OpenClaw và chi phí API thông qua định tuyến mô hình thông minh, tối ưu hóa nhịp tim, theo dõi ngân sách và dự phòng đa nhà cung cấp. Sử dụng khi chi phí token cao, đạt giới hạn tốc độ API hoặc lưu trữ nhiều tác nhân quy mô lớn. Bao gồm các tập lệnh sẵn sàng sử dụng để phân loại tác vụ, giám sát sử dụng và lập lịch nhịp tim tối ưu. Tất cả thao tác chỉ là phân tích tệp cục bộ - không có yêu cầu mạng, không thực thi mã. Xem SECURITY.md để biết chi tiết."
 
 ---
 

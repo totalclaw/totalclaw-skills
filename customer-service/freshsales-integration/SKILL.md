@@ -1,6 +1,10 @@
 ---
 name: freshsales
 description: 生鲜销售整合。管理 crm 和销售数据、记录和工作流程。当用户想要与 Freshsales 数据交互时使用。
+description_en: "Fresh food sales integration. Manage crm and sales data, records and Workflow processes. Used when users want to interact with Freshsales data."
+description_ar: "تكامل مبيعات المواد الغذائية الطازجة. إدارة بيانات وسجلات المبيعات وإدارة علاقات العملاء وعمليات سير العمل. يُستخدم عندما يريد المستخدمون التفاعل مع بيانات Freshsales."
+description_ms: "Integrasi jualan segar. Urus data CRM dan jualan, rekod dan proses Aliran Kerja. Digunakan apabila pengguna ingin berinteraksi dengan data Freshsales."
+description_vi: "Tích hợp bán hàng tươi sống. Quản lý dữ liệu crm và bán hàng, ghi chép và quy trình Quy trình. Dùng khi người dùng muốn tương tác với dữ liệu Freshsales."
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

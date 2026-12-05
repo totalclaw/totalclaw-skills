@@ -1,6 +1,10 @@
 ---
 name: ai-notes-ofvideo
 description: 从视频（文档、大纲或图形文本格式）生成人工智能驱动的笔记
+description_en: "Generate AI-powered notes from video (document, outline or graphic text format)"
+description_ar: "إنشاء ملاحظات مدعومة بالذكاء الاصطناعي من الفيديو (مستند أو مخطط تفصيلي أو تنسيق نص رسومي)"
+description_ms: "Jana nota dipacu AI daripada video (dokumen, rangka atau format teks grafik)"
+description_vi: "Tạo ghi chú do AI điều khiển từ video (tài liệu, dàn ý hoặc định dạng văn bản đồ họa)"
 metadata: { "openclaw": { "emoji": "📺", "requires": { "bins": ["python3"], "env":["BAIDU_API_KEY"]},"primaryEnv":"BAIDU_API_KEY" } }
 ---
 

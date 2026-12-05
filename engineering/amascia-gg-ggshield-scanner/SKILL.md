@@ -1,6 +1,10 @@
 ---
 name: ggshield-scanner
 description: 在 500 多种硬编码机密（API 密钥、凭据、令牌）泄漏到 git 之前检测它们。包装 GitGuardian 的 ggshield CLI。
+description_en: "Detect over 500 hardcoded secrets (API keys, credentials, tokens) before they leak into git. Wrap GitGuardian's ggshield CLI."
+description_ar: "اكتشف أكثر من 500 سر مضمن (API مفاتيح وبيانات اعتماد ورموز مميزة) قبل أن تتسرب إلى git. لف ggshield الخاص بـ GitGuardian CLI."
+description_ms: "Kesan lebih 500 rahsia berkod keras (kunci API, kelayakan, token) sebelum ia bocor ke git. Membalut CLI ggshield GitGuardian."
+description_vi: "Phát hiện hơn 500 loại bí mật được mã hóa cứng (khóa API, thông tin xác thực, token) trước khi chúng rò rỉ vào git. Bao bọc ggshield CLI của GitGuardian."
 homepage: https://github.com/GitGuardian/ggshield-skill
 metadata:
   clawdbot:

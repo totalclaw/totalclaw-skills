@@ -1,6 +1,10 @@
 ---
 name: member-manager
 description: "管理組織成員（家人、同事、親戚等）的個人資料、農曆/新曆生日及紀念日，並用 OpenClaw cron 設置自動提醒。Use when: (1) 添加/編輯成員資料, (2) 設置生日或紀念日提醒, (3) 更新農曆對應的新曆日期, (4) 查看即將到來的重要日子, (5) 管理多個組織的成員。NOT for: 一般日程安排（用 calendar skill）。"
+description_en: "Manage profiles, lunar/solar birthdays and anniversaries for organization members (family, colleagues, relatives, etc.), and set up automatic reminders with OpenClaw cron. Use when: (1) adding/editing member profiles, (2) setting birthday or anniversary reminders, (3) updating lunar-to-solar date mappings, (4) viewing upcoming important dates, (5) managing members across multiple organizations. NOT for: general scheduling (use the calendar skill)."
+description_ar: "إدارة الملفات الشخصية لأعضاء المنظمة (العائلة، الزملاء، الأقارب، إلخ) وأعياد الميلاد القمرية/الميلادية والذكرى السنوية، وإعداد تذكيرات تلقائية باستخدام OpenClaw cron. Use when: (1) إضافة/تعديل بيانات عضو، (2) إعداد تذكير بعيد ميلاد أو ذكرى سنوية، (3) تحديث التاريخ الميلادي المقابل للقمرية، (4) عرض الأيام المهمة القادمة، (5) إدارة أعضاء منظمات متعددة. NOT for: الجدولة العامة (استخدم مهارة calendar)."
+description_ms: "Mengurus profil peribadi, hari lahir kalendar lunar/kalendar Masihi dan ulang tahun ahli organisasi (keluarga, rakan sekerja, saudara mara, dll.), serta menetapkan peringatan automatik menggunakan OpenClaw cron. Use when: (1) menambah/mengedit maklumat ahli, (2) menetapkan peringatan hari lahir atau ulang tahun, (3) mengemas kini tarikh Masihi yang sepadan dengan kalendar lunar, (4) melihat hari penting yang akan datang, (5) mengurus ahli dalam berbilang organisasi. NOT for: penjadualan umum (guna calendar skill)."
+description_vi: "Quản lý hồ sơ cá nhân của thành viên tổ chức (gia đình, đồng nghiệp, họ hàng, v.v.), sinh nhật âm lịch/dương lịch và ngày kỷ niệm, đồng thời đặt nhắc nhở tự động bằng OpenClaw cron. Use when: (1) thêm/chỉnh sửa hồ sơ thành viên, (2) đặt nhắc nhở sinh nhật hoặc ngày kỷ niệm, (3) cập nhật ngày dương lịch tương ứng âm lịch, (4) xem những ngày quan trọng sắp tới, (5) quản lý thành viên của nhiều tổ chức. NOT for: lên lịch thông thường (dùng calendar skill)."
 version: 1.0.1
 license: MIT-0
 env:

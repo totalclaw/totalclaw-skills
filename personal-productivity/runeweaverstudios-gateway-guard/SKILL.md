@@ -2,6 +2,14 @@
 name: gateway-guard
 displayName: Gateway Guard
 description: 确保OpenClaw网关身份验证一致性，并在网关日志中出现运行错误（未处理的停止原因：错误）时自动提示“继续”。在检查或修复网关令牌/密码不匹配、device_token_mismatch 错误时或在委托给子代理之前使用。
+description_en: >-
+  Ensures OpenClaw gateway authentication consistency and automatically prompts "Continue" when a running error (Unhandled Stop Reason: Error) occurs in the gateway log. Used when checking or fixing gateway token/password mismatch, device_token_mismatch errors, or before delegating to a subagent.
+description_ar: >-
+  يضمن اتساق مصادقة البوابة OpenClaw ويطالبك تلقائيًا بـ "المتابعة" عند حدوث خطأ قيد التشغيل (سبب التوقف غير المعالج: خطأ) في سجل البوابة. يتم استخدامه عند التحقق من أو إصلاح عدم تطابق الرمز المميز للبوابة/كلمة المرور، أو أخطاء Device_token_mismatch، أو قبل التفويض إلى وكيل فرعي.
+description_ms: >-
+  Pastikan konsistensi pengesahan identiti gateway OpenClaw, dan apabila ralat masa jalan muncul dalam log gateway (sebab berhenti tidak dikendalikan: ralat), beri petunjuk automatik "teruskan". Guna semasa menyemak atau membaiki ketidakpadanan token/kata laluan gateway, ralat device_token_mismatch, atau sebelum menyerahkan kepada sub-ejen.
+description_vi: >-
+  Đảm bảo tính nhất quán xác thực danh tính OpenClaw gateway, và tự động nhắc "Tiếp tục" khi nhật ký gateway xuất hiện lỗi chạy (lý do dừng chưa xử lý: lỗi). Dùng khi kiểm tra hoặc sửa lỗi không khớp token/mật khẩu gateway, lỗi device_token_mismatch, hoặc trước khi ủy thác cho tác nhân con.
 
 ---
 

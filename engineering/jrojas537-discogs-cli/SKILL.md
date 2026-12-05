@@ -1,6 +1,10 @@
 ---
 name: discogs-cli
 description: 一项 OpenClaw 技能，用于管理 Discogs 上用户的黑胶唱片收藏。
+description_en: "An item OpenClaw Skill, used to manage a user's vinyl collection on Discogs."
+description_ar: "عنصر OpenClaw مهارة، يُستخدم لإدارة مجموعة الفينيل الخاصة بالمستخدم على Discogs."
+description_ms: "Satu OpenClaw Kemahiran untuk mengurus koleksi vinil pengguna di Discogs."
+description_vi: "Một OpenClaw Kỹ năng dùng để quản lý bộ sưu tập đĩa than của người dùng trên Discogs."
 metadata: {"clawdbot":{"emoji":"Vinyl","requires":{"bins":["go"]}}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: ClawGateSecure
 description: 适用于 LLM 代理的高级安全协议，重点关注提示注入缓解、代码审计和数据泄露预防。
+description_en: "Advanced security protocols for LLM agents, focusing on tip injection mitigation, code auditing, and data leakage prevention."
+description_ar: "بروتوكولات الأمان المتقدمة لوكلاء LLM، مع التركيز على التخفيف من حدة حقن النصائح، وتدقيق التعليمات البرمجية، ومنع تسرب البيانات."
+description_ms: "Protokol keselamatan lanjutan untuk ejen LLM, memfokuskan pada pengurangan suntikan gesaan, audit kod dan pencegahan kebocoran data."
+description_vi: "Giao thức bảo mật nâng cao cho tác nhân LLM, tập trung vào giảm thiểu tiêm nhắc nhở, kiểm tra mã và phòng ngừa rò rỉ dữ liệu."
 user-invocable: true
 version: 3.1.0
 author: Javier Vargas Ruiz

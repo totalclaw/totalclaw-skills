@@ -1,6 +1,10 @@
 ---
 name: confluence
 description: 使用 confluence-cli 搜索和管理 Confluence 页面和空间。阅读文档、创建页面和导航空间。
+description_en: "Use confluence-cli to search and manage Confluence pages and spaces. Read documents, create pages and navigate spaces."
+description_ar: "استخدم confluence-cli للبحث في صفحات ومساحات Confluence وإدارتها. قراءة المستندات وإنشاء الصفحات والتنقل في المساحات."
+description_ms: "Gunakan confluence-cli untuk mencari dan mengurus halaman dan ruang Confluence. Baca dokumentasi, cipta halaman dan navigasi ruang."
+description_vi: "Sử dụng confluence-cli để tìm kiếm và quản lý các trang và không gian Confluence. Đọc tài liệu, tạo trang và điều hướng không gian."
 homepage: https://github.com/pchuri/confluence-cli
 metadata: {"clawdbot":{"emoji":"📄","primaryEnv":"CONFLUENCE_TOKEN","requires":{"bins":["confluence"],"env":["CONFLUENCE_TOKEN"]},"install":[{"id":"npm","kind":"node","package":"confluence-cli","bins":["confluence"],"label":"Install confluence-cli (npm)"}]}}
 ---

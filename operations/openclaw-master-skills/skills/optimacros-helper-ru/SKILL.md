@@ -1,6 +1,10 @@
 ---
 name: optimacros
 description: "Помощь с Optimacros: синтаксис формул, проектирование модели, выбор между справочниками/свойствами/кубами, работа с версиями и временем, DCA, UAM/МДП, Workflow, доступы, скрипты и практические паттерны моделирования. Использовать, когда пользователь просит помочь с формулами Optimacros, архитектурой модели, мультикубами, справочниками, доступами, блокировками, скриптами или разбором ошибок в OM."
+description_zh: "Optimacros 帮助：公式语法、模型设计、在目录/属性/多维数据集之间选择、版本与时间处理、DCA、UAM/МДП、Workflow、访问权限、脚本以及实用的建模模式。当用户请求帮助处理 Optimacros 公式、模型架构、多立方体、目录、访问权限、锁定、脚本或排查 OM 中的错误时使用。"
+description_ar: "المساعدة في Optimacros: صياغة الصيغ، وتصميم النماذج، والاختيار بين الأدلة/الخصائص/المكعبات، والتعامل مع الإصدارات والزمن، وDCA، وUAM/МДП، وWorkflow، والصلاحيات، والسكربتات وأنماط النمذجة العملية. يُستخدم عندما يطلب المستخدم المساعدة في صيغ Optimacros أو بنية النموذج أو المكعبات المتعددة أو الأدلة أو الصلاحيات أو الأقفال أو السكربتات أو تحليل الأخطاء في OM."
+description_ms: "Bantuan dengan Optimacros: sintaks formula, reka bentuk model, pilihan antara direktori/sifat/kubus, bekerja dengan versi dan masa, DCA, UAM/MDP, Workflow, akses, skrip dan corak pemodelan praktikal. Gunakan apabila pengguna meminta bantuan dengan formula Optimacros, seni bina model, berbilang kubus, direktori, akses, kunci, skrip atau analisis ralat dalam OM."
+description_vi: "Trợ giúp về Optimacros: cú pháp công thức, thiết kế mô hình, lựa chọn giữa danh mục/thuộc tính/khối, làm việc với phiên bản và thời gian, DCA, UAM/MDP, Workflow, quyền truy cập, script và các mẫu mô hình thực tiễn. Dùng khi người dùng yêu cầu trợ giúp về công thức Optimacros, kiến trúc mô hình, đa khối, danh mục, quyền truy cập, khóa, script hoặc phân tích lỗi trong OM."
 ---
 
 # Optimacros

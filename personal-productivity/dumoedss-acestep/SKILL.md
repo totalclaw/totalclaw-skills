@@ -1,6 +1,10 @@
 ---
 name: acestep
 description: 使用 ACE-Step API 生成音乐、编辑歌曲和重新混音音乐。支持文本转音乐、歌词生成、音频延续和音频重画。当用户提到生成音乐、创作歌曲、音乐制作、混音或音频延续时，请使用此技能。
+description_en: "Generate music, edit songs, and remix music with ACE-Step API. Supports text-to-music, lyrics generation, audio continuation and audio redrawing. Use this Skill when the user refers to generating music, composing songs, music production, mixing, or audio continuations."
+description_ar: "قم بإنشاء الموسيقى وتحرير الأغاني وإعادة مزج الموسيقى باستخدام ACE-Step API. يدعم تحويل النص إلى موسيقى وتوليد كلمات الأغاني واستمرار الصوت وإعادة رسم الصوت. استخدم هذا مهارة عندما يشير المستخدم إلى إنشاء الموسيقى أو تأليف الأغاني أو إنتاج الموسيقى أو المزج أو استمرار الصوت."
+description_ms: "Jana muzik, sunting lagu dan remix muzik menggunakan ACE-Step. Menyokong teks-ke-muzik, penjanaan lirik, sambungan audio dan lukisan semula audio. Gunakan alat ini apabila pengguna menyebut penjanaan muzik, penciptaan lagu, penghasilan muzik, remix atau sambungan audio."
+description_vi: "Tạo nhạc, chỉnh sửa bài hát và remix nhạc bằng ACE-Step. Hỗ trợ chuyển văn bản thành nhạc, tạo lời bài hát, tiếp nối âm thanh và vẽ lại âm thanh. Sử dụng công cụ này khi người dùng đề cập đến việc tạo nhạc, sáng tác bài hát, sản xuất nhạc, remix hoặc tiếp nối âm thanh."
 allowed-tools: Read, Write, Bash, Skill
 ---
 

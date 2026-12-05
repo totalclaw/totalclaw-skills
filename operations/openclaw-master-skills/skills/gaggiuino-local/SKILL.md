@@ -1,6 +1,10 @@
 ---
 name: gaggiuino-local
 description: Gaggiuino analytical skill for machine control, shot expression analysis, and high-performance visualization. It interprets shot data through profile intent and generates unified static/animated graphs or synchronized video overlays.
+description_zh: "Gaggiuino分析技能，用于机器控制、萃取表达分析和高性能可视化。它通过配置意图解读萃取数据，并生成统一的静态/动画图表或同步视频叠加层。"
+description_ar: "مهارة Gaggiuino التحليلية للتحكم في الآلة وتحليل استخلاص القهوة والتصور عالي الأداء. تفسر بيانات الاستخلاص عبر نية الملف التعريفي وتولّد رسومًا بيانية موحدة ثابتة/متحركة أو تراكيب فيديو متزامنة."
+description_ms: "Kemahiran analitik Gaggiuino untuk kawalan mesin, analisis ekspresi shot dan visualisasi berprestasi tinggi. Ia mentafsir data shot melalui niat profil dan menjana graf statik/animasi bersatu atau tindanan video yang disegerakkan."
+description_vi: "Skill phân tích Gaggiuino cho điều khiển máy, phân tích biểu đạt shot và trực quan hóa hiệu năng cao. Diễn giải dữ liệu shot qua ý định profile và tạo đồ thị tĩnh/động thống nhất hoặc lớp phủ video đồng bộ."
 metadata: { "openclaw": { "requires": { "bins": ["curl", "python3", "mktemp", "ffmpeg"] } } }
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: lightning-security-module
 description: 设置一个 lnd 远程签名者容器，该容器与代理分开保存私钥。为仅监视的 litd 节点导出凭证包（帐户 JSON、TLS 证书、管理杏仁饼）。 Docker 容器优先，本机后备。在对来自 AI 代理的私钥材料进行防火墙处理时使用。
+description_en: "Set up an lnd remote signer container that holds private keys separate from the agent. Export the credentials package (account JSON, TLS certificate, admin macaroons) for monitoring-only litd nodes. Docker containers take priority, local fallback. Used when firewalling private key material from the AI ​​agent."
+description_ar: "الإعدادات حاوية الموقع عن بعد التي تحتوي على مفاتيح خاصة منفصلة عن الوكيل. قم بتصدير حزمة بيانات الاعتماد (الحساب JSON، شهادة TLS، معكرونات المسؤول) للعقد المضاءة للمراقبة فقط. تأخذ حاويات Docker الأولوية، والنسخ الاحتياطي المحلي. يُستخدم عند عمل جدار الحماية لمواد المفتاح الخاص من وكيل الذكاء الاصطناعي."
+description_ms: "Tetapan bekas penandatangan jauh lnd yang menyimpan kunci peribadi secara berasingan daripada ejen. Eksport pakej kelayakan untuk nod litd pemantauan sahaja (akaun JSON, sijil TLS, makarun admin). Bekas Docker diutamakan, sandaran asli. Gunakan semasa menyekat bahan kunci peribadi daripada ejen AI."
+description_vi: "Cài đặt một vùng chứa trình ký từ xa lnd, vùng chứa này lưu khóa riêng tách biệt với tác nhân. Xuất gói thông tin xác thực (tài khoản JSON, chứng chỉ TLS, macaroon quản trị) cho nút litd chỉ giám sát. Ưu tiên vùng chứa Docker, dự phòng cục bộ. Dùng khi tường lửa bảo vệ tài liệu khóa riêng khỏi tác nhân AI."
 
 ---
 

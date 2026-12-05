@@ -2,6 +2,14 @@
 name: osint-investigator
 description: |
   深度 OSINT（开源情报）调查。当用户想要使用公开信息来研究、查找或调查任何人、地点、组织、用户名、域名、IP 地址、电话号码、图像、车辆或物体时使用。触发诸如“查找信息”、“调查”、“查找”、“是谁”、“追踪这个”、“深入”、“开源情报搜索”、“背景检查”等短语或任何收集有关目标的开源情报的请求。跨网络搜索、社交媒体、DNS/WHOIS、图像搜索、地图、公共记录等进行深度多源分析，返回结构化情报报告。
+description_en: >-
+  Deep OSINT (open-source intelligence) investigation. Use when the user wants to research, find, or investigate any person, place, organization, username, domain, IP address, phone number, image, vehicle, or object using public information. Triggers phrases like "find information", "investigate", "look up", "who is", "track this", "deep dive", "OSINT search", "background check", or any request to gather open-source intelligence about a target. Performs deep multi-source analysis across web search, social media, DNS/WHOIS, image search, maps, public records, and more, returning a structured intelligence report.
+description_ar: >-
+  تحقيق معمّق في OSINT (الاستخبارات مفتوحة المصدر). يُستخدم عندما يريد المستخدم استخدام معلومات عامة للبحث عن أو إيجاد أو التحقيق في أي شخص أو مكان أو منظمة أو اسم مستخدم أو نطاق أو عنوان IP أو رقم هاتف أو صورة أو مركبة أو جسم. يُفعّل بعبارات مثل "ابحث عن معلومات"، "حقّق"، "ابحث"، "من هو"، "تتبّع هذا"، "تعمّق"، "بحث OSINT"، "فحص خلفية"، أو أي طلب لجمع استخبارات مفتوحة المصدر عن هدف. يُجري تحليلاً معمّقاً متعدد المصادر عبر البحث على الويب ووسائل التواصل وDNS/WHOIS والبحث بالصور والخرائط والسجلات العامة، ويعيد تقرير استخبارات منظّم.
+description_ms: >-
+  Siasatan OSINT (risikan sumber terbuka) mendalam. Digunakan apabila pengguna ingin menggunakan maklumat awam untuk menyelidik, mencari atau menyiasat mana-mana orang, tempat, organisasi, nama pengguna, domain, alamat IP, nombor telefon, imej, kenderaan atau objek. Mencetuskan frasa seperti "cari maklumat", "siasat", "cari", "siapa dia", "jejaki ini", "mendalam", "carian risikan sumber terbuka", "semakan latar belakang" atau sebarang permintaan untuk mengumpul risikan sumber terbuka tentang sasaran. Analisis pelbagai sumber yang mendalam merentas carian web, media sosial, DNS/WHOIS, carian imej, peta, rekod awam dan lain-lain, serta mengembalikan laporan risikan berstruktur.
+description_vi: >-
+  Điều tra OSINT (tình báo nguồn mở) chuyên sâu. Dùng khi người dùng muốn dùng thông tin công khai để nghiên cứu, tìm kiếm hoặc điều tra bất kỳ người, địa điểm, tổ chức, tên người dùng, tên miền, địa chỉ IP, số điện thoại, hình ảnh, phương tiện hoặc vật thể nào. Kích hoạt bởi các cụm từ như "tìm thông tin", "điều tra", "tìm", "là ai", "theo dõi cái này", "chuyên sâu", "tìm kiếm tình báo nguồn mở", "kiểm tra lý lịch" hoặc bất kỳ yêu cầu thu thập tình báo nguồn mở về mục tiêu. Phân tích đa nguồn chuyên sâu trên tìm kiếm web, mạng xã hội, DNS/WHOIS, tìm kiếm hình ảnh, bản đồ, hồ sơ công khai, trả về báo cáo tình báo có cấu trúc.
 
 ---
 

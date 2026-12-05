@@ -1,6 +1,10 @@
 ---
 name: claude-code-launcher
 description: 在启用远程控制的新终端窗口中启动 Claude Code。在打开项目进行交互式编码会话时使用，您需要从多个设备访问和控制 Claude。处理终端自动化、项目导航、克劳德代码启动、远程控制激活、用户提示和屏幕截图。支持错误恢复并记录所有操作。
+description_en: "Start Claude Code in a new terminal window with remote control enabled. Use when opening a project for interactive coding Session and you need to access and control Claude from multiple devices. Handled terminal automation, project navigation, Cloud Code launch, remote control activation, user prompts and screenshots. Supports error recovery and logs all operations."
+description_ar: "ابدأ تشغيل Claude Code في نافذة طرفية جديدة مع تمكين التحكم عن بعد. يُستخدم عند فتح مشروع لجلسة ترميز تفاعلية وتحتاج إلى الوصول إلى Claude والتحكم فيه من أجهزة متعددة. يتعامل مع أتمتة الطرفية، والتنقل في المشروع، وتشغيل Claude Code، وتنشيط التحكم عن بعد، ومطالبات المستخدم ولقطات الشاشة. يدعم استرداد الأخطاء ويسجل جميع العمليات."
+description_ms: "Lancarkan Claude Code dalam tetingkap terminal baharu dengan kawalan jauh didayakan. Gunakan apabila membuka projek untuk pengekodan interaktif Sesi dan anda perlu mengakses serta mengawal Claude daripada berbilang peranti. Mengendalikan automasi terminal, navigasi projek, pelancaran Claude Code, pengaktifan kawalan jauh, gesaan pengguna dan tangkapan skrin. Menyokong pemulihan ralat dan merekod semua operasi."
+description_vi: "Khởi chạy Claude Code trong cửa sổ terminal mới có bật điều khiển từ xa. Dùng khi mở dự án để viết mã tương tác Phiên, bạn cần truy cập và điều khiển Claude từ nhiều thiết bị. Xử lý tự động hóa terminal, điều hướng dự án, khởi chạy Claude Code, kích hoạt điều khiển từ xa, nhắc người dùng và chụp màn hình. Hỗ trợ khôi phục lỗi và ghi lại mọi thao tác."
 
 ---
 

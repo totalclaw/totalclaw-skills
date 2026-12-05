@@ -2,6 +2,14 @@
 name: ci-whisperer
 description: |
   分析 GitHub Actions 故障并提出修复建议。当用户共享失败的 GitHub Actions 运行 URL/id、说“CI 失败”、询问“为什么此工作流程失败”、想要汇总日志、想要最小程度的修复或想要自动 PR 来解决故障时使用。使用 GitHub CLI (`gh`) 和 GitHub API 安全地获取运行元数据/日志，并生成简明的根本原因 + 后续步骤报告。
+description_en: >-
+  Analyze GitHub Actions failures and suggest fixes. Use when the user shares a failed GitHub Actions run URL/id, says "CI failed", asks "why did this workflow fail", wants logs summarized, wants a minimal fix, or wants an automated PR to resolve the failure. Use GitHub CLI (`gh`) and GitHub API to safely fetch run metadata/logs and produce a concise root cause + next steps report.
+description_ar: >-
+  حلّل أعطال GitHub Actions واقترح إصلاحات. استخدمه عندما يشارك المستخدم URL/id لتشغيل GitHub Actions فاشل، أو يقول "فشل CI"، أو يسأل "لماذا فشل سير العمل هذا"، أو يريد تلخيص السجلات، أو يريد إصلاحًا بأدنى حد، أو يريد PR تلقائيًا لإصلاح العطل. استخدم GitHub CLI (`gh`) و GitHub API لجلب بيانات/سجلات التشغيل بأمان، وإنشاء تقرير موجز بالسبب الجذري + الخطوات التالية.
+description_ms: >-
+  Analisis kegagalan GitHub Actions dan cadangkan pembaikan. Digunakan apabila pengguna berkongsi URL/id jalankan GitHub Actions yang gagal, berkata "CI gagal", bertanya "mengapa aliran kerja ini gagal", mahu ringkasan log, mahu pembaikan minimum atau mahu PR automatik untuk menyelesaikan kegagalan. Gunakan GitHub CLI (`gh`) dan GitHub API untuk mendapatkan metadata/log jalankan dengan selamat, dan jana laporan punca utama + langkah seterusnya yang ringkas.
+description_vi: >-
+  Phân tích lỗi GitHub Actions và đề xuất sửa chữa. Dùng khi người dùng chia sẻ lần chạy GitHub Actions thất bại URL/id, nói "CI thất bại", hỏi "vì sao quy trình Quy trình này thất bại", muốn tổng hợp log, muốn sửa tối thiểu hoặc muốn PR tự động để khắc phục. Dùng GitHub CLI (`gh`) và GitHub API để lấy siêu dữ liệu/log lần chạy an toàn, và tạo báo cáo nguyên nhân gốc + bước tiếp theo ngắn gọn.
 
 ---
 

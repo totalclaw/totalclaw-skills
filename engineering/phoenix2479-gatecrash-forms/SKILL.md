@@ -1,6 +1,10 @@
 ---
 name: gatecrash-forms
 description: 具有 BYOK 理念的 CLI 优先表单生成器。从 JSON 模式生成漂亮的 HTML 表单，通过您自己的 SMTP 服务器处理提交，在本地存储响应。基米爪本地人。我们撞毁大门，我们不会建造新的大门。
+description_en: "CLI Priority form builder with BYOK philosophy. Generate beautiful HTML forms from JSON schema, handle submissions via your own SMTP server, store responses locally. A native of Kimipaw. We knock down gates, we don’t build new gates."
+description_ar: "CLI منشئ النماذج ذات الأولوية مع فلسفة BYOK. أنشئ نماذج HTML جميلة من مخطط JSON، وتعامل مع عمليات الإرسال عبر خادم SMTP الخاص بك، وقم بتخزين الاستجابات محليًا. مواطن من كيميباو. نحن نهدم البوابات، ولا نبني بوابات جديدة."
+description_ms: "Pembina borang utama CLI dengan falsafah BYOK. Jana borang HTML yang cantik daripada mod JSON, proses penghantaran melalui pelayan SMTP anda sendiri, simpan respons secara setempat. Penduduk asli Kimi Claw. Kami merempuh pintu, kami tidak membina pintu baharu."
+description_vi: "Trình tạo biểu mẫu ưu tiên CLI với triết lý BYOK. Tạo biểu mẫu HTML đẹp từ mẫu JSON, xử lý gửi qua máy chủ SMTP của riêng bạn, lưu trữ phản hồi cục bộ. Người bản địa Kimi Claw. Chúng tôi phá cổng, chúng tôi không xây cổng mới."
 metadata:
   {
     "openclaw":

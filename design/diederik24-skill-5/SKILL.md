@@ -1,6 +1,10 @@
 ---
 name: video-generator
 description: 使用 Remotion 的 AI 视频制作工作流程。在创建视频、短片、广告或动态图形时使用。根据制作宣传视频、产品演示、社交媒体视频、动画解说或任何程序化视频内容的请求而触发。生成精美的动态图形，而不是幻灯片。
+description_en: "AI video production Workflow process using Remotion. Use when creating videos, clips, ads, or motion graphics. Triggered by requests to create promotional videos, product demos, social media videos, animated explainers, or any programmatic video content. Generate beautiful motion graphics instead of slideshows."
+description_ar: "سير عمل إنتاج الفيديو بالذكاء الاصطناعي باستخدام Remotion. يُستخدم عند إنشاء مقاطع فيديو أو مقاطع أو إعلانات أو رسومات متحركة. يتم تشغيلها من خلال طلبات إنشاء مقاطع فيديو ترويجية أو عروض توضيحية للمنتجات أو مقاطع فيديو على وسائل التواصل الاجتماعي أو شروحات متحركة أو أي محتوى فيديو برمجي. قم بإنشاء رسومات متحركة جميلة بدلاً من عروض الشرائح."
+description_ms: "Aliran Kerja penghasilan video AI menggunakan Remotion. Gunakan semasa mencipta video, filem pendek, iklan atau grafik bergerak. Dicetuskan oleh permintaan untuk menghasilkan video promosi, demo produk, video media sosial, penjelasan animasi atau sebarang kandungan video berprogram. Hasilkan grafik bergerak yang cantik, bukan slaid."
+description_vi: "Quy trình trình sản xuất video AI của Remotion. Dùng khi tạo video, clip ngắn, quảng cáo hoặc đồ họa chuyển động. Kích hoạt theo yêu cầu sản xuất video quảng cáo, bản demo sản phẩm, video mạng xã hội, giải thích hoạt hình hoặc bất kỳ nội dung video lập trình nào. Tạo đồ họa chuyển động tinh xảo, không phải trình chiếu."
 
 ---
 

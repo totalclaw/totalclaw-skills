@@ -3,6 +3,10 @@ name: meegle-api
 description: |
   Meegle Open API 技能（索引）。阅读您需要的特定技能。顺序：凭证、用户、空间、工作项、设置、注释、视图和测量。
   当所需的凭据（例如 user_key、project_key）丢失时，提醒用户需要哪些凭据以及在哪里获取它们（请参阅 meegle-api-credentials）；不只是报告错误。
+description_en: "Meegle Open API skill (index). Read the specific skill you need. Order: credentials, users, spaces, work items, settings, comments, views, and measurements. When required credentials (e.g., user_key, project_key) are missing, remind the user which credentials are needed and where to get them (see meegle-api-credentials); don't just report an error."
+description_ar: "مهارة Meegle Open API (الفهرس). اقرأ المهارة المحددة التي تحتاجها. الترتيب: بيانات الاعتماد، المستخدم، المساحة، عناصر العمل، الإعدادات، التعليقات، العروض والقياس. عندما تكون بيانات الاعتماد المطلوبة (مثل user_key وproject_key) مفقودة، ذكّر المستخدم ببيانات الاعتماد المطلوبة وأين يحصل عليها (راجع meegle-api-credentials)؛ لا تكتفِ بالإبلاغ عن خطأ."
+description_ms: "Meegle Open API Kemahiran (indeks). Baca Kemahiran tertentu yang anda perlukan. Urutan: kelayakan, pengguna, ruang, item kerja, Tetapan, komen, paparan dan ukuran. Apabila kelayakan yang diperlukan (contohnya user_key, project_key) tiada, ingatkan pengguna kelayakan apa yang diperlukan dan di mana untuk mendapatkannya (rujuk meegle-api-credentials); jangan hanya laporkan ralat."
+description_vi: "Meegle Open API Kỹ năng (chỉ mục). Đọc Kỹ năng cụ thể mà bạn cần. Thứ tự: thông tin xác thực, người dùng, không gian, hạng mục công việc, Cài đặt, chú thích, chế độ xem và đo lường. Khi thiếu thông tin xác thực cần thiết (ví dụ user_key, project_key), hãy nhắc người dùng cần những thông tin nào và lấy chúng ở đâu (xem meegle-api-credentials); đừng chỉ báo lỗi."
 metadata:
   openclaw: {}
 ---

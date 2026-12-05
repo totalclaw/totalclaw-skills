@@ -1,6 +1,10 @@
 ---
 name: "google-workspace-cli"
 description: "Google Workspace administration via the gws CLI. Install, authenticate, and automate Gmail, Drive, Sheets, Calendar, Docs, Chat, and Tasks. Run security audits, execute 43 built-in recipes, and use 10 persona bundles. Use for Google Workspace admin, gws CLI setup, Gmail automation, Drive management, or Calendar scheduling."
+description_zh: "通过gws CLI进行Google Workspace管理。安装、认证并自动化Gmail、Drive、Sheets、Calendar、Docs、Chat和Tasks。运行安全审计、执行43个内置配方，并使用10个人设包。适用于Google Workspace管理、gws CLI设置、Gmail自动化、Drive管理或Calendar日程安排。"
+description_ar: "إدارة Google Workspace عبر واجهة سطر الأوامر gws. التثبيت والمصادقة وأتمتة Gmail وDrive وSheets وCalendar وDocs وChat وTasks. تشغيل تدقيقات الأمان، وتنفيذ 43 وصفة مدمجة، واستخدام 10 حزم شخصيات. يُستخدم لإدارة Google Workspace، أو إعداد gws CLI، أو أتمتة Gmail، أو إدارة Drive، أو جدولة Calendar."
+description_ms: "Pentadbiran Google Workspace melalui CLI gws. Pasang, sahkan, dan automasikan Gmail, Drive, Sheets, Calendar, Docs, Chat, dan Tasks. Jalankan audit keselamatan, laksanakan 43 resipi terbina dalam, dan gunakan 10 berkas persona. Digunakan untuk pentadbir Google Workspace, persediaan CLI gws, automasi Gmail, pengurusan Drive, atau penjadualan Calendar."
+description_vi: "Quản trị Google Workspace qua gws CLI. Cài đặt, xác thực và tự động hóa Gmail, Drive, Sheets, Calendar, Docs, Chat và Tasks. Chạy kiểm tra bảo mật, thực thi 43 công thức có sẵn và dùng 10 gói persona. Dùng cho quản trị Google Workspace, thiết lập gws CLI, tự động hóa Gmail, quản lý Drive hoặc lên lịch Calendar."
 ---
 
 # Google Workspace CLI

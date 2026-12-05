@@ -2,6 +2,14 @@
 name: powerdrill-data-analysis
 description: |
   当用户想要使用 Powerdrill 分析、探索、可视化或查询数据时，应该使用此技能。涵盖列出、创建和删除数据集；上传本地文件作为数据源；创建分析会话；运行自然语言数据分析查询；并检索图表、表格和见解。触发诸如“分析我的数据”、“查询我的数据集”、“上传此文件进行分析”、“列出我的数据集”、“创建数据集”、“可视化销售趋势”、“继续我之前的分析”、“删除此数据集”或任何提及 Powerdrill 的数据探索任务等请求。
+description_en: >-
+  This skill should be used when the user wants to analyze, explore, visualize, or query data with Powerdrill. Covers listing, creating, and deleting datasets; uploading local files as data sources; creating analysis sessions; running natural language data analysis queries; and retrieving charts, tables, and insights. Triggers on requests such as "analyze my data", "query my dataset", "upload this file for analysis", "list my datasets", "create a dataset", "visualize sales trends", "continue my previous analysis", "delete this dataset", or any data exploration task mentioning Powerdrill.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يريد المستخدم تحليل البيانات أو استكشافها أو تصورها أو الاستعلام عنها باستخدام Powerdrill. تغطي إدراج مجموعات البيانات وإنشاءها وحذفها؛ رفع الملفات المحلية كمصادر بيانات؛ إنشاء جلسات تحليل؛ تشغيل استعلامات تحليل البيانات باللغة الطبيعية؛ واسترداد المخططات والجداول والرؤى. تُفعَّل عند طلبات مثل "حلّل بياناتي" أو "استعلم عن مجموعة بياناتي" أو "ارفع هذا الملف للتحليل" أو "اعرض مجموعات بياناتي" أو "أنشئ مجموعة بيانات" أو "تصوّر اتجاهات المبيعات" أو "تابع تحليلي السابق" أو "احذف مجموعة البيانات هذه" أو أي مهمة استكشاف بيانات تذكر Powerdrill.
+description_ms: >-
+  Apabila pengguna ingin menganalisis, meneroka, menggambarkan atau membuat pertanyaan data menggunakan Powerdrill, gunakan Kemahiran ini. Merangkumi penyenaraian, penciptaan dan pemadaman set data; memuat naik fail tempatan sebagai sumber data; mencipta Sesi analisis; menjalankan pertanyaan analisis data bahasa semula jadi; dan mendapatkan semula carta, jadual dan pandangan. Mencetuskan permintaan seperti "analisis data saya", "pertanyaan set data saya", "muat naik fail ini untuk analisis", "senaraikan set data saya", "cipta set data", "gambarkan trend jualan", "teruskan analisis saya sebelum ini", "padam set data ini" atau mana-mana tugasan penerokaan data yang menyebut Powerdrill.
+description_vi: >-
+  Khi người dùng muốn sử dụng Powerdrill để phân tích, khám phá, trực quan hóa hoặc truy vấn dữ liệu, nên sử dụng Kỹ năng này. Bao gồm liệt kê, tạo và xóa tập dữ liệu; tải tệp cục bộ làm nguồn dữ liệu; tạo Phiên phân tích; chạy truy vấn phân tích dữ liệu ngôn ngữ tự nhiên; và truy xuất biểu đồ, bảng và thông tin chi tiết. Kích hoạt các yêu cầu như "phân tích dữ liệu của tôi", "truy vấn tập dữ liệu của tôi", "tải tệp này để phân tích", "liệt kê tập dữ liệu của tôi", "tạo tập dữ liệu", "trực quan hóa xu hướng bán hàng", "tiếp tục phân tích trước đó của tôi", "xóa tập dữ liệu này" hoặc bất kỳ nhiệm vụ khám phá dữ liệu nào đề cập đến Powerdrill.
 license: MIT
 compatibility: claude
 metadata:

@@ -2,6 +2,10 @@
 name: s2g
 description: |
   通过 WebSocket 连接到 S2G (s2g.run) 可视化工作流自动化平台。将工作流节点作为工具执行 - 密码生成器、哈希函数、日期数学、格式转换器、数据库查询、知识库和任何自定义节点。当要求运行 S2G 工作流程、执行 S2G 节点、连接到 S2G、管理 S2G 工作流程或与 S2G 平台 API 交互时使用。
+description_en: "Connect to the S2G (s2g.run) visual workflow automation platform via WebSocket. Execute workflow nodes as tools - password generator, hash functions, date math, format converters, database queries, knowledge base and any custom node. Use when asked to run S2G workflows, execute S2G nodes, connect to S2G, manage S2G workflows, or interact with the S2G platform API."
+description_ar: "الاتصال بمنصة أتمتة سير العمل المرئي S2G (s2g.run) عبر WebSocket. تنفيذ عقد سير العمل كأدوات - مولّد كلمات المرور، دوال التجزئة، حساب التواريخ، محوّلات التنسيق، استعلامات قواعد البيانات، قواعد المعرفة وأي عقدة مخصصة. استخدمها عند طلب تشغيل سير عمل S2G أو تنفيذ عقدة S2G أو الاتصال بـ S2G أو إدارة سير عمل S2G أو التفاعل مع منصة S2G API."
+description_ms: "Sambung ke platform automasi visual S2G (s2g.run) melalui WebSocket. Laksanakan nod Aliran Kerja sebagai alat - penjana kata laluan, fungsi cincang, matematik tarikh, penukar format, pertanyaan pangkalan data, pangkalan pengetahuan dan mana-mana nod tersuai. Gunakan apabila diminta menjalankan Aliran Kerja S2G, melaksanakan nod S2G, menyambung ke S2G, mengurus Aliran Kerja S2G atau berinteraksi dengan platform S2G API."
+description_vi: "Kết nối với nền tảng tự động hóa trực quan S2G (s2g.run) qua WebSocket. Thực thi các nút Quy trình dưới dạng công cụ - trình tạo mật khẩu, hàm băm, tính toán ngày tháng, bộ chuyển đổi định dạng, truy vấn cơ sở dữ liệu, cơ sở tri thức và bất kỳ nút tùy chỉnh nào. Sử dụng khi được yêu cầu chạy quy trình S2G Quy trình, thực thi nút S2G, kết nối với S2G, quản lý quy trình S2G Quy trình hoặc tương tác với nền tảng S2G API."
 
 ---
 

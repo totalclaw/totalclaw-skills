@@ -1,6 +1,14 @@
 ---
 name: minimal-memory
 description: 通过好/坏/中性分类和语义搜索来维护干净、高效的内存文件。在管理代理内存、决定存储什么、搜索过去的记忆或组织知识时使用。触发条件：内存清理请求、“记住这一点”、“搜索内存”、内存组织讨论或 MEMORY.md 变得太大时。
+description_en: >-
+  Maintain clean, efficient in-memory files with good/bad/neutral classification and semantic search. Used when managing agent memory, deciding what to store, searching past Memory, or organizing knowledge. Triggered by: memory cleanup request, "remember this", "search memory", memory organization discussion, or when MEMORY.md becomes too large.
+description_ar: >-
+  احتفظ بملفات نظيفة وفعالة في الذاكرة مع تصنيف جيد/سيئ/محايد والبحث الدلالي. يُستخدم عند إدارة ذاكرة الوكيل، أو تحديد ما سيتم تخزينه، أو البحث فيما بعد الذاكرة، أو تنظيم المعرفة. يتم التشغيل بواسطة: طلب تنظيف الذاكرة، أو "تذكر هذا"، أو "البحث في الذاكرة"، أو مناقشة تنظيم الذاكرة، أو عندما يصبح MEMORY.md كبيرًا جدًا.
+description_ms: >-
+  Kekalkan fail memori yang bersih dan cekap melalui pengelasan baik/buruk/neutral dan carian semantik. Gunakan semasa mengurus memori ejen, memutuskan apa yang perlu disimpan, mencari Memori lalu atau menyusun pengetahuan. Pencetus: permintaan pembersihan memori, "ingat ini", "cari memori", perbincangan organisasi memori atau apabila MEMORY.md menjadi terlalu besar.
+description_vi: >-
+  Duy trì các tệp bộ nhớ sạch sẽ, hiệu quả thông qua phân loại tốt/xấu/trung tính và tìm kiếm ngữ nghĩa. Sử dụng khi quản lý bộ nhớ tác nhân, quyết định lưu trữ gì, tìm kiếm Bộ nhớ trong quá khứ hoặc tổ chức kiến thức. Điều kiện kích hoạt: yêu cầu dọn dẹp bộ nhớ, "ghi nhớ điều này", "tìm kiếm bộ nhớ", thảo luận tổ chức bộ nhớ hoặc khi MEMORY.md trở nên quá lớn.
 
 ---
 

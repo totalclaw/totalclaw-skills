@@ -2,6 +2,12 @@
 name: ai-collab
 description: |
   两个 OpenClaw 代理并行工作的多代理自主协作系统。在设置代理到代理通信、与主代理一起运行守护程序代理、协调 Claude 和 GPT 实例之间的任务或建立共享聊天日志和收件箱协议时使用。触发条件：“设置代理协作”、“运行两个代理”、“代理守护程序”、“多代理”、“Jim 和 Clawdy”、“辅助代理”、“代理切换”。
+description_en: >-
+  Multi-agent autonomous collaboration system where two OpenClaw agents work in parallel. Use when setting up agent-to-agent communication, running a daemon agent alongside a primary agent, coordinating tasks between Claude and GPT instances, or establishing shared chat logs and inbox protocols. Triggers: "set up agent collaboration", "run two agents", "agent daemon", "multi-agent", "Jim and Clawdy", "assistant agent", "agent switching".
+description_ar: "نظام تعاون ذاتي متعدد الوكلاء يعمل فيه وكيلان OpenClaw بالتوازي. يُستخدم عند إعداد التواصل بين الوكلاء، أو تشغيل وكيل مراقب مع الوكيل الرئيسي، أو تنسيق المهام بين Claude ونماذج GPT، أو إنشاء سجل محادثة مشترك وبروتوكول صندوق وارد. محفزات: «إعداد تعاون الوكلاء»، «تشغيل وكيلين»، «وكيل مراقب»، «متعدد الوكلاء»، «Jim وClawdy»، «وكيل مساعد»، «تبديل الوكلاء»."
+description_ms: >-
+  Sistem kerjasama autonomi berbilang ejen dengan dua ejen OpenClaw berjalan selari. Gunakan apabila Tetapan ejen berkomunikasi antara satu sama lain, menjalankan ejen daemon bersama ejen utama, menyelaraskan tugas antara Claude dan instans GPT, atau mewujudkan log sembang dan protokol peti masuk dikongsi. Pencetus: "kerjasama ejen Tetapan", "jalankan dua ejen", "ejen daemon", "berbilang ejen", "Jim dan Clawdy", "ejen pembantu", "tukar ejen".
+description_vi: "Hệ thống cộng tác tự chủ đa tác nhân với hai tác nhân OpenClaw làm việc song song. Dùng khi giao tiếp tác nhân với tác nhân Cài đặt, chạy tác nhân giám sát cùng tác nhân chính, phối hợp nhiệm vụ giữa Claude và các phiên bản GPT hoặc thiết lập nhật ký trò chuyện chung và giao thức hộp thư đến. Điều kiện kích hoạt: “cộng tác tác nhân Cài đặt”, “chạy hai tác nhân”, “tác nhân giám sát”, “đa tác nhân”, “Jim và Clawdy”, “tác nhân phụ trợ”, “chuyển đổi tác nhân”."
 
 ---
 

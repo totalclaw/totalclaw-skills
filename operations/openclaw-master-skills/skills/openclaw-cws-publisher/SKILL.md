@@ -1,6 +1,7 @@
 ---
 name: openclaw-cws-publisher
 description: OpenClaw CWS Publisher is a public ClawHub Chrome Web Store publisher skill. Use it when the user says "chrome web store publisher", "extension release publisher", "CWS publisher", or wants to package and harden a Chrome extension with CWS package, listing, design, local E2E, latest Chrome, competitor, leak, GitHub, and ClawHub gates.
+description_zh: "TotalClaw CWS Publisher 是一个公开的 ClawHub Chrome 网上应用店发布者技能。当用户说“chrome web store publisher”、“extension release publisher”、“CWS publisher”，或想要使用 CWS 打包、上架、设计、本地 E2E、最新 Chrome、竞品、泄漏、GitHub 和 ClawHub 关卡来打包和加固 Chrome 扩展时使用。"
 version: 0.3.2
 homepage: https://github.com/zack-dev-cm/openclaw-cws-publisher
 license: MIT

@@ -1,6 +1,13 @@
 ---
 name: apple-reminders
 description: 通过 macOS 上的“remindctl”CLI 管理 Apple 提醒（列出、添加、编辑、完成、删除）。支持列表、日期过滤器和 JSON/plain 输出。
+description_en: >-
+  Manage Apple reminders (list, add, edit, complete, delete) via "remindctl" CLI on macOS. Supports lists, date filters and JSON/plain output.
+description_ar: >-
+  إدارة تذكيرات Apple (إدراج، إضافة، تعديل، إكمال، حذف) عبر "remindctl" CLI على macOS. يدعم القوائم ومرشحات التاريخ وإخراج JSON/العادي.
+description_ms: >-
+  Urus Peringatan Apple (senarai, tambah, edit, selesai, padam) melalui "remindctl" CLI pada macOS. Menyokong senarai, penapis tarikh dan output JSON/plain.
+description_vi: "Quản lý Apple Reminders (liệt kê, thêm, sửa, hoàn thành, xóa) qua “remindctl” CLI trên macOS. Hỗ trợ danh sách, bộ lọc ngày và đầu ra JSON/plain."
 homepage: https://github.com/steipete/remindctl
 metadata: {"clawdbot":{"emoji":"⏰","os":["darwin"],"requires":{"bins":["remindctl"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/remindctl","bins":["remindctl"],"label":"Install remindctl via Homebrew"}]}}
 ---

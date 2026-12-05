@@ -4,6 +4,10 @@ description: |
   使用 Publora API 将内容发布或安排到 Instagram。使用这个技能
   当用户想要将图像、卷轴、故事或轮播发布到
   Instagram 通过 Publora。
+description_en: "Publish or schedule content to Instagram with the Publora API. Use this skill when the user wants to publish images, reels, stories, or carousels to Instagram via Publora."
+description_ar: "استخدم Publora API لنشر المحتوى أو جدولته على Instagram. استخدم هذه المهارة عندما يريد المستخدم نشر صور أو Reels أو قصص أو carousels على Instagram عبر Publora."
+description_ms: "Gunakan Publora API untuk menerbitkan atau menjadualkan kandungan ke Instagram. Gunakan Kemahiran ini apabila pengguna ingin menerbitkan imej, reel, cerita atau carousel ke Instagram melalui Publora."
+description_vi: "Sử dụng Publora API để đăng hoặc lên lịch nội dung lên Instagram. Dùng Kỹ năng này khi người dùng muốn đăng hình ảnh, reel, story hoặc carousel lên Instagram qua Publora."
 
 ---
 

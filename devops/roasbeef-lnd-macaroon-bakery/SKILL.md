@@ -1,6 +1,10 @@
 ---
 name: macaroon-bakery
 description: 烘焙、检查和管理 LND 蛋白杏仁饼干，以实现最低权限的代理访问。当代理需要限定范围的凭据时使用 - 仅付费、仅发票、只读或自定义权限。还涵盖签名者杏仁饼范围和杏仁饼旋转。
+description_en: "Bake, inspect and manage LND macaroons for least privilege agent access. Used when an agent requires scoped credentials - bill only, invoice only, read only, or custom permissions. Also covered is the Signature Macaroon Range and Macaroon Rotation."
+description_ar: "قم بخبز وفحص وإدارة معكرونات LND للحصول على أقل امتيازات للوصول إلى الوكيل. يُستخدم عندما يطلب الوكيل بيانات اعتماد محددة النطاق - فاتورة فقط، أو فاتورة فقط، أو قراءة فقط، أو أذونات مخصصة. يتم أيضًا تغطية مجموعة Signature Macaroon Range وMacaroon Rotation."
+description_ms: "Bakar, semak dan urus biskut almond LND protein untuk akses proksi dengan keistimewaan minimum. Gunakan apabila proksi memerlukan kelayakan berskop - bayar sahaja, invois sahaja, baca sahaja atau kebenaran tersuai. Turut merangkumi skop biskut penandatangan dan putaran biskut."
+description_vi: "Nướng, kiểm tra và quản lý bánh quy hạnh nhân LND để đạt quyền truy cập đại lý tối thiểu. Sử dụng khi đại lý cần thông tin xác thực phạm vi giới hạn - chỉ trả phí, chỉ hóa đơn, chỉ đọc hoặc quyền tùy chỉnh. Cũng bao gồm phạm vi bánh quy người ký và xoay bánh quy."
 
 ---
 

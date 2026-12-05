@@ -2,6 +2,14 @@
 name: solo-scaffold
 description: |
   从 PRD + 堆栈模板生成完整的项目 — 目录结构、配置、CLAUDE.md、git 存储库和 GitHub 推送。当用户说“脚手架项目”、“创建新项目”、“启动新应用程序”、“引导项目”或“从 PRD 设置”时使用。使用 SoloGraph 作为模式，使用 Context7 作为最新版本。请勿用于规划功能（使用/计划）或 PRD 生成（使用/验证）。
+description_en: >-
+  Generate a complete project from a PRD + stack template — directory structure, config, CLAUDE.md, git repository, and GitHub push. Use when the user says "scaffold project", "create new project", "start a new app", "bootstrap project", or "set up from PRD". Uses SoloGraph as the schema and Context7 for the latest versions. Do not use for planning features (use /plan) or PRD generation (use /validate).
+description_ar: >-
+  إنشاء مشروع كامل من PRD + قالب حزمة التقنيات — هيكل الدليل، الإعدادات، CLAUDE.md، مستودع git ودفع GitHub. يُستخدم عندما يقول المستخدم "سقالة مشروع"، "إنشاء مشروع جديد"، "بدء تطبيق جديد"، "تهيئة مشروع" أو "الإعداد من PRD". استخدم SoloGraph كنمط وContext7 لأحدث الإصدارات. لا تستخدم لتخطيط الميزات (استخدم /plan) أو إنشاء PRD (استخدم /validate).
+description_ms: >-
+  Jana projek lengkap daripada PRD + templat tindanan — struktur direktori, konfigurasi, CLAUDE.md, repositori git dan tolakan GitHub. Gunakan apabila pengguna berkata "scaffold projek", "cipta projek baharu", "lancarkan aplikasi baharu", "bootstrap projek" atau "daripada PRD Tetapan". Gunakan SoloGraph sebagai corak dan Context7 untuk versi terkini. Jangan gunakan untuk merancang ciri (gunakan /plan) atau penjanaan PRD (gunakan /validate).
+description_vi: >-
+  Tạo dự án hoàn chỉnh từ PRD + mẫu ngăn xếp — cấu trúc thư mục, cấu hình, CLAUDE.md, kho lưu trữ git và đẩy GitHub. Dùng khi người dùng nói "tạo khung dự án", "tạo dự án mới", "khởi động ứng dụng mới", "khởi tạo dự án" hoặc "từ PRD Cài đặt". Dùng SoloGraph làm mẫu, dùng Context7 cho phiên bản mới nhất. Không dùng để lập kế hoạch tính năng (dùng /plan) hoặc tạo PRD (dùng /validate).
 license: MIT
 metadata:
   author: fortunto2

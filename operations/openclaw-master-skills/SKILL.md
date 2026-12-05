@@ -1,6 +1,10 @@
 ---
 name: openclaw-master-skills
 description: 精选了 1409 多项最佳 OpenClaw 技能 - AI 工具、生产力、营销、前端、移动、后端、DevOps 等。 MyClaw.ai 每周更新 — 由 MyClaw.ai 提供支持
+description_en: "Featured 1409+ of the best OpenClaw Skill - AI Tools, Productivity, Marketing, Frontend, Mobile, Backend, DevOps, and more. MyClaw.ai Weekly Updates — Powered by MyClaw.ai"
+description_ar: "تم عرض 1409+ من أفضل OpenClaw مهارة - أدوات الذكاء الاصطناعي والإنتاجية والتسويق والواجهة الأمامية والهاتف المحمول والواجهة الخلفية وDevOps والمزيد. تحديثات MyClaw.ai الأسبوعية - مدعومة من MyClaw.ai"
+description_ms: "Memilih lebih 1409 OpenClaw Kemahiran terbaik - Alat AI, produktiviti, pemasaran, frontend, mudah alih, backend, DevOps dan lain-lain. MyClaw.ai dikemas kini setiap minggu — dikuasakan oleh MyClaw.ai"
+description_vi: "Tuyển chọn hơn 1409 OpenClaw Kỹ năng tốt nhất - Công cụ AI, năng suất, tiếp thị, frontend, di động, backend, DevOps, v.v. MyClaw.ai cập nhật hàng tuần — được hỗ trợ bởi MyClaw.ai"
 metadata:
   openclaw: {}
 ---

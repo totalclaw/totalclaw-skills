@@ -1,6 +1,10 @@
 ---
 name: thingsboard
 description: 通过 ThingsBoard REST API 管理 ThingsBoard 设备、仪表板、遥测和用户。
+description_en: "Manage ThingsBoard devices, dashboards, telemetry and users via ThingsBoard REST API."
+description_ar: "إدارة أجهزة ThingsBoard ولوحات المعلومات والقياس عن بعد والمستخدمين عبر ThingsBoard REST API."
+description_ms: "Urus peranti, papan pemuka, telemetri dan pengguna ThingsBoard melalui ThingsBoard REST API."
+description_vi: "Quản lý thiết bị, bảng điều khiển, dữ liệu đo từ xa và người dùng ThingsBoard qua ThingsBoard REST API."
 homepage: https://thingsboard.io
 metadata: {"clawdbot":{"emoji":"📊","requires":{"bins":["jq","curl"],"env":["TB_URL","TB_USERNAME","TB_PASSWORD"]}}}
 ---

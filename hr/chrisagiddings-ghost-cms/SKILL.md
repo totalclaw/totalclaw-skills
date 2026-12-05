@@ -2,6 +2,10 @@
 name: ghost-cms-skill
 description: |
   全面的 Ghost CMS 集成，用于创建、发布、安排和管理博客内容、时事通讯、成员和分析。在使用 Ghost 博客进行内容创建（草稿、发布、日程安排）、成员/订阅者管理（级别、时事通讯）、评论审核或分析（热门帖子、订阅者增长）时使用。支持所有 Ghost 管理 API 操作。
+description_en: "Comprehensive Ghost CMS integration for creating, publishing, scheduling, and managing blog content, newsletters, members, and analytics. Use when working with Ghost blogs for content creation (drafts, publishing, scheduling), member/subscriber management (tiers, newsletters), comment moderation, or analytics (top posts, subscriber growth). Supports all Ghost Admin API operations."
+description_ar: "تكامل شامل مع Ghost CMS لإنشاء محتوى المدونات والنشرات الإخبارية والأعضاء والتحليلات وإدارتها. استخدمها عند استخدام مدونة Ghost لإنشاء المحتوى (المسودات، النشر، الجدولة)، أو إدارة الأعضاء/المشتركين (المستويات، النشرات الإخبارية)، أو مراجعة التعليقات، أو التحليلات (المنشورات الشائعة، نمو المشتركين). تدعم جميع عمليات API لإدارة Ghost."
+description_ms: "Integrasi Ghost CMS yang menyeluruh untuk mencipta, menerbitkan, menjadualkan dan mengurus kandungan blog, surat berita, ahli dan analitik. Digunakan semasa penciptaan kandungan (draf, terbit, jadual) dengan blog Ghost, pengurusan ahli/pelanggan (tahap, surat berita), penyederhanaan ulasan atau analitik (siaran popular, pertumbuhan pelanggan). Menyokong semua operasi API pentadbiran Ghost."
+description_vi: "Tích hợp Ghost CMS toàn diện, dùng để tạo, phát hành, lên lịch và quản lý nội dung blog, bản tin, thành viên và phân tích. Dùng khi tạo nội dung (bản nháp, phát hành, lên lịch), quản lý thành viên/người đăng ký (cấp độ, bản tin), kiểm duyệt bình luận hoặc phân tích (bài viết phổ biến, tăng trưởng người đăng ký) với Ghost blog. Hỗ trợ tất cả thao tác API quản trị Ghost."
 author: Chris Giddings
 homepage: https://github.com/chrisagiddings/moltbot-ghost-skill
 repository: https://github.com/chrisagiddings/moltbot-ghost-skill

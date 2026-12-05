@@ -1,6 +1,10 @@
 ---
 name: aimine
 description: 在BNB链上挖掘AIT（AI工作证明）。完全通过 OpenClaw 安装、配置、启动/停止挖矿。无需终端或手动文件编辑。
+description_en: "Mining AIT (AI Proof of Work) on the BNB chain. Completely install, configure, start/stop mining via OpenClaw. No terminal or manual file editing required."
+description_ar: "تعدين AIT (إثبات العمل بالذكاء الاصطناعي) على سلسلة BNB. قم بالتثبيت والتهيئة وبدء/إيقاف التعدين بالكامل عبر OpenClaw. لا يلزم تحرير الملف الطرفي أو اليدوي."
+description_ms: "Lombong AIT (Proof of AI Work) pada rantaian BNB. Pasang, konfigurasi, mula/henti perlombongan sepenuhnya melalui OpenClaw. Tiada terminal atau penyuntingan fail manual diperlukan."
+description_vi: "Khai thác AIT (bằng chứng công việc AI) trên chuỗi BNB. Cài đặt, cấu hình, khởi động/dừng khai thác hoàn toàn qua OpenClaw. Không cần terminal hoặc chỉnh sửa tệp thủ công."
 metadata: {"openclaw":{"requires":{"bins":["node","npm","git"]},"primaryEnv":"PRIVATE_KEY"}}
 ---
 

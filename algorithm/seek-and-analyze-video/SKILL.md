@@ -2,6 +2,10 @@
 name: seek-and-analyze-video
 description: |
   使用 Memories.ai LVMM 进行视频智能和内容分析。按主题或创作者发现 TikTok、YouTube、Instagram 上的视频。分析视频内容、总结会议、跨多个视频构建可搜索的知识库。用于视频研究、竞争对手内容分析、会议记录、讲座摘要或构建视频知识库。
+description_en: "Video intelligence and content analysis with Memories.ai LVMM. Discover videos on TikTok, YouTube, Instagram by topic or creator. Analyze video content, summarize meetings, build a searchable knowledge base across multiple videos. Use for video research, competitor content analysis, meeting notes, lecture summaries, or building a video knowledge base."
+description_ar: "ذكاء الفيديو وتحليل المحتوى باستخدام Memories.ai LVMM. اكتشف فيديوهات على TikTok وYouTube وInstagram حسب الموضوع أو المنشئ. حلّل محتوى الفيديو ولخّص الاجتماعات وابنِ قاعدة معرفة قابلة للبحث عبر فيديوهات متعددة. للبحث المرئي وتحليل محتوى المنافسين ومحاضر الاجتماعات وملخصات المحاضرات أو بناء قاعدة معرفة مرئية."
+description_ms: "Kecerdasan video dan analisis kandungan dengan Memories.ai LVMM. Temui video di TikTok, YouTube, Instagram mengikut topik atau pencipta. Analisis kandungan video, ringkaskan mesyuarat, bina pangkalan pengetahuan boleh cari merentas berbilang video. Untuk penyelidikan video, analisis kandungan pesaing, nota mesyuarat, ringkasan kuliah atau membina pangkalan pengetahuan video."
+description_vi: "Sử dụng Memories.ai LVMM để phân tích thông minh video và nội dung. Khám phá video trên TikTok, YouTube, Instagram theo chủ đề hoặc người sáng tạo. Phân tích nội dung video, tóm tắt cuộc họp, xây dựng cơ sở kiến thức có thể tìm kiếm trên nhiều video. Dùng cho nghiên cứu video, phân tích nội dung đối thủ, biên bản cuộc họp, tóm tắt bài giảng hoặc xây dựng cơ sở kiến thức video."
 license: MIT
 metadata:
   version: 1.0.0

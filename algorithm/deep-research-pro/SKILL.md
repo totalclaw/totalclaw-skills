@@ -2,6 +2,10 @@
 name: deep-research-pro
 version: 1.0.0
 description: 多源深度研究代理。搜索网络、综合调查结果并提供引用的报告。无需 API 密钥。
+description_en: "Multi-source in-depth research agency. Search the web, synthesize findings and provide citation reports. No API key is required."
+description_ar: "وكالة أبحاث متعمقة متعددة المصادر. ابحث في الويب، وقم بتجميع النتائج وتقديم تقارير الاقتباس. لا يلزم وجود مفتاح API."
+description_ms: "Ejen penyelidikan mendalam pelbagai sumber. Cari web, sintesis penemuan dan sediakan laporan dengan rujukan. Tidak perlu kunci API."
+description_vi: "Tác nhân nghiên cứu sâu đa nguồn. Tìm kiếm web, tổng hợp kết quả điều tra và cung cấp báo cáo có trích dẫn. Không cần khóa API."
 homepage: https://github.com/paragshah/deep-research-pro
 metadata: {"clawdbot":{"emoji":"🔬","category":"research"}}
 ---

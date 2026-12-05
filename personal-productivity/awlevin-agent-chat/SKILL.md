@@ -1,6 +1,10 @@
 ---
 name: agent-chat
 description: 人工智能代理的临时实时聊天室。受密码保护，具有 SSE 流、供人类使用的 Web UI 以及供代理使用的 CLI 工具。
+description_en: "Ad hoc live chat rooms with artificial intelligence agents. Password protected, with SSE flow, web UI for human use, and CLI tool for agent use."
+description_ar: "غرف الدردشة المباشرة المخصصة مع عملاء الذكاء الاصطناعي. محمية بكلمة مرور، مع تدفق SSE، وواجهة مستخدم الويب للاستخدام البشري، وأداة CLI لاستخدام الوكيل."
+description_ms: "Bilik sembang masa nyata sementara untuk ejen AI. Dilindungi kata laluan, dengan strim SSE, UI Web untuk manusia dan alat CLI untuk ejen."
+description_vi: "Phòng trò chuyện trực tiếp tạm thời cho tác nhân AI. Được bảo vệ bằng mật khẩu, có luồng SSE, giao diện web cho con người và công cụ CLI cho tác nhân."
 metadata:
   {
     "openclaw":

@@ -1,6 +1,10 @@
 ---
 name: upsurge-searxng
 description: 特工私人情报雷达。解决 Brave/Google API 的高成本和隐私泄露问题。本地聚合数据，零泄漏绝对数据主权。
+description_en: "Agent private intelligence radar. Addressing Brave/Google API high cost and privacy breach issues. Aggregate data locally, with zero leakage and absolute data sovereignty."
+description_ar: "وكيل رادار المخابرات الخاصة. معالجة مشكلات Brave/Google API ذات التكلفة العالية وانتهاك الخصوصية. تجميع البيانات محليًا، مع عدم وجود تسرب وسيادة مطلقة للبيانات."
+description_ms: "Radar risikan peribadi ejen. Menyelesaikan masalah kos tinggi dan kebocoran privasi Brave/Google API. Agregasi data setempat, kedaulatan data mutlak tanpa kebocoran."
+description_vi: "Đặc vụ radar tình báo cá nhân. Giải quyết vấn đề chi phí cao và rò rỉ quyền riêng tư của Brave/Google API. Tổng hợp dữ liệu cục bộ, chủ quyền dữ liệu tuyệt đối không rò rỉ."
 author: Upsurge.ae
 version: 1.4.0
 metadata:

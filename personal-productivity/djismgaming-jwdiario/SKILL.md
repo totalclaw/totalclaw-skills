@@ -1,6 +1,10 @@
 ---
 name: jwdiario
 description: 从耶和华见证人官方网站《守望台书店》的西班牙语版中搜索并获取每日文本 (wol.jw.org/es/)。使用 web_fetch 访问内容并提取当天的文本。当从 JW 来源请求每日 JW 文本或每日圣经内容时使用。
+description_en: "Search and get daily texts from the Spanish version of The Watchtower Bookstore, the official website of Jehovah’s Witnesses (wol.jw.org/es/). Use web_fetch to access content and extract the current day's text. Used when requesting daily JW text or daily Bible content from a JW source."
+description_ar: "ابحث واحصل على نصوص يومية من النسخة الاسبانية من مكتبة برج المراقبة، الموقع الرسمي لشهود يهوه (wol.jw.org/es/). استخدم web_fetch للوصول إلى المحتوى واستخراج نص اليوم الحالي. يُستخدم عند طلب نص JW يوميًا أو محتوى الكتاب المقدس اليومي من مصدر JW."
+description_ms: "Cari dan dapatkan teks harian daripada laman rasmi Saksi-Saksi Yehuwa 'Watchtower Online Library' versi Sepanyol (wol.jw.org/es/). Gunakan web_fetch untuk mengakses kandungan dan mengekstrak teks hari itu. Gunakan apabila diminta teks JW harian atau kandungan Bible harian daripada sumber JW."
+description_vi: "Tìm kiếm và lấy văn bản hằng ngày từ phiên bản tiếng Tây Ban Nha của «Thư viện Tháp Canh» trên trang web chính thức của Nhân Chứng Giê-hô-va (wol.jw.org/es/). Dùng web_fetch để truy cập nội dung và trích xuất văn bản của ngày. Dùng khi được yêu cầu văn bản JW hằng ngày hoặc nội dung Kinh Thánh hằng ngày từ nguồn JW."
 
 ---
 

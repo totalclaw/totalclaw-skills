@@ -3,6 +3,10 @@ name: code-review
 model: reasoning
 category: testing
 description: Systematic code review patterns covering security, performance, maintainability, correctness, and testing — with severity levels, structured feedback guidance, review process, and anti-patterns to avoid. Use when reviewing PRs, establishing review standards, or improving review quality.
+description_zh: "系统化的代码审查模式，涵盖安全性、性能、可维护性、正确性和测试——包含严重级别、结构化反馈指导、审查流程以及应避免的反模式。适用于审查 PR、建立审查标准或提升审查质量的场景。"
+description_ar: "أنماط مراجعة شيفرة منهجية تغطي الأمان والأداء وقابلية الصيانة والصحة والاختبار — مع مستويات خطورة وإرشادات تغذية راجعة منظمة وعملية مراجعة وأنماط مضادة يجب تجنبها. استخدمها عند مراجعة طلبات السحب أو وضع معايير المراجعة أو تحسين جودة المراجعة."
+description_ms: "Corak semakan kod sistematik yang merangkumi keselamatan, prestasi, kebolehselenggaraan, ketepatan dan pengujian — dengan tahap keterukan, panduan maklum balas berstruktur, proses semakan dan anti-corak yang perlu dielakkan. Gunakan semasa menyemak PR, menetapkan piawaian semakan atau meningkatkan kualiti semakan."
+description_vi: "Các mẫu đánh giá mã có hệ thống bao gồm bảo mật, hiệu năng, khả năng bảo trì, tính đúng đắn và kiểm thử — với mức độ nghiêm trọng, hướng dẫn phản hồi có cấu trúc, quy trình đánh giá và các anti-pattern cần tránh. Dùng khi đánh giá PR, thiết lập tiêu chuẩn đánh giá hoặc cải thiện chất lượng đánh giá."
 version: 1.0
 ---
 

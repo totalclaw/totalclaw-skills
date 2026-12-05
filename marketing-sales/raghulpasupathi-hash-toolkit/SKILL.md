@@ -3,6 +3,10 @@ id: hash-toolkit
 version: 1.0.0
 name: Hash Toolkit
 description: 使用 MD5、SHA256 和感知哈希进行重复数据删除的内容哈希
+description_en: "Content hashing for deduplication using MD5, SHA256, and perceptual hashing"
+description_ar: "تجزئة المحتوى لإلغاء البيانات المكررة باستخدام MD5 وSHA256 والتجزئة الإدراكية"
+description_ms: "Pencincangan kandungan menggunakan MD5, SHA256 dan cincangan persepsi untuk penyahduplikasian"
+description_vi: "Băm nội dung để loại bỏ trùng lặp bằng MD5, SHA256 và băm tri giác"
 author: NeoClaw Team
 category: utility
 tags:

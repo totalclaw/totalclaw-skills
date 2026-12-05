@@ -1,6 +1,14 @@
 ---
 name: "marketing-ops"
 description: 营销技能生态系统的中央路由器。当不确定使用哪种营销技能时、在精心策划多技能营销活动时或在协调内容、SEO、CRO、渠道和分析时使用。当用户提及“营销帮助”、“营销计划”、“下一步应该做什么”、“营销优先事项”或“协调营销”时也可使用。
+description_en: >-
+  Central router for the marketing skills ecosystem. Use when unsure which marketing skill to use, when orchestrating multi-skill marketing campaigns, or when coordinating content, SEO, CRO, channels, and analytics. Also used when users refer to "marketing help," "marketing plan," "what to do next," "marketing priorities," or "coordinating marketing."
+description_ar: >-
+  الموجّه المركزي لمنظومة مهارات التسويق. استخدمه عندما لا تكون متأكدًا من مهارة التسويق التي يجب استخدامها، أو عند تنظيم حملات تسويقية متعددة المهارات، أو عند تنسيق المحتوى، وتحسين محركات البحث، وCRO، والقنوات، والتحليلات. يُستخدم أيضًا عندما يشير المستخدمون إلى "مساعدة التسويق"، أو "خطة التسويق"، أو "ما يجب فعله بعد ذلك"، أو "أولويات التسويق"، أو "تنسيق التسويق".
+description_ms: >-
+  Penghala pusat ekosistem Kemahiran pemasaran. Gunakan apabila tidak pasti Kemahiran pemasaran yang mana untuk digunakan, semasa merancang kempen pemasaran berbilang Kemahiran, atau semasa menyelaraskan kandungan, SEO, CRO, saluran dan analitik. Juga boleh digunakan apabila pengguna menyebut "bantuan pemasaran", "pelan pemasaran", "apa yang perlu dilakukan seterusnya", "keutamaan pemasaran" atau "selaraskan pemasaran".
+description_vi: >-
+  Bộ định tuyến trung tâm của hệ sinh thái Kỹ năng tiếp thị. Sử dụng khi không chắc nên dùng Kỹ năng tiếp thị nào, khi lập kế hoạch chiến dịch tiếp thị đa Kỹ năng, hoặc khi điều phối nội dung, SEO, CRO, kênh và phân tích. Cũng sử dụng khi người dùng đề cập "trợ giúp tiếp thị", "kế hoạch tiếp thị", "nên làm gì tiếp theo", "ưu tiên tiếp thị" hoặc "điều phối tiếp thị".
 license: MIT
 metadata:
   version: 1.0.0

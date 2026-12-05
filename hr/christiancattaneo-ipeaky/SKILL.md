@@ -2,6 +2,14 @@
 name: ipeaky
 description: |
   OpenClaw 的安全 API 密钥管理。存储、列出、测试和删除 API 密钥，而无需在聊天历史记录中公开它们。密钥通过网关 config.patch 直接存储在 openclaw.json 中 — 完全本机集成。当用户需要提供、管理或测试 API 密钥（例如 OpenAI、ElevenLabs、Anthropic、Brave 或任何服务）时使用。在“添加 API 密钥”、“存储我的密钥”、“管理密钥”、“测试我的密钥”、“设置 API 密钥”等短语或技能需要未配置的 API 密钥时触发。
+description_en: >-
+  Secure API key management for OpenClaw. Store, list, test, and delete API keys without exposing them in chat history. Keys are stored directly in openclaw.json via gateway config.patch — fully native integration. Use when users need to provide, manage, or test API keys (e.g., OpenAI, ElevenLabs, Anthropic, Brave, or any service). Triggers on phrases like "add API key", "store my key", "manage keys", "test my key", "set up API key", or when a Skill needs an unconfigured API key.
+description_ar: >-
+  إدارة مفاتيح API الآمنة لـ OpenClaw. تخزين مفاتيح API وسردها واختبارها وحذفها دون كشفها في سجل المحادثة. تُخزَّن المفاتيح مباشرة في openclaw.json عبر gateway config.patch — تكامل محلي بالكامل. استخدمها عندما يحتاج المستخدم إلى تقديم مفاتيح API أو إدارتها أو اختبارها (مثل OpenAI، ElevenLabs، Anthropic، Brave أو أي خدمة). تُفعَّل عند عبارات مثل "إضافة مفتاح API"، "تخزين مفتاحي"، "إدارة المفاتيح"، "اختبار مفتاحي"، "إعداد مفتاح API" أو عندما تحتاج مهارة إلى مفتاح API غير مهيأ.
+description_ms: >-
+  Pengurusan kunci API yang selamat untuk OpenClaw. Simpan, senaraikan, uji dan padam kunci API tanpa mendedahkannya dalam sejarah sembang. Kunci disimpan terus dalam openclaw.json melalui config.patch gerbang — integrasi asli sepenuhnya. Gunakan apabila pengguna perlu menyediakan, mengurus atau menguji kunci API (contohnya OpenAI, ElevenLabs, Anthropic, Brave atau mana-mana perkhidmatan). Dicetuskan oleh frasa seperti "tambah kunci API", "simpan kunci saya", "urus kunci", "uji kunci saya", "Tetapan kunci API" atau apabila Kemahiran memerlukan kunci API yang belum dikonfigurasikan.
+description_vi: >-
+  Quản lý khóa API an toàn cho OpenClaw. Lưu trữ, liệt kê, kiểm tra và xóa khóa API mà không tiết lộ chúng trong lịch sử trò chuyện. Khóa được lưu trữ trực tiếp trong openclaw.json thông qua config.patch của cổng — tích hợp hoàn toàn cục bộ. Sử dụng khi người dùng cần cung cấp, quản lý hoặc kiểm tra khóa API (ví dụ: OpenAI, ElevenLabs, Anthropic, Brave hoặc bất kỳ dịch vụ nào). Kích hoạt khi có các cụm từ như "thêm khóa API", "lưu khóa của tôi", "quản lý khóa", "kiểm tra khóa của tôi", "Cài đặt khóa API" hoặc khi Kỹ năng cần khóa API chưa được cấu hình.
 metadata:
   openclaw:
     platforms: [macos]

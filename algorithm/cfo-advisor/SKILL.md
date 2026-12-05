@@ -2,6 +2,10 @@
 name: "cfo-advisor"
 description: |
   初创公司和规模化公司的财务领导力。财务建模、单位经济学、筹款策略、现金管理和董事会财务方案。在构建财务模型、分析单位经济效益、规划筹款、管理现金跑道、准备董事会材料时，或当用户提及 CFO、烧钱率、跑道、筹款、单位经济效益、LTV、CAC、条款清单或财务策略时使用。
+description_en: "Financial leadership for startups and scale-ups. Financial modeling, unit economics, fundraising strategy, cash management, and board financial packages. Use when building financial models, analyzing unit economics, planning fundraising, managing cash runway, preparing board materials, or when the user mentions CFO, burn rate, runway, fundraising, unit economics, LTV, CAC, term sheets, or financial strategy."
+description_ar: "القيادة المالية للشركات الناشئة والشركات في مرحلة التوسع. النمذجة المالية والاقتصاد الوحدوي واستراتيجية جمع التمويل وإدارة النقد والحزم المالية لمجلس الإدارة. يُستخدم عند بناء نماذج مالية أو تحليل الاقتصاد الوحدوي أو تخطيط جمع التمويل أو إدارة مدرج التمويل أو إعداد مواد مجلس الإدارة، أو عندما يذكر المستخدم CFO أو معدل الحرق أو مدرج التمويل أو جمع التمويل أو الاقتصاد الوحدوي أو LTV أو CAC أو ورقة الشروط أو الاستراتيجية المالية."
+description_ms: "Kepimpinan kewangan untuk syarikat permulaan dan syarikat berskala. Pemodelan kewangan, ekonomi unit, strategi pengumpulan dana, pengurusan tunai dan Penyelesaian kewangan lembaga pengarah. Gunakan semasa membina model kewangan, menganalisis ekonomi unit, merancang pengumpulan dana, mengurus runway tunai, menyediakan bahan lembaga pengarah, atau apabila pengguna menyebut CFO, kadar pembakaran, runway, pengumpulan dana, ekonomi unit, LTV, CAC, term sheet atau strategi kewangan."
+description_vi: "Lãnh đạo tài chính cho startup và công ty mở rộng quy mô. Mô hình tài chính, kinh tế đơn vị, chiến lược gọi vốn, quản lý tiền mặt và Giải pháp tài chính hội đồng quản trị. Sử dụng khi xây dựng mô hình tài chính, phân tích hiệu quả kinh tế đơn vị, lập kế hoạch gọi vốn, quản lý runway tiền mặt, chuẩn bị tài liệu hội đồng quản trị, hoặc khi người dùng nhắc đến CFO, tốc độ đốt tiền, runway, gọi vốn, kinh tế đơn vị, LTV, CAC, term sheet hoặc chiến lược tài chính."
 license: MIT
 metadata:
   version: 1.0.0

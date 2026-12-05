@@ -1,6 +1,10 @@
 ---
 name: comfy-cli
 description: 安装、管理和运行 ComfyUI 实例。在设置 ComfyUI、启动服务器、安装/更新/调试自定义节点、从 CivitAI/HuggingFace 下载模型、管理工作区、运行 API 工作流程或排除与 bisect 的节点冲突时使用。
+description_en: "Install, manage, and run ComfyUI instances. Used when Settings ComfyUI, starting the server, installing/updating/debugging custom nodes, downloading models from CivitAI/HuggingFace, managing Workspace, running API Workflow programs, or troubleshooting node conflicts with bisect."
+description_ar: "تثبيت وإدارة وتشغيل مثيلات ComfyUI. يُستخدم عند الإعدادات ComfyUI، أو بدء تشغيل الخادم، أو تثبيت/تحديث/تصحيح العقد المخصصة، أو تنزيل النماذج من CivitAI/HuggingFace، أو إدارة مساحة العمل، أو تشغيل برامج API سير العمل، أو استكشاف أخطاء تعارضات العقدة مع bisect وإصلاحها."
+description_ms: "Pasang, urus dan jalankan instans ComfyUI. Gunakan apabila Tetapan ComfyUI, memulakan pelayan, memasang/mengemas kini/menyahpepijat nod tersuai, memuat turun model daripada CivitAI/HuggingFace, mengurus Ruang Kerja, menjalankan aliran kerja API Aliran Kerja atau menyelesaikan konflik nod dengan bisect."
+description_vi: "Install, manage, and run ComfyUI instances. Use when Cài đặt ComfyUI, starting servers, installing/updating/debugging custom nodes, downloading models from CivitAI/HuggingFace, managing Không gian làm việc, running API Quy trình workflows, or troubleshooting node conflicts with bisect."
 metadata: {"clawdbot":{"emoji":"🎨","requires":{"bins":["comfy"]},"install":[{"id":"uv","kind":"uv","package":"comfy-cli","bins":["comfy"],"label":"Install comfy-cli (uv)"}]}}
 ---
 

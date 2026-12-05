@@ -2,6 +2,10 @@
 name: deep-current
 description: |
   具有 CLI 的持久研究线程管理器，用于跟踪主题、注释、来源和发现。与每晚的 cron 作业配合，随着时间的推移构建个人研究摘要。附带的代码是用于线程管理的本地 Python CLI - 由代理使用其标准 web_search 和 web_fetch 工具执行研究。
+description_en: "A persistent research thread manager with CLI for tracking topics, notes, sources, and findings. Works with the nightly cron job to build a personal research digest over time. The included code is a local Python CLI for thread management - the agent performs research using its standard web_search and web_fetch tools."
+description_ar: "مدير خيوط بحث دائمة مع CLI لتتبع الموضوعات والملاحظات والمصادر والنتائج. يعمل مع مهمة cron الليلية لبناء ملخص بحث شخصي بمرور الوقت. الكود المرفق هو CLI Python محلي لإدارة الخيوط — ينفذ الوكيل البحث باستخدام أدوات web_search وweb_fetch القياسية."
+description_ms: "Pengurus benang penyelidikan berterusan dengan CLI untuk menjejak topik, anotasi, sumber dan penemuan. Berfungsi dengan kerja cron setiap malam, membina ringkasan penyelidikan peribadi dari semasa ke semasa. Kod yang disertakan ialah Python CLI setempat untuk pengurusan benang - dijalankan oleh ejen menggunakan alat standard web_search dan web_fetch."
+description_vi: "Trình quản lý luồng nghiên cứu bền vững với CLI, dùng để theo dõi chủ đề, ghi chú, nguồn và phát hiện. Kết hợp với công việc cron hàng đêm, xây dựng bản tóm tắt nghiên cứu cá nhân theo thời gian. Mã đi kèm là Python CLI cục bộ dùng cho quản lý luồng - do tác nhân thực hiện nghiên cứu bằng công cụ web_search và web_fetch tiêu chuẩn của nó."
 metadata: {"openclaw":{"requires":{"bins":["python3"]},"permissions":{"filesystem":"read/write within workspace deep-current-reports/ and deep-current-threads/ directories"},"homepage":"https://github.com/meimakes/deep-current","author":"Mei Park (@meimakes)"}}
 ---
 

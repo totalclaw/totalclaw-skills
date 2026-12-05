@@ -1,6 +1,10 @@
 ---
 name: homebridge
 description: 通过 Homebridge Config UI X REST API 控制智能家居设备。用于列出、打开/关闭、调整 HomeKit 兼容配件的亮度、颜色或温度。支持灯、开关、恒温器、风扇和其他 Homebridge 管理的设备。
+description_en: "Control smart home devices via Homebridge Config UI X REST API. Used to list, turn on/off, and adjust the brightness, color, or temperature of HomeKit-compatible accessories. Supports lights, switches, thermostats, fans, and other Homebridge-managed devices."
+description_ar: "التحكم في الأجهزة المنزلية الذكية عبر Homebridge Config UI X REST API. يُستخدم لسرد الملحقات المتوافقة مع HomeKit وتشغيلها وإيقاف تشغيلها وضبط السطوع أو اللون أو درجة الحرارة. يدعم الأضواء والمفاتيح وأجهزة تنظيم الحرارة والمراوح والأجهزة الأخرى التي تديرها Homebridge."
+description_ms: "Kawal peranti rumah pintar melalui Homebridge Config UI X REST API. Untuk menyenaraikan, menghidupkan/mematikan, melaraskan kecerahan, warna atau suhu aksesori serasi HomeKit. Menyokong lampu, suis, termostat, kipas dan peranti lain yang diurus Homebridge."
+description_vi: "Điều khiển thiết bị nhà thông minh qua Homebridge Config UI X REST API. Dùng để liệt kê, bật/tắt, điều chỉnh độ sáng, màu sắc hoặc nhiệt độ của các phụ kiện tương thích HomeKit. Hỗ trợ đèn, công tắc, bộ điều nhiệt, quạt và các thiết bị khác do Homebridge quản lý."
 homepage: https://github.com/homebridge/homebridge-config-ui-x
 metadata: { "clawdbot": { "emoji": "🏠" } }
 ---

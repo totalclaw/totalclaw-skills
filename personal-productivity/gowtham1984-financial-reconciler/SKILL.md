@@ -1,6 +1,10 @@
 ---
 name: finance-reconciler
 description: 具有本地 SQLite 存储功能的隐私第一个人财务追踪器
+description_en: "Privacy-first personal financial tracker with local SQLite storage"
+description_ar: "أول أداة تعقب مالية شخصية للخصوصية مع مساحة تخزين محلية SQLite"
+description_ms: "Penjejak kewangan peribadi mengutamakan privasi dengan storan SQLite setempat"
+description_vi: "Trình theo dõi tài chính cá nhân ưu tiên riêng tư với lưu trữ SQLite cục bộ"
 requires: python3
 install: pip3 install pandas ofxparse tabulate python-dateutil
 ---

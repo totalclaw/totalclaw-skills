@@ -5,6 +5,10 @@ description: |
   Use when: 需要对监控画面进行智能分析、场景识别、行为理解、物体检测等多模态 AI 分析任务。
   
   ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。
+description_en: "EZVIZ multimodal understanding skill. Enables AI understanding and analysis of camera feeds via device snapshot + agent analysis interface. Use when: you need multimodal AI analysis tasks such as intelligent analysis of surveillance footage, scene recognition, behavior understanding, or object detection. ⚠️ Security requirement: EZVIZ_APP_KEY and EZVIZ_APP_SECRET environment variables must be set, using least-privilege credentials."
+description_ar: "مهارة الفهم متعدد الوسائط لأجهزة EZVIZ. عبر واجهة التقاط الصور من الجهاز + تحليل الوكيل، حقق فهمًا وتحليلًا بالذكاء الاصطناعي لصور الكاميرا. الاستخدام: عند الحاجة إلى تحليل ذكي لصور المراقبة، أو التعرف على المشاهد، أو فهم السلوك، أو اكتشاف الأشياء، أو مهام التحليل متعدد الوسائط بالذكاء الاصطناعي. ⚠️ متطلبات الأمان: يجب تعيين متغيري البيئة EZVIZ_APP_KEY وEZVIZ_APP_SECRET، واستخدام بيانات اعتماد بأقل صلاحيات."
+description_ms: "Pemahaman multimodal Ezviz Kemahiran. Melalui antara muka tangkapan peranti + analisis ejen, laksanakan analisis pemahaman AI terhadap imej kamera. Use when: memerlukan analisis AI multimodal seperti analisis pintar imej pemantauan, pengecaman senario, pemahaman tingkah laku, pengesanan objek. ⚠️ Keperluan keselamatan: wajib Tetapan pemboleh ubah persekitaran EZVIZ_APP_KEY dan EZVIZ_APP_SECRET, gunakan kelayakan keistimewaan minimum."
+description_vi: "Hiểu đa phương thức Ezviz Kỹ năng. Thông qua giao diện chụp ảnh thiết bị + phân tích tác nhân, thực hiện phân tích hiểu AI đối với hình ảnh camera. Use when: cần thực hiện các tác vụ phân tích AI đa phương thức như phân tích thông minh hình ảnh giám sát, nhận diện cảnh, hiểu hành vi, phát hiện vật thể. ⚠️ Yêu cầu bảo mật: bắt buộc Cài đặt biến môi trường EZVIZ_APP_KEY và EZVIZ_APP_SECRET, sử dụng thông tin xác thực quyền tối thiểu."
 metadata:
   openclaw:
     emoji: "🧠"

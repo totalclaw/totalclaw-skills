@@ -1,6 +1,10 @@
 ---
 name: department-manager
 description: 管理按部门组织的人工智能子代理团队。当您需要将任务委派给专门代理、跟踪部门输出、分配角色以及协调多代理工作流程时使用。对于运行业务或复杂项目的自主代理至关重要。
+description_en: "Manage a team of AI sub-agents organized by department. Use when you need to delegate tasks to specialized agents, track department output, assign Role, and coordinate multi-agent Workflow processes. Crucial for autonomous agents running businesses or complex projects."
+description_ar: "إدارة فريق من وكلاء الذكاء الاصطناعي الفرعي المنظمين حسب القسم. يُستخدم عندما تحتاج إلى تفويض المهام إلى وكلاء متخصصين، وتتبع مخرجات القسم، وتعيين دور، وتنسيق عمليات سير العمل متعددة الوكلاء. ضروري للوكلاء المستقلين الذين يديرون الأعمال أو المشاريع المعقدة."
+description_ms: "Mengurus pasukan subejen AI yang disusun mengikut jabatan. Digunakan apabila anda perlu mewakilkan tugas kepada ejen khusus, menjejak output jabatan, menetapkan Peranan dan menyelaraskan Aliran Kerja berbilang ejen. Penting untuk ejen autonomi yang menjalankan perniagaan atau projek kompleks."
+description_vi: "Quản lý nhóm trợ lý AI phụ trách theo phòng ban. Sử dụng khi bạn cần giao việc cho các đại lý chuyên trách, theo dõi đầu ra của phòng ban, phân bổ Vai trò và điều phối quy trình đa đại lý Quy trình. Rất quan trọng đối với các đại lý tự chủ vận hành doanh nghiệp hoặc dự án phức tạp."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🏢", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

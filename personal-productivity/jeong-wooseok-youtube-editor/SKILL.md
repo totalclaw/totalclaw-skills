@@ -1,6 +1,10 @@
 ---
 name: youtube-editor
 description: "自动化 YouTube 视频编辑工作流程：下载 -> 转录（Whisper） -> 分析 (GPT-4) -> 高质量缩略图（韩语和字符一致性）。"
+description_en: "Automated YouTube video editing Workflow process: Download -> Transcription (Whisper) -> Analysis (GPT-4) -> High quality thumbnails (Korean and character consistency)."
+description_ar: "عملية التحرير الآلي لفيديو YouTube سير العمل: تنزيل -> النسخ (Whisper) -> التحليل (GPT-4) -> صور مصغرة عالية الجودة (تناسق اللغة الكورية والحرف)."
+description_ms: "Automasikan aliran penyuntingan video YouTube: muat turun -> transkripsi (Whisper) -> analisis (GPT-4) -> lakaran kecil berkualiti tinggi (konsistensi bahasa Korea dan aksara)."
+description_vi: "Tự động hóa quy trình chỉnh sửa video YouTube: tải xuống -> phiên âm (Whisper) -> phân tích (GPT-4) -> hình thu nhỏ chất lượng cao (tiếng Hàn và tính nhất quán ký tự)."
 version: 1.0.14
 author: Flux
 requiredEnvVars:

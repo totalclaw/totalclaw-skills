@@ -1,6 +1,14 @@
 ---
 name: multi-agent-workshop
 description: 七阶段（含阶段0任务澄清）多角色工作坊；角色种类与人数均由任务决定。触发词："多角色研讨"、"需求工作坊"、"需求评审"、"圆桌"、"定方案再执行"。
+description_en: >-
+  There are many Role workshops in seven stages (including stage 0 task clarification); Role types and number of people are determined by the task. Trigger words: "Multiple Role seminars", "Requirements workshop", "Requirements review", "Round table", "Determine Solution and then implement".
+description_ar: >-
+  ورشة عمل متعددة الأدوار من سبع مراحل (بما في ذلك المرحلة 0 لتوضيح المهمة)؛ يتم تحديد أنواع الأدوار وعدد الأشخاص حسب المهمة. الكلمات الدافعة: "ندوة متعددة الأدوار"، "ورشة عمل المتطلبات"، "مراجعة المتطلبات"، "مائدة مستديرة"، "حدد الخطة ثم قم بالتنفيذ".
+description_ms: >-
+  Bengkel berbilang Peranan tujuh fasa (termasuk penjelasan tugas fasa 0); jenis dan bilangan Peranan ditentukan oleh tugas. Kata pencetus: "perbincangan berbilang Peranan", "bengkel keperluan", "semakan keperluan", "meja bulat", "tetapkan Penyelesaian kemudian laksanakan".
+description_vi: >-
+  Hội thảo đa Vai trò bảy giai đoạn (gồm làm rõ nhiệm vụ giai đoạn 0); loại Vai trò và số người đều do nhiệm vụ quyết định. Từ kích hoạt: "thảo luận đa Vai trò", "hội thảo yêu cầu", "đánh giá yêu cầu", "bàn tròn", "định Giải pháp rồi thực thi".
 version: 2.2.3
 ---
 

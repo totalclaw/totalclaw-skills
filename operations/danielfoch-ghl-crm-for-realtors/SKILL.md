@@ -1,6 +1,10 @@
 ---
 name: ghl-crm-for-realtors
 description: 使用此技能为房地产经纪人进行 GoHighLevel CRM 工作：联系人查找和更新、机会/渠道操作、对话消息、日历时段以及使用 GoHighLevel API v2 的工作流程注册。
+description_en: "Use this Skill for GoHighLevel CRM work for real estate agents: contact lookups and updates, opportunity/channel actions, Chat messages, calendar slots, and Workflow process registration using GoHighLevel API v2."
+description_ar: "استخدم مهارة لعمل GoHighLevel CRM لوكلاء العقارات: عمليات البحث عن جهات الاتصال والتحديثات، وإجراءات الفرصة/القناة، ورسائل المحادثة، وفتحات التقويم، وسير العمل عملية التسجيل باستخدام GoHighLevel API v2."
+description_ms: "Guna Kemahiran ini untuk kerja CRM GoHighLevel bagi ejen hartanah: carian dan kemas kini kenalan, operasi peluang/saluran, mesej Sembang, slot kalendar dan pendaftaran Aliran Kerja menggunakan GoHighLevel API v2."
+description_vi: "Sử dụng Kỹ năng này để thực hiện công việc GoHighLevel CRM cho môi giới bất động sản: tra cứu và cập nhật liên hệ, thao tác cơ hội/phễu, tin nhắn Trò chuyện, khung lịch và đăng ký Quy trình trình bằng GoHighLevel API v2."
 
 ---
 

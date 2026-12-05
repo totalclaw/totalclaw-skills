@@ -1,6 +1,10 @@
 ---
 name: youtube
 description: 将视频和自定义缩略图上传到 YouTube。当用户想要将视频发布、上传或发布到 YouTube、设置缩略图或管理 YouTube 频道身份验证时使用。
+description_en: "Upload videos and custom thumbnails to YouTube. Used when the user wants to post, upload or post a video to YouTube, Settings thumbnail or manage YouTube channel authentication."
+description_ar: "قم بتحميل مقاطع الفيديو والصور المصغرة المخصصة على YouTube. يُستخدم عندما يريد المستخدم نشر مقطع فيديو أو تحميله أو نشره على YouTube، أو صورة مصغرة الإعدادات أو إدارة مصادقة قناة YouTube."
+description_ms: "Muat naik video dan imej kecil tersuai ke YouTube. Digunakan apabila pengguna ingin menerbitkan, memuat naik atau menyiarkan video ke YouTube, Tetapan imej kecil atau mengurus pengesahan identiti saluran YouTube."
+description_vi: "Tải video và ảnh thu nhỏ tùy chỉnh lên YouTube. Dùng khi người dùng muốn đăng, tải lên hoặc xuất bản video lên YouTube, đặt ảnh thu nhỏ Cài đặt hoặc quản lý xác thực kênh YouTube."
 homepage: https://developers.google.com/youtube/v3
 metadata:
   {

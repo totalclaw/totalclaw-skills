@@ -1,6 +1,14 @@
 ---
 name: amazon-checkout
 description: Amazon Checkout - 使用 Shopify 的 Shop App 中的新 UCP 搜索功能。”
+description_en: >-
+  Amazon Checkout - Use the new UCP search feature in Shopify's Shop App. "
+description_ar: >-
+  Amazon Checkout - استخدم ميزة بحث UCP الجديدة في تطبيق Shopify's Shop. "
+description_ms: >-
+  Amazon Checkout - menggunakan ciri carian UCP baharu dalam Shop App Shopify."
+description_vi: >-
+  Amazon Checkout - sử dụng tính năng tìm kiếm UCP mới trong Shop App của Shopify."
 metadata:
   openclaw:
     requires:

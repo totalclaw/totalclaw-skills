@@ -1,6 +1,10 @@
 ---
 name: Apple-Search-Ads
 description: 通过 asa-cli 工具管理 Apple Search Ads 广告系列、广告组、关键字和报告。当用户询问 Apple Search Ads 管理、广告系列运营、关键字出价、ASA 报告或广告效果时使用。
+description_en: "Manage Apple Search Ads campaigns, ad groups, keywords, and reports with the asa-cli tool. Used when users ask about Apple Search Ads management, campaign operations, keyword bidding, ASA reporting, or ad performance."
+description_ar: "قم بإدارة حملات إعلانات Apple Search Ads والمجموعات الإعلانية والكلمات الرئيسية والتقارير باستخدام أداة asa-cli. يتم استخدامه عندما يسأل المستخدمون عن إدارة إعلانات Apple Search، أو عمليات الحملة، أو عروض أسعار الكلمات الرئيسية، أو تقارير ASA، أو أداء الإعلان."
+description_ms: "Urus kempen, kumpulan iklan, kata kunci dan laporan Apple Search Ads melalui alat asa-cli. Digunakan apabila pengguna bertanya tentang pengurusan Apple Search Ads, operasi kempen, bidaan kata kunci, laporan ASA atau prestasi iklan."
+description_vi: "Quản lý chiến dịch, nhóm quảng cáo, từ khóa và báo cáo Apple Search Ads qua công cụ asa-cli. Dùng khi người dùng hỏi về quản lý Apple Search Ads, vận hành chiến dịch, đấu giá từ khóa, báo cáo ASA hoặc hiệu suất quảng cáo."
 
 ---
 

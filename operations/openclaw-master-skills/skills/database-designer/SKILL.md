@@ -1,6 +1,10 @@
 ---
 name: "database-designer"
 description: "Database Designer - POWERFUL Tier Skill"
+description_zh: "数据库设计器 - 强大层级技能"
+description_ar: "مصمم قواعد البيانات - مهارة بمستوى POWERFUL"
+description_ms: "Pereka Pangkalan Data - Kemahiran Tier BERKUASA"
+description_vi: "Nhà thiết kế cơ sở dữ liệu - Kỹ năng cấp POWERFUL"
 ---
 
 # Database Designer - POWERFUL Tier Skill

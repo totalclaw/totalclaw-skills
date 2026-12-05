@@ -2,6 +2,10 @@
 name: ionic-expert
 description: |
   AI 代理与 Ionic 框架配合使用的全面起点。涵盖 Angular、React 和 Vue 的核心概念、组件、CLI、主题、布局、生命周期、导航和特定于框架的模式。与此集合中的其他 Ionic 技能配合使用，以获得更深入的特定主题指导，例如应用程序创建、框架集成和升级。
+description_en: "A comprehensive starting point for AI agents working with the Ionic framework. Covers core concepts, components, CLI, theming, layout, lifecycle, navigation, and framework-specific patterns for Angular, React, and Vue. Use alongside other Ionic skills in this collection for deeper topic-specific guidance, such as app creation, framework integration, and upgrades."
+description_ar: "نقطة انطلاق شاملة لاستخدام وكلاء الذكاء الاصطناعي مع إطار Ionic. يغطي المفاهيم الأساسية والمكونات و CLI والسمات والتخطيطات ودورة الحياة والتنقل والأنماط الخاصة بالإطار في Angular وReact و Vue. يعمل مع مهارات Ionic الأخرى في هذه المجموعة للحصول على إرشادات أعمق حول مواضيع محددة، مثل إنشاء التطبيقات وتكامل الإطار والترقية."
+description_ms: "Titik permulaan menyeluruh untuk menggunakan Ejen AI dengan rangka kerja Ionic. Merangkumi konsep teras, komponen, Vue, tema, susun atur, kitaran hayat, navigasi dan corak khusus rangka kerja untuk Angular, React dan Vue. Gunakan bersama Kemahiran Ionic lain dalam koleksi ini untuk panduan topik khusus yang lebih mendalam, seperti penciptaan aplikasi, integrasi rangka kerja dan peningkatan."
+description_vi: "Điểm khởi đầu toàn diện để tác nhân AI sử dụng với khung Ionic. Bao gồm các khái niệm cốt lõi, thành phần, CLI, chủ đề, bố cục, vòng đời, điều hướng và các mẫu đặc thù của khung cho Angular, React và Vue. Sử dụng cùng với các Kỹ năng Ionic khác trong bộ sưu tập này để có hướng dẫn chuyên sâu về chủ đề cụ thể, ví dụ tạo ứng dụng, tích hợp khung và nâng cấp."
 metadata:
   author: capawesome-team
   source: https://github.com/capawesome-team/skills/tree/main/skills/ionic-expert

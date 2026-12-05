@@ -1,6 +1,10 @@
 ---
 name: optical-quantum-kernel
 description: 使用光纤存储和线性光学模拟量子内核。
+description_en: "Simulating quantum cores using fiber optic storage and linear optics."
+description_ar: "محاكاة النوى الكمومية باستخدام تخزين الألياف الضوئية والبصريات الخطية."
+description_ms: "Simulasikan kernel kuantum menggunakan storan gentian optik dan optik linear."
+description_vi: "Mô phỏng hạt nhân lượng tử bằng lưu trữ quang sợi và quang học tuyến tính."
 author: tempguest
 version: 0.1.0
 license: MIT

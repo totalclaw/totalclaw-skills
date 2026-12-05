@@ -1,6 +1,10 @@
 ---
 name: postwall
 description: "适用于 AI 代理的安全电子邮件网关 - 阅读和发送电子邮件的人机交互批准。在 https://postwallapp.com 获取您的 API 密钥"
+description_en: "Secure Email Gateway for AI Agents - Human-computer interaction approval for reading and sending emails. Get your API key at https://postwallapp.com"
+description_ar: "بوابة البريد الإلكتروني الآمنة لوكلاء الذكاء الاصطناعي - الموافقة على التفاعل بين الإنسان والحاسوب لقراءة رسائل البريد الإلكتروني وإرسالها. احصل على مفتاح API على https://postwallapp.com"
+description_ms: "Gerbang e-mel selamat untuk ejen AI - kelulusan manusia dalam gelung untuk membaca dan menghantar e-mel. Dapatkan kunci API anda di https://postwallapp.com"
+description_vi: "Cổng email an toàn cho AI agent - phê duyệt tương tác người-máy để đọc và gửi email. Nhận khóa API của bạn tại https://postwallapp.com"
 homepage: https://postwallapp.com
 user-invocable: true
 metadata: {"version":"1.7.0","author":"postwallapp","license":"MIT","homepage":"https://postwallapp.com","repository":"https://github.com/postwallapp/postwall","openclaw":{"requires":{"bins":["postwall"],"env":["POSTWALL_API_KEY"]},"primaryEnv":"POSTWALL_API_KEY","install":[{"id":"npm","kind":"node","package":"postwall","bins":["postwall"],"label":"Install PostWall CLI (npm)"}]}}

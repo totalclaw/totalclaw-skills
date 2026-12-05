@@ -2,6 +2,10 @@
 name: fitbit-analytics
 description: |
   Fitbit 健康和健身数据集成。从 Fitbit Web API 获取步数、心率、睡眠、活动、卡路里和趋势。生成自动健康报告和警报。需要 FITBIT_CLIENT_ID、FITBIT_CLIENT_SECRET、FITBIT_ACCESS_TOKEN、FITBIT_REFRESH_TOKEN。
+description_en: "Fitbit health and fitness data integration. Fetch steps, heart rate, sleep, activity, calories, and trends from the Fitbit Web API. Generate automated health reports and alerts. Requires FITBIT_CLIENT_ID, FITBIT_CLIENT_SECRET, FITBIT_ACCESS_TOKEN, FITBIT_REFRESH_TOKEN."
+description_ar: "تكامل بيانات الصحة واللياقة Fitbit. احصل على الخطوات ومعدل ضربات القلب والنوم والنشاط والسعرات الحرارية والاتجاهات من Fitbit Web API. أنشئ تقارير صحية وتنبيهات تلقائية. يتطلب FITBIT_CLIENT_ID وFITBIT_CLIENT_SECRET وFITBIT_ACCESS_TOKEN وFITBIT_REFRESH_TOKEN."
+description_ms: "Integrasi data kesihatan dan kecergasan Fitbit. Dapatkan langkah, kadar denyutan jantung, tidur, aktiviti, kalori dan trend daripada Fitbit Web API. Hasilkan laporan kesihatan automatik dan amaran. Memerlukan FITBIT_CLIENT_ID, FITBIT_CLIENT_SECRET, FITBIT_ACCESS_TOKEN, FITBIT_REFRESH_TOKEN."
+description_vi: "Tích hợp dữ liệu sức khỏe và thể dục Fitbit. Lấy số bước, nhịp tim, giấc ngủ, hoạt động, calo và xu hướng từ Fitbit Web API. Tạo báo cáo sức khỏe tự động và cảnh báo. Cần FITBIT_CLIENT_ID, FITBIT_CLIENT_SECRET, FITBIT_ACCESS_TOKEN, FITBIT_REFRESH_TOKEN."
 metadata: {"openclaw":{"requires":{"bins":["python3"],"env":["FITBIT_CLIENT_ID","FITBIT_CLIENT_SECRET","FITBIT_ACCESS_TOKEN","FITBIT_REFRESH_TOKEN"]},"homepage":"https://github.com/kesslerio/fitbit-analytics-openclaw-skill"}}
 ---
 

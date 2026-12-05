@@ -1,6 +1,10 @@
 ---
 name: control-ikea-lightbulb
 description: 控制 IKEA/TP-Link Kasa 智能灯泡（设置开/关、亮度和颜色）。当您想要通过 LAN 上的 IP 以编程方式控制本地智能灯泡时使用。
+description_en: "Control IKEA/TP-Link Kasa smart light bulbs (Settings on/off, brightness and color). Use when you want to programmatically control a local smart light bulb via IP on LAN."
+description_ar: "التحكم في مصابيح الإضاءة الذكية IKEA/TP-Link Kasa (الإعدادات تشغيل/إيقاف، السطوع واللون). يُستخدم عندما تريد التحكم برمجيًا في لمبة إضاءة ذكية محلية عبر IP على LAN."
+description_ms: "Kawal mentol pintar IKEA/TP-Link Kasa (Tetapan hidup/mati, kecerahan dan warna). Gunakan apabila anda ingin mengawal mentol pintar setempat secara pengaturcaraan melalui IP pada LAN."
+description_vi: "Điều khiển bóng đèn thông minh IKEA/TP-Link Kasa (Cài đặt bật/tắt, độ sáng và màu). Dùng khi bạn muốn điều khiển bóng đèn thông minh cục bộ theo lập trình qua IP trên LAN."
 
 ---
 

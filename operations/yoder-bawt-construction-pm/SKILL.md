@@ -3,6 +3,10 @@ name: construction-pm
 version: 1.0.0
 description: |
   人工智能代理的建设项目管理工具包。在以下情况下使用：(1) 跟踪施工作业从潜在客户到付费的整个生命周期，(2) 生成有关作业状态和管道运行状况的每日 PM 简报，(3) 检查过时的许可证或需要关注的老化作业，(4) 解析项目经理的电子邮件以获取作业更新，(5) 监控所有作业状态的收入管道。
+description_en: "A construction project management toolkit for AI agents. Use when: (1) tracking construction jobs through their full lifecycle from lead to paid, (2) generating daily PM briefings on job status and pipeline health, (3) checking for stale permits or aging jobs that need attention, (4) parsing project manager emails for job updates, (5) monitoring the revenue pipeline across all job statuses."
+description_ar: "مجموعة أدوات إدارة مشاريع البناء لوكلاء الذكاء الاصطناعي. يُستخدم في الحالات التالية: (1) تتبع دورة حياة أعمال البناء من العميل المحتمل إلى الدفع، (2) توليد إحاطة يومية لمدير المشروع حول حالة الأعمال وصحة خط الأنابيب، (3) فحص التصاريح القديمة أو الأعمال المتقادمة التي تحتاج إلى اهتمام، (4) تحليل رسائل البريد الإلكتروني لمدير المشروع للحصول على تحديثات الأعمال، (5) مراقبة خط إيرادات جميع حالات الأعمال."
+description_ms: "Kit alat pengurusan projek pembinaan untuk ejen AI. Gunakan apabila: (1) menjejak kitaran hayat kerja pembinaan daripada prospek hingga pembayaran, (2) menjana taklimat PM harian tentang status kerja dan kesihatan saluran paip, (3) menyemak permit lapuk atau kerja lama yang memerlukan perhatian, (4) menghuraikan e-mel pengurus projek untuk kemas kini kerja, (5) memantau saluran paip hasil bagi semua status kerja."
+description_vi: "Bộ công cụ quản lý dự án xây dựng cho tác nhân AI. Sử dụng khi: (1) theo dõi vòng đời công việc xây dựng từ khách hàng tiềm năng đến thanh toán, (2) tạo bản tin PM hàng ngày về trạng thái công việc và tình hình đường ống, (3) kiểm tra giấy phép hết hạn hoặc công việc cũ cần chú ý, (4) phân tích email của quản lý dự án để cập nhật công việc, (5) giám sát đường ống doanh thu theo trạng thái của tất cả công việc."
 metadata:
   openclaw:
     requires:

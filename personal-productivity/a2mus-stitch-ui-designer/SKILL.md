@@ -2,6 +2,10 @@
 name: stitch-ui-designer
 version: 1.0.0
 description: 使用 Google Stitch（通过 MCP）设计、预览和生成 UI 代码。通过首先生成预览、允许迭代，然后导出代码，帮助开发人员选择最佳的 UI。
+description_en: "Design, preview, and generate UI code using Google Stitch (via MCP). Help developers choose the best UI by first generating a preview, allowing iteration, and then exporting the code."
+description_ar: "قم بتصميم ومعاينة وإنشاء كود واجهة المستخدم باستخدام Google Stitch (عبر MCP). ساعد المطورين على اختيار أفضل واجهة مستخدم عن طريق إنشاء معاينة أولاً، والسماح بالتكرار، ثم تصدير التعليمات البرمجية."
+description_ms: "Reka, pratonton dan jana kod UI menggunakan Google Stitch (melalui MCP). Bantu pembangun memilih UI terbaik dengan menjana pratonton terlebih dahulu, membenarkan lelaran, kemudian mengeksport kod."
+description_vi: "Thiết kế, xem trước và tạo mã UI bằng Google Stitch (qua MCP). Giúp nhà phát triển chọn UI tốt nhất bằng cách tạo bản xem trước trước, cho phép lặp lại, sau đó xuất mã."
 metadata:
   openclaw:
     emoji: 🎨

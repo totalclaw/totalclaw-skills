@@ -2,6 +2,10 @@
 name: zapper
 description: |
   通过 Zapper 的 GraphQL API 查询 50 多个链上的 DeFi 投资组合数据。当用户想要检查钱包余额、DeFi 头寸、NFT 持有量、代币价格或交易历史记录时使用。支持 Base、Ethereum、Polygon、Arbitrum、Optimism 等。需要 ZAPPER_API_KEY。
+description_en: "Query DeFi portfolio data across 50+ chains via Zapper's GraphQL API. Use when the user wants to check wallet balances, DeFi positions, NFT holdings, token prices or transaction history. Supports Base, Ethereum, Polygon, Arbitrum, Optimism and more. Requires ZAPPER_API_KEY."
+description_ar: "استعلام بيانات محفظة DeFi عبر أكثر من 50 شبكة عبر GraphQL API من Zapper. استخدمها عندما يريد المستخدم فحص رصيد المحفظة أو مراكز DeFi أو حيازات NFT أو أسعار الرموز أو سجل المعاملات. تدعم Base وEthereum وPolygon وArbitrum وOptimism وغيرها. تتطلب ZAPPER_API_KEY."
+description_ms: "Tanya data portfolio DeFi merentas 50+ rantaian melalui GraphQL API Zapper. Gunakan apabila pengguna ingin menyemak baki dompet, kedudukan DeFi, pegangan NFT, harga token atau sejarah transaksi. Menyokong Base, Ethereum, Polygon, Arbitrum, Optimism dan lain-lain. Memerlukan ZAPPER_API_KEY."
+description_vi: "Truy vấn dữ liệu danh mục đầu tư DeFi trên hơn 50 chuỗi qua GraphQL API của Zapper. Sử dụng khi người dùng muốn kiểm tra số dư ví, vị thế DeFi, số lượng nắm giữ NFT, giá token hoặc lịch sử giao dịch. Hỗ trợ Base, Ethereum, Polygon, Arbitrum, Optimism, v.v. Yêu cầu ZAPPER_API_KEY."
 metadata: {"clawdbot":{"emoji":"⚡","homepage":"https://zapper.xyz","requires":{"bins":["curl","jq","python3"]}}}
 ---
 

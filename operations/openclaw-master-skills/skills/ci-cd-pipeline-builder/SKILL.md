@@ -1,6 +1,10 @@
 ---
 name: "ci-cd-pipeline-builder"
 description: "CI/CD Pipeline Builder"
+description_zh: "CI/CD 流水线构建器"
+description_ar: "باني خط أنابيب CI/CD"
+description_ms: "Pembina Saluran Paip CI/CD"
+description_vi: "Trình xây dựng Pipeline CI/CD"
 ---
 
 # CI/CD Pipeline Builder

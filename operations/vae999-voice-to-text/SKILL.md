@@ -2,6 +2,10 @@
 name: voice-to-text
 version: 1.0.0
 description: 使用 Vosk 离线语音识别将语音消息和音频文件转换为文本。当用户发送语音消息、音频文件或要求将语音转录为文本时使用。
+description_en: "Convert voice messages and audio files to text using Vosk offline speech recognition. Used when the user sends a voice message, audio file, or requests that speech be transcribed to text."
+description_ar: "قم بتحويل الرسائل الصوتية والملفات الصوتية إلى نص باستخدام ميزة التعرف على الكلام في وضع عدم الاتصال Vosk. يُستخدم عندما يرسل المستخدم رسالة صوتية أو ملفًا صوتيًا أو يطلب تحويل الكلام إلى نص."
+description_ms: "Tukar mesej suara dan fail audio kepada teks menggunakan pengecaman pertuturan luar talian Vosk. Gunakan apabila pengguna menghantar mesej suara, fail audio atau meminta transkripsi pertuturan kepada teks."
+description_vi: "Sử dụng nhận dạng giọng nói ngoại tuyến Vosk để chuyển tin nhắn thoại và tệp âm thanh thành văn bản. Dùng khi người dùng gửi tin nhắn thoại, tệp âm thanh hoặc yêu cầu chuyển giọng nói thành văn bản."
 homepage: https://alphacephei.com/vosk/
 metadata:
   {

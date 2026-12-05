@@ -1,6 +1,10 @@
 ---
 name: tavily
 description: 通过 Tavily API 进行人工智能优化的网络搜索。为 AI 代理返回简洁、相关的结果。
+description_en: "AI-optimized web search with Tavily API. Return concise, relevant results to AI agents."
+description_ar: "بحث الويب المحسّن بالذكاء الاصطناعي باستخدام Tavily API. قم بإرجاع النتائج المختصرة وذات الصلة إلى وكلاء الذكاء الاصطناعي."
+description_ms: "Carian web dioptimumkan AI melalui Tavily API. Kembalikan hasil ringkas dan relevan untuk ejen AI."
+description_vi: "Tìm kiếm web tối ưu cho AI qua Tavily API. Trả về kết quả ngắn gọn, liên quan cho tác nhân AI."
 homepage: https://tavily.com
 metadata: {"clawdbot":{"emoji":"🔍","requires":{"bins":["node"],"env":["TAVILY_API_KEY"]},"primaryEnv":"TAVILY_API_KEY"}}
 ---

@@ -2,6 +2,10 @@
 name: doctorbot-ci-validator
 version: 1.0.0
 description: 停止生产失败。验证您的 GitHub Actions、GitLab CI 并以外科手术般的精度保持离线工作流程。源自 Keep 赏金研究，专为特工而完善。
+description_en: "Stopping production failed. Verify your GitHub Actions, GitLab CIs and keep your Workflow processes offline with surgical precision. Derived from Keep bounty research and perfected for agents."
+description_ar: "فشل وقف الإنتاج. تحقق من إجراءات GitHub ومفاتيح GitLab واحتفظ بعمليات سير العمل دون اتصال بدقة جراحية. مشتقة من أبحاث Keep Bounty وهي مثالية للوكلاء."
+description_ms: "Gagal menghentikan pengeluaran. Sahkan GitHub Actions, GitLab CI anda dan kekalkan Aliran Kerja di luar talian dengan ketepatan bedah. Berasal daripada penyelidikan bounty Keep, diperhalusi untuk ejen."
+description_vi: "Dừng sản xuất thất bại. Xác minh GitHub Actions, GitLab CI của bạn và giữ quy trình Quy trình ngoại tuyến với độ chính xác như phẫu thuật. Bắt nguồn từ nghiên cứu tiền thưởng Keep, được tinh chỉnh cho đặc vụ."
 author: DoctorBot-x402
 tags: [devops, ci, github-actions, keep, validation, security]
 icon: 🩺

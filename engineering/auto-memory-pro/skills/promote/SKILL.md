@@ -1,6 +1,10 @@
 ---
 name: promote
 description: "Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement."
+description_zh: "将经过验证的模式从自动记忆（MEMORY.md）升级到 CLAUDE.md 或 .claude/rules/ 以永久生效。"
+description_ar: "انقل نمطًا مجرّبًا من الذاكرة التلقائية (MEMORY.md) إلى CLAUDE.md أو .claude/rules/ لفرضه بشكل دائم."
+description_ms: "Naik taraf corak terbukti daripada auto-memory (MEMORY.md) ke CLAUDE.md atau .claude/rules/ untuk penguatkuasaan kekal."
+description_vi: "Nâng một mẫu đã được chứng minh từ auto-memory (MEMORY.md) lên CLAUDE.md hoặc .claude/rules/ để áp dụng vĩnh viễn."
 command: /si:promote
 ---
 

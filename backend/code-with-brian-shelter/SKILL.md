@@ -4,6 +4,10 @@ description: |
   连接到您的 Shelter 财务数据。检查安全支出，预测现金紧缩，
   查找僵尸订阅、模拟购买、获得 AI 指导并询问 Guardian AI
   关于你的钱。通过 Plaid 对真实银行数据进行只读访问。
+description_en: "Connect to your Shelter financial data. Check security spending, forecast cash crunches, find zombie subscriptions, simulate purchases, get AI guidance, and ask Guardian AI about your money. Read-only access to real bank data via Plaid."
+description_ar: "الاتصال ببياناتك المالية في Shelter. تحقق من الإنفاق الآمن، وتوقع ضائقة نقدية، وابحث عن اشتراكات زومبي، وحاكِ عمليات شراء، واحصل على إرشاد بالذكاء الاصطناعي، واسأل Guardian AI عن أموالك. وصول للقراءة فقط إلى بيانات بنكية حقيقية عبر Plaid."
+description_ms: "Sambung ke data kewangan Shelter anda. Semak perbelanjaan selamat, ramalkan kekangan tunai, cari langganan zombie, simulasi pembelian, dapatkan bimbingan AI dan tanya Guardian AI tentang wang anda. Akses baca sahaja kepada data bank sebenar melalui Plaid."
+description_vi: "Kết nối với dữ liệu tài chính Shelter của bạn. Kiểm tra chi tiêu an toàn, dự báo khủng hoảng tiền mặt, tìm đăng ký không dùng, mô phỏng giao dịch mua, nhận hướng dẫn AI và hỏi Guardian AI về tiền của bạn. Truy cập chỉ đọc vào dữ liệu ngân hàng thực qua Plaid."
 version: 1.0.0
 metadata:
   openclaw:

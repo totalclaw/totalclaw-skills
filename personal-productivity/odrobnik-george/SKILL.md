@@ -1,6 +1,10 @@
 ---
 name: george
 description: 自动化 George 网上银行（Erste 银行 / Sparkasse Austria）：登录/注销、列出帐户以及通过 Playwright 获取交易。
+description_en: "Automate George Online Banking (Erste Bank / Sparkasse Austria): login/logout, list accounts and get transactions via Playwright."
+description_ar: "أتمتة الخدمات المصرفية عبر الإنترنت لجورج (Erste Bank / Sparkasse Austria): تسجيل الدخول/الخروج، وقائمة الحسابات والحصول على المعاملات عبر Playwright."
+description_ms: "Automasikan perbankan dalam talian George (Erste Bank / Sparkasse Austria): log masuk/keluar, senaraikan akaun dan dapatkan transaksi melalui Playwright."
+description_vi: "Tự động hóa ngân hàng trực tuyến George (Erste Bank / Sparkasse Austria): đăng nhập/đăng xuất, liệt kê tài khoản và lấy giao dịch qua Playwright."
 summary: "George banking automation: login, accounts, transactions."
 version: 1.5.3
 homepage: https://github.com/odrobnik/george-skill

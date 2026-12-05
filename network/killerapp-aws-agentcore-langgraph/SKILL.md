@@ -2,6 +2,10 @@
 name: aws-agentcore-langgraph
 description: |
   在 AWS Bedrock AgentCore 上部署生产 LangGraph 代理。用于 (1) 具有协调器和专业代理模式的多代理系统，(2) 构建具有持久跨会话内存的有状态代理，(3) 通过 AgentCore Gateway（MCP、Lambda、API）连接外部工具，(4) 管理跨分布式代理的共享上下文，或 (5) 通过具有生产可观察性和扩展能力的 CLI 部署复杂的代理生态系统。
+description_en: "Deploy production LangGraph agents on AWS Bedrock AgentCore. Use for (1) multi-agent systems with orchestrator and specialist agent patterns, (2) building stateful agents with persistent cross-session memory, (3) connecting external tools via AgentCore Gateway (MCP, Lambda, API), (4) managing shared context across distributed agents, or (5) deploying complex agent ecosystems with production observability and scaling via CLI."
+description_ar: "انشر وكلاء LangGraph للإنتاج على AWS Bedrock AgentCore. استخدمه لـ (1) أنظمة متعددة الوكلاء بنمط منسق ووكلاء متخصصين، (2) بناء وكلاء ذوي حالة بذاكرة دائمة عبر الجلسات، (3) ربط أدوات خارجية عبر AgentCore Gateway (MCP، Lambda، API)، (4) إدارة سياق مشترك عبر وكلاء موزعين، أو (5) نشر منظومات وكلاء معقدة عبر CLI بقابلية مراقبة إنتاجية وقابلية توسع."
+description_ms: "Gunakan ejen LangGraph pengeluaran pada AWS Bedrock AgentCore. Untuk (1) sistem berbilang ejen dengan corak penyelaras dan ejen pakar, (2) membina ejen berkeadaan dengan memori merentas Sesi yang berterusan, (3) menyambung alat luaran melalui AgentCore Gateway (MCP, Lambda, API), (4) mengurus konteks dikongsi merentas ejen teragih, atau (5) menggunakan ekosistem ejen kompleks melalui CLI dengan kebolehcerapan dan penskalaan pengeluaran."
+description_vi: "Triển khai tác nhân LangGraph sản xuất trên AWS Bedrock AgentCore. Dùng cho (1) hệ thống đa tác nhân với mẫu điều phối viên và tác nhân chuyên biệt, (2) xây dựng tác nhân có trạng thái với bộ nhớ xuyên Phiên bền vững, (3) kết nối công cụ bên ngoài qua AgentCore Gateway (MCP, Lambda, API), (4) quản lý ngữ cảnh chia sẻ giữa các tác nhân phân tán, hoặc (5) triển khai hệ sinh thái tác nhân phức tạp qua CLI với khả năng quan sát và mở rộng sản xuất."
 
 ---
 

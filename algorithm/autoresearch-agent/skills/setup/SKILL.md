@@ -1,6 +1,10 @@
 ---
 name: "setup"
 description: "Set up a new autoresearch experiment interactively. Collects domain, target file, eval command, metric, direction, and evaluator."
+description_zh: "以交互方式设置新的自动研究实验。收集领域、目标文件、评估命令、指标、方向和评估器。"
+description_ar: "أنشئ تجربة بحث تلقائي جديدة تفاعليًا. يجمع المجال والملف الهدف وأمر التقييم والمقياس والاتجاه والمقيّم."
+description_ms: "Sediakan eksperimen autoresearch baharu secara interaktif. Mengumpul domain, fail sasaran, arahan penilaian, metrik, arah, dan penilai."
+description_vi: "Thiết lập thử nghiệm autoresearch mới một cách tương tác. Thu thập lĩnh vực, tệp mục tiêu, lệnh đánh giá, chỉ số, hướng và bộ đánh giá."
 command: /ar:setup
 ---
 

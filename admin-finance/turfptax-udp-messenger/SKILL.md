@@ -1,6 +1,14 @@
 ---
 name: udp-messenger
 description: 当代理需要通过本地网络进行通信时使用 - “向代理发送消息”、“发现代理”、“检查消息”、“与其他代理协调”、“批准代理”、“代理状态”、“添加对等点”、“消息日志”
+description_en: >-
+  Used when agents need to communicate over local network - "Send message to agent", "Discover agent", "Check message", "Coordinate with other agents", "Approve agent", "Agent status", "Add peer", "Message log"
+description_ar: >-
+  يُستخدم عندما يحتاج الوكلاء إلى التواصل عبر الشبكة المحلية - "إرسال رسالة إلى الوكيل"، "اكتشاف الوكيل"، "التحقق من الرسالة"، "التنسيق مع الوكلاء الآخرين"، "الموافقة على الوكيل"، "حالة الوكيل"، "إضافة نظير"، "سجل الرسائل"
+description_ms: >-
+  Gunakan apabila ejen perlu berkomunikasi melalui rangkaian tempatan - "hantar mesej kepada ejen", "temui ejen", "semak mesej", "selaras dengan ejen lain", "luluskan ejen", "status ejen", "tambah rakan sebaya", "log mesej"
+description_vi: >-
+  Dùng khi tác nhân cần giao tiếp qua mạng cục bộ - "gửi tin nhắn cho tác nhân", "khám phá tác nhân", "kiểm tra tin nhắn", "phối hợp với tác nhân khác", "phê duyệt tác nhân", "trạng thái tác nhân", "thêm peer", "nhật ký tin nhắn"
 metadata:
   openclaw:
     requires:

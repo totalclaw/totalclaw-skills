@@ -2,6 +2,10 @@
 name: consensus-interact
 description: |
   使用开源 @consensus-tools/consensus-tools 引擎运行基于多 LLM 策略的决策工作流程：发布作业、收集提交内容、投票并通过可定制的共识逻辑门解决结果。该引擎在设计上是本地优先的；当明确配置时，consensus.tools 托管模式是可选的网络层。
+description_en: "Run multi-LLM strategy-based decision workflows using the open-source @consensus-tools/consensus-tools engine: post jobs, collect submissions, vote, and resolve outcomes through customizable consensus logic gates. The engine is local-first by design; consensus.tools hosted mode is an optional network layer when explicitly configured."
+description_ar: "شغّل سير عمل قرار قائم على استراتيجيات LLM متعددة باستخدام محرك @consensus-tools/consensus-tools مفتوح المصدر: انشر مهمة، واجمع المشاركات، وصوّت، وحل النتيجة عبر بوابات منطق توافق قابلة للتخصيص. المحرك محلي أولًا بطبيعته؛ ووضع الاستضافة consensus.tools طبقة شبكة اختيارية عند تهيئته صراحةً."
+description_ms: "Jalankan proses keputusan Aliran Kerja berasaskan strategi berbilang LLM menggunakan Enjin sumber terbuka @consensus-tools/consensus-tools: terbitkan kerja, kumpul penyerahan, undi dan selesaikan hasil melalui logik konsensus yang boleh disesuaikan. Enjin ini mengutamakan tempatan secara reka bentuk; apabila dikonfigurasikan secara eksplisit, mod hos consensus.tools ialah lapisan rangkaian pilihan."
+description_vi: "Chạy quy trình Quy trình ra quyết định dựa trên chiến lược đa LLM bằng Công cụ @consensus-tools/consensus-tools mã nguồn mở: phát hành công việc, thu thập bài gửi, bỏ phiếu và giải quyết kết quả qua cổng logic đồng thuận có thể tùy chỉnh. Công cụ này ưu tiên cục bộ theo thiết kế; chế độ lưu trữ consensus.tools là lớp mạng tùy chọn khi được cấu hình rõ ràng."
 homepage: https://github.com/kaicianflone/consensus-interact
 source: https://github.com/kaicianflone/consensus-interact
 upstream:

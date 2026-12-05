@@ -1,6 +1,10 @@
 ---
 name: clauditor
 description: Clawdbot 代理的防篡改审计看门狗。使用 HMAC 链证据检测并记录可疑文件系统活动。
+description_en: "Tamper-proof audit watchdog for Clawdbot agents. Detect and log suspicious file system activity using HMAC chain evidence."
+description_ar: "هيئة مراقبة التدقيق ضد التلاعب لعملاء Clawdbot. اكتشاف وتسجيل نشاط نظام الملفات المشبوه باستخدام الأدلة المتسلسلة HMAC."
+description_ms: "Pengawas audit kalis gangguan untuk agen Clawdbot. Kesan dan rekod aktiviti sistem fail yang mencurigakan menggunakan bukti rantaian HMAC."
+description_vi: "Watchdog kiểm toán chống giả mạo cho Clawdbot agent. Phát hiện và ghi lại hoạt động hệ thống tệp đáng ngờ bằng bằng chứng chuỗi HMAC."
 homepage: https://github.com/apollostreetcompany/clauditor
 metadata: {"clawdbot":{"emoji":"🛡️","requires":{"bins":["cargo","systemctl"],"os":"linux"}}}
 ---

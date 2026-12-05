@@ -1,6 +1,10 @@
 ---
 name: "setup"
 description: 以交互方式设置新的自动研究实验。收集域、目标文件、eval 命令、指标、方向和评估器。
+description_en: "Interactively Settings new automated research experiments. Collect domains, target files, eval commands, metrics, directions, and evaluators."
+description_ar: "تفاعلي الإعدادات تجارب بحثية آلية جديدة. اجمع المجالات والملفات المستهدفة وأوامر التقييم والمقاييس والاتجاهات والمقيمين."
+description_ms: "Tetapan eksperimen penyelidikan automatik baharu secara interaktif. Kumpul domain, fail sasaran, arahan eval, metrik, arah dan penilai."
+description_vi: "Cài đặt thí nghiệm nghiên cứu tự động mới theo cách tương tác. Thu thập miền, tệp mục tiêu, lệnh eval, chỉ số, hướng và bộ đánh giá."
 command: /ar:setup
 ---
 

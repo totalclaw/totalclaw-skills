@@ -1,6 +1,10 @@
 ---
 name: kiro-creator-monitor-daily-brief
 description: 监控 X、RSS、GitHub 和 Reddit 上的创作者主题；对结果进行重复数据删除和评分；制作每日前 5 名摘要以及一份可供发布的 X/LinkedIn 草稿；可选的预定发送至 Telegram、Slack 或电子邮件。
+description_en: "Monitors creator threads on X, RSS, GitHub, and Reddit; deduplicates and scores results; produces daily top 5 summaries and a draft of X/LinkedIn ready for publication; optionally scheduled to Telegram, Slack, or email."
+description_ar: "مراقبة سلاسل منشئي المحتوى على X وRSS وGitHub وReddit؛ إلغاء التكرارات ونتائج النتائج؛ إنتاج أهم 5 ملخصات يومية ومسودة X/LinkedIn جاهزة للنشر؛ تمت جدولته اختياريًا إلى Telegram أو Slack أو البريد الإلكتروني."
+description_ms: "Pantau topik pencipta di X, RSS, GitHub dan Reddit; nyahduplikasi dan nilai hasil; hasilkan ringkasan 5 teratas harian serta draf X/LinkedIn sedia terbit; penghantaran berjadual pilihan ke Telegram, Slack atau e-mel."
+description_vi: "Theo dõi chủ đề của nhà sáng tạo trên X, RSS, GitHub và Reddit; loại bỏ trùng lặp và chấm điểm kết quả; tạo bản tóm tắt top 5 hàng ngày cùng bản nháp X/LinkedIn sẵn sàng đăng; tùy chọn gửi theo lịch tới Telegram, Slack hoặc email."
 homepage: https://kiroai.io
 metadata:
   {

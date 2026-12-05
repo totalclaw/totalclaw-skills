@@ -1,6 +1,10 @@
 ---
 name: beetrade
 description: 使用 Beecli 与 Beetrade 平台进行交互，以进行身份​​​​验证、市场数据、机器人/策略操作、警报、账户和投资组合工作流程。每当用户要求运行 Beecli 命令或对其进行故障排除时，请使用此技能。
+description_en: "Use Beecli to interact with the Beetrade platform for authentication, market data, bot/strategy operations, alerts, accounts and portfolios. Whenever users are asked to run or troubleshoot Beecli commands, use this Skill."
+description_ar: "استخدم Beecli للتفاعل مع منصة Beetrade للمصادقة وبيانات السوق وعمليات الروبوت/الإستراتيجية والتنبيهات والحسابات والمحافظ. عندما يُطلب من المستخدمين تشغيل أوامر Beecli أو استكشاف أخطاءها وإصلاحها، استخدم هذا مهارة."
+description_ms: "Gunakan Beecli untuk berinteraksi dengan platform Beetrade bagi pengesahan, data pasaran, operasi bot/strategi, makluman, akaun dan aliran kerja portfolio. Gunakan Kemahiran ini setiap kali pengguna meminta untuk menjalankan arahan Beecli atau menyelesaikan masalahnya."
+description_vi: "Sử dụng Beecli để tương tác với nền tảng Beetrade cho xác thực, dữ liệu thị trường, thao tác bot/chiến lược, cảnh báo, tài khoản và quy trình danh mục đầu tư Quy trình. Sử dụng Kỹ năng này bất cứ khi nào người dùng yêu cầu chạy lệnh Beecli hoặc khắc phục sự cố."
 metadata:
   openclaw:
     requires:

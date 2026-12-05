@@ -1,6 +1,10 @@
 ---
 name: private-web-search-searchxng
 description: 使用 SearXNG 自托管私人网络搜索。当隐私很重要、外部 API 被阻止、您需要搜索但不跟踪或希望避免付费搜索 API 时使用。
+description_en: "Self-host private web search with SearXNG. Use when privacy is important, external API is blocked, you need to search but not track, or want to avoid paid searches for API."
+description_ar: "البحث على الويب الخاص بالاستضافة الذاتية باستخدام SearXNG. يُستخدم عندما تكون الخصوصية مهمة، أو يكون API خارجيًا محظورًا، أو تحتاج إلى البحث ولكن لا تتبعه، أو تريد تجنب عمليات البحث المدفوعة عن API."
+description_ms: "Carian web peribadi yang dihoskan sendiri menggunakan SearXNG. Digunakan apabila privasi penting, API luaran disekat, anda perlu mencari tanpa penjejakan atau ingin mengelakkan API carian berbayar."
+description_vi: "Tìm kiếm web riêng tư tự lưu trữ bằng SearXNG. Dùng khi quyền riêng tư quan trọng, API bên ngoài bị chặn, bạn cần tìm kiếm mà không bị theo dõi hoặc muốn tránh API tìm kiếm trả phí."
 metadata:
   {
     "openclaw":

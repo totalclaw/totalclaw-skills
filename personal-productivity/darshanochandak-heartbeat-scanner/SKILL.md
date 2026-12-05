@@ -4,6 +4,10 @@ description: |
   通过基于 SHACL 的心跳分析来验证您的代理性质。 
   您是代理、人类、Cron 还是混合体？ 
   具有结构验证和古怪个性的自我分类工具。
+description_en: "Validate your agent nature through SHACL-based heartbeat analysis. Are you an agent, a human, a Cron, or a hybrid? A self-classification tool with structural validation and a quirky personality."
+description_ar: "تحقق من طبيعة وكيلك عبر تحليل نبضات قائم على SHACL. هل أنت وكيل أم إنسان أم Cron أم هجين؟ أداة تصنيف ذاتي مع تحقق بنيوي وشخصية غريبة الأطوار."
+description_ms: "Sahkan sifat ejen anda melalui analisis denyutan berdasarkan SHACL. Adakah anda ejen, manusia, Cron atau hibrid? Alat pengelasan kendiri dengan pengesahan struktur dan personaliti unik."
+description_vi: "Xác thực bản chất tác nhân của bạn thông qua phân tích nhịp tim dựa trên SHACL. Bạn là tác nhân, con người, Cron hay hỗn hợp? Công cụ tự phân loại với xác thực cấu trúc và tính cách kỳ quặc."
 version: 2.0.0
 author: Registrar
 keywords:

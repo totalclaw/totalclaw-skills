@@ -2,6 +2,10 @@
 name: shed
 description: |
   长期运行的 LLM 代理的上下文窗口卫生。何时以及如何压缩、屏蔽、切换或委托上下文的决策规则 — 由研究支持（JetBrains/NeurIPS 2025、OpenHands、Letta/MemGPT、LLMLingua）。当代理运行较长的会话、积累大量工具输出、接近上下文限制或遭受压缩/溢出时使用。在设计需要随时间管理上下文的代理架构时也可以使用。
+description_en: "Context window hygiene for long-running LLM agents. Decision rules for when and how to compress, mask, switch, or delegate context - backed by research (JetBrains/NeurIPS 2025, OpenHands, Letta/MemGPT, LLMLingua). Use when agents run long sessions, accumulate large tool outputs, approach context limits, or suffer from compaction/overflow. Also use when designing agent architectures that need to manage context over time."
+description_ar: "نظافة نافذة السياق لوكلاء LLM طويلة التشغيل. قواعد قرار حول متى وكيف تُضغط السياق أو تُقنّع أو تُبدّل أو تُفوّض — مدعومة بالبحث (JetBrains/NeurIPS 2025، OpenHands، Letta/MemGPT، LLMLingua). يُستخدم عندما يشغّل الوكيل جلسات طويلة، أو يراكم مخرجات أدوات كثيرة، أو يقترب من حدود السياق، أو يعاني من الضغط/الفيض. يمكن استخدامه أيضًا عند تصميم بنى وكلاء تحتاج إلى إدارة السياق بمرور الوقت."
+description_ms: "Kebersihan tetingkap konteks untuk ejen LLM yang berjalan lama. Peraturan keputusan tentang bila dan cara memampatkan, menutup, menukar atau mewakilkan konteks — disokong oleh penyelidikan (JetBrains/NeurIPS 2025, OpenHands, Letta/MemGPT, LLMLingua). Gunakan apabila ejen berjalan Sesi yang panjang, mengumpul banyak output alat, menghampiri had konteks atau mengalami pemampatan/luapan. Boleh juga digunakan semasa mereka bentuk seni bina ejen yang perlu mengurus konteks dari semasa ke semasa."
+description_vi: "Vệ sinh cửa sổ ngữ cảnh cho các tác nhân LLM chạy dài hạn. Các quy tắc quyết định khi nào và cách nén, che chắn, chuyển đổi hoặc ủy thác ngữ cảnh — được nghiên cứu hỗ trợ (JetBrains/NeurIPS 2025, OpenHands, Letta/MemGPT, LLMLingua). Dùng khi tác nhân chạy Phiên dài, tích lũy nhiều đầu ra công cụ, gần giới hạn ngữ cảnh hoặc bị nén/tràn. Cũng có thể dùng khi thiết kế kiến trúc tác nhân cần quản lý ngữ cảnh theo thời gian."
 
 ---
 

@@ -2,6 +2,10 @@
 name: lofy-home
 description: |
   Lofy AI 助手的智能家居控制 — 场景模式（学习、放松、睡眠、早晨、苦差）、通过 Home Assistant REST API 进行设备管理、基于状态的自动化、灯光、音乐、恒温器的自然语言命令和 PC 局域网唤醒。在控制智能家居设备、激活场景模式或管理家庭自动化时使用。
+description_en: "Smart home control for the Lofy AI assistant — scene modes (study, relax, sleep, morning, chores), device management via the Home Assistant REST API, state-based automation, and natural language commands for lights, music, thermostats, and PC wake-on-LAN. Use when controlling smart home devices, activating scene modes, or managing home automation."
+description_ar: "التحكم المنزلي الذكي لمساعد Lofy AI — أوضاع المشاهد (الدراسة، الاسترخاء، النوم، الصباح، الأعمال الروتينية)، وإدارة الأجهزة عبر Home Assistant REST API، والأتمتة القائمة على الحالة، والأوامر باللغة الطبيعية للإضاءة والموسيقى والثرموستات، وإيقاظ الكمبيوتر عبر LAN. يُستخدم عند التحكم في أجهزة المنزل الذكي أو تفعيل أوضاع المشاهد أو إدارة أتمتة المنزل."
+description_ms: "Kawalan rumah pintar pembantu Lofy AI — mod senario (belajar, berehat, tidur, pagi, kerja rumah), pengurusan peranti melalui Home Assistant REST API, automasi berasaskan keadaan, arahan bahasa semula jadi untuk lampu, muzik, termostat dan bangun LAN PC. Gunakan semasa mengawal peranti rumah pintar, mengaktifkan mod senario atau mengurus automasi rumah."
+description_vi: "Điều khiển nhà thông minh của trợ lý Lofy AI — chế độ cảnh (học tập, thư giãn, ngủ, buổi sáng, việc nhà), quản lý thiết bị qua Home Assistant REST API, tự động hóa dựa trên trạng thái, lệnh ngôn ngữ tự nhiên cho đèn, nhạc, máy điều nhiệt và đánh thức PC qua LAN. Sử dụng khi điều khiển thiết bị nhà thông minh, kích hoạt chế độ cảnh hoặc quản lý tự động hóa gia đình."
 
 ---
 

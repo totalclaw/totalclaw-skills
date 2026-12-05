@@ -2,6 +2,10 @@
 name: go-install
 version: 1.0.0
 description: Install Go compiler on Linux for Go project compilation and testing
+description_zh: "在 Linux 上安装 Go 编译器，用于 Go 项目的编译和测试"
+description_ar: "تثبيت مترجم Go على Linux لترجمة واختبار مشاريع Go"
+description_ms: "Pasang pengkompil Go pada Linux untuk penyusunan dan pengujian projek Go"
+description_vi: "Cài đặt trình biên dịch Go trên Linux để biên dịch và kiểm thử dự án Go"
 ---
 
 # Go Compiler Installation

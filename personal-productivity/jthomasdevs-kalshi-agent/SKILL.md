@@ -1,6 +1,10 @@
 ---
 name: kalshi-agent
 description: Kalshi 预测市场代理 - 通过 Kalshi v2 API 分析市场并执行交易
+description_en: "Kalshi Prediction Market Agent - Analyze markets and execute trades with Kalshi v2 API"
+description_ar: "وكيل سوق Kalshi للتنبؤ - تحليل الأسواق وتنفيذ الصفقات باستخدام Kalshi v2 API"
+description_ms: "Ejen pasaran ramalan Kalshi - menganalisis pasaran dan melaksanakan dagangan melalui Kalshi v2 API"
+description_vi: "Đại lý thị trường dự đoán Kalshi - Phân tích thị trường và thực hiện giao dịch qua Kalshi v2 API"
 metadata:
   clawdbot:
     emoji: "🎰"

@@ -1,6 +1,10 @@
 ---
 name: seasonal-planting-guide
 description: 园丁的季节性种植日历。找出您的种植区每月种植什么。在规划花园、检查种植时间表或寻找当季植物时使用。安全性：文件导出仅限于安全目录。非常适合家庭园丁、小农和任何规划高效花园的人。
+description_en: "A gardener's seasonal planting calendar. Find out what is growing in your growing area each month. Use when planning your garden, checking planting schedules or looking for plants in season. Security: File export is limited to secure directories. Ideal for home gardeners, small farmers and anyone planning an efficient garden."
+description_ar: "تقويم الزراعة الموسمية للبستاني. اكتشف ما ينمو في منطقتك المتنامية كل شهر. استخدمه عند تخطيط حديقتك أو التحقق من جداول الزراعة أو البحث عن النباتات في الموسم. الأمان: يقتصر تصدير الملفات على الدلائل الآمنة. مثالي للبستانيين المنزليين وصغار المزارعين وأي شخص يخطط لحديقة فعالة."
+description_ms: "Kalendar penanaman bermusim untuk tukang kebun. Ketahui apa yang perlu ditanam setiap bulan di zon penanaman anda. Gunakan semasa merancang taman, menyemak jadual penanaman atau mencari tumbuhan bermusim. Keselamatan: eksport fail terhad kepada direktori selamat. Sangat sesuai untuk tukang kebun rumah, petani kecil dan sesiapa yang merancang taman cekap."
+description_vi: "Lịch trồng theo mùa của người làm vườn. Tìm hiểu mỗi tháng nên trồng gì theo vùng trồng của bạn. Dùng khi lập kế hoạch vườn, kiểm tra lịch trồng hoặc tìm cây theo mùa. Bảo mật: xuất tệp chỉ giới hạn trong thư mục an toàn. Rất phù hợp cho người làm vườn tại gia, nông hộ nhỏ và bất kỳ ai muốn quy hoạch vườn hiệu quả."
 
 ---
 

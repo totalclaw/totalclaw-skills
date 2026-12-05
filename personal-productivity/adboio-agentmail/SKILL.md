@@ -2,6 +2,10 @@
 name: agentmail
 description: |
   专为 AI 客服人员设计的 API 优先电子邮件平台。创建和管理专用电子邮件收件箱，以编程方式发送和接收电子邮件，并使用 Webhook 和实时事件处理基于电子邮件的工作流程。当您需要设置代理电子邮件身份、从代理发送电子邮件、处理传入电子邮件工作流程或使用代理友好的基础架构替换 Gmail 等传统电子邮件提供商时，请使用。
+description_en: "An API-first email platform designed for AI customer service agents. Create and manage dedicated email inboxes, send and receive emails programmatically, and handle email-based workflows with Webhooks and real-time event processing. Use when you need to set up an agent email identity, send emails from an agent, handle incoming email workflows, or replace traditional email providers like Gmail with agent-friendly infrastructure."
+description_ar: "منصة بريد إلكتروني API أولاً مصممة لوكلاء خدمة العملاء بالذكاء الاصطناعي. أنشئ صناديق بريد إلكتروني مخصصة وأدرها، وأرسل رسائل البريد الإلكتروني واستقبلها برمجياً، وعالج سير العمل القائم على البريد الإلكتروني باستخدام Webhooks والأحداث الفورية. استخدمها عندما تحتاج إلى إعداد هوية بريد إلكتروني للوكيل، أو إرسال بريد إلكتروني من الوكيل، أو معالجة سير عمل البريد الوارد، أو استبدال مزوّدي بريد تقليديين مثل Gmail ببنية تحتية صديقة للوكلاء."
+description_ms: "Platform e-mel API utama yang direka khas untuk ejen perkhidmatan pelanggan AI. Cipta dan urus peti masuk e-mel khusus, hantar dan terima e-mel secara pengaturcaraan, serta gunakan Webhook dan pemprosesan peristiwa masa nyata untuk Aliran Kerja aliran kerja berasaskan e-mel. Gunakan apabila anda perlu Tetapan identiti e-mel ejen, menghantar e-mel daripada ejen, mengendalikan Aliran Kerja aliran e-mel masuk atau menggantikan penyedia e-mel tradisional seperti Gmail dengan infrastruktur mesra ejen."
+description_vi: "Nền tảng email ưu tiên API được thiết kế riêng cho nhân viên CSKH AI. Tạo và quản lý hộp thư email chuyên dụng, gửi và nhận email theo lập trình, đồng thời xử lý quy trình Quy trình dựa trên email bằng Webhook và sự kiện thời gian thực. Sử dụng khi bạn cần danh tính email đại lý Cài đặt, gửi email từ đại lý, xử lý quy trình Quy trình email đến hoặc thay thế các nhà cung cấp email truyền thống như Gmail bằng hạ tầng thân thiện với đại lý."
 
 ---
 

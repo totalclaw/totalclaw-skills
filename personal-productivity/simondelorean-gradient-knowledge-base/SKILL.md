@@ -4,6 +4,10 @@ description: |
   DigitalOcean 梯度知识库的社区技能（非官方）。
   构建RAG管道：在DO Spaces中存储文档，配置数据源，
   管理索引，并运行语义或混合搜索查询。
+description_en: "Community skill (unofficial) for DigitalOcean Gradient Knowledge Base. Build RAG pipelines: store documents in DO Spaces, configure data sources, manage indexes, and run semantic or hybrid search queries."
+description_ar: "مهارة مجتمعية (غير رسمية) لقاعدة معرفة DigitalOcean Gradient. ابنِ خط أنابيب RAG: خزّن المستندات في DO Spaces، واضبط مصادر البيانات، وأدر الفهارس، وشغّل استعلامات بحث دلالية أو هجينة."
+description_ms: "Kemahiran komuniti untuk pangkalan pengetahuan DigitalOcean Gradient (tidak rasmi). Bina saluran RAG: simpan dokumen dalam DO Spaces, konfigurasikan sumber data, urus indeks dan jalankan carian semantik atau carian hibrid."
+description_vi: "Kỹ năng cộng đồng (không chính thức) cho cơ sở tri thức DigitalOcean Gradient. Xây dựng pipeline RAG: lưu tài liệu trong DO Spaces, cấu hình nguồn dữ liệu, quản lý chỉ mục và chạy truy vấn tìm kiếm ngữ nghĩa hoặc kết hợp."
 files: ["scripts/*"]
 homepage: https://github.com/Rogue-Iteration/TheBigClaw
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: ryot
 description: 完整的 Ryot 媒体跟踪器，具有进度跟踪、评论、收藏、分析、日历和自动每日/每周报告。通过完整的 GraphQL API 集成来跟踪电视节目、电影、书籍、动漫、游戏。
+description_en: "Complete Ryot media tracker with progress tracking, reviews, collections, analytics, calendar, and automated daily/weekly reports. Track TV shows, movies, books, anime, and games via full GraphQL API integration."
+description_ar: "متتبع وسائط Ryot كامل، مع تتبع التقدم والمراجعات والمفضلات والتحليلات والتقويم وتقارير يومية/أسبوعية تلقائية. تتبّع البرامج التلفزيونية والأفلام والكتب والأنمي والألعاب عبر تكامل GraphQL API كامل."
+description_ms: "Penjejak media Ryot lengkap dengan penjejakan kemajuan, ulasan, kegemaran, analitik, kalendar dan laporan harian/mingguan automatik. Jejak rancangan TV, filem, buku, anime, permainan melalui integrasi API GraphQL lengkap."
+description_vi: "Trình theo dõi phương tiện Ryot hoàn chỉnh với theo dõi tiến độ, đánh giá, yêu thích, phân tích, lịch và báo cáo tự động hàng ngày/hàng tuần. Theo dõi chương trình TV, phim, sách, anime, trò chơi qua tích hợp API GraphQL hoàn chỉnh."
 metadata:
   credentials:
     required:

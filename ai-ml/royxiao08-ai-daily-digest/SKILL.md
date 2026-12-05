@@ -2,6 +2,13 @@
 name: ai-daily-digest
 description: |
   从 90 个顶级黑客新闻博客（由 Karpathy 策划）获取 RSS 提要，使用人工智能对文章进行评分和过滤，并以 Markdown 格式生成每日摘要，其中包含中文翻译的标题、类别分组、趋势亮点和视觉统计（美人鱼图表 + 标签云）。当用户提及“每日摘要”、“RSS 摘要”、“博客摘要”、“AI 博客”、“科技新闻摘要”或要求运行 /digest 命令时使用。触发命令：/digest。
+description_en: >-
+  Fetch RSS feeds from 90 top Hacker News blogs (curated by Karpathy), score and filter articles with AI, and generate a daily digest in Markdown format with Chinese-translated titles, category grouping, trend highlights, and visual stats (Mermaid charts + tag cloud). Use when users mention "daily digest," "RSS digest," "blog digest," "AI blogs," "tech news digest," or ask to run the /digest command. Trigger command: /digest.
+description_ar: >-
+  جلب خلاصات RSS من 90 مدونة تقنية رائدة في Hacker News (منسقة بواسطة Karpathy)، تقييم المقالات وتصفيتها بالذكاء الاصطناعي، وتوليد ملخص يومي بصيغة Markdown يتضمن عناوين مترجمة إلى الصينية، تجميع حسب الفئة، أبرز الاتجاهات وإحصاءات مرئية (مخططات Mermaid + سحابة وسوم). يُستخدم عندما يذكر المستخدم "الملخص اليومي"، "ملخص RSS"، "ملخص المدونات"، "مدونات الذكاء الاصطناعي"، "ملخص أخبار التقنية" أو يطلب تشغيل أمر /digest. أمر التفعيل: /digest.
+description_ms: >-
+  Dapatkan suapan RSS daripada 90 blog Hacker News teratas (disusun oleh Karpathy), nilai dan tapis artikel menggunakan AI, dan jana ringkasan harian dalam format Markdown yang mengandungi tajuk terjemahan Cina, kumpulan kategori, sorotan trend dan statistik visual (carta mermaid + awan tag). Gunakan apabila pengguna menyebut "ringkasan harian", "ringkasan RSS", "ringkasan blog", "blog AI", "ringkasan berita teknologi" atau meminta menjalankan arahan /digest. Arahan pencetus: /digest.
+description_vi: "Lấy nguồn cấp RSS từ 90 blog Hacker News hàng đầu (do Karpathy tuyển chọn), dùng AI để chấm điểm và lọc bài viết, rồi tạo bản tóm tắt hàng ngày ở định dạng Markdown, gồm tiêu đề dịch sang tiếng Trung, nhóm theo danh mục, điểm nổi bật xu hướng và thống kê trực quan (biểu đồ mermaid + đám mây thẻ). Dùng khi người dùng nhắc đến “bản tóm tắt hàng ngày”, “tóm tắt RSS”, “tóm tắt blog”, “blog AI”, “tóm tắt tin công nghệ” hoặc yêu cầu chạy lệnh /digest. Lệnh kích hoạt: /digest."
 
 ---
 

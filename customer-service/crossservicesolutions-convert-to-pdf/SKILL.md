@@ -1,6 +1,10 @@
 ---
 name: convert-to-pdf
 description: 将一个或多个文档上传到跨服务解决方案，轮询直至完成，然后返回转换后的 PDF 的下载 URL（如果有多个文档，则返回 ZIP），将其转换为 PDF。
+description_en: "Uploads one or more documents to the cross-service resolver Solution, polls until complete, then returns a download of the converted PDF URL (or ZIP if there are multiple documents), converts it to PDF."
+description_ar: "يقوم بتحميل مستند واحد أو أكثر إلى حل متعدد الخدمات، والاستقصاء حتى الاكتمال، ثم إرجاع عنوان URL لتنزيل ملف PDF المحوَّل (أو ملف ZIP إذا كانت هناك مستندات متعددة)، وذلك لتحويلها إلى PDF."
+description_ms: "Muat naik satu atau lebih dokumen ke Penyelesaian penyelesaian merentas perkhidmatan, tinjau sehingga selesai, kemudian kembalikan URL muat turun PDF yang ditukar (atau ZIP jika terdapat berbilang dokumen), tukarkannya kepada PDF."
+description_vi: "Tải một hoặc nhiều tài liệu lên giải pháp liên dịch vụ, thăm dò cho đến khi hoàn tất, sau đó trả về URL tải xuống của PDF đã chuyển đổi (hoặc ZIP nếu có nhiều tài liệu), chuyển đổi chúng thành PDF."
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

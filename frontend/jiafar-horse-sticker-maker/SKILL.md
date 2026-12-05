@@ -2,6 +2,10 @@
 name: horse-sticker-maker
 description: |
   创建并部署喜庆的中国新年（2026 年马年）动画 GIF 贴纸制作 Web 应用程序。当用户想要生成自定义的以马为主题的祝福贴纸时使用，部署贴纸生成器H5页面，或创建与微信兼容的红底金马动画GIF动画贴纸。支持自定义文本输入、6帧金马奔腾动画、基于Canvas的gif.js客户端GIF渲染、Vercel部署。
+description_en: "Create and deploy a festive Chinese New Year (2026 Year of the Horse) animated GIF sticker maker web app. Use when the user wants to generate custom horse-themed blessing stickers, deploy a sticker generator H5 page, or create WeChat-compatible red-background golden horse animated GIF stickers. Supports custom text input, 6-frame galloping golden horse animation, Canvas-based gif.js client-side GIF rendering, and Vercel deployment."
+description_ar: "إنشاء ونشر تطبيق ويب لصنع ملصقات GIF متحركة احتفالية بالعام الصيني الجديد (عام الحصان 2026). يُستخدم عندما يريد المستخدم توليد ملصقات تهنئة مخصصة بطابع الحصان، أو نشر صفحة H5 لمولّد الملصقات، أو إنشاء ملصقات GIF متحركة لحصان ذهبي على خلفية حمراء متوافقة مع WeChat. يدعم إدخال نص مخصص، ورسوم متحركة للحصان الذهبي من 6 إطارات، وعرض GIF من جانب العميل عبر gif.js على Canvas، والنشر على Vercel."
+description_ms: "Cipta dan gunakan aplikasi web pembuat pelekat GIF animasi Tahun Baru Cina yang meriah (Tahun Kuda 2026). Gunakan apabila pengguna ingin menjana pelekat ucapan bertema kuda tersuai, menggunakan halaman H5 penjana pelekat, atau mencipta pelekat GIF animasi kuda emas atas latar merah yang serasi dengan WeChat. Menyokong input teks tersuai, animasi kuda emas berlari 6 bingkai, pemaparan GIF pihak klien gif.js berasaskan Canvas, penggunaan Vercel."
+description_vi: "Tạo và triển khai ứng dụng web tạo nhãn dán GIF động mừng Tết Nguyên đán Trung Quốc (năm Bính Ngọ 2026). Dùng khi người dùng muốn tạo nhãn dán chúc mừng chủ đề ngựa tùy chỉnh, triển khai trang H5 tạo nhãn dán, hoặc tạo nhãn dán GIF động ngựa vàng nền đỏ tương thích WeChat. Hỗ trợ nhập văn bản tùy chỉnh, hoạt ảnh ngựa vàng phi nước đại 6 khung hình, kết xuất GIF phía máy khách bằng gif.js dựa trên Canvas, triển khai Vercel."
 
 ---
 

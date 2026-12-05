@@ -1,6 +1,10 @@
 ---
 name: docsync
 description: 从代码自动生成文档并通过 git hook 检测文档偏差。免费自述文件生成 + 付费生活文档。
+description_en: "Automatically generate documentation from code and detect documentation deviations via git hooks. Free readme generation + paid life documentation."
+description_ar: "قم بإنشاء الوثائق تلقائيًا من التعليمات البرمجية واكتشف انحرافات الوثائق عبر خطافات git. إنشاء الملف التمهيدي مجانًا + وثائق الحياة المدفوعة."
+description_ms: "Jana dokumentasi secara automatik daripada kod dan kesan sisihan dokumentasi melalui git hook. Penjanaan fail README percuma + dokumentasi hidup berbayar."
+description_vi: "Tự động tạo tài liệu từ mã và phát hiện lệch tài liệu qua git hook. Tạo README miễn phí + tài liệu sống trả phí."
 homepage: https://docsync.pages.dev
 metadata:
   {

@@ -1,6 +1,10 @@
 ---
 name: funda
 description: 通过本地代理友好的 HTTP 网关搜索和监控 Funda.nl 住房列表
+description_en: "Search and monitor Funda.nl housing listings via the local agent-friendly HTTP gateway"
+description_ar: "ابحث عن قوائم الإسكان الخاصة بـ Funda.nl وراقبها عبر بوابة HTTP المحلية الملائمة للوكلاء"
+description_ms: "Cari dan pantau penyenaraian perumahan Funda.nl melalui gerbang HTTP mesra proksi setempat."
+description_vi: "Tìm kiếm và giám sát danh sách nhà ở Funda.nl thông qua cổng HTTP thân thiện với proxy cục bộ"
 compatibility: Python3, access to internet
 ---
 

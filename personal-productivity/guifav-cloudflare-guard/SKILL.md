@@ -1,6 +1,10 @@
 ---
 name: cloudflare-guard
 description: 配置和管理 Cloudflare DNS、缓存、安全规则、速率限制和 Workers
+description_en: "Configure and manage Cloudflare DNS, cache, security rules, rate limits, and Workers"
+description_ar: "قم بتكوين وإدارة Cloudflare DNS وذاكرة التخزين المؤقت وقواعد الأمان وحدود الأسعار والعاملين"
+description_ms: "Konfigurasikan dan urus Cloudflare DNS, cache, peraturan keselamatan, had kadar dan Workers"
+description_vi: "Cấu hình và quản lý Cloudflare DNS, bộ nhớ đệm, quy tắc bảo mật, giới hạn tốc độ và Workers"
 user-invocable: true
 ---
 

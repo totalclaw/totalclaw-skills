@@ -1,6 +1,10 @@
 ---
 name: mta
 description: NYC MTA 交通 — 纽约市地铁和公交系统的实时地铁到达、公交车预测、服务警报以及路线信息。当用户询问纽约市公共交通、地铁时间、MTA 巴士到达、服务提醒或附近车站时使用。
+description_en: "NYC MTA Transit — Real-time subway arrivals, bus forecasts, service alerts, and route information for the New York City subway and bus systems. Used when users ask about New York City public transportation, subway times, MTA bus arrivals, service reminders, or nearby stations."
+description_ar: "NYC MTA Transit - وصول مترو الأنفاق في الوقت الفعلي، وتنبؤات الحافلات، وتنبيهات الخدمة، ومعلومات المسار لأنظمة مترو الأنفاق والحافلات في مدينة نيويورك. يُستخدم عندما يسأل المستخدمون عن وسائل النقل العام في مدينة نيويورك، أو أوقات مترو الأنفاق، أو وصول حافلات MTA، أو تذكيرات الخدمة، أو المحطات القريبة."
+description_ms: "Pengangkutan NYC MTA — ketibaan kereta api bawah tanah dan ramalan bas masa nyata, makluman perkhidmatan serta maklumat laluan untuk sistem kereta api bawah tanah dan bas New York City. Gunakan apabila pengguna bertanya tentang pengangkutan awam New York City, masa kereta api bawah tanah, ketibaan bas MTA, makluman perkhidmatan atau stesen berdekatan."
+description_vi: "NYC MTA Giao thông — thời gian đến tàu điện ngầm và dự báo xe buýt theo thời gian thực, cảnh báo dịch vụ và thông tin tuyến của hệ thống tàu điện ngầm và xe buýt Thành phố New York. Dùng khi người dùng hỏi về giao thông công cộng NYC, giờ tàu điện ngầm, giờ xe buýt MTA đến, nhắc nhở dịch vụ hoặc ga gần đó."
 homepage: "https://github.com/brianleach/mta-skill"
 license: MIT
 metadata:

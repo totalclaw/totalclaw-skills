@@ -1,6 +1,10 @@
 ---
 name: Clank Human Bitcoin Address
 description: 代理优先服务，用于通过 L402 比特币支付在 clank.money 上注册和管理人类比特币地址 (BIP-353)。
+description_en: "Proxy priority service for registering and managing human Bitcoin addresses on clank.money via L402 Bitcoin payments (BIP-353)."
+description_ar: "خدمة أولوية الوكيل لتسجيل وإدارة عناوين Bitcoin البشرية على clank.money عبر مدفوعات L402 Bitcoin (BIP-353)."
+description_ms: "Perkhidmatan berasaskan ejen untuk mendaftar dan mengurus alamat Bitcoin manusia (BIP-353) di clank.money melalui pembayaran Bitcoin L402."
+description_vi: "Dịch vụ ưu tiên đại lý để đăng ký và quản lý địa chỉ Bitcoin của con người (BIP-353) trên clank.money thông qua thanh toán Bitcoin L402."
 
 ---
 

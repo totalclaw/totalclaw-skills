@@ -2,6 +2,14 @@
 name: outreach-and-prospecting
 description: |
   开展冷热外展活动，寻找并吸引潜在客户或合作伙伴。在构建勘探渠道、撰写冷淡电子邮件或 LinkedIn 消息、识别和筛选潜在客户、规划外展策略或作为个体企业家扩大潜在客户开发时使用。涵盖潜在客户识别、资格框架、冷电子邮件写作、LinkedIn 外展、多点触控序列和跟踪。触发“冷外展”、“勘探”、“寻找客户”、“冷电子邮件”、“LinkedIn 外展”、“潜在客户开发”、“外展策略”、“建立渠道”、“寻找客户”。
+description_en: >-
+  Run cold and warm outreach campaigns to find and attract potential customers or partners. Use when building a prospecting pipeline, writing cold emails or LinkedIn messages, identifying and qualifying leads, planning outreach strategy, or scaling lead generation as a solo entrepreneur. Covers lead identification, qualification frameworks, cold email writing, LinkedIn outreach, multi-touch sequences, and tracking. Triggers: "cold outreach", "prospecting", "find customers", "cold email", "LinkedIn outreach", "lead generation", "outreach strategy", "build pipeline", "find clients".
+description_ar: >-
+  تنفيذ حملات تواصل بارد ودافئ للعثور على العملاء المحتملين أو الشركاء وجذبهم. تُستخدم عند بناء قنوات الاستكشاف، أو كتابة رسائل بريد إلكتروني باردة أو رسائل LinkedIn، أو تحديد العملاء المحتملين وتصفيتهم، أو تخطيط استراتيجية التواصل، أو توسيع تطوير العملاء المحتملين كرائد أعمال فردي. تشمل تحديد العملاء المحتملين، وأطر التأهيل، وكتابة البريد الإلكتروني البارد، والتواصل عبر LinkedIn، والتسلسلات متعددة نقاط الاتصال، والتتبّع. عبارات التشغيل: "تواصل بارد"، "استكشاف"، "العثور على عملاء"، "بريد إلكتروني بارد"، "تواصل LinkedIn"، "تطوير العملاء المحتملين"، "استراتيجية التواصل"، "بناء قناة"، "العثور على عملاء".
+description_ms: >-
+  Jalankan kempen jangkauan sejuk dan hangat untuk mencari dan menarik prospek atau rakan kongsi. Gunakan semasa membina saluran prospek, menulis e-mel sejuk atau mesej LinkedIn, mengenal pasti dan menyaring prospek, merancang strategi jangkauan atau mengembangkan pembangunan prospek sebagai usahawan individu. Merangkumi pengenalpastian prospek, rangka kerja kelayakan, penulisan e-mel sejuk, jangkauan LinkedIn, jujukan berbilang sentuhan dan penjejakan. Pencetus "jangkauan sejuk", "prospek", "cari pelanggan", "e-mel sejuk", "jangkauan LinkedIn", "pembangunan prospek", "strategi jangkauan", "bina saluran", "cari pelanggan".
+description_vi: >-
+  Triển khai hoạt động tiếp cận nóng lạnh, tìm kiếm và thu hút khách hàng tiềm năng hoặc đối tác. Sử dụng khi xây dựng kênh khai thác, viết email tiếp cận lạnh hoặc tin nhắn LinkedIn, xác định và sàng lọc khách hàng tiềm năng, lập kế hoạch chiến lược tiếp cận hoặc mở rộng phát triển khách hàng tiềm năng với tư cách doanh nhân cá nhân. Bao gồm nhận diện khách hàng tiềm năng, khung đánh giá, viết email tiếp cận lạnh, tiếp cận LinkedIn, chuỗi đa điểm chạm và theo dõi. Kích hoạt "tiếp cận lạnh", "khai thác", "tìm khách hàng", "email tiếp cận lạnh", "tiếp cận LinkedIn", "phát triển khách hàng tiềm năng", "chiến lược tiếp cận", "xây dựng kênh", "tìm khách hàng".
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: siyuan-notes-skill
 description: "思源笔记工具——搜索、阅读、编辑、组织用户的笔记。Use when user says: 搜索笔记、查找文档、打开文档、阅读笔记、编辑笔记、创建文档、修改块、思源笔记、SiYuan、整理文档、管理标签、Daily Note、反向链接、最近修改、PMF补丁、SQL查询blocks。不要用于与思源笔记无关的通用编程或问答任务。"
+description_en: "Siyuan Note Tool - Search, read, edit, and organize users' notes. Use when user says: Search notes, find documents, open documents, read notes, edit notes, create documents, modify blocks, Siyuan notes, SiYuan, organize documents, manage tags, Daily Note, backlinks, recent modifications, PMF patches, SQL query blocks. Do not use it for general programming or Q&A tasks unrelated to Siyuan Notes."
+description_ar: "؛ Siyuan Note Tool - بحث، وقراءة، وتحرير، وتنظيم ملاحظات المستخدمين. يُستخدم عندما يقول المستخدم: البحث في الملاحظات، والعثور على المستندات، وفتح المستندات، وقراءة الملاحظات، وتحرير الملاحظات، وإنشاء المستندات، وتعديل الكتل، وملاحظات Siyuan، وSiYuan، وتنظيم المستندات، وإدارة العلامات، والملاحظة اليومية، والروابط الخلفية، والتعديلات الأخيرة، وتصحيحات PMF، SQL كتل الاستعلام. لا تستخدمه في البرمجة العامة أو مهام الأسئلة والأجوبة التي لا علاقة لها بـ Siyuan Notes."
+description_ms: "Alat Nota Siyuan - Cari, baca, sunting dan urus nota pengguna. Gunakan apabila pengguna berkata: Cari nota, cari dokumen, buka dokumen, baca nota, sunting nota, cipta dokumen, ubah blok, nota Siyuan, SiYuan, urus dokumen, urus tag, Nota Harian, pautan balik, pengubahsuaian terkini, tampalan PMF, blok pertanyaan SQL. Jangan gunakannya untuk tugas pengaturcaraan umum atau soal jawab yang tidak berkaitan dengan Nota Siyuan."
+description_vi: "Công cụ SiYuan Note — tìm kiếm, đọc, chỉnh sửa, sắp xếp ghi chú của người dùng. Use when user says: tìm kiếm ghi chú, tìm tài liệu, mở tài liệu, đọc ghi chú, chỉnh sửa ghi chú, tạo tài liệu, sửa block, SiYuan Note, SiYuan, sắp xếp tài liệu, quản lý thẻ, Daily Note, liên kết ngược, sửa đổi gần đây, bản vá PMF, SQL truy vấn blocks. Không dùng cho các tác vụ lập trình hoặc hỏi đáp chung không liên quan đến SiYuan Note."
 allowed-tools: "Bash"
 license: MIT
 compatibility: "Requires Node.js 18+. Needs a running SiYuan kernel with API access. Claude Code only."

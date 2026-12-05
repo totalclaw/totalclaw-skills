@@ -3,6 +3,10 @@ name: agent-chat-ux
 version: 1.4.0
 author: Charles Sears
 description: OpenClaw Control UI 的多代理 UX — 代理选择器、每个代理会话、带搜索功能的会话历史记录查看器、带有友好名称的代理过滤会话选项卡、创建代理向导、表情符号选择器和后端代理 CRUD。
+description_en: "OpenClaw Multi-agent UX for Control UI — Agent selector, per-agent Session, Session history viewer with search functionality, agent filtering Session tab with friendly names, create agent wizard, emoji selector, and backend agent CRUD."
+description_ar: "تجربة مستخدم متعددة الوكلاء لواجهة OpenClaw Control UI - محدد الوكيل، وجلسة لكل وكيل، وعارض سجل الجلسات مع وظيفة البحث، وعلامات تبويب الجلسات المصفاة حسب الوكيل بأسماء مألوفة، ومعالج إنشاء الوكيل، ومحدد الرموز التعبيرية، وCRUD للوكلاء في الواجهة الخلفية."
+description_ms: "OpenClaw UX berbilang ejen untuk Control UI — pemilih ejen, Sesi setiap ejen, penyampai sejarah Sesi dengan carian, tab penapis ejen Sesi dengan nama mesra, wizard cipta ejen, pemilih emoji dan CRUD ejen bahagian belakang."
+description_vi: "OpenClaw UX đa agent của Control UI — bộ chọn agent, Phiên mỗi agent, trình xem lịch sử Phiên có tìm kiếm, tab lọc agent Phiên với tên thân thiện, trình hướng dẫn tạo agent, bộ chọn biểu tượng cảm xúc và CRUD agent phía backend."
 
 ---
 

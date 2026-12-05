@@ -1,6 +1,10 @@
 ---
 name: video-call-agent
 description: Start a video call with a real-time AI avatar using the Runway Characters API. The agent sends the user a call invite link — for standups, urgent alerts, check-ins, or any conversation that's better face-to-face.
+description_zh: "使用 Runway Characters API 与实时 AI 虚拟形象发起视频通话。智能体会向用户发送通话邀请链接——适用于站会、紧急提醒、签到或任何更适合面对面进行的对话。"
+description_ar: "بدء مكالمة فيديو مع صورة رمزية بالذكاء الاصطناعي في الوقت الفعلي باستخدام Runway Characters API. يرسل الوكيل للمستخدم رابط دعوة للمكالمة — للاجتماعات الدورية أو التنبيهات العاجلة أو المتابعة أو أي محادثة يكون فيها التواصل وجهًا لوجه أفضل."
+description_ms: "Mulakan panggilan video dengan avatar AI masa nyata menggunakan API Runway Characters. Ejen menghantar pautan jemputan panggilan kepada pengguna — untuk standup, makluman mendesak, semakan atau sebarang perbualan yang lebih baik secara bersemuka."
+description_vi: "Bắt đầu cuộc gọi video với avatar AI thời gian thực bằng API Runway Characters. Agent gửi cho người dùng liên kết mời gọi - cho standup, cảnh báo khẩn cấp, hỏi thăm hoặc bất kỳ cuộc trò chuyện nào phù hợp hơn khi trực tiếp."
 user-invocable: true
 metadata: {"openclaw":{"emoji":"📞","requires":{"env":["RUNWAYML_API_SECRET"],"bins":["node","npm"]},"install":[{"id":"node","kind":"node","package":"openclaw-video-call","bins":["openclaw-video-call"],"label":"Install Video Call (npm)"}],"primaryEnv":"RUNWAYML_API_SECRET","source":"https://www.npmjs.com/package/openclaw-video-call","repository":"https://github.com/runwayml/openclaw-skills"}}
 ---

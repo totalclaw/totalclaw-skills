@@ -1,6 +1,10 @@
 ---
 name: Product Management OS
 description: 完整的产品管理系统——发现、优先级、路线图、指标和跨职能领导。在构建产品、运行发现、确定功能优先级、编写规格、规划发布或衡量结果时使用。
+description_en: "Complete product management system – discovery, prioritization, roadmap, metrics and cross-functional leadership. Use when building a product, running discovery, prioritizing features, writing specs, planning a release, or measuring results."
+description_ar: "نظام كامل لإدارة المنتج - الاكتشاف وتحديد الأولويات وخريطة الطريق والمقاييس والقيادة متعددة الوظائف. يُستخدم عند إنشاء منتج، أو تشغيل الاكتشاف، أو تحديد أولويات الميزات، أو كتابة المواصفات، أو التخطيط لإصدار، أو قياس النتائج."
+description_ms: "Sistem pengurusan produk lengkap — penemuan, keutamaan, peta jalan, metrik dan kepimpinan merentas fungsi. Guna semasa membina produk, menjalankan penemuan, mengutamakan ciri, menulis spesifikasi, merancang pelancaran atau mengukur hasil."
+description_vi: "Hệ thống quản lý sản phẩm hoàn chỉnh — khám phá, ưu tiên, lộ trình, chỉ số và lãnh đạo đa chức năng. Sử dụng khi xây dựng sản phẩm, chạy khám phá, ưu tiên tính năng, viết đặc tả, lập kế hoạch phát hành hoặc đo lường kết quả."
 metadata: {"clawdbot":{"emoji":"🎯","os":["linux","darwin","win32"]}}
 ---
 

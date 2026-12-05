@@ -1,6 +1,10 @@
 ---
 name: technical-doc-generator
 description: 从代码库生成专业技术文档 - API 文档、自述文件、架构图、变更日志和入门指南。在编写文档、创建 API 文档或交付文档项目时使用。
+description_en: "Generate professional technical documentation from the code base - API documentation, readme files, architecture diagrams, changelogs and getting started guides. Use when writing documentation, creating API documentation, or delivering documentation projects."
+description_ar: "أنشئ وثائق فنية احترافية من قاعدة التعليمات البرمجية - وثائق API وملفات التمهيدي ومخططات البنية وسجلات التغيير وأدلة البدء. يُستخدم عند كتابة الوثائق، أو إنشاء وثائق API، أو تسليم مشاريع التوثيق."
+description_ms: "Jana dokumentasi teknikal profesional daripada pangkalan kod - dokumentasi API, fail README, gambar rajah seni bina, log perubahan dan panduan permulaan. Gunakan semasa menulis dokumentasi, mencipta dokumentasi API atau menyampaikan projek dokumentasi."
+description_vi: "Tạo tài liệu kỹ thuật chuyên nghiệp từ cơ sở mã - tài liệu API, tệp README, sơ đồ kiến trúc, nhật ký thay đổi và hướng dẫn bắt đầu. Dùng khi viết tài liệu, tạo tài liệu API hoặc bàn giao dự án tài liệu."
 argument-hint: "[path-or-repo] [doc-type]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 ---

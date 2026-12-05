@@ -1,6 +1,10 @@
 ---
 name: minimax-video
 description: 使用智谱网络搜索 API 进行互联网搜索。当用户请求网络搜索、最新新闻或需要当前信息时使用。
+description_en: "Conduct an Internet search using the Zhipu Web Search API. Used when the user requests a web search, the latest news, or needs current information."
+description_ar: "قم بإجراء بحث على الإنترنت باستخدام Zhipu Web Search API. يتم استخدامه عندما يطلب المستخدم إجراء بحث على الويب أو آخر الأخبار أو عندما يحتاج إلى معلومات حالية."
+description_ms: "Gunakan carian internet API Zhipu untuk carian internet. Digunakan apabila pengguna meminta carian internet, berita terkini atau memerlukan maklumat semasa."
+description_vi: "Sử dụng tìm kiếm web Zhipu API để tìm kiếm trên internet. Dùng khi người dùng yêu cầu tìm kiếm web, tin tức mới nhất hoặc cần thông tin hiện tại."
 allowed-tools: Bash(curl:*) Bash(jq:*)
 env:
   - MINIMAX_API_KEY

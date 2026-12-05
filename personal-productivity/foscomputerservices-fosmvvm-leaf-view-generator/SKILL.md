@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-leaf-view-generator
 description: 为 FOSMVVM WebApp 生成叶模板。创建全页视图和渲染 ViewModel 的 HTML 在线片段。
+description_en: "Generate leaf template for FOSMVVM WebApp. Create full-page views and render HTML online snippets of ViewModels."
+description_ar: "إنشاء قالب ورقة لـ FOSMVVM WebApp. قم بإنشاء عروض بملء الصفحة وعرض مقتطفات HTML عبر الإنترنت من ViewModels."
+description_ms: "Jana templat daun untuk FOSMVVM WebApp. Cipta paparan halaman penuh dan coretan HTML dalam talian yang memaparkan ViewModel."
+description_vi: "Tạo mẫu lá cho FOSMVVM WebApp. Tạo chế độ xem toàn trang và đoạn HTML trực tuyến để kết xuất ViewModel."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "🍃", "os": ["darwin", "linux"]}}
 ---

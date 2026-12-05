@@ -1,6 +1,10 @@
 ---
 name: x402
 description: "Internet-native payments using the HTTP 402 Payment Required standard. Set up as a buyer to pay for API access, or as a seller to monetize your APIs."
+description_zh: "使用 HTTP 402 Payment Required 标准的互联网原生支付。可作为买方设置以支付 API 访问费用，或作为卖方将你的 API 变现。"
+description_ar: "مدفوعات أصلية للإنترنت باستخدام معيار HTTP 402 Payment Required. اضبطه كمشترٍ للدفع مقابل الوصول إلى API، أو كبائع لتحقيق الدخل من واجهات API الخاصة بك."
+description_ms: "Pembayaran asli internet menggunakan piawaian HTTP 402 Payment Required. Sediakan sebagai pembeli untuk membayar akses API, atau sebagai penjual untuk memonetisasi API anda."
+description_vi: "Thanh toán bản địa internet sử dụng tiêu chuẩn HTTP 402 Payment Required. Thiết lập với tư cách người mua để trả tiền truy cập API, hoặc người bán để kiếm tiền từ API của bạn."
 metadata: {"openclaw":{"emoji":"💸"}}
 ---
 

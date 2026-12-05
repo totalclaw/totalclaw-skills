@@ -1,6 +1,10 @@
 ---
 name: context-aware-delegation
 description: 使用sessions_history从主会话中提供独立会话（cron作业、子代理、事件处理程序）完整的对话上下文。使用昂贵的上下文（十四行诗级别的意识）运行廉价的后台任务（俳句）——两全其美。
+description_en: "Use sessions_history to provide an independent Session (cron job, subagent, event handler) complete Chat context from the main Session. Run cheap background tasks (haiku) with expensive context (sonnet-level awareness) - the best of both worlds."
+description_ar: "استخدم session_history لتوفير جلسة مستقل (cron وظيفة، وكيل فرعي، معالج الأحداث) أكمل سياق المحادثة من جلسة الرئيسي. قم بتشغيل مهام خلفية رخيصة (هايكو) مع سياق باهظ الثمن (الوعي على مستوى السوناتة) - أفضل ما في العالمين."
+description_ms: "Gunakan sessions_history untuk menyediakan konteks Sembang penuh bagi Sesi bebas (cron kerja, subagen, pengendali peristiwa) daripada Sesi utama. Jalankan tugas latar belakang murah (haiku) dengan konteks mahal (kesedaran tahap soneta) — yang terbaik daripada kedua-duanya."
+description_vi: "Sử dụng sessions_history để cung cấp ngữ cảnh Trò chuyện đầy đủ cho các Phiên độc lập (cron tác vụ, tác nhân phụ, trình xử lý sự kiện) từ Phiên chính. Chạy các tác vụ nền giá rẻ (haiku) với ngữ cảnh đắt đỏ (nhận thức cấp sonnet) — tốt nhất cả hai thế giới."
 homepage: https://gitlab.com/rgba_research/context-aware-delegation
 author: RGBA Research
 metadata:

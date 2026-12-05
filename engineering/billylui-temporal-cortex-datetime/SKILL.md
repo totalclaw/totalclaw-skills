@@ -1,6 +1,13 @@
 ---
 name: temporal-cortex-datetime
 description: 转换时区、解析自然语言时间（“下周二下午 2 点”）、计算持续时间并通过 DST 感知调整时间戳。无需凭据 - 所有工具在一次性二进制安装后完全离线运行。
+description_en: >-
+  Convert time zones, parse natural language times ("next Tuesday at 2pm"), calculate durations and adjust timestamps with DST awareness. No credentials required - all tools run completely offline after a one-time binary installation.
+description_ar: >-
+  تحويل المناطق الزمنية، وتحليل أوقات اللغة الطبيعية ("الثلاثاء القادم الساعة 2 بعد الظهر")، وحساب الفترات وضبط الطوابع الزمنية مع الوعي بالتوقيت الصيفي. لا توجد بيانات اعتماد مطلوبة - تعمل جميع الأدوات دون اتصال بالإنترنت تمامًا بعد التثبيت الثنائي لمرة واحدة.
+description_ms: >-
+  Tukar zon waktu, huraikan masa bahasa semula jadi ("Selasa depan pukul 2 petang"), kira tempoh dan laraskan cap masa dengan kesedaran DST. Tiada kelayakan diperlukan - semua alat berjalan sepenuhnya luar talian selepas pemasangan binari sekali sahaja.
+description_vi: "Múi giờ chuyển đổi, phân tích thời gian ngôn ngữ tự nhiên (“2 giờ chiều thứ Ba tới”), tính thời lượng và điều chỉnh dấu thời gian nhận biết DST. Không cần thông tin xác thực - tất cả công cụ chạy hoàn toàn ngoại tuyến sau khi cài đặt nhị phân một lần."
 license: MIT
 compatibility: |-
   Requires npx (Node.js 18+) or Docker to install the MCP server binary (one-time). After installation, all 5 tools run fully offline with zero network access. No OAuth or credentials needed. Works with Claude Code, Claude Desktop, Cursor, Windsurf, and any MCP-compatible client.

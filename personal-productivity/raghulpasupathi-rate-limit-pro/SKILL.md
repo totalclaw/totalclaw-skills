@@ -3,6 +3,10 @@ id: rate-limit-pro
 version: 1.0.0
 name: Rate Limit Pro
 description: 具有分层控制和配额管理的高级速率限制
+description_en: "Advanced rate limiting with layered control and quota management"
+description_ar: "تحديد المعدل المتقدم مع التحكم متعدد الطبقات وإدارة الحصص"
+description_ms: "Penghadan kadar lanjutan dengan kawalan berlapis dan pengurusan kuota"
+description_vi: "Giới hạn tốc độ nâng cao với kiểm soát phân tầng và quản lý hạn ngạch"
 author: NeoClaw Team
 category: utility
 tags:

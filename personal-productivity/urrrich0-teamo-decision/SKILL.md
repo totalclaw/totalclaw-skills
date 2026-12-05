@@ -1,6 +1,10 @@
 ---
 name: teamo-decision
 description: 用于团队决策任务的人工智能代理
+description_en: "Artificial intelligence agents for team decision-making tasks"
+description_ar: "عملاء الذكاء الاصطناعي لمهام صنع القرار الجماعي"
+description_ms: "Ejen AI untuk tugas keputusan pasukan"
+description_vi: "Tác nhân AI cho tác vụ ra quyết định nhóm"
 
 ---
 

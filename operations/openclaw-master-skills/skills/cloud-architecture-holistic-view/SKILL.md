@@ -1,6 +1,10 @@
 ---
 name: cloud-architecture-holistic-view
 description: Holistic view of your entire cloud architecture. See all architecture diagrams, directories, and risk assessments across your account.
+description_zh: "全面查看你的整个云架构。查看账户内所有架构图、目录和风险评估。"
+description_ar: "رؤية شاملة لبنية سحابتك بأكملها. اطّلع على جميع مخططات البنية والأدلة وتقييمات المخاطر عبر حسابك."
+description_ms: "Pandangan holistik keseluruhan seni bina awan anda. Lihat semua rajah seni bina, direktori dan penilaian risiko merentas akaun anda."
+description_vi: "Cái nhìn toàn diện về toàn bộ kiến trúc đám mây của bạn. Xem tất cả sơ đồ kiến trúc, thư mục và đánh giá rủi ro trên tài khoản của bạn."
 metadata: {"openclaw": {"emoji": "☁️", "requires": {"bins": ["python3"], "env": ["TENCENTCLOUD_SECRET_ID", "TENCENTCLOUD_SECRET_KEY"]}, "permissions": ["network:https://*.tencentcloudapi.com", "network:https://cloud.tencent.com", "fs:~/.tencent-cloudq/"], "security": {"iam_operations": ["cam:GetRole", "cam:CreateRole", "cam:AttachRolePolicy", "cam:DeleteRole", "cam:DescribeRoleList", "sts:AssumeRole", "sts:GetCallerIdentity", "advisor:CreateAdvisorAuthorization"], "iam_note": "角色创建/删除为独立步骤，需用户明确同意后执行：create_role.py 创建角色，cleanup.py --cloud 删除角色；check_env.py 仅做只读检测；CreateAdvisorAuthorization 开通智能顾问需用户明确同意", "data_handling": "临时凭证仅在内存中使用，不持久化存储；配置文件仅保存角色 ARN，不保存密钥"}}}
 ---
 

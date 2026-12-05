@@ -1,6 +1,10 @@
 ---
 name: intercom
 description: 操作本地 Intercom 对等点 (Pear)，用于 P2P 代理消息传递（侧通道）+可选合约状态。使用 SC-Bridge WebSocket 进行代理 I/O。没有安装程序或远程脚本。
+description_en: "Operates a local Intercom peer (Pear) for P2P proxy messaging (side channel) + optional contract state. Use SC-Bridge WebSocket for proxy I/O. There are no installers or remote scripts."
+description_ar: "تشغيل نظير الاتصال الداخلي المحلي (Pear) لمراسلة وكيل P2P (قناة جانبية) + حالة العقد الاختيارية. استخدم SC-Bridge WebSocket للإدخال/الإخراج للوكيل. لا توجد المثبتات أو البرامج النصية عن بعد."
+description_ms: "Kendalikan rakan sebaya Intercom tempatan (Pear) untuk pemesejan proksi P2P (saluran sisi) + status kontrak pilihan. Gunakan SC-Bridge WebSocket untuk I/O proksi. Tiada pemasang atau skrip jauh."
+description_vi: "Thao tác với điểm ngang hàng Intercom cục bộ (Pear), dùng cho truyền tin proxy P2P (kênh phụ) + trạng thái hợp đồng tùy chọn. Dùng SC-Bridge WebSocket để I/O proxy. Không có trình cài đặt hay script từ xa."
 homepage: https://github.com/Trac-Systems/intercom
 metadata: { "openclaw": { "requires": { "bins": ["pear"] } } }
 ---

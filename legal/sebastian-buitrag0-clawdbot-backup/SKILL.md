@@ -1,6 +1,10 @@
 ---
 name: clawdbot-backup
 description: 备份和恢复 ClawdBot 配置、技能、命令和设置。跨设备同步、使用 git 进行版本控制、自动备份以及迁移到新机器。
+description_en: "Back up and restore ClawdBot configuration, Skill, commands, and Settings. Sync across devices, use git for version control, automate backups, and migrate to new machines."
+description_ar: "قم بالنسخ الاحتياطي واستعادة تكوين ClawdBot، مهارة، والأوامر، والإعدادات. قم بالمزامنة عبر الأجهزة، واستخدم git للتحكم في الإصدار، وأتمتة النسخ الاحتياطية، والانتقال إلى الأجهزة الجديدة."
+description_ms: "Sandarkan dan pulihkan konfigurasi ClawdBot, Kemahiran, arahan dan Tetapan. Segerakkan merentas peranti, kawalan versi menggunakan git, sandaran automatik dan migrasi ke mesin baharu."
+description_vi: "Sao lưu và khôi phục cấu hình ClawdBot, Kỹ năng, lệnh và Cài đặt. Đồng bộ đa thiết bị, kiểm soát phiên bản bằng git, sao lưu tự động và chuyển sang máy mới."
 homepage: https://github.com/clawdbot/backup-skill
 metadata: {"clawdbot":{"emoji":"💾","requires":{"bins":["git","tar","rsync"],"env":[]}}}
 ---

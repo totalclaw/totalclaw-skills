@@ -5,6 +5,14 @@ description: |
   密码、OAuth 令牌或 SSH 密钥并将它们写入 .env 文件而不暴露值。
   触发“存储凭据”、“API 密钥”、“管理机密”、“写入 env”、“.env 文件”、
   “凭证”、“密码”、“令牌存储”。
+description_en: >-
+  Secure credential management for agents. Use this skill when the user needs to store API keys, passwords, OAuth tokens, or SSH keys and write them to .env files without exposing values. Triggers on "store credentials", "API key", "manage secrets", "write env", ".env file", "credentials", "password", "token storage".
+description_ar: >-
+  إدارة آمنة لبيانات اعتماد الوكيل. استخدم هذه المهارة عندما يحتاج المستخدم إلى تخزين مفاتيح API أو كلمات المرور أو رموز OAuth أو مفاتيح SSH وكتابتها في ملف .env دون كشف القيم. تُفعَّل عند "تخزين بيانات الاعتماد" و"مفتاح API" و"إدارة الأسرار" و"كتابة env" و"ملف .env" و"بيانات الاعتماد" و"كلمة المرور" و"تخزين الرمز".
+description_ms: >-
+  Pengurusan kelayakan selamat ejen. Gunakan ini apabila pengguna perlu menyimpan kunci API, kata laluan, token OAuth atau kunci SSH dan menulisnya ke fail .env tanpa mendedahkan nilai. Dicetuskan pada "simpan kelayakan", "kunci API", "urus rahsia", "tulis env", "fail .env", "kelayakan", "kata laluan", "simpanan token".
+description_vi: >-
+  Quản lý thông tin xác thực an toàn của đại lý. Dùng Kỹ năng này khi người dùng cần lưu khóa API, mật khẩu, token OAuth hoặc khóa SSH và ghi chúng vào tệp .env mà không lộ giá trị. Kích hoạt "lưu thông tin xác thực", "khóa API", "quản lý bí mật", "ghi env", "tệp .env", "thông tin xác thực", "mật khẩu", "lưu trữ token".
 allowed-tools: Read, Write, Bash(npx:@vincentai/cli*)
 version: 1.0.0
 author: HeyVincent <contact@heyvincent.ai>

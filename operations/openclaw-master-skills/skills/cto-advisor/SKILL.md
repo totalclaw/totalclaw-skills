@@ -1,6 +1,10 @@
 ---
 name: "cto-advisor"
 description: "Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Use when assessing technical debt, scaling engineering teams, evaluating technologies, making architecture decisions, establishing engineering metrics, or when user mentions CTO, tech debt, technical debt, team scaling, architecture decisions, technology evaluation, engineering metrics, DORA metrics, or technology strategy."
+description_zh: "面向工程团队、架构决策和技术战略的技术领导力指导。适用于评估技术债务、扩展工程团队、评估技术、做出架构决策、建立工程指标时，或用户提及CTO、技术债务、团队扩展、架构决策、技术评估、工程指标、DORA指标或技术战略时。"
+description_ar: "إرشاد القيادة التقنية لفرق الهندسة، وقرارات البنية المعمارية، واستراتيجية التقنية. يُستخدم عند تقييم الدين التقني، أو توسيع فرق الهندسة، أو تقييم التقنيات، أو اتخاذ قرارات معمارية، أو إنشاء مقاييس هندسية، أو عندما يذكر المستخدم CTO، أو الدين التقني، أو توسيع الفريق، أو القرارات المعمارية، أو تقييم التقنية، أو المقاييس الهندسية، أو مقاييس DORA، أو استراتيجية التقنية."
+description_ms: "Panduan kepimpinan teknikal untuk pasukan kejuruteraan, keputusan seni bina, dan strategi teknologi. Digunakan apabila menilai hutang teknikal, menskalakan pasukan kejuruteraan, menilai teknologi, membuat keputusan seni bina, menetapkan metrik kejuruteraan, atau apabila pengguna menyebut CTO, hutang teknikal, hutang teknikal, penskalaan pasukan, keputusan seni bina, penilaian teknologi, metrik kejuruteraan, metrik DORA, atau strategi teknologi."
+description_vi: "Hướng dẫn lãnh đạo kỹ thuật cho đội ngũ kỹ thuật, quyết định kiến trúc và chiến lược công nghệ. Dùng khi đánh giá nợ kỹ thuật, mở rộng đội ngũ kỹ thuật, đánh giá công nghệ, ra quyết định kiến trúc, thiết lập chỉ số kỹ thuật, hoặc khi người dùng nhắc đến CTO, nợ kỹ thuật, mở rộng đội ngũ, quyết định kiến trúc, đánh giá công nghệ, chỉ số kỹ thuật, chỉ số DORA hoặc chiến lược công nghệ."
 license: MIT
 metadata:
   version: 2.0.0

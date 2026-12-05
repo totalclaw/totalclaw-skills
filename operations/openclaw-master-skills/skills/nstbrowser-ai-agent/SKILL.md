@@ -1,6 +1,13 @@
 ---
 name: nstbrowser-ai-agent
 description: Browser automation CLI with Nstbrowser integration for AI agents. Use when the user needs advanced browser fingerprinting, profile management, proxy configuration, batch operations on multiple browser profiles, or cursor-based pagination for large datasets. Triggers include requests to "use NST profile", "configure proxy for profile", "manage browser profiles", "batch update profiles", "start multiple browsers", "list profiles with pagination", or any task requiring Nstbrowser's anti-detection features.
+description_zh: "浏览器自动化 CLI，集成 Nstbrowser，供 AI 智能体使用。适用于用户需要高级浏览器指纹、配置文件管理、代理配置、对多个浏览器配置文件进行批量操作，或对大型数据集进行基于游标的分页时。触发场景包括请求“使用 NST 配置文件”、“为配置文件配置代理”、“管理浏览器配置文件”、“批量更新配置文件”、“启动多个浏览器”、“分页列出配置文件”，或任何需要 Nstbrowser 反检测功能的任务。"
+description_ar: >-
+  أداة سطر أوامر لأتمتة المتصفح مع تكامل Nstbrowser لوكلاء الذكاء الاصطناعي. استخدمها عندما يحتاج المستخدم إلى بصمات متصفح متقدمة، أو إدارة ملفات التعريف، أو إعداد الوكيل، أو عمليات دفعية على ملفات تعريف متصفح متعددة، أو ترقيم صفحات قائم على المؤشر لمجموعات بيانات كبيرة. تشمل المحفزات طلبات مثل "استخدم ملف تعريف NST"، أو "اضبط الوكيل لملف التعريف"، أو "أدر ملفات تعريف المتصفح"، أو "حدّث ملفات التعريف دفعة واحدة"، أو "شغّل متصفحات متعددة"، أو "اعرض ملفات التعريف مع ترقيم الصفحات"، أو أي مهمة تتطلب ميزات Nstbrowser لمكافحة الكشف.
+description_ms: >-
+  CLI automasi pelayar dengan integrasi Nstbrowser untuk ejen AI. Gunakan apabila pengguna memerlukan cap jari pelayar lanjutan, pengurusan profil, konfigurasi proksi, operasi kelompok pada berbilang profil pelayar atau penomboran berasaskan kursor untuk set data besar. Pencetus termasuk permintaan untuk "gunakan profil NST", "konfigurasi proksi untuk profil", "urus profil pelayar", "kemas kini profil secara kelompok", "mulakan berbilang pelayar", "senaraikan profil dengan penomboran" atau sebarang tugas yang memerlukan ciri anti-pengesanan Nstbrowser.
+description_vi: >-
+  CLI tự động hóa trình duyệt tích hợp Nstbrowser cho tác nhân AI. Dùng khi người dùng cần dấu vân tay trình duyệt nâng cao, quản lý hồ sơ, cấu hình proxy, thao tác hàng loạt trên nhiều hồ sơ trình duyệt hoặc phân trang theo con trỏ cho tập dữ liệu lớn. Kích hoạt gồm yêu cầu "dùng hồ sơ NST", "cấu hình proxy cho hồ sơ", "quản lý hồ sơ trình duyệt", "cập nhật hàng loạt hồ sơ", "khởi chạy nhiều trình duyệt", "liệt kê hồ sơ có phân trang" hoặc bất kỳ tác vụ nào cần tính năng chống phát hiện của Nstbrowser.
 allowed-tools: Bash(npx nstbrowser-ai-agent:*), Bash(nstbrowser-ai-agent:*)
 ---
 

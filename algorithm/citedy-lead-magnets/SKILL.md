@@ -5,6 +5,10 @@ description: |
   生成人工智能驱动的铅磁铁——清单、刷卡文件和框架
   将访问者转化为订阅者。带有可选 AI 的 PDF 生成
   插图。任何 MCP/技能商店中都没有竞争对手。由 Citedy 提供支持。
+description_en: "Generate AI-powered lead magnets — checklists, swipe files, and frameworks that convert visitors into subscribers. PDF generation with optional AI illustrations. No competitor in any MCP/skill store. Powered by Citedy."
+description_ar: "توليد مغناطيسات عملاء مدعومة بالذكاء الاصطناعي — قوائم مرجعية وملفات swipe وأطر تحوّل الزوار إلى مشتركين. توليد PDF مع رسوم توضيحية اختيارية بالذكاء الاصطناعي. لا يوجد منافس في أي MCP/متجر مهارات. مدعوم من Citedy."
+description_ms: "Jana magnet petunjuk berkuasa AI — senarai semak, fail swipe dan rangka kerja untuk menukar pelawat menjadi pelanggan. Penjanaan PDF dengan ilustrasi AI pilihan. Tiada pesaing dalam mana-mana kedai MCP/Kemahiran. Dikuasakan oleh Citedy."
+description_vi: "Tạo nam châm thu hút khách hàng tiềm năng do AI điều khiển - danh sách kiểm tra, tệp swipe và khung chuyển đổi người truy cập thành người đăng ký. Tạo PDF với hình minh họa AI tùy chọn. Không có đối thủ trong bất kỳ cửa hàng MCP/Kỹ năng nào. Được cung cấp bởi Citedy."
 version: "1.0.0"
 author: Citedy
 tags:

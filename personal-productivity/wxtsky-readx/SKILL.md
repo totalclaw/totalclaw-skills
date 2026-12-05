@@ -1,6 +1,10 @@
 ---
 name: readx
 description: Twitter/X 情报工具包：分析用户、推文、趋势、社区和网络
+description_en: "Twitter/X Intelligence Toolkit: Analyze users, tweets, trends, communities, and networks"
+description_ar: "مجموعة أدوات Twitter/X Intelligence: تحليل المستخدمين والتغريدات والاتجاهات والمجتمعات والشبكات"
+description_ms: "Kit alat risikan Twitter/X: analisis pengguna, tweet, trend, komuniti dan rangkaian"
+description_vi: "Bộ công cụ trí tuệ Twitter/X: phân tích người dùng, tweet, xu hướng, cộng đồng và mạng lưới"
 metadata:
   openclaw:
     requires:

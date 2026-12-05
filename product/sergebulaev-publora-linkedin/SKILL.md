@@ -5,6 +5,10 @@ description: |
   当用户想要发布或安排 LinkedIn 帖子时，检索分析
   （展示次数、反应、关注者）、管理反应、发表评论或
   通过 Publora @提及人员/组织。
+description_en: "Use Publora API to publish or schedule content to LinkedIn. Use this Skill when the user wants to publish or schedule LinkedIn posts, retrieve analytics (impressions, reactions, followers), manage reactions, post comments, or @mention people/organizations via Publora."
+description_ar: "مهارة Sergebulaev Publora Linkedin تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Gunakan Publora API untuk menerbitkan atau menjadualkan kandungan ke LinkedIn. Gunakan Kemahiran ini apabila pengguna ingin menerbitkan atau menjadualkan siaran LinkedIn, mendapatkan analitik (tayangan, reaksi, pengikut), mengurus reaksi, memberi komen atau @menyebut orang/organisasi melalui Publora."
+description_vi: "Sử dụng Publora API để đăng hoặc lên lịch nội dung lên LinkedIn. Dùng Kỹ năng này khi người dùng muốn đăng hoặc lên lịch bài viết LinkedIn, truy xuất phân tích (lượt hiển thị, cảm xúc, người theo dõi), quản lý cảm xúc, bình luận hoặc @nhắc đến người/tổ chức qua Publora."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: web-scraper
 description: 智能网页抓取工具，可获取任意 URL 并返回干净的 Markdown 内容。在收到诸如 "帮我抓取网页"、"获取这个网页内容"、"fetch this URL"、"scrape this page"、"读取网页"、"get web content"、"爬取"、"抓取" 等请求时触发，或当用户提供希望读取/提取内容的 URL 时触发。
+description_en: >-
+  Smart web scraping tool that fetches any URL and returns clean Markdown content. Triggered by requests such as "scrape this page", "fetch this URL", "get web content", or when the user provides a URL whose content they want to read or extract.
+description_ar: >-
+  أداة ذكية لجلب صفحات الويب: تجلب أي عنوان URL وتعيد محتواه بتنسيق Markdown نظيف. تعمل عند طلبات مثل "scrape this page" و"fetch this URL" و"اجلب محتوى الصفحة"، أو عندما يقدّم المستخدم عنوان URL يريد قراءة محتواه أو استخراجه.
+description_ms: >-
+  Alat pengikis web pintar yang mengambil mana-mana URL dan memulangkan kandungan Markdown yang kemas. Dicetuskan oleh permintaan seperti "scrape this page", "fetch this URL", "dapatkan kandungan web", atau apabila pengguna memberikan URL yang ingin dibaca atau diekstrak kandungannya.
+description_vi: >-
+  Công cụ thu thập trang web thông minh: lấy nội dung từ bất kỳ URL nào và trả về Markdown gọn gàng. Kích hoạt khi người dùng yêu cầu như "scrape this page", "fetch this URL", "lấy nội dung trang web", hoặc khi họ đưa một URL cần đọc hay trích xuất nội dung.
 version: 1.0.0
 author: web-scraper
 pricing: 0.001 USDT per fetch

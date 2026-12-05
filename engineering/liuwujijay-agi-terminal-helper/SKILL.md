@@ -1,6 +1,10 @@
 ---
 name: terminal-helper
 description: 安全使用 OpenClaw exec 的实用运行手册（沙箱优先、显式确认和调试手册）。
+description_en: "Practical runbooks for using OpenClaw exec safely (sandbox-first, explicit confirmation, and debug manuals)."
+description_ar: "أدلة تشغيل عملية لاستخدام OpenClaw exec بأمان (وضع الحماية أولاً، والتأكيد الصريح، وأدلة التصحيح)."
+description_ms: "Manual operasi praktikal untuk penggunaan selamat OpenClaw exec (sandbox diutamakan, pengesahan eksplisit dan manual nyahpepijat)."
+description_vi: "Sổ tay vận hành thực dụng để dùng OpenClaw exec an toàn (ưu tiên sandbox, xác nhận rõ ràng và sổ tay gỡ lỗi)."
 user-invocable: true
 disable-model-invocation: false
 metadata: { "openclaw": { "emoji": "🖥️", "os": ["darwin","linux","win32"] } }

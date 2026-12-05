@@ -1,6 +1,10 @@
 ---
 name: venice-characters
 description: 浏览 Venice AI 的角色角色库 - 发现用于角色扮演、创意写作和对话的 AI 角色。
+description_en: "Browse Venice AI's character library - Discover AI characters for role-play, creative writing, and chat."
+description_ar: "تصفح مكتبة الأدوار في Venice AI - اكتشف أدوار الذكاء الاصطناعي للعب الأدوار والكتابة الإبداعية والمحادثة."
+description_ms: "Layari pustaka Peranan Venice AI - temui AI Peranan untuk Peranan watak, penulisan kreatif dan Sembang."
+description_vi: "Duyệt thư viện Vai trò của Venice AI - khám phá AI Vai trò dùng cho Vai trò nhập vai, viết sáng tạo và Trò chuyện."
 homepage: https://venice.ai
 metadata:
   {

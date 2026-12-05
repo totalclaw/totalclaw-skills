@@ -1,6 +1,10 @@
 ---
 name: uv-priority
 description: 对于所有 Python 包管理和执行，优先考虑 uv 而非 pip。运行任何 Python 命令或 CLI 工具（python、dbt、pytest 等）时，必须用 uv run 换行。
+description_en: "For all Python package management and execution, prefer uv over pip. When running any Python command or CLI tool (python, dbt, pytest, etc.), you must wrap the line with uv run."
+description_ar: "بالنسبة لجميع عمليات إدارة وتنفيذ الحزم Python، تفضل uv على النقطة. عند تشغيل أي أمر Python أو أداة CLI (python، dbt، pytest، وما إلى ذلك)، يجب عليك لف السطر باستخدام uv run."
+description_ms: "Utamakan uv berbanding pip untuk semua pengurusan dan pelaksanaan pakej Python. Apabila menjalankan sebarang arahan Python atau alat CLI (python, dbt, pytest, dll.), mesti gunakan uv run."
+description_vi: "Đối với mọi quản lý và thực thi gói Python, ưu tiên uv hơn pip. Khi chạy bất kỳ lệnh Python hoặc công cụ CLI nào (python, dbt, pytest, v.v.), phải bọc bằng uv run."
 license: MIT
 metadata:
   always: true

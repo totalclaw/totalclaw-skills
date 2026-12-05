@@ -1,6 +1,10 @@
 ---
 name: skill-listing-polisher
 description: 在发布之前改进技能的公开列表。在收紧标题、描述、标签、变更日志和易于扫描的包装时使用，以便列表看起来更清晰且更少可疑。
+description_en: "Improve public listing of Skill before release. Use when tightening up titles, descriptions, tags, changelogs, and easily scannable packaging so that listings look clearer and less suspicious."
+description_ar: "تحسين القائمة العامة لـ مهارة قبل الإصدار. استخدمه عند تشديد العناوين والأوصاف والعلامات وسجلات التغيير والتعبئة التي يمكن فحصها بسهولة بحيث تبدو القوائم أكثر وضوحًا وأقل إثارة للريبة."
+description_ms: "Perbaiki penyenaraian awam Kemahiran sebelum diterbitkan. Digunakan semasa mengetatkan tajuk, penerangan, tag, log perubahan dan pembungkusan yang mudah diimbas supaya penyenaraian kelihatan lebih jelas dan kurang mencurigakan."
+description_vi: "Cải thiện danh sách công khai của Kỹ năng trước khi phát hành. Dùng khi siết chặt tiêu đề, mô tả, thẻ, nhật ký thay đổi và phần trình bày dễ quét để danh sách trông rõ ràng hơn và ít đáng ngờ hơn."
 version: 0.1.0
 ---
 

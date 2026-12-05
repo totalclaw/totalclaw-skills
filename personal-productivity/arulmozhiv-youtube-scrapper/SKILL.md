@@ -1,6 +1,10 @@
 ---
 name: youtube-scrapper
 description: Discover and scrape YouTube channels from your browser.
+description_zh: "从浏览器中发现并抓取 YouTube 频道。"
+description_ar: "اكتشاف واستخراج قنوات YouTube من متصفحك."
+description_ms: "Temui dan kikis saluran YouTube daripada pelayar anda."
+description_vi: "Khám phá và thu thập kênh YouTube từ trình duyệt của bạn."
 emoji: 📺
 version: 1.0.2
 author: influenza

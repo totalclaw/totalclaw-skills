@@ -2,6 +2,14 @@
 name: founder-playbook
 description: |
   初创公司创始人的决策验证和思维框架。当您需要对决策进行压力测试、验证后续步骤、思考战略选择或对您的方法进行健全性检查时使用。触发诸如“我应该”、“帮助我思考”、“这是正确的举动吗”、“验证我的想法”、“我错过了什么”等短语。涵盖筹款、客户开发、跑道管理、优先级和加密/web3 创始人挑战。
+description_en: >-
+  Decision validation and thinking frameworks for startup founders. Use when you need to stress-test a decision, validate next steps, think through strategic choices, or sanity-check your approach. Triggers on phrases like "should I", "help me think", "is this the right move", "validate my thinking", "what am I missing". Covers fundraising, customer development, runway management, prioritization, and crypto/web3 founder challenges.
+description_ar: >-
+  التحقق من القرارات وأطر التفكير لمؤسسي الشركات الناشئة. يُستخدم عندما تحتاج إلى اختبار قرار تحت الضغط أو التحقق من الخطوات التالية أو التفكير في خيارات استراتيجية أو فحص سلامة نهجك. تُطلق عبارات مثل "هل ينبغي لي" أو "ساعدني في التفكير" أو "هل هذه الخطوة صحيحة" أو "تحقق من فكرتي" أو "ما الذي فاتني". يغطي جمع التمويل وتطوير العملاء وإدارة مدرج التمويل والأولويات وتحديات مؤسسي العملات المشفرة/web3.
+description_ms: >-
+  Pengesahan keputusan dan rangka kerja pemikiran untuk pengasas syarikat permulaan. Gunakan apabila anda perlu menguji tekanan keputusan, mengesahkan langkah seterusnya, memikirkan pilihan strategik atau membuat semakan kewarasan terhadap pendekatan anda. Mencetuskan frasa seperti "patutkah saya", "bantu saya berfikir", "adakah ini langkah yang betul", "sahkan idea saya", "apa yang saya terlepas". Merangkumi pengumpulan dana, pembangunan pelanggan, pengurusan runway, keutamaan dan cabaran pengasas kripto/web3.
+description_vi: >-
+  Xác thực quyết định và khung tư duy cho nhà sáng lập startup. Sử dụng khi bạn cần kiểm tra áp lực quyết định, xác thực bước tiếp theo, suy nghĩ về lựa chọn chiến lược hoặc kiểm tra tính hợp lý của cách tiếp cận. Kích hoạt bởi các cụm như "tôi nên", "giúp tôi suy nghĩ", "đây có phải bước đi đúng không", "xác thực ý tưởng của tôi", "tôi đang bỏ sót điều gì". Bao gồm gọi vốn, phát triển khách hàng, quản lý runway, ưu tiên và thách thức của nhà sáng lập crypto/web3.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: File-Repair
 description: 修复损坏/损坏的文件（视频/文档/设计/存档）并提供输出下载 URL。
+description_en: "Repair broken/corrupted files (Videos/Documents/Designs/Archives) and provide output download URL."
+description_ar: "إصلاح الملفات المعطلة/التالفة (مقاطع الفيديو/المستندات/التصميمات/الأرشيفات) وتوفير تنزيل المخرجات URL."
+description_ms: "Baiki fail rosak/musnah (video/dokumen/reka bentuk/arkib) dan sediakan muat turun output URL."
+description_vi: "Sửa các tệp bị hỏng/hư hại (video/tài liệu/thiết kế/lưu trữ) và cung cấp bản tải xuống đầu ra URL."
 user-invocable: true
 metadata:
   openclaw:

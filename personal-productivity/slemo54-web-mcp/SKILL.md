@@ -2,6 +2,10 @@
 name: web-mcp
 description: |
   WebMCP - 使 AI 代理能够通过结构化工具与您的 Web 应用程序交互。通过工具注册、事件桥模式和上下文工具加载，为 Next.js/React 应用程序实现 WebMCP 标准。在构建 AI 代理可访问的 Web 应用程序、向现有项目添加 MCP 功能或为 AI 交互创建基于工具的界面时使用。
+description_en: "WebMCP - enables AI agents to interact with your web application through structured tools. Implement the WebMCP standard for Next.js/React applications via tool registration, event bridge patterns, and contextual tool loading. Use when building web applications accessible to AI agents, adding MCP capabilities to existing projects, or creating tool-based interfaces for AI interaction."
+description_ar: "WebMCP - يمكّن وكلاء الذكاء الاصطناعي من التفاعل مع تطبيق الويب الخاص بك عبر أدوات منظمة. نفّذ معيار WebMCP لتطبيقات Next.js/React عبر تسجيل الأدوات وأنماط جسر الأحداث وتحميل الأدوات السياقية. استخدمه عند بناء تطبيقات ويب يمكن لوكلاء الذكاء الاصطناعي الوصول إليها، أو إضافة ميزات MCP إلى مشاريع قائمة، أو إنشاء واجهات قائمة على الأدوات لتفاعل الذكاء الاصطناعي."
+description_ms: "WebMCP - membolehkan ejen AI berinteraksi dengan aplikasi web anda melalui alat berstruktur. Melaksanakan standard WebMCP untuk aplikasi Next.js/React melalui pendaftaran alat, corak jambatan peristiwa dan pemuatan alat konteks. Gunakan apabila membina aplikasi web yang boleh diakses ejen AI, menambah fungsi MCP pada projek sedia ada atau mencipta antara muka berasaskan alat untuk interaksi AI."
+description_vi: "WebMCP - cho phép tác nhân AI tương tác với ứng dụng web của bạn thông qua các công cụ có cấu trúc. Triển khai tiêu chuẩn WebMCP cho ứng dụng Next.js/React thông qua đăng ký công cụ, mẫu cầu nối sự kiện và tải công cụ theo ngữ cảnh. Sử dụng khi xây dựng ứng dụng web mà tác nhân AI có thể truy cập, thêm tính năng MCP vào dự án hiện có hoặc tạo giao diện dựa trên công cụ cho tương tác AI."
 version: "1.0.0"
 user-invocable: true
 triggers:

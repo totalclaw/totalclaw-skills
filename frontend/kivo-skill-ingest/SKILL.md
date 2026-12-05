@@ -1,6 +1,10 @@
 ---
 name: knowledge-ingest
 description: "从对话或文档中提取并存储结构化知识。支持文件和文本输入，自动执行知识提取、冲突检测和入库。"
+description_en: "Extract and store structured knowledge from Chat or documents. Supports file and text input, and automatically performs knowledge extraction, conflict detection and warehousing."
+description_ar: "استخراج وتخزين المعرفة المنظمة من المحادثة أو المستندات. يدعم إدخال الملفات والنصوص، ويقوم تلقائيًا باستخراج المعرفة واكتشاف التعارضات والتخزين."
+description_ms: "Ekstrak dan simpan pengetahuan berstruktur daripada Sembang atau dokumen. Menyokong input fail dan teks, melaksanakan pengekstrakan pengetahuan, pengesanan konflik dan penyimpanan secara automatik."
+description_vi: "Trích xuất và lưu trữ kiến thức có cấu trúc từ Trò chuyện hoặc tài liệu. Hỗ trợ nhập tệp và văn bản, tự động thực hiện trích xuất kiến thức, phát hiện xung đột và lưu vào kho."
 ---
 
 # KnowledgeIngestSkill — 知识摄入

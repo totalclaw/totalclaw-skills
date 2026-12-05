@@ -1,6 +1,13 @@
 ---
 name: interviewer-claw
 description: Conducts rigorous, structured interviews to stress-test a plan, design, or idea by walking every branch of the decision tree until reaching shared understanding. Use when user says "grill me", "stress-test my plan", "poke holes in this", "interview me about my design", "challenge my assumptions", or "help me think through this".
+description_zh: "通过遍历决策树的每个分支直至达成共识，进行严谨、结构化的访谈，以压力测试计划、设计或想法。当用户说“拷问我”“压力测试我的计划”“挑毛病”“就我的设计采访我”“挑战我的假设”或“帮我理清思路”时使用。"
+description_ar: >-
+  يجري مقابلات صارمة ومنظمة لاختبار خطة أو تصميم أو فكرة تحت الضغط عبر السير في كل فرع من شجرة القرار حتى الوصول إلى فهم مشترك. استخدمه عندما يقول المستخدم "grill me" أو "stress-test my plan" أو "poke holes in this" أو "interview me about my design" أو "challenge my assumptions" أو "help me think through this".
+description_ms: >-
+  Menjalankan temu duga berstruktur dan teliti untuk menguji pelan, reka bentuk atau idea dengan menelusuri setiap cabang pokok keputusan sehingga mencapai kefahaman bersama. Gunakan apabila pengguna berkata "grill me", "uji pelan saya", "cari kelemahan ini", "temu duga saya tentang reka bentuk saya", "cabaran andaian saya", atau "bantu saya fikirkan perkara ini".
+description_vi: >-
+  Tiến hành phỏng vấn có cấu trúc, nghiêm ngặt để kiểm tra áp lực một kế hoạch, thiết kế hoặc ý tưởng bằng cách đi qua mọi nhánh của cây quyết định cho đến khi đạt hiểu biết chung. Dùng khi người dùng nói "grill me", "stress-test my plan", "poke holes in this", "interview me about my design", "challenge my assumptions" hoặc "help me think through this".
 ---
 
 # Interviewer Claw

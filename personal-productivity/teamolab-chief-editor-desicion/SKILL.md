@@ -1,6 +1,10 @@
 ---
 name: chief-editor-desicion
 description: 主编决策任务的AI代理
+description_en: "AI agent responsible for editing decision-making tasks"
+description_ar: "وكيل الذكاء الاصطناعي المسؤول عن تحرير مهام اتخاذ القرار"
+description_ms: "Ejen AI untuk tugas membuat keputusan ketua editor"
+description_vi: "AI agent ra quyết định cho nhiệm vụ của tổng biên tập"
 
 ---
 

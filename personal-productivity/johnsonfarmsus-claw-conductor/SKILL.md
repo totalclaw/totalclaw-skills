@@ -1,6 +1,10 @@
 ---
 name: claw-conductor
 description: 具有智能分类功能的始终在线自主开发协调器。自动检测 Discord 渠道、路由至项目工作区、对简单请求与开发请求进行分类、分解复杂任务、路由至最佳 AI 模型、并行执行并整合结果。
+description_en: "Always-on self-developed coordinator with smart classification capabilities. Automatically detect Discord channels, route to projects Workspace, classify simple requests vs development requests, break down complex tasks, route to the best AI model, parallelize execution and consolidate results."
+description_ar: "منسق تطوير مستقل دائم الاتصال يتمتع بقدرات تصنيف ذكية. اكتشاف قنوات Discord تلقائيًا، والتوجيه إلى مساحة عمل المشروع، وتصنيف الطلبات البسيطة مقابل طلبات التطوير، وتقسيم المهام المعقدة، والتوجيه إلى أفضل نموذج للذكاء الاصطناعي، وموازاة التنفيذ ودمج النتائج."
+description_ms: "Penyelaras pembangunan autonomi sentiasa aktif dengan pengelasan pintar. Mengesan saluran Discord secara automatik, menghalakan ke Ruang Kerja projek, mengelaskan permintaan mudah berbanding permintaan pembangunan, menguraikan tugasan kompleks, menghalakan ke model AI terbaik, melaksanakan secara selari dan menyepadukan hasil."
+description_vi: "Điều phối viên phát triển tự chủ luôn trực tuyến với phân loại thông minh. Tự động phát hiện kênh Discord, định tuyến đến dự án Không gian làm việc, phân loại yêu cầu đơn giản và yêu cầu phát triển, phân rã tác vụ phức tạp, định tuyến đến mô hình AI tốt nhất, thực thi song song và hợp nhất kết quả."
 version: 2.1.0
 ---
 

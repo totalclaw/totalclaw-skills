@@ -1,6 +1,10 @@
 ---
 name: scan-skill
 description: 安装前对个人技能进行深度安全分析
+description_en: "Conduct in-depth security analysis of personal skills before installation"
+description_ar: "قم بإجراء تحليل أمني متعمق للمهارات الشخصية قبل التثبيت"
+description_ms: "Analisis keselamatan mendalam bagi Kemahiran peribadi sebelum pemasangan"
+description_vi: "Deep security analysis of personal Kỹ năng before installation"
 disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, Bash
 context: fork

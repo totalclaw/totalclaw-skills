@@ -1,6 +1,10 @@
 ---
 name: saas-revenue-tracker
 description: 跟踪 SAAS 收入、MRR 增长、客户指标和盈利能力。用于监控 1000 美元以上的 MRR 目标、识别优化机会并保持 SAAS 产品盈利。
+description_en: "Track SAAS revenue, MRR growth, customer metrics, and profitability. Used to monitor MRR targets above $1000, identify optimization opportunities, and keep SAAS products profitable."
+description_ar: "تتبع إيرادات SAAS ونمو MRR ومقاييس العملاء والربحية. يُستخدم لمراقبة أهداف MRR التي تزيد عن 1000 دولار، وتحديد فرص التحسين، والحفاظ على ربحية منتجات SAAS."
+description_ms: "Jejak hasil SAAS, pertumbuhan MRR, metrik pelanggan dan keuntungan. Gunakan untuk memantau sasaran MRR melebihi 1000 dolar, mengenal pasti peluang pengoptimuman dan memastikan produk SAAS menguntungkan."
+description_vi: "Theo dõi doanh thu SAAS, tăng trưởng MRR, chỉ số khách hàng và khả năng sinh lời. Dùng để giám sát mục tiêu MRR trên 1000 USD, nhận diện cơ hội tối ưu và giữ sản phẩm SAAS sinh lời."
 
 ---
 

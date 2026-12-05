@@ -1,6 +1,10 @@
 ---
 name: twilio
 description: Twilio API 的 OpenClaw 技能：消息传递、WhatsApp、语音、对话、验证，以及 Studio、查找、代理、同步、TaskRouter 和 Segment/Engage。
+description_en: "Twilio API for OpenClaw Skill: Messaging, WhatsApp, Voice, Chat, Authentication, and Studio, Lookup, Agent, Sync, TaskRouter, and Segment/Engage."
+description_ar: "Twilio API لـ OpenClaw مهارة: المراسلة، WhatsApp، الصوت، المحادثة، المصادقة، والاستوديو، البحث، الوكيل، المزامنة، TaskRouter، والمقطع/المشاركة."
+description_ms: "Twilio API OpenClaw Kemahiran: pemesejan, WhatsApp, suara, Sembang, pengesahan, serta Studio, Lookup, Proxy, Sync, TaskRouter dan Segment/Engage."
+description_vi: "Twilio API cho OpenClaw Kỹ năng: nhắn tin, WhatsApp, thoại, Trò chuyện, xác minh, cùng Studio, Lookup, Proxy, Sync, TaskRouter và Segment/Engage."
 
 ---
 

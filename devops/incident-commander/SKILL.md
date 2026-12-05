@@ -1,6 +1,10 @@
 ---
 name: "incident-commander"
 description: 事件指挥官技能
+description_en: "Incident commander skill"
+description_ar: "مهارة قائد الحوادث"
+description_ms: "Kemahiran komander insiden"
+description_vi: "Kỹ năng chỉ huy sự cố"
 
 ---
 

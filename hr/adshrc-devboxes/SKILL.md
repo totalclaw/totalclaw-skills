@@ -2,6 +2,10 @@
 name: devboxes
 description: |
   通过 Traefik 或 Cloudflare Tunnels 使用可通过 Web 访问的 VSCode、VNC 和应用程序路由来管理开发环境容器 (devboxes)。当用户要求创建、启动、停止、列出或管理 devbox/dev 环境、启动开发容器、设置编码沙箱或首次配置 devbox 基础设施（入门）时使用。
+description_en: "Manage development environment containers (devboxes) with web-accessible VSCode, VNC and app routing via Traefik or Cloudflare Tunnels. Use when the user asks to create, start, stop, list or manage devboxes/dev environments, launch dev containers, set up coding sandboxes, or configure devbox infrastructure for the first time (onboarding)."
+description_ar: "إدارة حاويات بيئات التطوير (devboxes) عبر Traefik أو Cloudflare Tunnels مع توجيه VSCode وVNC والتطبيقات القابلة للوصول عبر الويب. استخدمها عندما يطلب المستخدم إنشاء أو تشغيل أو إيقاف أو سرد أو إدارة devbox/بيئة تطوير، أو تشغيل حاوية تطوير، أو إعداد صندوق ترميز، أو تهيئة بنية devbox الأساسية لأول مرة (البدء)."
+description_ms: "Urus kontena persekitaran pembangunan (devbox) dengan VSCode, VNC dan penghalaan aplikasi yang boleh diakses web melalui Traefik atau Cloudflare Tunnels. Gunakan apabila pengguna meminta untuk mencipta, memulakan, menghentikan, menyenaraikan atau mengurus devbox/persekitaran dev, memulakan kontena pembangunan, kotak pasir pengekodan Tetapan atau menyediakan infrastruktur devbox buat kali pertama (bermula)."
+description_vi: "Quản lý container môi trường phát triển (devbox) với VSCode, VNC và định tuyến ứng dụng truy cập được qua web bằng Traefik hoặc Cloudflare Tunnels. Sử dụng khi người dùng yêu cầu tạo, khởi động, dừng, liệt kê hoặc quản lý devbox/môi trường dev, khởi động container phát triển, sandbox mã hóa Cài đặt hoặc thiết lập hạ tầng devbox lần đầu (bắt đầu)."
 
 ---
 

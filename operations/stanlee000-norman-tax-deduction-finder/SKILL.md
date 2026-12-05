@@ -1,6 +1,10 @@
 ---
 name: tax-deduction-finder
 description: 扫描交易以查找可能错过的税收减免并建议适当的分类。当用户询问有关节省税款、Steueroptimierung、可扣除费用、Betriebsausgaben 或想要检查是否遗漏任何冲销时使用。
+description_en: "Scan transactions for possible missed tax deductions and suggest appropriate classifications. Used when the user asks about tax savings, Steueroptimierung, deductible expenses, Betriebsausgaben or wants to check if any write-offs are missed."
+description_ar: "مسح المعاملات بحثًا عن التخفيضات الضريبية المحتملة المفقودة واقتراح التصنيفات المناسبة. يتم استخدامه عندما يسأل المستخدم عن التوفير الضريبي، أو Steueroptimierung، أو النفقات القابلة للخصم، أو Betriebsausgaben أو يريد التحقق مما إذا كان قد تم تفويت أي عمليات شطب."
+description_ms: "Imbas transaksi untuk mencari pelepasan cukai yang mungkin terlepas dan cadangkan klasifikasi yang sesuai. Gunakan apabila pengguna bertanya tentang penjimatan cukai, Steueroptimierung, perbelanjaan boleh potong, Betriebsausgaben atau ingin menyemak sama ada sebarang hapus kira terlepas."
+description_vi: "Quét giao dịch để tìm các khoản giảm thuế có thể đã bỏ lỡ và đề xuất phân loại phù hợp. Sử dụng khi người dùng hỏi về tiết kiệm thuế, Steueroptimierung, chi phí được khấu trừ, Betriebsausgaben hoặc muốn kiểm tra xem có bỏ sót khoản bù trừ nào không."
 version: 1.0.0
 argument-hint: "[period, e.g. 2025 or Q4 2025]"
 metadata:

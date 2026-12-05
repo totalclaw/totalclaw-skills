@@ -11,6 +11,12 @@ description: |
   (5) Coordinating between strategy, creative, delivery, and review phases
   This skill orchestrates 4 sub-skills: ads-strategy-researcher (insights), creative_gen (creatives),
   lanbow-ads (delivery), and post-campaign-review (optimization). Each can also be used independently.
+description_en: >-
+  End-to-end Meta (Facebook/Instagram) advertising system orchestrator covering the full ad lifecycle: strategy research, creative generation, campaign delivery, and post-campaign optimization. Use when: (1) Planning and executing a complete Meta Ads campaign from scratch (2) Running the full ads lifecycle: research → create → launch → review → optimize (3) User says "run ads", "launch campaign", "full ads system", "ads pipeline", "full ad delivery workflow" (4) User needs guidance on which ads skill to use for their current task (5) Coordinating between strategy, creative, delivery, and review phases. This skill orchestrates 4 sub-skills: ads-strategy-researcher (insights), creative_gen (creatives), lanbow-ads (delivery), and post-campaign-review (optimization). Each can also be used independently.
+description_ar: >-
+  منسق نظام إعلانات Meta (فيسبوك/إنستغرام) الشامل من البداية إلى النهاية، ويغطي دورة حياة الإعلان الكاملة: بحث الاستراتيجية، وإنشاء المحتوى الإبداعي، وتسليم الحملة، والتحسين بعد الحملة. يُستخدم عندما: (1) التخطيط لحملة إعلانات Meta كاملة وتنفيذها من الصفر (2) تشغيل دورة حياة الإعلانات الكاملة: بحث ← إنشاء ← إطلاق ← مراجعة ← تحسين (3) يقول المستخدم "تشغيل الإعلانات"، "إطلاق حملة"، "نظام إعلانات كامل"، "مسار الإعلانات" (4) يحتاج المستخدم إلى إرشاد حول أي مهارة إعلانية يستخدمها لمهمته الحالية (5) التنسيق بين مراحل الاستراتيجية والمحتوى الإبداعي والتسليم والمراجعة. تنسق هذه المهارة 4 مهارات فرعية: ads-strategy-researcher (الرؤى)، creative_gen (المحتوى الإبداعي)، lanbow-ads (التسليم)، وpost-campaign-review (التحسين). يمكن استخدام كل منها بشكل مستقل أيضًا.
+description_ms: "Kemahiran Lanbow Claw Skill untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Skill Lanbow Claw Skill để thực thi có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 homepage: https://lanbow.com/
 metadata:
   {

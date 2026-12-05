@@ -2,6 +2,10 @@
 name: google-analytics
 description: |
   直接通过 Analytics Data API 查询 Google Analytics 4 (GA4) 数据。当您需要网站分析（例如首页、流量来源、会话、用户、转化、跳出率或任何 GA4 指标和维度）时使用。支持自定义日期范围、过滤和多指标查询。直接调用analyticsdata.googleapis.com，无需第三方代理。
+description_en: "Query Google Analytics 4 (GA4) data directly via the Analytics Data API. Use when you need website analytics (e.g., landing pages, traffic sources, sessions, users, conversions, bounce rate, or any GA4 metric and dimension). Supports custom date ranges, filters, and multi-metric queries. Calls analyticsdata.googleapis.com directly, no third-party proxy required."
+description_ar: "استعلم مباشرة عن بيانات Google Analytics 4 (GA4) عبر Analytics Data API. استخدمه عندما تحتاج إلى تحليلات الموقع (مثل الصفحة الرئيسية، ومصادر الزيارات، والجلسات، والمستخدمين، والتحويلات، ومعدل الارتداد، أو أي مقاييس وأبعاد GA4). يدعم نطاقات تاريخ مخصصة والتصفية والاستعلامات متعددة المقاييس. يستدعي analyticsdata.googleapis.com مباشرة دون وسيط طرف ثالث."
+description_ms: "Query data Google Analytics 4 (GA4) terus melalui API Analytics Data. Gunakan apabila anda perlukan analisis laman web (contohnya halaman utama, sumber trafik, Sesi, pengguna, penukaran, kadar lompat atau mana-mana metrik dan dimensi GA4). Menyokong julat tarikh tersuai, penapisan dan pertanyaan berbilang metrik. Panggil analyticsdata.googleapis.com terus, tanpa proksi pihak ketiga."
+description_vi: "Truy vấn trực tiếp dữ liệu Google Analytics 4 (GA4) qua Analytics Data API. Dùng khi bạn cần phân tích trang web (ví dụ trang chủ, nguồn truy cập, Phiên, người dùng, chuyển đổi, tỷ lệ thoát hoặc bất kỳ chỉ số và chiều GA4 nào). Hỗ trợ khoảng ngày tùy chỉnh, lọc và truy vấn nhiều chỉ số. Gọi thẳng analyticsdata.googleapis.com, không cần proxy bên thứ ba."
 metadata:
   openclaw:
     requires:

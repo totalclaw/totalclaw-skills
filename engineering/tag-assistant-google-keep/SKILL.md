@@ -1,6 +1,10 @@
 ---
 name: google-keep
 description: 通过 CLI 读取、创建、编辑、搜索和管理 Google Keep 笔记和列表。
+description_en: "Read, create, edit, search, and manage Google Keep notes and lists with CLI."
+description_ar: "يمكنك قراءة ملاحظات وقوائم Google Keep وإنشائها وتعديلها والبحث فيها وإدارتها باستخدام CLI."
+description_ms: "Baca, cipta, edit, cari dan urus nota serta senarai Google Keep melalui CLI."
+description_vi: "Đọc, tạo, chỉnh sửa, tìm kiếm và quản lý ghi chú và danh sách Google Keep thông qua CLI."
 metadata:
   openclaw:
     requires:

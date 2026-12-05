@@ -1,6 +1,10 @@
 ---
 name: apple-mail-search
 description: 在 macOS 上通过 SQLite 快速搜索 Apple Mail。按主题、发件人、日期、附件搜索电子邮件 - 结果约为 50 毫秒，而使用 AppleScript 则需要 8 分钟以上。当要求查找、搜索或列出电子邮件时使用。
+description_en: "Quickly search Apple Mail via SQLite on macOS. Search emails by subject, sender, date, attachments - results in about 50 milliseconds compared to 8+ minutes using AppleScript. Used when asked to find, search, or list emails."
+description_ar: "ابحث بسرعة في Apple Mail عبر SQLite على macOS. ابحث في رسائل البريد الإلكتروني حسب الموضوع والمرسل والتاريخ والمرفقات - النتائج في حوالي 50 مللي ثانية مقارنة بما يزيد عن 8 دقائق باستخدام AppleScript. يتم استخدامه عند مطالبتك بالعثور على رسائل البريد الإلكتروني أو البحث عنها أو إدراجها."
+description_ms: "Cari Apple Mail dengan pantas melalui SQLite pada macOS. Cari e-mel mengikut subjek, penghantar, tarikh, lampiran - hasil dalam kira-kira 50 ms berbanding lebih 8 minit dengan AppleScript. Gunakan apabila diminta untuk mencari, menjejaki atau menyenaraikan e-mel."
+description_vi: "Trên macOS, tìm kiếm nhanh Apple Mail qua SQLite. Tìm email theo chủ đề, người gửi, ngày, tệp đính kèm - kết quả khoảng 50 ms so với hơn 8 phút khi dùng AppleScript. Dùng khi được yêu cầu tìm, tìm kiếm hoặc liệt kê email."
 homepage: https://github.com/steipete/clawdbot
 metadata: {"clawdbot":{"emoji":"📬","os":["darwin"],"requires":{"bins":["sqlite3"]}}}
 ---

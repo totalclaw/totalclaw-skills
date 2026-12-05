@@ -1,6 +1,10 @@
 ---
 name: git-crypt-backup
 description: 使用 git-crypt 加密将 Clawdbot 工作区和配置备份到 GitHub。用于日常自动备份或手动备份/恢复操作。
+description_en: "Back up Clawdbot Workspace and configuration to GitHub using git-crypt encryption. Used for daily automatic backup or manual backup/restore operations."
+description_ar: "قم بعمل نسخة احتياطية من Clawdbot مساحة العمل والتكوين إلى GitHub باستخدام تشفير git-crypt. يستخدم للنسخ الاحتياطي التلقائي اليومي أو عمليات النسخ الاحتياطي/الاستعادة اليدوية."
+description_ms: "Sandarkan Clawdbot Ruang Kerja dan konfigurasi ke GitHub menggunakan penyulitan git-crypt. Untuk sandaran automatik harian atau operasi sandaran/pemulihan manual."
+description_vi: "Sử dụng mã hóa git-crypt để sao lưu Không gian làm việc và cấu hình của Clawdbot vào GitHub. Dùng cho sao lưu tự động hàng ngày hoặc thao tác sao lưu/khôi phục thủ công."
 
 ---
 

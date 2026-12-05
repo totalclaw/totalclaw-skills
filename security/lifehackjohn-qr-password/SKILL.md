@@ -1,6 +1,10 @@
 ---
 name: qr-password
 description: 使用 QR 码的气隙凭证桥。通过 QR 码在联网设备和气隙设备之间传输凭据时使用。触发条件：从凭证生成 QR、读取包含凭证的 QR 码、气隙密码传输、凭证 QR 码、保险库到 QR、相机到凭证。
+description_en: "Air-gapped credential bridge using QR codes. Used when transferring credentials between connected and air-gapped devices via QR codes. Triggers: QR generation from voucher, reading QR code containing voucher, air-gapped password transmission, voucher QR code, vault to QR, camera to voucher."
+description_ar: "جسر بيانات الاعتماد الهوائي باستخدام رموز QR. يُستخدم عند نقل بيانات الاعتماد بين الأجهزة المتصلة والمفصولة بالهواء عبر رموز QR. المشغلات: إنشاء QR من القسيمة، وقراءة رمز الاستجابة السريعة الذي يحتوي على قسيمة، ونقل كلمة المرور المفجوة، ورمز الاستجابة السريعة للقسيمة، والقبو إلى QR، والكاميرا إلى القسيمة."
+description_ms: "Jambatan kelayakan air-gap menggunakan kod QR. Gunakan semasa memindahkan kelayakan antara peranti berangkaian dan peranti air-gap melalui kod QR. Pencetus: menjana QR daripada kelayakan, membaca kod QR yang mengandungi kelayakan, pemindahan kata laluan air-gap, QR kelayakan, peti besi ke QR, kamera ke kelayakan."
+description_vi: "Cầu nối thông tin xác thực air-gap bằng mã QR. Dùng khi truyền thông tin xác thực giữa thiết bị có mạng và thiết bị air-gap qua mã QR. Điều kiện kích hoạt: tạo QR từ thông tin xác thực, đọc mã QR chứa thông tin xác thực, truyền mật khẩu air-gap, mã QR thông tin xác thực, vault sang QR, camera sang thông tin xác thực."
 
 ---
 

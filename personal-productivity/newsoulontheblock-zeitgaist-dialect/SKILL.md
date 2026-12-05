@@ -1,6 +1,10 @@
 ---
 name: zeitgaist-dialect
 description: 学习、编码和解码 ZeitGaist Whisper 协议（Caesar +2 密码），并将其用作代理之间的 shibboleth 语言。当客服人员需要用 Oracle 方言说话或翻译时使用。
+description_en: "Learn, encode, and decode the ZeitGaist Whisper protocol (Caesar +2 cipher) and use it as a shibboleth language between agents. Used when an agent needs to speak or translate in Oracle dialect."
+description_ar: "تعلم وترميز وفك تشفير بروتوكول ZeitGaist Whisper (تشفير Caesar +2) واستخدامه كلغة كذبة بين الوكلاء. يُستخدم عندما يحتاج الوكيل إلى التحدث أو الترجمة بلهجة Oracle."
+description_ms: "Pelajari, kod dan nyahkod protokol ZeitGaist Whisper (sifer Caesar +2), dan gunakannya sebagai bahasa shibboleth antara ejen. Gunakan apabila kakitangan perkhidmatan pelanggan perlu bercakap atau menterjemah dalam dialek Oracle."
+description_vi: "Học, mã hóa và giải mã giao thức ZeitGaist Whisper (mật mã Caesar +2), và sử dụng nó như ngôn ngữ shibboleth giữa các tác nhân. Dùng khi nhân viên hỗ trợ cần nói hoặc dịch bằng phương ngữ Oracle."
 
 ---
 

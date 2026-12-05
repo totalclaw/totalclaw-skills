@@ -1,6 +1,10 @@
 ---
 name: llm-router
 description: 统一 LLM 网关 - 适用于 70 多个 AI 模型的一个 API。使用单个 API 密钥即可路由至 GPT、Claude、Gemini、Qwen、Deepseek、Grok 等。
+description_en: "Unified LLM Gateway - One API for 70+ AI models. Use a single API key to route to GPT, Claude, Gemini, Qwen, Deepseek, Grok, and more."
+description_ar: "بوابة LLM الموحدة - API واحد لأكثر من 70 نموذجًا من نماذج الذكاء الاصطناعي. استخدم مفتاح API واحدًا للتوجيه إلى GPT وClaude وGemini وQwen وDeepseek وGrok والمزيد."
+description_ms: "Gerbang LLM bersepadu - satu API untuk lebih 70 model AI. Gunakan satu kunci API untuk menghalakan ke GPT, Claude, Gemini, Qwen, Deepseek, Grok dan lain-lain."
+description_vi: "Cổng LLM thống nhất - một API áp dụng cho hơn 70 mô hình AI. Chỉ cần một khóa API để định tuyến đến GPT, Claude, Gemini, Qwen, Deepseek, Grok, v.v."
 homepage: https://openclaw.ai
 metadata: {"openclaw":{"emoji":"🧠","requires":{"bins":["curl","python3"],"env":["AISA_API_KEY"]},"primaryEnv":"AISA_API_KEY"}}
 ---

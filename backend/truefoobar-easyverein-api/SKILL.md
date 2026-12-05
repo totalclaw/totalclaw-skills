@@ -1,6 +1,10 @@
 ---
 name: easyverein-api
 description: 使用 easyVerein v2.0 REST API（成员、联系人、事件、发票、预订、自定义字段等）。用于完整的 API 覆盖：端点发现、身份验证、请求/响应模式和示例 cURL 调用。
+description_en: "Using easyVerein v2.0 REST API (members, contacts, events, invoices, bookings, custom fields, etc.). For complete API coverage: endpoint discovery, authentication, request/response patterns and sample cURL calls."
+description_ar: "استخدام easyVerein v2.0 REST API (الأعضاء وجهات الاتصال والأحداث والفواتير والحجوزات والحقول المخصصة وما إلى ذلك). للحصول على تغطية كاملة لـ API: اكتشاف نقطة النهاية والمصادقة وأنماط الطلب/الاستجابة وعينة مكالمات cURL."
+description_ms: "Gunakan easyVerein v2.0 REST API (ahli, kenalan, acara, invois, tempahan, medan tersuai dsb.). Untuk liputan API penuh: penemuan titik akhir, pengesahan, corak permintaan/respons dan contoh panggilan cURL."
+description_vi: "Sử dụng easyVerein v2.0 REST API (thành viên, liên hệ, sự kiện, hóa đơn, đặt chỗ, trường tùy chỉnh, v.v.). Dùng để bao phủ đầy đủ API: khám phá endpoint, xác thực, mẫu yêu cầu/phản hồi và các lệnh gọi cURL mẫu."
 
 ---
 

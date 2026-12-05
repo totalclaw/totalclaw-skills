@@ -1,6 +1,10 @@
 ---
 name: markdown-editor-with-chat
 description: 具有可选 OpenClaw 网关聊天功能的轻量级 Markdown 编辑器。基于文件系统，无需数据库。
+description_en: "A lightweight Markdown editor with optional OpenClaw gateway chat functionality. Based on file system, no database required."
+description_ar: "محرر Markdown خفيف الوزن مع وظيفة الدردشة الاختيارية OpenClaw. استنادا إلى نظام الملفات، لا توجد قاعدة بيانات مطلوبة."
+description_ms: "Editor Markdown ringan dengan fungsi sembang gerbang OpenClaw pilihan. Berasaskan sistem fail, tanpa pangkalan data."
+description_vi: "Trình soạn thảo Markdown nhẹ với tính năng trò chuyện cổng OpenClaw tùy chọn. Dựa trên hệ thống tệp, không cần cơ sở dữ liệu."
 metadata:
   openclaw:
     emoji: "📝"

@@ -1,6 +1,10 @@
 ---
 name: auteng-docs
 description: 使用 Mermaid 图、KaTeX 数学和代码突出显示发布技术文档。持久工作区、可共享链接、版本控制。自由的。
+description_en: "Publish technical documentation using Mermaid diagrams, KaTeX math, and code highlighting. Persistent Workspace, shareable links, version control. free."
+description_ar: "انشر الوثائق الفنية باستخدام مخططات حورية البحر ورياضيات KaTeX وتمييز التعليمات البرمجية. مساحة العمل الدائمة، الروابط القابلة للمشاركة، التحكم في الإصدار. حر."
+description_ms: "Terbitkan dokumentasi teknikal dengan rajah Mermaid, matematik KaTeX dan penyerlahan kod. Ruang Kerja kekal, pautan boleh kongsi, kawalan versi. Percuma."
+description_vi: "Xuất bản tài liệu kỹ thuật với biểu đồ Mermaid, toán KaTeX và tô sáng mã. Không gian làm việc bền vững, liên kết chia sẻ được, kiểm soát phiên bản. Miễn phí."
 metadata:
   openclaw:
     requires:

@@ -4,6 +4,10 @@ description: >
   腾讯云对象存储(COS)和数据万象(CI)集成技能。当用户需要上传、下载、管理云存储文件，
   或需要进行图片处理（质量评估、超分辨率、抠图、二维码识别、水印）、智能图片搜索、
   文档转PDF、视频智能封面生成等操作时使用此技能。
+description_en: "Tencentcloud Cos Skills skill for structured, reliable execution of this type of task."
+description_ar: "مهارة Tencentcloud Cos Skills تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran integrasi Tencent Cloud Object Storage (COS) dan Cloud Infinite (CI). Gunakan kemahiran ini apabila pengguna perlu memuat naik, memuat turun, mengurus fail storan awan, atau perlu melakukan pemprosesan imej (penilaian kualiti, super resolusi, potong latar, pengecaman kod QR, tera air), carian imej pintar, penukaran dokumen ke PDF, penjanaan kulit pintar video dan sebagainya."
+description_vi: "Tencentcloud Cos Skills skill để thực thi có cấu trúc, đáng tin cậy loại tác vụ này."
 metadata:
   {
     "openclaw":

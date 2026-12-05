@@ -2,6 +2,14 @@
 name: rotate-openrouter-key
 description: |
   在 OpenClaw 安装中的所有配置文件中安全地轮换 OpenRouter API 密钥。查找存储密钥的每个位置，更新它们，重新启动网关，并验证新密钥是否有效。当要求“轮换 openrouter 密钥”、“更改 openrouter api 密钥”、“更新 openrouter 密钥”或“替换 openrouter 密钥”时使用。
+description_en: >-
+  Safely rotate OpenRouter API keys across all profiles in a OpenClaw installation. Find every location where the key is stored, update them, restart the gateway, and verify the new key works. Use when asked to "rotate openrouter key", "change openrouter api key", "update openrouter key", or "replace openrouter key".
+description_ar: >-
+  دوّر مفاتيح OpenRouter API بأمان عبر جميع ملفات التعريف في تثبيت OpenClaw. اعثر على كل موقع يخزن المفتاح، وحدّثه، وأعد تشغيل البوابة، وتحقق من صلاحية المفتاح الجديد. استخدمه عند الطلب "دوّر مفتاح openrouter"، "غيّر مفتاح openrouter api"، "حدّث مفتاح openrouter" أو "استبدل مفتاح openrouter".
+description_ms: >-
+  Putar kunci OpenRouter API dengan selamat merentas semua profil dalam pemasangan OpenClaw. Cari setiap lokasi yang menyimpan kunci, kemas kini, mulakan semula gateway dan sahkan kunci baharu berfungsi. Gunakan apabila diminta "putar kunci openrouter", "tukar kunci api openrouter", "kemas kini kunci openrouter" atau "ganti kunci openrouter".
+description_vi: >-
+  Xoay vòng khóa OpenRouter API một cách an toàn trên tất cả các cấu hình trong cài đặt OpenClaw. Tìm mọi vị trí lưu trữ khóa, cập nhật chúng, khởi động lại cổng và xác minh khóa mới có hiệu lực. Sử dụng khi được yêu cầu "xoay vòng khóa openrouter", "thay đổi khóa api openrouter", "cập nhật khóa openrouter" hoặc "thay thế khóa openrouter".
 
 ---
 

@@ -2,6 +2,14 @@
 name: zai-tts
 description: |
   通过“uvx zai-tts”命令使用 GLM-TTS 服务进行文本到语音转换，以从文本生成音频。在以下情况下使用：(1) 用户使用“tts”触发器或关键字请求音频/语音输出。 (2) 内容需要说出来而不是阅读（多任务处理、可访问性、播客、驾驶、烹饪）。 (3)使用预先克隆的声音进行语音。
+description_en: >-
+  Text-to-speech conversion using the GLM-TTS service via the "uvx zai-tts" command to generate audio from text. Use when: (1) the user requests audio/voice output using the "tts" trigger or keyword. (2) content needs to be spoken rather than read (multitasking, accessibility, podcasts, driving, cooking). (3) using a pre-cloned voice for speech.
+description_ar: >-
+  تحويل النص إلى كلام باستخدام خدمة GLM-TTS عبر أمر "uvx zai-tts" لتوليد صوت من النص. استخدمها في الحالات التالية: (1) يطلب المستخدم مخرجات صوتية/كلامية باستخدام محفّز أو كلمة مفتاحية "tts". (2) يحتاج المحتوى إلى أن يُنطق بدلًا من قراءته (تعدد المهام، إمكانية الوصول، البودكاست، القيادة، الطهي). (3) استخدام صوت مستنسخ مسبقًا للكلام.
+description_ms: >-
+  Gunakan perkhidmatan GLM-TTS melalui arahan "uvx zai-tts" untuk penukaran teks ke pertuturan bagi menjana audio daripada teks. Gunakan apabila: (1) pengguna meminta output audio/pertuturan menggunakan pencetus atau kata kunci "tts". (2) kandungan perlu diucapkan dan bukan dibaca (multitugas, kebolehcapaian, podcast, memandu, memasak). (3) menggunakan suara yang telah diklon terlebih dahulu untuk pertuturan.
+description_vi: >-
+  Chuyển văn bản thành giọng nói bằng dịch vụ GLM-TTS thông qua lệnh "uvx zai-tts" để tạo âm thanh từ văn bản. Sử dụng khi: (1) Người dùng yêu cầu đầu ra âm thanh/giọng nói bằng trình kích hoạt hoặc từ khóa "tts". (2) Nội dung cần được nói thay vì đọc (đa nhiệm, khả năng truy cập, podcast, lái xe, nấu ăn). (3) Sử dụng giọng nói đã được nhân bản trước.
 homepage: https://github.com/aahl/zai-tts
 metadata:
   {

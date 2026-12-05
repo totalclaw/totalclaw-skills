@@ -2,6 +2,10 @@
 name: plant-tracker
 description: |
   园丁的个人植物和花园管理。跟踪您的植物、制定护理计划并监测生长情况。当您需要管理花园、跟踪浇水/施肥时间表或维护植物库存时使用。安全性：文件导出仅限于安全目录（工作区、主目录、/tmp）。非常适合家庭园丁、室内植物爱好者和任何自己种植食物的人。
+description_en: "Personal plant and garden management for gardeners. Track your plants, create care plans, and monitor growth. Use when you need to manage a garden, track watering/fertilizing schedules, or maintain a plant inventory. Security: file export is restricted to safe directories (workspace, home directory, /tmp). Great for home gardeners, houseplant enthusiasts, and anyone growing their own food."
+description_ar: "إدارة النباتات والحديقة الشخصية للبستاني. تتبع نباتاتك، وضع خطط العناية، وراقب النمو. استخدمه عندما تحتاج لإدارة حديقة، أو تتبع جدول الري/التسميد، أو صيانة مخزون النباتات. الأمان: تصدير الملفات مقتصر على أدلة آمنة (مساحة العمل، الدليل الرئيسي، /tmp). مثالي للبستانيين المنزليين وعشاق النباتات الداخلية وكل من يزرع طعامه بنفسه."
+description_ms: "Pengurusan tumbuhan dan taman peribadi untuk tukang kebun. Jejak tumbuhan anda, rancang jadual penjagaan dan pantau pertumbuhan. Gunakan apabila anda perlu mengurus taman, menjejak jadual penyiraman/pembajaan atau menyelenggara inventori tumbuhan. Keselamatan: eksport fail terhad kepada direktori selamat (Ruang Kerja, direktori utama, /tmp). Sangat sesuai untuk tukang kebun rumah, peminat tumbuhan dalaman dan sesiapa yang menanam makanan sendiri."
+description_vi: "Quản lý cây trồng và khu vườn cá nhân của người làm vườn. Theo dõi cây của bạn, lập kế hoạch chăm sóc và giám sát sinh trưởng. Dùng khi bạn cần quản lý khu vườn, theo dõi lịch tưới/bón phân hoặc duy trì danh mục cây trồng. Bảo mật: xuất tệp chỉ giới hạn trong thư mục an toàn (Không gian làm việc, thư mục chính, /tmp). Rất phù hợp cho người làm vườn tại gia, người yêu cây trong nhà và bất kỳ ai tự trồng thực phẩm."
 
 ---
 

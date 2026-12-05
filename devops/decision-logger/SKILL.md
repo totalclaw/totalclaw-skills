@@ -2,6 +2,10 @@
 name: "decision-logger"
 description: |
   用于董事会会议决策的两层内存架构。管理原始成绩单（第 1 层）和批准的决策（第 2 层）。在董事会会议后记录决策、使用 /cs:decisions 审查过去的决策或使用 /cs:review 检查逾期的行动项目时使用。在第 5 阶段创始人批准后，由董事会会议技能自动调用。
+description_en: "Two-layer memory architecture for board meeting decisions. Manages raw transcripts (Layer 1) and approved decisions (Layer 2). Use when recording decisions after a board meeting, reviewing past decisions with /cs:decisions, or checking overdue action items with /cs:review. Automatically invoked by the Board Meeting Skill after Phase 5 founder approval."
+description_ar: "بنية ذاكرة من طبقتين لقرارات اجتماعات مجلس الإدارة. تدير النصوص الخام (الطبقة 1) والقرارات المعتمدة (الطبقة 2). استخدمها لتسجيل القرارات بعد اجتماع مجلس الإدارة أو مراجعة القرارات السابقة عبر /cs:decisions أو فحص عناصر العمل المتأخرة عبر /cs:review. يستدعيها تلقائيًا مهارة اجتماع مجلس الإدارة بعد موافقة المؤسس في المرحلة 5."
+description_ms: "Seni bina memori dua lapis untuk keputusan mesyuarat lembaga pengarah. Mengurus transkrip mentah (Lapis 1) dan keputusan yang diluluskan (Lapis 2). Digunakan semasa merekod keputusan selepas mesyuarat lembaga, menyemak keputusan lalu dengan /cs:decisions atau menyemak item tindakan tertunggak dengan /cs:review. Dipanggil secara automatik oleh mesyuarat lembaga Kemahiran selepas kelulusan pengasas dalam Fasa 5."
+description_vi: "Kiến trúc bộ nhớ hai tầng cho quyết định cuộc họp hội đồng quản trị. Quản lý bảng điểm gốc (tầng 1) và các quyết định đã phê duyệt (tầng 2). Sử dụng khi ghi lại quyết định sau cuộc họp hội đồng, xem lại các quyết định trước đây bằng /cs:decisions hoặc kiểm tra các mục hành động quá hạn bằng /cs:review. Được gọi tự động bởi cuộc họp hội đồng Kỹ năng sau khi người sáng lập phê duyệt ở giai đoạn 5."
 license: MIT
 metadata:
   version: 1.0.0

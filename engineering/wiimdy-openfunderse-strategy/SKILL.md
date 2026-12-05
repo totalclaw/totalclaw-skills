@@ -1,6 +1,10 @@
 ---
 name: openfunderse-participant
 description: 参与者 MoltBot 负责分配提案、验证和提交
+description_en: "Participant MoltBot is responsible for assigning proposals, validating and submitting"
+description_ar: "يتحمل المشارك MoltBot مسؤولية تعيين المقترحات والتحقق من صحتها وتقديمها"
+description_ms: "Peserta MoltBot bertanggungjawab mengagihkan cadangan, pengesahan dan penyerahan"
+description_vi: "Người tham gia MoltBot chịu trách nhiệm phân công đề xuất, xác minh và gửi"
 metadata:
   openclaw:
     installCommand: npx @wiimdy/openfunderse@2.0.0 install openfunderse-participant --with-runtime

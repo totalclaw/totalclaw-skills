@@ -1,6 +1,10 @@
 ---
 name: design-fhir-loinc-questionnaires
 description: 帮助从简单的需求构思文档创建符合 FHIR 的调查问卷定义。包含用于从官方编码 API 中查找有关医疗状况、发现、观察结果、药物、程序的 LOINC 和 SNOMED CT 代码的脚本。目前不需要 API 密钥。
+description_en: "Helps create FHIR-compliant questionnaire definitions from simple requirements ideation documents. Contains scripts for finding LOINC and SNOMED CT codes for medical conditions, findings, observations, drugs, procedures from the official code API. The API key is not currently required."
+description_ar: "يساعد في إنشاء تعريفات استبيان متوافقة مع FHIR من وثائق التفكير في المتطلبات البسيطة. يحتوي على نصوص برمجية للعثور على رموز LOINC وSNOMED CT للحالات الطبية والنتائج والملاحظات والأدوية والإجراءات من الكود الرسمي API. المفتاح API غير مطلوب حاليًا."
+description_ms: "Bantu mencipta definisi soal selidik yang mematuhi FHIR daripada dokumen idea keperluan yang ringkas. Termasuk skrip untuk mencari kod LOINC dan SNOMED CT berkaitan keadaan perubatan, penemuan, pemerhatian, ubat dan prosedur daripada API pengekodan rasmi. Kunci API tidak diperlukan buat masa ini."
+description_vi: "Giúp tạo định nghĩa bảng câu hỏi tuân thủ FHIR từ tài liệu ý tưởng yêu cầu đơn giản. Bao gồm script tra cứu mã LOINC và SNOMED CT về tình trạng y tế, phát hiện, quan sát, thuốc, thủ thuật từ API mã hóa chính thức. Hiện không cần khóa API."
 metadata:
   dependencies: python>=3.8, jsonschema>=4.0.0
 ---

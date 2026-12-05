@@ -5,6 +5,10 @@ description: |
   数量高于质量——对出版造成结构性压力
   个别技术审核无法检测到的不安全技能，因为
   问题在于激励设计，而不是代码内容。
+description_en: "Help determine when market economic incentives systematically favor quantity over quality — creating structural pressure to publish unsafe skills that individual technical audits cannot detect because the problem is incentive design, not code content."
+description_ar: "المساعدة في تحديد متى تكون حوافز اقتصاد السوق مؤثرة منهجيًا لصالح الكمية على الجودة — ما يخلق ضغطًا هيكليًا على نشر مهارات غير آمنة لا تستطيع المراجعة التقنية الفردية اكتشافها، لأن المشكلة في تصميم الحوافز لا في محتوى الشيفرة."
+description_ms: "Membantu menentukan bila insentif ekonomi pasaran secara sistematik mengutamakan kuantiti berbanding kualiti—menyebabkan tekanan struktur terhadap penerbitan Kemahiran tidak selamat yang tidak dapat dikesan oleh semakan teknikal individu kerana masalahnya terletak pada reka bentuk insentif, bukan kandungan kod."
+description_vi: "Giúp xác định khi nào các biện pháp khuyến khích kinh tế thị trường có lợi một cách hệ thống cho số lượng hơn chất lượng — tạo áp lực cấu trúc lên việc xuất bản Kỹ năng không an toàn mà kiểm toán kỹ thuật riêng lẻ không phát hiện được, vì vấn đề nằm ở thiết kế khuyến khích chứ không phải nội dung mã."
 version: 1.0.0
 metadata:
   openclaw:

@@ -2,6 +2,13 @@
 name: macos-notes
 description: |
   通过 AppleScript 创建、阅读、搜索和管理 macOS 笔记。当用户要求做笔记、记下一些内容、保存想法、创建会议笔记、阅读笔记、搜索笔记或任何涉及 macOS 上的 Apple Notes 的内容时使用。触发诸如“记下此内容”、“将其另存为注释”、“创建有关 X 的注释”、“显示我的注释”、“在我的注释中搜索 X”、“我写了有关 X 的内容”等请求。仅限 macOS。
+description_en: >-
+  Create, read, search and manage macOS notes via AppleScript. Use when users ask to take notes, jot something down, save ideas, create meeting notes, read notes, search notes or anything involving Apple Notes on macOS. Triggers requests like "note this down", "save this as a note", "create a note about X", "show my notes", "search my notes for X", "what did I write about X". macOS only.
+description_ar: >-
+  إنشاء وقراءة والبحث عن وإدارة ملاحظات macOS عبر AppleScript. استخدمها عندما يطلب المستخدم تدوين ملاحظة، أو كتابة شيء ما، أو حفظ فكرة، أو إنشاء ملاحظات اجتماع، أو قراءة الملاحظات، أو البحث في الملاحظات، أو أي شيء يتعلق بـ Apple Notes على macOS. تُفعَّل عند طلبات مثل "دوّن هذا"، "احفظه كملاحظة"، "أنشئ ملاحظة حول X"، "اعرض ملاحظاتي"، "ابحث في ملاحظاتي عن X"، "كتبت شيئًا حول X". فقط على macOS.
+description_ms: >-
+  Cipta, baca, cari dan urus nota macOS melalui AppleScript. Gunakan apabila pengguna meminta untuk membuat nota, mencatat sesuatu, menyimpan idea, mencipta nota mesyuarat, membaca nota, mencari nota atau apa-apa yang melibatkan Apple Notes pada macOS. Mencetuskan permintaan seperti "catat ini", "simpan sebagai nota", "cipta nota tentang X", "tunjukkan nota saya", "cari X dalam nota saya", "saya tulis tentang X". Hanya macOS.
+description_vi: "Tạo, đọc, tìm kiếm và quản lý ghi chú macOS qua AppleScript. Sử dụng khi người dùng yêu cầu ghi chú, ghi lại nội dung, lưu ý tưởng, tạo ghi chú cuộc họp, đọc ghi chú, tìm kiếm ghi chú hoặc bất kỳ nội dung nào liên quan đến Apple Notes trên macOS. Kích hoạt các yêu cầu như “ghi lại nội dung này”, “lưu cái này thành ghi chú”, “tạo ghi chú về X”, “hiển thị ghi chú của tôi”, “tìm X trong ghi chú của tôi”, “tôi đã viết gì về X”. Chỉ dành cho macOS."
 license: MIT
 compatibility: Requires macOS with Notes.app. Uses osascript (AppleScript) and python3 for JSON parsing.
 metadata:

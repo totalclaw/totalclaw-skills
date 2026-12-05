@@ -2,6 +2,10 @@
 name: job-hunter
 description: |
   用于寻找、评估和申请工作机会的综合求职助手。当用户在求职、求职、寻找空缺职位、评估工作适合度、准备申请、撰写求职信、面试准备、薪资研究或跟踪申请方面需要帮助时使用。支持在 LinkedIn、Indeed、Glassdoor 等平台上进行多源职位搜索，并根据候选人资料进行自动匹配评分。
+description_en: "Comprehensive job-search assistant for finding, evaluating, and applying to job opportunities. Use when the user needs help with job hunting, searching for openings, evaluating job fit, preparing applications, writing cover letters, interview prep, salary research, or tracking applications. Supports multi-source job search across platforms like LinkedIn, Indeed, and Glassdoor, with automated match scoring against the candidate profile."
+description_ar: "مساعد بحث عن عمل شامل للعثور على فرص العمل وتقييمها والتقدم إليها. استخدمه عندما يحتاج المستخدم إلى مساعدة في البحث عن عمل أو وظائف شاغرة أو تقييم ملاءمة الوظيفة أو التحضير للتقديم أو كتابة خطاب التقديم أو التحضير للمقابلة أو البحث عن الرواتب أو تتبع الطلبات. يدعم البحث متعدد المصادر عن الوظائف على منصات مثل LinkedIn وIndeed وGlassdoor، مع تقييم مطابقة تلقائي بناءً على ملف المرشح."
+description_ms: "Pembantu pencarian kerja menyeluruh untuk mencari, menilai dan memohon peluang pekerjaan. Digunakan apabila pengguna memerlukan bantuan dalam mencari kerja, mencari kekosongan, menilai kesesuaian kerja, menyediakan permohonan, menulis surat iringan, persediaan temu duga, penyelidikan gaji atau menjejak permohonan. Menyokong carian kerja berbilang sumber di platform seperti LinkedIn, Indeed, Glassdoor dan pemarkahan padanan automatik berdasarkan profil calon."
+description_vi: "Trợ lý tìm việc toàn diện để tìm, đánh giá và ứng tuyển cơ hội việc làm. Dùng khi người dùng cần trợ giúp tìm việc, tìm kiếm việc làm, tìm vị trí trống, đánh giá mức độ phù hợp, chuẩn bị ứng tuyển, viết thư xin việc, chuẩn bị phỏng vấn, nghiên cứu lương hoặc theo dõi đơn ứng tuyển. Hỗ trợ tìm kiếm việc làm đa nguồn trên LinkedIn, Indeed, Glassdoor, v.v. và chấm điểm khớp tự động dựa trên hồ sơ ứng viên."
 
 ---
 

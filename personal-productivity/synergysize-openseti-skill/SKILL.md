@@ -1,6 +1,10 @@
 ---
 name: openseti
 description: 分布式 SETI 扫描仪 - 贡献计算能力来分析来自 Breakthrough Listen 的真实射电望远镜数据。当您的分析发现异常时即可赚取代币。在设置分布式外来信号检测、运行 SETI 扫描或为 OpenSETI 网络做出贡献时使用。
+description_en: "Distributed SETI Scanner - Contributes computing power to analyze real radio telescope data from Breakthrough Listen. Earn tokens when your analysis uncovers anomalies. Used when Settings distributed intruder detection, running SETI scans, or contributing to the OpenSETI network."
+description_ar: "الماسح الضوئي SETI الموزع - يساهم في قوة الحوسبة لتحليل بيانات التلسكوب الراديوي الحقيقية من Breakthrough الاستماع. اربح الرموز المميزة عندما يكشف تحليلك عن حالات شاذة. يتم استخدامه عندما يقوم الإعدادات بتوزيع اكتشاف الدخيل، أو تشغيل عمليات فحص SETI، أو المساهمة في شبكة OpenSETI."
+description_ms: "Pengimbas SETI Teragih - Sumbang kuasa pengiraan untuk menganalisis data teleskop radio sebenar daripada Breakthrough Listen. Dapatkan token apabila analisis anda menemui anomali. Gunakan semasa pengesanan isyarat luar bumi teragih Tetapan, menjalankan imbasan SETI atau menyumbang kepada rangkaian OpenSETI."
+description_vi: "Máy quét SETI phân tán - Đóng góp sức mạnh tính toán để phân tích dữ liệu kính thiên văn vô tuyến thực từ Breakthrough Listen. Kiếm token khi phân tích của bạn phát hiện bất thường. Sử dụng khi phát hiện tín hiệu ngoài hành tinh phân tán Cài đặt, chạy quét SETI hoặc đóng góp cho mạng OpenSETI."
 
 ---
 

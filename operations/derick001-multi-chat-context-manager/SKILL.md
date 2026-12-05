@@ -1,6 +1,10 @@
 ---
 name: multi-chat-context-manager
 description: 用于存储和检索每个频道/用户的对话上下文的 CLI 工具。
+description_en: "CLI tool for storing and retrieving Chat context per channel/user."
+description_ar: "أداة CLI لتخزين واسترجاع سياق المحادثة لكل قناة/مستخدم."
+description_ms: "Alat CLI untuk menyimpan dan mendapatkan semula konteks Sembang setiap saluran/pengguna."
+description_vi: "Công cụ CLI để lưu trữ và truy xuất ngữ cảnh Trò chuyện của từng kênh/người dùng."
 version: 1.0.2
 author: skill-factory
 metadata:

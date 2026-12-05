@@ -1,6 +1,10 @@
 ---
 name: query
 description: 通过 Camino AI 的位置智能 API 使用自然语言搜索地点。返回包含坐标、距离和元数据的相关结果。当您需要查找真实世界的位置（例如餐厅、商店、地标或任何兴趣点）时使用。
+description_en: "Location intelligence with Camino AI API Use natural language to search for places. Returns relevant results containing coordinates, distances, and metadata. Use when you need to find real-world locations such as restaurants, shops, landmarks, or any point of interest."
+description_ar: "ذكاء الموقع باستخدام Camino AI API استخدم اللغة الطبيعية للبحث عن الأماكن. إرجاع النتائج ذات الصلة التي تحتوي على الإحداثيات والمسافات والبيانات التعريفية. استخدمه عندما تحتاج إلى العثور على مواقع حقيقية مثل المطاعم أو المحلات التجارية أو المعالم أو أي نقطة اهتمام."
+description_ms: "Cari tempat dengan bahasa semula jadi melalui kecerdasan lokasi Camino AI API. Kembalikan hasil relevan dengan koordinat, jarak dan metadata. Gunakan apabila anda perlu mencari lokasi dunia sebenar (contohnya restoran, kedai, mercu tanda atau mana-mana tempat menarik)."
+description_vi: "Tìm kiếm địa điểm bằng ngôn ngữ tự nhiên qua trí tuệ vị trí API của Camino AI. Trả về kết quả liên quan bao gồm tọa độ, khoảng cách và siêu dữ liệu. Dùng khi bạn cần tìm địa điểm thực tế (như nhà hàng, cửa hàng, địa danh hoặc bất kỳ điểm quan tâm nào)."
 metadata: {"clawdbot":{"emoji":"🔍","requires":{"env":["CAMINO_API_KEY"],"binaries":["curl","jq"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

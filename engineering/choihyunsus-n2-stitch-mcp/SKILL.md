@@ -1,6 +1,10 @@
 ---
 name: n2-stitch-mcp
 description: Google Stitch 的弹性 MCP 代理 — 3 层安全（自动重试、令牌刷新、TCP 丢弃恢复）。
+description_en: "Resilient MCP proxy for Google Stitch — 3-layer security (automatic retries, token refresh, TCP drop recovery)."
+description_ar: "وكيل MCP المرن لـ Google Stitch - أمان ثلاثي الطبقات (إعادة المحاولة التلقائية، تحديث الرمز المميز، TCP استرداد الإفلات)."
+description_ms: "Ejen MCP elastik Google Stitch — keselamatan 3 lapis (cubaan semula automatik, muat semula token, pemulihan pembuangan TCP)."
+description_vi: "Proxy MCP đàn hồi của Google Stitch — bảo mật 3 lớp (tự động thử lại, làm mới token, khôi phục khi bỏ TCP)."
 homepage: https://nton2.com
 user-invocable: true
 ---

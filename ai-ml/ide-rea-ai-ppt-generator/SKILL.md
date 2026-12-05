@@ -1,6 +1,10 @@
 ---
 name: ai-ppt-generator
 description: 使用百度AI生成PPT。根据内容智能选择模板。
+description_en: "Use Baidu AI to generate PPT. Intelligent selection of templates based on content."
+description_ar: "استخدم Baidu AI لإنشاء PPT. اختيار ذكي للقوالب على أساس المحتوى."
+description_ms: "Jana PPT menggunakan Baidu AI. Pilih templat secara pintar berdasarkan kandungan."
+description_vi: "Tạo PPT bằng AI của Baidu. Tự động chọn mẫu dựa trên nội dung."
 metadata: { "openclaw": { "emoji": "📑", "requires": { "bins": ["python3"], "env":["BAIDU_API_KEY"]},"primaryEnv":"BAIDU_API_KEY" } }
 ---
 

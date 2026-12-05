@@ -1,6 +1,10 @@
 ---
 name: chart-splat
 description: 通过 Chart Splat API 生成漂亮的图表。当用户要求以图表、图形或绘图的形式创建、生成或可视化数据时使用。支持折线图、条形图、饼图、圆环图、雷达图、极区图和烛台/OHLC 图表。返回 PNG 图像。
+description_en: "Generate beautiful charts via Chart Splat API. Used when the user requests to create, generate, or visualize data in the form of charts, graphs, or plots. Supports line, bar, pie, donut, radar, polar and candlestick/OHLC charts. Returns a PNG image."
+description_ar: "قم بإنشاء مخططات جميلة عبر Chart Splat API. يتم استخدامه عندما يطلب المستخدم إنشاء البيانات أو إنشاؤها أو تصورها في شكل مخططات أو رسوم بيانية أو مخططات. يدعم المخططات الخطية والشريطية والدائرية والدونات والرادار والقطبية والشموع/OHLC. إرجاع صورة PNG."
+description_ms: "Jana carta yang cantik melalui Chart Splat API. Gunakan apabila pengguna meminta untuk mencipta, menjana atau memvisualisasikan data dalam bentuk carta, graf atau plot. Menyokong carta garis, carta bar, carta pai, carta donat, carta radar, carta kutub dan carta candlestick/OHLC. Kembalikan imej PNG."
+description_vi: "Tạo biểu đồ đẹp mắt qua Chart Splat API. Dùng khi người dùng yêu cầu tạo, sinh hoặc trực quan hóa dữ liệu dưới dạng biểu đồ, đồ thị hoặc hình vẽ. Hỗ trợ biểu đồ đường, cột, tròn, vành khuyên, radar, cực và nến/OHLC. Trả về ảnh PNG."
 version: 1.1.0
 license: MIT
 compatibility: Requires Node.js and npx with network access to api.chartsplat.com

@@ -1,6 +1,10 @@
 ---
 name: change-pdf-permissions
 description: 通过将 PDF 上传到解决方案 API、轮询直至完成，然后返回更新的 PDF 的下载 URL，更改 PDF 的权限标志（编辑、打印、复制、表单、注释等）。
+description_en: "Change the PDF's permission flags (edit, print, copy, form, comment, etc.) by uploading the PDF to resolve Solution API, polling until completion, and then returning the updated PDF's download URL."
+description_ar: "قم بتغيير علامات أذونات ملف PDF (تحرير، طباعة، نسخ، نموذج، تعليق، وما إلى ذلك) عن طريق تحميل ملف PDF لحل حل API، والاستقصاء حتى الانتهاء، ثم إعادة تنزيل ملف PDF المحدث URL."
+description_ms: "Tukar bendera kebenaran PDF (sunting, cetak, salin, borang, anotasi dsb.) dengan memuat naik PDF ke API penyelesaian Penyelesaian, meninjau sehingga selesai, kemudian memulangkan URL muat turun PDF yang dikemas kini."
+description_vi: "Thay đổi cờ quyền của PDF (chỉnh sửa, in, sao chép, biểu mẫu, chú thích, v.v.) bằng cách tải PDF lên API giải pháp, thăm dò cho đến khi hoàn tất, rồi trả về URL tải xuống của PDF đã cập nhật."
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

@@ -1,6 +1,10 @@
 ---
 name: zettel-brainstormer
 description: 它从您本地的 zettelkasten 笔记中读取，找到一个随机想法，并通过链接或标签查找参考，然后使用参考扩展该想法。
+description_en: "It reads from your local zettelkasten notes, finds a random idea, finds a reference via a link or tag, and then uses the reference to expand on the idea."
+description_ar: "فهو يقرأ من ملاحظات zettelkasten المحلية الخاصة بك، ويبحث عن فكرة عشوائية، ويجد مرجعًا عبر رابط أو علامة، ثم يستخدم المرجع للتوسع في الفكرة."
+description_ms: "Ia membaca daripada nota zettelkasten tempatan anda, mencari idea rawak, dan mencari rujukan melalui pautan atau tag, kemudian mengembangkan idea itu menggunakan rujukan tersebut."
+description_vi: "Nó đọc từ ghi chú zettelkasten cục bộ của bạn, tìm một ý tưởng ngẫu nhiên, tra cứu tham chiếu qua liên kết hoặc thẻ, rồi mở rộng ý tưởng đó bằng tham chiếu."
 
 ---
 

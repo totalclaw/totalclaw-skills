@@ -1,6 +1,14 @@
 ---
 name: solo-build
 description: 使用 TDD 工作流程、自动提交和阶段门执行实施计划任务。当用户说“构建它”、“开始构建”、“执行计划”、“实施任务”、“交付它”或引用轨道 ID 时使用。请勿用于规划（使用 /plan）或脚手架（使用 /scaffold）。
+description_en: >-
+  Perform implementation planning tasks using TDD Workflow processes, autocommits, and stage gates. Used when the user says "build it", "start building", "execute the plan", "implement the task", "deliver it", or refer to a track ID. Do not use for planning (use /plan) or scaffolding (use /scaffold).
+description_ar: >-
+  تنفيذ مهام تخطيط التنفيذ باستخدام عمليات TDD سير العمل والالتزامات التلقائية وبوابات المرحلة. يُستخدم عندما يقول المستخدم "قم ببنائه"، أو "ابدأ في البناء"، أو "نفذ الخطة"، أو "نفذ المهمة"، أو "قم بتسليمها"، أو قم بالإشارة إلى معرف المسار. لا تستخدم للتخطيط (استخدام / خطة) أو السقالات (استخدام / سقالة).
+description_ms: >-
+  Gunakan pelaksanaan pelan tugas TDD Aliran Kerja, komit automatik dan gerbang fasa. Gunakan apabila pengguna berkata "bina ia", "mula bina", "laksanakan pelan", "laksanakan tugas", "serahkan ia" atau merujuk ID trek. Jangan gunakan untuk perancangan (gunakan /plan) atau perancah (gunakan /scaffold).
+description_vi: >-
+  Sử dụng TDD Quy trình trình, tự động commit và thực thi kế hoạch triển khai tác vụ theo cổng giai đoạn. Dùng khi người dùng nói "xây dựng nó", "bắt đầu xây dựng", "thực thi kế hoạch", "triển khai tác vụ", "giao nó" hoặc tham chiếu ID đường ray. Không dùng để lập kế hoạch (dùng /plan) hoặc tạo khung (dùng /scaffold).
 license: MIT
 metadata:
   author: fortunto2

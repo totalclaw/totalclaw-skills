@@ -1,6 +1,10 @@
 ---
 name: meegle-api
 description: Meegle Open API 技能指数。首先阅读凭证；缺少凭据 → 请参阅 meegle-api-credentials 并提醒用户从哪里获取它们。
+description_en: "Meegle Open API Skill index. Read the credentials first; missing credentials → see meegle-api-credentials and remind the user where to get them."
+description_ar: "ميجل افتح API مهارة الفهرس. اقرأ بيانات الاعتماد أولاً؛ بيانات الاعتماد المفقودة → راجع بيانات اعتماد meegle-api وذكّر المستخدم بمكان الحصول عليها."
+description_ms: "Meegle Open API Kemahiran indeks. Baca kelayakan terlebih dahulu; kelayakan tiada → rujuk meegle-api-credentials dan ingatkan pengguna tempat mendapatkannya."
+description_vi: "Meegle Open API Kỹ năng chỉ mục. Đọc thông tin xác thực trước; thiếu thông tin xác thực → xem meegle-api-credentials và nhắc người dùng lấy chúng ở đâu."
 metadata: {"openclaw":{"requires":{"env":["MEEGLE_PLUGIN_ID","MEEGLE_PLUGIN_SECRET","MEEGLE_DOMAIN","MEEGLE_PROJECT_KEY","MEEGLE_USER_KEY"]}}}
 ---
 

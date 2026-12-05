@@ -1,6 +1,10 @@
 ---
 name: "cfo-advisor"
 description: "Financial leadership for startups and scaling companies. Financial modeling, unit economics, fundraising strategy, cash management, and board financial packages. Use when building financial models, analyzing unit economics, planning fundraising, managing cash runway, preparing board materials, or when user mentions CFO, burn rate, runway, fundraising, unit economics, LTV, CAC, term sheets, or financial strategy."
+description_zh: "面向初创企业和规模化公司的财务领导力。财务建模、单位经济效益、融资策略、现金管理和董事会财务材料。适用于构建财务模型、分析单位经济效益、规划融资、管理现金跑道、准备董事会材料，或用户提及 CFO、烧钱率、跑道、融资、单位经济效益、LTV、CAC、条款清单或财务战略时。"
+description_ar: "قيادة مالية للشركات الناشئة والشركات المتوسعة. النمذجة المالية واقتصاديات الوحدة واستراتيجية جمع التمويل وإدارة النقد وحزم مجلس الإدارة المالية. يُستخدم عند بناء النماذج المالية أو تحليل اقتصاديات الوحدة أو تخطيط جمع التمويل أو إدارة مدرج النقد أو إعداد مواد مجلس الإدارة، أو عندما يذكر المستخدم CFO أو معدل الحرق أو المدرج أو جمع التمويل أو اقتصاديات الوحدة أو LTV أو CAC أو مذكرات الشروط أو الاستراتيجية المالية."
+description_ms: "Kepimpinan kewangan untuk syarikat permulaan dan yang sedang berkembang. Pemodelan kewangan, ekonomi unit, strategi pengumpulan dana, pengurusan tunai dan pakej kewangan lembaga. Gunakan apabila membina model kewangan, menganalisis ekonomi unit, merancang pengumpulan dana, mengurus larian tunai, menyediakan bahan lembaga, atau apabila pengguna menyebut CFO, kadar pembakaran, larian tunai, pengumpulan dana, ekonomi unit, LTV, CAC, term sheet atau strategi kewangan."
+description_vi: "Lãnh đạo tài chính cho khởi nghiệp và công ty đang mở rộng. Mô hình tài chính, kinh tế đơn vị, chiến lược gọi vốn, quản lý tiền mặt và bộ tài liệu tài chính hội đồng. Dùng khi xây dựng mô hình tài chính, phân tích kinh tế đơn vị, lập kế hoạch gọi vốn, quản lý dòng tiền, chuẩn bị tài liệu hội đồng, hoặc khi người dùng đề cập đến CFO, tốc độ đốt tiền, thời gian hoạt động, gọi vốn, kinh tế đơn vị, LTV, CAC, term sheet hoặc chiến lược tài chính."
 license: MIT
 metadata:
   version: 1.0.0

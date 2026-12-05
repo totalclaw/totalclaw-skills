@@ -1,6 +1,10 @@
 ---
 name: raising-livestock
 description: 实用的小型牲畜管理，从鸡开始，逐步发展到山羊。当有人想要养鸡产蛋、饲养山羊产奶或吃肉，或者正在评估牲畜是否适合他们的情况时使用。
+description_en: "Practical small livestock management, starting with chickens and progressing to goats. Used when someone wants to raise chickens for eggs, goats for milk or meat, or is evaluating whether livestock is suitable for their situation."
+description_ar: "الإدارة العملية للماشية الصغيرة، بدءًا من الدجاج وانتهاءً بالماعز. يُستخدم عندما يرغب شخص ما في تربية الدجاج من أجل البيض، أو الماعز من أجل الحليب أو اللحوم، أو عند تقييم ما إذا كانت الماشية مناسبة لوضعه."
+description_ms: "Pengurusan ternakan kecil praktikal, bermula dengan ayam, berkembang secara beransur-ansur kepada kambing. Digunakan apabila seseorang ingin menternak ayam untuk telur, menternak kambing untuk susu atau daging, atau sedang menilai sama ada ternakan sesuai dengan keadaan mereka."
+description_vi: "Quản lý vật nuôi nhỏ thiết thực, bắt đầu từ gà và dần mở rộng sang dê. Dùng khi ai đó muốn nuôi gà lấy trứng, nuôi dê lấy sữa hoặc thịt, hoặc đang đánh giá xem vật nuôi có phù hợp với hoàn cảnh của họ không."
 metadata:
   category: skills
   tagline: >-

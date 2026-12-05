@@ -1,6 +1,10 @@
 ---
 name: contract-diagram
 description: 图表作为商定的人工智能开发合同
+description_en: "Diagram as an agreed upon AI development contract"
+description_ar: "رسم تخطيطي كعقد تطوير الذكاء الاصطناعي المتفق عليه"
+description_ms: "Carta sebagai kontrak pembangunan AI yang dipersetujui"
+description_vi: "Biểu đồ làm hợp đồng phát triển trí tuệ nhân tạo đã thỏa thuận"
 type: public
 version: 1.0.0
 status: stable

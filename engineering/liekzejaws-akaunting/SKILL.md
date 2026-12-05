@@ -1,6 +1,10 @@
 ---
 name: akaunting
 description: 通过 REST API 与 Akaunting 开源会计软件交互。用于创建发票、跟踪收入/支出、管理帐户和簿记自动化。会计、簿记、发票、费用、收入跟踪或 Akaunting 提及的触发器。
+description_en: "Interact with Akaunting open source accounting software via REST API. Used to create invoices, track income/expenses, manage accounts and automate bookkeeping. Accounting, bookkeeping, invoicing, expenses, revenue tracking, or Akaunting mention triggers."
+description_ar: "تفاعل مع برنامج المحاسبة مفتوح المصدر Akaunting عبر REST API. يستخدم لإنشاء الفواتير وتتبع الدخل/المصروفات وإدارة الحسابات وأتمتة مسك الدفاتر. المحاسبة، ومسك الدفاتر، والفواتير، والنفقات، وتتبع الإيرادات، أو مشغلات الإشارة Akaunting."
+description_ms: "Berinteraksi dengan perisian perakaunan sumber terbuka Akaunting melalui REST API. Untuk mencipta invois, menjejak hasil/perbelanjaan, mengurus akaun dan automasi pembukuan. Pencetus untuk perakaunan, pembukuan, invois, perbelanjaan, penjejakan hasil atau sebutan Akaunting."
+description_vi: "Tương tác với phần mềm kế toán mã nguồn mở Akaunting qua REST API. Dùng để tạo hóa đơn, theo dõi thu nhập/chi phí, quản lý tài khoản và tự động hóa ghi sổ kế toán. Kích hoạt khi nhắc đến kế toán, ghi sổ, hóa đơn, chi phí, theo dõi thu nhập hoặc Akaunting."
 
 ---
 

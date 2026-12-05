@@ -1,6 +1,10 @@
 ---
 name: writing-skills
 description: Use when creating new skills, editing existing skills, or verifying skills work before deployment
+description_zh: "在创建新技能、编辑现有技能或在部署前验证技能可用时使用"
+description_ar: "استخدمه عند إنشاء مهارات جديدة أو تحرير مهارات موجودة أو التحقق من عمل المهارات قبل النشر"
+description_ms: "Gunakan apabila mencipta kemahiran baharu, menyunting kemahiran sedia ada atau mengesahkan kemahiran berfungsi sebelum penggunaan"
+description_vi: "Dùng khi tạo kỹ năng mới, chỉnh sửa kỹ năng hiện có hoặc xác minh kỹ năng hoạt động trước khi triển khai"
 ---
 
 # Writing Skills

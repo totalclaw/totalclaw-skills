@@ -1,6 +1,14 @@
 ---
 name: curriculum-designer
 description: 使用真实资源链接为 POD 设计定制课程。具有检查点和回退逻辑的分阶段实施。当用户说“设计课程”、“为 POD 创建课程”或“制定学习计划”时使用。
+description_en: >-
+  Design custom courses for POD using links to authentic resources. Phased implementation with checkpointing and rollback logic. Used when the user says "Design a course," "Create a course for a POD," or "Create a learning plan."
+description_ar: >-
+  قم بتصميم دورات مخصصة لـ POD باستخدام روابط إلى موارد أصلية. التنفيذ المرحلي مع نقاط التفتيش ومنطق التراجع. يُستخدم عندما يقول المستخدم "صمم دورة تدريبية" أو "أنشئ دورة تدريبية لـ POD" أو "أنشئ خطة تعليمية".
+description_ms: >-
+  Reka kursus tersuai untuk reka bentuk POD dengan pautan sumber sebenar. Pelaksanaan berperingkat dengan titik semak dan logik sandaran. Gunakan apabila pengguna berkata "reka kursus", "cipta kursus untuk POD" atau "sediakan pelan pembelajaran".
+description_vi: >-
+  Thiết kế khóa học tùy chỉnh cho POD bằng liên kết tài nguyên thực. Triển khai theo giai đoạn với điểm kiểm tra và logic dự phòng. Sử dụng khi người dùng nói "thiết kế khóa học", "tạo khóa học cho POD" hoặc "lập kế hoạch học tập".
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: prusalink-cli
 description: OpenClaw 技能：本地 PrusaLink CLI（curl 包装器）使用摘要身份验证（用户/密码）或可选的 X-Api-Key 进行状态/上传/打印。
+description_en: "OpenClaw Skill: Native PrusaLink CLI (curl wrapper) Use Digest Authentication (user/password) or optional X-Api-Key for status/upload/printing."
+description_ar: "OpenClaw مهارة: PrusaLink الأصلي CLI (مجمّع الضفيرة) استخدم مصادقة الملخص (المستخدم/كلمة المرور) أو مفتاح X-Api الاختياري للحالة/التحميل/الطباعة."
+description_ms: "OpenClaw Kemahiran: PrusaLink CLI tempatan (pembalut curl) menggunakan pengesahan digest (pengguna/kata laluan) atau X-Api-Key pilihan untuk status/muat naik/cetak."
+description_vi: "OpenClaw Kỹ năng: PrusaLink CLI cục bộ (trình bao curl) sử dụng xác thực digest (người dùng/mật khẩu) hoặc X-Api-Key tùy chọn để lấy trạng thái/tải lên/in."
 user-invocable: true
 metadata: {
   "author": "DonSqualo",

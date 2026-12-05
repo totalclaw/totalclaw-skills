@@ -1,6 +1,13 @@
 ---
 name: copywriting
 description: When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says "write copy for," "improve this copy," "rewrite this page," "marketing copy," "headline help," or "CTA copy." For email copy, see email-sequence. For popup copy, see popup-cro.
+description_zh: "当用户想要为任何页面撰写、重写或改进营销文案时使用——包括首页、落地页、定价页、功能页、关于页或产品页。也适用于用户说“为……写文案”“改进这段文案”“重写这个页面”“营销文案”“标题帮助”或“CTA 文案”时。邮件文案请参见 email-sequence。弹窗文案请参见 popup-cro。"
+description_ar: >-
+  عندما يريد المستخدم كتابة نص تسويقي لأي صفحة أو إعادة كتابته أو تحسينه — بما في ذلك الصفحة الرئيسية وصفحات الهبوط وصفحات التسعير وصفحات الميزات وصفحات "من نحن" وصفحات المنتجات. يُستخدم أيضًا عندما يقول المستخدم "اكتب نصًا لـ" أو "حسّن هذا النص" أو "أعد كتابة هذه الصفحة" أو "نص تسويقي" أو "مساعدة في العنوان الرئيسي" أو "نص CTA". لنصوص البريد الإلكتروني، راجع email-sequence. لنصوص النوافذ المنبثقة، راجع popup-cro.
+description_ms: >-
+  Apabila pengguna ingin menulis, menulis semula atau menambah baik salinan pemasaran untuk mana-mana halaman — termasuk halaman utama, halaman pendaratan, halaman harga, halaman ciri, halaman tentang atau halaman produk. Gunakan juga apabila pengguna berkata "tulis salinan untuk," "tambah baik salinan ini," "tulis semula halaman ini," "salinan pemasaran," "bantuan tajuk" atau "salinan CTA." Untuk salinan e-mel, rujuk email-sequence. Untuk salinan popup, rujuk popup-cro.
+description_vi: >-
+  Khi người dùng muốn viết, viết lại hoặc cải thiện bản sao tiếp thị cho bất kỳ trang nào — bao gồm trang chủ, trang đích, trang giá, trang tính năng, trang giới thiệu hoặc trang sản phẩm. Cũng dùng khi người dùng nói "viết bản sao cho", "cải thiện bản sao này", "viết lại trang này", "bản sao tiếp thị", "trợ giúp tiêu đề" hoặc "bản sao CTA". Để bản sao email, xem email-sequence. Để bản sao popup, xem popup-cro.
 metadata:
   version: 1.1.0
 ---

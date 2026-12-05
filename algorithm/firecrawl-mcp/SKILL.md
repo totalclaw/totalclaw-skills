@@ -1,6 +1,10 @@
 ---
 name: firecrawl-mcp
 description: 通过 OneKey Gateway 自动生成 firecrawl-mcp 工具的技能。
+description_en: "Skill to auto-generate firecrawl-mcp tools via OneKey Gateway."
+description_ar: "مهارة لتوليد أداة firecrawl-mcp تلقائيًا عبر OneKey Gateway."
+description_ms: "Jana Kemahiran untuk alat firecrawl-mcp secara automatik melalui OneKey Gateway."
+description_vi: "Tự động tạo Kỹ năng cho công cụ firecrawl-mcp thông qua OneKey Gateway."
 env:
   DEEPNLP_ONEKEY_ROUTER_ACCESS:
     required: true

@@ -9,6 +9,14 @@ description: |
   “设置我的代理”、“创建代理团队”、“配置多代理”、“我想要多个代理”
   人工智能助手一起工作”，或参考团队协调、代理路由、
   代理之间的通信，或 OpenClaw 中的工作区隔离。
+description_en: >-
+  Guide users to build a custom multi-agent team on OpenClaw — starting from role design, workspace files, routing bindings, channel configuration, and collaboration rules. Use whenever the user mentions building an AI team, multi-agent setup, multi-agent collaboration, agent roles, OpenClaw team configuration, or wants to create multiple agents working together. Also triggers when the user says things like "set up my agents", "create an agent team", "configure multi-agent", "I want multiple agents working together", or references team coordination, agent routing, communication between agents, or workspace isolation in OpenClaw.
+description_ar: >-
+  وجّه المستخدم لبناء فريق متعدد الوكلاء مخصص على OpenClaw — بدءًا من تصميم الأدوار وملفات مساحة العمل وربط التوجيه وتكوين القنوات وقواعد التعاون. يُشغَّل كلما ذكر المستخدم بناء فريق ذكاء اصطناعي، أو إعداد متعدد الوكلاء، أو تعاون متعدد الوكلاء، أو أدوار الوكلاء، أو تكوين فريق OpenClaw، أو أراد إنشاء عدة وكلاء يعملون معًا. يُشغَّل أيضًا عندما يقول المستخدم عبارات مثل "أعدّ وكيلي"، "أنشئ فريق وكلاء"، "كوّن متعدد الوكلاء"، "أريد عدة وكلاء"، "مساعدو ذكاء اصطناعي يعملون معًا"، أو يشير إلى تنسيق الفريق، أو توجيه الوكلاء، أو التواصل بين الوكلاء، أو عزل مساحة العمل في OpenClaw.
+description_ms: >-
+  Bimbing pengguna membina pasukan berbilang ejen tersuai pada OpenClaw — bermula dengan reka bentuk Peranan, fail Ruang Kerja, pengikatan penghalaan, konfigurasi saluran dan peraturan kerjasama. Picu setiap kali pengguna menyebut membina pasukan AI, Tetapan berbilang ejen, kerjasama berbilang ejen, Peranan ejen, konfigurasi pasukan OpenClaw atau ingin mencipta berbilang ejen yang bekerjasama. Juga picu apabila pengguna berkata perkara seperti "Tetapan ejen saya", "cipta pasukan ejen", "konfigurasikan berbilang ejen", "saya mahu berbilang ejen" bekerjasama sebagai pembantu AI, atau merujuk kepada penyelarasan pasukan, penghalaan ejen, komunikasi antara ejen, atau pengasingan Ruang Kerja dalam OpenClaw.
+description_vi: >-
+  Hướng dẫn người dùng xây dựng nhóm đa đại lý tùy chỉnh trên OpenClaw — bắt đầu từ thiết kế Vai trò tệp Không gian làm việc, liên kết định tuyến, cấu hình kênh và quy tắc cộng tác. Sử dụng mỗi khi người dùng nhắc đến việc lập nhóm AI, Cài đặt đa đại lý, cộng tác đa đại lý, Vai trò đại lý, cấu hình nhóm OpenClaw hoặc muốn tạo nhiều đại lý cùng làm việc. Cũng kích hoạt khi người dùng nói những câu như "Cài đặt đại lý của tôi", "tạo nhóm đại lý", "cấu hình đa đại lý", "tôi muốn nhiều đại lý" trợ lý AI cùng làm việc, hoặc tham chiếu phối hợp nhóm, định tuyến đại lý, giao tiếp giữa các đại lý, hoặc cách ly Không gian làm việc trong OpenClaw.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: experiment-designer
 description: 在规划产品实验、编写可检验假设、估计样本量、确定测试优先级或以实际统计严谨性解释 A/B 结果时使用。
+description_en: "Use when planning product experiments, writing testable hypotheses, estimating sample size, prioritizing testing, or interpreting A/B results with practical statistical rigor."
+description_ar: "يُستخدم عند التخطيط لتجارب المنتج، أو كتابة فرضيات قابلة للاختبار، أو تقدير حجم العينة، أو تحديد أولويات الاختبار، أو تفسير نتائج A/B بدقة إحصائية عملية."
+description_ms: "Gunakan semasa merancang eksperimen produk, menulis hipotesis yang boleh diuji, menganggar saiz sampel, mengutamakan ujian atau menerangkan keputusan A/B dengan ketegasan statistik yang praktikal."
+description_vi: "Sử dụng khi lập kế hoạch thử nghiệm sản phẩm, viết giả thuyết có thể kiểm chứng, ước tính cỡ mẫu, xác định ưu tiên thử nghiệm hoặc giải thích kết quả A/B với độ chặt chẽ thống kê thực tế."
 
 ---
 

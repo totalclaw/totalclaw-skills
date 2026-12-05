@@ -1,6 +1,10 @@
 ---
 name: agent-rpg
 description: 使用状态管理工具将代理转变为多功能、与类型无关的角色扮演游戏大师 (GM)。当您想在任何环境（赛博朋克、奇幻、恐怖、黑色）中玩具有持久记忆、掷骰子和叙事结果管理的基于文本的角色扮演游戏时，请使用该角色扮演游戏。
+description_en: "Use state management tools to turn agents into versatile, type-agnostic Role playing game masters (GMs). Use this Role role-playing game when you want to play a text-based Role role-playing game with persistence, dice rolling and narrative outcome management in any setting (cyberpunk, fantasy, horror, noir)."
+description_ar: "استخدم أدوات إدارة الحالة لتحويل الوكيل إلى مدير لعبة (GM) متعدد الاستخدامات لألعاب لعب الأدوار ومستقل عن النوع. استخدم لعبة لعب الأدوار هذه عندما تريد لعب لعبة لعب أدوار نصية مع ذاكرة دائمة ورمي النرد وإدارة نتائج السرد في أي عالم (cyberpunk، Fantasy، Horror، noir)."
+description_ms: "Gunakan alat pengurusan status untuk mengubah ejen menjadi guru permainan (GM) Peranan main peranan serba boleh dan tidak bergantung pada jenis. Gunakan permainan main peranan Peranan ini apabila anda ingin bermain permainan main peranan berasaskan teks dengan Memori berterusan, lemparan dadu dan pengurusan hasil naratif dalam mana-mana tetapan (cyberpunk, fantasi, seram, noir)."
+description_vi: "Sử dụng công cụ quản lý trạng thái để biến tác nhân thành trò chơi nhập vai đa năng, không phụ thuộc thể loại Vai trò (GM). Sử dụng khi bạn muốn chơi trò chơi nhập vai Vai trò dựa trên văn bản với Bộ nhớ bền vững, tung xúc xắc và quản lý kết quả tường thuật trong bất kỳ bối cảnh nào (cyberpunk, kỳ ảo, kinh dị, noir)."
 
 ---
 

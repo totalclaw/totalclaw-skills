@@ -1,6 +1,10 @@
 ---
 name: researchvault
 description: 高速研究编排引擎。管理代理的持久状态、综合和自主验证。
+description_en: "High-speed research orchestration engine. Managing persistent state, synthesis and autonomous verification of agents."
+description_ar: "محرك تنسيق أبحاث عالي السرعة. يدير الحالة المستمرة للوكلاء والتوليف والتحقق المستقل."
+description_ms: "Orkestrasi penyelidikan berkelajuan tinggi Enjin. Mengurus keadaan berterusan ejen, sintesis dan pengesahan autonomi."
+description_vi: "Công cụ điều phối nghiên cứu tốc độ cao. Quản lý trạng thái bền vững, tổng hợp và xác minh tự chủ của tác nhân."
 metadata:
   {
     "openclaw":

@@ -1,6 +1,10 @@
 ---
 name: email-importance-content-analysis
 description: 使用基于内容的分析而不是发件人姓名或邮箱标签（可能是欺骗性的）来判断电子邮件是否重要/紧急。当被要求对电子邮件进行分类、决定优先级、检测网络钓鱼/社交工程或根据消息要求用户执行的操作推荐下一步操作（回复/支付/登录/下载/点击）时使用。
+description_en: "Use content-based analysis rather than sender name or email label (which can be deceptive) to determine whether an email is important/urgent. Used when asked to categorize emails, decide on priorities, detect phishing/social engineering, or recommend next actions (reply/pay/login/download/click) based on what the message is asking the user to do."
+description_ar: "استخدم التحليل المستند إلى المحتوى بدلاً من اسم المرسل أو عنوان البريد الإلكتروني (الذي قد يكون خادعًا) لتحديد ما إذا كانت رسالة البريد الإلكتروني مهمة/عاجلة. يتم استخدامه عندما يُطلب منك تصنيف رسائل البريد الإلكتروني، أو تحديد الأولويات، أو اكتشاف التصيد الاحتيالي/الهندسة الاجتماعية، أو التوصية بالإجراءات التالية (الرد/الدفع/تسجيل الدخول/التنزيل/النقر) بناءً على ما تطلب الرسالة من المستخدم القيام به."
+description_ms: "Gunakan analisis berasaskan kandungan dan bukannya nama penghantar atau label e-mel (yang mungkin menipu) untuk menentukan sama ada e-mel itu penting/mendesak. Gunakan apabila diminta untuk mengelaskan e-mel, menentukan keutamaan, mengesan pancingan data/kejuruteraan sosial atau mengesyorkan langkah seterusnya berdasarkan tindakan yang diminta oleh mesej daripada pengguna (balas/bayar/log masuk/muat turun/klik)."
+description_vi: "Sử dụng phân tích dựa trên nội dung thay vì tên người gửi hoặc nhãn email (có thể bị giả mạo) để xác định email có quan trọng/khẩn cấp hay không. Sử dụng khi được yêu cầu phân loại email, quyết định mức độ ưu tiên, phát hiện lừa đảo/tấn công xã hội hoặc đề xuất hành động tiếp theo (trả lời/thanh toán/đăng nhập/tải xuống/nhấp) dựa trên yêu cầu của tin nhắn đối với người dùng."
 
 ---
 

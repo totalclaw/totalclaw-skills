@@ -1,6 +1,10 @@
 ---
 name: astrai-code-review
 description: "具有智能模型路由功能的人工智能代码审查 — 与始终使用最昂贵的模型相比，可节省 40% 以上"
+description_en: "AI code review with intelligent model routing — save over 40% compared to always using the most expensive model"
+description_ar: "مراجعة أكواد الذكاء الاصطناعي مع التوجيه الذكي للنموذج - وفر ما يزيد عن 40% مقارنة باستخدام النموذج الأغلى دائمًا"
+description_ms: "Semakan kod AI dengan penghalaan model pintar — menjimatkan lebih 40% berbanding sentiasa menggunakan model paling mahal"
+description_vi: "Đánh giá mã AI với định tuyến mô hình thông minh — tiết kiệm hơn 40% so với luôn dùng mô hình đắt nhất"
 version: 1.0.0
 homepage: https://github.com/beee003/astrai-openclaw
 metadata:

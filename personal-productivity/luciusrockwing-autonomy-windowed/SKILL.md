@@ -3,6 +3,10 @@ name: autonomy-windowed
 version: 1.0.0
 description: |
   时间窗口自治任务队列。自治仅在特定时间段内运行（例如，世界标准时间上午 8 点至晚上 8 点），而 cron 作业则整夜运行。按时间划分关注点 - 白天 = 自主，晚上 = 维护。当您需要可预测的工作计划、受控的令牌预算以及自主工作和计划​​​​维护之间的明确时间分离时使用。
+description_en: "Time-windowed autonomous task queue. Autonomy runs only during specific time windows (e.g., 8 AM–8 PM UTC), while cron jobs run overnight. Separate concerns by time—day = autonomous, night = maintenance. Use when you need a predictable work schedule, controlled token budgets, and a clear time separation between autonomous work and scheduled maintenance."
+description_ar: "قائمة مهام ذاتية التشغيل ضمن نافذة زمنية. تعمل الأتمتة فقط خلال فترة محددة (مثلًا من 8 صباحًا إلى 8 مساءً بتوقيت UTC)، بينما تعمل مهام cron طوال الليل. فصل الاهتمامات زمنيًا - النهار = ذاتي، والليل = صيانة. استخدمه عندما تحتاج إلى جدول عمل متوقع، وميزانية رموز مضبوطة، وفصل زمني واضح بين العمل الذاتي والصيانة المجدولة."
+description_ms: "Baris gilir tugas autonomi tetingkap masa. Autonomi hanya berjalan dalam tempoh tertentu (contohnya, 8 pagi hingga 8 malam UTC), manakala kerja cron berjalan sepanjang malam. Pembahagian mengikut masa - siang = autonomi, malam = penyelenggaraan. Gunakan apabila anda memerlukan pelan kerja yang boleh diramal, bajet token terkawal dan pemisahan masa yang jelas antara kerja autonomi dan penyelenggaraan berjadual."
+description_vi: "Hàng đợi tác vụ tự trị theo khung thời gian. Tự trị chỉ chạy trong khung thời gian cụ thể (ví dụ 8 giờ sáng đến 8 giờ tối UTC), còn tác vụ cron chạy suốt đêm. Phân tách mối quan tâm theo thời gian - ban ngày = tự chủ, ban đêm = bảo trì. Dùng khi bạn cần lịch làm việc có thể dự đoán, ngân sách token được kiểm soát và tách biệt rõ ràng về thời gian giữa công việc tự chủ và bảo trì theo kế hoạch."
 metadata:
   openclaw:
     emoji: "⏰"

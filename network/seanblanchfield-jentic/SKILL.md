@@ -2,6 +2,10 @@
 name: jentic
 description: |
   通过 AI 代理 API 中间件 Jentic 调用外部 API。每当您需要与外部 API（Gmail、Google Calendar、GitHub、Stripe、Twilio 等）交互时即可使用。 Jentic 集中处理身份验证，因此代理中不需要每个 API 凭据。流程是：按意图搜索，加载架构，然后执行。优先使用此选项，而不是对 Jentic 目录中的任何 API 进行直接curl/API 调用。
+description_en: "Use AI agent API middleware Jentic to call external API. Use whenever you need to interact with external API (Gmail, Google Calendar, GitHub, Stripe, Twilio, etc.). Jentic centrally handles authentication, so no per-API credentials are needed in the agent. The flow is: search by intent, load the schema, then execute. Prefer this option over direct curl/API calls to any API in the Jentic catalog."
+description_ar: "استدعاء API خارجي عبر وسيط Jentic API لوكلاء الذكاء الاصطناعي. يُستخدم كلما احتجت إلى التفاعل مع API خارجي (Gmail، Google Calendar، GitHub، Stripe، Twilio، إلخ). يتولى Jentic مركزية المصادقة، فلا حاجة إلى بيانات اعتماد API لكل خدمة في الوكيل. التدفق هو: ابحث بالنية، حمّل المخطط، ثم نفّذ. فضّل هذا الخيار على استدعاءات curl/API المباشرة لأي API في دليل Jentic."
+description_ms: "Panggil API luaran melalui API perantara Jentic dengan agen AI. Gunakan apabila anda perlu berinteraksi dengan API luaran (Gmail, Google Calendar, GitHub, Stripe, Twilio, dll.). Jentic mengendalikan pengesahan secara berpusat, jadi kredensial setiap API tidak diperlukan dalam agen. Aliran: cari mengikut niat, muatkan skema, kemudian laksanakan. Utamakan pilihan ini berbanding panggilan curl/API terus ke mana-mana API dalam direktori Jentic."
+description_vi: "Gọi các API bên ngoài thông qua middleware Jentic của AI agent API. Sử dụng bất cứ khi nào bạn cần tương tác với các API bên ngoài (Gmail, Google Calendar, GitHub, Stripe, Twilio, v.v.). Jentic xử lý xác thực tập trung, nên không cần thông tin xác thực API riêng lẻ trong agent. Quy trình là: tìm kiếm theo ý định, tải schema, rồi thực thi. Ưu tiên tùy chọn này thay vì gọi curl/API trực tiếp tới bất kỳ API nào trong danh mục Jentic."
 homepage: https://github.com/seanblanchfield/openclaw-jentic-skill
 metadata:
   clawdbot:

@@ -1,6 +1,10 @@
 ---
 name: ai-headshot-generation
 description: "使用每个::sense AI 从休闲照片生成专业的 AI 头像。以一致的专业品质创建企业肖像、LinkedIn 照片、高管头像、团队照片等。"
+description_en: "Use every ::sense AI to generate professional AI avatars from casual photos. Create corporate portraits, LinkedIn photos, executive headshots, team photos, and more with consistent professional quality."
+description_ar: "استخدم كل ::sense AI لإنشاء صور رمزية احترافية للذكاء الاصطناعي من الصور غير الرسمية. قم بإنشاء صور شخصية للشركات، وصور LinkedIn، وصور المديرين التنفيذيين، وصور الفريق، والمزيد بجودة احترافية متسقة."
+description_ms: "Jana avatar AI profesional daripada foto kasual menggunakan each::sense AI. Cipta potret korporat, foto LinkedIn, avatar eksekutif, foto pasukan dan lain-lain dengan kualiti profesional yang konsisten."
+description_vi: "Tạo ảnh đại diện AI chuyên nghiệp từ ảnh thông thường với mỗi::sense AI. Tạo chân dung doanh nghiệp, ảnh LinkedIn, ảnh đại diện lãnh đạo, ảnh nhóm với chất lượng chuyên nghiệp đồng nhất."
 metadata:
   author: eachlabs
   version: "1.0"

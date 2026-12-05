@@ -1,6 +1,10 @@
 ---
 name: beauty-generation-free
 description: FREE AI portrait generation with 140+ nationalities, diverse styles, professional headshots, character design, and fashion visualization. Fast generation (3-5 seconds), built-in content safety, API key authentication, daily quota management. Perfect for creative projects, character design, professional portraits, and diverse representation.
+description_zh: "免费 AI 肖像生成，支持 140+ 国籍、多样风格、职业头像、角色设计和时尚可视化。快速生成（3-5 秒）、内置内容安全、API 密钥认证、每日配额管理。非常适合创意项目、角色设计、职业肖像和多样化呈现。"
+description_ar: "توليد صور شخصية بالذكاء الاصطناعي مجانًا مع أكثر من 140 جنسية وأنماط متنوعة وصور شخصية احترافية وتصميم شخصيات وتصور أزياء. توليد سريع (3-5 ثوانٍ) وأمان محتوى مدمج ومصادقة بمفتاح API وإدارة حصة يومية. مثالي للمشاريع الإبداعية وتصميم الشخصيات والصور الشخصية الاحترافية والتمثيل المتنوع."
+description_ms: "Penjanaan potret AI PERCUMA dengan 140+ kewarganegaraan, gaya pelbagai, potret profesional, reka bentuk watak dan visualisasi fesyen. Penjanaan pantas (3-5 saat), keselamatan kandungan terbina dalam, pengesahan kunci API, pengurusan kuota harian. Sesuai untuk projek kreatif, reka bentuk watak, potret profesional dan perwakilan kepelbagaian."
+description_vi: "Tạo chân dung AI MIỄN PHÍ với hơn 140 quốc tịch, phong cách đa dạng, ảnh chân dung chuyên nghiệp, thiết kế nhân vật và trực quan hóa thời trang. Tạo nhanh (3-5 giây), an toàn nội dung tích hợp, xác thực khóa API, quản lý hạn mức hàng ngày. Hoàn hảo cho dự án sáng tạo, thiết kế nhân vật, chân dung chuyên nghiệp và đại diện đa dạng."
 version: 1.2.42
 keywords:
   - ai-portrait-generation

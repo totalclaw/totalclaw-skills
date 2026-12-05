@@ -1,6 +1,10 @@
 ---
 name: fis-architecture
 description: 通过 JSON 票证和 A2A 协调来编排多代理工作流程。在 Cyber​​​​Mao（主要）和 Worker 代理（工程师/研究员/作家）之间委派任务时使用。
+description_en: "Orchestrate multi-agent Workflow processes through JSON tickets and A2A coordination. Used when delegating tasks between CyberMao (primary) and Worker agents (engineers/researchers/writers)."
+description_ar: "قم بتنسيق عمليات سير العمل متعددة الوكلاء من خلال تذاكر JSON وتنسيق A2A. يُستخدم عند تفويض المهام بين CyberMao (أساسي) ووكلاء العمال (المهندسين/الباحثين/الكتاب)."
+description_ms: "Orkestrasi aliran kerja berbilang ejen melalui tiket JSON dan penyelarasan A2A. Gunakan apabila mewakilkan tugasan antara CyberMao (utama) dan ejen Worker (jurutera/penyelidik/penulis)."
+description_vi: "Điều phối quy trình đa tác nhân qua phiếu JSON và phối hợp A2A. Dùng khi ủy thác tác vụ giữa Cyber​​​​Mao (chính) và các tác nhân Worker (kỹ sư/nhà nghiên cứu/nhà văn)."
 metadata:
   openclaw:
     emoji: 🏗️

@@ -1,6 +1,10 @@
 ---
 name: belong-events
 description: 在 Belong 平台上使用 NFT 门票创建、发现和管理活动
+description_en: "Create, discover and manage events with NFT tickets on the Belong platform"
+description_ar: "قم بإنشاء الأحداث واكتشافها وإدارتها باستخدام تذاكر NFT على منصة Belong"
+description_ms: "Cipta, temui dan urus acara menggunakan tiket NFT pada platform Belong"
+description_vi: "Tạo, khám phá và quản lý sự kiện bằng vé NFT trên nền tảng Belong"
 metadata: {"openclaw": {"emoji": "🎫", "primaryEnv": "BELONG_EVENTS_API_KEY", "optionalEnv": ["BELONG_EVENTS_ENDPOINT"], "requires": {"bins": ["curl"]}}}
 ---
 

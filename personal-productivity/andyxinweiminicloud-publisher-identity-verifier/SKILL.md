@@ -4,6 +4,10 @@ description: |
   帮助验证 AI 代理生态系统中的发布者身份完整性。
   检测冒充、密钥轮换异常和身份差距
   在技能发布者与其声称的身份之间的信任链中。
+description_en: "Help verify publisher identity integrity in AI agent ecosystems. Detect impersonation, key rotation anomalies, and identity gaps in the trust chain between skill publishers and the identities they claim."
+description_ar: "المساعدة في التحقق من سلامة هوية الناشر في نظام وكلاء الذكاء الاصطناعي البيئي. اكتشاف انتحال الهوية وشذوذات تدوير المفاتيح وثغرات الهوية في سلسلة الثقة بين ناشري المهارات والهويات التي يدّعونها."
+description_ms: "Membantu mengesahkan integriti identiti penerbit dalam ekosistem ejen AI. Mengesan penyamaran, anomali putaran kunci dan jurang identiti dalam rantaian kepercayaan antara Kemahiran penerbit dengan identiti yang didakwa."
+description_vi: "Giúp xác minh tính toàn vẹn danh tính nhà phát hành trong hệ sinh thái tác nhân AI. Phát hiện mạo danh, bất thường luân chuyển khóa và khoảng trống danh tính trong chuỗi tin cậy giữa Kỹ năng nhà phát hành và danh tính mà họ tuyên bố."
 version: 1.0.0
 metadata:
   openclaw:

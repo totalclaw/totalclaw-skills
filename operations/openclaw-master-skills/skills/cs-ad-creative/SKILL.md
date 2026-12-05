@@ -1,6 +1,11 @@
 ---
 name: "ad-creative"
 description: "When the user needs to generate, iterate, or scale ad creative for paid advertising. Use when they say 'write ad copy,' 'generate headlines,' 'create ad variations,' 'bulk creative,' 'iterate on ads,' 'ad copy validation,' 'RSA headlines,' 'Meta ad copy,' 'LinkedIn ad,' or 'creative testing.' This is pure creative production — distinct from paid-ads (campaign strategy). Use ad-creative when you need the copy, not the campaign plan."
+description_zh: "当用户需要为付费广告生成、迭代或规模化广告创意时使用。适用于用户说“写广告文案”“生成标题”“创建广告变体”“批量创意”“迭代广告”“广告文案验证”“RSA 标题”“Meta 广告文案”“LinkedIn 广告”或“创意测试”时。这是纯创意生产——区别于 paid-ads（广告活动策略）。当你需要文案而非活动计划时，使用 ad-creative。"
+description_ar: >-
+  عندما يحتاج المستخدم إلى إنشاء محتوى إعلاني للإعلانات المدفوعة أو تكراره أو توسيعه. يُستخدم عندما يقول "اكتب نصًا إعلانيًا" أو "أنشئ عناوين رئيسية" أو "أنشئ تنويعات إعلانية" أو "محتوى إعلاني بالجملة" أو "كرر على الإعلانات" أو "التحقق من النص الإعلاني" أو "عناوين RSA" أو "نص إعلان Meta" أو "إعلان LinkedIn" أو "اختبار إبداعي". هذا إنتاج إبداعي محض — متميز عن paid-ads (استراتيجية الحملة). استخدم ad-creative عندما تحتاج النص، لا خطة الحملة.
+description_ms: "Apabila pengguna perlu menjana, mengulang atau menskalakan kreatif iklan untuk pengiklanan berbayar. Gunakan apabila mereka berkata 'tulis salinan iklan,' 'jana tajuk,' 'cipta variasi iklan,' 'kreatif pukal,' 'ulang iklan,' 'pengesahan salinan iklan,' 'tajuk RSA,' 'salinan iklan Meta,' 'iklan LinkedIn' atau 'ujian kreatif.' Ini pengeluaran kreatif tulen — berbeza daripada paid-ads (strategi kempen). Gunakan ad-creative apabila anda perlukan salinan, bukan pelan kempen."
+description_vi: "Khi người dùng cần tạo, lặp lại hoặc mở rộng nội dung sáng tạo quảng cáo cho quảng cáo trả phí. Dùng khi họ nói 'viết bản sao quảng cáo', 'tạo tiêu đề', 'tạo biến thể quảng cáo', 'sáng tạo hàng loạt', 'lặp lại quảng cáo', 'xác thực bản sao quảng cáo', 'tiêu đề RSA', 'bản sao quảng cáo Meta', 'quảng cáo LinkedIn' hoặc 'thử nghiệm sáng tạo'. Đây là sản xuất sáng tạo thuần túy — khác với paid-ads (chiến lược chiến dịch). Dùng ad-creative khi bạn cần bản sao, không phải kế hoạch chiến dịch."
 license: MIT
 metadata:
   version: 1.0.0

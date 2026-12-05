@@ -1,6 +1,10 @@
 ---
 name: dl
 description: 从 YouTube/Bilibili/X/等下载视频/音乐。
+description_en: "Download videos/music from YouTube/Bilibili/X/etc."
+description_ar: "قم بتنزيل مقاطع الفيديو/الموسيقى من YouTube/Bilibili/X/إلخ."
+description_ms: "Muat turun video/muzik daripada YouTube/Bilibili/X/dll."
+description_vi: "Tải xuống video/nhạc từ YouTube/Bilibili/X/v.v."
 author: guoqiao
 metadata: {"openclaw":{"always":false,"emoji":"🦞","homepage":"https://clawhub.ai/guoqiao/dl","os":["darwin","linux","win32"],"requires":{"bins":["uv"]}}}
 triggers:

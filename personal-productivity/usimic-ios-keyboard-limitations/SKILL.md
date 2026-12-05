@@ -1,6 +1,10 @@
 ---
 name: ios-keyboard-limitations
 description: iOS 键盘扩展技术限制和解决方法。在规划或构建具有语音/音频功能、听写或系统集成需求的 iOS 自定义键盘时使用。涵盖内存限制、沙箱限制、麦克风访问、应用程序启动和可行的替代架构。
+description_en: "iOS keyboard extension technical limitations and workarounds. Use when planning or building an iOS custom keyboard with speech/audio capabilities, dictation, or system integration needs. Covers memory limitations, sandbox limitations, microphone access, application launch, and possible alternative architectures."
+description_ar: "القيود التقنية والحلول البديلة لملحقات لوحة مفاتيح iOS. يُستخدم عند التخطيط أو إنشاء لوحة مفاتيح iOS مخصصة تتمتع بإمكانيات الكلام/الصوت، أو الإملاء، أو احتياجات تكامل النظام. يغطي قيود الذاكرة، وقيود وضع الحماية، والوصول إلى الميكروفون، وتشغيل التطبيقات، والبنى البديلة المحتملة."
+description_ms: "Kekangan teknikal sambungan papan kekunci iOS dan penyelesaiannya. Gunakan semasa merancang atau membina papan kekunci tersuai iOS dengan ciri suara/audio, imlak atau keperluan integrasi sistem. Merangkumi had memori, kekangan sandbox, akses mikrofon, pelancaran aplikasi dan seni bina alternatif yang boleh dilaksanakan."
+description_vi: "Giới hạn kỹ thuật và cách khắc phục của tiện ích bàn phím iOS. Dùng khi lập kế hoạch hoặc xây dựng bàn phím tùy chỉnh iOS có tính năng giọng nói/âm thanh, đọc chính tả hoặc yêu cầu tích hợp hệ thống. Bao gồm giới hạn bộ nhớ, giới hạn sandbox, truy cập micrô, khởi chạy ứng dụng và kiến trúc thay thế khả thi."
 
 ---
 

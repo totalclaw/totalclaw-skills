@@ -1,6 +1,10 @@
 ---
 name: markdown-to-html
 description: 将 Markdown 文本转换为样式精美、带有嵌入式 CSS 的独立 HTML。非常适合新闻通讯、文档、报告和电子邮件模板。
+description_en: "Convert Markdown text into beautifully styled standalone HTML with embedded CSS. Perfect for newsletters, documents, reports and email templates."
+description_ar: "قم بتحويل نص Markdown إلى HTML مستقل ذو تصميم جميل باستخدام CSS مضمن. مثالي للنشرات الإخبارية والمستندات والتقارير وقوالب البريد الإلكتروني."
+description_ms: "Tukar teks Markdown kepada HTML kendiri bergaya cantik dengan CSS terbenam. Sangat sesuai untuk surat berita, dokumen, laporan dan templat e-mel."
+description_vi: "Chuyển đổi văn bản Markdown thành HTML độc lập được định dạng đẹp mắt với CSS nhúng. Lý tưởng cho bản tin, tài liệu, báo cáo và mẫu email."
 triggers:
   - convert markdown to html
   - markdown to html

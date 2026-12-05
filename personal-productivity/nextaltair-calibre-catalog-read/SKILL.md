@@ -1,6 +1,10 @@
 ---
 name: calibre-catalog-read
 description: 通过正在运行的内容服务器进行只读 Calibre 目录查找和一本书分析评论工作流程。仅用于列表/搜索/id 和分析评论块更新，切勿用于标题/作者/标签/系列/series_index 元数据编辑。
+description_en: "Read-only Caliber catalog lookups and a book analysis review Workflow process through a running content server. Use only for list/search/id and analysis comment block updates, never for title/author/tag/series/series_index metadata editing."
+description_ar: "البحث في كتالوج Calibre للقراءة فقط وسير عمل مراجعة تحليل كتاب واحد من خلال خادم محتوى قيد التشغيل. يُستخدم فقط للقائمة/البحث/المعرف وتحديثات كتلة تعليقات التحليل، ولا تستخدمه أبدًا لتحرير البيانات التعريفية للعنوان/المؤلف/العلامة/السلسلة/series_index."
+description_ms: "Aliran kerja carian katalog Calibre baca-sahaja dan ulasan analisis satu buku melalui pelayan kandungan yang sedang berjalan. Hanya untuk senarai/carian/id dan kemas kini blok ulasan analisis, jangan sekali-kali untuk penyuntingan metadata tajuk/pengarang/tag/siri/series_index."
+description_vi: "Tra cứu danh mục Calibre chỉ đọc và quy trình phân tích đánh giá một cuốn sách thông qua máy chủ nội dung đang chạy. Chỉ dùng cho cập nhật khối danh sách/tìm kiếm/id và đánh giá phân tích, tuyệt đối không dùng để chỉnh sửa siêu dữ liệu tiêu đề/tác giả/thẻ/sê-ri/series_index."
 metadata: {"openclaw":{"requires":{"bins":["node","uv","calibredb","ebook-convert"],"env":["CALIBRE_PASSWORD"]},"optionalEnv":["CALIBRE_USERNAME"],"primaryEnv":"CALIBRE_PASSWORD","dependsOnSkills":["subagent-spawn-command-builder"],"localWrites":["skills/calibre-catalog-read/state/runs.json","skills/calibre-catalog-read/state/calibre_analysis.sqlite","skills/calibre-catalog-read/state/cache/**","~/.config/calibre-catalog-read/auth.json"],"modifiesRemoteData":["calibre:comments-metadata"]}}
 ---
 

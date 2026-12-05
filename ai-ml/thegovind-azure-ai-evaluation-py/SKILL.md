@@ -3,6 +3,14 @@ name: azure-ai-evaluation-py
 description: |
   适用于 Python 的 Azure AI 评估 SDK。用于通过质量、安全性和自定义评估器评估生成式 AI 应用程序。
   触发器：“azure-ai-evaluation”、“评估者”、“GroundednessEvaluator”、“评估”、“AI 质量指标”。
+description_en: >-
+  Azure AI Evaluation SDK for Python. Used to evaluate generative AI applications with quality, safety, and custom evaluators. Triggers: "azure-ai-evaluation", "evaluator", "GroundednessEvaluator", "evaluation", "AI quality metrics".
+description_ar: >-
+  SDK Azure AI للتقييم لـ Python. يُستخدم لتقييم تطبيقات الذكاء الاصطناعي التوليدي عبر مقيمات الجودة والسلامة والمقيمات المخصصة. المحفزات: "azure-ai-evaluation"، "المقيمون"، "GroundednessEvaluator"، "التقييم"، "مؤشرات جودة الذكاء الاصطناعي".
+description_ms: >-
+  SDK Penilaian Azure AI untuk Python. Untuk menilai aplikasi AI generatif melalui kualiti, keselamatan dan penilai tersuai. Pencetus: "azure-ai-evaluation", "penilai", "GroundednessEvaluator", "penilaian", "metrik kualiti AI".
+description_vi: >-
+  SDK đánh giá Azure AI cho Python. Dùng để đánh giá ứng dụng AI tạo sinh thông qua chất lượng, an toàn và bộ đánh giá tùy chỉnh. Từ kích hoạt: "azure-ai-evaluation", "người đánh giá", "GroundednessEvaluator", "đánh giá", "chỉ số chất lượng AI".
 package: azure-ai-evaluation
 ---
 

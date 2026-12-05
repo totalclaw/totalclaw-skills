@@ -2,6 +2,13 @@
 name: liquidity-planner
 slug: pcs-lp-planner
 description: Plan liquidity provision on PancakeSwap. Use when user says "add liquidity on pancakeswap", "provide liquidity", "LP on pancakeswap", "farm pancakeswap", or describes wanting to deposit tokens into liquidity pools without writing code.
+description_zh: "在 PancakeSwap 上规划流动性提供。适用于用户说“在 pancakeswap 上添加流动性”“提供流动性”“pancakeswap 上的 LP”“farm pancakeswap”，或描述希望在不编写代码的情况下将代币存入流动性池时。"
+description_ar: >-
+  خطط لتوفير السيولة على PancakeSwap. يُستخدم عندما يقول المستخدم "add liquidity on pancakeswap" أو "provide liquidity" أو "LP on pancakeswap" أو "farm pancakeswap" أو يصف رغبته في إيداع الرموز في مجمعات السيولة دون كتابة كود.
+description_ms: >-
+  Rancang penyediaan mudah tunai pada PancakeSwap. Gunakan apabila pengguna berkata "tambah mudah tunai pada pancakeswap", "sediakan mudah tunai", "LP pada pancakeswap", "farm pancakeswap" atau menerangkan hasrat mendeposit token ke dalam kolam mudah tunai tanpa menulis kod.
+description_vi: >-
+  Lập kế hoạch cung cấp thanh khoản trên PancakeSwap. Dùng khi người dùng nói "thêm thanh khoản trên pancakeswap", "cung cấp thanh khoản", "LP trên pancakeswap", "farm pancakeswap" hoặc mô tả muốn nạp token vào bể thanh khoản mà không viết mã.
 homepage: https://github.com/pancakeswap/pancakeswap-ai
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash(curl:*), Bash(jq:*), Bash(cast:*), Bash(xdg-open:*), Bash(open:*), WebFetch, WebSearch, Task(subagent_type:Explore), AskUserQuestion
 model: sonnet

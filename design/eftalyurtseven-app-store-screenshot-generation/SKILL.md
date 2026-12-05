@@ -2,6 +2,10 @@
 name: app-store-screenshot-generation
 description: |
   使用每个::sense AI 生成 App Store 和 Google Play 屏幕截图资源。创建针对 iOS App Store 和 Google Play Store 要求进行优化的设备框架屏幕截图、功能亮点、本地化版本和宣传视觉效果。
+description_en: "Generate App Store and Google Play screenshot assets using each::sense AI. Create device-framed screenshots, feature highlights, localized versions, and promotional visuals optimized for iOS App Store and Google Play Store requirements."
+description_ar: "أنشئ أصول لقطات شاشة App Store وGoogle Play باستخدام every::sense AI. أنشئ لقطات شاشة بإطارات أجهزة وإبرازات ميزات ونسخ مترجمة ومرئيات ترويجية محسّنة لمتطلبات iOS App Store وGoogle Play Store."
+description_ms: "Jana aset tangkapan skrin App Store dan Google Play menggunakan each::sense AI. Cipta tangkapan skrin berbingkai peranti, sorotan ciri, versi setempat dan visual promosi yang dioptimumkan untuk keperluan iOS App Store dan Google Play Store."
+description_vi: "Tạo tài nguyên ảnh chụp màn hình App Store và Google Play với mỗi::sense AI. Tạo ảnh chụp màn hình khung thiết bị, điểm nổi bật tính năng, phiên bản bản địa hóa và hình ảnh quảng bá được tối ưu cho yêu cầu của iOS App Store và Google Play Store."
 metadata:
   author: eachlabs
   version: "1.0"

@@ -1,6 +1,10 @@
 ---
 name: tech-and-internet-domain-search-agent
 description: 用于技术和互联网域搜索代理任务的人工智能代理
+description_en: "Artificial intelligence agent for technical and internet domain search agent tasks"
+description_ar: "وكيل الذكاء الاصطناعي لمهام وكيل البحث التقني ومجال الإنترنت"
+description_ms: "Ejen AI untuk tugas ejen carian domain teknikal dan internet"
+description_vi: "Tác nhân AI cho nhiệm vụ tác nhân tìm kiếm miền công nghệ và internet"
 
 ---
 

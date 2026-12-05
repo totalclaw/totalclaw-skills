@@ -1,6 +1,10 @@
 ---
 name: financial-calculator
 description: 高级金融计算器，具有未来价值表、现值、折扣计算、加价定价和复利。在计算投资增长、定价策略、贷款价值、折扣或比较不同利率和时间段的财务情景时使用。包括 CLI 和交互式 Web UI。
+description_en: "Advanced financial calculator with future value tables, present value, discount calculations, markup pricing and compound interest. Use when calculating investment growth, pricing strategies, loan values, discounts or comparing financial scenarios for different interest rates and time periods. Includes CLI and interactive web UI."
+description_ar: "آلة حاسبة مالية متقدمة تحتوي على جداول القيمة المستقبلية والقيمة الحالية وحسابات الخصم وتسعير العلامات والفائدة المركبة. يُستخدم عند حساب نمو الاستثمار أو استراتيجيات التسعير أو قيم القروض أو الخصومات أو مقارنة السيناريوهات المالية لأسعار فائدة وفترات زمنية مختلفة. يتضمن CLI وواجهة مستخدم الويب التفاعلية."
+description_ms: "Kalkulator kewangan lanjutan dengan jadual nilai masa hadapan, nilai kini, pengiraan diskaun, harga tokokan dan faedah kompaun. Gunakan semasa mengira pertumbuhan pelaburan, strategi harga, nilai pinjaman, diskaun atau membandingkan senario kewangan dengan kadar faedah dan tempoh berbeza. Termasuk CLI dan UI Web interaktif."
+description_vi: "Máy tính tài chính cao cấp với bảng giá trị tương lai, giá trị hiện tại, tính chiết khấu, định giá tăng thêm và lãi kép. Sử dụng khi tính toán tăng trưởng đầu tư, chiến lược định giá, giá trị khoản vay, chiết khấu hoặc so sánh các kịch bản tài chính với lãi suất và thời kỳ khác nhau. Bao gồm CLI và Web UI tương tác."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: coloring-page
 description: 将上传的照片转换为可打印的黑白着色页。
+description_en: "Convert uploaded photos into printable black and white coloring pages."
+description_ar: "تحويل الصور التي تم تحميلها إلى صفحات تلوين بالأبيض والأسود قابلة للطباعة."
+description_ms: "Tukar foto yang dimuat naik kepada halaman pewarna hitam putih yang boleh dicetak."
+description_vi: "Chuyển đổi ảnh đã tải lên thành trang tô màu đen trắng có thể in."
 metadata:
   clawdbot:
     config:

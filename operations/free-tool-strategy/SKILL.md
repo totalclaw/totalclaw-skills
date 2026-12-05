@@ -2,6 +2,14 @@
 name: free-tool-strategy
 description: |
   当用户想要出于营销目的（潜在客户开发、SEO 价值或品牌知名度）规划、评估或构建免费工具时。当用户提到“工程作为营销”、“免费工具”、“营销工具”、“计算器”、“生成器”、“交互式工具”、“潜在客户生成工具”、“为潜在客户构建工具”或“免费资源”时也可使用。这项技能连接了工程和营销——对于创始人和技术营销人员很有用。
+description_en: >-
+  Use when the user wants to plan, evaluate, or build a free tool for marketing purposes (lead generation, SEO value, or brand awareness). Also use when the user mentions "engineering as marketing", "free tool", "marketing tool", "calculator", "generator", "interactive tool", "lead gen tool", "build a tool for leads", or "free resource". This skill bridges engineering and marketing — useful for founders and technical marketers.
+description_ar: >-
+  عندما يريد المستخدم تخطيط أو تقييم أو بناء أدوات مجانية لأغراض التسويق (توليد العملاء المحتملين أو قيمة SEO أو الوعي بالعلامة التجارية). تُستخدم أيضًا عندما يذكر المستخدم "الهندسة كتسويق" أو "أدوات مجانية" أو "أدوات تسويقية" أو "حاسبات" أو "مولدات" أو "أدوات تفاعلية" أو "أدوات توليد العملاء المحتملين" أو "بناء أدوات للعملاء المحتملين" أو "موارد مجانية". تربط هذه المهارة الهندسة بالتسويق — وهي مفيدة للمؤسسين والمسوقين التقنيين.
+description_ms: >-
+  Apabila pengguna ingin merancang, menilai atau membina alat percuma untuk tujuan pemasaran (penjanaan petunjuk, nilai SEO atau kesedaran jenama). Boleh juga digunakan apabila pengguna menyebut "kejuruteraan sebagai pemasaran", "alat percuma", "alat pemasaran", "kalkulator", "penjana", "alat interaktif", "alat penjanaan petunjuk", "bina alat untuk petunjuk" atau "sumber percuma". Kemahiran ini menghubungkan kejuruteraan dan pemasaran — berguna untuk pengasas dan pemasar teknikal.
+description_vi: >-
+  Khi người dùng muốn lập kế hoạch, đánh giá hoặc xây dựng các công cụ miễn phí cho mục đích tiếp thị (khai thác khách hàng tiềm năng, giá trị SEO hoặc nhận diện thương hiệu). Cũng có thể dùng khi người dùng đề cập đến "kỹ thuật như tiếp thị", "công cụ miễn phí", "công cụ tiếp thị", "máy tính", "trình tạo", "công cụ tương tác", "công cụ tạo khách hàng tiềm năng", "xây dựng công cụ cho khách hàng tiềm năng" hoặc "tài nguyên miễn phí". Kỹ năng này kết nối kỹ thuật và tiếp thị — hữu ích cho người sáng lập và nhà tiếp thị kỹ thuật.
 metadata:
   version: 1.1.0
 ---

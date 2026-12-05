@@ -1,6 +1,10 @@
 ---
 name: note-processor
 description: 总结并分析研究助理撰写的研究笔记。功能：生成摘要、提取关键字、在主题内搜索、列出所有主题。适用于 Research_db.json 格式。非常适合寻找模式、回顾研究进展以及从积累的笔记中提取见解，而无需重新阅读所有内容。
+description_en: "Summarize and analyze research notes written by research assistants. Functions: Generate abstracts, extract keywords, search within topics, list all topics. Applies to Research_db.json format. Great for finding patterns, reviewing research progress, and extracting insights from accumulated notes without having to re-read everything."
+description_ar: "تلخيص وتحليل الملاحظات البحثية التي كتبها مساعدو الباحثين. الوظائف: إنشاء الملخصات، واستخراج الكلمات الرئيسية، والبحث داخل المواضيع، وقائمة كافة المواضيع. ينطبق على تنسيق Research_db.json. رائعة للعثور على الأنماط ومراجعة تقدم البحث واستخلاص الأفكار من الملاحظات المتراكمة دون الحاجة إلى إعادة قراءة كل شيء."
+description_ms: "Ringkaskan dan analisis nota penyelidikan yang ditulis oleh pembantu penyelidik. Fungsi: jana ringkasan, ekstrak kata kunci, cari dalam topik, senaraikan semua topik. Sesuai untuk format Research_db.json. Sangat sesuai untuk mencari corak, menyemak semula kemajuan penyelidikan dan mengekstrak pandangan daripada nota terkumpul tanpa perlu membaca semula semuanya."
+description_vi: "Tóm tắt và phân tích ghi chú nghiên cứu do trợ lý nghiên cứu soạn. Tính năng: tạo tóm tắt, trích xuất từ khóa, tìm kiếm trong chủ đề, liệt kê tất cả chủ đề. Phù hợp với định dạng Research_db.json. Rất thích hợp để tìm mẫu, xem lại tiến độ nghiên cứu và rút ra hiểu biết từ các ghi chú tích lũy mà không cần đọc lại toàn bộ."
 
 ---
 

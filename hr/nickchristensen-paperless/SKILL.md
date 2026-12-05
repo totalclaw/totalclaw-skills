@@ -1,6 +1,10 @@
 ---
 name: paperless
 description: 通过 ppls CLI 与 Paperless-NGX 文档管理系统交互。搜索、检索、上传和组织文档。
+description_en: "Interact with the Paperless-NGX document management system via ppls CLI. Search, retrieve, upload and organize documents."
+description_ar: "تفاعل مع نظام إدارة المستندات Paperless-NGX عبر ppls CLI. البحث عن المستندات واسترجاعها وتحميلها وتنظيمها."
+description_ms: "Berinteraksi dengan sistem pengurusan dokumen Paperless-NGX melalui ppls CLI. Cari, dapatkan semula, muat naik dan susun dokumen."
+description_vi: "Tương tác với hệ thống quản lý tài liệu Paperless-NGX qua ppls CLI. Tìm kiếm, truy xuất, tải lên và sắp xếp tài liệu."
 emoji: 📄
 metadata: {"clawdbot":{"requires":{"bins":["ppls"],"env":["PPLS_HOSTNAME","PPLS_TOKEN"]},"install":[{"id":"node","kind":"node","package":"@nickchristensen/ppls","bins":["ppls"],"label":"Install ppls CLI (npm/bun)"}]}}
 ---

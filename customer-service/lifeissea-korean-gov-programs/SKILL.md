@@ -1,6 +1,10 @@
 ---
 name: Korean Gov Programs
 description: 将韩国政府支持计划（TIPS、小型企业、研发补助金）收集到结构化 JSONL 文件中。支持带检查点的增量收集。
+description_en: "Collect Korean government support programs (TIPS, small business, R&D grants) into a structured JSONL file. Supports incremental collection with checkpoints."
+description_ar: "قم بتجميع برامج دعم الحكومة الكورية (نصائح، الشركات الصغيرة، منح البحث والتطوير) في ملف JSONL منظم. يدعم الجمع المتزايد مع نقاط التفتيش."
+description_ms: "Kumpulkan program sokongan kerajaan Korea (TIPS, perniagaan kecil, geran R&D) ke dalam fail JSONL berstruktur. Menyokong pengumpulan inkremental dengan titik semak."
+description_vi: "Thu thập các chương trình hỗ trợ của chính phủ Hàn Quốc (TIPS, doanh nghiệp nhỏ, trợ cấp R&D) vào tệp JSONL có cấu trúc. Hỗ trợ thu thập tăng dần có điểm kiểm tra."
 version: 1.0.8
 author: raon
 ---

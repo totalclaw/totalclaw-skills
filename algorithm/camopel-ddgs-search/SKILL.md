@@ -2,6 +2,10 @@
 name: ddgs-search
 description: |
   通过 ddgs CLI（DuckDuckGo、Google、Bing、Brave、Yandex、Yahoo、Wikipedia）+ arXiv API 搜索进行免费多引擎网络搜索。无需 API 密钥。当用户需要网络搜索、研究论文发现或其他技能需要搜索后端时使用。 Web-search-plus 的直接替代品。
+description_en: "Free multi-engine web search via ddgs CLI (DuckDuckGo, Google, Bing, Brave, Yandex, Yahoo, Wikipedia) + arXiv API search. No API key required. Use when the user needs web search, research paper discovery, or another skill needs a search backend. Drop-in replacement for Web-search-plus."
+description_ar: "بحث ويب مجاني متعدد المحركات عبر ddgs CLI (DuckDuckGo وGoogle وBing وBrave وYandex وYahoo وWikipedia) + arXiv API. لا يتطلب مفتاح API. استخدمها عندما يحتاج المستخدم إلى بحث ويب أو اكتشاف أوراق بحثية أو تحتاج مهارات أخرى إلى خلفية بحث. بديل مباشر لـ Web-search-plus."
+description_ms: "Carian web berbilang Enjin percuma melalui enjin ddgs CLI (DuckDuckGo, Google, Bing, Brave, Yandex, Yahoo, Wikipedia) + enjin arXiv API. Tiada kunci API diperlukan. Digunakan apabila pengguna memerlukan carian web, penemuan kertas penyelidikan atau Kemahiran lain yang memerlukan bahagian belakang carian. Pengganti langsung untuk Web-search-plus."
+description_vi: "Tìm kiếm web đa Công cụ miễn phí qua ddgs CLI (DuckDuckGo, Google, Bing, Brave, Yandex, Yahoo, Wikipedia) + arXiv API. Không cần API key. Dùng khi người dùng cần tìm kiếm web, khám phá bài báo nghiên cứu hoặc Kỹ năng khác cần backend tìm kiếm. Sản phẩm thay thế trực tiếp cho Web-search-plus."
 metadata: {"openclaw":{"requires":{"bins":["python3"]}}}
 ---
 

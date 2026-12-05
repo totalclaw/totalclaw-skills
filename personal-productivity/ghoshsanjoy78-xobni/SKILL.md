@@ -2,6 +2,10 @@
 name: xobni
 description: |
   通过 Xobni.ai 为 AI 代理提供电子邮件基础设施。提供具有 REST API 和 MCP 服务器访问的真实电子邮件地址 (@xobni.ai)。当 AI 代理需要发送/接收电子邮件、搜索收件箱、管理附件或设置电子邮件通知的 Webhook 时使用。
+description_en: "Email infrastructure for AI agents via Xobni.ai. Provides real email addresses (@xobni.ai) with REST API and MCP server access. Use when an AI agent needs to send/receive email, search the inbox, manage attachments, or set up webhooks for email notifications."
+description_ar: "بنية تحتية للبريد الإلكتروني لوكلاء الذكاء الاصطناعي عبر Xobni.ai. توفّر عناوين بريد إلكتروني حقيقية (@xobni.ai) مع وصول REST API وخادم MCP. يُستخدم عندما يحتاج وكيل الذكاء الاصطناعي إلى إرسال/استقبال البريد الإلكتروني، أو البحث في صندوق الوارد، أو إدارة المرفقات، أو إعداد Webhook لإشعارات البريد الإلكتروني."
+description_ms: "Sediakan infrastruktur e-mel untuk ejen AI melalui Xobni.ai. Menyediakan alamat e-mel sebenar (@xobni.ai) dengan akses pelayan REST API dan MCP. Gunakan apabila ejen AI perlu menghantar/menerima e-mel, mencari dalam peti masuk, mengurus lampiran atau Tetapan Webhook untuk pemberitahuan e-mel."
+description_vi: "Cung cấp hạ tầng email cho tác nhân AI qua Xobni.ai. Cung cấp địa chỉ email thật (@xobni.ai) với quyền truy cập REST API và máy chủ MCP. Sử dụng khi tác nhân AI cần gửi/nhận email, tìm kiếm hộp thư đến, quản lý tệp đính kèm hoặc Cài đặt Webhook thông báo email."
 
 ---
 

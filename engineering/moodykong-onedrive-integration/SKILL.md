@@ -1,6 +1,10 @@
 ---
 name: onedrive-integration
 description: 当用户使用 Telegram 或 WhatsApp 并想要查看完整文档或长文件时，将大/长文件复制到 OneDrive 进行共享。用于将文件放入 OneDrive 中的 OpenClaw 文件夹下并提供新的文件名/位置。
+description_en: "Copy large/long files to OneDrive for sharing when users are using Telegram or WhatsApp and want to view full documents or long files. Used to place the file under the OpenClaw folder in OneDrive and provide a new filename/location."
+description_ar: "انسخ الملفات الكبيرة/الطويلة إلى OneDrive لمشاركتها عندما يستخدم المستخدمون Telegram أو WhatsApp ويريدون عرض المستندات الكاملة أو الملفات الطويلة. يُستخدم لوضع الملف ضمن المجلد OpenClaw في OneDrive وتوفير اسم/موقع ملف جديد."
+description_ms: "Apabila pengguna menggunakan Telegram atau WhatsApp dan ingin melihat dokumen penuh atau fail panjang, salin fail besar/panjang ke OneDrive untuk dikongsi. Digunakan untuk meletakkan fail di bawah folder OpenClaw dalam OneDrive dan menyediakan nama lokasi fail baharu."
+description_vi: "Khi người dùng dùng Telegram hoặc WhatsApp và muốn xem tài liệu đầy đủ hoặc tệp dài, hãy sao chép tệp lớn/dài sang OneDrive để chia sẻ. Dùng để đặt tệp vào thư mục OpenClaw trong OneDrive và cung cấp tên/vị trí tệp mới."
 
 ---
 

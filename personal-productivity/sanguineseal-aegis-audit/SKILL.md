@@ -6,6 +6,10 @@ description: |
   以及可选的法学硕士支持的意图分析。在安装、审查或批准任何
   技能、工具、插件或 MCP 服务器 — 尤其是在首次使用之前。取代基本安全
   包含完整 CWE 映射、OWASP 标记、行引用安全报告的摘要。
+description_en: "Deep behavioral security audit for AI agent skills and MCP tools. Performs deterministic static analysis (AST + Semgrep + 15 specialized scanners), cryptographic lockfile generation, and optional LLM-assisted intent analysis. Use when installing, reviewing, or approving any skill, tool, plugin, or MCP server - especially before first use. Replaces basic security summaries with full CWE mapping, OWASP tagging, and line-referenced security reports."
+description_ar: "تدقيق أمني سلوكي متعمق لمهارات وكلاء الذكاء الاصطناعي وأدوات MCP. ينفذ تحليلًا ثابتًا حتميًا (AST + Semgrep + 15 ماسحًا متخصصًا)، وإنشاء ملفات قفل مشفرة، وتحليلًا اختياريًا للنوايا مدعومًا بنماذج اللغة الكبيرة. عند تثبيت أو مراجعة أو اعتماد أي مهارة أو أداة أو إضافة أو خادم MCP — خاصةً قبل الاستخدام الأول. يحل محل ملخصات الأمان الأساسية بتقارير أمان كاملة مع تعيين CWE ووسوم OWASP ومراجع الأسطر."
+description_ms: "Audit keselamatan tingkah laku mendalam untuk Kemahiran ejen AI dan alat MCP. Melaksanakan analisis statik deterministik (AST + Semgrep + 15 pengimbas khusus), penjanaan fail berkunci kriptografi, dan analisis niat pilihan yang disokong LLM. Semasa memasang, menyemak atau meluluskan mana-mana Kemahiran, alat, pemalam atau pelayan MCP — terutamanya sebelum penggunaan pertama. Menggantikan ringkasan keselamatan asas dengan laporan keselamatan lengkap yang merangkumi pemetaan CWE, penanda OWASP dan rujukan baris."
+description_vi: "Đánh giá bảo mật hành vi chuyên sâu cho các công cụ AI agent Kỹ năng và MCP. Thực hiện phân tích tĩnh xác định (AST + Semgrep + 15 trình quét chuyên dụng), tạo tệp khóa mã hóa, và phân tích ý định hỗ trợ bởi LLM tùy chọn. Trước khi cài đặt, xem xét hoặc phê duyệt bất kỳ Kỹ năng, công cụ, plugin hoặc máy chủ MCP nào — đặc biệt là trước lần sử dụng đầu tiên. Thay thế bảo mật cơ bản bằng báo cáo bảo mật đầy đủ với ánh xạ CWE, nhãn OWASP và tham chiếu dòng."
 version: 0.1.10
 homepage: https://github.com/Aegis-Scan/aegis-scan
 url: https://pypi.org/project/aegis-audit/

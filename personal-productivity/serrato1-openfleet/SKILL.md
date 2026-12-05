@@ -1,6 +1,10 @@
 ---
 name: openfleet
 description: 管理您的 OpenFleet 多代理工作区 — 创建任务、分配代理、触发脉冲周期、管理自动化和监控活动。对您的自主代理车队进行完全双向控制。
+description_en: "Manage your OpenFleet multi-agent workspace — create tasks, assign agents, trigger pulse cycles, manage automation and monitor activity. Get full bi-directional control over your fleet of autonomous agents."
+description_ar: "إدارة مساحة عمل OpenFleet متعددة الوكلاء — إنشاء المهام، وتعيين الوكلاء، وتشغيل دورات النبض، وإدارة الأتمتة ومراقبة النشاط. احصل على تحكم كامل ثنائي الاتجاه في أسطولك من الوكلاء المستقلين."
+description_ms: "Mengurus Ruang Kerja berbilang ejen OpenFleet anda — cipta tugas, tetapkan ejen, cetus kitaran nadi, urus automasi dan pantau aktiviti. Kawalan dua hala penuh ke atas armada ejen autonomi anda."
+description_vi: "Quản lý không gian làm việc đa tác nhân OpenFleet của bạn — tạo tác vụ, phân công tác nhân, kích hoạt chu kỳ xung, quản lý tự động hóa và giám sát hoạt động. Kiểm soát hai chiều hoàn toàn đối với đội tác nhân tự chủ của bạn."
 homepage: https://openfleet.sh
 metadata:
   openclaw:

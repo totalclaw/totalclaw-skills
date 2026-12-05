@@ -1,6 +1,10 @@
 ---
 name: py2py3-converter
 description: 通过兼容性检查和测试生成，自动将旧版 Python 2 代码转换为 Python 3。
+description_en: "Automatically convert legacy Python 2 code to Python 3 with compatibility checks and test builds."
+description_ar: "قم بتحويل الكود القديم Python 2 تلقائيًا إلى Python 3 من خلال عمليات التحقق من التوافق وإصدارات الاختبار."
+description_ms: "Dijana melalui semakan keserasian dan ujian, menukar kod Python 2 lama kepada Python 3 secara automatik."
+description_vi: "Tự động chuyển đổi mã Python 2 cũ sang Python 3 thông qua kiểm tra tương thích và tạo thử nghiệm."
 version: 1.0.0
 triggers:
   - "Convert this Python 2 code to Python 3"

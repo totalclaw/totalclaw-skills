@@ -2,6 +2,10 @@
 name: imap-smtp-email
 description: |
   通过 IMAP/SMTP 阅读和发送电子邮件。检查新/未读邮件、获取内容、搜索邮箱、标记为已读/未读以及发送带附件的电子邮件。适用于任何 IMAP/SMTP 服务器，包括 Gmail、Outlook、163.com、vip.163.com、126.com、vip.126.com、188.com 和 vip.188.com。
+description_en: "Read and send email via IMAP/SMTP. Check new/unread mail, fetch content, search the mailbox, mark as read/unread, and send emails with attachments. Works with any IMAP/SMTP server, including Gmail, Outlook, 163.com, vip.163.com, 126.com, vip.126.com, 188.com, and vip.188.com."
+description_ar: "قراءة وإرسال البريد الإلكتروني عبر IMAP/SMTP. فحص الرسائل الجديدة/غير المقروءة، الحصول على المحتوى، البحث في صندوق البريد، وضع علامة مقروء/غير مقروء وإرسال بريد إلكتروني مع مرفقات. مناسبة لأي خادم IMAP/SMTP، بما في ذلك Gmail وOutlook و163.com وvip.163.com و126.com وvip.126.com و188.com وvip.188.com."
+description_ms: "Baca dan hantar e-mel melalui IMAP/SMTP. Semak e-mel baharu/belum dibaca, dapatkan kandungan, cari peti mel, tandakan sebagai dibaca/belum dibaca dan hantar e-mel dengan lampiran. Sesuai untuk mana-mana pelayan IMAP/SMTP, termasuk Gmail, Outlook, 163.com, vip.163.com, 126.com, vip.126.com, 188.com dan vip.188.com."
+description_vi: "Đọc và gửi email qua IMAP/SMTP. Kiểm tra thư mới/chưa đọc, lấy nội dung, tìm kiếm hộp thư, đánh dấu đã đọc/chưa đọc và gửi email kèm tệp đính kèm. Hoạt động với mọi máy chủ IMAP/SMTP, bao gồm Gmail, Outlook, 163.com, vip.163.com, 126.com, vip.126.com, 188.com và vip.188.com."
 metadata:
   openclaw:
     emoji: "📧"

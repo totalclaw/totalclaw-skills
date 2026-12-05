@@ -9,6 +9,10 @@ description: |
   （OpenAI兼容/v1/embeddings）而不是内置的node-llama-cpp
   本地 GGUF 加载。包括交互式模型选择和可选导入
   将现有的 GGUF 本地嵌入到 Ollama 中。
+description_en: "Configure OpenClaw memory search to use Ollama as the embedding server (OpenAI-compatible /v1/embeddings) instead of the built-in node-llama-cpp local GGUF loading. Includes interactive model selection and optional import of existing GGUF local embeddings into Ollama."
+description_ar: "إعداد بحث ذاكرة OpenClaw لاستخدام Ollama كخادم تضمين (متوافق مع OpenAI/v1/embeddings) بدلًا من تحميل GGUF المحلي المدمج في node-llama-cpp. يشمل اختيار النموذج تفاعليًا واستيرادًا اختياريًا لتضمين GGUF المحلي الحالي في Ollama."
+description_ms: "Konfigurasikan carian memori OpenClaw untuk menggunakan Ollama sebagai pelayan embedding (serasi OpenAI/v1/embeddings) dan bukan pemuatan GGUF tempatan node-llama-cpp terbina dalam. Termasuk pemilihan model interaktif dan import pilihan GGUF tempatan sedia ada ke dalam Ollama."
+description_vi: "Cấu hình tìm kiếm bộ nhớ OpenClaw để dùng Ollama làm máy chủ nhúng (tương thích OpenAI/v1/embeddings) thay vì tải GGUF cục bộ bằng node-llama-cpp tích hợp. Bao gồm chọn mô hình tương tác và tùy chọn nhập GGUF cục bộ hiện có vào Ollama."
 
 ---
 

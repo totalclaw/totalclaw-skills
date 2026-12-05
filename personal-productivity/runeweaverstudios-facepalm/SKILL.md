@@ -2,6 +2,10 @@
 name: FACEPALM
 displayName: FACEPALM
 description: 交叉检查 OpenClaw 控制台日志与聊天历史记录（最近 5 分钟）并使用 Codex 5.3 来解决问题。可以手动调用或与其他技能集成的独立故障排除工具。
+description_en: "Cross-check the OpenClaw console log with the chat history (last 5 minutes) and use Codex 5.3 to resolve the issue. Standalone troubleshooting tool that can be invoked manually or integrated with other Skill."
+description_ar: "قم بمراجعة سجل وحدة التحكم OpenClaw مع سجل الدردشة (آخر 5 دقائق) واستخدم Codex 5.3 لحل المشكلة. أداة مستقلة لاستكشاف الأخطاء وإصلاحها يمكن استدعاؤها يدويًا أو دمجها مع أجهزة مهارة الأخرى."
+description_ms: "Semak silang log konsol OpenClaw dan sejarah sembang (5 minit terakhir) dan gunakan Codex 5.3 untuk menyelesaikan masalah. Alat penyelesaian masalah bebas yang boleh dipanggil secara manual atau disepadukan dengan Kemahiran lain."
+description_vi: "Kiểm tra chéo nhật ký bảng điều khiển OpenClaw và lịch sử trò chuyện (5 phút gần nhất) và dùng Codex 5.3 để giải quyết vấn đề. Công cụ khắc phục sự cố độc lập có thể gọi thủ công hoặc tích hợp với các Kỹ năng khác."
 version: 1.0.0
 ---
 

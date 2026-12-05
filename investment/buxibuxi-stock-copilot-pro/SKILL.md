@@ -1,6 +1,10 @@
 ---
 name: stock-copilot-pro
 description: 美国/香港/中国市场的 OpenClaw 股票分析技能。结合了 QVeris 数据源（THS、Caidazi、Alpha Vantage、Finnhub、X 情绪），以获取报价、基本面、技术、新闻雷达、早间/晚间简报和可行的投资见解。
+description_en: "OpenClaw Stock Analysis Skill for US/Hong Kong/China Markets. Combines QVeris data sources (THS, Caidazi, Alpha Vantage, Finnhub, X Sentiment) to get quotes, fundamentals, technicals, news radar, morning/evening briefings and actionable investing insights."
+description_ar: "مهارة OpenClaw لتحليل الأسهم في أسواق الولايات المتحدة/هونج كونج/الصين. يجمع بين مصادر بيانات QVeris (THS وCaidazi وAlpha Vantage وFinnhub وX Sentiment) للحصول على عروض الأسعار والأساسيات والتقنيات ورادار الأخبار والإحاطات الصباحية/المسائية ورؤى الاستثمار القابلة للتنفيذ."
+description_ms: "Kemahiran analisis saham OpenClaw untuk pasaran AS/Hong Kong/China. Menggabungkan sumber data QVeris (THS, Caidazi, Alpha Vantage, Finnhub, sentimen X) untuk mendapatkan sebut harga, asas, teknikal, radar berita, ringkasan pagi/malam dan pandangan pelaburan yang boleh dilaksanakan."
+description_vi: "Kỹ năng phân tích cổ phiếu OpenClaw cho thị trường Mỹ/Hồng Kông/Trung Quốc. Kết hợp nguồn dữ liệu QVeris (THS, Caidazi, Alpha Vantage, Finnhub, cảm xúc X) để lấy báo giá, cơ bản, kỹ thuật, radar tin tức, bản tin sáng/tối và nhận định đầu tư khả thi."
 env:
   - QVERIS_API_KEY
 requirements:

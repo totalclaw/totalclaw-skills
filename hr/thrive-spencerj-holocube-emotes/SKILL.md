@@ -2,6 +2,10 @@
 name: holocube-emotes
 description: |
   控制 GeekMagic Holocube 显示器作为 AI 表情系统。使用 Gemini 生成全息精灵套件，上传到设备，并根据代理状态（空闲、工作、错误等）交换表达式。当用户拥有 GeekMagic Holocube（HelloCubic-Lite 或类似）并希望他们的 AI 助手拥有能够对对话上下文做出反应的物理面孔时使用。
+description_en: "Control the GeekMagic Holocube display as an AI expression system. Use Gemini to generate holographic sprite kits, upload them to the device, and swap expressions based on agent state (idle, working, error, etc.). Use when the user has a GeekMagic Holocube (HelloCubic-Lite or similar) and wants their AI assistant to have a physical face that reacts to conversation context."
+description_ar: "تحكم في شاشة GeekMagic Holocube كنظام تعبيرات بالذكاء الاصطناعي. استخدم Gemini لإنشاء أطقم جني هولوغرافية، وارفعها إلى الجهاز، وبدّل التعبيرات حسب حالة الوكيل (خامل، يعمل، خطأ، إلخ). يُستخدم عندما يملك المستخدم GeekMagic Holocube (HelloCubic-Lite أو مشابهًا) ويريد أن يكون لمساعده بالذكاء الاصطناعي وجه مادي يتفاعل مع سياق المحادثة."
+description_ms: "Kawal paparan GeekMagic Holocube sebagai sistem ekspresi AI. Gunakan Gemini untuk menjana kit sprite holografik, muat naik ke peranti dan tukar ekspresi mengikut status ejen (melahu, berfungsi, ralat, dsb.). Gunakan apabila pengguna memiliki GeekMagic Holocube (HelloCubic-Lite atau serupa) dan mahu pembantu AI mereka mempunyai wajah fizikal yang boleh bertindak balas terhadap konteks Sembang."
+description_vi: "Điều khiển màn hình GeekMagic Holocube như hệ thống biểu cảm AI. Dùng Gemini để tạo bộ linh kiện ba chiều, tải lên thiết bị và hoán đổi biểu cảm theo trạng thái tác nhân (nhàn rỗi, làm việc, lỗi, v.v.). Dùng khi người dùng có GeekMagic Holocube (HelloCubic-Lite hoặc tương tự) và muốn trợ lý AI của họ có khuôn mặt vật lý phản ứng với ngữ cảnh Trò chuyện."
 
 ---
 

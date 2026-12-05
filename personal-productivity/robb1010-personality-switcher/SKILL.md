@@ -2,6 +2,10 @@
 name: personality-switcher
 description: |
   创建人工智能助手并在其之间切换。使用 /personality 列出并激活已保存的个性。使用 /create-personality 设计具有自动填充灵魂和身份的新角色。通过自动心跳恢复，个性可以跨会话边界和对话压缩持续存在。具有备份和回滚保护的原子交换。切换前始终备份当前状态。
+description_en: "Create AI assistants and switch between them. Use /personality to list and activate saved personalities. Use /create-personality to design new characters with auto-populated soul and identity. Personalities persist across session boundaries and conversation compaction via automatic heartbeat recovery. Atomic swaps with backup and rollback protection. Always back up the current state before switching."
+description_ar: "إنشاء مساعدين ذكاء اصطناعي والتبديل بينهم. استخدم /personality لسرد الشخصيات المحفوظة وتفعيلها. استخدم /create-personality لتصميم شخصيات جديدة مع تعبئة تلقائية للروح والهوية. بفضل الاستعادة التلقائية لنبضات القلب، تستمر الشخصيات عبر حدود الجلسات وضغط المحادثات. تبديل ذري مع حماية النسخ الاحتياطي والتراجع. احتفظ دائمًا بنسخة احتياطية من الحالة الحالية قبل التبديل."
+description_ms: "Cipta pembantu AI dan bertukar antara mereka. Gunakan /personality untuk menyenaraikan dan mengaktifkan personaliti yang disimpan. Gunakan /create-personality untuk mereka bentuk Peranan baharu dengan jiwa dan identiti yang diisi secara automatik. Melalui pemulihan denyutan jantung automatik, personaliti boleh kekal merentasi sempadan Sesi dan pemampatan Sembang. Pertukaran atom dengan perlindungan sandaran dan pengunduran. Sentiasa sandarkan keadaan semasa sebelum bertukar."
+description_vi: "Tạo trợ lý AI và chuyển đổi giữa chúng. Dùng /personality để liệt kê và kích hoạt các cá tính đã lưu. Dùng /create-personality để thiết kế Vai trò mới với linh hồn và danh tính tự động điền. Nhờ khôi phục nhịp tim tự động, cá tính có thể tồn tại qua ranh giới Phiên và nén Trò chuyện. Hoán đổi nguyên tử có bảo vệ sao lưu và khôi phục. Luôn sao lưu trạng thái hiện tại trước khi chuyển đổi."
 
 ---
 

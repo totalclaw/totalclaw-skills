@@ -1,6 +1,10 @@
 ---
 name: divide-agent
 description: 用于划分代理任务的 AI 代理
+description_en: "AI agent used to divide agent tasks"
+description_ar: "وكيل الذكاء الاصطناعي يستخدم لتقسيم مهام الوكيل"
+description_ms: "Ejen AI untuk membahagikan tugas ejen"
+description_vi: "Tác nhân AI để phân chia tác vụ tác nhân"
 
 ---
 

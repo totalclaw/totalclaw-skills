@@ -1,6 +1,10 @@
 ---
 name: turing-pyramid
 description: 人工智能代理的动机和行动系统。 10 种需要图灵表达式张力、具有证据验证的执行门、自发层、跨会话的连续性以及崩溃弹性看门狗。
+description_en: "Motivation and action systems for artificial intelligence agents. 10 requiring Turing expression tensions, execution gates with evidence verification, spontaneous layers, continuity across Session, and crash-resilient watchdogs."
+description_ar: "نظم التحفيز والعمل لعملاء الذكاء الاصطناعي. 10 تتطلب توترات تعبير تورينج، وبوابات التنفيذ مع التحقق من الأدلة، والطبقات التلقائية، والاستمرارية عبر جلسة، وهيئات المراقبة المقاومة للتحطم."
+description_ms: "Sistem motivasi dan tindakan untuk ejen AI. 10 jenis keperluan dengan ketegangan ekspresi Turing, gerbang pelaksanaan dengan pengesahan bukti, lapisan spontan, kesinambungan merentas Sesi dan pengawas ketahanan ranap."
+description_vi: "Hệ thống động lực và hành động của tác nhân AI. 10 loại căng thẳng biểu thức Turing cần thiết, cổng thực thi có xác minh bằng chứng, lớp tự phát, tính liên tục qua Phiên và giám sát khả năng phục hồi khi sụp đổ."
 metadata:
   clawdbot:
     emoji: "🔺"

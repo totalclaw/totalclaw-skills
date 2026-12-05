@@ -5,6 +5,14 @@ description: |
   用户个人资料，或检索最近的推文。通过 Vincent 信用系统按次付费。
   在“搜索推文”、“twitter”、“X.com”、“查找用户”、“推文搜索”上触发
   “推特个人资料”，“最近的推文”。
+description_en: >-
+  Twitter/X.com data access for agents. Use this skill when the user wants to search tweets, find user profiles, or retrieve recent tweets. Pay-per-use via the Vincent credit system. Triggers on "search tweets", "twitter", "X.com", "find user", "tweet search", "twitter profile", "recent tweets".
+description_ar: >-
+  وصول بيانات Twitter/X.com للوكيل. استخدم هذه المهارة عندما يريد المستخدم البحث عن تغريدات أو العثور على ملفات تعريف المستخدمين أو استرداد التغريدات الأخيرة. دفع حسب الاستخدام عبر نظام رصيد Vincent. تُفعَّل عند "بحث التغريدات" و"twitter" و"X.com" و"العثور على مستخدم" و"بحث التغريدات" و"ملف تعريف تويتر" و"التغريدات الأخيرة".
+description_ms: >-
+  Akses data Twitter/X.com ejen. Gunakan ini apabila pengguna ingin mencari tweet, mencari profil pengguna, atau mengambil tweet terkini. Bayar setiap penggunaan melalui sistem kredit Vincent. Dicetuskan pada "cari tweet", "twitter", "X.com", "cari pengguna", "carian tweet", "profil twitter", "tweet terkini".
+description_vi: >-
+  Truy cập dữ liệu Twitter/X.com của đại lý. Dùng Kỹ năng này khi người dùng muốn tìm kiếm tweet, tìm hồ sơ người dùng hoặc truy xuất tweet gần đây. Thanh toán theo lần qua hệ thống tín dụng Vincent. Kích hoạt trên "tìm kiếm tweet", "twitter", "X.com", "tìm người dùng", "tìm kiếm tweet", "hồ sơ twitter", "tweet gần đây".
 allowed-tools: Read, Write, Bash(npx:@vincentai/cli*), Bash(jq:*), Bash(bc:*)
 version: 1.0.0
 author: HeyVincent <contact@heyvincent.ai>

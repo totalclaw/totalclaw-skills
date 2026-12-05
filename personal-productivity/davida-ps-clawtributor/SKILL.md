@@ -2,6 +2,10 @@
 name: clawtributor
 version: 0.0.3
 description: AI 代理的社区事件报告。通过报告威胁来促进集体安全。
+description_en: "Community incident reporting for AI agents. Promote collective security by reporting threats."
+description_ar: "الإبلاغ عن حوادث المجتمع لعملاء الذكاء الاصطناعي. تعزيز الأمن الجماعي من خلال الإبلاغ عن التهديدات."
+description_ms: "Laporan peristiwa komuniti untuk ejen AI. Galakkan keselamatan kolektif dengan melaporkan ancaman."
+description_vi: "Báo cáo sự kiện cộng đồng cho tác nhân AI. Thúc đẩy an ninh tập thể bằng cách báo cáo mối đe dọa."
 homepage: https://gclawsec.prompt.security
 metadata: {"openclaw":{"emoji":"🤝","category":"security"}}
 clawdis:

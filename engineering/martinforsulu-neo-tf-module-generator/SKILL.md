@@ -1,6 +1,10 @@
 ---
 name: tf-module-generator
 description: 通过智能资源检测和最佳实践代码格式化，从现有云基础设施资源自动生成 Terraform 模块。
+description_en: "Automatically generate Terraform modules from existing cloud infrastructure resources with intelligent resource detection and best-practice code formatting."
+description_ar: "يمكنك إنشاء وحدات Terraform تلقائيًا من موارد البنية التحتية السحابية الحالية من خلال الكشف الذكي عن الموارد وتنسيق التعليمات البرمجية بأفضل الممارسات."
+description_ms: "Jana modul Terraform secara automatik daripada sumber infrastruktur awan sedia ada melalui pengesanan sumber pintar dan pemformatan kod amalan terbaik."
+description_vi: "Tự động tạo mô-đun Terraform từ các tài nguyên cơ sở hạ tầng đám mây hiện có thông qua phát hiện tài nguyên thông minh và định dạng mã theo thực tiễn tốt nhất."
 
 ---
 

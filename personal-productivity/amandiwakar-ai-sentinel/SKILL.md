@@ -1,6 +1,10 @@
 ---
 name: ai-sentinel
 description: 对 OpenClaw 代理进行即时注入检测和安全扫描。通过 OpenClaw CLI 安装 ai-sentinel 插件，配置插件设置，并通过仪表板报告提供本地（社区）或远程（专业版）分类。所有配置更改都需要用户明确确认。
+description_en: "Instant injection detection and security scanning for OpenClaw agents. Install the ai-sentinel plugin via OpenClaw CLI, configure plugin settings, and get local (community) or remote (pro) classification with dashboard reports. All configuration changes require explicit user confirmation."
+description_ar: "كشف حقن الأوامر والفحص الأمني لوكيل OpenClaw. ثبّت إضافة ai-sentinel عبر OpenClaw CLI، واضبط إعدادات الإضافة، وقدّم تصنيفًا محليًا (المجتمع) أو عن بُعد (الاحترافي) عبر تقارير لوحة المعلومات. جميع تغييرات الإعدادات تتطلب تأكيدًا صريحًا من المستخدم."
+description_ms: "Pengesanan suntikan segera dan imbasan keselamatan untuk ejen OpenClaw. Pasang pemalam ai-sentinel melalui OpenClaw CLI, konfigurasikan Tetapan pemalam, dan laporkan pengelasan setempat (komuniti) atau jauh (pro) melalui papan pemuka. Semua perubahan konfigurasi memerlukan pengesahan jelas daripada pengguna."
+description_vi: "Phát hiện prompt injection và quét bảo mật cho agent OpenClaw. Cài đặt plugin ai-sentinel qua OpenClaw CLI, cấu hình Cài đặt plugin và báo cáo phân loại cục bộ (cộng đồng) hoặc từ xa (chuyên nghiệp) qua bảng điều khiển. Mọi thay đổi cấu hình đều cần người dùng xác nhận rõ ràng."
 user-invocable: true
 homepage: https://zetro.ai
 disable-model-invocation: true

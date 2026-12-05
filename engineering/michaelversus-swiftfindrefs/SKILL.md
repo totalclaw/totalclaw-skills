@@ -1,6 +1,14 @@
 ---
 name: swiftfindrefs
 description: 使用 swiftfindrefs (IndexStoreDB) 列出引用符号的每个 Swift 源文件。 “查找引用”、“修复缺失的导入”和跨模块重构是必需的。不要用 grep/rg 或 IDE 搜索替换。
+description_en: >-
+  Use swiftfindrefs (IndexStoreDB) to list each Swift source file that references a symbol. "Find references", "Fix missing imports" and cross-module refactoring are required. Don't use grep/rg or IDE search and replace.
+description_ar: >-
+  استخدم Swiftfindrefs (IndexStoreDB) لسرد كل ملف مصدر Swift يشير إلى رمز. مطلوب "البحث عن المراجع" و"إصلاح الواردات المفقودة" وإعادة البناء عبر الوحدات النمطية. لا تستخدم بحث واستبدال grep/rg أو IDE.
+description_ms: >-
+  Gunakan swiftfindrefs (IndexStoreDB) untuk menyenaraikan setiap fail sumber Swift yang merujuk simbol. "Cari rujukan", "baiki import yang hilang" dan pemfaktoran semula merentas modul diperlukan. Jangan gantikan dengan carian grep/rg atau IDE.
+description_vi: >-
+  Liệt kê mọi tệp nguồn Swift tham chiếu đến một ký hiệu bằng swiftfindrefs (IndexStoreDB). Bắt buộc cho "tìm tham chiếu", "sửa import bị thiếu" và tái cấu trúc xuyên module. Không thay thế bằng grep/rg hoặc tìm kiếm trong IDE.
 
 ---
 

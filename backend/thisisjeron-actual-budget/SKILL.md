@@ -1,6 +1,10 @@
 ---
 name: actual-budget
 description: 通过官方实际预算 Node.js API 查询和管理个人财务。用于预算查询、交易导入/导出、账户管理、分类、规则、计划以及与自托管实际预算实例的银行同步。
+description_en: "Check and manage your personal finances with the official Actual Budget Node.js API. Used for budget queries, transaction import/export, account management, classification, rules, scheduling, and bank synchronization with a self-hosted Real Budget instance."
+description_ar: "تحقق من شؤونك المالية الشخصية وقم بإدارتها باستخدام الميزانية الفعلية الرسمية Node.js API. يُستخدم لاستعلامات الميزانية، واستيراد/تصدير المعاملات، وإدارة الحساب، والتصنيف، والقواعد، والجدولة، والمزامنة المصرفية مع مثيل Real Budget مستضاف ذاتيًا."
+description_ms: "Siasat dan urus kewangan peribadi melalui API belanjawan sebenar rasmi Node.js. Untuk pertanyaan belanjawan, import/eksport transaksi, pengurusan akaun, pengelasan, peraturan, perancangan dan penyegerakan bank dengan instans belanjawan sebenar yang dihoskan sendiri."
+description_vi: "Truy vấn và quản lý tài chính cá nhân thông qua Node.js ngân sách thực tế chính thức API. Dùng cho truy vấn ngân sách, nhập/xuất giao dịch, quản lý tài khoản, phân loại, quy tắc, kế hoạch và đồng bộ ngân hàng với phiên bản ngân sách thực tế tự lưu trữ."
 
 ---
 

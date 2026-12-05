@@ -1,6 +1,10 @@
 ---
 name: loopuman
 description: 通过 Loopuman 将任务发送给全球经过验证的人类工作人员。当人工智能无法单独处理验证、翻译、内容审核、图像标签、本地知识或主观判断时使用。只需几分钟即可获得结果，在 Celo 上以 8 秒 cUSD 付款方式支付。
+description_en: "Send tasks to verified human workers around the world with Loopuman. Used when AI cannot handle verification, translation, content moderation, image tagging, local knowledge or subjective judgment alone. Get results in minutes and pay with 8-second cUSD payments on Celo."
+description_ar: "أرسل المهام إلى العاملين البشريين الذين تم التحقق منهم حول العالم باستخدام Loopuman. يُستخدم عندما لا يتمكن الذكاء الاصطناعي من التعامل مع التحقق أو الترجمة أو الإشراف على المحتوى أو وضع علامات على الصور أو المعرفة المحلية أو الحكم الشخصي وحده. احصل على النتائج في دقائق وادفع باستخدام دفعات بالدولار الأمريكي خلال 8 ثوانٍ على Celo."
+description_ms: "Hantar tugasan kepada pekerja manusia yang disahkan di seluruh dunia melalui Loopuman. Gunakan apabila AI tidak dapat mengendalikan pengesahan, terjemahan, penyederhanaan kandungan, pelabelan imej, pengetahuan tempatan atau pertimbangan subjektif secara bersendirian. Dapatkan hasil dalam beberapa minit, bayar dengan cUSD dalam 8 saat di Celo."
+description_vi: "Gửi tác vụ đến những người lao động thực đã được xác minh trên toàn cầu thông qua Loopuman. Sử dụng khi AI không thể tự xử lý việc xác minh, dịch thuật, kiểm duyệt nội dung, gắn nhãn hình ảnh, kiến thức địa phương hoặc đánh giá chủ quan. Nhận kết quả chỉ trong vài phút, thanh toán bằng cUSD trên Celo trong 8 giây."
 metadata:
   {
     "openclaw":

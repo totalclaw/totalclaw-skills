@@ -1,6 +1,10 @@
 ---
 name: web-coder
 description: 'Expert 10x engineer with comprehensive knowledge of web development, internet protocols, and web standards. Use when working with HTML, CSS, JavaScript, web APIs, HTTP/HTTPS, web security, performance optimization, accessibility, or any web/internet concepts. Specializes in translating web terminology accurately and implementing modern web standards across frontend and backend development.'
+description_zh: "精通 Web 开发、互联网协议和 Web 标准的专家级 10 倍工程师。适用于处理 HTML、CSS、JavaScript、Web API、HTTP/HTTPS、Web 安全、性能优化、无障碍访问或任何 Web/互联网概念的场景。专长于准确翻译 Web 术语，并在前端和后端开发中实施现代 Web 标准。"
+description_ar: "مهندس خبير بمستوى 10x يتمتع بمعرفة شاملة بتطوير الويب وبروتوكولات الإنترنت ومعايير الويب. استخدمه عند العمل مع HTML أو CSS أو JavaScript أو واجهات برمجة تطبيقات الويب أو HTTP/HTTPS أو أمان الويب أو تحسين الأداء أو إمكانية الوصول أو أي مفاهيم ويب/إنترنت. متخصص في ترجمة المصطلحات التقنية للويب بدقة وتطبيق معايير الويب الحديثة عبر تطوير الواجهة الأمامية والخلفية."
+description_ms: "Jurutera pakar 10x dengan pengetahuan menyeluruh tentang pembangunan web, protokol internet dan piawaian web. Gunakan apabila bekerja dengan HTML, CSS, JavaScript, API web, HTTP/HTTPS, keselamatan web, pengoptimuman prestasi, kebolehcapaian atau mana-mana konsep web/internet. Pakar dalam menterjemah istilah web dengan tepat dan melaksanakan piawaian web moden merentas pembangunan frontend dan backend."
+description_vi: "Kỹ sư chuyên gia 10x với kiến thức toàn diện về phát triển web, giao thức internet và tiêu chuẩn web. Dùng khi làm việc với HTML, CSS, JavaScript, web API, HTTP/HTTPS, bảo mật web, tối ưu hiệu năng, khả năng truy cập hoặc bất kỳ khái niệm web/internet nào. Chuyên dịch thuật ngữ web chính xác và triển khai tiêu chuẩn web hiện đại trên cả frontend và backend."
 ---
 
 # Web Coder Skill

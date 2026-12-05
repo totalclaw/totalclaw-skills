@@ -1,6 +1,10 @@
 ---
 name: peaq-robotics
 description: OpenClaw 的核心 peq-robotics-ros2 运行时。启动/停止 ROS 2 节点并调用 DID、存储和访问控制服务。当请求涉及运行现有的 Peak ROS2 工作区（而不是安装/构建或发送资金）时使用。
+description_en: "OpenClaw The core peq-robotics-ros2 runtime. Start/stop ROS 2 nodes and invoke DID, storage and access control services. Used when the request involves running an existing Peak ROS2 Workspace (as opposed to installing/building or sending funds)."
+description_ar: "OpenClaw وقت التشغيل الأساسي peq-robotics-ros2. بدء/إيقاف عقد ROS 2 واستدعاء DID وخدمات التخزين والتحكم في الوصول. يُستخدم عندما يتضمن الطلب تشغيل Peak ROS2 موجود مساحة العمل (بدلاً من تثبيت/بناء أو إرسال الأموال)."
+description_ms: "Runtime peq-robotics-ros2 teras OpenClaw. Mulakan/hentikan nod ROS 2 dan panggil perkhidmatan DID, storan dan kawalan akses. Gunakan apabila permintaan melibatkan menjalankan Peak ROS2 Ruang Kerja sedia ada (bukan memasang/membina atau menghantar dana)."
+description_vi: "Runtime peq-robotics-ros2 cốt lõi của OpenClaw. Khởi động/dừng các nút ROS 2 và gọi các dịch vụ DID, lưu trữ và kiểm soát truy cập. Dùng khi yêu cầu liên quan đến việc chạy Không gian làm việc Peak ROS2 hiện có (không phải cài đặt/xây dựng hoặc gửi tiền)."
 metadata: {"openclaw":{"emoji":"robot","requires":{"bins":["ros2","python3"],"env":["PEAQ_ROS2_ROOT"]}}}
 ---
 

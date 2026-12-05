@@ -1,6 +1,13 @@
 ---
 name: gotify
 description: 当长时间运行的任务完成或发生重要事件时，通过 Gotify 发送推送通知。当用户要求“发送 Gotify 通知”、“完成时通知我”、“推送通知”、“通过 Gotify 提醒我”或想要收到任务完成通知时使用。
+description_en: >-
+  Send push notifications with Gotify when long-running tasks complete or important events occur. Used when the user asks for "Send Gotify notification", "Notify me when completed", "Push notification", "Remind me with Gotify" or wants to be notified of task completion.
+description_ar: >-
+  أرسل إشعارات الدفع باستخدام Gotify عند اكتمال المهام طويلة الأمد أو حدوث أحداث مهمة. يُستخدم عندما يطلب المستخدم "إرسال إشعار Gotify" أو "إعلامي عند الانتهاء" أو "دفع الإشعار" أو "ذكّرني بـ Gotify" أو يريد أن يتم إعلامي بإكمال المهمة.
+description_ms: "Hantar pemberitahuan tolak melalui Gotify apabila tugas jangka panjang selesai atau peristiwa penting berlaku. Digunakan apabila pengguna meminta 'hantar pemberitahuan Gotify', 'beritahu saya apabila selesai', 'pemberitahuan tolak', 'ingatkan saya melalui Gotify' atau mahu menerima pemberitahuan penyiapan tugas."
+description_vi: >-
+  Gửi thông báo đẩy qua Gotify khi tác vụ chạy lâu hoàn thành hoặc có sự kiện quan trọng. Dùng khi người dùng yêu cầu "gửi thông báo Gotify", "thông báo cho tôi khi xong", "thông báo đẩy", "nhắc tôi qua Gotify" hoặc muốn nhận thông báo hoàn thành tác vụ.
 version: 1.0.1
 metadata:
   clawdbot:

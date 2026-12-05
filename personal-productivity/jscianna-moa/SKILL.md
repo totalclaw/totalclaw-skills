@@ -1,6 +1,10 @@
 ---
 name: moa
 description: 混合代理：让 3 个前沿模型进行争论，然后将他们的最佳见解综合成一个更好的答案。 ~$0.03/查询。
+description_en: "Hybrid Agent: Let 3 cutting-edge models debate, then synthesize their best insights into a better answer. ~$0.03/query."
+description_ar: "الوكيل الهجين: اسمح لثلاثة نماذج متطورة بالمناقشة، ثم قم بتجميع أفضل أفكارهم للحصول على إجابة أفضل. ~0.03 دولار/استعلام."
+description_ms: "Ejen hibrid: biarkan 3 model terkemuka berdebat, kemudian gabungkan pandangan terbaik mereka menjadi jawapan yang lebih baik. ~$0.03/pertanyaan."
+description_vi: "Tác nhân hỗn hợp: để 3 mô hình tiên tiến tranh luận, sau đó tổng hợp những hiểu biết tốt nhất của chúng thành một câu trả lời tốt hơn. ~$0.03/truy vấn."
 author: John Scianna (@Scianna)
 version: 1.2.0
 requires:

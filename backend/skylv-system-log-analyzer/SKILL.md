@@ -3,6 +3,10 @@ name: skylv-log-analyzer
 slug: skylv-log-analyzer
 version: 1.0.0
 description: 解析并总结日志文件。从服务器日志和调试输出中提取错误、警告、模式和见解。触发器：分析日志、解析日志文件、错误摘要、日志分析、调试日志。
+description_en: "Parse and summarize log files. Extract errors, warnings, patterns, and insights from server logs and debug output. Triggers: analyze logs, parse log files, error summaries, log analysis, debug logs."
+description_ar: "تحليل وتلخيص ملفات السجل. استخراج الأخطاء والتحذيرات والأنماط والرؤى من سجلات الخادم ومخرجات التصحيح. المشغلات: تحليل السجلات، وتحليل ملفات السجل، وملخصات الأخطاء، وتحليل السجل، وسجلات التصحيح."
+description_ms: "Huraikan dan ringkaskan fail log. Ekstrak ralat, amaran, corak dan pandangan daripada log pelayan dan output nyahpepijat. Pencetus: analisis log, huraikan fail log, ringkasan ralat, analisis log, log nyahpepijat."
+description_vi: "Phân tích và tóm tắt tệp nhật ký. Trích xuất lỗi, cảnh báo, mẫu và thông tin chi tiết từ nhật ký máy chủ và đầu ra gỡ lỗi. Kích hoạt: phân tích nhật ký, phân tích tệp nhật ký, tóm tắt lỗi, phân tích nhật ký, nhật ký gỡ lỗi."
 author: SKY-lv
 license: MIT
 tags: [logs, debugging, analysis, monitoring]

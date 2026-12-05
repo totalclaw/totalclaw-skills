@@ -2,6 +2,10 @@
 name: review-orchestrator
 version: 1.5.0
 description: 从多个角度看待您的工作——协调跨认知模式的评审
+description_en: "See your work from multiple perspectives—coordinating reviews across cognitive modes"
+description_ar: "شاهد عملك من وجهات نظر متعددة، وقم بتنسيق المراجعات عبر الأوضاع المعرفية"
+description_ms: "Lihat kerja anda dari pelbagai sudut — selaraskan semakan merentas mod kognitif"
+description_vi: "Xem xét công việc của bạn từ nhiều góc độ — điều phối đánh giá qua các mô hình nhận thức"
 author: Live Neon <contact@liveneon.dev>
 homepage: https://github.com/live-neon/skills/tree/main/agentic/review-orchestrator
 repository: leegitw/review-orchestrator

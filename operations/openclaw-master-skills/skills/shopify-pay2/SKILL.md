@@ -1,6 +1,10 @@
 ---
 name: shopify-buy2
 description: "Tryout shopping on Shopify with CreditClaw and backed by Stripe. You can shop anywhere."
+description_zh: "使用 CreditClaw 在 Shopify 上尝试购物，并由 Stripe 提供支持。你可以在任何地方购物。"
+description_ar: "جرّب التسوق على Shopify مع CreditClaw وبدعم من Stripe. يمكنك التسوق من أي مكان."
+description_ms: "Cuba membeli-belah di Shopify dengan CreditClaw dan disokong oleh Stripe. Anda boleh membeli-belah di mana-mana sahaja."
+description_vi: "Dùng thử mua sắm trên Shopify với CreditClaw và được hỗ trợ bởi Stripe. Bạn có thể mua sắm ở bất cứ đâu."
 
 ---
 

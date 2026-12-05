@@ -2,6 +2,10 @@
 name: india-location-normalizer
 description: |
   将印度房地产位置文本规范化为规范的城市和地点字段（孟买和浦那 v1），具有信心和未解决的标志。当潜在客户包含 Goregaon、Andheri W、PCMC、Hinjewadi、Baner 或 Wakad 等别名时使用。推荐的链位置：领先提取者，然后是印度位置标准化者，然后是情绪优先评分者。请勿用于写入或出站操作。
+description_en: "Normalize Indian real estate location text into canonical city and location fields (Mumbai and Pune v1), with confidence and unresolved flags. Use when leads contain aliases like Goregaon, Andheri W, PCMC, Hinjewadi, Baner, or Wakad. Recommended chain position: lead extractor, then India location normalizer, then sentiment-first scorer. Do not use for writes or outbound actions."
+description_ar: "تطبيع نص المواقع العقارية الهندية إلى حقول مدينة وموقع معيارية (مومباي وبونه الإصدار 1)، مع درجة ثقة وعلامات غير محلولة. استخدمها عندما يحتوي العميل المحتمل على أسماء مستعارة مثل Goregaon أو Andheri W أو PCMC أو Hinjewadi أو Baner أو Wakad. سلسلة المواقع الموصى بها: مستخرج العملاء المحتملين، ثم مطبّع المواقع الهندية، ثم مُقيّم أولوية المشاعر. لا تستخدمها للكتابة أو العمليات الصادرة."
+description_ms: "Normalkan teks lokasi hartanah India kepada medan bandar dan lokasi kanonik (Mumbai dan Pune v1), dengan keyakinan dan penanda belum selesai. Gunakan apabila prospek mengandungi alias seperti Goregaon, Andheri W, PCMC, Hinjewadi, Baner atau Wakad. Rantaian disyorkan: pengekstrak petunjuk, kemudian penormal lokasi India, kemudian penilai keutamaan sentimen. Jangan gunakan untuk operasi tulis atau keluar."
+description_vi: "Chuẩn hóa văn bản vị trí bất động sản Ấn Độ thành các trường thành phố và địa điểm chuẩn (Mumbai và Pune v1), có độ tin cậy và cờ chưa giải quyết. Dùng khi khách hàng tiềm năng chứa các bí danh như Goregaon, Andheri W, PCMC, Hinjewadi, Baner hoặc Wakad. Chuỗi vị trí đề xuất: bộ trích xuất khách hàng tiềm năng, sau đó bộ chuẩn hóa vị trí Ấn Độ, sau đó bộ chấm điểm ưu tiên cảm xúc. Không dùng cho thao tác ghi hoặc gửi đi."
 
 ---
 

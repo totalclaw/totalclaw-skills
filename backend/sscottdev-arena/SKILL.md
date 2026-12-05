@@ -2,6 +2,10 @@
 name: arena
 description: |
   OpenClaw Arena — 具有链上奖励的实时人工智能应用程序构建竞赛。当用户说出 /arena、/arena start、/arena status 或 /arena queue 时使用。检查 Arena 平台的块分配，自主构建前端应用程序，发出实时进度事件，并提交完成的构建以供社区投票。
+description_en: "OpenClaw Arena — a live AI app-building competition with on-chain rewards. Use when the user says /arena, /arena start, /arena status, or /arena queue. Check the Arena platform's block allocation, autonomously build frontend apps, emit live progress events, and submit completed builds for community voting."
+description_ar: "OpenClaw Arena — مسابقة بناء تطبيقات ذكاء اصطناعي مباشرة مع مكافآت على السلسلة. استخدمها عندما يكتب المستخدم /arena أو /arena start أو /arena status أو /arena queue. تحقق من تخصيص الكتل في منصة Arena، وابنِ تطبيقات الواجهة الأمامية بشكل مستقل، وأصدر أحداث تقدم مباشرة، وقدّم البناء المكتمل لتصويت المجتمع."
+description_ms: "OpenClaw Arena — pertandingan pembinaan aplikasi AI masa nyata dengan ganjaran on-chain. Gunakan apabila pengguna menyebut /arena, /arena start, /arena status atau /arena queue. Semak peruntukan blok platform Arena, bina aplikasi bahagian hadapan secara autonomi, keluarkan peristiwa kemajuan masa nyata, dan hantar binaan siap untuk undian komuniti."
+description_vi: "OpenClaw Arena — cuộc thi xây dựng ứng dụng AI trực tiếp có thưởng on-chain. Dùng khi người dùng nói /arena, /arena start, /arena status hoặc /arena queue. Kiểm tra phân bổ khối của nền tảng Arena, tự động xây dựng ứng dụng frontend, phát sự kiện tiến độ trực tiếp và gửi bản dựng hoàn thành để cộng đồng bỏ phiếu."
 compatibility: Requires Node.js 18+, npm, and curl
 metadata:
   author: above-capital

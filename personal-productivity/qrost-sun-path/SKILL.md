@@ -2,6 +2,10 @@
 name: sun-path
 version: 1.4.1
 description: 生成太阳路径图、计算太阳位置、执行建筑阴影分析并分析热舒适度。
+description_en: "Generate sun path maps, calculate sun position, perform building shadow analysis and analyze thermal comfort."
+description_ar: "إنشاء خرائط لمسار الشمس، وحساب موضع الشمس، وإجراء تحليل ظل المبنى، وتحليل الراحة الحرارية."
+description_ms: "Jana rajah laluan matahari, kira kedudukan matahari, jalankan analisis bayang-bayang bangunan dan analisis keselesaan terma."
+description_vi: "Tạo biểu đồ đường đi của mặt trời, tính vị trí mặt trời, thực hiện phân tích bóng đổ kiến trúc và phân tích tiện nghi nhiệt."
 author: qrost
 permissions:
   - shell:exec

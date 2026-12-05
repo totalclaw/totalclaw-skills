@@ -1,6 +1,10 @@
 ---
 name: vitepress
 description: VitePress 静态站点生成器由 Vite 和 Vue 提供支持。在构建文档站点、配置主题或使用 Vue 组件编写 Markdown 时使用。
+description_en: "The VitePress static site generator is powered by Vite and Vue. Used when building a documentation site, configuring themes, or writing Markdown using the Vue component."
+description_ar: "يتم تشغيل منشئ الموقع الثابت VitePress بواسطة Vite وVue. يُستخدم عند إنشاء موقع توثيق، أو تكوين السمات، أو كتابة Markdown باستخدام المكون Vue."
+description_ms: "Penjana laman statik VitePress dikuasakan oleh Vite dan Vue. Gunakan semasa membina laman dokumentasi, mengkonfigurasi tema atau menulis Markdown dengan komponen Vue."
+description_vi: "Trình tạo trang tĩnh VitePress được hỗ trợ bởi Vite và Vue. Dùng khi xây dựng trang tài liệu, cấu hình theme hoặc viết Markdown bằng component Vue."
 metadata:
   author: Anthony Fu
   version: "2026.1.28"

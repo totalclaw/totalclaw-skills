@@ -2,6 +2,10 @@
 name: clonev
 description: |
   使用 Coqui XTTS v2 克隆任何语音并生成语音。超级简单 - 提供语音样本（6-30 秒 WAV）和文本，获取克隆语音音频。支持 14 种以上语言。当用户想要 (1) 克隆自己的声音或其他人的声音，(2) 生成听起来像特定人的语音，(3) 创建个性化语音消息，(4) 多语言语音克隆（使用克隆的语音讲任何语言）时使用。
+description_en: "Clone any voice and generate speech with Coqui XTTS v2. Super simple—provide a voice sample (6-30 second WAV) and text, get cloned voice audio. Supports 14+ languages. Use when the user wants to (1) clone their own voice or someone else's voice, (2) generate speech that sounds like a specific person, (3) create personalized voice messages, (4) do multilingual voice cloning (speak any language with a cloned voice)."
+description_ar: "استخدم Coqui XTTS v2 لاستنساخ أي صوت وتوليد الكلام. بسيط للغاية — قدّم عينة صوتية (WAV من 6-30 ثانية) ونصًا، واحصل على صوت مستنسخ. يدعم أكثر من 14 لغة. استخدمه عندما يريد المستخدم (1) استنساخ صوته أو صوت شخص آخر، (2) توليد كلام يبدو كشخص محدد، (3) إنشاء رسائل صوتية مخصصة، (4) استنساخ صوتي متعدد اللغات (التحدث بأي لغة بصوت مستنسخ)."
+description_ms: "Klon mana-mana suara dan hasilkan pertuturan dengan Coqui XTTS v2. Sangat mudah - berikan sampel suara (WAV 6-30 saat) dan teks, dapatkan audio suara klon. Menyokong lebih 14 bahasa. Gunakan apabila pengguna ingin (1) mengklon suara sendiri atau orang lain, (2) menghasilkan pertuturan yang kedengaran seperti orang tertentu, (3) mencipta mesej suara peribadi, (4) pengklonan suara berbilang bahasa (bercakap dalam mana-mana bahasa menggunakan suara klon)."
+description_vi: "Nhân bản bất kỳ giọng nói nào và tạo âm thanh giọng nói bằng Coqui XTTS v2. Cực kỳ đơn giản - cung cấp mẫu giọng nói (WAV 6-30 giây) và văn bản, nhận âm thanh giọng nói đã nhân bản. Hỗ trợ hơn 14 ngôn ngữ. Dùng khi người dùng muốn (1) nhân bản giọng của chính họ hoặc của người khác, (2) tạo giọng nói nghe như một người cụ thể, (3) tạo tin nhắn thoại cá nhân hóa, (4) nhân bản giọng nói đa ngôn ngữ (nói bất kỳ ngôn ngữ nào bằng giọng đã nhân bản)."
 
 ---
 

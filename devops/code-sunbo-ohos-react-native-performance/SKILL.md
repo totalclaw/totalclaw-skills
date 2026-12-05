@@ -2,6 +2,10 @@
 name: ohos-react-native-performance
 description: |
   OpenHarmony React Native 性能静态检查和优化。基于 ohos_react_native 性能文档。在编写或审查 React Native for OpenHarmony 代码、bundle-harmony、生命周期或 TurboModule 时使用。适用于 RNAbility、Hermes 字节码、React 渲染优化。
+description_en: "OpenHarmony React Native performance static checks and optimization. Based on the ohos_react_native performance docs. Use when writing or reviewing React Native for OpenHarmony code, bundle-harmony, lifecycle, or TurboModule. Applies to RNAbility, Hermes bytecode, and React rendering optimization."
+description_ar: "فحص وتحسين أداء React Native على OpenHarmony بشكل ثابت. استنادًا إلى وثائق أداء ohos_react_native. استخدمه عند كتابة أو مراجعة شيفرة React Native for OpenHarmony، أو bundle-harmony، أو دورة الحياة، أو TurboModule. ينطبق على RNAbility، وHermes bytecode، وتحسين عرض React."
+description_ms: "Pemeriksaan statik dan pengoptimuman prestasi OpenHarmony React Native. Berdasarkan dokumentasi prestasi ohos_react_native. Digunakan semasa menulis atau menyemak kod React Native for OpenHarmony, bundle-harmony, kitaran hayat atau TurboModule. Sesuai untuk RNAbility, bait kod Hermes, pengoptimuman render React."
+description_vi: "Kiểm tra tĩnh và tối ưu hiệu năng OpenHarmony React Native. Dựa trên tài liệu hiệu năng ohos_react_native. Dùng khi viết hoặc xem xét mã React Native cho OpenHarmony, bundle-harmony, vòng đời hoặc TurboModule. Áp dụng cho RNAbility, bytecode Hermes, tối ưu kết xuất React."
 license: MIT
 metadata:
   author: OpenHarmony-SIG / homecheck

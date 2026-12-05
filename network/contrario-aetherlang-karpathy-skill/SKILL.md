@@ -6,6 +6,10 @@ description: |
   并行）通过托管的 AetherLang API（位于 api.neurodoc.app）。这项技能将让你
   查询并将代码流向 API 并返回结果。没有本地代码执行。
   没有运行时修改。无需任何凭据。
+description_en: "API connector for AetherLang Omega — executes 10 Karpathy-inspired agent node types (plan, code_interpreter, critique, router, integrate, memory, tool, loop, transform, parallel) via the hosted AetherLang API (at api.neurodoc.app). This skill lets you query and stream code to API and return results. No local code execution. No runtime modification. No credentials required."
+description_ar: "موصل API لـ AetherLang Omega — ينفّذ 10 أنواع من عُقد الوكلاء المستوحاة من Karpathy (التخطيط، code_interpreter، النقد، الموجّه، التكامل، الذاكرة، الأدوات، الحلقة، التحويل، التوازي) عبر AetherLang API المُستضاف (على api.neurodoc.app). تتيح لك هذه المهارة الاستعلام عن الشيفرة وتدفّقها إلى API وإرجاع النتائج. لا تنفيذ محلي للشيفرة. لا تعديل وقت التشغيل. لا حاجة إلى أي بيانات اعتماد."
+description_ms: "Penyambung API AetherLang Omega — laksanakan 10 jenis nod ejen berinspirasikan Karpathy (plan, code_interpreter, critique, router, integrate, memory, tool, loop, transform, parallel) melalui AetherLang API yang dihoskan (di api.neurodoc.app). Kemahiran ini membolehkan anda menanyakan dan menstrim kod ke API serta mengembalikan hasil. Tiada pelaksanaan kod setempat. Tiada pengubahsuaian masa jalan. Tiada kelayakan diperlukan."
+description_vi: "Trình kết nối API của AetherLang Omega — thực thi 10 loại nút tác nhân lấy cảm hứng từ Karpathy (plan, code_interpreter, critique, router, integrate, memory, tool, loop, transform, parallel) thông qua AetherLang API được lưu trữ (tại api.neurodoc.app). Kỹ năng này cho phép bạn truy vấn và truyền mã đến API và trả về kết quả. Không thực thi mã cục bộ. Không sửa đổi thời gian chạy. Không cần bất kỳ thông tin xác thực nào."
 version: 1.0.3
 author: contrario
 homepage: https://clawhub.ai/contrario

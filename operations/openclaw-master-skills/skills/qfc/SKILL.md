@@ -1,6 +1,10 @@
 ---
 name: qfc-openclaw-skill
 description: QFC blockchain interaction — wallet, faucet, chain queries, staking, epoch & finality, AI inference
+description_zh: "QFC 区块链交互——钱包、水龙头、链上查询、质押、epoch 与最终性、AI 推理"
+description_ar: "تفاعل سلسلة كتل QFC — المحفظة والصنابير واستعلامات السلسلة والتخزين وepoch والنهائية واستدلال الذكاء الاصطناعي"
+description_ms: "Interaksi blok rantai QFC — dompet, faucet, pertanyaan rantai, staking, epoch & finaliti, inferens AI"
+description_vi: "Tương tác blockchain QFC — ví, faucet, truy vấn chuỗi, staking, epoch & finality, suy luận AI"
 homepage: https://github.com/qfc-network/qfc-openclaw-skill
 license: MIT
 metadata: {"openclaw":{"requires":{"bins":["node"]}}}

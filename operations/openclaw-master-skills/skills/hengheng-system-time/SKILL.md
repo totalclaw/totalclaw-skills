@@ -2,6 +2,10 @@
 name: system-time
 version: 1.0.0
 description: Get accurate system time in various formats and timezones. Use when the user needs to know the current time, date, timestamp, or wants to convert between timezones. Supports ISO 8601, Unix timestamp, human-readable formats, and timezone conversions.
+description_zh: "以多种格式和时区获取准确的系统时间。当用户需要知道当前时间、日期、时间戳，或想在时区之间转换时使用。支持 ISO 8601、Unix 时间戳、人类可读格式和时区转换。"
+description_ar: "الحصول على وقت النظام الدقيق بتنسيقات ومناطق زمنية متنوعة. استخدمها عندما يحتاج المستخدم إلى معرفة الوقت الحالي أو التاريخ أو الطابع الزمني أو يرغب في التحويل بين المناطق الزمنية. تدعم ISO 8601 والطابع الزمني Unix والتنسيقات المقروءة بشريًا وتحويلات المناطق الزمنية."
+description_ms: "Dapatkan masa sistem yang tepat dalam pelbagai format dan zon waktu. Gunakan apabila pengguna perlu mengetahui masa semasa, tarikh, cap masa, atau ingin menukar antara zon waktu. Menyokong ISO 8601, cap masa Unix, format boleh dibaca manusia, dan penukaran zon waktu."
+description_vi: "Lấy thời gian hệ thống chính xác ở nhiều định dạng và múi giờ. Dùng khi người dùng cần biết thời gian, ngày, dấu thời gian hiện tại hoặc muốn chuyển đổi giữa các múi giờ. Hỗ trợ ISO 8601, dấu thời gian Unix, định dạng dễ đọc và chuyển đổi múi giờ."
 ---
 
 # System Time

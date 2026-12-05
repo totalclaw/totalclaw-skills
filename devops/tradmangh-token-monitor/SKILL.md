@@ -2,6 +2,14 @@
 name: token-monitor
 description: |
   监控 OpenClaw 令牌/配额使用情况，并在任何配额低于阈值（默认 20%）时发出警报。使用“openclaw models status”并仅写入本地状态文件以避免重复警报。 **不处理秘密。 ** **令牌成本：** 脚本本身：0 令牌（纯 bash）。心跳集成：~1k-2k 代币/小时（读取 HEARTBEAT.md + 执行脚本）。警报发送：~500-1k 代币/警报。 **优化：** 使用系统 cron 代替心跳，将令牌减少到~0（警报除外）。
+description_en: >-
+  Monitor OpenClaw token/quota usage and alert when any quota falls below a threshold (default 20%). Use "openclaw models status" and write only to a local state file to avoid duplicate alerts. **Does not handle secrets.** **Token cost:** the script itself: 0 tokens (pure bash). Heartbeat integration: ~1k-2k tokens/hour (reading HEARTBEAT.md + running the script). Alert sending: ~500-1k tokens/alert. **Optimization:** use system cron instead of heartbeat to reduce tokens to ~0 (except alerts).
+description_ar: >-
+  راقب استخدام رموز/حصص OpenClaw وأطلق تنبيهًا عندما تنخفض أي حصة عن الحد الأدنى (افتراضيًا 20%). استخدم "openclaw models status" واكتب فقط في ملف الحالة المحلي لتجنب التنبيهات المتكررة. **لا تتعامل مع الأسرار. ** **تكلفة الرموز:** السكربت نفسه: 0 رمز (bash خالص). تكامل نبضات القلب: ~1k-2k رمز/ساعة (قراءة HEARTBEAT.md + تنفيذ السكربت). إرسال التنبيهات: ~500-1k رمز/تنبيه. **التحسين:** استخدم cron النظامي بدلًا من نبضات القلب لتقليل الرموز إلى ~0 (باستثناء التنبيهات).
+description_ms: >-
+  Pantau penggunaan token/kuota OpenClaw dan beri amaran apabila mana-mana kuota berada di bawah ambang (lalai 20%). Gunakan "openclaw models status" dan tulis hanya ke fail status setempat untuk mengelakkan amaran berulang. **Tidak mengendalikan rahsia.** **Kos token:** Skrip itu sendiri: 0 token (bash tulen). Integrasi heartbeat: ~1k-2k token/jam (baca HEARTBEAT.md + jalankan skrip). Penghantaran amaran: ~500-1k token/amaran. **Pengoptimuman:** Gunakan cron sistem dan bukan heartbeat, kurangkan token kepada ~0 (kecuali amaran).
+description_vi: >-
+  Giám sát mức sử dụng token/hạn ngạch của OpenClaw và cảnh báo khi bất kỳ hạn ngạch nào dưới ngưỡng (mặc định 20%). Dùng "openclaw models status" và chỉ ghi vào tệp trạng thái cục bộ để tránh cảnh báo trùng lặp. **Không xử lý bí mật. ** **Chi phí token:** Bản thân script: 0 token (bash thuần). Tích hợp nhịp tim: ~1k-2k token/giờ (đọc HEARTBEAT.md + thực thi script). Gửi cảnh báo: ~500-1k token/cảnh báo. **Tối ưu:** Dùng cron hệ thống thay cho nhịp tim, giảm token xuống ~0 (trừ cảnh báo).
 
 ---
 

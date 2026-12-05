@@ -1,6 +1,10 @@
 ---
 name: prompt-engineering-expert
 description: Advanced expert in prompt engineering, custom instructions design, and prompt optimization for AI agents
+description_zh: "提示词工程、自定义指令设计和 AI 智能体提示词优化领域的高级专家"
+description_ar: "خبير متقدم في هندسة المطالبات وتصميم التعليمات المخصصة وتحسين المطالبات لوكلاء الذكاء الاصطناعي"
+description_ms: "Pakar lanjutan dalam kejuruteraan prompt, reka bentuk arahan tersuai dan pengoptimuman prompt untuk agen AI"
+description_vi: "Chuyên gia nâng cao về kỹ thuật prompt, thiết kế hướng dẫn tùy chỉnh và tối ưu prompt cho AI agent"
 ---
 
 # Prompt Engineering Expert Skill

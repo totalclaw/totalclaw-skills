@@ -8,6 +8,10 @@ description: |
   - 设计基于标准或法学硕士作为法官的评估系统
   - 为代理输出添加迭代改进（代码、报告、分析）
   - 衡量和提高座席响应质量
+description_en: "Patterns and techniques for evaluating and improving AI agent output. Use this Skill when: - Implementing self-critique and reflection loops - Building evaluator-optimizer pipelines for quality-critical generation - Creating test-driven code optimization Workflows - Designing criteria-based or LLM-as-judge evaluation systems - Adding iterative improvement to agent outputs (code, reports, analysis) - Measuring and improving agent response quality"
+description_ar: "أنماط وتقنيات لتقييم مخرجات وكلاء الذكاء الاصطناعي وتحسينها. استخدم هذه المهارة في الحالات التالية: - تنفيذ حلقات النقد الذاتي والتفكير - بناء خطوط أنابيب مُقيِّم-مُحسِّن للتوليد الحرج للجودة - إنشاء سير عمل لتحسين الشيفرة مدفوع بالاختبار - تصميم أنظمة تقييم قائمة على المعايير أو LLM كحَكَم - إضافة تحسين تكراري لمخرجات الوكيل (شيفرة، تقارير، تحليل) - قياس جودة استجابة الوكيل وتحسينها"
+description_ms: "Corak dan teknik untuk menilai dan menambah baik output ejen AI. Gunakan Kemahiran ini apabila: - Melaksanakan gelung kritikan kendiri dan refleksi - Membina saluran pengoptimum penilai untuk penjanaan yang kritikal dari segi kualiti - Mencipta proses pengoptimuman kod berasaskan ujian Aliran Kerja - Merekabentuk sistem penilaian berasaskan kriteria atau LLM sebagai hakim - Menambah penambahbaikan berulang pada output ejen (kod, laporan, analisis) - Mengukur dan meningkatkan kualiti respons ejen"
+description_vi: "Mô hình và kỹ thuật để đánh giá và cải thiện đầu ra của tác nhân AI. Sử dụng Kỹ năng này trong các trường hợp sau: - Triển khai vòng lặp tự phê bình và phản tư - Xây dựng pipeline trình đánh giá-tối ưu hóa cho các nội dung tạo sinh quan trọng về chất lượng - Tạo quy trình tối ưu hóa mã nguồn dựa trên kiểm thử Quy trình - Thiết kế hệ thống đánh giá dựa trên tiêu chuẩn hoặc LLM làm giám khảo - Thêm cải tiến lặp lại cho đầu ra của tác nhân (mã, báo cáo, phân tích) - Đo lường và cải thiện chất lượng phản hồi của tác nhân"
 
 ---
 

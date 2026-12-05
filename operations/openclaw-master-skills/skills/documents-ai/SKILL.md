@@ -1,6 +1,10 @@
 ---
 name: veryfi-documents-ai
 description: Real-time OCR and data extraction API by Veryfi (https://veryfi.com). Extract structured data from receipts, invoices, bank statements, W-9s, purchase orders, bills of lading, and any other document. Use when you need to OCR documents, extract fields, parse receipts/invoices, bank statements, classify documents, detect fraud, or get raw OCR text from any document.
+description_zh: "由 Veryfi（https://veryfi.com）提供的实时 OCR 和数据提取 API。从收据、发票、银行对账单、W-9 表格、采购订单、提单及任何其他文档中提取结构化数据。当你需要对文档进行 OCR、提取字段、解析收据/发票/银行对账单、对文档分类、检测欺诈或从任何文档获取原始 OCR 文本时使用。"
+description_ar: "واجهة OCR واستخراج بيانات في الوقت الفعلي من Veryfi (https://veryfi.com). استخراج بيانات منظمة من الإيصالات والفواتير وكشوف الحسابات البنكية ونماذج W-9 وأوامر الشراء وسندات الشحن وأي مستند آخر. يُستخدم عندما تحتاج إلى OCR للمستندات أو استخراج الحقول أو تحليل الإيصالات والفواتير وكشوف الحسابات البنكية أو تصنيف المستندات أو كشف الاحتيال أو الحصول على نص OCR الخام من أي مستند."
+description_ms: "API OCR dan pengekstrakan data masa nyata oleh Veryfi (https://veryfi.com). Ekstrak data berstruktur daripada resit, invois, penyata bank, W-9, pesanan belian, bil muatan dan mana-mana dokumen lain. Gunakan apabila anda perlu OCR dokumen, ekstrak medan, huraikan resit/invois, penyata bank, klasifikasikan dokumen, kesan penipuan atau dapatkan teks OCR mentah daripada mana-mana dokumen."
+description_vi: "API OCR và trích xuất dữ liệu thời gian thực của Veryfi (https://veryfi.com). Trích xuất dữ liệu có cấu trúc từ hóa đơn, invoice, sao kê ngân hàng, W-9, đơn đặt hàng, vận đơn và bất kỳ tài liệu nào khác. Dùng khi bạn cần OCR tài liệu, trích xuất trường, phân tích hóa đơn/invoice, sao kê ngân hàng, phân loại tài liệu, phát hiện gian lận hoặc lấy văn bản OCR thô từ bất kỳ tài liệu nào."
 metadata:
   openclaw:
     requires:

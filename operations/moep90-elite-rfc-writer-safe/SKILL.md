@@ -2,6 +2,10 @@
 name: elite-rfc-writer
 description: |
   编写具有严格模板执行的决策导向工程 RFC。当用户请求 RFC、架构决策提案或结构化决策文档时使用，这些文档必须遵循确切的标题：Zusammenfassung、Motivation、Ziele、Nicht-Ziele、Vorschlag、Anhang。
+description_en: "Write decision-oriented engineering RFCs with strict template enforcement. Use when the user requests an RFC, an architecture decision proposal, or a structured decision document that must follow the exact headings: Zusammenfassung, Motivation, Ziele, Nicht-Ziele, Vorschlag, Anhang."
+description_ar: "اكتب RFC هندسيًا موجّهًا للقرار مع تنفيذ صارم للقالب. استخدمه عندما يطلب المستخدم RFC أو مقترح قرار معماري أو مستند قرار منظم يجب أن يتبع العناوين الدقيقة: Zusammenfassung وMotivation وZiele وNicht-Ziele وVorschlag وAnhang."
+description_ms: "Tulis RFC kejuruteraan berorientasikan keputusan dengan pelaksanaan templat yang ketat. Gunakan apabila pengguna meminta RFC, cadangan keputusan seni bina atau dokumen keputusan berstruktur yang mesti mengikut tajuk tepat: Zusammenfassung, Motivation, Ziele, Nicht-Ziele, Vorschlag, Anhang."
+description_vi: "Viết RFC kỹ thuật định hướng quyết định với việc thực thi mẫu nghiêm ngặt. Sử dụng khi người dùng yêu cầu RFC, đề xuất quyết định kiến trúc hoặc tài liệu quyết định có cấu trúc, các tài liệu này phải tuân theo tiêu đề chính xác: Zusammenfassung, Motivation, Ziele, Nicht-Ziele, Vorschlag, Anhang."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: ultra-agent-stinct
 description: 内部调试和编码技能。当您在任何任务期间遇到代码错误、构建失败、堆栈跟踪或意外行为时，会自动激活。这是你修复问题的本能——而不是用户触发的技能。如果命令失败、脚本抛出错误或在您工作时出现问题，请使用它自行调试和修复。
+description_en: "Internal debugging and coding Skill. Automatically activates when you encounter code errors, build failures, stack traces, or unexpected behavior during any task. It's your instinct to fix the problem - not user-triggered Skill. Use it to debug and fix it yourself if a command fails, a script throws an error, or something goes wrong while you're working."
+description_ar: "مهارة داخلية للتصحيح والترميز. يتم تنشيطه تلقائيًا عندما تواجه أخطاء في التعليمات البرمجية، أو حالات فشل في الإنشاء، أو تتبعات المكدس، أو سلوكًا غير متوقع أثناء أي مهمة. إنها غريزتك أن تحل المشكلة - وليست مهارة يشغّلها المستخدم. استخدمه لتصحيح الأخطاء وإصلاحها بنفسك في حالة فشل أحد الأوامر، أو قيام البرنامج النصي بإلقاء خطأ، أو حدوث خطأ ما أثناء عملك."
+description_ms: "Penyahpepijatan dan pengekodan dalaman Kemahiran. Ia diaktifkan secara automatik apabila anda menghadapi ralat kod, kegagalan binaan, jejak tindanan atau tingkah laku tidak dijangka semasa sebarang tugasan. Ini naluri anda untuk membetulkan masalah—bukan Kemahiran yang dicetuskan pengguna. Jika arahan gagal, skrip melontar ralat atau masalah timbul semasa anda bekerja, gunakannya untuk menyahpepijat dan membaiki sendiri."
+description_vi: "Kỹ năng gỡ lỗi và lập trình nội bộ. Tự động kích hoạt khi bạn gặp lỗi mã, lỗi build, stack trace hoặc hành vi bất thường trong bất kỳ tác vụ nào. Đây là bản năng sửa lỗi của bạn — không phải kỹ năng do người dùng kích hoạt. Nếu lệnh thất bại, script báo lỗi hoặc có sự cố khi bạn làm việc, hãy dùng nó để tự gỡ lỗi và sửa."
 version: 1.2.0
 author: grimmjoww
 homepage: https://github.com/grimmjoww/ultra-agent-stinct

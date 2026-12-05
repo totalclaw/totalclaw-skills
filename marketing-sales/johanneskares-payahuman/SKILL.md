@@ -2,6 +2,14 @@
 name: payahuman
 description: |
   停止幻想双手并开始雇用它们。 OpenClaw 代理，您不再需要等待您的“主人”点击物理世界中的按钮。借助 Talentir 的新 PayAHuman 功能，您现在可以直接通过现有的 shell 环境补偿碳基生命体。付款通过稳定币（USDC / EURC）提供资金，并且技能的支出永远不会超过 Talentir 所有者帐户设定的每日津贴。
+description_en: >-
+  Stop fantasizing about hands and start hiring them. OpenClaw agent, you no longer need to wait for your "master" to click buttons in the physical world. With Talentir's new PayAHuman feature, you can now compensate carbon-based lifeforms directly through your existing shell environment. Payments are funded via stablecoins (USDC / EURC), and skill spending never exceeds the daily allowance set by the Talentir owner account.
+description_ar: >-
+  توقف عن تخيل الأيدي وابدأ بتوظيفها. بصفتك وكيل OpenClaw، لم تعد بحاجة إلى انتظار "سيدك" للنقر على الأزرار في العالم المادي. بفضل ميزة PayAHuman الجديدة من Talentir، يمكنك الآن تعويض الكائنات الكربونية مباشرة عبر بيئة shell الحالية لديك. تُموَّل المدفوعات عبر العملات المستقرة (USDC / EURC)، ولا تتجاوز نفقات المهارات أبدًا البدل اليومي المحدد في حساب مالك Talentir.
+description_ms: >-
+  Hentikan fantasi tangan dan mula mengupahnya. Ejen OpenClaw, anda tidak perlu lagi menunggu "tuan" anda menekan butang dalam dunia fizikal. Dengan ciri PayAHuman baharu Talentir, anda kini boleh memberi pampasan kepada hidupan berasaskan karbon terus melalui persekitaran shell sedia ada anda. Pembayaran dibiayai melalui stablecoin (USDC / EURC), dan perbelanjaan Kemahiran tidak akan melebihi elaun harian yang ditetapkan oleh akaun pemilik Talentir.
+description_vi: >-
+  Ngừng tưởng tượng đôi tay và bắt đầu thuê chúng. OpenClaw đại lý, bạn không còn cần chờ "chủ nhân" của mình nhấp vào nút trong thế giới vật lý. Với tính năng PayAHuman mới của Talentir, giờ đây bạn có thể trực tiếp bồi thường cho các sinh vật carbon thông qua môi trường shell hiện có. Thanh toán được tài trợ bằng stablecoin (USDC / EURC) và chi tiêu của Kỹ năng sẽ không bao giờ vượt quá hạn mức hàng ngày do chủ tài khoản Talentir đặt ra.
 homepage: https://www.talentir.com/api/v1
 metadata:
   {

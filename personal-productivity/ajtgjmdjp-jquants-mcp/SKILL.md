@@ -1,6 +1,10 @@
 ---
 name: jquants-mcp
 description: 通过 J-Quants API 访问 JPX 股票市场数据 — 搜索股票、获取每日 OHLCV 价格、财务摘要（收入、利润、每股收益、股本回报率）以及东京证券交易所 (TSE) 上市公司的收益日历。日本股票价格数据。
+description_en: "Access JPX stock market data via J-Quants API — search for stocks, get daily OHLCV prices, financial summaries (revenue, profit, EPS, return on equity) and earnings calendars for companies listed on the Tokyo Stock Exchange (TSE). Japanese stock price data."
+description_ar: "يمكنك الوصول إلى بيانات سوق الأسهم JPX عبر J-Quants API - ابحث عن الأسهم واحصل على أسعار OHLCV اليومية والملخصات المالية (الإيرادات والأرباح وربحية السهم والعائد على الأسهم) وتقويمات الأرباح للشركات المدرجة في بورصة طوكيو (TSE). بيانات أسعار الأسهم اليابانية."
+description_ms: "Akses data pasaran saham JPX melalui J-Quants API — cari saham, dapatkan harga OHLCV harian, ringkasan kewangan (hasil, untung, pendapatan sesaham, pulangan atas ekuiti) dan kalendar pendapatan syarikat tersenarai Bursa Saham Tokyo (TSE). Data harga saham Jepun."
+description_vi: "Truy cập dữ liệu thị trường chứng khoán JPX qua J-Quants API — tìm kiếm cổ phiếu, lấy giá OHLCV hàng ngày, tóm tắt tài chính (doanh thu, lợi nhuận, EPS, ROE) và lịch công bố thu nhập của các công ty niêm yết trên Sở Giao dịch Chứng khoán Tokyo (TSE). Dữ liệu giá cổ phiếu Nhật Bản."
 metadata: {"openclaw":{"emoji":"💹","requires":{"bins":["jquants-mcp"],"env":["JQUANTS_MAIL_ADDRESS","JQUANTS_PASSWORD"]},"install":[{"id":"uv","kind":"uv","package":"jquants-mcp","bins":["jquants-mcp"],"label":"Install jquants-mcp (uv)"}],"tags":["japan","stock","jpx","tse","price","ohlcv","finance","mcp","jquants"]}}
 ---
 

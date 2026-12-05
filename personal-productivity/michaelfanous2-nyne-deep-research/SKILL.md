@@ -4,6 +4,10 @@ description: |
   使用 Nyne Deep Research API 研究任何人。提交电子邮件、电话、社交网址、
   或命名并接收包含心理概况、社交图谱的综合情报档案，
   职业分析、对话开头和方法策略。异步处理 2-5 分钟。
+description_en: "Research anyone with Nyne Deep Research API. Submit an email, phone, social URL, or name and receive a comprehensive intelligence profile including psychological profile, social graph, career analysis, conversation starters, and approach strategy. Processes asynchronously in 2-5 minutes."
+description_ar: "ابحث عن أي شخص باستخدام Nyne Deep Research API. أرسل بريدًا إلكترونيًا أو هاتفًا أو رابطًا اجتماعيًا أو اسمًا واستلم ملفًا استخباراتيًا شاملًا يتضمن ملفًا نفسيًا ورسمًا اجتماعيًا وتحليلًا مهنيًا وافتتاحيات محادثة واستراتيجية تواصل. تُعالج بشكل غير متزامن خلال 2-5 دقائق."
+description_ms: "Selidik sesiapa menggunakan Nyne Deep Research API. Hantar e-mel, telefon, URL sosial atau nama dan terima profil risikan menyeluruh yang merangkumi profil psikologi, graf sosial, analisis kerjaya, Sembang pembukaan dan strategi pendekatan. Diproses secara tak segerak selama 2-5 minit."
+description_vi: "Nghiên cứu bất kỳ ai bằng Nyne Deep Research API. Gửi email, điện thoại, URL mạng xã hội hoặc tên và nhận hồ sơ tình báo toàn diện gồm hồ sơ tâm lý, đồ thị xã hội, phân tích nghề nghiệp, Trò chuyện mở đầu và chiến lược phương pháp. Xử lý bất đồng bộ 2-5 phút."
 
 ---
 

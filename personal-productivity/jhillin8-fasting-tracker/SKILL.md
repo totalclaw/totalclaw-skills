@@ -1,6 +1,10 @@
 ---
 name: fasting-tracker
 description: 跟踪间歇性禁食窗口、延长禁食和自噬里程碑
+description_en: "Track intermittent fasting windows, extended fasting and autophagy milestones"
+description_ar: "تتبع فترات الصيام المتقطعة، والصيام الممتد، ومعالم الالتهام الذاتي"
+description_ms: "Jejak tetingkap puasa berselang-seli, puasa berpanjangan dan pencapaian autofagi"
+description_vi: "Theo dõi cửa sổ nhịn ăn gián đoạn, nhịn ăn kéo dài và các cột mốc tự thực bào"
 author: clawd-team
 version: 1.0.0
 triggers:

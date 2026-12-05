@@ -2,6 +2,10 @@
 name: iserv
 description: |
   IServ 学校平台的 HTTP 客户端。登录到 IServ 实例（例如 https://grabbe-dt.de）并通过 HTTP 端点获取常见学生数据，例如未读邮件计数、日历事件、文件/文件夹、任务/练习、公告/新闻和其他 IServ 模块。包括尽力而为的文件操作+练习提交。
+description_en: "The HTTP client for the IServ school platform. Log in to an IServ instance (e.g. https://grabbe-dt.de) and retrieve common student data via the HTTP endpoint, such as unread email counts, calendar events, files/folders, tasks/exercises, announcements/news and other IServ modules. Includes best-effort file operations + exercise submission."
+description_ar: "عميل HTTP لمنصة IServ المدرسية. سجّل الدخول إلى نسخة IServ (مثل https://grabbe-dt.de) واحصل على بيانات الطلاب الشائعة عبر نقاط نهاية HTTP، مثل عدد الرسائل غير المقروءة وأحداث التقويم والملفات/المجلدات والمهام/التمارين والإعلانات/الأخبار ووحدات IServ الأخرى. يتضمن عمليات الملفات بأفضل جهد + تسليم التمارين."
+description_ms: "Klien HTTP untuk platform sekolah IServ. Log masuk ke instans IServ (contohnya https://grabbe-dt.de) dan dapatkan data pelajar biasa melalui titik akhir HTTP, seperti kiraan e-mel belum dibaca, acara kalendar, fail/folder, tugasan/latihan, pengumuman/berita dan modul IServ lain. Termasuk operasi fail dan penyerahan latihan secara usaha terbaik."
+description_vi: "Ứng dụng khách HTTP cho nền tảng trường học IServ. Đăng nhập vào phiên bản IServ (ví dụ https://grabbe-dt.de) và lấy dữ liệu học sinh phổ biến qua các điểm cuối HTTP, như số email chưa đọc, sự kiện lịch, tệp/thư mục, bài tập/luyện tập, thông báo/tin tức và các mô-đun IServ khác. Bao gồm thao tác tệp nỗ lực tối đa + nộp bài tập."
 
 ---
 

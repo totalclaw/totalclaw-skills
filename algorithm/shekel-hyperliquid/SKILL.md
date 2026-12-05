@@ -4,6 +4,10 @@ version: 1.10.1
 description: |
   Hyperliquid DEX 上人工智能驱动的永续期货交易。
   处理完整的账户创建、USDC 上线和自主交易执行。
+description_en: "AI-powered perpetual futures trading on the Hyperliquid DEX. Handles the full account creation, USDC onboarding, and autonomous trade execution."
+description_ar: "تداول العقود الآجلة الدائمة المدعوم بالذكاء الاصطناعي على Hyperliquid DEX. يتولى إنشاء الحساب الكامل، وإيداع USDC، وتنفيذ التداول الذاتي."
+description_ms: "Dagangan niaga hadapan kekal berkuasa AI pada Hyperliquid DEX. Mengendalikan penciptaan akaun penuh, onboarding USDC dan pelaksanaan dagangan autonomi."
+description_vi: "Giao dịch hợp đồng tương lai vĩnh viễn do AI điều khiển trên Hyperliquid DEX. Xử lý toàn bộ việc tạo tài khoản, nạp USDC và thực thi giao dịch tự động."
 author: shekel
 runtime: node>=20
 metadata:

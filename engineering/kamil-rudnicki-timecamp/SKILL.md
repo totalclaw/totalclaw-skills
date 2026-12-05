@@ -2,6 +2,14 @@
 name: timecamp
 description: |
   当用户询问时间跟踪、时间条目、任务、计时器或与 TimeCamp 相关的任何内容时使用。触发“timecamp”、“时间条目”、“计时器”、“跟踪”、“小时”、“时间表”、“任务列表”、“启动计时器”、“停止计时器”、“活动”、“计算机活动”等关键字。
+description_en: >-
+  Use when the user asks about time tracking, time entries, tasks, timers, or anything related to TimeCamp. Triggers on keywords like "timecamp," "time entries," "timer," "tracking," "hours," "timesheet," "task list," "start timer," "stop timer," "activity," "computer activity."
+description_ar: >-
+  يُستخدم عندما يسأل المستخدم عن تتبع الوقت أو إدخالات الوقت أو المهام أو المؤقتات أو أي شيء متعلق بـ TimeCamp. يُفعّل كلمات مثل "timecamp" أو "إدخالات الوقت" أو "مؤقت" أو "تتبع" أو "ساعات" أو "جدول زمني" أو "قائمة المهام" أو "بدء المؤقت" أو "إيقاف المؤقت" أو "نشاط" أو "نشاط الحاسوب".
+description_ms: >-
+  Gunakan apabila pengguna bertanya tentang penjejakan masa, entri masa, tugas, pemasa atau apa-apa berkaitan TimeCamp. Mencetuskan kata kunci seperti "timecamp", "entri masa", "pemasa", "penjejakan", "jam", "jadual masa", "senarai tugas", "mula pemasa", "henti pemasa", "aktiviti", "aktiviti komputer".
+description_vi: >-
+  Dùng khi người dùng hỏi về theo dõi thời gian, mục thời gian, nhiệm vụ, bộ hẹn giờ hoặc bất kỳ nội dung nào liên quan đến TimeCamp. Kích hoạt các từ khóa như "timecamp", "mục thời gian", "bộ hẹn giờ", "theo dõi", "giờ", "bảng thời gian", "danh sách nhiệm vụ", "khởi động hẹn giờ", "dừng hẹn giờ", "hoạt động", "hoạt động máy tính".
 metadata:
   openclaw:
     emoji: ⏱️

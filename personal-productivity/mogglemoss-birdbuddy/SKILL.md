@@ -1,6 +1,10 @@
 ---
 name: birdbuddy
 description: 查询您的 Bird Buddy 智能喂鸟器 - 检查状态、电池、食物水平，并通过物种识别查看最近的鸟类访客。
+description_en: "Check your Bird Buddy smart bird feeder - check status, battery, food levels, and see recent bird visitors with species identification."
+description_ar: "تحقق من وحدة تغذية الطيور الذكية Bird Buddy - تحقق من الحالة والبطارية ومستويات الطعام وشاهد زوار الطيور الجدد مع تحديد الأنواع."
+description_ms: "Cari penyuap burung pintar Bird Buddy anda - semak status, bateri, tahap makanan dan lihat pelawat burung terkini melalui pengecaman spesies."
+description_vi: "Truy vấn máng ăn chim thông minh Bird Buddy của bạn - kiểm tra trạng thái, pin, mức thức ăn và xem các vị khách chim gần đây với nhận dạng loài."
 version: 1.0.0
 metadata:
   openclaw:

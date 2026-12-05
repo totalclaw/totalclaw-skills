@@ -1,6 +1,10 @@
 ---
 name: saas-orchestrator
 description: 协调 SAAS 工厂运营 - 生成子代理、跟踪项目、管理收入目标并协调开发工作流程。在建立每个产品目标 MRR 超过 1000 美元的 SAAS 帝国时使用。
+description_en: "Coordinate SAAS Factory Operations - Generate subagents, track projects, manage revenue goals, and coordinate development Workflow processes. Used when building a SAAS empire with a target MRR of over $1000 per product."
+description_ar: "تنسيق عمليات مصنع SAAS - إنشاء وكلاء فرعيين وتتبع المشاريع وإدارة أهداف الإيرادات وتنسيق سير عمل التطوير. يتم استخدامه عند بناء إمبراطورية SAAS مع معدل MRR مستهدف يزيد عن 1000 دولار لكل منتج."
+description_ms: "Penyelarasan operasi kilang SAAS - menjana sub-ejen, menjejak projek, mengurus sasaran hasil dan menyelaraskan aliran pembangunan. Gunakan semasa membina empayar SAAS dengan setiap sasaran produk MRR melebihi 1000 USD."
+description_vi: "Điều phối vận hành nhà máy SAAS - tạo tác nhân con, theo dõi dự án, quản lý mục tiêu doanh thu và điều phối quy trình phát triển. Sử dụng khi xây dựng đế chế SAAS với mỗi mục tiêu sản phẩm có MRR trên 1000 USD."
 
 ---
 

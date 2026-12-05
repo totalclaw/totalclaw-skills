@@ -4,6 +4,10 @@ description: |
   向 Stratos 去中心化存储 (SDS) 网络上传和下载文件。
   当用户想要在 Stratos 上存储文件、从 Stratos 检索文件时使用，
   上传到去中心化存储，或从 SDS 下载。
+description_en: "Upload and download files to and from the Stratos Decentralized Storage (SDS) network. Use when the user wants to store files on Stratos, retrieve files from Stratos, upload to decentralized storage, or download from SDS."
+description_ar: "ارفع ونزّل الملفات من شبكة Stratos للتخزين اللامركزي (SDS). استخدمه عندما يريد المستخدم تخزين ملفات على Stratos، أو استرداد ملفات من Stratos، أو الرفع إلى تخزين لامركزي، أو التنزيل من SDS."
+description_ms: "Muat naik dan muat turun fail ke/daripada rangkaian Stor Desentralisasi Stratos (SDS). Gunakan apabila pengguna ingin menyimpan fail di Stratos, mendapatkan semula fail daripada Stratos, memuat naik ke storan desentralisasi, atau memuat turun daripada SDS."
+description_vi: "Tải lên và tải xuống tệp với mạng lưu trữ phi tập trung Stratos (SDS). Dùng khi người dùng muốn lưu tệp trên Stratos, truy xuất tệp từ Stratos, tải lên lưu trữ phi tập trung, hoặc tải xuống từ SDS."
 version: 1.0.0
 metadata:
   openclaw:

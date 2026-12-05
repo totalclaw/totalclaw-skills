@@ -1,6 +1,10 @@
 ---
 name: api-design-principles
 description: 掌握 REST 和 GraphQL API 设计原则，构建令开发人员满意的直观、可扩展且可维护的 API。在设计新 API、审查 API 规范或建立 API 设计标准时使用。
+description_en: "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable API that satisfy developers. Use when designing a new API, reviewing API specifications, or establishing API design standards."
+description_ar: "إتقان مبادئ تصميم REST وGraphQL API لبناء API بديهية وقابلة للتطوير والصيانة ترضي المطورين. يُستخدم عند تصميم API جديد، أو مراجعة مواصفات API، أو إنشاء معايير تصميم API."
+description_ms: "Kuasai prinsip reka bentuk API REST dan GraphQL, bina API yang intuitif, boleh diskala dan mudah diselenggara yang memuaskan hati pembangun. Gunakan semasa mereka bentuk API baharu, menyemak spesifikasi API atau menetapkan piawaian reka bentuk API."
+description_vi: "Nắm vững nguyên tắc thiết kế API REST và GraphQL, xây dựng API trực quan, dễ mở rộng và dễ bảo trì khiến nhà phát triển hài lòng. Dùng khi thiết kế API mới, rà soát đặc tả API hoặc thiết lập tiêu chuẩn thiết kế API."
 
 ---
 

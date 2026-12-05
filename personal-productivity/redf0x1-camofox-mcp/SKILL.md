@@ -3,6 +3,10 @@ name: skill
 title: CamoFox MCP for OpenClaw
 version: 1.10.0
 description: OpenClaw 代理的反检测浏览器自动化 MCP 技能，具有 41 个用于导航、交互、提取、下载、配置文件、会话和隐形网络搜索的工具。
+description_en: "OpenClaw Anti-detection browser automation for proxies MCP Skill, with 41 tools for navigation, interaction, extraction, download, profile, Session and stealth web search."
+description_ar: "OpenClaw أتمتة المتصفح المضاد للاكتشاف للوكلاء MCP مهارة، مع 41 أداة للتنقل والتفاعل والاستخراج والتنزيل والملف الشخصي وجلسة والبحث الخفي على الويب."
+description_ms: "Automasi pelayar anti-pengesanan MCP Kemahiran untuk ejen OpenClaw, dengan 41 alat untuk navigasi, interaksi, pengekstrakan, muat turun, profil, Sesi dan carian web halimunan."
+description_vi: "Kỹ năng tự động hóa trình duyệt chống phát hiện MCP cho đại lý OpenClaw, với 41 công cụ cho điều hướng, tương tác, trích xuất, tải xuống, hồ sơ, Phiên và tìm kiếm web ẩn danh."
 author: redf0x1
 tags:
   - mcp

@@ -2,6 +2,10 @@
 name: nag
 description: |
   持久的提醒系统会一直困扰您，直到您确认完成为止。在设置重复提醒、唠叨时间表或任何需要跟进直至确认的任务时使用。处理每日重置、可配置的导航窗口、不断升级的紧迫性和自然语言确认匹配。请勿用于一次性提醒（请改用 cron）或需要立即采取行动的时间敏感警报（立即将 cron 与wakeMode 结合使用）。
+description_en: "A persistent reminder system that keeps nagging you until you confirm completion. Use when setting recurring reminders, nagging schedules, or any task that needs follow-up until confirmed. Handles daily resets, configurable nag windows, escalating urgency, and natural language confirmation matching. Do not use for one-off reminders (use cron instead) or time-sensitive alerts requiring immediate action (use cron with wakeMode immediately)."
+description_ar: "نظام تذكير دائم يلاحقك حتى تؤكد الإنجاز. يُستخدم عند إعداد تذكيرات متكررة، أو جداول إلحاح، أو أي مهمة تحتاج متابعة حتى التأكيد. يتعامل مع إعادة الضبط اليومية، ونوافذ التنقل القابلة للتكوين، وتصاعد الإلحاح، ومطابقة التأكيد باللغة الطبيعية. لا يُستخدم للتذكيرات لمرة واحدة (استخدم cron بدلًا من ذلك) أو للتنبيهات الحساسة للوقت التي تتطلب إجراءً فوريًا (استخدم cron مع wakeMode فورًا)."
+description_ms: "Sistem peringatan berterusan yang akan mengganggu anda sehingga anda mengesahkan selesai. Gunakan untuk peringatan berulang pada Tetapan, jadual berulang atau apa-apa tugas yang perlu diikuti sehingga disahkan. Mengendalikan set semula harian, tetingkap navigasi boleh dikonfigurasi, keterdesakan yang meningkat dan padanan pengesahan bahasa semula jadi. Jangan gunakan untuk peringatan sekali sahaja (guna cron sebaliknya) atau amaran sensitif masa yang memerlukan tindakan segera (guna cron bersama wakeMode serta-merta)."
+description_vi: "Hệ thống nhắc nhở bền vững sẽ liên tục làm phiền bạn cho đến khi bạn xác nhận hoàn thành. Dùng khi cần nhắc lặp lại, lịch nhắc dai dẳng tại Cài đặt hoặc bất kỳ tác vụ nào cần theo dõi đến khi xác nhận. Xử lý đặt lại hàng ngày, cửa sổ điều hướng có thể cấu hình, mức độ khẩn cấp tăng dần và khớp xác nhận bằng ngôn ngữ tự nhiên. Không dùng cho nhắc nhở một lần (hãy dùng cron) hoặc cảnh báo nhạy cảm thời gian cần hành động ngay (kết hợp ngay cron với wakeMode)."
 
 ---
 

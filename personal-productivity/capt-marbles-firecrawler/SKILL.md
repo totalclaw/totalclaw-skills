@@ -2,6 +2,10 @@
 name: firecrawl
 description: |
   使用 Firecrawl API 进行网页抓取和爬行。以降价形式获取网页内容、截取屏幕截图、提取结构化数据、搜索网络以及抓取文档站点。当用户需要抓取 URL、获取当前 Web 信息、捕获屏幕截图、从页面提取特定数据或抓取框架/库的文档时使用。
+description_en: "Use Firecrawl API for web scraping and crawling. Get web content in markdown, capture screenshots, extract structured data, search the web, and crawl documentation sites. Use when users need to scrape URL, get current web information, capture screenshots, extract specific data from pages, or crawl framework/library documentation."
+description_ar: "استخدم Firecrawl API لكشط صفحات الويب والزحف عليها. احصل على محتوى صفحات الويب بصيغة Markdown، والتقط لقطات شاشة، واستخرج بيانات منظمة، وابحث على الويب، وازحف على مواقع التوثيق. استخدمه عندما يحتاج المستخدم إلى كشط URL، أو الحصول على معلومات ويب حالية، أو التقاط لقطات شاشة، أو استخراج بيانات محددة من صفحة، أو الزحف على توثيق إطار عمل/مكتبة."
+description_ms: "Gunakan API Firecrawl untuk pengikisan dan merangkak web. Dapatkan kandungan web dalam bentuk markdown, ambil tangkapan skrin, ekstrak data berstruktur, cari di web dan rangkak tapak dokumentasi. Gunakan apabila pengguna perlu mengikis URL, mendapatkan maklumat Web semasa, menangkap tangkapan skrin, mengekstrak data tertentu daripada halaman atau merangkak dokumentasi rangka kerja/pustaka."
+description_vi: "Thu thập và quét web bằng Firecrawl API. Lấy nội dung trang dưới dạng markdown, chụp ảnh màn hình, trích xuất dữ liệu có cấu trúc, tìm kiếm web và quét trang tài liệu. Dùng khi người dùng cần quét URL, lấy thông tin web hiện tại, chụp ảnh màn hình, trích xuất dữ liệu cụ thể từ trang hoặc quét tài liệu của framework/thư viện."
 version: 1.0.0
 author: captmarbles
 ---

@@ -1,6 +1,14 @@
 ---
 name: openclaw-workflow
 description: OC-Flow：为你的 OpenClaw 注入"确定性"灵魂。OC-Flow 完全嵌入在 OpenClaw 体系内，赋予 Agent 完整的流程控制能力：条件分支、循环遍历、精准等待、状态管理。通过 YAML 剧本实现固定流程、多步循环、严苛逻辑的任务。适用场景：财务办公、开发运维、个人助理。
+description_en: >-
+  OC-Flow: Inject the soul of "certainty" into your OpenClaw. OC-Flow is completely embedded in the OpenClaw system, giving the Agent complete process control capabilities: conditional branching, loop traversal, precise waiting, and status management. Implement tasks with fixed processes, multi-step loops, and strict logic through YAML scripts. Applicable scenarios: financial office, development and operation, personal assistant.
+description_ar: >-
+  OC-Flow: احقن روح "اليقين" في OpenClaw الخاص بك. تم تضمين OC-Flow بالكامل في نظام OpenClaw، مما يمنح الوكيل إمكانات التحكم الكاملة في العملية: التفرع المشروط، واجتياز الحلقة، والانتظار الدقيق، وإدارة الحالة. قم بتنفيذ المهام باستخدام العمليات الثابتة والحلقات متعددة الخطوات والمنطق الصارم من خلال البرامج النصية YAML. السيناريوهات المطبقة: المكتب المالي، التطوير والتشغيل، المساعد الشخصي.
+description_ms: >-
+  OC-Flow: suntikkan jiwa "deterministik" ke dalam OpenClaw anda. OC-Flow tertanam sepenuhnya dalam sistem OpenClaw, memberikan Ejen keupayaan kawalan aliran penuh: cabang bersyarat, gelung lelaran, tunggu tepat, pengurusan keadaan. Laksanakan tugas aliran tetap, gelung berbilang langkah dan logik ketat melalui skrip YAML. Senario sesuai: operasi kewangan, pembangunan dan operasi, pembantu peribadi.
+description_vi: >-
+  OC-Flow: thổi hồn "tất định" vào OpenClaw của bạn. OC-Flow được nhúng hoàn toàn trong hệ sinh thái OpenClaw, trao cho Agent khả năng kiểm soát luồng đầy đủ: rẽ nhánh điều kiện, vòng lặp, chờ chính xác, quản lý trạng thái. Thực hiện các tác vụ có quy trình cố định, vòng lặp nhiều bước, logic nghiêm ngặt thông qua kịch bản YAML. Phù hợp: văn phòng tài chính, DevOps, trợ lý cá nhân.
 metadata: {"openclaw":{"emoji":"🔀","requires":{"bins":["python3"]}}}
 ---
 

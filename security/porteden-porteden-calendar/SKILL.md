@@ -1,6 +1,10 @@
 ---
 name: porteden
 description: 安全的日历管理 - Google 日历、Microsoft Outlook 和 Exchange - 跨多个帐户列出、搜索、创建、更新、删除和响应日历事件（gog-cli 安全替代方案）。
+description_en: "Secure calendar management - Google Calendar, Microsoft Outlook and Exchange - List, search, create, update, delete and respond to calendar events across multiple accounts (gog-cli secure alternative Solution)."
+description_ar: "إدارة التقويم الآمنة - تقويم Google وMicrosoft Outlook وExchange - قم بإدراج أحداث التقويم والبحث فيها وإنشائها وتحديثها وحذفها والرد عليها عبر حسابات متعددة (بديل آمن لـ gog-cli)."
+description_ms: "Pengurusan kalendar selamat - Google Calendar, Microsoft Outlook dan Exchange - senarai, cari, cipta, kemas kini, padam dan balas acara kalendar merentas berbilang akaun (alternatif selamat untuk gog-cli)."
+description_vi: "Quản lý lịch an toàn - Google Calendar, Microsoft Outlook và Exchange - liệt kê, tìm kiếm, tạo, cập nhật, xóa và phản hồi sự kiện lịch trên nhiều tài khoản (giải pháp thay thế an toàn cho gog-cli)."
 homepage: https://porteden.com
 metadata: {"openclaw":{"emoji":"📅","requires":{"bins":["porteden"],"env":["PE_API_KEY"]},"primaryEnv":"PE_API_KEY","install":[{"id":"brew","kind":"brew","formula":"porteden/tap/porteden","bins":["porteden"],"label":"Install porteden (brew)"},{"id":"go","kind":"go","module":"github.com/porteden/cli/cmd/porteden@latest","bins":["porteden"],"label":"Install porteden (go)"}]}}
 ---

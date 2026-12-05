@@ -8,6 +8,14 @@ description: |
   Tailwind、Skeleton + Bits UI 组件、测试、linting 和 Vercel 部署。
   生成包含用户故事的 PRD 以供审核，然后在用户批准后进行构建
   开发、试运行和生产每个阶段都经过用户批准。
+description_en: >-
+  Scaffold and configure a production-ready SvelteKit PWA with opinionated defaults. When to use: creating a new web app, setting up a SvelteKit project, building a PWA, or when the user asks to "build me an app/website/web app". Handles the full setup including TypeScript, Tailwind, Skeleton + Bits UI components, testing, linting, and Vercel deployment. Generates a PRD with user stories for review, then builds after user approval, with each stage of development, staging, and production approved by the user.
+description_ar: >-
+  أنشئ وكون تطبيق SvelteKit PWA جاهزًا للإنتاج باستخدام إعدادات افتراضية صارمة. متى تستخدمه: عند إنشاء تطبيق ويب جديد، أو إعداد مشروع SvelteKit، أو بناء PWA، أو عندما يطلب المستخدم "ابنِ لي تطبيقًا/موقعًا/تطبيق ويب". يتولى الإعداد الكامل بما في ذلك TypeScript وTailwind ومكونات Skeleton + Bits UI والاختبارات والتدقيق البرمجي والنشر على Vercel. أنشئ وثيقة متطلبات المنتج (PRD) تحتوي على قصص المستخدم للمراجعة، ثم بعد موافقة المستخدم نفّذ البناء، مع موافقة المستخدم في كل مرحلة من مراحل التطوير والتجهيز والإنتاج.
+description_ms: >-
+  Sediakan dan konfigurasikan PWA SvelteKit sedia produksi dengan nilai lalai yang tegas. Bila hendak guna: mencipta aplikasi web baharu, Tetapan projek SvelteKit, membina PWA, atau apabila pengguna meminta "bina aplikasi/laman web/aplikasi web untuk saya". Kendalikan Tetapan penuh termasuk TypeScript, Tailwind, komponen Skeleton + Bits UI, ujian, linting dan penggunaan Vercel. Jana PRD dengan cerita pengguna untuk semakan, kemudian bina selepas kelulusan pengguna — setiap peringkat pembangunan, pementasan dan produksi melalui kelulusan pengguna.
+description_vi: >-
+  Thiết lập và cấu hình SvelteKit PWA sẵn sàng cho sản xuất với các mặc định chắc chắn. Dùng khi: tạo ứng dụng web mới, dự án SvelteKit Cài đặt, xây dựng PWA, hoặc khi người dùng yêu cầu "xây dựng cho tôi một ứng dụng/trang web/ứng dụng web". Xử lý toàn bộ Cài đặt gồm TypeScript, Tailwind, thành phần Skeleton + Bits UI, kiểm thử, linting và triển khai Vercel. Tạo PRD có câu chuyện người dùng để xem xét, sau đó xây dựng sau khi người dùng phê duyệt; mỗi giai đoạn phát triển, thử nghiệm và sản xuất đều được người dùng phê duyệt.
 requires_tools: [exec, Write, Edit, browser]
 safety_notes: |
   This skill executes shell commands to scaffold and deploy web applications.

@@ -2,6 +2,10 @@
 name: bagman
 version: 2.1.0
 description: AI 代理的安全密钥管理。在处理私钥、API 机密、钱包凭证或构建需要代理控制资金的系统时使用。涵盖安全存储、会话密钥、泄漏预防、提示注入防御和 MetaMask 委托框架集成。
+description_en: "Secure key management for AI agents. Use when working with private keys, API secrets, wallet credentials, or building systems that require an agent to control funds. Covers secure storage, Session keys, leak prevention, hint injection defense, and MetaMask delegation framework integration."
+description_ar: "إدارة المفاتيح الآمنة لوكلاء الذكاء الاصطناعي. يُستخدم عند العمل باستخدام المفاتيح الخاصة، أو أسرار API، أو بيانات اعتماد المحفظة، أو أنظمة البناء التي تتطلب وكيلًا للتحكم في الأموال. يغطي التخزين الآمن، ومفاتيح جلسة، ومنع التسرب، والدفاع عن حقن التلميحات، وتكامل إطار عمل تفويض MetaMask."
+description_ms: "Pengurusan kunci keselamatan untuk ejen AI. Gunakan apabila mengendalikan kunci peribadi, rahsia API, kelayakan dompet atau membina sistem yang memerlukan ejen mengawal dana. Merangkumi penyimpanan selamat, kunci Sesi, pencegahan kebocoran, pertahanan suntikan gesaan dan integrasi rangka kerja delegasi MetaMask."
+description_vi: "Quản lý khóa bảo mật cho tác nhân AI. Dùng khi xử lý khóa riêng tư, bí mật API, thông tin xác thực ví hoặc xây dựng hệ thống cần tác nhân kiểm soát tiền. Bao gồm lưu trữ an toàn, khóa Phiên, phòng chống rò rỉ, phòng chống tấn công chèn lệnh và tích hợp khung ủy quyền MetaMask."
 homepage: https://github.com/zscole/bagman-skill
 metadata:
   {

@@ -7,6 +7,10 @@ description: |
   (3) 用AI生成页面/部分
   (4) 管理产品、表单或图库资产
   (5) 配置工作区设置和品牌
+description_en: "Integration skill for Biver Landing Page Builder API. Use when: (1) creating, updating, or deleting landing pages (2) managing subdomains (.lp.biver.id) or custom domains (3) generating pages/sections with AI (4) managing products, forms, or gallery assets (5) configuring workspace settings and branding"
+description_ar: "مهارة تكامل مع Biver Landing Page Builder API. استخدمها عند: (1) إنشاء صفحات هبوط أو تحديثها أو حذفها (2) إدارة النطاقات الفرعية (.lp.biver.id) أو النطاقات المخصصة (3) توليد الصفحات/الأقسام بالذكاء الاصطناعي (4) إدارة المنتجات أو النماذج أو أصول المعرض (5) إعداد إعدادات مساحة العمل والعلامة التجارية"
+description_ms: "Kemahiran integrasi API Pembina Halaman Pendaratan Biver. Gunakan apabila: (1) mencipta, mengemas kini atau memadam halaman pendaratan (2) mengurus subdomain (.lp.biver.id) atau domain tersuai (3) menjana halaman/bahagian dengan AI (4) mengurus produk, borang atau aset galeri (5) mengkonfigurasi tetapan ruang kerja dan penjenamaan"
+description_vi: "Kỹ năng tích hợp Biver Landing Page Builder API. Sử dụng khi: (1) tạo, cập nhật hoặc xóa trang đích (2) quản lý tên miền phụ (.lp.biver.id) hoặc tên miền tùy chỉnh (3) tạo trang/phần bằng AI (4) quản lý sản phẩm, biểu mẫu hoặc tài sản thư viện (5) cấu hình cài đặt không gian làm việc và thương hiệu"
 metadata:
   version: 1.0.4
   primaryEnv: BIVER_API_KEY

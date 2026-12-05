@@ -1,6 +1,10 @@
 ---
 name: cloudflare-image-gen
 description: 使用 Cloudflare Workers AI Flux-1-schnell 模型生成图像。当用户请求使用 Cloudflare Workers API 生成文本到图像的图像时使用。
+description_en: "Generate images using the Cloudflare Workers AI Flux-1-schnell model. Used when a user requests an image to generate text-to-image using Cloudflare Workers API."
+description_ar: "قم بإنشاء صور باستخدام نموذج Cloudflare Workers AI Flux-1-schnell. يُستخدم عندما يطلب المستخدم صورة لإنشاء نص إلى صورة باستخدام Cloudflare Workers API."
+description_ms: "Jana imej menggunakan model Cloudflare Workers AI Flux-1-schnell. Gunakan apabila pengguna meminta penjanaan imej teks-ke-imej menggunakan API Cloudflare Workers."
+description_vi: "Sử dụng mô hình Cloudflare Workers AI Flux-1-schnell để tạo hình ảnh. Sử dụng khi người dùng yêu cầu tạo hình ảnh từ văn bản bằng API Cloudflare Workers."
 
 ---
 

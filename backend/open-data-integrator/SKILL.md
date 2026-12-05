@@ -1,6 +1,10 @@
 ---
 name: "open-data-integrator"
 description: 集成开放的施工数据集。结合开放数据源以增强分析
+description_en: "Integrating open construction data sets. Incorporate open data sources to enhance analytics"
+description_ar: "دمج مجموعات بيانات البناء المفتوحة. دمج مصادر البيانات المفتوحة لتعزيز التحليلات"
+description_ms: "Integrasikan set data pembinaan terbuka. Gabungkan sumber data terbuka untuk analisis yang dipertingkatkan"
+description_vi: "Tích hợp bộ dữ liệu xây dựng mở. Kết hợp các nguồn dữ liệu mở để nâng cao phân tích"
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw": {"emoji": "🌐", "os": ["darwin", "linux", "win32"], "homepage": "https://datadrivenconstruction.io", "requires": {"bins": ["python3"]}}}
 ---

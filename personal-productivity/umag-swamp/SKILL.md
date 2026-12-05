@@ -1,6 +1,10 @@
 ---
 name: swamp
 description: "使用 Swamp 对任何 API 进行建模、测试并通过新功能丰富 *Claw — 从创意到工作集成的完整生命周期"
+description_en: "Use Swamp to model, test and enrich any API with new features *Claw — full lifecycle from idea to working integration"
+description_ar: "استخدم Swamp لتصميم واختبار وإثراء أي API بميزات جديدة *Claw — دورة حياة كاملة بدءًا من الفكرة وحتى تكامل العمل"
+description_ms: "Modelkan, uji dan perkayakan mana-mana API dengan ciri baharu menggunakan Swamp *Claw — kitaran hayat lengkap daripada idea hingga integrasi kerja"
+description_vi: "Mô hình hóa, kiểm thử và làm phong phú bất kỳ API nào bằng các tính năng mới với Swamp *Claw — vòng đời đầy đủ từ ý tưởng đến tích hợp công việc"
 version: 0.2.0
 metadata:
   openclaw:

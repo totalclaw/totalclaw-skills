@@ -8,6 +8,10 @@ description: |
   标签：[ISO]、[范围]、[全球]、[NOMEM]、[REM]。 （内存标签是信号；持久性取决于代理的内存后端。）
   不要使用when：您更喜欢自由形式的对话，其中先前的上下文会自动延续。
   输出：复制/粘贴标签备忘单+如何处理当前消息的路由规则。
+description_en: "When to use: you chat across topics and want clear boundaries to prevent topic drift. Tags: [ISO], [scope], [global], [NOMEM], [REM]. (Memory tags are signals; persistence depends on the agent's memory backend.) Do not use when: you prefer free-form conversation where prior context continues automatically. Output: copy/paste tag cheat sheet + routing rules for how to handle the current message."
+description_ar: "متى تستخدمه: عندما تتحدث عبر مواضيع وتريد حدودًا واضحة لمنع انحراف الموضوع. الوسوم: [ISO]، [النطاق]، [عالمي]، [NOMEM]، [REM]. (وسوم الذاكرة إشارة؛ الاستمرارية تعتمد على الواجهة الخلفية لذاكرة الوكيل.) لا تستخدمه عندما: تفضل محادثة حرة الشكل يستمر فيها السياق السابق تلقائيًا. المخرجات: ورقة مرجعية للوسوم جاهزة للنسخ واللصق + قواعد توجيه لكيفية التعامل مع الرسالة الحالية."
+description_ms: "Bila hendak guna: anda bersembang merentas topik dan mahukan sempadan jelas untuk mengelakkan hanyutan topik. Tag: [ISO], [Skop], [Global], [NOMEM], [REM]. (Tag memori ialah isyarat; kegigihan bergantung pada bahagian belakang memori ejen.) Jangan guna apabila: anda lebih suka Sembang bentuk bebas di mana konteks sebelumnya berterusan secara automatik. Output: helaian tipu tag salin/tampal + peraturan penghalaan untuk mengendalikan mesej semasa."
+description_vi: "Dùng khi: bạn trò chuyện xuyên chủ đề và muốn ranh giới rõ ràng để tránh trôi chủ đề. Thẻ: [ISO], [Phạm vi], [Toàn cầu], [NOMEM], [REM]. (Thẻ bộ nhớ là tín hiệu; tính bền vững phụ thuộc vào backend bộ nhớ của tác nhân.) Không dùng khi: bạn thích Trò chuyện dạng tự do nơi ngữ cảnh trước đó tự động tiếp diễn. Đầu ra: bảng ghi nhớ thẻ sao chép/dán + quy tắc định tuyến cách xử lý tin nhắn hiện tại."
 metadata:
   openclaw:
     emoji: "🏷️"

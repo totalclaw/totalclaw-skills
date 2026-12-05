@@ -2,6 +2,10 @@
 name: repomedic
 description: |
   通过明确的防护措施安全分类和修复 GitHub 依赖卫生问题。当 Dependabot PR 失败、pnpm 锁定文件损坏、出现传递性漏洞（例如 glob/lodash/brace-expansion）或 CI/Vercel 由于依赖项解析而失败时使用。优先考虑低风险修复、分支+PR 工作流程和简单的英语解释。
+description_en: "Safely triage and fix GitHub dependency hygiene issues with explicit guardrails. Use when Dependabot PRs fail, pnpm lockfiles are corrupted, transitive vulnerabilities appear (e.g., glob/lodash/brace-expansion), or CI/Vercel fails due to dependency resolution. Prioritizes low-risk fixes, branch+PR workflows, and plain-English explanations."
+description_ar: "يصنّف مشكلات نظافة تبعيات GitHub ويعالجها بأمان مع ضوابط واضحة. استخدمه عندما تفشل طلبات Dependabot أو يتلف ملف قفل pnpm أو تظهر ثغرات عابرة (مثل glob/lodash/brace-expansion) أو يفشل CI/Vercel بسبب حل التبعيات. أعطِ الأولوية للإصلاحات منخفضة المخاطر وسير عمل الفرع+PR والشروح المبسطة."
+description_ms: "Klasifikasi dan baiki isu kebersihan kebergantungan GitHub dengan langkah perlindungan yang jelas. Gunakan apabila PR Dependabot gagal, fail kunci pnpm rosak, kelemahan transitif muncul (contohnya glob/lodash/brace-expansion) atau CI/Vercel gagal disebabkan penyelesaian kebergantungan. Utamakan pembaikan berisiko rendah, aliran kerja cawangan+PR Aliran Kerja dan penjelasan bahasa Inggeris yang mudah."
+description_vi: "Phân loại an toàn và khắc phục các vấn đề vệ sinh phụ thuộc GitHub với các biện pháp bảo vệ rõ ràng. Sử dụng khi PR Dependabot thất bại, tệp khóa pnpm bị hỏng, xuất hiện lỗ hổng bắc cầu (ví dụ glob/lodash/brace-expansion) hoặc CI/Vercel thất bại do phân giải phụ thuộc. Ưu tiên các bản sửa lỗi rủi ro thấp, quy trình nhánh+PR Quy trình và giải thích bằng tiếng Anh đơn giản."
 
 ---
 

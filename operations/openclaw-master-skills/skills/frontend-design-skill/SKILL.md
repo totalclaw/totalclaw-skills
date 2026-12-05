@@ -1,6 +1,10 @@
 ---
 name: frontend-design
 description: "Build polished, conversion-aware frontends with strong visual taste, clear hierarchy, and production-grade HTML/CSS/JS. Landing pages, dashboards, components, emails, redesigns — all as working files. Avoids generic AI aesthetics. Every design has a point of view."
+description_zh: "构建精致、注重转化的前端，具备强烈的视觉品味、清晰的层次结构和生产级HTML/CSS/JS。落地页、仪表盘、组件、邮件、改版——全部作为可运行文件。避免通用的AI审美。每个设计都有独特视角。"
+description_ar: "بناء واجهات أمامية مصقولة تراعي التحويل بذوق بصري قوي وتسلسل هرمي واضح وHTML/CSS/JS بمستوى الإنتاج. صفحات الهبوط ولوحات المعلومات والمكونات والبريد الإلكتروني وإعادة التصميم — كلها كملفات عاملة. تتجنب الجماليات العامة للذكاء الاصطناعي. لكل تصميم وجهة نظر."
+description_ms: "Bina bahagian hadapan yang kemas dan peka penukaran dengan cita rasa visual yang kukuh, hierarki jelas dan HTML/CSS/JS gred pengeluaran. Halaman pendaratan, papan pemuka, komponen, e-mel, reka bentuk semula — semuanya sebagai fail berfungsi. Mengelakkan estetika AI generik. Setiap reka bentuk mempunyai sudut pandangan."
+description_vi: "Xây dựng frontend chỉn chu, chú trọng chuyển đổi với gu thẩm mỹ mạnh, phân cấp rõ ràng và HTML/CSS/JS chuẩn production. Trang đích, dashboard, component, email, thiết kế lại — tất cả dưới dạng tệp hoạt động. Tránh thẩm mỹ AI chung chung. Mỗi thiết kế đều có quan điểm riêng."
 metadata:
   openclaw:
     emoji: "🎨"

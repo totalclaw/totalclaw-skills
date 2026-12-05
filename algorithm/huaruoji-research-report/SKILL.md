@@ -1,6 +1,10 @@
 ---
 name: research-report
 description: 研究技术项目/论文并生成 PDF 导出的综合报告。模式：精简版（分析+写作）或完整版（+环境设置+实验）。参数：迭代、模式、项目路径、输出。用于论文分析、代码审查、技术报告、研究文档。
+description_en: "Research technical projects/papers and generate comprehensive reports with PDF export. Mode: Lite (Analysis + Writing) or Full (+ Environment Settings + Experimentation). Parameters: iteration, mode, project path, output. Used for paper analysis, code review, technical reports, and research documents."
+description_ar: "ابحث عن المشاريع/الأوراق الفنية وقم بإنشاء تقارير شاملة باستخدام تصدير PDF. الوضع: بسيط (تحليل + كتابة) أو كامل (+ إعداد البيئة + التجريب). المعلمات: التكرار، الوضع، مسار المشروع، الإخراج. يستخدم لتحليل الأوراق ومراجعة التعليمات البرمجية والتقارير الفنية ووثائق البحث."
+description_ms: "Kaji projek/kertas teknikal dan jana laporan komprehensif eksport PDF. Mod: ringkas (analisis+penulisan) atau penuh (+penyediaan persekitaran+eksperimen). Parameter: iterasi, mod, laluan projek, output. Untuk analisis kertas, semakan kod, laporan teknikal, dokumen penyelidikan."
+description_vi: "Nghiên cứu dự án/bài báo kỹ thuật và tạo báo cáo tổng hợp xuất PDF. Chế độ: Rút gọn (phân tích + viết) hoặc Đầy đủ (+Cài đặt môi trường + thực nghiệm). Tham số: số lần lặp, chế độ, đường dẫn dự án, đầu ra. Dùng cho phân tích bài báo, đánh giá mã, báo cáo kỹ thuật, tài liệu nghiên cứu."
 metadata: {"openclaw": {"requires": {"bins": ["pandoc"]}, "primaryEnv": "", "emoji": "📝"}}
 ---
 

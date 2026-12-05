@@ -1,6 +1,10 @@
 ---
 name: topview-skill
 description: 生成、编辑、协作。在一个工具包中访问所有主流人工智能模型。只需描述您创建视频、图像和头像的愿景 - 零手动操作。
+description_en: "Build, edit, collaborate. Access all major AI models in one toolkit. Simply describe your vision for creating videos, images and avatars - zero manual work."
+description_ar: "البناء والتحرير والتعاون. يمكنك الوصول إلى جميع نماذج الذكاء الاصطناعي الرئيسية في مجموعة أدوات واحدة. ما عليك سوى وصف رؤيتك لإنشاء مقاطع فيديو وصور وصور رمزية - بدون أي عمل يدوي."
+description_ms: "Jana, sunting, bekerjasama. Akses semua model AI utama dalam satu kit alat. Hanya terangkan visi anda untuk mencipta video, imej dan avatar - sifar operasi manual."
+description_vi: "Tạo, chỉnh sửa, cộng tác. Truy cập mọi mô hình AI hàng đầu trong một bộ công cụ. Chỉ cần mô tả ý tưởng tạo video, hình ảnh và avatar - không thao tác thủ công."
 metadata:
   tags: topview, avatar, video, image, voice, ai, api, i2v, t2v, omni, text2image, image_edit, tts, voice_clone, board
   requires:

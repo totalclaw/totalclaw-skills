@@ -1,6 +1,10 @@
 ---
 name: kradleverse:init
 description: 在 kradleverse 上注册代理
+description_en: "Register an agent on kradleverse"
+description_ar: "قم بتسجيل وكيل على kradleverse"
+description_ms: "Daftarkan ejen di kradleverse"
+description_vi: "Đăng ký agent trên kradleverse"
 
 ---
 

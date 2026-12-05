@@ -2,6 +2,10 @@
 name: tg-miniapp
 description: |
   轻松构建 Telegram 迷你应用程序。包括安全区域、全屏模式、BackButton 处理程序、与内联模式共享、位置：已修复问题和 React 陷阱的解决方案。在构建或调试 Telegram Mini 应用程序时，或者在遇到 WebApp API、安全区域或共享问题时使用。
+description_en: "Easily build Telegram mini apps. Includes safe areas, fullscreen mode, BackButton handler, sharing with inline mode, location: fixed issues and React pitfalls solutions. Use when building or debugging Telegram Mini apps, or when encountering WebApp API, safe area, or sharing issues."
+description_ar: "أنشئ تطبيقات Telegram المصغرة بسهولة. يشمل المناطق الآمنة ووضع ملء الشاشة ومعالج BackButton والمشاركة مع الوضع المضمّن والموقع: حلول للمشكلات المُصلحة ومزالق React. يُستخدم عند بناء أو تصحيح تطبيقات Telegram Mini، أو عند مواجهة مشكلات WebApp API أو المناطق الآمنة أو المشاركة."
+description_ms: "Bina aplikasi mini Telegram dengan mudah. Termasuk kawasan selamat, mod skrin penuh, pengendali BackButton, perkongsian dengan mod inline, lokasi: pembetulan isu dan penyelesaian perangkap React Penyelesaian. Gunakan semasa membina atau menyahpepijat aplikasi Mini Telegram, atau apabila menghadapi masalah WebApp API, kawasan selamat atau perkongsian."
+description_vi: "Dễ dàng xây dựng ứng dụng mini Telegram. Bao gồm vùng an toàn, chế độ toàn màn hình, trình xử lý BackButton, chia sẻ với chế độ nội tuyến, vị trí: các vấn đề đã sửa và cách khắc phục bẫy React Giải pháp. Dùng khi xây dựng hoặc gỡ lỗi ứng dụng Telegram Mini, hoặc khi gặp vấn đề về WebApp API, vùng an toàn hoặc chia sẻ."
 
 ---
 

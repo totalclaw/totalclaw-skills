@@ -1,6 +1,10 @@
 ---
 name: venice-models
 description: 探索 Venice AI 的可用模型 - LLM、图像生成器、视频、TTS、ASR 和嵌入。查看功能、定价和限制。
+description_en: "Explore Venice AI’s available models - LLM, Image Generator, Video, TTS, ASR and Embedding. View features, pricing and limitations."
+description_ar: "استكشف نماذج Venice AI المتاحة - LLM وImage Generator وVideo وTTS وASR والتضمين. عرض الميزات والأسعار والقيود."
+description_ms: "Terokai model tersedia Venice AI - LLM, penjana imej, video, TTS, ASR dan embedding. Lihat ciri, harga dan had."
+description_vi: "Khám phá các mô hình khả dụng của Venice AI - LLM, trình tạo hình ảnh, video, TTS, ASR và embedding. Xem tính năng, giá cả và giới hạn."
 homepage: https://venice.ai
 metadata:
   {

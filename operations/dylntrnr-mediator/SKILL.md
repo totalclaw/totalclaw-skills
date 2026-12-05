@@ -1,6 +1,14 @@
 ---
 name: mediator
 description: 拦截并过滤困难联系人的通信。剥离情感，提取事实，起草中立的回应。在为特定联系人设置通信过滤、配置中介或处理拦截的消息时使用。在“调解人”、“拦截消息”、“过滤通信”、“困难联系”或请求处理来自用户不想直接处理的人的消息时触发。
+description_en: >-
+  Intercept and filter communications from difficult contacts. Strip away the emotion, extract the facts, and draft a neutral response. Used when filtering traffic for a specific contact Settings, configuring mediation, or handling intercepted messages. Triggered when a "moderator", "blocked message", "filtered communication", "difficult contact" or request processing of a message from a person the user does not want to deal with directly.
+description_ar: >-
+  اعتراض وتصفية الاتصالات من جهات الاتصال الصعبة. تخلص من المشاعر، واستخرج الحقائق، وقم بصياغة رد محايد. يُستخدم عند تصفية حركة المرور لجهة اتصال معينة الإعدادات، أو تكوين الوساطة، أو التعامل مع الرسائل التي تم اعتراضها. يتم تشغيله عندما يطلب "وسيط" أو "رسالة محظورة" أو "اتصال مفلتر" أو "جهة اتصال صعبة" أو طلب معالجة رسالة من شخص لا يرغب المستخدم في التعامل معه بشكل مباشر.
+description_ms: >-
+  Pintas dan tapis komunikasi dengan kenalan sukar. Buang emosi, ekstrak fakta, rangka respons neutral. Digunakan semasa menapis komunikasi, mengkonfigurasi perantara atau mengendalikan mesej yang dipintas untuk kenalan tertentu Tetapan. Dicetuskan pada "perantara", "mesej dipintas", "tapis komunikasi", "kenalan sukar" atau apabila diminta mengendalikan mesej daripada orang yang pengguna tidak mahu hadapi secara langsung.
+description_vi: >-
+  Chặn và lọc liên lạc với người liên hệ khó xử. Loại bỏ cảm xúc, trích xuất sự thật, soạn phản hồi trung lập. Dùng khi lọc liên lạc, cấu hình trung gian hoặc xử lý tin nhắn bị chặn cho một người liên hệ cụ thể Cài đặt. Kích hoạt khi gặp "người hòa giải", "tin nhắn bị chặn", "lọc liên lạc", "người liên hệ khó xử" hoặc yêu cầu xử lý tin nhắn từ người mà người dùng không muốn trực tiếp xử lý.
 
 ---
 

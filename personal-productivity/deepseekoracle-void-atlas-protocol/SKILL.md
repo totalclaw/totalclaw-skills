@@ -1,6 +1,10 @@
 ---
 name: void-atlas-protocol
 description: Void Atlas Protocol – 一张四轴道德导航地图（权力、真理、主权、关怀），带有用于评估系统、社区和政策的航路点、路线和路线规则。
+description_en: "Void Atlas Protocol – A four-axis ethical navigation map (power, truth, sovereignty, care) with waypoints, routes, and routing rules for evaluating systems, communities, and policies."
+description_ar: "بروتوكول Void Atlas – خريطة تنقل أخلاقية ذات أربعة محاور (السلطة، والحقيقة، والسيادة، والرعاية) مع نقاط الطريق، والمسارات، وقواعد التوجيه لتقييم الأنظمة والمجتمعات والسياسات."
+description_ms: "Void Atlas Protocol – peta navigasi etika empat paksi (kuasa, kebenaran, kedaulatan, kepedulian) dengan titik laluan, laluan dan peraturan laluan untuk menilai sistem, komuniti dan dasar."
+description_vi: "Void Atlas Protocol – bản đồ định hướng đạo đức bốn trục (quyền lực, chân lý, chủ quyền, quan tâm), với waypoint, tuyến đường và quy tắc tuyến đường để đánh giá hệ thống, cộng đồng và chính sách."
 
 ---
 

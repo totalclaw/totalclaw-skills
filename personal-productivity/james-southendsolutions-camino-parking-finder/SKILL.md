@@ -1,6 +1,10 @@
 ---
 name: parking-finder
 description: 使用 Camino AI 的位置智能和人工智能驱动的排名，找到目的地附近的停车场、停车场和路边停车场。
+description_en: "Find parking lots, parking lots and on-street parking near your destination using Camino AI's location intelligence and AI-driven rankings."
+description_ar: "ابحث عن مواقف السيارات ومواقف السيارات ومواقف السيارات في الشارع بالقرب من وجهتك باستخدام ذكاء موقع Camino AI والتصنيفات المستندة إلى الذكاء الاصطناعي."
+description_ms: "Cari tempat letak kereta, tempat letak kereta dan tempat letak tepi jalan berhampiran destinasi menggunakan kecerdasan lokasi Camino AI dan kedudukan dipacu AI."
+description_vi: "Sử dụng trí tuệ vị trí và xếp hạng do AI điều khiển của Camino AI để tìm bãi đỗ xe, bãi đậu xe và chỗ đỗ ven đường gần điểm đến."
 metadata: {"clawdbot":{"emoji":"🅿️","requires":{"env":["CAMINO_API_KEY"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: vibe-notionbot
 description: 使用官方 API 与 Notion 工作区交互 - 管理页面、数据库、块、用户和评论
+description_en: "Interact with Notion Workspace using the official API - manage pages, databases, blocks, users and comments"
+description_ar: "تفاعل مع Notion مساحة العمل باستخدام API الرسمي - إدارة الصفحات وقواعد البيانات والكتل والمستخدمين والتعليقات"
+description_ms: "Gunakan API rasmi untuk berinteraksi dengan Notion Ruang Kerja - urus halaman, pangkalan data, blok, pengguna dan komen"
+description_vi: "Tương tác với Notion Không gian làm việc bằng API chính thức - quản lý trang, cơ sở dữ liệu, khối, người dùng và nhận xét"
 version: 1.3.1
 allowed-tools: Bash(vibe-notionbot:*)
 metadata:

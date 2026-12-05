@@ -2,6 +2,14 @@
 name: 2slides
 description: |
   使用 2slides API 生成由人工智能驱动的演示文稿。从文本内容创建幻灯片、匹配参考图像样式或将文档总结为演示文稿。当用户请求“创建演示文稿”、“制作幻灯片”、“生成幻灯片”、“从此内容/文档/图像创建幻灯片”或任何演示文稿创建任务时使用。支持主题选择、多种语言、同步和异步生成模式。
+description_en: >-
+  Generate AI-powered presentations with 2slides API. Create slides from text content, match reference image styles, or summarize documents into presentations. Use when the user requests "create a presentation", "make slides", "generate slides", "create slides from this content/document/image", or any presentation creation task. Supports theme selection, multiple languages, and sync and async generation modes.
+description_ar: >-
+  إنشاء عروض تقديمية مدعومة بالذكاء الاصطناعي باستخدام 2slides API. إنشاء شرائح من محتوى نصي أو مطابقة نمط صورة مرجعية أو تلخيص مستند في عرض تقديمي. يُستخدم عندما يطلب المستخدم "إنشاء عرض تقديمي" أو "إنشاء شرائح" أو "توليد شرائح" أو "إنشاء شرائح من هذا المحتوى/المستند/الصورة" أو أي مهمة إنشاء عرض تقديمي. يدعم اختيار القالب ولغات متعددة وأوضاع التوليد المتزامن وغير المتزامن.
+description_ms: >-
+  Jana pembentangan dikuasakan AI menggunakan 2slides API. Cipta slaid daripada kandungan teks, padankan gaya imej rujukan atau ringkaskan dokumen menjadi pembentangan. Gunakan apabila pengguna meminta "cipta pembentangan", "buat slaid", "jana slaid", "cipta slaid daripada kandungan/dokumen/imej ini" atau sebarang tugas penciptaan pembentangan. Menyokong pemilihan tema, pelbagai bahasa, mod penjanaan segerak dan tak segerak.
+description_vi: >-
+  Tạo bài thuyết trình do AI hỗ trợ bằng 2slides API. Tạo slide từ nội dung văn bản, khớp kiểu ảnh tham chiếu hoặc tóm tắt tài liệu thành bài thuyết trình. Sử dụng khi người dùng yêu cầu "tạo bài thuyết trình", "làm slide", "tạo slide", "tạo slide từ nội dung/tài liệu/hình ảnh này" hoặc bất kỳ nhiệm vụ tạo bài thuyết trình nào. Hỗ trợ chọn chủ đề, nhiều ngôn ngữ, chế độ tạo đồng bộ và bất đồng bộ.
 
 ---
 

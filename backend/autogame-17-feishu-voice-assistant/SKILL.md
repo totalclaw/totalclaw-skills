@@ -1,6 +1,10 @@
 ---
 name: feishu-voice-assistant
 description: 使用 Duby TTS 向飞书聊天发送语音消息（音频）。
+description_en: "Use Duby TTS to send voice messages (audio) to Feishu Chat."
+description_ar: "استخدم Duby TTS لإرسال رسائل صوتية (صوتية) إلى Feishu Chat."
+description_ms: "Hantar mesej suara (audio) ke sembang Feishu menggunakan Duby TTS."
+description_vi: "Gửi tin nhắn thoại (âm thanh) đến trò chuyện Feishu bằng Duby TTS."
 tags: [feishu, voice, tts, audio]
 ---
 

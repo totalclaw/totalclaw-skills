@@ -1,6 +1,10 @@
 ---
 name: calcom-api
 description: 与 Cal.com API v2 交互以管理日程安排、预订、活动类型、可用性和日历。在构建需要创建或管理预订、检查可用性、配置事件类型或与 Cal.com 的日程安排基础设施同步日历的集成时，请使用此技能。
+description_en: "Interact with Cal.com API v2 to manage scheduling, reservations, event types, availability, and calendar. Use this Skill when building integrations that require creating or managing reservations, checking availability, configuring event types, or synchronizing calendars with Cal.com's scheduling infrastructure."
+description_ar: "تفاعل مع Cal.com API v2 لإدارة الجدولة والحجوزات وأنواع الأحداث والتوفر والتقويم. استخدم هذا مهارة عند إنشاء عمليات التكامل التي تتطلب إنشاء الحجوزات أو إدارتها، أو التحقق من التوفر، أو تكوين أنواع الأحداث، أو مزامنة التقويمات مع البنية الأساسية للجدولة الخاصة بـ Cal.com."
+description_ms: "Berinteraksi dengan Cal.com API v2 untuk mengurus jadual, tempahan, jenis acara, ketersediaan dan kalendar. Gunakan Kemahiran ini semasa membina integrasi yang perlu mencipta atau mengurus tempahan, menyemak ketersediaan, mengkonfigurasi jenis acara atau menyegerakkan kalendar dengan infrastruktur jadual Cal.com."
+description_vi: "Tương tác với Cal.com API v2 để quản lý lịch trình, đặt chỗ, loại sự kiện, tính khả dụng và lịch. Dùng Kỹ năng này khi xây dựng tích hợp cần tạo hoặc quản lý đặt chỗ, kiểm tra tính khả dụng, cấu hình loại sự kiện hoặc đồng bộ lịch với hạ tầng lịch trình của Cal.com."
 license: MIT
 metadata:
   author: calcom

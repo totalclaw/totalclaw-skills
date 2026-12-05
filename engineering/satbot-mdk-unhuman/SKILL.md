@@ -1,6 +1,10 @@
 ---
 name: unhuman
 description: 通过 un human.domains 搜索、注册和管理域名。使用代理钱包用比特币付款。当用户想要查找可用域、注册新域、管理 DNS 记录、更新名称服务器或续订域时使用。
+description_en: "Search, register and manage domain names with un human.domains. Pay with Bitcoin using a proxy wallet. Used when users want to find available domains, register new domains, manage DNS records, update name servers, or renew domains."
+description_ar: "البحث عن أسماء النطاقات وتسجيلها وإدارتها باستخدام un human.domains. ادفع باستخدام Bitcoin باستخدام محفظة الوكيل. يُستخدم عندما يريد المستخدمون العثور على النطاقات المتاحة، أو تسجيل نطاقات جديدة، أو إدارة سجلات DNS، أو تحديث خوادم الأسماء، أو تجديد النطاقات."
+description_ms: "Cari, daftar dan urus domain melalui un human.domains. Bayar dengan Bitcoin menggunakan dompet proksi. Gunakan apabila pengguna ingin mencari domain tersedia, mendaftar domain baharu, mengurus rekod DNS, mengemas kini pelayan nama atau memperbaharui domain."
+description_vi: "Tìm kiếm, đăng ký và quản lý tên miền qua un human.domains. Thanh toán bằng Bitcoin qua ví đại lý. Sử dụng khi người dùng muốn tìm tên miền khả dụng, đăng ký tên miền mới, quản lý bản ghi DNS, cập nhật máy chủ tên hoặc gia hạn tên miền."
 metadata:
   {
     "openclaw":

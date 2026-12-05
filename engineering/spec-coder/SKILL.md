@@ -7,6 +7,14 @@ description: |
   规范和代码同步。当用户想要构建一个功能或系统时使用
   规范优先的方法，提到“规范编码”，“规范驱动的开发”，
   或者要求在编码之前编写规范。
+description_en: >-
+  Structured spec-first development workflow with a multi-role expert review gate: clarify requirements, write spec documents (requirements/design/tasks), generate code from the spec, verify with real tests, and iterate while keeping spec and code in sync. Use when the user wants to build a feature or system with a spec-first approach, mentions "spec coding", "spec-driven development", or asks to write a spec before coding.
+description_ar: >-
+  سير عمل تطوير منظم يبدأ بالمواصفات مع بوابة مراجعة خبيرة متعددة الأدوار: توضيح المتطلبات، وكتابة وثائق المواصفات (المتطلبات/التصميم/المهام)، وتوليد الكود وفق المواصفات، والتحقق عبر اختبارات فعلية، والتكرار مع الحفاظ على تزامن المواصفات والكود. استخدمها عندما يريد المستخدم بناء ميزة أو نظام بنهج يبدأ بالمواصفات، أو يذكر "البرمجة بالمواصفات"، أو "التطوير المدفوع بالمواصفات"، أو يطلب كتابة مواصفات قبل البرمجة.
+description_ms: >-
+  Aliran kerja pembangunan berorientasikan spesifikasi berstruktur dengan gerbang semakan pakar berbilang peranan: jelaskan keperluan, tulis dokumen spesifikasi (keperluan/reka bentuk/tugas), jana kod daripada spesifikasi, sahkan melalui ujian sebenar, dan ulang sambil mengekalkan penyegerakan spesifikasi dan kod. Gunakan apabila pengguna ingin membina ciri atau sistem dengan pendekatan berorientasikan spesifikasi, menyebut "pengekodan spesifikasi", "pembangunan dipacu spesifikasi", atau meminta spesifikasi ditulis sebelum pengekodan.
+description_vi: >-
+  Quy trình phát triển ưu tiên đặc tả có cấu trúc với cổng đánh giá chuyên gia đa vai trò: làm rõ yêu cầu, viết tài liệu đặc tả (yêu cầu/thiết kế/nhiệm vụ), tạo mã từ đặc tả, xác minh bằng kiểm thử thực tế, và lặp lại trong khi giữ đặc tả và mã đồng bộ. Dùng khi người dùng muốn xây dựng một tính năng hoặc hệ thống theo cách ưu tiên đặc tả, đề cập đến "lập trình đặc tả", "phát triển dựa trên đặc tả", hoặc yêu cầu viết đặc tả trước khi lập trình.
 
 ---
 

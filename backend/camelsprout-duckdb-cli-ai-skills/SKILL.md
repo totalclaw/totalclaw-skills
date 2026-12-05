@@ -2,6 +2,14 @@
 name: duckdb-en
 description: |
   DuckDB CLI 专家，用于 SQL 分析、数据处理和文件转换。用于 SQL 查询、CSV/Parquet/JSON 分析、数据库查询或数据转换。在“duckdb”、“sql”、“查询”、“数据分析”、“parquet”、“转换数据”上触发。
+description_en: >-
+  DuckDB CLI expert for SQL analytics, data processing, and file conversion. Use for SQL queries, CSV/Parquet/JSON analysis, database queries, or data transformation. Triggers on "duckdb", "sql", "query", "data analysis", "parquet", "transform data".
+description_ar: >-
+  خبير DuckDB CLI لتحليل SQL ومعالجة البيانات وتحويل الملفات. يُستخدم لاستعلامات SQL وتحليل CSV/Parquet/JSON واستعلامات قواعد البيانات أو تحويل البيانات. يُشغَّل عند "duckdb" أو "sql" أو "استعلام" أو "تحليل البيانات" أو "parquet" أو "تحويل البيانات".
+description_ms: >-
+  CLI DuckDB Pakar, untuk analisis SQL, pemprosesan data dan penukaran fail. Untuk pertanyaan SQL, analisis CSV/Parquet/JSON, pertanyaan pangkalan data atau penukaran data. Dicetuskan pada "duckdb", "sql", "pertanyaan", "analisis data", "parquet", "tukar data".
+description_vi: >-
+  DuckDB CLI Chuyên gia cho phân tích SQL, xử lý dữ liệu và chuyển đổi tệp. Dùng cho truy vấn SQL, phân tích CSV/Parquet/JSON, truy vấn cơ sở dữ liệu hoặc chuyển đổi dữ liệu. Kích hoạt trên "duckdb", "sql", "truy vấn", "phân tích dữ liệu", "parquet", "chuyển đổi dữ liệu".
 
 ---
 

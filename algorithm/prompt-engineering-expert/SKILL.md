@@ -1,6 +1,10 @@
 ---
 name: prompt-engineering-expert
 description: AI 代理提示工程、自定义指令设计和提示优化方面的高级专家
+description_en: "Advanced Expert in AI agent hint engineering, custom directive design, and hint optimization"
+description_ar: "خبير المتقدم في هندسة تلميحات وكيل الذكاء الاصطناعي وتصميم التوجيه المخصص وتحسين التلميحات"
+description_ms: "Pakar lanjutan dalam kejuruteraan gesaan Ejen AI, reka bentuk arahan tersuai dan pengoptimuman gesaan"
+description_vi: "Chuyên gia nâng cao về kỹ thuật gợi ý cho tác nhân AI, thiết kế chỉ dẫn tùy chỉnh và tối ưu hóa gợi ý"
 
 ---
 

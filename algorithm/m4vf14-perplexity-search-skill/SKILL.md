@@ -2,6 +2,10 @@
 name: perplexity-search
 description: |
   使用 Perplexity 的搜索 API 搜索网络，通过高级过滤获得排名的实时网络结果。当您需要搜索当前信息、市场研究、趋势主题或 Brave Search 不可用时使用。支持新近度过滤（日/周/月/年）并返回包含标题、URL 和片段的结构化结果。
+description_en: "Search the web with Perplexity's search API to get ranked, real-time web results with advanced filtering. Use when you need to search current information, market research, trending topics, or when Brave Search is unavailable. Supports recency filters (day/week/month/year) and returns structured results with titles, URL, and snippets."
+description_ar: "ابحث على الويب باستخدام بحث Perplexity API للحصول على نتائج ويب فورية مرتبة مع تصفية متقدمة. يُستخدم عندما تحتاج إلى البحث عن معلومات حالية أو أبحاث سوق أو مواضيع رائجة أو عندما يكون Brave Search غير متاح. يدعم تصفية الحداثة (يوم/أسبوع/شهر/سنة) ويعيد نتائج منظمة تتضمن العنوان و URL والمقتطف."
+description_ms: "Cari web menggunakan API carian Perplexity, dapatkan hasil web masa nyata berperingkat melalui penapisan lanjutan. Gunakan apabila anda perlu mencari maklumat semasa, penyelidikan pasaran, topik trend atau apabila Brave Search tidak tersedia. Menyokong penapisan kebaharuan (hari/minggu/bulan/tahun) dan mengembalikan hasil berstruktur yang mengandungi tajuk, URL dan coretan."
+description_vi: "Tìm kiếm web bằng API tìm kiếm của Perplexity, nhận kết quả web thời gian thực được xếp hạng qua bộ lọc nâng cao. Dùng khi bạn cần tìm thông tin hiện tại, nghiên cứu thị trường, chủ đề xu hướng hoặc khi Brave Search không khả dụng. Hỗ trợ lọc độ mới (ngày/tuần/tháng/năm) và trả về kết quả có cấu trúc gồm tiêu đề, URL và đoạn trích."
 metadata:
   openclaw:
     emoji: 🔍

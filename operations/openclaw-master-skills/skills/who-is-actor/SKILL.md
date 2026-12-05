@@ -11,6 +11,12 @@ description: >
   Trigger phrases include "analyze repository" "profile developers"
   "commit habits" "developer report card" "代码分析" "研发效率"
   "开发者画像" "提交习惯" "工作习惯" "参与度".
+description_en: >-
+  This skill should be used when the user wants to analyze a Git repository and profile each developer's commit habits, work habits, development efficiency, code style, code quality, and engagement index—all without installing any extra packages or running any custom scripts. It relies purely on native git CLI commands (and standard Unix text-processing utilities already present on the host) and AI-driven interpretation. Trigger phrases include "analyze repository" "profile developers" "commit habits" "developer report card" "code analysis" "R&D efficiency" "developer profile" "commit habits" "work habits" "engagement".
+description_ar: >-
+  This skill should be used when the user wants to analyze a Git repository and profile each developer's commit habits, work habits, development efficiency, code style, code quality, and engagement index — all without installing any extra packages or running any custom scripts. It relies purely on native git CLI commands (and standard Unix text-processing utilities already present on the host) and AI-driven interpretation. Trigger phrases include "analyze repository" "profile developers" "commit habits" "developer report card" "تحليل الشيفرة" "كفاءة التطوير" "ملف المطور" "عادات الإيداع" "عادات العمل" "مستوى المشاركة".
+description_ms: "Kemahiran ini patut digunakan apabila pengguna ingin menganalisis repositori Git dan memprofil tabiat komit, tabiat kerja, kecekapan pembangunan, gaya kod, kualiti kod dan indeks penglibatan setiap pembangun — semuanya tanpa memasang sebarang pakej tambahan atau menjalankan sebarang skrip tersuai. Ia bergantung semata-mata pada arahan CLI git asli (dan utiliti pemprosesan teks Unix standard yang sedia ada pada hos) serta tafsiran dipacu AI. Frasa pencetus termasuk 'analisis repositori' 'profil pembangun' 'tabiat komit' 'kad laporan pembangun' 'analisis kod' 'kecekapan pembangunan' 'profil pembangun' 'tabiat komit' 'tabiat kerja' 'penglibatan'."
+description_vi: "Who Is Actor skill để thực thi có cấu trúc, đáng tin cậy cho loại tác vụ này."
 ---
 
 # Who Is Actor — Git Repository Developer Profiling Skill

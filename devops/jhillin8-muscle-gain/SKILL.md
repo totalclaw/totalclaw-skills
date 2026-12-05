@@ -1,6 +1,10 @@
 ---
 name: muscle-gain
 description: 通过体重进展、蛋白质跟踪和力量里程碑来跟踪肌肉锻炼
+description_en: "Track muscle building with weight progress, protein tracking, and strength milestones"
+description_ar: "تتبع بناء العضلات من خلال تقدم الوزن وتتبع البروتين ومعالم القوة"
+description_ms: "Jejaki latihan otot melalui kemajuan berat badan, pemantauan protein dan pencapaian kekuatan"
+description_vi: "Theo dõi quá trình tập cơ qua tiến độ cân nặng, theo dõi protein và các cột mốc sức mạnh"
 author: clawd-team
 version: 1.0.0
 triggers:

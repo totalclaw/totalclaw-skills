@@ -1,6 +1,10 @@
 ---
 name: clawcast
 description: 通过cast管理EVM钱包、交易和网络助手的技能；涵盖入职、检查和操作程序。
+description_en: "Skill for managing EVM wallets, transactions and network assistants via cast; covers onboarding, checking and operational procedures."
+description_ar: "مهارة لإدارة محافظ EVM والمعاملات ومساعدي الشبكة عبر الإرسال؛ يغطي إجراءات الإعداد والفحص والتشغيل."
+description_ms: "Kemahiran pembantu dompet EVM, transaksi dan rangkaian melalui cast; merangkumi onboarding, semakan dan prosedur operasi."
+description_vi: "Kỹ năng quản lý ví EVM, giao dịch và trợ lý mạng thông qua cast; bao gồm hướng dẫn ban đầu, kiểm tra và quy trình thao tác."
 
 ---
 

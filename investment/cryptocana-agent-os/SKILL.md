@@ -1,6 +1,10 @@
 ---
 name: agent-os
 description: OpenClaw 的持久代理操作系统。座席可以记住各个会话，从经验中学习，协调复杂的项目，而无需重复工作。
+description_en: "Persistent agent operating system for OpenClaw. Agents can remember individual Session, learn from experience, and coordinate complex projects without duplicating work."
+description_ar: "نظام تشغيل الوكيل المستمر لـ OpenClaw. يمكن للوكلاء تذكر جلسة الفردي، والتعلم من الخبرة، وتنسيق المشاريع المعقدة دون تكرار العمل."
+description_ms: "Sistem pengendalian ejen berterusan untuk OpenClaw. Ejen boleh mengingati setiap Sesi, belajar daripada pengalaman, menyelaraskan projek kompleks tanpa kerja berulang."
+description_vi: "Hệ điều hành tác nhân bền vững cho OpenClaw. Tác nhân có thể ghi nhớ từng Phiên, học hỏi từ kinh nghiệm, điều phối các dự án phức tạp mà không cần làm lại công việc."
 
 ---
 

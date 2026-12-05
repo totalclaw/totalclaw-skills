@@ -1,6 +1,10 @@
 ---
 name: stock-price-checker
 description: 使用 yfinance 库检查股票价格。无需 API 密钥。
+description_en: "Check stock prices using yfinance library. No API key is required."
+description_ar: "تحقق من أسعار الأسهم باستخدام مكتبة yfinance. لا يلزم وجود مفتاح API."
+description_ms: "Semak harga saham menggunakan pustaka yfinance. Tidak memerlukan kunci API."
+description_vi: "Kiểm tra giá cổ phiếu bằng thư viện yfinance. Không cần khóa API."
 homepage: https://finance.yahoo.com
 metadata: {"clawdbot":{"emoji":"📈","requires":{"bins":["python3","yfinance"]}}}
 ---

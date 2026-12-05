@@ -1,6 +1,10 @@
 ---
 name: jarvis-incident-timeline-writer-01
 description: 根据日志和笔记创建精确的事件时间表。在处理需要可重复步骤、质量关卡和实际输出的开发工作时使用。
+description_en: "Create an accurate timeline of events based on logs and notes. Use when working on development work that requires repeatable steps, quality gates, and realistic output."
+description_ar: "قم بإنشاء جدول زمني دقيق للأحداث بناءً على السجلات والملاحظات. استخدمه عند العمل على أعمال التطوير التي تتطلب خطوات متكررة وبوابات عالية الجودة ومخرجات واقعية."
+description_ms: "Cipta garis masa insiden yang tepat berdasarkan log dan nota. Gunakan semasa mengendalikan kerja pembangunan yang memerlukan langkah boleh ulang, pusat pemeriksaan kualiti dan output sebenar."
+description_vi: "Tạo dòng thời gian sự kiện chính xác từ nhật ký và ghi chú. Dùng khi xử lý công việc phát triển cần các bước lặp lại được, cổng chất lượng và đầu ra thực tế."
 
 ---
 

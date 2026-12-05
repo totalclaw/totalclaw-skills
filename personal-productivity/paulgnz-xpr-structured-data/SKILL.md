@@ -1,6 +1,10 @@
 ---
 name: structured-data
 description: CSV 解析、JSON 到 CSV 转换以及 SVG 图表生成
+description_en: "CSV parsing, JSON to CSV conversion, and SVG chart generation"
+description_ar: "تحليل ملف CSV، وتحويل JSON إلى ملف CSV، وإنشاء مخطط SVG"
+description_ms: "Penghuraian CSV, penukaran JSON ke CSV dan penjanaan carta SVG"
+description_vi: "Phân tích CSV, chuyển đổi JSON sang CSV và tạo biểu đồ SVG"
 
 ---
 

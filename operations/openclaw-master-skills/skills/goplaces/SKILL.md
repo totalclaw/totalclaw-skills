@@ -1,6 +1,10 @@
 ---
 name: goplaces
 description: Query Google Places API (New) via the goplaces CLI for text search, place details, resolve, and reviews. Use for human-friendly place lookup or JSON output for scripts.
+description_zh: "通过 goplaces CLI 查询 Google Places API（新版），进行文本搜索、地点详情、解析和评论。用于人性化的地点查找，或为脚本输出 JSON。"
+description_ar: "استعلم عن Google Places API (New) عبر goplaces CLI للبحث النصي وتفاصيل الأماكن والتحقق والمراجعات. استخدمها للبحث عن الأماكن بطريقة ملائمة للبشر أو لإخراج JSON للسكربتات."
+description_ms: "Tanya API Google Places (Baharu) melalui CLI goplaces untuk carian teks, butiran tempat, penyelesaian, dan ulasan. Gunakan untuk carian tempat mesra manusia atau output JSON untuk skrip."
+description_vi: "Truy vấn API Google Places (New) qua CLI goplaces để tìm kiếm văn bản, chi tiết địa điểm, phân giải và đánh giá. Dùng để tra cứu địa điểm thân thiện với con người hoặc đầu ra JSON cho script."
 homepage: https://github.com/steipete/goplaces
 metadata: {"clawdbot":{"emoji":"📍","requires":{"bins":["goplaces"],"env":["GOOGLE_PLACES_API_KEY"]},"primaryEnv":"GOOGLE_PLACES_API_KEY","install":[{"id":"brew","kind":"brew","formula":"steipete/tap/goplaces","bins":["goplaces"],"label":"Install goplaces (brew)"}]}}
 ---

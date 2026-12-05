@@ -2,6 +2,10 @@
 name: "senior-data-engineer"
 description: |
   用于构建可扩展数据管道、ETL/ELT 系统和数据基础设施的数据工程技能。拥有 Python、SQL、Spark、Airflow、dbt、Kafka 和现代数据堆栈方面的专业知识。包括数据建模、管道编排、数据质量和数据操作。在设计数据架构、构建数据管道、优化数据工作流程、实施数据治理或解决数据问题时使用。
+description_en: "Data engineering skill for building scalable data pipelines, ETL/ELT systems, and data infrastructure. Expertise in Python, SQL, Spark, Airflow, dbt, Kafka, and the modern data stack. Includes data modeling, pipeline orchestration, data quality, and data operations. Use when designing data architecture, building data pipelines, optimizing data workflows, implementing data governance, or solving data problems."
+description_ar: "مهارة هندسة بيانات لبناء خطوط أنابيب بيانات قابلة للتوسع وأنظمة ETL/ELT والبنية التحتية للبيانات. تمتلك خبرة في Python و SQL وSpark وAirflow وdbt وKafka وحزمة البيانات الحديثة. تشمل نمذجة البيانات وتنسيق خطوط الأنابيب وجودة البيانات وعمليات البيانات. استخدمها عند تصميم بنية بيانات أو بناء خطوط أنابيب بيانات أو تحسين سير عمل البيانات أو تطبيق حوكمة البيانات أو حل مشكلات البيانات."
+description_ms: "Kejuruteraan data Kemahiran untuk membina saluran data boleh skala, sistem ETL/ELT dan infrastruktur data. Mempunyai kepakaran dalam Python, SQL, Spark, Airflow, dbt, Kafka dan tindanan data moden. Termasuk pemodelan data, orkestrasi saluran, kualiti data dan operasi data. Digunakan semasa mereka bentuk seni bina data, membina saluran data, mengoptimumkan kejuruteraan data, melaksanakan tadbir urus data atau menyelesaikan masalah data."
+description_vi: "Kỹ thuật dữ liệu Kỹ năng dùng để xây dựng pipeline dữ liệu có thể mở rộng, hệ thống ETL/ELT và hạ tầng dữ liệu. Có chuyên môn về Python, SQL, Spark, Airflow, dbt, Kafka và ngăn xếp dữ liệu hiện đại. Bao gồm mô hình hóa dữ liệu, điều phối pipeline, chất lượng dữ liệu và vận hành dữ liệu. Sử dụng khi thiết kế kiến trúc dữ liệu, xây dựng pipeline dữ liệu, tối ưu quy trình Quy trình, triển khai quản trị dữ liệu hoặc giải quyết vấn đề dữ liệu."
 
 ---
 

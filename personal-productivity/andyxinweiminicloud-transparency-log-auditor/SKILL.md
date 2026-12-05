@@ -4,6 +4,10 @@ description: |
   帮助验证技能签名事件是否记录在独立的
   可审计的透明度日志——捕获信任失败的类别
   注册表操作员可以在不被发现的情况下悄悄地重写历史记录。
+description_en: "Help verify that skill signing events are recorded in an independent, auditable transparency log — catching the trust-failure category where a registry operator can silently rewrite history undetected."
+description_ar: "المساعدة في التحقق من أن أحداث توقيع المهارات مسجّلة في سجل شفافية مستقل قابل للتدقيق — لاكتشاف فئة فشل الثقة حيث يمكن لمشغّل السجل إعادة كتابة التاريخ بهدوء دون اكتشاف."
+description_ms: "Membantu mengesahkan sama ada peristiwa tandatangan Kemahiran direkodkan dalam log ketelusan bebas yang boleh diaudit—menangkap kategori kegagalan kepercayaan di mana pengendali daftar boleh menulis semula sejarah secara senyap tanpa dikesan."
+description_vi: "Giúp xác minh sự kiện ký Kỹ năng có được ghi vào nhật ký minh bạch độc lập có thể kiểm toán không — nắm bắt nhóm thất bại tin cậy mà nhà điều hành registry có thể âm thầm viết lại lịch sử mà không bị phát hiện."
 version: 1.0.0
 metadata:
   openclaw:

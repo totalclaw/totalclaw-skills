@@ -1,6 +1,10 @@
 ---
 name: trending-skills
 description: 获取 Skills.sh 趋势排名。在询问技能排名或流行工具时使用。
+description_en: "Get Skills.sh trending rankings. Used when asking about Skill rankings or popular tools."
+description_ar: "احصل على تصنيفات Skills.sh الشائعة. يُستخدم عند السؤال عن تصنيفات مهارة أو الأدوات الشائعة."
+description_ms: "Dapatkan kedudukan trend Skills.sh. Gunakan apabila bertanya tentang kedudukan Kemahiran atau alat popular."
+description_vi: "Lấy bảng xếp hạng xu hướng Skills.sh. Dùng khi hỏi về xếp hạng Kỹ năng hoặc công cụ phổ biến."
 
 ---
 

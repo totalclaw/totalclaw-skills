@@ -1,6 +1,10 @@
 ---
 name: moonbanking
 description: 完全访问 Moon Banking API 端点，获取地球上每家银行的数据，包括故事、投票、分数、搜索、国家概况、世界概况、加密友好性等。需要 MOON_BANKING_API_KEY 环境变量。
+description_en: "Full access to Moon Banking API endpoints for data on every bank on earth, including stories, votes, scores, search, country profiles, world profiles, crypto-friendliness, and more. Requires the MOON_BANKING_API_KEY environment variable."
+description_ar: "وصول كامل إلى نقاط نهاية Moon Banking API، للحصول على بيانات كل بنك على وجه الأرض، بما في ذلك القصص والتصويتات والدرجات والبحث وملفات الدول والملفات العالمية ومدى التوافق مع العملات المشفرة وغيرها. يتطلب متغير البيئة MOON_BANKING_API_KEY."
+description_ms: "Akses penuh kepada titik akhir Moon Banking API, dapatkan data setiap bank di dunia, termasuk cerita, undian, skor, carian, profil negara, gambaran dunia, keserasian kripto dan lain-lain. Memerlukan pemboleh ubah persekitaran MOON_BANKING_API_KEY."
+description_vi: "Truy cập đầy đủ các điểm cuối Moon Banking API, lấy dữ liệu của mọi ngân hàng trên thế giới, bao gồm câu chuyện, bình chọn, điểm số, tìm kiếm, tổng quan quốc gia, tổng quan thế giới, mức độ thân thiện với tiền mã hóa, v.v. Yêu cầu biến môi trường MOON_BANKING_API_KEY."
 homepage: https://docs.moonbanking.com/openclaw-skill
 requires:
   env: ["MOON_BANKING_API_KEY"]

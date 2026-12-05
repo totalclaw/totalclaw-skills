@@ -5,6 +5,10 @@ description: |
   当用户询问 ClinVar 分类、临床意义、
   致病性、gnomAD 频率、群体遗传学或基因的临床数据。
   功能：按基因搜索临床变异，获得详细的变异注释。
+description_en: "Query clinical variant data from ClinVar and gnomAD via Clarity Protocol. Use when users ask about ClinVar classifications, clinical significance, pathogenicity, gnomAD frequencies, population genetics or clinical data for genes. Features: search clinical variants by gene, get detailed variant annotations."
+description_ar: "الاستعلام عن بيانات المتغيرات السريرية من ClinVar وgnomAD عبر Clarity Protocol. استخدمها عندما يسأل المستخدم عن تصنيفات ClinVar، أو الأهمية السريرية، أو الإمراضية، أو ترددات gnomAD، أو علم الوراثة السكانية، أو البيانات السريرية للجينات. الوظائف: البحث عن المتغيرات السريرية حسب الجين، والحصول على تعليقات مفصلة على المتغيرات."
+description_ms: "Kuiri data variasi klinikal daripada ClinVar dan gnomAD melalui Clarity Protocol. Gunakan apabila pengguna bertanya tentang klasifikasi ClinVar, kepentingan klinikal, patogenisiti, kekerapan gnomAD, genetik populasi atau data klinikal gen. Ciri: cari variasi klinikal mengikut gen, dapatkan anotasi variasi terperinci."
+description_vi: "Truy vấn dữ liệu biến thể lâm sàng từ ClinVar và gnomAD qua Clarity Protocol. Dùng khi người dùng hỏi về phân loại ClinVar, ý nghĩa lâm sàng, mức độ gây bệnh, tần suất gnomAD, di truyền quần thể hoặc dữ liệu lâm sàng của gen. Tính năng: tìm kiếm biến thể lâm sàng theo gen, nhận chú giải biến thể chi tiết."
 license: MIT
 compatibility: Requires internet access to clarityprotocol.io. Optional CLARITY_API_KEY env var for 100 req/min (vs 10 req/min).
 metadata:

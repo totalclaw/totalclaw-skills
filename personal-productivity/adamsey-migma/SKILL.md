@@ -1,6 +1,10 @@
 ---
 name: migma
 description: 从终端生成、发送、验证和导出人工智能驱动的电子邮件；使用 Migma CLI 管理联系人、细分、标签、域和 Webhooks。
+description_en: "Generate, send, validate and export AI-powered emails from your terminal; manage contacts, segments, tags, domains and webhooks with Migma CLI."
+description_ar: "إنشاء وإرسال والتحقق من صحة وتصدير رسائل البريد الإلكتروني المدعومة بالذكاء الاصطناعي من جهازك الطرفي؛ إدارة جهات الاتصال والشرائح والعلامات والمجالات وخطافات الويب باستخدام Migma CLI."
+description_ms: "Jana, hantar, sahkan dan eksport e-mel dipacu AI dari terminal; urus kenalan, segmen, tag, domain dan Webhook menggunakan Migma CLI."
+description_vi: "Tạo, gửi, xác minh và xuất email do AI điều khiển từ terminal; dùng Migma CLI để quản lý liên hệ, phân khúc, thẻ, tên miền và Webhooks."
 metadata:
   openclaw:
     requires:

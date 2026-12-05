@@ -1,6 +1,10 @@
 ---
 name: tushare-finance
 description: 获取中国金融市场数据（A股、港股、美股、基金、期货、债券）。支持220+个Tushare Pro接口：股票行情、财务报表、宏观经济指标。当用户请求股价数据、财务分析、指数行情、GDP/CPI等宏观数据时使用。
+description_en: "Obtain China financial market data (A shares, Hong Kong stocks, US stocks, funds, futures, bonds). Supports 220+ Tushare Pro interfaces: stock quotes, financial statements, and macroeconomic indicators. It is used when users request macro data such as stock price data, financial analysis, index prices, GDP/CPI, etc."
+description_ar: "الحصول على بيانات السوق المالية الصينية (الأسهم A، أسهم هونج كونج، الأسهم الأمريكية، الصناديق، العقود الآجلة، السندات). يدعم أكثر من 220 واجهة Tushare Pro: أسعار الأسهم والبيانات المالية ومؤشرات الاقتصاد الكلي. يتم استخدامه عندما يطلب المستخدمون بيانات كلية مثل بيانات أسعار الأسهم، والتحليل المالي، وأسعار المؤشرات، والناتج المحلي الإجمالي/مؤشر أسعار المستهلك، وما إلى ذلك."
+description_ms: "Dapatkan data pasaran kewangan China (A-share, HK, AS, dana, niaga hadapan, bon). Menyokong 220+ antara muka Tushare Pro: sebut harga saham, penyata kewangan, penunjuk makroekonomi. Gunakan apabila pengguna meminta data harga saham, analisis kewangan, sebut harga indeks, data makro seperti KDNK/CPI."
+description_vi: "Lấy dữ liệu thị trường tài chính Trung Quốc (A-share, H-share, Mỹ, quỹ, hợp đồng tương lai, trái phiếu). Hỗ trợ hơn 220 giao diện Tushare Pro: báo giá cổ phiếu, báo cáo tài chính, chỉ số kinh tế vĩ mô. Dùng khi người dùng yêu cầu dữ liệu giá cổ phiếu, phân tích tài chính, báo giá chỉ số, dữ liệu vĩ mô như GDP/CPI."
 allowed-tools:
   - Bash(python:*)
   - Read

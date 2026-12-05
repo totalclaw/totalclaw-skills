@@ -2,6 +2,10 @@
 name: tokenguard
 version: 1.0.0
 description: AI 代理的 API 成本监护人。跟踪支出、实施限制、防止成本失控。对于任何进行付费 API 调用的代理来说都是必不可少的。
+description_en: "API Cost Guardian for AI agents. Track spending, enforce limits, and prevent costs from spiraling out of control. Required for any proxy making paid API calls."
+description_ar: "API حارس التكلفة لوكلاء الذكاء الاصطناعي. تتبع الإنفاق، وفرض الحدود، ومنع التكاليف من الخروج عن نطاق السيطرة. مطلوب لأي وكيل يقوم بإجراء مكالمات مدفوعة API."
+description_ms: "Penjaga kos API untuk Ejen AI. Jejak perbelanjaan, laksanakan had, cegah kos tidak terkawal. Penting untuk mana-mana ejen yang membuat panggilan API berbayar."
+description_vi: "Người giám sát chi phí API cho tác nhân AI. Theo dõi chi tiêu, áp đặt giới hạn, ngăn chi phí mất kiểm soát. Không thể thiếu với bất kỳ tác nhân nào thực hiện cuộc gọi API trả phí."
 author: PaxSwarm
 license: MIT
 homepage: https://clawhub.com/skills/tokenguard

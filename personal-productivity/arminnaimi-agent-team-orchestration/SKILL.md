@@ -2,6 +2,10 @@
 name: agent-team-orchestration
 description: |
   通过定义的角色、任务生命周期、移交协议和审核工作流程来协调多代理团队。在以下情况下使用：(1) 建立由 2 个以上具有不同专业知识的代理组成的团队，(2) 定义任务路由和生命周期（收件箱 → 规范 → 构建 → 审核 → 完成），(3) 在代理之间创建移交协议，(4) 建立审核和质量门控，(5) 管理代理之间的异步通信和工件共享。
+description_en: "Coordinate multi-agent teams through defined roles, task lifecycle, handoff protocols, and review workflows. Use when: (1) establishing a team of 2+ agents with distinct expertise, (2) defining task routing and lifecycle (inbox → spec → build → review → done), (3) creating handoff protocols between agents, (4) establishing review and quality gates, (5) managing asynchronous communication and artifact sharing between agents."
+description_ar: "ينسّق فرقًا متعددة الوكلاء عبر أدوار محددة ودورة حياة المهام وبروتوكولات التسليم وسير عمل المراجعة. استخدمه في الحالات التالية: (1) إنشاء فريق من وكيلين أو أكثر بخبرات مختلفة، (2) تحديد توجيه المهام ودورة حياتها (الوارد → المواصفات → البناء → المراجعة → الإنجاز)، (3) إنشاء بروتوكولات تسليم بين الوكلاء، (4) إنشاء مراجعة وبوابات جودة، (5) إدارة التواصل غير المتزامن ومشاركة المخرجات بين الوكلاء."
+description_ms: "Selaraskan pasukan berbilang ejen melalui Peranan yang ditentukan, kitaran hayat tugas, protokol penyerahan dan proses semakan Aliran Kerja. Gunakan apabila: (1) membentuk pasukan 2+ ejen dengan kepakaran berbeza, (2) menentukan penghalaan dan kitaran hayat tugas (peti masuk → spesifikasi → bina → semak → selesai), (3) mencipta protokol penyerahan antara ejen, (4) mewujudkan semakan dan gating kualiti, (5) mengurus komunikasi tak segerak dan perkongsian artifak antara ejen."
+description_vi: "Phối hợp nhóm đa tác nhân thông qua các Vai trò, vòng đời tác vụ, giao thức bàn giao và quy trình Quy trình được xác định. Sử dụng khi: (1) thiết lập nhóm gồm 2+ tác nhân có chuyên môn khác nhau, (2) xác định định tuyến và vòng đời tác vụ (hộp thư đến → đặc tả → xây dựng → đánh giá → hoàn thành), (3) tạo giao thức bàn giao giữa các tác nhân, (4) thiết lập đánh giá và cổng chất lượng, (5) quản lý giao tiếp bất đồng bộ và chia sẻ tạo tác giữa các tác nhân."
 
 ---
 

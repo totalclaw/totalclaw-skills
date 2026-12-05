@@ -1,6 +1,10 @@
 ---
 name: creaa-ai
 description: Creaa AI - 生成和编辑图像，并通过 Creaa.ai API 生成视频。文本转图像、图像编辑、文本转视频、图像转视频，具有多种 AI 模型。
+description_en: "Creaa AI - Generate and edit images and generate videos with Creaa.ai API. Text to image, image editing, text to video, image to video, with multiple AI models."
+description_ar: "Creaa AI - إنشاء وتحرير الصور وإنشاء مقاطع الفيديو باستخدام Creaa.ai API. تحويل النص إلى صورة، تحرير الصور، تحويل النص إلى فيديو، تحويل الصورة إلى فيديو، باستخدام نماذج الذكاء الاصطناعي المتعددة."
+description_ms: "Creaa AI - jana dan edit imej, serta jana video melalui Creaa.ai API. Teks ke imej, suntingan imej, teks ke video, imej ke video, dengan pelbagai model AI."
+description_vi: "Creaa AI - Tạo và chỉnh sửa hình ảnh, đồng thời tạo video qua API Creaa.ai. Văn bản thành hình ảnh, chỉnh sửa hình ảnh, văn bản thành video, hình ảnh thành video, với nhiều mô hình AI."
 user-invocable: true
 homepage: https://creaa.ai
 ---

@@ -1,6 +1,10 @@
 ---
 name: react-state-management
 description: Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state management solutions.
+description_zh: "使用 Redux Toolkit、Zustand、Jotai 和 React Query 掌握现代 React 状态管理。适用于设置全局状态、管理服务端状态，或在多种状态管理方案之间做选择。"
+description_ar: "أتقن إدارة الحالة الحديثة في React باستخدام Redux Toolkit وZustand وJotai وReact Query. استخدمه عند إعداد الحالة العامة، أو إدارة حالة الخادم، أو الاختيار بين حلول إدارة الحالة."
+description_ms: "Kuasai pengurusan keadaan React moden dengan Redux Toolkit, Zustand, Jotai dan React Query. Gunakan semasa menyediakan keadaan global, mengurus keadaan pelayan atau memilih antara penyelesaian pengurusan keadaan."
+description_vi: "Thành thạo quản lý trạng thái React hiện đại với Redux Toolkit, Zustand, Jotai và React Query. Dùng khi thiết lập trạng thái toàn cục, quản lý trạng thái máy chủ hoặc chọn giữa các giải pháp quản lý trạng thái."
 ---
 
 # React State Management

@@ -1,6 +1,10 @@
 ---
 name: dc-weather
 description: 使用 Open-Meteo API 检查华盛顿特区的天气。当用户询问华盛顿特区的天气、当前状况或需要华盛顿特区的天气预报时使用。
+description_en: "Check the weather in Washington, DC using Open-Meteo API. Used when a user asks about the weather in Washington, DC, current conditions, or needs a weather forecast for Washington, DC."
+description_ar: "تحقق من الطقس في واشنطن العاصمة باستخدام Open-Meteo API. يُستخدم عندما يسأل المستخدم عن الطقس في واشنطن العاصمة، أو الظروف الحالية، أو يحتاج إلى توقعات الطقس لواشنطن العاصمة."
+description_ms: "Gunakan Open-Meteo API untuk menyemak cuaca di Washington DC. Gunakan apabila pengguna bertanya tentang cuaca di Washington DC, keadaan semasa atau memerlukan ramalan cuaca Washington DC."
+description_vi: "Sử dụng Open-Meteo API để kiểm tra thời tiết ở Washington D.C. Dùng khi người dùng hỏi về thời tiết Washington D.C., điều kiện hiện tại hoặc cần dự báo thời tiết Washington D.C."
 
 ---
 

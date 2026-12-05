@@ -2,6 +2,14 @@
 name: plsreadme
 description: |
   通过 plsreadme.com 将 Markdown 文件和文本共享为干净、可读的 Web 链接。当有人要求共享文档、README、PRD、提案、注释或任何 Markdown 作为可共享链接时使用。还会触发“创建预览链接”、“将其共享为页面”或“使其可读”。需要 plsreadme MCP 服务器 (npx plsreadme-mcp)。
+description_en: >-
+  Share Markdown files and text as clean, readable web links via plsreadme.com. Use when someone asks to share a document, README, PRD, proposal, notes or any Markdown as a shareable link. Also triggers on "create a preview link", "share this as a page" or "make it readable". Requires the plsreadme MCP server (npx plsreadme-mcp).
+description_ar: >-
+  مشاركة ملفات Markdown والنصوص كروابط ويب نظيفة وقابلة للقراءة عبر plsreadme.com. استخدمها عندما يطلب أحد مشاركة مستند أو README أو PRD أو عرض أو ملاحظات أو أي Markdown كرابط قابل للمشاركة. تُفعّل أيضًا مع "إنشاء رابط معاينة" أو "مشاركتها كصفحة" أو "جعلها قابلة للقراءة". تتطلب خادم plsreadme MCP (npx plsreadme-mcp).
+description_ms: >-
+  Kongsi fail dan teks Markdown sebagai pautan web yang bersih dan mudah dibaca melalui plsreadme.com. Gunakan apabila seseorang meminta untuk berkongsi dokumen, README, PRD, cadangan, nota atau mana-mana Markdown sebagai pautan yang boleh dikongsi. Turut mencetuskan "cipta pautan pratonton", "kongsi ini sebagai halaman" atau "jadikan ia boleh dibaca". Memerlukan pelayan plsreadme MCP (npx plsreadme-mcp).
+description_vi: >-
+  Chia sẻ tệp Markdown và văn bản dưới dạng liên kết web gọn gàng, dễ đọc qua plsreadme.com. Sử dụng khi ai đó yêu cầu chia sẻ tài liệu, README, PRD, đề xuất, ghi chú hoặc bất kỳ Markdown nào dưới dạng liên kết có thể chia sẻ. Cũng kích hoạt khi "tạo liên kết xem trước", "chia sẻ dưới dạng trang" hoặc "làm cho dễ đọc". Cần máy chủ plsreadme MCP (npx plsreadme-mcp).
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: incidentio
 description: 通过 Incident.io REST API 管理事件。创建、查看、更新、升级和解决事件。检查严重性、状态和事件后更新。需要 INCIDENTIO_API_KEY 环境变量。
+description_en: "Manage incidents via Incident.io REST API. Create, view, update, escalate and resolve incidents. Check severity, status, and post-event updates. Requires the INCIDENTIO_API_KEY environment variable."
+description_ar: "إدارة الحوادث عبر Incident.io REST API. إنشاء الحوادث وعرضها وتحديثها وتصعيدها وحلها. تحقق من الخطورة والحالة وتحديثات ما بعد الحدث. يتطلب INCIDENTIO_API_KEY متغير البيئة."
+description_ms: "Urus insiden melalui Incident.io REST API. Cipta, lihat, kemas kini, naik taraf dan selesaikan insiden. Semak keterukan, status dan kemas kini selepas insiden. Memerlukan pemboleh ubah persekitaran INCIDENTIO_API_KEY."
+description_vi: "Quản lý sự cố qua Incident.io REST API. Tạo, xem, cập nhật, nâng cấp và giải quyết sự cố. Kiểm tra mức độ nghiêm trọng, trạng thái và cập nhật sau sự cố. Yêu cầu biến môi trường INCIDENTIO_API_KEY."
 metadata:
   openclaw:
     emoji: "🚨"

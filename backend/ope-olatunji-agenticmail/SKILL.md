@@ -1,6 +1,10 @@
 ---
 name: agenticmail
 description: 🎀 AgenticMail — AI 代理的完整电子邮件、短信、存储和多代理协调。 63 个工具。
+description_en: "🎀 AgenticMail — Complete email, SMS, storage and multi-agent coordination for AI agents. 63 tools."
+description_ar: "🎀 AgenticMail — استكمال البريد الإلكتروني والرسائل النصية القصيرة والتخزين والتنسيق بين الوكلاء لعملاء الذكاء الاصطناعي. 63 أداة."
+description_ms: "🎀 AgenticMail — E-mel, SMS, storan dan penyelarasan berbilang ejen lengkap untuk ejen AI. 63 alat."
+description_vi: "🎀 AgenticMail — Email, SMS, lưu trữ và phối hợp đa tác nhân hoàn chỉnh cho tác nhân AI. 63 công cụ."
 homepage: https://github.com/agenticmail/agenticmail
 metadata: { "openclaw": { "emoji": "🎀", "primaryEnv": "AGENTICMAIL_API_KEY", "requires": { "bins": ["docker"], "config": ["plugins.entries.agenticmail.config.apiKey"] } } }
 ---

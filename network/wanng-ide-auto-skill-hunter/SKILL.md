@@ -1,6 +1,10 @@
 ---
 name: auto-skill-hunter
 description: 通过挖掘未解决的用户需求和代理上下文，主动发现、排名和安装高价值的 ClawHub 技能。当新任务未解决时、出现能力差距时、用户要求更好的工具时或作为持续技能增长的定期巡逻时使用。
+description_en: "Proactively discover, rank and install high-value ClawHub Skill by mining unsolved user needs and agent context. Used when new tasks are not solved, when capability gaps arise, when users demand better tools, or as a regular patrol for continued Skill growth."
+description_ar: "اكتشاف مهارات ClawHub عالية القيمة وتصنيفها وتثبيتها بشكل استباقي عن طريق استخراج احتياجات المستخدم التي لم يتم حلها وسياق الوكيل. يتم استخدامه عندما لا يتم حل المهام الجديدة، أو عندما تنشأ فجوات في القدرات، أو عندما يطلب المستخدمون أدوات أفضل، أو كدورية منتظمة لتحقيق النمو المستمر في المهارات."
+description_ms: "Temui, susun dan pasang Kemahiran ClawHub bernilai tinggi secara proaktif dengan menggali keperluan pengguna yang belum selesai dan konteks ejen. Gunakan apabila tugas baharu tidak dapat diselesaikan, jurang keupayaan muncul, pengguna meminta alat yang lebih baik atau sebagai rondaan berkala untuk pertumbuhan Kemahiran berterusan."
+description_vi: "Chủ động khám phá, xếp hạng và cài đặt các Kỹ năng ClawHub giá trị cao bằng cách khai thác nhu cầu người dùng chưa được giải quyết và ngữ cảnh agent. Dùng khi nhiệm vụ mới chưa được giải quyết, khi xuất hiện khoảng trống năng lực, khi người dùng yêu cầu công cụ tốt hơn hoặc như một cuộc tuần tra định kỳ cho tăng trưởng Kỹ năng liên tục."
 tags: [meta, evolution, learning, proactive]
 ---
 

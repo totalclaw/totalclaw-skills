@@ -2,6 +2,13 @@
 name: expense-tracker
 description: |
   只需说出您的支出即可 - 您的人工智能会对其进行记录、分类并根据您的预算进行跟踪。没有应用程序，没有表格，没有摩擦。支持自然语言，例如“在 Costco 花了 45 美元”或“与 Jake 分享了 90 美元的晚餐”。 16 个自动类别、每月预算提醒、每周和每月报告。完全在本地运行 - 您的支出数据保留在您的计算机上。
+description_en: >-
+  Just say what you spent — your AI logs it, categorizes it, and tracks it against your budget. No app, no forms, no friction. Supports natural language like "spent $45 at Costco" or "shared a $90 dinner with Jake". 16 auto-categories, monthly budget alerts, weekly and monthly reports. Runs fully locally — your spending data stays on your computer.
+description_ar: >-
+  فقط قل ما أنفقته — يسجله مساعدك الذكي ويصنفه ويتتبعه وفق ميزانيتك. لا تطبيق، لا جداول، لا تعقيد. يدعم اللغة الطبيعية مثل "أنفقت 45 دولارًا في Costco" أو "شاركت عشاءً بـ 90 دولارًا مع Jake". 16 فئة تلقائية، وتنبيهات ميزانية شهرية، وتقارير أسبوعية وشهرية. يعمل محليًا بالكامل — تبقى بيانات نفقاتك على جهازك.
+description_ms: >-
+  Cukup sebut perbelanjaan anda - AI anda merekod, mengkategorikan dan menjejaknya mengikut bajet anda. Tiada aplikasi, tiada borang, tiada kerumitan. Menyokong bahasa semula jadi seperti "belanja $45 di Costco" atau "kongsi makan malam $90 dengan Jake". 16 kategori automatik, peringatan bajet bulanan, laporan mingguan dan bulanan. Berjalan sepenuhnya secara setempat - data perbelanjaan anda kekal di komputer anda.
+description_vi: "Chỉ cần nói ra khoản chi của bạn - AI sẽ ghi lại, phân loại và theo dõi theo ngân sách. Không ứng dụng, không biểu mẫu, không rắc rối. Hỗ trợ ngôn ngữ tự nhiên, ví dụ “chi 45 đô tại Costco” hoặc “chia sẻ bữa tối 90 đô với Jake”. 16 danh mục tự động, nhắc ngân sách hàng tháng, báo cáo hàng tuần và hàng tháng. Chạy hoàn toàn cục bộ - dữ liệu chi tiêu của bạn lưu trên máy tính."
 version: "1.0.2"
 category: finance
 tags: [expenses, budget, finance, spending, personal-finance, tracking, reports, money, frugal, budgeting, natural-language, local]

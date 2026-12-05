@@ -1,6 +1,10 @@
 ---
 name: qrcode
 description: 生成具有自定义颜色、形状和纠错功能的样式 QR 码 (SVG/PNG/JPG)。代理应显示生成的文件。安全：所有输出都保存到工作区根目录。
+description_en: "Generate styled QR codes (SVG/PNG/JPG) with custom colors, shapes and error correction. The agent should display the generated files. Security: All output is saved to the Workspace root directory."
+description_ar: "قم بإنشاء رموز QR مصممة (SVG/PNG/JPG) بألوان وأشكال مخصصة وتصحيح الأخطاء. يجب على الوكيل عرض الملفات التي تم إنشاؤها. الأمان: يتم حفظ كافة المخرجات في الدليل الجذر لمساحة العمل."
+description_ms: "Jana kod QR bergaya (SVG/PNG/JPG) dengan warna, bentuk dan pembetulan ralat tersuai. Ejen harus memaparkan fail yang dijana. Keselamatan: semua output disimpan ke direktori akar Ruang Kerja."
+description_vi: "Tạo mã QR có kiểu dáng tùy chỉnh màu sắc, hình dạng và sửa lỗi (SVG/PNG/JPG). Tác nhân nên hiển thị tệp đã tạo. An toàn: mọi đầu ra được lưu vào thư mục gốc Không gian làm việc."
 homepage: https://github.com/HeXavi8/skills
 metadata:
   {

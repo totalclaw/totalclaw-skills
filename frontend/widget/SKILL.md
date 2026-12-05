@@ -1,6 +1,10 @@
 ---
 name: widget
 description: 在 macOS 上创建、更新、隐藏、显示、列出和删除 Übersicht 桌面小部件。每当用户请求桌面小部件、桌面小工具或小部件时，请使用此技能。
+description_en: "Create, update, hide, show, list and delete Übersicht desktop widgets on macOS. Use this Skill whenever the user requests a desktop widget, desktop widget, or widget."
+description_ar: "قم بإنشاء وتحديث وإخفاء وإظهار وإدراج وحذف أدوات سطح المكتب Übersicht على macOS. استخدم مهارة عندما يطلب المستخدم عنصر واجهة مستخدم لسطح المكتب، أو عنصر واجهة مستخدم لسطح المكتب، أو عنصر واجهة مستخدم."
+description_ms: "Cipta, kemas kini, sembunyikan, paparkan, senaraikan dan padam widget desktop Übersicht pada macOS. Gunakan Kemahiran ini setiap kali pengguna meminta widget desktop, alat desktop atau widget."
+description_vi: "Trên macOS, hãy tạo, cập nhật, ẩn, hiện, liệt kê và xóa tiện ích màn hình Übersicht. Dùng Kỹ năng này mỗi khi người dùng yêu cầu tiện ích màn hình, công cụ màn hình hoặc tiện ích."
 argument-hint: "[operation, e.g. add a clock / hide the pomodoro / list all widgets]"
 allowed-tools: Bash(bash *), Bash(cp *), Bash(mv *), Bash(rm *), Bash(ls *), Write, Edit
 ---

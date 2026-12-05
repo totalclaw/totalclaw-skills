@@ -2,6 +2,10 @@
 name: token-saver
 version: 3.0.0
 description: 通过模型感知优化降低 OpenClaw AI 成本。具有基于模型上下文窗口的动态压缩预设、智能文件压缩以及具有回退功能的强大模型检测。支持 Claude、GPT-4、Gemini、DeepSeek 等。
+description_en: "Reduce OpenClaw AI costs through model-aware optimization. Features dynamic compression presets based on the model context window, intelligent file compression, and powerful model detection with fallback capabilities. Supports Claude, GPT-4, Gemini, DeepSeek, etc."
+description_ar: "تقليل OpenClaw تكاليف الذكاء الاصطناعي من خلال التحسين المراعي للنموذج. يتميز بإعدادات الضغط الديناميكي المسبقة استنادًا إلى نافذة سياق النموذج، وضغط الملفات الذكي، والكشف القوي عن النموذج مع إمكانات احتياطية. يدعم Claude، GPT-4، Gemini، DeepSeek، إلخ."
+description_ms: "Kurangkan kos AI OpenClaw melalui pengoptimuman sedar model. Mempunyai pratetap pemampatan dinamik berdasarkan tetingkap konteks model, pemampatan fail pintar dan pengesanan model mantap dengan keupayaan sandaran. Menyokong Claude, GPT-4, Gemini, DeepSeek dan lain-lain."
+description_vi: "Giảm chi phí AI OpenClaw thông qua tối ưu nhận thức mô hình. Có các cài đặt nén động dựa trên cửa sổ ngữ cảnh mô hình, nén tệp thông minh và phát hiện mô hình mạnh mẽ với khả năng dự phòng. Hỗ trợ Claude, GPT-4, Gemini, DeepSeek, v.v."
 
 ---
 

@@ -2,6 +2,10 @@
 name: oura-analytics
 description: |
   Oura Ring 数据集成和分析。从 Oura Cloud API 获取睡眠分数、准备情况、活动、HRV 和趋势。生成自动报告、与生产力的相关性以及针对低恢复日的基于触发器的警报。需要 OURA_API_TOKEN（在 cloud.ouraring.com 获取）。
+description_en: "Oura Ring data integration and analysis. Fetch sleep scores, readiness, activity, HRV, and trends from Oura Cloud API. Generate automated reports, correlations with productivity, and trigger-based alerts for low recovery days. Requires OURA_API_TOKEN (obtain at cloud.ouraring.com)."
+description_ar: "تكامل وتحليل بيانات Oura Ring. اجلب درجات النوم والجاهزية والنشاط وHRV والاتجاهات من API السحابي لـ Oura. أنشئ تقارير تلقائية وارتباطات بالإنتاجية وتنبيهات قائمة على المحفزات لأيام التعافي المنخفض. يتطلب OURA_API_TOKEN (يُحصل عليه من cloud.ouraring.com)."
+description_ms: "Integrasi dan analisis data Oura Ring. Dapatkan skor tidur, kesediaan, aktiviti, HRV dan trend daripada Oura Cloud API. Hasilkan laporan automatik, korelasi dengan produktiviti dan amaran berasaskan pencetus untuk hari pemulihan rendah. Memerlukan OURA_API_TOKEN (dapatkan di cloud.ouraring.com)."
+description_vi: "Tích hợp và phân tích dữ liệu Oura Ring. Lấy điểm giấc ngủ, mức sẵn sàng, hoạt động, HRV và xu hướng từ API Oura Cloud. Tạo báo cáo tự động, tương quan với năng suất và cảnh báo dựa trên trình kích hoạt cho những ngày phục hồi thấp. Cần OURA_API_TOKEN (lấy tại cloud.ouraring.com)."
 metadata: {"openclaw":{"requires":{"bins":["python3"],"env":["OURA_API_TOKEN"]},"homepage":"https://github.com/kesslerio/oura-analytics-openclaw-skill"}}
 ---
 

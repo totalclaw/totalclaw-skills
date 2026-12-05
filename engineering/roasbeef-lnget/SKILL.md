@@ -2,6 +2,10 @@
 name: lnget
 description: |
   安装并使用 lnget，这是一个具有自动 L402 支付支持的 Lightning 原生 HTTP 客户端。在 Lightning 付费专区下载文件、管理 L402 代币、检查 Lightning 后端状态或发出可能需要小额支付的 HTTP 请求时使用。
+description_en: "Install and use lnget, a Lightning-native HTTP client with automatic L402 payment support. Use when downloading files behind Lightning paywalls, managing L402 tokens, checking Lightning backend status, or making HTTP requests that may require micropayments."
+description_ar: "تثبيت واستخدام lnget، وهو عميل HTTP أصلي لـ Lightning مع دعم دفع L402 تلقائي. يُستخدم عند تنزيل ملفات خلف بوابات دفع Lightning، أو إدارة رموز L402، أو التحقق من حالة خلفية Lightning، أو إجراء طلبات HTTP قد تتطلب مدفوعات صغيرة."
+description_ms: "Pasang dan gunakan lnget, klien HTTP asli Lightning dengan sokongan pembayaran L402 automatik. Gunakan semasa memuat turun fail di kawasan berbayar Lightning, mengurus token L402, menyemak status bahagian belakang Lightning atau membuat permintaan HTTP yang mungkin memerlukan pembayaran kecil."
+description_vi: "Cài đặt và sử dụng lnget, một ứng dụng khách HTTP gốc Lightning có hỗ trợ thanh toán L402 tự động. Sử dụng khi tải tệp từ khu vực trả phí Lightning, quản lý mã thông báo L402, kiểm tra trạng thái phụ trợ Lightning hoặc gửi yêu cầu HTTP có thể cần thanh toán nhỏ."
 
 ---
 

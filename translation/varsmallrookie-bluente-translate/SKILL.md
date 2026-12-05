@@ -1,6 +1,10 @@
 ---
 name: translate
 description: 使用 Bluente Translation API 将文件（PDF、DOCX、PPTX）翻译为任何语言。要求提供 API 密钥、源文件、目标语言和输出位置。
+description_en: "Translate files (PDF, DOCX, PPTX) into any language with Bluente Translation API. Requires the API key, source file, target language, and output location."
+description_ar: "ترجمة الملفات (PDF، DOCX، PPTX) إلى أي لغة باستخدام Bluente Translation API. يتطلب المفتاح API والملف المصدر واللغة الهدف وموقع الإخراج."
+description_ms: "Gunakan Bluente Translation API untuk menterjemah fail (PDF, DOCX, PPTX) ke mana-mana bahasa. Perlu menyediakan kunci API, fail sumber, bahasa sasaran dan lokasi output."
+description_vi: "Sử dụng Bluente Translation API để dịch tệp (PDF, DOCX, PPTX) sang bất kỳ ngôn ngữ nào. Yêu cầu khóa API, tệp nguồn, ngôn ngữ đích và vị trí đầu ra."
 
 ---
 

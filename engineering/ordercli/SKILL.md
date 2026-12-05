@@ -1,6 +1,10 @@
 ---
 name: ordercli
 description: 仅 Foodora CLI 用于检查过去的订单和活动订单状态 (Deliveroo WIP)。
+description_en: "Foodora only CLI Used to check past orders and active order status (Deliveroo WIP)."
+description_ar: "Foodora فقط CLI يستخدم للتحقق من الطلبات السابقة وحالة الطلب النشط (Deliveroo WIP)."
+description_ms: "Hanya Foodora CLI untuk menyemak pesanan lepas dan status pesanan aktif (Deliveroo WIP)."
+description_vi: "Chỉ Foodora CLI dùng để kiểm tra đơn hàng cũ và trạng thái đơn hàng đang hoạt động (Deliveroo WIP)."
 homepage: https://ordercli.sh
 metadata: {"clawdbot":{"emoji":"🛵","requires":{"bins":["ordercli"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/ordercli","bins":["ordercli"],"label":"Install ordercli (brew)"},{"id":"go","kind":"go","module":"github.com/steipete/ordercli/cmd/ordercli@latest","bins":["ordercli"],"label":"Install ordercli (go)"}]}}
 ---

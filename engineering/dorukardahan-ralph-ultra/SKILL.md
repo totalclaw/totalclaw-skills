@@ -2,6 +2,14 @@
 name: ralph-ultra
 description: |
   进行 1,000 次迭代的深入安全审核（约 4-8 小时）。当用户说“深度安全审核”、“ralph ultra”、“合规审核准备”、“彻底安全审查”、“主要发布之前”或“安全事件调查”时使用。涵盖 OWASP 深入研究、供应链、合规性、业务逻辑、4 个专家角色。
+description_en: >-
+  Conduct an in-depth security audit with 1,000 iterations (approximately 4-8 hours). Use when the user says "deep security audit", "ralph ultra", "compliance audit preparation", "thorough security review", "before major release", or "security incident investigation". Covers OWASP deep dive, supply chain, compliance, business logic, and 4 expert roles.
+description_ar: >-
+  إجراء تدقيق أمني معمق بـ 1,000 تكرار (حوالي 4-8 ساعات). يُستخدم عندما يقول المستخدم "تدقيق أمني معمق"، "ralph ultra"، "تحضير تدقيق الامتثال"، "مراجعة أمنية شاملة"، "قبل الإصدار الرئيسي"، أو "تحقيق في حادث أمني". يشمل تعمقًا في OWASP، وسلسلة التوريد، والامتثال، ومنطق الأعمال، و4 أدوار خبيرة.
+description_ms: >-
+  Jalankan audit keselamatan mendalam sebanyak 1,000 lelaran (kira-kira 4-8 jam). Gunakan apabila pengguna menyebut "audit keselamatan mendalam", "ralph ultra", "persediaan audit pematuhan", "semakan keselamatan menyeluruh", "sebelum pelancaran utama" atau "siasatan insiden keselamatan". Merangkumi kajian mendalam OWASP, rantaian bekalan, pematuhan, logik perniagaan, 4 peranan pakar.
+description_vi: >-
+  Thực hiện đánh giá bảo mật chuyên sâu 1.000 lần lặp (khoảng 4-8 giờ). Sử dụng khi người dùng nói "đánh giá bảo mật chuyên sâu", "ralph ultra", "chuẩn bị đánh giá tuân thủ", "rà soát bảo mật triệt để", "trước khi phát hành chính" hoặc "điều tra sự cố bảo mật". Bao gồm nghiên cứu chuyên sâu OWASP, chuỗi cung ứng, tuân thủ, logic nghiệp vụ, 4 vai trò chuyên gia.
 metadata: { "openclaw": { "emoji": "⚔️" }, "author": "dorukardahan", "version": "2.0.0", "category": "security", "tags": ["security", "audit", "deep-dive", "compliance", "owasp"] }
 ---
 

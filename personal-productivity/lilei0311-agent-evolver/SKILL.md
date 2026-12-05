@@ -1,6 +1,10 @@
 ---
 name: agent-evolver
 description: AI Agent自我进化引擎，使智能体能够从经验中学习、检测问题、提取见解并自主优化策略。当用户需要提高代理性能、分析执行错误或实现持续学习功能时调用。
+description_en: "AI Agent self-evolution engine, enabling agents to learn from experience, detect problems, extract insights, and optimize strategies autonomously. Called when the user needs to improve agent performance, analyze execution errors, or implement continuous learning functionality."
+description_ar: "محرك التطور الذاتي لوكلاء الذكاء الاصطناعي، يمكّن الوكلاء من التعلم من الخبرة واكتشاف المشكلات واستخراج الرؤى وتحسين الاستراتيجيات بشكل مستقل. يتم استدعاؤه عندما يحتاج المستخدم إلى تحسين أداء الوكيل، أو تحليل أخطاء التنفيذ، أو تنفيذ وظيفة التعلم المستمر."
+description_ms: "Evolusi kendiri Ejen AI, membolehkan ejen belajar daripada pengalaman, mengesan masalah, mengekstrak pandangan dan mengoptimumkan strategi secara autonomi. Panggil apabila pengguna perlu meningkatkan prestasi ejen, menganalisis ralat pelaksanaan atau melaksanakan fungsi pembelajaran berterusan."
+description_vi: "Tự tiến hóa AI Agent Công cụ, cho phép tác nhân học từ kinh nghiệm, phát hiện vấn đề, trích xuất hiểu biết và tự chủ tối ưu chiến lược. Gọi khi người dùng cần cải thiện hiệu suất tác nhân, phân tích lỗi thực thi hoặc triển khai tính năng học liên tục."
 triggers:
   keywords:
     - "进化"

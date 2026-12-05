@@ -11,6 +11,14 @@ description: |
   - “寻找 FBA 获胜产品”
   - “寻找新的利基市场”
   要求：mcp__launchfast__research_products可用
+description_en: >-
+  Multi-keyword Amazon product opportunity scanner using LaunchFast MCP. Research 1-10 keywords in parallel, score each opportunity with LaunchFast's A10-F1 scoring system, and provide ranked pass/investigate/pass verdicts. Use this skill to: - "Research [keyword]" / "Find products in [niche]" - "Compare [keyword1] vs [keyword2]" - "Is [keyword] a good opportunity?" - "Find FBA winning products" - "Find new niches" Requirements: mcp__launchfast__research_products available
+description_ar: >-
+  ماسح فرص منتجات Amazon متعدد الكلمات المفتاحية باستخدام LaunchFast MCP. ابحث في 1-10 كلمات مفتاحية بالتوازي، وقيّم كل فرصة باستخدام نظام تقييم LaunchFast A10-F1، وقدّم حكمًا مرتبًا: ناجح/تحقيق/فاشل. استخدم هذه المهارة لـ: - "ابحث عن [كلمة مفتاحية]" / "ابحث عن منتجات في [مجال]" - "قارن [كلمة مفتاحية1] مع [كلمة مفتاحية2]" - "هل [كلمة مفتاحية] فرصة جيدة؟" - "ابحث عن منتجات FBA رابحة" - "ابحث عن مجالات جديدة" المتطلبات: mcp__launchfast__research_products متاح
+description_ms: >-
+  Pengimbas peluang produk Amazon berbilang kata kunci menggunakan LaunchFast MCP. Selidik 1-10 kata kunci secara selari, nilai setiap peluang dengan sistem gred A10-F1 LaunchFast dan berikan keputusan lulus/siasat/gagal berperingkat. Gunakan Kemahiran ini untuk: - "Selidik [kata kunci]" / "Cari produk dalam [niche]" - "Bandingkan [kata kunci1] dengan [kata kunci2]" - "Adakah [kata kunci] peluang yang baik?" - "Cari produk FBA yang menang" - "Cari niche baharu" Keperluan: mcp__launchfast__research_products tersedia
+description_vi: >-
+  Công cụ quét cơ hội sản phẩm Amazon đa từ khóa với LaunchFast MCP. Nghiên cứu song song 1-10 từ khóa, chấm điểm từng cơ hội bằng hệ thống điểm A10-F1 của LaunchFast và đưa ra phán quyết xếp hạng Đạt/Điều tra/Không đạt. Dùng Kỹ năng này để: - "Nghiên cứu [từ khóa]" / "Tìm sản phẩm trong [ngách]" - "So sánh [từ khóa1] với [từ khóa2]" - "[Từ khóa] có phải cơ hội tốt không?" - "Tìm sản phẩm FBA thắng" - "Tìm ngách mới" Yêu cầu: mcp__launchfast__research_products khả dụng
 
 argument-hint: "[keyword1] [keyword2] [keyword3] ..."
 ---

@@ -2,6 +2,10 @@
 name: sharepoint-by-altf1be
 description: |
   通过 Microsoft Graph API 保护 SharePoint 文件操作和 Office 文档智能 — 证书身份验证、Sites.Selected、读/写 Word (mammoth)、Excel (exceljs)、PowerPoint (jszip)、PDF (pdf-parse)。
+description_en: "Secure SharePoint file operations and Office document intelligence via Microsoft Graph API — certificate authentication, Sites.Selected, read/write Word (mammoth), Excel (exceljs), PowerPoint (jszip), PDF (pdf-parse)."
+description_ar: "تأمين عمليات ملفات SharePoint وذكاء مستندات Office عبر Microsoft Graph API — مصادقة الشهادات، Sites.Selected، قراءة/كتابة Word (mammoth)، Excel (exceljs)، PowerPoint (jszip)، PDF (pdf-parse)."
+description_ms: "Operasi fail SharePoint dan kecerdasan dokumen Office yang selamat melalui Microsoft Graph API — pengesahan sijil, Sites.Selected, baca/tulis Word (mammoth), Excel (exceljs), PowerPoint (jszip), PDF (pdf-parse)."
+description_vi: "Bảo mật thao tác tệp SharePoint và trí tuệ tài liệu Office qua Microsoft Graph API — xác thực chứng chỉ, Sites.Selected, đọc/ghi Word (mammoth), Excel (exceljs), PowerPoint (jszip), PDF (pdf-parse)."
 homepage: https://github.com/ALT-F1-OpenClaw/openclaw-skill-sharepoint
 metadata:
   {"openclaw": {"emoji": "📁", "requires": {"env": ["SP_TENANT_ID", "SP_CLIENT_ID", "SP_CERT_PATH", "SP_SITE_ID"]}, "primaryEnv": "SP_TENANT_ID"}}

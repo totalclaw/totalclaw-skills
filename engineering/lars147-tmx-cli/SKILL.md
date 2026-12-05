@@ -2,6 +2,10 @@
 name: cookidoo
 description: |
   通过 tmx-cli 管理 Thermomix/Cookidoo 膳食计划。用于食谱搜索、每周膳食计划管理、购物清单生成、收藏夹和食谱详细信息。当用户提及 Cookidoo、Thermomix、Wochenplan、膳食计划、Rezept、菜谱或 Einkaufsliste 进行烹饪时触发。
+description_en: "Manage Thermomix/Cookidoo meal planning via tmx-cli. Use for recipe search, weekly meal plan management, shopping list generation, favorites and recipe details. Triggers when the user mentions Cookidoo, Thermomix, Wochenplan, meal plan, Rezept, recipe or Einkaufsliste for cooking."
+description_ar: "إدارة خطة وجبات Thermomix/Cookidoo عبر tmx-cli. تُستخدم للبحث عن الوصفات وإدارة خطة الوجبات الأسبوعية وإنشاء قوائم التسوق والمفضلة وتفاصيل الوصفات. تُفعّل عند ذكر المستخدم Cookidoo أو Thermomix أو Wochenplan أو خطة الوجبات أو Rezept أو وصفة أو Einkaufsliste للطهي."
+description_ms: "Urus pelan makanan Thermomix/Cookidoo melalui tmx-cli. Untuk carian resipi, pengurusan pelan makanan mingguan, penjanaan senarai beli-belah, kegemaran dan butiran resipi. Dicetuskan apabila pengguna menyebut Cookidoo, Thermomix, Wochenplan, pelan makanan, Rezept, resipi atau Einkaufsliste untuk memasak."
+description_vi: "Quản lý kế hoạch bữa ăn Thermomix/Cookidoo qua tmx-cli. Dùng cho tìm kiếm công thức, quản lý kế hoạch bữa ăn hàng tuần, tạo danh sách mua sắm, mục yêu thích và chi tiết công thức. Kích hoạt khi người dùng nhắc đến Cookidoo, Thermomix, Wochenplan, kế hoạch bữa ăn, Rezept, công thức nấu ăn hoặc Einkaufsliste để nấu ăn."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: agentic-paper-digest-skill
 description: 使用 Agentic Paper Digest 获取并总结最近的 arXiv 和 Hugging Face 论文。当用户想要论文摘要、最近论文的 JSON feed 或运行 arXiv/HF 管道时使用。
+description_en: "Use Agentic Paper Digest to obtain and summarize recent arXiv and Hugging Face papers. Used when the user wants paper summaries, a JSON feed of recent papers, or running an arXiv/HF pipeline."
+description_ar: "استخدم Agentic Paper Digest للحصول على وتلخيص أوراق arXiv وHugging Face الحديثة. يُستخدم عندما يريد المستخدم ملخصات ورقية، أو خلاصة JSON للأبحاث الحديثة، أو تشغيل خط أنابيب arXiv/HF."
+description_ms: "Gunakan Agentic Paper Digest untuk mendapatkan dan meringkaskan kertas arXiv dan Hugging Face terkini. Gunakan apabila pengguna mahukan ringkasan kertas, suapan JSON kertas terkini atau menjalankan saluran arXiv/HF."
+description_vi: "Sử dụng Agentic Paper Digest để lấy và tóm tắt các bài báo arXiv và Hugging Face gần đây. Sử dụng khi người dùng muốn tóm tắt bài báo, nguồn cấp JSON của bài báo gần đây hoặc chạy pipeline arXiv/HF."
 homepage: https://github.com/matanle51/agentic_paper_digest
 compatibility: Requires Python 3, network access, and either git or curl/wget for bootstrap. LLM access via OPENAI_API_KEY or LITELLM_API_KEY (OpenAI-compatible).
 metadata: {"clawdbot":{"requires":{"anyBins":["python3","python"]}}}

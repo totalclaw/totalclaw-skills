@@ -1,6 +1,10 @@
 ---
 name: captions
 description: 从 YouTube 视频中提取隐藏式字幕和字幕。当用户请求字幕、隐藏式字幕、CC、辅助文本或想要阅读视频中的内容时使用。支持时间戳和多种语言。非常适合聋人/HoH 无障碍、内容审查、引用和翻译。
+description_en: "Extract closed captions and subtitles from YouTube videos. Used when the user requests subtitles, closed captions, CC, assistive text or wants to read content in the video. Supports timestamps and multiple languages. Great for Deaf/HoH accessibility, content review, citation and translation."
+description_ar: "استخراج التسميات التوضيحية المغلقة والعناوين الفرعية من مقاطع فيديو YouTube. يُستخدم عندما يطلب المستخدم ترجمات مصاحبة أو تسميات توضيحية مغلقة أو CC أو نص مساعد أو يريد قراءة المحتوى في الفيديو. يدعم الطوابع الزمنية ولغات متعددة. رائعة لإمكانية الوصول للصم/ذوي الإعاقة ومراجعة المحتوى والاستشهاد والترجمة."
+description_ms: "Ekstrak kapsyen tertutup dan sari kata daripada video YouTube. Gunakan apabila pengguna meminta sari kata, kapsyen tertutup, CC, teks bantuan atau ingin membaca kandungan dalam video. Menyokong cap masa dan pelbagai bahasa. Sesuai untuk kebolehcapaian pekak/HoH, semakan kandungan, petikan dan terjemahan."
+description_vi: "Trích xuất phụ đề ẩn và phụ đề từ video YouTube. Dùng khi người dùng yêu cầu phụ đề, phụ đề ẩn, CC, văn bản hỗ trợ hoặc muốn đọc nội dung trong video. Hỗ trợ dấu thời gian và nhiều ngôn ngữ. Rất phù hợp cho khả năng tiếp cận của người khiếm thính/HoH, kiểm duyệt nội dung, trích dẫn và dịch thuật."
 homepage: https://transcriptapi.com
 user-invocable: true
 metadata: {"openclaw":{"emoji":"💬","requires":{"env":["TRANSCRIPT_API_KEY"],"bins":["node"],"config":["~/.openclaw/openclaw.json"]},"primaryEnv":"TRANSCRIPT_API_KEY"}}

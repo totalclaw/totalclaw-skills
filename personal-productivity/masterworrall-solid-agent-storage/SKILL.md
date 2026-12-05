@@ -1,6 +1,10 @@
 ---
 name: solid-agent-storage
 description: 使用 Solid Protocol 为您的 AI 代理提供持久身份 (WebID) 和个人数据存储 (Pod)
+description_en: "Provide your AI agents with persistent identities (WebIDs) and personal data stores (Pods) using Solid Protocol"
+description_ar: "قم بتزويد وكلاء الذكاء الاصطناعي لديك بالهويات المستمرة (WebIDs) ومخازن البيانات الشخصية (Pods) باستخدام Solid Protocol"
+description_ms: "Berikan identiti berterusan (WebID) dan storan data peribadi (Pod) kepada ejen AI anda menggunakan Solid Protocol"
+description_vi: "Cung cấp danh tính liên tục (WebID) và kho dữ liệu cá nhân (Pod) cho tác nhân AI của bạn bằng Solid Protocol"
 version: 0.3.9
 author: Interition
 license: Apache-2.0

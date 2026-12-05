@@ -2,6 +2,14 @@
 name: arxiv-summarizer-orchestrator
 description: |
   使用三个子技能进行定期 arXiv 收集和报告的端到端编排技能：arxiv-search-collector、arxiv-paper-processor 和 arxiv-batch-reporter。支持跨所有 Markdown 输出和 Stage-B 处理策略的手动语言控制（“subagent_parallel”默认最大 5 或串行）。
+description_en: >-
+  End-to-end orchestration skill for periodic arXiv collection and reporting using three sub-skills: arxiv-search-collector, arxiv-paper-processor, and arxiv-batch-reporter. Supports manual language control across all Markdown outputs and Stage-B processing strategies ("subagent_parallel" default max 5 or serial).
+description_ar: >-
+  مهارة تنسيق شاملة لجمع وتقارير arXiv الدورية باستخدام ثلاث مهارات فرعية: arxiv-search-collector وarxiv-paper-processor وarxiv-batch-reporter. تدعم التحكم اليدوي في اللغة عبر جميع مخرجات Markdown واستراتيجيات معالجة Stage-B ("subagent_parallel" بحد أقصى افتراضي 5 أو تسلسلي).
+description_ms: >-
+  Kemahiran orkestrasi hujung-ke-hujung menggunakan tiga subkemahiran untuk pengumpulan dan pelaporan arXiv berkala: arxiv-search-collector, arxiv-paper-processor dan arxiv-batch-reporter. Menyokong kawalan bahasa manual merentas semua output Markdown dan strategi pemprosesan Stage-B ("subagent_parallel" lalai maksimum 5 atau bersiri).
+description_vi: >-
+  Điều phối Kỹ năng đầu-cuối để thu thập và báo cáo arXiv định kỳ bằng ba Kỹ năng con: arxiv-search-collector, arxiv-paper-processor và arxiv-batch-reporter. Hỗ trợ kiểm soát ngôn ngữ thủ công trên tất cả đầu ra Markdown và chiến lược xử lý Stage-B ("subagent_parallel" mặc định tối đa 5 hoặc tuần tự).
 
 ---
 

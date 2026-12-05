@@ -1,6 +1,10 @@
 ---
 name: claude-usage
 description: 根据 OpenClaw 会话数据计算 Claude Max 订阅使用情况。显示消耗的积分、每周预算百分比、5 小时速率限制窗口和每个会话的细分。
+description_en: "Calculate Claude Max subscription usage based on OpenClaw Session data. Shows credits consumed, weekly budget percentage, 5-hour rate limiting window, and a breakdown for each Session."
+description_ar: "حساب Claude الحد الأقصى لاستخدام الاشتراك بناءً على بيانات OpenClaw جلسة. يعرض الأرصدة المستهلكة، ونسبة الميزانية الأسبوعية، ونافذة تحديد السعر لمدة 5 ساعات، وتفصيلاً لكل جلسة."
+description_ms: "Kira penggunaan langganan Claude Max berdasarkan data OpenClaw Sesi. Paparkan kredit yang digunakan, peratusan belanjawan mingguan, tetingkap had kadar 5 jam dan pecahan setiap Sesi."
+description_vi: "Tính mức sử dụng đăng ký Claude Max dựa trên dữ liệu OpenClaw Phiên. Hiển thị tín dụng đã dùng, phần trăm ngân sách hàng tuần, cửa sổ giới hạn tốc độ 5 giờ và phân tích chi tiết theo từng Phiên."
 
 ---
 

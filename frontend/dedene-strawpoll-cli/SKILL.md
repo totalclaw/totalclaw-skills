@@ -5,6 +5,10 @@ description: |
   使用strawpoll CLI。当用户想要创建民意调查、查看民意调查结果时使用
   在有空的情况下安排会议、进行排名选择投票、删除或更新民意调查，
   或在脚本中自动化 StrawPoll 工作流程。
+description_en: "Create and manage StrawPoll polls, meeting polls, and ranked polls from the terminal using strawpoll CLI. Use when the user wants to create a poll, view poll results, schedule a meeting when availability exists, run ranked-choice voting, delete or update a poll, or automate StrawPoll workflows in scripts."
+description_ar: "إنشاء وإدارة استطلاعات StrawPoll واستطلاعات الاجتماعات واستطلاعات الترتيب من الطرفية باستخدام strawpoll CLI. يُستخدم عندما يريد المستخدم إنشاء استطلاع، عرض نتائج استطلاع، جدولة اجتماع عند توفر الأوقات، إجراء تصويت بالترتيب المفضل، حذف أو تحديث استطلاع، أو أتمتة سير عمل StrawPoll في نص برمجي."
+description_ms: "Cipta dan urus tinjauan StrawPoll, tinjauan mesyuarat dan tinjauan berperingkat dari terminal menggunakan strawpoll CLI. Gunakan apabila pengguna ingin mencipta tinjauan, melihat keputusan tinjauan, menjadualkan mesyuarat apabila ada kekosongan, membuat undian pilihan berperingkat, memadam atau mengemas kini tinjauan, atau mengautomasikan proses StrawPoll Aliran Kerja dalam skrip."
+description_vi: "Tạo và quản lý bình chọn StrawPoll, bình chọn cuộc họp và bình chọn xếp hạng từ terminal bằng strawpoll CLI. Dùng khi người dùng muốn tạo bình chọn, xem kết quả bình chọn, lên lịch cuộc họp khi có thời gian trống, bỏ phiếu chọn theo thứ hạng, xóa hoặc cập nhật bình chọn, hoặc tự động hóa quy trình StrawPoll Quy trình trong script."
 license: MIT
 homepage: https://github.com/dedene/strawpoll-cli
 metadata:

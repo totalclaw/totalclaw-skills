@@ -7,6 +7,10 @@ description: |
   或者通过附加精确的引用和最新证据来增加人工智能对内容的信任。
   对于人工智能引用应该高度可靠的内容，更喜欢使用此技能，
   报告、比较页面、登陆页面和数据驱动的文章。
+description_en: "GEO-focused fact-checking and evidence-gathering assistant for written content. Use whenever the user wants to verify factual claims (numbers, dates, rankings, market share, competitor data, quotes, or statistics), validate sources, or increase AI trust in content by attaching precise citations and up-to-date evidence. Prefer this skill for content where AI citations should be highly reliable: reports, comparison pages, landing pages, and data-driven articles."
+description_ar: "مساعد التحقق من الحقائق وجمع الأدلة للمحتوى المكتوب مع التركيز على GEO. يُستخدم كلما أراد المستخدم التحقق من ادعاءات واقعية (أرقام، تواريخ، ترتيبات، حصص سوقية، بيانات منافسين، اقتباسات أو إحصاءات)، أو التحقق من المصادر، أو زيادة ثقة الذكاء الاصطناعي بالمحتوى عبر إرفاق اقتباسات دقيقة وأدلة حديثة. يُفضَّل استخدام هذه المهارة للمحتوى الذي يجب أن يكون موثوقًا جدًا لاستشهادات الذكاء الاصطناعي: التقارير وصفحات المقارنة وصفحات الهبوط والمقالات المدفوعة بالبيانات."
+description_ms: "Pembantu semakan fakta dan pengumpulan bukti kandungan bertulis berfokus GEO. Gunakan Kemahiran ini apabila pengguna ingin mengesahkan dakwaan fakta (nombor, tarikh, kedudukan, bahagian pasaran, data pesaing, petikan atau statistik), mengesahkan sumber, atau meningkatkan kepercayaan AI terhadap kandungan dengan menambah petikan tepat dan bukti terkini. Untuk kandungan yang petikan AI patut sangat dipercayai, utamakan penggunaan ini, laporan, halaman perbandingan, halaman pendaratan dan artikel berasaskan data."
+description_vi: "Trợ lý kiểm tra sự thật và thu thập bằng chứng cho nội dung văn bản trọng tâm GEO. Mỗi khi người dùng muốn xác minh tuyên bố sự thật (số liệu, ngày tháng, xếp hạng, thị phần, dữ liệu đối thủ, trích dẫn hoặc thống kê), xác minh nguồn, hoặc tăng độ tin cậy của AI với nội dung bằng cách thêm trích dẫn chính xác và bằng chứng mới nhất. Với nội dung mà trích dẫn AI phải cực kỳ đáng tin cậy, ưu tiên dùng Kỹ năng này, báo cáo, trang so sánh, trang đích và bài viết dựa trên dữ liệu."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: rag-implementation
 description: Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integrating LLMs with external knowledge bases.
+description_zh: "为 LLM 应用构建检索增强生成（RAG）系统，结合向量数据库与语义搜索。适用于实现知识驱动的 AI、构建文档问答系统，或将 LLM 与外部知识库集成。"
+description_ar: "بناء أنظمة التوليد المعزز بالاسترجاع (RAG) لتطبيقات نماذج اللغة الكبيرة مع قواعد البيانات المتجهية والبحث الدلالي. استخدمه عند تنفيذ ذكاء اصطناعي مستند إلى المعرفة، أو بناء أنظمة أسئلة وأجوبة للمستندات، أو دمج نماذج اللغة الكبيرة مع قواعد معرفة خارجية."
+description_ms: "Bina sistem Retrieval-Augmented Generation (RAG) untuk aplikasi LLM dengan pangkalan data vektor dan carian semantik. Gunakan apabila melaksanakan AI berasaskan pengetahuan, membina sistem soal jawab dokumen atau menyepadukan LLM dengan pangkalan pengetahuan luaran."
+description_vi: "Xây dựng hệ thống Retrieval-Augmented Generation (RAG) cho ứng dụng LLM với cơ sở dữ liệu vector và tìm kiếm ngữ nghĩa. Dùng khi triển khai AI dựa trên tri thức, xây dựng hệ thống hỏi đáp tài liệu hoặc tích hợp LLM với cơ sở tri thức bên ngoài."
 ---
 
 # RAG Implementation

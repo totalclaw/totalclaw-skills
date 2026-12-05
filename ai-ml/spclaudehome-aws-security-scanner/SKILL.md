@@ -2,6 +2,10 @@
 name: aws-security-scanner
 description: |
   扫描 AWS 账户是否存在安全配置错误和漏洞。当用户要求审核 AWS 安全性、检查是否存在错误配置、查找暴露的 S3 存储桶、审查 IAM 策略、检查安全组、审核 CloudTrail 或运行 AWS 安全检查时使用。涵盖 S3、IAM、EC2、RDS、CloudTrail 和常见 CIS 基准。
+description_en: "Scan an AWS account for security misconfigurations and vulnerabilities. Use when the user asks to audit AWS security, check for misconfigurations, find exposed S3 buckets, review IAM policies, check security groups, audit CloudTrail, or run an AWS security check. Covers S3, IAM, EC2, RDS, CloudTrail, and common CIS benchmarks."
+description_ar: "امسح حساب AWS بحثًا عن أخطاء التكوين الأمني والثغرات. يُستخدم عندما يطلب المستخدم تدقيق أمن AWS، أو فحص أخطاء التكوين، أو العثور على حزم S3 المكشوفة، أو مراجعة سياسات IAM، أو فحص مجموعات الأمان، أو تدقيق CloudTrail، أو تشغيل فحص أمن AWS. يغطي S3 وIAM وEC2 وRDS وCloudTrail ومعايير CIS الشائعة."
+description_ms: "Imbas akaun AWS untuk salah konfigurasi keselamatan dan kelemahan. Gunakan apabila pengguna meminta audit keselamatan AWS, semak salah konfigurasi, cari baldi S3 terdedah, semak dasar IAM, semak kumpulan keselamatan, audit CloudTrail atau jalankan semakan keselamatan AWS. Meliputi S3, IAM, EC2, RDS, CloudTrail dan penanda aras CIS biasa."
+description_vi: "Quét tài khoản AWS để tìm lỗi cấu hình bảo mật và lỗ hổng. Sử dụng khi người dùng yêu cầu kiểm tra bảo mật AWS, kiểm tra lỗi cấu hình, tìm bucket S3 bị lộ, xem xét chính sách IAM, kiểm tra security group, kiểm tra CloudTrail hoặc chạy kiểm tra bảo mật AWS. Bao gồm S3, IAM, EC2, RDS, CloudTrail và các chuẩn CIS phổ biến."
 
 ---
 

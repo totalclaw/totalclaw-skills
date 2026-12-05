@@ -2,6 +2,10 @@
 name: find-products
 version: 1.0.0
 description: 使用结构化分析数据从 ProductHunt 搜索和发现趋势产品。当用户询问产品推荐、工具比较或趋势应用程序时使用。
+description_en: "Search and discover trending products from ProductHunt using structured analytics data. Use when users ask for product recommendations, tool comparisons, or trending apps."
+description_ar: "ابحث واكتشف المنتجات الشائعة من ProductHunt باستخدام بيانات التحليلات المنظمة. يُستخدم عندما يطلب المستخدمون توصيات بشأن المنتجات أو مقارنات الأدوات أو التطبيقات الشائعة."
+description_ms: "Cari dan temui produk trending dari ProductHunt menggunakan data analisis berstruktur. Gunakan apabila pengguna bertanya tentang cadangan produk, perbandingan alat atau aplikasi trending."
+description_vi: "Tìm kiếm và khám phá sản phẩm xu hướng từ ProductHunt bằng dữ liệu phân tích có cấu trúc. Dùng khi người dùng hỏi về gợi ý sản phẩm, so sánh công cụ hoặc ứng dụng xu hướng."
 homepage: https://github.com/xiazhefengzhi/find-products-skill
 ---
 

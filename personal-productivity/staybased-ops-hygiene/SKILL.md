@@ -1,6 +1,13 @@
 ---
 name: ops-hygiene
 description: 代理维护、安全卫生和系统健康的标准操作程序。在执行定期检查、安全审核、内存维护、秘密轮换、依赖项更新或任何重复的“内务管理”任务时使用。还可以在设置自动维护计划或询问代理安全状况时使用。
+description_en: >-
+  Standard operating procedures for agent maintenance, safety hygiene and system health. Use when performing periodic checks, security audits, memory maintenance, secret rotation, dependency updates, or any recurring "housekeeping" tasks. Can also be used when Settings automates maintenance schedules or asks for agent security status.
+description_ar: >-
+  إجراءات التشغيل القياسية لصيانة الوكيل ونظافة السلامة وصحة النظام. يُستخدم عند إجراء فحوصات دورية، أو عمليات تدقيق الأمان، أو صيانة الذاكرة، أو التدوير السري، أو تحديثات التبعية، أو أي مهام "تدبير منزلي" متكررة. يمكن استخدامه أيضًا عندما يقوم الإعدادات بأتمتة جداول الصيانة أو يسأل عن حالة أمان الوكيل.
+description_ms: "Prosedur operasi standard untuk penyelenggaraan ejen, kebersihan keselamatan dan kesihatan sistem. Digunakan semasa menjalankan pemeriksaan berkala, audit keselamatan, penyelenggaraan memori, pusingan rahsia, kemas kini kebergantungan atau sebarang tugas 'pengurusan dalaman' berulang. Juga digunakan pada jadual penyelenggaraan automatik Tetapan atau apabila ditanya tentang status keselamatan ejen."
+description_vi: >-
+  Quy trình vận hành chuẩn cho bảo trì tác nhân, vệ sinh an toàn và sức khỏe hệ thống. Dùng khi thực hiện kiểm tra định kỳ, đánh giá an toàn, bảo trì bộ nhớ, luân chuyển bí mật, cập nhật phụ thuộc hoặc bất kỳ tác vụ "dọn dẹp nội bộ" lặp lại nào. Cũng dùng khi lên lịch bảo trì tự động Cài đặt hoặc khi được hỏi về tình trạng an toàn của tác nhân.
 
 ---
 

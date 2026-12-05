@@ -1,6 +1,10 @@
 ---
 name: colormind
 description: 生成调色板并通过 Colormind.io API 获取颜色建议（列出模型、生成具有可选锁定颜色的调色板）。
+description_en: "Generate palettes and get color suggestions via Colormind.io API (list models, generate palettes with optional locked colors)."
+description_ar: "قم بإنشاء لوحات واحصل على اقتراحات الألوان عبر Colormind.io API (قائمة النماذج، وقم بإنشاء لوحات بألوان مقفلة اختيارية)."
+description_ms: "Jana palet warna dan dapatkan cadangan warna melalui Colormind.io API (senaraikan model, jana palet dengan warna kunci pilihan)."
+description_vi: "Tạo bảng màu và nhận gợi ý màu qua Colormind.io API (liệt kê mô hình, tạo bảng màu có màu khóa tùy chọn)."
 version: 1.1.1
 metadata: {"clawdbot":{"emoji":"🎨","requires":{"bins":["node","python3","convert"],"env":[]}}}
 ---

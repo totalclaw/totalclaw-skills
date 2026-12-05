@@ -5,6 +5,14 @@ description: |
   交易策略，设置止损/止盈/追踪止损规则，或管理自动交易。
   触发“交易策略”、“止损”、“止盈”、“追踪止损”、“自动交易”、
   “交易引擎”、“交易规则”、“策略监控”。
+description_en: >-
+  Strategy-driven automated trading for Polymarket and HyperLiquid. Use this skill when the user wants to create trading strategies, set stop-loss/take-profit/trailing-stop rules, or manage automated trading. Triggers on "trading strategy", "stop-loss", "take-profit", "trailing stop", "automated trading", "trading engine", "trading rules", "strategy monitoring".
+description_ar: >-
+  تداول آلي مدفوع بالاستراتيجيات على Polymarket وHyperLiquid. تُستخدم هذه المهارة عندما يريد المستخدم إنشاء استراتيجية تداول، أو إعداد قواعد إيقاف الخسارة/جني الربح/الإيقاف المتحرك، أو إدارة التداول الآلي. تُفعَّل عند "استراتيجية تداول"، "إيقاف الخسارة"، "جني الربح"، "الإيقاف المتحرك"، "تداول آلي"، "محرك التداول"، "قواعد التداول"، "مراقبة الاستراتيجية".
+description_ms: >-
+  Perdagangan automatik dipacu strategi untuk Polymarket dan HyperLiquid. Gunakan ini apabila pengguna ingin mencipta Kemahiran strategi perdagangan, Tetapan peraturan henti rugi/ambil untung/henti rugi jejak, atau mengurus perdagangan automatik. Picu "strategi perdagangan", "henti rugi", "ambil untung", "henti rugi jejak", "perdagangan automatik", "Enjin perdagangan", "peraturan perdagangan", "pemantauan strategi".
+description_vi: >-
+  Giao dịch tự động theo chiến lược cho Polymarket và HyperLiquid. Dùng khi người dùng muốn tạo Kỹ năng chiến lược giao dịch, Cài đặt quy tắc stop-loss/take-profit/trailing stop, hoặc quản lý giao dịch tự động. Kích hoạt bởi "chiến lược giao dịch", "stop-loss", "take-profit", "trailing stop", "giao dịch tự động", "Công cụ giao dịch", "quy tắc giao dịch", "giám sát chiến lược".
 allowed-tools: Read, Write, Bash(npx:@vincentai/cli*)
 version: 1.0.0
 author: HeyVincent <contact@heyvincent.ai>

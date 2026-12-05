@@ -1,6 +1,10 @@
 ---
 name: travel-price-drop-visa-reminder
 description: 通过安全、只读的指导来计划旅行价格监控以及签证或文件提醒。当用户需要降价提醒、旅行清单或签证时间表而无需预订或付款操作时使用。
+description_en: "Plan your trip with secure, read-only guidance price monitoring and visa or document reminders. Used when users need price drop alerts, travel checklists or visa schedules without the need for booking or payment operations."
+description_ar: "خطط لرحلتك من خلال مراقبة الأسعار والإرشادات الآمنة للقراءة فقط وتذكيرات التأشيرة أو المستندات. يُستخدم عندما يحتاج المستخدمون إلى تنبيهات بشأن انخفاض الأسعار أو قوائم السفر أو جداول التأشيرات دون الحاجة إلى عمليات الحجز أو الدفع."
+description_ms: "Rancang pemantauan harga perjalanan serta peringatan visa atau dokumen melalui panduan selamat dan baca sahaja. Gunakan apabila pengguna memerlukan peringatan penurunan harga, senarai semak perjalanan atau jadual visa tanpa operasi tempahan atau pembayaran."
+description_vi: "Lập kế hoạch giám sát giá du lịch và nhắc nhở visa hoặc giấy tờ thông qua hướng dẫn an toàn, chỉ đọc. Sử dụng khi người dùng cần nhắc nhở giảm giá, danh sách du lịch hoặc lịch trình visa mà không cần thao tác đặt chỗ hoặc thanh toán."
 
 ---
 

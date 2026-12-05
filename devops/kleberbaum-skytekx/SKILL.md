@@ -1,6 +1,10 @@
 ---
 name: skytekx
 description: Netsnek e.U. 的 Skytekx 命名空间云基础设施监控仪表板。跟踪资源使用情况、异常警报、可视化成本并提供优化建议。
+description_en: "Skytekx Namespace Cloud Infrastructure Monitoring Dashboard by Netsnek e.U. Track resource usage, alert on exceptions, visualize costs and provide optimization recommendations."
+description_ar: "Skytekx Namespace Cloud Infrastructure Monitoring Dashboard من Netsnek e.U. تتبع استخدام الموارد، وقم بالتنبيه بشأن الاستثناءات، وتصور التكاليف، وقدم توصيات التحسين."
+description_ms: "Papan pemuka pemantauan infrastruktur awan ruang nama Skytekx oleh Netsnek e.U. Jejak penggunaan sumber, amaran anomali, visualisasi kos dan berikan cadangan pengoptimuman."
+description_vi: "Bảng điều khiển giám sát hạ tầng đám mây không gian tên Skytekx của Netsnek e.U. Theo dõi mức sử dụng tài nguyên, cảnh báo bất thường, trực quan hóa chi phí và đưa ra đề xuất tối ưu hóa."
 user-invocable: true
 version: 0.1.0
 metadata:

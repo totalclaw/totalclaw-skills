@@ -1,6 +1,10 @@
 ---
 name: chromecast
 description: 控制本地网络上的 Chromecast 设备 - 发现、投射媒体、控制播放、管理队列以及保存/恢复状态
+description_en: "Control Chromecast devices on your local network - discover, cast media, control playback, manage queues, and save/restore state"
+description_ar: "التحكم في أجهزة Chromecast على شبكتك المحلية - اكتشاف الوسائط وإرسالها والتحكم في التشغيل وإدارة قوائم الانتظار وحفظ الحالة واستعادتها"
+description_ms: "Kawal peranti Chromecast pada rangkaian setempat - penemuan, hantar media, kawal main balik, urus baris gilir serta simpan/pulihkan status"
+description_vi: "Điều khiển thiết bị Chromecast trên mạng cục bộ - khám phá, truyền phương tiện, điều khiển phát, quản lý hàng đợi và lưu/khôi phục trạng thái"
 homepage: https://github.com/skorokithakis/catt
 metadata: {"clawdbot":{"emoji":"📺","requires":{"bins":["catt"]},"install":[{"id":"pip","kind":"uv","package":"catt","bins":["catt"],"label":"Install via pip/uv"}]}}
 ---

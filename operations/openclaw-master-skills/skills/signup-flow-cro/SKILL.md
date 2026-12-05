@@ -1,6 +1,13 @@
 ---
 name: signup-flow-cro
 description: When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions "signup conversions," "registration friction," "signup form optimization," "free trial signup," "reduce signup dropoff," or "account creation flow." For post-signup onboarding, see onboarding-cro. For lead capture forms (not account creation), see form-cro.
+description_zh: "当用户想要优化注册、登记、账户创建或试用激活流程时使用。也适用于用户提到“注册转化”“注册摩擦”“注册表单优化”“免费试用注册”“减少注册流失”或“账户创建流程”时。关于注册后的引导，请参阅 onboarding-cro。关于潜在客户捕获表单（非账户创建），请参阅 form-cro。"
+description_ar: >-
+  استخدمها عندما يريد المستخدم تحسين مسارات التسجيل أو إنشاء الحساب أو تفعيل التجربة. استخدمها أيضًا عندما يذكر المستخدم "تحويلات التسجيل" أو "عوائق التسجيل" أو "تحسين نموذج التسجيل" أو "تسجيل التجربة المجانية" أو "تقليل التخلي عن التسجيل" أو "مسار إنشاء الحساب". لتهيئة ما بعد التسجيل، راجع onboarding-cro. لنماذج التقاط العملاء المحتملين (وليس إنشاء الحساب)، راجع form-cro.
+description_ms: >-
+  Apabila pengguna ingin mengoptimumkan aliran pendaftaran, pendaftaran akaun, penciptaan akaun atau pengaktifan percubaan. Juga digunakan apabila pengguna menyebut "penukaran pendaftaran," "geseran pendaftaran," "pengoptimuman borang pendaftaran," "pendaftaran percubaan percuma," "kurangkan keciciran pendaftaran," atau "aliran penciptaan akaun." Untuk orientasi selepas pendaftaran, lihat onboarding-cro. Untuk borang tangkapan petunjuk (bukan penciptaan akaun), lihat form-cro.
+description_vi: >-
+  Khi người dùng muốn tối ưu hóa các luồng đăng ký, tạo tài khoản hoặc kích hoạt dùng thử. Cũng dùng khi người dùng nhắc đến "chuyển đổi đăng ký", "ma sát đăng ký", "tối ưu hóa biểu mẫu đăng ký", "đăng ký dùng thử miễn phí", "giảm tỷ lệ bỏ dở đăng ký" hoặc "luồng tạo tài khoản". Đối với quy trình onboarding sau đăng ký, xem onboarding-cro. Đối với biểu mẫu thu thập khách hàng tiềm năng (không phải tạo tài khoản), xem form-cro.
 metadata:
   version: 1.1.0
 ---

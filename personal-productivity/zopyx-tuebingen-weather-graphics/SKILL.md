@@ -1,6 +1,10 @@
 ---
 name: tuebingen-weather-graphics
 description: 从 open-meteo.com 生成并发送 5 天蒂宾根天气图表 (PNG)。当主人想要更好的视觉预测以及接下来几天的摘要文本时使用。
+description_en: "Generate and send 5-day Tübingen weather chart (PNG) from open-meteo.com. Used when the owner wants better visual predictions along with summary text for the coming days."
+description_ar: "قم بإنشاء وإرسال مخطط طقس توبنجن لمدة 5 أيام (PNG) من open-meteo.com. يُستخدم عندما يريد المالك تنبؤات مرئية أفضل بالإضافة إلى نص ملخص للأيام القادمة."
+description_ms: "Jana dan hantar carta cuaca Tübingen 5 hari (PNG) daripada open-meteo.com. Gunakan apabila tuan mahukan ramalan visual yang lebih baik serta teks ringkasan untuk hari-hari akan datang."
+description_vi: "Tạo và gửi biểu đồ thời tiết Tübingen 5 ngày (PNG) từ open-meteo.com. Dùng khi chủ nhân muốn dự báo trực quan tốt hơn kèm văn bản tóm tắt cho những ngày tới."
 
 ---
 

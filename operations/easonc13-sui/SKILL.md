@@ -1,6 +1,14 @@
 ---
 name: sui-knowledge
 description: 回答有关 Sui 区块链生态系统、概念、代币经济学、验证器、质押和常识的问题。当用户询问“什么是 Sui”、“Sui 是如何工作的”、“Sui 与其他链”或任何与 Sui 相关但不是专门针对 Move 编程的问题时使用。
+description_en: >-
+  Answer questions about the Sui blockchain ecosystem, concepts, token economics, validators, staking, and general knowledge. Used when users ask "What is Sui", "How does Sui work", "Sui vs. other chains", or anything related to Sui but not specifically about programming Move.
+description_ar: >-
+  أجب عن الأسئلة المتعلقة بالنظام البيئي لـ Sui blockchain، والمفاهيم، واقتصاديات الرمز المميز، وأدوات التحقق من الصحة، والستاكينغ، والمعرفة العامة. يُستخدم عندما يسأل المستخدمون "ما هو Sui"، أو "كيف يعمل Sui"، أو "Sui مقابل السلاسل الأخرى"، أو أي شيء متعلق بـ Sui ولكن ليس على وجه التحديد حول برمجة Move.
+description_ms: >-
+  Jawab soalan tentang ekosistem blok rantai Sui, konsep, tokenomik, pengesah, pertaruhan dan pengetahuan umum. Gunakan apabila pengguna bertanya "Apakah Sui", "Bagaimanakah Sui berfungsi", "Sui berbanding rantai lain" atau apa-apa soalan berkaitan Sui yang bukan khusus tentang pengaturcaraan Move.
+description_vi: >-
+  Trả lời các câu hỏi về hệ sinh thái blockchain Sui, khái niệm, tokenomics, validator, staking và kiến thức chung. Dùng khi người dùng hỏi "Sui là gì", "Sui hoạt động như thế nào", "Sui so với các chuỗi khác" hoặc bất kỳ câu hỏi nào liên quan đến Sui nhưng không chuyên về lập trình Move.
 version: 1.0.0
 metadata:
   author: EasonClawdbot1

@@ -7,6 +7,14 @@ description: |
   推理过程：自我质疑、假设挑战、信息差距检测、
   和工具驱动的探索。当任务需要深度而不是速度时、遇到
   令人惊讶的信息，或者当明确要求“深入挖掘”/“探索”/“好奇”时。
+description_en: >-
+  OpenClaw Agent's curiosity-driven reasoning enhancement. Activated when the agent needs to explore open-ended questions, research unfamiliar topics, investigate anomalies, or when the user requests deep analysis. Injects structured curiosity behaviors into the reasoning process: self-questioning, assumption challenging, information gap detection, and tool-driven exploration. Use when tasks need depth rather than speed, when encountering surprising information, or when explicitly asked to "dig deeper"/"explore"/"be curious".
+description_ar: >-
+  تعزيز استدلال وكيل OpenClaw المدفوع بالفضول. يُفعّل عند حاجة الوكيل إلى استكشاف أسئلة مفتوحة، أو بحث مواضيع غير مألوفة، أو التحقيق في حالات شاذة، أو عندما يطلب المستخدم تحليلًا معمّقًا. يحقن سلوك فضول منظم في عملية الاستدلال: التساؤل الذاتي، وتحدي الفرضيات، وكشف فجوات المعلومات، والاستكشاف المدعوم بالأدوات. استخدمه عندما تتطلب المهمة العمق لا السرعة، أو عند مواجهة معلومات مفاجئة، أو عند طلب "التعمق"/"الاستكشاف"/"الفضول" صراحةً.
+description_ms: >-
+  Peningkatan penaakulan dipacu rasa ingin tahu untuk ejen OpenClaw. Diaktifkan semasa ejen perlu meneroka soalan terbuka, menyelidik topik yang tidak biasa, menyiasat anomali, atau apabila pengguna meminta analisis mendalam. Menyuntik tingkah laku rasa ingin tahu berstruktur ke dalam proses penaakulan: persoalan kendiri, cabaran hipotesis, pengesanan jurang maklumat, dan penerokaan dipacu alat. Apabila tugas memerlukan kedalaman dan bukan kelajuan, apabila menemui maklumat yang mengejutkan, atau apabila diminta secara jelas untuk "menggali lebih dalam"/"meneroka"/"ingin tahu".
+description_vi: >-
+  Tăng cường suy luận do tò mò thúc đẩy cho đại lý OpenClaw. Kích hoạt khi đại lý cần khám phá câu hỏi mở, nghiên cứu chủ đề lạ, điều tra bất thường hoặc khi người dùng yêu cầu phân tích sâu. Đưa các hành vi tò mò có cấu trúc vào quá trình suy luận: tự đặt câu hỏi, thách thức giả định, phát hiện khoảng trống thông tin và khám phá dựa trên công cụ. Khi tác vụ cần chiều sâu thay vì tốc độ, gặp thông tin đáng ngạc nhiên hoặc khi được yêu cầu rõ ràng "đào sâu"/"khám phá"/"tò mò".
 
 ---
 

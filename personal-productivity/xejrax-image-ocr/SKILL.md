@@ -1,6 +1,10 @@
 ---
 name: image-ocr
 description: 使用 Tesseract OCR 从图像中提取文本
+description_en: "Extract text from images using Tesseract OCR"
+description_ar: "استخراج النص من الصور باستخدام Tesseract OCR"
+description_ms: "Ekstrak teks daripada imej menggunakan Tesseract OCR"
+description_vi: "Trích xuất văn bản từ hình ảnh bằng Tesseract OCR"
 metadata:
   {
     "openclaw":

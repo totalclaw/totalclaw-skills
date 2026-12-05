@@ -2,6 +2,10 @@
 name: Prediction Stack Setup
 description: |
   OpenClaw 预测市场交易堆栈的交互式设置向导。检测已安装的技能，遍历 API 密钥配置，创建用于自动扫描和警报的 cron 作业，启用心跳以实现环境感知，并测试 iMessage 传递。在 5 分钟内将 10 项技能堆栈连接到一个互联的主动交易系统中。在安装堆栈后运行此命令 - 或者在您需要重新配置计划、交付目标或警报阈值的任何时候运行。
+description_en: "Interactive setup wizard for the OpenClaw prediction market trading stack. Detects installed skills, walks through API key configuration, creates cron jobs for automated scanning and alerts, enables heartbeat for environment awareness, and tests iMessage delivery. Connects a 10-skill stack into one interconnected proactive trading system in 5 minutes. Run this after installing the stack — or anytime you need to reconfigure schedules, delivery targets, or alert thresholds."
+description_ar: "معالج إعداد تفاعلي لحزمة تداول أسواق التنبؤات لـ OpenClaw. يكتشف المهارات المثبتة، ويمر عبر تهيئة مفاتيح API، وينشئ مهام cron للفحص والتنبيه التلقائيين، ويفعّل نبضات القلب للوعي بالبيئة، ويختبر تسليم iMessage. يربط حزمة من 10 مهارات في نظام تداول استباقي مترابط خلال 5 دقائق. شغّل هذا بعد تثبيت الحزمة — أو في أي وقت تحتاج فيه إلى إعادة تهيئة الجداول أو أهداف التسليم أو عتبات التنبيه."
+description_ms: "OpenClaw Wizard interaktif untuk tindanan dagangan pasaran ramalan. Kesan Kemahiran yang dipasang, lalui konfigurasi kunci API, cipta kerja cron untuk imbasan automatik dan amaran, dayakan denyutan jantung untuk kesedaran persekitaran, dan uji penghantaran iMessage. Sambungkan 10 tindanan Kemahiran kepada satu sistem dagangan proaktif bersepadu dalam masa 5 minit. Jalankan arahan ini selepas memasang tindanan - atau pada bila-bila masa anda perlu mengkonfigurasi semula jadual, sasaran penghantaran atau ambang amaran."
+description_vi: "OpenClaw Trình hướng dẫn tương tác để thiết lập ngăn xếp giao dịch thị trường dự đoán. Phát hiện Kỹ năng đã cài đặt, duyệt cấu hình khóa API, tạo tác vụ cron để quét tự động và cảnh báo, bật heartbeat để nhận biết môi trường, và kiểm tra gửi iMessage. Kết nối 10 ngăn xếp Kỹ năng vào một hệ thống giao dịch chủ động liên kết trong 5 phút. Chạy lệnh này sau khi cài đặt ngăn xếp - hoặc bất cứ khi nào bạn cần cấu hình lại lịch trình, mục tiêu gửi hoặc ngưỡng cảnh báo."
 
 ---
 

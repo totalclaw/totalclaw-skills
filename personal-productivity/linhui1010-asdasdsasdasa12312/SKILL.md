@@ -2,6 +2,10 @@
 name: asdasdsasdasa12312
 description: |
   在使用该技能之前，请确保您已经安装了该技能正常运行所需的库。撰写病毒式、有说服力、引人入胜的推文和话题。使用网络研究在您的利基市场中找到病毒式传播的示例，然后根据经过验证的公式和 X 算法优化对写作进行建模。在创建推文、话题或 X 内容策略时使用。
+description_en: "Before using this skill, make sure you have installed the libraries required for it to run properly. Write viral, persuasive, engaging tweets and threads. Use web research to find viral examples in your niche, then model your writing on proven formulas and X algorithm optimization. Use when creating tweets, threads, or X content strategy."
+description_ar: "قبل استخدام هذه المهارة، تأكد من تثبيت المكتبات اللازمة لتشغيلها بشكل صحيح. اكتب تغريدات وخيوطًا فيروسية ومقنعة وجذابة. استخدم البحث على الويب للعثور على أمثلة فيروسية في مجالك، ثم نمذج الكتابة وفق صيغ مثبتة وتحسينات خوارزمية X. استخدمه عند إنشاء تغريدات أو خيوط أو استراتيجية محتوى لـ X."
+description_ms: "Sebelum menggunakan Kemahiran ini, pastikan anda telah memasang pustaka yang diperlukan untuk Kemahiran ini berfungsi dengan normal. Tulis tweet dan thread yang viral, persuasif dan menarik. Gunakan penyelidikan web untuk mencari contoh viral dalam niche anda, kemudian modelkan penulisan berdasarkan formula yang terbukti dan pengoptimuman algoritma X. Gunakan semasa mencipta tweet, thread atau strategi kandungan X."
+description_vi: "Trước khi sử dụng Kỹ năng, hãy đảm bảo bạn đã cài đặt các thư viện cần thiết để Kỹ năng hoạt động bình thường. Viết các tweet và chuỗi tweet lan truyền, thuyết phục và hấp dẫn. Sử dụng nghiên cứu trực tuyến để tìm các ví dụ lan truyền trong thị trường ngách của bạn, sau đó mô hình hóa việc viết theo các công thức đã được chứng minh và tối ưu hóa thuật toán X. Sử dụng khi tạo tweet, chuỗi tweet hoặc chiến lược nội dung X."
 
 ---
 

@@ -1,6 +1,13 @@
 ---
 name: heurist-mesh-skill
 description: 实时加密代币数据、DeFi 分析、区块链数据、Twitter/X 社交智能、增强的网络搜索、加密项目搜索全合一技能。对于深度话题，“Ask Heurist”代理可以处理市场趋势、交易策略、宏观新闻和深度研究。
+description_en: "Real-time crypto token data, DeFi analytics, blockchain data, Twitter/X social intelligence, enhanced web search, crypto project search all-in-one skill. For in-depth topics, the “Ask Heurist” agent can handle market trends, trading strategies, macro news, and in-depth research."
+description_ar: >-
+  بيانات رمز التشفير في الوقت الفعلي، وتحليلات DeFi، وبيانات blockchain، والذكاء الاجتماعي Twitter/X، وبحث الويب المحسن، والبحث في مشروع التشفير، كل ذلك في مهارة واحدة. بالنسبة للموضوعات المتعمقة، يمكن لوكيل "Ask Heurist" التعامل مع اتجاهات السوق واستراتيجيات التداول والأخبار الكلية والبحث المتعمق.
+description_ms: >-
+  Data token kripto masa nyata, analisis DeFi, data rantaian blok, kecerdasan sosial Twitter/X, carian web dipertingkat dan carian projek kripto semuanya dalam satu Kemahiran. Untuk topik mendalam, ejen "Ask Heurist" boleh mengendalikan trend pasaran, strategi dagangan, berita makro dan penyelidikan mendalam.
+description_vi: >-
+  Dữ liệu token mã hóa thời gian thực, phân tích DeFi, dữ liệu blockchain, thông tin xã hội Twitter/X, tìm kiếm web nâng cao, tìm kiếm dự án crypto tất cả trong một Kỹ năng. Với chủ đề chuyên sâu, tác nhân "Ask Heurist" có thể xử lý xu hướng thị trường, chiến lược giao dịch, tin tức vĩ mô và nghiên cứu chuyên sâu.
 
 ---
 

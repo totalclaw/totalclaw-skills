@@ -1,6 +1,10 @@
 ---
 name: zulk-url-shortener
 description: 通过 MCP 进行实时分析和团队协作，实现高级 AI 优先 URL 缩短和管理。在缩短营销链接、跟踪 AI 交互或管理自定义域时使用。关键词：url、缩短器、分析、链接管理、mcp。
+description_en: "Real-time analytics and team collaboration with MCP for advanced AI-first shortening and management. Use when shortening marketing links, tracking AI interactions, or managing custom domains. Keywords: url, shortener, analysis, link management, mcp."
+description_ar: "التحليلات في الوقت الفعلي والتعاون الجماعي مع MCP للتقصير والإدارة المتقدمة التي تعتمد على الذكاء الاصطناعي أولاً. يُستخدم عند تقصير روابط التسويق أو تتبع تفاعلات الذكاء الاصطناعي أو إدارة النطاقات المخصصة. الكلمات الرئيسية: عنوان url، المختصر، التحليل، إدارة الروابط، mcp."
+description_ms: "Analitik masa nyata dan kerjasama pasukan melalui MCP untuk pemendekan dan pengurusan URL AI-utama lanjutan. Gunakan semasa memendekkan pautan pemasaran, menjejak interaksi AI atau mengurus domain tersuai. Kata kunci: url, pemendek, analitik, pengurusan pautan, mcp."
+description_vi: "Phân tích thời gian thực và cộng tác nhóm thông qua MCP để rút ngắn và quản lý URL ưu tiên AI nâng cao. Sử dụng khi rút ngắn liên kết tiếp thị, theo dõi tương tác AI hoặc quản lý tên miền tùy chỉnh. Từ khóa: url, trình rút ngắn, phân tích, quản lý liên kết, mcp."
 license: MIT
 compatibility: Requires an MCP-compatible client and internet access.
 metadata:

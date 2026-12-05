@@ -1,6 +1,10 @@
 ---
 name: agent-analytics
 description: 从代理运行端到端分析，无需打开仪表板。英语优先的工作流程，提供中文文档和内容。创建项目、船舶跟踪、查询结果并运行实验。
+description_en: "Run end-to-end analysis from the agent without opening the dashboard. English-first Workflow course, with Chinese documentation and content provided. Create projects, ship tracking, query results and run experiments."
+description_ar: "قم بتشغيل التحليل الشامل من الوكيل دون فتح لوحة المعلومات. سير عمل يعتمد الإنجليزية أولاً، مع توفير وثائق ومحتوى باللغة الصينية. إنشاء المشاريع وتتبع السفن والاستعلام عن النتائج وإجراء التجارب."
+description_ms: "Jalankan analisis hujung ke hujung daripada ejen tanpa membuka papan pemuka. Aliran kerja berbahasa Inggeris diutamakan, menyediakan dokumen dan kandungan bahasa Cina. Cipta projek, penjejakan kapal, hasil carian dan jalankan eksperimen."
+description_vi: "Chạy phân tích đầu-cuối từ đại lý mà không cần mở bảng điều khiển. Quy trình ưu tiên tiếng Anh, cung cấp tài liệu và nội dung tiếng Trung. Tạo dự án, theo dõi tàu, truy vấn kết quả và chạy thử nghiệm."
 version: 4.0.3
 author: dannyshmueli
 license: MIT

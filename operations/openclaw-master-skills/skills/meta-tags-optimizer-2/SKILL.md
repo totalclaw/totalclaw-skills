@@ -1,6 +1,13 @@
 ---
 name: meta-tags-optimizer
 description: 'Use when the user asks to "optimize title tag", "write meta description", "improve CTR", "Open Graph tags", "social media preview", "my title tag needs work", "low click-through rate", "fix my meta tags", or "OG tags not showing". Creates and optimizes meta tags including title tags, meta descriptions, Open Graph tags, and Twitter cards for maximum click-through rates and social sharing engagement. For a broader on-page audit, see on-page-seo-auditor. For structured data markup, see schema-markup-generator.'
+description_zh: "适用于用户要求“优化标题标签”“撰写元描述”“提高点击率”“Open Graph 标签”“社交媒体预览”“我的标题标签需要改进”“点击率低”“修复我的元标签”或“OG 标签不显示”时。创建并优化元标签，包括标题标签、元描述、Open Graph 标签和 Twitter 卡片，以实现最高点击率和社交媒体分享参与度。如需更全面的页面内审计，请参阅 on-page-seo-auditor。如需结构化数据标记，请参阅 schema-markup-generator。"
+description_ar: >-
+  استخدمه عندما يطلب المستخدم "تحسين وسم العنوان"، أو "كتابة وصف ميتا"، أو "تحسين معدل النقر"، أو "وسوم Open Graph"، أو "معاينة وسائل التواصل الاجتماعي"، أو "وسم العنوان الخاص بي يحتاج إلى تحسين"، أو "معدل نقر منخفض"، أو "إصلاح وسوم الميتا"، أو "وسوم OG لا تظهر". ينشئ ويحسّن وسوم الميتا بما في ذلك وسوم العنوان وأوصاف الميتا ووسوم Open Graph وبطاقات Twitter لتحقيق أقصى معدلات نقر وتفاعل في المشاركة الاجتماعية. لمراجعة أوسع داخل الصفحة، راجع on-page-seo-auditor. لترميز البيانات المنظمة، راجع schema-markup-generator.
+description_ms: >-
+  Gunakan apabila pengguna meminta untuk "optimumkan tag tajuk", "tulis meta deskripsi", "tingkatkan CTR", "tag Open Graph", "pratonton media sosial", "tag tajuk saya perlu diperbaiki", "kadar klik rendah", "betulkan tag meta saya" atau "tag OG tidak dipaparkan". Mencipta dan mengoptimumkan tag meta termasuk tag tajuk, meta deskripsi, tag Open Graph dan kad Twitter untuk kadar klik maksimum dan penglibatan perkongsian sosial. Untuk audit halaman yang lebih luas, lihat on-page-seo-auditor. Untuk penanda data berstruktur, lihat schema-markup-generator.
+description_vi: >-
+  Dùng khi người dùng yêu cầu "tối ưu thẻ tiêu đề", "viết mô tả meta", "cải thiện CTR", "thẻ Open Graph", "xem trước mạng xã hội", "thẻ tiêu đề của tôi cần cải thiện", "tỷ lệ nhấp thấp", "sửa thẻ meta của tôi" hoặc "thẻ OG không hiển thị". Tạo và tối ưu thẻ meta bao gồm thẻ tiêu đề, mô tả meta, thẻ Open Graph và thẻ Twitter để tối đa hóa tỷ lệ nhấp và tương tác chia sẻ mạng xã hội. Để kiểm tra on-page toàn diện hơn, xem on-page-seo-auditor. Để đánh dấu dữ liệu có cấu trúc, xem schema-markup-generator.
 license: Apache-2.0
 metadata:
   author: aaron-he-zhu

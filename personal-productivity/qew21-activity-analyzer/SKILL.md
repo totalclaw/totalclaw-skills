@@ -1,6 +1,10 @@
 ---
 name: activity-analyzer
 description: 使用 ActivityWatch 分析用户的计算机活动（需要 Node.js）
+description_en: "Analyze the user's computer activity with ActivityWatch (requires Node.js)"
+description_ar: "استخدم ActivityWatch لتحليل نشاط حاسوب المستخدم (يتطلب Node.js)"
+description_ms: "Analisis aktiviti komputer pengguna menggunakan ActivityWatch (memerlukan)"
+description_vi: "Phân tích hoạt động máy tính của người dùng bằng ActivityWatch (cần cài đặt)"
 
 requirements:
   binaries:

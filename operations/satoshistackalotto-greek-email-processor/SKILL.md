@@ -1,6 +1,10 @@
 ---
 name: greek-email-processor
 description: 希腊会计的电子邮件处理。通过 IMAP 连接以扫描财务文件、AADE 通知和发票。通往当地管道的路线。
+description_en: "Email processing for Greek accounting. Connect via IMAP to scan financial documents, AADE notices and invoices. Routes to local pipelines."
+description_ar: "معالجة البريد الإلكتروني للمحاسبة اليونانية. اتصل عبر IMAP لمسح المستندات المالية وإشعارات وفواتير AADE. الطرق إلى خطوط الأنابيب المحلية."
+description_ms: "Pemprosesan e-mel perakaunan Yunani. Sambung melalui IMAP untuk mengimbas dokumen kewangan, pemberitahuan AADE dan invois. Laluan ke saluran tempatan."
+description_vi: "Xử lý email kế toán Hy Lạp. Kết nối qua IMAP để quét tài liệu tài chính, thông báo AADE và hóa đơn. Định tuyến đến đường ống cục bộ."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

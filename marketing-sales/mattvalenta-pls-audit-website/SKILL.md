@@ -1,6 +1,10 @@
 ---
 name: audit-website
 description: 对网站进行全面的健康检查，识别技术摩擦点和用户体验问题。在以下情况下使用：(1) 审核网站性能，(2) 检查损坏的链接，(3) 分析页面结构，(4) 测试可访问性，(5) 检查安全标头。
+description_en: "Conduct a comprehensive health check of the website to identify technical friction points and user experience issues. Use when: (1) auditing site performance, (2) checking for broken links, (3) analyzing page structure, (4) testing accessibility, (5) checking security headers."
+description_ar: "قم بإجراء فحص صحي شامل لموقع الويب لتحديد نقاط الاحتكاك الفني ومشكلات تجربة المستخدم. يُستخدم عندما: (1) مراجعة أداء الموقع، (2) التحقق من الروابط المعطلة، (3) تحليل بنية الصفحة، (4) اختبار إمكانية الوصول، (5) التحقق من رؤوس الأمان."
+description_ms: "Lakukan pemeriksaan kesihatan menyeluruh pada laman web, kenal pasti geseran teknikal dan isu pengalaman pengguna. Gunakan apabila: (1) menyemak prestasi laman web, (2) menyemak pautan rosak, (3) menganalisis struktur halaman, (4) menguji kebolehcapaian, (5) menyemak pengepala keselamatan."
+description_vi: "Thực hiện kiểm tra sức khỏe toàn diện cho trang web, nhận diện điểm ma sát kỹ thuật và vấn đề trải nghiệm người dùng. Dùng trong các trường hợp sau: (1) đánh giá hiệu năng trang web, (2) kiểm tra liên kết hỏng, (3) phân tích cấu trúc trang, (4) kiểm thử khả năng truy cập, (5) kiểm tra tiêu đề bảo mật."
 
 ---
 

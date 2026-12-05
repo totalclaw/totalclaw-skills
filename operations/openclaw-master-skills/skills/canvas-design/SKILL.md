@@ -1,6 +1,10 @@
 ---
 name: canvas-design
 description: Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.
+description_zh: "使用设计理念在 .png 和 .pdf 文档中创作精美的视觉艺术。当用户要求制作海报、艺术作品、设计或其他静态作品时，应使用此技能。创作原创视觉设计，切勿复制现有艺术家的作品，以避免侵犯版权。"
+description_ar: "إنشاء فن بصري جميل في مستندات .png و.pdf باستخدام فلسفة التصميم. استخدم هذه المهارة عندما يطلب المستخدم إنشاء ملصق أو عمل فني أو تصميم أو أي عمل ثابت آخر. أنشئ تصاميم بصرية أصلية، ولا تنسخ أبدًا أعمال فنانين موجودين لتجنب انتهاك حقوق النشر."
+description_ms: "Cipta seni visual yang indah dalam dokumen .png dan .pdf menggunakan falsafah reka bentuk. Anda patut menggunakan kemahiran ini apabila pengguna meminta untuk mencipta poster, karya seni, reka bentuk atau karya statik lain. Cipta reka bentuk visual asli, jangan sekali-kali meniru karya artis sedia ada untuk mengelakkan pelanggaran hak cipta."
+description_vi: "Tạo tác phẩm nghệ thuật thị giác đẹp trong tài liệu .png và .pdf bằng triết lý thiết kế. Bạn nên dùng kỹ năng này khi người dùng yêu cầu tạo poster, tác phẩm nghệ thuật, thiết kế hoặc tác phẩm tĩnh khác. Tạo thiết kế thị giác nguyên bản, không bao giờ sao chép tác phẩm của nghệ sĩ hiện có để tránh vi phạm bản quyền."
 license: Complete terms in LICENSE.txt
 ---
 

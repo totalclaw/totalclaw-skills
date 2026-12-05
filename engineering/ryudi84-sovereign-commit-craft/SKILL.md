@@ -2,6 +2,10 @@
 name: sovereign-commit-craft
 version: 1.0.0
 description: Git 提交消息专家。分析差异以生成完美的常规提交、变更日志、发行说明和 PR 描述。强制执行提交消息最​​​​佳实践和传统提交规范。
+description_en: "Git commit message Expert. Analyze differences to generate perfect descriptions of regular commits, changelogs, release notes, and PRs. Enforce commit message best practices and traditional commit conventions."
+description_ar: "رسالة التزام Git خبير. قم بتحليل الاختلافات لإنشاء أوصاف مثالية للالتزامات المنتظمة وسجلات التغيير وملاحظات الإصدار والعلاقات العامة. فرض أفضل ممارسات رسالة الالتزام واتفاقيات الالتزام التقليدية."
+description_ms: "Mesej commit Git Pakar. Analisis perbezaan untuk menjana commit konvensional, changelog, nota keluaran dan penerangan PR yang sempurna. Kuatkuasakan amalan terbaik mesej commit dan spesifikasi commit konvensional."
+description_vi: "Thông điệp commit Git Chuyên gia. Phân tích diff để tạo commit thông thường, changelog, ghi chú phát hành và mô tả PR hoàn hảo. Thực thi các thực tiễn tốt nhất về thông điệp commit và quy ước commit truyền thống."
 homepage: https://github.com/ryudi84/sovereign-tools
 metadata: {"openclaw":{"emoji":"📝","category":"productivity","tags":["git","commits","changelog","release-notes","conventional-commits","pr-description","version-control"]}}
 ---

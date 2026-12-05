@@ -1,6 +1,10 @@
 ---
 name: code-security-audit
 description: Comprehensive code security audit toolkit combining OWASP Top 10 vulnerability scanning, dependency analysis, secret detection, SSL/TLS verification, AI Agent security checks, and automated security scoring. Use when auditing codebases, scanning for vulnerabilities, detecting hardcoded secrets, checking OWASP compliance, AI/LLM application security, or preparing for security reviews.
+description_zh: "综合代码安全审计工具包，结合 OWASP Top 10 漏洞扫描、依赖分析、密钥检测、SSL/TLS 验证、AI Agent 安全检查以及自动化安全评分。适用于审计代码库、扫描漏洞、检测硬编码密钥、检查 OWASP 合规性、AI/LLM 应用安全或准备安全审查的场景。"
+description_ar: "مجموعة أدوات شاملة لتدقيق أمان الشيفرة تجمع بين فحص ثغرات OWASP Top 10 وتحليل التبعيات وكشف الأسرار والتحقق من SSL/TLS وفحوص أمان وكلاء الذكاء الاصطناعي والتقييم الأمني الآلي. استخدمها عند تدقيق قواعد الشيفرة أو فحص الثغرات أو كشف الأسرار المضمّنة أو التحقق من توافق OWASP أو أمان تطبيقات الذكاء الاصطناعي والنماذج اللغوية الكبيرة أو التحضير لمراجعات الأمان."
+description_ms: "Kit alat audit keselamatan kod menyeluruh yang menggabungkan pengimbasan kerentanan OWASP Top 10, analisis kebergantungan, pengesanan rahsia, pengesahan SSL/TLS, semakan keselamatan Ejen AI dan pemarkahan keselamatan automatik. Gunakan semasa mengaudit pangkalan kod, mengimbas kerentanan, mengesan rahsia terbenam, menyemak pematuhan OWASP, keselamatan aplikasi AI/LLM atau bersedia untuk semakan keselamatan."
+description_vi: "Bộ công cụ kiểm toán bảo mật mã toàn diện kết hợp quét lỗ hổng OWASP Top 10, phân tích phụ thuộc, phát hiện bí mật, xác minh SSL/TLS, kiểm tra bảo mật AI Agent và chấm điểm bảo mật tự động. Dùng khi kiểm toán cơ sở mã, quét lỗ hổng, phát hiện bí mật được mã hóa cứng, kiểm tra tuân thủ OWASP, bảo mật ứng dụng AI/LLM hoặc chuẩn bị cho đánh giá bảo mật."
 version: 2.1.0
 author: LobsterAI Security Team
 metadata:

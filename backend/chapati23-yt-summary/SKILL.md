@@ -3,6 +3,14 @@ name: youtube-summary
 version: "1.3.2"
 author: giskard
 description: 通过在聊天中删除链接来总结任何 YouTube 视频。支持自定义提示 - 粘贴 URL，后跟您的说明（例如“关注技术细节”）。在 YouTube 网址上触发。
+description_en: >-
+  Summarize any YouTube video by dropping the link in the chat. Custom prompts are supported - paste URL, followed by your description (e.g. "Focus on technical details"). Fires on YouTube URL.
+description_ar: >-
+  قم بتلخيص أي فيديو على YouTube عن طريق إسقاط الرابط في الدردشة. يتم دعم المطالبات المخصصة - الصق URL، متبوعًا بالوصف الخاص بك (على سبيل المثال، "التركيز على التفاصيل الفنية"). الحرائق على موقع يوتيوب URL.
+description_ms: >-
+  Ringkaskan mana-mana video YouTube dengan menampal pautan dalam sembang. Menyokong gesaan tersuai - tampal URL diikuti arahan anda (contohnya "fokus pada butiran teknikal"). Dicetuskan pada URL YouTube.
+description_vi: >-
+  Tóm tắt bất kỳ video YouTube nào bằng cách thả liên kết trong cuộc trò chuyện. Hỗ trợ lời nhắc tùy chỉnh - dán URL theo sau là hướng dẫn của bạn (ví dụ: "tập trung vào chi tiết kỹ thuật"). Kích hoạt trên URL YouTube.
 tags: [youtube, video, summary, transcript]
 license: MIT
 homepage: https://github.com/chapati23

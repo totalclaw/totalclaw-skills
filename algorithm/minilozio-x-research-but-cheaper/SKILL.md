@@ -5,6 +5,10 @@ description: |
   线索阅读、关注列表和来源简报。当要求搜索 X/Twitter 时使用，
   检查人们对某个主题的看法、监控帐户或研究加密/技术
   关于 X 的叙述。
+description_en: "X/Twitter research skill powered by TwitterAPI.io. Agent search, profile analysis, lead reading, following lists, and source briefings. Use when asked to search X/Twitter, check what people think about a topic, monitor accounts, or research crypto/tech narratives on X."
+description_ar: "مهارة البحث في X/Twitter مدعومة بـ TwitterAPI.io. بحث الوكيل، تحليل الملفات الشخصية، قراءة الخيوط، قوائم المتابعة، وإحاطات المصادر. تُستخدم عند طلب البحث في X/Twitter، أو فحص آراء الناس حول موضوع ما، أو مراقبة الحسابات، أو البحث في روايات العملات المشفرة/التقنية على X."
+description_ms: "Penyelidikan X/Twitter Kemahiran dikuasakan oleh TwitterAPI.io. Carian ejen, analisis profil, bacaan petunjuk, senarai ikutan dan taklimat sumber. Gunakan apabila diminta mencari X/Twitter, menyemak pendapat orang tentang sesuatu topik, memantau akaun atau menyelidik naratif kripto/teknologi di X."
+description_vi: "Kỹ năng nghiên cứu X/Twitter được hỗ trợ bởi TwitterAPI.io. Agent tìm kiếm, phân tích hồ sơ, đọc khách hàng tiềm năng, danh sách theo dõi và tóm tắt nguồn. Sử dụng khi được yêu cầu tìm kiếm X/Twitter, kiểm tra quan điểm của mọi người về một chủ đề, giám sát tài khoản hoặc nghiên cứu các câu chuyện về tiền mã hóa/công nghệ trên X."
 metadata:
   {
     "openclaw":

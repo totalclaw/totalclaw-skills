@@ -1,6 +1,10 @@
 ---
 name: og-board-manager
 description: 当您需要委派、跟踪或审查工作时使用。
+description_en: "Use when you need to delegate, track, or review work."
+description_ar: "استخدمه عندما تحتاج إلى تفويض العمل أو تعقبه أو مراجعته."
+description_ms: "Gunakan apabila anda perlu mewakilkan, menjejak atau menyemak kerja."
+description_vi: "Dùng khi bạn cần ủy thác, theo dõi hoặc đánh giá công việc."
 metadata:
   version: "1.0.0"
 ---

@@ -1,6 +1,14 @@
 ---
 name: ralph-quick
 description: 快速安全抽查 10 次迭代（约 5-10 分钟）。当用户说“快速安全检查”、“部署前审核”、“拉尔夫快速”、“快速安全扫描”、“部署前抽查”或“每日安全检查”时使用。涵盖机密、OWASP 基础知识、身份验证、速率限制和容器。
+description_en: >-
+  10 iterations of quick security spot checks (~5-10 minutes). Used when users say "quick security check," "pre-deployment review," "Ralph Quick," "quick security scan," "pre-deployment spot check," or "daily security check." Covers secrets, OWASP basics, authentication, rate limiting, and containers.
+description_ar: >-
+  10 تكرارات للفحوصات الأمنية السريعة (حوالي 5-10 دقائق). يُستخدم عندما يقول المستخدمون "فحص أمني سريع"، أو "مراجعة ما قبل النشر"، أو "Ralph Quick"، أو "فحص أمان سريع"، أو "فحص موضعي قبل النشر"، أو "فحص أمان يومي". يغطي الأسرار وأساسيات OWASP والمصادقة وتحديد المعدل والحاويات.
+description_ms: >-
+  Semakan keselamatan pantas 10 lelaran (kira-kira 5-10 minit). Gunakan apabila pengguna berkata "semakan keselamatan pantas", "semakan sebelum penggunaan", "ralph pantas", "imbasan keselamatan pantas", "semakan sebelum penggunaan" atau "semakan keselamatan harian". Merangkumi rahsia, asas OWASP, pengesahan, had kadar dan kontena.
+description_vi: >-
+  Kiểm tra an toàn nhanh 10 lần lặp (khoảng 5-10 phút). Dùng khi người dùng nói "kiểm tra an toàn nhanh", "đánh giá trước triển khai", "ralph nhanh", "quét an toàn nhanh", "kiểm tra đột xuất trước triển khai" hoặc "kiểm tra an toàn hàng ngày". Bao gồm bí mật, kiến thức cơ bản OWASP, xác thực, giới hạn tốc độ và container.
 metadata: { "openclaw": { "emoji": "🔍" }, "author": "dorukardahan", "version": "2.0.0", "category": "security", "tags": ["security", "audit", "owasp", "pre-deploy"] }
 ---
 

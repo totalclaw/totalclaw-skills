@@ -1,6 +1,10 @@
 ---
 name: basal-ganglia-memory
 description: 人工智能代理的习惯形成和程序学习。通过重复培养偏好和捷径。人工智能大脑系列的一部分。
+description_en: "Habit formation and procedural learning in artificial intelligence agents. Develop preferences and shortcuts through repetition. Part of the AI Brain series."
+description_ar: "تكوين العادة والتعلم الإجرائي في عملاء الذكاء الاصطناعي. تطوير التفضيلات والاختصارات من خلال التكرار. جزء من سلسلة عقل الذكاء الاصطناعي."
+description_ms: "Pembentukan tabiat dan pembelajaran prosedur untuk ejen AI. Bina keutamaan dan jalan pintas melalui pengulangan. Sebahagian daripada siri Otak AI."
+description_vi: "Hình thành thói quen và học quy trình của tác nhân AI. Nuôi dưỡng sở thích và lối tắt thông qua lặp lại. Một phần của dòng Bộ não trí tuệ nhân tạo."
 metadata:
   openclaw:
     emoji: "🎯"

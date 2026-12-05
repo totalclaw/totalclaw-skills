@@ -3,6 +3,10 @@ name: game-design-philosophy
 version: 1.1.0
 description: |
   自动学习您的设计直觉。适应您对机制、玩家体验以及游戏意义的看法。与您一起成长的游戏设计理念——从原型设计到系统思考再到乐趣的艺术。游戏是练习三种基本技能的机器：易错论（通过设计的失败来学习）、关系本体论（关系就是游戏）和荒诞主义游戏（其他一切都建立在元技能之上）。
+description_en: "Automatically learn your design intuition. Adapt to how you think about mechanics, player experience, and what games mean. A game design philosophy that grows with you - from prototyping to systems thinking to the art of fun. Games are machines for practicing three fundamental skills: fallibilism (learning through designed failure), relational ontology (relationships are the game), and absurdist play (everything else builds on the meta-skill)."
+description_ar: "تعلّم حدسك التصميمي تلقائيًا. تكيّف مع رؤيتك للميكانيكيات وتجربة اللاعب ومعنى الألعاب. فلسفة تصميم ألعاب تنمو معك - من النماذج الأولية إلى التفكير المنظومي إلى فن المتعة. الألعاب آلات لتدريب ثلاث مهارات أساسية: قابلية الخطأ (التعلم عبر الفشل المصمم)، الأنطولوجيا العلائقية (العلاقات هي اللعبة)، والعبثية في الألعاب (كل شيء آخر يُبنى على المهارات الفوقية)."
+description_ms: "Belajar gerak hati reka bentuk anda secara automatik. Menyesuaikan dengan pandangan anda tentang mekanik, pengalaman pemain dan makna permainan. Falsafah reka bentuk permainan yang berkembang bersama anda—daripada prototaip kepada pemikiran sistem dan seni keseronokan. Permainan ialah mesin untuk melatih tiga kemahiran asas: falibilisme (belajar melalui kegagalan yang direka), ontologi hubungan (hubungan ialah permainan) dan permainan absurdisme (segala-galanya dibina atas metakemahiran)."
+description_vi: "Tự động học trực giác thiết kế của bạn. Thích nghi với quan điểm của bạn về cơ chế, trải nghiệm người chơi và ý nghĩa của trò chơi. Triết lý thiết kế game phát triển cùng bạn — từ tạo mẫu đến tư duy hệ thống đến nghệ thuật của sự thú vị. Trò chơi là cỗ máy thực hành ba Kỹ năng cơ bản: thuyết dễ sai (học qua thất bại được thiết kế), bản thể luận quan hệ (quan hệ chính là trò chơi) và chủ nghĩa phi lý trong game (mọi thứ khác đều xây dựng trên Kỹ năng siêu hình)."
 homepage: https://clawhub.com
 user-invocable: true
 emoji: 🎮

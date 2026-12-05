@@ -2,6 +2,14 @@
 name: ontopo
 version: 1.0.0
 description: 在 Ontopo 上搜索以色列餐厅、检查餐桌供应情况、查看菜单并获取预订链接。用于“餐厅预订”、“餐桌预订”、“ontopo”、“在以色列哪里吃饭”、“餐厅”、“餐桌预订”、“菜单”、“晚餐”、“ontopo”、“哪里吃饭”。
+description_en: >-
+  Search Israeli restaurants, check table availability, view menus and get reservation links on Ontopo. Used for "restaurant reservation", "table reservation", "ontopo", "where to eat in Israel", "restaurant", "table reservation", "menu", "dinner", "ontopo", "where to eat".
+description_ar: >-
+  ابحث عن المطاعم الإسرائيلية، وتحقق من توفر الطاولة، واعرض القوائم، واحصل على روابط الحجز على Ontopo. يستخدم لـ "حجز مطعم"، "حجز الطاولة"، "ontopo"، "مكان تناول الطعام في إسرائيل"، "مطعم"، "حجز الطاولة"، "قائمة الطعام"، "العشاء"، "ontopo"، "مكان تناول الطعام".
+description_ms: >-
+  Cari restoran Israel di Ontopo, semak ketersediaan meja, lihat menu dan dapatkan pautan tempahan. Untuk "tempahan restoran", "tempahan meja", "ontopo", "di mana untuk makan di Israel", "restoran", "tempahan meja", "menu", "makan malam", "ontopo", "di mana untuk makan".
+description_vi: >-
+  Tìm kiếm nhà hàng Israel trên Ontopo, kiểm tra tình trạng bàn, xem thực đơn và nhận liên kết đặt chỗ. Dùng cho "đặt chỗ nhà hàng", "đặt bàn", "ontopo", "ăn ở đâu tại Israel", "nhà hàng", "đặt bàn", "thực đơn", "bữa tối", "ontopo", "ăn ở đâu".
 author: Alex Polonsky (https://github.com/alexpolonsky)
 homepage: https://github.com/alexpolonsky/agent-skill-ontopo
 metadata: {"openclaw": {"emoji": "🍽️", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}, "install": [{"kind": "uv", "package": "httpx", "label": "Install httpx via pip/uv"}]}}

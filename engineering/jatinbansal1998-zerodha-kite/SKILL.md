@@ -2,6 +2,14 @@
 name: zerodha-kite-cli-router
 description: |
   将自然语言交易/帐户查询路由到正确的“zerodha” CLI 命令，并具有精确的标志、验证约束和同义词映射。当用户要求查看价格、下/修改/取消订单、管理身份验证/配置文件/配置、使用持有量/头寸/保证金/GTT/MF 流或询问“我应该运行哪个 Zerodha 命令？”时使用。
+description_en: >-
+  Route natural-language trading/account queries to the correct "zerodha" CLI command with exact flags, validation constraints, and synonym mapping. Use when the user asks to check prices, place/modify/cancel orders, manage auth/profile/config, use holdings/positions/margin/GTT/MF flows, or asks "which Zerodha command should I run?"
+description_ar: >-
+  وجّه استعلامات التداول/الحساب باللغة الطبيعية إلى أمر "zerodha" CLI الصحيح، مع علامات دقيقة وقيود تحقق وتعيين مرادفات. استخدمه عندما يطلب المستخدم عرض الأسعار، أو تقديم/تعديل/إلغاء أوامر، أو إدارة المصادقة/الملف الشخصي/الإعدادات، أو استخدام تدفقات الحيازات/المراكز/الهامش/GTT/MF، أو يسأل "أي أمر Zerodha يجب أن أشغّل؟".
+description_ms: >-
+  Halakan pertanyaan transaksi/akaun bahasa semula jadi kepada arahan CLI "zerodha" yang betul, dengan bendera tepat, kekangan pengesahan dan pemetaan sinonim. Gunakan apabila pengguna meminta untuk melihat harga, membuat/mengubah/membatalkan pesanan, mengurus pengesahan/profil/konfigurasi, menggunakan aliran pegangan/kedudukan/margin/GTT/MF atau bertanya "Arahan Zerodha mana yang patut saya jalankan?".
+description_vi: >-
+  Định tuyến truy vấn giao dịch/tài khoản bằng ngôn ngữ tự nhiên đến đúng lệnh "zerodha" CLI, với cờ chính xác, ràng buộc xác thực và ánh xạ từ đồng nghĩa. Dùng khi người dùng yêu cầu xem giá, đặt/sửa/hủy lệnh, quản lý xác thực/hồ sơ/cấu hình, dùng các luồng holdings/positions/margin/GTT/MF, hoặc hỏi "Tôi nên chạy lệnh Zerodha nào?".
 
 ---
 

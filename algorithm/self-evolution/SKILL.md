@@ -2,6 +2,10 @@
 name: self-evolution
 version: "2.0.0"
 description: 生产级自主自我改进系统，具有研究支持的元学习、安全自我修改和持续优化。基于人工智能安全研究（MIRI、DeepMind、OpenAI）和元学习原理。在安全约束下实现无限的进化循环。
+description_en: "Production-grade autonomous self-improvement system with research-backed meta-learning, safe self-modification, and continuous optimization. Based on artificial intelligence safety research (MIRI, DeepMind, OpenAI) and meta-learning principles. Enable infinite evolutionary cycles within safety constraints."
+description_ar: "نظام تحسين ذاتي مستقل على مستوى الإنتاج مع التعلم التلوي المدعوم بالأبحاث والتعديل الذاتي الآمن والتحسين المستمر. استنادًا إلى أبحاث سلامة الذكاء الاصطناعي (MIRI، DeepMind، OpenAI) ومبادئ التعلم التلوي. تمكين دورات تطورية لا حصر لها ضمن قيود السلامة."
+description_ms: "Sistem penambahbaikan kendiri autonomi gred pengeluaran dengan pembelajaran meta yang disokong penyelidikan, pengubahsuaian kendiri yang selamat dan pengoptimuman berterusan. Berdasarkan penyelidikan keselamatan AI (MIRI, DeepMind, OpenAI) dan prinsip pembelajaran meta. Melaksanakan gelung evolusi tanpa had di bawah kekangan keselamatan."
+description_vi: "Hệ thống tự cải thiện tự chủ cấp sản xuất với siêu học tập được nghiên cứu hỗ trợ, tự sửa đổi an toàn và tối ưu hóa liên tục. Dựa trên nghiên cứu an toàn AI (MIRI, DeepMind, OpenAI) và nguyên lý siêu học tập. Thực hiện vòng lặp tiến hóa không giới hạn trong ràng buộc an toàn."
 metadata:
   openclaw:
     emoji: "🧬"

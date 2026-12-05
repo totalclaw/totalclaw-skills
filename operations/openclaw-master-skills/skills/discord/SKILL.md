@@ -1,6 +1,10 @@
 ---
 name: discord
 description: "Use when you need to control Discord from Clawdbot via the discord tool: send messages, react, post or upload stickers, upload emojis, run polls, manage threads/pins/search, fetch permissions or member/role/channel info, or handle moderation actions in Discord DMs or channels."
+description_zh: "当你需要通过 discord 工具从 Clawdbot 控制 Discord 时使用：发送消息、添加反应、发布或上传贴纸、上传表情、发起投票、管理线程/置顶/搜索、获取权限或成员/角色/频道信息，或在 Discord 私信或频道中处理管理操作。"
+description_ar: "يُستخدم عندما تحتاج إلى التحكم في Discord من Clawdbot عبر أداة discord: إرسال الرسائل، والتفاعل، ونشر الملصقات أو رفعها، ورفع الرموز التعبيرية، وتشغيل الاستطلاعات، وإدارة الخيوط والتثبيت والبحث، وجلب الأذونات أو معلومات الأعضاء والأدوار والقنوات، أو التعامل مع إجراءات الإشراف في الرسائل المباشرة أو القنوات في Discord."
+description_ms: "Gunakan apabila anda perlu mengawal Discord daripada Clawdbot melalui alat discord: hantar mesej, bertindak balas, siarkan atau muat naik pelekat, muat naik emoji, jalankan tinjauan pendapat, urus benang/pin/carian, dapatkan kebenaran atau maklumat ahli/peranan/saluran, atau kendalikan tindakan penyederhanaan dalam DM atau saluran Discord."
+description_vi: "Dùng khi bạn cần điều khiển Discord từ Clawdbot qua công cụ discord: gửi tin nhắn, thả cảm xúc, đăng hoặc tải nhãn dán, tải emoji, chạy bình chọn, quản lý luồng/ghim/tìm kiếm, lấy quyền hoặc thông tin thành viên/vai trò/kênh, hoặc xử lý các hành động kiểm duyệt trong DM hoặc kênh Discord."
 ---
 
 # Discord Actions

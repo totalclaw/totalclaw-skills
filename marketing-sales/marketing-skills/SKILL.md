@@ -1,6 +1,10 @@
 ---
 name: marketing-skills
 description: TL;DR：23 个营销手册（CRO、SEO、文案、分析、实验、定价、发布、广告、社交）。用于快速获取清单+复制/粘贴可交付成果。
+description_en: "TL;DR: 23 Marketing Playbooks (CRO, SEO, Copywriting, Analytics, Experimentation, Pricing, Publishing, Advertising, Social). For quick checklist + copy/paste deliverables."
+description_ar: "TL؛DR: 23 دليلاً للتسويق (CRO، SEO، كتابة الإعلانات، التحليلات، التجريب، التسعير، النشر، الإعلان، الاجتماعي). للحصول على قائمة مرجعية سريعة + تسليمات النسخ/اللصق."
+description_ms: "TL;DR: 23 buku panduan pemasaran (CRO, SEO, penulisan iklan, analitik, eksperimen, penetapan harga, pelancaran, pengiklanan, sosial). Untuk mendapatkan senarai semak + hasil boleh salin/tampal dengan pantas."
+description_vi: "TL;DR: 23 sổ tay tiếp thị (CRO, SEO, copywriting, phân tích, thử nghiệm, định giá, ra mắt, quảng cáo, mạng xã hội). Dùng để nhanh chóng có danh sách kiểm tra + sản phẩm bàn giao sao chép/dán."
 
 ---
 

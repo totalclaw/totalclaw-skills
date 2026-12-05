@@ -2,6 +2,10 @@
 name: lightningprox
 description: |
   通过比特币闪电网络为 5 个提供商的 19 个模型提供按使用付费的 AI 网关。没有 API 密钥，没有帐户 - 支付 Sats，获得推理。支持 Anthropic (claude-sonnet-4-6、claude-opus-4-6)、OpenAI、Together.ai (Llama 4)、Mistral 和 Google Gemini 2.5。
+description_en: "Pay-per-use AI gateway for 19 models across 5 providers via the Bitcoin Lightning Network. No API keys, no accounts - pay Sats, get inference. Supports Anthropic (claude-sonnet-4-6, claude-opus-4-6), OpenAI, Together.ai (Llama 4), Mistral, and Google Gemini 2.5."
+description_ar: "بوابة ذكاء اصطناعي للدفع حسب الاستخدام عبر شبكة Lightning في Bitcoin لـ 19 نموذجًا من 5 مزودين. بلا مفاتيح API وبلا حسابات - ادفع Sats واحصل على الاستدلال. يدعم Anthropic (claude-sonnet-4-6 وclaude-opus-4-6) و OpenAI وTogether.ai (Llama 4) وMistral وGoogle Gemini 2.5."
+description_ms: "Gerbang AI bayar-semasa-guna untuk 19 model daripada 5 penyedia melalui Bitcoin Lightning Network. Tiada kunci API, tiada akaun - bayar Sats, dapatkan inferens. Menyokong Anthropic (claude-sonnet-4-6, claude-opus-4-6), OpenAI, Together.ai (Llama 4), Mistral dan Google Gemini 2.5."
+description_vi: "Cổng AI trả tiền theo mức sử dụng cho 19 mô hình từ 5 nhà cung cấp qua mạng Lightning Bitcoin. Không cần khóa API, không cần tài khoản - trả Sats, nhận suy luận. Hỗ trợ Anthropic (claude-sonnet-4-6, claude-opus-4-6), OpenAI, Together.ai (Llama 4), Mistral và Google Gemini 2.5."
 acceptLicenseTerms: true
 metadata:
   clawdbot:

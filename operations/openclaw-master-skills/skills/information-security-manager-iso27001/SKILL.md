@@ -1,6 +1,10 @@
 ---
 name: "information-security-manager-iso27001"
 description: ISO 27001 ISMS implementation and cybersecurity governance for HealthTech and MedTech companies. Use for ISMS design, security risk assessment, control implementation, ISO 27001 certification, security audits, incident response, and compliance verification. Covers ISO 27001, ISO 27002, healthcare security, and medical device cybersecurity.
+description_zh: "面向 HealthTech 和 MedTech 公司的 ISO 27001 ISMS 实施与网络安全治理。用于 ISMS 设计、安全风险评估、控制实施、ISO 27001 认证、安全审计、事件响应和合规验证。涵盖 ISO 27001、ISO 27002、医疗保健安全和医疗器械网络安全。"
+description_ar: "تنفيذ نظام إدارة أمن المعلومات ISO 27001 وحوكمة الأمن السيبراني لشركات HealthTech وMedTech. استخدمه لتصميم ISMS، وتقييم المخاطر الأمنية، وتنفيذ الضوابط، وشهادة ISO 27001، والتدقيق الأمني، والاستجابة للحوادث، والتحقق من الامتثال. يغطي ISO 27001 وISO 27002 وأمن الرعاية الصحية والأمن السيبراني للأجهزة الطبية."
+description_ms: "Pelaksanaan ISMS ISO 27001 dan tadbir urus keselamatan siber untuk syarikat HealthTech dan MedTech. Gunakan untuk reka bentuk ISMS, penilaian risiko keselamatan, pelaksanaan kawalan, pensijilan ISO 27001, audit keselamatan, tindak balas insiden, dan pengesahan pematuhan. Merangkumi ISO 27001, ISO 27002, keselamatan penjagaan kesihatan, dan keselamatan siber peranti perubatan."
+description_vi: "Triển khai ISMS theo ISO 27001 và quản trị an ninh mạng cho các công ty HealthTech và MedTech. Dùng cho thiết kế ISMS, đánh giá rủi ro bảo mật, triển khai kiểm soát, chứng nhận ISO 27001, kiểm toán bảo mật, ứng phó sự cố và xác minh tuân thủ. Bao gồm ISO 27001, ISO 27002, bảo mật y tế và an ninh mạng thiết bị y tế."
 ---
 
 # Information Security Manager - ISO 27001

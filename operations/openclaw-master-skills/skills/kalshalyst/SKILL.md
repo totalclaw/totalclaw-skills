@@ -1,6 +1,8 @@
 ---
 name: Kalshalyst
 description: "Contrarian prediction market scanner that finds mispricings on Kalshi using Claude Sonnet analysis, Brier score calibration, and Kelly Criterion position sizing. Five-phase pipeline: fetch markets, classify, estimate contrarian probabilities, calculate edge, and alert. Tracks estimate accuracy over time so you know when to trust the signal. Part of the OpenClaw Prediction Market Trading Stack — feeds edge data to Market Morning Brief and pairs with Kalshi Command Center for execution."
+description_zh: "逆向预测市场扫描器，使用 Claude Sonnet 分析、Brier 分数校准和凯利准则仓位管理，在 Kalshi 上发现错误定价。五阶段流程：获取市场、分类、估算逆向概率、计算优势并发出提醒。随时间跟踪估算准确度，让你知道何时该信任该信号。属于 TotalClaw 预测市场交易栈的一部分——将优势数据提供给 Market Morning Brief，并与 Kalshi Command Center 配合执行。"
+description_ms: "Pengimbas pasaran ramalan kontrarian yang mencari salah harga di Kalshi menggunakan analisis Claude Sonnet, penentukuran skor Brier, dan saiz kedudukan Kelly Criterion. Saluran paip lima fasa: ambil pasaran, klasifikasikan, anggar kebarangkalian kontrarian, kira kelebihan, dan beri amaran. Menjejak ketepatan anggaran dari semasa ke semasa supaya anda tahu bila hendak mempercayai isyarat itu. Sebahagian daripada TotalClaw Prediction Market Trading Stack — menyuap data kelebihan kepada Market Morning Brief dan berganding dengan Kalshi Command Center untuk pelaksanaan."
 license: MIT
 ---
 

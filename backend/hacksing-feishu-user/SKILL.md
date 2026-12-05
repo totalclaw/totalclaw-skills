@@ -1,6 +1,10 @@
 ---
 name: feishu-user
 description: 飞书文档操作（User Access Token版）。使用用户访问令牌进行身份验证。当您需要阅读、创建、写入或附加飞书文档时。
+description_en: "Feishu document operation (User Access Token version). Use user access token for authentication. When you need to read, create, write or attach Feishu documents."
+description_ar: "عملية مستند Feishu (إصدار وصول المستخدم Token). استخدم رمز وصول المستخدم للمصادقة. عندما تحتاج إلى قراءة مستندات Feishu أو إنشائها أو كتابتها أو إرفاقها."
+description_ms: "Operasi dokumen Feishu (versi User Access Token). Pengesahan identiti menggunakan token akses pengguna. Apabila anda perlu membaca, mencipta, menulis atau menambah dokumen Feishu."
+description_vi: "Thao tác tài liệu Feishu (phiên bản User Access Token). Xác thực bằng token truy cập người dùng. Khi bạn cần đọc, tạo, ghi hoặc thêm vào tài liệu Feishu."
 
 ---
 

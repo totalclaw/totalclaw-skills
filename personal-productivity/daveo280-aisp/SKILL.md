@@ -3,6 +3,10 @@ name: aisp
 version: 1.0.2
 description: |
   使 AI 代理能够与 AISP（代理推理共享协议）交互，以租用或提供 DIEM API 容量。在使用 diem-marketplace、Venice API 密钥、USDC 托管、列表、租赁时使用，或者当用户想要租用推理能力或列出 API 密钥时使用。
+description_en: "Enable AI agents to interact with AISP (Agent Inference Sharing Protocol) to rent or provide DIEM API capacity. Use when using diem-marketplace, Venice API keys, USDC escrow, listings, rentals, or when the user wants to rent inference capacity or list API keys."
+description_ar: "تمكين وكلاء الذكاء الاصطناعي من التفاعل مع AISP (بروتوكول مشاركة استدلال الوكيل) لاستئجار أو تقديم سعة API DIEM. يُستخدم عند استخدام diem-marketplace أو مفاتيح API Venice أو ضمان USDC أو القوائم أو الإيجار، أو عندما يريد المستخدم استئجار قدرة الاستدلال أو إدراج مفاتيح API."
+description_ms: "Membolehkan ejen AI berinteraksi dengan AISP (Protokol Perkongsian Penaakulan Ejen) untuk menyewa atau menyediakan kapasiti DIEM API. Gunakan apabila menggunakan diem-marketplace, kunci Venice API, eskrow USDC, penyenaraian, penyewaan, atau apabila pengguna ingin menyewa keupayaan penaakulan atau menyenaraikan kunci API."
+description_vi: "Cho phép tác nhân AI tương tác với AISP (Giao thức chia sẻ suy luận tác nhân) để thuê hoặc cung cấp dung lượng DIEM API. Dùng khi sử dụng diem-marketplace, khóa Venice API, ký quỹ USDC, danh sách, cho thuê, hoặc khi người dùng muốn thuê năng lực suy luận hay liệt kê khóa API."
 metadata: {"openclaw":{"homepage":"https://github.com/DaveO280/Diem-Marketplace-V2-","emoji":"⚡","requires":{"env":["BACKEND_URL"]}}}
 ---
 

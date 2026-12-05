@@ -1,6 +1,10 @@
 ---
 name: nvidia-kimi-vision
 description: 通过 NVIDIA NIM API 使用 NVIDIA Kimi K2.5 视觉模型分析图像。非常适合为 MiniMax M2.5、GLM-5 等非视觉模型或任何没有本机图像支持的模型添加视觉。支持 png、jpg、jpeg、webp。
+description_en: "Analyze images using the NVIDIA Kimi K2.5 vision model via NVIDIA NIM API. Ideal for adding visuals to non-visual models like the MiniMax M2.5, GLM-5, or any model without native image support. Support png, jpg, jpeg, webp."
+description_ar: "قم بتحليل الصور باستخدام نموذج الرؤية NVIDIA Kimi K2.5 عبر NVIDIA NIM API. مثالية لإضافة مرئيات إلى نماذج غير مرئية مثل MiniMax M2.5، أو GLM-5، أو أي طراز بدون دعم الصورة الأصلية. دعم png، jpg، jpeg، ويب."
+description_ms: "Analisis imej melalui NVIDIA NIM API menggunakan model visual NVIDIA Kimi K2.5. Sesuai untuk menambah keupayaan visual kepada model bukan visual seperti MiniMax M2.5, GLM-5 atau mana-mana model tanpa sokongan imej asli. Menyokong png, jpg, jpeg, webp."
+description_vi: "Phân tích hình ảnh bằng mô hình thị giác NVIDIA Kimi K2.5 thông qua NVIDIA NIM API. Lý tưởng để thêm khả năng thị giác cho các mô hình không có thị giác như MiniMax M2.5, GLM-5 hoặc bất kỳ mô hình nào không hỗ trợ hình ảnh gốc. Hỗ trợ png, jpg, jpeg, webp."
 metadata:
   {
     "openclaw":

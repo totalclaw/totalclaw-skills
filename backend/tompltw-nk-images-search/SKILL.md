@@ -1,6 +1,10 @@
 ---
 name: NK Images Search
 description: 搜索超过 10 万张免费的高质量 AI 库存照片。每天生成多达 240 张免费 AI 图像。没有 API 密钥、没有令牌、没有成本。超过 235 个利基市场并且还在不断增长。
+description_en: "Search over 100,000 free, high-quality AI stock photos. Generate up to 240 free AI images per day. No API keys, no tokens, no costs. Over 235 niches and growing."
+description_ar: "ابحث في أكثر من 100.000 صورة مجانية عالية الجودة ومخزنة بتقنية الذكاء الاصطناعي. يمكنك إنشاء ما يصل إلى 240 صورة مجانية بتقنية الذكاء الاصطناعي يوميًا. لا توجد مفاتيح API، ولا رموز مميزة، ولا تكاليف. أكثر من 235 مجالًا ومتزايدًا."
+description_ms: "Cari lebih 100,000 foto stok AI berkualiti tinggi percuma. Hasilkan sehingga 240 imej AI percuma setiap hari. Tiada kunci API, tiada token, tiada kos. Lebih 235 niche dan terus berkembang."
+description_vi: "Tìm kiếm hơn 100.000 ảnh kho AI chất lượng cao miễn phí. Tạo tới 240 ảnh AI miễn phí mỗi ngày. Không cần khóa API, không token, không chi phí. Hơn 235 thị trường ngách và vẫn đang tăng."
 version: 1.1.0
 author: NK Images
 category: productivity

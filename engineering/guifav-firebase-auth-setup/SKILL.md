@@ -1,6 +1,10 @@
 ---
 name: firebase-auth-setup
 description: 配置 Firebase 身份验证 - 提供程序、安全规则、自定义声明和 React auth hook
+description_en: "Configure Firebase Authentication - providers, security rules, custom claims, and React auth hooks"
+description_ar: "قم بتكوين مصادقة Firebase - الموفرون وقواعد الأمان والمطالبات المخصصة وخطافات مصادقة React"
+description_ms: "Konfigurasi Firebase Authentication - penyedia, peraturan keselamatan, pengisytiharan tersuai dan hook auth React"
+description_vi: "Cấu hình Firebase Authentication - nhà cung cấp, quy tắc bảo mật, custom claims và React auth hook"
 user-invocable: true
 ---
 

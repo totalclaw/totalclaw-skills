@@ -2,6 +2,10 @@
 name: roundtable
 version: 0.4.1
 description: "Multi-agent debate council — spawns 3 specialized sub-agents in parallel (Scholar, Engineer, Muse) for Round 1, then optional Round 2 cross-examination to challenge assumptions and strengthen the final synthesis. Configurable models and templates per role."
+description_zh: "多智能体辩论委员会——第一轮并行启动 3 个专业子智能体（学者、工程师、缪斯），随后可选进行第二轮交叉质询，以挑战假设并强化最终综合结论。每个角色可配置模型和模板。"
+description_ar: "مجلس مناظرة متعدد الوكلاء — ينشئ 3 وكلاء فرعيين متخصصين بالتوازي (Scholar وEngineer وMuse) في الجولة الأولى، ثم جولة ثانية اختيارية من الاستجواب المتبادل لاختبار الافتراضات وتقوية التوليف النهائي. نماذج وقوالب قابلة للتكوين لكل دور."
+description_ms: "Majlis perdebatan multi-ejen — melahirkan 3 sub-ejen khusus secara selari (Scholar, Engineer, Muse) untuk Pusingan 1, kemudian Pusingan 2 pemeriksaan silang pilihan untuk mencabar andaian dan mengukuhkan sintesis akhir. Model dan templat boleh dikonfigurasikan mengikut peranan."
+description_vi: "Hội đồng tranh luận đa tác nhân — khởi tạo song song 3 tác nhân con chuyên biệt (Scholar, Engineer, Muse) cho Vòng 1, sau đó là Vòng 2 đối chất tùy chọn nhằm thách thức các giả định và củng cố bản tổng hợp cuối cùng. Có thể cấu hình mô hình và mẫu cho từng vai trò."
 tags: [multi-agent, council, parallel, reasoning, research, creative, collaboration, roundtable, debate, cross-examination, templates, logging, security]
 ---
 

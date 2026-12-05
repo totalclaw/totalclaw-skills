@@ -1,6 +1,10 @@
 ---
 name: Prediction Stack Orchestrator
 description: Three-agent pipeline orchestrator (Kalshalyst, Eval, Executor) for automated Kalshi prediction market trading with validation loops and retry logic
+description_zh: "三代理流水线编排器（Kalshalyst、Eval、Executor），用于自动化 Kalshi 预测市场交易，具备验证循环和重试逻辑"
+description_ar: "منسّق خط أنابيب من ثلاثة وكلاء (Kalshalyst وEval وExecutor) للتداول الآلي في سوق التوقعات Kalshi مع حلقات تحقق ومنطق إعادة المحاولة"
+description_ms: "Orkestrator saluran paip tiga agen (Kalshalyst, Eval, Executor) untuk dagangan pasaran ramalan Kalshi automatik dengan gelung pengesahan dan logik cuba semula"
+description_vi: "Bộ điều phối quy trình ba tác nhân (Kalshalyst, Eval, Executor) để tự động giao dịch trên thị trường dự đoán Kalshi với các vòng xác thực và logic thử lại"
 color: "#2E86AB"
 emoji: 🎯
 vibe: Silent operator — routes markets through estimation, validates relentlessly, executes with surgical precision

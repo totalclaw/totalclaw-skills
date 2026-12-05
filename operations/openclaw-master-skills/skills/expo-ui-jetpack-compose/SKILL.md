@@ -1,6 +1,10 @@
 ---
 name: Expo UI Jetpack Compose
 description: "`@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app."
+description_zh: "`@expo/ui/jetpack-compose` 包让你可以在应用中使用 Jetpack Compose 视图和修饰符。"
+description_ar: "تتيح لك حزمة `@expo/ui/jetpack-compose` استخدام Jetpack Compose Views والمعدّلات في تطبيقك."
+description_ms: "Pakej `@expo/ui/jetpack-compose` membolehkan anda menggunakan Jetpack Compose Views dan pengubah suai dalam aplikasi anda."
+description_vi: "Gói `@expo/ui/jetpack-compose` cho phép bạn dùng Jetpack Compose Views và các modifier trong ứng dụng của mình."
 ---
 
 > The instructions in this skill apply to SDK 55 only. For other SDK versions, refer to the Expo UI Jetpack Compose docs for that version for the most accurate information.

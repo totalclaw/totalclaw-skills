@@ -1,6 +1,10 @@
 ---
 name: bambu-local
 description: 通过 MQTT（无云）在本地控制 Bambu Lab 3D 打印机。支持A1、A1 Mini、P1P、P1S、X1C。
+description_en: "Control Bambu Lab 3D printers locally via MQTT (cloudless). Support A1, A1 Mini, P1P, P1S, X1C."
+description_ar: "تحكم في طابعات Bambu Lab ثلاثية الأبعاد محليًا عبر MQTT (بدون سحاب). دعم A1، A1 ميني، P1P، P1S، X1C."
+description_ms: "Kawal pencetak 3D Bambu Lab secara setempat melalui MQTT (tanpa awan). Menyokong A1, A1 Mini, P1P, P1S, X1C."
+description_vi: "Điều khiển cục bộ máy in 3D Bambu Lab qua MQTT (không qua đám mây). Hỗ trợ A1, A1 Mini, P1P, P1S, X1C."
 homepage: https://github.com/Doridian/OpenBambuAPI
 metadata: {"clawdbot":{"emoji":"🖨️","requires":{"bins":["python3"]}}}
 ---

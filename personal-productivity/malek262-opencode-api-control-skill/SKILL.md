@@ -1,6 +1,10 @@
 ---
 name: OpenCode-CLI-Controller
 description: 通过本地 Web 服务器 API 控制 Open Code CLI 的强大技能。允许在本地网络中远程执行命令、管理会话以及自动生成代码。
+description_en: "Control the powerful Skill of Open Code CLI via a local web server API. Allows remote execution of commands, management of Session, and automatic code generation within the local network."
+description_ar: "تحكم في مهارة القوي للرمز المفتوح CLI عبر خادم الويب المحلي API. يسمح بتنفيذ الأوامر عن بعد وإدارة جلسة وإنشاء التعليمات البرمجية تلقائيًا داخل الشبكة المحلية."
+description_ms: "Kawal Kemahiran berkuasa Open Code CLI melalui pelayan web API setempat. Membolehkan pelaksanaan arahan jauh, pengurusan Sesi dan penjanaan kod automatik dalam rangkaian setempat."
+description_vi: "Điều khiển Kỹ năng mạnh mẽ của Open Code CLI thông qua máy chủ web cục bộ API. Cho phép thực thi lệnh từ xa trong mạng cục bộ, quản lý Phiên và tự động tạo mã."
 version: 1.1.0
 emoji: 🎛️
 author: Malek-Rsh

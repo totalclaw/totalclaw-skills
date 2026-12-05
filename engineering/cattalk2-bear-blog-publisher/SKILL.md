@@ -1,6 +1,10 @@
 ---
 name: bear-blog-publisher
 description: 将博文发布到小熊博客平台。支持用户提供的 Markdown、AI 生成的内容和自动生成的图表。
+description_en: "Publish blog posts to the Bear Blog platform. Supports user-provided Markdown, AI-generated content, and automatically generated charts."
+description_ar: "انشر منشورات المدونة على منصة Bear Blog. يدعم Markdown المقدم من المستخدم، والمحتوى الذي تم إنشاؤه بواسطة الذكاء الاصطناعي، والمخططات التي يتم إنشاؤها تلقائيًا."
+description_ms: "Terbitkan catatan blog ke platform blog XiaoXiong. Menyokong Markdown yang disediakan pengguna, kandungan janaan AI dan carta yang dijana secara automatik."
+description_vi: "Đăng bài blog lên nền tảng Tiểu Hùng Blog. Hỗ trợ Markdown do người dùng cung cấp, nội dung do AI tạo và biểu đồ tự động tạo."
 
 ---
 

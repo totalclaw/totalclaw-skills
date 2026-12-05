@@ -1,6 +1,10 @@
 ---
 name: jarvis-db-query-doctor-01
 description: Diagnose slow SQL and rewrite queries for safer performance. Use when handling development work that needs repeatable steps, quality gates, and practical outputs.
+description_zh: "诊断慢 SQL 并重写查询以提升性能安全性。适用于需要可重复步骤、质量关卡和实用产出的开发工作。"
+description_ar: "تشخيص استعلامات SQL البطيئة وإعادة كتابتها لتحقيق أداء أكثر أمانًا. استخدمها عند التعامل مع أعمال تطوير تتطلب خطوات قابلة للتكرار وبوابات جودة ومخرجات عملية."
+description_ms: "Diagnosis SQL perlahan dan tulis semula pertanyaan untuk prestasi yang lebih selamat. Gunakan apabila mengendalikan kerja pembangunan yang memerlukan langkah boleh ulang, gerbang kualiti dan output praktikal."
+description_vi: "Chẩn đoán SQL chậm và viết lại truy vấn để có hiệu năng an toàn hơn. Dùng khi xử lý công việc phát triển cần các bước lặp lại được, cổng chất lượng và đầu ra thực tế."
 ---
 
 # Jarvis Db Query Doctor 01

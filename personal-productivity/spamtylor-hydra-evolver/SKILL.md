@@ -2,6 +2,10 @@
 name: hydra-evolver
 version: 1.0.0
 description: Proxmox 原生编排技能可将任何家庭实验室变成具有自我修复功能的 AI 群。
+description_en: "Proxmox native orchestration Skill turns any home lab into a self-healing AI swarm."
+description_ar: "تعمل مهارة التنسيق الأصلية لـ Proxmox على تحويل أي معمل منزلي إلى سرب من الذكاء الاصطناعي ذاتي الشفاء."
+description_ms: "Orkestrasi asli Proxmox Kemahiran boleh mengubah mana-mana makmal rumah menjadi kumpulan AI yang mampu memulihkan diri."
+description_vi: "Kỹ năng điều phối gốc Proxmox có thể biến bất kỳ phòng thí nghiệm tại gia nào thành một cụm AI tự phục hồi."
 author: bradfromtherealworld
 metadata:
   requires:

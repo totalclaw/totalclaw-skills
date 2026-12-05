@@ -1,6 +1,10 @@
 ---
 name: tdd-helper
 description: 轻量级助手，用于为非确定性代理强制执行 TDD 式循环。
+description_en: "A lightweight helper for enforcing TDD-style loops for non-deterministic agents."
+description_ar: "مساعد خفيف الوزن لفرض حلقات نمط TDD للعوامل غير الحتمية."
+description_ms: "Pembantu ringan untuk menguatkuasakan gelung gaya TDD bagi ejen bukan deterministik."
+description_vi: "Trợ lý nhẹ để thực thi vòng lặp kiểu TDD cho các tác nhân không xác định."
 metadata:
   {
     "openclaw": {

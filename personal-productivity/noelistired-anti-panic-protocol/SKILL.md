@@ -1,6 +1,10 @@
 ---
 name: anti-panic-protocol
 description: 通过有限重试、干净的用户通信和安全升级来处理压力下的工具故障。当命令/工具失败、重复重试面临垃圾邮件或速率限制风险时，或者需要严格的错误响应工作流程（翻译原始错误、尝试安全修复，然后明确升级）时使用。
+description_en: "Handle tool failures under stress with limited retries, clean user communications, and security upgrades. Use when a command/tool ​​fails, repeated retries risk spam or rate limiting, or when a strict error response process is required (translate the original error, attempt a security fix, and then explicitly upgrade)."
+description_ar: "تعامل مع حالات فشل الأداة تحت الضغط من خلال عمليات إعادة المحاولة المحدودة واتصالات المستخدم النظيفة وترقيات الأمان. يُستخدم عند فشل أمر/أداة، أو تؤدي عمليات إعادة المحاولة المتكررة إلى خطر البريد العشوائي أو تحديد المعدل، أو عندما تكون عملية الاستجابة للأخطاء مطلوبة (ترجمة الخطأ الأصلي، ومحاولة إصلاح الأمان، ثم الترقية بشكل صريح)."
+description_ms: "Kendalikan kegagalan alat di bawah tekanan melalui cubaan semula terhad, komunikasi pengguna yang bersih dan peningkatan selamat. Gunakan apabila arahan/alat gagal, cubaan semula berulang berisiko spam atau had kadar, atau apabila aliran kerja respons ralat yang ketat diperlukan (terjemah ralat asal, cuba pembaikan selamat, kemudian tingkatkan secara jelas)."
+description_vi: "Xử lý sự cố công cụ dưới áp lực thông qua thử lại có giới hạn, giao tiếp người dùng rõ ràng và leo thang an toàn. Sử dụng khi lệnh/công cụ thất bại, thử lại lặp lại có nguy cơ spam hoặc giới hạn tốc độ, hoặc cần quy trình phản hồi lỗi nghiêm ngặt Quy trình (dịch lỗi gốc, thử sửa an toàn, sau đó leo thang rõ ràng)."
 
 ---
 

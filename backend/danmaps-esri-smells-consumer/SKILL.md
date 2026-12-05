@@ -5,6 +5,10 @@ description: |
   通过 x402 (Base/USDC) 付费获得 Esri Workflow Smell Detector 客户端技能。
   当您想要对 ArcGIS Pro 工程快照运行确定性自动化预检扫描时使用
   通过调用 https://api.x402layer.cc/e/esri-smells （HTTP 402 支付流程）。
+description_en: "Paid Esri Workflow Smell Detector client skill via x402 (Base/USDC). Use when you want to run a deterministic automated preflight scan on an ArcGIS Pro project snapshot by calling https://api.x402layer.cc/e/esri-smells (HTTP 402 payment flow)."
+description_ar: "احصل على مهارة عميل Esri Workflow Smell Detector عبر الدفع باستخدام x402 (Base/USDC). استخدمها عندما تريد تشغيل فحص مسبق آلي حتمي على لقطة مشروع ArcGIS Pro عبر استدعاء https://api.x402layer.cc/e/esri-smells (عملية دفع HTTP 402)."
+description_ms: "Dapatkan klien Esri Workflow Smell Detector Kemahiran melalui pembayaran x402 (Base/USDC). Gunakan apabila anda ingin menjalankan imbasan pra-semak automasi deterministik pada petikan projek ArcGIS Pro dengan memanggil https://api.x402layer.cc/e/esri-smells (aliran pembayaran HTTP 402)."
+description_vi: "Nhận ứng dụng khách Esri Workflow Smell Detector Kỹ năng qua thanh toán x402 (Base/USDC). Sử dụng khi bạn muốn chạy quét kiểm tra trước tự động xác định trên ảnh chụp dự án ArcGIS Pro bằng cách gọi https://api.x402layer.cc/e/esri-smells (quy trình thanh toán 402 HTTP)."
 
 ---
 

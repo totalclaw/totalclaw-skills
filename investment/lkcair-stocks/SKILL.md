@@ -1,6 +1,10 @@
 ---
 name: stocks
 description: 通过雅虎财经提供 56 多个金融数据工具。自动路由股票价格、基本面、收益、股息、期权、加密货币、外汇、商品、新闻等。
+description_en: "56+ financial data tools available through Yahoo Finance. Automatically route stock prices, fundamentals, earnings, dividends, options, cryptocurrencies, forex, commodities, news and more."
+description_ar: "أكثر من 56 أداة للبيانات المالية متاحة من خلال Yahoo Finance. قم تلقائيًا بتوجيه أسعار الأسهم والأساسيات والأرباح والأرباح والخيارات والعملات المشفرة والعملات الأجنبية والسلع والأخبار والمزيد."
+description_ms: "Menyediakan lebih 56 alat data kewangan melalui Yahoo Finance. Penghalaan automatik untuk harga saham, asas, pendapatan, dividen, opsyen, mata wang kripto, forex, komoditi, berita dan lain-lain."
+description_vi: "Cung cấp hơn 56 công cụ dữ liệu tài chính qua Yahoo Finance. Tự động định tuyến giá cổ phiếu, chỉ số cơ bản, thu nhập, cổ tức, quyền chọn, tiền mã hóa, ngoại hối, hàng hóa, tin tức, v.v."
 
 ---
 

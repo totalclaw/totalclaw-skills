@@ -5,6 +5,10 @@ description: |
   音频到视频（音频+图像的口型同步）、扩展和重拍。
   使用场合：从文本/图像/音频生成人工智能视频、为肖像制作动画、
   从现有图像+录音创建口型同步视频。
+description_en: "Generate videos via LTX-2.3 API (ltx.video). Supports text-to-video, image-to-video, audio-to-video (lip sync with audio + image), extend, and retake. Use when: generating AI video from text/images/audio, animating portraits, creating lip-sync videos from existing images + recordings."
+description_ar: "توليد الفيديو عبر LTX-2.3 API (ltx.video). يدعم النص إلى فيديو، والصورة إلى فيديو، والصوت إلى فيديو (مزامنة الشفاه من الصوت + الصورة)، والتوسيع وإعادة التصوير. حالات الاستخدام: توليد فيديو بالذكاء الاصطناعي من النص/الصورة/الصوت، وتحريك الصور الشخصية، وإنشاء فيديو متزامن الشفاه من صورة موجودة + تسجيل صوتي."
+description_ms: "Jana video melalui LTX-2.3 API (ltx.video). Menyokong teks ke video, imej ke video, audio ke video (penyegerakan bibir audio+imej), sambungan dan rakaman semula. Kegunaan: menjana video AI daripada teks/imej/audio, menganimasikan potret, mencipta video penyegerakan bibir daripada imej sedia ada + rakaman audio."
+description_vi: "Tạo video qua LTX-2.3 API (ltx.video). Hỗ trợ văn bản thành video, hình ảnh thành video, âm thanh thành video (đồng bộ khẩu hình âm thanh+hình ảnh), mở rộng và làm lại. Trường hợp sử dụng: tạo video AI từ văn bản/hình ảnh/âm thanh, tạo hoạt ảnh cho chân dung, tạo video đồng bộ khẩu hình từ hình ảnh+ghi âm có sẵn."
 
 ---
 

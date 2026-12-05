@@ -2,6 +2,10 @@
 name: hostinger
 description: |
   通过 API 管理 Hostinger 帐户 — VPS 管理（启动/停止/重新启动、快照、备份、防火墙、Docker）、DNS 区域管理、域名组合、网站托管和计费。当要求部署、发布、管理服务器、配置 DNS 或控制任何 Hostinger 服务时使用。
+description_en: "Manage Hostinger accounts via API — VPS management (start/stop/restart, snapshots, backups, firewall, Docker), DNS zone management, domain portfolio, website hosting and billing. Use when asked to deploy, publish, manage servers, configure DNS or control any Hostinger service."
+description_ar: "إدارة حساب Hostinger عبر API — إدارة VPS (تشغيل/إيقاف/إعادة تشغيل، لقطات، نسخ احتياطي، جدار حماية، Docker)، إدارة مناطق DNS، محفظة النطاقات، استضافة المواقع والفواتير. استخدمها عند طلب النشر أو الإصدار أو إدارة الخادم أو تكوين DNS أو التحكم في أي خدمة من خدمات Hostinger."
+description_ms: "Urus akaun Hostinger melalui API — pengurusan VPS (mula/henti/mulakan semula, syot kilat, sandaran, firewall, Docker), pengurusan zon DNS, portfolio domain, pengehosan laman web dan bil. Gunakan apabila diminta untuk menggunakan, menerbitkan, mengurus pelayan, mengkonfigurasi DNS atau mengawal mana-mana perkhidmatan Hostinger."
+description_vi: "Quản lý tài khoản Hostinger qua API — quản lý VPS (khởi động/dừng/khởi động lại, ảnh chụp nhanh, sao lưu, tường lửa, Docker), quản lý vùng DNS, danh mục tên miền, lưu trữ website và thanh toán. Dùng khi được yêu cầu triển khai, phát hành, quản lý máy chủ, cấu hình DNS hoặc điều khiển bất kỳ dịch vụ Hostinger nào."
 
 ---
 

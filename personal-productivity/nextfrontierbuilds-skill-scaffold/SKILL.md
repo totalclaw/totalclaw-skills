@@ -1,6 +1,10 @@
 ---
 name: skill-scaffold
 description: AI代理技能脚手架CLI。立即为 OpenClaw、Moltbot、Claude、Cursor、ChatGPT、Copilot 创建技能。 Vibe 编码准备就绪。兼容 MCP。
+description_en: "AI agent skill scaffolding CLI. Instantly create skills for OpenClaw, Moltbot, Claude, Cursor, ChatGPT, Copilot. Vibe coding ready. Compatible with MCP."
+description_ar: "أداة CLI لإنشاء هياكل مهارات وكلاء الذكاء الاصطناعي. أنشئ المهارات الآن لـ OpenClaw، Moltbot، Claude، Cursor، ChatGPT، Copilot. جاهز لبرمجة Vibe. متوافق مع MCP."
+description_ms: "Perancah Kemahiran agen AI. Cipta Kemahiran dengan segera untuk OpenClaw, Moltbot, Claude, Cursor, ChatGPT, Copilot. Sedia untuk pengekodan Vibe. Serasi dengan MCP."
+description_vi: "Tác nhân AI Kỹ năng giàn giáo CLI. Tạo ngay Kỹ năng cho OpenClaw, Moltbot, Claude, Cursor, ChatGPT, Copilot. Sẵn sàng cho lập trình Vibe. Tương thích với MCP."
 author: NextFrontierBuilds
 version: 1.0.4
 keywords:

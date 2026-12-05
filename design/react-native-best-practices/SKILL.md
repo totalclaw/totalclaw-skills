@@ -1,6 +1,10 @@
 ---
 name: react-native-best-practices
 description: 提供针对 FPS、TTI、包大小、内存泄漏、重新渲染和动画的 React Native 性能优化指南。适用于涉及 Hermes 优化、JS 线程阻塞、桥接开销、FlashList、本机模块或调试卡顿和丢帧的任务。
+description_en: "Provides React Native performance optimization guidance for FPS, TTI, bundle size, memory leaks, re-rendering, and animations. Ideal for tasks involving Hermes optimization, JS thread blocking, bridging overhead, FlashList, native modules, or debugging stuttering and dropped frames."
+description_ar: "يوفر إرشادات تحسين أداء React Native لـ FPS وTTI وحجم الحزمة وتسرب الذاكرة وإعادة العرض والرسوم المتحركة. مثالي للمهام التي تتضمن تحسين Hermes، أو حظر سلاسل JS، أو سد النفقات العامة، أو FlashList، أو الوحدات الأصلية، أو تصحيح أخطاء التأتأة والإطارات المسقطة."
+description_ms: "Menyediakan panduan pengoptimuman prestasi React Native untuk FPS, TTI, saiz pakej, kebocoran memori, render semula dan animasi. Sesuai untuk tugasan yang melibatkan pengoptimuman Hermes, penyekatan thread JS, overhed jambatan, FlashList, modul asli atau nyahpepijat tersekat dan bingkai tercicir."
+description_vi: "Cung cấp hướng dẫn tối ưu hiệu năng React Native cho FPS, TTI, kích thước gói, rò rỉ bộ nhớ, kết xuất lại và hoạt ảnh. Phù hợp với các tác vụ liên quan đến tối ưu Hermes, chặn luồng JS, chi phí cầu nối, FlashList, mô-đun gốc hoặc gỡ lỗi giật lag và mất khung hình."
 license: MIT
 metadata:
   author: Callstack

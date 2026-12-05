@@ -1,6 +1,10 @@
 ---
 name: yahooquery
 description: 通过 yahooquery Python 库访问雅虎财经数据，包括实时定价、基本面、分析师估计、期权、新闻和历史数据。
+description_en: "Access Yahoo Finance data including real-time pricing, fundamentals, analyst estimates, options, news, and historical data via the yahooquery Python library."
+description_ar: "قم بالوصول إلى بيانات Yahoo Finance بما في ذلك التسعير في الوقت الفعلي والأساسيات وتقديرات المحللين والخيارات والأخبار والبيانات التاريخية عبر مكتبة yahooquery Python."
+description_ms: "Akses data Yahoo Finance melalui pustaka yahooquery Python, termasuk harga masa nyata, asas, anggaran penganalisis, opsyen, berita dan data sejarah."
+description_vi: "Truy cập dữ liệu Yahoo Finance qua thư viện yahooquery Python, bao gồm giá thời gian thực, dữ liệu cơ bản, ước tính của nhà phân tích, quyền chọn, tin tức và dữ liệu lịch sử."
 
 ---
 

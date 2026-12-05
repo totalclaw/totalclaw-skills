@@ -1,6 +1,10 @@
 ---
 name: tweet-summarizer-lite
 description: 从 Twitter/X 获取并总结单个推文。基本搜索和单个推文获取。轻量级版本非常适合快速推文查找。
+description_en: "Get and summarize individual tweets from Twitter/X. Basic search and single tweet fetching. The lightweight version is great for fast tweet lookups."
+description_ar: "احصل على التغريدات الفردية ولخصها من Twitter/X. البحث الأساسي وجلب تغريدة واحدة. يعد الإصدار الخفيف رائعًا لعمليات البحث السريعة عن التغريدات."
+description_ms: "Dapatkan dan ringkaskan satu tweet daripada Twitter/X. Carian asas dan pengambilan tweet tunggal. Versi ringan sesuai untuk carian tweet pantas."
+description_vi: "Lấy và tóm tắt một tweet đơn lẻ từ Twitter/X. Tìm kiếm cơ bản và lấy tweet đơn lẻ. Phiên bản nhẹ rất phù hợp để tra cứu tweet nhanh."
 requiredEnv:
   - AUTH_TOKEN
   - CT0

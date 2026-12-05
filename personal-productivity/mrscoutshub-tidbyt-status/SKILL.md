@@ -2,6 +2,10 @@
 name: tidbyt-status
 description: |
   HTTP API 服务器公开 Tidbyt LED 显示屏的 OpenClaw 代理状态。在创建与 Tidbyt 设备的集成、构建状态仪表板或在 64x32 像素显示屏上显示代理活动时使用。返回包含代理状态、表情符号、活动级别和任务计数的 JSON。
+description_en: "HTTP API server exposing OpenClaw agent status on a Tidbyt LED display. Use when creating an integration with a Tidbyt device, building a status dashboard, or displaying agent activity on a 64x32 pixel display. Returns a JSON containing agent status, emoji, activity level, and task count."
+description_ar: "يكشف HTTP API خادم حالة OpenClaw للوكيل على شاشة Tidbyt LED. استخدمه عند إنشاء تكامل مع أجهزة Tidbyt أو بناء لوحة حالة أو عرض نشاط الوكيل على شاشة 64x32 بكسل. يعيد JSON يحتوي على حالة الوكيل والرموز التعبيرية ومستوى النشاط وعدد المهام."
+description_ms: "HTTP API pelayan mendedahkan status ejen OpenClaw pada paparan LED Tidbyt. Gunakan semasa mencipta integrasi dengan peranti Tidbyt, membina papan pemuka status atau memaparkan aktiviti ejen pada paparan 64x32 piksel. Mengembalikan JSON yang mengandungi status ejen, emoji, tahap aktiviti dan kiraan tugas."
+description_vi: "Máy chủ HTTP API công khai trạng thái tác nhân OpenClaw trên màn hình LED Tidbyt. Dùng khi tạo tích hợp với thiết bị Tidbyt, xây dựng bảng điều khiển trạng thái hoặc hiển thị hoạt động của tác nhân trên màn hình 64x32 pixel. Trả về JSON gồm trạng thái tác nhân, biểu tượng cảm xúc, mức độ hoạt động và số lượng tác vụ."
 
 ---
 

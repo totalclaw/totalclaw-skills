@@ -1,6 +1,10 @@
 ---
 name: requesting-code-review
 description: 在完成任务、实现主要功能时或在合并之前使用以验证工作是否满足要求
+description_en: "Used when completing a task, implementing a major feature, or before merging to verify that the work meets requirements"
+description_ar: "يُستخدم عند إكمال مهمة، أو تنفيذ ميزة رئيسية، أو قبل الدمج للتحقق من استيفاء العمل للمتطلبات"
+description_ms: "Gunakan semasa menyelesaikan tugasan, melaksanakan fungsi utama atau sebelum gabungan untuk mengesahkan kerja memenuhi keperluan"
+description_vi: "Sử dụng khi hoàn thành tác vụ, triển khai tính năng chính hoặc trước khi hợp nhất để xác minh công việc đáp ứng yêu cầu"
 
 ---
 

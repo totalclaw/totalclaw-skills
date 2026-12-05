@@ -1,6 +1,10 @@
 ---
 name: remix-api-key-auth
 description: 为 Remix 代理发布工作流程配置和验证承载 API 密钥身份验证。
+description_en: "Configure and verify bearer API key authentication for the Remix agent release Workflow process."
+description_ar: "قم بتكوين مصادقة مفتاح حامل API والتحقق منها لعملية إصدار وكيل Remix سير العمل."
+description_ms: "Terbitkan konfigurasi Aliran Kerja dan sahkan pengesahan identiti kunci pembawa API untuk ejen Remix."
+description_vi: "Cấu hình Quy trình trình phát hành tác nhân Remix và xác minh xác thực danh tính mang khóa API."
 metadata:
   tags: remix, auth, api-key
 ---

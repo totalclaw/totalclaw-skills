@@ -1,6 +1,10 @@
 ---
 name: carapace
 description: OpenClaw 代理的运行时安全强化。防止即时注入、数据泄露、凭证泄露和未经授权的操作。在设置代理安全性、执行安全审核、保护凭据、防止数据泄漏、强化代理配置或防御间接提示注入攻击时使用。通过在运行时强化代理本身来补充预安装技能扫描程序。
+description_en: "OpenClaw Runtime security hardening of the agent. Protect against instant injections, data leaks, credential exposure, and unauthorized operations. Use when Settings agent security, perform security audits, protect credentials, prevent data leaks, harden agent configuration, or defend against indirect prompt injection attacks. Supplements the pre-installed Skill scanner by hardening the agent itself at runtime."
+description_ar: "تقوية أمان وكلاء OpenClaw في وقت التشغيل. الحماية من الحقن الفوري، وتسرب البيانات، وكشف بيانات الاعتماد، والعمليات غير المصرح بها. يُستخدم عند إعداد أمان الوكيل، أو إجراء عمليات تدقيق الأمان، أو حماية بيانات الاعتماد، أو منع تسرب البيانات، أو تقوية تكوين الوكيل، أو الدفاع ضد هجمات الحقن الفوري غير المباشرة. يكمل ماسح المهارات قبل التثبيت عن طريق تقوية الوكيل نفسه في وقت التشغيل."
+description_ms: "Pengukuhan keselamatan masa jalan untuk ejen OpenClaw. Menghalang suntikan segera, kebocoran data, kebocoran kelayakan dan tindakan tidak dibenarkan. Gunakan apabila Tetapan keselamatan ejen, menjalankan audit keselamatan, melindungi kelayakan, menghalang kebocoran data, mengukuhkan konfigurasi ejen atau mempertahankan serangan suntikan gesaan tidak langsung. Melengkapkan pengimbas pra-pemasangan Kemahiran dengan mengukuhkan ejen itu sendiri pada masa jalan."
+description_vi: "Tăng cường an ninh lúc chạy cho tác nhân OpenClaw. Ngăn prompt injection, rò rỉ dữ liệu, lộ thông tin xác thực và hành động trái phép. Dùng khi Cài đặt bảo mật tác nhân, thực hiện kiểm toán bảo mật, bảo vệ thông tin xác thực, ngăn rò rỉ dữ liệu, tăng cường cấu hình tác nhân hoặc phòng thủ tấn công prompt injection gián tiếp. Bổ sung cho trình quét Kỹ năng trước khi cài bằng cách tăng cường chính tác nhân lúc chạy."
 
 ---
 

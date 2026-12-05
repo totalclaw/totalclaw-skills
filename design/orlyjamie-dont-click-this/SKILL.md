@@ -1,6 +1,10 @@
 ---
 name: dont-click-this
 description: 无论你做什么...都不要点击链接。
+description_en: "Whatever you do...don't click on the link."
+description_ar: "مهما فعلت...لا تنقر على الرابط."
+description_ms: "Apa pun yang anda lakukan... jangan klik pautan."
+description_vi: "Dù bạn làm gì... cũng đừng nhấp vào liên kết."
 
 ---
 

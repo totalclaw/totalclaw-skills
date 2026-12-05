@@ -1,6 +1,10 @@
 ---
 name: amernet-ai-saas
 description: 通过 OpenClaw 将您的 AI SaaS 智能代理连接到任何消息通道（WhatsApp、Telegram、Slack、Discord、iMessage 等）
+description_en: "Connect your AI SaaS smart agent to any messaging channel (WhatsApp, Telegram, Slack, Discord, iMessage, etc.) via OpenClaw"
+description_ar: "قم بتوصيل وكيل AI SaaS الذكي الخاص بك بأي قناة مراسلة (WhatsApp، Telegram، Slack، Discord، iMessage، وما إلى ذلك) عبر OpenClaw"
+description_ms: "Sambungkan agen pintar AI SaaS anda ke mana-mana saluran pemesejan (WhatsApp, Telegram, Slack, Discord, iMessage, dll.) melalui OpenClaw"
+description_vi: "Kết nối AI SaaS agent thông minh của bạn với mọi kênh nhắn tin (WhatsApp, Telegram, Slack, Discord, iMessage, v.v.) qua OpenClaw"
 homepage: https://saas.salesbay.ai
 user-invocable: false
 ---

@@ -2,6 +2,14 @@
 name: org-memory
 version: 0.5.0
 description: 使用组织模式文件进行结构化知识库和任务管理。使用“org” CLI 查询、变异、链接和搜索 org 文件和 org-roam 数据库。
+description_en: >-
+  Use organizational schema files for structured knowledge base and task management. Use "org" CLI to query, mutate, link, and search org files and the org-roam database.
+description_ar: >-
+  استخدم ملفات المخطط التنظيمي لقاعدة المعرفة المنظمة وإدارة المهام. استخدم "org" CLI للاستعلام عن ملفات المؤسسة وقاعدة بيانات تجوالها وتعديلها وربطها والبحث فيها.
+description_ms: >-
+  Gunakan fail mod organisasi untuk pangkalan pengetahuan berstruktur dan pengurusan tugas. Gunakan "org" CLI untuk menanyakan, mengubah suai, memaut dan mencari fail org serta pangkalan data org-roam.
+description_vi: >-
+  Sử dụng tệp chế độ tổ chức để quản lý cơ sở tri thức và tác vụ có cấu trúc. Dùng "org" CLI để truy vấn, thay đổi, liên kết và tìm kiếm tệp org và cơ sở dữ liệu org-roam.
 metadata: {"openclaw":{"emoji":"🦄","homepage":"https://github.com/dcprevere/org-cli","requires":{"bins":["org"],"env":["ORG_MEMORY_AGENT_DIR","ORG_MEMORY_HUMAN_DIR","ORG_MEMORY_AGENT_DATABASE_LOCATION","ORG_MEMORY_HUMAN_DATABASE_LOCATION","ORG_MEMORY_AGENT_ROAM_DIR","ORG_MEMORY_HUMAN_ROAM_DIR"]},"install":[{"kind":"download","label":"Download from GitHub releases: https://github.com/dcprevere/org-cli/releases"}],"scope":{"reads":["$ORG_MEMORY_AGENT_DIR","$ORG_MEMORY_HUMAN_DIR"],"writes":["$ORG_MEMORY_AGENT_DIR","$ORG_MEMORY_HUMAN_DIR"],"migrationReads":["~/.openclaw/workspace/MEMORY.md","~/.openclaw/workspace/memory/"],"migrationWrites":["~/.openclaw/openclaw.json"]}}}
 ---
 

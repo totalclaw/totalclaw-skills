@@ -2,6 +2,14 @@
 name: nlm-skill
 description: |
   NotebookLM CLI (`nlm`) 和 MCP 服务器的专家指南 - Google NotebookLM 的接口。当用户想要以编程方式与 NotebookLM 交互时，请使用此技能，包括：创建/管理笔记本、添加源（URL、YouTube、文本、Google Drive）、生成内容（播客、报告、测验、抽认卡、思维导图、幻灯片、信息图表、视频、数据表）、进行研究、与源聊天或自动化 NotebookLM 工作流程。在提及“nlm”、“notebooklm”、“notebook lm”、“播客生成”、“音频概述”或任何与 NotebookLM 相关的自动化任务时触发。
+description_en: >-
+  Expert guide to NotebookLM CLI (`nlm`) and the MCP server — an interface to Google NotebookLM. Use this skill when the user wants to interact with NotebookLM programmatically, including: creating/managing notebooks, adding sources (URL, YouTube, text, Google Drive), generating content (podcasts, reports, quizzes, flashcards, mind maps, slides, infographics, videos, data tables), conducting research, chatting with sources, or automating NotebookLM workflows. Triggers on "nlm", "notebooklm", "notebook lm", "podcast generation", "audio overview", or any NotebookLM-related automation task.
+description_ar: >-
+  دليل خبير لـ NotebookLM CLI (`nlm`) وخوادم MCP - واجهة لـ Google NotebookLM. استخدم هذه المهارة عندما يريد المستخدم التفاعل مع NotebookLM برمجيًا، بما في ذلك: إنشاء/إدارة دفاتر الملاحظات، إضافة المصادر (URL، YouTube، نص، Google Drive)، إنشاء المحتوى (بودكاست، تقارير، اختبارات، بطاقات تعليمية، خرائط ذهنية، شرائح، إنفوجرافيك، فيديو، جداول بيانات)، إجراء البحث، الدردشة مع المصادر أو أتمتة سير عمل NotebookLM. تُفعَّل عند ذكر "nlm" أو "notebooklm" أو "notebook lm" أو "إنشاء بودكاست" أو "نظرة صوتية عامة" أو أي مهمة أتمتة متعلقة بـ NotebookLM.
+description_ms: >-
+  Panduan Pakar pelayan NotebookLM CLI (`nlm`) dan MCP - antara muka untuk Google NotebookLM. Gunakan Kemahiran ini apabila pengguna ingin berinteraksi dengan NotebookLM secara pengaturcaraan, termasuk: mencipta/mengurus buku nota, menambah sumber (URL, YouTube, teks, Google Drive), menjana kandungan (podcast, laporan, kuiz, kad imbas, peta minda, slaid, infografik, video, jadual data), menjalankan penyelidikan, berbual dengan sumber atau mengautomasikan Aliran Kerja NotebookLM. Dicetuskan apabila menyebut "nlm", "notebooklm", "notebook lm", "penjanaan podcast", "gambaran keseluruhan audio" atau sebarang tugas automasi berkaitan NotebookLM.
+description_vi: >-
+  Hướng dẫn Chuyên gia cho máy chủ NotebookLM CLI (`nlm`) và MCP - giao diện cho Google NotebookLM. Dùng Kỹ năng này khi người dùng muốn tương tác với NotebookLM theo lập trình, bao gồm: tạo/quản lý sổ tay, thêm nguồn (URL, YouTube, văn bản, Google Drive), tạo nội dung (podcast, báo cáo, bài kiểm tra, thẻ ghi nhớ, sơ đồ tư duy, slide, đồ họa thông tin, video, bảng dữ liệu), nghiên cứu, trò chuyện với nguồn hoặc tự động hóa quy trình NotebookLM Quy trình. Kích hoạt khi nhắc đến "nlm", "notebooklm", "notebook lm", "tạo podcast", "tổng quan âm thanh" hoặc bất kỳ tác vụ tự động hóa nào liên quan đến NotebookLM.
 version: "0.3.19"
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: kitchenowl-cli
 description: 从终端使用 kitchenowl-cli 以及 pipx install、auth 和 KitchenOwl 的核心读/写命令。
+description_en: "Use kitchenowl-cli from the terminal along with pipx install, auth, and KitchenOwl's core read/write commands."
+description_ar: "استخدم Kitchenowl-cli من الوحدة الطرفية مع أوامر القراءة/الكتابة الأساسية لـ pipx install وauth وKitchenOwl."
+description_ms: "Gunakan kitchenowl-cli dari terminal dengan pipx install, auth dan arahan baca/tulis teras KitchenOwl."
+description_vi: "Sử dụng kitchenowl-cli từ terminal cùng với pipx install, auth và các lệnh đọc/ghi cốt lõi của KitchenOwl."
 metadata: {"author":"KitchenOwl","homepage":"https://github.com/kitchenowl/kitchenowl-cli","openclaw":{"requires":{"anyBins":["kitchenowl"]},"install":["pipx install kitchenowl-cli"]}}
 ---
 

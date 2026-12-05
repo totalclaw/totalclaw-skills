@@ -4,6 +4,10 @@ description: |
   跨 Loki、Elasticsearch 和 CloudWatch 的统一日志搜索。
   自然语言查询转换为 LogQL、ES DSL 或 CloudWatch 过滤器模式。
   只读。切勿修改或删除日志。
+description_en: "Unified log search across Loki, Elasticsearch, and CloudWatch. Natural language queries are translated into LogQL, ES DSL, or CloudWatch filter patterns. Read-only. Never modify or delete logs."
+description_ar: "بحث موحّد في السجلات عبر Loki و Elasticsearch وCloudWatch. تُحوَّل استعلامات اللغة الطبيعية إلى LogQL أو ES DSL أو أنماط مرشحات CloudWatch. للقراءة فقط. لا تعدّل السجلات أو تحذفها أبدًا."
+description_ms: "Carian log bersepadu merentas Loki, Elasticsearch dan CloudWatch. Pertanyaan bahasa semula jadi ditukar kepada LogQL, ES DSL atau corak penapis CloudWatch. Baca sahaja. Jangan sekali-kali mengubah atau memadam log."
+description_vi: "Tìm kiếm nhật ký thống nhất trên Loki, Elasticsearch và CloudWatch. Truy vấn ngôn ngữ tự nhiên được chuyển thành LogQL, ES DSL hoặc mẫu bộ lọc CloudWatch. Chỉ đọc. Tuyệt đối không sửa đổi hoặc xóa nhật ký."
 version: 0.1.1
 author: Anvil AI
 tags: [logs, observability, loki, elasticsearch, cloudwatch, incident-response, sre, discord, discord-v2]

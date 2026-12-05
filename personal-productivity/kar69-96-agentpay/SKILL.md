@@ -1,6 +1,10 @@
 ---
 name: agentpay
 description: 代表你的人从真实的网站购买东西。当您需要购买产品、完成结帐、在线订购商品或提议购买以供人工批准时使用。处理任何商家网站上的加密凭证存储、加密购买指令和无头浏览器结帐。代理人永远不会看到该卡。
+description_en: "People on your behalf buy things from real websites. Use it when you need to purchase a product, complete checkout, order an item online, or propose a purchase for human approval. Handle encrypted credential storage, encrypted purchase instructions, and headless browser checkout on any merchant website. The agent never sees the card."
+description_ar: "يقوم الأشخاص نيابة عنك بشراء الأشياء من مواقع الويب الحقيقية. استخدمه عندما تحتاج إلى شراء منتج، أو إكمال عملية الدفع، أو طلب عنصر عبر الإنترنت، أو اقتراح عملية شراء للحصول على موافقة الإنسان. تعامل مع تخزين بيانات الاعتماد المشفرة وتعليمات الشراء المشفرة والخروج من المتصفح بدون رأس على أي موقع ويب تجاري. الوكيل لا يرى البطاقة أبدًا."
+description_ms: "Wakil manusia anda membeli barang daripada laman web sebenar. Digunakan apabila anda perlu membeli produk, melengkapkan pembayaran, membuat pesanan dalam talian atau mencadangkan pembelian untuk kelulusan manusia. Mengendalikan storan kelayakan penyulitan, arahan pembelian penyulitan dan pembayaran pelayar tanpa kepala di mana-mana laman web peniaga. Ejen tidak akan pernah melihat kad tersebut."
+description_vi: "Người đại diện của bạn mua hàng từ các trang web thật. Dùng khi bạn cần mua sản phẩm, hoàn tất thanh toán, đặt hàng trực tuyến hoặc đề xuất mua để con người phê duyệt. Xử lý lưu trữ thông tin xác thực mã hóa, chỉ dẫn mua hàng mã hóa và thanh toán bằng trình duyệt không giao diện trên bất kỳ trang thương nhân nào. Tác nhân không bao giờ nhìn thấy thẻ."
 metadata: {"openclaw":{"emoji":"💳","requires":{"anyBins":["agentpay","npx"]},"install":[{"id":"npm","kind":"node","package":"agentpay","bins":["agentpay"],"label":"Install AgentPay SDK"}]}}
 ---
 

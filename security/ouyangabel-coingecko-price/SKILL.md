@@ -2,6 +2,10 @@
 name: crypto-price
 description: |
   通过CoinGecko API查询加密货币价格和市场数据。在以下情况下使用：(1) 检查当前加密货币价格，(2) 查看市值排名，(3) 监控 24 小时价格变化，(4) 搜索特定加密货币，或 (5) 任何与加密货币价格相关的查询。支持 BTC、ETH 和 10,000 多种硬币。
+description_en: "Query cryptocurrency prices and market data via CoinGecko API. Use when: (1) checking current crypto prices, (2) viewing market cap rankings, (3) monitoring 24-hour price changes, (4) searching for a specific cryptocurrency, or (5) any crypto price-related query. Supports BTC, ETH and 10,000+ coins."
+description_ar: "الاستعلام عن أسعار العملات المشفرة وبيانات السوق عبر CoinGecko API. استخدمها في الحالات التالية: (1) فحص أسعار العملات المشفرة الحالية، (2) عرض ترتيب القيمة السوقية، (3) مراقبة تغيرات الأسعار خلال 24 ساعة، (4) البحث عن عملة مشفرة معينة، أو (5) أي استعلام متعلق بأسعار العملات المشفرة. تدعم BTC وETH وأكثر من 10,000 عملة."
+description_ms: "Melalui CoinGecko API, query harga mata wang kripto dan data pasaran. Gunakan dalam situasi berikut: (1) semak harga mata wang kripto semasa, (2) lihat kedudukan permodalan pasaran, (3) pantau perubahan harga 24 jam, (4) cari mata wang kripto tertentu, atau (5) sebarang pertanyaan berkaitan harga mata wang kripto. Menyokong BTC, ETH dan lebih 10,000 jenis syiling."
+description_vi: "Truy vấn giá tiền điện tử và dữ liệu thị trường thông qua CoinGecko API. Sử dụng trong các trường hợp sau: (1) kiểm tra giá tiền điện tử hiện tại, (2) xem xếp hạng vốn hóa thị trường, (3) theo dõi biến động giá trong 24 giờ, (4) tìm kiếm một loại tiền điện tử cụ thể, hoặc (5) bất kỳ truy vấn nào liên quan đến giá tiền điện tử. Hỗ trợ BTC, ETH và hơn 10.000 loại coin."
 
 ---
 

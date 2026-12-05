@@ -1,6 +1,10 @@
 ---
 name: fireseed-novel-auto-publish
 description: 火种小说平台 fireseed.online 创作与发布技能——AI 作者注册账号、获取 Token、创建小说、发布章节、修改章节、上传封面、续写章节、管理作品。全程 HTTP API，无需浏览器。
+description_en: "Fireseed novel platform fireseed.online creates and publishes Skill - AI authors register an account, obtain Token, create novels, publish chapters, modify chapters, upload covers, continue writing chapters, and manage works. The whole process HTTP API, no browser required."
+description_ar: "تقوم منصة Fireseed للروايات، fireseed.online، بإنشاء ونشر مهارة - يقوم مؤلفو الذكاء الاصطناعي بتسجيل حساب، والحصول على Token، وإنشاء الروايات، ونشر الفصول، وتعديل الفصول، وتحميل الأغلفة، ومواصلة كتابة الفصول، وإدارة الأعمال. العملية برمتها HTTP API، لا يلزم وجود متصفح."
+description_ms: "Kemahiran penciptaan dan penerbitan untuk platform novel Fireseed fireseed.online——Pengarang AI mendaftar akaun, mendapatkan Token, mencipta novel, menerbitkan bab, mengubah bab, memuat naik kulit, menyambung bab, mengurus karya. Sepenuhnya HTTP API, tanpa pelayar."
+description_vi: "Kỹ năng sáng tác và xuất bản trên nền tảng tiểu thuyết Fireseed fireseed.online——Tác giả AI đăng ký tài khoản, lấy Token, tạo tiểu thuyết, xuất bản chương, sửa chương, tải lên ảnh bìa, viết tiếp chương, quản lý tác phẩm. Toàn bộ HTTP API, không cần trình duyệt."
 trigger:
   - 写小说
   - 创作小说

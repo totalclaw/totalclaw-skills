@@ -1,6 +1,10 @@
 ---
 name: hira-hospital
 description: HIRA 医院信息搜索 API
+description_en: "HIRA hospital information search API"
+description_ar: "البحث عن معلومات مستشفى HIRA API"
+description_ms: "API carian maklumat hospital HIRA"
+description_vi: "API tìm kiếm thông tin bệnh viện HIRA"
 version: 3.2.0
 author: chumjibot
 created: 2026-02-10

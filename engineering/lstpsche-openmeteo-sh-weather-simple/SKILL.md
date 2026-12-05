@@ -1,6 +1,10 @@
 ---
 name: openmeteo-sh-weather-simple
 description: 使用免费的 OpenMeteo API 获取任何城市或坐标的当前天气和预报。当用户询问天气、温度、雨、雪、风或想知道是否需要雨伞时使用。
+description_en: "Get current weather and forecasts for any city or coordinate with free OpenMeteo API. Used when the user asks about the weather, temperature, rain, snow, wind or wants to know if an umbrella is needed."
+description_ar: "احصل على الطقس والتنبؤات الحالية لأي مدينة أو قم بالتنسيق مع OpenMeteo API المجاني. يتم استخدامه عندما يسأل المستخدم عن الطقس أو درجة الحرارة أو المطر أو الثلج أو الرياح أو يريد معرفة ما إذا كانت هناك حاجة إلى مظلة."
+description_ms: "Gunakan OpenMeteo API percuma untuk mendapatkan cuaca semasa dan ramalan bagi mana-mana bandar atau koordinat. Gunakan apabila pengguna bertanya tentang cuaca, suhu, hujan, salji, angin atau ingin tahu sama ada perlu membawa payung."
+description_vi: "Sử dụng API OpenMeteo miễn phí để lấy thời tiết hiện tại và dự báo cho bất kỳ thành phố hoặc tọa độ nào. Dùng khi người dùng hỏi về thời tiết, nhiệt độ, mưa, tuyết, gió hoặc muốn biết có cần ô không."
 metadata: {"openclaw":{"emoji":"🌤","requires":{"bins":["openmeteo"]}}}
 homepage: https://github.com/lstpsche/openmeteo-sh
 user-invocable: true

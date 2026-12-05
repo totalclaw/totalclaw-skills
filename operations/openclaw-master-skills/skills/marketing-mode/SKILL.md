@@ -1,6 +1,10 @@
 ---
 name: marketing-mode
 description: "Marketing Mode combines 23 comprehensive marketing skills covering strategy, psychology, content, SEO, conversion optimization, and paid growth. Use when users need marketing strategy, copywriting, SEO help, conversion optimization, paid advertising, or any marketing tactic."
+description_zh: "营销模式整合了 23 项全面的营销技能，涵盖策略、心理学、内容、SEO、转化优化和付费增长。适用于用户需要营销策略、文案撰写、SEO 帮助、转化优化、付费广告或任何营销战术时。"
+description_ar: "يجمع وضع التسويق 23 مهارة تسويقية شاملة تغطي الاستراتيجية وعلم النفس والمحتوى وSEO وتحسين التحويل والنمو المدفوع. استخدمه عندما يحتاج المستخدمون إلى استراتيجية تسويق أو كتابة إعلانية أو مساعدة في SEO أو تحسين التحويل أو إعلانات مدفوعة أو أي تكتيك تسويقي."
+description_ms: "Mod Pemasaran menggabungkan 23 kemahiran pemasaran menyeluruh merangkumi strategi, psikologi, kandungan, SEO, pengoptimuman penukaran dan pertumbuhan berbayar. Gunakan apabila pengguna memerlukan strategi pemasaran, penulisan iklan, bantuan SEO, pengoptimuman penukaran, pengiklanan berbayar atau mana-mana taktik pemasaran."
+description_vi: "Marketing Mode kết hợp 23 kỹ năng tiếp thị toàn diện bao gồm chiến lược, tâm lý học, nội dung, SEO, tối ưu chuyển đổi và tăng trưởng trả phí. Dùng khi người dùng cần chiến lược tiếp thị, viết quảng cáo, trợ giúp SEO, tối ưu chuyển đổi, quảng cáo trả phí hoặc bất kỳ chiến thuật tiếp thị nào."
 metadata:
   version: 1.0.0
   tags: ["marketing", "growth", "seo", "copywriting", "cro", "paid-ads", "strategy", "psychology", "launch", "pricing", "email", "social"]

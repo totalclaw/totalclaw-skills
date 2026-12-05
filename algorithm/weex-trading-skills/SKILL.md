@@ -1,6 +1,10 @@
 ---
 name: weex-trading
 description: WEEX 期货交易所整合。在 WEEX 上以高达 125 倍的杠杆交易 USDT-M 永续期货。
+description_en: "WEEX Futures Exchange Integration. Trade USDT-M perpetual futures on WEEX with up to 125x leverage."
+description_ar: "تكامل بورصة العقود الآجلة WEEX. تداول العقود الآجلة الدائمة لـ USDT-M على WEEX برافعة مالية تصل إلى 125x."
+description_ms: "Integrasi bursa niaga hadapan WEEX. Dagangkan niaga hadapan kekal USDT-M di WEEX dengan leveraj sehingga 125x."
+description_vi: "Tích hợp sàn giao dịch tương lai WEEX. Giao dịch hợp đồng tương lai vĩnh viễn USDT-M trên WEEX với đòn bẩy lên đến 125x."
 metadata:
   emoji: "🔵"
   category: "trading"

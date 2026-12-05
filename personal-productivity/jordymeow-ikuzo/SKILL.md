@@ -2,6 +2,14 @@
 name: ikuzo
 description: |
   在 Ikuzo (ikuzo.app)（一款基于位置的探索应用程序）上管理地图、景点和旅行计划。在创建/编辑地图、添加/搜索景点、规划每日行程、查找附近地点或管理旅行物流时使用。触发地图管理、地点跟踪、旅行计划、位置发现和“我应该去哪里”问题。
+description_en: >-
+  Manage maps, places, and travel plans on Ikuzo (ikuzo.app), a location-based exploration app. Use when creating/editing maps, adding/searching places, planning daily itineraries, finding nearby spots, or managing travel logistics. Triggers on map management, place tracking, travel planning, location discovery, and "where should I go" questions.
+description_ar: >-
+  أدر الخرائط والمعالم وخطط السفر على Ikuzo (ikuzo.app)، تطبيق استكشاف قائم على الموقع. استخدمه عند إنشاء/تعديل الخرائط، أو إضافة/البحث عن المعالم، أو تخطيط مسارات يومية، أو العثور على أماكن قريبة، أو إدارة لوجستيات السفر. محفزات: إدارة الخرائط، تتبع الأماكن، خطط السفر، اكتشاف المواقع، وأسئلة "إلى أين أذهب".
+description_ms: >-
+  Urus peta, tarikan dan rancangan perjalanan di Ikuzo (ikuzo.app) (aplikasi penerokaan berasaskan lokasi). Gunakan semasa mencipta/menyunting peta, menambah/mencari tarikan, merancang itinerari harian, mencari tempat berdekatan atau mengurus logistik perjalanan. Mencetuskan pengurusan peta, penjejakan tempat, perancangan perjalanan, penemuan lokasi dan soalan "ke mana patut saya pergi".
+description_vi: >-
+  Quản lý bản đồ, địa điểm và kế hoạch du lịch trên Ikuzo (ikuzo.app) (ứng dụng khám phá dựa trên vị trí). Dùng khi tạo/chỉnh sửa bản đồ, thêm/tìm địa điểm, lập lịch trình hằng ngày, tìm địa điểm gần đó hoặc quản lý hậu cần chuyến đi. Kích hoạt quản lý bản đồ, theo dõi địa điểm, lập kế hoạch du lịch, khám phá vị trí và câu hỏi "tôi nên đi đâu".
 
 ---
 

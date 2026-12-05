@@ -1,6 +1,10 @@
 ---
 name: "chro-advisor"
 description: 扩大公司规模的人员领导力。招聘策略、薪酬设计、组织结构、文化和保留。在制定招聘计划、设计薪酬框架、重组团队、管理绩效、建设文化时使用，或者当用户提及 CHRO、HR、人员策略、人才、员工人数、薪酬、组织设计、保留或绩效管理时使用。
+description_en: "People leadership that scales companies. Recruitment strategy, compensation design, organizational structure, culture and retention. Use when developing a hiring plan, designing a compensation framework, reorganizing a team, managing performance, building culture, or when the user refers to CHRO, HR, people strategy, talent, Employee headcount, compensation, organizational design, retention, or performance management."
+description_ar: "قيادة الأفراد التي تعمل على توسيع نطاق الشركات. استراتيجية التوظيف، تصميم التعويضات، الهيكل التنظيمي، الثقافة والاحتفاظ. يُستخدم عند تطوير خطة توظيف، أو تصميم إطار تعويض، أو إعادة تنظيم فريق، أو إدارة الأداء، أو بناء الثقافة، أو عندما يشير المستخدم إلى CHRO، أو HR، أو استراتيجية الأفراد، أو المواهب، أو موظف عدد الموظفين، أو التعويضات، أو التصميم التنظيمي، أو الاحتفاظ، أو إدارة الأداء."
+description_ms: "Kepimpinan personel untuk memperbesar skala syarikat. Strategi pengambilan, reka bentuk pampasan, struktur organisasi, budaya dan pengekalan. Gunakan semasa merancang pelan pengambilan, mereka bentuk rangka pampasan, menyusun semula pasukan, mengurus prestasi, membina budaya, atau apabila pengguna menyebut CHRO, HR, strategi personel, bakat, bilangan kakitangan, pampasan, reka bentuk organisasi, pengekalan atau pengurusan prestasi."
+description_vi: "Lãnh đạo nhân sự để mở rộng quy mô công ty. Chiến lược tuyển dụng, thiết kế lương thưởng, cơ cấu tổ chức, văn hóa và giữ chân. Sử dụng khi lập kế hoạch tuyển dụng, thiết kế khung lương thưởng, tái cơ cấu đội ngũ, quản lý hiệu suất, xây dựng văn hóa, hoặc khi người dùng đề cập đến CHRO, HR, chiến lược nhân sự, nhân tài, số lượng Nhân viên, lương thưởng, thiết kế tổ chức, giữ chân hoặc quản lý hiệu suất."
 license: MIT
 metadata:
   version: 1.0.0

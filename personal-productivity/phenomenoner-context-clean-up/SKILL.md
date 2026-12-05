@@ -7,6 +7,10 @@ description: |
   使用时机：提示语境过于臃肿（回复缓慢、成本上升、文字记录嘈杂），并且您需要一份按顺序排列的罪犯名单 + 可逆计划。
   不要在以下情况下使用：您想要自动删除或无人值守的配置编辑。
   输出：仅审计报告（最严重的问题 + 3-8 个风险最低的修复 + 回滚注释）。不会自动应用任何更改。
+description_en: "When to use: the prompt context is too bloated (slow replies, rising costs, noisy transcripts) and you need an ordered list of offenders + a reversible plan. Do not use when: you want automatic deletion or unattended config edits. Output: audit report only (worst offenders + 3-8 lowest-risk fixes + rollback notes). No changes are applied automatically."
+description_ar: "متى تستخدمه: عندما يكون سياق الموجّه منتفخًا جدًا (ردود بطيئة، تكاليف متزايدة، نصوص مسجلة صاخبة) وتحتاج إلى قائمة مرتبة بالمشاكل + خطة قابلة للعكس. لا تستخدمه عندما: تريد حذفًا تلقائيًا أو تعديلات إعدادات دون إشراف. المخرجات: تقرير تدقيق فقط (أشد المشاكل + 3-8 إصلاحات بأقل مخاطر + ملاحظات تراجع). لا يطبق أي تغييرات تلقائيًا."
+description_ms: "Bila untuk guna: konteks gesaan terlalu besar (balasan perlahan, kos meningkat, transkrip bising) dan anda memerlukan senarai pesalah mengikut urutan + pelan boleh balik. Jangan guna apabila: anda mahu pemadaman automatik atau suntingan konfigurasi tanpa pengawasan. Output: laporan audit sahaja (isu paling teruk + 3-8 pembetulan paling rendah risiko + nota gulung balik). Tiada perubahan digunakan secara automatik."
+description_vi: "Thời điểm sử dụng: ngữ cảnh lời nhắc quá cồng kềnh (phản hồi chậm, chi phí tăng, bản ghi nhiễu) và bạn cần danh sách thủ phạm theo thứ tự + kế hoạch có thể đảo ngược. Không sử dụng khi: bạn muốn tự động xóa hoặc chỉnh sửa cấu hình không giám sát. Đầu ra: chỉ báo cáo kiểm tra (vấn đề nghiêm trọng nhất + 3-8 bản sửa lỗi ít rủi ro nhất + ghi chú hoàn tác). Không tự động áp dụng bất kỳ thay đổi nào."
 disable-model-invocation: true
 allowed-tools:
   - sessions_list

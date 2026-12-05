@@ -1,6 +1,10 @@
 ---
 name: ngamux
 description: 使用 ngamux（一个简单的 Go HTTP 路由器）构建和修改 Web 服务。有效地定义路由、应用中间件、处理请求并发送响应。
+description_en: "Build and modify web services using ngamux, a simple Go HTTP router. Efficiently define routes, apply middleware, handle requests and send responses."
+description_ar: "يمكنك إنشاء خدمات الويب وتعديلها باستخدام ngamux، وهو جهاز توجيه Go HTTP بسيط. تحديد المسارات بكفاءة، وتطبيق البرامج الوسيطة، والتعامل مع الطلبات وإرسال الاستجابات."
+description_ms: "Gunakan ngamux (penghala HTTP Go yang ringkas) untuk membina dan mengubah suai perkhidmatan Web. Tentukan laluan, gunakan middleware, kendalikan permintaan dan hantar respons dengan cekap."
+description_vi: "Sử dụng ngamux (một HTTP router Go đơn giản) để xây dựng và sửa đổi dịch vụ web. Định nghĩa tuyến đường, áp dụng middleware, xử lý yêu cầu và gửi phản hồi một cách hiệu quả."
 
 ---
 

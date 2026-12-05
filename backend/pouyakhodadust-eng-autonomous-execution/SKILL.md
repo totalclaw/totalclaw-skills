@@ -2,6 +2,10 @@
 name: autonomous-execution
 version: 1.0.0
 description: 端到端执行任务，同时尊重安全边界。自主完成子任务，但在敏感操作之前进行确认。在明确的限制内智能地处理错误。
+description_en: "Execute tasks end-to-end while respecting security boundaries. Complete subtasks autonomously, but confirm before sensitive operations. Handle errors intelligently within clear limits."
+description_ar: "تنفيذ المهام من البداية إلى النهاية مع احترام الحدود الأمنية. أكمل المهام الفرعية بشكل مستقل، ولكن تأكد قبل العمليات الحساسة. التعامل مع الأخطاء بذكاء ضمن حدود واضحة."
+description_ms: "Laksanakan tugas hujung ke hujung sambil menghormati sempadan keselamatan. Selesaikan subtugas secara autonomi, tetapi sahkan sebelum operasi sensitif. Kendalikan ralat secara pintar dalam had yang jelas."
+description_vi: "Thực thi nhiệm vụ đầu cuối trong khi tôn trọng ranh giới an toàn. Tự chủ hoàn thành các nhiệm vụ con, nhưng xác nhận trước các thao tác nhạy cảm. Xử lý lỗi một cách thông minh trong giới hạn rõ ràng."
 metadata:
   { "openclaw": { "emoji": "🚀", "tags": ["autonomy", "execution", "productivity"], "safety": "review-before-use" } }
 ---

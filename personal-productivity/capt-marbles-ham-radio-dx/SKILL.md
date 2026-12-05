@@ -1,6 +1,10 @@
 ---
 name: ham-radio-dx
 description: 监控 DX 集群中的稀有电台点、跟踪活跃的 DX 探险并获取业余无线电操作员的每日频段活动摘要。
+description_en: "Monitor rare radio spots in DX Cluster, track active DX expeditions and get daily band activity summaries for amateur radio operators."
+description_ar: "راقب نقاط الراديو النادرة في DX العنقود، وتتبع حملات DX النشطة واحصل على ملخصات يومية لأنشطة النطاق لمشغلي الراديو الهواة."
+description_ms: "Pantau titik stesen radio jarang dalam DX Kluster, jejak ekspedisi DX yang aktif dan dapatkan ringkasan aktiviti jalur harian untuk pengendali radio amatur."
+description_vi: "Giám sát các điểm đài phát thanh hiếm trong DX Cụm, theo dõi các chuyến thám hiểm DX đang hoạt động và nhận tóm tắt hoạt động băng tần hàng ngày cho người vận hành vô tuyến nghiệp dư."
 version: 1.0.0
 author: captmarbles
 ---

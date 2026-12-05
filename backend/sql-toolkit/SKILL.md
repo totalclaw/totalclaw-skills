@@ -1,6 +1,10 @@
 ---
 name: sql-toolkit
 description: 查询、设计、迁移和优化 SQL 数据库。在使用 SQLite、PostgreSQL 或 MySQL 时使用 - 模式设计、编写查询、创建迁移、索引、备份/恢复以及调试慢速查询。不需要 ORM。
+description_en: "Query, design, migrate and optimize the SQL database. Used when using SQLite, PostgreSQL or MySQL - schema design, writing queries, creating migrations, indexes, backup/restore, and debugging slow queries. No ORM required."
+description_ar: "الاستعلام عن قاعدة بيانات SQL وتصميمها وترحيلها وتحسينها. يُستخدم عند استخدام SQLite أو PostgreSQL أو MySQL - تصميم المخطط وكتابة الاستعلامات وإنشاء عمليات الترحيل والفهارس والنسخ الاحتياطي/الاستعادة وتصحيح أخطاء الاستعلامات البطيئة. لا يوجد حاجة إلى ORM."
+description_ms: "Cari, reka bentuk, migrasi dan optimumkan pangkalan data SQL. Gunakan semasa menggunakan SQLite, PostgreSQL atau MySQL - reka bentuk skema, menulis pertanyaan, mencipta migrasi, indeks, sandaran/pemulihan dan menyahpepijat pertanyaan perlahan. Tidak memerlukan ORM."
+description_vi: "Truy vấn, thiết kế, di chuyển và tối ưu hóa cơ sở dữ liệu SQL. Sử dụng khi dùng SQLite, PostgreSQL hoặc MySQL - thiết kế lược đồ, viết truy vấn, tạo di chuyển, lập chỉ mục, sao lưu/khôi phục và gỡ lỗi truy vấn chậm. Không cần ORM."
 metadata: {"clawdbot":{"emoji":"🗄️","requires":{"anyBins":["sqlite3","psql","mysql"]},"os":["linux","darwin","win32"]}}
 ---
 

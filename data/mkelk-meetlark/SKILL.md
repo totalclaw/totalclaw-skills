@@ -1,6 +1,10 @@
 ---
 name: meetlark
 description: 为人类及其代理人安排民意调查。创建投票、分享参与链接、收集选票并找到最佳会议时间。专为人工智能代理时代打造的涂鸦替代品。
+description_en: "Arrange polls for humans and their agents. Create polls, share participation links, collect votes and find the best meeting times. A graffiti alternative built specifically for the age of AI agents."
+description_ar: "ترتيب استطلاعات الرأي للبشر ووكلائهم. إنشاء استطلاعات الرأي ومشاركة روابط المشاركة وجمع الأصوات والعثور على أفضل أوقات الاجتماع. بديل للكتابة على الجدران مصمم خصيصًا لعصر عملاء الذكاء الاصطناعي."
+description_ms: "Jadualkan tinjauan untuk manusia dan ejen mereka. Cipta undian, kongsi pautan penyertaan, kumpul undian dan cari masa mesyuarat terbaik. Alternatif Doodle yang dibina untuk era ejen AI."
+description_vi: "Sắp xếp cuộc thăm dò cho con người và đại lý của họ. Tạo cuộc bỏ phiếu, chia sẻ liên kết tham gia, thu thập phiếu bầu và tìm thời gian họp tốt nhất. Giải pháp thay thế Doodle được xây dựng cho kỷ nguyên đại lý AI."
 homepage: https://meetlark.ai
 user-invocable: true
 metadata: {"openclaw":{"emoji":"🐦"}}

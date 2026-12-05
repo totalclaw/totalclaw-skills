@@ -1,6 +1,10 @@
 ---
 name: communication-coach
 description: 适应性沟通辅导，通过强化、评分和微观干预来塑造口语和写作行为。当用户共享通信以获取反馈、请求练习场景或在计划签到期间使用。训练清晰度、声音控制、存在感、说服力、情绪调节和界限设定。基于修辞、谈判和表现心理学框架。
+description_en: "Adaptive communication coaching to shape speaking and writing behaviors through reinforcement, grading, and micro-interventions. Used when users share communications to get feedback, request practice scenarios, or during scheduled check-ins. Trains clarity, voice control, presence, persuasion, emotion regulation and boundary setting. Based on a psychological framework of rhetoric, negotiation and performance."
+description_ar: "التدريب على التواصل التكيفي لتشكيل سلوكيات التحدث والكتابة من خلال التعزيز والدرجات والتدخلات الصغيرة. يُستخدم عندما يشارك المستخدمون الاتصالات للحصول على تعليقات أو طلب سيناريوهات تدريب أو أثناء عمليات تسجيل الوصول المجدولة. تدرب الوضوح والتحكم الصوتي والحضور والإقناع وتنظيم العاطفة ووضع الحدود. مبني على إطار نفسي من الخطابة والتفاوض والأداء."
+description_ms: "Bimbingan komunikasi adaptif yang membentuk tingkah laku lisan dan penulisan melalui pengukuhan, penilaian dan intervensi mikro. Gunakan apabila pengguna berkongsi komunikasi untuk mendapatkan maklum balas, meminta senario latihan atau semasa daftar masuk yang dirancang. Melatih kejelasan, kawalan suara, kehadiran, daya pujuk, pengawalan emosi dan penetapan sempadan. Berdasarkan rangka kerja retorik, rundingan dan psikologi persembahan."
+description_vi: "Huấn luyện giao tiếp thích ứng, định hình hành vi nói và viết thông qua củng cố, chấm điểm và can thiệp vi mô. Dùng khi người dùng chia sẻ giao tiếp để nhận phản hồi, yêu cầu kịch bản luyện tập hoặc trong các buổi điểm danh theo kế hoạch. Rèn luyện độ rõ ràng, kiểm soát giọng nói, sự hiện diện, sức thuyết phục, điều chỉnh cảm xúc và thiết lập ranh giới. Dựa trên các khung tu từ học, đàm phán và tâm lý học biểu diễn."
 
 ---
 

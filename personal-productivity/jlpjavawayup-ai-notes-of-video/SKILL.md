@@ -1,6 +1,10 @@
 ---
 name: ai-notes-of-video
 description: 视频AI笔记工具由百度提供。根据用户提供的视频下载地址，下载并解析视频，最终生成视频对应的AI笔记（共可生成三种类型的笔记：文档笔记、大纲笔记、图文笔记）。
+description_en: "The video AI note-taking tool is provided by Baidu. According to the video download address provided by the user, the video is downloaded and parsed, and finally the AI ​​notes corresponding to the video are generated (a total of three types of notes can be generated: document notes, outline notes, and graphic notes)."
+description_ar: "يتم توفير أداة تدوين الملاحظات بالفيديو بالذكاء الاصطناعي بواسطة Baidu. وفقًا لعنوان تنزيل الفيديو الذي قدمه المستخدم، يتم تنزيل الفيديو وتحليله، وأخيرًا يتم إنشاء ملاحظات الذكاء الاصطناعي المقابلة للفيديو (يمكن إنشاء إجمالي ثلاثة أنواع من الملاحظات: ملاحظات المستندات، والملاحظات التفصيلية، والملاحظات الرسومية)."
+description_ms: "Alat nota AI video disediakan oleh Baidu. Berdasarkan alamat muat turun video yang diberikan pengguna, muat turun dan huraikan video, akhirnya hasilkan nota AI yang sepadan dengan video (tiga jenis nota boleh dihasilkan: nota dokumen, nota rangka, nota bergambar)."
+description_vi: "Công cụ ghi chú AI cho video do Baidu cung cấp. Dựa trên địa chỉ tải video do người dùng cung cấp, tải xuống và phân tích video, cuối cùng tạo ghi chú AI tương ứng với video (có thể tạo ba loại ghi chú: ghi chú tài liệu, ghi chú dàn ý, ghi chú hình ảnh - văn bản)."
 metadata: { "openclaw": { "emoji": "📺", "requires": { "bins": ["python"], "env":["BAIDU_API_KEY"]},"primaryEnv":"BAIDU_API_KEY" } }
 ---
 

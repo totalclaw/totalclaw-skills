@@ -1,6 +1,10 @@
 ---
 name: monad-development
 description: 在 Monad 区块链上构建 dapp。在部署合约、使用 viem/wagmi 设置前端或在 Monad 测试网或主网上验证合约时使用。
+description_en: "Building dapps on the Monad blockchain. Used when deploying contracts, using the viem/wagmi Settings frontend, or validating contracts on the Monad testnet or mainnet."
+description_ar: "بناء dapps على سلسلة Monad blockchain. يُستخدم عند نشر العقود، باستخدام الواجهة الأمامية viem/wagmi الإعدادات، أو التحقق من صحة العقود على شبكة اختبار Monad أو الشبكة الرئيسية."
+description_ms: "Bina dapp pada blok rantai Monad. Gunakan semasa menggunakan kontrak, menggunakan Tetapan frontend viem/wagmi, atau mengesahkan kontrak pada testnet atau mainnet Monad."
+description_vi: "Xây dựng dapp trên blockchain Monad. Sử dụng khi triển khai hợp đồng, sử dụng giao diện Cài đặt viem/wagmi hoặc xác minh hợp đồng trên mạng thử nghiệm hoặc mạng chính Monad."
 license: MIT
 compatibility: Requires foundry, node 18+, curl, and internet access for faucet and verification APIs
 metadata:

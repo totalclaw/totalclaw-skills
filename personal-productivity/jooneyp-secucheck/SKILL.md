@@ -1,6 +1,10 @@
 ---
 name: secucheck
 description: OpenClaw 的全面安全审核。扫描 7 个域（运行时、通道、代理、cron、技能、会话、网络），支持 3 个专业级别、上下文感知分析和可视化仪表板。本地化报告为只读。
+description_en: "Comprehensive security review of OpenClaw. Scans 7 domains (runtime, channel, proxy, cron, Skill, Session, network), supports 3 professional levels, context-aware analysis and visual dashboards. Localization reports are read-only."
+description_ar: "مراجعة أمنية شاملة لـ OpenClaw. يقوم بمسح 7 مجالات (وقت التشغيل، القناة، الوكيل، cron، مهارة، جلسة، الشبكة)، ويدعم 3 مستويات احترافية، والتحليل المدرك للسياق ولوحات المعلومات المرئية. تقارير الترجمة للقراءة فقط."
+description_ms: "Audit keselamatan menyeluruh untuk OpenClaw. Imbas 7 domain (masa jalan, saluran, ejen, cron, Kemahiran, Sesi, rangkaian), menyokong 3 tahap profesional, analisis sedar konteks dan papan pemuka visual. Laporan setempat adalah baca sahaja."
+description_vi: "Kiểm toán bảo mật toàn diện cho OpenClaw. Quét 7 miền (thời gian chạy, kênh, tác nhân, cron, Kỹ năng, Phiên, mạng), hỗ trợ 3 cấp độ chuyên nghiệp, phân tích nhận biết ngữ cảnh và bảng điều khiển trực quan. Báo cáo bản địa hóa chỉ đọc."
 tags: [security, audit, hardening, runtime, dashboard, prompt-injection]
 ---
 

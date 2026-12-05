@@ -1,6 +1,10 @@
 ---
 name: fs-street
 description: 从 Farnam Street RSS 获取文章。当询问法南街博客中的决策、心智模型、学习或智慧时使用。
+description_en: "Get articles from Farnam Street RSS. Used when asking about decision-making, mental models, learning, or wisdom in the Farnam Street Blog."
+description_ar: "الحصول على مقالات من شارع فارنام RSS. يُستخدم عند السؤال عن اتخاذ القرار أو النماذج العقلية أو التعلم أو الحكمة في مدونة Farnam Street."
+description_ms: "Dapatkan artikel daripada RSS Farnam Street. Gunakan apabila bertanya tentang membuat keputusan, model mental, pembelajaran atau kebijaksanaan daripada blog Farnam Street."
+description_vi: "Lấy bài viết từ RSS Farnam Street. Sử dụng khi được hỏi về ra quyết định, mô hình tư duy, học tập hoặc trí tuệ từ blog Farnam Street."
 
 ---
 

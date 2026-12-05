@@ -1,6 +1,10 @@
 ---
 name: moments-copy-critic
 description: 微信朋友圈有说服力的文案分析。当用户需要执行以下操作时使用：(1) 评估微信朋友圈帖子的说服力，(2) 提高社交媒体文案的转化率或参与度，(3) 获取有关个人或企业微信朋友圈内容的可行反馈，(4) 了解如何使文案更有说服力和有效
+description_en: "Persuasive copywriting analysis for WeChat Moments. Use when users need to do the following: (1) evaluate the persuasiveness of WeChat Moments posts, (2) improve conversion rates or engagement on social media copy, (3) obtain actionable feedback on personal or business WeChat Moments content, (4) understand how to make copy more persuasive and effective"
+description_ar: "تحليل كتابة الإعلانات المقنع لحظات WeChat. يُستخدم عندما يحتاج المستخدمون إلى القيام بما يلي: (1) تقييم مدى إقناع منشورات WeChat Moments، (2) تحسين معدلات التحويل أو المشاركة في نسخة الوسائط الاجتماعية، (3) الحصول على تعليقات قابلة للتنفيذ حول محتوى WeChat Moments الشخصي أو التجاري، (4) فهم كيفية جعل النسخة أكثر إقناعًا وفعالية"
+description_ms: "Analisis teks persuasif Moments WeChat. Digunakan apabila pengguna perlu: (1) menilai keberkesanan persuasif siaran Moments WeChat, (2) meningkatkan kadar penukaran atau penglibatan teks media sosial, (3) mendapatkan maklum balas yang boleh dilaksanakan tentang kandungan Moments WeChat peribadi atau perniagaan, (4) memahami cara menjadikan teks lebih persuasif dan berkesan"
+description_vi: "Phân tích văn bản thuyết phục trên Moments WeChat. Sử dụng khi người dùng cần: (1) đánh giá tính thuyết phục của bài đăng Moments WeChat, (2) tăng tỷ lệ chuyển đổi hoặc tương tác của nội dung mạng xã hội, (3) nhận phản hồi khả thi về nội dung Moments WeChat cá nhân hoặc doanh nghiệp, (4) tìm hiểu cách làm cho văn bản thuyết phục và hiệu quả hơn"
 
 ---
 

@@ -2,6 +2,14 @@
 name: x-extract
 description: |
   使用浏览器自动化从 x.com URL 提取推文内容，无需凭据。当用户要求“提取推文”、“下载 x.com 链接”、“获取推文内容”或提供 x.com/twitter.com URL 进行内容提取时使用。无需 Twitter API 凭据即可工作。
+description_en: >-
+  Extract tweet content from x.com URL using browser automation without credentials. Use when the user asks to "extract tweet", "download x.com link", "get tweet content", or provides an x.com/twitter.com URL for content extraction. Works without Twitter API credentials.
+description_ar: >-
+  استخرج محتوى التغريدات من x.com URL باستخدام أتمتة المتصفح دون بيانات اعتماد. استخدمه عندما يطلب المستخدم "استخراج تغريدة" أو "تنزيل رابط x.com" أو "جلب محتوى التغريدة" أو يقدم رابط x.com/twitter.com URL لاستخراج المحتوى. يعمل دون بيانات اعتماد Twitter API.
+description_ms: >-
+  Ekstrak kandungan tweet daripada URL x.com menggunakan automasi pelayar tanpa kelayakan. Gunakan apabila pengguna meminta "ekstrak tweet", "muat turun pautan x.com", "dapatkan kandungan tweet" atau memberikan URL x.com/twitter.com untuk pengekstrakan kandungan. Berfungsi tanpa kelayakan API Twitter.
+description_vi: >-
+  Trích xuất nội dung tweet từ URL x.com bằng tự động hóa trình duyệt mà không cần thông tin đăng nhập. Sử dụng khi người dùng yêu cầu "trích xuất tweet", "tải xuống liên kết x.com", "lấy nội dung tweet" hoặc cung cấp URL x.com/twitter.com để trích xuất nội dung. Hoạt động mà không cần thông tin đăng nhập API Twitter.
 
 ---
 

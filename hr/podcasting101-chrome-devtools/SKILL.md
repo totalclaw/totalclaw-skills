@@ -1,6 +1,10 @@
 ---
 name: chrome-devtools
 description: 通过 MCP 使用 Chrome DevTools 进行高效调试、故障排除和浏览器自动化。在调试网页、自动化浏览器交互、分析性能或检查网络请求时使用。
+description_en: "Use Chrome DevTools for efficient debugging, troubleshooting, and browser automation with MCP. Use when debugging web pages, automating browser interactions, analyzing performance, or inspecting network requests."
+description_ar: "استخدم Chrome DevTools لتصحيح الأخطاء واستكشاف الأخطاء وإصلاحها وأتمتة المتصفح بكفاءة باستخدام MCP. يُستخدم عند تصحيح أخطاء صفحات الويب، أو أتمتة تفاعلات المتصفح، أو تحليل الأداء، أو فحص طلبات الشبكة."
+description_ms: "Gunakan Chrome DevTools melalui MCP untuk nyahpepijat, penyelesaian masalah dan automasi pelayar yang cekap. Gunakan semasa menyahpepijat halaman web, mengautomasikan interaksi pelayar, menganalisis prestasi atau memeriksa permintaan rangkaian."
+description_vi: "Sử dụng Chrome DevTools thông qua MCP để gỡ lỗi, khắc phục sự cố và tự động hóa trình duyệt hiệu quả. Sử dụng khi gỡ lỗi trang web, tự động hóa tương tác trình duyệt, phân tích hiệu suất hoặc kiểm tra yêu cầu mạng."
 
 ---
 

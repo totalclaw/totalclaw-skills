@@ -2,6 +2,14 @@
 name: task-orchestra
 version: "1.0.0"
 description: 协调复杂工作流程的多个代理和任务。编排子代理、管理依赖关系、处理并行执行并确保成功完成多步骤操作。 \n
+description_en: >-
+  Coordinate multiple agents and tasks for complex Workflow processes. Orchestrate subagents, manage dependencies, handle parallel execution, and ensure successful completion of multi-step operations. \n
+description_ar: >-
+  تنسيق الوكلاء والمهام المتعددة لعمليات سير العمل المعقدة. قم بتنسيق الوكلاء الفرعيين وإدارة التبعيات والتعامل مع التنفيذ المتوازي والتأكد من إكمال العمليات متعددة الخطوات بنجاح. \n
+description_ms: >-
+  Menyelaraskan berbilang ejen dan tugas untuk aliran kerja yang kompleks. Mengatur sub-ejen, mengurus kebergantungan, mengendalikan pelaksanaan selari dan memastikan penyelesaian berjaya operasi berbilang langkah. \n
+description_vi: >-
+  Điều phối nhiều tác nhân và tác vụ cho quy trình phức tạp. Điều phối tác nhân con, quản lý phụ thuộc, xử lý thực thi song song và đảm bảo hoàn thành thành công các thao tác nhiều bước. \n
 metadata:
   openclaw:
     emoji: "🎚️"

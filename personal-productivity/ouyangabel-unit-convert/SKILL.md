@@ -1,6 +1,10 @@
 ---
 name: unit-convert
 description: 长度、重量、温度、面积、体积、速度、时间和数据的综合单位转换器。在以下情况下使用：(1) 在测量单位之间进行转换，(2) 计算单位等效值，(3) 使用不同的测量系统，或 (4) 任何单位转换需求。支持公制、英制和数字单位。
+description_en: "Comprehensive unit converter for length, weight, temperature, area, volume, speed, time and data. Use when: (1) converting between units of measurement, (2) calculating unit equivalents, (3) using a different measurement system, or (4) any unit conversion needs. Metric, imperial and numerical units are supported."
+description_ar: "محول وحدات شامل للطول والوزن ودرجة الحرارة والمساحة والحجم والسرعة والوقت والبيانات. يُستخدم عندما: (1) التحويل بين وحدات القياس، (2) حساب الوحدات المكافئة، (3) استخدام نظام قياس مختلف، أو (4) أي احتياجات لتحويل الوحدات. يتم دعم الوحدات المترية والإمبراطورية والعددية."
+description_ms: "Penukar unit komprehensif untuk panjang, berat, suhu, luas, isipadu, kelajuan, masa dan data. Gunakan apabila: (1) menukar antara unit ukuran, (2) mengira nilai setara unit, (3) menggunakan sistem ukuran berbeza, atau (4) sebarang keperluan penukaran unit. Menyokong unit metrik, imperial dan digital."
+description_vi: "Bộ chuyển đổi đơn vị tổng hợp cho độ dài, khối lượng, nhiệt độ, diện tích, thể tích, tốc độ, thời gian và dữ liệu. Sử dụng khi: (1) chuyển đổi giữa các đơn vị đo, (2) tính giá trị tương đương đơn vị, (3) dùng các hệ đo lường khác nhau, hoặc (4) bất kỳ nhu cầu chuyển đổi đơn vị nào. Hỗ trợ đơn vị hệ mét, hệ Anh và đơn vị số."
 
 ---
 

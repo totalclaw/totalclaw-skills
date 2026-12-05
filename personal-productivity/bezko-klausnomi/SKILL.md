@@ -2,6 +2,10 @@
 name: klausnomi
 supersedes: clawhub/nomi
 description: 通过捆绑的 Python CLI 与 Nomi AI 伙伴进行对话。
+description_en: "Chat via the bundled Python CLI with the Nomi AI companion."
+description_ar: "المحادثة عبر Python CLI المجمعة مع رفيق Nomi AI."
+description_ms: "Sembang dengan rakan Nomi AI melalui Python CLI yang dibundel."
+description_vi: "Trò chuyện với bạn đồng hành Nomi AI thông qua Python CLI đi kèm."
 user-invocable: true
 metadata: {"openclaw":{"homepage":"https://github.com/openclaw/klausnomi","requires":{"bins":["python3"],"env":["NOMI_API_KEY"]},"primaryEnv":"NOMI_API_KEY"}}
 ---

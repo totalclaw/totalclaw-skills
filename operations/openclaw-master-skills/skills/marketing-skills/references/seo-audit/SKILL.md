@@ -1,6 +1,13 @@
 ---
 name: seo-audit
 description: When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," or "SEO health check." For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup.
+description_zh: "当用户想审计、审阅或诊断其网站上的 SEO 问题时使用。当用户提到“SEO 审计”“技术 SEO”“为什么我没有排名”“SEO 问题”“页面 SEO”“元标签审阅”或“SEO 健康检查”时也使用。关于大规模构建页面以定位关键词，请参阅 programmatic-seo。关于添加结构化数据，请参阅 schema-markup。"
+description_ar: >-
+  عندما يرغب المستخدم في تدقيق مشكلات تحسين محركات البحث على موقعه أو مراجعتها أو تشخيصها. استخدمه أيضاً عندما يذكر المستخدم "تدقيق تحسين محركات البحث" أو "تحسين محركات البحث التقني" أو "لماذا لا أحتل مرتبة" أو "مشكلات تحسين محركات البحث" أو "تحسين محركات البحث داخل الصفحة" أو "مراجعة وسوم الميتا" أو "فحص سلامة تحسين محركات البحث". لبناء صفحات على نطاق واسع لاستهداف الكلمات المفتاحية، راجع programmatic-seo. لإضافة البيانات المنظمة، راجع schema-markup.
+description_ms: >-
+  Apabila pengguna ingin mengaudit, menyemak atau mendiagnosis isu SEO di laman mereka. Juga digunakan apabila pengguna menyebut "audit SEO," "SEO teknikal," "mengapa saya tidak berada dalam kedudukan," "isu SEO," "SEO on-page," "semakan tag meta," atau "pemeriksaan kesihatan SEO." Untuk membina halaman secara besar-besaran untuk menyasarkan kata kunci, lihat programmatic-seo. Untuk menambah data berstruktur, lihat schema-markup.
+description_vi: >-
+  Khi người dùng muốn kiểm tra, đánh giá hoặc chẩn đoán vấn đề SEO trên trang web của họ. Cũng dùng khi người dùng nhắc đến "kiểm tra SEO", "SEO kỹ thuật", "tại sao tôi không xếp hạng", "vấn đề SEO", "SEO trên trang", "đánh giá thẻ meta" hoặc "kiểm tra sức khỏe SEO". Để xây dựng trang quy mô lớn nhắm từ khóa, xem programmatic-seo. Để thêm dữ liệu có cấu trúc, xem schema-markup.
 ---
 
 # SEO Audit

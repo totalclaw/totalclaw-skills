@@ -2,6 +2,10 @@
 name: babel-epistemic
 version: 0.1.0
 description: 防止多代理切换中的元认知中毒。当您的代理将工作移交给其他代理或从他们那里接收工作时安装。读取 Babel 标记输出的代理保持置信度校准，而不将上游推论视为已验证的事实。
+description_en: "Preventing metacognitive poisoning in multi-agent switching. Installed when your agent hands off work to other agents or receives work from them. Agents that read Babel's tagged output maintain confidence calibration without treating upstream inferences as verified facts."
+description_ar: "منع التسمم ما وراء المعرفي في التبديل متعدد العوامل. يتم تثبيته عندما يقوم وكيلك بتسليم العمل إلى وكلاء آخرين أو استلام العمل منهم. يحافظ الوكلاء الذين يقرأون مخرجات بابل الموسومة على معايرة الثقة دون التعامل مع الاستدلالات الأولية كحقائق تم التحقق منها."
+description_ms: "Mencegah keracunan metakognitif dalam pertukaran berbilang ejen. Pasang apabila ejen anda menyerahkan kerja kepada ejen lain atau menerima kerja daripada mereka. Ejen yang membaca output bertanda Babel mengekalkan kalibrasi keyakinan tanpa menganggap inferens huluan sebagai fakta yang disahkan."
+description_vi: "Ngăn ngừa nhiễm độc siêu nhận thức khi chuyển đổi đa agent. Cài đặt khi agent của bạn bàn giao công việc cho agent khác hoặc nhận công việc từ họ. Agent đọc đầu ra được đánh dấu Babel duy trì hiệu chuẩn độ tin cậy mà không coi suy luận thượng nguồn là sự thật đã xác minh."
 author: hearth
 homepage: https://hearth.so/babel
 user-invocable: false

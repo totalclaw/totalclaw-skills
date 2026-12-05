@@ -2,6 +2,10 @@
 name: codex-cli-task
 description: |
   在后台异步启动 OpenAI Codex CLI，并自动传送到 Telegram/WhatsApp。用于编码、重构、代码库研究、文件生成和复杂的多步骤自动化。不适用于快速的一次性问题或实时交互式任务。包括严格的线程安全路由+E2E操作员验证工作流程。
+description_en: "Launch OpenAI Codex CLI asynchronously in the background and automatically deliver to Telegram/WhatsApp. For coding, refactoring, codebase research, file generation, and complex multi-step automation. Not for quick one-off questions or real-time interactive tasks. Includes strict thread-safe routing + E2E operator verification workflow."
+description_ar: "شغّل OpenAI Codex CLI بشكل غير متزامن في الخلفية، مع نقل تلقائي إلى Telegram/WhatsApp. يُستخدم للبرمجة، وإعادة الهيكلة، ودراسة قواعد الكود، وتوليد الملفات، والأتمتة المعقدة متعددة الخطوات. لا يصلح للأسئلة السريعة لمرة واحدة أو المهام التفاعلية الفورية. يشمل توجيهًا صارمًا آمنًا للخيوط + سير عمل تحقق E2E للمشغل."
+description_ms: "Lancarkan OpenAI Codex CLI secara tak segerak di latar belakang dan hantar secara automatik ke Telegram/WhatsApp. Untuk pengekodan, pemfaktoran semula, penyelidikan pangkalan kod, penjanaan fail dan automasi berbilang langkah yang kompleks. Tidak sesuai untuk masalah sekali sahaja yang pantas atau tugas interaktif masa nyata. Termasuk penghalaan selamat benang yang ketat + pengesahan pengendali E2E Aliran Kerja."
+description_vi: "Khởi chạy không đồng bộ OpenAI Codex CLI trong nền và tự động chuyển đến Telegram/WhatsApp. Dùng cho viết mã, tái cấu trúc, nghiên cứu cơ sở mã, tạo tệp và tự động hóa nhiều bước phức tạp. Không phù hợp cho câu hỏi nhanh một lần hoặc tác vụ tương tác thời gian thực. Bao gồm định tuyến an toàn luồng nghiêm ngặt + quy trình xác minh toán tử E2E Quy trình."
 metadata:
   {
     "openclaw":

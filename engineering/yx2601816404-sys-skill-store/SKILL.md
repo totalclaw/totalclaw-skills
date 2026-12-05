@@ -1,6 +1,10 @@
 ---
 name: skill-store
 description: ClawHub 的智能技能安装顾问。搜索符合您需求的技能，评估候选人的安全性（通过技能盾）、代码质量和文档，然后生成带有建议的比较报告。使用时机：寻找执行特定操作的技能、比较相似的技能或在安装前需要经过安全检查的建议。零外部依赖。
+description_en: "ClawHub's smart Skill Installation Advisor. Search for Skill that match your needs, evaluate candidates for security (via Skill shield), code quality, and documentation, then generate a comparison report with recommendations. When to use it: Look for Skill that performs a specific operation, a relatively similar Skill, or recommendations that require a security check before installation. Zero external dependencies."
+description_ar: "مستشار التثبيت الذكي للمهارات من ClawHub. ابحث عن المهارات التي تتوافق مع احتياجاتك، وقم بتقييم المرشحين للأمان (عبر درع المهارات)، وجودة التعليمات البرمجية، والوثائق، ثم قم بإنشاء تقرير مقارنة مع التوصيات. متى تستخدمه: البحث عن مهارة تنفذ عملية محددة، أو مقارنة المهارات المتشابهة، أو التوصيات التي تتطلب فحصًا أمنيًا قبل التثبيت. بدون تبعيات خارجية."
+description_ms: "Kemahiran penasihat pemasangan pintar ClawHub. Cari Kemahiran yang memenuhi keperluan anda, nilai keselamatan calon (melalui Kemahiran shield), kualiti kod dan dokumentasi, kemudian jana laporan perbandingan dengan cadangan. Bila hendak guna: mencari Kemahiran yang melakukan tindakan tertentu, membandingkan Kemahiran yang serupa atau memerlukan cadangan yang telah melalui semakan keselamatan sebelum pemasangan. Sifar kebergantungan luaran."
+description_vi: "Cố vấn cài đặt Kỹ năng thông minh của ClawHub. Tìm Kỹ năng phù hợp nhu cầu, đánh giá độ an toàn của ứng viên (qua Kỹ năng Shield), chất lượng mã và tài liệu, rồi tạo báo cáo so sánh kèm đề xuất. Dùng khi: tìm Kỹ năng thực hiện thao tác cụ thể, so sánh các Kỹ năng tương tự, hoặc cần đề xuất đã qua kiểm tra an toàn trước khi cài đặt. Không phụ thuộc bên ngoài."
 
 ---
 

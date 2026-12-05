@@ -1,6 +1,10 @@
 ---
 name: recruitly-mcp
 description: 通过 MCP 在 Recruitly CRM 中搜索候选人、管理工作、查看渠道、跟踪计费和团队绩效。
+description_en: "Search candidates, manage jobs, view pipeline, track billing and team performance in Recruitly CRM with MCP."
+description_ar: "ابحث عن المرشحين، وقم بإدارة الوظائف، وعرض المسار، وتتبع الفواتير وأداء الفريق في Recruitly CRM باستخدام MCP."
+description_ms: "Cari calon, urus pekerjaan, lihat saluran, jejak bil dan prestasi pasukan dalam Recruitly CRM melalui MCP."
+description_vi: "Tìm kiếm ứng viên, quản lý công việc, xem pipeline, theo dõi thanh toán và hiệu suất nhóm trong Recruitly CRM thông qua MCP."
 homepage: https://recruitly.io
 metadata:
   openclaw:

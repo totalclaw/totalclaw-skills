@@ -1,6 +1,10 @@
 ---
 name: FFmpeg Video Editor
 description: 根据自然语言视频编辑请求生成 FFmpeg 命令 - 剪切、修剪、转换、压缩、更改宽高比、提取音频等。
+description_en: "Generate FFmpeg commands based on natural language video editing requests - cut, trim, convert, compress, change aspect ratio, extract audio, and more."
+description_ar: "قم بإنشاء أوامر FFmpeg بناءً على طلبات تحرير الفيديو باللغة الطبيعية - القص والقص والتحويل والضغط وتغيير نسبة العرض إلى الارتفاع واستخراج الصوت والمزيد."
+description_ms: "Jana arahan FFmpeg berdasarkan permintaan penyuntingan video bahasa semula jadi - potong, trim, tukar, mampat, ubah nisbah aspek, ekstrak audio dan lain-lain."
+description_vi: "Tạo lệnh FFmpeg dựa trên yêu cầu chỉnh sửa video bằng ngôn ngữ tự nhiên - cắt, tỉa, chuyển đổi, nén, thay đổi tỷ lệ khung hình, trích xuất âm thanh, v.v."
 
 ---
 

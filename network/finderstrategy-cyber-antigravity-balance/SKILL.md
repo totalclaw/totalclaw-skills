@@ -1,6 +1,10 @@
 ---
 name: antigravity-balance
 description: 检查Google Antigravity AI模型配额/代币余额。当用户询问其反重力使用情况、剩余代币、模型限制、配额状态或速率限制时使用。通过检测本地反重力语言服务器进程并查询其 API 来工作。
+description_en: "Check Google Antigravity AI model quota/token balance. Used when a user is asking about their antigravity usage, remaining tokens, model limits, quota status, or rate limits. Works by detecting the local antigravity language server process and querying its API."
+description_ar: "تحقق من رصيد الحصص/الرمز المميز لنموذج Google Antigravity AI. يتم استخدامه عندما يسأل المستخدم عن استخدامه لمقاومة الجاذبية، أو الرموز المميزة المتبقية، أو حدود النموذج، أو حالة الحصة النسبية، أو حدود المعدل. يعمل عن طريق الكشف عن عملية خادم اللغة المحلية المضادة للجاذبية والاستعلام عن API."
+description_ms: "Semak kuota model AI/baki token Google Antigravity. Guna apabila pengguna bertanya tentang penggunaan Antigravity, token berbaki, had model, status kuota atau had kadar. Berfungsi dengan mengesan proses pelayan bahasa Antigravity setempat dan menanyakan API-nya."
+description_vi: "Kiểm tra hạn ngạch/số dư token mô hình AI Google Antigravity. Dùng khi người dùng hỏi về mức sử dụng antigravity, token còn lại, giới hạn mô hình, trạng thái hạn ngạch hoặc giới hạn tốc độ. Hoạt động bằng cách phát hiện tiến trình máy chủ ngôn ngữ antigravity cục bộ và truy vấn API của nó."
 
 ---
 

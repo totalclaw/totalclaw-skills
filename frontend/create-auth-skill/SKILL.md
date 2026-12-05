@@ -1,6 +1,10 @@
 ---
 name: create-auth-skill
 description: 使用 Better Auth 在 TypeScript/JavaScript 应用程序中创建身份验证层的技能。
+description_en: "Skill for creating an authentication layer in TypeScript/JavaScript applications using Better Auth."
+description_ar: "مهارة لإنشاء طبقة مصادقة في تطبيقات TypeScript/JavaScript باستخدام Better Auth."
+description_ms: "Gunakan Better Auth untuk mencipta lapisan pengesahan dalam aplikasi TypeScript/JavaScript Kemahiran."
+description_vi: "Sử dụng Kỹ năng để tạo lớp xác thực trong ứng dụng TypeScript/JavaScript với Better Auth."
 
 ---
 

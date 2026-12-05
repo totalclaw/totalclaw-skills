@@ -1,6 +1,10 @@
 ---
 name: web-multi-search
 description: 通过 async-search-scraper 同时使用多个搜索引擎（Bing、Yahoo、Startpage、Aol、Ask）搜索网络，迭代结果页面。
+description_en: "Search the web using multiple searches Engine (Bing, Yahoo, Startpage, Aol, Ask) simultaneously via async-search-scraper, iterating over the results pages."
+description_ar: "ابحث في الويب باستخدام عمليات بحث متعددة محرك (Bing وYahoo وStartpage وAol وAsk) في وقت واحد عبر أداة البحث غير المتزامنة، مع التكرار على صفحات النتائج."
+description_ms: "Cari web secara serentak menggunakan berbilang enjin carian Enjin (Bing, Yahoo, Startpage, Aol, Ask) melalui async-search-scraper, dengan lelaran halaman hasil."
+description_vi: "Tìm kiếm web đồng thời bằng nhiều Công cụ tìm kiếm (Bing, Yahoo, Startpage, Aol, Ask) qua async-search-scraper, lặp qua các trang kết quả."
 metadata:
   clawdis:
     emoji: "🔍"

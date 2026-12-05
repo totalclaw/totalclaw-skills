@@ -1,6 +1,10 @@
 ---
 name: graphthulhu
 description: Logseq 和 Obsidian 的知识图 MCP 服务器。 37 个用于阅读、写作、搜索和分析你的第二大脑的工具。
+description_en: "Knowledge graph MCP server for Logseq and Obsidian. 37 tools for reading, writing, searching, and analyzing your second Brain."
+description_ar: "خادم MCP للرسم البياني المعرفي لـ Logseq وObsidian. 37 أداة للقراءة والكتابة والبحث والتحليل في عقلك الثاني."
+description_ms: "Pelayan MCP graf pengetahuan Logseq dan Obsidian. 37 alat untuk membaca, menulis, mencari dan menganalisis Otak kedua anda."
+description_vi: "Máy chủ MCP đồ thị tri thức cho Logseq và Obsidian. 37 công cụ để đọc, viết, tìm kiếm và phân tích bộ não thứ hai của bạn."
 metadata:
   openclaw:
     requires:

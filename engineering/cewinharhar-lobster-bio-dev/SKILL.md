@@ -7,6 +7,13 @@ description: |
   触发短语：“添加代理”、“创建服务”、“扩展龙虾”、“贡献”、
   “了解架构”、“X 如何在 lobster 中工作”、“修复 bug”、“添加功能”、
   “编写测试”、“龙虾开发”、“代理开发”、“生物信息学代码”
+description_en: >-
+  Develop, extend, and contribute to Lobster AI (a multi-agent bioinformatics engine). Use when working with the Lobster codebase, creating agents/services, or understanding the architecture. Fix bugs, add features, or contribute to the open-source project. Trigger phrases: "add agent", "create service", "extend Lobster", "contribute", "understand architecture", "how does X work in Lobster", "fix bug", "add feature", "write tests", "Lobster development", "agent development", "bioinformatics code"
+description_ar: >-
+  تطوير Lobster AI (محرك معلوماتية حيوية متعدد الوكلاء) وتوسيعه والمساهمة فيه. يُستخدم عند العمل على قاعدة شيفرة Lobster، أو إنشاء وكلاء/خدمات، أو فهم البنية المعمارية، أو إصلاح الأخطاء، أو إضافة ميزات، أو المساهمة في المشروع مفتوح المصدر. عبارات التشغيل: "إضافة وكيل"، "إنشاء خدمة"، "توسيع Lobster"، "المساهمة"، "فهم البنية المعمارية"، "كيف يعمل X في Lobster"، "إصلاح خطأ"، "إضافة ميزة"، "كتابة اختبارات"، "تطوير Lobster"، "تطوير الوكلاء"، "شيفرة المعلوماتية الحيوية"
+description_ms: >-
+  Membangun, melanjutkan dan menyumbang kepada Lobster AI (Enjin bioinformatik berbilang ejen). Gunakan semasa mengendalikan pangkalan kod Lobster, mencipta ejen/perkhidmatan, memahami seni bina, membaiki pepijat, menambah ciri atau menyumbang kepada projek sumber terbuka. Frasa pencetus: "tambah ejen", "cipta perkhidmatan", "lanjutkan lobster", "sumbang", "faham seni bina", "bagaimana X berfungsi dalam lobster", "baiki pepijat", "tambah ciri", "tulis ujian", "pembangunan lobster", "pembangunan ejen", "kod bioinformatik"
+description_vi: "Phát triển, mở rộng Lobster AI (Công cụ tin sinh học đa tác nhân) và đóng góp cho nó. Sử dụng khi xử lý kho mã Lobster, tạo tác nhân/dịch vụ, tìm hiểu kiến trúc, sửa lỗi, thêm tính năng hoặc đóng góp cho dự án mã nguồn mở. Cụm kích hoạt: «thêm tác nhân», «tạo dịch vụ», «mở rộng tôm hùm», «đóng góp», «tìm hiểu kiến trúc», «X hoạt động thế nào trong lobster», «sửa lỗi», «thêm tính năng», «viết kiểm thử», «phát triển tôm hùm», «phát triển tác nhân», «mã tin sinh học»"
 
 ---
 

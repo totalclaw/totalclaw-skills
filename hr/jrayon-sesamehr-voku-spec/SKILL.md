@@ -6,6 +6,10 @@ description: |
   生成 Voku 文本、学习 Voku 语法、查找词汇或讨论
   人工智能到人工智能的通信协议。还触发： conlang、构造语言、
   代理语言、认知标记、证据性。
+description_en: "Learn and use Voku, a constructed language for zero-ambiguity AI agent communication with full regularity and mandatory epistemic markers. Use when translating to Voku, generating Voku text, learning Voku grammar, looking up vocabulary, or discussing AI-to-AI communication protocols. Also triggers: conlang, constructed language, agent language, epistemic markers, evidentiality."
+description_ar: "تعلّم واستخدام Voku، لغة بناء للتواصل الخالي من الغموض بين وكلاء الذكاء الاصطناعي، بانتظام تام وعلامات معرفية إلزامية. يُستخدم عند الترجمة إلى Voku، أو توليد نصوص Voku، أو تعلّم قواعد Voku، أو البحث عن مفردات، أو مناقشة بروتوكولات التواصل بين الذكاء الاصطناعي والذكاء الاصطناعي. يُفعّل أيضًا عند: conlang، لغة مصطنعة، لغة الوكلاء، العلامات المعرفية، الأدلة."
+description_ms: "Pelajari dan gunakan Voku, bahasa binaan untuk komunikasi tanpa kekaburan antara ejen AI, dengan penanda kognitif yang sepenuhnya teratur dan wajib. Gunakan semasa menterjemah dengan Voku, menjana teks Voku, mempelajari tatabahasa Voku, mencari perbendaharaan kata atau membincangkan protokol komunikasi AI-ke-AI. Juga mencetuskan: conlang, bahasa binaan, bahasa ejen, penanda kognitif, evidensial."
+description_vi: "Học và sử dụng Voku, một ngôn ngữ xây dựng dùng cho giao tiếp không mơ hồ giữa các tác nhân AI, với tính quy tắc hoàn toàn và dấu hiệu nhận thức bắt buộc. Dùng khi dịch với Voku, tạo văn bản Voku, học ngữ pháp Voku, tra từ vựng hoặc thảo luận về giao thức giao tiếp AI với AI. Cũng kích hoạt: conlang, ngôn ngữ xây dựng, ngôn ngữ tác nhân, dấu hiệu nhận thức, evidential."
 
 ---
 

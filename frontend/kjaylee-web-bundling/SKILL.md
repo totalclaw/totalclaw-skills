@@ -1,6 +1,10 @@
 ---
 name: web-bundling
 description: 将 Web 应用程序捆绑到单个 HTML 文件中以便分发。在创建需要作为单个文件共享的独立 HTML 游戏、工件或演示时使用。涵盖 React+Vite+Parcel 捆绑模式。
+description_en: "Bundle web applications into a single HTML file for distribution. Use when creating standalone HTML games, artifacts, or demos that need to be shared as a single file. Covers React+Vite+Parcel bundle mode."
+description_ar: "تجميع تطبيقات الويب في ملف HTML واحد للتوزيع. يُستخدم عند إنشاء ألعاب HTML أو عناصر أو عروض توضيحية مستقلة تحتاج إلى مشاركتها كملف واحد. يغطي وضع حزمة React+Vite+Parcel."
+description_ms: "Bundelkan aplikasi web ke dalam satu fail HTML untuk pengedaran. Gunakan apabila mencipta permainan HTML, artifak atau demo kendiri yang perlu dikongsi sebagai satu fail. Merangkumi corak pembundelan React+Vite+Parcel."
+description_vi: "Đóng gói ứng dụng web thành một tệp HTML duy nhất để phân phối. Sử dụng khi tạo trò chơi HTML độc lập, hiện vật hoặc bản demo cần chia sẻ dưới dạng một tệp. Bao gồm các mẫu đóng gói React+Vite+Parcel."
 metadata:
   author: misskim
   version: "1.0"

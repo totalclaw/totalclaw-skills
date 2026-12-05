@@ -1,6 +1,14 @@
 ---
 name: zown-gemini-governor
 description: 高保真代币管理和模型稳定技能。实施 Zown“原子管道”以防止 Gemini TPM（每分钟令牌）速率限制。在执行繁重的工程任务、多步骤代码生成或遇到 429 Rate Limit 错误时使用。包括上下文修剪和强制冷却的协议。
+description_en: >-
+  High-fidelity token management and model stability skill. Implement Zown "atomic pipes" to prevent Gemini TPM (tokens per minute) rate limiting. Use when performing heavy engineering tasks, multi-step code generation, or when encountering a 429 Rate Limit error. Protocols including context pruning and forced cooling.
+description_ar: >-
+  مهارة إدارة الرموز المميزة عالية الدقة واستقرار النموذج. قم بتنفيذ "الأنابيب الذرية" من Zown لمنع تحديد معدل Gemini TPM (الرموز المميزة في الدقيقة). يُستخدم عند تنفيذ مهام هندسية ثقيلة، أو إنشاء تعليمات برمجية متعددة الخطوات، أو عند مواجهة خطأ حد المعدل 429. يتضمن بروتوكولات لتشذيب السياق والتبريد القسري.
+description_ms: >-
+  Pengurusan token fideliti tinggi dan kestabilan model Kemahiran. Laksanakan "Atomic Pipeline" Zown untuk mengelakkan had kadar Gemini TPM (token seminit). Gunakan semasa melaksanakan tugas kejuruteraan berat, penjanaan kod berbilang langkah atau menghadapi ralat 429 Rate Limit. Termasuk protokol pemangkasan konteks dan penyejukan paksa.
+description_vi: >-
+  Quản lý token độ trung thực cao và mô hình ổn định Kỹ năng. Triển khai "đường ống nguyên tử" Zown để ngăn giới hạn tốc độ TPM (token mỗi phút) của Gemini. Sử dụng khi thực hiện các tác vụ kỹ thuật nặng, tạo mã nhiều bước hoặc gặp lỗi 429 Rate Limit. Bao gồm giao thức cắt tỉa ngữ cảnh và làm nguội bắt buộc.
 
 ---
 

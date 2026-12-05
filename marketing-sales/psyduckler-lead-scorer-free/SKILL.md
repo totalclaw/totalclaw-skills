@@ -5,6 +5,10 @@ description: |
   使用可自定义的 JSON 评分配置文件，以便用户可以定义重要的信号
   他们的品牌。在确定潜在客户资格、确定外展列表优先级或评估时使用
   潜在的合作伙伴。支持单域、多域、CSV批量模式。
+description_en: "Score leads 0-100 by analyzing a domain's website, DNS, sitemap, and social presence. Use customizable JSON scoring profiles so users can define the signals that matter to their brand. Use when qualifying leads, prioritizing outreach lists, or evaluating potential partners. Supports single-domain, multi-domain, and CSV batch modes."
+description_ar: "يسجّل من 0 إلى 100 من خلال تحليل موقع النطاق وDNS وخرائط الموقع والحضور الاجتماعي. استخدم ملف تعريف تقييم JSON قابلًا للتخصيص ليتمكن المستخدمون من تحديد الإشارات المهمة لعلامتهم التجارية. استخدمه عند تأهيل العملاء المحتملين أو تحديد أولويات قوائم التواصل أو تقييم الشركاء المحتملين. يدعم وضع النطاق الواحد والنطاقات المتعددة ودفعات CSV."
+description_ms: "Skor petunjuk 0-100 melalui analisis laman web, DNS, peta tapak dan kehadiran sosial domain. Gunakan profil penilaian JSON yang boleh disesuaikan supaya pengguna boleh menentukan isyarat penting untuk jenama mereka. Gunakan semasa melayakkan prospek, mengutamakan senarai jangkauan atau menilai bakal rakan kongsi. Menyokong mod domain tunggal, berbilang domain dan pukal CSV."
+description_vi: "Chấm điểm khách hàng tiềm năng 0-100 bằng cách phân tích trang web, DNS, sơ đồ trang và sự hiện diện xã hội của miền. Sử dụng hồ sơ chấm điểm JSON có thể tùy chỉnh để người dùng có thể xác định các tín hiệu quan trọng cho thương hiệu của họ. Sử dụng khi xác định khách hàng tiềm năng đủ điều kiện, ưu tiên danh sách tiếp cận hoặc đánh giá đối tác tiềm năng. Hỗ trợ chế độ một miền, nhiều miền, hàng loạt CSV."
 
 ---
 

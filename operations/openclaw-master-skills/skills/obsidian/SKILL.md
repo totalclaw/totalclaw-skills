@@ -1,6 +1,10 @@
 ---
 name: obsidian
 description: Work with Obsidian vaults (plain Markdown notes) and automate via obsidian-cli.
+description_zh: "处理 Obsidian 库（纯 Markdown 笔记）并通过 obsidian-cli 自动化。"
+description_ar: "العمل مع خزائن Obsidian (ملاحظات Markdown عادية) والأتمتة عبر obsidian-cli."
+description_ms: "Bekerja dengan vault Obsidian (nota Markdown biasa) dan automasi melalui obsidian-cli."
+description_vi: "Làm việc với các vault Obsidian (ghi chú Markdown thuần) và tự động hóa qua obsidian-cli."
 homepage: https://help.obsidian.md
 metadata: {"clawdbot":{"emoji":"💎","requires":{"bins":["obsidian-cli"]},"install":[{"id":"brew","kind":"brew","formula":"yakitrak/yakitrak/obsidian-cli","bins":["obsidian-cli"],"label":"Install obsidian-cli (brew)"}]}}
 ---

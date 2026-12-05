@@ -5,6 +5,10 @@ description: |
   监控警报、控制服务、管理应用程序、编排 Dockge 容器堆栈、
   并管理书签。当用户询问他们的 NAS、存储、备份、
   容器、书签或家庭实验室服务。
+description_en: "Manage TrueNAS SCALE via API. Check pool health, manage datasets and snapshots, monitor alerts, control services, manage applications, orchestrate Dockge container stacks, and manage bookmarks. Use when users ask about their NAS, storage, backups, containers, bookmarks or homelab services."
+description_ar: "إدارة TrueNAS SCALE عبر API. فحص صحة المجمعات، إدارة مجموعات البيانات واللقطات، مراقبة التنبيهات، التحكم في الخدمات، إدارة التطبيقات، تنسيق حزم حاويات Dockge، وإدارة الإشارات المرجعية. استخدمها عندما يسأل المستخدم عن NAS أو التخزين أو النسخ الاحتياطي أو الحاويات أو الإشارات المرجعية أو خدمات المختبر المنزلي."
+description_ms: "Urus TrueNAS SCALE melalui API. Semak kesihatan kolam, urus set data dan syot kilat, pantau amaran, kawal perkhidmatan, urus aplikasi, orkestrasi tindanan kontena Dockge, dan urus penanda buku. Apabila pengguna bertanya tentang NAS, storan, sandaran, kontena, penanda buku atau perkhidmatan makmal rumah mereka."
+description_vi: "Quản lý TrueNAS SCALE qua API. Kiểm tra tình trạng pool, quản lý tập dữ liệu và ảnh chụp nhanh, giám sát cảnh báo, điều khiển dịch vụ, quản lý ứng dụng, điều phối ngăn xếp container Dockge, và quản lý dấu trang. Dùng khi người dùng hỏi về NAS, lưu trữ, sao lưu, container, dấu trang hoặc dịch vụ home lab của họ."
 license: MIT
 homepage: https://github.com/anotb/truenas-skill
 compatibility: Requires curl, jq, and Node.js 18+. Network access to TrueNAS instance.

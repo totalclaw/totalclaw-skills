@@ -1,6 +1,10 @@
 ---
 name: azure-image-gen
 description: 使用 Azure OpenAI DALL-E 生成图像。支持批量生成、自定义提示、输出图库。
+description_en: "Generate the image using Azure OpenAI DALL-E. Supports batch generation, customized prompts, and output gallery."
+description_ar: "قم بإنشاء الصورة باستخدام Azure OpenAI DALL-E. يدعم إنشاء الدُفعات والمطالبات المخصصة ومعرض الإخراج."
+description_ms: "Jana imej menggunakan Azure OpenAI DALL-E. Menyokong penjanaan kelompok, gesaan tersuai, galeri output."
+description_vi: "Sử dụng Azure OpenAI DALL-E để tạo hình ảnh. Hỗ trợ tạo hàng loạt, lời nhắc tùy chỉnh, thư viện đầu ra."
 metadata:
   author: kai
   version: "1.0.0"

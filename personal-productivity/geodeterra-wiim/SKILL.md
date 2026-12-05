@@ -1,6 +1,10 @@
 ---
 name: wiim
 description: 控制 WiiM 音频设备（播放、暂停、停止、下一个、上一个、音量、静音、播放 URL、预设）。当用户想要控制音乐播放、调节音量、发现网络上的 WiiM/LinkPlay 扬声器或从 WiiM 设备上的 URL 播放音频时使用。
+description_en: "Control WiiM audio devices (play, pause, stop, next, previous, volume, mute, play URL, presets). Used when the user wants to control music playback, adjust volume, discover WiiM/LinkPlay speakers on the network, or play audio from URL on a WiiM device."
+description_ar: "التحكم في أجهزة الصوت WiiM (تشغيل، إيقاف مؤقت، إيقاف، التالي، السابق، مستوى الصوت، كتم الصوت، تشغيل URL، الإعدادات المسبقة). يُستخدم عندما يريد المستخدم التحكم في تشغيل الموسيقى، أو ضبط مستوى الصوت، أو اكتشاف مكبرات صوت WiiM/LinkPlay على الشبكة، أو تشغيل الصوت من URL على جهاز WiiM."
+description_ms: "Kawal peranti audio WiiM (main, jeda, henti, seterusnya, sebelumnya, kelantangan, senyap, main URL, pratetap). Gunakan apabila pengguna ingin mengawal main balik muzik, melaraskan kelantangan, menemui pembesar suara WiiM/LinkPlay pada rangkaian atau memainkan audio daripada URL pada peranti WiiM."
+description_vi: "Điều khiển thiết bị âm thanh WiiM (phát, tạm dừng, dừng, tiếp theo, trước đó, âm lượng, tắt tiếng, phát URL, cài đặt sẵn). Dùng khi người dùng muốn điều khiển phát nhạc, điều chỉnh âm lượng, khám phá loa WiiM/LinkPlay trên mạng hoặc phát âm thanh từ URL trên thiết bị WiiM."
 
 ---
 

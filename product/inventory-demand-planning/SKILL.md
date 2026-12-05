@@ -8,6 +8,10 @@ description: |
   季节性过渡管理和供应商谈判框架。
   在预测需求、设置安全库存、计划补货时使用
   管理促销活动或优化库存水平。
+description_en: "Demand forecasting, safety stock optimization, multi-location replenishment planning, and promotional lift estimation for retailers. Informed by a demand planner with 15+ years managing hundreds of SKUs. Includes forecasting method selection, ABC/XYZ analysis, seasonal transition management, and vendor negotiation frameworks. Use when forecasting demand, setting safety stock, planning replenishment, managing promotions, or optimizing inventory levels."
+description_ar: "التنبؤ بالطلب، وتحسين مخزون الأمان، وخطط إعادة التموين متعددة المواقع، وتقديرات ارتفاع المبيعات في العروض الترويجية لتجار التجزئة. مستندة إلى مخططي طلب بخبرة تزيد عن 15 عامًا في إدارة مئات من وحدات SKU. تشمل اختيار أساليب التنبؤ، وتحليل ABC/XYZ، وإدارة الانتقال الموسمي، وأطر التفاوض مع الموردين. تُستخدم عند التنبؤ بالطلب، أو ضبط مخزون الأمان، أو التخطيط لإعادة التموين، أو إدارة العروض الترويجية، أو تحسين مستويات المخزون."
+description_ms: "Ramalan permintaan, pengoptimuman stok keselamatan, pelan penambahan semula berbilang lokasi dan anggaran peningkatan promosi untuk peruncit. Maklumat disediakan oleh perancang permintaan dengan lebih 15 tahun pengalaman pengurusan untuk ratusan SKU. Termasuk pemilihan kaedah ramalan, analisis ABC/XYZ, pengurusan peralihan bermusim dan rangka kerja rundingan pembekal. Gunakan semasa meramal permintaan, Tetapan stok keselamatan, merancang penambahan semula, mengurus aktiviti promosi atau mengoptimumkan tahap inventori."
+description_vi: "Dự báo nhu cầu, tối ưu tồn kho an toàn, kế hoạch bổ sung hàng đa địa điểm và ước tính tăng doanh số khuyến mãi cho nhà bán lẻ. Thông tin do nhân viên hoạch định nhu cầu có hơn 15 năm kinh nghiệm quản lý cung cấp cho hàng trăm SKU. Bao gồm lựa chọn phương pháp dự báo, phân tích ABC/XYZ, quản lý chuyển mùa và khung đàm phán nhà cung cấp. Sử dụng khi dự báo nhu cầu, Cài đặt tồn kho an toàn, lập kế hoạch bổ sung hàng, quản lý khuyến mãi hoặc tối ưu mức tồn kho."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

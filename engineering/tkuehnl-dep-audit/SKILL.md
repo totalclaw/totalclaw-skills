@@ -4,6 +4,10 @@ description: |
   审核项目依赖性以查找已知漏洞 (CVE)。
   支持 npm、pip、Cargo 和 Go。需要零 API 密钥。
   默认安全：仅报告模式，修复命令需要确认。
+description_en: "Audit project dependencies for known vulnerabilities (CVEs). Supports npm, pip, Cargo, and Go. Requires zero API keys. Safe by default: report-only mode, fix commands require confirmation."
+description_ar: "مراجعة تبعيات المشروع لاكتشاف الثغرات الأمنية المعروفة (CVE). يدعم npm وpip وCargo وGo. لا يتطلب أي مفاتيح API. آمن افتراضيًا: وضع الإبلاغ فقط، وأوامر الإصلاح تتطلب التأكيد."
+description_ms: "Semak kebergantungan projek untuk mencari kelemahan diketahui (CVE). Menyokong npm, pip, Cargo dan Go. Memerlukan sifar kunci API. Selamat secara lalai: mod laporan sahaja, arahan pembaikan memerlukan pengesahan."
+description_vi: "Đánh giá phụ thuộc dự án để tìm lỗ hổng đã biết (CVE). Hỗ trợ npm, pip, Cargo và Go. Không cần khóa API. An toàn mặc định: chế độ chỉ báo cáo, lệnh sửa cần xác nhận."
 version: 0.1.3
 author: Anvil AI
 tags: [security, audit, dependencies, cve, supply-chain, discord, discord-v2]

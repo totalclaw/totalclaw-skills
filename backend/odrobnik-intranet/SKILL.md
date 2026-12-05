@@ -1,6 +1,10 @@
 ---
 name: intranet
 description: 具有插件支持的轻量级本地 HTTP 文件服务器。从 webroot 提供静态文件，通过配置在 URL 前缀安装插件目录，并作为 CGI 运行 index.py 入口点。
+description_en: "Lightweight local HTTP file server with plugin support. Serve static files from the webroot, install the plugin directory by configuring the URL prefix, and run the index.py entry point as a CGI."
+description_ar: "خادم ملفات HTTP محلي خفيف الوزن مع دعم المكونات الإضافية. قم بخدمة الملفات الثابتة من webroot، وقم بتثبيت دليل البرنامج الإضافي عن طريق تكوين البادئة URL، وتشغيل نقطة إدخال Index.py باعتبارها CGI."
+description_ms: "Pelayan fail HTTP tempatan ringan dengan sokongan pemalam. Hidangkan fail statik dari webroot, pasang direktori pemalam di bawah awalan URL melalui konfigurasi, dan jalankan titik masuk index.py sebagai CGI."
+description_vi: "Máy chủ tệp HTTP cục bộ nhẹ với hỗ trợ plugin. Phục vụ tệp tĩnh từ webroot, cài đặt thư mục plugin dưới tiền tố URL qua cấu hình, và chạy điểm vào index.py dưới dạng CGI."
 summary: "Local HTTP file server with config-based plugins and CGI support."
 version: 3.2.7
 homepage: https://github.com/odrobnik/intranet-skill

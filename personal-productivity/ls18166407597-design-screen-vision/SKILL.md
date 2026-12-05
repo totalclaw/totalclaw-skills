@@ -1,6 +1,10 @@
 ---
 name: screen-vision
 description: 使用 Vision Framework 的 macOS 本地 OCR 和自动化工具。屏幕理解的零代币成本。
+description_en: "Use Vision Framework's macOS native OCR and automation tools. Zero token cost for screen comprehension."
+description_ar: "استخدم أدوات الأتمتة والتشغيل الآلي الخاصة بـ Vision Framework macOS. تكلفة رمزية صفرية لفهم الشاشة."
+description_ms: "Gunakan macOS OCR setempat dan alat automasi dengan Vision Framework. Kos token sifar untuk pemahaman skrin."
+description_vi: "Sử dụng macOS OCR cục bộ và công cụ tự động hóa của Vision Framework. Hiểu màn hình với chi phí token bằng không."
 metadata:
   {
     "openclaw": {

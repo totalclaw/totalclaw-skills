@@ -1,6 +1,10 @@
 ---
 name: architecture-dashboard-risk-review
 description: 具有集成风险审查的架构仪表板。监控架构运行状况、跟踪风险项目并获得 Well-Architected 分数。
+description_en: "Architecture dashboard with integrated risk review. Monitor architecture health, track risky projects, and earn Well-Architected points."
+description_ar: "لوحة تحكم معمارية مع مراجعة متكاملة للمخاطر. راقب صحة الهندسة المعمارية، وتتبع المشاريع المحفوفة بالمخاطر، واكسب نقاط Well-Architected."
+description_ms: "Papan pemuka seni bina dengan semakan risiko bersepadu. Pantau kesihatan seni bina, jejak item berisiko dan dapatkan skor Well-Architected."
+description_vi: "Bảng điều khiển kiến trúc với đánh giá rủi ro tích hợp. Giám sát tình trạng kiến trúc, theo dõi mục rủi ro và nhận điểm Well-Architected."
 metadata: {"openclaw": {"emoji": "☁️", "requires": {"bins": ["python3"], "env": ["TENCENTCLOUD_SECRET_ID", "TENCENTCLOUD_SECRET_KEY"]}, "permissions": ["network:https://*.tencentcloudapi.com", "network:https://cloud.tencent.com", "fs:~/.tencent-cloudq/"], "security": {"iam_operations": ["cam:GetRole", "cam:CreateRole", "cam:AttachRolePolicy", "cam:DeleteRole", "cam:DescribeRoleList", "sts:AssumeRole", "sts:GetCallerIdentity", "advisor:CreateAdvisorAuthorization"], "iam_note": "角色创建/删除为独立步骤，需用户明确同意后执行：create_role.py 创建角色，cleanup.py --cloud 删除角色；check_env.py 仅做只读检测；CreateAdvisorAuthorization 开通智能顾问需用户明确同意", "data_handling": "临时凭证仅在内存中使用，不持久化存储；配置文件仅保存角色 ARN，不保存密钥"}}}
 ---
 

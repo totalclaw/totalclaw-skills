@@ -2,6 +2,10 @@
 name: gowa
 description: |
   通过 GOWA（Go WhatsApp Web 多设备）REST API 与 WhatsApp 交互，实现个人自动化。支持发送带有幽灵提及（@everyone）、图像、文档、群组管理等的消息。始终使用 REST 模式 (http://localhost:3000) 进行生产。
+description_en: "Interact with WhatsApp via the GOWA (Go WhatsApp Web Multi-Device) REST API for personal automation. Supports sending messages with ghost mentions (@everyone), images, documents, group management, and more. Always use REST mode (http://localhost:3000) for production."
+description_ar: "التفاعل مع WhatsApp عبر واجهة REST API الخاصة بـ GOWA (Go WhatsApp Web Multi-Device) لأتمتة شخصية. يدعم إرسال رسائل مع إشارات شبحية (@everyone)، والصور، والمستندات، وإدارة المجموعات، وغيرها. استخدم دائمًا وضع REST (http://localhost:3000) للإنتاج."
+description_ms: "Berinteraksi dengan WhatsApp melalui GOWA (Go WhatsApp Web Multi-Device) REST API untuk automasi peribadi. Menyokong penghantaran mesej dengan sebutan hantu (@everyone), imej, dokumen, pengurusan kumpulan dan lain-lain. Sentiasa gunakan mod REST (http://localhost:3000) untuk pengeluaran."
+description_vi: "Tương tác với WhatsApp qua GOWA (Go WhatsApp Web đa thiết bị) REST API để tự động hóa cá nhân. Hỗ trợ gửi tin nhắn có nhắc ẩn (@everyone), hình ảnh, tài liệu, quản lý nhóm, v.v. Luôn dùng chế độ REST (http://localhost:3000) cho môi trường sản xuất."
 user-invocable: true
 command-dispatch: model
 ---

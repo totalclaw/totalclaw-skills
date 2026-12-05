@@ -1,6 +1,10 @@
 ---
 name: monet-ai-skill
 description: Monet AI - Comprehensive AI content generation API for AI agents. Video generation (Sora, Veo, Doubao Seedance, Wan, Hailuo, Kling), image generation (GPT-4o, Nano Banana, Seedream, Flux, Imagen, Ideogram), and music generation (MiniMax Music). Build intelligent workflows with multi-model AI generation capabilities.
+description_zh: "Monet AI——面向 AI 代理的综合 AI 内容生成 API。视频生成（Sora、Veo、Doubao Seedance、Wan、Hailuo、Kling）、图像生成（GPT-4o、Nano Banana、Seedream、Flux、Imagen、Ideogram）和音乐生成（MiniMax Music）。借助多模型 AI 生成能力构建智能工作流。"
+description_ar: "Monet AI - واجهة برمجة شاملة لتوليد محتوى الذكاء الاصطناعي لوكلاء الذكاء الاصطناعي. توليد الفيديو (Sora وVeo وDoubao Seedance وWan وHailuo وKling) وتوليد الصور (GPT-4o وNano Banana وSeedream وFlux وImagen وIdeogram) وتوليد الموسيقى (MiniMax Music). ابنِ سير عمل ذكي بقدرات توليد متعددة النماذج."
+description_ms: "Monet AI - API penjanaan kandungan AI menyeluruh untuk ejen AI. Penjanaan video (Sora, Veo, Doubao Seedance, Wan, Hailuo, Kling), penjanaan imej (GPT-4o, Nano Banana, Seedream, Flux, Imagen, Ideogram) dan penjanaan muzik (MiniMax Music). Bina aliran kerja pintar dengan keupayaan penjanaan AI berbilang model."
+description_vi: "Monet AI - API tạo nội dung AI toàn diện cho các tác nhân AI. Tạo video (Sora, Veo, Doubao Seedance, Wan, Hailuo, Kling), tạo hình ảnh (GPT-4o, Nano Banana, Seedream, Flux, Imagen, Ideogram) và tạo nhạc (MiniMax Music). Xây dựng quy trình thông minh với khả năng tạo AI đa mô hình."
 metadata:
   openclaw:
     requires:

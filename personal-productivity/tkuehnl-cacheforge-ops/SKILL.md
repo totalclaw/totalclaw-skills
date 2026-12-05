@@ -2,6 +2,10 @@
 name: cacheforge-ops
 version: 1.0.0
 description: CacheForge 操作 — 检查余额、充值、管理上游、API 密钥。使用 Stripe 或加密货币即用即付。
+description_en: "CacheForge operations — check balance, top up, manage upstream, API key. Pay as you go using Stripe or cryptocurrency."
+description_ar: "عمليات CacheForge - التحقق من الرصيد، تعبئة الرصيد، إدارة المنبع، مفتاح API. ادفع حسب استخدامك باستخدام Stripe أو العملة المشفرة."
+description_ms: "Operasi CacheForge — semak baki, tambah nilai, urus huluan, API kunci. Bayar ikut guna dengan Stripe atau mata wang kripto."
+description_vi: "Thao tác CacheForge — kiểm tra số dư, nạp tiền, quản lý upstream, API khóa. Thanh toán theo mức dùng với Stripe hoặc tiền mã hóa."
 author: CacheForge
 license: MIT
 homepage: https://app.anvil-ai.io

@@ -1,6 +1,10 @@
 ---
 name: testflight-seat-monitor
 description: 通过智能应用程序查找和静默批量检查来监控可用的 TestFlight beta 插槽。当插槽空缺时收到提醒。
+description_en: "Monitor available TestFlight beta slots with smart application discovery and silent batch checking. Get alerts when slots become available."
+description_ar: "راقب فتحات الإصدار التجريبي من TestFlight المتاحة من خلال اكتشاف التطبيقات الذكية والتحقق الصامت من الدُفعات. احصل على تنبيهات عندما تصبح الفتحات متاحة."
+description_ms: "Pantau slot beta TestFlight yang tersedia melalui carian aplikasi pintar dan semakan kelompok senyap. Terima peringatan apabila slot kosong."
+description_vi: "Giám sát các vị trí beta TestFlight khả dụng thông qua tìm kiếm ứng dụng thông minh và kiểm tra hàng loạt im lặng. Nhận thông báo khi có vị trí trống."
 metadata: {"clawdbot":{"emoji":"🎯","os":["darwin","linux"]}}
 ---
 

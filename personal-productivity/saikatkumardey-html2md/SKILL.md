@@ -2,6 +2,10 @@
 name: html2md
 description: |
   使用 Readability + Turndown 将 HTML 页面转换为干净、代理友好的 Markdown。剥离导航、广告、页脚、cookie 横幅、社交 CTA。支持 URL 获取、本地文件、标准输入、令牌预算和输出标志。非常适合代理工作流程中的研究任务、内容提取和网页抓取。
+description_en: "Convert HTML pages into clean, agent-friendly Markdown with Readability + Turndown. Strips navigation, ads, footers, cookie banners, and social CTAs. Supports URL fetching, local files, stdin, token budgets, and output flags. Ideal for research tasks, content extraction, and web scraping in agent workflows."
+description_ar: "استخدم Readability + Turndown لتحويل صفحات HTML إلى Markdown نظيف ومناسب للوكلاء. يزيل التنقل والإعلانات والتذييلات ولافتات ملفات تعريف الارتباط ودعوات التواصل الاجتماعي. يدعم جلب URL والملفات المحلية والإدخال القياسي وميزانية الرموز وعلامات الإخراج. مثالي لمهام البحث واستخراج المحتوى وكشط الويب في سير عمل الوكلاء."
+description_ms: "Tukar halaman HTML kepada Markdown yang bersih dan mesra ejen menggunakan Readability + Turndown. Buang navigasi, iklan, pengaki, sepanduk kuki, CTA sosial. Menyokong pengambilan URL, fail tempatan, input standard, belanjawan token dan bendera output. Sesuai untuk tugas penyelidikan, pengekstrakan kandungan dan pengikisan web dalam Aliran Kerja ejen."
+description_vi: "Chuyển đổi trang HTML thành Markdown sạch, thân thiện với tác nhân bằng Readability + Turndown. Loại bỏ điều hướng, quảng cáo, chân trang, biểu ngữ cookie, CTA xã hội. Hỗ trợ tải URL, tệp cục bộ, đầu vào chuẩn, ngân sách token và cờ đầu ra. Lý tưởng cho các tác vụ nghiên cứu, trích xuất nội dung và thu thập web trong Quy trình trình của tác nhân."
 
 ---
 

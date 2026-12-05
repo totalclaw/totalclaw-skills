@@ -1,6 +1,10 @@
 ---
 name: metra
 description: 芝加哥 Metra 通勤铁路 — 服务于芝加哥大都市区的所有 11 条 Metra 线路的实时列车到站、车辆跟踪、服务警报和时刻表信息。当用户询问 Metra 列车、芝加哥通勤铁路或特定 Metra 线路和车站时使用。
+description_en: "Chicago Metra Commuter Rail — Live train arrivals, vehicle tracking, service alerts and schedule information for all 11 Metra lines serving the Chicago metropolitan area. Used when users ask about Metra trains, Chicago commuter rail, or specific Metra lines and stations."
+description_ar: "Chicago Metra Commuter Rail - وصول القطارات الحية، وتتبع المركبات، وتنبيهات الخدمة ومعلومات الجدول الزمني لجميع خطوط Metra البالغ عددها 11 خطًا التي تخدم منطقة شيكاغو الحضرية. يُستخدم عندما يسأل المستخدمون عن قطارات Metra، أو السكك الحديدية للركاب في شيكاغو، أو خطوط ومحطات Metra محددة."
+description_ms: "Chicago Metra Commuter Rail — maklumat ketibaan kereta api masa nyata, penjejakan kenderaan, makluman perkhidmatan dan jadual waktu untuk kesemua 11 laluan Metra yang berkhidmat di kawasan metropolitan Chicago. Gunakan apabila pengguna bertanya tentang kereta api Metra, commuter rail Chicago atau laluan dan stesen Metra tertentu."
+description_vi: "Đường sắt đi lại Metra Chicago — thông tin thời gian thực về tàu đến, theo dõi phương tiện, cảnh báo dịch vụ và lịch trình cho tất cả 11 tuyến Metra phục vụ vùng đô thị Chicago. Sử dụng khi người dùng hỏi về tàu Metra, đường sắt đi lại Chicago hoặc các tuyến và ga Metra cụ thể."
 homepage: "https://github.com/brianleach/metra-skill"
 license: MIT
 metadata:

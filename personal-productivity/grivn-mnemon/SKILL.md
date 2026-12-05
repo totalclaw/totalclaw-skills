@@ -1,6 +1,10 @@
 ---
 name: mnemon
 description: LLM 代理的持久内存 CLI。存储事实、回忆过去的知识、链接相关记忆、管理生命周期。
+description_en: "LLM agent's persistent memory CLI. Store facts, recall past knowledge, link related Memory, manage life cycle."
+description_ar: "CLI للذاكرة الدائمة لوكلاء LLM. تخزين الحقائق، وتذكر المعرفة السابقة، وربط الذكريات ذات الصلة، وإدارة دورة الحياة."
+description_ms: "Memori berterusan CLI untuk ejen LLM. Simpan fakta, imbas semula pengetahuan lalu, pautkan Memori berkaitan, urus kitaran hayat."
+description_vi: "Bộ nhớ bền vững cho tác nhân LLM CLI. Lưu trữ sự kiện, gợi nhớ kiến thức quá khứ, liên kết Bộ nhớ liên quan, quản lý vòng đời."
 metadata:
   openclaw:
     emoji: "🧠"

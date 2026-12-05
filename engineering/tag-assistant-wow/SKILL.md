@@ -1,6 +1,10 @@
 ---
 name: wow
 description: 查找《魔兽世界》角色 — M+ 分数、最佳跑动、突袭进度、装备等等。使用Raider.io（免费），以及可选的暴雪API和魔兽争霸日志集成，用于军械库数据和突袭解析。
+description_en: "Find World of Warcraft Role — M+ scores, best runs, raid progress, gear, and more. Uses Raider.io (free), with optional Blizzard API and Warcraft log integration for armory data and raid parsing."
+description_ar: "ابحث عن World of Warcraft دور — نتائج M+ وأفضل الجولات وتقدم الغارة والعتاد والمزيد. يستخدم Raider.io (مجاني)، مع Blizzard الاختياري API وتكامل سجل Warcraft لبيانات مستودع الأسلحة وتحليل الغارة."
+description_ms: "Cari World of Warcraft Peranan — skor M+, larian terbaik, kemajuan raid, gear dan banyak lagi. Gunakan Raider.io (percuma), serta integrasi Blizzard API dan Warcraft Logs pilihan untuk data armory dan analisis raid."
+description_vi: "Tìm kiếm Vai trò World of Warcraft — điểm M+, lần chạy tốt nhất, tiến độ raid, trang bị, v.v. Sử dụng Raider.io (miễn phí), cùng tích hợp Blizzard API và Warcraft Logs tùy chọn để lấy dữ liệu armory và phân tích raid."
 metadata:
   openclaw:
     emoji: "⚔️"

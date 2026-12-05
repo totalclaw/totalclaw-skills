@@ -1,6 +1,10 @@
 ---
 name: agentdojo
 description: OpenClaw 多代理团队的每日低代币、安全第一的技能提升循环。运行可配置的微练习、评分质量并生成紧凑的每日摘要。
+description_en: "OpenClaw Daily low-token, safety-first Skill boosting cycle for multi-agent teams. Run configurable micro-exercises, score quality, and generate compact daily summaries."
+description_ar: "OpenClaw دورة تعزيز يومية منخفضة الرمز، والسلامة أولاً مهارة للفرق متعددة الوكلاء. قم بإجراء تمارين صغيرة قابلة للتكوين، وسجل الجودة، وقم بإنشاء ملخصات يومية مدمجة."
+description_ms: "Gelung peningkatan Kemahiran harian token rendah dan keselamatan dahulu untuk pasukan berbilang ejen. Jalankan latihan mikro boleh dikonfigurasi, nilai kualiti dan jana ringkasan harian padat."
+description_vi: "Vòng lặp nâng cao Kỹ năng hàng ngày, ít token, an toàn trước tiên cho nhóm đa tác nhân. Chạy các bài tập vi mô có thể cấu hình, chấm điểm chất lượng và tạo bản tóm tắt hàng ngày ngắn gọn."
 
 ---
 

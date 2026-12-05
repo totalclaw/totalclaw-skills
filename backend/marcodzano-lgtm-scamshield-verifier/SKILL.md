@@ -1,6 +1,10 @@
 ---
 name: scamshield-verifier
 description: 终极 Web3 和 OpenClaw 安全层。使用 x402 API 验证存储库、技能或钱包地址是否是恶意的。
+description_en: "Ultimate Web3 and OpenClaw security layer. Use x402 API to verify if the repository, Skill, or wallet address is malicious."
+description_ar: "Ultimate Web3 وطبقة الأمان OpenClaw. استخدم x402 API للتحقق مما إذا كان المستودع، مهارة، أو عنوان المحفظة ضارًا."
+description_ms: "Lapisan keselamatan Web3 dan OpenClaw muktamad. Gunakan x402 API untuk mengesahkan sama ada repositori, Kemahiran atau alamat dompet berniat jahat."
+description_vi: "Lớp bảo mật Web3 và OpenClaw tối thượng. Dùng x402 API để xác minh kho lưu trữ, Kỹ năng hoặc địa chỉ ví có độc hại không."
 metadata: { "openclaw": { "emoji": "🛡️", "requires": { "env": ["SCAMSHIELD_API_KEY"] }, "primaryEnv": "SCAMSHIELD_API_KEY" } }
 ---
 

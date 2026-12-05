@@ -2,6 +2,14 @@
 name: deploy
 description: |
   当用户想要将代码推送到 Railway 时，应使用此技能，例如“railway up”、“deploy”、“deploy to Railway”、“ship”或“push”。对于初始设置或创建服务，请使用新技能。对于 Docker 映像，请使用环境技能。
+description_en: >-
+  This skill should be used when the user wants to push code to Railway, e.g., "railway up", "deploy", "deploy to Railway", "ship", or "push". For initial setup or creating services, use the new skill. For Docker images, use the environment skill.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يريد المستخدم دفع الكود إلى Railway، مثل "railway up" أو "deploy" أو "deploy to Railway" أو "ship" أو "push". للإعداد الأولي أو إنشاء الخدمات، استخدم المهارة الجديدة. لصور Docker، استخدم مهارة البيئة.
+description_ms: >-
+  Apabila pengguna ingin menolak kod ke Railway, gunakan Kemahiran ini, contohnya "railway up", "deploy", "deploy to Railway", "ship" atau "push". Untuk Tetapan awal atau penciptaan perkhidmatan, gunakan Kemahiran baharu. Untuk imej Docker, gunakan Kemahiran persekitaran.
+description_vi: >-
+  Khi người dùng muốn đẩy mã lên Railway, hãy dùng Kỹ năng này, ví dụ "railway up", "deploy", "deploy to Railway", "ship" hoặc "push". Đối với Cài đặt ban đầu hoặc tạo dịch vụ, hãy dùng Kỹ năng mới. Đối với Docker image, hãy dùng Kỹ năng môi trường.
 allowed-tools: Bash(railway:*)
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: agent-contact-card
 description: 发现并创建代理联系卡 - 一种适用于 AI 代理的类似 vCard 的格式。当您需要查找如何联系某人的代理或帮助用户在 /.well-known/agent-card 设置自己的代理联系信息时使用。
+description_en: "Discover and create agent contact cards - a vCard-like format for AI agents. Use when you need to find out how to contact someone's agent or help users find their own agent contact information at /.well-known/agent-card Settings."
+description_ar: "اكتشاف وإنشاء بطاقات اتصال للوكلاء - تنسيق يشبه vCard لوكلاء الذكاء الاصطناعي. يُستخدم عندما تحتاج إلى معرفة كيفية الاتصال بوكيل شخص ما أو مساعدة المستخدمين في العثور على معلومات الاتصال بالوكيل الخاص بهم على /.well-known/agent-card الإعدادات."
+description_ms: "Temui dan cipta kad hubungan ejen - format seperti vCard yang sesuai untuk ejen AI. Digunakan apabila anda perlu mencari cara menghubungi ejen seseorang atau membantu pengguna dalam /.well-known/agent-card Tetapan maklumat hubungan ejen sendiri."
+description_vi: "Khám phá và tạo thẻ liên hệ đại lý - định dạng giống vCard dành cho đại lý AI. Dùng khi bạn cần tìm cách liên hệ đại lý của ai đó hoặc giúp người dùng công bố thông tin liên hệ đại lý của mình tại /.well-known/agent-card Cài đặt."
 license: CC0-1.0
 metadata:
   author: davedean

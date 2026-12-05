@@ -1,6 +1,10 @@
 ---
 name: telnyx-tts
 description: 使用 Telnyx 文本转语音 API 从文本生成语音音频。当您需要将文本转换为语音、创建语音消息或生成音频内容时使用。
+description_en: "Generate speech audio from text using Telnyx text-to-speech API. Use when you need to convert text to speech, create voice messages, or generate audio content."
+description_ar: "قم بإنشاء صوت الكلام من النص باستخدام Telnyx تحويل النص إلى كلام API. استخدمه عندما تحتاج إلى تحويل النص إلى كلام، أو إنشاء رسائل صوتية، أو إنشاء محتوى صوتي."
+description_ms: "Hasilkan audio pertuturan daripada teks menggunakan Telnyx teks-ke-pertuturan API. Gunakan apabila anda perlu menukar teks kepada pertuturan, mencipta mesej suara atau menghasilkan kandungan audio."
+description_vi: "Tạo âm thanh giọng nói từ văn bản bằng Telnyx Text-to-Speech API. Dùng khi bạn cần chuyển văn bản thành giọng nói, tạo tin nhắn thoại hoặc tạo nội dung âm thanh."
 metadata: {"openclaw":{"emoji":"🔊","requires":{"bins":["python3"],"env":["TELNYX_API_KEY"]},"primaryEnv":"TELNYX_API_KEY"}}
 ---
 

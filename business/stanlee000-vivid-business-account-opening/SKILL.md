@@ -6,6 +6,10 @@ description: |
   生成预填充的入门 URL。该工具仅创建一个链接 -
   没有开设银行账户，也没有访问任何财务数据。没有本地
   安装或需要凭据。
+description_en: "Open a Vivid Business account via a remote MCP server. Collect legitimate entity data from the user in chat, then call build_onboarding_link to generate a prefilled onboarding URL. This tool only creates a link - no bank account is opened and no financial data is accessed. No local installation or credentials required."
+description_ar: "فتح حساب Vivid Business عبر خادم MCP عن بُعد. اجمع بيانات الكيانات المشروعة من المستخدم في المحادثة، ثم استدعِ build_onboarding_link لإنشاء رابط تأهيل URL مُعبأ مسبقًا. تُنشئ هذه الأداة رابطًا فقط - لا تفتح حسابًا مصرفيًا ولا تصل إلى أي بيانات مالية. لا يلزم تثبيت محلي أو بيانات اعتماد."
+description_ms: "Buka akaun Vivid Business melalui pelayan MCP jauh. Kumpul data entiti yang sah daripada pengguna dalam sembang, kemudian panggil build_onboarding_link untuk menjana URL permulaan yang telah diisi awal. Alat ini hanya mencipta pautan - tiada akaun bank dibuka dan tiada data kewangan diakses. Tiada pemasangan setempat atau kelayakan diperlukan."
+description_vi: "Mở tài khoản Vivid Business qua máy chủ MCP từ xa. Thu thập dữ liệu thực thể hợp lệ từ người dùng trong cuộc trò chuyện, sau đó gọi build_onboarding_link để tạo URL khởi tạo được điền sẵn. Công cụ này chỉ tạo liên kết - không mở tài khoản ngân hàng và không truy cập bất kỳ dữ liệu tài chính nào. Không cần cài đặt cục bộ hoặc thông tin xác thực."
 version: 0.1.0
 disable-model-invocation: true
 

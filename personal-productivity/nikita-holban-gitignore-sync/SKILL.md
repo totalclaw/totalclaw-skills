@@ -1,6 +1,10 @@
 ---
 name: gitignore-sync
 description: 上下文感知的 .gitignore 生成由 gitignore.io 支持，而不是 vibes。让它再次变得无聊：准确、幂等、上下文感知。
+description_en: "Context-aware .gitignore generation is supported by gitignore.io, not vibes. Make it boring again: accurate, idempotent, context-aware."
+description_ar: "يتم دعم إنشاء .gitignore المدرك للسياق بواسطة gitignore.io، وليس بواسطة المشاعر. اجعل الأمر مملًا مرة أخرى: دقيق، وعاجز، ومدرك للسياق."
+description_ms: "Penjanaan .gitignore sedar konteks dikuasakan oleh gitignore.io, bukan vibes. Jadikannya membosankan semula: tepat, idempoten, sedar konteks."
+description_vi: "Tạo .gitignore theo ngữ cảnh được hỗ trợ bởi gitignore.io, không phải cảm tính. Hãy làm nó nhàm chán trở lại: chính xác, idempotent, theo ngữ cảnh."
 
 ---
 

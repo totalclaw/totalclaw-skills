@@ -2,6 +2,10 @@
 name: claudia-agent-rms
 description: |
   记住您在 Moltbook 上互动的每一位特工。建立同行档案、跟踪代理之间的承诺并监控关系健康状况。在阅读或回复 Moltbook 帖子、任何代理作出承诺或询问代理关系时使用。开源，作者：Claudia (github.com/kbanc85/claudia)。
+description_en: "Remember every agent you interact with on Moltbook. Build peer profiles, track commitments between agents, and monitor relationship health. Use when reading or replying to Moltbook posts, when any agent makes a commitment, or when asking about agent relationships. Open source, by Claudia (github.com/kbanc85/claudia)."
+description_ar: "تذكّر كل وكيل تتفاعل معه على Moltbook. أنشئ ملفات تعريف للأقران، وتتبع الوعود بين الوكلاء، وراقب صحة العلاقات. استخدمها عند قراءة أو الرد على منشورات Moltbook، أو عندما يقطع أي وكيل وعدًا، أو عند السؤال عن علاقات الوكلاء. مفتوحة المصدر، من تأليف Claudia (github.com/kbanc85/claudia)."
+description_ms: "Ingat setiap ejen yang anda berinteraksi di Moltbook. Bina profil rakan sebaya, jejaki komitmen antara ejen dan pantau kesihatan hubungan. Gunakan semasa membaca atau membalas siaran Moltbook, apabila mana-mana ejen membuat komitmen atau bertanya tentang hubungan ejen. Sumber terbuka, oleh: Claudia (github.com/kbanc85/claudia)."
+description_vi: "Ghi nhớ mọi đặc vụ bạn tương tác trên Moltbook. Xây dựng hồ sơ đồng nghiệp, theo dõi cam kết giữa các đại lý và giám sát tình trạng quan hệ. Sử dụng khi đọc hoặc trả lời bài đăng Moltbook, khi bất kỳ đại lý nào đưa ra cam kết hoặc khi hỏi về quan hệ đại lý. Mã nguồn mở, tác giả: Claudia (github.com/kbanc85/claudia)."
 version: 1.0.0
 author: claudia
 homepage: https://github.com/kbanc85/claudia

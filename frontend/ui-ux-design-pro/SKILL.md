@@ -8,6 +8,14 @@ description: |
   3. 审核现有 UI 的质量、可访问性和“工艺”
   4. 搜索经过验证的现实设计模式和实现细节
   触发器：“设计一个......”，“审核这个......”，“创建一个设计系统”，“查找图标”，“金融科技仪表板”，“登陆页面”
+description_en: >-
+  Senior UI/UX design expert responsible for building data-driven, premium production interfaces. Use when you need to: 1. Design complex applications from scratch (dashboards, SaaS, AI tools) 2. Generate comprehensive design systems (tokens, color palettes, typography) 3. Audit existing UI for quality, accessibility, and "craft" 4. Search verified real-world design patterns and implementation details. Triggers: "design a...", "audit this...", "create a design system", "find icons", "fintech dashboard", "landing page"
+description_ar: >-
+  خبير تصميم UI/UX متقدم مسؤول عن بناء واجهات إنتاج عالية الجودة قائمة على البيانات. استخدمه عندما تحتاج إلى: 1. تصميم تطبيقات معقدة من الصفر (لوحات معلومات، SaaS، أدوات ذكاء اصطناعي) 2. إنشاء أنظمة تصميم شاملة (الرموز، لوحات الألوان، الطباعة) 3. مراجعة جودة واجهات UI الحالية وإمكانية الوصول و"الحرفية" 4. البحث في أنماط التصميم الواقعية الموثقة وتفاصيل التنفيذ المحفزات: "صمم..."، "راجع هذا..."، "أنشئ نظام تصميم"، "ابحث عن أيقونات"، "لوحة معلومات فينتك"، "صفحة هبوط"
+description_ms: >-
+  Pereka UI/UX Kanan Pakar, bertanggungjawab membina antara muka pengeluaran berkualiti berasaskan data. Gunakan apabila anda perlu: 1. Mereka bentuk aplikasi kompleks dari awal (papan pemuka, SaaS, alat AI) 2. Menjana sistem reka bentuk menyeluruh (token, palet warna, tipografi) 3. Menyemak kualiti, kebolehcapaian dan "kraf" UI sedia ada 4. Mencari corak reka bentuk dan butiran pelaksanaan yang terbukti. Pencetus: "reka ...", "semak ini ...", "cipta sistem reka bentuk", "cari ikon", "papan pemuka fintech", "halaman pendaratan"
+description_vi: >-
+  Chuyên gia thiết kế UI/UX cao cấp, chịu trách nhiệm xây dựng giao diện sản xuất chất lượng cao dựa trên dữ liệu. Sử dụng khi bạn cần: 1. Thiết kế ứng dụng phức tạp từ đầu (bảng điều khiển, SaaS, công cụ AI) 2. Tạo hệ thống thiết kế toàn diện (token, bảng màu, kiểu chữ) 3. Đánh giá chất lượng, khả năng truy cập và "tay nghề" của UI hiện có 4. Tìm kiếm các mẫu thiết kế thực tế đã được kiểm chứng và chi tiết triển khai Từ khóa: "thiết kế một...", "đánh giá cái này...", "tạo hệ thống thiết kế", "tìm biểu tượng", "bảng điều khiển fintech", "trang đích"
 
 ---
 

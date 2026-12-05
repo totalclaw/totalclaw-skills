@@ -2,6 +2,10 @@
 name: academic-deep-research
 description: |
   透明、严谨的研究和完整的方法论——不是黑盒 API 包装器。通过每个主题的强制 2 周期研究、APA 第七次引用、证据层次结构和 3 个用户检查点进行详尽的调查。使用本机 OpenClaw 工具（web_search、web_fetch、sessions_spawn）实现独立。用于文献综述、竞争情报或任何需要学术严谨性和可重复性的研究。
+description_en: "Transparent, rigorous research with full methodology—not a black-box API wrapper. Exhaustive investigation through mandatory 2-cycle research per topic, APA 7th citations, evidence hierarchy, and 3 user checkpoints. Uses native OpenClaw tools (web_search, web_fetch, sessions_spawn) for independence. Use for literature reviews, competitive intelligence, or any research requiring academic rigor and reproducibility."
+description_ar: "بحث شفاف وصارم ومنهجية كاملة — ليس غلافًا أسود لـ API. تحقيق شامل عبر بحث إلزامي من دورتين لكل موضوع، واستشهادات APA السابعة، وهرمية أدلة، و3 نقاط تحقق للمستخدم. يستخدم أدوات OpenClaw الأصلية (web_search، web_fetch، sessions_spawn) لتحقيق الاستقلالية. يُستخدم لمراجعات الأدبيات أو الاستخبارات التنافسية أو أي بحث يتطلب صرامة أكاديمية وقابلية للتكرار."
+description_ms: "Penyelidikan telus dan teliti serta metodologi lengkap—bukan pembalut API kotak hitam. Siasatan menyeluruh melalui penyelidikan wajib 2 kitaran bagi setiap topik, sitasi APA edisi ketujuh, hierarki bukti dan 3 titik semak pengguna. Gunakan alat OpenClaw tempatan (web_search, web_fetch, sessions_spawn) untuk mencapai kebebasan. Untuk tinjauan literatur, risikan persaingan atau sebarang penyelidikan yang memerlukan ketelitian akademik dan kebolehulangan."
+description_vi: "Nghiên cứu minh bạch, chặt chẽ và phương pháp luận đầy đủ — không phải lớp bọc API hộp đen. Điều tra kỹ lưỡng thông qua nghiên cứu bắt buộc 2 chu kỳ cho mỗi chủ đề, trích dẫn APA lần thứ bảy, cấu trúc phân cấp bằng chứng và 3 điểm kiểm tra người dùng. Sử dụng các công cụ OpenClaw trên máy (web_search, web_fetch, sessions_spawn) để đạt tính độc lập. Dùng cho tổng quan tài liệu, tình báo cạnh tranh hoặc bất kỳ nghiên cứu nào cần tính chặt chẽ học thuật và khả năng tái lập."
 homepage: https://github.com/kesslerio/academic-deep-research-clawhub-skill
 metadata:
   openclaw:

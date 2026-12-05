@@ -1,6 +1,10 @@
 ---
 name: expense-tracker
 description: 在按月组织的结构化降价文件中跟踪日常支出。当用户想要记录支出、查看支出摘要、分析支出模式或管理个人财务跟踪时使用。支持类别、标签和每月摘要。
+description_en: "Track daily expenses in a structured markdown document organized by month. Used when users want to record spending, view spending summaries, analyze spending patterns, or manage personal financial tracking. Categories, tags and monthly summaries are supported."
+description_ar: "تتبع النفقات اليومية في مستند تخفيض منظم منظم حسب الشهر. يُستخدم عندما يرغب المستخدمون في تسجيل الإنفاق أو عرض ملخصات الإنفاق أو تحليل أنماط الإنفاق أو إدارة التتبع المالي الشخصي. يتم دعم الفئات والعلامات والملخصات الشهرية."
+description_ms: "Jejak perbelanjaan harian dalam fail harga berstruktur yang disusun mengikut bulan. Gunakan apabila pengguna ingin merekod perbelanjaan, melihat ringkasan perbelanjaan, menganalisis corak perbelanjaan atau menguruskan penjejakan kewangan peribadi. Menyokong kategori, tag dan ringkasan bulanan."
+description_vi: "Theo dõi chi tiêu hàng ngày trong tệp giảm giá có cấu trúc được tổ chức theo tháng. Sử dụng khi người dùng muốn ghi lại chi tiêu, xem tóm tắt chi tiêu, phân tích mô hình chi tiêu hoặc quản lý theo dõi tài chính cá nhân. Hỗ trợ danh mục, thẻ và tóm tắt hàng tháng."
 
 ---
 

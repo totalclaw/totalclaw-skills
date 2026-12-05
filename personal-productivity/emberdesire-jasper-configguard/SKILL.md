@@ -2,6 +2,10 @@
 name: jasper-configguard
 version: 1.0.0
 description: OpenClaw 的安全配置更改具有自动回滚功能。修补前进行备份，重启后进行运行状况检查，出现故障时自动回滚。命令：patch、restore、list、diff、validate、doctor。
+description_en: "Security configuration changes to OpenClaw have automatic rollback. Make a backup before patching, check the health status after restarting, and automatically roll back when a failure occurs. Commands: patch, restore, list, diff, validate, doctor."
+description_ar: "تغييرات تكوين الأمان إلى OpenClaw لها تراجع تلقائي. قم بعمل نسخة احتياطية قبل التصحيح، وتحقق من الحالة الصحية بعد إعادة التشغيل، وقم بالتراجع تلقائيًا عند حدوث فشل. الأوامر: التصحيح، الاستعادة، القائمة، الفرق، التحقق من الصحة، الطبيب."
+description_ms: "Perubahan konfigurasi keselamatan untuk OpenClaw dengan rollback automatik. Sandarkan sebelum menampal, semak kesihatan selepas mula semula, rollback automatik jika berlaku kegagalan. Arahan: patch, restore, list, diff, validate, doctor."
+description_vi: "Thay đổi cấu hình bảo mật cho OpenClaw với tự động hoàn nguyên. Sao lưu trước khi vá, kiểm tra tình trạng sau khi khởi động lại, tự động hoàn nguyên khi có sự cố. Lệnh: patch, restore, list, diff, validate, doctor."
 
 ---
 

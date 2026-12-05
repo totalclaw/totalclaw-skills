@@ -1,6 +1,13 @@
 ---
 name: content-research
 description: "研究热门主题并生成特定于平台的内容。触发“研究 [主题]”、“[主题] 的新增内容”、“[平台] 的内容”、“创建有关 [主题] 的帖子”。支持 Reddit、X/Twitter、Discord、LinkedIn，每个平台具有多个内容角度。"
+description_en: >-
+  Research trending topics and generate platform-specific content. Trigger "Research [topic]", "What's new in [topic]", "Content on [platform]", "Create a post about [topic]". Supports Reddit, X/Twitter, Discord, LinkedIn, with multiple content angles for each platform.
+description_ar: >-
+  ابحث عن الموضوعات الشائعة وقم بإنشاء محتوى خاص بالمنصة. قم بتشغيل "البحث عن [الموضوع]"، و"ما الجديد في [الموضوع]"، و"المحتوى على [النظام الأساسي]"، و"إنشاء مشاركة حول [الموضوع]". يدعم Reddit، وX/Twitter، وDiscord، وLinkedIn، بزوايا محتوى متعددة لكل منصة.
+description_ms: >-
+  Kaji topik trending dan jana kandungan khusus platform. Pencetus "kaji [topik]", "apa baharu dalam [topik]", "kandungan [platform]", "cipta siaran tentang [topik]". Menyokong Reddit, X/Twitter, Discord, LinkedIn, setiap platform dengan berbilang sudut kandungan.
+description_vi: "Nghiên cứu chủ đề nổi bật và tạo nội dung riêng cho từng nền tảng. Kích hoạt bằng “nghiên cứu [chủ đề]”, “nội dung mới về [chủ đề]”, “nội dung cho [nền tảng]”, “tạo bài đăng về [chủ đề]”. Hỗ trợ Reddit, X/Twitter, Discord, LinkedIn, mỗi nền tảng có nhiều góc nội dung."
 
 ---
 

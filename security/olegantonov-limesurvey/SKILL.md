@@ -2,6 +2,10 @@
 name: limesurvey
 description: |
   通过 RemoteControl 2 API 自动执行 LimeSurvey 操作。在以下情况下使用：(1) 管理调查、问题、小组或参与者，(2) 导出答复或统计数据，(3) 发送邀请或提醒，(4) 导入调查或问题，(5) 对调查数据进行批量操作。支持 JSON-RPC API 以及针对调查、参与者、响应、问题和群组的完整 CRUD 操作。
+description_en: "Automate LimeSurvey operations via RemoteControl 2 API. Use when: (1) managing surveys, questions, groups, or participants, (2) exporting responses or statistics, (3) sending invitations or reminders, (4) importing surveys or questions, (5) bulk operations on survey data. Supports JSON-RPC API and full CRUD operations for surveys, participants, responses, questions, and groups."
+description_ar: "أتمتة عمليات LimeSurvey عبر RemoteControl 2 API. يُستخدم عندما: (1) إدارة الاستبيانات أو الأسئلة أو المجموعات أو المشاركين، (2) تصدير الردود أو الإحصاءات، (3) إرسال الدعوات أو التذكيرات، (4) استيراد الاستبيانات أو الأسئلة، (5) إجراء عمليات مجمعة على بيانات الاستبيان. يدعم JSON-RPC API وعمليات CRUD الكاملة للاستبيانات والمشاركين والردود والأسئلة والمجموعات."
+description_ms: "Automatikkan operasi LimeSurvey melalui RemoteControl 2 API. Gunakan apabila: (1) mengurus tinjauan, soalan, kumpulan atau peserta, (2) mengeksport jawapan atau statistik, (3) menghantar jemputan atau peringatan, (4) mengimport tinjauan atau soalan, (5) melakukan operasi pukal pada data tinjauan. Menyokong JSON-RPC API serta operasi CRUD penuh untuk tinjauan, peserta, respons, soalan dan kumpulan."
+description_vi: "Tự động hóa các thao tác LimeSurvey qua RemoteControl 2 API. Sử dụng khi: (1) quản lý khảo sát, câu hỏi, nhóm hoặc người tham gia, (2) xuất câu trả lời hoặc thống kê, (3) gửi lời mời hoặc nhắc nhở, (4) nhập khảo sát hoặc câu hỏi, (5) thao tác hàng loạt trên dữ liệu khảo sát. Hỗ trợ JSON-RPC API và các thao tác CRUD đầy đủ cho khảo sát, người tham gia, phản hồi, câu hỏi và nhóm."
 
 ---
 

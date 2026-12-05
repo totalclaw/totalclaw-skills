@@ -2,6 +2,10 @@
 name: rune
 version: 1.1.5
 description: 具有智能上下文注入和自适应学习功能的自我改进人工智能记忆系统
+description_en: "Self-improving artificial intelligence Memory system with intelligent context injection and adaptive learning"
+description_ar: "نظام الذكاء الاصطناعي المحسّن ذاتيًا الذاكرة مع حقن السياق الذكي والتعلم التكيفي"
+description_ms: "Sistem Memori AI yang menambah baik diri dengan suntikan konteks pintar dan pembelajaran adaptif"
+description_vi: "Hệ thống Bộ nhớ AI tự cải thiện với tiêm ngữ cảnh thông minh và học thích ứng"
 keywords: [self-improvement, intelligent-memory, adaptive, context-injection, project-management]
 homepage: https://github.com/TheBobLoblaw/rune
 metadata: {"install":[{"id":"rune","kind":"script","script":"./install.sh","label":"Install Rune Memory System"}]}

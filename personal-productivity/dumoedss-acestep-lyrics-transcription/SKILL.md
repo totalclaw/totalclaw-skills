@@ -1,6 +1,10 @@
 ---
 name: acestep-lyrics-transcription
 description: 使用 OpenAI Whisper 或 ElevenLabs Scribe API 将音频转录为带时间戳的歌词。输出带有字级时间戳的 LRC、SRT 或 JSON。当用户想要转录歌曲、生成 LRC 文件或从音频中提取带有时间戳的歌词时使用。
+description_en: "Transcribe audio into timestamped lyrics using OpenAI Whisper or ElevenLabs Scribe API. Output LRC, SRT, or JSON with word-level timestamps. Used when users want to transcribe songs, generate LRC files, or extract timestamped lyrics from audio."
+description_ar: "قم بنسخ الصوت إلى كلمات ذات طابع زمني باستخدام OpenAI Whisper أو ElevenLabs Scribe API. إخراج LRC أو SRT أو JSON مع طوابع زمنية على مستوى الكلمة. يُستخدم عندما يرغب المستخدمون في نسخ الأغاني، أو إنشاء ملفات LRC، أو استخراج كلمات ذات طابع زمني من الصوت."
+description_ms: "Gunakan OpenAI Whisper atau ElevenLabs Scribe API untuk mentranskripsi audio menjadi lirik bertimestamp. Output LRC, SRT atau JSON dengan timestamp peringkat perkataan. Gunakan apabila pengguna ingin mentranskripsi lagu, menjana fail LRC atau mengekstrak lirik bertimestamp daripada audio."
+description_vi: "Sử dụng OpenAI Whisper hoặc ElevenLabs Scribe API để chuyển âm thanh thành lời bài hát có dấu thời gian. Xuất LRC, SRT hoặc JSON với dấu thời gian ở cấp từ. Dùng khi người dùng muốn chuyển bài hát, tạo tệp LRC hoặc trích xuất lời bài hát có dấu thời gian từ âm thanh."
 allowed-tools: Read, Write, Bash
 ---
 

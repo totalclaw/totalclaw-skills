@@ -1,6 +1,10 @@
 ---
 name: finance-search-agent
 description: 用于财务搜索代理任务的 AI 代理
+description_en: "AI agent for financial search agent tasks"
+description_ar: "وكيل الذكاء الاصطناعي لمهام وكيل البحث المالي"
+description_ms: "Ejen AI untuk tugas ejen carian kewangan"
+description_vi: "Đại lý AI dùng để gọi tác vụ đại lý tìm kiếm tài chính"
 
 ---
 

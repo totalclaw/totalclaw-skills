@@ -1,6 +1,13 @@
 ---
 name: "copywriting"
 description: "When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" or \"CTA copy.\" For email copy, see email-sequence. For popup copy, see popup-cro."
+description_zh: "当用户想要为任何页面撰写、重写或改进营销文案时使用——包括首页、落地页、定价页、功能页、关于页或产品页。也适用于用户说“为……撰写文案”“改进这段文案”“重写这个页面”“营销文案”“标题帮助”或“CTA文案”时。邮件文案请参阅email-sequence。弹窗文案请参阅popup-cro。"
+description_ar: >-
+  عندما يريد المستخدم كتابة أو إعادة كتابة أو تحسين النصوص التسويقية لأي صفحة — بما في ذلك الصفحة الرئيسية وصفحات الهبوط وصفحات التسعير وصفحات الميزات وصفحات "من نحن" أو صفحات المنتج. يُستخدم أيضًا عندما يقول المستخدم "اكتب نصًا لـ" أو "حسّن هذا النص" أو "أعد كتابة هذه الصفحة" أو "نص تسويقي" أو "مساعدة في العنوان" أو "نص زر الحث على الإجراء". لنصوص البريد الإلكتروني، راجع email-sequence. لنصوص النوافذ المنبثقة، راجع popup-cro.
+description_ms: >-
+  Apabila pengguna ingin menulis, menulis semula, atau menambah baik salinan pemasaran untuk mana-mana halaman — termasuk halaman utama, halaman pendaratan, halaman harga, halaman ciri, halaman tentang, atau halaman produk. Juga digunakan apabila pengguna berkata "tulis salinan untuk," "tambah baik salinan ini," "tulis semula halaman ini," "salinan pemasaran," "bantuan tajuk," atau "salinan CTA." Untuk salinan e-mel, lihat email-sequence. Untuk salinan pop timbul, lihat popup-cro.
+description_vi: >-
+  Khi người dùng muốn viết, viết lại hoặc cải thiện nội dung tiếp thị cho bất kỳ trang nào — bao gồm trang chủ, trang đích, trang giá, trang tính năng, trang giới thiệu hoặc trang sản phẩm. Cũng dùng khi người dùng nói "viết nội dung cho," "cải thiện nội dung này," "viết lại trang này," "nội dung tiếp thị," "trợ giúp tiêu đề," hoặc "nội dung CTA." Để viết nội dung email, xem email-sequence. Để viết nội dung popup, xem popup-cro.
 license: MIT
 metadata:
   version: 1.0.0

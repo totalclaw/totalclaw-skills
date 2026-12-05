@@ -2,6 +2,14 @@
 name: agent-chronicle
 version: 0.7.1
 description: 人工智能驱动的代理日记生成 - 创建丰富的、反思性的日记条目（400-600字），包括名人名言、好奇心待办事项、决策考古学、关系演变、情绪分析、每周摘要、“这一天”重新出现和cron自动生成。最适合克劳德模型（俳句、十四行诗、作品）。
+description_en: >-
+  AI-driven agent journal generation - Create rich, reflective journal entries (400-600 words) including famous quotes, curiosity to-dos, decision archeology, relationship evolution, sentiment analysis, weekly summaries, "this day" re-emergence and cron automatically generated. Best fits the Claude model (haiku, sonnets, works).
+description_ar: >-
+  إنشاء دفتر يوميات الوكيل المعتمد على الذكاء الاصطناعي - إنشاء إدخالات يومية غنية وعاكسة (400-600 كلمة) بما في ذلك الاقتباسات الشهيرة، والمهام المثيرة للفضول، وعلم آثار القرار، وتطور العلاقات، وتحليل المشاعر، والملخصات الأسبوعية، وإعادة ظهور "هذا اليوم" وcron تلقائيًا. يناسب نموذج كلود بشكل أفضل (الهايكو، السوناتات، الأعمال).
+description_ms: >-
+  Penjanaan diari ejen berkuasa AI — cipta entri diari yang kaya dan reflektif (400-600 patah perkataan), termasuk petikan tokoh terkenal, senarai tugasan ingin tahu, arkeologi keputusan, evolusi hubungan, analisis emosi, ringkasan mingguan, kemunculan semula "hari ini" dan penjanaan automatik cron. Terbaik untuk model Claude (haiku, soneta, karya).
+description_vi: >-
+  Tạo nhật ký tác nhân do AI điều khiển - tạo các mục nhật ký phong phú, giàu suy ngẫm (400-600 từ), bao gồm trích dẫn nổi tiếng, việc cần làm tò mò, khảo cổ quyết định, tiến hóa mối quan hệ, phân tích cảm xúc, tóm tắt hàng tuần, tái xuất hiện "ngày này" và tạo tự động cron. Phù hợp nhất với mô hình Claude (haiku, sonnet, opus).
 metadata: {"openclaw":{"requires":{"bins":["python3"],"note":"No API keys needed. Uses OpenClaw sessions_spawn."}}}
 ---
 

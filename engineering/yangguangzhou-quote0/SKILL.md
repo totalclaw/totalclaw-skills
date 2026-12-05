@@ -2,6 +2,10 @@
 name: quote0
 description: |
   通过本地 quote0.js 脚本和 Dot 开发者平台 API 控制 MindReset Dot Quote/0。当用户要求配置 Quote/0、推送文本/图像内容、查询设备状态、切换下一个内容、列出任务或排除 Dot Open API 集成故障时使用。需要凭据 DOT_API_KEY 和（对于设备操作）DOT_DEVICE_ID。
+description_en: "Control MindReset Dot Quote/0 through the local quote0.js script and the Dot developer platform API. Use when the user asks to configure Quote/0, push text/image content, query device status, switch to the next content, list tasks, or troubleshoot Dot Open API integration. Requires credentials DOT_API_KEY and (for device operations) DOT_DEVICE_ID."
+description_ar: "تحكم في MindReset Dot Quote/0 عبر سكربت quote0.js المحلي ومنصة مطوري Dot API. استخدمه عندما يطلب المستخدم إعداد Quote/0 أو دفع محتوى نصي/صوري أو الاستعلام عن حالة الجهاز أو التبديل إلى المحتوى التالي أو سرد المهام أو استكشاف أخطاء تكامل Dot Open API. يتطلب بيانات الاعتماد DOT_API_KEY و(لعمليات الجهاز) DOT_DEVICE_ID."
+description_ms: "Kawal MindReset Dot Quote/0 melalui skrip quote0.js setempat dan platform pembangun Dot API. Gunakan apabila pengguna meminta untuk mengkonfigurasi Quote/0, menolak kandungan teks/imej, menyiasat status peranti, menukar kandungan seterusnya, menyenaraikan tugas atau menyelesaikan masalah integrasi Dot Open API. Memerlukan kelayakan DOT_API_KEY dan (untuk operasi peranti) DOT_DEVICE_ID."
+description_vi: "Điều khiển MindReset Dot Quote/0 thông qua tập lệnh quote0.js cục bộ và nền tảng nhà phát triển Dot API. Sử dụng khi người dùng yêu cầu cấu hình Quote/0, đẩy nội dung văn bản/hình ảnh, truy vấn trạng thái thiết bị, chuyển nội dung tiếp theo, liệt kê tác vụ hoặc khắc phục sự cố tích hợp Dot Open API. Yêu cầu thông tin xác thực DOT_API_KEY và (đối với thao tác thiết bị) DOT_DEVICE_ID."
 homepage: https://dot.mindreset.tech/docs/service/open
 metadata:
   {

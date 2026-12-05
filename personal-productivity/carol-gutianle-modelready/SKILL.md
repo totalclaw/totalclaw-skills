@@ -1,6 +1,10 @@
 ---
 name: modelready
 description: 直接从聊天中立即开始使用本地或 Hugging Face 模型。
+description_en: "Start using native or Hugging Face models instantly, right from the chat."
+description_ar: "ابدأ في استخدام النماذج الأصلية أو Hugging Face على الفور، مباشرة من الدردشة."
+description_ms: "Mula menggunakan model tempatan atau Hugging Face terus daripada sembang dengan segera."
+description_vi: "Bắt đầu dùng ngay mô hình cục bộ hoặc Hugging Face trực tiếp từ cuộc trò chuyện."
 metadata: {"openclaw":{"requires":{"bins":["bash", "curl"]}, "env": ["URL"]}}
 ---  
 

@@ -2,6 +2,13 @@
 name: agent-browser
 description: |
   用于 AI 代理的浏览器自动化 CLI。当用户需要与网站交互时使用，包括导航页面、填写表单、单击按钮、截屏、提取数据、测试 Web 应用程序或自动执行任何浏览器任务。触发器包括“打开网站”、“填写表单”、“单击按钮”、“截取屏幕截图”、“从页面抓取数据”、“测试此 Web 应用程序”、“登录网站”、“自动执行浏览器操作”或任何需要编程 Web 交互的任务的请求。
+description_en: >-
+  Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web applications, or automating any browser task. Triggers include requests to "open website", "fill form", "click button", "take screenshot", "scrape data from page", "test this web app", "log in to website", "automate browser actions", or any task requiring programmatic web interaction.
+description_ar: >-
+  أتمتة المتصفح CLI لوكلاء الذكاء الاصطناعي. تُستخدم عندما يحتاج المستخدم إلى التفاعل مع مواقع الويب، بما في ذلك التنقل بين الصفحات وتعبئة النماذج والنقر على الأزرار والتقاط الشاشة واستخراج البيانات واختبار تطبيقات الويب أو أتمتة أي مهمة متصفح. تشمل المُشغّلات طلبات مثل "افتح الموقع"، "املأ النموذج"، "انقر على الزر"، "التقط لقطة شاشة"، "اجمع بيانات من الصفحة"، "اختبر تطبيق الويب هذا"، "سجّل الدخول إلى الموقع"، "أتمت عمليات المتصفح"، أو أي مهمة تتطلب تفاعلاً برمجياً مع الويب.
+description_ms: >-
+  Automasi pelayar CLI untuk ejen AI. Digunakan apabila pengguna perlu berinteraksi dengan laman web, termasuk menavigasi halaman, mengisi borang, menekan butang, mengambil tangkapan skrin, mengekstrak data, menguji aplikasi web atau mengautomasikan sebarang tugas pelayar. Pencetus termasuk "buka laman web", "isi borang", "tekan butang", "ambil tangkapan skrin", "scrape data dari halaman", "uji aplikasi web ini", "log masuk ke laman web", "automasikan operasi pelayar" atau sebarang permintaan tugas yang memerlukan interaksi web secara pengaturcaraan.
+description_vi: "Tự động hóa trình duyệt CLI dành cho AI agent. Dùng khi người dùng cần tương tác với trang web, bao gồm điều hướng trang, điền biểu mẫu, nhấp nút, chụp màn hình, trích xuất dữ liệu, kiểm thử ứng dụng web hoặc tự động hóa bất kỳ tác vụ trình duyệt nào. Từ kích hoạt bao gồm “mở trang web”, “điền biểu mẫu”, “nhấp nút”, “chụp ảnh màn hình”, “lấy dữ liệu từ trang”, “kiểm thử ứng dụng web này”, “đăng nhập trang web”, “tự động hóa thao tác trình duyệt” hoặc bất kỳ yêu cầu nào cần tương tác web lập trình."
 allowed-tools: Bash(npx agent-browser:*), Bash(agent-browser:*)
 ---
 

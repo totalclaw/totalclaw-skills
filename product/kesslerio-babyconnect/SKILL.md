@@ -1,6 +1,10 @@
 ---
 name: activecampaign
 description: ActiveCampaign CRM 集成，用于潜在客户管理、交易跟踪和电子邮件自动化。用于同步演示线索、管理诊所销售渠道以及触发后续序列。
+description_en: "ActiveCampaign CRM integration for lead management, deal tracking, and email automation. Used to synchronize demo leads, manage clinic sales pipelines, and trigger follow-up sequences."
+description_ar: "تكامل ActiveCampaign CRM لإدارة العملاء المتوقعين وتتبع الصفقات وأتمتة البريد الإلكتروني. يُستخدم لمزامنة العملاء المحتملين التجريبيين، وإدارة خطوط أنابيب مبيعات العيادات، وتشغيل تسلسلات المتابعة."
+description_ms: "Integrasi ActiveCampaign CRM untuk pengurusan petunjuk, penjejakan urus niaga dan automasi e-mel. Digunakan untuk menyegerakkan petunjuk demo, mengurus saluran jualan klinik dan mencetuskan jujukan susulan."
+description_vi: "Tích hợp ActiveCampaign CRM để quản lý khách hàng tiềm năng, theo dõi giao dịch và tự động hóa email. Dùng để đồng bộ khách hàng tiềm năng demo, quản lý kênh bán hàng của phòng khám và kích hoạt chuỗi theo dõi."
 metadata: {"clawdbot":{"emoji":"📧","requires":{"bins":["activecampaign"],"env":["ACTIVECAMPAIGN_URL","ACTIVECAMPAIGN_API_KEY"]},"primaryEnv":["ACTIVECAMPAIGN_URL","ACTIVECAMPAIGN_API_KEY"]}}
 ---
 

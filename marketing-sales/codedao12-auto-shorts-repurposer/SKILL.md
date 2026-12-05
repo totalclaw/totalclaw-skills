@@ -1,6 +1,10 @@
 ---
 name: auto-shorts-repurposer
 description: 将长视频或音频重新调整为带有时间戳、挂钩、标题和包装说明的短剪辑计划。当用户要求将长视频、播客或流媒体转换为 Shorts、Reels、TikTok 风格的输出或突出显示剪辑而不发布时使用。
+description_en: "Repurpose long videos or audio into short clip schedules with timestamps, hooks, titles, and packaging instructions. Used when users ask to convert long videos, podcasts or streams into Shorts, Reels, TikTok style output or highlight clips without publishing."
+description_ar: "أعد استخدام مقاطع الفيديو الطويلة أو الصوت في جداول مقاطع قصيرة باستخدام الطوابع الزمنية والخطافات والعناوين وتعليمات التغليف. يتم استخدامه عندما يطلب المستخدمون تحويل مقاطع الفيديو الطويلة أو ملفات البودكاست أو مجموعات البث إلى مقاطع فيديو قصيرة أو بكرات أو إخراج بأسلوب TikTok أو مقاطع مميزة دون نشر."
+description_ms: "Susun semula video atau audio panjang kepada pelan klip pendek dengan cap masa, cangkuk, tajuk dan nota pembalut. Digunakan apabila pengguna meminta untuk menukar video panjang, podcast atau strim langsung kepada output gaya Shorts, Reels, TikTok atau menyerlahkan klip tanpa menerbitkan."
+description_vi: "Tái cấu trúc video hoặc âm thanh dài thành kế hoạch clip ngắn với dấu thời gian, điểm thu hút, tiêu đề và ghi chú đóng gói. Dùng khi người dùng yêu cầu chuyển video dài, podcast hoặc buổi phát trực tiếp thành đầu ra kiểu Shorts, Reels, TikTok hoặc làm nổi bật clip mà không xuất bản."
 
 ---
 

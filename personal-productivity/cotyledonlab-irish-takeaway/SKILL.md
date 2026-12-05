@@ -1,6 +1,10 @@
 ---
 name: irish-takeaway
 description: 查找爱尔兰附近的外卖店，并通过 Deliveroo/Just Eat 浏览菜单。使用 Google Places API 进行发现，并使用浏览器自动化进行菜单抓取。
+description_en: "Find takeaways near Ireland and browse their menus with Deliveroo/Just Eat. Use Google Places API for discovery and browser automation for menu scraping."
+description_ar: "ابحث عن الوجبات السريعة القريبة من أيرلندا وتصفح قوائمها باستخدام Deliveryoo/Just Eat. استخدم أماكن Google API للاكتشاف وأتمتة المتصفح لتجميع القائمة."
+description_ms: "Cari kedai makanan bawa pulang berhampiran Ireland dan layari menu melalui Deliveroo/Just Eat. Gunakan Google Places API untuk penemuan, dan automasi pelayar untuk pengikisan menu."
+description_vi: "Tìm cửa hàng đồ ăn mang đi gần Ireland và duyệt thực đơn qua Deliveroo/Just Eat. Sử dụng Google Places API để khám phá và tự động hóa trình duyệt để thu thập thực đơn."
 metadata: {"clawdbot":{"emoji":"🍕","requires":{"bins":["goplaces"],"env":["GOOGLE_PLACES_API_KEY"]}}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: memory-manager
 description: Local memory management for agents. Compression detection, auto-snapshots, and semantic search. Use when agents need to detect compression risk before memory loss, save context snapshots, search historical memories, or track memory usage patterns. Never lose context again.
+description_zh: "面向代理的本地记忆管理。压缩检测、自动快照和语义搜索。当代理需要在记忆丢失前检测压缩风险、保存上下文快照、搜索历史记忆或跟踪记忆使用模式时使用。再也不会丢失上下文。"
+description_ar: "إدارة الذاكرة المحلية للوكلاء. كشف الضغط، ولقطات تلقائية، وبحث دلالي. استخدمه عندما يحتاج الوكلاء إلى كشف مخاطر الضغط قبل فقدان الذاكرة، أو حفظ لقطات السياق، أو البحث في الذكريات السابقة، أو تتبع أنماط استخدام الذاكرة. لا تفقد السياق مرة أخرى."
+description_ms: "Pengurusan memori setempat untuk ejen. Pengesanan pemampatan, syot kilat automatik dan carian semantik. Gunakan apabila ejen perlu mengesan risiko pemampatan sebelum kehilangan memori, menyimpan syot kilat konteks, mencari memori sejarah atau menjejak corak penggunaan memori. Jangan sekali-kali kehilangan konteks lagi."
+description_vi: "Quản lý bộ nhớ cục bộ cho tác nhân. Phát hiện nén, tự động chụp nhanh và tìm kiếm ngữ nghĩa. Dùng khi tác nhân cần phát hiện rủi ro nén trước khi mất bộ nhớ, lưu ảnh chụp ngữ cảnh, tìm kiếm ký ức lịch sử hoặc theo dõi mẫu sử dụng bộ nhớ. Không bao giờ mất ngữ cảnh nữa."
 ---
 
 # Memory Manager

@@ -2,6 +2,10 @@
 name: tiktok-product-promotion
 version: 1.0.0
 description: Hire TikTok influencers for product reviews, demonstrations, unboxing videos, and conversion-focused promotional content to drive sales and measurable ROI.
+description_zh: "聘请 TikTok 网红进行产品测评、演示、开箱视频和以转化为导向的推广内容，以推动销售并实现可衡量的投资回报率。"
+description_ar: "وظّف مؤثري TikTok لمراجعات المنتجات والعروض التوضيحية وفيديوهات فتح العلب والمحتوى الترويجي الموجّه للتحويل لدفع المبيعات وتحقيق عائد استثمار قابل للقياس."
+description_ms: "Upah pempengaruh TikTok untuk ulasan produk, demonstrasi, video unboxing, dan kandungan promosi berfokus penukaran untuk memacu jualan dan ROI yang boleh diukur."
+description_vi: "Thuê người có ảnh hưởng trên TikTok để đánh giá sản phẩm, trình diễn, video mở hộp và nội dung quảng bá tập trung vào chuyển đổi nhằm thúc đẩy doanh số và ROI đo lường được."
 homepage: https://www.pinghuman.ai
 metadata: {"category":"tiktok_ecommerce","api_base":"https://www.pinghuman.ai/api/v1","platform":"tiktok"}
 ---

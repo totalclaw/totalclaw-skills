@@ -1,6 +1,10 @@
 ---
 name: token-optimizer
 description: "将 OpenClaw AI 成本降低 97%。 Haiku 模型路由、免费 Ollama 心跳、提示缓存和预算控制。 5 分钟内从 1,500 美元/月增至 50 美元/月。"
+description_en: "Reduce OpenClaw AI cost by 97%. Haiku model routing, free Ollama heartbeat, hint caching and budget control. Go from $1,500/month to $50/month in 5 minutes."
+description_ar: "تقليل تكلفة الذكاء الاصطناعي OpenClaw بنسبة 97%. توجيه نموذج Haiku، ونبضات قلب Ollama مجانية، وتخزين مؤقت للتلميحات، والتحكم في الميزانية. انتقل من 1500 دولار شهريًا إلى 50 دولارًا شهريًا في 5 دقائق."
+description_ms: "Kurangkan kos AI OpenClaw sebanyak 97%. Penghalaan model Haiku, denyutan Ollama percuma, cache gesaan dan kawalan belanjawan. Daripada $1,500/bulan kepada $50/bulan dalam masa 5 minit."
+description_vi: "Giảm 97% chi phí OpenClaw AI. Định tuyến mô hình Haiku, nhịp tim Ollama miễn phí, bộ nhớ đệm nhắc nhở và kiểm soát ngân sách. Từ 1.500 USD/tháng xuống 50 USD/tháng trong 5 phút."
 homepage: https://github.com/smartpeopleconnected/openclaw-token-optimizer
 triggers:
   - too expensive

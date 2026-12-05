@@ -4,6 +4,10 @@ description: |
   CodeBuddy Code CLI 安装、配置和使用指南。 CodeBuddy Code是腾讯基于人工智能的CLI编程助手，支持自然语言驱动开发。
   - 强制触发：CodeBuddy、codebuddy、AI CLI、腾讯AI编码、@tencent-ai/codebuddy-code、终端AI助手
   - 在以下情况下使用：安装 CodeBuddy CLI、配置 CodeBuddy、使用 CodeBuddy 命令、排除 CodeBuddy 问题
+description_en: "CodeBuddy Code CLI installation, configuration, and usage guide. CodeBuddy Code is Tencent's AI-based CLI programming assistant that supports natural language-driven development. - Mandatory triggers: CodeBuddy, codebuddy, AI CLI, Tencent AI coding, @tencent-ai/codebuddy-code, terminal AI assistant - Use when: installing CodeBuddy CLI, configuring CodeBuddy, using CodeBuddy commands, troubleshooting CodeBuddy issues"
+description_ar: "دليل تثبيت CodeBuddy Code CLI وإعداده واستخدامه. CodeBuddy Code هو مساعد برمجة CLI من Tencent قائم على الذكاء الاصطناعي، ويدعم التطوير المدفوع باللغة الطبيعية. - التفعيل الإلزامي: CodeBuddy، codebuddy، AI CLI، الترميز بالذكاء الاصطناعي من Tencent، @tencent-ai/codebuddy-code، مساعد الطرفية بالذكاء الاصطناعي - استخدمه في الحالات التالية: تثبيت CodeBuddy CLI، إعداد CodeBuddy، استخدام أوامر CodeBuddy، استكشاف مشكلات CodeBuddy وإصلاحها"
+description_ms: "Panduan pemasangan, konfigurasi dan penggunaan CodeBuddy Code CLI. CodeBuddy Code ialah pembantu pengaturcaraan CLI berasaskan kecerdasan buatan Tencent yang menyokong pembangunan dipacu bahasa semula jadi. - Pencetus wajib: CodeBuddy, codebuddy, AI CLI, pengekodan AI Tencent, @tencent-ai/codebuddy-code, pembantu AI terminal - Digunakan dalam situasi berikut: memasang CodeBuddy CLI, mengkonfigurasi CodeBuddy, menggunakan arahan CodeBuddy, menyelesaikan masalah CodeBuddy"
+description_vi: "Hướng dẫn cài đặt, cấu hình và sử dụng CodeBuddy Code CLI. CodeBuddy Code là trợ lý lập trình CLI dựa trên trí tuệ nhân tạo của Tencent, hỗ trợ phát triển điều khiển bằng ngôn ngữ tự nhiên. - Kích hoạt bắt buộc: CodeBuddy, codebuddy, AI CLI, mã hóa AI Tencent, @tencent-ai/codebuddy-code, trợ lý AI đầu cuối - Sử dụng trong các trường hợp sau: cài đặt CodeBuddy CLI, cấu hình CodeBuddy, sử dụng lệnh CodeBuddy, khắc phục sự cố CodeBuddy"
 
 ---
 

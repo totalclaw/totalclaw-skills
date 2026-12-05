@@ -1,6 +1,10 @@
 ---
 name: "api-test-suite-builder"
 description: "API Test Suite Builder"
+description_zh: "API 测试套件构建器"
+description_ar: "منشئ مجموعة اختبارات API"
+description_ms: "Pembina Suite Ujian API"
+description_vi: "Trình xây dựng bộ kiểm thử API"
 ---
 
 # API Test Suite Builder

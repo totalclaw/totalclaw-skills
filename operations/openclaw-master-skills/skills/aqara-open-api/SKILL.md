@@ -1,6 +1,10 @@
 ---
 name: aqara-open-api
 description: Query and control Aqara/Lumi Studio smart home devices and manage spaces via the Aqara Open Platform API (HTTP JSON). Use when the user asks to list Aqara devices, get device status, control lights/switches/sensors, or manage rooms/spaces. Requires AQARA_OPEN_API_TOKEN and AQARA_ENDPOINT_URL.
+description_zh: "通过 Aqara 开放平台 API（HTTP JSON）查询和控制 Aqara/Lumi Studio 智能家居设备并管理空间。当用户要求列出 Aqara 设备、获取设备状态、控制灯/开关/传感器或管理房间/空间时使用。需要 AQARA_OPEN_API_TOKEN 和 AQARA_ENDPOINT_URL。"
+description_ar: "الاستعلام عن أجهزة Aqara/Lumi Studio المنزلية الذكية والتحكم فيها وإدارة المساحات عبر واجهة برمجة Aqara Open Platform (HTTP JSON). يُستخدم عندما يطلب المستخدم سرد أجهزة Aqara أو الحصول على حالة الجهاز أو التحكم في الإضاءة/المفاتيح/المستشعرات أو إدارة الغرف/المساحات. يتطلب AQARA_OPEN_API_TOKEN وAQARA_ENDPOINT_URL."
+description_ms: "Siasat dan kawal peranti rumah pintar Aqara/Lumi Studio serta urus ruang melalui API Aqara Open Platform (HTTP JSON). Gunakan apabila pengguna meminta untuk menyenaraikan peranti Aqara, mendapatkan status peranti, mengawal lampu/suis/sensor, atau mengurus bilik/ruang. Memerlukan AQARA_OPEN_API_TOKEN dan AQARA_ENDPOINT_URL."
+description_vi: "Truy vấn và điều khiển thiết bị nhà thông minh Aqara/Lumi Studio và quản lý không gian qua API Aqara Open Platform (HTTP JSON). Dùng khi người dùng yêu cầu liệt kê thiết bị Aqara, lấy trạng thái thiết bị, điều khiển đèn/công tắc/cảm biến hoặc quản lý phòng/không gian. Yêu cầu AQARA_OPEN_API_TOKEN và AQARA_ENDPOINT_URL."
 version: 1.0.1
 author: aqara
 homepage: https://opendoc.aqara.com

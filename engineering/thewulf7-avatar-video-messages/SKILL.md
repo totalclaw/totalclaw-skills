@@ -1,6 +1,10 @@
 ---
 name: video-message
 description: 使用口型同步 VRM 头像生成并发送视频消息。当用户请求视频消息、头像视频、视频回复时，或者当 TTS 应作为视频而不是音频传送时使用。
+description_en: "Generate and send video messages using lip-synced VRM avatars. Used when the user requests a video message, avatar video, video reply, or when the TTS should be delivered as video instead of audio."
+description_ar: "قم بإنشاء وإرسال رسائل فيديو باستخدام تجسيدات VRM المتزامنة مع الشفاه. يُستخدم عندما يطلب المستخدم رسالة فيديو، أو فيديو رمزي، أو رد فيديو، أو عندما يجب تسليم تحويل النص إلى كلام (TTS) كفيديو بدلاً من الصوت."
+description_ms: "Jana dan hantar mesej video menggunakan avatar VRM penyegerakan bibir. Gunakan apabila pengguna meminta mesej video, video avatar, balasan video, atau apabila TTS perlu dihantar sebagai video dan bukan audio."
+description_vi: "Tạo và gửi tin nhắn video bằng avatar VRM đồng bộ khẩu hình. Dùng khi người dùng yêu cầu tin nhắn video, video avatar, trả lời bằng video, hoặc khi TTS nên được truyền dưới dạng video thay vì âm thanh."
 metadata:
   {
     "openclaw":

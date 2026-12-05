@@ -2,6 +2,10 @@
 name: hostex
 description: |
   Hostex (hostex.io) OpenAPI v3.0 技能，用于通过 Hostex API 查询和管理度假租赁物业、房间类型、预订、可用性、列表日历、访客消息、评论和 webhooks。当您需要使用 Hostex PAT（Hostex-Access-Token / HostexAccessToken）与 Hostex API 集成时，或者当您需要安全、意图级 API 调用（默认情况下只读，可选写入操作并明确确认）时，请使用。
+description_en: "Hostex (hostex.io) OpenAPI v3.0 skill for querying and managing vacation rental properties, room types, reservations, availability, listing calendars, guest messages, reviews, and webhooks via the Hostex API. Use when you need to integrate with the Hostex API using a Hostex PAT (Hostex-Access-Token / HostexAccessToken), or when you need secure, intent-level API calls (read-only by default, with optional write operations and explicit confirmation)."
+description_ar: "مهارة Hostex (hostex.io) OpenAPI v3.0، لاستعلام وإدارة عقارات الإيجار السياحي وأنواع الغرف والحجوزات والتوافر وتقويم القوائم ورسائل الضيوف والتقييمات وwebhooks عبر Hostex API. استخدمها عندما تحتاج إلى التكامل مع Hostex API باستخدام Hostex PAT (Hostex-Access-Token / HostexAccessToken)، أو عندما تحتاج إلى استدعاءات API آمنة على مستوى النية (للقراءة فقط افتراضيًا، مع عمليات كتابة اختيارية وتأكيد صريح)."
+description_ms: "Hostex (hostex.io) OpenAPI v3.0 Kemahiran, untuk menany dan mengurus hartanah sewa percutian, jenis bilik, tempahan, ketersediaan, kalendar penyenaraian, mesej tetamu, ulasan dan webhooks melalui Hostex API. Gunakan apabila anda perlu berintegrasi dengan Hostex API menggunakan Hostex PAT (Hostex-Access-Token / HostexAccessToken), atau apabila anda memerlukan panggilan API peringkat niat yang selamat (lalai baca sahaja, operasi tulis pilihan dengan pengesahan jelas)."
+description_vi: "Hostex (hostex.io) OpenAPI v3.0 Kỹ năng, dùng để truy vấn và quản lý bất động sản cho thuê nghỉ dưỡng, loại phòng, đặt phòng, tình trạng sẵn có, lịch niêm yết, tin nhắn khách, đánh giá và webhooks qua Hostex API. Sử dụng khi bạn cần tích hợp với Hostex API bằng Hostex PAT (Hostex-Access-Token / HostexAccessToken), hoặc khi bạn cần các lệnh gọi API an toàn ở mức ý định (mặc định chỉ đọc, tùy chọn thao tác ghi kèm xác nhận rõ ràng)."
 
 ---
 

@@ -3,6 +3,10 @@ name: ressemble
 displayName: Ressemble - Adriano
 version: 1.0.0
 description: 使用 Resemble AI HTTP API 进行文本转语音和语音转文本集成。
+description_en: "Use Resemble AI HTTP API for text-to-speech and speech-to-text integration."
+description_ar: "استخدم Resemble AI HTTP API لتكامل تحويل النص إلى كلام وتحويل الكلام إلى نص."
+description_ms: "Gunakan Resemble AI HTTP API untuk integrasi teks-ke-ucapan dan ucapan-ke-teks."
+description_vi: "Tích hợp chuyển văn bản thành giọng nói và chuyển giọng nói thành văn bản bằng Resemble AI HTTP API."
 author: Adriano Vargas
 tags: [tts, stt, audio, ai, voice]
 ---

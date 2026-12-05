@@ -1,6 +1,14 @@
 ---
 name: fd-find
 description: “查找”的快速且用户友好的替代方案 - 简单的语法，智能的默认值，尊重 gitignore。
+description_en: >-
+  A fast and user-friendly alternative to "find" Solution - Simple syntax, smart defaults, respects gitignore.
+description_ar: >-
+  بديل سريع وسهل الاستخدام لـ "find" حل - بناء جملة بسيط، وافتراضيات ذكية، ويحترم gitignore.
+description_ms: >-
+  Alternatif pantas dan mesra pengguna kepada Penyelesaian "cari" - sintaks ringkas, lalai pintar, menghormati gitignore.
+description_vi: >-
+  Thay thế nhanh chóng và thân thiện với người dùng cho Giải pháp của "Tìm kiếm" - cú pháp đơn giản, mặc định thông minh, tôn trọng gitignore.
 homepage: https://github.com/sharkdp/fd
 metadata: {"clawdbot":{"emoji":"📂","requires":{"bins":["fd"]},"install":[{"id":"brew","kind":"brew","formula":"fd","bins":["fd"],"label":"Install fd (brew)"},{"id":"apt","kind":"apt","package":"fd-find","bins":["fd"],"label":"Install fd (apt)"}]}}
 ---

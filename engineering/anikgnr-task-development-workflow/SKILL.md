@@ -1,6 +1,10 @@
 ---
 name: task-development-workflow
 description: TDD 优先的开发工作流程，具有结构化规划、任务跟踪和基于 PR 的代码审查。在构建需要澄清阶段、规划审批关口、Trello 任务管理、测试驱动开发、Git 分支策略以及与审阅者的 PR 反馈循环的软件项目时使用。
+description_en: "A TDD-first development process with structured planning, task tracking, and PR-based code reviews. Used when building software projects that require clarification phases, planning approval gates, Trello task management, test-driven development, Git branching strategies, and PR feedback loops with reviewers."
+description_ar: "عملية تطوير TDD الأولى مع التخطيط المنظم وتتبع المهام ومراجعات التعليمات البرمجية المستندة إلى العلاقات العامة. يُستخدم عند إنشاء مشاريع برمجية تتطلب مراحل التوضيح، وبوابات الموافقة على التخطيط، وإدارة مهام Trello، والتطوير القائم على الاختبار، واستراتيجيات تفرع Git، وحلقات تعليقات العلاقات العامة مع المراجعين."
+description_ms: "Aliran kerja pembangunan berasaskan TDD dengan perancangan berstruktur, penjejakan tugas dan semakan kod berasaskan PR. Gunakan semasa membina projek perisian yang memerlukan fasa penjelasan, gerbang kelulusan perancangan, pengurusan tugas Trello, pembangunan dipacu ujian, strategi cawangan Git dan gelung maklum balas PR dengan penyemak."
+description_vi: "Quy trình phát triển ưu tiên TDD Quy trình, với lập kế hoạch có cấu trúc, theo dõi nhiệm vụ và xem xét mã dựa trên PR. Dùng khi xây dựng dự án phần mềm cần giai đoạn làm rõ, cổng phê duyệt kế hoạch, quản lý nhiệm vụ Trello, phát triển hướng kiểm thử, chiến lược nhánh Git và vòng phản hồi PR với người xem xét."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: testimonial-collector
 description: 系统地收集并格式化客户评价。当某人需要社会证明、想要收集反馈或需要将满意的客户变成公共倡导者时使用。
+description_en: "Systematically collect and format customer testimonials. Use when someone needs social proof, wants to collect feedback, or needs to turn a satisfied customer into a public advocate."
+description_ar: "جمع وتنسيق شهادات العملاء بشكل منهجي. يُستخدم عندما يحتاج شخص ما إلى دليل اجتماعي، أو يريد جمع التعليقات، أو يحتاج إلى تحويل عميل راضٍ إلى مدافع عام."
+description_ms: "Mengumpul dan memformat testimoni pelanggan secara sistematik. Digunakan apabila seseorang memerlukan bukti sosial, ingin mengumpul maklum balas atau perlu menjadikan pelanggan yang berpuas hati sebagai penyokong awam."
+description_vi: "Thu thập và định dạng đánh giá của khách hàng một cách có hệ thống. Dùng khi ai đó cần bằng chứng xã hội, muốn thu thập phản hồi hoặc cần biến khách hàng hài lòng thành người ủng hộ công khai."
 
 ---
 

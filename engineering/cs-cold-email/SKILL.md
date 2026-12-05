@@ -2,6 +2,14 @@
 name: "cold-email"
 description: |
   当用户想要编写、改进或构建一系列 B2B 冷外展电子邮件给未要求收到他们消息的潜在客户时。当用户提及“冷电子邮件”、“冷外展”、“潜在客户电子邮件”、“SDR 电子邮件”、“销售电子邮件”、“首次接触电子邮件”、“后续序列”或“电子邮件潜在客户”时使用。当他们分享的电子邮件草稿听起来太推销并且需要人性化时也可以使用。与电子邮件序列（选择加入订阅者的生命周期/培养）不同——这是主动向新潜在客户进行的接触。不适用于生命周期电子邮件、时事通讯或水滴营销活动（使用电子邮件序列）。
+description_en: >-
+  Use when the user wants to write, improve, or build a series of B2B cold outreach emails to prospects who did not ask to receive their messages. Use when the user mentions "cold email", "cold outreach", "prospect emails", "SDR emails", "sales emails", "first touch emails", "follow-up sequences", or "email prospecting". Also use when they share an email draft that sounds too salesy and needs to be humanized. Unlike email sequences (lifecycle/nurturing for opted-in subscribers) — this is proactive outreach to new prospects. Not for lifecycle emails, newsletters, or drip campaigns (use email-sequence).
+description_ar: >-
+  عندما يريد المستخدم كتابة أو تحسين أو بناء سلسلة رسائل بريد إلكتروني باردة B2B لعملاء محتملين لم يطلبوا استلام رسائله. تُستخدم عندما يذكر المستخدم "البريد الإلكتروني البارد" أو "التواصل البارد" أو "بريد العملاء المحتملين" أو "بريد SDR" أو "بريد المبيعات" أو "بريد الاتصال الأول" أو "تسلسل المتابعة" أو "البريد الإلكتروني للعملاء المحتملين". تُستخدم أيضًا عندما تكون مسودة البريد التي شاركوها تبدو بيعية أكثر من اللازم وتحتاج إلى لمسة إنسانية. على عكس تسلسل البريد الإلكتروني (دورة حياة/رعاية المشتركين المختارين) — هذا تواصل استباقي مع عملاء محتملين جدد. لا تنطبق على بريد دورة الحياة أو النشرات الإخبارية أو حملات التنقيط (استخدم تسلسل البريد الإلكتروني).
+description_ms: >-
+  Apabila pengguna ingin menulis, menambah baik atau membina siri e-mel jangkauan sejuk B2B kepada prospek yang tidak meminta mesej mereka. Gunakan apabila pengguna menyebut "e-mel sejuk", "jangkauan sejuk", "e-mel prospek", "e-mel SDR", "e-mel jualan", "e-mel sentuhan pertama", "urutan susulan" atau "prospek e-mel". Juga boleh digunakan apabila draf e-mel yang dikongsi mereka kedengaran terlalu berjualan dan perlu dimanusiakan. Berbeza daripada urutan e-mel (kitaran hayat/penyuburan pelanggan yang memilih masuk) — ini adalah jangkauan keluar kepada prospek baharu. Tidak sesuai untuk e-mel kitaran hayat, surat berita atau kempen titisan (gunakan urutan e-mel).
+description_vi: >-
+  Khi người dùng muốn viết, cải thiện hoặc xây dựng chuỗi email tiếp cận lạnh B2B gửi đến khách hàng tiềm năng chưa yêu cầu nhận tin. Dùng khi người dùng đề cập "email lạnh", "tiếp cận lạnh", "email khách hàng tiềm năng", "email SDR", "email bán hàng", "email liên hệ lần đầu", "chuỗi theo dõi" hoặc "email tiềm năng". Cũng dùng khi bản nháp email họ chia sẻ nghe quá chào hàng và cần nhân văn hóa. Khác với chuỗi email (vòng đời/ nuôi dưỡng người đăng ký chọn tham gia) — đây là tiếp cận chủ động đến khách hàng tiềm năng mới. Không áp dụng cho email vòng đời, bản tin hoặc chiến dịch nhỏ giọt (dùng chuỗi email).
 license: MIT
 metadata:
   version: 1.0.0

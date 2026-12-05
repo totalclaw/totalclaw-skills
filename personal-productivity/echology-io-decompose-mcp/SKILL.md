@@ -1,6 +1,10 @@
 ---
 name: decompose-mcp
 description: 将任何文本分解为分类语义单元——权威、风险、注意力、实体。没有法学硕士。确定性的。
+description_en: "Decompose any text into categorical semantic units - authority, risk, attention, entity. There is no LL.M. deterministic."
+description_ar: "قم بتحليل أي نص إلى وحدات دلالية فئوية - السلطة والمخاطر والاهتمام والكيان. لا يوجد ماجستير. حتمية."
+description_ms: "Uraikan mana-mana teks kepada unit semantik berkategori—autoriti, risiko, perhatian, entiti. Tanpa LLM. Deterministik."
+description_vi: "Phân rã bất kỳ văn bản nào thành các đơn vị ngữ nghĩa được phân loại — thẩm quyền, rủi ro, sự chú ý, thực thể. Không cần LLM. Tất định."
 homepage: https://echology.io/decompose
 metadata: {"clawdbot":{"emoji":"🧩","requires":{"anyBins":["python3","python"]},"install":[{"id":"pip","kind":"uv","pkg":"decompose-mcp","bins":["decompose"],"label":"Install decompose-mcp (pip/uv)"}]}}
 ---

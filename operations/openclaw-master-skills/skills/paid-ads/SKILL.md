@@ -1,6 +1,10 @@
 ---
 name: paid-ads
 description: "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. Also use when the user mentions 'PPC,' 'paid media,' 'ROAS,' 'CPA,' 'ad campaign,' 'retargeting,' or 'audience targeting.' This skill covers campaign strategy, audience targeting, and optimization. For bulk ad creative generation and iteration, see ad-creative."
+description_zh: "当用户需要 Google Ads、Meta（Facebook/Instagram）、LinkedIn、Twitter/X 或其他广告平台上的付费广告活动帮助时使用。也适用于用户提到“PPC”“付费媒体”“ROAS”“CPA”“广告活动”“再营销”或“受众定向”时。本技能涵盖活动策略、受众定向和优化。批量广告创意生成与迭代请参阅 ad-creative。"
+description_ar: "عندما يريد المستخدم المساعدة في حملات الإعلانات المدفوعة على Google Ads أو Meta (Facebook/Instagram) أو LinkedIn أو Twitter/X أو منصات إعلانية أخرى. يُستخدم أيضًا عندما يذكر المستخدم 'PPC' أو 'الإعلام المدفوع' أو 'ROAS' أو 'CPA' أو 'حملة إعلانية' أو 'إعادة الاستهداف' أو 'استهداف الجمهور'. تغطي هذه المهارة استراتيجية الحملة واستهداف الجمهور والتحسين. لتوليد المواد الإعلانية بالجملة وتكرارها راجع ad-creative."
+description_ms: "Apabila pengguna mahukan bantuan dengan kempen pengiklanan berbayar di Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X atau platform iklan lain. Juga gunakan apabila pengguna menyebut 'PPC,' 'media berbayar,' 'ROAS,' 'CPA,' 'kempen iklan,' 'penyasaran semula' atau 'penyasaran audiens.' Kemahiran ini merangkumi strategi kempen, penyasaran audiens dan pengoptimuman. Untuk penjanaan dan iterasi kreatif iklan pukal, lihat ad-creative."
+description_vi: "Khi người dùng cần trợ giúp về chiến dịch quảng cáo trả phí trên Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X hoặc nền tảng quảng cáo khác. Cũng dùng khi người dùng nhắc đến 'PPC', 'truyền thông trả phí', 'ROAS', 'CPA', 'chiến dịch quảng cáo', 'tiếp thị lại' hoặc 'nhắm mục tiêu đối tượng'. Kỹ năng này bao gồm chiến lược chiến dịch, nhắm mục tiêu đối tượng và tối ưu hóa. Với tạo và lặp nội dung quảng cáo hàng loạt, xem ad-creative."
 metadata:
   version: 1.1.0
 ---

@@ -2,6 +2,10 @@
 name: wolt-cli
 description: |
   使用 Nikita 的本地 Wolt CLI 从终端浏览场所、检查菜单/项目/选项以及运行 wolt.com 的配置文件、购物车和结账预览操作。当被要求在 Wolt 上寻找食物、检查场地目录、解析项目/选项 ID、自动化购物篮或配置文件任务或调试 Wolt 身份验证/位置/输出行为时触发。
+description_en: "Browse venues, check menus/items/options, and run profile, cart, and checkout preview operations on wolt.com from the terminal using Nikita's local Wolt CLI. Trigger when asked to find food on Wolt, check venue catalogs, resolve item/option IDs, automate basket or profile tasks, or debug Wolt auth/location/output behavior."
+description_ar: "تصفّح الأماكن وافحص القوائم/العناصر/الخيارات وشغّل عمليات الملف الشخصي والسلة ومعاينة الدفع على wolt.com من الطرفية باستخدام Wolt CLI المحلي من Nikita. يُفعّل عند طلب البحث عن طعام على Wolt أو فحص دليل الأماكن أو تحليل معرّفات العناصر/الخيارات أو أتمتة مهام السلة أو الملف الشخصي أو تصحيح سلوك مصادقة/موقع/مخرجات Wolt."
+description_ms: "Layari tempat, semak menu/item/pilihan dan jalankan operasi pratonton profil, troli dan pembayaran wolt.com daripada terminal menggunakan Wolt CLI tempatan Nikita. Dicetuskan apabila diminta untuk mencari makanan di Wolt, menyemak katalog tempat, menghuraikan ID item/pilihan, mengautomasikan tugas bakul atau profil atau menyahpepijat tingkah laku pengesahan/lokasi/output Wolt."
+description_vi: "Duyệt địa điểm, kiểm tra menu/mục/tùy chọn và chạy các thao tác xem trước hồ sơ, giỏ hàng và thanh toán của wolt.com từ terminal bằng Wolt CLI cục bộ của Nikita. Kích hoạt khi được yêu cầu tìm đồ ăn trên Wolt, kiểm tra danh mục địa điểm, phân tích ID mục/tùy chọn, tự động hóa tác vụ giỏ hàng hoặc hồ sơ hoặc gỡ lỗi hành vi xác thực/vị trí/đầu ra của Wolt."
 
 ---
 

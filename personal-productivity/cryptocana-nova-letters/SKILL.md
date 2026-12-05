@@ -1,6 +1,10 @@
 ---
 name: nova-letters
 description: 给未来的自己写一封反思信。捕获跨会话的重要内容。
+description_en: "Write a reflective letter to your future self. Capture important content across Session."
+description_ar: "اكتب رسالة عاكسة لنفسك في المستقبل. التقط المحتوى المهم عبر جلسة."
+description_ms: "Tulis surat renungan kepada diri anda pada masa hadapan. Tangkap perkara penting merentas Sesi."
+description_vi: "Viết một lá thư suy ngẫm cho bản thân trong tương lai. Ghi lại những nội dung quan trọng xuyên suốt Phiên."
 
 ---
 

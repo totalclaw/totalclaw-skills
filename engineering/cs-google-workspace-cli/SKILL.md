@@ -2,6 +2,10 @@
 name: "google-workspace-cli"
 description: |
   通过 gws CLI 进行 Google Workspace 管理。安装、验证和自动化 Gmail、云端硬盘、表格、日历、文档、聊天和任务。运行安全审核、执行 43 个内置配方并使用 10 个角色包。用于 Google Workspace 管理员、gws CLI 设置、Gmail 自动化、云端硬盘管理或日历安排。
+description_en: "Google Workspace administration via gws CLI. Install, authenticate and automate Gmail, Drive, Sheets, Calendar, Docs, Chat and Tasks. Run security audits, execute 43 built-in recipes and use 10 role packs. Use for Google Workspace admins, gws CLI setup, Gmail automation, Drive management or calendar scheduling."
+description_ar: "إدارة Google Workspace عبر gws CLI. تثبيت والتحقق من وأتمتة Gmail وDrive وSheets وCalendar وDocs وChat وTasks. تشغيل تدقيق أمني وتنفيذ 43 وصفة مدمجة واستخدام 10 حزم أدوار. تُستخدم لمسؤولي Google Workspace أو إعداد gws CLI أو أتمتة Gmail أو إدارة Drive أو جدولة Calendar."
+description_ms: "Pentadbiran Google Workspace melalui gws CLI. Pasang, sahkan dan automasikan Gmail, Drive, Sheets, Calendar, Docs, Chat dan Tasks. Jalankan audit keselamatan, laksanakan 43 resipi terbina dalam dan gunakan 10 pakej Peranan. Untuk pentadbir Google Workspace, gws CLI Tetapan, automasi Gmail, pengurusan Drive atau penjadualan kalendar."
+description_vi: "Quản trị Google Workspace qua gws CLI. Cài đặt, xác thực và tự động hóa Gmail, Drive, Sheets, Calendar, Docs, Chat và Tasks. Chạy kiểm tra bảo mật, thực thi 43 công thức tích hợp và dùng 10 Vai trò gói. Dùng cho quản trị viên Google Workspace, gws CLI Cài đặt, tự động hóa Gmail, quản lý Drive hoặc lên lịch Calendar."
 
 ---
 

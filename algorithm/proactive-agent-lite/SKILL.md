@@ -1,6 +1,10 @@
 ---
 name: proactive-agent-lite
 description: 利用记忆架构、反向提示和自我修复模式，将人工智能代理从任务追随者转变为主动合作伙伴。轻量级版本专注于核心主动功能。
+description_en: "Leverage Memory architecture, back-prompting, and self-healing modes to transform AI agents from task followers to proactive partners. The lightweight version focuses on core active functionality."
+description_ar: "استفد من بنية الذاكرة وأوضاع المطالبة الخلفية والإصلاح الذاتي لتحويل وكلاء الذكاء الاصطناعي من متابعي المهام إلى شركاء استباقيين. يركز الإصدار الخفيف على الوظائف النشطة الأساسية."
+description_ms: "Ubah ejen AI daripada pengikut tugas kepada rakan kongsi proaktif menggunakan Memori seni bina, gesaan songsang dan mod pembaikan kendiri. Versi ringan memfokuskan pada ciri proaktif teras."
+description_vi: "Chuyển đổi tác nhân AI từ người theo đuổi nhiệm vụ thành đối tác chủ động bằng kiến trúc Bộ nhớ, mẫu gợi ý ngược và tự sửa chữa. Phiên bản nhẹ tập trung vào các tính năng chủ động cốt lõi."
 metadata:
   {
     "openclaw":

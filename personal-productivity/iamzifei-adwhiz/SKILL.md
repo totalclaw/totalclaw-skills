@@ -3,6 +3,10 @@ name: adwhiz
 description: |
   通过 AI 编码工具管理 Google Ads 和 Meta (Facebook) 广告。 99 MCP
   使用自然语言审核、创建和优化广告帐户的工具。
+description_en: "Manage Google Ads and Meta (Facebook) ads with AI coding tools. 99 MCP tools to audit, create and optimize ad accounts using natural language."
+description_ar: "إدارة إعلانات Google Ads وMeta (Facebook) عبر أدوات الترميز بالذكاء الاصطناعي. 99 MCP لتدقيق وإنشاء وتحسين حسابات الإعلانات باللغة الطبيعية."
+description_ms: "Urus iklan Google Ads dan Meta (Facebook) melalui alat pengekodan AI. 99 MCP alat untuk menyemak, mencipta dan mengoptimumkan akaun iklan menggunakan bahasa semula jadi."
+description_vi: "Quản lý quảng cáo Google Ads và Meta (Facebook) bằng công cụ mã hóa AI. 99 MCP công cụ để xem xét, tạo và tối ưu hóa tài khoản quảng cáo bằng ngôn ngữ tự nhiên."
 metadata:
   openclaw:
     primaryEnv: "ADWHIZ_API_KEY"

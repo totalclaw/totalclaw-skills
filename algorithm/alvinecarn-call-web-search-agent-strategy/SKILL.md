@@ -1,6 +1,10 @@
 ---
 name: call-web-search-agent-strategy
 description: 用于呼叫网络搜索代理策略任务的 AI 代理
+description_en: "AI agent for calling network search agent policy tasks"
+description_ar: "وكيل AI لاستدعاء مهام سياسة وكيل بحث الشبكة"
+description_ms: "Ejen AI untuk memanggil tugas strategi ejen carian web"
+description_vi: "Tác nhân AI dùng để gọi tác vụ chiến lược tác nhân tìm kiếm web"
 
 ---
 

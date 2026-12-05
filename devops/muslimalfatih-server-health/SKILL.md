@@ -1,6 +1,10 @@
 ---
 name: server-health
 description: 全面的服务器运行状况监控，显示系统状态、顶级进程、OpenClaw 网关状态和正在运行的服务。非常适合通过 Telegram 或 CLI 进行快速健康检查。
+description_en: "Comprehensive server health monitoring, showing system status, top-level processes, OpenClaw gateway status and running services. Great for quick health checks via Telegram or CLI."
+description_ar: "مراقبة شاملة لحالة الخادم، وإظهار حالة النظام، والعمليات ذات المستوى الأعلى، وحالة بوابة OpenClaw وتشغيل الخدمات. رائعة لإجراء فحوصات صحية سريعة عبر Telegram أو CLI."
+description_ms: "Pemantauan kesihatan pelayan menyeluruh, memaparkan status sistem, proses teratas, status gerbang OpenClaw dan perkhidmatan yang sedang berjalan. Sangat sesuai untuk pemeriksaan kesihatan pantas melalui Telegram atau CLI."
+description_vi: "Giám sát tình trạng máy chủ toàn diện, hiển thị trạng thái hệ thống, tiến trình hàng đầu, trạng thái cổng OpenClaw và các dịch vụ đang chạy. Rất phù hợp để kiểm tra nhanh tình trạng qua Telegram hoặc CLI."
 
 ---
 

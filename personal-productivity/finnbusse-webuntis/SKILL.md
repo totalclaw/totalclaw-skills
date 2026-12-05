@@ -1,6 +1,10 @@
 ---
 name: webuntis
 description: 对 Untis/WebUntis 学生时间表的只读访问权限。当您需要从 WebUntis 实例获取或汇总学生当前的日程安排（今天/本周/日期范围）、即将到来的课程、房间、教师或替换时使用。
+description_en: "Read-only access to Untis/WebUntis student timetables. Use when you need to get or aggregate a student's current schedule (today/this week/date range), upcoming classes, rooms, teachers, or substitutions from a WebUntis instance."
+description_ar: "الوصول للقراءة فقط إلى الجداول الزمنية للطلاب Untis/WebUntis. يُستخدم عندما تحتاج إلى الحصول على أو تجميع الجدول الزمني الحالي للطالب (اليوم/هذا الأسبوع/النطاق الزمني)، أو الفصول الدراسية القادمة، أو الغرف، أو المدرسين، أو البدائل من مثيل WebUntis."
+description_ms: "Akses baca sahaja kepada jadual pelajar Untis/WebUntis. Gunakan apabila anda perlu mendapatkan atau merumuskan jadual semasa pelajar (hari ini/minggu ini/julat tarikh), kelas akan datang, bilik, guru atau penggantian daripada instans WebUntis."
+description_vi: "Quyền truy cập chỉ đọc vào thời khóa biểu học sinh Untis/WebUntis. Dùng khi bạn cần lấy hoặc tổng hợp lịch hiện tại của học sinh (hôm nay/tuần này/khoảng ngày), các tiết học sắp tới, phòng, giáo viên hoặc tiết thay thế từ một phiên bản WebUntis."
 
 ---
 

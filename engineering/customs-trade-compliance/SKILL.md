@@ -8,6 +8,10 @@ description: |
   自由贸易协定的利用和处罚减轻。办理清关时使用，
   关税分类、贸易合规性、进出口文件，或
   职责优化。
+description_en: "Codified expertise in customs documentation, tariff classification, duty optimization, restricted party screening, and regulatory compliance across multiple jurisdictions. Informed by 15+ trade compliance experts with years of experience. Includes HS classification logic, Incoterms application, free trade agreement utilization, and penalty mitigation. Use when handling customs clearance, tariff classification, trade compliance, import/export documentation, or duty optimization."
+description_ar: "خبرة مُدونة في مستندات الجمارك وتصنيف الرسوم الجمركية وتحسين الرسوم وفحص الأطراف المقيّدة والامتثال التنظيمي في ولايات قضائية متعددة. مستندة إلى أكثر من 15 عاماً من الخبرة لدى خبراء امتثال تجاري. تشمل منطق تصنيف HS وتطبيق الإنكوترمز واستغلال اتفاقيات التجارة الحرة وتخفيف العقوبات. تُستخدم عند التخليص الجمركي، أو تصنيف الرسوم، أو الامتثال التجاري، أو مستندات الاستيراد والتصدير، أو تحسين الرسوم."
+description_ms: "Kepakaran pengumpulan dokumen kastam, klasifikasi tarif dan duti; pengoptimuman, saringan pihak terhad dan pematuhan kawal selia merentas pelbagai bidang kuasa. Maklumat disediakan oleh lebih 15 Pakar pematuhan perdagangan berpengalaman tahun. Termasuk logik klasifikasi HS, penggunaan Incoterms, penggunaan perjanjian perdagangan bebas dan pengurangan penalti. Digunakan semasa pelepasan kastam, klasifikasi tarif, pematuhan perdagangan, dokumen import/eksport, atau pengoptimuman duti."
+description_vi: "Chuyên môn biên soạn về chứng từ hải quan, phân loại thuế quan, thuế quan Tối ưu hóa, sàng lọc bên bị hạn chế và tuân thủ quy định Nhiều khu vực pháp lý. Được cung cấp bởi hơn 15 Chuyên gia tuân thủ thương mại năm kinh nghiệm. Bao gồm logic phân loại HS, áp dụng Incoterms, tận dụng hiệp định thương mại tự do và giảm nhẹ hình phạt. Sử dụng khi làm thủ tục hải quan, phân loại thuế quan, tuân thủ thương mại, chứng từ xuất nhập khẩu, hoặc tối ưu hóa thuế quan."
 license: Apache-2.0
 version: 1.0.0
 homepage: https://github.com/evos-ai/evos-capabilities

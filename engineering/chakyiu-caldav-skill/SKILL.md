@@ -1,6 +1,10 @@
 ---
 name: caldav
 description: 管理 CalDAV 日历和事件，特别支持 Radical 服务器。当用户想要创建、更新、删除或查询日历事件、管理日历或配置/管理 Radicale CalDAV 服务器时使用。
+description_en: "Manage CalDAV calendars and events, with special support for Radical servers. Used when the user wants to create, update, delete or query calendar events, manage the calendar or configure/manage the Radicale CalDAV server."
+description_ar: "إدارة تقويمات وأحداث CalDAV، مع دعم خاص للخوادم الراديكالية. يُستخدم عندما يريد المستخدم إنشاء أحداث التقويم أو تحديثها أو حذفها أو الاستعلام عنها، أو إدارة التقويم أو تكوين/إدارة خادم Radicale CalDAV."
+description_ms: "Urus kalendar dan acara CalDAV, dengan sokongan khas untuk pelayan Radical. Guna apabila pengguna ingin mencipta, mengemas kini, memadam atau menanyakan acara kalendar, mengurus kalendar atau mengkonfigurasi/mengurus pelayan Radicale CalDAV."
+description_vi: "Quản lý lịch và sự kiện CalDAV, đặc biệt hỗ trợ máy chủ Radical. Dùng khi người dùng muốn tạo, cập nhật, xóa hoặc truy vấn sự kiện lịch, quản lý lịch hoặc cấu hình/quản lý máy chủ Radicale CalDAV."
 homepage: https://github.com/python-caldav/caldav
 metadata:
   clawdbot:

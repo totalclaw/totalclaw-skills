@@ -1,6 +1,10 @@
 ---
 name: fellow-aiden
 description: 通过人工智能助手控制您的 Fellow Aiden 智能咖啡机。管理冲泡配置文件、查看冲泡器状态、创建和调整配方、添加共享冲泡链接以及管理冲泡时间表。
+description_en: "Control your Fellow Aiden smart coffee machine with an AI assistant. Manage brew profiles, view brewer status, create and adjust recipes, add shared brew links, and manage brew schedules."
+description_ar: "تحكم في ماكينة القهوة الذكية Fellow Aiden باستخدام مساعد الذكاء الاصطناعي. إدارة ملفات تعريف المشروب، وعرض حالة صانع الجعة، وإنشاء الوصفات وضبطها، وإضافة روابط المشروب المشتركة، وإدارة جداول المشروب."
+description_ms: "Kawal mesin kopi pintar Fellow Aiden anda melalui pembantu AI. Urus profil bancuhan, lihat status pembancuh, cipta dan laraskan resipi, tambah pautan bancuhan kongsi dan urus jadual bancuhan."
+description_vi: "Điều khiển máy pha cà phê thông minh Fellow Aiden của bạn bằng trợ lý AI. Quản lý hồ sơ pha, xem trạng thái máy pha, tạo và điều chỉnh công thức, thêm liên kết pha chia sẻ và quản lý lịch pha."
 version: 1.0.0
 metadata:
   openclaw:

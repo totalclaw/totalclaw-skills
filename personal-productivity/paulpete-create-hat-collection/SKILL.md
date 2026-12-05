@@ -1,6 +1,10 @@
 ---
 name: create-hat-collection
 description: 通过引导对话生成新的拉尔夫帽子收藏预设。提出澄清问题，根据架构约束进行验证，并输出可用于生产的 YAML 文件。
+description_en: "Generate new Ralph Hat Collection presets by booting Chat. Ask clarifying questions, validate against architectural constraints, and output production-ready YAML files."
+description_ar: "قم بإنشاء إعدادات مسبقة جديدة لمجموعة Ralph Hat عن طريق تشغيل المحادثة. اطرح أسئلة توضيحية، وتحقق من صحة القيود المعمارية، وأخرج ملفات YAML الجاهزة للإنتاج."
+description_ms: "Hasilkan preset koleksi topi Ralph baharu melalui Sembang berpandu. Tanya soalan penjelasan, sahkan terhadap kekangan seni bina dan output fail YAML sedia produksi."
+description_vi: "Tạo preset bộ sưu tập mũ Ralph mới thông qua Trò chuyện hướng dẫn. Đặt câu hỏi làm rõ, xác thực theo ràng buộc kiến trúc và xuất tệp YAML sẵn sàng cho sản xuất."
 
 ---
 

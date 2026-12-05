@@ -2,6 +2,10 @@
 name: adaptive-testing
 description: |
   使用项目响应理论 (IRT) 设计和实现自适应测试系统。在处理计算机自适应测试 (CAT)、心理测量评估、能力估计、问题校准、测试设计或 IRT 模型 (1PL/2PL/3PL) 时使用。涵盖 K-12、认证、分班和诊断评估的测试算法、停止规则、项目选择策略和实际实施模式。
+description_en: "Design and implement adaptive testing systems using item response theory (IRT). Use when working on computer adaptive testing (CAT), psychometric assessment, ability estimation, item calibration, test design, or IRT models (1PL/2PL/3PL). Covers test algorithms, stopping rules, item selection strategies, and practical implementation patterns for K-12, certification, placement, and diagnostic assessments."
+description_ar: "صمّم ونفّذ أنظمة اختبار تكيفية باستخدام نظرية استجابة العنصر (IRT). استخدمها عند التعامل مع الاختبار التكيفي المحوسب (CAT)، أو التقييمات السيكومترية، أو تقدير القدرة، أو معايرة العناصر، أو تصميم الاختبارات، أو نماذج IRT (1PL/2PL/3PL). تغطي خوارزميات الاختبار، وقواعد الإيقاف، واستراتيجيات اختيار العناصر، وأنماط التنفيذ العملية لتقييمات K-12، والشهادات، والتنسيب، والتقييم التشخيصي."
+description_ms: "Reka bentuk dan laksanakan sistem ujian adaptif menggunakan teori respons item (IRT). Gunakan semasa mengendalikan ujian adaptif komputer (CAT), penilaian psikometrik, anggaran keupayaan, penentukuran item, reka bentuk ujian atau model IRT (1PL/2PL/3PL). Meliputi algoritma ujian, peraturan berhenti, strategi pemilihan item dan corak pelaksanaan praktikal untuk K-12, pensijilan, penempatan dan penilaian diagnostik."
+description_vi: "Thiết kế và triển khai hệ thống kiểm tra thích ứng bằng lý thuyết ứng đáp câu hỏi (IRT). Dùng khi xử lý kiểm tra thích ứng máy tính (CAT), đánh giá tâm trắc, ước lượng năng lực, hiệu chuẩn câu hỏi, thiết kế kiểm tra hoặc mô hình IRT (1PL/2PL/3PL). Bao gồm thuật toán kiểm tra, quy tắc dừng, chiến lược chọn câu hỏi và mẫu triển khai thực tế cho K-12, chứng nhận, phân loại và đánh giá chẩn đoán."
 
 ---
 

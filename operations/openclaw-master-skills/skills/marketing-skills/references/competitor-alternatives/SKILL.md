@@ -1,6 +1,11 @@
 ---
 name: competitor-alternatives
 description: "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,' 'comparison page,' '[Product] vs [Product],' '[Product] alternative,' or 'competitive landing pages.' Covers four formats: singular alternative, plural alternatives, you vs competitor, and competitor vs competitor. Emphasizes deep research, modular content architecture, and varied section types beyond feature tables."
+description_zh: "当用户想为 SEO 和销售赋能创建竞品对比页或替代方案页时使用。当用户提到“替代方案页”“对比页”“竞品对比”“比较页”“[产品] vs [产品]”“[产品] 替代方案”或“竞争性落地页”时也使用。涵盖四种格式：单数替代方案、复数替代方案、你与竞品对比、竞品与竞品对比。强调深度研究、模块化内容架构，以及超越功能表格的多样化区块类型。"
+description_ar: >-
+  عندما يرغب المستخدم في إنشاء صفحات مقارنة بالمنافسين أو صفحات بدائل لأغراض تحسين محركات البحث وتمكين المبيعات. استخدمه أيضاً عندما يذكر المستخدم "صفحة بديل" أو "صفحة مقابل" أو "مقارنة بالمنافسين" أو "صفحة مقارنة" أو "[منتج] مقابل [منتج]" أو "بديل [منتج]" أو "صفحات هبوط تنافسية". يغطي أربعة أشكال: بديل مفرد، وبدائل متعددة، وأنت مقابل منافس، ومنافس مقابل منافس. يركّز على البحث المعمّق وهندسة محتوى معيارية وأنواع أقسام متنوعة تتجاوز جداول الميزات.
+description_ms: "Apabila pengguna ingin mencipta halaman perbandingan pesaing atau halaman alternatif untuk SEO dan pengupayaan jualan. Juga digunakan apabila pengguna menyebut 'halaman alternatif,' 'halaman vs,' 'perbandingan pesaing,' 'halaman perbandingan,' '[Produk] vs [Produk],' '[Produk] alternatif,' atau 'halaman pendaratan berdaya saing.' Merangkumi empat format: alternatif tunggal, alternatif jamak, anda vs pesaing, dan pesaing vs pesaing. Menekankan penyelidikan mendalam, seni bina kandungan modular, dan pelbagai jenis bahagian melebihi jadual ciri."
+description_vi: "Khi người dùng muốn tạo trang so sánh đối thủ hoặc trang thay thế cho SEO và hỗ trợ bán hàng. Cũng dùng khi người dùng nhắc đến 'trang thay thế', 'trang so sánh', 'so sánh đối thủ', 'trang so sánh', '[Sản phẩm] so với [Sản phẩm]', '[Sản phẩm] thay thế' hoặc 'trang đích cạnh tranh'. Bao gồm bốn định dạng: thay thế số ít, thay thế số nhiều, bạn so với đối thủ và đối thủ so với đối thủ. Nhấn mạnh nghiên cứu sâu, kiến trúc nội dung mô-đun và các loại phần đa dạng ngoài bảng tính năng."
 ---
 
 # Competitor & Alternative Pages

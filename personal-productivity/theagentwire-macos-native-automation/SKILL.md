@@ -1,6 +1,10 @@
 ---
 name: macos-native-automation
 description: 通过 CGEvent + AppleScript 在 macOS 上实现硬件级鼠标、键盘和对话框自动化。当 CDP 和 JS .click() 失败时。零依赖。
+description_en: "Hardware-level mouse, keyboard and Chat box automation on macOS via CGEvent + AppleScript. When CDP and JS .click() fails. Zero dependencies."
+description_ar: "الماوس ولوحة المفاتيح وأتمتة صندوق المحادثة على مستوى الأجهزة على macOS عبر CGEvent + AppleScript. عندما يفشل CDP وJS .click(). التبعيات صفر."
+description_ms: "Automasi tetikus, papan kekunci dan kotak Sembang peringkat perkakasan pada macOS melalui CGEvent + AppleScript. Apabila CDP dan JS .click() gagal. Sifar kebergantungan."
+description_vi: "Tự động hóa chuột, bàn phím và Trò chuyện ở cấp phần cứng trên macOS thông qua CGEvent + AppleScript. Khi CDP và JS .click() thất bại. Không phụ thuộc."
 homepage: https://theagentwire.ai
 metadata: { "openclaw": { "emoji": "🖱️" } }
 ---

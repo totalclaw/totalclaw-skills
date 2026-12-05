@@ -4,6 +4,10 @@ description: |
   全面的 Aruba Instant AP (IAP) 配置管理，具有自动基线捕获功能， 
   回滚支持和健康监控。支持设备发现、配置快照、
   通过交互式配置模式进行 SSID 管理和安全配置更改。
+description_en: "Comprehensive Aruba Instant AP (IAP) configuration management with automatic baseline capture, rollback support, and health monitoring. Supports device discovery, configuration snapshots, SSID management, and security configuration changes via interactive configuration modes."
+description_ar: "إدارة تكوين شاملة لنقاط الوصول الفورية Aruba (IAP) مع التقاط أساس تلقائي، ودعم التراجع، ومراقبة الصحة. تدعم اكتشاف الأجهزة، ولقطات التكوين، وإدارة SSID عبر أنماط تكوين تفاعلية، وتغييرات تكوين الأمان."
+description_ms: "Pengurusan konfigurasi Aruba Instant AP (IAP) yang menyeluruh, dengan keupayaan tangkapan garis dasar automatik, sokongan rollback dan pemantauan kesihatan. Menyokong penemuan peranti, syot kilat konfigurasi, pengurusan SSID melalui mod konfigurasi interaktif dan perubahan konfigurasi keselamatan."
+description_vi: "Quản lý cấu hình Aruba Instant AP (IAP) toàn diện, có tính năng tự động chụp đường cơ sở, hỗ trợ khôi phục và giám sát tình trạng. Hỗ trợ phát hiện thiết bị, ảnh chụp cấu hình, quản lý SSID và thay đổi cấu hình bảo mật thông qua chế độ cấu hình tương tác."
 homepage: https://www.arubanetworks.com
 ---
 

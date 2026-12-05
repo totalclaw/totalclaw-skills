@@ -1,6 +1,10 @@
 ---
 name: qr-generator
 description: 从文本或 URL 生成 QR 码以供移动扫描。
+description_en: "Generate QR codes from text or URL for mobile scanning."
+description_ar: "قم بإنشاء رموز QR من النص أو URL للمسح الضوئي عبر الهاتف المحمول."
+description_ms: "Jana kod QR daripada teks atau URL untuk imbasan mudah alih."
+description_vi: "Tạo mã QR từ văn bản hoặc URL để quét bằng di động."
 
 ---
 

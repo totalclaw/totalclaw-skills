@@ -1,6 +1,14 @@
 ---
 name: checkmate
 description: 强制完成任务：将您的目标转变为通过/失败标准，运行工作人员，判断输出，反馈缺少的内容，然后循环直到每个标准都通过。在真正完成之前，任何东西都不会发货。触发器：“将死：任务”
+description_en: >-
+  Force completion: Turn your goals into pass/fail criteria, run workers, judge the output, feed back what's missing, and loop until every criterion is passed. Nothing is shipped until it's actually finished. Trigger: "Checkmate: Mission"
+description_ar: >-
+  فرض الإكمال: حوّل أهدافك إلى معايير نجاح/فشل، وقم بتشغيل العمال، وحكم على المخرجات، وأبلغ عن ما هو مفقود، واستمر في التكرار حتى يتم تجاوز كل معيار. لا يتم شحن أي شيء حتى يتم الانتهاء منه فعليًا. الزناد: "كش ملك: المهمة"
+description_ms: >-
+  Selesaikan tugas secara paksa: tukar matlamat anda kepada kriteria lulus/gagal, jalankan pekerja, nilai output, maklum balas perkara yang kurang, kemudian gelung sehingga setiap kriteria lulus. Tiada apa-apa akan dihantar sebelum benar-benar selesai. Pencetus: "Sekak mat: tugas"
+description_vi: >-
+  Bắt buộc hoàn thành tác vụ: chuyển mục tiêu của bạn thành tiêu chí đạt/không đạt, chạy worker, đánh giá đầu ra, phản hồi những gì còn thiếu, rồi lặp cho đến khi mọi tiêu chí đều đạt. Không có gì được giao trước khi thực sự hoàn thành. Kích hoạt: "Chiếu tướng: tác vụ"
 requires:
   cli:
     - openclaw  # platform CLI: sessions.list, agent spawn, message send

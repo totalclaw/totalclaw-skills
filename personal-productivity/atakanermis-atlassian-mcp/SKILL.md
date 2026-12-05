@@ -2,6 +2,10 @@
 name: mcp-atlassian
 description: |
   在 Docker 中运行模型上下文协议 (MCP) Atlassian 服务器，从而实现与 Jira、Confluence 和其他 Atlassian 产品的集成。当您需要查询 Jira 问题、搜索 Confluence 或以编程方式与 Atlassian 服务交互时使用。需要 Docker 和有效的 Jira API 凭据。
+description_en: "Run the Model Context Protocol (MCP) Atlassian server in Docker, enabling integration with Jira, Confluence, and other Atlassian products. Use when you need to query Jira issues, search Confluence, or interact with Atlassian services programmatically. Requires Docker and valid Jira API credentials."
+description_ar: "شغّل خادم Atlassian لبروتوكول سياق النموذج (MCP) في Docker، مما يتيح التكامل مع Jira وConfluence ومنتجات Atlassian الأخرى. استخدمه عندما تحتاج للاستعلام عن مشكلات Jira، أو البحث في Confluence، أو التفاعل برمجيًا مع خدمات Atlassian. يتطلب Docker وبيانات اعتماد Jira API صالحة."
+description_ms: "Jalankan pelayan Model Context Protocol (MCP) Atlassian dalam Docker, membolehkan integrasi dengan Jira, Confluence dan produk Atlassian lain. Gunakan apabila anda perlu membuat pertanyaan isu Jira, mencari Confluence atau berinteraksi dengan perkhidmatan Atlassian secara pengaturcaraan. Memerlukan Docker dan kelayakan Jira API yang sah."
+description_vi: "Chạy máy chủ Atlassian Model Context Protocol (MCP) trong Docker, cho phép tích hợp với Jira, Confluence và các sản phẩm Atlassian khác. Dùng khi bạn cần truy vấn vấn đề Jira, tìm kiếm Confluence hoặc tương tác với dịch vụ Atlassian theo lập trình. Cần Docker và thông tin đăng nhập Jira API hợp lệ."
 
 ---
 

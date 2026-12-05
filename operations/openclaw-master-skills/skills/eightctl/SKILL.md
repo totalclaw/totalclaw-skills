@@ -1,6 +1,10 @@
 ---
 name: eightctl
 description: Control Eight Sleep pods (status, temperature, alarms, schedules).
+description_zh: "控制 Eight Sleep 床垫（状态、温度、闹钟、日程）。"
+description_ar: "التحكم في أسرّة Eight Sleep (الحالة ودرجة الحرارة والمنبهات والجداول)."
+description_ms: "Kawal pod Eight Sleep (status, suhu, penggera, jadual)."
+description_vi: "Điều khiển pod Eight Sleep (trạng thái, nhiệt độ, báo thức, lịch trình)."
 homepage: https://eightctl.sh
 metadata: {"clawdbot":{"emoji":"🎛️","requires":{"bins":["eightctl"]},"install":[{"id":"go","kind":"go","module":"github.com/steipete/eightctl/cmd/eightctl@latest","bins":["eightctl"],"label":"Install eightctl (go)"}]}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: docker-essentials
 description: 用于容器管理、映像操作和调试的基本 Docker 命令和工作流程。
+description_en: "Basic Docker commands and Workflow programs for container management, image manipulation, and debugging."
+description_ar: "أوامر Docker الأساسية وبرامج سير العمل لإدارة الحاويات ومعالجة الصور وتصحيح الأخطاء."
+description_ms: "Arahan Docker penting dan Aliran Kerja untuk pengurusan kontena, operasi imej dan penyahpepijatan."
+description_vi: "Lệnh Docker thiết yếu và quy trình Quy trình cho quản lý container, thao tác hình ảnh và gỡ lỗi."
 homepage: https://docs.docker.com/
 metadata: {"clawdbot":{"emoji":"🐳","requires":{"bins":["docker"]}}}
 ---

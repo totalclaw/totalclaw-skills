@@ -2,6 +2,10 @@
 name: game-engine
 description: |
   使用 HTML5、Canvas、WebGL 和 JavaScript 构建基于 Web 的游戏引擎和游戏的专业技能。当要求创建游戏、构建游戏引擎、实现游戏物理、处理碰撞检测、设置游戏循环、管理精灵、添加游戏控件或使用 2D/3D 渲染时使用。涵盖平台游戏、突破式游戏、迷宫游戏、图块地图、音频、通过 WebRTC 进行多人游戏以及发布游戏的技术。
+description_en: "Expert skill for building web-based game engines and games using HTML5, Canvas, WebGL, and JavaScript. Use when asked to create games, build game engines, implement game physics, handle collision detection, set up game loops, manage sprites, add game controls, or use 2D/3D rendering. Covers techniques for platformers, breakout-style games, maze games, tilemaps, audio, multiplayer via WebRTC, and publishing games."
+description_ar: "مهارة متخصصة في بناء محركات ألعاب وألعاب قائمة على الويب باستخدام HTML5 وCanvas وWebGL وJavaScript. تُستخدم عند طلب إنشاء لعبة أو بناء محرك لعبة أو تنفيذ فيزياء اللعبة أو معالجة اكتشاف التصادم أو إعداد حلقة اللعبة أو إدارة الرسوم المتحركة أو إضافة عناصر تحكم اللعبة أو استخدام العرض ثنائي/ثلاثي الأبعاد. تغطي تقنيات ألعاب المنصات وألعاب الاختراق وألعاب المتاهة وخرائط البلاط والصوت واللعب الجماعي عبر WebRTC ونشر الألعاب."
+description_ms: "Enjin dan Kemahiran profesional untuk membina permainan berasaskan web menggunakan HTML5, Canvas, WebGL dan JavaScript. Gunakan apabila diminta mencipta permainan, membina Enjin permainan, melaksanakan fizik permainan, mengendalikan pengesanan perlanggaran, Tetapan gelung permainan, mengurus sprite, menambah kawalan permainan atau menggunakan rendering 2D/3D. Merangkumi platformer, permainan gaya Breakout, permainan labirin, peta jubin, audio, multipemain melalui WebRTC dan teknik penerbitan permainan."
+description_vi: "Hướng dẫn và chuyên môn về phát triển game dựa trên web bằng HTML5, Canvas, WebGL và JavaScript. Sử dụng khi được yêu cầu tạo game, xây dựng Công cụ game, triển khai vật lý game, xử lý phát hiện va chạm, Cài đặt vòng lặp game, quản lý sprite, thêm điều khiển game hoặc dùng kết xuất 2D/3D. Bao gồm kỹ thuật cho game nền tảng, game kiểu Breakout, game mê cung, bản đồ tile, âm thanh, nhiều người chơi qua WebRTC và phát hành game."
 
 ---
 

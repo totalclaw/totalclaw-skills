@@ -1,6 +1,10 @@
 ---
 name: openalexandria
 description: 查询工件并将其提交到 OpenAlexandria 联合知识协议（默认为参考节点）。
+description_en: "Query and submit artifacts to the OpenAlexandria federated knowledge protocol (default is the reference node)."
+description_ar: "الاستعلام عن العناصر وإرسالها إلى بروتوكول المعرفة الموحد OpenAlexandria (العقدة الافتراضية هي العقدة المرجعية)."
+description_ms: "Cari artifak dan serahkannya kepada protokol pengetahuan bersekutu OpenAlexandria (lalai kepada nod rujukan)."
+description_vi: "Truy vấn tác phẩm và gửi nó đến giao thức tri thức liên hợp OpenAlexandria (mặc định là nút tham chiếu)."
 metadata: {"openclaw":{"requires":{"bins":["python3"]}},"clawdbot":{"emoji":"📚"}}
 ---
 

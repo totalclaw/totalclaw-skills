@@ -2,6 +2,10 @@
 name: elite-tools
 description: |
   Elite CLI 工具可通过优化令牌使用来实现高效的 shell 操作。在执行 shell 命令、遍历目录或操作文件时使用，以最大限度地减少令牌消耗并防止正则表达式转义错误。涵盖 fdfind、batcat、sd、sg/ast-grep、jc、gron、yq、difft、tealdeer 和 html2text。
+description_en: "Elite CLI tool for efficient shell operations through optimized token usage. Use when executing shell commands, traversing directories, or manipulating files to minimize token consumption and prevent regex escaping errors. Covers fdfind, batcat, sd, sg/ast-grep, jc, gron, yq, difft, tealdeer, and html2text."
+description_ar: "أداة CLI النخبوية تتيح عمليات shell فعّالة عبر تحسين استخدام الرموز. استخدمها عند تنفيذ أوامر shell أو التنقل في الأدلة أو معالجة الملفات لتقليل استهلاك الرموز إلى الحد الأدنى ومنع أخطاء تهريب التعبيرات النمطية. تشمل fdfind وbatcat وsd وsg/ast-grep وjc وgron وyq وdifft وtealdeer وhtml2text."
+description_ms: "Alat Elite CLI membolehkan operasi shell yang cekap melalui pengoptimuman penggunaan token. Gunakan semasa melaksanakan arahan shell, merentasi direktori atau memanipulasi fail untuk meminimumkan penggunaan token dan mengelakkan ralat melarikan diri ungkapan nalar. Merangkumi fdfind, batcat, sd, sg/ast-grep, jc, gron, yq, difft, tealdeer dan html2text."
+description_vi: "Công cụ Elite CLI cho phép thao tác shell hiệu quả bằng cách tối ưu hóa việc sử dụng token. Sử dụng khi thực thi lệnh shell, duyệt thư mục hoặc thao tác tệp để giảm thiểu tiêu thụ token và ngăn lỗi thoát biểu thức chính quy. Bao gồm fdfind, batcat, sd, sg/ast-grep, jc, gron, yq, difft, tealdeer và html2text."
 version: 0.0.1
 ---
 

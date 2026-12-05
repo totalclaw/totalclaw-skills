@@ -3,6 +3,10 @@ id: nlp-toolkit
 version: 1.0.0
 name: NLP Toolkit
 description: 具有困惑度评分、突发性分析和熵计算的高级 NLP
+description_en: "Advanced NLP with perplexity scoring, burstiness analysis, and entropy calculations"
+description_ar: "البرمجة اللغوية العصبية المتقدمة مع تسجيل الحيرة، وتحليل الانفجار، وحسابات الإنتروبيا"
+description_ms: "NLP lanjutan dengan penilaian kekeliruan, analisis ledakan dan pengiraan entropi"
+description_vi: "NLP nâng cao với chấm điểm độ hỗn loạn, phân tích đột biến và tính toán entropy"
 author: NeoClaw Team
 category: detection
 tags:

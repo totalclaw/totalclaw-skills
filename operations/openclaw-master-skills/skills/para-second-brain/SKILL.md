@@ -2,6 +2,10 @@
 name: para-second-brain
 version: 2.0.1
 description: Organize your agent's knowledge using PARA (Projects, Areas, Resources, Archive) — then make it ALL searchable. The symlink trick enables full semantic search across your entire knowledge base, not just MEMORY.md. Includes session transcript indexing and memory flush protocol. Your agent finally has a real second brain.
+description_zh: "使用 PARA（项目、领域、资源、归档）组织智能体的知识——然后让所有内容都可搜索。符号链接技巧可对整个知识库实现完整语义搜索，而不仅仅是 MEMORY.md。包含会话记录索引和记忆刷新协议。你的智能体终于拥有了真正的第二大脑。"
+description_ar: "نظّم معرفة وكيلك باستخدام PARA (المشاريع، والمجالات، والموارد، والأرشيف) — ثم اجعلها كلها قابلة للبحث. تتيح حيلة الرابط الرمزي بحثًا دلاليًا كاملًا عبر قاعدة معرفتك بأكملها، وليس فقط MEMORY.md. يشمل فهرسة نصوص الجلسات وبروتوكول تفريغ الذاكرة. أخيرًا أصبح لدى وكيلك دماغ ثانٍ حقيقي."
+description_ms: "Susun pengetahuan ejen anda menggunakan PARA (Projects, Areas, Resources, Archive) — kemudian jadikan semuanya boleh dicari. Trik symlink membolehkan carian semantik penuh merentas seluruh pangkalan pengetahuan anda, bukan hanya MEMORY.md. Termasuk pengindeksan transkrip sesi dan protokol flush memori. Ejen anda akhirnya mempunyai otak kedua yang sebenar."
+description_vi: "Tổ chức kiến thức của tác nhân bằng PARA (Dự án, Lĩnh vực, Tài nguyên, Lưu trữ) — rồi làm cho TẤT CẢ đều có thể tìm kiếm. Thủ thuật liên kết tượng trưng cho phép tìm kiếm ngữ nghĩa đầy đủ trên toàn bộ cơ sở kiến thức, không chỉ MEMORY.md. Bao gồm lập chỉ mục bản ghi phiên và giao thức xả bộ nhớ. Tác nhân cuối cùng có bộ não thứ hai thực sự."
 ---
 
 # PARA Second Brain

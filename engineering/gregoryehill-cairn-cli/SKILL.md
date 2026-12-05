@@ -1,6 +1,10 @@
 ---
 name: cairn
 description: 使用 Markdown 文件对 AI 代理进行项目管理。安装并使用 cairn CLI 来创建项目、管理任务、跟踪状态并通过 Markdown 文件的共享工作区协调人类与人工智能的协作。
+description_en: "Use Markdown files for project management of AI agents. Install and use cairn CLI to create projects, manage tasks, track status, and coordinate human-AI collaboration through the sharing of Markdown files Workspace."
+description_ar: "استخدم ملفات Markdown لإدارة مشروع وكلاء الذكاء الاصطناعي. قم بتثبيت واستخدام cairn CLI لإنشاء المشاريع وإدارة المهام وتتبع الحالة وتنسيق التعاون بين الإنسان والذكاء الاصطناعي من خلال مشاركة ملفات Markdown مساحة العمل."
+description_ms: "Pengurusan projek untuk ejen AI menggunakan fail Markdown. Pasang dan gunakan cairn CLI untuk mencipta projek, mengurus tugas, menjejak status dan menyelaraskan kerjasama manusia-AI melalui Ruang Kerja fail Markdown."
+description_vi: "Quản lý dự án cho tác nhân AI bằng tệp Markdown. Cài đặt và sử dụng cairn CLI để tạo dự án, quản lý tác vụ, theo dõi trạng thái và điều phối cộng tác giữa con người và AI thông qua Không gian làm việc chia sẻ của tệp Markdown."
 
 ---
 

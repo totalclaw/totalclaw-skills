@@ -1,6 +1,14 @@
 ---
 name: kokoro-tts
 description: 使用本地 Kokoro TTS 引擎从文本生成语音音频。当用户要求“说”某事、请求语音消息或希望将文本转换为语音时使用。
+description_en: >-
+  Generate speech audio from text using native Kokoro TTS Engine. Used when the user asks to "say" something, requests a voice message, or wants to convert text to speech.
+description_ar: >-
+  قم بإنشاء صوت الكلام من النص باستخدام محرك Kokoro TTS المحلي. يُستخدم عندما يطلب المستخدم "قول" شيء ما، أو يطلب رسالة صوتية، أو يريد تحويل النص إلى كلام.
+description_ms: >-
+  Gunakan Enjin Kokoro TTS tempatan untuk menjana audio pertuturan daripada teks. Digunakan apabila pengguna meminta untuk "sebut" sesuatu, meminta mesej suara atau ingin menukar teks kepada pertuturan.
+description_vi: >-
+  Sử dụng Công cụ Kokoro TTS cục bộ để tạo âm thanh giọng nói từ văn bản. Dùng khi người dùng yêu cầu "nói" điều gì đó, yêu cầu tin nhắn thoại hoặc muốn chuyển văn bản thành giọng nói.
 
 ---
 

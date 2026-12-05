@@ -2,6 +2,10 @@
 name: seedance-story-orchestrator
 description: |
   使用 Seedream 图像生成、Seedance 多镜头渲染、基于检查点的确认/恢复和可选的 FFmpeg 连接，通过严格的阶段控制工作流程（大纲 → Episode_plan → Storyboard → Storyboard_images → 渲染）来编排从脚本到最终视频的制作。将 txt/json/staged 工件转换为故事板视频和最终合并的 mp4 时使用。
+description_en: "Orchestrate script-to-final-video production through a strict stage-gated workflow (outline → Episode_plan → Storyboard → Storyboard_images → render) using Seedream image generation, Seedance multi-shot rendering, checkpoint-based confirm/resume, and optional FFmpeg concatenation. Use when converting txt/json/staged artifacts into storyboard videos and a final merged mp4."
+description_ar: "نسّق الإنتاج من النص إلى الفيديو النهائي عبر سير عمل صارم بمراحل (مخطط → Episode_plan → Storyboard → Storyboard_images → العرض) باستخدام توليد صور Seedream، والعرض متعدد اللقطات Seedance، والتأكيد/الاستئناف القائم على نقاط التحقق، وربط FFmpeg الاختياري. استخدمه عند تحويل مخرجات txt/json/staged إلى فيديوهات storyboard وملف mp4 نهائي مدمج."
+description_ms: "Orchestrate penghasilan daripada skrip hingga video akhir melalui kawalan fasa yang ketat Aliran Kerja (outline → Episode_plan → Storyboard → Storyboard_images → render) menggunakan penjanaan imej Seedream, render berbilang tangkapan Seedance, pengesahan/pemulihan berasaskan checkpoint dan sambungan FFmpeg pilihan. Digunakan semasa menukar artifak txt/json/staged kepada video papan cerita dan mp4 gabungan akhir."
+description_vi: "Điều phối quy trình sản xuất từ kịch bản đến video cuối cùng thông qua quy trình kiểm soát giai đoạn nghiêm ngặt (phác thảo → Episode_plan → Storyboard → Storyboard_images → kết xuất), sử dụng tạo hình ảnh Seedream, kết xuất đa cảnh Seedance, xác nhận/khôi phục dựa trên điểm kiểm tra và kết nối FFmpeg tùy chọn. Dùng khi chuyển đổi các tạo tác txt/json/staged thành video bảng phân cảnh và mp4 được hợp nhất cuối cùng."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: kefir-batch-manager
 description: 全面的克菲尔批次管理系统，具有周期跟踪、智能提醒、谷物健康监控和配方管理功能。在管理开菲尔发酵周期、跟踪谷物健康状况、计算比率、安排提醒或维护发酵记录时使用。
+description_en: "Comprehensive kefir batch management system with cycle tracking, smart reminders, grain health monitoring and recipe management. Use when managing your kefir fermentation cycle, tracking grain health, calculating ratios, scheduling reminders, or maintaining fermentation records."
+description_ar: "نظام شامل لإدارة دفعة الكفير مع تتبع الدورة والتذكيرات الذكية ومراقبة صحة الحبوب وإدارة الوصفات. استخدمه عند إدارة دورة تخمير الكفير، أو تتبع صحة الحبوب، أو حساب النسب، أو جدولة التذكيرات، أو الاحتفاظ بسجلات التخمير."
+description_ms: "Sistem pengurusan kelompok kefir menyeluruh, dengan penjejakan kitaran, peringatan pintar, pemantauan kesihatan bijirin dan ciri pengurusan resipi. Digunakan semasa mengurus kitaran penapaian kefir, menjejak kesihatan bijirin, mengira nisbah, menjadualkan peringatan atau menyelenggara rekod penapaian."
+description_vi: "Hệ thống quản lý mẻ kefir toàn diện, với tính năng theo dõi chu kỳ, nhắc nhở thông minh, giám sát sức khỏe hạt giống và quản lý công thức. Sử dụng khi quản lý chu kỳ lên men kefir, theo dõi sức khỏe hạt giống, tính tỷ lệ, lên lịch nhắc nhở hoặc lưu giữ hồ sơ lên men."
 
 ---
 

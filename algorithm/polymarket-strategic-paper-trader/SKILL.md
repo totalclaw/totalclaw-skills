@@ -1,6 +1,10 @@
 ---
 name: polymarket-strategic-paper-trader
 description: 利用由 PredictScope 提供支持的 AI 交易 Polymarket 预测市场。任意初始金额纸币，多种自定义策略，可控安全交易规则边界，真实订单簿，真实滑点，零风险。云托管，无需本地安装，只需带上您的 API 密钥即可。
+description_en: "Trade Polymarket prediction markets with AI powered by PredictScope. Any initial amount of banknotes, multiple custom strategies, controllable safe trading rule boundaries, real order book, real slippage, zero risk. Cloud hosting, no local installation required, just bring your API key."
+description_ar: "تداول أسواق تنبؤات Polymarket باستخدام الذكاء الاصطناعي المدعوم من PredictScope. أي مبلغ أولي من الأوراق النقدية، واستراتيجيات مخصصة متعددة، وحدود قواعد تداول آمنة يمكن التحكم فيها، ودفتر أوامر حقيقي، وانزلاق حقيقي، ومخاطر صفر. الاستضافة السحابية، لا يلزم التثبيت المحلي، فقط أحضر مفتاح API الخاص بك."
+description_ms: "Dagangkan pasaran ramalan Polymarket dengan AI yang dikuasakan oleh PredictScope. Wang kertas jumlah permulaan sewenang-wenangnya, pelbagai strategi tersuai, sempadan peraturan dagangan selamat yang boleh dikawal, buku pesanan sebenar, gelinciran sebenar, sifar risiko. Pengehosan awan, tiada pemasangan setempat diperlukan, hanya bawa kunci API anda."
+description_vi: "Giao dịch thị trường dự đoán Polymarket bằng AI do PredictScope cung cấp. Số tiền giấy tùy ý ban đầu, nhiều chiến lược tùy chỉnh, ranh giới quy tắc giao dịch an toàn có kiểm soát, sổ lệnh thực, trượt giá thực, không rủi ro. Lưu trữ trên đám mây, không cần cài đặt cục bộ, chỉ cần mang theo khóa API của bạn."
 version: 1.2.0
 metadata:
   clawdbot:

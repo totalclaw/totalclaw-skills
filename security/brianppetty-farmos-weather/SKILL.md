@@ -1,6 +1,10 @@
 ---
 name: farmos-weather
 description: 通过农学模块查询农田的天气数据和预报。
+description_en: "Query farmland weather data and forecasts through the agronomy module."
+description_ar: "الاستعلام عن بيانات الطقس في الأراضي الزراعية والتنبؤات من خلال وحدة الهندسة الزراعية."
+description_ms: "Query data cuaca dan ramalan untuk ladang melalui modul agronomi."
+description_vi: "Truy vấn dữ liệu thời tiết và dự báo của ruộng đất thông qua mô-đun nông học."
 tags: [farming, weather, forecast]
 ---
 

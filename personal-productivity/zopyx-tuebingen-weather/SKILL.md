@@ -1,6 +1,10 @@
 ---
 name: tuebingen-weather
 description: "使用 open-meteo.com 发送蒂宾根每日 08:00 天气预报。当 Master 需要本地存储并通过 Telegram 转发的自动摘要（当前状况 + 今天的最高/最低价 + 降雨机会）时使用。"
+description_en: "Send Tübingen daily 08:00 weather forecast with open-meteo.com. Used when the Master requires an automatic summary (current conditions + today's high/low + rain chance) stored locally and forwarded via Telegram."
+description_ar: "أرسل توقعات الطقس إلى توبنجن يوميًا في الساعة 08:00 عبر open-meteo.com. يُستخدم عندما يتطلب برنامج Master ملخصًا تلقائيًا (الظروف الحالية + أعلى/أدنى مستوى اليوم + فرصة هطول الأمطار) يتم تخزينه محليًا وإرساله عبر Telegram."
+description_ms: "Gunakan open-meteo.com untuk menghantar ramalan cuaca harian Tübingen pada 08:00. Gunakan apabila Master memerlukan ringkasan automatik yang disimpan secara setempat dan dimajukan melalui Telegram (keadaan semasa + suhu maks/min hari ini + peluang hujan)."
+description_vi: "Gửi dự báo thời tiết hàng ngày lúc 08:00 cho Tübingen bằng open-meteo.com. Sử dụng khi Master cần bản tóm tắt tự động (tình trạng hiện tại + nhiệt độ cao/thấp hôm nay + khả năng mưa) được lưu cục bộ và chuyển tiếp qua Telegram."
 
 ---
 

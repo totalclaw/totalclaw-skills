@@ -1,6 +1,10 @@
 ---
 name: website-monitor
 description: 轻量级网站正常运行时间监视器。检查 URL 是否已启动、测量响应时间、通过哈希检测内容更改并验证预期内容。零依赖。
+description_en: "Lightweight website uptime monitor. Checks if URL is started, measures response time, detects content changes via hashes, and verifies expected content. Zero dependencies."
+description_ar: "مراقبة وقت تشغيل موقع الويب خفيف الوزن. يتحقق من بدء تشغيل URL، ويقيس وقت الاستجابة، ويكتشف تغييرات المحتوى عبر التجزئة، ويتحقق من المحتوى المتوقع. التبعيات صفر."
+description_ms: "Pemantau masa operasi laman web ringan. Semak sama ada URL beroperasi, ukur masa tindak balas, kesan perubahan kandungan melalui cincangan dan sahkan kandungan yang dijangka. Sifar kebergantungan."
+description_vi: "Trình giám sát thời gian hoạt động trang web nhẹ. Kiểm tra URL có hoạt động không, đo thời gian phản hồi, phát hiện thay đổi nội dung qua hàm băm và xác minh nội dung mong đợi. Không phụ thuộc."
 triggers:
   - check website
   - is site up

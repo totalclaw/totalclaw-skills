@@ -2,6 +2,10 @@
 name: fivem
 description: |
   适用于 QBCore、ESX 和 QBox 的 FiveM RP 服务器工程。用于框架级脚本编写、fxmanifest.lua/config.lua 验证、资源调试、依赖项编排、MLO/流修复、性能优化（客户端/服务器）、工件/游戏构建兼容性、库存/作业/帮派系统以及 SFTP 的 SSH 密钥生成。
+description_en: "FiveM RP server engineering for QBCore, ESX, and QBox. Used for framework-level scripting, fxmanifest.lua/config.lua validation, resource debugging, dependency orchestration, MLO/stream fixes, performance optimization (client/server), artifact/game build compatibility, inventory/job/gang systems, and SSH key generation for SFTP."
+description_ar: "هندسة خوادم FiveM RP لـ QBCore وESX وQBox. يُستخدم لكتابة سكريبتات على مستوى الإطار، والتحقق من fxmanifest.lua/config.lua، وتصحيح الموارد، وتنسيق التبعيات، وإصلاح MLO/التدفق، وتحسين الأداء (العميل/الخادم)، وتوافق البناء/اللعبة، وأنظمة المخزون/الوظائف/العصابات، وتوليد مفاتيح SSH لـ SFTP."
+description_ms: "Kejuruteraan pelayan FiveM RP untuk QBCore, ESX dan QBox. Untuk penulisan skrip peringkat rangka kerja, pengesahan fxmanifest.lua/config.lua, penyahpepijatan sumber, orkestrasi kebergantungan, pembaikan MLO/strim, pengoptimuman prestasi (klien/pelayan), keserasian artifak/binaan permainan, sistem inventori/pekerjaan/geng serta penjanaan kunci SSH untuk SFTP."
+description_vi: "Kỹ thuật máy chủ FiveM RP cho QBCore, ESX và QBox. Dùng để viết script cấp khung, xác thực fxmanifest.lua/config.lua, gỡ lỗi tài nguyên, điều phối phụ thuộc, sửa lỗi MLO/streaming, tối ưu hiệu suất (máy khách/máy chủ), tương thích bản dựng artifact/trò chơi, hệ thống kho/nghề/băng đảng và tạo khóa SSH cho SFTP."
 
 ---
 

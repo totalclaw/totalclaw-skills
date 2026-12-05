@@ -3,6 +3,14 @@ name: flight-tracker
 version: 1.0.0
 description: |
   实时跟踪航班的详细状态、登机口信息、延误和实时位置。当用户要求跟踪航班、检查航班状态、按航班号查找航班信息（例如，“跟踪 AA100”、“United 2402 的状态如何”、“检查我的航班 BA123”）或想要以类似于 Flighty 应用程序的格式化视图显示航班数据时使用。
+description_en: >-
+  Real-time tracking of detailed flight status, gate information, delays, and live location. Use when the user asks to track a flight, check flight status, look up flight info by flight number (e.g., "track AA100", "what's the status of United 2402", "check my flight BA123"), or wants flight data displayed in a formatted view similar to the Flighty app.
+description_ar: >-
+  تتبع تفصيلي لحالة الرحلات الجوية ومعلومات البوابات والتأخيرات والموقع الفوري. يُستخدم عندما يطلب المستخدم تتبع رحلة، أو التحقق من حالة رحلة، أو البحث عن معلومات رحلة برقم الرحلة (مثل "تتبع AA100"، "ما حالة United 2402"، "تحقق من رحلتي BA123")، أو يريد عرض بيانات الرحلة في عرض منسق مشابه لتطبيق Flighty.
+description_ms: >-
+  Jejak status terperinci penerbangan, maklumat pintu, kelewatan dan lokasi masa nyata. Digunakan apabila pengguna meminta untuk menjejak penerbangan, menyemak status penerbangan, mencari maklumat penerbangan mengikut nombor penerbangan (contohnya, "jejak AA100", "apakah status United 2402", "semak penerbangan saya BA123") atau ingin memaparkan data penerbangan dalam paparan berformat serupa dengan aplikasi Flighty.
+description_vi: >-
+  Theo dõi thời gian thực trạng thái chi tiết của chuyến bay, thông tin cổng, độ trễ và vị trí trực tiếp. Dùng khi người dùng yêu cầu theo dõi chuyến bay, kiểm tra trạng thái chuyến bay, tìm thông tin chuyến bay theo số hiệu (ví dụ: "theo dõi AA100", "trạng thái United 2402 thế nào", "kiểm tra chuyến bay BA123 của tôi") hoặc muốn hiển thị dữ liệu chuyến bay dưới dạng chế độ xem được định dạng tương tự ứng dụng Flighty.
 
 ---
 

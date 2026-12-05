@@ -1,6 +1,10 @@
 ---
 name: webapp-testing
 description: Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.
+description_zh: "使用 Playwright 与本地 Web 应用交互并进行测试的工具包。支持验证前端功能、调试 UI 行为、截取浏览器屏幕截图和查看浏览器日志。"
+description_ar: "مجموعة أدوات للتفاعل مع تطبيقات الويب المحلية واختبارها باستخدام Playwright. تدعم التحقق من وظائف الواجهة الأمامية وتصحيح سلوك واجهة المستخدم والتقاط لقطات شاشة المتصفح وعرض سجلات المتصفح."
+description_ms: "Kit alat untuk berinteraksi dengan dan menguji aplikasi web tempatan menggunakan Playwright. Menyokong pengesahan fungsi frontend, penyahpepijatan tingkah laku UI, tangkapan skrin pelayar dan paparan log pelayar."
+description_vi: "Bộ công cụ để tương tác và kiểm thử ứng dụng web cục bộ bằng Playwright. Hỗ trợ xác minh chức năng frontend, gỡ lỗi hành vi UI, chụp ảnh màn hình trình duyệt và xem nhật ký trình duyệt."
 license: Complete terms in LICENSE.txt
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: vn-market-news-monitor
 description: 追踪国内主要财经媒体对越南市场和行业的报道；当用户询问市场故事、行业热度和最常提及的越南股票时使用。
+description_en: "Track the coverage of the Vietnamese market and industry by major domestic financial media; used when users ask about market stories, industry popularity and the most frequently mentioned Vietnamese stocks."
+description_ar: "تتبع تغطية السوق والصناعة الفيتنامية من خلال وسائل الإعلام المالية المحلية الكبرى. يتم استخدامه عندما يسأل المستخدمون عن قصص السوق وشعبية الصناعة والأسهم الفيتنامية الأكثر ذكرًا."
+description_ms: "Jejak laporan media kewangan utama domestik tentang pasaran dan sektor Vietnam; digunakan apabila pengguna bertanya tentang cerita pasaran, populariti sektor dan saham Vietnam yang paling kerap disebut."
+description_vi: "Theo dõi các bài báo của các phương tiện truyền thông tài chính lớn trong nước về thị trường và ngành của Việt Nam; sử dụng khi người dùng hỏi về câu chuyện thị trường, mức độ nóng của ngành và các cổ phiếu Việt Nam được nhắc đến nhiều nhất."
 compatibility: Requires OpenClaw web fetch and Brave API access.
 ---
 

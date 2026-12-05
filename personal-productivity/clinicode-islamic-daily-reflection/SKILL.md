@@ -2,6 +2,10 @@
 name: islamic-daily-reflection
 version: 1.0.0
 description: 使用 Python 脚本进行每日伊斯兰反思。提供具有日历意识的格式化精神指导（斋月、Jummah、Dhul Hijjah）。真实的《古兰经》/圣训参考资料和实际的日常挑战。
+description_en: "Use the Python script for daily Islamic reflections. Offers calendar-aware formatted spiritual guidance (Ramadan, Jummah, Dhul Hijjah). Authentic Quran/Hadith references and practical daily challenges."
+description_ar: "استخدم البرنامج النصي Python للتأملات الإسلامية اليومية. يقدم الإرشاد الروحي المنسق حسب التقويم (رمضان، جمعة، ذو الحجة). مراجع قرآنية/حديثية أصيلة وتحديات يومية عملية."
+description_ms: "Gunakan Python skrip untuk renungan Islam harian. Menyediakan panduan rohani berformat yang peka kalendar (Ramadan, Jumaat, Zulhijjah). Rujukan Al-Quran/Hadis yang sahih dan cabaran harian yang praktikal."
+description_vi: "Sử dụng Python script để suy ngẫm Hồi giáo hàng ngày. Cung cấp hướng dẫn tinh thần có định dạng nhận biết lịch (Ramadan, Jummah, Dhul Hijjah). Tài liệu tham khảo Kinh Qur'an/Hadith xác thực và thử thách hàng ngày thực tế."
 author: clinicode
 ---
 

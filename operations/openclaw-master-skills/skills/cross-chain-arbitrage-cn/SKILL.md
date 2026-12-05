@@ -1,6 +1,10 @@
 ---
 name: cross-chain-arbitrage-cn
 description: "跨链套利 | Cross-Chain Arbitrage. Uniswap 跨链套利机会 | Uniswap cross-chain arbitrage. 发现不同链上的价格差异 | Find price differences across chains. 触发词：跨链、套利、Uniswap、arbitrage."
+description_en: "Cross-Chain Arbitrage. Uniswap cross-chain arbitrage opportunity | Uniswap cross-chain arbitrage. Find price differences across chains. Trigger words: cross-chain, arbitrage, Uniswap, arbitrage."
+description_ar: "التحكيم عبر السلسلة. فرصة المراجحة عبر السلسلة Uniswap | Uniswap المراجحة عبر السلسلة. البحث عن فروق الأسعار عبر السلاسل. كلمات التشغيل: عبر السلسلة، المراجحة، Uniswap، المراجحة."
+description_ms: "Arbitraj Merentas Rantaian | Cross-Chain Arbitrage. Peluang arbitraj merentas rantaian Uniswap | Uniswap cross-chain arbitrage. Temui perbezaan harga merentas rantaian | Find price differences across chains. Kata kunci pencetus: merentas rantaian, arbitraj, Uniswap, arbitrage."
+description_vi: "Arbitrage chuỗi chéo | Cross-Chain Arbitrage. Cơ hội arbitrage chuỗi chéo Uniswap | Uniswap cross-chain arbitrage. Phát hiện chênh lệch giá giữa các chuỗi | Find price differences across chains. Từ khóa: chuỗi chéo, arbitrage, Uniswap, arbitrage."
 metadata:
   openclaw:
     emoji: ⛓️

@@ -2,6 +2,10 @@
 name: pancake-skills
 description: |
   与 Pancake Platform API 交互以管理页面、对话、消息、客户、统计数据、标签、帖子、用户。根据需要使用 (1) 管理页面并创建访问令牌，(2) 处理对话和消息，(3) 管理客户信息，(4) 查看统计数据和分析，(5) 管理标签和帖子，(6) 管理用户/员工，(7) 上传媒体内容，(8) 聊天插件操作。
+description_en: "Interact with the Pancake Platform API to manage pages, conversations, messages, customers, statistics, tags, posts, and users. Use as needed to (1) manage pages and create access tokens, (2) handle conversations and messages, (3) manage customer information, (4) view statistics and analytics, (5) manage tags and posts, (6) manage users/employees, (7) upload media content, (8) chat plugin operations."
+description_ar: "التفاعل مع منصة Pancake API لإدارة الصفحات والمحادثات والرسائل والعملاء والإحصاءات والوسوم والمنشورات والمستخدمين. حسب الحاجة: (1) إدارة الصفحات وإنشاء رموز الوصول، (2) معالجة المحادثات والرسائل، (3) إدارة معلومات العملاء، (4) عرض الإحصاءات والتحليلات، (5) إدارة الوسوم والمنشورات، (6) إدارة المستخدمين/الموظفين، (7) رفع محتوى الوسائط، (8) عمليات إضافة الدردشة."
+description_ms: "Berinteraksi dengan Pancake Platform API untuk mengurus halaman, Sembang, mesej, pelanggan, statistik, tag, siaran, pengguna. Gunakan mengikut keperluan (1) urus halaman dan cipta token akses, (2) kendalikan Sembang dan mesej, (3) urus maklumat pelanggan, (4) lihat statistik dan analitik, (5) urus tag dan siaran, (6) urus pengguna/Pekerja, (7) muat naik kandungan media, (8) operasi pemalam sembang."
+description_vi: "Tương tác với Pancake Platform API để quản lý trang, Trò chuyện, tin nhắn, khách hàng, thống kê, thẻ, bài đăng, người dùng. Tùy nhu cầu: (1) quản lý trang và tạo mã truy cập, (2) xử lý Trò chuyện và tin nhắn, (3) quản lý thông tin khách hàng, (4) xem thống kê và phân tích, (5) quản lý thẻ và bài đăng, (6) quản lý người dùng/Nhân viên, (7) tải lên nội dung đa phương tiện, (8) thao tác plugin trò chuyện."
 
 ---
 

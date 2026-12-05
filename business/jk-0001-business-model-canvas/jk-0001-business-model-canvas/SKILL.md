@@ -1,6 +1,13 @@
 ---
 name: business-model-canvas
 description: Build, fill, stress-test, and iterate on a Business Model Canvas for a solopreneur. Use when designing or redesigning how a business creates, delivers, and captures value — covering all nine BMC blocks plus solopreneur-specific adaptations like the "Time & Energy" block and unit economics validation. Trigger on "business model canvas", "design my business model", "how will I make money", "business model", "BMC", "value proposition canvas", "how does my business work", "monetize my idea".
+description_zh: "为独立创业者构建、填写、压力测试并迭代商业模式画布。适用于设计或重新设计企业如何创造、交付和获取价值——涵盖全部九个 BMC 模块，以及针对独立创业者的适配内容，如“时间与精力”模块和单位经济性验证。触发词包括“business model canvas”、“design my business model”、“how will I make money”、“business model”、“BMC”、“value proposition canvas”、“how does my business work”、“monetize my idea”。"
+description_ar: >-
+  ابنِ واملأ واختبر تحت الضغط وكرّر تحسين نموذج العمل التجاري (Business Model Canvas) لرائد أعمال فردي. استخدمه عند تصميم أو إعادة تصميم كيفية إنشاء الأعمال للقيمة وتقديمها والتقاطها — بما يغطي جميع كتل BMC التسع إضافة إلى تكييفات خاصة برواد الأعمال الأفراد مثل كتلة "الوقت والطاقة" والتحقق من اقتصاديات الوحدة. يُفعّل عند "business model canvas" أو "design my business model" أو "how will I make money" أو "business model" أو "BMC" أو "value proposition canvas" أو "how does my business work" أو "monetize my idea".
+description_ms: >-
+  Bina, isi, uji tekanan dan ulang lelaran Kanvas Model Perniagaan untuk usahawan solo. Gunakan apabila mereka bentuk atau mereka semula cara perniagaan mencipta, menyampaikan dan meraih nilai — merangkumi kesemua sembilan blok BMC serta penyesuaian khusus usahawan solo seperti blok "Masa & Tenaga" dan pengesahan ekonomi unit. Picu pada "business model canvas", "design my business model", "how will I make money", "business model", "BMC", "value proposition canvas", "how does my business work", "monetize my idea".
+description_vi: >-
+  Xây dựng, điền, kiểm tra áp lực và lặp lại một Business Model Canvas cho người kinh doanh độc lập. Dùng khi thiết kế hoặc thiết kế lại cách một doanh nghiệp tạo ra, cung cấp và nắm bắt giá trị — bao gồm cả chín khối BMC cùng các điều chỉnh dành riêng cho người kinh doanh độc lập như khối "Thời gian & Năng lượng" và xác thực kinh tế đơn vị. Kích hoạt khi gặp "business model canvas", "design my business model", "how will I make money", "business model", "BMC", "value proposition canvas", "how does my business work", "monetize my idea".
 ---
 
 # Business Model Canvas

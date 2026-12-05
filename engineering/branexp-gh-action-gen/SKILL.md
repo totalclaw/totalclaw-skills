@@ -1,6 +1,10 @@
 ---
 name: gh-action-gen
 description: 用简单的英语生成 GitHub Actions 工作流程。设置 CI 时使用。
+description_en: "Generate GitHub Actions Workflow in plain English. Settings Used when CI."
+description_ar: "قم بإنشاء سير عمل GitHub Actions باللغة الإنجليزية البسيطة. يُستخدم عند إعداد CI."
+description_ms: "Jana GitHub Actions Aliran Kerja dengan bahasa Inggeris mudah. Gunakan semasa Tetapan CI."
+description_vi: "Tạo quy trình GitHub Actions Quy trình bằng tiếng Anh đơn giản. Dùng khi Cài đặt CI."
 
 ---
 

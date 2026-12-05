@@ -1,6 +1,10 @@
 ---
 name: atl-browser
 description: 通过 ATL（iOS 模拟器）实现移动浏览器和本机应用程序自动化。在 iPhone/iPad 模拟器上导航、单击、屏幕截图以及自动化 Web 和本机应用程序任务。
+description_en: "Mobile browser and native app automation via ATL (iOS Simulator). Navigate, click, screenshot, and automate web and native app tasks on the iPhone/iPad simulator."
+description_ar: "متصفح الهاتف المحمول وأتمتة التطبيق الأصلي عبر ATL (iOS Simulator). يمكنك التنقل والنقر والتقاط لقطات الشاشة وأتمتة مهام الويب والتطبيقات الأصلية على جهاز محاكاة iPhone/iPad."
+description_ms: "Automasi pelayar mudah alih dan aplikasi asli melalui ATL (simulator iOS). Navigasi, klik, tangkapan skrin dan automasi tugas web serta aplikasi asli pada simulator iPhone/iPad."
+description_vi: "Tự động hóa trình duyệt di động và ứng dụng gốc qua ATL (trình giả lập iOS). Điều hướng, nhấp, chụp màn hình và tự động hóa tác vụ web và ứng dụng gốc trên trình giả lập iPhone/iPad."
 metadata:
   openclaw:
     emoji: "📱"

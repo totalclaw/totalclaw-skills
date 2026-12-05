@@ -1,6 +1,10 @@
 ---
 name: email-webhook
 description: 通过 JSON Webhook 接收传入电子邮件并唤醒代理。专为 AI 指挥官打造。
+description_en: "Receive incoming email via JSON webhook and wake up the agent. Specifically built for AI commanders."
+description_ar: "استقبل البريد الإلكتروني الوارد عبر خطاف الويب JSON وقم بتنشيط الوكيل. مصمم خصيصًا لقادة الذكاء الاصطناعي."
+description_ms: "Terima e-mel masuk melalui JSON Webhook dan bangunkan ejen. Dibina khas untuk AI Commander."
+description_vi: "Nhận email đến qua JSON Webhook và đánh thức tác nhân. Được thiết kế cho AI Commander."
 metadata: {"openclaw": {"requires": {"bins": ["node", "openclaw"], "env": ["WEBHOOK_SECRET"]}, "primaryEnv": "WEBHOOK_SECRET", "install": [{"id": "npm-deps", "kind": "node", "package": "express@4.21.2", "label": "Install Webhook dependencies"}]}}
 ---
 

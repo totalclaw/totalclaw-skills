@@ -2,6 +2,10 @@
 name: usewhisper-autohook
 version: 1.0.0
 description: OpenClaw 的自动挂钩工具：在每次生成之前查询 Whisper Context，在每轮之后进行摄取。专为 Telegram 代理构建（稳定的 user_id/session_id）。
+description_en: "Autohooking tool for OpenClaw: queries the Whisper Context before each build and ingests after each round. Built specifically for the Telegram agent (stable user_id/session_id)."
+description_ar: "أداة الربط التلقائي لـ OpenClaw: تستعلم عن سياق Whisper قبل كل إنشاء وتستوعبه بعد كل جولة. تم تصميمه خصيصًا لوكيل Telegram (معرف_المستخدم/معرف_الجلسة الثابت)."
+description_ms: "Alat cangkuk automatik OpenClaw: query Whisper Context sebelum setiap penjanaan, ingest selepas setiap pusingan. Dibina khas untuk ejen Telegram (user_id/session_id stabil)."
+description_vi: "Công cụ tự động móc nối của OpenClaw: truy vấn Whisper Context trước mỗi lần tạo, nạp vào sau mỗi lượt. Được xây dựng cho tác nhân Telegram (user_id/session_id ổn định)."
 author: "usewhisper"
 metadata:
   openclaw:

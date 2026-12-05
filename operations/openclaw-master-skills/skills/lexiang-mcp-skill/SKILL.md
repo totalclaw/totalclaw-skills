@@ -1,6 +1,14 @@
 ---
 name: lexiang-knowledge-base
 description: "用于访问乐享知识库平台的专用 skill。当用户明确提到「乐享」「lexiang」「知识库」「知识」「文档」等关键词，或用户提供的链接 host 为 lexiangla.com，应优先调用本 skill。本 skill 支持：获取文档内容与元数据、搜索文档内容、查询知识库与目录结构、创建/编辑/移动文档、管理标签与评论、上传文件及维护附件等知识库操作能力。"
+description_en: >-
+  Dedicated skill for accessing the Lexiang knowledge base platform. When the user explicitly mentions keywords such as "lexiang", "knowledge base", "knowledge" and "documentation", or the link host provided by the user is lexiangla.com, this skill should be called first. This skill supports: knowledge base operation capabilities such as obtaining document content and metadata, searching document content, querying the knowledge base and directory structure, creating/editing/moving documents, managing tags and comments, uploading files, and maintaining attachments.
+description_ar: >-
+  مهارة مخصصة للوصول إلى منصة قاعدة المعرفة Lexiang. عندما يذكر المستخدم صراحةً كلمات رئيسية مثل "lexiang" و"قاعدة المعرفة" و"المعرفة" و"الوثائق"، أو أن مضيف الرابط الذي يقدمه المستخدم هو lexiangla.com، فيجب استدعاء هذه المهارة أولاً. تدعم هذه المهارة: قدرات تشغيل قاعدة المعرفة مثل الحصول على محتوى المستند وبيانات التعريف، والبحث في محتوى المستند، والاستعلام عن قاعدة المعرفة وبنية الدليل، وإنشاء/تحرير/نقل المستندات، وإدارة العلامات والتعليقات، وتحميل الملفات، والحفاظ على المرفقات.
+description_ms: >-
+  Kemahiran khusus untuk mengakses platform pangkalan pengetahuan Lexiang. Apabila pengguna menyebut secara jelas kata kunci seperti "Lexiang", "lexiang", "pangkalan pengetahuan", "pengetahuan", "dokumen" dan sebagainya, atau hos pautan yang diberikan pengguna ialah lexiangla.com, kemahiran ini harus diutamakan. Kemahiran ini menyokong: mendapatkan kandungan dan metadata dokumen, mencari kandungan dokumen, menyemak pangkalan pengetahuan dan struktur direktori, mencipta/mengedit/memindahkan dokumen, mengurus tag dan komen, memuat naik fail serta menyelenggara lampiran dan operasi pangkalan pengetahuan lain.
+description_vi: >-
+  Skill chuyên dụng để truy cập nền tảng cơ sở tri thức Lexiang. Khi người dùng đề cập rõ ràng các từ khóa như "Lexiang", "lexiang", "cơ sở tri thức", "tri thức", "tài liệu", hoặc khi host của liên kết người dùng cung cấp là lexiangla.com, nên ưu tiên gọi skill này. Skill này hỗ trợ: lấy nội dung và siêu dữ liệu tài liệu, tìm kiếm nội dung tài liệu, truy vấn cơ sở tri thức và cấu trúc thư mục, tạo/chỉnh sửa/di chuyển tài liệu, quản lý thẻ và bình luận, tải tệp lên và duy trì tệp đính kèm cùng các khả năng thao tác cơ sở tri thức khác.
 homepage: https://lexiangla.com
 metadata: { "openclaw": { "category": "productivity", "emoji": "📚", "requires": { "env": ["LEXIANG_TOKEN", "COMPANY_FROM"] } } }
 ---

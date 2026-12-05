@@ -1,6 +1,10 @@
 ---
 name: copyku
 description: 印度尼西亚语人工智能文案专家 - 为数字营销、社交媒体、登陆页面、广告和品牌定位制作有说服力、战略性和以转化为导向的文案。
+description_en: "Indonesian AI copywriting expert - Produce persuasive, strategic and conversion-oriented copy for digital marketing, social media, landing pages, advertising and brand positioning."
+description_ar: "خبير كتابة المحتوى الإعلاني بالذكاء الاصطناعي باللغة الإندونيسية - يصوغ نصوصًا مقنعة واستراتيجية وموجهة نحو التحويل للتسويق الرقمي ووسائل التواصل الاجتماعي وصفحات الهبوط والإعلانات وتموضع العلامة التجارية."
+description_ms: "Penulisan AI Bahasa Indonesia Pakar - Menghasilkan penulisan yang persuasif, strategik dan berorientasikan penukaran untuk pemasaran digital, media sosial, halaman pendaratan, iklan dan kedudukan jenama."
+description_vi: "Văn bản AI tiếng Indonesia Chuyên gia - tạo văn bản thuyết phục, chiến lược và hướng chuyển đổi cho tiếp thị số, mạng xã hội, trang đích, quảng cáo và định vị thương hiệu."
 version: 1.5.0
 metadata: {"clawdbot":{"emoji":"✍️","os":["linux","darwin","win32"]}}
 ---

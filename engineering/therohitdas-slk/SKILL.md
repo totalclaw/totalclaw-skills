@@ -2,6 +2,14 @@
 name: slack-personal
 description: |
   通过 slk CLI 读取、发送、搜索和管理 Slack 消息和 DM。当用户要求检查 Slack、阅读频道或 DM、发送 Slack 消息、搜索 Slack、检查未读内容、管理草稿、查看保存的项目或与 Slack 工作区交互时使用。也可用于心跳 Slack 检查。在“检查松弛”、“任何松弛消息”、“松弛发送”、“松弛未读”、“搜索松弛”、“松弛线程”、“松弛草稿”、“读取松弛 dms”、“松弛消息”上触发。
+description_en: >-
+  Read, send, search and manage Slack messages and DMs via slk CLI. Use when the user asks to check Slack, read channels or DMs, send Slack messages, search Slack, check unread, manage drafts, view saved items, or interact with a Slack workspace. Also usable for heartbeat Slack checks. Triggers on "check slack", "any slack messages", "slack send", "slack unread", "search slack", "slack thread", "slack draft", "read slack dms", "slack messages".
+description_ar: >-
+  قراءة رسائل Slack والرسائل المباشرة وإرسالها والبحث فيها وإدارتها عبر slk CLI. استخدمها عندما يطلب المستخدم فحص Slack أو قراءة القنوات أو الرسائل المباشرة أو إرسال رسائل Slack أو البحث في Slack أو فحص غير المقروء أو إدارة المسودات أو عرض العناصر المحفوظة أو التفاعل مع مساحة عمل Slack. يمكن استخدامها أيضًا لفحوصات نبض Slack. تُفعّل مع "فحص سلاك" و"أي رسائل سلاك" و"إرسال سلاك" و"سلاك غير مقروء" و"بحث سلاك" و"خيوط سلاك" و"مسودات سلاك" و"قراءة رسائل سلاك المباشرة" و"رسائل سلاك".
+description_ms: >-
+  Baca, hantar, cari dan urus mesej dan DM Slack melalui slk CLI. Gunakan apabila pengguna meminta untuk menyemak Slack, membaca saluran atau DM, menghantar mesej Slack, mencari Slack, menyemak yang belum dibaca, mengurus draf, melihat item yang disimpan atau berinteraksi dengan Slack Ruang Kerja. Boleh juga digunakan untuk semakan Slack denyutan jantung. Dicetuskan pada "semak slack", "sebarang mesej slack", "hantar slack", "slack belum dibaca", "cari slack", "thread slack", "draf slack", "baca slack dms", "mesej slack".
+description_vi: >-
+  Đọc, gửi, tìm kiếm và quản lý tin nhắn Slack và DM qua slk CLI. Sử dụng khi người dùng yêu cầu kiểm tra Slack, đọc kênh hoặc DM, gửi tin nhắn Slack, tìm kiếm Slack, kiểm tra chưa đọc, quản lý bản nháp, xem mục đã lưu hoặc tương tác với Không gian làm việc Slack. Cũng dùng để kiểm tra Slack nhịp tim. Kích hoạt khi "kiểm tra slack", "tin nhắn slack nào", "gửi slack", "slack chưa đọc", "tìm kiếm slack", "chuỗi slack", "bản nháp slack", "đọc slack dms", "tin nhắn slack".
 homepage: https://www.npmjs.com/package/slkcli
 user-invocable: true
 metadata: {"openclaw":{"emoji":"💬","requires":{"bins":["slk"]},"install":[{"id":"npm","kind":"node","package":"slkcli","bins":["slk"],"label":"Install slk (npm)"}],"os":["darwin"]}}

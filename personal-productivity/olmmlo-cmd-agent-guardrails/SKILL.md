@@ -5,6 +5,10 @@ author: "jzOcb"
 license: "MIT"
 category: "development-tools"
 description: 阻止人工智能代理秘密绕过您的规则。使用 git hooks、秘密检测、部署验证和导入注册表进行机械执行。源于真实的生产事件：服务器崩溃、令牌泄漏、代码重写。适用于 Claude Code、Clawdbot、Cursor。安装一次，永久执行。
+description_en: "Stop AI agents from secretly bypassing your rules. Mechanical execution using git hooks, secret detection, deployment verification and importing the registry. Derived from real production incidents: server crashes, token leaks, code rewrites. Applies to Claude Code, Clawdbot, Cursor. Install once, run forever."
+description_ar: "منع عملاء الذكاء الاصطناعي من تجاوز قواعدك سرًا. التنفيذ الميكانيكي باستخدام خطافات git والكشف السري والتحقق من النشر واستيراد السجل. مستمدة من حوادث إنتاج حقيقية: تعطل الخادم، وتسريبات الرمز المميز، وإعادة كتابة التعليمات البرمجية. ينطبق على كود Claude، Clawdbot، المؤشر. تثبيت مرة واحدة، وتشغيل إلى الأبد."
+description_ms: "Halang ejen AI daripada memintas peraturan anda secara rahsia. Gunakan git hooks, pengesanan rahsia, pengesahan penggunaan dan daftar import untuk penguatkuasaan mekanikal. Berasal daripada insiden pengeluaran sebenar: pelayan ranap, token bocor, kod ditulis semula. Sesuai untuk Claude Code, Clawdbot, Cursor. Pasang sekali, kuat kuasa selamanya."
+description_vi: "Ngăn tác nhân AI lén lút vượt qua quy tắc của bạn. Thực thi tự động bằng git hooks, phát hiện bí mật, xác minh triển khai và đăng ký nhập. Xuất phát từ sự cố sản xuất thực tế: máy chủ sập, rò rỉ token, viết lại mã. Phù hợp với Claude Code, Clawdbot, Cursor. Cài một lần, thực thi vĩnh viễn."
 tags:
   - "ai-safety"
   - "code-quality"

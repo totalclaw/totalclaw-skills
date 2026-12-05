@@ -1,6 +1,10 @@
 ---
 name: crunch-protocol-skill
 description: Crunch 协议 CLI 的自然语言界面。将用户请求映射到 CLI 命令，以管理协调员、竞赛（紧缩）、奖励和检查点。支持 Slack、Telegram、Discord 或纯文本的输出格式。
+description_en: "A natural language interface for the Crunch protocol CLI. Map user requests to CLI commands to manage coordinators, contests (crunch), rewards, and checkpoints. Supports Slack, Telegram, Discord or plain text output formats."
+description_ar: "واجهة لغة طبيعية لبروتوكول Crunch CLI. قم بتعيين طلبات المستخدم إلى أوامر CLI لإدارة المنسقين والمسابقات (الأزمة) والمكافآت ونقاط التفتيش. يدعم Slack، Telegram، Discord أو تنسيقات إخراج النص العادي."
+description_ms: "Antara muka bahasa semula jadi untuk protokol Crunch CLI. Petakan permintaan pengguna kepada arahan CLI untuk mengurus penyelaras, pertandingan (crunch), ganjaran dan pusat pemeriksaan. Menyokong format output Slack, Telegram, Discord atau teks biasa."
+description_vi: "Giao diện ngôn ngữ tự nhiên cho giao thức Crunch CLI. Ánh xạ yêu cầu người dùng sang lệnh CLI để quản lý điều phối viên, cuộc thi (crunch), phần thưởng và điểm kiểm tra. Hỗ trợ định dạng đầu ra Slack, Telegram, Discord hoặc văn bản thuần."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: agent-sentinel
 description: "该代理的可操作断路器。在当地执行预算限制。 **在 Agentsentinel.dev 上注册以获取实时仪表板和人工审批工作流程。 **"
+description_en: "An operational circuit breaker for this agent. Enforce budget constraints locally. **Register at Agentsentinel.dev to get real-time dashboards and manual approval workflows. **"
+description_ar: "قاطع الدائرة التشغيلية لهذا العامل. فرض قيود الميزانية محليا. ** قم بالتسجيل في Agentsentinel.dev للحصول على لوحات المعلومات في الوقت الفعلي وسير عمل الموافقة اليدوية. **"
+description_ms: "Pemutus litar boleh tindak untuk proksi ini. Laksanakan had belanjawan secara setempat. **Daftar di Agentsentinel.dev untuk papan pemuka masa nyata dan proses kelulusan manual Aliran Kerja. **"
+description_vi: "Cầu dao có thể thao tác của tác nhân này. Thực thi giới hạn ngân sách tại địa phương. **Đăng ký trên Agentsentinel.dev để nhận bảng điều khiển thời gian thực và quy trình phê duyệt thủ công. **"
 emoji: 🛡️
 metadata:
   clawdbot:

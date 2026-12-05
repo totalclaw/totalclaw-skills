@@ -2,6 +2,10 @@
 name: ika-move
 version: 1.0.0
 description: Guide for integrating Ika dWallet 2PC-MPC protocol into Sui Move contracts. Use when building Move contracts that need cross-chain signing, dWallet creation, presigning, signing, future signing, key importing, or any Ika on-chain integration. Triggers on Move/Sui contract tasks involving dWallets, cross-chain signing, or Ika protocol operations.
+description_zh: "将 Ika dWallet 2PC-MPC 协议集成到 Sui Move 合约的指南。在构建需要跨链签名、dWallet 创建、预签名、签名、未来签名、密钥导入或任何 Ika 链上集成的 Move 合约时使用。触发于涉及 dWallet、跨链签名或 Ika 协议操作的 Move/Sui 合约任务。"
+description_ar: "دليل لدمج بروتوكول Ika dWallet 2PC-MPC في عقود Sui Move. استخدمه عند بناء عقود Move تحتاج إلى توقيع عبر السلاسل، أو إنشاء dWallet، أو التوقيع المسبق، أو التوقيع، أو التوقيع المستقبلي، أو استيراد المفاتيح، أو أي دمج لـ Ika على السلسلة. يُفعّل عند مهام عقود Move/Sui المتعلقة بـ dWallets أو التوقيع عبر السلاسل أو عمليات بروتوكول Ika."
+description_ms: "Panduan untuk menyepadukan protokol Ika dWallet 2PC-MPC ke dalam kontrak Sui Move. Gunakan apabila membina kontrak Move yang memerlukan tandatangan merentas rantaian, penciptaan dWallet, pratandatangan, tandatangan, tandatangan masa hadapan, import kunci, atau sebarang penyepaduan Ika dalam rantaian. Dicetuskan oleh tugasan kontrak Move/Sui yang melibatkan dWallet, tandatangan merentas rantaian, atau operasi protokol Ika."
+description_vi: "Hướng dẫn tích hợp giao thức Ika dWallet 2PC-MPC vào hợp đồng Sui Move. Dùng khi xây dựng hợp đồng Move cần ký xuyên chuỗi, tạo dWallet, tiền ký, ký, ký tương lai, nhập khóa hoặc bất kỳ tích hợp Ika on-chain nào. Kích hoạt với các tác vụ hợp đồng Move/Sui liên quan đến dWallet, ký xuyên chuỗi hoặc thao tác giao thức Ika."
 metadata:
   openclaw:
     requires:

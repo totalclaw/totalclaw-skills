@@ -1,6 +1,10 @@
 ---
 name: ctf-writeup-generator
 description: 通过标记检测、挑战分类和正确的降价格式解决会话，自动生成专业的 CTF 文章
+description_en: "Automatically generate professional CTF articles with mark detection, challenge classification and correct markdown format resolution Session"
+description_ar: "إنشاء مقالات CTF احترافية تلقائيًا من جلسات الحل مع اكتشاف العلامات وتصنيف التحديات وتنسيق Markdown الصحيح"
+description_ms: "Selesaikan Sesi melalui pengesanan tanda, pengelasan cabaran dan pemformatan penurunan harga yang betul, menjana artikel CTF profesional secara automatik"
+description_vi: "Tự động tạo bài viết CTF chuyên nghiệp bằng cách giải Phiên thông qua phát hiện cờ, phân loại thử thách và định dạng Markdown chính xác"
 tags:
   - cybersecurity
   - ctf

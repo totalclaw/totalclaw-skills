@@ -2,6 +2,10 @@
 name: hefestoai-auditor
 version: "2.2.0"
 description: 静态代码分析工具。检测 17 种语言的安全漏洞、代码异味和复杂性问题。所有分析都在本地运行——没有代码离开您的机器。
+description_en: "Static code analysis tool. Detect security vulnerabilities, code smells, and complexity issues in 17 languages. All analysis runs locally - no code leaves your machine."
+description_ar: "أداة تحليل التعليمات البرمجية الثابتة. اكتشف الثغرات الأمنية وروائح التعليمات البرمجية ومشكلات التعقيد بـ 17 لغة. يتم تشغيل كل التحليلات محليًا - ولا يترك أي رمز جهازك."
+description_ms: "Alat analisis kod statik. Mengesan kelemahan keselamatan, bau kod dan isu kerumitan dalam 17 bahasa. Semua analisis dijalankan secara setempat—tiada kod meninggalkan mesin anda."
+description_vi: "Công cụ phân tích mã tĩnh. Phát hiện lỗ hổng bảo mật, mùi mã và vấn đề phức tạp trên 17 ngôn ngữ. Mọi phân tích chạy cục bộ — không có mã nào rời khỏi máy của bạn."
 metadata:
   {
     "openclaw":

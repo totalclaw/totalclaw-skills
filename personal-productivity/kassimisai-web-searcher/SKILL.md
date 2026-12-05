@@ -1,6 +1,10 @@
 ---
 name: web-searcher
 description: 自主网络研究代理，执行多步骤搜索、跟踪链接、提取数据并将发现综合到结构化报告中。当被要求研究某个主题、跨多个来源查找信息、比较选项、收集市场数据、编制列表或回答需要在单一搜索之外进行深层网络调查的问题时使用。
+description_en: "Autonomous web research agent that performs multi-step searches, follows links, extracts data and synthesizes findings into structured reports. Use when asked to research a topic, find information across multiple sources, compare options, collect market data, compile a list, or answer a question that requires deep web research beyond a single search."
+description_ar: "وكيل أبحاث ويب مستقل يقوم بإجراء عمليات بحث متعددة الخطوات، ويتبع الروابط، ويستخرج البيانات، ويجمع النتائج في تقارير منظمة. استخدمه عندما يُطلب منك البحث في موضوع ما، أو العثور على معلومات عبر مصادر متعددة، أو مقارنة الخيارات، أو جمع بيانات السوق، أو تجميع قائمة، أو الإجابة على سؤال يتطلب بحثًا عميقًا على الويب يتجاوز بحثًا واحدًا."
+description_ms: "Ejen penyelidikan web autonomi, melaksanakan carian berbilang langkah, menjejak pautan, mengekstrak data dan mensintesis penemuan ke dalam laporan berstruktur. Gunakan apabila diminta menyelidik sesuatu topik, mencari maklumat merentas berbilang sumber, membandingkan pilihan, mengumpul data pasaran, menyusun senarai atau menjawab soalan yang memerlukan penyiasatan web mendalam melebihi carian tunggal."
+description_vi: "Tác nhân nghiên cứu web tự chủ, thực hiện tìm kiếm nhiều bước, theo dõi liên kết, trích xuất dữ liệu và tổng hợp phát hiện thành báo cáo có cấu trúc. Dùng khi được yêu cầu nghiên cứu một chủ đề, tìm thông tin trên nhiều nguồn, so sánh lựa chọn, thu thập dữ liệu thị trường, lập danh sách hoặc trả lời câu hỏi cần điều tra web sâu ngoài một lần tìm kiếm."
 
 ---
 

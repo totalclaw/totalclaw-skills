@@ -2,6 +2,14 @@
 name: popup-cro
 description: |
   当用户想要创建或优化弹出窗口、模式、叠加层、幻灯片或横幅以进行转换时。当用户提及“退出意图”、“弹出窗口转化”、“模式优化”、“潜在客户捕获弹出窗口”、“电子邮件弹出窗口”、“公告横幅”或“叠加层”时也可使用。对于弹出窗口之外的表单，请参阅 form-cro。对于一般页面转换优化，请参阅 page-cro。
+description_en: >-
+  Use when the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion. Also use when the user mentions "exit intent", "popup conversion", "modal optimization", "lead capture popup", "email popup", "announcement banner", or "overlay". For forms outside of popups, see form-cro. For general page conversion optimization, see page-cro.
+description_ar: >-
+  عندما يريد المستخدم إنشاء أو تحسين النوافذ المنبثقة أو الوسائط أو الطبقات المتراكبة أو الشرائح أو اللافتات للتحويل. تُستخدم أيضًا عندما يذكر المستخدم "نية الخروج" أو "تحويل النوافذ المنبثقة" أو "تحسين الوسائط" أو "نافذة التقاط العملاء المحتملين" أو "نافذة البريد الإلكتروني" أو "لافتة الإعلان" أو "الطبقة المتراكبة". للنماذج خارج النوافذ المنبثقة، راجع form-cro. لتحسين تحويل الصفحات عمومًا، راجع page-cro.
+description_ms: >-
+  Apabila pengguna ingin mencipta atau mengoptimumkan pop timbul, modal, tindanan, slaid atau sepanduk untuk penukaran. Boleh juga digunakan apabila pengguna menyebut "niat keluar", "penukaran pop timbul", "pengoptimuman modal", "pop timbul tangkapan petunjuk", "pop timbul e-mel", "sepanduk pengumuman" atau "tindanan". Untuk borang selain pop timbul, lihat form-cro. Untuk pengoptimuman penukaran halaman umum, lihat page-cro.
+description_vi: >-
+  Khi người dùng muốn tạo hoặc tối ưu hóa cửa sổ bật lên, mẫu, lớp phủ, slide hoặc biểu ngữ để chuyển đổi. Cũng có thể dùng khi người dùng đề cập đến "ý định thoát", "chuyển đổi cửa sổ bật lên", "tối ưu hóa mẫu", "cửa sổ bật lên thu thập khách hàng tiềm năng", "cửa sổ bật lên email", "biểu ngữ thông báo" hoặc "lớp phủ". Đối với biểu mẫu ngoài cửa sổ bật lên, hãy xem form-cro. Đối với tối ưu hóa chuyển đổi trang nói chung, hãy xem page-cro.
 metadata:
   version: 1.1.0
 ---

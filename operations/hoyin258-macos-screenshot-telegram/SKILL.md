@@ -3,6 +3,10 @@ name: macos-screenshot-telegram
 description: |
   在 macOS 上截取屏幕截图并将其发送到 Telegram。当用户要求捕获屏幕、截取屏幕截图或将屏幕截图发送到 Telegram 时使用。 
   解决 OpenClaw 的消息工具错误 (#15541)，该错误无法发送媒体。
+description_en: "Take a screenshot on macOS and send it to Telegram. Use when the user asks to capture the screen, take a screenshot, or send a screenshot to Telegram. Works around the OpenClaw message tool bug (#15541) that fails to send media."
+description_ar: "التقط لقطة شاشة على macOS وأرسلها إلى Telegram. استخدمه عندما يطلب المستخدم التقاط الشاشة، أو أخذ لقطة شاشة، أو إرسال لقطة شاشة إلى Telegram. يعالج خطأ أداة الرسائل في OpenClaw (#15541) الذي يمنع إرسال الوسائط."
+description_ms: "Ambil tangkapan skrin pada macOS dan hantarkannya ke Telegram. Gunakan apabila pengguna meminta untuk menangkap skrin, mengambil tangkapan skrin atau menghantar tangkapan skrin ke Telegram. Selesaikan ralat alat mesej OpenClaw (#15541) yang tidak dapat menghantar media."
+description_vi: "Trên macOS, chụp ảnh màn hình và gửi đến Telegram. Dùng khi người dùng yêu cầu chụp màn hình, chụp ảnh màn hình hoặc gửi ảnh màn hình đến Telegram. Khắc phục lỗi công cụ nhắn tin của OpenClaw (#15541) khiến không thể gửi phương tiện."
 
 ---
 

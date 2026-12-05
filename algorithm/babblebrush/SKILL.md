@@ -1,6 +1,10 @@
 ---
 name: babblebrush
 description: 生成并迭代编辑图像。支持存储、用于手动编辑的 UI、历史记录、版本分支、时间旅行、参考图像以及具有您自己的 API 密钥的多个 AI 模型和提供程序。
+description_en: "Generate and iteratively edit images. Supports storage, UI for manual editing, history, version branches, time travel, reference images, and multiple AI models and providers with your own API keys."
+description_ar: "إنشاء وتحرير الصور بشكل متكرر. يدعم التخزين وواجهة المستخدم للتحرير اليدوي والتاريخ وفروع الإصدارات والسفر عبر الزمن والصور المرجعية ونماذج وموفري الذكاء الاصطناعي المتعددين بمفاتيح API الخاصة بك."
+description_ms: "Jana dan sunting imej secara berulang. Menyokong storan, UI untuk suntingan manual, sejarah, cabang versi, perjalanan masa, imej rujukan serta berbilang model dan penyedia AI dengan kunci API anda sendiri."
+description_vi: "Tạo và chỉnh sửa hình ảnh lặp lại. Hỗ trợ lưu trữ, giao diện để chỉnh sửa thủ công, lịch sử, phân nhánh phiên bản, du hành thời gian, hình ảnh tham chiếu và nhiều mô hình AI cùng nhà cung cấp với khóa API của riêng bạn."
 version: "1.4.1"
 metadata:
   openclaw:

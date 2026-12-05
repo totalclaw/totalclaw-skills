@@ -2,6 +2,10 @@
 name: codex-orchestrator
 description: |
   适用于 Codex CLI 的有条不紊的端到端软件交付编排器，具有双项目模式（用于新建系统的绿地，用于现有系统的棕地）和双执行模式（自主和门控）。当用户希望通过严格的阶段控制、进度跟踪、每步手动/自动测试、持续文档更新、变更影响管理以及适用于任何编码代理的可重用 AGENTS.md 工作流程进行完整生命周期交付时使用。
+description_en: "Methodical end-to-end software delivery orchestrator for Codex CLI, with dual project modes (greenfield for new systems, brownfield for existing systems) and dual execution modes (autonomous and gated). Use when the user wants full lifecycle delivery with strict phase control, progress tracking, manual/automated testing at each step, continuous documentation updates, change impact management, and a reusable AGENTS.md workflow for any coding agent."
+description_ar: "منسّق تسليم برمجيات منهجي من البداية للنهاية لـ Codex CLI، بنمط مشروع مزدوج (أخضر للأنظمة الجديدة، بني للأنظمة القائمة) ونمط تنفيذ مزدوج (مستقل ومقيّد). يُستخدم عندما يريد المستخدم تسليمًا كاملًا لدورة الحياة بتحكم صارم بالمراحل، وتتبع التقدم، واختبار يدوي/تلقائي لكل خطوة، وتحديث مستمر للوثائق، وإدارة تأثير التغييرات، وسير عمل AGENTS.md قابل لإعادة الاستخدام لأي وكيل ترميز."
+description_ms: "Penyusun penghantaran perisian hujung-ke-hujung yang tersusun untuk Codex CLI, dengan mod dwi-projek (greenfield untuk sistem baharu, brownfield untuk sistem sedia ada) dan mod dwi-laksana (autonomi dan berpagar). Digunakan apabila pengguna mahukan penghantaran kitaran hayat penuh melalui kawalan fasa yang ketat, penjejakan kemajuan, ujian manual/automatik setiap langkah, kemas kini dokumentasi berterusan, pengurusan kesan perubahan dan aliran kerja AGENTS.md Aliran Kerja yang boleh diguna semula untuk mana-mana ejen pengekodan."
+description_vi: "Bộ điều phối phân phối phần mềm từ đầu đến cuối có phương pháp cho Codex CLI, với chế độ dự án kép (greenfield cho hệ thống mới, brownfield cho hệ thống hiện có) và chế độ thực thi kép (tự chủ và có kiểm soát). Sử dụng khi người dùng muốn phân phối toàn bộ vòng đời với kiểm soát giai đoạn nghiêm ngặt, theo dõi tiến độ, kiểm thử thủ công/tự động từng bước, cập nhật tài liệu liên tục, quản lý tác động thay đổi và quy trình AGENTS.md Quy trình có thể tái sử dụng cho bất kỳ tác nhân mã hóa nào."
 
 ---
 

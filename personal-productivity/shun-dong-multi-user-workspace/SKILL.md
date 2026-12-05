@@ -1,6 +1,10 @@
 ---
 name: multi-user-workspace
 description: 具有沙箱权限、用户配置文件和关系网络的多用户工作区管理。
+description_en: "Multi-user Workspace management with sandbox permissions, user profiles and relationship networks."
+description_ar: "إدارة مساحة العمل متعددة المستخدمين مع أذونات وضع الحماية وملفات تعريف المستخدمين وشبكات العلاقات."
+description_ms: "Pengurusan Ruang Kerja berbilang pengguna dengan kebenaran sandbox, profil pengguna dan rangkaian hubungan."
+description_vi: "Quản lý đa người dùng Không gian làm việc với quyền sandbox, hồ sơ người dùng và mạng quan hệ."
 
 ---
 

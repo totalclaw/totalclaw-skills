@@ -1,6 +1,10 @@
 ---
 name: pz
 description: Paperzilla CLI (pz) 用于搜索、过滤和浏览高信号学术论文。当用户想要检查他们的研究提要、列出项目或查找新论文时使用。注意：需要 Paperzilla 帐户。
+description_en: "Paperzilla CLI (pz) is used to search, filter and browse high-signal academic papers. Used when users want to check their research feed, list projects, or find new papers. Note: Paperzilla account required."
+description_ar: "يُستخدم Paperzilla CLI (pz) للبحث في الأوراق الأكاديمية عالية الإشارة وتصفيتها وتصفحها. يتم استخدامه عندما يريد المستخدمون التحقق من موجز أبحاثهم أو قائمة المشاريع أو البحث عن أوراق بحثية جديدة. ملحوظة: مطلوب حساب Paperzilla."
+description_ms: "Paperzilla CLI (pz) untuk mencari, menapis dan melayari kertas akademik isyarat tinggi. Digunakan apabila pengguna ingin menyemak suapan penyelidikan mereka, menyenaraikan projek atau mencari kertas baharu. Nota: memerlukan akaun Paperzilla."
+description_vi: "Paperzilla CLI (pz) dùng để tìm kiếm, lọc và duyệt các bài báo học thuật tín hiệu cao. Dùng khi người dùng muốn kiểm tra nguồn tin nghiên cứu, liệt kê dự án hoặc tìm bài báo mới. Lưu ý: cần tài khoản Paperzilla."
 metadata:
   {
     "openclaw":

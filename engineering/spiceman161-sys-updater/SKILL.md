@@ -2,6 +2,10 @@
 name: sys-updater
 description: |
   生产安全的 Ubuntu 维护协调器：运行每日 apt 安全更新，通过隔离 + 自动审查跟踪 apt/npm/pnpm/brew 中的非安全更新，仅应用批准的更新，轮换日志/状态，并生成清晰的 09:00 MSK Telegram 报告（包括实际安装的内容）。
+description_en: "Production-safe Ubuntu maintenance orchestrator: runs daily apt security updates, tracks non-security updates across apt/npm/pnpm/brew via isolation + automated review, applies only approved updates, rotates logs/state, and generates a clear 09:00 MSK Telegram report (including what was actually installed)."
+description_ar: "منسّق صيانة Ubuntu آمن للإنتاج: يشغّل تحديثات apt الأمنية اليومية، ويتتبّع التحديثات غير الأمنية في apt/npm/pnpm/brew عبر العزل + المراجعة التلقائية، ويطبّق التحديثات المعتمدة فقط، ويدوّر السجلات/الحالة، ويولّد تقرير Telegram واضحاً الساعة 09:00 بتوقيت موسكو (بما في ذلك ما ثُبّت فعلياً)."
+description_ms: "Penyelaras penyelenggaraan Ubuntu selamat pengeluaran: jalankan kemas kini keselamatan apt harian, jejak kemas kini bukan keselamatan dalam apt/npm/pnpm/brew melalui pengasingan + semakan automatik, gunakan hanya kemas kini yang diluluskan, putar log/status, dan jana laporan 09:00 MSK Telegram yang jelas (termasuk perkara yang benar-benar dipasang)."
+description_vi: "Trình điều phối bảo trì Ubuntu an toàn cho sản xuất: chạy cập nhật bảo mật apt hàng ngày, theo dõi các bản cập nhật không bảo mật trong apt/npm/pnpm/brew qua cách ly + tự động rà soát, chỉ áp dụng bản cập nhật đã phê duyệt, luân chuyển nhật ký/trạng thái và tạo báo cáo 09:00 MSK Telegram rõ ràng (bao gồm những gì thực sự được cài đặt)."
 metadata:
   {
     "openclaw":

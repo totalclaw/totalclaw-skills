@@ -1,6 +1,10 @@
 ---
 name: virlo
 description: Virlo 社交媒体情报 — 病毒式视频分析、主题标签排名、趋势摘要以及 YouTube、TikTok 和 Instagram 上的社交聆听。用于内容策略、趋势发现、竞争分析和利基监控。
+description_en: "Virlo Social Media Intelligence — Viral video analysis, hashtag rankings, trending summaries, and social listening on YouTube, TikTok, and Instagram. Used for content strategy, trend discovery, competitive analysis, and niche monitoring."
+description_ar: "Virlo Social Media Intelligence - تحليل مقاطع الفيديو واسعة الانتشار، وتصنيفات الهاشتاج، والملخصات الشائعة، والاستماع الاجتماعي على YouTube، وTikTok، وInstagram. يستخدم لاستراتيجية المحتوى واكتشاف الاتجاه والتحليل التنافسي والمراقبة المتخصصة."
+description_ms: "Virlo intelijen media sosial — analisis video viral, kedudukan hashtag, ringkasan trend dan pendengaran sosial di YouTube, TikTok dan Instagram. Untuk strategi kandungan, penemuan trend, analisis pesaing dan pemantauan niche."
+description_vi: "Virlo mạng xã hội thông tin — phân tích video lan truyền, xếp hạng hashtag, tóm tắt xu hướng và lắng nghe xã hội trên YouTube, TikTok và Instagram. Dùng cho chiến lược nội dung, khám phá xu hướng, phân tích cạnh tranh và giám sát ngách."
 license: MIT
 metadata:
   {

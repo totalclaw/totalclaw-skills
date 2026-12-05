@@ -2,6 +2,10 @@
 name: generect-api
 description: |
   搜索 B2B 潜在客户和公司，通过 Geneect Live API 查找/验证电子邮件。当用户需要按职位/公司/行业查找人员、按 ICP 搜索公司、从名称+域生成商业电子邮件或验证电子邮件地址时使用。涵盖潜在客户开发、勘探、丰富和电子邮件发现工作流程。
+description_en: "Search B2B leads and companies, and find/verify emails via Geneect Live API. Use when the user needs to find people by title/company/industry, search companies by ICP, generate business emails from name+domain, or verify email addresses. Covers lead generation, prospecting, enrichment, and email discovery workflows."
+description_ar: "البحث عن عملاء محتملين وشركات في مجال B2B، والعثور على رسائل البريد الإلكتروني/التحقق منها عبر Geneect Live API. يُستخدم عندما يحتاج المستخدم إلى العثور على أشخاص حسب المسمى الوظيفي/الشركة/الصناعة أو البحث عن شركات حسب ICP أو إنشاء بريد إلكتروني تجاري من الاسم+النطاق أو التحقق من عنوان بريد إلكتروني. يغطي سير عمل توليد العملاء المحتملين والاستكشاف والإثراء واكتشاف البريد الإلكتروني."
+description_ms: "Cari prospek dan syarikat B2B, cari/sahkan e-mel melalui Geneect Live API. Gunakan apabila pengguna perlu mencari orang mengikut jawatan/syarikat/industri, mencari syarikat mengikut ICP, menjana e-mel perniagaan daripada nama+domain atau mengesahkan alamat e-mel. Merangkumi pembangunan prospek, penerokaan, pengayaan dan proses penemuan e-mel."
+description_vi: "Tìm kiếm khách hàng tiềm năng B2B và công ty, tìm/xác minh email qua Geneect Live API. Dùng khi người dùng cần tìm người theo chức danh/công ty/ngành, tìm công ty theo ICP, tạo email doanh nghiệp từ tên+miền hoặc xác minh địa chỉ email. Bao gồm quy trình phát triển khách hàng tiềm năng, thăm dò, làm giàu và khám phá email."
 
 ---
 

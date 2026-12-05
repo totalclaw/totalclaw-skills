@@ -2,6 +2,10 @@
 name: "zilliz-cloud"
 version: "0.3.0"
 description: "Manage Zilliz Cloud clusters and Milvus vector databases — cluster ops, collections, vector search, RBAC, backups, imports, and more via zilliz-cli."
+description_zh: "管理 Zilliz Cloud 集群和 Milvus 向量数据库——通过 zilliz-cli 进行集群操作、集合、向量搜索、RBAC、备份、导入等。"
+description_ar: "أدر عناقيد Zilliz Cloud وقواعد بيانات Milvus المتجهية — عمليات العناقيد والمجموعات والبحث المتجهي وRBAC والنسخ الاحتياطية والاستيراد والمزيد عبر zilliz-cli."
+description_ms: "Urus kluster Zilliz Cloud dan pangkalan data vektor Milvus — operasi kluster, koleksi, carian vektor, RBAC, sandaran, import dan banyak lagi melalui zilliz-cli."
+description_vi: "Quản lý cụm Zilliz Cloud và cơ sở dữ liệu vector Milvus — vận hành cụm, bộ sưu tập, tìm kiếm vector, RBAC, sao lưu, nhập dữ liệu và hơn thế qua zilliz-cli."
 tags: ["zilliz", "milvus", "vector-database", "semantic-search", "rag", "cloud", "database"]
 metadata:
   openclaw:

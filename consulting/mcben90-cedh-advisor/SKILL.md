@@ -1,6 +1,10 @@
 ---
 name: cEDH Advisor Skill
 description: 指挥官 (cEDH) 实时建议 - 禁令列表、导师目标、法力计算、组合线
+description_en: "Commander (cEDH) Live Advice - Ban List, Mentor Targets, Mana Calculation, Combo Lines"
+description_ar: "نصيحة مباشرة للقائد (cEDH) - قائمة الحظر، أهداف المرشد، حساب Mana، خطوط التحرير والسرد"
+description_ms: "Nasihat masa nyata Commander (cEDH) - senarai larangan, sasaran tutor, pengiraan mana, garis kombo"
+description_vi: "Chỉ huy (cEDH) gợi ý trực tiếp - danh sách cấm, mục tiêu tutor, tính toán mana, chuỗi combo"
 
 ---
 

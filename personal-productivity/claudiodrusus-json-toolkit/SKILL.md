@@ -1,6 +1,10 @@
 ---
 name: json-toolkit
 description: JSON 文件的瑞士军刀。漂亮打印、验证、缩小、排序键以及使用点表示法路径进行查询。零依赖。
+description_en: "JSON The Swiss Army Knife of files. Pretty printing, validation, minification, sort keys, and querying using dot notation paths. Zero dependencies."
+description_ar: "JSON سكينة الجيش السويسري للملفات. الطباعة الجميلة والتحقق من الصحة والتصغير ومفاتيح الفرز والاستعلام باستخدام مسارات التدوين النقطي. التبعيات صفر."
+description_ms: "JSON pisau Swiss fail. Cetak cantik, sahkan, kecilkan, isih kunci dan pertanyaan menggunakan laluan notasi titik. Sifar kebergantungan."
+description_vi: "JSON - con dao đa năng cho tệp. In đẹp, xác thực, thu gọn, sắp xếp khóa và truy vấn bằng đường dẫn ký hiệu chấm. Không phụ thuộc."
 triggers:
   - format json
   - pretty print json

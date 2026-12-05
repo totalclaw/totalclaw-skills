@@ -1,6 +1,10 @@
 ---
 name: pf-ethnographer/sanitizer
 description: Redaction-only subagent for pf-ethnographer. Accepts raw observed behavior and interpretation reports from the Ethnographer, applies aggressive PII and sensitive-data redaction using regex detectors, heuristics, and secret-scanning patterns, and returns sanitized reports plus a full redaction manifest. Never invoked directly by the user or by the model — only spawned by the Ethnographer during a research pulse.
+description_zh: "pf-ethnographer 的仅脱敏子代理。接收民族志学者提供的原始观察行为和解读报告，使用正则检测器、启发式规则和密钥扫描模式进行激进的 PII 和敏感数据脱敏，并返回脱敏报告及完整的脱敏清单。绝不由用户或模型直接调用——仅在研究脉冲期间由民族志学者启动。"
+description_ar: "وكيل فرعي مخصص للتنقيح فقط لـ pf-ethnographer. يستقبل تقارير السلوك المرصود والتفسير الخام من الباحث الإثنوغرافي، ويطبّق تنقيحًا صارمًا للبيانات الشخصية والحساسة باستخدام كواشف regex والاستدلالات وأنماط فحص الأسرار، ويعيد تقارير منقّاة مع بيان تنقيح كامل. لا يستدعيه المستخدم أو النموذج مباشرة أبدًا — بل ينشئه الباحث الإثنوغرافي فقط أثناء نبضة بحثية."
+description_ms: "Subejen pengredaksian sahaja untuk pf-ethnographer. Menerima laporan tingkah laku diperhati dan tafsiran mentah daripada Etnografer, menggunakan pengredaksian PII dan data sensitif yang agresif menggunakan pengesan regex, heuristik dan corak pengimbasan rahsia, serta mengembalikan laporan yang telah disanitasi berserta manifes pengredaksian penuh. Tidak sekali-kali dipanggil terus oleh pengguna atau model — hanya dicetuskan oleh Etnografer semasa denyutan penyelidikan."
+description_vi: "Tác nhân con chỉ khử nhạy cảm cho pf-ethnographer. Nhận báo cáo hành vi quan sát và diễn giải thô từ Nhà dân tộc học, áp dụng khử PII và dữ liệu nhạy cảm mạnh mẽ bằng bộ phát hiện regex, heuristic và mẫu quét bí mật, rồi trả về báo cáo đã khử nhạy cảm cùng bản kê khai khử nhạy cảm đầy đủ. Không bao giờ được người dùng hoặc mô hình gọi trực tiếp — chỉ được Nhà dân tộc học khởi tạo trong một nhịp nghiên cứu."
 user-invocable: false
 disable-model-invocation: true
 metadata: {"openclaw":{"emoji":"🛡️","parent":"pf-ethnographer","version":"1.0.0"}}

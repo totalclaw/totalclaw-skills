@@ -1,6 +1,10 @@
 ---
 name: web-monitor
 description: 监控网页内容更改并获取警报。跟踪 URL、检测更新、查看差异。当被要求观看网站、跟踪页面上的更改、监视新帖子/内容、设置页面更改警报或检查网站是否已更新时使用。支持 CSS 选择器进行有针对性的监控。
+description_en: "Monitor web content changes and get alerts. Track URL, detect updates, view differences. Used when asked to watch the site, track changes on a page, monitor new posts/content, Settings page change alerts, or check if the site has been updated. Supports CSS selectors for targeted monitoring."
+description_ar: "مراقبة تغييرات محتوى الويب والحصول على التنبيهات. تتبع URL واكتشف التحديثات واعرض الاختلافات. يتم استخدامه عندما يُطلب منك مشاهدة الموقع، أو تتبع التغييرات على الصفحة، أو مراقبة المنشورات/المحتوى الجديد، أو إعداد تنبيهات تغيير الصفحة، أو التحقق من تحديث الموقع. يدعم محددات CSS للمراقبة المستهدفة."
+description_ms: "Pantau perubahan kandungan halaman web dan dapatkan amaran. Jejak URL, kesan kemas kini, lihat perbezaan. Gunakan apabila diminta untuk menonton laman web, menjejak perubahan pada halaman, memantau siaran/kandungan baharu, Tetapan amaran perubahan halaman atau menyemak sama ada laman web telah dikemas kini. Menyokong pemilih CSS untuk pemantauan bersasar."
+description_vi: "Theo dõi thay đổi nội dung trang web và nhận cảnh báo. Theo dõi URL, phát hiện cập nhật, xem khác biệt. Dùng khi được yêu cầu theo dõi trang web, theo dõi thay đổi trên trang, giám sát bài đăng/nội dung mới, Cài đặt cảnh báo thay đổi trang hoặc kiểm tra xem trang web đã cập nhật chưa. Hỗ trợ bộ chọn CSS để giám sát có mục tiêu."
 
 ---
 

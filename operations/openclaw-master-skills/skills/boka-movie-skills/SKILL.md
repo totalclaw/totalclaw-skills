@@ -1,6 +1,10 @@
 ---
 name: bona-movie-production
 description: "Bona Movie Production is Bona Group's film-grade production skill. It covers image generation, image editing, and video generation, using Nano Banana 2 and Nano Banana Pro for images, and Seedance plus generate_video_kling_v3 for videos."
+description_zh: "Bona Movie Production 是 Bona Group 的电影级制作技能。涵盖图像生成、图像编辑和视频生成，图像使用 Nano Banana 2 和 Nano Banana Pro，视频使用 Seedance 加 generate_video_kling_v3。"
+description_ar: "Bona Movie Production هي مهارة إنتاج بمستوى سينمائي من Bona Group. تغطي توليد الصور وتحرير الصور وتوليد الفيديو، باستخدام Nano Banana 2 وNano Banana Pro للصور، وSeedance مع generate_video_kling_v3 للفيديو."
+description_ms: "Bona Movie Production ialah kemahiran produksi gred filem Bona Group. Ia merangkumi penjanaan imej, penyuntingan imej dan penjanaan video, menggunakan Nano Banana 2 dan Nano Banana Pro untuk imej, serta Seedance dan generate_video_kling_v3 untuk video."
+description_vi: "Bona Movie Production là kỹ năng sản xuất chuẩn điện ảnh của Bona Group. Bao gồm tạo hình ảnh, chỉnh sửa hình ảnh và tạo video, dùng Nano Banana 2 và Nano Banana Pro cho hình ảnh, Seedance cùng generate_video_kling_v3 cho video."
 license: MIT
 compatibility: "需要 Python 3.9+，依赖 requests。"
 metadata:

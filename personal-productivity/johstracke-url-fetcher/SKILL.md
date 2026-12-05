@@ -2,6 +2,10 @@
 name: url-fetcher
 description: |
   简单的 Web 内容获取，无需 API 密钥或外部依赖项。仅使用 Python stdlib (urllib)。功能：从 URL 获取 HTML/文本、基本 HTML 到 Markdown 转换、路径验证文件写入（阻止系统路径）、URL 验证（阻止 localhost/internal）。安全性：文件写入使用 is_safe_path() 来防止恶意写入。非常适合内容聚合、研究收集和网络抓取，无需 API 成本或依赖性。
+description_en: "Simple web content fetching with no API key or external dependencies. Uses only the Python stdlib (urllib). Features: fetch HTML/text from URL, basic HTML to Markdown conversion, path-validated file writes (blocks system paths), URL validation (blocks localhost/internal). Security: file writes use is_safe_path() to prevent malicious writes. Ideal for content aggregation, research collection and web scraping without API cost or dependencies."
+description_ar: "جلب بسيط لمحتوى الويب دون مفتاح API أو تبعيات خارجية. يستخدم فقط مكتبة Python القياسية (urllib). الميزات: جلب HTML/نص من URL، تحويل HTML أساسي إلى Markdown، كتابة ملفات مع التحقق من المسار (حظر مسارات النظام)، التحقق من URL (حظر localhost/الداخلي). الأمان: تستخدم كتابة الملفات is_safe_path() لمنع الكتابة الخبيثة. مثالي لتجميع المحتوى وجمع الأبحاث وكشط الويب دون تكلفة API أو تبعيات."
+description_ms: "Pengambilan kandungan web mudah tanpa kunci API atau kebergantungan luaran. Hanya menggunakan Python stdlib (urllib). Ciri: dapatkan HTML/teks daripada URL, penukaran HTML asas kepada Markdown, penulisan fail dengan pengesahan laluan (menghalang laluan sistem), pengesahan URL (menghalang localhost/internal). Keselamatan: penulisan fail menggunakan is_safe_path() untuk menghalang penulisan berniat jahat. Sangat sesuai untuk pengagregatan kandungan, pengumpulan penyelidikan dan pengikisan web tanpa kos atau kebergantungan API."
+description_vi: "Truy xuất nội dung web đơn giản, không cần khóa API hay phụ thuộc bên ngoài. Chỉ dùng stdlib Python (urllib). Tính năng: lấy HTML/văn bản từ URL, chuyển HTML cơ bản sang Markdown, ghi tệp có xác thực đường dẫn (chặn đường dẫn hệ thống), xác thực URL (chặn localhost/internal). Bảo mật: ghi tệp dùng is_safe_path() để ngăn ghi độc hại. Rất phù hợp cho tổng hợp nội dung, thu thập nghiên cứu và thu thập dữ liệu web, không tốn chi phí API hay phụ thuộc."
 
 ---
 

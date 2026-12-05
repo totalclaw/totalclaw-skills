@@ -1,6 +1,10 @@
 ---
 name: living-room-smoke-detector
 description: 客厅的简单烟雾/火灾探测器。每 5 分钟查询一次 Dirigera 空气传感器，检测超过 250 级的危险 PM2.5 或超过 2000 级的二氧化碳，并在 Mac 扬声器上持续广播紧急警报，直到空气质量恢复正常。作为常规烟雾报警器的备份。
+description_en: "Simple smoke/fire detector for living room. Dirigera air sensors are queried every 5 minutes to detect dangerous PM2.5 above 250 levels or carbon dioxide above 2000 levels and continuously broadcast emergency alerts on your Mac speakers until air quality returns to normal. Acts as a backup to regular smoke alarms."
+description_ar: "كاشف دخان/حريق بسيط لغرفة المعيشة. يتم الاستعلام عن مستشعرات الهواء Dirigera كل 5 دقائق للكشف عن PM2.5 الخطير فوق مستويات 250 أو ثاني أكسيد الكربون فوق مستويات 2000 وبث تنبيهات الطوارئ بشكل مستمر على مكبرات صوت Mac حتى تعود جودة الهواء إلى وضعها الطبيعي. يعمل كنسخة احتياطية لأجهزة إنذار الدخان العادية."
+description_ms: "Pengesan asap/kebakaran ringkas untuk ruang tamu. Menyoal sensor udara Dirigera setiap 5 minit, mengesan PM2.5 berbahaya melebihi tahap 250 atau karbon dioksida melebihi tahap 2000, dan menyiarkan penggera kecemasan berterusan melalui pembesar suara Mac sehingga kualiti udara kembali normal. Sebagai sandaran kepada penggera asap biasa."
+description_vi: "Cảm biến khói/cháy đơn giản cho phòng khách. Truy vấn cảm biến không khí Dirigera mỗi 5 phút, phát hiện PM2.5 nguy hiểm vượt mức 250 hoặc CO2 vượt mức 2000, và phát cảnh báo khẩn cấp liên tục qua loa Mac cho đến khi chất lượng không khí trở lại bình thường. Dùng làm dự phòng cho báo cháy thông thường."
 
 ---
 

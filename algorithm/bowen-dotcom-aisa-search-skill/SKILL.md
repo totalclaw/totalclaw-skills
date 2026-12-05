@@ -1,6 +1,10 @@
 ---
 name: openclaw-search
 description: 智能搜索代理。跨网络、学者、Tavily 和 Perplexity Sonar 模型的多源检索。
+description_en: "Intelligent search agent. Multi-source retrieval across Web, Scholar, Tavily and Perplexity Sonar models."
+description_ar: "وكيل البحث الذكي. استرجاع متعدد المصادر عبر نماذج Web وScholar وTavily وPerplexity Sonar."
+description_ms: "Ejen carian pintar. Perolehan semula berbilang sumber merentas web, sarjana, Tavily dan model Perplexity Sonar."
+description_vi: "Tác nhân tìm kiếm thông minh. Truy xuất đa nguồn trên web, học thuật, Tavily và các mô hình Perplexity Sonar."
 homepage: https://openclaw.ai
 metadata: {"openclaw":{"emoji":"🔎","requires":{"bins":["curl","python3"],"env":["AISA_API_KEY"]},"primaryEnv":"AISA_API_KEY"}}
 ---

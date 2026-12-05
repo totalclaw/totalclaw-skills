@@ -1,6 +1,10 @@
 ---
 name: voice-recognition
 description: 使用 OpenAI Whisper CLI 进行本地语音转文本。支持中文、英文等100多种语言，并提供翻译和摘要。
+description_en: "Use OpenAI Whisper CLI for native speech-to-text. Supports more than 100 languages ​​including Chinese and English, and provides translation and summary."
+description_ar: "استخدم OpenAI Whisper CLI لتحويل الكلام الأصلي إلى نص. يدعم أكثر من 100 لغة بما في ذلك الصينية والإنجليزية، ويوفر الترجمة والملخص."
+description_ms: "Gunakan OpenAI Whisper CLI untuk pertuturan-ke-teks setempat. Menyokong lebih 100 bahasa termasuk Cina, Inggeris dan menyediakan terjemahan serta ringkasan."
+description_vi: "Sử dụng OpenAI Whisper CLI để chuyển giọng nói thành văn bản cục bộ. Hỗ trợ hơn 100 ngôn ngữ bao gồm tiếng Trung, tiếng Anh, đồng thời cung cấp tính năng dịch và tóm tắt."
 version: 1.0.0
 ---
 

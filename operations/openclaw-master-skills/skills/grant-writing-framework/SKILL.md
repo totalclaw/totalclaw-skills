@@ -1,6 +1,13 @@
 ---
 name: grant-writing-framework
 description: Write winning grant proposals for nonprofits and social impact organizations. Covers grant research and selection, proposal structure, compelling narrative writing, budget development, evaluation plans, and submission best practices. Use when applying for foundation grants, government funding, corporate sponsorships, or capacity-building grants. Trigger on "write a grant proposal", "grant writing", "apply for funding", "foundation grant", "nonprofit fundraising", "how to get grants".
+description_zh: "为非营利组织和社会影响力组织撰写能赢得资助的拨款提案。涵盖资助研究与选择、提案结构、有说服力的叙述写作、预算编制、评估计划和提交最佳实践。适用于申请基金会拨款、政府资助、企业赞助或能力建设拨款时。触发词包括“write a grant proposal”、“grant writing”、“apply for funding”、“foundation grant”、“nonprofit fundraising”、“how to get grants”。"
+description_ar: >-
+  اكتب مقترحات منح رابحة للمنظمات غير الربحية ومنظمات الأثر الاجتماعي. يغطي البحث عن المنح واختيارها، وهيكل المقترح، وكتابة سرد مقنع، وتطوير الميزانية، وخطط التقييم، وأفضل ممارسات التقديم. استخدمها عند التقديم لمنح المؤسسات، أو التمويل الحكومي، أو الرعايات المؤسسية، أو منح بناء القدرات. المحفزات: "write a grant proposal"، "grant writing"، "apply for funding"، "foundation grant"، "nonprofit fundraising"، "how to get grants".
+description_ms: >-
+  Tulis cadangan geran yang menang untuk organisasi bukan untung dan organisasi impak sosial. Merangkumi penyelidikan dan pemilihan geran, struktur cadangan, penulisan naratif yang menarik, pembangunan belanjawan, pelan penilaian, dan amalan terbaik penyerahan. Gunakan semasa memohon geran yayasan, pembiayaan kerajaan, penajaan korporat, atau geran pembinaan kapasiti. Cetusan pada "write a grant proposal", "grant writing", "apply for funding", "foundation grant", "nonprofit fundraising", "how to get grants".
+description_vi: >-
+  Viết đề xuất tài trợ thuyết phục cho tổ chức phi lợi nhuận và tổ chức tác động xã hội. Bao gồm nghiên cứu và lựa chọn tài trợ, cấu trúc đề xuất, viết tường thuật hấp dẫn, xây dựng ngân sách, kế hoạch đánh giá và thực hành nộp tốt nhất. Dùng khi xin tài trợ từ quỹ, tài trợ chính phủ, tài trợ doanh nghiệp hoặc tài trợ nâng cao năng lực. Kích hoạt khi gặp "write a grant proposal", "grant writing", "apply for funding", "foundation grant", "nonprofit fundraising", "how to get grants".
 ---
 
 # Grant Writing Framework

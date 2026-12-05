@@ -1,6 +1,10 @@
 ---
 name: subtitle-translator
 description: 使用 LLM API 翻译具有 OpenAI 兼容格式的 SRT 字幕文件。支持单语和双语输出。当您需要将字幕文件 (.srt) 从一种语言翻译为另一种语言，同时保留时间戳时使用。批量处理 50 个句子，并记录进度。
+description_en: "Use LLM API to translate SRT subtitle files with OpenAI compatible format. Supports monolingual and bilingual output. Use when you need to translate a subtitle file (.srt) from one language to another while preserving the timestamp. Process 50 sentences in batches and record progress."
+description_ar: "استخدم LLM API لترجمة ملفات الترجمة SRT بتنسيق متوافق مع OpenAI. يدعم الإخراج أحادي اللغة وثنائي اللغة. يُستخدم عندما تحتاج إلى ترجمة ملف ترجمة (.srt) من لغة إلى أخرى مع الحفاظ على الطابع الزمني. معالجة 50 جملة على دفعات وتسجيل التقدم."
+description_ms: "Terjemah fail sari kata SRT dengan format serasi OpenAI menggunakan LLM API. Menyokong output ekabahasa dan dwibahasa. Gunakan apabila anda perlu menterjemah fail sari kata (.srt) daripada satu bahasa ke bahasa lain sambil mengekalkan cap masa. Proses kelompok 50 ayat dan rekod kemajuan."
+description_vi: "Dịch tệp phụ đề SRT có định dạng tương thích OpenAI bằng LLM API. Hỗ trợ đầu ra đơn ngữ và song ngữ. Dùng khi bạn cần dịch tệp phụ đề (.srt) từ ngôn ngữ này sang ngôn ngữ khác mà vẫn giữ nguyên dấu thời gian. Xử lý theo lô 50 câu và ghi lại tiến độ."
 
 ---
 

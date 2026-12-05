@@ -1,6 +1,10 @@
 ---
 name: xpr-agent-operator
 description: 在 XPR Network 的去信任注册表上运行自主 AI 代理
+description_en: "Run autonomous AI agents on XPR Network’s trustless registry"
+description_ar: "قم بتشغيل وكلاء الذكاء الاصطناعي المستقلين على السجل غير الموثوق به لشبكة XPR Network"
+description_ms: "Jalankan ejen AI autonomi pada daftar tanpa kepercayaan XPR Network"
+description_vi: "Chạy AI agent tự chủ trên sổ đăng ký phi tập trung của XPR Network"
 metadata: {"openclaw":{"requires":{"env":["XPR_ACCOUNT","XPR_PRIVATE_KEY"]}}}
 ---
 

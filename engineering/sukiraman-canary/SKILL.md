@@ -4,6 +4,10 @@ description: |
   扫描您的 OpenClaw 环境中是否存在泄露的秘密 - API 密钥、令牌、凭据
   .env 文件、已安装的技能和 shell 历史记录。启动时静默运行，深度扫描
   按需。经您许可修复问题。
+description_en: "Scan your OpenClaw environment for leaked secrets — API keys, tokens, credentials, .env files, installed skills, and shell history. Runs silently at startup, with deep scans on demand. Fixes issues with your permission."
+description_ar: "امسح بيئة OpenClaw بحثًا عن أسرار مسربة — مفاتيح API، ورموز، وبيانات اعتماد، وملفات .env، ومهارات مثبتة، وسجل shell. يعمل بصمت عند بدء التشغيل، ويفحص بعمق عند الطلب. يصلح المشكلات بإذنك."
+description_ms: "Imbas persekitaran OpenClaw anda untuk rahsia yang bocor - kunci API, token, kelayakan fail .env, Kemahiran yang dipasang dan sejarah shell. Berjalan senyap semasa permulaan, imbasan mendalam atas permintaan. Betulkan isu dengan kebenaran anda."
+description_vi: "Quét môi trường OpenClaw của bạn để tìm bí mật bị lộ - khóa API, token, thông tin xác thực, tệp .env, Kỹ năng đã cài đặt và lịch sử shell. Chạy im lặng khi khởi động, quét sâu theo yêu cầu. Sửa vấn đề khi được bạn cho phép."
 tags:
   - security
   - secrets

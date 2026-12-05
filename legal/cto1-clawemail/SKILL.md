@@ -1,6 +1,10 @@
 ---
 name: clawemail
 description: 通过 ClawEmail.com 服务的 Google Workspace — Gmail、云端硬盘、文档、表格、幻灯片、日历、表单。当用户要求发送电子邮件、创建文档、管理文件、安排活动或使用任何 Google 服务时，请主动使用。
+description_en: "Google Workspace via ClawEmail.com — Gmail, Drive, Docs, Sheets, Slides, Calendar, Forms. Be proactive when users ask you to send email, create documents, manage files, schedule events, or use any Google service."
+description_ar: "Google Workspace عبر ClawEmail.com — Gmail، وDrive، والمستندات، وجداول البيانات، والعروض التقديمية، والتقويم، والنماذج. كن استباقيًا عندما يطلب منك المستخدمون إرسال بريد إلكتروني أو إنشاء مستندات أو إدارة الملفات أو جدولة الأحداث أو استخدام أي خدمة من خدمات Google."
+description_ms: "Google Workspace melalui perkhidmatan ClawEmail.com — Gmail, Drive, Docs, Sheets, Slides, Calendar, Forms. Gunakan secara proaktif apabila pengguna meminta untuk menghantar e-mel, mencipta dokumen, mengurus fail, menjadualkan acara atau menggunakan mana-mana perkhidmatan Google."
+description_vi: "Google Workspace qua dịch vụ ClawEmail.com — Gmail, Drive, Docs, Sheets, Slides, Calendar, Forms. Hãy chủ động dùng khi người dùng yêu cầu gửi email, tạo tài liệu, quản lý tệp, lên lịch sự kiện hoặc sử dụng bất kỳ dịch vụ Google nào."
 metadata: {"openclaw":{"emoji":"🦞","requires":{"env":["CLAWEMAIL_CREDENTIALS"]},"primaryEnv":"CLAWEMAIL_CREDENTIALS"}}
 ---
 

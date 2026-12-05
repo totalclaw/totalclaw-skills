@@ -8,6 +8,13 @@ description: |
   3. 用户询问 Anthropic/Claude 的使用或限制
   4. 用户询问人工智能的成本或支出
   5. 心跳期间监控使用情况（每日检查）
+description_en: >-
+  Check AI usage for Anthropic and other providers. Use when: 1. Users ask about AI usage, token usage, or quota 2. Users say "what's my AI usage" or "how much have I used" 3. Users ask about Anthropic/Claude usage or limits 4. Users ask about AI cost or spending 5. Monitoring usage during heartbeat (daily check)
+description_ar: "فحص استخدام الذكاء الاصطناعي في Anthropic ومزودين آخرين. متى يُستخدم: 1. يسأل المستخدم عن استخدام الذكاء الاصطناعي أو استخدام الرموز أو الحصة 2. يقول المستخدم «ما مقدار استخدامي للذكاء الاصطناعي» أو «كم استخدمت» 3. يسأل المستخدم عن استخدام أو حدود Anthropic/Claude 4. يسأل المستخدم عن تكلفة الذكاء الاصطناعي أو الإنفاق 5. مراقبة الاستخدام أثناء نبضة القلب (فحص يومي)"
+description_ms: >-
+  Semak penggunaan AI Anthropic dan pembekal lain. Guna apabila: 1. Pengguna bertanya tentang penggunaan AI, penggunaan token atau kuota 2. Pengguna berkata "berapa penggunaan AI saya" atau "berapa banyak saya guna" 3. Pengguna bertanya tentang penggunaan atau had Anthropic/Claude 4. Pengguna bertanya tentang kos atau perbelanjaan AI 5. Pantau penggunaan semasa denyutan jantung (semakan harian)
+description_vi: >-
+  Kiểm tra mức sử dụng AI của Anthropic và các nhà cung cấp khác. Dùng khi: 1. Người dùng hỏi về mức sử dụng AI, mức sử dụng token hoặc hạn ngạch 2. Người dùng nói "mức sử dụng AI của tôi là bao nhiêu" hoặc "tôi đã dùng bao nhiêu" 3. Người dùng hỏi về mức sử dụng hoặc giới hạn của Anthropic/Claude 4. Người dùng hỏi về chi phí hoặc chi tiêu AI 5. Giám sát mức sử dụng trong nhịp tim (kiểm tra hàng ngày)
 
 ---
 

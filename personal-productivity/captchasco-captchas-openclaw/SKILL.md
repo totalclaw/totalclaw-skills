@@ -1,6 +1,10 @@
 ---
 name: captchas-openclaw
 description: CAPTCHAS Agent API 的 OpenClaw 集成指南，包括 OpenResponses 工具架构和插件工具注册。
+description_en: "OpenClaw Integration Guide for CAPTCHAS Agent API, including OpenResponses tool architecture and plug-in tool registration."
+description_ar: "OpenClaw دليل التكامل لوكيل CAPTCHAS API، بما في ذلك بنية أداة OpenResponses وتسجيل أداة المكونات الإضافية."
+description_ms: "Panduan integrasi OpenClaw Ejen CAPTCHAS API, termasuk seni bina alat OpenResponses dan pendaftaran alat pemalam."
+description_vi: "Hướng dẫn tích hợp OpenClaw của CAPTCHAS Agent API, bao gồm kiến trúc công cụ OpenResponses và đăng ký công cụ plugin."
 homepage: https://captchas.co
 metadata: {"openclaw":{"emoji":"🧩","requires":{"env":["CAPTCHAS_API_KEY","CAPTCHAS_ENDPOINT"]},"primaryEnv":"CAPTCHAS_API_KEY"}}
 ---

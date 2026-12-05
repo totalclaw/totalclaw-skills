@@ -2,6 +2,10 @@
 name: openai-image-cli
 version: 1.0.0
 description: 通过 OpenAI 的 GPT Image 和 DALL-E 模型生成、编辑和管理图像。
+description_en: "Generate, edit and manage images via GPT Image and DALL-E models of OpenAI."
+description_ar: "قم بإنشاء الصور وتحريرها وإدارتها عبر نماذج GPT Image وDALL-E الخاصة بـ OpenAI."
+description_ms: "Jana, edit dan urus imej melalui model GPT Image dan DALL-E OpenAI."
+description_vi: "Tạo, chỉnh sửa và quản lý hình ảnh bằng mô hình GPT Image và DALL-E của OpenAI."
 metadata:
   {
     "openclaw": { "emoji": "🎨", "requires": { "bins": ["openai-image"], "envs": ["OPENAI_API_KEY"] } },

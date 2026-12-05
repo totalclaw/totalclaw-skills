@@ -5,6 +5,10 @@ description: |
   当用户共享图表、价格数据或要求市场结构分析时使用。
   涵盖趋势识别、波动高点/低点、结构断裂 (BOS)、特征变化 (CHoCH)、
   流动性区域、订单区块、公允价值缺口 (FVG) 和偏差方向。
+description_en: "Read and analyze the market structure of any trading instrument like a professional trader. Use when users share charts, price data, or request market structure analysis. Covers trend identification, swing highs/lows, break of structure (BOS), change of character (CHoCH), liquidity zones, order blocks, fair value gaps (FVG), and bias direction."
+description_ar: "اقرأ وحلّل بنية السوق لأي أداة تداول كما يفعل المتداول المحترف. استخدمها عندما يشارك المستخدم رسومًا بيانية أو بيانات أسعار أو يطلب تحليل بنية السوق. تغطي تحديد الاتجاه، والقيعان/القمم المتأرجحة، وكسر البنية (BOS)، وتغير الشخصية (CHoCH)، ومناطق السيولة، وكتل الأوامر، وفجوات القيمة العادلة (FVG)، واتجاه الانحياز."
+description_ms: "Baca dan analisis struktur pasaran mana-mana instrumen dagangan seperti pedagang profesional. Digunakan apabila pengguna berkongsi carta, data harga atau meminta analisis struktur pasaran. Merangkumi pengenalpastian trend, ayunan tinggi/rendah, pecahan struktur (BOS), perubahan ciri (CHoCH), zon kecairan, blok pesanan, jurang nilai saksama (FVG) dan arah sisihan."
+description_vi: "Đọc và phân tích cấu trúc thị trường của bất kỳ công cụ giao dịch nào như một nhà giao dịch chuyên nghiệp. Dùng khi người dùng chia sẻ biểu đồ, dữ liệu giá hoặc yêu cầu phân tích cấu trúc thị trường. Bao gồm nhận diện xu hướng, đỉnh/đáy dao động, phá vỡ cấu trúc (BOS), thay đổi đặc tính (CHoCH), vùng thanh khoản, khối lệnh, khoảng trống giá trị hợp lý (FVG) và hướng lệch."
 
 ---
 

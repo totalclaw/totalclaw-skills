@@ -1,6 +1,10 @@
 ---
 name: claudius
 description: 由 Claudius 提供支持的加密智能。获取技术分析、价格和见解。
+description_en: "Crypto intelligence powered by Claudius. Get technical analysis, prices and insights."
+description_ar: "ذكاء التشفير المدعوم من كلوديوس. احصل على التحليل الفني والأسعار والأفكار."
+description_ms: "Kecerdasan kripto dikuasakan oleh Claudius. Dapatkan analisis teknikal, harga dan pandangan."
+description_vi: "Trí tuệ mã hóa được hỗ trợ bởi Claudius. Nhận phân tích kỹ thuật, giá cả và thông tin chi tiết."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: YouTube Thumbnail Generation
 description: "使用每个::sense API 生成具有高点击率设计的值得点击的 YouTube 缩略图"
+description_en: "Use each ::sense API to generate click-worthy YouTube thumbnails with a high click-through rate design"
+description_ar: "استخدم كل ::sense API لإنشاء صور مصغرة على YouTube جديرة بالنقر مع تصميم ذو نسبة نقر إلى ظهور عالية"
+description_ms: "Jana imej kecil YouTube yang patut diklik dengan reka bentuk kadar klik tinggi menggunakan setiap::sense API"
+description_vi: "Tạo hình thu nhỏ YouTube đáng nhấp với thiết kế có tỷ lệ nhấp cao bằng mỗi::sense API"
 metadata:
   category: image-generation
   api: each::sense

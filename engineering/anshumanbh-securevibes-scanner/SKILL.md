@@ -1,6 +1,10 @@
 ---
 name: securevibes-scanner
 description: 在代码库上运行人工智能驱动的应用程序安全扫描。当要求扫描代码中的安全漏洞、生成威胁模型、检查代码中的安全问题、运行增量安全扫描或通过 cron 设置持续安全监控时使用。支持完整扫描（一次性）和增量扫描（cron 驱动，仅新提交）。
+description_en: "Run AI-powered application security scans on your code base. Use when asked to scan code for security vulnerabilities, generate threat models, inspect code for security issues, run incremental security scans, or perform continuous security monitoring via cron Settings. Supports full scan (one-shot) and incremental scan (cron driver, new commits only)."
+description_ar: "قم بإجراء عمليات فحص أمان التطبيقات المدعومة بالذكاء الاصطناعي على قاعدة التعليمات البرمجية الخاصة بك. استخدمه عندما يُطلب منك فحص التعليمات البرمجية بحثًا عن الثغرات الأمنية، أو إنشاء نماذج تهديد، أو فحص التعليمات البرمجية بحثًا عن مشكلات الأمان، أو تشغيل عمليات فحص الأمان المتزايدة، أو إجراء مراقبة أمنية مستمرة عبر cron الإعدادات. يدعم الفحص الكامل (لقطة واحدة) والمسح التزايدي (برنامج التشغيل cron، الالتزامات الجديدة فقط)."
+description_ms: "Jalankan imbasan keselamatan aplikasi dipacu AI pada pangkalan kod. Gunakan apabila diminta mengimbas pangkalan kod untuk kelemahan keselamatan, menjana model ancaman, menyemak isu keselamatan dalam kod, menjalankan imbasan keselamatan inkremental atau pemantauan keselamatan berterusan melalui cron Tetapan. Menyokong imbasan penuh (sekali) dan imbasan inkremental (dipacu cron, komit baharu sahaja)."
+description_vi: "Chạy quét bảo mật ứng dụng do AI điều khiển trên cơ sở mã. Dùng khi được yêu cầu quét lỗ hổng bảo mật trong mã, tạo mô hình mối đe dọa, kiểm tra vấn đề bảo mật trong mã, chạy quét bảo mật tăng dần hoặc giám sát bảo mật liên tục qua cron Cài đặt. Hỗ trợ quét đầy đủ (một lần) và quét tăng dần (do cron điều khiển, chỉ commit mới)."
 
 ---
 

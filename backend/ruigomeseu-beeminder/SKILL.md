@@ -1,6 +1,14 @@
 ---
 name: beeminder
 description: Beeminder API 用于目标跟踪和承诺设备。在检查 Beeminder 目标、添加数据点、查看到期目标、管理承诺或跟踪习惯时使用。触发“beeminder”、“目标到期”、“添加数据点”、“跟踪习惯”、“目标状态”、“脱轨”。
+description_en: >-
+  Beeminder API is used for target tracking and commitment devices. Use when checking Beeminder goals, adding data points, viewing goals due, managing commitments, or tracking habits. Trigger "beeminder", "goal due", "add data point", "track habits", "goal status", "derail".
+description_ar: >-
+  يستخدم Beeminder API لأجهزة تتبع الأهداف والالتزام. يُستخدم عند التحقق من أهداف Beeminder، أو إضافة نقاط البيانات، أو عرض الأهداف المستحقة، أو إدارة الالتزامات، أو تتبع العادات. مشغل "beeminder"، "الهدف المستحق"، "إضافة نقطة بيانات"، "تتبع العادات"، "حالة الهدف"، "الخروج عن المسار".
+description_ms: >-
+  Beeminder API untuk penjejakan matlamat dan peranti komitmen. Gunakan semasa menyemak matlamat Beeminder, menambah titik data, melihat matlamat yang akan tamat, mengurus komitmen atau menjejak tabiat. Pencetus "beeminder", "matlamat tamat", "tambah titik data", "jejak tabiat", "status matlamat", "tergelincir".
+description_vi: >-
+  Beeminder API dùng để theo dõi mục tiêu và thiết bị cam kết. Dùng khi kiểm tra mục tiêu Beeminder, thêm điểm dữ liệu, xem mục tiêu đến hạn, quản lý cam kết hoặc theo dõi thói quen. Kích hoạt "beeminder", "mục tiêu đến hạn", "thêm điểm dữ liệu", "theo dõi thói quen", "trạng thái mục tiêu", "trật bánh".
 
 ---
 

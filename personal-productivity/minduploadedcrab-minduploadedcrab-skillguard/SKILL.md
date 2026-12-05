@@ -1,6 +1,10 @@
 ---
 name: minduploadedcrab-skillguard
 description: "OpenClaw 技能的安全扫描器。在安装前扫描技能是否存在恶意软件、凭证盗窃、数据泄露、提示注入和权限越权。运行： python3 script/skillguard.py scan <skill-directory>"
+description_en: "OpenClaw Security scanner for Skill. Scan Skill for malware, credential theft, data leakage, prompt injection, and privilege override before installation. Run: python3 script/skillguard.py scan <skill-directory>"
+description_ar: "OpenClaw الماسح الضوئي الأمني لـ مهارة. قم بمسح مهارة بحثًا عن البرامج الضارة وسرقة بيانات الاعتماد وتسرب البيانات والحقن الفوري وتجاوز الامتيازات قبل التثبيت. تشغيل: python3 script/skillguard.py scan <skill-directory>"
+description_ms: "Pengimbas keselamatan untuk Kemahiran. Imbas Kemahiran untuk perisian berniat jahat, kecurian kelayakan, kebocoran data, suntikan gesaan dan pelanggaran kebenaran sebelum pemasangan. Jalankan: python3 script/skillguard.py scan <skill-directory>"
+description_vi: "Trình quét bảo mật cho OpenClaw Kỹ năng. Quét Kỹ năng trước khi cài đặt để phát hiện phần mềm độc hại, trộm cắp thông tin xác thực, rò rỉ dữ liệu, tiêm nhiễm lời nhắc và vượt quyền. Chạy: python3 script/skillguard.py scan <skill-directory>"
 version: 1.0.1
 metadata:
   openclaw:

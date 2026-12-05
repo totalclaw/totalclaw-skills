@@ -1,6 +1,10 @@
 ---
 name: kroger
 description: 搜索克罗格产品并通过克罗格 API 将商品添加到克罗格购物车。当用户要求查找杂货、将商品添加到克罗格购物车、查找克罗格商店位置或管理克罗格购物清单时使用。支持产品搜索、购物车管理和按邮政编码查找商店。
+description_en: "Search Kroger products and add items to your Kroger shopping cart with Kroger API. Used when a user is asked to find groceries, add items to a Kroger shopping cart, find a Kroger store location, or manage a Kroger shopping list. Supports product search, shopping cart management and finding stores by zip code."
+description_ar: "ابحث عن منتجات Kroger وأضف عناصر إلى عربة تسوق Kroger الخاصة بك باستخدام Kroger API. يتم استخدامه عندما يُطلب من المستخدم العثور على البقالة، أو إضافة عناصر إلى عربة تسوق Kroger، أو العثور على موقع متجر Kroger، أو إدارة قائمة تسوق Kroger. يدعم البحث عن المنتجات وإدارة عربة التسوق والعثور على المتاجر عن طريق الرمز البريدي."
+description_ms: "Cari produk Kroger dan tambah item ke troli Kroger melalui API Kroger. Gunakan apabila pengguna meminta untuk mencari barangan runcit, menambah item ke troli Kroger, mencari lokasi kedai Kroger atau mengurus senarai beli-belah Kroger. Menyokong carian produk, pengurusan troli dan carian kedai mengikut poskod."
+description_vi: "Tìm kiếm sản phẩm Kroger và thêm mặt hàng vào giỏ hàng Kroger qua API Kroger. Sử dụng khi người dùng yêu cầu tìm tạp hóa, thêm mặt hàng vào giỏ hàng Kroger, tìm vị trí cửa hàng Kroger hoặc quản lý danh sách mua sắm Kroger. Hỗ trợ tìm kiếm sản phẩm, quản lý giỏ hàng và tìm cửa hàng theo mã bưu chính."
 
 ---
 

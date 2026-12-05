@@ -6,6 +6,10 @@ description: |
   并将博客部署到 Cloudflare 或 Vercel。支持 PostgreSQL、SQLite、MongoDB、
   Turso 和 Supabase 数据库，具有 Redis/KV/内存缓存。触发关键词：
   博客、撰写、发布、发布、文章、部署、主题、内容管理。
+description_en: "Enable agents to autonomously create, manage, and publish fully featured blogs. Agents can write posts, upload media, switch between 10 premium design themes, and deploy blogs to Cloudflare or Vercel. Supports PostgreSQL, SQLite, MongoDB, Turso, and Supabase databases, with Redis/KV/in-memory caching. Trigger keywords: blog, write, publish, post, article, deploy, theme, content management."
+description_ar: "تمكين الوكيل من إنشاء مدونات كاملة الوظائف وإدارتها ونشرها بشكل مستقل. يمكن للوكيل كتابة المنشورات ورفع الوسائط والتبديل بين 10 قوالب تصميم متقدمة ونشر المدونة على Cloudflare أو Vercel. يدعم PostgreSQL وSQLite و MongoDB وTurso وSupabase مع تخزين مؤقت Redis/KV/الذاكرة. كلمات التفعيل: مدونة، كتابة، نشر، إصدار، مقال، نشر، قالب، إدارة المحتوى."
+description_ms: "Membolehkan ejen mencipta, mengurus dan menerbitkan blog berfungsi sepenuhnya secara autonomi. Ejen boleh menulis catatan, memuat naik media, bertukar antara 10 tema reka bentuk premium dan menggunakan blog ke Cloudflare atau Vercel. Menyokong pangkalan data PostgreSQL, SQLite, MongoDB, Turso dan Supabase, dengan cache Redis/KV/memori. Kata kunci cetusan: blog, tulis, terbit, siar, artikel, guna, tema, pengurusan kandungan."
+description_vi: "Cho phép tác nhân tự động tạo, quản lý và xuất bản blog đầy đủ chức năng. Tác nhân có thể viết bài, tải lên phương tiện, chuyển đổi giữa 10 chủ đề thiết kế cao cấp và triển khai blog lên Cloudflare hoặc Vercel. Hỗ trợ PostgreSQL, SQLite, MongoDB, Turso và cơ sở dữ liệu Supabase, với bộ nhớ đệm Redis/KV/bộ nhớ. Từ khóa kích hoạt: blog, viết, xuất bản, đăng, bài viết, triển khai, chủ đề, quản lý nội dung."
 allowed-tools:
   - run_command
   - write_to_file

@@ -1,6 +1,10 @@
 ---
 name: skill-security-scanner
 description: 扫描 OpenClaw 技能是否存在安全问题、可疑权限和信任评分。在以下情况下使用：(1) 安装新技能，(2) 审核现有技能，(3) 用户询问技能是否安全，(4) 在运行不受信任的技能之前。
+description_en: "Scan OpenClaw Skill for security issues, suspicious permissions, and trust scores. Use when: (1) installing a new Skill, (2) auditing an existing Skill, (3) a user asks if Skill is safe, (4) before running an untrusted Skill."
+description_ar: "افحص OpenClaw مهارة بحثًا عن مشكلات الأمان والأذونات المشبوهة ونقاط الثقة. يُستخدم عندما: (1) تثبيت مهارة جديد، (2) مراجعة مهارة موجود، (3) يسأل المستخدم عما إذا كان مهارة آمنًا، (4) قبل تشغيل مهارة غير موثوق به."
+description_ms: "Imbas OpenClaw Kemahiran untuk isu keselamatan, kebenaran mencurigakan dan skor kepercayaan. Gunakan dalam situasi: (1) memasang Kemahiran baharu, (2) mengaudit Kemahiran sedia ada, (3) pengguna bertanya sama ada Kemahiran selamat, (4) sebelum menjalankan Kemahiran yang tidak dipercayai."
+description_vi: "Quét OpenClaw Kỹ năng để tìm vấn đề bảo mật, quyền đáng ngờ và điểm tin cậy. Sử dụng trong các trường hợp: (1) cài đặt Kỹ năng mới, (2) kiểm tra Kỹ năng hiện có, (3) người dùng hỏi liệu Kỹ năng có an toàn không, (4) trước khi chạy Kỹ năng không đáng tin cậy."
 metadata: {"openclaw":{"emoji":"🔍"}}
 ---
 

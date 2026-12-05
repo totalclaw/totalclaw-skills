@@ -1,6 +1,10 @@
 ---
 name: golf-tee-times
 description: 搜索任何地点附近的高尔夫开球时间和优惠。查找最便宜的回合，比较跨平台的价格，并获得折扣提示。当询问有关高尔夫、开球时间、球场或预订一轮比赛时使用。
+description_en: "Search golf tee times and deals near any location. Find the cheapest rounds, compare prices across platforms, and get discount tips. Use when asking about golf, tee times, courses or booking a round."
+description_ar: "ابحث عن أوقات جولات الجولف والصفقات بالقرب من أي مكان. ابحث عن أرخص الجولات، وقارن الأسعار عبر المنصات، واحصل على نصائح الخصم. استخدمه عند السؤال عن لعبة الجولف أو أوقات اللعب أو الدورات أو حجز جولة."
+description_ms: "Cari masa tee off dan tawaran golf berhampiran mana-mana lokasi. Cari pusingan termurah, bandingkan harga merentas platform dan dapatkan petua diskaun. Gunakan apabila ditanya tentang golf, masa tee off, padang golf atau menempah satu pusingan."
+description_vi: "Tìm kiếm thời gian phát bóng và ưu đãi golf gần bất kỳ địa điểm nào. Tìm vòng chơi rẻ nhất, so sánh giá giữa các nền tảng và nhận mẹo giảm giá. Sử dụng khi được hỏi về golf, thời gian phát bóng, sân golf hoặc đặt một vòng chơi."
 metadata:
   openclaw:
     emoji: "⛳"

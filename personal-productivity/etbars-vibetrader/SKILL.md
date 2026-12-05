@@ -1,6 +1,10 @@
 ---
 name: vibetrader
 description: 通过自然语言创建和管理人工智能驱动的交易机器人。纸面和实时交易、投资组合监控、回溯测试、股票报价和期权链。
+description_en: "Create and manage AI-powered trading bots via natural language. Paper and live trading, portfolio monitoring, backtesting, stock quotes and option chains."
+description_ar: "قم بإنشاء وإدارة روبوتات التداول التي تعمل بالذكاء الاصطناعي عبر اللغة الطبيعية. التداول الورقي والمباشر، ومراقبة المحفظة، والاختبار الخلفي، وأسعار الأسهم، وسلاسل الخيارات."
+description_ms: "Cipta dan urus bot dagangan berkuasa AI melalui bahasa semula jadi. Dagangan kertas dan langsung, pemantauan portfolio, ujian balik, sebut harga saham dan rantaian opsyen."
+description_vi: "Tạo và quản lý bot giao dịch do AI điều khiển bằng ngôn ngữ tự nhiên. Giao dịch giấy và trực tiếp, giám sát danh mục đầu tư, kiểm thử hồi tố, báo giá cổ phiếu và chuỗi quyền chọn."
 homepage: https://vibetrader.markets
 metadata: {"openclaw":{"homepage":"https://vibetrader.markets","category":"finance","requires":{"env":["VIBETRADER_API_KEY"]}}}
 ---

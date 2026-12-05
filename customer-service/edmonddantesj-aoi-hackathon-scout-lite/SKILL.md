@@ -2,6 +2,10 @@
 name: aoi-hackathon-scout-lite
 version: 0.1.6
 description: 公共安全的黑客马拉松源码注册表+过滤输出（无爬行，无提交）。
+description_en: "Public safety hackathon source code registry + filtered output (no crawling, no submissions)."
+description_ar: "سجل كود مصدر hackathon للسلامة العامة + المخرجات التي تمت تصفيتها (بدون زحف أو إرسال)."
+description_ms: "Daftar sumber hackathon keselamatan awam + output penapisan (tiada crawling, tiada penyerahan)."
+description_vi: "Sổ đăng ký mã nguồn hackathon an toàn công cộng + đầu ra lọc (không thu thập dữ liệu, không gửi)."
 author: Aoineco & Co.
 license: MIT
 ---

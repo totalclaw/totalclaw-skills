@@ -8,6 +8,10 @@ description: |
   用于人机循环决策的推理节点和秘密保险库。
   在定义工作流程、运行模板、检查状态时使用
   发送信号、查询工作流历史记录或可视化 DAG。
+description_en: "Rendis Opcode skill for structured, reliable execution of this type of task."
+description_ar: "مهارة Rendis Opcode تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Rendis Opcode untuk pelaksanaan berstruktur dan boleh dipercayai bagi jenis tugasan ini."
+description_vi: "Skill Rendis Opcode để thực thi có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 license: MIT
 compatibility: >
   Requires Go 1.25+, CGO_ENABLED=1, and gcc or clang.

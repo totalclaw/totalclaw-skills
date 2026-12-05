@@ -1,6 +1,10 @@
 ---
 name: diet-tracker
 description: 追踪每日饮食并计算营养信息，帮助实现减肥目标。当用户提供膳食信息、询问卡路里摄入量、请求剩余卡路里预算或需要膳食记录提醒时使用。在午餐和晚餐时间自动提醒用户通过 cron 作业记录膳食。
+description_en: "Track your daily meals and calculate nutritional information to help achieve your weight loss goals. Used when the user provides meal information, asks about calorie intake, requests a remaining calorie budget, or requires a meal log reminder. Automatically remind users at lunch and dinner times to log meals via the cron job."
+description_ar: "تتبع وجباتك اليومية واحسب المعلومات الغذائية للمساعدة في تحقيق أهدافك في إنقاص الوزن. يتم استخدامه عندما يقدم المستخدم معلومات عن الوجبات، أو يسأل عن السعرات الحرارية، أو يطلب ميزانية السعرات الحرارية المتبقية، أو يطلب تذكيرًا بسجل الوجبات. تذكير المستخدمين تلقائيًا في أوقات الغداء والعشاء بتسجيل الوجبات عبر المهمة cron."
+description_ms: "Jejak diet harian dan kira maklumat pemakanan untuk membantu mencapai matlamat penurunan berat badan. Digunakan apabila pengguna memberikan maklumat hidangan, bertanya tentang pengambilan kalori, meminta baki bajet kalori atau memerlukan peringatan rekod hidangan. Peringatkan pengguna secara automatik pada waktu makan tengah hari dan makan malam untuk merekod hidangan melalui cron."
+description_vi: "Theo dõi chế độ ăn hàng ngày và tính toán thông tin dinh dưỡng, giúp đạt mục tiêu giảm cân. Sử dụng khi người dùng cung cấp thông tin bữa ăn, hỏi về lượng calo nạp vào, yêu cầu ngân sách calo còn lại hoặc cần nhắc nhở ghi chép bữa ăn. Tự động nhắc người dùng ghi chép bữa ăn qua bài tập cron vào giờ ăn trưa và tối."
 
 ---
 

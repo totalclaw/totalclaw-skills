@@ -1,6 +1,13 @@
 ---
 name: onboarding-cro
 description: When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions "onboarding flow," "activation rate," "user activation," "first-run experience," "empty states," "onboarding checklist," "aha moment," or "new user experience." For signup/registration optimization, see signup-flow-cro. For ongoing email sequences, see email-sequence.
+description_zh: "当用户想要优化注册后的引导流程、用户激活、首次运行体验或价值实现时间时使用。也适用于用户提到“引导流程”“激活率”“用户激活”“首次运行体验”“空状态”“引导清单”“顿悟时刻”或“新用户体验”时。关于注册/登记优化，请参阅 signup-flow-cro。关于持续的邮件序列，请参阅 email-sequence。"
+description_ar: >-
+  عندما يريد المستخدم تحسين تجربة التهيئة بعد التسجيل، أو تفعيل المستخدمين، أو تجربة الاستخدام الأولى، أو الوقت حتى تحقيق القيمة. استخدمها أيضًا عندما يذكر المستخدم "تدفق التهيئة" أو "معدل التفعيل" أو "تفعيل المستخدم" أو "تجربة الاستخدام الأولى" أو "الحالات الفارغة" أو "قائمة التهيئة" أو "لحظة الإلهام" أو "تجربة المستخدم الجديد". لتحسين التسجيل/إنشاء الحساب، راجع signup-flow-cro. لتسلسلات البريد الإلكتروني المستمرة، راجع email-sequence.
+description_ms: >-
+  Apabila pengguna ingin mengoptimumkan onboarding selepas pendaftaran, pengaktifan pengguna, pengalaman kali pertama, atau masa-ke-nilai. Juga digunakan apabila pengguna menyebut "aliran onboarding," "kadar pengaktifan," "pengaktifan pengguna," "pengalaman kali pertama," "keadaan kosong," "senarai semak onboarding," "momen aha," atau "pengalaman pengguna baharu." Untuk pengoptimuman pendaftaran/pendaftaran akaun, lihat signup-flow-cro. Untuk urutan e-mel berterusan, lihat email-sequence.
+description_vi: >-
+  Khi người dùng muốn tối ưu hóa quy trình onboarding sau đăng ký, kích hoạt người dùng, trải nghiệm lần đầu hoặc thời gian đạt giá trị. Cũng dùng khi người dùng nhắc đến "onboarding flow", "activation rate", "user activation", "first-run experience", "empty states", "onboarding checklist", "aha moment" hoặc "new user experience". Để tối ưu đăng ký/đăng ký tài khoản, xem signup-flow-cro. Để xem chuỗi email định kỳ, xem email-sequence.
 metadata:
   version: 1.1.0
 ---

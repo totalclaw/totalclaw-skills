@@ -1,6 +1,11 @@
 ---
 name: rtm
 description: 管理 Remember The Milk 任务 — 列出、添加、完成、删除、搜索、优先排序、标记、移动和使用注释注释任务。当用户询问任务、待办事项、待办事项列表、提醒或 Remember The Milk 时使用。
+description_en: "Manage Remember The Milk tasks—list, add, complete, delete, search, prioritize, mark, move, and annotate tasks with comments. Used when the user asks for a task, to-do, to-do list, reminder, or Remember The Milk."
+description_ar: >-
+  إدارة مهام "تذكر الحليب" - قم بإدراج المهام وإضافتها وإكمالها وحذفها والبحث عنها وتحديد أولوياتها ووضع علامة عليها ونقلها وإضافة تعليقات توضيحية إليها. يُستخدم عندما يطلب المستخدم مهمة أو قائمة مهام أو تذكير أو تذكر الحليب.
+description_ms: "Urus tugasan Remember The Milk — senaraikan, tambah, selesaikan, padam, cari, utamakan, tanda, alih dan ulas tugasan dengan nota. Gunakan apabila pengguna bertanya tentang tugasan, perkara perlu dibuat, senarai tugasan, peringatan atau Remember The Milk."
+description_vi: "Quản lý tác vụ Remember The Milk — liệt kê, thêm, hoàn thành, xóa, tìm kiếm, ưu tiên, gắn thẻ, di chuyển và chú thích tác vụ bằng ghi chú. Sử dụng khi người dùng hỏi về tác vụ, việc cần làm, danh sách việc cần làm, nhắc nhở hoặc Remember The Milk."
 metadata:
   {
     "openclaw":

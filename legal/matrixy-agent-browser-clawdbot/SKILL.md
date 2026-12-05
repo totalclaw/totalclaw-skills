@@ -1,6 +1,10 @@
 ---
 name: agent-browser
 description: 无头浏览器自动化 CLI 针对 AI 代理进行了优化，具有可访问性树快照和基于引用的元素选择
+description_en: "Headless browser automation CLI optimized for AI agents, with accessibility tree snapshots and reference-based element selection"
+description_ar: "أتمتة المتصفح بدون مراقبة CLI مُحسّنة لوكلاء الذكاء الاصطناعي، مع لقطات شجرة إمكانية الوصول واختيار العناصر المستندة إلى المرجع"
+description_ms: "Automasi pelayar tanpa kepala CLI dioptimumkan untuk agen AI, dengan petikan pokok kebolehcapaian dan pemilihan elemen berasaskan rujukan"
+description_vi: "Tự động hóa trình duyệt không giao diện CLI được tối ưu cho tác nhân AI, với ảnh chụp cây trợ năng và chọn phần tử dựa trên tham chiếu"
 metadata: {"clawdbot":{"emoji":"🌐","requires":{"commands":["agent-browser"]},"homepage":"https://github.com/vercel-labs/agent-browser"}}
 ---
 

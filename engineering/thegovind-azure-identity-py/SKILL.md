@@ -3,6 +3,14 @@ name: azure-identity-py
 description: |
   用于 Python 身份验证的 Azure Identity SDK。用于 DefaultAzureCredential、托管标识、服务主体和令牌缓存。
   触发器：“azure-identity”、“DefaultAzureCredential”、“身份验证”、“托管标识”、“服务主体”、“凭据”。
+description_en: >-
+  Azure Identity SDK for Python authentication. Use for DefaultAzureCredential, managed identity, service principals, and token caching. Triggers: "azure-identity", "DefaultAzureCredential", "authentication", "managed identity", "service principal", "credentials".
+description_ar: >-
+  Azure Identity SDK لمصادقة Python. يُستخدم مع DefaultAzureCredential والهوية المُدارة والكيانات الخدمية وتخزين الرموز المؤقت. المُشغّلات: "azure-identity"، "DefaultAzureCredential"، "المصادقة"، "الهوية المُدارة"، "الكيان الخدمي"، "بيانات الاعتماد".
+description_ms: >-
+  Azure Identity SDK untuk pengesahan Python. Untuk DefaultAzureCredential, identiti terurus, prinsipal perkhidmatan dan cache token. Pencetus: "azure-identity", "DefaultAzureCredential", "pengesahan", "identiti terurus", "prinsipal perkhidmatan", "kelayakan".
+description_vi: >-
+  Azure Identity SDK dùng cho xác thực Python. Dùng cho DefaultAzureCredential, danh tính được quản lý, service principal và bộ nhớ đệm token. Từ khóa kích hoạt: "azure-identity", "DefaultAzureCredential", "xác thực", "danh tính được quản lý", "service principal", "thông tin xác thực".
 package: azure-identity
 ---
 

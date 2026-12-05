@@ -1,6 +1,10 @@
 ---
 name: pnpm
 description: Node.js 包管理器具有严格的依赖解析。在运行 pnpm 特定命令、配置工作区或使用目录、补丁或覆盖管理依赖项时使用。
+description_en: "Node.js The package manager has strict dependency resolution. Used when running pnpm specific commands, configuring Workspace, or managing dependencies using catalogs, patches, or overrides."
+description_ar: "Node.js يمتلك مدير الحزم دقة تبعية صارمة. يُستخدم عند تشغيل أوامر محددة لـ pnpm، أو تكوين مساحة العمل، أو إدارة التبعيات باستخدام الكتالوجات أو التصحيحات أو التجاوزات."
+description_ms: "Node.js Pengurus pakej mempunyai penyelesaian kebergantungan yang ketat. Gunakan apabila menjalankan arahan khusus pnpm, mengkonfigurasi Ruang Kerja, atau mengurus kebergantungan menggunakan katalog, tampalan atau ganti."
+description_vi: "Node.js Trình quản lý gói có phân giải phụ thuộc nghiêm ngặt. Dùng khi chạy lệnh riêng của pnpm, cấu hình Không gian làm việc hoặc quản lý phụ thuộc bằng catalog, patch hay override."
 metadata:
   author: Anthony Fu
   version: "2026.1.28"

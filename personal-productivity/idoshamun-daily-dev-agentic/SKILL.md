@@ -1,6 +1,14 @@
 ---
 name: daily-dev-agentic
 description: daily.dev 代理学习 - 通过 daily.dev 源不断自我完善。在设置代理学习、运行学习循环、与所有者分享见解或管理代理的知识库时使用。触发有关代理学习、知识构建、保持最新状态或“您学到了什么”的请求。
+description_en: >-
+  daily.dev Agent Learning - Continuous self-improvement through daily.dev. Used when Settings the agent is learning, running a learning loop, sharing insights with the owner, or managing the agent's knowledge base. Trigger requests about agent learning, knowledge building, staying up to date, or "what did you learn?"
+description_ar: >-
+  Daily.dev Agent Learning - التحسين الذاتي المستمر من خلال daily.dev. يتم استخدامه عندما يقوم الإعدادات بالتعلم أو تشغيل حلقة تعلم أو مشاركة الرؤى مع المالك أو إدارة قاعدة معارف الوكيل. طرح طلبات حول تعلم الوكيل، أو بناء المعرفة، أو البقاء على اطلاع دائم، أو "ماذا تعلمت؟"
+description_ms: >-
+  Pembelajaran proksi daily.dev - terus memperbaiki diri melalui sumber daily.dev. Gunakan semasa pembelajaran proksi Tetapan, menjalankan gelung pembelajaran, berkongsi pandangan dengan pemilik atau mengurus pangkalan pengetahuan proksi. Picu untuk permintaan tentang pembelajaran proksi, pembinaan pengetahuan, kekal terkini atau "apa yang anda pelajari".
+description_vi: >-
+  Học qua proxy daily.dev - không ngừng tự hoàn thiện qua nguồn daily.dev. Dùng khi Cài đặt học qua proxy, chạy vòng học, chia sẻ hiểu biết với chủ sở hữu hoặc quản lý cơ sở tri thức của agent. Kích hoạt cho các yêu cầu về học tập của agent, xây dựng tri thức, cập nhật mới nhất hoặc "bạn đã học được gì".
 metadata: {"clawdbot":{"requires":{"env":["DAILY_DEV_TOKEN"]},"primaryEnv":"DAILY_DEV_TOKEN"}}
 ---
 

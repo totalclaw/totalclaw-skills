@@ -1,6 +1,10 @@
 ---
 name: document-multiple-repository
 description: 为具有多个存储库（前端、后端、微服务、wiki）的软件系统生成综合技术文档。当用户请求多存储库文档、整合架构视图、存储库映射或来自多个本地存储库的文档时使用。
+description_en: "Generate comprehensive technical documentation for software systems with multiple repositories (frontend, backend, microservices, wiki). Used when users request multi-repository documents, consolidated schema views, repository mappings, or documents from multiple local repositories."
+description_ar: "قم بإنشاء وثائق فنية شاملة لأنظمة البرامج ذات المستودعات المتعددة (الواجهة الأمامية، والواجهة الخلفية، والخدمات الصغيرة، ويكي). يُستخدم عندما يطلب المستخدمون مستندات متعددة المستودعات، أو عروض المخطط الموحدة، أو تعيينات المستودعات، أو المستندات من مستودعات محلية متعددة."
+description_ms: "Hasilkan dokumentasi teknikal menyeluruh untuk sistem perisian dengan berbilang repositori (frontend, backend, mikroservis, wiki). Gunakan apabila pengguna meminta dokumentasi berbilang repositori, pandangan seni bina bersepadu, pemetaan repositori atau dokumentasi daripada berbilang repositori tempatan."
+description_vi: "Tạo tài liệu kỹ thuật tổng hợp cho hệ thống phần mềm có nhiều kho lưu trữ (frontend, backend, microservice, wiki). Dùng khi người dùng yêu cầu tài liệu đa kho lưu trữ, hợp nhất góc nhìn kiến trúc, bản đồ kho lưu trữ hoặc tài liệu từ nhiều kho lưu trữ cục bộ."
 version: 0.1.0
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: teamo-lite
 description: 用于 teamo lite 任务的 AI 代理
+description_en: "AI agent for teamo lite tasks"
+description_ar: "وكيل الذكاء الاصطناعي لمهام Teamo Lite"
+description_ms: "Ejen AI untuk tugasan teamo lite"
+description_vi: "AI agent cho tác vụ teamo lite"
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: "presearch-search"
 description: 生产就绪的人工智能代理去中心化搜索。通过分布式节点基础设施进行隐私第一、未经审查的网络搜索。
+description_en: "Production-ready artificial intelligence agent for decentralized search. Privacy-first, uncensored web search via a distributed node infrastructure."
+description_ar: "وكيل ذكاء اصطناعي جاهز للإنتاج للبحث اللامركزي. الخصوصية أولاً، بحث الويب غير الخاضع للرقابة عبر البنية التحتية للعقدة الموزعة."
+description_ms: "Carian terdesentralisasi ejen AI sedia pengeluaran. Carian web mengutamakan privasi dan tanpa penapisan melalui infrastruktur nod teragih."
+description_vi: "Tìm kiếm phi tập trung cho tác nhân AI sẵn sàng sản xuất. Tìm kiếm web ưu tiên quyền riêng tư, không kiểm duyệt qua hạ tầng nút phân tán."
 
 ---
 

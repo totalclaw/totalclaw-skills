@@ -1,6 +1,10 @@
 ---
 name: lap-accounting-api
 description: 会计 API 技能。在为公司会计工作时使用。覆盖135个端点。
+description_en: "Accounting API Skill. Used when working for corporate accountants. Covers 135 endpoints."
+description_ar: "المحاسبة API مهارة. يستخدم عند العمل لمحاسبي الشركات. يغطي 135 نقطة نهاية."
+description_ms: "Akauntan API Kemahiran. Digunakan semasa bekerja untuk perakaunan syarikat. Meliputi 135 titik akhir."
+description_vi: "Kế toán API Kỹ năng. Dùng khi làm kế toán cho công ty. Bao phủ 135 điểm cuối."
 version: 1.0.0
 generator: lapsh
 metadata:

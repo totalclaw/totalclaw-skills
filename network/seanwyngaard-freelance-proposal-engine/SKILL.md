@@ -1,6 +1,10 @@
 ---
 name: freelance-proposal-engine
 description: 为 Upwork、Fiverr、Freelancer 和 PeoplePerHour 职位列表生成量身定制的自由职业建议。在撰写提案、竞标演出或回复客户工作帖子时使用。
+description_en: "Generate tailored freelance recommendations for Upwork, Fiverr, Freelancer and PeoplePerHour job listings. Use when writing a proposal, bidding for a gig, or responding to a client job post."
+description_ar: "أنشئ توصيات مخصصة للعمل المستقل لقوائم وظائف Upwork وFiverr وFreelancer وPeoplePerHour. يُستخدم عند كتابة اقتراح، أو تقديم عطاءات لحفلة ما، أو الرد على منشور وظيفة العميل."
+description_ms: "Hasilkan cadangan bebas yang disesuaikan untuk senarai kerja Upwork, Fiverr, Freelancer dan PeoplePerHour. Gunakan semasa menulis cadangan, membida gig atau membalas siaran kerja pelanggan."
+description_vi: "Tạo lời khuyên tự do chuyên biệt cho các tin tuyển dụng trên Upwork, Fiverr, Freelancer và PeoplePerHour. Sử dụng khi viết đề xuất, đấu giá hợp đồng hoặc trả lời bài đăng công việc của khách hàng."
 argument-hint: "[job-description-or-url]"
 allowed-tools: Read, Write, Grep, Glob, Bash, WebFetch, WebSearch
 ---

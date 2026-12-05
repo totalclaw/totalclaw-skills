@@ -4,6 +4,10 @@ description: |
   在申请之前分析 Terraform 计划的风险。对每个变化进行分类
   安全、中等、危险或严重。检测破坏、IAM 更改、
   数据丢失风险和爆炸半径。完全只读——从不运行 apply。
+description_en: "Analyze the risk of a Terraform plan before applying. Classify each change as safe, moderate, dangerous, or critical. Detect destruction, IAM changes, data loss risks, and blast radius. Fully read-only — never runs apply."
+description_ar: "حلّل مخاطر خطة Terraform قبل التقديم. صنّف كل تغيير إلى آمن، أو متوسط، أو خطير، أو حرج. اكتشف التدمير، وتغييرات IAM، ومخاطر فقدان البيانات، ونطاق التأثير. للقراءة فقط تمامًا — لا يشغّل apply أبدًا."
+description_ms: "Analisis risiko pelan Terraform sebelum memohon. Klasifikasikan setiap perubahan sebagai Selamat, Sederhana, Berbahaya atau Kritikal. Kesan pemusnahan, perubahan IAM, risiko kehilangan data dan jejari letupan. Baca sahaja sepenuhnya—tidak pernah jalankan apply."
+description_vi: "Phân tích rủi ro của kế hoạch Terraform trước khi áp dụng. Phân loại từng thay đổi là An toàn, Trung bình, Nguy hiểm hoặc Nghiêm trọng. Phát hiện phá hủy, thay đổi IAM, rủi ro mất dữ liệu và phạm vi ảnh hưởng. Hoàn toàn chỉ đọc — không bao giờ chạy apply."
 version: 0.1.1
 author: Anvil AI
 tags: [terraform, opentofu, iac, infrastructure, devops, risk-assessment, plan-review, security, discord, discord-v2]

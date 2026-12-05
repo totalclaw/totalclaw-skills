@@ -1,6 +1,10 @@
 ---
 name: knowledge-query
 description: "检索知识库并返回相关知识条目。支持语义搜索，按相关性排序，可指定 token 预算控制返回量。"
+description_en: "Searches the knowledge base and returns relevant knowledge entries. Supports semantic search, sorting by relevance, and can specify a token budget to control the return amount."
+description_ar: "يبحث في قاعدة المعرفة ويعيد إدخالات المعرفة ذات الصلة. يدعم البحث الدلالي، والفرز حسب الصلة، ويمكن تحديد ميزانية رمزية للتحكم في مبلغ الإرجاع."
+description_ms: "Cari pangkalan pengetahuan dan kembalikan entri pengetahuan berkaitan. Menyokong carian semantik, disusun mengikut kaitan, bajet token boleh ditentukan untuk mengawal jumlah pulangan."
+description_vi: "Truy xuất cơ sở tri thức và trả về các mục tri thức liên quan. Hỗ trợ tìm kiếm ngữ nghĩa, sắp xếp theo độ liên quan, có thể chỉ định ngân sách token để kiểm soát lượng trả về."
 ---
 
 # KnowledgeQuerySkill — 知识查询

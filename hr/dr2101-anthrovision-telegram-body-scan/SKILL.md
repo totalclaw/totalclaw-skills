@@ -1,6 +1,10 @@
 ---
 name: telegram-body-scan
 description: 使用 AnthroVision 桥接工具在 Telegram 中运行端到端身体扫描测量流程。
+description_en: "Run the end-to-end body scan measurement process in Telegram using the AnthroVision bridge tool."
+description_ar: "قم بتشغيل عملية قياس فحص الجسم من طرف إلى طرف في Telegram باستخدام أداة جسر AnthroVision."
+description_ms: "Gunakan alat jambatan AnthroVision untuk menjalankan aliran pengukuran imbasan badan hujung ke hujung dalam Telegram."
+description_vi: "Chạy quy trình đo quét toàn thân từ đầu đến cuối trong Telegram bằng công cụ cầu nối AnthroVision."
 
 ---
 

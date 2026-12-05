@@ -1,6 +1,10 @@
 ---
 name: overdue-reminders
 description: 查找逾期发票并向客户发送付款提醒 (Zahlungserinnerungen / Mahnungen)。当用户询问未付发票、逾期付款、付款提醒、Mahnung 或追缴付款时使用。
+description_en: "Find overdue invoices and send payment reminders to customers (Zahlungserinnerungen / Mahnungen). Used when the user inquires about unpaid invoices, overdue payments, payment reminders, Mahnung or chase payments."
+description_ar: "ابحث عن الفواتير المتأخرة وأرسل تذكيرات بالدفع إلى العملاء (Zahlungserinnerungen / Mahnungen). يتم استخدامه عندما يستفسر المستخدم عن الفواتير غير المدفوعة أو المدفوعات المتأخرة أو تذكيرات الدفع أو Mahnung أو مدفوعات المطاردة."
+description_ms: "Cari invois tertunggak dan hantar peringatan pembayaran kepada pelanggan (Zahlungserinnerungen / Mahnungen). Gunakan apabila pengguna bertanya tentang invois belum bayar, pembayaran tertunggak, peringatan pembayaran, Mahnung atau kutipan bayaran."
+description_vi: "Tìm hóa đơn quá hạn và gửi nhắc nhở thanh toán cho khách hàng (Zahlungserinnerungen / Mahnungen). Sử dụng khi người dùng hỏi về hóa đơn chưa thanh toán, thanh toán quá hạn, nhắc nhở thanh toán, Mahnung hoặc thu hồi thanh toán."
 version: 1.0.0
 disable-model-invocation: true
 argument-hint: "[client name or 'all']"

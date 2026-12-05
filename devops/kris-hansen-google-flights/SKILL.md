@@ -1,6 +1,10 @@
 ---
 name: google-flights
 description: 在 Google 航班上搜索价格、可用性和优惠。当用户询问航班价格、搜索航班、比较机票、查找最便宜的旅行日期或监控常规航线的价格时使用。支持灵活的日期搜索、过滤器（不间断、价格上限、出发/到达时间）、连接质量评分以及带警报的价格跟踪。
+description_en: "Search prices, availability and deals on Google Flights. Used when users ask about flight prices, search for flights, compare airfares, find the cheapest travel dates, or monitor prices on regular routes. Supports flexible date search, filters (non-stop, price cap, departure/arrival time), connection quality rating and price tracking with alerts."
+description_ar: "ابحث عن الأسعار والتوافر والصفقات على Google Flights. يُستخدم عندما يسأل المستخدمون عن أسعار رحلات الطيران، أو يبحثون عن رحلات جوية، أو يقارنون أسعار رحلات الطيران، أو يجدون أرخص تواريخ السفر، أو يراقبون الأسعار على المسارات العادية. يدعم البحث المرن عن التاريخ، والمرشحات (بدون توقف، والحد الأقصى للسعر، ووقت المغادرة/الوصول)، وتقييم جودة الاتصال وتتبع الأسعار مع التنبيهات."
+description_ms: "Cari harga, ketersediaan dan tawaran di Google Flights. Gunakan apabila pengguna bertanya tentang harga penerbangan, mencari penerbangan, membandingkan tiket, mencari tarikh perjalanan termurah atau memantau harga laluan biasa. Menyokong carian tarikh fleksibel, penapis (tanpa henti, had harga, masa berlepas/tiba), penilaian kualiti sambungan dan penjejakan harga dengan makluman."
+description_vi: "Tìm kiếm giá, tình trạng chỗ và ưu đãi trên Google Flights. Dùng khi người dùng hỏi giá vé, tìm chuyến bay, so sánh vé, tìm ngày đi rẻ nhất hoặc theo dõi giá các tuyến thường lệ. Hỗ trợ tìm kiếm ngày linh hoạt, bộ lọc (không dừng, giá tối đa, giờ khởi hành/đến), điểm chất lượng kết nối và theo dõi giá kèm cảnh báo."
 
 ---
 

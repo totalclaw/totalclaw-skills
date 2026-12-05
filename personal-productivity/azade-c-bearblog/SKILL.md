@@ -1,6 +1,10 @@
 ---
 name: bearblog
 description: 在 Bear Blog (bearblog.dev) 上创建和管理博客文章。支持扩展 Markdown、自定义属性和基于浏览器的发布。
+description_en: "Create and manage blog posts on Bear Blog (bearblog.dev). Supports extension Markdown, custom attributes, and browser-based publishing."
+description_ar: "قم بإنشاء وإدارة منشورات المدونة على Bear Blog (bearblog.dev). يدعم الامتداد Markdown والسمات المخصصة والنشر المستند إلى المتصفح."
+description_ms: "Cipta dan urus catatan blog pada Bear Blog (bearblog.dev). Menyokong sambungan Markdown, atribut tersuai dan penerbitan berasaskan pelayar."
+description_vi: "Tạo và quản lý bài viết blog trên Bear Blog (bearblog.dev). Hỗ trợ tiện ích mở rộng Markdown, thuộc tính tùy chỉnh và xuất bản dựa trên trình duyệt."
 metadata: {"clawdbot":{"emoji":"🐻","homepage":"https://bearblog.dev","requires":{"config":["browser.enabled"]}}}
 ---
 

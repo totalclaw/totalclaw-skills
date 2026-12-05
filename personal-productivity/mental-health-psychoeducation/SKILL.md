@@ -2,6 +2,13 @@
 name: mental-health-psychoeducation
 description: |
   关于心理健康状况、治疗方式、循证应对技术、精神药物和自我评估框架的综合心理教育。仅提供教育资源，不提供医疗建议、诊断或治疗。在学习心理健康概念、了解治疗方案、探索应对策略或识别何时寻求专业帮助时使用。触发“心理健康”、“治疗类型”、“应对策略”、“焦虑”、“抑郁”、“多动症”、“精神科药物”、“我什么时候应该去看治疗师”。
+description_en: >-
+  Comprehensive psychoeducation on mental health conditions, treatment modalities, evidence-based coping techniques, psychiatric medications, and self-assessment frameworks. Provides educational resources only, not medical advice, diagnosis, or treatment. Use when learning about mental health concepts, understanding treatment options, exploring coping strategies, or identifying when to seek professional help. Triggers on "mental health", "therapy types", "coping strategies", "anxiety", "depression", "ADHD", "psychiatric medication", "when should I see a therapist".
+description_ar: >-
+  تعليم نفسي شامل حول حالات الصحة النفسية، وطرق العلاج، وتقنيات التكيف القائمة على الأدلة، والأدوية النفسية، وأطر التقييم الذاتي. يقدم موارد تعليمية فقط، وليس نصائح طبية أو تشخيصًا أو علاجًا. استخدمها عند تعلم مفاهيم الصحة النفسية، أو فهم خيارات العلاج، أو استكشاف استراتيجيات التكيف، أو تحديد متى يُطلب مساعدة مهنية. محفزات: "الصحة النفسية"، "أنواع العلاج"، "استراتيجيات التكيف"، "القلق"، "الاكتئاب"، "ADHD"، "الأدوية النفسية"، "متى يجب أن أرى معالجًا".
+description_ms: >-
+  Psikoedukasi komprehensif tentang keadaan kesihatan mental, kaedah rawatan, teknik daya tindak berasaskan bukti, ubat psikotropik dan rangka kerja penilaian kendiri. Sumber pendidikan sahaja, bukan nasihat perubatan, diagnosis atau rawatan. Gunakan semasa mempelajari konsep kesihatan mental, memahami Penyelesaian rawatan, meneroka strategi daya tindak atau mengenal pasti bila perlu mendapatkan bantuan profesional. Cetusan "kesihatan mental", "jenis rawatan", "strategi daya tindak", "kebimbangan", "kemurungan", "ADHD", "ubat psikiatri", "bila patut saya berjumpa ahli terapi".
+description_vi: "Giáo dục tâm lý tổng hợp về tình trạng sức khỏe tâm thần, phương pháp điều trị, kỹ thuật ứng phó dựa trên bằng chứng, thuốc tâm thần và khung tự đánh giá. Chỉ cung cấp tài nguyên giáo dục, không đưa ra lời khuyên y tế, chẩn đoán hay điều trị. Dùng khi tìm hiểu khái niệm sức khỏe tâm thần, tìm hiểu Giải pháp điều trị, khám phá chiến lược ứng phó hoặc nhận biết khi nào cần tìm trợ giúp chuyên môn. Kích hoạt với “sức khỏe tâm thần”, “loại điều trị”, “chiến lược ứng phó”, “lo âu”, “trầm cảm”, “ADHD”, “thuốc tâm thần”, “khi nào tôi nên gặp trị liệu viên”."
 
 ---
 

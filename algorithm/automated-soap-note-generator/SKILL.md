@@ -5,6 +5,10 @@ description: 转换非结构化临床输入（听写、笔录或粗略的
   documentation. Use ONLY for initial documentation draft generation; ALL output 
   requires physician review before entering patient records. Not for complex cases 
   requiring nuanced clinical reasoning.
+description_en: "Convert unstructured clinical input (dictation, transcripts or rough"
+description_ar: "تحويل المدخلات السريرية غير المنظمة (الإملاء، النصوص أو الخام"
+description_ms: "Tukar input klinikal tidak berstruktur (dikte, transkrip atau kasar"
+description_vi: "Chuyển đổi đầu vào lâm sàng phi cấu trúc (đọc chính tả, bản ghi hoặc thô"
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

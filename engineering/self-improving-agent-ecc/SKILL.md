@@ -2,6 +2,10 @@
 name: self-improving-agent
 description: |
   基于本能的持续学习系统。通过置信度评分捕获原子学习（本能），支持项目范围与全局范围，并将本能发展为技能/命令/代理。在以下情况下使用：(1) 命令失败，(2) 用户纠正您，(3) 发现模式，(4) 需要回顾或发展学到的行为。支持 v1（基于 markdown）和 v2（基于 instinct）模式。
+description_en: "Instinct-based continuous learning system. Captures atomic learnings (instincts) via confidence scoring, supports project scope and global scope, and evolves instincts into skills/commands/agents. Use when: (1) a command fails, (2) the user corrects you, (3) you discover a pattern, (4) you need to review or evolve learned behaviors. Supports v1 (markdown-based) and v2 (instinct-based) modes."
+description_ar: "نظام تعلّم مستمر قائم على الغريزة. يلتقط التعلّمات الذرية (الغرائز) عبر تقييم الثقة، ويدعم النطاق الخاص بالمشروع والنطاق العام، ويطوّر الغرائز إلى مهارات/أوامر/وكلاء. يُستخدم في الحالات التالية: (1) فشل أمر، (2) تصحيح المستخدم لك، (3) اكتشاف نمط، (4) الحاجة إلى مراجعة السلوكيات المتعلَّمة أو تطويرها. يدعم النمط v1 (القائم على markdown) والنمط v2 (القائم على instinct)."
+description_ms: "Sistem pembelajaran berterusan berasaskan naluri. Tangkap pembelajaran atom (naluri) melalui penilaian keyakinan, sokong skop projek dan global, serta kembangkan naluri menjadi Kemahiran/arahan/ejen. Gunakan apabila: (1) arahan gagal, (2) pengguna membetulkan anda, (3) menemui corak, (4) perlu menyemak atau mengembangkan tingkah laku yang dipelajari. Menyokong mod v1 (berasaskan markdown) dan v2 (berasaskan instinct)."
+description_vi: "Hệ thống học liên tục dựa trên bản năng. Ghi lại các học tập nguyên tử (bản năng) thông qua chấm điểm độ tin cậy, hỗ trợ phạm vi dự án và phạm vi toàn cục, đồng thời phát triển bản năng thành Kỹ năng/lệnh/tác nhân. Dùng khi: (1) lệnh thất bại, (2) người dùng sửa bạn, (3) phát hiện mẫu, (4) cần xem lại hoặc phát triển hành vi đã học. Hỗ trợ chế độ v1 (dựa trên markdown) và v2 (dựa trên instinct)."
 metadata:
   version: "2.1"
   origin: "ECC + OpenClaw"

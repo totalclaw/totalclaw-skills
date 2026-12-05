@@ -1,6 +1,10 @@
 ---
 name: paperless-ngx
 description: 通过 REST API 与 Paperless-ngx 文档管理系统交互。当用户想要在 Paperless-ngx 实例中搜索、上传、下载、组织文档、管理标签、通讯员或文档类型时使用。
+description_en: "Interact with the Paperless-ngx document management system via REST API. Used when the user wants to search, upload, download, organize documents, manage tags, correspondents or document types in a Paperless-ngx instance."
+description_ar: "تفاعل مع نظام إدارة المستندات Paperless-ngx عبر REST API. يُستخدم عندما يريد المستخدم البحث عن المستندات أو تحميلها أو تنزيلها أو تنظيمها أو إدارة العلامات أو المراسلات أو أنواع المستندات في مثيل Paperless-ngx."
+description_ms: "Berinteraksi dengan sistem pengurusan dokumen Paperless-ngx melalui REST API. Gunakan apabila pengguna ingin mencari, memuat naik, memuat turun, menyusun dokumen, mengurus tag, koresponden atau jenis dokumen dalam instans Paperless-ngx."
+description_vi: "Tương tác với hệ thống quản lý tài liệu Paperless-ngx qua REST API. Sử dụng khi người dùng muốn tìm kiếm, tải lên, tải xuống, sắp xếp tài liệu, quản lý thẻ, người gửi hoặc loại tài liệu trong phiên bản Paperless-ngx."
 
 ---
 

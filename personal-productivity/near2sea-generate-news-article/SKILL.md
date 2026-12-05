@@ -1,6 +1,10 @@
 ---
 name: generate_news_article
 description: 从 SerpAPI Google 搜索结果生成带有图像的单独 Markdown 文章
+description_en: "Generate separate Markdown article with image from SerpAPI Google search results"
+description_ar: "أنشئ مقالة Markdown منفصلة تحتوي على صورة من نتائج بحث Google SerpAPI"
+description_ms: "Jana artikel Markdown berasingan dengan imej daripada hasil carian Google SerpAPI"
+description_vi: "Tạo bài viết Markdown riêng lẻ kèm hình ảnh từ kết quả tìm kiếm Google SerpAPI"
 homepage:
 metadata: {"clawdbot":{"emoji":"📰","requires":["serpapi"]}}
 ---

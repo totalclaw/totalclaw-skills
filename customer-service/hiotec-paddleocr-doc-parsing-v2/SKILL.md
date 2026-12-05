@@ -1,6 +1,10 @@
 ---
 name: paddleocr-doc-parsing
 description: 使用 PaddleOCR 的 API 解析文档。支持图像和 PDF 的同步和异步模式。
+description_en: "Use PaddleOCR's API to parse the document. Supports synchronous and asynchronous modes for images and PDFs."
+description_ar: "استخدم API الخاص بـ PaddleOCR لتحليل المستند. يدعم الأوضاع المتزامنة وغير المتزامنة للصور وملفات PDF."
+description_ms: "Huraikan dokumen menggunakan API PaddleOCR. Menyokong mod segerak dan tak segerak untuk imej dan PDF."
+description_vi: "Phân tích tài liệu bằng API của PaddleOCR. Hỗ trợ chế độ đồng bộ và bất đồng bộ cho hình ảnh và PDF."
 homepage: https://www.paddleocr.com
 metadata:
   {

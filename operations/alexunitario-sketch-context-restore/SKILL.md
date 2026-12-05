@@ -4,6 +4,14 @@ description: |
   当用户想要“从我们上次停下的地方继续”时恢复对话上下文的技能。
   读取压缩的上下文文件，提取关键信息（最近的操作、项目、任务），
   并提供结构化输出以帮助用户快速恢复工作。
+description_en: >-
+  Skill to restore conversation context when the user wants to "continue from where we left off". Reads the compressed context file, extracts key information (recent actions, projects, tasks), and provides structured output to help the user quickly resume work.
+description_ar: >-
+  مهارة لاستعادة سياق المحادثة عندما يريد المستخدم "المتابعة من حيث توقفنا". تقرأ ملفات السياق المضغوطة وتستخرج المعلومات الأساسية (أحدث الإجراءات والمشاريع والمهام) وتقدم مخرجات منظمة لمساعدة المستخدم على استئناف العمل بسرعة.
+description_ms: >-
+  Pulihkan Kemahiran konteks Sembang apabila pengguna ingin "teruskan dari tempat kami berhenti". Baca fail konteks termampat, ekstrak maklumat utama (tindakan terkini, projek, tugasan), dan berikan output berstruktur untuk membantu pengguna menyambung semula kerja dengan pantas.
+description_vi: >-
+  Khôi phục Kỹ năng ngữ cảnh Trò chuyện khi người dùng muốn "tiếp tục từ nơi chúng ta đã dừng lại". Đọc tệp ngữ cảnh đã nén, trích xuất thông tin chính (hành động gần đây, dự án, nhiệm vụ) và cung cấp đầu ra có cấu trúc để giúp người dùng nhanh chóng khôi phục công việc.
 
 ---
 

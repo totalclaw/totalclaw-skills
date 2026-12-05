@@ -1,6 +1,10 @@
 ---
 name: zepto
 description: Order groceries from Zepto in seconds. Just say what you need, get a payment link on WhatsApp, pay on your phone, done. Remembers your usual items. Works across India where Zepto delivers.
+description_zh: "几秒钟内从 Zepto 订购杂货。只需说出你需要什么，在 WhatsApp 上收到支付链接，在手机上付款，完成。会记住你常买的商品。适用于 Zepto 配送覆盖的印度各地。"
+description_ar: "اطلب البقالة من Zepto في ثوانٍ. قل فقط ما تحتاجه، واحصل على رابط دفع على WhatsApp، وادفع على هاتفك، وانتهى. يتذكّر عناصرك المعتادة. يعمل في أنحاء الهند حيث توصّل Zepto."
+description_ms: "Pesan barangan runcit daripada Zepto dalam beberapa saat. Cukup sebut apa yang anda perlukan, dapatkan pautan pembayaran di WhatsApp, bayar pada telefon anda, selesai. Mengingati barangan biasa anda. Berfungsi di seluruh India di mana Zepto menghantar."
+description_vi: "Đặt hàng tạp hóa từ Zepto trong vài giây. Chỉ cần nói bạn cần gì, nhận liên kết thanh toán trên WhatsApp, thanh toán trên điện thoại, xong. Ghi nhớ món quen của bạn. Hoạt động khắp Ấn Độ nơi Zepto giao hàng."
 metadata: {"openclaw":{"emoji":"🛒","requires":{"config":["browser.enabled"]}}}
 ---
 

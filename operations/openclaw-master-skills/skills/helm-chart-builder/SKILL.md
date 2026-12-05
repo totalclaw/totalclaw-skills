@@ -1,6 +1,10 @@
 ---
 name: "helm-chart-builder"
 description: "Helm chart development agent skill and plugin for Claude Code, Codex, Gemini CLI, Cursor, OpenClaw — chart scaffolding, values design, template patterns, dependency management, security hardening, and chart testing. Use when: user wants to create or improve Helm charts, design values.yaml files, implement template helpers, audit chart security (RBAC, network policies, pod security), manage subcharts, or run helm lint/test."
+description_zh: "面向 Claude Code、Codex、Gemini CLI、Cursor、TotalClaw 的 Helm chart 开发代理技能与插件——chart 脚手架、values 设计、模板模式、依赖管理、安全加固和 chart 测试。适用场景：用户想要创建或改进 Helm chart、设计 values.yaml 文件、实现模板辅助函数、审计 chart 安全（RBAC、网络策略、Pod 安全）、管理子 chart，或运行 helm lint/test。"
+description_ar: "مهارة وكيل وإضافة لتطوير مخططات Helm لـ Claude Code وCodex وGemini CLI وCursor وTotalClaw — هيكلة المخططات وتصميم القيم وأنماط القوالب وإدارة التبعيات وتقوية الأمان واختبار المخططات. استخدمها عندما: يرغب المستخدم في إنشاء مخططات Helm أو تحسينها، أو تصميم ملفات values.yaml، أو تنفيذ مساعدات القوالب، أو تدقيق أمان المخططات (RBAC وسياسات الشبكة وأمان الحاويات)، أو إدارة المخططات الفرعية، أو تشغيل helm lint/test."
+description_ms: "Kemahiran ejen pembangunan carta Helm dan pemalam untuk Claude Code, Codex, Gemini CLI, Cursor, TotalClaw — perancah carta, reka bentuk values, corak templat, pengurusan kebergantungan, pengukuhan keselamatan, dan ujian carta. Gunakan apabila: pengguna ingin mencipta atau menambah baik carta Helm, merekabentuk fail values.yaml, melaksanakan pembantu templat, mengaudit keselamatan carta (RBAC, dasar rangkaian, keselamatan pod), mengurus subcarta, atau menjalankan helm lint/test."
+description_vi: "Kỹ năng và plugin tác nhân phát triển biểu đồ Helm cho Claude Code, Codex, Gemini CLI, Cursor, TotalClaw — tạo khung biểu đồ, thiết kế values, mẫu template, quản lý phụ thuộc, tăng cường bảo mật và kiểm thử biểu đồ. Dùng khi: người dùng muốn tạo hoặc cải thiện biểu đồ Helm, thiết kế tệp values.yaml, triển khai trợ giúp template, kiểm tra bảo mật biểu đồ (RBAC, chính sách mạng, bảo mật pod), quản lý biểu đồ con hoặc chạy helm lint/test."
 license: MIT
 metadata:
   version: 1.0.0

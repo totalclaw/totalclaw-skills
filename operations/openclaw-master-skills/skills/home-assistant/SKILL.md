@@ -1,6 +1,10 @@
 ---
 name: home-assistant
 description: Control Home Assistant smart home devices, run automations, and receive webhook events. Use when controlling lights, switches, climate, scenes, scripts, or any HA entity. Supports bidirectional communication via REST API (outbound) and webhooks (inbound triggers from HA automations).
+description_zh: "控制 Home Assistant 智能家居设备、运行自动化并接收 webhook 事件。当控制灯光、开关、温控、场景、脚本或任何 HA 实体时使用。支持通过 REST API（出站）和 webhook（来自 HA 自动化的入站触发）进行双向通信。"
+description_ar: "التحكم في أجهزة المنزل الذكي Home Assistant وتشغيل الأتمتة واستقبال أحداث webhook. استخدمها عند التحكم في الإضاءة أو المفاتيح أو التكييف أو المشاهد أو النصوص البرمجية أو أي كيان HA. تدعم الاتصال ثنائي الاتجاه عبر REST API (صادر) وwebhooks (محفزات واردة من أتمتة HA)."
+description_ms: "Kawal peranti rumah pintar Home Assistant, jalankan automasi, dan terima acara webhook. Gunakan apabila mengawal lampu, suis, iklim, babak, skrip, atau mana-mana entiti HA. Menyokong komunikasi dua hala melalui REST API (keluar) dan webhook (pencetus masuk daripada automasi HA)."
+description_vi: "Điều khiển thiết bị nhà thông minh Home Assistant, chạy tự động hóa và nhận sự kiện webhook. Dùng khi điều khiển đèn, công tắc, khí hậu, cảnh, script hoặc bất kỳ thực thể HA nào. Hỗ trợ giao tiếp hai chiều qua REST API (gửi đi) và webhook (kích hoạt đến từ tự động hóa HA)."
 metadata: {"clawdbot":{"emoji":"🏠","requires":{"bins":["jq","curl"]}}}
 ---
 

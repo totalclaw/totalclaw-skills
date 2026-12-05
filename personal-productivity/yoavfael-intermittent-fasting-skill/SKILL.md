@@ -1,6 +1,10 @@
 ---
 name: fasting-tracker-pro
 description: OpenClaw 间歇性禁食专家。计算饮食时间、跟踪昼夜节律并了解代谢健康的科学。
+description_en: "OpenClaw Intermittent fasting Expert. Calculate meal times, track circadian rhythms, and learn the science of metabolic health."
+description_ar: "خبير OpenClaw في الصيام المتقطع. حساب أوقات الوجبات، وتتبع إيقاعات الساعة البيولوجية، وتعلم علم الصحة الأيضية."
+description_ms: "Pakar puasa berselang-seli OpenClaw. Kira masa makan, jejak irama sirkadian dan fahami sains kesihatan metabolik."
+description_vi: "Chuyên gia nhịn ăn gián đoạn của OpenClaw. Tính thời gian ăn uống, theo dõi nhịp sinh học và hiểu khoa học về sức khỏe chuyển hóa."
 author: yoavfael
 homepage: https://github.com/yoavfael/intermittent-fasting-skill
 version: 1.3.1

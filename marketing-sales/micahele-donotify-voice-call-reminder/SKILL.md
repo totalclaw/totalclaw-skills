@@ -1,6 +1,10 @@
 ---
 name: donotify
 description: 立即发送语音通话提醒或通过 DoNotify 安排未来的通话。
+description_en: "Send voice call reminders instantly or schedule future calls with DoNotify."
+description_ar: "أرسل تذكيرات بالمكالمات الصوتية على الفور أو قم بجدولة المكالمات المستقبلية باستخدام DoNotify."
+description_ms: "Hantar peringatan panggilan suara sekarang atau jadualkan panggilan masa hadapan melalui DoNotify."
+description_vi: "Gửi nhắc nhở cuộc gọi thoại ngay hoặc lên lịch cuộc gọi trong tương lai qua DoNotify."
 version: 1.0.1
 homepage: https://donotifys.com/openclaw
 permissions:

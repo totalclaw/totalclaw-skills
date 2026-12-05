@@ -1,6 +1,10 @@
 ---
 name: cypress-agent-skill
 description: Production-grade Cypress E2E and component testing — selectors, network stubbing, auth, CI parallelization, flake elimination, Page Object Model, and TypeScript support. The complete Cypress skill for AI agents.
+description_zh: "生产级Cypress E2E和组件测试——选择器、网络打桩、认证、CI并行化、消除不稳定测试、页面对象模型和TypeScript支持。面向AI代理的完整Cypress技能。"
+description_ar: "اختبار Cypress E2E والمكوّنات بمستوى الإنتاج — المحددات ومحاكاة الشبكة والمصادقة والتوازي في CI والقضاء على التذبذب ونمط Page Object Model ودعم TypeScript. مهارة Cypress الكاملة لوكلاء الذكاء الاصطناعي."
+description_ms: "Ujian E2E dan komponen Cypress gred pengeluaran — pemilih, stub rangkaian, pengesahan, penyelarian CI, penghapusan flake, Page Object Model, dan sokongan TypeScript. Kemahiran Cypress lengkap untuk ejen AI."
+description_vi: "Kiểm thử E2E và component Cypress cấp production — selector, giả lập mạng, xác thực, song song hóa CI, loại bỏ flake, Page Object Model và hỗ trợ TypeScript. Kỹ năng Cypress đầy đủ cho AI agent."
 user-invocable: true
 metadata: {"openclaw":{"emoji":"🧪","requires":{"anyBins":["cypress","npx"]},"install":[{"id":"npm","kind":"node","package":"cypress","label":"Install Cypress (npm)"}]}}
 ---

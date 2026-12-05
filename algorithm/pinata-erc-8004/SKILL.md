@@ -1,6 +1,10 @@
 ---
 name: pinata-erc-8004
 description: 使用 Pinata IPFS 和 Viem 进行区块链交易，在链上注册并验证 ERC-8004 AI 代理
+description_en: "Blockchain transactions using Pinata IPFS and Viem, register and verify ERC-8004 AI agents on-chain"
+description_ar: "معاملات Blockchain باستخدام Pinata IPFS وViem، قم بالتسجيل والتحقق من وكلاء ERC-8004 AI على السلسلة"
+description_ms: "Daftar dan sahkan agen AI ERC-8004 secara on-chain menggunakan Pinata IPFS dan Viem untuk transaksi blockchain"
+description_vi: "Sử dụng Pinata IPFS và Viem để thực hiện giao dịch blockchain, đăng ký và xác minh tác nhân AI ERC-8004 trên chuỗi"
 homepage: https://eips.ethereum.org/EIPS/eip-8004
 metadata: {"openclaw": {"emoji": "🤖", "requires": {"env": ["PINATA_JWT", "PINATA_GATEWAY_URL", "PRIVATE_KEY"], "bins": ["node"]}, "primaryEnv": "PINATA_JWT"}}
 ---

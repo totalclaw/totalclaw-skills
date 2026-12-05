@@ -1,6 +1,10 @@
 ---
 name: phenosnap-phenotype-extractor
 description: 使用 PhenoSnap 从用户提供的文本中提取临床表型和药物实体，生成带时间戳的 JSON 输出。
+description_en: "Use PhenoSnap to extract clinical phenotypes and drug entities from user-supplied text, producing timestamped JSON output."
+description_ar: "استخدم PhenoSnap لاستخراج الأنماط الظاهرية السريرية والكيانات الدوائية من النص المقدم من المستخدم، مما يؤدي إلى إنتاج مخرجات ذات طابع زمني JSON."
+description_ms: "Ekstrak fenotip klinikal dan entiti ubat daripada teks yang diberikan pengguna menggunakan PhenoSnap, menjana output JSON dengan cap masa."
+description_vi: "Trích xuất thực thể kiểu hình lâm sàng và thuốc từ văn bản do người dùng cung cấp bằng PhenoSnap, tạo đầu ra JSON có dấu thời gian."
 user-invocable: true
 metadata: {"openclaw":{"requires":{"bins":["python3"],"anyBins":["git","curl","powershell"],"env":["HPO_OBO_PATH"]},"primaryEnv":"HPO_OBO_PATH"}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: signl4
 description: 使用 SIGNL4 入站 Webhook（URL 中的团队机密）发送和关闭 SIGNL4 警报。
+description_en: "Send and close SIGNL4 alerts using the SIGNL4 inbound webhook (team secret in URL)."
+description_ar: "أرسل تنبيهات SIGNL4 وأغلقها باستخدام خطاف الويب الوارد لـ SIGNL4 (سر الفريق في URL)."
+description_ms: "Hantar dan tutup amaran SIGNL4 menggunakan Webhook masuk SIGNL4 (rahsia pasukan dalam URL)."
+description_vi: "Gửi và đóng cảnh báo SIGNL4 bằng Webhook đầu vào SIGNL4 (bí mật nhóm trong URL)."
 metadata: {"openclaw":{"emoji":"🚨","requires":{"bins":["curl"],"env":["SIGNL4_TEAM_SECRET"]},"primaryEnv":"SIGNL4_TEAM_SECRET"}}
 ---
 

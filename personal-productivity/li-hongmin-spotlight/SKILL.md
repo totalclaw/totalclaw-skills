@@ -2,6 +2,10 @@
 name: spotlight
 description: |
   使用 macOS Spotlight 索引 (mdfind) 搜索文件和内容。当用户要求搜索 macOS 上的本地文件、文档或目录时使用。支持 PDF、Word 文档、文本文件等中的文本内容搜索。对于大型文档集合，比 grep 快得多。仅适用于启用了 Spotlight 的 macOS 系统。
+description_en: "Use macOS Spotlight indexing (mdfind) to search files and content. Use when users ask to search local files, documents, or directories on macOS. Supports text content search in PDFs, Word documents, text files, and more. Much faster than grep for large document collections. Only works on macOS systems with Spotlight enabled."
+description_ar: "استخدم فهرس macOS Spotlight (mdfind) للبحث في الملفات والمحتوى. استخدمه عندما يطلب المستخدم البحث في الملفات أو المستندات أو الدلائل المحلية على macOS. يدعم البحث في المحتوى النصي داخل PDF ومستندات Word والملفات النصية وغيرها. أسرع بكثير من grep لمجموعات المستندات الكبيرة. يعمل فقط على أنظمة macOS التي تم تمكين Spotlight فيها."
+description_ms: "Gunakan macOS Spotlight index (mdfind) untuk mencari fail dan kandungan. Gunakan apabila pengguna meminta untuk mencari fail, dokumen atau direktori setempat pada macOS. Menyokong carian kandungan teks dalam PDF, dokumen Word, fail teks dan lain-lain. Jauh lebih pantas daripada grep untuk koleksi dokumen besar. Hanya berfungsi pada sistem macOS yang mengaktifkan Spotlight."
+description_vi: "Sử dụng chỉ mục Spotlight (mdfind) của macOS để tìm kiếm tệp và nội dung. Dùng khi người dùng yêu cầu tìm kiếm tệp, tài liệu hoặc thư mục cục bộ trên macOS. Hỗ trợ tìm kiếm nội dung văn bản trong PDF, tài liệu Word, tệp văn bản, v.v. Nhanh hơn nhiều so với grep đối với bộ sưu tập tài liệu lớn. Chỉ áp dụng cho hệ thống macOS đã bật Spotlight."
 
 ---
 

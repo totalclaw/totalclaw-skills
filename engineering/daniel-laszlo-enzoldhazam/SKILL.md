@@ -1,6 +1,10 @@
 ---
 name: enzoldhazam
 description: 控制 NGBS iCON 智能家居恒温器。当用户询问家庭温度、供暖、恒温器控制或想要调节室温时使用。
+description_en: "Control your NGBS iCON smart home thermostat. Used when the user inquires about home temperature, heating, thermostat control or wants to adjust the room temperature."
+description_ar: "تحكم في منظم حرارة المنزل الذكي NGBS iCON. يستخدم عندما يستفسر المستخدم عن درجة حرارة المنزل أو التدفئة أو التحكم في الحرارة أو يريد ضبط درجة حرارة الغرفة."
+description_ms: "Kawal termostat rumah pintar NGBS iCON. Gunakan apabila pengguna bertanya tentang suhu rumah, pemanasan, kawalan termostat atau ingin melaraskan suhu bilik."
+description_vi: "Điều khiển bộ điều nhiệt nhà thông minh NGBS iCON. Dùng khi người dùng hỏi về nhiệt độ nhà, hệ thống sưởi, điều khiển bộ điều nhiệt hoặc muốn điều chỉnh nhiệt độ phòng."
 
 ---
 

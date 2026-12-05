@@ -1,6 +1,10 @@
 ---
 name: conversational-ai-assistant
 description: Natural language interface for querying Greek accounting data. Ask questions in English, get answers from across all system skills.
+description_zh: "用于查询希腊会计数据的自然语言接口。用英语提问，即可从所有系统技能中获得答案。"
+description_ar: "واجهة باللغة الطبيعية للاستعلام عن بيانات المحاسبة اليونانية. اطرح الأسئلة بالإنجليزية واحصل على إجابات من جميع مهارات النظام."
+description_ms: "Antara muka bahasa semula jadi untuk membuat pertanyaan data perakaunan Yunani. Tanya soalan dalam bahasa Inggeris, dapatkan jawapan daripada semua kemahiran sistem."
+description_vi: "Giao diện ngôn ngữ tự nhiên để truy vấn dữ liệu kế toán Hy Lạp. Đặt câu hỏi bằng tiếng Anh, nhận câu trả lời từ tất cả các kỹ năng hệ thống."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

@@ -3,6 +3,10 @@ name: publora-threads
 description: |
   使用 Publora API 将内容发布或安排到线程。使用这个技能
   当用户想要通过 Publora 发布或安排线程帖子时。
+description_en: "Publish or schedule content to Threads with the Publora API. Use this skill when the user wants to publish or schedule Threads posts via Publora."
+description_ar: "استخدم Publora API لنشر المحتوى أو جدولته على Threads. استخدم هذه المهارة عندما يريد المستخدم نشر منشور Threads أو جدولته عبر Publora."
+description_ms: "Gunakan Publora API untuk menerbitkan atau menjadualkan kandungan ke Threads. Gunakan Kemahiran ini apabila pengguna ingin menerbitkan atau menjadualkan siaran Threads melalui Publora."
+description_vi: "Sử dụng Publora API để đăng hoặc lên lịch nội dung lên Threads. Dùng Kỹ năng này khi người dùng muốn đăng hoặc lên lịch bài viết Threads qua Publora."
 
 ---
 

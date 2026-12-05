@@ -2,6 +2,10 @@
 name: nanobanana-pro-fallback
 description: |
   Nano Banana Pro 具有自动模型回退功能 - 通过 Gemini Image API 生成/编辑图像。运行方式：uv run {baseDir}/scripts/generate_image.py --prompt 'desc' --filename 'out.png' [--分辨率 1K|2K|4K] [-i input.png]。支持文本转图像+图像转图像（最多14个）； 1K/2K/4K。后备链：gemini-2.5-flash-image→gemini-2.0-flash-exp。必须使用 uv run，而不是 python3。
+description_en: "Nano Banana Pro with automatic model fallback — generate/edit images via Gemini Image API. Run: uv run {baseDir}/scripts/generate_image.py --prompt 'desc' --filename 'out.png' [--resolution 1K|2K|4K] [-i input.png]. Supports text-to-image + image-to-image (up to 14); 1K/2K/4K. Fallback chain: gemini-2.5-flash-image→gemini-2.0-flash-exp. Must use uv run, not python3."
+description_ar: "Nano Banana Pro مع رجوع تلقائي للنموذج - إنشاء/تحرير الصور عبر Gemini Image API. طريقة التشغيل: uv run {baseDir}/scripts/generate_image.py --prompt 'desc' --filename 'out.png' [--الدقة 1K|2K|4K] [-i input.png]. يدعم تحويل النص إلى صورة + تحويل الصورة إلى صورة (حتى 14)؛ 1K/2K/4K. سلسلة الرجوع: gemini-2.5-flash-image→gemini-2.0-flash-exp. يجب استخدام uv run وليس python3."
+description_ms: "Nano Banana Pro mempunyai ciri fallback model automatik - menjana/mengedit imej melalui Gemini Image API. Cara menjalankan: uv run {baseDir}/scripts/generate_image.py --prompt 'desc' --filename 'out.png' [--resolusi 1K|2K|4K] [-i input.png]. Menyokong teks-ke-imej + imej-ke-imej (maksimum 14); 1K/2K/4K. Rantaian fallback: gemini-2.5-flash-image→gemini-2.0-flash-exp. Mesti guna uv run, bukan python3."
+description_vi: "Nano Banana Pro có tính năng tự động chuyển đổi mô hình dự phòng - tạo/chỉnh sửa hình ảnh qua Gemini Image API. Cách chạy: uv run {baseDir}/scripts/generate_image.py --prompt 'desc' --filename 'out.png' [--độ phân giải 1K|2K|4K] [-i input.png]. Hỗ trợ chuyển văn bản thành hình ảnh + chuyển hình ảnh thành hình ảnh (tối đa 14); 1K/2K/4K. Chuỗi dự phòng: gemini-2.5-flash-image→gemini-2.0-flash-exp. Phải dùng uv run, không dùng python3."
 version: 0.4.4
 license: MIT
 homepage: https://github.com/yazelin/nanobanana-pro

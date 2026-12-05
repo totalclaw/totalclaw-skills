@@ -4,6 +4,10 @@ description: |
   通过追踪号码追踪国际包裹。通过17track支持3100+承运商（中国邮政、DHL、FedEx、UPS、USPS、燕文、菜鸟等）。
   可选：设置 TRACK17_API_KEY 以获得最佳结果。如果没有密钥，则使用 Playwright（无头浏览器）作为后备。
   当用户询问包裹跟踪、发货状态、交货时间或物流查询时使用。
+description_en: "Track international packages by tracking number. Supports 3100+ carriers via 17track (China Post, DHL, FedEx, UPS, USPS, Yanwen, Cainiao, etc.). Optional: set TRACK17_API_KEY for best results. Without a key, falls back to Playwright (headless browser). Use when users ask about package tracking, shipment status, delivery time, or logistics queries."
+description_ar: "تتبع الطرود الدولية عبر رقم التتبع. يدعم أكثر من 3100 ناقل عبر 17track (China Post وDHL وFedEx وUPS وUSPS وYanwen وCainiao وغيرها). اختياري: عيّن TRACK17_API_KEY للحصول على أفضل النتائج. بدون مفتاح، يُستخدم Playwright (متصفح بلا واجهة) كبديل. يُستخدم عندما يسأل المستخدم عن تتبع الطرود أو حالة الشحن أو وقت التسليم أو استفسارات لوجستية."
+description_ms: "Jejak bungkusan antarabangsa melalui nombor penjejakan. Menyokong 3100+ pembawa melalui 17track (China Post, DHL, FedEx, UPS, USPS, Yanwen, Cainiao dll.). Pilihan: Tetapan TRACK17_API_KEY untuk hasil terbaik. Jika tiada kunci, gunakan Playwright (pelayar tanpa kepala) sebagai sandaran. Gunakan apabila pengguna bertanya tentang penjejakan bungkusan, status penghantaran, masa penghantaran atau pertanyaan logistik."
+description_vi: "Theo dõi bưu kiện quốc tế qua số vận đơn. Hỗ trợ hơn 3100 hãng vận chuyển qua 17track (China Post, DHL, FedEx, UPS, USPS, Yanwen, Cainiao, v.v.). Tùy chọn: Cài đặt TRACK17_API_KEY để có kết quả tốt nhất. Nếu không có khóa, dùng Playwright (trình duyệt headless) làm phương án dự phòng. Dùng khi người dùng hỏi về theo dõi bưu kiện, trạng thái vận chuyển, thời gian giao hàng hoặc truy vấn logistics."
 license: MIT
 metadata:
   author: shopme

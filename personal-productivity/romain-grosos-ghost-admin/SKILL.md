@@ -2,6 +2,10 @@
 name: ghost
 description: |
   通过 Admin API v5.x 进行 Ghost CMS 内容管理。在以下情况下使用：(1) 创建、编辑或发布博客文章或静态页面，(2) 管理标签，(3) 上传图像，(4) 阅读会员/新闻通讯/等级信息，(5) 检查网站设置。不适用于：主题管理（需要 Ghost CLI）、webhook 配置、电子邮件发送（发布时自动）、内容导入/导出（使用 Ghost 管理 UI）或多站点设置。
+description_en: "Ghost CMS content management via Admin API v5.x. Use when: (1) creating, editing or publishing blog posts or static pages, (2) managing tags, (3) uploading images, (4) reading members/newsletters/tiers info, (5) checking site settings. Not for: theme management (requires Ghost CLI), webhook configuration, email sending (automatic on publish), content import/export (use Ghost admin UI) or multi-site setup."
+description_ar: "إدارة محتوى Ghost CMS عبر Admin API v5.x. استخدمها في الحالات التالية: (1) إنشاء أو تحرير أو نشر مقالات مدونة أو صفحات ثابتة، (2) إدارة الوسوم، (3) رفع الصور، (4) قراءة معلومات الأعضاء/النشرات الإخبارية/المستويات، (5) فحص إعدادات الموقع. لا تنطبق على: إدارة القوالب (تتطلب Ghost CLI)، تكوين webhook، إرسال البريد الإلكتروني (تلقائي عند النشر)، استيراد/تصدير المحتوى (استخدم واجهة إدارة Ghost) أو إعداد المواقع المتعددة."
+description_ms: "Pengurusan kandungan Ghost CMS melalui Admin API v5.x. Gunakan dalam situasi berikut: (1) cipta, sunting atau terbitkan catatan blog atau halaman statik, (2) urus tag, (3) muat naik imej, (4) baca maklumat ahli/buletin/peringkat, (5) semak Tetapan laman web. Tidak sesuai untuk: pengurusan tema (memerlukan Ghost CLI), konfigurasi webhook, penghantaran e-mel (automatik semasa penerbitan), import/eksport kandungan (gunakan UI pengurusan Ghost) atau Tetapan berbilang tapak."
+description_vi: "Quản lý nội dung Ghost CMS qua Admin API v5.x. Dùng khi: (1) tạo, chỉnh sửa hoặc xuất bản bài blog hoặc trang tĩnh, (2) quản lý thẻ, (3) tải lên hình ảnh, (4) đọc thông tin thành viên/bản tin/cấp bậc, (5) kiểm tra Cài đặt trang web. Không dùng cho: quản lý chủ đề (cần Ghost CLI), cấu hình webhook, gửi email (tự động khi xuất bản), nhập/xuất nội dung (dùng giao diện quản trị Ghost) hoặc Cài đặt nhiều trang."
 homepage: https://github.com/rwx-g/openclaw-skill-ghost
 compatibility: Python 3.9+ · network access to Ghost instance · Admin API Key
 metadata:

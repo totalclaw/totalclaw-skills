@@ -1,6 +1,10 @@
 ---
 name: vault
 description: 采用 AES-256-GCM 加密的安全本地密码存储工具。使用 CLI 命令存储、检索和管理密码。
+description_en: "Secure local password storage with AES-256-GCM encryption. Use the CLI command to store, retrieve, and manage passwords."
+description_ar: "تأمين تخزين كلمات المرور المحلية باستخدام تشفير AES-256-GCM. استخدم الأمر CLI لتخزين كلمات المرور واستردادها وإدارتها."
+description_ms: "Alat storan kata laluan setempat selamat menggunakan penyulitan AES-256-GCM. Guna arahan CLI untuk menyimpan, mendapatkan semula dan mengurus kata laluan."
+description_vi: "Công cụ lưu trữ mật khẩu cục bộ an toàn sử dụng mã hóa AES-256-GCM. Dùng lệnh CLI để lưu trữ, truy xuất và quản lý mật khẩu."
 version: 1.1.2
 author: zuiho-kai
 homepage: https://github.com/zuiho-kai/openclaw-vault

@@ -1,6 +1,10 @@
 ---
 name: chainbase-openapi-skill
 description: 使用精心策划的 OpenAPI 架构、API 密钥身份验证和先读护栏，通过 UXC 操作 Chainbase 索引钱包和代币读取。
+description_en: "Operate Chainbase index wallets and token reads via UXC using a carefully curated OpenAPI architecture, API key authentication, and read-first guardrails."
+description_ar: "قم بتشغيل محافظ مؤشر Chainbase وقراءات الرموز المميزة عبر UXC باستخدام بنية OpenAPI المنسقة بعناية، ومصادقة المفاتيح API، وحواجز الحماية للقراءة أولاً."
+description_ms: "Kendalikan pembacaan dompet dan token terindeks Chainbase melalui UXC menggunakan seni bina OpenAPI, pengesahan kunci API dan pagar keselamatan baca dahulu yang terpilih."
+description_vi: "Vận hành đọc ví và token được lập chỉ mục Chainbase qua UXC bằng kiến trúc OpenAPI được tuyển chọn, xác thực khóa API và rào chắn đọc trước."
 
 ---
 

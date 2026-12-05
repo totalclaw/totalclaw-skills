@@ -1,6 +1,10 @@
 ---
 name: skillguard
 description: 在安装之前通过 SkillGuard API 审核 OpenClaw 技能的安全风险。
+description_en: "Audit OpenClaw Skill for security risks with SkillGuard API before installation."
+description_ar: "قم بمراجعة OpenClaw مهارة للتأكد من المخاطر الأمنية باستخدام SkillGuard API قبل التثبيت."
+description_ms: "Sebelum pemasangan, semak risiko keselamatan melalui SkillGuard API OpenClaw Kemahiran."
+description_vi: "Kiểm tra rủi ro bảo mật của OpenClaw Kỹ năng qua SkillGuard API trước khi cài đặt."
 homepage: https://api.agentsouls.io
 metadata: { "openclaw": { "emoji": "🛡️", "requires": { "bins": ["curl", "jq"] } } }
 ---

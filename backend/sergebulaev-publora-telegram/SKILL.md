@@ -4,6 +4,10 @@ description: |
   使用 Publora API 将内容发布或安排到 Telegram 频道和群组。
   当用户想要通过以下方式发布或安排 Telegram 消息时，请使用此技能
   普布洛拉。
+description_en: "Publish or schedule content to Telegram channels and groups with the Publora API. Use this skill when the user wants to publish or schedule Telegram messages via Publora."
+description_ar: "استخدم Publora API لنشر المحتوى أو جدولته على قنوات ومجموعات Telegram. استخدم هذه المهارة عندما يريد المستخدم نشر رسائل Telegram أو جدولتها عبر Publora."
+description_ms: "Gunakan Publora API untuk menerbitkan atau menjadualkan kandungan ke saluran dan kumpulan Telegram. Gunakan Kemahiran ini apabila pengguna ingin menerbitkan atau menjadualkan mesej Telegram melalui Publora."
+description_vi: "Sử dụng Publora API để đăng hoặc lên lịch nội dung lên kênh và nhóm Telegram. Dùng Kỹ năng này khi người dùng muốn đăng hoặc lên lịch tin nhắn Telegram qua Publora."
 
 ---
 

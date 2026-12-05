@@ -1,6 +1,10 @@
 ---
 name: website-generator
 description: 这项技能可以让您使用人工智能在几秒钟内创建一个专业的、有吸引力的、用户友好的网站。要创建网站，您需要提供项目/业务的名称以及项目/业务的描述（目标、结构等）。
+description_en: "This Skill allows you to use artificial intelligence to create a professional, attractive, user-friendly website in seconds. To create a website, you need to provide a name for your project/business and a description of the project/business (goals, structure, etc.)."
+description_ar: "يتيح لك مهارة هذا استخدام الذكاء الاصطناعي لإنشاء موقع ويب احترافي وجذاب وسهل الاستخدام في ثوانٍ. لإنشاء موقع ويب، يتعين عليك تقديم اسم لمشروعك/عملك ووصفًا للمشروع/العمل (الأهداف، الهيكل، وما إلى ذلك)."
+description_ms: "Kemahiran ini membolehkan anda mencipta laman web profesional, menarik dan mesra pengguna dalam beberapa saat menggunakan kecerdasan buatan. Untuk mencipta laman web, anda perlu memberikan nama projek/perniagaan serta penerangannya (matlamat, struktur, dsb.)."
+description_vi: "Kỹ năng này cho phép bạn tạo một trang web chuyên nghiệp, hấp dẫn và thân thiện với người dùng trong vài giây bằng trí tuệ nhân tạo. Để tạo trang web, bạn cần cung cấp tên dự án/doanh nghiệp và mô tả dự án/doanh nghiệp (mục tiêu, cấu trúc, v.v.)."
 
 ---
 

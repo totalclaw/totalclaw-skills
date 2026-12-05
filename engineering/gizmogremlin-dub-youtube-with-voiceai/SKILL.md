@@ -1,6 +1,10 @@
 ---
 name: dub-youtube-with-voiceai
 description: 使用 Voice.ai TTS 为 YouTube 视频配音。将脚本转换为可发布的配音，其中包含 YouTube 长片和 Shorts 的章节、字幕和音频替换。
+description_en: "Use Voice.ai TTS to voice over YouTube videos. Convert scripts into publishable dubs with chapters, subtitles, and audio replacements for YouTube Features and Shorts."
+description_ar: "استخدم Voice.ai TTS للصوت عبر مقاطع فيديو YouTube. يمكنك تحويل النصوص البرمجية إلى دبلجات قابلة للنشر باستخدام الفصول والترجمات المصاحبة وبدائل الصوت لميزات YouTube وفيديوهات Shorts."
+description_ms: "Alih suara untuk video YouTube menggunakan Voice.ai TTS. Tukar skrip kepada alih suara sedia terbit dengan bab, sari kata dan penggantian audio untuk video panjang dan Shorts YouTube."
+description_vi: "Sử dụng Voice.ai TTS để lồng tiếng cho video YouTube. Chuyển kịch bản thành bản lồng tiếng sẵn sàng xuất bản, bao gồm chương, phụ đề và thay thế âm thanh cho video dài và Shorts trên YouTube."
 version: 0.1.2
 env:
   - VOICE_AI_API_KEY

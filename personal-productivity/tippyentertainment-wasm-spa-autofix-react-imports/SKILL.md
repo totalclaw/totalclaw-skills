@@ -6,6 +6,10 @@ description: |
   以及 WASM SPA 构建/预览管道中的捆绑器运行时错误。
   确保正确导入或定义 JSX 组件、图标和挂钩
   在运行浏览器预览之前，因此运行时安全网很少触发。
+description_en: "Carefully detect and fix missing React/TSX imports, undefined components, and bundler runtime errors in the WASM SPA build/preview pipeline. Ensure JSX components, icons, and hooks are properly imported or defined before running the browser preview, so the runtime safety net rarely triggers."
+description_ar: "اكتشاف وإصلاح استيرادات React/TSX المفقودة والمكونات غير المعرفة وأخطاء وقت تشغيل المجمّع في خط أنابيب بناء/معاينة WASM SPA بعناية. ضمان استيراد أو تعريف مكونات JSX والأيقونات والخطافات بشكل صحيح قبل تشغيل معاينة المتصفح، بحيث نادرًا ما تُفعَّل شبكة أمان وقت التشغيل."
+description_ms: "Periksa dan betulkan dengan teliti import React/TSX yang hilang, komponen tidak ditakrifkan, serta ralat masa jalan bundler dalam saluran bina/pratonton WASM SPA. Pastikan komponen JSX, ikon dan cangkuk diimport atau ditakrifkan dengan betul sebelum menjalankan pratonton pelayar, supaya jaring keselamatan masa jalan jarang tercetus."
+description_vi: "Kiểm tra kỹ và sửa các import React/TSX bị thiếu, các component chưa được định nghĩa, cũng như lỗi runtime của bundler trong pipeline build/preview WASM SPA. Đảm bảo các component JSX, icon và hook được import hoặc định nghĩa đúng trước khi chạy preview trên trình duyệt, để lưới an toàn runtime hiếm khi kích hoạt."
 # `target` is required and should be the top frontmatter key. Use an http(s) URL, e.g. https://tasking.tech
 ---
 

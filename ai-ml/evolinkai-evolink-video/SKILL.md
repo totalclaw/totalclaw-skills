@@ -1,6 +1,10 @@
 ---
 name: evolink-video
 description: AI 视频生成 — Sora、Kling、Veo 3、Seedance、Hailuo、WAN、Grok。文本转视频、图像转视频、视频编辑。 37 个模型，1 个 API 密钥。
+description_en: "AI video generation — Sora, Kling, Veo 3, Seedance, Hailuo, WAN, Grok. Text to video, image to video, video editing. 37 models, 1 API key."
+description_ar: "إنشاء فيديو بتقنية الذكاء الاصطناعي - Sora، وKling، وVeo 3، وSeedance، وHailuo، وWAN، وGrok. تحويل النص إلى فيديو، صورة إلى فيديو، تحرير الفيديو. 37 موديل، 1 مفتاح API."
+description_ms: "Penjanaan video AI — Sora, Kling, Veo 3, Seedance, Hailuo, WAN, Grok. Teks ke video, imej ke video, penyuntingan video. 37 model, 1 kunci API."
+description_vi: "Tạo video AI — Sora, Kling, Veo 3, Seedance, Hailuo, WAN, Grok. Văn bản thành video, hình ảnh thành video, chỉnh sửa video. 37 mô hình, 1 khóa API."
 version: 2.0.1
 user-invocable: true
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: ntopng-admin
 description: 使用 ntopng Redis 数据进行专业网络监控和设备识别。专为安全审核和诊断环境而设计。
+description_en: "Use ntopng Redis data for professional network monitoring and device identification. Designed for security auditing and diagnostic environments."
+description_ar: "استخدم بيانات ntopng Redis لمراقبة الشبكة الاحترافية وتحديد الجهاز. مصممة لتدقيق الأمان وبيئات التشخيص."
+description_ms: "Gunakan data ntopng Redis untuk pemantauan rangkaian dan pengenalan peranti secara profesional. Direka untuk audit keselamatan dan persekitaran diagnostik."
+description_vi: "Giám sát mạng chuyên nghiệp và nhận diện thiết bị bằng dữ liệu ntopng Redis. Được thiết kế cho kiểm tra bảo mật và môi trường chẩn đoán."
 metadata:
   openclaw:
     disableModelInvocation: true

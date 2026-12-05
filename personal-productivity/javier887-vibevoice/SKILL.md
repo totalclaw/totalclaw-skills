@@ -1,6 +1,10 @@
 ---
 name: vibevoice
 description: 使用 Microsoft VibeVoice 的本地西班牙语 TTS。从文本生成自然的语音音频，并针对 WhatsApp 语音消息进行了优化。
+description_en: "Native Spanish TTS using Microsoft VibeVoice. Generates natural-speech audio from text, optimized for WhatsApp voice messages."
+description_ar: "تحويل النص إلى كلام باللغة الإسبانية الأصلية باستخدام Microsoft VibeVoice. يُنشئ صوتًا طبيعيًا من النص، مُحسّنًا للرسائل الصوتية WhatsApp."
+description_ms: "TTS Sepanyol setempat menggunakan Microsoft VibeVoice. Jana audio pertuturan semula jadi daripada teks, dioptimumkan untuk mesej suara WhatsApp."
+description_vi: "TTS tiếng Tây Ban Nha cục bộ bằng Microsoft VibeVoice. Tạo âm thanh giọng nói tự nhiên từ văn bản, được tối ưu cho tin nhắn thoại WhatsApp."
 metadata:
   author: estudiosdurero
   version: "1.0.0"

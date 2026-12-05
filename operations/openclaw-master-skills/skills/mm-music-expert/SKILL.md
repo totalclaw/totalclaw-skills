@@ -1,6 +1,10 @@
 ---
 name: mm-music-expert
 description: Create music with MiniMax music models (music-2.5+, music-2.5). Use when generating songs, instrumental tracks, or chanting from lyrics and style prompts via MiniMax Music Generation API. Guides music novices through an interactive workflow to produce professional-quality music.
+description_zh: "使用 MiniMax 音乐模型（music-2.5+、music-2.5）创作音乐。当需要通过 MiniMax 音乐生成 API 根据歌词和风格提示生成歌曲、器乐曲或吟唱时使用。引导音乐新手通过交互式工作流制作专业品质的音乐。"
+description_ar: "أنشئ موسيقى باستخدام نماذج MiniMax الموسيقية (music-2.5+، music-2.5). استخدمها عند توليد الأغاني أو المقاطع الآلية أو الإنشاد من الكلمات ومطالبات الأسلوب عبر MiniMax Music Generation API. ترشد المبتدئين في الموسيقى عبر سير عمل تفاعلي لإنتاج موسيقى بجودة احترافية."
+description_ms: "Cipta muzik dengan model muzik MiniMax (music-2.5+, music-2.5). Gunakan apabila menjana lagu, trek instrumental atau nyanyian daripada lirik dan gesaan gaya melalui API MiniMax Music Generation. Membimbing pemula muzik melalui aliran kerja interaktif untuk menghasilkan muzik berkualiti profesional."
+description_vi: "Tạo nhạc bằng mô hình nhạc MiniMax (music-2.5+, music-2.5). Dùng khi tạo bài hát, bản nhạc không lời hoặc tụng kinh từ lời bài hát và gợi ý phong cách qua API tạo nhạc MiniMax. Hướng dẫn người mới về nhạc qua quy trình tương tác để tạo nhạc chất lượng chuyên nghiệp."
 ---
 
 # MiniMax Music Expert

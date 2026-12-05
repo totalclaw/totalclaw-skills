@@ -2,6 +2,10 @@
 name: expiring-local-fileshare
 description: |
   让 OpenClaw 通过过期的标记化 HTTP 链接（仅限本地网络/VPN）安全地共享本地工作区中的单个文件。时间是可配置的（默认 1 小时）。可选的一次性访问。 **令牌成本：** 每次使用约 200-500 个令牌（技能主体约 1k 令牌，最小执行开销）。
+description_en: "Let OpenClaw securely share a single file in the local workspace via an expiring tokenized HTTP link (local network/VPN only). Time is configurable (default 1 hour). Optional one-time access. **Token cost:** about 200-500 tokens per use (skill body about 1k tokens, minimal execution overhead)."
+description_ar: "دع OpenClaw يشارك بأمان ملفًا واحدًا من مساحة العمل المحلية عبر روابط HTTP المميزة منتهية الصلاحية (الشبكة المحلية/VPN فقط). الوقت قابل للتكوين (افتراضيًا ساعة واحدة). وصول لمرة واحدة اختياري. **تكلفة الرموز:** حوالي 200-500 رمز لكل استخدام (نص المهارة حوالي 1k رمز، الحد الأدنى من تكلفة التنفيذ)."
+description_ms: "Biarkan OpenClaw berkongsi satu fail dalam Ruang Kerja tempatan dengan selamat melalui pautan HTTP bertoken yang telah tamat tempoh (rangkaian tempatan/VPN sahaja). Masa boleh dikonfigurasikan (lalai 1 jam). Akses sekali sahaja pilihan. **Kos token:** kira-kira 200-500 token setiap penggunaan (badan Kemahiran kira-kira 1k token, overhed pelaksanaan minimum)."
+description_vi: "Để OpenClaw chia sẻ an toàn một tệp trong Không gian làm việc cục bộ qua liên kết HTTP đã mã hóa hết hạn (chỉ mạng cục bộ/VPN). Thời gian có thể cấu hình (mặc định 1 giờ). Truy cập một lần tùy chọn. **Chi phí token:** khoảng 200-500 token mỗi lần dùng (chủ thể Kỹ năng khoảng 1k token, chi phí thực thi tối thiểu)."
 read_when:
   - User asks for a shareable link to a file
   - User mentions "link", "share file", or wants to access a workspace file from browser

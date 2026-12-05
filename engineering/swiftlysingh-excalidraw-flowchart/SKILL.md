@@ -3,6 +3,14 @@ name: Excalidraw Flowchart
 slug: excalidraw-flowchart
 version: 1.1.0
 description: 根据描述创建 Excalidraw 流程图。当用户要求“创建流程图”、“绘制图表”、“可视化流程”、“制作流程图”、“架构图”或讨论工作流/流程可视化时使用。支持 DSL、DOT/Graphviz 和 JSON 格式。
+description_en: >-
+  Create an Excalidraw flowchart based on the description. Used when the user asks to "Create a flowchart", "Draw a diagram", "Visualize a process", "Make a flowchart", "Architecture diagram" or discuss Workflow/process visualization. Supports DSL, DOT/Graphviz and JSON formats.
+description_ar: >-
+  قم بإنشاء مخطط انسيابي Excalidraw بناءً على الوصف. يُستخدم عندما يطلب المستخدم "إنشاء مخطط انسيابي" أو "رسم مخطط" أو "تصور عملية" أو "إنشاء مخطط انسيابي" أو "مخطط معماري" أو مناقشة سير العمل/تصور العملية. يدعم تنسيقات DSL وDOT/Graphviz وJSON.
+description_ms: >-
+  Cipta carta alir Excalidraw berdasarkan penerangan. Gunakan apabila pengguna meminta "cipta carta alir", "lukis rajah", "visualkan proses", "buat carta alir", "rajah seni bina" atau membincangkan Aliran Kerja/visualisasi proses. Menyokong format DSL, DOT/Graphviz dan JSON.
+description_vi: >-
+  Tạo sơ đồ Excalidraw theo mô tả. Dùng khi người dùng yêu cầu "tạo sơ đồ", "vẽ biểu đồ", "trực quan hóa quy trình", "làm sơ đồ quy trình", "sơ đồ kiến trúc" hoặc thảo luận về Quy trình/trực quan hóa quy trình. Hỗ trợ định dạng DSL, DOT/Graphviz và JSON.
 repo: https://github.com/swiftlysingh/excalidraw-skill
 ---
 

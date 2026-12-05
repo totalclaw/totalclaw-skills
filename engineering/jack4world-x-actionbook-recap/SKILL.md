@@ -2,6 +2,14 @@
 name: x-actionbook-recap
 description: |
   使用 Actionbook Rust CLI (actionbook-rs) 工作流程（打开 → 快照/辅助功能树 → 提取“文章”文本）收集、滚动、提取和总结任何句柄的最近 X (Twitter) 帖子（可以选择通过关键字搜索过滤）。当要求分析某个时间窗口（例如过去 7 天）内的句柄、生成中文工作笔记以及从指定帐户发布中性英文回顾（单个帖子或线程）时使用。
+description_en: >-
+  Collect, scroll, extract, and summarize recent X (Twitter) posts from any handle (optionally filtered by keyword search) using the Actionbook Rust CLI (actionbook-rs) workflow (open → snapshot/accessibility tree → extract "article" text). Use when asked to analyze a handle over a time window (e.g., the past 7 days), generate Chinese work notes, and publish a neutral English recap (single post or thread) from a specified account.
+description_ar: >-
+  استخدم سير عمل Actionbook Rust CLI (actionbook-rs) (فتح → لقطة/شجرة إمكانية الوصول → استخراج نص "المقالات") لجمع أحدث منشورات X (Twitter) لأي حساب والتمرير عبرها واستخراجها وتلخيصها (مع إمكانية التصفية عبر البحث بالكلمات المفتاحية). استخدمه عند طلب تحليل حساب خلال نافذة زمنية (مثل آخر 7 أيام)، أو إنشاء ملاحظات عمل بالصينية، أو نشر مراجعة محايدة بالإنجليزية (منشور واحد أو سلسلة) من حساب محدد.
+description_ms: >-
+  Kumpul, tatal, ekstrak dan ringkaskan siaran X (Twitter) terkini bagi mana-mana akaun (pilihan ditapis melalui carian kata kunci) menggunakan aliran Actionbook Rust (actionbook-rs) (buka → petikan/pokok kebolehcapaian → ekstrak teks "artikel"). Gunakan apabila diminta menganalisis akaun dalam tetingkap masa tertentu (contohnya 7 hari lepas), menjana nota kerja Cina dan menerbitkan ulasan neutral bahasa Inggeris (siaran tunggal atau utas) daripada akaun yang ditentukan.
+description_vi: >-
+  Thu thập, cuộn, trích xuất và tóm tắt các bài đăng X (Twitter) gần đây của bất kỳ tài khoản nào (có thể lọc theo tìm kiếm từ khóa) bằng quy trình Actionbook Rust (actionbook-rs) (mở → ảnh chụp/cây trợ năng → trích xuất văn bản "bài viết"). Sử dụng khi được yêu cầu phân tích một tài khoản trong khoảng thời gian (ví dụ: 7 ngày qua), tạo ghi chú công việc bằng tiếng Trung và đăng bài đánh giá tiếng Anh trung lập từ tài khoản được chỉ định (bài đăng đơn hoặc chuỗi).
 
 ---
 

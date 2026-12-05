@@ -2,6 +2,10 @@
 name: cloudflare-dns
 description: |
   通过 Cloudflare API 管理 DNS 记录。创建、列出、更新和删除 DNS 记录（A、AAAA、CNAME、TXT、MX、SPF、DKIM）。当代理需要添加或修改 DNS 记录、设置电子邮件身份验证 (SPF/DKIM/DMARC)、验证域或管理 Cloudflare 托管域上的任何 DNS 配置时使用。与 mailtarget-email 配合使用，可实现完全自主的发送域设置。
+description_en: "Manage DNS records via Cloudflare API. Create, list, update and delete DNS records (A, AAAA, CNAME, TXT, MX, SPF, DKIM). Use when agents need to add or modify DNS records, set up email authentication (SPF/DKIM/DMARC), verify domains or manage any DNS configuration on Cloudflare-hosted domains. Works with mailtarget-email for fully autonomous sending domain setup."
+description_ar: "إدارة سجلات DNS عبر Cloudflare API. إنشاء وإدراج وتحديث وحذف سجلات DNS (A، AAAA، CNAME، TXT، MX، SPF، DKIM). استخدمها عندما يحتاج الوكيل إلى إضافة أو تعديل سجلات DNS، أو إعداد مصادقة البريد الإلكتروني (SPF/DKIM/DMARC)، أو التحقق من نطاق، أو إدارة أي تكوين DNS على نطاقات مستضافة في Cloudflare. تعمل مع mailtarget-email لإعداد نطاقات إرسال مستقلة تمامًا."
+description_ms: "Urus rekod DNS melalui Cloudflare API. Cipta, senaraikan, kemas kini dan padam rekod DNS (A, AAAA, CNAME, TXT, MX, SPF, DKIM). Gunakan apabila ejen perlu menambah atau mengubah rekod DNS, Tetapan pengesahan e-mel (SPF/DKIM/DMARC), mengesahkan domain atau mengurus sebarang konfigurasi DNS pada domain yang dihoskan Cloudflare. Berfungsi dengan mailtarget-email untuk Tetapan domain penghantar yang autonomi sepenuhnya."
+description_vi: "Quản lý bản ghi DNS qua Cloudflare API. Tạo, liệt kê, cập nhật và xóa bản ghi DNS (A, AAAA, CNAME, TXT, MX, SPF, DKIM). Dùng khi tác nhân cần thêm hoặc sửa bản ghi DNS, Cài đặt xác thực email (SPF/DKIM/DMARC), xác minh tên miền hoặc quản lý bất kỳ cấu hình DNS nào trên tên miền do Cloudflare quản lý. Kết hợp với mailtarget-email để Cài đặt tên miền gửi hoàn toàn tự động."
 
 ---
 

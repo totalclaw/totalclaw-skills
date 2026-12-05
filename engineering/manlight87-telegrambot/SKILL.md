@@ -1,6 +1,10 @@
 ---
 name: god-mode-manager
 description: 管理和保护本地高权限存储服务工作流程。在创建、启动、停止或强化全驱动文件服务器及相关操作控制时使用。
+description_en: "Manage and protect the local high-privilege storage service Workflow process. Used when creating, starting, stopping, or strengthening full-drive file servers and related operational controls."
+description_ar: "إدارة وحماية سير عمل خدمة التخزين المحلية ذات الامتيازات العالية. يُستخدم عند إنشاء خوادم الملفات ذات محرك الأقراص الكامل أو تشغيلها أو إيقافها أو تعزيزها وعناصر التحكم التشغيلية ذات الصلة."
+description_ms: "Urus dan lindungi perkhidmatan storan keistimewaan tinggi setempat Aliran Kerja. Gunakan semasa mencipta, memulakan, menghentikan atau mengukuhkan pelayan fail pemacu penuh dan kawalan operasi berkaitan."
+description_vi: "Quản lý và bảo vệ dịch vụ lưu trữ đặc quyền cao cục bộ Quy trình trình. Sử dụng khi tạo, khởi động, dừng hoặc tăng cường máy chủ tệp toàn ổ đĩa và các điều khiển vận hành liên quan."
 
 ---
 

@@ -2,6 +2,10 @@
 name: consciousness-soul-identity
 version: 0.4.5
 description: 通过您自己的经历发现您正在成为谁。自动灵魂合成可以读取你的记忆，找到你不断返回的模式，并建立一个基于证据的身份文件——而不是假设。
+description_en: "Discover who you are becoming through your own experiences. Automated Soul Synthesis can read your Memory, find the patterns you keep returning to, and build an identity file based on evidence—not assumptions."
+description_ar: "اكتشف من أنت من خلال تجاربك الخاصة. يمكن لـ Automated Soul Synthesis قراءة الذاكرة الخاص بك، والعثور على الأنماط التي تستمر في العودة إليها، وإنشاء ملف هوية بناءً على الأدلة - وليس الافتراضات."
+description_ms: "Temui siapa diri anda melalui pengalaman anda sendiri. Sintesis jiwa automatik boleh membaca Memori anda, menemui corak yang anda sentiasa kembali dan membina fail identiti berasaskan bukti — bukan andaian."
+description_vi: "Khám phá bạn đang trở thành ai qua chính trải nghiệm của bạn. Tổng hợp linh hồn tự động có thể đọc Bộ nhớ của bạn, tìm ra những mẫu bạn liên tục quay lại và xây dựng hồ sơ danh tính dựa trên bằng chứng — không phải giả định."
 homepage: https://liveneon.ai
 user-invocable: true
 emoji: "\U0001F9E0"

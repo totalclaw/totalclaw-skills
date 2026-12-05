@@ -1,6 +1,10 @@
 ---
 name: "fda-consultant-specialist"
 description: FDA regulatory consultant for medical device companies. Provides 510(k)/PMA/De Novo pathway guidance, QSR (21 CFR 820) compliance, HIPAA assessments, and device cybersecurity. Use when user mentions FDA submission, 510(k), PMA, De Novo, QSR, premarket, predicate device, substantial equivalence, HIPAA medical device, or FDA cybersecurity.
+description_zh: "面向医疗器械公司的 FDA 法规顾问。提供 510(k)/PMA/De Novo 路径指导、QSR（21 CFR 820）合规、HIPAA 评估以及设备网络安全。当用户提及 FDA 提交、510(k)、PMA、De Novo、QSR、上市前、谓词设备、实质等同、HIPAA 医疗器械或 FDA 网络安全时使用。"
+description_ar: "مستشار تنظيمي من FDA لشركات الأجهزة الطبية. يقدم إرشادات مسارات 510(k)/PMA/De Novo، والامتثال لـ QSR (21 CFR 820)، وتقييمات HIPAA، والأمن السيبراني للأجهزة. استخدمه عندما يذكر المستخدم تقديم FDA أو 510(k) أو PMA أو De Novo أو QSR أو ما قبل التسويق أو الجهاز المرجعي أو التكافؤ الجوهري أو HIPAA للأجهزة الطبية أو الأمن السيبراني لـ FDA."
+description_ms: "Perunding kawal selia FDA untuk syarikat peranti perubatan. Menyediakan panduan laluan 510(k)/PMA/De Novo, pematuhan QSR (21 CFR 820), penilaian HIPAA dan keselamatan siber peranti. Gunakan apabila pengguna menyebut penyerahan FDA, 510(k), PMA, De Novo, QSR, prapasaran, peranti predikat, kesetaraan substansial, HIPAA peranti perubatan atau keselamatan siber FDA."
+description_vi: "Tư vấn quy định FDA cho các công ty thiết bị y tế. Cung cấp hướng dẫn về lộ trình 510(k)/PMA/De Novo, tuân thủ QSR (21 CFR 820), đánh giá HIPAA và an ninh mạng thiết bị. Dùng khi người dùng nhắc đến nộp hồ sơ FDA, 510(k), PMA, De Novo, QSR, tiền thị trường, thiết bị vị từ, tương đương đáng kể, HIPAA thiết bị y tế hoặc an ninh mạng FDA."
 ---
 
 # FDA Consultant Specialist

@@ -1,6 +1,10 @@
 ---
 name: doubao-open-tts
 description: Text-to-Speech service using Doubao (Volcano Engine) API with 200+ voices, interactive voice selection, and multilingual support
+description_zh: "使用豆包（火山引擎）API 的文本转语音服务，支持 200+ 音色、交互式音色选择和多语言支持"
+description_ar: "خدمة تحويل النص إلى كلام باستخدام واجهة Doubao (Volcengine) API مع أكثر من 200 صوت واختيار صوتي تفاعلي ودعم متعدد اللغات"
+description_ms: "Perkhidmatan Text-to-Speech menggunakan API Doubao (Volcengine) dengan 200+ suara, pemilihan suara interaktif dan sokongan berbilang bahasa"
+description_vi: "Dịch vụ chuyển văn bản thành giọng nói dùng API Doubao (Volcengine) với hơn 200 giọng, chọn giọng tương tác và hỗ trợ đa ngôn ngữ"
 license: MIT
 compatibility: opencode
 metadata:

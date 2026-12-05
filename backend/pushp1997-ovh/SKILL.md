@@ -2,6 +2,10 @@
 name: ovh
 version: 1.0.0
 description: 通过 API 管理 OVHcloud 服务。当用户询问 OVH 域、DNS 记录、VPS、云实例、专用服务器、电子邮件、SSL 证书或任何 OVH 服务管理时使用。支持列出、创建、更新和删除资源。
+description_en: "Manage OVHcloud services via API. Used when users are asking about OVH domains, DNS records, VPS, cloud instances, dedicated servers, email, SSL certificates or any OVH service management. Supports listing, creating, updating and deleting resources."
+description_ar: "إدارة خدمات OVHcloud عبر API. يُستخدم عندما يسأل المستخدمون عن نطاقات OVH، أو سجلات DNS، أو VPS، أو المثيلات السحابية، أو الخوادم المخصصة، أو البريد الإلكتروني، أو شهادات SSL أو أي إدارة خدمة OVH. يدعم إدراج الموارد وإنشاءها وتحديثها وحذفها."
+description_ms: "Urus perkhidmatan OVHcloud melalui API. Gunakan apabila pengguna bertanya tentang domain OVH, rekod DNS, VPS, instans awan, pelayan khusus, e-mel, sijil SSL atau sebarang pengurusan perkhidmatan OVH. Menyokong penyenaraian, penciptaan, pengemaskinian dan pemadaman sumber."
+description_vi: "Quản lý dịch vụ OVHcloud qua API. Dùng khi người dùng hỏi về tên miền OVH, bản ghi DNS, VPS, phiên bản đám mây, máy chủ chuyên dụng, email, chứng chỉ SSL hoặc bất kỳ quản lý dịch vụ OVH nào. Hỗ trợ liệt kê, tạo, cập nhật và xóa tài nguyên."
 
 ---
 

@@ -2,6 +2,10 @@
 name: shadow-ai-monitor
 description: |
   Shadow AI Monitor - 用于跟踪员工 AI 工具使用情况、数据暴露风险和 PIPEDA 合规性的企业级仪表板。生成专业的 HTML 仪表板，具有交互式深入分析、合规性分析和 PDF 导出功能。非常适合 CTO 和安全团队监控 ChatGPT、Claude、Gemini、Copilot 和其他 AI 工具。包括用于演示的演示数据生成器。
+description_en: "Shadow AI Monitor - enterprise-grade dashboard for tracking employee AI tool usage, data exposure risks, and PIPEDA compliance. Generates professional HTML dashboards with interactive drill-downs, compliance analysis, and PDF export. Ideal for CTOs and security teams monitoring ChatGPT, Claude, Gemini, Copilot, and other AI tools. Includes a demo data generator for presentations."
+description_ar: "Shadow AI Monitor - لوحة تحكم على مستوى المؤسسة لتتبع استخدام الموظفين لأدوات الذكاء الاصطناعي ومخاطر انكشاف البيانات والامتثال لـ PIPEDA. تُنشئ لوحات تحكم HTML احترافية مع تحليلات تفاعلية معمقة وتحليل الامتثال وتصدير PDF. مثالية لفرق CTO والأمان لمراقبة ChatGPT و Claude و Gemini وCopilot وأدوات ذكاء اصطناعي أخرى. تتضمن مولّد بيانات تجريبية للعروض التوضيحية."
+description_ms: "Shadow AI Monitor - papan pemuka gred perusahaan untuk menjejak penggunaan alat AI Pekerja, risiko pendedahan data dan pematuhan PIPEDA. Hasilkan papan pemuka HTML profesional dengan analisis mendalam interaktif, analisis pematuhan dan eksport PDF. Sangat sesuai untuk CTO dan pasukan keselamatan memantau ChatGPT, Claude, Gemini, Copilot dan alat AI lain. Termasuk penjana data demo untuk persembahan."
+description_vi: "Shadow AI Monitor - Bảng điều khiển cấp doanh nghiệp để theo dõi mức sử dụng công cụ AI Nhân viên, rủi ro lộ dữ liệu và tuân thủ PIPEDA. Tạo bảng điều khiển HTML chuyên nghiệp với phân tích tương tác chuyên sâu, phân tích tuân thủ và xuất PDF. Lý tưởng cho CTO và đội ngũ bảo mật giám sát ChatGPT, Claude, Gemini, Copilot và các công cụ AI khác. Bao gồm trình tạo dữ liệu demo để trình diễn."
 
 ---
 

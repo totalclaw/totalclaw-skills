@@ -1,6 +1,10 @@
 ---
 name: "api-test-suite-builder"
 description: API 测试套件生成器
+description_en: "API test suite generator"
+description_ar: "API مولد مجموعة الاختبار"
+description_ms: "API Penjana suite ujian"
+description_vi: "API Trình tạo bộ kiểm thử"
 
 ---
 

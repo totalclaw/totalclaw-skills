@@ -1,6 +1,10 @@
 ---
 name: secret-scanner
 description: 扫描文件、存储库和目录以查找泄露的机密 — API 密钥、令牌、密码、连接字符串、私钥和凭据。检测所有主要云提供商和服务中的 40 多种秘密模式。
+description_en: "Scan files, repositories, and directories for leaked secrets — API keys, tokens, passwords, connection strings, private keys, and credentials. Detects more than 40 covert patterns across all major cloud providers and services."
+description_ar: "فحص الملفات والمستودعات والأدلة بحثًا عن الأسرار المسربة — API المفاتيح والرموز المميزة وكلمات المرور وسلاسل الاتصال والمفاتيح الخاصة وبيانات الاعتماد. يكتشف أكثر من 40 نمطًا سريًا عبر جميع موفري الخدمات السحابية الرئيسيين والخدمات."
+description_ms: "Imbas fail, repositori dan direktori untuk mencari rahsia yang bocor — kunci API, token, kata laluan, rentetan sambungan, kunci peribadi dan kelayakan. Kesan lebih 40 corak rahsia merentas semua pembekal awan dan perkhidmatan utama."
+description_vi: "Quét tệp, kho lưu trữ và thư mục để tìm bí mật bị lộ — khóa API, token, mật khẩu, chuỗi kết nối, khóa riêng và thông tin xác thực. Phát hiện hơn 40 mẫu bí mật trên tất cả nhà cung cấp đám mây và dịch vụ chính."
 version: 0.1.0
 ---
 

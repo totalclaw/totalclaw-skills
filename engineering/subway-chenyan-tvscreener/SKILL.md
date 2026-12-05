@@ -2,6 +2,10 @@
 name: tvscreener
 description: |
   使用 Deeptropy/tvscreener 查询 HK、A 股、A 股 ETF 和美国代码的 TradingView 筛选器数据。用于股票查找、技术指标（价格/变化/RSI/MACD/成交量）、品种过滤以及基于自定义字段/过滤器的市场查询。
+description_en: "Query TradingView screener data for HK, A-shares, A-share ETFs, and US tickers with Deeptropy/tvscreener. Use for stock lookup, technical indicators (price/change/RSI/MACD/volume), symbol filtering, and market queries based on custom fields/filters."
+description_ar: "استخدم Deeptropy/tvscreener للاستعلام عن بيانات فلتر TradingView لرموز هونغ كونغ، والأسهم الصينية A، وصناديق ETF الصينية A، والرموز الأمريكية. استخدمه للبحث عن الأسهم، والمؤشرات الفنية (السعر/التغير/RSI/MACD/الحجم)، وتصفية الأدوات، واستعلامات السوق القائمة على حقول/فلاتر مخصصة."
+description_ms: "Kuiri data penapis TradingView untuk HK, saham A, ETF saham A dan kod AS menggunakan Deeptropy/tvscreener. Untuk carian saham, penunjuk teknikal (harga/perubahan/RSI/MACD/volum), penapisan instrumen dan kuiri pasaran berdasarkan medan/penapis tersuai."
+description_vi: "Truy vấn dữ liệu bộ lọc TradingView cho HK, cổ phiếu A, ETF A và mã Mỹ bằng Deeptropy/tvscreener. Dùng để tra cứu cổ phiếu, chỉ báo kỹ thuật (giá/thay đổi/RSI/MACD/khối lượng), lọc mã và truy vấn thị trường dựa trên trường/bộ lọc tùy chỉnh."
 
 ---
 

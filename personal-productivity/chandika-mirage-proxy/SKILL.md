@@ -1,6 +1,10 @@
 ---
 name: mirage-proxy
 description: 安装并配置 Mirage-proxy 作为 OpenClaw LLM API 调用的透明 PII/秘密过滤器。通过代理处理二进制安装、提供程序配置、自动重启和多模型路由。
+description_en: "Install and configure Mirage-proxy as a transparent PII/secret filter called by OpenClaw LLM API. Handles binary installation, provider configuration, auto-restart, and multi-model routing through the agent."
+description_ar: "قم بتثبيت وتكوين وكيل Mirage باعتباره مرشحًا سريًا PII/مرشحًا سريًا يسمى OpenClaw LLM API. يتعامل مع التثبيت الثنائي، وتكوين الموفر، وإعادة التشغيل التلقائي، والتوجيه متعدد النماذج من خلال الوكيل."
+description_ms: "Pasang dan konfigurasikan Mirage-proxy sebagai penapis PII/rahsia telus untuk panggilan API LLM OpenClaw. Kendalikan pemasangan binari, konfigurasi pembekal, mula semula automatik dan penghalaan berbilang model melalui proksi."
+description_vi: "Cài đặt và cấu hình Mirage-proxy làm bộ lọc PII/bí mật trong suốt cho các lệnh gọi OpenClaw LLM API. Xử lý cài đặt nhị phân, cấu hình nhà cung cấp, tự động khởi động lại và định tuyến đa mô hình qua proxy."
 
 ---
 

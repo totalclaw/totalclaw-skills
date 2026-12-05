@@ -1,6 +1,10 @@
 ---
 name: byr-cli
 description: 使用 BYR CLI 通过 JSON 信封进行身份验证、搜索、详细检查和安全 torrent 下载计划。
+description_en: "Use BYR CLI via JSON envelope for authentication, search, detailed inspection, and secure torrent download scheduling."
+description_ar: "استخدم BYR CLI عبر مظروف JSON للمصادقة والبحث والفحص التفصيلي وجدولة تنزيل التورنت الآمنة."
+description_ms: "Gunakan BYR CLI untuk pengesahan, carian, pemeriksaan terperinci dan pelan muat turun torrent yang selamat melalui sampul JSON."
+description_vi: "Sử dụng BYR CLI để xác thực, tìm kiếm, kiểm tra chi tiết và lập kế hoạch tải torrent an toàn qua phong bì JSON."
 metadata:
   {
     "openclaw":

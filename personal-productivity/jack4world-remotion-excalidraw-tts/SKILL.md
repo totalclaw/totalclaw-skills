@@ -2,6 +2,10 @@
 name: remotion-excalidraw-tts
 description: |
   使用文本转语音（例如 macOS）从 Excalidraw (.excalidraw) 图表生成带旁白的 Remotion 视频并渲染为 MP4。在通过 Excalidraw 图表上的平移/缩放 + 焦点突出显示创建讲解视频时使用，并具有自动配音生成和 Remotion CLI 渲染功能。
+description_en: "Generate narrated Remotion videos from Excalidraw (.excalidraw) diagrams and render to MP4 using text-to-speech (e.g., macOS). Use when creating explainer videos via pan/zoom + focus highlighting on Excalidraw diagrams, with automatic voiceover generation and Remotion CLI rendering."
+description_ar: "أنشئ فيديو Remotion مع تعليق صوتي من مخططات Excalidraw (.excalidraw) باستخدام تحويل النص إلى كلام (مثل macOS) وعرضه كـ MP4. استخدمه عند إنشاء فيديوهات شرح عبر التكبير/التصغير على مخططات Excalidraw + إبراز التركيز، مع إنشاء تعليق صوتي تلقائي وقدرات عرض Remotion CLI."
+description_ms: "Hasilkan video Remotion bernarasi daripada rajah Excalidraw (.excalidraw) menggunakan teks-ke-ucapan (contohnya macOS) dan render sebagai MP4. Gunakan semasa mencipta video penjelasan melalui pan/zoom + sorotan fokus pada rajah Excalidraw, dengan penjanaan suara latar automatik dan keupayaan render CLI Remotion."
+description_vi: "Tạo video Remotion có thuyết minh từ sơ đồ Excalidraw (.excalidraw) bằng chuyển văn bản thành giọng nói (ví dụ: macOS) và kết xuất thành MP4. Sử dụng khi tạo video giải thích thông qua di chuyển/thu phóng + làm nổi bật tiêu điểm trên sơ đồ Excalidraw, với tính năng tạo giọng thuyết minh tự động và kết xuất CLI Remotion."
 
 ---
 

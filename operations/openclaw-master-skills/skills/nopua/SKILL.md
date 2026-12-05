@@ -1,6 +1,11 @@
 ---
 name: nopua
 description: "The anti-PUA. Drives AI with wisdom, trust, and inner motivation instead of fear and threats. Activates on: task failed 2+ times, about to give up, suggesting user do it manually, blaming environment unverified, stuck in loops, passive behavior, or user frustration ('try harder', 'figure it out', '换个方法', '为什么还不行'). ALL task types. Not for first failures."
+description_en: "The anti-PUA. Drives AI with wisdom, trust, and inner motivation instead of fear and threats. Activates on: task failed 2+ times, about to give up, suggesting user do it manually, blaming environment unverified, stuck in loops, passive behavior, or user frustration ('try harder', 'figure it out', 'Another way', 'Why not yet'). ALL task types. Not for first failures."
+description_ar: >-
+  مكافحة PUA. يقود الذكاء الاصطناعي بالحكمة والثقة والدافع الداخلي بدلاً من الخوف والتهديدات. يتم التنشيط عند: فشل المهمة أكثر من مرتين، أو على وشك الاستسلام، أو اقتراح على المستخدم القيام بذلك يدويًا، أو إلقاء اللوم على البيئة التي لم يتم التحقق منها، أو التعثر في الحلقات، أو السلوك السلبي، أو إحباط المستخدم ("حاول بجهد أكبر"، "اكتشف ذلك"، "طريقة أخرى"، "لماذا ليس بعد"). جميع أنواع المهام. ليس للفشل الأول.
+description_ms: "Anti-PUA. Memacu AI dengan kebijaksanaan, kepercayaan dan motivasi dalaman dan bukannya ketakutan dan ancaman. Diaktifkan apabila: tugasan gagal 2+ kali, hampir menyerah, mencadangkan pengguna melakukannya secara manual, menyalahkan persekitaran tanpa pengesahan, tersekat dalam gelung, tingkah laku pasif, atau kekecewaan pengguna ('cuba lebih keras', 'fikirkan sendiri', 'tukar kaedah', 'kenapa masih tidak boleh'). SEMUA jenis tugasan. Bukan untuk kegagalan pertama."
+description_vi: "Kẻ chống PUA. Thúc đẩy AI bằng trí tuệ, sự tin tưởng, và động lực bên trong thay vì sợ hãi và đe dọa. Kích hoạt khi: nhiệm vụ thất bại 2+ lần, sắp từ bỏ, gợi ý người dùng làm thủ công, đổ lỗi môi trường chưa xác minh, mắc kẹt trong vòng lặp, hành vi thụ động, hoặc người dùng thất vọng ('try harder', 'figure it out', 'Another way', 'Why not yet'). TẤT CẢ các loại nhiệm vụ. Không dùng cho lần thất bại đầu tiên."
 version: 2.0.0
 author: WUJI (wuji-labs)
 homepage: https://github.com/wuji-labs/nopua

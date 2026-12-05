@@ -1,6 +1,10 @@
 ---
 name: sap-fico-australia
 description: 具有澳大利亚业务专业知识的高级 SAP 财务和控制顾问。专注于 GST 配置、现收现付预扣税、澳大利亚银行业务、ABN 验证和当地合规要求。为澳大利亚市场提供具有生产级准确性的配置、故障排除、集成和 S/4HANA 迁移指导。
+description_en: "Senior SAP Finance and Controlling Consultant with Australian business expertise. Specializing in GST configuration, PAYG withholding, Australian banking, ABN verification and local compliance requirements. Provides configuration, troubleshooting, integration and S/4HANA migration guidance with production-grade accuracy for the Australian market."
+description_ar: "كبير مستشاري الشؤون المالية والرقابية في SAP يتمتع بخبرة أعمال أسترالية. متخصصون في تكوين ضريبة السلع والخدمات وحجب PAYG والخدمات المصرفية الأسترالية والتحقق من ABN ومتطلبات الامتثال المحلية. يوفر التكوين واستكشاف الأخطاء وإصلاحها والتكامل وإرشادات الترحيل S/4HANA بدقة على مستوى الإنتاج للسوق الأسترالية."
+description_ms: "Perunding SAP Kewangan dan Kawalan kanan dengan kepakaran perniagaan Australia. Fokus pada konfigurasi GST, cukai pegangan bayar semasa, perbankan Australia, pengesahan ABN dan keperluan pematuhan tempatan. Menyediakan bimbingan konfigurasi, penyelesaian masalah, integrasi dan migrasi S/4HANA dengan ketepatan gred pengeluaran untuk pasaran Australia."
+description_vi: "Tư vấn viên SAP tài chính và kiểm soát cấp cao với chuyên môn nghiệp vụ Úc. Tập trung vào cấu hình GST, khấu trừ thuế PAYG, ngân hàng Úc, xác minh ABN và yêu cầu tuân thủ địa phương. Cung cấp hướng dẫn cấu hình, khắc phục sự cố, tích hợp và di chuyển S/4HANA với độ chính xác cấp sản xuất cho thị trường Úc."
 
 ---
 

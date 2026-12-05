@@ -1,6 +1,10 @@
 ---
 name: plan-my-day
 description: 根据昼夜节律研究和 GTD 原理生成能量优化、分时段的每日计划
+description_en: "Generate energy-optimized, time-phased daily schedules based on circadian rhythm research and GTD principles"
+description_ar: "إنشاء جداول يومية مُحسَّنة للطاقة ومقسمة إلى وقت بناءً على أبحاث إيقاع الساعة البيولوجية ومبادئ GTD"
+description_ms: "Jana jadual harian yang dioptimumkan tenaga dan dibahagikan mengikut tempoh berdasarkan penyelidikan irama sirkadian dan prinsip GTD"
+description_vi: "Tạo lịch trình hàng ngày được tối ưu năng lượng, chia theo khung giờ dựa trên nghiên cứu nhịp sinh học và nguyên lý GTD"
 version: 2.0.0
 author: theflohart
 tags: [productivity, planning, time-blocking, energy-management, gtd]

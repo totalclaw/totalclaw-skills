@@ -1,6 +1,10 @@
 ---
 name: ant_design_skill
 description: 使用 Ant Design (antd) 构建 React UI 的前端设计技能：通过 ConfigProvider 的组件模式、布局、表单、表格和主题/令牌。
+description_en: "Front-end design for building React UI using Ant Design (antd) Skill: Component patterns, layouts, forms, tables and themes/tokens via ConfigProvider."
+description_ar: "تصميم الواجهة الأمامية لبناء React UI باستخدام Ant Design (antd) مهارة: أنماط المكونات والتخطيطات والنماذج والجداول والموضوعات/الرموز المميزة عبر ConfigProvider."
+description_ms: "Panduan reka bentuk bahagian hadapan untuk membina UI React menggunakan Ant Design (antd): corak komponen melalui ConfigProvider, susun atur, borang, jadual dan tema/token."
+description_vi: "Hướng dẫn thiết kế giao diện frontend Kỹ năng để xây dựng UI React bằng Ant Design (antd): mẫu thành phần qua ConfigProvider, bố cục, biểu mẫu, bảng và chủ đề/token."
 
 ---
 

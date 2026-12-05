@@ -1,6 +1,10 @@
 ---
 name: linkedin-authority-builder
 description: 构建 LinkedIn 内容系统以实现思想领导力。当某人需要建立权威、吸引入站潜在客户或建立一致的内容展示时使用。涵盖定位、内容支柱、格式和发布节奏。
+description_en: "Build a LinkedIn content system for thought leadership. Used when someone needs to establish authority, attract inbound leads, or establish a consistent content presence. Covering positioning, content pillars, format and release cadence."
+description_ar: "بناء نظام محتوى LinkedIn لقيادة الفكر. يُستخدم عندما يحتاج شخص ما إلى تأسيس سلطة، أو جذب العملاء المحتملين، أو إنشاء تواجد ثابت للمحتوى. يغطي تحديد المواقع وأعمدة المحتوى والتنسيق وإيقاع الإصدار."
+description_ms: "Bina sistem kandungan LinkedIn untuk kepimpinan pemikiran. Digunakan apabila seseorang perlu membina autoriti, menarik prospek masuk atau membina kehadiran kandungan yang konsisten. Merangkumi kedudukan, tunjang kandungan, format dan irama penerbitan."
+description_vi: "Xây dựng hệ thống nội dung LinkedIn để dẫn dắt tư tưởng. Dùng khi ai đó cần xây dựng uy tín, thu hút khách hàng tiềm năng inbound hoặc tạo sự hiện diện nội dung nhất quán. Bao gồm định vị, trụ cột nội dung, định dạng và nhịp đăng bài."
 
 ---
 

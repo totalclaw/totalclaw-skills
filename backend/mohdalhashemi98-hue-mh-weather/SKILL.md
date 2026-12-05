@@ -1,6 +1,10 @@
 ---
 name: weather
 description: 通过 wttr.in 或 Open-Meteo 获取当前天气和预报。使用时间：用户询问任何地点的天气、温度或天气预报。不适用于：历史天气数据、恶劣天气警报或详细的气象分析。无需 API 密钥。
+description_en: "Get current weather and forecast via wttr.in or Open-Meteo. When to use: Users ask for weather, temperature or weather forecast for any location. Not applicable to: historical weather data, severe weather warnings, or detailed meteorological analysis. No API key is required."
+description_ar: "احصل على الطقس الحالي والتوقعات عبر wttr.in أو Open-Meteo. وقت الاستخدام: يسأل المستخدمون عن الطقس أو درجة الحرارة أو توقعات الطقس لأي مكان. لا ينطبق على: بيانات الطقس التاريخية، أو تحذيرات الطقس القاسي، أو التحليل التفصيلي للأرصاد الجوية. لا يلزم وجود مفتاح API."
+description_ms: "Dapatkan cuaca semasa dan ramalan melalui wttr.in atau Open-Meteo. Masa penggunaan: pengguna bertanya tentang cuaca, suhu atau ramalan cuaca di mana-mana lokasi. Tidak sesuai untuk: data cuaca sejarah, amaran cuaca buruk atau analisis meteorologi terperinci. Tiada kunci API diperlukan."
+description_vi: "Lấy thời tiết hiện tại và dự báo qua wttr.in hoặc Open-Meteo. Thời điểm sử dụng: người dùng hỏi về thời tiết, nhiệt độ hoặc dự báo thời tiết ở bất kỳ địa điểm nào. Không áp dụng cho: dữ liệu thời tiết lịch sử, cảnh báo thời tiết khắc nghiệt hoặc phân tích khí tượng chi tiết. Không cần khóa API."
 homepage: https://wttr.in/:help
 metadata: { "openclaw": { "emoji": "🌤️", "requires": { "bins": ["curl"] } } }
 ---

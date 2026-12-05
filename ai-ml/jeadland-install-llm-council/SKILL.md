@@ -5,6 +5,10 @@ description: |
   LLM Council — 具有单命令设置的多模型共识应用程序。向多人提出一个问题
   模型，让他们互相批评，得到一个综合的主席答案。 OpenRouter/OpenClaw-native
   后端 + React/Vite 前端。零配置——凭证自动解析。
+description_en: "LLM Council — a multi-model consensus app with one-command setup. Ask a question to multiple models, have them critique each other, and get a synthesized chairman answer. OpenRouter/OpenClaw-native backend + React/Vite frontend. Zero config — credentials are resolved automatically."
+description_ar: "مجلس نماذج اللغة الكبيرة — تطبيق توافق متعدد النماذج بإعداد أمر واحد. اطرح سؤالاً على عدة نماذج، ودعها تنتقد بعضها البعض، واحصل على إجابة رئيسية مُجمَّعة. خلفية OpenRouter/OpenClaw الأصلية + واجهة أمامية React/Vite. بدون إعداد — تُحل بيانات الاعتماد تلقائيًا."
+description_ms: "LLM Council — aplikasi konsensus berbilang model dengan Tetapan satu arahan. Ajukan satu soalan kepada berbilang model, biarkan mereka saling mengkritik, dan dapatkan jawapan pengerusi yang disintesis. Backend OpenRouter/OpenClaw-native + frontend React/Vite. Konfigurasi sifar — kelayakan diurai secara automatik."
+description_vi: "LLM Council — ứng dụng đồng thuận đa mô hình với Cài đặt một lệnh. Đặt một câu hỏi cho nhiều mô hình, để chúng phê bình lẫn nhau, nhận câu trả lời chủ tịch tổng hợp. Backend OpenRouter/OpenClaw-native + frontend React/Vite. Không cấu hình — thông tin xác thực tự động phân giải."
 slash_command: /install-llm-council
 metadata: {"category":"devtools","tags":["llm","openrouter","openclaw","install","vite","fastapi","consensus","multi-model"],"repo":"https://github.com/jeadland/llm-council"}
 ---

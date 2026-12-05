@@ -1,6 +1,10 @@
 ---
 name: stock-analysis
 description: 使用雅虎财经数据分析股票和加密货币。支持投资组合管理、带有警报的观察列表、股息分析、8 维股票评分、病毒趋势检测（热扫描仪）以及谣言/早期信号检测。用于股票分析、投资组合跟踪、收益反应、加密货币监控、趋势股票或在谣言成为主流之前发现谣言。
+description_en: "Analyze stocks and cryptocurrencies using Yahoo Finance data. Supports portfolio management, watch lists with alerts, dividend analysis, 8-dimensional stock scoring, viral trend detection (thermal scanner), and rumor/early signal detection. Use for stock analysis, portfolio tracking, earnings reaction, cryptocurrency monitoring, trending stocks or spotting rumors before they become mainstream."
+description_ar: "قم بتحليل الأسهم والعملات المشفرة باستخدام بيانات Yahoo Finance. يدعم إدارة المحافظ، وقوائم المراقبة مع التنبيهات، وتحليل الأرباح، وتسجيل الأسهم ثماني الأبعاد، واكتشاف الاتجاه الفيروسي (الماسح الحراري)، والكشف عن الشائعات/الإشارة المبكرة. يُستخدم لتحليل الأسهم أو تتبع المحفظة أو تفاعل الأرباح أو مراقبة العملات المشفرة أو الأسهم الرائجة أو اكتشاف الشائعات قبل أن تصبح سائدة."
+description_ms: "Analisis saham dan mata wang kripto menggunakan data Yahoo Finance. Menyokong pengurusan portfolio, senarai pantau dengan amaran, analisis dividen, penarafan saham 8 dimensi, pengesanan trend viral (pengimbas panas) dan pengesanan khabar angin/isyarat awal. Untuk analisis saham, penjejakan portfolio, tindak balas pendapatan, pemantauan mata wang kripto, saham trend atau menemui khabar angin sebelum menjadi arus perdana."
+description_vi: "Phân tích cổ phiếu và tiền mã hóa bằng dữ liệu Yahoo Finance. Hỗ trợ quản lý danh mục, danh sách theo dõi có cảnh báo, phân tích cổ tức, chấm điểm cổ phiếu 8 chiều, phát hiện xu hướng lan truyền (máy quét nóng) và phát hiện tin đồn/tín hiệu sớm. Dùng cho phân tích cổ phiếu, theo dõi danh mục, phản ứng thu nhập, giám sát tiền mã hóa, cổ phiếu xu hướng hoặc phát hiện tin đồn trước khi chúng trở nên phổ biến."
 version: 6.2.0
 homepage: https://finance.yahoo.com
 commands:

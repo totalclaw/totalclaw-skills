@@ -2,6 +2,10 @@
 name: ai-email-service
 description: |
   通过 aiemailservice.com 只接收 AI 代理的电子邮件地址。当客服人员需要注册服务、接收验证码/OTP、获取密码重置链接或阅读传入电子邮件时使用。提供免费邮箱创建、邮件阅读、新邮件长轮询和自动 OTP 提取。没有发送功能——设计上只接收。
+description_en: "Receive-only email addresses for AI agents via aiemailservice.com. Use when agents need to sign up for services, receive verification codes/OTPs, get password reset links, or read incoming email. Provides free mailbox creation, email reading, long-polling for new mail and automatic OTP extraction. No sending capability - receive-only by design."
+description_ar: "استقبال عناوين بريد إلكتروني لوكلاء الذكاء الاصطناعي فقط عبر aiemailservice.com. استخدمها عندما يحتاج الموظف إلى التسجيل في خدمة أو استقبال رموز التحقق/OTP أو الحصول على روابط إعادة تعيين كلمة المرور أو قراءة البريد الوارد. توفر إنشاء صناديق بريد مجانية وقراءة البريد والاستقصاء الطويل للبريد الجديد واستخراج OTP تلقائيًا. لا توجد وظيفة إرسال - استقبال فقط بحكم التصميم."
+description_ms: "Terima sahaja alamat e-mel untuk ejen AI melalui aiemailservice.com. Gunakan apabila ejen perkhidmatan pelanggan perlu mendaftar perkhidmatan, menerima kod pengesahan/OTP, mendapatkan pautan set semula kata laluan atau membaca e-mel masuk. Menyediakan penciptaan peti mel percuma, pembacaan mel, pengundian panjang mel baharu dan pengekstrakan OTP automatik. Tiada fungsi menghantar - menerima sahaja secara reka bentuk."
+description_vi: "Chỉ nhận địa chỉ email cho tác nhân AI qua aiemailservice.com. Sử dụng khi nhân viên hỗ trợ cần đăng ký dịch vụ, nhận mã xác minh/OTP, lấy liên kết đặt lại mật khẩu hoặc đọc email đến. Cung cấp tạo hộp thư miễn phí, đọc thư, thăm dò thư mới trong thời gian dài và tự động trích xuất OTP. Không có chức năng gửi - chỉ nhận theo thiết kế."
 
 ---
 

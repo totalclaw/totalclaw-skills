@@ -2,6 +2,14 @@
 name: shellmail
 version: 1.2.2
 description: AI 代理的电子邮件 API。检查收件箱、阅读电子邮件、提取 OTP 代码、通过 ShellMail 搜索消息。触发“检查电子邮件”、“收件箱”、“otp”、“验证码”、“shellmail”或任何与电子邮件相关的请求。
+description_en: >-
+  Email API for AI agents. Check the inbox, read emails, extract OTP codes, and search messages via ShellMail. Triggers on "check email", "inbox", "otp", "verification code", "shellmail", or any email-related request.
+description_ar: >-
+  بريد إلكتروني API لوكلاء الذكاء الاصطناعي. تحقق من صندوق الوارد واقرأ رسائل البريد واستخرج رموز OTP وابحث عن الرسائل عبر ShellMail. محفزات "تحقق من البريد" و"صندوق الوارد" و"otp" و"رمز التحقق" و"shellmail" أو أي طلب متعلق بالبريد الإلكتروني.
+description_ms: >-
+  API e-mel untuk ejen AI. Semak peti masuk, baca e-mel, ekstrak kod OTP, cari mesej melalui ShellMail. Pencetus "semak e-mel", "peti masuk", "otp", "kod pengesahan", "shellmail" atau sebarang permintaan berkaitan e-mel.
+description_vi: >-
+  API email cho tác nhân AI. Kiểm tra hộp thư, đọc email, trích xuất mã OTP, tìm kiếm tin nhắn qua ShellMail. Kích hoạt "kiểm tra email", "hộp thư", "otp", "mã xác minh", "shellmail" hoặc bất kỳ yêu cầu liên quan đến email.
 homepage: https://shellmail.ai
 source: https://github.com/aaronbatchelder/shellmail
 env:

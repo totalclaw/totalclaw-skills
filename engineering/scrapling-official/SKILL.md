@@ -2,6 +2,10 @@
 name: scrapling-official
 description: |
   使用带有反机器人绕过（如 Cloudflare Turnstile）、隐形无头浏览、蜘蛛框架、自适应抓取和 JavaScript 渲染的 Scrapling 抓取网页。当被要求从网站上抓取、爬行或提取数据时使用； web_fetch 失败；该网站具有反机器人保护措施；编写Python代码进行抓取/爬行；或者写蜘蛛。
+description_en: "Scrape web pages using Scrapling with anti-bot bypass (like Cloudflare Turnstile), stealth headless browsing, spider framework, adaptive scraping, and JavaScript rendering. Use when asked to scrape, crawl, or extract data from a website; web_fetch fails; the site has anti-bot protections; writing Python code to scrape/crawl; or writing spiders."
+description_ar: "ازحف صفحات الويب باستخدام Scrapling مع تجاوز مكافحة الروبوتات (مثل Cloudflare Turnstile) والتصفح الخفي بلا واجهة وإطار العناكب والزحف التكيفي وعرض JavaScript. استخدمه عندما يُطلب منك الزحف إلى موقع أو استخلاص بيانات منه؛ أو عندما يفشل web_fetch؛ أو عندما يكون للموقع حماية ضد الروبوتات؛ أو عند كتابة شيفرة Python للزحف/الزحف العنكبوتي؛ أو كتابة عناكب."
+description_ms: "Scrape laman web menggunakan Scrapling dengan pemintasan anti-bot (seperti Cloudflare Turnstile), pelayaran tanpa kepala halimunan, rangka kerja labah-labah, pengekstrakan adaptif dan pemaparan JavaScript. Digunakan apabila diminta untuk scrape, crawl atau ekstrak data daripada laman web; web_fetch gagal; laman web mempunyai perlindungan anti-bot; menulis kod Python untuk scrape/crawl; atau menulis labah-labah."
+description_vi: "Cào trang web bằng Scrapling với vượt qua bot (như Cloudflare Turnstile), duyệt ẩn không giao diện, khung spider, cào thích ứng và kết xuất JavaScript. Dùng khi được yêu cầu cào, thu thập hoặc trích xuất dữ liệu từ trang web; web_fetch thất bại; trang web có biện pháp chống bot; viết mã Python để cào/thu thập; hoặc viết spider."
 version: 0.4.2
 license: BSD-3-Clause
 ---

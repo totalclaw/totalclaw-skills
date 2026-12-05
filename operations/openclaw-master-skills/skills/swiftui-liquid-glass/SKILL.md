@@ -1,6 +1,10 @@
 ---
 name: swiftui-liquid-glass
 description: Implement, review, or improve SwiftUI features using the iOS 26+ Liquid Glass API. Use when asked to adopt Liquid Glass in new SwiftUI UI, refactor an existing feature to Liquid Glass, or review Liquid Glass usage for correctness, performance, and design alignment.
+description_zh: "使用 iOS 26+ Liquid Glass API 实现、审查或改进 SwiftUI 功能。当被要求在新的 SwiftUI UI 中采用 Liquid Glass、将现有功能重构为 Liquid Glass，或审查 Liquid Glass 用法的正确性、性能和设计一致性时使用。"
+description_ar: "نفّذ ميزات SwiftUI أو راجعها أو حسّنها باستخدام واجهة iOS 26+ Liquid Glass API. يُستخدم عند طلب اعتماد Liquid Glass في واجهة SwiftUI جديدة أو إعادة هيكلة ميزة قائمة إلى Liquid Glass أو مراجعة استخدام Liquid Glass للصحة والأداء والتوافق مع التصميم."
+description_ms: "Laksanakan, semak atau tingkatkan ciri SwiftUI menggunakan API Liquid Glass iOS 26+. Gunakan apabila diminta mengguna pakai Liquid Glass dalam UI SwiftUI baharu, membina semula ciri sedia ada kepada Liquid Glass atau menyemak penggunaan Liquid Glass dari segi ketepatan, prestasi dan keselarasan reka bentuk."
+description_vi: "Triển khai, đánh giá hoặc cải thiện tính năng SwiftUI bằng API Liquid Glass iOS 26+. Dùng khi được yêu cầu áp dụng Liquid Glass trong giao diện SwiftUI mới, chuyển tính năng hiện có sang Liquid Glass hoặc đánh giá việc dùng Liquid Glass về tính đúng đắn, hiệu năng và sự phù hợp thiết kế."
 ---
 
 # SwiftUI Liquid Glass

@@ -5,6 +5,10 @@ description: |
   执行 RCPT TO 验证，并检测包罗万象的域。验证电子邮件时使用
   列表，在发送之前检查电子邮件地址是否存在，清理潜在客户列表，或者
   验证联系信息。支持单封邮件、批量验证、CSV输入。
+description_en: "Verify email address deliverability via SMTP without sending mail. Checks MX records, performs RCPT TO verification, and detects catch-all domains. Use when validating email lists, checking whether email addresses exist before sending, cleaning lead lists, or verifying contact information. Supports single emails, bulk verification, and CSV input."
+description_ar: "التحقق من قابلية تسليم عناوين البريد الإلكتروني دون إرسال بريد عبر SMTP. فحص سجلات MX، وإجراء تحقق RCPT TO، واكتشاف النطاقات الشاملة. يُستخدم عند التحقق من عناوين البريد في قائمة، أو فحص وجود عنوان بريد قبل الإرسال، أو تنظيف قوائم العملاء المحتملين، أو التحقق من معلومات الاتصال. يدعم البريد الفردي، والتحقق المجمّع، وإدخال CSV."
+description_ms: "Sahkan kebolehhantaran alamat e-mel melalui SMTP tanpa menghantar e-mel. Semak rekod MX, laksanakan pengesahan RCPT TO dan kesan domain catch-all. Gunakan semasa mengesahkan e-mel senarai, menyemak kewujudan alamat e-mel sebelum menghantar, membersihkan senarai prospek atau mengesahkan maklumat hubungan. Menyokong e-mel tunggal, pengesahan pukal, input CSV."
+description_vi: "Xác thực khả năng gửi của địa chỉ email qua SMTP mà không cần gửi thư. Kiểm tra bản ghi MX, thực hiện xác thực RCPT TO và phát hiện tên miền bắt tất cả. Dùng khi xác thực email trong danh sách, kiểm tra địa chỉ email có tồn tại trước khi gửi, làm sạch danh sách khách hàng tiềm năng hoặc xác thực thông tin liên hệ. Hỗ trợ email đơn lẻ, xác thực hàng loạt, đầu vào CSV."
 
 ---
 

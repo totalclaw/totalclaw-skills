@@ -1,6 +1,10 @@
 ---
 name: pmc-harvest
 description: 使用 NCBI API 从 PubMed Central 获取文章。搜索期刊、通过 OAI-PMH 检索全文、RAG 管道批量收获。无需 API 密钥。
+description_en: "Obtain articles from PubMed Central using NCBI API. Search journals, retrieve full text via OAI-PMH, RAG pipeline batch harvesting. No API key is required."
+description_ar: "احصل على المقالات من PubMed Central باستخدام NCBI API. ابحث في المجلات، واحصل على النص الكامل عبر حصاد دفعة خط أنابيب OAI-PMH وRAG. لا يلزم وجود مفتاح API."
+description_ms: "Ambil artikel daripada PubMed Central menggunakan NCBI API. Cari jurnal, dapatkan teks penuh melalui OAI-PMH, tuai pukal saluran RAG. Tiada kunci API diperlukan."
+description_vi: "Lấy bài viết từ PubMed Central bằng NCBI API. Tìm kiếm tạp chí, truy xuất toàn văn qua OAI-PMH, thu thập hàng loạt cho pipeline RAG. Không cần khóa API."
 version: 1.0.0
 author: Ania
 metadata:

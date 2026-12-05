@@ -2,6 +2,10 @@
 name: web3-target-team-research
 description: |
   寻找资金超过 1000 万美元并经过验证的 Telegram 联系人的 crypto/web3 团队。在寻找加密货币线索、建立联系人列表、研究资助的初创公司或勘探 web3 公司时使用。产生并行的子代理猎人来搜索 VC 投资组合并验证 TG 手柄。
+description_en: "Find crypto/web3 teams with funding over $10M and verified Telegram contacts. Use when looking for crypto leads, building contact lists, researching funded startups, or prospecting web3 companies. Spawns parallel sub-agent hunters to search VC portfolios and verify TG handles."
+description_ar: "البحث عن فرق crypto/web3 الممولة بأكثر من 10 ملايين دولار والتي لديها جهات اتصال Telegram موثقة. استخدمها عند البحث عن عملاء محتملين في العملات المشفرة، أو بناء قوائم جهات الاتصال، أو البحث عن شركات ناشئة ممولة، أو استكشاف شركات web3. تُنتج صيادي وكلاء فرعيين متوازيين للبحث في محافظ رأس المال الاستثماري والتحقق من معرّفات TG."
+description_ms: "Cari pasukan crypto/web3 dengan pembiayaan melebihi 10 juta USD dan kenalan Telegram yang disahkan. Digunakan semasa mencari petunjuk crypto, membina senarai kenalan, menyelidik permulaan yang dibiayai atau meneroka syarikat web3. Hasilkan pemburu sub-ejen selari untuk mencari portfolio VC dan mengesahkan pemegang TG."
+description_vi: "Tìm đội ngũ crypto/web3 có vốn trên 10 triệu USD và liên hệ Telegram đã xác minh. Dùng khi tìm manh mối tiền mã hóa, xây dựng danh sách liên hệ, nghiên cứu startup được tài trợ hoặc thăm dò công ty web3. Tạo các thợ săn tác nhân con song song để tìm kiếm danh mục đầu tư VC và xác minh tay cầm TG."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: lotus-wisdom
 description: 使用佛教智慧领域逐步沉思解决问题。交互式对话，每个步骤完成后再继续。用于需要通过严格的反思获得深刻洞察的复杂问题、悖论、创意障碍。关键 - 这不是一个独白框架，它需要在每一步之后停止。
+description_en: "Use Buddhist wisdom fields to meditate on problem-solving step by step. Interactive Chat, complete each step before continuing. Used for complex problems, paradoxes, and creative obstacles that require rigorous reflection to gain deep insights. Key point - this is not a monologue frame, it needs to stop after each step."
+description_ar: "استخدم مجالات الحكمة البوذية للتأمل في حل المشكلات خطوة بخطوة. تفاعلي المحادثة، أكمل كل خطوة قبل المتابعة. يُستخدم في حل المشكلات المعقدة والمفارقات والعقبات الإبداعية التي تتطلب تفكيرًا دقيقًا للحصول على رؤى عميقة. النقطة الأساسية - هذا ليس إطار مونولوج، يجب أن يتوقف بعد كل خطوة."
+description_ms: "Gunakan kebijaksanaan Buddha untuk merenung secara berperingkat dalam menyelesaikan masalah. Interaktif Sembang, teruskan selepas setiap langkah selesai. Untuk masalah kompleks, paradoks dan halangan kreatif yang memerlukan refleksi ketat untuk mendapatkan pandangan mendalam. Penting - ini bukan rangka monolog, ia perlu berhenti selepas setiap langkah."
+description_vi: "Sử dụng trí tuệ Phật giáo để thiền định từng bước giải quyết vấn đề. Tương tác Trò chuyện, tiếp tục sau khi hoàn thành mỗi bước. Dùng cho các vấn đề phức tạp, nghịch lý, rào cản sáng tạo cần đạt được hiểu biết sâu sắc thông qua phản tư nghiêm ngặt. Quan trọng - đây không phải là khung độc thoại, nó cần dừng lại sau mỗi bước."
 
 ---
 

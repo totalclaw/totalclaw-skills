@@ -1,6 +1,10 @@
 ---
 name: aade-api-monitor
 description: 实时监控希腊 AADE 税务机关系统 — 跟踪截止日期、税率变化和合规性更新。基于文件，OpenClaw 原生。
+description_en: "Monitor the Greek AADE tax authority system in real time—track deadlines, tax rate changes, and compliance updates. File based, OpenClaw native."
+description_ar: "راقب نظام هيئة الضرائب اليونانية AADE في الوقت الفعلي، وتتبع المواعيد النهائية، وتغييرات معدل الضريبة، وتحديثات الامتثال. يعتمد على الملف، OpenClaw أصلي."
+description_ms: "Pantau sistem pihak berkuasa cukai AADE Greece secara masa nyata — jejak tarikh akhir, perubahan kadar cukai dan kemas kini pematuhan. Berasaskan fail, OpenClaw asli."
+description_vi: "Giám sát thời gian thực hệ thống cơ quan thuế AADE của Hy Lạp — theo dõi thời hạn, thay đổi thuế suất và cập nhật tuân thủ. Dựa trên tệp, gốc OpenClaw."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

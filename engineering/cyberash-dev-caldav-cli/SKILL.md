@@ -1,6 +1,10 @@
 ---
 name: caldav-cli
 description: 从命令行管理 CalDAV 日历（iCloud、Google、Yandex）。支持OAuth2和Basic auth、多账户、表/JSON输出。
+description_en: "Manage CalDAV calendars (iCloud, Google, Yandex) from the command line. Supports OAuth2 and Basic auth, multiple accounts, table/JSON output."
+description_ar: "إدارة تقويمات CalDAV (iCloud وGoogle وYandex) من سطر الأوامر. يدعم OAuth2 والمصادقة الأساسية، وحسابات متعددة، وإخراج الجدول/JSON."
+description_ms: "Urus kalendar CalDAV (iCloud, Google, Yandex) dari baris arahan. Menyokong OAuth2 dan Basic auth, berbilang akaun, output jadual/JSON."
+description_vi: "Quản lý lịch CalDAV (iCloud, Google, Yandex) từ dòng lệnh. Hỗ trợ OAuth2 và Basic auth, nhiều tài khoản, đầu ra bảng/JSON."
 metadata: {"clawdbot":{"emoji":"📅","os":["linux","macos"],"requires":{"bins":["caldav-cli","node"],"configs":["~/.config/caldav-cli/config.json"],"keychain":true},"install":[{"id":"npm","kind":"shell","command":"npm install -g caldav-cli","bins":["caldav-cli"],"label":"Install caldav-cli via npm"}],"source":"https://github.com/cyberash-dev/caldav-cli"}}
 ---
 

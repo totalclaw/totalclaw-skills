@@ -2,6 +2,14 @@
 name: x-oauth-api
 description: |
   使用官方 OAuth 1.0a API 发布到 X (Twitter)。当被要求“发布到 X”、“发推文”、“在 Twitter 上发布”、创建话题、删除推文或检查帐户信息时使用。免费套餐兼容。不适用于搜索、提及或媒体上传（需要 Basic+ 级别）。
+description_en: >-
+  Post to X (Twitter) using the official OAuth 1.0a API. Use when asked to "post to X", "tweet", "post on Twitter", create a thread, delete a tweet, or check account info. Free tier compatible. Not for search, mentions, or media upload (requires Basic+ tier).
+description_ar: >-
+  انشر على X (Twitter) باستخدام OAuth 1.0a API الرسمي. استخدمه عندما يُطلب منك "النشر على X" أو "التغريد" أو "النشر على Twitter" أو إنشاء سلسلة تغريدات أو حذف تغريدة أو التحقق من معلومات الحساب. متوافق مع الخطة المجانية. لا يعمل للبحث أو الإشارات أو رفع الوسائط (يتطلب مستوى Basic+).
+description_ms: >-
+  Gunakan OAuth 1.0a rasmi API untuk menerbitkan ke X (Twitter). Digunakan apabila diminta untuk "terbit ke X", "tweet", "terbit di Twitter", mencipta topik, memadam tweet atau menyemak maklumat akaun. Serasi dengan pelan percuma. Tidak sesuai untuk carian, sebutan atau muat naik media (memerlukan tahap Basic+).
+description_vi: >-
+  Sử dụng OAuth 1.0a chính thức API để đăng lên X (Twitter). Dùng khi được yêu cầu "đăng lên X", "tweet", "đăng trên Twitter", tạo chủ đề, xóa tweet hoặc kiểm tra thông tin tài khoản. Tương thích với gói miễn phí. Không dùng cho tìm kiếm, đề cập hoặc tải phương tiện (cần cấp Basic+).
 metadata:
   { "openclaw": { "requires": { "env": ["X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_TOKEN_SECRET"] } } }
 ---

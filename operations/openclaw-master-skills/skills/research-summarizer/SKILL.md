@@ -1,6 +1,10 @@
 ---
 name: "research-summarizer"
 description: "Structured research summarization agent skill for non-dev users. Handles academic papers, web articles, reports, and documentation. Extracts key findings, generates comparative analyses, and produces properly formatted citations. Use when: user wants to summarize a research paper, compare multiple sources, extract citations from documents, or create structured research briefs. Plugin for Claude Code, Codex, Gemini CLI, and OpenClaw."
+description_zh: "面向非开发用户的结构化研究总结智能体技能。处理学术论文、网络文章、报告和文档。提取关键发现、生成对比分析，并产出格式规范的引用。适用于：用户想要总结研究论文、比较多个来源、从文档中提取引用，或创建结构化研究简报。适用于 Claude Code、Codex、Gemini CLI 和 TotalClaw 的插件。"
+description_ar: "مهارة وكيل تلخيص بحثي منظم لغير المطورين. تتعامل مع الأوراق الأكاديمية ومقالات الويب والتقارير والوثائق. تستخرج النتائج الرئيسية، وتنشئ تحليلات مقارنة، وتنتج اقتباسات منسقة بشكل صحيح. استخدمه عندما: يريد المستخدم تلخيص ورقة بحثية، أو مقارنة مصادر متعددة، أو استخراج اقتباسات من المستندات، أو إنشاء ملخصات بحثية منظمة. إضافة لـ Claude Code وCodex وGemini CLI وTotalClaw."
+description_ms: "Kemahiran agen ringkasan penyelidikan berstruktur untuk pengguna bukan pembangun. Mengendalikan kertas akademik, artikel web, laporan dan dokumentasi. Mengekstrak penemuan utama, menjana analisis perbandingan dan menghasilkan sitasi berformat betul. Gunakan apabila: pengguna ingin meringkaskan kertas penyelidikan, membandingkan pelbagai sumber, mengekstrak sitasi daripada dokumen atau mencipta ringkasan penyelidikan berstruktur. Pemalam untuk Claude Code, Codex, Gemini CLI dan TotalClaw."
+description_vi: "Kỹ năng tác nhân tóm tắt nghiên cứu có cấu trúc cho người dùng không chuyên lập trình. Xử lý bài báo học thuật, bài viết web, báo cáo và tài liệu. Trích xuất phát hiện chính, tạo phân tích so sánh và tạo trích dẫn đúng định dạng. Dùng khi: người dùng muốn tóm tắt bài báo nghiên cứu, so sánh nhiều nguồn, trích xuất trích dẫn từ tài liệu hoặc tạo bản tóm tắt nghiên cứu có cấu trúc. Plugin cho Claude Code, Codex, Gemini CLI và TotalClaw."
 license: MIT
 metadata:
   version: 1.0.0

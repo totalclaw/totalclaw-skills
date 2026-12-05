@@ -6,6 +6,10 @@ description: |
   Uses agenda checklist to track progress. Each agenda item goes through
   3 rounds (Diverge → Discuss → Converge). Use for complex problems requiring 
   diverse perspectives. Triggers on "深入讨论", "深度讨论", "专家讨论".
+description_en: "Deep Discussion skill for structured, reliable execution of this type of task."
+description_ar: "مهارة Deep Discussion تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Deep Discussion untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Kỹ năng Thảo luận Sâu để thực hiện có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 license: MIT
 version: 3.3
 metadata:

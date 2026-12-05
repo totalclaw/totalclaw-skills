@@ -4,6 +4,10 @@ slug: productivity
 version: 1.0.3
 homepage: https://clawic.com/skills/productivity
 description: Plan, focus, and complete work with energy management, time blocking, and context-specific productivity systems.
+description_zh: "通过精力管理、时间块和情境化生产力系统来规划、聚焦并完成工作。"
+description_ar: "خطّط وركّز وأنجز العمل باستخدام إدارة الطاقة وتقسيم الوقت وأنظمة إنتاجية خاصة بالسياق."
+description_ms: "Rancang, fokus dan selesaikan kerja dengan pengurusan tenaga, blok masa dan sistem produktiviti khusus konteks."
+description_vi: "Lập kế hoạch, tập trung và hoàn thành công việc với quản lý năng lượng, chặn thời gian và các hệ thống năng suất theo ngữ cảnh cụ thể."
 changelog: Added explicit scope and learning boundaries
 metadata: {"clawdbot":{"emoji":"⚡","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---

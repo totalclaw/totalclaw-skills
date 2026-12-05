@@ -1,6 +1,10 @@
 ---
 name: openclaw-greek-accounting-meta
 description: 完整 OpenClaw Greek 会计系统的协调器。跨 18 种专业技能传递命令。会计师事务所的主要切入点。
+description_en: "Coordinator for the complete OpenClaw Greek accounting system. Routes commands across 18 specialized skills. The main entry point for accounting firms."
+description_ar: "منسق نظام المحاسبة اليوناني الكامل OpenClaw Greek. تمرير الأوامر عبر 18 مهارة متخصصة. نقطة الدخول الرئيسية لشركات المحاسبة."
+description_ms: "Penyelaras penuh sistem perakaunan Greek OpenClaw. Menghantar arahan merentas 18 Kemahiran pakar. Titik masuk utama firma perakaunan."
+description_vi: "Bộ điều phối hoàn chỉnh cho hệ thống kế toán Greek OpenClaw. Truyền lệnh qua 18 Kỹ năng chuyên môn. Điểm vào chính cho công ty kế toán."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

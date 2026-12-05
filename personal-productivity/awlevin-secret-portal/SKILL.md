@@ -1,6 +1,10 @@
 ---
 name: secret-portal
 description: 启动一次性 Web UI，以安全地输入密钥和环境变量。支持引导指令、单键模式和 cloudflared 隧道。
+description_en: "Launch a one-time web UI to securely enter keys and environment variables. Supports boot commands, one-button mode, and cloudflared tunneling."
+description_ar: "قم بتشغيل واجهة مستخدم الويب لمرة واحدة لإدخال المفاتيح ومتغيرات البيئة بشكل آمن. يدعم أوامر التمهيد، ووضع الزر الواحد، والنفق السحابي."
+description_ms: "Mulakan UI Web sekali sahaja untuk memasukkan kunci dan pemboleh ubah persekitaran dengan selamat. Menyokong arahan panduan, mod satu kekunci dan terowong cloudflared."
+description_vi: "Khởi động Web UI một lần để nhập khóa và biến môi trường an toàn. Hỗ trợ lệnh hướng dẫn, chế độ một phím và đường hầm cloudflared."
 metadata:
   {
     "openclaw":

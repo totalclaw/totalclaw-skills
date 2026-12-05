@@ -1,6 +1,10 @@
 ---
 name: campaign-orchestrator
 description: 用于 ShapeScale 销售的多渠道后续活动协调器。通过 CRM 日志记录和回复自动终止来安排和执行 SMS + 电子邮件序列。在跟进演示线索或管理外展活动时使用。
+description_en: "Multi-channel follow-up coordinator for ShapeScale sales. Schedule and execute SMS + email sequences with CRM logging and automatic termination of replies. Use when following up on demo leads or managing outreach campaigns."
+description_ar: "منسق متابعة متعدد القنوات لمبيعات ShapeScale. جدولة وتنفيذ تسلسلات الرسائل القصيرة والبريد الإلكتروني من خلال تسجيل CRM والإنهاء التلقائي للردود. يُستخدم عند متابعة العملاء المتوقعين التجريبيين أو إدارة حملات التوعية."
+description_ms: "Penyelaras aktiviti susulan berbilang saluran untuk jualan ShapeScale. Jadualkan dan laksanakan urutan SMS + e-mel dengan log CRM dan penamatan automatik pada balasan. Gunakan semasa menyusuli petunjuk demo atau mengurus kempen jangkauan."
+description_vi: "Bộ điều phối chuỗi theo dõi đa kênh cho bán hàng ShapeScale. Lên lịch và thực thi chuỗi SMS + email với ghi nhật ký CRM và tự động dừng khi có phản hồi. Dùng khi theo dõi lead demo hoặc quản lý chiến dịch tiếp cận."
 homepage: https://github.com/kesslerio/shapescale-moltbot-skills
 metadata: {"moltbot":{"emoji":"📋","requires":{"env":["DIALPAD_API_KEY","ATTIO_API_KEY","GOG_KEYRING_PASSWORD"]},"primaryEnv":"DIALPAD_API_KEY"}}
 ---

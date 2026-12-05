@@ -1,6 +1,10 @@
 ---
 name: prompt-guard
 description: 检测并过滤不可信输入中的提示注入攻击。在处理外部内容（电子邮件、网络抓取、API 输入、Discord 消息、子代理输出）或构建接受用户提供的文本（将传递给 LLM）的系统时使用。涵盖直接注入、越狱、数据泄露、权限升级和上下文操纵。
+description_en: "Detect and filter hint injection attacks from untrusted input. Use when processing external content (email, web scraping, API input, Discord messages, subagent output) or building systems that accept user-supplied text (which will be passed to LLM). Covers direct injection, jailbreaking, data exfiltration, privilege escalation and context manipulation."
+description_ar: "اكتشاف وتصفية هجمات حقن التلميحات من المدخلات غير الموثوق بها. يُستخدم عند معالجة المحتوى الخارجي (البريد الإلكتروني، وتجميع الويب، وإدخال API، ورسائل Discord، ومخرجات الوكيل الفرعي) أو إنشاء أنظمة تقبل النص المقدم من المستخدم (والذي سيتم تمريره إلى LLM). يغطي الحقن المباشر، وكسر الحماية، وتسرب البيانات، وتصعيد الامتيازات، والتلاعب بالسياق."
+description_ms: "Kesan dan tapis serangan suntikan gesaan dalam input tidak dipercayai. Gunakan semasa memproses kandungan luaran (e-mel, pengikisan web, input API, mesej Discord, output sub-ejen) atau membina sistem yang menerima teks yang diberikan pengguna (untuk dihantar kepada LLM). Merangkumi suntikan langsung, jailbreak, kebocoran data, peningkatan keistimewaan dan manipulasi konteks."
+description_vi: "Phát hiện và lọc tấn công chèn lệnh trong đầu vào không tin cậy. Dùng khi xử lý nội dung bên ngoài (email, thu thập web, đầu vào API, tin nhắn Discord, đầu ra của tác nhân con) hoặc xây dựng hệ thống nhận văn bản do người dùng cung cấp (sẽ truyền cho LLM). Bao gồm chèn trực tiếp, vượt ngục, rò rỉ dữ liệu, leo thang đặc quyền và thao túng ngữ cảnh."
 
 ---
 

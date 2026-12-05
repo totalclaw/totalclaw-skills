@@ -1,6 +1,10 @@
 ---
 name: "rf-circuit-design"
 description: "提供射频电路设计与调试的专业指导。当用户询问射频电路原理图设计、PCB布局、阻抗匹配、调试技巧等问题时调用。"
+description_en: "Provide professional guidance on RF circuit design and debugging. Called when users ask questions about RF circuit schematic design, PCB layout, impedance matching, debugging skills, etc."
+description_ar: "تقديم التوجيه المهني بشأن تصميم دوائر الترددات اللاسلكية وتصحيح الأخطاء. يتم استدعاؤه عندما يطرح المستخدمون أسئلة حول التصميم التخطيطي لدائرة التردد اللاسلكي، وتخطيط ثنائي الفينيل متعدد الكلور، ومطابقة المعاوقة، ومهارات تصحيح الأخطاء، وما إلى ذلك."
+description_ms: "Sediakan panduan profesional untuk reka bentuk dan penyahpepijatan litar RF. Panggil apabila pengguna bertanya tentang reka bentuk skematik litar RF, susun atur PCB, padanan impedans, teknik penyahpepijatan dan sebagainya."
+description_vi: "Cung cấp hướng dẫn chuyên môn về thiết kế và gỡ lỗi mạch RF. Gọi khi người dùng hỏi về thiết kế sơ đồ nguyên lý mạch RF, bố cục PCB, phối hợp trở kháng, kỹ thuật gỡ lỗi, v.v."
 ---
 
 # 射频电路设计与调试

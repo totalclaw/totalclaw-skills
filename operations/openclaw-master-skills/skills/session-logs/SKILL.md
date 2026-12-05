@@ -1,6 +1,10 @@
 ---
 name: session-logs
 description: Search and analyze your own session logs (older/parent conversations) using jq.
+description_zh: "使用 jq 搜索并分析你自己的会话日志（较早/父级对话）。"
+description_ar: "ابحث في سجلات جلساتك الخاصة (المحادثات الأقدم/الأصلية) وحلّلها باستخدام jq."
+description_ms: "Cari dan analisis log sesi anda sendiri (perbualan lama/induk) menggunakan jq."
+description_vi: "Tìm kiếm và phân tích nhật ký phiên của chính bạn (các cuộc hội thoại cũ/cha) bằng jq."
 metadata: {"openclaw":{"emoji":"📜","requires":{"bins":["jq","rg"]}}}
 ---
 

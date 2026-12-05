@@ -1,6 +1,10 @@
 ---
 name: graphiti
 description: 通过 Graphiti API 进行知识图操作。搜索事实、添加情节并提取实体/关系。
+description_en: "Knowledge graph operations are performed through Graphiti API. Search for facts, add plots and extract entities/relationships."
+description_ar: "يتم تنفيذ عمليات الرسم البياني المعرفي من خلال Graphiti API. ابحث عن الحقائق وأضف المؤامرات واستخرج الكيانات/العلاقات."
+description_ms: "Operasi graf pengetahuan melalui Graphiti API. Cari fakta, tambah episod dan ekstrak entiti/hubungan."
+description_vi: "Thao tác đồ thị tri thức qua Graphiti API. Tìm kiếm sự kiện, thêm tình tiết và trích xuất thực thể/quan hệ."
 homepage: https://github.com/getzep/graphiti
 metadata: {"clawdbot":{"emoji":"🕸️","requires":{"services":["neo4j","qdrant","graphiti"]},"install":[{"id":"docker","kind":"docker-compose","label":"Install Graphiti stack (Docker)"}]}}
 ---

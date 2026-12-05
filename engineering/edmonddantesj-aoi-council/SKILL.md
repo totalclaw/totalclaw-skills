@@ -2,6 +2,10 @@
 name: aoi-council
 version: 0.1.0
 description: AOI 委员会 — 多视角决策综合模板（公共安全）。
+description_en: "AOI Committee – Comprehensive Template for Multi-Perspective Decision Making (Public Safety)."
+description_ar: "لجنة AOI – نموذج شامل لاتخاذ قرارات متعددة وجهات النظر (السلامة العامة)."
+description_ms: "Jawatankuasa AOI — Templat sintesis keputusan pelbagai perspektif (keselamatan awam)."
+description_vi: "Ủy ban AOI — Mẫu tổng hợp quyết định đa góc nhìn (an toàn công cộng)."
 author: Aoineco & Co.
 license: MIT
 ---

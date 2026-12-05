@@ -2,6 +2,10 @@
 name: evoagentx
 version: 1.0.1
 description: EvoAgentX - 自我进化的人工智能代理框架集成
+description_en: "EvoAgentX - Self-evolving artificial intelligence agent framework integration"
+description_ar: "EvoAgentX - تكامل إطار عمل وكيل الذكاء الاصطناعي المتطور ذاتيًا"
+description_ms: "EvoAgentX - Integrasi rangka kerja agen AI yang berevolusi sendiri"
+description_vi: "EvoAgentX - Tích hợp khung tác nhân AI tự tiến hóa"
 metadata: {"openclaw": {"emoji": "🧬", "category": "ai", "requires": {"bins": ["python3.12"], "pip": ["evoagentx"], "python_path": "C:\\Users\\z\\AppData\\Local\\Programs\\Python\\Python312\\python.exe"}, "homepage": "https://github.com/EvoAgentX/EvoAgentX"}}
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: ralph-security
 description: 全面的安全审核，迭代 100 次（约 30-60 分钟）。当用户说“安全审核”、“拉尔夫安全”、“每周安全检查”、“审核此项目”、“新项目安全审核”或“检查漏洞”时使用。涵盖 OWASP Top 10、身份验证、机密、基础设施和代码质量。
+description_en: >-
+  Comprehensive security audit, 100 iterations (~30-60 minutes). Used when the user says "security audit," "ralph security," "weekly security check," "review this project," "new project security audit," or "check for vulnerabilities." Covers the OWASP Top 10, Authentication, Confidentiality, Infrastructure and Code Quality.
+description_ar: >-
+  تدقيق أمني شامل، 100 تكرار (حوالي 30-60 دقيقة). يُستخدم عندما يقول المستخدم "التدقيق الأمني" أو "أمان رالف" أو "الفحص الأمني ​​الأسبوعي" أو "مراجعة هذا المشروع" أو "التدقيق الأمني ​​للمشروع الجديد" أو "التحقق من الثغرات الأمنية". يغطي أفضل 10 OWASP، المصادقة، السرية، البنية التحتية وجودة التعليمات البرمجية.
+description_ms: >-
+  Audit keselamatan menyeluruh, berulang 100 kali (kira-kira 30-60 minit). Digunakan apabila pengguna berkata "audit keselamatan", "keselamatan ralph", "semakan keselamatan mingguan", "audit projek ini", "audit keselamatan projek baharu" atau "semak kelemahan". Meliputi OWASP Top 10, pengesahan, rahsia, infrastruktur dan kualiti kod.
+description_vi: >-
+  Kiểm toán bảo mật toàn diện, lặp lại 100 lần (khoảng 30-60 phút). Sử dụng khi người dùng nói "kiểm toán bảo mật", "Ralph bảo mật", "kiểm tra bảo mật hàng tuần", "kiểm toán dự án này", "kiểm toán bảo mật dự án mới" hoặc "kiểm tra lỗ hổng". Bao quát OWASP Top 10, xác thực, bí mật, hạ tầng và chất lượng mã.
 metadata: { "openclaw": { "emoji": "🛡️" }, "author": "dorukardahan", "version": "2.0.0", "category": "security", "tags": ["security", "audit", "owasp", "comprehensive"] }
 ---
 

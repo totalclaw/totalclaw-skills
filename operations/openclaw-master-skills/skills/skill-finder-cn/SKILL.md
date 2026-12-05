@@ -1,6 +1,11 @@
 ---
 name: skill-finder-cn
 description: "Skill 查找器 | Skill Finder. 帮助发现和安装 ClawHub Skills | Discover and install ClawHub Skills. 回答'有什么技能可以X'、'找一个技能' | Answers 'what skill can X', 'find a skill'. 触发词：找 skill、find skill、搜索 skill."
+description_en: "Skill Finder | Skill Finder. Help discover and install ClawHub Skills | Discover and install ClawHub Skills. Answers 'what skill can X', 'find a skill'. Trigger words: find skill, find skill, search skill."
+description_ar: >-
+  مكتشف المهارة | مكتشف المهارة. ساعد في اكتشاف وتثبيت مهارات ClawHub | اكتشاف وتثبيت مهارات ClawHub. الإجابات "ما هي المهارة التي يمكن لـ X"، "العثور على مهارة". الكلمات الزناد: العثور على المهارة، العثور على المهارة، مهارة البحث.
+description_ms: "Pencari Skill | Skill Finder. Bantu temui dan pasang ClawHub Skills | Discover and install ClawHub Skills. Jawab 'skill apa yang boleh X', 'cari skill' | Answers 'what skill can X', 'find a skill'. Kata kunci: cari skill, find skill, search skill."
+description_vi: "Skill Finder | Trình tìm Skill. Giúp khám phá và cài đặt ClawHub Skills | Discover and install ClawHub Skills. Trả lời 'có Kỹ năng nào có thể X', 'tìm một Kỹ năng' | Answers 'what skill can X', 'find a skill'. Từ kích hoạt: tìm skill, find skill, tìm kiếm skill."
 author: 赚钱小能手
 metadata:
   openclaw:

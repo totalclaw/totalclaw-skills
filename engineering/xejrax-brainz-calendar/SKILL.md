@@ -1,6 +1,14 @@
 ---
 name: calendar
 description: 使用“gcalcli”管理 Google 日历事件。从 CLI 创建、列出和删除日历事件。
+description_en: >-
+  Use "gcalcli" to manage Google Calendar events. Create, list, and delete calendar events from CLI.
+description_ar: >-
+  استخدم "gcalcli" لإدارة أحداث تقويم Google. قم بإنشاء أحداث التقويم وإدراجها وحذفها من CLI.
+description_ms: >-
+  Gunakan "gcalcli" untuk mengurus acara Google Calendar. Cipta, senaraikan dan padam acara kalendar daripada CLI.
+description_vi: >-
+  Sử dụng "gcalcli" để quản lý sự kiện Google Calendar. Tạo, liệt kê và xóa sự kiện lịch từ CLI.
 metadata:
   {
     "openclaw":

@@ -1,6 +1,10 @@
 ---
 name: "loop"
 description: 以用户选择的时间间隔（10 分钟、1 小时、每天、每周、每月）启动自主实验循环。 Uses CronCreate for scheduling.
+description_en: "Start autonomous experiment loops at user-selected intervals (10 minutes, 1 hour, daily, weekly, monthly). Uses CronCreate for scheduling."
+description_ar: "بدء حلقات التجربة المستقلة على فترات زمنية يحددها المستخدم (10 دقائق، 1 ساعة، يوميًا، أسبوعيًا، شهريًا). يستخدم CronCreate للجدولة."
+description_ms: "Mulakan gelung eksperimen autonomi pada selang masa pilihan pengguna (10 minit, 1 jam, harian, mingguan, bulanan). Uses CronCreate for scheduling."
+description_vi: "Khởi động vòng lặp thử nghiệm tự chủ theo khoảng thời gian người dùng chọn (10 phút, 1 giờ, hàng ngày, hàng tuần, hàng tháng). Sử dụng CronCreate để lập lịch."
 command: /ar:loop
 ---
 

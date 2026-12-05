@@ -8,6 +8,10 @@ description: |
   扩张。三个自主引擎：身份（你是谁）、存在
   （你的表现）和权威（为什么人们信任你）。专为
   商业、贸易和人工智能自动化交叉领域的企业家。
+description_en: "Turn any OpenClaw agent into a personal brand authority engine. Define the principal's unique positioning, manage presence across Twitter/X, LinkedIn, Instagram, YouTube, TikTok, and Podcast, and build authority through strategic content, social proof, and network expansion. Three autonomous engines: Identity (who you are), Presence (how you show up), and Authority (why people trust you). Designed for entrepreneurs at the intersection of business, trading, and AI automation."
+description_ar: "تحويل أي وكيل OpenClaw إلى محرك سلطة للعلامة الشخصية. حدّد التموضع الفريد للمدير، وأدر الحضور عبر Twitter/X وLinkedIn وInstagram وYouTube وTikTok وPodcast، وابنِ السلطة عبر المحتوى الاستراتيجي والإثبات الاجتماعي وتوسيع الشبكة. ثلاثة محركات مستقلة: الهوية (من أنت)، والحضور (كيف تظهر)، والسلطة (لماذا يثق الناس بك). مصممة لرواد الأعمال في تقاطع الأعمال والتجارة وأتمتة الذكاء الاصطناعي."
+description_ms: "Tukar mana-mana ejen OpenClaw kepada Enjin kuasa jenama peribadi. Takrifkan kedudukan unik prinsipal, urus kehadiran merentas Twitter/X, LinkedIn, Instagram, YouTube, TikTok dan Podcast, serta bina kuasa melalui kandungan strategik, bukti sosial dan rangkaian pengembangan. Tiga Enjin autonomi: identiti (siapa anda), kehadiran (bagaimana anda tampil) dan kuasa (mengapa orang mempercayai anda). Direka untuk usahawan dalam persilangan perniagaan, perdagangan dan automasi AI."
+description_vi: "Chuyển đổi bất kỳ tác nhân OpenClaw nào thành thẩm quyền thương hiệu cá nhân Công cụ. Xác định định vị độc đáo của hiệu trưởng, quản lý hiện diện trên Twitter/X, LinkedIn, Instagram, YouTube, TikTok và Podcast, đồng thời xây dựng thẩm quyền thông qua nội dung chiến lược, bằng chứng xã hội và mở rộng mạng lưới. Ba Công cụ tự trị: danh tính (bạn là ai), hiện diện (bạn thể hiện thế nào) và thẩm quyền (tại sao mọi người tin bạn). Dành cho doanh nhân ở giao điểm kinh doanh, thương mại và tự động hóa AI."
 version: 1.0.0
 author: Wesley Armando (Georges Andronescu)
 license: MIT

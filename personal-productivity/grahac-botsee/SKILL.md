@@ -1,6 +1,10 @@
 ---
 name: botsee
 description: 通过 BotSee API 监控您品牌的 AI 可见度
+description_en: "Monitor your brand’s AI visibility with BotSee API"
+description_ar: "راقب رؤية الذكاء الاصطناعي لعلامتك التجارية باستخدام BotSee API"
+description_ms: "Pantau keterlihatan AI jenama anda melalui BotSee API"
+description_vi: "Giám sát khả năng hiển thị AI của thương hiệu bạn thông qua BotSee API"
 version: 0.2.5
 ---
 

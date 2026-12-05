@@ -1,6 +1,10 @@
 ---
 name: client-communication-engine
 description: Greek-language client correspondence — submission confirmations, summaries, document requests, reminders. Human review required before sending.
+description_zh: "希腊语客户往来函件——提交确认、摘要、文件请求、提醒。发送前需人工审核。"
+description_ar: "مراسلات العملاء باللغة اليونانية — تأكيدات التقديم والملخصات وطلبات المستندات والتذكيرات. يلزم مراجعة بشرية قبل الإرسال."
+description_ms: "Surat-menyurat pelanggan dalam bahasa Yunani — pengesahan penyerahan, ringkasan, permintaan dokumen, peringatan. Semakan manusia diperlukan sebelum dihantar."
+description_vi: "Thư từ khách hàng bằng tiếng Hy Lạp — xác nhận nộp hồ sơ, tóm tắt, yêu cầu tài liệu, nhắc nhở. Cần con người xem xét trước khi gửi."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

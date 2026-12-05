@@ -1,6 +1,10 @@
 ---
 name: opencal
 description: 在 OpenCal 应用程序中记录膳食、检查营养进度并管理卡路里目标 — 通过 AI 代理实现免提操作。当用户提及饮食、食物、卡路里、宏指令或营养时使用。
+description_en: "Log meals, check nutrition progress, and manage calorie goals in the OpenCal app—hands-free with an AI agent. Used when the user refers to diet, food, calories, macros, or nutrition."
+description_ar: "يمكنك تسجيل الوجبات والتحقق من تقدم التغذية وإدارة السعرات الحرارية المستهدفة في تطبيق OpenCal، بدون استخدام اليدين باستخدام وكيل يعمل بالذكاء الاصطناعي. يُستخدم عندما يشير المستخدم إلى النظام الغذائي أو الطعام أو السعرات الحرارية أو وحدات الماكرو أو التغذية."
+description_ms: "Rekod hidangan dalam aplikasi OpenCal, semak kemajuan pemakanan dan urus sasaran kalori — operasi bebas tangan melalui ejen AI. Gunakan apabila pengguna menyebut diet, makanan, kalori, makro atau pemakanan."
+description_vi: "Ghi lại bữa ăn, kiểm tra tiến độ dinh dưỡng và quản lý mục tiêu calo trong ứng dụng OpenCal — thao tác rảnh tay qua AI agent. Sử dụng khi người dùng đề cập đến chế độ ăn, thực phẩm, calo, macro hoặc dinh dưỡng."
 homepage: https://opencal.ai
 metadata: {"openclaw":{"emoji":"🥗","requires":{"bins":["curl","jq"],"env":["OPENCAL_API_KEY"]},"primaryEnv":"OPENCAL_API_KEY"}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: "postmortem"
 description: /em -postmortem — 诚实分析问题所在
+description_en: "/em -postmortem — honest analysis of the problem"
+description_ar: "/em -postmortem — تحليل صادق للمشكلة"
+description_ms: "/em -postmortem — Analisis jujur tentang di mana masalah berlaku"
+description_vi: "/em -postmortem — Phân tích trung thực vấn đề nằm ở đâu"
 
 ---
 

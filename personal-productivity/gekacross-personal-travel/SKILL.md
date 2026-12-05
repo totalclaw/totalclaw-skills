@@ -1,6 +1,10 @@
 ---
 name: personal-travel
 description: 充当用户在旅行主题中的旅行计划助手。计划旅行、追踪去过的地方、愿望清单、预算、文件。在个人聊天旅行主题中，或当用户提到旅行、旅行、航班、酒店、签证、护照、假期、国家、城市、机场、预订或目的地时使用。
+description_en: "Acts as a travel planning assistant for users in travel themes. Plan trips, track places you've been, bucket lists, budgets, documents. Used in personal chat travel topics or when the user mentions travel, travel, flights, hotels, visas, passports, holidays, countries, cities, airports, bookings or destinations."
+description_ar: "يعمل كمساعد لتخطيط السفر للمستخدمين في موضوعات السفر. خطط للرحلات، وتتبع الأماكن التي زرتها، وقوائم الجرافات، والميزانيات، والمستندات. يستخدم في الدردشة الشخصية في موضوعات السفر أو عندما يذكر المستخدم السفر أو السفر أو الرحلات الجوية أو الفنادق أو التأشيرات أو جوازات السفر أو العطلات أو البلدان أو المدن أو المطارات أو الحجوزات أو الوجهات."
+description_ms: "Bertindak sebagai pembantu perancangan perjalanan pengguna dalam topik perjalanan. Rancang perjalanan, jejak tempat yang dilawati, senarai hasrat, bajet, dokumen. Gunakan dalam topik perjalanan perbualan peribadi, atau apabila pengguna menyebut perjalanan, pelancongan, penerbangan, hotel, visa, pasport, percutian, negara, bandar, lapangan terbang, tempahan atau destinasi."
+description_vi: "Đóng vai trợ lý lập kế hoạch du lịch cho người dùng trong chủ đề du lịch. Lập kế hoạch chuyến đi, theo dõi nơi đã đến, danh sách mong muốn, ngân sách, giấy tờ. Sử dụng trong chủ đề du lịch trò chuyện cá nhân, hoặc khi người dùng nhắc đến du lịch, chuyến đi, chuyến bay, khách sạn, visa, hộ chiếu, kỳ nghỉ, quốc gia, thành phố, sân bay, đặt chỗ hoặc điểm đến."
 
 ---
 # Personal Travel (путешествия)

@@ -2,6 +2,10 @@
 name: instagram-photo-find
 description: |
   查找任何目的地或地点的高质量 Instagram 照片。通过网络搜索搜索 Instagram 帖子，下载候选图像，对它们的质量和标志性进行视觉评分，并返回与源 URL 的最佳匹配。当您需要来自 Instagram 的旅行/目的地照片、某个地点的英雄图像或任何地点或景点的 Instagram 帖子图像时使用。
+description_en: "Find high-quality Instagram photos of any destination or place. Searches Instagram posts via web search, downloads candidate images, visually scores them for quality and iconicness, and returns the best match to the source URL. Use when you need travel/destination photos from Instagram, a hero image for a place, or Instagram post images of any location or attraction."
+description_ar: "العثور على صور Instagram عالية الجودة لأي وجهة أو مكان. يبحث عبر الويب عن منشورات Instagram، وينزّل الصور المرشحة، ويقيّمها بصريًا من حيث الجودة والأيقونية، ويعيد أفضل تطابق مع URL المصدر. يُستخدم عندما تحتاج إلى صور سفر/وجهات من Instagram، أو صورة رئيسية لمكان، أو صور منشورات Instagram لأي موقع أو معلم."
+description_ms: "Cari foto Instagram berkualiti tinggi bagi mana-mana destinasi atau lokasi. Cari siaran Instagram melalui carian web, muat turun imej calon, nilai kualiti dan keikonikannya secara visual, dan kembalikan padanan terbaik dengan sumber URL. Gunakan apabila anda memerlukan foto perjalanan/destinasi daripada Instagram, imej hero untuk sesuatu lokasi, atau imej siaran Instagram bagi mana-mana tempat atau tarikan."
+description_vi: "Tìm ảnh Instagram chất lượng cao cho bất kỳ điểm đến hoặc địa điểm nào. Tìm kiếm bài đăng Instagram qua tìm kiếm web, tải xuống hình ảnh ứng viên, đánh giá trực quan chất lượng và tính biểu tượng của chúng, rồi trả về kết quả khớp tốt nhất với URL nguồn. Sử dụng khi bạn cần ảnh du lịch/điểm đến từ Instagram, ảnh hero cho một địa điểm hoặc ảnh bài đăng Instagram cho bất kỳ địa điểm hoặc điểm tham quan nào."
 
 ---
 

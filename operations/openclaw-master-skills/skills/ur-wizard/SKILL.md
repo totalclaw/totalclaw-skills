@@ -1,6 +1,10 @@
 ---
 name: ur-wizard
 description: URnetwork Wizard - Complete decentralized privacy network skill for creating HTTPS/SOCKS/WireGuard proxies (consumer mode) and earning rewards by providing egress bandwidth (provider mode). Use when needing anonymous internet access, setting up VPN connections, scraping through proxies, or running a provider node to earn USDC. Formerly proxy-vpn, now enriched with full official documentation.
+description_zh: "URnetwork 向导——完整的去中心化隐私网络技能，用于创建 HTTPS/SOCKS/WireGuard 代理（消费者模式）并通过提供出口带宽赚取奖励（提供者模式）。当需要匿名互联网访问、设置 VPN 连接、通过代理抓取或运行提供者节点赚取 USDC 时使用。原为 proxy-vpn，现已补充完整官方文档。"
+description_ar: "معالج URnetwork — مهارة شبكة خصوصية لامركزية كاملة لإنشاء وكلاء HTTPS/SOCKS/WireGuard (وضع المستهلك) وكسب المكافآت بتوفير نطاق ترددي للخروج (وضع المزود). يُستخدم عند الحاجة إلى وصول إنترنت مجهول أو إعداد اتصالات VPN أو الكشط عبر الوكلاء أو تشغيل عقدة مزود لكسب USDC. كان سابقًا proxy-vpn، وأصبح الآن غنيًا بالتوثيق الرسمي الكامل."
+description_ms: "URnetwork Wizard - Kemahiran rangkaian privasi terdesentralisasi lengkap untuk mencipta proksi HTTPS/SOCKS/WireGuard (mod pengguna) dan memperoleh ganjaran dengan menyediakan lebar jalur keluar (mod penyedia). Gunakan apabila memerlukan akses internet tanpa nama, menyediakan sambungan VPN, mengikis melalui proksi, atau menjalankan nod penyedia untuk memperoleh USDC. Dahulunya proxy-vpn, kini diperkaya dengan dokumentasi rasmi penuh."
+description_vi: "URnetwork Wizard - Kỹ năng mạng riêng tư phi tập trung hoàn chỉnh để tạo proxy HTTPS/SOCKS/WireGuard (chế độ consumer) và kiếm thưởng bằng cách cung cấp băng thông egress (chế độ provider). Dùng khi cần truy cập internet ẩn danh, thiết lập kết nối VPN, scrape qua proxy hoặc chạy node provider để kiếm USDC. Trước đây là proxy-vpn, nay được bổ sung đầy đủ tài liệu chính thức."
 ---
 
 # URnetwork (proxy-vpn) Skill

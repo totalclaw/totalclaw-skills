@@ -1,6 +1,10 @@
 ---
 name: deeplake-managed
 description: SDK for ingesting data into Deeplake managed tables. Use when users want to store, ingest, or query data in Deeplake.
+description_zh: "用于将数据摄取到 Deeplake 托管表的 SDK。当用户想要在 Deeplake 中存储、摄取或查询数据时使用。"
+description_ar: "حزمة تطوير برمجيات (SDK) لإدخال البيانات إلى جداول Deeplake المُدارة. استخدمها عندما يريد المستخدمون تخزين البيانات أو إدخالها أو الاستعلام عنها في Deeplake."
+description_ms: "SDK untuk menyepadukan data ke dalam jadual terurus Deeplake. Guna apabila pengguna ingin menyimpan, menyepadukan, atau membuat pertanyaan data dalam Deeplake."
+description_vi: "SDK để nhập dữ liệu vào các bảng được quản lý của Deeplake. Dùng khi người dùng muốn lưu trữ, nhập hoặc truy vấn dữ liệu trong Deeplake."
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch
 metadata:
   openclaw:

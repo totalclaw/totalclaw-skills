@@ -2,6 +2,10 @@
 name: kraken-pro
 description: |
   管理 Kraken 交易账户——投资组合、市场数据、交易、收益/质押、账本导出。通过 python-kraken-sdk 的 REST API。当用户想要检查加密货币投资组合、获取价格、下/取消订单、管理质押、导出税收分类账、存款/提取资金或以任何方式与 Kraken 交互时使用。
+description_en: "Manage Kraken trading accounts — portfolio, market data, trading, earnings/staking, ledger export. REST API via python-kraken-sdk. Use when the user wants to check a crypto portfolio, get prices, place/cancel orders, manage staking, export a tax ledger, deposit/withdraw funds, or interact with Kraken in any way."
+description_ar: "إدارة حساب تداول Kraken — المحفظة، بيانات السوق، التداول، الأرباح/التخزين، تصدير السجل. عبر API REST الخاص بـ python-kraken-sdk. يُستخدم عندما يريد المستخدم فحص محفظة العملات المشفرة، أو الحصول على الأسعار، أو تقديم/إلغاء أوامر، أو إدارة التخزين، أو تصدير سجل ضريبي، أو إيداع/سحب أموال، أو التفاعل مع Kraken بأي شكل."
+description_ms: "Urus akaun dagangan Kraken — portfolio, data pasaran, dagangan, hasil/staking, eksport lejar. Melalui REST API python-kraken-sdk. Gunakan apabila pengguna ingin menyemak portfolio kripto, mendapatkan harga, membuat/membatalkan pesanan, mengurus staking, mengeksport lejar cukai, mendeposit/mengeluarkan dana atau berinteraksi dengan Kraken dalam apa jua cara."
+description_vi: "Quản lý tài khoản giao dịch Kraken — danh mục đầu tư, dữ liệu thị trường, giao dịch, lợi nhuận/staking, xuất sổ cái. Thông qua REST API của python-kraken-sdk. Sử dụng khi người dùng muốn kiểm tra danh mục tiền mã hóa, lấy giá, đặt/hủy lệnh, quản lý staking, xuất sổ cái thuế, nạp/rút tiền hoặc tương tác với Kraken theo bất kỳ cách nào."
 metadata: {"openclaw":{"requires":{"bins":["python3"],"env":["KRAKEN_API_KEY","KRAKEN_API_SECRET"]},"primaryEnv":"KRAKEN_API_KEY"}}
 ---
 

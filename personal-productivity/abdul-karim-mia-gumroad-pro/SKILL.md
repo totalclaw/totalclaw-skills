@@ -2,6 +2,10 @@
 name: gumroad-pro
 description: |
   针对产品、销售、许可证、折扣、付款和 Webhook 的全面 Gumroad 商家管理。当 Claude 需要执行以下操作时使用：(1) 管理数字或实体库存，(2) 监督交易并处理退款/发货，(3) 验证或轮换许可证密钥，(4) 管理优惠代码，或 (5) 监控付款历史记录和存储 Webhooks。
+description_en: "Comprehensive Gumroad merchant management for products, sales, licenses, discounts, payments, and webhooks. Use when Claude needs to: (1) manage digital or physical inventory, (2) oversee transactions and handle refunds/shipping, (3) verify or rotate license keys, (4) manage offer codes, or (5) monitor payment history and store webhooks."
+description_ar: "إدارة شاملة لتاجر Gumroad تشمل المنتجات والمبيعات والتراخيص والخصومات والمدفوعات وخطافات الويب. يُستخدم عندما يحتاج Claude إلى: (1) إدارة المخزون الرقمي أو المادي، (2) الإشراف على المعاملات ومعالجة المبالغ المستردة/الشحن، (3) التحقق من مفاتيح الترخيص أو تدويرها، (4) إدارة أكواد الخصم، أو (5) مراقبة سجل المدفوعات وتخزين خطافات الويب."
+description_ms: "Pengurusan pedagang Gumroad menyeluruh untuk produk, jualan, lesen, diskaun, pembayaran dan Webhook. Gunakan apabila Claude perlu: (1) mengurus inventori digital atau fizikal, (2) menyelia transaksi dan mengendalikan bayaran balik/penghantaran, (3) mengesahkan atau memutar kunci lesen, (4) mengurus kod diskaun, atau (5) memantau sejarah pembayaran dan menyimpan Webhook."
+description_vi: "Quản lý thương nhân Gumroad toàn diện cho sản phẩm, bán hàng, giấy phép, giảm giá, thanh toán và Webhook. Sử dụng khi Claude cần: (1) quản lý kho kỹ thuật số hoặc vật lý, (2) giám sát giao dịch và xử lý hoàn tiền/giao hàng, (3) xác minh hoặc luân chuyển khóa giấy phép, (4) quản lý mã ưu đãi, hoặc (5) giám sát lịch sử thanh toán và lưu trữ Webhooks."
 metadata:
   {
     "openclaw":

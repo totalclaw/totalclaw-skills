@@ -1,6 +1,10 @@
 ---
 name: xiaomi-outbound-bot
 description: 触发阿里云晓蜜外呼机器人任务，自动批量拨打电话。适用于批量外呼、客户回访、满意度调查、简历筛查约面试等场景。可从前置工具或节点获取外呼名单。
+description_en: "Trigger the Alibaba Cloud Xiaomi outbound call robot task to automatically make calls in batches. It is suitable for scenarios such as batch outbound calls, customer return visits, satisfaction surveys, resume screening and interviews. The outbound call list can be obtained from the front-end tool or node."
+description_ar: "قم بتشغيل مهمة روبوت المكالمات الصادرة Alibaba Cloud Xiaomi لإجراء المكالمات تلقائيًا على دفعات. وهي مناسبة لسيناريوهات مثل المكالمات الصادرة المجمعة وزيارات عودة العملاء واستطلاعات الرضا وفحص السيرة الذاتية والمقابلات. يمكن الحصول على قائمة المكالمات الصادرة من أداة الواجهة الأمامية أو العقدة."
+description_ms: "Mencetuskan tugas robot panggilan keluar Alibaba Cloud Xiaomi, dail panggilan pukal secara automatik. Sesuai untuk panggilan keluar pukal, lawatan pelanggan, tinjauan kepuasan, saringan resume dan temu janji, dll. Senarai panggilan keluar boleh diperoleh daripada alat atau nod terdahulu."
+description_vi: "Kích hoạt tác vụ robot gọi điện Alibaba Cloud Xiaomi, tự động gọi hàng loạt. Phù hợp cho gọi hàng loạt, khảo sát khách hàng, khảo sát mức độ hài lòng, sàng lọc CV hẹn phỏng vấn, v.v. Có thể lấy danh sách gọi từ công cụ hoặc nút phía trước."
 ---
 
 # 阿里云晓蜜外呼机器人

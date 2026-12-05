@@ -2,6 +2,10 @@
 name: chitin
 version: 1.1.0
 description: AI 代理的个性持久性。记住你的想法，而不仅仅是发生了什么。会话重新启动后仍能保留结构化见解。
+description_en: "Personality persistence of AI agents. Remember what you thought, not just what happened. Session Structured insights are preserved across reboots."
+description_ar: "ثبات شخصية عملاء الذكاء الاصطناعي. تذكر ما كنت تعتقده، وليس فقط ما حدث. جلسة يتم الاحتفاظ بالرؤى المنظمة عبر عمليات إعادة التشغيل."
+description_ms: "Kegigihan personaliti Ejen AI. Ingat pemikiran anda, bukan sekadar apa yang berlaku. Sesi kekal selepas dimulakan semula dengan pandangan berstruktur."
+description_vi: "Tính bền vững cá tính của đại lý AI. Ghi nhớ suy nghĩ của bạn, không chỉ những gì đã xảy ra. Phiên vẫn giữ được những hiểu biết có cấu trúc sau khi khởi động lại."
 homepage: https://github.com/Morpheis/chitin
 metadata: {"openclaw":{"emoji":"🦞","category":"identity","npm_package":"@clawdactual/chitin"},"clawdbot":{"emoji":"🦞","category":"identity","npm_package":"@clawdactual/chitin"}}
 ---

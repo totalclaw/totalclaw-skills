@@ -1,6 +1,10 @@
 ---
 name: accounting-workflows
 description: 用于希腊会计的基于文件的工作流程协调器。定义处理管道、验证规则和例程模板。无需外部 API。
+description_en: "File-based Workflow program coordinator for Greek accounting. Define processing pipelines, validation rules, and routine templates. No external API required."
+description_ar: "منسق سير عمل قائم على الملفات للمحاسبة اليونانية. تحديد مسارات المعالجة وقواعد التحقق من الصحة والقوالب الروتينية. لا يلزم وجود API خارجي."
+description_ms: "Penyelaras Aliran Kerja berasaskan fail untuk perakaunan Yunani. Tentukan saluran pemprosesan, peraturan pengesahan dan templat rutin. Tiada API luaran diperlukan."
+description_vi: "Bộ điều phối quy trình Quy trình dựa trên tệp cho kế toán Hy Lạp. Định nghĩa quy trình xử lý, quy tắc xác thực và mẫu quy trình. Không cần API bên ngoài."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

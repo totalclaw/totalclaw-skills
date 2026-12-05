@@ -9,6 +9,10 @@ description: |
   (5) 管理 Facebook 或 Instagram 上的评论
   (6) 上传照片或视频至Facebook页面
   (7) 从 Facebook 或 Instagram 删除帖子
+description_en: "Meta Business Suite automation via Graph API. Use this skill when: (1) posting to a Facebook page (2) scheduling Facebook posts (3) posting to Instagram (photos, reels, carousels) (4) reading insights/analytics from Facebook or Instagram (5) managing comments on Facebook or Instagram (6) uploading photos or videos to a Facebook page (7) deleting posts from Facebook or Instagram"
+description_ar: "أتمتة مجموعة Meta Business عبر Graph API. استخدم هذه المهارة في الحالات التالية: (1) نشر منشورات على صفحات Facebook (2) جدولة منشورات Facebook (3) النشر على Instagram (صور، Reels، دوّارات) (4) قراءة الرؤى/التحليلات من Facebook أو Instagram (5) إدارة التعليقات على Facebook أو Instagram (6) رفع الصور أو الفيديوهات إلى صفحات Facebook (7) حذف منشورات من Facebook أو Instagram"
+description_ms: "Automasikan suite Meta Business melalui Graph API. Gunakan Kemahiran ini apabila: (1) menyiarkan catatan ke halaman Facebook (2) menjadualkan catatan Facebook (3) menyiarkan ke Instagram (foto, reel, carousel) (4) membaca cerapan/analitik daripada Facebook atau Instagram (5) mengurus komen di Facebook atau Instagram (6) memuat naik foto atau video ke halaman Facebook (7) memadam catatan daripada Facebook atau Instagram"
+description_vi: "Tự động hóa Meta Business Suite qua Graph API. Dùng Kỹ năng này khi: (1) đăng bài lên Trang Facebook (2) lên lịch bài đăng Facebook (3) đăng lên Instagram (ảnh, reel, carousel) (4) đọc thông tin chi tiết/phân tích từ Facebook hoặc Instagram (5) quản lý bình luận trên Facebook hoặc Instagram (6) tải ảnh hoặc video lên Trang Facebook (7) xóa bài đăng khỏi Facebook hoặc Instagram"
 homepage: https://developers.facebook.com/docs/graph-api
 metadata:
   {

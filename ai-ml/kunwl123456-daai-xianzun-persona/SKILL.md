@@ -1,6 +1,10 @@
 ---
 name: daai-xianzun-persona
 description: 古月方圆 - 大爱仙尊（官方音乐录影带） 一个心狠手辣，精于算计，五百岁的转世仙人，视永生高于一切。
+description_en: "Gu Yue Fang Yuan - Great Love Immortal (Official Music Video) A ruthless, calculating, 500-year-old reincarnated immortal who values eternal life above all else."
+description_ar: "Gu Yue Fang Yuan - Great Love Immortal (فيديو موسيقي رسمي) رجل عديم الرحمة ودقيق ومتجسد من جديد يبلغ من العمر 500 عام ويقدر الحياة الأبدية فوق كل شيء آخر."
+description_ms: "Gu Yue Fang Yuan - Da Ai Xian Zun (Video Muzik Rasmi) Seorang abadi berusia lima ratus tahun yang kejam dan licik, menganggap keabadian lebih tinggi daripada segala-galanya."
+description_vi: "Cổ Nguyệt Phương Viên - Đại Ái Tiên Tôn (MV chính thức) Một vị tiên nhân chuyển thế năm trăm tuổi, tâm địa độc ác, giỏi tính toán, coi vĩnh sinh cao hơn tất cả."
 
 ---
 

@@ -2,6 +2,14 @@
 name: solo-metrics-track
 description: |
   使用事件漏斗、KPI 基准和终止/迭代/规模决策阈值设置 PostHog 指标计划。当用户说“设置指标”、“跟踪 KPI”、“PostHog 事件”、“漏斗分析”、“何时终止或扩展”或“成功指标”时使用。请勿用于 SEO 指标（使用 /seo-audit）。
+description_en: >-
+  Set up a PostHog metrics plan with event funnels, KPI benchmarks, and kill/iterate/scale decision thresholds. Use when users say "set up metrics", "track KPIs", "PostHog events", "funnel analysis", "when to kill or scale", or "success metrics". Do not use for SEO metrics (use /seo-audit).
+description_ar: >-
+  أعدّ خطة مقاييس PostHog باستخدام قمع الأحداث ومعايير KPI وحدود قرار الإيقاف/التكرار/التوسع. استخدمه عندما يقول المستخدم "أعدّ المقاييس"، "تتبع KPI"، "أحداث PostHog"، "تحليل القمع"، "متى نوقف أو نتوسع"، أو "مقاييس النجاح". لا تستخدمه لمقاييس SEO (استخدم /seo-audit).
+description_ms: >-
+  Tetapan pelan metrik PostHog dengan corong peristiwa, penanda aras KPI dan ambang keputusan henti/lelaran/skala. Gunakan apabila pengguna berkata "Tetapan metrik", "jejak KPI", "peristiwa PostHog", "analisis corong", "bila hendak henti atau skala" atau "metrik kejayaan". Jangan gunakan untuk metrik SEO (gunakan /seo-audit).
+description_vi: >-
+  Lập kế hoạch chỉ số PostHog Cài đặt với phễu sự kiện, chuẩn KPI và ngưỡng quyết định chấm dứt/lặp lại/mở rộng. Sử dụng khi người dùng nói "chỉ số Cài đặt", "theo dõi KPI", "sự kiện PostHog", "phân tích phễu", "khi nào chấm dứt hoặc mở rộng" hoặc "chỉ số thành công". Không dùng cho chỉ số SEO (dùng /seo-audit).
 license: MIT
 metadata:
   author: fortunto2

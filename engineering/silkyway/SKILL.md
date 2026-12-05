@@ -2,6 +2,10 @@
 name: silkyway
 version: 1.0.9
 description: Solana 上的代理银行业务和付款。通过可取消的托管转账发送和接收稳定币。可选的链上账户，具有政策强制的支出限制，用于人工委托的自动化。
+description_en: "Agent banking and payments on Solana. Send and receive stablecoins via cancelable escrow transfers. Optional on-chain account with policy-enforced spending limits for automation of manual delegation."
+description_ar: "وكيل الخدمات المصرفية والمدفوعات على Solana. أرسل واستقبل العملات المستقرة عبر عمليات نقل الضمان القابلة للإلغاء. حساب اختياري على السلسلة مع حدود الإنفاق التي تفرضها السياسة لأتمتة التفويض اليدوي."
+description_ms: "Perbankan dan pembayaran ejen di Solana. Hantar dan terima stablecoin melalui pemindahan eskrow yang boleh dibatalkan. Akaun on-chain pilihan dengan had perbelanjaan yang dikuatkuasakan polisi, untuk automasi yang diwakilkan manusia."
+description_vi: "Ngân hàng đại lý và thanh toán trên Solana. Gửi và nhận stablecoin qua chuyển khoản ký quỹ có thể hủy. Tài khoản on-chain tùy chọn với giới hạn chi tiêu do chính sách áp đặt, dành cho tự động hóa được con người ủy thác."
 homepage: https://silkyway.ai
 metadata: {"category":"payments","api_base":"https://api.silkyway.ai","author":"silkysquad","openclaw":{"requires":{"bins":["silk"]},"install":[{"id":"silk-npm","kind":"node","label":"Silk CLI","package":"@silkysquad/silk"}]}}
 ---

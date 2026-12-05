@@ -1,6 +1,10 @@
 ---
 name: dakboard
 description: 管理 DAKboard 屏幕、设备并推送自定义显示数据。
+description_en: "Manage DAKboard screens, devices and push custom display data."
+description_ar: "إدارة شاشات وأجهزة DAKboard ودفع بيانات العرض المخصصة."
+description_ms: "Urus skrin dan peranti DAKboard serta tolak data paparan tersuai."
+description_vi: "Quản lý màn hình, thiết bị DAKboard và đẩy dữ liệu hiển thị tùy chỉnh."
 author: Kristopher Clark
 homepage: https://github.com/krisclarkdev/dakboard-skill
 files: ["scripts/*"]

@@ -1,6 +1,10 @@
 ---
 name: cron-retry
 description: 连接恢复时自动重试失败的 cron 作业。当 cron 作业由于网络错误而失败时使用，并且应在连接恢复后重试。与心跳集成以检测失败的作业并自动重新运行它们。
+description_en: "Automatically retry failed cron jobs when the connection is restored. Used when the cron job fails due to a network error and should be retried after the connection is restored. Integrates with heartbeats to detect failed jobs and automatically rerun them."
+description_ar: "إعادة محاولة مهام cron الفاشلة تلقائيًا عند استعادة الاتصال. يُستخدم عند فشل مهمة cron بسبب خطأ في الشبكة ويجب إعادة المحاولة بعد استعادة الاتصال. يتكامل مع نبضات القلب لاكتشاف المهام الفاشلة وإعادة تشغيلها تلقائيًا."
+description_ms: "Cuba semula tugasan cron yang gagal secara automatik apabila sambungan pulih. Digunakan apabila tugasan cron gagal akibat ralat rangkaian dan patut dicuba semula selepas sambungan pulih. Bersepadu dengan denyutan jantung untuk mengesan tugasan gagal dan menjalankannya semula secara automatik."
+description_vi: "Tự động thử lại các tác vụ cron thất bại khi kết nối được khôi phục. Dùng khi tác vụ cron thất bại do lỗi mạng và nên thử lại sau khi kết nối được khôi phục. Tích hợp với nhịp tim để phát hiện tác vụ thất bại và tự động chạy lại."
 
 ---
 

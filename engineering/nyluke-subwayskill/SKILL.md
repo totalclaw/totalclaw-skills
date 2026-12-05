@@ -4,6 +4,10 @@ description: |
   获取纽约地铁出发时间。当用户询问地铁列车时使用，
   通勤时间、下一趟火车的时间或纽约市的交通时间表。涵盖所有
   地铁线路（1-7、A-G、J、Z、L、N、Q、R、W、S、SIR）。
+description_en: "Get NYC subway departure times. Use when the user asks about subway trains, commute times, next train times, or transit schedules in New York City. Covers all subway lines (1-7, A-G, J, Z, L, N, Q, R, W, S, SIR)."
+description_ar: "احصل على أوقات مغادرة مترو نيويورك. استخدمها عندما يسأل المستخدم عن قطارات المترو أو أوقات التنقل أو وقت القطار التالي أو جداول النقل في مدينة نيويورك. تغطي جميع خطوط المترو (1-7، A-G، J، Z، L، N، Q، R، W، S، SIR)."
+description_ms: "Dapatkan masa berlepas kereta api bawah tanah New York. Gunakan apabila pengguna bertanya tentang kereta api bawah tanah, masa perjalanan, masa kereta api seterusnya atau jadual pengangkutan New York City. Meliputi semua laluan kereta api bawah tanah (1-7, A-G, J, Z, L, N, Q, R, W, S, SIR)."
+description_vi: "Lấy giờ khởi hành tàu điện ngầm New York. Dùng khi người dùng hỏi về tàu điện ngầm, giờ đi làm, giờ chuyến tàu tiếp theo hoặc lịch trình giao thông thành phố New York. Bao gồm tất cả các tuyến tàu điện ngầm (1-7, A-G, J, Z, L, N, Q, R, W, S, SIR)."
 version: 1.0.0
 author: nyluke
 tags:

@@ -3,6 +3,10 @@ name: ubtrippin
 version: 2.0.0
 description: |
   通过 UBTRIPPIN 管理用户的旅行 — 旅行、项目、忠诚度计划、家庭、城市指南、活动、音乐会、通知等。当用户询问他们的旅行、即将到来的旅行、航班、酒店、火车预订、音乐会门票、活动门票、忠诚度号码、家庭旅行或想要管理他们的旅行跟踪器时使用。需要 ubtrippin.xyz/settings 中的 UBTRIPPIN API 密钥。
+description_en: "Manage the user's travel via UBTRIPPIN — trips, projects, loyalty programs, family, city guides, events, concerts, notifications and more. Use when the user asks about their trips, upcoming travel, flights, hotels, train bookings, concert tickets, event tickets, loyalty numbers, family travel, or wants to manage their travel tracker. Requires a UBTRIPPIN API key from ubtrippin.xyz/settings."
+description_ar: "إدارة سفر المستخدم عبر UBTRIPPIN — الرحلات والمشاريع وبرامج الولاء والعائلة وأدلة المدن والفعاليات والحفلات والإشعارات وغيرها. استخدمها عندما يسأل المستخدم عن رحلاته أو الرحلات القادمة أو رحلات الطيران أو الفنادق أو حجوزات القطارات أو تذاكر الحفلات أو تذاكر الفعاليات أو أرقام الولاء أو رحلات العائلة أو يريد إدارة متتبع رحلاته. يتطلب مفتاح UBTRIPPIN API من ubtrippin.xyz/settings."
+description_ms: "Urus perjalanan pengguna melalui UBTRIPPIN — perjalanan, projek, program kesetiaan, keluarga, panduan bandar, acara, konsert, pemberitahuan dan lain-lain. Gunakan apabila pengguna bertanya tentang perjalanan mereka, perjalanan akan datang, penerbangan, hotel, tempahan kereta api, tiket konsert, tiket acara, nombor kesetiaan, perjalanan keluarga atau ingin mengurus penjejak perjalanan mereka. Memerlukan kunci API UBTRIPPIN daripada ubtrippin.xyz/settings."
+description_vi: "Quản lý chuyến đi của người dùng qua UBTRIPPIN — chuyến đi, dự án, chương trình khách hàng thân thiết, gia đình, hướng dẫn thành phố, sự kiện, buổi hòa nhạc, thông báo, v.v. Sử dụng khi người dùng hỏi về chuyến đi, chuyến đi sắp tới, chuyến bay, khách sạn, đặt vé tàu, vé hòa nhạc, vé sự kiện, số khách hàng thân thiết, chuyến đi gia đình hoặc muốn quản lý trình theo dõi chuyến đi của họ. Yêu cầu khóa API UBTRIPPIN trong ubtrippin.xyz/settings."
 
 ---
 

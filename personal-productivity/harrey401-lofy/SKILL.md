@@ -2,6 +2,10 @@
 name: lofy
 description: |
   个人AI参谋长——OpenClaw的完整生活管理系统。主动的早间简报、晚间回顾、每周报告、健身跟踪、职业管理、项目跟踪、智能家居控制和受大脑启发的记忆架构。在设置个人 AI 助理时使用，该助理通过 Telegram、WhatsApp、Discord 或任何 OpenClaw 渠道的自然对话来管理您的整个生活。
+description_en: "Personal AI chief of staff — a complete life management system for OpenClaw. Proactive morning briefings, evening reviews, weekly reports, fitness tracking, career management, project tracking, smart home control, and a brain-inspired memory architecture. Use when setting up a personal AI assistant that manages your entire life through natural conversation via Telegram, WhatsApp, Discord, or any OpenClaw channel."
+description_ar: "رئيس أركان شخصي بالذكاء الاصطناعي — نظام إدارة حياة متكامل لـ OpenClaw. إحاطات صباحية استباقية، ومراجعات مسائية، وتقارير أسبوعية، وتتبع اللياقة، وإدارة المسار المهني، وتتبع المشاريع، والتحكم في المنزل الذكي، وبنية ذاكرة مستوحاة من العقل. يُستخدم عند إعداد مساعد ذكاء اصطناعي شخصي يدير حياتك بالكامل عبر محادثة طبيعية في Telegram أو WhatsApp أو Discord أو أي قناة OpenClaw."
+description_ms: "Ketua Staf AI Peribadi — sistem pengurusan kehidupan lengkap untuk OpenClaw. Taklimat pagi proaktif, semakan malam, laporan mingguan, penjejakan kecergasan, pengurusan kerjaya, penjejakan projek, kawalan rumah pintar dan seni bina Memori yang diilhamkan oleh Otak. Gunakan semasa Tetapan pembantu AI peribadi yang menguruskan seluruh kehidupan anda melalui Sembang semula jadi melalui Telegram, WhatsApp, Discord atau mana-mana saluran OpenClaw."
+description_vi: "Tham mưu trưởng AI cá nhân — hệ thống quản lý toàn bộ cuộc sống của OpenClaw. Bản tin buổi sáng chủ động, đánh giá buổi tối, báo cáo hàng tuần, theo dõi thể hình, quản lý sự nghiệp, theo dõi dự án, điều khiển nhà thông minh và kiến trúc Bộ nhớ lấy cảm hứng từ Bộ não. Sử dụng khi Cài đặt trợ lý AI cá nhân, trợ lý này quản lý toàn bộ cuộc sống của bạn thông qua Trò chuyện tự nhiên của Telegram, WhatsApp, Discord hoặc bất kỳ kênh OpenClaw nào."
 
 ---
 

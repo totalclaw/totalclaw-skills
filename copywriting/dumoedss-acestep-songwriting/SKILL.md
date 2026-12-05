@@ -1,6 +1,10 @@
 ---
 name: acestep-songwriting
 description: ACE-Step 音乐歌曲创作指南。提供有关编写字幕、歌词、选择 BPM/调/持续时间以及构建歌曲的专业知识。当用户想要在使用 ACE-Step 生成歌曲之前创建、编写或计划歌曲时，请使用此技能。
+description_en: "ACE-Step Guide to Musical Songwriting. Provides expertise in writing subtitles, lyrics, choosing BPM/key/duration, and structuring songs. Use this Skill when the user wants to create, write, or plan a song before using ACE-Step to generate it."
+description_ar: "دليل ACE-Step لكتابة الأغاني الموسيقية. يوفر الخبرة في كتابة الترجمات وكلمات الأغاني واختيار BPM/المفتاح/المدة وتنظيم الأغاني. استخدم مهارة عندما يريد المستخدم إنشاء أغنية أو كتابتها أو التخطيط لها قبل استخدام ACE-Step لإنشائها."
+description_ms: "Panduan penciptaan lagu ACE-Step. Menyediakan kepakaran dalam menulis sari kata, lirik, memilih BPM/kunci/tempoh dan membina lagu. Gunakan ini apabila pengguna ingin mencipta, menulis atau merancang lagu sebelum menjana lagu dengan ACE-Step."
+description_vi: "Hướng dẫn sáng tác bài hát ACE-Step. Cung cấp kiến thức chuyên môn về viết phụ đề, lời bài hát, chọn BPM/tông/độ dài và xây dựng bài hát. Sử dụng Kỹ năng này khi người dùng muốn tạo, viết hoặc lên kế hoạch bài hát trước khi tạo bằng ACE-Step."
 allowed-tools: Read
 ---
 

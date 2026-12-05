@@ -1,6 +1,10 @@
 ---
 name: fleet-doctrine
 description: 多模型人工智能车队的模型路由策略。在生成子代理、为 cron 作业选择模型、委派编码任务或决定哪个模型应处理任务时使用。涵盖 Opus、Codex、Sonnet、Gemini 和 Grok 路由规则。
+description_en: "Model routing strategies for multi-model artificial intelligence fleets. Used when generating subagents, selecting a model for a cron job, delegating coding tasks, or deciding which model should handle a task. Covers Opus, Codex, Sonnet, Gemini and Grok routing rules."
+description_ar: "استراتيجيات التوجيه النموذجية لأساطيل الذكاء الاصطناعي متعددة النماذج. يُستخدم عند إنشاء وكلاء فرعيين، أو تحديد نموذج لمهمة cron، أو تفويض مهام الترميز، أو تحديد النموذج الذي يجب أن يتعامل مع المهمة. يغطي قواعد التوجيه Opus وCodex وSonnet وGemini وGrok."
+description_ms: "Strategi penghalaan model untuk armada AI berbilang model. Gunakan semasa menjana sub-ejen, memilih model untuk tugasan cron, mewakilkan tugasan pengekodan atau menentukan model yang patut mengendalikan tugasan. Merangkumi peraturan penghalaan Opus, Codex, Sonnet, Gemini dan Grok."
+description_vi: "Chiến lược định tuyến mô hình cho đội xe AI đa mô hình. Dùng khi tạo tác nhân con, chọn mô hình cho tác vụ cron, ủy thác tác vụ lập trình hoặc quyết định mô hình nào xử lý tác vụ. Bao gồm quy tắc định tuyến Opus, Codex, Sonnet, Gemini và Grok."
 
 ---
 

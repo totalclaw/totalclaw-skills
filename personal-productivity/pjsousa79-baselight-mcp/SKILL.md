@@ -7,6 +7,10 @@ description: 连接到 Baselight MCP（模型上下文协议）
   (soccer, basketball, fantasy football), weather (Open-Meteo), crypto
   (XrpScan, XRPL, CoinDesk), and education/health statistics. Run live
   SQL queries against structured data from AI tools.
+description_en: "Connect to Baselight MCP (Model Context Protocol)"
+description_ar: "الاتصال بـ Baselight MCP (بروتوكول السياق النموذجي)"
+description_ms: "Sambung ke Baselight MCP (Protokol Konteks Model)"
+description_vi: "Kết nối tới Baselight MCP (Giao thức ngữ cảnh mô hình)"
 homepage: "https://baselight.ai/docs/connecting-to-the-baselight-mcp-server/"
 metadata:
   openclaw:

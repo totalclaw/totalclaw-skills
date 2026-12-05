@@ -2,6 +2,10 @@
 name: todokan
 version: 1.3.2
 description: 通过 MCP 在 Todokan 中管理任务、看板、想法和评论
+description_en: "Manage tasks, boards, ideas, and comments in Todokan by MCP"
+description_ar: "إدارة المهام والمجالس والأفكار والتعليقات في Todokan بواسطة MCP"
+description_ms: "Urus tugasan, papan kanban, idea dan komen dalam Todokan melalui MCP"
+description_vi: "Quản lý tác vụ, bảng kanban, ý tưởng và bình luận trong Todokan thông qua MCP"
 homepage: https://todokan.com
 metadata: {"category":"productivity","tags":["tasks","kanban","mcp","planning","review"],"requires":{"env":["TODOKAN_API_KEY","TODOKAN_MCP_URL"],"mcp":true},"openclaw":{"homepage":"https://todokan.com","requires":{"env":["TODOKAN_API_KEY","TODOKAN_MCP_URL"]}}}
 ---

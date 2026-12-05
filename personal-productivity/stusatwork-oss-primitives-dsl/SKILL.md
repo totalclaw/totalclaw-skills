@@ -2,6 +2,10 @@
 name: primitives-dsl
 description: |
   具有六个原语（LOOP、TILEGRID、CONTROLBLOCK、POOL、EVENT、DISPATCHER）的通用游戏架构 DSL。在以下情况下使用：(1) 设计便携式游戏/模拟循环，(2) 在架构之间进行转换（68K ↔ Cell ↔ CUDA ↔ ECS），(3) 向 AI 代理解释引擎结构，(4) 将混乱重构为明确的状态 + 流程。调用产生：原始映射、数据流草图、工作示例、可移植性注释。
+description_en: "A universal game architecture DSL with six primitives (LOOP, TILEGRID, CONTROLBLOCK, POOL, EVENT, DISPATCHER). Use when: (1) designing portable game/simulation loops, (2) converting between architectures (68K ↔ Cell ↔ CUDA ↔ ECS), (3) explaining engine structure to AI agents, (4) refactoring chaos into explicit state + flow. Invocation produces: primitive mapping, data flow sketch, working example, portability notes."
+description_ar: "لغة DSL عامة لبنية الألعاب بستة عناصر أولية (LOOP، TILEGRID، CONTROLBLOCK، POOL، EVENT، DISPATCHER). استخدمها في الحالات التالية: (1) تصميم حلقات ألعاب/محاكاة محمولة، (2) التحويل بين البنى (68K ↔ Cell ↔ CUDA ↔ ECS)، (3) شرح بنية المحرك لوكلاء الذكاء الاصطناعي، (4) إعادة هيكلة الفوضى إلى حالة + تدفق واضحين. ينتج الاستدعاء: تعيين العناصر الأولية، ومخطط تدفق البيانات، وأمثلة عملية، وملاحظات قابلية النقل."
+description_ms: "DSL seni bina permainan generik dengan enam primitif (LOOP, TILEGRID, CONTROLBLOCK, POOL, EVENT, DISPATCHER). Gunakan apabila: (1) mereka bentuk gelung permainan/simulasi mudah alih, (2) menukar antara seni bina (68K ↔ Cell ↔ CUDA ↔ ECS), (3) menerangkan struktur Enjin kepada ejen AI, (4) menyusun semula kekacauan kepada keadaan + aliran yang jelas. Panggilan menghasilkan: pemetaan primitif, lakaran aliran data, contoh berfungsi, nota kemudahalihan."
+description_vi: "DSL kiến trúc trò chơi phổ dụng với sáu nguyên thủy (LOOP, TILEGRID, CONTROLBLOCK, POOL, EVENT, DISPATCHER). Dùng khi: (1) thiết kế vòng lặp trò chơi/mô phỏng di động, (2) chuyển đổi giữa các kiến trúc (68K ↔ Cell ↔ CUDA ↔ ECS), (3) giải thích cấu trúc Công cụ cho tác nhân AI, (4) tái cấu trúc hỗn loạn thành trạng thái + luồng rõ ràng. Lệnh gọi tạo ra: ánh xạ nguyên thủy, phác thảo luồng dữ liệu, ví dụ hoạt động, ghi chú di động."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: childcare-essentials
 description: 0-5岁实用身体育儿技能。当某人是新父母、保姆、祖父母或任何突然负责幼儿并需要立即实际指导的人时使用。
+description_en: "Practical physical parenting for 0-5 years old Skill. Used when someone is a new parent, nanny, grandparent, or anyone who is suddenly responsible for a young child and needs immediate practical guidance."
+description_ar: "التربية البدنية العملية للأطفال من 0 إلى 5 سنوات مهارة. يُستخدم عندما يصبح شخص ما والدًا جديدًا، أو مربية، أو جدًا، أو أي شخص أصبح فجأة مسؤولاً عن طفل صغير ويحتاج إلى توجيه عملي فوري."
+description_ms: "Kemahiran praktikal penjagaan fizikal kanak-kanak 0-5 tahun. Gunakan apabila seseorang itu ibu bapa baharu, pengasuh, datuk nenek atau sesiapa sahaja yang tiba-tiba bertanggungjawab menjaga anak kecil dan memerlukan panduan praktikal segera."
+description_vi: "Kỹ năng nuôi dạy con thực tế về thể chất cho trẻ 0-5 tuổi. Dùng khi ai đó là cha mẹ mới, bảo mẫu, ông bà hoặc bất kỳ ai đột nhiên phải chăm sóc trẻ nhỏ và cần hướng dẫn thực tế ngay lập tức."
 metadata:
   category: life
   tagline: >-

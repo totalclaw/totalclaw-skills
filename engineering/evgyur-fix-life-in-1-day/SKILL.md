@@ -2,6 +2,10 @@
 name: fix-life-in-1-day
 version: 1.0.0
 description: 1天内解决你的整个生活。基于 Dan Koe 的热门文章的 10 场心理课程。
+description_en: "Solve your entire life in 1 day. 10 psychology lessons based on Dan Koe's popular article."
+description_ar: "حل حياتك كلها في يوم واحد. 10 دروس في علم النفس مبنية على مقالة دان كو الشهيرة."
+description_ms: "Selesaikan seluruh hidup anda dalam 1 hari. 10 kursus psikologi berdasarkan artikel popular Dan Koe."
+description_vi: "Giải quyết toàn bộ cuộc sống của bạn trong 1 ngày. 10 bài học tâm lý dựa trên bài viết nổi tiếng của Dan Koe."
 author: chip1cr
 license: MIT
 repository: https://github.com/pinkpixel/fix-life-in-1-day

@@ -1,6 +1,10 @@
 ---
 name: memory-pruner
 description: 自动修剪和压缩代理内存文件以防止无限增长。日志循环缓冲区、基于重要性的状态保留以及可配置的大小限制。
+description_en: "Automatically prune and compress agent memory files to prevent unlimited growth. Log circular buffer, importance-based state retention, and configurable size limit."
+description_ar: "تقليم ملفات ذاكرة الوكيل وضغطها تلقائيًا لمنع النمو غير المحدود. سجل المخزن المؤقت الدائري، والاحتفاظ بالحالة على أساس الأهمية، والحد الأقصى للحجم القابل للتكوين."
+description_ms: "Pangkas dan mampatkan fail memori ejen secara automatik untuk mengelakkan pertumbuhan tanpa had. Penimbal gelung log, pengekalan keadaan berdasarkan kepentingan dan had saiz boleh dikonfigurasi."
+description_vi: "Tự động cắt tỉa và nén tệp bộ nhớ tác nhân để ngăn tăng trưởng vô hạn. Bộ đệm vòng log, giữ trạng thái dựa trên mức quan trọng và giới hạn kích thước có thể cấu hình."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🧹", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

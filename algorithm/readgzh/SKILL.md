@@ -1,6 +1,10 @@
 ---
 name: readgzh
 description: ReadGZH — 让AI阅读微信公众号全文文章。支持标准文章和图片帖子格式。
+description_en: "ReadGZH — lets AI read full-text WeChat Official Account articles. Supports standard articles and image-post formats."
+description_ar: "ReadGZH — يتيح للذكاء الاصطناعي قراءة مقالات WeChat الرسمية كاملة. يدعم المقالات القياسية وصيغ المنشورات المصورة."
+description_ms: "ReadGZH — membolehkan AI membaca artikel penuh akaun WeChat. Menyokong format artikel standard dan siaran imej."
+description_vi: "ReadGZH — cho phép AI đọc toàn văn bài viết trên WeChat Official Account. Hỗ trợ định dạng bài viết chuẩn và bài đăng ảnh."
 version: 1.3.0
 author: readgzh
 triggers:

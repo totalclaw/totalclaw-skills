@@ -1,6 +1,10 @@
 ---
 name: asc-release-flow
 description: 使用 asc 发布、构建、版本和提交命令的 TestFlight 和 App Store 的端到端发布工作流程。当要求上传构建、分发到 TestFlight 或提交到 App Store 时使用。
+description_en: "End-to-end publishing process for TestFlight and App Store using asc publish, build, version, and commit commands. Used when asked to upload a build, distribute to TestFlight, or submit to the App Store."
+description_ar: "عملية نشر شاملة لـ TestFlight وApp Store باستخدام أوامر النشر والإنشاء والإصدار والالتزام asc. يتم استخدامه عند مطالبتك بتحميل إصدار أو توزيعه على TestFlight أو إرساله إلى App Store."
+description_ms: "Gunakan asc untuk menerbitkan, membina, versi dan menghantar arahan untuk aliran kerja pelepasan hujung ke hujung TestFlight dan App Store. Gunakan apabila diminta memuat naik binaan, mengedar ke TestFlight atau menghantar ke App Store."
+description_vi: "Sử dụng các lệnh asc publish, build, version và submit để thực hiện quy trình phát hành Quy trình đầu-cuối cho TestFlight và App Store. Dùng khi được yêu cầu tải lên bản dựng, phân phối lên TestFlight hoặc gửi lên App Store."
 
 ---
 

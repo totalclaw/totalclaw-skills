@@ -2,6 +2,10 @@
 name: valiron-payment-interceptor
 description: |
   在支付执行之前，使用对手方代理的 @valiron/sdk 信任决策拦截并授权传出的机器对机器支付（x402 或类似）。在实施支付中间件、钱包支出防护、策略引擎、基于信任的允许/拒绝/限制决策、失败打开/失败关闭行为以及可审计的交易风险控制时使用。
+description_en: "Intercept and authorize outgoing machine-to-machine payments (x402 or similar) using the counterparty agent's @valiron/sdk trust decision before payment execution. Use when implementing payment middleware, wallet spend guards, policy engines, trust-based allow/deny/limit decisions, fail-open/fail-closed behavior, and auditable transaction risk controls."
+description_ar: "اعترض وصرّح بالمدفوعات الصادرة من آلة إلى آلة (x402 أو ما شابه) قبل تنفيذ الدفع باستخدام قرار الثقة @valiron/sdk لوكيل الطرف المقابل. استخدمه عند تنفيذ وسيط الدفع، أو حواجز إنفاق المحفظة، أو محركات السياسات، أو قرارات السماح/الرفض/التقييد القائمة على الثقة، أو سلوك الفشل المفتوح/الفشل المغلق، أو ضوابط مخاطر المعاملات القابلة للتدقيق."
+description_ms: "Sebelum pelaksanaan pembayaran, gunakan keputusan kepercayaan @valiron/sdk ejen rakan niaga untuk memintas dan membenarkan pembayaran mesin-ke-mesin keluar (x402 atau serupa). Gunakan semasa melaksanakan middleware pembayaran, perlindungan perbelanjaan dompet, enjin polisi, keputusan benarkan/tolak/had berdasarkan kepercayaan, tingkah laku gagal-buka/gagal-tutup dan kawalan risiko transaksi yang boleh diaudit."
+description_vi: "Trước khi thực thi thanh toán, sử dụng quyết định tin cậy @valiron/sdk của đại lý đối tác để chặn và ủy quyền các thanh toán máy với máy gửi đi (x402 hoặc tương tự). Sử dụng khi triển khai phần mềm trung gian thanh toán, bảo vệ chi tiêu ví, chính sách Công cụ, quyết định cho phép/từ chối/giới hạn dựa trên tin cậy, hành vi mở khi lỗi/đóng khi lỗi và kiểm soát rủi ro giao dịch có thể kiểm toán."
 metadata: {"openclaw":{"skillKey":"valiron-payment-interceptor","primaryEnv":"VALIRON_API_KEY"}}
 ---
 

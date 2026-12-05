@@ -1,6 +1,10 @@
 ---
 name: haskell
 description: 专家 Haskell 开发技能。涵盖类型驱动设计、GHC 扩展、Cabal/Stack/Nix 构建、性能优化、测试和现代 Haskell 库生态系统。激活任何 Haskell 编程、调试或架构任务。
+description_en: "Expert Haskell developed Skill. Covers type-driven design, GHC extensions, Cabal/Stack/Nix builds, performance optimization, testing, and the modern Haskell library ecosystem. Activate any Haskell programming, debugging or architecture task."
+description_ar: "خبير قام هاسكل بتطوير مهارة. يغطي التصميم القائم على النوع، وامتدادات GHC، وبنيات Cabal/Stack/Nix، وتحسين الأداء، والاختبار، والنظام البيئي الحديث لمكتبة Haskell. قم بتنشيط أي مهمة برمجة أو تصحيح أخطاء أو هندسة Haskell."
+description_ms: "Pakar Pembangun Haskell Kemahiran. Merangkumi reka bentuk dipacu jenis, sambungan GHC, binaan Cabal/Stack/Nix, pengoptimuman prestasi, ujian dan ekosistem pustaka Haskell moden. Aktifkan untuk sebarang tugas pengaturcaraan, penyahpepijatan atau seni bina Haskell."
+description_vi: "Chuyên gia Nhà phát triển Haskell Kỹ năng. Bao gồm thiết kế hướng kiểu, tiện ích mở rộng GHC, build Cabal/Stack/Nix, tối ưu hiệu suất, kiểm thử và hệ sinh thái thư viện Haskell hiện đại. Kích hoạt cho mọi tác vụ lập trình, gỡ lỗi hoặc kiến trúc Haskell."
 
 ---
 

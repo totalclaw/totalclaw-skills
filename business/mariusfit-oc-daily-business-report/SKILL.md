@@ -1,6 +1,10 @@
 ---
 name: daily-business-report
 description: 从多个数据源生成每日业务简报。将天气、加密货币价格、新闻头条、系统运行状况和日历事件汇总到格式化的晨报中。当要求创建每日报告、早间简报、业务摘要或状态仪表板时使用。
+description_en: "Generate daily business briefings from multiple data sources. Aggregate weather, cryptocurrency prices, news headlines, system health, and calendar events into a formatted morning report. Used when asked to create daily reports, morning briefings, business summaries or status dashboards."
+description_ar: "إنشاء ملخصات عمل يومية من مصادر بيانات متعددة. تجميع الطقس وأسعار العملات المشفرة وعناوين الأخبار وصحة النظام وأحداث التقويم في تقرير صباحي منسق. يتم استخدامه عندما يُطلب منك إنشاء تقارير يومية أو ملخصات صباحية أو ملخصات أعمال أو لوحات معلومات الحالة."
+description_ms: "Jana taklimat perniagaan harian daripada berbilang sumber data. Himpunkan cuaca, harga kripto, tajuk berita, kesihatan sistem dan acara kalendar ke dalam laporan pagi yang berformat. Gunakan apabila diminta mencipta laporan harian, taklimat pagi, ringkasan perniagaan atau papan pemuka status."
+description_vi: "Tạo bản tin kinh doanh hàng ngày từ nhiều nguồn dữ liệu. Tổng hợp thời tiết, giá tiền mã hóa, tiêu đề tin tức, tình trạng hệ thống và sự kiện lịch vào bản tin buổi sáng có định dạng. Dùng khi được yêu cầu tạo báo cáo hàng ngày, bản tin buổi sáng, tóm tắt kinh doanh hoặc bảng điều khiển trạng thái."
 
 ---
 

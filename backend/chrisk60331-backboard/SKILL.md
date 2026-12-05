@@ -1,6 +1,10 @@
 ---
 name: backboard
 description: "通过 http://localhost:5100 上的本地后端集成 Backboard.io 以获取助手、线程、内存和文档 RAG。"
+description_en: "Integrate Backboard.io via native backend on http://localhost:5100 for helpers, threads, memory and document RAG."
+description_ar: "قم بدمج Backboard.io عبر الواجهة الخلفية الأصلية على http://localhost:5100 للمساعدين والخيوط والذاكرة والمستند RAG."
+description_ms: "Integrasikan Backboard.io melalui backend tempatan pada http://localhost:5100 untuk pembantu, utas, memori dan RAG dokumen."
+description_vi: "Tích hợp Backboard.io qua backend cục bộ trên http://localhost:5100 để có trợ lý, luồng, bộ nhớ và RAG tài liệu."
 
 ---
 

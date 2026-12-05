@@ -1,6 +1,10 @@
 ---
 name: patiently-ai
 description: Patiently AI 简化了患者的医疗文档。记录医生的信件、检查结果、处方、出院小结和临床记录，并用清晰、个性化的语言进行解释。由 PharmaTools.AI 构建。
+description_en: "Patiently AI streamlines patient medical documentation. Document doctor's letters, test results, prescriptions, discharge summaries, and clinical notes and explain them in clear, personalized language. Built by PharmaTools.AI."
+description_ar: "يعمل الذكاء الاصطناعي بصبر على تبسيط التوثيق الطبي للمريض. قم بتوثيق خطابات الطبيب ونتائج الاختبارات والوصفات الطبية وملخصات الخروج والملاحظات السريرية وشرحها بلغة واضحة وشخصية. تم إنشاؤه بواسطة PharmaTools.AI."
+description_ms: "Patiently AI memudahkan dokumentasi perubatan pesakit. Ia merekodkan surat doktor, keputusan ujian, preskripsi, ringkasan discaj dan nota klinikal, serta menerangkannya dalam bahasa yang jelas dan diperibadikan. Dibina oleh PharmaTools.AI."
+description_vi: "Patiently AI đơn giản hóa tài liệu y tế cho bệnh nhân. Ghi lại thư của bác sĩ, kết quả xét nghiệm, đơn thuốc, tóm tắt xuất viện và ghi chú lâm sàng, rồi giải thích bằng ngôn ngữ rõ ràng, cá nhân hóa. Được xây dựng bởi PharmaTools.AI."
 metadata:
   {
     "openclaw":

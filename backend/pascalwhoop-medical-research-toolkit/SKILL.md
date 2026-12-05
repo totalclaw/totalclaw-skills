@@ -2,6 +2,10 @@
 name: medical-research-toolkit
 description: |
   查询超过 14 个生物医学数据库，以进行药物再利用、靶点发现、临床试验和文献研究。通过统一的 MCP 端点访问 ChEMBL、PubMed、ClinicalTrials.gov、OpenTargets、OpenFDA、OMIM、Reactome、KEGG、UniProt 等。在研究疾病目标、寻找批准/研究药物、搜索临床证据、发现遗传关联或分析化合物生物活性数据时使用。
+description_en: "Query over 14 biomedical databases for drug repurposing, target discovery, clinical trials, and literature research. Access ChEMBL, PubMed, ClinicalTrials.gov, OpenTargets, OpenFDA, OMIM, Reactome, KEGG, UniProt, and more through a unified MCP endpoint. Use when researching disease targets, finding approved/investigational drugs, searching clinical evidence, discovering genetic associations, or analyzing compound bioactivity data."
+description_ar: "الاستعلام عن أكثر من 14 قاعدة بيانات طبية حيوية لإعادة توظيف الأدوية واكتشاف الأهداف والتجارب السريرية والبحث في الأدبيات. الوصول إلى ChEMBL وPubMed وClinicalTrials.gov وOpenTargets وOpenFDA وOMIM وReactome وKEGG وUniProt وغيرها عبر نقطة نهاية MCP موحدة. يُستخدم عند دراسة أهداف الأمراض، أو البحث عن أدوية معتمدة/قيد الدراسة، أو البحث عن أدلة سريرية، أو اكتشاف ارتباطات وراثية، أو تحليل بيانات النشاط الحيوي للمركبات."
+description_ms: "Query over 14 biomedical databases for drug repurposing, target discovery, clinical trials and literature research. Access ChEMBL, PubMed, ClinicalTrials.gov, OpenTargets, OpenFDA, OMIM, Reactome, KEGG, UniProt and more via a unified MCP endpoint. Use when researching disease targets, finding approved/investigational drugs, searching clinical evidence, discovering genetic associations or analyzing compound bioactivity data."
+description_vi: "Truy vấn hơn 14 cơ sở dữ liệu y sinh để tái sử dụng thuốc, phát hiện đích, thử nghiệm lâm sàng và nghiên cứu tài liệu. Truy cập ChEMBL, PubMed, ClinicalTrials.gov, OpenTargets, OpenFDA, OMIM, Reactome, KEGG, UniProt, v.v. qua điểm cuối MCP thống nhất. Sử dụng khi nghiên cứu đích bệnh, tìm thuốc đã phê duyệt/đang nghiên cứu, tìm kiếm bằng chứng lâm sàng, phát hiện liên kết di truyền hoặc phân tích dữ liệu hoạt tính sinh học của hợp chất."
 
 ---
 

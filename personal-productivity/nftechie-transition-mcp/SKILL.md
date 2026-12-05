@@ -1,6 +1,10 @@
 ---
 name: transition-mcp
 description: 人工智能支持的多项运动教练 — 获取跑步、骑行、游泳和铁人三项的个性化锻炼、训练计划和表现分析。
+description_en: "AI-Powered Multi-Sport Coaching — Get personalized workouts, training plans, and performance analysis for running, cycling, swimming, and triathlon."
+description_ar: "تدريب الرياضات المتعددة المدعوم بالذكاء الاصطناعي - احصل على تدريبات مخصصة وخطط تدريب وتحليل أداء للجري وركوب الدراجات والسباحة والترياتلون."
+description_ms: "Jurulatih pelbagai sukan yang disokong AI — dapatkan senaman, pelan latihan dan analisis prestasi peribadi untuk larian, berbasikal, renang dan triatlon."
+description_vi: "Huấn luyện viên đa môn thể thao hỗ trợ AI — nhận bài tập, kế hoạch luyện tập và phân tích hiệu suất cá nhân hóa cho chạy bộ, đạp xe, bơi lội và ba môn phối hợp."
 homepage: https://www.transition.fun
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: stakingverse-lukso
 description: 在 Stakeverse 上质押 LYX 代币（LUKSO 流动性质押）。当用户想要在 Stakeverse 上质押 LYX、取消质押 LYX、领取奖励或检查 sLYX 余额时使用。支持存款、取款请求和预言机索赔模式。
+description_en: "Stake LYX tokens on Stakeverse (LUKSO Liquidity Staking). Used when users want to stake LYX on Stakeverse, unstake LYX, claim rewards, or check sLYX balance. Supports deposit, withdrawal requests and oracle claim modes."
+description_ar: "حصة رموز LYX على Stakeverse (LUKSO Liquidity Stake). يُستخدم عندما يرغب المستخدمون في مشاركة LYX على Stakeverse، أو إلغاء حصة LYX، أو المطالبة بالمكافآت، أو التحقق من رصيد sLYX. يدعم طلبات الإيداع والسحب وأوضاع المطالبة أوراكل."
+description_ms: "Stake token LYX di Stakeverse (staking mudah alih LUKSO). Gunakan apabila pengguna ingin stake LYX di Stakeverse, nyahstake LYX, tuntut ganjaran atau semak baki sLYX. Menyokong deposit, permintaan pengeluaran dan mod tuntutan oracle."
+description_vi: "Stake token LYX trên Stakeverse (staking thanh khoản LUKSO). Dùng khi người dùng muốn stake LYX trên Stakeverse, hủy stake LYX, nhận phần thưởng hoặc kiểm tra số dư sLYX. Hỗ trợ nạp tiền, yêu cầu rút tiền và chế độ yêu cầu oracle."
 
 ---
 

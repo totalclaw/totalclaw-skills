@@ -2,6 +2,10 @@
 name: constraint-engine
 version: 1.3.0
 description: 从结果中学习，而不是从指令中学习——从经验中产生并实施约束
+description_en: "Learn from consequences, not instructions—generate and enforce constraints from experience"
+description_ar: "التعلم من العواقب، وليس من التعليمات - قم بإنشاء وفرض القيود من التجربة"
+description_ms: "Belajar daripada hasil, bukan daripada arahan — jana dan laksanakan kekangan daripada pengalaman"
+description_vi: "Học từ kết quả, không học từ chỉ dẫn — sinh ra và áp dụng ràng buộc từ kinh nghiệm"
 author: Live Neon <contact@liveneon.dev>
 homepage: https://github.com/live-neon/skills/tree/main/agentic/constraint-engine
 repository: leegitw/constraint-engine

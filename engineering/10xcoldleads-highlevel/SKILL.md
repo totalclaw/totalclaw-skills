@@ -3,6 +3,10 @@ name: highlevel
 version: 1.2.0
 description: |
   通过官方 API v2 将您的 AI 助手连接到 GoHighLevel CRM。通过自然语言管理联系人、对话、日历、管道、发票、付款、工作流程和 30 多个端点组。包括交互式设置向导和 100 多个预构建的安全 API 命令。仅 Python 3.6+ stdlib — 零外部依赖。
+description_en: "Connect your AI assistant to GoHighLevel CRM through the official API v2. Manage contacts, conversations, calendars, pipelines, invoices, payments, workflows, and 30+ endpoint groups via natural language. Includes an interactive setup wizard and 100+ prebuilt safe API commands. Python 3.6+ stdlib only - zero external dependencies."
+description_ar: "اربط مساعد الذكاء الاصطناعي لديك بـ GoHighLevel CRM عبر API v2 الرسمي. أدر جهات الاتصال والمحادثات والتقويمات ومسارات البيع والفواتير والمدفوعات وسير العمل وأكثر من 30 مجموعة نقاط نهاية باللغة الطبيعية. يتضمن معالج إعداد تفاعلي وأكثر من 100 أمر API آمن جاهز. Python 3.6+ stdlib فقط — بلا تبعيات خارجية."
+description_ms: "Sambungkan pembantu AI anda ke GoHighLevel CRM melalui API v2 rasmi. Urus kenalan, Sembang, kalendar, saluran paip, invois, pembayaran, Aliran Kerja dan lebih 30 kumpulan titik akhir melalui bahasa semula jadi. Termasuk wizard Tetapan interaktif dan lebih 100 arahan API selamat sedia terbina. Hanya Python 3.6+ stdlib — sifar kebergantungan luaran."
+description_vi: "Kết nối trợ lý AI của bạn với GoHighLevel CRM thông qua API v2 chính thức. Quản lý danh bạ, Trò chuyện, lịch, đường ống, hóa đơn, thanh toán, quy trình Quy trình và hơn 30 nhóm điểm cuối thông qua ngôn ngữ tự nhiên. Bao gồm trình hướng dẫn Cài đặt tương tác và hơn 100 lệnh API an toàn được xây dựng sẵn. Chỉ Python 3.6+ stdlib — không phụ thuộc bên ngoài."
 tags: [gohighlevel, crm, api, contacts, conversations, calendars, opportunities, invoices, workflows, automation]
 author: Ty Shane
 homepage: https://launchmyopenclaw.com

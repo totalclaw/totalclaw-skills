@@ -1,6 +1,10 @@
 ---
 name: arxiv-skill-learning
 description: 协调从 arXiv 论文中持续学习新技能。用它来触发一个学习周期，获取论文、提取代码/技能并巩固它们。
+description_en: "Coordinate ongoing learning of new Skill from arXiv papers. Use it to trigger a learning cycle, get papers, extract code/Skill and consolidate them."
+description_ar: "تنسيق التعلم المستمر لـ مهارة الجديد من أوراق arXiv. استخدمه لبدء دورة تعليمية والحصول على الأوراق واستخراج الكود/مهارة ودمجها."
+description_ms: "Menyelaraskan pembelajaran berterusan daripada kertas arXiv. Gunakan untuk mencetuskan kitaran pembelajaran, mendapatkan kertas, mengekstrak kod/pengetahuan dan mengukuhkannya."
+description_vi: "Điều phối việc học liên tục các Kỹ năng mới từ các bài báo arXiv. Dùng nó để kích hoạt một chu kỳ học tập, lấy bài báo, trích xuất mã/Kỹ năng và củng cố chúng."
 
 ---
 

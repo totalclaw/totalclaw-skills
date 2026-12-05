@@ -1,6 +1,10 @@
 ---
 name: lastxdays
 description: 研究并总结过去 N 天（或某个日期范围）有关某个主题的情况，可以选择使用 Reddit API 和通过 x-cli/API/archive 进行 X 摄取，并优雅地回退到 Web。
+description_en: "Research and summarize the last N days (or a certain date range) on a topic, with the option of using Reddit API and X ingest via x-cli/API/archive, and gracefully fall back to the web."
+description_ar: "قم بالبحث وتلخيص آخر N من الأيام (أو نطاق زمني معين) حول موضوع ما، مع خيار استخدام Reddit API واستيعاب X عبر x-cli/API/archive، والعودة بأمان إلى الويب."
+description_ms: "Kaji dan ringkaskan keadaan topik tertentu dalam N hari lalu (atau julat tarikh), dengan pilihan menggunakan Reddit API dan pengambilan X melalui x-cli/API/archive, serta fallback secara graceful ke Web."
+description_vi: "Nghiên cứu và tóm tắt tình hình liên quan đến một chủ đề trong N ngày qua (hoặc một khoảng ngày cụ thể), có thể chọn sử dụng Reddit API và thu thập X qua x-cli/API/archive, đồng thời tự động dự phòng sang Web."
 
 ---
 

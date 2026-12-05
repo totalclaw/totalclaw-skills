@@ -1,6 +1,10 @@
 ---
 name: automation_runner
 description: 执行批准的 shell 命令、管理备份并安全地从 Bitwarden 检索机密。
+description_en: "Execute approved shell commands, manage backups, and securely retrieve secrets from Bitwarden."
+description_ar: "قم بتنفيذ أوامر Shell المعتمدة وإدارة النسخ الاحتياطية واسترداد الأسرار بشكل آمن من Bitwarden."
+description_ms: "Laksanakan arahan shell yang diluluskan, urus sandaran dan dapatkan rahsia daripada Bitwarden dengan selamat."
+description_vi: "Thực thi các lệnh shell đã được phê duyệt, quản lý sao lưu và truy xuất bí mật từ Bitwarden một cách an toàn."
 
 ---
 

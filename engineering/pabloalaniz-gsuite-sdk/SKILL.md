@@ -1,6 +1,10 @@
 ---
 name: gsuite-sdk
 description: 使用 gsuite-sdk 与 Google Workspace API（Gmail、日历、云端硬盘、表格）交互。
+description_en: "Use gsuite-sdk to interact with Google Workspace API (Gmail, Calendar, Drive, Sheets)."
+description_ar: "استخدم gsuite-sdk للتفاعل مع Google Workspace API (Gmail والتقويم وDrive وجداول البيانات)."
+description_ms: "Berinteraksi dengan API Google Workspace (Gmail, Kalendar, Drive, Sheets) menggunakan gsuite-sdk."
+description_vi: "Sử dụng gsuite-sdk để tương tác với Google Workspace API (Gmail, Lịch, Drive, Trang tính)."
 metadata:
   openclaw:
     requires:

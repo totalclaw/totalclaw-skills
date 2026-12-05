@@ -1,6 +1,10 @@
 ---
 name: call-grok4-llm
 description: 用于呼叫 grok4 llm 任务的 AI 代理
+description_en: "AI agent for calling grok4 llm tasks"
+description_ar: "وكيل الذكاء الاصطناعي لاستدعاء مهام grok4 llm"
+description_ms: "Ejen AI untuk memanggil tugas grok4 llm"
+description_vi: "Tác nhân AI dùng để gọi tác vụ grok4 llm"
 
 ---
 

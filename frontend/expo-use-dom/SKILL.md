@@ -1,6 +1,10 @@
 ---
 name: use-dom
 description: 使用 Expo DOM 组件在本机和 Web 上的 Web 视图中运行 Web 代码。将 Web 代码逐步迁移到本机。
+description_en: "Use Expo DOM components to run web code in web views natively and on the web. Gradually migrate web code to native."
+description_ar: "استخدم مكونات Expo DOM لتشغيل كود الويب في طرق عرض الويب محليًا وعلى الويب. قم بترحيل كود الويب تدريجيًا إلى اللغة الأصلية."
+description_ms: "Gunakan komponen Expo DOM untuk menjalankan kod Web dalam paparan Web pada asli dan Web. Migrasi kod Web ke asli secara berperingkat."
+description_vi: "Sử dụng thành phần Expo DOM để chạy mã web trong WebView trên native và Web. Di chuyển dần mã web sang native."
 version: 1.0.0
 license: MIT
 ---

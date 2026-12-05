@@ -1,6 +1,10 @@
 ---
 name: agent-sync
 description: Claude Code 的通用多智能体协作方法。模型分层协同+文档驱动同步+自我进化。
+description_en: "Claude Code’s universal multi-agent collaboration approach. Model hierarchical collaboration + document-driven synchronization + self-evolution."
+description_ar: "Claude نهج التعاون العالمي متعدد الوكلاء الخاص بالرمز. نموذج التعاون الهرمي + المزامنة المستندة إلى المستندات + التطور الذاتي."
+description_ms: "Kaedah kerjasama berbilang ejen umum Claude Code. Kolaborasi berlapis model + penyegerakan dipacu dokumen + evolusi kendiri."
+description_vi: "Phương pháp cộng tác đa tác nhân tổng quát của Claude Code. Phối hợp phân tầng mô hình + đồng bộ hướng tài liệu + tự tiến hóa."
 author: HH & OpenClaw Community
 version: 2.0.0
 ---

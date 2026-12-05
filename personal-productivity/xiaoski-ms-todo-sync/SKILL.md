@@ -4,6 +4,10 @@ description: |
   通过 Microsoft Graph API 管理 Microsoft To Do 任务的 CLI 技能。
   支持列出、创建、完成、删除、搜索任务和列表，
   查看过期/今天/待处理的任务，并导出数据。
+description_en: "CLI skill for managing Microsoft To Do tasks via Microsoft Graph API. Supports listing, creating, completing, deleting, searching tasks and lists, viewing overdue/today/pending tasks, and exporting data."
+description_ar: "مهارة CLI لإدارة مهام Microsoft To Do عبر Microsoft Graph API. تدعم سرد المهام والقوائم وإنشائها وإكمالها وحذفها والبحث فيها، وعرض المهام المتأخرة/اليوم/المعلقة، وتصدير البيانات."
+description_ms: "Urus CLI Kemahiran tugasan Microsoft To Do melalui Microsoft Graph API. Menyokong senarai, cipta, selesai, padam, cari tugasan dan senarai, lihat tugasan tertunggak/hari ini/tertunda, dan eksport data."
+description_vi: "Quản lý CLI Kỹ năng tác vụ Microsoft To Do qua Microsoft Graph API. Hỗ trợ liệt kê, tạo, hoàn thành, xóa, tìm kiếm tác vụ và danh sách, xem tác vụ quá hạn/hôm nay/đang chờ và xuất dữ liệu."
 metadata:
   version: 1.0.2
   author: xiaoski@qq.com

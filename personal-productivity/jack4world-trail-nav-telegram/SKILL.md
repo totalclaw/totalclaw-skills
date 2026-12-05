@@ -2,6 +2,14 @@
 name: trail-nav-telegram
 description: |
   通过 Telegram 位置消息 (OpenClaw) 提供离线徒步路线指导。在构建/操作 LLM 代理工作流程时使用：(1) 导入 GPX/KML 路线，(2) 使用低标记固定输出回答“我是否偏离路线/我应该走哪条路”，(3) 从 2bulu track_search 抓取/公开发现路线链接，以及 (4) 准备过夜徒步旅行的行程风险清单 + 装备列表。
+description_en: >-
+  Provide offline hiking route guidance via Telegram location messages (OpenClaw). Use when building/operating LLM agent workflows: (1) import GPX/KML routes, (2) answer "am I off route/which way should I go" with low-token fixed output, (3) scrape/publicly discover route links from 2bulu track_search, and (4) prepare itinerary risk checklist + gear list for overnight hikes.
+description_ar: >-
+  توفير إرشاد مسارات المشي لمسافات طويلة دون اتصال عبر رسائل موقع Telegram (OpenClaw). استخدمها عند بناء/تشغيل سير عمل وكيل LLM: (1) استيراد مسارات GPX/KML، (2) الإجابة عن "هل خرجت عن المسار/أي طريق أسلك" بمخرجات ثابتة منخفضة العلامات، (3) جلب/اكتشاف روابط المسارات علنًا من 2bulu track_search، و(4) إعداد قائمة مخاطر الرحلة + قائمة المعدات لرحلات المشي للمبيت.
+description_ms: >-
+  Panduan laluan mendaki luar talian melalui mesej lokasi Telegram (OpenClaw). Gunakan semasa membina/mengendalikan aliran kerja ejen LLM: (1) import laluan GPX/KML, (2) jawab "adakah saya tersasar dari laluan/laluan mana patut saya ambil" dengan output tetap penanda rendah, (3) imbas/penemuan awam pautan laluan daripada 2bulu track_search, dan (4) sediakan senarai semak risiko perjalanan + senarai peralatan untuk perjalanan mendaki bermalam.
+description_vi: >-
+  Cung cấp hướng dẫn tuyến đi bộ ngoại tuyến qua tin nhắn vị trí Telegram (OpenClaw). Dùng khi xây dựng/vận hành Quy trình trình tác nhân LLM: (1) nhập tuyến GPX/KML, (2) trả lời "tôi có lệch tuyến không/tôi nên đi đường nào" bằng đầu ra ghim đánh dấu thấp, (3) thu thập/khám phá công khai liên kết tuyến từ 2bulu track_search, và (4) chuẩn bị danh sách kiểm tra rủi ro hành trình + danh sách thiết bị cho chuyến đi bộ qua đêm.
 
 ---
 

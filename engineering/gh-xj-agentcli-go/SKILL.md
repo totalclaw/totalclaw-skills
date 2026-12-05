@@ -2,6 +2,10 @@
 name: agentcli-go
 description: |
   用于构建 Go CLI 工具的 agentcli-go 框架参考。在处理 agentcli-go 本身、构建新的 CLI 项目、添加命令、集成库或调试框架行为时使用。触发条件：agentcli-go、scaffold new CLI、add command、cobrax、configx、AppContext、RunLifecycle、agentcli。
+description_en: "agentcli-go framework reference for building Go CLI tools. Use when working on agentcli-go itself, building new CLI projects, adding commands, integrating libraries, or debugging framework behavior. Triggers: agentcli-go, scaffold new CLI, add command, cobrax, configx, AppContext, RunLifecycle, agentcli."
+description_ar: "مرجع إطار agentcli-go لبناء أدوات Go CLI. استخدمه عند العمل على agentcli-go نفسه أو بناء مشاريع CLI جديدة أو إضافة أوامر أو دمج مكتبات أو تصحيح سلوك الإطار. محفزات: agentcli-go، scaffold new CLI، add command، cobrax، configx، AppContext، RunLifecycle، agentcli."
+description_ms: "Rujukan rangka kerja agentcli-go untuk membina alat Go CLI. Digunakan semasa mengendalikan agentcli-go itu sendiri, membina projek CLI baharu, menambah arahan, menyepadukan pustaka atau menyahpepijat tingkah laku rangka kerja. Pencetus: agentcli-go, scaffold new CLI, add command, cobrax, configx, AppContext, RunLifecycle, agentcli."
+description_vi: "Tham chiếu framework agentcli-go dùng để xây dựng công cụ Go CLI. Sử dụng khi làm việc với chính agentcli-go, xây dựng dự án CLI mới, thêm lệnh, tích hợp thư viện hoặc gỡ lỗi hành vi framework. Điều kiện kích hoạt: agentcli-go, scaffold new CLI, add command, cobrax, configx, AppContext, RunLifecycle, agentcli."
 version: "1.0"
 last_updated: 2026-02-23
 ---

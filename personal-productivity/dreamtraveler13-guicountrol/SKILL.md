@@ -2,6 +2,10 @@
 name: linux-gui-control
 description: |
   使用 xdotool、wmctrl 和 Dogtail 控制 Linux 桌面 GUI。当您需要与非浏览器应用程序交互、模拟鼠标/键盘输入、管理窗口或检查 X11/GNOME 上应用程序的 UI 层次结构时使用。支持：(1) 在应用程序中单击/键入，(2) 调整窗口大小/移动窗口，(3) 从应用程序中提取基于文本的 UI 树 (A11y)，(4) 截取屏幕截图以进行可视化分析。
+description_en: "Use xdotool, wmctrl, and Dogtail to control the Linux desktop GUI. Use when you need to interact with non-browser apps, simulate mouse/keyboard input, manage windows, or inspect an app's UI hierarchy on X11/GNOME. Supports: (1) clicking/typing in apps, (2) resizing/moving windows, (3) extracting text-based UI trees from apps (A11y), (4) taking screenshots for visual analysis."
+description_ar: "تحكم في واجهة سطح مكتب Linux الرسومية باستخدام xdotool وwmctrl وDogtail. استخدمه عندما تحتاج إلى التفاعل مع تطبيقات غير المتصفح، أو محاكاة إدخال الماوس/لوحة المفاتيح، أو إدارة النوافذ، أو فحص التسلسل الهرمي لواجهة تطبيقات X11/GNOME. يدعم: (1) النقر/الكتابة في التطبيقات، (2) تغيير حجم/نقل النوافذ، (3) استخراج شجرة واجهة نصية من التطبيقات (A11y)، (4) التقاط لقطات شاشة للتحليل البصري."
+description_ms: "Kawal GUI desktop Linux menggunakan xdotool, wmctrl dan Dogtail. Gunakan apabila anda perlu berinteraksi dengan aplikasi bukan pelayar, mensimulasikan input tetikus/papan kekunci, mengurus tetingkap atau memeriksa hierarki UI aplikasi pada X11/GNOME. Menyokong: (1) klik/taip dalam aplikasi, (2) ubah saiz/pindah tetingkap, (3) ekstrak pokok UI berasaskan teks daripada aplikasi (A11y), (4) ambil tangkapan skrin untuk analisis visual."
+description_vi: "Điều khiển GUI máy tính để bàn Linux bằng xdotool, wmctrl và Dogtail. Dùng khi bạn cần tương tác với ứng dụng không phải trình duyệt, mô phỏng nhập chuột/bàn phím, quản lý cửa sổ hoặc kiểm tra phân cấp UI của ứng dụng trên X11/GNOME. Hỗ trợ: (1) nhấp/gõ trong ứng dụng, (2) thay đổi kích thước/di chuyển cửa sổ, (3) trích xuất cây UI dạng văn bản từ ứng dụng (A11y), (4) chụp ảnh màn hình để phân tích trực quan."
 
 ---
 

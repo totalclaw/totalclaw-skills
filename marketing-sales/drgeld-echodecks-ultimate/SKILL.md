@@ -1,6 +1,10 @@
 ---
 name: echodecks-ultimate
 description: 人工智能驱动的抽认卡管理，具有自动播客生成和间隔重复学习工具。
+description_en: "AI-powered flashcard management with automatic podcast generation and spaced repetition learning tools."
+description_ar: "إدارة البطاقات التعليمية المدعومة بالذكاء الاصطناعي مع إنشاء البودكاست تلقائيًا وأدوات تعلم التكرار المتباعد."
+description_ms: "Pengurusan kad imbas berkuasa AI dengan penjanaan podcast automatik dan alat pembelajaran ulangan berjarak."
+description_vi: "Quản lý thẻ ghi nhớ do AI điều khiển, với tạo podcast tự động và công cụ học tập lặp lại ngắt quãng."
 metadata: {"clawdbot":{"requires":{"envs":["ECHODECKS_API_KEY"]}}}
 ---
 

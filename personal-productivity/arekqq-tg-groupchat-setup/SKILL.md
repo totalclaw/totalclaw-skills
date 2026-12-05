@@ -6,6 +6,10 @@ description: |
   并配置发件人权限 - 所有这些都通过单个网关配置补丁进行。
   当用户想要在 Telegram 群组中设置他们的机器人时使用，
   启用跨机器人通信，或配置组提及门控。
+description_en: "Configure a MoltBot agent to participate in Telegram group chats. Automatically whitelist groups, set mention modes, and configure sender permissions - all through a single gateway config patch. Use when the user wants to set up their bot in Telegram groups, enable cross-bot communication, or configure group mention gating."
+description_ar: "إعداد وكيل MoltBot للمشاركة في محادثات مجموعة Telegram. يضيف المجموعات تلقائيًا إلى القائمة المسموحة، ويضبط وضع الإشارة، ويهيّئ أذونات المرسلين - كل ذلك عبر تصحيح واحد لإعداد البوابة. يُستخدم عندما يريد المستخدم إعداد روبوته في مجموعات Telegram، أو تمكين التواصل بين الروبوتات، أو ضبط بوابة الإشارة في المجموعات."
+description_ms: "Konfigurasikan proksi MoltBot untuk menyertai sembang kumpulan Telegram. Tambah kumpulan ke senarai putih secara automatik, Tetapan mod sebutan, dan konfigurasikan kebenaran penghantar - semuanya melalui satu tampalan konfigurasi gerbang. Gunakan apabila pengguna ingin Tetapan bot mereka dalam kumpulan Telegram, mendayakan komunikasi merentas bot, atau mengkonfigurasi gating sebutan kumpulan."
+description_vi: "Cấu hình proxy MoltBot để tham gia trò chuyện nhóm Telegram. Tự động thêm nhóm vào danh sách trắng, Cài đặt chế độ đề cập, và cấu hình quyền người gửi - tất cả thông qua một bản vá cấu hình gateway duy nhất. Dùng khi người dùng muốn Cài đặt bot của họ trong nhóm Telegram, bật giao tiếp giữa các bot, hoặc cấu hình cổng đề cập nhóm."
 
 ---
 

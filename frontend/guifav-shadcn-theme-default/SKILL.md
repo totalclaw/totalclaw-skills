@@ -1,6 +1,10 @@
 ---
 name: shadcn-theme-default
 description: 使用 OKLCH CSS 变量、Tailwind v4 集成和暗模式支持强制执行默认 shadcn/ui 中性主题（黑/白/灰）
+description_en: "Enforce default shadcn/ui neutral theme (black/white/grey) using OKLCH CSS variables, Tailwind v4 integration and dark mode support"
+description_ar: "فرض سمة shadcn/ui المحايدة الافتراضية (أسود/أبيض/رمادي) باستخدام متغيرات OKLCH CSS وتكامل Tailwind v4 ودعم الوضع المظلم"
+description_ms: "Kuatkuasakan tema neutral lalai shadcn/ui (hitam/putih/kelabu) menggunakan pemboleh ubah CSS OKLCH, penyepaduan Tailwind v4 dan sokongan mod gelap"
+description_vi: "Áp dụng chủ đề trung tính mặc định của shadcn/ui (đen/trắng/xám) bằng biến CSS OKLCH, tích hợp Tailwind v4 và hỗ trợ chế độ tối"
 user-invocable: true
 ---
 

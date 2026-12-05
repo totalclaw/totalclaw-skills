@@ -5,6 +5,10 @@ description: |
   每个脚本都位于自己的目录中，并具有独立的 git 存储库。
   在执行之前始终确认创建计划并报告每个步骤的进度。
   使用 ~/.nanobot/workspace/venv 进行 Python 环境和包管理。
+description_en: "Create and modify scripts in ~/.nanobot/workspace/test with strict Git version control. Each script lives in its own directory with an independent git repository. Always confirm the creation plan before executing and report progress at each step. Use ~/.nanobot/workspace/venv for Python environment and package management."
+description_ar: "أنشئ وعدّل سكربتات في ~/.nanobot/workspace/test باستخدام تحكم صارم بإصدارات Git. كل سكربت في دليله الخاص وله مستودع git مستقل. أكّد دائمًا خطة الإنشاء وأبلغ عن تقدم كل خطوة قبل التنفيذ. استخدم ~/.nanobot/workspace/venv لبيئة Python وإدارة الحزم."
+description_ms: "Cipta dan ubah suai skrip dalam ~/.nanobot/workspace/test menggunakan kawalan versi Git yang ketat. Setiap skrip berada dalam direktori tersendiri dengan repositori git berasingan. Sentiasa sahkan pelan penciptaan dan laporkan kemajuan setiap langkah sebelum pelaksanaan. Gunakan ~/.nanobot/workspace/venv untuk pengurusan persekitaran dan pakej Python."
+description_vi: "Tạo và chỉnh sửa script trong ~/.nanobot/workspace/test với kiểm soát phiên bản Git nghiêm ngặt. Mỗi script nằm trong thư mục riêng và có kho lưu trữ git độc lập. Luôn xác nhận kế hoạch tạo trước khi thực thi và báo cáo tiến độ từng bước. Sử dụng ~/.nanobot/workspace/venv để quản lý môi trường và gói Python."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: keldron-agent
 description: GPU monitoring with risk intelligence. Local + cloud fleet monitoring, health tracking, proactive alerts, and AI-powered fleet analytics.
+description_zh: "GPU 监控与风险智能。本地+云端集群监控、健康跟踪、主动告警和 AI 驱动的集群分析。"
+description_ar: "مراقبة وحدات معالجة الرسومات مع استخبارات المخاطر. مراقبة الأسطول المحلي والسحابي، وتتبع الحالة الصحية، وتنبيهات استباقية، وتحليلات مدعومة بالذكاء الاصطناعي للأسطول."
+description_ms: "Pemantauan GPU dengan risikan risiko. Pemantauan armada setempat + awan, penjejakan kesihatan, amaran proaktif dan analitik armada berkuasa AI."
+description_vi: "Giám sát GPU với tình báo rủi ro. Giám sát đội máy cục bộ + đám mây, theo dõi tình trạng, cảnh báo chủ động và phân tích đội máy bằng AI."
 version: 2.0.0
 emoji: "🔥"
 homepage: https://github.com/keldron-ai/keldron-agent

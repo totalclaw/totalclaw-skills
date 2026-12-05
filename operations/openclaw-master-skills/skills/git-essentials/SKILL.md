@@ -1,6 +1,10 @@
 ---
 name: git-essentials
 description: Essential Git commands and workflows for version control, branching, and collaboration.
+description_zh: "用于版本控制、分支和协作的基本 Git 命令和工作流。"
+description_ar: "أوامر وسير عمل Git الأساسية للتحكم في الإصدارات، والتفرع، والتعاون."
+description_ms: "Arahan dan aliran kerja Git penting untuk kawalan versi, percabangan, dan kerjasama."
+description_vi: "Các lệnh và quy trình Git thiết yếu cho kiểm soát phiên bản, phân nhánh và cộng tác."
 homepage: https://git-scm.com/
 metadata: {"clawdbot":{"emoji":"🌳","requires":{"bins":["git"]}}}
 ---

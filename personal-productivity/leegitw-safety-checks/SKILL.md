@@ -2,6 +2,10 @@
 name: safety-checks
 version: 1.5.2
 description: 在信任之前进行验证——模型固定、回退和运行时安全验证
+description_en: "Validate before trusting - model pinning, fallback and runtime security verification"
+description_ar: "التحقق من الصحة قبل الثقة - تثبيت النموذج والتحقق الاحتياطي والتحقق من الأمان في وقت التشغيل"
+description_ms: "Sahkan sebelum mempercayai — penyematan model, sandaran dan pengesahan keselamatan masa jalan"
+description_vi: "Xác minh trước khi tin tưởng — ghim mô hình, dự phòng và xác minh an toàn khi chạy"
 author: Live Neon <contact@liveneon.dev>
 homepage: https://github.com/live-neon/skills/tree/main/agentic/safety-checks
 repository: leegitw/safety-checks

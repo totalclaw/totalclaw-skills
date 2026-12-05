@@ -1,6 +1,10 @@
 ---
 name: tushare
 description: 通过 Tushare API 获取中国股票和期货市场数据。支持股票报价、期货数据、公司基本面和宏观经济指标。当用户需要来自中国市场的财务数据时使用。需要 TUSHARE_TOKEN 环境变量。
+description_en: "Get Chinese stock and futures market data via Tushare API. Supports stock quotes, futures data, company fundamentals, and macroeconomic indicators. Used when users need financial data from the Chinese market. Requires TUSHARE_TOKEN environment variable."
+description_ar: "احصل على بيانات سوق الأسهم والعقود الآجلة الصينية عبر Tushare API. يدعم أسعار الأسهم وبيانات العقود الآجلة وأساسيات الشركة ومؤشرات الاقتصاد الكلي. يُستخدم عندما يحتاج المستخدمون إلى بيانات مالية من السوق الصينية. يتطلب متغير البيئة TUSHARE_TOKEN."
+description_ms: "Dapatkan data pasaran saham dan niaga hadapan China melalui Tushare API. Sokong sebut harga saham, data niaga hadapan, asas syarikat dan penunjuk makroekonomi. Gunakan apabila pengguna memerlukan data kewangan daripada pasaran China. Memerlukan pemboleh ubah persekitaran TUSHARE_TOKEN."
+description_vi: "Lấy dữ liệu thị trường chứng khoán và hàng hóa Trung Quốc qua Tushare API. Hỗ trợ báo giá cổ phiếu, dữ liệu hàng hóa, thông tin cơ bản công ty và chỉ số kinh tế vĩ mô. Sử dụng khi người dùng cần dữ liệu tài chính từ thị trường Trung Quốc. Yêu cầu biến môi trường TUSHARE_TOKEN."
 
 ---
 

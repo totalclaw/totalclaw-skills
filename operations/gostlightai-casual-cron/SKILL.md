@@ -2,6 +2,14 @@
 name: casual-cron
 description: |
   使用严格的运行保护规则从自然语言创建 Clawdbot cron 作业。使用时间：用户要求安排提醒或消息（重复或一次性），尤其是通过 Telegram，或者当他们使用 /at 或 /every 时。示例：“在上午 8 点创建每日提醒”、“在 20 分钟内提醒我”、“下午 3 点向我发送 Telegram 消息”、“/每 2 小时”。
+description_en: >-
+  Create Clawdbot cron jobs from natural language with strict runtime guardrails. Use when: users ask to schedule reminders or messages (recurring or one-time), especially via Telegram, or when they use /at or /every. Examples: "create a daily reminder at 8am", "remind me in 20 minutes", "send me a Telegram message at 3pm", "/every 2 hours".
+description_ar: >-
+  أنشئ مهام Clawdbot cron من اللغة الطبيعية بقواعد حماية تشغيل صارمة. وقت الاستخدام: عندما يطلب المستخدم جدولة تذكير أو رسالة (متكررة أو لمرة واحدة)، خاصة عبر Telegram، أو عندما يستخدم /at أو /every. أمثلة: "أنشئ تذكيرًا يوميًا في الساعة 8 صباحًا"، "ذكّرني خلال 20 دقيقة"، "أرسل لي رسالة Telegram في الساعة 3 مساءً"، "/كل ساعتين".
+description_ms: >-
+  Cipta tugasan Clawdbot cron daripada bahasa semula jadi menggunakan peraturan perlindungan pelaksanaan yang ketat. Masa penggunaan: apabila pengguna meminta untuk menjadualkan peringatan atau mesej (berulang atau sekali sahaja), terutamanya melalui Telegram, atau apabila mereka menggunakan /at atau /every. Contoh: "cipta peringatan harian pada 8 pagi", "ingatkan saya dalam 20 minit", "hantar mesej Telegram kepada saya pada 3 petang", "/setiap 2 jam".
+description_vi: >-
+  Tạo tác vụ Clawdbot cron từ ngôn ngữ tự nhiên với quy tắc bảo vệ thực thi nghiêm ngặt. Thời điểm sử dụng: người dùng yêu cầu lên lịch nhắc nhở hoặc tin nhắn (lặp lại hoặc một lần), đặc biệt qua Telegram, hoặc khi họ dùng /at hoặc /every. Ví dụ: "tạo nhắc nhở hàng ngày lúc 8 giờ sáng", "nhắc tôi sau 20 phút", "gửi tin nhắn Telegram cho tôi lúc 3 giờ chiều", "/mỗi 2 giờ".
 metadata: {"openclaw":{"emoji":"⏰","requires":{"bins":["python3","openclaw"],"env":["CRON_DEFAULT_CHANNEL"]}}}
 ---
 

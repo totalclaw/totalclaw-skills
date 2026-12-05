@@ -2,6 +2,10 @@
 name: whisper-context
 version: 0.1.0
 description: OpenClaw 的官方 Whisper Context 技能。通过增量压缩+缓存削减上下文令牌，并跨会话添加长期内存。
+description_en: "Official Whisper Context for OpenClaw Skill. Cut context tokens via delta compression + caching and add long-term memory across Session."
+description_ar: "سياق الهمس الرسمي لـ OpenClaw مهارة. قم بقص الرموز المميزة للسياق عبر ضغط دلتا + التخزين المؤقت وإضافة ذاكرة طويلة المدى عبر جلسة."
+description_ms: "Whisper Context Kemahiran rasmi untuk OpenClaw. Kurangkan token konteks melalui pemampatan inkremental + cache, dan tambah memori jangka panjang merentas Sesi."
+description_vi: "Whisper Context Kỹ năng chính thức cho OpenClaw. Giảm token ngữ cảnh thông qua nén gia tăng + bộ nhớ đệm, và thêm bộ nhớ dài hạn xuyên Phiên."
 author: "Whisper"
 metadata:
   openclaw:

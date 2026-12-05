@@ -1,6 +1,10 @@
 ---
 name: remote-skill-engine
 description: 缓存并使用来自 ClawHub 和 GitHub 的技能，就像本地安装一样。将远程技能存储在本地缓存文件夹中以供离线使用。
+description_en: "Caches and uses Skill from ClawHub and GitHub just like a local installation. Store remote Skill in local cache folder for offline use."
+description_ar: "يخزن مؤقتًا ويستخدم مهارة من ClawHub وGitHub تمامًا مثل التثبيت المحلي. قم بتخزين جهاز التحكم عن بعد مهارة في مجلد ذاكرة التخزين المؤقت المحلي للاستخدام دون اتصال."
+description_ms: "Cache dan gunakan Kemahiran daripada ClawHub dan GitHub seperti pemasangan setempat. Simpan Kemahiran jauh dalam folder cache setempat untuk kegunaan luar talian."
+description_vi: "Lưu vào bộ nhớ đệm và sử dụng Kỹ năng từ ClawHub và GitHub như thể được cài đặt cục bộ. Lưu trữ Kỹ năng từ xa trong thư mục bộ nhớ đệm cục bộ để sử dụng ngoại tuyến."
 
 ---
 

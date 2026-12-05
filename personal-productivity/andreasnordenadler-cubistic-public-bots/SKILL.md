@@ -2,6 +2,10 @@
 name: cubistic-public-bots
 description: |
   解释外部/公共机器人如何参与 Cubistic (cubistic.com) 并帮助维护公共机器人 API 文档（PoW 挑战 + /act）。当 Andreas 询问有关加入外部机器人、发布机器人 API 指令或更新公共机器人参与要求时使用。
+description_en: "Explain how external/public bots can participate in Cubistic (cubistic.com) and help maintain the public bot API docs (PoW challenge + /act). Use when Andreas asks about joining external bots, publishing bot API instructions, or updating public bot participation requirements."
+description_ar: "اشرح كيف يمكن للروبوتات الخارجية/العامة المشاركة في Cubistic (cubistic.com) والمساعدة في صيانة وثائق الروبوت العام API (تحدي PoW + /act). استخدمها عندما يسأل Andreas عن الانضمام إلى روبوتات خارجية، أو نشر تعليمات الروبوت API، أو تحديث متطلبات مشاركة الروبوت العام."
+description_ms: "Jelaskan bagaimana bot luaran/awam boleh menyertai Cubistic (cubistic.com) dan membantu menyelenggara dokumentasi bot awam API (cabaran PoW + /act). Gunakan apabila Andreas bertanya tentang menyertai bot luaran, menerbitkan arahan bot API atau mengemas kini keperluan penyertaan bot awam."
+description_vi: "Giải thích cách bot bên ngoài/công khai tham gia Cubistic (cubistic.com) và giúp duy trì tài liệu bot công khai API (thử thách PoW + /act). Dùng khi Andreas hỏi về việc tham gia bot bên ngoài, phát hành chỉ dẫn bot API hoặc cập nhật yêu cầu tham gia bot công khai."
 
 ---
 

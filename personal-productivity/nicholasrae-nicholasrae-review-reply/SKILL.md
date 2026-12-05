@@ -2,6 +2,10 @@
 name: review-reply
 description: |
   自动监控您的 App Store 评论，并草拟热情的品牌回复以获得 1 至 3 星评论 - 因此不满意的用户可以快速收到回复。连接到 App Store Connect API，检测作为错误信号的重复投诉模式，并在上午 8 点向 Telegram 发送每日审批队列。您批准，它就会发送。同时支持多个应用程序。
+description_en: "Automatically monitor your App Store reviews and draft warm brand replies for 1- to 3-star reviews - so unhappy users get a quick response. Connect to App Store Connect API, detect recurring complaint patterns as bug signals, and send a daily approval queue to Telegram at 8 AM. You approve, it sends. Supports multiple apps at once."
+description_ar: "راقب مراجعات App Store تلقائيًا واكتب ردودًا ودية للعلامة التجارية على المراجعات من 1 إلى 3 نجوم - حتى يتلقى المستخدمون غير الراضين ردًا سريعًا. اتصل بـ App Store Connect API، واكتشف أنماط الشكاوى المتكررة كإشارات أخطاء، وأرسل قائمة موافقة يومية إلى Telegram الساعة 8 صباحًا. أنت توافق، وهي ترسل. يدعم تطبيقات متعددة في آن واحد."
+description_ms: "Pantau ulasan App Store anda secara automatik dan rangka balasan jenama yang mesra untuk ulasan 1 hingga 3 bintang - supaya pengguna yang tidak berpuas hati dapat menerima balasan dengan cepat. Sambung ke App Store Connect API, kesan corak aduan berulang sebagai isyarat ralat dan hantar baris gilir kelulusan harian kepada Telegram pada 8 pagi. Anda luluskan, ia hantar. Menyokong berbilang aplikasi serentak."
+description_vi: "Tự động giám sát đánh giá App Store của bạn và soạn phản hồi thương hiệu nhiệt tình cho các đánh giá 1 đến 3 sao - để người dùng không hài lòng có thể nhanh chóng nhận được phản hồi. Kết nối với App Store Connect API, phát hiện mẫu khiếu nại lặp lại như tín hiệu lỗi và gửi hàng đợi phê duyệt hàng ngày đến Telegram lúc 8 giờ sáng. Bạn phê duyệt, nó sẽ gửi. Đồng thời hỗ trợ nhiều ứng dụng."
 version: "1.0.2"
 category: app-management
 tags: [app-store, ios, reviews, replies, monitoring, app-store-connect, ratings, customer-support, automation, indie-dev, solo-founder]

@@ -1,6 +1,10 @@
 ---
 name: cold-email
 description: 使用人工智能生成超个性化的冷电子邮件序列。将潜在客户数据转化为高转化率的外展活动。
+description_en: "Use artificial intelligence to generate hyper-personalized cold email sequences. Turn lead data into high-converting outreach campaigns."
+description_ar: "استخدم الذكاء الاصطناعي لإنشاء تسلسلات بريد إلكتروني باردة شديدة التخصيص. تحويل بيانات العملاء المحتملين إلى حملات توعية عالية التحويل."
+description_ms: "Gunakan AI untuk menjana jujukan e-mel sejuk yang sangat diperibadikan. Tukar data prospek kepada kempen jangkauan berkadar penukaran tinggi."
+description_vi: "Tạo chuỗi email lạnh siêu cá nhân hóa bằng AI. Chuyển dữ liệu khách hàng tiềm năng thành chiến dịch tiếp cận có tỷ lệ chuyển đổi cao."
 metadata:
   clawdbot:
     requires:

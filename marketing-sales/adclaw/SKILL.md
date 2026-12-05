@@ -1,6 +1,10 @@
 ---
 name: adclaw
 description: "Ad creative search assistant. Results displayed via ad.h5.miaozhisheng.tech. Triggers on keywords like: 找素材, 搜广告, 广告视频, 创意素材, 竞品广告, ad creative, search ads, find creatives, competitor ads, ad spy."
+description_en: "Ad creative search assistant. Results displayed via ad.h5.miaozhisheng.tech. Triggers on keywords like: find material, search ads, advertising video, creative material, competitive product advertising, ad creative, search ads, find creatives, competitor ads, ad spy."
+description_ar: "مساعد البحث الإبداعي للإعلان. يتم عرض النتائج عبر ad.h5.miaozhiheng.tech. مشغلات للكلمات الرئيسية مثل: العثور على المواد، والإعلانات على شبكة البحث، والفيديو الإعلاني، والمواد الإبداعية، والإعلان عن المنتجات التنافسية، وتصميم الإعلان، والإعلانات على شبكة البحث، والعثور على التصميمات، وإعلانات المنافسين، والتجسس الإعلاني."
+description_ms: "Pembantu carian kreatif iklan. Hasil dipaparkan melalui ad.h5.miaozhisheng.tech. Dicetuskan oleh kata kunci seperti: cari bahan, cari iklan, video pengiklanan, bahan kreatif, pengiklanan produk pesaing, kreatif iklan, cari iklan, cari kreatif, iklan pesaing, ad spy."
+description_vi: "Trợ lý tìm kiếm creative quảng cáo. Kết quả hiển thị qua ad.h5.miaozhisheng.tech. Kích hoạt bởi các từ khóa như: tìm material, tìm kiếm quảng cáo, video quảng cáo, creative quảng cáo, quảng cáo đối thủ, ad creative, search ads, find creatives, quảng cáo đối thủ, ad spy."
 metadata: {"openclaw":{"emoji":"🎯","primaryEnv":"ADCLAW_API_KEY"}}
 ---
 

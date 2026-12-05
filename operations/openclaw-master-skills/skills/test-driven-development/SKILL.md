@@ -1,6 +1,10 @@
 ---
 name: test-driven-development
 description: Use when implementing any feature or bugfix, before writing implementation code
+description_zh: "在实现任何功能或修复缺陷时使用，在编写实现代码之前"
+description_ar: "استخدمها عند تنفيذ أي ميزة أو إصلاح خطأ، قبل كتابة شيفرة التنفيذ"
+description_ms: "Guna apabila melaksanakan sebarang ciri atau pembaikan pepijat, sebelum menulis kod pelaksanaan."
+description_vi: "Dùng khi triển khai bất kỳ tính năng hoặc sửa lỗi nào, trước khi viết mã triển khai"
 ---
 
 # Test-Driven Development (TDD)

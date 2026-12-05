@@ -2,6 +2,10 @@
 name: clickbait-engine
 description: |
   为社交媒体帖子、YouTube 视频和推文生成耸人听闻、提高参与度的标题、挂钩和剪辑说明。在创建标题、缩略图副本、推文挂钩、剪辑标题或任何需要最大点击率的内容时使用。触发条件：点击诱饵、标题、挂钩、标题、参与度、病毒式标题、耸人听闻、热门内容。
+description_en: "Generate sensational, engagement-boosting headlines, hooks, and clip descriptions for social media posts, YouTube videos, and tweets. Use when creating titles, thumbnail copy, tweet hooks, clip captions, or any content that needs maximum click-through rate. Triggers: clickbait, headline, hook, title, engagement, viral headline, sensational, trending content."
+description_ar: "توليد عناوين وخطافات وتسميات توضيحية للمقاطع مثيرة ورفع التفاعل لمنشورات وسائل التواصل الاجتماعي ومقاطع فيديو YouTube والتغريدات. يُستخدم عند إنشاء عناوين، نصوص مصغرة، خطافات تغريدات، عناوين مقاطع أو أي محتوى يتطلب أقصى معدل نقر. شروط التفعيل: طُعم النقر، العنوان، الخطاف، التسمية التوضيحية، التفاعل، العنوان الفيروسي، الإثارة، المحتوى الرائج."
+description_ms: "Hasilkan tajuk, cangkuk dan kapsyen klip yang sensasi dan meningkatkan penglibatan untuk siaran media sosial, video YouTube dan tweet. Gunakan semasa mencipta tajuk, teks kecil imej kecil, cangkuk tweet, tajuk klip atau apa-apa kandungan yang memerlukan kadar klik maksimum. Pencetus: clickbait, tajuk, cangkuk, kapsyen, penglibatan, tajuk viral, sensasi, kandungan trending."
+description_vi: "Tạo tiêu đề, móc nối và mô tả clip giật gân, tăng tương tác cho bài đăng mạng xã hội, video YouTube và tweet. Dùng khi tạo tiêu đề, văn bản hình thu nhỏ, móc nối tweet, tiêu đề clip hoặc bất kỳ nội dung nào cần tỷ lệ nhấp tối đa. Điều kiện kích hoạt: clickbait, tiêu đề, móc nối, tít, tương tác, tiêu đề lan truyền, giật gân, nội dung thịnh hành."
 
 ---
 

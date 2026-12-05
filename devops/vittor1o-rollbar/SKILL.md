@@ -1,6 +1,10 @@
 ---
 name: rollbar
 description: 监视和管理 Rollbar 错误跟踪。列出最近的项目、获取项目详细信息、解决/静音问题以及通过 Rollbar API 跟踪部署。
+description_en: "Monitor and manage Rollbar error tracking. List recent projects, get project details, resolve/mute issues, and track deployments via Rollbar API."
+description_ar: "مراقبة وإدارة تتبع أخطاء شريط التمرير. قم بإدراج المشاريع الأخيرة، واحصل على تفاصيل المشروع، وحل/كتم المشكلات، وتتبع عمليات النشر عبر Rollbar API."
+description_ms: "Pantau dan urus penjejakan ralat Rollbar. Senaraikan projek terkini, dapatkan butiran projek, selesaikan/senyapkan isu dan jejak penggunaan melalui API Rollbar."
+description_vi: "Theo dõi và quản lý theo dõi lỗi Rollbar. Liệt kê các dự án gần đây, lấy chi tiết dự án, giải quyết/tắt tiếng sự cố và theo dõi triển khai qua Rollbar API."
 homepage: https://github.com/vittor1o/rollbar-openclaw-skill
 metadata:
   openclaw:

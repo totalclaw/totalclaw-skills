@@ -2,6 +2,14 @@
 name: grant-writing-framework
 description: |
   为非营利组织和社会影响组织撰写获奖资助提案。涵盖拨款研究和选择、提案结构、引人注目的叙述性写作、预算制定、评估计划和提交最佳实践。在申请基金会拨款、政府资助、企业赞助或能力建设拨款时使用。触发“撰写资助提案”、“资助写作”、“申请资助”、“基金会资助”、“非营利性筹款”、“如何获得资助”。
+description_en: >-
+  Write award-winning grant proposals for nonprofits and social impact organizations. Covers grant research and selection, proposal structure, compelling narrative writing, budget development, evaluation plans, and submission best practices. Use when applying for foundation grants, government funding, corporate sponsorships, or capacity-building grants. Triggers: "write a grant proposal," "grant writing," "apply for a grant," "foundation grant," "nonprofit fundraising," "how to get a grant."
+description_ar: >-
+  كتابة مقترحات منح فائزة للمنظمات غير الربحية ومنظمات الأثر الاجتماعي. يغطي البحث عن المنح واختيارها، هيكل المقترح، الكتابة السردية المقنعة، إعداد الميزانية، خطة التقييم وأفضل ممارسات التقديم. يُستخدم عند التقديم لمنح المؤسسات، التمويل الحكومي، الرعاية المؤسسية أو منح بناء القدرات. المحفزات "كتابة مقترح منحة"، "كتابة المنح"، "التقديم لمنحة"، "منحة مؤسسة"، "جمع التبرعات غير الربحية"، "كيفية الحصول على منحة".
+description_ms: >-
+  Tulis cadangan geran pemenang anugerah untuk organisasi bukan untung dan organisasi impak sosial. Merangkumi penyelidikan dan pemilihan geran, struktur cadangan, penulisan naratif yang menarik, penyediaan belanjawan, pelan penilaian dan amalan terbaik penyerahan. Gunakan semasa memohon geran yayasan, pembiayaan kerajaan, penajaan korporat atau geran pembinaan kapasiti. Picu "tulis cadangan geran", "penulisan geran", "mohon geran", "geran yayasan", "pengumpulan dana bukan untung", "cara mendapatkan geran".
+description_vi: >-
+  Viết đề xuất tài trợ đoạt giải cho tổ chức phi lợi nhuận và tổ chức tác động xã hội. Bao gồm nghiên cứu và lựa chọn khoản tài trợ, cấu trúc đề xuất, viết tường thuật hấp dẫn, lập ngân sách, kế hoạch đánh giá và thực tiễn tốt nhất khi nộp. Sử dụng khi xin tài trợ quỹ, tài trợ chính phủ, tài trợ doanh nghiệp hoặc tài trợ nâng cao năng lực. Kích hoạt "viết đề xuất tài trợ", "viết đề xuất tài trợ", "xin tài trợ", "tài trợ quỹ", "gây quỹ phi lợi nhuận", "cách nhận tài trợ".
 
 ---
 

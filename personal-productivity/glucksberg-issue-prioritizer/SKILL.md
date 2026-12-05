@@ -2,6 +2,10 @@
 name: issue-prioritizer
 description: |
   根据投资回报率、解决方案健全性和架构影响对 GitHub 问题进行优先级排序。在对问题进行分类或排名时使用，以识别快速获胜、过度设计的建议和可操作的错误。在管理 fork（使用 fork-manager）或一般 GitHub 查询（使用 github）时不要使用。只读——从不修改存储库。
+description_en: "Prioritize GitHub issues by ROI, solution soundness, and architectural impact. Use when triaging or ranking issues to identify quick wins, over-engineered proposals, and actionable bugs. Do not use when managing forks (use fork-manager) or general GitHub queries (use github). Read-only — never modifies the repository."
+description_ar: "ترتيب أولويات مشكلات GitHub حسب عائد الاستثمار وسلامة الحل والأثر المعماري. يُستخدم عند تصنيف المشكلات أو ترتيبها لتحديد الانتصارات السريعة والاقتراحات المفرطة في التصميم والأخطاء القابلة للتنفيذ. لا يُستخدم عند إدارة fork (استخدم fork-manager) أو استعلامات GitHub العامة (استخدم github). للقراءة فقط — لا يعدّل المستودع أبدًا."
+description_ms: "Utamakan isu GitHub berdasarkan pulangan pelaburan, kesihatan penyelesaian Penyelesaian dan kesan seni bina. Gunakan semasa mengelaskan atau menyusun isu untuk mengenal pasti kemenangan pantas, cadangan terlebih reka bentuk dan pepijat boleh tindak. Jangan gunakan semasa mengurus fork (menggunakan fork-manager) atau pertanyaan GitHub umum (menggunakan github). Baca sahaja - tidak pernah mengubah repositori."
+description_vi: "Ưu tiên các vấn đề GitHub dựa trên ROI, tính hợp lý của giải pháp Giải pháp và tác động kiến trúc. Sử dụng khi phân loại hoặc xếp hạng vấn đề để xác định thắng lợi nhanh, đề xuất thiết kế quá mức và lỗi có thể hành động. Không sử dụng khi quản lý fork (dùng fork-manager) hoặc truy vấn GitHub chung (dùng github). Chỉ đọc - không bao giờ sửa đổi kho lưu trữ."
 metadata: {"openclaw": {"requires": {"bins": ["gh"]}}}
 ---
 

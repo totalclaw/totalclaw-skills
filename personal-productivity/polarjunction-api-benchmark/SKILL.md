@@ -1,6 +1,10 @@
 ---
 name: api-benchmark
 description: 跨多个 LLM API 提供商的基准令牌生成速度。测量 TTFT（第一个令牌的时间）、每秒令牌吞吐量和总生成时间。在比较不同 API 提供程序、模型的性能或测试 API 连接时使用。需要带有提供者定义的 OpenCLAW 配置。
+description_en: "Benchmark token generation speeds across multiple LLM API providers. Measure TTFT (time to first token), token throughput per second, and total generation time. Use when comparing the performance of different API providers, models, or testing API connections. Requires OpenCLAW configuration with provider definition."
+description_ar: "سرعات إنشاء الرموز المميزة عبر موفري LLM API المتعددين. قم بقياس TTFT (الوقت حتى الرمز المميز الأول)، وإنتاجية الرمز المميز في الثانية، وإجمالي وقت الإنشاء. يُستخدم عند مقارنة أداء موفري API المختلفين أو النماذج أو اختبار اتصالات API. يتطلب تكوين OpenCLAW مع تعريف الموفر."
+description_ms: "Kelajuan penjanaan token penanda aras merentas berbilang penyedia LLM API. Mengukur TTFT (masa token pertama), daya pemprosesan token sesaat dan jumlah masa penjanaan. Gunakan apabila membandingkan prestasi penyedia atau model API yang berbeza, atau menguji sambungan API. Memerlukan konfigurasi OpenCLAW dengan definisi penyedia."
+description_vi: "Đo tốc độ tạo token chuẩn trên nhiều nhà cung cấp API LLM. Đo TTFT (thời gian đến token đầu tiên), thông lượng token mỗi giây và tổng thời gian tạo. Sử dụng khi so sánh hiệu suất của các nhà cung cấp hoặc mô hình API khác nhau hoặc kiểm tra kết nối API. Yêu cầu cấu hình OpenCLAW có định nghĩa nhà cung cấp."
 compatibility: Requires Python 3 with requests library. Reads target configuration from ~/.openclaw/openclaw.json. Supports anthropic-messages, openai-completions, and openai-responses API formats.
 metadata:
   author: Polar

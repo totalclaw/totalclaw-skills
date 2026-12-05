@@ -2,6 +2,10 @@
 name: hylo-ghl
 description: |
   GoHighLevel (GHL) 工作流程自动化专家，拥有 102 个经过验证的操作、70 个触发器和 494 个 API 模式。当询问有关 GHL、GoHighLevel、HighLevel、Go High Level 或 gohighlevel 工作流程、API 端点、导航或自动化规划时使用。
+description_en: "GoHighLevel (GHL) workflow automation expert with 102 verified actions, 70 triggers, and 494 API patterns. Use when asked about GHL, GoHighLevel, HighLevel, Go High Level, or gohighlevel workflows, API endpoints, navigation, or automation planning."
+description_ar: "خبير أتمتة سير العمل في GoHighLevel (GHL)، يمتلك 102 إجراءً مُتحقَّقًا منه و70 مُشغِّلًا و494 نمط API. يُستخدم عند السؤال عن سير عمل GHL أو GoHighLevel أو HighLevel أو Go High Level أو gohighlevel، أو نقاط نهاية API، أو التنقل، أو تخطيط الأتمتة."
+description_ms: "Pakar automasi aliran kerja GoHighLevel (GHL), dengan 102 tindakan yang disahkan, 70 pencetus dan 494 corak API. Gunakan apabila ditanya tentang GHL, GoHighLevel, HighLevel, Go High Level atau aliran kerja gohighlevel, titik akhir API, navigasi atau perancangan automasi."
+description_vi: "Chuyên gia tự động hóa quy trình GoHighLevel (GHL), với 102 thao tác đã xác minh, 70 trình kích hoạt và 494 mẫu API. Sử dụng khi hỏi về quy trình GHL, GoHighLevel, HighLevel, Go High Level hoặc gohighlevel, điểm cuối API, điều hướng hoặc lập kế hoạch tự động hóa."
 homepage: https://hylo.pro
 metadata: {"openclaw": {"emoji": "🦞", "requires": {"env": ["HYLO_API_KEY"]}, "primaryEnv": "HYLO_API_KEY"}}
 ---

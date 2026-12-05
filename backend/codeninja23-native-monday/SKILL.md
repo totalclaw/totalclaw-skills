@@ -1,6 +1,10 @@
 ---
 name: monday
 description: 直接通过 Monday.com GraphQL API 读取和查询 Monday.com 版块、项目、工作区和用户。当您需要项目/任务数据、看板内容或团队信息时使用。直接调用 api.monday.com，无需第三方代理。
+description_en: "Read and query Monday.com sections, projects, Workspace and users directly through Monday.com GraphQL API. Use when you need project/task data, Kanban board content, or team information. Call api.monday.com directly, no third-party proxy required."
+description_ar: "اقرأ واستفسر عن أقسام موقع Monday.com ومشاريعه ومساحة العمل والمستخدمين مباشرة من خلال Monday.com GraphQL API. يُستخدم عندما تحتاج إلى بيانات المشروع/المهمة، أو محتوى لوحة كانبان، أو معلومات الفريق. اتصل بـ api.monday.com مباشرة، دون الحاجة إلى وكيل خارجي."
+description_ms: "Baca dan query papan, projek, Ruang Kerja dan pengguna Monday.com terus melalui API GraphQL Monday.com. Gunakan apabila anda perlukan data projek/tugasan, kandungan papan atau maklumat pasukan. Panggil api.monday.com terus, tanpa proksi pihak ketiga."
+description_vi: "Đọc và truy vấn trực tiếp bảng, dự án, Không gian làm việc và người dùng Monday.com qua Monday.com GraphQL API. Dùng khi bạn cần dữ liệu dự án/nhiệm vụ, nội dung bảng công việc hoặc thông tin nhóm. Gọi thẳng api.monday.com, không cần proxy bên thứ ba."
 metadata:
   openclaw:
     requires:

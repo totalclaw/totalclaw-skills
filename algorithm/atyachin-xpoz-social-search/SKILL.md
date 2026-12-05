@@ -1,6 +1,10 @@
 ---
 name: xpoz-social-search
 description: 实时搜索 Twitter、Instagram 和 Reddit 帖子。查找社交媒体提及、跟踪主题标签、发现影响者并分析参与度 - 1.5B+ 帖子已编入索引。社交聆听、品牌监控和竞争对手研究使人工智能代理变得容易。
+description_en: "Search Twitter, Instagram and Reddit posts in real time. Find social media mentions, track hashtags, discover influencers and analyze engagement - 1.5B+ posts indexed. Social listening, brand monitoring and competitor research make it easy for AI agents."
+description_ar: "ابحث في منشورات Twitter وInstagram وReddit في الوقت الفعلي. ابحث عن الإشارات على وسائل التواصل الاجتماعي، وتتبع علامات التصنيف، واكتشف المؤثرين، وحلل التفاعل - تمت فهرسة أكثر من 1.5 مليار منشور. إن الاستماع الاجتماعي ومراقبة العلامات التجارية وأبحاث المنافسين تجعل الأمر سهلاً على وكلاء الذكاء الاصطناعي."
+description_ms: "Cari siaran Twitter, Instagram dan Reddit secara masa nyata. Temui sebutan media sosial, jejak hashtag, temui pempengaruh dan analisis penglibatan - 1.5B+ siaran telah diindeks. Pendengaran sosial, pemantauan jenama dan penyelidikan pesaing dipermudahkan untuk ejen AI."
+description_vi: "Tìm kiếm bài đăng trên Twitter, Instagram và Reddit trong thời gian thực. Tìm đề cập trên mạng xã hội, theo dõi hashtag, phát hiện người ảnh hưởng và phân tích mức độ tương tác - hơn 1,5 tỷ bài đăng đã được lập chỉ mục. Lắng nghe mạng xã hội, giám sát thương hiệu và nghiên cứu đối thủ trở nên dễ dàng với tác nhân AI."
 homepage: https://xpoz.ai
 metadata:
   {

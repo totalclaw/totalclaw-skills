@@ -1,6 +1,10 @@
 ---
 name: bexio
 description: Bexio 瑞士商业软件 API，用于管理联系人、报价/报价、发票、订单和项目/产品。在使用 Bexio CRM、创建或管理发票、报价、销售订单、联系人管理或瑞士企业管理任务时使用。支持列出、搜索、创建、编辑联系人和销售文档。
+description_en: "Bexio Swiss business software API for managing contacts, quotes/quotes, invoices, orders and projects/products. Use when using Bexio CRM, creating or managing invoices, quotes, sales orders, contact management or Swiss business management tasks. Supports listing, searching, creating, editing contacts and sales documents."
+description_ar: "برنامج الأعمال Bexio Swiss API لإدارة جهات الاتصال وعروض الأسعار/عروض الأسعار والفواتير والأوامر والمشاريع/المنتجات. يُستخدم عند استخدام Bexio CRM أو إنشاء أو إدارة الفواتير أو عروض الأسعار أو أوامر المبيعات أو إدارة جهات الاتصال أو مهام إدارة الأعمال السويسرية. يدعم الإدراج والبحث وإنشاء وتحرير جهات الاتصال ومستندات المبيعات."
+description_ms: "Bexio perisian perniagaan Switzerland API, untuk mengurus kenalan, sebut harga/sebut harga, invois, pesanan dan projek/produk. Gunakan semasa menggunakan Bexio CRM, mencipta atau mengurus invois, sebut harga, pesanan jualan, pengurusan kenalan atau tugas pengurusan perniagaan Switzerland. Menyokong penyenaraian, carian, penciptaan, penyuntingan kenalan dan dokumen jualan."
+description_vi: "Phần mềm doanh nghiệp Thụy Sĩ Bexio API, dùng để quản lý liên hệ, báo giá/báo giá, hóa đơn, đơn hàng và dự án/sản phẩm. Dùng khi làm việc với Bexio CRM, tạo hoặc quản lý hóa đơn, báo giá, đơn bán hàng, quản lý liên hệ hoặc nhiệm vụ quản lý doanh nghiệp Thụy Sĩ. Hỗ trợ liệt kê, tìm kiếm, tạo, chỉnh sửa liên hệ và tài liệu bán hàng."
 
 ---
 

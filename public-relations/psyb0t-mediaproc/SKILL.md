@@ -1,6 +1,10 @@
 ---
 name: mediaproc
 description: 通过带有 ffmpeg、sox 和 imagemagick 的锁定 SSH 容器处理媒体文件（视频、音频、图像）。当用户想要对视频进行转码、处理音频、操作图像或处理媒体文件时使用。
+description_en: "Processing media files (video, audio, images) via locked SSH containers with ffmpeg, sox and imagemagick. Used when users want to transcode videos, process audio, manipulate images, or process media files."
+description_ar: "معالجة ملفات الوسائط (الفيديو والصوت والصور) عبر حاويات SSH المقفلة باستخدام ffmpeg وsox وimagemagick. يُستخدم عندما يريد المستخدمون تحويل مقاطع الفيديو أو معالجة الصوت أو معالجة الصور أو معالجة ملفات الوسائط."
+description_ms: "Proses fail media (video, audio, imej) melalui bekas SSH terkunci dengan ffmpeg, sox dan imagemagick. Gunakan apabila pengguna ingin mentranskod video, memproses audio, memanipulasi imej atau memproses fail media."
+description_vi: "Xử lý tệp phương tiện (video, âm thanh, hình ảnh) thông qua vùng chứa SSH bị khóa với ffmpeg, sox và imagemagick. Sử dụng khi người dùng muốn chuyển mã video, xử lý âm thanh, thao tác hình ảnh hoặc xử lý tệp phương tiện."
 compatibility: Requires ssh and a running mediaproc instance. MEDIAPROC_HOST and MEDIAPROC_PORT env vars must be set.
 metadata:
   author: psyb0t

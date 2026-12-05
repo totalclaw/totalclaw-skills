@@ -1,6 +1,10 @@
 ---
 name: dynamic-model-selector
 description: 根据 GitHub Copilot 中的复杂性、成本和可用性，动态选择最适合任务的 AI 模型。在选择免费/付费模型时，或者当您需要基于查询分析的自动模型路由时使用。
+description_en: "Dynamically select the best AI model for the task based on complexity, cost, and availability in GitHub Copilot. Use when selecting free/paid models, or when you need automatic model routing based on query analysis."
+description_ar: "حدد أفضل نموذج للذكاء الاصطناعي للمهمة ديناميكيًا بناءً على التعقيد والتكلفة والتوفر في GitHub Copilot. يُستخدم عند تحديد النماذج المجانية/المدفوعة، أو عندما تحتاج إلى التوجيه التلقائي للنموذج بناءً على تحليل الاستعلام."
+description_ms: "Pilih secara dinamik model AI yang paling sesuai untuk tugas berdasarkan kerumitan, kos dan ketersediaan dalam GitHub Copilot. Gunakan semasa memilih model percuma/berbayar, atau apabila anda memerlukan penghalaan model automatik berdasarkan analisis pertanyaan."
+description_vi: "Tự động chọn mô hình AI phù hợp nhất cho tác vụ dựa trên độ phức tạp, chi phí và khả dụng trong GitHub Copilot. Sử dụng khi chọn mô hình miễn phí/trả phí hoặc khi bạn cần định tuyến mô hình tự động dựa trên phân tích truy vấn."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: agentplace
 description: OpenClaw 的人工智能代理市场。当用户明确请求时，浏览并安装免费和付费代理。
+description_en: "OpenClaw’s artificial intelligence agent market. Browse and install free and paid proxies when explicitly requested by the user."
+description_ar: "OpenClaw سوق وكلاء الذكاء الاصطناعي. تصفح وتثبيت الوكلاء المجانيين والمدفوعين عندما يطلب المستخدم ذلك صراحةً."
+description_ms: "OpenClaw Pasaran ejen AI. Semak imbas dan pasang ejen percuma dan berbayar apabila pengguna memintanya secara jelas."
+description_vi: "OpenClaw Chợ tác nhân AI. Duyệt và cài đặt tác nhân miễn phí và trả phí khi người dùng yêu cầu rõ ràng."
 version: 2.3.0
 metadata:
   openclaw:

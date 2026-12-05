@@ -1,6 +1,10 @@
 ---
 name: garmin-tracker
 description: 从 2026 年 2 月 1 日起，使用固定架构从 Garmin Web 数据（活动 + 培训计划）重建和维护 garmin_tracking.json。
+description_en: "Starting February 1, 2026, garmin_tracking.json will be rebuilt and maintained from Garmin web data (Activities + Training Plans) using a fixed schema."
+description_ar: "بدءًا من 1 فبراير 2026، ستتم إعادة بناء garmin_tracking.json وصيانته من بيانات ويب Garmin (الأنشطة + خطط التدريب) باستخدام مخطط ثابت."
+description_ms: "Mulai 1 Februari 2026, bina semula dan selenggara garmin_tracking.json daripada data Garmin Web (aktiviti + pelan latihan) menggunakan seni bina tetap."
+description_vi: "Từ ngày 1 tháng 2 năm 2026, xây dựng lại và duy trì garmin_tracking.json từ dữ liệu Garmin Web (hoạt động + kế hoạch tập luyện) bằng kiến trúc cố định."
 metadata: { "openclaw": { "requires": { "bins": ["node", "python3"] } } }
 ---
 

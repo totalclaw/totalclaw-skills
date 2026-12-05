@@ -2,6 +2,10 @@
 name: qrcoin
 description: |
   与 Base 上的 QR Coin 拍卖互动。当用户想要参与 qrcoin.fun 二维码拍卖时使用 - 检查拍卖状态、查看当前出价、创建新出价或为现有出价做出贡献。 QR Coin 可让您出价在 QR 码上显示 URL；出价最高者的 URL 会被编码。
+description_en: "Interact with QR Coin auctions on Base. Use when the user wants to participate in qrcoin.fun QR code auctions - check auction status, view current bids, create new bids, or contribute to existing bids. QR Coin lets you bid to display URL on a QR code; the highest bidder's URL gets encoded."
+description_ar: "تفاعل مع مزاد QR Coin على Base. استخدمه عندما يريد المستخدم المشاركة في مزاد رموز QR على qrcoin.fun - التحقق من حالة المزاد، وعرض العروض الحالية، وإنشاء عرض جديد، أو المساهمة في عرض قائم. يتيح لك QR Coin تقديم عرض لعرض URL على رمز QR؛ ويُشفّر URL الخاص بأعلى مزايد."
+description_ms: "Berinteraksi dengan lelongan QR Coin di Base. Digunakan apabila pengguna ingin menyertai lelongan kod QR qrcoin.fun - semak status lelongan, lihat bidaan semasa, cipta bidaan baharu atau sumbang kepada bidaan sedia ada. QR Coin membolehkan anda membida untuk memaparkan URL pada kod QR; URL pembida tertinggi akan dikodkan."
+description_vi: "Tương tác với đấu giá QR Coin trên Base. Dùng khi người dùng muốn tham gia đấu giá mã QR tại qrcoin.fun - kiểm tra trạng thái đấu giá, xem giá thầu hiện tại, tạo giá thầu mới hoặc góp vào giá thầu hiện có. QR Coin cho phép bạn đấu giá để hiển thị URL trên mã QR; URL của người trả giá cao nhất sẽ được mã hóa."
 metadata: {"clawdbot":{"emoji":"📱","homepage":"https://qrcoin.fun","requires":{"bins":["curl","jq"]}}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: agent-hardening
 description: 测试代理针对常见注入攻击的输入清理。仅使用综合测试数据运行独立检查 - 不访问本地文件。
+description_en: "Tests the agent's input sanitization against common injection attacks. Runs standalone checks using only synthetic test data - no local files are accessed."
+description_ar: "يختبر تعقيم مدخلات الوكيل ضد هجمات الحقن الشائعة. يقوم بإجراء عمليات فحص مستقلة باستخدام بيانات الاختبار الاصطناعية فقط - ولا يتم الوصول إلى أي ملفات محلية."
+description_ms: "Pembersihan input ejen ujian terhadap serangan suntikan biasa. Jalankan pemeriksaan bebas menggunakan data ujian komprehensif sahaja - tiada akses fail tempatan."
+description_vi: "Kiểm tra việc làm sạch đầu vào của tác nhân đối với các cuộc tấn công chèn phổ biến. Chỉ chạy kiểm tra độc lập bằng dữ liệu kiểm thử tổng hợp - không truy cập tệp cục bộ."
 metadata:
   { "openclaw": { "requires": {} } }
 ---

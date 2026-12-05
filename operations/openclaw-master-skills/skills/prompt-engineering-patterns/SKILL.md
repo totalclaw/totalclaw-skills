@@ -1,6 +1,10 @@
 ---
 name: prompt-engineering-patterns
 description: Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability in production. Use when optimizing prompts, improving LLM outputs, or designing production prompt templates.
+description_zh: "掌握高级提示词工程技术，在生产环境中最大化 LLM 的性能、可靠性和可控性。适用于优化提示词、改进 LLM 输出或设计生产级提示词模板的场景。"
+description_ar: "أتقن تقنيات هندسة المطالبات المتقدمة لتعظيم أداء نماذج اللغة الكبيرة وموثوقيتها وقابليتها للتحكم في بيئات الإنتاج. يُستخدم عند تحسين المطالبات أو تحسين مخرجات نماذج اللغة الكبيرة أو تصميم قوالب مطالبات للإنتاج."
+description_ms: "Kuasai teknik kejuruteraan prompt lanjutan untuk memaksimumkan prestasi, kebolehpercayaan dan kebolehkawalan LLM dalam pengeluaran. Gunakan apabila mengoptimumkan prompt, memperbaiki output LLM atau mereka bentuk templat prompt pengeluaran."
+description_vi: "Thành thạo các kỹ thuật kỹ thuật prompt nâng cao để tối đa hóa hiệu suất, độ tin cậy và khả năng kiểm soát của LLM trong môi trường sản xuất. Dùng khi tối ưu prompt, cải thiện đầu ra LLM hoặc thiết kế mẫu prompt sản xuất."
 ---
 
 # Prompt Engineering Patterns

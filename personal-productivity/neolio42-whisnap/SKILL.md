@@ -1,6 +1,10 @@
 ---
 name: whisnap
 description: macOS CLI，用于使用本地 Whisper 模型或 Whisnap Cloud 转录音频和视频文件。
+description_en: "macOS CLI for transcribing audio and video files using a local Whisper model or Whisnap Cloud."
+description_ar: "macOS CLI لنسخ ملفات الصوت والفيديو باستخدام نموذج Whisper المحلي أو Whisnap Cloud."
+description_ms: "macOS CLI, untuk menyalin transkrip fail audio dan video menggunakan model Whisper setempat atau Whisnap Cloud."
+description_vi: "macOS CLI, dùng để chuyển âm thanh và tệp video bằng mô hình Whisper cục bộ hoặc Whisnap Cloud."
 homepage: https://whisnap.com
 metadata: {"clawdbot":{"emoji":"🎙️","requires":{"bins":["whisnap"]},"install":[{"id":"app","kind":"manual","label":"Install via Whisnap app Settings → Advanced → Enable CLI"}]}}
 ---

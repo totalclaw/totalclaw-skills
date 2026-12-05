@@ -1,6 +1,10 @@
 ---
 name: serpapi-search
 description: 使用 SerpAPI 和可定制引擎（Google、Google AI Mode、Bing 等）搜索网络。当用户需要通过 SerpAPI 进行网络搜索结果时使用。
+description_en: "Search the web using SerpAPI and customizable Engine (Google, Google AI Mode, Bing, etc.). Used when the user needs web search results via SerpAPI."
+description_ar: "ابحث في الويب باستخدام SerpAPI ومحرك القابل للتخصيص (Google، وGoogle AI Mode، وBing، وما إلى ذلك). يُستخدم عندما يحتاج المستخدم إلى نتائج بحث الويب عبر SerpAPI."
+description_ms: "Cari web menggunakan SerpAPI dan Enjin yang boleh disesuaikan (Google, Google AI Mode, Bing, dll.). Digunakan apabila pengguna memerlukan hasil carian web melalui SerpAPI."
+description_vi: "Tìm kiếm web bằng SerpAPI và Công cụ có thể tùy chỉnh (Google, Google AI Mode, Bing, v.v.). Dùng khi người dùng cần kết quả tìm kiếm web thông qua SerpAPI."
 metadata:
   { "openclaw": { "requires": { "python": true, "pip": ["serpapi"] }, "entrypoint": "serpapi_search.py" } }
 ---

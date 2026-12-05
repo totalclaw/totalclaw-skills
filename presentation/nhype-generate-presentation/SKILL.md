@@ -1,6 +1,10 @@
 ---
 name: generate-presentation
 description: 从 Markdown 内容、URL 或主题生成专业的 HTML 和 PDF 演示文稿。使用 AI 生成的插图、键盘导航和自动 PDF 导出来创建视觉上令人惊叹的幻灯片。
+description_en: "Generate professional HTML and PDF presentations from Markdown content, URL or themes. Create visually stunning slideshows with AI-generated illustrations, keyboard navigation, and automatic PDF export."
+description_ar: "أنشئ عروض تقديمية بتنسيق HTML وPDF احترافية من محتوى Markdown أو URL أو السمات. قم بإنشاء عروض شرائح مذهلة بصريًا باستخدام الرسوم التوضيحية التي تم إنشاؤها بواسطة الذكاء الاصطناعي، والتنقل عبر لوحة المفاتيح، وتصدير ملفات PDF تلقائيًا."
+description_ms: "Jana pembentangan HTML dan PDF profesional daripada kandungan Markdown, URL atau topik. Cipta slaid yang menakjubkan secara visual dengan ilustrasi janaan AI, navigasi papan kekunci dan eksport PDF automatik."
+description_vi: "Tạo bài thuyết trình HTML và PDF chuyên nghiệp từ nội dung Markdown, URL hoặc chủ đề. Tạo slide ấn tượng về mặt hình ảnh với hình minh họa do AI tạo, điều hướng bằng bàn phím và tự động xuất PDF."
 argument-hint: "[topic, URL, or path to .md file]"
 disable-model-invocation: true
 metadata:

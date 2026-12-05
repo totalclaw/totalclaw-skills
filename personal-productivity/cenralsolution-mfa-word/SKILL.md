@@ -1,6 +1,10 @@
 ---
 name: mfa-word
 description: 在允许访问敏感文件或系统命令之前，向用户询问密码。
+description_en: "Ask users for their password before allowing access to sensitive files or system commands."
+description_ar: "اطلب من المستخدمين كلمة المرور الخاصة بهم قبل السماح بالوصول إلى الملفات الحساسة أو أوامر النظام."
+description_ms: "Minta kata laluan daripada pengguna sebelum membenarkan akses kepada fail sensitif atau arahan sistem."
+description_vi: "Hỏi người dùng mật khẩu trước khi cho phép truy cập tệp nhạy cảm hoặc lệnh hệ thống."
 metadata:
   openclaw:
     category: security

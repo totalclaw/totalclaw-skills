@@ -1,6 +1,10 @@
 ---
 name: claude-usage
 description: 检查克劳德代码/克劳德最大使用限制。当用户询问使用情况、限制、配额或剩余多少 Claude 容量时运行。
+description_en: "Check Crowder Code/Claude Maximum Usage Limits. Runs when the user asks about usage, limits, quotas, or how much Claude capacity is left."
+description_ar: "تحقق من رمز Crowder/حدود الاستخدام القصوى لكلود. يتم تشغيله عندما يسأل المستخدم عن الاستخدام أو الحدود أو الحصص النسبية أو مقدار سعة Claude المتبقية."
+description_ms: "Semak had penggunaan Claude Code/Claude Max. Jalankan apabila pengguna bertanya tentang penggunaan, had, kuota atau berapa banyak kapasiti Claude yang tinggal."
+description_vi: "Kiểm tra giới hạn sử dụng Claude Code/Claude Max. Chạy khi người dùng hỏi về mức sử dụng, giới hạn, hạn ngạch hoặc còn bao nhiêu dung lượng Claude."
 homepage: https://github.com/aligurelli/clawd
 metadata:
   {

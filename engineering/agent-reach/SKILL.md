@@ -17,6 +17,11 @@ description: >
   "微信文章", "公众号", "LinkedIn", "GitHub issue", "RSS", "微博",
   "search online", "web search", "find information", "research",
   "帮我配", "configure twitter", "configure proxy", "帮我安装".
+description_en: >-
+  Give your AI agent eyes to see the entire internet. 7500+ GitHub stars. Search and read 14 platforms: Twitter/X, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu, Douyin, Weibo, WeChat Articles, LinkedIn, Instagram, RSS, Exa web search, and any web page. One command install, zero config for 8 channels, agent-reach doctor for diagnostics. Use when: (1) user asks to search or read any of these platforms, (2) user shares a URL from any supported platform, (3) user asks to search the web, find information online, or research a topic, (4) user asks to post, comment, or interact on supported platforms, (5) user asks to configure or set up a platform channel. Triggers: "search twitter", "search xiaohongshu", "watch video", "search", "search online", "look it up for me", "search the whole web", "search twitter", "read tweet", "youtube transcript", "search reddit", "read this link", "check this link", "bilibili", "bilibili", "douyin video", "wechat article", "official account", "LinkedIn", "GitHub issue", "RSS", "weibo", "search online", "web search", "find information", "research", "set it up for me", "configure twitter", "configure proxy", "install it for me".
+description_ar: "مهارة Agent Reach تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Agent Reach untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Kỹ năng Agent Reach để thực hiện có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 metadata:
   openclaw:
     homepage: https://github.com/Panniantong/Agent-Reach

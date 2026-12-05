@@ -2,6 +2,10 @@
 name: futa-tracker
 description: |
   使用其公共 API 跟踪 FUTA Express (Phuong Trang) 包裹递送状态。当用户想要跟踪/查找来自 FUTA Express、FUTA Express 或 Phuong Trang Express 的订单和包裹时使用。需要查询代码。
+description_en: "Track FUTA Express (Phuong Trang) parcel delivery status using its public API. Use when the user wants to track/look up orders and parcels from FUTA Express, FUTA Express, or Phuong Trang Express. Requires a tracking code."
+description_ar: "تتبع حالة توصيل طرود FUTA Express (Phuong Trang) باستخدام API العام. استخدمه عندما يريد المستخدم تتبع/العثور على طلبات وطرود من FUTA Express أو FUTA Express أو Phuong Trang Express. يتطلب رمز استعلام."
+description_ms: "Gunakan API awamnya untuk menjejak status penghantaran bungkusan FUTA Express (Phuong Trang). Gunakan apabila pengguna ingin menjejak/mencari pesanan dan bungkusan daripada FUTA Express, FUTA Express atau Phuong Trang Express. Memerlukan kod pertanyaan."
+description_vi: "Sử dụng API công khai của họ để theo dõi trạng thái giao hàng của FUTA Express (Phuong Trang). Dùng khi người dùng muốn theo dõi/tìm đơn hàng và bưu kiện từ FUTA Express, FUTA Express hoặc Phuong Trang Express. Cần mã truy vấn."
 
 ---
 

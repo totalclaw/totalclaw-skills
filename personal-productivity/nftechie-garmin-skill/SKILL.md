@@ -1,6 +1,10 @@
 ---
 name: garmin-skill
 description: 与您的 Garmin 数据对话 — 使用 AI 询问有关您的活动、训练负荷、最大摄氧量、心率区等的问题。
+description_en: "Chat with your Garmin data — Use AI to ask questions about your activity, training load, VO2 max, heart rate zones, and more."
+description_ar: "تحدّث مع بيانات Garmin الخاصة بك — استخدم الذكاء الاصطناعي لطرح أسئلة حول نشاطك وحمل التدريب والحد الأقصى لاستهلاك الأكسجين ومناطق معدل ضربات القلب والمزيد."
+description_ms: "Dengan data Garmin anda Sembang — gunakan AI untuk bertanya tentang aktiviti, beban latihan, VO2 maks, zon kadar denyutan jantung dan lain-lain."
+description_vi: "Trò chuyện với dữ liệu Garmin của bạn — Sử dụng AI để đặt câu hỏi về hoạt động, tải huấn luyện, VO2 max, vùng nhịp tim, v.v."
 homepage: https://www.transition.fun
 ---
 

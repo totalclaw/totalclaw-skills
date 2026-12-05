@@ -2,6 +2,10 @@
 name: shopify-admin
 version: 1.0.0
 description: 用于订单、产品、客户和商店管理的 Shopify Admin API CLI。使用 REST 和 GraphQL API 进行基于环境的身份验证。
+description_en: "Shopify Admin API CLI for order, product, customer, and store management. Environment-based authentication using REST and GraphQL API."
+description_ar: "Shopify Admin API CLI لإدارة الطلب والمنتج والعملاء والمتجر. المصادقة المستندة إلى البيئة باستخدام REST وGraphQL API."
+description_ms: "API CLI Shopify Admin untuk pengurusan pesanan, produk, pelanggan dan kedai. Gunakan API REST dan GraphQL untuk pengesahan berasaskan persekitaran."
+description_vi: "Dùng cho quản lý đơn hàng, sản phẩm, khách hàng và cửa hàng của Shopify Admin API CLI. Sử dụng REST và GraphQL API để xác thực dựa trên môi trường."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: openmeteo-weather
 description: 获取全球任何城市或坐标的当前天气、每小时和每日天气预报。当用户询问天气、温度、雨、雪、风、日出/日落、紫外线、湿度、压力或想知道是否需要雨伞时使用。
+description_en: "Get current weather, hourly and daily weather forecast for any city or coordinate around the world. Used when the user asks about weather, temperature, rain, snow, wind, sunrise/sunset, UV, humidity, pressure or wants to know if an umbrella is needed."
+description_ar: "احصل على الطقس الحالي وتوقعات الطقس كل ساعة واليوم لأي مدينة أو قم بالتنسيق حول العالم. يتم استخدامه عندما يسأل المستخدم عن الطقس أو درجة الحرارة أو المطر أو الثلج أو الرياح أو شروق الشمس/غروبها أو الأشعة فوق البنفسجية أو الرطوبة أو الضغط أو يريد معرفة ما إذا كانت هناك حاجة إلى مظلة."
+description_ms: "Dapatkan cuaca semasa, ramalan cuaca setiap jam dan harian untuk mana-mana bandar atau koordinat di dunia. Gunakan apabila pengguna bertanya tentang cuaca, suhu, hujan, salji, angin, matahari terbit/terbenam, UV, kelembapan, tekanan atau ingin tahu sama ada perlu payung."
+description_vi: "Lấy thời tiết hiện tại, dự báo theo giờ và hàng ngày cho bất kỳ thành phố hoặc tọa độ nào trên thế giới. Dùng khi người dùng hỏi về thời tiết, nhiệt độ, mưa, tuyết, gió, bình minh/hoàng hôn, UV, độ ẩm, áp suất hoặc muốn biết có cần ô không."
 metadata: {"openclaw":{"emoji":"🌤","requires":{"bins":["curl","jq"]}}}
 user-invocable: true
 ---

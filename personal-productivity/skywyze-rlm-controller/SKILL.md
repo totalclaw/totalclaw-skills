@@ -1,6 +1,10 @@
 ---
 name: rlm-controller
 description: RLM 风格的长上下文控制器，将输入视为外部上下文、切片/查看/搜索，并生成具有严格安全限制的递归子调用。用于庞大的文档、密集的日志或存储库规模的分析。
+description_en: "RLM-style long context controller that treats input as an external context, slices/views/searches, and generates recursive subcalls with strict safety restrictions. For analysis of huge documents, dense logs, or repository scale."
+description_ar: "وحدة تحكم السياق الطويلة بنمط RLM التي تتعامل مع الإدخال كسياق خارجي، وشرائح/طرق عرض/عمليات بحث، وتولد استدعاءات فرعية متكررة مع قيود أمان صارمة. لتحليل المستندات الضخمة أو السجلات الكثيفة أو نطاق المستودع."
+description_ms: "Pengawal konteks panjang gaya RLM yang menganggap input sebagai konteks luaran, menghiris/melihat/mencari, dan menjana panggilan sub-rekursif dengan had keselamatan yang ketat. Digunakan untuk dokumen besar, log padat atau analisis berskala repositori."
+description_vi: "Bộ điều khiển ngữ cảnh dài theo phong cách RLM, coi đầu vào là ngữ cảnh bên ngoài, cắt lát/xem/tìm kiếm và tạo các lệnh gọi con đệ quy với giới hạn an toàn nghiêm ngặt. Dùng cho tài liệu khổng lồ, nhật ký dày đặc hoặc phân tích quy mô kho lưu trữ."
 metadata: {"clawdbot": {"emoji": "🧠"}}
 ---
 

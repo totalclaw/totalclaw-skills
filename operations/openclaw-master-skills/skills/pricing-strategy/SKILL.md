@@ -1,6 +1,10 @@
 ---
 name: pricing-strategy
 description: "When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing tiers,' 'freemium,' 'free trial,' 'packaging,' 'price increase,' 'value metric,' 'Van Westendorp,' 'willingness to pay,' or 'monetization.' This skill covers pricing research, tier structure, and packaging strategy."
+description_zh: "当用户需要定价决策、打包或变现策略帮助时使用。也适用于用户提到“定价”“定价层级”“免费增值”“免费试用”“打包”“涨价”“价值指标”“Van Westendorp”“支付意愿”或“变现”时。此技能涵盖定价研究、层级结构和打包策略。"
+description_ar: "عندما يريد المستخدم المساعدة في قرارات التسعير أو التغليف أو استراتيجية تحقيق الدخل. يُستخدم أيضًا عندما يذكر المستخدم 'التسعير' أو 'فئات التسعير' أو 'الخدمة المجانية' أو 'التجربة المجانية' أو 'التغليف' أو 'زيادة السعر' أو 'مقياس القيمة' أو 'Van Westendorp' أو 'الاستعداد للدفع' أو 'تحقيق الدخل'. تغطي هذه المهارة أبحاث التسعير وهيكل الفئات واستراتيجية التغليف."
+description_ms: "Apabila pengguna memerlukan bantuan dengan keputusan harga, pakej atau strategi monetisasi. Juga digunakan apabila pengguna menyebut 'harga,' 'peringkat harga,' 'freemium,' 'percubaan percuma,' 'pakej,' 'kenaikan harga,' 'metrik nilai,' 'Van Westendorp,' 'kesediaan membayar' atau 'monetisasi.' Kemahiran ini merangkumi penyelidikan harga, struktur peringkat dan strategi pakej."
+description_vi: "Khi người dùng cần trợ giúp về quyết định giá, đóng gói hoặc chiến lược kiếm tiền. Cũng dùng khi người dùng nhắc đến 'định giá', 'bậc giá', 'freemium', 'dùng thử miễn phí', 'đóng gói', 'tăng giá', 'chỉ số giá trị', 'Van Westendorp', 'sẵn lòng chi trả' hoặc 'kiếm tiền'. Kỹ năng này bao gồm nghiên cứu giá, cấu trúc bậc và chiến lược đóng gói."
 metadata:
   version: 1.1.0
 ---

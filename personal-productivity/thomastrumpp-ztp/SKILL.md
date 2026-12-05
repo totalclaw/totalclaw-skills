@@ -1,6 +1,10 @@
 ---
 name: ZTP
 description: 强制性安全审核技能，用于根据 SEP-2026 零信任协议验证新代码、技能和 MCP 服务器。
+description_en: "Mandatory security audit Skill to validate new code, Skill and MCP servers against the SEP-2026 Zero Trust protocol."
+description_ar: "مهارة التدقيق الأمني الإلزامي للتحقق من صحة التعليمات البرمجية الجديدة والمهارات وخوادم MCP مقابل بروتوكول الثقة المعدومة SEP-2026."
+description_ms: "Kemahiran audit keselamatan wajib, untuk mengesahkan kod baharu, Kemahiran dan pelayan MCP mengikut protokol zero trust SEP-2026."
+description_vi: "Kỹ năng kiểm tra bảo mật bắt buộc, dùng để xác minh mã mới, Kỹ năng và máy chủ MCP theo giao thức zero trust SEP-2026."
 
 ---
 

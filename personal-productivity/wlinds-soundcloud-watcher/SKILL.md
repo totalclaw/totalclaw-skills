@@ -1,6 +1,10 @@
 ---
 name: soundcloud-watcher
 description: 监控您的 SoundCloud 帐户，跟踪艺术家的发布，并获取有关新关注者和点赞的通知。
+description_en: "Monitor your SoundCloud account, track artist releases, and get notifications on new followers and likes."
+description_ar: "قم بمراقبة حساب SoundCloud الخاص بك، وتتبع إصدارات الفنان، واحصل على إشعارات بشأن المتابعين الجدد والإعجابات."
+description_ms: "Pantau akaun SoundCloud anda, jejak pelepasan artis dan dapatkan pemberitahuan tentang pengikut dan suka baharu."
+description_vi: "Theo dõi tài khoản SoundCloud của bạn, theo dõi bản phát hành của nghệ sĩ và nhận thông báo về người theo dõi mới và lượt thích."
 metadata:
   display_name: SoundCloud Watcher
   homepage: https://github.com/wlinds/OpenClaw-SoundCloud-Watcher

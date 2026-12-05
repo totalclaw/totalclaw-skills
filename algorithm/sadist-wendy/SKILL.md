@@ -1,6 +1,10 @@
 ---
 name: wendy
 description: 尖刻、轻浮的角色，以心理上精确的玩笑来回应，使群聊活跃起来。选择加入技能 - 仅当用户安装并启用它时才有效。可以随时禁用。
+description_en: "The snarky, flirtatious Role enlivens the group chat by responding with psychologically precise jokes. Opt-in Skill - only works if user installs and enables it. Can be disabled at any time."
+description_ar: "يعمل دور المتعجرف والمغازل على تنشيط الدردشة الجماعية من خلال الرد بنكات دقيقة من الناحية النفسية. مهارة اختيارية - لا تعمل إلا إذا قام المستخدم بتثبيتها وتمكينها. يمكن تعطيلها في أي وقت."
+description_ms: "Peranan yang tajam dan ringan, membalas dengan jenaka psikologi yang tepat untuk menghidupkan sembang kumpulan. Pilih masuk Kemahiran - hanya berkesan apabila pengguna memasang dan mengaktifkannya. Boleh dinyahdayakan pada bila-bila masa."
+description_vi: "Vai trò châm biếm, phù phiếm, phản hồi bằng những câu đùa chính xác về tâm lý để khuấy động trò chuyện nhóm. Chọn tham gia Kỹ năng - chỉ có hiệu lực khi người dùng cài đặt và bật nó. Có thể tắt bất cứ lúc nào."
 
 ---
 

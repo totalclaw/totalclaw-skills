@@ -1,6 +1,10 @@
 ---
 name: google-home
 description: 使用curl 和 jq 通过 Google 智能设备管理 API 控制 Google Nest 设备（恒温器、摄像头、门铃）。
+description_en: "Control Google Nest devices (thermostats, cameras, doorbells) with Google Smart Device Management API using curl and jq."
+description_ar: "يمكنك التحكم في أجهزة Google Nest (أجهزة تنظيم الحرارة والكاميرات وأجراس الأبواب) باستخدام إدارة الأجهزة الذكية من Google API باستخدام curl وjq."
+description_ms: "Kawal peranti Google Nest (termostat, kamera, loceng pintu) menggunakan curl dan jq melalui API pengurusan peranti pintar Google."
+description_vi: "Sử dụng curl và jq để điều khiển thiết bị Google Nest (bộ điều nhiệt, camera, chuông cửa) thông qua API quản lý thiết bị thông minh của Google."
 metadata: {"clawdbot":{"emoji":"🏠","requires":{"bins":["curl","jq"]}}}
 ---
 

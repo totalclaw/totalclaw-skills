@@ -1,6 +1,10 @@
 ---
 name: letterboxd-tracker
 description: 您的私人电影助理。跟踪您观看的内容、检查您的列表并立即从 Letterboxd 获取电影信息。
+description_en: "Your personal movie assistant. Keep track of what you watch, check your lists, and get movie info instantly from Letterboxd."
+description_ar: "مساعد الفيلم الشخصي الخاص بك. تتبع ما تشاهده، وتحقق من قوائمك، واحصل على معلومات الفيلم على الفور من Letterboxd."
+description_ms: "Pembantu filem peribadi anda. Jejak apa yang anda tonton, semak senarai anda dan dapatkan maklumat filem daripada Letterboxd dengan segera."
+description_vi: "Trợ lý phim riêng của bạn. Theo dõi những gì bạn đã xem, kiểm tra danh sách của bạn và lấy thông tin phim từ Letterboxd ngay lập tức."
 author: Tamizh
 version: 1.1.0
 ---

@@ -1,6 +1,10 @@
 ---
 name: hosting-feeding-groups
 description: 烹饪和接待 10-50 人团体的实用技能。当有人需要在预算范围内为参加活动、社区聚会、家庭聚会、街区聚会或定期团体聚餐的人群提供食物时使用。
+description_en: "Practical skills for cooking and hosting groups of 10-50 people. Used when someone needs to feed a crowd at an event, community gathering, family gathering, block party, or regular group dinner within a budget."
+description_ar: "مهارة عملية للطهي واستضافة مجموعات مكونة من 10-50 شخصًا. تُستخدم عندما يحتاج شخص ما إلى إطعام حشد من الناس في حدث ما، أو تجمع مجتمعي، أو تجمع عائلي، أو حفلة جماعية، أو عشاء جماعي عادي في حدود الميزانية."
+description_ms: "Kemahiran praktikal untuk memasak dan menjamu kumpulan 10-50 orang. Gunakan apabila seseorang perlu menyediakan makanan dalam bajet untuk peserta acara, perjumpaan komuniti, majlis keluarga, pesta kejiranan atau makan bersama kumpulan berkala."
+description_vi: "Kỹ năng thực tế để nấu ăn và tiếp đón nhóm 10-50 người. Dùng khi ai đó cần cung cấp đồ ăn cho người tham gia sự kiện, tụ họp cộng đồng, họp mặt gia đình, tiệc đường phố hoặc bữa ăn nhóm định kỳ trong ngân sách."
 metadata:
   category: skills
   tagline: >-

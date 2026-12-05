@@ -1,6 +1,10 @@
 ---
 name: deterministic-controller
 description: OpenClaw 的确定性、证据门控控制器模板（HEARTBEAT/ACTIVITIES + sprint 模板 + poll cron 负载）。仅文档：不安装任何服务，也不自行更改配置。
+description_en: "Deterministic, evidence-gating controller template for OpenClaw (HEARTBEAT/ACTIVITIES + sprint template + poll cron payload). Documentation only: No services installed, no configuration changes yourself."
+description_ar: "قالب تحكم حتمي للأدلة لـ OpenClaw (نبض القلب/الأنشطة + قالب السباق + حمولة الاستطلاع cron). الوثائق فقط: لم يتم تثبيت أي خدمات، ولم يتم تغيير التكوين بنفسك."
+description_ms: "Templat pengawal deterministik berpagar bukti OpenClaw (HEARTBEAT/ACTIVITIES + templat sprint + muatan poll cron). Dokumen sahaja: tidak memasang sebarang perkhidmatan, tidak mengubah konfigurasi sendiri."
+description_vi: "Mẫu bộ điều khiển xác định, có cổng bằng chứng của OpenClaw (HEARTBEAT/ACTIVITIES + mẫu sprint + tải poll cron). Chỉ tài liệu: không cài đặt dịch vụ nào và không tự thay đổi cấu hình."
 
 ---
 

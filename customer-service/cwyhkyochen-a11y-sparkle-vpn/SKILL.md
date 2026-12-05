@@ -1,6 +1,10 @@
 ---
 name: sparkle-vpn
 description: 控制 Sparkle VPN - 直接使用 Mihomo 核心启动、停止、管理系统代理、查询状态和切换节点。
+description_en: "Control Sparkle VPN - Start, stop, manage system agents, query status and switch nodes directly using the Mihomo core."
+description_ar: "التحكم في Sparkle VPN - بدء وإيقاف وإدارة وكلاء النظام والاستعلام عن الحالة وتبديل العقد مباشرةً باستخدام قلب Mihomo."
+description_ms: "Kawal Sparkle VPN - lancar, henti, urus proksi sistem, semak status dan tukar nod terus menggunakan teras Mihomo."
+description_vi: "Điều khiển Sparkle VPN - khởi động, dừng trực tiếp bằng lõi Mihomo, quản lý proxy hệ thống, truy vấn trạng thái và chuyển nút."
 
 ---
 

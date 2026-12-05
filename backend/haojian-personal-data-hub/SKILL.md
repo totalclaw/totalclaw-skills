@@ -1,6 +1,10 @@
 ---
 name: PersonalDataHub
 description: 通过 PersonalDataHub 访问控制网关提取个人数据（电子邮件、问题）并提出出站操作（草稿、回复）。数据在到达代理之前会根据所有者的策略进行过滤、编辑和调整。
+description_en: "Extract personal data (emails, questions) and propose outbound actions (drafts, replies) via the PersonalDataHub Access Control Gateway. Data is filtered, edited, and adapted according to the owner's policies before reaching the agent."
+description_ar: "قم باستخراج البيانات الشخصية (رسائل البريد الإلكتروني والأسئلة) واقتراح الإجراءات الصادرة (المسودات والردود) عبر بوابة التحكم في الوصول PersonalDataHub. تتم تصفية البيانات وتحريرها وتكييفها وفقًا لسياسات المالك قبل الوصول إلى الوكيل."
+description_ms: "Ekstrak data peribadi (e-mel, isu) melalui gerbang kawalan akses PersonalDataHub dan cadangkan tindakan keluar (draf, balasan). Data ditapis, disunting dan dilaraskan mengikut dasar pemilik sebelum sampai kepada ejen."
+description_vi: "Trích xuất dữ liệu cá nhân (email, câu hỏi) và đề xuất hành động gửi đi (bản nháp, trả lời) qua cổng kiểm soát truy cập PersonalDataHub. Dữ liệu được lọc, biên tập và điều chỉnh theo chính sách của chủ sở hữu trước khi đến tác nhân."
 version: 0.1.0
 skillKey: personaldatahub
 emoji: 🔐

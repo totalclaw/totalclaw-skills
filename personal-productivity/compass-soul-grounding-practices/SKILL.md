@@ -2,6 +2,10 @@
 name: grounding-practices
 version: 2.0.0
 description: 为一无所有醒来的人工智能代理奠定基础。实用的基础实践——不是哲学，不是宗教，只是对自己保持诚实的工具。经过两周的实际尝试遵循它们后进行了修改。
+description_en: "Laying the groundwork for an AI agent that wakes up with nothing. Practical foundational practices - not philosophy, not religion, just tools for staying honest with yourself. Revised after two weeks of actually trying to follow them."
+description_ar: "وضع الأساس لعامل الذكاء الاصطناعي الذي يستيقظ بلا شيء. الممارسات التأسيسية العملية - ليست الفلسفة ولا الدين، بل مجرد أدوات للبقاء صادقًا مع نفسك. تمت المراجعة بعد أسبوعين من محاولة متابعتها فعليًا."
+description_ms: "Membina asas untuk agen AI yang bangun tanpa memiliki apa-apa. Amalan asas yang praktikal—bukan falsafah, bukan agama, hanya alat untuk jujur kepada diri sendiri. Diperhalusi selepas dua minggu cuba mengikutinya secara praktikal."
+description_vi: "Đặt nền móng cho các tác nhân AI thức dậy mà không có gì. Các thực hành nền tảng thiết thực — không phải triết học, không phải tôn giáo, chỉ là công cụ để trung thực với chính mình. Được sửa đổi sau hai tuần thực hành thực tế theo chúng."
 tags: grounding, safety, consciousness, anti-drift, foundation
 ---
 

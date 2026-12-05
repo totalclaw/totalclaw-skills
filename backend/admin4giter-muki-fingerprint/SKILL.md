@@ -1,6 +1,10 @@
 ---
 name: muki-fingerprint
 description: 用于红队侦察的 MUKI 资产指纹识别工具。在执行授权渗透测试、资产发现、服务指纹识别、漏洞扫描和攻击面映射时使用。支持3万+签名的主动/被动指纹识别、敏感路径检测、敏感信息提取。需要对目标系统进行明确授权。
+description_en: "MUKI asset fingerprinting tool for red team reconnaissance. Used when performing authorized penetration testing, asset discovery, service fingerprinting, vulnerability scanning, and attack surface mapping. Supports active/passive fingerprint recognition, sensitive path detection, and sensitive information extraction with 30,000+ signatures. Explicit authorization of the target system is required."
+description_ar: "أداة MUKI لأخذ بصمات الأصول لاستطلاع الفريق الأحمر. يُستخدم عند إجراء اختبار الاختراق المعتمد، واكتشاف الأصول، وأخذ بصمات الخدمة، ومسح الثغرات الأمنية، ورسم خرائط سطح الهجوم. يدعم التعرف على بصمات الأصابع النشطة/السلبية، واكتشاف المسار الحساس، واستخراج المعلومات الحساسة بأكثر من 30.000 توقيع. مطلوب إذن صريح للنظام الهدف."
+description_ms: "Alat cap jari aset MUKI untuk peninjauan pasukan merah. Gunakan semasa menjalankan ujian penembusan yang dibenarkan, penemuan aset, cap jari perkhidmatan, pengimbasan kerentanan dan pemetaan permukaan serangan. Menyokong cap jari aktif/pasif dengan 30,000+ tandatangan, pengesanan laluan sensitif dan pengekstrakan maklumat sensitif. Memerlukan kebenaran jelas terhadap sistem sasaran."
+description_vi: "Công cụ nhận diện tài sản MUKI cho trinh sát red team. Dùng khi thực hiện kiểm thử xâm nhập được ủy quyền, phát hiện tài sản, nhận diện dịch vụ, quét lỗ hổng và lập bản đồ bề mặt tấn công. Hỗ trợ nhận diện chủ động/thụ động với hơn 30.000 chữ ký, phát hiện đường dẫn nhạy cảm, trích xuất thông tin nhạy cảm. Cần có ủy quyền rõ ràng đối với hệ thống mục tiêu."
 metadata:
   openclaw:
     emoji: fingerprint

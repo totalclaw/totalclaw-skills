@@ -1,6 +1,10 @@
 ---
 name: zenmux-image-generation
 description: 通过 ZenMux API (Pro/Elite) 生成图像。支持文本到图像、图像到图像和多图像参考融合。
+description_en: "Image generation via ZenMux API (Pro/Elite). Supports text-to-image, image-to-image and multi-image reference fusion."
+description_ar: "إنشاء الصور عبر ZenMux API (Pro/Elite). يدعم دمج النص إلى صورة، وصورة إلى صورة، ومرجع متعدد الصور."
+description_ms: "Jana imej melalui ZenMux API (Pro/Elite). Menyokong teks-ke-imej, imej-ke-imej dan gabungan rujukan berbilang imej."
+description_vi: "Tạo hình ảnh qua ZenMux API (Pro/Elite). Hỗ trợ văn bản thành hình ảnh, hình ảnh thành hình ảnh và hợp nhất nhiều tham chiếu hình ảnh."
 
 ---
 

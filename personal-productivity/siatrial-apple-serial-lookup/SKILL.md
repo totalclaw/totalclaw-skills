@@ -2,6 +2,10 @@
 name: apple-serial-lookup
 description: |
   从序列号查找 Apple 设备信息。支持 iPhone、iPad、Mac（MacBook、iMac、Mac mini、Mac Pro、Mac Studio）、Apple Watch、Apple TV 和 iPod。当用户提供 Apple 序列号并想要识别设备、检查规格、制造日期/位置、保修状态或获取详细型号信息时使用。
+description_en: "Look up Apple device information from a serial number. Supports iPhone, iPad, Mac (MacBook, iMac, Mac mini, Mac Pro, Mac Studio), Apple Watch, Apple TV, and iPod. Use when the user provides an Apple serial number and wants to identify the device, check specs, manufacture date/location, warranty status, or get detailed model information."
+description_ar: "البحث عن معلومات جهاز Apple من الرقم التسلسلي. يدعم iPhone وiPad وMac (MacBook، iMac، Mac mini، Mac Pro، Mac Studio) وApple Watch وApple TV وiPod. يُستخدم عندما يقدم المستخدم رقمًا تسلسليًا لجهاز Apple ويريد التعرف على الجهاز، فحص المواصفات، تاريخ/مكان التصنيع، حالة الضمان أو الحصول على معلومات الطراز التفصيلية."
+description_ms: "Cari maklumat peranti Apple daripada nombor siri. Menyokong iPhone, iPad, Mac (MacBook, iMac, Mac mini, Mac Pro, Mac Studio), Apple Watch, Apple TV dan iPod. Digunakan apabila pengguna memberikan nombor siri Apple dan ingin mengenal pasti peranti, menyemak spesifikasi, tarikh/tempat pembuatan, status waranti atau mendapatkan maklumat model terperinci."
+description_vi: "Tra cứu thông tin thiết bị Apple từ số sê-ri. Hỗ trợ iPhone, iPad, Mac (MacBook, iMac, Mac mini, Mac Pro, Mac Studio), Apple Watch, Apple TV và iPod. Dùng khi người dùng cung cấp số sê-ri Apple và muốn nhận diện thiết bị, kiểm tra thông số, ngày/nơi sản xuất, trạng thái bảo hành hoặc lấy thông tin kiểu máy chi tiết."
 
 ---
 

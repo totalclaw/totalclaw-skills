@@ -1,6 +1,10 @@
 ---
 name: ai-review-assistant
 description: 从 URL 或文件中读取内容，对其进行分类，并以特定的分析风格生成结构化摘要和注释。当您需要处理文章、论文或新闻并创建带有个人评论的格式化评论时使用。
+description_en: "Read content from URL or files, classify it, and generate structured summaries and annotations in a specific analysis style. Use when you need to work on an article, paper or news and create a formatted comment with personal comments."
+description_ar: "اقرأ المحتوى من URL أو الملفات، وقم بتصنيفه وإنشاء ملخصات وتعليقات توضيحية منظمة بأسلوب تحليل محدد. يُستخدم عندما تحتاج إلى العمل على مقال أو ورقة بحثية أو أخبار وإنشاء تعليق منسق يتضمن تعليقات شخصية."
+description_ms: "Baca kandungan daripada URL atau fail, klasifikasikannya, dan jana ringkasan berstruktur serta anotasi dalam gaya analisis tertentu. Gunakan apabila anda perlu memproses artikel, kertas atau berita dan mencipta ulasan berformat dengan komen peribadi."
+description_vi: "Đọc nội dung từ URL hoặc tệp, phân loại và tạo bản tóm tắt có cấu trúc cùng chú thích theo phong cách phân tích cụ thể. Dùng khi bạn cần xử lý bài viết, bài báo hoặc tin tức và tạo bình luận có định dạng kèm nhận xét cá nhân."
 license: Complete terms in LICENSE.txt
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: enterprise-legal-guardrails
 description: 出站 OpenClaw 行动的法律/合规护栏（反垃圾邮件、诽谤、隐私、财务索赔）。
+description_en: "Legal/compliance guardrails for outbound OpenClaw actions (anti-spam, defamation, privacy, financial claims)."
+description_ar: "حواجز الحماية القانونية/الامتثال للإجراءات الصادرة OpenClaw (مكافحة البريد العشوائي، والتشهير، والخصوصية، والمطالبات المالية)."
+description_ms: "Pagar keselamatan undang-undang/pematuhan untuk tindakan keluar OpenClaw (anti-spam, fitnah, privasi, tuntutan kewangan)."
+description_vi: "Rào chắn pháp lý/tuân thủ cho hành động OpenClaw gửi đi (chống spam, phỉ báng, quyền riêng tư, khiếu nại tài chính)."
 
 ---
 

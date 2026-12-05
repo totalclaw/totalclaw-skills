@@ -1,6 +1,10 @@
 ---
 name: box-automation
 description: 通过 Rube MCP (Composio) 自动化 Box 云存储操作，包括文件上传/下载、搜索、文件夹管理、共享、协作和元数据查询。始终首先在工具中搜索当前模式。
+description_en: "Automate Box cloud storage operations including file upload/download, search, folder management, sharing, collaboration, and metadata queries via Rube MCP (Composio). Always first search the tool for the current pattern."
+description_ar: "أتمتة عمليات التخزين السحابي في Box بما في ذلك تحميل/تنزيل الملفات والبحث وإدارة المجلدات والمشاركة والتعاون واستعلامات البيانات التعريفية عبر Rube MCP (Composio). قم دائمًا بالبحث أولاً في الأداة عن النمط الحالي."
+description_ms: "Automasikan operasi storan awan Box melalui Rube MCP (Composio), termasuk muat naik/muat turun fail, carian, pengurusan folder, perkongsian, kerjasama dan pertanyaan metadata. Sentiasa cari mod semasa dalam alat terlebih dahulu."
+description_vi: "Tự động hóa các thao tác lưu trữ đám mây Box qua Rube MCP (Composio), bao gồm tải lên/tải xuống tệp, tìm kiếm, quản lý thư mục, chia sẻ, cộng tác và truy vấn siêu dữ liệu. Luôn tìm kiếm chế độ hiện tại trong công cụ trước tiên."
 requires:
   mcp: [rube]
 ---

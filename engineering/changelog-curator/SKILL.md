@@ -2,6 +2,10 @@
 name: changelog-curator
 version: 1.0.0
 description: "从变更记录、提交摘要或发布说明中整理对外 changelog，并区分用户价值与内部改动。；use for changelog, release-notes, docs workflows；do not use for 捏造未发布功能, 替代正式合规审批."
+description_en: "Organize external changelog from change records, commit summaries, or release notes, and distinguish user value from internal changes. ;use for changelog, release-notes, docs workflows; do not use for fabricating unreleased features as a substitute for formal compliance approval."
+description_ar: "قم بتنظيم سجل التغيير الخارجي من سجلات التغيير، أو ملخصات الالتزام، أو ملاحظات الإصدار، وتمييز قيمة المستخدم عن التغييرات الداخلية. ؛ يستخدم لسجل التغيير وملاحظات الإصدار وسير عمل المستندات؛ لا تستخدم لتصنيع ميزات لم يتم إصدارها كبديل للموافقة الرسمية على الامتثال."
+description_ms: "Susun changelog luaran daripada rekod perubahan, ringkasan komit atau nota keluaran, dan bezakan nilai pengguna dengan perubahan dalaman.;use for changelog, release-notes, docs workflows;do not use for mencipta ciri yang belum dikeluarkan, menggantikan kelulusan pematuhan rasmi."
+description_vi: "Tổng hợp changelog công khai từ nhật ký thay đổi, tóm tắt commit hoặc ghi chú phát hành, đồng thời phân biệt giá trị người dùng với thay đổi nội bộ.;use for changelog, release-notes, docs workflows; do not use for bịa đặt tính năng chưa phát hành, thay thế phê duyệt tuân thủ chính thức."
 author: OpenClaw Skill Bundle
 homepage: https://example.invalid/skills/changelog-curator
 tags: [changelog, release-notes, docs, product]

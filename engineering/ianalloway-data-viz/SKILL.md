@@ -1,6 +1,10 @@
 ---
 name: data-viz
 description: 从命令行创建数据可视化。无需离开终端即可从 CSV/JSON 数据生成图表、图表和绘图。
+description_en: "Create data visualizations from the command line. Generate charts, graphs and plots from CSV/JSON data without leaving the terminal."
+description_ar: "إنشاء تصورات البيانات من سطر الأوامر. قم بإنشاء المخططات والرسوم البيانية والمؤامرات من بيانات CSV/JSON دون مغادرة المحطة."
+description_ms: "Cipta visualisasi data dari baris arahan. Hasilkan carta, graf dan plot daripada data CSV/JSON tanpa meninggalkan terminal."
+description_vi: "Tạo trực quan hóa dữ liệu từ dòng lệnh. Tạo biểu đồ, đồ thị và hình vẽ từ dữ liệu CSV/JSON mà không cần rời khỏi terminal."
 homepage: https://github.com/red-data-tools/YouPlot
 metadata:
   {

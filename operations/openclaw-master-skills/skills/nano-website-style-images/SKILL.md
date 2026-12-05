@@ -7,6 +7,10 @@ description: >
   website's visual identity and produce images in that style, or replicate a website's look and feel
   in new images. Also trigger when the user mentions 网站风格图片, 匹配网站风格, 品牌风格图片,
   网站设计风格生成, 根据网站生成图片, or 仿站风格.
+description_en: "Generate images matching a website's visual style. Use this skill when the user wants to: create images in the style of a website, match a website's aesthetic, generate branded images from a URL, create banners/social posts/hero images matching a site's design, extract a website's visual identity and produce images in that style, or replicate a website's look and feel in new images. Also trigger when the user mentions website-style images, matching website style, brand-style images, website design style generation, generating images from a website, or site-cloning style."
+description_ar: "مهارة Nano Website Style Images تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Nano Website Style Images untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Kỹ năng Hình ảnh Phong cách Trang web Nano để thực hiện có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 emoji: "🌐"
 metadata:
   openclaw:

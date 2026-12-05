@@ -1,6 +1,10 @@
 ---
 name: preqstation
 description: 从自然语言 OpenClaw 请求运行 Claude Code、Codex CLI 或 Gemini CLI 以进行 PREQSTATION 工作。
+description_en: "Run Claude Code, Codex CLI or Gemini CLI from a natural language OpenClaw request for PREQSTATION work."
+description_ar: "قم بتشغيل Claude Code، Codex CLI أو Gemini CLI من لغة طبيعية OpenClaw لطلب عمل PREQSTATION."
+description_ms: "Jalankan Claude Code, Codex CLI atau Gemini CLI daripada permintaan bahasa semula jadi OpenClaw untuk kerja PREQSTATION."
+description_vi: "Chạy Claude Code, Codex CLI hoặc Gemini CLI cho công việc PREQSTATION từ yêu cầu ngôn ngữ tự nhiên OpenClaw."
 metadata: {"openclaw":{"requires":{"anyBins":["claude","codex","gemini"]}}}
 ---
 

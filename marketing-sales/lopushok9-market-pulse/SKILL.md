@@ -1,6 +1,10 @@
 ---
 name: market-pulse
 description: 当用户询问加密货币价格、DeFi 收益率、市场情绪、恐惧和贪婪指数、股票价格、即将发生的加密货币事件或请求市场概览时使用
+description_en: "Used when users ask about cryptocurrency prices, DeFi yields, market sentiment, fear and greed index, stock prices, upcoming cryptocurrency events or request a market overview"
+description_ar: "يُستخدم عندما يسأل المستخدمون عن أسعار العملات المشفرة، أو عوائد التمويل اللامركزي، أو معنويات السوق، أو مؤشر الخوف والجشع، أو أسعار الأسهم، أو أحداث العملات المشفرة القادمة أو طلب نظرة عامة على السوق"
+description_ms: "Gunakan apabila pengguna bertanya tentang harga mata wang kripto, hasil DeFi, sentimen pasaran, indeks ketakutan dan ketamakan, harga saham, acara mata wang kripto akan datang atau meminta gambaran keseluruhan pasaran"
+description_vi: "Dùng khi người dùng hỏi về giá tiền mã hóa, lợi suất DeFi, tâm lý thị trường, chỉ số sợ hãi và tham lam, giá cổ phiếu, sự kiện tiền mã hóa sắp tới hoặc yêu cầu tổng quan thị trường"
 
 ---
 

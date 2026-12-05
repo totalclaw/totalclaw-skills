@@ -1,6 +1,10 @@
 ---
 name: ai-avatar-generation
 description: "使用每个::sense 从照片或文本描述生成 AI 头像。创建专业头像、卡通头像、3D角色、奇幻角色、游戏头像以及各平台一致的角色设计。"
+description_en: "Use each ::sense to generate an AI avatar from a photo or text description. Create professional avatars, cartoon avatars, 3D, fantasy, game avatars and consistent designs across platforms."
+description_ar: "استخدم كل ::sense لإنشاء صورة رمزية للذكاء الاصطناعي من صورة أو وصف نصي. قم بإنشاء صور رمزية احترافية، وصور رمزية للرسوم المتحركة، وصور ثلاثية الأبعاد، وخيالية، وصور رمزية للألعاب، وتصميمات متسقة عبر الأنظمة الأساسية."
+description_ms: "Jana avatar AI daripada foto atau penerangan teks dengan setiap::sense. Cipta potret profesional, avatar kartun, Peranan 3D, Peranan fantasi, avatar permainan dan reka bentuk Peranan yang konsisten merentas platform."
+description_vi: "Tạo hình đại diện AI từ ảnh hoặc mô tả văn bản bằng mỗi::sense. Tạo ảnh chân dung chuyên nghiệp, hình đại diện hoạt hình, Vai trò 3D, Vai trò giả tưởng, hình đại diện trò chơi và thiết kế Vai trò nhất quán trên các nền tảng."
 metadata:
   author: eachlabs
   version: "1.0"

@@ -2,6 +2,14 @@
 name: byterover
 description: |
   在任何工作之前，您必须使用它来收集上下文。这是人工智能代理的知识管理。使用“brv”在 .brv/context-tree 中存储和检索项目模式、决策和架构规则。使用配置的 LLM 提供程序（默认：ByteRover，不需要 API 密钥）进行查询和管理操作。
+description_en: >-
+  Before any work, you must use this to gather context. This is knowledge management for AI agents. Use "brv" to store and retrieve project patterns, decisions, and architecture rules in .brv/context-tree. Use the configured LLM provider (default: ByteRover, no API key required) for queries and management operations.
+description_ar: >-
+  قبل أي عمل، يجب عليك استخدامه لجمع السياق. هذه إدارة معرفة لوكلاء الذكاء الاصطناعي. استخدم "brv" لتخزين واسترجاع أنماط المشروع والقرارات وقواعد البنية في .brv/context-tree. استخدم مزوّد LLM المُهيأ (الافتراضي: ByteRover، لا يتطلب مفتاح API) لعمليات الاستعلام والإدارة.
+description_ms: >-
+  Sebelum sebarang kerja, anda mesti menggunakannya untuk mengumpul konteks. Ini ialah pengurusan pengetahuan ejen AI. Gunakan "brv" untuk menyimpan dan mendapatkan semula corak projek, keputusan dan peraturan seni bina dalam .brv/context-tree. Gunakan penyedia LLM yang dikonfigurasikan (lalai: ByteRover, tidak memerlukan kunci API) untuk pertanyaan dan operasi pengurusan.
+description_vi: >-
+  Trước bất kỳ công việc nào, bạn phải dùng nó để thu thập ngữ cảnh. Đây là quản lý tri thức cho tác nhân AI. Dùng "brv" để lưu trữ và truy xuất mẫu dự án, quyết định và quy tắc kiến trúc trong .brv/context-tree. Dùng nhà cung cấp LLM đã cấu hình (mặc định: ByteRover, không cần khóa API) cho truy vấn và thao tác quản lý.
 
 ---
 

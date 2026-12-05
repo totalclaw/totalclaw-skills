@@ -1,6 +1,10 @@
 ---
 name: "data-evolution-analysis"
 description: 分析建筑组织中的数据演变模式。评估建筑公司的数字成熟度和数据策略
+description_en: "Analyzing data evolution patterns in construction organizations. Assessing a construction company’s digital maturity and data strategy"
+description_ar: "تحليل أنماط تطور البيانات في منظمات البناء. تقييم النضج الرقمي واستراتيجية البيانات لشركة البناء"
+description_ms: "Analisis corak evolusi data dalam organisasi pembinaan. Nilai kematangan digital dan strategi data syarikat pembinaan"
+description_vi: "Phân tích các mẫu phát triển dữ liệu trong tổ chức xây dựng. Đánh giá độ trưởng thành số và chiến lược dữ liệu của công ty xây dựng"
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw": {"emoji": "📚", "os": ["win32"], "homepage": "https://datadrivenconstruction.io", "requires": {"bins": ["python3"]}}}
 ---

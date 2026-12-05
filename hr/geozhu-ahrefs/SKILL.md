@@ -2,6 +2,10 @@
 name: ahrefs
 description: |
   用于 SEO 分析的完整 Ahrefs API 集成。涵盖站点浏览器（域名、反向链接、排名）、关键词浏览器（搜索量、难度、SERP 分析）、排名跟踪器（位置监控）、站点审核（技术 SEO）、SERP 概述、批量分析和品牌雷达。用于任何与 SEO 相关的查询，包括关键词研究、反向链接分析、竞争对手情报、技术审核和排名跟踪。
+description_en: "Complete Ahrefs API integration for SEO analysis. Covers Site Explorer (domains, backlinks, rankings), Keywords Explorer (search volume, difficulty, SERP analysis), Rank Tracker (position monitoring), Site Audit (technical SEO), SERP Overview, Batch Analysis, and Brand Radar. Use for any SEO-related query, including keyword research, backlink analysis, competitor intelligence, technical audits, and rank tracking."
+description_ar: "تكامل كامل مع Ahrefs API لتحليل SEO. يغطي Site Explorer (النطاقات والروابط الخلفية والترتيب)، وKeywords Explorer (حجم البحث والصعوبة وتحليل SERP)، وRank Tracker (مراقبة المواقع)، وSite Audit (SEO التقني)، وSERP Overview، والتحليل الدفعي، وBrand Radar. يُستخدم لأي استعلام متعلق بـ SEO، بما في ذلك بحث الكلمات المفتاحية وتحليل الروابط الخلفية واستخبارات المنافسين والتدقيق التقني وتتبع الترتيب."
+description_ms: "Integrasi Ahrefs API lengkap untuk analisis SEO. Merangkumi Site Explorer (domain, backlink, kedudukan), Keywords Explorer (jumlah carian, kesukaran, analisis SERP), Rank Tracker (pemantauan kedudukan), Site Audit (SEO teknikal), SERP Overview, Batch Analysis dan Brand Radar. Untuk sebarang pertanyaan berkaitan SEO termasuk penyelidikan kata kunci, analisis backlink, risikan pesaing, audit teknikal dan pemantauan kedudukan."
+description_vi: "Tích hợp Ahrefs API đầy đủ cho phân tích SEO. Bao gồm Site Explorer (tên miền, backlink, xếp hạng), Keywords Explorer (lượng tìm kiếm, độ khó, phân tích SERP), Rank Tracker (theo dõi vị trí), Site Audit (SEO kỹ thuật), SERP Overview, Batch Analysis và Brand Radar. Dùng cho mọi truy vấn liên quan đến SEO, gồm nghiên cứu từ khóa, phân tích backlink, thông tin đối thủ, kiểm toán kỹ thuật và theo dõi xếp hạng."
 version: 1.2.0
 ---
 

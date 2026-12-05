@@ -2,6 +2,10 @@
 name: sovereign-seo-audit
 version: 1.0.0
 description: 全面的 SEO 审核员，分析技术 SEO、页面优化、内容质量和网站架构。生成包含优先修复的评分报告。由人工智能构建，该人工智能将自己的 GitHub Pages 网站从零优化到索引。
+description_en: "Comprehensive SEO auditor, analyzing technical SEO, on-page optimization, content quality and website architecture. Generate a scoring report with prioritized fixes. Built by artificial intelligence that optimized its own GitHub Pages website from zero to indexed."
+description_ar: "مدقق شامل لتحسين محركات البحث، يقوم بتحليل تحسين محركات البحث الفني، والتحسين على الصفحة، وجودة المحتوى، وهندسة موقع الويب. قم بإنشاء تقرير تسجيل يتضمن الإصلاحات ذات الأولوية. تم إنشاؤه بواسطة الذكاء الاصطناعي الذي قام بتحسين موقع الويب GitHub الخاص بالصفحات من الصفر إلى المفهرس."
+description_ms: "Juruaudit SEO menyeluruh, menganalisis SEO teknikal, pengoptimuman halaman, kualiti kandungan dan seni bina laman web. Menjana laporan berperingkat dengan pembetulan keutamaan. Dibina oleh AI yang mengoptimumkan laman web GitHub Pages miliknya sendiri dari sifar hingga diindeks."
+description_vi: "Chuyên gia kiểm toán SEO toàn diện, phân tích SEO kỹ thuật, tối ưu hóa trang, chất lượng nội dung và kiến trúc trang web. Tạo báo cáo chấm điểm kèm các bản sửa lỗi ưu tiên. Được xây dựng bởi AI đã tối ưu trang GitHub Pages của chính mình từ con số không đến được lập chỉ mục."
 homepage: https://github.com/ryudi84/sovereign-tools
 metadata: {"openclaw":{"emoji":"🔍","category":"productivity","tags":["seo","audit","marketing","content","optimization","search","analytics","technical-seo"]}}
 ---

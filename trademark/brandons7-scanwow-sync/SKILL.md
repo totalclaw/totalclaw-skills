@@ -1,6 +1,10 @@
 ---
 name: scanwow-sync
 description: 将您的 OpenClaw 代理与 ScanWow iOS 应用程序同步。通过安全的 Webhook 将高质量的 OCR 扫描从您的手机直接接收到代理的工作区中。
+description_en: "Synchronize your OpenClaw agent with the ScanWow iOS app. Receive high-quality OCR scans from your phone directly into your agent's Workspace via a secure webhook."
+description_ar: "قم بمزامنة وكيل OpenClaw مع تطبيق ScanWow iOS. احصل على عمليات مسح ضوئي عالية الجودة للتعرف الضوئي على الحروف (OCR) من هاتفك مباشرةً إلى مساحة العمل الخاص بوكيلك عبر خطاف ويب آمن."
+description_ms: "Segerakkan ejen OpenClaw anda dengan aplikasi ScanWow iOS. Terima imbasan OCR berkualiti tinggi daripada telefon anda terus ke dalam Ruang Kerja ejen melalui Webhook yang selamat."
+description_vi: "Đồng bộ tác nhân OpenClaw của bạn với ứng dụng ScanWow iOS. Nhận bản quét OCR chất lượng cao từ điện thoại trực tiếp vào Không gian làm việc của tác nhân qua Webhook an toàn."
 metadata: {"openclaw":{"emoji":"📸"}}
 ---
 

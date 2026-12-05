@@ -1,6 +1,10 @@
 ---
 name: Changelog Generator
 description: 从 git 历史记录生成结构化变更日志。保留带有 PR/问题链接的变更日志格式。
+description_en: "Generate structured change logs from git history. Keep the changelog format with PR/Issue links."
+description_ar: "إنشاء سجلات التغيير المنظمة من سجل git. احتفظ بتنسيق سجل التغيير باستخدام روابط PR/Issue."
+description_ms: "Jana changelog berstruktur daripada sejarah git. Kekalkan format changelog dengan pautan PR/isu."
+description_vi: "Tạo nhật ký thay đổi có cấu trúc từ lịch sử git. Giữ định dạng nhật ký thay đổi kèm liên kết PR/vấn đề."
 
 ---
 

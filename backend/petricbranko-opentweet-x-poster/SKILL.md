@@ -1,6 +1,10 @@
 ---
 name: x-poster
 description: 使用 OpenTweet API 发布到 X (Twitter)。创建推文、安排帖子、发布主题、上传媒体、访问分析并自主管理您的 X 内容。
+description_en: "Post to X (Twitter) using OpenTweet API. Create tweets, schedule posts, publish topics, upload media, access analytics and self-manage your X content."
+description_ar: "انشر على X (Twitter) باستخدام OpenTweet API. قم بإنشاء التغريدات وجدولة المنشورات ونشر المواضيع وتحميل الوسائط والوصول إلى التحليلات وإدارة محتوى X الخاص بك ذاتيًا."
+description_ms: "Terbitkan ke X (Twitter) menggunakan OpenTweet API. Cipta tweet, jadualkan siaran, terbitkan utas, muat naik media, akses analitik dan urus kandungan X anda secara autonomi."
+description_vi: "Đăng lên X (Twitter) bằng OpenTweet API. Tạo tweet, lên lịch bài đăng, đăng chuỗi, tải media, truy cập phân tích và tự chủ quản lý nội dung X của bạn."
 version: 1.1.3
 homepage: https://opentweet.io/features/openclaw-twitter-posting
 user-invocable: true

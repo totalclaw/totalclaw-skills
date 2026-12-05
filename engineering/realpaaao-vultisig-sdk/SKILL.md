@@ -2,6 +2,10 @@
 name: vultisig
 description: |
   当代理需要创建加密钱包、发送交易、交换代币、检查余额或使用阈值签名 (TSS) 跨 36 个以上区块链执行任何链上操作时，请使用此技能。 Vultisig SDK 提供自我托管 MPC 金库 — 无助记词，无单点故障。 Fast Vaults（VultiServer 的 2-of-2）可实现完全自主的代理操作，无需人工批准。
+description_en: "Use this skill when an agent needs to create a crypto wallet, send transactions, swap tokens, check balances, or perform any on-chain operation across 36+ blockchains using threshold signatures (TSS). Vultisig SDK provides self-custodial MPC vaults — no seed phrases, no single point of failure. Fast Vaults (2-of-2 with VultiServer) enable fully autonomous agent operations without human approval."
+description_ar: "استخدم هذه المهارة عندما يحتاج الوكيل إلى إنشاء محفظة تشفير أو إرسال معاملة أو مبادلة رموز أو التحقق من الرصيد أو تنفيذ أي عملية على السلسلة عبر أكثر من 36 شبكة بلوكشين باستخدام التوقيع العتبي (TSS). يوفر Vultisig SDK خزائن MPC ذاتية الحفظ — بلا عبارة استرداد وبلا نقطة فشل واحدة. تتيح Fast Vaults (2-of-2 من VultiServer) عمليات وكيل مستقلة تمامًا دون موافقة بشرية."
+description_ms: "Gunakan Kemahiran ini apabila ejen perlu mencipta dompet kripto, menghantar transaksi, menukar token, menyemak baki atau menggunakan tandatangan ambang (TSS) untuk melaksanakan sebarang operasi on-chain merentas lebih 36 rantaian blok. Vultisig SDK menyediakan peti besi MPC kendiri — tiada frasa benih, tiada titik kegagalan tunggal. Fast Vaults (2-of-2 VultiServer) membolehkan operasi ejen autonomi sepenuhnya tanpa kelulusan manusia."
+description_vi: "Khi tác nhân cần tạo ví mã hóa, gửi giao dịch, hoán đổi token, kiểm tra số dư hoặc thực hiện bất kỳ thao tác on-chain nào trên hơn 36 blockchain bằng chữ ký ngưỡng (TSS), hãy dùng Kỹ năng này. Vultisig SDK cung cấp kho MPC tự lưu ký — không seed phrase, không điểm lỗi đơn. Fast Vaults (2-of-2 của VultiServer) cho phép tác nhân hoạt động hoàn toàn tự chủ mà không cần phê duyệt thủ công."
 user-invocable: true
 ---
 

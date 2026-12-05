@@ -2,6 +2,14 @@
 name: hyperliquid
 description: |
   只读 Hyperliquid 市场数据助手（perps + Spot 可选），支持自然语言请求和确定性命令解析（终端样式“hl ...”和斜杠样式“/hl ...”）。用于通过 https://api.hyperliquid.xyz/info 获取报价 (mark/mid/oracle/funding/OI/volume)、热门动量、资金排名、L2 订单簿和蜡烛快照，并格式化聊天结果。
+description_en: >-
+  Read-only Hyperliquid market data assistant (perps + Spot optional), supporting natural language requests and deterministic command parsing (terminal-style "hl ..." and slash-style "/hl ..."). Used to fetch quotes (mark/mid/oracle/funding/OI/volume), trending momentum, funding rankings, L2 order books and candle snapshots via https://api.hyperliquid.xyz/info, and format the results for chat.
+description_ar: >-
+  مساعد بيانات سوق Hyperliquid للقراءة فقط (العقود الدائمة + السبوت اختياريًا)، يدعم طلبات اللغة الطبيعية وتحليل الأوامر الحتمي (بنمط الطرفية "hl ..." وبنمط الشرطة المائلة "/hl ..."). استخدمه للحصول عبر https://api.hyperliquid.xyz/info على عروض الأسعار (mark/mid/oracle/funding/OI/volume) والزخم الرائج وترتيب التمويل ودفتر أوامر L2 ولقطات الشموع، وتنسيق نتائج المحادثة.
+description_ms: >-
+  Pembantu data pasaran Hyperliquid baca sahaja (perps + Spot pilihan), menyokong permintaan bahasa semula jadi dan penghuraian arahan deterministik (gaya terminal "hl ..." dan gaya garis miring "/hl ..."). Digunakan untuk mendapatkan sebut harga (mark/mid/oracle/funding/OI/volume), momentum hangat, kedudukan dana, buku pesanan L2 dan petikan candlestick melalui https://api.hyperliquid.xyz/info, serta memformat hasil sembang.
+description_vi: >-
+  Trợ lý dữ liệu thị trường Hyperliquid chỉ đọc (perps + Spot tùy chọn), hỗ trợ yêu cầu ngôn ngữ tự nhiên và phân tích lệnh xác định (kiểu terminal "hl ..." và kiểu slash "/hl ..."). Dùng để lấy báo giá (mark/mid/oracle/funding/OI/volume), động lượng nổi bật, xếp hạng dòng tiền, sổ lệnh L2 và ảnh chụp nến qua https://api.hyperliquid.xyz/info, đồng thời định dạng kết quả trò chuyện.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: seo-audit
 description: 扫描内容和网站寻找 SEO 差距，寻找超越竞争对手的机会。在以下情况下使用：(1) 分析页面 SEO，(2) 检查元标记和结构化数据，(3) 审查内容以进行关键字优化，(4) 审核技术 SEO 因素。
+description_en: "Scan your content and website for SEO gaps and opportunities to outperform your competitors. Use when: (1) analyzing on-page SEO, (2) examining meta tags and structured data, (3) reviewing content for keyword optimization, (4) auditing technical SEO factors."
+description_ar: "قم بمسح المحتوى الخاص بك وموقع الويب الخاص بك بحثًا عن فجوات وفرص تحسين محركات البحث للتفوق على منافسيك. يُستخدم عندما: (1) تحليل تحسين محركات البحث على الصفحة، (2) فحص العلامات الوصفية والبيانات المنظمة، (3) مراجعة المحتوى لتحسين الكلمات الرئيسية، (4) تدقيق العوامل الفنية لتحسين محركات البحث."
+description_ms: "Imbas kandungan dan laman web untuk mencari jurang SEO, cari peluang mengatasi pesaing. Digunakan dalam situasi berikut: (1) menganalisis SEO halaman, (2) menyemak tag meta dan data berstruktur, (3) menyemak kandungan untuk pengoptimuman kata kunci, (4) mengaudit faktor SEO teknikal."
+description_vi: "Quét nội dung và trang web để tìm khoảng cách SEO, tìm cơ hội vượt đối thủ. Dùng khi: (1) phân tích SEO trang, (2) kiểm tra thẻ meta và dữ liệu có cấu trúc, (3) rà soát nội dung để tối ưu từ khóa, (4) đánh giá các yếu tố SEO kỹ thuật."
 
 ---
 

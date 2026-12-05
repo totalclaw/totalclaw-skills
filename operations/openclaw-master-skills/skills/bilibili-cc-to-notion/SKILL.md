@@ -5,6 +5,10 @@ description: |
   当用户需要从B站视频提取字幕、分析内容并创建Notion学习笔记时，必须使用此技能。
   支持BV号、完整URL输入，自动下载CC字幕，智能处理内容，生成带截图标记的结构化学习笔记。
   适用于学习、研究、知识整理等场景。
+description_en: "Convert Bilibili video subtitles into Notion study notes with screenshots. Use this skill whenever the user needs to extract subtitles from a Bilibili video, analyze the content, and create Notion study notes. Supports BV IDs, full URL input, automatic CC subtitle download, intelligent content processing, and generation of structured study notes with screenshot markers. Suitable for learning, research, knowledge organization, and similar scenarios."
+description_ar: "تحويل ترجمات فيديوهات Bilibili إلى ملاحظات تعلم في Notion مع لقطات شاشة. يجب استخدام هذه المهارة عندما يحتاج المستخدم إلى استخراج الترجمات من فيديوهات Bilibili، وتحليل المحتوى، وإنشاء ملاحظات تعلم في Notion. تدعم أرقام BV وإدخال URL الكامل، وتنزيل ترجمات CC تلقائيًا، ومعالجة المحتوى بذكاء، وإنشاء ملاحظات تعلم منظمة بعلامات لقطات الشاشة. مناسبة للتعلم والبحث وتنظيم المعرفة وغيرها."
+description_ms: "Tukar sari kata video Bilibili kepada nota pembelajaran Notion dengan tangkapan skrin. Apabila pengguna perlu mengekstrak sari kata daripada video Bilibili, menganalisis kandungan dan mencipta nota pembelajaran Notion, Kemahiran ini mesti digunakan. Menyokong nombor BV, input URL penuh, memuat turun sari kata CC secara automatik, memproses kandungan secara pintar, menjana nota pembelajaran berstruktur dengan penanda tangkapan skrin. Sesuai untuk pembelajaran, penyelidikan, penyusunan pengetahuan dan sebagainya."
+description_vi: "Chuyển đổi phụ đề video Bilibili thành ghi chú học tập Notion có ảnh chụp màn hình. Khi người dùng cần trích xuất phụ đề từ video Bilibili, phân tích nội dung và tạo ghi chú học tập Notion, phải sử dụng Kỹ năng này. Hỗ trợ số BV, nhập URL đầy đủ, tự động tải phụ đề CC, xử lý nội dung thông minh, tạo ghi chú học tập có cấu trúc với đánh dấu ảnh chụp màn hình. Phù hợp cho học tập, nghiên cứu, sắp xếp kiến thức và các tình huống khác."
 ---
 
 # Bilibili CC to Notion Skill

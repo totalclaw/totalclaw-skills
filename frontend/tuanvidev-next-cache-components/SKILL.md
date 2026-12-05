@@ -1,6 +1,10 @@
 ---
 name: next-cache-components
 description: Next.js 16 缓存组件 - PPR、使用缓存指令、cacheLife、cacheTag、updateTag
+description_en: "Next.js 16 Cache components - PPR, using cache directives, cacheLife, cacheTag, updateTag"
+description_ar: "Next.js 16 مكونات ذاكرة التخزين المؤقت - PPR، باستخدام توجيهات ذاكرة التخزين المؤقت، وcacheLife، وcacheTag، وupdateTag"
+description_ms: "Komponen cache Next.js 16 - PPR, penggunaan arahan cache, cacheLife, cacheTag, updateTag"
+description_vi: "Thành phần bộ nhớ đệm Next.js 16 - PPR, sử dụng chỉ thị cache, cacheLife, cacheTag, updateTag"
 
 ---
 

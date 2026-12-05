@@ -2,6 +2,10 @@
 name: courseforge
 description: |
   通过 CourseForge API (caringcourseforge.com) 创建和管理在线课程。当用户想要创建课程、模块、课程、生成 AI 内容、导出到 SCORM/xAPI、管理知识库或与 CourseForge 平台交互时使用。处理课程构建、内容生成、测验、可访问性验证和课程导出。
+description_en: "Create and manage online courses via CourseForge API (caringcourseforge.com). Use when users want to create courses, modules, lessons, generate AI content, export to SCORM/xAPI, manage knowledge bases or interact with the CourseForge platform. Handles course building, content generation, quizzes, accessibility validation and course export."
+description_ar: "إنشاء وإدارة الدورات التدريبية عبر الإنترنت عبر CourseForge API (caringcourseforge.com). استخدمها عندما يريد المستخدم إنشاء دورة، أو وحدات، أو دروس، أو إنشاء محتوى بالذكاء الاصطناعي، أو التصدير إلى SCORM/xAPI، أو إدارة قاعدة المعرفة، أو التفاعل مع منصة CourseForge. تتعامل مع بناء الدورات، وإنشاء المحتوى، والاختبارات، والتحقق من إمكانية الوصول، وتصدير الدورات."
+description_ms: "Cipta dan urus kursus dalam talian melalui CourseForge API (caringcourseforge.com). Gunakan apabila pengguna ingin mencipta kursus, modul, pelajaran, menjana kandungan AI, mengeksport ke SCORM/xAPI, mengurus pangkalan pengetahuan atau berinteraksi dengan platform CourseForge. Mengendalikan pembinaan kursus, penjanaan kandungan, kuiz, pengesahan kebolehcapaian dan eksport kursus."
+description_vi: "Tạo và quản lý khóa học trực tuyến qua CourseForge API (caringcourseforge.com). Dùng khi người dùng muốn tạo khóa học, mô-đun, bài học, tạo nội dung AI, xuất sang SCORM/xAPI, quản lý cơ sở tri thức hoặc tương tác với nền tảng CourseForge. Xử lý xây dựng khóa học, tạo nội dung, bài kiểm tra, xác thực khả năng truy cập và xuất khóa học."
 metadata:
   openclaw:
     emoji: "📚"

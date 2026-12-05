@@ -2,6 +2,14 @@
 name: iterative-code-evolution
 description: |
   通过结构化分析-变异-评估循环系统地改进代码。改编自 ALMA（Agentic 系统内存设计的自动元学习）。在迭代代码质量、优化实现、调试持续存在的问题或通过多个改进周期改进设计时使用。用严格的反思、变体跟踪和对下一步要更改的原则性选择来取代临时的“尝试和修复”。
+description_en: >-
+  Systematically improve code through a structured analyze-mutate-evaluate loop. Adapted from ALMA (Automated Meta-Learning for Agentic System Memory Design). Use when iterating on code quality, optimizing implementations, debugging persistent issues, or refining designs over multiple improvement cycles. Replaces ad-hoc "try and fix" with rigorous reflection, variant tracking, and principled selection of what to change next.
+description_ar: >-
+  حسّن الشيفرة منهجيًا عبر حلقة منظمة تحليل-تنويع-تقييم. مقتبس من ALMA (التعلم الفوقي التلقائي لتصميم ذاكرة الأنظمة الوكيلية). استخدمه عند التحسين التكراري لجودة الشيفرة أو تحسين التنفيذ أو تصحيح مشكلات مستمرة أو تحسين التصميم عبر دورات تحسين متعددة. استبدل "المحاولة والإصلاح" العشوائي بتأمل صارم وتتبع للتنويعات واختيار مبدئي لما يجب تغييره تاليًا.
+description_ms: >-
+  Perbaiki kod secara sistematik melalui gelung analisis-ubah-suai yang berstruktur. Diadaptasi daripada ALMA (Pembelajaran Meta Automatik untuk Reka Bentuk Memori Sistem Agentic). Gunakan semasa lelaran kualiti kod, mengoptimumkan pelaksanaan, menyahpepijat isu berterusan atau memperbaiki reka bentuk melalui berbilang kitaran penambahbaikan. Gantikan "cuba dan baiki" secara ad hoc dengan refleksi ketat, penjejakan varian dan pilihan berprinsip tentang perkara seterusnya untuk diubah.
+description_vi: >-
+  Cải thiện mã một cách có hệ thống thông qua vòng lặp phân tích-biến đổi-đánh giá có cấu trúc. Phỏng theo ALMA (Tự học siêu dữ liệu cho thiết kế bộ nhớ hệ thống tác nhân). Sử dụng khi cải thiện chất lượng mã lặp đi lặp lại, tối ưu hóa triển khai, gỡ lỗi các vấn đề dai dẳng hoặc cải thiện thiết kế qua nhiều chu kỳ cải tiến. Thay thế "thử và sửa" tạm thời bằng phản ánh nghiêm ngặt, theo dõi biến thể và lựa chọn có nguyên tắc về điều cần thay đổi tiếp theo.
 
 ---
 

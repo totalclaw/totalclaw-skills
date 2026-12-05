@@ -1,6 +1,10 @@
 ---
 name: prompt-engineering-patterns
 description: 掌握先进的即时工程技术，最大限度地提高 LLM 的性能、可靠性和生产的可控性。在优化提示、改进 LLM 输出或设计生产提示模板时使用。
+description_en: "Master advanced just-in-time engineering techniques to maximize LLM performance, reliability and production controllability. Use when optimizing prompts, improving LLM output, or designing production prompt templates."
+description_ar: "إتقان التقنيات الهندسية المتقدمة في الوقت المناسب لزيادة أداء LLM والموثوقية وإمكانية التحكم في الإنتاج. يُستخدم عند تحسين المطالبات، أو تحسين مخرجات LLM، أو تصميم قوالب مطالبات الإنتاج."
+description_ms: "Kuasai teknik kejuruteraan segera termaju untuk memaksimumkan prestasi, kebolehpercayaan dan kawalan pengeluaran LLM. Gunakan semasa mengoptimumkan gesaan, menambah baik output LLM atau mereka bentuk templat gesaan pengeluaran."
+description_vi: "Nắm vững kỹ thuật prompt tiên tiến, tối đa hóa hiệu năng, độ tin cậy và khả năng kiểm soát khi vận hành LLM. Dùng khi tối ưu prompt, cải thiện đầu ra LLM hoặc thiết kế mẫu prompt cho môi trường sản xuất."
 
 ---
 

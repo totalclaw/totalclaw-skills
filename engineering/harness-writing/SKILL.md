@@ -4,6 +4,10 @@ type: technique
 description: |
   跨语言编写有效的模糊测试工具的技术。
   在创建新的模糊目标或改进现有线束代码时使用。
+description_en: "Techniques for writing effective fuzz testing tools across languages. Use when creating new fuzz targets or improving existing harness code."
+description_ar: "تقنيات كتابة أدوات اختبار ضبابي فعّالة عبر اللغات. تُستخدم عند إنشاء هدف ضبابي جديد أو تحسين كود حزمة اختبار قائم."
+description_ms: "Teknik menulis alat fuzzing yang berkesan merentas bahasa. Gunakan semasa mencipta sasaran fuzz baharu atau menambah baik kod harness sedia ada."
+description_vi: "Kỹ thuật viết công cụ fuzzing hiệu quả bằng ngôn ngữ khác. Dùng khi tạo mục tiêu fuzz mới hoặc cải thiện mã harness hiện có."
 
 ---
 

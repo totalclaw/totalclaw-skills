@@ -2,6 +2,14 @@
 name: evenrealities-tracker
 description: |
   自动执行 Evenrealities 订单监控（每日检查、状态历史记录、仅更改警报）。使用快速浏览器来填写跟踪器表单、比较状态并仅在发生变化时通知 Telegram，同时将所有内容记录到“memory/evenrealities-status-history.json”中。
+description_en: >-
+  Automate Evenrealities order monitoring (daily checks, status history, change-only alerts). Use a fast browser to fill out the tracker form, compare statuses, and notify Telegram only when something changes, while logging everything to "memory/evenrealities-status-history.json".
+description_ar: >-
+  تنفيذ مراقبة طلبات Evenrealities تلقائيًا (فحص يومي، سجل الحالة، تنبيهات التغيير فقط). استخدم متصفحًا سريعًا لملء نموذج التتبع، ومقارنة الحالات، والإشعار عبر Telegram فقط عند حدوث تغيير، مع تسجيل كل شيء في "memory/evenrealities-status-history.json".
+description_ms: >-
+  Laksanakan pemantauan pesanan Evenrealities secara automatik (semakan harian, sejarah status, makluman perubahan sahaja). Gunakan pelayar pantas untuk mengisi borang penjejak, bandingkan status dan maklumkan Telegram hanya apabila berubah, sambil merekod semuanya ke "memory/evenrealities-status-history.json".
+description_vi: >-
+  Tự động thực thi giám sát đơn hàng Evenrealities (kiểm tra hàng ngày, lịch sử trạng thái, chỉ cảnh báo khi thay đổi). Sử dụng trình duyệt nhanh để điền biểu mẫu theo dõi, so sánh trạng thái và chỉ thông báo Telegram khi có thay đổi, đồng thời ghi lại mọi thứ vào "memory/evenrealities-status-history.json".
 
 ---
 

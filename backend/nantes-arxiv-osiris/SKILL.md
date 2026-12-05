@@ -2,6 +2,10 @@
 name: arxiv-osiris
 version: 1.0.0
 description: 从 arXiv.org 搜索并下载研究论文 - OpenClaw 代理的研究版本
+description_en: "Search and download research papers from arXiv.org - Research version of OpenClaw agent"
+description_ar: "البحث عن الأوراق البحثية وتنزيلها من arXiv.org - النسخة البحثية من وكيل OpenClaw"
+description_ms: "Cari dan muat turun kertas penyelidikan daripada arXiv.org - versi penyelidikan ejen OpenClaw"
+description_vi: "Tìm kiếm và tải xuống bài báo nghiên cứu từ arXiv.org - phiên bản nghiên cứu của tác nhân OpenClaw"
 metadata: {"openclaw": {"emoji": "📚", "requires": {"bins": ["python"], "pip": ["arxiv"]}, "homepage": "https://arxiv.org"}}
 ---
 

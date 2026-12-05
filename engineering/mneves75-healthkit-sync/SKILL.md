@@ -2,6 +2,10 @@
 name: healthkit-sync
 description: |
   iOS HealthKit 数据同步 CLI 命令和模式。在使用 healthsync CLI、获取 Apple Health 数据（步数、心率、睡眠、锻炼）、通过本地网络配对 iOS 设备或了解 iOS Health Sync 项目架构（包括 mTLS 证书固定、钥匙串存储和审核日志记录）时使用。
+description_en: "iOS HealthKit data sync CLI commands and patterns. Use when using healthsync CLI, fetching Apple Health data (steps, heart rate, sleep, workouts), pairing iOS devices over the local network, or learning about the iOS Health Sync project architecture (including mTLS certificate pinning, keychain storage, and audit logging)."
+description_ar: "أوامر وأنماط مزامنة بيانات iOS HealthKit CLI. استخدمها عند استخدام healthsync CLI، أو الحصول على بيانات Apple Health (الخطوات، معدل ضربات القلب، النوم، التمارين)، أو إقران جهاز iOS عبر الشبكة المحلية، أو فهم بنية مشروع iOS Health Sync (بما في ذلك تثبيت شهادات mTLS، وتخزين سلسلة المفاتيح، وتسجيل سجلات التدقيق)."
+description_ms: "Penyegerakan data iOS HealthKit CLI arahan dan mod. Gunakan semasa menggunakan healthsync CLI, mendapatkan data Apple Health (langkah, kadar denyutan jantung, tidur, senaman), memasangkan peranti iOS melalui rangkaian setempat atau memahami seni bina projek iOS Health Sync (termasuk pinning sijil mTLS, storan keychain dan log audit)."
+description_vi: "Đồng bộ dữ liệu iOS HealthKit CLI lệnh và chế độ. Dùng khi dùng healthsync CLI, lấy dữ liệu Apple Health (số bước, nhịp tim, giấc ngủ, bài tập), ghép nối thiết bị iOS qua mạng cục bộ hoặc tìm hiểu kiến trúc dự án iOS Health Sync (bao gồm ghim chứng chỉ mTLS, lưu trữ keychain và ghi nhật ký kiểm tra)."
 license: Apache-2.0
 compatibility: macOS with healthsync CLI installed (~/.healthsync/config.json)
 metadata:

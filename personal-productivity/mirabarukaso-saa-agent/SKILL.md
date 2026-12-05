@@ -1,6 +1,10 @@
 ---
 name: saa-agent
 description: 使 AI 代理能够通过命令行界面使用角色选择独立应用程序 (SAA) 图像生成后端来生成图像。
+description_en: "Enables the AI agent to generate images via the command line interface using the Role Select Standalone Application (SAA) image generation backend."
+description_ar: "يمكّن وكيل AI من إنشاء الصور عبر واجهة سطر الأوامر باستخدام الواجهة الخلفية لإنشاء الصور للتطبيق المستقل (SAA) دور."
+description_ms: "Membolehkan ejen AI menjana imej menggunakan Peranan untuk memilih backend penjanaan imej Aplikasi Berdiri Sendiri (SAA) melalui antara muka baris arahan."
+description_vi: "Cho phép tác nhân AI tạo hình ảnh bằng cách chọn backend tạo hình ảnh ứng dụng độc lập (SAA) qua giao diện dòng lệnh bằng Vai trò."
 license: MIT
 ---
 

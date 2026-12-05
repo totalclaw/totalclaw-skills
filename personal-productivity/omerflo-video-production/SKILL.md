@@ -1,6 +1,10 @@
 ---
 name: video-production
 description: 完整的 A/B 视频管道 — 故事板、Veo 3 批量生成、带反馈循环的浏览器预览以及 ffmpeg 组装成最终视频。在创建多场景视频、在 hooks/CTA 上运行 A/B 测试、在拼接之前预览剪辑或从批准的剪辑组装最终剪辑时使用。
+description_en: "Complete A/B video pipeline - storyboarding, Veo 3 batch generation, browser preview with feedback loop, and ffmpeg assembly into final video. Use when creating multi-scene videos, running A/B tests on hooks/CTAs, previewing clips before splicing, or assembling final cuts from approved clips."
+description_ar: "مسار فيديو A/B كامل - القصة المصورة، وإنشاء دفعة Veo 3، ومعاينة المتصفح مع حلقة التعليقات، وتجميع ffmpeg في الفيديو النهائي. يُستخدم عند إنشاء مقاطع فيديو متعددة المشاهد، أو تشغيل اختبارات A/B على الخطافات/عبارات الحث على اتخاذ إجراء، أو معاينة المقاطع قبل الربط، أو تجميع القطع النهائية من المقاطع المعتمدة."
+description_ms: "Saluran video A/B penuh — papan cerita, penjanaan kelompok Veo 3, pratonton pelayar dengan gelung maklum balas serta pemasangan ffmpeg menjadi video akhir. Gunakan semasa mencipta video berbilang babak, menjalankan ujian A/B pada hook/CTA, pratonton klip sebelum cantuman atau memasang klip akhir daripada klip yang diluluskan."
+description_vi: "Quy trình video A/B hoàn chỉnh — storyboard, tạo hàng loạt bằng Veo 3, xem trước trên trình duyệt với vòng phản hồi và ghép bằng ffmpeg thành video cuối. Dùng khi tạo video nhiều cảnh, chạy thử A/B trên hook/CTA, xem trước các đoạn cắt trước khi ghép hoặc ghép bản cuối từ các đoạn đã duyệt."
 
 ---
 

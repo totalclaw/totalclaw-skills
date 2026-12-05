@@ -2,6 +2,10 @@
 name: ssh-op
 description: |
   使用 ssh-op 帮助程序脚本将 1Password (op) 中的 SSH 私钥加载到内存中的 ssh 代理中，然后运行 ​​​​ssh。在连接到需要 1Password 托管密钥的主机、对 ssh-op 进行故障排除或通过配置 1Password 保管库/项目并将 SSH 主机别名添加到 ~/.ssh/config 来加入新计算机时使用。
+description_en: "Use the ssh-op helper script to load SSH private keys from 1Password (op) into an in-memory ssh agent, then run ssh. Use when connecting to hosts that require 1Password-managed keys, troubleshooting ssh-op, or onboarding a new machine by configuring 1Password vaults/items and adding SSH host aliases to ~/.ssh/config."
+description_ar: "استخدم سكربت المساعد ssh-op لتحميل مفاتيح SSH الخاصة من 1Password (op) إلى وكيل ssh في الذاكرة، ثم تشغيل ssh. استخدمه عند الاتصال بمضيف يتطلب مفاتيح مُدارة من 1Password، أو استكشاف أخطاء ssh-op، أو ضم جهاز كمبيوتر جديد عبر تكوين خزنة/عنصر 1Password وإضافة اسم مستعار لمضيف SSH إلى ~/.ssh/config."
+description_ms: "Gunakan skrip pembantu ssh-op untuk memuatkan kunci peribadi SSH daripada 1Password (op) ke dalam agen ssh dalam memori, kemudian jalankan ssh. Gunakan apabila menyambung ke hos yang memerlukan kunci dihoskan 1Password, menyelesaikan masalah ssh-op atau menyertai komputer baharu dengan mengkonfigurasi vault/projek 1Password dan menambah alias hos SSH ke ~/.ssh/config."
+description_vi: "Tải khóa riêng SSH từ 1Password (op) vào ssh-agent trong bộ nhớ bằng script trợ giúp ssh-op, sau đó chạy ssh. Sử dụng khi kết nối tới máy chủ cần khóa do 1Password quản lý, khắc phục sự cố ssh-op hoặc tham gia máy tính mới bằng cách cấu hình vault/mục 1Password và thêm bí danh máy chủ SSH vào ~/.ssh/config."
 
 ---
 

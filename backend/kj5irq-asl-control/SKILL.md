@@ -1,6 +1,10 @@
 ---
 name: asl-control
 description: 通过 REST API 监视和控制 AllStar Link 业余无线电节点
+description_en: "Monitor and control AllStar Link amateur radio nodes via REST API"
+description_ar: "مراقبة عقد راديو الهواة AllStar Link والتحكم فيها عبر REST API"
+description_ms: "Pantau dan kawal nod radio amatur AllStar Link melalui REST API"
+description_vi: "Giám sát và điều khiển nút vô tuyến nghiệp dư AllStar Link qua REST API"
 metadata: {"openclaw":{"emoji":"📡","requires":{"bins":["python3"],"env":["ASL_PI_IP","ASL_API_KEY"]}}}
 ---
 

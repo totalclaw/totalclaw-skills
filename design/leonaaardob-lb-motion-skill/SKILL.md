@@ -2,6 +2,10 @@
 name: motion
 version: 1.0.0
 description: 完整的 Motion.dev 文档 - 适用于 React、JavaScript 和 Vue（以前称为 Framer Motion）的现代动画库
+description_en: "Complete Motion.dev documentation - Modern animation library for React, JavaScript, and Vue (formerly Framer Motion)"
+description_ar: "توثيق Motion.dev الكامل - مكتبة الرسوم المتحركة الحديثة لـ React وJavaScript وVue (Framer Motion سابقًا)"
+description_ms: "Dokumentasi Motion.dev lengkap - pustaka animasi moden untuk React, JavaScript dan Vue (dahulunya Framer Motion)"
+description_vi: "Tài liệu Motion.dev hoàn chỉnh - thư viện hoạt ảnh hiện đại cho React, JavaScript và Vue (trước đây gọi là Framer Motion)"
 author: Leonardo Balland
 tags:
   - motion

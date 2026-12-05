@@ -1,6 +1,10 @@
 ---
 name: entradex
 description: 使用 EntradeX CLI 进行 DNSE 工作流程。在以下情况下使用：(1) 通过环境变量或配置文件设置 DNSE API 凭据，(2) 读取账户、市场和订单数据，(3) 下单、修改或取消真实交易。
+description_en: "Use EntradeX CLI for the DNSE Workflow process. Used when: (1) passing environment variables or configuration files Settings DNSE API credentials, (2) reading account, market and order data, (3) placing orders, modifying or canceling real trades."
+description_ar: "استخدم EntradeX CLI لسير عمل DNSE. يُستخدم عندما: (1) إعداد بيانات اعتماد DNSE API عبر متغيرات البيئة أو ملفات التكوين، (2) قراءة بيانات الحساب والسوق والطلب، (3) وضع الأوامر، أو تعديل أو إلغاء الصفقات الحقيقية."
+description_ms: "Lakukan dagangan DNSE Aliran Kerja menggunakan EntradeX CLI. Gunakan apabila: (1) mengkonfigurasi kelayakan DNSE API melalui pemboleh ubah persekitaran atau fail konfigurasi, (2) membaca data akaun, pasaran dan pesanan, (3) membuat, mengubah atau membatalkan pesanan dagangan sebenar."
+description_vi: "Giao dịch DNSE bằng EntradeX CLI. Dùng khi: (1) cấu hình thông tin xác thực DNSE API qua biến môi trường hoặc tệp cấu hình, (2) đọc dữ liệu tài khoản, thị trường và lệnh, (3) đặt, sửa hoặc hủy giao dịch thực."
 metadata:
   openclaw:
     requires:

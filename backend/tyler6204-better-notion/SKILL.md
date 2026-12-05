@@ -1,6 +1,10 @@
 ---
 name: better-notion
 description: 概念页面、数据库和块的完整 CRUD。创建、读取、更新、删除、搜索和查询。
+description_en: "Complete CRUD for concept pages, databases and blocks. Create, read, update, delete, search and query."
+description_ar: "أكمل CRUD لصفحات المفاهيم وقواعد البيانات والكتل. إنشاء وقراءة وتحديث وحذف والبحث والاستعلام."
+description_ms: "CRUD penuh untuk halaman konsep, pangkalan data dan blok. Cipta, baca, kemas kini, padam, cari dan pertanyaan."
+description_vi: "CRUD đầy đủ cho trang khái niệm, cơ sở dữ liệu và khối. Tạo, đọc, cập nhật, xóa, tìm kiếm và truy vấn."
 metadata: {"clawdbot":{"emoji":"📝"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: menuvision
 description: 使用 Gemini Vision 和 AI 图像生成从餐厅 URL、PDF 或照片构建精美的 HTML 照片菜单
+description_en: "Build beautiful HTML photo menus from restaurant URL, PDF or photos using Gemini Vision and AI image generation"
+description_ar: "أنشئ قوائم صور HTML جميلة من المطعم URL أو PDF أو الصور باستخدام Gemini توليد الصور بالرؤية والذكاء الاصطناعي"
+description_ms: "Bina menu foto HTML yang cantik daripada URL restoran, PDF atau foto menggunakan Gemini Vision dan penjanaan imej AI"
+description_vi: "Xây dựng thực đơn ảnh HTML đẹp mắt từ URL nhà hàng, PDF hoặc ảnh bằng Gemini Vision và tạo hình ảnh AI"
 version: 1.0.0
 emoji: "🍽️"
 user-invocable: true

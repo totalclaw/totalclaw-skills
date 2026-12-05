@@ -1,6 +1,10 @@
 ---
 name: paradiz
 description: Отвечать клиентам в VK по стоимости отдыха на основе Excel-прайса. Использовать, когда нужно быстро посчитать цену по датам, количеству гостей и номеру, и выдать короткий продающий ответ для соцсети.
+description_zh: "根据 Excel 价格表在 VK 上回复客户关于度假费用的咨询。适用于需要按日期、客人数和房型快速计算价格，并为社交网络生成简短有销售力的回复时。"
+description_ar: "الرد على العملاء في VK بشأن تكلفة العطلات بناءً على قائمة أسعار Excel. يُستخدم عندما تحتاج إلى حساب السعر بسرعة حسب التواريخ وعدد الضيوف ورقم الغرفة وإخراج رد بيعي قصير لشبكة اجتماعية."
+description_ms: "Balas pelanggan di VK tentang kos percutian berdasarkan senarai harga Excel. Gunakan apabila perlu mengira harga dengan pantas mengikut tarikh, bilangan tetamu dan bilik, serta memberikan jawapan jualan ringkas untuk media sosial."
+description_vi: "Trả lời khách hàng trên VK về chi phí kỳ nghỉ dựa trên bảng giá Excel. Dùng khi cần nhanh chóng tính giá theo ngày, số khách và số phòng, rồi đưa ra câu trả lời ngắn gọn mang tính bán hàng cho mạng xã hội."
 ---
 
 # paradiz

@@ -1,6 +1,13 @@
 ---
 name: personal-finish-notifier
 description: Add a simple "Claude has finished." alert to Claude Code or other agent workflows through an OpenClaw-configured transport.
+description_zh: "通过 TotalClaw 配置的传输通道，为 Claude Code 或其他智能体工作流添加一个简单的“Claude 已完成”提醒。"
+description_ar: >-
+  أضف تنبيهًا بسيطًا "Claude has finished." إلى Claude Code أو سير عمل وكلاء آخر عبر ناقل مُهيأ في TotalClaw.
+description_ms: >-
+  Tambah isyarat mudah "Claude has finished." kepada Claude Code atau aliran kerja ejen lain melalui pengangkutan yang dikonfigurasikan TotalClaw.
+description_vi: >-
+  Thêm cảnh báo đơn giản "Claude đã xong." vào Claude Code hoặc các quy trình tác nhân khác qua kênh truyền do TotalClaw cấu hình.
 version: 0.1.4
 ---
 

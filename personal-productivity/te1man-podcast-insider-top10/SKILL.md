@@ -1,6 +1,10 @@
 ---
 name: podcast_insider_top10
 description: 来自全球主要来源的十大播客行业新闻、趋势和商业见解的专业分析摘要。
+description_en: "Professional analysis digest of the top 10 podcast industry news, trends and business insights from key global sources."
+description_ar: "ملخص التحليل الاحترافي لأفضل 10 أخبار واتجاهات ورؤى تجارية في مجال البودكاست من مصادر عالمية رئيسية."
+description_ms: "Ringkasan analisis profesional sepuluh berita industri podcast, trend dan pandangan perniagaan teratas daripada sumber utama global."
+description_vi: "Tóm tắt phân tích chuyên nghiệp về mười tin tức, xu hướng và hiểu biết kinh doanh hàng đầu của ngành podcast từ các nguồn chính toàn cầu."
 tags: podcasting, audio, media, industry, analytics
 ---
 

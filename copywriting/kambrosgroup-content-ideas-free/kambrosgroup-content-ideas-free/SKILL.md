@@ -1,6 +1,10 @@
 ---
 name: content-ideas
 description: Free content brainstorming tool. Generates blog post ideas, social media topics, and content calendar suggestions based on your niche. Use when you're stuck for content ideas or planning your editorial calendar.
+description_zh: "免费的内容头脑风暴工具。根据你的细分领域生成博客文章创意、社交媒体话题和内容日历建议。适用于缺乏内容创意或规划编辑日历的场景。"
+description_ar: "أداة مجانية لعصف المحتوى. تولّد أفكار منشورات مدونة وموضوعات لوسائل التواصل الاجتماعي واقتراحات لتقويم المحتوى بناءً على مجالك. استخدمها عندما تعلق في أفكار المحتوى أو تخطط تقويمك التحريري."
+description_ms: "Alat percambahan idea kandungan percuma. Menjana idea catatan blog, topik media sosial dan cadangan kalendar kandungan berdasarkan niche anda. Gunakan apabila anda kekurangan idea kandungan atau merancang kalendar editorial anda."
+description_vi: "Công cụ động não nội dung miễn phí. Tạo ý tưởng bài blog, chủ đề mạng xã hội và gợi ý lịch nội dung dựa trên lĩnh vực của bạn. Dùng khi bạn bí ý tưởng nội dung hoặc đang lập lịch biên tập."
 ---
 
 # Content Ideas (Free)

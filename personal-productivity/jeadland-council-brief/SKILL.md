@@ -4,6 +4,10 @@ version: 2.0.0
 description: |
   统一的 LLM 委员会技能 — 安装、查询和管理多模型共识应用程序。
   通过快速 CLI 或完整的 Web UI 从多个法学硕士获得综合答案。一项技能就能解决一切。
+description_en: "Unified LLM Council skill — install, query and manage the multi-model consensus app. Get synthesized answers from multiple LLMs via a quick CLI or the full Web UI. One skill does it all."
+description_ar: "مهارة مجلس LLM الموحّد — تثبيت تطبيق توافق متعدد النماذج والاستعلام عنه وإدارته. احصل على إجابات مُجمّعة من عدة نماذج لغوية كبيرة عبر CLI السريع أو واجهة Web UI الكاملة. مهارة واحدة تحل كل شيء."
+description_ms: "Kemahiran majlis LLM bersepadu — pasang, siasat dan urus aplikasi konsensus berbilang model. Dapatkan jawapan bersepadu daripada berbilang LLM melalui CLI pantas atau UI Web penuh. Satu Kemahiran menyelesaikan segala-galanya."
+description_vi: "Kỹ năng hội đồng LLM thống nhất — cài đặt, truy vấn và quản lý ứng dụng đồng thuận đa mô hình. Nhận câu trả lời tổng hợp từ nhiều LLM thông qua CLI nhanh hoặc Web UI đầy đủ. Một Kỹ năng giải quyết mọi thứ."
 slash_command: /council-brief
 metadata: {"category":"productivity","tags":["llm","council","llm-council","consensus","multi-model","installer","query","unified"],"repo":"https://github.com/jeadland/llm-council"}
 ---

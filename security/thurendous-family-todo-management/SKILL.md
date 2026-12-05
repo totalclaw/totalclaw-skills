@@ -1,6 +1,10 @@
 ---
 name: Family Todo Manager
 description: 通过多用户支持管理家庭待办事项列表
+description_en: "Manage your family to-do list with multi-user support"
+description_ar: "إدارة قائمة المهام العائلية الخاصة بك مع دعم متعدد المستخدمين"
+description_ms: "Urus senarai tugasan rumah melalui sokongan berbilang pengguna"
+description_vi: "Quản lý danh sách việc cần làm của gia đình thông qua hỗ trợ nhiều người dùng"
 
 ---
 

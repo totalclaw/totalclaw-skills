@@ -2,6 +2,14 @@
 name: social-content
 description: |
   当用户需要帮助为 LinkedIn、Twitter/X、Instagram、TikTok、Facebook 或其他平台创建、安排或优化社交媒体内容时。当用户提及“LinkedIn 帖子”、“Twitter 帖子”、“社交媒体”、“内容日历”、“社交日程安排”、“参与度”或“病毒式内容”时也可使用。该技能涵盖内容创建、重新利用和特定于平台的策略。
+description_en: >-
+  Use when the user needs help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms. Also use when the user mentions "LinkedIn post," "Twitter post," "social media," "content calendar," "social scheduling," "engagement," or "viral content." This skill covers content creation, repurposing, and platform-specific strategies.
+description_ar: >-
+  عندما يحتاج المستخدم إلى مساعدة في إنشاء أو جدولة أو تحسين محتوى وسائل التواصل الاجتماعي لـ LinkedIn أو Twitter/X أو Instagram أو TikTok أو Facebook أو منصات أخرى. تُستخدم أيضًا عندما يذكر المستخدم "منشور LinkedIn" أو "منشور Twitter" أو "وسائل التواصل الاجتماعي" أو "تقويم المحتوى" أو "الجدولة الاجتماعية" أو "التفاعل" أو "المحتوى الفيروسي". تغطي هذه المهارة إنشاء المحتوى وإعادة توظيفه والاستراتيجيات الخاصة بكل منصة.
+description_ms: >-
+  Apabila pengguna memerlukan bantuan untuk mencipta, menjadualkan atau mengoptimumkan kandungan media sosial untuk LinkedIn, Twitter/X, Instagram, TikTok, Facebook atau platform lain. Boleh juga digunakan apabila pengguna menyebut "siaran LinkedIn", "siaran Twitter", "media sosial", "kalendar kandungan", "jadual sosial", "penglibatan" atau "kandungan viral". Kemahiran ini merangkumi penciptaan kandungan, penggunaan semula dan strategi khusus platform.
+description_vi: >-
+  Khi người dùng cần trợ giúp tạo, lên lịch hoặc tối ưu nội dung mạng xã hội cho LinkedIn, Twitter/X, Instagram, TikTok, Facebook hoặc nền tảng khác. Cũng dùng khi người dùng nhắc đến "bài đăng LinkedIn", "bài đăng Twitter", "mạng xã hội", "lịch nội dung", "lịch đăng mạng xã hội", "tương tác" hoặc "nội dung lan truyền". Kỹ năng này bao gồm tạo nội dung, tái sử dụng và chiến lược riêng theo nền tảng.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: wiki-retriever
 description: 用于 wiki 检索器任务的 AI 代理
+description_en: "AI agent for wiki crawler tasks"
+description_ar: "وكيل الذكاء الاصطناعي لمهام زاحف wiki"
+description_ms: "Ejen AI untuk tugasan wiki retriever"
+description_vi: "AI agent cho tác vụ wiki retriever"
 
 ---
 

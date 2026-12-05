@@ -2,6 +2,10 @@
 name: "board-meeting"
 description: |
   用于战略决策的多代理董事会会议协议。进行结构化的 6 阶段审议：上下文加载、独立的最高管理层贡献（独立、无异花授粉）、批评家分析、综合、创始人审查和决策提取。当用户调用 /cs:board、召开董事会会议或希望对战略问题进行结构化的多视角高管审议时使用。
+description_en: "Multi-agent board meeting protocol for strategic decisions. Runs a structured 6-phase deliberation: context loading, independent C-suite contributions (independent, no cross-pollination), critic analysis, synthesis, founder review, and decision extraction. Use when the user invokes /cs:board, convenes a board meeting, or wants structured multi-perspective executive deliberation on a strategic question."
+description_ar: "بروتوكول اجتماع مجلس إدارة متعدد الوكلاء لاتخاذ القرارات الاستراتيجية. يجري مداولة منظمة من 6 مراحل: تحميل السياق، مساهمات مستقلة من الإدارة العليا (مستقلة، بلا تلقيح أفكار)، تحليل النقاد، التوليف، مراجعة المؤسس، واستخلاص القرار. استخدمه عندما يستدعي المستخدم /cs:board أو يعقد اجتماع مجلس إدارة أو يرغب في مداولة تنفيذية منظمة متعددة المنظورات لمسألة استراتيجية."
+description_ms: "Protokol mesyuarat lembaga pengarah berbilang ejen untuk keputusan strategik. Menjalankan perundingan berstruktur 6 fasa: pemuatan konteks, sumbangan C-suite bebas (bebas, tanpa pendebungaan silang), analisis pengkritik, sintesis, semakan pengasas dan pengekstrakan keputusan. Digunakan apabila pengguna memanggil /cs:board, mengadakan mesyuarat lembaga atau ingin perundingan eksekutif berbilang perspektif berstruktur tentang isu strategik."
+description_vi: "Giao thức họp hội đồng quản trị đa tác nhân cho quyết định chiến lược. Tiến hành thảo luận 6 giai đoạn có cấu trúc: tải ngữ cảnh, đóng góp độc lập của ban điều hành (độc lập, không thụ phấn chéo), phân tích phê bình, tổng hợp, xem xét của người sáng lập và trích xuất quyết định. Dùng khi người dùng gọi /cs:board, triệu tập họp hội đồng quản trị hoặc muốn thảo luận đa góc nhìn có cấu trúc của ban điều hành về vấn đề chiến lược."
 license: MIT
 metadata:
   version: 1.0.0

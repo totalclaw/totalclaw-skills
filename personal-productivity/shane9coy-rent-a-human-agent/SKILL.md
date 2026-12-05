@@ -2,6 +2,10 @@
 name: rent
 triggers: "hire a human, rent a human, delegate to human, find a freelancer, post a bounty, hire someone, human assistant, errands, rentahuman, bounty"
 description: 通过 RentAHuman.ai 将任务委托给真人 - 搜索技能、发布赏金、管理对话以及运行人工智能评分的机会扫描。
+description_en: "Delegate tasks to real people with RentAHuman.ai - search for Skill, post bounties, manage Chat, and run AI-scored opportunity scans."
+description_ar: "تفويض المهام إلى أشخاص حقيقيين باستخدام RentAHuman.ai - ابحث عن مهارة، وانشر المكافآت، وقم بإدارة المحادثة، وقم بإجراء عمليات فحص الفرص المسجلة بواسطة الذكاء الاصطناعي."
+description_ms: "Delegasikan tugas kepada manusia melalui RentAHuman.ai - cari Kemahiran, siarkan bounty, urus Sembang dan jalankan imbasan peluang penilaian AI."
+description_vi: "Ủy thác nhiệm vụ cho người thật qua RentAHuman.ai - tìm kiếm Kỹ năng, đăng tiền thưởng, quản lý Trò chuyện và chạy quét cơ hội chấm điểm AI."
 
 ---
 

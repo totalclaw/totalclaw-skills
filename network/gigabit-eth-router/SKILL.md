@@ -6,6 +6,13 @@ description: |
   (3) 考虑到成本效率，(4) 当前的模型对于这项任务来说感觉有点大材小用。
   触发器：“模型路由”、“成本优化”、“哪个模型”、“太贵”、“生成代理”、
   “廉价型号”、“昂贵型号”、“1 级”、“2 级”、“3 级”。
+description_en: >-
+  Optimize the cost of AI agent operations by routing tasks to the appropriate model based on complexity. Use this skill when: (1) deciding which model to use for a task, (2) spawning sub-agents, (3) considering cost efficiency, (4) the current model feels like overkill for the task. Triggers: "model routing", "cost optimization", "which model", "too expensive", "spawn agent", "cheap model", "expensive model", "tier 1", "tier 2", "tier 3".
+description_ar: "تحسين تكلفة عمليات وكيل الذكاء الاصطناعي عبر توجيه المهام إلى النموذج المناسب حسب التعقيد. استخدم هذه المهارة في الحالات التالية: (1) تحديد النموذج المستخدم للمهمة، (2) توليد وكلاء فرعيين، (3) مراعاة كفاءة التكلفة، (4) عندما يبدو النموذج الحالي أكبر من اللازم لهذه المهمة. شروط التفعيل: «توجيه النموذج»، «تحسين التكلفة»، «أي نموذج»، «مكلف جدًا»، «توليد وكيل»، «نموذج رخيص»، «نموذج مكلف»، «المستوى 1»، «المستوى 2»، «المستوى 3»."
+description_ms: >-
+  Optimumkan kos operasi ejen AI dengan menghalakan tugas kepada model yang sesuai berdasarkan kerumitan. Gunakan Kemahiran ini apabila: (1) menentukan model untuk sesuatu tugas, (2) menjana sub-ejen, (3) mengambil kira kecekapan kos, (4) model semasa terasa terlalu besar untuk tugas ini. Pencetus: "penghalaan model", "pengoptimuman kos", "model mana", "terlalu mahal", "jana ejen", "model murah", "model mahal", "tahap 1", "tahap 2", "tahap 3".
+description_vi: >-
+  Tối ưu hóa chi phí vận hành AI agent bằng cách định tuyến tác vụ đến mô hình phù hợp dựa trên độ phức tạp. Sử dụng Kỹ năng này khi: (1) quyết định dùng mô hình nào cho tác vụ, (2) tạo tác nhân con, (3) xét đến hiệu quả chi phí, (4) mô hình hiện tại có vẻ hơi quá mức cho tác vụ này. Từ kích hoạt: "định tuyến mô hình", "tối ưu chi phí", "mô hình nào", "quá đắt", "tạo tác nhân", "mô hình rẻ", "mô hình đắt", "cấp 1", "cấp 2", "cấp 3".
 
 ---
 

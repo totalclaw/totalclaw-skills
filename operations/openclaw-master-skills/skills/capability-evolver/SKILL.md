@@ -1,6 +1,10 @@
 ---
 name: capability-evolver
 description: A self-evolution engine for AI agents. Analyzes runtime history to identify improvements and applies protocol-constrained evolution.
+description_zh: "AI 智能体的自我进化引擎。分析运行时历史以识别改进点，并应用受协议约束的进化。"
+description_ar: "محرك تطور ذاتي لوكلاء الذكاء الاصطناعي. يحلل سجل التشغيل لتحديد التحسينات ويطبق تطورًا مقيّدًا بالبروتوكول."
+description_ms: "Enjin evolusi kendiri untuk ejen AI. Menganalisis sejarah masa jalan untuk mengenal pasti penambahbaikan dan menggunakan evolusi terbatas protokol."
+description_vi: "Công cụ tự tiến hóa cho AI agent. Phân tích lịch sử thời gian chạy để xác định cải tiến và áp dụng tiến hóa ràng buộc bởi giao thức."
 tags: [meta, ai, self-improvement, core]
 ---
 

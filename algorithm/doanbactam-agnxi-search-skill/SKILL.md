@@ -1,6 +1,10 @@
 ---
 name: agnxi-search
 description: Agnxi.com 的官方搜索实用程序 - AI 代理工具、MCP 服务器和技能的首要目录。
+description_en: "Official search utility for Agnxi.com - premier directory for AI agent tools, MCP servers and Skill."
+description_ar: "أداة البحث الرسمية لـ Agnxi.com - الدليل الرئيسي لأدوات وكيل الذكاء الاصطناعي، وخوادم MCP ومهارة."
+description_ms: "Utiliti carian rasmi Agnxi.com - direktori utama alat ejen AI, pelayan MCP dan Kemahiran."
+description_vi: "Tiện ích tìm kiếm chính thức của Agnxi.com - công cụ tác nhân AI, danh mục hàng đầu cho máy chủ MCP và Kỹ năng."
 author: Agnxi
 version: 1.1.0
 tags: [search, tools, mcp, skills, directory, discovery]

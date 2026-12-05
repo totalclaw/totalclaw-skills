@@ -1,6 +1,10 @@
 ---
 name: cc-godmode
 description: 自编排多代理开发工作流程。你说做什么，人工智能决定如何做。
+description_en: "Self-orchestrated multi-agent development Workflow process. What you say you do, artificial intelligence decides how to do it."
+description_ar: "سير عمل تطوير متعدد الوكلاء ذاتي التنسيق. أنت تقول ما يجب فعله، والذكاء الاصطناعي هو الذي يقرر كيفية القيام به."
+description_ms: "Aliran pembangunan multi-ejen yang diatur sendiri. Anda katakan apa yang perlu dilakukan, AI menentukan cara melakukannya."
+description_vi: "Quy trình phát triển đa tác nhân tự điều phối Quy trình. Bạn nói làm gì, AI quyết định làm thế nào."
 metadata:
   clawdbot:
     emoji: "🚀"

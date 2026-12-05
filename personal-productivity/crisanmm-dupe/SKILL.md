@@ -1,6 +1,10 @@
 ---
 name: dupe
 description: 使用 dupe.com API 来查找与用户提供的输入 URL 中找到的产品类似的产品。
+description_en: "Use dupe.com API to find products similar to those found in the user-supplied input URL."
+description_ar: "استخدم dupe.com API للعثور على منتجات مشابهة لتلك الموجودة في الإدخال المقدم من المستخدم URL."
+description_ms: "Gunakan dupe.com API untuk mencari produk serupa dengan produk yang ditemui dalam input URL yang diberikan pengguna."
+description_vi: "Sử dụng dupe.com API để tìm các sản phẩm tương tự với sản phẩm được tìm thấy trong đầu vào URL do người dùng cung cấp."
 compatibility: Requires curl, access to the internet.
 metadata:
   author: dupe.com

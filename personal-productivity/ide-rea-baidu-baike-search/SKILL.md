@@ -1,6 +1,14 @@
 ---
 name: baidu-baike-search
 description: 百度百科组件是一款旨在查询各种名词的权威百科解释的知识服务工具。其核心功能是给定用户提供的特定“名词”（物体、人、地点、概念、事件等），返回来自百度百科的标准化、详细的词条解释。
+description_en: >-
+  Baidu Encyclopedia component is a knowledge service tool designed to query authoritative encyclopedia explanations of various terms. Its core function is to return a standardized and detailed entry explanation from Baidu Encyclopedia given a specific "noun" (object, person, place, concept, event, etc.) provided by the user.
+description_ar: >-
+  يعد مكون Baidu Encyclopedia أداة خدمة معرفية مصممة للاستعلام عن تفسيرات الموسوعة الموثوقة لمختلف المصطلحات. وتتمثل وظيفتها الأساسية في إرجاع شرح إدخال موحد ومفصل من Baidu Encyclopedia مع إعطاء "اسم" محدد (كائن، شخص، مكان، مفهوم، حدث، وما إلى ذلك) يقدمه المستخدم.
+description_ms: >-
+  Komponen Baidu Baike ialah alat perkhidmatan pengetahuan yang bertujuan untuk mencari penjelasan ensiklopedia berwibawa bagi pelbagai istilah. Fungsi terasnya ialah diberikan "istilah" tertentu yang disediakan oleh pengguna (objek, orang, tempat, konsep, peristiwa, dsb.), ia mengembalikan penjelasan entri yang standard dan terperinci daripada Baidu Baike.
+description_vi: >-
+  Thành phần Baidu Bách khoa là công cụ dịch vụ tri thức nhằm tra cứu giải thích bách khoa có thẩm quyền cho các danh từ khác nhau. Chức năng cốt lõi của nó là với một "danh từ" cụ thể do người dùng cung cấp (vật thể, người, địa điểm, khái niệm, sự kiện, v.v.), trả về giải thích mục từ chuẩn hóa, chi tiết từ Baidu Bách khoa.
 homepage: https://baike.baidu.com/
 metadata: { "openclaw": { "emoji": "📖", "requires": { "bins": ["curl"] ,"env":["BAIDU_API_KEY"]},"primaryEnv":"BAIDU_API_KEY" } }
 ---

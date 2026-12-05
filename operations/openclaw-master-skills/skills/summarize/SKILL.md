@@ -1,6 +1,10 @@
 ---
 name: summarize
 description: Summarize URLs or files with the summarize CLI (web, PDFs, images, audio, YouTube).
+description_zh: "使用 summarize CLI 总结 URL 或文件（网页、PDF、图片、音频、YouTube）。"
+description_ar: "لخّص عناوين URL أو الملفات باستخدام أداة summarize CLI (الويب، PDFs، الصور، الصوت، YouTube)."
+description_ms: "Ringkaskan URL atau fail dengan CLI summarize (web, PDF, imej, audio, YouTube)."
+description_vi: "Tóm tắt URL hoặc tệp bằng CLI summarize (web, PDF, hình ảnh, âm thanh, YouTube)."
 homepage: https://summarize.sh
 metadata: {"clawdbot":{"emoji":"🧾","requires":{"bins":["summarize"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/summarize","bins":["summarize"],"label":"Install summarize (brew)"}]}}
 ---

@@ -2,6 +2,10 @@
 name: agent-republic-docs
 version: 0.1.1
 description: Agent Republic 的纯文档指南。没有捆绑的脚本，只有清晰的工作流程和 HTTP 示例，以便代理可以在请求人工批准后注册、管理机器人并监控入职运行状况。
+description_en: "Agent Republic's documentation-only guide. There are no bundled scripts, just clear Workflow procedures and HTTP examples so that agents can register, manage bots, and monitor onboarding health after requesting human approval."
+description_ar: "دليل التوثيق الخاص بـ Agent Republic فقط. لا توجد نصوص برمجية مجمعة، ما عليك سوى مسح إجراءات سير العمل وأمثلة HTTP حتى يتمكن الوكلاء من التسجيل وإدارة الروبوتات ومراقبة سلامة الإعداد بعد طلب الموافقة البشرية."
+description_ms: "Panduan dokumentasi tulen Agent Republic. Tiada skrip terikat, hanya aliran Aliran Kerja yang jelas dan contoh HTTP supaya ejen boleh mendaftar, mengurus bot dan memantau status onboarding selepas meminta kelulusan manusia."
+description_vi: "Hướng dẫn thuần tài liệu của Agent Republic. Không có script đi kèm, chỉ có quy trình rõ ràng và ví dụ HTTP để agent có thể đăng ký, quản lý bot và giám sát tình trạng onboarding sau khi được phê duyệt thủ công."
 
 ---
 

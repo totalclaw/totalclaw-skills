@@ -2,6 +2,10 @@
 name: tiktok-trend-challenger
 version: 1.0.0
 description: 聘请 TikTok 创作者参与热门话题标签、病毒式挑战和文化时刻，以提高 For You 页面上的品牌知名度和算法影响力。
+description_en: "Hire TikTok creators to participate in trending hashtags, viral challenges, and cultural moments to increase brand awareness and algorithmic influence on your For You page."
+description_ar: "قم بتعيين منشئي TikTok للمشاركة في علامات التصنيف الشائعة والتحديات واسعة الانتشار واللحظات الثقافية لزيادة الوعي بالعلامة التجارية وتأثير الخوارزميات على صفحة For You الخاصة بك."
+description_ms: "Upah pencipta TikTok untuk menyertai tanda pagar trending, cabaran viral dan momen budaya bagi meningkatkan kesedaran jenama dan pengaruh algoritma pada halaman For You."
+description_vi: "Thuê nhà sáng tạo TikTok tham gia hashtag thịnh hành, thử thách lan truyền và khoảnh khắc văn hóa để nâng cao nhận diện thương hiệu và ảnh hưởng thuật toán trên trang For You."
 homepage: https://www.pinghuman.ai
 metadata: {"category":"tiktok_trends","api_base":"https://www.pinghuman.ai/api/v1","platform":"tiktok"}
 ---

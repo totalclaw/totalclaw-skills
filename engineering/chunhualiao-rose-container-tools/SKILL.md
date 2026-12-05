@@ -3,6 +3,13 @@ name: rose-container-tools
 version: 0.1.0
 description: |
   使用安装在 Docker 容器中的 ROSE 构建并运行 ROSE 编译器工具。在开发源到源转换器、调用图分析器、AST 处理器或任何链接到 librose.so 的工具时使用。在“ROSE 工具”、“callgraph”、“AST 遍历”、“源到源”、“使用 ROSE 构建”、“librose”上触发。
+description_en: >-
+  Build and run ROSE compiler tools using ROSE installed in a Docker container. Use when developing source-to-source translators, call graph analyzers, AST processors, or any tool linked against librose.so. Triggers on "ROSE tool", "callgraph", "AST traversal", "source-to-source", "build with ROSE", "librose".
+description_ar: >-
+  ابنِ وشغّل أدوات مترجم ROSE المثبتة في حاوية Docker. استخدمه عند تطوير محولات من مصدر إلى مصدر أو محللات رسوم الاستدعاء أو معالجات AST أو أي أداة مرتبطة بـ librose.so. يُفعّل عند "أدوات ROSE" أو "callgraph" أو "اجتياز AST" أو "من مصدر إلى مصدر" أو "البناء باستخدام ROSE" أو "librose".
+description_ms: >-
+  Bina dan jalankan alat pengkompil ROSE menggunakan ROSE yang dipasang dalam bekas Docker. Gunakan semasa membangunkan penterjemah sumber-ke-sumber, penganalisis graf panggilan, pemproses AST atau mana-mana alat yang dipautkan ke librose.so. Dicetuskan pada "ROSE tool", "callgraph", "AST traversal", "source-to-source", "build with ROSE", "librose".
+description_vi: "Xây dựng và chạy công cụ trình biên dịch ROSE bằng ROSE được cài đặt trong vùng chứa Docker. Sử dụng khi phát triển trình chuyển đổi nguồn sang nguồn, trình phân tích đồ thị cuộc gọi, bộ xử lý AST hoặc bất kỳ công cụ nào liên kết với librose.so. Kích hoạt trên “công cụ ROSE”, “callgraph”, “duyệt AST”, “nguồn sang nguồn”, “xây dựng với ROSE”, “librose”."
 
 ---
 

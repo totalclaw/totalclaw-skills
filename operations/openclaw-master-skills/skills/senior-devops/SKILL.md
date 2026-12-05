@@ -1,6 +1,10 @@
 ---
 name: "senior-devops"
 description: Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud platforms (AWS, GCP, Azure). Includes pipeline setup, infrastructure as code, deployment automation, and monitoring. Use when setting up pipelines, deploying applications, managing infrastructure, implementing monitoring, or optimizing deployment processes.
+description_zh: "全面的 DevOps 技能，涵盖 CI/CD、基础设施自动化、容器化和云平台（AWS、GCP、Azure）。包含流水线搭建、基础设施即代码、部署自动化和监控。适用于搭建流水线、部署应用、管理基础设施、实施监控或优化部署流程。"
+description_ar: "مهارة DevOps شاملة لـ CI/CD، وأتمتة البنية التحتية، والحاويات، والمنصات السحابية (AWS، GCP، Azure). تشمل إعداد خطوط الأنابيب، والبنية التحتية ككود، وأتمتة النشر، والمراقبة. استخدمها عند إعداد خطوط الأنابيب، أو نشر التطبيقات، أو إدارة البنية التحتية، أو تنفيذ المراقبة، أو تحسين عمليات النشر."
+description_ms: "Kemahiran DevOps menyeluruh untuk CI/CD, automasi infrastruktur, pengkontenaan, dan platform awan (AWS, GCP, Azure). Termasuk penyediaan saluran, infrastruktur sebagai kod, automasi penggunaan, dan pemantauan. Gunakan semasa menyediakan saluran, menggunakan aplikasi, mengurus infrastruktur, melaksanakan pemantauan, atau mengoptimumkan proses penggunaan."
+description_vi: "Kỹ năng DevOps toàn diện cho CI/CD, tự động hóa hạ tầng, container hóa và nền tảng đám mây (AWS, GCP, Azure). Gồm thiết lập pipeline, hạ tầng dưới dạng mã, tự động hóa triển khai và giám sát. Dùng khi thiết lập pipeline, triển khai ứng dụng, quản lý hạ tầng, triển khai giám sát hoặc tối ưu quy trình triển khai."
 ---
 
 # Senior Devops

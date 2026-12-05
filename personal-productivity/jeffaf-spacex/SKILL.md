@@ -2,6 +2,10 @@
 name: spacex
 version: 1.0.0
 description: CLI 供 AI 代理为人类查找 SpaceX 发射和火箭。无需授权。
+description_en: "CLI for AI agents to find SpaceX launches and rockets for humans. No authorization required."
+description_ar: "CLI لعملاء الذكاء الاصطناعي للعثور على عمليات إطلاق SpaceX وصواريخ البشر. لا يوجد إذن مطلوب."
+description_ms: "CLI untuk ejen AI mencari pelancaran dan roket SpaceX untuk manusia. Tiada kebenaran diperlukan."
+description_vi: "CLI cho AI agent tìm kiếm thông tin phóng tên lửa và tên lửa SpaceX cho con người. Không cần ủy quyền."
 homepage: https://github.com/r-spacex/SpaceX-API
 metadata:
   openclaw:

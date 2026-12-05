@@ -1,6 +1,10 @@
 ---
 name: capacities
 description: 管理容量注释、每日条目和网络链接。
+description_en: "Manage capacity notes, daily entries and web links."
+description_ar: "إدارة ملاحظات القدرات والإدخالات اليومية وروابط الويب."
+description_ms: "Mengurus anotasi kapasiti, entri harian dan pautan rangkaian."
+description_vi: "Quản lý chú thích dung lượng, mục hàng ngày và liên kết mạng."
 metadata:
   {
     "openclaw":

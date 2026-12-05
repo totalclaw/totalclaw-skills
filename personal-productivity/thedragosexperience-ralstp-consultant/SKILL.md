@@ -1,6 +1,10 @@
 ---
 name: ralstp-consultant
 description: 使用 RALSTP（递归代理和地标战略战术规划）分析问题。基于 Dorian Buksz (RALSTP) 的博士论文。识别代理、计算难度并建议分解。
+description_en: "Analyze the problem using RALSTP (Recursive Agents and Landmark Strategic Tactical Planning). Based on the PhD thesis of Dorian Buksz (RALSTP). Identify agents, calculate difficulty, and suggest decompositions."
+description_ar: "قم بتحليل المشكلة باستخدام RALSTP (الوكلاء المتكررون والتخطيط التكتيكي الاستراتيجي التاريخي). بناءً على أطروحة الدكتوراه لدوريان بوكس ​​(RALSTP). تحديد العوامل، وحساب الصعوبة، واقتراح التحليلات."
+description_ms: "Analisis masalah menggunakan RALSTP (Perancangan Strategik dan Taktikal Rekursif Ejen dan Mercu Tanda). Berdasarkan tesis PhD Dorian Buksz (RALSTP). Kenal pasti ejen, kira kesukaran dan cadangkan penguraian."
+description_vi: "Phân tích vấn đề bằng RALSTP (Lập kế hoạch chiến lược-chiến thuật đệ quy cho tác nhân và mốc). Dựa trên luận án tiến sĩ của Dorian Buksz (RALSTP). Xác định tác nhân, tính độ khó và đề xuất phân rã."
 
 ---
 

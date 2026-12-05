@@ -5,6 +5,10 @@ description: >
   Generate HK stock market morning report (股市晨報) for bank trading desks.
   Triggers: "生成晨报","股市晨报","今日股市","港股晨報"
   推送：微信個人 + 飛書群 | 數據：騰訊財經+stcn.com+格隆匯+實時搜索
+description_en: "Hk Stock Morning Report skill for structured, reliable execution of this type of task."
+description_ar: "مهارة Hk Stock Morning Report تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Hk Stock Morning Report untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Kỹ năng Báo cáo Buổi sáng Cổ phiếu Hk để thực hiện có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 ---
 
 # 股市晨報 Skill（v1.3.9）

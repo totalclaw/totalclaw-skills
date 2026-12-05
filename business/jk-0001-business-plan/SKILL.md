@@ -2,6 +2,14 @@
 name: business-plan
 description: |
   为个体企业家撰写、构建和更新商业计划。在从头开始创建计划、在枢纽或新阶段后更新现有计划、或准备与投资者、合作伙伴共享的计划，甚至只是为了阐明自己的策略时使用。涵盖执行摘要、市场分析、竞争定位、收入模式、运营计划、财务预测和风险评估——所有内容均适合单人业务。触发“编写商业计划”、“商业计划”、“创建我的计划”、“商业计划模板”、“更新我的商业计划”、“我的业务计划”、“投资者推销计划”。
+description_en: >-
+  Write, structure, and update business plans for solopreneurs. Use when creating a plan from scratch, updating an existing plan after a pivot or new phase, or preparing a plan to share with investors, partners, or even just to clarify your own strategy. Covers executive summary, market analysis, competitive positioning, revenue model, operations plan, financial projections, and risk assessment — all tailored to a one-person business. Triggers: "write a business plan", "business plan", "create my plan", "business plan template", "update my business plan", "my business plan", "investor pitch plan".
+description_ar: >-
+  كتابة خطة عمل لأعمال رائد الأعمال الفردي وهيكلتها وتحديثها. يُستخدم عند إنشاء خطة من الصفر، أو تحديث خطة قائمة بعد تحوّل أو مرحلة جديدة، أو إعداد خطة للمشاركة مع المستثمرين أو الشركاء، أو حتى لتوضيح استراتيجيتك. يغطي الملخص التنفيذي وتحليل السوق والتموضع التنافسي ونموذج الإيرادات وخطة العمليات والتوقعات المالية وتقييم المخاطر - كل ذلك مناسب لعمل فردي. التفعيل: "كتابة خطة عمل"، "خطة عمل"، "إنشاء خطتي"، "قالب خطة عمل"، "تحديث خطة عملي"، "خطة عملي"، "خطة عرض للمستثمرين".
+description_ms: >-
+  Tulis, bina dan kemas kini pelan perniagaan untuk usahawan individu. Gunakan semasa mencipta pelan dari awal, mengemas kini pelan sedia ada selepas pivot atau fasa baharu, atau menyediakan pelan untuk dikongsi dengan pelabur, rakan kongsi, malah sekadar untuk menjelaskan strategi sendiri. Merangkumi ringkasan eksekutif, analisis pasaran, kedudukan kompetitif, model hasil, pelan operasi, unjuran kewangan dan penilaian risiko—semuanya sesuai untuk perniagaan satu orang. Cetusan "tulis pelan perniagaan", "pelan perniagaan", "cipta pelan saya", "templat pelan perniagaan", "kemas kini pelan perniagaan saya", "pelan perniagaan saya", "pelan pembentangan pelabur".
+description_vi: >-
+  Viết, cấu trúc và cập nhật kế hoạch kinh doanh cho doanh nhân cá nhân. Sử dụng khi tạo kế hoạch từ đầu, cập nhật kế hoạch hiện có sau khi chuyển hướng hoặc giai đoạn mới, hoặc chuẩn bị kế hoạch để chia sẻ với nhà đầu tư, đối tác, thậm chí chỉ để làm rõ chiến lược của chính mình. Bao gồm tóm tắt điều hành, phân tích thị trường, định vị cạnh tranh, mô hình doanh thu, kế hoạch vận hành, dự báo tài chính và đánh giá rủi ro — tất cả phù hợp với doanh nghiệp một người. Kích hoạt "viết kế hoạch kinh doanh", "kế hoạch kinh doanh", "tạo kế hoạch của tôi", "mẫu kế hoạch kinh doanh", "cập nhật kế hoạch kinh doanh của tôi", "kế hoạch kinh doanh của tôi", "kế hoạch chào nhà đầu tư".
 
 ---
 

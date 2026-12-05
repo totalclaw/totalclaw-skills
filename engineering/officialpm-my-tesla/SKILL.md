@@ -2,6 +2,10 @@
 name: my-tesla
 description: |
   使用 teslapy（身份验证、列出汽车、状态、锁定/解锁、气候、充电、位置和附加功能）通过 Tesla Owner API 从 macOS 控制 Tesla 车辆。当您想要检查汽车状态或运行安全远程命令时使用。专为 Parth Maniar (@officialpm) 设计，具有仅限本地的身份验证缓存、用于破坏性操作的确认门以及适合聊天的状态输出。
+description_en: "Control Tesla vehicles from macOS via the Tesla Owner API using teslapy (authentication, list cars, status, lock/unlock, climate, charging, location, and additional features). Use when you want to check car status or run safe remote commands. Designed for Parth Maniar (@officialpm), with local-only auth caching, confirmation gates for destructive operations, and chat-friendly status output."
+description_ar: "تحكم في مركبات Tesla من macOS باستخدام teslapy (المصادقة، سرد السيارات، الحالة، القفل/الفتح، التكييف، الشحن، الموقع والميزات الإضافية) عبر Tesla Owner API. استخدمه عندما تريد فحص حالة السيارة أو تشغيل أوامر عن بُعد آمنة. مصمم لـ Parth Maniar (@officialpm)، مع ذاكرة مؤقتة للمصادقة محلية فقط، وبوابة تأكيد للعمليات التدميرية، ومخرجات حالة مناسبة للمحادثة."
+description_ms: "Kawal kenderaan Tesla dari macOS melalui Tesla Owner API menggunakan teslapy (pengesahan, senarai kereta, status, kunci/buka kunci, iklim, pengecasan, lokasi dan ciri tambahan). Gunakan apabila anda ingin menyemak status kereta atau menjalankan arahan jauh yang selamat. Direka untuk Parth Maniar (@officialpm), dengan cache pengesahan setempat sahaja, pintu pengesahan untuk operasi merosakkan dan output status mesra sembang."
+description_vi: "Điều khiển xe Tesla từ macOS bằng Tesla Owner API qua teslapy (xác thực, liệt kê xe, trạng thái, khóa/mở khóa, điều hòa, sạc, vị trí và các tính năng bổ sung). Dùng khi bạn muốn kiểm tra trạng thái xe hoặc chạy lệnh từ xa an toàn. Thiết kế cho Parth Maniar (@officialpm), với bộ nhớ đệm xác thực chỉ cục bộ, cổng xác nhận cho thao tác phá hủy và đầu ra trạng thái thân thiện với chat."
 
 ---
 

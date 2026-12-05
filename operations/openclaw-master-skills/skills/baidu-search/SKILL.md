@@ -1,6 +1,10 @@
 ---
 name: baidu-search
 description: Search the web using Baidu AI Search Engine (BDSE). Use for live information, documentation, or research topics.
+description_zh: "使用百度 AI 搜索引擎（BDSE）搜索网络。用于获取实时信息、文档或研究主题。"
+description_ar: "البحث في الويب باستخدام محرك بحث Baidu AI (BDSE). استخدمه للمعلومات الحية أو التوثيق أو مواضيع البحث."
+description_ms: "Cari di web menggunakan Baidu AI Search Engine (BDSE). Guna untuk maklumat langsung, dokumentasi atau topik penyelidikan."
+description_vi: "Tìm kiếm web bằng Công cụ Tìm kiếm AI của Baidu (BDSE). Dùng cho thông tin trực tiếp, tài liệu hoặc chủ đề nghiên cứu."
 metadata: { "openclaw": { "emoji": "🔍︎",  "requires": { "bins": ["python3"], "env":["BAIDU_API_KEY"]},"primaryEnv":"BAIDU_API_KEY" } }
 ---
 

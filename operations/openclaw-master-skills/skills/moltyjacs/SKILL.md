@@ -1,6 +1,10 @@
 ---
 name: moltyjacs
 description: Cryptographic document signing/verification plus HAI platform integration (attestation, username lifecycle, mailbox workflows, key registry, and benchmark orchestration) with JACS
+description_zh: "使用 JACS 进行加密文档签名/验证，并集成 HAI 平台（认证、用户名生命周期、邮箱工作流、密钥注册表和基准编排）"
+description_ar: "توقيع المستندات والتحقق منها تشفيريًا مع تكامل منصة HAI (التصديق ودورة حياة اسم المستخدم وسير عمل صندوق البريد وسجل المفاتيح وتنسيق المعايير) باستخدام JACS"
+description_ms: "Penandatanganan/pengesahan dokumen kriptografi serta integrasi platform HAI (atestasi, kitaran hayat nama pengguna, aliran kerja peti mel, pendaftaran kunci dan orkestrasi penanda aras) dengan JACS"
+description_vi: "Ký/xác minh tài liệu bằng mật mã cùng tích hợp nền tảng HAI (chứng thực, vòng đời tên người dùng, quy trình hộp thư, sổ đăng ký khóa và điều phối đánh giá chuẩn) với JACS"
 user-invocable: true
 metadata: {"openclaw":{"requires":{"config":["plugins.entries.moltyjacs.enabled"]}}}
 ---

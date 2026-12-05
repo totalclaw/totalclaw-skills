@@ -1,6 +1,10 @@
 ---
 name: credence
 description: 在安装之前，根据 Credence 信任注册表检查任何 MCP 服务器或 AI 工具。按 0-100 分范围对安全性、来源和行为风险进行评分。
+description_en: "Check any MCP server or AI tool against the Credence trust registry before installation. Score security, source, and behavioral risks on a scale of 0-100."
+description_ar: "تحقق من أي خادم MCP أو أداة AI مقابل سجل ثقة Credence قبل التثبيت. سجل المخاطر الأمنية والمصدرية والسلوكية على مقياس من 0 إلى 100."
+description_ms: "Sebelum pemasangan, semak mana-mana pelayan MCP atau alat AI berdasarkan daftar kepercayaan Credence. Nilai keselamatan, sumber dan risiko tingkah laku pada skala 0-100."
+description_vi: "Trước khi cài đặt, kiểm tra bất kỳ máy chủ MCP hoặc công cụ AI nào theo sổ đăng ký tin cậy Credence. Chấm điểm rủi ro bảo mật, nguồn gốc và hành vi theo thang 0-100."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🛡️", "requires": {"bins": ["curl"]}, "os": ["darwin", "linux", "win32"], "tags": ["security", "trust", "mcp"]}}
 ---

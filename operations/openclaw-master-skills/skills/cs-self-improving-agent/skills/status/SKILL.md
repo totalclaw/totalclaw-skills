@@ -1,6 +1,10 @@
 ---
 name: "status"
 description: "Memory health dashboard showing line counts, topic files, capacity, stale entries, and recommendations."
+description_zh: "记忆健康仪表盘，显示行数、主题文件、容量、过时条目和建议。"
+description_ar: "لوحة صحة الذاكرة تعرض أعداد الأسطر، وملفات المواضيع، والسعة، والمدخلات القديمة، والتوصيات."
+description_ms: "Papan pemuka kesihatan memori yang menunjukkan kiraan baris, fail topik, kapasiti, entri lapuk, dan cadangan."
+description_vi: "Bảng điều khiển sức khỏe bộ nhớ hiển thị số dòng, tệp chủ đề, dung lượng, mục lỗi thời và khuyến nghị."
 command: /si:status
 ---
 

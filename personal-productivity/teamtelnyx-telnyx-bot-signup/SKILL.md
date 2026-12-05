@@ -1,6 +1,10 @@
 ---
 name: telnyx-bot-signup
 description: 通过工作证明挑战自动注册 Telnyx 机器人帐户
+description_en: "Automatically register a Telnyx bot account with a proof-of-work challenge"
+description_ar: "قم بتسجيل حساب Telnyx bot تلقائيًا من خلال تحدي إثبات العمل"
+description_ms: "Daftar akaun bot Telnyx secara automatik melalui cabaran proof-of-work"
+description_vi: "Tự động đăng ký tài khoản bot Telnyx thông qua thử thách bằng chứng công việc"
 metadata: {"openclaw":{"emoji":"🤖","requires":{"bins":["python3","curl"],"env":[]},"primaryEnv":"TELNYX_API_KEY"}}
 ---
 

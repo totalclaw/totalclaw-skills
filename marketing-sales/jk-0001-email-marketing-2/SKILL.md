@@ -2,6 +2,14 @@
 name: email-marketing
 description: |
   为个体企业家企业建立并执行电子邮件营销活动。在构建电子邮件列表、编写电子邮件序列（欢迎、培育、销售）、设计广播活动、提高打开率和点击率或设置电子邮件自动化时使用。涵盖列表构建、细分、电子邮件文案、序列设计、送达率和指标。触发“电子邮件营销”、“电子邮件营销活动”、“电子邮件序列”、“电子邮件列表”、“时事通讯”、“电子邮件自动化”、“提高电子邮件打开率”、“培育电子邮件”、“欢迎电子邮件”。
+description_en: >-
+  Set up and execute email marketing campaigns for solopreneur businesses. Use when building an email list, writing email sequences (welcome, nurture, sales), designing broadcast campaigns, improving open and click rates, or setting up email automation. Covers list building, segmentation, email copywriting, sequence design, deliverability, and metrics. Triggers: "email marketing", "email campaign", "email sequence", "email list", "newsletter", "email automation", "improve email open rates", "nurture emails", "welcome email".
+description_ar: >-
+  إنشاء وتنفيذ حملات تسويق بالبريد الإلكتروني لأعمال رائد الأعمال الفردي. يُستخدم عند بناء قائمة بريدية، أو كتابة تسلسلات بريد إلكتروني (ترحيب، رعاية، بيع)، أو تصميم حملات بث، أو تحسين معدلات الفتح والنقر، أو إعداد أتمتة البريد الإلكتروني. يغطي بناء القوائم والتقسيم وكتابة نصوص البريد وتسلسلات التصميم وقابلية التسليم والمقاييس. التفعيل: "التسويق بالبريد الإلكتروني"، "حملة تسويق بالبريد الإلكتروني"، "تسلسل بريد إلكتروني"، "قائمة بريدية"، "نشرة إخبارية"، "أتمتة البريد الإلكتروني"، "تحسين معدل فتح البريد"، "بريد رعاية"، "بريد ترحيب".
+description_ms: >-
+  Bina dan laksanakan kempen pemasaran e-mel untuk perniagaan usahawan individu. Gunakan semasa membina senarai e-mel, menulis urutan e-mel (selamat datang, pemupukan, jualan), mereka bentuk kempen siaran, meningkatkan kadar buka dan klik, atau Tetapan automasi e-mel. Merangkumi pembinaan senarai, segmentasi, penulisan e-mel, reka bentuk urutan, kebolehhantaran dan metrik. Cetusan "pemasaran e-mel", "kempen pemasaran e-mel", "urutan e-mel", "senarai e-mel", "surat berita", "automasi e-mel", "meningkatkan kadar buka e-mel", "e-mel pemupukan", "e-mel selamat datang".
+description_vi: >-
+  Thiết lập và thực hiện các chiến dịch tiếp thị qua email cho doanh nghiệp doanh nhân cá nhân. Sử dụng khi xây dựng danh sách email, viết chuỗi email (chào mừng, nuôi dưỡng, bán hàng), thiết kế chiến dịch phát sóng, tăng tỷ lệ mở và nhấp hoặc Cài đặt tự động hóa email. Bao gồm xây dựng danh sách, phân khúc, nội dung email, thiết kế chuỗi, khả năng gửi và số liệu. Kích hoạt "tiếp thị qua email", "chiến dịch tiếp thị qua email", "chuỗi email", "danh sách email", "bản tin", "tự động hóa email", "tăng tỷ lệ mở email", "email nuôi dưỡng", "email chào mừng".
 
 ---
 

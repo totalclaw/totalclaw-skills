@@ -1,6 +1,10 @@
 ---
 name: theme-factory
 description: 用于为具有主题的工件设计样式的工具包。这些工件可以是幻灯片、文档、报告、HTML 登录页面等。有 10 个带有颜色/字体的预设主题，您可以将它们应用于已创建的任何工件，或者可以即时生成新主题。
+description_en: "A toolkit for styling artifacts with themes. These artifacts can be slides, documents, reports, HTML landing pages, etc. There are 10 preset themes with colors/fonts that you can apply to any artifact you've created, or you can generate new themes on the fly."
+description_ar: "مجموعة أدوات لتصميم القطع الأثرية مع المواضيع. يمكن أن تكون هذه العناصر عبارة عن شرائح أو مستندات أو تقارير أو صفحات مقصودة بتنسيق HTML، وما إلى ذلك. هناك 10 سمات محددة مسبقًا بألوان/خطوط يمكنك تطبيقها على أي قطعة أثرية قمت بإنشائها، أو يمكنك إنشاء سمات جديدة بسرعة."
+description_ms: "Kit alat untuk menggayakan artifak bertema. Artifak ini boleh berupa slaid, dokumen, laporan, halaman pendaratan HTML dan lain-lain. Terdapat 10 tema pratetap dengan warna/fon yang boleh anda gunakan pada mana-mana artifak yang dicipta, atau jana tema baharu secara langsung."
+description_vi: "Bộ công cụ tạo kiểu cho các artifact có chủ đề. Các artifact này có thể là slide, tài liệu, báo cáo, trang đích HTML, v.v. Có 10 chủ đề đặt sẵn với màu sắc/phông chữ, bạn có thể áp dụng cho bất kỳ artifact đã tạo hoặc tạo chủ đề mới ngay lập tức."
 license: Complete terms in LICENSE.txt
 ---
 

@@ -2,6 +2,10 @@
 name: namecom-registrar
 description: |
   使用 Name.com CORE API 的域名注册商和 DNS 管理器。当用户要求搜索、购买或注册域、管理 DNS 记录（A、AAAA、CNAME、MX、TXT）、解决 TLS 证书的 ACME DNS-01 挑战或更新住宅/家庭实验室设置的动态 DNS 时使用。
+description_en: "Domain registrar and DNS manager using Name.com CORE API. Use when users ask to search, buy, or register domains, manage DNS records (A, AAAA, CNAME, MX, TXT), solve ACME DNS-01 challenges for TLS certificates, or update dynamic DNS for residential/homelab setups."
+description_ar: "مسجّل نطاقات ومدير DNS لـ Name.com CORE API. يُستخدم عندما يطلب المستخدم البحث عن نطاقات أو شرائها أو تسجيلها أو إدارة سجلات DNS (A وAAAA وCNAME وMX وTXT) أو حل تحدي ACME DNS-01 لشهادات TLS أو تحديث DNS الديناميكي لإعدادات المنزل/المختبر."
+description_ms: "Gunakan pendaftar domain dan pengurus DNS Name.com CORE API. Gunakan apabila pengguna meminta untuk mencari, membeli atau mendaftar domain, mengurus rekod DNS (A, AAAA, CNAME, MX, TXT), menyelesaikan cabaran ACME DNS-01 untuk sijil TLS atau mengemas kini DNS dinamik untuk Tetapan kediaman/makmal rumah."
+description_vi: "Trình quản lý tên miền và DNS của nhà đăng ký tên miền Name.com CORE API. Dùng khi người dùng yêu cầu tìm kiếm, mua hoặc đăng ký tên miền, quản lý bản ghi DNS (A, AAAA, CNAME, MX, TXT), giải quyết thử thách ACME DNS-01 cho chứng chỉ TLS hoặc cập nhật DNS động cho Cài đặt tại gia/phòng thí nghiệm."
 metadata: {"openclaw": {"requires": {"bins": ["node", "npm"], "env": ["NAMECOM_USERNAME", "NAMECOM_TOKEN"], "envOptional": ["NAMECOM_USERNAME_TEST", "NAMECOM_TOKEN_TEST"]}, "primaryEnv": "NAMECOM_TOKEN", "homepage": "https://github.com/patramsey/namecom-clawbot", "install": [{"id": "node", "kind": "node", "package": "namecom-clawbot", "bins": ["namecom-clawbot"], "label": "Install namecom-clawbot MCP server (npm)"}]}}
 ---
 

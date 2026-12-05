@@ -1,6 +1,14 @@
 ---
 name: meihua-yishu
 description: 传统中国“梅花易数”（梅花占卜）基于特定时间计算（小时/分钟）。当用户特别要求梅花占卜或提供时/分计算时使用。
+description_en: >-
+  Traditional Chinese "Plum Blossom Yi Shu" (Plum Blossom Divination) is based on a specific time calculation (hours/minutes). Used when the user specifically requests a quincunx fortune telling or provides hour/minute calculations.
+description_ar: >-
+  تعتمد "زهرة البرقوق يي شو" الصينية التقليدية (عرافة زهرة البرقوق) على حساب وقت محدد (ساعات/دقائق). يتم استخدامه عندما يطلب المستخدم على وجه التحديد الكهانة التخمسية المربعة أو يقدم حسابات الساعة/الدقيقة.
+description_ms: >-
+  Kaedah tradisional Cina "Plum Blossom Numerology" (ramalan Plum Blossom) berdasarkan pengiraan masa tertentu (jam/minit). Digunakan apabila pengguna secara khusus meminta ramalan Plum Blossom atau memberikan pengiraan jam/minit.
+description_vi: >-
+  Phương pháp "Mai Hoa Dịch Số" truyền thống của Trung Quốc (bói Mai Hoa) dựa trên tính toán thời gian cụ thể (giờ/phút). Sử dụng khi người dùng đặc biệt yêu cầu bói Mai Hoa hoặc cung cấp giờ/phút để tính toán.
 
 ---
 

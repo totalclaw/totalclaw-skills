@@ -1,6 +1,10 @@
 ---
 name: ttrpg-gm
 description: TTRPG Game Master，适合成熟的黑暗主题战役。用于赛博朋克、黑暗幻想、恐怖、角色驱动的叙事以及后果跟踪。具有双重后果系统（世界+关系）、自主 NPC、隐藏的 D20 卷、心理测量仪。可选的成人内容模块。
+description_en: "TTRPG Game Master for mature dark themed campaigns. Used for cyberpunk, dark fantasy, horror, Role driven narratives, and aftermath tracking. Features dual consequence system (world + relationships), autonomous NPCs, hidden D20 rolls, psychometer. Optional adult content module."
+description_ar: "TTRPG Game Master للحملات ذات الطابع الداكن الناضجة. يُستخدم في السايبربانك والفانتازيا المظلمة والرعب والقصص المدفوعة بالشخصيات وتتبع العواقب. يتميز بنظام النتائج المزدوجة (العالم + العلاقات)، والشخصيات غير القابلة للعب المستقلة، ولفائف D20 المخفية، ومقياس النفس. وحدة محتوى للبالغين اختيارية."
+description_ms: "TTRPG Game Master, sesuai untuk kempen bertema gelap yang matang. Untuk cyberpunk, fantasi gelap, seram, penceritaan dipacu Peranan serta penjejakan akibat. Mempunyai sistem akibat dwi (dunia+hubungan), NPC autonomi, lemparan D20 tersembunyi, psikometrik. Modul kandungan dewasa pilihan."
+description_vi: "TTRPG Game Master, phù hợp với các chiến dịch chủ đề đen tối dành cho người trưởng thành. Dùng cho cyberpunk, dark fantasy, kinh dị, tường thuật do Vai trò dẫn dắt và theo dõi hậu quả. Có hệ thống hậu quả kép (thế giới + quan hệ), NPC tự chủ, xúc xắc D20 ẩn, psychometer. Mô-đun nội dung người lớn tùy chọn."
 version: 2.1.0
 author: RogerKink6
 homepage: https://github.com/RogerKink6/ttrpg-gm

@@ -3,6 +3,10 @@ name: publora-tiktok
 description: |
   使用 Publora API 将视频内容发布或安排到 TikTok。使用这个技能
   当用户想要通过 Publora 发布或安排 TikTok 视频时。
+description_en: "Publish or schedule video content to TikTok with the Publora API. Use this skill when the user wants to publish or schedule TikTok videos via Publora."
+description_ar: "استخدم Publora API لنشر محتوى الفيديو أو جدولته على TikTok. استخدم هذه المهارة عندما يريد المستخدم نشر فيديو TikTok أو جدولته عبر Publora."
+description_ms: "Gunakan Publora API untuk menerbitkan atau menjadualkan kandungan video ke TikTok. Gunakan Kemahiran ini apabila pengguna ingin menerbitkan atau menjadualkan video TikTok melalui Publora."
+description_vi: "Sử dụng Publora API để đăng hoặc lên lịch nội dung video lên TikTok. Dùng Kỹ năng này khi người dùng muốn đăng hoặc lên lịch video TikTok qua Publora."
 
 ---
 

@@ -4,6 +4,10 @@ description: |
   当 AI 代理技能变为恶意时，帮助估计爆炸半径
   广泛采用后。分析继承链、依赖图、
   和采用趋势来预测有多少代理可能受到影响。
+description_en: "Help estimate the blast radius when an AI agent skill turns malicious after widespread adoption. Analyze inheritance chains, dependency graphs, and adoption trends to predict how many agents may be affected."
+description_ar: "عندما تصبح مهارة وكيل الذكاء الاصطناعي خبيثة، ساعد في تقدير نطاق التأثير بعد الاعتماد الواسع. حلل سلاسل الوراثة ورسوم الاعتماد واتجاهات الاعتماد للتنبؤ بعدد الوكلاء الذين قد يتأثرون."
+description_ms: "Apabila ejen AI Kemahiran menjadi berniat jahat, bantu anggar radius letupan selepas penggunaan meluas. Analisis rantaian warisan, graf kebergantungan dan trend penggunaan untuk meramal berapa banyak ejen mungkin terjejas."
+description_vi: "Khi AI agent Kỹ năng trở nên độc hại, giúp ước tính bán kính ảnh hưởng khi được áp dụng rộng rãi. Phân tích chuỗi kế thừa, đồ thị phụ thuộc và xu hướng áp dụng để dự đoán bao nhiêu agent có thể bị ảnh hưởng."
 version: 1.0.0
 metadata:
   openclaw:

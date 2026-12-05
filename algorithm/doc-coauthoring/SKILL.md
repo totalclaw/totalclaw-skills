@@ -2,6 +2,10 @@
 name: doc-coauthoring
 description: |
   指导用户完成共同创作文档的结构化工作流程。当用户想要编写文档、提案、技术规范、决策文档或类似的结构化内容时使用。此工作流程可帮助用户高效地传输上下文、通过迭代细化内容并验证文档是否适合读者。当用户提到编写文档、创建提案、起草规范或类似的文档任务时触发。
+description_en: "Guide users through a structured workflow for co-authoring documents. Use when the user wants to write a document, proposal, technical spec, decision doc, or similar structured content. This workflow helps users transfer context efficiently, refine content iteratively, and verify the document fits its readers. Triggers when the user mentions writing a document, creating a proposal, drafting a spec, or similar documentation tasks."
+description_ar: "وجّه المستخدم عبر سير عمل منظم لإنشاء المستندات المشتركة. يُستخدم عندما يريد المستخدم كتابة مستند أو مقترح أو مواصفة تقنية أو مستند قرار أو محتوى منظم مشابه. يساعد سير العمل هذا المستخدم على نقل السياق بكفاءة، وتحسين المحتوى عبر التكرار، والتحقق من ملاءمة المستند للقارئ. يُشغَّل عندما يذكر المستخدم كتابة مستند أو إنشاء مقترح أو صياغة مواصفة أو مهام مستندات مشابهة."
+description_ms: "Bimbing pengguna melalui Aliran Kerja berstruktur untuk dokumen penulisan bersama. Gunakan apabila pengguna ingin menulis dokumen, cadangan, spesifikasi teknikal, dokumen keputusan atau kandungan berstruktur yang serupa. Aliran Kerja ini membantu pengguna memindahkan konteks dengan cekap, memperhalusi kandungan secara berulang dan mengesahkan dokumen sesuai untuk pembaca. Picu apabila pengguna menyebut menulis dokumen, mencipta cadangan, mendraf spesifikasi atau tugas dokumen yang serupa."
+description_vi: "Hướng dẫn người dùng hoàn thành quy trình Quy trình có cấu trúc để cùng tạo tài liệu. Sử dụng khi người dùng muốn viết tài liệu, đề xuất, đặc tả kỹ thuật, tài liệu quyết định hoặc nội dung có cấu trúc tương tự. Quy trình Quy trình này giúp người dùng truyền tải ngữ cảnh hiệu quả, tinh chỉnh nội dung qua lặp lại và xác minh tài liệu có phù hợp với người đọc hay không. Kích hoạt khi người dùng nhắc đến viết tài liệu, tạo đề xuất, soạn thảo đặc tả hoặc nhiệm vụ tài liệu tương tự."
 
 ---
 

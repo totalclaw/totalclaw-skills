@@ -1,6 +1,10 @@
 ---
 name: bloom
 description: Bloom Taste Finder — 在 4 个范围内发现您的建筑品味并获得个性化的工具堆栈。适合独立开发者、氛围编码者和人工智能构建者。
+description_en: "Bloom Taste Finder — Discover your architectural tastes across 4 ranges and get a personalized stack of tools. Perfect for indie developers, atmosphere coders, and AI builders."
+description_ar: "Bloom Taste Finder - اكتشف أذواقك المعمارية عبر 4 نطاقات واحصل على مجموعة مخصصة من الأدوات. مثالي للمطورين المستقلين ومبرمجي البيئة ومنشئي الذكاء الاصطناعي."
+description_ms: "Bloom Taste Finder — temui citarasa seni bina anda dalam 4 skop dan dapatkan timbunan alat yang diperibadikan. Sesuai untuk pembangun bebas, pengekod vibe dan pembina AI."
+description_vi: "Bloom Taste Finder — khám phá gu kiến trúc của bạn trong 4 phạm vi và nhận bộ công cụ được cá nhân hóa. Phù hợp cho nhà phát triển độc lập, người viết mã theo phong cách và nhà xây dựng AI."
 user-invocable: true
 command-dispatch: tool
 metadata: {"requires": {"bins": ["node", "npx"]}}

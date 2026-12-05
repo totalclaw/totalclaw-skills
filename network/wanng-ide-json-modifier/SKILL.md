@@ -1,6 +1,10 @@
 ---
 name: json-modifier
 description: 将结构化 JSON 补丁 (RFC 6902) 安全地应用到文件。当您需要更新配置文件、package.json 或内存 JSON 而无需重写整个文件或使用脆弱的正则表达式时，请使用此技能。
+description_en: "Safely apply the structured JSON patch (RFC 6902) to files. Use this Skill when you need to update a configuration file, package.json, or memory without rewriting the entire file or using fragile regular expressions."
+description_ar: "قم بتطبيق التصحيح المنظم JSON (RFC 6902) على الملفات بأمان. استخدم هذا مهارة عندما تحتاج إلى تحديث ملف التكوين أو package.json أو الذاكرة دون إعادة كتابة الملف بأكمله أو استخدام تعبيرات عادية هشة."
+description_ms: "Guna tampalan JSON berstruktur (RFC 6902) pada fail dengan selamat. Gunakan Kemahiran ini apabila anda perlu mengemas kini fail konfigurasi, package.json atau JSON memori tanpa menulis semula keseluruhan fail atau menggunakan regex yang rapuh."
+description_vi: "Áp dụng an toàn bản vá JSON có cấu trúc (RFC 6902) vào tệp. Dùng Kỹ năng này khi bạn cần cập nhật tệp cấu hình, package.json hoặc JSON bộ nhớ mà không phải viết lại toàn bộ tệp hay dùng biểu thức chính quy dễ vỡ."
 
 ---
 

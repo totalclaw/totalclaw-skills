@@ -1,6 +1,14 @@
 ---
 name: web-scraper
 description: Intelligent web scraper that fetches any URL and returns clean Markdown content. Triggers on requests like "帮我抓取网页", "获取这个网页内容", "fetch this URL", "scrape this page", "读取网页", "get web content", "爬取", "抓取", or when users provide a URL they want to read/extract content from.
+description_en: >-
+  Intelligent web scraper that fetches any URL and returns clean Markdown content. Triggers on requests like "help me crawl the web", "get the content of this web page", "fetch this URL", "scrape this page", "read the web page", "get web content", "crawl", "crawl", or when users provide a URL they want to read/extract content from.
+description_ar: >-
+  أداة استخراج الويب الذكية التي تجلب أي محتوى URL وتعيد محتوى Markdown النظيف. مشغلات لطلبات مثل "مساعدتي في الزحف إلى الويب"، أو "الحصول على محتوى صفحة الويب هذه"، أو "جلب هذا URL"، أو "مسح هذه الصفحة"، أو "قراءة صفحة الويب"، أو "الحصول على محتوى الويب"، أو "الزحف"، أو "الزحف"، أو عندما يقدم المستخدمون URL الذين يريدون قراءة/استخراج المحتوى منه.
+description_ms: >-
+  Pengikis web pintar yang mengambil mana-mana URL dan mengembalikan kandungan Markdown yang bersih. Dicetuskan oleh permintaan seperti "bantu saya merangkak web", "dapatkan kandungan halaman web ini", "ambil URL ini", "kikis halaman ini", "baca halaman web", "dapatkan kandungan web", "crawl", "crawl", atau apabila pengguna memberikan URL yang ingin dibaca/diekstrak kandungannya.
+description_vi: >-
+  Trình thu thập web thông minh tìm nạp bất kỳ URL nào và trả về nội dung Markdown sạch. Kích hoạt khi có yêu cầu như "help me crawl the web", "get the content of this web page", "fetch this URL", "scrape this page", "read the web page", "get web content", "crawl", "crawl", hoặc khi người dùng cung cấp một URL mà họ muốn đọc/trích xuất nội dung.
 version: 1.0.0
 author: web-scraper
 pricing: 0.001 USDT per fetch

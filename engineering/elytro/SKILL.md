@@ -2,6 +2,10 @@
 name: elytro
 description: |
   以太坊 EIP-4337 专为 AI 代理设计的智能合约钱包。每当用户想要管理以太坊账户、检查余额、发送 ETH/代币、在 Uniswap 上交换代币、管理 2FA 安全挂钩或使用 Elytro 钱包执行任何操作时，请使用此技能。通过赞助支持无gas交易。对于代币交换，与 Uniswap 交换规划器技能相结合。
+description_en: "Smart contract wallet built on Ethereum EIP-4337 designed specifically for AI agents. Use this skill whenever the user wants to manage an Ethereum account, check balances, send ETH/tokens, swap tokens on Uniswap, manage 2FA security hooks, or perform any operation with the Elytro wallet. Supports gasless transactions via sponsorship. For token swaps, combine with the Uniswap swap planner skill."
+description_ar: "محفظة عقود ذكية على إيثيريوم EIP-4337 مصممة خصيصًا لوكلاء الذكاء الاصطناعي. استخدم هذه المهارة كلما أراد المستخدم إدارة حسابات إيثيريوم أو فحص الأرصدة أو إرسال ETH/الرموز أو مبادلة الرموز على Uniswap أو إدارة خطافات أمان 2FA أو تنفيذ أي عملية بمحفظة Elytro. تدعم المعاملات بدون غاز عبر الرعاية. لمبادلة الرموز، اجمعها مع مهارة مخطط مبادلة Uniswap."
+description_ms: "Dompet kontrak pintar Ethereum EIP-4337 yang direka khas untuk ejen AI. Gunakan Kemahiran ini apabila pengguna ingin mengurus akaun Ethereum, menyemak baki, menghantar ETH/token, menukar token di Uniswap, mengurus cangkuk keselamatan 2FA atau melakukan sebarang operasi dengan dompet Elytro. Menyokong transaksi tanpa gas melalui penajaan. Untuk pertukaran token, gabungkan dengan Kemahiran perancang pertukaran Uniswap."
+description_vi: "Ví hợp đồng thông minh Ethereum EIP-4337 được thiết kế riêng cho AI agent. Dùng Kỹ năng này mỗi khi người dùng muốn quản lý tài khoản Ethereum, kiểm tra số dư, gửi ETH/token, hoán đổi token trên Uniswap, quản lý móc bảo mật 2FA hoặc thực hiện bất kỳ thao tác nào bằng ví Elytro. Hỗ trợ giao dịch không phí gas qua tài trợ. Với hoán đổi token, kết hợp với Kỹ năng lập kế hoạch hoán đổi Uniswap."
 homepage: https://elytro.com
 metadata: {"clawdbot":{"emoji":"💎","requires":{"bins":["elytro"],"node":">=24.0.0"},"install":[{"id":"npm","kind":"npm","package":"@elytro/cli","bins":["elytro"],"label":"Install Elytro CLI (npm)"}]}}
 ---

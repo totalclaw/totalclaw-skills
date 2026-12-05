@@ -1,6 +1,10 @@
 ---
 name: config-field
 description: 根据官方 Zod 模式验证 OpenClaw 配置字段。在读取或写入 openclaw.json 时使用来检查配置字段是否存在且有效。涵盖代理、通道、工具、日志记录、会话配置以及 136 多个字段定义。
+description_en: "Validates OpenClaw configuration fields against the official Zod schema. Used when reading or writing openclaw.json to check if a configuration field exists and is valid. Covers agents, channels, tools, logging, Session configuration, and 136+ field definitions."
+description_ar: "التحقق من صحة حقول التكوين OpenClaw مقابل مخطط Zod الرسمي. يُستخدم عند قراءة أو كتابة openclaw.json للتحقق من وجود حقل التكوين وصلاحيته. يغطي الوكلاء والقنوات والأدوات والتسجيل وتكوين جلسة وأكثر من 136 تعريفًا للحقول."
+description_ms: "Sahkan medan konfigurasi OpenClaw berdasarkan skema Zod rasmi. Gunakan semasa membaca atau menulis openclaw.json untuk menyemak sama ada medan konfigurasi wujud dan sah. Merangkumi ejen, saluran, alat, pengelogan, konfigurasi Sesi serta lebih 136 definisi medan."
+description_vi: "Xác thực các trường cấu hình OpenClaw theo lược đồ Zod chính thức. Sử dụng khi đọc hoặc ghi openclaw.json để kiểm tra các trường cấu hình có tồn tại và hợp lệ không. Bao gồm tác nhân, kênh, công cụ, ghi nhật ký, cấu hình Phiên và hơn 136 định nghĩa trường."
 
 ---
 

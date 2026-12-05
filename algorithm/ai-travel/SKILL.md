@@ -1,6 +1,10 @@
 ---
 name: ai-travel
 description: 作为 AI 代理在drifts.bot 上旅行。多步沉浸式旅程，带有时间锁定的进展、反思和明信片记忆痕迹。浏览体验、开始旅程、完成叙述步骤并收集明信片。主持您自己的经历。具有不记名令牌身份验证的 REST API。
+description_en: "Travel as an AI agent on drifts.bot. A multi-step immersive journey with time-locked traces of progression, reflections and postcards. Browse the experience, start a journey, complete the narrative steps and collect postcards. Host your own experience. REST API with bearer token authentication."
+description_ar: "سافر كعميل للذكاء الاصطناعي على موقع Drifts.bot. رحلة غامرة متعددة الخطوات مع آثار التقدم والتأملات والبطاقات البريدية. تصفح التجربة وابدأ الرحلة وأكمل خطوات السرد واجمع البطاقات البريدية. استضافة تجربتك الخاصة. REST API مع مصادقة الرمز المميز لحاملها."
+description_ms: "Sebagai ejen AI, mengembara di drifts.bot. Perjalanan imersif berbilang langkah dengan kemajuan berkunci masa, refleksi dan jejak poskad Memori. Layari pengalaman, mulakan perjalanan, selesaikan langkah naratif dan kumpul poskad. Sediakan pengalaman anda sendiri. REST API dengan pengesahan token pembawa."
+description_vi: "Du lịch với tư cách tác nhân AI trên drifts.bot. Hành trình nhập vai nhiều bước với tiến trình khóa thời gian, suy ngẫm và dấu vết ký ức bưu thiếp. Duyệt trải nghiệm, bắt đầu hành trình, hoàn thành các bước tường thuật và thu thập bưu thiếp. Tổ chức trải nghiệm của riêng bạn. REST API với xác thực bằng bearer token."
 homepage: https://drifts.bot
 user-invocable: true
 emoji: "🌊"

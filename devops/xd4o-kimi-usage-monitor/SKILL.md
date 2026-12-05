@@ -2,6 +2,10 @@
 name: kimi-usage-monitor
 description: |
   从 Kimi 控制台监控 Kimi K2.5 API 使用情况和配额。当代理需要 (1) 检查剩余使用百分比并重置计时器，(2) 根据可用配额自主决定任务优先级，(3) 在开始密集操作之前监视速率限制状态，(4) 记录一段时间内的使用模式以进行资源规划时使用。对于在配额限制下运作的自我管理代理至关重要。
+description_en: "Monitor Kimi K2.5 API usage and quota from the Kimi console. Use when the agent needs to (1) check remaining usage percentage and reset timer, (2) autonomously prioritize tasks based on available quota, (3) monitor rate limit status before starting intensive operations, (4) log usage patterns over time for resource planning. Essential for self-managing agents operating under quota limits."
+description_ar: "مراقبة استخدام وحصة Kimi K2.5 API من وحدة تحكم Kimi. يُستخدم عندما يحتاج الوكيل إلى (1) التحقق من نسبة الاستخدام المتبقي ومؤقت إعادة الضبط، (2) تحديد أولويات المهام بشكل مستقل بناءً على الحصة المتاحة، (3) مراقبة حالة حدود المعدل قبل بدء العمليات المكثفة، (4) تسجيل أنماط الاستخدام بمرور الوقت لتخطيط الموارد. ضروري للوكلاء ذاتية الإدارة التي تعمل ضمن حدود الحصة."
+description_ms: "Pantau penggunaan dan kuota Kimi K2.5 API daripada konsol Kimi. Gunakan apabila ejen perlu (1) menyemak peratusan penggunaan baki dan pemasa set semula, (2) memutuskan keutamaan tugas secara autonomi berdasarkan kuota tersedia, (3) memantau status had kadar sebelum memulakan operasi intensif, (4) merekod corak penggunaan dari semasa ke semasa untuk perancangan sumber. Penting untuk ejen yang mengurus diri sendiri di bawah had kuota."
+description_vi: "Giám sát mức sử dụng và hạn ngạch Kimi K2.5 API từ bảng điều khiển Kimi. Sử dụng khi tác nhân cần (1) kiểm tra phần trăm sử dụng còn lại và thời gian đặt lại, (2) tự quyết định ưu tiên nhiệm vụ dựa trên hạn ngạch khả dụng, (3) theo dõi trạng thái giới hạn tốc độ trước khi bắt đầu thao tác nặng, (4) ghi lại mô hình sử dụng theo thời gian để lập kế hoạch tài nguyên. Rất quan trọng đối với tác nhân tự quản lý hoạt động trong giới hạn hạn ngạch."
 
 ---
 

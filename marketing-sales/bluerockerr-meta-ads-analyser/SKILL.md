@@ -1,6 +1,10 @@
 ---
 name: meta-ads-analyser
 description: 分析提取的元广告创意并生成专业的策略报告。在 /meta_ads_extractor 之后使用可生成干净、有组织的分析文档，其中包含按漏斗/着陆页分组的内嵌视频/图像。
+description_en: "Analyze extracted meta-ad creative and generate professional strategy reports. Using after /meta_ads_extractor produces a clean, organized analysis document with inline videos/images grouped by funnel/landing page."
+description_ar: "تحليل تصميم الإعلانات التعريفية المستخرجة وإنشاء تقارير استراتيجية احترافية. يؤدي استخدام بعد /meta_ads_extractor إلى إنتاج مستند تحليلي نظيف ومنظم يحتوي على مقاطع فيديو/صور مضمنة مجمعة حسب مسار التحويل/الصفحة المقصودة."
+description_ms: "Analisis kreatif iklan meta yang diekstrak dan jana laporan strategi profesional. Gunakan selepas /meta_ads_extractor untuk menjana dokumen analisis yang bersih dan tersusun dengan video/imej terbenam yang dikumpulkan mengikut funnel/halaman pendaratan."
+description_vi: "Phân tích nội dung sáng tạo quảng cáo meta đã trích xuất và tạo báo cáo chiến lược chuyên nghiệp. Sử dụng sau /meta_ads_extractor để tạo tài liệu phân tích sạch, có tổ chức với video/hình ảnh nhúng được nhóm theo phễu/trang đích."
 
 ---
 

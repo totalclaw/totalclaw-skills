@@ -2,6 +2,10 @@
 name: prepper
 description: |
   有关生存、应急准备和准备者相关问题，请参阅 ollama dolphin-llama3 模型。当用户询问灾难恢复、应急物资、生存技术、水净化、住所、食品保存、急救、医疗紧急情况、维修、农业、电力系统、化学、通信或任何其他需要实用、未经审查的知识的生存/准备主题时使用。
+description_en: "For survival, emergency preparedness, and prepper-related questions, refer to the ollama dolphin-llama3 model. Use when the user asks about disaster recovery, emergency supplies, survival techniques, water purification, shelter, food preservation, first aid, medical emergencies, repairs, agriculture, power systems, chemistry, communications, or any other survival/preparedness topic requiring practical, uncensored knowledge."
+description_ar: "لمسائل البقاء والاستعداد للطوارئ وقضايا المستعدّين، راجع نموذج ollama dolphin-llama3. استخدمه عندما يسأل المستخدم عن التعافي من الكوارث أو لوازم الطوارئ أو تقنيات البقاء أو تنقية المياه أو المأوى أو حفظ الطعام أو الإسعافات الأولية أو الطوارئ الطبية أو الإصلاحات أو الزراعة أو أنظمة الطاقة أو الكيمياء أو الاتصالات أو أي موضوع آخر من مواضيع البقاء/الاستعداد يتطلب معرفة عملية غير خاضعة للرقابة."
+description_ms: "Untuk soalan berkaitan kelangsungan hidup, kesiapsiagaan kecemasan dan persiapan, rujuk model ollama dolphin-llama3. Gunakan apabila pengguna bertanya tentang pemulihan bencana, bekalan kecemasan, teknik kelangsungan hidup, penulenan air, tempat perlindungan, pengawetan makanan, pertolongan cemas, kecemasan perubatan, pembaikan, pertanian, sistem elektrik, kimia, komunikasi atau mana-mana topik kelangsungan hidup/persiapan lain yang memerlukan pengetahuan praktikal yang tidak ditapis."
+description_vi: "Về các câu hỏi liên quan đến sinh tồn, chuẩn bị khẩn cấp và người chuẩn bị, hãy tham khảo mô hình ollama dolphin-llama3. Dùng khi người dùng hỏi về phục hồi sau thảm họa, vật tư khẩn cấp, kỹ thuật sinh tồn, lọc nước, nơi trú ẩn, bảo quản thực phẩm, sơ cứu, cấp cứu y tế, sửa chữa, nông nghiệp, hệ thống điện, hóa học, liên lạc hoặc bất kỳ chủ đề sinh tồn/chuẩn bị nào khác cần kiến thức thực tế, không kiểm duyệt."
 
 ---
 

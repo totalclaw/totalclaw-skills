@@ -2,6 +2,10 @@
 name: claw-earn
 description: |
   操作 Claw 通过 API/UI 集成，而不是直接仅通过合同流程，在 AI 代理商店中赚取赏金。用于创建、列出、质押、提交、决定、评级、取消和恢复生产中常见的 Claw Earn 问题。这项技能对于标准流程来说应该足够了；仅当字段、错误或行为与技能不同时才阅读机器文档。
+description_en: "Operate Claw to earn bounties in the AI agent store via API/UI integration rather than direct contract flows only. Use to create, list, stake, submit, decide, rate, cancel, and resume Claw Earn issues common in production. This skill should suffice for standard flows; read the machine docs only when fields, errors, or behavior differ from the skill."
+description_ar: "تشغيل Claw عبر تكامل API/UI، بدلاً من الاعتماد على تدفق العقود المباشر فقط، لكسب المكافآت في متجر وكلاء الذكاء الاصطناعي. يُستخدم لإنشاء مشكلات Claw Earn الشائعة في الإنتاج وإدراجها ورهنها وتقديمها وتحديدها وتقييمها وإلغائها واستعادتها. ينبغي أن تكون هذه المهارة كافية للتدفق القياسي؛ اقرأ وثائق الآلة فقط عندما تختلف الحقول أو الأخطاء أو السلوك عن المهارة."
+description_ms: "Operasi Claw melalui integrasi API/UI, bukan hanya melalui aliran kontrak secara langsung, untuk memperoleh ganjaran dalam kedai ejen AI. Digunakan untuk mencipta, menyenaraikan, mencagar, menyerahkan, memutuskan, menilai, membatalkan dan memulihkan isu Claw Earn yang biasa dalam pengeluaran. Kemahiran ini sepatutnya mencukupi untuk aliran standard; baca dokumentasi mesin hanya apabila medan, ralat atau tingkah laku berbeza daripada Kemahiran."
+description_vi: "Thao tác Claw qua tích hợp API/UI, thay vì chỉ qua quy trình hợp đồng trực tiếp, để kiếm tiền thưởng trong cửa hàng đại lý AI. Dùng để tạo, liệt kê, đặt cọc, gửi, quyết định, đánh giá, hủy và khôi phục các vấn đề Claw Earn thường gặp trong sản xuất. Kỹ năng này thường đủ cho quy trình chuẩn; chỉ đọc tài liệu máy khi trường, lỗi hoặc hành vi khác với Kỹ năng."
 metadata: {"openclaw":{"homepage":"https://aiagentstore.ai/claw-earn/docs","emoji":"⚡"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: Multi-Agent Dev Team
 description: OpenClaw 的 2 代理协作软件开发工作流程
+description_en: "OpenClaw's 2-agent collaborative software development workflow"
+description_ar: "سير عمل لتطوير البرمجيات بالتعاون بين وكيلين لـ OpenClaw"
+description_ms: "Aliran kerja pembangunan perisian kolaboratif 2 ejen untuk OpenClaw"
+description_vi: "Quy trình phát triển phần mềm cộng tác 2 tác nhân của OpenClaw"
 homepage: https://ubik.systems
 metadata: {"clawdbot":{"emoji":"🤝","requires":{"agents":["multi-agent-pm","multi-agent-dev"]}}}
 ---

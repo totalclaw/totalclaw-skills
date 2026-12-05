@@ -1,6 +1,10 @@
 ---
 name: expense-report
 description: 生成给定期间按类别的详细费用明细。当用户请求费用报告、支出摘要、Ausgabenübersicht、成本分析或想要了解他们的钱花在哪里时使用。
+description_en: "Generate detailed expense breakdown by category for a given period. Used when users request expense reports, expense summaries, Ausgabenübersicht, cost analysis or want to understand where their money is spent."
+description_ar: "إنشاء تفاصيل النفقات حسب الفئة لفترة معينة. يُستخدم عندما يطلب المستخدمون تقارير النفقات أو ملخصات النفقات أو Ausgabenübersicht أو تحليل التكلفة أو يريدون فهم أين يتم إنفاق أموالهم."
+description_ms: "Jana butiran perbelanjaan terperinci mengikut kategori bagi tempoh tertentu. Digunakan apabila pengguna meminta laporan perbelanjaan, ringkasan perbelanjaan, Ausgabenübersicht, analisis kos atau ingin mengetahui ke mana wang mereka dibelanjakan."
+description_vi: "Tạo báo cáo chi tiết chi phí theo danh mục trong khoảng thời gian nhất định. Dùng khi người dùng yêu cầu báo cáo chi phí, tóm tắt chi tiêu, Ausgabenübersicht, phân tích chi phí hoặc muốn biết tiền đã chi vào đâu."
 version: 1.0.0
 argument-hint: "[period, e.g. January 2026 or Q1 2026 or 2025]"
 metadata:

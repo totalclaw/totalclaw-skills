@@ -1,6 +1,10 @@
 ---
 name: instagram-search
 description: Instagram 搜索 — 搜索超过 4 亿个 Instagram 帖子、视频和个人资料。查找影响者、跟踪主题标签、分析参与度并导出数据。无需 Instagram API 或 Meta 开发者帐户 - 通过 Xpoz MCP 工作。
+description_en: "Instagram Search — Search over 400 million Instagram posts, videos, and profiles. Find influencers, track hashtags, analyze engagement and export data. No Instagram API or Meta developer account required - works via Xpoz MCP."
+description_ar: "بحث Instagram - ابحث في أكثر من 400 مليون منشور ومقاطع فيديو وملفات شخصية على Instagram. ابحث عن الأشخاص المؤثرين، وتتبع علامات التصنيف، وقم بتحليل التفاعل وتصدير البيانات. لا يلزم وجود حساب Instagram API أو Meta Developer - يعمل عبر Xpoz MCP."
+description_ms: "Carian Instagram — cari lebih 400 juta siaran, video dan profil Instagram. Temui pempengaruh, ikuti hashtag, analisis penglibatan dan eksport data. Tidak perlu akaun Instagram API atau pembangun Meta - berfungsi melalui Xpoz MCP."
+description_vi: "Tìm kiếm Instagram — tìm hơn 400 triệu bài đăng, video và hồ sơ Instagram. Tìm người có ảnh hưởng, theo dõi hashtag, phân tích mức độ tương tác và xuất dữ liệu. Không cần tài khoản Instagram API hoặc nhà phát triển Meta - hoạt động qua Xpoz MCP"
 homepage: https://xpoz.ai
 metadata:
   {

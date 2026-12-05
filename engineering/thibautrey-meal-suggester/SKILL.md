@@ -1,6 +1,10 @@
 ---
 name: meal-suggester
 description: 快速晚餐伴侣，融合口味概况、库存跟踪和基于学习的食谱轮换。用于生成 ≤25 分钟的膳食、记录食材并建立尊重您和伴侣偏好的购物建议。
+description_en: "A quick dinner companion that incorporates flavor profiles, inventory tracking, and learning-based recipe rotation. Use it to generate meals in ≤25 minutes, log ingredients, and create shopping recommendations that respect your and your partner’s preferences."
+description_ar: "رفيق عشاء سريع يشتمل على ملفات تعريف النكهة وتتبع المخزون وتناوب الوصفات القائمة على التعلم. استخدمه لإعداد وجبات الطعام في أقل من 25 دقيقة، وتسجيل المكونات، وإنشاء توصيات تسوق تحترم تفضيلاتك وتفضيلات شريكك."
+description_ms: "Rakan makan malam pantas, menggabungkan profil rasa, penjejakan inventori dan putaran resipi berasaskan pembelajaran. Untuk menjana hidangan ≤25 minit, merekod bahan dan membina cadangan beli-belah yang menghormati pilihan anda dan pasangan."
+description_vi: "Bạn đồng hành bữa tối nhanh, kết hợp hồ sơ khẩu vị, theo dõi tồn kho và luân chuyển công thức dựa trên học tập. Dùng để tạo bữa ăn ≤25 phút, ghi lại nguyên liệu và đưa ra gợi ý mua sắm tôn trọng sở thích của bạn và bạn đời."
 
 ---
 

@@ -4,6 +4,10 @@ name: Pocket-TTS
 version: 1.0.0
 author: Leonardo Balland
 description: 使用 Kyutai Pocket TTS 从文本生成语音 - 轻量级、CPU 友好、带有语音克隆的流式 TTS。仅英语。在 M4 MacBook Air 上约为实时速度的 6 倍。
+description_en: "Generate speech from text with Kyutai Pocket TTS - lightweight, CPU-friendly, streaming TTS with speech cloning. English only. About 6x real-time speed on M4 MacBook Air."
+description_ar: "أنشئ خطابًا من النص باستخدام Kyutai Pocket TTS - خفيف الوزن وصديق لوحدة المعالجة المركزية ومتدفق TTS مع استنساخ الكلام. الإنجليزية فقط. حوالي 6x سرعة في الوقت الفعلي على M4 MacBook Air."
+description_ms: "Jana pertuturan daripada teks dengan Kyutai Pocket TTS - TTS penstriman yang ringan, mesra CPU dan dengan pengklonan suara. Bahasa Inggeris sahaja. Kira-kira 6 kali ganda kelajuan masa nyata pada M4 MacBook Air."
+description_vi: "Tạo giọng nói từ văn bản với Kyutai Pocket TTS - TTS phát trực tuyến nhẹ, thân thiện với CPU, có nhân bản giọng nói. Chỉ tiếng Anh. Khoảng 6 lần tốc độ thời gian thực trên M4 MacBook Air."
 categories:
   - text-to-speech
   - documentation

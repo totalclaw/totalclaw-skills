@@ -1,6 +1,10 @@
 ---
 name: "campaign-analytics"
 description: Analyzes campaign performance with multi-touch attribution, funnel conversion analysis, and ROI calculation for marketing optimization. Use when analyzing marketing campaigns, ad performance, attribution models, conversion rates, or calculating marketing ROI, ROAS, CPA, and campaign metrics across channels.
+description_zh: "通过多触点归因、漏斗转化分析和 ROI 计算来分析营销活动效果，以优化营销。适用于分析营销活动、广告效果、归因模型、转化率，或计算跨渠道的营销 ROI、ROAS、CPA 和活动指标时。"
+description_ar: "يحلل أداء الحملات باستخدام الإسناد متعدد اللمسات وتحليل تحويل القمع وحساب ROI لتحسين التسويق. يُستخدم عند تحليل حملات التسويق أو أداء الإعلانات أو نماذج الإسناد أو معدلات التحويل، أو حساب ROI التسويقي وROAS وCPA ومقاييس الحملات عبر القنوات."
+description_ms: "Menganalisis prestasi kempen dengan atribusi berbilang sentuhan, analisis penukaran funel dan pengiraan ROI untuk pengoptimuman pemasaran. Gunakan apabila menganalisis kempen pemasaran, prestasi iklan, model atribusi, kadar penukaran, atau mengira ROI pemasaran, ROAS, CPA dan metrik kempen merentas saluran."
+description_vi: "Phân tích hiệu suất chiến dịch với quy thuộc đa điểm chạm, phân tích chuyển đổi phễu và tính ROI để tối ưu marketing. Dùng khi phân tích chiến dịch marketing, hiệu suất quảng cáo, mô hình quy thuộc, tỷ lệ chuyển đổi, hoặc tính ROI marketing, ROAS, CPA và chỉ số chiến dịch trên các kênh."
 license: MIT
 metadata:
   version: 1.0.0

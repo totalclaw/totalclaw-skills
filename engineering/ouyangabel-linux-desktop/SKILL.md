@@ -1,6 +1,10 @@
 ---
 name: linux-desktop
 description: Linux 桌面自动化和控制。在以下情况下使用：(1) 截取屏幕或窗口的屏幕截图，(2) 控制鼠标和键盘，(3) 管理窗口，(4) 自动执行桌面任务，或 (5) 任何 Linux 桌面交互需求。支持屏幕截图、鼠标移动、打字和窗口管理。
+description_en: "Linux Desktop Automation and Control. Use when: (1) taking screenshots of a screen or window, (2) controlling the mouse and keyboard, (3) managing windows, (4) automating desktop tasks, or (5) for any Linux desktop interaction needs. Supports screenshots, mouse movement, typing and window management."
+description_ar: "Linux أتمتة سطح المكتب والتحكم فيه. يُستخدم عندما: (1) التقاط لقطات شاشة لشاشة أو نافذة، أو (2) التحكم في الماوس ولوحة المفاتيح، أو (3) إدارة النوافذ، أو (4) أتمتة مهام سطح المكتب، أو (5) لأي احتياجات تفاعل لسطح المكتب Linux. يدعم لقطات الشاشة وحركة الماوس والكتابة وإدارة النوافذ."
+description_ms: "Linux automasi dan kawalan desktop. Gunakan apabila: (1) mengambil tangkapan skrin atau tetingkap, (2) mengawal tetikus dan papan kekunci, (3) mengurus tetingkap, (4) mengautomasikan tugas desktop, atau (5) sebarang keperluan interaksi desktop Linux. Menyokong tangkapan skrin, pergerakan tetikus, menaip dan pengurusan tetingkap."
+description_vi: "Linux Tự động hóa và điều khiển máy tính để bàn. Sử dụng khi: (1) chụp ảnh màn hình hoặc cửa sổ, (2) điều khiển chuột và bàn phím, (3) quản lý cửa sổ, (4) tự động hóa tác vụ máy tính để bàn, hoặc (5) bất kỳ nhu cầu tương tác máy tính để bàn Linux nào. Hỗ trợ chụp ảnh màn hình, di chuyển chuột, gõ phím và quản lý cửa sổ."
 
 ---
 

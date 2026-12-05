@@ -1,6 +1,10 @@
 ---
 name: tasktime
 description: 适用于 AI 代理的 CLI 任务计时器 — 通过自动保存日志和可视化来对学习进度进行基准测试。与 ClawVault 集成以实现持久内存。
+description_en: "CLI Task Timer for AI Agents — Benchmark learning progress by automatically saving logs and visualizations. Integrates with ClawVault for persistent memory."
+description_ar: "CLI مؤقت المهام لوكلاء الذكاء الاصطناعي — قياس مدى تقدم التعلم عن طريق حفظ السجلات والمرئيات تلقائيًا. يتكامل مع ClawVault للذاكرة الدائمة."
+description_ms: "CLI pemasa tugas untuk ejen AI — menanda aras kemajuan pembelajaran melalui penyimpanan log automatik dan visualisasi. Bersepadu dengan ClawVault untuk memori berterusan."
+description_vi: "CLI bộ hẹn giờ tác vụ cho AI agent — đánh giá tiến độ học tập thông qua tự động lưu nhật ký và trực quan hóa. Tích hợp với ClawVault để có bộ nhớ bền vững."
 metadata:
   openclaw:
     requires:

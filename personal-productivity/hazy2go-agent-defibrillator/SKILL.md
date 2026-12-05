@@ -1,6 +1,14 @@
 ---
 name: agent-defibrillator
 description: 看门狗监视您的 AI 代理网关并在崩溃时重新启动它。在“安装除颤器”、“代理看门狗”、“网关监视器”、“自动重新启动代理”或“保持代理活动”上触发。 macOS 启动了带有可选 Discord 通知的服务。
+description_en: >-
+  Watchdog monitors your AI agent gateway and restarts it if it crashes. Trigger on "Install Defibrillator", "Agent Watchdog", "Gateway Monitor", "Auto Restart Agent" or "Keep Agent Active". macOS starts the service with optional Discord notification.
+description_ar: >-
+  تقوم Watchdog بمراقبة بوابة وكيل الذكاء الاصطناعي الخاصة بك وإعادة تشغيلها في حالة تعطلها. قم بتشغيل "تثبيت مزيل الرجفان" أو "Agent Watchdog" أو "Gateway Monitor" أو "Auto Restart Agent" أو "Keep Agent Active". macOS يبدأ الخدمة بإشعار Discord اختياري.
+description_ms: >-
+  Watchdog memantau get laluan AI anda dan memulakannya semula jika ranap. Dicetuskan pada "Pasang defibrilator", "Watchdog ejen", "Pemantau get laluan", "Mulakan semula ejen secara automatik" atau "Kekalkan ejen aktif". macOS memulakan perkhidmatan dengan pemberitahuan Discord pilihan.
+description_vi: >-
+  Watchdog giám sát cổng AI agent của bạn và khởi động lại khi bị treo. Kích hoạt trên "Cài đặt máy khử rung", "Watchdog agent", "Giám sát cổng", "Tự động khởi động lại agent" hoặc "Giữ agent hoạt động". macOS đã khởi động dịch vụ với thông báo Discord tùy chọn.
 
 ---
 

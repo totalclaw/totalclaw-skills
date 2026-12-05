@@ -12,6 +12,12 @@ description: |
   「搜一下」「找找我哪些笔记提到了 XX」「在我的 XX 知识库搜一下 XX」
 
   支持：纯文本笔记、链接笔记（自动抓取网页内容并生成摘要）、图片笔记（OCR识别）、知识库管理（含博主订阅列表、直播总结）、语义搜索召回（全局或指定知识库范围）。
+description_en: >-
+  Get Notes - personal notes and knowledge base management tool. Use this skill when the user expresses intents such as: "note this down", "save to notes", "save to Get Notes", "record to Get Notes", "save this link", "save this image", "check my notes", "find a note", "add a tag", "remove a tag", "delete a note", "check the knowledge base", "create a knowledge base", "add the note to the knowledge base", "remove from the knowledge base", "which bloggers are subscribed in the knowledge base", "what did the blogger post", "live stream summary", "live stream transcript", "search", "find which of my notes mention XX", "search XX in my XX knowledge base". Supports: plain text notes, link notes (auto-fetch web content and generate a summary), image notes (OCR), knowledge base management (including blogger subscription lists and live stream summaries), and semantic search recall (global or scoped to a specified knowledge base).
+description_ar: "مهارة Get Note1 تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: >-
+  Get Nota - Alat pengurusan nota peribadi dan pangkalan pengetahuan. Gunakan kemahiran ini apabila pengguna menyebut niat berikut: "catat ini""simpan ke nota""simpan ke Get Nota""rekod ke Get Nota" "simpan pautan ini""simpan gambar ini""semak nota saya""cari nota" "tambah tag""padam tag""padam nota" "semak pangkalan pengetahuan""bina pangkalan pengetahuan""tambah nota ke pangkalan pengetahuan""keluarkan dari pangkalan pengetahuan" "blogger mana yang dilanggan dalam pangkalan pengetahuan""apa kandungan yang disiarkan blogger""ringkasan siaran langsung""teks asal siaran langsung" "cari""cari nota saya yang menyebut XX""cari XX dalam pangkalan pengetahuan XX saya" Sokongan: nota teks biasa, nota pautan (ambil kandungan web secara automatik dan jana ringkasan), nota gambar (pengecaman OCR), pengurusan pangkalan pengetahuan (termasuk senarai langganan blogger, ringkasan siaran langsung), capaian carian semantik (global atau skop pangkalan pengetahuan tertentu).
+description_vi: "Kỹ năng Get Note1 để thực hiện có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 metadata: {"openclaw": {"requires": {}, "optionalEnv": ["GETNOTE_CLIENT_ID", "GETNOTE_OWNER_ID"], "primaryEnv": "GETNOTE_API_KEY", "baseUrl": "https://openapi.biji.com", "homepage": "https://biji.com"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: naver-stock
 description: 使用 Naver Finance 获取基于文本的实时股票价格（KRX、海外）。
+description_en: "Get real-time text-based stock prices (KRX, overseas) with Naver Finance."
+description_ar: "احصل على أسعار الأسهم النصية في الوقت الفعلي (KRX، في الخارج) مع Naver Finance."
+description_ms: "Dapatkan harga saham masa nyata berasaskan teks (KRX, luar negara) menggunakan Naver Finance."
+description_vi: "Lấy giá cổ phiếu thời gian thực dạng văn bản (KRX, nước ngoài) bằng Naver Finance."
 metadata: {"clawdbot":{"emoji":"📈","os":["mac","linux","windows"],"requires":{"bins":["node"]}}}
 ---
 

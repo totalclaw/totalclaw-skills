@@ -2,6 +2,10 @@
 name: kitful
 version: 1.0.4
 description: 使用 Kitful.ai 生成完整的 SEO 文章。提供关键字或主题 — Kitful 研究、撰写并交付可供发表的文章。
+description_en: "Generate complete SEO articles with Kitful.ai. Provide keywords or topics — Kitful researches, writes, and delivers articles ready for publication."
+description_ar: "قم بإنشاء مقالات SEO كاملة باستخدام Kitful.ai. توفير الكلمات الرئيسية أو المواضيع - يقوم Kitful بالبحث، وكتابة، وتقديم مقالات جاهزة للنشر."
+description_ms: "Jana artikel SEO lengkap dengan Kitful.ai. Berikan kata kunci atau topik — Kitful menyelidik, menulis dan menyampaikan artikel sedia terbit."
+description_vi: "Tạo bài viết SEO hoàn chỉnh với Kitful.ai. Cung cấp từ khóa hoặc chủ đề — Kitful nghiên cứu, viết và giao bài viết sẵn sàng xuất bản."
 homepage: https://kitful.ai
 metadata:
   {

@@ -2,6 +2,10 @@
 name: bitaxe-monitor
 description: |
   通过 HTTP API 监控 Bitaxe Gamma 比特币矿工状态。当用户想要检查 Bitaxe Gamma 矿机的状态、算力、温度、功耗或统计数据时使用。支持设备 IP 配置的配置文件或环境变量、获取系统信息以及将输出格式化为人类可读的文本或 JSON。
+description_en: "Monitor Bitaxe Gamma Bitcoin miner status via HTTP API. Use when users want to check the status, hashrate, temperature, power consumption or stats of a Bitaxe Gamma miner. Supports a config file or environment variables for device IP configuration, fetching system info and formatting output as human-readable text or JSON."
+description_ar: "مراقبة حالة مُعدّن Bitaxe Gamma Bitcoin عبر HTTP API. استخدمها عندما يريد المستخدم فحص حالة مُعدّن Bitaxe Gamma، أو معدل التجزئة، أو درجة الحرارة، أو استهلاك الطاقة، أو الإحصاءات. تدعم ملف تعريف أو متغيرات بيئة لتكوين IP الجهاز، والحصول على معلومات النظام، وتنسيق المخرجات كنص مقروء أو JSON."
+description_ms: "Pantau status pelombong Bitcoin Bitaxe Gamma melalui HTTP API. Gunakan apabila pengguna ingin menyemak status, kadar cincang, suhu, penggunaan kuasa atau statistik pelombong Bitaxe Gamma. Menyokong fail konfigurasi atau pemboleh ubah persekitaran untuk konfigurasi IP peranti, dapatkan maklumat sistem dan format output sebagai teks boleh dibaca manusia atau JSON."
+description_vi: "Giám sát trạng thái máy đào Bitcoin Bitaxe Gamma qua HTTP API. Dùng khi người dùng muốn kiểm tra trạng thái, tốc độ băm, nhiệt độ, mức tiêu thụ điện hoặc số liệu thống kê của máy đào Bitaxe Gamma. Hỗ trợ tệp cấu hình hoặc biến môi trường cho cấu hình IP thiết bị, lấy thông tin hệ thống và định dạng đầu ra thành văn bản dễ đọc hoặc JSON."
 
 ---
 

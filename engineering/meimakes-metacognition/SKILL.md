@@ -1,6 +1,10 @@
 ---
 name: metacognition
 description: AI 代理的自我反思引擎。使用赫布学习和时间衰减将会话记录中的模式提取到加权图中。编制一个主动自我认识的代币预算镜头。
+description_en: "Self-reflection engine for AI agents. Patterns in session recordings are extracted into weighted graphs using Hebbian learning and time decay. Develop a token budgeting lens of proactive self-awareness."
+description_ar: "محرك التأمل الذاتي لوكلاء الذكاء الاصطناعي. يستخرج الأنماط من سجلات الجلسات إلى رسوم بيانية مرجحة باستخدام التعلم الهيبي والاضمحلال الزمني. قم بتطوير عدسة ميزانية رمزية للوعي الذاتي الاستباقي."
+description_ms: "Enjin refleksi kendiri untuk ejen AI. Gunakan pembelajaran Hebbian dan pereputan masa untuk mengekstrak corak daripada rekod Sesi ke dalam graf berwajaran. Susun lensa belanjawan token untuk kesedaran kendiri proaktif."
+description_vi: "Công cụ tự phản ánh cho tác nhân AI. Trích xuất mẫu từ bản ghi Phiên vào đồ thị có trọng số bằng học Hebbian và phân rã thời gian. Biên soạn ống kính ngân sách token cho nhận thức tự thân chủ động."
 metadata: {"openclaw":{"requires":{"bins":["python3"]},"writablePaths":["memory/metacognition.json","scripts/metacognition-lens.md"],"readablePaths":["memory/"],"env":{"EMBEDDINGS_URL":"optional, localhost-only embeddings endpoint (defaults to http://localhost:4821/v1/embeddings, remote URLs rejected at startup)","WORKSPACE":"optional, workspace root path"},"security":"localhost-only network (EMBEDDINGS_URL validated to 127.0.0.1/localhost/::1 at import time, remote URLs disable embeddings entirely), no curl/subprocess — uses Python stdlib urllib only, extract command limited to 1MB file reads","homepage":"https://github.com/meimakes/metacognition","author":"Mei Park (@meimakes)"}}
 ---
 

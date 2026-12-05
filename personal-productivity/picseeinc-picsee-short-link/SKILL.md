@@ -2,6 +2,10 @@
 name: picsee-short-link
 description: |
   PicSee URL 缩短器，具有 QR 代码生成、分析图表和通过 CLI 进行链接管理的功能。当用户要求缩短 URL、生成 QR 代码、可视化分析、列出/搜索链接或提及 PicSee 时使用。支持未认证模式（基本缩写+二维码+图表）和认证模式（全面分析、编辑、搜索）。使用 AES-256-CBC 加密存储的令牌。
+description_en: "PicSee URL shortener with QR code generation, analytics charts, and link management via CLI. Use when the user asks to shorten URL, generate QR codes, visualize analytics, list/search links, or mentions PicSee. Supports unauthenticated mode (basic shortening + QR codes + charts) and authenticated mode (full analytics, editing, search). Stores tokens encrypted with AES-256-CBC."
+description_ar: "مُقصّر PicSee URL، مع إنشاء رموز QR ومخططات التحليلات وإدارة الروابط عبر CLI. يُستخدم عندما يطلب المستخدم تقصير URL أو إنشاء رموز QR أو تصور التحليلات أو سرد/البحث عن الروابط أو ذكر PicSee. يدعم الوضع غير الموثق (اختصار أساسي + رمز QR + مخططات) والوضع الموثق (تحليلات شاملة، تحرير، بحث). يستخدم رموزًا مخزنة مشفرة بـ AES-256-CBC."
+description_ms: "Pemendek URL PicSee, dengan penjanaan kod QR, carta analitik dan pengurusan pautan melalui CLI. Gunakan apabila pengguna meminta untuk memendekkan URL, menjana kod QR, menggambarkan analitik, menyenaraikan/mencari pautan atau menyebut PicSee. Menyokong mod tidak disahkan (pemendekan asas + kod QR + carta) dan mod disahkan (analitik menyeluruh, suntingan, carian). Menggunakan token tersimpan yang disulitkan AES-256-CBC."
+description_vi: "Trình rút gọn URL PicSee với tạo mã QR, biểu đồ phân tích và quản lý liên kết qua CLI. Dùng khi người dùng yêu cầu rút gọn URL, tạo mã QR, trực quan hóa phân tích, liệt kê/tìm kiếm liên kết hoặc nhắc đến PicSee. Hỗ trợ chế độ chưa xác thực (rút gọn cơ bản + QR + biểu đồ) và chế độ xác thực (phân tích toàn diện, chỉnh sửa, tìm kiếm). Lưu token được mã hóa bằng AES-256-CBC."
 license: MIT
 compatibility: Requires Node.js >= 18. Network access to api.pics.ee, chrome-ext.picsee.tw, api.qrserver.com, quickchart.io.
 metadata:

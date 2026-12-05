@@ -1,6 +1,10 @@
 ---
 name: arya-reminders
 description: 自然语言提醒（波哥大）。创建安全的 cron 作业并记录到 markdown（以及可选的表格）。
+description_en: "Natural Language Alerts (Bogota). Create a secure cron job and log to markdown (and optionally a table)."
+description_ar: "تنبيهات اللغة الطبيعية (بوغوتا). قم بإنشاء مهمة cron آمنة وقم بتسجيل الدخول (وجدول بشكل اختياري)."
+description_ms: "Peringatan bahasa semula jadi (Bogota). Cipta kerja cron yang selamat dan rekod ke markdown (dan jadual pilihan)."
+description_vi: "Nhắc nhở bằng ngôn ngữ tự nhiên (Bogotá). Tạo tác vụ cron an toàn và ghi vào markdown (và tùy chọn bảng)."
 metadata:
   openclaw:
     emoji: "⏰"

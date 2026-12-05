@@ -1,6 +1,10 @@
 ---
 name: wa-relay
 description: OpenClaw v0.2.0 的 WhatsApp 消息中继。将第三方 DM 路由到中继代理，中继代理通过 session_send 将它们转发到主代理。主代理通知业主并提供建议的回应。支持直接号码白名单。
+description_en: "OpenClaw v0.2.0's WhatsApp message relay. Route third-party DMs to the relay agent, which forwards them to the main agent via session_send. The primary agent notifies the owner and provides a recommended response. Supports direct number whitelisting."
+description_ar: "OpenClaw v0.2.0's WhatsApp ترحيل الرسائل. قم بتوجيه الرسائل المباشرة التابعة لجهات خارجية إلى وكيل الترحيل، الذي يعيد توجيهها إلى الوكيل الرئيسي عبر session_send. يقوم الوكيل الأساسي بإعلام المالك ويقدم الرد الموصى به. يدعم القائمة البيضاء للأرقام المباشرة."
+description_ms: "Pemesej semula mesej WhatsApp untuk OpenClaw v0.2.0. Menghalakan DM pihak ketiga ke ejen pemesej semula, yang memajukannya kepada ejen utama melalui session_send. Ejen utama memberitahu pemilik dan memberikan cadangan balasan. Menyokong senarai putih nombor terus."
+description_vi: "OpenClaw v0.2.0 - trình chuyển tiếp tin nhắn WhatsApp. Định tuyến DM của bên thứ ba đến đại lý chuyển tiếp, đại lý chuyển tiếp sẽ chuyển tiếp chúng đến đại lý chính thông qua session_send. Đại lý chính thông báo cho chủ sở hữu và cung cấp phản hồi được đề xuất. Hỗ trợ danh sách trắng số trực tiếp."
 
 ---
 

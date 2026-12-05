@@ -1,6 +1,10 @@
 ---
 name: evogo
 description: 通过 Evolution API Go v3 完成 WhatsApp 自动化 - 实例、消息（文本/媒体/民意调查/轮播）、群组、联系人、聊天、社区、时事通讯和实时网络钩子
+description_en: "Completed by Evolution API Go v3 WhatsApp Automation - instances, messages (text/media/polls/carousels), groups, contacts, chat, communities, newsletters and live webhooks"
+description_ar: "اكتمل بواسطة Evolution API Go v3 WhatsApp الأتمتة - المثيلات والرسائل (نص/وسائط/استطلاعات/دوائر دوارة)، والمجموعات، وجهات الاتصال، والدردشة، والمجتمعات، والنشرات الإخبارية، وخطافات الويب المباشرة"
+description_ms: "Automasi WhatsApp melalui Evolution API Go v3 - instans, mesej (teks/media/undian/karusel), kumpulan, kenalan, sembang, komuniti, surat berita dan webhook masa nyata"
+description_vi: "Tự động hóa WhatsApp qua Evolution API Go v3 - phiên bản, tin nhắn (văn bản/phương tiện/bình chọn/băng chuyền), nhóm, liên hệ, trò chuyện, cộng đồng, bản tin và webhook thời gian thực"
 metadata:
   openclaw:
     requires:

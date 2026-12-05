@@ -1,6 +1,10 @@
 ---
 name: amazon-data
 description: 使用 Python 通过 Canopy API REST 端点检索亚马逊产品数据，包括定价、评论、销售估算、库存水平、搜索结果、交易等。
+description_en: "Use Python to retrieve Amazon product data, including pricing, reviews, sales estimates, stock levels, search results, deals, and more, through the Canopy API REST endpoint."
+description_ar: "استخدم Python لاسترداد بيانات منتج Amazon، بما في ذلك الأسعار والمراجعات وتقديرات المبيعات ومستويات المخزون ونتائج البحث والصفقات والمزيد، من خلال نقطة نهاية Canopy API REST."
+description_ms: "Gunakan Python untuk mendapatkan semula data produk Amazon melalui titik akhir REST Canopy API, termasuk harga, ulasan, anggaran jualan, tahap inventori, hasil carian, tawaran dan banyak lagi."
+description_vi: "Sử dụng Python để truy xuất dữ liệu sản phẩm Amazon qua điểm cuối REST Canopy API, bao gồm giá cả, đánh giá, ước tính doanh số, mức tồn kho, kết quả tìm kiếm, ưu đãi, v.v."
 
 ---
 

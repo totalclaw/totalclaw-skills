@@ -2,6 +2,10 @@
 name: bvg-route
 description: |
   使用 v6.bvg.transport.rest API 进行柏林公共交通 (BVG) 的路线规划。当用户请求以下信息时使用：(1) 两个地址或停靠点之间的路线建议，(2) 停靠点的实时下一个出发信息，(3) 基于到达时间的旅程规划（到达或出发）。支持输出按出行时间、换乘、步行排名的2-3个选项，并返回分步路线和刷新令牌以进行实时更新。
+description_en: "Use v6.bvg.transport.rest API for Berlin public transport (BVG) routing. Use when users request: (1) route suggestions between two addresses or stops, (2) real-time next departures for a stop, (3) arrival-time-based journey planning (arrive by or depart at). Supports outputting 2-3 options ranked by travel time, transfers, and walking, and returns step-by-step routes and refresh tokens for real-time updates."
+description_ar: "استخدم v6.bvg.transport.rest API لتخطيط مسارات النقل العام في برلين (BVG). استخدمه عندما يطلب المستخدم: (1) اقتراحات مسار بين عنوانين أو محطتين، (2) معلومات المغادرة التالية الفورية لمحطة، (3) تخطيط رحلة بناءً على وقت الوصول (الوصول أو المغادرة). يدعم إخراج 2-3 خيارات مرتبة حسب وقت السفر والتحويلات والمشي، ويعيد مسارًا خطوة بخطوة ورموز تحديث للتحديثات الفورية."
+description_ms: "Perancangan laluan pengangkutan awam Berlin (BVG) menggunakan v6.bvg.transport.rest API. Gunakan apabila pengguna meminta: (1) cadangan laluan antara dua alamat atau perhentian, (2) maklumat ketibaan seterusnya masa nyata di perhentian, (3) perancangan perjalanan berdasarkan masa ketibaan (tiba atau bertolak). Menyokong output 2-3 pilihan yang disusun mengikut masa perjalanan, pertukaran, berjalan kaki, dan mengembalikan laluan langkah demi langkah serta token muat semula untuk kemas kini masa nyata."
+description_vi: "Lập kế hoạch tuyến giao thông công cộng Berlin (BVG) bằng v6.bvg.transport.rest API. Dùng khi người dùng yêu cầu: (1) gợi ý tuyến giữa hai địa chỉ hoặc điểm dừng, (2) thông tin khởi hành tiếp theo theo thời gian thực tại điểm dừng, (3) lập kế hoạch hành trình dựa trên thời gian đến (đến hoặc khởi hành). Hỗ trợ xuất 2-3 lựa chọn xếp hạng theo thời gian di chuyển, chuyển tuyến, đi bộ, và trả về lộ trình từng bước cùng mã làm mới để cập nhật thời gian thực."
 
 ---
 

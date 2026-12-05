@@ -1,6 +1,10 @@
 ---
 name: fal-text-to-image
 description: 使用 fal.ai 的 AI 模型生成、重新混合和编辑图像。支持文本到图像生成、图像到图像重新混合以及有针对性的修复/编辑。
+description_en: "Generate, remix, and edit images with fal.ai's AI models. Supports text-to-image generation, image-to-image remixing, and targeted repair/editing."
+description_ar: "يمكنك إنشاء الصور وإعادة مزجها وتحريرها باستخدام نماذج الذكاء الاصطناعي الخاصة بـ fal.ai. يدعم إنشاء نص إلى صورة وإعادة مزج صورة إلى صورة والإصلاح/التحرير المستهدف."
+description_ms: "Jana, campur semula dan edit imej menggunakan model AI fal.ai. Menyokong penjanaan teks-ke-imej, campur semula imej-ke-imej serta pembaikan/penyuntingan bersasar."
+description_vi: "Sử dụng các mô hình AI của fal.ai để tạo, phối lại và chỉnh sửa hình ảnh. Hỗ trợ tạo văn bản thành hình ảnh, phối lại hình ảnh thành hình ảnh và sửa chữa/chỉnh sửa có mục tiêu."
 
 ---
 

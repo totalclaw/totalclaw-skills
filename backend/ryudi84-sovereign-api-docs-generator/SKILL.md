@@ -1,6 +1,10 @@
 ---
 name: API Documentation Generator
 description: 从代码自动生成全面的 API 文档。 REST、GraphQL、WebSocket 以及示例和架构。
+description_en: "Automatically generate comprehensive API documentation from code. REST, GraphQL, WebSocket, and examples and schemas."
+description_ar: "إنشاء وثائق API الشاملة تلقائيًا من التعليمات البرمجية. REST وGraphQL وWebSocket والأمثلة والمخططات."
+description_ms: "Jana dokumentasi API yang menyeluruh secara automatik daripada kod. REST, GraphQL, WebSocket serta contoh dan seni bina."
+description_vi: "Tự động tạo tài liệu API toàn diện từ mã. REST, GraphQL, WebSocket cùng ví dụ và kiến trúc."
 
 ---
 

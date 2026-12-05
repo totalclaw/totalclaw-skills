@@ -1,6 +1,10 @@
 ---
 name: vision-tagger
 description: 使用 Apple Vision 框架（仅限 macOS）标记和注释图像。检测面部、身体、手、文本 (OCR)、条形码、物体、场景标签和显着区域。用于图像分析、照片标记、姿势监控或任何需要图像计算机视觉的任务。
+description_en: "Label and annotate images using the Apple Vision framework (macOS only). Detect faces, bodies, hands, text (OCR), barcodes, objects, scene labels and salient regions. Use it for image analysis, photo tagging, pose monitoring, or any task that requires image computer vision."
+description_ar: "قم بتسمية الصور والتعليق عليها باستخدام إطار عمل Apple Vision (macOS فقط). اكتشف الوجوه والأجسام والأيدي والنص (OCR) والرموز الشريطية والأشياء وتسميات المشهد والمناطق البارزة. استخدمه لتحليل الصور أو وضع علامات على الصور أو مراقبة الوضع أو أي مهمة تتطلب رؤية الكمبيوتر للصورة."
+description_ms: "Gunakan rangka kerja Apple Vision (macOS sahaja) untuk menanda dan menganotasi imej. Kesan muka, badan, tangan, teks (OCR), kod bar, objek, label senario dan kawasan menonjol. Gunakan untuk analisis imej, penandaan foto, pemantauan postur atau sebarang tugas yang memerlukan penglihatan komputer imej."
+description_vi: "Sử dụng khung Apple Vision (chỉ macOS) để gắn nhãn và chú thích hình ảnh. Phát hiện khuôn mặt, cơ thể, bàn tay, văn bản (OCR), mã vạch, đối tượng, nhãn cảnh và vùng nổi bật. Dùng cho phân tích hình ảnh, gắn nhãn ảnh, giám sát tư thế hoặc bất kỳ tác vụ thị giác máy tính nào cần hình ảnh."
 homepage: https://clawhub.ai/skills/vision-tagger
 metadata: {"clawdbot":{"emoji":"👁️","requires":{"os":"macos","bins":["swiftc","python3"]},"install":[{"id":"xcode","kind":"shell","command":"xcode-select --install","label":"Install Xcode CLI tools"},{"id":"pillow","kind":"shell","command":"pip3 install Pillow","label":"Install Pillow"}]}}
 ---

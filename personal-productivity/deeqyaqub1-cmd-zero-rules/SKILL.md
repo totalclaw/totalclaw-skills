@@ -1,6 +1,10 @@
 ---
 name: zero-rules
 description: "在进入法学硕士之前拦截确定性任务（数学、时间、货币、文件、日程安排）。通过零 API 调用在本地解决简单查询，节省 50-70% 的令牌成本。"
+description_en: "Intercept deterministic tasks (maths, time, money, documents, scheduling) before entering the LL.M. Resolve simple queries locally with zero API calls, saving 50-70% on token costs."
+description_ar: "اعتراض المهام الحتمية (الرياضيات، الوقت، المال، المستندات، الجدولة) قبل دخول ماجستير. قم بحل الاستعلامات البسيطة محليًا بدون أي مكالمات API، مما يوفر 50-70% من تكاليف الرمز المميز."
+description_ms: "Pintas tugas deterministik (matematik, masa, mata wang, fail, jadual) sebelum memasuki LLM. Selesaikan pertanyaan mudah secara setempat melalui panggilan API sifar, menjimatkan 50-70% kos token."
+description_vi: "Chặn các tác vụ xác định (toán học, thời gian, tiền tệ, tệp, lịch trình) trước khi vào LLM. Giải quyết các truy vấn đơn giản cục bộ thông qua lệnh gọi API bằng không, tiết kiệm 50-70% chi phí token."
 user-invocable: true
 homepage: https://cascadeai.dev
 metadata: {"openclaw":{"emoji":"🔥","requires":{"bins":["node"]}}}

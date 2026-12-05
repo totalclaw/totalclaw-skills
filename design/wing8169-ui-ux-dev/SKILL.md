@@ -2,6 +2,10 @@
 name: ui-designer
 description: |
   根据自然语言提示生成并提供实时 HTML/CSS/JS UI 设计。当用户要求设计、创建、构建网站、登陆页面、UI、仪表板、网页或前端模型或对其进行原型设计时使用。还会触发更新、调整或迭代先前生成的设计的请求。取代传统的 UI 设计 + 前端开发工作流程。
+description_en: "Generate and deliver live HTML/CSS/JS UI designs from natural language prompts. Use when users ask to design, create, build a website, landing page, UI, dashboard, web page, or frontend mockup, or to prototype one. Also triggers on requests to update, tweak, or iterate on a previously generated design. Replaces the traditional UI design + frontend development workflow."
+description_ar: "توليد وتقديم تصميم واجهة HTML/CSS/JS مباشر بناءً على مطالبة باللغة الطبيعية. يُستخدم عندما يطلب المستخدم تصميم أو إنشاء أو بناء موقع أو صفحة هبوط أو واجهة أو لوحة تحكم أو صفحة ويب أو نموذج واجهة أمامية أو النمذجة الأولية لها. يُفعَّل أيضًا عند طلبات تحديث أو تعديل أو تكرار التصاميم المولدة سابقًا. يحل محل سير عمل تصميم الواجهة + تطوير الواجهة الأمامية التقليدي."
+description_ms: "Jana dan sediakan reka bentuk UI HTML/CSS/JS masa nyata berdasarkan gesaan bahasa semula jadi. Digunakan apabila pengguna meminta untuk mereka bentuk, mencipta, membina laman web, halaman pendaratan, UI, papan pemuka, halaman web atau model bahagian hadapan, atau membuat prototaipnya. Turut dicetuskan oleh permintaan untuk mengemas kini, melaraskan atau mengulang reka bentuk yang dijana sebelum ini. Menggantikan aliran kerja reka bentuk UI + pembangunan bahagian hadapan tradisional."
+description_vi: "Tạo và cung cấp thiết kế UI HTML/CSS/JS trực tiếp dựa trên lời nhắc ngôn ngữ tự nhiên. Sử dụng khi người dùng yêu cầu thiết kế, tạo, xây dựng trang web, trang đích, UI, bảng điều khiển, trang web hoặc mô hình frontend hay tạo nguyên mẫu cho chúng. Cũng kích hoạt các yêu cầu cập nhật, điều chỉnh hoặc lặp lại thiết kế đã tạo trước đó. Thay thế quy trình thiết kế UI + phát triển frontend truyền thống."
 
 ---
 

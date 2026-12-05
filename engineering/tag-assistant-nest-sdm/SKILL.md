@@ -1,6 +1,10 @@
 ---
 name: nest-sdm
 description: 通过 Google 智能设备管理 (SDM) API 控制 Nest 恒温器、门铃和摄像头。
+description_en: "Control Nest thermostats, doorbells, and cameras with Google Smart Device Management (SDM) API."
+description_ar: "تحكم في أجهزة تنظيم الحرارة وأجراس الأبواب والكاميرات من Nest باستخدام إدارة الأجهزة الذكية من Google (SDM) API."
+description_ms: "Kawal termostat, loceng pintu dan kamera Nest melalui Google Smart Device Management (SDM) API."
+description_vi: "Điều khiển Nest Thermostat, chuông cửa và camera qua Google Smart Device Management (SDM) API."
 metadata:
   openclaw:
     emoji: "🏠"

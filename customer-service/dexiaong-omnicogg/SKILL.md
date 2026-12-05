@@ -1,6 +1,10 @@
 ---
 name: omnicog
 description: OpenClaw 的通用服务集成 — 使用单个 API 连接 Reddit、Steam、Spotify、GitHub、Discord 等。
+description_en: "Universal service integration for OpenClaw — Connect to Reddit, Steam, Spotify, GitHub, Discord, and more using a single API."
+description_ar: "تكامل الخدمة الشاملة لـ OpenClaw - اتصل بـ Reddit وSteam وSpotify وGitHub وDiscord والمزيد باستخدام API واحد."
+description_ms: "Integrasi perkhidmatan generik untuk OpenClaw — sambungkan Reddit, Steam, Spotify, GitHub, Discord dan lain-lain menggunakan satu sambungan API."
+description_vi: "Tích hợp dịch vụ phổ quát của OpenClaw — kết nối Reddit, Steam, Spotify, GitHub, Discord và hơn thế nữa bằng một API duy nhất."
 metadata:
   openclaw:
     version: "1.0.0"

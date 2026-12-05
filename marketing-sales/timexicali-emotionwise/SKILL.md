@@ -1,6 +1,10 @@
 ---
 name: emotionwise
 description: 使用 EmotionWise API（28 个标签，EN/ES）分析文本中的情绪和讽刺。
+description_en: "Analyze text for emotion and sarcasm using EmotionWise API (28 tags, EN/ES)."
+description_ar: "قم بتحليل النص بحثًا عن المشاعر والسخرية باستخدام EmotionWise API (28 علامة، EN/ES)."
+description_ms: "Analisis emosi dan sindiran dalam teks menggunakan EmotionWise API (28 label, EN/ES)."
+description_vi: "Phân tích cảm xúc và sự mỉa mai trong văn bản bằng EmotionWise API (28 nhãn, EN/ES)."
 metadata: {"openclaw":{"emoji":"🧠","homepage":"https://emotionwise.ai","requires":{"env":["EMOTIONWISE_API_KEY"]},"primaryEnv":"EMOTIONWISE_API_KEY"}}
 user-invocable: true
 ---

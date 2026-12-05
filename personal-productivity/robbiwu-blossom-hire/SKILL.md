@@ -2,6 +2,10 @@
 name: blossom-hire
 version: 1.2.5
 description: 在 Blossom 中发布工作、任务或带薪轮班以雇用本地帮助，然后检查符合条件的候选人。
+description_en: "Post a job, assignment, or paid shift in Blossom to hire local help and check out qualified candidates."
+description_ar: "انشر وظيفة أو مهمة أو مناوبة مدفوعة الأجر في Blossom لتوظيف مساعدة محلية والتحقق من المرشحين المؤهلين."
+description_ms: "Terbitkan kerja, tugasan atau syif bergaji di Blossom untuk mengupah bantuan tempatan, kemudian semak calon yang layak."
+description_vi: "Đăng công việc, nhiệm vụ hoặc ca làm có lương trên Blossom để thuê trợ giúp địa phương, sau đó kiểm tra các ứng viên đủ điều kiện."
 
 ---
 

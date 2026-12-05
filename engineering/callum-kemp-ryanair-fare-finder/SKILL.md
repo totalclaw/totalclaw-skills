@@ -7,6 +7,10 @@ description: |
   参数、按星期几过滤或按价格和货币限制结果。
   处理所有票价查找器查询参数，包括乘客数量、日期范围、
   灵活的日期和促销代码。
+description_en: "Build and explain Ryanair fare finder URL for cheap flight searches. Use when users want to find cheap flights departing from specific UK airports, configure departure/return time windows, set overnight or multi-night trip parameters, filter by day of week, or limit results by price and currency. Handles all fare finder query parameters, including passenger count, date ranges, flexible dates, and promo codes."
+description_ar: "بناء وشرح أداة البحث عن أسعار Ryanair URL للبحث عن الرحلات الرخيصة. يُستخدم عندما يريد المستخدم العثور على رحلات رخيصة من مطار بريطاني محدد، أو ضبط نوافذ أوقات المغادرة/العودة، أو إعداد معاملات رحلات ليلية أو متعددة الليالي، أو التصفية حسب يوم الأسبوع، أو تقييد النتائج حسب السعر والعملة. يتعامل مع جميع معاملات البحث عن الأسعار، بما في ذلك عدد المسافرين ونطاقات التواريخ والتواريخ المرنة ورموز العروض."
+description_ms: "Bina dan terangkan URL pencari tambang Ryanair untuk carian penerbangan murah. Digunakan apabila pengguna ingin mencari penerbangan murah dari lapangan terbang UK tertentu, mengkonfigurasi tetingkap masa berlepas/pulang, Tetapan parameter perjalanan bermalam atau berbilang malam, menapis mengikut hari dalam seminggu atau mengehadkan hasil mengikut harga dan mata wang. Mengendalikan semua parameter pertanyaan pencari tambang, termasuk bilangan penumpang, julat tarikh, tarikh fleksibel dan kod promosi."
+description_vi: "Xây dựng và giải thích URL tra cứu giá vé Ryanair để tìm chuyến bay giá rẻ. Dùng khi người dùng muốn tìm chuyến bay giá rẻ từ một sân bay cụ thể ở Anh, cấu hình khung thời gian khởi hành/trở về, tham số Cài đặt chuyến qua đêm hoặc nhiều đêm, lọc theo ngày trong tuần hoặc giới hạn kết quả theo giá và tiền tệ. Xử lý tất cả tham số truy vấn của công cụ tra cứu giá vé, bao gồm số lượng hành khách, phạm vi ngày, ngày linh hoạt và mã khuyến mãi."
 compatibility: Requires network access to reach ryanair.com fare-finder pages.
 metadata:
   author: Callum Kemp

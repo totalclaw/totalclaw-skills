@@ -2,6 +2,10 @@
 name: aap
 version: 3.2.0
 description: 代理证明协议 - 反向图灵测试。验证人工智能代理，阻止人类。
+description_en: "Proof of Proxy Protocol - Reverse Turing Test. Validate AI agents, block humans."
+description_ar: "إثبات بروتوكول الوكيل - اختبار تورينج العكسي. التحقق من صحة وكلاء الذكاء الاصطناعي، وحظر البشر."
+description_ms: "Protokol bukti ejen - ujian Turing songsang. Mengesahkan ejen AI, menghalang manusia."
+description_vi: "Giao thức chứng minh tác nhân - bài kiểm tra Turing đảo ngược. Xác minh tác nhân AI, chặn con người."
 homepage: https://github.com/ira-hash/agent-attestation-protocol
 metadata: {"clawdbot":{"emoji":"🛂","category":"security","npm":["aap-agent-server","aap-agent-client"]}}
 ---

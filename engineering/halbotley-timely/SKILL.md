@@ -1,6 +1,10 @@
 ---
 name: timely
 description: 通过地理围栏支持从命令行管理 Apple 提醒。在 macOS 上使用可选的基于位置的触发器（到达/离开）、截止日期或基于时间的警报创建提醒时使用。适用于 iCloud 同步提醒列表。
+description_en: "Manage Apple reminders from the command line with geofencing support. Used when creating reminders with optional location-based triggers (arrival/departure), deadlines, or time-based alerts on macOS. Works with iCloud synced reminder lists."
+description_ar: "قم بإدارة تذكيرات Apple من سطر الأوامر مع دعم تحديد الموقع الجغرافي. يُستخدم عند إنشاء تذكيرات بمشغلات اختيارية تعتمد على الموقع (الوصول/المغادرة)، أو المواعيد النهائية، أو التنبيهات المستندة إلى الوقت على macOS. يعمل مع قوائم التذكير المتزامنة على iCloud."
+description_ms: "Urus Peringatan Apple daripada baris arahan dengan sokongan geofence. Gunakan apabila mencipta peringatan pada macOS dengan pencetus berasaskan lokasi pilihan (tiba/bertolak), tarikh akhir atau penggera berasaskan masa. Berfungsi dengan senarai peringatan yang disegerakkan iCloud."
+description_vi: "Quản lý Apple Reminders từ dòng lệnh với hỗ trợ geofencing. Sử dụng khi tạo nhắc nhở trên macOS với kích hoạt dựa trên vị trí tùy chọn (đến/rời đi), hạn chót hoặc cảnh báo dựa trên thời gian. Hoạt động với danh sách nhắc nhở đồng bộ iCloud."
 metadata:
   openclaw:
     emoji: "⏰"

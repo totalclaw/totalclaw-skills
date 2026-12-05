@@ -1,6 +1,10 @@
 ---
 name: ai-displacement-monitor
 description: 监测人工智能驱动的白领劳动力流失和宏观金融溢出的预警信号。当您需要针对就业、消费和信贷压力的实用指标框架、阈值、警报逻辑和简明风险更新时使用。
+description_en: "Monitoring for early warning signs of AI-driven white-collar labor displacement and macro-financial spillovers. Use when you need a practical indicator framework, thresholds, alert logic and concise risk updates for employment, consumption and credit stress."
+description_ar: "رصد علامات الإنذار المبكر لنزوح العمالة ذات الياقات البيضاء بسبب الذكاء الاصطناعي والآثار غير المباشرة على المستوى المالي الكلي. استخدمه عندما تحتاج إلى إطار مؤشر عملي، وعتبات، ومنطق تنبيه، وتحديثات موجزة للمخاطر المتعلقة بالتوظيف والاستهلاك والضغوط الائتمانية."
+description_ms: "Pantau isyarat amaran awal bagi gangguan tenaga kerja kolar putih dipacu AI dan limpahan makro-kewangan. Gunakan apabila anda memerlukan rangka kerja metrik praktikal, ambang, logik amaran dan kemas kini risiko ringkas untuk tekanan pekerjaan, penggunaan dan kredit."
+description_vi: "Giám sát tín hiệu cảnh báo sớm về sự dịch chuyển lao động cổ cồn trắng do AI và tác động lan tỏa tài chính vĩ mô. Dùng khi bạn cần khung chỉ số thực tiễn, ngưỡng, logic cảnh báo và cập nhật rủi ro ngắn gọn về việc làm, tiêu dùng và áp lực tín dụng."
 
 ---
 

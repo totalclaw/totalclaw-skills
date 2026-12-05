@@ -1,6 +1,10 @@
 ---
 name: perpetua
 description: OAuth 代理，用于使用单个 API 密钥通过 Perpetua.sh 托管 API 调用外部 API（Oura、Google 日历等）。在获取 Oura 数据、Google 日历事件或管理 OAuth 连接时使用。
+description_en: "OAuth proxy for calling external API (Oura, Google Calendar, etc.) hosted via Perpetua.sh using a single API key. Used when getting Oura data, Google Calendar events, or managing OAuth connections."
+description_ar: "وكيل OAuth للاتصال الخارجي API ( Oura، تقويم Google، وما إلى ذلك) المستضاف عبر Perpetua.sh باستخدام مفتاح API واحد. يُستخدم عند الحصول على بيانات Oura، أو أحداث تقويم Google، أو إدارة اتصالات OAuth."
+description_ms: "Ejen OAuth untuk memanggil API luaran (Oura, Google Calendar, dll.) melalui Perpetua.sh menggunakan satu kunci API. Gunakan apabila mendapatkan data Oura, acara Google Calendar atau mengurus sambungan OAuth."
+description_vi: "Proxy OAuth để gọi API bên ngoài (Oura, Google Lịch, v.v.) qua Perpetua.sh bằng một khóa API duy nhất. Dùng khi lấy dữ liệu Oura, sự kiện Google Lịch hoặc quản lý kết nối OAuth."
 version: "1.0.0"
 read_when:
   - User asks about Oura Ring data (sleep, readiness, activity, workouts, HRV)

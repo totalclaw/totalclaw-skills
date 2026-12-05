@@ -1,6 +1,10 @@
 ---
 name: clean-pytest
 description: 使用基于 Fake 的测试、契约测试和依赖项注入模式编写干净、可维护的 pytest 测试。在为 Python/MCP 项目设置测试套件、为外部依赖项创建 Fakes、编写契约测试或使用固定装置和参数化实现测试模式时使用。
+description_en: "Write clean, maintainable pytest tests using Fake-based testing, contract testing and dependency injection patterns. Use when creating test suites for Python/MCP projects Settings, creating Fakes for external dependencies, writing contract tests, or implementing test patterns using fixtures and parameterization."
+description_ar: "اكتب اختبارات pytest نظيفة وقابلة للصيانة باستخدام الاختبارات المزيفة واختبار العقود وأنماط حقن التبعية. يُستخدم عند إنشاء مجموعات اختبار لمشاريع Python/MCP الإعدادات، أو إنشاء وهمية للتبعيات الخارجية، أو كتابة اختبارات العقود، أو تنفيذ أنماط الاختبار باستخدام التركيبات والمعلمات."
+description_ms: "Tulis ujian pytest yang bersih dan boleh diselenggara menggunakan corak ujian berasaskan Fake, ujian kontrak dan suntikan kebergantungan. Gunakan semasa menulis suite ujian untuk projek Python/MCP, mencipta Fake untuk kebergantungan luaran, menulis ujian kontrak atau melaksanakan corak ujian dengan fixture dan parameterisasi."
+description_vi: "Viết các bài kiểm tra pytest sạch, dễ bảo trì bằng cách sử dụng các mẫu kiểm thử dựa trên Fake, kiểm thử hợp đồng và chèn phụ thuộc. Sử dụng khi tạo bộ kiểm thử cho dự án Python/MCP, tạo Fakes cho các phụ thuộc bên ngoài, viết kiểm thử hợp đồng hoặc triển khai các mẫu kiểm thử với fixture và tham số hóa."
 license: MIT
 metadata:
   emoji: "🧪"

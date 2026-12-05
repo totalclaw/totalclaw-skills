@@ -1,6 +1,10 @@
 ---
 name: yumstock
 description: Macro-gated US stock analysis combining technical indicators, fundamentals, and macro environment with weighted scoring and Buy/Hold/Sell verdicts.
+description_zh: "宏观门控的美股分析，结合技术指标、基本面和宏观环境，采用加权评分并给出买入/持有/卖出结论。"
+description_ar: "تحليل أسهم أمريكية مقيّد بالماكرو يجمع المؤشرات الفنية والأساسيات والبيئة الكلية مع تقييم مرجّح وأحكام شراء/احتفاظ/بيع."
+description_ms: "Analisis saham AS berpagar makro yang menggabungkan penunjuk teknikal, asas dan persekitaran makro dengan pemarkahan berwajaran dan keputusan Beli/Pegang/Jual."
+description_vi: "Phân tích cổ phiếu Mỹ có cổng vĩ mô kết hợp chỉ báo kỹ thuật, cơ bản và môi trường vĩ mô với chấm điểm có trọng số và phán quyết Mua/Giữ/Bán."
 ---
 
 # Three-Pillar Weighted Stock Analysis Skill

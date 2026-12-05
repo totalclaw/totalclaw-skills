@@ -1,6 +1,10 @@
 ---
 name: hive-mind
 description: 使用共享 TiDB Zero 数据库在多个代理之间同步内存。
+description_en: "Use a shared TiDB Zero database to synchronize memory across multiple brokers."
+description_ar: "استخدم قاعدة بيانات TiDB Zero المشتركة لمزامنة الذاكرة عبر وسطاء متعددين."
+description_ms: "Gunakan pangkalan data TiDB Zero yang dikongsi untuk menyegerakkan memori antara berbilang ejen."
+description_vi: "Sử dụng cơ sở dữ liệu TiDB Zero dùng chung để đồng bộ bộ nhớ giữa nhiều tác nhân."
 metadata:
   openclaw:
     emoji: 🐝

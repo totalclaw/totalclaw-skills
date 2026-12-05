@@ -1,6 +1,10 @@
 ---
 name: computer-use
 description: Full desktop computer use for headless Linux servers. Xvfb + XFCE virtual desktop with xdotool automation. 17 actions (click, type, scroll, screenshot, drag, etc). Unlike OpenClaw's browser tool, operates at the X11 level so websites cannot detect automation. Includes VNC for live viewing.
+description_zh: "面向无头 Linux 服务器的完整桌面计算机使用。Xvfb + XFCE 虚拟桌面，配合 xdotool 自动化。17 种操作（点击、输入、滚动、截图、拖拽等）。与 TotalClaw 的浏览器工具不同，它在 X11 层面运行，因此网站无法检测到自动化。包含用于实时查看的 VNC。"
+description_ar: "استخدام كامل لسطح مكتب الحاسوب لخوادم Linux بلا واجهة. سطح مكتب افتراضي Xvfb + XFCE مع أتمتة xdotool. 17 إجراءً (نقر، كتابة، تمرير، لقطة شاشة، سحب، إلخ). على عكس أداة المتصفح في TotalClaw، يعمل على مستوى X11 بحيث لا تستطيع المواقع اكتشاف الأتمتة. يتضمن VNC للمشاهدة المباشرة."
+description_ms: "Penggunaan komputer desktop penuh untuk pelayan Linux tanpa kepala. Desktop maya Xvfb + XFCE dengan automasi xdotool. 17 tindakan (klik, taip, tatal, tangkapan skrin, seret, dll). Berbeza daripada alat pelayar TotalClaw, beroperasi pada tahap X11 supaya laman web tidak dapat mengesan automasi. Termasuk VNC untuk paparan langsung."
+description_vi: "Sử dụng toàn bộ máy tính để bàn cho máy chủ Linux không giao diện. Máy tính ảo Xvfb + XFCE với tự động hóa xdotool. 17 thao tác (nhấp, gõ, cuộn, chụp màn hình, kéo, v.v.). Khác với công cụ trình duyệt của TotalClaw, hoạt động ở mức X11 nên website không thể phát hiện tự động hóa. Bao gồm VNC để xem trực tiếp."
 version: 1.2.1
 ---
 

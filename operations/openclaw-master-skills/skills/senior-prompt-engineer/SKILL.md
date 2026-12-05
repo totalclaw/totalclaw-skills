@@ -1,6 +1,13 @@
 ---
 name: "senior-prompt-engineer"
 description: This skill should be used when the user asks to "optimize prompts", "design prompt templates", "evaluate LLM outputs", "build agentic systems", "implement RAG", "create few-shot examples", "analyze token usage", or "design AI workflows". Use for prompt engineering patterns, LLM evaluation frameworks, agent architectures, and structured output design.
+description_zh: "当用户要求“优化提示词”“设计提示词模板”“评估 LLM 输出”“构建代理系统”“实现 RAG”“创建少样本示例”“分析 token 用量”或“设计 AI 工作流”时，应使用此技能。适用于提示词工程模式、LLM 评估框架、代理架构和结构化输出设计。"
+description_ar: >-
+  ينبغي استخدام هذه المهارة عندما يطلب المستخدم "تحسين المطالبات"، أو "تصميم قوالب المطالبات"، أو "تقييم مخرجات LLM"، أو "بناء أنظمة وكلاء"، أو "تنفيذ RAG"، أو "إنشاء أمثلة قليلة"، أو "تحليل استخدام الرموز"، أو "تصميم سير عمل الذكاء الاصطناعي". استخدمها لأنماط هندسة المطالبات، وأطر تقييم LLM، ومعماريات الوكلاء، وتصميم المخرجات المهيكلة.
+description_ms: >-
+  Kemahiran ini patut digunakan apabila pengguna meminta untuk "optimumkan prompt", "reka templat prompt", "nilai output LLM", "bina sistem agen", "laksanakan RAG", "cipta contoh few-shot", "analisis penggunaan token", atau "reka aliran kerja AI". Gunakan untuk corak kejuruteraan prompt, rangka kerja penilaian LLM, seni bina agen, dan reka bentuk output berstruktur.
+description_vi: >-
+  Kỹ năng này nên được dùng khi người dùng yêu cầu "tối ưu prompt", "thiết kế mẫu prompt", "đánh giá đầu ra LLM", "xây dựng hệ thống agent", "triển khai RAG", "tạo ví dụ few-shot", "phân tích mức sử dụng token" hoặc "thiết kế quy trình AI". Dùng cho các mẫu kỹ thuật prompt, framework đánh giá LLM, kiến trúc agent và thiết kế đầu ra có cấu trúc.
 ---
 
 # Senior Prompt Engineer

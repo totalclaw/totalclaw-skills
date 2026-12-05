@@ -1,6 +1,10 @@
 ---
 name: near-dca
 description: NEAR 代币的美元成本平均，具有灵活的调度、性能跟踪和取消支持。
+description_en: "NEAR tokens are dollar-cost averaged with flexible scheduling, performance tracking, and cancellation support."
+description_ar: "يتم حساب متوسط تكلفة الرموز المميزة NEAR بالدولار مع جدولة مرنة وتتبع الأداء ودعم الإلغاء."
+description_ms: "Purata kos dolar token NEAR dengan penjadualan fleksibel, penjejakan prestasi dan sokongan pembatalan."
+description_vi: "Trung bình chi phí bằng USD cho token NEAR, với lịch trình linh hoạt, theo dõi hiệu suất và hỗ trợ hủy bỏ."
 
 ---
 # NEAR DCA Skill

@@ -1,6 +1,10 @@
 ---
 name: mupibox-media-db
 description: 通过 MuPiBox 后端 API 管理 MuPiBox 媒体数据库 (data.json)：列出、添加、删除、移动、编辑字段和恢复条目。
+description_en: "Manage the MuPiBox media database (data.json) via the MuPiBox backend API: list, add, delete, move, edit fields and restore entries."
+description_ar: "إدارة قاعدة بيانات وسائط MuPiBox (data.json) عبر الواجهة الخلفية MuPiBox API: قائمة الحقول وإضافة وحذف ونقل وتحرير واستعادة الإدخالات."
+description_ms: "Urus pangkalan data media MuPiBox (data.json) melalui backend MuPiBox API: senaraikan, tambah, padam, alih, edit medan dan pulihkan entri."
+description_vi: "Quản lý cơ sở dữ liệu phương tiện MuPiBox (data.json) thông qua phần phụ trợ MuPiBox API: liệt kê, thêm, xóa, di chuyển, chỉnh sửa trường và khôi phục mục."
 
 ---
 

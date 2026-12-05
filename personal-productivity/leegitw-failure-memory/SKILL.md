@@ -2,6 +2,10 @@
 name: failure-memory
 version: 1.5.0
 description: 停止犯同样的错误——将失败转变为防止再次发生的模式
+description_en: "Stop making the same mistakes – turn failures into patterns that prevent them from happening again"
+description_ar: "توقف عن ارتكاب نفس الأخطاء – حوّل الفشل إلى أنماط تمنع حدوثه مرة أخرى"
+description_ms: "Hentikan kesilapan yang sama—ubah kegagalan menjadi corak untuk mengelakkannya berulang"
+description_vi: "Ngừng mắc lại cùng lỗi — biến thất bại thành mẫu để ngăn tái diễn"
 author: Live Neon <contact@liveneon.dev>
 homepage: https://github.com/live-neon/skills/tree/main/agentic/failure-memory
 repository: leegitw/failure-memory

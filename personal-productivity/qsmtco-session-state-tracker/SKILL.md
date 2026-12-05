@@ -1,6 +1,10 @@
 ---
 name: session-state-tracker
 description: 跨压缩和通过生命周期挂钩重新启动的持久会话状态管理
+description_en: "Persistent Session state management across compactions and restarts via lifecycle hooks"
+description_ar: "إدارة حالة جلسة المستمرة عبر عمليات الضغط وإعادة التشغيل عبر خطافات دورة الحياة"
+description_ms: "Pengurusan keadaan Sesi berterusan merentas pemampatan dan dimulakan semula melalui cangkuk kitaran hayat"
+description_vi: "Quản lý trạng thái Phiên bền vững qua nén và khởi động lại thông qua móc vòng đời"
 version: 2.0.0
 author: qsmtco
 license: MIT

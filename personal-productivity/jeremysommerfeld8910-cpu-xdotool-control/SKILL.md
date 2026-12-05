@@ -2,6 +2,14 @@
 name: xdotool-control
 description: |
   使用 xdotool 实现鼠标和键盘自动化。单击 Chrome 扩展程序图标、输入 GUI 应用程序、切换浏览器选项卡、自动化桌面 UI 或在没有浏览器中继的情况下运行屏幕截图-验证-单击循环时使用。触发条件：“单击扩展图标”、“单击坐标”、“在窗口中键入”、“切换选项卡”、“自动鼠标”、“屏幕截图并单击”、“xdotool”、“桌面自动化”、“无中继的 GUI 自动化”。
+description_en: >-
+  Use xdotool for mouse and keyboard automation. Use when clicking Chrome extension icons, typing into GUI apps, switching browser tabs, automating desktop UI, or running screenshot-verify-click loops without browser relay. Triggers: "click extension icon", "click coordinates", "type in window", "switch tabs", "automate mouse", "screenshot and click", "xdotool", "desktop automation", "GUI automation without relay".
+description_ar: >-
+  أتمتة الماوس ولوحة المفاتيح باستخدام xdotool. استخدمه عند النقر على أيقونة إضافة Chrome، أو الكتابة في تطبيق GUI، أو تبديل علامات تبويب المتصفح، أو أتمتة واجهة سطح المكتب، أو تشغيل حلقة لقطة شاشة-تحقق-نقر دون مرحّل متصفح. شروط التفعيل: "انقر على أيقونة الإضافة"، "انقر على الإحداثيات"، "اكتب في النافذة"، "بدّل علامة التبويب"، "أتمتة الماوس"، "لقطة شاشة وانقر"، "xdotool"، "أتمتة سطح المكتب"، "أتمتة GUI دون مرحّل".
+description_ms: >-
+  Automasi tetikus dan papan kekunci menggunakan xdotool. Gunakan apabila mengklik ikon sambungan Chrome, menaip dalam aplikasi GUI, menukar tab pelayar, mengautomasi UI desktop atau menjalankan gelung tangkap skrin-sahkan-klik tanpa relay pelayar. Pencetus: "klik ikon sambungan", "klik koordinat", "taip dalam tetingkap", "tukar tab", "automasi tetikus", "tangkap skrin dan klik", "xdotool", "automasi desktop", "automasi GUI tanpa relay".
+description_vi: >-
+  Tự động hóa chuột và bàn phím bằng xdotool. Dùng khi nhấp biểu tượng tiện ích Chrome, nhập vào ứng dụng GUI, chuyển tab trình duyệt, tự động hóa UI máy tính để bàn hoặc chạy vòng lặp chụp màn hình-xác minh-nhấp mà không cần chuyển tiếp trình duyệt. Điều kiện kích hoạt: "nhấp biểu tượng tiện ích", "nhấp tọa độ", "gõ trong cửa sổ", "chuyển tab", "tự động chuột", "chụp màn hình và nhấp", "xdotool", "tự động hóa máy tính để bàn", "tự động hóa GUI không chuyển tiếp".
 
 ---
 

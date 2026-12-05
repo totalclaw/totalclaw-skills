@@ -1,6 +1,10 @@
 ---
 name: taskflow
 description: Structured project/task management for OpenClaw agents — markdown-first authoring, SQLite-backed querying, bidirectional sync, CLI, Apple Notes integration.
+description_zh: "为 TotalClaw 代理提供结构化项目/任务管理——Markdown 优先编写、SQLite 支持的查询、双向同步、CLI、Apple Notes 集成。"
+description_ar: "إدارة منظمة للمشاريع/المهام لوكلاء TotalClaw — تأليف قائم على Markdown أولاً، واستعلام مدعوم بـ SQLite، ومزامنة ثنائية الاتجاه، وCLI، وتكامل مع Apple Notes."
+description_ms: "Pengurusan projek/tugasan berstruktur untuk ejen TotalClaw — penulisan berasaskan markdown, pertanyaan berasaskan SQLite, penyegerakan dua hala, CLI, integrasi Apple Notes."
+description_vi: "Quản lý dự án/tác vụ có cấu trúc cho agent TotalClaw — soạn thảo ưu tiên markdown, truy vấn dựa trên SQLite, đồng bộ hai chiều, CLI, tích hợp Apple Notes."
 metadata:
   {
     "openclaw":

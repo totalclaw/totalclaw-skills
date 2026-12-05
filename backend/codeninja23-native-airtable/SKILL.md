@@ -1,6 +1,10 @@
 ---
 name: airtable
 description: 直接通过 Airtable API 读取 Airtable 基础、表格和记录。当您需要来自 Airtable 的电子表格/数据库数据时使用。直接调用 api.airtable.com，无需第三方代理。
+description_en: "Read Airtable bases, tables and records directly through Airtable API. Used when you need spreadsheet/database data from Airtable. Call api.airtable.com directly, no third-party proxy required."
+description_ar: "اقرأ قواعد Airtable والجداول والسجلات مباشرة من خلال Airtable API. يُستخدم عندما تحتاج إلى بيانات جدول البيانات/قاعدة البيانات من Airtable. اتصل بـ api.airtable.com مباشرة، دون الحاجة إلى وكيل خارجي."
+description_ms: "Baca asas, jadual dan rekod Airtable terus melalui API Airtable. Gunakan apabila anda perlukan data hamparan/pangkalan data daripada Airtable. Panggil api.airtable.com terus, tanpa proksi pihak ketiga."
+description_vi: "Đọc trực tiếp cơ sở, bảng và bản ghi Airtable qua Airtable API. Dùng khi bạn cần dữ liệu bảng tính/cơ sở dữ liệu từ Airtable. Gọi thẳng api.airtable.com, không cần proxy bên thứ ba."
 metadata:
   openclaw:
     requires:

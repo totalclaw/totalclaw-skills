@@ -1,6 +1,10 @@
 ---
 name: youtube-transcript
 description: Fetch and summarize YouTube video transcripts. Use when asked to summarize, transcribe, or extract content from YouTube videos. Handles transcript fetching via residential IP proxy to bypass YouTube's cloud IP blocks.
+description_zh: "获取并总结 YouTube 视频转录文本。当被要求总结、转录或提取 YouTube 视频内容时使用。通过住宅 IP 代理处理转录文本获取，以绕过 YouTube 的云 IP 封锁。"
+description_ar: "اجلب نصوص فيديوهات YouTube ولخّصها. استخدمها عند الطلب لتلخيص فيديوهات YouTube أو نسخها نصيًا أو استخراج محتواها. تتعامل مع جلب النصوص عبر وكيل IP سكني لتجاوز حجب YouTube لعناوين IP السحابية."
+description_ms: "Ambil dan ringkaskan transkrip video YouTube. Gunakan apabila diminta untuk meringkaskan, mentranskripsi atau mengekstrak kandungan daripada video YouTube. Mengendalikan pengambilan transkrip melalui proksi IP kediaman untuk memintas sekatan IP awan YouTube."
+description_vi: "Tải và tóm tắt bản ghi video YouTube. Dùng khi được yêu cầu tóm tắt, gỡ băng hoặc trích xuất nội dung từ video YouTube. Xử lý tải bản ghi qua proxy IP dân cư để vượt chặn IP đám mây của YouTube."
 ---
 
 # YouTube Transcript

@@ -1,6 +1,10 @@
 ---
 name: skill-father
 description: 权威的技能创造标准（Boss）。在创建或更新 OpenClaw 技能时使用，以便它们可移植、可重复、包括先决条件检查，并具有指导安装/入门流程，可将特定于计算机的配置保留在技能本地配置文件中。
+description_en: "The authoritative Skill Creation Standard (Boss). Use when creating or updating OpenClaw Skill so that they are portable, repeatable, include prerequisite checks, and have a guided installation/getting started process that keeps machine-specific configuration in the Skill local configuration file."
+description_ar: "المعيار الرسمي لإنشاء المهارات (رئيس). استخدمه عند إنشاء مهارات OpenClaw أو تحديثها بحيث تكون محمولة وقابلة للتكرار وتتضمن فحوصات المتطلبات الأساسية ولها عملية تثبيت/بدء إرشادية تحافظ على التكوين الخاص بالجهاز في ملف التكوين المحلي للمهارة."
+description_ms: "Piawaian penciptaan Kemahiran yang berwibawa (Boss). Gunakan semasa mencipta atau mengemas kini OpenClaw Kemahiran supaya ia mudah alih, boleh diulang, termasuk semakan prasyarat, dan mempunyai aliran pemasangan/permulaan yang membimbing, sambil menyimpan konfigurasi khusus komputer dalam fail konfigurasi setempat Kemahiran."
+description_vi: "Tiêu chuẩn tạo Kỹ năng có thẩm quyền (Boss). Dùng khi tạo hoặc cập nhật OpenClaw Kỹ năng để chúng có thể di động, lặp lại, bao gồm kiểm tra điều kiện tiên quyết và có hướng dẫn cài đặt/khởi đầu, giữ cấu hình riêng của từng máy trong tệp cấu hình cục bộ của Kỹ năng."
 
 ---
 

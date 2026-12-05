@@ -2,6 +2,10 @@
 name: claude-tmux
 description: |
   管理 tmux 会话中的 Claude Code 实例。用户通常为不同的项目创建单独的 tmux 会话。当您需要读取特定 tmux 会话/项目中最新的 Claude Code 响应、向其发送提示并获取响应或直接通过 tmux 运行 /compact（无需额外脚本）时，请使用此技能。
+description_en: "Manage Claude Code instances in tmux sessions. Users typically create separate tmux sessions for different projects. Use this skill when you need to read the latest Claude Code response in a specific tmux session/project, send it a prompt and get a response, or run /compact directly through tmux (no extra scripts needed)."
+description_ar: "إدارة مثيلات Claude Code داخل جلسات tmux. ينشئ المستخدمون عادةً جلسات tmux منفصلة لمشاريع مختلفة. استخدم هذه المهارة عندما تحتاج إلى قراءة أحدث استجابة Claude Code في جلسة tmux/مشروع معين، أو إرسال مطالبة إليها والحصول على استجابة، أو تشغيل /compact مباشرة عبر tmux (دون سكربت إضافي)."
+description_ms: "Urus instans Claude Code dalam Sesi tmux. Pengguna biasanya mencipta tmux Sesi berasingan untuk projek berbeza. Gunakan Kemahiran ini apabila anda perlu membaca respons Claude Code terkini dalam tmux Sesi/projek tertentu, menghantar gesaan kepadanya dan mendapatkan respons atau menjalankan /compact terus melalui tmux (tanpa skrip tambahan)."
+description_vi: "Quản lý phiên bản Claude Code trong Phiên tmux. Người dùng thường tạo Phiên tmux riêng cho từng dự án. Sử dụng Kỹ năng này khi bạn cần đọc phản hồi Claude Code mới nhất trong Phiên/dự án tmux cụ thể, gửi lời nhắc tới đó và nhận phản hồi hoặc chạy /compact trực tiếp qua tmux (không cần script bổ sung)."
 
 ---
 

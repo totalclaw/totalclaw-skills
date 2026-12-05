@@ -3,6 +3,10 @@ slug: joko-proactive-agent
 name: Joko Proactive Agent
 version: 1.0.0
 description: "Transform AI agents from task-followers into proactive partners that anticipate needs and continuously improve. Now with WAL Protocol, Working Buffer, Autonomous Crons, and battle-tested patterns. Part of the Hal Stack 🦞"
+description_zh: "将 AI 代理从任务执行者转变为能预判需求并持续改进的主动伙伴。现包含 WAL 协议、工作缓冲区、自主定时任务和久经考验的模式。Hal Stack 🦞 的一部分"
+description_ar: "تحويل وكلاء الذكاء الاصطناعي من متابعين للمهام إلى شركاء استباقيين يتوقعون الاحتياجات ويتحسنون باستمرار. الآن مع بروتوكول WAL، والمخزن المؤقت العامل، والمهام المجدولة المستقلة، وأنماط مجرّبة. جزء من Hal Stack 🦞"
+description_ms: "Ubah ejen AI daripada pengikut tugas kepada rakan kongsi proaktif yang menjangka keperluan dan terus meningkat. Kini dengan WAL Protocol, Working Buffer, Autonomous Crons dan corak yang telah teruji. Sebahagian daripada Hal Stack 🦞"
+description_vi: "Biến AI agent từ kẻ theo sau nhiệm vụ thành đối tác chủ động dự đoán nhu cầu và không ngừng cải thiện. Nay có WAL Protocol, Working Buffer, Autonomous Crons và các mẫu đã được kiểm chứng. Thuộc Hal Stack 🦞"
 author: oyi77
 ---
 

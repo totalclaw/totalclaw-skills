@@ -2,6 +2,14 @@
 name: skill-creator
 description: |
   创建有效技能的指南，通过专业知识、工作流程或工具集成来扩展代理的能力。当用户要求执行以下操作时，请使用此技能：(1) 创建新技能，(2) 创建技能，(3) 构建技能，(4) 设置技能，(5) 初始化技能，(6) 搭建技能，(7) 更新或修改现有技能，(8) 验证技能，(9) 了解技能结构，(10) 了解技能如何工作，或 (11) 获得有关技能设计模式的指导。触发诸如“创建一项技能”、“新技能”、“制定一项技能”、“X 的技能”、“我如何创建一项技能”或“帮助我建立一项技能”等短语。
+description_en: >-
+  A guide to creating effective skills that extend agent capabilities through expertise, workflows, or tool integrations. Use this skill when the user asks to: (1) create a new skill, (2) create a skill, (3) build a skill, (4) set up a skill, (5) initialize a skill, (6) scaffold a skill, (7) update or modify an existing skill, (8) validate a skill, (9) learn about skill structure, (10) understand how skills work, or (11) get guidance on skill design patterns. Triggers on phrases like "create a skill", "new skill", "make a skill", "skill for X", "how do I create a skill", or "help me build a skill".
+description_ar: >-
+  دليل إنشاء مهارات فعّالة توسّع قدرات الوكيل عبر الخبرة أو سير العمل أو تكامل الأدوات. استخدم هذه المهارة عندما يطلب المستخدم: (1) إنشاء مهارة جديدة، (2) إنشاء مهارة، (3) بناء مهارة، (4) إعداد مهارة، (5) تهيئة مهارة، (6) تجهيز مهارة، (7) تحديث أو تعديل مهارة موجودة، (8) التحقق من مهارة، (9) فهم بنية المهارة، (10) فهم كيفية عمل المهارة، أو (11) الحصول على إرشاد حول أنماط تصميم المهارات. تُطلق عبارات مثل "إنشاء مهارة" أو "مهارة جديدة" أو "صياغة مهارة" أو "مهارة لـ X" أو "كيف أنشئ مهارة" أو "ساعدني في إعداد مهارة".
+description_ms: >-
+  Panduan untuk mencipta kemahiran yang berkesan, bagi meluaskan keupayaan ejen melalui kepakaran profesional, aliran kerja atau integrasi alat. Gunakan kemahiran ini apabila pengguna meminta untuk melakukan perkara berikut: (1) cipta kemahiran baharu, (2) cipta kemahiran, (3) bina kemahiran, (4) konfigurasikan kemahiran, (5) mulakan kemahiran, (6) sediakan kemahiran, (7) kemas kini atau ubah suai kemahiran sedia ada, (8) sahkan kemahiran, (9) fahami struktur kemahiran, (10) fahami cara kemahiran berfungsi, atau (11) dapatkan panduan tentang corak reka bentuk kemahiran. Picu frasa seperti "cipta satu kemahiran", "kemahiran baharu", "rumuskan satu kemahiran", "kemahiran untuk X", "bagaimana saya mencipta satu kemahiran" atau "bantu saya membina satu kemahiran".
+description_vi: >-
+  Tạo hướng dẫn hợp lệ Kỹ năng, mở rộng khả năng của tác nhân thông qua kiến thức chuyên môn, quy trình Quy trình hoặc tích hợp công cụ. Sử dụng Kỹ năng này khi người dùng yêu cầu thực hiện các thao tác sau: (1) tạo Kỹ năng mới, (2) tạo Kỹ năng, (3) xây dựng Kỹ năng, (4) Cài đặt Kỹ năng, (5) khởi tạo Kỹ năng, (6) thiết lập Kỹ năng, (7) cập nhật hoặc sửa đổi Kỹ năng hiện có, (8) xác minh Kỹ năng, (9) tìm hiểu cấu trúc Kỹ năng, (10) tìm hiểu cách Kỹ năng hoạt động, hoặc (11) nhận hướng dẫn về mẫu thiết kế Kỹ năng. Kích hoạt các cụm từ như "tạo một Kỹ năng", "Kỹ năng mới", "lập một Kỹ năng", "Kỹ năng của X", "làm thế nào để tôi tạo một Kỹ năng" hoặc "giúp tôi thiết lập một Kỹ năng".
 
 ---
 

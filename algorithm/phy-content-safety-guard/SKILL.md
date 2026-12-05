@@ -1,6 +1,10 @@
 ---
 name: content-safety-guard
 description: 采用红队测试方法的双层 AI 内容护栏
+description_en: "Two-layer AI content guardrails using red team testing methods"
+description_ar: "حواجز حماية لمحتوى الذكاء الاصطناعي مكونة من طبقتين باستخدام أساليب اختبار الفريق الأحمر"
+description_ms: "Pagar kandungan AI dua lapis dengan pendekatan ujian pasukan merah"
+description_vi: "Hàng rào nội dung AI hai lớp sử dụng phương pháp kiểm thử đội đỏ"
 metadata: {"openclaw": {"emoji": "🛡️", "os": ["darwin", "linux"], "requires": {"env": ["GOOGLE_GENAI_API_KEY"]}}}
 ---
 

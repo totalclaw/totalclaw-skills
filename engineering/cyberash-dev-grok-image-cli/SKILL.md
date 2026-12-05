@@ -1,6 +1,10 @@
 ---
 name: grok-image-cli
 description: 从命令行通过 Grok API 生成和编辑图像。 xAI API 密钥的跨平台安全凭证存储。支持批量生成、宽高比和风格转换。
+description_en: "Generate and edit images with Grok API from the command line. Cross-platform secure credential storage for xAI API keys. Supports batch generation, aspect ratio and style conversion."
+description_ar: "قم بإنشاء الصور وتحريرها باستخدام Grok API من سطر الأوامر. تخزين بيانات الاعتماد الآمن عبر الأنظمة الأساسية لمفاتيح xAI API. يدعم إنشاء الدُفعات ونسبة العرض إلى الارتفاع وتحويل النمط."
+description_ms: "Jana dan edit imej melalui Grok API dari baris arahan. Storan kelayakan selamat merentas platform untuk kunci xAI API. Menyokong penjanaan kelompok, nisbah aspek dan transformasi gaya."
+description_vi: "Tạo và chỉnh sửa hình ảnh qua Grok API từ dòng lệnh. Lưu trữ thông tin xác thực an toàn đa nền tảng cho khóa xAI API. Hỗ trợ tạo hàng loạt, tỷ lệ khung hình và chuyển đổi phong cách."
 metadata: {"clawdbot":{"emoji":"🎨","os":["macos","windows","linux"],"requires":{"bins":["grok-img","node"],"env":{"XAI_API_KEY":{"required":false,"description":"xAI API key (fallback when no credential store entry exists)"}}},"credentials":[{"id":"xai-api-key","label":"xAI API key","storage":"cross-keychain","service":"grok-image-cli","account":"api-key","env_fallback":"XAI_API_KEY"}],"install":[{"id":"npm","kind":"shell","command":"npm install -g grok-image-cli","bins":["grok-img"],"label":"Install grok-image-cli via npm"},{"id":"source","kind":"shell","command":"git clone https://github.com/cyberash-dev/grok-image-cli.git && cd grok-image-cli && npm install && npm run build && npm link","bins":["grok-img"],"label":"Install from source (audit before running)"}],"source":"https://github.com/cyberash-dev/grok-image-cli"}}
 ---
 

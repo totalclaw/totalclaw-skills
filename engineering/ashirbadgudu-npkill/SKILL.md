@@ -2,6 +2,10 @@
 name: npkill
 description: |
   使用 npkill 清理 node_modules 和 .next 文件夹以释放磁盘空间。专门设计用于帮助 JavaScript 和 Next.js 开发人员消除消耗大量存储空间的累积构建工件。提供交互式和自动清理选项以及安全检查，以保护重要的系统目录。
+description_en: "Use npkill to clean up node_modules and .next folders to free disk space. Designed specifically to help JavaScript and Next.js developers eliminate accumulated build artifacts that consume large amounts of storage. Provides interactive and automated cleanup options with safety checks to protect important system directories."
+description_ar: "نظّف مجلدات node_modules و.next باستخدام npkill لتحرير مساحة القرص. مصمم خصيصًا لمساعدة مطوري JavaScript وNext.js على إزالة نواتج البناء المتراكمة التي تستهلك مساحة تخزين كبيرة. يوفر خيارات تنظيف تفاعلية وتلقائية وفحوصات أمان لحماية أدلة النظام المهمة."
+description_ms: "Gunakan npkill untuk membersihkan folder node_modules dan .next bagi membebaskan ruang cakera. Direka khas untuk membantu pembangun JavaScript dan Next.js menghapuskan artifak binaan terkumpul yang memakan banyak storan. Menyediakan pilihan pembersihan interaktif dan automatik serta semakan keselamatan untuk melindungi direktori sistem penting."
+description_vi: "Sử dụng npkill để dọn dẹp thư mục node_modules và .next nhằm giải phóng dung lượng đĩa. Được thiết kế đặc biệt để giúp nhà phát triển JavaScript và Next.js loại bỏ các sản phẩm build tích lũy chiếm nhiều dung lượng lưu trữ. Cung cấp tùy chọn dọn dẹp tương tác và tự động cùng kiểm tra an toàn để bảo vệ các thư mục hệ thống quan trọng."
 
 ---
 

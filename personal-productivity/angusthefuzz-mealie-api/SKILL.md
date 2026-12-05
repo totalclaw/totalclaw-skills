@@ -1,6 +1,10 @@
 ---
 name: mealie
 description: 与 Mealie 食谱经理互动（食谱、购物清单、膳食计划）。自托管食谱和膳食计划 API 客户端。
+description_en: "Interact with Mealie Recipe Manager (recipes, shopping lists, meal plans). Self-hosted recipe and meal planning API client."
+description_ar: "التفاعل مع Mealie Recipe Manager (الوصفات، قوائم التسوق، خطط الوجبات). الوصفة المستضافة ذاتيًا وتخطيط الوجبات API العميل."
+description_ms: "Berinteraksi dengan pengurus resipi Mealie (resipi, senarai beli-belah, pelan hidangan). Klien API resipi dan pelan hidangan yang dihoskan sendiri."
+description_vi: "Tương tác với trình quản lý công thức nấu ăn Mealie (công thức, danh sách mua sắm, kế hoạch bữa ăn). Ứng dụng API tự lưu trữ công thức nấu ăn và kế hoạch bữa ăn."
 metadata:
   openclaw:
     emoji: 🍳

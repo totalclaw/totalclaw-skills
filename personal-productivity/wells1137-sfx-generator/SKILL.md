@@ -1,6 +1,10 @@
 ---
 name: sfx-generator
 description: 使用 ElevenLabs API 根据文本描述生成声音效果。它验证输出并在失败时重试。
+description_en: "Use ElevenLabs API to generate sound effects based on text descriptions. It validates the output and retries on failure."
+description_ar: "استخدم ElevenLabs API لإنشاء تأثيرات صوتية بناءً على أوصاف النص. يقوم بالتحقق من صحة الإخراج وإعادة المحاولة عند الفشل."
+description_ms: "Jana kesan bunyi daripada penerangan teks menggunakan ElevenLabs API. Ia mengesahkan output dan mencuba semula jika gagal."
+description_vi: "Tạo hiệu ứng âm thanh từ mô tả văn bản bằng ElevenLabs API. Nó xác thực đầu ra và thử lại khi thất bại."
 version: 1.0.0
 metadata:
   openclaw:

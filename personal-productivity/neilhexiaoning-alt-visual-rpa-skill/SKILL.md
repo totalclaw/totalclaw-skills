@@ -2,6 +2,10 @@
 name: visual-rpa
 description: |
   视觉 RPA 桌面自动化技能。当用户要求操作桌面应用程序、单击图标、打开应用程序、在输入字段中键入文本、单击按钮、滚动页面、通过微信或其他应用程序发送消息时使用。使用屏幕捕获和 Qwen 视觉模型进行纯视觉定位，无需 DOM 或辅助功能 API。
+description_en: "Visual RPA desktop automation skill. Use when the user asks to operate desktop applications, click icons, open apps, type text into input fields, click buttons, scroll pages, or send messages via WeChat or other apps. Uses screen capture and the Qwen vision model for pure visual grounding, with no DOM or accessibility API."
+description_ar: "مهارة أتمتة سطح المكتب بالرؤية RPA. استخدمها عندما يطلب المستخدم تشغيل تطبيقات سطح المكتب، أو النقر على الأيقونات، أو فتح التطبيقات، أو كتابة نص في حقول الإدخال، أو النقر على الأزرار، أو التمرير في الصفحات، أو إرسال رسائل عبر WeChat أو تطبيقات أخرى. استخدم التقاط الشاشة ونموذج الرؤية Qwen لتحديد المواقع بالرؤية البحتة، دون DOM أو إمكانية الوصول API."
+description_ms: "Automasi desktop RPA visual Kemahiran. Digunakan apabila pengguna meminta untuk mengendalikan aplikasi desktop, klik ikon, buka aplikasi, taip teks dalam medan input, klik butang, tatal halaman, hantar mesej melalui WeChat atau aplikasi lain. Menggunakan tangkapan skrin dan model visual Qwen untuk penempatan visual semata-mata, tanpa DOM atau API kebolehcapaian."
+description_vi: "Tự động hóa máy tính để bàn bằng RPA thị giác Kỹ năng. Dùng khi người dùng yêu cầu thao tác ứng dụng máy tính để bàn, nhấp biểu tượng, mở ứng dụng, nhập văn bản vào trường nhập liệu, nhấp nút, cuộn trang, gửi tin nhắn qua WeChat hoặc ứng dụng khác. Sử dụng chụp màn hình và mô hình thị giác Qwen để định vị thuần thị giác, không cần DOM hay API trợ năng."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: companycam
 description: CompanyCam 集成。管理组织。当用户想要与 CompanyCam 数据交互时使用。
+description_en: "CompanyCam integration. Management organization. Used when the user wants to interact with CompanyCam data."
+description_ar: "تكامل CompanyCam. تنظيم الإدارة. يُستخدم عندما يريد المستخدم التفاعل مع بيانات CompanyCam."
+description_ms: "Integrasi CompanyCam. Urus organisasi. Digunakan apabila pengguna ingin berinteraksi dengan data CompanyCam."
+description_vi: "Tích hợp CompanyCam. Quản lý tổ chức. Sử dụng khi người dùng muốn tương tác với dữ liệu CompanyCam."
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

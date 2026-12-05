@@ -1,6 +1,10 @@
 ---
 name: landing-page-roast
 description: 审核登陆页面的清晰度、信任度、报价强度和转化阻力；返回优先修复和副本重写。
+description_en: "Review landing pages for clarity, trust, offer strength, and conversion resistance; return to prioritizing fixes and copy rewrites."
+description_ar: "مراجعة الصفحات المقصودة للتأكد من الوضوح والثقة وقوة العرض ومقاومة التحويل؛ العودة إلى تحديد أولويات الإصلاحات وإعادة كتابة النسخ."
+description_ms: "Semak kejelasan, kepercayaan, kekuatan tawaran dan halangan penukaran halaman pendaratan; kembalikan pembaikan keutamaan dan penulisan semula teks."
+description_vi: "Đánh giá trang đích về độ rõ ràng, độ tin cậy, sức mạnh đề xuất và ma sát chuyển đổi; trả về các sửa chữa ưu tiên và viết lại nội dung."
 
 ---
 

@@ -2,6 +2,10 @@
 name: mv-pipeline
 description: |
   端到端自动化音乐视频管道。涵盖歌曲创作（歌词/作曲）、Suno 音乐生成（浏览器自动化）、歌词对齐（stable-ts）、视频生成（通过 Vertex AI 的 Veo 3.1 或通过浏览器的 Google Flow）、基于 Remotion 的编辑（字幕、效果、telops）和 YouTube 上传。从头开始创建完整的 MV 或运行管道的任何单个阶段时使用。
+description_en: "End-to-end automated music video pipeline. Covers songwriting (lyrics/composition), Suno music generation (browser automation), lyric alignment (stable-ts), video generation (Veo 3.1 via Vertex AI or Google Flow via browser), Remotion-based editing (subtitles, effects, telops) and YouTube upload. Use when creating a complete MV from scratch or running any single stage of the pipeline."
+description_ar: "خط أنابيب مؤتمت شامل للفيديو الموسيقي. يغطي كتابة الأغاني (كلمات/تلحين)، وإنشاء موسيقى Suno (أتمتة المتصفح)، ومحاذاة الكلمات (stable-ts)، وإنشاء الفيديو (Veo 3.1 عبر Vertex AI أو Google Flow عبر المتصفح)، والتحرير القائم على Remotion (ترجمات، مؤثرات، telops)، والرفع إلى YouTube. يُستخدم عند إنشاء فيديو موسيقي كامل من الصفر أو تشغيل أي مرحلة منفردة من خط الأنابيب."
+description_ms: "Saluran paip video muzik automatik hujung ke hujung. Merangkumi penulisan lagu (lirik/komposisi), penjanaan muzik Suno (automasi pelayar), penjajaran lirik (stable-ts), penjanaan video (Veo 3.1 melalui Vertex AI atau Google Flow melalui pelayar), penyuntingan berasaskan Remotion (sari kata, kesan, telop) dan muat naik YouTube. Gunakan semasa mencipta MV lengkap dari awal atau menjalankan mana-mana satu peringkat saluran paip."
+description_vi: "Quy trình video nhạc tự động hóa đầu cuối. Bao gồm sáng tác bài hát (lời/nhạc), tạo nhạc Suno (tự động hóa trình duyệt), căn chỉnh lời bài hát (stable-ts), tạo video (Veo 3.1 qua Vertex AI hoặc Google Flow qua trình duyệt), chỉnh sửa dựa trên Remotion (phụ đề, hiệu ứng, telops) và tải lên YouTube. Dùng khi tạo MV hoàn chỉnh từ đầu hoặc chạy bất kỳ giai đoạn đơn lẻ nào của quy trình."
 
 ---
 

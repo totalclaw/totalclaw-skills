@@ -2,6 +2,10 @@
 name: prepspsc-pyq
 description: |
   当用户询问印度竞争性考试准备、锡金 PSC (SPSC) 问题、往年问题 (PYQ)、模拟考试生成、考试模式练习或需要用于 AI 驱动的问题生成的参考问题时使用。调用 SPSC 考试准备、PYQ 搜索、模拟测试、学科练习或印度政府工作考试学习。
+description_en: "Use when the user asks about Indian competitive exam preparation, Sikkim PSC (SPSC) questions, previous year questions (PYQ), mock test generation, exam pattern practice, or needs reference questions for AI-driven question generation. Triggers on SPSC exam prep, PYQ search, mock tests, subject practice, or Indian government job exam study."
+description_ar: "يُستخدم عندما يسأل المستخدم عن التحضير للامتحانات التنافسية الهندية أو أسئلة Sikkim PSC (SPSC) أو أسئلة السنوات السابقة (PYQ) أو إنشاء اختبارات تجريبية أو تدريب على نمط الامتحان أو يحتاج إلى أسئلة مرجعية لإنشاء أسئلة مدعومة بالذكاء الاصطناعي. يُفعّل التحضير لامتحان SPSC أو البحث عن PYQ أو الاختبارات التجريبية أو تدريب المواد أو دراسة امتحانات الوظائف الحكومية الهندية."
+description_ms: "Gunakan apabila pengguna bertanya tentang persediaan peperiksaan kompetitif India, soalan Sikkim PSC (SPSC), soalan tahun lepas (PYQ), penjanaan ujian olok-olok, latihan corak peperiksaan atau memerlukan soalan rujukan untuk penjanaan soalan berkuasa AI. Panggil persediaan peperiksaan SPSC, carian PYQ, ujian olok-olok, latihan subjek atau pembelajaran peperiksaan kerja kerajaan India."
+description_vi: "Dùng khi người dùng hỏi về chuẩn bị kỳ thi cạnh tranh Ấn Độ, câu hỏi Sikkim PSC (SPSC), câu hỏi năm trước (PYQ), tạo bài kiểm tra mô phỏng, luyện mẫu đề thi hoặc cần câu hỏi tham khảo để tạo câu hỏi do AI điều khiển. Gọi chuẩn bị kỳ thi SPSC, tìm kiếm PYQ, bài kiểm tra mô phỏng, luyện môn học hoặc học kỳ thi việc làm chính phủ Ấn Độ."
 triggers:
   - SPSC exam
   - Sikkim PSC

@@ -2,6 +2,10 @@
 name: hsk-learning
 description: |
   HSK 中文学习系统，具有间隔重复掌握跟踪、词汇分析和自适应测验生成功能。在以下情况下使用：(1) 跟踪 HSK 词汇进度，(2) 生成自适应测验，(3) 分析对话中的中文语言暴露，(4) 管理间隔重复复习。不适用于：HSK 之外的一般语言学习、发音练习或书写练习。
+description_en: "HSK Chinese learning system with spaced-repetition mastery tracking, vocabulary analysis, and adaptive quiz generation. Use when: (1) tracking HSK vocabulary progress, (2) generating adaptive quizzes, (3) analyzing Chinese language exposure in conversations, (4) managing spaced-repetition reviews. Not for: general language learning outside HSK, pronunciation practice, or writing practice."
+description_ar: "نظام تعلّم اللغة الصينية HSK مع تتبع إتقان التكرار المتباعد وتحليل المفردات وتوليد اختبارات تكيفية. استخدمه في: (1) تتبع تقدم مفردات HSK، (2) توليد اختبارات تكيفية، (3) تحليل التعرض للغة الصينية في المحادثات، (4) إدارة مراجعات التكرار المتباعد. غير مخصص لـ: تعلّم اللغات العام خارج HSK أو تدريب النطق أو تدريب الكتابة."
+description_ms: "Sistem pembelajaran bahasa Cina HSK dengan penjejakan penguasaan ulangan berjarak, analisis perbendaharaan kata dan penjanaan kuiz adaptif. Gunakan apabila: (1) menjejak kemajuan perbendaharaan kata HSK, (2) menjana kuiz adaptif, (3) menganalisis pendedahan bahasa Cina dalam Sembang, (4) mengurus ulangan berjarak. Tidak sesuai untuk: pembelajaran bahasa umum di luar HSK, latihan sebutan atau latihan penulisan."
+description_vi: "Hệ thống học tiếng Trung HSK với theo dõi thành thạo bằng lặp lại ngắt quãng, phân tích từ vựng và tạo bài kiểm tra thích ứng. Dùng khi: (1) theo dõi tiến độ từ vựng HSK, (2) tạo bài kiểm tra thích ứng, (3) phân tích mức độ tiếp xúc tiếng Trung trong Trò chuyện, (4) quản lý ôn tập lặp lại ngắt quãng. Không dùng cho: học ngôn ngữ nói chung ngoài HSK, luyện phát âm hoặc luyện viết."
 metadata:
   openclaw:
     emoji: "📚"

@@ -1,6 +1,10 @@
 ---
 name: tenk-connect
 description: 将您的 TenK 帐户连接到您的 AI 助手。记录练习、检查进度并通过聊天管理您的 10,000 小时旅程。
+description_en: "Connect your TenK account to your AI assistant. Record exercises, check progress, and manage your 10,000-hour journey via chat."
+description_ar: "قم بتوصيل حساب TenK الخاص بك بمساعد الذكاء الاصطناعي الخاص بك. سجل التمارين، وتحقق من التقدم، وقم بإدارة رحلتك التي تستغرق 10000 ساعة عبر الدردشة."
+description_ms: "Sambungkan akaun TenK anda ke pembantu AI anda. Rakam latihan, semak kemajuan dan urus perjalanan 10,000 jam anda melalui sembang."
+description_vi: "Kết nối tài khoản TenK của bạn với trợ lý AI. Ghi lại luyện tập, kiểm tra tiến độ và quản lý hành trình 10.000 giờ của bạn qua trò chuyện."
 license: MIT
 metadata:
   author: OscarCode9

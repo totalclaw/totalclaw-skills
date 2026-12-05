@@ -1,6 +1,10 @@
 ---
 name: 13-Day Sprint Method
 description: 基于 Maya 日历的生产力系统，具有 13 种自然色调，用于项目管理和个人发展
+description_en: "Maya calendar-based productivity system with 13 natural shades for project management and personal development"
+description_ar: "نظام إنتاجي قائم على تقويم مايا مع 13 ظلًا طبيعيًا لإدارة المشاريع والتنمية الشخصية"
+description_ms: "Sistem produktiviti berasaskan kalendar Maya, dengan 13 nada semula jadi, untuk pengurusan projek dan pembangunan peribadi"
+description_vi: "Hệ thống năng suất dựa trên lịch Maya, với 13 tông màu tự nhiên, dùng cho quản lý dự án và phát triển cá nhân"
 homepage: https://www.amazon.de/-/en/13-DAY-SPRINT-METHOD-Inspired-Management/dp/3384763025/
 metadata: {"clawdbot":{"emoji":"📅","requires":{"bins":[],"env":[]}}}
 ---

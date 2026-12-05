@@ -3,6 +3,10 @@ name: dotnet-expert
 version: 1.0.0
 description: |
   在构建 .NET 8/9 应用程序、ASP.NET Core API、Entity Framework Core、MediatR CQRS、模块化整体架构、FluentValidation、结果模式、JWT 身份验证或任何 C# 后端开发问题时使用。
+description_en: "Use when building .NET 8/9 applications, ASP.NET Core API, Entity Framework Core, MediatR CQRS, modular monolith architecture, FluentValidation, Result pattern, JWT authentication, or any C# backend development question."
+description_ar: "استخدمه عند بناء تطبيقات .NET 8/9، أو ASP.NET Core API، أو Entity Framework Core، أو MediatR CQRS، أو البنية الكلية المعيارية، أو FluentValidation، أو نمط النتائج، أو مصادقة JWT، أو أي مسألة تطوير خلفي بـ C#."
+description_ms: "Gunakan semasa membina aplikasi .NET 8/9, ASP.NET Core API, Entity Framework Core, MediatR CQRS, seni bina monolit modular, FluentValidation, corak keputusan, pengesahan identiti JWT atau sebarang isu pembangunan backend C#."
+description_vi: "Sử dụng khi xây dựng ứng dụng .NET 8/9, ASP.NET Core API, Entity Framework Core, MediatR CQRS, kiến trúc nguyên khối mô-đun, FluentValidation, mẫu kết quả, xác thực JWT hoặc bất kỳ vấn đề phát triển phụ trợ C# nào."
 triggers:
   - .NET
   - dotnet

@@ -1,6 +1,10 @@
 ---
 name: best-image-generation
 description: 生成最佳质量的 AI 图像（约 0.12-0.20 美元/图像）。通过 EvoLink API 进行文本到图像、图像到图像以及图像编辑。
+description_en: "Generates the best quality AI images (~$0.12-0.20/image). Text-to-image, image-to-image, and image editing via EvoLink API."
+description_ar: "يُنشئ صور AI بأفضل جودة (~ 0.12-0.20 دولار/صورة). تحرير النص إلى صورة، وصورة إلى صورة، وتحرير الصور عبر EvoLink API."
+description_ms: "Jana imej AI kualiti terbaik (sekitar USD 0.12-0.20/imej). Teks ke imej, imej ke imej dan suntingan imej melalui EvoLink API."
+description_vi: "Tạo hình ảnh AI chất lượng tốt nhất (khoảng 0,12-0,20 USD/hình). Văn bản sang hình ảnh, hình ảnh sang hình ảnh và chỉnh sửa hình ảnh qua EvoLink API."
 homepage: https://evolink.ai
 metadata: {"openclaw": {"emoji": "🎨", "requires": {"env": ["EVOLINK_API_KEY"]}, "primaryEnv": "EVOLINK_API_KEY"}}
 ---

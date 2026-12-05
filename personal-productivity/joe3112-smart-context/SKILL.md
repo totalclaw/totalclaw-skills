@@ -1,6 +1,10 @@
 ---
 name: smart-context
 description: 令牌高效的代理行为——响应大小、上下文修剪、工具效率和委托
+description_en: "Token efficient proxy behavior - response size, context pruning, tool efficiency and delegation"
+description_ar: "سلوك الوكيل الفعال للرمز - حجم الاستجابة، وتشذيب السياق، وكفاءة الأداة، والتفويض"
+description_ms: "Tingkah laku ejen cekap token — saiz respons, pemangkasan konteks, kecekapan alat dan delegasi"
+description_vi: "Hành vi tác nhân tiết kiệm token — kích thước phản hồi, cắt tỉa ngữ cảnh, hiệu quả công cụ và ủy thác"
 
 ---
 

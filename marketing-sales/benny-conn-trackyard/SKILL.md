@@ -2,6 +2,14 @@
 name: trackyard
 description: |
   从 Trackyard 的 AI 支持目录中搜索并下载授权音乐。用于查找视频、社交内容、播客或任何需要免版税曲目的项目的背景音乐。支持自然语言搜索（“高科技视频的欢快电子音乐”）、通过命中点对齐将智能音频修剪到精确的持续时间，并按流派、情绪、BPM、人声、能量和乐器进行过滤。
+description_en: >-
+  Search and download licensed music from Trackyard's AI-powered catalog. Use to find background music for videos, social content, podcasts, or any project that needs royalty-free tracks. Supports natural language search ("upbeat electronic music for a tech video"), smart audio trimming to an exact duration via hit-point alignment, and filtering by genre, mood, BPM, vocals, energy, and instruments.
+description_ar: >-
+  البحث عن موسيقى مرخصة وتنزيلها من كتالوج الدعم بالذكاء الاصطناعي في Trackyard. يُستخدم للعثور على موسيقى خلفية للفيديو أو المحتوى الاجتماعي أو البودكاست أو أي مشروع يحتاج إلى مقاطع خالية من حقوق الملكية. يدعم البحث باللغة الطبيعية ("موسيقى إلكترونية مبهجة لفيديو تقني")، والقص الذكي للصوت إلى المدة الدقيقة عبر محاذاة نقاط الإيقاع، والتصفية حسب النوع والمزاج وBPM والصوت والطاقة والآلات.
+description_ms: >-
+  Cari dan muat turun muzik berlesen daripada katalog sokongan AI Trackyard. Gunakan untuk mencari muzik latar bagi video, kandungan sosial, podcast atau mana-mana projek yang memerlukan trek bebas royalti. Menyokong carian bahasa semula jadi ("muzik elektronik ceria untuk video teknologi tinggi"), pemangkasan audio pintar ke durasi tepat melalui penjajaran titik hentaman, dan penapisan mengikut genre, mood, BPM, vokal, tenaga dan instrumen.
+description_vi: >-
+  Tìm kiếm và tải xuống nhạc được cấp phép từ danh mục hỗ trợ AI của Trackyard. Dùng làm nhạc nền cho video, nội dung mạng xã hội, podcast hoặc bất kỳ dự án nào cần bản nhạc miễn phí bản quyền. Hỗ trợ tìm kiếm bằng ngôn ngữ tự nhiên ("nhạc điện tử vui vẻ cho video công nghệ cao"), cắt âm thanh thông minh đến thời lượng chính xác bằng căn chỉnh điểm nhấn, và lọc theo thể loại, cảm xúc, BPM, giọng hát, năng lượng và nhạc cụ.
 homepage: https://trackyard.com
 metadata: {"openclaw":{"emoji":"🎵","requires":{"bins":["curl","jq"],"env":["TRACKYARD_API_KEY"]},"primaryEnv":"TRACKYARD_API_KEY"}}
 ---

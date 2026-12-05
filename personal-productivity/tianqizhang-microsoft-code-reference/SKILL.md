@@ -2,6 +2,10 @@
 name: microsoft-code-reference
 description: |
   查找 Microsoft API 参考、查找工作代码示例并验证 SDK 代码是否正确。使用 Azure SDK、.NET 库或 Microsoft API 时使用 — 查找正确的方法、检查参数、获取工作示例或排除错误。通过查询官方文档来捕获幻觉方法、错误签名和不推荐使用的模式。
+description_en: "Find Microsoft API references, find working code examples, and verify whether SDK code is correct. Use when working with Azure SDK, .NET libraries, or Microsoft API — to find the right method, check parameters, get working examples, or troubleshoot errors. Catches hallucinated methods, wrong signatures, and deprecated patterns by querying official documentation."
+description_ar: "البحث عن مراجع Microsoft API، والعثور على أمثلة كود عاملة، والتحقق من صحة كود SDK. يُستخدم عند العمل مع Azure SDK أو مكتبات .NET أو Microsoft API — للعثور على الطريقة الصحيحة، أو فحص المعاملات، أو الحصول على مثال عامل، أو استكشاف الأخطاء وإصلاحها. يلتقط الطرق الوهمية والتوقيعات الخاطئة والأنماط المهملة من خلال الاستعلام عن الوثائق الرسمية."
+description_ms: "Cari rujukan Microsoft API, cari contoh kod berfungsi dan sahkan sama ada kod SDK betul. Gunakan apabila menggunakan Azure SDK, pustaka .NET atau Microsoft API — cari kaedah yang betul, semak parameter, dapatkan contoh berfungsi atau selesaikan ralat. Tangkap kaedah halusinasi, tandatangan salah dan corak lapuk dengan menyemak dokumentasi rasmi."
+description_vi: "Tra cứu tài liệu tham khảo Microsoft API, tìm ví dụ mã làm việc và xác minh mã SDK có đúng không. Khi dùng Azure SDK, thư viện .NET hoặc Microsoft API — tìm phương thức đúng, kiểm tra tham số, lấy ví dụ làm việc hoặc loại trừ lỗi. Bắt các phương thức ảo giác, chữ ký sai và mẫu không được khuyến nghị bằng cách tra cứu tài liệu chính thức."
 context: fork
 compatibility: Works best with Microsoft Learn MCP Server (https://learn.microsoft.com/api/mcp). Can also use the mslearn CLI as a fallback.
 ---

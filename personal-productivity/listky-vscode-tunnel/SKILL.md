@@ -1,6 +1,10 @@
 ---
 name: vscode-tunnel
 description: 在 Docker 容器中启动 VS Code 远程隧道以进行远程终端访问
+description_en: "Start a VS Code remote tunnel in a Docker container for remote terminal access"
+description_ar: "ابدأ تشغيل نفق VS Code البعيد في حاوية Docker للوصول إلى المحطة الطرفية عن بُعد"
+description_ms: "Mulakan terowong jauh VS Code dalam bekas Docker untuk akses terminal jauh"
+description_vi: "Khởi chạy đường hầm từ xa VS Code trong container Docker để truy cập terminal từ xa"
 
 ---
 

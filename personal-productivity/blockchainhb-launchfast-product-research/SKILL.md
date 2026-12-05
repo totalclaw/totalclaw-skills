@@ -1,6 +1,10 @@
 ---
 name: launchfast-product-research
 description: Intellectia 股票/加密货币筛选器，用于明天/周/月预设的看涨/看跌。调用 /gateway/v1/stock/screener-list （无身份验证）并总结结果。
+description_en: "Intellectia stock/crypto screener for tomorrow/week/month preset bull/put. Call /gateway/v1/stock/screener-list (without authentication) and summarize the results."
+description_ar: "مؤشر Intellectia للأسهم/التشفير للغد/الأسبوع/الشهر المحدد مسبقًا للثور/البيع. اتصل بـ /gateway/v1/stock/screener-list (بدون مصادقة) وقم بتلخيص النتائج."
+description_ms: "Penapis saham/kripto Intellectia untuk ramalan naik/turun pratetap esok/minggu/bulan. Panggil /gateway/v1/stock/screener-list (tanpa pengesahan) dan ringkaskan hasilnya."
+description_vi: "Bộ lọc cổ phiếu/tiền mã hóa Intellectia, dùng cho tăng/giảm theo cài đặt trước ngày mai/tuần/tháng. Gọi /gateway/v1/stock/screener-list (không xác thực) và tóm tắt kết quả."
 
 argument-hint: [keyword1] [keyword2] [keyword3] ...
 ---

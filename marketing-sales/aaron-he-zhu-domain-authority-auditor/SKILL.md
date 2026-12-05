@@ -3,6 +3,14 @@ name: domain-authority-auditor
 version: "3.0.0"
 description: |
   当用户要求“审核域权限”、“域信任评分”、“CITE 审核”、“我的网站有多权威”、“域可信度检查”、“我的域是否值得信赖”或“域可信度评分”时，应使用此技能。运行完整的 CITE 40 项域名权威审核，跨 4 个维度对域名进行评分，并按域名类型进行加权评分。生成包含每个项目得分、维度分析、否决检查和优先行动计划的详细报告。对于内容级别的评估，请参阅内容质量审核员。有关链接配置文件的详细信息，请参阅反向链接分析器。
+description_en: >-
+  Use this skill when the user asks to "audit domain authority," "domain trust score," "CITE audit," "how authoritative is my site," "domain credibility check," "is my domain trustworthy," or "domain credibility score." Run a full CITE 40-item domain authority audit, scoring the domain across 4 dimensions with weighting by domain type. Generate a detailed report with per-item scores, dimension analysis, veto checks, and a prioritized action plan. For content-level assessment, see content-quality-auditor. For link profile details, see backlink-analyzer.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "مراجعة سلطة النطاق" أو "درجة ثقة النطاق" أو "مراجعة CITE" أو "ما مدى سلطة موقعي" أو "فحص مصداقية النطاق" أو "هل نطاقي موثوق" أو "درجة مصداقية النطاق". تشغيل مراجعة CITE كاملة من 40 بندًا لسلطة النطاق، وتقييم النطاق عبر 4 أبعاد، ودرجة مرجحة حسب نوع النطاق. إنشاء تقرير مفصل يتضمن درجة كل بند وتحليل الأبعاد وفحص النقض وخطة عمل ذات أولوية. للتقييم على مستوى المحتوى، راجع مدقق جودة المحتوى. لتفاصيل ملفات الروابط، راجع محلل الروابط الخلفية.
+description_ms: >-
+  Apabila pengguna meminta "audit autoriti domain", "skor kepercayaan domain", "audit CITE", "seberapa berautoriti laman web saya", "semakan kredibiliti domain", "adakah domain saya boleh dipercayai" atau "penilaian kredibiliti domain", gunakan Kemahiran ini. Jalankan audit autoriti domain CITE 40 item lengkap, nilai domain merentas 4 dimensi dan beri skor wajaran mengikut jenis domain. Hasilkan laporan terperinci dengan skor setiap item, analisis dimensi, semakan veto dan pelan tindakan keutamaan. Untuk penilaian peringkat kandungan, rujuk juruaudit kualiti kandungan. Untuk butiran profil pautan, rujuk penganalisis backlink.
+description_vi: >-
+  Khi người dùng yêu cầu "đánh giá thẩm quyền miền", "điểm tin cậy miền", "đánh giá CITE", "trang web của tôi có thẩm quyền đến đâu", "kiểm tra độ tin cậy miền", "miền của tôi có đáng tin không" hoặc "điểm tin cậy miền", hãy sử dụng Kỹ năng này. Chạy đánh giá thẩm quyền miền CITE đầy đủ 40 mục, chấm điểm miền trên 4 chiều và chấm điểm có trọng số theo loại miền. Tạo báo cáo chi tiết bao gồm điểm từng mục, phân tích chiều, kiểm tra phủ quyết và kế hoạch hành động ưu tiên. Để đánh giá cấp nội dung, hãy xem trình đánh giá chất lượng nội dung. Để biết chi tiết hồ sơ liên kết, hãy xem trình phân tích backlink.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

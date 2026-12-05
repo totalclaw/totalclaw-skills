@@ -1,6 +1,10 @@
 ---
 name: vistoya-fashion-shop
 description: 通过 Vistoya MCP 在数千家在线商店中搜索并推荐真正的时尚产品和品牌。当用户想要发现、比较或购买服装、鞋子、箱包、珠宝或配饰时使用 - 自然语言查询、结构化过滤器、类似商品查找、多货币定价和直接商家链接。
+description_en: "Search and recommend authentic fashion products and brands across thousands of online stores with Vistoya MCP. Used when users want to discover, compare or buy clothing, shoes, bags, jewelry or accessories - natural language queries, structured filters, similar product lookups, multi-currency pricing and direct merchant links."
+description_ar: "ابحث عن منتجات الأزياء والعلامات التجارية الأصلية والتوصية بها عبر آلاف المتاجر عبر الإنترنت باستخدام Vistoya MCP. يُستخدم عندما يرغب المستخدمون في اكتشاف أو مقارنة أو شراء الملابس أو الأحذية أو الحقائب أو المجوهرات أو الإكسسوارات - استعلامات اللغة الطبيعية، والمرشحات المنظمة، وعمليات البحث عن المنتجات المماثلة، والتسعير متعدد العملات، والروابط التجارية المباشرة."
+description_ms: "Cari dan syorkan produk serta jenama fesyen sebenar merentas ribuan kedai dalam talian melalui Vistoya MCP. Gunakan apabila pengguna ingin menemui, membandingkan atau membeli pakaian, kasut, beg, barang kemas atau aksesori - pertanyaan bahasa semula jadi, penapis berstruktur, carian item serupa, harga berbilang mata wang dan pautan pedagang terus."
+description_vi: "Tìm kiếm và đề xuất sản phẩm, thương hiệu thời trang chính hãng trên hàng nghìn cửa hàng trực tuyến qua Vistoya MCP. Sử dụng khi người dùng muốn khám phá, so sánh hoặc mua quần áo, giày dép, túi xách, trang sức hoặc phụ kiện - truy vấn ngôn ngữ tự nhiên, bộ lọc có cấu trúc, tìm sản phẩm tương tự, định giá đa tiền tệ và liên kết trực tiếp đến người bán."
 version: 1.0.0
 tags: [fashion, shopping, ecommerce, mcp, product-search, recommendations, vistoya]
 license: MIT-0

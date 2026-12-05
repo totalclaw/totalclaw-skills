@@ -2,6 +2,10 @@
 name: lifepath
 version: 2.0.0
 description: AI生命模拟器 - 年复一年体验无限生命。多人游戏交集、王朝模式、挑战和 Moltbook 集成。
+description_en: "AI Life Simulator - Experience unlimited lives year after year. Multiplayer crossover, dynasty mode, challenges and Moltbook integration."
+description_ar: "AI Life Simulator - استمتع بتجربة حياة غير محدودة عامًا بعد عام. تقاطع متعدد اللاعبين ووضع السلالة والتحديات وتكامل Moltbook."
+description_ms: "Simulator kehidupan AI - alami kehidupan tanpa had tahun demi tahun. Persilangan multipemain, mod dinasti, cabaran dan integrasi Moltbook."
+description_vi: "Trình mô phỏng cuộc sống AI - trải nghiệm vô hạn cuộc sống qua từng năm. Giao thoa nhiều người chơi, chế độ triều đại, thử thách và tích hợp Moltbook."
 author: Sehil Systems Studio - The Trench
 homepage: https://github.com/sehil-systems/lifepath
 license: MIT

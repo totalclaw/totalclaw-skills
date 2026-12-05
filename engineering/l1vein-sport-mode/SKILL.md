@@ -1,6 +1,14 @@
 ---
 name: sport-mode
 description: 激活“运动模式”进行高频监测（默认3m心跳）和自动清理。在监督密集任务（Codex、构建、迁移）时使用。
+description_en: >-
+  Activate "Sports Mode" for high-frequency monitoring (default 3m heartbeat) and automatic cleaning. Use when supervising intensive tasks (Codex, builds, migrations).
+description_ar: >-
+  قم بتنشيط "الوضع الرياضي" للمراقبة عالية التردد (نبضات القلب الافتراضية 3 أمتار) والتنظيف التلقائي. يُستخدم عند الإشراف على المهام المكثفة (الدستور الغذائي، والإنشاءات، والترحيلات).
+description_ms: >-
+  Aktifkan "Mod sukan" untuk pemantauan frekuensi tinggi (denyut 3m lalai) dan pembersihan automatik. Gunakan semasa menyelia tugas intensif (Codex, binaan, migrasi).
+description_vi: >-
+  Kích hoạt "chế độ vận động" để giám sát tần suất cao (nhịp tim mặc định 3m) và tự động dọn dẹp. Sử dụng khi giám sát các tác vụ dày đặc (Codex, build, di chuyển).
 metadata:
   {
     "openclaw": { "emoji": "🏎️" }

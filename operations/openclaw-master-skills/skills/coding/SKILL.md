@@ -4,6 +4,10 @@ slug: coding
 version: 1.0.3
 homepage: https://clawic.com/skills/coding
 description: Coding style memory that adapts to your preferences, conventions, and patterns for consistent coding.
+description_zh: "编码风格记忆，可适应你的偏好、约定和模式，实现一致的编码。"
+description_ar: "ذاكرة أسلوب البرمجة التي تتكيف مع تفضيلاتك وأعرافك وأنماطك لبرمجة متسقة."
+description_ms: "Memori gaya pengekodan yang menyesuaikan dengan keutamaan, konvensyen dan corak anda untuk pengekodan yang konsisten."
+description_vi: "Bộ nhớ phong cách lập trình thích ứng với sở thích, quy ước và mẫu của bạn để lập trình nhất quán."
 changelog: Improve discoverability, add homepage and feedback section
 metadata: {"clawdbot":{"emoji":"💻","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---

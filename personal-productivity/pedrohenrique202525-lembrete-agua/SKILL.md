@@ -1,6 +1,10 @@
 ---
 name: lembrete-agua
 description: 补水技能，每2小时提醒用户喝水一次。记录消耗量、计算每日目标、通过健康提示激励并根据戈亚尼亚的气候调整警报。
+description_en: "Hydration Skill, reminds the user to drink water every 2 hours. Record consumption, calculate daily goals, motivate with health tips and adapt alerts to Goiania's climate."
+description_ar: "مهارة الترطيب، تذكّر المستخدم بشرب الماء كل ساعتين. قم بتسجيل الاستهلاك وحساب الأهداف اليومية والتحفيز من خلال النصائح الصحية وتكييف التنبيهات مع مناخ جويانيا."
+description_ms: "Pengingat minum air Kemahiran, ingatkan pengguna minum air setiap 2 jam. Rekod penggunaan, kira sasaran harian, beri motivasi melalui petua kesihatan dan laraskan amaran mengikut iklim Goiânia."
+description_vi: "Bổ sung nước Kỹ năng, nhắc người dùng uống nước mỗi 2 giờ. Ghi lại lượng tiêu thụ, tính mục tiêu hằng ngày, khuyến khích qua gợi ý sức khỏe và điều chỉnh cảnh báo theo khí hậu Goiânia."
 
 ---
 

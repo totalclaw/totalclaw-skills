@@ -1,6 +1,14 @@
 ---
 name: anterior-cingulate-memory
 description: AI 代理的冲突检测和错误监控。 “出了问题”探测器。人工智能大脑系列的一部分。
+description_en: >-
+  Conflict detection and error monitoring for AI agents. "Something went wrong" detector. Part of the AI Brain series.
+description_ar: >-
+  اكتشاف الصراعات ومراقبة الأخطاء لوكلاء الذكاء الاصطناعي. كاشف "حدث خطأ ما". جزء من سلسلة عقل الذكاء الاصطناعي.
+description_ms: >-
+  Pengesanan konflik dan pemantauan ralat untuk Ejen AI. Pengesan "ada yang tidak kena". Sebahagian daripada siri Otak AI.
+description_vi: >-
+  Phát hiện xung đột và giám sát lỗi của đại lý AI. Máy dò "có gì đó không ổn". Một phần của dòng Bộ não trí tuệ nhân tạo.
 metadata:
   openclaw:
     emoji: "⚡"

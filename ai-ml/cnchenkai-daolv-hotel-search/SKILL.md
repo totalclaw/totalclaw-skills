@@ -1,6 +1,10 @@
 ---
 name: daolv-hotel-search
 description: 使用 ai-go-hotel MCP 服务器（getHotelSearchTags、searchHotels）进行酒店搜索和入围名单比较。当用户需要按城市/兴趣点/日期/预算/设施/品牌快速发现酒店，但尚不需要完整的预订房间确认时使用。
+description_en: "Hotel search and shortlist comparison using ai-go-hotel MCP server (getHotelSearchTags, searchHotels). Used when the user needs to quickly discover hotels by city/point of interest/date/budget/facilities/brand, but does not yet require full confirmation of the booked room."
+description_ar: "البحث عن الفنادق ومقارنة القائمة المختصرة باستخدام خادم ai-go-hotel MCP (getHotelSearchTags، searchHotels). يتم استخدامه عندما يحتاج المستخدم إلى اكتشاف الفنادق بسرعة حسب المدينة/نقطة الاهتمام/التاريخ/الميزانية/المرافق/العلامة التجارية، ولكنه لا يتطلب بعد تأكيدًا كاملاً للغرفة المحجوزة."
+description_ms: "Gunakan pelayan MCP ai-go-hotel (getHotelSearchTags, searchHotels) untuk carian hotel dan perbandingan senarai pendek. Gunakan apabila pengguna perlu menemui hotel dengan pantas mengikut bandar/tempat menarik/tarikh/bajet/kemudahan/jenama, tetapi belum memerlukan pengesahan tempahan bilik penuh."
+description_vi: "Dùng máy chủ MCP ai-go-hotel (getHotelSearchTags, searchHotels) để tìm kiếm khách sạn và so sánh danh sách rút gọn. Dùng khi người dùng cần khám phá nhanh khách sạn theo thành phố/điểm ưa thích/ngày/ngân sách/tiện nghi/thương hiệu nhưng chưa cần xác nhận đặt phòng đầy đủ."
 
 ---
 

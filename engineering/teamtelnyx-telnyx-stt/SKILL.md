@@ -1,6 +1,10 @@
 ---
 name: telnyx-stt
 description: 使用 Telnyx Speech-to-Text API 将音频文件转录为文本。当您需要将录音、语音消息或语音内容转换为文本时使用。
+description_en: "Transcribe audio files to text using Telnyx Speech-to-Text API. Use when you need to convert recordings, voice messages or voice content to text."
+description_ar: "قم بنسخ الملفات الصوتية إلى نص باستخدام Telnyx Speech-to-Text API. استخدمه عندما تحتاج إلى تحويل التسجيلات أو الرسائل الصوتية أو المحتوى الصوتي إلى نص."
+description_ms: "Transkripsikan fail audio kepada teks menggunakan Telnyx Speech-to-Text API. Gunakan apabila anda perlu menukar rakaman, mesej suara atau kandungan pertuturan kepada teks."
+description_vi: "Chuyển tệp âm thanh thành văn bản bằng Telnyx Speech-to-Text API. Dùng khi bạn cần chuyển bản ghi âm, tin nhắn thoại hoặc nội dung giọng nói thành văn bản."
 metadata: {"openclaw":{"emoji":"🎤","requires":{"bins":["python3"],"env":["TELNYX_API_KEY"]},"primaryEnv":"TELNYX_API_KEY"}}
 ---
 

@@ -2,6 +2,10 @@
 name: talkspresso
 description: |
   使用 Talkspresso REST API 管理 Talkspresso 业务（服务、约会、产品、客户、收入、日历）。当用户想要检查预订、创建服务、管理数字产品、查看收入、更新个人资料、安排会话或执行与其 Talkspresso 帐户相关的任何操作时使用。需要 TALKSPRESSO_API_KEY 环境变量。
+description_en: "Manage a Talkspresso business (services, appointments, products, customers, revenue, calendar) with the Talkspresso REST API. Use when the user wants to check bookings, create services, manage digital products, view revenue, update their profile, schedule sessions, or perform any action related to their Talkspresso account. Requires the TALKSPRESSO_API_KEY environment variable."
+description_ar: "استخدم Talkspresso REST API لإدارة أعمال Talkspresso (الخدمات، المواعيد، المنتجات، العملاء، الإيرادات، التقويم). استخدمه عندما يريد المستخدم فحص الحجوزات أو إنشاء خدمة أو إدارة منتجات رقمية أو عرض الإيرادات أو تحديث الملف الشخصي أو جدولة جلسة أو تنفيذ أي إجراء متعلق بحسابه في Talkspresso. يتطلب متغير البيئة TALKSPRESSO_API_KEY."
+description_ms: "Urus perniagaan Talkspresso (perkhidmatan, janji temu, produk, pelanggan, hasil, kalendar) menggunakan Talkspresso REST API. Gunakan apabila pengguna ingin menyemak tempahan, mencipta perkhidmatan, mengurus produk digital, melihat hasil, mengemas kini profil, menjadualkan Sesi atau melakukan sebarang tindakan berkaitan akaun Talkspresso mereka. Memerlukan pemboleh ubah persekitaran TALKSPRESSO_API_KEY."
+description_vi: "Quản lý doanh nghiệp Talkspresso (dịch vụ, cuộc hẹn, sản phẩm, khách hàng, doanh thu, lịch) bằng Talkspresso REST API. Dùng khi người dùng muốn kiểm tra đặt chỗ, tạo dịch vụ, quản lý sản phẩm số, xem doanh thu, cập nhật hồ sơ, lên lịch Phiên hoặc thực hiện bất kỳ thao tác nào liên quan đến tài khoản Talkspresso của họ. Yêu cầu biến môi trường TALKSPRESSO_API_KEY."
 metadata:
   {
     "openclaw":

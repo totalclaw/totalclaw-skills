@@ -2,6 +2,10 @@
 name: seedance-2-video-gen
 description: |
   通过 EvoLink API 生成 Seedance 2.0 AI 视频。文本到视频、图像到视频，带有自动音频（语音、SFX、BGM）。适用于 OpenClaw、Claude Code、Cursor。由字节跳动 Seedance 模型提供支持。
+description_en: "Generate Seedance 2.0 AI videos via EvoLink API. Text-to-video, image-to-video with automatic audio (speech, SFX, BGM). Works with OpenClaw, Claude Code, Cursor. Powered by ByteDance Seedance models."
+description_ar: "إنشاء فيديو Seedance 2.0 بالذكاء الاصطناعي عبر EvoLink API. نص إلى فيديو، صورة إلى فيديو، مع صوت تلقائي (كلام، مؤثرات صوتية، موسيقى خلفية). مناسبة لـ OpenClaw، Claude Code، Cursor. مدعومة بنماذج Seedance من ByteDance."
+description_ms: "Jana video AI Seedance 2.0 melalui EvoLink API. Teks ke video, imej ke video, dengan audio automatik (suara, SFX, BGM). Sesuai untuk OpenClaw, Claude Code, Cursor. Dikuasakan oleh model Seedance daripada ByteDance."
+description_vi: "Tạo video AI Seedance 2.0 qua EvoLink API. Văn bản thành video, hình ảnh thành video, với âm thanh tự động (giọng nói, SFX, BGM). Phù hợp cho OpenClaw, Claude Code, Cursor. Được hỗ trợ bởi mô hình Seedance của ByteDance."
 homepage: https://github.com/EvoLinkAI/evolink-skills
 metadata: {"openclaw":{"homepage":"https://github.com/EvoLinkAI/evolink-skills","requires":{"bins":["jq","curl"],"env":["EVOLINK_API_KEY"]},"primaryEnv":"EVOLINK_API_KEY"}}
 ---

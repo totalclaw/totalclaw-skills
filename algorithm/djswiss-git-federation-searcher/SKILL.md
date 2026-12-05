@@ -2,6 +2,10 @@
 name: git-federation-searcher
 description: |
   搜索多个自托管 Git 实例，包括 Gitea、Forgejo、GitLab 和 Codeberg。聚合来自 Codeberg.org、Gitea.com、OpenDev、NotABug 和 Gitdab 的搜索结果。支持基于 API 的搜索，并通过 SearXNG 回退到 Web 搜索。允许添加具有 API 令牌支持的自定义私有实例。
+description_en: "Search multiple self-hosted Git instances, including Gitea, Forgejo, GitLab, and Codeberg. Aggregates results from Codeberg.org, Gitea.com, OpenDev, NotABug, and Gitdab. Supports API-based search with a SearXNG fallback to web search. Allows adding custom private instances with API token support."
+description_ar: "البحث في عدة نسخ Git مستضافة ذاتياً، بما في ذلك Gitea وForgejo و GitLab وCodeberg. تجميع نتائج البحث من Codeberg.org وGitea.com وOpenDev وNotABug وGitdab. يدعم البحث القائم على API، مع الرجوع إلى بحث الويب عبر SearXNG. يتيح إضافة نسخ خاصة مخصصة مع دعم رموز API."
+description_ms: "Cari berbilang instans Git yang dihoskan sendiri, termasuk Gitea, Forgejo, GitLab dan Codeberg. Gabungkan hasil carian daripada Codeberg.org, Gitea.com, OpenDev, NotABug dan Gitdab. Sokong carian berdasarkan API, dan kembali ke carian Web melalui SearXNG. Benarkan penambahan instans peribadi tersuai dengan sokongan token API."
+description_vi: "Tìm kiếm nhiều phiên bản Git tự lưu trữ, bao gồm Gitea, Forgejo, GitLab và Codeberg. Tổng hợp kết quả tìm kiếm từ Codeberg.org, Gitea.com, OpenDev, NotABug và Gitdab. Hỗ trợ tìm kiếm dựa trên API và dự phòng sang tìm kiếm web qua SearXNG. Cho phép thêm phiên bản riêng tư tùy chỉnh có hỗ trợ token API."
 
 ---
 

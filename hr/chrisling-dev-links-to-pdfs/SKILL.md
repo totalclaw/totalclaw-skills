@@ -2,6 +2,10 @@
 name: scraper
 description: |
   将 Notion、DocSend、PDF 和其他来源的文档抓取到本地 PDF 文件中。当用户需要下载、存档或将 Web 文档转换为 PDF 格式时使用。支持受保护文档的身份验证流程以及通过配置文件的会话持久性。返回下载的 PDF 的本地文件路径。
+description_en: "Scrape documents from Notion, DocSend, PDF, and other sources into local PDF files. Use when the user needs to download, archive, or convert web documents to PDF format. Supports authentication flows for protected documents and session persistence via profiles. Returns the local file path of the downloaded PDF."
+description_ar: "جلب المستندات من Notion وDocSend وPDF ومصادر أخرى إلى ملفات PDF محلية. استخدمها عندما يحتاج المستخدم إلى تنزيل مستندات الويب أو أرشفتها أو تحويلها إلى صيغة PDF. يدعم تدفقات المصادقة للمستندات المحمية واستمرارية الجلسة عبر ملفات التعريف. يُرجع مسار الملف المحلي لملف PDF الذي تم تنزيله."
+description_ms: "Ambil dokumen daripada Notion, DocSend, PDF dan sumber lain ke dalam fail PDF tempatan. Gunakan apabila pengguna perlu memuat turun, mengarkib atau menukar dokumen Web kepada format PDF. Menyokong aliran pengesahan untuk dokumen terlindung serta ketekalan Sesi melalui fail konfigurasi. Kembalikan laluan fail tempatan PDF yang dimuat turun."
+description_vi: "Thu thập tài liệu từ Notion, DocSend, PDF và các nguồn khác vào tệp PDF cục bộ. Sử dụng khi người dùng cần tải xuống, lưu trữ hoặc chuyển đổi tài liệu web sang định dạng PDF. Hỗ trợ quy trình xác thực cho tài liệu được bảo vệ và tính bền vững Phiên qua hồ sơ cấu hình. Trả về đường dẫn tệp cục bộ của PDF đã tải xuống."
 
 ---
 

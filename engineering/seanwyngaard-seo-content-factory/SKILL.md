@@ -1,6 +1,10 @@
 ---
 name: seo-content-factory
 description: 通过关键词研究、竞争对手分析和 SERP 感知内容生成完全 SEO 优化的博客文章和文章。在为客户创建 SEO 内容、博客文章、文章或内容时使用。
+description_en: "Generate fully SEO optimized blog posts and articles with keyword research, competitor analysis, and SERP-aware content. Use when creating SEO content, blog posts, articles or content for clients."
+description_ar: "قم بإنشاء منشورات ومقالات مدونة مُحسّنة بالكامل لتحسين محركات البحث (SEO) باستخدام البحث عن الكلمات الرئيسية وتحليل المنافسين والمحتوى المدرك لـ SERP. يُستخدم عند إنشاء محتوى تحسين محركات البحث (SEO) أو منشورات المدونة أو المقالات أو المحتوى للعملاء."
+description_ms: "Hasilkan catatan blog dan artikel yang dioptimumkan sepenuhnya untuk SEO melalui penyelidikan kata kunci, analisis pesaing dan penjanaan kandungan sedar SERP. Digunakan semasa mencipta kandungan SEO, catatan blog, artikel atau kandungan untuk pelanggan."
+description_vi: "Tạo bài viết blog và bài báo được tối ưu hóa SEO hoàn toàn thông qua nghiên cứu từ khóa, phân tích đối thủ cạnh tranh và tạo nội dung nhận biết SERP. Dùng khi tạo nội dung SEO, bài viết blog, bài báo hoặc nội dung cho khách hàng."
 argument-hint: "[keyword-or-topic] [word-count]"
 allowed-tools: Read, Write, Grep, Glob, Bash, WebFetch, WebSearch
 ---

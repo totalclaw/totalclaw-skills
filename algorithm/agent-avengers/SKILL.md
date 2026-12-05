@@ -3,6 +3,10 @@ name: agent-avengers
 description: |
   一体化多代理编排。它自动分解复杂的任务，动态创建和生成专家代理，并在并行处理后集成结果。
   触发：复仇者集结、复仇者、特工复仇者、多特工自动化、特工团队、自主特工
+description_en: "All-in-one multi-agent orchestration. It automatically decomposes complex tasks, dynamically creates and spawns expert agents, and integrates results after parallel processing. Triggers: assemble the avengers, avengers, agent avengers, multi-agent automation, agent team, autonomous agents"
+description_ar: "تنسيق متكامل متعدد الوكلاء. يفكك المهام المعقدة تلقائيًا، وينشئ ويولّد وكلاء خبراء ديناميكيًا، ويدمج النتائج بعد المعالجة المتوازية. المحفزات: تجمع المنتقمين، المنتقمون، المنتقمون الوكلاء، الأتمتة متعددة الوكلاء، فريق الوكلاء، الوكلاء المستقلون"
+description_ms: "Orkestrasi berbilang ejen bersepadu. Ia memecahkan tugas kompleks secara automatik, mencipta dan menjana Pakar ejen secara dinamik, dan mengintegrasikan hasil selepas pemprosesan selari. Pencetus: himpunan Avengers, Avengers, ejen Avengers, automasi berbilang ejen, pasukan ejen, ejen autonomi"
+description_vi: "Điều phối đa tác nhân hợp nhất. Tự động phân rã tác vụ phức tạp, tạo và sinh Chuyên gia tác nhân động, tích hợp kết quả sau khi xử lý song song. Kích hoạt: tập hợp Avengers, Avengers, đặc vụ Avengers, tự động hóa đa tác nhân, đội đặc vụ, tác nhân tự chủ"
 version: 1.0.0
 author: 카라얀
 ---

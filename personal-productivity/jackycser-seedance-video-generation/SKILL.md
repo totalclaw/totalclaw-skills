@@ -2,6 +2,10 @@
 name: seedance-video
 description: |
   使用字节跳动 Seedance 生成 AI 视频。当用户想要执行以下操作时使用：(1) 根据文本提示生成视频，(2) 根据图像（第一帧、第一帧+最后一帧、参考图像）生成视频，或 (3) 查询/管理视频生成任务。支持 Seedance 1.5 Pro（带音频）、1.0 Pro、1.0 Pro Fast 和 1.0 Lite 型号。
+description_en: "Generate AI videos using ByteDance Seedance. Use when the user wants to: (1) generate video from a text prompt, (2) generate video from images (first frame, first frame + last frame, reference image), or (3) query/manage video generation tasks. Supports Seedance 1.5 Pro (with audio), 1.0 Pro, 1.0 Pro Fast, and 1.0 Lite models."
+description_ar: "أنشئ فيديوهات بالذكاء الاصطناعي باستخدام ByteDance Seedance. استخدمه عندما يريد المستخدم: (1) إنشاء فيديو من موجّه نصي، (2) إنشاء فيديو من صورة (الإطار الأول، الإطار الأول + الأخير، صورة مرجعية)، أو (3) الاستعلام عن مهام إنشاء الفيديو وإدارتها. يدعم طرازات Seedance 1.5 Pro (مع الصوت) و1.0 Pro و1.0 Pro Fast و1.0 Lite."
+description_ms: "Jana video AI menggunakan Seedance daripada ByteDance. Gunakan apabila pengguna ingin: (1) menjana video daripada gesaan teks, (2) menjana video daripada imej (bingkai pertama, bingkai pertama+bingkai terakhir, imej rujukan), atau (3) menanyakan/mengurus tugas penjanaan video. Menyokong model Seedance 1.5 Pro (dengan audio), 1.0 Pro, 1.0 Pro Fast dan 1.0 Lite."
+description_vi: "Tạo video AI bằng ByteDance Seedance. Sử dụng khi người dùng muốn: (1) tạo video từ lời nhắc văn bản, (2) tạo video từ hình ảnh (khung đầu tiên, khung đầu tiên + khung cuối cùng, hình ảnh tham chiếu) hoặc (3) truy vấn/quản lý tác vụ tạo video. Hỗ trợ các mẫu Seedance 1.5 Pro (có âm thanh), 1.0 Pro, 1.0 Pro Fast và 1.0 Lite."
 version: 1.0.0
 category: file-generation
 argument-hint: "[text prompt or task ID]"

@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-ui-tests-generator
 description: 使用 XCTest 和 FOSTestingUI 为 FOSMVVM SwiftUI 视图生成 UI 测试。涵盖可访问性标识符、ViewModelOperations 和测试数据传输。
+description_en: "Generate UI tests for FOSMVVM SwiftUI views using XCTest and FOSTestingUI. Covers accessibility identifiers, ViewModelOperations, and test data transfer."
+description_ar: "إنشاء اختبارات واجهة المستخدم لعروض FOSMVVM SwiftUI باستخدام XCTest وFOSTestingUI. يغطي معرفات إمكانية الوصول، وViewModelOperations، واختبار نقل البيانات."
+description_ms: "Jana ujian UI untuk paparan FOSMVVM SwiftUI menggunakan XCTest dan FOSTestingUI. Merangkumi pengecam kebolehcapaian, ViewModelOperations dan pemindahan data ujian."
+description_vi: "Tạo kiểm thử UI cho chế độ xem FOSMVVM SwiftUI bằng XCTest và FOSTestingUI. Bao gồm mã định danh trợ năng, ViewModelOperations và truyền dữ liệu kiểm thử."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "🖥️", "os": ["darwin"]}}
 ---

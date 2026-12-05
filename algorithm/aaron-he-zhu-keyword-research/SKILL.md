@@ -3,6 +3,13 @@ name: keyword-research
 version: "4.0.0"
 description: |
   通过搜索意图分析、难度评分、主题聚类和 AI 引用潜力发现高价值 SEO 关键词。当用户询问“查找关键字”、“关键字研究”、“我应该写什么”、“关键字难度分数”、“确定排名机会”、“主题想法”、“人们在搜索什么”或“长尾关键字建议”时使用。有关竞争对手关键字差距的信息，请参阅竞争对手分析。有关主题覆盖差距，请参阅内容差距分析。
+description_en: >-
+  Discover high-value SEO keywords through search intent analysis, difficulty scoring, topic clustering, and AI citation potential. Use when the user asks "find keywords", "keyword research", "what should I write about", "keyword difficulty score", "identify ranking opportunities", "topic ideas", "what people are searching for", or "long-tail keyword suggestions". For competitor keyword gaps, see competitor-analysis. For topic coverage gaps, see content-gap-analysis.
+description_ar: >-
+  يكتشف كلمات SEO عالية القيمة عبر تحليل نية البحث وتقييم الصعوبة وتجميع الموضوعات وإمكانات الاستشهاد بالذكاء الاصطناعي. استخدمه عندما يسأل المستخدم "ابحث عن كلمات مفتاحية" أو "بحث الكلمات المفتاحية" أو "ماذا أكتب" أو "درجة صعوبة الكلمة المفتاحية" أو "حدد فرص الترتيب" أو "أفكار موضوعات" أو "ما الذي يبحث عنه الناس" أو "اقتراحات كلمات مفتاحية طويلة الذيل". لمعلومات فجوات الكلمات المفتاحية للمنافسين، راجع تحليل المنافسين. لفجوات تغطية الموضوعات، راجع تحليل فجوة المحتوى.
+description_ms: "Temui kata kunci SEO bernilai tinggi melalui analisis niat carian, penilaian kesukaran, pengelompokan topik dan potensi petikan AI. Gunakan apabila pengguna bertanya 'cari kata kunci', 'penyelidikan kata kunci', 'apa yang patut saya tulis', 'skor kesukaran kata kunci', 'kenal pasti peluang kedudukan', 'idea topik', 'apa yang orang cari' atau 'cadangan kata kunci ekor panjang'. Untuk maklumat jurang kata kunci pesaing, rujuk analisis pesaing. Untuk jurang liputan topik, rujuk analisis jurang kandungan."
+description_vi: >-
+  Khám phá từ khóa SEO giá trị cao thông qua phân tích ý định tìm kiếm, chấm điểm độ khó, phân cụm chủ đề và tiềm năng trích dẫn AI. Dùng khi người dùng hỏi "tìm từ khóa", "nghiên cứu từ khóa", "tôi nên viết gì", "điểm độ khó từ khóa", "xác định cơ hội xếp hạng", "ý tưởng chủ đề", "mọi người đang tìm kiếm gì" hoặc "gợi ý từ khóa đuôi dài". Để biết thông tin về khoảng trống từ khóa của đối thủ, hãy xem phân tích đối thủ. Để biết khoảng trống bao phủ chủ đề, hãy xem phân tích khoảng trống nội dung.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 homepage: "https://github.com/aaron-he-zhu/seo-geo-claude-skills"

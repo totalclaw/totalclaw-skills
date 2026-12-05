@@ -1,6 +1,14 @@
 ---
 name: financial-planning
 description: Plan and manage the finances of a solopreneur business. Use when creating budgets, forecasting revenue and expenses, building a P&L, planning for cash flow, setting financial targets, or preparing for financial decision-making. Covers budgeting frameworks, cash flow management, profit margins, expense tracking categories, and financial dashboards. Trigger on "financial plan", "budget my business", "cash flow planning", "P&L", "profit and loss", "financial projections", "how much do I need", "business finances", "financial forecast".
+description_zh: >-
+  规划并管理个体经营者企业的财务。适用于制定预算、预测收入和支出、构建损益表、规划现金流、设定财务目标或为财务决策做准备。涵盖预算框架、现金流管理、利润率、支出跟踪类别和财务仪表盘。触发词："financial plan"、"budget my business"、"cash flow planning"、"P&L"、"profit and loss"、"financial projections"、"how much do I need"、"business finances"、"financial forecast"。
+description_ar: >-
+  تخطيط وإدارة الشؤون المالية لمشروع فردي. استخدمها عند إنشاء الميزانيات، أو التنبؤ بالإيرادات والمصروفات، أو إعداد قائمة الأرباح والخسائر، أو التخطيط للتدفق النقدي، أو تحديد الأهداف المالية، أو الاستعداد لاتخاذ القرارات المالية. تغطي أطر الميزانية وإدارة التدفق النقدي وهوامش الربح وفئات تتبع المصروفات ولوحات المعلومات المالية. تُفعّل عند "financial plan" أو "budget my business" أو "cash flow planning" أو "P&L" أو "profit and loss" أو "financial projections" أو "how much do I need" أو "business finances" أو "financial forecast".
+description_ms: >-
+  Rancang dan urus kewangan perniagaan usahawan tunggal. Gunakan semasa mencipta belanjawan, meramal hasil dan perbelanjaan, membina P&L, merancang aliran tunai, menetapkan sasaran kewangan, atau membuat persediaan untuk membuat keputusan kewangan. Meliputi rangka kerja belanjawan, pengurusan aliran tunai, margin keuntungan, kategori penjejakan perbelanjaan dan papan pemuka kewangan. Picu pada "pelan kewangan", "belanjawan perniagaan saya", "perancangan aliran tunai", "P&L", "untung rugi", "unjuran kewangan", "berapa banyak yang saya perlukan", "kewangan perniagaan", "ramalan kewangan".
+description_vi: >-
+  Lập kế hoạch và quản lý tài chính của doanh nghiệp một người. Dùng khi tạo ngân sách, dự báo doanh thu và chi phí, xây dựng P&L, lập kế hoạch dòng tiền, đặt mục tiêu tài chính, hoặc chuẩn bị cho việc ra quyết định tài chính. Bao gồm khung lập ngân sách, quản lý dòng tiền, biên lợi nhuận, danh mục theo dõi chi phí và bảng điều khiển tài chính. Kích hoạt khi có "financial plan", "budget my business", "cash flow planning", "P&L", "profit and loss", "financial projections", "how much do I need", "business finances", "financial forecast".
 ---
 
 # Financial Planning

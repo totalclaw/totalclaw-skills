@@ -1,6 +1,10 @@
 ---
 name: py-test-creator
 description: 从 Python 函数签名和文档字符串自动生成与 pytest 兼容的单元测试模板
+description_en: "Automatically generate pytest-compatible unit test templates from Python function signatures and docstrings"
+description_ar: "إنشاء قوالب اختبار الوحدة المتوافقة مع pytest تلقائيًا من Python لتوقيعات الوظائف وسلاسل المستندات"
+description_ms: "Jana templat ujian unit serasi pytest secara automatik daripada tandatangan fungsi dan docstring Python"
+description_vi: "Tự động tạo mẫu kiểm thử đơn vị tương thích pytest từ chữ ký hàm và docstring của Python"
 
 ---
 

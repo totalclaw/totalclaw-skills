@@ -2,6 +2,10 @@
 name: fold
 description: |
   通过 Jobs API 提交和管理 FastFold 蛋白质折叠作业。涵盖身份验证、创建作业、轮询完成情况以及获取 CIF/PDB URL、指标和查看器链接。在使用 FastFold 折叠蛋白质序列、调用 FastFold API 或编写折叠等待工作流程脚本时使用。
+description_en: "Submit and manage FastFold protein folding jobs via Jobs API. Covers authentication, job creation, polling for completion, and fetching CIF/PDB URL, metrics, and viewer links. Use when folding protein sequences with FastFold, calling the FastFold API, or scripting fold-wait workflows."
+description_ar: "إرسال وإدارة مهام طي بروتين FastFold عبر Jobs API. يشمل المصادقة، وإنشاء المهام، والاستعلام عن الاكتمال، والحصول على ملفات CIF/PDB URL، والمقاييس، وروابط العارض. يُستخدم عند طي تسلسلات البروتين باستخدام FastFold، أو استدعاء FastFold API، أو كتابة سكريبتات سير عمل انتظار الطي."
+description_ms: "Hantar dan urus kerja lipatan protein FastFold melalui Jobs API. Merangkumi pengesahan, penciptaan kerja, pengundian penyiapan serta mendapatkan URL CIF/PDB, metrik dan pautan pemapar. Digunakan semasa melipat jujukan protein dengan FastFold, memanggil FastFold API atau menulis skrip Aliran Kerja menunggu lipatan."
+description_vi: "Gửi và quản lý tác vụ gấp protein FastFold qua Jobs API. Bao gồm xác thực, tạo tác vụ, thăm dò hoàn thành và lấy URL CIF/PDB, chỉ số và liên kết trình xem. Dùng khi gấp chuỗi protein bằng FastFold, gọi FastFold API hoặc viết script chờ gấp Quy trình."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: mindmap-generator
 description: 根据对话、目标、决策和日常优先事项生成视觉思维导图图像 - 以可直接在 Telegram 中查看的 PNG 图像形式提供。当需要可视化、规划或分解主题、优先事项、决策、会议记录或每周回顾时使用。
+description_en: "Generate visual mind map images based on Chat, goals, decisions and daily priorities - available as PNG images viewable directly in Telegram. Use when you need to visualize, plan or break down topics, priorities, decisions, meeting minutes or weekly reviews."
+description_ar: "قم بإنشاء صور خريطة ذهنية مرئية بناءً على المحادثة والأهداف والقرارات والأولويات اليومية - وهي متاحة كصور PNG يمكن عرضها مباشرة في Telegram. استخدمه عندما تحتاج إلى تصور أو تخطيط أو تقسيم المواضيع أو الأولويات أو القرارات أو محاضر الاجتماعات أو المراجعات الأسبوعية."
+description_ms: "Jana imej peta minda visual berdasarkan Sembang, matlamat, keputusan dan keutamaan harian - disediakan sebagai imej PNG yang boleh dilihat terus dalam Telegram. Digunakan apabila perlu memvisualisasikan, merancang atau menguraikan topik, keutamaan, keputusan, minit mesyuarat atau ulasan mingguan."
+description_vi: "Tạo hình ảnh sơ đồ tư duy trực quan dựa trên Trò chuyện, mục tiêu, quyết định và ưu tiên hàng ngày - dưới dạng hình ảnh PNG có thể xem trực tiếp trong Telegram. Sử dụng khi cần trực quan hóa, lập kế hoạch hoặc phân tách chủ đề, ưu tiên, quyết định, biên bản cuộc họp hoặc đánh giá hàng tuần."
 metadata: {"openclaw": {"emoji": "🗺️", "requires": {"bins": ["node", "npx"]}}}
 ---
 

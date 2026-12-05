@@ -2,6 +2,10 @@
 name: terrain-route-video
 description: |
   从停靠点（城市/POI）列表生成极简地形风格的动画驾驶路线视频（MP4），无需 Remotion。使用 OSRM 进行道路跟踪几何图形，使用 OpenTopoMap 地形图块进行底图，使用 Matplotlib 进行帧渲染，使用 FFmpeg 进行编码。当用户要求创建/导出动态自动驾驶路线图视频（飞行跟随相机、路线绘制动画、标签）并希望其沿着道路/高速公路行驶时使用。
+description_en: "Generate minimalist topographic-style animated driving route videos (MP4) from a list of stops (cities/POIs) without Remotion. Uses OSRM for road-tracking geometry, OpenTopoMap terrain tiles for the basemap, Matplotlib for frame rendering, and FFmpeg for encoding. Use when the user asks to create/export an animated driving route map video (fly-follow camera, route drawing animation, labels) and wants it to follow roads/highways."
+description_ar: "إنشاء فيديو مسار قيادة متحرك بأسلوب تضاريسي بسيط (MP4) من قائمة نقاط توقف (مدن/POI)، دون Remotion. استخدم OSRM لهندسة تتبع الطرق، وبلاطات خرائط OpenTopoMap التضاريسية كخريطة أساس، وMatplotlib لعرض الإطارات، وFFmpeg للترميز. يُستخدم عندما يطلب المستخدم إنشاء/تصدير فيديو خريطة مسار قيادة ذاتي متحرك (كاميرا متابعة طائرة، رسم متحرك للمسار، تسميات) ويريد أن يسير على الطرق/الطرق السريعة."
+description_ms: "Hasilkan video laluan memandu beranimasi bergaya topografi minimalis (MP4) daripada senarai persinggahan (bandar/POI), tanpa Remotion. Gunakan OSRM untuk geometri penjejakan jalan, jubin peta topografi OpenTopoMap untuk peta asas, Matplotlib untuk pemaparan bingkai, FFmpeg untuk pengekodan. Digunakan apabila pengguna meminta untuk mencipta/eksport video peta laluan memandu autonomi dinamik (kamera mengikut penerbangan, animasi lukisan laluan, label) dan mahu ia bergerak di sepanjang jalan/lebuh raya."
+description_vi: "Tạo video tuyến đường lái xe động phong cách địa hình tối giản (MP4) từ danh sách điểm dừng (thành phố/POI), không cần Remotion. Dùng OSRM cho hình học theo dõi đường, dùng ô bản đồ địa hình OpenTopoMap cho bản đồ nền, dùng Matplotlib để kết xuất khung hình, dùng FFmpeg để mã hóa. Dùng khi người dùng yêu cầu tạo/xuất video bản đồ tuyến đường tự lái động (camera bay theo, hoạt ảnh vẽ tuyến đường, nhãn) và muốn nó chạy dọc theo đường/cao tốc."
 
 ---
 

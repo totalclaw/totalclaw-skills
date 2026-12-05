@@ -1,6 +1,10 @@
 ---
 name: coingecko-openapi-skill
 description: 通过 UXC 以及精选的 OpenAPI 架构、API 密钥身份验证和先读护栏来操作 CoinGecko 和 GeckoTerminal 市场数据 API。
+description_en: "Manipulate CoinGecko and GeckoTerminal market data API via UXC with select OpenAPI architecture, API key authentication, and read-ahead guardrails."
+description_ar: "تعامل مع بيانات سوق CoinGecko وGeckoTerminal API عبر UXC باستخدام بنية OpenAPI المحددة، ومصادقة المفتاح API، وحواجز الحماية للقراءة المسبقة."
+description_ms: "Kendalikan data pasaran CoinGecko dan GeckoTerminal API melalui UXC dengan seni bina OpenAPI terpilih, pengesahan kunci API dan pagar baca-dahulu."
+description_vi: "Vận hành dữ liệu thị trường CoinGecko và GeckoTerminal API qua UXC với kiến trúc OpenAPI được tuyển chọn, xác thực danh tính khóa API và rào chắn đọc trước."
 
 ---
 

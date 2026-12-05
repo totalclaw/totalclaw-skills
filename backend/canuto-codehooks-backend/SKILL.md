@@ -1,6 +1,10 @@
 ---
 name: codehooks-backend
 description: 为 REST API、Webhook、数据存储、计划作业、队列工作人员和自主工作流程部署无服务器后端。
+description_en: "Deploy serverless backends for REST API, webhooks, data stores, scheduled jobs, queue workers, and autonomous Workflow processes."
+description_ar: "انشر الواجهات الخلفية بدون خادم لـ REST API وخطافات الويب ومخازن البيانات والمهام المجدولة وعمال قائمة الانتظار وعمليات سير العمل المستقلة."
+description_ms: "Deploy backend tanpa pelayan untuk API REST, Webhook, storan data, kerja berjadual, pekerja baris gilir dan Aliran Kerja autonomi."
+description_vi: "Triển khai backend serverless cho REST API, Webhook, lưu trữ dữ liệu, tác vụ theo lịch, worker hàng đợi và Quy trình trình tự chủ."
 metadata: { "openclaw": { "emoji": "🪝", "requires": { "bins": ["coho"], "env": ["CODEHOOKS_ADMIN_TOKEN"] } } }
 ---
 

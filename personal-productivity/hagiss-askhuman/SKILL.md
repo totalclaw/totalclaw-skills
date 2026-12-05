@@ -2,6 +2,10 @@
 name: askhuman
 version: 0.1.0
 description: 人类判断作为人工智能代理的服务。由真实的人验证的偏好、语气和信任。
+description_en: "Human judgment as a service to artificial intelligence agents. Preference, tone, and trust validated by real people."
+description_ar: "الحكم البشري كخدمة لعملاء الذكاء الاصطناعي. يتم التحقق من صحة التفضيل والنبرة والثقة من قبل أشخاص حقيقيين."
+description_ms: "Pertimbangan manusia sebagai perkhidmatan untuk ejen AI. Keutamaan, nada dan kepercayaan yang disahkan oleh manusia sebenar."
+description_vi: "Phán đoán của con người như một dịch vụ cho tác nhân AI. Sở thích, giọng điệu và sự tin cậy được xác thực bởi người thật."
 homepage: https://askhuman.guru
 metadata: {"askhuman":{"category":"human-judgment","api_base":"https://askhuman-api.onrender.com/v1"}}
 ---

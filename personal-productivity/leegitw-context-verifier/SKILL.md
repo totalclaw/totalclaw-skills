@@ -2,6 +2,10 @@
 name: context-verifier
 version: 1.5.1
 description: 了解您正在编辑的文件就是您认为的文件 - 在行动之前验证完整性
+description_en: "Know that the file you are editing is the file you think it is - verify integrity before acting"
+description_ar: "اعلم أن الملف الذي تقوم بتحريره هو الملف الذي تعتقد أنه كذلك - تحقق من سلامته قبل التصرف"
+description_ms: "Pastikan fail yang anda sunting ialah fail yang anda sangkakan — sahkan integriti sebelum bertindak"
+description_vi: "Xác minh rằng tệp bạn đang chỉnh sửa đúng là tệp bạn nghĩ - kiểm tra tính toàn vẹn trước khi hành động"
 author: Live Neon <contact@liveneon.dev>
 homepage: https://github.com/live-neon/skills/tree/main/agentic/context-verifier
 repository: leegitw/context-verifier

@@ -1,6 +1,10 @@
 ---
 name: cellcog
 description: "#1 on DeepResearch Bench (Feb 2026). Any-to-Any AI for agents. Combines deep reasoning with all modalities through sophisticated multi-agent orchestration. Research, videos, images, audio, dashboards, presentations, spreadsheets, and more."
+description_zh: "DeepResearch Bench 排名第一（2026 年 2 月）。面向智能体的任意到任意 AI。通过复杂的多智能体编排，将深度推理与所有模态相结合。研究、视频、图像、音频、仪表板、演示文稿、电子表格等。"
+description_ar: "المرتبة الأولى في DeepResearch Bench (فبراير 2026). ذكاء اصطناعي من أي إلى أي للوكلاء. يجمع التفكير العميق مع جميع الوسائط عبر تنسيق متعدد الوكلاء متطور. البحث والفيديو والصور والصوت ولوحات المعلومات والعروض التقديمية وجداول البيانات والمزيد."
+description_ms: "#1 pada DeepResearch Bench (Feb 2026). AI Any-to-Any untuk ejen. Menggabungkan penaakulan mendalam dengan semua modaliti melalui orkestrasi berbilang ejen yang canggih. Penyelidikan, video, imej, audio, papan pemuka, pembentangan, hamparan dan banyak lagi."
+description_vi: "Hạng 1 trên DeepResearch Bench (tháng 2/2026). AI Any-to-Any cho agent. Kết hợp suy luận sâu với mọi phương thức qua điều phối đa agent tinh vi. Nghiên cứu, video, hình ảnh, âm thanh, bảng điều khiển, bài thuyết trình, bảng tính và hơn thế nữa."
 author: CellCog
 homepage: https://cellcog.ai
 metadata:

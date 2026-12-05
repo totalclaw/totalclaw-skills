@@ -5,6 +5,10 @@ description: >
   包括学费、申请时间、截止日期、英语要求、项目详情及官方链接，
   并输出为 Excel、Word、PDF、HTML 和 Markdown 五种格式。
   仅使用大学官方数据源，严禁任何第三方信息。
+description_en: "Collect official master's program admissions information for all universities in Hong Kong (22 institutions, public and private), including tuition, application periods, deadlines, English requirements, program details, and official links, and output in five formats: Excel, Word, PDF, HTML, and Markdown. Use only official university data sources; third-party information is strictly prohibited."
+description_ar: "جمع معلومات القبول الرسمية لبرامج الماجستير من جميع جامعات هونغ كونغ (22 مؤسسة عامة وخاصة)، بما في ذلك الرسوم الدراسية ومواعيد التقديم والمواعيد النهائية ومتطلبات اللغة الإنجليزية وتفاصيل البرامج والروابط الرسمية، وإخراجها بخمس صيغ: Excel وWord وPDF وHTML و Markdown. استخدم مصادر البيانات الرسمية للجامعات فقط، ويُحظر تمامًا أي معلومات من طرف ثالث."
+description_ms: "Kumpul maklumat kemasukan program sarjana rasmi semua universiti di Hong Kong (22 institusi termasuk awam dan swasta), termasuk yuran pengajian, masa permohonan, tarikh tutup, keperluan bahasa Inggeris, butiran program dan pautan rasmi, dan output dalam lima format Excel, Word, PDF, HTML dan Markdown. Hanya gunakan sumber data rasmi universiti, maklumat pihak ketiga adalah dilarang sama sekali."
+description_vi: "Thu thập thông tin tuyển sinh chương trình thạc sĩ chính thức của tất cả các trường đại học Hồng Kông (gồm 22 trường công lập và tư thập), bao gồm học phí, thời gian nộp đơn, hạn chót, yêu cầu tiếng Anh, chi tiết chương trình và liên kết chính thức, và xuất ra năm định dạng Excel, Word, PDF, HTML và Markdown. Chỉ sử dụng nguồn dữ liệu chính thức của trường đại học, nghiêm cấm mọi thông tin bên thứ ba."
 version: 1.0.0
 type: prompt-based
 implementation: pure-markdown

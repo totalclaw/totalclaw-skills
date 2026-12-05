@@ -1,6 +1,10 @@
 ---
 name: podcast-chaptering-highlights
 description: 创建章节、突出显示并显示播客音频或文字记录中的注释。当用户需要章节标记、突出显示剪辑或显示注释草稿而无需发布或分发操作时使用。
+description_en: "Create chapters, highlight and display annotations in podcast audio or transcripts. Use when users need to mark chapters, highlight clips, or display draft notes without requiring a publish or distribute action."
+description_ar: "قم بإنشاء فصول وتمييز وعرض التعليقات التوضيحية في ملفات صوتية أو نصوص. يُستخدم عندما يحتاج المستخدمون إلى وضع علامة على الفصول أو تمييز المقاطع أو عرض مسودة الملاحظات دون الحاجة إلى إجراء نشر أو توزيع."
+description_ms: "Cipta bab, serlahkan dan paparkan anotasi daripada audio atau transkrip podcast. Gunakan apabila pengguna memerlukan penanda bab, klip serlahan atau draf anotasi paparan tanpa operasi penerbitan atau pengedaran."
+description_vi: "Tạo chương, đánh dấu và hiển thị chú thích từ âm thanh hoặc bản ghi podcast. Sử dụng khi người dùng cần đánh dấu chương, đánh dấu đoạn cắt hoặc hiển thị bản nháp chú thích mà không cần thao tác xuất bản hoặc phân phối."
 
 ---
 

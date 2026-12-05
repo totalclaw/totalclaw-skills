@@ -1,6 +1,10 @@
 ---
 name: wiz-light-control
 description: 通过本地 WiFi 控制 Wiz 智能灯泡（打开/关闭、RGB 颜色、迪斯科模式）。
+description_en: "Control Wiz smart bulbs (on/off, RGB colors, disco mode) via local WiFi."
+description_ar: "التحكم في مصابيح Wiz الذكية (تشغيل/إيقاف، ألوان RGB، وضع الديسكو) عبر شبكة WiFi المحلية."
+description_ms: "Kawal mentol pintar Wiz melalui WiFi setempat (hidup/mati, warna RGB, mod disko)."
+description_vi: "Điều khiển bóng đèn thông minh Wiz thông qua WiFi cục bộ (bật/tắt, màu RGB, chế độ disco)."
 author: "@canbirlik"
 emoji: "💡"
 platforms:

@@ -2,6 +2,10 @@
 name: message-injector
 description: |
   OpenClaw 插件，可在每条用户消息到达代理之前为其添加自定义文本。用于：在回复之前强制执行内存搜索、注入系统级指令、为每个对话回合添加持久提醒。作为工作区扩展安装 - 适用于所有渠道，包括 WebChat、Telegram、Slack 等。
+description_en: "OpenClaw Plugin that prepends custom text to every user message before it reaches the agent. Use for: enforcing memory search before replies, injecting system-level instructions, adding persistent reminders to every chat turn. Installs as a Workspace extension — works across all channels including WebChat, Telegram, Slack, and more."
+description_ar: "إضافة تضيف نصًا مخصصًا لكل رسالة مستخدم قبل وصولها إلى الوكيل OpenClaw. استخدمها لـ: فرض البحث في الذاكرة قبل الرد، وحقن تعليمات على مستوى النظام، وإضافة تذكيرات دائمة لكل دور محادثة. تُثبّت كامتداد لمساحة العمل — يعمل مع جميع القنوات بما فيها WebChat و Telegram و Slack وغيرها."
+description_ms: "Pemalam yang menambah teks tersuai pada setiap mesej pengguna sebelum ia sampai kepada ejen. Untuk: menguatkuasakan carian memori sebelum membalas, menyuntik arahan peringkat sistem, menambah peringatan berterusan pada setiap pusingan Sembang. Dipasang sebagai sambungan Ruang Kerja - berfungsi untuk semua saluran termasuk WebChat, Telegram, Slack dan lain-lain."
+description_vi: "OpenClaw Plugin thêm văn bản tùy chỉnh vào mỗi tin nhắn người dùng trước khi nó đến tác nhân. Dùng để: thực thi tìm kiếm bộ nhớ trước khi trả lời, tiêm hướng dẫn cấp hệ thống, thêm nhắc nhở liên tục cho mỗi lượt Trò chuyện. Được cài đặt dưới dạng tiện ích mở rộng Không gian làm việc - hoạt động trên mọi kênh bao gồm WebChat, Telegram, Slack, v.v."
 
 ---
 

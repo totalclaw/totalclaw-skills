@@ -1,6 +1,10 @@
 ---
 name: similarweb-analytics
 description: 使用SimilarWeb 流量数据分析网站和域。获取流量指标、参与度统计数据、全球排名、流量来源和地理分布，以进行全面的网站研究。
+description_en: "Analyze websites and domains using SimilarWeb traffic data. Get traffic metrics, engagement statistics, global rankings, traffic sources and geography for comprehensive website research."
+description_ar: "تحليل مواقع الويب والمجالات باستخدام بيانات حركة مرور الويب المماثلة. احصل على مقاييس حركة المرور وإحصائيات المشاركة والتصنيفات العالمية ومصادر حركة المرور والجغرافيا لإجراء بحث شامل على موقع الويب."
+description_ms: "Analisis laman web dan domain menggunakan data trafik SimilarWeb. Dapatkan metrik trafik, statistik penglibatan, kedudukan global, sumber trafik dan taburan geografi untuk penyelidikan laman web yang menyeluruh."
+description_vi: "Dùng dữ liệu lưu lượng SimilarWeb để phân tích trang web và tên miền. Lấy chỉ số lưu lượng, số liệu tương tác, xếp hạng toàn cầu, nguồn lưu lượng và phân bố địa lý để nghiên cứu trang web toàn diện."
 version: 1.0.0
 metadata:
   openclaw:

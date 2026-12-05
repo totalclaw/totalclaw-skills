@@ -1,6 +1,10 @@
 ---
 name: bring-add
 description: "当用户想要添加物品到 Bring! 时使用！购物清单。用于添加单个项目、批量项目或来自标准输入/文件的项目。支持试运行预览和 JSON 输出。"
+description_en: "Used when the user wants to add an item to the Bring! Shopping list. Used to add single items, batches of items, or items from standard input/files. Supports trial run preview and JSON output."
+description_ar: "يستخدم عندما يريد المستخدم إضافة عنصر إلى Bring! قائمة التسوق. يستخدم لإضافة عناصر فردية أو دفعات من العناصر أو عناصر من الإدخال/الملفات القياسية. يدعم معاينة التشغيل التجريبي وإخراج JSON."
+description_ms: "Apabila pengguna ingin menambah item ke senarai beli-belah Bring!. Digunakan untuk menambah item tunggal, item pukal atau item daripada input standard/fail. Menyokong pratonton percubaan dan output JSON."
+description_vi: "Dùng khi người dùng muốn thêm mặt hàng vào danh sách mua sắm Bring!. Dùng để thêm từng mặt hàng, hàng loạt hoặc từ đầu vào tệp/chuẩn. Hỗ trợ xem trước chạy thử và đầu ra JSON."
 
 ---
 

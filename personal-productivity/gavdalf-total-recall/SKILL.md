@@ -2,6 +2,10 @@
 name: total-recall
 description: |
   唯一可以自行观察的记忆技能。没有数据库。没有向量。无需手动保存。只是一个法学硕士观察者，将您的对话压缩成优先笔记，在它们增长时进行整合，并恢复任何遗漏的内容。五层冗余，零维护。 ~$0.10/月。虽然其他记忆技能要求你记住要记住，但这个记忆技能只是集中注意力。
+description_en: "The only memory Skill that observes itself. No database. No vectors. No manual saving. Just an LLM observer that compresses your conversations into prioritized notes, consolidates them as they grow, and recovers anything missed. Five layers of redundancy, zero maintenance. ~$0.10/month. While other memory Skills require you to remember to remember, this one simply pays attention."
+description_ar: "مهارة الذاكرة الوحيدة التي تراقب نفسها. لا قاعدة بيانات. لا متجهات. لا حاجة للحفظ اليدوي. مجرد مراقب LLM يضغط محادثاتك إلى ملاحظات ذات أولوية، ويدمجها وهي تنمو، ويستعيد أي شيء فات. خمس طبقات تكرار، صيانة صفرية. ~0.10 دولار/شهر. بينما تتطلب مهارات الذاكرة الأخرى منك أن تتذكر أن تتذكر، هذه المهارة فقط تنتبه."
+description_ms: "Satu-satunya kemahiran memori yang boleh memerhati sendiri. Tiada pangkalan data. Tiada vektor. Tiada simpanan manual. Hanya pemerhati LLM yang memampatkan sembang anda menjadi nota keutamaan, menyatukannya apabila bertambah, dan memulihkan apa-apa yang tertinggal. Lima lapisan lebihan, sifar penyelenggaraan. ~$0.10/bulan. Walaupun kemahiran memori lain meminta anda ingat untuk mengingati, kemahiran memori ini hanya menumpukan perhatian."
+description_vi: "Kỹ năng bộ nhớ duy nhất có thể tự quan sát. Không có cơ sở dữ liệu. Không có vector. Không cần lưu thủ công. Chỉ là một quan sát viên LLM, nén các cuộc trò chuyện của bạn thành ghi chú ưu tiên, hợp nhất chúng khi tăng lên và khôi phục bất kỳ nội dung nào bị bỏ sót. Năm lớp dự phòng, không bảo trì. ~$0.10/tháng. Trong khi các kỹ năng bộ nhớ khác yêu cầu bạn nhớ phải nhớ, thì kỹ năng bộ nhớ này chỉ tập trung chú ý."
 metadata:
   openclaw:
     emoji: "🧠"

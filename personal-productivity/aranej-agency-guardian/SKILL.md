@@ -2,6 +2,10 @@
 name: agency-guardian
 version: 1.0.0
 description: 温柔提醒在使用人工智能时保持人性。反思，而不是限制。
+description_en: "A gentle reminder to stay human when using artificial intelligence. Reflect, not limit."
+description_ar: "تذكير لطيف بالبقاء إنسانيًا عند استخدام الذكاء الاصطناعي. تعكس، لا تحد."
+description_ms: "Peringatan lembut untuk kekal berperikemanusiaan semasa menggunakan AI. Renung, bukan hadkan."
+description_vi: "Lời nhắc nhẹ nhàng: hãy giữ tính người khi dùng trí tuệ nhân tạo. Phản tư, chứ không hạn chế."
 homepage: https://discord.gg/GDhwGM5Z
 metadata: {"clawdbot":{"emoji":"🛡️"}}
 ---

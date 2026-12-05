@@ -1,6 +1,14 @@
 ---
 name: acc-error-memory
 description: AI 代理的错误模式跟踪。检测纠正措施，升级重复出现的错误，学习缓解措施。 AI Brain 系列中的“出了问题”探测器。
+description_en: >-
+  Error pattern tracking for AI agents. Detect corrective actions, escalate recurring errors, and learn mitigations. The "something went wrong" detector from the AI ​​Brain series.
+description_ar: >-
+  تتبع نمط الخطأ لوكلاء الذكاء الاصطناعي. اكتشاف الإجراءات التصحيحية، وتصعيد الأخطاء المتكررة، والتعرف على وسائل التخفيف. كاشف "حدث خطأ ما" من سلسلة AI Brain.
+description_ms: >-
+  Penjejakan corak ralat untuk ejen AI. Kesan tindakan pembetulan, naik taraf ralat berulang, pelajari langkah mitigasi. Pengesan "apa yang tidak kena" dalam siri AI Brain.
+description_vi: >-
+  Theo dõi mẫu lỗi cho tác nhân AI. Phát hiện hành động khắc phục, nâng cấp các lỗi lặp lại, học các biện pháp giảm thiểu. Công cụ phát hiện "có gì đó sai" trong dòng AI Brain.
 metadata:
   openclaw:
     emoji: "⚡"

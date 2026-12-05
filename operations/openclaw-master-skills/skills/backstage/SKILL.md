@@ -1,6 +1,10 @@
 ---
 name: backstage
 description: "Anti-drift protocol script. Ensures parity between docs and system. Triggers: 'bom dia PROJECT' / 'good morning PROJECT' (load project context with health checks)"
+description_zh: "防漂移协议脚本。确保文档与系统之间的一致性。触发词：“bom dia PROJECT”/“good morning PROJECT”（加载项目上下文并进行健康检查）"
+description_ar: "سكربت بروتوكول مكافحة الانحراف. يضمن التطابق بين المستندات والنظام. المحفزات: 'bom dia PROJECT' / 'good morning PROJECT' (تحميل سياق المشروع مع فحوصات الصحة)"
+description_ms: "Skrip protokol anti-drift. Memastikan keselarasan antara dokumen dan sistem. Pencetus: 'bom dia PROJECT' / 'good morning PROJECT' (muatkan konteks projek dengan semakan kesihatan)"
+description_vi: "Tập lệnh giao thức chống trôi dạt. Đảm bảo tính tương đồng giữa tài liệu và hệ thống. Kích hoạt: 'bom dia PROJECT' / 'good morning PROJECT' (tải ngữ cảnh dự án kèm kiểm tra tình trạng)"
 type: public
 version: 1.0.2
 status: production

@@ -1,6 +1,10 @@
 ---
 name: sentry
 description: 从 Sentry 错误跟踪中获取并分析问题。当被要求检查 Sentry 错误、拉取问题、调查异常、查看错误趋势或从 Sentry 项目获取崩溃报告时使用。
+description_en: "Fetch and analyze issues from the Sentry bug trace. Use when asked to check Sentry bugs, pull issues, investigate exceptions, view error trends, or get crash reports from the Sentry project."
+description_ar: "جلب وتحليل المشكلات من تتبع أخطاء Sentry. استخدمه عندما يُطلب منك التحقق من أخطاء Sentry، أو سحب المشكلات، أو التحقيق في الاستثناءات، أو عرض اتجاهات الخطأ، أو الحصول على تقارير الأعطال من مشروع Sentry."
+description_ms: "Dapatkan dan analisis isu daripada penjejakan ralat Sentry. Gunakan apabila diminta menyemak ralat Sentry, menarik isu, menyiasat anomali, melihat trend ralat atau mendapatkan laporan ranap daripada projek Sentry."
+description_vi: "Lấy và phân tích sự cố từ Sentry error tracking. Dùng khi được yêu cầu kiểm tra lỗi Sentry, kéo sự cố, điều tra ngoại lệ, xem xu hướng lỗi hoặc lấy báo cáo sự cố từ dự án Sentry."
 version: 1.0.0
 ---
 

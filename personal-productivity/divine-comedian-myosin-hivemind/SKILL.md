@@ -8,6 +8,14 @@ description: |
   营销知识，（6）审核项目的营销。触发器：“知识库”，
   “hivemind 搜索”、“从业者见解”、“营销框架”、“案例研究”、
   “从业者怎么说”，任何实质性的Web3营销问题。
+description_en: >-
+  Search the Hivemind curated Web3 marketing knowledge base (RAG) for practitioner insights, frameworks, playbooks, and case studies. Use this skill when: (1) answering marketing strategy questions, (2) researching Web3 go-to-market approaches, (3) finding token launch strategies, (4) needing practitioner-backed evidence to support recommendations, (5) creating content grounded in real marketing knowledge, (6) auditing a project's marketing. Triggers: "knowledge base", "hivemind search", "practitioner insights", "marketing frameworks", "case studies", "what practitioners say", any substantive Web3 marketing question.
+description_ar: >-
+  البحث في قاعدة معرفة تسويق Web3 المنتقاة من Hivemind (RAG) للحصول على رؤى الممارسين والأطر ودلائل الإجراءات ودراسات الحالة. استخدم هذه المهارة عندما: (1) الإجابة على أسئلة استراتيجية التسويق، (2) البحث في أساليب دخول Web3 إلى السوق، (3) العثور على استراتيجيات إصدار الرموز، (4) الحاجة إلى أدلة مدعومة من الممارسين لتقديم التوصيات، (5) إنشاء محتوى تسويقي قائم على المعرفة الحقيقية، (6) مراجعة تسويق المشروع. المحفزات: "قاعدة المعرفة"، "بحث hivemind"، "رؤى الممارسين"، "أطر التسويق"، "دراسات الحالة"، "ماذا يقول الممارسون"، أي سؤال تسويقي جوهري حول Web3.
+description_ms: >-
+  Cari pangkalan pengetahuan pemasaran Web3 pilihan Hivemind (RAG) untuk mendapatkan pandangan pengamal, rangka kerja, buku panduan dan kajian kes. Gunakan Kemahiran ini apabila: (1) menjawab soalan strategi pemasaran, (2) menyelidik pendekatan masuk pasaran Web3, (3) mencari strategi pelancaran token, (4) memerlukan bukti sokongan pengamal untuk memberikan cadangan, (5) mencipta kandungan pemasaran berdasarkan pengetahuan sebenar, (6) menyemak pemasaran projek. Pencetus: "pangkalan pengetahuan", "carian hivemind", "pandangan pengamal", "rangka kerja pemasaran", "kajian kes", "apa kata pengamal", sebarang soalan pemasaran Web3 yang substantif.
+description_vi: >-
+  Tìm kiếm cơ sở tri thức tiếp thị Web3 do Hivemind tuyển chọn (RAG) để có được hiểu biết của người hành nghề, khung, sổ tay và nghiên cứu điển hình. Sử dụng Kỹ năng này khi: (1) trả lời câu hỏi về chiến lược tiếp thị, (2) nghiên cứu phương pháp tiếp cận thị trường Web3, (3) tìm chiến lược phát hành token, (4) cần bằng chứng hỗ trợ từ người hành nghề để đưa ra khuyến nghị, (5) tạo nội dung dựa trên kiến thức tiếp thị thực tế, (6) đánh giá tiếp thị của dự án. Từ kích hoạt: "cơ sở tri thức", "tìm kiếm hivemind", "hiểu biết người hành nghề", "khung tiếp thị", "nghiên cứu điển hình", "người hành nghề nói gì", bất kỳ câu hỏi tiếp thị Web3 thực chất nào.
 env:
   - HIVEMIND_API_URL
   - HIVEMIND_API_KEY

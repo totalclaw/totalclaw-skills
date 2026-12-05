@@ -2,6 +2,10 @@
 name: setup-automatik
 description: |
   使用 Setup Automatik 引擎（由 Orion Design 提供支持）促进 VPS 解决方案的安装和管理。当用户想要在 Linux VPS 上安装、配置或管理 Traefik、Portainer、Chatwoot、N8N 和其他开源应用程序等工具时使用。
+description_en: "Facilitate the installation and management of VPS solutions with the Setup Automatik engine (powered by Orion Design). Use when the user wants to install, configure, or manage tools like Traefik, Portainer, Chatwoot, N8N, and other open-source applications on a Linux VPS."
+description_ar: "استخدم محرك Setup Automatik (المدعوم من Orion Design) لتسهيل تثبيت حلول VPS وإدارتها. استخدمه عندما يريد المستخدم تثبيت أو تكوين أو إدارة أدوات مثل Traefik وPortainer وChatwoot وN8N وتطبيقات مفتوحة المصدر أخرى على Linux VPS."
+description_ms: "Permudahkan pemasangan dan pengurusan penyelesaian VPS menggunakan Setup Automatik Enjin (dikuasakan oleh Orion Design). Digunakan apabila pengguna ingin memasang, mengkonfigurasi atau mengurus alat seperti Traefik, Portainer, Chatwoot, N8N dan aplikasi sumber terbuka lain pada VPS Linux."
+description_vi: "Tạo điều kiện cài đặt và quản lý Giải pháp giải pháp VPS bằng Setup Automatik Công cụ (được hỗ trợ bởi Orion Design). Dùng khi người dùng muốn cài đặt, cấu hình hoặc quản lý các công cụ như Traefik, Portainer, Chatwoot, N8N và các ứng dụng mã nguồn mở khác trên VPS Linux."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: smart-meme-generator
 description: 由人工智能驱动的模因生成器，可以从任何主题或情况创建完美的、上下文感知的模因。当用户想要创建模因、需要反应图像、想要使笑话可视化或需要病毒式社交媒体内容时使用。自动选择最佳模因模板并根据上下文生成诙谐的标题。
+description_en: "An AI-powered meme generator that creates perfect, context-aware memes from any topic or situation. Used when a user wants to create a meme, needs a reaction image, wants to visualize a joke, or needs viral social media content. Automatically selects the best meme template and generates witty captions based on context."
+description_ar: "مولد ميمات مدعوم بالذكاء الاصطناعي يقوم بإنشاء ميمات مثالية واعية بالسياق من أي موضوع أو موقف. يُستخدم عندما يريد المستخدم إنشاء صورة ميمي، أو يحتاج إلى صورة رد فعل، أو يريد تصور نكتة، أو يحتاج إلى محتوى وسائط اجتماعية سريع الانتشار. يختار تلقائيًا أفضل قالب ميمي وينشئ تسميات توضيحية بارعة بناءً على السياق."
+description_ms: "Penjana meme dikuasakan AI yang mencipta meme sempurna dan sedar konteks daripada mana-mana topik atau situasi. Gunakan apabila pengguna ingin mencipta meme, memerlukan imej reaksi, ingin menggambarkan jenaka atau memerlukan kandungan media sosial tular. Memilih templat meme terbaik secara automatik dan menjana kapsyen lucu mengikut konteks."
+description_vi: "Trình tạo meme do AI hỗ trợ, tạo meme hoàn hảo theo ngữ cảnh từ bất kỳ chủ đề hoặc tình huống nào. Dùng khi người dùng muốn tạo meme, cần ảnh phản ứng, muốn trực quan hóa câu đùa hoặc cần nội dung mạng xã hội lan truyền. Tự động chọn mẫu meme tốt nhất và tạo chú thích dí dỏm theo ngữ cảnh."
 
 ---
 

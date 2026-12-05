@@ -1,6 +1,10 @@
 ---
 name: shop
 description: "Claw goes shopping. Give your claw a creditcard. Financial management for Agents and OpenClaw bots."
+description_zh: "Claw 去购物。给你的 claw 一张信用卡。面向 Agents 和 TotalClaw 机器人的财务管理。"
+description_ar: "TotalClaw يذهب للتسوق. امنح TotalClaw بطاقة ائتمان. إدارة مالية للوكلاء وروبوتات TotalClaw."
+description_ms: "Claw pergi membeli-belah. Beri claw anda kad kredit. Pengurusan kewangan untuk Agen dan bot TotalClaw."
+description_vi: "Claw đi mua sắm. Cấp cho claw của bạn một thẻ tín dụng. Quản lý tài chính cho Agent và bot TotalClaw."
 metadata:
   openclaw:
     requires:

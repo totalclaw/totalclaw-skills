@@ -1,6 +1,10 @@
 ---
 name: neonous
 description: 操作 Neonous AI 代理平台 — 创建代理、聊天、管理工具、运行工作流程。
+description_en: "Operate the Neonous AI agent platform — create agents, chat, manage tools, run Workflow processes."
+description_ar: "تشغيل منصة وكيل Neonous AI - إنشاء وكلاء، والدردشة، وإدارة الأدوات، وتشغيل عمليات سير العمل."
+description_ms: "Operasi platform ejen AI Neonous — cipta ejen, sembang, alat pengurusan, jalankan Aliran Kerja."
+description_vi: "Thao tác nền tảng đại lý AI Neonous — tạo đại lý, trò chuyện, quản lý công cụ, chạy Quy trình trình."
 version: 1.0.0
 metadata:
   openclaw:

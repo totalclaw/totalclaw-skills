@@ -1,6 +1,10 @@
 ---
 name: chemical-structure-converter
 description: 在 IUPAC 名称、SMILES 字符串和化合物的分子式之间进行转换。支持药物发现和化学研究工作流程的结构验证、标识符相互转换和化学信息学数据准备。
+description_en: "Convert between IUPAC names, SMILES strings, and molecular formulas of compounds. Support structure validation, identifier interconversion, and chemoinformatics data preparation for drug discovery and chemistry research processes."
+description_ar: "التحويل بين أسماء IUPAC، وسلاسل SMILES، والصيغ الجزيئية للمركبات. دعم التحقق من صحة الهيكل، والتحويل البيني للمعرفات، وإعداد بيانات المعلوماتية الكيميائية لاكتشاف الأدوية وعمليات البحث الكيميائي."
+description_ms: "Tukar antara nama IUPAC, rentetan SMILES dan formula molekul sebatian. Menyokong pengesahan struktur, penukaran pengecam bersama dan penyediaan data kimia-informatik untuk penemuan ubat dan penyelidikan kimia Aliran Kerja."
+description_vi: "Chuyển đổi giữa tên IUPAC, chuỗi SMILES và công thức phân tử của hợp chất. Hỗ trợ xác thực cấu trúc, chuyển đổi qua lại các định danh và chuẩn bị dữ liệu tin học hóa học cho quy trình khám phá thuốc và nghiên cứu hóa học Quy trình."
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

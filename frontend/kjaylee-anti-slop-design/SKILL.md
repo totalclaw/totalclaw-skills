@@ -1,6 +1,10 @@
 ---
 name: anti-slop-design
 description: 创建独特的生产级前端界面，避免通用人工智能美学。在构建 Web 组件、游戏 UI、登陆页面、仪表板或任何可视 Web 界面时使用。防止紫色渐变圆角字体间综合症。
+description_en: "Create a unique production-grade front-end interface that avoids generic AI aesthetics. Use when building web components, game UIs, landing pages, dashboards, or any visual web interface. Prevent purple gradient rounded corner font-to-font syndrome."
+description_ar: "قم بإنشاء واجهة أمامية فريدة من نوعها على مستوى الإنتاج تتجنب جماليات الذكاء الاصطناعي العامة. يُستخدم عند إنشاء مكونات الويب أو واجهات مستخدم الألعاب أو الصفحات المقصودة أو لوحات المعلومات أو أي واجهة ويب مرئية. منع متلازمة الخط إلى الخط ذات الزاوية المستديرة ذات التدرج الأرجواني."
+description_ms: "Cipta antara muka hadapan gred pengeluaran yang unik, elakkan estetika AI generik. Gunakan semasa membina komponen Web, UI permainan, halaman pendaratan, papan pemuka atau mana-mana antara muka Web visual. Elakkan sindrom fon bulat dengan gradien ungu."
+description_vi: "Tạo giao diện frontend cấp sản xuất độc đáo, tránh thẩm mỹ AI phổ thông. Sử dụng khi xây dựng thành phần web, giao diện trò chơi, trang đích, bảng điều khiển hoặc bất kỳ giao diện web trực quan nào. Ngăn ngừa hội chứng chữ gradient tím bo tròn."
 metadata:
   author: misskim
   version: "1.0"

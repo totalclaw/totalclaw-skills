@@ -1,6 +1,10 @@
 ---
 name: audit-code
 description: 针对硬编码机密、危险调用和常见漏洞进行以安全为中心的代码审查
+description_en: "Security-focused code review for hardcoded secrets, dangerous calls, and common vulnerabilities"
+description_ar: "مراجعة التعليمات البرمجية التي تركز على الأمان بحثًا عن الأسرار المشفرة والمكالمات الخطيرة ونقاط الضعف الشائعة"
+description_ms: "Semakan kod berfokuskan keselamatan untuk rahsia terhardkod, panggilan berbahaya dan kelemahan biasa"
+description_vi: "Thực hiện đánh giá mã nguồn tập trung vào bảo mật đối với thông tin mật được mã hóa cứng, các lệnh gọi nguy hiểm và lỗ hổng phổ biến"
 disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, Bash
 context: fork

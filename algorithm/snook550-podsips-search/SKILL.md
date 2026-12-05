@@ -1,6 +1,13 @@
 ---
 name: podsips-search
 description: 通过 PodSips API 搜索播客脚本并检索剧集数据。当用户要求“搜索播客”、“查找播客剪辑”、“获取文字记录”、“查找剧集”、“搜索内容”或需要播客内容进行研究、总结或引用时使用。需要 PODSIPS_API_KEY 环境变量。
+description_en: >-
+  Search podcast scripts and retrieve episode data via PodSips API. Used when the user asks to "search podcasts," "find podcast clips," "get transcripts," "find episodes," "search content," or needs podcast content for research, summary, or citation. Requires PODSIPS_API_KEY environment variable.
+description_ar: >-
+  ابحث في نصوص البودكاست واحصل على بيانات الحلقة عبر PodSips API. يُستخدم عندما يطلب المستخدم "البحث في ملفات البودكاست" أو "البحث عن مقاطع البودكاست" أو "الحصول على النصوص" أو "البحث عن الحلقات" أو "البحث في محتوى" أو يحتاج إلى محتوى بودكاست للبحث أو الملخص أو الاقتباس. يتطلب PODSIPS_API_KEY متغير البيئة.
+description_ms: >-
+  Cari skrip podcast dan dapatkan data episod melalui PodSips API. Gunakan apabila pengguna meminta "cari podcast", "cari klip podcast", "dapatkan transkrip", "cari episod", "cari kandungan" atau memerlukan kandungan podcast untuk penyelidikan, ringkasan atau petikan. Memerlukan pemboleh ubah persekitaran PODSIPS_API_KEY.
+description_vi: "Tìm kiếm kịch bản podcast và truy xuất dữ liệu tập qua PodSips API. Dùng khi người dùng yêu cầu “tìm kiếm podcast”, “tìm đoạn clip podcast”, “lấy bản ghi”, “tìm tập”, “tìm kiếm nội dung” hoặc cần nội dung podcast để nghiên cứu, tóm tắt hay trích dẫn. Cần biến môi trường PODSIPS_API_KEY."
 version: 1.2.0
 author: PodSips
 homepage: https://developer.podsips.com

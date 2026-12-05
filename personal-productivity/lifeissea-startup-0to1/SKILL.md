@@ -1,6 +1,10 @@
 ---
 name: startup-0to1
 description: raon-os 的别名 — 韩国创始人的人工智能创业伴侣。安装主包以获得完整功能。
+description_en: "Nickname for raon-os — the Korean founder’s artificial intelligence startup companion. Install the main package for full functionality."
+description_ar: "الاسم المستعار لـ raon-os - رفيق بدء تشغيل الذكاء الاصطناعي للمؤسس الكوري. قم بتثبيت الحزمة الرئيسية للحصول على الوظائف الكاملة."
+description_ms: "Alias raon-os — rakan kongsi AI pengasas Korea. Pasang pakej utama untuk fungsi penuh."
+description_vi: "Bí danh của raon-os — người bạn đồng hành khởi nghiệp AI của nhà sáng lập Hàn Quốc. Cài gói chính để có đầy đủ tính năng."
 
 ---
 

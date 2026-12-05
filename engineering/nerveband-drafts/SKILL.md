@@ -1,6 +1,10 @@
 ---
 name: drafts
 description: 在 macOS 上通过 CLI 管理草稿应用笔记。在草稿上创建、查看、列出、编辑、追加、添加和运行操作。当用户要求创建注释、列出草稿、搜索草稿或管理其草稿收件箱时使用。重要提示 - 草稿应用程序必须在 macOS 上运行才能正常工作。
+description_en: "Manage draft application notes via CLI on macOS. Create, view, list, edit, append, add, and run actions on drafts. Used when users are asked to create comments, list drafts, search drafts, or manage their drafts inbox. IMPORTANT - Draft applications must be running on macOS to work properly."
+description_ar: "إدارة مسودة ملاحظات التطبيق عبر CLI على macOS. إنشاء الإجراءات وعرضها وإدراجها وتحريرها وإلحاقها وإضافتها وتشغيلها على المسودات. يتم استخدامه عندما يُطلب من المستخدمين إنشاء تعليقات أو إدراج مسودات أو البحث في المسودات أو إدارة صندوق بريد المسودات الخاص بهم. هام - يجب تشغيل تطبيقات المسودة على macOS حتى تعمل بشكل صحيح."
+description_ms: "Urus nota aplikasi Draf melalui CLI pada macOS. Cipta, lihat, senaraikan, sunting, tambah, lampirkan dan jalankan tindakan pada draf. Gunakan apabila pengguna meminta untuk mencipta nota, menyenaraikan draf, mencari draf atau mengurus peti masuk draf mereka. Penting - aplikasi Draf mesti berjalan pada macOS untuk berfungsi dengan betul."
+description_vi: "Trên macOS, quản lý ghi chú ứng dụng Drafts qua CLI. Tạo, xem, liệt kê, chỉnh sửa, nối thêm, thêm và chạy thao tác trên bản nháp. Dùng khi người dùng yêu cầu tạo ghi chú, liệt kê bản nháp, tìm kiếm bản nháp hoặc quản lý hộp thư nháp. Lưu ý quan trọng - ứng dụng Drafts phải đang chạy trên macOS để hoạt động đúng."
 homepage: https://github.com/nerveband/drafts
 metadata: {"clawdbot":{"emoji":"📋","os":["darwin"],"requires":{"bins":["drafts"]}}}
 ---

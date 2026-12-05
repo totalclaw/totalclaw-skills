@@ -1,6 +1,10 @@
 ---
 name: show-my-ip
 description: 显示服务器当前的公共IP地址。当询问 IP、公共 IP 或网络身份时使用。
+description_en: "Displays the server's current public IP address. Used when asking for IP, public IP or network identity."
+description_ar: "يعرض عنوان IP العام الحالي للخادم. يُستخدم عند السؤال عن IP أو IP العام أو هوية الشبكة."
+description_ms: "Tunjuk alamat IP awam semasa pelayan. Gunakan apabila ditanya tentang IP, IP awam atau identiti rangkaian."
+description_vi: "Hiển thị địa chỉ IP công cộng hiện tại của máy chủ. Dùng khi được hỏi về IP, IP công cộng hoặc danh tính mạng."
 
 ---
 

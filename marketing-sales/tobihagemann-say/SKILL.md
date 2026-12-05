@@ -1,6 +1,10 @@
 ---
 name: say
 description: 通过 macOS 使用 Siri 自然语音说出命令进行文本转语音。用于在 macOS 上生成语音音频、TTS 剪辑或大声朗读文本。
+description_en: "Text-to-speech using Siri's natural voice to speak commands with macOS. Used to generate speech audio, TTS clips, or read text aloud on macOS."
+description_ar: "تحويل النص إلى كلام باستخدام صوت Siri الطبيعي لنطق الأوامر باستخدام macOS. يُستخدم لإنشاء صوت الكلام أو مقاطع TTS أو قراءة النص بصوت عالٍ على macOS."
+description_ms: "Teks ke pertuturan dengan menyebut arahan menggunakan suara semula jadi Siri melalui macOS. Digunakan untuk menjana audio pertuturan, klip TTS atau membaca teks dengan kuat pada macOS."
+description_vi: "Chuyển văn bản thành giọng nói bằng cách nói lệnh bằng giọng nói tự nhiên của Siri qua macOS. Dùng để tạo âm thanh giọng nói, clip TTS hoặc đọc to văn bản trên macOS."
 metadata: {"openclaw":{"emoji":"🔊","os":["darwin"],"requires":{"bins":["say","ffmpeg"]}}}
 ---
 

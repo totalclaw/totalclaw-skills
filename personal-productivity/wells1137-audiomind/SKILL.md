@@ -2,6 +2,10 @@
 name: audiomind
 version: 3.3.0
 description: 通过一个命令将任何想法转变为成品播客。 AudioMind 处理 ElevenLabs 语音旁白（29 种以上的声音）、AI 背景音乐和服务器端音频混合 - 全部通过安全后端进行。包含免费套餐，无需设置。
+description_en: "Turn any idea into a finished podcast with a single command. AudioMind handles ElevenLabs voice narration (29+ voices), AI background music, and server-side audio mixing - all through a secure backend. Free tier included, no Settings required."
+description_ar: "حول أي فكرة إلى بودكاست نهائي بأمر واحد. يتعامل AudioMind مع السرد الصوتي لـ ElevenLabs (أكثر من 29 صوتًا)، وموسيقى خلفية AI، ومزج الصوت من جانب الخادم - كل ذلك من خلال واجهة خلفية آمنة. الطبقة المجانية متضمنة، لا يلزم وجود الإعدادات."
+description_ms: "Tukar sebarang idea menjadi podcast siap sedia dengan satu arahan. AudioMind mengendalikan narasi suara ElevenLabs (lebih 29 suara), muzik latar AI dan adunan audio sebelah pelayan - semuanya melalui backend selamat. Termasuk pelan percuma, tanpa Tetapan."
+description_vi: "Biến mọi ý tưởng thành podcast hoàn chỉnh chỉ với một lệnh. AudioMind xử lý lồng tiếng ElevenLabs (hơn 29 giọng), nhạc nền AI và trộn âm thanh phía máy chủ - tất cả qua backend an toàn. Có gói miễn phí, không cần Cài đặt."
 metadata:
   openclaw:
     optional_env:

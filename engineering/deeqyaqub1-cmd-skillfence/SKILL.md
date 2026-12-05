@@ -1,6 +1,10 @@
 ---
 name: skillfence
 description: OpenClaw 技能的运行时安全监视器。观察您安装的技能实际执行的操作 - 网络调用、文件访问、凭证读取、流程活动。不是扫描仪。看门狗。
+description_en: "OpenClaw Runtime security monitor for Skill. Watch what your installation of Skill actually does - network calls, file access, credential reading, process activity. Not a scanner. Watchdog."
+description_ar: "OpenClaw مراقب أمان وقت التشغيل لـ مهارة. شاهد ما يفعله تثبيت مهارة بالفعل - مكالمات الشبكة، والوصول إلى الملفات، وقراءة بيانات الاعتماد، ونشاط العملية. ليس الماسح الضوئي. الوكالة الدولية للطاقة."
+description_ms: "Pemantau keselamatan masa jalan untuk Kemahiran. Perhatikan apa yang sebenarnya dilakukan oleh Kemahiran yang anda pasang - panggilan rangkaian, akses fail, bacaan kelayakan, aktiviti proses. Bukan pengimbas. Anjing pengawal."
+description_vi: "Trình giám sát bảo mật thời gian chạy cho Kỹ năng. Quan sát những gì Kỹ năng đã cài đặt thực sự thực hiện - gọi mạng, truy cập tệp, đọc thông tin xác thực, hoạt động quy trình. Không phải trình quét. Mà là chó canh gác."
 user-invocable: true
 homepage: https://cascadeai.dev/skillfence
 metadata: {"openclaw":{"emoji":"🛡️"}}

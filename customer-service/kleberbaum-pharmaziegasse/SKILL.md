@@ -1,6 +1,10 @@
 ---
 name: pharmaziegasse
 description: Netsnek e.U. 的 Pharmaziegasse 命名空间药房管理平台。处方跟踪、库存、合规性和员工协调。
+description_en: "Pharmaziegasse namespace pharmacy management platform by Netsnek e.U. Prescription tracking, inventory, compliance and Employee coordination."
+description_ar: "منصة إدارة الصيدليات بمساحة الاسم Pharmaziegasse من Netsnek e.U. تتبع الوصفات الطبية والمخزون والامتثال وتنسيق موظف."
+description_ms: "Platform pengurusan farmasi ruang nama Pharmaziegasse oleh Netsnek e.U. Penjejakan preskripsi, inventori, pematuhan dan penyelarasan Pekerja."
+description_vi: "Nền tảng quản lý nhà thuốc không gian tên Pharmaziegasse của Netsnek e.U. Theo dõi đơn thuốc, tồn kho, tuân thủ và phối hợp Nhân viên."
 user-invocable: true
 version: 0.1.0
 metadata:

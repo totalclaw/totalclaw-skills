@@ -1,6 +1,10 @@
 ---
 name: wip-file-guard
 description: 阻止对受保护的身份文件进行破坏性编辑的挂钩。适用于 Claude Code CLI 和 OpenClaw。
+description_en: "Hook to prevent destructive edits to protected identity files. Applies to Claude Code CLI and OpenClaw."
+description_ar: "ربط لمنع التعديلات المدمرة على ملفات الهوية المحمية. ينطبق على الرمز Claude CLI وOpenClaw."
+description_ms: "Hook yang menghalang suntingan merosakkan pada fail identiti yang dilindungi. Sesuai untuk Claude Code CLI dan OpenClaw."
+description_vi: "Hook ngăn chỉnh sửa phá hoại đối với tệp danh tính được bảo vệ. Phù hợp với Claude Code CLI và OpenClaw."
 license: MIT
 interface: [cli, module, hook, plugin, skill]
 metadata:

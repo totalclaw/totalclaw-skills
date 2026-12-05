@@ -2,6 +2,10 @@
 name: bambu-cli
 description: |
   使用 bambu-cli 操作 BambuLab 打印机并进行故障排除（状态/监视、打印开始/暂停/恢复/停止、文件、相机、gcode、AMS、校准、运动、风扇、灯光、配置、医生）。当用户要求控制或监视 BambuLab 打印机、设置配置文件或访问代码或将任务转换为具有正确标志、输出格式和确认的安全 bambu-cli 命令时使用。
+description_en: "Use bambu-cli to operate and troubleshoot BambuLab printers (status/monitoring, print start/pause/resume/stop, files, camera, gcode, AMS, calibration, motion, fans, lights, config, doctor). Use when users ask to control or monitor a BambuLab printer, set up profiles or access codes, or convert tasks into safe bambu-cli commands with correct flags, output formats, and confirmations."
+description_ar: "استخدم bambu-cli لتشغيل طابعات BambuLab واستكشاف مشكلاتها (الحالة/المراقبة، بدء/إيقاف مؤقت/استئناف/إيقاف الطباعة، الملفات، الكاميرا، gcode، AMS، المعايرة، الحركة، المراوح، الإضاءة، التكوين، doctor). استخدمه عندما يطلب المستخدم التحكم في طابعة BambuLab أو مراقبتها، أو إعداد ملف تعريف أو رمز وصول، أو تحويل مهمة إلى أوامر bambu-cli آمنة بالعلامات الصحيحة وتنسيق الإخراج والتأكيد."
+description_ms: "Gunakan bambu-cli untuk mengendalikan dan menyelesaikan masalah pencetak BambuLab (status/pemantauan, mula/jeda/sambung/henti cetakan, fail, kamera, gcode, AMS, penentukuran, gerakan, kipas, lampu, konfigurasi, doctor). Gunakan apabila pengguna meminta untuk mengawal atau memantau pencetak BambuLab, menyediakan profil atau kod akses, atau menukar tugas kepada arahan bambu-cli yang selamat dengan bendera, format output dan pengesahan yang betul."
+description_vi: "Sử dụng bambu-cli để vận hành và khắc phục sự cố máy in BambuLab (trạng thái/giám sát, bắt đầu/tạm dừng/tiếp tục/dừng in, tệp, camera, gcode, AMS, hiệu chuẩn, chuyển động, quạt, đèn, cấu hình, doctor). Dùng khi người dùng yêu cầu điều khiển hoặc giám sát máy in BambuLab, Cài đặt hồ sơ hoặc mã truy cập, hoặc chuyển tác vụ thành lệnh bambu-cli an toàn với cờ, định dạng đầu ra và xác nhận đúng."
 
 ---
 

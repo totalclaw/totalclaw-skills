@@ -2,6 +2,10 @@
 name: milkee
 description: |
   为瑞士企业完成 MILKEE 会计集成。管理项目、客户、时间跟踪、任务和产品。在以下情况下使用：(1) 使用启动/停止计时器跟踪计费时间，(2) 创建/管理项目和客户，(3) 记录工作条目及其说明，(4) 查看每日时间摘要。具有智能模糊项目匹配功能。
+description_en: "Complete MILKEE accounting integration for Swiss businesses. Manage projects, customers, time tracking, tasks, and products. Use when: (1) tracking billable time with start/stop timers, (2) creating/managing projects and customers, (3) recording work entries and their descriptions, (4) viewing daily time summaries. Features smart fuzzy project matching."
+description_ar: "أكمل تكامل محاسبة MILKEE للشركات السويسرية. إدارة المشاريع، العملاء، تتبع الوقت، المهام والمنتجات. يُستخدم في الحالات التالية: (1) تتبع الوقت القابل للفوترة باستخدام مؤقت البدء/الإيقاف، (2) إنشاء/إدارة المشاريع والعملاء، (3) تسجيل إدخالات العمل وأوصافها، (4) عرض الملخص اليومي للوقت. يتميز بمطابقة ذكية ضبابية للمشاريع."
+description_ms: "Lengkapkan integrasi perakaunan MILKEE untuk perusahaan Switzerland. Urus projek, pelanggan, penjejakan masa, tugasan dan produk. Gunakan apabila: (1) menjejak masa boleh bil dengan pemasa mula/henti, (2) mencipta/mengurus projek dan pelanggan, (3) merekod entri kerja dan penerangannya, (4) melihat ringkasan masa harian. Mempunyai padanan projek kabur pintar."
+description_vi: "Hoàn thành tích hợp kế toán MILKEE cho doanh nghiệp Thụy Sĩ. Quản lý dự án, khách hàng, theo dõi thời gian, nhiệm vụ và sản phẩm. Dùng khi: (1) theo dõi thời gian tính phí bằng bộ hẹn giờ bắt đầu/dừng, (2) tạo/quản lý dự án và khách hàng, (3) ghi lại mục công việc và mô tả, (4) xem tóm tắt thời gian hàng ngày. Có tính năng khớp dự án mờ thông minh."
 metadata:
   openclaw:
     requires:

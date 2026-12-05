@@ -6,6 +6,10 @@ description: |
   输出：React组件代码+Tailwind配置
   使用时：设计探索或用户需要实现代码
   来自最终确定的铅笔设计。
+description_en: "Export .pen designs to React/Tailwind code. Does one thing well. Input: .pen frame ID or file path Output: React component code + Tailwind config Use when: design exploration or the user needs implementation code from a finalized Pencil design."
+description_ar: "تصدير تصميم .pen إلى شيفرة React/Tailwind. إنجاز شيء واحد بإتقان. المدخل: معرّف إطار .pen أو مسار الملف. المخرج: شيفرة مكوّن React + إعداد Tailwind. استخدمها عند: استكشاف التصميم أو عندما يحتاج المستخدم إلى شيفرة تنفيذ من تصميم Pencil نهائي."
+description_ms: "Eksport reka bentuk .pen ke kod React/Tailwind. Lakukan satu perkara dengan baik. Input: ID rangka .pen atau laluan fail Output: Kod komponen React + konfigurasi Tailwind Bila digunakan: penerokaan reka bentuk atau pengguna memerlukan kod pelaksanaan daripada reka bentuk pensel yang telah dimuktamadkan."
+description_vi: "Xuất thiết kế .pen sang mã React/Tailwind. Làm tốt một việc. Đầu vào: ID khung .pen hoặc đường dẫn tệp Đầu ra: mã component React + cấu hình Tailwind Khi dùng: khám phá thiết kế hoặc người dùng cần mã triển khai Từ thiết kế bút chì đã hoàn thiện."
 effort: high
 ---
 

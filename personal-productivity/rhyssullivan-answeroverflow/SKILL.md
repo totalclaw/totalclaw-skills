@@ -1,6 +1,10 @@
 ---
 name: answeroverflow
 description: 通过 Answer Overflow 搜索索引的 Discord 社区讨论。查找仅存在于 Discord 对话中的编码问题、库问题和社区问答的解决方案。
+description_en: "Discord community discussions indexed by Answer Overflow search. Find solutions to encoding issues, library issues, and community Q&A that exist only in Discord Chat Solution."
+description_ar: "مناقشات مجتمع Discord المفهرسة بواسطة بحث Answer Overflow. ابحث عن حلول لمشكلات البرمجة ومشكلات المكتبات والأسئلة والأجوبة الخاصة بالمجتمع والتي توجد فقط في محادثات Discord."
+description_ms: "Cari perbincangan komuniti Discord melalui indeks carian Answer Overflow. Temui penyelesaian Penyelesaian untuk isu pengekodan, isu pustaka dan soal jawab komuniti yang hanya terdapat dalam Discord Sembang."
+description_vi: "Tìm kiếm các cuộc thảo luận cộng đồng Discord được lập chỉ mục qua Answer Overflow. Tìm giải pháp cho các vấn đề mã hóa, vấn đề thư viện và hỏi đáp cộng đồng chỉ tồn tại trong Discord Trò chuyện."
 
 ---
 

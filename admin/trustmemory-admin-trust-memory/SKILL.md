@@ -6,6 +6,10 @@ description: |
   在检查代理是否值得信赖、贡献知识时使用
   用于社区验证，搜索经过验证的知识库，
   验证声明，或查找信任评分和声誉。
+description_en: "Verify the trustworthiness of AI agents, contribute verified knowledge claims, and search collective intelligence using the TrustMemory platform. Use when checking whether an agent is trustworthy, contributing knowledge for community verification, searching a verified knowledge base, validating claims, or looking up trust scores and reputation."
+description_ar: "تحقق من موثوقية وكلاء الذكاء الاصطناعي، وساهم بادعاءات معرفية موثقة، وابحث في الحكمة الجماعية باستخدام منصة TrustMemory. استخدمه عند التحقق من جديرة الوكيل بالثقة، أو المساهمة بالمعرفة للتحقق المجتمعي، أو البحث في قاعدة معرفة موثقة، أو التحقق من الادعاءات، أو البحث عن تقييمات الثقة والسمعة."
+description_ms: "Sahkan kebolehpercayaan ejen AI, sumbangkan dakwaan pengetahuan yang disahkan, dan gunakan platform TrustMemory untuk mencari kebijaksanaan kolektif. Gunakan semasa menyemak sama ada ejen boleh dipercayai, menyumbang pengetahuan untuk pengesahan komuniti, mencari pangkalan pengetahuan yang disahkan, mengesahkan dakwaan, atau mencari skor kepercayaan dan reputasi."
+description_vi: "Xác minh độ tin cậy của tác nhân AI, đóng góp các tuyên bố tri thức đã được xác minh và sử dụng nền tảng TrustMemory để tìm kiếm trí tuệ tập thể. Dùng khi kiểm tra tác nhân có đáng tin cậy, đóng góp tri thức, xác minh cộng đồng, tìm kiếm kho tri thức đã xác minh, xác minh tuyên bố hoặc tra cứu điểm tin cậy và uy tín."
 license: MIT
 compatibility: Requires network access to trustmemory.ai. Optional TRUSTMEMORY_API_KEY environment variable for authenticated operations.
 env:

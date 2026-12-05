@@ -1,6 +1,10 @@
 ---
 name: openclaw-search
 description: 智能搜索代理。具有置信度评分功能的多源检索 - 网络、学术和 Tavilly 在一个统一的 API 中。
+description_en: "Intelligent search agent. Multi-source retrieval with confidence scoring - Web, Academic and Tavilly in one unified API."
+description_ar: "وكيل البحث الذكي. استرجاع متعدد المصادر مع تسجيل الثقة - الويب والأكاديمي وتافيلي في واحد موحد API."
+description_ms: "Ejen carian pintar. Perolehan semula berbilang sumber dengan penilaian keyakinan - web, akademik dan Tavilly dalam satu API bersatu."
+description_vi: "Tác nhân tìm kiếm thông minh. Truy xuất đa nguồn với chấm điểm độ tin cậy - web, học thuật và Tavilly trong một API thống nhất."
 homepage: https://openclaw.ai
 metadata: {"openclaw":{"emoji":"🔍","requires":{"bins":["curl","python3"],"env":["AISA_API_KEY"]},"primaryEnv":"AISA_API_KEY"}}
 ---

@@ -2,6 +2,13 @@
 name: skill-factory
 description: |
   多代理管道编排器，从头开始构建新技能。在以下情况下使用：(1) 您有一个技能想法，并希望将其从概念转化为可投入市场的包，(2) 您需要一个结构化的 7 阶段流程：市场研究 → 规划 → 架构 → 构建 → 审计 → 文档 → 定价，(3) 您希望每个阶段作为独立的、顺序的代理调用运行，没有嵌套会话。触发：“创建新技能”、“构建技能”、“技能工厂”、“新技能管道”。
+description_en: >-
+  Multi-agent pipeline orchestrator that builds new skills from scratch. Use when: (1) you have a skill idea and want to take it from concept to market-ready package, (2) you need a structured 7-stage process: market research → planning → architecture → build → audit → docs → pricing, (3) you want each stage to run as an independent, sequential agent call with no nested sessions. Triggers: "create new skill", "build skill", "skill factory", "new skill pipeline".
+description_ar: >-
+  منسّق خطوط أنابيب متعدد الوكلاء لبناء مهارات جديدة من الصفر. يُستخدم في الحالات التالية: (1) لديك فكرة مهارة وتريد تحويلها من مفهوم إلى حزمة جاهزة للسوق، (2) تحتاج إلى عملية منظمة من 7 مراحل: بحث السوق → تخطيط → هندسة معمارية → بناء → تدقيق → توثيق → تسعير، (3) تريد تشغيل كل مرحلة كاستدعاء وكيل مستقل ومتسلسل دون جلسات متداخلة. يُفعّل عند: "إنشاء مهارة جديدة"، "بناء مهارة"، "مصنع المهارات"، "خط أنابيب المهارات الجديدة".
+description_ms: >-
+  Orkestrator saluran paip berbilang ejen, bina Kemahiran baharu dari awal. Guna apabila: (1) anda mempunyai idea Kemahiran dan ingin mengubahnya daripada konsep kepada pakej sedia pasaran, (2) anda memerlukan proses 7 peringkat berstruktur: penyelidikan pasaran → perancangan → seni bina → pembinaan → audit → dokumentasi → penetapan harga, (3) anda mahu setiap peringkat dijalankan sebagai panggilan ejen berurutan yang berasingan, tanpa Sesi bersarang. Pencetus: "cipta Kemahiran baharu", "bina Kemahiran", "kilang Kemahiran", "saluran paip Kemahiran baharu".
+description_vi: "Bộ điều phối pipeline đa tác nhân, xây dựng Kỹ năng mới từ đầu. Dùng khi: (1) bạn có ý tưởng Kỹ năng và muốn chuyển từ khái niệm thành gói sẵn sàng ra thị trường, (2) bạn cần quy trình 7 giai đoạn có cấu trúc: nghiên cứu thị trường → lập kế hoạch → kiến trúc → xây dựng → kiểm toán → tài liệu → định giá, (3) bạn muốn mỗi giai đoạn chạy như một lệnh gọi tác nhân độc lập, tuần tự, không có Phiên lồng nhau. Kích hoạt: “tạo Kỹ năng mới”, “xây dựng Kỹ năng”, “nhà máy Kỹ năng”, “pipeline Kỹ năng mới”."
 
 ---
 

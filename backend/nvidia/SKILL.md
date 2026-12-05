@@ -3,6 +3,10 @@ name: nvidia
 version: 2.3.4
 updated: 2026-03-12
 description: "在 Nvidia 购买 |管理兼容的卡、钱包和付款。代理和 OpenClaw 机器人的财务管理。"
+description_en: "Buy at Nvidia | Manage compatible cards, wallets, and payments. Financial management of agents and OpenClaw robots."
+description_ar: "شراء في نفيديا | إدارة البطاقات والمحافظ والمدفوعات المتوافقة. الإدارة المالية للوكلاء وروبوتات OpenClaw."
+description_ms: "Beli di Nvidia | Urus kad, dompet dan pembayaran yang serasi. Pengurusan kewangan untuk ejen dan bot OpenClaw."
+description_vi: "Mua trên Nvidia | Quản lý thẻ, ví và thanh toán tương thích. Quản lý tài chính cho đại lý và robot OpenClaw."
 homepage: https://creditclaw.com
 api_base: https://creditclaw.com/api/v1
 credentials: [CREDITCLAW_API_KEY]

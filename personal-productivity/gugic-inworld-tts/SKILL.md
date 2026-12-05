@@ -1,6 +1,10 @@
 ---
 name: inworld-tts
 description: 通过 Inworld.ai API 进行文本转语音。在从文本生成语音音频、创建口头响应或将文本转换为 MP3/音频文件时使用。支持多种语音、语速和长文本流。
+description_en: "Text-to-speech via Inworld.ai API. Use when generating speech audio from text, creating spoken responses, or converting text to MP3/audio files. Supports multiple voices, speaking speeds, and long text streams."
+description_ar: "تحويل النص إلى كلام عبر Inworld.ai API. يُستخدم عند إنشاء صوت الكلام من النص، أو إنشاء استجابات منطوقة، أو تحويل النص إلى ملفات MP3/صوت. يدعم الأصوات المتعددة، وسرعات التحدث، وتدفقات النص الطويلة."
+description_ms: "Teks ke pertuturan melalui Inworld.ai API. Gunakan apabila menjana audio pertuturan daripada teks, mencipta respons lisan atau menukar teks kepada fail MP3/audio. Menyokong pelbagai suara, kelajuan pertuturan dan teks panjang secara penstriman."
+description_vi: "Chuyển văn bản thành giọng nói qua Inworld.ai API. Dùng khi tạo âm thanh giọng nói từ văn bản, tạo phản hồi bằng lời nói hoặc chuyển văn bản thành tệp MP3/âm thanh. Hỗ trợ nhiều giọng nói, tốc độ nói và luồng văn bản dài."
 
 ---
 

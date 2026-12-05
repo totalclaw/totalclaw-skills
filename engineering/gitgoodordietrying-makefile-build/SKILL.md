@@ -2,6 +2,10 @@
 name: makefile-build
 description: |
   为任何项目类型编写 Makefile。在设置构建自动化、定义多目标构建、管理任务之间的依赖关系、创建项目任务运行程序或使用 Make 进行非 C 项目（Go、Python、Docker、Node.js）时使用。还涵盖了 Just 和 Task 作为现代替代品。
+description_en: "Write Makefiles for any project type. Use when setting up build automation, defining multi-target builds, managing dependencies between tasks, creating project task runners, or using Make for non-C projects (Go, Python, Docker, Node.js). Also covers Just and Task as modern alternatives."
+description_ar: "كتابة Makefile لأي نوع مشروع. يُستخدم عند إعداد أتمتة البناء، أو تعريف أهداف بناء متعددة، أو إدارة التبعيات بين المهام، أو إنشاء مشغّل مهام للمشروع، أو استخدام Make في مشاريع غير C (Go، Python، Docker، Node.js). يغطي أيضًا Just وTask كبدائل حديثة."
+description_ms: "Tulis Makefile untuk mana-mana jenis projek. Gunakan semasa automasi binaan Tetapan, mentakrif binaan berbilang sasaran, mengurus kebergantungan antara tugasan, mencipta pelari tugasan projek atau menggunakan Make untuk projek bukan C (Go, Python, Docker, Node.js). Turut merangkumi Just dan Task sebagai alternatif moden."
+description_vi: "Viết Makefile cho mọi loại dự án. Dùng khi tự động hóa build trong Cài đặt, định nghĩa build đa mục tiêu, quản lý phụ thuộc giữa các tác vụ, tạo trình chạy tác vụ dự án hoặc dùng Make cho dự án không phải C (Go, Python, Docker, Node.js). Cũng bao gồm Just và Task như lựa chọn thay thế hiện đại."
 metadata: {"clawdbot":{"emoji":"🔨","requires":{"anyBins":["make","just","task"]},"os":["linux","darwin","win32"]}}
 ---
 

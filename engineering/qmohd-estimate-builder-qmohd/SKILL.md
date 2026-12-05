@@ -1,6 +1,10 @@
 ---
 name: "estimate-builder"
 description: 建立建设项目估算。生成包含劳动力、材料、设备和间接费用的详细成本明细。
+description_en: "Create construction project estimates. Generate detailed cost breakdowns including labor, materials, equipment, and overhead."
+description_ar: "إنشاء تقديرات مشروع البناء. إنشاء تفاصيل تفصيلية للتكاليف بما في ذلك العمالة والمواد والمعدات والنفقات العامة."
+description_ms: "Bina anggaran projek pembinaan. Jana pecahan kos terperinci termasuk buruh, bahan, peralatan dan overhed."
+description_vi: "Lập dự toán dự án xây dựng. Tạo bảng chi tiết chi phí gồm nhân công, vật liệu, thiết bị và chi phí gián tiếp."
 homepage: "https://datadrivenconstruction.io"
 metadata: {"openclaw":{"emoji":"📊","os":["darwin","linux","win32"],"homepage":"https://datadrivenconstruction.io","requires":{"bins":["python3"]}}}
 ---

@@ -2,6 +2,10 @@
 name: platform-api-connector
 description: |
   通过导航开发人员门户、创建应用程序、获取 OAuth 令牌和存储凭据来连接到社交媒体和内容平台 API。涵盖 Facebook Graph API、Instagram Business API、YouTube 数据 API、Twitter/X API v2 和 TikTok 内容发布 API。在为任何社交平台设置 API 访问、刷新过期的 OAuth 令牌或调试身份验证流程时使用。
+description_en: "Connect to social media and content platform API by navigating the developer portal, creating an app, obtaining OAuth tokens, and storing credentials. Covers Facebook Graph API, Instagram Business API, YouTube Data API, Twitter/X API v2, and TikTok Content Posting API. Use when setting up API access for any social platform, refreshing expired OAuth tokens, or debugging authentication flows."
+description_ar: "اتصل بمنصات التواصل الاجتماعي والمحتوى API عبر التنقل في بوابة المطورين وإنشاء تطبيق والحصول على رموز OAuth وتخزين بيانات الاعتماد. يغطي Facebook Graph API وInstagram Business API وYouTube Data API وTwitter/X API v2 ونشر محتوى TikTok API. استخدمه عند إعداد وصول API لأي منصة اجتماعية أو تحديث رموز OAuth المنتهية أو تصحيح أخطاء تدفقات المصادقة."
+description_ms: "Sambung ke platform media sosial dan kandungan API dengan menavigasi portal pembangun, mencipta aplikasi, mendapatkan token OAuth dan menyimpan kelayakan. Merangkumi Facebook Graph API, Instagram Business API, YouTube Data API, Twitter/X API v2 dan penerbitan kandungan TikTok API. Gunakan apabila menyediakan akses API Tetapan untuk mana-mana platform sosial, menyegarkan token OAuth yang tamat tempoh atau menyahpepijat aliran pengesahan."
+description_vi: "Kết nối với các nền tảng truyền thông xã hội và nội dung API bằng cách điều hướng cổng nhà phát triển, tạo ứng dụng, lấy OAuth token và lưu trữ thông tin xác thực. Bao gồm Facebook Graph API, Instagram Business API, YouTube Data API, Twitter/X API v2 và TikTok Content Posting API. Sử dụng khi Cài đặt API truy cập cho bất kỳ nền tảng xã hội nào, làm mới OAuth token hết hạn hoặc gỡ lỗi quy trình xác thực."
 
 ---
 

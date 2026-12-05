@@ -2,6 +2,10 @@
 name: soul-md-maker
 version: 1.0.5
 description: "SOUL.md Maker — the personality builder for OpenClaw agents. Browse 12 pre-built souls, build your own with a guided interview (Quick or Deep), blend personalities, audit existing souls, and export production-ready SOUL.md files. Works standalone or alongside AI Persona OS. Built by Jeff J Hunter."
+description_zh: "SOUL.md Maker——TotalClaw 智能体的人格构建器。浏览 12 个预置人格，通过引导式访谈（快速或深度）构建你自己的人格，混合多种人格，审查现有人格，并导出可用于生产的 SOUL.md 文件。可独立使用，也可与 AI Persona OS 配合使用。由 Jeff J Hunter 构建。"
+description_ar: "صانع SOUL.md — باني الشخصية لوكلاء TotalClaw. تصفح 12 روحًا جاهزة، وابنِ روحك الخاصة عبر مقابلة موجّهة (سريعة أو معمّقة)، وامزج الشخصيات، ودقّق الأرواح الموجودة، وصدّر ملفات SOUL.md جاهزة للإنتاج. يعمل بشكل مستقل أو إلى جانب AI Persona OS. من إنشاء Jeff J Hunter."
+description_ms: "Pembina SOUL.md — pembina personaliti untuk ejen TotalClaw. Layari 12 jiwa sedia ada, bina sendiri dengan temu bual berpanduan (Quick atau Deep), gabungkan personaliti, audit jiwa sedia ada dan eksport fail SOUL.md sedia produksi. Berfungsi secara berdiri sendiri atau bersama AI Persona OS. Dibina oleh Jeff J Hunter."
+description_vi: "SOUL.md Maker — công cụ xây dựng tính cách cho các agent TotalClaw. Duyệt 12 linh hồn dựng sẵn, tạo của riêng bạn bằng phỏng vấn có hướng dẫn (Nhanh hoặc Sâu), pha trộn tính cách, kiểm toán linh hồn hiện có và xuất tệp SOUL.md sẵn sàng cho môi trường thực. Hoạt động độc lập hoặc cùng AI Persona OS. Được xây dựng bởi Jeff J Hunter."
 tags: [soul, personality, identity, soul-md, openclaw, agent-personality, soul-forge, soul-maker, persona]
 author: Jeff J Hunter
 homepage: https://jeffjhunter.com

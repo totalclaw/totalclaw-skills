@@ -1,6 +1,10 @@
 ---
 name: saas-worker
 description: 构建并推出可盈利的 SAAS 产品。用于开发、营销、收入优化以及使产品 MRR 达到 1000 美元以上。 SAAS 工厂运营的工蜂技能。
+description_en: "Build and launch profitable SAAS products. For development, marketing, revenue optimization, and growing product MRR to over $1,000. Worker bees in SAAS factory operations Skill."
+description_ar: "بناء وإطلاق منتجات SAAS المربحة. للتطوير والتسويق وتحسين الإيرادات وزيادة MRR للمنتج إلى أكثر من 1000 دولار. النحل العامل في عمليات مصنع SAAS مهارة."
+description_ms: "Bina dan lancarkan produk SAAS yang menguntungkan. Untuk pembangunan, pemasaran, pengoptimuman hasil dan menjadikan MRR produk melebihi 1000 USD. Kemahiran lebah pekerja untuk operasi kilang SAAS."
+description_vi: "Xây dựng và ra mắt sản phẩm SAAS có lợi nhuận. Dùng để phát triển, tiếp thị, tối ưu doanh thu và đưa MRR của sản phẩm lên trên 1000 USD. Ong thợ vận hành nhà máy SAAS Kỹ năng."
 
 ---
 

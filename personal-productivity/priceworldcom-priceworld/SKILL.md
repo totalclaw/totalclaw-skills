@@ -2,6 +2,10 @@
 name: priceworld
 description: |
   跨网络托管、电子邮件营销、域名注册商、储蓄率和人工智能工具的定价情报。查询真实价格，按真实成本（包括续订加价）比较提供商，查找隐藏费用，并检查哪些银行默默削减年利率。当用户询问软件定价、托管成本、域名续订、储蓄账户费率、AI 订阅比较或预算建议时使用。
+description_en: "Pricing intelligence across web hosting, email marketing, domain registrars, savings rates, and AI tools. Query real prices, compare providers by true cost (including renewal markups), find hidden fees, and check which banks are quietly cutting APYs. Use when the user asks about software pricing, hosting costs, domain renewals, savings account rates, AI subscription comparisons, or budget advice."
+description_ar: "استخبارات تسعير عبر الاستضافة السحابية والتسويق عبر البريد الإلكتروني ومسجّلي النطاقات وأسعار الفائدة على المدخرات وأدوات الذكاء الاصطناعي. استعلم عن الأسعار الحقيقية، وقارن المزوّدين بالتكلفة الفعلية (بما في ذلك زيادات التجديد)، وابحث عن الرسوم الخفية، وتحقق من البنوك التي تخفض أسعار الفائدة السنوية بصمت. يُستخدم عندما يسأل المستخدم عن تسعير البرمجيات أو تكاليف الاستضافة أو تجديد النطاقات أو أسعار حسابات التوفير أو مقارنة اشتراكات الذكاء الاصطناعي أو نصائح الميزانية."
+description_ms: "Risikan harga untuk pengehosan merentas rangkaian, pemasaran e-mel, pendaftar domain, kadar simpanan dan alat AI. Tanya harga sebenar, bandingkan penyedia mengikut kos sebenar (termasuk kenaikan pembaharuan), cari caj tersembunyi dan semak bank mana yang senyap memotong kadar faedah tahunan. Gunakan apabila pengguna bertanya tentang harga perisian, kos pengehosan, pembaharuan domain, kadar akaun simpanan, perbandingan langganan AI atau nasihat belanjawan."
+description_vi: "Thông tin giá cho lưu trữ web, tiếp thị email, nhà đăng ký tên miền, lãi suất tiết kiệm và công cụ AI. Truy vấn giá thực, so sánh nhà cung cấp theo chi phí thực (bao gồm phụ phí gia hạn), tìm phí ẩn và kiểm tra ngân hàng nào âm thầm cắt giảm lãi suất năm. Dùng khi người dùng hỏi về giá phần mềm, chi phí lưu trữ, gia hạn tên miền, lãi suất tài khoản tiết kiệm, so sánh đăng ký AI hoặc tư vấn ngân sách."
 
 ---
 

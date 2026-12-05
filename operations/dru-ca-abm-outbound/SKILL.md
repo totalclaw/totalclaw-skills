@@ -2,6 +2,10 @@
 name: ABM Outbound
 description: |
   多渠道 ABM 自动化，可将 LinkedIn URL 转变为协调一致的出站活动。抓取个人资料，利用 Apollo（电子邮件+电话）进行丰富，通过 Skip Trace 获取邮寄地址，然后通过 Scribeless 编排电子邮件序列、LinkedIn 触摸和手写信件。在拥挤的收件箱中脱颖而出的秘密武器。
+description_en: "Multi-channel ABM automation that turns LinkedIn URL into a coordinated outbound campaign. Scrape profiles, enrich with Apollo (email+phone), get mailing addresses via Skip Trace, then orchestrate email sequences, LinkedIn touches, and handwritten letters via Scribeless. The secret weapon for standing out in crowded inboxes."
+description_ar: "أتمتة ABM متعددة القنوات تحوّل LinkedIn URL إلى حملة صادرة منسقة. تزحف إلى الملفات الشخصية، وتثريها عبر Apollo (بريد إلكتروني + هاتف)، وتحصل على عناوين البريد عبر Skip Trace، ثم تنسّق عبر Scribeless تسلسلات البريد الإلكتروني ولمسات LinkedIn والرسائل المكتوبة بخط اليد. السلاح السري للتميز في صناديق الوارد المزدحمة."
+description_ms: "Automasi ABM berbilang saluran yang mengubah LinkedIn URL menjadi kempen keluar yang terselaras. Kikis profil, perkaya dengan Apollo (e-mel+telefon), dapatkan alamat surat-menyurat melalui Skip Trace, kemudian orkestrasi jujukan e-mel, sentuhan LinkedIn dan surat tulisan tangan melalui Scribeless. Senjata rahsia untuk menonjol dalam peti masuk yang sesak."
+description_vi: "Tự động hóa ABM đa kênh, có thể biến LinkedIn URL thành chiến dịch outbound đồng bộ. Thu thập hồ sơ, làm giàu bằng Apollo (email + điện thoại), lấy địa chỉ gửi thư qua Skip Trace, rồi điều phối chuỗi email, điểm chạm LinkedIn và thư viết tay qua Scribeless. Vũ khí bí mật để nổi bật giữa hộp thư đông đúc."
 
 ---
 

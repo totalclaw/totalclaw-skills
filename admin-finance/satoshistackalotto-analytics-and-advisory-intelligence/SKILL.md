@@ -1,6 +1,10 @@
 ---
 name: analytics-and-advisory-intelligence
 description: 希腊会计师事务所的跨客户分析。显示金融数据的趋势、异常和风险。只读，输出到/data/reports/。
+description_en: "Cross-client analysis of Greek accounting firms. Display trends, anomalies and risks in financial data. Read only, output to /data/reports/."
+description_ar: "تحليل عبر العملاء لشركات المحاسبة اليونانية. عرض الاتجاهات والشذوذ والمخاطر في البيانات المالية. للقراءة فقط، قم بالإخراج إلى /data/reports/."
+description_ms: "Analisis merentas klien firma perakaunan Yunani. Tunjukkan trend, anomali dan risiko data kewangan. Baca sahaja, output ke /data/reports/."
+description_vi: "Phân tích đa khách hàng của công ty kế toán Hy Lạp. Hiển thị xu hướng, bất thường và rủi ro của dữ liệu tài chính. Chỉ đọc, xuất ra /data/reports/."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

@@ -2,6 +2,10 @@
 name: typescript-lsp
 description: |
   TypeScript 语言服务器为 .ts、.tsx、.js、.jsx、.mts、.cts、.mjs、.cjs 文件提供类型检查、代码智能和 LSP 诊断。在处理需要类型检查、自动完成、错误检测、重构支持或代码导航的 TypeScript 或 JavaScript 代码时使用。
+description_en: "TypeScript language server providing type checking, code intelligence, and LSP diagnostics for .ts, .tsx, .js, .jsx, .mts, .cts, .mjs, .cjs files. Use when working with TypeScript or JavaScript code that needs type checking, autocompletion, error detection, refactoring support, or code navigation."
+description_ar: "خادم لغة TypeScript يوفّر فحص الأنواع والذكاء البرمجي وتشخيصات LSP لملفات .ts و.tsx و.js و.jsx و.mts و.cts و.mjs و.cjs. يُستخدم عند التعامل مع شيفرة TypeScript أو JavaScript تحتاج إلى فحص الأنواع أو الإكمال التلقائي أو اكتشاف الأخطاء أو دعم إعادة الهيكلة أو التنقل في الشيفرة."
+description_ms: "Pelayan bahasa TypeScript menyediakan pemeriksaan jenis, kecerdasan kod dan diagnostik LSP untuk fail .ts, .tsx, .js, .jsx, .mts, .cts, .mjs, .cjs. Gunakan apabila bekerja dengan kod TypeScript atau JavaScript yang memerlukan pemeriksaan jenis, autolengkap, pengesanan ralat, sokongan pemfaktoran semula atau navigasi kod."
+description_vi: "Máy chủ ngôn ngữ TypeScript cung cấp kiểm tra kiểu, trí tuệ mã và chẩn đoán LSP cho các tệp .ts, .tsx, .js, .jsx, .mts, .cts, .mjs, .cjs. Dùng khi làm việc với mã TypeScript hoặc JavaScript cần kiểm tra kiểu, tự động hoàn thành, phát hiện lỗi, hỗ trợ tái cấu trúc hoặc điều hướng mã."
 
 ---
 

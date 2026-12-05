@@ -1,6 +1,10 @@
 ---
 name: "report-generator"
 description: 根据特定模板生成结构化报告 HTML。当用户想要从原始内容创建报告、幻灯片或摘要卡时调用。
+description_en: "Generate structured report HTML based on a specific template. Called when the user wants to create a report, slideshow, or summary card from raw content."
+description_ar: "قم بإنشاء تقرير HTML منظم بناءً على قالب محدد. يتم استدعاؤه عندما يريد المستخدم إنشاء تقرير أو عرض شرائح أو بطاقة تلخيصية من محتوى أولي."
+description_ms: "Jana HTML laporan berstruktur berdasarkan templat tertentu. Panggil apabila pengguna mahu mencipta laporan, slaid atau kad ringkasan daripada kandungan mentah."
+description_vi: "Tạo HTML báo cáo có cấu trúc theo mẫu cụ thể. Gọi khi người dùng muốn tạo báo cáo, trang trình bày hoặc thẻ tóm tắt từ nội dung thô."
 
 ---
 

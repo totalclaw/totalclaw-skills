@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-fluent-datamodel-generator
 description: 为 FOSMVVM 服务器端持久性生成流畅的数据模型。数据库支持的实体的支架模型、迁移和测试。
+description_en: "Generate fluent data models for FOSMVVM server-side persistence. Scaffolding models, migrations and testing of database-backed entities."
+description_ar: "إنشاء نماذج بيانات بطلاقة لاستمرارية جانب الخادم FOSMVVM. نماذج السقالات والترحيلات واختبار الكيانات المدعومة بقاعدة البيانات."
+description_ms: "Jana model data fasih untuk kegigihan bahagian pelayan FOSMVVM. Model perancah, migrasi dan ujian untuk entiti yang disokong pangkalan data."
+description_vi: "Tạo mô hình dữ liệu trôi chảy cho tính bền vững phía máy chủ FOSMVVM. Mô hình khung, di chuyển và kiểm thử cho các thực thể được hỗ trợ bởi cơ sở dữ liệu."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "🗄️", "os": ["darwin", "linux"]}}
 ---

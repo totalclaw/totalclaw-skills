@@ -1,6 +1,10 @@
 ---
 name: deAPI AI Media Suite (Community)
 description: "The cheapest AI media API on the market. Generate images (Flux), music (AceStep), speech with voice cloning, transcribe video/audio, OCR, video generation, background removal, upscale, style transfer, and prompt enhancement — all through one unified API. Free $5 credit on signup."
+description_zh: "市场上最便宜的 AI 媒体 API。通过一个统一的 API 生成图像（Flux）、音乐（AceStep）、带声音克隆的语音、转录视频/音频、OCR、视频生成、背景移除、放大、风格迁移和提示词增强。注册即赠 5 美元免费额度。"
+description_ar: "واجهة برمجة تطبيقات الوسائط بالذكاء الاصطناعي الأرخص في السوق. أنشئ الصور (Flux) والموسيقى (AceStep) والكلام مع استنساخ الصوت، وفرّغ النص من الفيديو والصوت، وتعرّف على النصوص الضوئيًا، وأنشئ الفيديو، وأزل الخلفية، وحسّن الدقة، وانقل الأنماط، وعزّز الأوامر — كل ذلك عبر واجهة برمجة تطبيقات موحّدة واحدة. رصيد مجاني بقيمة 5 دولارات عند التسجيل."
+description_ms: "API media AI termurah di pasaran. Jana imej (Flux), muzik (AceStep), pertuturan dengan pengklonan suara, transkripsi video/audio, OCR, penjanaan video, pembuangan latar belakang, upscale, pemindahan gaya, dan penambahbaikan prompt — semuanya melalui satu API bersatu. Kredit $5 percuma semasa mendaftar."
+description_vi: "API truyền thông AI rẻ nhất trên thị trường. Tạo hình ảnh (Flux), nhạc (AceStep), giọng nói với nhân bản giọng, chép lời video/âm thanh, OCR, tạo video, xóa nền, nâng cấp độ phân giải, chuyển đổi phong cách và cải thiện câu lệnh — tất cả qua một API thống nhất. Tặng 5 đô la tín dụng miễn phí khi đăng ký."
 homepage: https://deapi.ai
 source: https://github.com/zrewolwerowanykaloryfer/deapi-clawdbot-skill
 author: zrewolwerowanykaloryfer

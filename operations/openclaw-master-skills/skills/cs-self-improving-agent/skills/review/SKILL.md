@@ -1,6 +1,10 @@
 ---
 name: "review"
 description: "Analyze auto-memory for promotion candidates, stale entries, consolidation opportunities, and health metrics."
+description_zh: "分析自动记忆中的可提升候选、过时条目、整合机会和健康指标。"
+description_ar: "يحلل الذاكرة التلقائية بحثًا عن مرشحين للترقية، ومدخلات قديمة، وفرص دمج، ومقاييس صحة."
+description_ms: "Analisis memori auto untuk calon naik taraf, entri lapuk, peluang penggabungan, dan metrik kesihatan."
+description_vi: "Phân tích bộ nhớ tự động để tìm ứng viên thăng cấp, mục lỗi thời, cơ hội hợp nhất và chỉ số sức khỏe."
 command: /si:review
 ---
 

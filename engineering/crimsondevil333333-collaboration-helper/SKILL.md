@@ -1,6 +1,10 @@
 ---
 name: collaboration-helper
 description: 跟踪社区的行动项目和协调信号，包括快速任务创建、状态检查和移交注释。当您需要记录协作任务或检查每个人当前正在做什么时，请使用此功能。
+description_en: "Track community action items and coordination signals, including rapid task creation, status checks, and handover notes. Use this feature when you need to record collaborative tasks or check what everyone is currently working on."
+description_ar: "تتبع عناصر عمل المجتمع وإشارات التنسيق، بما في ذلك إنشاء المهام السريعة والتحقق من الحالة وملاحظات التسليم. استخدم هذه الميزة عندما تحتاج إلى تسجيل المهام التعاونية أو التحقق مما يعمل عليه الجميع حاليًا."
+description_ms: "Jejak item tindakan komuniti dan isyarat penyelarasan, termasuk penciptaan tugas pantas, semakan status dan nota serahan. Gunakan ciri ini apabila anda perlu merekod tugas kerjasama atau menyemak apa yang sedang dilakukan oleh setiap orang."
+description_vi: "Theo dõi các hạng mục hành động và tín hiệu phối hợp của cộng đồng, bao gồm tạo tác vụ nhanh, kiểm tra trạng thái và ghi chú bàn giao. Sử dụng tính năng này khi bạn cần ghi lại tác vụ cộng tác hoặc kiểm tra mọi người hiện đang làm gì."
 
 ---
 

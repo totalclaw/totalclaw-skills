@@ -1,6 +1,13 @@
 ---
 name: "senior-qa"
 description: Generates unit tests, integration tests, and E2E tests for React/Next.js applications. Scans components to create Jest + React Testing Library test stubs, analyzes Istanbul/LCOV coverage reports to surface gaps, scaffolds Playwright test files from Next.js routes, mocks API calls with MSW, creates test fixtures, and configures test runners. Use when the user asks to "generate tests", "write unit tests", "analyze test coverage", "scaffold E2E tests", "set up Playwright", "configure Jest", "implement testing patterns", or "improve test quality".
+description_zh: "为 React/Next.js 应用生成单元测试、集成测试和 E2E 测试。扫描组件以创建 Jest + React Testing Library 测试桩，分析 Istanbul/LCOV 覆盖率报告以发现缺口，根据 Next.js 路由搭建 Playwright 测试文件，使用 MSW 模拟 API 调用，创建测试夹具，并配置测试运行器。当用户要求“生成测试”“编写单元测试”“分析测试覆盖率”“搭建 E2E 测试”“配置 Playwright”“配置 Jest”“实现测试模式”或“提升测试质量”时使用。"
+description_ar: >-
+  يولّد اختبارات الوحدة، واختبارات التكامل، واختبارات E2E لتطبيقات React/Next.js. يفحص المكونات لإنشاء قوالب اختبار Jest + React Testing Library، ويحلل تقارير التغطية Istanbul/LCOV لإبراز الفجوات، ويولّد ملفات اختبار Playwright من مسارات Next.js، ويحاكي استدعاءات API باستخدام MSW، وينشئ بيانات اختبار ثابتة، ويهيئ مشغلات الاختبار. استخدمه عندما يطلب المستخدم "توليد اختبارات"، أو "كتابة اختبارات وحدة"، أو "تحليل تغطية الاختبار"، أو "تهيئة اختبارات E2E"، أو "إعداد Playwright"، أو "تهيئة Jest"، أو "تنفيذ أنماط الاختبار"، أو "تحسين جودة الاختبار".
+description_ms: >-
+  Menjana ujian unit, ujian integrasi, dan ujian E2E untuk aplikasi React/Next.js. Mengimbas komponen untuk mencipta stub ujian Jest + React Testing Library, menganalisis laporan liputan Istanbul/LCOV untuk mendedahkan jurang, menyediakan fail ujian Playwright daripada laluan Next.js, memalsukan panggilan API dengan MSW, mencipta fixture ujian, dan mengkonfigurasi pelari ujian. Gunakan apabila pengguna meminta untuk "jana ujian", "tulis ujian unit", "analisis liputan ujian", "sediakan ujian E2E", "sediakan Playwright", "konfigurasi Jest", "laksanakan corak ujian", atau "tingkatkan kualiti ujian".
+description_vi: >-
+  Tạo kiểm thử đơn vị, kiểm thử tích hợp và kiểm thử E2E cho ứng dụng React/Next.js. Quét component để tạo khung kiểm thử Jest + React Testing Library, phân tích báo cáo độ phủ Istanbul/LCOV để phát hiện lỗ hổng, tạo tệp kiểm thử Playwright từ route Next.js, giả lập gọi API với MSW, tạo fixture kiểm thử và cấu hình trình chạy kiểm thử. Dùng khi người dùng yêu cầu "tạo kiểm thử", "viết kiểm thử đơn vị", "phân tích độ phủ kiểm thử", "tạo khung kiểm thử E2E", "thiết lập Playwright", "cấu hình Jest", "triển khai mẫu kiểm thử" hoặc "cải thiện chất lượng kiểm thử".
 ---
 
 # Senior QA Engineer

@@ -1,6 +1,10 @@
 ---
 name: depth-map-generation
 description: "使用每个::sense AI 从图像生成深度图。为 3D 效果、视差动画、VR/AR 应用、焦点效果和立体图像生成创建深度估计。"
+description_en: "Use each ::sense AI to generate a depth map from an image. Create depth estimates for 3D effects, parallax animation, VR/AR applications, focus effects, and stereoscopic image generation."
+description_ar: "استخدم كل ::sense AI لإنشاء خريطة عمق من الصورة. قم بإنشاء تقديرات عمق للتأثيرات ثلاثية الأبعاد، والرسوم المتحركة المنظرية، وتطبيقات الواقع الافتراضي/الواقع المعزز، وتأثيرات التركيز، وتوليد الصور المجسمة."
+description_ms: "Jana peta kedalaman daripada imej menggunakan each::sense AI. Cipta anggaran kedalaman untuk kesan 3D, animasi paralaks, aplikasi VR/AR, kesan fokus dan imej stereo."
+description_vi: "Tạo bản đồ độ sâu từ hình ảnh với mỗi::sense AI. Tạo ước lượng độ sâu cho hiệu ứng 3D, hoạt ảnh thị sai, ứng dụng VR/AR, hiệu ứng lấy nét và ảnh lập thể."
 metadata:
   author: eachlabs
   version: "1.0"

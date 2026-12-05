@@ -1,6 +1,10 @@
 ---
 name: snapbyte-digest-api
 description: 使用 API 密钥身份验证从 Snapbyte 外部 API 获取个性化开发人员新闻摘要。用于 Hacker News 摘要、Reddit 摘要、Lobsters 摘要和 DEV.to 摘要工作流程。
+description_en: "Get a personalized developer news digest from outside Snapbyte using API key authentication. Used for the Hacker News summary, Reddit summary, Lobsters summary, and DEV.to summary workflows."
+description_ar: "احصل على ملخص أخبار المطورين المخصص من واجهة API الخارجية لـ Snapbyte باستخدام مصادقة مفتاح API. يُستخدم في سير عمل ملخصات Hacker News وReddit وLobsters وDEV.to."
+description_ms: "Dapatkan ringkasan berita pembangun diperibadikan daripada aliran luaran Snapbyte menggunakan pengesahan kunci. Untuk aliran ringkasan Hacker News, Reddit, Lobsters dan DEV.to."
+description_vi: "Lấy bản tin tóm tắt tin tức dành cho nhà phát triển được cá nhân hóa từ nguồn bên ngoài Snapbyte bằng xác thực khóa. Dùng cho quy trình tóm tắt Hacker News, tóm tắt Reddit, tóm tắt Lobsters và tóm tắt DEV.to."
 homepage: https://api.snapbyte.dev/docs
 metadata: {"openclaw":{"emoji":"📰","requires":{"bins":["python3","curl"],"env":["SNAPBYTE_API_KEY"]},"primaryEnv":"SNAPBYTE_API_KEY"}}
 ---

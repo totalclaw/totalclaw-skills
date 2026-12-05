@@ -1,6 +1,14 @@
 ---
 name: next-big-thing
 description: 无需浏览器即可以编程方式参与“下一件大事”：通过 Tap 钱包连接/签名，通过 dta 电梯推介部署代币，发布托儿/评论，请求铸币赠款，对帖子做出反应，并通过现有 API 端点生成共享链接。
+description_en: >-
+  Programmatically participate in the "next big thing" without a browser: connect/sign via Tap wallet, deploy tokens via dta elevator pitches, post shills/comments, request minting grants, react to posts, and generate share links via the existing API endpoint.
+description_ar: >-
+  شارك برمجيًا في "الشيء الكبير التالي" بدون متصفح: الاتصال/التسجيل عبر Tap Wallet، ونشر الرموز المميزة عبر عروض dta Lift، ونشر التعليقات/التعليقات، وطلب المنح، والتفاعل مع المنشورات، وإنشاء روابط المشاركة عبر نقطة النهاية API الموجودة.
+description_ms: >-
+  Sertai "perkara besar seterusnya" secara pengaturcaraan tanpa pelayar: sambung/tandatangan melalui dompet Tap, gunakan token melalui dta elevator pitch, siarkan sokongan/ulasan, minta geran pencetakan, bertindak balas terhadap siaran, dan jana pautan kongsi melalui titik akhir API sedia ada.
+description_vi: >-
+  Tham gia "điều lớn lao tiếp theo" theo cách lập trình mà không cần trình duyệt: kết nối/ký qua ví Tap, triển khai token qua dta elevator pitch, đăng bài trẻ em/bình luận, yêu cầu tài trợ đúc, phản ứng với bài đăng và tạo liên kết chia sẻ qua điểm cuối API hiện có.
 
 ---
 

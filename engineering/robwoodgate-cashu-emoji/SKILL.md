@@ -1,6 +1,10 @@
 ---
 name: cashu-emoji
 description: 使用 Unicode 变体选择器对隐藏在表情符号内的 Cashu 标记进行编码和解码。
+description_en: "Use the Unicode variant selector to encode and decode Cashu tokens hidden within emojis."
+description_ar: "استخدم محدد متغير Unicode لتشفير وفك تشفير رموز Cashu المميزة المخفية داخل الرموز التعبيرية."
+description_ms: "Gunakan pemilih variasi Unicode untuk mengekod dan menyahkod token Cashu yang tersembunyi dalam emoji."
+description_vi: "Mã hóa và giải mã các token Cashu ẩn trong emoji bằng bộ chọn biến thể Unicode."
 metadata:
   openclaw:
     emoji: "🥜"

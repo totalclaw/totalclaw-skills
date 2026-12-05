@@ -1,6 +1,10 @@
 ---
 name: zugashield
 description: 适用于 OpenClaw 的 7 层 AI 安全扫描器。同时阻止所有通道（Signal、Telegram、Discord、WhatsApp、Web）上的提示注入、SSRF、命令注入、数据泄漏和内存中毒。
+description_en: "7-layer AI security scanner for OpenClaw. Blocks prompt injection, SSRF, command injection, data leakage, and memory poisoning on all channels (Signal, Telegram, Discord, WhatsApp, Web) simultaneously."
+description_ar: "ماسح أمان AI مكون من 7 طبقات لـ OpenClaw. يحظر الحقن الفوري، وSSRF، وحقن الأوامر، وتسرب البيانات، وتسميم الذاكرة على جميع القنوات (Signal، Telegram، Discord، WhatsApp، الويب) في وقت واحد."
+description_ms: "Pengimbas keselamatan AI 7 lapisan untuk OpenClaw. Menyekat suntikan gesaan, SSRF, suntikan arahan, kebocoran data dan keracunan memori pada semua saluran (Signal, Telegram, Discord, WhatsApp, Web) secara serentak."
+description_vi: "Trình quét bảo mật AI 7 lớp cho OpenClaw. Chặn đồng thời tiêm nhắc nhở, SSRF, tiêm lệnh, rò rỉ dữ liệu và đầu độc bộ nhớ trên tất cả các kênh (Signal, Telegram, Discord, WhatsApp, Web)."
 metadata:
   openclaw:
     requires:

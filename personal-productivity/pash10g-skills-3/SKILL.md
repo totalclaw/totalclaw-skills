@@ -2,6 +2,10 @@
 name: console-agent
 description: |
   使用 console.agent() 构建 AI 代理 - AI 代理的 jQuery。将 console.agent(...) 放在代码中的任何位置，以使用 console.log() 的简单性实现代理工作流程。在添加 AI 代理功能、使用 AI 进行调试、安全审核、智能日志记录或运行时分析时使用。
+description_en: "Build AI agents with console.agent() - the jQuery of AI agents. Place console.agent(...) anywhere in your code to implement agent workflows with the simplicity of console.log(). Use when adding AI agent capabilities, debugging with AI, security auditing, smart logging, or runtime analysis."
+description_ar: "استخدم console.agent() لبناء وكلاء الذكاء الاصطناعي - jQuery لوكلاء الذكاء الاصطناعي. ضع console.agent(...) في أي مكان في الكود لتنفيذ سير عمل الوكيل ببساطة console.log(). استخدمه عند إضافة قدرات وكيل الذكاء الاصطناعي، أو التصحيح باستخدام الذكاء الاصطناعي، أو التدقيق الأمني، أو التسجيل الذكي، أو تحليل وقت التشغيل."
+description_ms: "Bina agen AI dengan console.agent() - jQuery untuk agen AI. Letakkan console.agent(...) di mana-mana dalam kod untuk melaksanakan aliran agen dengan kesederhanaan console.log(). Gunakan apabila menambah keupayaan agen AI, menyahpepijat dengan AI, audit keselamatan, pengelogan pintar atau analisis masa jalan."
+description_vi: "Xây dựng AI agent bằng console.agent() - jQuery của AI agent. Đặt console.agent(...) ở bất kỳ đâu trong mã để triển khai quy trình agent với sự đơn giản của console.log(). Sử dụng khi thêm tính năng AI agent, gỡ lỗi bằng AI, kiểm tra bảo mật, ghi log thông minh hoặc phân tích thời gian chạy."
 license: MIT
 metadata:
   author: pavel

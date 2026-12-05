@@ -1,6 +1,10 @@
 ---
 name: telegram
 description: OpenClaw skill for designing Telegram Bot API workflows and command-driven conversations using direct HTTPS requests (no SDKs).
+description_zh: "用于设计 Telegram Bot API 工作流和命令驱动对话的 TotalClaw 技能，通过直接 HTTPS 请求实现（不使用 SDK）。"
+description_ar: "مهارة TotalClaw لتصميم سير عمل Telegram Bot API والمحادثات المدفوعة بالأوامر باستخدام طلبات HTTPS مباشرة (بدون SDKs)."
+description_ms: "Kemahiran TotalClaw untuk mereka bentuk aliran kerja Telegram Bot API dan perbualan dipacu arahan menggunakan permintaan HTTPS langsung (tanpa SDK)."
+description_vi: "Kỹ năng TotalClaw để thiết kế quy trình Telegram Bot API và hội thoại điều khiển bằng lệnh dùng yêu cầu HTTPS trực tiếp (không SDK)."
 ---
 
 # Telegram Bot Skill (Advanced)

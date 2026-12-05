@@ -1,6 +1,10 @@
 ---
 name: interview-analysis
 description: 使用动态专家路由进行深度访谈分析。根据角色类型自动选择顶级领域思想家，以区分真正的能力和绩效，通过方法论背诵识别战斗伤痕。适用于任何专业职位，包括产品管理、工程、设计、运营、销售和数据科学。
+description_en: "In-depth interview analysis using dynamic Expert routing. Top domain thinkers are automatically selected based on Role type to differentiate true competency and performance, identifying battle scars through methodological recitation. Suitable for any professional role, including product management, engineering, design, operations, sales, and data science."
+description_ar: "تحليل متعمق للمقابلة باستخدام التوجيه الديناميكي للخبراء. يتم اختيار أفضل المفكرين في المجال تلقائيًا بناءً على نوع الدور للتمييز بين الكفاءة والأداء الحقيقيين، وتحديد ندوب المعركة من خلال التلاوة المنهجية. مناسب لأي دور احترافي، بما في ذلك إدارة المنتجات والهندسة والتصميم والعمليات والمبيعات وعلوم البيانات."
+description_ms: "Gunakan penghalaan Pakar dinamik untuk analisis temu bual mendalam. Pilih pemikir domain teratas secara automatik berdasarkan jenis Peranan untuk membezakan keupayaan dan prestasi sebenar, kenal pasti parut pertempuran melalui hafalan metodologi. Sesuai untuk mana-mana jawatan profesional termasuk pengurusan produk, kejuruteraan, reka bentuk, operasi, jualan dan sains data."
+description_vi: "Phân tích phỏng vấn chuyên sâu bằng định tuyến Chuyên gia động. Tự động chọn nhà tư tưởng hàng đầu theo loại Vai trò để phân biệt năng lực thực sự và hiệu suất, nhận diện dấu vết thực chiến qua việc đọc lại phương pháp luận. Phù hợp cho mọi vị trí chuyên môn, bao gồm quản lý sản phẩm, kỹ thuật, thiết kế, vận hành, bán hàng và khoa học dữ liệu."
 
 ---
 

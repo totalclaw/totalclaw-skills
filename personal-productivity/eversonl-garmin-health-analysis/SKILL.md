@@ -2,6 +2,13 @@
 name: garmin-health-analysis
 description: |
   自然地谈论您的 Garmin 数据 - “我滑雪的最快速度是多少？”、“我昨晚睡得怎么样？”、“下午 3 点我的心率是多少？”。访问 20 多个指标（睡眠阶段、身体电池、HRV、最大摄氧量、训练准备情况、身体成分、SPO2）、下载 FIT/GPX 文件进行路线分析、查询任意点的海拔/步速，并生成交互式健康仪表板。从随意的“向我展示本周的锻炼”到深入的“分析我的恢复与训练负荷”。
+description_en: >-
+  Talk naturally about your Garmin data - "What's my fastest ski speed?", "How did I sleep last night?", "What was my heart rate at 3 PM?". Access 20+ metrics (sleep stages, Body Battery, HRV, VO2 max, training readiness, body composition, SpO2), download FIT/GPX files for route analysis, query elevation/pace at any point, and generate interactive health dashboards. From casual "show me this week's workouts" to in-depth "analyze my recovery vs training load".
+description_ar: >-
+  تحدث بشكل طبيعي عن بيانات Garmin الخاصة بك - "ما أسرع سرعة تزلجت بها؟"، "كيف نمت الليلة الماضية؟"، "ما كان معدل نبضي الساعة 3 مساءً؟". الوصول إلى أكثر من 20 مقياسًا (مراحل النوم، بطارية الجسم، HRV، الحد الأقصى لاستهلاك الأكسجين، جاهزية التدريب، تكوين الجسم، SPO2)، تنزيل ملفات FIT/GPX لتحليل المسارات، الاستعلام عن الارتفاع/السرعة عند أي نقطة، وإنشاء لوحات صحة تفاعلية. من "أرني تمارين هذا الأسبوع" العفوية إلى "حلل تعافي مقابل حمل التدريب" المتعمق.
+description_ms: >-
+  Bercakap secara semula jadi tentang data Garmin anda - "Apakah kelajuan terpantas saya semasa bermain ski?", "Bagaimana tidur saya malam tadi?", "Apakah kadar denyutan jantung saya pada pukul 3 petang?". Akses lebih 20 metrik (peringkat tidur, bateri badan, HRV, VO2 maks, kesediaan latihan, komposisi badan, SPO2), muat turun fail FIT/GPX untuk analisis laluan, siasat ketinggian/pace pada mana-mana titik, dan jana papan pemuka kesihatan interaktif. Daripada "tunjukkan senaman saya minggu ini" secara santai hingga "analisis pemulihan dan beban latihan saya" secara mendalam.
+description_vi: "Nói chuyện tự nhiên về dữ liệu Garmin của bạn - “Tốc độ trượt tuyết nhanh nhất của tôi là bao nhiêu?”, “Đêm qua tôi ngủ thế nào?”, “Nhịp tim của tôi lúc 3 giờ chiều là bao nhiêu?”. Truy cập hơn 20 chỉ số (giai đoạn ngủ, Body Battery, HRV, VO2 max, mức sẵn sàng tập luyện, thành phần cơ thể, SPO2), tải tệp FIT/GPX để phân tích lộ trình, truy vấn độ cao/tốc độ tại bất kỳ điểm nào và tạo bảng điều khiển sức khỏe tương tác. Từ “cho tôi xem bài tập tuần này” thông thường đến “phân tích sâu phục hồi và tải tập luyện của tôi”."
 version: 1.2.2
 author: EversonL & Claude
 homepage: https://github.com/eversonl/ClawdBot-garmin-health-analysis

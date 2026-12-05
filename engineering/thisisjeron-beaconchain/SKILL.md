@@ -2,6 +2,10 @@
 name: beaconchain
 description: |
   通过 V2 API 监控 beaconcha.in 上的以太坊验证器仪表板运行状况，重点关注每天一次检查状态和 BeaconScore 优先分类。当用户要求检查验证器运行状况、BeaconScore、错过的职责或为 beaconcha.in 仪表板设置低焦虑的日常监控/警报时使用。
+description_en: "Monitor Ethereum validator dashboard health on beaconcha.in via V2 API, focusing on once-daily status checks and BeaconScore priority classification. Use when the user asks to check validator health, BeaconScore, missed duties, or set up low-anxiety daily monitoring/alerts for a beaconcha.in dashboard."
+description_ar: "مراقبة صحة لوحة تحكم مُدقّق إيثيريوم على beaconcha.in عبر V2 API، مع التركيز على فحص الحالة مرة يوميًا والتصنيف حسب أولوية BeaconScore. استخدمها عندما يطلب المستخدم فحص صحة المدقق أو BeaconScore أو الواجبات الفائتة أو إعداد مراقبة/تنبيهات يومية منخفضة القلق للوحة beaconcha.in."
+description_ms: "Pantau kesihatan papan pemuka pengesah Ethereum pada beaconcha.in melalui V2 API, dengan tumpuan pada semakan status sekali sehari dan pengelasan keutamaan BeaconScore. Gunakan apabila pengguna meminta semakan kesihatan pengesah, BeaconScore, tugas yang terlepas, atau pemantauan/amaran harian Tetapan kebimbangan rendah untuk papan pemuka beaconcha.in."
+description_vi: "Giám sát tình trạng hoạt động của bảng điều khiển trình xác thực Ethereum trên beaconcha.in qua V2 API, tập trung vào kiểm tra trạng thái một lần mỗi ngày và phân loại ưu tiên BeaconScore. Sử dụng khi người dùng yêu cầu kiểm tra tình trạng trình xác thực, BeaconScore, nhiệm vụ bị bỏ lỡ hoặc giám sát/cảnh báo hàng ngày ít lo lắng Cài đặt cho bảng điều khiển beaconcha.in."
 metadata:
   {
     "openclaw":

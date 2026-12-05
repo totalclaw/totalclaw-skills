@@ -2,6 +2,10 @@
 name: warden-agent-builder
 description: |
   为 Warden Protocol 构建原始 LangGraph 代理并准备在 Warden Studio 中发布。当用户想要：(1) 创建新的 Warden 代理（不是社区示例），(2) 构建基于 LangGraph 的加密/Web3 代理，(3) 通过 LangSmith 部署或自定义基础设施部署代理，(4) 参与 Warden Agent Builder 激励计划（向 OpenClaw 代理开放），或 (5) 与 Warden Studio 集成以进行代理中心发布。
+description_en: "Build raw LangGraph agents for Warden Protocol and prepare them for publishing in Warden Studio. Use when the user wants to: (1) create a new Warden agent (not a community example), (2) build a LangGraph-based crypto/Web3 agent, (3) deploy an agent via LangSmith or custom infrastructure, (4) participate in the Warden Agent Builder incentive program (open to OpenClaw agents), or (5) integrate with Warden Studio for agent hub publishing."
+description_ar: "بناء وكيل LangGraph أصلي لـ Warden Protocol وتجهيزه للنشر في Warden Studio. يُستخدم عندما يريد المستخدم: (1) إنشاء وكيل Warden جديد (وليس مثالًا مجتمعيًا)، (2) بناء وكيل تشفير/Web3 قائم على LangGraph، (3) نشر الوكيل عبر LangSmith أو بنية تحتية مخصصة، (4) المشاركة في برنامج حوافز Warden Agent Builder (المفتوح لوكلاء OpenClaw)، أو (5) التكامل مع Warden Studio للنشر في مركز الوكلاء."
+description_ms: "Bina ejen LangGraph asli untuk Warden Protocol dan sediakan untuk diterbitkan dalam Warden Studio. Apabila pengguna mahu: (1) mencipta ejen Warden baharu (bukan contoh komuniti), (2) membina ejen kripto/Web3 berasaskan LangGraph, (3) menggunakan ejen melalui LangSmith atau infrastruktur tersuai, (4) menyertai program insentif Warden Agent Builder (terbuka kepada ejen OpenClaw), atau (5) berintegrasi dengan Warden Studio untuk penerbitan hab ejen."
+description_vi: "Xây dựng tác nhân LangGraph gốc cho Warden Protocol và chuẩn bị xuất bản trong Warden Studio. Khi người dùng muốn: (1) tạo tác nhân Warden mới (không phải ví dụ cộng đồng), (2) xây dựng tác nhân crypto/Web3 dựa trên LangGraph, (3) triển khai tác nhân qua LangSmith hoặc cơ sở hạ tầng tùy chỉnh, (4) tham gia chương trình khuyến khích Warden Agent Builder (mở cho tác nhân OpenClaw), hoặc (5) tích hợp với Warden Studio để xuất bản trung tâm tác nhân."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: patent-continuous-learning
 description: 自动从专利撰写过程中提取可重复使用的模式，包括关键词策略、写作技巧和搜索方法，以构建累积的专利知识库。
+description_en: "Automatically extract reusable patterns from the patent writing process, including keyword strategies, writing techniques, and search methods to build a cumulative patent knowledge base."
+description_ar: "استخراج الأنماط القابلة لإعادة الاستخدام تلقائيًا من عملية كتابة براءات الاختراع، بما في ذلك استراتيجيات الكلمات الرئيسية وتقنيات الكتابة وطرق البحث لبناء قاعدة معرفية تراكمية لبراءات الاختراع."
+description_ms: "Ekstrak corak boleh guna semula secara automatik daripada proses penulisan paten, termasuk strategi kata kunci, teknik penulisan dan kaedah carian, untuk membina pangkalan pengetahuan paten terkumpul."
+description_vi: "Tự động trích xuất các mẫu tái sử dụng từ quá trình viết bằng sáng chế, bao gồm chiến lược từ khóa, kỹ thuật viết và phương pháp tìm kiếm, để xây dựng cơ sở tri thức bằng sáng chế tích lũy."
 origin: professional-patent-agents
 version: 1.0.0
 ---

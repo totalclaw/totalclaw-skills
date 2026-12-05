@@ -1,6 +1,10 @@
 ---
 name: aifs
 description: 通过 AIFS.space 云存储 API 存储和检索文件。将笔记、文档或数据保存到云端时使用；跨会话同步文件；或者当用户提到 AIFS、aifs.space 或云文件存储时。不得用于任何敏感内容。
+description_en: "Store and retrieve files via AIFS.space cloud storage API. Use when saving notes, documents, or data to the cloud; syncing files across Session; or when users refer to AIFS, aifs.space, or cloud file storage. Not used for any sensitive content."
+description_ar: "قم بتخزين الملفات واسترجاعها عبر التخزين السحابي AIFS.space API. يُستخدم عند حفظ الملاحظات أو المستندات أو البيانات على السحابة؛ مزامنة الملفات عبر جلسة؛ أو عندما يشير المستخدمون إلى AIFS أو aifs.space أو تخزين الملفات السحابية. لا يستخدم لأي محتوى حساس."
+description_ms: "Simpan dan dapatkan semula fail melalui storan awan API AIFS.space. Gunakan apabila menyimpan nota, dokumen atau data ke awan; menyegerakkan fail merentas Sesi; atau apabila pengguna menyebut AIFS, aifs.space atau storan fail awan. Tidak boleh digunakan untuk sebarang kandungan sensitif."
+description_vi: "Lưu trữ và truy xuất tệp qua API lưu trữ đám mây AIFS.space. Dùng khi lưu ghi chú, tài liệu hoặc dữ liệu lên đám mây; đồng bộ tệp giữa các Phiên; hoặc khi người dùng nhắc đến AIFS, aifs.space hay lưu trữ tệp đám mây. Không dùng cho bất kỳ nội dung nhạy cảm nào."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: tax-report
 description: 审查和管理德国税务报告，包括增值税 (Umsatzsteuer)、所得税预付款和 Finanzamt 提交。当用户询问税务、Steuern、VAT、USt、Finanzamt 或税务申报时使用。
+description_en: "Review and manage German tax reporting including VAT (Umsatzsteuer), income tax advances and Finanzamt submissions. Used when the user asks about taxes, Steuern, VAT, USt, Finanzamt or tax declarations."
+description_ar: "مراجعة وإدارة التقارير الضريبية الألمانية بما في ذلك ضريبة القيمة المضافة (Umsatzsteuer)، وسلف ضريبة الدخل وتقديمات Finanzamt. يتم استخدامه عندما يسأل المستخدم عن الضرائب أو Steuern أو VAT أو USt أو Finanzamt أو الإقرارات الضريبية."
+description_ms: "Semak dan urus laporan cukai Jerman, termasuk VAT (Umsatzsteuer), bayaran pendahuluan cukai pendapatan dan penyerahan Finanzamt. Gunakan apabila pengguna bertanya tentang cukai, Steuern, VAT, USt, Finanzamt atau penyata cukai."
+description_vi: "Kiểm tra và quản lý báo cáo thuế Đức, bao gồm thuế GTGT (Umsatzsteuer), tạm ứng thuế thu nhập và nộp cho Finanzamt. Dùng khi người dùng hỏi về thuế, Steuern, VAT, USt, Finanzamt hoặc khai thuế."
 version: 1.0.0
 disable-model-invocation: true
 argument-hint: "[period or tax type]"

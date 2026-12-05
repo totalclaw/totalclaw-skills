@@ -1,6 +1,10 @@
 ---
 name: fitness-finder
 description: 使用 Camino AI 的位置智能和人工智能排名来搜索健身房、瑜伽馆、游泳池和体育设施。
+description_en: "Search gyms, yoga studios, swimming pools and sports facilities using Camino AI's location intelligence and AI rankings."
+description_ar: "ابحث في الصالات الرياضية واستوديوهات اليوغا وحمامات السباحة والمرافق الرياضية باستخدام ذكاء موقع Camino AI وتصنيفات الذكاء الاصطناعي."
+description_ms: "Cari gim, studio yoga, kolam renang dan kemudahan sukan menggunakan kecerdasan lokasi Camino AI dan kedudukan AI."
+description_vi: "Sử dụng trí tuệ vị trí và xếp hạng AI của Camino AI để tìm phòng tập gym, phòng yoga, bể bơi và cơ sở thể thao."
 metadata: {"clawdbot":{"emoji":"💪","requires":{"env":["CAMINO_API_KEY"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: turnip-prophet
 description: 使用游戏的精确算法预测《动物森友会》萝卜价格。当用户询问萝卜价格、ACNH 萝卜、秸秆市场、萝卜预测、何时出售萝卜或萝卜利润时使用。
+description_en: "Predict the price of Carrots in Animal Crossing using the game’s precise algorithm. Used when user asks about radish price, ACNH radish, straw market, radish forecast, when to sell radish or radish profit."
+description_ar: "توقع سعر الجزر في Animal Crossing باستخدام الخوارزمية الدقيقة للعبة. يستخدم عندما يسأل المستخدم عن سعر الفجل، فجل ACNH، سوق القش، توقعات الفجل، متى يتم بيع الفجل أو ربح الفجل."
+description_ms: "Ramalkan harga turnip Animal Crossing menggunakan algoritma tepat permainan. Gunakan apabila pengguna bertanya tentang harga turnip, turnip ACNH, pasaran stok, ramalan turnip, bila untuk menjual turnip atau keuntungan turnip."
+description_vi: "Dự đoán giá củ cải trong Animal Crossing bằng thuật toán chính xác của trò chơi. Sử dụng khi người dùng hỏi về giá củ cải, củ cải ACNH, thị trường củ cải, dự đoán củ cải, khi nào nên bán củ cải hoặc lợi nhuận củ cải."
 repository: https://github.com/nicholasjackson/openclaw-turnip-profit
 metadata:
   {

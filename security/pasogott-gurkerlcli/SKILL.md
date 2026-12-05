@@ -2,6 +2,13 @@
 name: gurkerlcli
 version: 0.1.6
 description: 通过 gurkerl.at 进行奥地利在线杂货购物。当用户询问“杂货”、“Einkauf”、“Lebensmittel bestellen”、“Gurkerl”、购物车或想要在奥地利在线搜索/订购食物时使用。
+description_en: >-
+  Online grocery shopping in Austria with gurkerl.at. Used when the user asks about "Grocery", "Einkauf", "Lebensmittel bestellen", "Gurkerl", shopping cart or wants to search/order food online in Austria.
+description_ar: >-
+  تسوق البقالة عبر الإنترنت في النمسا مع gurkerl.at. يُستخدم عندما يسأل المستخدم عن "البقالة" أو "Einkauf" أو "Lebensmittel bestellen" أو "Gurkerl" أو عربة التسوق أو يريد البحث/طلب الطعام عبر الإنترنت في النمسا.
+description_ms: >-
+  Beli-belah runcit dalam talian Austria melalui gurkerl.at. Gunakan apabila pengguna bertanya tentang "runcit", "Einkauf", "Lebensmittel bestellen", "Gurkerl", troli beli-belah atau ingin mencari/memesan makanan dalam talian di Austria.
+description_vi: "Mua sắm tạp hóa trực tuyến tại Áo qua gurkerl.at. Dùng khi người dùng hỏi về “tạp hóa”, “Einkauf”, “Lebensmittel bestellen”, “Gurkerl”, giỏ hàng hoặc muốn tìm/đặt đồ ăn trực tuyến tại Áo."
 tools: [bash]
 ---
 

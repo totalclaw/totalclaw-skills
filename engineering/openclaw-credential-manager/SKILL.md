@@ -2,6 +2,10 @@
 name: credential-manager
 description: |
   OpenClaw 的强制性安全基础。将分散的 API 密钥和凭据合并到具有适当权限的安全 .env 文件中。包括针对高价值机密的 GPG 加密、凭证轮换跟踪、深度扫描和备份强化。在设置 OpenClaw、迁移凭证、审核安全性或执行 .env 标准时使用。这不是可选的——集中凭证管理是安全 OpenClaw 部署的核心要求。
+description_en: "Mandatory security foundation for OpenClaw. Consolidates scattered API keys and credentials into a secure .env file with proper permissions. Includes GPG encryption for high-value secrets, credential rotation tracking, deep scanning, and backup hardening. Use when setting up OpenClaw, migrating credentials, auditing security, or enforcing .env standards. This is not optional — centralized credential management is a core requirement for secure OpenClaw deployment."
+description_ar: "الأساس الأمني الإلزامي لـ OpenClaw. دمج مفاتيح API وبيانات الاعتماد المتناثرة في ملف .env آمن بأذونات مناسبة. يشمل تشفير GPG للأسرار عالية القيمة، وتتبع تدوير بيانات الاعتماد، والفحص العميق، وتعزيز النسخ الاحتياطي. استخدمه عند إعداد OpenClaw، أو ترحيل بيانات الاعتماد، أو تدقيق الأمان، أو تطبيق معيار .env. هذا ليس اختياريًا — إدارة بيانات الاعتماد المركزية متطلب أساسي لنشر OpenClaw الآمن."
+description_ms: "Asas keselamatan wajib untuk OpenClaw. Gabungkan kunci API dan kelayakan yang bertaburan ke dalam fail .env selamat dengan kebenaran yang sesuai. Termasuk penyulitan GPG untuk rahsia bernilai tinggi, penjejakan putaran kelayakan, imbasan mendalam dan pengukuhan sandaran. Gunakan semasa Tetapan OpenClaw, memindahkan kelayakan, mengaudit keselamatan atau melaksanakan piawaian .env. Ini bukan pilihan—pengurusan kelayakan berpusat ialah keperluan teras penggunaan OpenClaw yang selamat."
+description_vi: "Nền tảng bảo mật bắt buộc cho OpenClaw. Hợp nhất các khóa API và thông tin xác thực phân tán vào tệp .env an toàn với quyền thích hợp. Bao gồm mã hóa GPG cho bí mật có giá trị cao, theo dõi luân chuyển thông tin xác thực, quét sâu và tăng cường sao lưu. Sử dụng khi Cài đặt OpenClaw, di chuyển thông tin xác thực, kiểm toán bảo mật hoặc thực thi tiêu chuẩn .env. Đây không phải là tùy chọn — quản lý thông tin xác thực tập trung là yêu cầu cốt lõi của triển khai OpenClaw an toàn."
 
 ---
 

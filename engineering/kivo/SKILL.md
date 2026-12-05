@@ -1,6 +1,10 @@
 ---
 name: kivo
 description: KIVO — 代理知识迭代引擎。人工智能代理的知识管理系统，提供知识提取、存储、搜索、冲突解决和迭代学习功能。在构建需要持久、不断发展的知识库的代理系统时使用。
+description_en: "KIVO — Agent knowledge iteration engine. A knowledge management system for artificial intelligence agents that provides knowledge extraction, storage, search, conflict resolution and iterative learning functions. Use when building agent systems that require a persistent, evolving knowledge base."
+description_ar: "KIVO — محرك تكرار معرفة الوكيل. نظام إدارة المعرفة لوكلاء الذكاء الاصطناعي الذي يوفر استخلاص المعرفة وتخزينها والبحث عنها وحل النزاعات ووظائف التعلم التكراري. يُستخدم عند بناء أنظمة الوكيل التي تتطلب قاعدة معرفية مستمرة ومتطورة."
+description_ms: "KIVO — Enjin iterasi pengetahuan ejen. Sistem pengurusan pengetahuan untuk ejen AI yang menyediakan pengekstrakan pengetahuan, penyimpanan, carian, penyelesaian konflik dan pembelajaran iteratif. Gunakan semasa membina sistem ejen yang memerlukan pangkalan pengetahuan yang berterusan dan berkembang."
+description_vi: "KIVO — Lặp lại tri thức đại lý Công cụ. Hệ thống quản lý tri thức cho đại lý AI, cung cấp các chức năng trích xuất, lưu trữ, tìm kiếm, giải quyết xung đột và học tập lặp lại. Dùng khi xây dựng hệ thống đại lý cần kho tri thức bền vững, không ngừng phát triển."
 license: MIT
 ---
 

@@ -2,6 +2,14 @@
 name: mcp-ssh-manager
 description: |
   当用户要求“运行ssh命令”、“在服务器上执行”、“ssh会话”、“上传文件”、“下载文件”、“ssh隧道”、“检查服务器状态”、“监控服务器”、“部署文件”、“备份服务器”或需要远程服务器管理时，应使用此技能。该技能强调会话重用、workdir 组织和可持续操作的内容持久性。
+description_en: >-
+  Use this skill when the user asks to "run an ssh command," "execute on a server," "ssh session," "upload a file," "download a file," "ssh tunnel," "check server status," "monitor a server," "deploy files," "back up a server," or needs remote server management. This skill emphasizes session reuse, workdir organization, and content persistence for sustainable operations.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تشغيل أمر ssh" أو "التنفيذ على الخادم" أو "جلسة ssh" أو "رفع ملف" أو "تنزيل ملف" أو "نفق ssh" أو "فحص حالة الخادم" أو "مراقبة الخادم" أو "نشر ملف" أو "نسخ احتياطي للخادم" أو يحتاج إلى إدارة خادم عن بُعد. تؤكد هذه المهارة على إعادة استخدام الجلسة وتنظيم workdir واستمرارية المحتوى للعمليات المستدامة.
+description_ms: >-
+  Apabila pengguna meminta "jalankan arahan ssh", "laksanakan pada pelayan", "sesi ssh", "muat naik fail", "muat turun fail", "terowong ssh", "semak status pelayan", "pantau pelayan", "gunakan fail", "sandarkan pelayan" atau memerlukan pengurusan pelayan jauh, gunakan kemahiran ini. Kemahiran ini menekankan penggunaan semula sesi, organisasi workdir dan ketekalan kandungan untuk operasi yang mampan.
+description_vi: >-
+  Khi người dùng yêu cầu "chạy lệnh ssh", "thực thi trên máy chủ", "phiên ssh", "tải tệp lên", "tải tệp xuống", "đường hầm ssh", "kiểm tra trạng thái máy chủ", "giám sát máy chủ", "triển khai tệp", "sao lưu máy chủ" hoặc cần quản lý máy chủ từ xa, hãy sử dụng kỹ năng này. Kỹ năng này nhấn mạnh việc tái sử dụng phiên, tổ chức workdir và tính bền vững của nội dung cho các thao tác lâu dài.
 version: 0.1.0
 metadata:
   clawdbot:

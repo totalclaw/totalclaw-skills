@@ -1,6 +1,10 @@
 ---
 name: "playwright-pro"
 description: "Production-grade Playwright testing toolkit. Use when the user mentions Playwright tests, end-to-end testing, browser automation, fixing flaky tests, test migration, CI/CD testing, or test suites. Generate tests, fix flaky failures, migrate from Cypress/Selenium, sync with TestRail, run on BrowserStack. 55 templates, 3 agents, smart reporting."
+description_zh: "生产级 Playwright 测试工具包。适用于用户提及 Playwright 测试、端到端测试、浏览器自动化、修复不稳定测试、测试迁移、CI/CD 测试或测试套件时。生成测试、修复不稳定失败、从 Cypress/Selenium 迁移、与 TestRail 同步、在 BrowserStack 上运行。55 个模板、3 个智能体、智能报告。"
+description_ar: "مجموعة أدوات اختبار Playwright بمستوى الإنتاج. استخدمها عندما يذكر المستخدم اختبارات Playwright أو الاختبار من طرف إلى طرف أو أتمتة المتصفح أو إصلاح الاختبارات المتقلبة أو ترحيل الاختبارات أو اختبار CI/CD أو مجموعات الاختبار. ولّد الاختبارات وأصلح الإخفاقات المتقلبة وترحّل من Cypress/Selenium وزامن TestRail وشغّل على BrowserStack. 55 قالبًا و3 وكلاء وتقارير ذكية."
+description_ms: "Kit alat ujian Playwright gred pengeluaran. Gunakan apabila pengguna menyebut ujian Playwright, ujian hujung-ke-hujung, automasi pelayar, membetulkan ujian tidak stabil, migrasi ujian, ujian CI/CD atau suite ujian. Jana ujian, betulkan kegagalan tidak stabil, migrasi daripada Cypress/Selenium, segerak dengan TestRail, jalankan pada BrowserStack. 55 templat, 3 ejen, pelaporan pintar."
+description_vi: "Bộ công cụ kiểm thử Playwright cấp production. Dùng khi người dùng nhắc đến kiểm thử Playwright, kiểm thử đầu-cuối, tự động hóa trình duyệt, sửa kiểm thử không ổn định, di chuyển kiểm thử, kiểm thử CI/CD hoặc bộ kiểm thử. Tạo kiểm thử, sửa lỗi không ổn định, di chuyển từ Cypress/Selenium, đồng bộ với TestRail, chạy trên BrowserStack. 55 mẫu, 3 tác nhân, báo cáo thông minh."
 ---
 
 # Playwright Pro

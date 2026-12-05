@@ -1,6 +1,10 @@
 ---
 name: glin-profanity
 description: 具有 leetspeak、Unicode 同形文字和 ML 驱动的检测功能的脏话检测和内容审核库。在过滤用户生成的内容、审核评论、检查文本是否有脏话、审查消息或在应用程序中构建内容审核时使用。支持 24 种语言。
+description_en: "A profanity detection and content moderation library with leetspeak, Unicode homographs, and ML-driven detection. Use when filtering user-generated content, moderating comments, checking text for profanity, moderating messages, or building content moderation into your application. Supports 24 languages."
+description_ar: "مكتبة للكشف عن الألفاظ النابية والإشراف على المحتوى باستخدام leetspeak ونماذج Unicode المتجانسة والكشف القائم على التعلم الآلي. يُستخدم عند تصفية المحتوى الذي أنشأه المستخدم، أو الإشراف على التعليقات، أو التحقق من النص بحثًا عن لغة نابية، أو الإشراف على الرسائل، أو إنشاء الإشراف على المحتوى في التطبيق الخاص بك. يدعم 24 لغة."
+description_ms: "Pustaka pengesanan kata kesat dan penyederhanaan kandungan dengan leetspeak, homograf Unicode dan pengesanan dipacu ML. Gunakan semasa menapis kandungan janaan pengguna, menyederhanakan ulasan, menyemak teks untuk kata kesat, menyemak mesej atau membina penyederhanaan kandungan dalam aplikasi. Menyokong 24 bahasa."
+description_vi: "Thư viện kiểm duyệt nội dung và phát hiện ngôn từ thô tục với leetspeak, ký tự đồng hình Unicode và phát hiện dựa trên ML. Dùng khi lọc nội dung do người dùng tạo, kiểm duyệt bình luận, kiểm tra văn bản có ngôn từ thô tục, rà soát tin nhắn hoặc xây dựng kiểm duyệt nội dung trong ứng dụng. Hỗ trợ 24 ngôn ngữ."
 
 ---
 

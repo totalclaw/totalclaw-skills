@@ -2,6 +2,10 @@
 name: roku-control
 description: |
   通过本地网络（ECP 协议）控制 Roku 设备。当用户想要控制 Roku TV 或流媒体设备、更改频道、启动应用程序（Netflix、YouTube、Hulu 等）、导航菜单、调整音量、播放/暂停内容、搜索节目或关闭电源时使用。通过 LAN 工作，无需身份验证。
+description_en: "Control Roku devices over the local network (ECP protocol). Use when the user wants to control a Roku TV or streaming device, change channels, launch apps (Netflix, YouTube, Hulu, etc.), navigate menus, adjust volume, play/pause content, search for shows, or power off. Works via LAN with no authentication required."
+description_ar: "تحكم في أجهزة Roku عبر الشبكة المحلية (بروتوكول ECP). استخدمه عندما يريد المستخدم التحكم في تلفاز Roku أو جهاز بث أو تغيير القناة أو تشغيل تطبيقات (Netflix وYouTube وHulu وغيرها) أو التنقل في القوائم أو ضبط الصوت أو تشغيل/إيقاف المحتوى أو البحث عن برامج أو إيقاف التشغيل. يعمل عبر LAN دون مصادقة."
+description_ms: "Kawal peranti Roku melalui rangkaian tempatan (protokol ECP). Gunakan apabila pengguna ingin mengawal Roku TV atau peranti penstriman, menukar saluran, melancarkan aplikasi (Netflix, YouTube, Hulu dsb.), menavigasi menu, melaraskan kelantangan, main/jeda kandungan, mencari rancangan atau mematikan kuasa. Berfungsi melalui LAN, tanpa pengesahan."
+description_vi: "Điều khiển thiết bị Roku qua mạng cục bộ (giao thức ECP). Dùng khi người dùng muốn điều khiển Roku TV hoặc thiết bị phát trực tuyến, đổi kênh, khởi chạy ứng dụng (Netflix, YouTube, Hulu, v.v.), điều hướng menu, điều chỉnh âm lượng, phát/tạm dừng nội dung, tìm chương trình hoặc tắt nguồn. Hoạt động qua LAN, không cần xác thực."
 
 ---
 

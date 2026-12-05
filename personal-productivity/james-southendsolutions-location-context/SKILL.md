@@ -1,6 +1,10 @@
 ---
 name: context
 description: 获取有关某个位置的全面背景信息，包括附近地点、区域描述和可选天气。当您需要了解某个位置周围的情况或提供位置感知建议时使用。
+description_en: "Get comprehensive background information about a location, including nearby places, area description, and optional weather. Use when you need to know what's going on around a location or provide location-aware recommendations."
+description_ar: "احصل على معلومات أساسية شاملة حول الموقع، بما في ذلك الأماكن القريبة ووصف المنطقة والطقس الاختياري. استخدمه عندما تحتاج إلى معرفة ما يجري حول موقع ما أو تقديم توصيات تتعلق بالموقع."
+description_ms: "Dapatkan maklumat latar belakang menyeluruh tentang sesuatu lokasi, termasuk tempat berdekatan, penerangan kawasan dan cuaca pilihan. Gunakan apabila anda perlu mengetahui keadaan di sekeliling lokasi atau memberikan cadangan sedar lokasi."
+description_vi: "Lấy thông tin ngữ cảnh toàn diện về một địa điểm, bao gồm các địa điểm lân cận, mô tả khu vực và thời tiết tùy chọn. Dùng khi bạn cần hiểu về môi trường xung quanh một địa điểm hoặc đưa ra gợi ý nhận biết vị trí."
 metadata: {"clawdbot":{"emoji":"📍","requires":{"env":["CAMINO_API_KEY"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

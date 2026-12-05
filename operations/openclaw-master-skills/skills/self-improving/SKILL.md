@@ -4,6 +4,10 @@ slug: self-improving
 version: 1.2.10
 homepage: https://clawic.com/skills/self-improving
 description: Self-reflection + Self-criticism + Self-learning + Self-organizing memory. Agent evaluates its own work, catches mistakes, and improves permanently. Use before starting work and after responding to the user.
+description_zh: "自我反思 + 自我批评 + 自我学习 + 自组织记忆。智能体评估自身工作、发现错误并永久改进。在开始工作前和回复用户后使用。"
+description_ar: "التأمل الذاتي + النقد الذاتي + التعلم الذاتي + الذاكرة ذاتية التنظيم. يقيّم الوكيل عمله بنفسه، ويكتشف الأخطاء، ويتحسن بشكل دائم. استخدمه قبل بدء العمل وبعد الرد على المستخدم."
+description_ms: "Refleksi kendiri + Kritikan kendiri + Pembelajaran kendiri + Memori penyusunan kendiri. Ejen menilai kerjanya sendiri, menangkap kesilapan dan menambah baik secara kekal. Gunakan sebelum memulakan kerja dan selepas membalas pengguna."
+description_vi: "Tự phản ánh + Tự phê bình + Tự học + Bộ nhớ tự tổ chức. Tác nhân đánh giá công việc của chính mình, phát hiện sai sót và cải thiện vĩnh viễn. Dùng trước khi bắt đầu công việc và sau khi phản hồi người dùng."
 changelog: "Sharper setup now lists relevant memory before non-trivial work, with a title that highlights proactive self-reflection."
 metadata: {"clawdbot":{"emoji":"🧠","requires":{"bins":[]},"os":["linux","darwin","win32"],"configPaths":["~/self-improving/"]}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: caesar-research
 description: 使用 Caesar API 进行深入研究 - 运行查询、通过聊天进行跟进、集思广益和管理集合。
+description_en: "Dive deeper with Caesar API - run queries, follow up via chat, brainstorm ideas and manage collections."
+description_ar: "تعمق أكثر مع Caesar API - قم بإجراء الاستعلامات والمتابعة عبر الدردشة وتبادل الأفكار وإدارة المجموعات."
+description_ms: "Jalankan penyelidikan mendalam menggunakan Caesar API - jalankan pertanyaan, susuli melalui sembang, sumbang saran dan urus koleksi."
+description_vi: "Sử dụng Caesar API để nghiên cứu chuyên sâu - chạy truy vấn, theo dõi qua trò chuyện, động não và quản lý bộ sưu tập."
 homepage: https://www.caesar.org/
 metadata: { "openclaw": { "emoji": "🔬", "requires": { "bins": ["caesar"], "env": ["CAESAR_API_KEY"] } } }
 ---

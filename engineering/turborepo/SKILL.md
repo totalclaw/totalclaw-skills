@@ -7,6 +7,14 @@ description: |
   当用户配置任务/工作流程/管道、创建包、设置时使用
   monorepo，在应用程序之间共享代码，运行更改/受影响的包，调试缓存，
   或者有 apps/packages 目录。
+description_en: >-
+  Turborepo monorepo build system guide. Triggers: turbo.json, task pipelines, dependentOn, caching, remote cache, "turbo" CLI, --filter, --affected, CI optimization, environment variables, internal packages, monorepo structure/best practices, and boundaries. Use when the user configures tasks/workflows/pipelines, creates packages, sets up a monorepo, shares code between apps, runs changed/affected packages, debugs caching, or has apps/packages directories.
+description_ar: >-
+  دليل نظام بناء Turborepo monorepo. التشغيل: turbo.json، خط أنابيب المهام، dependentOn، التخزين المؤقت، التخزين المؤقت البعيد، "turbo" CLI، --filter، --affected، تحسين CI، متغيرات البيئة، الحزم الداخلية، بنية المستودع الواحد/أفضل الممارسات والحدود. يُستخدم عندما يهيئ المستخدم المهام/سير العمل/خط الأنابيب، أو ينشئ حزمًا، أو يهيئ monorepo، أو يشارك الشيفرة بين التطبيقات، أو يشغّل الحزم المتغيرة/المتأثرة، أو يصحح التخزين المؤقت، أو لديه أدلة apps/packages.
+description_ms: >-
+  Panduan sistem binaan monorepo Turborepo. Pencetus: turbo.json, saluran tugas, dependentOn, cache, cache jauh, "turbo"CLI, --filter, --affected, pengoptimuman CI, pemboleh ubah persekitaran, pakej dalaman, struktur amalan terbaik repositori tunggal dan sempadan. Digunakan apabila pengguna mengkonfigurasi tugas/aliran kerja/saluran, mencipta pakej, menyediakan monorepo, berkongsi kod antara aplikasi, menjalankan pakej yang diubah/terjejas, menyahpepijat cache, atau mempunyai direktori apps/packages.
+description_vi: >-
+  Hướng dẫn hệ thống build monorepo Turborepo. Kích hoạt: turbo.json, pipeline tác vụ, dependentOn, bộ nhớ đệm, bộ nhớ đệm từ xa, "turbo"CLI, --filter, --affected, tối ưu CI, biến môi trường, gói nội bộ, cấu trúc/thực tiễn tốt nhất kho lưu trữ đơn và ranh giới. Dùng khi người dùng cấu hình tác vụ/quy trình/pipeline, tạo gói, thiết lập monorepo, chia sẻ mã giữa các ứng dụng, chạy các gói thay đổi/bị ảnh hưởng, gỡ lỗi bộ nhớ đệm, hoặc có thư mục apps/packages.
 metadata:
   version: 2.8.13-canary.8
 ---

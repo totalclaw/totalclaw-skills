@@ -1,6 +1,10 @@
 ---
 name: systematic-debugging
 description: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+description_zh: "在遇到任何缺陷、测试失败或意外行为时，在提出修复方案之前使用"
+description_ar: "يُستخدم عند مواجهة أي خطأ برمجي أو فشل اختبار أو سلوك غير متوقع، قبل اقتراح الإصلاحات"
+description_ms: "Gunakan apabila menemui sebarang pepijat, kegagalan ujian atau tingkah laku tidak dijangka, sebelum mencadangkan pembaikan"
+description_vi: "Dùng khi gặp bất kỳ lỗi, thất bại kiểm thử hoặc hành vi bất thường nào, trước khi đề xuất cách sửa"
 ---
 
 # Systematic Debugging

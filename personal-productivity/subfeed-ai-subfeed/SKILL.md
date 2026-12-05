@@ -1,6 +1,10 @@
 ---
 name: subfeed
 description: 一次提示即可为您的 OpenClaw 项目提供完整代理后端的 AI 实体。您的 IDE 代理将自行注册并开始构建。人类是可选的。
+description_en: "A single prompt provides your OpenClaw project with AI entities for a complete proxy backend. Your IDE agent will register itself and start building. Humans are optional."
+description_ar: "تزود مطالبة واحدة مشروع OpenClaw الخاص بك بكيانات الذكاء الاصطناعي لواجهة خلفية كاملة للوكيل. سيقوم وكيل IDE الخاص بك بتسجيل نفسه والبدء في البناء. البشر اختياريون."
+description_ms: "Entiti AI dengan backend proksi lengkap untuk projek OpenClaw anda dengan satu gesaan. Ejen IDE anda akan mendaftar sendiri dan mula membina. Manusia adalah pilihan."
+description_vi: "Thực thể AI cung cấp backend proxy hoàn chỉnh cho dự án OpenClaw của bạn chỉ với một gợi ý. Agent IDE của bạn sẽ tự đăng ký và bắt đầu xây dựng. Con người là tùy chọn."
 homepage: https://subfeed.app
 metadata:
   clawdbot:

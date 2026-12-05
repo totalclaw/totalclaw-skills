@@ -2,6 +2,14 @@
 name: "site-architecture"
 description: |
   当用户想要审核、重新设计或规划其网站结构、URL 层次结构、导航设计或内部链接策略时。当用户提及“网站架构”、“URL 结构”、“内部链接”、“网站导航”、“面包屑”、“主题集群”、“中心页面”、“孤立页面”、“筒仓结构”、“信息架构”或“网站重组”时使用。当有人遇到 SEO 问题且根本原因是结构性问题（不是内容或模式）时也可以使用。不适用于关于要写什么的内容策略决策（使用内容策略）或模式标记（使用模式标记）。
+description_en: >-
+  Use when the user wants to audit, redesign, or plan their website structure, URL hierarchy, navigation design, or internal linking strategy. Use when the user mentions "site architecture", "URL structure", "internal links", "site navigation", "breadcrumbs", "topic clusters", "hub pages", "orphan pages", "silo structure", "information architecture", or "website restructuring". Also use when someone has an SEO problem whose root cause is structural (not content or schema). Not for content strategy decisions about what to write (use content-strategy) or schema markup (use schema-markup).
+description_ar: >-
+  عندما يريد المستخدم تدقيق أو إعادة تصميم أو تخطيط بنية موقعه أو تسلسل URL أو تصميم التنقل أو استراتيجية الربط الداخلي. تُستخدم عندما يذكر المستخدم "بنية الموقع" أو "بنية URL" أو "الربط الداخلي" أو "تنقل الموقع" أو "مسار التنقل" أو "مجموعات الموضوعات" أو "الصفحات المحورية" أو "الصفحات المعزولة" أو "بنية الصوامع" أو "هندسة المعلومات" أو "إعادة تنظيم الموقع". تُستخدم أيضًا عندما يواجه أحدهم مشكلة SEO سببها الجذر بنيوي (وليس المحتوى أو المخطط). لا تنطبق على قرارات استراتيجية المحتوى حول ما يجب كتابته (استخدم استراتيجية المحتوى) أو علامات المخطط (استخدم علامات المخطط).
+description_ms: >-
+  Apabila pengguna ingin menyemak, mereka semula atau merancang struktur laman web mereka, hierarki URL, reka bentuk navigasi atau strategi pautan dalaman. Gunakan apabila pengguna menyebut "arkitektur laman web", "struktur URL", "pautan dalaman", "navigasi laman web", "breadcrumb", "topik Kluster", "halaman hab", "halaman terpencil", "struktur silo", "arkitektur maklumat" atau "penstrukturan semula laman web". Juga boleh digunakan apabila seseorang menghadapi masalah SEO dan punca asasnya adalah struktur (bukan kandungan atau skema). Tidak sesuai untuk keputusan strategi kandungan tentang apa yang perlu ditulis (gunakan strategi kandungan) atau penanda skema (gunakan penanda skema).
+description_vi: >-
+  Khi người dùng muốn xem xét, thiết kế lại hoặc lập kế hoạch cấu trúc trang web, phân cấp URL, thiết kế điều hướng hoặc chiến lược liên kết nội bộ của họ. Sử dụng khi người dùng đề cập đến "kiến trúc trang web", "cấu trúc URL", "liên kết nội bộ", "điều hướng trang web", "breadcrumb", "Cụm chủ đề", "trang trung tâm", "trang mồ côi", "cấu trúc silo", "kiến trúc thông tin" hoặc "tái cấu trúc trang web". Cũng có thể dùng khi ai đó gặp vấn đề SEO mà nguyên nhân gốc là vấn đề cấu trúc (không phải nội dung hay schema). Không áp dụng cho quyết định chiến lược nội dung về việc viết gì (dùng chiến lược nội dung) hoặc schema markup (dùng schema markup).
 license: MIT
 metadata:
   version: 1.0.0

@@ -1,6 +1,10 @@
 ---
 name: claude-watchdog
 description: 通过丰富的 Telegram 警报监控 Claude API 的中断和延迟峰值。状态监控、延迟探测和自动恢复通知。
+description_en: "Monitor Claude API for interrupts and latency spikes with rich Telegram alerts. Status monitoring, latency detection and automatic recovery notifications."
+description_ar: "قم بمراقبة Claude API للمقاطعات وارتفاع زمن الاستجابة باستخدام تنبيهات Telegram الغنية. مراقبة الحالة واكتشاف زمن الوصول وإشعارات الاسترداد التلقائي."
+description_ms: "Pantau gangguan dan lonjakan kependaman Claude API melalui amaran Telegram yang kaya. Pemantauan status, siasatan kependaman dan pemberitahuan pemulihan automatik."
+description_vi: "Giám sát sự cố và đỉnh độ trễ của Claude API bằng cảnh báo Telegram phong phú. Giám sát trạng thái, thăm dò độ trễ và thông báo khôi phục tự động."
 homepage: https://github.com/gisk0/claude-watchdog
 metadata:
   openclaw:

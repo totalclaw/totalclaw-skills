@@ -1,6 +1,10 @@
 ---
 name: surrealdb-memory
 description: 一个全面的知识图谱存储系统，具有语义搜索、情景记忆、工作记忆、自动上下文注入和每个代理隔离。
+description_en: "A comprehensive knowledge graph storage system with semantic search, situation Memory, job Memory, automatic context injection and per-agent isolation."
+description_ar: "نظام شامل لتخزين الرسم البياني المعرفي مع البحث الدلالي، والذاكرة العرضية، والذاكرة العاملة، وإدخال السياق تلقائيًا والعزل لكل وكيل."
+description_ms: "Sistem storan graf pengetahuan menyeluruh dengan carian semantik, memori episodik, memori kerja, suntikan konteks automatik dan pengasingan setiap ejen."
+description_vi: "Một hệ thống lưu trữ đồ thị tri thức toàn diện, với tìm kiếm ngữ nghĩa, tình huống Bộ nhớ, công việc Bộ nhớ, tự động chèn ngữ cảnh và cách ly theo từng tác nhân."
 version: 2.2.2
 metadata:
   openclaw:

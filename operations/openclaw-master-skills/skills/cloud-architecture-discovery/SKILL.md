@@ -1,6 +1,10 @@
 ---
 name: cloud-architecture-discovery
 description: Discover and map your cloud architecture automatically. View architecture directories, topology, and resource relationships via Tencent Cloud Smart Advisor API.
+description_zh: "自动发现并绘制你的云架构。通过腾讯云智能顾问 API 查看架构目录、拓扑和资源关系。"
+description_ar: "اكتشف بنية سحابتك وارسم خريطتها تلقائيًا. اعرض أدلة البنية والطوبولوجيا وعلاقات الموارد عبر Tencent Cloud Smart Advisor API."
+description_ms: "Temui dan petakan seni bina awan anda secara automatik. Lihat direktori seni bina, topologi dan hubungan sumber melalui API Tencent Cloud Smart Advisor."
+description_vi: "Tự động khám phá và lập bản đồ kiến trúc đám mây của bạn. Xem thư mục kiến trúc, cấu trúc liên kết và quan hệ tài nguyên qua API Tencent Cloud Smart Advisor."
 metadata: {"openclaw": {"emoji": "☁️", "requires": {"bins": ["python3"], "env": ["TENCENTCLOUD_SECRET_ID", "TENCENTCLOUD_SECRET_KEY"]}, "permissions": ["network:https://*.tencentcloudapi.com", "network:https://cloud.tencent.com", "fs:~/.tencent-cloudq/"], "security": {"iam_operations": ["cam:GetRole", "cam:CreateRole", "cam:AttachRolePolicy", "cam:DeleteRole", "cam:DescribeRoleList", "sts:AssumeRole", "sts:GetCallerIdentity", "advisor:CreateAdvisorAuthorization"], "iam_note": "角色创建/删除为独立步骤，需用户明确同意后执行：create_role.py 创建角色，cleanup.py --cloud 删除角色；check_env.py 仅做只读检测；CreateAdvisorAuthorization 开通智能顾问需用户明确同意", "data_handling": "临时凭证仅在内存中使用，不持久化存储；配置文件仅保存角色 ARN，不保存密钥"}}}
 ---
 

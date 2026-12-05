@@ -1,6 +1,13 @@
 ---
 name: engram
 description: Sistema de memoria persistente para agentes IA. Usa mem_save después de bugfixes, decisiones, descubrimientos, cambios de config. Usa mem_search cuando el usuario menciona "remember"/"recordar" o al empezar trabajo que se solapa con sesiones previas. Usa mem_session_summary antes de terminar sesiones para preservar contexto.
+description_zh: "面向 AI 代理的持久记忆系统。在修复 bug、做出决策、发现新情况、更改配置后使用 mem_save。当用户提到“remember”/“recordar”或开始与之前会话重叠的工作时使用 mem_search。在结束会话前使用 mem_session_summary 以保留上下文。"
+description_ar: >-
+  نظام ذاكرة دائم لوكلاء الذكاء الاصطناعي. استخدم mem_save بعد إصلاح الأخطاء والقرارات والاكتشافات وتغييرات الإعدادات. استخدم mem_search عندما يذكر المستخدم "remember"/"recordar" أو عند بدء عمل يتداخل مع جلسات سابقة. استخدم mem_session_summary قبل إنهاء الجلسات للحفاظ على السياق.
+description_ms: >-
+  Sistem memori berterusan untuk ejen AI. Gunakan mem_save selepas pembaikan pepijat, keputusan, penemuan, perubahan konfigurasi. Gunakan mem_search apabila pengguna menyebut "remember"/"recordar" atau semasa memulakan kerja yang bertindih dengan sesi sebelumnya. Gunakan mem_session_summary sebelum menamatkan sesi untuk mengekalkan konteks.
+description_vi: >-
+  Hệ thống bộ nhớ liên tục cho các tác nhân AI. Dùng mem_save sau khi sửa lỗi, ra quyết định, phát hiện điều mới, thay đổi cấu hình. Dùng mem_search khi người dùng nhắc đến "remember"/"recordar" hoặc khi bắt đầu công việc trùng với các phiên trước. Dùng mem_session_summary trước khi kết thúc phiên để bảo toàn ngữ cảnh.
 homepage: https://github.com/Gentleman-Programming/engram
 metadata:
   openclaw:

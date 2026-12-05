@@ -1,6 +1,10 @@
 ---
 name: morning-email-rollup
 description: 每日早上 8 点汇总重要电子邮件和日历事件，并提供人工智能生成的摘要
+description_en: "Daily 8 a.m. summary of important email and calendar events with an AI-generated summary"
+description_ar: "ملخص يومي في الساعة 8 صباحًا لأحداث البريد الإلكتروني والتقويم المهمة مع ملخص تم إنشاؤه بواسطة الذكاء الاصطناعي"
+description_ms: "Setiap pagi jam 8, ringkaskan e-mel penting dan acara kalendar, serta sediakan ringkasan yang dijana oleh AI"
+description_vi: "Tổng hợp email quan trọng và sự kiện lịch vào 8 giờ sáng hàng ngày, đồng thời cung cấp bản tóm tắt do AI tạo."
 metadata: {"clawdbot":{"emoji":"📧","requires":{"bins":["gog","gemini","jq","date"]}}}
 ---
 

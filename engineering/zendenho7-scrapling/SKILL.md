@@ -1,6 +1,10 @@
 ---
 name: scrapling
 description: 具有反机器人绕过和蜘蛛爬行功能的自适应网络抓取框架。
+description_en: "Adaptive web scraping framework with anti-bot bypass and spider crawling capabilities."
+description_ar: "إطار عمل متكيف لاستخلاص الويب مزود بإمكانيات تجاوز برامج مكافحة الروبوتات والزحف العنكبوتي."
+description_ms: "Rangka kerja pengikisan web adaptif dengan pemintasan anti-bot dan perayapan labah-labah."
+description_vi: "Khung thu thập web thích ứng với vượt qua bot và thu thập nhện."
 version: "1.0.8"
 metadata:
   {"openclaw":{"emoji":"🕷️","requires":{"bins":["python3"]}, "tags":["web-scraping", "crawling", "research", "automation"]}}

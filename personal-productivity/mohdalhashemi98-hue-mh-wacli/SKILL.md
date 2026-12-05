@@ -1,6 +1,10 @@
 ---
 name: wacli
 description: 通过 wacli CLI 向其他人发送 WhatsApp 消息或搜索/同步 WhatsApp 历史记录（不适用于普通用户聊天）。
+description_en: "Send WhatsApp messages to others via wacli CLI or search/sync WhatsApp history (not available for regular user chat)."
+description_ar: "أرسل رسائل WhatsApp إلى الآخرين عبر wacli CLI أو سجل البحث/المزامنة WhatsApp (غير متاح للدردشة العادية للمستخدم)."
+description_ms: "Hantar mesej WhatsApp kepada orang lain atau cari/segerakkan sejarah WhatsApp melalui wacli CLI (tidak terpakai untuk sembang pengguna biasa)."
+description_vi: "Gửi tin nhắn WhatsApp cho người khác hoặc tìm kiếm/đồng bộ lịch sử WhatsApp qua wacli CLI (không áp dụng cho trò chuyện người dùng thông thường)."
 homepage: https://wacli.sh
 metadata:
   {

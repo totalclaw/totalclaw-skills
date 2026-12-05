@@ -2,6 +2,10 @@
 name: skill-vetter
 version: 1.0.0
 description: Security vetting protocol before installing any AI agent skill. Red flag detection for credential theft, obfuscated code, exfiltration. Risk classification LOW/MEDIUM/HIGH/EXTREME. Produces structured vetting reports. Never install untrusted skills without running this first.
+description_zh: "在安装任何 AI 代理技能之前进行安全审查协议。检测凭据窃取、混淆代码、数据外泄等危险信号。风险分类为 LOW/MEDIUM/HIGH/EXTREME。生成结构化审查报告。未经此流程，切勿安装不受信任的技能。"
+description_ar: "بروتوكول فحص أمني قبل تثبيت أي مهارة لوكيل ذكاء اصطناعي. كشف العلامات الحمراء لسرقة بيانات الاعتماد، والشفرة المبهمة، وتسريب البيانات. تصنيف المخاطر: منخفض/متوسط/مرتفع/بالغ. يُنتج تقارير فحص منظمة. لا تثبّت أي مهارات غير موثوقة دون تشغيل هذا أولاً."
+description_ms: "Protokol saringan keselamatan sebelum memasang mana-mana kemahiran ejen AI. Pengesanan tanda bahaya untuk kecurian kelayakan, kod terobfuskasi, eksfiltrasi. Klasifikasi risiko RENDAH/SEDERHANA/TINGGI/TERLAMPAU TINGGI. Menghasilkan laporan saringan berstruktur. Jangan sekali-kali memasang kemahiran yang tidak dipercayai tanpa menjalankan ini terlebih dahulu."
+description_vi: "Giao thức thẩm định bảo mật trước khi cài đặt bất kỳ kỹ năng AI Agent nào. Phát hiện dấu hiệu đánh cắp thông tin xác thực, mã bị làm rối, rò rỉ dữ liệu. Phân loại rủi ro THẤP/TRUNG BÌNH/CAO/CỰC CAO. Tạo báo cáo thẩm định có cấu trúc. Không bao giờ cài kỹ năng không tin cậy mà không chạy công cụ này trước."
 homepage: https://clawhub.com
 changelog: Initial release - Source checking, code review checklist, red flag detection, permission analysis, risk classification, vetting report template
 metadata:

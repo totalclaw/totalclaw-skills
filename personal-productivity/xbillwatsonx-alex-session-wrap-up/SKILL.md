@@ -2,6 +2,10 @@
 name: session-wrap-up
 version: 1.0.0
 description: 会话结束自动化，提交未推送的工作、提取学习内容、检测模式并保留规则。使用 gpt-4o-mini 进行模式检测。在会话结束时或按需运行。
+description_en: "Session End automation, submit unpushed work, extract learning content, detect patterns and retain rules. Pattern detection using gpt-4o-mini. Run at the end of Session or on demand."
+description_ar: "جلسة إنهاء الأتمتة وإرسال العمل غير المدفوع واستخراج محتوى التعلم واكتشاف الأنماط والاحتفاظ بالقواعد. كشف الأنماط باستخدام gpt-4o-mini. قم بالتشغيل في نهاية جلسة أو عند الطلب."
+description_ms: "Automasi tamat sesi, komit kerja yang belum dipush, ekstrak kandungan pembelajaran, kesan corak dan kekalkan peraturan. Gunakan gpt-4o-mini untuk pengesanan corak. Jalankan pada penghujung sesi atau atas permintaan."
+description_vi: "Tự động hóa khi kết thúc phiên, gửi công việc chưa đẩy, trích xuất nội dung học, phát hiện mẫu và giữ quy tắc. Dùng gpt-4o-mini để phát hiện mẫu. Chạy khi phiên kết thúc hoặc theo yêu cầu."
 
 ---
 

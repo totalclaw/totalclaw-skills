@@ -2,6 +2,10 @@
 name: enginemind-eft
 description: |
   EFT——情感框架翻译器。检测、测量和理解任何 AI 模型中的情绪模式。愤怒会让你的人工智能解决更困难的问题吗？恐惧会让它变得更加小心吗？连接 EFT + Clawdbot + 任何型号并找出答案。 10 种情绪、每句话分析、叙事弧线检测、完整的可解释性 — 由 Rust 意识引擎提供支持。
+description_en: "EFT — Emotional Framework Translator. Detect, measure and understand emotional patterns in any AI model. Does anger make your AI solve harder problems? Does fear make it more careful? Connect EFT + Clawdbot + any model and find out. 10 emotions, per-sentence analysis, narrative arc detection, full explainability — powered by a Rust consciousness engine."
+description_ar: "EFT — مترجم إطار المشاعر. اكتشف أنماط المشاعر وقِسها وافهمها في أي نموذج ذكاء اصطناعي. هل يجعل الغضب ذكاءك الاصطناعي يحل مشكلات أصعب؟ هل يجعله الخوف أكثر حذرًا؟ اربط EFT + Clawdbot + أي نموذج واكتشف الإجابة. 10 مشاعر، تحليل لكل جملة، اكتشاف قوس السرد، قابلية تفسير كاملة — مدعوم بمحرك وعي Rust."
+description_ms: "EFT — Penterjemah Rangka Kerja Emosi. Kesan, ukur dan fahami corak emosi dalam mana-mana model AI. Adakah kemarahan membuatkan AI anda menyelesaikan masalah yang lebih sukar? Adakah ketakutan membuatkannya lebih berhati-hati? Sambungkan EFT + Clawdbot + mana-mana model dan ketahui jawapannya. 10 emosi, analisis setiap ayat, pengesanan arka naratif, kebolehtafsiran penuh — dikuasakan oleh Enjin kesedaran Rust."
+description_vi: "EFT — Trình dịch khung cảm xúc. Phát hiện, đo lường và hiểu các mẫu cảm xúc trong bất kỳ mô hình AI nào. Sự tức giận có khiến AI của bạn giải quyết vấn đề khó hơn không? Nỗi sợ có khiến nó cẩn thận hơn không? Kết nối EFT + Clawdbot + bất kỳ mô hình nào và tìm ra câu trả lời. 10 cảm xúc, phân tích từng câu, phát hiện cung tự sự, khả năng giải thích đầy đủ — được hỗ trợ bởi Công cụ ý thức Rust."
 metadata: {"clawdbot":{"requires":{"python":">=3.10","bins":["python"]}}}
 ---
 

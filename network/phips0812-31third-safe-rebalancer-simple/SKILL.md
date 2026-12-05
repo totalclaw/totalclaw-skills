@@ -1,6 +1,10 @@
 ---
 name: 31third-safe-rebalancer-simple
 description: 使用链上 31Third 策略的一步式安全再平衡器。
+description_en: "One-step secure rebalancer using on-chain 31Third strategy."
+description_ar: "أداة إعادة توازن آمنة بخطوة واحدة باستخدام استراتيجية 31 الثالثة على السلسلة."
+description_ms: "Penyusun semula imbangan selamat satu langkah menggunakan strategi 31Third on-chain."
+description_vi: "Trình tái cân bằng an toàn một bước dùng chiến lược 31Third trên chuỗi."
 homepage: https://31third.com
 ---
 

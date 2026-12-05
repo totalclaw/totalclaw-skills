@@ -1,6 +1,10 @@
 ---
 name: nft-tracker
 description: 跟踪 NFT 收藏价格、底价和销售数据。支持以太坊集合，包括 BAYC、MAYC、CryptoPunks 等。
+description_en: "Track NFT collection prices, reserve prices, and sales data. Supports Ethereum collections including BAYC, MAYC, CryptoPunks, and more."
+description_ar: "تتبع أسعار جمع NFT والأسعار الاحتياطية وبيانات المبيعات. يدعم مجموعات Ethereum بما في ذلك BAYC وMAYC وCryptoPunks والمزيد."
+description_ms: "Jejak harga koleksi NFT, harga lantai dan data jualan. Menyokong koleksi Ethereum termasuk BAYC, MAYC, CryptoPunks dan lain-lain."
+description_vi: "Theo dõi giá bộ sưu tập NFT, giá sàn và dữ liệu bán hàng. Hỗ trợ các bộ sưu tập Ethereum gồm BAYC, MAYC, CryptoPunks, v.v."
 homepage: https://docs.opensea.io/reference/api-overview
 metadata:
   {

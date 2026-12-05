@@ -2,6 +2,10 @@
 name: ai-tools-github-radar
 description: |
   提炼围绕 AI 原生工具/应用程序及其 GitHub 基地的信号：快速增长、大肆宣传、资金充足的项目以及具有快速崛起的明星或热门状态的回购协议。当用户要求关注 AI 工具、新兴应用程序或仓库移动时使用，这些工​​​​具可以有意义地重塑工作流程或标准。
+description_en: "Distill signals around AI-native tools/apps and their GitHub bases: fast-growing, hyped, well-funded projects, and repos with fast-rising stars or trending status. Use when the user asks to watch AI tools, emerging apps, or repo movements that could meaningfully reshape workflows or standards."
+description_ar: "استخلاص الإشارات حول الأدوات/التطبيقات الأصلية للذكاء الاصطناعي وقواعد GitHub الخاصة بها: المشاريع سريعة النمو والمبالغ في الترويج لها والممولة جيداً والمستودعات ذات النجوم الصاعدة بسرعة أو الحالة الرائجة. يُستخدم عندما يطلب المستخدم متابعة أدوات الذكاء الاصطناعي أو التطبيقات الناشئة أو تحركات المستودعات التي يمكن أن تعيد تشكيل سير العمل أو المعايير بشكل جوهري."
+description_ms: "Perhalus isyarat sekitar alat/aplikasi AI asli dan GitHub asasnya: projek yang berkembang pesat, digembar-gemburkan, dibiayai dengan baik serta repo dengan bintang yang meningkat pantas atau status hangat. Gunakan apabila pengguna meminta untuk memantau alat AI, aplikasi baharu atau pergerakan repo yang boleh membentuk semula Aliran Kerja atau standard secara bermakna."
+description_vi: "Tinh lọc các tín hiệu xoay quanh công cụ/ứng dụng AI nguyên bản và GitHub cơ sở của chúng: các dự án tăng trưởng nhanh, được quảng bá rầm rộ, được tài trợ mạnh và các giao thức mua lại có ngôi sao đang lên nhanh hoặc trạng thái hot. Sử dụng khi người dùng yêu cầu theo dõi công cụ AI, ứng dụng mới nổi hoặc biến động kho lưu trữ, những công cụ này có thể định hình lại một cách có ý nghĩa Quy trình trình hoặc tiêu chuẩn."
 
 ---
 

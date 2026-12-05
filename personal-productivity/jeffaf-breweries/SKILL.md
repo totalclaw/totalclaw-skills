@@ -2,6 +2,10 @@
 name: breweries
 version: 1.0.0
 description: CLI 让 AI 代理为人类寻找啤酒厂。使用开放啤酒厂数据库。无需授权。
+description_en: "CLI Let an AI agent find breweries for humans. Use the Open Brewery Database. No authorization required."
+description_ar: "CLI اسمح لأحد عملاء الذكاء الاصطناعي بالعثور على مصانع الجعة للبشر. استخدم قاعدة بيانات الجعة المفتوحة. لا يوجد إذن مطلوب."
+description_ms: "CLI membolehkan ejen AI mencari kilang bir untuk manusia. Menggunakan pangkalan data kilang bir terbuka. Tiada kebenaran diperlukan."
+description_vi: "CLI cho AI agent tìm nhà máy bia cho con người. Sử dụng cơ sở dữ liệu nhà máy bia mở. Không cần ủy quyền."
 homepage: https://www.openbrewerydb.org
 metadata:
   openclaw:

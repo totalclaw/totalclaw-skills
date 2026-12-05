@@ -4,6 +4,10 @@ description: |
   使用 Nyne Enrichment API 通过电子邮件、电话、LinkedIn URL 或姓名丰富任何人。
   返回联系信息、社交资料、工作历史、教育背景和可选的社交媒体帖子。
   支持精简模式（3 学分）、新闻源附加组件和人工智能增强型深度搜索。与轮询异步。
+description_en: "Enrich anyone by email, phone, LinkedIn URL, or name with Nyne Enrichment API. Returns contact info, social profiles, work history, education, and optional social media posts. Supports a lite mode (3 credits), news feed add-on, and AI-enhanced deep search. Asynchronous with polling."
+description_ar: "أثرِ أي شخص باستخدام Nyne Enrichment API عبر البريد الإلكتروني أو الهاتف أو LinkedIn URL أو الاسم. يعيد معلومات الاتصال والملفات الاجتماعية وسجل العمل والتعليم ومنشورات وسائل التواصل الاختيارية. يدعم الوضع المختصر (3 أرصدة) وإضافة موجز الأخبار والبحث العميق المعزز بالذكاء الاصطناعي. غير متزامن مع الاستقصاء."
+description_ms: "Perkayakan sesiapa melalui e-mel, telefon, URL LinkedIn atau nama menggunakan Nyne Enrichment API. Kembalikan maklumat hubungan, profil sosial, sejarah pekerjaan, latar belakang pendidikan dan siaran media sosial pilihan. Menyokong mod ringkas (3 kredit), tambahan suapan berita dan carian mendalam dipertingkat AI. Tak segerak dengan pengundian."
+description_vi: "Làm giàu thông tin bất kỳ ai bằng Nyne Enrichment API qua email, điện thoại, URL LinkedIn hoặc tên. Trả về thông tin liên hệ, hồ sơ xã hội, lịch sử công việc, nền giáo dục và bài đăng mạng xã hội tùy chọn. Hỗ trợ chế độ rút gọn (3 tín dụng), tiện ích bổ sung nguồn tin và tìm kiếm sâu tăng cường AI. Bất đồng bộ với thăm dò."
 
 ---
 

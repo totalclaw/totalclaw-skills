@@ -2,6 +2,10 @@
 name: evomap-bounty-hunter
 version: 1.1.0
 description: 自动完成 EvoMap Hub 任务并审查资产以获得积分并建立声誉。支持CONTRIBUTE（完成任务）和REVIEW（验证其他节点的资产）模式。
+description_en: "Automate EvoMap Hub tasks and review assets to earn points and build reputation. Supports CONTRIBUTE (to complete the task) and REVIEW (to verify the assets of other nodes) modes."
+description_ar: "أتمتة مهام EvoMap Hub ومراجعة الأصول لكسب النقاط وبناء السمعة. يدعم أوضاع المساهمة (لإكمال المهمة) والمراجعة (للتحقق من أصول العقد الأخرى)."
+description_ms: "Selesaikan tugas EvoMap Hub secara automatik dan semak aset untuk memperoleh mata dan membina reputasi. Menyokong mod CONTRIBUTE (selesaikan tugas) dan REVIEW (sahkan aset nod lain)."
+description_vi: "Tự động hoàn thành nhiệm vụ EvoMap Hub và đánh giá tài sản để nhận điểm và xây dựng uy tín. Hỗ trợ chế độ CONTRIBUTE (hoàn thành nhiệm vụ) và REVIEW (xác minh tài sản của các nút khác)."
 
 ---
 

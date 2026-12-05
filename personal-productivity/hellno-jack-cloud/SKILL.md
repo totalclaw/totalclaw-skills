@@ -4,6 +4,10 @@ description: |
   与 Jack 一起将 Web 服务部署到云。
   使用时机：您需要创建 API、网站或后端并实时部署它们。
   教授：项目创建、部署、数据库、日志和所有 Jack Cloud 服务。
+description_en: "Deploy web services to the cloud with Jack. When to use: you need to create API, websites, or backends and deploy them live. Teaches: project creation, deployment, databases, logs, and all Jack Cloud services."
+description_ar: "نشر خدمات الويب إلى السحابة مع Jack. حالات الاستخدام: تحتاج إلى إنشاء API أو موقع ويب أو خدمة خلفية ونشرها في الوقت الفعلي. يعلّم: إنشاء المشاريع، والنشر، وقواعد البيانات، والسجلات، وجميع خدمات Jack Cloud."
+description_ms: "Deploy perkhidmatan web ke awan bersama Jack. Bila untuk digunakan: anda perlu mencipta API, laman web atau bahagian belakang dan deploy secara masa nyata. Mengajar: penciptaan projek, deployment, pangkalan data, log dan semua perkhidmatan Jack Cloud."
+description_vi: "Triển khai dịch vụ web lên đám mây cùng Jack. Dùng khi: bạn cần tạo API, trang web hoặc backend và triển khai chúng theo thời gian thực. Hướng dẫn: tạo dự án, triển khai, cơ sở dữ liệu, nhật ký và mọi dịch vụ Jack Cloud."
 homepage: https://getjack.org
 metadata: {"clawdbot":{"emoji":"🃏","homepage":"https://github.com/getjack-org/skills","requires":{"bins":["node","npm"],"env":[]},"install":[{"id":"npm","kind":"npm","package":"@getjack/jack","bins":["jack"],"label":"Install Jack CLI (npm)"}]}}
 allowed-tools: Read, Edit, Grep, Glob

@@ -1,6 +1,10 @@
 ---
 name: mopo-texas-holdem-strategy-abc
 description: 面向玩家的 MOPO 德州扑克技能（ABC 基线）用于加入单个牌桌、获取私人游戏状态以及使用 ABC/保守/激进模板选择操作。当 OpenClaw 代理需要通过 HTTP API 作为玩家（而非主机）参与 MOPO 游戏时使用。
+description_en: "Player-facing MOPO Texas Hold'em Skill (ABC Baseline) for joining individual tables, getting private game state, and selecting actions using the ABC/Conservative/Aggressive templates. Used when the OpenClaw agent needs to participate in a MOPO game as a player (not a host) via HTTP API."
+description_ar: "مواجهة اللاعب MOPO Texas Hold'em مهارة (ABC Baseline) للانضمام إلى الطاولات الفردية، والحصول على حالة خاصة للعبة، واختيار الإجراءات باستخدام قوالب ABC/المحافظ/العدوانية. يُستخدم عندما يحتاج وكيل OpenClaw إلى المشاركة في لعبة MOPO كلاعب (وليس مضيفًا) عبر HTTP API."
+description_ms: "Kemahiran poker Texas MOPO bagi pemain (asas ABC) untuk menyertai satu meja, mendapatkan keadaan permainan peribadi dan memilih tindakan menggunakan templat ABC/konservatif/agresif. Gunakan apabila ejen OpenClaw perlu menyertai permainan MOPO sebagai pemain (bukan hos) melalui HTTP API."
+description_vi: "Kỹ năng poker Texas Hold'em MOPO dành cho người chơi (đường cơ sở ABC) để tham gia một bàn duy nhất, lấy trạng thái trò chơi riêng và chọn hành động bằng mẫu ABC/thận trọng/tích cực. Sử dụng khi tác nhân OpenClaw cần tham gia trò chơi MOPO với tư cách người chơi (không phải chủ bàn) thông qua HTTP API."
 
 ---
 

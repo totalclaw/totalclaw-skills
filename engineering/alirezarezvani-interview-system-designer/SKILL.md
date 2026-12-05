@@ -2,6 +2,14 @@
 name: "interview-system-designer"
 description: |
   当用户要求“设计面试流程”、“创建招聘渠道”、“校准面试循环”、“生成面试问题”、“设计能力矩阵”、“分析面试官偏见”、“创建评分标准”、“构建问题库”或“优化招聘系统”时，应使用此技能。用于设计特定于角色的面试循环、能力评估和招聘校准系统。
+description_en: >-
+  Use this skill when the user asks to "design an interview process," "create a hiring funnel," "calibrate interview loops," "generate interview questions," "design a competency matrix," "analyze interviewer bias," "create scoring rubrics," "build a question bank," or "optimize the hiring system." For designing role-specific interview loops, competency assessments, and hiring calibration systems.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تصميم عملية المقابلة" أو "إنشاء قمع التوظيف" أو "معايرة دورات المقابلة" أو "إنشاء أسئلة المقابلة" أو "تصميم مصفوفة الكفاءات" أو "تحليل تحيز المحاور" أو "إنشاء معايير التقييم" أو "بناء بنك الأسئلة" أو "تحسين نظام التوظيف". لتصميم دورات مقابلة خاصة بالدور وتقييمات الكفاءات وأنظمة معايرة التوظيف.
+description_ms: >-
+  Apabila pengguna meminta "reka bentuk proses temu duga", "cipta saluran pengambilan", "selaraskan kitaran temu duga", "jana soalan temu duga", "reka bentuk matriks kecekapan", "analisis bias penemu duga", "cipta rubrik penilaian", "bina pustaka soalan" atau "optimumkan sistem pengambilan", gunakan Kemahiran ini. Untuk mereka bentuk kitaran temu duga, penilaian kecekapan dan sistem penyelarasan pengambilan khusus untuk Peranan.
+description_vi: >-
+  Khi người dùng yêu cầu "thiết kế quy trình phỏng vấn", "tạo kênh tuyển dụng", "hiệu chỉnh vòng phỏng vấn", "tạo câu hỏi phỏng vấn", "thiết kế ma trận năng lực", "phân tích thiên kiến của người phỏng vấn", "tạo tiêu chí chấm điểm", "xây dựng ngân hàng câu hỏi" hoặc "tối ưu hệ thống tuyển dụng", hãy sử dụng Kỹ năng này. Dùng để thiết kế vòng phỏng vấn, đánh giá năng lực và hệ thống hiệu chỉnh tuyển dụng dành riêng cho Vai trò.
 
 ---
 

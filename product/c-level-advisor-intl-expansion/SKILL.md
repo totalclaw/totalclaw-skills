@@ -1,6 +1,10 @@
 ---
 name: "intl-expansion"
 description: 国际市场拓展战略。市场选择、进入模式、本地化、监管合规性以及按地区进入市场。在扩展到新国家、评估国际市场、规划本地化或建立区域团队时使用。
+description_en: "International market expansion strategy. Market selection, entry modes, localization, regulatory compliance and market entry by region. Use when expanding into new countries, assessing international markets, planning localization, or building regional teams."
+description_ar: "استراتيجية التوسع في السوق الدولية. اختيار السوق، وطرق الدخول، والتوطين، والامتثال التنظيمي، ودخول السوق حسب المنطقة. يُستخدم عند التوسع في بلدان جديدة، أو تقييم الأسواق الدولية، أو التخطيط للتوطين، أو بناء فرق إقليمية."
+description_ms: "Strategi pengembangan pasaran antarabangsa. Pemilihan pasaran, mod kemasukan, penyetempatan, pematuhan kawal selia dan kemasukan pasaran mengikut wilayah. Gunakan semasa mengembangkan ke negara baharu, menilai pasaran antarabangsa, merancang penyetempatan atau membina pasukan serantau."
+description_vi: "Chiến lược mở rộng thị trường quốc tế. Lựa chọn thị trường, phương thức thâm nhập, bản địa hóa, tuân thủ quy định và thâm nhập thị trường theo khu vực. Sử dụng khi mở rộng sang quốc gia mới, đánh giá thị trường quốc tế, lập kế hoạch bản địa hóa hoặc xây dựng đội ngũ khu vực."
 license: MIT
 metadata:
   version: 1.0.0

@@ -2,6 +2,11 @@
 name: productclank-campaigns
 description: |
   社区推动建设者的成长。 Boost 通过真实的社区参与（回复、点赞、转发）来扩大您的社交帖子。 Discover 可查找相关对话并大规模生成由人工智能驱动的回复。当用户有发布 URL 时使用 Boost。当用户想要查找并参与有关其产品的对话时，请使用“发现”。
+description_en: "Community drives builder growth. Boost amplifies your social posts through genuine community engagement (replies, likes, reposts). Discover finds relevant conversations and generates AI-powered replies at scale. Use Boost when the user has a post to URL. Use Discover when the user wants to find and join conversations about their product."
+description_ar: "المجتمع يدفع نمو البنّائين. يوسّع Boost منشوراتك الاجتماعية عبر تفاعل مجتمعي حقيقي (ردود، إعجابات، إعادة نشر). ويتيح Discover العثور على المحادثات ذات الصلة وإنشاء ردود مدعومة بالذكاء الاصطناعي على نطاق واسع. استخدم Boost عندما يكون لدى المستخدم منشور URL. واستخدم Discover عندما يريد المستخدم العثور على محادثات حول منتجه والمشاركة فيها."
+description_ms: "Memacu pertumbuhan pembina melalui komuniti. Boost memperluas siaran sosial anda melalui penglibatan komuniti sebenar (balasan, suka, siaran semula). Discover mencari Sembang berkaitan dan menjana balasan dikuasakan AI secara besar-besaran. Gunakan Boost apabila pengguna mempunyai siaran URL. Gunakan Discover apabila pengguna ingin mencari dan menyertai Sembang tentang produk mereka."
+description_vi: >-
+  Cộng đồng thúc đẩy sự phát triển của người sáng tạo. Boost mở rộng bài đăng xã hội của bạn thông qua tương tác cộng đồng thực sự (trả lời, thích, chia sẻ). Discover giúp tìm các Trò chuyện liên quan và tạo phản hồi do AI hỗ trợ ở quy mô lớn. Dùng Boost khi người dùng có đăng URL. Dùng "Khám phá" khi người dùng muốn tìm và tham gia các Trò chuyện về sản phẩm của họ.
 license: Proprietary
 metadata:
   author: ProductClank

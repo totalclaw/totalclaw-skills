@@ -1,6 +1,10 @@
 ---
 name: wacli
 description: Send WhatsApp messages to other people or search/sync WhatsApp history via the wacli CLI (not for normal user chats).
+description_zh: "通过 wacli CLI 向他人发送 WhatsApp 消息或搜索/同步 WhatsApp 历史记录（不用于普通用户聊天）。"
+description_ar: "أرسل رسائل WhatsApp إلى أشخاص آخرين أو ابحث عن سجل WhatsApp وزامنه عبر واجهة سطر الأوامر wacli (ليس لمحادثات المستخدم العادية)."
+description_ms: "Hantar mesej WhatsApp kepada orang lain atau cari/segerakkan sejarah WhatsApp melalui CLI wacli (bukan untuk sembang pengguna biasa)."
+description_vi: "Gửi tin nhắn WhatsApp cho người khác hoặc tìm kiếm/đồng bộ lịch sử WhatsApp qua CLI wacli (không dùng cho trò chuyện thông thường của người dùng)."
 homepage: https://wacli.sh
 metadata: {"clawdbot":{"emoji":"📱","requires":{"bins":["wacli"]},"install":[{"id":"brew","kind":"brew","formula":"steipete/tap/wacli","bins":["wacli"],"label":"Install wacli (brew)"},{"id":"go","kind":"go","module":"github.com/steipete/wacli/cmd/wacli@latest","bins":["wacli"],"label":"Install wacli (go)"}]}}
 ---

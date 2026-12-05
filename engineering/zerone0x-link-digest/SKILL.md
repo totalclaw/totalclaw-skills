@@ -2,6 +2,14 @@
 name: interesting-finding
 description: |
   处理在指定的“有趣发现”Discord 频道中共享的链接和内容。在以下情况下使用：(1) URL 或文章被共享并需要分析，(2) 有人要求记录或分析频道中的内容，(3) 对频道执行心跳检查以查找新的未读内容。工作流程：获取 URL → 分析 → 创建 Discord 线程 → 将摘要发布到线程 → 将摘要笔记保存到本地知识库。
+description_en: >-
+  Process links and content shared in the designated "Interesting Findings" Discord channel. Use when: (1) a URL or article is shared and needs analysis, (2) someone asks to record or analyze content in the channel, (3) running a heartbeat check on the channel for new unread content. Workflow: fetch URL → analyze → create Discord thread → post summary to thread → save summary notes to local knowledge base.
+description_ar: >-
+  معالجة الروابط والمحتوى المشارك في قناة "الاكتشافات المثيرة" Discord المحددة. يُستخدم في الحالات التالية: (1) مشاركة URL أو مقال يحتاج إلى تحليل، (2) طلب شخص تسجيل أو تحليل محتوى القناة، (3) تنفيذ فحص نبض القلب على القناة للبحث عن محتوى جديد غير مقروء. سير العمل: جلب URL → تحليل → إنشاء سلسلة Discord → نشر الملخص في السلسلة → حفظ ملاحظات الملخص في قاعدة المعرفة المحلية.
+description_ms: >-
+  Proses pautan dan kandungan yang dikongsi dalam saluran "penemuan menarik" Discord yang ditetapkan. Digunakan apabila: (1) URL atau artikel dikongsi dan perlu dianalisis, (2) seseorang meminta kandungan saluran direkod atau dianalisis, (3) menjalankan semakan denyutan pada saluran untuk mencari kandungan baharu yang belum dibaca. Aliran: dapatkan URL → analisis → cipta benang Discord → siarkan ringkasan ke benang → simpan nota ringkasan ke pangkalan pengetahuan tempatan.
+description_vi: >-
+  Xử lý liên kết và nội dung được chia sẻ trong kênh "phát hiện thú vị" Discord được chỉ định. Dùng khi: (1) URL hoặc bài viết được chia sẻ và cần phân tích, (2) ai đó yêu cầu ghi lại hoặc phân tích nội dung trong kênh, (3) thực hiện kiểm tra nhịp tim trên kênh để tìm nội dung mới chưa đọc. Quy trình: lấy URL → phân tích → tạo luồng Discord → đăng tóm tắt vào luồng → lưu ghi chú tóm tắt vào cơ sở tri thức cục bộ.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: monthly-reconciliation
 description: 执行完整的每月财务对账 - 审查所有交易、匹配发票、检查未付款项并准备报税。当用户想要关闭月份、进行每月簿记或执行 Monatsabschluss 时使用。
+description_en: "Perform a complete monthly financial reconciliation - review all transactions, match invoices, review outstanding payments and prepare tax returns. Used when the user wants to close the month, do monthly bookkeeping, or perform Monatsabschluss."
+description_ar: "إجراء تسوية مالية شهرية كاملة - مراجعة جميع المعاملات ومطابقة الفواتير ومراجعة الدفعات المستحقة وإعداد الإقرارات الضريبية. يُستخدم عندما يريد المستخدم إغلاق الشهر، أو القيام بمسك الدفاتر الشهرية، أو إجراء Monatsabschluss."
+description_ms: "Laksanakan penyelarasan kewangan bulanan penuh - semak semua transaksi, padankan invois, semak item belum bayar dan sediakan pemfailan cukai. Gunakan apabila pengguna ingin menutup bulan, membuat perakaunan bulanan atau melaksanakan Monatsabschluss."
+description_vi: "Thực hiện đối soát tài chính hàng tháng đầy đủ - xem xét tất cả giao dịch, khớp hóa đơn, kiểm tra các khoản chưa thanh toán và chuẩn bị khai thuế. Sử dụng khi người dùng muốn đóng tháng, thực hiện ghi sổ hàng tháng hoặc thực hiện Monatsabschluss."
 version: 1.0.0
 disable-model-invocation: true
 argument-hint: "[month, e.g. January 2026]"

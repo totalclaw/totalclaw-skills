@@ -1,6 +1,10 @@
 ---
 name: token-manager
 description: 通用 LLM 令牌管理器 - 监控使用情况并为 Kimi、OpenAI、Anthropic、Gemini 和本地模型提供节省成本的建议。具有计划监控、跨会话跟踪和主动警报的功能。
+description_en: "Universal LLM Token Manager - Monitors usage and provides cost-saving recommendations for Kimi, OpenAI, Anthropic, Gemini, and on-premises models. Features scheduled monitoring, cross-Session tracking and proactive alerts."
+description_ar: "Universal LLM Token Manager - يراقب الاستخدام ويقدم توصيات لتوفير التكاليف لـ Kimi وOpenAI وAnthropic وGemini والنماذج المحلية. يتميز بالمراقبة المجدولة والتتبع عبر الجلسات والتنبيهات الاستباقية."
+description_ms: "Pengurus token LLM umum - pantau penggunaan dan berikan cadangan penjimatan kos untuk Kimi, OpenAI, Anthropic, Gemini dan model setempat. Mempunyai ciri pemantauan pelan, penjejakan merentas Sesi dan amaran proaktif."
+description_vi: "Trình quản lý token LLM chung - giám sát mức sử dụng và đưa ra gợi ý tiết kiệm chi phí cho Kimi, OpenAI, Anthropic, Gemini và các mô hình cục bộ. Có tính năng giám sát theo kế hoạch, theo dõi chéo Phiên và cảnh báo chủ động."
 
 ---
 

@@ -2,6 +2,10 @@
 name: etoro-apps
 version: 1.0.0
 description: 使代理能够与 eToro API 交互，以访问市场数据、投资组合和社交功能，并以编程方式执行交易。支持 OAuth SSO 和手动 API 密钥身份验证。
+description_en: "Enables agents to interact with eToro API to access market data, portfolio and social features, and execute trades programmatically. Supports OAuth SSO and manual API key authentication."
+description_ar: "يُمكّن الوكلاء من التفاعل مع eToro API للوصول إلى بيانات السوق والمحفظة والميزات الاجتماعية وتنفيذ الصفقات برمجيًا. يدعم OAuth SSO والمصادقة اليدوية API للمفاتيح."
+description_ms: "Membolehkan ejen berinteraksi dengan API eToro untuk mengakses data pasaran, portfolio dan ciri sosial, serta melaksanakan dagangan secara pengaturcaraan. Menyokong SSO OAuth dan pengesahan kunci API manual."
+description_vi: "Cho phép tác nhân tương tác với API eToro để truy cập dữ liệu thị trường, danh mục đầu tư và tính năng xã hội, đồng thời thực hiện giao dịch theo lập trình. Hỗ trợ SSO OAuth và xác thực khóa API thủ công."
 homepage: https://api-portal.etoro.com/
 metadata:
   {

@@ -2,6 +2,14 @@
 name: go-to-market
 description: |
   制定上市 (GTM) 策略以推出产品或进入新市场。在规划如何接触客户、定位产品、选择渠道、设定定价和执行发布时使用。涵盖市场进入策略、客户细分、定位、渠道策略、GTM执行计划。触发“进入市场”、“GTM 策略”、“市场进入”、“启动策略”、“如何接触客户”、“GTM 计划”。
+description_en: >-
+  Develop go-to-market (GTM) strategies to launch products or enter new markets. Use when planning how to reach customers, position products, choose channels, set pricing, and execute launches. Covers market entry strategy, customer segmentation, positioning, channel strategy, GTM execution plans. Triggers "go-to-market", "GTM strategy", "market entry", "launch strategy", "how to reach customers", "GTM plan".
+description_ar: >-
+  وضع استراتيجية الذهاب إلى السوق (GTM) لإطلاق منتج أو دخول سوق جديدة. يُستخدم عند تخطيط كيفية الوصول إلى العملاء وتموضع المنتج واختيار القنوات وتحديد التسعير وتنفيذ الإطلاق. يغطي استراتيجية دخول السوق وتقسيم العملاء والتموضع واستراتيجية القنوات وخطة تنفيذ GTM. تُطلق عبارات "الذهاب إلى السوق" أو "استراتيجية GTM" أو "دخول السوق" أو "استراتيجية الإطلاق" أو "كيفية الوصول إلى العملاء" أو "خطة GTM".
+description_ms: >-
+  Rangka strategi masuk pasaran (GTM) untuk melancarkan produk atau memasuki pasaran baharu. Gunakan semasa merancang cara mendekati pelanggan, memposisikan produk, memilih saluran, menetapkan harga dan melaksanakan pelancaran. Merangkumi strategi masuk pasaran, segmentasi pelanggan, pemposisian, strategi saluran, pelan pelaksanaan GTM. Mencetuskan "masuk pasaran", "strategi GTM", "kemasukan pasaran", "strategi pelancaran", "cara mendekati pelanggan", "pelan GTM".
+description_vi: >-
+  Xây dựng chiến lược đưa ra thị trường (GTM) để ra mắt sản phẩm hoặc thâm nhập thị trường mới. Sử dụng khi lập kế hoạch tiếp cận khách hàng, định vị sản phẩm, chọn kênh, đặt giá và thực thi ra mắt. Bao gồm chiến lược thâm nhập thị trường, phân khúc khách hàng, định vị, chiến lược kênh, kế hoạch thực thi GTM. Kích hoạt "thâm nhập thị trường", "chiến lược GTM", "gia nhập thị trường", "chiến lược khởi động", "cách tiếp cận khách hàng", "kế hoạch GTM".
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: main-image-editor
 description: 通过重用 psd-automator 将屏幕截图 + 中文指令编排到 PSD 批量编辑中，并进行事务回滚。
+description_en: "Arrange screenshots + Chinese instructions into PSD batch editing with transaction rollback by reusing psd-automator."
+description_ar: "قم بترتيب لقطات الشاشة + التعليمات الصينية في تحرير دفعة PSD مع التراجع عن المعاملة عن طريق إعادة استخدام psd-automator."
+description_ms: "Orkestrasi tangkapan skrin + arahan bahasa Cina ke dalam penyuntingan kelompok PSD dengan menggunakan semula psd-automator, dengan gulung balik transaksi."
+description_vi: "Điều phối ảnh chụp màn hình + hướng dẫn tiếng Trung thành chỉnh sửa hàng loạt PSD bằng cách tái sử dụng psd-automator, kèm khôi phục giao dịch."
 command-dispatch: tool
 command-tool: main_image_editor
 command-arg-mode: raw

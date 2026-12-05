@@ -1,6 +1,10 @@
 ---
 name: britebooth-procurement
 description: BriteBooth.com 的只读助手。收集产品 ID、模板和交货时间。需要人工执行才能创建购物车。
+description_en: "Read-only assistant for BriteBooth.com. Collect product IDs, templates, and delivery times. Manual execution is required to create a shopping cart."
+description_ar: "مساعد للقراءة فقط لموقع BriteBooth.com. جمع معرفات المنتجات والقوالب وأوقات التسليم. مطلوب التنفيذ اليدوي لإنشاء عربة التسوق."
+description_ms: "Pembantu baca sahaja untuk BriteBooth.com. Mengumpul ID produk, templat dan masa penghantaran. Pelaksanaan manual diperlukan untuk mencipta troli."
+description_vi: "Trợ lý chỉ đọc cho BriteBooth.com. Thu thập ID sản phẩm, mẫu và thời gian giao hàng. Cần thực hiện thủ công để tạo giỏ hàng."
 metadata:
   openclaw:
     requires:

@@ -2,6 +2,10 @@
 name: truetime
 description: |
   确保跨 UTC、服务器时间、NTP 源时间、用户本地时间和任意时区的实时准确调度和规划。用于计时器、提醒、cron 计划、X 分钟或月或年计算、绝对时间戳转换、中国农历日期感知和跨时区协调。强制执行精确的持续时间保真度，以便用户值永远不会被示例值替换，首先计算 UTC 中的目标时间，并在执行前验证增量。
+description_en: "Ensure real-time accurate scheduling and planning across UTC, server time, NTP source time, user local time and arbitrary time zones. For timers, reminders, cron plans, X minutes or months or years calculations, absolute timestamp conversion, Chinese lunar calendar date awareness and cross-time-zone coordination. Enforce exact duration fidelity so user values are never replaced by example values, compute the target time in UTC first, and verify the delta before executing."
+description_ar: "ضمان جدولة وتخطيط دقيقين في الوقت الفعلي عبر UTC ووقت الخادم ووقت مصدر NTP والوقت المحلي للمستخدم وأي منطقة زمنية. للمؤقتات والتذكيرات وخطط cron وحسابات X دقيقة أو شهر أو سنة وتحويل الطوابع الزمنية المطلقة وإدراك التواريخ القمرية الصينية والتنسيق عبر المناطق الزمنية. فرض دقة المدة الصارمة بحيث لا تُستبدل قيم المستخدم بقيم المثال، وحساب الوقت المستهدف في UTC أولاً، والتحقق من الفارق قبل التنفيذ."
+description_ms: "Pastikan penjadualan dan perancangan masa nyata yang tepat merentas UTC, masa pelayan, masa sumber NTP, masa tempatan pengguna dan mana-mana zon waktu. Digunakan untuk pemasa, peringatan, pelan cron, pengiraan X minit atau bulan atau tahun, penukaran cap masa mutlak, kesedaran tarikh kalendar lunar Cina dan penyelarasan merentas zon waktu. Kuatkuasakan ketepatan tempoh yang tepat supaya nilai pengguna tidak pernah diganti dengan nilai contoh, kira masa sasaran dalam UTC dahulu, dan sahkan kenaikan sebelum pelaksanaan."
+description_vi: "Đảm bảo lập lịch và lập kế hoạch chính xác theo thời gian thực trên UTC, giờ máy chủ, giờ nguồn NTP, giờ địa phương người dùng và mọi múi giờ. Dùng cho bộ hẹn giờ, nhắc nhở, kế hoạch cron, tính X phút hoặc tháng hoặc năm, chuyển đổi dấu thời gian tuyệt đối, nhận biết ngày âm lịch Trung Quốc và phối hợp đa múi giờ. Thực thi bảo toàn thời lượng chính xác để giá trị của người dùng không bao giờ bị thay bằng giá trị mẫu, trước tiên tính thời điểm đích trong UTC, và xác minh gia số trước khi thực thi."
 
 ---
 

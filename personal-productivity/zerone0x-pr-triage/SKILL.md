@@ -1,6 +1,10 @@
 ---
 name: pr-triage
 description: 通过检测重复项、评估质量和生成优先级报告来对开放 PR 进行分类。当存储库有太多 PR 需要手动审核、需要重复检测或需要 AI 辅助 PR 优先级时使用。
+description_en: "Categorize open PRs by detecting duplicates, assessing quality, and generating priority reports. Use when a repository has too many PRs that need manual review, needs duplicate detection, or needs AI-assisted PR prioritization."
+description_ar: "قم بتصنيف العلاقات العامة المفتوحة من خلال الكشف عن التكرارات وتقييم الجودة وإنشاء تقارير الأولوية. يُستخدم عندما يحتوي المستودع على عدد كبير جدًا من العلاقات العامة التي تحتاج إلى مراجعة يدوية، أو تحتاج إلى اكتشاف التكرارات، أو تحتاج إلى تحديد أولويات العلاقات العامة بمساعدة الذكاء الاصطناعي."
+description_ms: "Klasifikasikan PR terbuka dengan mengesan pendua, menilai kualiti dan menjana laporan keutamaan. Gunakan apabila repositori mempunyai terlalu banyak PR untuk semakan manual, memerlukan pengesanan pendua atau memerlukan keutamaan PR berbantukan AI."
+description_vi: "Phân loại PR đang mở bằng cách phát hiện trùng lặp, đánh giá chất lượng và tạo báo cáo ưu tiên. Dùng khi kho lưu trữ có quá nhiều PR cần duyệt thủ công, cần phát hiện trùng lặp hoặc cần ưu tiên PR có AI hỗ trợ."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: vps-setup
 description: Setup completo de VPS Ubuntu/Debian para produção com Docker Swarm, Traefik v3 (SSL/HTTPS automático), Portainer CE e rede overlay. Baseado no SetupOrion v2.8.0. Executa todos os comandos automaticamente.
+description_zh: "为生产环境完整搭建 Ubuntu/Debian VPS，包含 Docker Swarm、Traefik v3（自动 SSL/HTTPS）、Portainer CE 和 overlay 网络。基于 SetupOrion v2.8.0。自动执行所有命令。"
+description_ar: "إعداد كامل لخادم VPS يعمل بـ Ubuntu/Debian للإنتاج باستخدام Docker Swarm وTraefik v3 (SSL/HTTPS تلقائي) وPortainer CE وشبكة overlay. مبني على SetupOrion v2.8.0. ينفذ جميع الأوامر تلقائيًا."
+description_ms: "Persediaan lengkap VPS Ubuntu/Debian untuk produksi dengan Docker Swarm, Traefik v3 (SSL/HTTPS automatik), Portainer CE dan rangkaian overlay. Berdasarkan SetupOrion v2.8.0. Melaksanakan semua arahan secara automatik."
+description_vi: "Thiết lập đầy đủ VPS Ubuntu/Debian cho production với Docker Swarm, Traefik v3 (SSL/HTTPS tự động), Portainer CE và mạng overlay. Dựa trên SetupOrion v2.8.0. Tự động thực thi mọi lệnh."
 metadata:
   openclaw:
     requires:

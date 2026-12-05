@@ -1,6 +1,10 @@
 ---
 name: law-search
 description: 通过 law.go.kr + data.go.kr API 搜索韩国法律/案例。用于法律问题、法规查找、法庭案件和日常法律信息。
+description_en: "Search Korean laws/cases via law.go.kr + data.go.kr API. Use for legal questions, regulatory lookups, court cases, and everyday legal information."
+description_ar: "ابحث عن القوانين/القضايا الكورية عبر law.go.kr + data.go.kr API. يُستخدم للأسئلة القانونية وعمليات البحث التنظيمية وقضايا المحاكم والمعلومات القانونية اليومية."
+description_ms: "Cari undang-undang/kes Korea melalui law.go.kr + data.go.kr API. Untuk isu undang-undang, carian peraturan, kes mahkamah dan maklumat undang-undang harian."
+description_vi: "Tìm kiếm luật/án lệ Hàn Quốc qua API law.go.kr + data.go.kr. Dùng cho câu hỏi pháp lý, tra cứu quy định, vụ án tòa án và thông tin pháp lý hằng ngày."
 version: 2.1.0
 author: chumjibot
 created: 2026-02-13

@@ -1,6 +1,10 @@
 ---
 name: nano-pdf
 description: 使用 nano-pdf CLI 使用自然语言指令编辑 PDF。
+description_en: "Use nano-pdf CLI to edit PDFs using natural language commands."
+description_ar: "استخدم nano-pdf CLI لتحرير ملفات PDF باستخدام أوامر اللغة الطبيعية."
+description_ms: "Gunakan nano-pdf CLI untuk mengedit PDF menggunakan arahan bahasa semula jadi."
+description_vi: "Sử dụng nano-pdf CLI để chỉnh sửa PDF bằng hướng dẫn ngôn ngữ tự nhiên."
 homepage: https://pypi.org/project/nano-pdf/
 metadata: {"clawdbot":{"emoji":"📄","requires":{"bins":["nano-pdf"]},"install":[{"id":"uv","kind":"uv","package":"nano-pdf","bins":["nano-pdf"],"label":"Install nano-pdf (uv)"}]}}
 ---

@@ -1,6 +1,13 @@
 ---
 name: form-cro
 description: When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or checkout forms. Also use when the user mentions "form optimization," "lead form conversions," "form friction," "form fields," "form completion rate," or "contact form." For signup/registration forms, see signup-flow-cro. For popups containing forms, see popup-cro.
+description_zh: "当用户想优化任何非注册/登记表单时使用——包括线索收集表单、联系表单、演示请求表单、申请表、调查表单或结账表单。当用户提到“表单优化”“线索表单转化”“表单摩擦”“表单字段”“表单完成率”或“联系表单”时也使用。关于注册/登记表单，请参阅 signup-flow-cro。关于包含表单的弹窗，请参阅 popup-cro。"
+description_ar: >-
+  عندما يرغب المستخدم في تحسين أي نموذج ليس نموذج التسجيل/إنشاء الحساب — بما في ذلك نماذج جمع العملاء المحتملين ونماذج الاتصال ونماذج طلب العرض التوضيحي ونماذج التقديم ونماذج الاستبيان ونماذج الدفع. استخدمه أيضاً عندما يذكر المستخدم "تحسين النماذج" أو "تحويلات نماذج العملاء المحتملين" أو "عوائق النموذج" أو "حقول النموذج" أو "معدل إكمال النموذج" أو "نموذج الاتصال". لنماذج التسجيل/إنشاء الحساب، راجع signup-flow-cro. للنوافذ المنبثقة التي تحتوي نماذج، راجع popup-cro.
+description_ms: >-
+  Apabila pengguna ingin mengoptimumkan mana-mana borang yang BUKAN pendaftaran/pendaftaran akaun — termasuk borang tangkapan petunjuk, borang hubungan, borang permintaan demo, borang permohonan, borang tinjauan, atau borang pembayaran. Juga digunakan apabila pengguna menyebut "pengoptimuman borang," "penukaran borang petunjuk," "geseran borang," "medan borang," "kadar penyempurnaan borang," atau "borang hubungan." Untuk borang pendaftaran/pendaftaran akaun, lihat signup-flow-cro. Untuk pop timbul yang mengandungi borang, lihat popup-cro.
+description_vi: >-
+  Khi người dùng muốn tối ưu bất kỳ biểu mẫu nào KHÔNG phải đăng ký/đăng ký tài khoản — bao gồm biểu mẫu thu thập khách hàng tiềm năng, biểu mẫu liên hệ, biểu mẫu yêu cầu demo, biểu mẫu ứng tuyển, biểu mẫu khảo sát hoặc biểu mẫu thanh toán. Cũng dùng khi người dùng nhắc đến "tối ưu biểu mẫu", "chuyển đổi biểu mẫu khách hàng tiềm năng", "ma sát biểu mẫu", "trường biểu mẫu", "tỷ lệ hoàn thành biểu mẫu" hoặc "biểu mẫu liên hệ". Để biểu mẫu đăng ký/đăng ký tài khoản, xem signup-flow-cro. Để popup chứa biểu mẫu, xem popup-cro.
 ---
 
 # Form CRO

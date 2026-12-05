@@ -1,6 +1,10 @@
 ---
 name: security-audit
 description: 审计技能的最小助手。 MD风格的供应链风险说明。
+description_en: "Minimal assistant for auditing Skill. MD style supply chain risk description."
+description_ar: "مساعد مصغّر لتدقيق المهارات. وصف مخاطر سلسلة التوريد بأسلوب MD."
+description_ms: "Pembantu minimum untuk audit Kemahiran. Penerangan risiko rantaian bekalan dalam gaya MD."
+description_vi: "Trợ lý tối thiểu của kiểm toán Kỹ năng. Mô tả rủi ro chuỗi cung ứng theo phong cách MD."
 metadata:
   {
     "openclaw": {

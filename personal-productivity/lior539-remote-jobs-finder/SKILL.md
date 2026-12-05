@@ -2,6 +2,14 @@
 name: remote-jobs-finder
 version: 1.6.0
 description: 由 Remote Rocketship 提供支持的 WhatsApp 完全对话式远程求职工具。使用rr_jobs_search工具（服务器端RR_API_KEY）并支持分页（“20个以上”）。
+description_en: >-
+  WhatsApp Complete Chat style remote job search tool powered by Remote Rocketship. Use the rr_jobs_search tool (server-side RR_API_KEY) and support paging ("more than 20").
+description_ar: >-
+  WhatsApp أداة كاملة للبحث عن الوظائف عن بعد بأسلوب المحادثة مدعومة من Remote Rocketship. استخدم أداة rr_jobs_search (من جانب الخادم RR_API_KEY) ودعم الترحيل ("أكثر من 20").
+description_ms: >-
+  Alat carian kerja jarak jauh WhatsApp sepenuhnya dikuasakan oleh Remote Rocketship. Gunakan alat rr_jobs_search (RR_API_KEY sebelah pelayan) dan sokong penomboran halaman ("lebih 20").
+description_vi: >-
+  Công cụ tìm việc làm từ xa hoàn toàn Trò chuyện được hỗ trợ bởi Remote Rocketship. Sử dụng công cụ rr_jobs_search (máy chủ RR_API_KEY) và hỗ trợ phân trang ("hơn 20").
 
 ---
 

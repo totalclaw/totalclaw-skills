@@ -1,6 +1,10 @@
 ---
 name: compress-pdf
 description: 通过将用户提供的 PDF 上传到跨服务解决方案、轮询直至完成，然后返回压缩文件的下载 URL 来压缩用户提供的 PDF。
+description_en: "Compresses user-supplied PDFs by uploading them to the cross-service resolver Solution, polling until completion, and then returning a download of the compressed file URL."
+description_ar: "يضغط ملفات PDF التي يوفرها المستخدم عن طريق تحميلها إلى حل عابر للخدمات، والاستقصاء حتى الاكتمال، ثم إرجاع عنوان URL لتنزيل الملف المضغوط."
+description_ms: "Mampatkan PDF yang diberikan pengguna dengan memuat naik PDF tersebut ke Penyelesaian penyelesaian merentas perkhidmatan, meninjau sehingga selesai, kemudian memulangkan URL muat turun fail termampat."
+description_vi: "Nén PDF do người dùng cung cấp bằng cách tải PDF lên giải pháp đa dịch vụ, thăm dò cho đến khi hoàn tất, rồi trả về URL tải xuống của tệp nén."
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

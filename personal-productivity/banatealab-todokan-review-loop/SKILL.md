@@ -3,6 +3,10 @@ name: todokan-review-loop
 version: 1.3.0
 description: |
   使用审查循环工作流程处理 Todokan 任务和思想板。当任务进入执行状态并且代理应该拿起它、阅读最新评论、使用高质量的上下文感知回复来响应最新评论、添加执行更新评论以及将任务移回到已完成（审核）时使用。用于通过 Todokan MCP 进行定期轮询/cron 自动化。
+description_en: "Process Todokan tasks and idea boards using a review loop workflow. Use when a task enters the execution state and the agent should pick it up, read the latest comments, respond to the latest comments with high-quality context-aware replies, add an execution update comment, and move the task back to Done (review). For periodic polling/cron automation via Todokan MCP."
+description_ar: "عالج مهام Todokan ولوحة الأفكار باستخدام سير عمل حلقة المراجعة. استخدمه عندما تنتقل مهمة إلى حالة التنفيذ ويجب على الوكيل التقاطها وقراءة أحدث التعليقات والرد عليها برد عالي الجودة واعي بالسياق وإضافة تعليق تحديث التنفيذ وإعادة المهمة إلى مكتمل (مراجعة). يُستخدم للاستقصاء الدوري/cron عبر Todokan MCP."
+description_ms: "Proses tugasan Todokan dan papan idea menggunakan gelung semakan Aliran Kerja. Digunakan apabila tugasan memasuki status pelaksanaan dan ejen perlu mengambilnya, membaca komen terkini, membalas komen terkini dengan balasan berkualiti sedar konteks, menambah komen kemas kini pelaksanaan dan memindahkan tugasan kembali ke selesai (semakan). Digunakan untuk automasi tinjauan/cron berkala melalui Todokan MCP."
+description_vi: "Xử lý tác vụ Todokan và bảng ý tưởng bằng vòng Quy trình xét duyệt. Dùng khi tác vụ chuyển sang trạng thái thực thi và tác nhân nên nhận nó, đọc bình luận mới nhất, phản hồi bình luận mới nhất bằng câu trả lời chất lượng cao nhận biết ngữ cảnh, thêm bình luận cập nhật thực thi và chuyển tác vụ trở lại Hoàn thành (Xem xét). Dùng cho tự động hóa thăm dò/cron định kỳ qua Todokan MCP."
 homepage: https://todokan.com
 metadata: {"category":"productivity","tags":["tasks","kanban","mcp","review-loop","automation"],"requires":{"env":["TODOKAN_API_KEY","TODOKAN_MCP_URL"],"mcp":true},"openclaw":{"homepage":"https://todokan.com","requires":{"env":["TODOKAN_API_KEY","TODOKAN_MCP_URL"]}}}
 ---

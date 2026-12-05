@@ -2,6 +2,10 @@
 name: agent-autonomy-primitives
 description: |
   使用 ClawVault 原语（任务、项目、内存类型、模板、心跳）构建长期运行的自主代理循环。在设置代理自治、创建任务驱动的执行循环、自定义原始模式、连接基于心跳的工作队列或教导代理管理其自己的积压工作时使用。还可以在将基元适应现有代理设置或通过共享库设计多代理协作时使用。
+description_en: "Build long-running autonomous agent loops with ClawVault primitives (tasks, projects, memory types, templates, heartbeats). Use when setting up agent autonomy, creating task-driven execution loops, customizing primitive schemas, wiring heartbeat-based work queues, or teaching agents to manage their own backlog. Also use when adapting primitives to an existing agent setup or designing multi-agent collaboration via shared libraries."
+description_ar: "استخدم عناصر ClawVault الأولية (المهام، والمشاريع، وأنواع الذاكرة، والقوالب، ونبضات القلب) لبناء حلقات وكلاء ذاتية طويلة الأمد. استخدمه عند إعداد استقلالية الوكيل، أو إنشاء حلقات تنفيذ مدفوعة بالمهام، أو تخصيص الأنماط الأولية، أو ربط قوائم انتظار العمل القائمة على نبضات القلب، أو تعليم الوكيل إدارة تراكم أعماله. استخدمه أيضًا عند تكييف العناصر الأولية مع إعداد وكيل قائم أو تصميم تعاون متعدد الوكلاء عبر مكتبات مشتركة."
+description_ms: "Bina gelung ejen autonomi jangka panjang menggunakan primitif ClawVault (tugas, projek, jenis memori, templat, denyutan jantung). Gunakan untuk Tetapan autonomi ejen, mencipta gelung pelaksanaan dipacu tugas, menyesuaikan skema primitif, menyambung baris gilir kerja berasaskan denyutan jantung atau mengajar ejen menguruskan tunggakan kerjanya sendiri. Juga boleh digunakan semasa menyesuaikan primitif kepada ejen sedia ada Tetapan atau mereka bentuk kerjasama berbilang ejen melalui pustaka dikongsi."
+description_vi: "Xây dựng vòng lặp tác nhân tự chủ chạy dài hạn bằng các nguyên thủy ClawVault (nhiệm vụ, dự án, loại bộ nhớ, mẫu, nhịp tim). Sử dụng khi Cài đặt tính tự chủ của tác nhân, tạo vòng lặp thực thi dựa trên nhiệm vụ, tùy chỉnh mẫu nguyên thủy, kết nối hàng đợi công việc dựa trên nhịp tim hoặc hướng dẫn tác nhân quản lý công việc tồn đọng của chính nó. Cũng sử dụng khi điều chỉnh nguyên thủy cho tác nhân Cài đặt hiện có hoặc thiết kế cộng tác đa tác nhân thông qua thư viện chia sẻ."
 
 ---
 

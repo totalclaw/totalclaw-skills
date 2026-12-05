@@ -1,6 +1,10 @@
 ---
 name: content-watcher
 description: 人工智能驱动的内容监控和摘要工具。通过自动 AI 摘要和每日摘要生成来监控 RSS 源、博客和新闻源。
+description_en: "AI-powered content monitoring and summarization tool. Monitor RSS feeds, blogs, and news feeds with automated AI digest and daily digest generation."
+description_ar: "أداة مراقبة وتلخيص المحتوى المدعومة بالذكاء الاصطناعي. قم بمراقبة خلاصات RSS والمدونات وخلاصات الأخبار باستخدام ملخص الذكاء الاصطناعي الآلي وإنشاء الملخص اليومي."
+description_ms: "Alat pemantauan dan ringkasan kandungan berkuasa AI. Pantau suapan RSS, blog dan sumber berita dengan ringkasan AI automatik dan penjanaan ringkasan harian."
+description_vi: "Công cụ giám sát và tóm tắt nội dung do AI điều khiển. Giám sát nguồn RSS, blog và nguồn tin tức với tóm tắt AI tự động và tạo bản tin hàng ngày."
 metadata:
   {
     "openclaw":

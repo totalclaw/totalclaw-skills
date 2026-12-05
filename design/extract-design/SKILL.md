@@ -2,6 +2,14 @@
 name: extract-design
 description: |
   当用户想要将网页的设计语言提取到可重用的 HTML 样式参考文件中时，请使用此技能，包括版式、颜色、间距、表面、组件、状态、主题、动作、代码块样式、背景氛围、装饰图案和艺术指导。输出应该是未来人工智能生成页面的通用样式样本 HTML，而不是原始页面的 1:1 副本。提取的样式文件将保存到技能自己的“assets/theme/”目录中，而不是保存到用户的项目中。
+description_en: >-
+  Use this skill when the user wants to extract a webpage's design language into a reusable HTML style reference file, including typography, colors, spacing, surfaces, components, states, themes, motion, code block styles, background atmosphere, decorative patterns, and art direction. The output should be a universal style sample HTML for future AI-generated pages, not a 1:1 copy of the original page. The extracted style file will be saved to the skill's own "assets/theme/" directory, not to the user's project.
+description_ar: >-
+  استخدم هذه المهارة عندما يريد المستخدم استخراج لغة تصميم صفحة ويب إلى ملف مرجعي HTML قابل لإعادة الاستخدام، بما في ذلك الطباعة والألوان والتباعد والأسطح والمكونات والحالات والسمات والحركات وأنماط كتل الكود وأجواء الخلفية والأنماط الزخرفية والإدارة الفنية. يجب أن يكون الناتج نموذج HTML لأنماط عامة للصفحات التي يولّدها الذكاء الاصطناعي مستقبلًا، وليس نسخة طبق الأصل من الصفحة الأصلية. سيُحفظ ملف الأنماط المستخرج في دليل "assets/theme/" الخاص بالمهارة، وليس في مشروع المستخدم.
+description_ms: >-
+  Apabila pengguna ingin mengekstrak bahasa reka bentuk halaman web ke dalam fail rujukan gaya HTML boleh guna semula, gunakan Kemahiran ini, termasuk tipografi, warna, jarak, permukaan, komponen, keadaan, tema, tindakan, gaya blok kod, suasana latar belakang, corak hiasan dan arahan seni. Output hendaklah sampel gaya HTML generik untuk halaman janaan AI masa hadapan, bukan salinan 1:1 halaman asal. Fail gaya yang diekstrak akan disimpan ke direktori "assets/theme/" Kemahiran sendiri, bukan ke dalam projek pengguna.
+description_vi: >-
+  Khi người dùng muốn trích xuất ngôn ngữ thiết kế của trang web thành tệp tham chiếu kiểu HTML có thể tái sử dụng, hãy dùng Kỹ năng này, bao gồm kiểu chữ, màu sắc, khoảng cách, bề mặt, thành phần, trạng thái, chủ đề, chuyển động, kiểu khối mã, không khí nền, họa tiết trang trí và chỉ đạo nghệ thuật. Đầu ra phải là HTML mẫu kiểu phổ quát cho các trang do AI tạo trong tương lai, không phải bản sao 1:1 của trang gốc. Tệp kiểu được trích xuất sẽ được lưu vào thư mục "assets/theme/" của chính Kỹ năng, không phải vào dự án của người dùng.
 
 ---
 

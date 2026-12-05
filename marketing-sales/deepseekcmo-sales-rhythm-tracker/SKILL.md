@@ -9,6 +9,12 @@ description: |
   由以下短语触发：“上午销售简报”、“添加潜在客户”、“管道审核”、
   “今天我应该给谁打电话”，“每周销售计划”，“销售更新”，“成交率”，
   “跟进”、“交易卡住”、“客户类型”、“销售冲刺”。
+description_en: >-
+  B2B sales pipeline manager powered by the Alibaba Iron Army (Alibaba Iron Army) methodology. Use this skill for daily sales briefings, lead management, pipeline health checks, weekly sprint planning, customer follow-up prioritization, and closing strategies. Triggered by phrases such as: "morning sales briefing", "add lead", "pipeline review", "who should I call today", "weekly sales plan", "sales update", "close rate", "follow-up", "deal stuck", "customer type", "sales sprint".
+description_ar: "مهارة Deepseekcmo Sales Rhythm Tracker تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: >-
+  Pengurus saluran jualan B2B yang dikuasakan oleh metodologi Alibaba Iron Army (Tentera Besi Alibaba). Gunakan Kemahiran ini untuk taklimat jualan harian, pengurusan prospek, pemeriksaan kesihatan saluran paip, perancangan sprint mingguan, keutamaan susulan pelanggan dan strategi penutupan. Dicetuskan oleh frasa berikut: "taklimat jualan pagi", "tambah prospek", "semakan saluran paip", "siapa yang patut saya hubungi hari ini", "pelan jualan mingguan", "kemas kini jualan", "kadar penutupan", "susulan", "urusan tersekat", "jenis pelanggan", "sprint jualan".
+description_vi: "Trình quản lý kênh bán hàng B2B được hỗ trợ bởi phương pháp luận Alibaba Iron Army (Đội quân Sắt Alibaba). Dùng Kỹ năng này cho bản tin bán hàng hằng ngày, quản lý khách hàng tiềm năng, kiểm tra sức khỏe đường ống, kế hoạch sprint hằng tuần, ưu tiên theo dõi khách hàng và chiến lược chốt. Được kích hoạt bởi các cụm từ: “bản tin bán hàng buổi sáng”, “thêm khách hàng tiềm năng”, “rà soát đường ống”, “hôm nay tôi nên gọi cho ai”, “kế hoạch bán hàng hằng tuần”, “cập nhật bán hàng”, “tỷ lệ chốt”, “theo dõi”, “giao dịch bị kẹt”, “loại khách hàng”, “sprint bán hàng”."
 tags: [sales, crm, pipeline, b2b, productivity, business, revenue]
 category: business
 ---

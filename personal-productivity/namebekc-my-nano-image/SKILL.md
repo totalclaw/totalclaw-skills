@@ -1,6 +1,10 @@
 ---
 name: nano-banana-pro
 description: 使用 Nano Banana Pro (Gemini 3 Pro Image) 生成/编辑图像。用于图像创建/修改请求，包括。编辑。支持文字转图像+图像转图像； 1K/2K/4K；使用--输入图像。
+description_en: "Images were generated/edited using Nano Banana Pro (Gemini 3 Pro Image). For image creation/modification requests, incl. edit. Support text to image + image to image; 1K/2K/4K; use -- to input image."
+description_ar: "تم إنشاء/تحرير الصور باستخدام Nano Banana Pro (Gemini 3 Pro Image). لطلبات إنشاء/تعديل الصور، بما في ذلك. يحرر. دعم النص إلى صورة + صورة إلى صورة؛ 1K/2K/4K؛ استخدم - لإدخال الصورة."
+description_ms: "Jana/sunting imej menggunakan Nano Banana Pro (Gemini 3 Pro Image). Untuk permintaan penciptaan/pengubahsuaian imej, termasuk. Sunting. Menyokong teks ke imej + imej ke imej; 1K/2K/4K; gunakan --input-image."
+description_vi: "Tạo/chỉnh sửa hình ảnh bằng Nano Banana Pro (Gemini 3 Pro Image). Dùng cho yêu cầu tạo/chỉnh sửa hình ảnh, bao gồm. Chỉnh sửa. Hỗ trợ văn bản sang hình ảnh + hình ảnh sang hình ảnh; 1K/2K/4K; dùng --input-image."
 
 ---
 

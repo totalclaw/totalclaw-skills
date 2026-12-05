@@ -1,6 +1,10 @@
 ---
 name: ghapp
 description: 为您的 AI 代理和自动化提供自己的 GitHub（应用程序）身份。使用 GitHub Apps 进行身份验证，以便每次提交、PR 和操作都归因于机器人，而不是您的个人帐户。
+description_en: "Give your AI agents and automations their own GitHub (application) identities. Use GitHub Apps for authentication so that every commit, PR, and action is attributed to the bot and not your personal account."
+description_ar: "امنح وكلاء الذكاء الاصطناعي وعمليات التشغيل الآلي الخاصة بك هويات GitHub (التطبيق) الخاصة بهم. استخدم تطبيقات GitHub للمصادقة بحيث يُنسب كل التزام وعلاقات عامة وإجراء إلى الروبوت وليس إلى حسابك الشخصي."
+description_ms: "Berikan identiti GitHub (aplikasi) anda sendiri kepada ejen AI dan automasi anda. Gunakan GitHub Apps untuk pengesahan supaya setiap komit, PR dan tindakan dikaitkan dengan bot, bukan akaun peribadi anda."
+description_vi: "Cấp danh tính GitHub (ứng dụng) riêng cho AI agent và tự động hóa của bạn. Dùng GitHub Apps để xác thực, để mỗi lần commit, PR và thao tác đều được ghi nhận cho bot thay vì tài khoản cá nhân của bạn."
 homepage: https://github.com/operator-kit/ghapp-cli
 metadata: {"clawdbot":{"emoji":"🔑","requires":{"bins":["ghapp"]},"install":[{"id":"brew","kind":"brew","formula":"operator-kit/tap/ghapp","bins":["ghapp"],"label":"Install ghapp (brew)"}]}}
 ---

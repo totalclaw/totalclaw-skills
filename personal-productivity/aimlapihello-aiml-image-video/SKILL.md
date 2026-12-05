@@ -1,6 +1,10 @@
 ---
 name: aimlapi-media-gen
 description: 根据提示通过 AIMLAPI 生成图像或视频。当 Codex 需要具有重试、显式用户代理标头和异步视频轮询功能的可靠 AI/ML API 媒体生成时使用。
+description_en: "Generate images or videos via AIMLAPI as prompted. Used when Codex requires reliable AI/ML API media generation with retries, explicit user-agent headers, and asynchronous video polling."
+description_ar: "قم بإنشاء صور أو مقاطع فيديو عبر AIMLAPI كما هو مطلوب. يُستخدم عندما يتطلب Codex إنشاء وسائط موثوقة AI/ML API مع إعادة المحاولة، ورؤوس وكيل المستخدم الصريحة، واستقصاء الفيديو غير المتزامن."
+description_ms: "Jana imej atau video melalui AIMLAPI berdasarkan gesaan. Gunakan apabila Codex memerlukan penjanaan media AI/ML API yang boleh dipercayai dengan cuba semula, pengepala ejen pengguna eksplisit dan pengundian video tak segerak."
+description_vi: "Tạo hình ảnh hoặc video bằng AIMLAPI theo gợi ý. Dùng khi Codex cần tạo phương tiện AI/ML API đáng tin cậy với tính năng thử lại, tiêu đề user agent rõ ràng và thăm dò video bất đồng bộ."
 env:
   - AIMLAPI_API_KEY
 primaryEnv: AIMLAPI_API_KEY

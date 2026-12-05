@@ -5,6 +5,10 @@ description: |
   Use when: 需要获取多个摄像头实时画面、批量抓图存档、监控画面采集、定时抓图任务。
   
   ⚠️ 安全要求：必须设置 EZVIZ_APP_KEY 和 EZVIZ_APP_SECRET 环境变量，使用最小权限凭证。
+description_en: "EZVIZ batch snapshot skill. Supports simultaneous snapshots from multiple devices, automatically manages Token, and optionally downloads images locally. Use when: you need to capture real-time feeds from multiple cameras, archive batch snapshots, collect surveillance footage, or run scheduled snapshot tasks. ⚠️ Security requirement: EZVIZ_APP_KEY and EZVIZ_APP_SECRET environment variables must be set, using least-privilege credentials."
+description_ar: "مهارة التقاط الصور بالجملة لأجهزة EZVIZ. تدعم التقاط الصور من أجهزة متعددة في آن واحد، وإدارة Token تلقائيًا، وتنزيل الصور محليًا اختياريًا. الاستخدام: عند الحاجة إلى الحصول على صور مباشرة من كاميرات متعددة، أو أرشفة الصور بالجملة، أو جمع صور المراقبة، أو مهام الالتقاط المجدولة. ⚠️ متطلبات الأمان: يجب تعيين متغيري البيئة EZVIZ_APP_KEY وEZVIZ_APP_SECRET، واستخدام بيانات اعتماد بأقل صلاحيات."
+description_ms: "Kemahiran tangkapan imej pukal peranti EZVIZ. Menyokong tangkapan imej serentak berbilang peranti, pengurusan automatik Token dan pilihan muat turun imej ke setempat. Use when: perlu mendapatkan imej masa nyata berbilang kamera, arkib tangkapan imej pukal, pengumpulan imej pemantauan, tugas tangkapan imej berjadual. ⚠️ Keperluan keselamatan: wajib menetapkan pemboleh ubah persekitaran EZVIZ_APP_KEY dan EZVIZ_APP_SECRET, gunakan kelayakan keistimewaan minimum."
+description_vi: "Kỹ năng chụp ảnh hàng loạt thiết bị Ezviz. Hỗ trợ chụp ảnh đồng thời nhiều thiết bị, tự động quản lý Token và tùy chọn tải ảnh về máy. Use when: Cần lấy hình ảnh thời gian thực từ nhiều camera, lưu trữ chụp ảnh hàng loạt, thu thập hình ảnh giám sát, tác vụ chụp ảnh định kỳ. ⚠️ Yêu cầu bảo mật: Bắt buộc đặt biến môi trường EZVIZ_APP_KEY và EZVIZ_APP_SECRET, sử dụng thông tin xác thực quyền tối thiểu."
 metadata:
   openclaw:
     emoji: "📸"

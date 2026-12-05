@@ -1,6 +1,10 @@
 ---
 name: grc-agent-soc2-quality-review
 description: 使用 SOC 2 质量协会标准（结构、物质、来源）评估 SOC 2 报告质量。在审查供应商 SOC 2 类型 1/类型 2 报告、对报告可信度进行分类、生成风险备忘录或准备尽职后续问题和证据请求时使用。
+description_en: "Assess SOC 2 report quality using SOC 2 Quality Association criteria (structure, substance, source). Use when reviewing vendor SOC 2 Type 1/Type 2 reports, classifying report credibility, generating risk memos, or preparing due diligence follow-up questions and evidence requests."
+description_ar: "قم بتقييم جودة تقرير SOC 2 باستخدام معايير جمعية الجودة SOC 2 (الهيكل، المادة، المصدر). يُستخدم عند مراجعة تقارير SOC 2 للموردين من النوع 1/النوع 2، أو تصنيف مصداقية التقرير، أو إنشاء مذكرات المخاطر، أو إعداد أسئلة متابعة العناية الواجبة وطلبات الأدلة."
+description_ms: "Nilai kualiti laporan SOC 2 menggunakan piawaian Persatuan Kualiti SOC 2 (struktur, substans, sumber). Digunakan semasa menyemak laporan SOC 2 Jenis 1/Jenis 2 pembekal, mengelaskan kebolehpercayaan laporan, menjana memo risiko atau menyediakan soalan susulan dan permintaan bukti usaha wajar."
+description_vi: "Đánh giá chất lượng báo cáo SOC 2 bằng tiêu chuẩn của Hiệp hội Chất lượng SOC 2 (cấu trúc, nội dung, nguồn gốc). Dùng khi xem xét báo cáo SOC 2 Loại 1/Loại 2 của nhà cung cấp, phân loại độ tin cậy của báo cáo, tạo bản ghi nhớ rủi ro hoặc chuẩn bị câu hỏi theo dõi thẩm định và yêu cầu bằng chứng."
 
 ---
 

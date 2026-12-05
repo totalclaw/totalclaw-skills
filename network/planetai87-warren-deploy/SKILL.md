@@ -1,6 +1,10 @@
 ---
 name: warren-deploy
 description: 在 MegaETH 区块链上永久部署网站和文件。 AI 代理通过使用 SSTORE2 字节码存储在链上部署 HTML 来对网络进行压力测试。代理商自己支付汽油费。
+description_en: "Deploy websites and files permanently on the MegaETH blockchain. The AI ​​agent stress-tests the network by deploying HTML on-chain using SSTORE2 bytecode storage. Agents pay for their own gas."
+description_ar: "انشر مواقع الويب والملفات بشكل دائم على MegaETH blockchain. يقوم وكيل الذكاء الاصطناعي باختبار الشبكة من خلال نشر HTML على السلسلة باستخدام تخزين الكود الثانوي SSTORE2. يدفع الوكلاء ثمن الغاز الخاص بهم."
+description_ms: "Deploy laman web dan fail secara kekal pada blok rantai MegaETH. Ejen AI menguji tekanan rangkaian dengan menggunakan storan bait SSTORE2 untuk deploy HTML pada rantaian. Ejen membayar yuran gas sendiri."
+description_vi: "Triển khai vĩnh viễn trang web và tệp trên blockchain MegaETH. AI agent kiểm tra tải mạng bằng cách triển khai HTML trên chuỗi dùng lưu trữ bytecode SSTORE2. Agent tự trả phí gas."
 metadata: {"openclaw":{"emoji":"⛓️","homepage":"https://megawarren.xyz","requires":{"anyBins":["node"]}}}
 user-invocable: true
 ---

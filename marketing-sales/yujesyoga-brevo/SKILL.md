@@ -2,6 +2,10 @@
 name: brevo
 version: 1.0.0
 description: Brevo（以前称为 Sendinblue）电子邮件营销 API，用于管理联系人、列表、发送交易电子邮件和营销活动。在导入联系人、发送电子邮件、管理订阅或使用电子邮件自动化时使用。
+description_en: "Brevo (formerly Sendinblue) Email Marketing API for managing contacts, lists, sending transactional emails, and campaigns. Use when importing contacts, sending emails, managing subscriptions, or using email automation."
+description_ar: "Brevo (Sendinblue سابقًا) للتسويق عبر البريد الإلكتروني API لإدارة جهات الاتصال والقوائم وإرسال رسائل البريد الإلكتروني الخاصة بالمعاملات والحملات. يُستخدم عند استيراد جهات الاتصال أو إرسال رسائل البريد الإلكتروني أو إدارة الاشتراكات أو استخدام أتمتة البريد الإلكتروني."
+description_ms: "Pemasaran e-mel Brevo (dahulunya Sendinblue) API, untuk mengurus kenalan, senarai, menghantar e-mel transaksi dan kempen. Gunakan semasa mengimport kenalan, menghantar e-mel, mengurus langganan atau menggunakan automasi e-mel."
+description_vi: "Brevo (trước đây là Sendinblue) tiếp thị qua email API, dùng để quản lý liên hệ, danh sách, gửi email giao dịch và chiến dịch. Sử dụng khi nhập liên hệ, gửi email, quản lý đăng ký hoặc dùng tự động hóa email."
 
 ---
 

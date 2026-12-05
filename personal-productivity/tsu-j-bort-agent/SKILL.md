@@ -3,6 +3,10 @@ name: bort-agent
 version: 1.0.0
 description: |
   通过 BAP-578 与 BNB 链上的 BORT AI 代理交互。向自主 NFT 代理发送消息，检查其链上身份和状态，并通过其 AI 灵魂进行通信。当用户想要与 BORT 代理对话、验证代理的链上身份、检查代理状态或与 BNB 链上的 BAP-578 代理交互时使用。
+description_en: "Interact with the BORT AI agent on BNB Chain via BAP-578. Send messages to the autonomous NFT agent, check its on-chain identity and status, and communicate through its AI soul. Use when users want to talk to the BORT agent, verify the agent's on-chain identity, check agent status or interact with BAP-578 agents on BNB Chain."
+description_ar: "التفاعل مع وكيل BORT AI على سلسلة BNB عبر BAP-578. إرسال رسائل إلى وكيل NFT مستقل، فحص هويته على السلسلة وحالته، والتواصل عبر روحه الذكية. استخدمها عندما يريد المستخدم التحدث إلى وكيل BORT، أو التحقق من هوية الوكيل على السلسلة، أو فحص حالة الوكيل، أو التفاعل مع وكيل BAP-578 على سلسلة BNB."
+description_ms: "Berinteraksi dengan ejen BORT AI pada rantaian BNB melalui BAP-578. Hantar mesej kepada ejen NFT autonomi, semak identiti dan statusnya pada rantaian, dan berkomunikasi melalui jiwa AI-nya. Gunakan apabila pengguna ingin Sembang dengan ejen BORT, mengesahkan identiti ejen pada rantaian, menyemak status ejen atau berinteraksi dengan ejen BAP-578 pada rantaian BNB."
+description_vi: "Tương tác với tác nhân BORT AI trên BNB Chain qua BAP-578. Gửi tin nhắn đến tác nhân NFT tự trị, kiểm tra danh tính và trạng thái trên chuỗi của nó, và giao tiếp qua linh hồn AI của nó. Sử dụng khi người dùng muốn Trò chuyện với tác nhân BORT, xác minh danh tính trên chuỗi của tác nhân, kiểm tra trạng thái tác nhân hoặc tương tác với tác nhân BAP-578 trên BNB Chain."
 
 ---
 

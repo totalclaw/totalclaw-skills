@@ -1,6 +1,10 @@
 ---
 name: "env-secrets-manager"
 description: 环境与秘密经理
+description_en: "Environment and Secrets Manager"
+description_ar: "مدير البيئة والأسرار"
+description_ms: "Pengurus persekitaran dan rahsia"
+description_vi: "Môi trường và quản lý bí mật"
 
 ---
 

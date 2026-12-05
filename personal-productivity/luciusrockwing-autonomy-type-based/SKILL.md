@@ -3,6 +3,10 @@ name: autonomy-type-based
 version: 1.0.0
 description: |
   基于类型的自治任务队列系统。按类型（研究、写作、分析、维护）对任务进行分类，并让自主权仅处理增值任务，而 cron 处理维护。当您希望对特定任务类型进行自主工作、最大限度地提高令牌效率并在自主工作和计划​​​​维护之间保持明确的关注点分离时使用。
+description_en: "Type-based autonomous task queue system. Classify tasks by type (research, writing, analysis, maintenance) and let autonomy handle only value-adding tasks while cron handles maintenance. Use when you want autonomous work on specific task types, maximize token efficiency, and maintain a clear separation of concerns between autonomous work and scheduled maintenance."
+description_ar: "نظام قائمة مهام ذاتية التشغيل قائم على النوع. يصنّف المهام حسب النوع (بحث، كتابة، تحليل، صيانة) ويتيح للاستقلالية معالجة المهام ذات القيمة المضافة فقط، بينما يتولى cron الصيانة. يُستخدم عندما تريد العمل الذاتي على أنواع مهام محددة، وتعظيم كفاءة الرموز، والحفاظ على فصل واضح بين العمل الذاتي والصيانة المخططة."
+description_ms: "Sistem baris gilir tugas autonomi berasaskan jenis. Klasifikasikan tugas mengikut jenis (penyelidikan, penulisan, analisis, penyelenggaraan) dan biarkan autonomi hanya mengendalikan tugas bernilai tambah, manakala cron mengendalikan penyelenggaraan. Gunakan apabila anda ingin melakukan kerja autonomi untuk jenis tugas tertentu, memaksimumkan kecekapan token dan mengekalkan pemisahan kebimbangan yang jelas antara kerja autonomi dan penyelenggaraan berjadual."
+description_vi: "Hệ thống hàng đợi nhiệm vụ tự trị dựa trên loại. Phân loại nhiệm vụ theo loại (nghiên cứu, viết, phân tích, bảo trì), và để quyền tự trị chỉ xử lý nhiệm vụ gia tăng giá trị, còn cron xử lý bảo trì. Dùng khi bạn muốn thực hiện công việc tự trị cho một loại nhiệm vụ cụ thể, tối đa hóa hiệu quả token và duy trì sự tách biệt rõ ràng giữa công việc tự trị và bảo trì theo kế hoạch."
 metadata:
   openclaw:
     emoji: "🏷️"

@@ -1,6 +1,10 @@
 ---
 name: bangunai-blog-manager
 description: 在管理 BangunAI 博客内容、自动化博客工作流程以及使用 BangunAI 约定编写 MDX 文章时使用。支持类似黑曜石的功能（标注、美人鱼、LaTeX、维基链接、反向链接、图形视图）。
+description_en: "Used when managing BangunAI blog content, automating blog workflows, and writing MDX articles using BangunAI conventions. Supports Obsidian-like features (annotations, mermaid, LaTeX, wiki links, backlinks, graph view)."
+description_ar: "يُستخدم عند إدارة محتوى مدونة BangunAI، وأتمتة سير عمل المدونة، وكتابة مقالات MDX باستخدام اصطلاحات BangunAI. يدعم ميزات تشبه Obsidian (الشروح، Mermaid، LaTeX، روابط ويكي، الروابط الخلفية، عرض الرسم البياني)."
+description_ms: "Gunakan semasa mengurus kandungan blog BangunAI, mengautomasikan aliran kerja blog dan menulis artikel MDX mengikut konvensyen BangunAI. Menyokong ciri seperti Obsidian (callout, mermaid, LaTeX, pautan wiki, pautan balik, paparan graf)."
+description_vi: "Sử dụng khi quản lý nội dung blog BangunAI, tự động hóa quy trình blog BangunAI và viết bài MDX theo quy ước BangunAI. Hỗ trợ các tính năng kiểu Obsidian (chú thích, Mermaid, LaTeX, liên kết wiki, liên kết ngược, chế độ xem đồ thị)."
 
 ---
 

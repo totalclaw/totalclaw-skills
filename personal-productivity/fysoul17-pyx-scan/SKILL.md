@@ -5,6 +5,14 @@ description: |
   调用 PYX 扫描仪 API 来检索信任状态、风险评分和安全性
   推荐。当代理需要验证技能安全或用户说时使用
   “这样安全吗”、“检查技能”、“扫描技能”、“验证工具”、“pyx 扫描”。
+description_en: >-
+  Before installing or using an AI agent skill, check whether the skill is safe. Call the PYX scanner API to retrieve trust status, risk score, and security recommendations. Use when an agent needs to verify skill safety or the user says "is this safe", "check the skill", "scan the skill", "verify the tool", "pyx scan".
+description_ar: >-
+  قبل تثبيت أو استخدام مهارة وكيل ذكاء اصطناعي، تحقق أولًا مما إذا كانت آمنة. استدعِ ماسح PYX API لاسترجاع حالة الثقة ودرجة المخاطر وتوصيات الأمان. استخدمه عندما يحتاج الوكيل إلى التحقق من أمان مهارة أو يقول المستخدم "هل هذا آمن"، "تحقق من المهارة"، "امسح المهارة"، "تحقق من الأداة"، "مسح pyx".
+description_ms: >-
+  Sebelum memasang atau menggunakan Kemahiran ejen AI, semak sama ada Kemahiran itu selamat. Panggil pengimbas PYX API untuk mendapatkan status kepercayaan, skor risiko dan cadangan keselamatan. Gunakan apabila ejen perlu mengesahkan keselamatan Kemahiran atau pengguna berkata "adakah ini selamat", "semak Kemahiran", "imbas Kemahiran", "sahkan alat", "imbas pyx".
+description_vi: >-
+  Trước khi cài đặt hoặc sử dụng Kỹ năng của tác nhân AI, hãy kiểm tra xem Kỹ năng đó có an toàn không. Gọi trình quét PYX API để lấy trạng thái tin cậy, điểm rủi ro và khuyến nghị bảo mật. Sử dụng khi tác nhân cần xác minh Kỹ năng an toàn hoặc người dùng nói "cái này có an toàn không", "kiểm tra Kỹ năng", "quét Kỹ năng", "xác minh công cụ", "quét pyx".
 allowed-tools: WebFetch, Bash(curl *)
 argument-hint: "[owner/name]"
 ---

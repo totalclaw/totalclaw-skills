@@ -1,6 +1,10 @@
 ---
 name: anylist
 description: 通过 AnyList 管理杂货和购物清单。当用户询问购物清单、杂货或添加/核对要购买的物品时使用。
+description_en: "Manage groceries and shopping lists with AnyList. Used when the user is asking for shopping lists, groceries, or adding/checking items to purchase."
+description_ar: "إدارة البقالة وقوائم التسوق مع AnyList. يتم استخدامه عندما يطلب المستخدم قوائم التسوق أو البقالة أو إضافة/التحقق من العناصر للشراء."
+description_ms: "Urus senarai barangan runcit dan beli-belah melalui AnyList. Gunakan apabila pengguna bertanya tentang senarai beli-belah, barangan runcit atau menambah/menyemak item untuk dibeli."
+description_vi: "Quản lý danh sách tạp hóa và mua sắm qua AnyList. Sử dụng khi người dùng hỏi về danh sách mua sắm, tạp hóa hoặc thêm/kiểm tra các mặt hàng cần mua."
 homepage: https://www.anylist.com
 metadata:
   clawdbot:

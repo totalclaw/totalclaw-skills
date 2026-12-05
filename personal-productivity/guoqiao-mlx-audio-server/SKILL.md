@@ -1,6 +1,10 @@
 ---
 name: mlx-audio-server
 description: 用于 STT/TTS 的本地 24x7 OpenAI 兼容 API 服务器，由 Mac 上的 MLX 提供支持。
+description_en: "Local 24x7 OpenAI compatible API server for STT/TTS, powered by MLX on Mac."
+description_ar: "خادم OpenAI محلي 24 × 7 متوافق API لـ STT/TTS، مدعوم بواسطة MLX على Mac."
+description_ms: "Pelayan API serasi OpenAI 24x7 setempat untuk STT/TTS, dikuasakan oleh MLX pada Mac."
+description_vi: "Máy chủ API tương thích OpenAI cục bộ 24x7 cho STT/TTS, được hỗ trợ bởi MLX trên Mac."
 metadata: {"openclaw":{"always":true,"emoji":"🦞","homepage":"https://github.com/guoqiao/skills/blob/main/mlx-audio-server/mlx-audio-server/SKILL.md","os":["darwin"],"requires":{"bins":["brew"]}}}
 ---
 

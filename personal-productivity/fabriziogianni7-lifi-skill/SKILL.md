@@ -1,6 +1,10 @@
 ---
 name: lifi
 description: v4 - 使用 LI.FI API 进行跨链和同链交换、桥接和合约调用。在引用路由、验证链/代币、构建交易请求和跟踪状态时使用。
+description_en: "v4 - Use LI.FI API for cross-chain and same-chain exchanges, bridging and contract calls. Used when referencing routes, validating chains/tokens, building transaction requests, and tracking status."
+description_ar: "الإصدار 4 - استخدم LI.FI API للتبادلات عبر السلسلة ونفس السلسلة، ومكالمات التجسير والعقود. يُستخدم عند الرجوع إلى المسارات والتحقق من صحة السلاسل/الرموز المميزة وبناء طلبات المعاملات وحالة التتبع."
+description_ms: "v4 - Gunakan LI.FI API untuk pertukaran merentas rantaian dan dalam rantaian, jambatan dan panggilan kontrak. Gunakan semasa merujuk laluan, mengesahkan rantaian/token, membina permintaan transaksi dan menjejak status."
+description_vi: "v4 - Sử dụng LI.FI API để hoán đổi chuỗi chéo và cùng chuỗi, cầu nối và gọi hợp đồng. Dùng khi tham chiếu tuyến đường, xác minh chuỗi/token, xây dựng yêu cầu giao dịch và theo dõi trạng thái."
 homepage: https://docs.li.fi/
 metadata:
   {

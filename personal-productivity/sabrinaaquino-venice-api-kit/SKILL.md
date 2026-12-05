@@ -1,6 +1,10 @@
 ---
 name: venice-api-kit
 description: 完整的 Venice AI API 工具包 - 图像生成、视频、音频、嵌入、转录、字符、模型和管理功能。以隐私为中心的推理，数据保留为零。
+description_en: "Complete Venice AI API toolkit - image generation, video, audio, embedding, transcription, character, model and management functions. Privacy-centric reasoning with zero data retention."
+description_ar: "مجموعة أدوات Venice AI API الكاملة - إنشاء الصور والفيديو والصوت والتضمين والنسخ والشخصية والنموذج ووظائف الإدارة. المنطق المرتكز على الخصوصية مع عدم الاحتفاظ بالبيانات."
+description_ms: "Kit alat Venice AI API lengkap - penjanaan imej, video, audio, embedding, transkripsi, aksara, model dan fungsi pengurusan. Penaakulan berfokus privasi, sifar penyimpanan data."
+description_vi: "Bộ công cụ API Venice AI hoàn chỉnh - tạo hình ảnh, video, âm thanh, nhúng, chép lời, ký tự, mô hình và chức năng quản lý. Suy luận lấy quyền riêng tư làm trung tâm, không lưu giữ dữ liệu."
 homepage: https://venice.ai
 metadata:
   {

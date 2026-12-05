@@ -1,6 +1,10 @@
 ---
 name: video-watcher
 description: 从 YouTube 和 Bilibili 视频中获取并阅读文字记录。当您需要总结视频、回答有关其内容的问题或从中提取信息时使用。
+description_en: "Obtain and read transcripts from YouTube and Bilibili videos. Use when you need to summarize a video, answer questions about its content, or extract information from it."
+description_ar: "احصل على النصوص وقراءتها من مقاطع فيديو YouTube وBilibili. يُستخدم عندما تحتاج إلى تلخيص مقطع فيديو، أو الإجابة عن أسئلة حول محتواه، أو استخراج معلومات منه."
+description_ms: "Dapatkan dan baca transkrip daripada video YouTube dan Bilibili. Gunakan apabila anda perlu merumuskan video, menjawab soalan tentang kandungannya atau mengekstrak maklumat daripadanya."
+description_vi: "Lấy và đọc bản ghi văn bản từ video YouTube và Bilibili. Dùng khi bạn cần tóm tắt video, trả lời câu hỏi về nội dung hoặc trích xuất thông tin từ đó."
 author: adapted from youtube-watcher
 version: 1.1.0
 triggers:

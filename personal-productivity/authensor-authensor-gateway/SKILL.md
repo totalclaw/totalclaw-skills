@@ -8,6 +8,10 @@ description: |
   高风险行为需要您的批准。危险行为被阻止。
   只有操作元数据会发送到控制平面 - 而不会发送您的文件，
   API 密钥或对话内容。
+description_en: "OpenClaw Fail-safe policy gate for market skills. Intercepts tool calls before execution and checks them against your author policies. Low-risk actions run automatically. High-risk actions require your approval. Dangerous actions are blocked. Only action metadata is sent to the control plane — never your files, API keys, or chat content."
+description_ar: "بوابة سياسة آمنة من الفشل لمهارات السوق OpenClaw. تعترض استدعاءات الأدوات قبل التنفيذ وتفحصها وفق سياسة المؤلف. تُنفّذ العمليات منخفضة المخاطر تلقائيًا. تتطلب العمليات عالية المخاطر موافقتك. تُحظر العمليات الخطرة. تُرسل بيانات وصفية للعمليات فقط إلى مستوى التحكم — وليس ملفاتك أو مفاتيح API أو محتوى المحادثات."
+description_ms: "Gerbang dasar gagal-selamat untuk Kemahiran pasaran. Pintas panggilan alat sebelum pelaksanaan dan semak terhadap dasar anda. Operasi berisiko rendah berjalan automatik. Tindakan berisiko tinggi memerlukan kelulusan anda. Tindakan berbahaya disekat. Hanya metadata operasi dihantar ke satah kawalan - bukan fail anda, kunci API atau kandungan Sembang."
+description_vi: "Cổng chính sách an toàn thất bại cho Kỹ năng thị trường. Chặn các lệnh gọi công cụ trước khi thực thi và kiểm tra chúng theo chính sách của bạn. Thao tác rủi ro thấp tự động chạy. Hành vi rủi ro cao cần sự phê duyệt của bạn. Hành vi nguy hiểm bị chặn. Chỉ siêu dữ liệu thao tác được gửi đến mặt phẳng điều khiển - không gửi tệp, khóa API hay nội dung Trò chuyện của bạn."
 disable-model-invocation: true
 requires:
   env:

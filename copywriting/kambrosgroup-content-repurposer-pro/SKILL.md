@@ -2,6 +2,10 @@
 name: content-repurposer
 description: |
   将长篇内容转换为多种格式以进行分发。自动将博客文章、文章或文字记录转换为 Twitter/X 线程、LinkedIn 帖子、电子邮件通讯和社交媒体片段。当您需要最大限度地扩大内容覆盖范围而无需从头开始重写时、重新调整网络研讨会记录的用途或从现有资源创建内容日历时，请使用。
+description_en: "Convert long-form content into multiple formats for distribution. Automatically turn blog posts, articles, or transcripts into Twitter/X threads, LinkedIn posts, email newsletters, and social media snippets. Use when you need to maximize content reach without rewriting from scratch, repurpose webinar recordings, or create a content calendar from existing assets."
+description_ar: "حوّل المحتوى الطويل إلى تنسيقات متعددة للتوزيع. حوّل مقالات المدونات أو المقالات أو النصوص تلقائيًا إلى سلاسل Twitter/X ومنشورات LinkedIn ونشرات بريدية ومقتطفات لوسائل التواصل الاجتماعي. استخدمه عندما تحتاج إلى تعظيم وصول المحتوى دون إعادة كتابة من الصفر، أو إعادة استخدام نصوص الندوات عبر الويب، أو إنشاء تقويم محتوى من موارد موجودة."
+description_ms: "Tukar kandungan panjang kepada pelbagai format untuk pengedaran. Automatik tukar catatan blog, artikel atau transkrip kepada utas Twitter/X, siaran LinkedIn, surat berita e-mel dan coretan media sosial. Digunakan apabila anda perlu memaksimumkan jangkauan kandungan tanpa menulis semula dari awal, menggunakan semula rekod webinar atau mencipta kalendar kandungan daripada sumber sedia ada."
+description_vi: "Chuyển đổi nội dung dài thành nhiều định dạng để phân phối. Tự động chuyển bài viết blog, bài báo hoặc bản ghi thành chuỗi Twitter/X, bài đăng LinkedIn, bản tin email và đoạn trích mạng xã hội. Dùng khi bạn cần tối đa hóa phạm vi tiếp cận nội dung mà không phải viết lại từ đầu, tái sử dụng bản ghi hội thảo trực tuyến hoặc tạo lịch nội dung từ tài nguyên sẵn có."
 
 ---
 

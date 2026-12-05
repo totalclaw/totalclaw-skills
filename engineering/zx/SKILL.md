@@ -2,6 +2,10 @@
 name: zx
 description: |
   使用 Google zx 编写 shell 脚本的综合指南 — 一种使用 JavaScript/TypeScript 编写更好脚本的工具。在编写、调试或重构 zx 脚本（使用 zx 的 .mjs、.js、.ts 文件）、从 JavaScript 执行 shell 命令、使用 ProcessPromise/ProcessOutput API、管道流、配置 zx 选项或使用 zx CLI 时使用。  请勿用于与 shell 脚本编写无关的一般 Node.js 问题。
+description_en: "A comprehensive guide to writing shell scripts with Google zx — a tool for writing better scripts with JavaScript/TypeScript. Use when writing, debugging, or refactoring zx scripts (.mjs, .js, .ts files using zx), executing shell commands from JavaScript, using the ProcessPromise/ProcessOutput API, piping streams, configuring zx options, or using the zx CLI. Do not use for general Node.js questions unrelated to shell scripting."
+description_ar: "دليل شامل لكتابة سكربتات shell باستخدام Google zx — أداة لكتابة سكربتات أفضل باستخدام JavaScript/TypeScript. استخدمه عند كتابة أو تصحيح أو إعادة هيكلة سكربتات zx (ملفات .mjs و.js و.ts التي تستخدم zx)، أو تنفيذ أوامر shell من JavaScript، أو استخدام واجهة ProcessPromise/ProcessOutput، أو تدفقات الأنابيب، أو تكوين خيارات zx، أو استخدام zx CLI. لا تستخدمه لمشكلات Node.js العامة غير المتعلقة بكتابة سكربتات shell."
+description_ms: "Panduan menyeluruh untuk menulis skrip shell menggunakan Google zx — alat untuk menulis skrip yang lebih baik dengan JavaScript/TypeScript. Gunakan semasa menulis, menyahpepijat atau membina semula skrip zx (fail .mjs, .js, .ts yang menggunakan zx), melaksanakan arahan shell daripada JavaScript, menggunakan API ProcessPromise/ProcessOutput, aliran paip, mengkonfigurasi pilihan zx atau menggunakan zx CLI. Jangan gunakan untuk isu Node.js umum yang tidak berkaitan dengan penulisan skrip shell."
+description_vi: "Hướng dẫn toàn diện về viết shell script bằng Google zx — công cụ viết script tốt hơn bằng JavaScript/TypeScript. Dùng khi viết, gỡ lỗi hoặc tái cấu trúc script zx (tệp .mjs, .js, .ts dùng zx), thực thi lệnh shell từ JavaScript, dùng API ProcessPromise/ProcessOutput, luồng pipe, cấu hình tùy chọn zx hoặc dùng zx CLI. Không dùng cho các vấn đề Node.js chung không liên quan đến viết shell script."
 
 ---
 

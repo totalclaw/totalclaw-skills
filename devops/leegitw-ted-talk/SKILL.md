@@ -2,6 +2,10 @@
 name: ted-talk
 version: 1.0.2
 description: 将技术见解转化为包含具体示例和问答的完整 40-50 分钟 TED 式演讲
+description_en: "Turn technical insights into a full 40-50 minute TED-style talk with concrete examples and Q&A"
+description_ar: "قم بتحويل الأفكار التقنية إلى محادثة كاملة بأسلوب TED مدتها 40-50 دقيقة مع أمثلة ملموسة وأسئلة وأجوبة"
+description_ms: "Tukar pandangan teknikal kepada ceramah gaya TED lengkap 40-50 minit dengan contoh konkrit dan soal jawab"
+description_vi: "Chuyển hiểu biết kỹ thuật thành bài nói TED hoàn chỉnh 40-50 phút với ví dụ cụ thể và hỏi đáp"
 author: Live Neon <hello@liveneon.ai>
 homepage: https://github.com/live-neon/skills/tree/main/creative/ted-talk
 repository: leegitw/ted-talk

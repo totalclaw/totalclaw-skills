@@ -1,6 +1,10 @@
 ---
 name: api-security-best-practices
 description: "Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities"
+description_zh: "实施安全的 API 设计模式，包括身份验证、授权、输入验证、速率限制以及对常见 API 漏洞的防护"
+description_ar: "نفّذ أنماط تصميم API آمنة تشمل المصادقة والتفويض والتحقق من المدخلات وتحديد المعدل والحماية من ثغرات API الشائعة"
+description_ms: "Laksanakan corak reka bentuk API yang selamat termasuk pengesahan, kebenaran, pengesahan input, pengehadan kadar dan perlindungan terhadap kelemahan API biasa"
+description_vi: "Triển khai các mẫu thiết kế API an toàn bao gồm xác thực, ủy quyền, kiểm tra đầu vào, giới hạn tốc độ và bảo vệ chống các lỗ hổng API phổ biến"
 author: 무펭이 🐧
 ---
 

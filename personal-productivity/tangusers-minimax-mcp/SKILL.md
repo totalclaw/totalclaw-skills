@@ -2,6 +2,10 @@
 name: minimax-mcp
 description: |
   MiniMax MCP 服务器用于网络搜索和图像理解。在需要时使用：(1) 通过 MiniMax API 进行 Web 搜索，(2) 分析/描述图像，(3) 从 URL 中提取内容。需要 MINIMAX_API_KEY（中国：api.minimaxi.com，全球：api.minimax.io）。
+description_en: "MiniMax MCP server for web search and image understanding. Use when: (1) web search via the MiniMax API, (2) analyzing/describing images, (3) extracting content from URL. Requires MINIMAX_API_KEY (China: api.minimaxi.com, global: api.minimax.io)."
+description_ar: "خادم MiniMax MCP للبحث على الويب وفهم الصور. استخدمه عند الحاجة: (1) البحث على الويب عبر MiniMax API، (2) تحليل/وصف الصور، (3) استخراج المحتوى من URL. يتطلب MINIMAX_API_KEY (الصين: api.minimaxi.com، عالميًا: api.minimax.io)."
+description_ms: "Pelayan MiniMax MCP untuk carian web dan pemahaman imej. Gunakan apabila perlu: (1) Carian web melalui MiniMax API, (2) analisis/huraikan imej, (3) ekstrak kandungan daripada URL. Memerlukan MINIMAX_API_KEY (China: api.minimaxi.com, global: api.minimax.io)."
+description_vi: "Máy chủ MiniMax MCP dùng cho tìm kiếm web và hiểu hình ảnh. Dùng khi cần: (1) tìm kiếm web qua MiniMax API, (2) phân tích/mô tả hình ảnh, (3) trích xuất nội dung từ URL. Cần MINIMAX_API_KEY (Trung Quốc: api.minimaxi.com, toàn cầu: api.minimax.io)."
 metadata:
   {
     "openclaw":

@@ -1,6 +1,10 @@
 ---
 name: route
 description: 获取两点之间的详细路线，包括距离、持续时间和可选的路线规划方向。当您需要导航说明或估计位置之间的旅行时间时使用。
+description_en: "Get detailed directions between two points, including distance, duration, and optional route planning directions. Use when you need navigation instructions or estimated travel time between locations."
+description_ar: "احصل على اتجاهات مفصلة بين نقطتين، بما في ذلك المسافة والمدة واتجاهات تخطيط المسار الاختيارية. استخدمه عندما تحتاج إلى تعليمات التنقل أو وقت السفر المقدر بين المواقع."
+description_ms: "Dapatkan laluan terperinci antara dua titik, termasuk jarak, tempoh dan arah perancangan laluan pilihan. Gunakan apabila anda memerlukan arahan navigasi atau anggaran masa perjalanan antara lokasi."
+description_vi: "Lấy chỉ đường chi tiết giữa hai điểm, bao gồm khoảng cách, thời gian và chỉ dẫn lộ trình tùy chọn. Dùng khi bạn cần hướng dẫn điều hướng hoặc ước tính thời gian di chuyển giữa các địa điểm."
 metadata: {"clawdbot":{"emoji":"🧭","requires":{"env":["CAMINO_API_KEY"],"binaries":["curl","jq"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

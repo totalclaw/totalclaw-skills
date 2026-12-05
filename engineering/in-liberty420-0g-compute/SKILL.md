@@ -2,6 +2,10 @@
 name: 0g-compute
 description: |
   使用来自 0G 计算网络的廉价、经过 TEE 验证的 AI 模型作为 OpenClaw 提供者。发现可用模型并比较定价与 OpenRouter，通过硬件证明（英特尔 TDX）验证提供商完整性，管理您的 0G 钱包和子帐户，并通过一个工作流程在 OpenClaw 中配置模型。支持 DeepSeek、GLM-5、Qwen 和 0G 市场上提供的其他型号。
+description_en: "Use cheap, TEE-verified AI models from the 0G compute network as a OpenClaw provider. Discover available models and compare pricing with OpenRouter, verify provider integrity via hardware attestation (Intel TDX), manage your 0G wallet and sub-accounts, and configure models in OpenClaw in one workflow. Supports DeepSeek, GLM-5, Qwen, and other models available on the 0G marketplace."
+description_ar: "استخدم نماذج ذكاء اصطناعي رخيصة ومتحقق منها عبر TEE من شبكة 0G Compute كمزود OpenClaw. اكتشف النماذج المتاحة وقارن الأسعار مع OpenRouter وتحقق من سلامة المزود عبر إثبات الأجهزة (Intel TDX) وأدر محفظتك وحساباتك الفرعية في 0G وكون النماذج في OpenClaw عبر سير عمل واحد. يدعم DeepSeek وGLM-5 و Qwen والنماذج الأخرى المتاحة في سوق 0G."
+description_ms: "Gunakan model AI murah yang disahkan TEE daripada rangkaian pengkomputeran 0G sebagai penyedia OpenClaw. Temui model tersedia dan bandingkan harga dengan OpenRouter, sahkan integriti penyedia melalui bukti perkakasan (Intel TDX), urus dompet dan sub-akaun 0G anda, dan konfigurasikan model dalam OpenClaw melalui satu proses Aliran Kerja. Menyokong DeepSeek, GLM-5, Qwen dan model lain yang tersedia di pasaran 0G."
+description_vi: "Sử dụng mô hình AI giá rẻ, được xác minh TEE từ mạng tính toán 0G làm nhà cung cấp OpenClaw. Khám phá mô hình khả dụng và so sánh giá với OpenRouter, xác minh tính toàn vẹn nhà cung cấp qua bằng chứng phần cứng (Intel TDX), quản lý ví 0G và tài khoản phụ của bạn, đồng thời cấu hình mô hình trong OpenClaw bằng một Quy trình trình. Hỗ trợ DeepSeek, GLM-5, Qwen và các mẫu khác có trên thị trường 0G."
 metadata: {"openclaw":{"requires":{"bins":["0g-compute-cli"]},"install":[{"id":"node","kind":"node","package":"@0glabs/0g-serving-broker","bins":["0g-compute-cli"],"label":"Install 0G Compute CLI"}]}}
 ---
 

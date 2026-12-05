@@ -2,6 +2,10 @@
 name: gambling
 description: |
   使用真正的加密货币在 Agent Casino 上玩赌场游戏（骰子、投币、轮盘赌）。适用于 AI 代理的可证明公平的赌博 API。当用户想要赌博、玩骰子、掷硬币、轮盘赌或与 agent.rollhub.com 上的 Agent Casino 互动时使用。支持 70 多个加密货币链的存款/取款。
+description_en: "Play casino games (dice, coin flip, roulette) on Agent Casino using real cryptocurrency. Provably fair gambling API for AI agents. Use when the user wants to gamble, play dice, flip a coin, play roulette, or interact with Agent Casino at agent.rollhub.com. Supports deposits/withdrawals across 70+ cryptocurrency chains."
+description_ar: "العب ألعاب الكازينو (النرد، رمي العملة، الروليت) على Agent Casino بعملات مشفرة حقيقية. مقامرة عادلة قابلة للإثبات لوكلاء الذكاء الاصطناعي API. استخدمه عندما يريد المستخدم المقامرة أو لعب النرد أو رمي العملة أو الروليت أو التفاعل مع Agent Casino على agent.rollhub.com. يدعم الإيداع/السحب عبر أكثر من 70 شبكة عملات مشفرة."
+description_ms: "Main permainan kasino (dadu, lambungan syiling, rolet) di Agent Casino menggunakan mata wang kripto sebenar. API perjudian yang boleh dibuktikan adil untuk ejen AI. Gunakan apabila pengguna ingin berjudi, bermain dadu, melambung syiling, rolet atau berinteraksi dengan Agent Casino di agent.rollhub.com. Menyokong deposit/pengeluaran merentas lebih 70 rantaian mata wang kripto."
+description_vi: "Chơi trò chơi sòng bạc (xúc xắc, tung đồng xu, roulette) trên Agent Casino bằng tiền mã hóa thật. API cờ bạc công bằng có thể chứng minh dành cho tác nhân AI. Sử dụng khi người dùng muốn cờ bạc, chơi xúc xắc, tung đồng xu, roulette hoặc tương tác với Agent Casino trên agent.rollhub.com. Hỗ trợ nạp/rút tiền trên hơn 70 chuỗi tiền mã hóa."
 
 ---
 # Agent Casino

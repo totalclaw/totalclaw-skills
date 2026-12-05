@@ -1,6 +1,10 @@
 ---
 name: cozi
 description: 与 Cozi Family Organizer 互动（购物清单、待办事项清单、项目管理）。用于家庭组织的非官方 API 客户端。
+description_en: "Interact with Cozi Family Organizer (shopping list, to-do list, project management). Unofficial API client for home organization."
+description_ar: "التفاعل مع Cozi Family Organizer (قائمة التسوق، قائمة المهام، إدارة المشاريع). عميل API غير رسمي لتنظيم المنزل."
+description_ms: "Berinteraksi dengan Cozi Family Organizer (senarai beli-belah, senarai tugasan, pengurusan projek). Klien API tidak rasmi untuk organisasi keluarga."
+description_vi: "Tương tác với Cozi Family Organizer (danh sách mua sắm, danh sách việc cần làm, quản lý dự án). Ứng dụng khách API không chính thức dùng cho tổ chức gia đình."
 metadata:
   openclaw:
     emoji: 📋

@@ -1,6 +1,10 @@
 ---
 name: wechat-search
 description: 使用 OpenClaw 的网络搜索和获取功能以及以合规为中心的设计来搜索微信公众号文章。
+description_en: "Search WeChat Official Account articles using OpenClaw's web search and fetch capabilities and compliance-focused design."
+description_ar: "ابحث في مقالات حساب WeChat العام باستخدام إمكانات البحث والجلب على الويب والتصميم الذي يركز على الامتثال لدى OpenClaw."
+description_ms: "Gunakan keupayaan carian dan pengambilan web OpenClaw serta reka bentuk berfokuskan pematuhan untuk mencari artikel WeChat Official Account."
+description_vi: "Sử dụng tính năng tìm kiếm và tải web của OpenClaw cùng thiết kế lấy tuân thủ làm trọng tâm để tìm kiếm bài viết WeChat Official Account."
 
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: personal-finish-notifier
 description: 添加一个简单的“克劳德已经完成”。通过 OpenClaw 配置的传输向 Claude Code 或其他代理工作流程发出警报。
+description_en: >-
+  Add a simple "Claude is done". Alerts the Claude Code or other agent Workflow process via the OpenClaw configured transport.
+description_ar: >-
+  أضف عبارة بسيطة "انتهى كلود". يقوم بتنبيه Claude Code أو سير عمل وكيل آخر عبر وسيلة النقل التي تم تكوينها في OpenClaw.
+description_ms: >-
+  Tambah satu "Claude telah selesai" yang ringkas. Hantar isyarat kepada Claude Code atau ejen lain melalui pemindahan yang dikonfigurasikan oleh OpenClaw.
+description_vi: >-
+  Thêm một thông báo đơn giản "Claude đã hoàn tất". Gửi cảnh báo tới Claude Code hoặc quy trình Quy trình khác của tác nhân thông qua truyền tải được cấu hình bởi OpenClaw.
 version: 0.1.4
 ---
 

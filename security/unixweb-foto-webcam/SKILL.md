@@ -2,6 +2,14 @@
 name: foto-webcam
 description: |
   网络摄像头的列表和快照检索（尤其是 foto-webcam.eu）。当 John 写“网络摄像头 <编号>”、想要维护网络摄像头收藏夹列表，或者来自 foto-webcam.eu 网络摄像头的当前快照图像应在聊天中以 JPG 形式发送时，请使用此技能指南。
+description_en: >-
+  Webcam listing and snapshot retrieval (especially foto-webcam.eu). Use this skill guide when John writes "webcam <number>", wants to maintain a webcam favorites list, or when a current snapshot image from a foto-webcam.eu webcam should be sent as a JPG in chat.
+description_ar: >-
+  قائمة كاميرات الويب واسترجاع اللقطات (خاصة foto-webcam.eu). استخدم دليل المهارة هذا عندما يكتب John "كاميرا ويب <رقم>"، أو يريد الاحتفاظ بقائمة كاميرات ويب مفضلة، أو عندما ينبغي إرسال صورة لقطة حالية من كاميرا ويب foto-webcam.eu في المحادثة بصيغة JPG.
+description_ms: >-
+  Senarai dan carian snapshot kamera web (terutamanya foto-webcam.eu). Gunakan panduan Kemahiran ini apabila John menulis "kamera web <nombor>", ingin menyelenggara senarai kegemaran kamera web, atau imej snapshot semasa daripada kamera web foto-webcam.eu perlu dihantar sebagai JPG dalam sembang.
+description_vi: >-
+  Tra cứu danh sách và ảnh chụp nhanh của webcam (đặc biệt là foto-webcam.eu). Khi John viết "webcam <số>", muốn duy trì danh sách yêu thích webcam, hoặc ảnh chụp nhanh hiện tại từ webcam foto-webcam.eu cần được gửi dưới dạng JPG trong cuộc trò chuyện, hãy dùng hướng dẫn Kỹ năng này.
 
 ---
 

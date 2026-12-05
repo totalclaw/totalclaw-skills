@@ -1,6 +1,10 @@
 ---
 name: "quality-documentation-manager"
 description: 医疗器械质量管理体系文件控制系统管理。涵盖文档编号、版本控制、变更管理和 21 CFR Part 11 合规性。用于文档控制程序、变更控制工作流程、文档编号、版本管理、电子签名合规性或监管文档审查。
+description_en: "Medical device quality management system document control system management. Covers document numbering, version control, change management, and 21 CFR Part 11 compliance. Used for document control procedures, change control procedures, document numbering, version management, electronic signature compliance or regulatory document review."
+description_ar: "نظام إدارة جودة الأجهزة الطبية إدارة نظام مراقبة الوثائق. يغطي ترقيم المستندات، والتحكم في الإصدار، وإدارة التغيير، والامتثال لـ 21 CFR Part 11. يُستخدم لإجراءات التحكم في المستندات أو إجراءات التحكم في التغيير أو ترقيم المستندات أو إدارة الإصدارات أو الامتثال للتوقيع الإلكتروني أو مراجعة المستندات التنظيمية."
+description_ms: "Pengurusan sistem kawalan dokumen sistem pengurusan kualiti peranti perubatan. Merangkumi penomboran dokumen, kawalan versi, pengurusan perubahan dan pematuhan 21 CFR Part 11. Digunakan untuk prosedur kawalan dokumen, proses kawalan perubahan, penomboran dokumen, pengurusan versi, pematuhan tandatangan elektronik atau semakan dokumen kawal selia."
+description_vi: "Quản lý hệ thống kiểm soát tài liệu hệ thống quản lý chất lượng thiết bị y tế. Bao gồm đánh số tài liệu, kiểm soát phiên bản, quản lý thay đổi và tuân thủ 21 CFR Part 11. Dùng cho quy trình kiểm soát tài liệu, quy trình kiểm soát thay đổi, đánh số tài liệu, quản lý phiên bản, tuân thủ chữ ký điện tử hoặc xem xét tài liệu quy định."
 triggers:
   - document control
   - document numbering

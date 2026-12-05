@@ -2,6 +2,10 @@
 name: context-anchor
 version: 1.0.0
 description: 通过扫描内存文件并显示您上次中断的位置，从上下文压缩中恢复。当您刚起床、压实后或当您对自己正在做的事情感到迷失时使用。
+description_en: "Resume from contextual compression by scanning the memory file and showing you where you last left off. Use when you're just getting out of bed, after compacting, or when you feel lost in what you're doing."
+description_ar: "يمكنك الاستئناف من الضغط السياقي عن طريق مسح ملف الذاكرة وإظهار المكان الذي توقفت فيه آخر مرة. استخدمه عند النهوض من السرير للتو، أو بعد الضغط عليه، أو عندما تشعر بالضياع فيما تفعله."
+description_ms: "Pulih daripada pemampatan konteks dengan mengimbas fail memori dan menunjukkan tempat anda berhenti kali terakhir. Gunakan apabila anda baru bangun, selepas pemadatan atau apabila anda rasa tersesat tentang apa yang sedang anda lakukan."
+description_vi: "Khôi phục sau nén ngữ cảnh bằng cách quét các tệp bộ nhớ và hiển thị nơi bạn đã dừng lại. Dùng khi bạn vừa thức dậy, sau khi nén hoặc khi bạn lạc lối về việc mình đang làm."
 
 ---
 

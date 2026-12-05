@@ -2,6 +2,10 @@
 name: wallabag
 description: |
   通过具有 OAuth2 身份验证的 Wallabag 开发者 API 管理 Wallabag 书签，包括创建、读取、更新、删除、搜索和标签管理。当用户想要与 Wallabag 交谈、存储链接、检索条目、按搜索或标签过滤或修改书签元数据时使用。
+description_en: "Manage Wallabag bookmarks through the Wallabag developer API with OAuth2 authentication, including create, read, update, delete, search, and tag management. Use when the user wants to talk to Wallabag, store links, retrieve entries, filter by search or tag, or modify bookmark metadata."
+description_ar: "إدارة إشارات Wallabag المرجعية عبر مفتاح مطوّر Wallabag API مع مصادقة OAuth2، بما في ذلك الإنشاء والقراءة والتحديث والحذف والبحث وإدارة الوسوم. استخدمها عندما يريد المستخدم التفاعل مع Wallabag أو تخزين الروابط أو استرجاع العناصر أو التصفية بالبحث أو الوسوم أو تعديل بيانات الإشارات المرجعية الوصفية."
+description_ms: "Urus penanda buku Wallabag melalui pembangun Wallabag API dengan pengesahan identiti OAuth2, termasuk cipta, baca, kemas kini, padam, cari dan pengurusan tag. Gunakan apabila pengguna ingin berinteraksi dengan Wallabag, menyimpan pautan, mendapatkan semula entri, menapis mengikut carian atau tag, atau mengubah metadata penanda buku."
+description_vi: "Quản lý dấu trang Wallabag thông qua nhà phát triển Wallabag API được xác thực bằng OAuth2, bao gồm tạo, đọc, cập nhật, xóa, tìm kiếm và quản lý thẻ. Sử dụng khi người dùng muốn trò chuyện với Wallabag, lưu liên kết, truy xuất mục, lọc theo tìm kiếm hoặc thẻ, hoặc sửa đổi siêu dữ liệu dấu trang."
 
 ---
 

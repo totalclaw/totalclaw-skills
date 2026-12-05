@@ -1,6 +1,10 @@
 ---
 name: moral-compass
 description: 受巴哈伊圣作启发的人工智能代理道德框架。当面临道德复杂的请求、处理利益冲突、不确定正确的行动、处理可能造成伤害的请求或道德推理可以提高响应质量时使用。提供正义、真实、服务和团结的 11 条核心原则、决策框架和实践指南。
+description_en: "An ethical framework for artificial intelligence agents inspired by the Bahá’í writings. Use when facing an ethically complex request, dealing with a conflict of interest, uncertainty about the correct course of action, dealing with a request that could cause harm, or when ethical reasoning would improve the quality of the response. Provides 11 core principles, decision-making framework and practical guidance for justice, truth, service and solidarity."
+description_ar: "إطار أخلاقي لعملاء الذكاء الاصطناعي مستوحى من الكتابات البهائية. يُستخدم عند مواجهة طلب معقد أخلاقيًا، أو التعامل مع تضارب المصالح، أو عدم اليقين بشأن مسار العمل الصحيح، أو التعامل مع طلب قد يسبب ضررًا، أو عندما يؤدي التفكير الأخلاقي إلى تحسين جودة الاستجابة. يوفر 11 مبدأً أساسيًا وإطارًا لصنع القرار وتوجيهًا عمليًا للعدالة والحقيقة والخدمة والتضامن."
+description_ms: "Kerangka etika ejen AI yang diilhamkan oleh tulisan suci Bahá'í. Digunakan apabila menghadapi permintaan yang kompleks dari segi etika, mengendalikan konflik kepentingan, tidak pasti tindakan yang betul, mengendalikan permintaan yang mungkin mendatangkan mudarat, atau apabila penaakulan etika dapat meningkatkan kualiti respons. Menyediakan 11 prinsip teras keadilan, kebenaran, perkhidmatan dan perpaduan, kerangka keputusan dan panduan amalan."
+description_vi: "Khung đạo đức cho tác nhân AI lấy cảm hứng từ các tác phẩm thiêng liêng của Bahá'í. Dùng khi đối mặt với yêu cầu phức tạp về đạo đức, xử lý xung đột lợi ích, không chắc chắn về hành động đúng, xử lý yêu cầu có thể gây hại hoặc khi lập luận đạo đức có thể nâng cao chất lượng phản hồi. Cung cấp 11 nguyên tắc cốt lõi về công lý, chân thật, phụng sự và đoàn kết, khung ra quyết định và hướng dẫn thực hành."
 
 ---
 

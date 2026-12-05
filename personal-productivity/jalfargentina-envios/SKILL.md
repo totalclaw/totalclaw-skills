@@ -1,6 +1,10 @@
 ---
 name: envios
 description: 当用户询问运输、如何发送订单、交货时间、覆盖区域、包裹跟踪、跟踪代码、摩托车、Andreani、OCA、King Flex、包裹延迟、包裹丢失、包裹损坏或如果货物到达时我不在场会发生什么情况时使用。
+description_en: "Used when the user asks about shipping, how to send an order, delivery time, coverage area, package tracking, tracking code, motorcycle, Andreani, OCA, King Flex, package delay, package lost, package damaged or what happens if I am not present when the shipment arrives."
+description_ar: "يُستخدم عندما يسأل المستخدم عن الشحن، أو كيفية إرسال طلب، أو وقت التسليم، أو منطقة التغطية، أو تتبع الطرد، أو رمز التتبع، أو الدراجة النارية، أو Andreani، أو OCA، أو King Flex، أو تأخير الطرد، أو فقدان الطرد، أو تلف الطرد أو ماذا يحدث إذا لم أكن حاضرًا عند وصول الشحنة."
+description_ms: "Gunakan apabila pengguna bertanya tentang penghantaran, cara menghantar pesanan, masa penghantaran, kawasan liputan, penjejakan bungkusan, kod penjejakan, motosikal, Andreani, OCA, King Flex, kelewatan bungkusan, bungkusan hilang, bungkusan rosak atau apa yang berlaku jika saya tiada semasa barang tiba."
+description_vi: "Dùng khi người dùng hỏi về vận chuyển, cách gửi đơn hàng, thời gian giao hàng, khu vực phủ sóng, theo dõi bưu kiện, mã theo dõi, xe máy, Andreani, OCA, King Flex, bưu kiện bị trễ, bưu kiện bị mất, bưu kiện bị hư hỏng hoặc điều gì xảy ra nếu tôi không có mặt khi hàng đến."
 
 ---
 

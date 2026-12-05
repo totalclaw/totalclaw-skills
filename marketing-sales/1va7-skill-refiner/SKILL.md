@@ -1,6 +1,14 @@
 ---
 name: skill-refiner
 description: 审核并修复工作区中的所有技能，以符合技能创建者的要求。当被要求“改进技能”、“审核技能”、“检查技能质量”或“修复不合规技能”时使用。彻底搜索整个工作区（不仅仅是技能/）以找到每一个 SKILL.md，然后审核和修复每一个。
+description_en: >-
+  Review and fix all Skill in Workspace to comply with the Skill creator's requirements. Used when asked to "improve Skill", "audit Skill", "check Skill quality" or "fix non-compliance Skill". Thoroughly search the entire Workspace (not just Skill/) to find every SKILL.md, then review and fix each one.
+description_ar: >-
+  قم بمراجعة وإصلاح جميع المهارات في مساحة العمل للامتثال لمتطلبات منشئ المهارات. يُستخدم عندما يُطلب منك "تحسين المهارات" أو "تدقيق المهارات" أو "التحقق من جودة المهارات" أو "إصلاح المهارات غير الممتثلة". ابحث جيدًا في مساحة العمل بالكامل (وليس فقط المهارات/) للعثور على كل SKILL.md، ثم قم بمراجعة كل واحد منها وإصلاحه.
+description_ms: >-
+  Semak dan baiki semua Kemahiran dalam Ruang Kerja agar mematuhi keperluan pencipta Kemahiran. Gunakan apabila diminta "perbaiki Kemahiran", "semak Kemahiran", "periksa kualiti Kemahiran" atau "baiki Kemahiran tidak patuh". Cari seluruh Ruang Kerja dengan teliti (bukan hanya Kemahiran/) untuk menemui setiap SKILL.md, kemudian semak dan baiki semuanya.
+description_vi: >-
+  Đánh giá và sửa mọi Kỹ năng trong Không gian làm việc để đáp ứng yêu cầu của người tạo Kỹ năng. Dùng khi được yêu cầu "cải thiện Kỹ năng", "đánh giá Kỹ năng", "kiểm tra chất lượng Kỹ năng" hoặc "sửa Kỹ năng không tuân thủ". Tìm kiếm kỹ toàn bộ Không gian làm việc (không chỉ Kỹ năng/) để tìm từng SKILL.md, rồi đánh giá và sửa từng cái.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: near-batch-sender
 description: NEAR 代币的批量操作 - 发送给多个接收者、转移 NFT、通过成本估算领取奖励。
+description_en: "Bulk operations for NEAR tokens - send to multiple recipients, transfer NFTs, claim rewards with cost estimates."
+description_ar: "عمليات مجمعة لرموز NEAR - إرسالها إلى عدة مستلمين، ونقل NFTs، والمطالبة بالمكافآت مع تقديرات التكلفة."
+description_ms: "Operasi kelompok token NEAR - hantar kepada berbilang penerima, pindahkan NFT, tuntut ganjaran melalui anggaran kos."
+description_vi: "Thao tác hàng loạt cho token NEAR - gửi đến nhiều người nhận, chuyển NFT, nhận thưởng với ước tính chi phí."
 
 ---
 # NEAR Batch Sender Skill

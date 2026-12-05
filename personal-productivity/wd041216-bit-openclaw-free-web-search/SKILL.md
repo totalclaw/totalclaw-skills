@@ -4,6 +4,10 @@ version: "16.0.0"
 description: |
   OpenClaw 技能，用于源支持的网络搜索、页面阅读和证据感知声明检查。
   使用它通过实时搜索结果和显式源处理来验证事实答案。
+description_en: "OpenClaw Skill for source-backed web search, page reading, and evidence-aware claim checking. Use it to verify factual answers with live search results and explicit source handling."
+description_ar: "مهارة لبحث ويب مدعوم بالمصادر وقراءة صفحات وفحص ادعاءات واعٍ بالأدلة OpenClaw. استخدمها للتحقق من إجابات الحقائق عبر نتائج بحث مباشرة ومعالجة صريحة للمصادر."
+description_ms: "OpenClaw Kemahiran untuk carian web disokong sumber, bacaan halaman dan semakan dakwaan sedar bukti. Gunakannya untuk mengesahkan jawapan fakta melalui hasil carian langsung dan pengendalian sumber yang eksplisit."
+description_vi: "OpenClaw Kỹ năng, dùng cho tìm kiếm web có nguồn hỗ trợ, đọc trang và kiểm tra tuyên bố nhận biết bằng chứng. Sử dụng để xác minh câu trả lời thực tế thông qua kết quả tìm kiếm trực tiếp và xử lý nguồn rõ ràng."
 homepage: https://github.com/wd041216-bit/cross-validated-search
 ---
 

@@ -2,6 +2,10 @@
 name: crypto-cog
 description: |
   市场从不睡觉，你的分析也不会。 DeepResearch Bench（2026 年 2 月）排名第一，适用于加密货币 — 代币深入研究、链上指标、DeFi 协议故障、钱包投资组合审查、市场情绪研究、白皮书分析和智能合约评估。从德根游戏到机构尽职调查，一个提示涵盖了所有内容。
+description_en: "The market never sleeps, and neither does your analysis. Ranked #1 on DeepResearch Bench (February 2026) for crypto — token deep dives, on-chain metrics, DeFi protocol breakdowns, wallet portfolio reviews, market sentiment research, whitepaper analysis, and smart contract assessment. From degen plays to institutional due diligence, one prompt covers it all."
+description_ar: "السوق لا ينام أبدًا، وتحليلك كذلك. المرتبة الأولى في DeepResearch Bench (فبراير 2026) للعملات المشفرة — بحث معمّق عن الرموز، ومؤشرات على السلسلة، وتحليل بروتوكولات DeFi، ومراجعة محافظ العملات، ودراسة معنويات السوق، وتحليل الأوراق البيضاء، وتقييم العقود الذكية. من ألعاب الديجن إلى العناية الواجبة المؤسسية، مطالبة واحدة تغطي كل شيء."
+description_ms: "Pasaran tidak pernah tidur, dan analisis anda juga tidak. DeepResearch Bench (Februari 2026) ranking pertama, sesuai untuk kripto — kajian mendalam token, metrik on-chain, kegagalan protokol DeFi, semakan portfolio dompet, kajian sentimen pasaran, analisis kertas putih dan penilaian kontrak pintar. Daripada permainan degen hingga usaha wajar institusi, satu gesaan merangkumi semuanya."
+description_vi: "Thị trường không bao giờ ngủ, phân tích của bạn cũng vậy. Đứng đầu DeepResearch Bench (tháng 2/2026) cho tiền mã hóa — nghiên cứu sâu token, chỉ số on-chain, sự cố giao thức DeFi, rà soát danh mục ví, nghiên cứu tâm lý thị trường, phân tích sách trắng và đánh giá hợp đồng thông minh. Từ trò chơi degen đến thẩm định tổ chức, một câu lệnh bao quát tất cả."
 metadata:
   openclaw:
     emoji: "🪙"

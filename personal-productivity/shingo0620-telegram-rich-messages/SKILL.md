@@ -1,6 +1,10 @@
 ---
 name: telegram-rich-messages
 description: Telegram Rich UI 功能的综合指南（内联按钮、格式、媒体、反应和消息管理）。使用此技能为 Telegram 用户提供低摩擦的交互式体验，优先考虑按钮而不是打字。
+description_en: "Telegram A comprehensive guide to Rich UI features (inline buttons, formatting, media, reactions, and message management). Use this Skill to provide Telegram users with a low-friction interactive experience that prioritizes buttoning over typing."
+description_ar: "Telegram دليل شامل لميزات واجهة المستخدم الغنية (الأزرار المضمنة والتنسيق والوسائط والتفاعلات وإدارة الرسائل). استخدم هذا مهارة لتزويد مستخدمي Telegram بتجربة تفاعلية منخفضة الاحتكاك تعطي الأولوية للضغط على الأزرار على الكتابة."
+description_ms: "Panduan komprehensif ciri Rich UI Telegram (butang sebaris, pemformatan, media, reaksi dan pengurusan mesej). Gunakan Kemahiran ini untuk menyediakan pengalaman interaktif geseran rendah kepada pengguna Telegram, utamakan butang berbanding menaip."
+description_vi: "Hướng dẫn toàn diện về tính năng Rich UI của Telegram (nút nội tuyến, định dạng, phương tiện, phản ứng và quản lý tin nhắn). Dùng Kỹ năng này để mang lại trải nghiệm tương tác ít ma sát cho người dùng Telegram, ưu tiên nút hơn gõ phím."
 metadata:
   {
     "openclaw": { "requires": { "plugins": ["telegram"] } },

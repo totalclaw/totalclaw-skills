@@ -3,6 +3,14 @@ name: jlm-coffee
 version: 2.0.0
 description: |
   按名称、设施、评级和营业时间搜索耶路撒冷特色咖啡店。当用户询问“耶路撒冷的咖啡”、“耶路撒冷咖啡馆”、“בת קפה בйרושלם”、“קפה ברושללם”、“特色咖啡耶路撒冷”、“耶路撒冷哪里有咖啡”、“狗友好的耶路撒冷咖啡馆”、“耶路撒冷笔记本电脑咖啡馆”、“立即开放咖啡耶路撒冷”时使用。
+description_en: >-
+  Search Jerusalem specialty coffee shops by name, amenities, rating, and opening hours. Use when the user asks about "coffee in Jerusalem", "Jerusalem cafes", "בת קפה בירושלים", "קפה בירושלים", "specialty coffee Jerusalem", "where to get coffee in Jerusalem", "dog-friendly Jerusalem cafes", "laptop-friendly Jerusalem cafes", "coffee open now Jerusalem".
+description_ar: >-
+  ابحث عن مقاهي القهوة المختصة في القدس بالاسم والمرافق والتقييم وساعات العمل. يُستخدم عندما يسأل المستخدم عن "قهوة في القدس"، "مقاهي القدس"، "בת קפה בירושלים"، "קפה בירושלים"، "قهوة مختصة القدس"، "أين القهوة في القدس"، "مقاهي القدس الصديقة للكلاب"، "مقاهي القدس المناسبة للحواسيب المحمولة"، "قهوة مفتوحة الآن في القدس".
+description_ms: >-
+  Cari kedai kopi istimewa di Baitulmaqdis mengikut nama, kemudahan, penarafan dan waktu operasi. Gunakan apabila pengguna bertanya "kopi di Baitulmaqdis", "kafe Baitulmaqdis", "בת קפה בйרושלם", "קפה ברושללם", "kopi istimewa Baitulmaqdis", "di mana ada kopi di Baitulmaqdis", "kafe mesra anjing Baitulmaqdis", "kafe komputer riba Baitulmaqdis", "kopi Baitulmaqdis buka sekarang".
+description_vi: >-
+  Tìm quán cà phê đặc sản ở Jerusalem theo tên, tiện nghi, xếp hạng và giờ mở cửa. Dùng khi người dùng hỏi "cà phê ở Jerusalem", "quán cà phê Jerusalem", "בת קפה בйרושלם", "קפה ברושללם", "cà phê đặc sản Jerusalem", "uống cà phê ở đâu tại Jerusalem", "quán cà phê thân thiện với chó Jerusalem", "quán cà phê có laptop Jerusalem", "cà phê mở cửa ngay Jerusalem".
 author: Alex Polonsky (https://github.com/alexpolonsky)
 homepage: https://github.com/alexpolonsky/agent-skill-jlm-coffee
 license: MIT

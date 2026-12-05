@@ -1,6 +1,10 @@
 ---
 name: architecture-patterns
 description: 实施经过验证的后端架构模式，包括简洁架构、六边形架构和领域驱动设计。在构建复杂的后端系统或重构现有应用程序以获得更好的可维护性时使用。
+description_en: "Implement proven backend architecture patterns, including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use when building complex backend systems or refactoring existing applications for better maintainability."
+description_ar: "تنفيذ أنماط بنية الواجهة الخلفية التي أثبتت جدواها، بما في ذلك الهندسة المعمارية النظيفة والهندسة السداسية والتصميم المستند إلى المجال. يُستخدم عند إنشاء أنظمة خلفية معقدة أو إعادة هيكلة التطبيقات الحالية لتحسين قابلية الصيانة."
+description_ms: "Laksanakan corak seni bina bahagian belakang yang terbukti, termasuk seni bina bersih, seni bina heksagon dan reka bentuk dipacu domain. Gunakan semasa membina sistem bahagian belakang yang kompleks atau membina semula aplikasi sedia ada untuk kebolehselenggaraan yang lebih baik."
+description_vi: "Triển khai các mẫu kiến trúc backend đã được kiểm chứng, gồm kiến trúc sạch, kiến trúc lục giác và thiết kế hướng miền. Dùng khi xây dựng hệ thống backend phức tạp hoặc tái cấu trúc ứng dụng hiện có để dễ bảo trì hơn."
 
 ---
 

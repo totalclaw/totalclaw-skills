@@ -1,6 +1,10 @@
 ---
 name: agent-takeover
 description: 如何执行 Clawfinger 语音网关的现场代理接管 — 拨号、插入问候语、手柄转动、释放和观察回拨。涵盖时序、端点、WebSocket 协议，并包括人工指导的测试用例。
+description_en: "How to perform a live agent takeover of a Clawfinger voice gateway—dial, insert greeting, handle turn, release, and watch callback. Covers timing, endpoints, WebSocket protocols, and includes human-guided test cases."
+description_ar: "كيفية تنفيذ عملية استيلاء العميل المباشر على بوابة Clawfinger الصوتية — الاتصال، وإدراج التحية، والتعامل مع الاستدارة، والإفراج، ومشاهدة رد الاتصال. يغطي التوقيت ونقاط النهاية وبروتوكولات WebSocket، ويتضمن حالات اختبار موجهة بواسطة الإنسان."
+description_ms: "Cara melaksanakan pengambilalihan ejen di lokasi untuk gerbang suara Clawfinger — dail, sisip ucapan alu-aluan, putar gagang, lepaskan dan perhati panggilan balik. Merangkumi pemasaan, titik akhir, protokol WebSocket, dan termasuk kes ujian berpandukan manusia."
+description_vi: "Cách thực hiện tiếp quản đại lý tại chỗ của cổng thoại Clawfinger — quay số, chèn lời chào, xoay tay cầm, nhả và quan sát cuộc gọi lại. Bao gồm thời điểm, điểm cuối, giao thức WebSocket và bao gồm các trường hợp kiểm thử có hướng dẫn thủ công."
 metadata:
   openclaw:
     emoji: "\U0001F3AF"

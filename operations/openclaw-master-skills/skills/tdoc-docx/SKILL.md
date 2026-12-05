@@ -7,6 +7,10 @@ description: >
   支持 .docx/.doc 格式、中文公文格式、表格、图片、tracked changes、评论 |
   Supports .docx/.doc, Chinese gov format, tables, images, tracked changes, comments.
   触发词：Word、文档、docx、doc、公文、报告、转PDF.
+description_en: "Word Document Processing Skill | Complete Word Document Processing Skill. Create, read, edit, convert Word documents | Create, read, edit, convert Word documents. Supports .docx/.doc formats, Chinese official document format, tables, images, tracked changes, comments | Supports .docx/.doc, Chinese gov format, tables, images, tracked changes, comments. Triggers: Word, document, docx, doc, official document, report, convert to PDF."
+description_ar: "مهارة معالجة مستندات Word الشاملة | Complete Word Document Processing Skill. دعم إنشاء وقراءة وتحرير وتحويل مستندات Word | Create, read, edit, convert Word documents. دعم صيغ .docx/.doc، تنسيق الوثائق الرسمية الصينية، الجداول، الصور، التغييرات المتعقبة، التعليقات | Supports .docx/.doc, Chinese gov format, tables, images, tracked changes, comments. كلمات التفعيل: Word، مستند، docx، doc، وثيقة رسمية، تقرير، تحويل إلى PDF."
+description_ms: "Kemahiran pemprosesan dokumen Word lengkap | Complete Word Document Processing Skill. Menyokong penciptaan, pembacaan, penyuntingan dan penukaran dokumen Word | Create, read, edit, convert Word documents. Menyokong format .docx/.doc, format dokumen rasmi Cina, jadual, imej, tracked changes, komen | Supports .docx/.doc, Chinese gov format, tables, images, tracked changes, comments. Kata kunci pencetus: Word, dokumen, docx, doc, dokumen rasmi, laporan, tukar ke PDF."
+description_vi: "Kỹ năng xử lý toàn diện tài liệu Word | Complete Word Document Processing Skill. Hỗ trợ tạo, đọc, sửa, chuyển đổi tài liệu Word | Create, read, edit, convert Word documents. Hỗ trợ định dạng .docx/.doc, định dạng công văn tiếng Trung, bảng, hình ảnh, tracked changes, bình luận | Supports .docx/.doc, Chinese gov format, tables, images, tracked changes, comments. Từ khóa kích hoạt: Word, tài liệu, docx, doc, công văn, báo cáo, chuyển PDF."
 metadata:
   openclaw:
     emoji: 📄

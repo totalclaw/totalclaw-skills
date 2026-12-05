@@ -5,6 +5,10 @@ description: |
   通过 MLB Stats API 进行统计。当用户询问棒球比赛时使用，
   比分、今天谁在比赛、比赛结果、实时更新、投球比赛、
   MLB 赛程信息、球员查找或球员统计数据。
+description_en: "Get MLB game schedules, live game status, scores, player search, and season stats via the MLB Stats API. Use when the user asks about baseball games, scores, who's playing today, game results, live updates, pitching matchups, MLB schedule info, player lookup, or player stats."
+description_ar: "احصل على جداول مباريات MLB وحالة المباريات المباشرة والنتائج والبحث عن اللاعبين وإحصاءات الموسم عبر MLB Stats API. استخدمها عندما يسأل المستخدم عن مباريات البيسبول أو النتائج أو من يلعب اليوم أو نتائج المباريات أو التحديثات المباشرة أو مباريات الرمي أو معلومات جدول MLB أو البحث عن لاعبين أو إحصاءات اللاعبين."
+description_ms: "Dapatkan jadual perlawanan MLB, status perlawanan langsung, skor, carian pemain dan statistik musim melalui API MLB Stats. Gunakan apabila pengguna bertanya tentang perlawanan besbol, skor, siapa bermain hari ini, keputusan perlawanan, kemas kini langsung, perlawanan pitching, maklumat jadual MLB, carian pemain atau statistik pemain."
+description_vi: "Lấy lịch thi đấu MLB, trạng thái trận đấu trực tiếp, tỷ số, tìm kiếm cầu thủ và thống kê mùa giải qua MLB Stats API. Dùng khi người dùng hỏi về trận bóng chày, tỷ số, hôm nay ai thi đấu, kết quả trận đấu, cập nhật trực tiếp, trận đấu ném bóng, thông tin lịch MLB, tra cứu cầu thủ hoặc thống kê cầu thủ."
 metadata: {"openclaw":{"emoji":"⚾","requires":{"bins":["python3"]}}}
 ---
 

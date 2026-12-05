@@ -1,6 +1,10 @@
 ---
 name: buffer
 description: OpenClaw 代理的会话管理。上下文监控、结构化切换和性能优化 - 让您永远不会再丢失上下文。
+description_en: "OpenClaw Management of Session agents. Context monitoring, structured switching and performance optimization - so you never lose context again."
+description_ar: "OpenClaw إدارة وكلاء جلسة. مراقبة السياق والتبديل المنظم وتحسين الأداء - حتى لا تفقد السياق مرة أخرى أبدًا."
+description_ms: "Pengurusan Sesi untuk ejen OpenClaw. Pemantauan konteks, pertukaran berstruktur dan pengoptimuman prestasi - supaya anda tidak akan kehilangan konteks lagi."
+description_vi: "Quản lý Phiên cho đại lý OpenClaw. Giám sát ngữ cảnh, chuyển đổi có cấu trúc và tối ưu hiệu suất - để bạn không bao giờ mất ngữ cảnh nữa."
 
 ---
 

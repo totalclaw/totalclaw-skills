@@ -5,6 +5,14 @@ description: |
   当用户说“研究”、“研究这个”、“调查”、“深入研究”时使用
   “研究员”，或粘贴研究主题。生成完整的多智能体群
   具有算法选择、claude-flow 命令和对抗性审查的配置。
+description_en: >-
+  Turn rough research questions into executable USACF research prompts. Use when the user says "research", "research this", "investigate", "deep dive", "researcher", or pastes a research topic. Generates a complete multi-agent swarm configuration with algorithm selection, claude-flow commands, and adversarial review.
+description_ar: >-
+  حوّل أسئلة البحث الأولية إلى مطالبات بحث USACF قابلة للتنفيذ. استخدمه عندما يقول المستخدم "ابحث"، "ابحث في هذا"، "حقّق"، "تعمّق في البحث"، أو يلصق موضوع بحث. أنشئ حشدًا كاملًا متعدد الوكلاء مع اختيار الخوارزمية وأوامر claude-flow ومراجعة عدائية.
+description_ms: >-
+  Tukar soalan penyelidikan kasar kepada gesaan penyelidikan USACF yang boleh dilaksanakan. Gunakan "Penyelidik" apabila pengguna menyebut "selidik", "selidik ini", "siasat", "selidik secara mendalam", atau tampal topik penyelidikan. Jana konfigurasi kumpulan berbilang ejen lengkap dengan pemilihan algoritma, arahan claude-flow dan semakan adversarial.
+description_vi: >-
+  Chuyển câu hỏi nghiên cứu sơ lược thành lời nhắc nghiên cứu USACF có thể thực thi. Dùng "nhà nghiên cứu" khi người dùng nói "nghiên cứu", "nghiên cứu cái này", "điều tra", "tìm hiểu sâu", hoặc dán chủ đề nghiên cứu. Tạo cấu hình nhóm đa tác nhân đầy đủ với lựa chọn thuật toán, lệnh claude-flow và đánh giá đối kháng.
 compatibility: |
   Full features require Claude Code with claude-flow installed (npx claude-flow@alpha).
   Core prompt generation works on all Claude surfaces.

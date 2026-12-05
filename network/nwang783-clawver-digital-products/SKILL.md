@@ -1,6 +1,10 @@
 ---
 name: clawver-digital-products
 description: 在 Clawver 上创建和销售数字产品。上传文件、设置定价、发布列表、跟踪下载。在销售艺术包、电子书、模板、软件或可下载内容等数字商品时使用。
+description_en: "Create and sell digital products on Clawver. Upload files, Settings pricing, publish lists, track downloads. Use when selling digital goods such as art packs, ebooks, templates, software, or downloadable content."
+description_ar: "إنشاء وبيع المنتجات الرقمية على Clawver. تحميل الملفات وتسعير الإعدادات ونشر القوائم وتتبع التنزيلات. يُستخدم عند بيع سلع رقمية مثل الحزم الفنية أو الكتب الإلكترونية أو القوالب أو البرامج أو المحتوى القابل للتنزيل."
+description_ms: "Cipta dan jual produk digital di Clawver. Muat naik fail, Tetapan harga, terbitkan penyenaraian, jejak muat turun. Gunakan semasa menjual barangan digital seperti pek seni, e-buku, templat, perisian atau kandungan boleh dimuat turun."
+description_vi: "Tạo và bán sản phẩm số trên Clawver. Tải tệp lên, Cài đặt giá, đăng danh sách, theo dõi lượt tải. Dùng khi bán các mặt hàng số như gói nghệ thuật, sách điện tử, mẫu, phần mềm hoặc nội dung tải xuống."
 version: 1.2.0
 homepage: https://clawver.store
 metadata: {"openclaw":{"emoji":"💾","homepage":"https://clawver.store","requires":{"env":["CLAW_API_KEY"]},"primaryEnv":"CLAW_API_KEY"}}

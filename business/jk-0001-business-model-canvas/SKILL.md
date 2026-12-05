@@ -2,6 +2,14 @@
 name: business-model-canvas
 description: |
   为个体企业家构建、填充、压力测试和迭代商业模型画布。在设计或重新设计企业如何创造、交付和获取价值时使用 - 涵盖所有九个 BMC 模块以及针对个体企业家的调整，例如“时间和精力”模块和单位经济学验证。触发“商业模式画布”、“设计我的商业模式”、“我将如何赚钱”、“商业模式”、“BMC”、“价值主张画布”、“我的业务如何运作”、“将我的想法货币化”。
+description_en: >-
+  Build, populate, stress-test, and iterate a Business Model Canvas for solopreneurs. Use when designing or redesigning how a business creates, delivers, and captures value — covering all nine BMC blocks plus solopreneur adaptations such as a "time and energy" block and unit economics validation. Triggers: "business model canvas", "design my business model", "how will I make money", "business model", "BMC", "value proposition canvas", "how my business works", "monetize my idea".
+description_ar: >-
+  بناء لوحة نموذج العمل التجاري وتعبئتها واختبارها تحت الضغط وتكرارها لأعمال رائد الأعمال الفردي. يُستخدم عند تصميم أو إعادة تصميم كيفية إنشاء القيمة وتقديمها والحصول عليها - يغطي جميع وحدات BMC التسع والتعديلات الخاصة برائد الأعمال الفردي مثل وحدة "الوقت والجهد" والتحقق من اقتصاديات الوحدة. التفعيل: "لوحة نموذج العمل التجاري"، "تصميم نموذج عملي"، "كيف سأربح"، "نموذج العمل"، "BMC"، "لوحة عرض القيمة"، "كيف يعمل عملي"، "تحويل فكرتي إلى دخل".
+description_ms: >-
+  Bina, isi, uji tekanan dan ulang lelaran kanvas model perniagaan untuk usahawan individu. Gunakan semasa mereka bentuk atau mereka semula cara perniagaan mencipta, menyampaikan dan menangkap nilai—merangkumi kesemua sembilan blok BMC serta penyesuaian untuk usahawan individu seperti blok "masa dan tenaga" dan pengesahan ekonomi unit. Cetusan "kanvas model perniagaan", "reka model perniagaan saya", "bagaimana saya akan menjana wang", "model perniagaan", "BMC", "kanvas cadangan nilai", "bagaimana perniagaan saya beroperasi", "monetisasi idea saya".
+description_vi: >-
+  Xây dựng, điền, kiểm tra áp lực và lặp lại khung mô hình kinh doanh cho doanh nhân cá nhân. Sử dụng khi thiết kế hoặc thiết kế lại cách doanh nghiệp tạo ra, cung cấp và nắm bắt giá trị - bao gồm tất cả chín khối BMC và các điều chỉnh cho doanh nhân cá nhân, như khối "thời gian và công sức" và xác thực kinh tế đơn vị. Kích hoạt "khung mô hình kinh doanh", "thiết kế mô hình kinh doanh của tôi", "tôi sẽ kiếm tiền thế nào", "mô hình kinh doanh", "BMC", "khung tuyên bố giá trị", "doanh nghiệp của tôi hoạt động thế nào", "kiếm tiền từ ý tưởng của tôi".
 
 ---
 

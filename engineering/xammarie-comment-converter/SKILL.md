@@ -1,6 +1,10 @@
 ---
 name: comment-converter
 description: 将 Reddit 线程上下文转化为真正有用的评论，建立信任并可以转化为个人资料/链接点击。
+description_en: "Convert Reddit thread context into truly helpful comments that build trust and can convert into profile/link clicks."
+description_ar: "قم بتحويل سياق موضوع Reddit إلى تعليقات مفيدة حقًا تبني الثقة ويمكن تحويلها إلى نقرات على الملف الشخصي/الرابط."
+description_ms: "Tukar konteks benang Reddit kepada ulasan yang benar-benar berguna, bina kepercayaan dan boleh bertukar kepada klik profil/pautan."
+description_vi: "Chuyển đổi ngữ cảnh chuỗi Reddit thành những bình luận thực sự hữu ích, xây dựng niềm tin và có thể chuyển thành lượt nhấp vào hồ sơ/liên kết."
 
 ---
 

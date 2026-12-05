@@ -1,6 +1,10 @@
 ---
 name: personas
 description: 创建和管理具有鲜明个性的人工智能子代理角色。当用户请求与特定角色交谈、将对话委托给角色时或创建/列出/编辑个性配置文件时使用。角色是纯文本对话代理，具有自己的身份、语气和记忆。
+description_en: "Create and manage AI sub-agent roles with distinct personalities. Used when the user requests to talk to a specific role, delegates a chat to a role, or when creating/listing/editing personality profiles. Roles are plain-text chat agents with their own identity, tone, and memory."
+description_ar: "إنشاء وإدارة أدوار وكلاء فرعيين للذكاء الاصطناعي بشخصيات مميزة. يُستخدم عندما يطلب المستخدم التحدث إلى دور معين، أو تفويض المحادثة إلى دور، أو عند إنشاء/إدراج/تحرير ملفات تعريف الشخصية. الأدوار وكلاء محادثة نصية بحتة، لكل منها هويتها ونبرتها وذاكرتها الخاصة."
+description_ms: "Cipta dan urus Peranan sub-ejen AI dengan personaliti tersendiri. Gunakan apabila pengguna meminta untuk bercakap dengan Peranan tertentu, mewakilkan Sembang kepada Peranan atau mencipta/menyenaraikan/mengedit profil personaliti. Peranan ialah ejen Sembang teks biasa dengan identiti, nada dan Memori tersendiri."
+description_vi: "Tạo và quản lý Vai trò tác nhân phụ AI với cá tính riêng biệt. Dùng khi người dùng yêu cầu trò chuyện với Vai trò cụ thể, giao Trò chuyện cho Vai trò hoặc tạo/liệt kê/chỉnh sửa hồ sơ cá tính. Vai trò là tác nhân Trò chuyện văn bản thuần với danh tính, giọng điệu và Bộ nhớ riêng."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: "database-schema-designer"
 description: 数据库架构设计器
+description_en: "Database schema designer"
+description_ar: "مصمم مخطط قاعدة البيانات"
+description_ms: "Pereka bentuk seni bina pangkalan data"
+description_vi: "Trình thiết kế kiến trúc cơ sở dữ liệu"
 
 ---
 

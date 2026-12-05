@@ -3,6 +3,10 @@ name: invoice-collector
 version: 1.2.0
 description: |
   从 Gmail 收集发票/收据并发送带有附件的摘要电子邮件。自动下载 PDF 附件或对没有 PDF 的电子邮件进行屏幕截图。当用户想要收集发票、收据或帐单电子邮件并将其转发到另一个地址时使用。需要为 gogcli (gog) 配置 Gmail 访问权限。
+description_en: "Collect invoices/receipts from Gmail and send a summary email with attachments. Automatically download PDF attachments or screenshot emails that have no PDF. Use when the user wants to collect invoice, receipt, or billing emails and forward them to another address. Requires Gmail access configured for gogcli (gog)."
+description_ar: "جمع الفواتير/الإيصالات من Gmail وإرسال بريد إلكتروني ملخص مع المرفقات. تنزيل مرفقات PDF تلقائيًا أو التقاط لقطة شاشة للرسائل التي لا تحتوي على PDF. يُستخدم عندما يريد المستخدم جمع رسائل الفواتير أو الإيصالات أو الكشوف وإعادة توجيهها إلى عنوان آخر. يتطلب إعداد وصول Gmail لـ gogcli (gog)."
+description_ms: "Kumpul invois/resit daripada Gmail dan hantar e-mel ringkasan dengan lampiran. Muat turun lampiran PDF secara automatik atau tangkap skrin e-mel yang tiada PDF. Gunakan apabila pengguna ingin mengumpul invois, resit atau e-mel bil dan memajukannya ke alamat lain. Memerlukan akses Gmail dikonfigurasikan untuk gogcli (gog)."
+description_vi: "Thu thập hóa đơn/biên lai từ Gmail và gửi email tóm tắt kèm tệp đính kèm. Tự động tải xuống tệp đính kèm PDF hoặc chụp màn hình email không có PDF. Sử dụng khi người dùng muốn thu thập hóa đơn, biên lai hoặc email thanh toán và chuyển tiếp đến địa chỉ khác. Yêu cầu quyền truy cập Gmail được cấu hình cho gogcli (gog)."
 metadata:
   openclaw:
     emoji: "🧾"

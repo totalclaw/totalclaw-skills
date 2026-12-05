@@ -1,6 +1,10 @@
 ---
 name: chia-walletconnect
 description: 通过 WalletConnect 和 Sage 进行 Chia 钱包验证的 Telegram Web 应用程序。使用 MintGarden API 通过签名验证启用钱包所有权的加密证明。
+description_en: "Telegram web application for Chia wallet verification via WalletConnect and Sage. Use MintGarden API to enable cryptographic proof of wallet ownership through signature verification."
+description_ar: "Telegram تطبيق ويب للتحقق من محفظة Chia عبر WalletConnect وSage. استخدم MintGarden API لتمكين إثبات التشفير لملكية المحفظة من خلال التحقق من التوقيع."
+description_ms: "Aplikasi web Telegram untuk pengesahan dompet Chia melalui WalletConnect dan Sage. Dayakan bukti kriptografi pemilikan dompet melalui pengesahan tandatangan menggunakan MintGarden API."
+description_vi: "Ứng dụng web Telegram xác minh ví Chia qua WalletConnect và Sage. Bật bằng chứng mật mã về quyền sở hữu ví thông qua xác minh chữ ký bằng MintGarden API."
 metadata: {"clawdbot":{"requires":{"bins":["node"]},"install":[]}}
 ---
 

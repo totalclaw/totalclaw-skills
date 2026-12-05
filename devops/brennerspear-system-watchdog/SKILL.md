@@ -1,6 +1,10 @@
 ---
 name: system-watchdog
 description: 系统资源监控。检测可操作的异常（内存压力、失控进程、磁盘压力）并仅在需要注意的情况下报告。针对少量高信号警报进行了优化。适用于 Linux 和 macOS。
+description_en: "System resource monitoring. Detect actionable anomalies (memory pressure, runaway processes, disk pressure) and report only when they require attention. Optimized for a small number of high-signal alerts. Applies to Linux and macOS."
+description_ar: "مراقبة موارد النظام. اكتشاف الحالات الشاذة القابلة للتنفيذ (ضغط الذاكرة، والعمليات الجامحة، وضغط القرص) والإبلاغ عنها فقط عندما تتطلب الاهتمام. الأمثل لعدد صغير من التنبيهات عالية الإشارة. ينطبق على Linux وmacOS."
+description_ms: "Pemantauan sumber sistem. Mengesan anomali yang boleh diambil tindakan (tekanan memori, proses tidak terkawal, tekanan cakera) dan melaporkan hanya apabila perhatian diperlukan. Dioptimumkan untuk bilangan kecil amaran isyarat tinggi. Sesuai untuk Linux dan macOS."
+description_vi: "Giám sát tài nguyên hệ thống. Phát hiện các bất thường có thể xử lý (áp lực bộ nhớ, tiến trình mất kiểm soát, áp lực ổ đĩa) và chỉ báo cáo khi cần chú ý. Tối ưu cho một số ít cảnh báo tín hiệu cao. Phù hợp với Linux và macOS."
 
 ---
 

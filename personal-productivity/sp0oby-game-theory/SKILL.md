@@ -1,6 +1,10 @@
 ---
 name: game-theory
 description: 针对加密协议、DeFi 机制、治理系统和战略决策的高级博弈论分析。在分析代币经济学、评估协议激励、预测对抗行为、设计机制或理解 web3 中的战略交互时使用。
+description_en: "Advanced game theory analysis of crypto protocols, DeFi mechanisms, governance systems, and strategic decisions. Use when analyzing token economics, evaluating protocol incentives, predicting adversarial behavior, designing mechanisms, or understanding strategic interactions in web3."
+description_ar: "تحليل نظرية اللعبة المتقدمة لبروتوكولات التشفير وآليات DeFi وأنظمة الحوكمة والقرارات الإستراتيجية. يُستخدم عند تحليل اقتصاديات الرمز المميز، أو تقييم حوافز البروتوكول، أو التنبؤ بالسلوك العدائي، أو تصميم الآليات، أو فهم التفاعلات الإستراتيجية في web3."
+description_ms: "Analisis teori permainan lanjutan untuk protokol kripto, mekanisme DeFi, sistem tadbir urus dan keputusan strategik. Gunakan semasa menganalisis tokenomik, menilai insentif protokol, meramal tingkah laku lawan, mereka bentuk mekanisme atau memahami interaksi strategik dalam web3."
+description_vi: "Phân tích lý thuyết trò chơi nâng cao cho giao thức mã hóa, cơ chế DeFi, hệ thống quản trị và quyết định chiến lược. Sử dụng khi phân tích tokenomics, đánh giá ưu đãi giao thức, dự đoán hành vi đối kháng, thiết kế cơ chế hoặc hiểu tương tác chiến lược trong web3."
 metadata: {"clawdbot":{"emoji":"","homepage":"https://github.com/tedkaczynski-the-bot/game-theory"}}
 ---
 

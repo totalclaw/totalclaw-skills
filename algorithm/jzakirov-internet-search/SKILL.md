@@ -1,6 +1,10 @@
 ---
 name: internet-search
 description: 如何有效地使用 internet_search 工具——类别路由、查询制定和多搜索策略。在需要网络搜索时使用：时事、研究论文、社区意见或培训知识之外的任何信息。
+description_en: "How to use internet_search tools effectively - category routing, query formulation and multiple search strategies. Use when you need to search the web for: current events, research papers, community opinions, or anything other than training knowledge."
+description_ar: "كيفية استخدام أدوات internet_search بفعالية - توجيه الفئات وصياغة الاستعلام واستراتيجيات البحث المتعددة. استخدمه عندما تحتاج إلى البحث في الويب عن: الأحداث الجارية، أو الأوراق البحثية، أو آراء المجتمع، أو أي شيء آخر غير المعرفة التدريبية."
+description_ms: "Cara menggunakan alat internet_search dengan berkesan — penghalaan kategori, perumusan pertanyaan dan strategi berbilang carian. Gunakan apabila memerlukan carian web: peristiwa semasa, kertas penyelidikan, pendapat komuniti atau apa-apa maklumat di luar pengetahuan latihan."
+description_vi: "Cách sử dụng hiệu quả công cụ internet_search — định tuyến danh mục, xây dựng truy vấn và chiến lược tìm kiếm nhiều lần. Dùng khi cần tìm kiếm web: tin thời sự, bài báo nghiên cứu, ý kiến cộng đồng hoặc bất kỳ thông tin nào ngoài kiến thức đào tạo."
 metadata:
   {
     "openclaw":

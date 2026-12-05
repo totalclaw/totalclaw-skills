@@ -1,6 +1,10 @@
 ---
 name: codex-orchestrator
 description: 监视、控制和编排后台 Codex 会话。使用此技能可以跟踪进度、处理中断并确保长时间运行的编码任务的完成。
+description_en: "Monitor, control and orchestrate backend Codex Session. Use this Skill to track progress, handle interrupts, and ensure completion of long-running encoding tasks."
+description_ar: "مراقبة المخطوطة الخلفية والتحكم فيها وتنسيقها جلسة. استخدم مهارة لتتبع التقدم والتعامل مع المقاطعات والتأكد من إكمال مهام التشفير طويلة الأمد."
+description_ms: "Pantau, kawal dan orkestrasi Sesi Codex latar belakang. Gunakan Kemahiran ini untuk menjejak kemajuan, mengendalikan gangguan dan memastikan penyiapan tugas pengekodan jangka panjang."
+description_vi: "Giám sát, kiểm soát và điều phối Codex Phiên chạy nền. Dùng Kỹ năng này để theo dõi tiến độ, xử lý gián đoạn và đảm bảo hoàn thành các tác vụ lập trình chạy lâu."
 
 ---
 

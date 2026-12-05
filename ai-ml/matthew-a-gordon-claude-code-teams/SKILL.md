@@ -1,6 +1,10 @@
 ---
 name: claude-code-teams
 description: 编排 Claude Code 本地代理团队功能的制作技能。在以下情况下使用：(1) 多镜头审查，(2) 竞争假设调试，(3) 全栈功能，(4) 架构辩论，(5) 跨域调查。
+description_en: "Orchestration Claude Code Production of local agent team functionality Skill. Use in the following situations: (1) multi-lens review, (2) debugging of competing hypotheses, (3) full-stack functionality, (4) architectural debate, (5) cross-domain investigation."
+description_ar: "مهارة لتنسيق ميزة فرق الوكلاء المحلية في Claude Code. يُستخدم في المواقف التالية: (1) مراجعة متعددة العدسات، (2) تصحيح الفرضيات المتنافسة، (3) وظيفة المكدس الكامل، (4) المناقشة المعمارية، (5) التحقيق عبر المجالات."
+description_ms: "Orchestrate Claude Code ciri pasukan ejen tempatan pembuatan Kemahiran. Gunakan dalam keadaan berikut: (1) semakan berbilang sudut, (2) penyahpepijatan hipotesis bersaing, (3) ciri timbunan penuh, (4) perdebatan seni bina, (5) siasatan merentas domain."
+description_vi: "Điều phối việc tạo tính năng nhóm tác nhân cục bộ Claude Code. Sử dụng trong các trường hợp: (1) đánh giá đa góc nhìn, (2) gỡ lỗi giả thuyết cạnh tranh, (3) tính năng toàn stack, (4) tranh luận kiến trúc, (5) điều tra liên miền."
 metadata:
   openclaw:
     emoji: "🎭"

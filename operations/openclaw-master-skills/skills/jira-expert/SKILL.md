@@ -1,6 +1,10 @@
 ---
 name: "jira-expert"
 description: Atlassian Jira expert for creating and managing projects, planning, product discovery, JQL queries, workflows, custom fields, automation, reporting, and all Jira features. Use for Jira project setup, configuration, advanced search, dashboard creation, workflow design, and technical Jira operations.
+description_zh: "Atlassian Jira 专家，用于创建和管理项目、规划、产品发现、JQL 查询、工作流、自定义字段、自动化、报告以及所有 Jira 功能。适用于 Jira 项目设置、配置、高级搜索、仪表板创建、工作流设计和技术性 Jira 操作。"
+description_ar: "خبير Atlassian Jira لإنشاء المشاريع وإدارتها، والتخطيط، واستكشاف المنتج، واستعلامات JQL، وسير العمل، والحقول المخصصة، والأتمتة، والتقارير، وجميع ميزات Jira. يُستخدم لإعداد مشاريع Jira وتهيئتها، والبحث المتقدم، وإنشاء لوحات المعلومات، وتصميم سير العمل، والعمليات التقنية في Jira."
+description_ms: "Pakar Atlassian Jira untuk mencipta dan mengurus projek, perancangan, penemuan produk, pertanyaan JQL, aliran kerja, medan tersuai, automasi, pelaporan, dan semua ciri Jira. Gunakan untuk persediaan projek Jira, konfigurasi, carian lanjutan, penciptaan papan pemuka, reka bentuk aliran kerja, dan operasi Jira teknikal."
+description_vi: "Chuyên gia Atlassian Jira về tạo và quản lý dự án, lập kế hoạch, khám phá sản phẩm, truy vấn JQL, quy trình làm việc, trường tùy chỉnh, tự động hóa, báo cáo và mọi tính năng Jira. Dùng cho thiết lập dự án Jira, cấu hình, tìm kiếm nâng cao, tạo bảng điều khiển, thiết kế quy trình làm việc và thao tác Jira kỹ thuật."
 ---
 
 # Atlassian Jira Expert

@@ -1,6 +1,10 @@
 ---
 name: music-cog
 description: 原创音乐，完全属于您。使用前沿音乐生成模型 5 秒到 10 分钟。器乐和声乐曲目具有完美的人声。电影配乐、背景曲目、播客介绍、游戏配乐、环境音景、广告歌曲、低保真节拍、管弦乐作品、带歌词的歌曲。
+description_en: "Original music, completely yours. 5 seconds to 10 minutes using cutting-edge music generation models. Instrumental and vocal tracks feature perfect vocals. Movie soundtracks, background tracks, podcast intros, game soundtracks, ambient soundscapes, jingles, lo-fi beats, orchestral pieces, songs with lyrics."
+description_ar: "الموسيقى الأصلية، لك تمامًا. من 5 ثوانٍ إلى 10 دقائق باستخدام نماذج توليد الموسيقى المتطورة. تتميز المسارات الآلية والصوتية بصوت مثالي. الموسيقى التصويرية للأفلام، والمسارات الخلفية، ومقدمات البودكاست، والموسيقى التصويرية للعبة، والمناظر الصوتية المحيطة، والأناشيد، وإيقاعات lo-fi، والمقطوعات الأوركسترالية، والأغاني التي تحتوي على كلمات."
+description_ms: "Muzik asli, sepenuhnya milik anda. Gunakan model penjanaan muzik termaju 5 saat hingga 10 minit. Trek instrumental dan vokal dengan vokal yang sempurna. Skor filem, trek latar, intro podcast, skor permainan, landskap bunyi ambien, lagu iklan, rentak lo-fi, karya orkestra, lagu dengan lirik."
+description_vi: "Nhạc gốc, hoàn toàn thuộc về bạn. Sử dụng mô hình tạo nhạc tiên tiến từ 5 giây đến 10 phút. Bản nhạc khí nhạc và thanh nhạc với giọng hát hoàn hảo. Nhạc phim, nhạc nền, giới thiệu podcast, nhạc game, âm cảnh môi trường, nhạc quảng cáo, nhịp lo-fi, tác phẩm giao hưởng, bài hát có lời."
 metadata:
   openclaw:
     emoji: "🎶"

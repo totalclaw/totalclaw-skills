@@ -3,6 +3,10 @@ name: react-native-logs-cli
 description: |
   使用 rn-logs 通过 CDP 读取 React Native Metro 日志，无需 MCP 开销。
   默认输出是纯文本，对于非交互式代理运行来说是安全的。
+description_en: "Use rn-logs to read React Native Metro logs via CDP without MCP overhead. Default output is plain text, safe for non-interactive agent runs."
+description_ar: "اقرأ سجلات React Native Metro عبر CDP باستخدام rn-logs دون عبء MCP. المخرجات الافتراضية نص عادي، وهو آمن لتشغيل الوكلاء غير التفاعلي."
+description_ms: "Gunakan rn-logs untuk membaca log React Native Metro melalui CDP tanpa overhed MCP. Output lalai ialah teks biasa, selamat untuk larian ejen bukan interaktif."
+description_vi: "Đọc nhật ký React Native Metro qua CDP bằng rn-logs, không tốn chi phí MCP. Đầu ra mặc định là văn bản thuần, an toàn cho các lần chạy tác nhân không tương tác."
 license: MIT
 metadata:
   author: okwasniewski

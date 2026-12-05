@@ -1,6 +1,10 @@
 ---
 name: edstem
 description: 获取、同步和组织任何课程或机构的 EdStem 讨论线程。在检查新的 EdStem 帖子、同步课程讨论论坛、查看学生/教职员工的问题和答案时，或者当用户要求检查 EdStem、查看课程讨论或在课堂论坛上保持更新时使用。
+description_en: "Get, sync, and organize EdStem discussion threads for any course or institution. Use when checking for new EdStem posts, synchronizing course discussion forums, viewing questions and answers from students/faculty and staff, or when a user requests to check EdStem, view course discussions, or stay updated on the class forum."
+description_ar: "احصل على سلاسل مناقشة EdStem وقم بمزامنتها وتنظيمها لأي دورة تدريبية أو مؤسسة. يُستخدم عند التحقق من منشورات EdStem الجديدة، أو مزامنة منتديات مناقشة الدورة التدريبية، أو عرض الأسئلة والإجابات من الطلاب/أعضاء هيئة التدريس، أو عندما يطلب المستخدم التحقق من EdStem، أو عرض مناقشات الدورة التدريبية، أو البقاء على اطلاع دائم بمنتدى الفصل الدراسي."
+description_ms: "Dapatkan, selaraskan dan atur mana-mana urutan perbincangan EdStem kursus atau institusi. Gunakan semasa menyemak siaran EdStem baharu, menyelaraskan forum perbincangan kursus, menyemak soalan dan jawapan pelajar/fakulti Pekerja, atau apabila pengguna meminta untuk menyemak EdStem, melihat perbincangan kursus atau kekal dikemas kini pada forum kelas."
+description_vi: "Lấy, đồng bộ và tổ chức mọi luồng thảo luận EdStem của khóa học hoặc tổ chức. Dùng khi kiểm tra bài đăng EdStem mới, đồng bộ diễn đàn thảo luận khóa học, xem câu hỏi và trả lời của sinh viên/giảng viên Nhân viên, hoặc khi người dùng yêu cầu kiểm tra EdStem, xem thảo luận khóa học hoặc cập nhật trên diễn đàn lớp học."
 
 ---
 

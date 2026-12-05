@@ -1,6 +1,10 @@
 ---
 name: stock-picker-orchestrator
 description: 充当元协调员，在明确的预算控制下跨数据、宏观/新闻和估值技能传递股票分析请求；当用户要求寻找候选人、比较股票或运行端到端专家分析时使用。
+description_en: "Serves as a meta-coordinator, routing stock analysis requests across data, macro/news and valuation skills under clear budget control; used when users request to find candidates, compare stocks, or run end-to-end expert analyses."
+description_ar: "يعمل كمنسق فوقي، حيث يوجّه طلبات تحليل الأسهم عبر مهارات البيانات والاقتصاد الكلي/الأخبار والتقييم في ظل ضبط واضح للميزانية؛ يُستخدم عندما يطلب المستخدمون العثور على مرشحين، أو مقارنة الأسهم، أو إجراء تحليل خبراء شامل."
+description_ms: "Bertindak sebagai penyelaras utama, menyampaikan permintaan analisis saham merentas data, makro/berita dan penilaian Kemahiran di bawah kawalan belanjawan yang jelas; gunakan apabila pengguna meminta mencari calon, membandingkan saham atau menjalankan analisis Pakar hujung ke hujung."
+description_vi: "Đóng vai điều phối viên, chuyển tiếp yêu cầu phân tích cổ phiếu giữa dữ liệu, vĩ mô/tin tức và định giá Kỹ năng dưới kiểm soát ngân sách rõ ràng; dùng khi người dùng yêu cầu tìm ứng viên, so sánh cổ phiếu hoặc chạy phân tích Chuyên gia đầu-cuối."
 compatibility: Requires dependent skills (`vnstock-free-expert`, macro/news monitors, and `equity-valuation-framework`) to be available in the same workspace.
 metadata: {"openclaw":{"emoji":"🧩"}}
 ---

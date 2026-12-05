@@ -1,6 +1,10 @@
 ---
 name: onebot-adapter
 description: 将 OpenClaw 连接到 OneBot 协议以进行 QQ 机器人集成。通过 NapCat 或其他 OneBot 服务器接收或发送 QQ 消息时使用。
+description_en: "Connect OpenClaw to the OneBot protocol for QQ Bot integration. Used when receiving or sending QQ messages through NapCat or other OneBot servers."
+description_ar: "قم بتوصيل OpenClaw ببروتوكول OneBot لتكامل QQ Bot. يُستخدم عند تلقي أو إرسال رسائل QQ عبر NapCat أو خوادم OneBot الأخرى."
+description_ms: "Sambungkan OpenClaw ke protokol OneBot untuk penyepaduan bot QQ. Gunakan semasa menerima atau menghantar mesej QQ melalui NapCat atau pelayan OneBot lain."
+description_vi: "Kết nối OpenClaw với giao thức OneBot để tích hợp bot QQ. Sử dụng khi nhận hoặc gửi tin nhắn QQ qua NapCat hoặc máy chủ OneBot khác."
 version: 1.0.0
 ---
 

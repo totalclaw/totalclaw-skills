@@ -1,6 +1,10 @@
 ---
 name: s3-bulk-upload
 description: 将许多文件上传到 S3，并按首字符前缀自动组织。
+description_en: "Upload many files to S3 and automatically organize them by first character prefix."
+description_ar: "قم بتحميل العديد من الملفات إلى S3 وقم بتنظيمها تلقائيًا حسب بادئة الحرف الأول."
+description_ms: "Muat naik banyak fail ke S3, dan susun secara automatik mengikut awalan aksara pertama."
+description_vi: "Tải nhiều tệp lên S3 và tự động sắp xếp theo tiền tố ký tự đầu tiên."
 version: 1.0.0
 metadata:
   openclaw:

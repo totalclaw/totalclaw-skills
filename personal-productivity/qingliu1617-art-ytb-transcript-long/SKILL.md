@@ -2,6 +2,10 @@
 name: youtube-transcript
 description: |
   YouTube 长视频（>1 小时）完整的逐字转录和翻译工作流程。当用户需要 (1) 从 YouTube 视频中提取字幕，(2) 将英文文本翻译成中文，(3) 处理超出会话限制的长视频，(4) 处理 DownSub API 响应并生成格式化文档时使用。
+description_en: "Complete verbatim transcription and translation workflow for YouTube long videos (>1 hour). Use when the user needs to (1) extract subtitles from YouTube videos, (2) translate English text into Chinese, (3) process long videos exceeding session limits, (4) handle DownSub API responses and generate formatted documents."
+description_ar: "سير عمل كامل للنسخ الحرفي والترجمة للفيديوهات الطويلة على YouTube (>ساعة واحدة). يُستخدم عندما يحتاج المستخدم إلى (1) استخراج الترجمة من فيديو YouTube، (2) ترجمة النص الإنجليزي إلى الصينية، (3) معالجة فيديوهات طويلة تتجاوز حدود الجلسة، (4) معالجة استجابة DownSub API وإنشاء مستند منسق."
+description_ms: "Proses transkripsi verbatim dan terjemahan penuh untuk video panjang YouTube (>1 jam). Gunakan apabila pengguna perlu (1) mengekstrak sari kata daripada video YouTube, (2) menterjemah teks Inggeris ke Cina, (3) memproses video panjang melebihi had Sesi, (4) memproses respons DownSub API dan menjana dokumen berformat."
+description_vi: "Quy trình Quy trình phiên âm và dịch đầy đủ cho video YouTube dài (> 1 giờ). Sử dụng khi người dùng cần (1) trích xuất phụ đề từ video YouTube, (2) dịch văn bản tiếng Anh sang tiếng Trung, (3) xử lý video dài vượt quá giới hạn Phiên, (4) xử lý phản hồi DownSub API và tạo tài liệu định dạng."
 
 ---
 

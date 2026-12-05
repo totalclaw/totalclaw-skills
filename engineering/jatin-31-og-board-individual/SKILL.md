@@ -1,6 +1,10 @@
 ---
 name: og-board-individual
 description: 当您需要处理任务时使用：查看任务、列出任务、更新任务状态、添加阻止程序、工件和工作日志。
+description_en: "Use when you need to work on tasks: view tasks, list tasks, update task status, add blockers, artifacts and work logs."
+description_ar: "استخدمه عندما تحتاج إلى العمل على المهام: عرض المهام، وقائمة المهام، وتحديث حالة المهمة، وإضافة أدوات الحظر، والتحف، وسجلات العمل."
+description_ms: "Gunakan apabila anda perlu mengendalikan tugasan: lihat tugasan, senaraikan tugasan, kemas kini status tugasan, tambah penghalang, artifak dan log kerja."
+description_vi: "Dùng khi bạn cần xử lý nhiệm vụ: xem nhiệm vụ, liệt kê nhiệm vụ, cập nhật trạng thái nhiệm vụ, thêm chướng ngại, sản phẩm bàn giao và nhật ký công việc."
 metadata:
   version: "1.0.0"
 ---

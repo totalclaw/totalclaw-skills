@@ -2,6 +2,10 @@
 name: anime
 version: 1.0.1
 description: CLI 用于 AI 代理搜索和查找人类的动漫信息。使用 Jikan（非官方 MyAnimeList API）。无需授权。
+description_en: "CLI Used by AI agents to search and find anime information for humans. Use Jikan (unofficial MyAnimeList API). No authorization required."
+description_ar: "CLI يستخدمه عملاء الذكاء الاصطناعي للبحث والعثور على معلومات الأنيمي للبشر. استخدم Jikan (MyAnimeList غير الرسمية API). لا يوجد إذن مطلوب."
+description_ms: "CLI untuk ejen AI mencari maklumat anime untuk manusia. Menggunakan Jikan (MyAnimeList tidak rasmi API). Tiada kebenaran diperlukan."
+description_vi: "CLI cho AI agent tìm kiếm thông tin anime cho con người. Sử dụng Jikan (MyAnimeList API không chính thức). Không cần ủy quyền."
 homepage: https://jikan.moe
 metadata:
   openclaw:

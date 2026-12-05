@@ -1,6 +1,10 @@
 ---
 name: "ui-design-system"
 description: 面向高级 UI 设计师的 UI 设计系统工具包，包括设计令牌生成、组件文档、响应式设计计算和开发人员移交工具。用于创建设计系统、保持视觉一致性并促进设计开发协作。
+description_en: "A UI design system toolkit for advanced UI designers, including design token generation, component documentation, responsive design calculations, and developer handoff tools. Used to create design systems, maintain visual consistency, and facilitate design development collaboration."
+description_ar: "مجموعة أدوات نظام تصميم واجهة المستخدم لمصممي واجهة المستخدم المتقدمين، بما في ذلك إنشاء الرموز المميزة للتصميم، ووثائق المكونات، وحسابات التصميم سريعة الاستجابة، وأدوات تسليم المطورين. يستخدم لإنشاء أنظمة التصميم، والحفاظ على الاتساق البصري، وتسهيل التعاون في تطوير التصميم."
+description_ms: "Kit alat sistem reka bentuk UI untuk pereka UI kanan, termasuk penjanaan token reka bentuk, dokumentasi komponen, pengiraan reka bentuk responsif dan alat penyerahan pembangun. Digunakan untuk mencipta sistem reka bentuk, mengekalkan konsistensi visual dan memudahkan kerjasama reka bentuk-pembangunan."
+description_vi: "Bộ công cụ hệ thống thiết kế UI dành cho nhà thiết kế UI cao cấp, gồm tạo design token, tài liệu thành phần, tính toán thiết kế đáp ứng và công cụ bàn giao cho nhà phát triển. Dùng để tạo hệ thống thiết kế, giữ nhất quán thị giác và thúc đẩy cộng tác thiết kế - phát triển."
 
 ---
 

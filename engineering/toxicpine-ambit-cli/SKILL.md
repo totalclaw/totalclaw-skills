@@ -2,6 +2,14 @@
 name: ambit-cli
 description: |
   将此技能用于涉及 ambit CLI 的任何任务：创建或销毁专用网络、将应用程序部署到专用网络、检查网络或路由器运行状况、列出路由器或诊断连接问题。触发短语包括“创建网络”、“设置范围”、“使用范围部署”、“范围创建”、“范围部署”、“范围医生”、“检查路由器状态”、“破坏网络”等。
+description_en: >-
+  Use this skill for any task involving ambit CLI: creating or destroying a private network, deploying an app to a private network, checking network or router health, listing routers, or diagnosing connectivity issues. Trigger phrases include "create network", "set up scope", "deploy with scope", "scope create", "scope deploy", "scope doctor", "check router status", "destroy network", and more.
+description_ar: >-
+  استخدم هذه المهارة لأي مهمة تتعلق بـ ambit CLI: إنشاء أو إتلاف شبكة خاصة، نشر تطبيق على شبكة خاصة، فحص صحة الشبكة أو الموجّه، سرد الموجّهات أو تشخيص مشكلات الاتصال. تشمل عبارات التشغيل "إنشاء شبكة"، "إعداد النطاق"، "النشر باستخدام النطاق"، "إنشاء النطاق"، "نشر النطاق"، "طبيب النطاق"، "فحص حالة الموجّه"، "إتلاف الشبكة" وغيرها.
+description_ms: >-
+  Gunakan Kemahiran ini untuk sebarang tugas yang melibatkan ambit CLI: mencipta atau memusnahkan rangkaian khusus, menggunakan aplikasi ke rangkaian khusus, menyemak kesihatan rangkaian atau penghala, menyenaraikan penghala atau mendiagnosis isu sambungan. Frasa pencetus termasuk "cipta rangkaian", "Tetapan skop", "gunakan skop untuk menggunakan", "cipta skop", "gunakan skop", "doktor skop", "semak status penghala", "musnahkan rangkaian" dan lain-lain.
+description_vi: >-
+  Sử dụng Kỹ năng này cho bất kỳ tác vụ nào liên quan đến ambit CLI: tạo hoặc hủy mạng chuyên dụng, triển khai ứng dụng lên mạng chuyên dụng, kiểm tra tình trạng mạng hoặc bộ định tuyến, liệt kê bộ định tuyến hoặc chẩn đoán sự cố kết nối. Các cụm từ kích hoạt bao gồm "tạo mạng", "phạm vi Cài đặt", "triển khai bằng phạm vi", "tạo phạm vi", "triển khai phạm vi", "bác sĩ phạm vi", "kiểm tra trạng thái bộ định tuyến", "phá hủy mạng", v.v.
 license: MIT
 metadata:
   author: ambit

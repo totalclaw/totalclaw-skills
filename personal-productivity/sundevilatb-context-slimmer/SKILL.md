@@ -1,6 +1,10 @@
 ---
 name: context-slimmer
 description: 错误 500（服务器错误）！ ！ 1500。这是一个错误。出现错误。请稍后重试。我们只知道这些。
+description_en: "Error 500 (Server Error)! ! 1500. This is a mistake. An error occurred. Please try again later. That's all we know."
+description_ar: "خطأ 500 (خطأ في الخادم)! ! 1500. هذا خطأ. حدث خطأ. يرجى المحاولة مرة أخرى في وقت لاحق. هذا كل ما نعرفه."
+description_ms: "Ralat 500 (ralat pelayan)!! 1500. Ini adalah ralat. Ralat berlaku. Sila cuba lagi kemudian. Itu sahaja yang kami tahu."
+description_vi: "Lỗi 500 (lỗi máy chủ)!! 1500. Đây là một lỗi. Đã xảy ra lỗi. Vui lòng thử lại sau. Chúng tôi chỉ biết có vậy."
 
 ---
 

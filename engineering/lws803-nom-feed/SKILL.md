@@ -1,5 +1,9 @@
 ---
 description: 从 Nom feed 获取最近的 GitHub 活动
+description_en: "Get recent GitHub activity from Nom feed"
+description_ar: "احصل على نشاط GitHub الأخير من خلاصة Nom"
+description_ms: "Dapatkan aktiviti GitHub terkini daripada suapan Nom"
+description_vi: "Lấy hoạt động GitHub gần đây từ nguồn cấp Nom"
 argument-hint: "[org/repo] [--search QUERY] [--type TYPE] [--org ORG] [--from DATE] [--to DATE] [--limit N] [--rss]"
 allowed-tools: ["Bash(curl:*)"]
 ---

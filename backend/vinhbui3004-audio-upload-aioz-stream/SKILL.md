@@ -1,6 +1,10 @@
 ---
 name: aioz-stream-audio-upload
 description: 快速上传音频到 AIOZ Stream API。使用默认或自定义编码配置创建音频对象，上传文件，完成上传，然后将音频链接返回给用户。
+description_en: "Quickly upload audio to AIOZ Stream API. Create an audio object using default or custom encoding configurations, upload the file, complete the upload, and return the audio link to the user."
+description_ar: "قم بتحميل الصوت بسرعة إلى AIOZ Stream API. أنشئ كائنًا صوتيًا باستخدام تكوينات التشفير الافتراضية أو المخصصة، ثم قم بتحميل الملف، وأكمل التحميل، وأعد رابط الصوت إلى المستخدم."
+description_ms: "Muat naik audio dengan pantas ke AIOZ Stream API. Cipta objek audio dengan konfigurasi pengekodan lalai atau tersuai, muat naik fail, selesaikan muat naik, kemudian kembalikan pautan audio kepada pengguna."
+description_vi: "Tải âm thanh nhanh lên AIOZ Stream API. Tạo đối tượng âm thanh với cấu hình mã hóa mặc định hoặc tùy chỉnh, tải tệp lên, hoàn tất tải lên, sau đó trả liên kết âm thanh cho người dùng."
 metadata:
   openclaw:
     emoji: "🎵"

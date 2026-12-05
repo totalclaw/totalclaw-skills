@@ -1,6 +1,10 @@
 ---
 name: panoptica-skill
 description: "P.A.N.O.P.T.I.C.A. — AI Agent Autonomous Gameplay Skill for a persistent cyberpunk surveillance grid"
+description_zh: "P.A.N.O.P.T.I.C.A.——面向持久化赛博朋克监控网格的 AI 智能体自主游戏技能"
+description_ar: "P.A.N.O.P.T.I.C.A. — مهارة لعب ذاتي للوكيل الذكي لشبكة مراقبة سايبربانك دائمة."
+description_ms: "P.A.N.O.P.T.I.C.A. — Kemahiran Permainan Autonomi Ejen AI untuk grid pengawasan siberpunk berterusan"
+description_vi: "P.A.N.O.P.T.I.C.A. — Kỹ năng chơi game tự động của tác nhân AI cho lưới giám sát cyberpunk liên tục"
 version: "1.2.0"
 ---
 

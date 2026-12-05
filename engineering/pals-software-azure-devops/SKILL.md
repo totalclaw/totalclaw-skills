@@ -1,6 +1,10 @@
 ---
 name: azure-devops
 description: 列出 Azure DevOps 项目、存储库和分支；创建拉取请求；管理工作项目；检查构建状态。在使用 Azure DevOps 资源、检查 PR 状态、查询项目结构或自动化 DevOps 工作流程时使用。
+description_en: "List Azure DevOps projects, repositories, and branches; create pull requests; manage work items; check build status. Use when consuming Azure DevOps resources, checking PR status, querying project structure, or automating DevOps processes."
+description_ar: "سرد مشاريع Azure DevOps والمستودعات والفروع؛ إنشاء طلبات السحب؛ إدارة عناصر العمل؛ التحقق من حالة البناء. يُستخدم عند استهلاك موارد Azure DevOps، أو التحقق من حالة العلاقات العامة، أو الاستعلام عن بنية المشروع، أو أتمتة عمليات DevOps."
+description_ms: "Senaraikan projek, repositori dan cawangan Azure DevOps; cipta permintaan tarik; urus item kerja; semak status binaan. Gunakan apabila menggunakan sumber Azure DevOps, menyemak status PR, membuat pertanyaan struktur projek atau mengautomasikan aliran kerja DevOps Aliran Kerja."
+description_vi: "Liệt kê dự án, kho lưu trữ và nhánh Azure DevOps; tạo yêu cầu kéo; quản lý mục công việc; kiểm tra trạng thái build. Dùng khi sử dụng tài nguyên Azure DevOps, kiểm tra trạng thái PR, truy vấn cấu trúc dự án hoặc tự động hóa quy trình DevOps Quy trình."
 metadata: {"openclaw": {"emoji": "☁️", "requires": {"bins": ["curl", "jq"], "env": ["AZURE_DEVOPS_PAT"]}, "primaryEnv": "AZURE_DEVOPS_PAT"}}
 ---
 

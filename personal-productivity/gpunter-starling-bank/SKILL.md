@@ -2,6 +2,10 @@
 name: starling-bank
 description: |
   通过 starling-bank-mcp 服务器管理 Starling Bank 帐户。检查余额、列出交易、创建收款人、付款、管理储蓄目标并跟踪支出。当用户询问其银行余额、交易、付款、储蓄、直接借记、常规订单或任何 Starling Bank 操作时使用。需要 starling-bank-mcp npm 包和 Starling 个人访问令牌。
+description_en: "Manage Starling Bank accounts via the starling-bank-mcp server. Check balances, list transactions, create payees, make payments, manage savings goals and track spending. Use when the user asks about their bank balance, transactions, payments, savings, direct debits, standing orders or any Starling Bank operation. Requires the starling-bank-mcp npm package and a Starling personal access token."
+description_ar: "إدارة حساب Starling Bank عبر خادم starling-bank-mcp. فحص الأرصدة وسرد المعاملات وإنشاء المستفيدين والدفع وإدارة أهداف الادخار وتتبع الإنفاق. استخدمها عندما يسأل المستخدم عن رصيده البنكي أو المعاملات أو المدفوعات أو الادخار أو الخصم المباشر أو الأوامر الدائمة أو أي عملية في Starling Bank. تتطلب حزمة npm starling-bank-mcp ورمز وصول شخصي من Starling."
+description_ms: "Urus akaun Starling Bank melalui pelayan starling-bank-mcp. Semak baki, senaraikan transaksi, cipta penerima, buat pembayaran, urus sasaran simpanan dan jejak perbelanjaan. Gunakan apabila pengguna bertanya tentang baki bank, transaksi, pembayaran, simpanan, debit terus, pesanan tetap atau sebarang operasi Starling Bank. Memerlukan pakej npm starling-bank-mcp dan token akses peribadi Starling."
+description_vi: "Quản lý tài khoản Starling Bank qua máy chủ starling-bank-mcp. Kiểm tra số dư, liệt kê giao dịch, tạo người nhận, thanh toán, quản lý mục tiêu tiết kiệm và theo dõi chi tiêu. Sử dụng khi người dùng hỏi về số dư ngân hàng, giao dịch, thanh toán, tiết kiệm, ghi nợ trực tiếp, lệnh định kỳ hoặc bất kỳ thao tác Starling Bank nào. Cần gói npm starling-bank-mcp và mã thông báo truy cập cá nhân Starling."
 
 ---
 

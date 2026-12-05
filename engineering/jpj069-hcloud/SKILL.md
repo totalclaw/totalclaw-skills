@@ -2,6 +2,10 @@
 name: hcloud
 description: |
   使用 hcloud CLI 管理 Hetzner Cloud 基础架构。在使用 Hetzner 服务器、防火墙、网络、卷、负载均衡器或任何 Hetzner 云资源时使用。支持服务器管理（创建/删除/启动/停止）、防火墙配置、SSH 密钥管理、卷操作和基础设施监控。
+description_en: "Use hcloud CLI to manage Hetzner Cloud infrastructure. Use when working with Hetzner servers, firewalls, networks, volumes, load balancers, or any Hetzner cloud resource. Supports server management (create/delete/start/stop), firewall configuration, SSH key management, volume operations, and infrastructure monitoring."
+description_ar: "استخدم hcloud CLI لإدارة البنية التحتية لـ Hetzner Cloud. استخدمه عند التعامل مع خوادم Hetzner أو الجدران النارية أو الشبكات أو الأحجام أو موازنات التحميل أو أي مورد سحابي من Hetzner. يدعم إدارة الخوادم (إنشاء/حذف/تشغيل/إيقاف)، وتكوين الجدران النارية، وإدارة مفاتيح SSH، وعمليات الأحجام، ومراقبة البنية التحتية."
+description_ms: "Urus infrastruktur Hetzner Cloud menggunakan hcloud CLI. Gunakan apabila bekerja dengan pelayan, firewall, rangkaian, volum, pengimbang beban Hetzner atau mana-mana sumber awan Hetzner. Menyokong pengurusan pelayan (cipta/padam/mula/henti), konfigurasi firewall, pengurusan kunci SSH, operasi volum dan pemantauan infrastruktur."
+description_vi: "Sử dụng hcloud CLI để quản lý hạ tầng Hetzner Cloud. Sử dụng khi làm việc với máy chủ, tường lửa, mạng, ổ đĩa, bộ cân bằng tải Hetzner hoặc bất kỳ tài nguyên đám mây Hetzner nào. Hỗ trợ quản lý máy chủ (tạo/xóa/khởi động/dừng), cấu hình tường lửa, quản lý khóa SSH, thao tác ổ đĩa và giám sát hạ tầng."
 
 ---
 

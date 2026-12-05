@@ -1,6 +1,10 @@
 ---
 name: agent-device
 description: 自动执行 iOS 模拟器/设备和 Android 模拟器/设备的交互。在移动目标上导航应用程序、拍摄快照/屏幕截图、点击、键入、滚动或提取 UI 信息时使用。
+description_en: "Automate interactions between iOS emulators/devices and Android emulators/devices. Use when navigating applications on mobile targets, taking snapshots/screenshots, clicking, typing, scrolling, or extracting UI information."
+description_ar: "أتمتة التفاعلات بين أجهزة محاكاة/أجهزة iOS وأجهزة محاكاة/أجهزة Android. يُستخدم عند التنقل في التطبيقات على أهداف الهاتف المحمول، أو التقاط لقطات/لقطات شاشة، أو النقر، أو الكتابة، أو التمرير، أو استخراج معلومات واجهة المستخدم."
+description_ms: "Laksanakan interaksi simulator/peranti iOS dan simulator/peranti Android secara automatik. Gunakan semasa menavigasi aplikasi pada sasaran mudah alih, mengambil snapshot/tangkapan skrin, mengetik, menaip, menatal atau mengekstrak maklumat UI."
+description_vi: "Tự động thực hiện tương tác với trình giả lập/thiết bị iOS và trình giả lập/thiết bị Android. Sử dụng khi điều hướng ứng dụng, chụp nhanh/ảnh màn hình, nhấn, gõ, cuộn hoặc trích xuất thông tin UI trên mục tiêu di động."
 
 ---
 

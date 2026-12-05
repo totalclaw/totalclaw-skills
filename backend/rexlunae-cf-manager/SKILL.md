@@ -1,6 +1,10 @@
 ---
 name: cloudflare
 description: 通过 API 管理 Cloudflare — DNS 区域和记录、页面规则、SSL/TLS 设置、缓存、防火墙规则、工作人员和分析。免费套餐包括 DNS、CDN、DDoS 保护和 SSL。
+description_en: "Manage Cloudflare with API — DNS zones and records, page rules, SSL/TLS Settings, caching, firewall rules, workers, and analytics. Free tier includes DNS, CDN, DDoS protection, and SSL."
+description_ar: "قم بإدارة Cloudflare باستخدام API — مناطق وسجلات DNS، وقواعد الصفحة، وSSL/TLS الإعدادات، والتخزين المؤقت، وقواعد جدار الحماية، والعاملين، والتحليلات. تتضمن الطبقة المجانية DNS وCDN وحماية DDoS وSSL."
+description_ms: "Urus Cloudflare melalui API — zon dan rekod DNS, peraturan halaman, Tetapan SSL/TLS, cache, peraturan tembok api, pekerja dan analitik. Pelan percuma termasuk DNS, CDN, perlindungan DDoS dan SSL."
+description_vi: "Quản lý Cloudflare qua API — vùng và bản ghi DNS, quy tắc trang, Cài đặt SSL/TLS, bộ nhớ đệm, quy tắc tường lửa, workers và phân tích. Gói miễn phí bao gồm DNS, CDN, bảo vệ DDoS và SSL."
 
 ---
 

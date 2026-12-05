@@ -1,6 +1,10 @@
 ---
 name: garden-layout-planner
 description: 园丁的花园设计和布局规划。根据配套种植、间距和阳光要求来规划您的花园。在设计新花园、规划轮作或优化空间时使用。安全性：文件导出仅限于安全目录。非常适合家庭园丁、小农和任何最大化种植空间的人。
+description_en: "Garden design and layout planning for gardeners. Plan your garden based on supporting planting, spacing, and sun requirements. Use when designing a new garden, planning a crop rotation or optimizing your space. Security: File export is limited to secure directories. Ideal for home gardeners, small farmers and anyone maximizing their growing space."
+description_ar: "تصميم وتخطيط الحدائق للبستانيين. قم بتخطيط حديقتك بناءً على دعم متطلبات الزراعة والتباعد والشمس. يُستخدم عند تصميم حديقة جديدة، أو التخطيط لتناوب المحاصيل، أو تحسين المساحة لديك. الأمان: يقتصر تصدير الملفات على الدلائل الآمنة. مثالية للبستانيين المنزليين والمزارعين الصغار وأي شخص يعمل على زيادة مساحة النمو الخاصة بهم."
+description_ms: "Reka bentuk dan perancangan susun atur taman untuk tukang kebun. Rancang taman anda berdasarkan penanaman berserta, jarak dan keperluan cahaya matahari. Gunakan semasa mereka bentuk taman baharu, merancang giliran tanaman atau mengoptimumkan ruang. Keselamatan: eksport fail terhad kepada direktori selamat. Sangat sesuai untuk tukang kebun rumah, petani kecil dan sesiapa yang memaksimumkan ruang penanaman."
+description_vi: "Thiết kế và bố trí khu vườn của người làm vườn. Lập kế hoạch vườn dựa trên trồng xen canh, khoảng cách và yêu cầu ánh sáng. Dùng khi thiết kế vườn mới, lập kế hoạch luân canh hoặc tối ưu không gian. Bảo mật: xuất tệp chỉ giới hạn trong thư mục an toàn. Rất phù hợp cho người làm vườn tại gia, nông hộ nhỏ và bất kỳ ai muốn tối đa hóa diện tích trồng."
 
 ---
 

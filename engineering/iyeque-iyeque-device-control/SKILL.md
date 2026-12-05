@@ -1,6 +1,10 @@
 ---
 name: device-control
 description: 公开安全的设备操作（音量、亮度、打开/关闭应用程序）以实现个人自动化。
+description_en: "Expose safe device actions (volume, brightness, opening/closing apps) for personal automation."
+description_ar: "كشف إجراءات الجهاز الآمنة (مستوى الصوت والسطوع وفتح/إغلاق التطبيقات) للأتمتة الشخصية."
+description_ms: "Operasi peranti yang selamat untuk awam (kelantangan, kecerahan, buka/tutup aplikasi) untuk automasi peribadi."
+description_vi: "Thao tác thiết bị an toàn công khai (âm lượng, độ sáng, mở/đóng ứng dụng) để tự động hóa cá nhân."
 metadata:
   {
     "openclaw":

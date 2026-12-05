@@ -1,6 +1,13 @@
 ---
 name: backstage
 description: 防漂移协议脚本。确保文档和系统之间的奇偶性。触发器：“bom dia PROJECT”/“goodmorning PROJECT”（加载带有运行状况检查的项目上下文）
+description_en: >-
+  Anti-drift protocol script. Ensure parity between documents and systems. Trigger: "bom dia PROJECT"/"goodmorning PROJECT" (load project context with health check)
+description_ar: >-
+  البرنامج النصي لبروتوكول مكافحة الانجراف. ضمان التكافؤ بين الوثائق والأنظمة. المشغل: "bom dia PROJECT"/"goodmorning PROJECT" (تحميل سياق المشروع مع فحص الصحة)
+description_ms: >-
+  Skrip protokol anti-hanyut. Memastikan pariti antara dokumentasi dan sistem. Pencetus: "bom dia PROJECT"/"goodmorning PROJECT" (memuatkan konteks projek dengan semakan kesihatan)
+description_vi: "Script giao thức chống trôi. Đảm bảo tính tương đương giữa tài liệu và hệ thống. Kích hoạt: “bom dia PROJECT”/“goodmorning PROJECT” (tải ngữ cảnh dự án kèm kiểm tra tình trạng)"
 type: public
 version: 1.0.2
 status: production

@@ -1,6 +1,10 @@
 ---
 name: leviathan-news
 description: 众包加密新闻 API。提交文章、评论和投票即可赚取 SQUID 代币。人工策划的 DeFi 新闻，带有代币感知标签。
+description_en: "Crowdsourced crypto news API. Earn SQUID tokens by submitting articles, comments and votes. Human-curated DeFi news with token-aware tags."
+description_ar: "أخبار التشفير الجماعي API. اربح رموز SQUID عن طريق إرسال المقالات والتعليقات والتصويتات. أخبار DeFi برعاية بشرية مع علامات مدركة للرمز المميز."
+description_ms: "Berita kripto crowdsourced API. Hantar artikel, komen dan undi untuk memperoleh token SQUID. Berita DeFi yang dikurasi manusia dengan tag sedar token."
+description_vi: "Tin tức mã hóa cộng đồng API. Gửi bài viết, bình luận và bỏ phiếu để kiếm token SQUID. Tin tức DeFi được tuyển chọn thủ công, có nhãn nhận biết token."
 homepage: https://leviathannews.xyz
 repository: https://github.com/leviathan-news/squid-bot
 user-invocable: true

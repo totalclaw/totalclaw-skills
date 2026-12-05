@@ -1,6 +1,10 @@
 ---
 name: toobit
 description: "通过自然语言在 Toobit 交易所上交易加密货币。现货&USDT-M期货交易、行情数据查询、钱包管理。当用户提及 Toobit，或想要在 Toobit 上交易/查询加密货币时使用。"
+description_en: "Trade cryptocurrencies on the Toobit exchange via natural language. Spot & USDT-M futures trading, market data query, wallet management. Used when a user mentions Toobit, or wants to trade/query cryptocurrencies on Toobit."
+description_ar: "تداول العملات المشفرة في بورصة Toobit عبر اللغة الطبيعية. تداول العقود الآجلة الفورية وUSDT-M، والاستعلام عن بيانات السوق، وإدارة المحفظة. يُستخدم عندما يذكر المستخدم Toobit، أو يريد التداول/الاستعلام عن العملات المشفرة على Toobit."
+description_ms: "Dagang mata wang kripto di bursa Toobit melalui bahasa semula jadi. Dagangan spot & niaga hadapan USDT-M, pertanyaan data pasaran, pengurusan dompet. Gunakan apabila pengguna menyebut Toobit, atau ingin berdagang/bertanya tentang mata wang kripto di Toobit."
+description_vi: "Giao dịch tiền mã hóa trên sàn Toobit bằng ngôn ngữ tự nhiên. Giao dịch spot & hợp đồng tương lai USDT-M, truy vấn dữ liệu thị trường, quản lý ví. Dùng khi người dùng nhắc đến Toobit hoặc muốn giao dịch/truy vấn tiền mã hóa trên Toobit."
 
 ---
 

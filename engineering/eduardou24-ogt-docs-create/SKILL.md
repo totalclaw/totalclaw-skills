@@ -1,6 +1,10 @@
 ---
 name: ogt-docs-create
 description: 在文档优先系统中创建新的文档实体。通往任务、定义、规则、功能和社交内容的专门创建子技能的路线。添加任何新文档时使用。
+description_en: "Create new document entities in a documentation-first system. Routes to dedicated creation sub-skills for tasks, definitions, rules, features, and social content. Used when adding any new document."
+description_ar: "إنشاء كيانات مستندات جديدة في نظام يعتمد المستندات أولاً. يوجّه إلى المهارات الفرعية المتخصصة في إنشاء المهام والتعريفات والقواعد والميزات والمحتوى الاجتماعي. يُستخدم عند إضافة أي مستند جديد."
+description_ms: "Cipta entiti dokumen baharu dalam sistem dokumen-utama. Laluan kepada subkemahiran penciptaan khusus untuk tugasan, definisi, peraturan, fungsi dan kandungan sosial. Gunakan apabila menambah sebarang dokumen baharu."
+description_vi: "Tạo thực thể tài liệu mới trong hệ thống ưu tiên tài liệu. Tuyến đến các tuyến con tạo chuyên biệt Kỹ năng cho nhiệm vụ, định nghĩa, quy tắc, tính năng và nội dung xã hội. Sử dụng khi thêm bất kỳ tài liệu mới nào."
 
 ---
 

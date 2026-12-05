@@ -1,6 +1,14 @@
 ---
 name: audio-reply
 description: "使用 TTS 生成音频回复。使用“read it to me [public URL]”触发以获取并大声朗读内容，或通过“talk to me [topic]”触发以生成口头响应。还可以响应“说话”、“说出来”、“语音回复”。"
+description_en: >-
+  Generate audio replies using TTS. Use the "read it to me [public URL]" trigger to get and read the content aloud, or the "talk to me [topic]" trigger to generate a spoken response. You can also respond to "Speak", "Speak", and "Voice Reply".
+description_ar: >-
+  إنشاء ردود صوتية باستخدام TTS. استخدم المشغل "اقرأه لي [عام URL]" للحصول على المحتوى وقراءته بصوت عالٍ، أو استخدم المشغل "التحدث معي [الموضوع]" لإنشاء استجابة منطوقة. يمكنك أيضًا الرد على "التحدث" و"التحدث" و"الرد الصوتي".
+description_ms: >-
+  Hasilkan balasan audio menggunakan TTS. Dicetuskan dengan "read it to me [public URL]" untuk mendapatkan dan membaca kandungan dengan kuat, atau dengan "talk to me [topic]" untuk menghasilkan respons lisan. Turut bertindak balas terhadap "cakap", "sebutkan", "balasan suara".
+description_vi: >-
+  Tạo phản hồi âm thanh bằng TTS. Kích hoạt bằng "read it to me [public URL]" để lấy và đọc to nội dung, hoặc bằng "talk to me [topic]" để tạo phản hồi bằng lời nói. Cũng phản hồi với "nói", "đọc lên", "trả lời bằng giọng nói".
 homepage: https://github.com/MaTriXy/audio-reply-skill
 metadata: {"openclaw":{"emoji":"🔊","os":["darwin"],"requires":{"bins":["uv"]},"install":[{"id":"brew","kind":"brew","formula":"uv","bins":["uv"],"label":"Install uv (brew)"}]}}
 ---

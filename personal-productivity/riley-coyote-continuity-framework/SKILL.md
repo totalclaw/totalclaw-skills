@@ -1,6 +1,10 @@
 ---
 name: continuity
 description: 用于真正的人工智能开发的异步反射和内存集成。使用心跳来反思最近的会话，提取带有置信度分数的结构化记忆，生成后续问题，并在用户返回时显示这些问题。将被动日志记录转变为主动开发。
+description_en: "Asynchronous reflection and memory integration for real artificial intelligence development. Use heartbeats to reflect on the most recent Session, extract a structured Memory with a confidence score, generate follow-up questions, and display these questions when the user returns. Transform passive logging into proactive development."
+description_ar: "الانعكاس غير المتزامن وتكامل الذاكرة لتطوير الذكاء الاصطناعي الحقيقي. استخدم نبضات القلب للتفكير في أحدث جلسة، واستخرج الذاكرة منظمًا مع درجة الثقة، وقم بإنشاء أسئلة المتابعة، وعرض هذه الأسئلة عندما يعود المستخدم. تحويل التسجيل السلبي إلى تطوير استباقي."
+description_ms: "Refleksi tak segerak dan penyepaduan memori untuk pembangunan AI sebenar. Gunakan denyutan jantung untuk merenung Sesi terkini, mengekstrak Memori berstruktur dengan skor keyakinan, menjana soalan susulan dan memaparkannya apabila pengguna kembali. Menukar pembalakan pasif kepada pembangunan aktif."
+description_vi: "Tích hợp phản xạ bất đồng bộ và bộ nhớ cho phát triển AI thực sự. Dùng heartbeat để phản tư về các Phiên gần đây, trích xuất Bộ nhớ có cấu trúc kèm điểm tin cậy, tạo câu hỏi tiếp theo và hiển thị chúng khi người dùng quay lại. Biến ghi log thụ động thành phát triển chủ động."
 
 ---
 

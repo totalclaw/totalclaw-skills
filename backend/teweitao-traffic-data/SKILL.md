@@ -1,6 +1,10 @@
 ---
 name: traffic-data
 description: 查询交通数据——实时路况、交通事件、SCATS路口数据
+description_en: "Query traffic data - real-time traffic conditions, traffic events, SCATS intersection data"
+description_ar: "الاستعلام عن بيانات حركة المرور - ظروف حركة المرور في الوقت الفعلي، وأحداث حركة المرور، وبيانات تقاطع SCATS"
+description_ms: "Cari data trafik — keadaan trafik masa nyata, insiden trafik, data persimpangan SCATS"
+description_vi: "Truy vấn dữ liệu giao thông — tình trạng giao thông thời gian thực, sự kiện giao thông, dữ liệu nút giao SCATS"
 metadata: {"clawdbot":{"emoji":"🚦","requires":{"bins":["node"],"env":["BAIDU_MAP_KEY","GAODE_MAP_KEY","SCATS_API_KEY"]}}}
 ---
 

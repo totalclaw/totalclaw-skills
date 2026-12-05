@@ -1,6 +1,10 @@
 ---
 name: "fennec-seo-audit-en"
 description: 使用 Fennec SEO Auditor 结果来审核 URL。当用户想要快速进行页面/技术 SEO 健康检查或验证网站图标/元/架构和 GEO 准备情况时调用。
+description_en: "Use Fennec SEO Auditor results to audit URL. Called when the user wants to do a quick on-page/technical SEO health check or verify favicon/meta/schema and GEO readiness."
+description_ar: "استخدم نتائج Fennec SEO Auditor لتدقيق URL. يتم الاتصال به عندما يريد المستخدم إجراء فحص سريع لسلامة تحسين محركات البحث (SEO) الفني على الصفحة أو التحقق من جاهزية الرمز المفضل/الميتا/المخطط وجاهزية GEO."
+description_ms: "Gunakan hasil Fennec SEO Auditor untuk mengaudit URL. Dipanggil apabila pengguna mahukan semakan kesihatan SEO halaman/teknikal pantas atau mengesahkan favicon/meta/skema dan kesediaan GEO."
+description_vi: "Sử dụng kết quả của Fennec SEO Auditor để kiểm tra URL. Gọi khi người dùng muốn kiểm tra nhanh tình trạng SEO trang/kỹ thuật hoặc xác minh favicon/meta/schema và mức độ sẵn sàng GEO."
 
 ---
 

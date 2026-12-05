@@ -1,6 +1,14 @@
 ---
 name: pref0
 description: 从对话中了解用户偏好并自动个性化响应。偏好会随着时间的推移而复合——诸如“使用 TypeScript，而不是 JavaScript”之类的更正会被捕获并注入到未来的会话中。
+description_en: >-
+  Learn user preferences and automatically personalize responses from Chat. Preferences compound over time - corrections like "use TypeScript, not JavaScript" will be caught and injected into future Session.
+description_ar: >-
+  تعرف على تفضيلات المستخدم وقم بتخصيص الاستجابات تلقائيًا من المحادثة. تتراكم التفضيلات بمرور الوقت - سيتم اكتشاف التصحيحات مثل "استخدام TypeScript، وليس JavaScript" وإدخالها في الجلسات المستقبلية.
+description_ms: >-
+  Pelajari keutamaan pengguna daripada Sembang dan personalisasi respons secara automatik. Keutamaan terkumpul dari semasa ke semasa — pembetulan seperti "gunakan TypeScript, bukan JavaScript" akan ditangkap dan disuntik ke dalam Sesi masa hadapan.
+description_vi: >-
+  Tìm hiểu sở thích người dùng từ Trò chuyện và tự động cá nhân hóa phản hồi. Sở thích tích lũy theo thời gian — các chỉnh sửa như "dùng TypeScript, không dùng JavaScript" sẽ được ghi nhận và đưa vào các Phiên trong tương lai.
 version: 1.0.0
 user-invocable: true
 metadata: {"openclaw":{"requires":{"env":["PREF0_API_KEY"]},"primaryEnv":"PREF0_API_KEY"}}

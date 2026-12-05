@@ -6,6 +6,10 @@ description: |
   输出：.pen 框架 ID + 屏幕截图
   使用时间：设计探索或其他编排器需要渲染
   使用 Pencil MCP 后端的视觉提案。
+description_en: "Render DNA code into Pencil .pen frames. Does one thing well. Input: DNA code + component type (hero, card, form, etc.) Output: .pen frame ID + screenshot Use when: design exploration or another orchestrator needs to render visual proposals using the Pencil MCP backend."
+description_ar: "عرض شيفرة DNA في إطار Pencil .pen. إنجاز شيء واحد بإتقان. المدخل: شيفرة DNA + نوع المكوّن (بطل، بطاقة، شكل، إلخ). المخرج: معرّف إطار .pen + لقطة شاشة. وقت الاستخدام: استكشاف التصميم أو عندما يحتاج منسّق آخر إلى عرض مقترح بصري باستخدام الواجهة الخلفية لـ Pencil MCP."
+description_ms: "Render kod DNA ke rangka Pencil .pen. Lakukan satu perkara dengan baik. Input: kod DNA + jenis komponen (hero, kad, bentuk, dll.) Output: ID rangka .pen + tangkapan skrin Bila digunakan: penerokaan reka bentuk atau apabila orkestrator lain memerlukan cadangan visual menggunakan backend Pencil MCP."
+description_vi: "Kết xuất mã DNA vào khung .pen của Pencil. Làm tốt một việc. Đầu vào: mã DNA + loại component (hero, thẻ, biểu mẫu, v.v.) Đầu ra: ID khung .pen + ảnh chụp màn hình Khi dùng: khám phá thiết kế hoặc trình điều phối khác cần kết xuất đề xuất hình ảnh bằng backend Pencil MCP."
 effort: high
 ---
 

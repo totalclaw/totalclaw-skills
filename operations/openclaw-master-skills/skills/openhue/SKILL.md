@@ -1,6 +1,10 @@
 ---
 name: openhue
 description: Control Philips Hue lights/scenes via the OpenHue CLI.
+description_zh: "通过 OpenHue CLI 控制 Philips Hue 灯光/场景。"
+description_ar: "تحكّم في مصابيح ومشاهد Philips Hue عبر واجهة OpenHue CLI."
+description_ms: "Kawal lampu/scene Philips Hue melalui CLI OpenHue."
+description_vi: "Điều khiển đèn/cảnh Philips Hue qua CLI OpenHue."
 homepage: https://www.openhue.io/cli
 metadata: {"clawdbot":{"emoji":"💡","requires":{"bins":["openhue"]},"install":[{"id":"brew","kind":"brew","formula":"openhue/cli/openhue-cli","bins":["openhue"],"label":"Install OpenHue CLI (brew)"}]}}
 ---

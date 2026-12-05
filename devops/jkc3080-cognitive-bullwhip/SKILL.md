@@ -1,6 +1,10 @@
 ---
 name: cognitive-bullwhip
 description: 诊断认知牛鞭效应是否已在您的代理系统中处于活动状态。跟踪小错误放大为大故障的位置，对严重性进行评分，并确定需要进行哪些干预。
+description_en: "Diagnose whether the cognitive bullwhip effect is already active in your agent system. Track where small errors blow up into large failures, score the severity, and determine what intervention is needed."
+description_ar: "قم بتشخيص ما إذا كان تأثير السوط المعرفي نشطًا بالفعل في نظام الوكيل الخاص بك. تتبع أين تتحول الأخطاء الصغيرة إلى إخفاقات كبيرة، وسجل مدى خطورتها، وحدد التدخل المطلوب."
+description_ms: "Diagnosis sama ada kesan cambuk kognitif sedang aktif dalam sistem ejen anda. Jejaki di mana ralat kecil membesar menjadi kegagalan besar, nilai keterukan, dan tentukan campur tangan yang diperlukan."
+description_vi: "Chẩn đoán xem hiệu ứng roi da nhận thức đã hoạt động trong hệ thống tác nhân của bạn chưa. Theo dõi nơi lỗi nhỏ khuếch đại thành sự cố lớn, chấm điểm mức độ nghiêm trọng và xác định những can thiệp cần thiết."
 metadata: {"openclaw":{"emoji":"🔍","homepage":"https://agdp.io/agent/3387","category":"structured-cognition","price":"$0.10","author":"AGDP"}}
 ---
 

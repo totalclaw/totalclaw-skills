@@ -1,6 +1,10 @@
 ---
 name: anachb
 description: 适用于全奥地利的奥地利公共交通 (VOR AnachB)。查询实时发车、搜索车站/站点、规划地点之间的路线并检查服务中断情况。在询问奥地利火车、公共汽车、电车、地铁 (U-Bahn) 或涉及奥地利公共交通的方向时使用。
+description_en: "Austrian public transport (VOR AnachB) for all Austria. Check live departures, search for stations/stops, plan routes between locations and check for service disruptions. Use when asking for directions to Austrian trains, buses, trams, undergrounds (U-Bahn) or when it comes to Austrian public transport."
+description_ar: "وسائل النقل العام النمساوية (VOR AnachB) لجميع أنحاء النمسا. تحقق من رحلات المغادرة المباشرة، وابحث عن المحطات/المحطات، وتخطيط الطرق بين المواقع وتحقق من انقطاع الخدمة. استخدمه عند السؤال عن الاتجاهات إلى القطارات والحافلات والترام ومترو الأنفاق (U-Bahn) النمساوية أو عندما يتعلق الأمر بوسائل النقل العام النمساوية."
+description_ms: "Pengangkutan awam Austria (VOR AnachB) untuk seluruh Austria. Tanya tentang pelepasan masa nyata, cari stesen/hentian, rancang laluan antara lokasi dan semak gangguan perkhidmatan. Gunakan apabila bertanya tentang kereta api, bas, trem, U-Bahn Austria atau arah yang melibatkan pengangkutan awam Austria."
+description_vi: "Giao thông công cộng Áo (VOR AnachB) cho toàn nước Áo. Tra cứu giờ khởi hành trực tiếp, tìm kiếm ga/trạm, lập kế hoạch tuyến đường giữa các địa điểm và kiểm tra gián đoạn dịch vụ. Dùng khi hỏi về tàu, xe buýt, xe điện, tàu điện ngầm (U-Bahn) của Áo hoặc chỉ đường liên quan đến giao thông công cộng Áo."
 
 ---
 

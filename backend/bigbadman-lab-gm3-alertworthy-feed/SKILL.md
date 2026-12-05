@@ -1,6 +1,10 @@
 ---
 name: gm3-alertworthy-feed
 description: 对 GM3 Alertworthy 源的只读访问，为分析代理提供实时代币市场数据。
+description_en: "Read-only access to the GM3 Alertworthy feed, which provides real-time coin market data to analytical agents."
+description_ar: "وصول للقراءة فقط إلى موجز GM3 Alertworthy، والذي يوفر بيانات سوق العملات في الوقت الفعلي للوكلاء التحليليين."
+description_ms: "Akses baca sahaja kepada sumber GM3 Alertworthy, menyediakan data pasaran token masa nyata untuk ejen analisis."
+description_vi: "Quyền truy cập chỉ đọc vào nguồn GM3 Alertworthy, cung cấp dữ liệu thị trường tiền mã hóa theo thời gian thực cho đại lý phân tích."
 
 ---
 

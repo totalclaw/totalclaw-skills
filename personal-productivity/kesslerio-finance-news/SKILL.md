@@ -1,6 +1,10 @@
 ---
 name: finance-news
 description: 带有人工智能摘要的市场新闻简报。当被问及股票新闻、市场更新、投资组合表现、早间/晚间简报、财经头条或价格提醒时使用。支持美国/欧洲/日本市场、WhatsApp 交付以及英语/德语输出。
+description_en: "Market news briefings with artificial intelligence summaries. Use when asked about stock news, market updates, portfolio performance, morning/evening briefings, financial headlines or price alerts. Supports US/Europe/Japan markets, WhatsApp delivery, and English/German output."
+description_ar: "ملخصات أخبار السوق مع ملخصات الذكاء الاصطناعي. استخدمه عند سؤالك عن أخبار الأسهم أو تحديثات السوق أو أداء المحفظة أو ملخصات الصباح / المساء أو العناوين المالية أو تنبيهات الأسعار. يدعم أسواق الولايات المتحدة/أوروبا/اليابان، والتسليم WhatsApp، والإخراج الإنجليزي/الألماني."
+description_ms: "Ringkasan berita pasaran dengan ringkasan AI. Digunakan apabila ditanya tentang berita saham, kemas kini pasaran, prestasi portfolio, ringkasan pagi/petang, tajuk kewangan atau peringatan harga. Menyokong pasaran AS/Eropah/Jepun, penghantaran WhatsApp dan output dalam bahasa Inggeris/Jerman."
+description_vi: "Bản tin thị trường có tóm tắt bằng trí tuệ nhân tạo. Dùng khi được hỏi về tin tức cổ phiếu, cập nhật thị trường, hiệu suất danh mục đầu tư, bản tin buổi sáng/tối, tiêu đề tài chính hoặc nhắc nhở giá. Hỗ trợ thị trường Mỹ/Châu Âu/Nhật Bản, phân phối WhatsApp và đầu ra tiếng Anh/tiếng Đức."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: community-mod-pack
 description: 通过摘要、垃圾邮件检测建议以及 Discord 或 Telegram 的草稿回复来协助社区审核。当用户需要审核帮助、规则提醒或每日摘要而无需自动执行操作时使用。
+description_en: "Assist community moderation with summaries, spam detection suggestions, and draft responses to Discord or Telegram. Use when users want audit help, rule reminders, or daily summaries without automating the action."
+description_ar: "مساعدة الإشراف على المجتمع من خلال الملخصات واقتراحات الكشف عن البريد العشوائي ومسودة الردود على Discord أو Telegram. يُستخدم عندما يريد المستخدمون مساعدة في التدقيق أو تذكيرات القواعد أو الملخصات اليومية دون أتمتة الإجراء."
+description_ms: "Bantu penyederhanaan komuniti melalui ringkasan, cadangan pengesanan spam dan balasan draf untuk Discord atau Telegram. Gunakan apabila pengguna memerlukan bantuan penyederhanaan, peringatan peraturan atau ringkasan harian tanpa melaksanakan tindakan secara automatik."
+description_vi: "Hỗ trợ kiểm duyệt cộng đồng thông qua tóm tắt, gợi ý phát hiện spam và bản nháp trả lời cho Discord hoặc Telegram. Dùng khi người dùng cần trợ giúp kiểm duyệt, nhắc nhở quy tắc hoặc tóm tắt hàng ngày mà không tự động thực hiện hành động."
 
 ---
 

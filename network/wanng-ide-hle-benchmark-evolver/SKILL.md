@@ -1,6 +1,10 @@
 ---
 name: hle-benchmark-evolver
 description: 为能力发展者运行面向 HLE 的基准奖励摄取和课程生成。当用户要求优化 Humanity 的期末考试分数、获取问题级基准测试结果、优先考虑简单优先队列或请求立即基准测试进度结果时使用。
+description_en: "Runs benchmark reward ingestion and course generation for HLE for competency developers. Used when users ask to optimize Humanity's final exam scores, obtain question-level benchmark results, prioritize simple priority queues, or request immediate benchmark progress results."
+description_ar: "تشغيل استيعاب المكافآت المعيارية وإنشاء الدورات التدريبية لـ HLE لمطوري الكفاءات. يتم استخدامه عندما يطلب المستخدمون تحسين درجات الاختبار النهائي لـ Humanity، أو الحصول على نتائج قياس الأداء على مستوى الأسئلة، أو تحديد أولويات قوائم الانتظار البسيطة ذات الأولوية، أو طلب نتائج تقدم قياس الأداء بشكل فوري."
+description_ms: "Jalankan pengambilan ganjaran penanda aras dan penjanaan kursus berorientasikan HLE untuk pembangun keupayaan. Gunakan apabila pengguna meminta untuk mengoptimumkan skor peperiksaan akhir Humanity, mendapatkan keputusan penanda aras peringkat soalan, mengutamakan baris gilir mudah dahulu atau meminta keputusan kemajuan penanda aras segera."
+description_vi: "Chạy tiếp nhận phần thưởng chuẩn và tạo khóa học hướng tới HLE cho người phát triển năng lực. Dùng khi người dùng yêu cầu tối ưu điểm thi cuối kỳ của Humanity, lấy kết quả chuẩn ở cấp độ câu hỏi, ưu tiên hàng đợi đơn giản trước hoặc yêu cầu kết quả tiến độ chuẩn ngay lập tức."
 tags: [benchmark, hle, evolution, reward, curriculum]
 ---
 

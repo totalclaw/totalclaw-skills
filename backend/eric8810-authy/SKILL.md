@@ -1,6 +1,10 @@
 ---
 name: authy
 description: 通过环境变量将机密注入子进程。你永远不会看到秘密值 - authy run 直接注入它们。用于任何需要 API 密钥、凭据或令牌的命令。
+description_en: "Inject secrets into child processes via environment variables. You never see the secret values ​​- authy run injects them directly. Used for any command that requires a API key, credential, or token."
+description_ar: "حقن الأسرار في العمليات الفرعية عبر متغيرات البيئة. لن ترى أبدًا القيم السرية - يقوم Authy Run بإدخالها مباشرة. يُستخدم لأي أمر يتطلب مفتاح API أو بيانات اعتماد أو رمز مميز."
+description_ms: "Suntik rahsia ke dalam proses anak melalui pemboleh ubah persekitaran. Anda tidak akan pernah melihat nilai rahsia - authy run menyuntiknya secara langsung. Gunakan untuk mana-mana arahan yang memerlukan kunci API, kelayakan atau token."
+description_vi: "Tiêm bí mật vào tiến trình con qua biến môi trường. Bạn sẽ không bao giờ thấy giá trị bí mật - authy run tiêm trực tiếp chúng. Dùng cho mọi lệnh cần khóa API, thông tin xác thực hoặc mã thông báo."
 license: MIT
 compatibility: Requires `authy` on PATH. Auth via AUTHY_TOKEN (run-only) + AUTHY_KEYFILE.
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: memi-relationship-intelligence
 description: Personal CRM and relationship intelligence. Extracts contacts from conversations, tracks commitments, detects cooling relationships, delivers morning briefs, preps you before meetings, and gets smarter about your relationships the more you use it.
+description_zh: "个人 CRM 与关系智能。从对话中提取联系人、跟踪承诺、检测关系降温、提供晨间简报、在会议前为你做准备，并且使用越多越了解你的关系。"
+description_ar: "إدارة علاقات شخصية وذكاء علائقي. يستخرج جهات الاتصال من المحادثات ويتتبع الالتزامات ويكتشف العلاقات المتراخية ويقدم إحاطات صباحية ويجهّزك قبل الاجتماعات ويصبح أكثر ذكاءً بشأن علاقاتك كلما استخدمته أكثر."
+description_ms: "CRM peribadi dan kecerdasan perhubungan. Mengekstrak kenalan daripada perbualan, menjejak komitmen, mengesan hubungan yang menyejuk, menyampaikan ringkasan pagi, menyediakan anda sebelum mesyuarat dan menjadi lebih bijak tentang hubungan anda semakin kerap anda menggunakannya."
+description_vi: "CRM cá nhân và trí tuệ quan hệ. Trích xuất liên hệ từ hội thoại, theo dõi cam kết, phát hiện quan hệ nguội lạnh, gửi bản tóm tắt buổi sáng, chuẩn bị trước cuộc họp và càng dùng càng hiểu rõ hơn về các mối quan hệ của bạn."
 version: 1.0.0
 metadata:
   openclaw:

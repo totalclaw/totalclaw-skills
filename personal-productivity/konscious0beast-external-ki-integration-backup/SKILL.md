@@ -1,6 +1,10 @@
 ---
 name: External KI Integration
 description: 通过浏览器自动化 (Chrome Relay) 和 API 访问外部 AI 服务（ChatGPT、Claude、Hugging Face 等）以协助完成任务的技能。
+description_en: "Access external AI services (ChatGPT, Claude, Hugging Face, etc.) via browser automation (Chrome Relay) and API to assist with tasks."
+description_ar: "يمكنك الوصول إلى خدمات الذكاء الاصطناعي الخارجية (ChatGPT، Claude، Hugging Face، وما إلى ذلك) عبر أتمتة المتصفح (Chrome Relay) وAPI للمساعدة في المهام."
+description_ms: "Kemahiran yang mengakses perkhidmatan AI luaran (ChatGPT, Claude, Hugging Face, dll.) melalui automasi pelayar (Chrome Relay) dan API untuk membantu menyelesaikan tugasan."
+description_vi: "Kỹ năng truy cập các dịch vụ AI bên ngoài (ChatGPT, Claude, Hugging Face, v.v.) thông qua tự động hóa trình duyệt (Chrome Relay) và API để hỗ trợ hoàn thành nhiệm vụ."
 
 ---
 

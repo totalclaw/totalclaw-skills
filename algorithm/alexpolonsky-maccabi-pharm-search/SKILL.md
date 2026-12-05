@@ -2,6 +2,14 @@
 name: maccabi-pharm-search
 version: 2.0.0
 description: 在以色列的 Maccabi 药房搜索药物并查看实时库存情况。在搜索“nurofen”、“acamol”、“advil”等药物或查找附近有库存的药房分店时使用。支持希伯来语和英语药物名称。 Maccabi Pharm，药品，库存，药房。
+description_en: >-
+  Search for medications and view live stock availability at Maccabi Pharmacy in Israel. Use when searching for drugs such as "nurofen", "acamol", "advil" or to find a nearby pharmacy branch that stocks them. Supports Hebrew and English drug names. Maccabi Pharm, medicines, inventory, pharmacy.
+description_ar: >-
+  ابحث عن الأدوية واطلع على توفر المخزون الحي في صيدلية مكابي في إسرائيل. استخدمه عند البحث عن أدوية مثل "نوروفين"، "أكامول"، "أدفيل" أو للعثور على فرع صيدلية قريب يخزنها. يدعم أسماء الأدوية العبرية والإنجليزية. مكابي فارم، الأدوية، المخزون، الصيدلة.
+description_ms: >-
+  Cari ubat di farmasi Maccabi Israel dan lihat ketersediaan stok masa nyata. Gunakan apabila mencari ubat seperti "nurofen", "acamol", "advil" atau mencari cawangan farmasi berdekatan yang mempunyai stok. Menyokong nama ubat Ibrani dan Inggeris. Maccabi Pharm, ubat, stok, farmasi.
+description_vi: >-
+  Tìm kiếm thuốc và xem tình trạng tồn kho trực tiếp tại nhà thuốc Maccabi ở Israel. Dùng khi tìm các loại thuốc như "nurofen", "acamol", "advil" hoặc tìm chi nhánh nhà thuốc gần đó có hàng. Hỗ trợ tên thuốc bằng tiếng Hebrew và tiếng Anh. Maccabi Pharm, thuốc, tồn kho, nhà thuốc.
 author: Alex Polonsky (https://github.com/alexpolonsky)
 homepage: https://github.com/alexpolonsky/agent-skill-maccabi-pharm-search
 metadata: {"openclaw": {"emoji": "💊", "os": ["darwin", "linux"], "requires": {"bins": ["node"]}}}

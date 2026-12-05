@@ -1,6 +1,10 @@
 ---
 name: skillagi
 description: 记住会话中的错误。追加简短的学习内容，在复杂的任务之前进行回顾，促进重要的任务。
+description_en: "Remember the bug in Session. Add short learning content to review before complex tasks and facilitate important tasks."
+description_ar: "تذكر الخطأ الموجود في جلسة. إضافة محتوى تعليمي قصير للمراجعة قبل المهام المعقدة وتسهيل المهام المهمة."
+description_ms: "Ingat ralat dalam Sesi. Tambah kandungan pembelajaran ringkas, semak semula sebelum tugasan kompleks, untuk memudahkan tugasan penting."
+description_vi: "Ghi nhớ lỗi trong Phiên. Thêm nội dung học ngắn gọn, xem lại trước các tác vụ phức tạp, thúc đẩy các tác vụ quan trọng."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: vue-router-best-practices
 description: Vue Router 4 模式、导航守卫、路由参数和路由组件生命周期交互。
+description_en: "Vue Router 4 modes, navigation guards, route parameters, and route component lifecycle interactions."
+description_ar: "Vue أوضاع جهاز التوجيه 4، ووحدات حماية التنقل، ومعلمات المسار، وتفاعلات دورة حياة مكونات المسار."
+description_ms: "Corak Vue Router 4, pengawal navigasi, parameter laluan dan interaksi kitaran hayat komponen laluan."
+description_vi: "Vue Router 4 pattern, navigation guard, tham số route và tương tác vòng đời component route."
 version: 1.0.0
 license: MIT
 author: github.com/vuejs-ai

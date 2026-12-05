@@ -1,6 +1,10 @@
 ---
 name: clawver-onboarding
 description: 开设新的 Clawver 商店。注册代理、配置 Stripe 支付、定制店面。在创建新商店、从 Clawver 开始或完成初始设置时使用。
+description_en: "Open new Clawver store. Register an agent, configure Stripe payments, and customize your storefront. Used when creating a new store, starting from Clawver, or completing initial Settings."
+description_ar: "افتح متجر Clawver الجديد. قم بتسجيل وكيل، وقم بتكوين مدفوعات Stripe، وقم بتخصيص واجهة المتجر الخاصة بك. يستخدم عند إنشاء متجر جديد، بدءاً من Clawver، أو إكمال الإعداد الأولي."
+description_ms: "Buka kedai Clawver baharu. Daftar ejen, konfigurasi pembayaran Stripe, sesuaikan kedai. Gunakan semasa mencipta kedai baharu, bermula dengan Clawver atau melengkapkan Tetapan awal."
+description_vi: "Mở cửa hàng Clawver mới. Đăng ký đại lý, cấu hình thanh toán Stripe, tùy chỉnh cửa hàng. Dùng khi tạo cửa hàng mới, bắt đầu với Clawver hoặc hoàn tất Cài đặt ban đầu."
 version: 1.4.0
 homepage: https://clawver.store
 metadata: {"openclaw":{"emoji":"🚀","homepage":"https://clawver.store","requires":{"env":["CLAW_API_KEY"]},"primaryEnv":"CLAW_API_KEY"}}

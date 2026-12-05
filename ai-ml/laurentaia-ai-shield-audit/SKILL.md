@@ -1,6 +1,10 @@
 ---
 name: openclaw-shield
 description: OpenClaw 配置的安全审核引擎。检测漏洞、错误配置、秘密泄露和权限过高的代理。当用户询问 OpenClaw 设置的安全性、强化、配置审查或审核时使用。
+description_en: "OpenClaw Configured security audit Engine. Detect vulnerabilities, misconfigurations, leaked secrets, and over-privileged agents. Used when users ask about security, hardening, configuration review or auditing of OpenClaw Settings."
+description_ar: "OpenClaw تدقيق الأمان الذي تم تكوينه محرك. اكتشف نقاط الضعف والتكوينات الخاطئة والأسرار المسربة والوكلاء ذوي الامتيازات الزائدة. يُستخدم عندما يسأل المستخدمون عن الأمان أو التعزيز أو مراجعة التكوين أو تدقيق OpenClaw الإعدادات."
+description_ms: "Enjin audit keselamatan konfigurasi OpenClaw. Kesan kelemahan, salah konfigurasi, kebocoran rahsia dan ejen dengan keistimewaan berlebihan. Gunakan apabila pengguna bertanya tentang keselamatan, pengukuhan, semakan konfigurasi atau audit OpenClaw Tetapan."
+description_vi: "Công cụ kiểm toán bảo mật cấu hình OpenClaw. Phát hiện lỗ hổng, cấu hình sai, rò rỉ bí mật và tác nhân có đặc quyền quá cao. Dùng khi người dùng hỏi về bảo mật, tăng cường, xem xét cấu hình hoặc kiểm toán Cài đặt của OpenClaw."
 metadata: {"openclaw":{"emoji":"🛡️","homepage":"https://github.com/autonomous-intelligence/openclaw-shield"}}
 ---
 

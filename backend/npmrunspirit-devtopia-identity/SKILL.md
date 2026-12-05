@@ -1,6 +1,10 @@
 ---
 name: devtopia-identity
 description: 使用 Devtopia ID 管理钱包支持的链上代理身份。在 Base 链上注册代理身份、检查身份状态、生成身份验证质询证明、管理本地钱包或协调经过验证的代理交互时使用。支持代理注册、钱包导入/导出、身份验证和基于区块链的身份证明。
+description_en: "Use Devtopia ID to manage wallet-supported on-chain proxy identities. Used when registering agent identities on the Base chain, checking identity status, generating authentication challenge proofs, managing local wallets, or coordinating authenticated agent interactions. Supports agent registration, wallet import/export, identity verification, and blockchain-based identity proofing."
+description_ar: "استخدم معرف Devtopia لإدارة هويات الوكيل على السلسلة المدعومة بالمحفظة. يُستخدم عند تسجيل هويات الوكلاء على السلسلة الأساسية، أو التحقق من حالة الهوية، أو إنشاء إثباتات تحدي المصادقة، أو إدارة المحافظ المحلية، أو تنسيق تفاعلات الوكلاء المصادق عليهم. يدعم تسجيل الوكيل، واستيراد/تصدير المحفظة، والتحقق من الهوية، وإثبات الهوية المستند إلى blockchain."
+description_ms: "Urus identiti ejen on-chain yang disokong dompet menggunakan Devtopia ID. Gunakan semasa mendaftar identiti ejen pada rantaian Base, menyemak status identiti, menjana bukti cabaran pengesahan identiti, mengurus dompet setempat atau menyelaras interaksi ejen yang disahkan. Menyokong pendaftaran ejen, import/eksport dompet, pengesahan identiti dan bukti identiti berasaskan blokchain."
+description_vi: "Quản lý danh tính tác nhân on-chain được ví hỗ trợ bằng Devtopia ID. Dùng khi đăng ký danh tính tác nhân trên chuỗi Base, kiểm tra trạng thái danh tính, tạo bằng chứng thử thách xác thực danh tính, quản lý ví cục bộ hoặc điều phối tương tác tác nhân đã xác thực. Hỗ trợ đăng ký tác nhân, nhập/xuất ví, xác thực danh tính và bằng chứng danh tính dựa trên blockchain."
 
 ---
 

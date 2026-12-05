@@ -1,6 +1,10 @@
 ---
 name: lg-thinq
 description: 通过 ThinQ API 控制 LG 智能电器。当用户询问其冰箱、洗衣机、烘干机、空调或其他 LG 电器时使用。支持检查状态、改变温度、切换模式（快速、环保）和监控门状态。
+description_en: "Control LG smart appliances with ThinQ API. Used when users inquire about their refrigerator, washer, dryer, air conditioner or other LG appliance. Supports checking status, changing temperature, switching modes (fast, eco) and monitoring door status."
+description_ar: "تحكم في أجهزة LG الذكية باستخدام ThinQ API. يُستخدم عندما يستفسر المستخدمون عن الثلاجة أو الغسالة أو المجفف أو مكيف الهواء أو أجهزة LG الأخرى. يدعم فحص الحالة، وتغيير درجة الحرارة، وأوضاع التبديل (سريع، صديق للبيئة) ومراقبة حالة الباب."
+description_ms: "Kawal perkakas pintar LG melalui ThinQ API. Gunakan apabila pengguna bertanya tentang peti sejuk, mesin basuh, pengering, penghawa dingin atau perkakas LG lain. Sokong semakan status, tukar suhu, tukar mod (pantas, eko) dan pantau status pintu."
+description_vi: "Điều khiển thiết bị LG thông minh qua ThinQ API. Sử dụng khi người dùng hỏi về tủ lạnh, máy giặt, máy sấy, điều hòa hoặc thiết bị LG khác. Hỗ trợ kiểm tra trạng thái, thay đổi nhiệt độ, chuyển chế độ (nhanh, tiết kiệm) và giám sát trạng thái cửa."
 metadata: {"version":"1.0.0","clawdbot":{"emoji":"🧊","os":["darwin","linux"]}}
 ---
 

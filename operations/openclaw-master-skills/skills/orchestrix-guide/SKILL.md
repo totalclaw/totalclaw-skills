@@ -1,6 +1,10 @@
 ---
 name: orchestrix-guide
 description: "Orchestrix multi-agent workflow guide for OpenClaw. Defines two operational phases: (1) Planning Phase — sequential agent orchestration in a single tmux window from project-brief through PRD, UX spec, architecture, to PO shard; (2) Development Phase — automated multi-window tmux collaboration via HANDOFF. Includes tmux send-keys protocol, task completion detection, and supplementary flows (bug fix, iteration, brownfield, change management)."
+description_zh: "TotalClaw 的 Orchestrix 多智能体工作流指南。定义两个运行阶段：(1) 规划阶段——在单个 tmux 窗口中按顺序编排智能体，从项目简报依次经过 PRD、UX 规范、架构，直至 PO 分片；(2) 开发阶段——通过 HANDOFF 实现自动化的多窗口 tmux 协作。包含 tmux send-keys 协议、任务完成检测以及补充流程（缺陷修复、迭代、遗留系统、变更管理）。"
+description_ar: "دليل سير عمل Orchestrix متعدد الوكلاء لـ TotalClaw. يحدد مرحلتين تشغيليتين: (1) مرحلة التخطيط — تنسيق متسلسل للوكلاء في نافذة tmux واحدة من موجز المشروع عبر PRD ومواصفات UX والهندسة المعمارية إلى شريحة PO؛ (2) مرحلة التطوير — تعاون آلي متعدد النوافذ عبر tmux باستخدام HANDOFF. يشمل بروتوكول tmux send-keys، وكشف إنجاز المهام، والتدفقات التكميلية (إصلاح الأخطاء، والتكرار، والمشاريع القائمة، وإدارة التغيير)."
+description_ms: "Panduan aliran kerja berbilang ejen Orchestrix untuk TotalClaw. Mentakrifkan dua fasa operasi: (1) Fasa Perancangan — orkestrasi ejen berjujukan dalam satu tetingkap tmux daripada ringkasan projek melalui PRD, spesifikasi UX, seni bina hingga shard PO; (2) Fasa Pembangunan — kerjasama tmux berbilang tetingkap automatik melalui HANDOFF. Termasuk protokol tmux send-keys, pengesanan penyiapan tugas dan aliran tambahan (pembaikan pepijat, iterasi, brownfield, pengurusan perubahan)."
+description_vi: "Hướng dẫn quy trình đa tác nhân Orchestrix cho TotalClaw. Định nghĩa hai giai đoạn vận hành: (1) Giai đoạn lập kế hoạch — điều phối tác nhân tuần tự trong một cửa sổ tmux từ bản tóm tắt dự án qua PRD, đặc tả UX, kiến trúc đến phân mảnh PO; (2) Giai đoạn phát triển — cộng tác tmux đa cửa sổ tự động qua HANDOFF. Bao gồm giao thức tmux send-keys, phát hiện hoàn thành tác vụ và các luồng bổ sung (sửa lỗi, lặp, brownfield, quản lý thay đổi)."
 license: MIT
 metadata:
   author: dorayo

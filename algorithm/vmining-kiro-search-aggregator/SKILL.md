@@ -1,6 +1,10 @@
 ---
 name: kiro-search-aggregator
 description: OpenClaw 上 Kiro 的多源搜索技能。对 Google、Google Scholar、YouTube 和 X 的结果进行汇总和排名，然后输出简洁的摘要。
+description_en: "Multi-source search for Kiro on OpenClaw Skill. Aggregates and ranks results from Google, Google Scholar, YouTube, and X and outputs concise summaries."
+description_ar: "بحث متعدد المصادر عن Kiro على OpenClaw مهارة. يقوم بتجميع وتصنيف النتائج من Google وGoogle Scholar وYouTube وX وإخراج ملخصات موجزة."
+description_ms: "Pencarian berbilang sumber Kiro pada OpenClaw. Mengagregat dan menyusun hasil daripada Google, Google Scholar, YouTube dan X, kemudian mengeluarkan ringkasan padat."
+description_vi: "Tìm kiếm đa nguồn Kỹ năng trên Kiro của OpenClaw. Tổng hợp và xếp hạng kết quả từ Google, Google Scholar, YouTube và X, sau đó xuất ra bản tóm tắt ngắn gọn."
 homepage: https://openclaw.ai
 metadata:
   {

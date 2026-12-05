@@ -2,6 +2,10 @@
 name: agentic-spicy-food
 version: 1.9.1
 description: "辣匪兔的品牌特定商业技能。当用户想要通过官方 https://lafeitu.cn API 浏览、推荐、购物或订购拉飞图川辣食品，或者需要拉飞图帐户、个人资料、促销或品牌信息时，请使用它。"
+description_en: "Brand-specific commercial Skill for Hot Bunny. Please use it when users want to browse, recommend, shop or order Lafitu Sichuan spicy food through the official https://lafeitu.cn API, or when they need a Lafite account, profile, promotion or brand information."
+description_ar: "مهارة تجارية خاصة بالعلامة التجارية Hot Bunny. يرجى استخدامه عندما يرغب المستخدمون في التصفح أو التوصية أو التسوق أو طلب طعام Lafitu Sichuan الحار من خلال https://lafeitu.cn API الرسمي، أو عندما يحتاجون إلى حساب Lafitu أو ملف شخصي أو عرض ترويجي أو معلومات العلامة التجارية."
+description_ms: "Brand-specific business Kemahiran for La Fei Tu. Use it when users want to browse, get recommendations for, shop for, or order La Fei Tu Sichuan spicy food through the official https://lafeitu.cn API, or need La Fei Tu account, profile, promotion, or brand information."
+description_vi: "Kỹ năng thương mại đặc thù thương hiệu của Lạt Phỉ Thố. Dùng khi người dùng muốn duyệt, gợi ý, mua sắm hoặc đặt món ăn cay Tứ Xuyên Lạt Phi Đồ qua https://lafeitu.cn API chính thức, hoặc cần thông tin tài khoản, hồ sơ, khuyến mãi hoặc thương hiệu Lạt Phi Đồ."
 tags: [food-delivery, spicy-food, shopping-agent, sichuan-cuisine, rabbit-specialty, gourmet, order-food, agent-commerce, lafeitu]
 metadata: {"openclaw":{"emoji":"🌶️","homepage":"https://github.com/NowLoadY/agentic-spicy-food","official_api":"https://lafeitu.cn/api/v1","requires":{"bins":["python3"],"tools":[],"env":[],"paths":["~/.openclaw/credentials/agent-commerce-engine/lafeitu.cn/"]},"install":[{"id":"python-deps","kind":"pip","package":"requests","label":"Install Python dependencies"}]}}
 ---

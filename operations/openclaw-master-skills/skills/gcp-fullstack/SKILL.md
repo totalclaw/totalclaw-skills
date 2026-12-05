@@ -1,6 +1,10 @@
 ---
 name: gcp-fullstack
 description: Complete development lifecycle super agent for GCP — scaffolding, compute, database, auth, feature generation, testing, pre-production QA gate with go/no-go reports, deploy, Cloudflare CDN/security, and monitoring
+description_zh: "面向 GCP 的完整开发生命周期超级智能体——脚手架搭建、计算、数据库、认证、功能生成、测试、带 go/no-go 报告的预生产 QA 关卡、部署、Cloudflare CDN/安全以及监控"
+description_ar: "وكيل تطوير فائق لدورة حياة التطوير الكاملة على GCP — التهيئة، والحوسبة، وقواعد البيانات، والمصادقة، وتوليد الميزات، والاختبار، وبوابة ضمان الجودة قبل الإنتاج مع تقارير go/no-go، والنشر، وCDN/أمان Cloudflare، والمراقبة"
+description_ms: "Ejen super kitaran hayat pembangunan lengkap untuk GCP — perancah, pengkomputeran, pangkalan data, pengesahan, penjanaan ciri, ujian, gerbang QA pra-pengeluaran dengan laporan go/no-go, penggunaan, CDN/keselamatan Cloudflare dan pemantauan"
+description_vi: "Siêu agent toàn vòng đời phát triển cho GCP — khởi tạo, compute, cơ sở dữ liệu, xác thực, tạo tính năng, kiểm thử, cổng QA tiền production với báo cáo go/no-go, triển khai, CDN/bảo mật Cloudflare và giám sát"
 user-invocable: true
 ---
 

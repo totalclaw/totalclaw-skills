@@ -2,6 +2,10 @@
 name: teams-hack
 version: 1.0.0
 description: 您的代理会读取 Teams 聊天、在频道中发帖、搜索所有内容。一枚被盗的令牌。每次浏览器点击 90 天。
+description_en: "Your agent reads Teams chats, posts to channels, and searches everything. A stolen token. 90 days per browser click."
+description_ar: "يقرأ وكيلك محادثات Teams، وينشر في القنوات، ويبحث في كل شيء. رمز مسروق. 90 يومًا لكل نقرة في المتصفح."
+description_ms: "Ejen anda membaca sembang Teams, menyiarkan dalam saluran, mencari segala-galanya. Satu token dicuri. 90 hari setiap klik pelayar."
+description_vi: "Tác nhân của bạn đọc trò chuyện Teams, đăng trong kênh, tìm kiếm mọi thứ. Một token bị đánh cắp. 90 ngày mỗi lần nhấp trình duyệt."
 metadata:
   openclaw:
     emoji: "💬"

@@ -2,6 +2,10 @@
 name: fabrik-codek
 description: |
   了解您如何工作的个人认知架构。根据您的会话构建知识图，分析您的专业知识，调整每个任务的检索，并通过结果反馈进行自我纠正。三层混合RAG（向量+图+全文）。与任何 Ollama 模型一起在本地运行 — 没有来自 Fabrik-Codek 本身的出站网络调用。
+description_en: "A personal cognitive architecture for understanding how you work. Builds a knowledge graph from your sessions, analyzes your expertise, adapts retrieval for each task, and self-corrects through outcome feedback. Three-layer hybrid RAG (vector + graph + full-text). Runs locally with any Ollama model—no outbound network calls from Fabrik-Codek itself."
+description_ar: "بنية معرفية شخصية لكيفية عملك. تبني رسمًا بيانيًا للمعرفة من جلساتك، تحلل خبرتك، تكيّف الاسترجاع لكل مهمة، وتصحح ذاتها عبر تغذية راجعة من النتائج. RAG هجين ثلاثي الطبقات (متجهات + رسم بياني + نص كامل). يعمل محليًا مع أي نموذج Ollama — بدون اتصالات شبكية صادرة من Fabrik-Codek نفسه."
+description_ms: "Arkitektur kognitif peribadi yang memahami cara anda bekerja. Bina graf pengetahuan berdasarkan Sesi anda, analisis kepakaran anda, laraskan capaian bagi setiap tugasan dan betulkan sendiri melalui maklum balas hasil. RAG hibrid tiga lapis (vektor+graf+teks penuh). Berjalan secara setempat dengan mana-mana model Ollama — tiada panggilan rangkaian keluar daripada Fabrik-Codek itu sendiri."
+description_vi: "Kiến trúc nhận thức cá nhân hiểu cách bạn làm việc. Xây dựng đồ thị tri thức dựa trên Phiên của bạn, phân tích chuyên môn của bạn, điều chỉnh truy xuất cho từng tác vụ và tự sửa lỗi thông qua phản hồi kết quả. RAG lai ba lớp (vector + đồ thị + toàn văn). Chạy cục bộ với bất kỳ mô hình Ollama nào — không có cuộc gọi mạng ra ngoài từ chính Fabrik-Codek."
 version: 1.10.0
 homepage: https://github.com/ikchain/Fabrik-Codek
 user-invocable: true

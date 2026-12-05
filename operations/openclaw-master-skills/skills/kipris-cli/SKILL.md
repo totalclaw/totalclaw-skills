@@ -1,6 +1,8 @@
 ---
 name: kipris-cli
 description: Korean patent / trademark / design search via KIPRIS Plus OpenAPI (특허청). Search patents (특허/실용신안), trademarks (상표), and designs (디자인) by keyword, applicant, or application/registration number. Returns clean JSONL for AI agents. Use for prior-art search, competitor IP monitoring, brand-name availability checks, M&A due diligence, and Korean IP analytics. Requires a free KIPRIS_PLUS_KEY from plus.kipris.or.kr.
+description_zh: "通过 KIPRIS Plus OpenAPI（특허청）进行韩国专利/商标/外观设计检索。可按关键词、申请人或申请/注册号检索专利（특허/실용신안）、商标（상표）和外观设计（디자인）。为 AI 智能体返回干净的 JSONL。适用于现有技术检索、竞争对手知识产权监控、品牌名称可用性检查、并购尽职调查以及韩国知识产权分析。需要从 plus.kipris.or.kr 获取免费的 KIPRIS_PLUS_KEY。"
+description_ms: "Carian paten / tanda dagangan / reka bentuk Korea melalui KIPRIS Plus OpenAPI (Pejabat Harta Intelek Korea). Cari paten, tanda dagangan dan reka bentuk mengikut kata kunci, pemohon atau nombor permohonan/pendaftaran. Mengembalikan JSONL bersih untuk ejen AI. Gunakan untuk carian seni terdahulu, pemantauan IP pesaing, semakan ketersediaan nama jenama, usaha wajar M&A dan analitik IP Korea. Memerlukan KIPRIS_PLUS_KEY percuma daripada plus.kipris.or.kr."
 license: MIT-0
 ---
 

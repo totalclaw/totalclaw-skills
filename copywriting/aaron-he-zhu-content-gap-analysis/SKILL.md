@@ -3,6 +3,14 @@ name: content-gap-analysis
 version: "3.0.0"
 description: |
   当用户要求“查找内容差距”、“我错过了什么”、“要涵盖的主题”、“内容机会”、“竞争对手写了哪些我没有写的内容”、“我错过了哪些主题”、“我的竞争对手涵盖了我缺乏的主题”或“我的内容盲点在哪里”时，应该使用此技能。通过查找竞争对手涵盖而您没有涵盖的主题和关键字来识别内容机会。揭示内容策略中未开发的内容潜力和战略差距。有关更广泛的竞争情报，请参阅竞争对手分析。对于一般关键字发现，请参阅关键字研究。
+description_en: >-
+  Use this skill when the user asks to "find content gaps," "what am I missing," "topics to cover," "content opportunities," "what have competitors written that I haven't," "what topics am I missing," "my competitors cover topics I lack," or "where are my content blind spots." Identify content opportunities by finding topics and keywords that competitors cover but you don't. Reveal untapped content potential and strategic gaps in your content strategy. For broader competitive intelligence, see competitor-analysis. For general keyword discovery, see keyword-research.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "العثور على فجوات المحتوى" أو "ماذا فاتني" أو "المواضيع التي يجب تغطيتها" أو "فرص المحتوى" أو "ما الذي كتبه المنافسون ولم أكتبه" أو "ما المواضيع التي فاتتني" أو "منافسيّ يغطون مواضيع أفتقر إليها" أو "أين نقاط عمياء المحتوى لدي". تحديد فرص المحتوى من خلال إيجاد المواضيع والكلمات المفتاحية التي يغطيها المنافسون ولا تغطيها أنت. كشف الإمكانات غير المستغلة في استراتيجية المحتوى والفجوات الاستراتيجية. لاستخبارات تنافسية أوسع، راجع تحليل المنافسين. لاكتشاف الكلمات المفتاحية العام، راجع بحث الكلمات المفتاحية.
+description_ms: >-
+  Apabila pengguna meminta "cari jurang kandungan", "apa yang saya terlepas", "topik untuk diliputi", "peluang kandungan", "apa yang pesaing tulis tetapi saya tidak", "topik mana yang saya terlepas", "pesaing saya meliputi topik yang saya kurang" atau "di mana titik buta kandungan saya", gunakan Kemahiran ini. Kenal pasti peluang kandungan dengan mencari topik dan kata kunci yang diliputi pesaing tetapi tidak oleh anda. Dedahkan potensi kandungan belum diterokai dan jurang strategik dalam strategi kandungan anda. Untuk risikan persaingan lebih luas, rujuk analisis pesaing. Untuk penemuan kata kunci umum, rujuk penyelidikan kata kunci.
+description_vi: >-
+  Khi người dùng yêu cầu "tìm khoảng trống nội dung", "tôi đang thiếu gì", "chủ đề cần bao phủ", "cơ hội nội dung", "đối thủ đã viết những gì tôi chưa viết", "tôi đã bỏ lỡ những chủ đề nào", "đối thủ của tôi bao phủ những chủ đề tôi thiếu" hoặc "điểm mù nội dung của tôi ở đâu", hãy sử dụng Kỹ năng này. Xác định cơ hội nội dung bằng cách tìm các chủ đề và từ khóa mà đối thủ bao phủ còn bạn chưa bao phủ. Tiết lộ tiềm năng nội dung chưa khai thác và khoảng trống chiến lược trong chiến lược nội dung. Về thông tin cạnh tranh rộng hơn, hãy xem phân tích đối thủ. Đối với khám phá từ khóa tổng quát, hãy xem nghiên cứu từ khóa.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

@@ -1,6 +1,10 @@
 ---
 name: macos-hig-designer
 description: 遵循 Apple 的人机界面指南和 Liquid Glass 设计系统设计本机 macOS 应用程序。在构建 SwiftUI/AppKit macOS 应用程序、验证设计或实现 macOS 特定模式时使用。
+description_en: "Design native macOS applications following Apple's Human Interface Guidelines and the Liquid Glass design system. Use when building SwiftUI/AppKit macOS applications, verifying designs, or implementing macOS specific patterns."
+description_ar: "صمم تطبيقات macOS الأصلية باتباع إرشادات الواجهة البشرية من Apple ونظام تصميم Liquid Glass. يُستخدم عند إنشاء تطبيقات SwiftUI/AppKit macOS أو التحقق من التصميمات أو تنفيذ أنماط محددة macOS."
+description_ms: "Reka bentuk aplikasi macOS asli mengikut Garis Panduan Antara Muka Manusia Apple dan sistem reka bentuk Liquid Glass. Gunakan semasa membina aplikasi SwiftUI/AppKit macOS, mengesahkan reka bentuk atau melaksanakan corak khusus macOS."
+description_vi: "Thiết kế ứng dụng macOS bản địa theo Hướng dẫn giao diện người dùng Apple và hệ thống thiết kế Liquid Glass. Dùng khi xây dựng ứng dụng SwiftUI/AppKit macOS, kiểm chứng thiết kế hoặc triển khai các mẫu đặc thù của macOS."
 domain: design
 homepage: https://github.com/soponcd/timeflow-skills/tree/main/teams/skills/macos-hig-designer
 metadata:

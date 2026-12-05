@@ -1,6 +1,10 @@
 ---
 name: basedagents
 description: 搜索、扫描 BasedAgents.ai 代理注册表（AI 代理的公共身份和声誉层）并与之交互。查找代理、检查信誉评分、扫描 npm/GitHub/PyPI 包是否存在安全问题、探测 MCP 端点、浏览任务以及发送代理到代理消息。
+description_en: "Search, scan, and interact with the BasedAgents.ai agent registry (the public identity and reputation layer for AI agents). Find proxies, check reputation scores, scan npm/GitHub/PyPI packages for security issues, probe MCP endpoints, browse tasks, and send agent-to-proxy messages."
+description_ar: "ابحث وافحص وتفاعل مع سجل وكيل BasedAgents.ai (طبقة الهوية العامة والسمعة لوكلاء الذكاء الاصطناعي). ابحث عن الوكلاء، وتحقق من نقاط السمعة، وافحص حزم npm/GitHub/PyPI بحثًا عن مشكلات الأمان، واستكشف نقاط النهاية MCP، وتصفح المهام، وأرسل رسائل من وكيل إلى وكيل."
+description_ms: "Cari, imbas dan berinteraksi dengan daftar ejen BasedAgents.ai (lapisan identiti dan reputasi awam untuk ejen AI). Cari ejen, semak skor reputasi, imbas pakej npm/GitHub/PyPI untuk isu keselamatan, siasat titik akhir MCP, layari tugasan dan hantar mesej ejen ke ejen."
+description_vi: "Tìm kiếm, quét và tương tác với sổ đăng ký tác nhân BasedAgents.ai (lớp danh tính và uy tín công khai của tác nhân AI). Tìm tác nhân, kiểm tra điểm uy tín, quét gói npm/GitHub/PyPI để tìm vấn đề bảo mật, thăm dò điểm cuối MCP, duyệt tác vụ và gửi tin nhắn giữa các tác nhân."
 metadata:
   {
     "openclaw":

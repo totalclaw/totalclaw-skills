@@ -1,6 +1,10 @@
 ---
 name: google-ai-workaround
 description: 通过 OpenClaw 代理的代理和会话策略自动化 Google AI Pro/Ultra 访问管理。
+description_en: "Automate Google AI Pro/Ultra access management through the OpenClaw agent's proxy and Session policies."
+description_ar: "أتمتة إدارة الوصول إلى Google AI Pro/Ultra من خلال وكيل وكيل OpenClaw وسياسات جلسة."
+description_ms: "Automatikkan pengurusan akses Google AI Pro/Ultra melalui agen dan dasar Sesi agen OpenClaw."
+description_vi: "Tự động hóa quản lý quyền truy cập Google AI Pro/Ultra thông qua agent và chính sách của proxy OpenClaw."
 version: 1.0.0
 author: OpenClaw
 tags:

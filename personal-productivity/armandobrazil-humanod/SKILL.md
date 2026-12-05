@@ -4,6 +4,10 @@ display_name: Humanod
 version: 1.0.0
 tags: hiring, physical-tasks, api, gig-economy, real-world
 description: 让您的人工智能代理在现实世界中发挥作用。雇用经过验证的人员通过 Humanod 网络执行物理任务、数据收集和物理验证。
+description_en: "Put your AI agents to work in the real world. Hire verified personnel to perform physical tasks, data collection and physical verification through the Humanod network."
+description_ar: "اجعل عملاء الذكاء الاصطناعي لديك يعملون في العالم الحقيقي. قم بتعيين موظفين تم التحقق منهم لأداء المهام المادية وجمع البيانات والتحقق المادي من خلال شبكة Humanod."
+description_ms: "Biarkan ejen AI anda beraksi di dunia sebenar. Upah orang yang disahkan melalui rangkaian Humanod untuk melaksanakan tugasan fizikal, pengumpulan data dan pengesahan fizikal."
+description_vi: "Để AI agent của bạn phát huy tác dụng trong thế giới thực. Thuê người đã xác minh qua mạng Humanod để thực hiện nhiệm vụ vật lý, thu thập dữ liệu và xác minh vật lý."
 credentials:
   - HUMANOD_API_KEY
 ---

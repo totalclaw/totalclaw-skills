@@ -2,6 +2,10 @@
 name: clickup
 displayName: ClickUp Integration
 description: "与 ClickUp API 交互以进行任务管理。用于列出任务、创建任务、更新任务状态和管理工作区。基本网址：https://api.clickup.com/api/v2"
+description_en: "Interacts with ClickUp API for task management. Used to list tasks, create tasks, update task status, and manage Workspace. Basic URL: https://api.clickup.com/api/v2"
+description_ar: "يتفاعل مع ClickUp API لإدارة المهام. يُستخدم لسرد المهام وإنشاء المهام وتحديث حالة المهمة وإدارة مساحة العمل. عنوان URL الأساسي: https://api.clickup.com/api/v2"
+description_ms: "Berinteraksi dengan ClickUp API untuk pengurusan tugas. Digunakan untuk menyenaraikan tugas, mencipta tugas, mengemas kini status tugas dan mengurus Ruang Kerja. URL asas: https://api.clickup.com/api/v2"
+description_vi: "Tương tác với ClickUp API để quản lý tác vụ. Dùng để liệt kê tác vụ, tạo tác vụ, cập nhật trạng thái tác vụ và quản lý Không gian làm việc. URL cơ sở: https://api.clickup.com/api/v2"
 version: 1.0.0
 tags:
   - productivity

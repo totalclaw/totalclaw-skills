@@ -2,6 +2,10 @@
 name: Asura Skill
 version: 1.0.0
 description: 克朗普知识和个性身份 — 体现了阿修罗的遗产、血统和技术专长
+description_en: "Crump knowledge and identity - embodying Asura's heritage, lineage and technical expertise"
+description_ar: "معرفة وهوية Crump - تجسد تراث Asura ونسبها وخبرتها الفنية"
+description_ms: "Pengetahuan dan identiti peribadi Crump — mencerminkan legasi, keturunan dan kepakaran teknikal Asura"
+description_vi: "Kiến thức và bản sắc cá tính Krump — thể hiện di sản, dòng dõi và chuyên môn kỹ thuật của Asura"
 homepage: https://github.com/arunnadarasa/asura-krump-skill
 metadata: {"openclaw":{"emoji":"🕺","category":"dance","style":"Krump"}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: evolink-media
 description: AI 视频、图像和音乐生成。 60 多个模型 — Sora、Veo 3、Kling、Seedance、GPT Image、Suno v5、Hailuo、WAN。文本转视频、图像转视频、文本转图像、AI音乐。一个 API 密钥。
+description_en: "AI video, image and music generation. 60+ models — Sora, Veo 3, Kling, Seedance, GPT Image, Suno v5, Hailuo, WAN. Text to video, image to video, text to image, AI music. A API key."
+description_ar: "الذكاء الاصطناعي لإنشاء مقاطع الفيديو والصور والموسيقى. أكثر من 60 طرازًا — Sora، Veo 3، Kling، Seedance، GPT Image، Suno v5، Hailuo، WAN. نص إلى فيديو، صورة إلى فيديو، نص إلى صورة، موسيقى AI. مفتاح API."
+description_ms: "Penjanaan video, imej dan muzik AI. Lebih 60 model — Sora, Veo 3, Kling, Seedance, GPT Image, Suno v5, Hailuo, WAN. Teks ke video, imej ke video, teks ke imej, muzik AI. Satu kunci API."
+description_vi: "Tạo video, hình ảnh và âm nhạc bằng AI. Hơn 60 mô hình — Sora, Veo 3, Kling, Seedance, GPT Image, Suno v5, Hailuo, WAN. Văn bản thành video, hình ảnh thành video, văn bản thành hình ảnh, âm nhạc AI. Một khóa API."
 version: 1.3.0
 metadata:
   openclaw:

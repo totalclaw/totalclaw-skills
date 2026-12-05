@@ -2,6 +2,10 @@
 name: agent-identity
 version: 1.0.3
 description: AI 代理的加密身份 - 签名和验证代理消息
+description_en: "Cryptographical identity of AI agents - signing and verifying agent messages"
+description_ar: "الهوية المشفرة لوكلاء الذكاء الاصطناعي - توقيع رسائل الوكيل والتحقق منها"
+description_ms: "Identiti disulitkan untuk Ejen AI - tandatangan dan sahkan mesej ejen"
+description_vi: "Danh tính được mã hóa của đại lý AI - ký và xác minh tin nhắn đại lý"
 metadata: {"openclaw": {"emoji": "🆔", "category": "security", "requires": {"bins": ["python"], "pip": ["cryptography"]}, "homepage": "https://github.com"}}
 ---
 

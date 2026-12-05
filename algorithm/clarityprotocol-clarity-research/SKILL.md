@@ -5,6 +5,10 @@ description: |
   当用户要求搜索变体、查询蛋白质研究、
   查找折叠结果，或探索疾病特异性蛋白质数据。
   功能：按疾病或蛋白质名称列出变体，获取 API 信息。
+description_en: "Search protein folding research data from Clarity Protocol. Use when the user asks to search variants, query protein research, find folding results, or explore disease-specific protein data. Features: list variants by disease or protein name, get API information."
+description_ar: "البحث في بيانات أبحاث طي البروتين من Clarity Protocol. يُستخدم عندما يطلب المستخدم البحث عن متغيرات، الاستعلام عن أبحاث البروتين، العثور على نتائج الطي أو استكشاف بيانات بروتين خاصة بمرض معين. الوظائف: سرد المتغيرات حسب المرض أو اسم البروتين، الحصول على معلومات API."
+description_ms: "Cari data penyelidikan lipatan protein daripada Clarity Protocol. Apabila pengguna meminta untuk mencari varian, menyiasat penyelidikan protein, mencari hasil lipatan, atau meneroka data protein khusus penyakit. Fungsi: senaraikan varian mengikut penyakit atau nama protein, dapatkan maklumat API."
+description_vi: "Tìm kiếm dữ liệu nghiên cứu gấp protein từ Clarity Protocol. Sử dụng khi người dùng yêu cầu tìm kiếm biến thể, truy vấn nghiên cứu protein, tìm kết quả gấp, hoặc khám phá dữ liệu protein đặc thù theo bệnh. Tính năng: liệt kê biến thể theo bệnh hoặc tên protein, lấy thông tin API."
 license: MIT
 compatibility: Requires internet access to clarityprotocol.io. Optional CLARITY_API_KEY env var for 100 req/min (vs 10 req/min).
 metadata:

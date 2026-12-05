@@ -1,6 +1,10 @@
 ---
 name: veadk-skills
 description: 根据用户的功能需求，完成与 VeADK 相关的功能。
+description_en: "Complete functions related to VeADK according to user functional requirements."
+description_ar: "أكمل الوظائف المتعلقة بـ VeADK وفقًا للمتطلبات الوظيفية للمستخدم."
+description_ms: "Berdasarkan keperluan fungsi pengguna, selesaikan fungsi berkaitan VeADK."
+description_vi: "Hoàn thành các chức năng liên quan đến VeADK theo yêu cầu chức năng của người dùng."
 license: Complete terms in LICENSE.txt
 ---
 

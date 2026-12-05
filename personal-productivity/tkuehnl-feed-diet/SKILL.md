@@ -2,6 +2,10 @@
 name: feed-diet
 version: 0.1.1
 description: 通过 HN 和 RSS 源审核您的信息饮食 — 包含类别细分、ASCII 图表和个性化推荐的精美报告。
+description_en: "Audit your information diet with HN and RSS feeds—beautiful reports with category breakdowns, ASCII charts, and personalized recommendations."
+description_ar: "قم بمراجعة نظام المعلومات الخاص بك باستخدام خلاصات HN وRSS - تقارير جميلة مع تقسيم الفئات، ومخططات ASCII، وتوصيات مخصصة."
+description_ms: "Audit diet maklumat anda melalui suapan HN dan RSS — laporan indah dengan pecahan kategori, carta ASCII dan cadangan peribadi."
+description_vi: "Kiểm duyệt chế độ thông tin của bạn qua nguồn HN và RSS — báo cáo đẹp mắt gồm phân tích theo danh mục, biểu đồ ASCII và đề xuất cá nhân hóa."
 author: Anvil AI
 tags: [productivity, reading, analysis, hacker-news, rss, information-diet, discord, discord-v2]
 ---

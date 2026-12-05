@@ -1,6 +1,10 @@
 ---
 name: grazy
 description: grazy - 您的 Grazer 命令行伴侣。用于所有格拉茨相关信息：公共交通、天气、新闻、空气质量、POI 搜索、活动
+description_en: "grazy - Your Grazer command line companion. For all Graz related information: public transport, weather, news, air quality, POI search, events"
+description_ar: "grazy - رفيقك في سطر أوامر Grazer. لجميع المعلومات المتعلقة بغراتس: وسائل النقل العام، الطقس، الأخبار، جودة الهواء، البحث عن النقاط المهمة، الأحداث"
+description_ms: "grazy - rakan baris arahan Grazer anda. Untuk semua maklumat berkaitan Graz: pengangkutan awam, cuaca, berita, kualiti udara, carian POI, acara"
+description_vi: "grazy - Trợ lý dòng lệnh Grazer của bạn. Dùng cho mọi thông tin liên quan đến Graz: giao thông công cộng, thời tiết, tin tức, chất lượng không khí, tìm kiếm POI, sự kiện"
 metadata:
   {
     "openclaw":

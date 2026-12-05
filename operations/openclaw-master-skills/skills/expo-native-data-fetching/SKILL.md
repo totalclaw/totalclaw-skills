@@ -1,6 +1,10 @@
 ---
 name: native-data-fetching
 description: Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router data loaders (useLoaderData).
+description_zh: "在实现或调试任何网络请求、API 调用或数据获取时使用。涵盖 fetch API、React Query、SWR、错误处理、缓存、离线支持以及 Expo Router 数据加载器（useLoaderData）。"
+description_ar: "استخدم عند تنفيذ أو تصحيح أي طلب شبكة أو استدعاء API أو جلب بيانات. يغطي واجهة fetch وReact Query وSWR ومعالجة الأخطاء والتخزين المؤقت ودعم عدم الاتصال ومحمّلات بيانات Expo Router (useLoaderData)."
+description_ms: "Gunakan apabila melaksanakan atau menyahpepijat MANA-MANA permintaan rangkaian, panggilan API atau pengambilan data. Merangkumi fetch API, React Query, SWR, pengendalian ralat, cache, sokongan luar talian dan pemuat data Expo Router (useLoaderData)."
+description_vi: "Dùng khi triển khai hoặc gỡ lỗi BẤT KỲ yêu cầu mạng, lệnh gọi API hoặc tìm nạp dữ liệu nào. Bao gồm fetch API, React Query, SWR, xử lý lỗi, bộ nhớ đệm, hỗ trợ ngoại tuyến và bộ tải dữ liệu Expo Router (useLoaderData)."
 version: 1.0.0
 license: MIT
 ---

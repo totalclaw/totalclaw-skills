@@ -1,6 +1,10 @@
 ---
 name: 3d-cog
 description: 其他工具需要完美的图像。 CellCog 将想法转化为 3D 模型。从草图、文本描述或产品照片 - 用于游戏、AR/VR、电子商务和 3D 打印的可用于生产的 GLB 文件。
+description_en: "Other tools require perfect images. CellCog turns ideas into 3D models. From sketches, text descriptions or product photos - production-ready GLB files for gaming, AR/VR, e-commerce and 3D printing."
+description_ar: "تتطلب الأدوات الأخرى صورًا مثالية. يقوم CellCog بتحويل الأفكار إلى نماذج ثلاثية الأبعاد. من الرسومات أو الأوصاف النصية أو صور المنتجات - ملفات GLB جاهزة للإنتاج للألعاب والواقع المعزز/الواقع الافتراضي والتجارة الإلكترونية والطباعة ثلاثية الأبعاد."
+description_ms: "Alat lain memerlukan imej yang sempurna. CellCog menukar idea kepada model 3D. Daripada lakaran, penerangan teks atau foto produk - fail GLB sedia produksi untuk permainan, AR/VR, e-dagang dan percetakan 3D."
+description_vi: "Các công cụ khác cần hình ảnh hoàn hảo. CellCog biến ý tưởng thành mô hình 3D. Từ bản phác thảo, mô tả văn bản hoặc ảnh sản phẩm - tệp GLB sẵn sàng sản xuất cho trò chơi, AR/VR, thương mại điện tử và in 3D."
 metadata:
   openclaw:
     emoji: "🧊"

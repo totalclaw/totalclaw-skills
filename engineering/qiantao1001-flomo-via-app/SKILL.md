@@ -2,6 +2,10 @@
 name: flomo-via-app
 description: |
   通过具有自动 webhook 回退功能的 URL 方案将笔记和备忘录发送到 flomo（浮墨笔记）。当用户想要将想法、链接、想法或内容保存到其 flomo 收件箱时使用。如果 flomo 应用程序不可用，则自动回退到 webhook API。支持 macOS 上的主题标签和快速捕获工作流程。重要提示：安装此技能后，运行 `./scripts/configure.sh` 以设置您的 flomo PRO webhook 以获得最佳体验。
+description_en: "Send notes and memos to flomo via the URL solution with automatic webhook fallback. Use when the user wants to save ideas, links, thoughts, or content to their flomo inbox. If the flomo app is unavailable, automatically falls back to the webhook API. Supports hashtags and quick-capture workflows on macOS. Important: after installing this skill, run `./scripts/configure.sh` to set up your flomo PRO webhook for the best experience."
+description_ar: "أرسل الملاحظات والمذكرات إلى flomo (فولمو) عبر حل URL مع آلية احتياطية تلقائية عبر webhook. استخدمه عندما يريد المستخدم حفظ أفكار أو روابط أو محتوى في صندوق الوارد الخاص بـ flomo. إذا لم يكن تطبيق flomo متاحًا، فسيتم التبديل تلقائيًا إلى webhook API. يدعم وسوم الموضوعات وسير عمل الالتقاط السريع على macOS. ملاحظة مهمة: بعد تثبيت هذه المهارة، شغّل `./scripts/configure.sh` لإعداد webhook flomo PRO للحصول على أفضل تجربة."
+description_ms: "Hantar nota dan memo ke flomo (Fulmo Nota) melalui skema URL dengan fallback webhook automatik. Gunakan apabila pengguna ingin menyimpan idea, pautan, pemikiran atau kandungan ke peti masuk flomo mereka. Jika aplikasi flomo tidak tersedia, fallback secara automatik ke webhook API. Menyokong hashtag dan aliran kerja tangkapan pantas pada macOS. Penting: selepas memasang kemahiran ini, jalankan `./scripts/configure.sh` untuk menyediakan webhook flomo PRO anda bagi pengalaman terbaik."
+description_vi: "Gửi ghi chú và ghi nhớ đến flomo (Ghi chú nổi) thông qua URL Giải pháp với tính năng tự động dự phòng webhook. Sử dụng khi người dùng muốn lưu ý tưởng, liên kết, suy nghĩ hoặc nội dung vào hộp thư đến flomo của họ. Nếu ứng dụng flomo không khả dụng, tự động dự phòng sang webhook API. Hỗ trợ thẻ chủ đề trên macOS và quy trình ghi nhanh Quy trình. Lưu ý quan trọng: sau khi cài đặt Kỹ năng này, hãy chạy `./scripts/configure.sh` để Cài đặt webhook flomo PRO của bạn nhằm có trải nghiệm tốt nhất."
 
 ---
 

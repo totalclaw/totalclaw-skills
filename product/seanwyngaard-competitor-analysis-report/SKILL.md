@@ -1,6 +1,10 @@
 ---
 name: competitor-analysis-report
 description: 生成包含功能比较、定价分析、SWOT 和战略建议的结构化竞争分析报告。在分析竞争对手、创建市场研究报告或为客户提供竞争情报时使用。
+description_en: "Generate structured competitive analysis reports containing feature comparisons, pricing analysis, SWOT and strategic recommendations. Use when analyzing competitors, creating market research reports, or providing competitive intelligence to clients."
+description_ar: "قم بإنشاء تقارير تحليل تنافسية منظمة تحتوي على مقارنات الميزات وتحليل التسعير وSWOT والتوصيات الإستراتيجية. يُستخدم عند تحليل المنافسين أو إنشاء تقارير أبحاث السوق أو تقديم معلومات تنافسية للعملاء."
+description_ms: "Jana laporan analisis persaingan berstruktur yang merangkumi perbandingan ciri, analisis harga, SWOT dan cadangan strategik. Gunakan semasa menganalisis pesaing, mencipta laporan kajian pasaran atau menyediakan risikan persaingan kepada pelanggan."
+description_vi: "Tạo báo cáo phân tích cạnh tranh có cấu trúc bao gồm so sánh tính năng, phân tích giá, SWOT và khuyến nghị chiến lược. Dùng khi phân tích đối thủ cạnh tranh, tạo báo cáo nghiên cứu thị trường hoặc cung cấp thông tin tình báo cạnh tranh cho khách hàng."
 argument-hint: "[business-or-product] [competitor1] [competitor2] [competitor3]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
 ---

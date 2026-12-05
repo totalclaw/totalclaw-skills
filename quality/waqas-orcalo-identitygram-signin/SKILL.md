@@ -1,6 +1,10 @@
 ---
 name: identitygram-signin
 description: 通过调用 /auth/signin 端点登录到 IdentityGram。
+description_en: "Sign in to IdentityGram by calling the /auth/signin endpoint."
+description_ar: "قم بتسجيل الدخول إلى IdentityGram عن طريق الاتصال بنقطة النهاية /auth/signin."
+description_ms: "Log masuk ke IdentityGram dengan memanggil titik akhir /auth/signin."
+description_vi: "Đăng nhập vào IdentityGram bằng cách gọi điểm cuối /auth/signin."
 
 ---
 

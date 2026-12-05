@@ -1,6 +1,10 @@
 ---
 name: code-sandbox
 description: 在沙盒虚拟机中执行 JavaScript 代码以进行数据处理和计算
+description_en: "Execute JavaScript code in a sandbox virtual machine for data processing and calculations"
+description_ar: "قم بتنفيذ تعليمات JavaScript البرمجية في جهاز افتراضي لوضع الحماية لمعالجة البيانات والحسابات"
+description_ms: "Laksanakan kod JavaScript dalam mesin maya sandbox untuk pemprosesan data dan pengiraan"
+description_vi: "Thực thi mã JavaScript trong máy ảo sandbox để xử lý dữ liệu và tính toán"
 
 ---
 

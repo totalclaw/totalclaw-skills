@@ -1,6 +1,10 @@
 ---
 name: hello-openclaw
 description: 一个简单的技能来问候用户并演示基本的 OpenCLAW 技能结构。当您想打招呼或了解技能如何发挥作用时，请使用此功能。
+description_en: "A simple Skill to greet the user and demonstrate basic OpenCLAW Skill structures. Use this feature when you want to say hello or learn how Skill works."
+description_ar: "مهارة بسيطة لتحية المستخدم وعرض البنية الأساسية لمهارات OpenCLAW. استخدم هذه الميزة عندما تريد إلقاء التحية أو التعرف على كيفية عمل المهارات."
+description_ms: "Kemahiran ringkas untuk menyapa pengguna dan menunjukkan struktur Kemahiran OpenCLAW asas. Gunakan ini apabila anda ingin memberi salam atau memahami cara Kemahiran berfungsi."
+description_vi: "Một Kỹ năng đơn giản để chào người dùng và minh họa cấu trúc Kỹ năng OpenCLAW cơ bản. Dùng tính năng này khi bạn muốn chào hỏi hoặc tìm hiểu cách Kỹ năng hoạt động."
 triggers:
   - test openclaw
   - run test

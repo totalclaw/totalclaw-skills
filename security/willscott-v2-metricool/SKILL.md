@@ -1,6 +1,10 @@
 ---
 name: metricool
 description: 通过 Metricool API 安排和管理社交媒体帖子。在发布到多个平台（LinkedIn、X、Bluesky、Threads、Instagram）、检查预定帖子或分析社交指标时使用。
+description_en: "Schedule and manage social media posts with Metricool API. Use when posting to multiple platforms (LinkedIn, X, Bluesky, Threads, Instagram), checking scheduled posts, or analyzing social metrics."
+description_ar: "جدولة منشورات وسائل التواصل الاجتماعي وإدارتها باستخدام Metricool API. يُستخدم عند النشر على منصات متعددة (LinkedIn، X، Bluesky، Threads، Instagram)، أو التحقق من المنشورات المجدولة، أو تحليل المقاييس الاجتماعية."
+description_ms: "Jadual dan urus siaran media sosial melalui Metricool API. Gunakan semasa menyiarkan ke berbilang platform (LinkedIn, X, Bluesky, Threads, Instagram), menyemak siaran berjadual atau menganalisis metrik sosial."
+description_vi: "Lên lịch và quản lý bài đăng mạng xã hội qua Metricool API. Sử dụng khi đăng lên nhiều nền tảng (LinkedIn, X, Bluesky, Threads, Instagram), kiểm tra bài đăng đã lên lịch hoặc phân tích chỉ số mạng xã hội."
 
 ---
 

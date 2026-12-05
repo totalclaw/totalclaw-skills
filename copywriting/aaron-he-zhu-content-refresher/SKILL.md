@@ -3,6 +3,14 @@ name: content-refresher
 version: "4.0.0"
 description: |
   使用当前统计数据、新信息和新鲜度信号刷新旧的博客文章和过时的内容，以恢复搜索排名。当用户要求“更新旧内容”、“刷新内容”、“内容已过时”、“改善下降的排名”、“恢复旧的博客文章”、“此页面的流量正在下降”、“本文的排名下降”或“此帖子已过时”时使用。要从头开始编写新内容，请参阅 seo-content-writer。对于无需重写的审核，请参阅 on-page-seo-auditor。
+description_en: >-
+  Refresh old blog posts and outdated content using current statistics, new information, and freshness signals to recover search rankings. Use when the user asks to "update old content", "refresh content", "content is outdated", "improve declining rankings", "revive an old blog post", "traffic to this page is dropping", "this article's ranking dropped", or "this post is stale". To write new content from scratch, see seo-content-writer. For review without rewriting, see on-page-seo-auditor.
+description_ar: >-
+  حدّث مقالات المدونات القديمة والمحتوى المتقادم بإحصاءات حالية ومعلومات جديدة وإشارات حداثة لاستعادة ترتيب البحث. استخدمه عندما يطلب المستخدم "تحديث المحتوى القديم" أو "تحديث المحتوى" أو "المحتوى متقادم" أو "تحسين الترتيب المتراجع" أو "استعادة مقالة مدونة قديمة" أو "حركة المرور على هذه الصفحة تنخفض" أو "ترتيب هذه المقالة انخفض" أو "هذا المنشور متقادم". لكتابة محتوى جديد من الصفر، راجع seo-content-writer. للمراجعة دون إعادة كتابة، راجع on-page-seo-auditor.
+description_ms: >-
+  Segarkan catatan blog lama dan kandungan lapuk menggunakan statistik semasa, maklumat baharu dan isyarat kesegaran untuk memulihkan kedudukan carian. Gunakan apabila pengguna meminta "kemas kini kandungan lama", "segarkan kandungan", "kandungan sudah lapuk", "perbaiki kedudukan yang menurun", "pulihkan catatan blog lama", "trafik halaman ini menurun", "kedudukan artikel ini menurun" atau "catatan ini sudah lapuk". Untuk menulis kandungan baharu dari awal, rujuk seo-content-writer. Untuk semakan tanpa penulisan semula, rujuk on-page-seo-auditor.
+description_vi: >-
+  Làm mới các bài blog cũ và nội dung lỗi thời bằng số liệu thống kê hiện tại, thông tin mới và tín hiệu độ tươi mới để khôi phục thứ hạng tìm kiếm. Sử dụng khi người dùng yêu cầu "cập nhật nội dung cũ", "làm mới nội dung", "nội dung đã lỗi thời", "cải thiện thứ hạng đang giảm", "khôi phục bài blog cũ", "lưu lượng truy cập trang này đang giảm", "bài viết này đang tụt hạng" hoặc "bài đăng này đã lỗi thời". Để viết nội dung mới từ đầu, hãy tham khảo seo-content-writer. Để kiểm tra mà không cần viết lại, hãy tham khảo on-page-seo-auditor.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 homepage: "https://github.com/aaron-he-zhu/seo-geo-claude-skills"

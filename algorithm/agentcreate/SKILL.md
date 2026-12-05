@@ -1,6 +1,10 @@
 ---
 name: agentCreate
 description: "AI-powered OpenClaw agent creator. 用AI创作AI - 帮助用户创建和配置全新的独立agent，支持飞书机器人绑定、模型选择、工作区配置。Trigger: 创建agent、new agent、创建机器人、agent setup、new bot、卸载agent、删除agent、remove agent"
+description_en: "AI-powered OpenClaw agent creator. Create AI with AI - Helps users create and configure new independent agents, supporting Feishu robot binding, model selection, and Workspace configuration. Trigger: create agent, new agent, create robot, agent setup, new bot, uninstall agent, delete agent, remove agent"
+description_ar: "منشئ الوكيل OpenClaw المدعوم بالذكاء الاصطناعي. إنشاء الذكاء الاصطناعي باستخدام الذكاء الاصطناعي - يساعد المستخدمين على إنشاء وتكوين وكلاء مستقلين جدد، ودعم ربط روبوت Feishu، واختيار النموذج، وتكوين مساحة العمل. المشغل: إنشاء وكيل، وكيل جديد، إنشاء روبوت، إعداد الوكيل، روبوت جديد، إلغاء تثبيت الوكيل، حذف الوكيل، إزالة الوكيل"
+description_ms: "Pencipta agen OpenClaw berkuasa AI. Cipta AI dengan AI - bantu pengguna mencipta dan mengkonfigurasi agen bebas baharu, menyokong pengikatan bot Feishu, pemilihan model, konfigurasi Ruang Kerja. Trigger: cipta agen, new agent, cipta bot, agent setup, new bot, nyahpasang agen, padam agen, remove agent"
+description_vi: "AI-powered OpenClaw agent creator. Dùng AI tạo AI - giúp người dùng tạo và cấu hình agent độc lập hoàn toàn mới, hỗ trợ liên kết bot Feishu, chọn mô hình, cấu hình Không gian làm việc. Trigger: tạo agent, new agent, tạo bot, agent setup, new bot, gỡ cài đặt agent, xóa agent, remove agent"
 homepage: https://github.com
 metadata: { "openclaw": { "emoji": "🤖", "requires": { "bins": ["openclaw"], "env": [] } } }
 ---

@@ -1,6 +1,10 @@
 ---
 name: spotify-player
 description: 终端 Spotify 通过 spogo（首选）或 spotify_player 播放/搜索。
+description_en: "Terminal Spotify Play/search via spogo (preferred) or spotify_player."
+description_ar: "تشغيل/بحث محطة Spotify عبر spogo (المفضل) أو Spotify_player."
+description_ms: "Spotify terminal main/cari melalui spogo (pilihan utama) atau spotify_player."
+description_vi: "Phát/tìm kiếm Spotify trên terminal qua spogo (ưu tiên) hoặc spotify_player."
 homepage: https://www.spotify.com
 metadata: {"clawdbot":{"emoji":"🎵","requires":{"anyBins":["spogo","spotify_player"]},"install":[{"id":"brew","kind":"brew","formula":"spogo","tap":"steipete/tap","bins":["spogo"],"label":"Install spogo (brew)"},{"id":"brew","kind":"brew","formula":"spotify_player","bins":["spotify_player"],"label":"Install spotify_player (brew)"}]}}
 ---

@@ -1,6 +1,14 @@
 ---
 name: mac-tts
 description: 使用 macOS 内置的“say”命令进行文本转语音。用于语音通知、音频警报、大声朗读文本或通过 Mac 扬声器宣布消息。支持中文（普通话）、英语、日语等多种语言。
+description_en: >-
+  Use the macOS built-in "say" command for text-to-speech. Use for voice notifications, audio alerts, reading text aloud, or announcing messages through your Mac speakers. Supports Chinese (Mandarin), English, Japanese and other languages.
+description_ar: >-
+  استخدم الأمر macOS المدمج في "say" لتحويل النص إلى كلام. يُستخدم للإشعارات الصوتية، أو التنبيهات الصوتية، أو قراءة النص بصوت عالٍ، أو الإعلان عن الرسائل من خلال مكبرات صوت Mac. يدعم اللغة الصينية (الماندرين)، والإنجليزية، واليابانية، وغيرها من اللغات.
+description_ms: >-
+  Gunakan arahan terbina dalam "say" macOS untuk penukaran teks ke pertuturan. Untuk pemberitahuan suara, isyarat audio, membaca teks dengan kuat atau mengumumkan mesej melalui pembesar suara Mac. Menyokong pelbagai bahasa termasuk Cina (Mandarin), Inggeris, Jepun dan lain-lain.
+description_vi: >-
+  Sử dụng lệnh "say" tích hợp của macOS để chuyển văn bản thành giọng nói. Dùng cho thông báo bằng giọng nói, cảnh báo âm thanh, đọc to văn bản hoặc thông báo tin nhắn qua loa Mac. Hỗ trợ nhiều ngôn ngữ như tiếng Trung (Quan Thoại), tiếng Anh, tiếng Nhật, v.v.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: claude-code-task
 description: 在后台异步启动 Claude Code，并自动传送到 Telegram/WhatsApp。用于编码、重构、代码库研究、文件生成和复杂的多步骤自动化。不适用于快速的一次性问题或实时交互式任务。包括严格的线程安全路由+E2E操作员验证工作流程。
+description_en: "Claude Code is started asynchronously in the background and automatically transferred to Telegram/WhatsApp. Used for coding, refactoring, codebase research, documentation generation, and complex multi-step automation. Not suitable for quick one-off questions or real-time interactive tasks. Includes strict thread-safe routing + E2E operator verification Workflow process."
+description_ar: "Claude يتم تشغيل الكود بشكل غير متزامن في الخلفية ويتم نقله تلقائيًا إلى Telegram/WhatsApp. يُستخدم في البرمجة، وإعادة البناء، وأبحاث قاعدة التعليمات البرمجية، وإنشاء الوثائق، والأتمتة المعقدة متعددة الخطوات. غير مناسب للأسئلة السريعة لمرة واحدة أو المهام التفاعلية في الوقت الفعلي. يتضمن توجيهًا صارمًا لسلسلة العمليات الآمنة + عملية التحقق من مشغل E2E سير العمل."
+description_ms: "Lancarkan Claude Code secara tak segerak di latar belakang dan hantar secara automatik ke Telegram/WhatsApp. Untuk pengekodan, pemfaktoran semula, penyelidikan pangkalan kod, penjanaan fail dan automasi berbilang langkah yang kompleks. Tidak sesuai untuk masalah sekali sahaja yang pantas atau tugas interaktif masa nyata. Termasuk penghalaan selamat benang yang ketat + pengesahan pengendali E2E Aliran Kerja."
+description_vi: "Khởi chạy không đồng bộ Claude Code trong nền và tự động chuyển đến Telegram/WhatsApp. Dùng cho viết mã, tái cấu trúc, nghiên cứu cơ sở mã, tạo tệp và tự động hóa nhiều bước phức tạp. Không phù hợp cho câu hỏi nhanh một lần hoặc tác vụ tương tác thời gian thực. Bao gồm định tuyến an toàn luồng nghiêm ngặt + quy trình xác minh toán tử E2E Quy trình."
 
 ---
 

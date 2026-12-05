@@ -2,6 +2,10 @@
 name: x-alpha-scout
 description: |
   用于加密货币和 NFT 的 X/Twitter alpha 扫描仪。在以下情况下使用：(1) 用户想要每日 alpha 报告，(2) 根据 X 情绪分析特定代币/NFT/项目。 GitHub: github.com/hammad-btc/alpha-scout-skill
+description_en: "X/Twitter alpha scanner for cryptocurrency and NFTs. Use when: (1) the user wants a daily alpha report, (2) analyzing a specific token/NFT/project based on X sentiment. GitHub: github.com/hammad-btc/alpha-scout-skill"
+description_ar: "ماسح ألفا لـ X/Twitter للعملات المشفرة وNFT. استخدمه عندما: (1) يريد المستخدم تقرير ألفا يوميًا، (2) تحليل رمز/NFT/مشروع معين بناءً على مشاعر X. GitHub: github.com/hammad-btc/alpha-scout-skill"
+description_ms: "Pengimbas alpha X/Twitter untuk kripto dan NFT. Gunakan apabila: (1) pengguna mahukan laporan alpha harian, (2) menganalisis token/NFT/projek tertentu berdasarkan sentimen X. GitHub: github.com/hammad-btc/alpha-scout-skill"
+description_vi: "Máy quét alpha X/Twitter cho tiền mã hóa và NFT. Sử dụng khi: (1) người dùng muốn báo cáo alpha hàng ngày, (2) phân tích token/NFT/dự án cụ thể dựa trên cảm xúc X. GitHub: github.com/hammad-btc/alpha-scout-skill"
 
 ---
 

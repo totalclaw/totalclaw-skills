@@ -1,6 +1,10 @@
 ---
 name: craft
 description: 通过 CLI 管理 Craft 笔记、文档和任务。当用户要求添加笔记、创建文档、管理任务、搜索 Craft 文档或处理日常笔记时使用。 Craft 是一款适用于 macOS/iOS 的笔记应用程序。
+description_en: "Manage Craft notes, documents, and tasks with CLI. Used when users are asked to add notes, create documents, manage tasks, search Craft documents, or work on daily notes. Craft is a note-taking app for macOS/iOS."
+description_ar: "قم بإدارة الملاحظات والمستندات والمهام الحرفية باستخدام CLI. يتم استخدامه عندما يُطلب من المستخدمين إضافة ملاحظات أو إنشاء مستندات أو إدارة المهام أو البحث في المستندات الحرفية أو العمل على الملاحظات اليومية. Craft هو تطبيق لتدوين الملاحظات لنظام macOS/iOS."
+description_ms: "Urus nota, dokumen dan tugas Craft melalui CLI. Gunakan apabila pengguna meminta untuk menambah nota, mencipta dokumen, mengurus tugas, mencari dokumen Craft atau mengendalikan nota harian. Craft ialah aplikasi nota untuk macOS/iOS."
+description_vi: "Quản lý ghi chú, tài liệu và tác vụ Craft thông qua CLI. Sử dụng khi người dùng yêu cầu thêm ghi chú, tạo tài liệu, quản lý tác vụ, tìm kiếm tài liệu Craft hoặc xử lý ghi chú hàng ngày. Craft là ứng dụng ghi chú cho macOS/iOS."
 metadata: {"clawdbot":{"install":[{"id":"craft-cli","kind":"script","path":"scripts/craft","dest":"~/bin/craft","label":"Install Craft CLI"}]}}
 ---
 

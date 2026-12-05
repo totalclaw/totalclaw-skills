@@ -1,6 +1,10 @@
 ---
 name: clawddocs
 description: Clawdbot documentation expert with decision tree navigation, search scripts, doc fetching, version tracking, and config snippets for all Clawdbot features
+description_zh: "Clawdbot 文档专家，具备决策树导航、搜索脚本、文档获取、版本跟踪以及所有 Clawdbot 功能的配置片段"
+description_ar: "خبير توثيق Clawdbot مع تنقل شجرة القرار ونصوص البحث وجلب المستندات وتتبع الإصدارات ومقتطفات الإعداد لجميع ميزات Clawdbot"
+description_ms: "Pakar dokumentasi Clawdbot dengan navigasi pokok keputusan, skrip carian, pengambilan dokumen, penjejakan versi dan coretan konfigurasi untuk semua ciri Clawdbot"
+description_vi: "Chuyên gia tài liệu Clawdbot với điều hướng cây quyết định, script tìm kiếm, tải tài liệu, theo dõi phiên bản và đoạn cấu hình cho mọi tính năng của Clawdbot"
 ---
 
 # Clawdbot Documentation Expert

@@ -1,6 +1,11 @@
 ---
 name: "content-humanizer"
 description: "Makes AI-generated content sound genuinely human — not just cleaned up, but alive. Use when content feels robotic, uses too many AI clichés, lacks personality, or reads like it was written by committee. Triggers: 'this sounds like AI', 'make it more human', 'add personality', 'it feels generic', 'sounds robotic', 'fix AI writing', 'inject our voice'. NOT for initial content creation (use content-production). NOT for SEO optimization (use content-production Mode 3)."
+description_zh: "让 AI 生成的内容听起来真正像人写的——不只是清理干净，而是鲜活生动。适用于内容显得机械、使用过多 AI 陈词滥调、缺乏个性，或读起来像委员会撰写的情况。触发词：“这听起来像 AI”、“让它更有人味”、“增加个性”、“感觉很泛泛”、“听起来很机械”、“修复 AI 写作”、“注入我们的声音”。不适用于初始内容创作（使用 content-production）。不适用于 SEO 优化（使用 content-production 模式 3）。"
+description_ar: >-
+  يجعل المحتوى المولَّد بالذكاء الاصطناعي يبدو بشريًا حقًا — لا مجرد مصقول، بل نابضًا بالحياة. استخدمها عندما يبدو المحتوى آليًا، أو يفرط في عبارات الذكاء الاصطناعي المبتذلة، أو يفتقر إلى الشخصية، أو يُقرأ كأنه كُتب بلجنة. المحفزات: "هذا يبدو كأنه من الذكاء الاصطناعي"، "اجعله أكثر بشرية"، "أضف شخصية"، "يبدو عامًا"، "يبدو آليًا"، "أصلح كتابة الذكاء الاصطناعي"، "أضف صوتنا". ليست لإنشاء المحتوى الأولي (استخدم content-production). ليست لتحسين SEO (استخدم content-production الوضع 3).
+description_ms: "Menjadikan kandungan janaan AI kedengaran benar-benar manusiawi — bukan sekadar dikemas, tetapi hidup. Gunakan apabila kandungan terasa robotik, menggunakan terlalu banyak klise AI, kurang keperibadian atau terbaca seperti ditulis oleh jawatankuasa. Pencetus: 'this sounds like AI', 'make it more human', 'add personality', 'it feels generic', 'sounds robotic', 'fix AI writing', 'inject our voice'. BUKAN untuk penciptaan kandungan awal (gunakan content-production). BUKAN untuk pengoptimuman SEO (gunakan content-production Mod 3)."
+description_vi: "Làm cho nội dung do AI tạo nghe thực sự tự nhiên như con người — không chỉ được làm sạch mà còn sống động. Dùng khi nội dung có cảm giác máy móc, dùng quá nhiều sáo ngữ AI, thiếu cá tính hoặc đọc như do hội đồng viết. Kích hoạt: 'this sounds like AI', 'make it more human', 'add personality', 'it feels generic', 'sounds robotic', 'fix AI writing', 'inject our voice'. KHÔNG dùng cho việc tạo nội dung ban đầu (dùng content-production). KHÔNG dùng cho tối ưu SEO (dùng content-production Mode 3)."
 license: MIT
 metadata:
   version: 1.0.0

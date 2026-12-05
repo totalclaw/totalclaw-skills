@@ -1,6 +1,13 @@
 ---
 name: mental-health-psychoeducation
 description: Comprehensive psychoeducation on mental health conditions, therapy modalities, evidence-based coping techniques, psychiatric medications, and self-assessment frameworks. Educational resource only — not medical advice, diagnosis, or treatment. Use when learning about mental health concepts, understanding therapy options, exploring coping strategies, or recognizing when to seek professional help. Trigger on "mental health", "therapy types", "coping strategies", "anxiety", "depression", "ADHD", "psychiatric medication", "when should I see a therapist".
+description_zh: "关于心理健康状况、治疗方式、循证应对技巧、精神科药物和自我评估框架的全面心理教育。仅为教育资源——不构成医疗建议、诊断或治疗。适用于了解心理健康概念、理解治疗选项、探索应对策略，或识别何时应寻求专业帮助。触发词为“心理健康”“治疗类型”“应对策略”“焦虑”“抑郁”“ADHD”“精神科药物”“我什么时候该看心理治疗师”。"
+description_ar: >-
+  تثقيف نفسي شامل حول حالات الصحة النفسية، وأساليب العلاج، وتقنيات التكيف القائمة على الأدلة، والأدوية النفسية، وأطر التقييم الذاتي. مصدر تعليمي فقط — ليس نصيحة طبية أو تشخيصًا أو علاجًا. استخدمه عند التعلم عن مفاهيم الصحة النفسية، أو فهم خيارات العلاج، أو استكشاف استراتيجيات التكيف، أو إدراك متى يُطلب مساعدة مهنية. يُفعَّل عند "الصحة النفسية"، "أنواع العلاج"، "استراتيجيات التكيف"، "القلق"، "الاكتئاب"، "ADHD"، "الأدوية النفسية"، "متى يجب أن أرى معالجًا".
+description_ms: >-
+  Psikopendidikan menyeluruh tentang keadaan kesihatan mental, modaliti terapi, teknik daya tindak berasaskan bukti, ubat psikiatri dan rangka kerja penilaian kendiri. Sumber pendidikan sahaja — bukan nasihat perubatan, diagnosis atau rawatan. Gunakan apabila mempelajari konsep kesihatan mental, memahami pilihan terapi, meneroka strategi daya tindak atau mengenal pasti bila perlu mendapatkan bantuan profesional. Picu pada "kesihatan mental", "jenis terapi", "strategi daya tindak", "kebimbangan", "kemurungan", "ADHD", "ubat psikiatri", "bila patut berjumpa ahli terapi".
+description_vi: >-
+  Giáo dục tâm lý toàn diện về các tình trạng sức khỏe tâm thần, phương thức trị liệu, kỹ thuật đối phó dựa trên bằng chứng, thuốc tâm thần và khung tự đánh giá. Chỉ là tài nguyên giáo dục — không phải lời khuyên, chẩn đoán hay điều trị y tế. Dùng khi tìm hiểu khái niệm sức khỏe tâm thần, hiểu các lựa chọn trị liệu, khám phá chiến lược đối phó hoặc nhận biết khi nào cần tìm trợ giúp chuyên nghiệp. Kích hoạt khi gặp "sức khỏe tâm thần", "các loại trị liệu", "chiến lược đối phó", "lo âu", "trầm cảm", "ADHD", "thuốc tâm thần", "khi nào nên gặp chuyên gia trị liệu".
 ---
 
 # Mental Health Psychoeducation

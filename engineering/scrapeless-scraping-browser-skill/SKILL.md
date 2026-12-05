@@ -2,6 +2,14 @@
 name: scrapeless-scraping-browser
 description: |
   由 Scrapeless 提供支持的用于 AI 代理的云浏览器自动化 CLI。当用户需要使用云浏览器与网站交互时使用，包括导航页面、填写表单、单击按钮、截屏、提取数据、测试 Web 应用程序或使用住宅代理和反检测功能自动执行任何浏览器任务。触发器包括“打开网站”、“填写表单”、“单击按钮”、“截取屏幕截图”、“从页面抓取数据”、“测试此 Web 应用程序”、“使用代理”、“绕过检测”或任何需要云浏览器自动化的任务的请求。
+description_en: >-
+  Cloud browser automation CLI for AI agents powered by Scrapeless. Use when the user needs to interact with websites using a cloud browser, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task with residential proxies and anti-detection. Triggers include "open website", "fill form", "click button", "take screenshot", "scrape data from page", "test this web app", "use proxy", "bypass detection", or any request for a task requiring cloud browser automation.
+description_ar: >-
+  أتمتة متصفح سحابي CLI لوكلاء الذكاء الاصطناعي بدعم من Scrapeless. استخدمها عندما يحتاج المستخدم إلى التفاعل مع مواقع الويب باستخدام متصفح سحابي، بما في ذلك التنقل بين الصفحات وملء النماذج والنقر على الأزرار والتقاط لقطات الشاشة واستخراج البيانات واختبار تطبيقات الويب أو أتمتة أي مهمة متصفح باستخدام وكلاء سكنيين وميزات مكافحة الكشف. تشمل المحفزات "افتح الموقع" و"املأ النموذج" و"انقر على الزر" و"التقط لقطة شاشة" و"اسحب بيانات من الصفحة" و"اختبر تطبيق الويب هذا" و"استخدم وكيلًا" و"تجاوز الكشف" أو أي طلب مهمة يتطلب أتمتة متصفح سحابي.
+description_ms: >-
+  Automasi pelayar awan untuk ejen AI CLI dikuasakan oleh Scrapeless. Digunakan apabila pengguna perlu berinteraksi dengan laman web menggunakan pelayar awan, termasuk menavigasi halaman, mengisi borang, mengklik butang, mengambil tangkapan skrin, mengekstrak data, menguji aplikasi web atau mengautomasikan sebarang tugas pelayar dengan proksi kediaman dan ciri anti-pengesanan. Pencetus termasuk "buka laman web", "isi borang", "klik butang", "ambil tangkapan skrin", "kikis data daripada halaman", "uji aplikasi web ini", "gunakan proksi", "elak pengesanan" atau sebarang permintaan tugas yang memerlukan automasi pelayar awan.
+description_vi: >-
+  Tự động hóa trình duyệt đám mây CLI cho AI agent được hỗ trợ bởi Scrapeless. Sử dụng khi người dùng cần tương tác với trang web bằng trình duyệt đám mây, bao gồm điều hướng trang, điền biểu mẫu, nhấp nút, chụp màn hình, trích xuất dữ liệu, kiểm thử ứng dụng web hoặc tự động hóa bất kỳ tác vụ trình duyệt nào bằng proxy dân cư và tính năng chống phát hiện. Các kích hoạt bao gồm "mở trang web", "điền biểu mẫu", "nhấp nút", "chụp ảnh màn hình", "trích xuất dữ liệu từ trang", "kiểm thử ứng dụng web này", "sử dụng proxy", "vượt qua phát hiện" hoặc bất kỳ yêu cầu tác vụ nào cần tự động hóa trình duyệt đám mây.
 allowed-tools: Bash(npx scrapeless-scraping-browser-skills scrapeless-scraping-browser:*), Bash(scrapeless-scraping-browser:*)
 ---
 

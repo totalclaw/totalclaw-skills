@@ -1,6 +1,10 @@
 ---
 name: code-share
 description: 通过 GitHub Gist 而不是内联聊天块共享代码。当代码输出超过 10 行时、当用户要求在 Discord/chat 中进行复制友好的代码共享时或当保留格式很重​​​​要时使用。
+description_en: "Share code via GitHub Gist instead of inline chat blocks. Use when code output exceeds 10 lines, when users request copy-friendly code sharing in Discord/chat, or when preserving formatting is important."
+description_ar: "مشاركة الشيفرة عبر GitHub Gist بدلًا من كتل الدردشة المضمّنة. استخدمها عندما يتجاوز ناتج الشيفرة 10 أسطر، أو عندما يطلب المستخدم مشاركة شيفرة سهلة النسخ في Discord/الدردشة، أو عندما يكون الحفاظ على التنسيق مهمًا."
+description_ms: "Kongsi kod melalui GitHub Gist dan bukannya blok sembang sebaris. Gunakan apabila output kod melebihi 10 baris, apabila pengguna meminta perkongsian kod mesra salin dalam Discord/sembang, atau apabila pemeliharaan format amat penting."
+description_vi: "Chia sẻ mã qua GitHub Gist thay vì khối trò chuyện nội tuyến. Dùng khi đầu ra mã vượt quá 10 dòng, khi người dùng yêu cầu chia sẻ mã dễ sao chép trong Discord/chat, hoặc khi việc giữ định dạng rất quan trọng."
 
 ---
 

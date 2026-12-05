@@ -3,6 +3,10 @@ name: social-coach
 description: >
   数据驱动的撩妹社交教练，通过记录真实邀约数据发现行为模式、迭代交往策略。
   触发：用户提到撩妹、追人、约会、搭讪、破冰、邀约、被拒、约会复盘、聊天技巧、情感咨询、对象不回消息等社交/恋爱场景。
+description_en: "Data-driven dating and social coach who discovers behavioral patterns and iterates on dating strategies by recording real invitation data. Triggers: the user mentions dating, pursuing someone, dating, pickup, icebreaking, inviting out, being rejected, date debriefs, chat techniques, relationship advice, a partner not replying, or other social/romantic scenarios."
+description_ar: "مدرب اجتماعي في التعارف مدعوم بالبيانات، يكتشف أنماط السلوك عبر تسجيل بيانات الدعوات الحقيقية ويكرر استراتيجيات التواصل. المحفزات: يذكر المستخدم التعارف أو ملاحقة شخص أو المواعدة أو كسر الجليد أو الدعوة للخروج أو الرفض أو مراجعة موعد أو مهارات المحادثة أو الاستشارات العاطفية أو عدم رد الطرف الآخر على الرسائل وغيرها من مواقف التواصل/العلاقات."
+description_ms: "Jurulatih sosial tarikan dipacu data, menemui corak tingkah laku melalui merekod data jemputan sebenar dan mengulang strategi perhubungan. Pencetus: pengguna menyebut tarikan, mengejar seseorang, temu janji, memulakan perbualan, memecah kebekuan, jemputan, ditolak, semakan temu janji, teknik bersembang, perundingan emosi, pasangan tidak membalas mesej dan senario sosial/cinta lain."
+description_vi: "Huấn luyện viên giao tiếp xã hội tán gái hướng dữ liệu, phát hiện mô hình hành vi qua ghi chép dữ liệu mời hẹn thật, lặp lại chiến lược hẹn hò. Kích hoạt: người dùng nhắc đến tán gái, theo đuổi, hẹn hò, bắt chuyện, phá băng, mời hẹn, bị từ chối, đánh giá lại buổi hẹn, kỹ năng trò chuyện, tư vấn tình cảm, đối tượng không trả lời tin nhắn, v.v. — các tình huống xã hội / tình cảm."
 ---
 
 # Social Coach - 数据驱动的社交成长教练

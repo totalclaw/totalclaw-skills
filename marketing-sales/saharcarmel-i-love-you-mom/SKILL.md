@@ -2,6 +2,14 @@
 name: mixtiles-monthly
 description: |
   每月自动化照片到 Mixtiles 管道。从 WhatsApp 群组收集照片，利用视觉筛选最佳照片，构建多照片 Mixtiles 购物车链接并将其发送。当需要每月 Mixtiles 订单时、当被要求“运行每月图块”、“收集图块的家庭照片”或每月 cron 触发器时使用。
+description_en: >-
+  Monthly automated photo-to-Mixtiles pipeline. Collects photos from a WhatsApp group, uses vision to select the best photos, builds a multi-photo Mixtiles cart link, and sends it. Use when a monthly Mixtiles order is needed, when asked to "run monthly tiles", "collect family photos for tiles", or on a monthly cron trigger.
+description_ar: >-
+  خط أنابيب آلي شهري لتحويل الصور إلى Mixtiles. يجمع الصور من مجموعة WhatsApp، ويستخدم الرؤية لاختيار أفضل الصور، ويبني رابط سلة Mixtiles متعدد الصور ويرسله. يُستخدم عند الحاجة إلى طلب Mixtiles شهري، أو عند طلب "تشغيل البلاط الشهري" أو "جمع صور العائلة للبلاط"، أو عند مُشغّل cron الشهري.
+description_ms: >-
+  Saluran automatik foto ke Mixtiles setiap bulan. Kumpul foto daripada kumpulan WhatsApp, tapis foto terbaik menggunakan penglihatan, bina pautan troli Mixtiles berbilang foto dan hantarkannya. Digunakan apabila pesanan Mixtiles bulanan diperlukan, apabila diminta "jalankan jubin bulanan", "kumpul foto keluarga untuk jubin" atau pencetus cron bulanan.
+description_vi: >-
+  Quy trình tự động từ ảnh đến Mixtiles hàng tháng. Thu thập ảnh từ nhóm WhatsApp, sử dụng thị giác để chọn ảnh đẹp nhất, tạo liên kết giỏ hàng Mixtiles nhiều ảnh và gửi đi. Sử dụng khi cần đặt Mixtiles hàng tháng, khi được yêu cầu "chạy Mixtiles hàng tháng", "thu thập ảnh gia đình cho Mixtiles" hoặc khi có kích hoạt cron hàng tháng.
 metadata: {"openclaw": {"emoji": "🖼️", "requires": {"bins": ["wacli", "jq", "python3"]}}}
 ---
 

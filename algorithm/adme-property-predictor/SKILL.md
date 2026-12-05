@@ -4,6 +4,10 @@ description: 预测 ADME（吸收、分布、代谢、排泄）特性
   for drug candidates using cheminformatics models and molecular descriptors. 
   Evaluates drug-likeness, bioavailability, and pharmacokinetic profile to guide 
   lead optimization and candidate selection in drug discovery.
+description_en: "Predict ADME (absorption, distribution, metabolism, excretion) properties"
+description_ar: "توقع خصائص ADME (الامتصاص والتوزيع والتمثيل الغذائي والإفراز)."
+description_ms: "Ramal ciri ADME (penyerapan, taburan, metabolisme, perkumuhan)"
+description_vi: "Dự đoán đặc tính ADME (hấp thu, phân bố, chuyển hóa, thải trừ)"
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:

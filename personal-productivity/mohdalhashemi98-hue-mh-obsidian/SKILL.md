@@ -1,6 +1,10 @@
 ---
 name: obsidian
 description: 使用 ObsidianVaults（纯 Markdown 注释）并通过 obsidian-cli 实现自动化。
+description_en: "Use ObsidianVaults (pure Markdown annotation) and automate via obsidian-cli."
+description_ar: "استخدم ObsidianVaults (تعليق توضيحي خالص Markdown) وقم بالتشغيل التلقائي عبر obsidian-cli."
+description_ms: "Gunakan ObsidianVaults (anotasi Markdown tulen) dan automasikan melalui obsidian-cli."
+description_vi: "Sử dụng ObsidianVaults (chú thích Markdown thuần) và tự động hóa qua obsidian-cli."
 homepage: https://help.obsidian.md
 metadata:
   {

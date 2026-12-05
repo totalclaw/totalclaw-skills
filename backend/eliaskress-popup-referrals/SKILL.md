@@ -1,6 +1,10 @@
 ---
 name: PopUp Referrals
 description: 检查您的弹出推荐链接、跟踪收入并查看推荐供应商状态。每个每年订阅的供应商可赚取 100 美元。
+description_en: "Check your pop-up referral links, track earnings and view referral vendor status. Suppliers can earn $100 per annual subscription."
+description_ar: "تحقق من روابط الإحالة المنبثقة الخاصة بك، وتتبع الأرباح واعرض حالة بائع الإحالة. يمكن للموردين كسب 100 دولار لكل اشتراك سنوي."
+description_ms: "Semak pautan rujukan pop timbul anda, jejak pendapatan dan lihat status vendor rujukan. Anda boleh memperoleh USD 100 bagi setiap vendor yang melanggan setiap tahun."
+description_vi: "Kiểm tra liên kết giới thiệu, theo dõi thu nhập và xem trạng thái nhà cung cấp giới thiệu của bạn. Kiếm 100 USD cho mỗi nhà cung cấp đăng ký hàng năm."
 metadata: {"openclaw":{"requires":{"env":["POPUP_API_KEY"]},"primaryEnv":"POPUP_API_KEY"}}
 ---
 

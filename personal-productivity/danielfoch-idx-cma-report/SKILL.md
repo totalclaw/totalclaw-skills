@@ -2,6 +2,10 @@
 name: idx-cma-report
 description: |
   根据 IDX 列表数据和选定的可比房产生成比较市场分析 (CMA) 和房屋估价报告。当用户想要选择比较、估计市场价值范围、生成面向卖家的房屋评估报告或通过 Google Gemini Canvas 或 Google AI Studio 发布交互式 CMA 体验时使用。
+description_en: "Generate comparative market analyses (CMA) and home valuation reports from IDX listing data and selected comparable properties. Use when users want to select comps, estimate market value ranges, generate seller-facing home valuation reports, or publish interactive CMA experiences via Google Gemini Canvas or Google AI Studio."
+description_ar: "إنشاء تحليل سوق مقارن (CMA) وتقرير تقييم عقاري بناءً على بيانات قوائم IDX والعقارات المماثلة المختارة. يُستخدم عندما يريد المستخدم اختيار المماثلات، أو تقدير نطاق القيمة السوقية، أو إنشاء تقرير تقييم عقاري موجه للبائعين، أو نشر تجربة CMA تفاعلية عبر Google Gemini Canvas أو Google AI Studio."
+description_ms: "Hasilkan Analisis Pasaran Perbandingan (CMA) dan laporan penilaian rumah berdasarkan data penyenaraian IDX dan hartanah pembanding terpilih. Gunakan apabila pengguna ingin memilih pembanding, menganggar julat nilai pasaran, menghasilkan laporan penilaian rumah untuk penjual, atau menerbitkan pengalaman CMA interaktif melalui Google Gemini Canvas atau Google AI Studio."
+description_vi: "Tạo phân tích thị trường so sánh (CMA) và báo cáo định giá nhà dựa trên dữ liệu niêm yết IDX và các bất động sản so sánh đã chọn. Sử dụng khi người dùng muốn chọn so sánh, ước tính khoảng giá trị thị trường, tạo báo cáo định giá nhà hướng đến người bán hoặc xuất bản trải nghiệm CMA tương tác qua Google Gemini Canvas hoặc Google AI Studio."
 
 ---
 

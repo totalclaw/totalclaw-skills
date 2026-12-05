@@ -1,6 +1,10 @@
 ---
 name: newsletter-creation-curation
 description: 具有阶段、角色和地理感知工作流程的行业适应性 B2B 时事通讯创建
+description_en: "Industry-adaptive B2B newsletter creation with stage, Role and geo-aware Workflow processes"
+description_ar: "إنشاء نشرة إخبارية B2B قابلة للتكيف مع الصناعة باستخدام المسرح، دور وعمليات سير العمل الجغرافية"
+description_ms: "Penciptaan surat berita B2B mudah suai industri dengan fasa, Peranan dan Aliran Kerja peka geografi"
+description_vi: "Tạo bản tin B2B thích ứng ngành với giai đoạn, Vai trò và hành trình nhận biết địa lý Quy trình"
 metadata: {"clawdbot":{"emoji":"📧","homepage":"https://github.com/shashwatgtm","always":true}}
 ---
 

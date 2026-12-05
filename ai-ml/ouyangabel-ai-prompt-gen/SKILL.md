@@ -2,6 +2,10 @@
 name: ai-prompt-gen
 description: |
   为 AI 模型生成优化的提示，包括 ChatGPT、Midjourney 和代码生成。在以下情况下使用：(1) 创建用于写作、编码、设计或研究的 AI 提示，(2) 优化特定 AI 模型的提示，(3) 分析提示质量，或 (4) 任何 AI 提示工程需求。支持多品类、多AI平台。
+description_en: "Generate optimized prompts for AI models, including ChatGPT, Midjourney, and code generation. Use when: (1) creating AI prompts for writing, coding, design, or research, (2) optimizing prompts for a specific AI model, (3) analyzing prompt quality, or (4) any AI prompt engineering need. Supports multiple categories and multiple AI platforms."
+description_ar: "إنشاء مطالبات محسّنة لنماذج الذكاء الاصطناعي، بما في ذلك ChatGPT وMidjourney وتوليد الشيفرة. يُستخدم في: (1) إنشاء مطالبات ذكاء اصطناعي للكتابة أو البرمجة أو التصميم أو البحث، (2) تحسين المطالبات لنموذج ذكاء اصطناعي معيّن، (3) تحليل جودة المطالبات، أو (4) أي حاجة لهندسة مطالبات الذكاء الاصطناعي. يدعم فئات متعددة ومنصات ذكاء اصطناعي متعددة."
+description_ms: "Menjana prompt yang dioptimumkan untuk model AI, termasuk ChatGPT, Midjourney dan penjanaan kod. Gunakan apabila: (1) mencipta prompt AI untuk penulisan, pengekodan, reka bentuk atau penyelidikan, (2) mengoptimumkan prompt untuk model AI tertentu, (3) menganalisis kualiti prompt, atau (4) sebarang keperluan kejuruteraan prompt AI. Menyokong pelbagai kategori dan platform AI."
+description_vi: "Tạo prompt tối ưu cho các mô hình AI, bao gồm ChatGPT, Midjourney và tạo mã. Sử dụng khi: (1) tạo prompt AI cho viết lách, lập trình, thiết kế hoặc nghiên cứu, (2) tối ưu prompt cho mô hình AI cụ thể, (3) phân tích chất lượng prompt, hoặc (4) bất kỳ nhu cầu kỹ thuật prompt AI nào. Hỗ trợ đa danh mục, đa nền tảng AI."
 
 ---
 

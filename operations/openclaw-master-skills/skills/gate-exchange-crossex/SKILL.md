@@ -3,6 +3,13 @@ name: gate-exchange-crossex
 version: "2026.3.23-1"
 updated: "2026-03-23"
 description: 'Use this skill for Gate CrossEx cross-exchange operations: order placement, transfer, convert, and order/position/history queries across Gate, Binance, OKX and Bybit. Trigger phrases include "buy spot", "transfer", "convert", "query positions", "order history".'
+description_zh: "使用此技能进行Gate CrossEx跨交易所操作：在Gate、Binance、OKX和Bybit之间下单、划转、兑换以及查询订单/持仓/历史。触发短语包括“买入现货”“划转”“兑换”“查询持仓”“订单历史”。"
+description_ar: >-
+  استخدم هذه المهارة لعمليات Gate CrossEx عبر المنصات: تقديم الطلبات والتحويل والتبديل والاستعلام عن الطلبات/المراكز/السجل عبر Gate وBinance وOKX وBybit. تشمل عبارات التفعيل "شراء فوري"، "تحويل"، "تبديل"، "الاستعلام عن المراكز"، "سجل الطلبات".
+description_ms: >-
+  Gunakan kemahiran ini untuk operasi silang bursa Gate CrossEx: peletakan pesanan, pemindahan, penukaran dan pertanyaan pesanan/kedudukan/sejarah merentas Gate, Binance, OKX dan Bybit. Frasa pencetus termasuk "beli spot", "pindah", "tukar", "tanya kedudukan", "sejarah pesanan".
+description_vi: >-
+  Dùng skill này cho các thao tác Gate CrossEx liên sàn: đặt lệnh, chuyển khoản, chuyển đổi và truy vấn lệnh/vị thế/lịch sử trên Gate, Binance, OKX và Bybit. Cụm kích hoạt gồm "mua spot", "chuyển khoản", "chuyển đổi", "truy vấn vị thế", "lịch sử lệnh".
 ---
 
 # Gate CrossEx Trading Suite

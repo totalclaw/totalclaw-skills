@@ -6,6 +6,13 @@ description: |
   “将此视频转化为内容”、“根据此 YouTube 视频创建内容套件”、“撰写博客
   此视频”、“重新调整此视频的用途”或任何视频到多平台的内容请求。
   可以运行完整的管道或单个步骤。
+description_en: >-
+  Complete content pipeline: YouTube URL → transcript → blog post → Substack draft → X/Twitter thread → vertical video clips via HeyGen AI avatar. Input one URL, output the entire content suite. Use when asked: "turn this video into content", "create a content suite from this YouTube video", "write a blog from this video", "repurpose this video", or any video-to-multiplatform content request. Can run the full pipeline or individual steps.
+description_ar: >-
+  خط أنابيب محتوى كامل: URL YouTube → نص مفرغ → مقال مدونة → مسودة Substack → سلسلة X/Twitter → مقطع فيديو عمودي عبر صورة رمزية HeyGen AI. أدخل URL واحدًا، واحصل على مجموعة المحتوى كاملة. يُستخدم عند الطلب: "حوّل هذا الفيديو إلى محتوى"، "أنشئ مجموعة محتوى من فيديو YouTube هذا"، "اكتب مدونة عن هذا الفيديو"، "أعد توظيف هذا الفيديو" أو أي طلب محتوى من فيديو إلى منصات متعددة. يمكن تشغيل الخط الكامل أو خطوة واحدة.
+description_ms: >-
+  Saluran kandungan penuh: YouTube URL → transkrip → catatan blog → draf Substack → urutan X/Twitter → klip video menegak melalui avatar AI HeyGen. Masukkan satu URL, keluarkan keseluruhan suite kandungan. Gunakan apabila diminta: "tukar video ini kepada kandungan", "cipta suite kandungan daripada video YouTube ini", "tulis blog video ini", "ubah guna video ini" atau sebarang permintaan kandungan video-ke-pelbagai-platform. Boleh jalankan saluran penuh atau langkah tunggal.
+description_vi: "Quy trình nội dung hoàn chỉnh: YouTube URL → bản ghi → bài blog → bản nháp Substack → chuỗi X/Twitter → cắt video dọc bằng avatar AI HeyGen. Nhập một URL, xuất toàn bộ bộ nội dung. Dùng khi được yêu cầu: “Chuyển video này thành nội dung”, “Tạo bộ nội dung từ video YouTube này”, “Viết blog từ video này”, “Tái sử dụng video này” hoặc bất kỳ yêu cầu nội dung đa nền tảng từ video nào. Có thể chạy toàn bộ quy trình hoặc từng bước riêng lẻ."
 
 ---
 

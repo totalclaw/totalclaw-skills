@@ -1,6 +1,10 @@
 ---
 name: plvr-event-discovery
 description: 使用公共网络流程按日期、城市、类型和预算发现并比较 plvr.io 上的现场活动。提供简洁的建议、可见的定价/可用性信号和规划详细信息。该技能不执行结帐或付款。
+description_en: "Discover and compare live events on plvr.io by date, city, type and budget using the public web process. Provide concise recommendations, visible pricing/availability signals, and planning details. The Skill does not perform checkout or payment."
+description_ar: "اكتشف وقارن الأحداث المباشرة على plvr.io حسب التاريخ والمدينة والنوع والميزانية باستخدام عملية الويب العامة. تقديم توصيات موجزة وإشارات التسعير/التوفر المرئية وتفاصيل التخطيط. لا يقوم مهارة بإجراء الدفع أو الدفع."
+description_ms: "Gunakan aliran web awam untuk menemui dan membandingkan acara langsung di plvr.io mengikut tarikh, bandar, jenis dan bajet. Berikan cadangan ringkas, isyarat harga/ketersediaan yang jelas dan butiran perancangan. Kemahiran ini tidak melakukan pembayaran atau pembayaran."
+description_vi: "Sử dụng quy trình mạng công khai để khám phá và so sánh các sự kiện trực tiếp trên plvr.io theo ngày, thành phố, loại và ngân sách. Cung cấp gợi ý ngắn gọn, tín hiệu giá/khả dụng rõ ràng và chi tiết lập kế hoạch. Kỹ năng này không thực hiện thanh toán hoặc checkout."
 
 ---
 

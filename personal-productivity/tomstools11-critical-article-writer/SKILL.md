@@ -1,6 +1,10 @@
 ---
 name: critical-article-writer
 description: 生成文章草稿、大纲和社论内容，将独特的分析、怀疑的声音与尖锐的批判性评论、对话语气和战略幽默相匹配。
+description_en: "Generate article drafts, synopses, and editorial content that match unique analysis and a skeptical voice with sharp critical commentary, Chat tone, and strategic humor."
+description_ar: "قم بإنشاء مسودات مقالات وملخصات ومحتوى تحريري يتوافق مع التحليل الفريد والصوت المتشكك مع التعليقات النقدية الحادة ونبرة المحادثة والفكاهة الإستراتيجية."
+description_ms: "Jana draf artikel, rangka dan kandungan editorial, padankan analisis unik, suara keraguan dengan ulasan kritikal tajam, nada Sembang dan humor strategik."
+description_vi: "Tạo bản nháp bài viết, dàn ý và nội dung xã luận, kết hợp phân tích độc đáo, tiếng nói hoài nghi với bình luận phê phán sắc bén, giọng điệu Trò chuyện và sự hài hước chiến lược."
 license: MIT
 ---
 

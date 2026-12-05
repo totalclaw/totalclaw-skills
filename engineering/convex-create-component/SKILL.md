@@ -3,6 +3,10 @@ name: convex-create-component
 description: 使用独立的表和面向应用程序的 API 构建可重用的 Convex 组件。
   Use for new components, reusable backend modules, integrations, or component
   boundary work.
+description_en: "Build reusable Convex components using standalone tables and application-oriented API."
+description_ar: "أنشئ مكونات محدبة قابلة لإعادة الاستخدام باستخدام جداول مستقلة وAPI موجهة نحو التطبيقات."
+description_ms: "Bina komponen Convex boleh guna semula menggunakan jadual bebas dan API berorientasikan aplikasi."
+description_vi: "Xây dựng các thành phần Convex có thể tái sử dụng với bảng độc lập và API hướng ứng dụng."
 ---
 
 # Convex Create Component

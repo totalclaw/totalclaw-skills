@@ -1,6 +1,10 @@
 ---
 name: wake-state
 description: 在崩溃、上下文死亡和重新启动时保持代理状态。当您需要保存当前上下文、崩溃后恢复、跨会话维护内存文件或实现崩溃恢复时使用。对于必须承受上下文窗口限制的自主代理来说至关重要。
+description_en: "Maintain agent state across crashes, context death, and restarts. Use when you need to save the current context, recover after a crash, maintain memory files across Session, or implement crash recovery. Crucial for autonomous agents that must endure context window constraints."
+description_ar: "الحفاظ على حالة الوكيل عبر الأعطال وموت السياق وعمليات إعادة التشغيل. استخدمه عندما تحتاج إلى حفظ السياق الحالي، أو الاسترداد بعد العطل، أو الاحتفاظ بملفات الذاكرة عبر جلسة، أو تنفيذ استرداد العطل. ضروري للوكلاء المستقلين الذين يجب أن يتحملوا قيود نافذة السياق."
+description_ms: "Kekalkan keadaan ejen semasa ranap, kematian konteks dan permulaan semula. Gunakan apabila anda perlu menyimpan konteks semasa, memulihkan selepas ranap, mengekalkan fail memori merentas Sesi atau melaksanakan pemulihan ranap. Penting untuk ejen autonomi yang mesti menahan had tetingkap konteks."
+description_vi: "Duy trì trạng thái agent khi gặp sự cố, ngữ cảnh bị mất và khi khởi động lại. Dùng khi bạn cần lưu ngữ cảnh hiện tại, khôi phục sau sự cố, duy trì tệp bộ nhớ qua các Phiên hoặc triển khai khôi phục sau sự cố. Rất quan trọng với các agent tự chủ phải chịu được giới hạn cửa sổ ngữ cảnh."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🧠", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

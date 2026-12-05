@@ -2,6 +2,10 @@
 name: interesting-finding
 description: |
   处理在 #interesting-finding Discord 频道中共享的链接和内容。在以下情况下使用：(1) 在 #interesting-finding 中共享 URL 或文章，(2) 有人要求记录或分析 #interesting-finding 中的内容，(3) 执行心跳检查并且 #interesting-finding 有新的未读内容。工作流程：获取 URL → 分析 → 创建 Discord 线程 → 将摘要发布到线程 → 将摘要笔记保存到知识库（内存/kb/）。
+description_en: "Process links and content shared in the #interesting-finding Discord channel. Use when: (1) a URL or article is shared in #interesting-finding, (2) someone asks to record or analyze content in #interesting-finding, (3) running a heartbeat check and #interesting-finding has new unread content. Workflow: fetch URL → analyze → create Discord thread → post summary to thread → save summary notes to knowledge base (memory/kb/)."
+description_ar: "معالجة الروابط والمحتوى المشارك في قناة #interesting-finding Discord. يُستخدم في الحالات التالية: (1) مشاركة URL أو مقال في #interesting-finding، (2) طلب شخص تسجيل أو تحليل محتوى #interesting-finding، (3) تنفيذ فحص نبض القلب ووجود محتوى جديد غير مقروء في #interesting-finding. سير العمل: جلب URL → تحليل → إنشاء سلسلة Discord → نشر الملخص في السلسلة → حفظ ملاحظات الملخص في قاعدة المعرفة (memory/kb/)."
+description_ms: "Proses pautan dan kandungan yang dikongsi dalam saluran #interesting-finding Discord. Digunakan apabila: (1) URL atau artikel dikongsi dalam #interesting-finding, (2) seseorang meminta kandungan #interesting-finding direkod atau dianalisis, (3) menjalankan semakan denyutan dan #interesting-finding mempunyai kandungan baharu yang belum dibaca. Aliran: dapatkan URL → analisis → cipta benang Discord → siarkan ringkasan ke benang → simpan nota ringkasan ke pangkalan pengetahuan (memori/kb/)."
+description_vi: "Xử lý liên kết và nội dung được chia sẻ trong kênh #interesting-finding Discord. Dùng khi: (1) chia sẻ URL hoặc bài viết trong #interesting-finding, (2) ai đó yêu cầu ghi lại hoặc phân tích nội dung trong #interesting-finding, (3) thực hiện kiểm tra nhịp tim và #interesting-finding có nội dung mới chưa đọc. Quy trình: lấy URL → phân tích → tạo luồng Discord → đăng tóm tắt vào luồng → lưu ghi chú tóm tắt vào cơ sở tri thức (memory/kb/)."
 
 ---
 

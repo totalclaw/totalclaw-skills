@@ -2,6 +2,10 @@
 name: ghl-open-account
 description: |
   指导代理开设 GoHighLevel (GHL) 开发者帐户、创建市场应用程序以及通过 OAuth 连接。当用户或代理需要注册 GHL、创建 GHL 应用程序、获取 API 凭据或将clawdbot/moltbot/openclaw 连接到 GoHighLevel 时使用。
+description_en: "Guide the agent to open a GoHighLevel (GHL) developer account, create a marketplace app, and connect via OAuth. Use when the user or agent needs to sign up for GHL, create a GHL app, obtain API credentials, or connect clawdbot/moltbot/openclaw to GoHighLevel."
+description_ar: "وجّه الوكيل لفتح حساب مطوّر GoHighLevel (GHL)، وإنشاء تطبيق سوق، والاتصال عبر OAuth. يُستخدم عندما يحتاج المستخدم أو الوكيل إلى التسجيل في GHL، أو إنشاء تطبيق GHL، أو الحصول على بيانات اعتماد API، أو ربط clawdbot/moltbot/openclaw بـ GoHighLevel."
+description_ms: "Bimbing ejen membuka akaun pembangun GoHighLevel (GHL), cipta aplikasi pasaran dan sambung melalui OAuth. Gunakan apabila pengguna atau ejen perlu mendaftar GHL, cipta aplikasi GHL, dapatkan kelayakan API atau sambungkan clawdbot/moltbot/openclaw ke GoHighLevel."
+description_vi: "Hướng dẫn tác nhân mở tài khoản nhà phát triển GoHighLevel (GHL), tạo ứng dụng marketplace và kết nối qua OAuth. Dùng khi người dùng hoặc tác nhân cần đăng ký GHL, tạo ứng dụng GHL, lấy thông tin xác thực API hoặc kết nối clawdbot/moltbot/openclaw với GoHighLevel."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: calibre-metadata-apply
 description: 在运行的内容服务器上编辑 Calibre 元数据的主要技能。将此用于基于 ID 的标题/作者/系列/series_index/tags/publisher/pubdate/languages 更新并在确认后受控应用。
+description_en: "Primary Skill for editing Caliber metadata on a running content server. Use this for ID-based title/author/series/series_index/tags/publisher/pubdate/languages ​​updates and controlled application after confirmation."
+description_ar: "المهارة الأساسية لتحرير بيانات تعريف Calibre على خادم محتوى قيد التشغيل. استخدم هذا لتحديثات العنوان/المؤلف/السلسلة/series_index/tags/publisher/pubdate/languages ​​المستندة إلى المعرف والتطبيق الذي يتم التحكم فيه بعد التأكيد."
+description_ms: "Utama Kemahiran untuk mengedit metadata Calibre pada pelayan kandungan yang sedang berjalan. Gunakan ini untuk kemas kini tajuk/pengarang/siri/series_index/tags/penerbit/pubdate/bahasa berdasarkan ID dan aplikasi terkawal selepas pengesahan."
+description_vi: "Chỉnh sửa siêu dữ liệu Calibre trên máy chủ nội dung đang chạy chính Kỹ năng. Dùng tính năng này để cập nhật tiêu đề/tác giả/sê-ri/series_index/tags/nhà xuất bản/pubdate/ngôn ngữ dựa trên ID và áp dụng có kiểm soát sau khi xác nhận."
 metadata: {"openclaw":{"requires":{"bins":["node","calibredb"],"env":["CALIBRE_PASSWORD"]},"optionalBins":["pdffonts"],"optionalEnv":["CALIBRE_USERNAME"],"primaryEnv":"CALIBRE_PASSWORD","dependsOnSkills":["subagent-spawn-command-builder"],"localWrites":["skills/calibre-metadata-apply/state/runs.json","~/.config/calibre-metadata-apply/auth.json","~/.config/calibre-metadata-apply/config.json"],"modifiesRemoteData":["calibre:metadata"]}}
 ---
 

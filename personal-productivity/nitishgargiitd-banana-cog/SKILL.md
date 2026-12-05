@@ -2,6 +2,10 @@
 name: banana-cog
 description: |
   香蕉齿轮 × CellCog。通过 CellCog 的推理和编排层在 Nano Banana 上执行复杂的多图像作业。一次提示即可显示 10-20 个连贯图像、跨场景的字符一致性以及生产级构图 - 任何 OpenClaw 代理都可以访问。 Nano Banana AI、Nano Banana Pro、Gemini 图像生成。
+description_en: "Banana Gear × CellCog. Executes complex multi-image jobs on Nano Banana through CellCog's reasoning and orchestration layer. Displays 10-20 coherent images in a single prompt, character consistency across scenes, and production-grade composition — accessible to any OpenClaw agent. Nano Banana AI, Nano Banana Pro, Gemini image generation."
+description_ar: "Banana Gear × CellCog. ينفذ مهام متعددة الصور المعقدة على Nano Banana عبر طبقة الاستدلال والتنسيق في CellCog. يعرض 10-20 صورة متسقة من مطالبة واحدة، واتساق الشخصيات عبر المشاهد، وتكوينًا بمستوى الإنتاج - يمكن لأي وكيل OpenClaw الوصول إليه. Nano Banana AI، Nano Banana Pro، توليد صور Gemini."
+description_ms: "Gear pisang × CellCog. Laksanakan kerja berbilang imej yang kompleks pada Nano Banana melalui lapisan penaakulan dan orkestrasi CellCog. Satu gesaan boleh memaparkan 10-20 imej koheren, konsistensi watak merentas senario dan komposisi gred pengeluaran - boleh diakses oleh mana-mana ejen OpenClaw. Penjanaan imej Nano Banana AI, Nano Banana Pro, Gemini."
+description_vi: "Bánh răng chuối × CellCog. Thực thi các tác vụ đa hình ảnh phức tạp trên Nano Banana thông qua lớp suy luận và điều phối của CellCog. Một lần nhắc hiển thị 10-20 hình ảnh liền mạch, tính nhất quán nhân vật xuyên bối cảnh và bố cục cấp sản xuất - bất kỳ OpenClaw tác nhân nào cũng có thể truy cập. Nano Banana AI, Nano Banana Pro, tạo hình ảnh Gemini."
 metadata:
   openclaw:
     emoji: "🍌"

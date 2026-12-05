@@ -1,6 +1,10 @@
 ---
 name: cloudmonkey
 description: 使用 cloudmonkey (cmk) CLI 管理 Apache CloudStack 基础设施 — 列出/启动/停止/销毁虚拟机、管理网络、卷、快照以及运行任何 CloudStack API 命令。
+description_en: "Manage Apache CloudStack infrastructure using cloudmonkey (cmk) CLI — list/start/stop/destroy virtual machines, manage networks, volumes, snapshots, and run any CloudStack API command."
+description_ar: "إدارة البنية الأساسية لـ Apache CloudStack باستخدام cloudmonkey (cmk) CLI - قائمة/بدء/إيقاف/تدمير الأجهزة الافتراضية وإدارة الشبكات ووحدات التخزين واللقطات وتشغيل أي أمر CloudStack API."
+description_ms: "Gunakan cloudmonkey (cmk) CLI untuk mengurus infrastruktur Apache CloudStack — senaraikan/mulakan/hentikan/musnahkan VM, urus rangkaian, volum, syot kilat dan jalankan mana-mana arahan API CloudStack."
+description_vi: "Sử dụng cloudmonkey (cmk) CLI để quản lý hạ tầng Apache CloudStack — liệt kê/khởi động/dừng/hủy máy ảo, quản lý mạng, ổ đĩa, ảnh chụp nhanh và chạy bất kỳ lệnh API CloudStack nào."
 metadata: {"openclaw": {"requires": {"bins": ["cmk"]}, "emoji": "☁️🐵"}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: python-to-go-converter
 description: 自动将 Python 代码转换为针对性能关键型应用程序优化的 Go 代码。
+description_en: "Automatically convert Python code into Go code optimized for performance-critical applications."
+description_ar: "قم بتحويل كود Python تلقائيًا إلى كود Go المُحسّن للتطبيقات ذات الأداء الحيوي."
+description_ms: "Tukar kod Python secara automatik kepada kod Go yang dioptimumkan untuk aplikasi kritikal prestasi."
+description_vi: "Tự động chuyển đổi mã Python thành mã Go được tối ưu cho ứng dụng quan trọng về hiệu năng."
 
 ---
 

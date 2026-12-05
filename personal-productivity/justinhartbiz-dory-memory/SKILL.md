@@ -2,6 +2,14 @@
 name: dory-memory
 description: |
   基于文件的记忆系统，适用于在会话之间忘记的人工智能代理。实现“Dory-Proof”模式，以确保上下文重置之间的连续性。在设置代理内存、构建工作区结构、实施任务跟踪或防止上下文丢失错误时使用。在“记忆系统”、“会话之间记住”、“多莉模式”、“代理连续性”或“工作空间设置”上触发。
+description_en: >-
+  File-based memory system for AI agents that forget between sessions. Implements the "Dory-Proof" pattern to ensure continuity across context resets. Use when setting up agent memory, building workspace structure, implementing task tracking, or preventing context loss errors. Triggers on "memory system", "remember between sessions", "Dory mode", "agent continuity", or "workspace setup".
+description_ar: >-
+  نظام ذاكرة قائم على الملفات لوكلاء الذكاء الاصطناعي الذين ينسون بين الجلسات. يطبّق نمط "Dory-Proof" لضمان الاستمرارية بين عمليات إعادة تعيين السياق. يُستخدم عند إعداد ذاكرة الوكيل، أو بناء هيكل مساحة العمل، أو تنفيذ تتبع المهام، أو منع أخطاء فقدان السياق. يُفعّل عند "نظام الذاكرة" أو "التذكر بين الجلسات" أو "نمط دوري" أو "استمرارية الوكيل" أو "إعداد مساحة العمل".
+description_ms: >-
+  Sistem Memori berasaskan fail, sesuai untuk ejen AI yang terlupa antara Sesi. Laksanakan mod "Dory-Proof" untuk memastikan kesinambungan antara set semula konteks. Gunakan semasa Tetapan memori ejen, membina struktur Ruang Kerja, melaksanakan penjejakan tugas atau mencegah ralat kehilangan konteks. Dicetuskan pada "sistem Memori", "ingat antara Sesi", "mod Dory", "kesinambungan ejen" atau "Tetapan ruang kerja".
+description_vi: >-
+  Hệ thống Bộ nhớ dựa trên tệp, dành cho tác nhân AI bị quên giữa các Phiên. Triển khai chế độ "Dory-Proof" để đảm bảo tính liên tục giữa các lần đặt lại ngữ cảnh. Dùng khi lưu bộ nhớ tác nhân Cài đặt, xây dựng cấu trúc Không gian làm việc, triển khai theo dõi nhiệm vụ hoặc ngăn lỗi mất ngữ cảnh. Kích hoạt trên "hệ thống Bộ nhớ", "ghi nhớ giữa các Phiên", "chế độ Dory", "tính liên tục của tác nhân" hoặc "Cài đặt không gian làm việc".
 
 ---
 

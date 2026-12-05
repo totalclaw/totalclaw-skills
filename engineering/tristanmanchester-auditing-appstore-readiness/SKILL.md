@@ -1,6 +1,10 @@
 ---
 name: auditing-appstore-readiness
 description: 审核 iOS 应用程序存储库（Swift/Xcode 或 React Native/Expo）的 App Store 合规性和发布准备情况；输出通过/警告/失败报告并发布清单。
+description_en: "Audit iOS app repositories (Swift/Xcode or React Native/Expo) for App Store compliance and release readiness; output pass/warning/fail reports and release manifests."
+description_ar: "تدقيق مستودعات تطبيقات iOS (Swift/Xcode أو React Native/Expo) للتأكد من امتثال App Store وجاهزية الإصدار؛ تقارير النجاح/التحذير/الفشل وبيانات الإصدار."
+description_ms: "Semak pematuhan App Store dan kesediaan pelancaran repositori aplikasi iOS (Swift/Xcode atau React Native/Expo); keluarkan laporan lulus/amaran/gagal dan senarai semak pelancaran."
+description_vi: "Xét duyệt mức tuân thủ App Store và mức sẵn sàng phát hành của kho ứng dụng iOS (Swift/Xcode hoặc React Native/Expo); xuất báo cáo đạt/cảnh báo/lỗi và danh sách phát hành."
 metadata: {"openclaw":{"emoji":"🧾","requires":{"bins":["git"]}}}
 ---
 

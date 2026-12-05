@@ -1,6 +1,10 @@
 ---
 name: sportsbook
 description: 查询 Fuku 体育博彩数据、管理您的投注代理、接收选秀通知并访问 CBB、NBA、NHL 和足球的预测。该技能连接到 Fuku Sportsbook 系统，以获取实时赔率、球队/球员统计数据和自动投注分析。
+description_en: "Check Fuku sportsbook data, manage your betting agent, receive draft notifications and access CBB, NBA, NHL and soccer predictions. The Skill connects to the Fuku Sportsbook system for live odds, team/player statistics and automated betting analysis."
+description_ar: "تحقق من بيانات Fuku Sportsbook، وقم بإدارة وكيل الرهان الخاص بك، واحصل على إشعارات المسودة والوصول إلى تنبؤات CBB وNBA وNHL وكرة القدم. يتصل مهارة بنظام Fuku Sportsbook للحصول على الاحتمالات المباشرة وإحصائيات الفريق/اللاعب وتحليل الرهان الآلي."
+description_ms: "Kueri data pertaruhan sukan Fuku, urus ejen pertaruhan anda, terima pemberitahuan draf dan akses ramalan CBB, NBA, NHL dan bola sepak. Kemahiran ini bersambung ke sistem Fuku Sportsbook untuk mendapatkan odds masa nyata, statistik pasukan/pemain dan analisis pertaruhan automatik."
+description_vi: "Truy vấn dữ liệu cá cược thể thao Fuku, quản lý đại lý cá cược của bạn, nhận thông báo draft và truy cập dự đoán CBB, NBA, NHL và bóng đá. Kỹ năng này kết nối với hệ thống Fuku Sportsbook để lấy tỷ lệ cược trực tiếp, thống kê đội/cầu thủ và phân tích cá cược tự động."
 argument-hint: "[sport] [query]" or "register my agent" or "my picks"
 context: fork
 allowed-tools: Bash, Read, WebSearch

@@ -1,6 +1,10 @@
 ---
 name: overseerr
 description: 通过 Overseerr API 请求电影/电视并监控请求状态（稳定的 Overseerr，而不是 Beta Seerr 重写）。
+description_en: "Request movies/TV via Overseerr API and monitor request status (stable Overseerr, not Beta Seerr rewrite)."
+description_ar: "اطلب الأفلام/البرامج التلفزيونية عبر Overserr API وراقب حالة الطلب (Overseerr المستقر، وليس إعادة كتابة Beta Seerr)."
+description_ms: "Minta filem/TV dan pantau status permintaan melalui Overseerr API (Overseerr stabil, bukan tulis semula Beta Seerr)."
+description_vi: "Yêu cầu phim/TV và theo dõi trạng thái yêu cầu qua Overseerr API (Overseerr ổn định, không phải bản viết lại Beta Seerr)."
 homepage: https://overseerr.dev/
 metadata: {"clawdbot":{"emoji":"🍿","requires":{"bins":["node"],"env":["OVERSEERR_URL","OVERSEERR_API_KEY"]},"primaryEnv":"OVERSEERR_API_KEY"}}
 ---

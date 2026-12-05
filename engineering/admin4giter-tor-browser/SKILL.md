@@ -1,6 +1,10 @@
 ---
 name: tor-browser
 description: 无头浏览器自动化，具有 Tor SOCKS5 代理支持，用于访问 .onion 站点和匿名浏览。在浏览暗网资源、抓取 Tor 隐藏服务、在暗网论坛上进行安全研究或需要匿名时使用。支持通过Tor网络进行导航、元素交互、截图、数据提取。
+description_en: "Headless browser automation with Tor SOCKS5 proxy support for accessing .onion sites and browsing anonymously. Use when browsing dark web resources, scraping Tor hidden services, conducting security research on dark web forums, or when you need anonymity. Supports navigation, element interaction, screenshots, and data extraction through the Tor network."
+description_ar: "أتمتة المتصفح بدون رأس مع دعم وكيل Tor SOCKS5 للوصول إلى مواقع .onion والتصفح بشكل مجهول. استخدمه عند تصفح موارد الويب المظلم، أو إلغاء خدمات Tor المخفية، أو إجراء بحث أمني في منتديات الويب المظلم، أو عندما تحتاج إلى عدم الكشف عن هويتك. يدعم التنقل وتفاعل العناصر ولقطات الشاشة واستخراج البيانات من خلال شبكة Tor."
+description_ms: "Automasi pelayar tanpa kepala dengan sokongan proksi Tor SOCKS5, untuk akses ke laman .onion dan pelayaran tanpa nama. Gunakan semasa melayari sumber dark web, mengikis perkhidmatan tersembunyi Tor, menjalankan penyelidikan keselamatan di forum dark web, atau apabila tanpa nama diperlukan. Menyokong navigasi, interaksi elemen, tangkapan skrin dan pengekstrakan data melalui rangkaian Tor."
+description_vi: "Tự động hóa trình duyệt không giao diện, hỗ trợ proxy Tor SOCKS5 để truy cập trang .onion và duyệt ẩn danh. Dùng khi duyệt tài nguyên dark web, thu thập dịch vụ ẩn Tor, nghiên cứu bảo mật trên diễn đàn dark web hoặc cần ẩn danh. Hỗ trợ điều hướng, tương tác phần tử, chụp màn hình, trích xuất dữ liệu qua mạng Tor."
 metadata:
   openclaw:
     emoji: onion

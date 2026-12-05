@@ -1,6 +1,10 @@
 ---
 name: llmcouncil-router
 description: 使用法学硕士委员会的同行评审委员会排名，将任何提示发送给表现最佳的法学硕士
+description_en: "Send any tips to the top-performing LLMs using the LLM Committee's peer review committee rankings"
+description_ar: "قم بإرسال أية نصائح إلى الحاصلين على ماجستير إدارة الأعمال (LLM) ذوي الأداء العالي باستخدام تصنيفات لجنة مراجعة النظراء التابعة للجنة LLM"
+description_ms: "Hantar sebarang gesaan kepada LLM berprestasi terbaik menggunakan kedudukan jawatankuasa semakan rakan sebaya jawatankuasa LLM"
+description_vi: "Gửi bất kỳ lời nhắc nào đến các LLM hoạt động tốt nhất bằng cách sử dụng xếp hạng hội đồng đánh giá ngang hàng của hội đồng LLM"
 homepage: https://llmcouncil.ai
 user-invocable: true
 metadata: {"openclaw":{"requires":{"env":["LLMCOUNCIL_API_KEY"]},"emoji":"🧠"}}

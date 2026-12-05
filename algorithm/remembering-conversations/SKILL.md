@@ -1,6 +1,14 @@
 ---
 name: remembering-conversations
 description: 当用户在探索代码后询问“我应该如何...”或“最好的方法是什么...”时，或者当您尝试解决某些问题但遇到困难时，或者不熟悉的工作流程时，或者当用户引用过去的工作时使用。搜索对话历史记录。
+description_en: >-
+  Use when users ask "How should I..." or "What is the best way to..." after exploring the code, or when you are trying to solve some problem and encounter difficulty, or when the process is unfamiliar, or when users refer to past work. Search Chat history.
+description_ar: >-
+  يُستخدم عندما يسأل المستخدمون "كيف يجب أن..." أو "ما هي أفضل طريقة لـ..." بعد استكشاف الكود، أو عندما تحاول حل بعض المشكلات وتواجه صعوبة، أو عندما تكون العملية غير مألوفة، أو عندما يشير المستخدمون إلى العمل السابق. بحث في سجل المحادثة.
+description_ms: >-
+  Gunakan apabila pengguna bertanya "bagaimana saya patut..." atau "apakah cara terbaik..." selepas meneroka kod, atau apabila anda cuba menyelesaikan sesuatu tetapi menghadapi kesukaran, atau apabila tidak biasa dengan aliran kerja Aliran Kerja, atau apabila pengguna merujuk kerja lampau. Cari sejarah Sembang.
+description_vi: >-
+  Sử dụng khi người dùng hỏi "Tôi nên làm thế nào..." hoặc "Cách tốt nhất là gì..." sau khi khám phá mã, hoặc khi bạn cố gắng giải quyết một vấn đề nào đó nhưng gặp khó khăn, hoặc khi gặp quy trình Quy trình không quen thuộc, hoặc khi người dùng tham chiếu đến công việc trước đây. Tìm kiếm lịch sử Trò chuyện.
 
 ---
 

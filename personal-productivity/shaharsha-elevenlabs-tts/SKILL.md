@@ -2,6 +2,10 @@
 name: elevenlabs-tts
 description: |
   ElevenLabs TTS - OpenClaw 的最佳 ElevenLabs 集成。具有情感音频标签的 ElevenLabs 文本转语音、适用于 WhatsApp 的 ElevenLabs 语音合成、ElevenLabs 多语言支持。使用 ElevenLabs API 生成逼真的 AI 声音。
+description_en: "ElevenLabs TTS - the best ElevenLabs integration for OpenClaw. ElevenLabs text-to-speech with emotional audio tags, ElevenLabs voice synthesis for WhatsApp, ElevenLabs multilingual support. Generate realistic AI voices with ElevenLabs API."
+description_ar: "ElevenLabs TTS - أفضل تكامل لـ ElevenLabs مع OpenClaw. تحويل النص إلى كلام من ElevenLabs مع وسوم صوتية عاطفية، وتركيب صوت ElevenLabs لـ WhatsApp، ودعم ElevenLabs متعدد اللغات. أنشئ أصواتًا واقعية بالذكاء الاصطناعي باستخدام ElevenLabs API."
+description_ms: "ElevenLabs TTS - integrasi ElevenLabs terbaik untuk OpenClaw. Teks ke pertuturan ElevenLabs dengan tag audio emosi, sintesis suara ElevenLabs untuk WhatsApp, sokongan berbilang bahasa ElevenLabs. Jana suara AI yang realistik menggunakan ElevenLabs API."
+description_vi: "ElevenLabs TTS - tích hợp ElevenLabs tốt nhất cho OpenClaw. Chuyển văn bản thành giọng nói ElevenLabs với thẻ âm thanh cảm xúc, tổng hợp giọng nói ElevenLabs cho WhatsApp, hỗ trợ đa ngôn ngữ ElevenLabs. Tạo giọng nói AI chân thực bằng ElevenLabs API."
 tags: [elevenlabs, tts, voice, text-to-speech, audio, speech, whatsapp, multilingual, ai-voice]
 metadata: {"clawdbot":{"emoji":"🎙️","requires":{"env":["ELEVENLABS_API_KEY"],"system":["ffmpeg"],"tools":["ffmpeg"]},"primaryEnv":"ELEVENLABS_API_KEY","source":"https://clawhub.com/skills/elevenlabs-tts","version":"2.3.0"}}
 allowed-tools: [exec, tts, message]

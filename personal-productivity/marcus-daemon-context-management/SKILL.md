@@ -9,6 +9,14 @@ description: |
   “什么正在吞噬我的上下文？”或“还剩多少跑道？”，(5) 压实后
   从检查点文件恢复工作状态。不适用于：一般内存/工作空间
   管理（使用内存管理器或工作区标准）。
+description_en: >-
+  Manage AI agent context window consumption, prevent compaction death spirals, and enforce sub-agent spawning policy. Use when: (1) the context is full and work quality may degrade, (2) deciding whether to spawn a sub-agent or stay in the main session, (3) preparing for compaction or a session switch, (4) the user asks "what's eating my context?" or "how much runway is left?", (5) restoring work state from a checkpoint file after compaction. Not for: general memory/workspace management (use the memory manager or workspace standard).
+description_ar: >-
+  إدارة استهلاك نافذة سياق وكيل الذكاء الاصطناعي، ومنع دوامة الموت بالضغط، وتنفيذ استراتيجية إنشاء الوكلاء الفرعيين. يُستخدم عندما: (1) يمتلئ السياق وقد تنخفض جودة العمل، (2) تقرر ما إذا كنت ستُنشئ وكيلاً فرعياً أم لا في الجلسة الرئيسية، (3) تستعد للضغط أو تبديل الجلسة، (4) يسأل المستخدم "ما الذي يستهلك سياقي؟" أو "كم بقي من المسار؟"، (5) استعادة حالة العمل من ملف نقطة تحقق بعد الضغط. لا يُستخدم لـ: إدارة الذاكرة/مساحة العمل العامة (استخدم مدير الذاكرة أو معايير مساحة العمل).
+description_ms: >-
+  Urus penggunaan tetingkap konteks agen AI, elakkan lingkaran kematian pemampatan, dan laksanakan strategi penjanaan subagen. Guna apabila: (1) konteks penuh dan kualiti kerja mungkin menurun, (2) memutuskan sama ada menjana subagen atau kekal pada Sesi utama, (3) bersedia untuk pemampatan atau pertukaran Sesi, (4) pengguna bertanya "apa yang memakan konteks saya?" atau "berapa banyak lagi ruang tinggal?", (5) selepas pemadatan pulihkan keadaan kerja daripada fail titik semak. Tidak sesuai untuk: pengurusan memori/ruang kerja umum (guna pengurus memori atau piawaian Ruang Kerja).
+description_vi: >-
+  Quản lý mức tiêu thụ cửa sổ ngữ cảnh của AI agent, ngăn vòng xoáy chết do nén, và thực thi chiến lược sinh sub-agent. Dùng khi: (1) ngữ cảnh đã đầy và chất lượng công việc có thể giảm, (2) quyết định có sinh sub-agent hay không hoặc trong Phiên chính, (3) chuẩn bị nén hoặc chuyển Phiên, (4) người dùng hỏi "cái gì đang ngốn ngữ cảnh của tôi?" hoặc "còn bao nhiêu đường băng?", (5) sau khi nén, khôi phục trạng thái công việc từ tệp checkpoint. Không áp dụng cho: quản lý bộ nhớ/không gian làm việc thông thường (dùng trình quản lý bộ nhớ hoặc tiêu chuẩn Không gian làm việc).
 
 ---
 

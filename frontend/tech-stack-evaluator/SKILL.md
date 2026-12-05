@@ -1,6 +1,10 @@
 ---
 name: "tech-stack-evaluator"
 description: 技术堆栈评估以及与 TCO 分析、安全评估和生态系统健康评分的比较。在比较框架、评估技术堆栈、计算总拥有成本、评估迁移路径或分析生态系统可行性时使用。
+description_en: "Technology stack assessment and comparison with TCO analysis, security assessment, and ecosystem health score. Use when comparing frameworks, evaluating technology stacks, calculating total cost of ownership, evaluating migration paths, or analyzing ecosystem viability."
+description_ar: "تقييم مجموعة التكنولوجيا ومقارنتها بتحليل التكلفة الإجمالية للملكية وتقييم الأمان ودرجة صحة النظام البيئي. يُستخدم عند مقارنة الأطر، أو تقييم مجموعات التكنولوجيا، أو حساب التكلفة الإجمالية للملكية، أو تقييم مسارات الترحيل، أو تحليل جدوى النظام البيئي."
+description_ms: "Penilaian tindanan teknologi serta perbandingan dengan analisis TCO, penilaian keselamatan dan skor kesihatan ekosistem. Gunakan semasa membandingkan rangka kerja, menilai tindanan teknologi, mengira jumlah kos pemilikan, menilai laluan migrasi atau menganalisis kebolehlaksanaan ekosistem."
+description_vi: "Đánh giá ngăn xếp công nghệ và so sánh với phân tích TCO, đánh giá bảo mật và điểm sức khỏe hệ sinh thái. Sử dụng khi so sánh khung, đánh giá ngăn xếp công nghệ, tính tổng chi phí sở hữu, đánh giá lộ trình di chuyển hoặc phân tích tính khả thi của hệ sinh thái."
 
 ---
 

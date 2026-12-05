@@ -1,6 +1,10 @@
 ---
 name: piv
 description: PIV 工作流程协调器 - 用于系统化多阶段软件开发的规划、实施、验证循环。在通过 PRP、自动验证循环或多代理编排逐步构建功能时使用。支持 PRD 创建、PRP 生成、代码库分析以及带验证的迭代执行。
+description_en: "PIV workflow coordinator - A planning, implementation, and verification cycle for systematic multi-phase software development. Use when building functionality incrementally through PRP, automated validation loops, or multi-agent orchestration. Supports PRD creation, PRP generation, code base analysis, and iterative execution with validation."
+description_ar: "PIV سير العمل منسق العمليات - دورة التخطيط والتنفيذ والتحقق لتطوير البرامج المنهجية متعددة المراحل. يُستخدم عند إنشاء الوظائف بشكل متزايد من خلال PRP، أو حلقات التحقق التلقائية، أو التنسيق متعدد الوكلاء. يدعم إنشاء PRD وتوليد PRP وتحليل قاعدة التعليمات البرمجية والتنفيذ التكراري مع التحقق من الصحة."
+description_ms: "Penyelaras proses PIV Aliran Kerja - untuk kitaran perancangan, pelaksanaan dan pengesahan pembangunan perisian berbilang peringkat yang sistematik. Digunakan semasa membina ciri secara berperingkat melalui PRP, kitaran pengesahan automatik atau orkestrasi berbilang ejen. Menyokong penciptaan PRD, penjanaan PRP, analisis pangkalan kod dan pelaksanaan berulang dengan pengesahan."
+description_vi: "Bộ điều phối quy trình PIV Quy trình - dùng cho vòng lập kế hoạch, triển khai, xác minh nhằm phát triển phần mềm đa giai đoạn có hệ thống. Dùng khi xây dựng tính năng từng bước qua PRP, vòng xác minh tự động hoặc điều phối đa tác nhân. Hỗ trợ tạo PRD, sinh PRP, phân tích mã nguồn và thực thi lặp có xác minh."
 user-invocable: true
 disable-model-invocation: true
 metadata: {"openclaw":{"emoji":"gear","homepage":"https://github.com/SmokeAlot420/ftw","requires":{"bins":["git"]},"os":["darwin","linux"]}}

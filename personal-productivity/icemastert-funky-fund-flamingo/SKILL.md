@@ -2,6 +2,10 @@
 name: funky-fund-flamingo
 version: "1.0.35"
 description: OpenClaw 的修复优先自我进化——审核日志、内存和技能；运行可测量的突变周期。得到报酬。发展。重复。多拉多拉比尔你们大家。
+description_en: "Fixes for OpenClaw prioritize self-evolution - audit logs, memory and Skill; run measurable mutation cycles. Get paid. develop. repeat. Dora Dora Bill y'all."
+description_ar: "إصلاحات OpenClaw تعطي الأولوية للتطور الذاتي - سجلات التدقيق والذاكرة ومهارة؛ تشغيل دورات طفرة قابلة للقياس. الحصول على أموال. يطور. يكرر. دورا دورا بيل لكم جميعا."
+description_ms: "Pembaikan-keutamaan evolusi kendiri untuk OpenClaw—log audit, memori dan Kemahiran; jalankan kitaran mutasi yang boleh diukur. Dapatkan bayaran. Berkembang. Ulang. Doradora Bill kamu semua."
+description_vi: "Sửa lỗi ưu tiên tự tiến hóa cho OpenClaw — nhật ký kiểm toán, bộ nhớ và Kỹ năng; chạy các chu kỳ đột biến có thể đo lường. Được trả tiền. Phát triển. Lặp lại. Doradora Bill tất cả các bạn."
 homepage: https://clawhub.ai
 metadata:
   short-description: Get paid. Evolve. Repeat.

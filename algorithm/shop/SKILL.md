@@ -1,6 +1,10 @@
 ---
 name: shop
 description: 爪子去购物。给你的爪子一张信用卡。代理和 OpenClaw 机器人的财务管理。
+description_en: "Paws go shopping. Give your paws a credit card. Financial management of agents and OpenClaw robots."
+description_ar: "الكفوف تذهب للتسوق. أعط كفوفك بطاقة ائتمان. الإدارة المالية للوكلاء وروبوتات OpenClaw."
+description_ms: "Cakar pergi membeli-belah. Beri kad kredit kepada cakar anda. Pengurusan kewangan untuk ejen dan robot OpenClaw."
+description_vi: "Móng vuốt đi mua sắm. Cho móng vuốt của bạn một thẻ tín dụng. Quản lý tài chính của tác nhân và robot OpenClaw."
 metadata:
   openclaw:
     requires:

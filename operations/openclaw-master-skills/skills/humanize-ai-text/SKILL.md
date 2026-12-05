@@ -1,6 +1,12 @@
 ---
 name: humanize-ai-text
 description: Humanize AI-generated text to bypass detection. This humanizer rewrites ChatGPT, Claude, and GPT content to sound natural and pass AI detectors like GPTZero, Turnitin, and Originality.ai. Based on Wikipedia's comprehensive "Signs of AI Writing" guide. Makes robotic AI writing undetectable and human-like.
+description_zh: "将 AI 生成的文本人性化以绕过检测。此人性化工具可重写 ChatGPT、Claude 和 GPT 内容，使其听起来自然，并通过 GPTZero、Turnitin 和 Originality.ai 等 AI 检测器。基于维基百科全面的“AI 写作迹象”指南。让机械的 AI 写作无法被检测且更像人类。"
+description_ar: >-
+  إضفاء الطابع البشري على النصوص المولدة بالذكاء الاصطناعي لتجاوز الكشف. يعيد هذا الأداة صياغة محتوى ChatGPT وClaude وGPT ليبدو طبيعيًا ويجتاز كواشف الذكاء الاصطناعي مثل GPTZero وTurnitin وOriginality.ai. مستند إلى دليل ويكيبيديا الشامل "علامات الكتابة بالذكاء الاصطناعي". يجعل الكتابة الآلية للذكاء الاصطناعي غير قابلة للكشف وشبيهة بالبشر.
+description_ms: >-
+  Manusiakan teks janaan AI untuk memintas pengesanan. Penghumanis ini menulis semula kandungan ChatGPT, Claude, dan GPT agar kedengaran semula jadi dan lulus pengesan AI seperti GPTZero, Turnitin, dan Originality.ai. Berdasarkan panduan menyeluruh Wikipedia "Signs of AI Writing". Menjadikan tulisan AI robotik tidak dapat dikesan dan menyerupai manusia.
+description_vi: "Nhân bản hóa văn bản do AI tạo để vượt qua phát hiện. Công cụ nhân bản này viết lại nội dung ChatGPT, Claude và GPT để nghe tự nhiên và vượt qua các bộ phát hiện AI như GPTZero, Turnitin và Originality.ai. Dựa trên hướng dẫn toàn diện 'Signs of AI Writing' của Wikipedia. Làm cho văn bản AI máy móc không thể bị phát hiện và giống con người."
 allowed-tools:
   - Read
   - Write

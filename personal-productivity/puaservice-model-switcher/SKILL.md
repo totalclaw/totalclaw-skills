@@ -1,6 +1,10 @@
 ---
 name: model-switcher
 description: 根据任务复杂性自动在快速（俳句）和强大（十四行诗）模型之间切换。当检测到分析、重构、架构设计、优化等复杂任务时，或者当用户明确提及模型切换需求时触发。
+description_en: "Automatically switch between fast (haiku) and powerful (sonnet) models based on task complexity. Triggered when complex tasks such as analysis, reconstruction, architecture design, optimization, etc. are detected, or when the user explicitly mentions the need for model switching."
+description_ar: "قم بالتبديل تلقائيًا بين النماذج السريعة (هايكو) والقوية (السوناتة) بناءً على مدى تعقيد المهمة. يتم تشغيله عند اكتشاف مهام معقدة مثل التحليل وإعادة الإعمار وتصميم البنية والتحسين وما إلى ذلك، أو عندما يذكر المستخدم صراحةً الحاجة إلى تبديل النموذج."
+description_ms: "Tukar secara automatik antara model pantas (haiku) dan berkuasa (soneta) berdasarkan kerumitan tugas. Dicetuskan apabila tugas kompleks seperti analisis, pemfaktoran semula, reka bentuk seni bina atau pengoptimuman dikesan, atau apabila pengguna menyebut secara jelas keperluan pertukaran model."
+description_vi: "Tự động chuyển đổi giữa mô hình nhanh (haiku) và mạnh mẽ (sonnet) dựa trên độ phức tạp của tác vụ. Kích hoạt khi phát hiện tác vụ phức tạp như phân tích, tái cấu trúc, thiết kế kiến trúc, tối ưu hóa, hoặc khi người dùng đề cập rõ ràng nhu cầu chuyển đổi mô hình."
 
 ---
 

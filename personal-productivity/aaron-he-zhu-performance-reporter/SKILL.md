@@ -3,6 +3,14 @@ name: performance-reporter
 version: "3.0.0"
 description: |
   当用户要求“生成 SEO 报告”、“绩效报告”、“流量报告”、“SEO 仪表板”、“向利益相关者报告”、“向我显示数字”、“每月 SEO 报告”或“向我的老板展示 SEO 结果”时，应该使用此技能。生成综合的 SEO 和 GEO 绩效报告，结合排名、流量、反向链接和 AI 可见性指标。为利益相关者报告创建执行摘要和详细分析。有关详细的排名跟踪，请参阅排名跟踪器。对于特定于链接的分析，请参阅反向链接分析器。
+description_en: >-
+  Use this skill when the user asks to "generate an SEO report," "performance report," "traffic report," "SEO dashboard," "report to stakeholders," "show me the numbers," "monthly SEO report," or "present SEO results to my boss." Generate comprehensive SEO and GEO performance reports combining rankings, traffic, backlinks, and AI visibility metrics. Create executive summaries and detailed analyses for stakeholder reporting. For detailed rank tracking, see rank-tracker. For link-specific analysis, see backlink-analyzer.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "إنشاء تقرير SEO" أو "تقرير الأداء" أو "تقرير حركة المرور" أو "لوحة معلومات SEO" أو "التقرير لأصحاب المصلحة" أو "أرني الأرقام" أو "تقرير SEO الشهري" أو "عرض نتائج SEO لمديري". إنشاء تقارير أداء SEO وGEO شاملة تجمع الترتيب وحركة المرور والروابط الخلفية ومقاييس ظهور الذكاء الاصطناعي. إنشاء ملخصات تنفيذية وتحليلات مفصلة لتقارير أصحاب المصلحة. لتتبع الترتيب المفصل، راجع متتبع الترتيب. للتحليل الخاص بالروابط، راجع محلل الروابط الخلفية.
+description_ms: >-
+  Apabila pengguna meminta "jana laporan SEO", "laporan prestasi", "laporan trafik", "papan pemuka SEO", "lapor kepada pihak berkepentingan", "tunjukkan angka kepada saya", "laporan SEO bulanan" atau "tunjukkan hasil SEO kepada bos saya", gunakan Kemahiran ini. Hasilkan laporan prestasi SEO dan GEO menyeluruh yang menggabungkan kedudukan, trafik, pautan balik dan metrik keterlihatan AI. Cipta ringkasan eksekutif dan analisis terperinci untuk laporan pihak berkepentingan. Untuk penjejakan kedudukan terperinci, rujuk penjejak kedudukan. Untuk analisis khusus pautan, rujuk penganalisis pautan balik.
+description_vi: >-
+  Khi người dùng yêu cầu "tạo báo cáo SEO", "báo cáo hiệu suất", "báo cáo lưu lượng truy cập", "bảng điều khiển SEO", "báo cáo cho các bên liên quan", "cho tôi xem số liệu", "báo cáo SEO hàng tháng" hoặc "trình bày kết quả SEO cho sếp tôi", hãy sử dụng Kỹ năng này. Tạo báo cáo hiệu suất SEO và GEO toàn diện, kết hợp thứ hạng, lưu lượng truy cập, liên kết ngược và chỉ số hiển thị AI. Tạo tóm tắt điều hành và phân tích chi tiết cho báo cáo bên liên quan. Về theo dõi thứ hạng chi tiết, hãy xem trình theo dõi thứ hạng. Đối với phân tích riêng về liên kết, hãy xem trình phân tích liên kết ngược.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

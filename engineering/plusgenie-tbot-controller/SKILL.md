@@ -4,6 +4,10 @@ version: 1.0.0
 author: PlusGenie
 tags: [openclaw, tbot, tradingboat, trading, docker, ibkr]
 description: 通过受控自动化接口（数据库优先查询；根据显式请求进行生命周期控制）操作 TradingBoat/TBOT（TBOT 运行时堆栈）。
+description_en: "Operate TradingBoat/TBOT (TBOT runtime stack) via a controlled automation interface (database first query; lifecycle control based on explicit request)."
+description_ar: "قم بتشغيل TradingBoat/TBOT (مكدس وقت تشغيل TBOT) عبر واجهة أتمتة يتم التحكم فيها (الاستعلام الأول لقاعدة البيانات؛ التحكم في دورة الحياة بناءً على طلب صريح)."
+description_ms: "Kendalikan TradingBoat/TBOT (timbunan masa jalan TBOT) melalui antara muka automasi terkawal (pertanyaan pangkalan data diutamakan; kawalan kitaran hayat berdasarkan permintaan eksplisit)."
+description_vi: "Vận hành TradingBoat/TBOT (ngăn xếp thời gian chạy TBOT) thông qua giao diện tự động hóa được kiểm soát (truy vấn ưu tiên cơ sở dữ liệu; kiểm soát vòng đời theo yêu cầu rõ ràng)."
 metadata: {"openclaw":{"emoji":"🛥️","requires":{"bins":["uv"]},"install":[{"id":"uv-brew","kind":"brew","formula":"uv","bins":["uv"],"label":"Install uv (brew)"}]}}
 ---
 

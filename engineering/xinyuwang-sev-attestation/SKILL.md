@@ -2,6 +2,10 @@
 name: sev-attestation
 description: |
   执行 AMD SEV-SNP 远程认证，以加密方式验证虚拟机身份和完整性。当证明虚拟机在真正的 AMD SEV-SNP 机密计算环境中运行、在将机密信任给虚拟机之前验证虚拟机完整性、检查 SEV-SNP 可用性、生成证明报告、验证 AMD 证书链 (ARK/ASK/VCEK) 或调试证明失败时使用。
+description_en: "Perform AMD SEV-SNP remote attestation to cryptographically verify virtual machine identity and integrity. Use when attesting that a VM runs in a genuine AMD SEV-SNP confidential computing environment, verifying VM integrity before entrusting secrets to it, checking SEV-SNP availability, generating attestation reports, verifying the AMD certificate chain (ARK/ASK/VCEK), or debugging attestation failures."
+description_ar: "نفّذ التصديق البعيد AMD SEV-SNP للتحقق تشفيريًا من هوية الجهاز الافتراضي وسلامته. يُستخدم عند إثبات أن الجهاز الافتراضي يعمل في بيئة حوسبة سرية حقيقية AMD SEV-SNP، أو التحقق من سلامة الجهاز الافتراضي قبل إسناد الأسرار إليه، أو فحص توفر SEV-SNP، أو إنشاء تقرير إثبات، أو التحقق من سلسلة شهادات AMD (ARK/ASK/VCEK)، أو تصحيح فشل الإثبات."
+description_ms: "Laksanakan pengesahan jauh AMD SEV-SNP untuk mengesahkan identiti dan integriti mesin maya secara penyulitan. Gunakan apabila membuktikan mesin maya berjalan dalam persekitaran pengkomputeran sulit AMD SEV-SNP sebenar, mengesahkan integriti mesin maya sebelum mempercayakan rahsia kepadanya, menyemak ketersediaan SEV-SNP, menjana laporan pengesahan, mengesahkan rantaian sijil AMD (ARK/ASK/VCEK) atau apabila pengesahan nyahpepijat gagal."
+description_vi: "Thực hiện xác thực từ xa AMD SEV-SNP để xác minh danh tính và tính toàn vẹn của máy ảo một cách mã hóa. Dùng khi chứng minh máy ảo chạy trong môi trường tính toán bảo mật AMD SEV-SNP thực sự, xác minh tính toàn vẹn máy ảo trước khi giao phó bí mật cho máy ảo, kiểm tra tính khả dụng SEV-SNP, tạo báo cáo chứng minh, xác minh chuỗi chứng chỉ AMD (ARK/ASK/VCEK) hoặc chứng minh gỡ lỗi thất bại."
 
 ---
 

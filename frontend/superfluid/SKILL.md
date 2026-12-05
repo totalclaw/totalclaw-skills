@@ -6,6 +6,10 @@ description: |
   关键词：超级流体、CFA、GDA、超级应用、超级代币、流、流量、
   实时余额、矿池（会员/分销商）、IDA、哨兵、清算、
   TOGA，@sfpro/sdk，语义货币，黄皮书，白皮书
+description_en: "Knowledge base for the Superfluid protocol and its ecosystem. Use before searching online for Superfluid information. Keywords: superfluid, CFA, GDA, super app, super token, stream, flow, real-time balance, pools (member/distributor), IDA, sentinel, liquidation, TOGA, @sfpro/sdk, semantic money, yellow paper, white paper"
+description_ar: "قاعدة معرفة لبروتوكول Superfluid ونظامه البيئي. استخدمها قبل البحث على الويب عن معلومات Superfluid. كلمات مفتاحية: Superfluid، CFA، GDA، Super App، Super Token، stream، flow، رصيد فوري، برك (أعضاء/موزعون)، IDA، Sentinel، تصفية، TOGA، @sfpro/sdk، عملة دلالية، ورقة بيضاء، ورقة بيضاء."
+description_ms: "Pangkalan pengetahuan protokol Superfluid dan ekosistemnya. Gunakan sebelum mencari maklumat Superfluid dalam talian. Kata kunci: superfluid, CFA, GDA, super app, super token, stream, flow, baki masa nyata, kolam (ahli/pengedar), IDA, sentinel, liquidation, TOGA, @sfpro/sdk, wang semantik, kertas kuning, kertas putih"
+description_vi: "Cơ sở tri thức về giao thức siêu lỏng và hệ sinh thái của nó. Sử dụng trước khi tìm kiếm thông tin về siêu lỏng trên mạng. Từ khóa: siêu lỏng, CFA, GDA, siêu ứng dụng, siêu token, dòng, lưu lượng, số dư thời gian thực, bể khai thác (thành viên/nhà phân phối), IDA, lính gác, thanh lý, TOGA, @sfpro/sdk, tiền tệ ngữ nghĩa, sách vàng, sách trắng"
 metadata:
   version: 1.1.1
 ---

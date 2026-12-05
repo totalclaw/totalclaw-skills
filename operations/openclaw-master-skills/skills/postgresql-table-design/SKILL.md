@@ -1,6 +1,10 @@
 ---
 name: postgresql-table-design
 description: Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features
+description_zh: "设计 PostgreSQL 专用 schema。涵盖最佳实践、数据类型、索引、约束、性能模式和高级特性"
+description_ar: "صمم مخططاً خاصاً بـ PostgreSQL. يغطي أفضل الممارسات وأنواع البيانات والفهرسة والقيود وأنماط الأداء والميزات المتقدمة"
+description_ms: "Reka bentuk skema khusus PostgreSQL. Merangkumi amalan terbaik, jenis data, pengindeksan, kekangan, corak prestasi dan ciri lanjutan"
+description_vi: "Thiết kế schema dành riêng cho PostgreSQL. Bao gồm các thực hành tốt nhất, kiểu dữ liệu, lập chỉ mục, ràng buộc, mẫu hiệu năng và các tính năng nâng cao"
 ---
 
 # PostgreSQL Table Design

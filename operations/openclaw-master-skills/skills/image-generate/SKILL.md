@@ -1,6 +1,10 @@
 ---
 name: image-generate
 description: 使用内置 image_generate.py 脚本生成图片, 准备清晰具体的 `prompt`。
+description_en: "Use the built-in image_generate.py script to generate images and prepare a clear and specific `prompt`."
+description_ar: "استخدم البرنامج النصي image_generate.py المدمج لإنشاء الصور وإعداد `prompt` واضح ومحدد."
+description_ms: "Jana imej menggunakan skrip image_generate.py terbina dalam, sediakan `prompt` yang jelas dan khusus."
+description_vi: "Sử dụng script image_generate.py tích hợp để tạo hình ảnh, chuẩn bị `prompt` rõ ràng và cụ thể."
 ---
 
 # Image Generate

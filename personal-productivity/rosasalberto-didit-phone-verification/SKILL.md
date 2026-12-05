@@ -6,6 +6,10 @@ description: |
   检查电话验证码，检测一次性或 VoIP 号码，或实施
   使用 Didit 进行基于电话的身份验证。支持多种配送渠道
   （短信、WhatsApp、Telegram、语音）、欺诈信号和基于策略的自动拒绝。
+description_en: "Integrate the Didit Phone Verification standalone API to verify phone numbers via OTP. Use when users want to verify phones, send SMS, WhatsApp, or Telegram codes, check phone verification codes, detect disposable or VoIP numbers, or implement phone-based identity verification with Didit. Supports multiple delivery channels (SMS, WhatsApp, Telegram, voice), fraud signals, and policy-based auto-rejection."
+description_ar: "دمج Didit Phone Verification المستقل API للتحقق من أرقام الهاتف عبر OTP. يُستخدم عندما يريد المستخدم التحقق من هاتف، أو إرسال رسالة نصية، أو رمز WhatsApp أو Telegram، أو فحص رمز التحقق بالهاتف، أو كشف الأرقام المؤقتة أو VoIP، أو تنفيذ مصادقة قائمة على الهاتف باستخدام Didit. يدعم قنوات تسليم متعددة (SMS، WhatsApp، Telegram، صوت)، وإشارات الاحتيال، والرفض التلقائي وفق السياسة."
+description_ms: "Integrasikan Didit Phone Verification API kendiri untuk mengesahkan nombor telefon melalui OTP. Gunakan apabila pengguna ingin mengesahkan telefon, menghantar SMS, kod WhatsApp atau Telegram, menyemak kod pengesahan telefon, mengesan nombor sekali guna atau VoIP atau melaksanakan pengesahan identiti berasaskan telefon menggunakan Didit. Menyokong pelbagai saluran penghantaran (SMS, WhatsApp, Telegram, suara), isyarat penipuan dan penolakan automatik berdasarkan dasar."
+description_vi: "Tích hợp Didit Phone Verification độc lập API để xác minh số điện thoại qua OTP. Sử dụng khi người dùng muốn xác minh điện thoại, gửi SMS, mã WhatsApp hoặc Telegram, kiểm tra mã xác minh điện thoại, phát hiện số dùng một lần hoặc VoIP hoặc triển khai xác thực dựa trên điện thoại bằng Didit. Hỗ trợ nhiều kênh gửi (SMS, WhatsApp, Telegram, thoại), tín hiệu gian lận và tự động từ chối dựa trên chính sách."
 version: 1.2.0
 metadata:
   openclaw:

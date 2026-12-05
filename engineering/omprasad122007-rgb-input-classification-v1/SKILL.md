@@ -1,6 +1,10 @@
 ---
 name: input-classification-system
 description: 基于确定性规则的系统，用于将明确的输入分类为单个主要任务类别并​​​​分配执行复杂性。当主代理需要在任务分解之前对用户请求进行分类、将任务路由到适当的处理程序、评估复杂性和风险级别或确定是否需要澄清时使用。在澄清完成之后、分解开始之前触发。
+description_en: "A deterministic rule-based system for classifying unambiguous inputs into single major task categories and assigning execution complexity. Used when the master agent needs to classify a user request before decomposing the task, route the task to the appropriate handler, assess complexity and risk level, or determine if clarification is needed. Fires after clarification is complete but before decomposition begins."
+description_ar: "نظام قائم على قواعد حتمية لتصنيف المدخلات التي لا لبس فيها في فئات مهمة رئيسية واحدة وتعيين تعقيد التنفيذ. يُستخدم عندما يحتاج الوكيل الرئيسي إلى تصنيف طلب مستخدم قبل تحليل المهمة، أو توجيه المهمة إلى المعالج المناسب، أو تقييم مستوى التعقيد والمخاطر، أو تحديد ما إذا كانت هناك حاجة إلى توضيح. الحرائق بعد اكتمال التوضيح ولكن قبل أن يبدأ التحلل."
+description_ms: "Sistem berasaskan peraturan deterministik untuk mengklasifikasikan input jelas kepada satu kategori tugas utama dan menetapkan kerumitan pelaksanaan. Gunakan apabila ejen utama perlu mengklasifikasikan permintaan pengguna sebelum penguraian tugas, menghalakan tugas ke pengendali yang sesuai, menilai tahap kerumitan dan risiko atau menentukan sama ada penjelasan diperlukan. Dicetuskan selepas penjelasan selesai dan sebelum penguraian bermula."
+description_vi: "Hệ thống dựa trên quy tắc xác định, dùng để phân loại đầu vào rõ ràng thành một loại nhiệm vụ chính duy nhất và phân bổ độ phức tạp thực thi. Dùng khi tác nhân chính cần phân loại yêu cầu người dùng trước khi phân rã nhiệm vụ, định tuyến nhiệm vụ đến trình xử lý phù hợp, đánh giá mức độ phức tạp và rủi ro hoặc xác định có cần làm rõ hay không. Kích hoạt sau khi hoàn tất làm rõ, trước khi bắt đầu phân rã."
 
 ---
 

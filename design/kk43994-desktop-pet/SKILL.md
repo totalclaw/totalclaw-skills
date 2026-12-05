@@ -1,6 +1,10 @@
 ---
 name: desktop-pet
 description: 给 OpenClaw 一个身体——一个微小的流体玻璃球桌面宠物，具有语音克隆、15 种以上的眼睛表情、桌面歌词叠加和 7 种情绪颜色。基于 Electron 的纯 CSS/JS 动画。
+description_en: "Give OpenClaw a body - a tiny fluid glass ball desktop pet that features voice cloning, 15+ eye expressions, desktop lyric overlays and 7 mood colors. Pure CSS/JS animation based on Electron."
+description_ar: "امنح OpenClaw جسمًا - حيوان أليف صغير على شكل كرة زجاجية سائلة يتميز باستنساخ الصوت، وأكثر من 15 تعبيرًا للعين، وتراكبات غنائية لسطح المكتب و7 ألوان مزاجية. رسوم متحركة خالصة لـ CSS/JS تعتمد على Electron."
+description_ms: "Berikan badan kepada OpenClaw — haiwan peliharaan meja bebola kaca cecair kecil dengan pengklonan suara, lebih 15 ekspresi mata, tindanan lirik meja dan 7 warna emosi. Animasi CSS/JS tulen berdasarkan Electron."
+description_vi: "Tạo cho OpenClaw một thân hình — một thú cưng desktop là quả cầu thủy tinh lỏng nhỏ xíu, có nhân bản giọng nói, hơn 15 biểu cảm mắt, lớp phủ lời bài hát trên desktop và 7 màu cảm xúc. Hoạt ảnh thuần CSS/JS dựa trên Electron."
 homepage: https://github.com/kk43994/claw-desktop-pet
 metadata: {"clawdbot":{"emoji":"🦞","requires":{"bins":["node","npm"],"env":[]}}}
 ---

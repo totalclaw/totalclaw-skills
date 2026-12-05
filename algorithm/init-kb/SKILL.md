@@ -2,6 +2,14 @@
 name: init-kb
 description: |
   Initialize or update a knowledge base for a project, business, or client.在“init kb”、“build kb”、“create kb for X”、“set up kb”、“new kb”（init）和“update kb”、“refresh kb”、“re-scrape kb”、“kb update”（更新）上触发。通过 Firecrawl API 抓取网站和社交资料，进行深入分析，提出有针对性的问题来填补空白，并生成 9 个结构化知识库文件。 Each KB loads on-demand (not at boot) to avoid context bloat. Files are designed to be comprehensive references for specialized agents.
+description_en: >-
+  Initialize or update a knowledge base for a project, business, or client. Triggers on "init kb", "build kb", "create kb for X", "set up kb", "new kb" (init) and "update kb", "refresh kb", "re-scrape kb", "kb update" (update). Scrapes websites and social profiles via Firecrawl API, performs deep analysis, asks targeted questions to fill gaps, and generates 9 structured knowledge base files. Each KB loads on-demand (not at boot) to avoid context bloat. Files are designed to be comprehensive references for specialized agents.
+description_ar: >-
+  تهيئة أو تحديث قاعدة معرفة لمشروع أو عمل أو عميل. تُفعَّل عند "init kb" أو "build kb" أو "create kb for X" أو "set up kb" أو "new kb" (تهيئة) وعند "update kb" أو "refresh kb" أو "re-scrape kb" أو "kb update" (تحديث). تزحف إلى المواقع والملفات الاجتماعية عبر Firecrawl API، وتُجري تحليلًا معمقًا، وتطرح أسئلة موجّهة لسد الفجوات، وتُنشئ 9 ملفات قاعدة معرفة منظمة. تُحمَّل كل قاعدة معرفة عند الطلب (وليس عند الإقلاع) لتجنب تضخم السياق. صُممت الملفات لتكون مراجع شاملة للوكلاء المتخصصين.
+description_ms: >-
+  Initialize or update a knowledge base for a project, business, or client. Dicetuskan pada "init kb", "build kb", "create kb for X", "set up kb", "new kb" (init) dan "update kb", "refresh kb", "re-scrape kb", "kb update" (kemas kini). Mengikis laman web dan profil sosial melalui Firecrawl API, menjalankan analisis mendalam, mengemukakan soalan bersasar untuk mengisi jurang, dan menghasilkan 9 fail pangkalan pengetahuan berstruktur. Each KB loads on-demand (not at boot) to avoid context bloat. Files are designed to be comprehensive references for specialized agents.
+description_vi: >-
+  Khởi tạo hoặc cập nhật cơ sở tri thức cho dự án, doanh nghiệp hoặc khách hàng. Kích hoạt khi "init kb", "build kb", "create kb for X", "set up kb", "new kb" (khởi tạo) và "update kb", "refresh kb", "re-scrape kb", "kb update" (cập nhật). Thu thập trang web và hồ sơ mạng xã hội qua Firecrawl API, phân tích chuyên sâu, đặt câu hỏi có mục tiêu để lấp đầy khoảng trống và tạo 9 tệp cơ sở tri thức có cấu trúc. Mỗi KB tải theo nhu cầu (không tải khi khởi động) để tránh phình ngữ cảnh. Các tệp được thiết kế làm tài liệu tham khảo toàn diện cho các tác nhân chuyên biệt.
 
 ---
 

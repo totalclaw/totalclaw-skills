@@ -1,6 +1,10 @@
 ---
 name: idealista
 description: 通过 Idealista-cli（OAuth2 客户端凭据）查询 Idealista API。
+description_en: "Query Idealista API via idealista-cli (OAuth2 client credentials)."
+description_ar: "الاستعلام عن Idealista API عبر Idealista-cli (OAuth2 بيانات اعتماد العميل)."
+description_ms: "Siasat Idealista API melalui Idealista-cli (kelayakan klien OAuth2)."
+description_vi: "Truy vấn Idealista API qua Idealista-cli (thông tin xác thực máy khách OAuth2)."
 license: MIT
 homepage: https://github.com/quifago/idealista-cli
 metadata: {"clawdbot": {"emoji": "🏠", "requires": {"bins": ["python3"], "env": ["IDEALISTA_API_KEY", "IDEALISTA_API_SECRET"], "primaryEnv": "IDEALISTA_API_KEY"}, "install": [{"id": "git", "kind": "git", "label": "Install idealista-cli (git clone)", "url": "https://github.com/quifago/idealista-cli", "bins": ["python3"]}]}}

@@ -2,6 +2,13 @@
 name: "sales-engineer"
 description: |
   分析 RFP/RFI 响应以找出覆盖范围差距，构建有竞争力的功能比较矩阵，并计划售前工程的概念验证 (POC) 活动。在响应 RFP、投标或提案请求时使用；将产品功能与竞争对手进行比较；规划或评分客户 POC 或销售演示；准备技术方案；或进行赢/输竞争对手分析。处理描述为“RFP 响应”、“出价响应”、“提案响应”、“竞争对手比较”、“功能矩阵”、“POC 规划”、“销售演示准备”或“售前工程”的任务。
+description_en: >-
+  Analyze RFP/RFI responses to find coverage gaps, build competitive feature comparison matrices, and plan proof-of-concept (POC) activities for pre-sales engineering. Use when responding to RFPs, bids, or proposal requests; comparing product features against competitors; planning or scoring customer POCs or sales demos; preparing technical proposals; or conducting win/loss competitor analysis. Handles tasks described as "RFP response", "bid response", "proposal response", "competitor comparison", "feature matrix", "POC planning", "sales demo preparation", or "pre-sales engineering".
+description_ar: >-
+  تحليل ردود RFP/RFI لتحديد فجوات التغطية، وبناء مصفوفة مقارنة ميزات تنافسية، وتخطيط أنشطة إثبات المفهوم (POC) لهندسة ما قبل البيع. يُستخدم عند الرد على RFP أو مناقصة أو طلب عرض؛ مقارنة ميزات المنتج بالمنافسين؛ تخطيط أو تقييم POC العميل أو العروض التجريبية؛ إعداد الحلول التقنية؛ أو إجراء تحليل المنافسين للفوز/الخسارة. يتعامل مع المهام الموصوفة بـ "رد RFP" أو "رد المناقصة" أو "رد العرض" أو "مقارنة المنافسين" أو "مصفوفة الميزات" أو "تخطيط POC" أو "إعداد العرض التجريبي" أو "هندسة ما قبل البيع".
+description_ms: "Analisis respons RFP/RFI untuk mengenal pasti jurang liputan, bina matriks perbandingan ciri yang berdaya saing, dan rancang aktiviti proof of concept (POC) kejuruteraan pra-jualan. Gunakan semasa membalas RFP, tender atau permintaan cadangan; membandingkan ciri produk dengan pesaing; merancang atau menilai POC pelanggan atau demo jualan; menyediakan Penyelesaian teknikal; atau menjalankan analisis pesaing menang/kalah. Kendalikan tugasan yang diterangkan sebagai 'respons RFP', 'respons tender', 'respons cadangan', 'perbandingan pesaing', 'matriks ciri', 'perancangan POC', 'persediaan demo jualan' atau 'kejuruteraan pra-jualan'."
+description_vi: >-
+  Phân tích phản hồi RFP/RFI để tìm khoảng trống phạm vi bao phủ, xây dựng ma trận so sánh tính năng cạnh tranh và lập kế hoạch hoạt động chứng minh khái niệm (POC) cho kỹ thuật tiền bán hàng. Sử dụng khi phản hồi RFP, đấu thầu hoặc yêu cầu đề xuất; so sánh tính năng sản phẩm với đối thủ cạnh tranh; lập kế hoạch hoặc chấm điểm POC của khách hàng hoặc bản demo bán hàng; chuẩn bị Giải pháp kỹ thuật; hoặc phân tích đối thủ thắng/thua. Xử lý các tác vụ được mô tả là "phản hồi RFP", "phản hồi đấu thầu", "phản hồi đề xuất", "so sánh đối thủ", "ma trận tính năng", "lập kế hoạch POC", "chuẩn bị demo bán hàng" hoặc "kỹ thuật tiền bán hàng".
 
 ---
 

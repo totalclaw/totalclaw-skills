@@ -2,6 +2,14 @@
 name: ai-daily-briefing
 version: 1.0.0
 description: 开始每一天的专注。获取早间简报，了解逾期任务、今天的优先事项、日历概述以及最近会议的背景。与 ai-meeting-notes 待办事项列表一起使用。无需设置。只说“简报”。
+description_en: >-
+  Start each day mindful. Get a morning briefing with overdue tasks, today's priorities, calendar overview, and context for recent meetings. Used with ai-meeting-notes to-do list. No need for Settings. Just say "briefing."
+description_ar: >-
+  ابدأ كل يوم بوعي. احصل على ملخص صباحي يتضمن المهام المتأخرة وأولويات اليوم ونظرة عامة على التقويم وسياق الاجتماعات الأخيرة. تستخدم مع قائمة المهام لملاحظات الاجتماع AI. لا حاجة إلى الإعدادات. فقط قل "إحاطة".
+description_ms: >-
+  Mulakan setiap hari dengan fokus. Dapatkan taklimat pagi untuk tugas tertunggak, keutamaan hari ini, ringkasan kalendar dan konteks mesyuarat terkini. Gunakan bersama senarai tugasan ai-meeting-notes. Tidak perlu Tetapan. Hanya sebut "taklimat".
+description_vi: >-
+  Bắt đầu sự tập trung của mỗi ngày. Nhận bản tin buổi sáng để biết nhiệm vụ quá hạn, ưu tiên hôm nay, tổng quan lịch và bối cảnh cuộc họp gần đây. Dùng cùng danh sách việc cần làm của ai-meeting-notes. Không cần Cài đặt. Chỉ nói "bản tin".
 author: Jeff J Hunter
 homepage: https://jeffjhunter.com
 tags: [daily-briefing, morning-routine, productivity, todo, priorities, calendar, focus, daily-ops, task-management, planning]

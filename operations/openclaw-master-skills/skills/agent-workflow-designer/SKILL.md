@@ -1,6 +1,9 @@
 ---
 name: "agent-workflow-designer"
 description: "Agent Workflow Designer"
+description_zh: "智能体工作流设计器"
+description_ar: "مصمم سير عمل الوكلاء"
+description_ms: "Pereka Aliran Kerja Ejen"
 ---
 
 # Agent Workflow Designer

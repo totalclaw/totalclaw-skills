@@ -1,6 +1,10 @@
 ---
 name: siliconflow-image-gen
 description: 使用 SiliconFlow API（FLUX.1、稳定扩散等）生成图像
+description_en: "Image generation using SiliconFlow API (FLUX.1, stable diffusion, etc.)"
+description_ar: "إنشاء الصور باستخدام SiliconFlow API (FLUX.1، الانتشار المستقر، وما إلى ذلك)"
+description_ms: "Jana imej menggunakan SiliconFlow API (FLUX.1, Stable Diffusion, dll.)"
+description_vi: "Tạo hình ảnh bằng SiliconFlow API (FLUX.1, Stable Diffusion, v.v.)"
 env:
   - SILICONFLOW_API_KEY
 files:

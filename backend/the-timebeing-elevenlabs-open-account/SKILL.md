@@ -2,6 +2,10 @@
 name: elevenlabs-open-account
 description: |
   指导客服人员开设 ElevenLabs 帐户以进行语音 AI、TTS、客服人员和 API 访问。当用户或代理需要注册 ElevenLabs、获取 API 密钥、尝试语音 AI 或将 clawdbot/moltbot/openjava 连接到 ElevenLabs 时使用。
+description_en: "Guide support agents to open an ElevenLabs account for voice AI, TTS, support agents, and API access. Use when the user or agent needs to sign up for ElevenLabs, obtain API keys, try voice AI, or connect clawdbot/moltbot/openjava to ElevenLabs."
+description_ar: "وجّه موظفي خدمة العملاء لفتح حساب ElevenLabs للذكاء الصوتي وTTS وموظفي الخدمة والوصول إلى API. يُستخدم عندما يحتاج المستخدم أو الوكيل إلى التسجيل في ElevenLabs، أو الحصول على مفتاح API، أو تجربة الذكاء الصوتي، أو ربط clawdbot/moltbot/openjava بـ ElevenLabs."
+description_ms: "Bimbing kakitangan khidmat pelanggan membuka akaun ElevenLabs untuk AI suara, TTS, kakitangan khidmat pelanggan dan akses API. Gunakan apabila pengguna atau ejen perlu mendaftar ElevenLabs, mendapatkan kunci API, mencuba AI suara atau menyambungkan clawdbot/moltbot/openjava ke ElevenLabs."
+description_vi: "Hướng dẫn nhân viên chăm sóc khách hàng mở tài khoản ElevenLabs để dùng AI giọng nói, TTS, nhân viên chăm sóc khách hàng và truy cập API. Sử dụng khi người dùng hoặc đại lý cần đăng ký ElevenLabs, lấy khóa API, thử AI giọng nói hoặc kết nối clawdbot/moltbot/openjava với ElevenLabs."
 
 ---
 

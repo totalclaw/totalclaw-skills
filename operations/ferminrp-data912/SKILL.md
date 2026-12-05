@@ -8,6 +8,13 @@ description: |
   当用户提到“Data912”、“mep”、“ccl”、“cedears”、“option chain”时也使用
   “历史柱”、“OHLC”、“隐含波动率”、“历史波动率”或
   “波动率百分位”并期望 API 支持的市场快照。
+description_en: >-
+  Query Data912 market data endpoints for Argentine and US instruments. Use when users ask about MEP/CCL quotes, live Argentine market panels (stocks, options, cedears, notes, corporate debt, bonds), US panels (ADRs, stocks), OHLC historical series (by ticker, US option chains, or volatility/risk metrics). Also use when users mention "Data912", "mep", "ccl", "cedears", "option chain", "historical bars", "OHLC", "implied volatility", "historical volatility", or "volatility percentile" and expect API-backed market snapshots.
+description_ar: "الاستعلام عن نقاط نهاية بيانات السوق Data912 لأدوات الأرجنتين والولايات المتحدة. يُستخدم عندما يسأل المستخدم عن أسعار MEP/CCL، أو لوحة السوق الأرجنتينية المباشرة (الأسهم، والخيارات، والسيدارس، والسندات الإذنية، وديون الشركات، والسندات)، أو لوحة الولايات المتحدة (شهادات الإيداع الأمريكية، والأسهم)، أو السلاسل التاريخية OHLC (حسب الرمز، أو سلسلة خيارات الولايات المتحدة، أو مؤشرات التقلب/المخاطر). يُستخدم أيضًا عندما يذكر المستخدم «Data912» أو «mep» أو «ccl» أو «cedears» أو «option chain» أو «أعمدة تاريخية» أو «OHLC» أو «التقلب الضمني» أو «التقلب التاريخي» أو «النسبة المئوية للتقلب» ويتوقع لقطة سوق مدعومة من API."
+description_ms: >-
+  Query the Data912 market data endpoints for Argentine and US instruments. Use when the user asks about MEP/CCL quotes, real-time Argentine market panels (stocks, options, cedears, notes, corporate debt, bonds), US panels (ADRs, stocks), OHLC historical series (by ticker, US option chains or volatility/risk indicators). Also use when the user mentions "Data912", "mep", "ccl", "cedears", "option chain", "historical bars", "OHLC", "implied volatility", "historical volatility" or "volatility percentile" and expects a market snapshot supported by API.
+description_vi: >-
+  Truy vấn các endpoint dữ liệu thị trường Data912 cho công cụ Argentina và Hoa Kỳ. Dùng khi người dùng hỏi về báo giá MEP/CCL, bảng thị trường Argentina thời gian thực (cổ phiếu, quyền chọn, cedears, tín phiếu, nợ doanh nghiệp, trái phiếu), bảng Hoa Kỳ (ADR, cổ phiếu), chuỗi lịch sử OHLC (theo mã cổ phiếu, chuỗi quyền chọn Hoa Kỳ hoặc chỉ số biến động/rủi ro). Cũng dùng khi người dùng nhắc đến "Data912", "mep", "ccl", "cedears", "option chain", "nến lịch sử", "OHLC", "biến động ngụ ý", "biến động lịch sử" hoặc "phân vị biến động" và mong đợi ảnh chụp thị trường được API hỗ trợ.
 
 ---
 

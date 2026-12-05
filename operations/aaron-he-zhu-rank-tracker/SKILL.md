@@ -3,6 +3,14 @@ name: rank-tracker
 version: "3.0.0"
 description: |
   当用户要求“跟踪排名”、“检查关键字位置”、“排名变化”、“监控 SERP 位置”、“我的排名如何”、“我对该关键字的排名在哪里”、“我的排名是否发生变化”或“关键字位置跟踪”时，应该使用此技能。跟踪和分析传统搜索结果和人工智能生成的响应随时间的关键字排名位置。监控排名变化、识别趋势并对重大变动发出警报。对于自动警报，请参阅警报管理器。有关综合报告，请参阅绩效报告者。
+description_en: >-
+  Use this skill when the user asks to "track rankings," "check keyword positions," "ranking changes," "monitor SERP positions," "how are my rankings," "where do I rank for this keyword," "have my rankings changed," or "keyword position tracking." Track and analyze keyword ranking positions over time in traditional search results and AI-generated responses. Monitor ranking changes, identify trends, and alert on significant movements. For automated alerts, see alert-manager. For comprehensive reporting, see performance-reporter.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تتبع الترتيب" أو "فحص مواضع الكلمات المفتاحية" أو "تغيرات الترتيب" أو "مراقبة مواضع SERP" أو "كيف ترتيبي" أو "أين أترتب لهذه الكلمة المفتاحية" أو "هل تغير ترتيبي" أو "تتبع موضع الكلمة المفتاحية". تتبع وتحليل مواضع ترتيب الكلمات المفتاحية في نتائج البحث التقليدية والردود المولدة بالذكاء الاصطناعي بمرور الوقت. مراقبة تغيرات الترتيب وتحديد الاتجاهات والتنبيه للتحركات الكبيرة. للتنبيهات التلقائية، راجع مدير التنبيهات. للتقارير الشاملة، راجع مُعدّ تقارير الأداء.
+description_ms: >-
+  Apabila pengguna meminta "jejak kedudukan", "semak kedudukan kata kunci", "perubahan kedudukan", "pantau kedudukan SERP", "bagaimana kedudukan saya", "di mana kedudukan saya untuk kata kunci itu", "adakah kedudukan saya berubah" atau "penjejakan kedudukan kata kunci", gunakan Kemahiran ini. Jejak dan analisis kedudukan kata kunci dalam hasil carian tradisional dan respons janaan AI dari semasa ke semasa. Pantau perubahan kedudukan, kenal pasti trend dan beri amaran tentang perubahan besar. Untuk amaran automatik, rujuk pengurus amaran. Untuk laporan menyeluruh, rujuk pelapor prestasi.
+description_vi: >-
+  Khi người dùng yêu cầu "theo dõi thứ hạng", "kiểm tra vị trí từ khóa", "thay đổi thứ hạng", "giám sát vị trí SERP", "thứ hạng của tôi thế nào", "tôi xếp hạng ở đâu cho từ khóa đó", "thứ hạng của tôi có thay đổi không" hoặc "theo dõi vị trí từ khóa", hãy sử dụng Kỹ năng này. Theo dõi và phân tích vị trí xếp hạng từ khóa theo thời gian trên kết quả tìm kiếm truyền thống và phản hồi do AI tạo. Giám sát thay đổi thứ hạng, nhận diện xu hướng và cảnh báo khi có biến động lớn. Để cảnh báo tự động, hãy xem trình quản lý cảnh báo. Để có báo cáo tổng hợp, hãy xem trình báo cáo hiệu suất.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

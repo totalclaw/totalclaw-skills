@@ -1,6 +1,10 @@
 ---
 name: tg-checkin
 description: 用于群组签到的通用 Telegram Web 自动化。通过配置支持多个组。
+description_en: "Generic Telegram web automation for group check-ins. Multiple groups are supported through configuration."
+description_ar: "أتمتة الويب Telegram العامة لتسجيلات الوصول الجماعية. يتم دعم مجموعات متعددة من خلال التكوين."
+description_ms: "Automasi Web Telegram generik untuk daftar masuk kumpulan. Menyokong berbilang kumpulan melalui konfigurasi."
+description_vi: "Tự động hóa web Telegram dùng chung cho điểm danh nhóm. Hỗ trợ nhiều nhóm thông qua cấu hình."
 metadata:
   {
     "openclaw": {

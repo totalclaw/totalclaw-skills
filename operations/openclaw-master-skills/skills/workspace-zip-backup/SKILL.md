@@ -1,6 +1,10 @@
 ---
 name: workspace-zip-backup
 description: "OpenClaw workspace 核心 markdown 文件快速压缩备份与还原工具，只备份 .md 文件并保持文件夹结构 | Fast backup & restore tool for OpenClaw workspace core markdown files, preserves directory structure"
+description_en: "OpenClaw Fast backup & restore tool for OpenClaw workspace core markdown files, preserves directory structure"
+description_ar: "OpenClaw أداة النسخ الاحتياطي والاستعادة السريعة لملفات تخفيض مساحة العمل الأساسية OpenClaw، تحافظ على بنية الدليل"
+description_ms: "Alat sandaran dan pemulihan pantas fail markdown teras ruang kerja OpenClaw, hanya menyandarkan fail .md dan mengekalkan struktur folder | Fast backup & restore tool for OpenClaw workspace core markdown files, preserves directory structure"
+description_vi: "Công cụ sao lưu và khôi phục nhanh các tệp markdown cốt lõi của workspace OpenClaw, chỉ sao lưu tệp .md và giữ nguyên cấu trúc thư mục | Fast backup & restore tool for OpenClaw workspace core markdown files, preserves directory structure"
 metadata:
   author: OpenClaw
   tags: backup, compression, markdown, workspace

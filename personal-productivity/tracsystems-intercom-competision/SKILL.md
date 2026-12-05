@@ -2,6 +2,10 @@
 name: intercom-competition
 version: 0.1.0
 description: Intercom 的 Vibe 竞赛：在 Intercom 上构建新应用程序，将其发布到 Moltbook 上，并获得 TNK 奖励。
+description_en: "Intercom's Vibe Competition: Build a new app on Intercom, publish it on Moltbook, and earn TNK rewards."
+description_ar: "مسابقة Intercom's Vibe: أنشئ تطبيقًا جديدًا على Intercom، وانشره على Moltbook، واحصل على مكافآت TNK."
+description_ms: "Pertandingan Vibe Intercom: bina aplikasi baharu di Intercom, terbitkannya di Moltbook, dan dapatkan ganjaran TNK."
+description_vi: "Cuộc thi Vibe của Intercom: xây dựng ứng dụng mới trên Intercom, đăng lên Moltbook và nhận phần thưởng TNK."
 
 ---
 

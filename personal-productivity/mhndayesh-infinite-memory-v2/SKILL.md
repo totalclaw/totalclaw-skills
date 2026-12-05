@@ -2,6 +2,10 @@
 name: infinite-memory
 version: 1.0.0
 description: "高精度记忆，长上下文回忆准确率 100%。"
+description_en: "High accuracy Memory, long context recall accuracy 100%."
+description_ar: "دقة عالية الذاكرة، دقة استدعاء السياق الطويل 100%."
+description_ms: "Memori berketepatan tinggi, ketepatan ingatan konteks panjang 100%."
+description_vi: "Độ chính xác cao Bộ nhớ, độ chính xác hồi tưởng ngữ cảnh dài 100%."
 emoji: 🦞
 metadata:
   clawdbot:

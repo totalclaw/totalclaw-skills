@@ -7,6 +7,10 @@ description: |
   查找、根据官方来源验证身份证明文件或实施数据库
   使用 Didit 验证拉丁美洲或西班牙身份证件。
   支持18个国家1x1和2x2匹配方式。
+description_en: "Integrate the Didit Database Validation standalone API to validate personal data against government databases. Use when users want to verify identity against government records, validate national ID numbers, check CPF/CURP/DNI/cedula numbers, perform identity database lookups, verify identity documents against official sources, or implement database validation for Latin American or Spanish ID documents with Didit. Supports 1x1 and 2x2 matching across 18 countries."
+description_ar: "دمج Didit Database Validation API للتحقق من البيانات الشخصية مقابل قواعد بيانات حكومية. يُستخدم عندما يريد المستخدم التحقق من الهوية وفق السجلات الحكومية، أو التحقق من رقم الهوية الوطنية، أو فحص أرقام CPF/CURP/DNI/cedula، أو إجراء بحث في قاعدة بيانات الهوية، أو التحقق من وثيقة هوية من مصادر رسمية، أو تنفيذ التحقق بقاعدة البيانات لوثائق هوية أمريكا اللاتينية أو إسبانيا باستخدام Didit. يدعم 18 بلدًا بأوضاع مطابقة 1x1 و2x2."
+description_ms: "Integrasikan Didit Database Validation API kendiri untuk mengesahkan data peribadi terhadap pangkalan data kerajaan. Gunakan apabila pengguna ingin mengesahkan identiti berdasarkan rekod kerajaan, mengesahkan nombor kad pengenalan negara, menyemak nombor CPF/CURP/DNI/cedula, melakukan carian pangkalan data identiti, mengesahkan dokumen pengenalan berdasarkan sumber rasmi atau melaksanakan pengesahan pangkalan data untuk kad pengenalan Amerika Latin atau Sepanyol menggunakan Didit. Menyokong 18 negara dengan kaedah padanan 1x1 dan 2x2."
+description_vi: "Tích hợp Didit Database Verification API để xác minh dữ liệu cá nhân với cơ sở dữ liệu chính phủ. Sử dụng khi người dùng muốn xác minh danh tính dựa trên hồ sơ chính phủ, xác minh số CMND quốc gia, kiểm tra số CPF/CURP/DNI/cedula, thực hiện tra cứu cơ sở dữ liệu danh tính, xác minh giấy tờ tùy thân dựa trên nguồn chính thức hoặc triển khai xác minh cơ sở dữ liệu giấy tờ tùy thân Mỹ Latinh hoặc Tây Ban Nha bằng Didit. Hỗ trợ phương thức khớp 1x1 và 2x2 tại 18 quốc gia."
 version: 1.0.0
 metadata:
   openclaw:

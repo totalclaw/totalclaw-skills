@@ -1,6 +1,10 @@
 ---
 name: qqmail
 description: 通过IMAP/SMTP管理QQ邮箱（QQ邮箱）。当用户想要从QQ邮箱中阅读、发送、搜索或管理电子邮件时使用。支持阅读收件箱、发送带附件的电子邮件、按主题/发件人/日期搜索以及列出文件夹。
+description_en: "Manage QQ mailbox (QQ mailbox) through IMAP/SMTP. Used when users want to read, send, search or manage emails from QQ mailbox. Supports reading your inbox, sending emails with attachments, searching by subject/sender/date, and listing folders."
+description_ar: "إدارة صندوق بريد QQ (صندوق بريد QQ) من خلال IMAP/SMTP. يُستخدم عندما يريد المستخدمون قراءة رسائل البريد الإلكتروني أو إرسالها أو البحث فيها أو إدارتها من صندوق بريد QQ. يدعم قراءة البريد الوارد الخاص بك، وإرسال رسائل البريد الإلكتروني مع المرفقات، والبحث حسب الموضوع/المرسل/التاريخ، وإدراج المجلدات."
+description_ms: "Urus peti mel QQ (QQ Mail) melalui IMAP/SMTP. Gunakan apabila pengguna ingin membaca, menghantar, mencari atau mengurus e-mel daripada peti mel QQ. Menyokong pembacaan peti masuk, penghantaran e-mel dengan lampiran, carian mengikut subjek/pengirim/tarikh serta penyenaraian folder."
+description_vi: "Quản lý hộp thư QQ (QQ Mail) qua IMAP/SMTP. Sử dụng khi người dùng muốn đọc, gửi, tìm kiếm hoặc quản lý email từ hộp thư QQ. Hỗ trợ đọc hộp thư đến, gửi email kèm tệp đính kèm, tìm kiếm theo chủ đề/người gửi/ngày và liệt kê thư mục."
 metadata: {"openclaw": {"requires": {"bins": ["python3"]}, "os": ["win32", "linux", "darwin"], "primaryEnv": "QQMAIL_AUTH_CODE"}}
 ---
 

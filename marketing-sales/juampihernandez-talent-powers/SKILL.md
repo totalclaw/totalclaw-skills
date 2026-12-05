@@ -1,6 +1,10 @@
 ---
 name: builder-data
 description: 通过 Talent Protocol API 查询构建者声誉数据。获取构建者排名、验证人员、解析身份 (Twitter/Farcaster/GitHub/wallet)、按位置/国家/地区搜索、获取凭证并利用 GitHub 数据进行丰富。
+description_en: "Query builder reputation data via Talent Protocol API. Get builder rankings, verify people, resolve identities (Twitter/Farcaster/GitHub/wallet), search by location/country, get credentials and enrich with GitHub data."
+description_ar: "الاستعلام عن بيانات سمعة منشئ البيانات عبر Talent Protocol API. احصل على تصنيفات المُنشئ، والتحقق من الأشخاص، وحل الهويات (Twitter/Farcaster/GitHub/wallet)، والبحث حسب الموقع/البلد، والحصول على بيانات الاعتماد والإثراء ببيانات GitHub."
+description_ms: "Kuiri data reputasi pembina melalui Talent Protocol API. Dapatkan kedudukan pembina, orang yang disahkan, selesaikan identiti (Twitter/Farcaster/GitHub/dompet), cari mengikut lokasi/negara, dapatkan kelayakan dan perkayakan dengan data GitHub."
+description_vi: "Truy vấn dữ liệu uy tín nhà xây dựng qua Talent Protocol API. Lấy xếp hạng nhà xây dựng, người đã xác minh, phân giải danh tính (Twitter/Farcaster/GitHub/wallet), tìm kiếm theo vị trí/quốc gia/khu vực, lấy thông tin xác thực và làm phong phú bằng dữ liệu GitHub."
 
 ---
 

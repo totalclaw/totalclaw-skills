@@ -1,6 +1,10 @@
 ---
 name: claude-max-proxy-setup
 description: 当代理或开发人员想要降低 Claude API 成本、通过 Claude Max 或 Pro 订阅而不是按令牌计费路由请求或为 OpenClaw 或任何 OpenAI 兼容客户端设置 claude-max-api-proxy 时使用
+description_en: "When an agent or developer wants to reduce Claude API costs, route requests through Claude Max or Pro subscription instead of per-token billing, or for OpenClaw or any OpenAI compliant client Settings Used when claude-max-api-proxy"
+description_ar: "عندما يريد وكيل أو مطور تقليل Claude API تكاليف، قم بتوجيه الطلبات من خلال Claude اشتراك Max أو Pro بدلاً من الفوترة لكل رمز مميز، أو لـ OpenClaw أو أي عميل متوافق مع OpenAI الإعدادات يُستخدم عندما claude-max-api-proxy"
+description_ms: "Gunakan apabila ejen atau pembangun ingin mengurangkan kos Claude API, menghalakan permintaan melalui langganan Claude Max atau Pro dan bukannya pengebilan setiap token, atau menggunakan claude-max-api-proxy untuk OpenClaw atau mana-mana klien serasi OpenAI Tetapan."
+description_vi: "Dùng khi agent hoặc nhà phát triển muốn giảm chi phí Claude API, định tuyến yêu cầu qua đăng ký Claude Max hoặc Pro thay vì tính phí theo token hoặc dùng claude-max-api-proxy cho OpenClaw hoặc bất kỳ ứng dụng khách tương thích OpenAI Cài đặt."
 homepage: https://github.com/atalovesyou/claude-max-api-proxy
 ---
 

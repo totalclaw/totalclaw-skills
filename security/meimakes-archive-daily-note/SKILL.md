@@ -1,6 +1,10 @@
 ---
 name: archive-daily-note
 description: 使用 Obsidian CLI 移动命令自动将昨天的 Obsidian 每日笔记移动到过去/存档文件夹中以保留 wiki 链接。
+description_en: "Use the Obsidian CLI move command to automatically move yesterday's Obsidian daily notes to the past/archives folder to preserve the wiki link."
+description_ar: "استخدم أمر Obsidian CLI move لنقل ملاحظات Obsidian اليومية بالأمس تلقائيًا إلى مجلد الماضي/الأرشيف للحفاظ على رابط wiki."
+description_ms: "Gunakan arahan mudah alih Obsidian CLI untuk memindahkan nota harian Obsidian semalam secara automatik ke folder lampau/arkib bagi mengekalkan pautan wiki."
+description_vi: "Sử dụng lệnh di chuyển Obsidian CLI để tự động chuyển ghi chú hàng ngày Obsidian của hôm qua vào thư mục quá khứ/lưu trữ nhằm giữ nguyên liên kết wiki."
 metadata: {"openclaw":{"requires":{"bins":["obsidian"]}}}
 ---
 

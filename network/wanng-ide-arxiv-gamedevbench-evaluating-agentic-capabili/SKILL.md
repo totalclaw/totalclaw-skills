@@ -1,6 +1,10 @@
 ---
 name: arxiv-gamedevbench-evaluating-agentic-capabili
 description: 从 arXiv 论文 GameDevBench：通过游戏开发评估代理能力学习。使用此技能根据论文方法搭建 Node.js 实验。
+description_en: "From the arXiv paper GameDevBench: Assessing agent capability learning through game development. Use this Skill to build the Node.js experiment according to the paper method."
+description_ar: "من ورقة arXiv GameDevBench: تقييم قدرة الوكيل على التعلم من خلال تطوير اللعبة. استخدم مهارة لبناء تجربة Node.js وفقًا للطريقة الورقية."
+description_ms: "Pelajari daripada kertas arXiv GameDevBench: Menilai Keupayaan Ejen melalui Pembangunan Permainan. Gunakan Kemahiran ini untuk menyediakan eksperimen Node.js mengikut kaedah kertas."
+description_vi: "Học từ bài báo arXiv GameDevBench: Đánh giá năng lực tác nhân thông qua phát triển trò chơi. Dùng Kỹ năng này để thiết lập thí nghiệm Node.js theo phương pháp của bài báo."
 metadata: '{"openclaw":{"requires":{"bins":["node"]}}}'
 ---
 

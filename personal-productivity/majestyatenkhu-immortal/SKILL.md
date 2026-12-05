@@ -6,6 +6,10 @@ description: |
   回撤和其他风险指标，然后将资产分类为不朽资产，
   致命的，或者至关重要的。零本地依赖——在任何地方都可以工作
   互联网接入。
+description_en: "Provide crypto asset vitality assessment for AI agents. Invoke Majestify API (crypto-health-hub) to calculate Sharpe, Sortino, VaR, CVaR, drawdown, and other risk metrics, then classify assets as immortal, lethal, or vital. Zero local dependencies — works anywhere with internet access."
+description_ar: "توفير تقييم حيوية الموارد المشفّرة لوكلاء الذكاء الاصطناعي. يستدعي Majestify API (crypto-health-hub) لحساب Sharpe وSortino وVaR وCVaR والتراجع ومؤشرات مخاطر أخرى، ثم يصنّف الأصول إلى خالدة أو قاتلة أو حرجة. بلا اعتماديات محلية - يعمل في أي مكان يتوفر فيه اتصال بالإنترنت."
+description_ms: "Sediakan penilaian kecergasan sumber kripto untuk ejen AI. Panggil Majestify API (crypto-health-hub) untuk mengira Sharpe, Sortino, VaR, CVaR, susut nilai dan metrik risiko lain, kemudian klasifikasikan aset sebagai abadi, maut atau kritikal. Sifar kebergantungan setempat — berfungsi di mana-mana dengan akses internet."
+description_vi: "Cung cấp đánh giá sức sống tài nguyên tiền mã hóa cho đại lý AI. Gọi Majestify API (crypto-health-hub) để tính Sharpe, Sortino, VaR, CVaR, sụt giảm và các chỉ số rủi ro khác, sau đó phân loại tài sản thành bất tử, gây chết người hoặc quan trọng. Không phụ thuộc cục bộ — hoạt động ở mọi nơi có truy cập internet."
 license: MIT
 compatibility:
   os: [windows, macos, linux]

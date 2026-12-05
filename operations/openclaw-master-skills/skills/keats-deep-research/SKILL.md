@@ -1,6 +1,10 @@
 ---
 name: academic-deep-research
 description: Transparent, rigorous research with full methodology — not a black-box API wrapper. Conducts exhaustive investigation through mandated 2-cycle research per theme, APA 7th citations, evidence hierarchy, and 3 user checkpoints. Self-contained using native OpenClaw tools (web_search, web_fetch, sessions_spawn). Use for literature reviews, competitive intelligence, or any research requiring academic rigor and reproducibility.
+description_zh: "透明、严谨的研究，提供完整方法论——而非黑盒 API 封装。通过每个主题强制两轮研究、APA 第7版引用、证据层级和3个用户检查点进行详尽调查。使用 TotalClaw 原生工具（web_search、web_fetch、sessions_spawn）自包含运行。适用于文献综述、竞争情报或任何需要学术严谨性和可复现性的研究。"
+description_ar: "بحث شفاف وصارم مع منهجية كاملة — وليس مجرد غلاف لواجهة برمجة تطبيقات صندوق أسود. يجري تحقيقًا شاملًا عبر دورتي بحث إلزاميتين لكل موضوع، واستشهادات APA 7th، وتسلسل هرمي للأدلة، و3 نقاط تحقق للمستخدم. مكتفٍ ذاتيًا باستخدام أدوات TotalClaw الأصلية (web_search، web_fetch، sessions_spawn). يُستخدم لمراجعات الأدبيات، أو الاستخبارات التنافسية، أو أي بحث يتطلب صرامة أكاديمية وقابلية للتكرار."
+description_ms: "Penyelidikan telus dan teliti dengan metodologi penuh — bukan pembalut API kotak hitam. Menjalankan siasatan menyeluruh melalui penyelidikan 2 kitaran wajib bagi setiap tema, sitasi APA ke-7, hierarki bukti dan 3 titik semak pengguna. Berdiri sendiri menggunakan alat asli TotalClaw (web_search, web_fetch, sessions_spawn). Gunakan untuk ulasan literatur, risikan persaingan atau penyelidikan yang memerlukan ketelitian akademik dan kebolehulangan."
+description_vi: "Nghiên cứu minh bạch, chặt chẽ với phương pháp luận đầy đủ — không phải lớp bọc API hộp đen. Tiến hành điều tra toàn diện qua nghiên cứu 2 chu kỳ bắt buộc cho mỗi chủ đề, trích dẫn theo APA 7th, phân cấp bằng chứng và 3 điểm kiểm tra với người dùng. Tự chứa bằng các công cụ gốc của TotalClaw (web_search, web_fetch, sessions_spawn). Dùng cho tổng quan tài liệu, tình báo cạnh tranh hoặc bất kỳ nghiên cứu nào cần độ chặt chẽ học thuật và khả năng tái lập."
 homepage: https://github.com/kesslerio/academic-deep-research-clawhub-skill
 metadata:
   openclaw:

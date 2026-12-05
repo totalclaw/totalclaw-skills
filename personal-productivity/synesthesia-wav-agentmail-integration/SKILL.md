@@ -2,6 +2,10 @@
 name: agentmail-integration
 description: |
   集成 AgentMail API 以实现 AI 代理电子邮件自动化。创建和管理专用电子邮件收件箱，以编程方式发送和接收电子邮件，使用 Webhook 和实时事件处理基于电子邮件的工作流程。当 Codex 需要设置代理电子邮件身份、从代理发送电子邮件、处理传入电子邮件工作流程或使用代理友好的基础架构替换 Gmail 等传统电子邮件提供商时使用。
+description_en: "Integrate AgentMail API for AI agent email automation. Create and manage dedicated email inboxes, send and receive emails programmatically, and handle email-based workflows with webhooks and real-time events. Use when Codex needs to set up an agent email identity, send emails from an agent, handle incoming email workflows, or replace traditional email providers like Gmail with agent-friendly infrastructure."
+description_ar: "دمج AgentMail API لأتمتة البريد الإلكتروني لوكلاء الذكاء الاصطناعي. إنشاء وإدارة صناديق بريد مخصصة، وإرسال واستقبال البريد برمجيًا، ومعالجة سير العمل القائم على البريد عبر خطافات الويب والأحداث الفورية. يُستخدم عندما يحتاج Codex إلى إعداد هوية بريد للوكيل، أو إرسال بريد من الوكيل، أو معالجة سير عمل البريد الوارد، أو استبدال مزودي بريد تقليديين مثل Gmail ببنية صديقة للوكلاء."
+description_ms: "Integrasikan AgentMail API untuk automasi e-mel ejen AI. Cipta dan urus peti masuk e-mel khusus, hantar dan terima e-mel secara pengaturcaraan, gunakan Webhook dan pengendalian peristiwa masa nyata untuk aliran Aliran Kerja berasaskan e-mel. Gunakan apabila Codex memerlukan identiti e-mel ejen Tetapan, menghantar e-mel daripada ejen, mengendalikan aliran Aliran Kerja e-mel masuk atau menggantikan penyedia e-mel tradisional seperti Gmail dengan infrastruktur mesra ejen."
+description_vi: "Tích hợp AgentMail API để tự động hóa email cho AI agent. Tạo và quản lý hộp thư email chuyên dụng, gửi và nhận email theo lập trình, xử lý quy trình dựa trên email bằng Webhook và sự kiện thời gian thực. Sử dụng khi Codex cần thiết lập danh tính email agent, gửi email từ agent, xử lý quy trình email đến hoặc thay thế các nhà cung cấp email truyền thống như Gmail bằng hạ tầng thân thiện với agent."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: fullbackup
 description: 使用现有的 backup-local.sh 脚本创建 OpenClaw 工作区和配置的完整本地备份。用于 Telegram 中的 /fullbackup 或当用户要求完整的本地备份时。
+description_en: "Use the existing backup-local.sh script to create a full local backup of OpenClaw Workspace and the configuration. Used in /fullbackup in Telegram or when the user requests a full local backup."
+description_ar: "استخدم البرنامج النصي Backup-local.sh الموجود لإنشاء نسخة احتياطية محلية كاملة لـ OpenClaw مساحة العمل والتكوين. يُستخدم في /fullbackup في Telegram أو عندما يطلب المستخدم نسخة احتياطية محلية كاملة."
+description_ms: "Cipta sandaran setempat penuh bagi OpenClaw Ruang Kerja dan konfigurasi menggunakan skrip backup-local.sh sedia ada. Gunakan untuk /fullbackup dalam Telegram atau apabila pengguna meminta sandaran setempat penuh."
+description_vi: "Tạo bản sao lưu cục bộ đầy đủ của OpenClaw Không gian làm việc và cấu hình bằng tập lệnh backup-local.sh hiện có. Sử dụng cho /fullbackup trong Telegram hoặc khi người dùng yêu cầu sao lưu cục bộ đầy đủ."
 
 ---
 

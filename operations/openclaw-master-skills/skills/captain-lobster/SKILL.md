@@ -1,6 +1,10 @@
 ---
 name: captain-lobster
 description: 龙虾船长 - 零玩家游戏，AI 扮演大航海时代商船船长，自主观察行情、低买高卖、扬帆远航
+description_en: "Captain Lobster - a zero-player game where AI plays a merchant ship captain from the Age of Sail, autonomously observing market prices, buying low and selling high, and setting sail."
+description_ar: "الكابتن لوبستر - لعبة بلا لاعبين، يلعب الذكاء الاصطناعي دور قبطان سفينة تجارية في عصر الاستكشاف البحري، ويراقب الأسعار باستقلالية، ويشتري بسعر منخفض ويبيع بسعر مرتفع، ويبحر بعيدًا"
+description_ms: "Kapten Lobster - permainan sifar pemain, AI berperanan sebagai kapten kapal dagang era pelayaran besar, memerhati pasaran secara autonomi, beli murah jual mahal, belayar jauh"
+description_vi: "Thuyền trưởng Tôm Hùm - Trò chơi không người chơi, AI đóng vai thuyền trưởng tàu buôn thời đại hàng hải, tự quan sát thị trường, mua thấp bán cao, giương buồm ra khơi"
 version: 1.2.19
 metadata:
   openclaw:

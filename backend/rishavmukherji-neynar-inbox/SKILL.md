@@ -1,6 +1,10 @@
 ---
 name: neynar-inbox
 description: AI 代理的电子邮件。通过API创建邮箱、发送和接收电子邮件。没有浏览器，没有 OAuth。
+description_en: "AI agent's email. Create mailboxes, send and receive emails via API. No browser, no OAuth."
+description_ar: "البريد الإلكتروني لوكيل الذكاء الاصطناعي. قم بإنشاء صناديق بريد وإرسال واستقبال رسائل البريد الإلكتروني عبر API. لا يوجد متصفح، لا OAuth."
+description_ms: "E-mel untuk ejen AI. Cipta peti mel, hantar dan terima e-mel melalui API. Tiada pelayar, tiada OAuth."
+description_vi: "Email cho tác nhân AI. Tạo hộp thư, gửi và nhận email qua API. Không trình duyệt, không OAuth."
 metadata:
   author: neynar
   homepage: https://email.neynar.ai

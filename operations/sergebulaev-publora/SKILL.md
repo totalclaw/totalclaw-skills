@@ -6,6 +6,10 @@ description: |
   乳齿象，电报）。当用户想要发帖时使用这个技巧，
   计划、草稿、批量计划、管理工作区用户、配置 webhooks、
   或通过 Publora 检索 LinkedIn 分析。
+description_en: "Publora API — schedule and publish social media posts across 10 platforms (X/Twitter, LinkedIn, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon, Telegram). Use this skill when the user wants to post, schedule, draft, bulk-schedule, manage workspace users, configure webhooks, or retrieve LinkedIn analytics via Publora."
+description_ar: "Publora API — جدولة ونشر منشورات وسائل التواصل الاجتماعي على 10 منصات (X/Twitter، LinkedIn، Instagram، Threads، TikTok، YouTube، Facebook، Bluesky، Mastodon، Telegram). استخدم هذه المهارة عندما يريد المستخدم النشر أو الجدولة أو المسودات أو الجدولة المجمعة أو إدارة مستخدمي مساحة العمل أو تكوين webhooks أو استرداد تحليلات LinkedIn عبر Publora."
+description_ms: "Publora API — jadual dan terbitkan siaran media sosial pada 10 platform (X/Twitter, LinkedIn, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon, Telegram). Gunakan kemahiran ini apabila pengguna ingin menyiarkan, merancang, mendraf, merancang secara pukal, mengurus pengguna ruang kerja, mengkonfigurasi webhook, atau mendapatkan semula analitik LinkedIn melalui Publora."
+description_vi: "Publora API — lên lịch và đăng bài trên mạng xã hội trên 10 nền tảng (X/Twitter, LinkedIn, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon, Telegram). Dùng kỹ năng này khi người dùng muốn đăng bài, lên lịch, soạn nháp, lập kế hoạch hàng loạt, quản lý người dùng không gian làm việc, cấu hình webhook, hoặc truy xuất phân tích LinkedIn qua Publora."
 
 ---
 

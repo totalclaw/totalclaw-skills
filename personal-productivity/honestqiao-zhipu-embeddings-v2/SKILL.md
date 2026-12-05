@@ -1,6 +1,10 @@
 ---
 name: zhipu-embeddings
 description: 使用Zhipu（智谱）网络嵌入API来嵌入互联网。当用户请求网络嵌入、最新新闻或需要当前信息时使用。
+description_en: "Use Zhipu network embedding API to embed the Internet. Used when the user requests a web embed, the latest news, or needs current information."
+description_ar: "استخدم تضمين شبكة Zhipu API لتضمين الإنترنت. يُستخدم عندما يطلب المستخدم تضمين الويب، أو آخر الأخبار، أو يحتاج إلى معلومات حالية."
+description_ms: "Gunakan API pembenaman web Zhipu untuk membenamkan internet. Gunakan apabila pengguna meminta pembenaman web, berita terkini atau memerlukan maklumat semasa."
+description_vi: "Sử dụng API nhúng mạng Zhipu để nhúng Internet. Dùng khi người dùng yêu cầu nhúng web, tin tức mới nhất, hoặc cần thông tin hiện tại."
 allowed-tools: Bash(curl:*) Bash(jq:*)
 env:
   - ZHIPU_API_KEY

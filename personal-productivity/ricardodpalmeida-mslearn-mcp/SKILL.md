@@ -2,6 +2,10 @@
 name: mslearn-mcp
 description: |
   连接到 Microsoft Learn MCP 服务器以搜索 Microsoft 文档、获取特定文档页面并查找代码示例。当您需要查询 Microsoft Learn 文档、Azure 文档、.NET 文档或查找官方 Microsoft 代码示例时使用。与 mcporter 配合使用，实现基于工具的 MCP 交互。
+description_en: "Connect to the Microsoft Learn MCP server to search Microsoft documentation, fetch specific documentation pages, and find code samples. Use when you need to query Microsoft Learn docs, Azure docs, .NET docs, or find official Microsoft code samples. Works with mcporter for tool-based MCP interaction."
+description_ar: "الاتصال بخادم MCP لـ Microsoft Learn للبحث في وثائق Microsoft، وجلب صفحات وثائق محددة، والعثور على أمثلة كود. يُستخدم عندما تحتاج إلى الاستعلام عن وثائق Microsoft Learn أو وثائق Azure أو وثائق .NET أو العثور على أمثلة كود Microsoft الرسمية. يعمل مع mcporter لتفاعل MCP قائم على الأدوات."
+description_ms: "Sambung ke pelayan Microsoft Learn MCP untuk mencari dokumentasi Microsoft, dapatkan halaman dokumen tertentu dan cari contoh kod. Gunakan apabila anda perlu menyemak dokumentasi Microsoft Learn, dokumentasi Azure, dokumentasi .NET atau mencari contoh kod rasmi Microsoft. Gunakan bersama mcporter untuk interaksi MCP berasaskan alat."
+description_vi: "Kết nối tới máy chủ Microsoft Learn MCP để tìm kiếm tài liệu Microsoft, lấy trang tài liệu cụ thể và tìm ví dụ mã. Dùng khi bạn cần tra cứu tài liệu Microsoft Learn, tài liệu Azure, tài liệu .NET hoặc tìm ví dụ mã chính thức của Microsoft. Kết hợp với mcporter để có tương tác MCP dựa trên công cụ."
 
 ---
 

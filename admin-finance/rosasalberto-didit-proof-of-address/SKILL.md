@@ -6,6 +6,10 @@ description: |
   银行对账单、政府文件、从文件中提取地址、验证
   居住地址、实施地址验证或执行 PoA 检查
   使用迪迪特。支持 OCR 提取、地理编码、名称匹配和多页文档。
+description_en: "Integrate the Didit Proof of Address standalone API to verify address documents. Use when users want to verify proof of address, verify utility bills, bank statements, government documents, extract addresses from documents, verify residential addresses, implement address verification, or perform PoA checks with Didit. Supports OCR extraction, geocoding, name matching, and multi-page documents."
+description_ar: "دمج Didit Proof of Address المستقل API للتحقق من وثائق العنوان. يُستخدم عندما يريد المستخدم التحقق من إثبات العنوان، أو التحقق من فاتورة مرافق، أو كشف حساب بنكي، أو وثيقة حكومية، أو استخراج عنوان من ملف، أو التحقق من عنوان السكن، أو تنفيذ التحقق من العنوان، أو إجراء فحص PoA باستخدام Didit. يدعم استخراج OCR والترميز الجغرافي ومطابقة الأسماء والمستندات متعددة الصفحات."
+description_ms: "Integrasikan Didit Proof of Address API kendiri untuk mengesahkan dokumen alamat. Gunakan apabila pengguna ingin mengesahkan bukti alamat, mengesahkan bil utiliti, penyata bank, dokumen kerajaan, mengekstrak alamat daripada dokumen, mengesahkan alamat kediaman, melaksanakan pengesahan alamat atau melakukan semakan PoA menggunakan Didit. Menyokong pengekstrakan OCR, geokod, padanan nama dan dokumen berbilang halaman."
+description_vi: "Tích hợp Didit Proof of Address độc lập API để xác minh tài liệu địa chỉ. Sử dụng khi người dùng muốn xác minh bằng chứng địa chỉ, xác minh hóa đơn tiện ích, sao kê ngân hàng, tài liệu chính phủ, trích xuất địa chỉ từ tài liệu, xác minh địa chỉ cư trú, triển khai xác minh địa chỉ hoặc thực hiện kiểm tra PoA với Didit. Hỗ trợ trích xuất OCR, mã hóa địa lý, khớp tên và tài liệu nhiều trang."
 version: 1.0.0
 metadata:
   openclaw:

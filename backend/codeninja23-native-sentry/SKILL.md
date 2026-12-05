@@ -1,6 +1,10 @@
 ---
 name: sentry
 description: 通过 Sentry REST API 阅读 Sentry 问题、事件和生产错误。当用户想要检查错误、列出最近的问题、获取堆栈跟踪或总结生产运行状况时使用。需要具有只读范围的 SENTRY_AUTH_TOKEN。
+description_en: "Read Sentry issues, incidents, and production errors via Sentry REST API. Used when users want to check for errors, list recent issues, get stack traces, or summarize production health. Requires SENTRY_AUTH_TOKEN with read-only scope."
+description_ar: "اقرأ مشكلات Sentry والحوادث وأخطاء الإنتاج عبر Sentry REST API. يُستخدم عندما يريد المستخدمون التحقق من الأخطاء، أو إدراج المشكلات الأخيرة، أو الحصول على تتبعات المكدس، أو تلخيص سلامة الإنتاج. يتطلب SENTRY_AUTH_TOKEN بنطاق للقراءة فقط."
+description_ms: "Baca isu, peristiwa dan ralat pengeluaran Sentry melalui Sentry REST API. Gunakan apabila pengguna ingin menyemak ralat, menyenaraikan isu terkini, mendapatkan jejak tindanan atau merumuskan kesihatan pengeluaran. Memerlukan SENTRY_AUTH_TOKEN dengan skop baca sahaja."
+description_vi: "Đọc vấn đề, sự kiện và lỗi sản xuất của Sentry qua Sentry REST API. Dùng khi người dùng muốn kiểm tra lỗi, liệt kê vấn đề gần đây, lấy dấu vết ngăn xếp hoặc tóm tắt tình trạng sản xuất. Cần SENTRY_AUTH_TOKEN với phạm vi chỉ đọc."
 allowed-tools: Bash(python3:*), Bash(export:*)
 metadata: {"openclaw":{"emoji":"🐛","primaryEnv":"SENTRY_AUTH_TOKEN","requires":{"bins":["python3"],"env":["SENTRY_AUTH_TOKEN"]}}}
 ---

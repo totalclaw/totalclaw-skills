@@ -1,6 +1,10 @@
 ---
 name: youtube-ai-videos
 description: 使用 YouTube Data API v3 从精选频道获取最新的 AI 相关 YouTube 视频并按关键字过滤
+description_en: "Get the latest AI related YouTube videos from curated channels and filter by keyword using YouTube Data API v3"
+description_ar: "احصل على أحدث مقاطع فيديو YouTube ذات الصلة بالذكاء الاصطناعي من القنوات المنسقة وقم بالتصفية حسب الكلمات الرئيسية باستخدام بيانات YouTube API v3"
+description_ms: "Gunakan YouTube Data API v3 untuk mendapatkan video YouTube berkaitan AI terkini daripada saluran terpilih dan menapis mengikut kata kunci"
+description_vi: "Sử dụng YouTube Data API v3 để lấy video YouTube mới nhất liên quan đến AI từ các kênh được chọn và lọc theo từ khóa"
 requiresEnvVars:
   - YOUTUBE_API_KEY
 ---

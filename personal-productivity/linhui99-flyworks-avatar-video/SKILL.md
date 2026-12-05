@@ -1,6 +1,10 @@
 ---
 name: flyworks-avatar-video
 description: 使用 Flyworks（又名 HiFly）数字人类生成视频。从图像创建会说话的照片视频，使用带有 TTS 的公共头像，或克隆声音以获取自定义音频。
+description_en: "Generate video using Flyworks (aka HiFly) digital humans. Create talking photo videos from images, use public avatars with TTS, or clone voices for custom audio."
+description_ar: "قم بإنشاء فيديو باستخدام البشر الرقميين Flyworks (المعروف أيضًا باسم HiFly). قم بإنشاء مقاطع فيديو صورية ناطقة من الصور، أو استخدم الصور الرمزية العامة مع تحويل النص إلى كلام (TTS)، أو استنساخ الأصوات للحصول على صوت مخصص."
+description_ms: "Jana video menggunakan manusia digital Flyworks (juga dikenali sebagai HiFly). Cipta video foto bercakap daripada imej, gunakan avatar awam dengan TTS, atau klon suara untuk mendapatkan audio tersuai."
+description_vi: "Tạo video người kỹ thuật số bằng Flyworks (hay còn gọi là HiFly). Tạo video ảnh biết nói từ hình ảnh, dùng avatar công khai với TTS, hoặc nhân bản giọng nói để có âm thanh tùy chỉnh."
 license: MIT
 compatibility: Requires Python 3 and network access to hfw-api.hifly.cc
 ---

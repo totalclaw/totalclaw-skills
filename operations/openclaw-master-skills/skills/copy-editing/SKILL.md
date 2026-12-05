@@ -1,6 +1,11 @@
 ---
 name: copy-editing
 description: "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' or 'copy sweep.' This skill provides a systematic approach to editing marketing copy through multiple focused passes."
+description_zh: "当用户想要编辑、审阅或改进现有营销文案时使用。也适用于用户提到“编辑这段文案”“审阅我的文案”“文案反馈”“校对”“润色这段”“让它更好”或“文案全面检查”时。此技能通过多轮聚焦修改，提供系统化的营销文案编辑方法。"
+description_ar: >-
+  عندما يريد المستخدم تحرير نص تسويقي موجود أو مراجعته أو تحسينه. يُستخدم أيضًا عندما يذكر المستخدم "حرّر هذا النص" أو "راجع نصي" أو "ملاحظات على النص" أو "تدقيق لغوي" أو "صقل هذا" أو "اجعل هذا أفضل" أو "مسح النص". تقدم هذه المهارة نهجًا منهجيًا لتحرير النصوص التسويقية عبر عدة مراجعات مركزة.
+description_ms: "Apabila pengguna ingin menyunting, menyemak atau menambah baik salinan pemasaran sedia ada. Gunakan juga apabila pengguna menyebut 'sunting salinan ini,' 'semak salinan saya,' 'maklum balas salinan,' 'baca pruf,' 'perhalusi ini,' 'jadikan ini lebih baik' atau 'sapu salinan.' Kemahiran ini menyediakan pendekatan sistematik untuk menyunting salinan pemasaran melalui beberapa pusingan yang fokus."
+description_vi: "Khi người dùng muốn chỉnh sửa, đánh giá hoặc cải thiện bản sao tiếp thị hiện có. Cũng dùng khi người dùng nhắc đến 'chỉnh sửa bản sao này', 'đánh giá bản sao của tôi', 'phản hồi về bản sao', 'hiệu đính', 'trau chuốt cái này', 'làm cho tốt hơn' hoặc 'rà soát bản sao'. Kỹ năng này cung cấp cách tiếp cận có hệ thống để chỉnh sửa bản sao tiếp thị qua nhiều lượt tập trung."
 metadata:
   version: 1.1.0
 ---

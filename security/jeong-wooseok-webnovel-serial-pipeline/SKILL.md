@@ -2,6 +2,10 @@
 name: webnovel-serial-pipeline
 version: 0.1.4
 description: 构建并发布 Quartz 托管的韩国网络小说系列（草稿→封面→webp→剧集 md→lint→发布）。使用 Nano Banana Pro + ffmpeg。
+description_en: "Build and publish a Korean web novel series hosted by Quartz (draft → cover → webp → episode md → lint → publish). Using Nano Banana Pro + ffmpeg."
+description_ar: "قم ببناء ونشر سلسلة روايات ويب كورية باستضافة Quartz (مسودة ← غلاف ← webp ← حلقة md ← lint ← نشر). باستخدام Nano Banana Pro + ffmpeg."
+description_ms: "Bina dan terbitkan siri novel web Korea yang dihoskan Quartz (draf→kulit→webp→episod md→lint→terbit). Gunakan Nano Banana Pro + ffmpeg."
+description_vi: "Xây dựng và phát hành loạt tiểu thuyết mạng Hàn Quốc được lưu trữ trên Quartz (bản nháp→bìa→webp→tập md→lint→phát hành). Sử dụng Nano Banana Pro + ffmpeg."
 
 ---
 

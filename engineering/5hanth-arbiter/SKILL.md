@@ -1,6 +1,10 @@
 ---
 name: arbiter
 description: 将决策推送给 Arbiter Zebu 进行异步人工审核。当您需要人工输入计划、架构选择或在继续之前获得批准时使用。
+description_en: "Push decisions to Arbiter Zebu for asynchronous human review. Use when you need manual input of plans, architectural choices, or approval before proceeding."
+description_ar: "ادفع القرارات إلى Arbiter Zebu لإجراء مراجعة بشرية غير متزامنة. استخدمه عندما تحتاج إلى إدخال يدوي للخطط أو الاختيارات المعمارية أو الموافقة قبل المتابعة."
+description_ms: "Hantar keputusan kepada Arbiter Zebu untuk semakan manusia tak segerak. Gunakan apabila anda memerlukan input manusia untuk pelan, pilihan seni bina atau kelulusan sebelum meneruskan."
+description_vi: "Đẩy quyết định đến Arbiter Zebu để con người xem xét bất đồng bộ. Dùng khi bạn cần con người nhập kế hoạch, lựa chọn kiến trúc hoặc phê duyệt trước khi tiếp tục."
 metadata: {"openclaw":{"requires":{"bins":["arbiter-push"]}}}
 ---
 

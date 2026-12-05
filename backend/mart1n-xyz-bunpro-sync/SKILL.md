@@ -2,6 +2,10 @@
 name: bunpro-sync
 description: |
   将 Bunpro 日语语法学习进度从 API 同步到本地存储以进行分析和见解。当用户想要备份其 Bunpro 进度、跟踪语法掌握情况、分析复习模式或监控 JLPT 水平进展时使用。可与社区记录的 Bunpro Frontend API 配合使用。
+description_en: "Sync Bunpro Japanese grammar study progress from API to local storage for analysis and insights. Use when the user wants to back up their Bunpro progress, track grammar mastery, analyze review patterns, or monitor JLPT level progress. Works with the community-recorded Bunpro Frontend API."
+description_ar: "مزامنة تقدم تعلم قواعد اللغة اليابانية في Bunpro من API إلى التخزين المحلي للتحليل والرؤى. استخدمها عندما يريد المستخدم نسخ تقدمه في Bunpro احتياطيًا، أو تتبع إتقان القواعد، أو تحليل أنماط المراجعة، أو مراقبة التقدم في مستويات JLPT. تعمل مع واجهة Bunpro الأمامية المسجلة من المجتمع API."
+description_ms: "Segerakkan kemajuan pembelajaran tatabahasa Jepun Bunpro daripada API ke storan setempat untuk analisis dan pandangan. Gunakan apabila pengguna ingin membuat sandaran kemajuan Bunpro, menjejak penguasaan tatabahasa, menganalisis corak ulang kaji atau memantau kemajuan tahap JLPT. Boleh digunakan bersama Bunpro Frontend API yang direkodkan komuniti."
+description_vi: "Đồng bộ tiến độ học ngữ pháp tiếng Nhật Bunpro từ API vào lưu trữ cục bộ để phân tích và hiểu biết. Dùng khi người dùng muốn sao lưu tiến độ Bunpro, theo dõi mức độ nắm ngữ pháp, phân tích mẫu ôn tập hoặc giám sát tiến độ cấp JLPT. Có thể dùng với Bunpro Frontend API do cộng đồng ghi lại."
 version: 1.0.0
 metadata:
   openclaw:

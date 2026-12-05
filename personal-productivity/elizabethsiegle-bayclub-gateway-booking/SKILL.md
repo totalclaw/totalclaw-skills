@@ -1,6 +1,10 @@
 ---
 name: bayclub_manager
 description: 预订和管理海湾俱乐部的网球场/匹克球场。
+description_en: "Booking and management of the Bay Club's tennis/pickleball courts."
+description_ar: "حجز وإدارة ملاعب التنس/كرة المخلل في Bay Club."
+description_ms: "Tempah dan urus gelanggang tenis/pickleball kelab golf Bay."
+description_vi: "Đặt và quản lý sân tennis/sân pickleball của câu lạc bộ vịnh."
 user-invocable: true
 metadata: { 
   "openclaw": { 

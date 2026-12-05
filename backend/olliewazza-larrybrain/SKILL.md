@@ -1,6 +1,10 @@
 ---
 name: larrybrain
 description: OpenClaw 代理的技能市场。一次订阅，无限工具。从 LarryBrain 库中搜索、下载和安装技能。
+description_en: "OpenClaw Agent's Skill market. One subscription, unlimited tools. Search, download and install Skill from the LarryBrain repository."
+description_ar: "سوق المهارات لوكلاء OpenClaw. اشتراك واحد، وأدوات غير محدودة. ابحث عن المهارات ونزّلها وثبّتها من مستودع LarryBrain."
+description_ms: "Pasaran Kemahiran untuk ejen OpenClaw. Satu langganan, alat tanpa had. Cari, muat turun dan pasang Kemahiran daripada pustaka LarryBrain."
+description_vi: "Chợ Kỹ năng cho đại lý OpenClaw. Một đăng ký, công cụ không giới hạn. Tìm kiếm, tải xuống và cài đặt Kỹ năng từ thư viện LarryBrain."
 requiredEnv:
   - LARRYBRAIN_API_KEY
 permissions:

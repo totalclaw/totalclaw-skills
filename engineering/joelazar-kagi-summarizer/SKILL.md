@@ -1,6 +1,10 @@
 ---
 name: kagi-summarizer
 description: 使用 Kagi 的 Universal Summarizer API 总结任何 URL 或文本。支持多种引擎（包括企业级 Muriel 模型）、要点要点以及 28 种语言的输出翻译。当您需要文章、论文、视频记录或任何文档的高质量摘要时使用。
+description_en: "Summarize any URL or text using Kagi's Universal Summarizer API. Supports multiple Engine (including enterprise-grade Muriel models), bullet points, and output translations in 28 languages. Use when you need a high-quality summary of an article, paper, video recording or any document."
+description_ar: "قم بتلخيص أي URL أو نص باستخدام الملخص العالمي الخاص بـ Kagi API. يدعم العديد من محرك (بما في ذلك نماذج Muriel على مستوى المؤسسات)، والنقاط النقطية، وترجمات الإخراج بـ 28 لغة. استخدمه عندما تحتاج إلى ملخص عالي الجودة لمقالة أو ورقة أو تسجيل فيديو أو أي مستند."
+description_ms: "Ringkaskan mana-mana URL atau teks menggunakan Universal Summarizer API Kagi. Menyokong pelbagai Enjin (termasuk model Muriel peringkat perusahaan), ringkasan poin utama dan terjemahan output dalam 28 bahasa. Gunakan apabila anda memerlukan ringkasan berkualiti tinggi untuk artikel, kertas, transkrip video atau mana-mana dokumen."
+description_vi: "Tóm tắt bất kỳ URL hoặc văn bản nào bằng Universal Summarizer API của Kagi. Hỗ trợ nhiều Công cụ (bao gồm mô hình Muriel cấp doanh nghiệp), tóm tắt dạng gạch đầu dòng và dịch đầu ra sang 28 ngôn ngữ. Dùng khi bạn cần bản tóm tắt chất lượng cao cho bài viết, bài báo khoa học, bản ghi video hoặc bất kỳ tài liệu nào."
 
 ---
 

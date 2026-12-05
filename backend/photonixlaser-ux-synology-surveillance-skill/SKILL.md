@@ -1,6 +1,10 @@
 ---
 name: synology-surveillance
 description: 通过 Web API 控制 Synology Surveillance Station 摄像机。使用此技能进行快照、直播、录制、PTZ 控制和事件监控。需要带有 Surveillance Station 的 Synology NAS。
+description_en: "Control Synology Surveillance Station cameras via the web API. Use this Skill for snapshots, live streaming, recording, PTZ control and event monitoring. Requires Synology NAS with Surveillance Station."
+description_ar: "التحكم بكاميرات محطة المراقبة Synology عبر الويب API. استخدم هذا مهارة للقطات والبث المباشر والتسجيل والتحكم في PTZ ومراقبة الأحداث. يتطلب Synology NAS مع محطة المراقبة."
+description_ms: "Kawal kamera Synology Surveillance Station melalui Web API. Gunakan Kemahiran ini untuk tangkapan, strim langsung, rakaman, kawalan PTZ dan pemantauan peristiwa. Memerlukan Synology NAS dengan Surveillance Station."
+description_vi: "Điều khiển camera Synology Surveillance Station qua Web API. Sử dụng Kỹ năng này để chụp ảnh, phát trực tiếp, ghi hình, điều khiển PTZ và giám sát sự kiện. Yêu cầu NAS Synology có Surveillance Station."
 
 ---
 

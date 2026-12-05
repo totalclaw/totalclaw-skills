@@ -2,6 +2,13 @@
 name: volcengine-web-search
 description: |
   使用volcengine web_search.py​​​​ 脚本搜索网页并获取结果，准备清晰且具体的“查询”。运行脚本“python scripts/web_search.py​​​​ "query"`。根据返回的摘要列表组织答案，不要添加或猜测内容。
+description_en: "Warm Wm Volcengine Web Search skill for structured, reliable execution of this type of task."
+description_ar: >-
+  استخدم سكربت volcengine web_search.py للبحث في الويب والحصول على النتائج، مع إعداد "استعلام" واضح ومحدد. شغّل السكربت "python scripts/web_search.py \"query\"`. نظّم الإجابة بناءً على قائمة الملخصات المُعادة، دون إضافة أو تخمين محتوى.
+description_ms: >-
+  Gunakan skrip volcengine web_search.py​​​​ untuk mencari web dan mendapatkan hasil; sediakan "query" yang jelas dan khusus. Jalankan skrip "python scripts/web_search.py​​​​ \"query\"`. Susun jawapan berdasarkan senarai ringkasan yang dikembalikan, jangan tambah atau meneka kandungan.
+description_vi: >-
+  Sử dụng script volcengine web_search.py​​​​ để tìm kiếm web và lấy kết quả, chuẩn bị "truy vấn" rõ ràng và cụ thể. Chạy script "python scripts/web_search.py​​​​ \"query\"`. Tổ chức câu trả lời dựa trên danh sách tóm tắt được trả về, không thêm hoặc đoán nội dung.
 license: Complete terms in LICENSE.txt
 ---
 

@@ -2,6 +2,14 @@
 name: idea-validation
 description: |
   在投入时间或金钱之前验证商业想法。每当个体企业家有一个原始想法并需要一个结构化流程来根据现实对其进行压力测试时，就可以使用它——涵盖问题定义、需求证据、竞争环境、客户发现、风险最大的假设测试以及评分的通过/不通过决策。触发诸如“验证我的想法”、“这个想法是否值得构建”、“我应该追求这个”、“测试我的商业想法”、“这个想法有效吗”等短语。
+description_en: >-
+  Validate a business idea before investing time or money. Use whenever a solo entrepreneur has a raw idea and needs a structured process to stress-test it against reality — covering problem definition, demand evidence, competitive landscape, customer discovery, riskiest-assumption testing, and a scored pass/fail decision. Triggers on phrases like "validate my idea", "is this idea worth building", "should I pursue this", "test my business idea", "does this idea work".
+description_ar: >-
+  تحقق من فكرة تجارية قبل استثمار الوقت أو المال. يُستخدم كلما كان لدى رائد الأعمال الفردي فكرة خام ويحتاج إلى عملية منظمة لاختبارها مقابل الواقع — تشمل تعريف المشكلة، وأدلة الطلب، والمشهد التنافسي، واكتشاف العملاء، واختبار الافتراضات الأكثر خطورة، وقرار اجتياز/عدم اجتياز مُقيَّم. تُفعَّل عند عبارات مثل "تحقق من فكرتي"، "هل تستحق هذه الفكرة البناء"، "هل يجب أن أسعى وراء هذا"، "اختبر فكرتي التجارية"، "هل تعمل هذه الفكرة".
+description_ms: >-
+  Sahkan idea perniagaan sebelum melabur masa atau wang. Setiap kali usahawan individu mempunyai idea mentah dan memerlukan proses berstruktur untuk menguji tekanan terhadap realiti, ia boleh digunakan — merangkumi definisi masalah, bukti keperluan, landskap persaingan, penemuan pelanggan, ujian andaian paling berisiko serta keputusan lulus/gagal yang dinilai. Mencetuskan frasa seperti "sahkan idea saya", "adakah idea ini patut dibina", "patutkah saya mengejar ini", "uji idea perniagaan saya", "adakah idea ini berkesan".
+description_vi: >-
+  Xác minh ý tưởng kinh doanh trước khi đầu tư thời gian hoặc tiền bạc. Dùng bất cứ khi nào doanh nhân cá nhân có ý tưởng thô và cần quy trình có cấu trúc để kiểm tra áp lực dựa trên thực tế — bao gồm xác định vấn đề, bằng chứng nhu cầu, bối cảnh cạnh tranh, khám phá khách hàng, kiểm tra giả định rủi ro nhất và quyết định đạt/không đạt có chấm điểm. Kích hoạt các cụm từ như "xác minh ý tưởng của tôi", "ý tưởng này có đáng xây dựng không", "tôi có nên theo đuổi điều này không", "kiểm tra ý tưởng kinh doanh của tôi", "ý tưởng này có hiệu quả không".
 
 ---
 

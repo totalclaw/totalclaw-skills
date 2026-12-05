@@ -1,6 +1,10 @@
 ---
 name: swift-concurrency-expert
 description: Swift 6.2+ 的 Swift 并发审查和修复。当要求检查 Swift 并发使用情况、提高并发合规性或修复功能或文件中的 Swift 并发编译器错误时使用。
+description_en: "Swift concurrency review and fixes for Swift 6.2+. Use when asked to check Swift concurrency usage, improve concurrency compliance, or fix Swift concurrency compiler errors in features or files."
+description_ar: "مراجعة التزامن السريع وإصلاحات لـ Swift 6.2+. استخدمه عندما يُطلب منك التحقق من استخدام التزامن في Swift، أو تحسين التوافق مع التزامن، أو إصلاح أخطاء مترجم التزامن في Swift في الميزات أو الملفات."
+description_ms: "Semakan dan pembaikan konkurensi Swift 6.2+. Gunakan apabila diminta menyemak penggunaan konkurensi Swift, meningkatkan pematuhan konkurensi atau membaiki ralat pengkompil konkurensi Swift dalam ciri atau fail."
+description_vi: "Xem xét và sửa lỗi Swift Concurrency cho Swift 6.2+. Dùng khi được yêu cầu kiểm tra việc sử dụng Swift Concurrency, cải thiện tính tuân thủ concurrency hoặc sửa lỗi biên dịch Swift Concurrency trong tính năng hoặc tệp."
 
 ---
 

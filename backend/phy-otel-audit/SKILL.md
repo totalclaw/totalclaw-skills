@@ -2,6 +2,10 @@
 name: phy-otel-audit
 description: |
   OpenTelemetry 仪器覆盖审核员。扫描 Node.js/Python/Go/Java 源代码以检测丢失或配置错误的 OTel 检测 — 没有跨度的 HTTP 处理程序、跟踪上下文之外的数据库调用、丢失资源属性、未记录跨度错误、未传播行李、首次导入前未初始化 SDK、采样器配置错误等。输出每个文件的覆盖率分数和可操作的修复片段。零外部依赖。
+description_en: "OpenTelemetry instrumentation coverage auditor. Scans Node.js/Python/Go/Java source code to detect missing or misconfigured OTel instrumentation — HTTP handlers without spans, database calls outside trace context, missing resource attributes, unrecorded span errors, unpropagated baggage, SDK not initialized before first import, misconfigured samplers, and more. Outputs per-file coverage scores and actionable fix snippets. Zero external dependencies."
+description_ar: "مدقق تغطية أدوات OpenTelemetry. يفحص شيفرة Node.js/Python/Go/Java بحثًا عن أدوات OTel مفقودة أو خاطئة التهيئة — معالجات HTTP بلا spans، واستدعاءات قواعد بيانات خارج سياق التتبع، وخصائص موارد مفقودة، وأخطاء spans غير مسجلة، وحمولات غير منشورة، و SDK غير مهيأ قبل أول استيراد، وتهيئة sampler خاطئة، وغير ذلك. يُخرج درجة تغطية لكل ملف ومقاطع إصلاح قابلة للتنفيذ. بلا اعتماديات خارجية."
+description_ms: "Juruaudit liputan instrumentasi OpenTelemetry. Imbas kod sumber Node.js/Python/Go/Java untuk mengesan instrumentasi OTel yang hilang atau salah konfigurasi — pengendali HTTP tanpa span, panggilan pangkalan data di luar konteks jejak, atribut sumber yang hilang, ralat span tidak direkodkan, bagasi tidak disebarkan, SDK tidak dimulakan sebelum import pertama, konfigurasi pensampel yang salah dan lain-lain. Output skor liputan bagi setiap fail dan coretan pembetulan yang boleh diambil tindakan. Sifar kebergantungan luaran."
+description_vi: "Trình đánh giá phạm vi thiết bị OpenTelemetry. Quét mã nguồn Node.js/Python/Go/Java để phát hiện thiết bị OTel bị thiếu hoặc cấu hình sai — trình xử lý HTTP không có span, lệnh gọi cơ sở dữ liệu ngoài ngữ cảnh theo dõi, thuộc tính tài nguyên bị thiếu, lỗi span không được ghi, hành lý không được truyền, SDK chưa khởi tạo trước lần nhập đầu tiên, bộ lấy mẫu cấu hình sai, v.v. Xuất điểm phủ sóng cho mỗi tệp và đoạn sửa chữa có thể thực hiện. Không phụ thuộc bên ngoài."
 license: Apache-2.0
 metadata:
   author: PHY041

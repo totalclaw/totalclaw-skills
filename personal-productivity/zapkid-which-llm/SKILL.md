@@ -1,6 +1,10 @@
 ---
 name: Decision Economic Optimizer
 description: 具有 HTTP 402 付款和结果积分的确定性决策排名 API。
+description_en: "Deterministic decision ranking API with HTTP 402 payment and outcome points."
+description_ar: "تصنيف القرار الحتمي API مع HTTP 402 نقطة للدفع والنتيجة."
+description_ms: "API kedudukan keputusan deterministik dengan pembayaran 402 HTTP dan kredit hasil."
+description_vi: "API xếp hạng quyết định tất định với thanh toán 402 HTTP và điểm kết quả."
 version: 0.1.0
 homepage: https://which-llm.com
 credentials_required: true

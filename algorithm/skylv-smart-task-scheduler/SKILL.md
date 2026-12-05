@@ -1,5 +1,9 @@
 ---
 description: 具有优先级管理的上下文感知任务调度
+description_en: "Context-aware task scheduling with priority management"
+description_ar: "جدولة المهام مع مراعاة السياق مع إدارة الأولويات"
+description_ms: "Penjadualan tugas sedar konteks dengan pengurusan keutamaan"
+description_vi: "Lập lịch tác vụ nhận biết ngữ cảnh với quản lý ưu tiên"
 keywords: openclaw, skill, automation, ai-agent
 name: skylv-context-aware-scheduler
 triggers: context aware scheduler

@@ -1,6 +1,10 @@
 ---
 name: task-review-workflow
 description: 用于任务驱动开发的标准 PR 审查和合并工作流程。在审查链接到任务的程序员代理 PR、决定合并与更改请求、处理合并后操作（Trello + 分支清理）以及发送明确的结果移交时使用。
+description_en: "Standard PR review and merge Workflow process for mission-driven development. Used when reviewing programmer agent PRs linked to tasks, deciding on merge vs. change requests, handling post-merge actions (Trello + branch cleanup), and sending clear handovers of results."
+description_ar: "مراجعة العلاقات العامة القياسية ودمج عملية سير العمل للتطوير القائم على المهمة. يُستخدم عند مراجعة العلاقات العامة لوكيل المبرمج المرتبطة بالمهام، واتخاذ قرار بشأن طلبات الدمج مقابل طلبات التغيير، والتعامل مع إجراءات ما بعد الدمج (Trello + تنظيف الفرع)، وإرسال عمليات تسليم واضحة للنتائج."
+description_ms: "Aliran Kerja semakan PR standard dan penggabungan untuk pembangunan dipacu tugas. Gunakan semasa menyemak PR ejen pengaturcara yang dipautkan kepada tugas, memutuskan gabungan berbanding permintaan perubahan, mengendalikan tindakan selepas gabungan (Trello + pembersihan cawangan) dan menghantar serahan hasil yang jelas."
+description_vi: "Quy trình xem xét và hợp nhất PR tiêu chuẩn cho phát triển hướng tác vụ. Sử dụng khi xem xét PR của tác nhân lập trình được liên kết với tác vụ, quyết định hợp nhất so với yêu cầu thay đổi, xử lý các thao tác sau hợp nhất (Trello + dọn dẹp nhánh) và gửi bàn giao kết quả rõ ràng."
 
 ---
 

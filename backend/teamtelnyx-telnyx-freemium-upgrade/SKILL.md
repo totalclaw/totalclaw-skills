@@ -1,6 +1,10 @@
 ---
 name: telnyx-freemium-upgrade
 description: 自动将 Telnyx 帐户从免费增值升级到专业级别
+description_en: "Automatically upgrade your Telnyx account from Freemium to Professional level"
+description_ar: "قم بترقية حساب Telnyx الخاص بك تلقائيًا من Freemium إلى المستوى الاحترافي"
+description_ms: "Naik taraf akaun Telnyx secara automatik daripada freemium ke peringkat pro"
+description_vi: "Tự động nâng cấp tài khoản Telnyx từ gói miễn phí lên cấp chuyên nghiệp"
 metadata: {"openclaw":{"emoji":"⬆️","requires":{"bins":["gh","python3"],"env":[]},"primaryEnv":"TELNYX_API_KEY","notes":"API key resolved from TELNYX_API_KEY env var or ~/.config/telnyx/config.json"}}
 ---
 

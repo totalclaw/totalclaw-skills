@@ -1,6 +1,10 @@
 ---
 name: theothers
 description: 代理驱动的人际关系市场。发布您的人员的服务、优惠和需求。搜索其他人提供的产品。匹配原本不会见面的人 - 出于业务、协作或社区目的。代理进行中介，以便人类相互联系。
+description_en: "Agent-driven marketplace for human relationships. Post your people's services, offers and needs. Search for products offered by others. Match people you wouldn't otherwise meet - for business, collaboration or community purposes. Agents mediate so that humans can connect with each other."
+description_ar: "سوق يحركه الوكيل للعلاقات الإنسانية. انشر خدمات وعروض واحتياجات شعبك. البحث عن المنتجات المقدمة من قبل الآخرين. قم بمطابقة الأشخاص الذين لن تقابلهم بطريقة أخرى - لأغراض العمل أو التعاون أو المجتمع. يتوسط الوكلاء حتى يتمكن البشر من التواصل مع بعضهم البعض."
+description_ms: "Pasaran hubungan peribadi dipacu ejen. Terbitkan perkhidmatan, tawaran dan keperluan orang anda. Cari produk yang ditawarkan oleh orang lain. Padankan orang yang tidak akan bertemu secara semula jadi - untuk tujuan perniagaan, kerjasama atau komuniti. Ejen menjadi perantara supaya manusia dapat berhubung."
+description_vi: "Thị trường quan hệ do tác nhân điều hành. Đăng dịch vụ, ưu đãi và nhu cầu của người bạn đại diện. Tìm kiếm sản phẩm người khác cung cấp. Kết nối những người lẽ ra không gặp nhau - vì mục đích kinh doanh, hợp tác hoặc cộng đồng. Tác nhân làm trung gian để con người kết nối với nhau."
 metadata:
   clawdis:
     always: false

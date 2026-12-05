@@ -2,6 +2,14 @@
 name: ai-labs-builder
 description: |
   AI Labs Builder - 创建现代网站、AI 应用程序、仪表板和自动化工作流程。用于通过 Next.js、TypeScript、Tailwind、shadcn/ui 和 MCP 集成构建生产就绪项目的统一系统。在创建新项目、构建 AI 功能、设计仪表板或自动化工作流程时使用。触发器包括“创建网站”、“构建人工智能应用程序”、“制作仪表板”、“设置工作流程”或任何项目创建请求。
+description_en: >-
+  AI Labs Builder - Create modern websites, AI applications, dashboards, and automated workflows. A unified system for building production-ready projects with Next.js, TypeScript, Tailwind, shadcn/ui, and MCP integration. Use when creating new projects, building AI features, designing dashboards, or automating workflows. Triggers include "create a website", "build an AI app", "make a dashboard", "set up a workflow", or any project creation request.
+description_ar: >-
+  AI Labs Builder - إنشاء مواقع ويب حديثة وتطبيقات ذكاء اصطناعي ولوحات معلومات وسير عمل مؤتمت. نظام موحد لبناء مشاريع جاهزة للإنتاج عبر Next.js وTypeScript وTailwind وshadcn/ui وتكامل MCP. يُستخدم عند إنشاء مشروع جديد أو بناء ميزات ذكاء اصطناعي أو تصميم لوحة معلومات أو أتمتة سير عمل. تشمل المحفزات "إنشاء موقع ويب" و"بناء تطبيق ذكاء اصطناعي" و"إنشاء لوحة معلومات" و"إعداد سير عمل" أو أي طلب إنشاء مشروع.
+description_ms: >-
+  Pembina AI Labs - mencipta laman web moden, aplikasi AI, papan pemuka dan automasi aliran kerja. Sistem bersepadu untuk membina projek sedia produksi dengan Next.js, TypeScript, Tailwind, shadcn/ui dan integrasi MCP. Gunakan semasa mencipta projek baharu, membina ciri AI, mereka bentuk papan pemuka atau automasi aliran kerja. Pencetus termasuk "cipta laman web", "bina aplikasi AI", "buat papan pemuka", "automasi aliran kerja" atau sebarang permintaan penciptaan projek.
+description_vi: >-
+  AI Labs Builder - Tạo website hiện đại, ứng dụng AI, bảng điều khiển và quy trình tự động hóa. Hệ thống thống nhất để xây dựng dự án sẵn sàng sản xuất qua Next.js, TypeScript, Tailwind, shadcn/ui và tích hợp MCP. Dùng khi tạo dự án mới, xây dựng tính năng AI, thiết kế bảng điều khiển hoặc quy trình tự động hóa. Kích hoạt bao gồm "tạo website", "xây dựng ứng dụng AI", "làm bảng điều khiển", "thiết lập quy trình" hoặc bất kỳ yêu cầu tạo dự án nào.
 version: "1.0.0"
 user-invocable: true
 triggers:

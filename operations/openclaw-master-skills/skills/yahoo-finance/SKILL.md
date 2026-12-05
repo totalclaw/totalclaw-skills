@@ -1,6 +1,10 @@
 ---
 name: yahoo-finance
 description: Get stock prices, quotes, fundamentals, earnings, options, dividends, and analyst ratings using Yahoo Finance. Uses yfinance library - no API key required.
+description_zh: "使用 Yahoo Finance 获取股价、报价、基本面、财报、期权、股息和分析师评级。使用 yfinance 库——无需 API 密钥。"
+description_ar: "احصل على أسعار الأسهم والاقتباسات والأساسيات والأرباح والخيارات وتوزيعات الأرباح وتقييمات المحللين باستخدام Yahoo Finance. يستخدم مكتبة yfinance - لا حاجة لمفتاح API."
+description_ms: "Dapatkan harga saham, sebut harga, asas, pendapatan, opsyen, dividen dan penarafan penganalisis menggunakan Yahoo Finance. Menggunakan pustaka yfinance - tiada kunci API diperlukan."
+description_vi: "Lấy giá cổ phiếu, báo giá, cơ bản, thu nhập, quyền chọn, cổ tức và xếp hạng nhà phân tích bằng Yahoo Finance. Dùng thư viện yfinance - không cần khóa API."
 ---
 
 # Yahoo Finance CLI

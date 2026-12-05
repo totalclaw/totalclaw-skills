@@ -2,6 +2,10 @@
 name: theo-confluence-reader
 description: |
   读取Confluence需求文档并整理成指定格式。采集原则是"忠实记录"，而非"需求分析"。输出包括：{序号}_{标题}.md（每个页面一个Markdown文件）、requirement-meta.md（元信息）、images/（所有图片，文件中包含图片引用）。
+description_en: "Theo Confluence Reader skill for structured, reliable execution of this type of task."
+description_ar: "مهارة Theo Confluence Reader تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Theo Confluence Reader untuk pelaksanaan tugas jenis ini secara berstruktur dan boleh dipercayai."
+description_vi: "Theo Confluence Reader skill để thực thi có cấu trúc, đáng tin cậy loại tác vụ này."
 ---
 
 # Theo Confluence Reader

@@ -1,6 +1,10 @@
 ---
 name: personal-assistant
 description: 个人每日简报和生产力助手。生成包含优先事项、习惯和自我护理提醒的晨间简报。在开始新的一天、计划任务或维持日常生活和个人发展时使用。专注于您的极简个人生产力技能。
+description_en: "Personal daily briefing and productivity assistant. Generate a morning briefing with priorities, habits, and self-care reminders. Use when starting your day, planning tasks, or maintaining daily life and personal development. Focus on your minimalist personal productivity skill."
+description_ar: "الإحاطة اليومية الشخصية ومساعد الإنتاجية. قم بإنشاء ملخص صباحي يتضمن الأولويات والعادات وتذكيرات الرعاية الذاتية. استخدمه عند بدء يومك أو التخطيط للمهام أو الحفاظ على الحياة اليومية والتنمية الشخصية. مهارة بسيطة تركز على إنتاجيتك الشخصية."
+description_ms: "Ringkasan harian dan pembantu produktiviti peribadi. Hasilkan ringkasan pagi yang merangkumi keutamaan, tabiat dan peringatan penjagaan diri. Gunakan semasa memulakan hari baharu, merancang tugasan atau mengekalkan kehidupan harian dan pembangunan peribadi. Fokus pada produktiviti peribadi minimalis anda Kemahiran."
+description_vi: "Bản tin hàng ngày và trợ lý năng suất cá nhân. Tạo bản tin buổi sáng gồm ưu tiên, thói quen và nhắc nhở tự chăm sóc. Dùng khi bắt đầu ngày mới, lập kế hoạch nhiệm vụ hoặc duy trì cuộc sống hàng ngày và phát triển cá nhân. Tập trung vào năng suất cá nhân tối giản của bạn Kỹ năng."
 
 ---
 

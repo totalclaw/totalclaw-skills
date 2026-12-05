@@ -1,6 +1,10 @@
 ---
 name: decodo-scraper
 description: 使用 Decodo Scraper OpenClaw 技能搜索 Google、抓取网页、亚马逊产品页面、YouTube 字幕或 Reddit（post/subreddit）。
+description_en: "Use Decodo Scraper OpenClaw Skill to search Google, scrape the web, Amazon product pages, YouTube subtitles or Reddit (post/subreddit)."
+description_ar: "استخدم Decodo Scraper OpenClaw مهارة للبحث في Google، أو استخراج الويب، أو صفحات منتجات Amazon، أو ترجمات YouTube أو Reddit (منشور/subreddit)."
+description_ms: "Cari di Google, kikis halaman web, halaman produk Amazon, sari kata YouTube atau Reddit (post/subreddit) menggunakan Decodo Scraper OpenClaw Kemahiran."
+description_vi: "Tìm kiếm Google, thu thập trang web, trang sản phẩm Amazon, phụ đề YouTube hoặc Reddit (post/subreddit) bằng Decodo Scraper OpenClaw Kỹ năng."
 homepage: https://decodo.com
 credentials:
   - DECODO_AUTH_TOKEN

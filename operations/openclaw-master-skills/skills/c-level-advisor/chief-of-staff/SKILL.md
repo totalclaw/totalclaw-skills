@@ -1,6 +1,10 @@
 ---
 name: "chief-of-staff"
 description: "C-suite orchestration layer. Routes founder questions to the right advisor role(s), triggers multi-role board meetings for complex decisions, synthesizes outputs, and tracks decisions. Every C-suite interaction starts here. Loads company context automatically."
+description_zh: "高管协调层。将创始人的问题路由到合适的顾问角色，为复杂决策触发多角色董事会会议，综合输出并跟踪决策。每次高管互动都从这里开始。自动加载公司上下文。"
+description_ar: "طبقة تنسيق المستوى التنفيذي. توجه أسئلة المؤسس إلى دور المستشار أو الأدوار المناسبة، وتطلق اجتماعات مجلس إدارة متعددة الأدوار للقرارات المعقدة، وتولف المخرجات، وتتتبع القرارات. تبدأ كل تفاعلات المستوى التنفيذي من هنا. تحمّل سياق الشركة تلقائيًا."
+description_ms: "Lapisan orkestrasi C-suite. Menghalakan soalan pengasas kepada peranan penasihat yang betul, mencetuskan mesyuarat lembaga berbilang peranan untuk keputusan kompleks, mensintesis output dan menjejak keputusan. Setiap interaksi C-suite bermula di sini. Memuatkan konteks syarikat secara automatik."
+description_vi: "Lớp điều phối cấp C. Định tuyến câu hỏi của nhà sáng lập đến đúng vai trò cố vấn, kích hoạt cuộc họp hội đồng đa vai trò cho quyết định phức tạp, tổng hợp đầu ra và theo dõi quyết định. Mọi tương tác cấp C đều bắt đầu từ đây. Tự động tải ngữ cảnh công ty."
 license: MIT
 metadata:
   version: 1.0.0

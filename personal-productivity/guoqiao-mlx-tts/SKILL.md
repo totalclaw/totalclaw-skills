@@ -1,6 +1,10 @@
 ---
 name: mlx-tts
 description: 在本地使用 MLX (Apple Silicon) 和开源模型（默认 QWen3-TTS）进行文本转语音。
+description_en: "Text-to-speech natively using MLX (Apple Silicon) and open source models (default QWen3-TTS)."
+description_ar: "تحويل النص إلى كلام بشكل أصلي باستخدام MLX (Apple Silicon) ونماذج مفتوحة المصدر (QWen3-TTS الافتراضي)."
+description_ms: "Gunakan penukaran teks ke suara secara setempat dengan MLX (Apple Silicon) dan model sumber terbuka (lalai QWen3-TTS)."
+description_vi: "Chuyển văn bản thành giọng nói cục bộ bằng MLX (Apple Silicon) và mô hình mã nguồn mở (mặc định QWen3-TTS)."
 author: guoqiao
 metadata: {"openclaw":{"always":true,"emoji":"🦞","homepage":"https://clawhub.ai/guoqiao/mlx-tts","os":["darwin"],"requires":{"bins":["brew"]}}}
 triggers:

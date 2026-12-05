@@ -1,6 +1,10 @@
 ---
 name: exa
 description: 当任务需要 Exa MCP 进行网络或人员研究时，或者使用固定工具集准备 Exa MCP 服务器配置时使用。触发运行 Exa 搜索、高级 Exa 搜索、人员搜索或通过源链接总结基于 Exa 的结果的请求。
+description_en: "Used when a task requires Exa MCP for network or personnel research, or when preparing an Exa MCP server configuration using a fixed toolset. Trigger a request to run an Exa search, an advanced Exa search, a people search, or to summarize Exa-based results via a source link."
+description_ar: "يُستخدم عندما تتطلب المهمة Exa MCP لأبحاث الشبكة أو الموظفين، أو عند إعداد تكوين خادم Exa MCP باستخدام مجموعة أدوات ثابتة. قم بتشغيل طلب لتشغيل بحث Exa، أو بحث Exa المتقدم، أو البحث عن الأشخاص، أو لتلخيص النتائج المستندة إلى Exa عبر رابط المصدر."
+description_ms: "Gunakan apabila tugasan memerlukan Exa MCP untuk penyelidikan web atau orang, atau apabila menyediakan konfigurasi pelayan Exa MCP dengan set alat tetap. Mencetuskan permintaan untuk menjalankan carian Exa, carian Exa lanjutan, carian orang atau meringkaskan keputusan berasaskan Exa melalui pautan sumber."
+description_vi: "Dùng khi tác vụ cần Exa MCP để nghiên cứu web hoặc con người, hoặc khi chuẩn bị cấu hình máy chủ Exa MCP với bộ công cụ cố định. Kích hoạt cho yêu cầu chạy tìm kiếm Exa, tìm kiếm Exa nâng cao, tìm kiếm người hoặc tóm tắt kết quả dựa trên Exa qua liên kết nguồn."
 
 ---
 

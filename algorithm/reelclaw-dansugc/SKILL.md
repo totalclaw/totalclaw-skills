@@ -2,6 +2,10 @@
 name: reelclaw
 description: |
   大规模创建、制作和发布 UGC 风格的短视频。完整的管道：从 DanSUGC 获取 UGC 反应钩子，使用 Gemini AI 分析应用程序演示，使用 ffmpeg 组装卷轴，通过 DanSUGC 发布 (TikTok + Instagram) 发布，通过 DanSUGC 的内置分析代理跟踪性能并研究病毒格式/钩子。
+description_en: "Create, produce, and publish UGC-style short videos at scale. Full pipeline: get UGC reaction hooks from DanSUGC, analyze app demos with Gemini AI, assemble reels with ffmpeg, publish via DanSUGC (TikTok + Instagram), track performance and research viral formats/hooks via DanSUGC's built-in analytics agent."
+description_ar: "إنشاء وإنتاج ونشر مقاطع فيديو قصيرة بأسلوب UGC على نطاق واسع. خط أنابيب كامل: جلب خطافات ردود فعل UGC من DanSUGC، تحليل عروض التطبيق باستخدام Gemini AI، تجميع الريلز باستخدام ffmpeg، النشر عبر DanSUGC (TikTok + Instagram)، تتبع الأداء ودراسة الصيغ/الخطافات الفيروسية عبر وكيل التحليلات المدمج في DanSUGC."
+description_ms: "Cipta, hasilkan dan terbitkan video pendek gaya UGC secara besar-besaran. Saluran lengkap: dapatkan cangkuk reaksi UGC daripada DanSUGC, analisis demo aplikasi dengan AI Gemini, gabungkan reel dengan ffmpeg, terbitkan melalui DanSUGC (TikTok + Instagram), jejak prestasi dan kaji format/cangkuk viral melalui ejen analitik terbina dalam DanSUGC."
+description_vi: "Tạo, sản xuất và đăng video ngắn phong cách UGC với quy mô lớn. Quy trình đầy đủ: lấy hook phản ứng UGC từ DanSUGC, phân tích bản demo ứng dụng bằng AI Gemini, lắp ghép reel bằng ffmpeg, đăng qua DanSUGC (TikTok + Instagram), theo dõi hiệu suất và nghiên cứu định dạng/hook lan truyền qua đại lý phân tích tích hợp của DanSUGC."
 homepage: https://github.com/dansugc/reelclaw
 metadata:
   tags: ugc, reels, tiktok, instagram, shorts, video-editing, ffmpeg, social-media, automation, dansugc, dansugc-posting

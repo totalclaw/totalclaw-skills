@@ -1,6 +1,10 @@
 ---
 name: reva
 description: 完整的 Reva 钱包管理 - 无密码身份验证、PayID 姓名认领、多链加密货币转账到 PayID 或钱包地址、跨网络余额跟踪、帐户详细信息和存款管理
+description_en: "Complete Reva Wallet Management - Passwordless Authentication, PayID Name Claim, Multi-Chain Cryptocurrency Transfers to PayID or Wallet Address, Cross-Network Balance Tracking, Account Details and Deposit Management"
+description_ar: "إدارة كاملة لمحفظة Reva - مصادقة بدون كلمة مرور، والمطالبة باسم PayID، وعمليات نقل العملة المشفرة متعددة السلاسل إلى PayID أو عنوان المحفظة، وتتبع الرصيد عبر الشبكة، وتفاصيل الحساب وإدارة الودائع"
+description_ms: "Pengurusan dompet Reva lengkap - pengesahan tanpa kata laluan, tuntutan nama PayID, pemindahan mata wang kripto berbilang rantaian ke PayID atau alamat dompet, penjejakan baki merentas rangkaian, butiran akaun dan pengurusan deposit"
+description_vi: "Quản lý ví Reva hoàn chỉnh - xác thực không mật khẩu, nhận tên PayID, chuyển tiền mã hóa đa chuỗi đến PayID hoặc địa chỉ ví, theo dõi số dư qua mạng, chi tiết tài khoản và quản lý nạp tiền"
 homepage: https://revapay.ai
 user-invocable: true
 dependencies:

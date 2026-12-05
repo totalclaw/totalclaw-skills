@@ -2,6 +2,10 @@
 name: map-grabber
 version: 1.1.2
 description: 获取地址的 OpenStreetMap 矢量数据（街道、建筑物）并导出到 SVG、GeoPackage 或 CAD/Rhino 的 DXF。
+description_en: "Get OpenStreetMap vector data (streets, buildings) of an address and export to SVG, GeoPackage or DXF for CAD/Rhino."
+description_ar: "احصل على بيانات متجه OpenStreetMap (الشوارع والمباني) للعنوان وقم بتصديرها إلى SVG أو GeoPackage أو DXF لـ CAD/Rhino."
+description_ms: "Dapatkan data vektor OpenStreetMap (jalan, bangunan) untuk alamat dan eksport ke SVG, GeoPackage atau DXF untuk CAD/Rhino."
+description_vi: "Lấy dữ liệu vector OpenStreetMap (đường phố, tòa nhà) cho địa chỉ và xuất sang SVG, GeoPackage hoặc DXF cho CAD/Rhino."
 author: qrost
 permissions:
   - shell:exec

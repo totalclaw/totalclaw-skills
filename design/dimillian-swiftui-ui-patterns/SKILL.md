@@ -1,6 +1,10 @@
 ---
 name: swiftui-ui-patterns
 description: 用于构建 SwiftUI 视图和组件的最佳实践和示例驱动指南。在创建或重构 SwiftUI UI、使用 TabView 设计选项卡架构、组成屏幕或需要特定于组件的模式和示例时使用。
+description_en: "Best practices and example-driven guide for building SwiftUI views and components. Use when creating or refactoring SwiftUI UI, designing tab architecture using TabView, composing screens, or when you need component-specific patterns and examples."
+description_ar: "أفضل الممارسات والدليل المبني على الأمثلة لبناء طرق عرض ومكونات SwiftUI. يُستخدم عند إنشاء واجهة مستخدم SwiftUI أو إعادة هيكلتها، أو تصميم بنية علامات التبويب باستخدام TabView، أو إنشاء الشاشات، أو عندما تحتاج إلى أنماط وأمثلة خاصة بالمكونات."
+description_ms: "Panduan amalan terbaik dan contoh untuk membina paparan dan komponen SwiftUI. Digunakan semasa mencipta atau membina semula UI SwiftUI, mereka bentuk seni bina tab dengan TabView, menyusun skrin atau memerlukan corak dan contoh khusus komponen."
+description_vi: "Hướng dẫn thực hành tốt nhất và ví dụ dùng để xây dựng view và component SwiftUI. Sử dụng khi tạo hoặc tái cấu trúc UI SwiftUI, thiết kế kiến trúc tab với TabView, bố cục màn hình hoặc cần các mẫu và ví dụ đặc thù cho component."
 
 ---
 

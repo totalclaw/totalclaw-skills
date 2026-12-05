@@ -2,6 +2,10 @@
 name: telegram-voice-to-voice-macos
 description: |
   适用于 macOS Apple Silicon 的 Telegram 语音转语音：使用 yap (Speech.framework) 转录入站 .ogg 语音笔记，并通过 say+ffmpeg 使用 Telegram 语音笔记进行回复。与 Linux/Windows 不兼容。
+description_en: "Telegram speech-to-speech for macOS Apple Silicon: transcribe incoming .ogg voice notes with yap (Speech.framework) and reply with Telegram voice notes via say+ffmpeg. Not compatible with Linux/Windows."
+description_ar: "تحويل الكلام إلى كلام Telegram لـ macOS Apple Silicon: استخدم yap (Speech.framework) لنسخ ملاحظات صوتية .ogg واردة، والرد عبر say+ffmpeg بملاحظات صوتية Telegram. غير متوافق مع Linux/Windows."
+description_ms: "Pertuturan ke pertuturan Telegram untuk macOS Apple Silicon: gunakan yap (Speech.framework) untuk mentranskripsi nota suara .ogg masuk, dan balas dengan nota suara Telegram melalui say+ffmpeg. Tidak serasi dengan Linux/Windows."
+description_vi: "Chuyển giọng nói thành giọng nói Telegram cho macOS Apple Silicon: dùng yap (Speech.framework) để phiên âm ghi chú thoại .ogg đến và trả lời bằng ghi chú thoại Telegram qua say+ffmpeg. Không tương thích với Linux/Windows."
 metadata: {"openclaw":{"os":["darwin"],"requires":{"bins":["yap","ffmpeg","say","defaults"]}}}
 ---
 

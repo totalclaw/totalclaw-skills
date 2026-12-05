@@ -1,6 +1,10 @@
 ---
 name: hudy
 description: 通过 HuDy MCP 计算韩国公共假期和工作日。查询假期、计算工作日、添加/减去工作日以及管理自定义假期。
+description_en: "Calculate Korean public holidays and working days by HuDy MCP. Query holidays, calculate working days, add/subtract working days and manage custom holidays."
+description_ar: "حساب أيام العطل الرسمية وأيام العمل الكورية بواسطة HuDy MCP. الاستعلام عن العطلات وحساب أيام العمل وإضافة/طرح أيام العمل وإدارة العطلات المخصصة."
+description_ms: "Kira cuti umum dan hari bekerja Korea melalui HuDy MCP. Siasat cuti, kira hari bekerja, tambah/tolak hari bekerja dan urus cuti tersuai."
+description_vi: "Tính ngày lễ công cộng và ngày làm việc của Hàn Quốc qua HuDy MCP. Tra cứu ngày lễ, tính ngày làm việc, cộng/trừ ngày làm việc và quản lý ngày lễ tùy chỉnh."
 metadata:
   openclaw:
     requires:

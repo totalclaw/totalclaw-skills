@@ -1,6 +1,10 @@
 ---
 name: claw-admin
 description: "配置和管理 @clawemail.com Google Workspace 电子邮件帐号。当用户想要为其 AI 代理创建电子邮件、检查电子邮件可用性或管理现有 ClawEmail 帐户时使用。"
+description_en: "Configure and manage @clawemail.com Google Workspace email accounts. Used when users want to create emails for their AI agents, check email availability, or manage existing ClawEmail accounts."
+description_ar: "قم بتكوين وإدارة حسابات البريد الإلكتروني على Google Workspace @clawemail.com. يُستخدم عندما يرغب المستخدمون في إنشاء رسائل بريد إلكتروني لوكلاء الذكاء الاصطناعي لديهم، أو التحقق من توفر البريد الإلكتروني، أو إدارة حسابات ClawEmail الحالية."
+description_ms: "Konfigurasikan dan urus akaun e-mel @clawemail.com Google Workspace. Gunakan apabila pengguna ingin mencipta e-mel untuk ejen AI mereka, menyemak ketersediaan e-mel atau mengurus akaun ClawEmail sedia ada."
+description_vi: "Cấu hình và quản lý tài khoản email Google Workspace @clawemail.com. Dùng khi người dùng muốn tạo email cho AI agent của họ, kiểm tra tính khả dụng của email hoặc quản lý tài khoản ClawEmail hiện có."
 user-invocable: true
 metadata: {"openclaw":{"requires":{"env":["CLAWEMAIL_API_KEY"]},"primaryEnv":"CLAWEMAIL_API_KEY","emoji":"🦞"}}
 ---

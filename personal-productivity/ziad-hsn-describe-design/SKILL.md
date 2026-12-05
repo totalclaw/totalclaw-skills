@@ -7,6 +7,10 @@ description: |
   知识转移，(4) 研究并描述系统的设计。产生降价
   带有美人鱼图的文档和适合人类和稳定的代码参考
   人工智能代理。
+description_en: "Research a codebase and create architecture documentation describing how features or systems work. Use when the user asks to: (1) document how a feature works, (2) create an architecture overview, (3) explain the code structure for onboarding or knowledge transfer, (4) research and describe the system design. Produces Markdown documents with Mermaid diagrams and stable code references suitable for humans and AI agents."
+description_ar: "ابحث في قاعدة الشيفرة وأنشئ وثائق معمارية تصف كيفية عمل الميزات أو النظام. استخدمه عندما يطلب المستخدم: (1) توثيق كيفية عمل ميزة ما، (2) إنشاء نظرة عامة معمارية، (3) شرح بنية الشيفرة للبدء أو نقل المعرفة، (4) البحث في تصميم النظام ووصفه. أنتج وثائق Markdown مع مخططات Mermaid ومراجع شيفرة مناسبة للبشر ووكلاء الذكاء الاصطناعي."
+description_ms: "Kaji pangkalan kod dan hasilkan dokumen seni bina yang menerangkan fungsi atau cara sistem berfungsi. Gunakan apabila pengguna meminta: (1) mendokumenkan cara sesuatu ciri berfungsi, (2) mencipta gambaran keseluruhan seni bina, (3) menerangkan struktur kod untuk permulaan atau pemindahan pengetahuan, (4) mengkaji dan menerangkan reka bentuk sistem. Hasilkan dokumen Markdown dengan gambar rajah Mermaid dan rujukan kod yang sesuai untuk manusia dan agen AI yang stabil."
+description_vi: "Nghiên cứu mã nguồn và tạo tài liệu kiến trúc mô tả chức năng hoặc công việc hệ thống. Dùng khi người dùng yêu cầu: (1) ghi lại cách một chức năng hoạt động, (2) tạo tổng quan kiến trúc, (3) giải thích cấu trúc mã nguồn nhập môn hoặc chuyển giao kiến thức, (4) nghiên cứu và mô tả thiết kế hệ thống. Tạo tài liệu Markdown có sơ đồ Mermaid và tài liệu tham khảo mã nguồn phù hợp cho con người và ổn định cho tác nhân AI."
 
 ---
 

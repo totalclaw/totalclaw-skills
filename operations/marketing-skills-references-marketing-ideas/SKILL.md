@@ -1,6 +1,13 @@
 ---
 name: marketing-ideas
 description: 当用户需要针对其 SaaS 或软件产品的营销创意、灵感或策略时。当用户询问“营销创意”、“增长创意”、“如何营销”、“营销策略”、“营销策略”、“促销方式”或“增长创意”时也可使用。该技能提供了按类别组织的 140 种经过验证的营销方法。
+description_en: >-
+  When users need marketing ideas, inspiration, or strategies for their SaaS or software products. Also used when the user asks about "marketing ideas", "growth ideas", "how to market", "marketing strategies", "marketing strategies", "promotional methods" or "growth ideas". This Skill provides 140 proven marketing methods organized by category.
+description_ar: >-
+  عندما يحتاج المستخدمون إلى أفكار تسويقية أو إلهام أو استراتيجيات لمنتجات SaaS أو منتجات البرامج الخاصة بهم. يُستخدم أيضًا عندما يسأل المستخدم عن "أفكار تسويقية" أو "أفكار نمو" أو "كيفية التسويق" أو "استراتيجيات التسويق" أو "استراتيجيات التسويق" أو "طرق الترويج" أو "أفكار النمو". يوفر مهارة هذا 140 طريقة تسويق مثبتة ومرتبة حسب الفئة.
+description_ms: "Apabila pengguna memerlukan idea pemasaran, inspirasi atau strategi untuk produk SaaS atau perisian mereka. Juga boleh digunakan apabila pengguna bertanya 'idea pemasaran', 'idea pertumbuhan', 'cara memasarkan', 'strategi pemasaran', 'strategi pemasaran', 'kaedah promosi' atau 'idea pertumbuhan'. Kemahiran ini menyediakan 140 kaedah pemasaran terbukti yang disusun mengikut kategori."
+description_vi: >-
+  Khi người dùng cần ý tưởng, cảm hứng hoặc chiến lược marketing cho SaaS hoặc sản phẩm phần mềm của họ. Cũng dùng khi người dùng hỏi "ý tưởng marketing", "ý tưởng tăng trưởng", "cách marketing", "chiến lược marketing", "chiến lược tiếp thị", "cách quảng bá" hoặc "ý tưởng tăng trưởng". Kỹ năng này cung cấp 140 phương pháp marketing đã được kiểm chứng, tổ chức theo danh mục.
 
 ---
 

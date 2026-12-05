@@ -2,6 +2,10 @@
 name: sam-tts
 description: |
   使用 SAM（软件自动嘴）（经典的 C64 文本转语音合成器）生成复古机器人语音音频。使用 for /sam 命令生成语音消息。支持 /sam 开/关切换模式，其中所有响应均以 SAM 语音说出。支持音调、速度、嘴巴和喉咙参数以进行语音定制。
+description_en: "Generate retro robotic voice audio with SAM (Software Automatic Mouth), the classic C64 text-to-speech synthesizer. Use the /sam command to generate voice messages. Supports /sam on/off toggle mode, where all responses are spoken in SAM voice. Supports pitch, speed, mouth, and throat parameters for voice customization."
+description_ar: "استخدم SAM (Software Automatic Mouth) (مُركّب الكلام الكلاسيكي لـ C64) لتوليد صوت روبوتي عتيق. استخدم الأمر /sam لتوليد رسائل صوتية. يدعم وضع التبديل /sam on/off حيث تُنطق جميع الردود بصوت SAM. يدعم معاملات النغمة والسرعة والفم والحلق لتخصيص الصوت."
+description_ms: "Jana audio suara robot retro menggunakan SAM (Software Automatic Mouth) (sintesis teks-ke-ucapan C64 klasik). Gunakan arahan /sam untuk menjana mesej suara. Menyokong mod togol /sam hidup/mati di mana semua respons dituturkan dengan suara SAM. Menyokong parameter pic, kelajuan, mulut dan tekak untuk penyesuaian suara."
+description_vi: "Tạo âm thanh giọng nói robot cổ điển bằng SAM (Software Automatic Mouth) (bộ tổng hợp chuyển văn bản thành giọng nói C64 kinh điển). Dùng lệnh /sam để tạo tin nhắn thoại. Hỗ trợ chế độ bật/tắt /sam, trong đó mọi phản hồi đều được đọc bằng giọng SAM. Hỗ trợ các tham số cao độ, tốc độ, miệng và họng để tùy chỉnh giọng nói."
 homepage: https://github.com/discordier/sam
 metadata:
   {

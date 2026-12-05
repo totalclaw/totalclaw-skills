@@ -6,6 +6,10 @@ description: |
   自动回退：当您的主要模型出现故障或代币耗尽时，通过免费提供商进行路由。
   与《穷人的作品》具有相同的 ::GENE{} 灵魂。适用于初学者和灾难恢复。
   使用时机：您想要听起来昂贵但无需付费的 AI 输出，或者在 API 失败时需要备份。
+description_en: "Zero Token skill for structured, reliable execution of this type of task."
+description_ar: "مهارة Zero Token تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Zero Token untuk pelaksanaan tugas jenis ini secara berstruktur dan boleh dipercayai."
+description_vi: "Kỹ năng Zero Token để thực thi có cấu trúc, đáng tin cậy loại tác vụ này."
 author: mtmpss
 homepage: https://github.com/mtmpss/zero-token
 repository: https://github.com/mtmpss/zero-token

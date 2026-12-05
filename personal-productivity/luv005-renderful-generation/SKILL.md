@@ -1,6 +1,10 @@
 ---
 name: renderful-generation
 description: 使用 OpenClaw 的 Renderful 进行图像/视频/音频/3D 创建，包括模型发现、生成前报价工作流程、确定性轮询和资金不足/x402 后备。
+description_en: "Image/video/audio/3D creation using OpenClaw's Renderful, including model discovery, pre-build quoting Workflow process, deterministic polling, and insufficient funds/x402 fallback."
+description_ar: "إنشاء الصور/الفيديو/الصوت/المحتوى ثلاثي الأبعاد باستخدام Renderful من OpenClaw، بما في ذلك اكتشاف النماذج، وسير عمل عرض الأسعار قبل التوليد، والاستقصاء الحتمي، والبديل الاحتياطي عند عدم كفاية الأموال/x402."
+description_ms: "Gunakan Renderful dalam OpenClaw untuk penciptaan imej/video/audio/3D, termasuk penemuan model, aliran kerja sebut harga sebelum penjanaan, pengundian deterministik dan sandaran dana tidak mencukupi/x402."
+description_vi: "Sử dụng Renderful trong OpenClaw để tạo hình ảnh/video/âm thanh/3D, bao gồm khám phá mô hình, quy trình báo giá trước khi tạo, thăm dò xác định và dự phòng khi thiếu tiền/x402."
 metadata: {"openclaw":{"homepage":"https://renderful.ai"}}
 ---
 

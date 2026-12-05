@@ -1,6 +1,10 @@
 ---
 name: "senior-frontend"
 description: Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Next.js performance, analyzing bundle sizes, scaffolding frontend projects, implementing accessibility, or reviewing frontend code quality.
+description_zh: "面向 React、Next.js、TypeScript 和 Tailwind CSS 应用的前端开发技能。适用于构建 React 组件、优化 Next.js 性能、分析打包体积、搭建前端项目脚手架、实现无障碍访问或审查前端代码质量。"
+description_ar: "مهارة تطوير الواجهة الأمامية لتطبيقات React وNext.js وTypeScript وTailwind CSS. استخدمها عند بناء مكونات React، أو تحسين أداء Next.js، أو تحليل أحجام الحزم، أو تهيئة مشاريع الواجهة الأمامية، أو تنفيذ إمكانية الوصول، أو مراجعة جودة كود الواجهة الأمامية."
+description_ms: "Kemahiran pembangunan frontend untuk aplikasi React, Next.js, TypeScript, dan Tailwind CSS. Gunakan semasa membina komponen React, mengoptimumkan prestasi Next.js, menganalisis saiz bundle, menyediakan projek frontend, melaksanakan kebolehcapaian, atau menyemak kualiti kod frontend."
+description_vi: "Kỹ năng phát triển frontend cho ứng dụng React, Next.js, TypeScript và Tailwind CSS. Dùng khi xây dựng component React, tối ưu hiệu năng Next.js, phân tích kích thước bundle, khởi tạo dự án frontend, triển khai khả năng truy cập hoặc đánh giá chất lượng mã frontend."
 ---
 
 # Senior Frontend

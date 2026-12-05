@@ -2,6 +2,10 @@
 name: sovereign-test-generator
 version: 1.0.0
 description: 分析代码库并生成全面的测试套件。单元测试、集成测试、边缘案例、模拟策略。支持 JavaScript/TypeScript（Jest、Vitest）、Python（pytest）、Go 和 Rust。
+description_en: "Analyze code bases and generate comprehensive test suites. Unit testing, integration testing, edge cases, mocking strategies. Supports JavaScript/TypeScript (Jest, Vitest), Python (pytest), Go and Rust."
+description_ar: "تحليل قواعد التعليمات البرمجية وإنشاء مجموعات اختبار شاملة. اختبار الوحدة، اختبار التكامل، حالات الحافة، استراتيجيات السخرية. يدعم JavaScript/TypeScript (Jest وVitest) وPython (pytest) وGo وRust."
+description_ms: "Analisis pangkalan kod dan jana suite ujian menyeluruh. Ujian unit, ujian integrasi, kes tepi, strategi mock. Menyokong JavaScript/TypeScript (Jest, Vitest), Python (pytest), Go dan Rust."
+description_vi: "Phân tích cơ sở mã và tạo bộ kiểm thử toàn diện. Kiểm thử đơn vị, kiểm thử tích hợp, trường hợp biên, chiến lược mô phỏng. Hỗ trợ JavaScript/TypeScript (Jest, Vitest), Python (pytest), Go và Rust."
 homepage: https://github.com/ryudi84/sovereign-tools
 metadata: {"openclaw":{"emoji":"🧪","category":"productivity","tags":["testing","unit-tests","integration-tests","jest","pytest","tdd","coverage","mocking"]}}
 ---

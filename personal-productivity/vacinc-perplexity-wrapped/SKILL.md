@@ -2,6 +2,10 @@
 name: perplexity_wrapped
 description: |
   通过 Perplexity API 在网络上搜索人工智能驱动的答案。支持三种模式 - 搜索 API（排名结果）、Sonar API（带引文的 AI 答案，默认）和 Agentic Research API（带工具的第三方模型）。为了安全起见，所有响应都包含在不受信任的内容边界中。
+description_en: "Search the web for AI-powered answers via Perplexity API. Supports three modes - Search API (ranked results), Sonar API (AI answers with citations, default), and Agentic Research API (third-party models with tools). For safety, all responses are wrapped in untrusted content boundaries."
+description_ar: "البحث على الويب عن إجابات مدعومة بالذكاء الاصطناعي عبر Perplexity API. يدعم ثلاثة أوضاع - بحث API (نتائج مرتبة)، وSonar API (إجابة AI مع اقتباسات، الافتراضي)، وAgentic Research API (نماذج طرف ثالث مع أدوات). لأغراض الأمان، تُغلَّف جميع الردود في حدود محتوى غير موثوق."
+description_ms: "Cari jawapan dikuasakan AI di web melalui Perplexity API. Menyokong tiga mod - Carian API (hasil berperingkat), Sonar API (jawapan AI dengan petikan, lalai) dan Agentic Research API (model pihak ketiga dengan alat). Untuk keselamatan, semua respons dibalut dalam sempadan kandungan tidak dipercayai."
+description_vi: "Tìm kiếm câu trả lời do AI tạo ra trên web qua Perplexity API. Hỗ trợ ba chế độ - Search API (kết quả xếp hạng), Sonar API (câu trả lời AI kèm trích dẫn, mặc định) và Agentic Research API (mô hình bên thứ ba có công cụ). Vì lý do an toàn, mọi phản hồi đều được bao trong ranh giới nội dung không đáng tin cậy."
 homepage: https://docs.perplexity.ai
 metadata: {"openclaw":{"emoji":"🔮","requires":{"bins":["node"]}}}
 ---

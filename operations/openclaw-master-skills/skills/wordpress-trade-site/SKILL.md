@@ -1,6 +1,13 @@
 ---
 name: wordpress-trade-site
 description: Interactive guide to deploy a production-ready WordPress site for international trade businesses. Triggers on "build a trade website", "deploy wordpress trade site", "set up B2B website", or similar requests.
+description_zh: "为国际贸易企业部署生产就绪 WordPress 网站的交互式指南。触发词为“搭建贸易网站”、“部署 wordpress 贸易网站”、“设置 B2B 网站”或类似请求。"
+description_ar: >-
+  دليل تفاعلي لنشر موقع WordPress جاهز للإنتاج للشركات العاملة في التجارة الدولية. يُفعّل عند طلبات مثل "بناء موقع تجاري" أو "نشر موقع WordPress تجاري" أو "إعداد موقع B2B" أو ما شابه.
+description_ms: >-
+  Panduan interaktif untuk menggunakan laman WordPress sedia produksi bagi perniagaan perdagangan antarabangsa. Dicetuskan oleh "bina laman web perdagangan", "gunakan laman perdagangan wordpress", "sediakan laman web B2B" atau permintaan serupa.
+description_vi: >-
+  Hướng dẫn tương tác để triển khai trang WordPress sẵn sàng cho môi trường thực cho doanh nghiệp thương mại quốc tế. Kích hoạt khi có "xây dựng website thương mại", "triển khai trang thương mại wordpress", "thiết lập website B2B" hoặc yêu cầu tương tự.
 ---
 
 # WordPress Trade Site Builder

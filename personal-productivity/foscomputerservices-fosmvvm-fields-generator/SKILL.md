@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-fields-generator
 description: 使用验证规则、FormField 定义和本地化消息生成 FOSMVVM Fields 协议。定义一次表单合约，随处验证。
+description_en: "Generate FOSMVVM Fields protocol using validation rules, FormField definitions and localized messages. Define a form contract once and verify it anywhere."
+description_ar: "قم بإنشاء بروتوكول حقول FOSMVVM باستخدام قواعد التحقق من الصحة وتعريفات FormField والرسائل المترجمة. قم بتحديد نموذج العقد مرة واحدة والتحقق منه في أي مكان."
+description_ms: "Jana protokol FOSMVVM Fields menggunakan peraturan pengesahan, definisi FormField dan mesej setempat. Takrifkan kontrak borang sekali, sahkan di mana-mana."
+description_vi: "Tạo giao thức FOSMVVM Fields bằng quy tắc xác thực, định nghĩa FormField và thông báo bản địa hóa. Định nghĩa hợp đồng biểu mẫu một lần, xác thực mọi nơi."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "📋", "os": ["darwin", "linux"]}}
 ---

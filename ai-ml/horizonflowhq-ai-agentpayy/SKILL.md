@@ -1,6 +1,10 @@
 ---
 name: agentpayy
 description: OpenClaw 的经济操作系统。通过 x402 在 Base L2 上的自主 USDC 钱包。
+description_en: "Economic operating system for OpenClaw. Autonomous USDC wallet on Base L2 via x402."
+description_ar: "نظام التشغيل الاقتصادي لـ OpenClaw. محفظة USDC مستقلة على Base L2 عبر x402."
+description_ms: "Sistem pengendalian ekonomi OpenClaw. Dompet USDC autonomi melalui x402 pada Base L2."
+description_vi: "Hệ điều hành kinh tế của OpenClaw. Ví USDC tự chủ qua x402 trên Base L2."
 author: "AgentPayy Protocol"
 homepage: https://agentpayy-platform-production.up.railway.app/
 repository: https://github.com/AgentPayy/agentpayy-platform

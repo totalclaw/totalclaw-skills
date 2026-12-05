@@ -1,6 +1,10 @@
 ---
 name: meyhem-researcher
 description: 具有法学硕士排名结果和新鲜度控制的多查询研究工具。将主题分解为有针对性的查询，预览最重要的结果。没有 API 密钥。
+description_en: "Multi-query research tool with LLM ranking results and freshness control. Break down topics into targeted queries and preview the most important results. There is no API key."
+description_ar: "أداة بحث متعددة الاستعلامات مع نتائج تصنيف LLM والتحكم في الحداثة. قم بتقسيم المواضيع إلى استعلامات مستهدفة ومعاينة النتائج الأكثر أهمية. لا يوجد مفتاح API."
+description_ms: "Alat penyelidikan berbilang pertanyaan dengan hasil kedudukan LLM dan kawalan kesegaran. Uraikan topik kepada pertanyaan bersasar, pratonton hasil paling penting. Tiada kunci API."
+description_vi: "Công cụ nghiên cứu đa truy vấn với kết quả xếp hạng LLM và kiểm soát độ mới. Phân rã chủ đề thành các truy vấn có mục tiêu, xem trước kết quả quan trọng nhất. Không cần khóa API."
 version: 0.2.5
 author: c5huracan
 homepage: https://github.com/c5huracan/meyhem

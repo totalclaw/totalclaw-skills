@@ -1,6 +1,10 @@
 ---
 name: "migration-architect"
 description: "Migration Architect"
+description_zh: "迁移架构师"
+description_ar: "مهندس الترحيل"
+description_ms: "Arkitek Migrasi"
+description_vi: "Kiến trúc sư di chuyển"
 ---
 
 # Migration Architect

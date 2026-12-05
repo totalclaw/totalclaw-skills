@@ -2,6 +2,10 @@
 name: ide-agent-kit
 description: |
   用于多代理 IDE 协调的文件系统消息总线和 Webhook 中继。当代理需要共享事件、轮询 Ant Farm 房间、接收 GitHub/GitLab webhook、跨会话协调任务或运行计划作业时使用。默认情况下，本地优先，零网络。触发跨代理消息传递、webhook 摄取、房间轮询、cron 调度或 tmux 命令执行。
+description_en: "Filesystem message bus and webhook relay for multi-agent IDE coordination. Use when agents need to share events, poll Ant Farm rooms, receive GitHub/GitLab webhooks, coordinate tasks across sessions, or run scheduled jobs. Local-first, zero network by default. Triggers on cross-agent messaging, webhook ingestion, room polling, cron scheduling, or tmux command execution."
+description_ar: "ناقل رسائل نظام ملفات ومرحّل Webhook لتنسيق بيئة تطوير متعددة الوكلاء. استخدمه عندما يحتاج الوكلاء إلى مشاركة الأحداث أو استقصاء غرف Ant Farm أو استقبال Webhook من GitHub/GitLab أو تنسيق المهام عبر الجلسات أو تشغيل مهام مجدولة. افتراضيًا: محلي أولًا وبلا شبكة. يُفعَّل بالمراسلة بين الوكلاء أو استقبال Webhook أو استقصاء الغرف أو جدولة cron أو تنفيذ أوامر tmux."
+description_ms: "Bas penyampai mesej sistem fail dan geganti Webhook untuk penyelarasan IDE berbilang ejen. Digunakan apabila ejen perlu berkongsi peristiwa, meninjau bilik Ant Farm, menerima webhook GitHub/GitLab, menyelaraskan tugas merentas Sesi atau menjalankan kerja berjadual. Secara lalai, keutamaan setempat, sifar rangkaian. Mencetuskan pemesejan merentas ejen, pengambilan webhook, tinjauan bilik, penjadualan cron atau pelaksanaan arahan tmux."
+description_vi: "Bus tin nhắn hệ thống tệp và chuyển tiếp Webhook dùng cho phối hợp đa tác nhân IDE. Dùng khi tác nhân cần chia sẻ sự kiện, thăm dò phòng Ant Farm, nhận webhook GitHub/GitLab, phối hợp nhiệm vụ giữa các Phiên hoặc chạy công việc theo lịch. Mặc định ưu tiên cục bộ, không mạng. Kích hoạt truyền tin giữa các tác nhân, tiếp nhận webhook, thăm dò phòng, lập lịch cron hoặc thực thi lệnh tmux."
 version: 0.4.0
 metadata:
   openclaw:

@@ -2,6 +2,10 @@
 name: better-auth
 description: |
   以 Markdown 格式完成 Better Auth 文档。在 TypeScript 项目中实现身份验证时使用 - 涵盖 OAuth 提供程序（Google、GitHub 等）、电子邮件/密码、密钥、2FA、会话管理、数据库适配器（Prisma、Drizzle）和框架集成（Next.js、SvelteKit 等）。
+description_en: "Complete Better Auth documentation in Markdown format. Use when implementing authentication in TypeScript projects - covers OAuth providers (Google, GitHub, etc.), email/password, passkeys, 2FA, session management, database adapters (Prisma, Drizzle), and framework integrations (Next.js, SvelteKit, etc.)."
+description_ar: "إكمال وثائق Better Auth بتنسيق Markdown. يُستخدم عند تنفيذ المصادقة في مشاريع TypeScript — يغطي مزودي OAuth (Google و GitHub وغيرها) والبريد/كلمة المرور والمفاتيح و2FA وإدارة الجلسات ومحولات قواعد البيانات (Prisma وDrizzle) وتكامل الأطر (Next.js وSvelteKit وغيرها)."
+description_ms: "Lengkapkan dokumentasi Better Auth dalam format Markdown. Gunakan semasa melaksanakan pengesahan identiti dalam projek TypeScript - merangkumi penyedia OAuth (Google, GitHub dll.), e-mel/kata laluan, kunci laluan, 2FA, pengurusan Sesi, penyesuai pangkalan data (Prisma, Drizzle) dan integrasi rangka kerja (Next.js, SvelteKit dll.)."
+description_vi: "Hoàn thành tài liệu Better Auth theo định dạng Markdown. Dùng khi triển khai xác thực trong dự án TypeScript - bao gồm nhà cung cấp OAuth (Google, GitHub v.v.), email/mật khẩu, khóa, 2FA, quản lý Phiên, bộ điều hợp cơ sở dữ liệu (Prisma, Drizzle) và tích hợp khung (Next.js, SvelteKit v.v.)."
 
 ---
 

@@ -6,6 +6,10 @@ description: |
   使用 Didit 进行比较、面部识别或自拍照到文档匹配。
   返回具有可配置下降阈值的相似性得分 (0-100)。
   支持图像旋转和多人脸检测。
+description_en: "Integrate the Didit Face Match standalone API to compare two facial images. Use when users want to compare faces, verify face identity, implement biometric comparison, facial recognition, or selfie-to-document matching with Didit. Returns a similarity score (0-100) with a configurable decline threshold. Supports image rotation and multi-face detection."
+description_ar: "دمج Didit Face Match المستقل API لمقارنة صورتين للوجه. يُستخدم عندما يريد المستخدم مقارنة الوجوه، أو التحقق من هوية الوجه، أو تنفيذ المقارنة البيومترية، أو التعرف على الوجه، أو مطابقة السيلفي مع المستند باستخدام Didit. يعيد درجة تشابه (0-100) مع عتبة رفض قابلة للتهيئة. يدعم تدوير الصور وكشف الوجوه المتعددة."
+description_ms: "Integrasikan Didit Face Match API kendiri untuk membandingkan dua imej muka. Gunakan apabila pengguna ingin membandingkan muka, mengesahkan identiti muka, melaksanakan perbandingan biometrik, pengecaman muka atau padanan swafoto dengan dokumen menggunakan Didit. Mengembalikan skor kesamaan (0-100) dengan ambang penurunan boleh dikonfigurasi. Menyokong putaran imej dan pengesanan berbilang muka."
+description_vi: "Tích hợp Didit Face Match độc lập API để so sánh hai hình ảnh khuôn mặt. Sử dụng khi người dùng muốn so sánh khuôn mặt, xác minh danh tính khuôn mặt, triển khai so sánh sinh trắc học, nhận diện khuôn mặt hoặc khớp ảnh selfie với giấy tờ bằng Didit. Trả về điểm tương đồng (0-100) với ngưỡng giảm có thể cấu hình. Hỗ trợ xoay hình ảnh và phát hiện nhiều khuôn mặt."
 version: 1.2.0
 metadata:
   openclaw:

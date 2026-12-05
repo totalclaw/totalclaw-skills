@@ -2,6 +2,14 @@
 name: newman
 description: |
   通过 Newman CLI 使用 Postman 集合进行自动化 API 测试。当用户请求 API 测试、集合执行、自动化测试、CI/CD 集成或提及“Postman”、“Newman”、“API 测试”、“运行集合”或“自动化测试”时使用。
+description_en: >-
+  Automated API testing with Postman collections via Newman CLI. Use when users request API tests, collection runs, automated testing, CI/CD integration, or mention "Postman", "Newman", "API tests", "run collection", or "automated tests".
+description_ar: >-
+  أتمتة اختبارات API باستخدام مجموعات Postman عبر Newman CLI. يُستخدم عندما يطلب المستخدم اختبارات API، أو تنفيذ المجموعات، أو الاختبارات الآلية، أو تكامل CI/CD، أو يذكر "Postman" أو "Newman" أو "اختبارات API" أو "تشغيل المجموعة" أو "الاختبارات الآلية".
+description_ms: >-
+  Ujian API automatik melalui Newman CLI menggunakan koleksi Postman. Gunakan apabila pengguna meminta ujian API, pelaksanaan koleksi, ujian automatik, integrasi CI/CD atau menyebut "Postman", "Newman", "ujian API", "jalankan koleksi" atau "ujian automatik".
+description_vi: >-
+  Tự động hóa kiểm thử API bằng bộ sưu tập Postman thông qua Newman CLI. Sử dụng khi người dùng yêu cầu kiểm thử API, thực thi bộ sưu tập, kiểm thử tự động, tích hợp CI/CD hoặc đề cập đến "Postman", "Newman", "kiểm thử API", "chạy bộ sưu tập" hoặc "kiểm thử tự động".
 
 ---
 

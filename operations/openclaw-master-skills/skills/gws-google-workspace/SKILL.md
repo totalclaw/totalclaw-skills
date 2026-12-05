@@ -1,6 +1,10 @@
 ---
 name: gws
 description: "Google Workspace CLI. Use when the user mentions Gmail, Google Drive, Calendar, Sheets, Docs, Tasks, People, Slides, Forms, Meet, Classroom, sending email, checking inbox, managing files, reading/writing spreadsheets, viewing schedules, standup reports, or any Google Workspace operation — even if they don't explicitly say 'gws'."
+description_zh: "Google Workspace 命令行工具。当用户提到 Gmail、Google Drive、日历、表格、文档、任务、联系人、幻灯片、表单、Meet、课堂、发送邮件、查看收件箱、管理文件、读写电子表格、查看日程、站会报告或任何 Google Workspace 操作时使用——即使用户没有明确说“gws”。"
+description_ar: "واجهة سطر أوامر Google Workspace. استخدمها عندما يذكر المستخدم Gmail أو Google Drive أو Calendar أو Sheets أو Docs أو Tasks أو People أو Slides أو Forms أو Meet أو Classroom أو إرسال بريد إلكتروني أو فحص صندوق الوارد أو إدارة الملفات أو قراءة/كتابة جداول البيانات أو عرض الجداول أو تقارير الاجتماعات اليومية أو أي عملية في Google Workspace — حتى لو لم يذكر 'gws' صراحةً."
+description_ms: "CLI Google Workspace. Gunakan apabila pengguna menyebut Gmail, Google Drive, Calendar, Sheets, Docs, Tasks, People, Slides, Forms, Meet, Classroom, menghantar e-mel, menyemak peti masuk, mengurus fail, membaca/menulis hamparan, melihat jadual, laporan standup, atau sebarang operasi Google Workspace — walaupun mereka tidak menyebut 'gws' secara eksplisit."
+description_vi: "CLI Google Workspace. Dùng khi người dùng nhắc đến Gmail, Google Drive, Calendar, Sheets, Docs, Tasks, People, Slides, Forms, Meet, Classroom, gửi email, kiểm tra hộp thư, quản lý tệp, đọc/ghi bảng tính, xem lịch, báo cáo standup hoặc bất kỳ thao tác Google Workspace nào — kể cả khi họ không nói rõ 'gws'."
 metadata:
   {
     "openclaw":

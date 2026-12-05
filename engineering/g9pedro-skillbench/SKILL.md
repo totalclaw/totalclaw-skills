@@ -1,6 +1,10 @@
 ---
 name: skillbench
 description: 跟踪技能版本、基准性能、比较改进并获取自我改进信号。与 tasktime 和 ClawVault 集成。
+description_en: "Track Skill versions, benchmark performance, compare improvements and get signals for self-improvement. Integrates with tasktime and ClawVault."
+description_ar: "تتبع إصدارات مهارة، وقياس الأداء، ومقارنة التحسينات والحصول على إشارات للتحسين الذاتي. يتكامل مع Tasktime وClawVault."
+description_ms: "Jejak versi Kemahiran, prestasi penanda aras, bandingkan penambahbaikan dan dapatkan isyarat penambahbaikan kendiri. Bersepadu dengan tasktime dan ClawVault."
+description_vi: "Theo dõi phiên bản Kỹ năng, hiệu năng chuẩn, so sánh cải tiến và nhận tín hiệu tự cải thiện. Tích hợp với tasktime và ClawVault."
 metadata:
   openclaw:
     requires:

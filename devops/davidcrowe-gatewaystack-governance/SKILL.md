@@ -1,6 +1,10 @@
 ---
 name: gatewaystack-governance
 description: 对每个工具调用进行默认拒绝治理 — 身份、范围、速率限制、注入检测、审计日志记录，以及选择加入输出 DLP、升级和行为监控。在进程级别挂钩 OpenClaw，因此代理无法绕过它。
+description_en: "Default denial governance for every tool call—identity, scope, rate limiting, injection detection, audit logging, and opt-in output DLP, escalation, and behavioral monitoring. Hooks OpenClaw at the process level so agents cannot bypass it."
+description_ar: "إدارة الرفض الافتراضية لكل استدعاء للأداة - الهوية والنطاق وتحديد المعدل واكتشاف الحقن وتسجيل التدقيق ومخرجات DLP والتصعيد ومراقبة السلوك. الخطافات OpenClaw على مستوى العملية حتى لا يتمكن الوكلاء من تجاوزها."
+description_ms: "Laksanakan tadbir urus tolak-lalai secara lalai untuk setiap panggilan alat — identiti, skop, had kadar, pengesanan suntikan, log audit, serta pilihan menyertai DLP output, eskalasi dan pemantauan tingkah laku. Cangkuk OpenClaw pada peringkat proses supaya ejen tidak dapat memintasnya."
+description_vi: "Default-deny governance for every tool call — identity, scope, rate limits, injection detection, audit logging, plus opt-in output DLP, escalation, and behavior monitoring. Hook OpenClaw at the process level so the agent cannot bypass it."
 user-invocable: true
 metadata: { "openclaw": { "emoji": "🛡️", "requires": { "bins": ["node"] }, "homepage": "https://github.com/davidcrowe/openclaw-gatewaystack-governance" } }
 ---

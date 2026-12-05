@@ -2,6 +2,10 @@
 name: parakeet-local-asr
 description: |
   在 Ubuntu/Linux 和 macOS（Intel/Apple Silicon）上使用兼容 OpenAI 的转录 API 安装和操作适用于 OpenClaw 的本地 NVIDIA Parakeet ASR。当用户需要私人/本地语音转文本、语音转录设置、ASR 故障排除或使用 Parakeet（以及可选的 Whisper 回退）进行 OpenClaw 语音堆栈配置时使用。
+description_en: "Install and operate local NVIDIA Parakeet ASR for OpenClaw on Ubuntu/Linux and macOS (Intel/Apple Silicon) using a OpenAI-compatible transcription API. Use when the user needs private/local speech-to-text, voice transcription setup, ASR troubleshooting, or OpenClaw voice stack configuration using Parakeet (and optionally Whisper fallback)."
+description_ar: "ثبّت وشغّل NVIDIA Parakeet ASR المحلي لنظام OpenClaw على Ubuntu/Linux و macOS (Intel/Apple Silicon) باستخدام نسخ API متوافق مع OpenAI. استخدمه عندما يحتاج المستخدم إلى تحويل كلام إلى نص خاص/محلي، أو إعداد نسخ صوتي، أو استكشاف أخطاء ASR، أو تكوين حزمة صوت OpenClaw باستخدام Parakeet (واختياريًا Whisper كبديل)."
+description_ms: "Pasang dan kendalikan NVIDIA Parakeet ASR tempatan untuk OpenClaw menggunakan API transkripsi serasi OpenAI pada Ubuntu/Linux dan macOS (Intel/Apple Silicon). Gunakan apabila pengguna memerlukan pertuturan-ke-teks peribadi/tempatan, Tetapan transkripsi pertuturan, penyelesaian masalah ASR atau konfigurasi tindanan pertuturan OpenClaw menggunakan Parakeet (dan pilihan sandaran Whisper)."
+description_vi: "Cài đặt và vận hành NVIDIA Parakeet ASR cục bộ cho OpenClaw trên Ubuntu/Linux và macOS (Intel/Apple Silicon) bằng API phiên âm tương thích OpenAI. Dùng khi người dùng cần chuyển giọng nói thành văn bản riêng tư/cục bộ, Cài đặt phiên âm giọng nói, khắc phục sự cố ASR hoặc cấu hình ngăn xếp giọng nói OpenClaw với Parakeet (và tùy chọn dự phòng Whisper)."
 
 ---
 

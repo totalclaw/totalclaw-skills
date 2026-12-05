@@ -1,6 +1,10 @@
 ---
 name: safe-update
 description: 从源代码更新 OpenClaw。支持自定义项目路径和分支。包括拉取最新分支、变基、构建和安装、重新启动服务。当用户要求更新 OpenClaw、同步源、变基分支或重建时触发。
+description_en: "Updated OpenClaw from source. Supports custom project paths and branches. This includes pulling the latest branch, rebasing, building and installing, and restarting the service. Triggered when a user requests an update to OpenClaw, a sync source, a rebase branch, or a rebuild."
+description_ar: "تم التحديث OpenClaw من المصدر. يدعم مسارات وفروع المشروع المخصصة. يتضمن ذلك سحب أحدث فرع وإعادة الخدمة وإنشائها وتثبيتها وإعادة تشغيلها. يتم تشغيله عندما يطلب المستخدم تحديثًا لـ OpenClaw، أو مصدر مزامنة، أو فرع إعادة الأساس، أو إعادة البناء."
+description_ms: "Kemas kini OpenClaw daripada kod sumber. Menyokong laluan projek dan cawangan tersuai. Termasuk tarik cawangan terkini, rebase, bina dan pasang, mulakan semula perkhidmatan. Dicetuskan apabila pengguna meminta kemas kini OpenClaw, selaras sumber, rebase cawangan atau bina semula."
+description_vi: "Cập nhật OpenClaw từ mã nguồn. Hỗ trợ đường dẫn dự án và nhánh tùy chỉnh. Bao gồm kéo nhánh mới nhất, rebase, build và cài đặt, khởi động lại dịch vụ. Kích hoạt khi người dùng yêu cầu cập nhật OpenClaw, đồng bộ nguồn, rebase nhánh hoặc build lại."
 
 ---
 

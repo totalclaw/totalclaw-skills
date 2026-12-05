@@ -1,6 +1,10 @@
 ---
 name: line-oa
 description: 通过浏览器自动化操作 LINE 官方客户管理器 (chat.line.biz)。当要求检查 LINE 消息、回复 LINE 客户或管理 LINE OA 聊天界面时使用。
+description_en: "Operate LINE Official Account Manager (chat.line.biz) via browser automation. Used when asked to check LINE messages, reply to LINE customers, or manage the LINE OA chat interface."
+description_ar: "قم بتشغيل مدير حساب LINE الرسمي (chat.line.biz) عبر أتمتة المتصفح. يتم استخدامه عندما يُطلب منك التحقق من رسائل LINE أو الرد على عملاء LINE أو إدارة واجهة الدردشة LINE OA."
+description_ms: "Kendalikan Pengurus Pelanggan Rasmi LINE (chat.line.biz) melalui automasi pelayar. Gunakan apabila diminta menyemak mesej LINE, membalas pelanggan LINE atau mengurus antara muka sembang LINE OA."
+description_vi: "Vận hành Trình quản lý khách hàng chính thức LINE (chat.line.biz) qua tự động hóa trình duyệt. Dùng khi được yêu cầu kiểm tra tin nhắn LINE, trả lời khách hàng LINE hoặc quản lý giao diện trò chuyện LINE OA."
 
 ---
 

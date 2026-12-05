@@ -1,6 +1,10 @@
 ---
 name: sparkbtcbot-proxy-deploy
 description: 在 Vercel 上部署无服务器 Spark 比特币 L2 代理，具有支出限制、身份验证和 Redis 日志记录。当用户想要设置新代理、配置环境变量、部署到 Vercel 或管理代理基础设施时使用。
+description_en: "Deploy a serverless Spark Bitcoin L2 proxy on Vercel with spending limits, authentication, and Redis logging. Used when a user wants to Settings a new agent, configure environment variables, deploy to Vercel, or manage agent infrastructure."
+description_ar: "انشر وكيل Spark Bitcoin L2 بدون خادم على Vercel مع حدود الإنفاق والمصادقة وتسجيل Redis. يُستخدم عندما يريد المستخدم إعداد وكيل جديد، أو تكوين متغيرات البيئة، أو النشر إلى Vercel، أو إدارة البنية الأساسية للوكيل."
+description_ms: "Gunakan proksi Spark Bitcoin L2 tanpa pelayan pada Vercel dengan had perbelanjaan, pengesahan identiti dan Redis log. Gunakan apabila pengguna ingin Tetapan ejen baharu, mengkonfigurasi pemboleh ubah persekitaran, menggunakan pada Vercel atau mengurus infrastruktur ejen."
+description_vi: "Triển khai proxy Spark Bitcoin L2 không máy chủ trên Vercel với giới hạn chi tiêu, xác thực và ghi nhật ký Redis. Dùng khi người dùng muốn Cài đặt agent mới, cấu hình biến môi trường, triển khai lên Vercel hoặc quản lý hạ tầng agent."
 argument-hint: "[Optional: setup, deploy, rotate-token, or configure]"
 ---
 

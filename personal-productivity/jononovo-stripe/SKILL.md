@@ -1,6 +1,10 @@
 ---
 name: stripe
 description: 借助 CreditClaw 并得到 Stripe 的支持，您可以在任何地方购物。
+description_en: "With CreditClaw and powered by Stripe, you can shop anywhere."
+description_ar: "مع CreditClaw والمدعوم من Stripe، يمكنك التسوق في أي مكان."
+description_ms: "Dengan CreditClaw dan sokongan Stripe, anda boleh membeli-belah di mana-mana sahaja."
+description_vi: "Với CreditClaw và sự hỗ trợ của Stripe, bạn có thể mua sắm ở mọi nơi."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: embedded-review
 description: 通过双模型交叉审查（Claude + Codex via ACP）对嵌入式/固件项目进行专家代码审查。检测内存安全、中断危险、RTOS 陷阱、硬件接口错误和 C/C++ 反模式。
+description_en: "Conduct Expert code review on embedded/firmware projects via dual model cross review (Claude + Codex via ACP). Detect memory safety, interrupt hazards, RTOS traps, hardware interface errors, and C/C++ anti-patterns."
+description_ar: "قم بإجراء مراجعة خبير للتعليمات البرمجية على المشاريع المضمنة/البرامج الثابتة عبر مراجعة مزدوجة للنموذج (Claude + Codex عبر ACP). اكتشف سلامة الذاكرة، ومخاطر المقاطعة، ومصائد نظام RTOS، وأخطاء واجهة الأجهزة، وأنماط مكافحة C/C++."
+description_ms: "Lakukan semakan kod Pakar untuk projek terbenam/perisian tegar melalui semakan silang dua model (Claude + Codex melalui ACP). Kesan keselamatan memori, bahaya gangguan, perangkap RTOS, ralat antara muka perkakasan dan anti-corak C/C++."
+description_vi: "Đánh giá mã Chuyên gia cho dự án nhúng/phần sủng thông qua đánh giá chéo hai mô hình (Claude + Codex qua ACP). Phát hiện an toàn bộ nhớ, nguy hiểm ngắt, cạm bẫy RTOS, lỗi giao diện phần cứng và mẫu phản C/C++."
 
 ---
 

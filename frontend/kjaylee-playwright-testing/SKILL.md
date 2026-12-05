@@ -1,6 +1,10 @@
 ---
 name: playwright-testing
 description: 在 MiniPC 上使用 Playwright 测试 Web 应用程序和游戏。在验证前端功能、调试 UI 行为、捕获屏幕截图或 QA 测试游戏时使用。通过nodes.run 或 browser.proxy 支持无头浏览器自动化。
+description_en: "Test web applications and games with Playwright on MiniPC. Use when verifying front-end functionality, debugging UI behavior, capturing screenshots, or QA testing your game. Supports headless browser automation via nodes.run or browser.proxy."
+description_ar: "اختبر تطبيقات الويب والألعاب باستخدام Playwright على MiniPC. يُستخدم عند التحقق من وظائف الواجهة الأمامية، أو تصحيح سلوك واجهة المستخدم، أو التقاط لقطات الشاشة، أو اختبار ضمان الجودة في لعبتك. يدعم أتمتة المتصفح بدون رأس عبر Nodes.run أو browser.proxy."
+description_ms: "Uji aplikasi web dan permainan menggunakan Playwright pada MiniPC. Gunakan semasa mengesahkan fungsi bahagian hadapan, menyahpepijat tingkah laku UI, menangkap tangkapan skrin atau ujian QA permainan. Menyokong automasi pelayar tanpa kepala melalui nodes.run atau browser.proxy."
+description_vi: "Kiểm thử ứng dụng web và trò chơi bằng Playwright trên MiniPC. Dùng khi xác minh chức năng frontend, gỡ lỗi hành vi UI, chụp ảnh màn hình hoặc QA trò chơi. Hỗ trợ tự động hóa trình duyệt không giao diện qua nodes.run hoặc browser.proxy."
 metadata:
   author: misskim
   version: "1.0"

@@ -1,6 +1,10 @@
 ---
 name: "cs-onboard"
 description: "创始人入职面试从 7 个维度捕捉公司背景。使用 /cs:setup 进行初始访谈或 /cs:update 进行季度刷新调用。生成所有 C 级顾问技能使用的 ~/.claude/company-context.md。"
+description_en: "Founder Onboarding Interviews capture company context along 7 dimensions. Use /cs:setup for initial interviews or /cs:update for quarterly refresh calls. Generate ~/.claude/company-context.md used by all C-level consultants Skill."
+description_ar: "تلتقط مقابلات Founder Onboarding سياق الشركة من خلال 7 أبعاد. استخدم /cs: الإعداد للمقابلات الأولية أو /cs:update لمكالمات التحديث ربع السنوية. أنشئ ~/.claude/company-context.md الذي يستخدمه جميع المستشارين على المستوى C مهارة."
+description_ms: "Temuduga pengasas semasa masuk kerja menangkap latar belakang syarikat daripada 7 dimensi. Gunakan /cs:setup untuk temu bual awal atau /cs:update untuk penyegaran suku tahunan. Menjana ~/.claude/company-context.md yang digunakan oleh semua penasihat peringkat C Kemahiran."
+description_vi: "Phỏng vấn tiếp nhận nhà sáng lập nắm bắt bối cảnh công ty từ 7 khía cạnh. Dùng /cs:setup cho phỏng vấn ban đầu hoặc /cs:update để làm mới hàng quý. Tạo ~/.claude/company-context.md mà tất cả kỹ năng cố vấn cấp C sử dụng."
 license: MIT
 metadata:
   version: 1.0.0

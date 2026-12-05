@@ -1,6 +1,10 @@
 ---
 name: github-readme-generator
 description: 自动从 GitHub 存储库生成全面的自述文件，其中包含安装、API 文档和使用示例。
+description_en: "Automatically generates a comprehensive readme file from the GitHub repository that contains installation, API documentation, and usage examples."
+description_ar: "يقوم تلقائيًا بإنشاء ملف تمهيدي شامل من مستودع GitHub الذي يحتوي على وثائق التثبيت API وأمثلة الاستخدام."
+description_ms: "Jana README menyeluruh secara automatik daripada repositori GitHub, termasuk pemasangan, dokumentasi API dan contoh penggunaan."
+description_vi: "Tự động tạo tệp README toàn diện từ kho GitHub, bao gồm cài đặt, tài liệu API và ví dụ sử dụng."
 version: 1.0.0
 ---
 

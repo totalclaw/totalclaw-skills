@@ -1,6 +1,10 @@
 ---
 name: tides
 description: 访问全球海洋潮汐模型。功能包括给定日期/时间/位置的潮汐高度、潮汐极值和网格天气数据。
+description_en: "Access global ocean tide models. Features include tide height, tidal extremes and gridded weather data for a given date/time/location."
+description_ar: "الوصول إلى نماذج المد والجزر العالمية في المحيطات. تشمل الميزات ارتفاع المد والجزر وبيانات الطقس الشبكية لتاريخ/وقت/موقع محدد."
+description_ms: "Akses model pasang surut lautan global. Ciri termasuk ketinggian pasang surut untuk tarikh/masa/lokasi tertentu, ekstrem pasang surut dan data cuaca grid."
+description_vi: "Truy cập mô hình thủy triều đại dương toàn cầu. Tính năng gồm độ cao thủy triều theo ngày/giờ/vị trí, cực trị thủy triều và dữ liệu thời tiết dạng lưới."
 
 ---
 

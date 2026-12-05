@@ -1,6 +1,10 @@
 ---
 name: purposebot
 description: 使用 Stripe 和 x402 USDC 付款进行代理商务。发现具有信任评分的工具、API 和 WebMCP 服务器。创建订单、托管资金、在链上或通过 Stripe Connect 结算付款——完整的代理交易生命周期。
+description_en: "Use Stripe and x402 USDC payments for proxy commerce. Found tools, API and WebMCP servers with trust scores. Create orders, escrow funds, settle payments on-chain or via Stripe Connect—the complete brokered transaction lifecycle."
+description_ar: "استخدم مدفوعات Stripe وx402 USDC للتجارة بالوكالة. تم العثور على أدوات، خوادم API وWebMCP ذات درجات الثقة. قم بإنشاء الطلبات وأموال الضمان وتسوية المدفوعات عبر السلسلة أو عبر Stripe Connect - دورة حياة المعاملات الكاملة عن طريق الوساطة."
+description_ms: "Perdagangan ejen menggunakan Stripe dan pembayaran x402 USDC. Temui alat, API dan pelayan WebMCP dengan penarafan kepercayaan. Cipta pesanan, pegang dana dalam eskrow, selesaikan pembayaran secara on-chain atau melalui Stripe Connect — kitaran hayat transaksi ejen yang lengkap."
+description_vi: "Thương mại tác nhân bằng Stripe và thanh toán x402 USDC. Khám phá các công cụ, API và máy chủ WebMCP có điểm tin cậy. Tạo đơn hàng, ký quỹ, thanh toán trên chuỗi hoặc qua Stripe Connect — vòng đời giao dịch tác nhân đầy đủ."
 version: v1.2.0
 metadata:
   openclaw:

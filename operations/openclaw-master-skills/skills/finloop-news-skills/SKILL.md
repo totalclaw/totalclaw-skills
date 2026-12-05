@@ -20,6 +20,10 @@ npx finloop-news-skills install finloop-news-skill
 ```
 name: Finloop 资讯API调用技能
 description: 当需要调用Finloop资讯相关接口时，请参考此规范。包括市场时段资讯、资讯列表、AI热闻、股票行情等接口。
+description_en: "When you need to call Finloop information related interfaces, please refer to this specification. Including interfaces such as market period information, information lists, AI hot news, stock quotes, etc."
+description_ar: "عندما تحتاج إلى الاتصال بالواجهات المتعلقة بمعلومات Finloop، يرجى الرجوع إلى هذه المواصفات. بما في ذلك واجهات مثل معلومات فترة السوق، وقوائم المعلومات، وأخبار الذكاء الاصطناعي الساخنة، وأسعار الأسهم، وما إلى ذلك."
+description_ms: "Apabila perlu memanggil antara muka berkaitan berita Finloop, rujuk spesifikasi ini. Termasuk antara muka berita waktu pasaran, senarai berita, berita hangat AI, harga saham dan lain-lain."
+description_vi: "Khi cần gọi các API liên quan đến tin tức Finloop, hãy tham khảo đặc tả này. Bao gồm các API tin tức theo phiên thị trường, danh sách tin tức, tin nóng AI, báo giá cổ phiếu, v.v."
 ---
 
 ## 指令

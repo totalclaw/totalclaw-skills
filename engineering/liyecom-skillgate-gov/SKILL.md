@@ -1,6 +1,10 @@
 ---
 name: skillgate-gov
 description: OpenClaw 技能的供应链治理：扫描、评估、隔离/恢复。
+description_en: "Supply chain governance for OpenClaw Skill: scan, assess, isolate/recover."
+description_ar: "حوكمة سلسلة التوريد لـ OpenClaw مهارة: المسح والتقييم والعزل/الاسترداد."
+description_ms: "Tadbir urus rantaian bekalan untuk Kemahiran: imbas, nilai, kuarantin/pulihkan."
+description_vi: "OpenClaw Quản trị chuỗi cung ứng cho Kỹ năng: quét, đánh giá, cách ly/khôi phục."
 metadata: { "openclaw": { "emoji": "🛡️", "requires": { "bins": ["node", "npm"] }, "homepage": "https://github.com/skillgatesecurity/openclaw-skillgate" } }
 ---
 

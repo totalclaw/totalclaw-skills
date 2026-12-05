@@ -9,6 +9,10 @@ description: |
   All parameters are configurable via environment variables or interactive setup.
 
   Trigger: /research, 行业调研, industry research, 调研报告
+description_en: "Multi-agent collaborative industry research for OpenClaw. Dynamically assigns research roles, runs parallel research via sessions_spawn with codex/gemini/claude CLI augmentation, iterative quality review, merge & converge, outputs structured Markdown report. All parameters are configurable via environment variables or interactive setup. Trigger: /research, industry research, industry research, research report"
+description_ar: "مهارة Multi Agent Industry Research تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Multi Agent Industry Research untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Kỹ năng Nghiên cứu Ngành Đa Tác nhân để thực hiện có cấu trúc, đáng tin cậy loại nhiệm vụ này."
 metadata:
   openclaw:
     emoji: "\U0001F50D"

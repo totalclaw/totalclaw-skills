@@ -1,6 +1,10 @@
 ---
 name: js-eyes
 description: AI 代理的浏览器自动化 — 通过 WebSocket 控制选项卡、提取内容、执行脚本和管理 cookie。
+description_en: "Browser automation for AI agents — control tabs, extract content, execute scripts, and manage cookies via WebSocket."
+description_ar: "أتمتة المتصفح لوكلاء الذكاء الاصطناعي - التحكم في علامات التبويب واستخراج المحتوى وتنفيذ البرامج النصية وإدارة ملفات تعريف الارتباط عبر WebSocket."
+description_ms: "Automasi pelayar untuk ejen AI — kawal tab, ekstrak kandungan, laksanakan skrip dan urus kuki melalui WebSocket."
+description_vi: "Tự động hóa trình duyệt cho tác nhân AI — điều khiển tab, trích xuất nội dung, thực thi script và quản lý cookie qua WebSocket."
 version: 1.4.3
 metadata:
   openclaw:

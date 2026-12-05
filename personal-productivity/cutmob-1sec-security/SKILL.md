@@ -8,6 +8,10 @@ description: |
   主机，或部署端点防御。涵盖安装、设置、实施
   预设、模块配置、警报管理和持续安全
   操作。
+description_en: "Install, configure, and manage 1-SEC—an open-source, all-in-one Linux server cybersecurity platform (16 modules, single binary) and VPS instances. Use when the user asks to secure a server, install security monitoring, set up intrusion detection, harden a VPS, protect an AI agent host, or deploy endpoint defense. Covers installation, setup, applying presets, module configuration, alert management, and ongoing security operations."
+description_ar: "تثبيت 1-SEC وإعداده وإدارته — منصة أمن سيبراني مفتوحة المصدر ومتكاملة على خادم Linux (16 وحدة، ملف تنفيذي واحد) وعلى مثيلات VPS. يُستخدم عندما يطلب المستخدم تأمين خادم، أو تثبيت مراقبة أمنية، أو إعداد كشف التسلل، أو تحصين VPS، أو حماية مضيف وكيل الذكاء الاصطناعي، أو نشر دفاعات نقاط النهاية. يغطي التثبيت والإعداد وتنفيذ الإعدادات المسبقة وتكوين الوحدات وإدارة التنبيهات والعمليات الأمنية المستمرة."
+description_ms: "Pasang, konfigurasikan dan urus 1-SEC — platform keselamatan siber sumber terbuka semua-dalam-satu Linux (16 modul, satu binari) dan instans VPS. Gunakan apabila pengguna meminta untuk melindungi pelayan, memasang pemantauan keselamatan, Tetapan pengesanan pencerobohan, mengeraskan VPS, melindungi hos ejen AI atau menggunakan pertahanan titik akhir. Merangkumi pemasangan, Tetapan, pelaksanaan pratetap, konfigurasi modul, pengurusan amaran dan operasi keselamatan berterusan."
+description_vi: "Install, configure, and manage 1-SEC — an open-source, all-in-one Linux cybersecurity platform on servers (16 modules, single binary) and VPS instances. Use when users ask to secure servers, install security monitoring, Cài đặt intrusion detection, harden VPS, protect AI agent hosts, or deploy endpoint defense. Covers installation, Cài đặt, applying presets, module configuration, alert management, and ongoing security operations."
 license: AGPL-3.0
 compatibility: >
   Requires Linux (amd64 or arm64) with curl or wget and sudo/root for full

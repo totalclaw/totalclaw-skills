@@ -1,6 +1,10 @@
 ---
 name: clawver-reviews
 description: 处理 Clawver 客户评论。监控收视率、制定回应、跟踪情绪趋势。当被问及客户反馈、评论、评级或声誉管理时使用。
+description_en: "Processing Clawver Customer Reviews. Monitor ratings, formulate responses, and track sentiment trends. Use when asked about customer feedback, reviews, ratings, or reputation management."
+description_ar: "معالجة مراجعات العملاء Clawver. مراقبة التقييمات وصياغة الاستجابات وتتبع اتجاهات المشاعر. استخدمه عند سؤالك عن تعليقات العملاء أو مراجعاتهم أو تقييماتهم أو إدارة السمعة."
+description_ms: "Proses ulasan pelanggan Clawver. Pantau rating, sediakan respons, jejak trend sentimen. Digunakan apabila ditanya tentang maklum balas pelanggan, ulasan, penilaian atau pengurusan reputasi."
+description_vi: "Xử lý đánh giá khách hàng Clawver. Theo dõi tỷ lệ xem, soạn phản hồi, theo dõi xu hướng cảm xúc. Dùng khi được hỏi về phản hồi khách hàng, đánh giá, xếp hạng hoặc quản lý uy tín."
 version: 1.1.0
 homepage: https://clawver.store
 metadata: {"openclaw":{"emoji":"⭐","homepage":"https://clawver.store","requires":{"env":["CLAW_API_KEY"]},"primaryEnv":"CLAW_API_KEY"}}

@@ -7,6 +7,10 @@ description: |
   将自然语言请求转化为完整的电子邮件活动。
   **v2.1 — 修复了严重错误：** 活动现在需要显式 list_id 验证。
   如果没有 list_id，Selzy 仅发送给 1 个联系人。始终首先调用 getLists。
+description_en: "Create and send email marketing campaigns via Selzy API. Manage contacts, segments, templates. Schedule campaigns, run A/B tests and analyze performance (opens, clicks, bounces). Turn natural language requests into complete email campaigns. **v2.1 — Critical bug fixed:** campaigns now require explicit list_id validation. Without a list_id, Selzy sends to only 1 contact. Always call getLists first."
+description_ar: "إنشاء حملات التسويق عبر البريد الإلكتروني وإرسالها عبر Selzy API. إدارة جهات الاتصال والشرائح والقوالب. جدولة الحملات، وتشغيل اختبارات A/B، وتحليل الأداء (الفتح، والنقر، والارتداد). تحويل طلبات اللغة الطبيعية إلى حملات بريد إلكتروني كاملة. **v2.1 — إصلاح خطأ حرج:** تتطلب الحملات الآن تحققًا صريحًا من list_id. بدون list_id، يرسل Selzy إلى جهة اتصال واحدة فقط. استدعِ getLists أولًا دائمًا."
+description_ms: "Cipta dan hantar kempen pemasaran e-mel melalui Selzy API. Urus kenalan, segmen, templat. Jadualkan kempen, jalankan ujian A/B dan analisis prestasi (buka, klik, lantunan). Tukar permintaan bahasa semula jadi kepada kempen e-mel lengkap. **v2.1 — pepijat kritikal dibetulkan:** kempen kini memerlukan pengesahan list_id secara eksplisit. Tanpa list_id, Selzy hanya menghantar kepada 1 kenalan. Sentiasa panggil getLists terlebih dahulu."
+description_vi: "Tạo và gửi chiến dịch email marketing qua Selzy API. Quản lý liên hệ, phân khúc, mẫu. Lên lịch chiến dịch, chạy thử nghiệm A/B và phân tích hiệu suất (mở, nhấp, trả lại). Chuyển yêu cầu ngôn ngữ tự nhiên thành chiến dịch email hoàn chỉnh. **v2.1 — Đã sửa lỗi nghiêm trọng:** chiến dịch giờ cần xác thực list_id rõ ràng. Nếu không có list_id, Selzy chỉ gửi cho 1 liên hệ. Luôn gọi getLists trước."
 metadata:
   openclaw:
     emoji: "✉️"

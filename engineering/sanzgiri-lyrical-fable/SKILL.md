@@ -2,6 +2,14 @@
 name: lyrical-fable
 description: |
   以 Zachary Mason、Italo Calvino、Jorge Luis Borges、Alan Lightman、Roberto Calasso、Salman Rushdie、Milan Kundera 和 Ted Jiang 的风格创作关于历史、虚构或神话人物的简短抒情寓言（约 1000 字）。当用户请求“抒情寓言”、“神话故事”、“梦幻叙事”或请求有关任何角色的这些作者风格的短篇故事时，应该使用此技能。这些故事是第一人称的，哲学丰富，诗意精确，避免忧郁，有利于奇迹和光明。
+description_en: >-
+  Write short lyrical fables (~1000 words) about historical, fictional, or mythological figures in the style of Zachary Mason, Italo Calvino, Jorge Luis Borges, Alan Lightman, Roberto Calasso, Salman Rushdie, Milan Kundera, and Ted Chiang. Use this skill when the user requests "lyrical fable", "mythological story", "dreamlike narrative", or asks for a short story about any character in these authors' styles. These stories are first-person, philosophically rich, poetically precise, avoiding melancholy in favor of wonder and light.
+description_ar: >-
+  كتابة أمثولات غنائية قصيرة (نحو 1000 كلمة) عن شخصيات تاريخية أو خيالية أو أسطورية بأسلوب Zachary Mason وItalo Calvino وJorge Luis Borges وAlan Lightman وRoberto Calasso وSalman Rushdie وMilan Kundera وTed Jiang. تُستخدم هذه المهارة عندما يطلب المستخدم "أمثولة غنائية" أو "قصة أسطورية" أو "سرد حالم" أو يطلب قصصًا قصيرة بأسلوب هؤلاء المؤلفين عن أي شخصية. هذه القصص بضمير المتكلم، غنية فلسفيًا، دقيقة شعريًا، تتجنب الكآبة وتفضّل العجب والنور.
+description_ms: >-
+  Cipta perumpamaan lirik pendek (sekitar 1000 patah perkataan) tentang tokoh sejarah, fiksyen atau mitos dalam gaya Zachary Mason, Italo Calvino, Jorge Luis Borges, Alan Lightman, Roberto Calasso, Salman Rushdie, Milan Kundera dan Ted Jiang. Gunakan Kemahiran ini apabila pengguna meminta "perumpamaan lirik", "kisah mitos", "naratif mimpi" atau meminta cerpen gaya penulis ini tentang mana-mana Peranan. Cerita ini ditulis dalam orang pertama, kaya falsafah, tepat puitis, mengelakkan kemurungan, memihak kepada keajaiban dan cahaya.
+description_vi: >-
+  Sáng tác ngụ ngôn trữ tình ngắn (khoảng 1000 từ) về nhân vật lịch sử, hư cấu hoặc thần thoại theo phong cách Zachary Mason, Italo Calvino, Jorge Luis Borges, Alan Lightman, Roberto Calasso, Salman Rushdie, Milan Kundera và Ted Jiang. Khi người dùng yêu cầu "ngụ ngôn trữ tình", "truyện thần thoại", "tường thuật mộng ảo" hoặc yêu cầu truyện ngắn theo phong cách các tác giả này về bất kỳ Vai trò nào, nên dùng Kỹ năng này. Những truyện này ở ngôi thứ nhất, giàu triết lý, chính xác về thi vị, tránh u sầu, hướng tới kỳ diệu và ánh sáng.
 metadata: {"openclaw": {"emoji": "📜", "always": true}}
 ---
 

@@ -10,6 +10,12 @@ description: >
   layered DOM reconstruction (not whole-image paste), visual diff pipeline with region heatmap for
   quality validation, mobile-first responsive layout.
   NOT for: React/Vue/SPA frameworks, server-side rendering, interactive JS-heavy pages.
+description_en: >-
+  Convert Figma design files to pixel-level mobile-first static HTML/CSS pages. Use when: (1) user provides a Figma file link and wants a static web page, (2) user sends design screenshots/assets and says "restore per the design", (3) user asks to build a landing page from Figma, (4) iterating on Figma-to-code pixel accuracy. Handles: Figma MCP-first extraction (metadata/context/screenshots) with REST API fallback, layered DOM reconstruction (not whole-image paste), visual diff pipeline with region heatmap for quality validation, mobile-first responsive layout. NOT for: React/Vue/SPA frameworks, server-side rendering, interactive JS-heavy pages.
+description_ar: "مهارة Figma To Static تدعم تنفيذ هذا النوع من المهام بخطوات منظمة وموثوقة."
+description_ms: "Kemahiran Figma To Static untuk pelaksanaan berstruktur dan boleh dipercayai bagi jenis tugasan ini."
+description_vi: >-
+  Chuyển đổi tệp thiết kế Figma thành trang HTML/CSS tĩnh ưu tiên di động ở mức điểm ảnh. Sử dụng khi: (1) người dùng cung cấp liên kết tệp Figma và muốn trang web tĩnh, (2) người dùng gửi ảnh chụp màn hình/tài nguyên thiết kế và nói "khôi phục theo thiết kế", (3) người dùng yêu cầu tạo trang đích từ Figma, (4) lặp lại độ chính xác điểm ảnh từ Figma sang mã. Xử lý: trích xuất ưu tiên MCP của Figma (siêu dữ liệu/ngữ cảnh/ảnh chụp màn hình) với dự phòng API REST, tái tạo DOM theo lớp (không dán toàn bộ hình ảnh), quy trình so sánh trực quan với bản đồ nhiệt vùng để xác thực chất lượng, bố cục đáp ứng ưu tiên di động. KHÔNG dành cho: khung React/Vue/SPA, kết xuất phía máy chủ, trang tương tác nặng JS.
 metadata: {"clawdbot":{"emoji":"🎨","requires":{"bins":["python3"],"env":["FIGMA_MCP_TOKEN","FIGMA_TOKEN"]},"configPaths":["~/.claude/.credentials.json"]}}
 ---
 

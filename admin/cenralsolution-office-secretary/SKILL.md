@@ -1,6 +1,10 @@
 ---
 name: secretary
 description: 用于分类、日历协调和治理的安全 M365 Assistant。
+description_en: "Secure M365 Assistant for classification, calendar coordination, and governance."
+description_ar: "تأمين مساعد M365 للتصنيف وتنسيق التقويم والحوكمة."
+description_ms: "Pembantu M365 selamat untuk pengelasan, penyelarasan kalendar dan tadbir urus."
+description_vi: "Trợ lý M365 an toàn để phân loại, điều phối lịch và quản trị."
 metadata:
   version: 3.1
   # FIX: Explicitly declare required environment variables for the registry

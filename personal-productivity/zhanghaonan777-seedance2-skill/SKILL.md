@@ -1,6 +1,10 @@
 ---
 name: seedance2
 description: Seedance 视频创意工作室。当用户提供图像/文本时，自动分析图像、扩展副本、匹配相机工作、验证质量并通过 API 生成。触发条件：种子舞、视频生成、视频提示、AI 视频、摄像工作、短剧、广告视频、视频扩展、图像到视频。
+description_en: "Seedance Video Creative Studio. When user provides image/text, automatically analyzes image, expands copy, matches camera work, verifies quality and generates via API. Triggers: Seed dance, video generation, video prompts, AI video, camera work, skits, ad videos, video extensions, image to video."
+description_ar: "ستوديو سيدانس للفيديو الإبداعي. عندما يقدم المستخدم صورة/نصًا، يقوم تلقائيًا بتحليل الصورة وتوسيع النسخة ومطابقة عمل الكاميرا والتحقق من الجودة والتوليد عبر API. المحفزات: الرقص الأولي، وإنشاء الفيديو، ومطالبات الفيديو، وفيديو الذكاء الاصطناعي، وعمل الكاميرا، والمسرحيات الهزلية، ومقاطع الفيديو الإعلانية، وامتدادات الفيديو، والصورة إلى الفيديو."
+description_ms: "Studio idea video Seedance. Apabila pengguna memberikan imej/teks, analisis imej secara automatik, kembangkan salinan, padankan kerja kamera, sahkan kualiti dan jana melalui API. Pencetus: seedance, penjanaan video, gesaan video, video AI, kerja kamera, drama pendek, video iklan, pengembangan video, imej ke video."
+description_vi: "Studio sáng tạo video Seedance. Khi người dùng cung cấp hình ảnh/văn bản, tự động phân tích hình ảnh, mở rộng nội dung, khớp công việc máy ảnh, xác minh chất lượng và tạo qua API. Điều kiện kích hoạt: seed dance, tạo video, gợi ý video, video AI, công việc máy ảnh, phim ngắn, video quảng cáo, mở rộng video, hình ảnh sang video."
 
 ---
 

@@ -3,6 +3,14 @@ name: rue-chialisp
 version: 1.0.0
 description: |
   使用 Rue 创建 Chia 区块链谜题，Rue 是一种可编译为 CLVM 的类型安全语言。用于智能合约开发、自定义拼图创建，或者当用户说“创建一个硬币......”、“构建一个拼图”、“chialisp”、“rue”、“timelock”、“multisig”、“托管”、“原子交换”或描述硬币支出条件时。
+description_en: >-
+  Create Chia blockchain puzzles with Rue, a type-safe language that compiles to CLVM. Use for smart contract development, custom puzzle creation, or when the user says "create a coin...", "build a puzzle", "chialisp", "rue", "timelock", "multisig", "escrow", "atomic swap", or describes coin spending conditions.
+description_ar: >-
+  استخدم Rue لإنشاء ألغاز blockchain Chia، وهي لغة آمنة الأنواع تُترجم إلى CLVM. استخدمها لتطوير العقود الذكية أو إنشاء ألغاز مخصصة، أو عندما يقول المستخدم "أنشئ عملة..." أو "ابنِ لغزًا" أو "chialisp" أو "rue" أو "timelock" أو "multisig" أو "escrow" أو "atomic swap" أو يصف شروط إنفاق عملة.
+description_ms: >-
+  Cipta teka-teki blok rantai Chia dengan Rue, bahasa selamat jenis yang boleh dikompil ke CLVM. Untuk pembangunan kontrak pintar, penciptaan teka-teki tersuai, atau apabila pengguna berkata "cipta syiling...", "bina teka-teki", "chialisp", "rue", "timelock", "multisig", "escrow", "atomic swap" atau menerangkan syarat perbelanjaan syiling.
+description_vi: >-
+  Tạo câu đố chuỗi khối Chia bằng Rue, một ngôn ngữ an toàn kiểu có thể biên dịch sang CLVM. Dùng cho phát triển hợp đồng thông minh, tạo câu đố tùy chỉnh, hoặc khi người dùng nói "tạo một đồng xu...", "xây dựng một câu đố", "chialisp", "rue", "timelock", "multisig", "ký quỹ", "hoán đổi nguyên tử" hoặc mô tả điều kiện chi tiêu của đồng xu.
 
 ---
 

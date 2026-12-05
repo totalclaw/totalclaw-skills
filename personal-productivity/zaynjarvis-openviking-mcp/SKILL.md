@@ -2,6 +2,10 @@
 name: openviking-mcp
 description: |
   设置并运行 OpenViking MCP 服务器以实现 RAG 功能。当用户需要通过 Claude Desktop/CLI 或其他 MCP 客户端的模型上下文协议公开的语义搜索和文档问答时使用。在有关 OpenViking MCP、RAG 服务器或语义搜索 MCP 设置的请求上触发。
+description_en: "Set up and run an OpenViking MCP server for RAG capabilities. Use when the user needs semantic search and document Q&A exposed via the Model Context Protocol for Claude Desktop/CLI or other MCP clients. Triggers on requests about OpenViking MCP, RAG servers, or semantic search MCP setup."
+description_ar: "إعداد وتشغيل خادم OpenViking MCP لميزات RAG. استخدمه عندما يحتاج المستخدم إلى البحث الدلالي والأسئلة والأجوبة حول المستندات المكشوفة عبر بروتوكول سياق النموذج من Claude Desktop/CLI أو عملاء MCP آخرين. يُفعّل عند طلبات تتعلق بـ OpenViking MCP أو خادم RAG أو إعداد MCP للبحث الدلالي."
+description_ms: "Tetapan dan jalankan pelayan OpenViking MCP untuk fungsi RAG. Gunakan apabila pengguna memerlukan carian semantik dan soal jawab dokumen yang didedahkan melalui Protokol Konteks Model oleh Claude Desktop/CLI atau klien MCP lain. Dicetuskan pada permintaan berkaitan OpenViking MCP, pelayan RAG atau carian semantik MCP Tetapan."
+description_vi: "Cài đặt và chạy máy chủ OpenViking MCP để có tính năng RAG. Dùng khi người dùng cần tìm kiếm ngữ nghĩa và hỏi đáp tài liệu được công bố qua Giao thức Ngữ cảnh Mô hình của Claude Desktop/CLI hoặc ứng dụng khách MCP khác. Kích hoạt khi có yêu cầu về OpenViking MCP, máy chủ RAG hoặc Cài đặt tìm kiếm ngữ nghĩa MCP."
 
 ---
 

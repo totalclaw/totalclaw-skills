@@ -1,6 +1,10 @@
 ---
 name: freshbooks-cli
 description: FreshBooks CLI 用于管理发票、客户和计费。当用户提到新书、发票、账单、客户或会计时使用。
+description_en: "FreshBooks CLI is used to manage invoices, customers and billing. Used when the user refers to new books, invoices, bills, clients, or accountants."
+description_ar: "يتم استخدام FreshBooks CLI لإدارة الفواتير والعملاء والفواتير. يتم استخدامه عندما يشير المستخدم إلى كتب أو فواتير أو فواتير أو عملاء أو محاسبين جدد."
+description_ms: "CLI FreshBooks untuk mengurus invois, pelanggan dan pengebilan. Gunakan apabila pengguna menyebut FreshBooks, invois, bil, pelanggan atau perakaunan."
+description_vi: "CLI của FreshBooks dùng để quản lý hóa đơn, khách hàng và thanh toán. Dùng khi người dùng đề cập đến sổ mới, hóa đơn, thanh toán, khách hàng hoặc kế toán."
 metadata: {"openclaw":{"emoji":"💰","requires":{"bins":["freshbooks"]},"install":[{"id":"npm","kind":"node","package":"@haseebuchiha/freshbooks-cli","bins":["freshbooks"],"label":"Install freshbooks-cli (npm)"}]}}
 ---
 

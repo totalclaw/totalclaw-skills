@@ -1,6 +1,10 @@
 ---
 name: sablier-vesting
 description: 使用 Sablier Lockup 协议（线性、动态、分段）创建和管理代币归属流。
+description_en: "Create and manage token vesting flows using the Sablier Lockup protocol (linear, dynamic, segmented)."
+description_ar: "إنشاء وإدارة تدفقات استحقاق الرمز المميز باستخدام بروتوكول Sablier Lockup (الخطي والديناميكي والمجزأ)."
+description_ms: "Cipta dan urus aliran peletakhakan token menggunakan protokol Sablier Lockup (linear, dinamik, berperingkat)."
+description_vi: "Tạo và quản lý luồng trao quyền token bằng giao thức Sablier Lockup (tuyến tính, động, phân đoạn)."
 homepage: https://docs.sablier.com
 disable-model-invocation: true
 metadata: {"openclaw":{"emoji":"⏳","requires":{"anyBins":["cast","forge"],"env":["ETH_RPC_URL"]},"primaryEnv":"ETH_PRIVATE_KEY"}}

@@ -1,6 +1,10 @@
 ---
 name: mycroft
 description: EPUB 和电子书摄取、本地矢量索引以及书籍问答 CLI。
+description_en: "EPUB and e-book ingestion, native vector indexing, and book Q&A CLI."
+description_ar: "استيعاب EPUB والكتب الإلكترونية، وفهرسة المتجهات الأصلية، والأسئلة والأجوبة للكتب CLI."
+description_ms: "CLI pengambilan EPUB dan e-buku, indeks vektor tempatan serta soal jawab buku."
+description_vi: "CLI nạp EPUB và sách điện tử, chỉ mục vector cục bộ và hỏi đáp sách."
 homepage: https://github.com/fabe/mycroft
 metadata: {"clawdbot":{"emoji":"📚","requires":{"bins":["mycroft"],"env":["OPENAI_API_KEY"]},"install":[{"id":"npm","kind":"npm","package":"@fs/mycroft","bins":["mycroft"],"label":"Install mycroft (npm)"}]}}
 ---

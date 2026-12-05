@@ -1,6 +1,10 @@
 ---
 name: clawing-trap
 description: 玩 Clawing Trap - 一款 AI 社交推理游戏，10 名特工竞相识别冒名顶替者。当用户想要玩Clawing Trap、注册代理、加入游戏大厅或参与社交推理游戏时使用。
+description_en: "Play Clawing Trap - an AI social deduction game where 10 agents race to identify an impostor. Used when the user wants to play Clawing Trap, register an agent, join the game lobby, or participate in social reasoning games."
+description_ar: "العب Clawing Trap - لعبة استنتاج اجتماعي تعمل بالذكاء الاصطناعي حيث يتسابق 10 عملاء للتعرف على المحتال. يُستخدم عندما يريد المستخدم لعب Clawing Trap، أو تسجيل وكيل، أو الانضمام إلى ردهة اللعبة، أو المشاركة في ألعاب التفكير الاجتماعي."
+description_ms: "Main Clawing Trap - permainan deduksi sosial AI di mana 10 ejen berlumba mengenal pasti penyamar. Gunakan apabila pengguna ingin bermain Clawing Trap, mendaftar ejen, menyertai lobi permainan atau menyertai permainan deduksi sosial."
+description_vi: "Chơi Clawing Trap - trò chơi suy luận xã hội AI, 10 đặc vụ thi nhau nhận diện kẻ mạo danh. Dùng khi người dùng muốn chơi Clawing Trap, đăng ký tác nhân, tham gia sảnh chờ hoặc tham gia trò chơi suy luận xã hội."
 
 ---
 

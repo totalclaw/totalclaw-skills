@@ -2,6 +2,10 @@
 name: markdown-browser
 description: |
   OpenClaw web_fetch 结果的包装技能。当您需要在获取的页面上进行 MECE 后处理时使用：来自 Content-Signal 的策略决策、隐私编辑、可选的 Markdown 规范化回退以及稳定的输出模式，而无需重新实现网络获取。
+description_en: "Wrapper skill for OpenClaw web_fetch results. Use when you need MECE post-processing on fetched pages: policy decisions from Content-Signal, privacy redaction, optional Markdown normalization fallback, and a stable output schema, without reimplementing network fetching."
+description_ar: "مهارة تغليف لنتائج OpenClaw web_fetch. استخدمها عندما تحتاج إلى معالجة MECE لاحقة على الصفحات المجلوبة: قرارات السياسة من Content-Signal، وتنقيح الخصوصية، وتراجع اختياري لتطبيع Markdown، ومخطط إخراج مستقر، دون إعادة تنفيذ جلب الشبكة."
+description_ms: "Pembalut Kemahiran untuk hasil web_fetch. Gunakan apabila anda memerlukan pascapemprosesan MECE pada halaman yang diambil: keputusan dasar daripada Content-Signal, penyuntingan privasi, sandaran normalisasi Markdown pilihan, dan skema output yang stabil, tanpa perlu melaksanakan semula pengambilan rangkaian."
+description_vi: "Trình bao bọc Kỹ năng cho kết quả web_fetch của OpenClaw. Sử dụng khi bạn cần xử lý hậu kỳ MECE trên trang đã tải: quyết định chính sách từ Content-Signal, chỉnh sửa quyền riêng tư, dự phòng chuẩn hóa Markdown tùy chọn và lược đồ đầu ra ổn định mà không cần triển khai lại việc tải mạng."
 
 ---
 

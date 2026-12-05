@@ -2,6 +2,10 @@
 name: agora
 version: 0.1.0-beta
 description: 多智能体辩论委员会 — 并行产生 3 个专门的子智能体（学者、工程师、缪斯），从不同角度解决复杂问题。每个角色的可配置模型。受到 Grok 4.20 的多代理架构的启发。
+description_en: "Multi-Agent Debate Board — Generate 3 specialized sub-agents (Scholar, Engineer, Muse) in parallel to solve complex problems from different perspectives. Configurable model for each Role. Inspired by Grok 4.20’s multi-agent architecture."
+description_ar: "لوحة مناقشة متعددة الوكلاء - قم بإنشاء 3 وكلاء فرعيين متخصصين (الباحث العلمي، المهندس، موسى) بالتوازي لحل المشكلات المعقدة من وجهات نظر مختلفة. نموذج قابل للتكوين لكل دور. مستوحاة من بنية Grok 4.20 متعددة الوكلاء."
+description_ms: "Jawatankuasa perdebatan berbilang ejen — menghasilkan 3 sub-ejen khusus (Sarjana, Jurutera, Muse) secara selari untuk menyelesaikan masalah kompleks dari sudut berbeza. Model boleh dikonfigurasi bagi setiap Peranan. Diilhamkan oleh seni bina berbilang ejen Grok 4.20."
+description_vi: "Hội đồng tranh luận đa tác nhân — tạo song song 3 tác nhân con chuyên biệt (Học giả, Kỹ sư, Muse) để giải quyết vấn đề phức tạp từ các góc độ khác nhau. Mô hình có thể cấu hình cho mỗi Vai trò. Lấy cảm hứng từ kiến trúc đa tác nhân của Grok 4.20."
 tags: [multi-agent, council, parallel, reasoning, research, creative, collaboration, agora, debate]
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: alibaba-cloud-model-setup
 description: 通过严格的交互流程配置OpenClaw使用阿里云白联提供商（即用即付或编码计划）。支持5个站点选项和旗舰车型系列。当用户要求在 OpenClaw 中添加、切换或修复阿里云/Qwen 提供商配置时，请使用此技能。
+description_en: "Configure OpenClaw using Alibaba Cloud Bailian provider (pay-as-you-go or coded plan) through a strict interactive process. Supports 5 site options and flagship model series. Please use this Skill when users ask to add, switch or fix Alibaba Cloud/Qwen provider configuration in OpenClaw."
+description_ar: "قم بتكوين OpenClaw باستخدام موفر Alibaba Cloud Bailian (خطة الدفع الفوري أو المشفرة) من خلال عملية تفاعلية صارمة. يدعم 5 خيارات للموقع وسلسلة النماذج الرئيسية. الرجاء استخدام مهارة عندما يطلب المستخدمون إضافة تكوين موفر Alibaba Cloud/Qwen أو تبديله أو إصلاحه في OpenClaw."
+description_ms: "Konfigurasikan OpenClaw menggunakan pembekal Alibaba Cloud Bailian (bayar semasa guna atau pelan pengekodan) melalui aliran interaktif yang ketat. Menyokong 5 pilihan tapak dan siri model perdana. Gunakan Kemahiran ini apabila pengguna meminta untuk menambah, menukar atau membaiki konfigurasi pembekal Alibaba Cloud/Qwen dalam OpenClaw."
+description_vi: "Cấu hình OpenClaw sử dụng nhà cung cấp Alibaba Cloud Bailian (trả theo mức dùng hoặc gói lập trình) thông qua quy trình tương tác nghiêm ngặt. Hỗ trợ 5 tùy chọn trang và dòng mô hình hàng đầu. Sử dụng Kỹ năng này khi người dùng yêu cầu thêm, chuyển đổi hoặc sửa cấu hình nhà cung cấp Alibaba Cloud/Qwen trong OpenClaw."
 
 ---
 

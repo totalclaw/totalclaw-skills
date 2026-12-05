@@ -1,6 +1,10 @@
 ---
 name: catime
 description: 获取并发送人工智能每小时生成的猫图像。每小时都会通过 Google Gemini 诞生一幅独特的猫艺术作品。当用户请求猫的图片、想要浏览猫图库或请求将最新的 AI 生成的猫图像发送给他们时使用。
+description_en: "Get and send hourly AI-generated cat images. A unique piece of cat art is born every hour via Google Gemini. Used when a user requests a picture of a cat, wants to browse a cat gallery, or requests that the latest AI-generated cat images be sent to them."
+description_ar: "احصل على صور القطط التي تم إنشاؤها بواسطة الذكاء الاصطناعي وأرسلها كل ساعة. قطعة فنية فريدة من نوعها تولد كل ساعة عبر Google Gemini. يتم استخدامه عندما يطلب المستخدم صورة قطة، أو يريد تصفح معرض القطط، أو يطلب إرسال أحدث صور القطط التي تم إنشاؤها بواسطة الذكاء الاصطناعي إليه."
+description_ms: "Dapatkan dan hantar imej kucing yang dijana oleh AI setiap jam. Setiap jam karya seni kucing unik dilahirkan melalui Google Gemini. Gunakan apabila pengguna meminta imej kucing, ingin melayari galeri kucing atau meminta imej kucing terbaharu yang dijana AI dihantar kepada mereka."
+description_vi: "Lấy và gửi hình ảnh mèo do AI tạo ra mỗi giờ. Mỗi giờ một tác phẩm nghệ thuật mèo độc đáo ra đời qua Google Gemini. Dùng khi người dùng yêu cầu hình ảnh mèo, muốn xem thư viện ảnh mèo hoặc yêu cầu gửi hình ảnh mèo AI mới nhất cho họ."
 metadata:
   openclaw:
     requires:

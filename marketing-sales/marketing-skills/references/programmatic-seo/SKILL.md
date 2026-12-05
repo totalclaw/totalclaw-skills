@@ -1,6 +1,13 @@
 ---
 name: programmatic-seo
 description: When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions "programmatic SEO," "template pages," "pages at scale," "directory pages," "location pages," "[keyword] + [city] pages," "comparison pages," "integration pages," or "building many pages for SEO." For auditing existing SEO issues, see seo-audit.
+description_zh: "当用户想要使用模板和数据大规模创建 SEO 驱动页面时使用。也适用于用户提到“程序化 SEO”“模板页面”“大规模页面”“目录页面”“位置页面”“[关键词] + [城市] 页面”“比较页面”“集成页面”或“为 SEO 构建大量页面”时。关于审计现有 SEO 问题，请参见 seo-audit。"
+description_ar: >-
+  عندما يريد المستخدم إنشاء صفحات مدفوعة بتحسين محركات البحث على نطاق واسع باستخدام القوالب والبيانات. يُستخدم أيضًا عندما يذكر المستخدم "SEO البرمجي" أو "صفحات القوالب" أو "صفحات على نطاق واسع" أو "صفحات الأدلة" أو "صفحات المواقع" أو "صفحات [الكلمة المفتاحية] + [المدينة]" أو "صفحات المقارنة" أو "صفحات التكامل" أو "بناء صفحات كثيرة لتحسين محركات البحث". ولتدقيق مشكلات SEO الحالية، راجع seo-audit.
+description_ms: >-
+  Apabila pengguna ingin mencipta halaman dipacu SEO secara besar-besaran menggunakan templat dan data. Juga digunakan apabila pengguna menyebut "SEO programatik," "halaman templat," "halaman secara besar-besaran," "halaman direktori," "halaman lokasi," "halaman [kata kunci] + [bandar]," "halaman perbandingan," "halaman integrasi" atau "membina banyak halaman untuk SEO." Untuk mengaudit isu SEO sedia ada, lihat seo-audit.
+description_vi: >-
+  Khi người dùng muốn tạo các trang định hướng SEO ở quy mô lớn bằng mẫu và dữ liệu. Cũng dùng khi người dùng nhắc đến "SEO theo chương trình", "trang mẫu", "trang quy mô lớn", "trang danh mục", "trang địa điểm", "trang [từ khóa] + [thành phố]", "trang so sánh", "trang tích hợp" hoặc "xây dựng nhiều trang cho SEO". Để kiểm tra vấn đề SEO hiện có, xem seo-audit.
 ---
 
 # Programmatic SEO

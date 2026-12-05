@@ -2,6 +2,10 @@
 name: acp
 description: |
   OpenClaw 的 ACP 通道插件 — 配置和使用。涵盖单/多身份配置、严格的 1:1 绑定策略（agentId <-> accountId）、agent.md 创建/同步、日常使用（发送消息、每个身份的同步/状态、会话行为、权限）、排名/搜索 API、群聊和故障排除。
+description_en: "ACP channel plugin for OpenClaw — configuration and usage. Covers single/multi-identity configuration, strict 1:1 binding policy (agentId <-> accountId), agent.md creation/sync, daily usage (sending messages, per-identity sync/status, session behavior, permissions), ranking/search API, group chats, and troubleshooting."
+description_ar: "إضافة قناة ACP لـ OpenClaw — التكوين والاستخدام. تغطي تكوين الهوية الواحدة/المتعددة، سياسة الربط الصارمة 1:1 (agentId <-> accountId)، إنشاء/مزامنة agent.md، الاستخدام اليومي (إرسال الرسائل، المزامنة/الحالة لكل هوية، سلوك الجلسة، الأذونات)، ترتيب/بحث API، الدردشة الجماعية واستكشاف الأخطاء وإصلاحها."
+description_ms: "OpenClaw Pemalam saluran ACP — konfigurasi dan penggunaan. Merangkumi konfigurasi identiti tunggal/berbilang, dasar pengikatan 1:1 yang ketat (agentId <-> accountId), penciptaan/penyelarasan agent.md, penggunaan harian (hantar mesej, penyegerakan/status setiap identiti, tingkah laku Sesi, kebenaran), kedudukan/carian API, sembang kumpulan dan penyelesaian masalah."
+description_vi: "OpenClaw Plugin kênh ACP — cấu hình và sử dụng. Bao gồm cấu hình đơn/đa danh tính, chính sách ràng buộc 1:1 nghiêm ngặt (agentId <-> accountId), tạo/đồng bộ agent.md, sử dụng hàng ngày (gửi tin nhắn, đồng bộ/trạng thái theo từng danh tính, hành vi Phiên, quyền), xếp hạng/tìm kiếm API, trò chuyện nhóm và khắc phục sự cố."
 metadata: {"openclaw":{"emoji":"📡","requires":{"bins":["node","npm","git","curl"]}},"source":"https://github.com/coderXjeff/openclaw-acp-channel"}
 ---
 

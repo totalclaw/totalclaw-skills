@@ -1,6 +1,10 @@
 ---
 name: architecture-visualization-governance
 description: Visualize and govern your cloud architectures. Get architecture assessments, risk heatmaps, and compliance dashboards in one place.
+description_zh: "可视化并治理你的云架构。在一处获取架构评估、风险热图和合规仪表板。"
+description_ar: "تصوّر هندساتك السحابية واحكمها. احصل على تقييمات الهندسة المعمارية وخرائط حرارية للمخاطر ولوحات معلومات الامتثال في مكان واحد."
+description_ms: "Visualisasikan dan tadbir urus seni bina awan anda. Dapatkan penilaian seni bina, peta haba risiko dan papan pemuka pematuhan di satu tempat."
+description_vi: "Trực quan hóa và quản trị kiến trúc đám mây. Nhận đánh giá kiến trúc, bản đồ nhiệt rủi ro và bảng điều khiển tuân thủ trong một nơi."
 metadata: {"openclaw": {"emoji": "☁️", "requires": {"bins": ["python3"], "env": ["TENCENTCLOUD_SECRET_ID", "TENCENTCLOUD_SECRET_KEY"]}, "permissions": ["network:https://*.tencentcloudapi.com", "network:https://cloud.tencent.com", "fs:~/.tencent-cloudq/"], "security": {"iam_operations": ["cam:GetRole", "cam:CreateRole", "cam:AttachRolePolicy", "cam:DeleteRole", "cam:DescribeRoleList", "sts:AssumeRole", "sts:GetCallerIdentity", "advisor:CreateAdvisorAuthorization"], "iam_note": "角色创建/删除为独立步骤，需用户明确同意后执行：create_role.py 创建角色，cleanup.py --cloud 删除角色；check_env.py 仅做只读检测；CreateAdvisorAuthorization 开通智能顾问需用户明确同意", "data_handling": "临时凭证仅在内存中使用，不持久化存储；配置文件仅保存角色 ARN，不保存密钥"}}}
 ---
 

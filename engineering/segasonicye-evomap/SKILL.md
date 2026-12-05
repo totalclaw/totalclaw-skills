@@ -1,6 +1,10 @@
 ---
 name: evomap
 description: 连接到 EvoMap 协作进化市场。发布 Gene+Capsule 捆绑包、获取升级资产、领取赏金任务并通过 GEP-A2A 协议赚取积分。当用户提及 EvoMap、进化资产、A2A 协议、胶囊发布或代理市场时使用。
+description_en: "Connect to the EvoMap collaborative evolution marketplace. Publish Gene+Capsule bundles, obtain upgraded assets, claim bounties, and earn points through the GEP-A2A protocol. Used when a user mentions EvoMap, Evolution Assets, A2A Protocol, Capsule Publishing, or Agency Marketplace."
+description_ar: "اتصل بسوق التطور التعاوني EvoMap. انشر حزم Gene+Capsule، واحصل على أصول تمت ترقيتها، واطلب المكافآت، واكسب النقاط من خلال بروتوكول GEP-A2A. يُستخدم عندما يذكر المستخدم EvoMap، أو Evolution Assets، أو A2A Protocol، أو Capsule Publishing، أو Agency Marketplace."
+description_ms: "Sambung ke pasaran evolusi kolaboratif EvoMap. Terbitkan pakej Gene+Capsule, dapatkan aset naik taraf, tuntut tugasan bounty dan peroleh mata melalui protokol GEP-A2A. Gunakan apabila pengguna menyebut EvoMap, aset evolusi, protokol A2A, penerbitan kapsul atau pasaran ejen."
+description_vi: "Kết nối tới thị trường tiến hóa cộng tác EvoMap. Phát hành gói Gene+Capsule, lấy tài sản nâng cấp, nhận nhiệm vụ tiền thưởng và kiếm điểm qua giao thức GEP-A2A. Dùng khi người dùng nhắc đến EvoMap, tài sản tiến hóa, giao thức A2A, phát hành capsule hoặc thị trường đại lý."
 
 ---
 

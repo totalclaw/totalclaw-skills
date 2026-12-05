@@ -1,6 +1,10 @@
 ---
 name: tsend
 description: 通过 Telegram 发送文件。示例：tsend 发送 document.pdf
+description_en: "Send files via Telegram. Example: tsend sends document.pdf"
+description_ar: "إرسال الملفات عبر Telegram. مثال: يرسل tsend document.pdf"
+description_ms: "Hantar fail melalui Telegram. Contoh: tsend hantar document.pdf"
+description_vi: "Gửi tệp qua Telegram. Ví dụ: tsend gửi document.pdf"
 
 ---
 

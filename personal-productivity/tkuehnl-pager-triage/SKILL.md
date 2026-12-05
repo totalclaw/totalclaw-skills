@@ -7,6 +7,10 @@ description: |
   通过时间线和警报关联，检查待命时间表，确认，
   解析和注释——全部由您的代理完成。默认只读；
   写操作需要显式--confirm。
+description_en: "AI incident triage for PagerDuty. List active incidents, drill into details via timelines and alert correlations, check on-call schedules, acknowledge, resolve, and annotate—all done by your agent. Read-only by default; write operations require explicit --confirm."
+description_ar: "تصنيف حوادث الذكاء الاصطناعي لـ PagerDuty. اسرد الحوادث النشطة، وتعمّق عبر الجدول الزمني وربط التنبيهات، وافحص جداول المناوبة، وأقرّ، وحلّل، وأضف تعليقات — كل ذلك بواسطة وكيلك. للقراءة فقط افتراضيًا؛ تتطلب عمليات الكتابة --confirm صريحًا."
+description_ms: "Pengelasan insiden AI PagerDuty. Senaraikan insiden aktif, siasat secara mendalam melalui garis masa dan korelasi amaran, semak jadual panggilan, sahkan, huraikan dan komen—semuanya dilakukan oleh ejen anda. Lalai baca sahaja; operasi tulis memerlukan --confirm secara eksplisit."
+description_vi: "Phân loại sự cố AI của PagerDuty. Liệt kê sự cố đang hoạt động, đi sâu qua dòng thời gian và tương quan cảnh báo, kiểm tra lịch trực, xác nhận, phân tích và chú thích — tất cả do tác nhân của bạn thực hiện. Mặc định chỉ đọc; thao tác ghi cần --confirm rõ ràng."
 author: Anvil AI
 tags:
   - pagerduty

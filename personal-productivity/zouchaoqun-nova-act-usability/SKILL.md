@@ -3,6 +3,13 @@ name: nova-act-usability
 version: 1.0.5
 description: |
   使用 Amazon Nova Act 进行人工智能精心策划的可用性测试。该代理生成角色，运行测试以收集原始数据，解释响应以确定目标实现情况，并生成 HTML 报告。使用安全护栏测试真实用户工作流程（预订、结帐、发布）。当被要求“测试网站可用性”、“运行可用性测试”、“生成可用性报告”、“评估用户体验”、“测试结账流程”、“测试预订流程”或“分析网站用户体验”时使用。
+description_en: >-
+  Use Amazon Nova Act for AI-curated usability testing. The agent generates personas, runs tests to collect raw data, interprets responses to determine goal achievement, and generates HTML reports. Test real user workflows (booking, checkout, publishing) with safety guardrails. Use when asked to "test website usability", "run a usability test", "generate a usability report", "evaluate user experience", "test the checkout flow", "test the booking flow", or "analyze website user experience".
+description_ar: >-
+  استخدم Amazon Nova Act لإجراء اختبارات قابلية الاستخدام المنسقة بالذكاء الاصطناعي. يولّد الوكيل شخصيات، ويشغّل الاختبارات لجمع البيانات الأولية، ويفسّر الاستجابات لتحديد تحقيق الأهداف، وينشئ تقارير HTML. اختبر سير عمل المستخدمين الحقيقيين (الحجز، والدفع، والنشر) باستخدام حواجز أمان. استخدمه عند طلب "اختبار قابلية استخدام موقع ويب"، أو "تشغيل اختبار قابلية الاستخدام"، أو "إنشاء تقرير قابلية استخدام"، أو "تقييم تجربة المستخدم"، أو "اختبار عملية الدفع"، أو "اختبار عملية الحجز"، أو "تحليل تجربة مستخدم موقع ويب".
+description_ms: "Ujian kebolehgunaan yang dikurasi AI menggunakan Amazon Nova Act. Ejen ini menjana Peranan, menjalankan ujian untuk mengumpul data mentah, mentafsir respons untuk menentukan pencapaian matlamat dan menjana laporan HTML. Uji Aliran Kerja pengguna sebenar (tempahan, pembayaran, penerbitan) dengan pengawal keselamatan. Gunakan apabila diminta untuk 'uji kebolehgunaan laman web', 'jalankan ujian kebolehgunaan', 'jana laporan kebolehgunaan', 'nilai pengalaman pengguna', 'uji aliran pembayaran', 'uji aliran tempahan' atau 'analisis pengalaman pengguna laman web'."
+description_vi: >-
+  Kiểm thử khả dụng được AI tuyển chọn bằng Amazon Nova Act. Tác nhân này tạo Vai trò, chạy thử nghiệm để thu thập dữ liệu thô, diễn giải phản hồi để xác định mức độ đạt được mục tiêu và tạo báo cáo HTML. Kiểm thử quy trình Quy trình của người dùng thực (đặt chỗ, thanh toán, đăng bài) với các rào chắn an toàn. Sử dụng khi được yêu cầu "kiểm thử khả dụng trang web", "chạy kiểm thử khả dụng", "tạo báo cáo khả dụng", "đánh giá trải nghiệm người dùng", "kiểm thử quy trình thanh toán", "kiểm thử quy trình đặt chỗ" hoặc "phân tích trải nghiệm người dùng trang web".
 metadata:
   openclaw:
     requires:

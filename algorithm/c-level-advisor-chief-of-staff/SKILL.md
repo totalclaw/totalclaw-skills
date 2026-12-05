@@ -1,6 +1,10 @@
 ---
 name: "chief-of-staff"
 description: 最高管理层的编排层。将创始人的问题传递给正确的顾问角色，触发多角色董事会会议以做出复杂的决策，综合输出并跟踪决策。每一次高管层互动都从这里开始。自动加载公司上下文。
+description_en: "The orchestration layer of top management. Route founders' questions to the right advisor, trigger multiple board meetings to make complex decisions, synthesize outputs and track decisions. Every executive-level interaction starts here. Automatically load company context."
+description_ar: "طبقة التنسيق للإدارة العليا. قم بتوجيه أسئلة المؤسسين إلى المستشار المناسب، واعقد اجتماعات متعددة لمجلس الإدارة لاتخاذ قرارات معقدة، وتجميع المخرجات وتتبع القرارات. كل تفاعل على المستوى التنفيذي يبدأ هنا. تحميل سياق الشركة تلقائيا."
+description_ms: "Lapisan orkestrasi pengurusan tertinggi. Salurkan isu pengasas kepada peranan penasihat yang betul, cetuskan mesyuarat lembaga pelbagai peranan untuk keputusan kompleks, sintesis output dan jejak keputusan. Setiap interaksi peringkat eksekutif bermula di sini. Konteks syarikat dimuatkan secara automatik."
+description_vi: "Lớp điều phối của ban lãnh đạo cấp cao nhất. Chuyển câu hỏi của nhà sáng lập đến đúng cố vấn Vai trò, kích hoạt nhiều Vai trò cuộc họp hội đồng quản trị để đưa ra quyết định phức tạp, tổng hợp đầu ra và theo dõi quyết định. Mọi tương tác cấp điều hành đều bắt đầu từ đây. Tự động tải ngữ cảnh công ty."
 license: MIT
 metadata:
   version: 1.0.0

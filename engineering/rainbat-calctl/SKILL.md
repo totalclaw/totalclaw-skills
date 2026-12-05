@@ -1,6 +1,10 @@
 ---
 name: calctl
 description: 通过 icalBuddy + AppleScript CLI 管理 Apple 日历事件
+description_en: "Manage Apple Calendar events with icalBuddy + AppleScript CLI"
+description_ar: "إدارة أحداث تقويم Apple باستخدام icalBuddy + AppleScript CLI"
+description_ms: "Urus peristiwa Apple Calendar melalui icalBuddy + AppleScript CLI"
+description_vi: "Quản lý sự kiện Apple Calendar qua icalBuddy + AppleScript CLI"
 
 ---
 

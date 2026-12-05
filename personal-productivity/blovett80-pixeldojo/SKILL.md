@@ -2,6 +2,10 @@
 name: pixeldojo
 description: |
   访问 PixelDojo 的 API 以生成 AI 图像和视频。当代理需要创建图像或视频、从实时 PixelDojo 目录中选择模型、检查异步作业状态或下载完成的资源时使用。 PixelDojo 是一个基于订阅的创意平台，通过一个 API 公开多种生成模型，包括通用图像、面向编辑的图像和视频工作流程。
+description_en: "Access PixelDojo's API to generate AI images and videos. Use when an agent needs to create images or videos, select models from the live PixelDojo catalog, check async job status, or download finished assets. PixelDojo is a subscription-based creative platform that exposes multiple generation models through a single API, including general-purpose images, editing-oriented images, and video workflows."
+description_ar: "يمكن الوصول إلى API في PixelDojo لإنشاء صور وفيديوهات بالذكاء الاصطناعي. يُستخدم عندما يحتاج الوكيل إلى إنشاء صورة أو فيديو، أو اختيار نموذج من كتالوج PixelDojo المباشر، أو التحقق من حالة مهمة غير متزامنة، أو تنزيل مورد مكتمل. PixelDojo منصة إبداعية قائمة على الاشتراك تتيح عبر API واحد عدة نماذج توليدية، تشمل الصور العامة والصور الموجهة للتحرير وسير عمل الفيديو."
+description_ms: "Akses API PixelDojo untuk menjana imej dan video AI. Gunakan apabila ejen perlu mencipta imej atau video, memilih model daripada katalog PixelDojo langsung, menyemak status kerja tak segerak atau memuat turun aset siap. PixelDojo ialah platform kreatif berasaskan langganan yang mendedahkan pelbagai model penjanaan melalui satu API, termasuk imej umum, imej berorientasikan penyuntingan dan aliran kerja video Aliran Kerja."
+description_vi: "Truy cập API của PixelDojo để tạo hình ảnh và video AI. Sử dụng khi tác nhân cần tạo hình ảnh hoặc video, chọn mô hình từ danh mục PixelDojo trực tiếp, kiểm tra trạng thái tác vụ bất đồng bộ hoặc tải tài nguyên đã hoàn thành. PixelDojo là nền tảng sáng tạo theo đăng ký, công khai nhiều mô hình tạo sinh qua một API, bao gồm hình ảnh phổ thông, hình ảnh hướng biên tập và quy trình video."
 metadata:
   author: Brian Lovett
   homepage: https://pixeldojo.ai

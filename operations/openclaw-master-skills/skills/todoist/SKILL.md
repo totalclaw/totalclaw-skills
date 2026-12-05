@@ -1,6 +1,10 @@
 ---
 name: todoist
 description: Manage tasks and projects in Todoist. Use when user asks about tasks, to-dos, reminders, or productivity.
+description_zh: "在Todoist中管理任务和项目。当用户询问任务、待办事项、提醒或生产力时使用。"
+description_ar: "إدارة المهام والمشاريع في Todoist. استخدمها عندما يسأل المستخدم عن المهام أو قوائم المهام أو التذكيرات أو الإنتاجية."
+description_ms: "Urus tugasan dan projek dalam Todoist. Guna apabila pengguna bertanya tentang tugasan, senarai tugasan, peringatan, atau produktiviti."
+description_vi: "Quản lý tác vụ và dự án trong Todoist. Dùng khi người dùng hỏi về tác vụ, việc cần làm, nhắc nhở hoặc năng suất."
 homepage: https://todoist.com
 metadata:
   clawdbot:

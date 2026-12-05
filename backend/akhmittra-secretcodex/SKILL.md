@@ -1,6 +1,10 @@
 ---
 name: secretcodex
 description: 使用经典和复杂的密码生成创意代号并编码/解码秘密消息。将怀旧的解码环乐趣与现代加密技术融为一体。包括 Caesar、Vigenère、Polybius、Rail Fence 和混合方法。为受信任方之间的安全消息共享提供密钥。
+description_en: "Generate creative codenames and encode/decode secret messages using classic and complex ciphers. Blending the nostalgic decoding ring fun with modern encryption technology. Includes Caesar, Vigenère, Polybius, Rail Fence and hybrid methods. Provides keys for secure message sharing between trusted parties."
+description_ar: "أنشئ أسماء رمزية إبداعية وقم بتشفير/فك تشفير الرسائل السرية باستخدام الأصفار الكلاسيكية والمعقدة. مزج متعة حلقة فك التشفير الحنين مع تقنية التشفير الحديثة. تتضمن أساليب قيصر وفيجينير وبوليبيوس وسياج السكك الحديدية والطرق الهجينة. يوفر مفاتيح لمشاركة الرسائل بشكل آمن بين الأطراف الموثوقة."
+description_ms: "Jana nama kod kreatif dan kodkan/dekod mesej rahsia menggunakan sifer klasik dan kompleks. Gabungkan keseronokan cincin penyahkodan nostalgia dengan kriptografi moden. Termasuk Caesar, Vigenère, Polybius, Rail Fence dan kaedah hibrid. Sediakan kunci untuk perkongsian mesej selamat antara pihak yang dipercayai."
+description_vi: "Tạo mật danh sáng tạo và mã hóa/giải mã tin nhắn bí mật bằng mật mã cổ điển và phức tạp. Kết hợp niềm vui giải mã hoài cổ với công nghệ mã hóa hiện đại. Bao gồm Caesar, Vigenère, Polybius, Rail Fence và các phương pháp kết hợp. Cung cấp khóa để chia sẻ tin nhắn an toàn giữa các bên tin cậy."
 metadata:
   openclaw:
     emoji: "🔐"

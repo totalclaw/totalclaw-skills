@@ -2,6 +2,10 @@
 name: gevety
 version: 1.8.0
 description: 访问您的 Gevety 健康数据 - 生物标志物、健康寿命分数、生物年龄、补充剂、药物、医疗档案、活动、力量训练、ERG 结果、日常行动、90 天健康方案、即将进行的测试、实验室报告、健康文件和健康内容
+description_en: "Access your Gevety Health Data - Biomarkers, Healthspan Score, Biological Age, Supplements, Medications, Medical Profiles, Activities, Strength Training, ERG Results, Daily Actions, 90-Day Health Plan, Upcoming Tests, Lab Reports, Health Documents, and Health Content"
+description_ar: "الوصول إلى بيانات Gevety الصحية الخاصة بك - المؤشرات الحيوية، ودرجة العمر الصحي، والعمر البيولوجي، والمكملات الغذائية، والأدوية، والملفات الطبية، والأنشطة، وتدريبات القوة، ونتائج ERG، والإجراءات اليومية، والخطة الصحية لمدة 90 يومًا، والاختبارات القادمة، وتقارير المختبر، والمستندات الصحية، والمحتوى الصحي"
+description_ms: "Akses data kesihatan Gevety anda - biomarker, skor jangka hayat kesihatan, umur biologi, suplemen, ubat, profil perubatan, aktiviti, latihan kekuatan, keputusan ERG, tindakan harian, kesihatan 90 hari Penyelesaian, ujian akan datang, laporan makmal, fail kesihatan dan kandungan kesihatan"
+description_vi: "Truy cập dữ liệu sức khỏe Gevety của bạn - dấu ấn sinh học, điểm tuổi thọ khỏe mạnh, tuổi sinh học, thực phẩm bổ sung, thuốc, hồ sơ y tế, hoạt động, tập luyện sức mạnh, kết quả ERG, hành động hàng ngày, Giải pháp sức khỏe 90 ngày, xét nghiệm sắp tới, báo cáo phòng thí nghiệm, tài liệu sức khỏe và nội dung sức khỏe"
 homepage: https://gevety.com
 user-invocable: true
 command: gevety

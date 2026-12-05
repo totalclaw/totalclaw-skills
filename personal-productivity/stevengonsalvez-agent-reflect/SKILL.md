@@ -1,6 +1,10 @@
 ---
 name: reflect
 description: 通过对话分析自我提高。从纠正和成功模式中提取学习内容，并将其永久编码到代理定义中。理念——纠正一次，不再纠正。
+description_en: "Self-improvement through Chat analysis. Extract learning from correction and success patterns and permanently encode them into agent definitions. Philosophy - Correct once, never correct again."
+description_ar: "التحسين الذاتي من خلال تحليل المحادثة. استخرج التعلم من أنماط التصحيح والنجاح وقم بتشفيرها بشكل دائم في تعريفات الوكيل. الفلسفة - صحح مرة واحدة، ولا تصحح مرة أخرى."
+description_ms: "Tingkatkan diri melalui analisis Sembang. Ekstrak pembelajaran daripada pembetulan dan corak kejayaan, dan kodkan secara kekal ke dalam definisi ejen. Falsafah — betulkan sekali, jangan betulkan lagi."
+description_vi: "Tự cải thiện thông qua Trò chuyện. Trích xuất bài học từ các mẫu sửa lỗi và thành công, rồi mã hóa vĩnh viễn vào định nghĩa tác nhân. Triết lý — sửa một lần, không sửa lại."
 version: "2.0.0"
 user-invocable: true
 triggers:

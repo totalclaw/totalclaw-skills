@@ -1,6 +1,10 @@
 ---
 name: land-assessment
 description: 评估和购买农村或半农村财产。当有人考虑购买土地、想要宅基地、评估一处房产的粮食生产潜力或需要了解在农村房地产中寻找什么时使用。
+description_en: "Appraisal and purchase of rural or semi-rural properties. Used when someone is considering purchasing land, wants a homestead, evaluates a property's food production potential, or needs to know what to look for in rural real estate."
+description_ar: "تقييم وشراء العقارات الريفية أو شبه الريفية. يُستخدم عندما يفكر شخص ما في شراء أرض، أو يريد منزلاً، أو يقوم بتقييم إمكانات إنتاج الغذاء في العقار، أو يحتاج إلى معرفة ما الذي يجب البحث عنه في العقارات الريفية."
+description_ms: "Nilai dan beli hartanah luar bandar atau separa luar bandar. Gunakan apabila seseorang mempertimbangkan untuk membeli tanah, mahukan tapak rumah, menilai potensi pengeluaran makanan sesuatu hartanah atau perlu tahu apa yang perlu dicari dalam hartanah luar bandar."
+description_vi: "Đánh giá và mua bất động sản nông thôn hoặc bán nông thôn. Dùng khi ai đó cân nhắc mua đất, muốn đất ở, đánh giá tiềm năng sản xuất lương thực của một bất động sản hoặc cần biết tìm gì trong bất động sản nông thôn."
 metadata:
   category: skills
   tagline: >-

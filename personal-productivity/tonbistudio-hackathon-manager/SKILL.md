@@ -1,6 +1,10 @@
 ---
 name: hackathon-manager
 description: 跟踪黑客马拉松截止日期、管理提交清单并监控进度。在管理多个黑客马拉松、检查即将到期的活动、将需求标记为完成或从 URL 中提取黑客马拉松信息以自动填充截止日期和要求时使用。
+description_en: "Track hackathon deadlines, manage submission lists, and monitor progress. Use when managing multiple hackathons, checking for upcoming due dates, marking requirements as complete, or pulling hackathon information from URL to automatically populate due dates and requirements."
+description_ar: "تتبع المواعيد النهائية للهاكاثون، وإدارة قوائم التقديم، ومراقبة التقدم. يُستخدم عند إدارة فعاليات hackathon متعددة، أو التحقق من تواريخ الاستحقاق القادمة، أو وضع علامة على المتطلبات على أنها مكتملة، أو سحب معلومات hackathon من URL لملء تواريخ الاستحقاق والمتطلبات تلقائيًا."
+description_ms: "Jejak tarikh akhir hackathon, urus senarai semak penyerahan dan pantau kemajuan. Gunakan apabila mengurus beberapa hackathon, menyemak acara yang hampir tamat, menandakan keperluan sebagai selesai atau mengekstrak maklumat hackathon daripada URL untuk mengisi tarikh akhir dan keperluan secara automatik."
+description_vi: "Theo dõi hạn chót hackathon, quản lý danh sách kiểm tra bài nộp và giám sát tiến độ. Sử dụng khi quản lý nhiều hackathon, kiểm tra các sự kiện sắp hết hạn, đánh dấu yêu cầu là hoàn thành hoặc trích xuất thông tin hackathon từ URL để tự động điền hạn chót và yêu cầu."
 
 ---
 

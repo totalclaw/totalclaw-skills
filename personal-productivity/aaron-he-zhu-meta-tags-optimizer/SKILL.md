@@ -3,6 +3,14 @@ name: meta-tags-optimizer
 version: "3.0.0"
 description: |
   当用户要求“优化标题标签”、“编写元描述”、“提高点击率”、“开放图谱标签”、“社交媒体预览”、“我的标题标签需要工作”、“点击率低”、“修复我的元标签”或“OG标签不显示”时，应该使用此技能。创建和优化元标签，包括标题标签、元描述、开放图谱标签和 Twitter 卡，以实现最大点击率和社交共享参与度。有关更广泛的页面审核，请参阅 on-page-seo-auditor。对于结构化数据标记，请参阅 schema-markup-generator。
+description_en: >-
+  Use this skill when the user asks to "optimize title tags," "write meta descriptions," "improve CTR," "Open Graph tags," "social media previews," "my title tags need work," "low CTR," "fix my meta tags," or "OG tags not showing." Create and optimize meta tags, including title tags, meta descriptions, Open Graph tags, and Twitter Cards, for maximum CTR and social sharing engagement. For broader page audits, see on-page-seo-auditor. For structured data markup, see schema-markup-generator.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تحسين علامات العنوان" أو "كتابة وصف ميتا" أو "تحسين معدل النقر" أو "علامات الرسم البياني المفتوح" أو "معاينة وسائل التواصل الاجتماعي" أو "علامات العنوان الخاصة بي تحتاج إلى عمل" أو "معدل النقر منخفض" أو "إصلاح علامات الميتا الخاصة بي" أو "علامات OG لا تظهر". إنشاء وتحسين علامات الميتا، بما في ذلك علامات العنوان ووصف الميتا وعلامات الرسم البياني المفتوح وبطاقات Twitter، لتحقيق أقصى معدل نقر ومشاركة في المشاركة الاجتماعية. لمراجعة أوسع للصفحة، راجع on-page-seo-auditor. لعلامات البيانات المنظمة، راجع schema-markup-generator.
+description_ms: >-
+  Apabila pengguna meminta "optimumkan tag tajuk", "tulis meta deskripsi", "tingkatkan CTR", "tag Open Graph", "pratonton media sosial", "tag tajuk saya perlu berfungsi", "CTR rendah", "baiki meta tag saya" atau "tag OG tidak dipaparkan", gunakan Kemahiran ini. Cipta dan optimumkan meta tag, termasuk tag tajuk, meta deskripsi, tag Open Graph dan Kad Twitter, untuk mencapai CTR maksimum dan penglibatan perkongsian sosial. Untuk audit halaman yang lebih luas, rujuk on-page-seo-auditor. Untuk penandaan data berstruktur, rujuk schema-markup-generator.
+description_vi: >-
+  Khi người dùng yêu cầu "tối ưu thẻ tiêu đề", "viết meta description", "tăng CTR", "thẻ Open Graph", "xem trước mạng xã hội", "thẻ tiêu đề của tôi cần cải thiện", "CTR thấp", "sửa thẻ meta của tôi" hoặc "thẻ OG không hiển thị", hãy sử dụng Kỹ năng này. Tạo và tối ưu thẻ meta, bao gồm thẻ tiêu đề, meta description, thẻ Open Graph và Twitter Card, để đạt CTR tối đa và mức tương tác chia sẻ mạng xã hội cao nhất. Để đánh giá trang toàn diện hơn, hãy xem on-page-seo-auditor. Để đánh dấu dữ liệu có cấu trúc, hãy xem schema-markup-generator.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

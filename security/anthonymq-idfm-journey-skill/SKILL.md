@@ -2,6 +2,13 @@
 name: idfm-journey
 description: |
   查询巴黎+郊区公共交通（法兰西岛）的法兰西岛移动 (IDFM) PRIM/Navitia — 地点解析、行程规划和中断/事件检查。当被要求查找法兰西岛的路线（例如“itinéraire de X à Y”）、解析车站/站点 ID 或检查 RER/地铁线路中断且您拥有 IDFM PRIM API 密钥时使用。
+description_en: >-
+  Query Île-de-France Mobilités (IDFM) PRIM/Navitia for Paris + suburbs public transit (Île-de-France) — place resolution, journey planning, and disruption/incident checks. Use when asked to find routes in Île-de-France (e.g. "itinéraire de X à Y"), resolve station/stop IDs, or check RER/metro line disruptions and you have an IDFM PRIM API key.
+description_ar: "الاستعلام عن النقل العام في باريس وضواحيها (إيل دو فرانس) عبر Île-de-France Mobilités (IDFM) PRIM/Navitia — تحليل الأماكن، وتخطيط الرحلات، وفحص الانقطاعات/الأحداث. يُستخدم عند طلب إيجاد مسار في إيل دو فرانس (مثل «itinéraire de X à Y»)، أو تحليل معرّفات المحطات/المواقف، أو فحص انقطاعات RER/المترو عندما تملك مفتاح IDFM PRIM API."
+description_ms: >-
+  Cari pengangkutan awam Paris+pinggir bandar (Île-de-France) Île-de-France Mobilités (IDFM) PRIM/Navitia — penyelesaian lokasi, perancangan perjalanan dan semakan gangguan/insiden. Gunakan apabila diminta mencari laluan di Île-de-France (contohnya "itinéraire de X à Y"), menyelesaikan ID stesen/hentian atau menyemak gangguan laluan RER/metro dan anda mempunyai kunci IDFM PRIM API.
+description_vi: >-
+  Truy vấn giao thông công cộng Paris + vùng ngoại ô (Île-de-France) Île-de-France Mobilités (IDFM) PRIM/Navitia — phân giải địa điểm, lập kế hoạch hành trình và kiểm tra gián đoạn/sự cố. Sử dụng khi được yêu cầu tìm tuyến đường ở Île-de-France (ví dụ "itinéraire de X à Y"), phân giải ID ga/trạm hoặc kiểm tra gián đoạn tuyến RER/tàu điện ngầm và bạn có khóa IDFM PRIM API.
 version: 0.1.6
 author: anthonymq
 triggers:

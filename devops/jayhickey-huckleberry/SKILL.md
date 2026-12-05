@@ -1,6 +1,10 @@
 ---
 name: huckleberry
 description: 通过 Huckleberry CLI 跟踪婴儿睡眠、喂养、尿布和生长情况。当用户询问记录婴儿活动、开始/停止睡眠、奶瓶喂养、换尿布或生长测量时使用。
+description_en: "Track your baby's sleep, feedings, diapers and growth with Huckleberry CLI. Use when the user asks to record baby activity, start/stop sleep, bottle feeding, diaper changes or growth measurements."
+description_ar: "تتبع نوم طفلك وتغذيته وحفاضاته ونموه باستخدام Huckleberry CLI. يُستخدم عندما يطلب المستخدم تسجيل نشاط الطفل، أو بدء/إيقاف النوم، أو الرضاعة بالزجاجة، أو تغيير الحفاضات، أو قياسات النمو."
+description_ms: "Jejak tidur, penyusuan, lampin dan pertumbuhan bayi melalui Huckleberry CLI. Gunakan apabila pengguna bertanya tentang merekod aktiviti bayi, mula/henti tidur, penyusuan botol, tukar lampin atau ukuran pertumbuhan."
+description_vi: "Theo dõi giấc ngủ, cho ăn, tã và tăng trưởng của trẻ sơ sinh qua Huckleberry CLI. Dùng khi người dùng hỏi về ghi lại hoạt động của trẻ, bắt đầu/dừng giấc ngủ, cho bú bình, thay tã hoặc đo tăng trưởng."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: pump-fun
 description: 使用 PumpPortal API 在 Pump.fun 上购买、出售和启动代币
+description_en: "Buy, sell and launch tokens on Pump.fun using PumpPortal API"
+description_ar: "قم بشراء وبيع وإطلاق الرموز المميزة على Pump.fun باستخدام PumpPortal API"
+description_ms: "Gunakan PumpPortal API untuk membeli, menjual dan melancarkan token di Pump.fun"
+description_vi: "Sử dụng PumpPortal API để mua, bán và khởi chạy token trên Pump.fun"
 homepage: https://pump.fun
 user-invocable: true
 metadata: {"moltbot":{"requires":{"env":["SOLANA_PRIVATE_KEY"]},"primaryEnv":"SOLANA_PRIVATE_KEY"}}

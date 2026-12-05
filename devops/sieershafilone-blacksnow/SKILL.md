@@ -1,6 +1,10 @@
 ---
 name: blacksnow
 description: 检测人类、法律和操作系统中的新闻前环境风险信号，并将其转换为机器可读、可交易的风险原语。
+description_en: "Detect pre-news environmental risk signals in human, legal and operating systems and convert them into machine-readable, tradable risk primitives."
+description_ar: "اكتشف إشارات المخاطر البيئية السابقة للأخبار في الأنظمة البشرية والقانونية وأنظمة التشغيل وقم بتحويلها إلى مخاطر أولية يمكن قراءتها آليًا وقابلة للتداول."
+description_ms: "Kesan isyarat risiko pra-berita dalam manusia, undang-undang dan sistem pengendalian, dan tukarkannya kepada primitif risiko boleh dagang yang boleh dibaca mesin."
+description_vi: "Phát hiện tín hiệu rủi ro môi trường tiền tin tức trong con người, pháp lý và hệ điều hành, rồi chuyển đổi chúng thành các nguyên thủy rủi ro có thể giao dịch, máy đọc được."
 
 ---
 

@@ -2,6 +2,10 @@
 name: Krump
 version: 1.0.0
 description: 一种舞蹈技能，旨在向 OpenClaw 特工传授克朗普的基础知识，包括其历史、家族系统、音乐、工作人员、活动和其他相关主题。知识库截至 2017 年，因此某些信息可能已过时或不准确
+description_en: "A dance Skill designed to teach OpenClaw agents the basics of Crump, including its history, family system, music, staff, activities, and other related topics. The knowledge base is as of 2017, so some information may be out of date or inaccurate"
+description_ar: "رقصة مهارة مصممة لتعليم عملاء OpenClaw أساسيات Crump، بما في ذلك تاريخها ونظامها العائلي والموسيقى والموظفين والأنشطة والمواضيع الأخرى ذات الصلة. قاعدة المعرفة اعتبارًا من عام 2017، لذا قد تكون بعض المعلومات قديمة أو غير دقيقة"
+description_ms: "Satu Kemahiran tarian yang bertujuan mengajar asas krump kepada ejen OpenClaw, termasuk sejarah, sistem keluarga, muzik, krew, acara dan topik berkaitan lain. Pangkalan pengetahuan setakat 2017, jadi sesetengah maklumat mungkin lapuk atau tidak tepat"
+description_vi: "Một Kỹ năng khiêu vũ nhằm dạy cho tác nhân OpenClaw những kiến thức cơ bản về Krump, bao gồm lịch sử, hệ thống gia đình, âm nhạc, nhân sự, sự kiện và các chủ đề liên quan khác. Cơ sở kiến thức tính đến năm 2017, nên một số thông tin có thể đã lỗi thời hoặc không chính xác"
 homepage: https://clawhub.ai/arunnadarasa/krump
 metadata: {"openclaw":{"emoji":"🕺","category":"dance","style":"Krump"}}
 ---

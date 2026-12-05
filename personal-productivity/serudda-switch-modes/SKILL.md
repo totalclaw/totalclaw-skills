@@ -1,6 +1,14 @@
 ---
 name: switch-modes
 description: 动态切换人工智能模型以优化成本和性能。当用户说出“eco 模式”、“平衡模式”、“智能模式”或“最大模式”等模式命令时，或者当用户想要使用“/modes status”检查当前模式或使用“/modes setup”配置模式时使用。
+description_en: >-
+  Dynamically switch AI models to optimize cost and performance. Used when the user says a mode command such as "eco mode", "balanced mode", "smart mode" or "max mode", or when the user wants to check the current mode using "/modes status" or configure the mode using "/modes setup".
+description_ar: >-
+  قم بتبديل نماذج الذكاء الاصطناعي ديناميكيًا لتحسين التكلفة والأداء. يُستخدم عندما يقول المستخدم أمر وضع مثل "الوضع الاقتصادي" أو "الوضع المتوازن" أو "الوضع الذكي" أو "الوضع الأقصى"، أو عندما يريد المستخدم التحقق من الوضع الحالي باستخدام "/ حالة الأوضاع" أو تكوين الوضع باستخدام "/ إعداد الأوضاع".
+description_ms: >-
+  Tukar model AI secara dinamik untuk mengoptimumkan kos dan prestasi. Digunakan apabila pengguna menyebut arahan mod seperti "mod eco", "mod seimbang", "mod pintar" atau "mod maksimum", atau apabila pengguna ingin menyemak mod semasa dengan "/modes status" atau mengkonfigurasi mod dengan "/modes setup".
+description_vi: >-
+  Chuyển đổi mô hình AI linh hoạt để tối ưu chi phí và hiệu suất. Dùng khi người dùng ra lệnh chế độ như "chế độ eco", "chế độ cân bằng", "chế độ thông minh" hoặc "chế độ tối đa", hoặc khi người dùng muốn kiểm tra chế độ hiện tại bằng "/modes status" hoặc cấu hình chế độ bằng "/modes setup".
 license: MIT
 metadata:
   author: serudda

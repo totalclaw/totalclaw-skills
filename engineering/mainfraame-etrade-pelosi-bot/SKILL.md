@@ -1,6 +1,10 @@
 ---
 name: clawback
 description: 通过自动经纪执行和风险管理来反映国会股票交易
+description_en: "Mirroring congressional stock trading with automated broker execution and risk management"
+description_ar: "محاكاة تداول أسهم الكونجرس من خلال التنفيذ الآلي للوسيط وإدارة المخاطر"
+description_ms: "Cerminkan dagangan saham Kongres melalui pelaksanaan broker automatik dan pengurusan risiko"
+description_vi: "Phản ánh giao dịch cổ phiếu của Quốc hội thông qua thực thi môi giới tự động và quản lý rủi ro"
 version: 1.0.0
 author: dayne
 metadata:

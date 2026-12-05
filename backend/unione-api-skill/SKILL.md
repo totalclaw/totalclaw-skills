@@ -5,6 +5,10 @@ description: |
   管理电子邮件模板、验证电子邮件地址、检查递送统计数据、
   管理抑制列表、配置 Webhook 并处理域设置。
   UniOne 每年递送数十亿封电子邮件，递送率为 99.88%。
+description_en: "Send transactional and marketing emails via UniOne email API. Manage email templates, validate email addresses, check delivery statistics, manage suppression lists, configure webhooks and handle domain setup. UniOne delivers billions of emails per year with a 99.88% delivery rate."
+description_ar: "إرسال رسائل البريد الإلكتروني المعاملاتية والتسويقية عبر مفتاح UniOne للبريد الإلكتروني API. إدارة قوالب البريد، التحقق من عناوين البريد، فحص إحصاءات التسليم، إدارة قوائم الحظر، تهيئة Webhooks ومعالجة إعدادات النطاقات. يسلّم UniOne مليارات رسائل البريد سنويًا بمعدل تسليم 99.88%."
+description_ms: "Hantar e-mel transaksi dan pemasaran melalui UniOne e-mel API. Urus templat e-mel, sahkan alamat e-mel, semak statistik penghantaran, urus senarai sekatan, konfigurasikan Webhook dan kendalikan pengesahan domain Tetapan. UniOne menghantar berbilion e-mel setiap tahun dengan kadar penghantaran 99.88%."
+description_vi: "Gửi email giao dịch và tiếp thị qua UniOne email API. Quản lý mẫu email, xác minh địa chỉ email, kiểm tra thống kê gửi, quản lý danh sách chặn, cấu hình Webhook và xử lý tên miền Cài đặt. UniOne gửi hàng tỷ email mỗi năm với tỷ lệ gửi thành công 99,88%."
 metadata:
   openclaw:
     emoji: "📧"

@@ -1,6 +1,10 @@
 ---
 name: ppt-generator
 description: 将用户讲稿一键生成乔布斯风极简科技感竖屏HTML演示稿。当用户需要生成PPT、演示文稿、Slides、幻灯片，或要求科技风/极简风/乔布斯风格的演示时触发此技能。输出为单个可直接运行的HTML文件。
+description_en: "Generate user presentations in a Steve Jobs-style minimalist vertical screen HTML presentation with just one click. This Skill is triggered when the user needs to generate PPT, presentations, Slides, slides, or requires a technological/minimalist/Jobs-style presentation. The output is a single, directly runnable HTML file."
+description_ar: "قم بإنشاء عروض تقديمية للمستخدم في عرض تقديمي بتنسيق HTML بسيط على الشاشة العمودية بأسلوب Steve Jobs بنقرة واحدة فقط. يتم تشغيل مهارة عندما يحتاج المستخدم إلى إنشاء PPT أو عروض تقديمية أو شرائح أو شرائح أو يتطلب عرضًا تقديميًا تكنولوجيًا/بسيطًا/بنمط الوظائف. الإخراج هو ملف HTML واحد قابل للتشغيل مباشرة."
+description_ms: "Jana skrip pembentangan HTML skrin menegak bergaya teknologi minimalis ala Jobs daripada transkrip pengguna dengan satu klik. Dicetuskan apabila pengguna perlu menjana PPT, pembentangan, Slaid, slaid, atau meminta pembentangan bergaya teknologi/minimalis/gaya Jobs melalui Kemahiran ini. Output ialah satu fail HTML yang boleh dijalankan terus."
+description_vi: "Tạo bản trình bày HTML dọc phong cách công nghệ tối giản kiểu Jobs từ lời thoại của người dùng chỉ với một thao tác. Kích hoạt Kỹ năng này khi người dùng cần tạo PPT, bài thuyết trình, Slides, trang trình chiếu, hoặc yêu cầu bản trình bày phong cách công nghệ/tối giản/Jobs. Đầu ra là một tệp HTML duy nhất chạy được ngay."
 ---
 
 # PPT Generator

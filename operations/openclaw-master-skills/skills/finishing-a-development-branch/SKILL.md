@@ -1,6 +1,10 @@
 ---
 name: finishing-a-development-branch
 description: Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup
+description_zh: "当实现完成、所有测试通过，且需要决定如何整合工作时使用——通过提供合并、PR 或清理的结构化选项来指导开发工作的完成"
+description_ar: "استخدمه عندما يكتمل التنفيذ وتنجح جميع الاختبارات وتحتاج إلى تحديد كيفية دمج العمل — يوجّه إكمال عمل التطوير بعرض خيارات منظمة للدمج أو طلب السحب أو التنظيف"
+description_ms: "Gunakan apabila pelaksanaan selesai, semua ujian lulus dan anda perlu memutuskan cara menyepadukan kerja — membimbing penyempurnaan kerja pembangunan dengan membentangkan pilihan berstruktur untuk gabungan, PR atau pembersihan"
+description_vi: "Dùng khi triển khai đã hoàn tất, mọi kiểm thử đều đạt và bạn cần quyết định cách tích hợp công việc — hướng dẫn hoàn thành công việc phát triển bằng cách trình bày các tùy chọn có cấu trúc để hợp nhất, tạo PR hoặc dọn dẹp"
 ---
 
 # Finishing a Development Branch

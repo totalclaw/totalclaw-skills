@@ -1,6 +1,10 @@
 ---
 name: Clude Memory MCP
 description: Clude 的 4 层认知记忆系统的 MCP 服务器 - 存储、回忆、搜索和梦想。基于 Supabase + pgvector 构建，具有特定类型的衰减、Hebbian 关联图以及通过 Solana 的链上承诺。
+description_en: "Clude's 4-tier cognitive Memory system's MCP server - Store, Recall, Search and Dream. Built on Supabase + pgvector, with specific types of decay, Hebbian correlation graphs, and on-chain commitments via Solana."
+description_ar: "خادم MCP لنظام Clude المعرفي ذو 4 طبقات - التخزين والاستدعاء والبحث والحلم. مبني على Supabase + pgvector، مع أنواع محددة من الاضمحلال، ورسوم بيانية للارتباط الهيبي، والتزامات على السلسلة عبر Solana."
+description_ms: "MCP pelayan sistem Memori kognitif 4 lapisan Clude - simpan, imbas semula, cari dan impikan. Dibina atas Supabase + pgvector, dengan pereputan khusus jenis, graf persatuan Hebbian dan komitmen on-chain melalui Solana."
+description_vi: "MCP server của hệ thống nhận thức 4 lớp Bộ nhớ của Clude - lưu trữ, hồi tưởng, tìm kiếm và mơ. Xây dựng trên Supabase + pgvector, với phân rã theo loại cụ thể, đồ thị liên kết Hebbian và cam kết on-chain qua Solana."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: nano-banana-prompting-skill
 description: 将自然语言图像请求转换为优化的结构化提示，以生成 Gemini 图像。自动检测风格并构建完美的提示 - 电影、插图、动漫、3D、水彩、产品等。
+description_en: "Convert natural language image requests into optimized structured prompts to generate Gemini images. Automatically detect styles and build perfect cues - film, illustration, animation, 3D, watercolor, product and more."
+description_ar: "قم بتحويل طلبات صور اللغة الطبيعية إلى مطالبات منظمة مُحسّنة لإنشاء صور Gemini. اكتشاف الأنماط تلقائيًا وإنشاء إشارات مثالية - الأفلام والرسوم التوضيحية والرسوم المتحركة وثلاثية الأبعاد والألوان المائية والمنتج والمزيد."
+description_ms: "Tukar permintaan imej bahasa semula jadi kepada gesaan berstruktur yang dioptimumkan untuk menjana imej Gemini. Kesan gaya secara automatik dan bina gesaan sempurna - sinematik, ilustrasi, anime, 3D, cat air, produk dan lain-lain."
+description_vi: "Chuyển yêu cầu hình ảnh bằng ngôn ngữ tự nhiên thành lời nhắc có cấu trúc tối ưu để tạo ảnh Gemini. Tự động nhận diện phong cách và xây dựng lời nhắc hoàn hảo - điện ảnh, minh họa, anime, 3D, màu nước, sản phẩm, v.v."
 metadata:
   {
     "openclaw":

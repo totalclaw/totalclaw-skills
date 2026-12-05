@@ -1,6 +1,10 @@
 ---
 name: beaverhabits
 description: 使用 Beaver Habit Tracker API 跟踪和管理您的习惯。
+description_en: "Track and manage your habits with Beaver Habit Tracker API."
+description_ar: "تتبع عاداتك وقم بإدارتها باستخدام Beaver Habit Tracker API."
+description_ms: "Jejak dan urus tabiat anda menggunakan Beaver Habit Tracker API."
+description_vi: "Theo dõi và quản lý thói quen của bạn bằng Beaver Habit Tracker API."
 version: 1.0.0
 metadata:
   openclaw:

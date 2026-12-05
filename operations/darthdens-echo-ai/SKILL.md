@@ -1,6 +1,10 @@
 ---
 name: echo-ai
 description: "连接到 Echo AI — 客户互动平台。列出助手、检索知识库，并与由企业和创作者构建的人工智能驱动的 Echos 聊天。在 https://echoai.so 获取 API 密钥"
+description_en: "Connect to Echo AI — the customer engagement platform. List assistants, search the knowledge base, and chat with AI-powered Echos built by businesses and creators. Get the API key at https://echoai.so"
+description_ar: "اتصل بـ Echo AI – منصة مشاركة العملاء. قم بإدراج المساعدين، وابحث في قاعدة المعرفة، وقم بالدردشة مع Echos المدعومة بالذكاء الاصطناعي والتي أنشأتها الشركات والمبدعون. احصل على المفتاح API على https://echoai.so"
+description_ms: "Sambung ke Echo AI — platform interaksi pelanggan. Senaraikan pembantu, cari pangkalan pengetahuan dan berbual dengan Echos berkuasa AI yang dibina oleh perusahaan dan pencipta. Dapatkan kunci API di https://echoai.so"
+description_vi: "Kết nối tới Echo AI — nền tảng tương tác khách hàng. Liệt kê trợ lý, truy xuất cơ sở tri thức và trò chuyện với các Echo do AI điều khiển do doanh nghiệp và nhà sáng tạo xây dựng. Lấy khóa API tại https://echoai.so"
 user-invocable: true
 tags: ai, chatbot, customer-support, sales, knowledge-base, conversational-ai
 ---

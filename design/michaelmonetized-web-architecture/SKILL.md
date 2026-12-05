@@ -1,6 +1,10 @@
 ---
 name: web-architecture
 description: 适用于复杂 TypeScript/Next.js/Convex 项目的多代理编排。分阶段构建、功能验证、无混乱地委托给子代理的完整剧本。
+description_en: "Multi-agent orchestration for complex TypeScript/Next.js/Convex projects. Complete playbook for staged builds, functional verification, and mess-free delegation to subagents."
+description_ar: "تنسيق متعدد الوكلاء لمشاريع TypeScript/Next.js/Convex المعقدة. دليل التشغيل الكامل للإصدارات المرحلية والتحقق الوظيفي والتفويض الخالي من الفوضى إلى الوكلاء الفرعيين."
+description_ms: "Orkestrasi berbilang ejen untuk projek TypeScript/Next.js/Convex yang kompleks. Playbook lengkap untuk pembinaan berperingkat, pengesahan ciri, dan pendelegasian kepada sub-ejen tanpa kekacauan."
+description_vi: "Điều phối đa tác nhân cho các dự án TypeScript/Next.js/Convex phức tạp. Quy trình hoàn chỉnh để xây dựng theo giai đoạn, xác minh tính năng, ủy thác cho tác nhân con mà không hỗn loạn."
 
 ---
 

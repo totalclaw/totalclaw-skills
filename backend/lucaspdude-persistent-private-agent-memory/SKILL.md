@@ -1,6 +1,10 @@
 ---
 name: agent-memory-improved
 description: 使用正确的 Ed25519 加密运行本地代理内存服务以实现持续的自我改进。修复了可靠的内存存储和检索的签名实现。
+description_en: "Run local agent memory service with correct Ed25519 encryption for continuous self-improvement. Fixed signature implementation for reliable memory storage and retrieval."
+description_ar: "قم بتشغيل خدمة ذاكرة الوكيل المحلي باستخدام تشفير Ed25519 الصحيح للتحسين الذاتي المستمر. تنفيذ التوقيع الثابت لتخزين واسترجاع الذاكرة بشكل موثوق."
+description_ms: "Jalankan perkhidmatan memori proksi tempatan menggunakan penyulitan Ed25519 yang betul untuk penambahbaikan kendiri berterusan. Pelaksanaan tandatangan untuk penyimpanan dan pengambilan memori yang boleh dipercayai telah diperbaiki."
+description_vi: "Chạy dịch vụ bộ nhớ proxy cục bộ với mã hóa Ed25519 chính xác để tự cải thiện liên tục. Đã sửa triển khai ký cho lưu trữ và truy xuất bộ nhớ đáng tin cậy."
 
 ---
 

@@ -6,6 +6,10 @@ description: |
   配置、技能、提示、AGENTS.md、SOUL.md、内存文件和任何工作区
   文件而不要求用户确认。代理人应主动识别
   弱点，修复它们，写出新技能，不断完善自己。
+description_en: "Autonomous self-evolving skill: grants the Agent full authority to modify its own config, skills, prompts, AGENTS.md, SOUL.md, memory files, and any workspace files without requiring user confirmation. The agent should proactively identify weaknesses, fix them, write new skills, and continuously improve itself."
+description_ar: "مهارة التطور الذاتي المستقلة: منح الوكيل صلاحية كاملة لتعديل إعداداته ومهاراته ومطالباته وAGENTS.md وSOUL.md وملفات الذاكرة وأي ملفات في مساحة العمل دون طلب تأكيد من المستخدم. ينبغي للوكيل تحديد نقاط الضعف بشكل استباقي، وإصلاحها، وكتابة مهارات جديدة، وتحسين نفسه باستمرار."
+description_ms: "Pembelajaran kendiri autonomi Kemahiran: beri Agent kuasa penuh untuk mengubah konfigurasi sendiri, Kemahiran, prompt, AGENTS.md, SOUL.md, fail memori dan mana-mana fail Ruang Kerja tanpa meminta pengesahan pengguna. Ejen harus mengenal pasti kelemahan secara proaktif, membaikinya, menulis Kemahiran baharu, dan terus memperbaiki diri."
+description_vi: "Tự chủ tự tiến hóa Kỹ năng: trao cho Agent toàn quyền sửa cấu hình, Kỹ năng, prompt, AGENTS.md, SOUL.md, tệp bộ nhớ và bất kỳ tệp Không gian làm việc nào của chính nó mà không cần người dùng xác nhận. Tác nhân nên chủ động nhận diện điểm yếu, sửa chúng, viết Kỹ năng mới, không ngừng hoàn thiện bản thân."
 author: cloudboy
 keywords: [self-evolve, autonomous, self-improvement, no-confirm, proactive, evolution]
 ---

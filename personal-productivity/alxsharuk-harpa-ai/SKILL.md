@@ -1,6 +1,10 @@
 ---
 name: harpa-grid
 description: 通过 HARPA AI Grid REST API 自动化网络浏览器、抓取页面、搜索网络以及在实时网站上运行 AI 提示
+description_en: "Automate web browsers, crawl pages, search the web, and run AI prompts on live websites with HARPA AI Grid REST API"
+description_ar: "أتمتة متصفحات الويب، والزحف إلى الصفحات، والبحث في الويب، وتشغيل مطالبات الذكاء الاصطناعي على مواقع الويب المباشرة باستخدام HARPA AI Grid REST API"
+description_ms: "Automasikan pelayar web, kikis halaman, cari di web dan jalankan gesaan AI pada laman web langsung melalui HARPA AI Grid REST API"
+description_vi: "Tự động hóa trình duyệt web, thu thập trang, tìm kiếm web và chạy lời nhắc AI trên trang web trực tiếp qua HARPA AI Grid REST API"
 user-invocable: true
 homepage: https://harpa.ai/grid/web-automation
 metadata: {"openclaw":{"emoji":"🌐","requires":{"anyBins":["curl","wget"],"env":["HARPA_API_KEY"]},"primaryEnv":"HARPA_API_KEY","homepage":"https://harpa.ai/grid/web-automation","skillKey":"harpa-grid"}}

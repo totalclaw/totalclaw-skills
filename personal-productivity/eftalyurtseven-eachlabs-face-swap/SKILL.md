@@ -1,6 +1,10 @@
 ---
 name: eachlabs-face-swap
 description: 使用 EachLabs AI 在图像之间交换面孔。当用户想要替换或交换照片中的面孔时使用。
+description_en: "Swap faces between images using EachLabs AI. Used when the user wants to replace or swap faces in a photo."
+description_ar: "قم بتبديل الوجوه بين الصور باستخدام EachLabs AI. يُستخدم عندما يريد المستخدم استبدال الوجوه أو تبديلها في الصورة."
+description_ms: "Tukar muka antara imej menggunakan EachLabs AI. Gunakan apabila pengguna ingin menggantikan atau menukar muka dalam foto."
+description_vi: "Hoán đổi khuôn mặt giữa các hình ảnh bằng EachLabs AI. Dùng khi người dùng muốn thay thế hoặc hoán đổi khuôn mặt trong ảnh."
 metadata:
   author: eachlabs
   version: "1.0"

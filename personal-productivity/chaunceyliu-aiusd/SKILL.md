@@ -1,6 +1,10 @@
 ---
 name: aiusd-skill
 description: AIUSD 交易和账户管理技能。通过 MCP 调用后端以获取余额、交易、质押、提现、gas 充值和交易历史记录。身份验证优先级：MCP_HUB_TOKEN env，然后是 mcporter OAuth 或本地令牌文件。
+description_en: "AIUSD trading and account management skill. Call the backend via MCP to get balance, transactions, staking, withdrawals, gas top-ups and transaction history. Authentication priority: MCP_HUB_TOKEN env, then mcporter OAuth or local token file."
+description_ar: "مهارة AIUSD للتداول وإدارة الحسابات. اتصل بالواجهة الخلفية عبر MCP للحصول على الرصيد والمعاملات والتخزين والسحب وعمليات تعبئة الغاز وسجل المعاملات. أولوية المصادقة: MCP_HUB_TOKEN env، ثم mcporter OAuth أو ملف الرمز المميز المحلي."
+description_ms: "Pengurusan dagangan dan akaun AIUSD Kemahiran. Panggil bahagian belakang melalui MCP untuk mendapatkan baki, dagangan, pertaruhan, pengeluaran, tambah nilai gas dan sejarah dagangan. Keutamaan pengesahan identiti: MCP_HUB_TOKEN env, kemudian mcporter OAuth atau fail token tempatan."
+description_vi: "Kỹ năng quản lý giao dịch và tài khoản AIUSD. Gọi backend qua MCP để lấy số dư, giao dịch, staking, rút tiền, nạp gas và lịch sử giao dịch. Ưu tiên xác thực: MCP_HUB_TOKEN env, sau đó là mcporter OAuth hoặc tệp token cục bộ."
 
 ---
 

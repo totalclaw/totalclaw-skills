@@ -1,6 +1,10 @@
 ---
 name: moltbot-ha
 description: 通过 moltbot-ha CLI 控制 Home Assistant 智能家居设备、灯光、场景和自动化，并提供可配置的安全确认。
+description_en: "Control Home Assistant smart home devices, lights, scenes, and automation with moltbot-ha CLI with configurable security confirmations."
+description_ar: "التحكم في الأجهزة المنزلية الذكية والأضواء والمشاهد والتشغيل الآلي لمساعد المنزل باستخدام moltbot-ha CLI مع تأكيدات الأمان القابلة للتكوين."
+description_ms: "Kawal peranti rumah pintar, lampu, senario dan automasi Home Assistant melalui moltbot-ha CLI, dengan pengesahan keselamatan yang boleh dikonfigurasikan."
+description_vi: "Điều khiển thiết bị nhà thông minh Home Assistant, đèn, cảnh và tự động hóa qua moltbot-ha CLI, với xác nhận an toàn có thể cấu hình."
 homepage: https://github.com/iamvaleriofantozzi/moltbot-ha
 metadata: {"moltbot":{"emoji":"🏠","requires":{"bins":["moltbot-ha"],"env":["HA_TOKEN"]},"primaryEnv":"HA_TOKEN","install":[{"id":"uv","kind":"uv","package":"moltbot-ha","bins":["moltbot-ha"],"label":"Install moltbot-ha (uv tool)"}]}}
 ---

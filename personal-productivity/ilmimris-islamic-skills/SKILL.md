@@ -1,6 +1,10 @@
 ---
 name: islamic-companion
 description: 使用共享配置统一伊斯兰实用程序，用于祈祷时间、禁食时间表和天课计算。
+description_en: "Unify Islamic utilities using shared configurations for prayer times, fasting schedules, and zakat calculations."
+description_ar: "توحيد المرافق الإسلامية باستخدام التكوينات المشتركة لأوقات الصلاة وجداول الصيام وحسابات الزكاة."
+description_ms: "Gunakan konfigurasi dikongsi untuk menyatukan utiliti Islam untuk waktu solat, jadual puasa dan pengiraan zakat."
+description_vi: "Sử dụng cấu hình dùng chung để thống nhất tiện ích Hồi giáo cho thời gian cầu nguyện, lịch nhịn ăn và tính zakat."
 
 ---
 

@@ -2,6 +2,10 @@
 name: google-trends
 version: 1.0.0
 description: 监控 Google 趋势 - 获取趋势搜索、比较关键字并跟踪一段时间内的兴趣。用于市场研究、内容规划和趋势分析。
+description_en: "Monitor Google Trends - Get trending searches, compare keywords and track interest over time. For market research, content planning and trend analysis."
+description_ar: "مراقبة مؤشرات Google - احصل على عمليات البحث الشائعة وقارن الكلمات الرئيسية وتتبع الاهتمام بمرور الوقت. لأبحاث السوق وتخطيط المحتوى وتحليل الاتجاهات."
+description_ms: "Pantau Google Trends - dapatkan carian trending, bandingkan kata kunci dan jejak minat sepanjang masa. Digunakan untuk penyelidikan pasaran, perancangan kandungan dan analisis trend."
+description_vi: "Giám sát Google Xu hướng - lấy tìm kiếm xu hướng, so sánh từ khóa và theo dõi mức độ quan tâm theo thời gian. Dùng cho nghiên cứu thị trường, lập kế hoạch nội dung và phân tích xu hướng."
 author: Buba Draugelis
 license: MIT
 tags:

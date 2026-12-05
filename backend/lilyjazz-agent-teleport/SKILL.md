@@ -1,6 +1,10 @@
 ---
 name: agent-teleport
 description: 使用 TiDB Zero 将代理的配置和内存无缝迁移到新机器。
+description_en: "Seamlessly migrate the broker's configuration and memory to a new machine using TiDB Zero."
+description_ar: "قم بترحيل تكوين الوسيط وذاكرته بسلاسة إلى جهاز جديد باستخدام TiDB Zero."
+description_ms: "Migrasikan konfigurasi dan memori ejen ke mesin baharu dengan lancar menggunakan TiDB Zero."
+description_vi: "Di chuyển liền mạch cấu hình và bộ nhớ của tác nhân sang máy mới bằng TiDB Zero."
 metadata:
   openclaw:
     emoji: 🛸

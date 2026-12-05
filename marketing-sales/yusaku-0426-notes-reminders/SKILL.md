@@ -1,6 +1,10 @@
 ---
 name: notes-reminders
 description: 管理快速笔记和基于时间的提醒。
+description_en: "Manage quick notes and time-based reminders."
+description_ar: "إدارة الملاحظات السريعة والتذكيرات المستندة إلى الوقت."
+description_ms: "Mengurus nota pantas dan peringatan berasaskan masa."
+description_vi: "Quản lý ghi chú nhanh và nhắc nhở theo thời gian."
 metadata:
   {
     "openclaw":

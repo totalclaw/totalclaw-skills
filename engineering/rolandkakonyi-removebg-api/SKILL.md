@@ -1,6 +1,10 @@
 ---
 name: removebg-api
 description: 使用带有 API 密钥身份验证和透明 PNG 输出的remove.bg API 删除图像背景。当需要高质量的剪切并且可以接受云处理时使用。
+description_en: "Remove image background using remove.bg API with API key authentication and transparent PNG output. Use when high quality cuts are required and cloud processing is acceptable."
+description_ar: "قم بإزالة خلفية الصورة باستخدام Remove.bg API مع مصادقة المفتاح API وإخراج PNG الشفاف. يُستخدم عندما تكون هناك حاجة إلى عمليات قطع عالية الجودة وتكون المعالجة السحابية مقبولة."
+description_ms: "Buang latar belakang imej menggunakan remove.bg API dengan pengesahan kunci API dan output PNG telus. Digunakan apabila potongan berkualiti tinggi diperlukan dan pemprosesan awan boleh diterima."
+description_vi: "Xóa nền ảnh bằng remove.bg API với xác thực khóa API và đầu ra PNG trong suốt. Dùng khi cần cắt chất lượng cao và có thể chấp nhận xử lý trên đám mây."
 metadata:
   {
     "openclaw": {

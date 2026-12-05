@@ -1,6 +1,10 @@
 ---
 name: soulforge
 description: 使用严格的工作树隔离、审查门和范围修复周期，通过 Soulforge（功能开发/错误修复/审查循环）运行高信号自主编码循环。
+description_en: "Run high-signal autonomous coding loops through Soulforge (feature development/bug fix/review loops) using strict work-tree isolation, review gates, and scope-fix cycles."
+description_ar: "قم بتشغيل حلقات ترميز مستقلة عالية الإشارة من خلال Soulforge (تطوير الميزات/إصلاح الأخطاء/حلقات المراجعة) باستخدام عزل شجرة العمل الصارم، وبوابات المراجعة، ودورات إصلاح النطاق."
+description_ms: "Jalankan gelung pengekodan autonomi isyarat tinggi melalui Soulforge (pembangunan ciri/pembaikan pepijat/gelung semakan) dengan pengasingan worktree yang ketat, gerbang semakan dan kitaran pembaikan skop."
+description_vi: "Chạy vòng lặp lập trình tự chủ tín hiệu cao thông qua Soulforge (phát triển tính năng/sửa lỗi/vòng lặp đánh giá) với cách ly worktree nghiêm ngặt, cổng đánh giá và chu kỳ sửa lỗi theo phạm vi."
 metadata:
   {
     "openclaw":

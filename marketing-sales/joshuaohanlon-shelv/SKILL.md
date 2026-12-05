@@ -1,6 +1,10 @@
 ---
 name: shelv
 description: 将 PDF 转换为结构化 Markdown 文件系统，并将它们合并到您的工作空间中，以便使用标准 Unix 工具进行探索
+description_en: "Convert PDFs to structured Markdown file systems and merge them into your workspace for exploration using standard Unix tools"
+description_ar: "تحويل ملفات PDF إلى أنظمة ملفات Markdown منظمة ودمجها في مساحة العمل الخاصة بك للاستكشاف باستخدام أدوات Unix القياسية"
+description_ms: "Tukar PDF kepada sistem fail berstruktur Markdown dan gabungkan ke dalam ruang kerja anda untuk diterokai menggunakan alat Unix standard"
+description_vi: "Chuyển đổi PDF thành hệ thống tệp Markdown có cấu trúc và hợp nhất chúng vào không gian làm việc của bạn để khám phá bằng các công cụ Unix tiêu chuẩn"
 version: 1.0.3
 metadata:
   openclaw:

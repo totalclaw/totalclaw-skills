@@ -2,6 +2,14 @@
 name: solo-validate
 description: |
   通过 S.E.E.D 对创业想法进行评分利基检查+STREAM 6层分析+Devil's Advocate反演，自动拾取堆栈，并生成带有验收标准的PRD。当用户说“验证想法”、“对这个想法进行评分”、“我应该构建这个”、“走还是杀掉”、“生成 PRD”或“评估机会”时使用。请勿用于深入研究（首先使用/研究）或仅用于决策的框架（使用/流）。
+description_en: >-
+  Score startup ideas via S.E.E.D with niche check + STREAM 6-layer analysis + Devil's Advocate inversion, auto-pick the stack, and generate a PRD with acceptance criteria. Use when users say "validate the idea", "score this idea", "should I build this", "go or kill", "generate a PRD", or "evaluate the opportunity". Do not use for deep research (use /research first) or decision-only frameworks (use /stream).
+description_ar: >-
+  تقييم أفكار الشركات الناشئة عبر S.E.E.D مع فحص المجال + تحليل STREAM من 6 طبقات + انعكاس محامي الشيطان، والاختيار التلقائي للمكدس، وتوليد PRD بمعايير القبول. يُستخدم عندما يقول المستخدم "تحقق من الفكرة"، "قيّم هذه الفكرة"، "هل ينبغي أن أبني هذا"، "المضي قدمًا أم الإلغاء"، "ولّد PRD" أو "قيّم الفرصة". لا يُستخدم للبحث المتعمق (استخدم /research أولًا) أو للإطار المخصص للقرار فقط (استخدم /flow).
+description_ms: >-
+  Nilai idea permulaan melalui S.E.E.D dengan semakan niche + analisis 6 lapisan STREAM + pembalikan Devil's Advocate, pilih stack secara automatik dan jana PRD dengan kriteria penerimaan. Gunakan apabila pengguna berkata "sahkan idea", "nilai idea ini", "patutkah saya bina ini", "teruskan atau hentikan", "jana PRD" atau "nilai peluang". Jangan gunakan untuk penyelidikan mendalam (gunakan /research dahulu) atau rangka kerja keputusan sahaja (gunakan /flow).
+description_vi: >-
+  Chấm điểm ý tưởng khởi nghiệp bằng S.E.E.D với kiểm tra ngách + phân tích 6 lớp STREAM + phản biện Devil's Advocate, tự động chọn ngăn xếp và tạo PRD kèm tiêu chí chấp nhận. Dùng khi người dùng nói "xác thực ý tưởng", "chấm điểm ý tưởng này", "tôi có nên xây dựng cái này", "tiến hay dừng", "tạo PRD" hoặc "đánh giá cơ hội". Không dùng cho nghiên cứu chuyên sâu (dùng /research trước) hoặc chỉ cho khung ra quyết định (dùng /stream).
 license: MIT
 metadata:
   author: fortunto2

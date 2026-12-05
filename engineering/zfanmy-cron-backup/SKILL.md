@@ -1,6 +1,10 @@
 ---
 name: cron-backup
 description: 通过版本跟踪和清理设置计划的自动备份。当用户需要 (1) 安排目录或文件的定期备份，(2) 监视版本更改并在更新时备份，(3) 自动清理旧备份以节省空间，(4) 为配置文件、代码存储库或用户数据创建备份策略时使用。
+description_en: "Automatic backups scheduled with version tracking and cleaning Settings. Use when users need to (1) schedule regular backups of directories or files, (2) monitor version changes and back up when updated, (3) automatically clean up old backups to save space, (4) create backup policies for configuration files, code repositories, or user data."
+description_ar: "تمت جدولة عمليات النسخ الاحتياطي التلقائي مع تتبع الإصدار وتنظيفه الإعدادات. يُستخدم عندما يحتاج المستخدمون إلى (1) جدولة النسخ الاحتياطية المنتظمة للأدلة أو الملفات، (2) مراقبة تغييرات الإصدار وإجراء النسخ الاحتياطي عند التحديث، (3) تنظيف النسخ الاحتياطية القديمة تلقائيًا لتوفير المساحة، (4) إنشاء سياسات النسخ الاحتياطي لملفات التكوين أو مستودعات التعليمات البرمجية أو بيانات المستخدم."
+description_ms: "Sandaran automatik Tetapan pelan melalui penjejakan versi dan pembersihan. Gunakan apabila pengguna perlu (1) menjadualkan sandaran berkala direktori atau fail, (2) memantau perubahan versi dan membuat sandaran semasa kemas kini, (3) membersihkan sandaran lama secara automatik untuk menjimatkan ruang, (4) mencipta strategi sandaran untuk fail konfigurasi, repositori kod atau data pengguna."
+description_vi: "Thiết lập sao lưu tự động theo lịch với theo dõi phiên bản và dọn dẹp. Dùng khi người dùng cần (1) lên lịch sao lưu định kỳ thư mục hoặc tệp, (2) giám sát thay đổi phiên bản và sao lưu khi cập nhật, (3) tự động dọn dẹp bản sao lưu cũ để tiết kiệm dung lượng, (4) tạo chiến lược sao lưu cho tệp cấu hình, kho mã hoặc dữ liệu người dùng."
 
 ---
 

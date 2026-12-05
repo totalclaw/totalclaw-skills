@@ -1,6 +1,13 @@
 ---
 name: email-sequence
 description: When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions "email sequence," "drip campaign," "nurture sequence," "onboarding emails," "welcome sequence," "re-engagement emails," "email automation," or "lifecycle emails." For in-app onboarding, see onboarding-cro.
+description_zh: "当用户想创建或优化邮件序列、滴灌营销活动、自动化邮件流程或生命周期邮件计划时使用。当用户提到“邮件序列”“滴灌营销”“培育序列”“引导邮件”“欢迎序列”“重新激活邮件”“邮件自动化”或“生命周期邮件”时也使用。关于应用内引导，请参阅 onboarding-cro。"
+description_ar: >-
+  عندما يرغب المستخدم في إنشاء تسلسل بريد إلكتروني أو حملة تنقيط أو تدفق بريد آلي أو برنامج بريد لدورة حياة العميل أو تحسينه. استخدمه أيضاً عندما يذكر المستخدم "تسلسل بريد إلكتروني" أو "حملة تنقيط" أو "تسلسل رعاية" أو "رسائل الترحيب" أو "تسلسل الترحيب" أو "رسائل إعادة التفاعل" أو "أتمتة البريد الإلكتروني" أو "رسائل دورة حياة العميل". للتهيئة داخل التطبيق، راجع onboarding-cro.
+description_ms: >-
+  Apabila pengguna ingin mencipta atau mengoptimumkan jujukan e-mel, kempen titisan, aliran e-mel automatik, atau program e-mel kitaran hayat. Juga digunakan apabila pengguna menyebut "jujukan e-mel," "kempen titisan," "jujukan nurture," "e-mel onboarding," "jujukan alu-aluan," "e-mel penglibatan semula," "automasi e-mel," atau "e-mel kitaran hayat." Untuk onboarding dalam aplikasi, lihat onboarding-cro.
+description_vi: >-
+  Khi người dùng muốn tạo hoặc tối ưu chuỗi email, chiến dịch nhỏ giọt, luồng email tự động hoặc chương trình email vòng đời. Cũng dùng khi người dùng nhắc đến "chuỗi email", "chiến dịch nhỏ giọt", "chuỗi nuôi dưỡng", "email giới thiệu", "chuỗi chào mừng", "email tái tương tác", "tự động hóa email" hoặc "email vòng đời". Để giới thiệu trong ứng dụng, xem onboarding-cro.
 ---
 
 # Email Sequence Design

@@ -2,6 +2,10 @@
 name: mac-control
 description: |
   使用 cliclick 和 AppleScript 通过鼠标/键盘自动化控制 Mac。用于单击 UI 元素、截取屏幕截图、获取窗口边界、处理 Retina 显示屏上的坐标缩放以及自动化 UI 交互，例如单击 Chrome 扩展程序图标、关闭对话框或工具栏按钮。
+description_en: "Use cliclick and AppleScript to control the Mac via mouse/keyboard automation. Use for clicking UI elements, taking screenshots, getting window bounds, handling coordinate scaling on Retina displays, and automating UI interactions such as clicking Chrome extension icons, closing dialogs, or toolbar buttons."
+description_ar: "استخدم cliclick وAppleScript للتحكم في Mac عبر أتمتة الماوس/لوحة المفاتيح. استخدمه للنقر على عناصر واجهة المستخدم، أو التقاط لقطات شاشة، أو الحصول على حدود النوافذ، أو التعامل مع تحجيم الإحداثيات على شاشات Retina، أو أتمتة تفاعلات واجهة المستخدم مثل النقر على أيقونة إضافة Chrome أو إغلاق مربع حوار أو زر شريط أدوات."
+description_ms: "Gunakan cliclick dan AppleScript untuk mengawal Mac melalui automasi tetikus/papan kekunci. Digunakan untuk mengklik elemen UI, mengambil tangkapan skrin, mendapatkan sempadan tetingkap, mengendalikan penskalaan koordinat pada paparan Retina dan mengautomasikan interaksi UI seperti mengklik ikon sambungan Chrome, menutup kotak dialog atau butang bar alat."
+description_vi: "Sử dụng cliclick và AppleScript để điều khiển Mac bằng tự động hóa chuột/bàn phím. Dùng để nhấp phần tử UI, chụp ảnh màn hình, lấy ranh giới cửa sổ, xử lý tỷ lệ tọa độ trên màn hình Retina và tự động hóa tương tác UI như nhấp biểu tượng tiện ích Chrome, đóng Trò chuyện hoặc nút thanh công cụ."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: index1
 description: 用于编码代理的人工智能记忆系统——代码索引+认知事实，跨会话持续存在。
+description_en: "Artificial Intelligence Memory system for coding agents - code index + cognitive facts, persistent across Session."
+description_ar: "نظام ذاكرة الذكاء الاصطناعي لوكلاء الترميز - فهرس الكود + الحقائق المعرفية، ويستمر عبر الجلسات."
+description_ms: "Sistem Memori AI untuk agen pengekodan — indeks kod + fakta kognitif, kekal merentas Sesi."
+description_vi: "Hệ thống Bộ nhớ AI cho tác nhân lập trình — chỉ mục mã + sự kiện nhận thức, tồn tại xuyên suốt Phiên."
 version: 2.0.3
 license: Apache-2.0
 author: gladego

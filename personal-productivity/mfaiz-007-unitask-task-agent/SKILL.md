@@ -1,6 +1,10 @@
 ---
 name: "unitask-task-agent"
 description: 通过作用域 API 令牌（CLI 或 MCP）管理 Unitask (unitask.app) 中的任务和时间块。
+description_en: "Tasks and time blocks in Unitask (unitask.app) are managed through scoped API tokens (CLI or MCP)."
+description_ar: "تتم إدارة المهام والكتل الزمنية في Unitask (unitask.app) من خلال الرموز المميزة API المحددة النطاق (CLI أو MCP)."
+description_ms: "Urus tugas dan blok masa dalam Unitask (unitask.app) melalui token API berskop (CLI atau MCP)."
+description_vi: "Quản lý tác vụ và khối thời gian trong Unitask (unitask.app) thông qua token API theo phạm vi (CLI hoặc MCP)."
 homepage: https://unitask.app
 read_when:
   - User wants to manage Unitask tasks from an AI agent

@@ -2,6 +2,10 @@
 name: ai-podcast
 description: |
   使用 OpenClaw 中的 MagicPodcast 从 PDF、文本、注释和链接生成 AI 播客剧集。创建自然的两人对话音频，支持自定义语言，并返回播客链接以及 MagicPodcast 仪表板中的进度跟踪。用于 PDF 到播客、文本到播客以及快速内容到音频工作流程。
+description_en: "Generate AI podcast episodes from PDFs, text, notes, and links with MagicPodcast in OpenClaw. Create natural two-person dialogue audio, support custom languages, and return a podcast link plus progress tracking in the MagicPodcast dashboard. For PDF-to-podcast, text-to-podcast, and quick content-to-audio workflows."
+description_ar: "أنشئ حلقات بودكاست بالذكاء الاصطناعي من ملفات PDF والنصوص والملاحظات والروابط باستخدام MagicPodcast في OpenClaw. أنشئ صوت حوار طبيعي بين شخصين بلغات مخصصة، وأعد رابط البودكاست مع تتبع التقدم في لوحة MagicPodcast. لسير عمل PDF إلى بودكاست والنص إلى بودكاست والمحتوى السريع إلى الصوت."
+description_ms: "Gunakan MagicPodcast dalam OpenClaw untuk menjana episod podcast AI daripada PDF, teks, nota dan pautan. Cipta audio perbualan dua orang yang semula jadi, sokong bahasa tersuai dan kembalikan pautan podcast serta penjejakan kemajuan dalam papan pemuka MagicPodcast. Untuk aliran kerja PDF ke podcast, teks ke podcast dan kandungan pantas ke audio."
+description_vi: "Sử dụng MagicPodcast trong OpenClaw để tạo tập podcast AI từ PDF, văn bản, ghi chú và liên kết. Tạo âm thanh trò chuyện hai người tự nhiên, hỗ trợ ngôn ngữ tùy chỉnh và trả về liên kết podcast cùng theo dõi tiến độ trong bảng điều khiển MagicPodcast. Dùng cho PDF sang podcast, văn bản sang podcast và quy trình nội dung sang âm thanh nhanh chóng."
 homepage: https://www.magicpodcast.app
 metadata: {"clawdbot":{"emoji":"🎙️","requires":{"bins":["curl","jq"],"env":["MAGICPODCAST_API_URL","MAGICPODCAST_API_KEY"]}}}
 ---

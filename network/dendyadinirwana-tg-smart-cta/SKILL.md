@@ -1,6 +1,10 @@
 ---
 name: telegram-smart-launcher
 description: 使用上下文感知的动态 CTA 按钮（智能启动器 UI）增强 Telegram 回复。在 Telegram 上回复用户时使用，以提供相关、时间敏感且面向任务的选项，以实现更好的交互。
+description_en: "Enhance Telegram replies with context-aware dynamic CTA buttons (Smart Launcher UI). Use when replying to users on Telegram to provide relevant, time-sensitive, and task-oriented options for better interactions."
+description_ar: "قم بتحسين ردود Telegram باستخدام أزرار CTA الديناميكية المدركة للسياق (Smart Launcher UI). يُستخدم عند الرد على المستخدمين على Telegram لتوفير خيارات ذات صلة وحساسة للوقت وموجهة نحو المهام من أجل تفاعلات أفضل."
+description_ms: "Tingkatkan balasan Telegram dengan butang CTA dinamik yang sedar konteks (UI pelancar pintar). Gunakan semasa membalas pengguna pada Telegram untuk menyediakan pilihan yang relevan, sensitif masa dan berorientasikan tugas untuk interaksi yang lebih baik."
+description_vi: "Tăng cường phản hồi Telegram bằng nút CTA động nhận biết ngữ cảnh (giao diện trình khởi chạy thông minh). Dùng khi trả lời người dùng trên Telegram để cung cấp các tùy chọn liên quan, nhạy cảm thời gian và hướng tác vụ nhằm tương tác tốt hơn."
 
 ---
 

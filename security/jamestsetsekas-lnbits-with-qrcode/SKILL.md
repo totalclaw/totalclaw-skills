@@ -1,6 +1,10 @@
 ---
 name: lnbits
 description: 管理LNbits闪电钱包（余额、付款、发票）
+description_en: "Manage LNbits Lightning Wallet (balance, payments, invoices)"
+description_ar: "إدارة محفظة LNbits Lightning (الرصيد والمدفوعات والفواتير)"
+description_ms: "Urus dompet Lightning LNbits (baki, pembayaran, invois)"
+description_vi: "Quản lý ví Lightning LNbits (số dư, thanh toán, hóa đơn)"
 homepage: https://lnbits.com
 metadata: {"clawdbot":{"emoji":"⚡","requires":{"bins":["python3"],"pip":["qrcode[pil]"],"env":["LNBITS_API_KEY", "LNBITS_BASE_URL"]},"primaryEnv":"LNBITS_API_KEY"}}
 ---

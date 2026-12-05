@@ -1,6 +1,10 @@
 ---
 name: near-best-practices
 description: 全面的 NEAR 最佳实践指南，包含 100 多个术语，涵盖钱包安全、智能合约和 DeFi 安全。
+description_en: "Comprehensive NEAR best practices guide with over 100 terms covering wallet security, smart contracts, and DeFi security."
+description_ar: "دليل شامل لأفضل ممارسات NEAR مع أكثر من 100 مصطلح يغطي أمان المحفظة والعقود الذكية وأمن DeFi."
+description_ms: "Panduan amalan terbaik NEAR menyeluruh, mengandungi lebih 100 istilah, meliputi keselamatan dompet, kontrak pintar dan keselamatan DeFi."
+description_vi: "Hướng dẫn thực hành tốt nhất toàn diện về NEAR, gồm hơn 100 thuật ngữ, bao quát bảo mật ví, hợp đồng thông minh và bảo mật DeFi."
 
 ---
 

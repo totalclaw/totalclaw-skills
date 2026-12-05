@@ -1,6 +1,10 @@
 ---
 name: client-project-manager
 description: 管理自由客户、项目、发票和通信。在跟踪客户工作、创建发票、发送更新、管理截止日期或组织自由业务运营时使用。
+description_en: "Manage freelance clients, projects, invoices and correspondence. Use when tracking client work, creating invoices, sending updates, managing deadlines, or organizing freelance business operations."
+description_ar: "إدارة العملاء المستقلين والمشاريع والفواتير والمراسلات. يُستخدم عند تتبع عمل العميل، أو إنشاء الفواتير، أو إرسال التحديثات، أو إدارة المواعيد النهائية، أو تنظيم العمليات التجارية المستقلة."
+description_ms: "Urus pelanggan bebas, projek, invois dan komunikasi. Gunakan semasa menjejak kerja pelanggan, mencipta invois, menghantar kemas kini, mengurus tarikh akhir atau menyusun operasi perniagaan bebas."
+description_vi: "Quản lý khách hàng tự do, dự án, hóa đơn và liên lạc. Sử dụng khi theo dõi công việc khách hàng, tạo hóa đơn, gửi cập nhật, quản lý thời hạn hoặc tổ chức hoạt động kinh doanh tự do."
 argument-hint: "[action] [client-or-project]"
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 ---

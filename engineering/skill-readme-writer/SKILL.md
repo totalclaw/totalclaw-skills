@@ -1,6 +1,14 @@
 ---
 name: README-writer
 description: 为本地项目或 GitHub 项目生成专业的 README.md 文档。**触发词："写 README"、"生成 README"、"README.md"、"项目文档"、"GitHub 文档"、"readme"、"项目介绍"、"文档生成"**。支持自动收集项目信息、交互式确认、中英双语。根据项目类型（Python/前端/Skill/CLI 等）生成对应的专业文档。
+description_en: >-
+  Generate professional README.md documentation for local projects or GitHub projects. **Trigger words: "write README", "generate README", "README.md", "project document", "GitHub document", "readme", "project introduction", "document generation"**. Supports automatic collection of project information, interactive confirmation, and bilingual Chinese and English. Generate corresponding professional documents according to the project type (Python/front-end/Skill/CLI, etc.).
+description_ar: >-
+  قم بإنشاء وثائق README.md احترافية للمشاريع المحلية أو مشاريع GitHub. **كلمات التشغيل: "اكتب الملف التمهيدي"، "إنشاء الملف التمهيدي"، "README.md"، "مستند المشروع"، "مستند GitHub"، "المستند التمهيدي"، "مقدمة المشروع"، "إنشاء المستند"**. يدعم التجميع التلقائي لمعلومات المشروع والتأكيد التفاعلي واللغتين الصينية والإنجليزية. قم بإنشاء المستندات المهنية المقابلة وفقًا لنوع المشروع (Python/front-end/Skill/CLI، وما إلى ذلك).
+description_ms: >-
+  Hasilkan dokumentasi README.md profesional untuk projek tempatan atau projek GitHub. **Kata pencetus: "tulis README", "jana README", "README.md", "dokumentasi projek", "dokumentasi GitHub", "readme", "pengenalan projek", "penjanaan dokumentasi"**. Menyokong pengumpulan maklumat projek automatik, pengesahan interaktif, dwibahasa Cina-Inggeris. Hasilkan dokumentasi profesional yang sepadan mengikut jenis projek (Python/frontend/Skill/CLI dll.).
+description_vi: >-
+  Tạo tài liệu README.md chuyên nghiệp cho dự án cục bộ hoặc dự án GitHub. **Từ kích hoạt: "viết README", "tạo README", "README.md", "tài liệu dự án", "tài liệu GitHub", "readme", "giới thiệu dự án", "tạo tài liệu"**. Hỗ trợ tự động thu thập thông tin dự án, xác nhận tương tác, song ngữ Trung-Anh. Tạo tài liệu chuyên nghiệp tương ứng theo loại dự án (Python/frontend/Skill/CLI v.v.).
 ---
 
 # README Writer - 项目文档生成器

@@ -1,6 +1,10 @@
 ---
 name: kiwi-receipts
 description: "NZ tax assistant for sole traders. Process receipt photos into IRD-ready GST reports, track sales income for GST Box 5, calculate IR3 annual income tax, provisional tax, asset depreciation, and export to Xero CSV. Use when: (1) user sends a receipt/invoice photo, (2) user asks about GST, income tax, or tax returns, (3) user wants to export receipts or generate reports, (4) user mentions IRD, GST, IR3, provisional tax, or depreciation."
+description_zh: "面向个体经营者的新西兰税务助手。将收据照片处理为符合 IRD 要求的 GST 报告，跟踪销售收入以填写 GST 第 5 栏，计算 IR3 年度所得税、预缴税、资产折旧，并导出为 Xero CSV。适用场景：(1) 用户发送收据/发票照片，(2) 用户询问 GST、所得税或纳税申报，(3) 用户想要导出收据或生成报告，(4) 用户提到 IRD、GST、IR3、预缴税或折旧。"
+description_ar: "مساعد ضريبي نيوزيلندي للمشتغلين لحسابهم الخاص. حوّل صور الإيصالات إلى تقارير GST جاهزة لـ IRD، وتتبّع إيرادات المبيعات لـ GST Box 5، واحسب ضريبة الدخل السنوية IR3 والضريبة المؤقتة وإهلاك الأصول، وصدّر إلى Xero CSV. استخدمه عندما: (1) يرسل المستخدم صورة إيصال أو فاتورة، (2) يسأل المستخدم عن GST أو ضريبة الدخل أو الإقرارات الضريبية، (3) يريد المستخدم تصدير الإيصالات أو إنشاء تقارير، (4) يذكر المستخدم IRD أو GST أو IR3 أو الضريبة المؤقتة أو الإهلاك."
+description_ms: "Pembantu cukai NZ untuk peniaga tunggal. Proses foto resit menjadi laporan GST sedia IRD, jejak pendapatan jualan untuk GST Box 5, kira cukai pendapatan tahunan IR3, cukai sementara, susut nilai aset dan eksport ke Xero CSV. Gunakan apabila: (1) pengguna menghantar foto resit/invois, (2) pengguna bertanya tentang GST, cukai pendapatan atau penyata cukai, (3) pengguna mahu mengeksport resit atau menjana laporan, (4) pengguna menyebut IRD, GST, IR3, cukai sementara atau susut nilai."
+description_vi: "Trợ lý thuế NZ cho hộ kinh doanh cá thể. Xử lý ảnh hóa đơn thành báo cáo GST sẵn sàng cho IRD, theo dõi doanh thu bán hàng cho GST Box 5, tính thuế thu nhập năm IR3, thuế tạm nộp, khấu hao tài sản và xuất sang Xero CSV. Dùng khi: (1) người dùng gửi ảnh hóa đơn/chứng từ, (2) người dùng hỏi về GST, thuế thu nhập hoặc khai thuế, (3) người dùng muốn xuất hóa đơn hoặc tạo báo cáo, (4) người dùng nhắc đến IRD, GST, IR3, thuế tạm nộp hoặc khấu hao."
 metadata:
   {
     "openclaw":

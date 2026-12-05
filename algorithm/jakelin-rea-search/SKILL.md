@@ -2,6 +2,10 @@
 name: rea-search
 description: |
   通过构建搜索和列表 URL 来搜索 realestate.com.au 房产列表。通过 realestate.com.au 搜索要购买、出租或出售的澳大利亚房产时使用。支持构建过滤搜索 URL（郊区、价格、卧室、房产类型、多个郊区）和单独的列表 URL。
+description_en: "Search realestate.com.au property listings by building search and listing URL. Use when searching for Australian properties to buy, rent, or sell on realestate.com.au. Supports building filtered search URL (suburb, price, bedrooms, property type, multiple suburbs) and separate listing URL."
+description_ar: "ابحث في قوائم عقارات realestate.com.au عبر بناء عمليات بحث وقوائم URL. استخدمه عند البحث عن عقارات أسترالية للشراء أو الإيجار أو البيع عبر realestate.com.au. يدعم بناء عمليات بحث مفلترة URL (الضواحي والسعر وغرف النوم ونوع العقار وعدة ضواحٍ) وقوائم منفصلة URL."
+description_ms: "Cari penyenaraian hartanah realestate.com.au dengan membina carian dan menyenaraikan URL. Gunakan apabila mencari hartanah Australia untuk dibeli, disewa atau dijual melalui realestate.com.au. Menyokong pembinaan carian berfilter URL (pinggir bandar, harga, bilik tidur, jenis hartanah, berbilang pinggir bandar) dan penyenaraian URL berasingan."
+description_vi: "Tìm kiếm tin đăng bất động sản trên realestate.com.au bằng cách xây dựng tìm kiếm và liệt kê URL. Dùng khi tìm kiếm bất động sản Úc để mua, thuê hoặc bán qua realestate.com.au. Hỗ trợ xây dựng tìm kiếm có bộ lọc URL (vùng ngoại ô, giá, phòng ngủ, loại bất động sản, nhiều vùng ngoại ô) và liệt kê URL riêng biệt."
 
 ---
 

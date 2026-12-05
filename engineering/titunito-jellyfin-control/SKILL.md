@@ -1,6 +1,10 @@
 ---
 name: jellyfin-control
 description: 控制 Jellyfin 媒体服务器和电视。搜索内容、恢复播放、管理会话、控制电视电源和应用程序。支持 Home Assistant 和直接 WebOS 后端。一个命令即可打开电视、启动 Jellyfin 和播放内容。
+description_en: "Control Jellyfin media servers and TVs. Search content, resume playback, manage Session, control TV power and applications. Supports Home Assistant and direct WebOS backend. Turn on your TV, launch Jellyfin, and play content with a single command."
+description_ar: "التحكم في خوادم الوسائط وأجهزة التلفاز Jellyfin. ابحث عن المحتوى واستأنف التشغيل وإدارة جلسة والتحكم في طاقة التلفزيون وتطبيقاته. يدعم Home Assistant والواجهة الخلفية المباشرة لـ WebOS. قم بتشغيل التلفزيون الخاص بك، وتشغيل Jellyfin، وتشغيل المحتوى بأمر واحد."
+description_ms: "Kawal pelayan media dan TV Jellyfin. Cari kandungan, sambung semula main balik, urus Sesi, kawal kuasa TV dan aplikasi. Menyokong Home Assistant dan backend WebOS terus. Satu arahan untuk menghidupkan TV, melancarkan Jellyfin dan memainkan kandungan."
+description_vi: "Điều khiển máy chủ phương tiện Jellyfin và TV. Tìm nội dung, tiếp tục phát, quản lý Phiên, điều khiển nguồn TV và ứng dụng. Hỗ trợ Home Assistant và phụ trợ WebOS trực tiếp. Một lệnh để bật TV, khởi động Jellyfin và phát nội dung."
 metadata: {"version": "1.3.0", "author": "Titunito", "openclaw": {"emoji": "🎬", "requires": {"env": ["JF_URL", "JF_API_KEY"]}, "optionalEnv": ["JF_USER", "JF_PASS", "JF_USER_ID", "TV_BACKEND", "TV_PLATFORM", "HA_URL", "HA_TOKEN", "HA_TV_ENTITY", "TV_IP", "TV_MAC", "TV_CLIENT_KEY", "ADB_DEVICE", "TV_JELLYFIN_APP", "TV_BOOT_DELAY", "TV_APP_DELAY"], "tags": ["media", "streaming", "tv", "smart-home", "jellyfin", "webos", "androidtv", "home-assistant"]}}
 ---
 

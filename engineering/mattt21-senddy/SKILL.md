@@ -2,6 +2,10 @@
 name: senddy
 description: |
   使用 Base 上的 Senddy 零知识协议创建和管理私人稳定币钱包。在构建支付代理、机器人、服务器端应用程序或任何需要私人 USDC 转账的系统时使用。涵盖无头代理的@senddy/node 和浏览器应用程序的@senddy/client。
+description_en: "Create and manage private stablecoin wallets using the Senddy zero-knowledge protocol on Base. Use when building payment agents, bots, server-side applications, or any system that needs private USDC transfers. Covers @senddy/node for headless agents and @senddy/client for browser applications."
+description_ar: "إنشاء وإدارة محافظ العملات المستقرة الخاصة باستخدام بروتوكول Senddy للمعرفة الصفرية على Base. استخدمه عند بناء وكلاء الدفع أو الروبوتات أو تطبيقات الخادم أو أي نظام يتطلب تحويلات USDC خاصة. يغطي @senddy/node للوكلاء بدون واجهة و@senddy/client لتطبيقات المتصفح."
+description_ms: "Cipta dan urus dompet stablecoin peribadi menggunakan protokol pengetahuan sifar Senddy pada Base. Gunakan apabila membina ejen pembayaran, bot, aplikasi pelayan atau mana-mana sistem yang memerlukan pemindahan USDC peribadi. Merangkumi @senddy/node untuk ejen tanpa kepala dan @senddy/client untuk aplikasi pelayar."
+description_vi: "Tạo và quản lý ví stablecoin riêng tư bằng giao thức không kiến thức Senddy trên Base. Sử dụng khi xây dựng tác nhân thanh toán, bot, ứng dụng phía máy chủ hoặc bất kỳ hệ thống nào cần chuyển USDC riêng tư. Bao gồm @senddy/node cho tác nhân không giao diện và @senddy/client cho ứng dụng trình duyệt."
 metadata: {"openclaw":{"requires":{"env":["SENDDY_API_KEY","AGENT_SEED_HEX"]},"primaryEnv":"SENDDY_API_KEY","emoji":"🛡️","homepage":"https://senddy.com"}}
 ---
 

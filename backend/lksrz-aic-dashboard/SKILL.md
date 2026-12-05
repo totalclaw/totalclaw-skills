@@ -1,6 +1,10 @@
 ---
 name: aic-dashboard
 description: AI指挥官管理仪表板。轻量级配套 Web UI，用于监控通过电子邮件 Webhook 技能接收的入站电子邮件以及由浏览器身份验证技能创建的浏览器会话状态。
+description_en: "AI Commander management dashboard. A lightweight companion web UI for monitoring inbound emails received via the email webhook Skill and the browser Session status created by browser authentication Skill."
+description_ar: "لوحة تحكم إدارة AI Commander. واجهة مستخدم ويب مصاحبة خفيفة الوزن لمراقبة رسائل البريد الإلكتروني الواردة عبر مهارة خطاف ويب البريد الإلكتروني وحالة جلسات المتصفح التي أنشأتها مهارة مصادقة المتصفح."
+description_ms: "Papan pemuka pengurusan komander AI. UI web pendamping ringan untuk memantau e-mel masuk yang diterima melalui Webhook e-mel Kemahiran dan status Sesi pelayar yang dicipta oleh pengesahan identiti pelayar Kemahiran."
+description_vi: "Bảng điều khiển quản lý chỉ huy AI. Giao diện web nhẹ đồng hành để giám sát email đến nhận qua Webhook email Kỹ năng và trạng thái Phiên trình duyệt được tạo bởi xác thực trình duyệt Kỹ năng."
 metadata: {"openclaw": {"requires": {"bins": ["node"], "env": ["DASHBOARD_TOKEN"]}, "primaryEnv": "DASHBOARD_TOKEN", "install": [{"id": "npm-deps", "kind": "node", "package": "express@4.21.2", "label": "Install Dashboard dependencies"}]}}
 ---
 

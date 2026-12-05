@@ -1,6 +1,10 @@
 ---
 name: nestjs-best-practices
 description: 用于构建生产就绪应用程序的 NestJS 最佳实践和架构模式。在编写、审查或重构 NestJS 代码时应使用此技能，以确保模块、依赖项注入、安全性和性能的正确模式。
+description_en: "NestJS best practices and architectural patterns for building production-ready applications. This Skill should be used when writing, reviewing, or refactoring NestJS code to ensure correct patterns for modules, dependency injection, security, and performance."
+description_ar: "أفضل ممارسات NestJS والأنماط المعمارية لبناء تطبيقات جاهزة للإنتاج. يجب استخدام مهارة عند كتابة كود NestJS أو مراجعته أو إعادة هيكلته لضمان الأنماط الصحيحة للوحدات النمطية وحقن التبعية والأمان والأداء."
+description_ms: "Amalan terbaik dan corak seni bina NestJS untuk membina aplikasi sedia produksi. Ini harus digunakan semasa menulis, menyemak atau membina semula kod NestJS untuk memastikan corak yang betul bagi modul, suntikan kebergantungan, keselamatan dan prestasi."
+description_vi: "Thực hành tốt nhất và mẫu kiến trúc NestJS dùng để xây dựng ứng dụng sẵn sàng cho production. Nên dùng Kỹ năng này khi viết, đánh giá hoặc tái cấu trúc mã NestJS để đảm bảo mẫu đúng cho module, dependency injection, bảo mật và hiệu năng."
 license: MIT
 metadata:
   author: Kadajett

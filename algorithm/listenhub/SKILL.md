@@ -5,6 +5,14 @@ description: |
   当用户想要“制作播客”、“创建讲解视频”时使用
   “大声朗读”、“生成图像”或以音频/视频形式分享知识。
   支持：主题描述、YouTube 链接、文章 URL、纯文本和图像提示。
+description_en: >-
+  Explain anything - turn ideas into podcasts, explainer videos, or voiceovers. Use when the user wants to "make a podcast", "create an explainer video", "read aloud", "generate images", or share knowledge as audio/video. Supports: topic descriptions, YouTube links, article URL, plain text, and image prompts.
+description_ar: >-
+  اشرح أي شيء - حوّل الأفكار إلى بودكاست أو فيديو توضيحي أو تعليق صوتي. استخدمها عندما يريد المستخدم "إنشاء بودكاست" أو "إنشاء فيديو توضيحي" أو "القراءة بصوت عالٍ" أو "توليد صور" أو مشاركة المعرفة في شكل صوتي/مرئي. تدعم: وصف الموضوع، روابط YouTube، مقالات URL، نصًا عاديًا، ومطالبات الصور.
+description_ms: >-
+  Jelaskan apa sahaja—tukar idea menjadi podcast, video penjelasan atau suara latar. Gunakan apabila pengguna mahu "buat podcast", "cipta video penjelasan", "baca dengan kuat", "jana imej" atau kongsi pengetahuan dalam bentuk audio/video. Sokongan: penerangan topik, pautan YouTube, artikel URL, teks biasa dan gesaan imej.
+description_vi: >-
+  Giải thích bất cứ điều gì — biến ý tưởng thành podcast, video giải thích hoặc lời thuyết minh. Dùng khi người dùng muốn "tạo podcast", "tạo video giải thích", "đọc to", "tạo hình ảnh" hoặc chia sẻ kiến thức dưới dạng âm thanh/video. Hỗ trợ: mô tả chủ đề, liên kết YouTube, bài viết URL, văn bản thuần và gợi ý hình ảnh.
 
 ---
 

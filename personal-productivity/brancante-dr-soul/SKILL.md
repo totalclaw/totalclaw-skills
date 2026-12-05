@@ -1,6 +1,10 @@
 ---
 name: dr-frankenstein
 description: 赋予您的代理人灵魂。
+description_en: "Give your agents a soul."
+description_ar: "امنح عملاءك الروح."
+description_ms: "Berikan jiwa kepada ejen anda."
+description_vi: "Trao linh hồn cho tác nhân của bạn."
 homepage: https://github.com/brancante/dr-frankenstein
 metadata:
   openclaw:

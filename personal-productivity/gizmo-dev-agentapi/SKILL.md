@@ -1,6 +1,10 @@
 ---
 name: agentapi
 description: 浏览并搜索 AgentAPI 目录 - 专为 AI 代理设计的 API 精选数据库。查找适用于搜索、人工智能、通信、数据库、支付等的 MCP 兼容 API。包括免费目录访问和可选的 x402 按使用付费 API。
+description_en: "Browse and search the AgentAPI directory - a curated database of API designed specifically for AI agents. Find MCP compatible API for search, artificial intelligence, communications, databases, payments, and more. Includes free directory access and optional x402 pay-per-use API."
+description_ar: "تصفح وابحث في دليل AgentAPI - قاعدة بيانات منسقة لـ API مصممة خصيصًا لعملاء الذكاء الاصطناعي. ابحث عن MCP المتوافق API للبحث والذكاء الاصطناعي والاتصالات وقواعد البيانات والمدفوعات والمزيد. يتضمن الوصول المجاني إلى الدليل والدفع الاختياري x402 لكل استخدام API."
+description_ms: "Layari dan cari direktori AgentAPI - pangkalan data terpilih API yang direka khas untuk ejen AI. Cari API serasi MCP untuk carian, AI, komunikasi, pangkalan data, pembayaran dan banyak lagi. Termasuk akses direktori percuma dan API bayar ikut guna x402 pilihan."
+description_vi: "Duyệt và tìm kiếm danh mục AgentAPI - cơ sở dữ liệu tuyển chọn API được thiết kế riêng cho tác nhân AI. Tìm API tương thích MCP cho tìm kiếm, trí tuệ nhân tạo, liên lạc, cơ sở dữ liệu, thanh toán, v.v. Bao gồm truy cập danh mục miễn phí và API trả phí theo mức sử dụng x402 tùy chọn."
 author: gizmolab
 version: 1.0.7
 tags: [api, mcp, agents, directory, search, integrations, x402]

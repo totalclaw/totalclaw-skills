@@ -1,6 +1,10 @@
 ---
 name: wip-universal-installer
 description: 代理本机软件的参考安装程序。扫描存储库，检测它公开的接口，然后安装它们。
+description_en: "Reference installer for agent native software. Scan the repository, detect the interfaces it exposes, and install them."
+description_ar: "المثبت المرجعي لبرنامج الوكيل الأصلي. قم بمسح المستودع واكتشف الواجهات التي يعرضها وقم بتثبيتها."
+description_ms: "Pemasang rujukan untuk perisian asli ejen. Imbas repositori, kesan antara muka yang didedahkannya, kemudian pasang."
+description_vi: "Trình cài đặt tham chiếu cho phần mềm bản địa đại lý. Quét kho lưu trữ, phát hiện giao diện mà nó công bố, rồi cài đặt chúng."
 license: MIT
 interface: [cli, module, skill]
 metadata:

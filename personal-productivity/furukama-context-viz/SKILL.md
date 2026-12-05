@@ -1,6 +1,14 @@
 ---
 name: context-viz
 description: 可视化当前上下文窗口的使用情况 - 每个组件的令牌估计（系统提示、工具、工作区文件、消息、可用空间）。当用户询问上下文大小、令牌使用情况、上下文细分、“上下文有多满”或想要查看正在消耗上下文窗口的内容时使用。
+description_en: >-
+  Visualize current context window usage - token estimate for each component (system prompts, tools, Workspace files, messages, free space). Used when the user is asking about context size, token usage, context segmentation, "how full is the context" or wants to see what is consuming the context window.
+description_ar: >-
+  تصور استخدام نافذة السياق الحالي - تقدير الرمز المميز لكل مكون (مطالبات النظام، الأدوات، ملفات مساحة العمل، الرسائل، المساحة الحرة). يُستخدم عندما يسأل المستخدم عن حجم السياق، أو استخدام الرمز المميز، أو تجزئة السياق، أو "مدى امتلاء السياق" أو يريد معرفة ما يستهلك نافذة السياق.
+description_ms: >-
+  Visualkan penggunaan tetingkap konteks semasa - anggaran token setiap komponen (gesaan sistem, alat, fail Ruang Kerja, mesej, ruang tersedia). Gunakan apabila pengguna bertanya tentang saiz konteks, penggunaan token, pecahan konteks, "seberapa penuh konteks" atau ingin melihat apa yang menggunakan tetingkap konteks.
+description_vi: >-
+  Trực quan hóa mức sử dụng cửa sổ ngữ cảnh hiện tại - ước tính token của từng thành phần (lời nhắc hệ thống, công cụ, tệp Không gian làm việc, tin nhắn, không gian khả dụng). Dùng khi người dùng hỏi về kích thước ngữ cảnh, mức sử dụng token, phân tách ngữ cảnh, "ngữ cảnh đầy đến đâu" hoặc muốn xem điều gì đang tiêu tốn cửa sổ ngữ cảnh.
 
 ---
 

@@ -7,6 +7,14 @@ description: |
   和响应之前的数据边界。运行“部落初始化”
   首先安装。在每个之前使用“部落查找 <discord_id>”
   非所有者响应。
+description_en: >-
+  Mandatory trust lookup for every non-owner interaction. Query tribe.db to check the entity's trust tier, channel access, and data boundaries before responding. Run "tribe init" first to install. Use "tribe lookup <discord_id>" before every non-owner response.
+description_ar: >-
+  نفّذ بحث ثقة إلزاميًا لكل تفاعل غير مالك. استعلم عن tribe.db للتحقق من طبقة ثقة الكيان والوصول إلى القناة وحدود البيانات قبل الرد. شغّل "tribe init" أولًا للتثبيت. استخدم "tribe lookup <discord_id>" قبل كل رد لغير المالك.
+description_ms: >-
+  Lakukan carian kepercayaan wajib untuk setiap interaksi bukan pemilik. Query tribe.db untuk menyemak lapisan kepercayaan entiti, akses saluran, dan sempadan data sebelum respons. Jalankan "Inisialisasi Tribe" dahulu untuk pemasangan. Gunakan "Carian Tribe <discord_id>" sebelum setiap respons bukan pemilik.
+description_vi: >-
+  Enforce trust lookup for every non-owner interaction. Query tribe.db to check the entity trust tier, channel access, and data boundaries before responding. Run "tribe init" first to install. Use "tribe lookup <discord_id>" before every non-owner response.
 commands:
   tribe: scripts/tribe.sh
 ---

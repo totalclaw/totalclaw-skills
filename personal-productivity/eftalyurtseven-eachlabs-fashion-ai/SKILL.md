@@ -1,6 +1,10 @@
 ---
 name: eachlabs-fashion-ai
 description: 使用 EachLabs AI 生成时装模特图像、虚拟试穿、时装秀视频和活动视觉效果。当用户需要时尚内容、模特摄影或虚拟试穿时使用。
+description_en: "Use EachLabs AI to generate fashion model images, virtual try-ons, fashion show videos, and event visuals. Used when users want fashion content, model photography, or virtual try-ons."
+description_ar: "استخدم EachLabs AI لإنشاء صور عارضات الأزياء، والتجارب الافتراضية، ومقاطع فيديو عروض الأزياء، والصور المرئية للأحداث. يُستخدم عندما يريد المستخدمون محتوى أزياء، أو تصوير عارضات أزياء، أو تجارب افتراضية."
+description_ms: "Jana imej model fesyen, cubaan maya, video pertunjukan fesyen dan visual acara menggunakan EachLabs AI. Gunakan apabila pengguna memerlukan kandungan fesyen, fotografi model atau cubaan maya."
+description_vi: "Tạo hình ảnh người mẫu thời trang, thử đồ ảo, video trình diễn thời trang và hiệu ứng hình ảnh sự kiện bằng EachLabs AI. Dùng khi người dùng cần nội dung thời trang, chụp ảnh người mẫu hoặc thử đồ ảo."
 metadata:
   author: eachlabs
   version: "1.0"

@@ -2,6 +2,10 @@
 name: Ethereum History
 description: |
   有关历史以太坊主网合约的只读事实数据。当用户询问特定合约地址、早期以太坊合约、部署时代、部署者、字节码、反编译代码或记录历史（合约是什么和不是什么）时使用。数据是非主观的，包括运行时字节码、反编译代码和可用的编辑历史记录。基本 URL https://ethereumhistory.com （或为本地/暂存设置 BASE_URL）。
+description_en: "Read-only factual data about historical Ethereum mainnet contracts. Use when the user asks about a specific contract address, early Ethereum contracts, deployment era, deployer, bytecode, decompiled code, or recorded history (what a contract is and is not). Data is non-subjective and includes runtime bytecode, decompiled code and available edit history. Basic URL https://ethereumhistory.com (or set BASE_URL for local/staging)."
+description_ar: "بيانات واقعية للقراءة فقط حول عقود شبكة إيثريوم الرئيسية التاريخية. تُستخدم عندما يسأل المستخدم عن عنوان عقد محدد، أو عقود إيثريوم المبكرة، أو حقبة النشر، أو الناشر، أو البايت كود، أو الكود المفكوك، أو سجل التاريخ (ما هو العقد وما ليس كذلك). البيانات غير ذاتية وتشمل البايت كود وقت التشغيل والكود المفكوك وسجل التعديلات المتاح. إعداد URL https://ethereumhistory.com الأساسي (أو BASE_URL للإعداد المحلي/المؤقت)."
+description_ms: "Fakta data baca sahaja tentang kontrak mainnet Ethereum sejarah. Gunakan apabila pengguna bertanya tentang alamat kontrak tertentu, kontrak Ethereum awal, era penggunaan, pengguna, baitkod, kod penyahkompilasi atau rekod sejarah (apa kontrak itu dan bukan). Data tidak subjektif, termasuk baitkod masa jalan, kod penyahkompilasi dan sejarah suntingan yang tersedia. Asas URL https://ethereumhistory.com (atau untuk BASE_URL tempatan/sementara Tetapan)."
+description_vi: "Dữ liệu thực tế chỉ đọc về các hợp đồng mạng chính Ethereum lịch sử. Dùng khi người dùng hỏi về địa chỉ hợp đồng cụ thể, hợp đồng Ethereum thời kỳ đầu, thời đại triển khai, người triển khai, bytecode, mã đã dịch ngược hoặc lịch sử ghi nhận (hợp đồng là gì và không là gì). Dữ liệu là khách quan, bao gồm bytecode thời gian chạy, mã đã dịch ngược và lịch sử chỉnh sửa có sẵn. Cơ bản URL https://ethereumhistory.com (hoặc cho cục bộ/tạm Cài đặt BASE_URL)."
 
 ---
 

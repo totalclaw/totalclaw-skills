@@ -2,6 +2,14 @@
 name: us-stock-analysis
 description: |
   全面的美股分析，包括基本面分析（财务指标、业务质量、估值）、技术分析（指标、图表模式、支撑/阻力）、股票比较和投资报告生成。当用户请求分析美国股票代码（例如，“分析 AAPL”、“比较 TSLA 与 NVDA”、“给我一份有关 Microsoft 的报告”）、财务指标评估、技术图表分析或美国股票的投资建议时使用。
+description_en: >-
+  Comprehensive US stock analysis, including fundamental analysis (financial metrics, business quality, valuation), technical analysis (indicators, chart patterns, support/resistance), stock comparison, and investment report generation. Use when users request analysis of US stock tickers (e.g., "analyze AAPL", "compare TSLA vs NVDA", "give me a report on Microsoft"), financial metric evaluation, technical chart analysis, or investment advice on US stocks.
+description_ar: >-
+  تحليل شامل للأسهم الأمريكية، يشمل التحليل الأساسي (المؤشرات المالية، جودة الأعمال، التقييم)، والتحليل الفني (المؤشرات، أنماط الرسوم البيانية، الدعم/المقاومة)، ومقارنة الأسهم، وإنشاء تقارير الاستثمار. استخدمها عندما يطلب المستخدم تحليل رمز سهم أمريكي (مثل "حلّل AAPL"، "قارن TSLA مع NVDA"، "أعطني تقريرًا عن Microsoft")، أو تقييم المؤشرات المالية، أو التحليل الفني للرسوم البيانية، أو نصيحة استثمارية لأسهم أمريكية.
+description_ms: >-
+  Analisis saham AS menyeluruh, termasuk analisis asas (penunjuk kewangan, kualiti perniagaan, penilaian), analisis teknikal (penunjuk, corak carta, sokongan/rintangan), perbandingan saham dan penjanaan laporan pelaburan. Digunakan apabila pengguna meminta analisis ticker saham AS (contohnya, "analisis AAPL", "bandingkan TSLA dengan NVDA", "beri saya laporan tentang Microsoft"), penilaian penunjuk kewangan, analisis carta teknikal atau nasihat pelaburan saham AS.
+description_vi: >-
+  Phân tích toàn diện cổ phiếu Mỹ, bao gồm phân tích cơ bản (chỉ số tài chính, chất lượng kinh doanh, định giá), phân tích kỹ thuật (chỉ báo, mô hình biểu đồ, hỗ trợ/kháng cự), so sánh cổ phiếu và tạo báo cáo đầu tư. Sử dụng khi người dùng yêu cầu phân tích mã cổ phiếu Mỹ (ví dụ: "phân tích AAPL", "so sánh TSLA với NVDA", "cho tôi báo cáo về Microsoft"), đánh giá chỉ số tài chính, phân tích biểu đồ kỹ thuật hoặc tư vấn đầu tư cổ phiếu Mỹ.
 
 ---
 

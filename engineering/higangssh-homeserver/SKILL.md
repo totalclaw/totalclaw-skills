@@ -1,6 +1,10 @@
 ---
 name: homeserver
 description: 通过 homebutler CLI 管理 Homelab 服务器。检查系统状态、管理 Docker 容器、安装自托管应用程序、LAN 唤醒、端口扫描、警报、备份/恢复和多服务器 SSH。
+description_en: "Manage Homelab server through homebutler CLI. Check system status, manage Docker containers, install self-hosted applications, LAN wake-up, port scans, alerts, backup/restore and multi-server SSH."
+description_ar: "إدارة خادم Homelab من خلال homebutler CLI. التحقق من حالة النظام، وإدارة حاويات Docker، وتثبيت التطبيقات ذاتية الاستضافة، والتنبيه LAN، وفحص المنافذ، والتنبيهات، والنسخ الاحتياطي/الاستعادة، وSSH متعدد الخوادم."
+description_ms: "Urus pelayan Homelab melalui homebutler CLI. Semak status sistem, urus kontena Docker, pasang aplikasi hos kendiri, LAN bangun, imbas port, amaran, sandaran/pemulihan dan SSH berbilang pelayan."
+description_vi: "Quản lý máy chủ Homelab qua homebutler CLI. Kiểm tra trạng thái hệ thống, quản lý container Docker, cài ứng dụng tự lưu trữ, LAN đánh thức, quét cổng, cảnh báo, sao lưu/khôi phục và SSH đa máy chủ."
 metadata:
   {
     "openclaw": {

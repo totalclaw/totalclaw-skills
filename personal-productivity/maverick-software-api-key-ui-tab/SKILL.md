@@ -1,6 +1,10 @@
 ---
 name: apikeys-ui
 description: OpenClaw 的 Vault 支持的 API 密钥管理。通过从纯文本配置一键迁移、动态密钥发现、技能保管库密钥选择器、手动秘密创建和插件注册设置选项卡，确保基于文件的秘密存储的安全。
+description_en: "API key management supported by Vault of OpenClaw. Secure file-based secret storage with one-click migration from plain text configuration, dynamic key discovery, Skill vault key selector, manual secret creation, and plugin registration Settings tab."
+description_ar: "إدارة مفاتيح API المدعومة بواسطة Vault الخاص بـ OpenClaw. تخزين سري آمن قائم على الملفات من خلال الترحيل بنقرة واحدة من تكوين النص العادي، واكتشاف المفاتيح الديناميكية، ومحدد مفاتيح خزنة المهارات، وإنشاء السر يدويًا، وعلامة تبويب إعدادات تسجيل المكونات الإضافية."
+description_ms: "OpenClaw Pengurusan rahsia API disokong Vault. Memastikan penyimpanan rahsia berasaskan fail selamat melalui migrasi satu klik daripada konfigurasi teks biasa, penemuan rahsia dinamik, pemilih rahsia peti Kemahiran, penciptaan rahsia manual dan tab Tetapan pendaftaran pemalam."
+description_vi: "OpenClaw Quản lý khóa API dựa trên Vault. Đảm bảo an toàn cho lưu trữ bí mật dựa trên tệp thông qua di chuyển một cú nhấp từ cấu hình văn bản thuần, phát hiện khóa động, bộ chọn khóa Kỹ năng vault, tạo bí mật thủ công và tab Cài đặt đăng ký plugin."
 version: 3.0.0
 author: OpenClaw Community
 metadata: {"openclaw":{"emoji":"🔐","requires":{"openclaw":">=2026.1.0"},"category":"settings"}}

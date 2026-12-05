@@ -1,6 +1,10 @@
 ---
 name: papi
 description: 具有微服务架构的完整 WhatsApp 自动化 API。发送消息、交互式按钮、列表、轮播、民意调查、管理实例、组、目录和 Webhook。功能管理面板（免费）、电话、RCS 消息、短信、虚拟号码（专业版）。
+description_en: "Complete WhatsApp automation API with microservices architecture. Send messages, interactive buttons, lists, carousels, polls, manage instances, groups, directories and webhooks. Features Admin Panel (Free), Phone Calls, RCS Messaging, SMS, Virtual Numbers (Pro)."
+description_ar: "أكمل أتمتة WhatsApp API مع بنية الخدمات الصغيرة. إرسال الرسائل والأزرار التفاعلية والقوائم والدوائر واستطلاعات الرأي وإدارة المثيلات والمجموعات والدلائل وخطافات الويب. يتميز بلوحة الإدارة (مجانية)، والمكالمات الهاتفية، ورسائل RCS، والرسائل القصيرة، والأرقام الافتراضية (Pro)."
+description_ms: "Automasi WhatsApp lengkap dengan seni bina mikroservis. Hantar mesej, butang interaktif, senarai, karusel, tinjauan pendapat, urus instans, kumpulan, katalog dan Webhook. Panel pengurusan ciri (percuma), telefon, mesej RCS, SMS, nombor maya (pro)."
+description_vi: "Tự động hóa WhatsApp hoàn chỉnh với kiến trúc vi dịch vụ. Gửi tin nhắn, nút tương tác, danh sách, băng chuyền, thăm dò ý kiến, quản lý phiên bản, nhóm, danh mục và Webhook. Bảng quản lý tính năng (miễn phí), điện thoại, tin nhắn RCS, SMS, số ảo (bản Pro)."
 metadata: {"openclaw":{"emoji":"📱","homepage":"https://papi.api.br","tags":["p-api","papi","whatsapp","automation","messaging","api"]}}
 ---
 

@@ -1,6 +1,14 @@
 ---
 name: revenue-calculator
 description: 预测 OpenClaw 子代理策略的收入（市场、子代理、按任务付费）。用于货币化估算：输入用户/定价/转化→详细的年度/月度预测、敏感性分析、盈亏平衡。触发器：“计算收入”、“项目收益”、“货币化技能/代理”。
+description_en: >-
+  Forecast revenue for OpenClaw subagent strategies (marketplace, subagent, pay-per-task). For monetization estimates: input users/pricing/conversions → detailed annual/monthly forecasts, sensitivity analysis, break-even. Triggers: "Calculate Revenue", "Project Benefit", "Monetize Skill/Agent".
+description_ar: >-
+  الإيرادات المتوقعة لاستراتيجيات الوكيل الفرعي OpenClaw (السوق، الوكيل الفرعي، الدفع لكل مهمة). للحصول على تقديرات تحقيق الدخل: أدخل المستخدمين/التسعير/التحويلات ← توقعات سنوية/شهرية مفصلة، ​​تحليل الحساسية، نقطة التعادل. المشغلات: "حساب الإيرادات"، "منفعة المشروع"، "تحقيق الدخل من المهارات/الوكلاء".
+description_ms: >-
+  Ramal pendapatan strategi sub-ejen OpenClaw (pasaran, sub-ejen, bayar ikut tugas). Untuk anggaran monetisasi: input pengguna/harga/penukaran→ramalan tahunan/bulanan terperinci, analisis sensitiviti, titik pulang modal. Pencetus: "kira pendapatan", "pulangan projek", "monetisasi Kemahiran/ejen".
+description_vi: >-
+  Dự báo doanh thu của chiến lược OpenClaw (thị trường, đại lý phụ, trả phí theo tác vụ). Dùng cho ước tính kiếm tiền: nhập người dùng/giá/chuyển đổi→dự báo chi tiết theo năm/tháng, phân tích độ nhạy, điểm hòa vốn. Kích hoạt: "tính doanh thu", "lợi nhuận dự án", "kiếm tiền từ kỹ năng/đại lý".
 
 ---
 

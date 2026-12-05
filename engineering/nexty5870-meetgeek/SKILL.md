@@ -1,6 +1,10 @@
 ---
 name: meetgeek
 description: 从 CLI 查询 MeetGeek 会议情报 - 列出会议，获取 AI 摘要、记录、行动项目，并使用自然语言搜索所有通话。
+description_en: "Query MeetGeek Meeting Intelligence from CLI - List meetings, get AI summaries, transcripts, action items, and search all calls using natural language."
+description_ar: "الاستعلام عن ذكاء اجتماع MeetGeek من CLI - قم بإدراج الاجتماعات، واحصل على ملخصات الذكاء الاصطناعي، والنصوص، وعناصر العمل، وابحث في جميع المكالمات باستخدام اللغة الطبيعية."
+description_ms: "Dapatkan risikan mesyuarat MeetGeek daripada CLI - senaraikan mesyuarat, dapatkan ringkasan AI, transkrip, item tindakan dan cari semua panggilan menggunakan bahasa semula jadi."
+description_vi: "Truy vấn thông tin cuộc họp MeetGeek từ CLI - liệt kê cuộc họp, lấy tóm tắt AI, biên bản, mục hành động và tìm kiếm mọi cuộc gọi bằng ngôn ngữ tự nhiên."
 
 ---
 

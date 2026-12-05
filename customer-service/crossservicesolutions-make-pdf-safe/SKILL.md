@@ -1,6 +1,14 @@
 ---
 name: make-pdf-safe
 description: 将 PDF 上传到解决方案 API，轮询直至完成，然后返回扁平化 PDF 的下载 URL，从而将 PDF 扁平化为非交互式“安全”版本。
+description_en: >-
+  Upload the PDF to resolve Solution API, poll until completion, and then return the download of the flattened PDF URL, thus flattening the PDF into a non-interactive "safe" version.
+description_ar: >-
+  قم بتحميل ملف PDF لحل حل API، وقم بالاستقصاء حتى الانتهاء، ثم قم بإرجاع تنزيل ملف PDF المسطح URL، وبالتالي تسوية ملف PDF إلى إصدار "آمن" غير تفاعلي.
+description_ms: >-
+  Muat naik PDF ke API penyelesaian Penyelesaian, tinjau sehingga selesai, kemudian kembalikan URL muat turun PDF yang diratakan, sekali gus meratakan PDF kepada versi "selamat" bukan interaktif.
+description_vi: >-
+  Tải PDF lên API giải pháp Giải pháp, thăm dò cho đến khi hoàn tất, sau đó trả về URL tải xuống của PDF đã làm phẳng, qua đó làm phẳng PDF thành phiên bản "an toàn" không tương tác.
 license: MIT
 compatibility:
   agentskills: ">=0.1.0"

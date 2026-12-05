@@ -1,6 +1,10 @@
 ---
 name: agentkeys
 description: AI 代理的安全凭证代理。通过 AgentKey 进行 API 调用 — 真正的秘密永远不会离开保险库。
+description_en: "Secure credential proxy for AI agents. Make API calls through AgentKey — real secrets never leave the vault."
+description_ar: "وكيل بيانات اعتماد آمن لوكلاء الذكاء الاصطناعي. إجراء استدعاءات API عبر AgentKey — لا تغادر الأسرار الحقيقية الخزنة أبدًا."
+description_ms: "Proksi kelayakan selamat untuk Ejen AI. Buat panggilan API melalui AgentKey — rahsia sebenar tidak pernah meninggalkan peti besi."
+description_vi: "Đại lý thông tin xác thực an toàn của đại lý AI. Gọi API qua AgentKey — bí mật thực sự không bao giờ rời khỏi kho lưu trữ."
 metadata:
   openclaw:
     requires:

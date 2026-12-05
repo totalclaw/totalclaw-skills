@@ -1,6 +1,10 @@
 ---
 name: akshare-online-alpha
 description: Run Wyckoff master-style analysis from stock codes, holdings (symbol/cost/qty), cash, CSV data, and optional chart images. Use when users want online multi-source data fetching with source switching, strict Beijing-time trading-session checks, fixed system prompt analysis, single-stock analysis, holding rotation, holding add/reduce suggestions, or empty-position cash deployment suggestions.
+description_zh: "根据股票代码、持仓（代码/成本/数量）、现金、CSV 数据和可选图表图片，运行威科夫大师风格分析。适用于用户需要在线多源数据获取并支持数据源切换、严格的北京时间交易时段检查、固定系统提示分析、单只股票分析、持仓轮动、持仓加仓/减仓建议或空仓现金部署建议的场景。"
+description_ar: "أجرِ تحليلًا بأسلوب خبير Wyckoff من رموز الأسهم والحيازات (الرمز/التكلفة/الكمية) والنقد وبيانات CSV وصور المخططات الاختيارية. استخدمه عندما يريد المستخدمون جلب بيانات متعددة المصادر عبر الإنترنت مع تبديل المصدر وفحوص صارمة لجلسات التداول بتوقيت بكين وتحليل بنظام موجه ثابت وتحليل سهم واحد وتدوير الحيازات واقتراحات زيادة/تقليل الحيازات أو اقتراحات نشر النقد في المراكز الفارغة."
+description_ms: "Jalankan analisis gaya mahir Wyckoff daripada kod saham, pegangan (simbol/kos/kuantiti), tunai, data CSV dan imej carta pilihan. Gunakan apabila pengguna mahukan pengambilan data berbilang sumber dalam talian dengan penukaran sumber, semakan sesi dagangan waktu Beijing yang ketat, analisis prompt sistem tetap, analisis saham tunggal, pusingan pegangan, cadangan tambah/kurang pegangan atau cadangan penggunaan tunai untuk kedudukan kosong."
+description_vi: "Chạy phân tích theo phong cách bậc thầy Wyckoff từ mã cổ phiếu, danh mục nắm giữ (mã/giá vốn/số lượng), tiền mặt, dữ liệu CSV và hình ảnh biểu đồ tùy chọn. Dùng khi người dùng muốn lấy dữ liệu trực tuyến đa nguồn với chuyển đổi nguồn, kiểm tra phiên giao dịch theo giờ Bắc Kinh nghiêm ngặt, phân tích với system prompt cố định, phân tích một cổ phiếu, luân chuyển danh mục, gợi ý tăng/giảm nắm giữ hoặc gợi ý triển khai tiền mặt khi không có vị thế."
 ---
 
 # Akshare Online Alpha

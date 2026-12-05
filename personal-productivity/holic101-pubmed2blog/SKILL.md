@@ -1,6 +1,10 @@
 ---
 name: pubmed2blog
 description: 将 PubMed 论文转化为 SEO 优化的医疗保健博客文章
+description_en: "Convert PubMed articles into SEO-optimized healthcare blog posts"
+description_ar: "قم بتحويل مقالات PubMed إلى منشورات مدونة رعاية صحية مُحسّنة لتحسين محركات البحث"
+description_ms: "Tukar kertas PubMed kepada catatan blog penjagaan kesihatan yang dioptimumkan SEO"
+description_vi: "Chuyển đổi các bài báo PubMed thành bài viết blog chăm sóc sức khỏe được tối ưu hóa SEO"
 bins:
   - pubmed2blog
 install: npm install -g pubmed2blog

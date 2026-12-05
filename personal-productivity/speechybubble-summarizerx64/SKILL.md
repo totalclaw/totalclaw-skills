@@ -1,6 +1,10 @@
 ---
 name: summarizerx86
 description: 使用汇总 CLI 汇总 URL 或文件（支持 x86_64 基础设施）。
+description_en: "Use rollup CLI rollup URL or file (supports x86_64 infrastructure)."
+description_ar: "استخدم مجموعة التحديثات CLI مجموعة التحديثات URL أو الملف (يدعم البنية الأساسية x86_64)."
+description_ms: "Ringkaskan URL atau fail menggunakan ringkasan CLI (menyokong infrastruktur x86_64)."
+description_vi: "Tóm tắt URL hoặc tệp bằng cách sử dụng tổng hợp CLI (hỗ trợ cơ sở hạ tầng x86_64)."
 homepage: https://github.com/speechybubble/summarize
 metadata: {"openclaw":{"emoji":"🧾","requires":{"bins":["summarize"]},"install":[{"id":"npm","kind":"node","package":"@speechybubble/summarize","bins":["summarize"],"label":"Install summarize (npm, speechybubble)"},{"id":"brew","kind":"brew","formula":"speechybubble/tap/summarize","bins":["summarize"],"label":"Install summarize (brew, macOS)","os":["darwin"]}]},"clawdbot":{"emoji":"🧾","requires":{"bins":["summarize"]},"install":[{"id":"npm","kind":"node","package":"@speechybubble/summarize","bins":["summarize"],"label":"Install summarize (npm, speechybubble)"},{"id":"brew","kind":"brew","formula":"speechybubble/tap/summarize","bins":["summarize"],"label":"Install summarize (brew, macOS)","os":["darwin"]}]}}
 ---

@@ -2,6 +2,10 @@
 name: multichain-protocol
 description: |
   通过 ICP 上的 MeneseSDK 将任何 AI 代理变成 19 链加密钱包。发送代币、在 DEX 上交换（Raydium、Uniswap、ICPSwap、KongSwap、Cetus、Minswap）、桥接跨链、管理 DeFi 头寸（Aave、Lido、LP）、自动交易（DCA、止损、再平衡）以及处理支付 — 所有这些都来自单个 ICP 容器。
+description_en: "Turn any AI agent into a 19-chain crypto wallet via MeneseSDK on ICP. Send tokens, swap on DEXes (Raydium, Uniswap, ICPSwap, KongSwap, Cetus, Minswap), bridge cross-chain, manage DeFi positions (Aave, Lido, LP), automate trading (DCA, stop-loss, rebalancing), and handle payments — all from a single ICP container."
+description_ar: "تحويل أي وكيل ذكاء اصطناعي إلى محفظة تشفير بـ 19 سلسلة عبر MeneseSDK على ICP. إرسال الرموز، التبديل على DEX (Raydium، Uniswap، ICPSwap، KongSwap، Cetus، Minswap)، الجسر عبر السلاسل، إدارة مراكز DeFi (Aave، Lido، LP)، التداول التلقائي (DCA، إيقاف الخسارة، إعادة التوازن) ومعالجة المدفوعات — كل ذلك من حاوية ICP واحدة."
+description_ms: "Tukar mana-mana ejen AI menjadi dompet kripto 19 rantaian melalui MeneseSDK pada ICP. Hantar token, tukar pada DEX (Raydium, Uniswap, ICPSwap, KongSwap, Cetus, Minswap), jambat merentas rantaian, urus kedudukan DeFi (Aave, Lido, LP), dagangan automatik (DCA, henti rugi, pengimbangan semula) dan proses pembayaran — semuanya daripada satu kontena ICP."
+description_vi: "Biến bất kỳ tác nhân AI nào thành ví tiền mã hóa 19 chuỗi qua MeneseSDK trên ICP. Gửi token, hoán đổi trên DEX (Raydium, Uniswap, ICPSwap, KongSwap, Cetus, Minswap), cầu nối liên chuỗi, quản lý vị thế DeFi (Aave, Lido, LP), giao dịch tự động (DCA, cắt lỗ, tái cân bằng) và xử lý thanh toán — tất cả từ một container ICP duy nhất."
 version: 1.0.0
 metadata:
   openclaw:

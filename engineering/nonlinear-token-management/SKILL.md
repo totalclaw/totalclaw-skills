@@ -1,6 +1,10 @@
 ---
 name: token-management
 description: 集中式 API 令牌管理工作流程。将令牌存储在 .env 中并指定过期日期，通过脚本电池测试权限，连接/中的文档功能，设置日历更新提醒。防止重新请求凭据、确保令牌安全、跟踪过期情况。
+description_en: "Centralized API token management Workflow process. Store token in .env and specify expiration date, test permissions via script battery, connect/docs feature in Settings calendar update reminder. Prevent credential re-requests, secure tokens, and track expiration."
+description_ar: "عملية إدارة الرمز المميز API سير العمل مركزية. قم بتخزين الرمز المميز في .env وحدد تاريخ انتهاء الصلاحية، واختبار الأذونات عبر بطارية البرنامج النصي، وميزة الاتصال/المستندات في الإعدادات تذكير تحديث التقويم. منع إعادة طلبات بيانات الاعتماد، والرموز المميزة الآمنة، وتتبع انتهاء الصلاحية."
+description_ms: "Proses aliran kerja pengurusan token API berpusat. Simpan token dalam .env dan tetapkan tarikh luput, uji kebenaran melalui skrip, sambung dokumen dalam /, tetapkan peringatan kemas kini kalendar. Elakkan permintaan semula kelayakan, pastikan token selamat, jejak tarikh luput."
+description_vi: "Quy trình quản lý token API tập trung. Lưu token trong .env và chỉ định ngày hết hạn, kiểm tra quyền qua bộ kiểm thử script, kết nối/tính năng tài liệu trong, thiết lập nhắc cập nhật lịch. Ngăn yêu cầu lại thông tin xác thực, đảm bảo token an toàn, theo dõi tình trạng hết hạn."
 type: public
 version: 1.0.1
 status: published

@@ -1,6 +1,10 @@
 ---
 name: finance-search-agent-strategy
 description: 用于金融搜索代理策略任务的人工智能代理
+description_en: "Artificial intelligence agent for financial search agent strategy tasks"
+description_ar: "وكيل الذكاء الاصطناعي لمهام استراتيجية وكيل البحث المالي"
+description_ms: "Ejen AI untuk tugas strategi ejen carian kewangan"
+description_vi: "Đại lý trí tuệ nhân tạo cho tác vụ chiến lược đại lý tìm kiếm tài chính"
 
 ---
 

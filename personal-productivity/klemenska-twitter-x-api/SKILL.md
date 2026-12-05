@@ -2,6 +2,10 @@
 name: twitter
 description: |
   通过 API 进行 X/Twitter 消息管理。阅读推文、发布推文、回复、发送私信、搜索和查看分析。当用户想要与 X/Twitter 交互时使用：(1) 发布或安排推文，(2) 阅读时间线/提及/DM，(3) 回复推文，(4) 搜索推文/用户/主题标签，(5) 检查参与度分析。需要 Twitter API 凭证（API 密钥、API 秘密、访问令牌、访问秘密）或承载令牌。
+description_en: "X/Twitter message management via API. Read tweets, post tweets, reply, send DMs, search and view analytics. Use when users want to interact with X/Twitter: (1) post or schedule tweets, (2) read timeline/mentions/DMs, (3) reply to tweets, (4) search tweets/users/hashtags, (5) check engagement analytics. Requires Twitter API credentials (API key, API secret, access token, access secret) or a bearer token."
+description_ar: "إدارة رسائل X/Twitter عبر API. قراءة التغريدات، نشر التغريدات، الردود، إرسال الرسائل المباشرة، البحث وعرض التحليلات. استخدمها عندما يريد المستخدم التفاعل مع X/Twitter: (1) نشر أو جدولة تغريدات، (2) قراءة الخط الزمني/الإشارات/الرسائل المباشرة، (3) الرد على التغريدات، (4) البحث عن تغريدات/مستخدمين/وسوم، (5) فحص تحليلات التفاعل. تتطلب بيانات اعتماد Twitter API (مفتاح API، سر API، رمز الوصول، سر الوصول) أو رمز حامل."
+description_ms: "Pengurusan mesej X/Twitter melalui API. Baca tweet, siarkan tweet, balas, hantar DM, cari dan lihat analitik. Gunakan apabila pengguna ingin berinteraksi dengan X/Twitter: (1) siarkan atau jadualkan tweet, (2) baca garis masa/sebutan/DM, (3) balas tweet, (4) cari tweet/pengguna/hashtag, (5) semak analitik penglibatan. Memerlukan kelayakan API Twitter (kunci API, rahsia API, token akses, rahsia akses) atau token pembawa."
+description_vi: "Quản lý tin nhắn X/Twitter qua API. Đọc tweet, đăng tweet, trả lời, gửi tin nhắn trực tiếp, tìm kiếm và xem phân tích. Dùng khi người dùng muốn tương tác với X/Twitter: (1) đăng hoặc lên lịch tweet, (2) đọc dòng thời gian/nhắc đến/DM, (3) trả lời tweet, (4) tìm kiếm tweet/người dùng/hashtag, (5) kiểm tra phân tích tương tác. Cần thông tin xác thực Twitter API (khóa API, bí mật API, mã truy cập, bí mật truy cập) hoặc bearer token."
 
 ---
 

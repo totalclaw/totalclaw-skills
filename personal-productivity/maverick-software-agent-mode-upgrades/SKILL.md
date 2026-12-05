@@ -1,6 +1,10 @@
 ---
 name: agentic-loop-upgrade
 description: 增强的代理循环，具有规划、并行执行、置信门、语义错误恢复和可观察状态机。包括模式仪表板 UI，可轻松配置。
+description_en: "Enhanced agent loops with planning, parallel execution, belief gates, semantic error recovery, and observable state machines. Includes modal dashboard UI for easy configuration."
+description_ar: "حلقات الوكيل المحسنة مع التخطيط والتنفيذ المتوازي وبوابات الاعتقاد واستعادة الأخطاء الدلالية وأجهزة الحالة التي يمكن ملاحظتها. يتضمن واجهة مستخدم لوحة القيادة المشروطة لسهولة التكوين."
+description_ms: "Gelung ejen dipertingkat dengan perancangan, pelaksanaan selari, gerbang keyakinan, pemulihan ralat semantik dan mesin keadaan boleh cerap. Termasuk UI papan pemuka mod untuk konfigurasi mudah."
+description_vi: "Vòng lặp tác nhân nâng cao với lập kế hoạch, thực thi song song, cổng tin cậy, phục hồi lỗi ngữ nghĩa và máy trạng thái quan sát được. Bao gồm giao diện bảng điều khiển chế độ, dễ dàng cấu hình."
 
 ---
 

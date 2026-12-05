@@ -3,6 +3,10 @@ name: google-tasks
 version: 1.0.0
 description: |
   使用 Google 任务 API 获取、显示、创建和删除 Google 任务。当用户要求检查、查看、列出、获取、添加、创建、移除或删除其 Google 任务、待办事项列表或任务项时使用。使用带有curl 和jq 的bash 脚本自动处理OAuth 身份验证。
+description_en: "Use Google Tasks API to fetch, display, create, and delete Google Tasks. Use when users ask to check, view, list, get, add, create, remove, or delete their Google Tasks, to-do lists, or task items. Automate OAuth authentication with bash scripts using curl and jq."
+description_ar: "استخدم مهام Google API للحصول على مهام Google وعرضها وإنشائها وحذفها. يُستخدم عندما يطلب المستخدم التحقق من مهام Google أو قوائم المهام أو عناصر المهام الخاصة به أو عرضها أو سردها أو الحصول عليها أو إضافتها أو إنشائها أو إزالتها أو حذفها. استخدم نص bash مع curl وjq للتعامل تلقائيًا مع مصادقة OAuth."
+description_ms: "Dapatkan, paparkan, cipta dan padam Google Tugasan menggunakan API Google Tugasan. Gunakan apabila pengguna meminta untuk menyemak, melihat, menyenaraikan, mendapatkan, menambah, mencipta, membuang atau memadam Google Tugasan, senarai tugasan atau item tugasan mereka. Gunakan skrip bash dengan curl dan jq untuk mengendalikan OAuth pengesahan identiti secara automatik."
+description_vi: "Lấy, hiển thị, tạo và xóa Google Tasks bằng API Google Tasks. Sử dụng khi người dùng yêu cầu kiểm tra, xem, liệt kê, lấy, thêm, tạo, gỡ bỏ hoặc xóa Google Tasks, danh sách việc cần làm hoặc mục công việc của họ. Tự động xử lý xác thực OAuth bằng script bash với curl và jq."
 author: OpenClaw Community
 keywords: [google-tasks, tasks, todo, productivity, bash, oauth]
 license: MIT

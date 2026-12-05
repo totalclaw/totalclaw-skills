@@ -2,6 +2,10 @@
 name: zillow-airbnb-matcher
 version: 3.1.0
 description: 查找已经产生 Airbnb 收入的待售房产。使用地理匹配将 Zillow 列表与活跃的 Airbnb 租赁进行交叉引用，并计算投资指标。
+description_en: "Find properties for sale that already generate Airbnb income. Cross-references Zillow listings with active Airbnb rentals using geographic matching and calculates investment metrics."
+description_ar: "العثور على عقارات معروضة للبيع تُدرّ بالفعل إيرادات Airbnb. يستخدم المطابقة الجغرافية لمقاطعة قوائم Zillow مع إيجارات Airbnb النشطة وحساب مؤشرات الاستثمار."
+description_ms: "Cari hartanah untuk dijual yang sudah menjana pendapatan Airbnb. Gunakan padanan geografi untuk merujuk silang senarai Zillow dengan sewaan Airbnb aktif, dan kira metrik pelaburan."
+description_vi: "Tìm bất động sản đang rao bán đã tạo thu nhập từ Airbnb. Sử dụng khớp địa lý để đối chiếu danh sách Zillow với cho thuê Airbnb đang hoạt động và tính toán các chỉ số đầu tư."
 author: em8.io
 metadata:
   openclaw:

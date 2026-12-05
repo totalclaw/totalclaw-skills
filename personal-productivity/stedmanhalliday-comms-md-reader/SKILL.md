@@ -2,6 +2,10 @@
 name: comms-md-reader
 description: |
   在联系某人之前，请阅读并适应他们的 COMMS.md。在以下情况下使用：(1) 起草消息、电子邮件或与拥有 COMMS.md 的人联系，(2) 安排或建议与拥有 COMMS.md 的人进行通话，(3) 用户要求您检查某人的通信首选项，(4) 您需要校准向特定人员发送消息的语气、频道或时间。
+description_en: "Before contacting someone, read and adapt to their COMMS.md. Use when: (1) drafting a message, email, or outreach to someone who has a COMMS.md, (2) scheduling or proposing a call with someone who has a COMMS.md, (3) the user asks you to check someone's communication preferences, (4) you need to calibrate the tone, channel, or timing of a message to a specific person."
+description_ar: "قبل التواصل مع شخص ما، اقرأ COMMS.md الخاص به وتكيّف معه. استخدمه في الحالات التالية: (1) صياغة رسالة أو بريد إلكتروني أو تواصل مع شخص لديه COMMS.md، (2) جدولة أو اقتراح مكالمة مع شخص لديه COMMS.md، (3) يطلب منك المستخدم التحقق من تفضيلات التواصل لشخص ما، (4) تحتاج إلى معايرة نبرة الرسالة أو قناتها أو توقيتها لشخص معين."
+description_ms: "Sebelum menghubungi seseorang, baca dan sesuaikan dengan COMMS.md mereka. Gunakan apabila: (1) merangka mesej, e-mel atau menghubungi seseorang yang mempunyai COMMS.md, (2) menjadualkan atau mencadangkan panggilan dengan seseorang yang mempunyai COMMS.md, (3) pengguna meminta anda menyemak keutamaan komunikasi seseorang, (4) anda perlu menentukur nada, saluran atau masa untuk menghantar mesej kepada orang tertentu."
+description_vi: "Trước khi liên hệ với ai đó, hãy đọc và tuân theo COMMS.md của họ. Sử dụng khi: (1) soạn tin nhắn, email hoặc liên hệ với người có COMMS.md, (2) sắp xếp hoặc đề xuất cuộc gọi với người có COMMS.md, (3) người dùng yêu cầu bạn kiểm tra tùy chọn liên lạc của ai đó, (4) bạn cần điều chỉnh giọng điệu, kênh hoặc thời gian gửi tin nhắn cho một người cụ thể."
 metadata:
   openclaw:
     version: "1.0.0"

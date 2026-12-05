@@ -2,6 +2,10 @@
 name: lead-generation
 description: |
   潜在客户开发——在 Twitter、Instagram 和 Reddit 的实时对话中寻找有意向的买家。自动研究您的产品，生成有针对性的搜索查询，并发现积极寻找您提供的解决方案的人们。社交销售和勘探由 Xpoz MCP 的 1.5B+ 索引帖子提供支持。
+description_en: "Lead generation — find intent-rich buyers in live conversations on Twitter, Instagram, and Reddit. Automatically researches your product, generates targeted search queries, and discovers people actively seeking the solutions you offer. Social selling and prospecting powered by Xpoz MCP's 1.5B+ indexed posts."
+description_ar: "توليد العملاء المحتملين — العثور على مشترين مهتمين في المحادثات الحية على Twitter وInstagram وReddit. يبحث تلقائياً في منتجك، ويولّد استعلامات بحث مستهدفة، ويكتشف من يبحثون بنشاط عن الحل الذي تقدّمه. البيع الاجتماعي والتنقيب مدعومان بـ Xpoz MCP مع أكثر من 1.5 مليار منشور مفهرس."
+description_ms: "Pembangunan prospek — cari pembeli berminat dalam Sembang masa nyata di Twitter, Instagram dan Reddit. Kaji produk anda secara automatik, jana pertanyaan carian bersasar, dan temui orang yang giat mencari penyelesaian Penyelesaian yang anda tawarkan. Jualan sosial dan prospek dikuasakan oleh 1.5B+ catatan terindeks Xpoz MCP."
+description_vi: "Phát triển khách hàng tiềm năng — tìm người mua có ý định trong Trò chuyện thời gian thực trên Twitter, Instagram và Reddit. Tự động nghiên cứu sản phẩm của bạn, tạo truy vấn tìm kiếm có mục tiêu và khám phá những người đang tích cực tìm kiếm giải pháp Giải pháp mà bạn cung cấp. Bán hàng qua mạng xã hội và khai thác khách hàng được hỗ trợ bởi chỉ mục hơn 1,5 tỷ bài đăng của Xpoz MCP."
 homepage: https://xpoz.ai
 metadata:
   {

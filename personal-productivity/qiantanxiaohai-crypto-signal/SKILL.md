@@ -1,6 +1,10 @@
 ---
 name: crypto-signal
 description: 来自 50 多个 Telegram 群组的人工智能驱动的加密情报。获取热门话题、阿尔法信号、鲸鱼警报和市场情绪——全部通过 API 实现。提供免费套餐。
+description_en: "AI-powered crypto intelligence from over 50 Telegram groups. Get trending topics, alpha signals, whale alerts and market sentiment - all with API. Free tier available."
+description_ar: "استخبارات التشفير المدعومة بالذكاء الاصطناعي من أكثر من 50 مجموعة Telegram. احصل على الموضوعات الشائعة وإشارات ألفا وتنبيهات الحيتان ومعنويات السوق - كل ذلك باستخدام API. الطبقة المجانية متاحة."
+description_ms: "Perisikan kripto dikuasakan AI daripada lebih 50 kumpulan Telegram. Dapatkan topik trending, isyarat alfa, amaran paus dan sentimen pasaran — semuanya melalui API. Pelan percuma tersedia."
+description_vi: "Thông tin tình báo tiền mã hóa được hỗ trợ bởi AI từ hơn 50 nhóm Telegram. Nhận chủ đề nóng, tín hiệu alpha, cảnh báo cá voi và tâm lý thị trường — tất cả qua API. Có gói miễn phí."
 
 ---
 

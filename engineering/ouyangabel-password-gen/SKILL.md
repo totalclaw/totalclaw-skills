@@ -1,6 +1,10 @@
 ---
 name: password-gen
 description: 具有多个字符集和强度分析的安全密码生成器。在以下情况下使用：(1) 生成强密码，(2) 创建易于记忆的密码短语，(3) 分析密码强度，或 (4) 任何与密码相关的安全需求。支持随机密码、密码短语和详细的强度分析。
+description_en: "Secure password generator with multiple character sets and strength analysis. Use when: (1) generating strong passwords, (2) creating passphrases that are easy to Memory, (3) analyzing password strength, or (4) for any password-related security needs. Supports randomized passwords, passphrases and detailed strength analysis."
+description_ar: "مولد كلمة مرور آمن مع مجموعات أحرف متعددة وتحليل القوة. يُستخدم عندما: (1) إنشاء كلمات مرور قوية، (2) إنشاء عبارات مرور يسهل على الذاكرة، (3) تحليل قوة كلمة المرور، أو (4) لأي احتياجات أمنية متعلقة بكلمة المرور. يدعم كلمات المرور العشوائية وعبارات المرور وتحليل القوة التفصيلي."
+description_ms: "Penjana kata laluan selamat dengan berbilang set aksara dan analisis kekuatan. Gunakan apabila: (1) menjana kata laluan kukuh, (2) mencipta frasa laluan yang mudah Memori, (3) menganalisis kekuatan kata laluan, atau (4) sebarang keperluan keselamatan berkaitan kata laluan. Menyokong kata laluan rawak, frasa laluan dan analisis kekuatan terperinci."
+description_vi: "Trình tạo mật khẩu an toàn với nhiều bộ ký tự và phân tích độ mạnh. Dùng khi: (1) tạo mật khẩu mạnh, (2) tạo cụm mật khẩu dễ Bộ nhớ, (3) phân tích độ mạnh mật khẩu, hoặc (4) bất kỳ nhu cầu bảo mật liên quan đến mật khẩu. Hỗ trợ mật khẩu ngẫu nhiên, cụm mật khẩu và phân tích độ mạnh chi tiết."
 
 ---
 

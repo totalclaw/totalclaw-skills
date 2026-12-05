@@ -1,6 +1,10 @@
 ---
 name: lead-researcher
 description: B2B 销售的自动化潜在客户研究和丰富。查找符合您条件的公司，丰富联系数据，并生成个性化的外展消息。
+description_en: "Automated lead research and enrichment for B2B sales. Find companies that match your criteria, enrich contact data, and generate personalized outreach messages."
+description_ar: "البحث الآلي والإثراء لمبيعات B2B. ابحث عن الشركات التي تتوافق مع معاييرك، وقم بإثراء بيانات الاتصال، وإنشاء رسائل توعية مخصصة."
+description_ms: "Penyelidikan dan pengayaan prospek automatik untuk jualan B2B. Cari syarikat yang memenuhi kriteria anda, perkayakan data hubungan dan jana mesej jangkauan yang diperibadikan."
+description_vi: "Tự động nghiên cứu và làm phong phú khách hàng tiềm năng cho bán hàng B2B. Tìm công ty phù hợp với tiêu chí của bạn, làm phong phú dữ liệu liên hệ và tạo tin nhắn tiếp cận được cá nhân hóa."
 version: 1.0.0
 author: jarvis
 tags: [leads, sales, b2b, research, automation]

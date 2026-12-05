@@ -1,6 +1,10 @@
 ---
 name: aioz-stream-video-upload
 description: 快速上传视频到AIOZ Stream API。使用默认或自定义编码配置创建视频对象，上传文件，完成上传，然后将视频链接返回给用户。
+description_en: "Quickly upload videos to AIOZ Stream API. Create a video object using default or custom encoding configurations, upload the file, complete the upload, and return the video link to the user."
+description_ar: "قم بتحميل مقاطع الفيديو بسرعة إلى AIOZ Stream API. أنشئ كائن فيديو باستخدام تكوينات الترميز الافتراضية أو المخصصة، ثم قم بتحميل الملف، وأكمل التحميل، وأعد رابط الفيديو إلى المستخدم."
+description_ms: "Muat naik video dengan pantas ke AIOZ Stream API. Cipta objek video dengan konfigurasi pengekodan lalai atau tersuai, muat naik fail, selesaikan muat naik, kemudian kembalikan pautan video kepada pengguna."
+description_vi: "Tải video nhanh lên AIOZ Stream API. Tạo đối tượng video với cấu hình mã hóa mặc định hoặc tùy chỉnh, tải tệp lên, hoàn tất tải lên, sau đó trả liên kết video cho người dùng."
 metadata:
   openclaw:
     emoji: "🎬"

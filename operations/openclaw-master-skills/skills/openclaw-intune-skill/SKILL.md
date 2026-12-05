@@ -1,6 +1,10 @@
 ---
 name: Intune Graph API – Complete Management
 description: "A comprehensive skill enabling OpenClaw agents to fully manage Microsoft Intune via the Graph API. Covers devices, apps, policies, compliance, users, groups, reporting, Autopilot, scripts, and remote actions."
+description_zh: "一个全面的技能，使 TotalClaw 代理能够通过 Graph API 完全管理 Microsoft Intune。涵盖设备、应用、策略、合规性、用户、组、报告、Autopilot、脚本和远程操作。"
+description_ar: "مهارة شاملة تُمكّن وكلاء TotalClaw من إدارة Microsoft Intune بالكامل عبر Graph API. تغطي الأجهزة والتطبيقات والسياسات والامتثال والمستخدمين والمجموعات والتقارير وAutopilot والسكربتات والإجراءات عن بُعد."
+description_ms: "Kemahiran menyeluruh yang membolehkan ejen TotalClaw mengurus Microsoft Intune sepenuhnya melalui Graph API. Merangkumi peranti, aplikasi, dasar, pematuhan, pengguna, kumpulan, pelaporan, Autopilot, skrip dan tindakan jauh."
+description_vi: "Một kỹ năng toàn diện cho phép các tác nhân TotalClaw quản lý đầy đủ Microsoft Intune qua Graph API. Bao gồm thiết bị, ứng dụng, chính sách, tuân thủ, người dùng, nhóm, báo cáo, Autopilot, script và các thao tác từ xa."
 version: "1.0.1"
 author: "Mattia Cirillo"
 homepage: "https://kaffeeundcode.com"

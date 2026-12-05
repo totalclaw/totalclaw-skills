@@ -1,6 +1,10 @@
 ---
 name: agent-evaluation
 description: "对 LLM 代理进行测试和基准测试，包括行为测试、能力评估、可靠性指标和生产监控，即使是顶级代理在实际基准上的成绩也低于 50% 使用场合：代理测试、代理评估、基准代理、代理可靠性、测试代理。"
+description_en: "Testing and benchmarking of LLM agents, including behavioral testing, capability assessment, reliability metrics, and production monitoring, even top agents score below 50% on real benchmarks Use cases: Agent testing, agent evaluation, benchmark agents, agent reliability, test agents."
+description_ar: "اختبار وقياس وكلاء LLM، بما في ذلك الاختبار السلوكي، وتقييم القدرات، ومقاييس الموثوقية، ومراقبة الإنتاج، حتى أفضل الوكلاء يسجلون أقل من 50٪ في المعايير الحقيقية. حالات الاستخدام: اختبار الوكيل، تقييم الوكيل، وكلاء القياس، موثوقية الوكيل، وكلاء الاختبار."
+description_ms: "Uji dan penanda aras ejen LLM, termasuk ujian tingkah laku, penilaian keupayaan, metrik kebolehpercayaan dan pemantauan pengeluaran; malah ejen terbaik mendapat skor di bawah 50% pada penanda aras sebenar. Kegunaan: ujian ejen, penilaian ejen, penanda aras ejen, kebolehpercayaan ejen, ujian ejen."
+description_vi: "Kiểm thử và đánh giá chuẩn cho LLM agent, bao gồm kiểm thử hành vi, đánh giá năng lực, chỉ số độ tin cậy và giám sát sản xuất; ngay cả các agent hàng đầu cũng đạt dưới 50% trên benchmark thực tế. Các trường hợp sử dụng: kiểm thử agent, đánh giá agent, benchmark agent, độ tin cậy agent, kiểm thử agent."
 source: vibeship-spawner-skills (Apache 2.0)
 ---
 

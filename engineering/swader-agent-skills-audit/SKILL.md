@@ -2,6 +2,10 @@
 name: audit-code
 description: |
   由决胜局领导领导进行两遍、多学科代码审计，将安全性、性能、用户体验、DX 和边缘案例分析结合到一份包含具体修复的优先报告中。当用户要求审核代码、执行深入审查、对代码库进行压力测试或跨后端、前端、API、基础脚本和产品流制定风险排名补救计划时使用。
+description_en: "Conducts a two-pass, multidisciplinary code audit led by a tiebreaker lead, combining security, performance, UX, DX, and edge-case analysis into one prioritized report with concrete fixes. Use when the user asks to audit code, perform a deep review, stress-test a codebase, or produce a risk-ranked remediation plan across backend, frontend, API, infrastructure scripts, and product flows."
+description_ar: "إجراء تدقيق برمجي متعدد التخصصات على مرحلتين بقيادة قائد حاسم، يدمج الأمان والأداء وتجربة المستخدم وتجربة المطوّر وتحليل الحالات الحدّية في تقرير أولويات واحد يتضمن إصلاحات محددة. يُستخدم عندما يطلب المستخدم تدقيق الشيفرة أو إجراء مراجعة معمّقة أو اختبار تحمّل لقاعدة الشيفرة أو وضع خطة معالجة مرتّبة حسب المخاطر عبر الواجهة الخلفية والأمامية و API والسكربتات الأساسية وتدفقات المنتج."
+description_ms: "Diketuai oleh pemimpin pusingan penentu, jalankan audit kod dua pusingan merentas disiplin, gabungkan keselamatan, prestasi, pengalaman pengguna, DX dan analisis kes tepi ke dalam satu laporan keutamaan yang mengandungi pembaikan konkrit. Gunakan apabila pengguna meminta semakan kod, menjalankan semakan mendalam, menguji tekanan pangkalan kod, atau merangka pelan pemulihan berperingkat risiko merentas backend, frontend, API, skrip asas dan aliran produk."
+description_vi: "Kiểm toán mã hai vòng, đa chuyên ngành do lãnh đạo đội phân xử dẫn dắt, kết hợp bảo mật, hiệu năng, trải nghiệm người dùng, DX và phân tích các trường hợp biên vào một báo cáo ưu tiên kèm bản sửa cụ thể. Dùng khi người dùng yêu cầu rà soát mã, thực hiện đánh giá chuyên sâu, kiểm thử áp lực mã nguồn hoặc lập kế hoạch khắc phục xếp hạng rủi ro trên backend, frontend, API, script nền tảng và luồng sản phẩm."
 
 ---
 

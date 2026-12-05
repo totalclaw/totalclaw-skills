@@ -1,6 +1,10 @@
 ---
 name: web-navigator
 description: "[TODO：关于该技能的作用以及何时使用它的完整且信息丰富的解释。包括何时使用此技能 - 特定场景、文件类型或触发该技能的任务。 ]"
+description_en: "[TODO: A complete and informative explanation of what this Skill does and when to use it. Include when this Skill is used - a specific scenario, file type, or task that triggered this Skill. ]"
+description_ar: "[المهام: شرح كامل ومفيد لما يفعله مهارة ومتى يتم استخدامه. قم بالتضمين عند استخدام مهارة - سيناريو أو نوع ملف أو مهمة محددة أدت إلى تشغيل مهارة. ]"
+description_ms: "[TODO: Penjelasan lengkap dan bermaklumat tentang fungsi Kemahiran ini dan bila untuk menggunakannya. Sertakan bila untuk menggunakan Kemahiran ini - senario tertentu, jenis fail atau tugas yang mencetuskan Kemahiran ini. ]"
+description_vi: "[TODO: Giải thích đầy đủ và chi tiết về vai trò của Kỹ năng này và khi nào nên sử dụng nó. Bao gồm khi nào dùng Kỹ năng này - các tình huống cụ thể, loại tệp hoặc tác vụ kích hoạt Kỹ năng này. ]"
 
 ---
 

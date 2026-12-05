@@ -1,6 +1,10 @@
 ---
 name: social-media-scheduler
 description: 为任何主题生成一整周的社交媒体内容。为 Twitter/X、LinkedIn 和 Instagram 输出平台优化的帖子，并带有主题标签和发布时间。
+description_en: "Generate a full week of social media content on any topic. Posts optimized for Twitter/X, LinkedIn and Instagram output platforms with hashtags and publishing time."
+description_ar: "أنشئ أسبوعًا كاملاً من محتوى الوسائط الاجتماعية حول أي موضوع. منشورات محسنة لمنصات الإخراج Twitter/X وLinkedIn وInstagram مع علامات التصنيف ووقت النشر."
+description_ms: "Hasilkan kandungan media sosial untuk seminggu penuh bagi mana-mana topik. Keluarkan siaran yang dioptimumkan untuk platform Twitter/X, LinkedIn dan Instagram, lengkap dengan hashtag dan masa terbit."
+description_vi: "Tạo nội dung mạng xã hội cho cả tuần về bất kỳ chủ đề nào. Xuất bài đăng tối ưu theo nền tảng cho Twitter/X, LinkedIn và Instagram, kèm hashtag và thời gian đăng."
 triggers:
   - generate social media posts
   - create content calendar

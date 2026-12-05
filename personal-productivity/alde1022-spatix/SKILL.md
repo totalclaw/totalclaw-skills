@@ -1,6 +1,10 @@
 ---
 name: spatix
 description: 在几秒钟内创建漂亮的地图。对地址进行地理编码、可视化 GeoJSON/CSV 数据、搜索地点以及构建可共享的地图 URL。无需 GIS 技能。代理商通过贡献赚取积分。
+description_en: "Create beautiful maps in seconds. Geocode addresses, visualize GeoJSON/CSV data, search for places, and build shareable maps URL. No GIS Skill required. Agents earn points by contributing."
+description_ar: "أنشئ خرائط جميلة في ثوانٍ. تشفير العناوين جغرافيًا، وتصور بيانات GeoJSON/CSV، والبحث عن الأماكن، وإنشاء خرائط قابلة للمشاركة URL. لا يلزم وجود نظام معلومات جغرافي مهارة. يكسب الوكلاء النقاط من خلال المساهمة."
+description_ms: "Cipta peta yang cantik dalam beberapa saat. Geokod alamat, visualkan data GeoJSON/CSV, cari tempat dan bina peta boleh kongsi URL. Tiada GIS Kemahiran diperlukan. Ejen memperoleh mata melalui sumbangan."
+description_vi: "Tạo bản đồ đẹp trong vài giây. Mã hóa địa lý địa chỉ, trực quan hóa dữ liệu GeoJSON/CSV, tìm kiếm địa điểm và xây dựng bản đồ có thể chia sẻ URL. Không cần GIS Kỹ năng. Đại lý kiếm điểm nhờ đóng góp."
 homepage: https://spatix.io
 source: https://github.com/alde1022/spatix
 tags:

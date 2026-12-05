@@ -3,6 +3,14 @@ name: content-gap-analysis
 version: "4.0.0"
 description: |
   通过识别竞争对手涵盖而您未涵盖的主题和关键字来寻找内容机会。当用户询问“查找内容差距”、“我错过了什么”、“要涵盖的主题”、“内容机会”、“我错过了哪些主题”、“我的内容盲点在哪里”、“未开发的主题”或“内容策略差距”时使用。有关更广泛的竞争情报，请参阅竞争对手分析。对于一般关键字发现，请参阅关键字研究。
+description_en: >-
+  Find content opportunities by identifying topics and keywords competitors cover that you don't. Use when the user asks "find content gaps", "what am I missing", "topics to cover", "content opportunities", "what topics am I missing", "where are my content blind spots", "untapped topics", or "content strategy gaps". For broader competitive intelligence, see competitor analysis. For general keyword discovery, see keyword research.
+description_ar: >-
+  العثور على فرص المحتوى عبر تحديد الموضوعات والكلمات المفتاحية التي يغطيها المنافسون ولا تغطيها أنت. يُستخدم عندما يسأل المستخدم عن "العثور على فجوات المحتوى"، "ما الذي فاتني"، "الموضوعات التي يجب تغطيتها"، "فرص المحتوى"، "ما الموضوعات التي فاتتني"، "أين نقاط العمى في محتواي"، "الموضوعات غير المستغلة"، أو "فجوات استراتيجية المحتوى". للاطلاع على استخبارات تنافسية أوسع، راجع تحليل المنافسين. لاكتشاف الكلمات المفتاحية العام، راجع بحث الكلمات المفتاحية.
+description_ms: >-
+  Cari peluang kandungan dengan mengenal pasti topik dan kata kunci yang diliputi pesaing tetapi tidak diliputi oleh anda. Gunakan apabila pengguna bertanya "cari jurang kandungan", "apa yang saya terlepas", "topik untuk diliputi", "peluang kandungan", "topik yang saya terlepas", "di mana titik buta kandungan saya", "topik yang belum diterokai" atau "jurang strategi kandungan". Untuk risikan persaingan yang lebih luas, rujuk analisis pesaing. Untuk penemuan kata kunci umum, rujuk penyelidikan kata kunci.
+description_vi: >-
+  Tìm cơ hội nội dung bằng cách xác định các chủ đề và từ khóa mà đối thủ đã đề cập còn bạn thì chưa. Dùng khi người dùng hỏi "tìm khoảng trống nội dung", "tôi đã bỏ lỡ điều gì", "chủ đề cần đề cập", "cơ hội nội dung", "tôi đã bỏ lỡ những chủ đề nào", "điểm mù nội dung của tôi ở đâu", "chủ đề chưa khai thác" hoặc "khoảng trống chiến lược nội dung". Để có thông tin tình báo cạnh tranh rộng hơn, hãy xem phân tích đối thủ. Để khám phá từ khóa chung, hãy xem nghiên cứu từ khóa.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 homepage: "https://github.com/aaron-he-zhu/seo-geo-claude-skills"

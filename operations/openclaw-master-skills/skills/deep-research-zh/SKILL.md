@@ -1,6 +1,10 @@
 ---
 name: deep-research-zh
 description: 中文深度调研工具。基于 academic-deep-research fork，针对中文场景优化：自动生成中文 PDF（内嵌样式、容错降级）、Tavily 搜索集成、飞书自动交付。适用于竞品分析、行业调研、政策研究等需要严格方法论的场景。使用 native OpenClaw 工具（web_search, web_fetch, sessions_spawn）进行多源调研。
+description_en: "Chinese in-depth research tool. Based on the academic-deep-research fork, optimized for Chinese scenarios: automatic generation of Chinese PDF (embedded styles, fault tolerance and degradation), Tavily search integration, and automatic delivery by Feishu. It is suitable for scenarios that require strict methodology such as competitive product analysis, industry research, and policy research. Use native OpenClaw tools (web_search, web_fetch, sessions_spawn) for multi-source research."
+description_ar: "أداة بحث صينية متعمقة. استنادًا إلى شوكة البحث الأكاديمي العميق، المُحسّنة للسيناريوهات الصينية: الإنشاء التلقائي لملفات PDF الصينية (الأنماط المضمنة، والتسامح مع الأخطاء والتدهور)، وتكامل بحث Tavily، والتسليم التلقائي بواسطة Feishu. وهي مناسبة للسيناريوهات التي تتطلب منهجية صارمة مثل تحليل المنتجات التنافسية وأبحاث الصناعة وأبحاث السياسات. استخدم أدوات OpenClaw الأصلية (web_search، web_fetch، session_spawn) للبحث متعدد المصادر."
+description_ms: "Alat penyelidikan mendalam Cina. Berdasarkan fork academic-deep-research, dioptimumkan untuk senario Cina: penjanaan automatik PDF Cina (gaya terbenam, degradasi toleran ralat), integrasi carian Tavily, penghantaran automatik Feishu. Sesuai untuk analisis pesaing, penyelidikan industri, kajian dasar dan senario yang memerlukan metodologi ketat. Gunakan alat OpenClaw asli (web_search, web_fetch, sessions_spawn) untuk penyelidikan pelbagai sumber."
+description_vi: "Công cụ nghiên cứu chuyên sâu tiếng Trung. Dựa trên academic-deep-research fork, tối ưu cho bối cảnh tiếng Trung: tự động tạo PDF tiếng Trung (nhúng kiểu, giảm cấp khi lỗi), tích hợp tìm kiếm Tavily, tự động giao qua Feishu. Phù hợp phân tích đối thủ, nghiên cứu ngành, nghiên cứu chính sách và các tình huống cần phương pháp luận chặt chẽ. Dùng công cụ OpenClaw gốc (web_search, web_fetch, sessions_spawn) để nghiên cứu đa nguồn."
 metadata:
   openclaw:
     emoji: 🔬

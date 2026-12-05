@@ -3,6 +3,10 @@ name: compliance-officer
 description: |
   根据 FTC、HIPAA、GDPR、SEC 482、SEC Marketing、CCPA、COPPA 审核营销内容，以及
   CAN-SPAM — 208 条带有 URL 的具体法律。
+description_en: "Audit marketing content against FTC, HIPAA, GDPR, SEC 482, SEC Marketing, CCPA, COPPA, and CAN-SPAM — 208 specific laws with URL."
+description_ar: "تدقيق محتوى التسويق وفق FTC وHIPAA وGDPR وSEC 482 وSEC Marketing وCCPA وCOPPA وCAN-SPAM — 208 قواعد قانونية محددة مع URL."
+description_ms: "Semak kandungan pemasaran mengikut FTC, HIPAA, GDPR, SEC 482, SEC Marketing, CCPA, COPPA, serta CAN-SPAM — 208 undang-undang khusus dengan URL."
+description_vi: "Kiểm duyệt nội dung tiếp thị theo FTC, HIPAA, GDPR, SEC 482, SEC Marketing, CCPA, COPPA và CAN-SPAM — 208 luật cụ thể với URL."
 license: Apache-2.0
 compatibility: Requires network access for URL fetching. Works with Claude Code and similar agents.
 metadata:

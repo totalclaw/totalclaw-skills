@@ -1,6 +1,10 @@
 ---
 name: immortal-brain
 description: 适用于 OpenClaw 的主动式自主 AI 代理 v5.0。包含研究、分析、规划和执行的自动化工作流程。具有 6 分钟超时的反馈循环、任务之间的联系和持续学习。频率 2 分钟，报告百分比。
+description_en: "Proactive Autonomous AI Agent v5.0 for OpenClaw. An automated Workflow process involving research, analysis, planning, and execution. Feedback loops with 6-minute timeouts, connections between tasks, and continuous learning. Frequency 2 minutes, report percentage."
+description_ar: "وكيل الذكاء الاصطناعي الاستباقي المستقل v5.0 لـ OpenClaw. عملية سير العمل آلية تتضمن البحث والتحليل والتخطيط والتنفيذ. حلقات ردود الفعل مع مهلات مدتها 6 دقائق، واتصالات بين المهام، والتعلم المستمر. التكرار 2 دقيقة، نسبة التقرير."
+description_ms: "Ejen AI autonomi proaktif v5.0 untuk OpenClaw. Termasuk aliran kerja automasi penyelidikan, analisis, perancangan dan pelaksanaan. Gelung maklum balas dengan had masa 6 minit, hubungan antara tugasan dan pembelajaran berterusan. Kekerapan 2 minit, laporan peratusan."
+description_vi: "Tác nhân AI tự chủ chủ động v5.0 cho OpenClaw. Bao gồm quy trình tự động hóa nghiên cứu, phân tích, lập kế hoạch và thực thi. Vòng phản hồi với thời gian chờ 6 phút, liên kết giữa các tác vụ và học liên tục. Tần suất 2 phút, báo cáo phần trăm."
 
 ---
 

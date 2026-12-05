@@ -1,6 +1,10 @@
 ---
 name: duckduckgo-search
 description: Performs web searches using DuckDuckGo to retrieve real-time information from the internet. Use when the user needs to search for current events, documentation, tutorials, or any information that requires web search capabilities.
+description_zh: "使用 DuckDuckGo 执行网络搜索，从互联网获取实时信息。当用户需要搜索时事、文档、教程或任何需要网络搜索能力的信息时使用。"
+description_ar: "إجراء عمليات بحث على الويب باستخدام DuckDuckGo لاسترداد معلومات في الوقت الفعلي من الإنترنت. يُستخدم عندما يحتاج المستخدم إلى البحث عن الأحداث الجارية أو الوثائق أو الدروس أو أي معلومات تتطلب قدرات البحث على الويب."
+description_ms: "Melakukan carian web menggunakan DuckDuckGo untuk mendapatkan maklumat masa nyata daripada internet. Gunakan apabila pengguna perlu mencari peristiwa semasa, dokumentasi, tutorial atau sebarang maklumat yang memerlukan keupayaan carian web."
+description_vi: "Thực hiện tìm kiếm web bằng DuckDuckGo để lấy thông tin thời gian thực từ internet. Dùng khi người dùng cần tìm sự kiện hiện tại, tài liệu, hướng dẫn hoặc bất kỳ thông tin nào cần khả năng tìm kiếm web."
 allowed-tools: Bash(duckduckgo-search:*), Bash(python:*), Bash(pip:*), Bash(uv:*)
 ---
 

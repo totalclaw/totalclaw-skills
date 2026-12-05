@@ -4,6 +4,10 @@ description: |
   帮助审核 A2A 协议实施中的代理卡签名实践。
   识别缺失签名、弱签名方案和撤销差距
   允许在代理之间的信任握手中进行模拟。
+description_en: "Help audit agent card signing practices in A2A protocol implementations. Identify missing signatures, weak signing schemes, and revocation gaps that allow impersonation in trust handshakes between agents."
+description_ar: "يساعد في تدقيق ممارسات توقيع بطاقات الوكلاء في تنفيذ بروتوكول A2A. يحدد التوقيعات المفقودة ومخططات التوقيع الضعيفة وثغرات الإبطال، ويتيح المحاكاة في مصافحة الثقة بين الوكلاء."
+description_ms: "Bantu mengaudit amalan tandatangan kad ejen dalam pelaksanaan protokol A2A. Kenal pasti tandatangan yang hilang, Penyelesaian tandatangan yang lemah dan jurang pembatalan. Benarkan simulasi dalam genggaman kepercayaan antara ejen."
+description_vi: "Giúp kiểm tra thực hành ký thẻ tác nhân trong triển khai giao thức A2A. Xác định chữ ký thiếu, Giải pháp chữ ký yếu và lỗ hổng thu hồi. Cho phép mô phỏng trong bắt tay tin cậy giữa các tác nhân."
 version: 1.0.0
 metadata:
   openclaw:

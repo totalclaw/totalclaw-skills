@@ -1,6 +1,10 @@
 ---
 name: pubmed-edirect
 description: 使用 NCBI 的 EDirect 命令行工具从 PubMed 搜索和检索文献。 ⚠️需要手动安装的高级技能。
+description_en: "Search and retrieve literature from PubMed using NCBI's EDirect command-line tools. ⚠️ Advanced skill requiring manual installation."
+description_ar: "ابحث عن الأدبيات واسترجعها من PubMed باستخدام أدوات سطر أوامر EDirect من NCBI. ⚠️ مهارة متقدمة تتطلب تثبيتًا يدويًا."
+description_ms: "Cari dan ambil kesusasteraan daripada PubMed menggunakan alat baris arahan EDirect NCBI. ⚠️Memerlukan pemasangan manual Kemahiran lanjutan."
+description_vi: "Tìm kiếm và truy xuất tài liệu từ PubMed bằng công cụ dòng lệnh EDirect của NCBI. ⚠️Cần cài đặt thủ công Kỹ năng nâng cao."
 requires:
   bins:
     - esearch

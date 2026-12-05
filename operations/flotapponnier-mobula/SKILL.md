@@ -8,6 +8,10 @@ description: |
   所有链上的余额和持有量，获取历史价格数据，
   跟踪投资组合盈亏、监控鲸鱼钱包、寻找新代币或获取
   甲骨文级定价。需要 mobula.io 提供的免费 API 密钥。
+description_en: "Real-time cryptocurrency market data, wallet portfolio tracking, and token analysis across 88+ blockchains. Use when the user wants to check any token price (by name, symbol, or contract address), look up wallet balances and holdings across all chains, get historical price data, track portfolio P&L, monitor whale wallets, find new tokens, or get oracle-grade pricing. Requires a free API key from mobula.io."
+description_ar: "بيانات سوق العملات المشفرة الفورية، وتتبع محافظ العملات، وتحليل الرموز عبر أكثر من 88 بلوكشين. يُستخدم عندما يريد المستخدم التحقق من سعر أي رمز (بالاسم أو الرمز أو عنوان العقد)، أو العثور على أرصدة وحيازات محفظة عبر جميع السلاسل، أو الحصول على بيانات أسعار تاريخية، أو تتبع ربح/خسارة المحفظة، أو مراقبة محافظ الحيتان، أو العثور على رموز جديدة، أو الحصول على تسعير بمستوى Oracle. يتطلب مفتاح API مجاني من mobula.io."
+description_ms: "Data pasaran mata wang kripto masa nyata, penjejakan portfolio dompet dan analisis token merentas lebih 88 rantaian blok. Gunakan apabila pengguna ingin menyemak harga mana-mana token (mengikut nama, simbol atau alamat kontrak), mencari baki dan pegangan dompet merentas semua rantaian, mendapatkan data harga sejarah, menjejak untung rugi portfolio, memantau dompet paus, mencari token baharu atau mendapatkan harga gred oracle. Memerlukan kunci API percuma daripada mobula.io."
+description_vi: "Dữ liệu thị trường crypto thời gian thực, theo dõi danh mục ví và phân tích token trên hơn 88 blockchain. Dùng khi người dùng muốn kiểm tra giá bất kỳ token nào (theo tên, ký hiệu hoặc địa chỉ hợp đồng), tìm số dư và tài sản nắm giữ của ví trên mọi chuỗi, lấy dữ liệu giá lịch sử, theo dõi lãi lỗ danh mục, giám sát ví cá voi, tìm token mới hoặc lấy định giá cấp oracle. Cần khóa API miễn phí do mobula.io cung cấp."
 version: 1.0.1
 author: Mobula
 category: crypto

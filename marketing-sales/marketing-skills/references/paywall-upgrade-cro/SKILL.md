@@ -1,6 +1,13 @@
 ---
 name: paywall-upgrade-cro
 description: When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions "paywall," "upgrade screen," "upgrade modal," "upsell," "feature gate," "convert free to paid," "freemium conversion," "trial expiration screen," "limit reached screen," "plan upgrade prompt," or "in-app pricing." Distinct from public pricing pages (see page-cro) — this skill focuses on in-product upgrade moments where the user has already experienced value.
+description_zh: "当用户想要创建或优化应用内付费墙、升级页面、追加销售模态框或功能门控时使用。也适用于用户提到“付费墙”“升级页面”“升级模态框”“追加销售”“功能门控”“免费转付费”“免费增值转化”“试用到期页面”“达到限制页面”“套餐升级提示”或“应用内定价”时。与公开定价页不同（请参见 page-cro）——此技能专注于用户已经体验过价值的产品内升级时刻。"
+description_ar: >-
+  عندما يريد المستخدم إنشاء أو تحسين جدران الدفع داخل التطبيق أو شاشات الترقية أو نوافذ البيع الإضافي أو بوابات الميزات. يُستخدم أيضًا عندما يذكر المستخدم "جدار الدفع" أو "شاشة الترقية" أو "نافذة الترقية" أو "البيع الإضافي" أو "بوابة الميزة" أو "تحويل المجاني إلى مدفوع" أو "تحويل الخدمة المجانية" أو "شاشة انتهاء التجربة" أو "شاشة بلوغ الحد" أو "مطالبة ترقية الخطة" أو "الأسعار داخل التطبيق". يختلف عن صفحات الأسعار العامة (راجع page-cro) — تركز هذه المهارة على لحظات الترقية داخل المنتج حيث يكون المستخدم قد جرب القيمة بالفعل.
+description_ms: >-
+  Apabila pengguna ingin mencipta atau mengoptimumkan paywall dalam aplikasi, skrin naik taraf, modal jualan tambahan atau pintu ciri. Juga digunakan apabila pengguna menyebut "paywall," "skrin naik taraf," "modal naik taraf," "jualan tambahan," "pintu ciri," "tukar percuma kepada berbayar," "penukaran freemium," "skrin tamat percubaan," "skrin had dicapai," "gesaan naik taraf pelan" atau "harga dalam aplikasi." Berbeza daripada halaman harga awam (lihat page-cro) — kemahiran ini memberi tumpuan kepada detik naik taraf dalam produk apabila pengguna sudah mengalami nilai.
+description_vi: >-
+  Khi người dùng muốn tạo hoặc tối ưu paywall trong ứng dụng, màn hình nâng cấp, modal bán thêm hoặc cổng tính năng. Cũng dùng khi người dùng nhắc đến "paywall", "màn hình nâng cấp", "modal nâng cấp", "upsell", "cổng tính năng", "chuyển miễn phí sang trả phí", "chuyển đổi freemium", "màn hình hết hạn dùng thử", "màn hình đạt giới hạn", "nhắc nâng cấp gói" hoặc "định giá trong ứng dụng". Khác với trang giá công khai (xem page-cro) — kỹ năng này tập trung vào thời điểm nâng cấp trong sản phẩm khi người dùng đã trải nghiệm giá trị.
 ---
 
 # Paywall and Upgrade Screen CRO

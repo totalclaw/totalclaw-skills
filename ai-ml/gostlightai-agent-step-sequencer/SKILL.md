@@ -1,6 +1,10 @@
 ---
 name: agent-step-sequencer
 description: 用于深入代理请求的多步骤调度程序。检测用户何时需要多个步骤，建议计划并等待确认，保留状态并运行心跳感知流程。当请求具有 3 个以上操作、顺序依赖性、输出依赖性或高范围/风险时使用。
+description_en: "Multi-step scheduler for deep proxying requests. Detect when a user requires multiple steps, suggest a schedule and wait for confirmation, retain state and run heartbeat-aware processes. Use when the request has more than 3 operations, sequence dependencies, output dependencies, or high scope/risk."
+description_ar: "جدولة متعددة الخطوات لطلبات الوكيل العميقة. اكتشف عندما يحتاج المستخدم إلى خطوات متعددة، واقترح جدولًا زمنيًا وانتظر التأكيد، واحتفظ بالحالة وقم بتشغيل العمليات التي تراعي نبضات القلب. يُستخدم عندما يحتوي الطلب على أكثر من 3 عمليات، أو تبعيات تسلسلية، أو تبعيات مخرجات، أو نطاق/خطر مرتفع."
+description_ms: "Penjadual berbilang langkah untuk permintaan agen yang mendalam. Mengesan apabila pengguna memerlukan berbilang langkah, mencadangkan pelan dan menunggu pengesahan, mengekalkan keadaan dan menjalankan aliran sedar denyutan jantung. Gunakan apabila permintaan mempunyai lebih daripada 3 tindakan, kebergantungan berurutan, kebergantungan output atau skop/risiko tinggi."
+description_vi: "Bộ lập lịch nhiều bước cho các yêu cầu tác nhân chuyên sâu. Phát hiện khi người dùng cần nhiều bước, đề xuất kế hoạch và chờ xác nhận, giữ trạng thái và chạy quy trình nhận biết heartbeat. Dùng khi yêu cầu có hơn 3 thao tác, phụ thuộc tuần tự, phụ thuộc đầu ra hoặc phạm vi/rủi ro cao."
 metadata: {"openclaw":{"emoji":"🔗","requires":{"bins":["python3"],"env":["STEP_AGENT_CMD"]},"install":[{"id":"apt","kind":"apt","package":"python3","bins":["python3"],"label":"Install Python 3","os":["linux"]},{"id":"brew","kind":"brew","formula":"python@3","bins":["python3"],"label":"Install Python 3","os":["darwin"]}]}}
 ---
 

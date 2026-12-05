@@ -2,6 +2,13 @@
 name: macos-reminders
 description: |
   通过 AppleScript 创建、列出和管理 macOS 提醒事项。当用户要求创建提醒、添加待办事项、制定任务、为某件事设置提醒或任何涉及 macOS 上的 Apple 提醒事项时使用。触发诸如“提醒我买牛奶”、“添加待办事项以打电话给牙医”、“创建周五提醒”、“添加到我的购物清单”、“将其标记为重要”等请求。仅限 macOS。
+description_en: >-
+  Create, list and manage macOS Reminders via AppleScript. Use when users ask to create reminders, add to-dos, make tasks, set a reminder for something or anything involving Apple Reminders on macOS. Triggers requests like "remind me to buy milk", "add a to-do to call the dentist", "create a Friday reminder", "add to my shopping list", "mark it as important". macOS only.
+description_ar: >-
+  إنشاء وإدراج وإدارة تذكيرات macOS عبر AppleScript. استخدمها عندما يطلب المستخدم إنشاء تذكير، أو إضافة مهام، أو إنشاء مهام، أو تعيين تذكير لشيء ما، أو أي شيء يتعلق بتذكيرات Apple على macOS. تُفعَّل عند طلبات مثل "ذكّرني بشراء الحليب"، "أضف مهمة للاتصال بطبيب الأسنان"، "أنشئ تذكيرًا يوم الجمعة"، "أضف إلى قائمة التسوق"، "علّمه كمهم". فقط على macOS.
+description_ms: >-
+  Cipta, senaraikan dan urus peringatan macOS melalui AppleScript. Gunakan apabila pengguna meminta untuk mencipta peringatan, menambah tugasan, membuat tugasan, mengingatkan tentang sesuatu Tetapan atau apa-apa yang melibatkan Apple Reminders pada macOS. Mencetuskan permintaan seperti "ingatkan saya beli susu", "tambah tugasan untuk telefon doktor gigi", "cipta peringatan Jumaat", "tambah ke senarai beli-belah saya", "tandakan sebagai penting". Hanya macOS.
+description_vi: "Tạo, liệt kê và quản lý macOS nhắc nhở qua AppleScript. Sử dụng khi người dùng yêu cầu tạo nhắc nhở, thêm việc cần làm, lập nhiệm vụ, đặt nhắc nhở cho một việc gì đó hoặc bất kỳ nội dung nào liên quan đến Apple Reminders trên macOS. Kích hoạt các yêu cầu như “nhắc tôi mua sữa”, “thêm việc cần làm để gọi cho nha sĩ”, “tạo nhắc nhở thứ Sáu”, “thêm vào danh sách mua sắm của tôi”, “đánh dấu là quan trọng”. Chỉ dành cho macOS."
 license: MIT
 compatibility: Requires macOS with Reminders.app. Uses osascript (AppleScript) and python3 for JSON parsing.
 metadata:

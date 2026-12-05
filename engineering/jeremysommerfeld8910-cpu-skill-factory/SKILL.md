@@ -2,6 +2,14 @@
 name: skill-factory
 description: |
   创建、评估、改进、基准测试和发布 OpenClaw 技能。在从头开始构建新技能、迭代现有技能、运行评估来衡量质量、比较技能版本或分析已安装技能的模式以合成新技能时使用。触发条件：“创建技能”、“构建技能”、“制作技能”、“评估此技能”、“改进此技能”、“基准技能版本”、“分析技能模式”、“从模式合成技能”、“打包技能”、“发布技能”。
+description_en: >-
+  Create, evaluate, improve, benchmark, and publish OpenClaw skills. Use when building a new skill from scratch, iterating on an existing skill, running evaluations to measure quality, comparing skill versions, or analyzing patterns across installed skills to synthesize new skills. Triggers: "create skill", "build skill", "make skill", "evaluate this skill", "improve this skill", "benchmark skill versions", "analyze skill patterns", "synthesize skill from patterns", "package skill", "publish skill".
+description_ar: >-
+  إنشاء مهارات OpenClaw وتقييمها وتحسينها وقياسها ونشرها. يُستخدم عند بناء مهارة جديدة من الصفر أو تكرار مهارة موجودة أو تشغيل تقييمات لقياس الجودة أو مقارنة إصدارات المهارات أو تحليل أنماط المهارات المثبتة لتوليف مهارات جديدة. محفزات: "إنشاء مهارة"، "بناء مهارة"، "صنع مهارة"، "تقييم هذه المهارة"، "تحسين هذه المهارة"، "قياس إصدارات المهارات"، "تحليل أنماط المهارات"، "توليف مهارة من الأنماط"، "حزم مهارة"، "نشر مهارة".
+description_ms: >-
+  Cipta, nilai, perbaiki, penanda aras dan terbitkan OpenClaw Kemahiran. Gunakan apabila membina Kemahiran baharu dari awal, mengulang Kemahiran sedia ada, menjalankan penilaian untuk mengukur kualiti, membandingkan versi Kemahiran atau menganalisis corak Kemahiran yang dipasang untuk mensintesis Kemahiran baharu. Pencetus: "cipta Kemahiran", "bina Kemahiran", "buat Kemahiran", "nilai Kemahiran ini", "perbaiki Kemahiran ini", "penanda aras versi Kemahiran", "analisis corak Kemahiran", "sintesis Kemahiran daripada corak", "bungkus Kemahiran", "terbitkan Kemahiran".
+description_vi: >-
+  Tạo, đánh giá, cải thiện, đo chuẩn và phát hành OpenClaw Kỹ năng. Sử dụng khi xây dựng Kỹ năng mới từ đầu, lặp lại Kỹ năng hiện có, chạy đánh giá để đo chất lượng, so sánh các phiên bản Kỹ năng hoặc phân tích mẫu của Kỹ năng đã cài đặt để tổng hợp Kỹ năng mới. Điều kiện kích hoạt: "tạo Kỹ năng", "xây dựng Kỹ năng", "làm Kỹ năng", "đánh giá Kỹ năng này", "cải thiện Kỹ năng này", "đo chuẩn phiên bản Kỹ năng", "phân tích mẫu Kỹ năng", "tổng hợp Kỹ năng từ mẫu", "đóng gói Kỹ năng", "phát hành Kỹ năng".
 
 ---
 

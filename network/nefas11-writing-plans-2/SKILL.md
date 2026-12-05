@@ -1,6 +1,10 @@
 ---
 name: writing-plans
 description: 将设计分解为 2-5 分钟的任务并进行验证步骤。
+description_en: "Break down the design into 2-5 minute tasks and perform verification steps."
+description_ar: "قم بتقسيم التصميم إلى مهام تتراوح مدتها بين 2-5 دقائق وتنفيذ خطوات التحقق."
+description_ms: "Pecahkan reka bentuk kepada tugasan 2-5 minit dengan langkah pengesahan."
+description_vi: "Chia nhỏ thiết kế thành các tác vụ 2-5 phút kèm bước xác minh."
 
 ---
 

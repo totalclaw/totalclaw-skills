@@ -1,6 +1,10 @@
 ---
 name: linkedin
 description: LinkedIn automation via browser relay or cookies for messaging, profile viewing, and network actions.
+description_zh: "通过浏览器中继或 Cookie 实现 LinkedIn 自动化，用于消息收发、个人资料查看和网络操作。"
+description_ar: "أتمتة LinkedIn عبر relay المتصفح أو ملفات تعريف الارتباط للمراسلة وعرض الملفات الشخصية وإجراءات الشبكة."
+description_ms: "Automasi LinkedIn melalui relay pelayar atau kuki untuk pemesejan, paparan profil dan tindakan rangkaian."
+description_vi: "Tự động hóa LinkedIn qua browser relay hoặc cookie để nhắn tin, xem hồ sơ và thực hiện các thao tác mạng lưới."
 homepage: https://linkedin.com
 metadata: {"clawdbot":{"emoji":"💼"}}
 ---

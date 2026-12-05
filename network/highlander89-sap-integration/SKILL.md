@@ -2,6 +2,10 @@
 name: sap-integration
 description: |
   适用于 ABAP、HANA、S/4HANA 环境的 SAP 系统集成、数据提取和自动化。使用 SAP 系统进行以下操作时使用：(1) 数据提取和报告、(2) RFC/BAPI 调用、(3) SAP API 集成、(4) ABAP 代码生成、(5) SAP 表分析、(6) 工作流自动化、(7) S/4HANA 迁移任务或任何 SAP 相关的开发和集成工作。
+description_en: "SAP system integration, data extraction, and automation for ABAP, HANA, and S/4HANA environments. Use when working with SAP systems for: (1) data extraction and reporting, (2) RFC/BAPI calls, (3) SAP API integration, (4) ABAP code generation, (5) SAP table analysis, (6) workflow automation, (7) S/4HANA migration tasks, or any SAP-related development and integration work."
+description_ar: "تكامل أنظمة SAP واستخراج البيانات والأتمتة لبيئات ABAP وHANA وS/4HANA. يُستخدم عند العمل مع أنظمة SAP في: (1) استخراج البيانات والتقارير، (2) استدعاءات RFC/BAPI، (3) تكامل SAP API، (4) توليد كود ABAP، (5) تحليل جداول SAP، (6) أتمتة سير العمل، (7) مهام ترحيل S/4HANA، أو أي تطوير وتكامل متعلق بـ SAP."
+description_ms: "Untuk integrasi sistem SAP, pengekstrakan data dan automasi dalam persekitaran ABAP, HANA, S/4HANA. Gunakan apabila menggunakan sistem SAP untuk: (1) pengekstrakan data dan pelaporan, (2) panggilan RFC/BAPI, (3) integrasi SAP API, (4) penjanaan kod ABAP, (5) analisis jadual SAP, (6) automasi Aliran Kerja, (7) tugas migrasi S/4HANA atau sebarang kerja pembangunan dan integrasi berkaitan SAP."
+description_vi: "Tích hợp hệ thống SAP, trích xuất dữ liệu và tự động hóa cho các môi trường ABAP, HANA, S/4HANA. Dùng khi thực hiện các thao tác sau với hệ thống SAP: (1) trích xuất và báo cáo dữ liệu, (2) gọi RFC/BAPI, (3) tích hợp SAP API, (4) tạo mã ABAP, (5) phân tích bảng SAP, (6) tự động hóa Quy trình, (7) tác vụ di chuyển S/4HANA hoặc bất kỳ công việc phát triển và tích hợp nào liên quan đến SAP."
 
 ---
 

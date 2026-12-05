@@ -1,6 +1,10 @@
 ---
 name: obverse-payments
 description: 端到端稳定币支付——链接、发票、收据、仪表板——跨 Telegram、WhatsApp、Discord
+description_en: "End-to-end stablecoin payments – links, invoices, receipts, dashboards – across Telegram, WhatsApp, Discord"
+description_ar: "مدفوعات العملة المستقرة الشاملة - الروابط والفواتير والإيصالات ولوحات المعلومات - عبر Telegram، WhatsApp، Discord"
+description_ms: "Pembayaran stablecoin hujung ke hujung—pautan, invois, resit, papan pemuka—merentas Telegram, WhatsApp, Discord"
+description_vi: "Thanh toán stablecoin đầu cuối — liên kết, hóa đơn, biên lai, bảng điều khiển — qua Telegram, WhatsApp, Discord"
 homepage: https://www.obverse.cc
 user-invocable: true
 metadata:

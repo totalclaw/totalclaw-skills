@@ -1,6 +1,10 @@
 ---
 name: flights
 description: 通过 Amadeus API 查询航班报价（价格、时刻表、可用性）。当用户询问航班/机票/航班价格、时刻表或可用性时使用。
+description_en: "Check flight quotes (prices, schedules, availability) with Amadeus API. Used when a user inquires about flights/tickets/flight prices, schedules or availability."
+description_ar: "تحقق من أسعار الرحلات (الأسعار والجداول الزمنية والتوافر) مع أماديوس API. يُستخدم عندما يستفسر المستخدم عن رحلات الطيران/التذاكر/أسعار الرحلات أو الجداول الزمنية أو مدى توفرها."
+description_ms: "Dapatkan sebut harga penerbangan (harga, jadual, ketersediaan) melalui Amadeus API. Gunakan apabila pengguna bertanya tentang penerbangan/tiket/harga penerbangan, jadual atau ketersediaan."
+description_vi: "Tra cứu báo giá chuyến bay (giá, lịch trình, tình trạng còn chỗ) qua API Amadeus. Dùng khi người dùng hỏi về chuyến bay/vé máy bay/giá vé, lịch trình hoặc tình trạng còn chỗ."
 metadata: {"openclaw":{"emoji":"✈️","requires":{"bins":["node"],"env":["AMADEUS_API_KEY","AMADEUS_API_SECRET"]}}}
 ---
 

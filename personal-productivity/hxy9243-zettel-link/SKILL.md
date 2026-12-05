@@ -1,6 +1,10 @@
 ---
 name: zettel-link
 description: 此技能维护 Zettelkasten 的注释嵌入，以搜索注释、检索注释并发现注释之间的联系。
+description_en: "This Skill maintains Zettelkasten's annotation embeddings to search for annotations, retrieve annotations, and discover connections between annotations."
+description_ar: "يحتفظ مهارة هذا بتضمينات التعليقات التوضيحية الخاصة بـ Zettelkasten للبحث عن التعليقات التوضيحية واسترداد التعليقات التوضيحية واكتشاف الروابط بين التعليقات التوضيحية."
+description_ms: "Kemahiran ini menyelenggara pembenaman nota Zettelkasten untuk mencari nota, mendapatkan semula nota dan menemui hubungan antara nota."
+description_vi: "Kỹ năng này duy trì nhúng ghi chú của Zettelkasten để tìm kiếm ghi chú, truy xuất ghi chú và khám phá mối liên hệ giữa các ghi chú."
 
 ---
 

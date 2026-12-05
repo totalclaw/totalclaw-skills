@@ -2,6 +2,10 @@
 name: bankr
 description: |
   人工智能驱动的加密货币交易代理和通过自然语言的法学硕士网关。当用户想要交易加密货币、检查投资组合余额、查看代币价格、转移加密货币、管理 NFT、使用杠杆、在 Polymarket 下注、部署代币、设置自动交易、签署和提交原始交易或通过由 Bankr 钱包资助的 Bankr LLM 网关访问 LLM 模型时使用。支持 Base、以太坊、Polygon、Solana 和 Unichain。
+description_en: "An AI-powered crypto trading agent and LLM gateway via natural language. Use when users want to trade crypto, check portfolio balances, view token prices, transfer crypto, manage NFTs, use leverage, bet on Polymarket, deploy tokens, set up automated trading, sign and submit raw transactions, or access LLM models through the Bankr LLM gateway funded by a Bankr wallet. Supports Base, Ethereum, Polygon, Solana, and Unichain."
+description_ar: "وكيل تداول عملات مشفرة مدعوم بالذكاء الاصطناعي وبوابة LLM عبر اللغة الطبيعية. يُستخدم عندما يريد المستخدم تداول العملات المشفرة، فحص أرصدة المحفظة، عرض أسعار الرموز، تحويل العملات المشفرة، إدارة NFT، استخدام الرافعة المالية، المراهنة على Polymarket، نشر الرموز، إعداد التداول التلقائي، توقيع وتقديم معاملات خام أو الوصول إلى نماذج LLM عبر بوابة Bankr LLM الممولة من محفظة Bankr. يدعم Base وEthereum وPolygon وSolana وUnichain."
+description_ms: "Ejen dagangan kripto berkuasa AI dan gerbang LLM melalui bahasa semula jadi. Gunakan apabila pengguna ingin berdagang kripto, menyemak baki portfolio, melihat harga token, memindahkan kripto, mengurus NFT, menggunakan leverage, bertaruh di Polymarket, menggunakan token, Tetapan dagangan automatik, menandatangani dan menyerahkan transaksi mentah atau mengakses model LLM melalui gerbang Bankr LLM yang dibiayai oleh dompet Bankr. Menyokong Base, Ethereum, Polygon, Solana dan Unichain."
+description_vi: "Tác nhân giao dịch tiền mã hóa do AI điều khiển và cổng LLM qua ngôn ngữ tự nhiên. Dùng khi người dùng muốn giao dịch tiền mã hóa, kiểm tra số dư danh mục, xem giá token, chuyển tiền mã hóa, quản lý NFT, dùng đòn bẩy, đặt cược trên Polymarket, triển khai token, Cài đặt giao dịch tự động, ký và gửi giao dịch thô hoặc truy cập mô hình LLM qua cổng Bankr LLM được tài trợ bởi ví Bankr. Hỗ trợ Base, Ethereum, Polygon, Solana và Unichain."
 metadata:
   {
     "clawdbot":

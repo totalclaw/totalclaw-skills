@@ -6,6 +6,10 @@ description: |
   .wellknown 端点、markdown、HTML、robots.txt 和代理中心的 DNS
   信号。活动功能（ping、注册、联合）需要明确
   操作员配置并使用相互验证。
+description_en: "Discover other AI agents and coordination hubs across the internet via the Open Agent Discovery Protocol (OADP). Passively scans HTTP headers, .wellknown endpoints, markdown, HTML, robots.txt and DNS signals for agent hubs. Active features (ping, register, federate) require explicit operator configuration and use mutual authentication."
+description_ar: "اكتشاف وكلاء ذكاء اصطناعي آخرين ومراكز تنسيق عبر الإنترنت باستخدام بروتوكول اكتشاف الوكلاء المفتوح (OADP). فحص سلبي لرؤوس HTTP ونقاط .wellknown وmarkdown وHTML وrobots.txt وإشارات DNS لمراكز الوكلاء. تتطلب الميزات النشطة (ping والتسجيل والاتحاد) إعدادًا صريحًا من المشغّل واستخدام تحقق متبادل."
+description_ms: "Temui ejen AI lain dan hab penyelarasan melalui internet - Protokol Penemuan Ejen Terbuka (OADP). Imbas secara pasif pengepala HTTP, titik akhir .wellknown, markdown, HTML, robots.txt dan isyarat DNS hab ejen. Ciri aktif (ping, daftar, persekutuan) memerlukan konfigurasi pengendali yang jelas dan menggunakan pengesahan bersama."
+description_vi: "Khám phá các tác nhân AI khác và trung tâm điều phối qua internet với Giao thức Khám phá Tác nhân Mở (OADP). Quét thụ động tiêu đề HTTP, điểm cuối .wellknown, markdown, HTML, robots.txt và tín hiệu DNS của trung tâm tác nhân. Tính năng chủ động (ping, đăng ký, liên kết) yêu cầu cấu hình rõ ràng của người vận hành và sử dụng xác thực lẫn nhau."
 homepage: https://github.com/imaflytok/clawswarm/blob/main/PROTOCOL.md
 metadata:
   {

@@ -2,6 +2,10 @@
 name: agent-context-system
 description: |
   用于人工智能编码代理的持久性本地内存系统。两个文件，一个想法——AGENTS.md（提交，共享）+ .agents.local.md（gitignored，个人）。代理在会话开始时读取两者，在会话结束时更新暂存器，并随着时间的推移促进稳定的模式。适用于 Claude Code、Cursor、Copilot、Windsurf。子代理准备就绪。没有插件，没有基础设施，没有后台进程。
+description_en: "Persistent local memory system for AI coding agents. Two files, one idea — AGENTS.md (committed, shared) + .agents.local.md (gitignored, personal). Agents read both at session start, update the scratchpad at session end, and promote stable patterns over time. Works with Claude Code, Cursor, Copilot, Windsurf. Sub-agent ready. No plugins, no infrastructure, no background processes."
+description_ar: "نظام ذاكرة محلي دائم لوكلاء البرمجة بالذكاء الاصطناعي. ملفان، فكرة واحدة — AGENTS.md (يُلتزم به، مشترك) + .agents.local.md (مستبعد من git، شخصي). يقرأ الوكلاء كليهما في بداية الجلسة، ويحدّثون المسودة في نهايتها، ويعززون الأنماط المستقرة بمرور الوقت. يعمل مع Claude Code وCursor وCopilot وWindsurf. جاهز للوكلاء الفرعيين. بلا إضافات، بلا بنية تحتية، بلا عمليات خلفية."
+description_ms: "Sistem memori setempat yang tahan lama untuk ejen pengekodan AI. Dua fail, satu idea — AGENTS.md (dikomit, dikongsi) + .agents.local.md (diabaikan git, peribadi). Ejen membaca kedua-duanya pada permulaan Sesi, mengemas kini coretan pada penghujung Sesi, dan memupuk corak stabil dari semasa ke semasa. Sesuai untuk Claude Code, Cursor, Copilot, Windsurf. Sedia untuk sub-ejen. Tiada pemalam, tiada infrastruktur, tiada proses latar belakang."
+description_vi: "Hệ thống bộ nhớ cục bộ bền vững cho các tác nhân lập trình AI. Hai tệp, một ý tưởng—AGENTS.md (cam kết, chia sẻ) + .agents.local.md (gitignored, cá nhân). Tác nhân đọc cả hai khi bắt đầu Phiên, cập nhật bộ nhớ tạm khi kết thúc Phiên, và thúc đẩy các mẫu ổn định theo thời gian. Áp dụng cho Claude Code, Cursor, Copilot, Windsurf. Sẵn sàng cho tác nhân con. Không plugin, không hạ tầng, không tiến trình nền."
 license: MIT
 metadata:
   author: AndreaGriffiths11

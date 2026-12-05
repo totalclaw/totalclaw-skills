@@ -2,6 +2,10 @@
 name: mail-client
 description: |
   OpenClaw 代理的 IMAP/SMTP 邮件客户端。在以下情况下使用：(1) 阅读或列出邮箱中的电子邮件，(2) 按发件人、主题、日期或文本搜索电子邮件，(3) 发送纯文本或 HTML 正文以及可选文件附件的电子邮件，(4) 移动、标记或删除邮件。不适用于：批量邮件、时事通讯、日历/联系人（使用 CalDAV）或需要 OAuth 的提供商（使用专用技能）。
+description_en: "IMAP/SMTP mail client for OpenClaw agents. Use when: (1) reading or listing emails in a mailbox, (2) searching emails by sender, subject, date, or text, (3) sending emails with plain-text or HTML bodies and optional file attachments, (4) moving, flagging, or deleting messages. Not for: bulk mail, newsletters, calendar/contacts (use CalDAV), or providers requiring OAuth (use a dedicated skill)."
+description_ar: "عميل بريد IMAP/SMTP لوكيل OpenClaw. استخدمه في الحالات التالية: (1) قراءة أو سرد رسائل البريد في صندوق الوارد، (2) البحث في البريد حسب المرسل أو الموضوع أو التاريخ أو النص، (3) إرسال بريد بنص عادي أو HTML مع مرفقات اختيارية، (4) نقل الرسائل أو وضع علامات عليها أو حذفها. غير مناسب لـ: البريد الجماعي أو النشرات الإخبارية أو التقويم/جهات الاتصال (استخدم CalDAV) أو المزوّدين الذين يتطلبون OAuth (استخدم مهارة مخصصة)."
+description_ms: "Klien e-mel IMAP/SMTP untuk ejen OpenClaw. Gunakan apabila: (1) membaca atau menyenaraikan e-mel dalam peti mel, (2) mencari e-mel mengikut penghantar, subjek, tarikh atau teks, (3) menghantar e-mel teks biasa atau badan HTML dengan lampiran fail pilihan, (4) memindahkan, menanda atau memadam e-mel. Tidak sesuai untuk: e-mel pukal, surat berita, kalendar/hubungan (gunakan CalDAV) atau penyedia yang memerlukan OAuth (gunakan Kemahiran khusus)."
+description_vi: "Ứng dụng email IMAP/SMTP cho đại lý OpenClaw. Sử dụng khi: (1) đọc hoặc liệt kê email trong hộp thư, (2) tìm kiếm email theo người gửi, chủ đề, ngày hoặc văn bản, (3) gửi email văn bản thuần hoặc HTML kèm tệp đính kèm tùy chọn, (4) di chuyển, gắn cờ hoặc xóa email. Không dùng cho: email hàng loạt, bản tin, lịch/danh bạ (dùng CalDAV) hoặc nhà cung cấp yêu cầu OAuth (dùng Kỹ năng chuyên dụng)."
 homepage: https://github.com/Rwx-G/openclaw-skill-mail-client
 compatibility: Python 3.9+ - no external dependencies (stdlib only) - network access to IMAP/SMTP server
 metadata:

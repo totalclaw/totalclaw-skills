@@ -1,6 +1,10 @@
 ---
 name: mm-easy-voice
 description: 使用 MiniMax Voice API 的简单文本转语音技能。通过可自定义的语音选择将文本转换为音频。用于从文本生成语音音频。
+description_en: "Simple text-to-speech Skill using MiniMax Voice API. Convert text to audio with customizable voice selection. Used to generate speech audio from text."
+description_ar: "تحويل النص إلى كلام بسيط مهارة باستخدام MiniMax Voice API. تحويل النص إلى صوت مع اختيار صوت قابل للتخصيص. يستخدم لتوليد صوت الكلام من النص."
+description_ms: "Kemahiran teks ke pertuturan ringkas menggunakan MiniMax Voice API. Tukar teks kepada audio dengan pilihan suara yang boleh disesuaikan. Digunakan untuk menjana audio pertuturan daripada teks."
+description_vi: "Kỹ năng chuyển văn bản thành giọng nói đơn giản bằng MiniMax Voice API. Chuyển văn bản thành âm thanh với lựa chọn giọng nói tùy chỉnh. Dùng để tạo âm thanh giọng nói từ văn bản."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: deeplake-managed
 description: 用于将数据提取到 Deeplake 托管表中的 SDK。当用户想要在 Deeplake 中存储、提取或查询数据时使用。
+description_en: "SDK for extracting data into Deeplake managed tables. Used when users want to store, extract or query data in Deeplake."
+description_ar: "SDK لاستخراج البيانات إلى جداول Deeplake المُدارة. يُستخدم عندما يريد المستخدمون تخزين البيانات أو استخراجها أو الاستعلام عنها في Deeplake."
+description_ms: "SDK untuk mengekstrak data ke dalam jadual hos Deeplake. Digunakan apabila pengguna ingin menyimpan, mengekstrak atau membuat pertanyaan data dalam Deeplake."
+description_vi: "SDK để trích xuất dữ liệu vào bảng được quản lý Deeplake. Dùng khi người dùng muốn lưu trữ, trích xuất hoặc truy vấn dữ liệu trong Deeplake."
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch
 metadata:
   openclaw:

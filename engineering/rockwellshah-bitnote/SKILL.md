@@ -1,6 +1,10 @@
 ---
 name: bitnote
 description: 为代理提供去中心化加密内存——真正拥有您的秘密、身份和记忆。
+description_en: "Providing decentralized encrypted memory for agents - truly owning your secrets, identities and Memory."
+description_ar: "توفير ذاكرة مشفرة لامركزية للعملاء - امتلاك أسرارك وهوياتك والذاكرة حقًا."
+description_ms: "Menyediakan memori kripto terdesentralisasi untuk ejen — milik anda sepenuhnya rahsia, identiti dan Memori anda."
+description_vi: "Cung cấp bộ nhớ mã hóa phi tập trung cho tác nhân — thực sự sở hữu bí mật, danh tính và Bộ nhớ của bạn."
 
 ---
 

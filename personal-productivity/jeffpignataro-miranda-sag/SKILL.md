@@ -1,6 +1,10 @@
 ---
 name: sag
 description: ElevenLabs 具有 mac 风格 say UX 的文本转语音功能。
+description_en: "ElevenLabs has text-to-speech functionality with mac-style say UX."
+description_ar: "يتمتع ElevenLabs بوظيفة تحويل النص إلى كلام مع نمط Mac مثل UX."
+description_ms: "Fungsi teks ke pertuturan ElevenLabs dengan UX gaya say mac."
+description_vi: "Chức năng chuyển văn bản thành giọng nói của ElevenLabs với UX kiểu say trên mac."
 homepage: https://sag.sh
 metadata: {"clawdbot":{"emoji":"🗣️","requires":{"bins":["sag"],"env":["ELEVENLABS_API_KEY"]},"primaryEnv":"ELEVENLABS_API_KEY","install":[{"id":"brew","kind":"brew","formula":"steipete/tap/sag","bins":["sag"],"label":"Install sag (brew)"}]}}
 ---

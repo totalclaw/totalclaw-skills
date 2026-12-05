@@ -1,6 +1,14 @@
 ---
 name: node-red-manager
 description: 通过管理 API 或 CLI 管理 Node-RED 实例。自动化流程部署、安装节点并解决问题。当用户想要“构建自动化”、“连接设备”或“修复节点红色”时使用。
+description_en: >-
+  Manage Node-RED instances by managing API or CLI. Automate the process of deploying, installing nodes, and resolving issues. Used when the user wants to "build automation", "connect devices" or "fix node red".
+description_ar: >-
+  إدارة مثيلات Node-RED عن طريق إدارة API أو CLI. أتمتة عملية نشر العقد وتثبيتها وحل المشكلات. يُستخدم عندما يريد المستخدم "إنشاء التشغيل الآلي" أو "توصيل الأجهزة" أو "إصلاح العقدة الحمراء".
+description_ms: >-
+  Urus instans Node-RED melalui pengurusan API atau CLI. Automasikan penggunaan aliran, pasang nod dan selesaikan masalah. Gunakan apabila pengguna ingin "bina automasi", "sambung peranti" atau "baiki node red".
+description_vi: >-
+  Quản lý phiên bản Node-RED bằng cách quản lý API hoặc CLI. Tự động hóa triển khai luồng, cài đặt nút và khắc phục sự cố. Sử dụng khi người dùng muốn "xây dựng tự động hóa", "kết nối thiết bị" hoặc "sửa node red".
 
 ---
 

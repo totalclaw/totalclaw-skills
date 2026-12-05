@@ -2,6 +2,10 @@
 name: aeo-prompt-question-finder
 description: |
   查找针对任何主题的基于问题的 Google 自动完成建议。在种子主题前添加问题修饰符（什么、如何、为什么）并返回真正的自动完成建议 - 对于 AEO 提示研究、内容构思以及理解人们对某个主题的询问非常有用。当用户想要发现人们搜索的问题、查找内容角度或对主题进行关键字/提示研究时使用。
+description_en: "Find question-based Google autocomplete suggestions for any topic. Prepend question modifiers (what, how, why) to a seed topic and return real autocomplete suggestions — very useful for AEO prompt research, content ideation, and understanding what people ask about a topic. Use when users want to discover questions people search, find content angles, or do keyword/prompt research on a topic."
+description_ar: "العثور على اقتراحات Google التلقائية القائمة على الأسئلة لأي موضوع. يضيف معدّلات الأسئلة (ماذا، كيف، لماذا) قبل الموضوع الأساسي ويعيد اقتراحات تلقائية حقيقية — مفيد جدًا لبحث مطالبات AEO، وتوليد أفكار المحتوى، وفهم ما يسأل عنه الناس حول موضوع ما. يُستخدم عندما يريد المستخدم اكتشاف الأسئلة التي يبحث عنها الناس، أو إيجاد زوايا محتوى، أو إجراء بحث كلمات مفتاحية/مطالبات حول موضوع."
+description_ms: "Cari cadangan autolengkap Google berasaskan soalan untuk mana-mana topik. Tambah pengubah suai soalan (apa, bagaimana, mengapa) sebelum topik benih dan kembalikan cadangan autolengkap sebenar - sangat berguna untuk penyelidikan prompt AEO, idea kandungan dan memahami apa yang orang tanya tentang sesuatu topik. Gunakan apabila pengguna ingin menemui soalan yang dicari orang, mencari sudut kandungan atau menjalankan penyelidikan kata kunci/prompt tentang topik."
+description_vi: "Tìm gợi ý tự động hoàn thành của Google dựa trên câu hỏi cho bất kỳ chủ đề nào. Thêm từ bổ nghĩa câu hỏi (cái gì, như thế nào, tại sao) trước chủ đề hạt giống và trả về gợi ý tự động hoàn thành thực sự - rất hữu ích cho nghiên cứu gợi ý AEO, lên ý tưởng nội dung và hiểu mọi người hỏi gì về một chủ đề. Sử dụng khi người dùng muốn khám phá câu hỏi mọi người tìm kiếm, tìm góc độ nội dung hoặc nghiên cứu từ khóa/gợi ý về một chủ đề."
 
 ---
 

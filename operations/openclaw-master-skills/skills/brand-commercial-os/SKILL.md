@@ -1,6 +1,10 @@
 ---
 name: brand-commercial-os
 description: 品牌商务谈判全链路自动化系统，生成品牌能力包、GEO知识包、跨平台内容包、报价策略包、分发编排包与谈判总包；适用于平台合作、渠道招商、联名共建等商务场景
+description_en: "The full-link automation system for brand business negotiation generates brand capability packages, GEO knowledge packages, cross-platform content packages, quotation strategy packages, distribution and arrangement packages, and negotiation general packages; suitable for business scenarios such as platform cooperation, channel investment, and joint construction."
+description_ar: "يقوم نظام التشغيل الآلي ذو الارتباط الكامل للتفاوض بشأن أعمال العلامة التجارية بإنشاء حزم قدرات العلامة التجارية، وحزم معرفة GEO، وحزم المحتوى عبر الأنظمة الأساسية، وحزم إستراتيجية عرض الأسعار، وحزم التوزيع والترتيب، وحزم التفاوض العامة؛ مناسبة لسيناريوهات الأعمال مثل التعاون في المنصات واستثمار القنوات والبناء المشترك."
+description_ms: "Sistem automasi penuh rundingan perniagaan jenama, menjana pakej keupayaan jenama, pakej pengetahuan GEO, pakej kandungan merentas platform, pakej strategi sebut harga, pakej orkestrasi pengedaran dan pakej induk rundingan; sesuai untuk kerjasama platform, pelaburan saluran, pembinaan bersama jenama dan senario perniagaan lain"
+description_vi: "Hệ thống tự động hóa toàn bộ quy trình đàm phán thương mại thương hiệu, tạo gói năng lực thương hiệu, gói tri thức GEO, gói nội dung đa nền tảng, gói chiến lược báo giá, gói điều phối phân phối và gói tổng đàm phán; phù hợp cho hợp tác nền tảng, thu hút kênh phân phối, đồng sáng tạo thương hiệu và các tình huống thương mại khác"
 ---
 
 # Brand Commercial OS（品牌商务中枢）

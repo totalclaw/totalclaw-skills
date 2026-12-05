@@ -1,6 +1,10 @@
 ---
 name: "database-designer"
 description: 数据库设计师 - 强大的层级技能
+description_en: "Database designer - powerful hierarchy skill"
+description_ar: "مصمم قاعدة البيانات - مهارة هرمية قوية"
+description_ms: "Pereka Pangkalan Data - Kemahiran Hierarki Berkuasa"
+description_vi: "Nhà thiết kế cơ sở dữ liệu - phân cấp mạnh mẽ Kỹ năng"
 
 ---
 

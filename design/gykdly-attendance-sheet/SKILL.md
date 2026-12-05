@@ -1,6 +1,10 @@
 ---
 name: attendance-sheet
 description: 根据员工工作信息生成 xlsx 格式的专业考勤表。非常适合人力资源、团队管理和日常出勤跟踪。
+description_en: "Generate professional attendance sheets in xlsx format based on Employee work information. Ideal for HR, team management and daily attendance tracking."
+description_ar: "قم بإنشاء أوراق حضور احترافية بتنسيق xlsx استنادًا إلى معلومات عمل الموظفين. مثالي للموارد البشرية وإدارة الفريق وتتبع الحضور اليومي."
+description_ms: "Jana jadual kehadiran profesional dalam format xlsx berdasarkan maklumat kerja Pekerja. Sangat sesuai untuk sumber manusia, pengurusan pasukan dan penjejakan kehadiran harian."
+description_vi: "Tạo bảng chấm công chuyên nghiệp định dạng xlsx dựa trên thông tin công việc Nhân viên. Rất phù hợp cho nhân sự, quản lý nhóm và theo dõi chuyên cần hàng ngày."
 version: 1.0.0
 ---
 

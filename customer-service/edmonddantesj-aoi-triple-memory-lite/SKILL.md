@@ -2,6 +2,10 @@
 name: aoi-triple-memory-lite
 version: 0.1.0
 description: AOI 三重内存（精简版）— 文件搜索 + 决策笔记模板（无插件）。
+description_en: "AOI Triple Memory (Lite) – File Search + Decision Note Template (no plugins)."
+description_ar: "AOI Triple Memory (Lite) – البحث عن الملفات + قالب مذكرة القرار (بدون مكونات إضافية)."
+description_ms: "Memori tiga lapis AOI (versi ringkas) — carian fail + templat nota keputusan (tanpa pemalam)."
+description_vi: "Bộ nhớ ba lớp AOI (phiên bản rút gọn) — tìm kiếm tệp + mẫu ghi chú quyết định (không plugin)."
 author: Aoineco & Co.
 license: MIT
 ---

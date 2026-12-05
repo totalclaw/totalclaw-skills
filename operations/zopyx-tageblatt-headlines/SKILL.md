@@ -1,6 +1,10 @@
 ---
 name: tageblatt-headlines
 description: "从 https://www.tageblatt.de/ 下载并存档每日 Schlagzeilen。当 Master 请求 TAGEBLATT 头条新闻、希望将其保存在本地或需要自动 07:00 工作流程来获取和转发最新头条新闻时使用。"
+description_en: "Download and archive the daily Schlagzeilen from https://www.tageblatt.de/. Used when the Master requests TAGEBLATT headlines, wants to save them locally, or needs an automated 07:00 Workflow process to get and forward the latest headlines."
+description_ar: "قم بتنزيل وأرشفة Schlagzeilen اليومية من https://www.tageblatt.de/. يُستخدم عندما يطلب الرئيس عناوين TAGEBLATT، أو يريد حفظها محليًا، أو يحتاج إلى عملية تلقائية 07:00 سير العمل للحصول على أحدث العناوين وإعادة توجيهها."
+description_ms: "Muat turun dan arkibkan Schlagzeilen harian daripada https://www.tageblatt.de/. Gunakan apabila Master meminta tajuk berita TAGEBLATT, ingin menyimpannya secara setempat atau memerlukan Aliran Kerja automatik 07:00 untuk mendapatkan dan memajukan tajuk berita terkini."
+description_vi: "Tải xuống và lưu trữ Schlagzeilen hàng ngày từ https://www.tageblatt.de/. Dùng khi Master yêu cầu tiêu đề TAGEBLATT, muốn lưu cục bộ hoặc cần lịch tự động 07:00 Quy trình để lấy và chuyển tiếp tiêu đề mới nhất."
 
 ---
 

@@ -2,6 +2,10 @@
 name: freeride
 description: |
   管理来自 OpenRouter for OpenClaw 的免费 AI 模型。按质量自动对模型进行排名，配置速率限制处理的后备，并更新 openclaw.json。当用户提及免费AI、OpenRouter、模型切换、速率限制或希望降低AI成本时使用。
+description_en: "Manage free AI models from OpenRouter for OpenClaw. Automatically rank models by quality, configure rate-limit-handling fallbacks, and update openclaw.json. Use when the user mentions free AI, OpenRouter, model switching, rate limits, or wants to reduce AI costs."
+description_ar: "إدارة نماذج الذكاء الاصطناعي المجانية من OpenRouter لـ OpenClaw. رتّب النماذج تلقائياً حسب الجودة، واضبط الاحتياطي لمعالجة حدود المعدل، وحدّث openclaw.json. يُستخدم عندما يذكر المستخدم الذكاء الاصطناعي المجاني أو OpenRouter أو تبديل النماذج أو حدود المعدل أو يرغب في خفض تكاليف الذكاء الاصطناعي."
+description_ms: "Mengurus model AI percuma daripada OpenRouter untuk OpenClaw. Secara automatik meletakkan kedudukan model mengikut kualiti, mengkonfigurasi sandaran pengendalian had kadar dan mengemas kini openclaw.json. Digunakan apabila pengguna menyebut AI percuma, OpenRouter, pertukaran model, had kadar atau ingin mengurangkan kos AI."
+description_vi: "Quản lý các mô hình AI miễn phí từ OpenRouter cho OpenClaw. Tự động xếp hạng mô hình theo chất lượng, cấu hình dự phòng xử lý giới hạn tốc độ và cập nhật openclaw.json. Sử dụng khi người dùng đề cập đến AI miễn phí, OpenRouter, chuyển đổi mô hình, giới hạn tốc độ hoặc muốn giảm chi phí AI."
 
 ---
 

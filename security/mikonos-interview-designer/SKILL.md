@@ -2,6 +2,13 @@
 name: interview-designer
 description: |
   使用基于证据的方法分析简历并设计面试策略。将面试准备从“阅读简历→提问”转变为“定义标准→取证证据→未来模拟”。结合了杰夫·斯马特（Geoff Smart）的顶级分级、卢·阿德勒（Lou Adler）的基于绩效的招聘以及丹尼尔·卡尼曼（Daniel Kahneman）的偏见控制。在准备面试、创建结构化面试指南或设计问题以验证候选人能力时使用。
+description_en: >-
+  Analyze resumes and design interview strategies using an evidence-based approach. Shifts interview prep from "read resume → ask questions" to "define criteria → gather evidence → simulate the future". Combines Geoff Smart's topgrading, Lou Adler's performance-based hiring, and Daniel Kahneman's bias control. Use when preparing for interviews, creating structured interview guides, or designing questions to verify candidate abilities.
+description_ar: >-
+  استخدم منهجًا قائمًا على الأدلة لتحليل السير الذاتية وتصميم استراتيجية المقابلات. حوّل التحضير للمقابلة من "قراءة السيرة الذاتية ← طرح الأسئلة" إلى "تحديد المعايير ← الأدلة الجنائية ← محاكاة المستقبل". يجمع بين تصنيف جيف سمارت (Geoff Smart) للأداء الأعلى، والتوظيف القائم على الأداء للو ألدر (Lou Adler)، والتحكم في التحيز لدانيال كانمان (Daniel Kahneman). استخدمه عند التحضير للمقابلات أو إنشاء أدلة مقابلات منظمة أو تصميم أسئلة للتحقق من قدرات المرشح.
+description_ms: >-
+  Gunakan pendekatan berasaskan bukti untuk menganalisis resume dan mereka bentuk strategi temu duga. Tukar persediaan temu duga daripada "baca resume→tanya soalan" kepada "takrifkan kriteria→buktikan bukti→simulasi masa depan". Menggabungkan penggredan teratas Jeff Smart, pengambilan berasaskan prestasi Lou Adler dan kawalan berat sebelah Daniel Kahneman. Gunakan semasa menyediakan temu duga, mencipta panduan temu duga berstruktur atau mereka bentuk soalan untuk mengesahkan keupayaan calon.
+description_vi: "Phân tích sơ yếu lý lịch và thiết kế chiến lược phỏng vấn bằng phương pháp dựa trên bằng chứng. Chuyển đổi việc chuẩn bị phỏng vấn từ “đọc sơ yếu lý lịch→đặt câu hỏi” sang “xác định tiêu chí→thu thập bằng chứng→mô phỏng tương lai”. Kết hợp phân loại hàng đầu của Geoff Smart, tuyển dụng dựa trên hiệu suất của Lou Adler và kiểm soát thiên kiến của Daniel Kahneman. Sử dụng khi chuẩn bị phỏng vấn, tạo hướng dẫn phỏng vấn có cấu trúc hoặc thiết kế câu hỏi để xác minh năng lực của ứng viên."
 
 ---
 

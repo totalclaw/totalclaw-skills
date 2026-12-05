@@ -1,6 +1,10 @@
 ---
 name: dnote
 description: 使用 Dnote CLI 保存、检索和管理笔记。当用户想要捕获信息、搜索现有笔记、参考保存的知识或将笔记组织到书中时使用。支持添加笔记、全文搜索、查看书籍/笔记、编辑和删除笔记。非常适合建立个人知识库。
+description_en: "Use Dnote CLI to save, retrieve and manage notes. Use when users want to capture information, search existing notes, reference saved knowledge, or organize notes into a book. Supports adding notes, full-text search, viewing books/notes, editing and deleting notes. Great for building a personal knowledge base."
+description_ar: "استخدم Dnote CLI لحفظ الملاحظات واستردادها وإدارتها. يُستخدم عندما يريد المستخدمون التقاط المعلومات، أو البحث في الملاحظات الموجودة، أو الرجوع إلى المعرفة المحفوظة، أو تنظيم الملاحظات في كتاب. يدعم إضافة الملاحظات والبحث عن النص الكامل وعرض الكتب/الملاحظات وتحرير الملاحظات وحذفها. عظيم لبناء قاعدة المعرفة الشخصية."
+description_ms: "Simpan, dapatkan semula dan urus nota menggunakan Dnote CLI. Gunakan apabila pengguna ingin menangkap maklumat, mencari nota sedia ada, merujuk pengetahuan tersimpan atau menyusun nota ke dalam buku. Menyokong penambahan nota, carian teks penuh, paparan buku/nota, penyuntingan dan pemadaman nota. Sangat sesuai untuk membina pangkalan pengetahuan peribadi."
+description_vi: "Lưu, truy xuất và quản lý ghi chú bằng Dnote CLI. Dùng khi người dùng muốn ghi lại thông tin, tìm kiếm ghi chú hiện có, tham khảo kiến thức đã lưu hoặc sắp xếp ghi chú thành sách. Hỗ trợ thêm ghi chú, tìm kiếm toàn văn, xem sách/ghi chú, chỉnh sửa và xóa ghi chú. Lý tưởng để xây dựng cơ sở kiến thức cá nhân."
 metadata:
   openclaw:
     emoji: '📝'

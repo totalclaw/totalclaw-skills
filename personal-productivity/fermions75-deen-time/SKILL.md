@@ -1,6 +1,10 @@
 ---
 name: deen-time
 description: 获取全球任何地点的每日伊斯兰祈祷 (Salah) 时间、开斋饭和封斋时间表。支持 15 种以上的计算方法、回历和斋月日历。
+description_en: "Get daily Islamic prayer (Salah) times, Iftar and Fasting schedules for any location around the world. Supports more than 15 calculation methods, Hijri and Ramadan calendars."
+description_ar: "احصل على أوقات الصلاة الإسلامية اليومية ومواعيد الإفطار والصيام في أي مكان حول العالم. يدعم أكثر من 15 طريقة حسابية، التقويم الهجري والرمضاني."
+description_ms: "Dapatkan waktu solat (Salah) harian, jadual iftar dan imsak untuk mana-mana lokasi di dunia. Menyokong lebih 15 kaedah pengiraan, kalendar Hijrah dan Ramadan."
+description_vi: "Lấy thời gian cầu nguyện Hồi giáo (Salah) hàng ngày, lịch Iftar và Suhoor cho bất kỳ địa điểm nào trên thế giới. Hỗ trợ hơn 15 phương pháp tính, lịch Hijri và lịch Ramadan."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: compost-tracker
 description: 跟踪堆肥堆、监测温度、记录周转次数并管理有机废物分解。非常适合家庭园丁和小型农场。
+description_en: "Track compost piles, monitor temperatures, record turnover times and manage organic waste decomposition. Great for home gardeners and small farms."
+description_ar: "تتبع أكوام السماد، ومراقبة درجات الحرارة، وتسجيل أوقات الدوران وإدارة تحلل النفايات العضوية. رائعة للاستخدام في البستانيين المنزليين والمزارع الصغيرة."
+description_ms: "Jejak timbunan kompos, pantau suhu, rekod bilangan pusingan dan urus penguraian sisa organik. Sangat sesuai untuk tukang kebun rumah dan ladang kecil."
+description_vi: "Theo dõi đống ủ, giám sát nhiệt độ, ghi số lần đảo và quản lý phân hủy chất thải hữu cơ. Rất phù hợp cho người làm vườn tại nhà và trang trại nhỏ."
 author: johstracke
 version: 1.0.0
 license: MIT

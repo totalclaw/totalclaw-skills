@@ -2,6 +2,14 @@
 name: literature-search
 description: |
   通过 Google Scholar、PubMed、arXiv、IEEE、ACM、Semantic Sc​​​​holar、Scopus 和 Web of Science 查找和编译带有引文列表的学术文献。用于“查找相关文献”、“相关工作”、“引文列表”或“某个主题的关键论文”等请求。
+description_en: >-
+  Find and compile academic literature with citation lists via Google Scholar, PubMed, arXiv, IEEE, ACM, Semantic Scholar, Scopus and Web of Science. For requests like "find relevant literature", "related work", "citation list" or "key papers on a topic".
+description_ar: >-
+  العثور على الأدبيات الأكاديمية وتجميعها مع قوائم الاستشهادات عبر Google Scholar وPubMed وarXiv وIEEE وACM وSemantic Scholar وScopus وWeb of Science. تُستخدم لطلبات مثل "العثور على أدبيات ذات صلة"، "الأعمال ذات الصلة"، "قائمة الاستشهادات" أو "الأوراق الرئيسية حول موضوع ما".
+description_ms: >-
+  Cari dan himpun kesusasteraan akademik dengan senarai petikan melalui Google Scholar, PubMed, arXiv, IEEE, ACM, Semantic Scholar, Scopus dan Web of Science. Untuk permintaan seperti "cari kesusasteraan berkaitan", "kerja berkaitan", "senarai petikan" atau "kertas utama bagi sesuatu topik".
+description_vi: >-
+  Tìm kiếm và biên soạn tài liệu học thuật kèm danh sách trích dẫn qua Google Scholar, PubMed, arXiv, IEEE, ACM, Semantic Scholar, Scopus và Web of Science. Dùng cho các yêu cầu như "tìm tài liệu liên quan", "công trình liên quan", "danh sách trích dẫn" hoặc "các bài báo chính về một chủ đề".
 
 ---
 

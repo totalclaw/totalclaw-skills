@@ -2,6 +2,10 @@
 name: opnsense-admin
 description: |
   通过 API 和 SSH 管理 OPNsense 防火墙、DNS、IDS/IPS 和网络配置。在管理 OPNsense 防火墙、配置 Suricata IDS/IPS、管理未绑定 DNS、创建防火墙规则、备份配置、监控流量或排除网络问题时使用。支持 OPNsense 26.1+ 基于 API 的自动化和 SSH 命令执行。
+description_en: "Manage OPNsense firewall, DNS, IDS/IPS and network configuration via API and SSH. Use when managing OPNsense firewalls, configuring Suricata IDS/IPS, managing Unbound DNS, creating firewall rules, backing up configuration, monitoring traffic or troubleshooting network issues. Supports OPNsense 26.1+ API-based automation and SSH command execution."
+description_ar: "إدارة جدار حماية OPNsense وDNS وIDS/IPS وإعدادات الشبكة عبر API وSSH. استخدمها عند إدارة جدار حماية OPNsense، أو تكوين Suricata IDS/IPS، أو إدارة DNS غير المرتبط، أو إنشاء قواعد جدار الحماية، أو نسخ الإعدادات احتياطيًا، أو مراقبة حركة المرور، أو استكشاف مشكلات الشبكة. تدعم أتمتة OPNsense 26.1+ القائمة على API وتنفيذ أوامر SSH."
+description_ms: "Urus tembok api OPNsense, DNS, IDS/IPS dan konfigurasi rangkaian melalui API dan SSH. Gunakan apabila mengurus tembok api OPNsense, mengkonfigurasi Suricata IDS/IPS, mengurus DNS tidak terikat, mencipta peraturan tembok api, menyandarkan konfigurasi, memantau trafik atau menyelesaikan masalah rangkaian. Menyokong automasi berasaskan API dan pelaksanaan arahan SSH OPNsense 26.1+."
+description_vi: "Quản lý tường lửa OPNsense, DNS, IDS/IPS và cấu hình mạng qua API và SSH. Dùng khi quản lý tường lửa OPNsense, cấu hình Suricata IDS/IPS, quản lý DNS unbound, tạo quy tắc tường lửa, sao lưu cấu hình, giám sát lưu lượng hoặc khắc phục sự cố mạng. Hỗ trợ tự động hóa dựa trên API của OPNsense 26.1+ và thực thi lệnh SSH."
 
 ---
 

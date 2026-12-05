@@ -2,6 +2,14 @@
 name: clawhub
 description: |
   从 ClawHub（公共 OpenClaw 技能注册表）安装、搜索、更新和管理技能。当用户想要通过 slug 安装技能（例如“clawhub install summarise”）、搜索技能、更新已安装的技能或以任何方式管理 ClawHub 技能时使用。
+description_en: >-
+  Install, search, update, and manage skills from ClawHub (the public OpenClaw skill registry). Use when the user wants to install a skill by slug (e.g. "clawhub install summarise"), search skills, update installed skills, or manage ClawHub skills in any way.
+description_ar: >-
+  تثبيت، بحث، تحديث وإدارة المهارات من ClawHub (سجل مهارات OpenClaw العام). يُستخدم عندما يريد المستخدم تثبيت مهارة عبر slug (مثل "clawhub install summarise")، البحث عن مهارات، تحديث المهارات المثبتة أو إدارة مهارات ClawHub بأي طريقة.
+description_ms: >-
+  Pasang, cari, kemas kini dan urus Kemahiran daripada ClawHub (registri Kemahiran OpenClaw awam). Gunakan apabila pengguna ingin memasang Kemahiran melalui slug (contohnya "clawhub install summarise"), mencari Kemahiran, mengemas kini Kemahiran yang dipasang atau mengurus ClawHub Kemahiran dalam apa jua cara.
+description_vi: >-
+  Cài đặt, tìm kiếm, cập nhật và quản lý Kỹ năng từ ClawHub (OpenClaw Kỹ năng công khai). Sử dụng khi người dùng muốn cài đặt Kỹ năng qua slug (ví dụ "clawhub install summarise"), tìm kiếm Kỹ năng, cập nhật Kỹ năng đã cài đặt hoặc quản lý ClawHub Kỹ năng theo bất kỳ cách nào.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: yida-dev
 description: 钉钉宜搭低代码开发助手。用于创建表单和自定义页面、编写 JS 动作面板、使用 JS-API、配置数据源、设计流程自动化。适用于宜搭表单开发、JS 代码调试、API 集成等场景。
+description_en: "DingTalk is a low-code development assistant. Used to create forms and custom pages, write JS action panels, use JS-API, configure data sources, and design process automation. It is suitable for scenarios such as form development, JS code debugging, API integration, etc."
+description_ar: "DingTalk هو مساعد تطوير ذو تعليمات برمجية منخفضة. يُستخدم لإنشاء نماذج وصفحات مخصصة، وكتابة لوحات عمل JS، واستخدام JS-API، وتكوين مصادر البيانات، وأتمتة عملية التصميم. إنها مناسبة لسيناريوهات مثل تطوير النماذج وتصحيح أخطاء كود JS وتكامل API وما إلى ذلك."
+description_ms: "Pembantu pembangunan kod rendah DingTalk YiDa. Untuk mencipta borang dan halaman tersuai, menulis panel tindakan JS, menggunakan JS-API, mengkonfigurasi sumber data, mereka bentuk automasi proses. Sesuai untuk pembangunan borang YiDa, penyahpepijatan kod JS, integrasi API dan sebagainya."
+description_vi: "Trợ lý phát triển low-code DingTalk YiDa. Dùng để tạo biểu mẫu và trang tùy chỉnh, viết bảng hành động JS, sử dụng JS-API, cấu hình nguồn dữ liệu, thiết kế tự động hóa quy trình. Phù hợp cho phát triển biểu mẫu YiDa, gỡ lỗi mã JS, tích hợp API, v.v."
 trigger_phrases:
   - 宜搭
   - yida

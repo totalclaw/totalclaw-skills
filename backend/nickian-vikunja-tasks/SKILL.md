@@ -1,6 +1,10 @@
 ---
 name: vikunja
 description: 在自托管 Vikunja 实例上管理任务和项目。当用户想要创建、查看、完成或管理任务、检查到期或逾期的任务、列出项目或获取任务通知时使用。还可用于待办事项列表、提醒和任务跟踪。
+description_en: "Manage tasks and projects on self-hosted Vikunja instances. Use when users want to create, view, complete, or manage tasks, check for due or overdue tasks, list projects, or get task notifications. Also useful for to-do lists, reminders, and task tracking."
+description_ar: "إدارة المهام والمشاريع على مثيلات Vikunja المستضافة ذاتيًا. يُستخدم عندما يريد المستخدمون إنشاء المهام أو عرضها أو إكمالها أو إدارتها، أو التحقق من المهام المستحقة أو المتأخرة، أو قائمة المشاريع، أو الحصول على إشعارات المهام. مفيد أيضًا لقوائم المهام والتذكيرات وتتبع المهام."
+description_ms: "Urus tugas dan projek pada instans Vikunja yang dihoskan sendiri. Gunakan apabila pengguna ingin mencipta, melihat, menyelesaikan atau mengurus tugas, menyemak tugas yang akan tamat atau lewat, menyenaraikan projek atau mendapatkan pemberitahuan tugas. Juga boleh digunakan untuk senarai tugasan, peringatan dan penjejakan tugas."
+description_vi: "Quản lý nhiệm vụ và dự án trên phiên bản Vikunja tự lưu trữ. Sử dụng khi người dùng muốn tạo, xem, hoàn thành hoặc quản lý nhiệm vụ, kiểm tra nhiệm vụ đến hạn hoặc quá hạn, liệt kê dự án hoặc nhận thông báo nhiệm vụ. Cũng dùng cho danh sách việc cần làm, nhắc nhở và theo dõi nhiệm vụ."
 
 ---
 

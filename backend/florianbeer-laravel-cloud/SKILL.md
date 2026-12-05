@@ -1,6 +1,10 @@
 ---
 name: laravel-cloud
 description: 通过 API 管理 Laravel Cloud 基础设施 — 应用程序、环境、部署、数据库、缓存、域、扩展、命令、存储和 WebSocket。
+description_en: "Manage Laravel Cloud infrastructure via API — applications, environments, deployments, databases, caches, domains, scaling, commands, storage and WebSocket."
+description_ar: "إدارة بنية Laravel Cloud التحتية عبر API — التطبيقات، البيئات، عمليات النشر، قواعد البيانات، التخزين المؤقت، النطاقات، الإضافات، الأوامر، التخزين و WebSocket."
+description_ms: "Urus infrastruktur Laravel Cloud melalui API — aplikasi, persekitaran, penggunaan, pangkalan data, cache, domain, penskalaan, arahan, storan dan WebSocket."
+description_vi: "Quản lý hạ tầng Laravel Cloud qua API — ứng dụng, môi trường, triển khai, cơ sở dữ liệu, bộ nhớ đệm, tên miền, tiện ích mở rộng, lệnh, lưu trữ và WebSocket."
 metadata:
   openclaw:
     requires:

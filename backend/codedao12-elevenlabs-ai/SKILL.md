@@ -1,6 +1,10 @@
 ---
 name: elevenlabs-ai
 description: ElevenLabs API 的 OpenClaw 技能：文本转语音、语音转语音、实时语音转文本、语音/模型和对话工作流程。
+description_en: "ElevenLabs API's OpenClaw skill: text-to-speech, speech-to-speech, real-time speech-to-text, voices/models and conversation workflows."
+description_ar: "مهارة OpenClaw لـ ElevenLabs API: تحويل النص إلى كلام، وتحويل الكلام إلى كلام، وتحويل الكلام إلى نص في الوقت الفعلي، والأصوات/النماذج، وسير عمل المحادثة."
+description_ms: "Kemahiran OpenClaw untuk ElevenLabs API: teks ke pertuturan, pertuturan ke pertuturan, pertuturan ke teks masa nyata, suara/model dan aliran kerja sembang."
+description_vi: "OpenClaw Kỹ năng của ElevenLabs API: chuyển văn bản thành giọng nói, chuyển giọng nói thành giọng nói, chuyển giọng nói thành văn bản thời gian thực, giọng nói/mô hình và quy trình Quy trình Trò chuyện."
 
 ---
 

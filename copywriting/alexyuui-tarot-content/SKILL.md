@@ -2,6 +2,13 @@
 name: tarot-content
 description: |
   为社交媒体生成塔罗 × 占星内容 — 每周星座运势脚本、塔罗牌分布、视频脚本和封面艺术。当要求“创建塔罗牌内容”、“每周星座运势”、“塔罗牌解读脚本”、“十二生肖视频”、“占星内容日历”、“塔罗牌展开设计”或“星座运势视频脚本”时使用。支持 12 个星座的每周读数、事件驱动的特别节目（逆行、日食、合相）和多平台格式（YouTube Shorts、TikTok、Instagram、博客）。
+description_en: >-
+  Generate tarot × astrology content for social media—weekly horoscope scripts, tarot spreads, video scripts, and cover art. Use when asked to "create tarot content," "weekly horoscope," "tarot reading script," "zodiac video," "astrology content calendar," "tarot spread design," or "horoscope video script." Supports weekly readings for 12 zodiac signs, event-driven specials (retrogrades, eclipses, conjunctions), and multi-platform formats (YouTube Shorts, TikTok, Instagram, blog).
+description_ar: >-
+  توليد محتوى التاروت × التنجيم لوسائل التواصل الاجتماعي — نصوص الأبراج الأسبوعية، توزيعات بطاقات التاروت، نصوص الفيديو وفن الغلاف. يُستخدم عند طلب "إنشاء محتوى تاروت"، "الأبراج الأسبوعية"، "نص قراءة التاروت"، "فيديو الأبراج"، "تقويم محتوى التنجيم"، "تصميم توزيع التاروت" أو "نص فيديو الأبراج". يدعم القراءات الأسبوعية لـ 12 برجًا، برامج خاصة مدفوعة بالأحداث (التراجع، الكسوف، الاقتران) وتنسيقات متعددة المنصات (YouTube Shorts، TikTok، Instagram، المدونات).
+description_ms: "Hasilkan kandungan tarot × astrologi untuk media sosial — skrip horoskop mingguan, susunan kad tarot, skrip video dan seni muka depan. Gunakan apabila diminta untuk 'cipta kandungan kad tarot', 'horoskop mingguan', 'skrip bacaan tarot', 'video zodiak', 'kalendar kandungan astrologi', 'reka bentuk hamparan tarot' atau 'skrip video horoskop'. Menyokong bacaan mingguan 12 zodiak, program khas berasaskan peristiwa (retrograd, gerhana, konjungsi) dan format berbilang platform (YouTube Shorts, TikTok, Instagram, blog)."
+description_vi: >-
+  Tạo nội dung Tarot × Chiêm tinh cho mạng xã hội — kịch bản tử vi hàng tuần, trải bài Tarot, kịch bản video và ảnh bìa. Dùng khi được yêu cầu "tạo nội dung Tarot", "tử vi hàng tuần", "kịch bản đọc bài Tarot", "video 12 con giáp", "lịch nội dung chiêm tinh", "thiết kế trải bài Tarot" hoặc "kịch bản video tử vi". Hỗ trợ đọc hàng tuần cho 12 cung hoàng đạo, chương trình đặc biệt theo sự kiện (nghịch hành, nhật thực, giao hội) và định dạng đa nền tảng (YouTube Shorts, TikTok, Instagram, blog).
 
 ---
 

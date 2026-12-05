@@ -1,6 +1,10 @@
 ---
 name: clawdhub-reskill-usage
 description: 教 AI 代理如何使用 reskill — 一个基于 Git 的 AI 代理技能包管理器。涵盖 CLI 命令、安装格式、配置、发布和常见工作流程。
+description_en: "Teach AI agents how to use reskill — a Git-based package manager for AI agents. Covers CLI commands, installation formats, configuration, distribution, and common Workflow procedures."
+description_ar: "قم بتعليم وكلاء الذكاء الاصطناعي كيفية استخدام reskill — مدير الحزم المستند إلى Git لوكلاء الذكاء الاصطناعي. يغطي أوامر CLI وتنسيقات التثبيت والتكوين والتوزيع وإجراءات سير العمل الشائعة."
+description_ms: "Ajar ejen AI cara menggunakan reskill — pengurus pakej Kemahiran ejen AI berasaskan Git. Merangkumi arahan CLI, format pemasangan, konfigurasi, penerbitan dan aliran kerja Aliran Kerja biasa."
+description_vi: "Dạy AI agent cách dùng reskill — trình quản lý gói Kỹ năng cho AI agent dựa trên Git. Bao gồm lệnh CLI, định dạng cài đặt, cấu hình, phát hành và quy trình Quy trình thường gặp."
 version: 0.1.0
 author: reskill
 tags:

@@ -1,6 +1,10 @@
 ---
 name: post-job
 description: 在 LinkedIn、Indeed、Ziprecruiter 等 20 多个招聘网站上发布免费招聘广告，通过电子邮件接收申请人简历。
+description_en: "Post a free job ad on 20+ job sites including LinkedIn, Indeed, Ziprecruiter and more, and receive applicant resumes via email."
+description_ar: "انشر إعلان وظائف مجانيًا على أكثر من 20 موقعًا للتوظيف، بما في ذلك LinkedIn وIndeed وZiprecruiter والمزيد، واحصل على السيرة الذاتية لمقدمي الطلبات عبر البريد الإلكتروني."
+description_ms: "Hantar iklan pekerjaan percuma di lebih 20 laman pekerjaan seperti LinkedIn, Indeed, Ziprecruiter dan terima resume pemohon melalui e-mel."
+description_vi: "Đăng tin tuyển dụng miễn phí trên hơn 20 trang tuyển dụng như LinkedIn, Indeed, Ziprecruiter và nhận hồ sơ ứng viên qua email."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: breakdown-feature-implementation
 description: 提示创建详细的功能实现计划，遵循 Epoch monorepo 结构。
+description_en: "Tip to create a detailed feature implementation plan, following the Epoch monorepo structure."
+description_ar: "نصيحة لإنشاء خطة تفصيلية لتنفيذ الميزات، باتباع بنية Epoch monorepo."
+description_ms: "Petunjuk: cipta pelan pelaksanaan ciri terperinci, ikut struktur monorepo Epoch."
+description_vi: "Gợi ý tạo kế hoạch triển khai tính năng chi tiết, tuân theo cấu trúc monorepo Epoch."
 
 ---
 

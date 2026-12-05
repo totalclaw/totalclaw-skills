@@ -2,6 +2,10 @@
 name: workflow-tools
 version: 1.4.0
 description: 通过循环检测、并行决策和文件大小分析更智能地工作
+description_en: "Work smarter with loop detection, parallel decision-making and file size analysis"
+description_ar: "يمكنك العمل بشكل أكثر ذكاءً من خلال اكتشاف الحلقات واتخاذ القرارات المتوازية وتحليل حجم الملف"
+description_ms: "Bekerja dengan lebih bijak melalui pengesanan gelung, keputusan selari dan analisis saiz fail"
+description_vi: "Làm việc thông minh hơn với phát hiện vòng lặp, quyết định song song và phân tích kích thước tệp"
 author: Live Neon <contact@liveneon.dev>
 homepage: https://github.com/live-neon/skills/tree/main/agentic/workflow-tools
 repository: leegitw/workflow-tools

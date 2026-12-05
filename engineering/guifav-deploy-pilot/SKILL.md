@@ -1,6 +1,10 @@
 ---
 name: deploy-pilot
 description: 管理完整的部署周期 - 构建验证、GitHub 推送、Vercel 部署和运行状况检查
+description_en: "Manage the complete deployment cycle - build verification, GitHub push, Vercel deployment and health checks"
+description_ar: "إدارة دورة النشر الكاملة - التحقق من البناء، GitHub الدفع، ونشر Vercel والفحوصات الصحية"
+description_ms: "Mengurus kitaran penggunaan penuh - pengesahan binaan, tolakan GitHub, penggunaan Vercel dan pemeriksaan status kesihatan"
+description_vi: "Quản lý toàn bộ chu kỳ triển khai - xác minh bản dựng, đẩy GitHub, triển khai Vercel và kiểm tra tình trạng"
 user-invocable: true
 ---
 

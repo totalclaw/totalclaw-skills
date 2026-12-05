@@ -1,6 +1,10 @@
 ---
 name: unbrowser
 description: 无需启动 Chrome 即可进行廉价的首次网络浏览 — 获取 SSR 页面、跟踪链接、查询 DOM、运行 JS、检测机器人墙挑战。当页面无法无头提供时，升级到 OpenClaw 的托管浏览器。
+description_en: "Get cheap first web browsing without launching Chrome — get SSR pages, follow links, query the DOM, run JS, detect bot wall challenges. Upgrade to OpenClaw's hosting browser when the page cannot be served headless."
+description_ar: "احصل على أول تصفح للويب بسعر رخيص دون تشغيل Chrome - احصل على صفحات SSR، واتبع الروابط، واستعلم عن DOM، وقم بتشغيل JS، واكتشف تحديات جدار الروبوت. قم بالترقية إلى متصفح استضافة OpenClaw عندما لا يمكن تقديم الصفحة بدون رأس."
+description_ms: "Pelayaran web pertama yang murah tanpa melancarkan Chrome — dapatkan halaman SSR, ikut pautan, siasat DOM, jalankan JS, kesan cabaran dinding bot. Apabila halaman tidak dapat disediakan tanpa kepala, naik taraf ke pelayar terurus OpenClaw."
+description_vi: "Duyệt web lần đầu tiết kiệm chi phí mà không cần khởi chạy Chrome — lấy trang SSR, theo dõi liên kết, truy vấn DOM, chạy JS, phát hiện thử thách tường chặn bot. Nâng cấp lên trình duyệt được quản lý của OpenClaw khi trang không thể phục vụ không giao diện."
 version: 0.0.10
 tags:
   - browser

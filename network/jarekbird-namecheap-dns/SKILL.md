@@ -1,6 +1,10 @@
 ---
 name: namecheap-dns
 description: Namecheap 域的安全 DNS 记录管理。通过自动安全检查和试运行模式获取、添加、删除、备份和恢复 DNS 记录。防止通过 Namecheap API 的破坏性 setHosts 方法意外删除 DNS 记录。
+description_en: "Secure DNS record management for Namecheap domains. Obtain, add, delete, back up and restore DNS records with automated security checks and staging mode. Prevent accidental deletion of DNS records via the destructive setHosts method of Namecheap API."
+description_ar: "إدارة سجلات DNS الآمنة لنطاقات Namecheap. يمكنك الحصول على سجلات DNS وإضافتها وحذفها ونسخها احتياطيًا واستعادتها من خلال عمليات فحص الأمان التلقائية ووضع التدريج. منع الحذف غير المقصود لسجلات DNS عبر طريقة setHosts المدمرة الخاصة بـ Namecheap API."
+description_ms: "Pengurusan rekod DNS selamat untuk domain Namecheap. Dapatkan, tambah, padam, sandarkan dan pulihkan rekod DNS melalui semakan keselamatan automatik dan mod percubaan. Elakkan pemadaman rekod DNS secara tidak sengaja melalui kaedah setHosts yang merosakkan Namecheap API."
+description_vi: "Quản lý bản ghi DNS an toàn cho tên miền Namecheap. Lấy, thêm, xóa, sao lưu và khôi phục bản ghi DNS qua kiểm tra an toàn tự động và chế độ chạy thử. Ngăn xóa nhầm bản ghi DNS qua phương thức setHosts phá hủy của Namecheap API."
 homepage: https://www.namecheap.com/support/api/
 metadata:
   {

@@ -2,6 +2,10 @@
 name: windsurf-cascade
 version: 1.0.0
 description: 使用 Windsurf IDE 及其 Cascade AI 代理执行各种软件工程任务的综合技能（更新了 2026 年功能，包括技能、工作流程、内存、MCP 和多代理会话）。
+description_en: "Comprehensive Skill using Windsurf IDE and its Cascade AI agent to perform various software engineering tasks (updated for 2026 functionality including Skill, Workflow, memory, MCP, and multi-agent Session)."
+description_ar: "مهارة شاملة تستخدم Windsurf IDE ووكيل Cascade AI الخاص به لتنفيذ مهام هندسة البرمجيات المختلفة (تم تحديثها بوظائف 2026 بما في ذلك المهارات، سير العمل، الذاكرة، MCP، وجلسات الوكلاء المتعددين)."
+description_ms: "Kemahiran Komprehensif menggunakan Windsurf IDE dan ejen AI Cascade-nya untuk melaksanakan pelbagai tugas kejuruteraan perisian (dikemas kini untuk fungsi 2026 termasuk Skill, Workflow, memori, MCP, dan Sesi berbilang ejen)."
+description_vi: "Hướng dẫn toàn diện về việc sử dụng Windsurf IDE và tác nhân AI Cascade của nó để thực hiện các tác vụ kỹ thuật phần mềm khác nhau (cập nhật tính năng 2026, bao gồm Kỹ năng, Quy trình trình, bộ nhớ, MCP và đa tác nhân Phiên)."
 author: Lucas Carrijo
 ---
 

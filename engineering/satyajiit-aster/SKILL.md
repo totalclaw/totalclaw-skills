@@ -2,6 +2,10 @@
 name: aster
 version: 0.1.13
 description: 您的 AI CoPilot 在移动设备上 — 或者为您的 AI 提供自己的手机。通过 MCP 拨打电话、发送短信、通过 TTS 通话、自动化 UI、管理文件、搜索媒体以及 40 多种工具。开源、自托管、隐私第一。
+description_en: "CoPilot your AI on a mobile device — or give your AI its own phone. Make calls, send SMS, talk via TTS, automate UI, manage files, search media and 40+ tools via MCP. Open source, self-hosted, privacy first."
+description_ar: "قم بتشغيل برنامج CoPilot للذكاء الاصطناعي الخاص بك على جهاز محمول - أو امنح الذكاء الاصطناعي الخاص بك هاتفًا خاصًا به. قم بإجراء المكالمات وإرسال الرسائل القصيرة والتحدث عبر TTS وأتمتة واجهة المستخدم وإدارة الملفات والبحث في الوسائط وأكثر من 40 أداة عبر MCP. مفتوح المصدر، مستضاف ذاتيًا، الخصوصية أولاً."
+description_ms: "AI CoPilot anda pada peranti mudah alih — atau berikan AI anda telefon sendiri. Buat panggilan, hantar SMS, bercakap melalui TTS, automasi UI, urus fail, cari media dan lebih 40 alat melalui MCP. Sumber terbuka, hos kendiri, privasi diutamakan."
+description_vi: "AI CoPilot của bạn trên thiết bị di động — hoặc cấp cho AI của bạn một chiếc điện thoại riêng. Thực hiện cuộc gọi, gửi SMS, gọi qua TTS, tự động hóa UI, quản lý tệp, tìm kiếm phương tiện và hơn 40 công cụ khác thông qua MCP. Mã nguồn mở, tự lưu trữ, ưu tiên quyền riêng tư."
 homepage: https://aster.theappstack.in
 metadata: {"aster":{"category":"device-control","requires":{"bins":["node"]},"mcp":{"type":"http","url":"http://localhost:5988/mcp"}}}
 ---

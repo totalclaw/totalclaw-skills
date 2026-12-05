@@ -1,6 +1,10 @@
 ---
 name: cheat-code
 description: 让您的经纪人的才华无限。告诉你的经纪人你想要什么。观看它交付。
+description_en: "Let your agent’s talents know no bounds. Tell your agent what you want. Watch it delivered."
+description_ar: "دع مواهب وكيلك لا تعرف حدودًا. أخبر وكيلك بما تريد. مشاهدته تسليمها."
+description_ms: "Biarkan bakat ejen anda tanpa had. Beritahu ejen anda apa yang anda mahu. Lihat ia menyempurnakannya."
+description_vi: "Để tài năng của agent của bạn không giới hạn. Nói với agent của bạn điều bạn muốn. Xem nó hoàn thành."
 metadata:
   openclaw:
     requires:

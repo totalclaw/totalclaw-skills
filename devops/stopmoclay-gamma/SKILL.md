@@ -2,6 +2,13 @@
 name: gamma
 description: |
   使用 Gamma.app API 生成人工智能驱动的演示文稿、文档和社交帖子。当用户要求创建演示文稿、宣传资料、幻灯片、文档或社交媒体轮播时使用。触发诸如“创建有关 X 的演示文稿”、“制作宣传材料”、“生成幻灯片”或“创建有关 X 的 Gamma”等请求。
+description_en: >-
+  Use Gamma.app API to generate AI-powered presentations, documents, and social posts. Use when users ask to create presentations, pitch materials, slides, documents, or social media carousels. Triggers on requests like "create a presentation about X", "make pitch materials", "generate slides", or "create a Gamma about X".
+description_ar: >-
+  استخدم Gamma.app API لتوليد عروض تقديمية ومستندات ومنشورات اجتماعية مدعومة بالذكاء الاصطناعي. استخدمه عندما يطلب المستخدم إنشاء عرض تقديمي، أو مواد ترويجية، أو شرائح، أو مستندات، أو دوّارات وسائل التواصل الاجتماعي. يُفعَّل لطلبات مثل "أنشئ عرضًا تقديميًا حول X"، أو "أنشئ مواد ترويجية"، أو "ولّد شرائح"، أو "أنشئ Gamma حول X".
+description_ms: >-
+  Jana pembentangan, dokumen dan catatan sosial berkuasa AI menggunakan API Gamma.app. Gunakan apabila pengguna meminta untuk mencipta pembentangan, bahan promosi, slaid, dokumen atau karusel media sosial. Mencetuskan permintaan seperti "cipta pembentangan tentang X", "buat bahan promosi", "jana slaid" atau "cipta Gamma tentang X".
+description_vi: "Tạo bài thuyết trình, tài liệu và bài đăng mạng xã hội do AI tạo bằng Gamma.app API. Dùng khi người dùng yêu cầu tạo bài thuyết trình, tài liệu quảng cáo, slide, tài liệu hoặc băng chuyền mạng xã hội. Kích hoạt các yêu cầu như “tạo bài thuyết trình về X”, “làm tài liệu quảng cáo”, “tạo slide” hoặc “tạo Gamma về X”."
 metadata: {"clawdbot":{"requires":{"env":["GAMMA_API_KEY"]}}}
 ---
 

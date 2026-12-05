@@ -1,6 +1,10 @@
 ---
 name: orgo-desktop-control
 description: 使用 orgo_client Python SDK 配置和控制 Orgo 云计算机。在启动远程桌面、自动化浏览器、远程运行 bash/python、与 UI 交互、管理文件或控制流时使用。
+description_en: "Use orgo_client Python SDK to configure and control Orgo cloud computers. Use when launching a remote desktop, automating a browser, running bash/python remotely, interacting with the UI, managing files or control flow."
+description_ar: "استخدم orgo_client Python SDK لتكوين أجهزة كمبيوتر Orgo السحابية والتحكم فيها. يُستخدم عند تشغيل سطح مكتب بعيد، أو أتمتة المتصفح، أو تشغيل bash/python عن بُعد، أو التفاعل مع واجهة المستخدم، أو إدارة الملفات، أو التحكم في التدفق."
+description_ms: "Gunakan orgo_client Python SDK untuk mengkonfigurasi dan mengawal komputer awan Orgo. Gunakan apabila memulakan desktop jauh, mengautomasikan pelayar, menjalankan bash/python dari jauh, berinteraksi dengan UI, mengurus fail atau mengawal aliran."
+description_vi: "Cấu hình và điều khiển máy tính đám mây Orgo bằng orgo_client Python SDK. Sử dụng khi khởi động desktop từ xa, tự động hóa trình duyệt, chạy bash/python từ xa, tương tác với UI, quản lý tệp hoặc điều khiển luồng."
 compatibility: Requires internet access and ORGO_API_KEY.
 metadata:
   author: custom

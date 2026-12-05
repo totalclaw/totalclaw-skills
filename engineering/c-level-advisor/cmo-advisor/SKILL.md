@@ -1,6 +1,10 @@
 ---
 name: "cmo-advisor"
 description: "Marketing leadership for scaling companies. Brand positioning, growth model design, marketing budget allocation, and marketing org design. Use when designing brand strategy, selecting growth models (PLG vs sales-led vs community-led), allocating marketing budgets, building marketing teams, or when user mentions CMO, brand strategy, growth model, CAC, LTV, channel mix, or marketing ROI."
+description_zh: "面向规模化公司的营销领导力。品牌定位、增长模型设计、营销预算分配和营销组织设计。适用于设计品牌策略、选择增长模型（PLG 对比销售主导对比社区主导）、分配营销预算、组建营销团队，或用户提及 CMO、品牌策略、增长模型、CAC、LTV、渠道组合或营销 ROI 的场景。"
+description_ar: "قيادة التسويق للشركات المتوسعة. تموضع العلامة التجارية، وتصميم نموذج النمو، وتخصيص ميزانية التسويق، وتصميم التنظيم التسويقي. استخدمه عند تصميم استراتيجية العلامة التجارية، أو اختيار نماذج النمو (PLG مقابل قيادة المبيعات مقابل قيادة المجتمع)، أو تخصيص ميزانيات التسويق، أو بناء فرق التسويق، أو عندما يذكر المستخدم CMO، أو استراتيجية العلامة التجارية، أو نموذج النمو، أو CAC، أو LTV، أو مزيج القنوات، أو عائد الاستثمار التسويقي."
+description_ms: "Kepimpinan pemasaran untuk syarikat yang berkembang. Kedudukan jenama, reka bentuk model pertumbuhan, peruntukan belanjawan pemasaran dan reka bentuk organisasi pemasaran. Gunakan semasa mereka bentuk strategi jenama, memilih model pertumbuhan (PLG berbanding dipacu jualan berbanding dipacu komuniti), memperuntukkan belanjawan pemasaran, membina pasukan pemasaran, atau apabila pengguna menyebut CMO, strategi jenama, model pertumbuhan, CAC, LTV, campuran saluran atau ROI pemasaran."
+description_vi: "Lãnh đạo marketing cho công ty đang mở rộng. Định vị thương hiệu, thiết kế mô hình tăng trưởng, phân bổ ngân sách marketing và thiết kế tổ chức marketing. Dùng khi thiết kế chiến lược thương hiệu, chọn mô hình tăng trưởng (PLG so với dẫn dắt bởi bán hàng so với dẫn dắt bởi cộng đồng), phân bổ ngân sách marketing, xây dựng đội marketing, hoặc khi người dùng nhắc đến CMO, chiến lược thương hiệu, mô hình tăng trưởng, CAC, LTV, hỗn hợp kênh hoặc ROI marketing."
 license: MIT
 metadata:
   version: 1.0.0

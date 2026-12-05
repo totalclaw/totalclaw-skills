@@ -1,6 +1,10 @@
 ---
 name: aikek-api
 description: 访问 AIKEK API 以进行加密/DeFi 研究和图像生成。使用 Solana 钱包进行身份验证，查询知识引擎以获取实时市场数据和新闻，生成图像。
+description_en: "Visit AIKEK API for crypto/DeFi research and image generation. Use the Solana wallet for authentication, query knowledge Engine for real-time market data and news, and generate images."
+description_ar: "الوصول إلى AIKEK API لإجراء أبحاث التشفير/التمويل اللامركزي وإنشاء الصور. استخدم محفظة Solana للمصادقة، واستعلم من محرك المعرفة للحصول على بيانات وأخبار السوق في الوقت الفعلي، وأنشئ الصور."
+description_ms: "Akses AIKEK API untuk penyelidikan kripto/DeFi dan penjanaan imej. Gunakan dompet Solana untuk pengesahan identiti, query pengetahuan Enjin untuk data pasaran dan berita masa nyata, jana imej."
+description_vi: "Truy cập AIKEK API để nghiên cứu mã hóa/DeFi và tạo hình ảnh. Xác thực bằng ví Solana, truy vấn kiến thức Công cụ để lấy dữ liệu thị trường và tin tức thời gian thực, tạo hình ảnh."
 license: MIT
 compatibility: "Requires Python 3.10+ with solders and requests packages. Environment variables: AIKEK_PRIVATE_KEY (Solana keypair hex), AIKEK_API_TOKEN (API bearer token)."
 metadata:

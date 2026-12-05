@@ -1,6 +1,10 @@
 ---
 name: jenkins
 description: 通过 REST API 与 Jenkins CI/CD 服务器交互。当您需要触发构建、检查构建状态、查看控制台输出、管理作业或监视 Jenkins 节点和队列时使用。支持通过环境变量部署到不同的Jenkins实例。
+description_en: "Interact with the Jenkins CI/CD server via REST API. Use when you need to trigger a build, check build status, view console output, manage jobs, or monitor Jenkins nodes and queues. Supports deployment to different Jenkins instances through environment variables."
+description_ar: "تفاعل مع خادم Jenkins CI/CD عبر REST API. يُستخدم عندما تحتاج إلى تشغيل بناء، أو التحقق من حالة البناء، أو عرض مخرجات وحدة التحكم، أو إدارة المهام، أو مراقبة عقد Jenkins وقوائم الانتظار. يدعم النشر إلى مثيلات Jenkins المختلفة من خلال متغيرات البيئة."
+description_ms: "Berinteraksi dengan pelayan Jenkins CI/CD melalui REST API. Gunakan apabila anda perlu mencetuskan binaan, menyemak status binaan, melihat output konsol, mengurus kerja atau memantau nod dan baris gilir Jenkins. Menyokong penggunaan ke instans Jenkins berbeza melalui pemboleh ubah persekitaran."
+description_vi: "Tương tác với máy chủ Jenkins CI/CD qua REST API. Sử dụng khi bạn cần kích hoạt bản dựng, kiểm tra trạng thái bản dựng, xem đầu ra bảng điều khiển, quản lý công việc hoặc giám sát các nút và hàng đợi Jenkins. Hỗ trợ triển khai đến các phiên bản Jenkins khác nhau qua biến môi trường."
 
 ---
 

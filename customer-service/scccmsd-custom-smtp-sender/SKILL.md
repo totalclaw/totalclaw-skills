@@ -1,6 +1,14 @@
 ---
 name: custom-smtp-sender
 description: 利用“/home/bb/.openclaw/smtp-config.json”中现有的 SMTP 配置发送支持 Markdown、HTML 文本和附件的电子邮件的技能。包括重试逻辑和日志记录。
+description_en: >-
+  Leverage the existing SMTP configuration in "/home/bb/.openclaw/smtp-config.json" to send Skill for emails that support Markdown, HTML text, and attachments. Includes retry logic and logging.
+description_ar: >-
+  استفد من تكوين SMTP الموجود في "/home/bb/.openclaw/smtp-config.json" لإرسال مهارة لرسائل البريد الإلكتروني التي تدعم Markdown ونص HTML والمرفقات. يتضمن منطق إعادة المحاولة والتسجيل.
+description_ms: >-
+  Gunakan Kemahiran sedia ada dalam "/home/bb/.openclaw/smtp-config.json" untuk menghantar e-mel sokongan Markdown, teks HTML dan lampiran. Termasuk logik cuba semula dan pengelogan.
+description_vi: >-
+  Sử dụng cấu hình SMTP hiện có trong "/home/bb/.openclaw/smtp-config.json" để gửi email hỗ trợ Markdown, văn bản HTML và tệp đính kèm thông qua Kỹ năng. Bao gồm logic thử lại và ghi nhật ký.
 
 ---
 

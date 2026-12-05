@@ -1,6 +1,10 @@
 ---
 name: fitbit
 description: 查询 Fitbit 健康数据，包括睡眠、心率、活动、SpO2 和呼吸频率。当用户询问他们的健康状况、睡眠质量、步数或健康指标时使用。
+description_en: "Query Fitbit health data, including sleep, heart rate, activity, SpO2, and respiratory rate. Used when users ask about their health, sleep quality, step count, or health metrics."
+description_ar: "الاستعلام عن البيانات الصحية لـ Fitbit، بما في ذلك النوم ومعدل ضربات القلب والنشاط وSPO2 ومعدل التنفس. يتم استخدامه عندما يسأل المستخدمون عن صحتهم أو جودة نومهم أو عدد خطواتهم أو مقاييسهم الصحية."
+description_ms: "Kueri data kesihatan Fitbit, termasuk tidur, kadar denyutan jantung, aktiviti, SpO2 dan kadar pernafasan. Gunakan apabila pengguna bertanya tentang kesihatan, kualiti tidur, langkah atau metrik kesihatan mereka."
+description_vi: "Truy vấn dữ liệu sức khỏe Fitbit, gồm giấc ngủ, nhịp tim, hoạt động, SpO2 và nhịp thở. Dùng khi người dùng hỏi về tình trạng sức khỏe, chất lượng giấc ngủ, số bước hoặc chỉ số sức khỏe."
 homepage: https://www.fitbit.com
 metadata:
   clawdbot:

@@ -2,6 +2,10 @@
 name: deAPI AI Media Suite (Community)
 description: |
   市场上最便宜的人工智能媒体 API。生成图像 (Flux)、音乐 (AceStep)、语音克隆语音、转录视频/音频、OCR、视频生成、背景去除、升级、风格转换和提示增强 — 所有这些都通过一个统一的 API 实现。注册时免费获得 5 美元积分。
+description_en: "The cheapest AI media API on the market. Generate images (Flux), music (AceStep), voice-cloned speech, transcribe video/audio, OCR, video generation, background removal, upscaling, style transfer, and prompt enhancement — all through one unified API. Get $5 in free credits when you sign up."
+description_ar: "أرخص وسائط ذكاء اصطناعي في السوق API. توليد الصور (Flux)، والموسيقى (AceStep)، والأصوات المستنسخة، ونسخ الفيديو/الصوت، والتعرف الضوئي على الحروف، وتوليد الفيديو، وإزالة الخلفية، والترقية، وتحويل النمط، وتعزيز المطالبات — كل ذلك عبر API موحّد. احصل على 5 دولارات رصيد مجانًا عند التسجيل."
+description_ms: "API media AI termurah di pasaran. Jana imej (Flux), muzik (AceStep), klon suara, transkripsi video/audio, OCR, penjanaan video, buang latar belakang, naik taraf, tukar gaya dan penambahbaikan gesaan — semuanya melalui satu API bersepadu. Dapat 5 dolar kredit percuma semasa mendaftar."
+description_vi: "API phương tiện AI rẻ nhất trên thị trường. Tạo hình ảnh (Flux), nhạc (AceStep), nhân bản giọng nói, chép lời video/âm thanh, OCR, tạo video, xóa nền, nâng cấp, chuyển đổi phong cách và tăng cường gợi ý — tất cả qua một API thống nhất. Nhận 5 đô la tín dụng miễn phí khi đăng ký."
 homepage: https://deapi.ai
 source: https://github.com/zrewolwerowanykaloryfer/deapi-clawdbot-skill
 author: zrewolwerowanykaloryfer

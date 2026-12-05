@@ -2,6 +2,14 @@
 name: kosmi-dj
 description: |
   当用户请求“在 Kosmi 中播放视频”、“对视频进行排队”、“在 Kosmi 中进行 DJ”、“启动视频 DJ”、“在 Kosmi 中循环视频”、“连接到 Kosmi 房间”、“在 Kosmi 中播放 YouTube”、“停止 DJ 循环”、“将视频添加到队列”、“成为我的视频 DJ”或需要通过代理浏览器自动化控制 Kosmi 观看派对房间的指导时，应使用此技能。
+description_en: >-
+  Use this skill when the user requests "play a video in Kosmi," "queue a video," "DJ videos in Kosmi," "start a video DJ," "loop a video in Kosmi," "connect to a Kosmi room," "play YouTube in Kosmi," "stop the DJ loop," "add a video to the queue," "be my video DJ," or needs guidance on controlling a Kosmi watch party room via proxy browser automation.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تشغيل فيديو في Kosmi" أو "وضع فيديو في قائمة الانتظار" أو "DJ فيديو في Kosmi" أو "بدء DJ فيديو" أو "تكرار فيديو في Kosmi" أو "الاتصال بغرفة Kosmi" أو "تشغيل YouTube في Kosmi" أو "إيقاف حلقة DJ" أو "إضافة فيديو إلى قائمة الانتظار" أو "كن DJ الفيديو الخاص بي" أو يحتاج إلى إرشادات للتحكم في غرف حفلات المشاهدة في Kosmi عبر أتمتة المتصفح بالوكيل.
+description_ms: >-
+  Gunakan Kemahiran ini apabila pengguna meminta "mainkan video dalam Kosmi", "bariskan video", "buat DJ dalam Kosmi", "mulakan DJ video", "ulang video dalam Kosmi", "sambung ke bilik Kosmi", "mainkan YouTube dalam Kosmi", "hentikan gelung DJ", "tambah video ke baris gilir", "jadilah DJ video saya" atau memerlukan panduan untuk mengawal bilik pesta tontonan Kosmi melalui automasi pelayar proksi.
+description_vi: >-
+  Dùng Kỹ năng này khi người dùng yêu cầu "phát video trong Kosmi", "xếp hàng video", "làm DJ trong Kosmi", "khởi động DJ video", "lặp video trong Kosmi", "kết nối với phòng Kosmi", "phát YouTube trong Kosmi", "dừng lặp DJ", "thêm video vào hàng đợi", "trở thành DJ video của tôi" hoặc cần hướng dẫn điều khiển phòng xem chung Kosmi thông qua tự động hóa trình duyệt của tác nhân.
 
 ---
 

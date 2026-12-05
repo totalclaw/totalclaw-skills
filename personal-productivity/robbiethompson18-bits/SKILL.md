@@ -1,6 +1,10 @@
 ---
 name: bits-mcp
 description: 通过 Bits MCP 服务器控制浏览器自动化代理。在运行网页抓取、表单填写、数据提取或任何基于浏览器的自动化任务时使用。 Bits 代理可以导航网站、单击元素、填写表单、处理 OAuth 流以及提取结构化数据。
+description_en: "Control browser automation agents via Bits MCP server. Use when running web scraping, form filling, data extraction, or any browser-based automation task. Bits agents can navigate websites, click elements, fill out forms, process OAuth streams, and extract structured data."
+description_ar: "التحكم في وكلاء أتمتة المتصفح عبر خادم Bits MCP. يُستخدم عند تشغيل تجريف الويب أو ملء النماذج أو استخراج البيانات أو أي مهمة أتمتة تعتمد على المتصفح. يمكن لوكلاء البت التنقل عبر مواقع الويب، والنقر فوق العناصر، وملء النماذج، ومعالجة تدفقات OAuth، واستخراج البيانات المنظمة."
+description_ms: "Kawal ejen automasi pelayar melalui pelayan Bits MCP. Gunakan semasa menjalankan penorehan web, pengisian borang, pengekstrakan data atau sebarang tugas automasi berasaskan pelayar. Ejen Bits boleh menavigasi laman web, mengklik elemen, mengisi borang, mengendalikan strim OAuth dan mengekstrak data berstruktur."
+description_vi: "Điều khiển tác nhân tự động hóa trình duyệt thông qua máy chủ Bits MCP. Sử dụng khi chạy các tác vụ thu thập dữ liệu web, điền biểu mẫu, trích xuất dữ liệu hoặc bất kỳ tác vụ tự động hóa nào dựa trên trình duyệt. Tác nhân Bits có thể điều hướng trang web, nhấp vào phần tử, điền biểu mẫu, xử lý luồng OAuth và trích xuất dữ liệu có cấu trúc."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: cursor-council
 description: 用于并行任务执行和人工智能委员会审议的多光标编排。当需要并行运行多个 Cursor 代理、协调复杂的多步骤编码任务、从不同的 AI 模型 (Opus/Sonnet/GPT) 获取有关技术决策的不同观点或将多代理讨论综合为可行的建议时使用。
+description_en: "Multi-cursor orchestration for parallel task execution and artificial intelligence committee deliberation. Use when you need to run multiple Cursor agents in parallel, coordinate complex multi-step coding tasks, get different perspectives on technical decisions from different AI models (Opus/Sonnet/GPT), or synthesize multi-agent discussions into actionable recommendations."
+description_ar: "تنسيق متعدد المؤشرات لتنفيذ المهام المتوازية ومداولات لجنة الذكاء الاصطناعي. يُستخدم عندما تحتاج إلى تشغيل العديد من وكلاء المؤشر بالتوازي، أو تنسيق مهام الترميز المعقدة متعددة الخطوات، أو الحصول على وجهات نظر مختلفة بشأن القرارات الفنية من نماذج الذكاء الاصطناعي المختلفة (Opus/Sonnet/GPT)، أو تجميع المناقشات متعددة الوكلاء في توصيات قابلة للتنفيذ."
+description_ms: "Orkestrasi berbilang kursor untuk pelaksanaan tugas selari dan perundingan lembaga AI. Digunakan apabila perlu menjalankan berbilang ejen Cursor secara selari, menyelaraskan tugas pengekodan berbilang langkah yang kompleks, mendapatkan pandangan berbeza daripada model AI berbeza (Opus/Sonnet/GPT) tentang keputusan teknikal atau mensintesis perbincangan berbilang ejen menjadi cadangan yang boleh dilaksanakan."
+description_vi: "Điều phối đa con trỏ cho thực thi nhiệm vụ song song và hội đồng AI thảo luận. Dùng khi cần chạy song song nhiều tác nhân Cursor, phối hợp nhiệm vụ lập trình đa bước phức tạp, lấy quan điểm khác nhau từ các mô hình AI khác nhau (Opus/Sonnet/GPT) về quyết định kỹ thuật hoặc tổng hợp thảo luận đa tác nhân thành khuyến nghị khả thi."
 metadata:
   {
     "openclaw":

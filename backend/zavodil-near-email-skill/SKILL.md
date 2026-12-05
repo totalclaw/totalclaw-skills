@@ -1,6 +1,10 @@
 ---
 name: near-email
 description: 使用 NEAR 电子邮件服务发送和阅读区块链原生电子邮件。在为 NEAR 智能合约（NFT 销售、DeFi 清算警报、DAO 投票提醒）构建通知时或当 AI 代理需要具有 NEAR 账户身份的电子邮件功能时使用。
+description_en: "Send and read blockchain-native emails using the NEAR email service. Used when building notifications for NEAR smart contracts (NFT sales, DeFi liquidation alerts, DAO vote reminders) or when the AI ​​agent requires email functionality with NEAR account identity."
+description_ar: "قم بإرسال وقراءة رسائل البريد الإلكتروني الأصلية الخاصة بـ blockchain باستخدام خدمة البريد الإلكتروني NEAR. يُستخدم عند إنشاء إشعارات لعقود NEAR الذكية (مبيعات NFT، وتنبيهات تصفية DeFi، وتذكيرات تصويت DAO) أو عندما يتطلب وكيل الذكاء الاصطناعي وظيفة البريد الإلكتروني بهوية حساب NEAR."
+description_ms: "Hantar dan baca e-mel asli blockchain menggunakan perkhidmatan e-mel NEAR. Gunakan semasa membina pemberitahuan untuk kontrak pintar NEAR (jualan NFT, amaran pembubaran DeFi, peringatan undian DAO) atau apabila ejen AI memerlukan fungsi e-mel dengan identiti akaun NEAR."
+description_vi: "Gửi và đọc email gốc blockchain bằng dịch vụ email NEAR. Dùng khi xây dựng thông báo cho hợp đồng thông minh NEAR (bán NFT, cảnh báo thanh lý DeFi, nhắc nhở bỏ phiếu DAO) hoặc khi tác nhân AI cần chức năng email với danh tính tài khoản NEAR."
 user-invocable: true
 ---
 

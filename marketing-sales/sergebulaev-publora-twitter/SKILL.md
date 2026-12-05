@@ -4,6 +4,10 @@ description: |
   使用 Publora API 将内容发布或安排到 X (Twitter)。使用这个技能
   当用户想要发推文、安排推文或将话题发布到 X/Twitter 时
   通过普布洛拉。
+description_en: "Publish or schedule content to X (Twitter) with the Publora API. Use this skill when the user wants to tweet, schedule tweets, or post threads to X/Twitter via Publora."
+description_ar: "استخدم Publora API لنشر المحتوى أو جدولته على X (Twitter). استخدم هذه المهارة عندما يريد المستخدم تغريد أو جدولة تغريدة أو نشر thread على X/Twitter عبر Publora."
+description_ms: "Gunakan Publora API untuk menerbitkan atau menjadualkan kandungan ke X (Twitter). Gunakan Kemahiran ini apabila pengguna ingin menge-twit, menjadualkan twit atau menerbitkan thread ke X/Twitter melalui Publora."
+description_vi: "Sử dụng Publora API để đăng hoặc lên lịch nội dung lên X (Twitter). Dùng Kỹ năng này khi người dùng muốn tweet, lên lịch tweet hoặc đăng thread lên X/Twitter qua Publora."
 
 ---
 

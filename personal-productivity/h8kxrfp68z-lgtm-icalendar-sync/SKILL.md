@@ -1,6 +1,10 @@
 ---
 name: icalendar-sync
 description: 通过 CalDAV 和 macOS 本机桥提供程序保护 OpenClaw 的 iCloud 日历操作。当任务需要日历列表、事件检索、事件创建、事件更新（包括重复系列模式）、事件删除或通过密钥环/环境/配置文件设置凭据时使用。
+description_en: "iCloud Calendar operations for OpenClaw are protected through CalDAV and the macOS native bridge provider. Used when a task requires calendar listing, event retrieval, event creation, event update (including repeating series patterns), event deletion, or Settings credentials via keyring/environment/profile."
+description_ar: "عمليات تقويم iCloud لـ OpenClaw محمية من خلال CalDAV وموفر الجسر الأصلي macOS. يُستخدم عندما تتطلب المهمة إدراج التقويم، أو استرجاع الأحداث، أو إنشاء الحدث، أو تحديث الحدث (بما في ذلك أنماط السلسلة المتكررة)، أو حذف الحدث، أو بيانات اعتماد الإعدادات عبر حلقة المفاتيح/البيئة/الملف الشخصي."
+description_ms: "Sediakan operasi kalendar iCloud yang selamat untuk OpenClaw melalui CalDAV dan penyedia jambatan asli macOS. Gunakan apabila tugas memerlukan senarai kalendar, pengambilan acara, penciptaan acara, kemas kini acara (termasuk corak siri berulang), pemadaman acara atau kelayakan melalui keyring/persekitaran/fail konfigurasi Tetapan."
+description_vi: "Bảo vệ thao tác lịch iCloud của OpenClaw thông qua CalDAV và nhà cung cấp cầu nối gốc macOS. Sử dụng khi tác vụ cần danh sách lịch, truy xuất sự kiện, tạo sự kiện, cập nhật sự kiện (bao gồm mẫu chuỗi lặp lại), xóa sự kiện hoặc Cài đặt thông tin xác thực qua keyring/môi trường/tệp cấu hình."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: cursor-cli
 description: 使用 Cursor 编辑器和 Cursor 代理进行编码任务
+description_en: "Use the Cursor Editor and Cursor Agent for coding tasks"
+description_ar: "استخدم محرر المؤشر وعامل المؤشر لمهام البرمجة"
+description_ms: "Gunakan editor Cursor dan ejen Cursor untuk tugasan pengekodan"
+description_vi: "Thực hiện tác vụ lập trình bằng trình soạn thảo Cursor và tác nhân Cursor"
 metadata: {"openclaw":{"requires":{"bins":["cursor","cursor-agent"]},"emoji":"⌨️","homepage":"https://cursor.com/docs/cli/overview"}}
 ---
 

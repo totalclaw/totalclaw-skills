@@ -1,6 +1,12 @@
 ---
 name: hitchhikers-guide
 description: 基于杰作《银河系漫游指南》和 1984 年 Infocom 经典作品的文本冒险游戏引擎。当用户想要在道格拉斯·亚当斯的宇宙中玩欢乐、幽默、诙谐的文字冒险游戏时使用。
+description_en: "Text adventure game Engine based on the masterpiece The Hitchhiker's Guide to the Galaxy and the 1984 Infocom classic. Used when the user wants to play a fun, humorous, and witty text adventure game set in the universe of Douglas Adams."
+description_ar: "محرك لعبة مغامرات نصية مبني على التحفة الفنية The Hitchhiker's Guide to the Galaxy وInfocom الكلاسيكي لعام 1984. يتم استخدامه عندما يريد المستخدم أن يلعب لعبة مغامرات نصية ممتعة وروح الدعابة وذكية تدور أحداثها في عالم دوغلاس آدامز."
+description_ms: >-
+  Permainan pengembaraan teks Enjin berdasarkan karya agung "The Hitchhiker's Guide to the Galaxy" dan klasik Infocom 1984. Gunakan apabila pengguna ingin bermain permainan pengembaraan teks yang ceria, lucu dan jenaka dalam alam semesta Douglas Adams.
+description_vi: >-
+  Trò chơi phiêu lưu văn bản Công cụ dựa trên kiệt tác "Hướng dẫn viên du hành Ngân Hà" và tác phẩm kinh điển Infocom năm 1984. Dùng khi người dùng muốn chơi trò chơi phiêu lưu văn bản vui vẻ, hài hước, dí dỏm trong vũ trụ của Douglas Adams.
 
 ---
 

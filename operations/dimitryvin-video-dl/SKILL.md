@@ -1,6 +1,10 @@
 ---
 name: video-dl
 description: 使用 yt-dlp 从 YouTube、Reddit、Twitter/X、TikTok、Instagram 和 1000 多个其他网站下载视频。当用户提供视频链接并想要下载时使用。
+description_en: "Use yt-dlp to download videos from YouTube, Reddit, Twitter/X, TikTok, Instagram and over 1000 other websites. Used when the user provides a video link and wants to download it."
+description_ar: "استخدم yt-dlp لتنزيل مقاطع الفيديو من YouTube وReddit وTwitter/X وTikTok وInstagram وأكثر من 1000 موقع ويب آخر. يُستخدم عندما يقدم المستخدم رابط فيديو ويريد تنزيله."
+description_ms: "Muat turun video dari YouTube, Reddit, Twitter/X, TikTok, Instagram dan lebih 1000 laman web lain menggunakan yt-dlp. Gunakan apabila pengguna memberikan pautan video dan ingin memuat turunnya."
+description_vi: "Tải video từ YouTube, Reddit, Twitter/X, TikTok, Instagram và hơn 1000 trang web khác bằng yt-dlp. Dùng khi người dùng cung cấp liên kết video và muốn tải xuống."
 
 ---
 

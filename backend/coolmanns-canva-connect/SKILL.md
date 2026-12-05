@@ -16,6 +16,14 @@ description: |
   - AI设计生成
   最适合：资产管道、导​​出自动化、组织、模板自动填充。
   触发器：/canva、“上传到canva”、“导出设计”、“列出我的设计”、“canva 文件夹”。
+description_en: >-
+  Manage Canva designs, assets and folders via Connect API. What it does: - List/search/organize designs and folders - Export finished designs (PNG/PDF/JPG) - Upload images to the asset library - Auto-fill brand templates with data - Create blank designs (doc/presentation/whiteboard/custom) What it can't do: - Add content to designs (text, shapes, elements) - Edit existing design content - Upload files (images only) - AI design generation Best for: asset pipelines, export automation, organization, template auto-fill. Triggers: /canva, "upload to canva", "export design", "list my designs", "canva folder".
+description_ar: >-
+  إدارة تصاميم Canva والأصول والمجلدات عبر Connect API. ما يمكنها فعله: - إدراج/البحث/تنظيم التصاميم والمجلدات - تصدير التصاميم النهائية (PNG/PDF/JPG) - رفع الصور إلى مكتبة الأصول - ملء قوالب العلامة التجارية تلقائيًا بالبيانات - إنشاء تصاميم فارغة (مستندات/عروض تقديمية/سبورات/مخصصة) ما لا يمكنها فعله: - إضافة محتوى إلى التصميم (نصوص، أشكال، عناصر) - تحرير محتوى التصاميم الحالية - رفع الملفات (الصور فقط) - إنشاء التصاميم بالذكاء الاصطناعي الأفضل لـ: خطوط أنابيب الأصول، أتمتة التصدير، التنظيم، الملء التلقائي للقوالب. المحفزات: /canva، "رفع إلى canva"، "تصدير تصميم"، "إدراج تصاميمي"، "مجلدات canva".
+description_ms: >-
+  Urus reka bentuk, aset dan folder Canva melalui Connect API. Apa yang boleh dilakukan: - Senaraikan/cari/susun reka bentuk dan folder - Eksport reka bentuk siap (PNG/PDF/JPG) - Muat naik imej ke pustaka aset - Isi automatik templat jenama dengan data - Cipta reka bentuk kosong (dokumen/pembentangan/papan putih/tersuai) Apa yang tidak boleh dilakukan: - Tambah kandungan pada reka bentuk (teks, bentuk, elemen) - Edit kandungan reka bentuk sedia ada - Muat naik fail (imej sahaja) - Penjanaan reka bentuk AI Paling sesuai untuk: saluran paip aset, automasi eksport, penyusunan, isi automatik templat. Pencetus: /canva, "muat naik ke canva", "eksport reka bentuk", "senaraikan reka bentuk saya", "folder canva".
+description_vi: >-
+  Quản lý thiết kế, tài sản và thư mục Canva qua Connect API. Chức năng: - Liệt kê/tìm kiếm/sắp xếp thiết kế và thư mục - Xuất thiết kế hoàn chỉnh (PNG/PDF/JPG) - Tải hình ảnh lên thư viện tài nguyên - Tự động điền mẫu thương hiệu bằng dữ liệu - Tạo thiết kế trống (tài liệu/bài thuyết trình/bảng trắng/tùy chỉnh) Không thể: - Thêm nội dung vào thiết kế (văn bản, hình dạng, phần tử) - Chỉnh sửa nội dung thiết kế hiện có - Tải tệp lên (chỉ hình ảnh) - Tạo thiết kế bằng AI Phù hợp nhất: quy trình tài sản, tự động hóa xuất, sắp xếp, tự động điền mẫu. Kích hoạt: /canva, "tải lên canva", "xuất thiết kế", "liệt kê thiết kế của tôi", "thư mục canva".
 author: clawdbot
 license: MIT
 metadata:

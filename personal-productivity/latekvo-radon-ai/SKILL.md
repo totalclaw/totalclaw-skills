@@ -1,6 +1,10 @@
 ---
 name: radon-ai
 description: 使用 Radon IDE 的 AI 工具进行 React Native 开发 - 查询库文档、查看日志和网络流量、截屏、检查组件树以及与用户的应用程序交互
+description_en: "Use Radon IDE's AI tools for React Native development - query library documentation, view logs and network traffic, take screenshots, inspect component trees, and interact with users' applications"
+description_ar: "استخدم أدوات الذكاء الاصطناعي الخاصة بـ Radon IDE لتطوير React Native - الاستعلام عن وثائق المكتبة وعرض السجلات وحركة مرور الشبكة والتقاط لقطات الشاشة وفحص أشجار المكونات والتفاعل مع تطبيقات المستخدمين"
+description_ms: "Gunakan alat AI Radon IDE untuk pembangunan React Native - siasat dokumentasi pustaka, lihat log dan trafik rangkaian, ambil tangkapan skrin, periksa pokok komponen dan berinteraksi dengan aplikasi pengguna"
+description_vi: "Sử dụng công cụ AI của Radon IDE để phát triển React Native - tra cứu tài liệu thư viện, xem nhật ký và lưu lượng mạng, chụp màn hình, kiểm tra cây thành phần và tương tác với ứng dụng của người dùng"
 license: MIT
 metadata:
   ecosystem: react-native

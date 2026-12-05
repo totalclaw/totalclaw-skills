@@ -7,6 +7,14 @@ author_brand: Luckydesigner（行运设计师）
 author_pen_name: 伯衡君
 name_display: 格物本质赋能学习法
 description: RootCraft Learning System - An integrated learning methodology combining First Principles Thinking, Taxonomy-Based Classification, Feynman Technique, and Recursive Questioning for deep knowledge mastery and "aha moment" discovery. Includes Anki memory cards generation based on Ebbinghaus forgetting curve. Chinese name: 格物本质赋能学习法.
+description_en: >-
+  RootCraft Learning System - An integrated learning methodology combining First Principles Thinking, Taxonomy-Based Classification, Feynman Technique, and Recursive Questioning for deep knowledge mastery and "aha moment" discovery. Includes Anki memory cards generation based on Ebbinghaus forgetting curve. Chinese name: The essence of inquiry empowers learning method.
+description_ar: >-
+  نظام التعلم RootCraft - منهجية تعليمية متكاملة تجمع بين التفكير في المبادئ الأولى والتصنيف القائم على التصنيف وتقنية فاينمان والأسئلة المتكررة لإتقان المعرفة العميقة واكتشاف "لحظة آها". يتضمن إنشاء بطاقات الذاكرة Anki بناءً على منحنى النسيان Ebbinghaus. الاسم الصيني: جوهر الاستفسار يمكّن طريقة التعلم.
+description_ms: >-
+  Sistem Pembelajaran RootCraft - Metodologi pembelajaran bersepadu yang menggabungkan Pemikiran Prinsip Pertama, Pengelasan Berasaskan Taksonomi, Teknik Feynman, dan Penyoalan Rekursif untuk penguasaan pengetahuan mendalam dan penemuan "detik aha". Termasuk penjanaan kad memori Anki berdasarkan keluk lupa Ebbinghaus. Nama Cina: Intipati penyiasatan memperkasakan kaedah pembelajaran.
+description_vi: >-
+  Hệ thống Học tập RootCraft - Một phương pháp học tích hợp kết hợp Tư duy Nguyên lý Đầu tiên, Phân loại Dựa trên Phân loại học, Kỹ thuật Feynman, và Đặt câu hỏi Đệ quy để làm chủ kiến thức sâu và khám phá "khoảnh khắc aha". Bao gồm tạo thẻ ghi nhớ Anki dựa trên đường cong quên lãng Ebbinghaus. Tên tiếng Trung: Bản chất của sự tìm tòi trao quyền cho phương pháp học tập.
 trigger_keywords: learning method, first principles, taxonomy classification, feynman technique, recursive questioning, aha moment, efficient learning, study system, knowledge mastery, how to learn, learn about, 格物致知, 学习方法, 啊哈时刻, 如何学习, 想学习, 帮我学习, 我想学习, 学习教程, 教学, 培训
 ---
 

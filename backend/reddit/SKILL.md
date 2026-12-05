@@ -1,6 +1,10 @@
 ---
 name: reddit
 description: 浏览、搜索、发布和审核 Reddit。只读，无需授权；发布/审核需要 OAuth 设置。
+description_en: "Browse, search, post, and moderate Reddit. Read only, no authorization required; publishing/review requires OAuth Settings."
+description_ar: "تصفح، ابحث، انشر، وقم بالإشراف على Reddit. للقراءة فقط، لا يوجد إذن مطلوب؛ يتطلب النشر/المراجعة OAuth الإعدادات."
+description_ms: "Layari, cari, siarkan dan semak Reddit. Baca sahaja, tiada kebenaran diperlukan; menyiarkan/menyemak memerlukan OAuth Tetapan."
+description_vi: "Duyệt, tìm kiếm, đăng và kiểm duyệt Reddit. Chỉ đọc, không cần ủy quyền; đăng/kiểm duyệt cần OAuth Cài đặt."
 metadata: {"clawdbot":{"emoji":"📣","requires":{"bins":["node"]}}}
 ---
 

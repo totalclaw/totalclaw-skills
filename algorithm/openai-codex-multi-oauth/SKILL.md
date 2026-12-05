@@ -2,6 +2,14 @@
 name: openai-codex-multi-oauth
 description: |
   在 OpenClaw 内管理和调试多个 OpenAI Codex OAuth 配置文件，包括本机多配置文件身份验证存储和外部路由器设置，其中一个活动插槽由多个 OAuth 身份存储库支持。在修复 Codex 配置文件切换、会话“authProfileOverride”同步、“/status”或使用不匹配、auth.order 行为、活动槽路由、损坏的令牌恢复或同一电子邮件不同帐户/工作空间选择错误时使用。
+description_en: >-
+  Manage and debug multiple OpenAI Codex OAuth profiles within OpenClaw, including native multi-profile authentication storage and external router settings, where one active slot is backed by multiple OAuth identity repositories. Use when fixing Codex profile switching, session "authProfileOverride" sync, "/status" or usage mismatches, auth.order behavior, active slot routing, corrupted token recovery, or same-email different-account/workspace selection errors.
+description_ar: >-
+  أدر وصحح ملفات تعريف OpenAI Codex OAuth المتعددة داخل OpenClaw، بما في ذلك مخزن مصادقة الملفات المتعددة الأصلي وإعدادات الموجّه الخارجي حيث يدعم فتحة نشطة واحدة عدة مخازن هوية OAuth. استخدمه عند إصلاح تبديل ملفات Codex، أو مزامنة "authProfileOverride" للجلسة، أو عدم تطابق "/status" أو الاستخدام، أو سلوك auth.order، أو توجيه الفتحة النشطة، أو استرداد الرموز التالفة، أو خطأ اختيار الحساب/مساحة العمل لنفس البريد الإلكتروني.
+description_ms: >-
+  Urus dan nyahpepijat berbilang profil OAuth Codex OpenClaw dalam OpenClaw, termasuk stor pengesahan berbilang profil asli dan Tetapan penghala luaran, di mana satu slot aktif disokong oleh berbilang repositori identiti OAuth. Gunakan semasa membaiki pertukaran profil Codex, penyegerakan "authProfileOverride" Sesi, ketidakpadanan "/status" atau penggunaan, tingkah laku auth.order, penghalaan slot aktif, pemulihan token rosak atau ralat pemilihan akaun/ruang kerja berbeza dengan e-mel sama.
+description_vi: >-
+  Quản lý và gỡ lỗi nhiều cấu hình OpenAI Codex OAuth trong OpenClaw, bao gồm lưu trữ xác thực đa cấu hình gốc và Cài đặt bộ định tuyến bên ngoài, trong đó một khe hoạt động được hỗ trợ bởi nhiều kho nhận dạng OAuth. Sử dụng khi sửa lỗi chuyển đổi cấu hình Codex, đồng bộ Phiên "authProfileOverride", "/status" hoặc sử dụng không khớp, hành vi auth.order, định tuyến khe hoạt động, khôi phục token bị hỏng hoặc chọn sai tài khoản/không gian làm việc cùng email khác nhau.
 
 ---
 

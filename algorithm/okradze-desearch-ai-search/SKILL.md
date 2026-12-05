@@ -1,6 +1,10 @@
 ---
 name: desearch-ai-search
 description: 由人工智能驱动的搜索，可聚合和总结多个来源的结果，包括网络、X/Twitter、Reddit、黑客新闻、YouTube、ArXiv 和维基百科。当您需要来自互联网和社交平台的综合答案或精选链接时，请使用此选项。
+description_en: "AI-powered search that aggregates and summarizes results from multiple sources, including the web, X/Twitter, Reddit, Hacker News, YouTube, ArXiv, and Wikipedia. Use this option when you need comprehensive answers or curated links from the internet and social platforms."
+description_ar: "بحث مدعوم بالذكاء الاصطناعي يقوم بتجميع النتائج من مصادر متعددة وتلخيصها، بما في ذلك الويب وX/Twitter وReddit وHacker News وYouTube وArXiv وWikipedia. استخدم هذا الخيار عندما تحتاج إلى إجابات شاملة أو روابط منظمة من الإنترنت ومنصات التواصل الاجتماعي."
+description_ms: "Carian dikuasakan AI yang mengagregat dan meringkaskan hasil daripada berbilang sumber, termasuk web, X/Twitter, Reddit, Hacker News, YouTube, ArXiv dan Wikipedia. Gunakan apabila anda memerlukan jawapan menyeluruh atau pautan pilihan daripada internet dan platform sosial."
+description_vi: "Tìm kiếm do AI hỗ trợ, tổng hợp và tóm tắt kết quả từ nhiều nguồn, gồm web, X/Twitter, Reddit, Hacker News, YouTube, ArXiv và Wikipedia. Dùng khi bạn cần câu trả lời tổng hợp hoặc liên kết tuyển chọn từ internet và các nền tảng xã hội."
 metadata: {"clawdbot":{"emoji":"🔎","homepage":"https://desearch.ai","requires":{"env":["DESEARCH_API_KEY"]}}}
 ---
 

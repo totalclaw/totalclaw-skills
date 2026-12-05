@@ -1,6 +1,10 @@
 ---
 name: slack
 description: 当您需要通过 slack 工具从 Clawdbot 控制 Slack 时使用，包括对 Slack 通道或 DM 中的消息做出反应或固定/取消固定项目。
+description_en: "Use when you need to control Slack from Clawdbot via the slack tool, including reacting to messages in the Slack channel or DMs or pinning/unpinning items."
+description_ar: "يُستخدم عندما تحتاج إلى التحكم في Slack من Clawdbot عبر أداة Slack، بما في ذلك الرد على الرسائل في قناة Slack أو الرسائل المباشرة أو تثبيت/إلغاء تثبيت العناصر."
+description_ms: "Gunakan apabila anda perlu mengawal Slack daripada Clawdbot melalui alat slack, termasuk bertindak balas atau menyemat/menyahpin item dalam saluran atau DM Slack."
+description_vi: "Dùng khi bạn cần điều khiển Slack từ Clawdbot thông qua công cụ slack, bao gồm thả cảm xúc hoặc ghim/bỏ ghim mục trong tin nhắn ở kênh hoặc DM Slack."
 
 ---
 

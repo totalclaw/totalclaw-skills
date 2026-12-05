@@ -5,6 +5,10 @@ description: |
   将自上次验证以来经过的时间与变化率相结合
   在行为、权限或依赖关系中——产生信任速度
   预测可信凭证何时变得不可靠的分数。
+description_en: "Help compute the rate at which trust in a skill or agent decays by combining elapsed time since last verification with the rate of change in behavior, permissions, or dependencies — producing a trust velocity score that predicts when trusted credentials become unreliable."
+description_ar: "المساعدة في حساب سرعة تراجع الثقة في مهارة أو وكيل، بدمج الوقت المنقضي منذ آخر تحقق مع معدل التغيّر في السلوك أو الأذونات أو التبعيات — لإنتاج درجة سرعة ثقة تتنبأ بموعد أصبح بيانات الاعتماد الموثوقة غير موثوقة."
+description_ms: "Membantu mengira kadar penurunan kepercayaan terhadap Kemahiran atau ejen dengan menggabungkan masa berlalu sejak pengesahan terakhir dengan kadar perubahan dalam tingkah laku, kebenaran atau kebergantungan—menghasilkan skor halaju kepercayaan yang meramalkan bila kelayakan yang dipercayai menjadi tidak boleh dipercayai."
+description_vi: "Giúp tính tốc độ suy giảm mức độ tin cậy đối với Kỹ năng hoặc tác nhân bằng cách kết hợp thời gian trôi qua kể từ lần xác minh cuối với tốc độ thay đổi trong hành vi, quyền hạn hoặc phụ thuộc — tạo điểm số vận tốc tin cậy dự đoán khi nào thông tin xác thực đáng tin trở nên không đáng tin."
 version: 1.0.0
 metadata:
   openclaw:

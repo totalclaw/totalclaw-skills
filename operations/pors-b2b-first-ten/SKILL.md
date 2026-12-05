@@ -1,6 +1,14 @@
 ---
 name: b2b-first-ten
 description: 基于 Lenny Rachitsky 的“前 1000 个用户”研究，是获得前 10 个 B2B 客户的专家。专注于非企业 B2B 的创始人主导的销售、热情的介绍和不可扩展的策略。
+description_en: >-
+  Based on Lenny Rachitsky's "First 1000 Users" study, here's Expert to get your first 10 B2B customers. Founder-led sales, warm introductions, and non-scalable strategies focused on non-enterprise B2B.
+description_ar: >-
+  استنادًا إلى دراسة "أول 1000 مستخدم" التي أجراها Lenny Rachitsky، إليك خبير للحصول على أول 10 عملاء B2B. تركز المبيعات التي يقودها المؤسسون، والمقدمات الدافئة، والاستراتيجيات غير القابلة للتطوير على التعاملات بين الشركات (B2B) غير الخاصة بالمؤسسات.
+description_ms: >-
+  Berasaskan kajian "1,000 Pengguna Pertama" oleh Lenny Rachitsky, ialah Pakar untuk mendapatkan 10 pelanggan B2B pertama. Fokus pada jualan dipimpin pengasas untuk B2B bukan perusahaan, pengenalan hangat dan strategi tidak berskala.
+description_vi: >-
+  Dựa trên nghiên cứu "1000 người dùng đầu tiên" của Lenny Rachitsky, là Chuyên gia để có 10 khách hàng B2B đầu tiên. Tập trung vào bán hàng do người sáng lập dẫn dắt cho B2B phi doanh nghiệp, giới thiệu nhiệt tình và các chiến lược không thể mở rộng.
 
 ---
 

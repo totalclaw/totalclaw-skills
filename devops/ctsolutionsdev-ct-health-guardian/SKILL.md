@@ -2,6 +2,10 @@
 name: health-guardian
 version: 1.0.0
 description: AI 代理的主动健康监控。 Apple Health 集成、模式检测、异常警报。专为护理慢性病患者的代理人而设计。
+description_en: "Proactive health monitoring of AI agents. Apple Health integration, pattern detection, anomaly alerts. Designed for agents caring for chronically ill patients."
+description_ar: "المراقبة الصحية الاستباقية لوكلاء الذكاء الاصطناعي. تكامل Apple Health، واكتشاف الأنماط، وتنبيهات الشذوذ. مصممة للوكلاء الذين يعتنون بالمرضى المصابين بأمراض مزمنة."
+description_ms: "Pemantauan kesihatan proaktif untuk Ejen AI. Integrasi Apple Health, pengesanan corak, amaran anomali. Direka untuk ejen yang menjaga pesakit penyakit kronik."
+description_vi: "Giám sát sức khỏe chủ động của đại lý AI. Tích hợp Apple Health, phát hiện mẫu, cảnh báo bất thường. Được thiết kế cho các đại lý chăm sóc bệnh nhân mắc bệnh mãn tính."
 author: Egvert
 tags: [health, monitoring, apple-health, accessibility, proactive]
 ---

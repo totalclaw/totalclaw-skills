@@ -1,6 +1,14 @@
 ---
 name: file-search
 description: 使用“fd”和“rg”（ripgrep）快速搜索文件名和内容。
+description_en: >-
+  Use "fd" and "rg" (ripgrep) to quickly search file names and contents.
+description_ar: >-
+  استخدم "fd" و"rg" (ripgrep) للبحث بسرعة عن أسماء الملفات ومحتوياتها.
+description_ms: >-
+  Gunakan "fd" dan "rg" (ripgrep) untuk mencari nama fail dan kandungan dengan pantas.
+description_vi: >-
+  Sử dụng "fd" và "rg" (ripgrep) để tìm kiếm nhanh tên tệp và nội dung.
 metadata:
   {
     "openclaw":

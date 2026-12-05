@@ -1,6 +1,10 @@
 ---
 name: upnote
 description: 通过 x-callback-url 自动化管理 UpNote 笔记和笔记本。当用户要求在 UpNote 中创建笔记、打开笔记、创建笔记本、查看标签或管理内容时使用。
+description_en: "Automate the management of UpNote notes and notebooks via x-callback-url. Used when the user asks to create a note, open a note, create a notebook, view tags, or manage content in UpNote."
+description_ar: "أتمتة إدارة ملاحظات UpNote ودفاتر الملاحظات عبر x-callback-url. يُستخدم عندما يطلب المستخدم إنشاء ملاحظة، أو فتح ملاحظة، أو إنشاء دفتر ملاحظات، أو عرض العلامات، أو إدارة المحتوى في UpNote."
+description_ms: "Automasikan pengurusan nota dan buku nota UpNote melalui x-callback-url. Gunakan apabila pengguna meminta untuk mencipta nota, membuka nota, mencipta buku nota, melihat tag atau mengurus kandungan dalam UpNote."
+description_vi: "Tự động quản lý ghi chú và sổ tay UpNote qua x-callback-url. Sử dụng khi người dùng yêu cầu tạo ghi chú, mở ghi chú, tạo sổ tay, xem thẻ hoặc quản lý nội dung trong UpNote."
 
 ---
 

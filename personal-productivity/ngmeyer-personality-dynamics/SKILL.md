@@ -1,6 +1,10 @@
 ---
 name: personality-dynamics
 description: OpenClaw 代理的动态个性演化。学习交互模式、适应语气和模式切换。
+description_en: "OpenClaw Dynamic personality evolution of agents. Learn interaction patterns, adapt to tone, and mode switching."
+description_ar: "OpenClaw تطور الشخصية الديناميكية للوكلاء. تعلم أنماط التفاعل، والتكيف مع النغمة، وتبديل الأوضاع."
+description_ms: "Evolusi personaliti dinamik untuk ejen OpenClaw. Mempelajari corak interaksi, menyesuaikan nada dan pertukaran mod."
+description_vi: "Sự phát triển tính cách động của đại lý OpenClaw. Học các mẫu tương tác, thích ứng giọng điệu và chuyển đổi chế độ."
 metadata: { "openclaw": { "requires": { "bins": ["node"], "files": ["SOUL.md", "MEMORY.md"] } } }
 ---
 

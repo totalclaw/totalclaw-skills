@@ -1,6 +1,10 @@
 ---
 name: AI Influencer Generation
 description: "使用每个::sense API 生成一致的人工智能影响者角色和社交媒体内容"
+description_en: "Generate consistent AI influencer and social media content using every ::sense API"
+description_ar: "أنشئ محتوى مؤثرًا على وسائل التواصل الاجتماعي ومؤثرًا في مجال الذكاء الاصطناعي باستخدام كل ::sense API"
+description_ms: "Jana kandungan media sosial dan Peranan pempengaruh AI yang konsisten dengan setiap::sense API"
+description_vi: "Tạo nội dung Vai trò và mạng xã hội nhất quán cho người có ảnh hưởng AI bằng mỗi::sense API"
 metadata:
   category: image-generation
   api: sense

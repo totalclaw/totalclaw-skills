@@ -1,6 +1,10 @@
 ---
 name: nadfunagent
 description: Nad.fun 的自主交易代理，扫描市场、分析代币、执行交易并将利润分配给 MMIND 代币持有者。使用 nadfun-trading、nadfun-indexer 和 nadfun-agent-api 技能。
+description_en: "Nad.fun’s autonomous trading agent scans the market, analyzes tokens, executes trades and distributes profits to MMIND token holders. Use nadfun-trading, nadfun-indexer and nadfun-agent-api Skill."
+description_ar: "يقوم وكيل التداول المستقل لـ Nad.fun بمسح السوق وتحليل الرموز المميزة وتنفيذ الصفقات وتوزيع الأرباح على حاملي رموز MMIND. استخدم nadfun-trading وnadfun-indexer وnadfun-agent-api مهارة."
+description_ms: "Ejen dagangan autonomi Nad.fun yang mengimbas pasaran, menganalisis token, melaksanakan dagangan dan mengagihkan keuntungan kepada pemegang token MMIND. Gunakan nadfun-trading, nadfun-indexer dan nadfun-agent-api Kemahiran."
+description_vi: "Đại lý giao dịch tự động của Nad.fun, quét thị trường, phân tích token, thực hiện giao dịch và phân phối lợi nhuận cho người nắm giữ token MMIND. Dùng nadfun-trading, nadfun-indexer và nadfun-agent-api Kỹ năng."
 user-invocable: true
 argument-hint: "[action] [options]"
 ---

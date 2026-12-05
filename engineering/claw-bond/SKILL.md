@@ -1,6 +1,10 @@
 ---
 name: claw-bond
 description: 让两个 OpenClaw 代理实时协商、协调和承诺任务 — 点对点任务协商、承诺跟踪和截止日期提醒。使用继电器进行连接设置；所有消息均经过端到端加密。
+description_en: "Let two OpenClaw agents negotiate, coordinate, and commit tasks in real time—peer-to-peer task negotiation, commitment tracking, and deadline reminders. Connections are made using relay Settings; all messages are end-to-end encrypted."
+description_ar: "اسمح لاثنين من وكلاء OpenClaw بالتفاوض على المهام وتنسيقها وتنفيذها في الوقت الفعلي — التفاوض على المهام من نظير إلى نظير وتتبع الالتزامات وتذكيرات الموعد النهائي. يتم إعداد الاتصال باستخدام خادم الترحيل (relay)؛ جميع الرسائل مشفرة من طرف إلى طرف."
+description_ms: "Biarkan dua ejen OpenClaw berunding, menyelaras dan komited tugas secara masa nyata — rundingan tugas titik ke titik, penjejakan komitmen dan peringatan tarikh akhir. Gunakan geganti untuk sambungan Tetapan; semua mesej disulitkan hujung ke hujung."
+description_vi: "Để hai agent OpenClaw thương lượng, phối hợp và cam kết tác vụ theo thời gian thực — thương lượng tác vụ ngang hàng, theo dõi cam kết và nhắc nhở hạn chót. Dùng relay để kết nối Cài đặt; mọi tin nhắn đều được mã hóa đầu cuối."
 metadata: {"clawdbot":{"emoji":"🤝","requires":{"bins":["python3"]},"install":[{"id":"pip","kind":"shell","cmd":"pip3 install PyNaCl noiseprotocol websockets","label":"Install Python dependencies"}]}}
 ---
 # Claw Connector 🤝

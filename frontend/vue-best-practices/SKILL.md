@@ -2,6 +2,10 @@
 name: vue-best-practices
 description: |
   必须用于 Vue.js 任务。强烈建议使用带有 `<script setup>` 的 Composition API 和 TypeScript 作为标准方法。涵盖 Vue 3、SSR、Volar、vue-tsc。使用 Vue 加载任何 Vue、.vue 文件、Vue Router、Pinia 或 Vite。除非项目明确需要选项 API，否则始终使用组合 API。
+description_en: "Must be used for Vue.js tasks. Strongly recommended to use Composition API with `<script setup>` and TypeScript as the standard approach. Covers Vue 3, SSR, Volar, vue-tsc. Use Vue to load any Vue, .vue files, Vue Router, Pinia, or Vite. Unless the project explicitly requires the Options API, always use Composition API."
+description_ar: "يجب استخدامه لمهام Vue.js. يُوصى بشدة باستخدام Composition API مع `<script setup>` وTypeScript كأسلوب قياسي. يغطي Vue 3 وSSR وVolar وvue-tsc. استخدم Vue لتحميل أي Vue أو ملفات .vue أو Vue Router أو Pinia أو Vite. استخدم دائمًا Composition API ما لم يكن المشروع يحتاج صراحةً إلى Options API."
+description_ms: "Mesti digunakan untuk tugas Vue.js. Sangat disyorkan menggunakan Composition API dengan `<script setup>` dan TypeScript sebagai kaedah standard. Meliputi Vue 3, SSR, Volar, vue-tsc. Gunakan Vue untuk memuatkan mana-mana Vue, fail .vue, Vue Router, Pinia atau Vite. Kecuali projek jelas memerlukan pilihan API, sentiasa gunakan komposisi API."
+description_vi: "Phải dùng cho tác vụ Vue.js. Rất khuyến nghị dùng Composition API với `<script setup>` và TypeScript làm phương pháp chuẩn. Bao gồm Vue 3, SSR, Volar, vue-tsc. Dùng Vue để tải bất kỳ Vue, tệp .vue, Vue Router, Pinia hoặc Vite. Trừ khi dự án yêu cầu rõ ràng options API, luôn dùng composition API."
 license: MIT
 metadata:
   author: github.com/vuejs-ai

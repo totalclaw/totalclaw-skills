@@ -2,6 +2,10 @@
 name: kaspa-news
 description: |
   Kaspa 新闻 — 让您的 Claw 在一个地方了解有关 Kaspa 的一切：最新新闻、核心开发更新、生态系统启动、社区讲座和每周报告摘要。当有人询问 Kaspa 现在发生了什么时使用，包括开发者/构建者活动、热门推文、视频和 Reddit 更新。无需 API 密钥。
+description_en: "Kaspa News — keep your Claw informed about everything Kaspa in one place: latest news, core dev updates, ecosystem launches, community talks, and weekly report summaries. Use when someone asks what's happening with Kaspa right now, including developer/builder activity, trending tweets, videos, and Reddit updates. No API key required."
+description_ar: "أخبار Kaspa — أبقِ Claw على اطلاع بكل ما يتعلق بـ Kaspa في مكان واحد: آخر الأخبار، وتحديثات التطوير الأساسية، وإطلاقات النظام البيئي، ومحاضرات المجتمع، وملخصات التقارير الأسبوعية. يُستخدم عندما يسأل أحد عما يحدث في Kaspa الآن، بما في ذلك نشاط المطورين/البناة، والتغريدات الرائجة، والفيديوهات، وتحديثات Reddit. لا حاجة إلى مفتاح API."
+description_ms: "Berita Kaspa — biarkan Claw anda mengetahui segala-galanya tentang Kaspa di satu tempat: berita terkini, kemas kini pembangunan teras, pelancaran ekosistem, ceramah komuniti dan ringkasan laporan mingguan. Gunakan apabila seseorang bertanya tentang apa yang berlaku dengan Kaspa sekarang, termasuk aktiviti pembangun/pembina, tweet popular, video dan kemas kini Reddit. Tiada kunci API diperlukan."
+description_vi: "Tin tức Kaspa — Giúp Claw của bạn nắm mọi thứ về Kaspa ở một nơi: tin tức mới nhất, cập nhật phát triển cốt lõi, khởi chạy hệ sinh thái, bài giảng cộng đồng và tóm tắt báo cáo hàng tuần. Dùng khi ai đó hỏi Kaspa đang diễn ra gì, bao gồm hoạt động nhà phát triển/nhà xây dựng, tweet nổi bật, video và cập nhật Reddit. Không cần khóa API."
 metadata: {"clawdbot":{"requires":{"bins":["python3","jq"]}}}
 ---
 

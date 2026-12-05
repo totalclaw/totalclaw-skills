@@ -3,6 +3,14 @@ name: backlink-analyzer
 version: "3.0.0"
 description: |
   当用户要求“分析反向链接”、“检查链接配置文件”、“查找有毒链接”、“链接构建机会”、“页外 SEO”、“谁链接到我”、“我有垃圾链接”、“如何获得更多反向链接”或“拒绝链接”时，应使用此技能。分析反向链接配置文件以了解链接权限、识别有毒链接、发现链接构建机会并监控竞争对手链接获取。对于页外 SEO 策略至关重要。有关内部链接分析，请参阅内部链接优化器。有关竞争对手链接配置文件，请参阅竞争对手分析。
+description_en: >-
+  Use this skill when the user asks to "analyze backlinks," "check link profile," "find toxic links," "link building opportunities," "off-page SEO," "who links to me," "I have spammy links," "how to get more backlinks," or "disavow links." Analyze backlink profiles to understand link authority, identify toxic links, discover link building opportunities, and monitor competitor link acquisition. Essential for off-page SEO strategy. For internal link analysis, see internal-link-optimizer. For competitor link profiles, see competitor-analysis.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تحليل الروابط الخلفية" أو "فحص ملف الروابط" أو "العثور على روابط سامة" أو "فرص بناء الروابط" أو "SEO خارج الصفحة" أو "من يرتبط بي" أو "لدي روابط غير مرغوب فيها" أو "كيف أحصل على المزيد من الروابط الخلفية" أو "رفض الروابط". تحليل ملف الروابط الخلفية لفهم سلطة الروابط وتحديد الروابط السامة واكتشاف فرص بناء الروابط ومراقبة اكتساب الروابط لدى المنافسين. أمر بالغ الأهمية لاستراتيجية SEO خارج الصفحة. لتحليل الروابط الداخلية، راجع محسّن الروابط الداخلية. لملفات روابط المنافسين، راجع تحليل المنافسين.
+description_ms: >-
+  Apabila pengguna meminta "analisis backlink", "semak profil pautan", "cari pautan toksik", "peluang pembinaan pautan", "SEO luar halaman", "siapa memaut kepada saya", "saya ada pautan spam", "cara dapat lebih banyak backlink" atau "tolak pautan", gunakan Kemahiran ini. Analisis profil backlink untuk memahami kuasa pautan, kenal pasti pautan toksik, temui peluang pembinaan pautan dan pantau pemerolehan pautan pesaing. Penting untuk strategi SEO luar halaman. Untuk analisis pautan dalaman, rujuk pengoptimum pautan dalaman. Untuk profil pautan pesaing, rujuk analisis pesaing.
+description_vi: >-
+  Khi người dùng yêu cầu "phân tích backlink", "kiểm tra hồ sơ liên kết", "tìm liên kết độc hại", "cơ hội xây dựng liên kết", "SEO off-page", "ai liên kết đến tôi", "tôi có liên kết rác", "cách có thêm backlink" hoặc "từ chối liên kết", hãy sử dụng Kỹ năng này. Phân tích hồ sơ backlink để hiểu quyền liên kết, xác định liên kết độc hại, phát hiện cơ hội xây dựng liên kết và theo dõi việc thu thập liên kết của đối thủ. Rất quan trọng cho chiến lược SEO off-page. Để phân tích liên kết nội bộ, hãy xem trình tối ưu liên kết nội bộ. Để xem hồ sơ liên kết của đối thủ, hãy xem phân tích đối thủ.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

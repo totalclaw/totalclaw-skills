@@ -1,6 +1,10 @@
 ---
 name: agent-docs
 description: 创建针对 AI 代理使用进行优化的文档。在编写 SKILL.md 文件、README 文件、API 文档或任何将由 LLM 在上下文窗口中阅读的文档时使用。帮助构建 RAG 检索、令牌效率和混合上下文层次结构的内容。
+description_en: "Create documentation optimized for use with AI agents. Use when writing SKILL.md files, README files, API documents, or any document that will be read by LLM in a context window. Content to help build RAG retrieval, token efficiency, and mixed context hierarchies."
+description_ar: "قم بإنشاء وثائق محسنة للاستخدام مع وكلاء الذكاء الاصطناعي. يُستخدم عند كتابة ملفات SKILL.md أو ملفات README أو مستندات API أو أي مستند سيتم قراءته بواسطة LLM في نافذة السياق. محتوى للمساعدة في بناء استرجاع RAG وكفاءة الرمز المميز والتسلسلات الهرمية للسياق المختلط."
+description_ms: "Cipta dokumentasi yang dioptimumkan untuk penggunaan ejen AI. Gunakan semasa menulis fail SKILL.md, fail README, dokumentasi API atau mana-mana dokumentasi yang akan dibaca oleh LLM dalam tetingkap konteks. Membantu membina kandungan untuk pengambilan RAG, kecekapan token dan hierarki konteks hibrid."
+description_vi: "Tạo tài liệu tối ưu cho việc sử dụng của AI agent. Sử dụng khi viết tệp SKILL.md, tệp README, tài liệu API hoặc bất kỳ tài liệu nào sẽ được LLM đọc trong cửa sổ ngữ cảnh. Giúp xây dựng nội dung cho truy xuất RAG, hiệu quả token và cấu trúc ngữ cảnh phân tầng hỗn hợp."
 
 ---
 

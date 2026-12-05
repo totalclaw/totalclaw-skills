@@ -12,6 +12,14 @@ description: |
   - 已经有了最终视频，只需编辑→使用 Remotion
   - 只需要图像，不需要视频 → 仅使用 Morpheus
   输出：编辑后的 ​​MP4 视频，包含多个场景 + 字幕 + 徽标
+description_en: >-
+  Complete UGC video marketing pipeline: product → hero image → variants → video → edited final version. ✅ When to use: - User says "crear Campaña UGC" or "pipeline completo" - Needs end-to-end UGC video production - Starts from product image/URL → final edited video - Wants the full Doritos-style workflow ❌ Do not use when: - Only one step is needed (use individual skills) - You already have the final video and just need editing → use Remotion - You only need images, not video → use Morpheus only Output: edited MP4 video with multiple scenes + subtitles + logo
+description_ar: >-
+  خط أنابيب تسويق فيديو UGC كامل: منتج → صورة بطولية → متغيرات → فيديو → نسخة نهائية محررة. ✅ متى تستخدمه: - يقول المستخدم "crear Campaña UGC" أو "pipeline completo" - تحتاج إلى إنتاج فيديو UGC من البداية إلى النهاية - تبدأ من صورة منتج/URL → فيديو نهائي محرر - تريد سير عمل Doritos كاملًا ❌ لا تستخدمه عندما: - تحتاج إلى خطوة واحدة فقط (استخدم المهارة الفردية) - لديك الفيديو النهائي بالفعل وتحتاج فقط إلى التحرير → استخدم Remotion - تحتاج إلى صور فقط دون فيديو → استخدم Morpheus فقط المخرجات: فيديو MP4 محرر يحتوي على مشاهد متعددة + ترجمة + شعار
+description_ms: >-
+  Aliran pemasaran video UGC lengkap: produk → imej wira → variasi → video → versi akhir yang diedit. ✅ Bila untuk guna: - Pengguna berkata "crear Campaña UGC" atau "pipeline completo" - Perlu penghasilan video UGC hujung ke hujung - Bermula dari imej produk/URL → video akhir yang diedit - Mahu aliran gaya Doritos penuh Aliran Kerja ❌ Jangan guna apabila: - Hanya perlu satu langkah (guna Kemahiran peribadi) - Sudah ada video akhir, hanya perlu edit → guna Remotion - Hanya perlu imej, bukan video → guna Morpheus sahaja Output: video MP4 yang diedit, mengandungi berbilang babak + sari kata + logo
+description_vi: >-
+  Quy trình tiếp thị video UGC hoàn chỉnh: sản phẩm → hình ảnh anh hùng → biến thể → video → phiên bản cuối đã chỉnh sửa. ✅ Thời điểm sử dụng: - Người dùng nói "crear Campaña UGC" hoặc "pipeline completo" - Cần sản xuất video UGC từ đầu đến cuối - Bắt đầu từ hình ảnh sản phẩm/URL → video đã chỉnh sửa cuối cùng - Muốn quy trình Quy trình kiểu Doritos đầy đủ ❌ Không sử dụng khi: - Chỉ cần một bước (dùng Kỹ năng cá nhân) - Đã có video cuối, chỉ cần chỉnh sửa → dùng Remotion - Chỉ cần hình ảnh, không cần video → chỉ dùng Morpheus Đầu ra: video MP4 đã chỉnh sửa, gồm nhiều cảnh + phụ đề + logo
 
 ---
 

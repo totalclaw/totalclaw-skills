@@ -1,6 +1,10 @@
 ---
 name: surf-check
 description: 冲浪预报决策引擎。输出代理警报的可冲浪条件。
+description_en: "Surf forecast decision engine. Outputs surfable conditions for agent alerts."
+description_ar: "محرك قرارات لتوقعات ركوب الأمواج. يُخرج ظروف ركوب الأمواج المناسبة لتنبيهات الوكيل."
+description_ms: "Keputusan ramalan melayari Enjin. Output syarat boleh melayari untuk amaran proksi."
+description_vi: "Quyết định dự báo lướt sóng Công cụ. Xuất điều kiện lướt sóng cho cảnh báo đại lý."
 metadata: {"openclaw":{"emoji":"🏄","homepage":"https://github.com/kevinmcnamee/surf-check","requires":{"bins":["node","npx"],"env":[]},"config":[{"id":"surfline_email","label":"Surfline Email","type":"string","env":"SURFLINE_EMAIL","optional":true},{"id":"surfline_password","label":"Surfline Password","type":"secret","env":"SURFLINE_PASSWORD","optional":true}]}}
 ---
 

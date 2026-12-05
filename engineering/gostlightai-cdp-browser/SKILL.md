@@ -1,6 +1,10 @@
 ---
 name: cdp-browser
 description: "CDP 浏览器控制位于 localhost:9222。当您需要检查选项卡、截取屏幕截图、导航、滚动、发布到 X 或在持久浏览器会话中运行 JS（例如登录到 X、Gmail）时使用。"
+description_en: "CDP browser control is located at localhost:9222. Use when you need to inspect tabs, take screenshots, navigate, scroll, publish to X, or run JS in a persistent browser Session (e.g. log in to X, Gmail)."
+description_ar: "يقع التحكم في متصفح CDP على المضيف المحلي: 9222. يُستخدم عندما تحتاج إلى فحص علامات التبويب، أو التقاط لقطات شاشة، أو التنقل، أو التمرير، أو النشر على X، أو تشغيل JS في متصفح دائم جلسة (على سبيل المثال، تسجيل الدخول إلى X، Gmail)."
+description_ms: "Kawalan pelayar CDP berada di localhost:9222. Gunakan apabila anda perlu menyemak tab, mengambil tangkapan skrin, menavigasi, menatal, menyiarkan ke X atau menjalankan JS dalam pelayar berterusan Sesi (contohnya log masuk ke X, Gmail)."
+description_vi: "Điều khiển trình duyệt CDP tại localhost:9222. Dùng khi bạn cần kiểm tra tab, chụp ảnh màn hình, điều hướng, cuộn, đăng lên X hoặc chạy JS trong trình duyệt Phiên liên tục (ví dụ đăng nhập vào X, Gmail)."
 
 ---
 

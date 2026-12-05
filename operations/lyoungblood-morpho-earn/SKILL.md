@@ -1,6 +1,10 @@
 ---
 name: morpho-earn
 description: 通过向 Morpho（基础）上的 Moonwell 旗舰 USDC 金库供应来赚取 USDC 收益。在存入 USDC、从金库提款、检查头寸/APY 或设置 DeFi 收益的钱包凭证时使用。
+description_en: "Earn USDC yield by supplying to Moonwell's flagship USDC vault on Morpho (Base). Use when depositing USDC, withdrawing from a vault, checking positions/APY or wallet credentials for Settings DeFi earnings."
+description_ar: "احصل على عائد USDC من خلال الإمداد إلى قبو USDC الرئيسي الخاص بـ Moonwell على Morpho (القاعدة). يُستخدم عند إيداع USDC، أو السحب من الخزانة، أو التحقق من المراكز/APY أو بيانات اعتماد المحفظة لمعرفة أرباح DeFi الإعدادات."
+description_ms: "Peroleh hasil USDC dengan membekalkan kepada bilik kebal USDC perdana Moonwell pada Morpho (Base). Gunakan apabila mendeposit USDC, mengeluarkan daripada bilik kebal, menyemak kedudukan/APY atau mengesahkan kelayakan dompet DeFi Tetapan."
+description_vi: "Kiếm lợi suất USDC bằng cách cung cấp vào kho USDC chủ lực Moonwell trên Morpho (Base). Sử dụng khi gửi USDC, rút từ kho, kiểm tra vị thế/APY hoặc Cài đặt chứng từ ví cho lợi suất DeFi."
 version: 1.2.0
 metadata: {"clawdbot":{"emoji":"🌜🌛","category":"defi","requires":{"bins":["node"]}}}
 ---

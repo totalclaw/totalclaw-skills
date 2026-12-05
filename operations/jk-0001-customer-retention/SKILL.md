@@ -2,6 +2,14 @@
 name: customer-retention
 description: |
   为个体企业家制定并执行客户保留策略。在减少客户流失、提高客户终身价值、建立忠诚度计划、重新吸引不活跃用户或创建以保留为中心的产品和沟通策略时使用。涵盖客户流失分析、保留群体、生命周期营销、赢回活动和忠诚度机制。触发“客户保留”、“减少客户流失”、“留住客户”、“提高客户保留”、“客户流失率”、“客户忠诚度”、“赢回活动”。
+description_en: >-
+  Develop and execute customer retention strategies for solopreneurs. Use when reducing churn, increasing customer lifetime value, building loyalty programs, re-engaging inactive users, or creating retention-focused product and communication strategies. Covers churn analysis, retention cohorts, lifecycle marketing, win-back campaigns, and loyalty mechanisms. Triggers: "customer retention", "reduce churn", "keep customers", "improve customer retention", "churn rate", "customer loyalty", "win-back campaign".
+description_ar: >-
+  تطوير وتنفيذ استراتيجية الاحتفاظ بالعملاء لأعمال رائد الأعمال الفردي. يُستخدم عند تقليل التسرّب، أو زيادة القيمة الدائمة للعميل، أو بناء برامج ولاء، أو إعادة جذب المستخدمين غير النشطين، أو إنشاء استراتيجيات منتج وتواصل تركز على الاحتفاظ. يغطي تحليل التسرّب وأفواج الاحتفاظ والتسويق عبر دورة الحياة وحملات الاستعادة وآليات الولاء. التفعيل: "الاحتفاظ بالعملاء"، "تقليل التسرّب"، "الحفاظ على العملاء"، "تحسين الاحتفاظ بالعملاء"، "معدل تسرّب العملاء"، "ولاء العملاء"، "حملة استعادة".
+description_ms: >-
+  Rangka dan laksanakan strategi pengekalan pelanggan untuk usahawan individu. Gunakan semasa mengurangkan churn pelanggan, meningkatkan nilai seumur hidup pelanggan, membina program kesetiaan, menarik semula pengguna tidak aktif atau mencipta produk dan strategi komunikasi berfokuskan pengekalan. Merangkumi analisis churn, kohort pengekalan, pemasaran kitaran hayat, kempen menang semula dan mekanisme kesetiaan. Cetusan "pengekalan pelanggan", "kurangkan churn", "kekalkan pelanggan", "tingkatkan pengekalan pelanggan", "kadar churn pelanggan", "kesetiaan pelanggan", "kempen menang semula".
+description_vi: >-
+  Xây dựng và thực hiện chiến lược giữ chân khách hàng cho doanh nhân cá nhân. Sử dụng khi giảm tỷ lệ rời bỏ, tăng giá trị trọn đời của khách hàng, xây dựng chương trình trung thành, thu hút lại người dùng không hoạt động hoặc tạo chiến lược sản phẩm và giao tiếp tập trung vào giữ chân. Bao gồm phân tích rời bỏ, nhóm giữ chân, tiếp thị vòng đời, chiến dịch giành lại và cơ chế trung thành. Kích hoạt "giữ chân khách hàng", "giảm rời bỏ", "giữ khách hàng", "tăng giữ chân khách hàng", "tỷ lệ rời bỏ", "trung thành khách hàng", "chiến dịch giành lại".
 
 ---
 

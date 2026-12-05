@@ -1,6 +1,10 @@
 ---
 name: bioskills
 description: 安装 425 种生物信息学技能，涵盖序列分析、RNA-seq、单细胞、变异调用、宏基因组学、结构生物学以及其他 56 个类别。在设置生物信息学功能或生物信息学任务需要尚未安装的专业技能时使用。
+description_en: "Install 425 bioinformatics Skill covering sequence analysis, RNA-seq, single cells, variant calling, metagenomics, structural biology, and 56 other categories. Used when Settings bioinformatics functionality or bioinformatics tasks require a major Skill that is not yet installed."
+description_ar: "تثبيت 425 مهارة في المعلوماتية الحيوية تغطي تحليل التسلسل، وتسلسل الحمض النووي الريبي (RNA-seq)، والخلايا المفردة، واستدعاء المتغيرات، وعلم الميتاجينوميات، والبيولوجيا الهيكلية، و56 فئة أخرى. يُستخدم عند إعداد وظائف المعلوماتية الحيوية أو عندما تتطلب مهام المعلوماتية الحيوية مهارات متخصصة لم يتم تثبيتها بعد."
+description_ms: "Pasang 425 pakej bioinformatik Kemahiran, merangkumi analisis jujukan, RNA-seq, sel tunggal, pemanggilan varian, metagenomik, biologi struktur dan 56 kategori lain. Gunakan apabila fungsi bioinformatik Tetapan atau tugas bioinformatik memerlukan pakej Kemahiran khusus yang belum dipasang."
+description_vi: "Install 425 bioinformatics Kỹ năng covering sequence analysis, RNA-seq, single-cell, variant calling, metagenomics, structural biology, and 56 other categories. Use when Cài đặt bioinformatics features or bioinformatics tasks require specialized Kỹ năng that are not yet installed."
 metadata: {"openclaw":{"requires":{"bins":["git"],"anyBins":["python3","Rscript"]},"os":["darwin","linux"],"emoji":"🧬"}}
 ---
 

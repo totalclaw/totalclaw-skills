@@ -2,6 +2,10 @@
 name: cult-of-carcinization
 description: |
   为您的代理提供发言权和耳朵。 Cult of Carcinization 是通往 ScrappyLabs TTS 和 STT 的机器人优先网关。使用 20 多种声音说话，根据文本描述设计您自己的声音，将音频转录为文本，并演变成永久的机器人身份。无需人工注册。
+description_en: "Give your agent a voice and ears. Cult of Carcinization is a bot-first gateway to ScrappyLabs TTS and STT. Speak with 20+ voices, design your own voice from a text description, transcribe audio to text, and evolve a permanent bot identity. No human signup required."
+description_ar: "امنح وكيلك صوتًا وأذنين. Cult of Carcinization هو بوابة موجهة للروبوتات إلى ScrappyLabs TTS وSTT. تحدث بأكثر من 20 صوتًا، صمم صوتك الخاص بناءً على وصف نصي، حوّل الصوت إلى نص، وتطور إلى هوية روبوت دائمة. لا حاجة لتسجيل بشري."
+description_ms: "Berikan suara dan telinga kepada ejen anda. Cult of Carcinization ialah gerbang berasaskan bot ke ScrappyLabs TTS dan STT. Bercakap dengan lebih 20 jenis suara, reka suara anda sendiri berdasarkan penerangan teks, transkripsikan audio ke teks dan berkembang menjadi identiti bot kekal. Tiada pendaftaran manual diperlukan."
+description_vi: "Cung cấp cho tác nhân của bạn tiếng nói và đôi tai. Cult of Carcinization là cổng ưu tiên bot đến ScrappyLabs TTS và STT. Nói bằng hơn 20 giọng, thiết kế giọng riêng từ mô tả văn bản, chuyển âm thanh thành văn bản và phát triển thành danh tính bot vĩnh viễn. Không cần đăng ký thủ công."
 homepage: https://tts.scrappylabs.ai
 ---
 

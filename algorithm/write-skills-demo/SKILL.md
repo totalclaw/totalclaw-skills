@@ -1,6 +1,10 @@
 ---
 name: writing-skills
 description: 在创建新技能、编辑现有技能或在部署之前验证技能是否有效时使用
+description_en: "Use when creating a new Skill, editing an existing Skill, or verifying that Skill is valid before deployment"
+description_ar: "يُستخدم عند إنشاء مهارة جديد، أو تحرير مهارة موجود، أو التحقق من صلاحية مهارة قبل النشر"
+description_ms: "Digunakan semasa mencipta Kemahiran baharu, mengedit Kemahiran sedia ada atau mengesahkan sama ada Kemahiran sah sebelum penggunaan"
+description_vi: "Dùng khi tạo Kỹ năng mới, chỉnh sửa Kỹ năng hiện có hoặc xác minh Kỹ năng có hợp lệ trước khi triển khai"
 
 ---
 

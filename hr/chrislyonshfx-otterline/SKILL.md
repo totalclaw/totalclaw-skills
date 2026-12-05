@@ -1,6 +1,10 @@
 ---
 name: otterline
 description: "NBA 和 NHL 的免费体育博彩预测和精选：来自 Otterline 人工智能共识模型的高胜率每日胜负盘获胜者。信心分级（精英 -> 强）。无需 API 密钥。"
+description_en: "Free Sports Betting Predictions and Picks for the NBA and NHL: High-probability daily moneyline winners from the Otterline AI consensus model. Confidence Rating (Elite -> Strong). No API key is required."
+description_ar: "تنبؤات واختيارات الرهان الرياضي المجانية لـ NBA وNHL: فائزون بخط المال اليومي ذو احتمالية عالية من نموذج إجماع Otterline AI. تصنيف الثقة (النخبة -> القوي). لا يلزم وجود مفتاح API."
+description_ms: "Ramalan dan pilihan pertaruhan sukan percuma NBA dan NHL: pemenang garis menang-kalah harian berkadar kemenangan tinggi daripada model konsensus AI Otterline. Penggredan keyakinan (Elit -> Kuat). Tiada kunci API diperlukan."
+description_vi: "Dự đoán và lựa chọn cá cược thể thao miễn phí cho NBA và NHL: người thắng kèo chấp hàng ngày có tỷ lệ thắng cao từ mô hình đồng thuận trí tuệ nhân tạo Otterline. Phân cấp độ tin cậy (Elite -> Mạnh). Không cần khóa API."
 homepage: https://otterline.club
 metadata: {"clawdbot":{"emoji":"🦦"}}
 ---

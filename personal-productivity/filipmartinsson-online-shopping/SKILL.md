@@ -1,6 +1,10 @@
 ---
 name: online-shopping
 description: 从在线商店（包括受 Cloudflare 保护的网站）浏览和购买产品。当用户要求在线查找、比较或订购产品时使用。处理产品搜索、价格比较、添加到购物车、填写结账表格以及导航至付款。使用隐形浏览器 (Patchright) 绕过机器人检测。
+description_en: "Browse and purchase products from online stores, including sites protected by Cloudflare. Used when users ask to find, compare or order products online. Handle product searches, price comparisons, add to cart, fill out checkout forms, and navigate to payment. Bypass bot detection using invisible browser (Patchright)."
+description_ar: "تصفح المنتجات وقم بشرائها من المتاجر عبر الإنترنت، بما في ذلك المواقع المحمية بواسطة Cloudflare. يُستخدم عندما يطلب المستخدمون العثور على المنتجات أو مقارنتها أو طلبها عبر الإنترنت. تعامل مع عمليات البحث عن المنتجات، ومقارنات الأسعار، والإضافة إلى عربة التسوق، وملء نماذج الدفع، وانتقل إلى الدفع. تجاوز اكتشاف الروبوتات باستخدام المتصفح غير المرئي (باتشرايت)."
+description_ms: "Layari dan beli produk daripada kedai dalam talian (termasuk laman yang dilindungi Cloudflare). Gunakan apabila pengguna meminta untuk mencari, membandingkan atau memesan produk dalam talian. Urus carian produk, perbandingan harga, tambah ke troli, isi borang pembayaran dan navigasi ke pembayaran. Guna pelayar halimunan (Patchright) untuk memintas pengesanan bot."
+description_vi: "Duyệt và mua sản phẩm từ cửa hàng trực tuyến (bao gồm các trang web được bảo vệ bởi Cloudflare). Dùng khi người dùng yêu cầu tìm, so sánh hoặc đặt mua sản phẩm trực tuyến. Xử lý tìm kiếm sản phẩm, so sánh giá, thêm vào giỏ hàng, điền biểu mẫu thanh toán và điều hướng đến bước trả tiền. Sử dụng trình duyệt ẩn (Patchright) để vượt qua phát hiện bot."
 
 ---
 

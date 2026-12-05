@@ -1,6 +1,10 @@
 ---
 name: pest-disease-tracker
 description: 通过治疗跟踪花园病虫害。识别问题、跟踪治疗并监控有效性。在处理花园害虫、植物病害或治疗计划时使用。安全性：文件导出仅限于安全目录。非常适合家庭园丁和管理植物健康的小农。
+description_en: "Track garden pests and diseases with treatments. Identify problems, track treatments, and monitor effectiveness. Use when dealing with garden pests, plant diseases or treatment programs. Security: File export is limited to secure directories. Ideal for home gardeners and small farmers managing plant health."
+description_ar: "تتبع آفات وأمراض الحديقة بالعلاجات. تحديد المشاكل، وتتبع العلاجات، ومراقبة الفعالية. يُستخدم عند التعامل مع آفات الحديقة أو أمراض النباتات أو برامج العلاج. الأمان: يقتصر تصدير الملفات على الدلائل الآمنة. مثالي للبستانيين المنزليين وصغار المزارعين الذين يديرون صحة النبات."
+description_ms: "Jejak perosak dan penyakit taman melalui rawatan. Kenal pasti masalah, jejak rawatan dan pantau keberkesanan. Gunakan semasa menangani perosak taman, penyakit tumbuhan atau pelan rawatan. Keselamatan: eksport fail terhad kepada direktori selamat. Sesuai untuk pekebun rumah dan petani kecil yang mengurus kesihatan tumbuhan."
+description_vi: "Theo dõi sâu bệnh và bệnh cây trong vườn qua việc điều trị. Nhận diện vấn đề, theo dõi điều trị và giám sát hiệu quả. Dùng khi xử lý sâu bệnh vườn, bệnh cây hoặc lập kế hoạch điều trị. An toàn: xuất tệp chỉ giới hạn trong thư mục an toàn. Rất phù hợp cho người làm vườn tại gia và nông dân nhỏ quản lý sức khỏe cây trồng."
 
 ---
 

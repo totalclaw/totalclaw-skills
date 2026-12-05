@@ -2,6 +2,10 @@
 name: variflight
 description: |
   使用飞常准HTTP API查询航班信息、火车票、出行数据。当用户需要 (1) 按航线或航班号搜索航班、(2) 检查航班状态和准点性、(3) 查找火车票、(4) 获取机场天气预报、(5) 查看航班价格、(6) 计划多式联运旅行（航班+火车）或 (7) 获取航班舒适度指标（幸福指数）时使用。
+description_en: "Query flight information, train tickets, and travel data using the VariFlight HTTP API. Use when users need to (1) search flights by route or flight number, (2) check flight status and punctuality, (3) find train tickets, (4) get airport weather forecasts, (5) view flight prices, (6) plan multimodal travel (flight + train), or (7) get flight comfort metrics (happiness index)."
+description_ar: "استخدم واجهة برمجة تطبيقات HTTP API من Umetrip للاستعلام عن معلومات الرحلات الجوية وتذاكر القطارات وبيانات السفر. استخدمها عندما يحتاج المستخدم إلى (1) البحث عن رحلات جوية حسب المسار أو رقم الرحلة، (2) التحقق من حالة الرحلة والالتزام بالمواعيد، (3) البحث عن تذاكر قطارات، (4) الحصول على توقعات الطقس في المطار، (5) عرض أسعار الرحلات، (6) تخطيط رحلات متعددة الوسائط (طيران + قطار)، أو (7) الحصول على مؤشرات راحة الرحلة (مؤشر السعادة)."
+description_ms: "Gunakan Feichangzhun HTTP API untuk menyemak maklumat penerbangan, tiket kereta api dan data perjalanan. Gunakan apabila pengguna perlu (1) mencari penerbangan mengikut laluan atau nombor penerbangan, (2) menyemak status dan ketepatan masa penerbangan, (3) mencari tiket kereta api, (4) mendapatkan ramalan cuaca lapangan terbang, (5) melihat harga penerbangan, (6) merancang perjalanan berbilang mod (penerbangan + kereta api) atau (7) mendapatkan metrik keselesaan penerbangan (indeks kebahagiaan)."
+description_vi: "Sử dụng Umetrip HTTP API để tra cứu thông tin chuyến bay, vé tàu, dữ liệu di chuyển. Dùng khi người dùng cần (1) tìm chuyến bay theo tuyến hoặc số hiệu chuyến bay, (2) kiểm tra trạng thái và độ đúng giờ của chuyến bay, (3) tìm vé tàu, (4) lấy dự báo thời tiết sân bay, (5) xem giá vé máy bay, (6) lập kế hoạch hành trình đa phương thức (máy bay + tàu) hoặc (7) lấy chỉ số thoải mái chuyến bay (chỉ số hạnh phúc)."
 
 ---
 

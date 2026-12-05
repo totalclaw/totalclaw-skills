@@ -5,6 +5,10 @@ description: |
   （图标、视频条目、注释）。使用 Zoom 创建日历事件时使用，将 Zoom 添加到
   现有活动，或任何 Zoom + Google 日历集成。需要 Zoom 服务器到服务器
   OAuth 凭据和 Google 日历 (gog) 身份验证。
+description_en: "Create a Zoom meeting and add it to a Google Calendar event with proper meeting data (icon, video entry, notes). Use when creating calendar events with Zoom, adding Zoom to an existing event, or any Zoom + Google Calendar integration. Requires Zoom server-to-server OAuth credentials and Google Calendar (gog) authentication."
+description_ar: "إنشاء اجتماع Zoom وإضافته إلى حدث Google Calendar مع بيانات الاجتماع المناسبة (الأيقونة وإدخال الفيديو والملاحظات). يُستخدم عند إنشاء حدث تقويم باستخدام Zoom أو إضافة Zoom إلى حدث موجود أو أي تكامل بين Zoom وGoogle Calendar. يتطلب بيانات اعتماد OAuth من خادم إلى خادم في Zoom ومصادقة Google Calendar (gog)."
+description_ms: "Cipta mesyuarat Zoom dan tambahkannya ke acara Google Calendar dengan data mesyuarat yang sesuai (ikon, entri video, nota). Gunakan apabila mencipta acara kalendar dengan Zoom, menambah Zoom pada acara sedia ada, atau sebarang integrasi Zoom + Google Calendar. Memerlukan kelayakan OAuth pelayan-ke-pelayan Zoom dan pengesahan Google Calendar (gog)."
+description_vi: "Tạo cuộc họp Zoom và thêm vào sự kiện Google Calendar với dữ liệu cuộc họp phù hợp (biểu tượng, mục video, ghi chú). Sử dụng khi tạo sự kiện lịch bằng Zoom, thêm Zoom vào sự kiện hiện có, hoặc bất kỳ tích hợp Zoom + Google Calendar nào. Cần thông tin xác thực OAuth máy chủ-tới-máy chủ của Zoom và xác thực Google Calendar (gog)."
 metadata: {"clawdbot":{"emoji":"📹","version":"1.1.0","author":"Leo 🦁","tags":["zoom","calendar","google-calendar","meetings","video-conference","scheduling"],"requires":{"env":["GOG_KEYRING_PASSWORD","GOG_ACCOUNT"],"credentials":[".credentials/zoom.json","$HOME/.config/gogcli/credentials.json"],"tools":["gog","jq","curl","base64"]}}}
 allowed-tools: [exec]
 ---

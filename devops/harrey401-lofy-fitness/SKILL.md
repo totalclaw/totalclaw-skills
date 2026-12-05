@@ -1,6 +1,10 @@
 ---
 name: lofy-fitness
 description: Lofy AI 助手的健身责任——通过自然语言进行锻炼记录、通过卡路里/蛋白质估计进行膳食跟踪、通过 Epley 公式进行 PR 检测、基于每周目标的健身提醒以及进度报告。在记录锻炼、膳食、跟踪健身 PR 或生成每周健身摘要时使用。
+description_en: "Lofy AI assistant’s fitness responsibilities – exercise recording via natural language, meal tracking via calorie/protein estimation, PR detection via Epley’s formula, fitness reminders based on weekly goals, and progress reporting. Use when logging workouts, meals, tracking fitness PRs, or generating a weekly fitness summary."
+description_ar: "مسؤوليات اللياقة البدنية لمساعد Lofy AI - تسجيل التمارين عبر اللغة الطبيعية، وتتبع الوجبات من خلال تقدير السعرات الحرارية/البروتين، واكتشاف العلاقات العامة عبر صيغة Epley، وتذكيرات اللياقة البدنية بناءً على الأهداف الأسبوعية، وتقارير التقدم. يُستخدم عند تسجيل التدريبات أو الوجبات أو تتبع العلاقات العامة الخاصة باللياقة البدنية أو إنشاء ملخص أسبوعي للياقة البدنية."
+description_ms: "Akauntabiliti kecergasan pembantu Lofy AI - merekod senaman melalui bahasa semula jadi, penjejakan makanan melalui anggaran kalori/protein, pengesanan PR melalui formula Epley, peringatan kecergasan berdasarkan matlamat mingguan dan laporan kemajuan. Gunakan semasa merekod senaman, makanan, menjejak PR kecergasan atau menjana ringkasan kecergasan mingguan."
+description_vi: "Trách nhiệm thể hình của trợ lý Lofy AI — ghi nhật ký tập luyện bằng ngôn ngữ tự nhiên, theo dõi bữa ăn bằng ước tính calo/protein, phát hiện PR bằng công thức Epley, nhắc nhở thể hình dựa trên mục tiêu hàng tuần và báo cáo tiến độ. Sử dụng khi ghi nhật ký tập luyện, bữa ăn, theo dõi PR thể hình hoặc tạo tóm tắt thể hình hàng tuần."
 
 ---
 

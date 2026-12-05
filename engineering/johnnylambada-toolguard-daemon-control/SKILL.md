@@ -2,6 +2,10 @@
 name: toolguard-daemon-control
 description: |
   将长时间运行的进程作为 macOS 启动的服务进行管理。当要求启动、停止、重新启动、检查后台服务/守护程序的状态或管理后台服务/守护程序时使用。处理 launchd plist 创建、服务生命周期和日志访问。对于任何应在当前会话之外持续存在的进程，请使用此选项而不是后台执行。
+description_en: "Manage long-running processes as services launched by macOS. Use when asked to start, stop, restart, check the status of, or manage background services/daemons. Handles launchd plist creation, service lifecycle, and log access. Use this instead of background execution for any process that should persist beyond the current session."
+description_ar: "أدر العمليات طويلة التشغيل كخدمات تُشغّلها macOS. استخدمه عند طلب بدء أو إيقاف أو إعادة تشغيل أو فحص حالة الخدمات/الخوادم الخلفية أو إدارتها. تعامل مع إنشاء قوائم launchd plist ودورة حياة الخدمة والوصول إلى السجلات. استخدمه لأي عملية يجب أن تستمر خارج الجلسة الحالية بدلًا من التنفيذ في الخلفية."
+description_ms: "Urus proses jangka panjang sebagai perkhidmatan yang dimulakan oleh macOS. Digunakan apabila diminta untuk memulakan, menghentikan, memulakan semula, menyemak status perkhidmatan latar belakang/daemon atau mengurus perkhidmatan latar belakang/daemon. Kendalikan penciptaan launchd plist, kitaran hayat perkhidmatan dan akses log. Untuk mana-mana proses yang sepatutnya berterusan di luar Sesi semasa, gunakan pilihan ini dan bukan pelaksanaan latar belakang."
+description_vi: "Quản lý tiến trình chạy lâu dài dưới dạng dịch vụ khởi chạy bởi macOS. Dùng khi được yêu cầu khởi động, dừng, khởi động lại, kiểm tra trạng thái dịch vụ nền/daemon hoặc quản lý dịch vụ nền/daemon. Xử lý việc tạo launchd plist, vòng đời dịch vụ và truy cập nhật ký. Với mọi tiến trình cần tồn tại ngoài Phiên hiện tại, hãy dùng tùy chọn này thay vì thực thi nền."
 
 ---
 

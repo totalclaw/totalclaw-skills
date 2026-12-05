@@ -1,6 +1,10 @@
 ---
 name: zhipu-asr
 description: 使用智普AI（BigModel）GLM-ASR模型的自动语音识别（ASR）。当您需要将音频文件转录为文本时使用。支持带有上下文提示、自定义热词和多种音频格式的中文音频转录。
+description_en: "Automatic speech recognition (ASR) using BigModel GLM-ASR model. Use when you need to transcribe audio files into text. Supports Chinese audio transcription with contextual prompts, custom hot words, and multiple audio formats."
+description_ar: "التعرف التلقائي على الكلام (ASR) باستخدام طراز BigModel GLM-ASR. استخدمه عندما تحتاج إلى نسخ الملفات الصوتية إلى نص. يدعم النسخ الصوتي الصيني مع المطالبات السياقية والكلمات الساخنة المخصصة وتنسيقات الصوت المتعددة."
+description_ms: "Gunakan pengecaman pertuturan automatik (ASR) dengan model GLM-ASR Zhipu AI (BigModel). Digunakan apabila anda perlu menyalin fail audio kepada teks. Menyokong transkripsi audio Cina dengan petunjuk konteks, perkataan panas tersuai dan pelbagai format audio."
+description_vi: "Sử dụng nhận dạng giọng nói tự động (ASR) với mô hình GLM-ASR của Zhipu AI (BigModel). Dùng khi bạn cần chuyển tệp âm thanh thành văn bản. Hỗ trợ phiên âm âm thanh tiếng Trung với gợi ý ngữ cảnh, từ khóa tùy chỉnh và nhiều định dạng âm thanh."
 metadata:
   {
     "openclaw":

@@ -1,6 +1,10 @@
 ---
 name: soul-shifter
 description: 创建、保存和切换 OpenClaw 的角色（灵魂）。研究角色以生成新的灵魂或从库中加载现有的灵魂。
+description_en: "Create, save and switch Role (soul) of OpenClaw. Research Role to generate new souls or load existing souls from the library."
+description_ar: "إنشاء وحفظ وتبديل دور (روح) لـ OpenClaw. ابحث عن دور لتوليد أرواح جديدة أو تحميل الأرواح الموجودة من المكتبة."
+description_ms: "Cipta, simpan dan tukar Peranan (jiwa) bagi OpenClaw. Kaji Peranan untuk menjana jiwa baharu atau muatkan jiwa sedia ada daripada pustaka."
+description_vi: "Tạo, lưu và chuyển đổi Vai trò (linh hồn) của OpenClaw. Nghiên cứu Vai trò để tạo linh hồn mới hoặc tải linh hồn hiện có từ thư viện."
 
 ---
 

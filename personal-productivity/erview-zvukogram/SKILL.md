@@ -1,6 +1,10 @@
 ---
 name: zvukogram
 description: 通过具有 SSML 支持的 Zvukogram API 进行文本转语音。当您需要从文本生成语音、创建播客、语音通知或处理音频时使用。支持速度控制、重音标记、英文单词转录、音频片段合并。
+description_en: "Text-to-speech via Zvukogram API with SSML support. Use when you need to generate speech from text, create podcasts, voice notifications, or process audio. Supports speed control, accent marks, English word transcription, and audio clip merging."
+description_ar: "تحويل النص إلى كلام عبر Zvukogram API مع دعم SSML. استخدمه عندما تحتاج إلى إنشاء كلام من النص، أو إنشاء ملفات بودكاست، أو إشعارات صوتية، أو معالجة الصوت. يدعم التحكم في السرعة وعلامات التشكيل ونسخ الكلمات الإنجليزية ودمج المقاطع الصوتية."
+description_ms: "Teks ke pertuturan melalui Zvukogram API dengan sokongan SSML. Gunakan apabila anda perlu menjana pertuturan daripada teks, mencipta podcast, pemberitahuan suara atau memproses audio. Menyokong kawalan kelajuan, penanda aksen, transkripsi perkataan Inggeris, penggabungan segmen audio."
+description_vi: "Chuyển văn bản thành giọng nói thông qua Zvukogram API có hỗ trợ SSML. Sử dụng khi bạn cần tạo giọng nói từ văn bản, tạo podcast, thông báo bằng giọng nói hoặc xử lý âm thanh. Hỗ trợ điều khiển tốc độ, dấu trọng âm, phiên âm từ tiếng Anh, hợp nhất đoạn âm thanh."
 requires:
   env: [ZVUKOGRAM_TOKEN, ZVUKOGRAM_EMAIL]
   credentials: zvukogram_api

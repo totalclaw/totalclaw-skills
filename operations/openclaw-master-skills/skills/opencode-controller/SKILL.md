@@ -1,6 +1,10 @@
 ---
 name: opencode-controller
 description: Control and operate Opencode via slash commands. Use this skill to manage sessions, select models, switch agents (plan/build), and coordinate coding through Opencode.
+description_zh: "通过斜杠命令控制和操作 Opencode。使用此技能管理会话、选择模型、切换代理（plan/build），并通过 Opencode 协调编码。"
+description_ar: "تحكّم في Opencode وشغّله عبر أوامر الشرطة المائلة. استخدم هذه المهارة لإدارة الجلسات، واختيار النماذج، وتبديل الوكلاء (plan/build)، وتنسيق البرمجة عبر Opencode."
+description_ms: "Kawal dan kendalikan Opencode melalui arahan slash. Gunakan kemahiran ini untuk mengurus sesi, pilih model, tukar ejen (plan/build) dan selaraskan pengekodan melalui Opencode."
+description_vi: "Điều khiển và vận hành Opencode qua lệnh slash. Dùng skill này để quản lý phiên, chọn mô hình, chuyển tác nhân (plan/build) và phối hợp lập trình qua Opencode."
 ---
 
 # Opencode Controller

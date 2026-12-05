@@ -1,6 +1,10 @@
 ---
 name: openrouter-usage
 description: 获取实时 OpenRouter 使用总量和每个模型的历史支出。当用户询问使用情况、支出、成本细分或 OpenRouter 统计信息时使用。不适用于系统健康状况或非 LLM 指标。
+description_en: "Get real-time OpenRouter usage totals and historical spend for each model. Used when the user asks for usage, spend, cost breakdown, or OpenRouter statistics. Does not apply to system health or non-LLM metrics."
+description_ar: "احصل على إجمالي استخدام OpenRouter في الوقت الفعلي والإنفاق التاريخي لكل نموذج. يُستخدم عندما يطلب المستخدم معلومات عن الاستخدام أو الإنفاق أو تفاصيل التكلفة أو إحصائيات OpenRouter. لا ينطبق على مقاييس صحة النظام أو غير LLM."
+description_ms: "Dapatkan jumlah penggunaan OpenRouter masa nyata dan perbelanjaan sejarah setiap model. Gunakan apabila pengguna bertanya tentang penggunaan, perbelanjaan, pecahan kos atau statistik OpenRouter. Tidak sesuai untuk kesihatan sistem atau metrik bukan LLM."
+description_vi: "Lấy tổng mức sử dụng OpenRouter theo thời gian thực và chi tiêu lịch sử của từng mô hình. Dùng khi người dùng hỏi về mức sử dụng, chi tiêu, phân tích chi phí hoặc thống kê OpenRouter. Không áp dụng cho tình trạng hệ thống hoặc chỉ số không phải LLM."
 license: Apache-2.0
 compatibility: Requires internet access. Primary path uses python3. Optional fallback uses curl (+ jq if available).
 required-env-vars:

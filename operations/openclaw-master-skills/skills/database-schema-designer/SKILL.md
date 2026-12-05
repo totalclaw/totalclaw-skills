@@ -1,6 +1,10 @@
 ---
 name: "database-schema-designer"
 description: "Database Schema Designer"
+description_zh: "数据库模式设计器"
+description_ar: "مصمم مخططات قواعد البيانات"
+description_ms: "Pereka Skema Pangkalan Data"
+description_vi: "Nhà thiết kế schema cơ sở dữ liệu"
 ---
 
 # Database Schema Designer

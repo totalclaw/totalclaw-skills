@@ -1,6 +1,10 @@
 ---
 name: word-studio
 description: Professional Word document generator. Use when user needs to create reports, papers, contracts, resumes, or any professional document. Supports docx/doc formats, charts, images, tables, TOC, and multi-language. Generates publication-ready documents. Word文档生成、专业报告、论文模板、合同制作。
+description_en: "Professional Word document generator. Use when user needs to create reports, papers, contracts, resumes, or any professional document. Supports docx/doc formats, charts, images, tables, TOC, and multi-language. Generates publication-ready documents. Word document generation, professional reports, paper templates, contract production."
+description_ar: "مولد مستندات Word احترافي. يُستخدم عندما يحتاج المستخدم إلى إنشاء تقارير أو أوراق أو عقود أو سير ذاتية أو أي مستند احترافي. يدعم تنسيقات docx/doc، والمخططات، والصور، والجداول، وجدول المحتويات، ومتعدد اللغات. يولد وثائق جاهزة للنشر. إنشاء مستندات Word والتقارير المهنية والقوالب الورقية وإنتاج العقود."
+description_ms: "Professional Word document generator. Use when user needs to create reports, papers, contracts, resumes, or any professional document. Supports docx/doc formats, charts, images, tables, TOC, and multi-language. Generates publication-ready documents. Penjanaan dokumen Word, laporan profesional, templat kertas, pembuatan kontrak."
+description_vi: "Trình tạo tài liệu Word chuyên nghiệp. Dùng khi người dùng cần tạo báo cáo, bài luận, hợp đồng, sơ yếu lý lịch hoặc bất kỳ tài liệu chuyên nghiệp nào. Hỗ trợ định dạng docx/doc, biểu đồ, hình ảnh, bảng, mục lục và đa ngôn ngữ. Tạo tài liệu sẵn sàng xuất bản. Tạo tài liệu Word, báo cáo chuyên nghiệp, mẫu bài luận, tạo hợp đồng."
 version: 1.0.3
 license: MIT-0
 metadata: {"openclaw": {"emoji": "📄", "requires": {"bins": ["python3"]}}}

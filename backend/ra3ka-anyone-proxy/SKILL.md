@@ -2,6 +2,10 @@
 name: anyone-proxy
 homepage: https://anyone.io
 description: 此技能可以实现 IP 地址屏蔽并访问任何人网络上的隐藏服务。使用本地 SOCKS5 代理通过任何人协议 VPN 网络路由请求。
+description_en: "This Skill enables IP address masking and access to hidden services on anyone’s network. Use a local SOCKS5 proxy to route requests through the Anyone Protocol VPN network."
+description_ar: "يتيح مهارة إخفاء عنوان IP والوصول إلى الخدمات المخفية على شبكة أي شخص. استخدم وكيل SOCKS5 المحلي لتوجيه الطلبات عبر شبكة Any Protocol VPN."
+description_ms: "Kemahiran ini boleh melaksanakan penyekatan alamat IP dan mengakses perkhidmatan tersembunyi pada rangkaian sesiapa. Gunakan proksi SOCKS5 tempatan untuk menghalakan permintaan melalui rangkaian VPN protokol sesiapa."
+description_vi: "Kỹ năng này có thể chặn địa chỉ IP và truy cập dịch vụ ẩn trên mạng của bất kỳ ai. Sử dụng proxy SOCKS5 cục bộ để định tuyến yêu cầu qua mạng VPN giao thức của bất kỳ ai."
 metadata:
   clawdbot:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: frigate
 description: 通过基于会话的身份验证访问 Frigate NVR 摄像机。获取实时快照、检索运动事件并获取流 URL。包括用于门铃、车道、前摄像头、东摄像头、邮箱摄像头和车库摄像头的 CLI 帮助程序脚本。
+description_en: "Access Frigate NVR cameras via Session based authentication. Get live snapshots, retrieve motion events, and get streams URL. Includes CLI helper scripts for doorbell, driveway, front camera, east camera, mailbox camera, and garage camera."
+description_ar: "قم بالوصول إلى كاميرات Frigate NVR عبر المصادقة المستندة إلى جلسة. احصل على لقطات حية، واسترجع الأحداث المتحركة، واحصل على عمليات البث URL. يتضمن CLI نصوصًا مساعدة لجرس الباب، والممر، والكاميرا الأمامية، والكاميرا الشرقية، وكاميرا صندوق البريد، وكاميرا المرآب."
+description_ms: "Akses kamera Frigate NVR melalui pengesahan berasaskan Sesi. Dapatkan syotan langsung, ambil semula peristiwa gerakan dan dapatkan strim URL. Termasuk skrip pembantu CLI untuk loceng pintu, laluan kereta, kamera hadapan, kamera timur, kamera peti surat dan kamera garaj."
+description_vi: "Truy cập camera Frigate NVR thông qua xác thực dựa trên Phiên. Nhận ảnh chụp trực tiếp, truy xuất sự kiện chuyển động và lấy URL luồng. Bao gồm các tập lệnh trợ giúp CLI cho chuông cửa, lối xe, camera trước, camera phía đông, camera hộp thư và camera gara."
 
 ---
 

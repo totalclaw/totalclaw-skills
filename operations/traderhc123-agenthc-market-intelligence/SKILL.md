@@ -1,6 +1,10 @@
 ---
 name: agenthc-market-intelligence
 description: AI 代理的市场数据 API。股票、固定收益、加密货币和宏观经济。比特币闪电小额支付。
+description_en: "Market data for AI agents API. Equities, Fixed Income, Cryptocurrencies and Macroeconomics. Bitcoin Lightning micropayments."
+description_ar: "بيانات السوق لوكلاء الذكاء الاصطناعي API. الأسهم والدخل الثابت والعملات المشفرة والاقتصاد الكلي. مدفوعات Bitcoin Lightning الصغيرة."
+description_ms: "Data pasaran API untuk ejen AI. Saham, pendapatan tetap, kripto dan makroekonomi. Pembayaran mikro Lightning Bitcoin."
+description_vi: "Dữ liệu thị trường API cho tác nhân AI. Cổ phiếu, thu nhập cố định, tiền mã hóa và kinh tế vĩ mô. Thanh toán vi mô qua Lightning Bitcoin."
 homepage: https://api.traderhc.com/docs
 metadata:
   clawdbot:

@@ -1,6 +1,10 @@
 ---
 name: hfnews
 description: 通过停用词/黑名单支持从多个来源获取和过滤新闻。专为 Hubert 的兴趣（IT、网络安全）定制，过滤掉政治/体育噪音。
+description_en: "Supports fetching and filtering news from multiple sources via stopwords/blacklists. Tailored to Hubert's interests (IT, cybersecurity), filtering out the political/sports noise."
+description_ar: "يدعم جلب الأخبار وتصفيتها من مصادر متعددة عبر كلمات التوقف/القوائم السوداء. مصممة خصيصًا لتلبية اهتمامات هيوبرت (تكنولوجيا المعلومات، والأمن السيبراني)، وتصفية الضوضاء السياسية/الرياضية."
+description_ms: "Ambil dan tapis berita daripada berbilang sumber dengan sokongan perkataan henti/senarai hitam. Disesuaikan untuk minat Hubert (IT, keselamatan siber), menapis bunyi politik/sukan."
+description_vi: "Tìm nạp và lọc tin tức từ nhiều nguồn với hỗ trợ từ dừng/danh sách đen. Được tùy chỉnh cho sở thích của Hubert (CNTT, an ninh mạng), lọc bỏ nhiễu chính trị/thể thao."
 
 ---
 

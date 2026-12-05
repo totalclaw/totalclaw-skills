@@ -4,6 +4,10 @@ description: |
   Apple Watch 健康数据通过健康自动导出应用程序同步。
   在查询睡眠、心率、步数、锻炼或任何健康指标时使用。
   还可以在设置运行状况数据管道或对其进行故障排除时使用。
+description_en: "Apple Watch health data synced via the Health Auto Export app. Use when querying sleep, heart rate, steps, workouts, or any health metric. Also use when setting up or troubleshooting health data pipelines."
+description_ar: "بيانات صحة Apple Watch تتم مزامنتها عبر تطبيق Health Auto Export. استخدمها عند الاستعلام عن النوم أو معدل ضربات القلب أو الخطوات أو التمارين أو أي مؤشر صحي. استخدمها أيضًا عند إعداد مسارات بيانات الصحة أو استكشاف مشكلاتها وإصلاحها."
+description_ms: "Data kesihatan Apple Watch disegerakkan melalui aplikasi eksport automatik kesihatan. Gunakan semasa membuat pertanyaan tentang tidur, kadar denyutan jantung, langkah, senaman atau mana-mana metrik kesihatan. Juga boleh digunakan semasa menjalankan atau menyelesaikan masalah saluran data kesihatan Tetapan."
+description_vi: "Dữ liệu sức khỏe Apple Watch được đồng bộ qua ứng dụng tự động xuất dữ liệu sức khỏe. Sử dụng khi truy vấn giấc ngủ, nhịp tim, số bước, bài tập hoặc bất kỳ chỉ số sức khỏe nào. Cũng có thể dùng khi Cài đặt đường ống dữ liệu sức khỏe hoặc khắc phục sự cố cho nó."
 metadata: {"openclaw":{"requires":{"bins":["python"]}}}
 ---
 

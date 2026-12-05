@@ -2,6 +2,10 @@
 name: ios-simulator
 description: |
   自动化 iOS 模拟器工作流程 (simctl + idb)：创建/启动/擦除设备、安装/启动应用程序、推送通知、隐私授予、屏幕截图和基于辅助功能的 UI 导航。在使用 iOS 应用程序、Xcode、Simulator、simctl、idb、UI 自动化或 iOS 测试时使用。
+description_en: "Automate iOS Simulator workflows (simctl + idb): create/boot/erase devices, install/launch apps, push notifications, privacy grants, screenshots, and accessibility-based UI navigation. Use when working with iOS apps, Xcode, Simulator, simctl, idb, UI automation, or iOS testing."
+description_ar: "أتمتة سير عمل محاكي iOS (simctl + idb): إنشاء/تشغيل/مسح الأجهزة، تثبيت/تشغيل التطبيقات، إرسال الإشعارات، منح الخصوصية، لقطات الشاشة، والتنقل في واجهة المستخدم عبر إمكانية الوصول. استخدمها عند العمل مع تطبيقات iOS أو Xcode أو Simulator أو simctl أو idb أو أتمتة واجهة المستخدم أو اختبار iOS."
+description_ms: "Automasikan aliran simulator iOS (simctl + idb): cipta/boot/padam peranti, pasang/lancar aplikasi, tolak pemberitahuan, beri kebenaran privasi, tangkapan skrin dan navigasi UI berasaskan kebolehcapaian. Gunakan apabila bekerja dengan aplikasi iOS, Xcode, Simulator, simctl, idb, automasi UI atau ujian iOS."
+description_vi: "Tự động hóa quy trình iOS Simulator (simctl + idb): tạo/khởi động/xóa thiết bị, cài đặt/khởi chạy ứng dụng, đẩy thông báo, cấp quyền riêng tư, chụp màn hình và điều hướng UI dựa trên trợ năng. Sử dụng khi làm việc với ứng dụng iOS, Xcode, Simulator, simctl, idb, tự động hóa UI hoặc kiểm thử iOS."
 metadata: {"clawdbot":{"emoji":"📱","os":["darwin"],"requires":{"bins":["xcrun"]},"install":[{"brew":{"formula":"idb-companion","bins":["idb_companion"],"tap":"facebook/fb"}}]}}
 ---
 

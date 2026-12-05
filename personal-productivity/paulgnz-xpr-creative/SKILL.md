@@ -1,6 +1,10 @@
 ---
 name: creative
 description: 人工智能代理的创意交付工具
+description_en: "Creative delivery tools for AI agencies"
+description_ar: "أدوات التوصيل الإبداعية لوكالات الذكاء الاصطناعي"
+description_ms: "Alat penyampaian kreatif untuk ejen AI"
+description_vi: "Công cụ phân phối sáng tạo cho tác nhân AI"
 
 ---
 ## Creative Deliverables

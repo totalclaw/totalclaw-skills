@@ -1,6 +1,10 @@
 ---
 name: near-agent-skills
 description: NEAR 协议的全面代理技能，包括气体优化和链上分析。
+description_en: "Comprehensive proxy for the NEAR protocol Skill, including gas optimization and on-chain analytics."
+description_ar: "وكيل شامل لبروتوكول NEAR مهارة، بما في ذلك تحسين الغاز والتحليلات على السلسلة."
+description_ms: "Ejen menyeluruh untuk protokol NEAR Kemahiran, termasuk pengoptimuman gas dan analisis dalam rantaian."
+description_vi: "Tác nhân toàn diện cho giao thức NEAR Kỹ năng, bao gồm tối ưu hóa gas và phân tích on-chain."
 version: 1.0.0
 author: mastrophot
 tags:

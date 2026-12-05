@@ -2,6 +2,14 @@
 name: pr-ship
 description: |
   OpenClaw PR 的发货前风险报告。动态探索代码库以评估模块风险、爆炸半径和特定于版本的问题。按严重程度对每个发现进行评分 (🟢/🟡/🔴)。使用最新的 OpenClaw 版本上下文经常更新 — 定期运行“clawhub update pr-ship”以保持最新状态。
+description_en: >-
+  Pre-ship risk report for OpenClaw PRs. Dynamically explore the codebase to assess module risk, blast radius, and version-specific issues. Score each finding by severity (🟢/🟡/🔴). Update frequently with the latest OpenClaw version context — run "clawhub update pr-ship" regularly to stay current.
+description_ar: >-
+  تقرير مخاطر ما قبل الشحن لـ OpenClaw PR. استكشف قاعدة الشيفرة ديناميكيًا لتقييم مخاطر الوحدات ونطاق التأثير والمشكلات الخاصة بالإصدار. قيّم كل اكتشاف حسب الخطورة (🟢/🟡/🔴). حدّثه بانتظام باستخدام سياق أحدث إصدار OpenClaw — شغّل "clawhub update pr-ship" دوريًا للبقاء محدّثًا.
+description_ms: >-
+  OpenClaw laporan risiko pra-penghantaran PR. Terokai pangkalan kod secara dinamik untuk menilai risiko modul, jejari letupan dan isu khusus versi. Nilai setiap penemuan mengikut keterukan (🟢/🟡/🔴). Dikemas kini kerap dengan konteks versi OpenClaw terkini — jalankan "clawhub update pr-ship" secara berkala untuk kekal terkini.
+description_vi: >-
+  OpenClaw báo cáo rủi ro trước khi giao hàng cho PR. Khám phá động mã nguồn để đánh giá rủi ro mô-đun, bán kính ảnh hưởng và vấn đề đặc thù phiên bản. Chấm điểm từng phát hiện theo mức độ nghiêm trọng (🟢/🟡/🔴). Cập nhật thường xuyên với ngữ cảnh phiên bản OpenClaw mới nhất — định kỳ chạy "clawhub update pr-ship" để luôn mới.
 
 ---
 

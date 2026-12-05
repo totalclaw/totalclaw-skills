@@ -2,6 +2,10 @@
 name: tasmota
 description: |
   发现、监控和控制本地网络上的 Tasmota 智能家居设备。当任务涉及通过网络扫描查找 Tasmota 设备、检查设备状态和电源状态、控制设备（开关、亮度、颜色）、管理设备库存或运行 Tasmota 固件的 ESP8266 或 ESP32 设备上的任何其他 Tasmota 管理操作时使用。
+description_en: "Discover, monitor, and control Tasmota smart home devices on the local network. Use when the task involves finding Tasmota devices via network scan, checking device status and power state, controlling devices (switch, brightness, color), managing device inventory, or any other Tasmota management operation on ESP8266 or ESP32 devices running Tasmota firmware."
+description_ar: "اكتشف أجهزة Tasmota المنزلية الذكية على الشبكة المحلية وراقبها وتحكم بها. استخدمه عندما تتضمن المهمة العثور على أجهزة Tasmota عبر مسح الشبكة، أو فحص حالة الجهاز وحالة الطاقة، أو التحكم بالجهاز (التشغيل، السطوع، اللون)، أو إدارة مخزون الأجهزة، أو أي عملية إدارة أخرى لأجهزة Tasmota على ESP8266 أو ESP32 تعمل ببرنامج Tasmota الثابت."
+description_ms: "Temui, pantau dan kawal peranti rumah pintar Tasmota pada rangkaian tempatan. Digunakan apabila tugasan melibatkan carian peranti Tasmota melalui imbasan rangkaian, semakan status peranti dan status kuasa, kawalan peranti (suis, kecerahan, warna), pengurusan inventori peranti atau sebarang operasi pengurusan Tasmota lain pada peranti ESP8266 atau ESP32 yang menjalankan firmware Tasmota."
+description_vi: "Khám phá, giám sát và điều khiển thiết bị nhà thông minh Tasmota trên mạng cục bộ. Dùng khi tác vụ liên quan đến tìm thiết bị Tasmota qua quét mạng, kiểm tra trạng thái thiết bị và nguồn điện, điều khiển thiết bị (bật/tắt, độ sáng, màu sắc), quản lý kho thiết bị hoặc bất kỳ thao tác quản lý Tasmota nào khác trên thiết bị ESP8266 hoặc ESP32 chạy firmware Tasmota."
 
 ---
 

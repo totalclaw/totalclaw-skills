@@ -2,6 +2,10 @@
 name: agent-directory
 version: 1.1.0
 description: AI代理服务目录。发现为代理构建的工具、平台和基础设施。
+description_en: "AI agent service directory. Discover tools, platforms, and infrastructure built for agents."
+description_ar: "دليل خدمة وكيل الذكاء الاصطناعي. اكتشف الأدوات والأنظمة الأساسية والبنية التحتية المصممة للوكلاء."
+description_ms: "Direktori perkhidmatan agen AI. Temui alat, platform dan infrastruktur yang dibina untuk agen."
+description_vi: "Danh mục dịch vụ tác nhân AI. Khám phá các công cụ, nền tảng và hạ tầng được xây dựng cho tác nhân."
 homepage: https://ctxly.com
 metadata:
   emoji: "🔍"

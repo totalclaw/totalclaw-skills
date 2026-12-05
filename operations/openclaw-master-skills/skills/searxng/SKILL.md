@@ -1,6 +1,10 @@
 ---
 name: searxng
 description: Privacy-respecting metasearch using your local SearXNG instance. Search the web, images, news, and more without external API dependencies.
+description_zh: "使用本地 SearXNG 实例的注重隐私的元搜索。无需外部 API 依赖即可搜索网页、图片、新闻等。"
+description_ar: "بحث ميتا يحترم الخصوصية باستخدام نسخة SearXNG المحلية لديك. ابحث في الويب والصور والأخبار والمزيد دون اعتماد على واجهات API خارجية."
+description_ms: "Metacarian yang menghormati privasi menggunakan instans SearXNG tempatan anda. Cari web, imej, berita dan banyak lagi tanpa kebergantungan API luaran."
+description_vi: "Siêu tìm kiếm tôn trọng quyền riêng tư sử dụng phiên bản SearXNG cục bộ của bạn. Tìm kiếm web, hình ảnh, tin tức và hơn thế nữa mà không phụ thuộc API bên ngoài."
 author: Avinash Venkatswamy
 version: 1.0.1
 homepage: https://searxng.org

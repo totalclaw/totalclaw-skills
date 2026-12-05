@@ -2,6 +2,10 @@
 name: compliance-checker
 description: |
   针对 OpenClaw 技能的基于政策的合规性评估。定义安全策略、评估针对这些策略的技能、跟踪违规行为并生成合规性报告。将调查结果映射到 CIS Controls 和 OWASP 等框架。与 arc-skill-scanner 和 arc-trust-verifier 集成。
+description_en: "Policy-based compliance assessment for OpenClaw skills. Define security policies, assess skills against those policies, track violations, and generate compliance reports. Map findings to frameworks like CIS Controls and OWASP. Integrates with arc-skill-scanner and arc-trust-verifier."
+description_ar: "تقييم امتثال قائم على السياسات لمهارات OpenClaw. يحدد سياسات الأمان، ويقيّم المهارات مقابلها، ويتتبع الانتهاكات، وينشئ تقارير امتثال. يعيّن النتائج إلى أطر مثل CIS Controls وOWASP. يتكامل مع arc-skill-scanner وarc-trust-verifier."
+description_ms: "Penilaian pematuhan berasaskan dasar untuk OpenClaw Kemahiran. Takrifkan dasar keselamatan, nilai Kemahiran terhadap dasar tersebut, jejak pelanggaran dan jana laporan pematuhan. Petakan penemuan kepada rangka kerja seperti CIS Controls dan OWASP. Bersepadu dengan arc-skill-scanner dan arc-trust-verifier."
+description_vi: "Đánh giá tuân thủ dựa trên chính sách cho OpenClaw Kỹ năng. Định nghĩa chính sách bảo mật, đánh giá Kỹ năng theo các chính sách đó, theo dõi vi phạm và tạo báo cáo tuân thủ. Ánh xạ phát hiện sang các khung như CIS Controls và OWASP. Tích hợp với arc-skill-scanner và arc-trust-verifier."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🛡️", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

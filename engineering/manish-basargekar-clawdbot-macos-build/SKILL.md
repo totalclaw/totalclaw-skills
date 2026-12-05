@@ -2,6 +2,10 @@
 name: clawdbot-macos-build
 description: |
   从源代码构建 Clawdbot macOS 菜单栏应用程序。当您需要安装 Clawdbot.app 伴侣时使用（用于菜单栏状态、权限和 Mac 硬件访问，如相机/屏幕录制）。自动处理依赖项安装、UI 构建、Swift 编译、代码签名和应用程序打包。
+description_en: "Build the Clawdbot macOS menu bar app from source. Use when you need to install the Clawdbot.app companion (for menu bar status, permissions, and Mac hardware access such as camera/screen recording). Automatically handles dependency installation, UI build, Swift compilation, code signing, and app packaging."
+description_ar: "بناء تطبيق شريط قوائم Clawdbot macOS من الكود المصدري. يُستخدم عندما تحتاج إلى تثبيت رفيق Clawdbot.app (لحالة شريط القوائم، الأذونات والوصول إلى أجهزة Mac مثل الكاميرا/تسجيل الشاشة). يتعامل تلقائيًا مع تثبيت التبعيات، بناء واجهة المستخدم، تجميع Swift، توقيع الكود وتغليف التطبيق."
+description_ms: "Bina aplikasi bar menu Clawdbot macOS daripada kod sumber. Gunakan apabila anda perlu memasang rakan Clawdbot.app (untuk status bar menu, kebenaran dan akses perkakasan Mac seperti kamera/rakaman skrin). Mengendalikan pemasangan kebergantungan, pembinaan UI, penyusunan Swift, tandatangan kod dan pembungkusan aplikasi secara automatik."
+description_vi: "Xây dựng ứng dụng thanh menu Clawdbot macOS từ mã nguồn. Dùng khi bạn cần cài đặt ứng dụng đồng hành Clawdbot.app (cho trạng thái thanh menu, quyền và truy cập phần cứng Mac như camera/quay màn hình). Tự động xử lý cài đặt phụ thuộc, build UI, biên dịch Swift, ký mã và đóng gói ứng dụng."
 
 ---
 

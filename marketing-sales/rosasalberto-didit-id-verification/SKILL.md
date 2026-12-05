@@ -6,6 +6,10 @@ description: |
   或使用 Didit 的身份证明文件，或提及身份验证、文件验证，
   OCR 提取、MRZ 解析、KYC 文档检查或文档真实性验证。
   支持 220 多个国家/地区的 4000 多种文档类型。
+description_en: "Integrate the Didit ID Verification standalone API to verify identity documents. Use when users want to verify ID cards, passports, driver's licenses, residence permits, or identity documents with Didit, or mention identity verification, document verification, OCR extraction, MRZ parsing, KYC document checks, or document authenticity verification. Supports 4000+ document types across 220+ countries."
+description_ar: "دمج Didit ID Verification المستقل API للتحقق من وثائق الهوية. يُستخدم عندما يريد المستخدم التحقق من بطاقة الهوية أو جواز السفر أو رخصة القيادة أو بطاقة الإقامة، أو التحقق من وثيقة هوية باستخدام Didit، أو يذكر التحقق من الهوية أو التحقق من المستندات أو استخراج OCR أو تحليل MRZ أو فحوصات مستندات KYC أو التحقق من أصالة المستندات. يدعم أكثر من 4000 نوع مستند في أكثر من 220 بلدًا."
+description_ms: "Integrasikan Didit ID Verification API kendiri untuk mengesahkan dokumen identiti. Gunakan apabila pengguna ingin mengesahkan kad pengenalan, pasport, lesen memandu, permit kediaman atau dokumen pengenalan menggunakan Didit, atau menyebut pengesahan identiti, pengesahan dokumen, pengekstrakan OCR, penghuraian MRZ, semakan dokumen KYC atau pengesahan ketulenan dokumen. Menyokong 4000+ jenis dokumen daripada 220+ negara."
+description_vi: "Tích hợp Didit ID Verification độc lập API để xác minh giấy tờ tùy thân. Sử dụng khi người dùng muốn xác minh CMND, hộ chiếu, giấy phép lái xe, thẻ cư trú hoặc giấy tờ tùy thân bằng Didit, hoặc đề cập đến xác minh danh tính, xác minh tài liệu, trích xuất OCR, phân tích MRZ, kiểm tra tài liệu KYC hoặc xác minh tính xác thực tài liệu. Hỗ trợ hơn 4000 loại tài liệu tại hơn 220 quốc gia."
 version: 1.2.0
 metadata:
   openclaw:

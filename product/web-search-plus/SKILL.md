@@ -3,6 +3,10 @@ name: web-search-plus
 version: 2.8.6
 description: |
   具有智能自动路由的统一搜索技能。使用多信号分析自动在 Serper (Google)、Tavily (研究)、Exa (神经)、Perplexity (AI Answers)、You.com (RAG/实时) 和 SearXNG (隐私/自托管) 之间进行选择，并进行置信度评分。
+description_en: "Unified search skill with intelligent auto-routing. Uses multi-signal analysis to automatically choose among Serper (Google), Tavily (research), Exa (neural), Perplexity (AI Answers), You.com (RAG/realtime), and SearXNG (privacy/self-hosted), with confidence scoring."
+description_ar: "مهارة بحث موحدة مع توجيه تلقائي ذكي. تستخدم تحليل الإشارات المتعددة للاختيار تلقائيًا بين Serper (Google) وTavily (البحث) وExa (العصبي) وPerplexity (إجابات AI) وYou.com (RAG/الوقت الفعلي) وSearXNG (الخصوصية/الاستضافة الذاتية)، مع تسجيل درجة الثقة."
+description_ms: "Carian bersepadu Kemahiran dengan penghalaan automatik pintar. Menggunakan analisis berbilang isyarat untuk memilih secara automatik antara Serper (Google), Tavily (penyelidikan), Exa (neural), Perplexity (Jawapan AI), You.com (RAG/masa nyata) dan SearXNG (privasi/pengehosan sendiri), dengan pemarkahan keyakinan."
+description_vi: "Tìm kiếm hợp nhất Kỹ năng với định tuyến tự động thông minh. Tự động chọn giữa Serper (Google), Tavily (nghiên cứu), Exa (neural), Perplexity (AI Answers), You.com (RAG/thời gian thực) và SearXNG (riêng tư/tự lưu trữ) bằng phân tích đa tín hiệu với điểm tin cậy."
 tags: [search, web-search, serper, tavily, exa, perplexity, you, searxng, google, research, semantic-search, auto-routing, multi-provider, shopping, rag, free-tier, privacy, self-hosted, kilo]
 metadata: {"openclaw":{"requires":{"bins":["python3","bash"],"env":{"SERPER_API_KEY":"optional","TAVILY_API_KEY":"optional","EXA_API_KEY":"optional","YOU_API_KEY":"optional","SEARXNG_INSTANCE_URL":"optional","KILOCODE_API_KEY":"optional — required for Perplexity provider (via Kilo Gateway)"},"note":"Only ONE provider key needed. All are optional."}}}
 ---

@@ -2,6 +2,10 @@
 name: wanikani-sync
 description: |
   将 WaniKani 日语学习进度数据从 API 同步到本地存储以进行分析和见解。当用户想要备份其 WaniKani 进度、生成有关其学习的统计数据、分析复习模式、跟踪级别进展或离线访问其 WaniKani 数据时使用。处理增量同步以最大限度地减少 API 调用，并将数据存储在 SQLite 中以便于查询。
+description_en: "Sync WaniKani Japanese study progress data from API to local storage for analysis and insights. Use when the user wants to back up their WaniKani progress, generate statistics about their learning, analyze review patterns, track level progress, or access their WaniKani data offline. Handles incremental sync to minimize API calls and stores data in SQLite for easy querying."
+description_ar: "مزامنة بيانات تقدم تعلم اللغة اليابانية في WaniKani من API إلى التخزين المحلي للتحليل والرؤى. استخدمها عندما يريد المستخدم نسخ تقدمه في WaniKani احتياطيًا، أو إنشاء إحصاءات عن تعلمه، أو تحليل أنماط المراجعة، أو تتبع التقدم في المستويات، أو الوصول إلى بيانات WaniKani دون اتصال. تتعامل مع المزامنة التزايدية لتقليل استدعاءات API، وتخزّن البيانات في SQLite لتسهيل الاستعلام."
+description_ms: "Segerakkan data kemajuan pembelajaran bahasa Jepun WaniKani daripada API ke storan setempat untuk analisis dan pandangan. Gunakan apabila pengguna ingin menyandarkan kemajuan WaniKani mereka, menjana statistik tentang pembelajaran mereka, menganalisis corak ulang kaji, menjejak kemajuan tahap atau mengakses data WaniKani mereka secara luar talian. Kendalikan penyegerakan berperingkat untuk meminimumkan panggilan API, dan simpan data dalam SQLite untuk pertanyaan mudah."
+description_vi: "Đồng bộ dữ liệu tiến độ học tiếng Nhật WaniKani từ API sang lưu trữ cục bộ để phân tích và hiểu biết. Sử dụng khi người dùng muốn sao lưu tiến độ WaniKani, tạo thống kê về việc học, phân tích mẫu ôn tập, theo dõi tiến độ cấp độ hoặc truy cập dữ liệu WaniKani ngoại tuyến. Xử lý đồng bộ tăng dần để giảm thiểu các lệnh gọi API và lưu dữ liệu trong SQLite để truy vấn dễ dàng."
 version: 1.0.0
 metadata:
   openclaw:

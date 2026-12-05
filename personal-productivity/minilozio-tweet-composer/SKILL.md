@@ -5,6 +5,10 @@ description: |
   根据实际排名代码分析草稿推文，而不是通用提示。
   使用场合：撰写推文、优化草稿以达到覆盖范围、规划主题、
   分析推文为何表现良好/不佳，或寻求发布策略建议。
+description_en: "Score and optimize tweets based on X's real open-source ranking algorithm. Analyze draft tweets against the actual ranking code, not generic prompts. Use when: writing tweets, optimizing drafts for reach, planning topics, analyzing why a tweet performed well/poorly, or seeking posting strategy advice."
+description_ar: "تقييم التغريدات وتحسينها باستخدام خوارزمية الترتيب مفتوحة المصدر الحقيقية لـ X. حلّل مسودات التغريدات وفقًا لكود الترتيب الفعلي، لا وفقًا لنصائح عامة. حالات الاستخدام: كتابة التغريدات، تحسين المسودات لتحقيق الوصول، تخطيط الموضوعات، تحليل سبب أداء التغريدة الجيد/السيئ، أو طلب نصائح استراتيجية للنشر."
+description_ms: "Skor dan optimumkan tweet berdasarkan algoritma kedudukan sumber terbuka sebenar X. Analisis draf tweet berdasarkan kod kedudukan sebenar, bukan gesaan generik. Kegunaan: menulis tweet, mengoptimumkan draf untuk capaian, merancang topik, menganalisis mengapa tweet berprestasi baik/buruk, atau mendapatkan cadangan strategi penerbitan."
+description_vi: "Chấm điểm và tối ưu tweet dựa trên thuật toán xếp hạng mã nguồn mở thực sự của X. Phân tích tweet nháp theo mã xếp hạng thực tế thay vì gợi ý chung. Dùng khi: viết tweet, tối ưu nháp để tăng độ phủ, lập kế hoạch chủ đề, phân tích lý do tweet hiệu quả/kém, hoặc cần tư vấn chiến lược đăng bài."
 
 ---
 

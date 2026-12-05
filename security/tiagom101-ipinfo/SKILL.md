@@ -1,6 +1,10 @@
 ---
 name: ipinfo
 description: 使用 ipinfo.io API 执行 IP 地理位置查找。将 IP 地址转换为地理数据，包括城市、地区、国家、邮政编码、时区和坐标。在地理定位 IP、丰富 IP 数据或分析地理分布时使用。
+description_en: "Use ipinfo.io API to perform an IP geolocation lookup. Convert IP addresses to geographic data including city, region, country, zip code, time zone and coordinates. Use when geolocating IP, enriching IP data, or analyzing geographic distribution."
+description_ar: "استخدم ipinfo.io API لإجراء بحث عن الموقع الجغرافي لـ IP. تحويل عناوين IP إلى بيانات جغرافية بما في ذلك المدينة والمنطقة والبلد والرمز البريدي والمنطقة الزمنية والإحداثيات. يُستخدم عند تحديد الموقع الجغرافي لعنوان IP أو إثراء بيانات IP أو تحليل التوزيع الجغرافي."
+description_ms: "Gunakan ipinfo.io API untuk melakukan carian geolokasi IP. Tukar alamat IP kepada data geografi termasuk bandar, wilayah, negara, poskod, zon waktu dan koordinat. Gunakan semasa geolokasi IP, memperkaya data IP atau menganalisis taburan geografi."
+description_vi: "Sử dụng ipinfo.io API để thực hiện tra cứu vị trí địa lý IP. Chuyển đổi địa chỉ IP thành dữ liệu địa lý, bao gồm thành phố, vùng, quốc gia, mã bưu chính, múi giờ và tọa độ. Dùng khi định vị địa lý IP, làm phong phú dữ liệu IP hoặc phân tích phân bố địa lý."
 homepage: https://ipinfo.io
 metadata:
   { "openclaw": { "emoji": "🌍", "requires": { "bins": ["curl"] }, "primaryEnv": "IPINFO_TOKEN" } }

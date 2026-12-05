@@ -2,6 +2,10 @@
 name: sovereign-codebase-onboarding
 version: 1.0.0
 description: Codebase onboarding assistant that maps project architecture, identifies patterns, generates guides, and helps new developers understand any repository in minutes instead of days.
+description_zh: "代码库入门助手，可梳理项目架构、识别模式、生成指南，帮助新开发者在几分钟而非几天内理解任何代码仓库。"
+description_ar: "مساعد تأهيل لقاعدة الكود يرسم بنية المشروع، ويحدد الأنماط، ويولّد الأدلة، ويساعد المطورين الجدد على فهم أي مستودع في دقائق بدلًا من أيام."
+description_ms: "Pembantu orientasi pangkalan kod yang memetakan seni bina projek, mengenal pasti corak, menjana panduan dan membantu pembangun baharu memahami mana-mana repositori dalam beberapa minit dan bukannya hari."
+description_vi: "Trợ lý làm quen mã nguồn lập bản đồ kiến trúc dự án, nhận diện mẫu, tạo hướng dẫn và giúp lập trình viên mới hiểu bất kỳ kho mã nào trong vài phút thay vì vài ngày."
 homepage: https://github.com/ryudi84/sovereign-tools
 metadata: {"openclaw":{"emoji":"🗺️","category":"productivity","tags":["onboarding","documentation","architecture","code-review","developer-experience","mapping","analysis"]}}
 ---

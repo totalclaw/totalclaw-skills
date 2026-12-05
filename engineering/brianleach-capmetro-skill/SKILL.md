@@ -2,6 +2,10 @@
 name: capmetro-skill
 description: |
   Austin CapMetro 交通 - 巴士和铁路（MetroRail、MetroRapid、MetroBus）的实时车辆位置、下次到达、服务提醒、路线信息以及行程规划。当用户询问奥斯汀公共交通、巴士时刻表、火车时刻、CapMetro 警报或附近车站时使用。
+description_en: "Austin CapMetro transit — real-time vehicle locations, next arrivals, service alerts, route information, and trip planning for buses and rail (MetroRail, MetroRapid, MetroBus). Use when users ask about Austin public transit, bus schedules, train times, CapMetro alerts, or nearby stations."
+description_ar: "Austin CapMetro للنقل — المواقع المباشرة للمركبات والحافلات والقطارات (MetroRail وMetroRapid وMetroBus)، وأوقات الوصول التالية، وتنبيهات الخدمة، ومعلومات المسارات، وتخطيط الرحلات. استخدمه عندما يسأل المستخدم عن النقل العام في أوستن، أو جداول الحافلات، أو أوقات القطارات، أو تنبيهات CapMetro، أو المحطات القريبة."
+description_ms: "Austin CapMetro Transit - lokasi kenderaan masa nyata, ketibaan seterusnya, makluman perkhidmatan, maklumat laluan dan perancangan perjalanan untuk bas dan rel (MetroRail, MetroRapid, MetroBus). Gunakan apabila pengguna bertanya tentang pengangkutan awam Austin, jadual bas, jadual kereta api, makluman CapMetro atau stesen berdekatan."
+description_vi: "Austin CapMetro Giao thông - vị trí xe thời gian thực, lần đến tiếp theo, thông báo dịch vụ, thông tin tuyến và lập kế hoạch hành trình cho xe buýt và đường sắt (MetroRail, MetroRapid, MetroBus). Dùng khi người dùng hỏi về giao thông công cộng Austin, lịch xe buýt, giờ tàu, cảnh báo CapMetro hoặc ga gần đó."
 homepage: "https://github.com/brianleach/capmetro-skill"
 license: MIT
 metadata:

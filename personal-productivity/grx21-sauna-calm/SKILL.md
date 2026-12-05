@@ -1,6 +1,10 @@
 ---
 name: sauna-calm
 description: 通过呼吸练习和 Sauna.ai 提醒让沮丧的用户平静下来
+description_en: "Calm frustrated users with breathing exercises and Sauna.ai reminders"
+description_ar: "تهدئة المستخدمين المحبطين من خلال تمارين التنفس وتذكيرات Sauna.ai"
+description_ms: "Tenangkan pengguna yang kecewa melalui latihan pernafasan dan peringatan Sauna.ai"
+description_vi: "Xoa dịu người dùng đang thất vọng bằng bài tập thở và nhắc nhở Sauna.ai"
 
 ---
 

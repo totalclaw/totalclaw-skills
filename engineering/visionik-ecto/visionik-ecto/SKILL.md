@@ -1,6 +1,10 @@
 ---
 name: ecto
 description: Ghost.io Admin API CLI for managing blog posts, pages, tags, and content.
+description_zh: "用于管理博客文章、页面、标签和内容的 Ghost.io 管理 API CLI。"
+description_ar: "واجهة سطر أوامر Ghost.io Admin API لإدارة منشورات المدونات والصفحات والوسوم والمحتوى."
+description_ms: "CLI API Admin Ghost.io untuk mengurus siaran blog, halaman, tag dan kandungan."
+description_vi: "CLI API quản trị Ghost.io để quản lý bài đăng blog, trang, thẻ và nội dung."
 ---
 
 # ecto - Ghost.io Admin API CLI

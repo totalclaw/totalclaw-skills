@@ -1,6 +1,10 @@
 ---
 name: GlowSkin Promo
 description: 为护肤附属产品生成病毒式营销内容
+description_en: "Generate viral marketing content for skin care affiliate products"
+description_ar: "إنشاء محتوى تسويقي فيروسي للمنتجات التابعة للعناية بالبشرة"
+description_ms: "Hasilkan kandungan pemasaran viral untuk produk sampingan penjagaan kulit"
+description_vi: "Tạo nội dung tiếp thị lan truyền cho sản phẩm liên kết chăm sóc da"
 author: underbench2-gif
 version: 1.0.0
 tags: [marketing, skincare, affiliate, tiktok, instagram]

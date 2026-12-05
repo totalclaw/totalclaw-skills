@@ -1,6 +1,10 @@
 ---
 name: sfsymbol-generator
 description: 从 SVG 生成 Xcode SF Symbol 资源目录 .symbolset。当您需要通过创建符号集文件夹、Contents.json 和 SVG 文件来添加自定义 SF 符号（构建时）时使用。
+description_en: "Generate Xcode SF Symbol resource directory .symbolset from SVG. Used when you need to add custom SF symbols (build time) by creating a symbol set folder, Contents.json, and SVG file."
+description_ar: "قم بإنشاء دليل موارد رمز Xcode SF .symbolset من SVG. يُستخدم عندما تحتاج إلى إضافة رموز SF مخصصة (وقت الإنشاء) عن طريق إنشاء مجلد مجموعة الرموز وContents.json وملف SVG."
+description_ms: "Jana katalog aset SF Symbol Xcode .symbolset daripada SVG. Gunakan apabila anda perlu menambah SF Symbol tersuai (semasa pembinaan) dengan mencipta folder set simbol, Contents.json dan fail SVG."
+description_vi: "Tạo danh mục tài nguyên biểu tượng SF Symbol .symbolset của Xcode từ SVG. Dùng khi bạn cần thêm biểu tượng SF tùy chỉnh (tại thời điểm build) bằng cách tạo thư mục bộ biểu tượng, Contents.json và tệp SVG."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: encoding-formats
 description: 编码、解码以及数据格式之间的转换。在使用 Base64、URL 编码、十六进制、Unicode、JWT 令牌、哈希、校验和或在序列化格式（如 JSON、MessagePack 和 protobuf 有线格式）之间进行转换时使用。
+description_en: "Encoding, decoding, and conversion between data formats. Use when working with Base64, URL encoding, hex, Unicode, JWT tokens, hashes, checksums, or converting between serialization formats such as JSON, MessagePack, and protobuf wire formats."
+description_ar: "التشفير وفك التشفير والتحويل بين صيغ البيانات. يُستخدم عند العمل مع Base64، أو ترميز URL، أو الرموز السداسية، أو Unicode، أو JWT، أو التجزئة، أو المجموع الاختباري، أو التحويل بين تنسيقات التسلسل مثل JSON، وMessagePack، وتنسيقات سلك protobuf."
+description_ms: "Pengekodan, penyahkodan dan penukaran antara format data. Gunakan semasa menukar antara Base64, pengekodan URL, perenambelasan, Unicode, token JWT, cincangan, jumlah semak atau antara format bersiri (seperti JSON, MessagePack dan format wayar protobuf)."
+description_vi: "Mã hóa, giải mã và chuyển đổi giữa các định dạng dữ liệu. Sử dụng khi làm việc với Base64, mã hóa URL, thập lục phân, Unicode, token JWT, hàm băm, tổng kiểm tra hoặc chuyển đổi giữa các định dạng tuần tự hóa (như JSON, MessagePack và định dạng truyền tải protobuf)."
 metadata: {"clawdbot":{"emoji":"🔢","requires":{"anyBins":["base64","python3","openssl","xxd"]},"os":["linux","darwin","win32"]}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: follow-up-boss
 description: 用于与 Follow Up Boss API 交互的 CLI。管理人员、笔记、任务、事件、交易、网络挂钩等。
+description_en: "CLI for interacting with the Follow Up Boss API. Manage people, notes, tasks, events, transactions, webhooks and more."
+description_ar: "CLI للتفاعل مع رئيس المتابعة API. إدارة الأشخاص والملاحظات والمهام والأحداث والمعاملات وخطافات الويب والمزيد."
+description_ms: "CLI untuk berinteraksi dengan API Follow Up Boss. Urus orang, nota, tugasan, acara, urus niaga, webhook dan lain-lain."
+description_vi: "CLI để tương tác với Follow Up Boss API. Quản lý người, ghi chú, tác vụ, sự kiện, giao dịch, webhook, v.v."
 
 ---
 

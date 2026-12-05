@@ -1,6 +1,10 @@
 ---
 name: browserbase-sessions
 description: Create and manage persistent Browserbase cloud browser sessions with authentication persistence. Use when you need to automate browsers, maintain logged-in sessions across interactions, scrape authenticated pages, or manage cloud browser instances.
+description_zh: "创建和管理具有认证持久化的持久 Browserbase 云浏览器会话。适用于需要自动化浏览器、在多次交互间保持登录会话、抓取需认证页面或管理云浏览器实例时。"
+description_ar: "أنشئ وأدر جلسات متصفح سحابي دائمة على Browserbase مع استمرارية المصادقة. استخدمه عندما تحتاج إلى أتمتة المتصفحات أو الحفاظ على جلسات مسجلة الدخول عبر التفاعلات أو كشط الصفحات الموثقة أو إدارة نسخ المتصفح السحابية."
+description_ms: "Cipta dan urus sesi pelayar awan Browserbase berterusan dengan ketekalan pengesahan. Gunakan apabila anda perlu mengautomasikan pelayar, mengekalkan sesi log masuk merentas interaksi, mengikis halaman yang disahkan atau mengurus instans pelayar awan."
+description_vi: "Tạo và quản lý phiên trình duyệt đám mây Browserbase liên tục với duy trì xác thực. Dùng khi bạn cần tự động hóa trình duyệt, duy trì phiên đăng nhập qua các tương tác, thu thập trang đã xác thực hoặc quản lý phiên bản trình duyệt đám mây."
 license: MIT
 homepage: https://docs.browserbase.com
 metadata: {"author":"custom","version":"2.5.0","openclaw":{"emoji":"🌐","requires":{"bins":["python3"]},"primaryEnv":"BROWSERBASE_API_KEY"}}

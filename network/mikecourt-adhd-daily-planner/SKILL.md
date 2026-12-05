@@ -1,6 +1,10 @@
 ---
 name: adhd-daily-planner
 description: ADHD 大脑的时盲友好规划、执行功能支持和日常结构。专注于现实时间估计、多巴胺感知任务设计以及构建真正适合神经发散思维的系统。
+description_en: "Time-blindness-friendly planning, executive function support, and daily structure in ADHD Brain. Focus on realistic time estimation, dopamine sensing task design, and building systems that are truly suited to neurodivergent thinking."
+description_ar: "التخطيط الصديق لعمى الزمن، ودعم الوظيفة التنفيذية، والهيكل اليومي للعقل المصاب باضطراب فرط الحركة ونقص الانتباه. ركز على تقدير الوقت الواقعي، وتصميم مهام استشعار الدوبامين، وبناء أنظمة مناسبة حقًا للتفكير المتباين العصبي."
+description_ms: "Perancangan mesra buta masa untuk ADHD, sokongan fungsi eksekutif dan struktur harian. Fokus pada anggaran masa realistik, reka bentuk tugasan sedar dopamin dan membina sistem yang benar-benar sesuai untuk pemikiran neurodivergen."
+description_vi: "Lập kế hoạch thân thiện với người mù thời gian, hỗ trợ chức năng điều hành và cấu trúc hàng ngày cho ADHD Bộ não. Tập trung vào ước lượng thời gian thực tế, thiết kế nhiệm vụ nhận biết dopamine và xây dựng hệ thống thực sự phù hợp với tư duy đa dạng thần kinh."
 metadata: {"moltbot":{"emoji":"📅"}}
 ---
 

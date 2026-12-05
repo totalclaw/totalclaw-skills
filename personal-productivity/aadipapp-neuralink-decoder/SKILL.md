@@ -1,6 +1,10 @@
 ---
 name: neuralink-decoder
 description: 模拟神经尖峰活动并将其解码为光标移动 (BCI)。
+description_en: "Simulate neural spike activity and decode it into cursor movements (BCI)."
+description_ar: "محاكاة نشاط الارتفاع العصبي وفك تشفيره إلى حركات المؤشر (BCI)."
+description_ms: "Simulasi aktiviti lonjakan neuron dan nyahkodnya kepada pergerakan kursor (BCI)."
+description_vi: "Mô phỏng hoạt động gai thần kinh và giải mã thành chuyển động con trỏ (BCI)."
 author: tempguest
 version: 0.1.0
 license: MIT

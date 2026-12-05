@@ -6,6 +6,10 @@ description: |
   通过具有固定会话密钥的session_spawn对5个持久子代理进行所有实际工作。
   循环调度、生成前发言协议、会话重用。
   以鸣人第五代火影纲手派遣 S/A/B/C/D 级任务为主题（中文版）。
+description_en: "Multi-agent dispatcher: the main agent becomes a pure coordinator delegating all actual work to 5 persistent sub-agents via session_spawn with fixed session keys. Round-robin scheduling, speak-before-spawn protocol, session reuse. Themed as Naruto's Fifth Hokage Tsunade dispatching S/A/B/C/D-rank missions (Chinese version)."
+description_ar: "منسّق متعدد الوكلاء: يصبح الوكيل الرئيسي منسّقًا خالصًا للتفويض، وينفّذ كل العمل الفعلي عبر 5 وكلاء فرعيين دائمين باستخدام session_spawn بمفاتيح جلسات ثابتة. جدولة دورية، بروتوكول التحدث قبل التوليد، إعادة استخدام الجلسات. بطابع تسونادي (النينجا الخامس للقرية) وهي ترسل مهامًا من الفئات S/A/B/C/D (النسخة الصينية)."
+description_ms: "Penjadual berbilang ejen: ejen utama menjadi penyelaras tulen untuk delegasi, melakukan semua kerja sebenar melalui session_spawn dengan 5 sub-ejen berterusan yang mempunyai kunci Sesi tetap. Penjadualan bulat, protokol bercakap sebelum penjanaan, penggunaan semula Sesi. Bertema Hokage Kelima Naruto, Tsunade, menghantar misi gred S/A/B/C/D (versi Cina)."
+description_vi: "Bộ điều phối đa tác nhân: tác nhân chính trở thành điều phối viên thuần túy cho việc ủy thác, thực hiện mọi công việc thực tế qua session_spawn với 5 tác nhân con bền vững có khóa Phiên cố định. Lập lịch vòng tròn, giao thức phát biểu trước khi sinh, tái sử dụng Phiên. Chủ đề Naruto đời thứ năm Tsunade điều phối nhiệm vụ cấp S/A/B/C/D (bản tiếng Trung)."
 author: cloudboy
 keywords: [multi-agent, 多agent, dispatcher, naruto, 火影忍者, 木叶, konoha, roleplay, 角色扮演, 调度]
 ---

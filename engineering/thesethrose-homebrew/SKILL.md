@@ -1,6 +1,10 @@
 ---
 name: homebrew
 description: 适用于 macOS 的 Homebrew 包管理器。搜索、安装、管理包和桶并对其进行故障排除。
+description_en: "Homebrew package manager for macOS. Search, install, manage and troubleshoot packages and buckets."
+description_ar: "مدير حزم البيرة لـ macOS. البحث عن الحزم والمجموعات وتثبيتها وإدارتها واستكشاف أخطاء الحزم والمجموعات وإصلاحها."
+description_ms: "Pengurus pakej Homebrew untuk macOS. Cari, pasang, urus pakej dan cask serta selesaikan masalahnya."
+description_vi: "Trình quản lý gói Homebrew cho macOS. Tìm kiếm, cài đặt, quản lý gói và cask và khắc phục sự cố chúng."
 metadata: {"clawdbot":{"emoji":"🍺","requires":{"bins":["brew"]}}}
 ---
 

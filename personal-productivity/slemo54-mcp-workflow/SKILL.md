@@ -1,6 +1,10 @@
 ---
 name: mcp-workflow
 description: 使用受 Jason Zhou 启发的 MCP（模型上下文协议）模式的工作流程自动化
+description_en: "Automation of the Workflow program using the MCP (Model Context Protocol) pattern inspired by Jason Zhou"
+description_ar: "أتمتة برنامج سير العمل باستخدام نمط MCP (بروتوكول سياق النموذج) المستوحى من Jason Zhou"
+description_ms: "Automasi Aliran Kerja menggunakan corak MCP (Protokol Konteks Model) yang diilhamkan oleh Jason Zhou"
+description_vi: "Tự động hóa quy trình Quy trình theo mô hình MCP (Giao thức ngữ cảnh mô hình) lấy cảm hứng từ Jason Zhou"
 version: 1.0.0
 author: OpenClaw
 ---

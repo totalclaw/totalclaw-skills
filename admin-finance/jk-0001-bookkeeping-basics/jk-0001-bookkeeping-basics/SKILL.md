@@ -1,6 +1,14 @@
 ---
 name: bookkeeping-basics
 description: Set up and maintain basic bookkeeping for a solopreneur business. Use when tracking income and expenses, preparing for taxes, managing invoices and receipts, understanding cash flow, or generating financial reports. Covers accounting software selection, chart of accounts, expense categorization, reconciliation, and financial statements. Not professional accounting advice — consult a CPA for complex situations. Trigger on "bookkeeping", "accounting", "track expenses", "financial records", "QuickBooks", "invoicing", "receipts", "profit and loss".
+description_zh: >-
+  为个体经营者企业建立并维护基础记账。适用于跟踪收入和支出、准备税务、管理发票和收据、理解现金流或生成财务报告。涵盖会计软件选择、会计科目表、支出分类、对账和财务报表。并非专业会计建议——复杂情况请咨询注册会计师。触发词："bookkeeping"、"accounting"、"track expenses"、"financial records"、"QuickBooks"、"invoicing"、"receipts"、"profit and loss"。
+description_ar: >-
+  إعداد المحاسبة الأساسية والحفاظ عليها لمشروع فردي. استخدمها عند تتبع الإيرادات والمصروفات، أو الاستعداد للضرائب، أو إدارة الفواتير والإيصالات، أو فهم التدفق النقدي، أو إنشاء التقارير المالية. تغطي اختيار برنامج المحاسبة ودليل الحسابات وتصنيف المصروفات والتسوية والقوائم المالية. ليست استشارة محاسبية مهنية — استشر محاسبًا قانونيًا للحالات المعقدة. تُفعّل عند "bookkeeping" أو "accounting" أو "track expenses" أو "financial records" أو "QuickBooks" أو "invoicing" أو "receipts" أو "profit and loss".
+description_ms: >-
+  Sediakan dan kekalkan pembukuan asas untuk perniagaan usahawan tunggal. Gunakan semasa menjejak pendapatan dan perbelanjaan, membuat persediaan cukai, mengurus invois dan resit, memahami aliran tunai, atau menjana laporan kewangan. Meliputi pemilihan perisian perakaunan, carta akaun, pengkategorian perbelanjaan, penyesuaian dan penyata kewangan. Bukan nasihat perakaunan profesional — rujuk CPA untuk situasi kompleks. Picu pada "pembukuan", "perakaunan", "jejak perbelanjaan", "rekod kewangan", "QuickBooks", "invois", "resit", "untung rugi".
+description_vi: >-
+  Thiết lập và duy trì kế toán cơ bản cho doanh nghiệp một người. Dùng khi theo dõi thu nhập và chi phí, chuẩn bị thuế, quản lý hóa đơn và biên lai, hiểu dòng tiền, hoặc tạo báo cáo tài chính. Bao gồm chọn phần mềm kế toán, bảng hệ thống tài khoản, phân loại chi phí, đối chiếu và báo cáo tài chính. Không phải lời khuyên kế toán chuyên nghiệp — hãy tham khảo CPA cho các tình huống phức tạp. Kích hoạt khi có "bookkeeping", "accounting", "track expenses", "financial records", "QuickBooks", "invoicing", "receipts", "profit and loss".
 ---
 
 # Bookkeeping Basics

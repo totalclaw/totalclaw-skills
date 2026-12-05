@@ -1,6 +1,10 @@
 ---
 name: vexa
 description: 发送机器人参加 Zoom、Google Meet 和 Microsoft Teams 会议。获取实时文字记录、录音和报告。可与 Vexa Cloud 或您自己的自托管实例配合使用。
+description_en: "Send bots to Zoom, Google Meet, and Microsoft Teams meetings. Get real-time transcripts, recordings and reports. Works with Vexa Cloud or your own self-hosted instance."
+description_ar: "أرسل الروبوتات إلى اجتماعات Zoom وGoogle Meet وMicrosoft Teams. احصل على النصوص والتسجيلات والتقارير في الوقت الحقيقي. يعمل مع Vexa Cloud أو مثيلك المستضاف ذاتيًا."
+description_ms: "Hantar bot untuk menyertai mesyuarat Zoom, Google Meet dan Microsoft Teams. Dapatkan transkrip masa nyata, rakaman dan laporan. Boleh digunakan dengan Vexa Cloud atau instans kendiri anda sendiri."
+description_vi: "Gửi bot tham gia các cuộc họp Zoom, Google Meet và Microsoft Teams. Nhận bản ghi trực tiếp, bản ghi âm và báo cáo. Có thể dùng với Vexa Cloud hoặc phiên bản tự lưu trữ của bạn."
 
 ---
 

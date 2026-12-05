@@ -1,6 +1,10 @@
 ---
 name: daily_devotion
 description: 通过当天的经文、教牧信息、结构化的祈祷和有时间意识的问候来创建个性化的每日灵修
+description_en: "Create a personalized daily devotional with the day's scripture, pastoral message, structured prayers and time-conscious greetings"
+description_ar: "أنشئ تعبدًا يوميًا مخصصًا باستخدام آيات اليوم المقدسة والرسائل الرعوية والصلوات المنظمة والتحيات التي تراعي الوقت"
+description_ms: "Cipta renungan harian peribadi melalui ayat Alkitab hari itu, mesej pastoral, doa berstruktur dan sapaan peka masa"
+description_vi: "Tạo lời tĩnh nguyện hàng ngày được cá nhân hóa thông qua câu Kinh Thánh trong ngày, thông điệp mục vụ, lời cầu nguyện có cấu trúc và lời chào nhận biết thời gian"
 version: 1.1.0
 author: Eric Kariuki
 npm: daily-devotion-skill

@@ -1,6 +1,10 @@
 ---
 name: youtube-video-generation
 description: "使用每个::sense AI 生成 YouTube 视频和 Shorts。创建不露面的视频、解说、教程、产品评论、汇编以及针对 YouTube 格式和最佳实践进行优化的视频。"
+description_en: "Generate YouTube videos and Shorts using every ::sense AI. Create faceless videos, explainers, tutorials, product reviews, compilations, and videos optimized for YouTube formats and best practices."
+description_ar: "أنشئ مقاطع فيديو وشورتات قصيرة على YouTube باستخدام كل ::sense AI. أنشئ مقاطع فيديو مجهولة المصدر وشروحات وبرامج تعليمية ومراجعات للمنتجات ومجموعات ومقاطع فيديو محسنة لتنسيقات YouTube وأفضل الممارسات."
+description_ms: "Jana video YouTube dan Shorts menggunakan each::sense AI. Cipta video tanpa muka, naratif, tutorial, ulasan produk, kompilasi dan video yang dioptimumkan untuk format dan amalan terbaik YouTube."
+description_vi: "Tạo video YouTube và Shorts với mỗi::sense AI. Tạo video không lộ mặt, thuyết minh, hướng dẫn, đánh giá sản phẩm, tổng hợp và video được tối ưu cho định dạng và thực tiễn tốt nhất của YouTube."
 metadata:
   author: eachlabs
   version: "1.0"

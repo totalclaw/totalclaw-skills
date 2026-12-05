@@ -1,6 +1,10 @@
 ---
 name: crabbox
 description: 当 ClawHub 需要远程 Linux 验证、CI 奇偶校验检查、广泛的 Bun 门、托管服务检查、桌面/VNC 检查或 Crabbox 租赁清理时使用。
+description_en: "Used when ClawHub requires remote Linux verification, CI parity checks, extensive bun gates, managed service checks, desktop/VNC checks, or Crabbox lease cleanup."
+description_ar: "يُستخدم عندما يتطلب ClawHub التحقق عن بعد من Linux، أو فحوصات تكافؤ CI، أو بوابات ربط موسعة، أو فحوصات الخدمة المُدارة، أو فحوصات سطح المكتب/VNC، أو تنظيف عقد تأجير Crabbox."
+description_ms: "Gunakan apabila ClawHub memerlukan pengesahan Linux jauh, semakan pariti CI, gerbang Bun menyeluruh, semakan perkhidmatan terurus, semakan desktop/VNC atau pembersihan sewa Crabbox."
+description_vi: "Dùng khi ClawHub cần xác minh Linux từ xa, kiểm tra tương đương CI, cổng Bun toàn diện, kiểm tra dịch vụ được quản lý, kiểm tra desktop/VNC hoặc dọn dẹp thuê Crabbox."
 
 ---
 

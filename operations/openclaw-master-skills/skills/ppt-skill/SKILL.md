@@ -2,6 +2,10 @@
 name: ppt-skill
 version: 0.2.0
 description: 触发关键词：演示、PPT、幻灯片、slides、presentation、keynote、deck、汇报、展示; 使用场景：用户需要生成演示文稿、汇报材料或教学幻灯片。
+description_en: "Trigger keywords: demonstration, PPT, slides, slides, presentation, keynote, deck, report, display; Usage scenario: The user needs to generate presentations, reporting materials or teaching slides."
+description_ar: "الكلمات الرئيسية المحفزة: العرض التوضيحي، PPT، الشرائح، الشرائح، العرض التقديمي، الكلمة الرئيسية، سطح السفينة، التقرير، العرض؛ سيناريو الاستخدام: يحتاج المستخدم إلى إنشاء عروض تقديمية أو مواد لإعداد التقارير أو شرائح تعليمية."
+description_ms: "Kata kunci pencetus: demo, PPT, slaid, slides, presentation, keynote, deck, laporan, paparan; senario penggunaan: pengguna perlu menjana pembentangan, bahan laporan atau slaid pengajaran."
+description_vi: "Từ khóa kích hoạt: demo, PPT, slide, slides, presentation, keynote, deck, báo cáo, trình bày; Trường hợp sử dụng: người dùng cần tạo bài thuyết trình, tài liệu báo cáo hoặc slide giảng dạy."
 ---
 
 # Reveal.js PPT Skill

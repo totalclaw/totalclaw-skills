@@ -1,6 +1,10 @@
 ---
 name: amplitude-automation
 description: 通过 Rube MCP (Composio) 自动执行 Amplitude 任务：事件、用户活动、群组、用户识别。始终首先在工具中搜索当前模式。
+description_en: "Automate Amplitude tasks: events, user activity, groups, user identification via Rube MCP (Composio). Always first search the tool for the current pattern."
+description_ar: "أتمتة مهام السعة: الأحداث ونشاط المستخدم والمجموعات وتحديد المستخدم عبر Rube MCP (Composio). قم دائمًا بالبحث أولاً في الأداة عن النمط الحالي."
+description_ms: "Automasikan tugasan Amplitude melalui Rube MCP (Composio): peristiwa, aktiviti pengguna, kumpulan, pengenalan pengguna. Sentiasa cari mod semasa dalam alat terlebih dahulu."
+description_vi: "Tự động hóa các tác vụ Amplitude qua Rube MCP (Composio): sự kiện, hoạt động người dùng, nhóm, nhận diện người dùng. Luôn tìm kiếm chế độ hiện tại trong công cụ trước tiên."
 requires:
   mcp: [rube]
 ---

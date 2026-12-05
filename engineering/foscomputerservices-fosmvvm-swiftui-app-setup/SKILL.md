@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-swiftui-app-setup
 description: "为 FOSMVVM SwiftUI 应用程序设置 @main App 结构。配置 MVVMEnvironment、部署 URL 和测试基础架构。"
+description_en: "Settings @main App structure for FOSMVVM SwiftUI application. Configure MVVMEnvironment, deploy URL and test infrastructure."
+description_ar: "الإعدادات @ بنية التطبيق الرئيسية لتطبيق FOSMVVM SwiftUI. قم بتكوين MVVMEnvironment ونشر URL واختبار البنية الأساسية."
+description_ms: "Struktur @main App untuk aplikasi FOSMVVM SwiftUI Tetapan. Konfigurasikan MVVMEnvironment, deploy URL dan infrastruktur ujian."
+description_vi: "Cấu trúc @main App cho ứng dụng FOSMVVM SwiftUI Cài đặt. Cấu hình MVVMEnvironment, triển khai URL và hạ tầng kiểm thử."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "🚀", "os": ["darwin"]}}
 ---

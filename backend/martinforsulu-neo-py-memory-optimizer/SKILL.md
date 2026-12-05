@@ -1,6 +1,10 @@
 ---
 name: py-memory-optimizer
 description: 自动分析 Python 代码并建议内存使用优化以提高性能
+description_en: "Automatically analyze Python code and recommend memory usage optimizations to improve performance"
+description_ar: "تحليل رمز Python تلقائيًا والتوصية بتحسينات استخدام الذاكرة لتحسين الأداء"
+description_ms: "Menganalisis kod Python secara automatik dan mencadangkan pengoptimuman penggunaan memori untuk meningkatkan prestasi"
+description_vi: "Tự động phân tích mã Python và đề xuất tối ưu hóa sử dụng bộ nhớ để cải thiện hiệu suất"
 
 ---
 

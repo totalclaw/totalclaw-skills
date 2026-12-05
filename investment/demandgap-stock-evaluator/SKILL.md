@@ -1,6 +1,10 @@
 ---
 name: stock-evaluator-v3
 description: 结合估值分析、基本面研究、技术评估和明确的买入/持有/卖出建议，对潜在股票投资进行全面评估。当用户询问购买股票、评估投资机会、分析候选名单或请求股票推荐时使用。提供具体的入场价格、头寸规模和信念评级。
+description_en: "A comprehensive evaluation of a potential stock investment using a combination of valuation analysis, fundamental research, technical assessments and clear buy/hold/sell recommendations. Used when a user inquires about buying a stock, evaluates an investment opportunity, analyzes a shortlist, or requests a stock recommendation. Provides specific entry prices, position sizes and conviction ratings."
+description_ar: "تقييم شامل لاستثمار محتمل في الأسهم باستخدام مزيج من تحليل التقييم والأبحاث الأساسية والتقييمات الفنية وتوصيات الشراء/الاحتفاظ/البيع الواضحة. يتم استخدامه عندما يستفسر المستخدم عن شراء سهم، أو تقييم فرصة استثمارية، أو تحليل قائمة مختصرة، أو طلب توصية بالأسهم. يوفر أسعار دخول محددة وأحجام المراكز وتقييمات الإدانة."
+description_ms: "Penilaian menyeluruh terhadap potensi pelaburan saham dengan menggabungkan analisis penilaian, penyelidikan asas, penilaian teknikal dan cadangan beli/pegang/jual yang jelas. Gunakan apabila pengguna bertanya tentang membeli saham, menilai peluang pelaburan, menganalisis senarai calon atau meminta cadangan saham. Berikan harga masuk, saiz kedudukan dan penarafan keyakinan yang khusus."
+description_vi: "Đánh giá toàn diện khoản đầu tư cổ phiếu tiềm năng, kết hợp phân tích định giá, nghiên cứu cơ bản, đánh giá kỹ thuật và khuyến nghị mua/giữ/bán rõ ràng. Dùng khi người dùng hỏi về mua cổ phiếu, đánh giá cơ hội đầu tư, phân tích danh sách ứng viên hoặc yêu cầu gợi ý cổ phiếu. Cung cấp giá vào cụ thể, quy mô vị thế và xếp hạng độ tin cậy."
 
 ---
 

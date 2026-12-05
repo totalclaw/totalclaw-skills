@@ -2,6 +2,10 @@
 name: context-compactor
 version: 0.3.8
 description: 针对不报告上下文限制的本地模型（MLX、llama.cpp、Ollama）的基于令牌的上下文压缩。
+description_en: "Token-based context compression for native models (MLX, llama.cpp, Ollama) that do not report context restrictions."
+description_ar: "ضغط السياق المستند إلى الرمز المميز للنماذج الأصلية (MLX، llama.cpp، Ollama) التي لا تُبلغ عن قيود السياق."
+description_ms: "Pemampatan konteks berasaskan token untuk model tempatan (MLX, llama.cpp, Ollama) yang tidak melaporkan had konteks."
+description_vi: "Nén ngữ cảnh dựa trên token cho các mô hình cục bộ không báo cáo giới hạn ngữ cảnh (MLX, llama.cpp, Ollama)."
 
 ---
 

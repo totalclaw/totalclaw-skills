@@ -1,6 +1,10 @@
 ---
 name: claude-connect
 description: 立即将 Claude 连接到 Clawdbot，并保持 24/7 的连接。设置后运行以链接您的订阅，然后永久自动刷新令牌。
+description_en: "Connect Claude to Clawdbot now and stay connected 24/7. Run after Settings to link your subscription and then automatically refresh the token permanently."
+description_ar: "قم بتوصيل Claude بـ Clawdbot الآن وابق على اتصال على مدار الساعة طوال أيام الأسبوع. قم بالتشغيل بعد الإعدادات لربط اشتراكك ثم قم بتحديث الرمز المميز تلقائيًا بشكل دائم."
+description_ms: "Sambungkan Claude ke Clawdbot sekarang dan kekalkan sambungan 24/7. Jalankan selepas Tetapan untuk memautkan langganan anda, kemudian muat semula token secara automatik selama-lamanya."
+description_vi: "Kết nối Claude với Clawdbot ngay và duy trì kết nối 24/7. Chạy sau Cài đặt để liên kết đăng ký của bạn, sau đó tự động làm mới token vĩnh viễn."
 
 ---
 

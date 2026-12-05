@@ -2,6 +2,14 @@
 name: baoyu-post-to-x
 description: |
   将内容和文章发布到 X (Twitter)。支持带有图像/视频和 X 文章（长格式 Markdown）的常规帖子。使用真正的 Chrome 和 CDP 来绕过反自动化。当用户要求“发布到 X”、“发推文”、“发布到 Twitter”或“在 X 上分享”时使用。
+description_en: >-
+  Publish content and articles to X (Twitter). Supports regular posts with images/videos and X Articles (long-form Markdown). Uses real Chrome and CDP to bypass anti-automation. Use when the user asks to "post to X", "tweet", "post to Twitter", or "share on X".
+description_ar: >-
+  نشر المحتوى والمقالات على X (Twitter). يدعم المنشورات العادية مع الصور/الفيديو ومقالات X (صيغة طويلة Markdown). يستخدم Chrome الحقيقي وCDP لتجاوز مكافحة الأتمتة. استخدمها عندما يطلب المستخدم "انشر على X"، أو "غرّد"، أو "انشر على Twitter"، أو "شارك على X".
+description_ms: >-
+  Terbitkan kandungan dan artikel ke X (Twitter). Menyokong siaran biasa dengan imej/video dan artikel X (format panjang Markdown). Menggunakan Chrome sebenar dan CDP untuk memintas anti-automasi. Gunakan apabila pengguna meminta "terbitkan ke X", "tweet", "terbitkan ke Twitter" atau "kongsi di X".
+description_vi: >-
+  Đăng nội dung và bài viết lên X (Twitter). Hỗ trợ bài đăng thông thường có hình ảnh/video và bài viết X (định dạng dài Markdown). Sử dụng Chrome thật và CDP để vượt qua chống tự động hóa. Dùng khi người dùng yêu cầu "đăng lên X", "đăng tweet", "đăng lên Twitter" hoặc "chia sẻ trên X".
 
 ---
 

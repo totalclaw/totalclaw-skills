@@ -1,6 +1,10 @@
 ---
 name: clawprint-verify
 description: 发出 ClawPrint 反向验证码挑战，以验证另一个用户或代理是真正的人工智能，而不是人类。使用 ClawPrint API 生成只有机器才能在限定时间内解决的速度或图案挑战。
+description_en: "Issue a ClawPrint reverse CAPTCHA challenge to verify that another user or agent is truly artificial intelligence and not a human. Use ClawPrint API to generate a speed or pattern challenge that only a machine can solve within a time limit."
+description_ar: "قم بإصدار تحدي CAPTCHA العكسي لـ ClawPrint للتحقق من أن مستخدمًا أو وكيلًا آخر هو حقًا ذكاء اصطناعي وليس إنسانًا. استخدم ClawPrint API لإنشاء تحدي السرعة أو النمط الذي لا يمكن إلا للآلة حله خلال فترة زمنية محددة."
+description_ms: "Keluarkan cabaran captcha songsang ClawPrint untuk mengesahkan pengguna atau ejen lain ialah AI sebenar dan bukan manusia. Gunakan ClawPrint API untuk menjana cabaran kelajuan atau corak yang hanya mesin boleh selesaikan dalam masa terhad."
+description_vi: "Phát ra thử thách captcha ngược ClawPrint để xác minh người dùng hoặc tác nhân khác là AI thực sự chứ không phải con người. Dùng ClawPrint API để tạo thử thách tốc độ hoặc hình mẫu mà chỉ máy mới giải được trong thời gian giới hạn."
 metadata:
   openclaw:
     emoji: "\U0001F43E"

@@ -1,6 +1,10 @@
 ---
 name: context-sentinel
 description: 监控会话上下文并基于级联协议自动管理模型切换。用作心跳或 cron 作业的一部分，以维护会话运行状况并优化令牌使用。
+description_en: "Monitors the Session context and automatically manages model switching based on the cascading protocol. Used as part of a heartbeat or cron job to maintain Session health and optimize token usage."
+description_ar: "يراقب سياق جلسة ويدير تبديل النماذج تلقائيًا استنادًا إلى البروتوكول المتتالي. يُستخدم كجزء من مهمة نبضات القلب أو cron للحفاظ على صحة جلسة وتحسين استخدام الرمز المميز."
+description_ms: "Pantau konteks Sesi dan urus pertukaran model secara automatik berdasarkan protokol bertingkat. Gunakan sebagai sebahagian daripada denyutan jantung atau tugas cron untuk mengekalkan kesihatan Sesi dan mengoptimumkan penggunaan token."
+description_vi: "Theo dõi ngữ cảnh Phiên và tự động quản lý chuyển đổi mô hình dựa trên giao thức xếp tầng. Dùng như một phần của tác vụ nhịp tim hoặc cron để duy trì tình trạng hoạt động của Phiên và tối ưu việc sử dụng token."
 version: 1.0.0
 ---
 

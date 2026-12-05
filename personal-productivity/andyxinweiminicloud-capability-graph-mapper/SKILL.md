@@ -4,6 +4,10 @@ description: |
   帮助映射跨 AI 代理技能依赖性的复合权限表面
   链。追踪每个技能可以单独做什么，然后计算它们的作用
   可以一起做——揭示没有人明确批准的新兴能力。
+description_en: "Help map the composite permission surface across AI agent skill dependency chains. Trace what each skill can do individually, then compute what they can do together — revealing emergent capabilities that no one explicitly approved."
+description_ar: "يساعد في رسم خريطة سطح الأذونات المركّب عبر تبعيات مهارات وكلاء الذكاء الاصطناعي. يتتبع ما يمكن لكل مهارة فعله منفردة، ثم يحسب ما يمكنها فعله معًا — كاشفًا قدرات ناشئة لم يوافق عليها أحد صراحة."
+description_ms: "Bantu memetakan permukaan kebenaran komposit merentas kebergantungan Kemahiran ejen AI. Jejaki apa yang setiap Kemahiran boleh lakukan secara berasingan, kemudian kira apa yang boleh mereka lakukan bersama—mendedahkan keupayaan baharu yang tidak diluluskan secara jelas oleh sesiapa."
+description_vi: "Giúp lập bản đồ bề mặt quyền phức hợp phụ thuộc giữa các Kỹ năng AI. Theo dõi từng Kỹ năng có thể làm gì riêng lẻ, rồi tính toán những gì chúng có thể làm cùng nhau — phát hiện các năng lực mới nổi mà không ai phê duyệt rõ ràng."
 version: 1.0.0
 metadata:
   openclaw:

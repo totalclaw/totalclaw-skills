@@ -1,6 +1,10 @@
 ---
 name: playwright-scraper-skill
 description: 基于剧作家的网络抓取 OpenClaw 技能，具有反机器人保护。在 Discuss.com.hk 等复杂网站上成功进行了测试。
+description_en: "Web scraping based on Playwright OpenClaw Skill, with anti-bot protection. Successfully tested on complex websites such as Discuss.com.hk."
+description_ar: "تجريف الويب استنادًا إلى الكاتب المسرحي OpenClaw مهارة، مع حماية ضد الروبوتات. تم اختباره بنجاح على مواقع الويب المعقدة مثل موقع مناقشة.com.hk."
+description_ms: "Pengikisan web OpenClaw Kemahiran berdasarkan penulis drama, dengan perlindungan anti-bot. Berjaya diuji pada laman web kompleks seperti Discuss.com.hk."
+description_vi: "Thu thập dữ liệu web dựa trên kịch bản OpenClaw Kỹ năng, có bảo vệ chống bot. Đã thử nghiệm thành công trên các trang web phức tạp như Discuss.com.hk."
 version: 1.2.0
 author: Simon Chan
 ---

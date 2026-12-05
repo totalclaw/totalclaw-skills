@@ -1,6 +1,10 @@
 ---
 name: halocard-virtualcards
 description: 创建用于在线购物的一次性虚拟信用卡。在任务期间完成任何在线结帐时用作付款方式 - 例如订购食物、购买订阅、购买域名、预订服务。该技能是较大任务中的支付步骤，而不是独立的操作。
+description_en: "Create a one-time virtual credit card for online purchases. Use as a payment method when completing any online checkout during the mission - e.g. ordering food, purchasing a subscription, purchasing a domain, booking a service. The Skill is a payment step within a larger task, not a standalone operation."
+description_ar: "قم بإنشاء بطاقة ائتمان افتراضية لمرة واحدة لعمليات الشراء عبر الإنترنت. استخدمها كطريقة للدفع عند إكمال أي عملية دفع عبر الإنترنت أثناء المهمة - على سبيل المثال. طلب الطعام، شراء اشتراك، شراء نطاق، حجز خدمة. إن مهارة عبارة عن خطوة دفع ضمن مهمة أكبر، وليست عملية مستقلة."
+description_ms: "Cipta kad kredit maya sekali guna untuk beli-belah dalam talian. Gunakan sebagai kaedah pembayaran semasa menyelesaikan sebarang pembayaran dalam talian semasa tugasan - contohnya memesan makanan, membeli langganan, membeli domain, menempah perkhidmatan. Kemahiran ini ialah langkah pembayaran dalam tugasan yang lebih besar, bukan operasi berdiri sendiri."
+description_vi: "Tạo thẻ tín dụng ảo dùng một lần cho mua sắm trực tuyến. Dùng làm phương thức thanh toán khi hoàn tất bất kỳ thanh toán trực tuyến nào trong quá trình thực hiện tác vụ - ví dụ đặt đồ ăn, mua đăng ký, mua tên miền, đặt dịch vụ. Kỹ năng này là bước thanh toán trong một tác vụ lớn hơn, không phải thao tác độc lập."
 metadata:
   openclaw:
     emoji: "💳"

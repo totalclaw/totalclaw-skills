@@ -1,6 +1,10 @@
 ---
 name: hoverbot-chatbot
 description: 使用 HoverBot 在 2 分钟内为任何网站创建、嵌入和管理 AI 聊天机器人。
+description_en: "Create, embed and manage AI chatbots for any website in 2 minutes with HoverBot."
+description_ar: "قم بإنشاء روبوتات الدردشة المدعمة بالذكاء الاصطناعي وتضمينها وإدارتها لأي موقع ويب في دقيقتين باستخدام HoverBot."
+description_ms: "Cipta, benam dan urus chatbot AI untuk mana-mana laman web dalam 2 minit dengan HoverBot."
+description_vi: "Tạo, nhúng và quản lý chatbot AI cho mọi trang web trong 2 phút với HoverBot."
 version: 1.0.0
 author: HoverBot
 tags:

@@ -1,6 +1,10 @@
 ---
 name: workflow-orchestrator
 description: 将技能链接到具有条件逻辑、错误处理和审核日志记录的自动化管道中。使用 YAML 或 JSON 定义工作流程，然后免提执行它们。非常适合安全门控部署、定期维护和多步骤代理操作。
+description_en: "Link Skill into automated pipelines with conditional logic, error handling, and audit logging. Define Workflow routines using YAML or JSON and then execute them hands-free. Ideal for secure gated deployments, scheduled maintenance, and multi-step agent operations."
+description_ar: "قم بربط مهارة بمسارات التدفق الآلية باستخدام المنطق الشرطي ومعالجة الأخطاء وتسجيل التدقيق. حدد إجراءات سير العمل باستخدام YAML أو JSON ثم قم بتنفيذها بدون استخدام اليدين. مثالية لعمليات النشر الآمنة والصيانة المجدولة وعمليات الوكيل متعددة الخطوات."
+description_ms: "Pautkan Kemahiran ke dalam saluran paip automasi dengan logik bersyarat, pengendalian ralat dan log audit. Gunakan YAML atau JSON untuk mentakrifkan Aliran Kerja, kemudian laksanakannya secara bebas tangan. Sesuai untuk penggunaan berpagar keselamatan, penyelenggaraan berkala dan operasi ejen berbilang langkah."
+description_vi: "Liên kết Kỹ năng vào quy trình tự động với logic điều kiện, xử lý lỗi và nhật ký kiểm toán. Sử dụng YAML hoặc JSON để định nghĩa Quy trình trình, sau đó thực thi chúng rảnh tay. Lý tưởng cho triển khai có cổng bảo mật, bảo trì định kỳ và thao tác tác nhân nhiều bước."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "🔗", "os": ["darwin", "linux"], "requires": {"bins": ["python3"]}}}
 ---

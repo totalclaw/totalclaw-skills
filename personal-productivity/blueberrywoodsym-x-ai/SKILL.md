@@ -1,6 +1,10 @@
 ---
 name: xai
 description: 通过 xAI API 与 Grok 模型聊天。支持 Grok-3、Grok-3-mini、vision 等。
+description_en: "Chat with the Grok model via xAI API. Supports Grok-3, Grok-3-mini, vision, etc."
+description_ar: "قم بالدردشة مع نموذج Grok عبر xAI API. يدعم Grok-3، Grok-3-mini، الرؤية، إلخ."
+description_ms: "Sembang dengan model Grok melalui xAI API. Menyokong Grok-3, Grok-3-mini, vision dsb."
+description_vi: "Trò chuyện với mô hình Grok qua xAI API. Hỗ trợ Grok-3, Grok-3-mini, vision, v.v."
 homepage: https://docs.x.ai
 user-invocable: true
 disable-model-invocation: true

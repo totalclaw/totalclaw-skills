@@ -1,6 +1,10 @@
 ---
 name: clips-machine
 description: "将长视频转换为病毒式短片。自动检测最佳时刻，添加流行字幕，导出为 TikTok/Reels/Shorts。独立，无外部模块。 100% 免费工具。"
+description_en: "Convert long videos into short viral videos. Automatically detect best moments, add popular subtitles, export to TikTok/Reels/Shorts. Standalone, no external modules. 100% free tool."
+description_ar: "تحويل مقاطع الفيديو الطويلة إلى مقاطع فيديو قصيرة سريعة الانتشار. اكتشف أفضل اللحظات تلقائيًا، وأضف الترجمات المصاحبة الشائعة، وقم بالتصدير إلى TikTok/Reels/Shorts. مستقل، لا توجد وحدات خارجية. أداة مجانية 100%."
+description_ms: "Tukar video panjang kepada klip pendek viral. Kesan detik terbaik secara automatik, tambah sari kata trending, eksport ke TikTok/Reels/Shorts. Berdiri sendiri, tanpa modul luaran. Alat 100% percuma."
+description_vi: "Chuyển video dài thành clip ngắn lan truyền. Tự động phát hiện khoảnh khắc hay nhất, thêm phụ đề thịnh hành, xuất sang TikTok/Reels/Shorts. Độc lập, không cần mô-đun bên ngoài. Công cụ miễn phí 100%."
 version: 1.1.0
 author: Mayank8290
 homepage: https://github.com/Mayank8290/openclaw-video-skills

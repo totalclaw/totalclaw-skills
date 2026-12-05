@@ -1,6 +1,10 @@
 ---
 name: adaptive-reasoning
 description: 自动评估任务复杂性并调整推理水平。在每条用户消息上触发，以评估扩展思维（推理模式）是否会提高响应质量。在回答复杂问题之前，将此用作预处理步骤。
+description_en: "Automatically assess task complexity and adjust reasoning levels. Trigger on every user message to evaluate whether expanded thinking (reasoning mode) improves response quality. Use this as a pre-processing step before answering complex questions."
+description_ar: "تقييم مدى تعقيد المهام تلقائيًا وضبط مستويات التفكير. قم بتشغيل كل رسالة مستخدم لتقييم ما إذا كان التفكير الموسع (وضع التفكير) يؤدي إلى تحسين جودة الاستجابة. استخدم هذا كخطوة ما قبل المعالجة قبل الإجابة على الأسئلة المعقدة."
+description_ms: "Nilai kerumitan tugas secara automatik dan laraskan tahap penaakulan. Dicetuskan pada setiap mesej pengguna untuk menilai sama ada pemikiran lanjutan (mod penaakulan) akan meningkatkan kualiti respons. Gunakan ini sebagai langkah prapemprosesan sebelum menjawab soalan kompleks."
+description_vi: "Tự động đánh giá độ phức tạp tác vụ và điều chỉnh mức suy luận. Kích hoạt trên mỗi tin nhắn người dùng để đánh giá liệu tư duy mở rộng (chế độ suy luận) có cải thiện chất lượng phản hồi hay không. Dùng làm bước tiền xử lý trước khi trả lời câu hỏi phức tạp."
 
 ---
 

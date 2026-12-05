@@ -1,6 +1,10 @@
 ---
 name: simplify-and-harden
 description: "Post-completion self-review for coding agents that runs simplify, harden, and micro-documentation passes on non-trivial code changes. Use when: a coding task is complete in a general agent session and you want a bounded quality and security sweep before signaling done. For CI pipeline execution, use simplify-and-harden-ci."
+description_zh: "面向编码代理的完成后自审，对非平凡的代码变更执行简化、加固和微文档化处理。使用时机：在通用代理会话中完成编码任务后，希望在宣告完成前进行有限度的质量和安全扫描。对于 CI 流水线执行，请使用 simplify-and-harden-ci。"
+description_ar: "مراجعة ذاتية بعد الإنجاز لوكلاء البرمجة تُجري تمريرات تبسيط وتحصين وتوثيق مصغّر على تغييرات الكود غير التافهة. استخدمها عندما: تكتمل مهمة برمجة في جلسة وكيل عام وتريد فحصًا محدودًا للجودة والأمان قبل إعلان الإنجاز. لتنفيذ خط أنابيب CI، استخدم simplify-and-harden-ci."
+description_ms: "Semakan kendiri selepas selesai untuk agen pengekodan yang menjalankan pusingan permudah, perkukuh dan mikro-dokumentasi pada perubahan kod bukan remeh. Digunakan apabila: tugasan pengekodan selesai dalam sesi agen umum dan anda mahukan sapuan kualiti dan keselamatan terbatas sebelum menandakan selesai. Untuk pelaksanaan saluran CI, gunakan simplify-and-harden-ci."
+description_vi: "Tự đánh giá sau khi hoàn thành dành cho agent lập trình, thực hiện các lượt đơn giản hóa, gia cố và viết tài liệu vi mô trên các thay đổi mã không tầm thường. Dùng khi: một tác vụ lập trình đã hoàn tất trong phiên agent tổng quát và bạn muốn một đợt rà soát chất lượng và bảo mật có giới hạn trước khi báo hoàn thành. Đối với thực thi pipeline CI, dùng simplify-and-harden-ci."
 ---
 
 # Agent Skill: Simplify & Harden

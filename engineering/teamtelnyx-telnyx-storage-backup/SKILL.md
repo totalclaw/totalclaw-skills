@@ -1,6 +1,10 @@
 ---
 name: backup-to-telnyx-storage
 description: 将 OpenClaw 工作区备份并恢复到 Telnyx 存储。基于 CLI 的简单脚本，没有外部依赖项。
+description_en: "Back up and restore OpenClaw Workspace to Telnyx storage. Simple script based on CLI with no external dependencies."
+description_ar: "قم بالنسخ الاحتياطي واستعادة OpenClaw مساحة العمل إلى وحدة تخزين Telnyx. برنامج نصي بسيط يعتمد على CLI بدون أي تبعيات خارجية."
+description_ms: "Sandarkan dan pulihkan OpenClaw Ruang Kerja ke storan Telnyx. Skrip ringkas berasaskan CLI tanpa kebergantungan luaran."
+description_vi: "Sao lưu và khôi phục OpenClaw Không gian làm việc vào lưu trữ Telnyx. Tập lệnh đơn giản dựa trên CLI, không có phụ thuộc bên ngoài."
 metadata: {"openclaw":{"emoji":"💾","requires":{"bins":["telnyx"],"env":["TELNYX_API_KEY"]},"primaryEnv":"TELNYX_API_KEY"}}
 ---
 

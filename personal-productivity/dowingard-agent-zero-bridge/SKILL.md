@@ -1,6 +1,14 @@
 ---
 name: agent-zero-bridge
 description: 将复杂的编码、研究或自主任务委托给零号代理框架。当用户说“询问零号代理”、“委托给 A0”、“构建零号代理”或需要带有自我校正循环的长时间运行的自主编码时使用。支持双向通信、文件附件、任务分解和进度报告。
+description_en: >-
+  Delegate complex coding, research, or autonomous tasks to the Agent Zero framework. Used when the user says "ask agent zero", "delegate to A0", "build agent zero", or requires long-running autonomous coding with a self-correction loop. Supports two-way communication, file attachments, task breakdown and progress reporting.
+description_ar: >-
+  تفويض مهام الترميز أو البحث أو المهام المستقلة المعقدة إلى إطار عمل Agent Zero. يتم استخدامه عندما يقول المستخدم "اسأل الوكيل صفر"، أو "تفويض إلى A0"، أو "إنشاء وكيل صفر"، أو يتطلب ترميزًا مستقلاً طويل الأمد مع حلقة تصحيح ذاتي. يدعم الاتصال ثنائي الاتجاه، ومرفقات الملفات، وتقسيم المهام، وإعداد التقارير المرحلية.
+description_ms: >-
+  Delegasikan tugas pengekodan, penyelidikan atau autonomi yang kompleks kepada rangka kerja Ejen Sifar. Gunakan apabila pengguna berkata "tanya Ejen Sifar", "delegasikan kepada A0", "bina Ejen Sifar" atau memerlukan pengekodan autonomi jangka panjang dengan gelung pembetulan kendiri. Menyokong komunikasi dua hala, lampiran fail, pemecahan tugas dan laporan kemajuan.
+description_vi: >-
+  Ủy thác các tác vụ mã hóa, nghiên cứu hoặc tự chủ phức tạp cho khung tác nhân Zero. Dùng khi người dùng nói "hỏi tác nhân Zero", "ủy thác cho A0", "xây dựng tác nhân Zero" hoặc cần mã hóa tự chủ chạy dài có vòng tự hiệu chỉnh. Hỗ trợ giao tiếp hai chiều, đính kèm tệp, phân rã tác vụ và báo cáo tiến độ.
 
 ---
 

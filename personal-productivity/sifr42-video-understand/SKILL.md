@@ -1,6 +1,10 @@
 ---
 name: video-understand
 description: 使用人工智能分析和理解视频内容。上传本地文件、YouTube URL 或 HTTP 视频 URL 以进行详细分析、问答和带时间戳的细分。
+description_en: "Use artificial intelligence to analyze and understand video content. Upload a local file, YouTube URL or HTTP video URL for detailed analysis, Q&A, and timestamped breakdowns."
+description_ar: "استخدم الذكاء الاصطناعي لتحليل وفهم محتوى الفيديو. قم بتحميل ملف محلي، أو فيديو YouTube URL أو HTTP فيديو URL للحصول على تحليل مفصل، والأسئلة والأجوبة، والتفاصيل ذات الطابع الزمني."
+description_ms: "Gunakan AI untuk menganalisis dan memahami kandungan video. Muat naik fail tempatan, URL YouTube atau video HTTP URL untuk analisis terperinci, soal jawab dan pecahan dengan cap masa."
+description_vi: "Phân tích và hiểu nội dung video bằng AI. Tải lên tệp cục bộ, URL YouTube hoặc video HTTP URL để phân tích chi tiết, hỏi đáp và chia đoạn có dấu thời gian."
 license: MIT
 ---
 

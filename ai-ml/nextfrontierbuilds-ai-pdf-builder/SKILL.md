@@ -1,6 +1,10 @@
 ---
 name: ai-pdf-builder
 description: 由人工智能驱动的 PDF 生成器，用于生成法律文档、推介材料和报告。 SAFE、NDA、条款清单、白皮书。 npx ai-pdf-builder。与 Claude、Cursor、GPT、Copilot 一起工作。
+description_en: "AI-powered PDF generator for generating legal documents, pitch decks, and reports. SAFEs, NDAs, term sheets, white papers. npx ai-pdf-builder. Works with Claude, Cursor, GPT, Copilot."
+description_ar: "مولد PDF مدعوم بالذكاء الاصطناعي لإنشاء المستندات القانونية والعروض التقديمية والتقارير. الخزائن الآمنة، اتفاقيات عدم الإفشاء، أوراق المصطلحات، الأوراق البيضاء. npx ai-pdf-builder. يعمل مع Claude، المؤشر، GPT، مساعد الطيار."
+description_ms: "Penjana PDF dipacu AI untuk menjana dokumen undang-undang, bahan pembentangan dan laporan. SAFE, NDA, term sheet, kertas putih. npx ai-pdf-builder. Berfungsi dengan Claude, Cursor, GPT, Copilot."
+description_vi: "Trình tạo PDF được hỗ trợ bởi AI để tạo tài liệu pháp lý, tài liệu giới thiệu và báo cáo. SAFE, NDA, term sheet, sách trắng. npx ai-pdf-builder. Hoạt động cùng Claude, Cursor, GPT, Copilot."
 version: 1.2.3
 keywords: pdf-generator, ai-pdf, legal-docs, pitch-deck, startup-docs, investor-docs, ai-writing, document-automation, ycombinator, safe-agreement, nda, term-sheet, whitepaper, ai, ai-agent, ai-coding, llm, cursor, claude, claude-code, gpt, copilot, vibe-coding, mcp, agentic, coding-agent
 ---

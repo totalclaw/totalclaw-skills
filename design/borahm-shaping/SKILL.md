@@ -2,6 +2,13 @@
 name: shaping
 description: |
   产品和功能开发的 Shape Up 方法。在协作塑造解决方案时使用 - 迭代问题定义（需求）和解决方案选项（形状），将面包板系统划分为可供性和布线，并划分为垂直实施增量。触发因素包括“塑造此功能”、“对系统进行试验”、“让我们塑造”、“将其切成增量”、“适合性检查”、“定义需求”或使用 Shape Up 方法的任何产品/功能范围讨论。
+description_en: >-
+  The Shape Up method for product and feature development. Use when collaboratively shaping solutions—iteratively defining the problem (requirements) and solution options (shapes), dividing breadboard systems into affordances and wiring, and slicing into vertical implementation increments. Triggers include "shape this feature," "breadboard the system," "let's shape," "slice it into increments," "fitness check," "define requirements," or any product/feature scoping discussion using the Shape Up method.
+description_ar: >-
+  منهجية Shape Up لتطوير المنتجات والميزات. يُستخدم عند صياغة الحلول تعاونيًا - التكرار في تعريف المشكلة (المتطلبات) وخيارات الحل (الصياغة)، تقسيم نظام لوحة الخبز إلى إمكانات وتوصيلات، والتقسيم إلى زيادات تنفيذ رأسية. تشمل المحفزات "صياغة هذه الميزة"، "تجربة النظام"، "لنقم بالصياغة"، "تقسيمها إلى زيادات"، "فحص الملاءمة"، أو أي نقاش حول نطاق المنتج/الميزة باستخدام منهجية Shape Up.
+description_ms: >-
+  Kaedah Shape Up untuk pembangunan produk dan ciri. Digunakan semasa membentuk penyelesaian secara kolaboratif untuk Penyelesaian - definisi masalah berulang (keperluan) dan pilihan penyelesaian (bentuk), membahagikan sistem papan roti kepada kebolehupayaan dan pendawaian, serta kepada kenaikan pelaksanaan menegak. Pencetus termasuk "bentuk ciri ini", "uji sistem", "mari kita bentuk", "potong kepada kenaikan", "semakan kesesuaian", "takrifkan keperluan" atau sebarang perbincangan skop produk/ciri menggunakan kaedah Shape Up.
+description_vi: "Phương pháp Shape Up cho phát triển sản phẩm và tính năng. Sử dụng khi cộng tác định hình giải pháp - lặp lại việc định nghĩa vấn đề (nhu cầu) và các lựa chọn giải pháp Giải pháp (hình dạng), chia hệ thống breadboard thành affordance và wiring, và thành các gia tăng triển khai dọc. Các tác nhân kích hoạt bao gồm “định hình tính năng này”, “thử nghiệm hệ thống”, “hãy định hình”, “chia thành các gia tăng”, “kiểm tra tính phù hợp”, “định nghĩa nhu cầu” hoặc bất kỳ thảo luận phạm vi sản phẩm/tính năng nào sử dụng phương pháp Shape Up."
 
 ---
 

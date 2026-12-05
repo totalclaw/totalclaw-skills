@@ -1,6 +1,10 @@
 ---
 name: mole-mac-cleanup
 description: Mac 清理和优化工具结合了 CleanMyMac、AppCleaner、DaisyDisk 功能。深度清理、智能卸载程序、磁盘洞察和项目工件清除。
+description_en: "Mac cleaning and optimization tool combines the functions of CleanMyMac, AppCleaner, and DaisyDisk. Deep cleaning, smart uninstaller, disk insights and project artifact removal."
+description_ar: "تجمع أداة تنظيف وتحسين أجهزة Mac بين وظائف CleanMyMac وAppCleaner وDaisyDisk. التنظيف العميق، وإلغاء التثبيت الذكي، ورؤى القرص وإزالة قطعة أثرية من المشروع."
+description_ms: "Alat pembersihan dan pengoptimuman Mac menggabungkan fungsi CleanMyMac, AppCleaner dan DaisyDisk. Pembersihan mendalam, penyahpasangan pintar, pandangan cakera dan pembersihan artifak projek."
+description_vi: "Công cụ dọn dẹp và tối ưu hóa Mac kết hợp các tính năng của CleanMyMac, AppCleaner, DaisyDisk. Dọn dẹp sâu, gỡ cài đặt thông minh, thông tin chi tiết ổ đĩa và xóa các tạo tác dự án."
 author: Benjamin Jesuiter <bjesuiter@gmail.com>
 metadata:
   clawdbot:

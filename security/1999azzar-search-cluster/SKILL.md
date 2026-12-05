@@ -1,6 +1,10 @@
 ---
 name: search-cluster
 description: 使用 Google CSE、GNews RSS、维基百科、Reddit 和 Scrapling 的聚合搜索聚合器。
+description_en: "Aggregated search aggregator using Google CSE, GNews RSS, Wikipedia, Reddit and Scrapling."
+description_ar: "مجمع البحث المجمع باستخدام Google CSE، وGNews RSS، وWikipedia، وReddit، وScrapling."
+description_ms: "Pengagregat carian agregat menggunakan Google CSE, GNews RSS, Wikipedia, Reddit dan Scrapling."
+description_vi: "Trình tổng hợp tìm kiếm tổng hợp sử dụng Google CSE, GNews RSS, Wikipedia, Reddit và Scrapling."
 
 ---
 

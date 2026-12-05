@@ -1,6 +1,10 @@
 ---
 name: ez-cronjob
 description: 修复 Clawdbot/Moltbot 中常见的 cron 作业失败 - 消息传递问题、工具超时、时区错误和模型回退问题。
+description_en: "Fix common cron job failures in Clawdbot/Moltbot - messaging issues, tool timeouts, time zone errors, and model rollback issues."
+description_ar: "أصلح حالات فشل مهمة cron الشائعة في Clawdbot/Moltbot - مشكلات المراسلة، ومهلة الأداة، وأخطاء المنطقة الزمنية، ومشكلات التراجع عن النموذج."
+description_ms: "Baiki kegagalan kerja cron yang biasa dalam Clawdbot/Moltbot - isu penghantaran mesej, tamat masa alat, ralat zon waktu dan isu fallback model."
+description_vi: "Khắc phục các lỗi tác vụ cron phổ biến trong Clawdbot/Moltbot - vấn đề truyền tin, công cụ quá thời gian, lỗi múi giờ và vấn đề dự phòng mô hình."
 author: Isaac Zarzuri
 author-url: https://x.com/Yz7hmpm
 version: 1.0.0

@@ -1,6 +1,10 @@
 ---
 name: landing-page-converter
 description: 使用经过验证的 10 部分转换框架构建高转化率登陆页面和产品销售页面。包括英雄 → 社交证明 → 优势 → 用于潜在客户捕获和电子商务页面的 CTA 流程。
+description_en: "Build high-converting landing pages and product sales pages using a proven 10-part conversion framework. Includes Hero → Social Proof → Benefits → CTA flow for lead capture and e-commerce pages."
+description_ar: "قم ببناء صفحات مقصودة عالية التحويل وصفحات مبيعات المنتجات باستخدام إطار تحويل مكون من 10 أجزاء. يتضمن البطل → الدليل الاجتماعي → الفوائد → تدفق CTA لالتقاط العملاء المحتملين وصفحات التجارة الإلكترونية."
+description_ms: "Bina halaman pendaratan dan halaman jualan produk berpenukaran tinggi menggunakan rangka kerja penukaran 10 bahagian yang terbukti. Termasuk aliran hero → bukti sosial → faedah → CTA untuk tangkapan prospek dan halaman e-dagang."
+description_vi: "Xây dựng trang đích chuyển đổi cao và trang bán sản phẩm bằng khung chuyển đổi 10 phần đã được kiểm chứng. Bao gồm luồng CTA Hero → Bằng chứng xã hội → Lợi ích → dùng cho thu thập khách hàng tiềm năng và trang thương mại điện tử."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: SpecVibe
 description: 世界一流的、规范驱动的开发框架，用于构建生产就绪的 AI 原生应用程序。用于任何新项目，以确保遵守架构、安全性、测试和部署方面最先进的 2026 年最佳实践。
+description_en: "A world-class, spec-driven development framework for building production-ready AI-native applications. Used on any new projects to ensure compliance with state-of-the-art 2026 best practices in architecture, security, testing, and deployment."
+description_ar: "إطار عمل تطوير عالمي المستوى وقائم على المواصفات لبناء تطبيقات الذكاء الاصطناعي الأصلية الجاهزة للإنتاج. يتم استخدامه في أي مشاريع جديدة لضمان الامتثال لأفضل الممارسات الحديثة لعام 2026 في الهندسة المعمارية والأمن والاختبار والنشر."
+description_ms: "Rangka kerja pembangunan bertaraf dunia dan dipacu spesifikasi untuk membina aplikasi asli AI yang sedia untuk pengeluaran. Digunakan untuk mana-mana projek baharu bagi memastikan pematuhan kepada amalan terbaik 2026 terkini dalam seni bina, keselamatan, ujian dan penggunaan."
+description_vi: "Khung phát triển chuẩn mực, đẳng cấp thế giới để xây dựng ứng dụng AI-native sẵn sàng cho sản xuất. Dùng cho mọi dự án mới nhằm đảm bảo tuân thủ các thực tiễn tốt nhất năm 2026 tiên tiến về kiến trúc, bảo mật, kiểm thử và triển khai."
 
 ---
 

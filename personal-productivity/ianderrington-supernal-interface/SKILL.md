@@ -1,6 +1,10 @@
 ---
 name: supernal-interface
 description: 通用人工智能接口框架，使应用程序可由人工智能控制。在添加 AI 工具装饰器、设置聊天适配器、创建 AI 可调用函数或集成 CopilotKit 时使用。
+description_en: "A general artificial intelligence interface framework that enables applications to be controlled by artificial intelligence. Used when adding AI tool decorators, Settings chat adapters, creating AI callable functions, or integrating CopilotKit."
+description_ar: "إطار عام لواجهة الذكاء الاصطناعي يمكّن من التحكم في التطبيقات بواسطة الذكاء الاصطناعي. يُستخدم عند إضافة أدوات تزيين أدوات الذكاء الاصطناعي، أو الإعدادات محولات الدردشة، أو إنشاء وظائف قابلة للاستدعاء من الذكاء الاصطناعي، أو دمج CopilotKit."
+description_ms: "Rangka kerja antara muka AI umum yang membolehkan aplikasi dikawal oleh AI. Gunakan semasa menambah penghias alat AI, penyesuai sembang Tetapan, mencipta fungsi boleh panggil AI atau menyepadukan CopilotKit."
+description_vi: "Khung giao diện trí tuệ nhân tạo chung, cho phép ứng dụng được điều khiển bởi AI. Sử dụng khi thêm decorator công cụ AI, bộ chuyển đổi trò chuyện Cài đặt, tạo hàm có thể gọi bởi AI hoặc tích hợp CopilotKit."
 
 ---
 

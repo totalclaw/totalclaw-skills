@@ -1,6 +1,10 @@
 ---
 name: vault
 description: 地方研究协调和国家管理。在启动项目、记录进度或导出结果时使用。
+description_en: "Local research coordination and national management. Use when starting a project, documenting progress, or exporting results."
+description_ar: "تنسيق البحوث المحلية والإدارة الوطنية. يُستخدم عند بدء مشروع، أو توثيق التقدم، أو تصدير النتائج."
+description_ms: "Penyelarasan penyelidikan tempatan dan pengurusan negara. Gunakan semasa memulakan projek, merekod kemajuan atau mengeksport hasil."
+description_vi: "Điều phối nghiên cứu địa phương và quản lý nhà nước. Dùng khi khởi động dự án, ghi tiến độ hoặc xuất kết quả."
 
 ---
 

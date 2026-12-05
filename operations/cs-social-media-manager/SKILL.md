@@ -2,6 +2,14 @@
 name: "social-media-manager"
 description: |
   当用户想要制定社交媒体策略、规划内容日历、管理社区参与或跨平台提高社交影响力时。当用户提到“社交媒体策略”、“社交日历”、“社区管理”、“社交媒体计划”、“增加关注者”、“参与率”、“社交媒体审计”或“我应该使用哪些平台”时也可以使用。要撰写个人社交帖子，请参阅社交内容。要分析社交绩效数据，请参阅social-media-analyzer。
+description_en: >-
+  Use when the user wants to develop a social media strategy, plan a content calendar, manage community engagement, or grow social presence across platforms. Also use when the user mentions "social media strategy", "social calendar", "community management", "social media plan", "grow followers", "engagement rate", "social media audit", or "which platforms should I use". To write individual social posts, see social-content. To analyze social performance data, see social-media-analyzer.
+description_ar: >-
+  عندما يريد المستخدم وضع استراتيجية لوسائل التواصل الاجتماعي أو تخطيط تقويم المحتوى أو إدارة تفاعل المجتمع أو زيادة الحضور الاجتماعي عبر المنصات. تُستخدم أيضًا عندما يذكر المستخدم "استراتيجية وسائل التواصل الاجتماعي" أو "التقويم الاجتماعي" أو "إدارة المجتمع" أو "خطة وسائل التواصل الاجتماعي" أو "زيادة المتابعين" أو "معدل التفاعل" أو "تدقيق وسائل التواصل الاجتماعي" أو "أي المنصات يجب أن أستخدم". لكتابة منشورات اجتماعية فردية، راجع المحتوى الاجتماعي. لتحليل بيانات الأداء الاجتماعي، راجع social-media-analyzer.
+description_ms: >-
+  Apabila pengguna ingin membangunkan strategi media sosial, merancang kalendar kandungan, mengurus penglibatan komuniti atau meningkatkan pengaruh sosial merentas platform. Boleh juga digunakan apabila pengguna menyebut "strategi media sosial", "kalendar sosial", "pengurusan komuniti", "pelan media sosial", "tambah pengikut", "kadar penglibatan", "audit media sosial" atau "platform manakah yang patut saya gunakan". Untuk menulis catatan sosial peribadi, lihat kandungan sosial. Untuk menganalisis data prestasi sosial, lihat social-media-analyzer.
+description_vi: >-
+  Khi người dùng muốn xây dựng chiến lược truyền thông xã hội, lập kế hoạch lịch nội dung, quản lý tương tác cộng đồng hoặc tăng ảnh hưởng xã hội trên nhiều nền tảng. Cũng có thể dùng khi người dùng đề cập đến "chiến lược truyền thông xã hội", "lịch xã hội", "quản lý cộng đồng", "kế hoạch truyền thông xã hội", "tăng người theo dõi", "tỷ lệ tương tác", "đánh giá truyền thông xã hội" hoặc "tôi nên dùng nền tảng nào". Để viết bài đăng xã hội cá nhân, hãy xem social-content. Để phân tích dữ liệu hiệu suất xã hội, hãy xem social-media-analyzer.
 license: MIT
 metadata:
   version: 1.0.0

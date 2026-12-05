@@ -1,6 +1,10 @@
 ---
 name: leetify
 description: 从 Leetify API 获取 CS2 玩家统计数据、比赛分析和游戏玩法见解。支持球员比较和赛季统计数据。用于统计查询和演示分析。
+description_en: "Get CS2 player stats, match analysis, and gameplay insights from Leetify API. Supports player comparisons and season statistics. Used for statistical queries and presentation analysis."
+description_ar: "احصل على إحصائيات لاعب CS2 وتحليل المباريات ورؤى اللعب من Leetify API. يدعم مقارنات اللاعبين وإحصائيات الموسم. تستخدم للاستعلامات الإحصائية وتحليل العرض التقديمي."
+description_ms: "Dapatkan statistik pemain CS2, analisis perlawanan dan pandangan permainan daripada Leetify API. Menyokong perbandingan pemain dan statistik musim. Digunakan untuk pertanyaan statistik dan analisis persembahan."
+description_vi: "Lấy số liệu thống kê người chơi CS2, phân tích trận đấu và thông tin chi tiết về lối chơi từ Leetify API. Hỗ trợ so sánh người chơi và thống kê theo mùa. Dùng cho truy vấn thống kê và phân tích trình diễn."
 metadata:
   {
     "openclaw":

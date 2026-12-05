@@ -1,6 +1,10 @@
 ---
 name: overlap-check
 description: 在创建新问题和 PR 之前检查现有问题和 PR。当代理打算提交问题、打开 PR 或对主题发表评论时自动触发。在目标存储库中搜索重复项并显示匹配项，以便代理可以决定是否继续或为现有线程做出贡献。
+description_en: "Check existing issues and PRs before creating new ones. Automatically triggered when an agent intends to submit an issue, open a PR, or comment on a topic. Searches the target repository for duplicates and displays matches so that agents can decide whether to continue or contribute to existing threads."
+description_ar: "تحقق من المشكلات الحالية والعلاقات العامة قبل إنشاء مشكلات جديدة. يتم تشغيله تلقائيًا عندما ينوي الوكيل إرسال مشكلة، أو فتح علاقة عامة، أو التعليق على موضوع ما. يبحث في المستودع الهدف عن التكرارات ويعرض التطابقات حتى يتمكن الوكلاء من تحديد ما إذا كانوا سيستمرون أو يساهمون في سلاسل المحادثات الموجودة."
+description_ms: "Semak isu dan PR sedia ada sebelum mencipta isu dan PR baharu. Dicetuskan secara automatik apabila ejen berhasrat untuk menyerahkan isu, membuka PR atau mengulas topik. Cari pendua dalam repositori sasaran dan paparkan padanan supaya ejen boleh memutuskan sama ada untuk meneruskan atau menyumbang kepada urutan sedia ada."
+description_vi: "Kiểm tra các issue và PR hiện có trước khi tạo issue và PR mới. Tự động kích hoạt khi tác nhân định gửi issue, mở PR hoặc bình luận về một chủ đề. Tìm kiếm các mục trùng lặp trong kho lưu trữ mục tiêu và hiển thị kết quả khớp để tác nhân có thể quyết định tiếp tục hay đóng góp vào luồng hiện có."
 metadata:
   {
     "openclaw":

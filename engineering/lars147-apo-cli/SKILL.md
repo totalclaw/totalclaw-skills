@@ -2,6 +2,10 @@
 name: apo-cli
 description: |
   通过 apo-cli 从 apohealth.de 搜索并订购药品。用于药物搜索（按名称或 PZN）、产品详细信息、类别浏览和购物车管理。当用户提及 Apotheke、pharmacy、Medikament、medicine、PZN、apohealth 或 health products 时触发。
+description_en: "Search and order medicines from apohealth.de via apo-cli. Use for medicine search (by name or PZN), product details, category browsing and cart management. Triggers when the user mentions Apotheke, pharmacy, Medikament, medicine, PZN, apohealth or health products."
+description_ar: "البحث عن الأدوية وطلبها من apohealth.de عبر apo-cli. تُستخدم للبحث عن الأدوية (بالاسم أو PZN) وتفاصيل المنتجات وتصفح الفئات وإدارة سلة التسوق. تُفعّل عند ذكر المستخدم Apotheke أو pharmacy أو Medikament أو medicine أو PZN أو apohealth أو health products."
+description_ms: "Cari dan pesan ubat dari apohealth.de melalui apo-cli. Untuk carian ubat (mengikut nama atau PZN), butiran produk, semakan kategori dan pengurusan troli. Dicetuskan apabila pengguna menyebut Apotheke, farmasi, Medikament, ubat, PZN, apohealth atau produk kesihatan."
+description_vi: "Tìm kiếm và đặt thuốc từ apohealth.de qua apo-cli. Dùng để tìm thuốc (theo tên hoặc PZN), xem chi tiết sản phẩm, duyệt danh mục và quản lý giỏ hàng. Kích hoạt khi người dùng nhắc đến Apotheke, pharmacy, Medikament, medicine, PZN, apohealth hoặc health products."
 
 ---
 

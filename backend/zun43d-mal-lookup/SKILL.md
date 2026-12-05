@@ -2,6 +2,10 @@
 name: mal-lookup
 version: 1.3.0
 description: 直接 MyAnimeList 查找工具。使用 MAL 的内部端点绕过 Jikan/API 问题。
+description_en: "Direct MyAnimeList lookup tool. Bypass Jikan/API issue using MAL's internal endpoint."
+description_ar: "أداة البحث المباشر في MyAnimeList. تجاوز مشكلة Jikan/API باستخدام نقطة النهاية الداخلية لـ MAL."
+description_ms: "Alat carian MyAnimeList terus. Guna titik akhir dalaman MAL untuk memintas isu Jikan/API."
+description_vi: "Công cụ tra cứu MyAnimeList trực tiếp. Dùng endpoint nội bộ của MAL để vượt qua vấn đề Jikan/API."
 metadata:
   openclaw:
     emoji: "🎌"

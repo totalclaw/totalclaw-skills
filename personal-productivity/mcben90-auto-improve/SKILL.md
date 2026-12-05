@@ -1,6 +1,10 @@
 ---
 name: Auto-Improve Skill
 description: 通过错误学习和模式识别自动自我改进
+description_en: "Automatic self-improvement through error learning and pattern recognition"
+description_ar: "التحسين الذاتي التلقائي من خلال تعلم الأخطاء والتعرف على الأنماط"
+description_ms: "Belajar daripada kesilapan dan pengecaman corak untuk penambahbaikan kendiri automatik"
+description_vi: "Tự động cải thiện thông qua học hỏi từ lỗi và nhận dạng mẫu"
 
 ---
 

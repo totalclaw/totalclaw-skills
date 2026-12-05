@@ -1,6 +1,10 @@
 ---
 name: elevenlabs-cli
 description: ElevenLabs AI 音频平台的 CLI - 文本转语音、语音转文本、语音克隆等
+description_en: "CLI for ElevenLabs AI Audio Platform - text-to-speech, speech-to-text, voice cloning, and more"
+description_ar: "CLI لـ ElevenLabs AI Audio Platform - تحويل النص إلى كلام، وتحويل الكلام إلى نص، واستنساخ الصوت، والمزيد"
+description_ms: "CLI platform audio AI ElevenLabs - teks ke pertuturan, pertuturan ke teks, pengklonan suara dan lain-lain"
+description_vi: "CLI của nền tảng âm thanh AI ElevenLabs - chuyển văn bản thành giọng nói, chuyển giọng nói thành văn bản, nhân bản giọng nói, v.v."
 homepage: https://github.com/hongkongkiwi/elevenlabs-cli
 metadata:
   clawdbot:

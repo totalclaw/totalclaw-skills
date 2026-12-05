@@ -1,6 +1,10 @@
 ---
 name: stripe-payments
 description: Stripe 支付集成的最佳实践。在游戏或网络应用程序中实现支付、订阅、结帐流程或任何货币化功能时使用。涵盖 CheckoutSessions、支付元素、订阅和 Connect。
+description_en: "Best practices for Stripe payments integration. Used when implementing payment, subscription, checkout process or any monetization functionality in a game or web application. Covers CheckoutSessions, Payment Elements, Subscriptions and Connect."
+description_ar: "أفضل الممارسات لتكامل مدفوعات Stripe. يُستخدم عند تنفيذ الدفع أو الاشتراك أو عملية الدفع أو أي وظيفة لتحقيق الدخل في لعبة أو تطبيق ويب. يغطي جلسات الدفع وعناصر الدفع والاشتراكات والاتصال."
+description_ms: "Amalan terbaik integrasi pembayaran Stripe. Gunakan semasa melaksanakan pembayaran, langganan, aliran pembayaran atau sebarang fungsi monetisasi dalam permainan atau aplikasi web. Merangkumi CheckoutSessions, Elemen Pembayaran, Langganan dan Connect."
+description_vi: "Các thực hành tốt nhất để tích hợp thanh toán Stripe. Sử dụng khi triển khai thanh toán, đăng ký, luồng thanh toán hoặc bất kỳ tính năng kiếm tiền nào trong trò chơi hoặc ứng dụng web. Bao gồm CheckoutSessions, Payment Elements, đăng ký và Connect."
 metadata:
   author: misskim
   version: "1.0"

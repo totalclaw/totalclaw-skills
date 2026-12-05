@@ -2,6 +2,10 @@
 name: okx-competition
 description: |
   5 名人工智能交易代理在 OKX Demo 上进行实时竞争（真实价格）。进化锦标赛——失败者每天都会被替换。交易所级别的止损可以保护资金。完全自主的交易系统：策略回测、代理进化、cron 自动化。用于：算法交易研究、纸面交易、构建实时交易。支持 OKX 演示和现场模式。
+description_en: "5 AI trading agents compete live on OKX Demo (real prices). Evolutionary tournament—losers are replaced daily. Exchange-level stop-losses protect capital. Fully autonomous trading system: strategy backtesting, agent evolution, cron automation. For: algorithmic trading research, paper trading, building live trading. Supports OKX demo and live modes."
+description_ar: "5 وكلاء تداول ذكاء اصطناعي يتنافسون مباشرة على OKX Demo (بأسعار حقيقية). بطولة تطورية — يُستبدل الخاسرون يوميًا. أوامر إيقاف خسارة على مستوى البورصة تحمي رأس المال. نظام تداول مستقل بالكامل: اختبار استراتيجيات، تطور الوكلاء، أتمتة cron. للاستخدام في: أبحاث التداول الخوارزمي، التداول الورقي، بناء تداول مباشر. يدعم وضعي OKX التجريبي والمباشر."
+description_ms: "5 ejen dagangan AI bersaing secara langsung di OKX Demo (harga sebenar). Kejohanan evolusi — yang kalah diganti setiap hari. Hentian rugi peringkat bursa melindungi dana. Sistem dagangan autonomi sepenuhnya: ujian belakang strategi, evolusi ejen, automasi cron. Untuk: penyelidikan dagangan algoritma, dagangan kertas, membina dagangan langsung. Menyokong mod demo dan langsung OKX."
+description_vi: "5 đại lý giao dịch AI cạnh tranh trực tiếp trên OKX Demo (giá thực). Giải đấu tiến hóa — kẻ thua bị thay thế mỗi ngày. Cắt lỗ cấp sàn bảo vệ vốn. Hệ thống giao dịch hoàn toàn tự chủ: backtest chiến lược, tiến hóa đại lý, tự động hóa cron. Dùng cho: nghiên cứu giao dịch thuật toán, giao dịch giấy, xây dựng giao dịch trực tiếp. Hỗ trợ chế độ OKX demo và live."
 version: 1.0.0
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: "social-media-analyzer"
 description: Social media campaign analysis and performance tracking. Calculates engagement rates, ROI, and benchmarks across platforms. Use for analyzing social media performance, calculating engagement rate, measuring campaign ROI, comparing platform metrics, or benchmarking against industry standards.
+description_zh: "社交媒体活动分析与效果追踪。计算各平台的互动率、ROI 和基准值。用于分析社交媒体表现、计算互动率、衡量活动 ROI、比较平台指标或对照行业标准进行基准评估。"
+description_ar: "تحليل حملات وسائل التواصل الاجتماعي وتتبع الأداء. يحسب معدلات التفاعل وعائد الاستثمار والمعايير المرجعية عبر المنصات. استخدمه لتحليل أداء وسائل التواصل الاجتماعي، أو حساب معدل التفاعل، أو قياس عائد الاستثمار للحملة، أو مقارنة مقاييس المنصات، أو المقارنة مع معايير الصناعة."
+description_ms: "Analisis kempen media sosial dan penjejakan prestasi. Mengira kadar penglibatan, ROI dan penanda aras merentas platform. Gunakan untuk menganalisis prestasi media sosial, mengira kadar penglibatan, mengukur ROI kempen, membandingkan metrik platform atau membuat penanda aras terhadap piawaian industri."
+description_vi: "Phân tích chiến dịch truyền thông xã hội và theo dõi hiệu suất. Tính tỷ lệ tương tác, ROI và điểm chuẩn trên các nền tảng. Dùng để phân tích hiệu suất truyền thông xã hội, tính tỷ lệ tương tác, đo ROI chiến dịch, so sánh số liệu nền tảng hoặc đối chiếu với tiêu chuẩn ngành."
 triggers:
   - analyze social media
   - calculate engagement rate

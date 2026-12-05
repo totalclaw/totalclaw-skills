@@ -1,6 +1,10 @@
 ---
 name: internet-marketing
 description: Creates practical, low-cost marketing strategies for solo entrepreneurs and small businesses launching new ideas, focusing on organic growth, content creation, community building, and sustainable workflows
+description_zh: "为独立创业者和推出新想法的小型企业创建实用、低成本营销策略，聚焦自然增长、内容创作、社区建设和可持续工作流"
+description_ar: "ينشئ استراتيجيات تسويق عملية منخفضة التكلفة لأصحاب المشاريع الفردية والشركات الصغيرة التي تطلق أفكارًا جديدة، مع التركيز على النمو العضوي وإنشاء المحتوى وبناء المجتمع وسير العمل المستدام."
+description_ms: "Mencipta strategi pemasaran praktikal dan kos rendah untuk usahawan solo dan perniagaan kecil yang melancarkan idea baharu, memfokuskan pada pertumbuhan organik, penciptaan kandungan, pembinaan komuniti, dan aliran kerja mampan"
+description_vi: "Tạo chiến lược tiếp thị thực tiễn, chi phí thấp cho doanh nhân độc lập và doanh nghiệp nhỏ ra mắt ý tưởng mới, tập trung vào tăng trưởng tự nhiên, sáng tạo nội dung, xây dựng cộng đồng và quy trình làm việc bền vững"
 when_to_use: when planning marketing for new products/services, launching a startup, building personal brand, creating growth strategies for solo entrepreneurs, or developing sustainable marketing workflows with limited resources
 version: 0.1.0
 mode: subagent

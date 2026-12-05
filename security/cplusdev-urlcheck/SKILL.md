@@ -1,6 +1,10 @@
 ---
 name: urlcheck
 description: "@cybrlab/urlcheck-openclaw 的配套技能。需要 URLCheck 插件工具在导航前评估 URL 的威胁和意图一致性。"
+description_en: "Package Skill for @cybrlab/urlcheck-openclaw. The URLCheck plugin tool is required to evaluate URL for threat and intent consistency before navigation."
+description_ar: "المهارة المرافقة لـ @cybrlab/urlcheck-openclaw. أداة البرنامج الإضافي URLCheck مطلوبة لتقييم URL للتأكد من اتساق التهديد والنوايا قبل التنقل."
+description_ms: "Kemahiran iringan untuk @cybrlab/urlcheck-openclaw. Memerlukan alat pemalam URLCheck untuk menilai ancaman URL dan konsistensi niat sebelum navigasi."
+description_vi: "Kỹ năng đi kèm của @cybrlab/urlcheck-openclaw. Cần công cụ plugin URLCheck để đánh giá mối đe dọa và tính nhất quán ý định của URL trước khi điều hướng."
 user-invocable: true
 metadata: {"openclaw":{"requires":{"config":["plugins.entries.urlcheck-openclaw.enabled"]}}}
 ---

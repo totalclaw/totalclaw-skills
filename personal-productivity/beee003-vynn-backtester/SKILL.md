@@ -1,6 +1,10 @@
 ---
 name: vynn-backtester
 description: 使用自然语言运行交易策略回测 — 由 Vynn 提供支持
+description_en: "Run trading strategy backtests using natural language — powered by Vynn"
+description_ar: "قم بإجراء الاختبارات الخلفية لإستراتيجية التداول باستخدام اللغة الطبيعية — بدعم من Vynn"
+description_ms: "Jalankan ujian belakang strategi dagangan menggunakan bahasa semula jadi — dikuasakan oleh Vynn"
+description_vi: "Chạy backtest chiến lược giao dịch bằng ngôn ngữ tự nhiên — được hỗ trợ bởi Vynn"
 version: 1.0.0
 homepage: https://the-vynn.com
 metadata:

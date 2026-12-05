@@ -1,6 +1,10 @@
 ---
 name: 4todo
 description: 通过聊天管理 4todo (4to.do)。捕获任务，使用艾森豪威尔矩阵确定优先级，重新排序、完成和管理跨工作区的重复任务。
+description_en: "Manage 4todo (4to.do) via chat. Capture tasks, prioritize using the Eisenhower Matrix, reorder, complete and manage recurring tasks across Workspace."
+description_ar: "إدارة 4todo (4to.do) عبر الدردشة. التقط المهام، وحدد الأولويات باستخدام مصفوفة أيزنهاور، وأعد ترتيب المهام المتكررة وإكمالها وإدارتها عبر مساحة العمل."
+description_ms: "Urus 4todo (4to.do) melalui sembang. Tangkap tugas, utamakan menggunakan matriks Eisenhower, susun semula, selesaikan dan urus tugas berulang merentas Ruang Kerja."
+description_vi: "Quản lý 4todo (4to.do) qua trò chuyện. Ghi lại tác vụ, ưu tiên bằng ma trận Eisenhower, sắp xếp lại, hoàn thành và quản lý tác vụ định kỳ trên Không gian làm việc."
 
 ---
 

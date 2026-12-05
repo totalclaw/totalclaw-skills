@@ -2,6 +2,10 @@
 name: telnyx-cli
 description: |
   Clawdbot 的 Telnyx API 集成。发送短信/电子邮件/WhatsApp 消息、管理电话号码、查询通话记录、调试 Webhooks 以及访问您的 Telnyx 帐户。当您需要通过 CLI 与 Telnyx API 交互、管理电话号码和消息、调试 Webhook 或访问帐户数据时使用。
+description_en: "Telnyx API integration for Clawdbot. Send SMS/email/WhatsApp messages, manage phone numbers, query call records, debug webhooks, and access your Telnyx account. Use when you need to interact with Telnyx API via CLI, manage phone numbers and messages, debug webhooks, or access account data."
+description_ar: "تكامل Telnyx API مع Clawdbot. إرسال رسائل SMS/البريد الإلكتروني/WhatsApp، وإدارة أرقام الهاتف، والاستعلام عن سجلات المكالمات، وتصحيح أخطاء Webhooks، والوصول إلى حساب Telnyx الخاص بك. استخدمه عندما تحتاج إلى التفاعل مع Telnyx API عبر CLI، أو إدارة أرقام الهاتف والرسائل، أو تصحيح أخطاء Webhook، أو الوصول إلى بيانات الحساب."
+description_ms: "Integrasi Telnyx API untuk Clawdbot. Hantar SMS/e-mel/mesej WhatsApp, urus nombor telefon, semak log panggilan, nyahpepijat Webhook dan akses akaun Telnyx anda. Gunakan apabila anda perlu berinteraksi dengan Telnyx API melalui CLI, urus nombor telefon dan mesej, nyahpepijat Webhook atau akses data akaun."
+description_vi: "Tích hợp Telnyx API của Clawdbot. Gửi SMS/email/tin nhắn WhatsApp, quản lý số điện thoại, tra cứu lịch sử cuộc gọi, gỡ lỗi Webhook và truy cập tài khoản Telnyx của bạn. Dùng khi bạn cần tương tác với Telnyx API qua CLI, quản lý số điện thoại và tin nhắn, gỡ lỗi Webhook hoặc truy cập dữ liệu tài khoản."
 metadata:
   clawdbot:
     emoji: "📞"

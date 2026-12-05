@@ -2,6 +2,10 @@
 name: fork-and-skill-scanner-ultimate
 version: 1.1.1
 description: 每次运行扫描 1,000 个 GitHub 分支。浮出水面，跳过克隆——完全自动化。
+description_en: "Each run scans 1,000 GitHub branches. Surface, skip cloning – fully automated."
+description_ar: "يقوم كل تشغيل بمسح 1000 فرع GitHub. سطح، تخطي الاستنساخ – مؤتمتة بالكامل."
+description_ms: "Setiap kali dijalankan, imbas 1,000 cabang GitHub. Muncul ke permukaan, langkau pengklonan — automatik sepenuhnya."
+description_vi: "Mỗi lần chạy quét 1.000 nhánh GitHub. Nổi lên mặt nước, bỏ qua bản sao — hoàn toàn tự động."
 metadata:
   openclaw:
     owner: kn7623hrcwt6rg73a67xw3wyx580asdw

@@ -1,6 +1,10 @@
 ---
 name: farmos-equipment
 description: 查询农场车队的设备状态、维护计划和服务历史记录。使用集成端点（无需身份验证）。
+description_en: "Check equipment status, maintenance schedules and service history of your farm fleet. Use the integration endpoint (no authentication required)."
+description_ar: "تحقق من حالة المعدات وجداول الصيانة وتاريخ الخدمة لأسطول مزرعتك. استخدم نقطة نهاية التكامل (لا يلزم المصادقة)."
+description_ms: "Cari status peralatan, jadual penyelenggaraan dan sejarah perkhidmatan armada ladang. Gunakan titik akhir bersepadu (tanpa pengesahan)."
+description_vi: "Truy vấn trạng thái thiết bị, kế hoạch bảo trì và lịch sử dịch vụ của đội xe trang trại. Sử dụng điểm cuối tích hợp (không cần xác thực)."
 tags: [farming, equipment, maintenance]
 ---
 

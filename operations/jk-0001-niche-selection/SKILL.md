@@ -2,6 +2,14 @@
 name: niche-selection
 description: |
   为个体企业家选择并完善一个有利可图、专注的利基市场。在决定服务哪个细分市场、将广泛的想法缩小为可防御的立场或评估某个利基市场是否值得投入时使用。涵盖利基生成、多标准评分、验证检查以及“谁+什么+为什么”定位公式。触发“选择一个利基”、“我应该瞄准哪个利基”、“缩小我的市场”、“找到我的利基”、“选择一个利基”、“这个利基是否可行”、“利基下降”。
+description_en: >-
+  Choose and refine a profitable, focused niche for solopreneurs. Use when deciding which segment to serve, narrowing a broad idea into a defensible position, or evaluating whether a niche is worth pursuing. Covers niche generation, multi-criteria scoring, validation checks, and the "who + what + why" positioning formula. Triggers: "choose a niche", "which niche should I target", "narrow my market", "find my niche", "pick a niche", "is this niche viable", "niche down".
+description_ar: >-
+  اختيار سوق متخصص مربح ومركّز لأعمال رائد الأعمال الفردي وصقله. يُستخدم عند تحديد الشريحة التي تخدمها، أو تضييق فكرة واسعة إلى موقف قابل للدفاع، أو تقييم ما إذا كان سوق متخصص يستحق الاستثمار. يغطي توليد الأسواق المتخصصة والتقييم متعدد المعايير وفحوص التحقق وصيغة التموضع "من + ماذا + لماذا". التفعيل: "اختيار سوق متخصص"، "أي سوق متخصص أستهدف"، "تضييق سوقي"، "إيجاد سوقي المتخصص"، "اختيار تخصص"، "هل هذا السوق المتخصص مجدٍ"، "النزول إلى التخصص".
+description_ms: >-
+  Pilih dan perhalusi niche yang menguntungkan dan fokus untuk usahawan individu. Gunakan apabila memutuskan segmen mana untuk dilayani, menyempitkan idea luas kepada pendirian yang boleh dipertahankan atau menilai sama ada sesuatu niche patut dilaburkan. Merangkumi penjanaan niche, penilaian berbilang kriteria, semakan pengesahan dan formula kedudukan "siapa+apa+mengapa". Picu "pilih niche", "niche mana yang patut saya sasarkan", "sempitkan pasaran saya", "cari niche saya", "pilih satu niche", "adakah niche ini berdaya maju", "turun niche".
+description_vi: >-
+  Chọn và tinh chỉnh một thị trường ngách sinh lợi và tập trung cho doanh nhân cá nhân. Sử dụng khi quyết định phục vụ phân khúc nào, thu hẹp ý tưởng rộng thành lập trường có thể phòng thủ hoặc đánh giá liệu một thị trường ngách có đáng đầu tư không. Bao gồm tạo thị trường ngách, chấm điểm đa tiêu chí, kiểm tra xác thực và công thức định vị "ai + cái gì + tại sao". Kích hoạt "chọn một thị trường ngách", "tôi nên nhắm đến thị trường ngách nào", "thu hẹp thị trường của tôi", "tìm thị trường ngách của tôi", "chọn một thị trường ngách", "thị trường ngách này có khả thi không", "đi xuống thị trường ngách".
 
 ---
 

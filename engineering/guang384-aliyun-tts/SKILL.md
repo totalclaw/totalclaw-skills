@@ -1,6 +1,10 @@
 ---
 name: aliyun-tts
 description: 阿里云文本语音合成服务。
+description_en: "Alibaba Cloud text-to-speech synthesis service."
+description_ar: "خدمة تحويل النص إلى كلام من علي بابا كلاود."
+description_ms: "Perkhidmatan sintesis teks ke pertuturan Alibaba Cloud."
+description_vi: "Dịch vụ tổng hợp giọng nói văn bản của Alibaba Cloud."
 metadata: {"clawdbot":{"emoji":"🔊"}}
 ---
 

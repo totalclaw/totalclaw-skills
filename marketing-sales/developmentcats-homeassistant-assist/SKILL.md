@@ -2,6 +2,10 @@
 name: homeassistant-assist
 description: |
   使用 Assist（对话）API 控制 Home Assistant 智能家居设备。当用户想要控制智能家居实体（灯、开关、恒温器、盖子、吸尘器、媒体播放器或任何其他智能设备）时，请使用此技能。将自然语言直接传递到 Home Assistant 的内置 NLU，以实现快速、高效的控制。
+description_en: "Control Home Assistant smart home devices with Assist (Chat) API. Use this skill when the user wants to control smart home entities (lights, switches, thermostats, covers, vacuums, media players, or any other smart device). Pass natural language directly to Home Assistant's built-in NLU for fast, efficient control."
+description_ar: "استخدم Assist (المحادثة) API للتحكم في أجهزة المنزل الذكي Home Assistant. استخدم هذه المهارة عندما يريد المستخدم التحكم في كيانات المنزل الذكي (الأضواء، والمفاتيح، ومنظمات الحرارة، والستائر، والمكانس الكهربائية، ومشغلات الوسائط، أو أي جهاز ذكي آخر). مرّر اللغة الطبيعية مباشرة إلى NLU المدمج في Home Assistant للتحكم السريع والفعّال."
+description_ms: "Gunakan Assist (Sembang) API untuk mengawal peranti rumah pintar Home Assistant. Gunakan Kemahiran ini apabila pengguna ingin mengawal entiti rumah pintar (lampu, suis, termostat, penutup, pembersih vakum, pemain media atau mana-mana peranti pintar lain). Hantar bahasa semula jadi terus ke NLU terbina dalam Home Assistant untuk kawalan pantas dan cekap."
+description_vi: "Sử dụng Assist (Trò chuyện) API để điều khiển thiết bị nhà thông minh Home Assistant. Sử dụng Kỹ năng này khi người dùng muốn điều khiển thực thể nhà thông minh (đèn, công tắc, bộ điều nhiệt, rèm, robot hút bụi, trình phát media hoặc bất kỳ thiết bị thông minh nào khác). Truyền trực tiếp ngôn ngữ tự nhiên vào NLU tích hợp của Home Assistant để điều khiển nhanh và hiệu quả."
 homepage: https://github.com/DevelopmentCats/homeassistant-assist
 metadata:
   openclaw:

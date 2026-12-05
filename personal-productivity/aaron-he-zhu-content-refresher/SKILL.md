@@ -3,6 +3,14 @@ name: content-refresher
 version: "3.0.0"
 description: |
   当用户要求“更新旧内容”、“刷新内容”、“内容已过时”、“改善下降的排名”、“恢复旧的博客文章”、“这篇文章已过时”、“此页面的流量正在下降”或“本文的排名下降”时，应该使用此技能。识别并更新过时的内容以恢复和提高搜索排名。分析内容新鲜度、添加新信息、更新统计数据并针对当前 SEO 和 GEO 最佳实践进行优化。要从头开始编写新内容，请参阅 seo-content-writer。对于无需重写的审核，请参阅 on-page-seo-auditor。
+description_en: >-
+  Use this skill when the user asks to "update old content," "refresh content," "content is outdated," "improve declining rankings," "revive an old blog post," "this article is stale," "traffic to this page is dropping," or "this article's rankings are falling." Identify and update outdated content to restore and improve search rankings. Analyze content freshness, add new information, update statistics, and optimize for current SEO and GEO best practices. To write new content from scratch, see seo-content-writer. For audits without rewriting, see on-page-seo-auditor.
+description_ar: >-
+  يجب استخدام هذه المهارة عندما يطلب المستخدم "تحديث المحتوى القديم" أو "تحديث المحتوى" أو "المحتوى قديم" أو "تحسين الترتيب المتراجع" أو "استعادة مقالة مدونة قديمة" أو "هذه المقالة قديمة" أو "حركة المرور لهذه الصفحة تتراجع" أو "ترتيب هذه المقالة يتراجع". تحديد وتحديث المحتوى القديم لاستعادة وتحسين ترتيب البحث. تحليل حداثة المحتوى وإضافة معلومات جديدة وتحديث الإحصاءات والتحسين وفق أفضل ممارسات SEO وGEO الحالية. لكتابة محتوى جديد من الصفر، راجع seo-content-writer. للمراجعة دون إعادة كتابة، راجع on-page-seo-auditor.
+description_ms: >-
+  Apabila pengguna meminta "kemas kini kandungan lama", "segarkan kandungan", "kandungan sudah lapuk", "tingkatkan kedudukan yang menurun", "pulihkan catatan blog lama", "artikel ini sudah lapuk", "trafik halaman ini menurun" atau "kedudukan artikel ini menurun", gunakan Kemahiran ini. Kenal pasti dan kemas kini kandungan lapuk untuk memulihkan dan meningkatkan kedudukan carian. Analisis kesegaran kandungan, tambah maklumat baharu, kemas kini statistik dan optimumkan mengikut amalan terbaik SEO dan GEO semasa. Untuk menulis kandungan baharu dari awal, rujuk seo-content-writer. Untuk semakan tanpa penulisan semula, rujuk on-page-seo-auditor.
+description_vi: >-
+  Khi người dùng yêu cầu "cập nhật nội dung cũ", "làm mới nội dung", "nội dung đã lỗi thời", "cải thiện thứ hạng đang giảm", "khôi phục bài blog cũ", "bài viết này đã lỗi thời", "lưu lượng truy cập của trang này đang giảm" hoặc "thứ hạng của bài viết này đang giảm", hãy sử dụng Kỹ năng này. Xác định và cập nhật nội dung lỗi thời để khôi phục và cải thiện thứ hạng tìm kiếm. Phân tích độ mới của nội dung, thêm thông tin mới, cập nhật số liệu thống kê và tối ưu hóa theo thực tiễn tốt nhất hiện tại về SEO và GEO. Để viết nội dung mới từ đầu, hãy xem seo-content-writer. Đối với đánh giá không cần viết lại, hãy xem on-page-seo-auditor.
 license: Apache-2.0
 compatibility: "Claude Code ≥1.0, skills.sh marketplace, ClawHub marketplace, Vercel Labs skills ecosystem. No system packages required. Optional: MCP network access for SEO tool integrations."
 metadata:

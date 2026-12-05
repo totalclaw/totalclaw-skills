@@ -1,5 +1,9 @@
 ---
 description: Advanced desktop automation with mouse, keyboard, and screen control
+description_zh: "使用鼠标、键盘和屏幕控制实现高级桌面自动化"
+description_ar: "أتمتة متقدمة لسطح المكتب بالتحكم في الفأرة ولوحة المفاتيح والشاشة"
+description_ms: "Automasi desktop lanjutan dengan kawalan tetikus, papan kekunci, dan skrin"
+description_vi: "Tự động hóa máy tính nâng cao với điều khiển chuột, bàn phím và màn hình"
 ---
 
 # Desktop Control Skill

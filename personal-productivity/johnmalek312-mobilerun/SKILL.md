@@ -6,6 +6,10 @@ description: |
   屏幕、管理应用程序、在手机或任何形式的手机/移动设备上运行 AI 代理任务
   自动化。当用户提到 Mobilerun、Droidrun 或电话控制时也会加载。
   需要 Mobilerun API 密钥（前缀为 dr_sk_）和连接的设备。
+description_en: "Load this skill whenever the user wants to control, automate, or interact with a phone or mobile device. This includes: tapping, swiping, typing, taking screenshots, reading the screen, managing apps, running AI agent tasks on a phone or any form of phone/mobile device automation. Also loads when the user mentions Mobilerun, Droidrun, or phone control. Requires a Mobilerun API key (prefix dr_sk_) and a connected device."
+description_ar: "حمّل هذه المهارة كلما أراد المستخدم التحكم في هاتف أو جهاز محمول أو أتمتته أو التفاعل معه. يشمل ذلك: النقر، والتمرير، والكتابة، ولقطات الشاشة، وقراءة الشاشة، وإدارة التطبيقات، وتشغيل مهام وكيل الذكاء الاصطناعي على هاتف أو أي شكل من أشكال أتمتة الهاتف/الجهاز المحمول. تُحمَّل أيضًا عندما يذكر المستخدم Mobilerun أو Droidrun أو التحكم بالهاتف. يتطلب مفتاح Mobilerun API (بادئته dr_sk_) وجهازًا متصلًا."
+description_ms: "Muatkan Kemahiran ini atau peranti mudah alih setiap kali pengguna ingin mengawal, mengautomasikan atau berinteraksi dengan telefon. Ini termasuk: mengetik, meleret, menaip, tangkapan skrin, membaca skrin, mengurus aplikasi, menjalankan tugasan ejen AI pada telefon atau mana-mana bentuk telefon/peranti mudah alih automasi. Juga dimuatkan apabila pengguna menyebut Mobilerun, Droidrun atau kawalan telefon. Memerlukan kunci API Mobilerun (berprefiks dr_sk_) dan peranti yang disambungkan."
+description_vi: "Tải Kỹ năng này hoặc thiết bị di động bất cứ khi nào người dùng muốn điều khiển, tự động hóa hoặc tương tác với điện thoại. Bao gồm: nhấn, vuốt, gõ, chụp màn hình, đọc màn hình, quản lý ứng dụng, chạy tác vụ đại lý AI trên điện thoại hoặc bất kỳ dạng điện thoại/thiết bị di động nào. Cũng tải khi người dùng nhắc đến Mobilerun, Droidrun hoặc điều khiển điện thoại. Cần khóa API Mobilerun (tiền tố dr_sk_) và thiết bị đã kết nối."
 metadata: { "openclaw": { "emoji": "📱", "primaryEnv": "MOBILERUN_API_KEY", "requires": { "env": ["MOBILERUN_API_KEY"], "bins": ["curl"] } } }
 ---
 

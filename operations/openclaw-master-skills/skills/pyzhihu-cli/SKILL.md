@@ -1,6 +1,10 @@
 ---
 name: zhihu-cli
 description: "知乎 CLI (pyzhihu-cli)：搜索、热榜、问题/回答/评论、推荐 Feed、用户资料、发想法/提问/文章、删自己的内容、点赞关注、收藏与通知。Agent 代执行 zhihu 命令，Cookie 仅存本地。"
+description_en: "Zhihu CLI (pyzhihu-cli): search, hot lists, questions/answers/comments, recommended feeds, user profiles, post ideas/questions/articles, delete your own content, like and follow, favorites and notifications. The Agent executes the zhihu command on behalf of the client, and the cookie is only saved locally."
+description_ar: "Zhihu CLI (pyzhihu-cli): البحث، والقوائم الساخنة، والأسئلة/الإجابات/التعليقات، والخلاصات الموصى بها، وملفات تعريف المستخدمين، ونشر الأفكار/الأسئلة/المقالات، وحذف المحتوى الخاص بك، والإعجاب والمتابعة، والمفضلة والإشعارات. ينفذ الوكيل أمر zhihu نيابة عن العميل، ويتم حفظ ملف تعريف الارتباط محليًا فقط."
+description_ms: "Zhihu CLI (pyzhihu-cli): carian, senarai hangat, soalan/jawapan/komen, Feed cadangan, profil pengguna, hantar idea/soalan/artikel, padam kandungan sendiri, suka ikut, simpan dan pemberitahuan. Agent melaksanakan arahan zhihu bagi pihak anda, Cookie disimpan secara setempat sahaja."
+description_vi: "Zhihu CLI (pyzhihu-cli): tìm kiếm, bảng hot, câu hỏi/trả lời/bình luận, Feed đề xuất, hồ sơ người dùng, đăng ý tưởng/đặt câu hỏi/bài viết, xóa nội dung của mình, thích theo dõi, lưu và thông báo. Agent thực thi lệnh zhihu thay bạn, Cookie chỉ lưu cục bộ."
 author: BAIGUANGMEI
 version: "0.2.6"
 tags:

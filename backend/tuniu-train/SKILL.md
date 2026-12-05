@@ -1,6 +1,10 @@
 ---
 name: tuniu-train
 description: 途牛火车票助手 - 通过 exec + curl 调用 MCP 实现车次列表搜索、查询车次详情、预订下单。适用于用户查询车次列表、查询车次详情或提交火车票订单时使用。
+description_en: "Tuniu Train Ticket Assistant - Call MCP through exec + curl to search the train list, query train details, and make reservations. It is suitable for users to query the train list, query train details or submit train ticket orders."
+description_ar: "مساعد تذكرة قطار Tuniu - اتصل بـ MCP من خلال exec + curl للبحث في قائمة القطارات والاستعلام عن تفاصيل القطار وإجراء الحجوزات. إنها مناسبة للمستخدمين للاستعلام عن قائمة القطارات أو الاستعلام عن تفاصيل القطار أو إرسال طلبات تذاكر القطار."
+description_ms: "Pembantu tiket kereta api Tuniu - gunakan exec + curl untuk memanggil MCP bagi melaksanakan carian senarai perjalanan, pertanyaan butiran perjalanan, tempahan pesanan. Sesuai digunakan apabila pengguna bertanya senarai perjalanan, butiran perjalanan atau menghantar pesanan tiket kereta api."
+description_vi: "Trợ lý vé tàu hỏa Tuniu - gọi MCP qua exec + curl để tìm kiếm danh sách chuyến tàu, tra cứu chi tiết chuyến tàu, đặt vé. Dùng khi người dùng tra cứu danh sách chuyến tàu, tra cứu chi tiết chuyến tàu hoặc gửi đơn đặt vé tàu hỏa."
 version: 1.0.0
 metadata: {"openclaw": {"emoji": "🚄", "category": "travel", "tags": ["途牛", "火车票", "车次详情", "下单"], "requires": {"bins": ["curl"]}, "env": {"TUNIU_API_KEY": {"type": "string", "description": "途牛开放平台 API key，用于 apiKey 请求头", "required": true}}}}
 ---

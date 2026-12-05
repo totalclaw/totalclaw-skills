@@ -1,6 +1,10 @@
 ---
 name: adguard
 description: 通过 HTTP API 控制 AdGuard Home DNS 过滤。在管理阻止列表/允许列表、检查域过滤状态、切换保护或清除 DNS 缓存时使用。支持阻止/允许域、查看统计信息以及保护/禁用 DNS 过滤。
+description_en: "Control AdGuard Home DNS filtering via HTTP API. Use when managing block/allow lists, checking domain filtering status, switching protection, or clearing DNS cache. Supports blocking/allowing domains, viewing statistics, and protecting/disabling DNS filtering."
+description_ar: "التحكم في تصفية AdGuard Home DNS عبر HTTP API. يُستخدم عند إدارة قوائم الحظر/السماح، أو التحقق من حالة تصفية النطاق، أو تبديل الحماية، أو مسح ذاكرة التخزين المؤقت لنظام أسماء النطاقات. يدعم حظر/السماح بالمجالات وعرض الإحصائيات وحماية/تعطيل تصفية DNS."
+description_ms: "Kawal penapisan DNS AdGuard Home melalui HTTP API. Gunakan semasa mengurus senarai sekatan/benar, menyemak status penapisan domain, menukar perlindungan atau mengosongkan cache DNS. Menyokong sekatan/benarkan domain, lihat statistik dan lindungi/lumpuhkan penapisan DNS."
+description_vi: "Điều khiển lọc DNS AdGuard Home qua HTTP API. Dùng khi quản lý danh sách chặn/cho phép, kiểm tra trạng thái lọc tên miền, bật/tắt bảo vệ hoặc xóa bộ nhớ đệm DNS. Hỗ trợ chặn/cho phép tên miền, xem thống kê và bật/tắt lọc DNS."
 
 ---
 

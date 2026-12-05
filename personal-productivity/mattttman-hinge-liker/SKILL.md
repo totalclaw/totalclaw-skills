@@ -2,6 +2,10 @@
 name: hinge-liker
 description: |
   使用 Android 模拟器 + Gemini 视觉 AI 自动铰链约会个人资料喜欢者。滚动浏览完整的个人资料，使用人工智能分析吸引力，喜欢最好的照片/带有诙谐评论的提示，跳过其他内容。每次会话后发送详细的文本报告。当要求运行 Hinge 点赞、设置 Hinge 自动化、检查 Hinge 状态或管理日常约会应用程序刷卡时使用。
+description_en: "Automate Hinge dating profile liking with Android emulator + Gemini visual AI. Scroll through full profiles, analyze attractiveness with AI, like the best photos/prompts with witty comments, and skip the rest. Send detailed text reports after each session. Use when asked to run Hinge likes, set up Hinge automation, check Hinge status, or manage daily dating app swiping."
+description_ar: "استخدم محاكي Android + Gemini للذكاء الاصطناعي البصري لأتمتة الإعجاب بالملفات الشخصية في تطبيق المواعدة Hinge. مرّر عبر الملفات الشخصية كاملة، وحلّل الجاذبية بالذكاء الاصطناعي، وأعجب بأفضل الصور/المطالبات مع تعليقات بارعة، وتجاوز الباقي. أرسل تقريرًا نصيًا مفصلًا بعد كل جلسة. استخدمه عند طلب تشغيل إعجابات Hinge، أو إعداد أتمتة Hinge، أو التحقق من حالة Hinge، أو إدارة التمرير اليومي في تطبيقات المواعدة."
+description_ms: "Automasi penyuka profil temu janji Hinge menggunakan Android Emulator + AI visual Gemini. Tatal melalui profil penuh, analisis daya tarikan dengan AI, suka foto/prompt terbaik dengan ulasan jenaka, langkau yang lain. Hantar laporan teks terperinci selepas setiap Sesi. Gunakan apabila diminta untuk menjalankan sukaan Hinge, automasi Hinge Tetapan, semak status Hinge atau urus leretan aplikasi temu janji harian."
+description_vi: "Tự động thích hồ sơ hẹn hò Hinge bằng trình giả lập Android + AI thị giác Gemini. Cuộn qua toàn bộ hồ sơ, dùng AI phân tích độ hấp dẫn, thích ảnh/gợi ý tốt nhất kèm bình luận dí dỏm, bỏ qua phần còn lại. Gửi báo cáo văn bản chi tiết sau mỗi Phiên. Sử dụng khi được yêu cầu chạy thích Hinge, tự động hóa Hinge Cài đặt, kiểm tra trạng thái Hinge hoặc quản lý việc vuốt ứng dụng hẹn hò hàng ngày."
 
 ---
 

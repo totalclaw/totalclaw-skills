@@ -1,6 +1,10 @@
 ---
 name: coding-agent
 description: Run Codex CLI, Claude Code, OpenCode, or Pi Coding Agent via background process for programmatic control.
+description_zh: "通过后台进程运行 Codex CLI、Claude Code、OpenCode 或 Pi Coding Agent，实现程序化控制。"
+description_ar: "تشغيل Codex CLI أو Claude Code أو OpenCode أو Pi Coding Agent عبر عملية خلفية للتحكم البرمجي."
+description_ms: "Jalankan Codex CLI, Claude Code, OpenCode atau Pi Coding Agent melalui proses latar belakang untuk kawalan berprogram."
+description_vi: "Chạy Codex CLI, Claude Code, OpenCode hoặc Pi Coding Agent qua tiến trình nền để điều khiển theo chương trình."
 metadata: {"clawdbot":{"emoji":"🧩","requires":{"anyBins":["claude","codex","opencode","pi"]}}}
 ---
 

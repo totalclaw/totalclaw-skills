@@ -1,6 +1,10 @@
 ---
 name: session-memory
 description: 用于人工智能代理的持久内存工具包。保存上下文、通过相关性评分回忆、巩固见解、跨会话跟踪决策。具有重要性级别、多关键字搜索、会话上下文加载器、导出/导入、内存统计信息。纯bash+node，无依赖。 v2.0.0
+description_en: "A persistent memory toolkit for artificial intelligence agents. Save context, recall with relevance scores, solidify insights, and track decisions across Session. Features importance levels, multi-keyword search, Session context loader, export/import, memory statistics. Pure bash+node, no dependencies. v2.0.0"
+description_ar: "مجموعة أدوات الذاكرة المستمرة لعملاء الذكاء الاصطناعي. احفظ السياق، واسترجع عبر تقييم الملاءمة، وعزز الرؤى، وتتبع القرارات عبر الجلسات. يتميز بمستويات الأهمية، والبحث متعدد الكلمات الرئيسية، ومحمِّل سياق الجلسة، والتصدير/الاستيراد، وإحصائيات الذاكرة. bash + node فقط، بدون تبعيات. v2.0.0"
+description_ms: "Kit alat memori berterusan untuk ejen AI. Simpan konteks, imbas semula melalui penilaian kaitan, satukan pandangan, jejak keputusan merentas Sesi. Dengan tahap kepentingan, carian berbilang kata kunci, pemuat konteks Sesi, eksport/import, statistik memori. Bash+node tulen, tanpa kebergantungan. v2.0.0"
+description_vi: "Bộ công cụ bộ nhớ bền vững cho AI agent. Lưu ngữ cảnh, gợi nhớ qua chấm điểm liên quan, củng cố hiểu biết, theo dõi quyết định qua Phiên. Có mức độ quan trọng, tìm kiếm nhiều từ khóa, bộ tải ngữ cảnh Phiên, xuất/nhập, thống kê bộ nhớ. Thuần bash+node, không phụ thuộc. v2.0.0"
 homepage: https://github.com/voidborne-d/session-memory-skill
 metadata: {"openclaw":{"emoji":"🧠","requires":{"bins":["node"]}}}
 ---

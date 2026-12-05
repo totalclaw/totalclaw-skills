@@ -2,6 +2,14 @@
 name: sparkbtcbot-proxy
 description: |
   通过 HTTP API 将 Spark 比特币 L2 钱包代理用于 AI 代理。检查余额、发送付款、创建发票、支付 L402 付费专区 — 所有这些都无需持有助记词。当用户提及“Spark 代理”、“钱包 API”、“L402”、“代理支付”、“不记名令牌身份验证”或希望代理获得安全的比特币功能时使用。
+description_en: >-
+  Use the Spark Bitcoin L2 wallet agent for AI agents via HTTP API. Check balances, send payments, create invoices, pay L402 paywalls — all without holding a mnemonic. Use when users mention "Spark agent", "wallet API", "L402", "agent payments", "bearer token authentication" or want agents to gain secure Bitcoin capabilities.
+description_ar: >-
+  استخدام وكيل محفظة Spark Bitcoin L2 لوكلاء الذكاء الاصطناعي عبر HTTP API. فحص الرصيد، إرسال المدفوعات، إنشاء الفواتير، دفع بوابات L402 المدفوعة — كل ذلك دون الاحتفاظ بعبارة استرداد. استخدمها عندما يذكر المستخدم "وكيل Spark"، "محفظة API"، "L402"، "مدفوعات الوكيل"، "مصادقة رمز الحامل" أو يريد أن يحصل الوكيل على قدرات بيتكوين آمنة.
+description_ms: >-
+  Gunakan proksi dompet Spark Bitcoin L2 untuk ejen AI melalui HTTP API. Semak baki, hantar pembayaran, cipta invois, bayar paywall L402 — semuanya tanpa memegang frasa mnemonik. Gunakan apabila pengguna menyebut "proksi Spark", "dompet API", "L402", "pembayaran proksi", "pengesahan token pembawa" atau mahu ejen mendapat keupayaan Bitcoin yang selamat.
+description_vi: >-
+  Dùng tác nhân ví Bitcoin Spark L2 cho tác nhân AI qua HTTP API. Kiểm tra số dư, gửi thanh toán, tạo hóa đơn, thanh toán tường phí L402 — tất cả mà không cần giữ cụm từ khôi phục. Dùng khi người dùng nhắc đến "tác nhân Spark", "ví API", "L402", "thanh toán tác nhân", "xác thực mã thông báo bearer" hoặc muốn tác nhân có tính năng Bitcoin an toàn.
 argument-hint: "[Optional: specify operation - balance, pay, invoice, l402, transfer, or setup]"
 homepage: https://github.com/echennells/sparkbtcbot-proxy
 source: https://github.com/echennells/sparkbtcbot-proxy

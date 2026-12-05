@@ -2,6 +2,10 @@
 name: claw-roam
 description: |
   通过 Git 在多台计算机（本地 Mac 和远程 VPS）之间同步 OpenClaw 工作区。实现 OpenClaw 个性、记忆和技能的无缝迁移。当用户想要 (1) 在关机前将工作区更改推送到远程、(2) 在新计算机上拉取最新工作区、(3) 检查计算机之间的同步状态、(4) 将 OpenClaw 迁移到另一台计算机时使用。
+description_en: "Sync OpenClaw workspaces across multiple computers (local Mac and remote VPS) via Git. Enables seamless migration of OpenClaw personality, memory and skills. Use when users want to (1) push workspace changes to remote before shutdown, (2) pull the latest workspace on a new computer, (3) check sync status between computers, (4) migrate OpenClaw to another computer."
+description_ar: "مزامنة مساحة عمل OpenClaw بين عدة أجهزة كمبيوتر (Mac محلي وVPS بعيد) عبر Git. تحقيق ترحيل سلس لشخصية OpenClaw والذاكرة والمهارات. استخدمها عندما يريد المستخدم (1) دفع تغييرات مساحة العمل إلى البعيد قبل إيقاف التشغيل، (2) سحب أحدث مساحة عمل على جهاز كمبيوتر جديد، (3) فحص حالة المزامنة بين أجهزة الكمبيوتر، (4) ترحيل OpenClaw إلى جهاز كمبيوتر آخر."
+description_ms: "Segerakkan OpenClaw Ruang Kerja antara berbilang komputer (Mac tempatan dan VPS jauh) melalui Git. Dayakan penghijrahan lancar personaliti, Memori dan Kemahiran OpenClaw. Gunakan apabila pengguna ingin (1) menolak perubahan Ruang Kerja ke jauh sebelum mematikan, (2) menarik Ruang Kerja terkini pada komputer baharu, (3) memeriksa status penyegerakan antara komputer, (4) menghijrahkan OpenClaw ke komputer lain."
+description_vi: "Đồng bộ OpenClaw Không gian làm việc giữa nhiều máy tính (Mac cục bộ và VPS từ xa) qua Git. Cho phép di chuyển liền mạch OpenClaw cá tính, Bộ nhớ và Kỹ năng. Dùng khi người dùng muốn (1) đẩy thay đổi Không gian làm việc lên từ xa trước khi tắt máy, (2) kéo Không gian làm việc mới nhất trên máy tính mới, (3) kiểm tra trạng thái đồng bộ giữa các máy tính, (4) di chuyển OpenClaw sang máy tính khác."
 
 ---
 

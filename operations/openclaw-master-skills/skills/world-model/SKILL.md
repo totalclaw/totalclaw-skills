@@ -2,6 +2,10 @@
 name: world-model
 version: "2.1.0"
 description: "World Model - Environment understanding, causal reasoning, and prediction for AGI"
+description_zh: "世界模型——面向 AGI 的环境理解、因果推理与预测"
+description_ar: "نموذج عالمي - فهم البيئة والاستدلال السببي والتنبؤ من أجل AGI"
+description_ms: "Model Dunia - pemahaman persekitaran, penaakulan kausal dan ramalan untuk AGI"
+description_vi: "World Model - Hiểu môi trường, suy luận nhân quả và dự đoán cho AGI"
 metadata:
   openclaw:
     emoji: "🌍"

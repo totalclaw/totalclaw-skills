@@ -1,6 +1,10 @@
 ---
 name: agente-conhecimento
 description: use ela para essas tarefas
+description_zh: "用这个来完成这些任务"
+description_ar: "استخدمها لهذه المهام"
+description_ms: "gunakan ela untuk tugasan ini"
+description_vi: "dùng cái này cho những nhiệm vụ đó"
 ---
 
 # Skill: agente_aprimorador_deconhecimento

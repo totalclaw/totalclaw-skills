@@ -5,6 +5,10 @@ description: 使用 OpenOCR 从图像、文档和扫描的 PDF 中提取文本
   only 0.1B parameters, capable of running recognition on personal PCs. Supports
   text detection, recognition, universal VLM recognition, and document parsing 
   with layout analysis
+description_en: "Extract text from images, documents, and scanned PDFs using OpenOCR"
+description_ar: "استخرج النص من الصور والمستندات وملفات PDF الممسوحة ضوئيًا باستخدام OpenOCR"
+description_ms: "Ekstrak teks daripada imej, dokumen dan PDF yang diimbas menggunakan OpenOCR"
+description_vi: "Trích xuất văn bản từ hình ảnh, tài liệu và PDF quét bằng OpenOCR"
 author: openocr
 version: 0.1.4
 tags: [ocr, text-detection, text-recognition, document-parsing, vlm, unirec, 

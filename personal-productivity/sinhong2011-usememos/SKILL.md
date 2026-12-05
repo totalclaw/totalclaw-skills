@@ -5,6 +5,14 @@ description: |
   处理诸如“将其另存为备忘录”、“列出我最近的备忘录”等请求
   “更新备忘录#123”，或“删除备忘录#456”。
   使用 openclaw-memos-mcp 进行所有操作。
+description_en: >-
+  Create, read, update, and delete memos on a Memos instance (usememos/memos). Handles requests like "save this as a memo", "list my recent memos", "update memo #123", or "delete memo #456". Uses openclaw-memos-mcp for all operations.
+description_ar: >-
+  أنشئ واقرأ وحدّث واحذف المذكرات على نسخة Memos (usememos/memos). تعامل مع طلبات مثل "احفظ هذا كمذكرة"، "اعرض مذكراتي الأخيرة"، "حدّث المذكرة #123"، أو "احذف المذكرة #456". استخدم openclaw-memos-mcp لجميع العمليات.
+description_ms: >-
+  Cipta, baca, kemas kini dan padam memo pada instans Memos (usememos/memos). Kendalikan permintaan seperti "simpan ini sebagai memo", "senaraikan memo terkini saya", "kemas kini memo#123", atau "padam memo#456". Gunakan openclaw-memos-mcp untuk semua operasi.
+description_vi: >-
+  Tạo, đọc, cập nhật và xóa ghi chú trên phiên bản Memos (usememos/memos). Xử lý các yêu cầu như "lưu cái này thành ghi chú", "liệt kê ghi chú gần đây của tôi", "cập nhật ghi chú #123" hoặc "xóa ghi chú #456". Dùng openclaw-memos-mcp cho mọi thao tác.
 
 ---
 

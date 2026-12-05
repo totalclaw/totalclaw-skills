@@ -1,6 +1,10 @@
 ---
 name: drf
 description: Django REST Framework 脚手架最佳实践和陷阱。
+description_en: "Django REST Framework scaffolding best practices and pitfalls."
+description_ar: "Django REST Framework أفضل الممارسات والمزالق."
+description_ms: "Amalan terbaik dan perangkap perancah Django REST Framework."
+description_vi: "Thực hành tốt nhất và cạm bẫy khi dựng khung Django REST Framework."
 homepage: "https://github.com/pradeepcep/openclaw-drf"
 metadata: {"clawdbot":{"emoji":"🔥","requires":{"bins":["python3"]},"os":["linux","darwin","win32"]}}
 

@@ -1,6 +1,10 @@
 ---
 name: "runbook-generator"
 description: 运行手册生成器
+description_en: "Runbook Generator"
+description_ar: "مولد Runbook"
+description_ms: "Penjana manual operasi"
+description_vi: "Trình tạo sổ tay vận hành"
 
 ---
 

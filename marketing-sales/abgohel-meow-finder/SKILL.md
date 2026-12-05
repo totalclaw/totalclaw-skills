@@ -2,6 +2,10 @@
 name: meow-finder
 version: 1.0.0
 description: 用于发现 AI 工具的 CLI 工具。按类别、定价和用例搜索 40 多个精选工具。
+description_en: "CLI tool for discovering AI tools. Search over 40 curated tools by category, pricing, and use case."
+description_ar: "أداة CLI لاكتشاف أدوات الذكاء الاصطناعي. ابحث في أكثر من 40 أداة منسقة حسب الفئة والتسعير وحالة الاستخدام."
+description_ms: "Alat CLI untuk menemui alat AI. Cari lebih 40 alat pilihan mengikut kategori, harga dan kes penggunaan."
+description_vi: "Công cụ CLI để khám phá công cụ AI. Tìm kiếm hơn 40 công cụ chọn lọc theo danh mục, giá cả và trường hợp sử dụng."
 homepage: https://github.com/abgohel/meow-finder
 metadata: {"clawdbot":{"emoji":"😼","category":"productivity"}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: stripe-best-practices
 description: 构建 Stripe 支付集成的最佳实践
+description_en: "Best practices for building Stripe payments integration"
+description_ar: "أفضل الممارسات لبناء تكامل مدفوعات Stripe"
+description_ms: "Amalan terbaik untuk membina integrasi pembayaran Stripe"
+description_vi: "Thực tiễn tốt nhất để xây dựng tích hợp thanh toán Stripe"
 metadata:
   version: "245b3bbb"
   type: knowledge

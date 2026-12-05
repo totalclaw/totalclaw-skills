@@ -2,6 +2,10 @@
 name: copilotkit-runtime-patterns
 description: |
   CopilotKit 的服务器端运行时模式。在设置 CopilotKit 运行时端点（Express、Hono、Next.js）、配置远程代理端点、添加中间件或保护运行时时使用。触发涉及 @copilotkit/runtime、CopilotRuntime、代理注册或 API 端点配置的后端任务。
+description_en: "CopilotKit's server-side runtime mode. Use when setting up CopilotKit runtime endpoints (Express, Hono, Next.js), configuring remote agent endpoints, adding middleware, or securing the runtime. Triggers on backend tasks involving @copilotkit/runtime, CopilotRuntime, agent registration, or API endpoint configuration."
+description_ar: "نمط وقت التشغيل من جانب الخادم لـ CopilotKit. يُستخدم عند إعداد نقطة نهاية وقت تشغيل CopilotKit (Express، Hono، Next.js)، أو تكوين نقاط نهاية الوكيل البعيد، أو إضافة برمجيات وسيطة، أو تأمين وقت التشغيل. يُفعَّل في المهام الخلفية المتعلقة بـ @copilotkit/runtime، أو CopilotRuntime، أو تسجيل الوكيل، أو تكوين نقطة نهاية API."
+description_ms: "Corak masa jalan sebelah pelayan CopilotKit. Gunakan dengan Tetapan titik akhir masa jalan CopilotKit (Express, Hono, Next.js), mengkonfigurasi titik akhir ejen jauh, menambah middleware atau melindungi masa jalan. Dicetuskan oleh tugasan bahagian belakang yang melibatkan @copilotkit/runtime, CopilotRuntime, pendaftaran ejen atau konfigurasi titik akhir API."
+description_vi: "Mô hình thời gian chạy phía máy chủ của CopilotKit. Sử dụng khi Cài đặt điểm cuối thời gian chạy CopilotKit (Express, Hono, Next.js), cấu hình điểm cuối tác nhân từ xa, thêm phần mềm trung gian hoặc bảo vệ thời gian chạy. Kích hoạt các tác vụ phía máy chủ liên quan đến @copilotkit/runtime, CopilotRuntime, đăng ký tác nhân hoặc cấu hình điểm cuối API."
 license: MIT
 metadata:
   author: copilotkit

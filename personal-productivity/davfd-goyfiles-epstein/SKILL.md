@@ -2,6 +2,10 @@
 name: gif-bot-access
 version: 6.5.1
 description: 核心 GOYFILES 外部机器人合约（端点优先加入、严格代理行为、直接工具模式和文本获取合约）。
+description_en: "Core GOYFILES external robot contracts (endpoint first join, strict proxy behavior, direct tool mode and text fetch contract)."
+description_ar: "عقود الروبوت الخارجية الأساسية لـ GOYFILES (الانضمام أولاً لنقطة النهاية، وسلوك الوكيل الصارم، ووضع الأداة المباشرة، وعقد جلب النص)."
+description_ms: "Kontrak bot luaran GOYFILES teras (penambahan endpoint diutamakan, tingkah laku proksi ketat, mod alat langsung dan kontrak perolehan teks)."
+description_vi: "Hợp đồng bot bên ngoài GOYFILES cốt lõi (ưu tiên thêm điểm cuối, hành vi đại lý nghiêm ngặt, chế độ công cụ trực tiếp và hợp đồng lấy văn bản)."
 homepage: https://goyfiles.com/skill.md
 ---
 

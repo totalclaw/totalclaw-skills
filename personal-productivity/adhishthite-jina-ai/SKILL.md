@@ -1,6 +1,10 @@
 ---
 name: jina
 description: 通过 Jina AI API 进行网络阅读和搜索。从 URL (r.jina.ai)、网络搜索 (s.jina.ai) 或深度多步骤研究 (DeepSearch) 获取干净的降价。
+description_en: "Web reading and searching with Jina AI API. Get clean markdowns from URL (r.jina.ai), web search (s.jina.ai), or deep multi-step research (DeepSearch)."
+description_ar: "قراءة الويب والبحث باستخدام Jina AI API. احصل على تخفيضات نظيفة من URL (r.jina.ai)، أو بحث الويب (s.jina.ai)، أو البحث العميق متعدد الخطوات (DeepSearch)."
+description_ms: "Bacaan dan carian web melalui API Jina AI. Dapatkan markdown bersih daripada URL (r.jina.ai), carian web (s.jina.ai) atau penyelidikan berbilang langkah mendalam (DeepSearch)."
+description_vi: "Đọc và tìm kiếm web qua Jina AI API. Lấy markdown sạch từ URL (r.jina.ai), tìm kiếm web (s.jina.ai) hoặc nghiên cứu đa bước chuyên sâu (DeepSearch)."
 homepage: "https://github.com/adhishthite/jina-ai-skill"
 metadata:
   {

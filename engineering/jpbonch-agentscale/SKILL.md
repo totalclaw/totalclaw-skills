@@ -1,6 +1,10 @@
 ---
 name: agentscale
 description: 使用单个命令将 Web 应用程序和 API 部署到公共 URL。
+description_en: "Deploy the web application and API to the public URL using a single command."
+description_ar: "انشر تطبيق الويب وAPI للعامة URL باستخدام أمر واحد."
+description_ms: "Gunakan satu arahan untuk menggunakan aplikasi web dan API ke URL awam."
+description_vi: "Triển khai ứng dụng web và API lên URL công khai chỉ bằng một lệnh."
 required_tools: ["tar"]
 ---
 

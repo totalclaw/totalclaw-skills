@@ -1,6 +1,10 @@
 ---
 name: mt5-httpapi
 description: MetaTrader 5 通过 REST API 进行交易 — 获取市场数据、下达/修改/平仓订单、管理头寸、提取历史记录。当您需要通过 MT5 与外汇/加密货币/股票市场互动时使用。
+description_en: "MetaTrader 5 trades via REST API — get market data, place/modify/close orders, manage positions, extract history. Use when you need to interact with the Forex/Cryptocurrency/Stock markets via MT5."
+description_ar: "يتم التداول على MetaTrader 5 عبر REST API - احصل على بيانات السوق، ووضع/تعديل/إغلاق الأوامر، وإدارة المراكز، واستخراج التاريخ. استخدمه عندما تحتاج إلى التفاعل مع أسواق الفوركس/العملات المشفرة/الأسهم عبر MT5."
+description_ms: "MetaTrader 5 berdagang melalui REST API — dapatkan data pasaran, letak/ubah/tutup pesanan, urus kedudukan, ekstrak sejarah. Gunakan apabila anda perlu berinteraksi dengan pasaran forex/kripto/saham melalui MT5."
+description_vi: "MetaTrader 5 giao dịch qua REST API — lấy dữ liệu thị trường, đặt/sửa/đóng lệnh, quản lý vị thế, trích xuất lịch sử. Dùng khi bạn cần tương tác với thị trường ngoại hối/tiền mã hóa/cổ phiếu qua MT5."
 compatibility: Requires curl and a running mt5-httpapi instance. MT5_API_URL env var must be set.
 metadata:
   author: psyb0t

@@ -1,6 +1,10 @@
 ---
 name: android-automation
 description: 通过 ADB 控制 Android 设备，支持 UI 布局分析 (uiautomator) 和视觉反馈 (screencap)。当您需要与 Android 应用程序交互、执行 UI 自动化、截取屏幕截图或运行复杂的 ADB 命令序列时使用。
+description_en: "Control Android devices via ADB, supporting UI layout analysis (uiautomator) and visual feedback (screencap). Use when you need to interact with Android applications, perform UI automation, take screenshots, or run complex sequences of ADB commands."
+description_ar: "التحكم في أجهزة Android عبر ADB، ودعم تحليل تخطيط واجهة المستخدم (uiautomator) والتعليقات المرئية (screencap). استخدمه عندما تحتاج إلى التفاعل مع تطبيقات Android، أو تنفيذ أتمتة واجهة المستخدم، أو التقاط لقطات شاشة، أو تشغيل تسلسلات معقدة من أوامر ADB."
+description_ms: "Kawal peranti Android melalui ADB, menyokong analisis susun atur UI (uiautomator) dan maklum balas visual (screencap). Gunakan apabila anda perlu berinteraksi dengan aplikasi Android, melaksanakan automasi UI, mengambil tangkapan skrin atau menjalankan urutan arahan ADB yang kompleks."
+description_vi: "Điều khiển thiết bị Android qua ADB, hỗ trợ phân tích bố cục UI (uiautomator) và phản hồi trực quan (screencap). Sử dụng khi bạn cần tương tác với ứng dụng Android, thực hiện tự động hóa UI, chụp ảnh màn hình hoặc chạy chuỗi lệnh ADB phức tạp."
 
 ---
 

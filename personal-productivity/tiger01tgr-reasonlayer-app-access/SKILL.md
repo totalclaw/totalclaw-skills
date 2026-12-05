@@ -2,6 +2,10 @@
 name: reasonlayer-app-access
 version: 0.0.3
 description: 为您的 AI 代理授予 Gmail 访问权限。发送电子邮件、获取收件箱、阅读话题——所有这些都通过简单的 API 调用实现。
+description_en: "Grant your AI agent access to Gmail. Send emails, get your inbox, read threads - all with a simple API call."
+description_ar: "امنح وكيل الذكاء الاصطناعي الخاص بك حق الوصول إلى Gmail. أرسل رسائل البريد الإلكتروني، واحصل على البريد الوارد، واقرأ المواضيع - كل ذلك بمكالمة بسيطة على API."
+description_ms: "Berikan akses Gmail kepada ejen AI anda. Hantar e-mel, dapatkan peti masuk, baca topik — semuanya melalui panggilan API yang mudah."
+description_vi: "Cấp quyền truy cập Gmail cho AI agent của bạn. Gửi email, lấy hộp thư đến, đọc chủ đề — tất cả qua các lệnh gọi API đơn giản."
 homepage: https://reasonlayer.com
 metadata: {"reasonlayer":{"category":"app-access","api_base":"https://api.reasonlayer.com/app-access/v1"}}
 ---

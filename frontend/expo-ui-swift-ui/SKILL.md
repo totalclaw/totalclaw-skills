@@ -1,6 +1,10 @@
 ---
 name: Expo UI SwiftUI
 description: "`@expo/ui/swift-ui` 包允许您在应用程序中使用 SwiftUI 视图和修饰符。"
+description_en: "The `@expo/ui/swift-ui` package allows you to use SwiftUI views and modifiers in your applications."
+description_ar: "تتيح لك الحزمة `@expo/ui/swift-ui` استخدام طرق عرض ومعدِّلات SwiftUI في تطبيقاتك."
+description_ms: "Pakej `@expo/ui/swift-ui` membolehkan anda menggunakan paparan dan pengubah suai SwiftUI dalam aplikasi anda."
+description_vi: "Gói `@expo/ui/swift-ui` cho phép bạn sử dụng chế độ xem và bổ ngữ SwiftUI trong ứng dụng."
 
 ---
 

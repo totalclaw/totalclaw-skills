@@ -1,6 +1,10 @@
 ---
 name: Twitter Command Center (Search + Monitor)
 description: 实时搜索 X (Twitter)、监控趋势、提取帖子并分析社交媒体数据 - 非常适合社交聆听和情报收集。默认情况下安全的只读操作。
+description_en: "Search X (Twitter), monitor trends, extract posts and analyze social media data in real time - perfect for social listening and intelligence gathering. Safe read-only operation by default."
+description_ar: "يمكنك البحث في X (Twitter)، ومراقبة الاتجاهات، واستخراج المنشورات، وتحليل بيانات الوسائط الاجتماعية في الوقت الفعلي - مما يجعلها مثالية للاستماع الاجتماعي وجمع المعلومات الاستخبارية. عملية آمنة للقراءة فقط بشكل افتراضي."
+description_ms: "Cari X (Twitter) secara masa nyata, pantau trend, ekstrak siaran dan analisis data media sosial - sesuai untuk pendengaran sosial dan pengumpulan risikan. Operasi baca sahaja yang selamat secara lalai."
+description_vi: "Tìm kiếm X (Twitter) trong thời gian thực, giám sát xu hướng, trích xuất bài đăng và phân tích dữ liệu mạng xã hội - lý tưởng cho lắng nghe mạng xã hội và thu thập thông tin. Mặc định là thao tác chỉ đọc an toàn."
 homepage: https://openclaw.ai
 metadata: {"openclaw":{"emoji":"🐦","requires":{"bins":["curl","python3"],"env":["AISA_API_KEY"]},"primaryEnv":"AISA_API_KEY"}}
 ---

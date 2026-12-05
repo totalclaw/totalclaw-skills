@@ -1,6 +1,10 @@
 ---
 name: actionbook
 description: 当用户需要与任何网站交互时激活 - 浏览器自动化、网页抓取、屏幕截图、表单填写、UI 测试、监控或构建 AI 代理。提供预先验证的页面操作以及分步说明和经过测试的选择器。
+description_en: "Activate when user needs to interact with any website - browser automation, web scraping, screenshots, form filling, UI testing, monitoring or building AI agents. Provides pre-validated page actions with step-by-step instructions and tested selectors."
+description_ar: "يتم التنشيط عندما يحتاج المستخدم إلى التفاعل مع أي موقع ويب - أتمتة المتصفح، أو استخراج الويب، أو لقطات الشاشة، أو ملء النماذج، أو اختبار واجهة المستخدم، أو المراقبة أو بناء وكلاء الذكاء الاصطناعي. يوفر إجراءات الصفحة التي تم التحقق من صحتها مسبقًا مع تعليمات خطوة بخطوة ومحددات تم اختبارها."
+description_ms: "Aktifkan apabila pengguna perlu berinteraksi dengan mana-mana laman web - automasi pelayar, pengikisan web, tangkapan skrin, pengisian borang, ujian UI, pemantauan atau membina ejen AI. Menyediakan tindakan halaman yang telah disahkan terlebih dahulu serta arahan langkah demi langkah dan pemilih yang telah diuji."
+description_vi: "Kích hoạt khi người dùng cần tương tác với bất kỳ trang web nào - tự động hóa trình duyệt, thu thập dữ liệu web, chụp màn hình, điền biểu mẫu, kiểm thử UI, giám sát hoặc xây dựng tác nhân AI. Cung cấp thao tác trang đã được xác thực trước cùng hướng dẫn từng bước và bộ chọn đã được kiểm thử."
 
 ---
 

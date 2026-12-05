@@ -1,6 +1,10 @@
 ---
 name: age-transformation
 description: "使用each::sense AI 变换不同年龄段的面孔。为娱乐、取证和视觉效果创建年龄进展、抗衰老效果、婴儿到成人预测和衰老模拟。"
+description_en: "Use each::sense AI to transform faces of different age groups. Create age progression, anti-aging effects, infant to adult predictions and aging simulations for entertainment, forensics and visual effects."
+description_ar: "استخدم كل ::sense AI لتحويل وجوه الفئات العمرية المختلفة. قم بإنشاء تقدم عمري وتأثيرات مضادة للشيخوخة وتنبؤات من الرضع إلى البالغين ومحاكاة الشيخوخة للترفيه والطب الشرعي والمؤثرات البصرية."
+description_ms: "Gunakan each::sense AI untuk mengubah wajah pelbagai peringkat umur. Cipta kesan perkembangan umur, anti-penuaan, ramalan bayi-ke-dewasa dan simulasi penuaan untuk hiburan, forensik dan kesan visual."
+description_vi: "Sử dụng each::sense AI để biến đổi khuôn mặt ở các độ tuổi khác nhau. Tạo hiệu ứng lão hóa, chống lão hóa, dự đoán từ em bé đến người lớn và mô phỏng lão hóa cho giải trí, pháp y và hiệu ứng hình ảnh."
 metadata:
   author: eachlabs
   version: "1.0"

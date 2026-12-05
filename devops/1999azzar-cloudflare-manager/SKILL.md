@@ -1,6 +1,10 @@
 ---
 name: cloudflare-manager
 description: 管理 Cloudflare DNS 记录、隧道 (cloudflared) 和零信任策略。用于指向域、通过隧道公开本地服务以及更新入口规则。
+description_en: "Manage Cloudflare DNS records, tunnels (cloudflared), and zero trust policies. Used to point to domains, expose local services through tunnels, and update ingress rules."
+description_ar: "إدارة سجلات Cloudflare DNS والأنفاق (cloudflared) وسياسات الثقة المعدومة. يُستخدم للإشارة إلى المجالات وكشف الخدمات المحلية من خلال الأنفاق وتحديث قواعد الدخول."
+description_ms: "Urus rekod DNS Cloudflare, terowong (cloudflared) dan dasar Zero Trust. Digunakan untuk menghalakan domain, mendedahkan perkhidmatan setempat melalui terowong dan mengemas kini peraturan masuk."
+description_vi: "Quản lý bản ghi DNS Cloudflare, đường hầm (cloudflared) và chính sách Zero Trust. Dùng để trỏ tên miền, công khai dịch vụ cục bộ qua đường hầm và cập nhật quy tắc ingress."
 metadata: {"openclaw":{"requires":{"bins":["python3","cloudflared"],"env":["CLOUDFLARE_API_TOKEN","CLOUDFLARE_ZONE_ID"]},"install":[{"id":"cf-setup","kind":"exec","command":"bash scripts/install.sh"}]}}
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: expo-cicd-workflows
 description: 帮助理解和编写 Expo 项目的 EAS 工作流程 YAML 文件。当用户询问 Expo 或 EAS 上下文中的 CI/CD 或工作流程、提及 .eas/workflows/ 或需要 EAS 构建管道或部署自动化方面的帮助时，请使用此技能。
+description_en: "Help understand and write the EAS Workflow process YAML files for Expo projects. Use this when users ask about CI/CD or Workflow processes in the context of Expo or EAS, refer to .eas/workflows/, or need help with EAS build pipelines or deployment automation."
+description_ar: "ساعد في فهم وكتابة ملفات عملية EAS سير العمل YAML لمشاريع Expo. استخدم هذا عندما يسأل المستخدمون عن عمليات CI/CD أو سير العمل في سياق Expo أو EAS، أو راجع .eas/workflows/، أو يحتاجون إلى مساعدة في إنشاء خطوط أنابيب EAS أو أتمتة النشر."
+description_ms: "Bantu memahami dan menulis fail YAML aliran kerja EAS untuk projek Expo. Gunakan kemahiran ini apabila pengguna bertanya tentang CI/CD atau aliran kerja dalam konteks Expo atau EAS, menyebut .eas/workflows/ atau memerlukan bantuan dengan saluran paip binaan EAS atau automasi penggunaan."
+description_vi: "Giúp hiểu và viết tệp YAML quy trình EAS Quy trình của dự án Expo. Dùng Kỹ năng này khi người dùng hỏi về CI/CD hoặc Quy trình trình trong ngữ cảnh Expo hoặc EAS, nhắc đến .eas/workflows/ hoặc cần trợ giúp về pipeline build EAS hay tự động hóa triển khai."
 allowed-tools: "Read,Write,Bash(node:*)"
 version: 1.0.0
 license: MIT License

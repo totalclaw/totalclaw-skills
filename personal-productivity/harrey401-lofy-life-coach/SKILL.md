@@ -1,6 +1,10 @@
 ---
 name: lofy-life-coach
 description: Lofy AI 助手的个人问责系统——早间简报、晚间回顾、每周报告、目标跟踪、连续计数习惯监控以及自适应推动逻辑。在管理日常生活、生活目标、习惯趋势或提供预定的简报和评论时使用。
+description_en: "Lofy AI assistant’s personal accountability system – morning briefings, evening reviews, weekly reports, goal tracking, continuous counting habit monitoring, and adaptive push logic. Use when managing daily life, life goals, habit trends or providing scheduled briefings and commentary."
+description_ar: "نظام المساءلة الشخصية لمساعد Lofy AI - الإحاطات الصباحية والمراجعات المسائية والتقارير الأسبوعية وتتبع الأهداف ومراقبة عادات العد المستمر ومنطق الدفع التكيفي. يُستخدم عند إدارة الحياة اليومية أو أهداف الحياة أو اتجاهات العادات أو تقديم ملخصات وتعليقات مجدولة."
+description_ms: "Sistem akauntabiliti peribadi pembantu Lofy AI - taklimat pagi, semakan malam, laporan mingguan, penjejakan matlamat, pemantauan tabiat kiraan berturut-turut dan logik dorongan adaptif. Gunakan semasa mengurus kehidupan harian, matlamat hidup, trend tabiat atau menyediakan taklimat dan ulasan berjadual."
+description_vi: "Hệ thống trách nhiệm cá nhân của trợ lý Lofy AI — bản tin buổi sáng, đánh giá buổi tối, báo cáo hàng tuần, theo dõi mục tiêu, giám sát thói quen chuỗi liên tiếp và logic thúc đẩy thích ứng. Sử dụng khi quản lý cuộc sống hàng ngày, mục tiêu cuộc sống, xu hướng thói quen hoặc cung cấp bản tin và đánh giá theo lịch trình."
 
 ---
 

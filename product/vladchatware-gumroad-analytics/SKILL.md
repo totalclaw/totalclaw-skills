@@ -1,6 +1,10 @@
 ---
 name: gumroad-analytics
 description: 安全地提取每日 Gumroad 产品/销售分析（默认情况下没有原始 PII 持久性）。
+description_en: "Securely extract daily Gumroad product/sales analytics (no raw PII persistence by default)."
+description_ar: "قم باستخراج تحليلات منتجات/مبيعات Gumroad اليومية بشكل آمن (لا يوجد ثبات أولي PII بشكل افتراضي)."
+description_ms: "Ekstrak analisis produk/jualan Gumroad harian secara selamat (tanpa persistensi PII mentah secara lalai)."
+description_vi: "Trích xuất an toàn phân tích sản phẩm/bán hàng Gumroad hằng ngày (mặc định không lưu trữ PII thô)."
 metadata:
   openclaw:
     homepage: https://clawhub.ai/vladchatware/gumroad-analytics

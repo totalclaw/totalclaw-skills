@@ -2,6 +2,10 @@
 name: truthcheck
 description: |
   使用 TruthCheck CLI 验证声明、事实检查内容、检查 URL 可信度并追踪声明的来源。在以下情况下使用：(1) 用户要求事实检查或验证声明，(2) 用户想要检查 URL/来源是否可信，(3) 用户想要追踪声明的来源，(4) 用户询问错误信息或内容验证。需要：pip install tr​​​​uecheck
+description_en: "Verify claims, fact-check content, check URL credibility, and trace claim origins with the TruthCheck CLI. Use when: (1) the user asks to fact-check or verify a claim, (2) the user wants to check whether a URL/source is trustworthy, (3) the user wants to trace the origin of a claim, (4) the user asks about misinformation or content verification. Requires: pip install truecheck"
+description_ar: "استخدم TruthCheck CLI للتحقق من الادعاءات وتدقيق الحقائق وفحص موثوقية URL وتتبع مصدر الادعاءات. استخدمه عندما: (1) يطلب المستخدم تدقيق الحقائق أو التحقق من ادعاء، (2) يريد المستخدم فحص ما إذا كان URL/المصدر موثوقًا، (3) يريد المستخدم تتبع مصدر ادعاء، (4) يسأل المستخدم عن المعلومات المضللة أو التحقق من المحتوى. يتطلب: pip install truthcheck"
+description_ms: "Sahkan dakwaan, semak fakta kandungan, semak kebolehpercayaan URL dan jejak sumber dakwaan menggunakan TruthCheck CLI. Gunakan apabila: (1) pengguna meminta semakan fakta atau pengesahan dakwaan, (2) pengguna ingin menyemak sama ada URL/sumber boleh dipercayai, (3) pengguna ingin menjejak sumber dakwaan, (4) pengguna bertanya tentang maklumat salah atau pengesahan kandungan. Memerlukan: pip install truecheck"
+description_vi: "Xác minh tuyên bố, kiểm tra thông tin, kiểm tra độ tin cậy của URL và truy vết nguồn gốc tuyên bố bằng TruthCheck CLI. Dùng khi: (1) người dùng yêu cầu kiểm tra thông tin hoặc xác minh tuyên bố, (2) người dùng muốn kiểm tra xem URL/nguồn có đáng tin cậy không, (3) người dùng muốn truy vết nguồn gốc tuyên bố, (4) người dùng hỏi về thông tin sai lệch hoặc xác minh nội dung. Yêu cầu: pip install tr​​​​uecheck"
 metadata: { "openclaw": { "emoji": "🔍", "requires": { "bins": ["truthcheck"] } } }
 ---
 

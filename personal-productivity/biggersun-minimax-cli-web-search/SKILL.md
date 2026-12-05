@@ -2,6 +2,10 @@
 name: minimax-cli-web-search
 description: |
   使用本地 CLI 包装器 (mcporter) 通过 MiniMax MCP 进行 Web 搜索，并具有环境预检、API 密钥/配置检查和标准化结果格式。当任务需要实时网络查找、源链接、快速研究或时间敏感的事实时使用。当 MiniMax MCP 可用时，优先使用此技能而不是内置 Web 搜索工具。
+description_en: "Web search via MiniMax MCP using a local CLI wrapper (mcporter), with environment preflight, API key/config checks, and standardized result formatting. Use when a task needs real-time web lookups, source links, quick research, or time-sensitive facts. Prefer this skill over built-in web search tools when MiniMax MCP is available."
+description_ar: "ابحث على الويب عبر MiniMax MCP باستخدام غلاف CLI المحلي (mcporter) مع فحص مسبق للبيئة والتحقق من مفتاح/إعداد API وتنسيق موحد للنتائج. استخدمه عندما تحتاج المهمة إلى بحث ويب فوري أو روابط مصادر أو بحث سريع أو حقائق حساسة للوقت. عندما يكون MiniMax MCP متاحًا، فضّل هذه المهارة على أداة البحث على الويب المدمجة."
+description_ms: "Gunakan pembalut CLI tempatan (mcporter) untuk carian Web melalui MiniMax MCP, dengan pra-semakan persekitaran, semakan kunci/konfigurasi API dan format hasil piawai. Digunakan apabila tugasan memerlukan carian internet masa nyata, pautan sumber, penyelidikan pantas atau fakta sensitif masa. Apabila MiniMax MCP tersedia, utamakan Kemahiran ini daripada alat carian Web terbina dalam."
+description_vi: "Sử dụng trình bao bọc CLI cục bộ (mcporter) để tìm kiếm web qua MiniMax MCP, với kiểm tra trước môi trường, kiểm tra khóa/cấu hình API và định dạng kết quả chuẩn hóa. Dùng khi tác vụ cần tra cứu web thời gian thực, liên kết nguồn, nghiên cứu nhanh hoặc dữ kiện nhạy cảm về thời gian. Khi MiniMax MCP khả dụng, ưu tiên Kỹ năng này thay vì công cụ tìm kiếm web tích hợp."
 
 ---
 

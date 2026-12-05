@@ -1,6 +1,10 @@
 ---
 name: deck-builder
 description: 用于套牌构建任务的 AI 代理
+description_en: "AI agent for deck building tasks"
+description_ar: "وكيل الذكاء الاصطناعي لمهام بناء سطح السفينة"
+description_ms: "Ejen AI untuk tugas pembinaan dek"
+description_vi: "Tác nhân AI cho nhiệm vụ xây dựng bộ bài"
 
 ---
 

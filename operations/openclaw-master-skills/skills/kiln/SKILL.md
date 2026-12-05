@@ -1,6 +1,10 @@
 ---
 name: kiln
 description: Control 3D printers with AI agents — 430 MCP tools, 114 CLI commands, text/sketch-to-3D generation, model marketplace search, multi-printer fleet support, safety enforcement, and outsourced manufacturing
+description_zh: "用 AI 智能体控制 3D 打印机——430 个 MCP 工具、114 个 CLI 命令、文本/草图转 3D 生成、模型市场搜索、多打印机集群支持、安全强制执行以及外包制造"
+description_ar: "التحكم في طابعات ثلاثية الأبعاد باستخدام وكلاء الذكاء الاصطناعي — 430 أداة MCP، و114 أمر CLI، وتوليد ثلاثي الأبعاد من النص أو الرسم التخطيطي، والبحث في سوق النماذج، ودعم أسطول من طابعات متعددة، وتطبيق معايير السلامة، والتصنيع الخارجي"
+description_ms: "Kawal pencetak 3D dengan ejen AI — 430 alat MCP, 114 arahan CLI, penjanaan teks/lakaran ke 3D, carian pasar model, sokongan armada berbilang pencetak, penguatkuasaan keselamatan dan pembuatan luar."
+description_vi: "Điều khiển máy in 3D bằng AI agent — 430 công cụ MCP, 114 lệnh CLI, tạo 3D từ văn bản/phác thảo, tìm kiếm chợ mô hình, hỗ trợ đội máy in đa thiết bị, thực thi an toàn và sản xuất thuê ngoài"
 homepage: https://kiln3d.com
 user-invocable: true
 metadata: {"openclaw":{"emoji":"🏭","os":["darwin","linux"],"requires":{"env":["KILN_PRINTER_HOST","KILN_PRINTER_API_KEY"],"bins":["kiln"],"anyBins":["prusaslicer","orcaslicer"]},"primaryEnv":"KILN_PRINTER_HOST","install":[{"kind":"uv","pkg":"kiln3d","git":"https://github.com/codeofaxel/Kiln.git","subdirectory":"kiln"}],"optional":{"env":["KILN_PRINTER_TYPE","KILN_PRINTER_MODEL","KILN_AUTONOMY_LEVEL","KILN_HEATER_TIMEOUT","KILN_CRAFTCLOUD_API_KEY","KILN_SCULPTEO_API_KEY","KILN_MESHY_API_KEY","KILN_TRIPO3D_API_KEY","KILN_STABILITY_API_KEY","KILN_GEMINI_API_KEY"]}}}

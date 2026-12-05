@@ -1,6 +1,10 @@
 ---
 name: ai-video-gen
 description: 端到端 AI 视频生成 - 使用图像生成、视频合成、画外音和编辑功能根据文本提示创建视频。支持 OpenAI DALL-E、复制模型、LumaAI、Runway 和 FFmpeg 编辑。
+description_en: "End-to-end AI video generation - Create videos based on text prompts using image generation, video synthesis, voiceover, and editing capabilities. Supports OpenAI DALL-E, copy model, LumaAI, Runway and FFmpeg editing."
+description_ar: "إنشاء فيديو AI شامل - قم بإنشاء مقاطع فيديو بناءً على المطالبات النصية باستخدام إمكانيات إنشاء الصور وتوليف الفيديو والتعليق الصوتي والتحرير. يدعم OpenAI DALL-E ونموذج النسخ وتحرير LumaAI وRunway وFFmpeg."
+description_ms: "Penjanaan video AI hujung ke hujung - Cipta video berdasarkan gesaan teks menggunakan penjanaan imej, sintesis video, suara latar dan ciri penyuntingan. Menyokong OpenAI DALL-E, model replikasi, LumaAI, Runway dan penyuntingan FFmpeg."
+description_vi: "Tạo video AI đầu cuối - Sử dụng tính năng tạo hình ảnh, tổng hợp video, lồng tiếng và chỉnh sửa để tạo video theo lời nhắc văn bản. Hỗ trợ OpenAI DALL-E, mô hình sao chép, LumaAI, Runway và chỉnh sửa FFmpeg."
 
 ---
 

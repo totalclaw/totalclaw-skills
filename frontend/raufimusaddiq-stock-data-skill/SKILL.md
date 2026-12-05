@@ -1,6 +1,10 @@
 ---
 name: stock_data
 description: 从 Simplywall.st 获取全面的股票数据。当用户询问任何全球股票的股价、估值、财务、股息或投资分析时使用。
+description_en: "Get comprehensive stock data from Simplywall.st. Used when a user asks for share price, valuation, financial, dividend or investment analysis of any global stock."
+description_ar: "احصل على بيانات المخزون الشاملة من Simplywall.st. يتم استخدامه عندما يطلب المستخدم سعر السهم أو تقييمه أو التحليل المالي أو توزيعات الأرباح أو الاستثمار لأي سهم عالمي."
+description_ms: "Dapatkan data saham menyeluruh daripada Simplywall.st. Gunakan apabila pengguna bertanya tentang harga saham, penilaian, kewangan, dividen atau analisis pelaburan mana-mana saham global."
+description_vi: "Lấy dữ liệu cổ phiếu toàn diện từ Simplywall.st. Dùng khi người dùng hỏi về giá cổ phiếu, định giá, tài chính, cổ tức hoặc phân tích đầu tư của bất kỳ cổ phiếu toàn cầu nào."
 metadata:
   openclaw:
     emoji: "📈"

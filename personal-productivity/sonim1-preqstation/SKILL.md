@@ -2,6 +2,10 @@
 name: preqstation
 description: |
   通过 PTY 安全执行（workdir + 后台 + 监控）将 PREQSTATION 编码任务委托给 Claude Code、Codex CLI 或 Gemini CLI。在映射工作区中构建、重构或检查代码时使用。不适用于单行编辑或只读检查。
+description_en: "Delegate PREQSTATION coding tasks to Claude Code, Codex CLI, or Gemini CLI via PTY secure execution (workdir + background + monitoring). Use when building, refactoring, or inspecting code in a mapped workspace. Not for one-line edits or read-only checks."
+description_ar: "تفويض مهام البرمجة في PREQSTATION إلى Claude Code أو Codex CLI أو Gemini CLI عبر تنفيذ آمن بـ PTY (workdir + خلفية + مراقبة). يُستخدم عند بناء أو إعادة هيكلة أو فحص الكود في مساحة عمل معيّنة. لا ينطبق على التعديلات أحادية السطر أو الفحوصات للقراءة فقط."
+description_ms: "Serahkan tugasan pengekodan PREQSTATION kepada Claude Code, Codex CLI atau Gemini CLI melalui pelaksanaan PTY selamat (workdir + latar belakang + pemantauan). Gunakan semasa membina, menyusun semula atau memeriksa kod dalam Ruang Kerja pemetaan. Tidak sesuai untuk suntingan satu baris atau pemeriksaan baca sahaja."
+description_vi: "Giao tác vụ lập trình PREQSTATION cho Claude Code, Codex CLI hoặc Gemini CLI qua thực thi PTY an toàn (workdir + nền + giám sát). Dùng khi xây dựng, tái cấu trúc hoặc kiểm tra mã trong Không gian làm việc đã ánh xạ. Không áp dụng cho chỉnh sửa một dòng hoặc kiểm tra chỉ đọc."
 metadata: {"openclaw":{"requires":{"anyBins":["claude","codex","gemini"]}}}
 ---
 

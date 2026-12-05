@@ -1,6 +1,13 @@
 ---
 name: "senior-backend"
 description: Designs and implements backend systems including REST APIs, microservices, database architectures, authentication flows, and security hardening. Use when the user asks to "design REST APIs", "optimize database queries", "implement authentication", "build microservices", "review backend code", "set up GraphQL", "handle database migrations", or "load test APIs". Covers Node.js/Express/Fastify development, PostgreSQL optimization, API security, and backend architecture patterns.
+description_zh: "设计并实现后端系统，包括 REST API、微服务、数据库架构、认证流程和安全加固。当用户要求“设计 REST API”“优化数据库查询”“实现认证”“构建微服务”“审查后端代码”“搭建 GraphQL”“处理数据库迁移”或“对 API 进行负载测试”时使用。涵盖 Node.js/Express/Fastify 开发、PostgreSQL 优化、API 安全和后端架构模式。"
+description_ar: >-
+  يصمم وينفذ أنظمة خلفية تشمل واجهات REST APIs، والخدمات المصغرة، ومعماريات قواعد البيانات، وتدفقات المصادقة، وتقوية الأمان. استخدمه عندما يطلب المستخدم "تصميم واجهات REST APIs"، أو "تحسين استعلامات قواعد البيانات"، أو "تنفيذ المصادقة"، أو "بناء خدمات مصغرة"، أو "مراجعة كود الخلفية"، أو "إعداد GraphQL"، أو "التعامل مع ترحيلات قواعد البيانات"، أو "اختبار تحميل واجهات API". يغطي تطوير Node.js/Express/Fastify، وتحسين PostgreSQL، وأمان واجهات API، وأنماط معمارية الخلفية.
+description_ms: >-
+  Mereka bentuk dan melaksanakan sistem backend termasuk REST API, mikroservis, seni bina pangkalan data, aliran pengesahan, dan pengukuhan keselamatan. Gunakan apabila pengguna meminta untuk "reka REST API", "optimumkan pertanyaan pangkalan data", "laksanakan pengesahan", "bina mikroservis", "semak kod backend", "sediakan GraphQL", "kendalikan migrasi pangkalan data", atau "uji beban API". Merangkumi pembangunan Node.js/Express/Fastify, pengoptimuman PostgreSQL, keselamatan API, dan corak seni bina backend.
+description_vi: >-
+  Thiết kế và triển khai hệ thống backend bao gồm REST API, microservices, kiến trúc cơ sở dữ liệu, luồng xác thực và tăng cường bảo mật. Dùng khi người dùng yêu cầu "thiết kế REST API", "tối ưu truy vấn cơ sở dữ liệu", "triển khai xác thực", "xây dựng microservices", "đánh giá mã backend", "thiết lập GraphQL", "xử lý migration cơ sở dữ liệu" hoặc "kiểm thử tải API". Bao gồm phát triển Node.js/Express/Fastify, tối ưu PostgreSQL, bảo mật API và các mẫu kiến trúc backend.
 ---
 
 # Senior Backend Engineer

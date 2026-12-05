@@ -1,6 +1,10 @@
 ---
 name: apple-reminders
 description: 通过reminctl CLI 管理Apple 提醒（列出、添加、编辑、完成、删除）。支持列表、日期过滤器和 JSON/plain 输出。
+description_en: "Manage Apple reminders (list, add, edit, complete, delete) through reminctl CLI. Supports lists, date filters and JSON/plain output."
+description_ar: "إدارة تذكيرات Apple (إدراج، إضافة، تعديل، إكمال، حذف) من خلال reminctl CLI. يدعم القوائم ومرشحات التاريخ وإخراج JSON/العادي."
+description_ms: "Urus Peringatan Apple (senarai, tambah, edit, selesai, padam) melalui reminctl CLI. Menyokong senarai, penapis tarikh dan output JSON/plain."
+description_vi: "Quản lý Apple Reminders (liệt kê, thêm, sửa, hoàn thành, xóa) thông qua reminctl CLI. Hỗ trợ danh sách, bộ lọc ngày và đầu ra JSON/plain."
 homepage: https://github.com/steipete/remindctl
 metadata:
   {

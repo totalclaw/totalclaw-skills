@@ -2,6 +2,10 @@
 name: sec-watcher
 description: |
   实时监控 AI/科技公司向 SEC EDGAR 提交的文件。 Use this skill when the user asks about SEC filings, EDGAR data, company disclosures, 8-K events, 10-K annual reports, 10-Q quarterly reports, insider transactions, or wants alerts on new regulatory filings.默认覆盖 50 多家人工智能和科技公司，并提供可定制的观察列表。
+description_en: "Real-time monitoring of AI/tech company filings with SEC EDGAR. Use this skill when the user asks about SEC filings, EDGAR data, company disclosures, 8-K events, 10-K annual reports, 10-Q quarterly reports, insider transactions, or wants alerts on new regulatory filings. Covers 50+ AI and tech companies by default, with customizable watchlists."
+description_ar: "مراقبة إيداعات شركات الذكاء الاصطناعي/التقنية لدى SEC EDGAR في الوقت الفعلي. استخدم هذه المهارة عندما يسأل المستخدم عن إيداعات SEC أو بيانات EDGAR أو إفصاحات الشركات أو أحداث 8-K أو التقارير السنوية 10-K أو التقارير الربعية 10-Q أو معاملات المطلعين، أو يريد تنبيهات بشأن إيداعات تنظيمية جديدة. تغطي افتراضيًا أكثر من 50 شركة ذكاء اصطناعي وتقنية، مع قوائم مراقبة قابلة للتخصيص."
+description_ms: "Pantau fail yang diserahkan oleh syarikat AI/teknologi kepada SEC EDGAR secara masa nyata. Use this skill when the user asks about SEC filings, EDGAR data, company disclosures, 8-K events, 10-K annual reports, 10-Q quarterly reports, insider transactions, or wants alerts on new regulatory filings. Secara lalai meliputi lebih 50 syarikat AI dan teknologi, serta menyediakan senarai pantau yang boleh disesuaikan."
+description_vi: "Giám sát thời gian thực các hồ sơ mà công ty AI/công nghệ nộp lên SEC EDGAR. Use this skill when the user asks about SEC filings, EDGAR data, company disclosures, 8-K events, 10-K annual reports, 10-Q quarterly reports, insider transactions, or wants alerts on new regulatory filings. Mặc định bao gồm hơn 50 công ty AI và công nghệ, đồng thời cung cấp danh sách theo dõi có thể tùy chỉnh."
 metadata: {"openclaw":{"emoji":"📊","homepage":"https://signal-report.com","os":["darwin","linux","win32"],"requires":{"bins":["python3"]}}}
 ---
 

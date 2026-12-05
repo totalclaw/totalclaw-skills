@@ -2,6 +2,10 @@
 name: ecocompute
 displayName: "EcoCompute — LLM Energy Efficiency Advisor"
 description: "EcoLobster 能源顾问：节省 30-701% 浪费的 GPU 能源。 RTX 5090 五精度基准测试（FP16/FP8/NF4/INT8 混合/INT8 纯）、113 多个测量、美元成本和二氧化碳估算、自动能量陷阱检测。"
+description_en: "EcoLobster Energy Advisor: Save 30-701% of wasted GPU energy. RTX 5090 five-precision benchmarks (FP16/FP8/NF4/INT8 hybrid/INT8 pure), 113+ measurements, USD cost and CO2 estimates, automatic energy trap detection."
+description_ar: "EcoLobster Energy Advisor: وفر ما بين 30 إلى 701% من طاقة وحدة معالجة الرسومات المهدرة. معايير RTX 5090 ذات خمس دقة (FP16/FP8/NF4/INT8 hybrid/INT8 pure)، وأكثر من 113 قياسًا، وتقديرات التكلفة بالدولار الأمريكي وثاني أكسيد الكربون، والكشف التلقائي عن مصيدة الطاقة."
+description_ms: "Perunding tenaga EcoLobster: jimat 30-701% tenaga GPU yang terbuang. Penanda aras lima ketepatan RTX 5090 (FP16/FP8/NF4/INT8 campuran/INT8 tulen), lebih 113 ukuran, anggaran kos dolar dan CO2, pengesanan perangkap tenaga automatik."
+description_vi: "Cố vấn năng lượng EcoLobster: tiết kiệm 30-701% năng lượng GPU lãng phí. Đo chuẩn năm độ chính xác RTX 5090 (FP16/FP8/NF4/INT8 hỗn hợp/INT8 thuần), hơn 113 phép đo, ước tính chi phí USD và CO2, tự động phát hiện bẫy năng lượng."
 version: 2.5.0
 tags:
   - ai-ml

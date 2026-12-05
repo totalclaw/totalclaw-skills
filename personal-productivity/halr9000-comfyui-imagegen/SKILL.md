@@ -1,6 +1,10 @@
 ---
 name: comfyui-imagegen
 description: "使用 Flux2 工作流程通过 ComfyUI API (localhost:8188) 生成图像。支持结构化 JSON 提示直接作为肯定提示参数、种子/步骤自定义发送。通过子代理的异步观察程序可实现低延迟、令牌高效的轮询（每 5 秒）。"
+description_en: "Use the Flux2 Workflow process to generate images via ComfyUI API (localhost:8188). Supports structured JSON prompts to be sent directly as positive prompt parameters, seed/step customization. Asynchronous observers via subagents enable low-latency, token-efficient polling (every 5 seconds)."
+description_ar: "استخدم عملية Flux2 سير العمل لإنشاء الصور عبر ComfyUI API (المضيف المحلي: 8188). يدعم إرسال المطالبات المنظمة JSON مباشرة كمعلمات مطالبة إيجابية، وتخصيص البذور/الخطوات. يعمل المراقبون غير المتزامنين عبر الوكلاء الفرعيين على تمكين الاستقصاء ذي زمن الاستجابة المنخفض والرمز المميز (كل 5 ثوانٍ)."
+description_ms: "Jana imej menggunakan aliran kerja Flux2 Aliran Kerja melalui ComfyUI API (localhost:8188). Menyokong JSON prompt berstruktur terus sebagai parameter prompt positif, penghantaran tersuai benih/langkah. Pemerhati tak segerak melalui sub-ejen membolehkan pengundian kependaman rendah dan cekap token (setiap 5 saat)."
+description_vi: "Tạo hình ảnh bằng quy trình Flux2 Quy trình qua ComfyUI API (localhost:8188). Hỗ trợ gửi trực tiếp prompt JSON có cấu trúc làm tham số prompt khẳng định, tùy chỉnh seed/steps. Trình quan sát bất đồng bộ qua subagent cho phép thăm dò độ trễ thấp, tiết kiệm token (mỗi 5 giây)."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: cybersec-helper
 description: 帮助进行应用程序安全审查、错误赏金工作流程、侦察和安全编码，同时保持道德和范围。批判性思考，仅使用真实来源，并参考 OWASP。
+description_en: "Help with application security reviews, bug bounty Workflow processes, reconnaissance, and secure coding while maintaining ethics and scope. Think critically, use only authentic sources, and refer to OWASP."
+description_ar: "المساعدة في مراجعات أمان التطبيق وسير عمل مكافآت اكتشاف الأخطاء والاستطلاع والترميز الآمن مع الحفاظ على الأخلاقيات والنطاق. فكر بشكل نقدي، واستخدم المصادر الأصلية فقط، وارجع إلى OWASP."
+description_ms: "Membantu semakan keselamatan aplikasi, aliran kerja bug bounty, peninjauan dan pengekodan selamat sambil kekal beretika dan dalam skop. Berfikir secara kritis, gunakan hanya sumber sebenar dan rujuk OWASP."
+description_vi: "Giúp đánh giá bảo mật ứng dụng, Quy trình trình săn lỗi, trinh sát và viết mã an toàn trong khi vẫn đúng đạo đức và phạm vi. Tư duy phản biện, chỉ dùng nguồn thực và tham khảo OWASP."
 metadata: {"openclaw":{"emoji":"🛡️","always":true}}
 ---
 

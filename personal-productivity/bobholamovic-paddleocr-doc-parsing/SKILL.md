@@ -7,6 +7,10 @@ description: >-
   Trigger terms: 文档解析, 版面分析, 版面还原, 表格提取, 公式识别, 多栏排版, 扫描件结构化,
   发票, 财报, 复杂 PDF, PDF转Markdown, 图表, 阅读顺序; reading order, formula, LaTeX,
   layout parsing, structure extraction, PP-StructureV3, PaddleOCR-VL.
+description_en: "Use this skill to extract structured Markdown/JSON from PDFs and document images—tables with cell-level precision, formulas as LaTeX, figures, seals, charts, headers/footers, multi-column layout and correct reading order. Trigger terms: document parsing, layout analysis, layout restoration, table extraction, formula recognition, multi-column layout, scanned document structuring, invoices, financial reports, complex PDF, PDF to Markdown, charts, reading order; reading order, formula, LaTeX, layout parsing, structure extraction, PP-StructureV3, PaddleOCR-VL."
+description_ar: "Use this skill to extract structured Markdown/JSON from PDFs and document images—tables with cell-level precision, formulas as LaTeX, figures, seals, charts, headers/footers, multi-column layout and correct reading order. Trigger terms: تحليل المستندات, تحليل التخطيط, استعادة التخطيط, استخراج الجداول, التعرف على الصيغ, تخطيط متعدد الأعمدة, هيكلة المستندات الممسوحة, الفواتير, التقارير المالية, PDF معقد, تحويل PDF إلى Markdown, المخططات, ترتيب القراءة; reading order, formula, LaTeX, layout parsing, structure extraction, PP-StructureV3, PaddleOCR-VL."
+description_ms: "Kemahiran Bobholamovic Paddleocr Doc Parsing untuk pelaksanaan tugas jenis ini yang berstruktur dan boleh dipercayai."
+description_vi: "Sử dụng kỹ năng này để trích xuất có cấu trúc Markdown/JSON từ PDF và hình ảnh tài liệu—bảng với độ chính xác cấp ô, công thức dưới dạng LaTeX, hình vẽ, con dấu, biểu đồ, đầu trang/chân trang, bố cục nhiều cột và thứ tự đọc đúng. Từ khóa kích hoạt: phân tích tài liệu, phân tích bố cục, khôi phục bố cục, trích xuất bảng, nhận dạng công thức, bố cục nhiều cột, cấu trúc hóa bản scan, hóa đơn, báo cáo tài chính, PDF phức tạp, chuyển PDF sang Markdown, biểu đồ, thứ tự đọc; thứ tự đọc, công thức, LaTeX, phân tích bố cục, trích xuất cấu trúc, PP-StructureV3, PaddleOCR-VL."
 metadata:
   openclaw:
     requires:

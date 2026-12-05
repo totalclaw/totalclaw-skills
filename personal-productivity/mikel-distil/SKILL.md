@@ -1,6 +1,10 @@
 ---
 name: distil
 description: 以干净的 Markdown 形式获取网页并通过 distil.net 代理搜索网络
+description_en: "Fetch the web page as a clean Markdown and search the network via distil.net proxy"
+description_ar: "قم بإحضار صفحة الويب باعتبارها Markdown نظيفة وابحث في الشبكة عبر وكيل distil.net"
+description_ms: "Ambil halaman web dalam bentuk Markdown yang bersih dan cari web melalui proksi distil.net"
+description_vi: "Tải trang web dưới dạng Markdown sạch và tìm kiếm web qua proxy distil.net"
 version: 2.0.1
 metadata:
   openclaw:

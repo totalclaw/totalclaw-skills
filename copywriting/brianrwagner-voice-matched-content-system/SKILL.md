@@ -2,6 +2,10 @@
 name: voice-matched-content
 description: |
   从样本中提取某人真实的书写声音，构建完整的语音 DNA 配置文件，然后生成听起来像他们的内容，而不是人工智能。涵盖置信度校准、能量映射、转换模式、受众适应和特定于平台的语音调整。触发条件：捕获我的声音、像我一样写作、语音指南、品牌声音、听起来像我、语音配置文件、我的写作风格、我声音中的内容、听起来不像我，太人工智能。
+description_en: "Extract someone's authentic writing voice from samples, build a complete voice DNA profile, then generate content that sounds like them rather than AI. Covers confidence calibration, energy mapping, transition patterns, audience adaptation, and platform-specific voice tuning. Triggers: capture my voice, write like me, voice guide, brand voice, sound like me, voice profile, my writing style, what's in my voice, doesn't sound like me, too AI."
+description_ar: "استخراج الصوت الكتابي الحقيقي لشخص ما من العينات، وبناء ملف DNA صوتي كامل، ثم إنشاء محتوى يبدو مثله وليس ذكاءً اصطناعيًا. يغطي معايرة الثقة، رسم الطاقة، أنماط التحويل، التكيف مع الجمهور والتعديلات الصوتية الخاصة بالمنصة. المحفزات: التقط صوتي، اكتب مثلي، دليل الصوت، صوت العلامة التجارية، يبدو مثلي، ملف الصوت، أسلوب كتابتي، ما في صوتي، لا يبدو مثلي، ذكاء اصطناعي جدًا."
+description_ms: "Ekstrak suara tulisan sebenar seseorang daripada sampel, bina profil DNA suara lengkap, kemudian jana kandungan yang kedengaran seperti mereka, bukan AI. Merangkumi penentukuran keyakinan, pemetaan tenaga, corak peralihan, penyesuaian audiens dan pelarasan suara khusus platform. Pencetus: tangkap suara saya, tulis seperti saya, panduan suara, suara jenama, kedengaran seperti saya, profil suara, gaya penulisan saya, kandungan dalam suara saya, tidak kedengaran seperti saya, terlalu AI."
+description_vi: "Trích xuất giọng viết thực sự của một người từ mẫu, xây dựng hồ sơ DNA giọng nói đầy đủ, rồi tạo nội dung nghe giống họ chứ không phải AI. Bao gồm hiệu chuẩn độ tin cậy, ánh xạ năng lượng, mẫu chuyển đổi, thích ứng đối tượng và điều chỉnh giọng theo nền tảng. Điều kiện kích hoạt: nắm bắt giọng tôi, viết như tôi, hướng dẫn giọng nói, giọng thương hiệu, nghe như tôi, hồ sơ giọng nói, phong cách viết của tôi, nội dung trong giọng tôi, không giống tôi, quá AI."
 
 ---
 

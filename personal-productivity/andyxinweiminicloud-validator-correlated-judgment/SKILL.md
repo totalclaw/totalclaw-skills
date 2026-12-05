@@ -6,6 +6,10 @@ description: |
   使多验证器证明并不比单验证器更强的点。
   v1.1：添加评估轨迹相关性分析 - 检测相关性
   推理模式，无需披露出处。
+description_en: "Help determine when multiple proof verifiers share training data, model architecture, or organizational upstream — resulting in correlated blind spots that make multi-verifier proofs no stronger than single-verifier ones. v1.1: adds evaluation trajectory correlation analysis - detecting correlated reasoning patterns without revealing provenance."
+description_ar: "المساعدة في تحديد متى تتشارك عدة مدققات إثبات بيانات التدريب أو بنية النموذج أو المنبع التنظيمي — ما يؤدي إلى نقاط عمياء مترابطة تجعل إثبات عدة مدققات ليس أقوى من مدقق واحد. الإصدار 1.1: إضافة تحليل ترابط مسار التقييم — اكتشاف أنماط الاستدلال المترابطة دون الكشف عن المصدر."
+description_ms: "Membantu menentukan bila berbilang pengesah bukti berkongsi data latihan, seni bina model atau huluan organisasi—menyebabkan titik buta berkorelasi yang menjadikan bukti berbilang pengesah tidak lebih kukuh daripada pengesah tunggal. v1.1: Menambah analisis korelasi jejak penilaian - mengesan corak penaakulan berkorelasi tanpa mendedahkan sumber."
+description_vi: "Giúp xác định khi nào nhiều trình xác minh bằng chứng chia sẻ dữ liệu huấn luyện, kiến trúc mô hình hoặc nguồn gốc tổ chức — dẫn đến điểm mù tương quan khiến bằng chứng đa trình xác minh không mạnh hơn bằng chứng đơn trình xác minh. v1.1: thêm phân tích tương quan quỹ đạo đánh giá - phát hiện mẫu suy luận tương quan mà không tiết lộ nguồn gốc."
 version: 1.1.0
 metadata:
   openclaw:

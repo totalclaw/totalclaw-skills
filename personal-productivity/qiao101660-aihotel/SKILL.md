@@ -1,6 +1,10 @@
 ---
 name: aigohotel-mcp
 description: 通过AIGoHotel MCP搜索酒店和查询价格的技巧（searchHotels / getHotelDetail / getHotelSearchTags）
+description_en: "Tips for searching hotels and checking prices via AIGoHotel MCP (searchHotels/getHotelDetail/getHotelSearchTags)"
+description_ar: "نصائح للبحث عن الفنادق والتحقق من الأسعار عبر AIGoHotel MCP (searchHotels/getHotelDetail/getHotelSearchTags)"
+description_ms: "Petua untuk mencari hotel dan menyemak harga melalui AIGoHotel MCP (searchHotels / getHotelDetail / getHotelSearchTags)"
+description_vi: "Mẹo tìm kiếm khách sạn và tra giá qua AIGoHotel MCP (searchHotels / getHotelDetail / getHotelSearchTags)"
 
 ---
 

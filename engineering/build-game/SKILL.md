@@ -2,6 +2,10 @@
 name: build-game
 description: |
   从自然语言生成并迭代开发精美的 3D 浏览器游戏。支持任何类型（FPS、RPG、赛车、平台游戏、塔防等）、自定义角色/敌人/设置、参考图像和持续迭代。使用 Three.js 和高级图形（SSAO、Bloom、PBR 材质、程序纹理、基于着色器的粒子）输出单个可播放的 HTML 文件。
+description_en: "Generate and iteratively develop polished 3D browser games from natural language. Supports any genre (FPS, RPG, racing, platformer, tower defense, etc.), custom characters/enemies/settings, reference images, and continuous iteration. Outputs a single playable HTML file using Three.js and advanced graphics (SSAO, Bloom, PBR materials, procedural textures, shader-based particles)."
+description_ar: "إنشاء ألعاب متصفح ثلاثية الأبعاد جميلة وتطويرها بشكل تكراري من اللغة الطبيعية. يدعم أي نوع (FPS، RPG، سباقات، ألعاب منصات، دفاع عن الأبراج، إلخ)، وشخصيات/أعداء/إعدادات مخصصة، وصور مرجعية، والتكرار المستمر. يُخرج ملف HTML واحد قابل للتشغيل باستخدام Three.js ورسومات متقدمة (SSAO، Bloom، مواد PBR، نسيج إجرائي، جسيمات قائمة على التظليل)."
+description_ms: "Jana dan bangunkan permainan pelayar 3D yang menarik secara berulang daripada bahasa semula jadi. Menyokong sebarang genre (FPS, RPG, perlumbaan, platform, pertahanan menara dsb.), Peranan/musuh/Tetapan tersuai, imej rujukan dan lelaran berterusan. Output satu fail HTML boleh main menggunakan Three.js dan grafik lanjutan (SSAO, Bloom, bahan PBR, tekstur prosedur, zarah berasaskan shader)."
+description_vi: "Sinh và phát triển lặp lại trò chơi trình duyệt 3D đẹp mắt từ ngôn ngữ tự nhiên. Hỗ trợ mọi thể loại (FPS, RPG, đua xe, platformer, tower defense v.v.), Vai trò/kẻ địch/Cài đặt tùy chỉnh, hình ảnh tham chiếu và lặp lại liên tục. Xuất một tệp HTML chơi được duy nhất bằng Three.js và đồ họa nâng cao (SSAO, Bloom, vật liệu PBR, họa tiết thủ tục, hạt dựa trên shader)."
 argument-hint: [game description or modification, e.g. "a Pokemon game where you catch dragons"]
 allowed-tools: Bash(*), Write, Read, Edit, Glob, Grep
 metadata: {"clawdbot":{"emoji":"🎮","requires":{"bins":["python3"]}}}

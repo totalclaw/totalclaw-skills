@@ -5,6 +5,10 @@ description: |
   允许列表、拒绝模式、路径允许列表、风险层、试运行模式以及
   通过 before_tool_call 挂钩进行升级跟踪。每个决定都会被记录
   供审计。通过 88 项测试和修复了三个死锁类别进行了生产强化。
+description_en: "OpenClaw Deterministic governance layer for tool execution. Enforces tool allowlists, deny patterns, path allowlists, risk tiers, dry-run mode, and escalation tracking via before_tool_call hooks. Every decision is logged for auditing. Production-hardened with 88 tests and three classes of deadlocks fixed."
+description_ar: "طبقة حوكمة حتمية لتنفيذ أدوات OpenClaw. تفرض قوائم السماح للأدوات، وأنماط الرفض، وقوائم السماح للمسارات، وطبقات المخاطر، ووضع التشغيل التجريبي، وتتبع التصعيد عبر خطاف before_tool_call. يُسجّل كل قرار للتدقيق. مقوّاة للإنتاج عبر 88 اختبارًا وإصلاح ثلاث فئات من الجمود."
+description_ms: "Lapisan tadbir urus deterministik untuk pelaksanaan alat. Kuatkuasakan senarai benarkan alat, corak tolak, senarai benarkan laluan, lapisan risiko, mod percubaan dan penjejakan eskalasi melalui cangkuk before_tool_call. Setiap keputusan direkodkan untuk audit. Diperkukuh untuk pengeluaran melalui 88 ujian dan pembetulan tiga kategori kebuntuan."
+description_vi: "Lớp quản trị xác định cho việc thực thi công cụ. Thực thi danh sách cho phép công cụ, mẫu từ chối, danh sách cho phép đường dẫn, lớp rủi ro, chế độ chạy thử và theo dõi leo thang thông qua hook before_tool_call. Mọi quyết định đều được ghi lại để kiểm toán. Được tăng cường sản xuất với 88 bài kiểm tra và sửa ba loại khóa chết."
 tags: [security, governance, policy, tools, audit]
 type: plugin
 ---

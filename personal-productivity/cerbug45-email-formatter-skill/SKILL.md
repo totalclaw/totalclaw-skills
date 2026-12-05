@@ -2,6 +2,14 @@
 name: email-formatter
 description: |
   将粗糙的电子邮件草稿转变为精美、专业的消息。当用户想要提高电子邮件质量、修复语法和语气、格式化商务电子邮件或将休闲消息转换为专业通信时，请使用此技能。触发因素包括：“格式化我的电子邮件”、“使其专业”、“改进此邮件”、“修复我的电子邮件”、“完善此草稿”或任何提高电子邮件写作质量的请求。也可以在将要点或注释转换为完整的电子邮件、调整语气（正式/休闲/友好）或为客户、经理或利益相关者准备重要消息时使用。
+description_en: >-
+  Turn rough email drafts into polished, professional messages. Use this skill when the user wants to improve email quality, fix grammar and tone, format a business email, or convert a casual message into professional communication. Triggers include: "format my email", "make it professional", "improve this email", "fix my email", "polish this draft", or any request to improve email writing quality. Also use when converting bullet points or notes into a full email, adjusting tone (formal/casual/friendly), or preparing an important message for a client, manager, or stakeholder.
+description_ar: >-
+  حوّل مسودات البريد الإلكتروني الخام إلى رسائل احترافية مصقولة. استخدم هذه المهارة عندما يريد المستخدم تحسين جودة البريد الإلكتروني، أو إصلاح القواعد النحوية والنبرة، أو تنسيق بريد إلكتروني تجاري، أو تحويل رسالة غير رسمية إلى مراسلة احترافية. تشمل المحفزات: "نسّق بريدي"، "اجعله احترافيًا"، "حسّن هذه الرسالة"، "أصلح بريدي"، "حسّن هذه المسودة"، أو أي طلب لتحسين جودة كتابة البريد الإلكتروني. يمكن استخدامها أيضًا عند تحويل النقاط أو الملاحظات إلى بريد إلكتروني كامل، أو ضبط النبرة (رسمية/غير رسمية/ودية)، أو إعداد رسائل مهمة للعملاء أو المديرين أو أصحاب المصلحة.
+description_ms: >-
+  Tukar draf e-mel kasar kepada mesej profesional yang kemas. Gunakan Kemahiran ini apabila pengguna ingin meningkatkan kualiti e-mel, membetulkan tatabahasa dan nada, memformat e-mel perniagaan atau menukar mesej santai kepada komunikasi profesional. Pencetus termasuk: "format e-mel saya", "jadikan ia profesional", "perbaiki e-mel ini", "betulkan e-mel saya", "sempurnakan draf ini" atau sebarang permintaan untuk meningkatkan kualiti penulisan e-mel. Boleh juga digunakan semasa menukar poin atau nota kepada e-mel lengkap, melaraskan nada (formal/santai/mesra) atau menyediakan mesej penting untuk pelanggan, pengurus atau pihak berkepentingan.
+description_vi: >-
+  Biến bản nháp email thô thành thông điệp chỉn chu, chuyên nghiệp. Dùng Kỹ năng này khi người dùng muốn nâng cao chất lượng email, sửa ngữ pháp và giọng điệu, định dạng email công việc, hoặc chuyển tin nhắn thông thường thành giao tiếp chuyên nghiệp. Các tác nhân kích hoạt gồm: "định dạng email của tôi", "làm cho chuyên nghiệp", "cải thiện email này", "sửa email của tôi", "hoàn thiện bản nháp này" hoặc bất kỳ yêu cầu nào nâng cao chất lượng viết email. Cũng dùng khi chuyển gạch đầu dòng hoặc ghi chú thành email hoàn chỉnh, điều chỉnh giọng điệu (trang trọng/thông thường/thân thiện), hoặc chuẩn bị thông điệp quan trọng cho khách hàng, quản lý hay các bên liên quan.
 license: MIT
 author: Your Name
 version: 1.0.0

@@ -1,6 +1,10 @@
 ---
 name: calorie-counter
 description: 跟踪每日卡路里和蛋白质摄入量、设定目标并记录体重。当用户提到他们吃的食物、想要知道剩余卡路里或需要跟踪体重时使用。将数据存储在 SQLite 中并自动每日汇总。
+description_en: "Track daily calorie and protein intake, set goals and log weight. Used when users refer to food they ate, want to know calories remaining, or need to track weight. Store data in SQLite and automatically aggregate daily."
+description_ar: "تتبع كمية السعرات الحرارية والبروتين اليومية، وحدد الأهداف وسجل الوزن. يُستخدم عندما يشير المستخدمون إلى الطعام الذي تناولوه، أو يريدون معرفة السعرات الحرارية المتبقية، أو عندما يحتاجون إلى تتبع الوزن. قم بتخزين البيانات في SQLite وقم بتجميعها تلقائيًا يوميًا."
+description_ms: "Jejak kalori dan pengambilan protein harian, tetapkan sasaran dan rekod berat badan. Gunakan apabila pengguna menyebut makanan yang mereka makan, ingin mengetahui baki kalori atau perlu menjejak berat badan. Simpan data dalam SQLite dan ringkaskan secara automatik setiap hari."
+description_vi: "Theo dõi lượng calo và protein hàng ngày, đặt mục tiêu và ghi lại cân nặng. Sử dụng khi người dùng đề cập đến thực phẩm họ ăn, muốn biết lượng calo còn lại hoặc cần theo dõi cân nặng. Lưu dữ liệu trong SQLite và tự động tổng hợp hàng ngày."
 metadata: { "openclaw": { "emoji": "🍎", "requires": { "python": ">=3.7" } } }
 ---
 

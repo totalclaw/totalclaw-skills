@@ -1,6 +1,10 @@
 ---
 name: sergei-mikhailov-tg-channel-reader
 description: 通过 MTProto（Pyrogram 或 Telethon）阅读来自 Telegram 频道的帖子和评论。按时间窗口从公共或私人渠道获取最近的消息和讨论回复。
+description_en: "Read posts and comments from the Telegram channel via MTProto (Pyrogram or Telethon). Get recent messages and discussion replies from public or private channels by time window."
+description_ar: "اقرأ المنشورات والتعليقات من قناة Telegram عبر MTProto (Pyrogram أو Telethon). احصل على أحدث الرسائل وردود المناقشة من القنوات العامة أو الخاصة حسب النافذة الزمنية."
+description_ms: "Baca siaran dan komen daripada saluran Telegram melalui MTProto (Pyrogram atau Telethon). Dapatkan mesej dan balasan perbincangan terkini daripada saluran awam atau peribadi mengikut tetingkap masa."
+description_vi: "Đọc bài đăng và bình luận từ kênh Telegram thông qua MTProto (Pyrogram hoặc Telethon). Lấy tin nhắn và phản hồi thảo luận gần đây từ kênh công khai hoặc riêng tư theo khoảng thời gian."
 metadata: {"openclaw": {"emoji": "📡", "requires": {"bins": ["tg-reader", "tg-reader-check"], "env": ["TG_API_ID", "TG_API_HASH"]}, "primaryEnv": "TG_API_HASH"}}
 ---
 

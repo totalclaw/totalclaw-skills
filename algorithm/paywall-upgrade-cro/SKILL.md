@@ -2,6 +2,14 @@
 name: "paywall-upgrade-cro"
 description: |
   当用户想要创建或优化应用内付费墙、升级屏幕、追加销售模式或功能门时。当用户提到“付费墙”、“升级屏幕”、“升级模式”、“追加销售”、“功能门”、“免费转换为付费”、“免费增值转换”、“试用到期屏幕”、“达到限制屏幕”、“计划升级提示”或“应用内定价”时，也可以使用。与公开定价页面不同（请参阅 page-cro）——该技能侧重于用户已经体验到价值的产品内升级时刻。
+description_en: >-
+  Use when the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions "paywall", "upgrade screen", "upgrade modal", "upsell", "feature gate", "free to paid", "freemium conversion", "trial expiration screen", "limit reached screen", "plan upgrade prompt", or "in-app pricing". Unlike public pricing pages (see page-cro) — this skill focuses on in-product upgrade moments where the user has already experienced value.
+description_ar: >-
+  عندما يريد المستخدم إنشاء أو تحسين جدران الدفع داخل التطبيق أو شاشات الترقية أو أنماط البيع الإضافي أو بوابات الميزات. تُستخدم أيضًا عندما يذكر المستخدم "جدار الدفع" أو "شاشة الترقية" أو "نمط الترقية" أو "البيع الإضافي" أو "بوابة الميزة" أو "التحويل من مجاني إلى مدفوع" أو "تحويل Freemium" أو "شاشة انتهاء التجربة" أو "شاشة بلوغ الحد" أو "مطالبة ترقية الخطة" أو "التسعير داخل التطبيق". على عكس صفحات التسعير العامة (راجع page-cro) — تركز هذه المهارة على لحظات الترقية داخل المنتج بعد أن يكون المستخدم قد اختبر القيمة.
+description_ms: >-
+  Apabila pengguna ingin mencipta atau mengoptimumkan paywall dalam aplikasi, skrin naik taraf, corak jualan tambahan atau pintu ciri. Boleh juga digunakan apabila pengguna menyebut "paywall", "skrin naik taraf", "corak naik taraf", "jualan tambahan", "pintu ciri", "penukaran percuma kepada berbayar", "penukaran freemium", "skrin tamat percubaan", "skrin had dicapai", "gesaan naik taraf pelan" atau "harga dalam aplikasi". Berbeza daripada halaman harga awam (lihat page-cro) — Kemahiran ini memberi tumpuan kepada detik naik taraf dalam produk apabila pengguna sudah merasai nilai.
+description_vi: >-
+  Khi người dùng muốn tạo hoặc tối ưu hóa tường phí trong ứng dụng, màn hình nâng cấp, mẫu bán thêm hoặc cổng tính năng. Cũng có thể dùng khi người dùng đề cập đến "tường phí", "màn hình nâng cấp", "mẫu nâng cấp", "bán thêm", "cổng tính năng", "chuyển đổi miễn phí sang trả phí", "chuyển đổi freemium", "màn hình hết hạn dùng thử", "màn hình đạt giới hạn", "gợi ý nâng cấp gói" hoặc "định giá trong ứng dụng". Khác với trang định giá công khai (xem page-cro) — Kỹ năng này tập trung vào thời điểm nâng cấp trong sản phẩm khi người dùng đã trải nghiệm giá trị.
 license: MIT
 metadata:
   version: 1.0.0

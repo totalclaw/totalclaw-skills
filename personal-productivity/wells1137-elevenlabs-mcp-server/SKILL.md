@@ -1,6 +1,10 @@
 ---
 name: elevenlabs-mcp-server
 description: 通过标准 MCP 服务器提供全套 ElevenLabs 音频工具（TTS、SFX、音乐等）。此技能启动服务器并使代理可以使用工具。
+description_en: "The full set of ElevenLabs audio tools (TTS, SFX, music, etc.) is provided via the standard MCP server. This Skill starts the server and makes tools available to the agent."
+description_ar: "يتم توفير المجموعة الكاملة من أدوات الصوت ElevenLabs (TTS وSFX والموسيقى وما إلى ذلك) عبر خادم MCP القياسي. يقوم مهارة ببدء تشغيل الخادم وإتاحة الأدوات للوكيل."
+description_ms: "Sediakan set penuh alat audio ElevenLabs (TTS, SFX, muzik dsb.) melalui pelayan MCP standard. Kemahiran ini memulakan pelayan dan menjadikan alat tersedia kepada ejen."
+description_vi: "Cung cấp bộ công cụ âm thanh ElevenLabs đầy đủ (TTS, SFX, nhạc, v.v.) qua máy chủ MCP tiêu chuẩn. Kỹ năng này khởi động máy chủ và giúp tác nhân sử dụng được các công cụ."
 version: 1.0.0
 metadata:
   openclaw:

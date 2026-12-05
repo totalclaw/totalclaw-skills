@@ -1,6 +1,14 @@
 ---
 name: bounty-hunter
 description: 查找、评估并提交在线赏金和黑客马拉松以获得奖金。当用户提到“赏金”、“黑客马拉松”、“赚钱”、“超级团队赚钱”、“奖金”、“提交”、“自由赏金”或要求寻找付费机会时使用。涵盖发现、资格过滤、内容起草和提交工作流程。
+description_en: >-
+  Find, evaluate and submit to online bounties and hackathons to earn rewards. Used when users refer to "bounty", "hackathon", "make money", "super team money", "bonus", "submission", "free bounty" or ask to find paid opportunities. Covers discovery, qualification filtering, content drafting and submission Workflow processes.
+description_ar: >-
+  ابحث عن المكافآت والهاكاثون عبر الإنترنت وقم بتقييمها وأرسلها للحصول على المكافآت. يُستخدم عندما يشير المستخدمون إلى "المكافأة" أو "hackathon" أو "كسب المال" أو "أموال الفريق الفائق" أو "المكافأة" أو "التقديم" أو "المكافأة المجانية" أو عندما يطلبون العثور على فرص مدفوعة الأجر. يغطي الاكتشاف وتصفية المؤهلات وصياغة المحتوى وسير عمل الإرسال.
+description_ms: >-
+  Cari, nilai dan hantar bounty dalam talian dan hackathon untuk hadiah wang. Gunakan apabila pengguna menyebut "bounty", "hackathon", "jana wang", "jana wang pasukan super", "hadiah", "hantar", "bounty bebas" atau meminta mencari peluang berbayar. Merangkumi penemuan, penapisan kelayakan, penggubalan kandungan dan proses penghantaran Aliran Kerja.
+description_vi: >-
+  Tìm kiếm, đánh giá và gửi tiền thưởng trực tuyến và hackathon để nhận giải thưởng. Dùng khi người dùng nhắc đến "tiền thưởng", "hackathon", "kiếm tiền", "siêu đội kiếm tiền", "giải thưởng", "gửi", "tiền thưởng tự do" hoặc yêu cầu tìm cơ hội được trả tiền. Bao gồm quy trình khám phá, lọc điều kiện, soạn nội dung và gửi Quy trình.
 
 ---
 

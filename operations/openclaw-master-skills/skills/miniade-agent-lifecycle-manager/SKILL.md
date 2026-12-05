@@ -1,6 +1,10 @@
 ---
 name: agent-lifecycle-manager
 description: "Manage full OpenClaw agent lifecycle operations on a node: create/register agents, configure channel bindings, inherit credentials, approve pairing, archive and delete agents, refresh status dashboards, and write lifecycle change logs. Use when a user asks to onboard a new agent, reconfigure an existing agent, retire/archive/delete agents, or maintain agent status boards and lifecycle audit records."
+description_zh: "在节点上管理完整的 TotalClaw 智能体生命周期操作：创建/注册智能体、配置渠道绑定、继承凭据、批准配对、归档和删除智能体、刷新状态仪表板，以及编写生命周期变更日志。当用户要求接入新智能体、重新配置现有智能体、停用/归档/删除智能体，或维护智能体状态板和生命周期审计记录时使用。"
+description_ar: "إدارة عمليات دورة حياة وكيل TotalClaw الكاملة على عقدة: إنشاء/تسجيل الوكلاء، وتكوين ارتباطات القنوات، ووراثة بيانات الاعتماد، والموافقة على الاقتران، وأرشفة الوكلاء وحذفهم، وتحديث لوحات الحالة، وكتابة سجلات تغييرات دورة الحياة. استخدمه عندما يطلب المستخدم ضم وكيل جديد، أو إعادة تكوين وكيل موجود، أو إيقاف/أرشفة/حذف وكلاء، أو صيانة لوحات حالة الوكلاء وسجلات تدقيق دورة الحياة."
+description_ms: "Urus operasi kitaran hayat ejen TotalClaw penuh pada nod: cipta/daftar ejen, konfigurasi pengikatan saluran, warisi kelayakan, luluskan pasangan, arkib dan padam ejen, muat semula papan pemuka status dan tulis log perubahan kitaran hayat. Gunakan apabila pengguna meminta untuk mendaftarkan ejen baharu, mengkonfigurasi semula ejen sedia ada, bersara/arkib/padam ejen atau menyelenggara papan status ejen dan rekod audit kitaran hayat."
+description_vi: "Quản lý toàn bộ vòng đời agent TotalClaw trên một nút: tạo/đăng ký agent, cấu hình liên kết kênh, kế thừa thông tin xác thực, phê duyệt ghép nối, lưu trữ và xóa agent, làm mới bảng điều khiển trạng thái và ghi nhật ký thay đổi vòng đời. Dùng khi người dùng yêu cầu giới thiệu agent mới, cấu hình lại agent hiện có, ngừng/lưu trữ/xóa agent hoặc duy trì bảng trạng thái agent và hồ sơ kiểm tra vòng đời."
 ---
 
 # Agent Lifecycle Manager

@@ -2,6 +2,10 @@
 name: context-switcher
 version: 1.0.0
 description: 在生活模式（工作/专注、个人、创意、请勿打扰）之间切换 OpenClaw。由自然语言或日历事件触发。每种模式都会重塑通知过滤、内存表面、响应风格，并在会话结束时自动恢复。
+description_en: "Switch between life modes (Work/Focus, Personal, Creative, Do Not Disturb) OpenClaw. Triggered by natural language or calendar events. Each mode reshapes notification filtering, memory surfaces, responsiveness styles, and automatically restores when Session ends."
+description_ar: "التبديل بين أوضاع الحياة (العمل/التركيز، الشخصي، الإبداعي، عدم الإزعاج) OpenClaw. يتم تشغيله بواسطة اللغة الطبيعية أو أحداث التقويم. يعيد كل وضع تشكيل تصفية الإشعارات، وأسطح الذاكرة، وأنماط الاستجابة، ويستعيد تلقائيًا عند انتهاء جلسة."
+description_ms: "Tukar antara mod kehidupan (Kerja/Fokus, Peribadi, Kreatif, Jangan Ganggu) OpenClaw. Dicetuskan oleh bahasa semula jadi atau acara kalendar. Setiap mod membentuk semula penapisan pemberitahuan, permukaan memori, gaya respons, dan memulihkan secara automatik apabila Sesi tamat."
+description_vi: "Chuyển đổi giữa các chế độ sống (công việc/tập trung, cá nhân, sáng tạo, không làm phiền) OpenClaw. Kích hoạt bởi ngôn ngữ tự nhiên hoặc sự kiện lịch. Mỗi chế độ sẽ định hình lại lọc thông báo, bề mặt bộ nhớ, phong cách phản hồi và tự động khôi phục khi Phiên kết thúc."
 homepage: https://github.com/Taha2053/context-switcher
 metadata:
   clawdbot:

@@ -1,6 +1,10 @@
 ---
 name: call-o3-llm
 description: 用于呼叫 o3 llm 任务的 AI 代理
+description_en: "AI agent for calling o3 llm tasks"
+description_ar: "وكيل الذكاء الاصطناعي للاتصال بمهام o3 llm"
+description_ms: "Ejen AI untuk memanggil tugas o3 llm"
+description_vi: "Tác nhân AI dùng để gọi tác vụ o3 llm"
 
 ---
 

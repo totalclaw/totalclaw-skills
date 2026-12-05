@@ -1,6 +1,10 @@
 ---
 name: moltbot-best-practices
 description: AI 代理的最佳实践 - Cursor、Claude、ChatGPT、Copilot。避免常见错误。执行前确认，发布前草稿。氛围编码必不可少。
+description_en: "Best practices for AI agents - Cursor, Claude, ChatGPT, Copilot. Avoid common mistakes. Confirm before execution, draft before release. Atmospheric coding is essential."
+description_ar: "أفضل الممارسات لوكلاء الذكاء الاصطناعي - المؤشر، Claude، ChatGPT، Copilot. تجنب الأخطاء الشائعة. التأكيد قبل التنفيذ، والمسودة قبل الإصدار. الترميز الجوي ضروري."
+description_ms: "Amalan terbaik untuk ejen AI - Cursor, Claude, ChatGPT, Copilot. Elakkan kesilapan lazim. Sahkan sebelum melaksanakan, draf sebelum menerbitkan. Pengekodan getaran amat penting."
+description_vi: "Thực hành tốt nhất cho tác nhân AI - Cursor, Claude, ChatGPT, Copilot. Tránh lỗi phổ biến. Xác nhận trước khi thực thi, nháp trước khi xuất bản. Không thể thiếu khi lập trình theo cảm hứng."
 version: 1.1.3
 author: NextFrontierBuilds
 keywords: [moltbot, openclaw, ai-agent, ai-coding, best-practices, prompt-engineering, agent-behavior, claude, claude-code, gpt, chatgpt, cursor, copilot, github-copilot, vibe-coding, automation, ai-assistant, coding-agent, agentic, ai-tools, developer-tools, devtools, typescript, llm]

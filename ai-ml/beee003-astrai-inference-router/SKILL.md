@@ -1,6 +1,10 @@
 ---
 name: astrai-inference-router
 description: "通过 Astrai 路由所有 LLM 呼叫，通过智能路由和隐私控制节省 40% 以上的成本"
+description_en: "Route all LLM calls with Astrai and save over 40% with smart routing and privacy controls"
+description_ar: "قم بتوجيه جميع مكالمات LLM مع Astrai ووفر أكثر من 40% باستخدام التوجيه الذكي وعناصر التحكم في الخصوصية"
+description_ms: "Halakan semua panggilan LLM melalui Astrai, jimat lebih 40% kos dengan penghalaan pintar dan kawalan privasi"
+description_vi: "Định tuyến tất cả cuộc gọi LLM qua Astrai, tiết kiệm hơn 40% chi phí nhờ định tuyến thông minh và kiểm soát quyền riêng tư"
 version: 1.0.0
 homepage: https://github.com/beee003/astrai-openclaw
 metadata:

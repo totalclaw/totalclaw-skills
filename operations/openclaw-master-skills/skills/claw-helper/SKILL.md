@@ -1,6 +1,10 @@
 ---
 name: claw-helper
 description: OpenClaw 助手。解答 OpenClaw 相关问题，使用 CLI 修复问题。当用户询问 OpenClaw 使用、配置、故障排除，或需要帮助使用 OpenClaw CLI 命令时使用此技能。
+description_en: "OpenClaw Assistant. To answer questions related to OpenClaw, use CLI to fix the problem. Use this Skill when the user is asking about OpenClaw usage, configuration, troubleshooting, or needs help using the OpenClaw CLI command."
+description_ar: "OpenClaw مساعد. للإجابة على الأسئلة المتعلقة بـ OpenClaw، استخدم CLI لإصلاح المشكلة. استخدم هذا مهارة عندما يسأل المستخدم عن استخدام OpenClaw أو تكوينه أو استكشاف الأخطاء وإصلاحها أو يحتاج إلى مساعدة باستخدام الأمر OpenClaw CLI."
+description_ms: "OpenClaw Pembantu. Menjawab soalan berkaitan OpenClaw, membetulkan masalah menggunakan CLI. Gunakan Kemahiran ini apabila pengguna bertanya tentang penggunaan, konfigurasi, penyelesaian masalah OpenClaw, atau memerlukan bantuan dengan arahan OpenClaw CLI."
+description_vi: "Trợ lý OpenClaw. Giải đáp câu hỏi liên quan OpenClaw, dùng CLI để sửa sự cố. Dùng Kỹ năng này khi người dùng hỏi về cách dùng, cấu hình, khắc phục sự cố OpenClaw hoặc cần trợ giúp với lệnh OpenClaw CLI."
 ---
 
 # OpenClaw Helper

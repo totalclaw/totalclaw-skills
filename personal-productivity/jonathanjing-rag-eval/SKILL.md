@@ -1,6 +1,10 @@
 ---
 name: rag-eval
 description: 使用 Ragas 指标（忠实度、答案相关性、上下文精确度）评估您的 RAG 管道质量。
+description_en: "Assess the quality of your RAG pipeline using Ragas metrics (fidelity, answer relevance, contextual accuracy)."
+description_ar: "قم بتقييم جودة خط أنابيب RAG الخاص بك باستخدام مقاييس Ragas (الإخلاص، وملاءمة الإجابة، والدقة السياقية)."
+description_ms: "Nilai kualiti saluran RAG anda menggunakan metrik Ragas (kesetiaan, kerelevanan jawapan, ketepatan konteks)."
+description_vi: "Đánh giá chất lượng đường ống RAG của bạn bằng các chỉ số Ragas (độ trung thực, độ liên quan của câu trả lời, độ chính xác của ngữ cảnh)."
 version: "1.2.1"
 metadata:
   {

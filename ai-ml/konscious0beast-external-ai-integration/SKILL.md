@@ -2,6 +2,10 @@
 name: external-ai-integration
 description: |
   通过浏览器自动化 (Chrome Relay) 和可选的 Hugging Face API，利用外部 AI 模型（ChatGPT、Claude、Hugging Face 等）作为工具。当您需要使用外部 LLM 来增强助手的能力以进行推理、总结、代码生成或其他任务而不产生孤立的子代理时，请使用。
+description_en: "Use external AI models (ChatGPT, Claude, Hugging Face, etc.) as tools through browser automation (Chrome Relay) and an optional Hugging Face API. Use when you need to augment the assistant's capabilities with external LLMs for reasoning, summarization, code generation, or other tasks without spawning isolated sub-agents."
+description_ar: "استخدم نماذج الذكاء الاصطناعي الخارجية (ChatGPT و Claude وHugging Face وغيرها) كأدوات عبر أتمتة المتصفح (Chrome Relay) و API الاختياري من Hugging Face. استخدمه عندما تحتاج إلى نموذج لغوي خارجي لتعزيز قدرات المساعد في الاستدلال أو التلخيص أو توليد الشيفرة أو مهام أخرى دون إنشاء وكلاء فرعيين معزولين."
+description_ms: "Gunakan model AI luaran (ChatGPT, Claude, Hugging Face, dll.) sebagai alat melalui automasi pelayar (Chrome Relay) dan API Hugging Face pilihan. Gunakan apabila anda perlu menggunakan LLM luaran untuk memperkukuh keupayaan pembantu bagi penaakulan, ringkasan, penjanaan kod atau tugasan lain tanpa mencipta sub-ejen terpencil."
+description_vi: "Tận dụng các mô hình AI bên ngoài (ChatGPT, Claude, Hugging Face, v.v.) làm công cụ thông qua tự động hóa trình duyệt (Chrome Relay) và API Hugging Face tùy chọn. Dùng khi bạn cần dùng LLM bên ngoài để tăng cường khả năng của trợ lý cho suy luận, tóm tắt, tạo mã hoặc các nhiệm vụ khác mà không tạo tác nhân con riêng lẻ."
 
 ---
 

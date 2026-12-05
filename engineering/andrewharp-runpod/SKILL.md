@@ -2,6 +2,10 @@
 name: runpod
 description: |
   管理 RunPod GPU 云实例 - 通过 SSH 和 API 创建、启动、停止、连接到 Pod。在使用 RunPod 基础设施、GPU 实例或需要 SSH 访问远程 GPU 计算机时使用。处理 Pod 生命周期、SSH 代理连接、文件系统安装和 API 查询。需要 runpodctl（brew install runpod/runpodctl/runpodctl）。
+description_en: "Manage RunPod GPU cloud instances — create, start, stop and connect to Pods via SSH and API. Use when working with RunPod infrastructure, GPU instances, or when SSH access to a remote GPU machine is needed. Handles Pod lifecycle, SSH proxy connections, filesystem mounts and API queries. Requires runpodctl (brew install runpod/runpodctl/runpodctl)."
+description_ar: "إدارة مثيلات GPU السحابية على RunPod - إنشاء Pods وتشغيلها وإيقافها والاتصال بها عبر SSH و API. يُستخدم عند العمل مع بنية RunPod التحتية أو مثيلات GPU أو عند الحاجة إلى وصول SSH إلى حاسوب GPU بعيد. يتعامل مع دورة حياة Pod واتصالات وكيل SSH وتركيب أنظمة الملفات واستعلامات API. يتطلب runpodctl (brew install runpod/runpodctl/runpodctl)."
+description_ms: "Urus instans awan GPU RunPod - cipta, mula, henti, sambung ke Pod melalui SSH dan API. Gunakan semasa menggunakan infrastruktur RunPod, instans GPU atau memerlukan akses SSH ke komputer GPU jauh. Kendalikan kitaran hayat Pod, sambungan proksi SSH, pemasangan sistem fail dan pertanyaan API. Memerlukan runpodctl (brew install runpod/runpodctl/runpodctl)."
+description_vi: "Quản lý phiên bản GPU đám mây RunPod - tạo, khởi động, dừng, kết nối tới Pod qua SSH và API. Sử dụng khi làm việc với hạ tầng RunPod, phiên bản GPU hoặc cần truy cập SSH tới máy GPU từ xa. Xử lý vòng đời Pod, kết nối proxy SSH, gắn hệ thống tệp và truy vấn API. Yêu cầu runpodctl (brew install runpod/runpodctl/runpodctl)."
 
 ---
 

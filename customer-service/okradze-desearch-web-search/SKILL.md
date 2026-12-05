@@ -1,6 +1,10 @@
 ---
 name: desearch-web-search
 description: 搜索网络并获取包含标题、URL 和片段的实时 SERP 样式结果。当您需要来自互联网的当前链接和信息时，可将其用于一般网络查询。
+description_en: "Search the web and get real-time SERP-style results including title, URL, and snippet. Use it for general web queries when you need current links and information from the internet."
+description_ar: "ابحث في الويب واحصل على نتائج بنمط SERP في الوقت الفعلي، بما في ذلك العنوان، URL، والمقتطف. استخدمه لاستعلامات الويب العامة عندما تحتاج إلى روابط ومعلومات حالية من الإنترنت."
+description_ms: "Cari web dan dapatkan hasil gaya SERP masa nyata yang mengandungi tajuk, URL dan coretan. Gunakan untuk pertanyaan web umum apabila anda memerlukan pautan dan maklumat semasa daripada internet."
+description_vi: "Tìm kiếm web và nhận kết quả kiểu SERP trực tiếp gồm tiêu đề, URL và đoạn trích. Dùng cho truy vấn web chung khi cần liên kết và thông tin hiện tại từ internet."
 metadata: {"clawdbot":{"emoji":"🌐","homepage":"https://desearch.ai","requires":{"env":["DESEARCH_API_KEY"]}}}
 ---
 

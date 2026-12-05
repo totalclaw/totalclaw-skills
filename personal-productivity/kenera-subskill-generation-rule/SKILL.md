@@ -1,6 +1,10 @@
 ---
 name: subskill-generation-rule
 description: "定义并强制执行用于生成子技能的项目组织规则。将生成的推荐输出放在 data/ 下，将新功能脚本放在 subskills/<feature>/ 下，并可选择在每个功能文件夹中添加 SKILL.md 以保持主要技能根目录干净。"
+description_en: "Define and enforce project organization rules for generating sub-Skill. Place the generated recommendation output under data/ , place the new feature scripts under subskills/<feature>/ , and optionally add SKILL.md in each feature folder to keep the main Skill root clean."
+description_ar: "تحديد وتنفيذ قواعد تنظيم المشروع لإنشاء مهارة الفرعي. ضع مخرجات التوصية التي تم إنشاؤها ضمن data/، ثم ضع البرامج النصية للميزات الجديدة ضمن subskills/<feature>/، وأضف SKILL.md بشكل اختياري في كل مجلد ميزات للحفاظ على جذر مهارة الرئيسي نظيفًا."
+description_ms: "Takrifkan dan kuatkuasakan peraturan organisasi projek untuk menjana sub-Kemahiran. Letakkan output cadangan yang dijana di bawah data/, letakkan skrip ciri baharu di bawah subskills/<feature>/, dan secara pilihan tambah SKILL.md dalam setiap folder ciri untuk memastikan direktori akar Kemahiran utama kekal bersih."
+description_vi: "Định nghĩa và thực thi quy tắc tổ chức dự án dùng để tạo Kỹ năng con. Đặt đầu ra đề xuất được tạo trong data/, đặt script tính năng mới trong subskills/<feature>/, và tùy chọn thêm SKILL.md trong mỗi thư mục tính năng để giữ thư mục gốc Kỹ năng chính gọn gàng."
 
 ---
 

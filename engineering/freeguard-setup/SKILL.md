@@ -1,6 +1,10 @@
 ---
 name: freeguard-setup
 description: 当用户想要设置、使用 FreeGuard VPN 或对其进行故障排除时使用 - 通过友好的分步说明指导非技术用户完成安装、登录、连接和日常使用
+description_en: "Use when the user wants to set up, use, or troubleshoot FreeGuard VPN — guides non-technical users through installation, login, connection, and daily use with friendly step-by-step instructions"
+description_ar: "تُستخدم عندما يريد المستخدم إعداد FreeGuard VPN أو استخدامه أو استكشاف مشكلاته وإصلاحها — بإرشاد المستخدمين غير التقنيين عبر تعليمات ودية خطوة بخطوة لإتمام التثبيت وتسجيل الدخول والاتصال والاستخدام اليومي."
+description_ms: "Gunakan apabila pengguna ingin Tetapan, menggunakan FreeGuard VPN atau menyelesaikan masalahnya - membimbing pengguna bukan teknikal melalui pemasangan, log masuk, sambungan dan penggunaan harian dengan arahan langkah demi langkah yang mesra"
+description_vi: "Dùng khi người dùng muốn Cài đặt, sử dụng FreeGuard VPN hoặc khắc phục sự cố với nó - hướng dẫn người dùng không chuyên qua các bước thân thiện để cài đặt, đăng nhập, kết nối và sử dụng hàng ngày"
 dependencies:
   - name: freeguard
     type: binary

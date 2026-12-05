@@ -2,6 +2,10 @@
 name: lark-report-collector
 description: |
   从 Lark Reports（oa.larksuite.com）收集每周报告，汇总到 Lark Docs 中并通知。使用场景：（1）收集特定团队/模板的每周报告，（2）检查哪些人没有提交报告，（3）将报告摘要生成为 Lark 文档。需要浏览器自动化（报表是SPA，API在国际飞书上不可用）。
+description_en: "Collect weekly reports from Lark Reports (oa.larksuite.com), aggregate them into Lark Docs, and notify. Use cases: (1) collect weekly reports for a specific team/template, (2) check who has not submitted a report, (3) generate a report summary as a Lark doc. Requires browser automation (reports are an SPA, API is unavailable on international Feishu)."
+description_ar: "جمع التقارير الأسبوعية من Lark Reports (oa.larksuite.com)، وتجميعها في Lark Docs وإشعار. حالات الاستخدام: (1) جمع التقارير الأسبوعية لفريق/قالب محدد، (2) التحقق من الأشخاص الذين لم يقدموا تقارير، (3) إنشاء ملخص التقارير كمستند Lark. يتطلب أتمتة المتصفح (التقارير هي SPA، API غير متاح على Feishu الدولي)."
+description_ms: "Kumpul laporan mingguan daripada Lark Reports (oa.larksuite.com), ringkaskan ke dalam Lark Docs dan beritahu. Senario penggunaan: (1) mengumpul laporan mingguan bagi pasukan/templat tertentu, (2) menyemak siapa yang belum menghantar laporan, (3) menjana ringkasan laporan sebagai dokumen Lark. Memerlukan automasi pelayar (laporan ialah SPA, API tidak tersedia pada Feishu antarabangsa)."
+description_vi: "Thu thập báo cáo hàng tuần từ Lark Reports (oa.larksuite.com), tổng hợp vào Lark Docs và thông báo. Trường hợp sử dụng: (1) thu thập báo cáo hàng tuần của một nhóm/mẫu cụ thể, (2) kiểm tra ai chưa nộp báo cáo, (3) tạo bản tóm tắt báo cáo thành tài liệu Lark. Cần tự động hóa trình duyệt (báo cáo là SPA, API không khả dụng trên Feishu quốc tế)."
 
 ---
 

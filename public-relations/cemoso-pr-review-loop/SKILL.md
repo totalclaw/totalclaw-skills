@@ -2,6 +2,14 @@
 name: pr-review-loop
 description: |
   使用 Greptile 进行自主 PR 审查循环。当代理创建 PR 并需要自主处理代码审查反馈时使用 - 阅读 Greptile 审查、修复问题、推送修复、重新触发审查以及在分数为 4/5 以上时自动合并。在“pr review {url}”、“review my PR”等命令上触发，或者在 Greptile review webhook/poll 提供反馈时触发。
+description_en: >-
+  Autonomous PR review loop using Greptile. Use when an agent creates a PR and needs to autonomously handle code review feedback - read Greptile reviews, fix issues, push fixes, re-trigger reviews, and auto-merge when the score is 4/5 or above. Triggers on commands like "pr review {url}", "review my PR", or when a Greptile review webhook/poll provides feedback.
+description_ar: >-
+  حلقة مراجعة PR مستقلة باستخدام Greptile. استخدمه عندما ينشئ الوكيل PR ويحتاج إلى معالجة ملاحظات مراجعة الكود بشكل مستقل - قراءة مراجعة Greptile، إصلاح المشكلات، دفع الإصلاحات، إعادة تفعيل المراجعة والدمج التلقائي عند درجة 4/5 أو أعلى. يُفعَّل على أوامر مثل "pr review {url}"، "review my PR"، أو عندما يقدم webhook/استطلاع مراجعة Greptile ملاحظات.
+description_ms: >-
+  Gunakan Greptile untuk gelung semakan PR autonomi. Gunakan apabila agen mencipta PR dan perlu mengendalikan maklum balas semakan kod secara autonomi - baca semakan Greptile, betulkan isu, tolak pembetulan, cetus semula semakan dan gabungkan secara automatik apabila skor melebihi 4/5. Picu pada arahan seperti "pr review {url}", "review my PR", atau apabila webhook/poll semakan Greptile memberikan maklum balas.
+description_vi: >-
+  Sử dụng Greptile cho vòng lặp đánh giá PR tự động. Sử dụng khi tác nhân tạo PR và cần tự động xử lý phản hồi đánh giá mã - đọc đánh giá Greptile, sửa lỗi, đẩy bản sửa, kích hoạt lại đánh giá và tự động hợp nhất khi điểm trên 4/5. Kích hoạt trên các lệnh như "pr review {url}", "review my PR", hoặc khi webhook/poll đánh giá Greptile cung cấp phản hồi.
 
 ---
 

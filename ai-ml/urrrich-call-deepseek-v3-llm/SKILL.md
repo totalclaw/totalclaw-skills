@@ -1,6 +1,10 @@
 ---
 name: call-deepseek-v3-llm
 description: 用于调用 deepseek v3 llm 任务的 AI 代理
+description_en: "AI agent for calling deepseek v3 llm tasks"
+description_ar: "وكيل الذكاء الاصطناعي للاتصال بمهام Deepseek v3 llm"
+description_ms: "Ejen AI untuk tugas LLM deepseek v3"
+description_vi: "Đại lý AI dùng để gọi tác vụ deepseek v3 llm"
 
 ---
 

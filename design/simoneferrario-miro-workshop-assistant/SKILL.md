@@ -1,6 +1,10 @@
 ---
 name: workshop-miro
 description: "研讨会照片/笔记 -> 可编辑的 Miro 图（真正的框架作为容器 + 便利贴 + 连接器），具有幂等重复数据删除、回滚、撤消和更改命令，使用本地脚本 miro-push.mjs 和环境变量。"
+description_en: "Workshop photos/notes -> Editable Miro diagram (real framework as container + sticky notes + connector) with idempotent deduplication, rollback, undo and change commands, using local script miro-push.mjs and environment variables."
+description_ar: "صور/ملاحظات ورشة العمل -> مخطط Miro قابل للتحرير (إطار حقيقي كحاوية + ملاحظات لاصقة + موصل) مع أوامر إلغاء البيانات المكررة والتراجع والتراجع والتغيير، باستخدام البرنامج النصي المحلي miro-push.mjs ومتغيرات البيئة."
+description_ms: "Foto/nota bengkel -> rajah Miro boleh edit (rangka sebenar sebagai bekas + nota pelekat + penyambung), dengan penyahgandaan idempoten, rollback, undo dan arahan perubahan, menggunakan skrip tempatan miro-push.mjs dan pemboleh ubah persekitaran."
+description_vi: "Ảnh/ghi chú hội thảo -> sơ đồ Miro có thể chỉnh sửa (khung thật làm vùng chứa + ghi chú dán + đường nối), có chống trùng lặp idempotent, hoàn tác, hủy và lệnh thay đổi, dùng script cục bộ miro-push.mjs và biến môi trường."
 
 ---
 

@@ -2,6 +2,10 @@
 name: autotask-mcp
 description: |
   当您需要通过 MCP 服务器与 Datto/Kaseya Autotask PSA 交互（票证、公司、联系人、项目、时间条目、注释、附件和查询）时使用。包括 Docker Compose + 帮助程序脚本，用于在本地拉取/运行 Autotask MCP 服务器并配置所需的环境变量。
+description_en: "Use when you need to interact with Datto/Kaseya Autotask PSA (tickets, companies, contacts, projects, time entries, notes, attachments, and queries) via a MCP server. Includes Docker Compose + helper scripts to pull/run the Autotask MCP server locally and configure the required environment variables."
+description_ar: "استخدم هذه المهارة عندما تحتاج إلى التفاعل مع Datto/Kaseya Autotask PSA (التذاكر والشركات وجهات الاتصال والمشاريع وإدخالات الوقت والملاحظات والمرفقات والاستعلامات) عبر خادم MCP. تتضمن Docker Compose + نصوص مساعدة لسحب/تشغيل خادم Autotask MCP محليًا وتكوين متغيرات البيئة المطلوبة."
+description_ms: "Gunakan apabila anda perlu berinteraksi dengan Datto/Kaseya Autotask PSA (tiket, syarikat, kenalan, projek, entri masa, nota, lampiran dan pertanyaan) melalui pelayan MCP. Termasuk Docker Compose + skrip pembantu untuk menarik/menjalankan pelayan Autotask MCP secara setempat dan mengkonfigurasi pemboleh ubah persekitaran yang diperlukan."
+description_vi: "Dùng khi bạn cần tương tác với Datto/Kaseya Autotask PSA (phiếu, công ty, liên hệ, dự án, mục thời gian, ghi chú, tệp đính kèm và truy vấn) thông qua máy chủ MCP. Bao gồm Docker Compose + tập lệnh trợ giúp để kéo/chạy máy chủ Autotask MCP cục bộ và cấu hình các biến môi trường cần thiết."
 env:
   - name: AUTOTASK_INTEGRATION_CODE
     required: true

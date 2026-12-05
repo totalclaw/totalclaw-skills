@@ -1,6 +1,13 @@
 ---
 name: intelligent-delegation
 description: 可靠的 AI 到 AI 任务委托的 5 阶段框架，受到 Google DeepMind 的“智能 AI 委托”论文 (arXiv 2602.11865) 的启发。包括任务跟踪、子代理性能记录、自动验证、后备链和多轴任务评分。
+description_en: "A 5-stage framework for reliable AI-to-AI task delegation, inspired by Google DeepMind’s “Intelligent AI Delegation” paper (arXiv 2602.11865). Includes task tracking, subagent performance logging, automated verification, fallback chains, and multi-axis task scoring."
+description_ar: >-
+  إطار عمل مكون من 5 مراحل لتفويض مهام الذكاء الاصطناعي إلى الذكاء الاصطناعي بشكل موثوق، مستوحى من ورقة بحثية بعنوان "تفويض الذكاء الاصطناعي الذكي" من Google DeepMind (arXiv 2602.11865). يتضمن تتبع المهام، وتسجيل أداء الوكيل الفرعي، والتحقق الآلي، والسلاسل الاحتياطية، وتسجيل المهام متعددة المحاور.
+description_ms: >-
+  Rangka kerja 5 fasa yang boleh dipercayai untuk pendelegasian tugas AI ke AI, diilhamkan oleh kertas kerja "Intelligent AI Delegation" Google DeepMind (arXiv 2602.11865). Termasuk penjejakan tugas, rakaman prestasi sub-ejen, pengesahan automatik, rantaian sandaran dan penilaian tugas berbilang paksi.
+description_vi: >-
+  Khung 5 giai đoạn đáng tin cậy cho ủy thác tác vụ AI sang AI, lấy cảm hứng từ bài báo "Ủy thác AI thông minh" của Google DeepMind (arXiv 2602.11865). Bao gồm theo dõi tác vụ, ghi nhận hiệu suất tác nhân con, xác minh tự động, chuỗi dự phòng và chấm điểm tác vụ đa trục.
 version: 1.0.0
 author: Kai (@Kai954963046221)
 metadata:

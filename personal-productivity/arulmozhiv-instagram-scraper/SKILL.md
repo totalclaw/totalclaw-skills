@@ -1,6 +1,10 @@
 ---
 name: instagram-scraper
 description: Discover and scrape Instagram profiles from your browser.
+description_zh: "从浏览器中发现并抓取 Instagram 个人资料。"
+description_ar: "اكتشاف واستخراج ملفات Instagram الشخصية من متصفحك."
+description_ms: "Temui dan kikis profil Instagram daripada pelayar anda."
+description_vi: "Khám phá và thu thập hồ sơ Instagram từ trình duyệt của bạn."
 emoji: 📸
 version: 1.0.6
 author: influenza

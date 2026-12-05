@@ -2,6 +2,10 @@
 name: claude-code
 description: |
   在可观察的 tmux 会话中触发 Claude 代码开发任务，具有稳定的启动、进度可见性以及对 OpenClaw 的完成回调。当用户要求通过 Claude Code 运行编码工作并希望通过 SSH 登录、监控进度并在完成后自动收到审核通知时使用。
+description_en: "Trigger a Claude coding task in an observable tmux session, with stable startup, progress visibility, and a completion callback to OpenClaw. Use when the user asks to run coding work via Claude Code and wants to log in over SSH, monitor progress, and automatically receive a review notification on completion."
+description_ar: "شغّل مهام تطوير كود Claude في جلسة tmux قابلة للمراقبة، مع بدء مستقر، ورؤية للتقدم، واستدعاء اكتمال إلى OpenClaw. استخدمه عندما يطلب المستخدم تشغيل عمل برمجي عبر Claude Code ويريد تسجيل الدخول عبر SSH، ومراقبة التقدم، وتلقي إشعار مراجعة تلقائيًا عند الاكتمال."
+description_ms: "Cetuskan tugas pembangunan kod Claude dalam Sesi tmux yang boleh diperhatikan, dengan permulaan yang stabil, keterlihatan kemajuan dan panggil balik penyiapan kepada OpenClaw. Digunakan apabila pengguna meminta kerja pengekodan dijalankan melalui Claude Code dan ingin log masuk melalui SSH, memantau kemajuan dan menerima pemberitahuan semakan secara automatik selepas selesai."
+description_vi: "Kích hoạt tác vụ phát triển mã Claude trong một Phiên tmux có thể quan sát, với khởi động ổn định, hiển thị tiến độ và gọi lại hoàn tất cho OpenClaw. Dùng khi người dùng yêu cầu chạy công việc lập trình qua Claude Code và muốn đăng nhập qua SSH, theo dõi tiến độ và tự động nhận thông báo đánh giá khi hoàn tất."
 
 ---
 

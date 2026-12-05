@@ -1,6 +1,10 @@
 ---
 name: calendar-reminders
 description: 日历提醒管道：围绕 gcalcli（Google 日历）的配置驱动包装器以及通过 vdirsyncer+khal 的可选 CalDAV 源，以及为一次性 OpenClaw 提醒输出 JSON 计划的提醒计划程序。
+description_en: "Calendar reminder pipeline: Configuration-driven wrapper around gcalcli (Google Calendar) and an optional CalDAV source via vdirsyncer+khal, and a reminder scheduler that outputs JSON for one-time reminders."
+description_ar: "مسار تذكير التقويم: غلاف يعتمد على التكوين حول gcalcli (تقويم Google) ومصدر CalDAV اختياري عبر vdirsyncer+khal، ومجدول تذكير يُخرج JSON للتذكيرات لمرة واحدة."
+description_ms: "Saluran peringatan kalendar: pembalut dipacu konfigurasi sekitar gcalcli (Google Calendar) serta sumber CalDAV pilihan melalui vdirsyncer+khal, dan penjadual peringatan yang mengeluarkan pelan JSON untuk peringatan sekali sahaja OpenClaw."
+description_vi: "Đường ống nhắc nhở lịch: trình bao bọc cấu hình quanh gcalcli (Google Calendar) và nguồn CalDAV tùy chọn qua vdirsyncer+khal, cùng bộ lập lịch nhắc nhở xuất kế hoạch JSON cho nhắc nhở OpenClaw một lần."
 
 ---
 

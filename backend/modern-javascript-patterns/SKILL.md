@@ -2,6 +2,10 @@
 name: modern-javascript-patterns
 description: |
   掌握 ES6+ 功能，包括异步/等待、解构、扩展运算符、箭头函数、Promise、模块、迭代器、生成器和函数式编程模式，以编写干净、高效的 JavaScript 代码。在重构遗留代码、实现现代模式或优化 JavaScript 应用程序时使用。
+description_en: "Master ES6+ features, including async/await, destructuring, spread operators, arrow functions, Promises, modules, iterators, generators, and functional programming patterns, to write clean, efficient JavaScript code. Use when refactoring legacy code, implementing modern patterns, or optimizing JavaScript applications."
+description_ar: "أتقن ميزات ES6+ بما في ذلك async/await والتفكيك وعامل الانتشار والدوال السهمية وPromise والوحدات والمكررات والمولّدات وأنماط البرمجة الوظيفية لكتابة كود JavaScript نظيف وفعّال. يُستخدم عند إعادة هيكلة الكود القديم، أو تنفيذ الأنماط الحديثة، أو تحسين تطبيقات JavaScript."
+description_ms: "Kuasai ciri ES6+, termasuk async/await, penyahstrukturan, operator spread, fungsi anak panah, Promise, modul, iterator, penjana dan corak pengaturcaraan berfungsi untuk menulis kod JavaScript yang bersih dan cekap. Gunakan semasa membina semula kod lama, melaksanakan corak moden atau mengoptimumkan aplikasi JavaScript."
+description_vi: "Nắm vững các tính năng ES6+, bao gồm async/await, destructuring, spread operator, arrow function, Promise, module, iterator, generator và các mẫu lập trình hàm, để viết mã JavaScript sạch và hiệu quả. Dùng khi tái cấu trúc mã cũ, triển khai mẫu hiện đại hoặc tối ưu ứng dụng JavaScript."
 
 ---
 

@@ -2,6 +2,10 @@
 name: rose-docker-build
 description: |
   使用 autotools 或 CMake 在 Docker 容器中构建 ROSE 编译器。在设置 ROSE 开发环境、从源代码构建 ROSE 或解决 ROSE 构建问题时使用。 ROSE 需要 GCC 7-10，而大多数现代主机都没有，因此建议采用 Docker 方法。
+description_en: "Build the ROSE compiler in a Docker container using autotools or CMake. Use when setting up a ROSE development environment, building ROSE from source, or troubleshooting ROSE build issues. ROSE requires GCC 7-10, which most modern hosts lack, so the Docker approach is recommended."
+description_ar: "ابنِ مترجم ROSE داخل حاوية Docker باستخدام autotools أو CMake. استخدمه عند إعداد بيئة تطوير ROSE أو بناء ROSE من المصدر أو حل مشكلات بناء ROSE. يتطلب ROSE إصدار GCC 7-10، وهو غير متوفر في معظم المضيفات الحديثة، لذا يُنصح بنهج Docker."
+description_ms: "Bina pengkompil ROSE dalam bekas Docker menggunakan autotools atau CMake. Gunakan untuk menyediakan persekitaran pembangunan ROSE, membina ROSE daripada sumber atau menyelesaikan masalah pembinaan ROSE. ROSE memerlukan GCC 7-10, yang tidak terdapat pada kebanyakan hos moden, jadi pendekatan Docker disyorkan."
+description_vi: "Xây dựng trình biên dịch ROSE trong vùng chứa Docker bằng autotools hoặc CMake. Dùng khi thiết lập môi trường phát triển ROSE Cài đặt, xây dựng ROSE từ mã nguồn hoặc khắc phục sự cố xây dựng ROSE. ROSE cần GCC 7-10, mà hầu hết máy chủ hiện đại không có, vì vậy nên dùng phương pháp Docker."
 
 ---
 

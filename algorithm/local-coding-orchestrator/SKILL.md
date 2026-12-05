@@ -1,6 +1,10 @@
 ---
 name: local-coding-orchestrator
 description: 使用 OpenClaw 作为本地编码 CLI（例如 Codex、Claude Code 和 OpenCode）的主管驱动的编排支架。支持任务记录、生命周期转换、工作程序启动和协调、重试简报、管道预设以及本地编码工作流程的环境感知阻止。
+description_en: "Use OpenClaw as a supervisor-driven orchestration scaffold for native encodings CLI (such as Codex, Claude Code, and OpenCode). Supports task logging, lifecycle transitions, worker launch and coordination, retry briefings, pipeline presets, and context-aware blocking of natively coded Workflow processes."
+description_ar: "استخدم OpenClaw كدعم تنسيق يحركه المشرف للتشفيرات الأصلية CLI (مثل Codex وClaude Code وOpenCode). يدعم تسجيل المهام، وانتقالات دورة الحياة، وإطلاق العامل وتنسيقه، وإعادة محاولة الإحاطات، والإعدادات المسبقة لخطوط الأنابيب، والحظر المدرك للسياق لعمليات سير العمل المشفرة أصلاً."
+description_ms: "Gunakan OpenClaw sebagai perancah orkestrasi dipacu penyelia untuk CLI pengekodan setempat (contohnya Codex, Claude Code dan OpenCode). Menyokong rakaman tugas, peralihan kitaran hayat, pelancaran dan penyelarasan pekerja, taklimat semula, pratetap saluran paip dan penyekatan sedar persekitaran untuk aliran kerja pengekodan setempat."
+description_vi: "Sử dụng OpenClaw làm khung điều phối do người giám sát điều khiển cho CLI lập trình cục bộ (ví dụ Codex, Claude Code và OpenCode). Hỗ trợ ghi nhận tác vụ, chuyển đổi vòng đời, khởi chạy và điều phối worker, tóm tắt thử lại, cài đặt sẵn pipeline và chặn nhận biết môi trường cho quy trình lập trình cục bộ."
 
 ---
 

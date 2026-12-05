@@ -2,6 +2,10 @@
 name: opencode-omo
 version: 0.3.0
 description: 将编码请求转化为已完成的工作。在 OpenCode 中，使用 Prometheus 进行规划，使用 Atlas 执行，并使用 Sisyphus 进行迭代。
+description_en: "Convert coding requests into completed work. In OpenCode, use Prometheus for planning, Atlas for execution, and Sisyphus for iteration."
+description_ar: "تحويل طلبات الترميز إلى عمل مكتمل. في OpenCode، استخدم Prometheus للتخطيط، وAtlas للتنفيذ، وSisyphus للتكرار."
+description_ms: "Tukar permintaan pengekodan kepada kerja yang siap. Dalam OpenCode, gunakan Prometheus untuk perancangan, Atlas untuk pelaksanaan dan Sisyphus untuk lelaran."
+description_vi: "Biến yêu cầu lập trình thành công việc hoàn thành. Trong OpenCode, dùng Prometheus để lập kế hoạch, Atlas để thực thi và Sisyphus để lặp."
 homepage: https://github.com/IISweetHeartII/opencode-omo
 metadata:
   openclaw:

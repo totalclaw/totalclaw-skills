@@ -1,6 +1,10 @@
 ---
 name: aiusd-skill
 description: 用于加密货币交易和账户管理的AIUSD交易和账户管理技能。
+description_en: "AIUSD trading and account management skill for cryptocurrency trading and account management."
+description_ar: "مهارة AIUSD للتداول وإدارة الحسابات، لتداول العملات المشفرة وإدارة الحسابات."
+description_ms: "Kemahiran dagangan dan pengurusan akaun AIUSD untuk dagangan kripto dan pengurusan akaun."
+description_vi: "Kỹ năng giao dịch và quản lý tài khoản AIUSD cho giao dịch tiền mã hóa và quản lý tài khoản."
 license: MIT
 ---
 

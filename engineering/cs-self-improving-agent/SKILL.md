@@ -2,6 +2,10 @@
 name: "self-improving-agent"
 description: |
   将 Claude Code 的自动记忆转化为持久的项目知识。分析 MEMORY.md 的模式，将经过验证的学习推广到 CLAUDE.md 和 .claude/rules/，将重复出现的解决方案提取为可重用的技能。在以下情况下使用：(1) 回顾 Claude 对您的项目的了解，(2) 将模式从笔记升级为强制规则，(3) 将调试解决方案转变为技能，(4) 检查内存健康状况和容量。
+description_en: "Turn Claude Code's auto-memory into persistent project knowledge. Analyze patterns in MEMORY.md, promote validated learnings to CLAUDE.md and .claude/rules/, and extract recurring solutions into reusable skills. Use when: (1) reviewing what Claude knows about your project, (2) promoting patterns from notes to enforced rules, (3) turning debugging solutions into skills, (4) checking memory health and capacity."
+description_ar: "تحويل الذاكرة التلقائية لـ Claude Code إلى معرفة مشروع دائمة. حلّل أنماط MEMORY.md، وعمّم الدروس الموثقة إلى CLAUDE.md و.claude/rules/، واستخرج الحلول المتكررة كمهارات قابلة لإعادة الاستخدام. استخدمها في الحالات التالية: (1) مراجعة ما يعرفه Claude عن مشروعك، (2) ترقية الأنماط من الملاحظات إلى قواعد إلزامية، (3) تحويل حلول التصحيح إلى مهارات، (4) فحص صحة الذاكرة وسعتها."
+description_ms: "Tukar Memori automatik Claude Code kepada pengetahuan projek yang berkekalan. Analisis corak MEMORY.md, promosikan pembelajaran yang disahkan ke CLAUDE.md dan .claude/rules/, ekstrak Penyelesaian penyelesaian berulang sebagai Kemahiran boleh guna semula. Gunakan apabila: (1) menyemak apa yang Claude tahu tentang projek anda, (2) menaik taraf corak daripada nota kepada peraturan wajib, (3) menukar Penyelesaian penyahpepijatan kepada Kemahiran, (4) menyemak kesihatan dan kapasiti memori."
+description_vi: "Chuyển Bộ nhớ tự động của Claude Code thành kiến thức dự án bền vững. Phân tích mẫu trong MEMORY.md, phổ biến các bài học đã kiểm chứng sang CLAUDE.md và .claude/rules/, trích xuất các Giải pháp giải quyết lặp lại thành Kỹ năng tái sử dụng. Dùng khi: (1) xem lại những gì Claude biết về dự án của bạn, (2) nâng cấp mẫu từ ghi chú thành quy tắc bắt buộc, (3) biến Giải pháp gỡ lỗi thành Kỹ năng, (4) kiểm tra sức khỏe và dung lượng bộ nhớ."
 
 ---
 

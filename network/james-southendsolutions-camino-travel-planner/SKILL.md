@@ -1,6 +1,10 @@
 ---
 name: travel-planner
 description: 使用 Camino AI 的旅程规划和路线优化，根据时间预算规划完整的一日游、徒步旅行和多站行程。
+description_en: "Plan complete day tours, hikes and multi-stop itineraries based on your time budget with Camino AI's journey planning and route optimization."
+description_ar: "خطط لجولات يومية كاملة ورحلات المشي لمسافات طويلة ومسارات التوقف المتعددة بناءً على ميزانيتك الزمنية من خلال تخطيط رحلة Camino AI وتحسين المسار."
+description_ms: "Rancang perjalanan sehari penuh, pendakian dan itinerari berbilang hentian berdasarkan bajet masa menggunakan perancangan perjalanan dan pengoptimuman laluan Camino AI."
+description_vi: "Sử dụng lập kế hoạch hành trình và tối ưu hóa tuyến đường của Camino AI để lập kế hoạch chuyến đi trong ngày, đi bộ đường dài và hành trình nhiều điểm dừng dựa trên ngân sách thời gian."
 metadata: {"clawdbot":{"emoji":"✈️","requires":{"env":["CAMINO_API_KEY"],"binaries":["curl","jq"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

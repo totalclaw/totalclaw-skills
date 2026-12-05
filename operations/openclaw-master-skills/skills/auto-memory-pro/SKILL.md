@@ -1,6 +1,10 @@
 ---
 name: auto-memory-pro
 description: "Curate Claude Code's auto-memory into durable project knowledge. Analyze MEMORY.md for patterns, promote proven learnings to CLAUDE.md and .claude/rules/, extract recurring solutions into reusable skills. Use when: (1) reviewing what Claude has learned about your project, (2) graduating a pattern from notes to enforced rules, (3) turning a debugging solution into a skill, (4) checking memory health and capacity."
+description_zh: "将 Claude Code 的自动记忆整理为持久的项目知识。分析 MEMORY.md 中的模式，将经过验证的经验提升到 CLAUDE.md 和 .claude/rules/，将反复出现的解决方案提取为可复用技能。使用场景：(1) 回顾 Claude 对你的项目学到了什么，(2) 将某个模式从笔记升级为强制规则，(3) 将调试解决方案转化为技能，(4) 检查记忆健康状况和容量。"
+description_ar: "نظّم الذاكرة التلقائية لـ Claude Code إلى معرفة مشروع دائمة. حلّل MEMORY.md للكشف عن الأنماط، وارقِ الدروس المثبتة إلى CLAUDE.md و.claude/rules/، واستخرج الحلول المتكررة إلى مهارات قابلة لإعادة الاستخدام. يُستخدم عند: (1) مراجعة ما تعلمه Claude عن مشروعك، (2) ترقية نمط من الملاحظات إلى قواعد مفروضة، (3) تحويل حل تصحيح أخطاء إلى مهارة، (4) فحص صحة الذاكرة وسعتها."
+description_ms: "Kurasi auto-memori Claude Code menjadi pengetahuan projek yang tahan lama. Analisis MEMORY.md untuk corak, naik taraf pembelajaran terbukti ke CLAUDE.md dan .claude/rules/, ekstrak penyelesaian berulang menjadi kemahiran boleh guna semula. Gunakan apabila: (1) menyemak apa yang Claude telah pelajari tentang projek anda, (2) menaik taraf corak daripada nota kepada peraturan dikuatkuasakan, (3) menukar penyelesaian penyahpepijatan menjadi kemahiran, (4) memeriksa kesihatan dan kapasiti memori."
+description_vi: "Chắt lọc bộ nhớ tự động của Claude Code thành kiến thức dự án bền vững. Phân tích MEMORY.md để tìm mẫu, thăng cấp bài học đã được chứng minh lên CLAUDE.md và .claude/rules/, trích xuất giải pháp lặp lại thành skill tái sử dụng. Dùng khi: (1) xem lại những gì Claude đã học về dự án, (2) nâng một mẫu từ ghi chú lên quy tắc bắt buộc, (3) biến giải pháp gỡ lỗi thành skill, (4) kiểm tra sức khỏe và dung lượng bộ nhớ."
 ---
 
 # Self-Improving Agent

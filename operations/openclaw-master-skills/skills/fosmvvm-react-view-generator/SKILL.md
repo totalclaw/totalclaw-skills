@@ -1,6 +1,10 @@
 ---
 name: fosmvvm-react-view-generator
 description: Generate React components that render FOSMVVM ViewModels. Scaffolds ViewModelView pattern with hooks, loading states, and TypeScript types.
+description_zh: "生成渲染 FOSMVVM ViewModel 的 React 组件。使用 hooks、加载状态和 TypeScript 类型搭建 ViewModelView 模式。"
+description_ar: "إنشاء مكونات React تعرض ViewModels من FOSMVVM. يهيّئ نمط ViewModelView مع الخطافات وحالات التحميل وأنواع TypeScript."
+description_ms: "Jana komponen React yang memaparkan ViewModel FOSMVVM. Menyediakan corak ViewModelView dengan cangkuk, keadaan pemuatan dan jenis TypeScript."
+description_vi: "Tạo các component React hiển thị ViewModel FOSMVVM. Khởi tạo mẫu ViewModelView với hook, trạng thái tải và kiểu TypeScript."
 homepage: https://github.com/foscomputerservices/FOSUtilities
 metadata: {"clawdbot": {"emoji": "⚛️", "os": ["darwin", "linux"]}}
 ---

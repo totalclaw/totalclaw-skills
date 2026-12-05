@@ -2,6 +2,10 @@
 name: media-news-digest
 description: |
   生成媒体和娱乐行业新闻摘要。涵盖好莱坞交易（《THR》、《Deadline》、《综艺》）、票房、流媒体、颁奖季、电影节和制作新闻。来自 RSS 源、Twitter/X KOL、Reddit 和网络搜索的四源数据收集。具有重试机制和重复数据删除功能的基于管道的脚本。支持 Discord 和带有 PDF 附件的电子邮件输出。
+description_en: "Generate media and entertainment industry news summaries. Covers Hollywood deals (THR, Deadline, Variety), box office, streaming, awards season, film festivals, and production news. Four-source data collection from RSS feeds, Twitter/X KOLs, Reddit, and web search. Pipeline-based scripts with retry mechanisms and deduplication. Supports Discord and email output with PDF attachments."
+description_ar: "توليد ملخصات أخبار الإعلام والترفيه. يغطي صفقات هوليوود (THR وDeadline وفارايتي) وشباك التذاكر والبث ومن موسم الجوائز والمهرجانات وأخبار الإنتاج. جمع بيانات من أربعة مصادر: خلاصات RSS ومؤثري Twitter/X وReddit والبحث على الويب. سكربتات قائمة على خط أنابيب مع آلية إعادة المحاولة وإزالة التكرار. يدعم مخرجات Discord والبريد الإلكتروني مع مرفقات PDF."
+description_ms: "Jana ringkasan berita industri media dan hiburan. Merangkumi urus niaga Hollywood (THR, Deadline, Variety), box office, penstriman, musim anugerah, festival filem dan berita produksi. Pengumpulan data empat sumber daripada suapan RSS, KOL Twitter/X, Reddit dan carian web. Skrip berasaskan saluran paip dengan mekanisme cuba semula dan penyahduplikasian. Menyokong Discord dan output e-mel dengan lampiran PDF."
+description_vi: "Tạo bản tóm tắt tin tức ngành truyền thông và giải trí. Bao gồm giao dịch Hollywood (THR, Deadline, Variety), phòng vé, phát trực tuyến, mùa giải thưởng, liên hoan phim và tin tức sản xuất. Thu thập dữ liệu bốn nguồn từ nguồn RSS, KOL Twitter/X, Reddit và tìm kiếm web. Script dựa trên pipeline với cơ chế thử lại và loại bỏ dữ liệu trùng lặp. Hỗ trợ Discord và đầu ra email kèm tệp đính kèm PDF."
 version: "2.1.1"
 homepage: https://github.com/draco-agent/media-news-digest
 source: https://github.com/draco-agent/media-news-digest

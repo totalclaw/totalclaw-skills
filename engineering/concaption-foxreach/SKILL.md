@@ -1,6 +1,10 @@
 ---
 name: foxreach
 description: 管理 FoxReach 冷电子邮件外展 — 潜在客户、营销活动、序列、模板、电子邮件帐户、收件箱和分析。当用户要求创建潜在客户、管理营销活动、检查分析、发送外展、管理电子邮件序列或与 FoxReach API 相关的任何内容时使用。
+description_en: "Manage FoxReach cold email outreach—leads, campaigns, sequences, templates, email accounts, inboxes, and analytics. Used when a user asks to create leads, manage campaigns, check analytics, send outreach, manage email sequences, or anything related to FoxReach API."
+description_ar: "إدارة التواصل عبر البريد الإلكتروني البارد من FoxReach - العملاء المتوقعون والحملات والتسلسلات والقوالب وحسابات البريد الإلكتروني وصناديق البريد الوارد والتحليلات. يُستخدم عندما يطلب المستخدم إنشاء عملاء متوقعين، أو إدارة الحملات، أو التحقق من التحليلات، أو إرسال التوعية، أو إدارة تسلسلات البريد الإلكتروني، أو أي شيء متعلق بـ FoxReach API."
+description_ms: "Urus jangkauan e-mel sejuk FoxReach — prospek, kempen, jujukan, templat, akaun e-mel, peti masuk dan analitik. Gunakan apabila pengguna meminta untuk mencipta prospek, mengurus kempen, menyemak analitik, menghantar jangkauan, mengurus jujukan e-mel atau apa-apa berkaitan FoxReach API."
+description_vi: "Quản lý hoạt động tiếp cận email lạnh FoxReach — khách hàng tiềm năng, chiến dịch, chuỗi, mẫu, tài khoản email, hộp thư đến và phân tích. Sử dụng khi người dùng yêu cầu tạo khách hàng tiềm năng, quản lý chiến dịch, kiểm tra phân tích, gửi tiếp cận, quản lý chuỗi email hoặc bất kỳ nội dung nào liên quan đến FoxReach API."
 argument-hint: "[resource] [action] [options]"
 allowed-tools: Bash(python *), Bash(cd *), Bash(FOXREACH_API_KEY=* python *), Read, Grep, Glob
 ---

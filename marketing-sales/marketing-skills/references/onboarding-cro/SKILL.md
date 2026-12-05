@@ -1,6 +1,12 @@
 ---
 name: onboarding-cro
 description: When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions "onboarding flow," "activation rate," "user activation," "first-run experience," "empty states," "onboarding checklist," "aha moment," or "new user experience." For signup/registration optimization, see signup-flow-cro. For ongoing email sequences, see email-sequence.
+description_zh: "当用户想要优化注册后的新手引导、用户激活、首次使用体验或价值实现时间时使用。也适用于用户提到“新手引导流程”“激活率”“用户激活”“首次使用体验”“空状态”“新手引导清单”“顿悟时刻”或“新用户体验”时。关于注册/登记优化，请参见 signup-flow-cro。关于持续的邮件序列，请参见 email-sequence。"
+description_ar: "عندما يرغب المستخدم في تحسين الإعداد بعد التسجيل أو تفعيل المستخدم أو تجربة الاستخدام الأولى أو الوقت حتى تحقيق القيمة. استخدمها أيضًا عندما يذكر المستخدم «تدفق الإعداد» أو «معدل التفعيل» أو «تفعيل المستخدم» أو «تجربة الاستخدام الأولى» أو «الحالات الفارغة» أو «قائمة التحقق للإعداد» أو «لحظة الإلهام» أو «تجربة المستخدم الجديد». لتحسين التسجيل/الاشتراك، راجع signup-flow-cro. للتسلسلات البريدية المستمرة، راجع email-sequence."
+description_ms: >-
+  Apabila pengguna ingin mengoptimumkan onboarding selepas pendaftaran, pengaktifan pengguna, pengalaman kali pertama atau masa-ke-nilai. Juga gunakan apabila pengguna menyebut "onboarding flow," "activation rate," "user activation," "first-run experience," "empty states," "onboarding checklist," "aha moment," atau "new user experience." Untuk pengoptimuman pendaftaran, lihat signup-flow-cro. Untuk urutan e-mel berterusan, lihat email-sequence.
+description_vi: >-
+  Khi người dùng muốn tối ưu onboarding sau đăng ký, kích hoạt người dùng, trải nghiệm lần đầu hoặc thời gian đến giá trị. Cũng dùng khi người dùng nhắc đến "onboarding flow," "activation rate," "user activation," "first-run experience," "empty states," "onboarding checklist," "aha moment" hoặc "new user experience." Để tối ưu đăng ký/đăng ký tài khoản, xem signup-flow-cro. Để chuỗi email liên tục, xem email-sequence.
 ---
 
 # Onboarding CRO

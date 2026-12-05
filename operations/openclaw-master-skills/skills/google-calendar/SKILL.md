@@ -1,6 +1,10 @@
 ---
 name: google-calendar
 description: Interact with Google Calendar via the Google Calendar API – list upcoming events, create new events, update or delete them. Use this skill when you need programmatic access to your calendar from OpenClaw.
+description_zh: "通过 Google Calendar API 与 Google 日历交互——列出即将到来的事件、创建新事件、更新或删除事件。当你需要从 TotalClaw 以编程方式访问日历时使用此技能。"
+description_ar: "تفاعل مع Google Calendar عبر Google Calendar API – اعرض الأحداث القادمة، وأنشئ أحداثًا جديدة، وحدّثها أو احذفها. استخدم هذه المهارة عندما تحتاج إلى وصول برمجي إلى تقويمك من TotalClaw."
+description_ms: "Berinteraksi dengan Google Calendar melalui API Google Calendar – senaraikan acara akan datang, cipta acara baharu, kemas kini atau padamkannya. Gunakan kemahiran ini apabila anda memerlukan akses programatik kepada kalendar anda daripada TotalClaw."
+description_vi: "Tương tác với Google Calendar qua API Google Calendar – liệt kê sự kiện sắp tới, tạo sự kiện mới, cập nhật hoặc xóa chúng. Dùng kỹ năng này khi bạn cần truy cập lập trình vào lịch từ TotalClaw."
 ---
 
 # Google Calendar Skill

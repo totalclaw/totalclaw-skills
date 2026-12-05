@@ -2,6 +2,10 @@
 name: ColorKit
 description: |
   ColorKit 的专家指导，这是一个用于高级颜色操作、转换和可访问性管理的 Swift 库。当开发人员提及以下内容时使用：(1) CKColor、CKBlendMode、CKAPCA、(2) 色彩空间转换（OKLAB、Display P3、sRGB）、(3) WCAG 或 APCA 对比度检查、(4) 十六进制颜色初始化、(5) 深色模式的动态/自适应颜色、(6) 感知色域映射。
+description_en: "Expert guidance for ColorKit, a Swift library for advanced color manipulation, conversion, and accessibility management. Use when developers mention: (1) CKColor, CKBlendMode, CKAPCA, (2) color space conversion (OKLAB, Display P3, sRGB), (3) WCAG or APCA contrast checks, (4) hex color initialization, (5) dynamic/adaptive colors for dark mode, (6) perceptual gamut mapping."
+description_ar: "إرشادات خبير من ColorKit، وهي مكتبة Swift لمعالجة الألوان المتقدمة والتحويل وإدارة إمكانية الوصول. استخدمها عندما يذكر المطورون: (1) CKColor وCKBlendMode وCKAPCA، (2) تحويل فضاءات الألوان (OKLAB وDisplay P3 وsRGB)، (3) فحص التباين WCAG أو APCA، (4) تهيئة الألوان السداسية العشرية، (5) الألوان الديناميكية/التكيفية للوضع الداكن، (6) تعيين التدرج اللوني الإدراكي."
+description_ms: "Panduan Pakar untuk ColorKit, pustaka Swift untuk manipulasi warna lanjutan, penukaran dan pengurusan kebolehcapaian. Digunakan apabila pembangun menyebut: (1) CKColor, CKBlendMode, CKAPCA, (2) penukaran ruang warna (OKLAB, Display P3, sRGB), (3) semakan kontras WCAG atau APCA, (4) permulaan warna heksadesimal, (5) warna dinamik/adaptif mod gelap, (6) pemetaan gamut persepsi."
+description_vi: "Hướng dẫn Chuyên gia của ColorKit, đây là thư viện Swift dùng cho thao tác màu nâng cao, chuyển đổi và quản lý khả năng truy cập. Sử dụng khi nhà phát triển đề cập đến: (1) CKColor, CKBlendMode, CKAPCA, (2) chuyển đổi không gian màu (OKLAB, Display P3, sRGB), (3) kiểm tra độ tương phản WCAG hoặc APCA, (4) khởi tạo màu hex, (5) màu động/thích ứng cho chế độ tối, (6) ánh xạ gam màu cảm nhận."
 
 ---
 # ColorKit Skill

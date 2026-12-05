@@ -1,6 +1,10 @@
 ---
 name: agent-orchestration-multi-agent-optimize
 description: 通过协调分析、工作负载分配和成本感知编排来优化多代理系统。在提高代理性能、吞吐量或可靠性时使用。
+description_en: "Optimize multi-agent systems with coordinated analytics, workload distribution, and cost-aware orchestration. Use when improving agent performance, throughput, or reliability."
+description_ar: "قم بتحسين الأنظمة متعددة الوكلاء من خلال التحليلات المنسقة وتوزيع عبء العمل والتنسيق المراعي للتكلفة. يُستخدم عند تحسين أداء الوكيل أو الإنتاجية أو الموثوقية."
+description_ms: "Optimumkan sistem berbilang ejen melalui penyelarasan analisis, pengagihan beban kerja dan orkestrasi peka kos. Gunakan apabila meningkatkan prestasi, daya pemprosesan atau kebolehpercayaan ejen."
+description_vi: "Tối ưu hóa hệ thống đa tác nhân thông qua điều phối phân tích, phân bổ khối lượng công việc và điều phối nhận biết chi phí. Sử dụng khi cải thiện hiệu suất, thông lượng hoặc độ tin cậy của tác nhân."
 
 ---
 

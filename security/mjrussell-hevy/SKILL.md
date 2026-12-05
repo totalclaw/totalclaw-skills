@@ -1,6 +1,10 @@
 ---
 name: hevy
 description: 从 Hevy 查询锻炼数据，包括锻炼、例程、练习和历史记录。当用户询问他们的锻炼、健身课程、锻炼进度或健身习惯时使用。
+description_en: "Query workout data from Hevy, including workouts, routines, exercises, and history. Use when users ask about their workouts, fitness classes, workout progress, or fitness habits."
+description_ar: "الاستعلام عن بيانات التمرين من Hevy، بما في ذلك التدريبات والروتينات والتمارين والتاريخ. يُستخدم عندما يسأل المستخدمون عن التدريبات أو فصول اللياقة البدنية أو تقدم التمرين أو عادات اللياقة البدنية."
+description_ms: "Siasat data senaman daripada Hevy, termasuk senaman, rutin, latihan dan sejarah. Gunakan apabila pengguna bertanya tentang senaman, kelas kecergasan, kemajuan senaman atau tabiat kecergasan mereka."
+description_vi: "Truy vấn dữ liệu tập luyện từ Hevy, bao gồm bài tập, giáo án, động tác và lịch sử. Sử dụng khi người dùng hỏi về bài tập, buổi tập thể dục, tiến độ tập luyện hoặc thói quen thể dục của họ."
 homepage: https://hevy.com
 metadata:
   clawdbot:

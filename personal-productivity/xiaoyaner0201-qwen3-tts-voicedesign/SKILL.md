@@ -2,6 +2,10 @@
 name: qwen3-tts
 description: |
   使用 Qwen3-TTS VoiceDesign 进行文本转语音。通过自然语言描述+基于种子的音色固定来设计自定义声音。包括兼容 OpenAI 的 API 服务器、一键设置和批量种子探索工具。在生成语音、设计声音或向 OpenClaw 添加 TTS 时使用。
+description_en: "Text-to-speech with Qwen3-TTS VoiceDesign. Design custom voices via natural language descriptions plus seed-based timbre pinning. Includes an OpenAI-compatible API server, one-click setup, and batch seed exploration tools. Use when generating speech, designing voices, or adding TTS to OpenClaw."
+description_ar: "استخدم Qwen3-TTS VoiceDesign لتحويل النص إلى كلام. صمّم أصواتًا مخصصة عبر وصف باللغة الطبيعية + تثبيت نبرة قائم على البذرة. يتضمن خادم API متوافق مع OpenAI، وإعدادًا بنقرة واحدة، وأدوات استكشاف بذور دفعةً واحدة. استخدمه عند توليد الكلام أو تصميم الأصوات أو إضافة TTS إلى OpenClaw."
+description_ms: "Gunakan Qwen3-TTS VoiceDesign untuk teks ke pertuturan. Reka suara tersuai melalui penerangan bahasa semula jadi + penetapan timbre berasaskan benih. Termasuk pelayan API yang serasi dengan OpenAI, Tetapan satu klik dan alat penerokaan benih kelompok. Gunakan semasa menjana pertuturan, mereka bentuk suara atau menambah TTS ke OpenClaw."
+description_vi: "Sử dụng Qwen3-TTS VoiceDesign để chuyển văn bản thành giọng nói. Thiết kế giọng nói tùy chỉnh qua mô tả ngôn ngữ tự nhiên + cố định âm sắc dựa trên hạt giống. Bao gồm máy chủ API tương thích OpenAI, Cài đặt một chạm và công cụ khám phá hạt giống hàng loạt. Dùng khi tạo giọng nói, thiết kế giọng nói hoặc thêm TTS vào OpenClaw."
 
 ---
 

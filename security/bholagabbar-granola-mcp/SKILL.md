@@ -2,6 +2,10 @@
 name: granola
 description: |
   通过 MCP (mcporter) 访问 Granola AI 会议记录。查询会议、按日期范围列出、获取完整详细信息并提取逐字记录。当用户询问会议记录、讨论内容、行动项目、决策或会议中的任何内容时使用。当调用因身份验证错误而失败时，还可以处理 OAuth 令牌刷新。
+description_en: "Access Granola AI meeting notes via MCP (mcporter). Query meetings, list by date range, get full details, and extract verbatim transcripts. Use when users ask about meeting notes, discussion content, action items, decisions, or anything from a meeting. Also handles OAuth token refresh when calls fail with authentication errors."
+description_ar: "الوصول إلى محاضر اجتماعات Granola AI عبر MCP (mcporter). الاستعلام عن الاجتماعات، والسرد حسب نطاق التاريخ، والحصول على التفاصيل الكاملة، واستخراج النصوص الحرفية. يُستخدم عندما يسأل المستخدم عن محاضر الاجتماعات أو ما تمت مناقشته أو بنود العمل أو القرارات أو أي شيء في الاجتماع. يتعامل أيضًا مع تحديث رمز OAuth عند فشل الاستدعاء بسبب خطأ في المصادقة."
+description_ms: "Akses nota mesyuarat Granola AI melalui MCP (mcporter). Tanya mesyuarat, senaraikan mengikut julat tarikh, dapatkan butiran penuh dan ekstrak transkrip verbatim. Gunakan apabila pengguna bertanya tentang nota mesyuarat, kandungan perbincangan, item tindakan, keputusan atau apa-apa dalam mesyuarat. Juga mengendalikan penyegaran token OAuth apabila panggilan gagal disebabkan ralat pengesahan."
+description_vi: "Truy cập biên bản cuộc họp Granola AI thông qua MCP (mcporter). Truy vấn cuộc họp, liệt kê theo khoảng ngày, lấy chi tiết đầy đủ và trích xuất bản ghi nguyên văn. Sử dụng khi người dùng hỏi về biên bản cuộc họp, nội dung thảo luận, mục hành động, quyết định hoặc bất kỳ nội dung nào trong cuộc họp. Cũng xử lý việc làm mới token OAuth khi lệnh gọi thất bại do lỗi xác thực."
 metadata:
   openclaw:
     requires:

@@ -8,6 +8,10 @@ description: |
   并主动提出自动化、修复和项目想法的建议。
   v1.4.0：项目跟踪、语义重复数据删除、批量反馈、档案检索、温和提醒。
   所有型号均通过 OpenRouter Cloud。跨平台：Linux + Windows。
+description_en: "Autonomous three-layer memory with proactivity, project tracking, and social intelligence. Ingests OpenClaw conversations, extracts knowledge + emotion, and proactively suggests automations, fixes, and project ideas. v1.4.0: project tracking, semantic deduplication, batch feedback, archive retrieval, gentle reminders. All models via OpenRouter Cloud. Cross-platform: Linux + Windows."
+description_ar: "ذاكرة ذاتية ثلاثية الطبقات مع المبادرة وتتبع المشاريع والذكاء الاجتماعي. تستوعب محادثات OpenClaw، وتستخرج المعرفة + المشاعر، وتقترح بشكل استباقي الأتمتة والإصلاحات وأفكار المشاريع. v1.4.0: تتبع المشاريع، وإزالة التكرار الدلالي، والتغذية الراجعة المجمعة، واسترجاع الأرشيف، والتذكيرات اللطيفة. جميع النماذج عبر OpenRouter Cloud. عبر المنصات: Linux + Windows."
+description_ms: "Memori tiga lapis autonomi dengan sifat proaktif, penjejakan projek dan kecerdasan sosial. Menyerap OpenClaw Sembang, mengekstrak pengetahuan + sentimen, dan mencadangkan automasi, pembaikan dan idea projek secara proaktif. v1.4.0: penjejakan projek, penyahduaan semantik, maklum balas kelompok, pengambilan arkib, peringatan lembut. Semua model melalui OpenRouter Cloud. Merentas platform: Linux + Windows."
+description_vi: "Bộ nhớ ba tầng tự chủ với tính chủ động, theo dõi dự án và trí tuệ xã hội. Tiếp nhận OpenClaw Trò chuyện, trích xuất tri thức + cảm xúc, và chủ động đề xuất tự động hóa, sửa chữa và ý tưởng dự án. v1.4.0: theo dõi dự án, khử trùng lặp ngữ nghĩa, phản hồi hàng loạt, truy xuất hồ sơ, nhắc nhở nhẹ nhàng. Tất cả mô hình qua OpenRouter Cloud. Đa nền tảng: Linux + Windows."
 metadata:
   openclaw:
     requires:

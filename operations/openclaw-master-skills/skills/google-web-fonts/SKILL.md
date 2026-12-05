@@ -1,6 +1,10 @@
 ---
 name: google-web-fonts
 description: Use the Google Fonts API to add fonts to web pages.
+description_zh: "使用 Google Fonts API 向网页添加字体。"
+description_ar: "استخدم Google Fonts API لإضافة الخطوط إلى صفحات الويب."
+description_ms: "Gunakan API Google Fonts untuk menambah fon pada halaman web."
+description_vi: "Dùng API Google Fonts để thêm phông chữ vào trang web."
 ---
 
 # Google Web Fonts

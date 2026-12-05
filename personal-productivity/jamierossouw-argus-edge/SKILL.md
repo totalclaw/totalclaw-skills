@@ -3,6 +3,10 @@ name: argus-edge
 version: 1.0.0
 description: |
   阿格斯式预测市场边缘检测和投注策略。根据 TA 隐含概率与市场赔率计算预期值，通过凯利准则确定赌注大小，并应用新鲜度/共识防护。经验证，主要（新）Polymarket 投注胜率为 77.8%。用于预测市场投注、EV 计算、Polymarket 策略或做市。
+description_en: "Argus-style prediction market edge detection and betting strategy. Calculates expected value from TA-implied probability vs. market odds, sizes bets via the Kelly criterion, and applies freshness/consensus guards. Validated at a 77.8% win rate on primary (new) Polymarket bets. Use for prediction market betting, EV calculation, Polymarket strategy, or market making."
+description_ar: "كشف الحواف في أسواق التنبؤ على طريقة Argus واستراتيجية المراهنة. يحسب القيمة المتوقعة من الاحتمال الضمني لـ TA مقابل احتمالات السوق، ويحدد حجم الرهان بمعيار كيلي، ويطبق ضوابط الحداثة/الإجماع. مُثبت بمعدل فوز 77.8% في المراهنات الأساسية (الجديدة) على Polymarket. يُستخدم للمراهنة في أسواق التنبؤ أو حساب EV أو استراتيجية Polymarket أو صناعة السوق."
+description_ms: "Pengesanan tepi dan strategi pertaruhan pasaran ramalan gaya Argus. Kira nilai jangkaan berdasarkan kebarangkalian tersirat TA dan odds pasaran, tentukan saiz pertaruhan melalui kriteria Kelly, dan gunakan perlindungan kesegaran/konsensus. Disahkan, kadar kemenangan pertaruhan Polymarket utama (baharu) ialah 77.8%. Untuk pertaruhan pasaran ramalan, pengiraan EV, strategi Polymarket atau pembuatan pasaran."
+description_vi: "Phát hiện lợi thế thị trường dự đoán kiểu Argus và chiến lược đặt cược. Tính giá trị kỳ vọng dựa trên xác suất ngầm định từ TA và tỷ lệ cược thị trường, xác định quy mô cược theo tiêu chí Kelly, áp dụng bảo vệ độ mới/đồng thuận. Đã xác minh tỷ lệ thắng 77,8% trên các cược Polymarket chính (mới). Dùng cho đặt cược thị trường dự đoán, tính EV, chiến lược Polymarket hoặc tạo lập thị trường."
 author: JamieRossouw
 tags: [polymarket, prediction-markets, edge, kelly, betting-strategy, ev, crypto]
 ---

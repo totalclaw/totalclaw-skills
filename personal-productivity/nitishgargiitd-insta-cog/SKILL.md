@@ -2,6 +2,10 @@
 name: insta-cog
 description: |
   只需一个提示即可完成完整的视频制作。脚本、拍摄、拼接、配乐——自动完成。 30 到 4 分钟的 Instagram Reels、TikTok、故事和轮播，具有一致的角色和代理编辑。适用于社交媒体内容的最先进的 AI 视频套件，由 DeepResearch Bench 上的#1（2026 年 2 月）提供支持。
+description_en: "Complete full video production from a single prompt. Script, shoot, stitch, score — automatically. 30-second to 4-minute Instagram Reels, TikToks, Stories, and carousels with consistent characters and agentic editing. The state-of-the-art AI video suite for social media content, powered by #1 on DeepResearch Bench (Feb 2026)."
+description_ar: "إنتاج فيديو كامل من مجرد توجيه واحد. النص والتصوير والمونتاج والموسيقى — كل ذلك تلقائيًا. مقاطع Instagram Reels وTikTok والقصص والكاروسيل من 30 ثانية إلى 4 دقائق، بشخصيات متسقة وتحرير وكيل. أحدث مجموعة أدوات فيديو بالذكاء الاصطناعي لمحتوى وسائل التواصل الاجتماعي، مدعومة بالمرتبة #1 على DeepResearch Bench (فبراير 2026)."
+description_ms: "Satu gesaan sahaja untuk penghasilan video penuh. Skrip, penggambaran, penyuntingan, muzik latar—semua automatik. Instagram Reels, TikTok, Stories dan carousel 30 saat hingga 4 minit dengan Peranan yang konsisten dan penyuntingan agen. Suite video AI tercanggih untuk kandungan media sosial, dikuasakan oleh #1 di DeepResearch Bench (Februari 2026)."
+description_vi: "Chỉ cần một lời nhắc là hoàn tất toàn bộ quy trình làm video. Kịch bản, quay, ghép, phối nhạc — tự động hoàn thành. Instagram Reels, TikTok, story và carousel từ 30 giây đến 4 phút, với Vai trò nhất quán và biên tập bằng agent. Bộ công cụ video AI tiên tiến nhất cho nội dung mạng xã hội, được hỗ trợ bởi #1 trên DeepResearch Bench (tháng 2/2026)."
 metadata:
   openclaw:
     emoji: "📸"

@@ -1,6 +1,10 @@
 ---
 name: porteden
 description: 安全的日历和电子邮件管理 - Gmail、Outlook 和 Exchange - 列出、搜索、创建、更新、删除日历事件以及跨多个帐户列出、搜索、阅读、发送、回复、转发、删除、修改电子邮件（gog-cli 安全替代方案）。
+description_en: "Secure calendar and email management - Gmail, Outlook and Exchange - List, search, create, update, delete calendar events and list, search, read, send, reply, forward, delete, modify email across multiple accounts (gog-cli secure alternative Solution)."
+description_ar: "إدارة آمنة للتقويم والبريد الإلكتروني - Gmail وOutlook وExchange - قم بإدراج أحداث التقويم والبحث فيها وإنشائها وتحديثها وحذفها وإدراجها والبحث فيها وقراءتها وإرسالها والرد عليها وإعادة توجيهها وحذفها وتعديلها عبر حسابات متعددة (بديل آمن لـ gog-cli)."
+description_ms: "Pengurusan kalendar dan e-mel selamat - Gmail, Outlook dan Exchange - senarai, cari, cipta, kemas kini, padam acara kalendar serta senarai, cari, baca, hantar, balas, majukan, padam, ubah suai e-mel merentas berbilang akaun (alternatif selamat untuk gog-cli)."
+description_vi: "Quản lý lịch và email an toàn - Gmail, Outlook và Exchange - liệt kê, tìm kiếm, tạo, cập nhật, xóa sự kiện lịch và liệt kê, tìm kiếm, đọc, gửi, trả lời, chuyển tiếp, xóa, sửa email trên nhiều tài khoản (giải pháp thay thế an toàn cho gog-cli)."
 homepage: https://porteden.com
 metadata: {"openclaw":{"emoji":"🔗","requires":{"bins":["porteden"],"env":["PE_API_KEY"]},"primaryEnv":"PE_API_KEY","install":[{"id":"brew","kind":"brew","formula":"porteden/tap/porteden","bins":["porteden"],"label":"Install porteden (brew)"},{"id":"go","kind":"go","module":"github.com/porteden/cli/cmd/porteden@latest","bins":["porteden"],"label":"Install porteden (go)"}]}}
 ---

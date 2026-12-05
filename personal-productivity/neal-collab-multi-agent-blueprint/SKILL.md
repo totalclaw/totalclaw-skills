@@ -2,6 +2,10 @@
 name: multi-agent-blueprint
 version: 2.0.0
 description: 经过生产测试的蓝图，用于在 OpenClaw 中构建 5-10 个代理团队，具有跨代理路由、Telegram 集成和基于角色的架构
+description_en: "Production-tested blueprint for building a team of 5-10 agents in OpenClaw with cross-agent routing, Telegram integration, and architecture based on Role"
+description_ar: "مخطط تم اختباره على الإنتاج لبناء فريق من 5 إلى 10 وكلاء في OpenClaw مع التوجيه عبر الوكلاء، وتكامل Telegram، والهندسة المعمارية المستندة إلى دور"
+description_ms: "Cetak biru teruji pengeluaran untuk membina pasukan 5-10 ejen dalam OpenClaw, dengan penghalaan merentas ejen, integrasi Telegram dan seni bina berasaskan Peranan"
+description_vi: "Bản thiết kế đã qua kiểm thử sản xuất, dùng để xây dựng nhóm 5-10 tác nhân trong OpenClaw, với định tuyến giữa các tác nhân, tích hợp Telegram và kiến trúc dựa trên Vai trò"
 emoji: 🏗️
 tags:
   - multi-agent

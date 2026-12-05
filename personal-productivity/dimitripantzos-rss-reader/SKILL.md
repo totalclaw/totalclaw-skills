@@ -1,6 +1,10 @@
 ---
 name: rss-reader
 description: 监控 RSS 和 Atom 源以进行内容研究。跟踪博客、新闻网站、时事通讯和任何源。在监控竞争对手、跟踪行业新闻、寻找内容创意或构建个人新闻聚合器时使用。支持带有类别、过滤器和摘要的多个提要。
+description_en: "Monitor RSS and Atom feeds for content research. Track blogs, news sites, newsletters and any source. Use when monitoring competitors, tracking industry news, looking for content ideas, or building a personal news aggregator. Supports multiple feeds with categories, filters and summaries."
+description_ar: "مراقبة خلاصات RSS وAtom للبحث في المحتوى. تتبع المدونات والمواقع الإخبارية والنشرات الإخبارية وأي مصدر. يُستخدم عند مراقبة المنافسين، أو تتبع أخبار الصناعة، أو البحث عن أفكار للمحتوى، أو إنشاء مجمع أخبار شخصي. يدعم خلاصات متعددة مع الفئات والمرشحات والملخصات."
+description_ms: "Pantau suapan RSS dan Atom untuk penyelidikan kandungan. Jejak blog, laman berita, surat berita dan mana-mana suapan. Gunakan semasa memantau pesaing, menjejak berita industri, mencari idea kandungan atau membina pengagregat berita peribadi. Menyokong berbilang suapan dengan kategori, penapis dan ringkasan."
+description_vi: "Giám sát nguồn RSS và Atom để nghiên cứu nội dung. Theo dõi blog, trang tin tức, bản tin và mọi nguồn. Dùng khi giám sát đối thủ, theo dõi tin tức ngành, tìm ý tưởng nội dung hoặc xây dựng trình tổng hợp tin tức cá nhân. Hỗ trợ nhiều nguồn cấp với danh mục, bộ lọc và tóm tắt."
 
 ---
 

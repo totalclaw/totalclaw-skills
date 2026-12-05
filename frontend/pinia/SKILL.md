@@ -1,6 +1,10 @@
 ---
 name: pinia
 description: Pinia官方Vue状态管理库，类型安全且可扩展。在定义存储、使用状态/获取器/操作或在 Vue 应用程序中实现存储模式时使用。
+description_en: "Pinia official Vue state management library, type safe and extensible. Used when defining storage, using state/getters/operations, or implementing storage patterns in Vue applications."
+description_ar: "مكتبة إدارة الدولة الرسمية Pinia Vue، اكتب آمنة وقابلة للتوسيع. يُستخدم عند تعريف التخزين، أو استخدام الحالة/الحروف/العمليات، أو تنفيذ أنماط التخزين في تطبيقات Vue."
+description_ms: "Pustaka pengurusan keadaan rasmi Pinia Vue, selamat jenis dan boleh dikembangkan. Gunakan semasa mentakrifkan stor, menggunakan keadaan/getter/tindakan atau melaksanakan corak stor dalam aplikasi Vue."
+description_vi: "Thư viện quản lý trạng thái chính thức Vue của Pinia, an toàn kiểu và có thể mở rộng. Dùng khi định nghĩa store, sử dụng state/getter/action hoặc triển khai mẫu store trong ứng dụng Vue."
 metadata:
   author: Anthony Fu
   version: "2026.1.28"

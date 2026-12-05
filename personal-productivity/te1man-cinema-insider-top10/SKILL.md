@@ -1,6 +1,10 @@
 ---
 name: cinema_insider_top10
 description: 利用先进的人工智能聚合和交叉引用对十大影视行业新闻进行专业分析摘要。
+description_en: "Professionally analyzed summaries of the top ten film and television industry news using advanced artificial intelligence aggregation and cross-referencing."
+description_ar: "ملخصات تم تحليلها بشكل احترافي لأفضل عشرة أخبار في صناعة السينما والتلفزيون باستخدام تجميع الذكاء الاصطناعي المتقدم والإسناد الترافقي."
+description_ms: "Ringkasan analisis profesional sepuluh berita teratas industri filem dan TV menggunakan pengagregatan AI termaju dan rujukan silang."
+description_vi: "Tổng hợp và phân tích chuyên nghiệp top 10 tin tức ngành điện ảnh và truyền hình bằng AI tiên tiến, có đối chiếu chéo."
 tags: cinema, movies, tv, production, Hollywood, analytics
 ---
 

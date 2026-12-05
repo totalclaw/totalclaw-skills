@@ -1,6 +1,10 @@
 ---
 name: local-places
 description: Search for places (restaurants, cafes, etc.) via Google Places API proxy on localhost.
+description_zh: "通过本地 localhost 上的 Google Places API 代理搜索地点（餐厅、咖啡馆等）。"
+description_ar: "ابحث عن الأماكن (المطاعم والمقاهي وغيرها) عبر وكيل Google Places API على localhost."
+description_ms: "Cari tempat (restoran, kafe, dll.) melalui proksi API Google Places pada localhost."
+description_vi: "Tìm kiếm địa điểm (nhà hàng, quán cà phê, v.v.) qua proxy Google Places API trên localhost."
 homepage: https://github.com/Hyaxia/local_places
 metadata: {"clawdbot":{"emoji":"📍","requires":{"bins":["uv"],"env":["GOOGLE_PLACES_API_KEY"]},"primaryEnv":"GOOGLE_PLACES_API_KEY"}}
 ---

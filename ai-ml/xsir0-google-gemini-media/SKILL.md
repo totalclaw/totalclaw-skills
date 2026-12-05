@@ -1,6 +1,13 @@
 ---
 name: google-gemini-media
 description: 使用 Gemini API（Nano Banana 图像生成、Veo 视频、Gemini TTS 语音和音频理解）提供端到端多模式媒体工作流程和代码模板，以实现“生成 + 理解”。
+description_en: >-
+  Provides end-to-end multimodal media Workflow programs and code templates for "generate + understand" using Gemini API (Nano Banana image generation, Veo video, Gemini TTS speech and audio understanding).
+description_ar: >-
+  يوفر برامج وسائط متعددة الوسائط شاملة سير العمل وقوالب التعليمات البرمجية "لإنشاء + فهم" باستخدام Gemini API (إنشاء صور Nano Banana، وVeo video، وGemini TTS وفهم الكلام والصوت).
+description_ms: >-
+  Sediakan aliran kerja media multimodal hujung ke hujung dan templat kod menggunakan Gemini API (penjanaan imej Nano Banana, video Veo, pertuturan TTS Gemini dan pemahaman audio) untuk mencapai "jana + faham".
+description_vi: "Cung cấp quy trình Quy trình và mẫu mã đa phương thức đầu-cuối bằng Gemini API (tạo hình ảnh Nano Banana, video Veo, giọng nói TTS Gemini và hiểu âm thanh) để đạt được “tạo + hiểu”."
 license: MIT
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: infra-as-code
 description: 使用代码定义和管理云基础设施。在编写 Terraform、CloudFormation 或 Pulumi 配置、管理状态、规划部署、设置网络/计算/存储资源或调试基础设施漂移时使用。
+description_en: "Define and manage cloud infrastructure using code. Use when writing Terraform, CloudFormation or Pulumi configurations, managing state, planning deployments, Settings network/compute/storage resources, or debugging infrastructure drift."
+description_ar: "تحديد وإدارة البنية التحتية السحابية باستخدام التعليمات البرمجية. يُستخدم عند كتابة تكوينات Terraform أو CloudFormation أو Pulumi، أو إدارة الحالة، أو التخطيط لعمليات النشر، أو الإعدادات موارد الشبكة/الحوسبة/التخزين، أو تصحيح أخطاء البنية التحتية."
+description_ms: "Takrif dan urus infrastruktur awan dengan kod. Gunakan apabila menulis konfigurasi Terraform, CloudFormation atau Pulumi, mengurus keadaan, merancang penggunaan, Tetapan sumber rangkaian/komputasi/storan atau menyahpepijat hanyutan infrastruktur."
+description_vi: "Định nghĩa và quản lý cơ sở hạ tầng đám mây bằng mã. Sử dụng khi viết cấu hình Terraform, CloudFormation hoặc Pulumi, quản lý trạng thái, lập kế hoạch triển khai, Cài đặt tài nguyên mạng/máy tính/lưu trữ hoặc gỡ lỗi lệch cơ sở hạ tầng."
 metadata: {"clawdbot":{"emoji":"🏗️","requires":{"anyBins":["terraform","aws","pulumi"]},"os":["linux","darwin","win32"]}}
 ---
 

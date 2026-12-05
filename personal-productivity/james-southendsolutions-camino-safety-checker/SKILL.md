@@ -1,6 +1,10 @@
 ---
 name: safety-checker
 description: 查找任何地点附近的 24 小时营业场所、光线充足的公共区域、中转站、警察局和医院，以提高深夜安全意识。
+description_en: "Find 24-hour businesses, well-lit public areas, transit stations, police stations and hospitals near any location to increase late-night safety awareness."
+description_ar: "ابحث عن الشركات التي تعمل على مدار 24 ساعة والمناطق العامة المضاءة جيدًا ومحطات النقل ومراكز الشرطة والمستشفيات بالقرب من أي مكان لزيادة الوعي بالسلامة في وقت متأخر من الليل."
+description_ms: "Cari premis 24 jam, kawasan awam yang terang, stesen transit, balai polis dan hospital berhampiran mana-mana lokasi untuk meningkatkan kesedaran keselamatan lewat malam."
+description_vi: "Tìm các địa điểm mở cửa 24 giờ, khu vực công cộng có ánh sáng tốt, trạm trung chuyển, đồn cảnh sát và bệnh viện gần bất kỳ địa điểm nào để nâng cao nhận thức an toàn vào đêm khuya."
 metadata: {"clawdbot":{"emoji":"🔦","requires":{"env":["CAMINO_API_KEY"]},"primaryEnv":"CAMINO_API_KEY"}}
 ---
 

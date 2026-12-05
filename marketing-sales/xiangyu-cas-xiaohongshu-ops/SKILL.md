@@ -1,6 +1,10 @@
 ---
 name: xiaohongshu-ops
 description: 小红书的端到端运营包括定位、话题研究、内容制作、发布执行、事后恢复等。可通过模板和具体的陪你看剧案例预设在垂直方向上重复使用。
+description_en: "Xiaohongshu’s end-to-end operations include positioning, topic research, content production, release execution, post-event recovery, etc. Can be reused vertically via templates and specific case presets."
+description_ar: "تتضمن عمليات Xiaohongshu الشاملة تحديد المواقع، وبحث الموضوع، وإنتاج المحتوى، وتنفيذ الإصدار، والاسترداد بعد الحدث، وما إلى ذلك. ويمكن إعادة استخدامها عموديًا عبر القوالب والإعدادات المسبقة لحالة محددة."
+description_ms: "Operasi hujung ke hujung Xiaohongshu merangkumi penentuan kedudukan, penyelidikan topik, penghasilan kandungan, pelaksanaan penerbitan, pemulihan selepas kejadian dan lain-lain. Boleh digunakan semula secara menegak melalui templat dan kes khusus tontonan drama bersama."
+description_vi: "Vận hành đầu-cuối của Xiaohongshu bao gồm định vị, nghiên cứu chủ đề, sản xuất nội dung, thực thi đăng tải, khôi phục sau sự cố, v.v. Có thể tái sử dụng theo chiều dọc thông qua mẫu và các trường hợp cụ thể như cùng xem phim."
 
 ---
 

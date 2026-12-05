@@ -2,6 +2,14 @@
 name: goal-setting-okrs
 description: |
   使用 OKR（目标和关键结果）和相关框架设定和跟踪个体企业家业务的目标。在定义业务目标、创建季度或年度目标、构建 KPI、跟踪进度或根据战略方向调整日常工作时使用。涵盖适用于单独操作员的 OKR 方法、目标层次结构（愿景→年度→季度→每周）和审查节奏。触发“设定目标”、“OKR”、“业务目标”、“季度目标”、“KPI”、“目标设定”、“如何跟踪进度”、“年度目标”、“确定我的工作优先顺序”、“我应该关注什么”。
+description_en: >-
+  Set and track goals for solopreneur businesses using OKRs (Objectives and Key Results) and related frameworks. Use when defining business goals, creating quarterly or annual objectives, building KPIs, tracking progress, or aligning daily work with strategic direction. Covers OKR methodology for solo operators, goal hierarchy (vision→annual→quarterly→weekly), and review cadence. Triggers on "set goals", "OKR", "business goals", "quarterly goals", "KPI", "goal setting", "how to track progress", "annual goals", "prioritize my work", "what should I focus on".
+description_ar: >-
+  حدّد وتتبّع أهداف أعمال رائد الأعمال الفردي باستخدام OKR (الأهداف والنتائج الرئيسية) والأطر ذات الصلة. يُستخدم عند تعريف أهداف العمل أو إنشاء أهداف ربعية أو سنوية أو بناء مؤشرات KPI أو تتبع التقدم أو مواءمة العمل اليومي مع الاتجاه الاستراتيجي. يغطي منهجية OKR المناسبة للمشغّل الفردي وتسلسل الأهداف (الرؤية→السنوي→الربعي→الأسبوعي) وإيقاع المراجعة. يُفعّل عند "تحديد الأهداف" و"OKR" و"أهداف العمل" و"الأهداف الربعية" و"KPI" و"تحديد الأهداف" و"كيف أتتبع التقدم" و"الأهداف السنوية" و"ترتيب أولويات عملي" و"على ماذا يجب أن أركز".
+description_ms: >-
+  Gunakan OKR (Objektif dan Hasil Utama) dan rangka kerja berkaitan untuk menetapkan dan menjejak matlamat perniagaan usahawan individu. Gunakan semasa mentakrifkan matlamat perniagaan, mencipta sasaran suku tahunan atau tahunan, membina KPI, menjejak kemajuan atau menyelaraskan kerja harian dengan hala tuju strategik. Merangkumi metodologi OKR yang sesuai untuk pengendali tunggal, hierarki matlamat (visi→tahunan→suku tahunan→mingguan) dan irama semakan. Pencetus "tetapkan matlamat", "OKR", "matlamat perniagaan", "sasaran suku tahunan", "KPI", "penetapan matlamat", "cara menjejak kemajuan", "matlamat tahunan", "tentukan keutamaan kerja saya", "apa yang patut saya fokuskan".
+description_vi: >-
+  Sử dụng OKR (Mục tiêu và Kết quả then chốt) và các khung liên quan để thiết lập và theo dõi mục tiêu kinh doanh của doanh nhân cá nhân. Dùng khi xác định mục tiêu kinh doanh, tạo mục tiêu quý hoặc năm, xây dựng KPI, theo dõi tiến độ hoặc điều chỉnh công việc hàng ngày theo định hướng chiến lược. Bao gồm phương pháp OKR phù hợp cho người vận hành đơn lẻ, hệ thống phân cấp mục tiêu (tầm nhìn→năm→quý→tuần) và nhịp đánh giá. Kích hoạt "đặt mục tiêu", "OKR", "mục tiêu kinh doanh", "mục tiêu quý", "KPI", "thiết lập mục tiêu", "cách theo dõi tiến độ", "mục tiêu năm", "xác định thứ tự ưu tiên công việc của tôi", "tôi nên tập trung vào điều gì".
 
 ---
 

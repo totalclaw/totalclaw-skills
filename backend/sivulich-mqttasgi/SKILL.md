@@ -1,6 +1,10 @@
 ---
 name: mqttasgi
 description: 适用于 Django 的 MQTT ASGI 协议服务器 — 将 MQTT 消息桥接到 Django Channels 消费者，并提供完整的 ORM、通道层和测试支持。家庭自动化项目、物联网管道和实时设备集成的完美骨干。
+description_en: "MQTT ASGI protocol server for Django — bridges MQTT messages to Django Channels consumers and provides full ORM, channel layer, and testing support. The perfect backbone for home automation projects, IoT pipelines and real-time device integration."
+description_ar: "خادم بروتوكول MQTT ASGI لـ Django - يربط رسائل MQTT بمستهلكي قنوات Django ويوفر ORM كاملاً وطبقة القناة ودعم الاختبار. العمود الفقري المثالي لمشاريع التشغيل الآلي للمنزل وخطوط أنابيب إنترنت الأشياء وتكامل الأجهزة في الوقت الفعلي."
+description_ms: "Pelayan protokol MQTT ASGI untuk Django — menjambatani mesej MQTT ke pengguna Django Channels, dengan sokongan ORM, lapisan saluran dan ujian yang lengkap. Tulang belakang sempurna untuk projek automasi rumah, saluran IoT dan integrasi peranti masa nyata."
+description_vi: "Máy chủ giao thức MQTT ASGI cho Django — cầu nối tin nhắn MQTT đến người tiêu thụ Django Channels, với hỗ trợ ORM, lớp kênh và kiểm thử đầy đủ. Xương sống hoàn hảo cho dự án tự động hóa gia đình, đường ống IoT và tích hợp thiết bị thời gian thực."
 version: 1.0.0
 metadata:
   openclaw:

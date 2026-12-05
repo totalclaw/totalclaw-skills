@@ -7,6 +7,10 @@ description: |
   事先的命令。
   触发关键词：使用autonomous-feature-planner，启动自主规划，
   自主扩展，持续功能规划。
+description_en: "Autonomously plan and specify system feature commands starting from the user's most recent usage, continuing without further user input until explicitly stopped. Use when the user explicitly invokes autonomous planning to extend the system with prior commands. Trigger keywords: use autonomous-feature-planner, start autonomous planning, autonomous extension, continuous feature planning."
+description_ar: "التخطيط وتحديد ميزات النظام بشكل مستقل بدءًا من أوامر المستخدم الأخيرة، والاستمرار دون مزيد من مدخلات المستخدم حتى يتم الإيقاف صراحةً. يُستخدم عندما يستدعي المستخدم التخطيط المستقل صراحةً لتوسيع النظام بناءً على الأوامر السابقة. كلمات التفعيل: استخدام autonomous-feature-planner، بدء التخطيط المستقل، التوسع المستقل، التخطيط المستمر للميزات."
+description_ms: "Rancang dan tentukan ciri sistem secara autonomi bermula daripada penggunaan terkini pengguna. Teruskan tanpa input pengguna tambahan sehingga dihentikan secara jelas. Digunakan apabila pengguna memanggil perancangan autonomi secara jelas untuk mengembangkan sistem dengan arahan terdahulu. Kata kunci pencetus: gunakan autonomous-feature-planner, mulakan perancangan autonomi, pengembangan autonomi, perancangan ciri berterusan."
+description_vi: "Tự động lập kế hoạch và chỉ định các tính năng hệ thống từ lần sử dụng gần nhất của người dùng. Lệnh tiếp tục mà không cần thêm đầu vào của người dùng cho đến khi được dừng rõ ràng. Sử dụng khi người dùng gọi rõ ràng lập kế hoạch tự động để mở rộng hệ thống với lệnh có sẵn trước đó. Từ khóa kích hoạt: dùng autonomous-feature-planner, khởi động lập kế hoạch tự động, mở rộng tự động, lập kế hoạch tính năng liên tục."
 
 ---
 

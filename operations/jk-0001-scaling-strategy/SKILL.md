@@ -2,6 +2,14 @@
 name: scaling-strategy
 description: |
   将个体企业家业务扩展到个体经营之外。在增加收入、增加团队成员、系统化运营、考虑何时以及如何扩展或从个体企业家过渡到小团队时使用。涵盖扩展准备、授权策略、雇用承包商与员工、流程文档和可持续增长原则。触发“扩展我的业务”、“扩展战略”、“超越单打独斗”、“招聘”、“建立团队”、“委派”、“增加收入”、“可持续增长”。
+description_en: >-
+  Scale a solopreneur business beyond self-employment. Use when increasing revenue, adding team members, systematizing operations, considering when and how to scale, or transitioning from solopreneur to a small team. Covers scaling readiness, delegation strategy, hiring contractors vs. employees, process documentation, and sustainable growth principles. Triggers: "scale my business", "scaling strategy", "beyond solo", "hiring", "build a team", "delegate", "increase revenue", "sustainable growth".
+description_ar: >-
+  توسيع أعمال رائد الأعمال الفردي إلى ما هو أبعد من العمل الفردي. استخدمها عند زيادة الإيرادات، أو إضافة أعضاء فريق، أو تنظيم العمليات، أو التفكير في متى وكيف تتوسع أو تنتقل من رائد أعمال فردي إلى فريق صغير. تغطي جاهزية التوسع، واستراتيجيات التفويض، وتوظيف المتعاقدين مقابل الموظفين، وتوثيق العمليات، ومبادئ النمو المستدام. محفزات: "وسّع أعمالي"، "استراتيجية التوسع"، "ما بعد العمل الفردي"، "التوظيف"، "بناء فريق"، "التفويض"، "زيادة الإيرادات"، "النمو المستدام".
+description_ms: >-
+  Kembangkan perniagaan usahawan individu melebihi bekerja sendiri. Gunakan apabila menambah pendapatan, menambah ahli pasukan, menyistemkan operasi, mempertimbangkan bila dan bagaimana untuk berkembang atau beralih daripada usahawan individu kepada pasukan kecil. Merangkumi kesediaan pengembangan, strategi delegasi, pengambilan kontraktor berbanding Pekerja, dokumentasi proses dan prinsip pertumbuhan mampan. Cetusan "kembangkan perniagaan saya", "strategi pengembangan", "melangkaui bekerja sendirian", "pengambilan", "bina pasukan", "delegasi", "tambah pendapatan", "pertumbuhan mampan".
+description_vi: >-
+  Mở rộng doanh nghiệp doanh nhân cá nhân vượt ra ngoài tự kinh doanh. Sử dụng khi tăng doanh thu, thêm thành viên nhóm, hệ thống hóa hoạt động, xem xét khi nào và cách mở rộng hoặc chuyển từ doanh nhân cá nhân sang nhóm nhỏ. Bao gồm chuẩn bị mở rộng, chiến lược ủy quyền, thuê nhà thầu so với Nhân viên, tài liệu quy trình và nguyên tắc tăng trưởng bền vững. Kích hoạt "mở rộng doanh nghiệp của tôi", "chiến lược mở rộng", "vượt ra ngoài làm một mình", "tuyển dụng", "xây dựng nhóm", "ủy quyền", "tăng doanh thu", "tăng trưởng bền vững".
 
 ---
 

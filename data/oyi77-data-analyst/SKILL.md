@@ -2,6 +2,10 @@
 name: data-analyst
 version: 1.0.0
 description: 数据可视化、报告生成、SQL 查询和电子表格自动化。将您的人工智能代理转变为精通数据的分析师，将原始数据转化为可行的见解。
+description_en: "Data visualization, report generation, SQL query and spreadsheet automation. Transform your AI agents into data-savvy analysts, turning raw data into actionable insights."
+description_ar: "تصور البيانات، وإنشاء التقارير، SQL الاستعلام وأتمتة جداول البيانات. قم بتحويل وكلاء الذكاء الاصطناعي لديك إلى محللين ماهرين في البيانات، وتحويل البيانات الأولية إلى رؤى قابلة للتنفيذ."
+description_ms: "Visualisasi data, penjanaan laporan, pertanyaan SQL dan automasi hamparan. Tukar ejen AI anda menjadi penganalisis pakar data, tukar data mentah menjadi pandangan yang boleh dilaksanakan."
+description_vi: "Trực quan hóa dữ liệu, tạo báo cáo, truy vấn SQL và tự động hóa bảng tính. Biến tác nhân AI của bạn thành chuyên viên phân tích thành thạo dữ liệu, chuyển dữ liệu thô thành thông tin chuyên sâu khả thi."
 author: openclaw
 ---
 

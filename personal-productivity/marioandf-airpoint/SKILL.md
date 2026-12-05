@@ -1,6 +1,10 @@
 ---
 name: airpoint
 description: 通过自然语言控制 Mac — 打开应用程序、单击按钮、阅读屏幕、键入文本、管理窗口以及通过 Airpoint 的 AI 计算机使用代理自动执行多步骤任务。
+description_en: "Control your Mac with natural language—open apps, click buttons, read screens, type text, manage windows, and automate multi-step tasks using agents through Airpoint's AI computers."
+description_ar: "تحكم في جهاز Mac الخاص بك باستخدام اللغة الطبيعية - افتح التطبيقات، وانقر على الأزرار، واقرأ الشاشات، واكتب النص، وقم بإدارة النوافذ، وقم بأتمتة المهام متعددة الخطوات باستخدام الوكلاء من خلال أجهزة كمبيوتر Airpoint المدعمة بالذكاء الاصطناعي."
+description_ms: "Kawal Mac melalui bahasa semula jadi — buka aplikasi, klik butang, baca skrin, taip teks, urus tetingkap dan automasikan tugasan berbilang langkah melalui ejen penggunaan komputer AI Airpoint."
+description_vi: "Điều khiển Mac bằng ngôn ngữ tự nhiên — mở ứng dụng, nhấp nút, đọc màn hình, gõ văn bản, quản lý cửa sổ và tự động hóa tác vụ nhiều bước qua tác nhân sử dụng máy tính AI của Airpoint."
 metadata: {"openclaw": {"emoji": "🖐️", "homepage": "https://airpoint.app", "requires": {"bins": ["airpoint"]}, "os": ["darwin"]}}
 ---
 

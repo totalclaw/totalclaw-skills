@@ -1,6 +1,10 @@
 ---
 name: efka-api-integration
 description: 希腊社会保障 (EFKA) 整合 — 员工记录、缴款计算、APD 申报。人工批准提交。
+description_en: "Greek Social Security (EFKA) Integration — Employee Recording, contribution calculation, APD filing. Manually approve submissions."
+description_ar: "تكامل الضمان الاجتماعي اليوناني (EFKA) — موظف التسجيل، وحساب المساهمة، وحفظ ملفات APD. الموافقة على عمليات الإرسال يدويًا."
+description_ms: "Integrasi Jaminan Sosial Yunani (EFKA) — rekod Pekerja, pengiraan caruman, penyata APD. Penyerahan dengan kelulusan manual."
+description_vi: "Tích hợp an sinh xã hội Hy Lạp (EFKA) — hồ sơ Nhân viên, tính khoản đóng góp, khai báo APD. Phê duyệt thủ công trước khi nộp."
 version: 1.0.0
 author: openclaw-greek-accounting
 homepage: https://github.com/satoshistackalotto/openclaw-greek-accounting

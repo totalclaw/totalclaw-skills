@@ -1,6 +1,10 @@
 ---
 name: openai-image-gen
 description: Batch-generate images via OpenAI Images API. Random prompt sampler + `index.html` gallery.
+description_zh: "通过OpenAI Images API批量生成图像。随机提示词采样器 + `index.html`画廊。"
+description_ar: "إنشاء صور على دفعات عبر OpenAI Images API. منتقي مطالبات عشوائي + معرض `index.html`."
+description_ms: "Jana imej secara kelompok melalui OpenAI Images API. Pensampel prompt rawak + galeri `index.html`."
+description_vi: "Tạo hàng loạt hình ảnh qua OpenAI Images API. Bộ lấy mẫu prompt ngẫu nhiên + thư viện `index.html`."
 ---
 
 # OpenAI Image Gen

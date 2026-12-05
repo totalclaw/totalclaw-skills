@@ -1,6 +1,10 @@
 ---
 name: "trae-orchestrator"
 description: 协调 TRAE IDE，通过多代理协作进行自动化软件开发。当用户想要使用 TRAE 开发软件或需要自动化项目管理时调用。
+description_en: "Coordinate TRAE IDE to automate software development through multi-agent collaboration. Called when the user wants to develop software using TRAE or needs automated project management."
+description_ar: "تنسيق TRAE IDE لأتمتة تطوير البرامج من خلال التعاون متعدد الوكلاء. يتم استدعاؤه عندما يريد المستخدم تطوير برنامج باستخدام TRAE أو عندما يحتاج إلى إدارة المشروع آليًا."
+description_ms: "Menyelaraskan TRAE IDE untuk pembangunan perisian automatik melalui kerjasama berbilang ejen. Panggil apabila pengguna ingin membangunkan perisian menggunakan TRAE atau memerlukan pengurusan projek automatik."
+description_vi: "Điều phối TRAE IDE, phát triển phần mềm tự động thông qua cộng tác đa tác nhân. Gọi khi người dùng muốn phát triển phần mềm bằng TRAE hoặc cần quản lý dự án tự động."
 
 ---
 

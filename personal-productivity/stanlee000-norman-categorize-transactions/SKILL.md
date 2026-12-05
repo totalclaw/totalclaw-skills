@@ -1,6 +1,10 @@
 ---
 name: categorize-transactions
 description: 对未分类的银行交易进行审查和分类，将其与发票进行匹配，并验证簿记条目。当用户想要查看交易、对费用进行分类、记账或核对其银行帐户时使用。
+description_en: "Review and classify unclassified bank transactions, match them to invoices, and verify bookkeeping entries. Used when users want to view transactions, categorize expenses, do accounting, or reconcile their bank account."
+description_ar: "مراجعة وتصنيف المعاملات المصرفية غير المصنفة ومطابقتها للفواتير والتحقق من قيود مسك الدفاتر. يُستخدم عندما يرغب المستخدمون في عرض المعاملات أو تصنيف النفقات أو إجراء المحاسبة أو تسوية حساباتهم المصرفية."
+description_ms: "Semak dan klasifikasikan transaksi bank yang belum dikategorikan, padankannya dengan invois, dan sahkan catatan pembukuan. Digunakan apabila pengguna ingin melihat transaksi, mengklasifikasikan perbelanjaan, merekod atau menyemak akaun bank mereka."
+description_vi: "Rà soát và phân loại các giao dịch ngân hàng chưa phân loại, đối chiếu với hóa đơn và xác minh bút toán sổ sách. Dùng khi người dùng muốn xem giao dịch, phân loại chi phí, ghi sổ hoặc đối chiếu tài khoản ngân hàng của mình."
 version: 1.0.0
 metadata:
   openclaw:

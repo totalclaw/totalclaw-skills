@@ -2,6 +2,10 @@
 name: go-install-zh
 version: 1.0.0
 description: 在 Linux 环境安装 Go 编译器，用于 Go 项目编译和测试
+description_en: "Install the Go compiler in a Linux environment for compiling and testing Go projects"
+description_ar: "تثبيت مترجم Go في بيئة Linux لترجمة واختبار مشاريع Go"
+description_ms: "Pasang pengkompil Go dalam persekitaran Linux untuk penyusunan dan pengujian projek Go"
+description_vi: "Cài đặt trình biên dịch Go trong môi trường Linux để biên dịch và kiểm thử dự án Go"
 ---
 
 # Go 编译器安装

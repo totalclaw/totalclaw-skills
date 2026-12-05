@@ -2,6 +2,10 @@
 name: ai-workforce
 description: |
   将 OpenClaw 代理转变为经营业务的自主 AI 主管。提供基于信任的自主权、结构化知识管理（bank/）、工人委托模式和反思周期。在将新代理设置为业务操作员时、在人员入职时、委派给子代理时、管理信任级别时或运行每日/每周/每月反思和内存维护时使用。
+description_en: "Turn a OpenClaw agent into an autonomous AI executive running a business. Provides trust-based autonomy, structured knowledge management (bank/), worker delegation patterns, and reflection cycles. Use when setting up a new agent as a business operator, onboarding staff, delegating to sub-agents, managing trust levels, or running daily/weekly/monthly reflection and memory maintenance."
+description_ar: "تحويل وكيل OpenClaw إلى مدير تنفيذي ذكي مستقل يدير الأعمال. يوفّر استقلالية قائمة على الثقة، وإدارة معرفة منظمة (bank/)، ونمط تفويض العمال، ودورات تأمل. استخدمها عند إعداد وكيل جديد كمشغّل أعمال، أو عند تأهيل الأشخاص، أو عند التفويض لوكلاء فرعيين، أو عند إدارة مستويات الثقة، أو عند تشغيل التأمل اليومي/الأسبوعي/الشهري وصيانة الذاكرة."
+description_ms: "Ubah ejen OpenClaw menjadi penyelia AI autonomi yang menjalankan perniagaan. Menyediakan autonomi berasaskan kepercayaan, pengurusan pengetahuan berstruktur (bank/), corak delegasi pekerja dan kitaran refleksi. Gunakan semasa mendaftarkan ejen baharu Tetapan sebagai pengendali perniagaan, semasa onboarding kakitangan, semasa mendelegasikan kepada sub-ejen, semasa mengurus tahap kepercayaan atau semasa menjalankan refleksi harian/mingguan/bulanan dan penyelenggaraan memori."
+description_vi: "Chuyển đổi tác nhân OpenClaw thành giám đốc AI tự chủ điều hành doanh nghiệp. Cung cấp quyền tự chủ dựa trên tin cậy, quản lý tri thức có cấu trúc (bank/), mô hình ủy thác công nhân và chu kỳ phản tư. Sử dụng khi Cài đặt tác nhân mới thành nhà điều hành doanh nghiệp, khi giới thiệu nhân sự, khi ủy thác cho tác nhân con, khi quản lý mức tin cậy hoặc khi chạy phản tư và bảo trì bộ nhớ hàng ngày/tuần/tháng."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: death-preparation
 description: 实用的临终准备和哲学死亡意识。当某人需要立遗嘱或预先指示、想要与家人进行死亡对话、在健康恐慌后处理死亡问题或想要让自己的事务井然有序时使用。
+description_en: "Practical end-of-life preparation and philosophical death awareness. Used when someone needs to make a will or advance directive, wants to negotiate a death with family Chat, is dealing with death after a health scare, or wants to get their affairs in order."
+description_ar: "الإعداد العملي لنهاية الحياة والوعي الفلسفي بالموت. يُستخدم عندما يحتاج شخص ما إلى كتابة وصية أو توجيه مسبق، أو يريد إجراء حوار عن الموت مع عائلته، أو يتعامل مع الوفاة بعد تعرضه لخوف صحي، أو يريد ترتيب شؤونه."
+description_ms: "Persediaan kematian praktikal dan kesedaran kematian falsafah. Digunakan apabila seseorang perlu membuat wasiat atau arahan awal, ingin mengadakan Sembang kematian dengan keluarga, menangani kematian selepas kejutan kesihatan atau ingin menyusun urusan mereka."
+description_vi: "Chuẩn bị cuối đời thiết thực và nhận thức triết học về cái chết. Dùng khi ai đó cần lập di chúc hoặc chỉ thị trước, muốn trò chuyện về cái chết với gia đình Trò chuyện, xử lý vấn đề cái chết sau cú sốc sức khỏe hoặc muốn sắp xếp công việc của mình ngăn nắp."
 metadata:
   category: life
   tagline: >-

@@ -1,6 +1,10 @@
 ---
 name: unloopa-api
 description: 让您的代理商自动向当地企业销售网站。从 Google 地图中查找潜在客户，为每个潜在客户构建一个自定义 AI 网站，发送外展电子邮件，甚至可以给他们打电话。当用户想要查找潜在客户、生成网站、发送电子邮件或拨打语音电话时使用。
+description_en: "Let your agency automatically sell websites to local businesses. Find leads from Google Maps, build a custom AI website for each lead, send outreach emails, and even call them. Used when a user wants to find leads, generate a website, send an email, or make a voice call."
+description_ar: "اسمح لوكالتك ببيع مواقع الويب تلقائيًا إلى الأنشطة التجارية المحلية. يمكنك العثور على عملاء محتملين من خلال خرائط Google، وإنشاء موقع ويب مخصص يعمل بالذكاء الاصطناعي لكل عميل محتمل، وإرسال رسائل بريد إلكتروني للتواصل، وحتى الاتصال بهم. يُستخدم عندما يريد المستخدم العثور على عملاء متوقعين، أو إنشاء موقع ويب، أو إرسال بريد إلكتروني، أو إجراء مكالمة صوتية."
+description_ms: "Biarkan ejen anda menjual laman web secara automatik kepada perniagaan tempatan. Cari prospek daripada Google Maps, bina laman web AI tersuai untuk setiap prospek, hantar e-mel jangkauan, malah boleh menelefon mereka. Digunakan apabila pengguna mahu mencari prospek, menjana laman web, menghantar e-mel atau membuat panggilan suara."
+description_vi: "Để agent của bạn tự động bán website cho doanh nghiệp địa phương. Tìm khách hàng tiềm năng từ Google Maps, xây dựng website AI tùy chỉnh cho từng khách hàng tiềm năng, gửi email tiếp cận, thậm chí gọi điện cho họ. Dùng khi người dùng muốn tìm khách hàng tiềm năng, tạo website, gửi email hoặc gọi điện thoại."
 metadata:
   author: unloopa
   version: "1.3"

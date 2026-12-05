@@ -2,6 +2,10 @@
 name: aws-ecs-monitor
 version: 1.0.1
 description: 通过 CloudWatch 日志分析进行 AWS ECS 生产运行状况监控 — 监控 ECS 服务运行状况、ALB 目标、SSL 证书，并提供深入的 CloudWatch 日志分析以进行错误分类、重启检测和生产警报。
+description_en: "AWS ECS production health monitoring with CloudWatch log analysis — Monitors ECS service health, ALB targets, SSL certificates, and provides in-depth CloudWatch log analysis for error classification, restart detection, and production alerts."
+description_ar: "مراقبة صحة إنتاج AWS ECS من خلال تحليل سجل CloudWatch - مراقبة صحة خدمة ECS وأهداف ALB وشهادات SSL وتوفير تحليل متعمق لسجل CloudWatch لتصنيف الأخطاء واكتشاف إعادة التشغيل وتنبيهات الإنتاج."
+description_ms: "Pemantauan kesihatan pengeluaran AWS ECS melalui analisis log CloudWatch — pantau kesihatan perkhidmatan ECS, sasaran ALB, sijil SSL, dan sediakan analisis log CloudWatch mendalam untuk pengelasan ralat, pengesanan permulaan semula dan amaran pengeluaran."
+description_vi: "Giám sát tình trạng vận hành AWS ECS qua phân tích nhật ký CloudWatch — giám sát tình trạng dịch vụ ECS, mục tiêu ALB, chứng chỉ SSL và cung cấp phân tích nhật ký CloudWatch chuyên sâu để phân loại lỗi, phát hiện khởi động lại và cảnh báo vận hành."
 metadata:
   openclaw:
     requires:

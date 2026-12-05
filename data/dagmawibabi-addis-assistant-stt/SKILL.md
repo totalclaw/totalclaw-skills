@@ -2,6 +2,14 @@
 name: addis-assistant
 description: |
   使用 Addis Assistant API (api.addisassistant.com) 提供语音转文本 (STT) 和文本翻译。当用户需要将音频文件转换为文本（特别是阿姆哈拉语）或在语言之间翻译文本（例如，阿姆哈拉语到英语）时使用。需要“x-api-key”。
+description_en: >-
+  Provide speech-to-text (STT) and text translation with Addis Assistant API (api.addisassistant.com). Use when the user needs to convert audio files to text (especially Amharic) or translate text between languages (e.g., Amharic to English). Requires an "x-api-key".
+description_ar: >-
+  استخدم Addis Assistant API (api.addisassistant.com) لتوفير تحويل الكلام إلى نص (STT) وترجمة النصوص. استخدمه عندما يحتاج المستخدم إلى تحويل ملفات صوتية إلى نص (خاصة الأمهرية) أو ترجمة نصوص بين اللغات (مثل الأمهرية إلى الإنجليزية). يتطلب "x-api-key".
+description_ms: >-
+  Berikan pertukaran pertuturan-ke-teks (STT) dan terjemahan teks menggunakan Addis Assistant (api.addisassistant.com). Gunakan apabila pengguna perlu menukar fail audio kepada teks (terutamanya Amharic) atau menterjemah teks antara bahasa (contohnya Amharic ke Inggeris). Memerlukan "x-api-key".
+description_vi: >-
+  Cung cấp chuyển giọng nói thành văn bản (STT) và dịch văn bản bằng Addis Assistant (api.addisassistant.com). Sử dụng khi người dùng cần chuyển tệp âm thanh thành văn bản (đặc biệt là tiếng Amharic) hoặc dịch văn bản giữa các ngôn ngữ (ví dụ: tiếng Amharic sang tiếng Anh). Cần "x-api-key".
 
 ---
 

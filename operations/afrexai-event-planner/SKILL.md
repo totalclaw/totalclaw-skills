@@ -1,6 +1,10 @@
 ---
 name: Event Planner Pro
 description: 规划、执行和衡量商业活动——会议、网络研讨会、研讨会、产品发布会、社交活动、贸易展览和企业聚会。从概念到活动后投资回报率分析的完整活动生命周期。
+description_en: "Plan, execute and measure business events - conferences, webinars, seminars, product launches, networking events, trade shows and corporate gatherings. Complete campaign lifecycle from concept to post-campaign ROI analysis."
+description_ar: "تخطيط وتنفيذ وقياس الأحداث التجارية - المؤتمرات والندوات عبر الإنترنت والندوات وإطلاق المنتجات وأحداث التواصل والمعارض التجارية وتجمعات الشركات. دورة حياة الحملة الكاملة بدءًا من المفهوم وحتى تحليل عائد الاستثمار بعد الحملة."
+description_ms: "Merancang, melaksanakan dan mengukur aktiviti perniagaan—mesyuarat, webinar, bengkel, pelancaran produk, acara rangkaian, pameran perdagangan dan perhimpunan korporat. Kitaran hayat acara penuh daripada konsep hingga analisis ROI selepas acara."
+description_vi: "Quy hoạch, thực thi và đo lường hoạt động kinh doanh — hội nghị, hội thảo trực tuyến, hội thảo chuyên đề, ra mắt sản phẩm, sự kiện giao lưu, hội chợ thương mại và tụ họp doanh nghiệp. Toàn bộ vòng đời hoạt động từ ý tưởng đến phân tích ROI sau sự kiện."
 metadata: {"clawdbot":{"emoji":"🎪","os":["linux","darwin","win32"]}}
 ---
 

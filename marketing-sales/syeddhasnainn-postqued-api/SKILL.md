@@ -2,6 +2,10 @@
 name: postqued-api
 description: |
   PostQued 社交媒体调度 API 集成。在对 PostQued 执行 API 调用以上传内容、发布到 TikTok（和其他平台）、管理平台帐户或查询发布状态时使用。触发涉及社交媒体发布、内容调度、TikTok 草稿发布或任何 PostQued API 操作的任务。
+description_en: "PostQued social media scheduling API integration. Use when making API calls to PostQued to upload content, post to TikTok (and other platforms), manage platform accounts, or query post status. Triggers on tasks involving social media posting, content scheduling, TikTok draft publishing, or any PostQued API operation."
+description_ar: "تكامل PostQued لجدولة وسائل التواصل الاجتماعي API. يُستخدم عند إجراء استدعاءات API إلى PostQued لرفع المحتوى أو النشر إلى TikTok (ومنصات أخرى) أو إدارة حسابات المنصات أو الاستعلام عن حالة النشر. يُفعَّل للمهام المتعلقة بنشر وسائل التواصل الاجتماعي أو جدولة المحتوى أو نشر مسودات TikTok أو أي عمليات PostQued API."
+description_ms: "Integrasi penjadual media sosial PostQued API. Gunakan semasa membuat panggilan API ke PostQued untuk memuat naik kandungan, menyiarkan ke TikTok (dan platform lain), mengurus akaun platform atau menyemak status penyiaran. Picu tugasan yang melibatkan penyiaran media sosial, penjadualan kandungan, penyiaran draf TikTok atau sebarang operasi API PostQued."
+description_vi: "Tích hợp API lập lịch mạng xã hội PostQued. Dùng khi thực hiện lệnh gọi API tới PostQued để tải nội dung lên, đăng lên TikTok (và các nền tảng khác), quản lý tài khoản nền tảng hoặc truy vấn trạng thái đăng. Kích hoạt cho các tác vụ liên quan đến đăng mạng xã hội, lập lịch nội dung, đăng bản nháp TikTok hoặc bất kỳ thao tác API PostQued nào."
 
 ---
 

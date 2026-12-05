@@ -2,6 +2,10 @@
 name: apple-music
 version: 0.6.0
 description: 通过 AppleScript (macOS) 或 MusicKit API 集成 Apple Music
+description_en: "Integrate Apple Music via AppleScript (macOS) or MusicKit API"
+description_ar: "قم بدمج Apple Music عبر AppleScript (macOS) أو MusicKit API"
+description_ms: "Integrasi Apple Music melalui AppleScript (macOS) atau MusicKit API"
+description_vi: "Tích hợp Apple Music qua AppleScript (macOS) hoặc MusicKit API"
 
 ---
 

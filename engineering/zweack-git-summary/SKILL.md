@@ -1,6 +1,10 @@
 ---
 name: git-summary
 description: 获取当前 Git 存储库的快速摘要，包括状态、最近的提交、分支和贡献者。
+description_en: "Get a quick summary of your current Git repository, including status, recent commits, branches, and contributors."
+description_ar: "احصل على ملخص سريع لمستودع Git الحالي لديك، بما في ذلك الحالة والالتزامات الأخيرة والفروع والمساهمين."
+description_ms: "Dapatkan ringkasan pantas repositori Git semasa, termasuk status, komit terkini, cawangan dan penyumbang."
+description_vi: "Lấy bản tóm tắt nhanh kho lưu trữ Git hiện tại, bao gồm trạng thái, các commit gần đây, nhánh và người đóng góp."
 user-invocable: true
 metadata: {"openclaw": {"emoji": "📊", "requires": {"bins": ["git"]}, "os": ["darwin", "linux", "win32"]}}
 ---

@@ -1,6 +1,10 @@
 ---
 name: daily-memory-save
 description: 定期查看对话历史记录并写入内存文件，以保持座席跨会话的连续性。双层系统，具有每日原始笔记和精心策划的长期记忆。
+description_en: "Periodically review Chat history and write to a memory file to maintain agent continuity across Session. Two-tier system with daily raw notes and carefully planned long-term Memory."
+description_ar: "قم بمراجعة سجل المحادثة بشكل دوري والكتابة إلى ملف ذاكرة للحفاظ على استمرارية الوكيل عبر الجلسات. نظام من مستويين مع ملاحظات أولية يومية وذاكرة طويلة المدى منسّقة بعناية."
+description_ms: "Semak sejarah Sembang secara berkala dan tulis ke fail memori untuk mengekalkan kesinambungan ejen merentas Sesi. Sistem dua lapis dengan nota mentah harian dan Memori jangka panjang yang disusun."
+description_vi: "Định kỳ xem lịch sử Trò chuyện và ghi vào tệp bộ nhớ để duy trì tính liên tục của tác nhân qua các Phiên. Hệ thống hai lớp, với ghi chú thô hàng ngày và Bộ nhớ dài hạn được tuyển chọn."
 metadata: {"openclaw":{"writablePaths":["memory/","MEMORY.md"],"retention":"persistent, user-managed, review regularly","security":"writes only to declared workspace paths, no external network access, no credential handling","homepage":"https://github.com/meimakes/daily-memory-save","author":"Mei Park (@meimakes)"}}
 ---
 

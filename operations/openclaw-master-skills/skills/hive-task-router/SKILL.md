@@ -3,6 +3,10 @@ name: Hive Task Router
 slug: hive-task-router
 version: 1.0.0
 description: Intelligent task routing system that identifies task types (web/code/data/doc/chat) and routes to optimal models with appropriate execution mode (subagent/main session). Supports any AI model provider via environment variables.
+description_zh: "智能任务路由系统，可识别任务类型（web/代码/数据/文档/聊天），并路由到最优模型及合适的执行模式（子代理/主会话）。通过环境变量支持任何 AI 模型提供商。"
+description_ar: "نظام توجيه مهام ذكي يحدد أنواع المهام (ويب/برمجة/بيانات/مستندات/محادثة) ويوجّهها إلى النماذج المثلى مع وضع التنفيذ المناسب (وكيل فرعي/الجلسة الرئيسية). يدعم أي مزود نموذج ذكاء اصطناعي عبر متغيرات البيئة."
+description_ms: "Sistem penghalaan tugas pintar yang mengenal pasti jenis tugas (web/kod/data/dok/sembang) dan menghalakan ke model optimum dengan mod pelaksanaan yang sesuai (subagen/sesi utama). Menyokong mana-mana penyedia model AI melalui pemboleh ubah persekitaran."
+description_vi: "Hệ thống định tuyến tác vụ thông minh xác định loại tác vụ (web/code/data/doc/chat) và định tuyến đến mô hình tối ưu với chế độ thực thi phù hợp (tác nhân con/phiên chính). Hỗ trợ mọi nhà cung cấp mô hình AI qua biến môi trường."
 author: qiongcao
 requires:
   - openclaw-cli

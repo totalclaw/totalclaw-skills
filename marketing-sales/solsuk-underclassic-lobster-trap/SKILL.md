@@ -1,6 +1,14 @@
 ---
 name: lobster-trap
 description: 访问 Lobster Trap 共享白板以阅读注释、代码片段、关键标签和看板项目，或添加新项目。当用户引用“陷阱”、“龙虾陷阱”、询问存储的注释、片段或密钥，或者想要将某些内容保存到共享板时使用。
+description_en: >-
+  Access the Lobster Trap shared whiteboard to read comments, code snippets, key tags, and Kanban board items, or add new items. Used when the user refers to "trap", "lobster trap", interrogates a stored note, snippet or key, or wants to save something to a shared board.
+description_ar: >-
+  قم بالوصول إلى السبورة البيضاء المشتركة Lobster Trap لقراءة التعليقات ومقتطفات التعليمات البرمجية والعلامات الرئيسية وعناصر لوحة Kanban أو إضافة عناصر جديدة. يُستخدم عندما يشير المستخدم إلى "فخ"، أو "مصيدة جراد البحر"، أو يستفسر عن ملاحظة مخزنة، أو مقتطف أو مفتاح، أو يريد حفظ شيء ما في لوحة مشتركة.
+description_ms: >-
+  Akses papan putih kongsi Lobster Trap untuk membaca anotasi, coretan kod, tag utama dan item papan kanban, atau tambah item baharu. Gunakan apabila pengguna merujuk "perangkap", "lobster trap", bertanya tentang anotasi, coretan atau kunci yang disimpan, atau ingin menyimpan sesuatu ke papan kongsi.
+description_vi: >-
+  Truy cập bảng trắng chia sẻ Lobster Trap để đọc ghi chú, đoạn mã, thẻ quan trọng và mục bảng kanban, hoặc thêm mục mới. Sử dụng khi người dùng nhắc đến "bẫy", "bẫy tôm hùm", hỏi về ghi chú, đoạn mã hoặc khóa đã lưu, hoặc muốn lưu nội dung nào đó vào bảng chia sẻ.
 
 ---
 

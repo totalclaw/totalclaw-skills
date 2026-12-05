@@ -1,6 +1,10 @@
 ---
 name: food-order
 description: "Reorder Foodora orders + track ETA/status with ordercli. Never confirm without explicit user approval. Triggers: order food, reorder, track ETA."
+description_zh: "使用 ordercli 重新订购 Foodora 订单并跟踪预计送达时间/状态。未经用户明确批准，绝不确认。触发词：订餐、重新订购、跟踪预计送达时间。"
+description_ar: "إعادة ترتيب طلبات Foodora وتتبع الوقت المتوقع/الحالة باستخدام ordercli. لا تؤكد أبدًا دون موافقة صريحة من المستخدم. يُفعَّل عند: طلب طعام، إعادة طلب، تتبع الوقت المتوقع."
+description_ms: "Susun semula pesanan Foodora + jejak ETA/status dengan ordercli. Jangan sekali-kali mengesahkan tanpa kelulusan pengguna yang jelas. Pencetus: pesan makanan, susun semula, jejak ETA."
+description_vi: "Đặt lại đơn Foodora + theo dõi ETA/trạng thái bằng ordercli. Không bao giờ xác nhận nếu không có sự đồng ý rõ ràng của người dùng. Kích hoạt: đặt món, đặt lại, theo dõi ETA."
 homepage: https://ordercli.sh
 metadata: {"clawdbot":{"emoji":"🥡","requires":{"bins":["ordercli"]},"install":[{"id":"go","kind":"go","module":"github.com/steipete/ordercli/cmd/ordercli@latest","bins":["ordercli"],"label":"Install ordercli (go)"}]}}
 ---

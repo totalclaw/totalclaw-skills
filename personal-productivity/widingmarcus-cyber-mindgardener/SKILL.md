@@ -1,6 +1,10 @@
 ---
 name: mindgardener
 description: 自主代理的本地优先长期记忆。专为 OpenClaw 打造。从对话中创建 wiki 知识图，对事件进行意外评分，检测冲突，并组装令牌预算上下文。补充 OpenClaw 的内置内存搜索。
+description_en: "Local-first long-term Memory for autonomous agents. Built specifically for OpenClaw. Create a wiki knowledge graph from Chat, score events by surprise, detect conflicts, and assemble token budget context. Added built-in memory search for OpenClaw."
+description_ar: "ذاكرة طويلة المدى محلية أولًا للوكلاء المستقلين. مصممة خصيصًا لـ OpenClaw. قم بإنشاء رسم بياني معرفي لـ wiki من المحادثة، وقيّم الأحداث حسب درجة المفاجأة، واكتشف التعارضات، وقم بتجميع سياق ميزانية الرمز المميز. يكمّل بحث الذاكرة المدمج في OpenClaw."
+description_ms: "Memori jangka panjang tempatan-utama untuk ejen autonomi. Dibina khas untuk OpenClaw. Cipta graf pengetahuan wiki daripada Sembang, nilai kejutan peristiwa, kesan percanggahan dan himpun konteks belanjawan token. Melengkapi carian memori terbina dalam OpenClaw."
+description_vi: "Bộ nhớ dài hạn ưu tiên cục bộ cho đại lý tự chủ. Được xây dựng cho OpenClaw. Tạo đồ thị tri thức wiki từ Trò chuyện, chấm điểm bất ngờ cho sự kiện, phát hiện xung đột và lắp ráp ngữ cảnh ngân sách token. Bổ sung tìm kiếm bộ nhớ tích hợp của OpenClaw."
 metadata:
   clawdbot:
     requires:

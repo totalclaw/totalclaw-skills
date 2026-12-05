@@ -1,6 +1,10 @@
 ---
 name: "agile-product-owner"
 description: 用于积压管理和冲刺执行的敏捷产品所有权。涵盖用户故事编写、验收标准、冲刺计划和速度跟踪。用于编写用户故事、创建验收标准、规划冲刺、估计故事点、分解史诗或确定积压工作的优先级。
+description_en: "Agile product ownership for backlog management and sprint execution. Covers user story writing, acceptance criteria, sprint planning, and velocity tracking. Use for writing user stories, creating acceptance criteria, planning sprints, estimating story points, breaking down epics, or prioritizing backlog work."
+description_ar: "ملكية منتج رشيقة لإدارة الأعمال المتراكمة وتنفيذ السباق. يغطي كتابة قصة المستخدم ومعايير القبول والتخطيط السريع وتتبع السرعة. يُستخدم لكتابة قصص المستخدمين، أو إنشاء معايير القبول، أو التخطيط للسباقات السريعة، أو تقدير نقاط القصة، أو تحليل الملحمات، أو تحديد أولويات الأعمال المتراكمة."
+description_ms: "Pemilikan produk tangkas untuk pengurusan backlog dan pelaksanaan sprint. Merangkumi penulisan cerita pengguna, kriteria penerimaan, perancangan sprint dan penjejakan halaju. Gunakan untuk menulis cerita pengguna, mencipta kriteria penerimaan, merancang sprint, menganggar mata cerita, memecahkan epik atau mengutamakan kerja backlog."
+description_vi: "Quyền sở hữu sản phẩm Agile cho quản lý backlog và thực thi sprint. Bao gồm viết user story, tiêu chí chấp nhận, lập kế hoạch sprint và theo dõi velocity. Dùng khi viết user story, tạo tiêu chí chấp nhận, lập kế hoạch sprint, ước lượng story point, chia nhỏ epic hoặc ưu tiên công việc trong backlog."
 triggers:
   - write user story
   - create acceptance criteria

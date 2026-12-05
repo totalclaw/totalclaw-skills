@@ -1,6 +1,10 @@
 ---
 name: dbpedia-query-skill
 description: 将自然语言问题转换为 DBpedia 的 SPARQL 查询，并生成漂亮的 HTML 结果页面。使用简单的英语提示查询 DBpedia 知识图谱。
+description_en: "Convert natural language questions into SPARQL queries for DBpedia and generate beautiful HTML results pages. Query the DBpedia Knowledge Graph using simple English prompts."
+description_ar: "قم بتحويل أسئلة اللغة الطبيعية إلى استعلامات SPARQL لـ DBpedia وقم بإنشاء صفحات نتائج HTML جميلة. استعلم عن الرسم البياني للمعرفة في DBpedia باستخدام المطالبات الإنجليزية البسيطة."
+description_ms: "Tukar soalan bahasa semula jadi kepada pertanyaan SPARQL untuk DBpedia dan jana halaman hasil HTML yang cantik. Pertanyaan pangkalan pengetahuan DBpedia menggunakan gesaan bahasa Inggeris mudah."
+description_vi: "Chuyển câu hỏi ngôn ngữ tự nhiên thành truy vấn SPARQL cho DBpedia và tạo trang kết quả HTML đẹp mắt. Truy vấn đồ thị tri thức DBpedia bằng lời nhắc tiếng Anh đơn giản."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: sixel-email
 description: "代理的 1:1 电子邮件通道 — 代理只能向一个地址发送电子邮件，并且只有该地址可以向代理发送电子邮件。还处理心跳（民意调查以证明你还活着）。"
+description_en: "1:1 Email Channel for Agents—The agent can only send email to one address, and only that address can send email to the agent. Also handles heartbeats (polls to prove you're alive)."
+description_ar: "قناة البريد الإلكتروني 1:1 للوكلاء - يمكن للوكيل إرسال بريد إلكتروني إلى عنوان واحد فقط، ويمكن لهذا العنوان فقط إرسال بريد إلكتروني إلى الوكيل. يتعامل أيضًا مع نبضات القلب (استطلاعات الرأي لإثبات أنك على قيد الحياة)."
+description_ms: "Saluran e-mel 1:1 ejen — ejen hanya boleh menghantar e-mel ke satu alamat, dan hanya alamat itu boleh menghantar e-mel kepada ejen. Turut mengendalikan denyutan jantung (tinjauan untuk membuktikan anda masih hidup)."
+description_vi: "Kênh email 1:1 của đại lý — đại lý chỉ có thể gửi email đến một địa chỉ và chỉ địa chỉ đó mới có thể gửi email đến đại lý. Cũng xử lý nhịp tim (thăm dò để chứng minh bạn còn sống)."
 version: 1.0.6
 metadata: {"openclaw":{"requires":{"env":["SIXEL_API_TOKEN"]},"primaryEnv":"SIXEL_API_TOKEN","homepage":"https://sixel.email"}}
 ---

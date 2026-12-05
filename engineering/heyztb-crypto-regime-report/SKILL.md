@@ -2,6 +2,10 @@
 name: crypto-regime-report
 description: |
   使用 Supertrend 和 ADX 指标生成加密永续合约的市场状况报告。当用户要求进行制度检查、市场报告、趋势分析或安排的早间/晚间加密货币更新时使用。报告包括价格走势、趋势方向/强度、融资利率、未平仓合约、交易量分析以及可配置观察列表的 BTC 相关性。
+description_en: "Generate market condition reports for crypto perpetual contracts using Supertrend and ADX indicators. Use when the user asks for regime checks, market reports, trend analysis, or scheduled morning/evening crypto updates. Reports include price action, trend direction/strength, funding rates, open interest, volume analysis, and BTC correlation for a configurable watchlist."
+description_ar: "استخدم مؤشرات Supertrend وADX لتوليد تقرير عن ظروف السوق للعقود الدائمة للعملات المشفرة. استخدمه عندما يطلب المستخدم فحص النظام أو تقرير سوق أو تحليل اتجاه أو تحديثًا صباحيًا/مسائيًا مجدولًا للعملات المشفرة. يتضمن التقرير حركة السعر واتجاه/قوة الاتجاه ومعدلات التمويل والعقود المفتوحة وتحليل الحجم وارتباط BTC لقائمة مراقبة قابلة للتكوين."
+description_ms: "Jana laporan keadaan pasaran untuk kontrak kekal kripto menggunakan penunjuk Supertrend dan ADX. Digunakan apabila pengguna meminta semakan rejim, laporan pasaran, analisis trend atau kemas kini kripto pagi/malam berjadual. Laporan merangkumi pergerakan harga, arah/kekuatan trend, kadar pembiayaan, kontrak terbuka, analisis volum dan korelasi BTC untuk senarai pantau yang boleh dikonfigurasi."
+description_vi: "Tạo báo cáo điều kiện thị trường cho hợp đồng vĩnh viễn tiền mã hóa bằng chỉ báo Supertrend và ADX. Dùng khi người dùng yêu cầu kiểm tra chế độ, báo cáo thị trường, phân tích xu hướng hoặc cập nhật tiền mã hóa buổi sáng/tối theo lịch. Báo cáo bao gồm diễn biến giá, hướng/độ mạnh xu hướng, lãi suất tài trợ, hợp đồng mở, phân tích khối lượng và tương quan BTC của danh sách theo dõi có thể cấu hình."
 metadata:
   openclaw:
     emoji: "📊"

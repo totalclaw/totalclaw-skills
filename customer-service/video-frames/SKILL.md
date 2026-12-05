@@ -1,6 +1,10 @@
 ---
 name: video-frames
 description: 使用 ffmpeg 从视频中提取帧或短片。
+description_en: "Use ffmpeg to extract frames or clips from video."
+description_ar: "استخدم ffmpeg لاستخراج الإطارات أو المقاطع من الفيديو."
+description_ms: "Ekstrak bingkai atau klip pendek daripada video menggunakan ffmpeg."
+description_vi: "Sử dụng ffmpeg để trích xuất khung hình hoặc đoạn clip ngắn từ video."
 homepage: https://ffmpeg.org
 metadata: {"clawdbot":{"emoji":"🎞️","requires":{"bins":["ffmpeg"]},"install":[{"id":"brew","kind":"brew","formula":"ffmpeg","bins":["ffmpeg"],"label":"Install ffmpeg (brew)"}]}}
 ---

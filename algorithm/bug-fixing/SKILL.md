@@ -11,6 +11,14 @@ description: |
   输出：Bug总结+验证报告+代码评审+自我反思分数。
   不适用于：新功能（使用 fullstack-developer）；纯粹的审查（使用代码审查）；
   优化（使用性能优化）。
+description_en: >-
+  Zero-regression bug fix workflow: Classify → Reproduce → Root cause → Impact analysis → Fix → Verify → Knowledge capture → Self-reflection. When to use: - Broken features, incorrect behavior, wrong output, errors/exceptions - Console errors/warnings even when features appear to work normally - Regressions, timeouts, performance degradation - Keywords: "fix bug", "debug", "not working", "error", "broken" Output: Bug summary + verification report + code review + self-reflection score. Not suitable for: new features (use fullstack-developer); pure review (use code review); optimization (use performance optimization).
+description_ar: >-
+  سير عمل إصلاح الأخطاء بلا انحدار: تصنيف → إعادة إنتاج → السبب الجذري → تحليل التأثير → إصلاح → تحقق → ترسيخ المعرفة → تأمل ذاتي. يُستخدم عندما: - تتعطل ميزة، أو يتصرف النظام بشكل غير صحيح، أو تظهر مخرجات خاطئة، أو أخطاء/استثناءات - تظهر أخطاء/تحذيرات في وحدة التحكم رغم أن الميزة تبدو تعمل - انحدارات، أو مهل زمنية، أو تدهور في الأداء - كلمات مفتاحية: "أصلح الخطأ"، "صحّح"، "لا يعمل"، "خطأ"، "معطل" المخرجات: ملخص الخطأ + تقرير التحقق + مراجعة الشيفرة + درجة التأمل الذاتي. لا ينطبق على: الميزات الجديدة (استخدم fullstack-developer)؛ المراجعة البحتة (استخدم مراجعة الشيفرة)؛ التحسين (استخدم تحسين الأداء).
+description_ms: >-
+  Pembaikan pepijat regresi sifar Aliran Kerja: klasifikasi→pengeluaran semula→punca akar→analisis kesan→pembaikan→pengesahan→pemendapan pengetahuan→refleksi kendiri. Bila digunakan: - Fungsi rosak, tingkah laku tidak betul, output salah, ralat/pengecualian - Ralat/amaran konsol walaupun fungsi kelihatan normal - Regresi, tamat masa, kemerosotan prestasi - Kata kunci: "baiki pepijat", "nyahpepijat", "tidak berfungsi", "ralat", "rosak" Output: Ringkasan pepijat + laporan pengesahan + semakan kod + skor refleksi kendiri. Tidak sesuai untuk: ciri baharu (guna fullstack-developer); semakan semata-mata (guna semakan kod); pengoptimuman (guna pengoptimuman prestasi).
+description_vi: >-
+  Sửa lỗi hồi quy bằng không Quy trình trình: phân loại→tái hiện→nguyên nhân gốc→ phân tích tác động→sửa→xác minh→lưu trữ tri thức→tự phản ánh. Khi nào dùng: - Tính năng bị hỏng, hành vi không đúng, đầu ra sai, lỗi/ngoại lệ - Lỗi/cảnh báo xuất hiện trong bảng điều khiển dù tính năng có vẻ hoạt động bình thường - Hồi quy, hết thời gian chờ, suy giảm hiệu suất - Từ khóa: "sửa lỗi", "gỡ lỗi", "không hoạt động", "lỗi", "hỏng" Đầu ra: Tóm tắt lỗi + Báo cáo xác minh + Đánh giá mã + Điểm tự phản ánh. Không phù hợp: tính năng mới (dùng fullstack-developer); đánh giá thuần túy (dùng đánh giá mã); tối ưu hóa (dùng tối ưu hiệu suất).
 allowed-tools: [read, write, execute, grep, glob]
 metadata:
   language: en

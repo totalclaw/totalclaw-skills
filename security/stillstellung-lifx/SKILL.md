@@ -1,6 +1,10 @@
 ---
 name: lifx
 description: 通过自然语言控制 LIFX 智能灯。在多区域设备上切换、设置颜色/亮度、激活场景、创建渐变。
+description_en: "Control LIFX smart lights with natural language. Switch, Settings color/brightness, activate scenes, create gradients on multi-zone devices."
+description_ar: "تحكم في أضواء LIFX الذكية باللغة الطبيعية. قم بالتبديل، الإعدادات اللون/السطوع، وقم بتنشيط المشاهد، وإنشاء تدرجات على الأجهزة متعددة المناطق."
+description_ms: "Kawal lampu pintar LIFX melalui bahasa semula jadi. Tukar pada peranti berbilang zon, Tetapan warna/kecerahan, aktifkan senario, cipta kecerunan."
+description_vi: "Điều khiển đèn thông minh LIFX bằng ngôn ngữ tự nhiên. Bật/tắt trên thiết bị đa vùng, Cài đặt màu sắc/độ sáng, kích hoạt cảnh, tạo dải màu chuyển sắc."
 homepage: https://github.com/Stillstellung/via-clara-claw
 metadata:
   openclaw:

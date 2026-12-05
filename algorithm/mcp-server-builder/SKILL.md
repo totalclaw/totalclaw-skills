@@ -1,6 +1,10 @@
 ---
 name: "mcp-server-builder"
 description: MCP 服务器生成器
+description_en: "MCP Server Generator"
+description_ar: "MCP مولد الخادم"
+description_ms: "Penjana pelayan MCP"
+description_vi: "Trình tạo máy chủ MCP"
 
 ---
 

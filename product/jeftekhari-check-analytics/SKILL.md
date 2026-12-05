@@ -1,6 +1,10 @@
 ---
 name: check-analytics
 description: 审核现有的 Google Analytics 实施。检查常见问题、缺少的配置和优化机会。
+description_en: "Review your existing Google Analytics implementation. Check for common issues, missing configurations, and optimization opportunities."
+description_ar: "قم بمراجعة تنفيذ Google Analytics الحالي. تحقق من المشكلات الشائعة والتكوينات المفقودة وفرص التحسين."
+description_ms: "Semak pelaksanaan Google Analytics sedia ada. Periksa isu biasa, konfigurasi yang hilang dan peluang pengoptimuman."
+description_vi: "Đánh giá triển khai Google Analytics hiện có. Kiểm tra các vấn đề phổ biến, cấu hình thiếu và cơ hội tối ưu hóa."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: frontend-design
 description: Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics.
+description_zh: "创建具有高设计品质的独特、生产级前端界面。当用户要求构建Web组件、页面或应用时使用此技能。生成富有创意、精致的代码，避免通用的AI审美。"
+description_ar: "إنشاء واجهات أمامية مميزة بمستوى الإنتاج وبتصميم عالي الجودة. استخدم هذه المهارة عندما يطلب المستخدم بناء مكونات ويب أو صفحات أو تطبيقات. يولّد شيفرة إبداعية مصقولة تتجنب الجماليات العامة للذكاء الاصطناعي."
+description_ms: "Cipta antara muka bahagian hadapan gred pengeluaran yang tersendiri dengan kualiti reka bentuk tinggi. Gunakan kemahiran ini apabila pengguna meminta untuk membina komponen web, halaman atau aplikasi. Menjana kod kreatif dan kemas yang mengelakkan estetika AI generik."
+description_vi: "Tạo giao diện frontend đặc sắc, chuẩn production với chất lượng thiết kế cao. Dùng skill này khi người dùng yêu cầu xây dựng component web, trang hoặc ứng dụng. Tạo mã sáng tạo, chỉn chu, tránh thẩm mỹ AI chung chung."
 license: Complete terms in LICENSE.txt
 ---
 

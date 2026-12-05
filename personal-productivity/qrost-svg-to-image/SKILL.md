@@ -2,6 +2,10 @@
 name: svg-to-image
 version: 1.1.1
 description: 将 SVG 转换为 PNG 或 JPG，以便快速共享（例如 Telegram）或打印。
+description_en: "Convert SVG to PNG or JPG for quick sharing (e.g. Telegram) or printing."
+description_ar: "قم بتحويل SVG إلى PNG أو JPG للمشاركة السريعة (على سبيل المثال Telegram) أو الطباعة."
+description_ms: "Tukar SVG kepada PNG atau JPG untuk perkongsian pantas (contohnya Telegram) atau cetakan."
+description_vi: "Chuyển đổi SVG sang PNG hoặc JPG để chia sẻ nhanh (ví dụ: Telegram) hoặc in."
 author: qrost
 permissions:
   - shell:exec

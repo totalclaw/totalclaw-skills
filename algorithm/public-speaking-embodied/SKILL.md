@@ -1,6 +1,10 @@
 ---
 name: public-speaking-embodied
 description: 公开演讲和演示的实际存在和表达技巧。当某人需要在工作中展示、在活动中发言、主持会议或想要在团体环境中展现出居高临下的形象时使用。
+description_en: "Physical presence and presentation skills in public speaking and presentations. Used when someone needs to present at work, speak at an event, lead a meeting, or wants to appear condescending in a group setting."
+description_ar: "مهارات الحضور الجسدي والعرض في التحدث أمام الجمهور والعروض التقديمية. يُستخدم عندما يحتاج شخص ما إلى تقديم عرض في العمل، أو التحدث في حدث، أو قيادة اجتماع، أو يريد أن يبدو متعاليًا في إعداد المجموعة."
+description_ms: "Kemahiran praktikal kehadiran dan penyampaian ucapan serta demonstrasi awam. Digunakan apabila seseorang perlu membentangkan di tempat kerja, berucap dalam acara, mempengerusikan mesyuarat atau ingin menampilkan imej berwibawa dalam kumpulan."
+description_vi: "Kỹ năng hiện diện thực tế và diễn đạt khi thuyết trình và trình diễn trước công chúng. Dùng khi ai đó cần trình bày trong công việc, phát biểu tại sự kiện, chủ trì cuộc họp hoặc muốn thể hiện hình ảnh vượt trội trong môi trường nhóm."
 metadata:
   category: skills
   tagline: >-

@@ -1,6 +1,10 @@
 ---
 name: beeper
 description: 搜索和浏览本地 Beeper 聊天记录（话题、消息、全文搜索）。
+description_en: "Search and browse local Beeper chat history (topics, messages, full-text search)."
+description_ar: "ابحث وتصفح سجل دردشة Beeper المحلي (الموضوعات والرسائل والبحث عن النص الكامل)."
+description_ms: "Cari dan layari sejarah sembang Beeper tempatan (topik, mesej, carian teks penuh)."
+description_vi: "Tìm kiếm và duyệt lịch sử trò chuyện Beeper cục bộ (chủ đề, tin nhắn, tìm kiếm toàn văn)."
 homepage: https://github.com/krausefx/beeper-cli
 metadata: {"clawdbot":{"emoji":"🛰️","os":["darwin","linux"],"requires":{"bins":["beeper-cli"]},"install":[{"id":"go","kind":"go","pkg":"github.com/krausefx/beeper-cli/cmd/beeper-cli","bins":["beeper-cli"],"label":"Install beeper-cli (go install)"}]}}
 ---

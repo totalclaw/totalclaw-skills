@@ -2,6 +2,14 @@
 name: yc-new-way
 description: |
   应用 Y Combinator 的“构建初创公司的新方法”手册来快速交付、通过真实分布进行验证并使用数据进行迭代。当用户要求遵循“新方式”、设计 7 天的启动冲刺、选择窄楔子、构建轻量级 MVP/SEO 网站/新闻通讯、设置实验或将模糊的想法转变为包含指标、启动清单和每周迭代循环的可测试计划时使用。
+description_en: >-
+  Apply Y Combinator's "new way to build startups" playbook to ship fast, validate through real distribution, and iterate with data. Use when the user asks to follow the "new way", design a 7-day launch sprint, choose a narrow wedge, build a lightweight MVP/SEO site/newsletter, set up experiments, or turn a vague idea into a testable plan with metrics, launch checklists, and weekly iteration loops.
+description_ar: >-
+  تطبيق دليل Y Combinator "الطريقة الجديدة لبناء الشركات الناشئة" للتسليم السريع والتحقق عبر التوزيع الحقيقي والتحسين بالبيانات. يُستخدم عندما يطلب المستخدم اتباع "الطريقة الجديدة"، أو تصميم سبرنت إطلاق من 7 أيام، أو اختيار إسفين ضيق، أو بناء MVP خفيف/موقع SEO/نشرة بريدية، أو إعداد تجارب، أو تحويل فكرة غامضة إلى خطة قابلة للاختبار تتضمن مؤشرات وقوائم إطلاق وحلقة تحسين أسبوعية.
+description_ms: >-
+  Gunakan buku panduan Y Combinator "Cara Baharu Membina Syarikat Permulaan" untuk menyampaikan dengan pantas, mengesahkan melalui pengedaran sebenar dan mengulang dengan data. Gunakan apabila pengguna meminta untuk mengikut "cara baharu", mereka bentuk sprint pelancaran 7 hari, memilih baji sempit, membina MVP ringan/laman SEO/buletin, eksperimen Tetapan atau mengubah idea kabur menjadi pelan boleh uji dengan metrik, senarai semak pelancaran dan gelung lelaran mingguan.
+description_vi: >-
+  Áp dụng cẩm nang "Cách mới để xây dựng startup" của Y Combinator để giao hàng nhanh, xác thực qua phân phối thực tế và lặp lại bằng dữ liệu. Dùng khi người dùng yêu cầu tuân theo "cách mới", thiết kế sprint khởi động 7 ngày, chọn nêm hẹp, xây dựng MVP/website SEO/bản tin nhẹ, thử nghiệm Cài đặt hoặc biến ý tưởng mơ hồ thành kế hoạch có thể kiểm thử với chỉ số, danh sách khởi động và vòng lặp lặp lại hàng tuần.
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: api-credits-lite
 description: 通过视频游戏风格的健康栏显示 5 个核心提供商（Anthropic、OpenAI、OpenRouter、Mistral、Groq）的 API 积分余额。 API 自动检查和手动同步。
+description_en: "Displays API points balance for 5 core providers (Anthropic, OpenAI, OpenRouter, Mistral, Groq) via a video game style health bar. API Automatic checking and manual synchronization."
+description_ar: "يعرض رصيد API من النقاط لـ 5 مقدمي خدمات أساسيين (Anthropic، OpenAI، OpenRouter، Mistral، Groq) عبر شريط صحة على شكل لعبة فيديو. API الفحص التلقائي والمزامنة اليدوية."
+description_ms: "Paparkan baki kredit API bagi 5 penyedia teras (Anthropic, OpenAI, OpenRouter, Mistral, Groq) melalui bar kesihatan gaya permainan video. Semakan automatik dan penyegerakan manual API."
+description_vi: "Hiển thị số dư tín dụng API của 5 nhà cung cấp chính (Anthropic, OpenAI, OpenRouter, Mistral, Groq) dưới dạng thanh máu kiểu trò chơi điện tử. API tự động kiểm tra và đồng bộ thủ công."
 optionalEnv:
   - OPENAI_API_KEY
   - OPENROUTER_API_KEY

@@ -1,6 +1,13 @@
 ---
 name: find-skills
 description: Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.
+description_zh: "当用户提出“我如何做 X”“找一个做 X 的技能”“有没有能做……的技能”等问题，或表达扩展能力的兴趣时，帮助用户发现并安装代理技能。当用户寻找可能作为可安装技能存在的功能时，应使用此技能。"
+description_ar: >-
+  يساعد المستخدمين على اكتشاف مهارات الوكلاء وتثبيتها عندما يطرحون أسئلة مثل "كيف أفعل X" أو "ابحث عن مهارة لـ X" أو "هل توجد مهارة يمكنها..." أو يعبّرون عن رغبة في توسيع القدرات. ينبغي استخدام هذه المهارة عندما يبحث المستخدم عن وظيفة قد تكون متاحة كمهارة قابلة للتثبيت.
+description_ms: >-
+  Membantu pengguna menemui dan memasang kemahiran ejen apabila mereka bertanya soalan seperti "bagaimana saya melakukan X", "cari kemahiran untuk X", "adakah terdapat kemahiran yang boleh...", atau menyatakan minat untuk melanjutkan keupayaan. Kemahiran ini harus digunakan apabila pengguna mencari fungsi yang mungkin wujud sebagai kemahiran boleh pasang.
+description_vi: >-
+  Giúp người dùng khám phá và cài đặt kỹ năng tác nhân khi họ hỏi những câu như "làm thế nào để làm X", "tìm kỹ năng cho X", "có kỹ năng nào có thể...", hoặc bày tỏ mong muốn mở rộng năng lực. Kỹ năng này nên được dùng khi người dùng đang tìm chức năng có thể tồn tại dưới dạng kỹ năng cài đặt được.
 ---
 
 # Find Skills

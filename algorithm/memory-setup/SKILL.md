@@ -1,6 +1,14 @@
 ---
 name: memory-setup
 description: 启用并配置 Moltbot/Clawdbot 内存搜索以获取持久上下文。在设置内存、修复“金鱼大脑”或帮助用户在其配置中配置内存搜索时使用。涵盖 MEMORY.md、每日日志和矢量搜索设置。
+description_en: >-
+  Enable and configure Moltbot/Clawdbot memory search for persistent context. Used when setting up memory, fixing "goldfish brain", or helping users configure memory searches in their configuration. Covers MEMORY.md, daily logs, and vector search settings.
+description_ar: >-
+  تمكين وتكوين البحث في ذاكرة Moltbot/Clawdbot للسياق المستمر. يُستخدم عند إعداد الذاكرة، أو إصلاح "عقل السمكة الذهبية"، أو مساعدة المستخدمين في تكوين عمليات البحث في الذاكرة في التكوين الخاص بهم. يغطي MEMORY.md والسجلات اليومية وإعدادات البحث المتجهي.
+description_ms: >-
+  Dayakan dan konfigurasikan carian memori Moltbot/Clawdbot untuk konteks berterusan. Gunakan semasa Tetapan memori, membaiki "Otak ikan emas" atau membantu pengguna mengkonfigurasi carian memori dalam konfigurasi mereka. Merangkumi MEMORY.md, log harian dan Tetapan carian vektor.
+description_vi: >-
+  Bật và cấu hình tìm kiếm bộ nhớ Moltbot/Clawdbot để có ngữ cảnh bền vững. Dùng khi Cài đặt bộ nhớ, sửa "Bộ não cá vàng" hoặc giúp người dùng cấu hình tìm kiếm bộ nhớ trong cấu hình của họ. Bao gồm MEMORY.md, nhật ký hàng ngày và Cài đặt tìm kiếm vector.
 
 ---
 

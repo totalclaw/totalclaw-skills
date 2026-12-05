@@ -1,6 +1,10 @@
 ---
 name: paramus-chemistry
 description: 数百种化学和科学计算工具。分子量、LogP、TPSA、SMILES 验证、热力学、聚合物分析、电化学、DOE 等。
+description_en: "Hundreds of chemical and scientific computing tools. Molecular weight, LogP, TPSA, SMILES validation, thermodynamics, polymer analysis, electrochemistry, DOE, and more."
+description_ar: "المئات من أدوات الحوسبة الكيميائية والعلمية. الوزن الجزيئي، LogP، TPSA، التحقق من صحة SMILES، الديناميكا الحرارية، تحليل البوليمر، الكيمياء الكهربائية، DOE، والمزيد."
+description_ms: "Beratus-ratus alat kimia dan pengiraan saintifik. Berat molekul, LogP, TPSA, pengesahan SMILES, termodinamik, analisis polimer, elektrokimia, DOE dan lain-lain."
+description_vi: "Hàng trăm công cụ hóa học và tính toán khoa học. Khối lượng phân tử, LogP, TPSA, xác thực SMILES, nhiệt động lực học, phân tích polymer, điện hóa, DOE, v.v."
 metadata: {"openclaw": {"emoji": "⚗", "requires": {"anyBins": ["curl"], "env": ["PARAMUS_API_TOKEN"]}, "primaryEnv": "PARAMUS_API_TOKEN", "homepage": "https://cloud1.paramus.ai"}}
 ---
 

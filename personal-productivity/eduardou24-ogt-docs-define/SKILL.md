@@ -1,6 +1,10 @@
 ---
 name: ogt-docs-define
 description: 创建定义文档的一般指南。当您需要定义什么是概念、实体、系统或域时使用。路由到特定定义类型（业务、功能、代码、营销、品牌、工具）的专门子技能。
+description_en: "General guidelines for creating definition documents. Used when you need to define what a concept, entity, system, or domain is. Route to specialized sub-skills for specific definition types (Business, Functional, Code, Marketing, Brand, Tools)."
+description_ar: "إرشادات عامة لإنشاء وثائق التعريف. يُستخدم عندما تحتاج إلى تحديد المفهوم أو الكيان أو النظام أو المجال. قم بالتوجيه إلى المهارات الفرعية المتخصصة لأنواع التعريف المحددة (الأعمال، والوظائف، والتعليمات البرمجية، والتسويق، والعلامة التجارية، والأدوات)."
+description_ms: "Cipta panduan umum untuk dokumen definisi. Gunakan apabila anda perlu mentakrifkan apa itu konsep, entiti, sistem atau domain. Halakan kepada sub-Kemahiran khusus untuk jenis definisi tertentu (perniagaan, fungsi, kod, pemasaran, jenama, alat)."
+description_vi: "Tạo hướng dẫn chung để định nghĩa tài liệu. Dùng khi bạn cần định nghĩa khái niệm, thực thể, hệ thống hoặc miền là gì. Định tuyến đến Kỹ năng chuyên biệt cho loại định nghĩa cụ thể (kinh doanh, chức năng, mã, tiếp thị, thương hiệu, công cụ)."
 
 ---
 

@@ -1,6 +1,10 @@
 ---
 name: happenstance
 description: 使用 Happenstance API 搜索您的专业网络并研究人员。
+description_en: "Use Happenstance API to search your professional network and research people."
+description_ar: "استخدم Happenstance API للبحث في شبكتك المهنية والبحث عن الأشخاص."
+description_ms: "Gunakan API Happenstance untuk mencari rangkaian profesional anda dan menyelidik individu."
+description_vi: "Tìm kiếm mạng chuyên môn của bạn và nghiên cứu mọi người bằng API Happenstance."
 metadata:
   openclaw:
     requires:

@@ -1,6 +1,10 @@
 ---
 name: meetup-planner
 description: 智能活动查找器，可根据您的兴趣搜索聚会和活动、跟踪它们并在活动发生前提醒您
+description_en: "Smart event finder that searches for parties and events based on your interests, tracks them and alerts you before events happen"
+description_ar: "مكتشف الأحداث الذكي الذي يبحث عن الحفلات والمناسبات بناءً على اهتماماتك، ويتتبعها وينبهك قبل وقوع الأحداث"
+description_ms: "Pencari acara pintar, boleh mencari perjumpaan dan acara mengikut minat anda, menjejakinya dan mengingatkan anda sebelum acara berlaku"
+description_vi: "Trình tìm sự kiện thông minh, tìm kiếm các buổi gặp gỡ và sự kiện theo sở thích của bạn, theo dõi chúng và nhắc bạn trước khi sự kiện diễn ra"
 license: MIT
 metadata:
   version: 1.0.0

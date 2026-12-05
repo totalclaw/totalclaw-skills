@@ -1,6 +1,10 @@
 ---
 name: aimlapi-llm-reasoning
 description: 通过重试、结构化输出和显式用户代理标头的聊天完成来运行 AIMLAPI LLM 和推理工作流程。当 Codex 需要针对 AIMLAPI 模型进行脚本化提示/推理调用时使用。
+description_en: "Runs the AIMLAPI LLM and inference Workflow processes with chat completion with retries, structured output, and explicit user-agent headers. Used when the Codex requires scripted hinting/inference calls against the AIMLAPI model."
+description_ar: "تشغيل سير عمل AIMLAPI LLM والاستدلال عبر إكمال الدردشة مع إعادة المحاولة، والإخراج المنظم، ورؤوس وكيل المستخدم الصريحة. يُستخدم عندما يتطلب Codex استدعاءات تلميح/استدلال مكتوبة مقابل نموذج AIMLAPI."
+description_ms: "Jalankan LLM dan Aliran Kerja inferens AIMLAPI melalui penyiapan sembang dengan cubaan semula, output berstruktur dan pengepala ejen pengguna eksplisit. Gunakan apabila Codex memerlukan panggilan gesaan/inferens berskrip terhadap model AIMLAPI."
+description_vi: "Chạy LLM AIMLAPI và quy trình suy luận qua chat completion với thử lại, đầu ra có cấu trúc và tiêu đề user agent rõ ràng. Dùng khi Codex cần thực hiện các lệnh gọi gợi ý/suy luận theo kịch bản đối với mô hình AIMLAPI."
 env:
   - AIMLAPI_API_KEY
 primaryEnv: AIMLAPI_API_KEY

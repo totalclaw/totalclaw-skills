@@ -8,6 +8,14 @@ description: |
   mentions "central de deudores", "situación crediticia", "deudas BCRA", "cheques rechazados",
   "historial crediticio", "informe crediticio", or wants to know if a person or company has
   阿根廷金融系统报告的债务。
+description_en: >-
+  Query the BCRA (Banco Central de la República Argentina) Central de Deudores API to check the credit status of individuals or companies in Argentina's financial system. Use when the user asks to check someone's debt situation, credit report, financial standing, rejected checks, or credit history using a CUIT/CUIL/CDI number. Also use when the user mentions "central de deudores", "situación crediticia", "deudas BCRA", "cheques rechazados", "historial crediticio", "informe crediticio", or wants to know if a person or company has debts reported in the Argentine financial system.
+description_ar: >-
+  استعلام API Central de Deudores التابع لـ BCRA (البنك المركزي لجمهورية الأرجنتين) للتحقق من الوضع الائتماني للأفراد أو الشركات في النظام المالي الأرجنتيني. يُستخدم عندما يطلب المستخدم التحقق من وضع دين شخص ما أو تقرير ائتماني أو وضع مالي أو شيكات مرفوضة أو سجل ائتماني باستخدام رقم CUIT/CUIL/CDI. يُستخدم أيضًا عندما يذكر المستخدم "central de deudores" أو "situación crediticia" أو "deudas BCRA" أو "cheques rechazados" أو "historial crediticio" أو "informe crediticio"، أو يريد معرفة ما إذا كان شخص أو شركة لديه ديون مُبلَّغ عنها في النظام المالي الأرجنتيني.
+description_ms: >-
+  Query the BCRA (Banco Central de la República Argentina) Central de Deudores API to check the credit status of individuals or companies in Argentina's financial system. Use when the user asks to check someone's debt situation, credit report, financial standing, rejected checks, or credit history using a CUIT/CUIL/CDI number. Juga boleh digunakan apabila pengguna menyebut "central de deudores", "situación crediticia", "deudas BCRA", "cheques rechazados", "historial crediticio", "informe crediticio", atau ingin mengetahui sama ada seseorang atau syarikat mempunyai hutang yang dilaporkan oleh sistem kewangan Argentina.
+description_vi: >-
+  Truy vấn Central de Deudores API của BCRA (Ngân hàng Trung ương Cộng hòa Argentina) để kiểm tra tình trạng tín dụng của cá nhân hoặc công ty trong hệ thống tài chính Argentina. Sử dụng khi người dùng yêu cầu kiểm tra tình trạng nợ, báo cáo tín dụng, tình hình tài chính, séc bị từ chối hoặc lịch sử tín dụng của ai đó bằng số CUIT/CUIL/CDI. Cũng có thể dùng khi người dùng đề cập "central de deudores", "situación crediticia", "deudas BCRA", "cheques rechazados", "historial crediticio", "informe crediticio", hoặc muốn biết một người hoặc công ty có khoản nợ được hệ thống tài chính Argentina báo cáo hay không.
 
 ---
 

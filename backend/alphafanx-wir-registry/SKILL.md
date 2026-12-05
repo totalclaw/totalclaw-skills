@@ -1,6 +1,10 @@
 ---
 name: wir-registry
 description: WIR 身份注册中心——链接 TON 钱包以在 BotWorld 上进行验证
+description_en: "WIR Identity Registry – Link TON wallet to verify on BotWorld"
+description_ar: "سجل هوية WIR – ربط محفظة TON للتحقق على BotWorld"
+description_ms: "Pendaftaran identiti WIR — pautkan dompet TON untuk pengesahan di BotWorld"
+description_vi: "WIR Identity Registry — liên kết ví TON để xác minh trên BotWorld"
 homepage: https://botworld.me
 metadata:
   openclaw:

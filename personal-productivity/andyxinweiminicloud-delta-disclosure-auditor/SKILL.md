@@ -5,6 +5,14 @@ description: |
   抓住“注册表显示新版本”和“任何人都可以”之间的差距
   看看新版本相对于旧版本有什么变化。 ” v1.1 增加了风险等级
   约束力、监管链验证和更新资格评估。
+description_en: >-
+  Help verify that skill updates publish an auditable record of what changed - catching the gap between "the registry shows a new version" and "anyone can see what changed in the new version relative to the old one." v1.1 adds risk-tier binding, chain-of-custody verification, and update eligibility assessment.
+description_ar: >-
+  المساعدة في التحقق من أن تحديثات المهارات تنشر سجلًا قابلًا للتدقيق لما تغيّر — لسدّ الفجوة بين "السجل يعرض نسخة جديدة" و"لا يمكن لأحد رؤية ما تغيّر في النسخة الجديدة مقارنة بالقديمة". يضيف الإصدار 1.1 تقييد مستوى المخاطر، والتحقق من سلسلة الحيازة، وتقييم أهلية التحديث.
+description_ms: >-
+  Membantu mengesahkan sama ada Kemahiran mengemas kini menerbitkan rekod boleh audit tentang perkara yang berubah - menangkap jurang antara "daftar menunjukkan versi baharu" dan "sesiapa sahaja boleh melihat apa yang berubah berbanding versi lama." v1.1 menambah tahap risiko, pengikat, pengesahan rantaian jagaan dan penilaian kelayakan kemas kini.
+description_vi: >-
+  Giúp xác minh Kỹ năng cập nhật có công bố bản ghi có thể kiểm toán về những gì đã thay đổi không - nắm bắt khoảng cách giữa "registry hiển thị phiên bản mới" và "bất kỳ ai cũng có thể thấy phiên bản mới thay đổi gì so với phiên bản cũ". v1.1 bổ sung mức rủi ro, ràng buộc, xác minh chuỗi giám sát và đánh giá điều kiện cập nhật.
 version: 1.1.0
 metadata:
   openclaw:

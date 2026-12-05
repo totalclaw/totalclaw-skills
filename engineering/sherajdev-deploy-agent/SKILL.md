@@ -1,6 +1,10 @@
 ---
 name: deploy-agent
 description: 适用于全栈应用程序的多步骤部署代理。构建 → 测试 → GitHub → Cloudflare 页面，每一步都经过人工批准。
+description_en: "Multi-step deployment agent for full-stack applications. Build → Test → GitHub → Cloudflare page, with human approval every step of the way."
+description_ar: "وكيل نشر متعدد الخطوات لتطبيقات المكدس الكامل. البناء → الاختبار → GitHub → صفحة Cloudflare، بموافقة الإنسان في كل خطوة على الطريق."
+description_ms: "Ejen penggunaan berbilang langkah untuk aplikasi tindanan penuh. Bina → uji → GitHub → Cloudflare Pages, setiap langkah melalui kelulusan manusia."
+description_vi: "Tác nhân triển khai đa bước cho ứng dụng full-stack. Xây dựng → kiểm thử → GitHub → Cloudflare Pages, mỗi bước đều có phê duyệt của con người."
 metadata:
   clawdbot:
     emoji: "🚀"

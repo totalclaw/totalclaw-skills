@@ -1,6 +1,10 @@
 ---
 name: nblm
 description: 使用此技能直接从 Claude Code 查询您的 Google NotebookLM 笔记本，以获取来自 Gemini 的基于来源、引用支持的答案。浏览器自动化、库管理、持久身份验证。通过仅文档响应大幅减少幻觉。
+description_en: "Use this Skill to query your Google NotebookLM notebook directly from Claude Code for source-based, citation-supported answers from Gemini. Browser automation, library management, persistent authentication. Dramatically reduce hallucinations with document-only responses."
+description_ar: "استخدم مهارة للاستعلام عن دفتر ملاحظات Google NotebookLM مباشرةً من Claude رمز الإجابات المستندة إلى المصدر والمدعومة بالاقتباس من Gemini. أتمتة المتصفح، وإدارة المكتبة، والمصادقة المستمرة. قلل الهلوسة بشكل كبير من خلال الاستجابات المستندية فقط."
+description_ms: "Guna Kemahiran ini untuk menanyakan buku nota Google NotebookLM anda terus daripada Claude Code untuk mendapatkan jawapan berasaskan sumber yang disokong petikan daripada Gemini. Automasi pelayar, pengurusan pustaka, pengesahan berterusan. Kurangkan halusinasi secara mendadak melalui respons dokumen sahaja."
+description_vi: "Sử dụng Kỹ năng này để truy vấn trực tiếp sổ tay Google NotebookLM của bạn từ Claude Code, nhận câu trả lời dựa trên nguồn có trích dẫn từ Gemini. Tự động hóa trình duyệt, quản lý thư viện, xác thực bền vững. Giảm mạnh ảo giác nhờ chỉ phản hồi từ tài liệu."
 
 ---
 

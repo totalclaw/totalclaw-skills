@@ -4,6 +4,14 @@ description: |
   修复失败或不稳定的剧作家测试。当用户说“修复测试”时使用，
   “片状测试”、“测试失败”、“调试测试”、“测试损坏”、“测试通过”
   有时”，或“间歇性故障”。
+description_en: >-
+  Fix failing or flaky Playwright tests. Use when users say "fix the test", "flaky test", "test failing", "debug test", "test broken", "test passes sometimes", or "intermittent failure".
+description_ar: >-
+  أصلح اختبارات Playwright الفاشلة أو غير المستقرة. استخدمها عندما يقول المستخدم "أصلح الاختبار"، أو "اختبار متقلب"، أو "فشل الاختبار"، أو "تصحيح الاختبار"، أو "الاختبار معطل"، أو "الاختبار ينجح أحيانًا"، أو "فشل متقطع".
+description_ms: >-
+  Baiki ujian playwright yang gagal atau tidak stabil. Gunakan apabila pengguna berkata "baiki ujian", "ujian tidak konsisten", "ujian gagal", "nyahpepijat ujian", "ujian rosak", "ujian lulus kadangkala", atau "kerosakan berselang-seli".
+description_vi: >-
+  Sửa các bài kiểm thử Playwright bị lỗi hoặc không ổn định. Dùng khi người dùng nói "sửa kiểm thử", "kiểm thử chập chờn", "kiểm thử thất bại", "gỡ lỗi kiểm thử", "kiểm thử hỏng", "kiểm thử đôi khi qua", hoặc "lỗi gián đoạn".
 
 ---
 

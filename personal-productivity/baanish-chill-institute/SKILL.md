@@ -1,6 +1,13 @@
 ---
 name: chill-institute
 description: 使用 chill.institute（Web UI）搜索内容，然后单击“发送到 put.io”（最好与 putio 技能搭配）——起航，挑选最好的 1080p/x265 战利品，然后发货。
+description_en: >-
+  Search for content using chill.institute (Web UI) and click "Send to put.io" (best paired with putio Skill) - set sail, pick the best 1080p/x265 loot, and have it shipped.
+description_ar: >-
+  ابحث عن المحتوى باستخدام chill.institute (واجهة مستخدم الويب) وانقر على "إرسال إلى put.io" (أفضل إقران مع putio مهارة) - أبحر، واختر أفضل غنائم بدقة 1080p/x265، ثم قم بشحنها.
+description_ms: >-
+  Cari kandungan menggunakan chill.institute (Web UI), kemudian klik "Hantar ke put.io" (sebaiknya dengan putio Kemahiran) — belayar, pilih rampasan 1080p/x265 terbaik, kemudian hantar.
+description_vi: "Tìm kiếm nội dung bằng chill.institute (Web UI), sau đó nhấp “Gửi tới put.io” (tốt nhất là kết hợp với putio Kỹ năng) — ra khơi, chọn chiến lợi phẩm 1080p/x265 tốt nhất rồi gửi đi."
 
 ---
 

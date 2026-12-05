@@ -1,6 +1,10 @@
 ---
 name: smart-home-energy-saver
 description: 分析家庭能源使用情况并提出安全、只读的自动化计划以节省能源。当用户想要 Home Assistant 能源洞察、优化想法或起草自动化 YAML 而不直接控制设备时使用。
+description_en: "Analyze home energy usage and propose secure, read-only automation plans to save energy. Used when the user wants Home Assistant energy insights, optimization ideas, or draft automation YAML without directly controlling the device."
+description_ar: "قم بتحليل استخدام الطاقة المنزلية واقتراح خطط أتمتة آمنة للقراءة فقط لتوفير الطاقة. يتم استخدامه عندما يريد المستخدم رؤى الطاقة الخاصة بـ Home Assistant أو أفكار التحسين أو مسودة التشغيل الآلي YAML دون التحكم المباشر في الجهاز."
+description_ms: "Analisis penggunaan tenaga rumah dan cadangkan pelan automasi baca-sahaja yang selamat untuk menjimatkan tenaga. Gunakan apabila pengguna mahukan pandangan tenaga Home Assistant, idea pengoptimuman atau draf automasi YAML tanpa mengawal peranti secara langsung."
+description_vi: "Phân tích mức sử dụng năng lượng gia đình và đề xuất kế hoạch tự động hóa an toàn, chỉ đọc để tiết kiệm năng lượng. Sử dụng khi người dùng muốn thông tin chi tiết về năng lượng Home Assistant, ý tưởng tối ưu hóa hoặc soạn thảo tự động hóa YAML mà không trực tiếp điều khiển thiết bị."
 
 ---
 

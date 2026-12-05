@@ -1,6 +1,10 @@
 ---
 name: file-search
 description: "Fast file-name and content search using `fd` and `rg` (ripgrep)."
+description_zh: "使用 `fd` 和 `rg`（ripgrep）进行快速文件名和内容搜索。"
+description_ar: "بحث سريع عن أسماء الملفات ومحتواها باستخدام `fd` و`rg` (ripgrep)."
+description_ms: "Carian nama fail dan kandungan yang pantas menggunakan `fd` dan `rg` (ripgrep)."
+description_vi: "Tìm kiếm tên tệp và nội dung nhanh bằng `fd` và `rg` (ripgrep)."
 metadata:
   {
     "openclaw":

@@ -1,6 +1,10 @@
 ---
 name: skill-authoring
 description: 创建扩展代理功能的有效 SKILL.md 文件的指南。在创建新技能、更新现有技能或教授客服人员专业工作流程时使用。
+description_en: "Guidelines for creating a valid SKILL.md file that extends agent functionality. Use when creating a new Skill, updating an existing Skill, or teaching customer service personnel professional Workflow procedures."
+description_ar: "إرشادات لإنشاء ملف SKILL.md صالح يعمل على توسيع وظائف الوكيل. يُستخدم عند إنشاء مهارة جديد، أو تحديث مهارة الحالي، أو تعليم إجراءات سير العمل المهنية لموظفي خدمة العملاء."
+description_ms: "Panduan mencipta fail SKILL.md yang sah untuk fungsi agen sambungan. Gunakan semasa mencipta Kemahiran baharu, mengemas kini Kemahiran sedia ada atau mengajar kakitangan sokongan pelanggan Aliran Kerja profesional."
+description_vi: "Hướng dẫn tạo tệp SKILL.md hợp lệ cho chức năng đại lý mở rộng. Sử dụng khi tạo Kỹ năng mới, cập nhật Kỹ năng hiện có hoặc hướng dẫn nhân viên chăm sóc khách hàng quy trình Quy trình chuyên nghiệp."
 metadata:
   author: misskim
   version: "1.0"

@@ -2,6 +2,10 @@
 name: afrexai-conversion-copywriting
 description: |
   为任何界面编写高转化率的文案——登陆页面、电子邮件、广告、销售页面、产品描述、号召性用语、视频脚本等等。完整的转换文案系统，包括研究方法、12 个经过验证的框架、滑动文件模板、评分细则和 A/B 测试协议。当您需要撰写或审阅任何旨在推动行动的副本时使用。
+description_en: "Write high-converting copy for any interface—landing pages, emails, ads, sales pages, product descriptions, calls to action, video scripts, and more. A complete conversion copywriting system including research methods, 12 proven frameworks, swipe file templates, scoring rubrics, and A/B testing protocols. Use when you need to write or review any copy designed to drive action."
+description_ar: "كتابة نصوص عالية التحويل لأي واجهة - صفحات الهبوط والبريد الإلكتروني والإعلانات وصفحات البيع وأوصاف المنتجات وعبارات الحث على اتخاذ إجراء ونصوص الفيديو وغيرها. نظام كامل لكتابة النصوص التحويلية يشمل أساليب البحث و12 إطارًا مجرّبًا وقوالب ملفات منزلقة ومعايير تقييم وبروتوكول اختبار A/B. يُستخدم عندما تحتاج إلى كتابة أو مراجعة أي نص يهدف إلى دفع الإجراء."
+description_ms: "Tulis salinan kadar penukaran tinggi untuk mana-mana antara muka — halaman pendaratan, e-mel, iklan, halaman jualan, penerangan produk, panggilan tindakan, skrip video dan banyak lagi. Sistem salinan penukaran lengkap termasuk kaedah penyelidikan, 12 rangka kerja terbukti, templat fail swipe, rubrik dan protokol ujian A/B. Gunakan apabila anda perlu menulis atau menyemak mana-mana salinan yang bertujuan mendorong tindakan."
+description_vi: "Viết nội dung chuyển đổi cao cho mọi giao diện — trang đích, email, quảng cáo, trang bán hàng, mô tả sản phẩm, lời kêu gọi hành động, kịch bản video, v.v. Hệ thống copy chuyển đổi hoàn chỉnh gồm phương pháp nghiên cứu, 12 khung đã kiểm chứng, mẫu tệp swipe, tiêu chí chấm điểm và quy trình A/B testing. Dùng khi bạn cần viết hoặc đánh giá bất kỳ nội dung nào nhằm thúc đẩy hành động."
 
 ---
 

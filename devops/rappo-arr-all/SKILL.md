@@ -2,6 +2,10 @@
 name: arr-all
 version: 1.0.0
 description: Radarr、Sonarr 和 Lidarr 的统一命令行界面。通过日历视图和健康监控搜索、添加和管理电影 (Radarr)、电视节目 (Sonarr) 和音乐 (Lidarr)。
+description_en: "Unified command line interface for Radarr, Sonarr and Lidarr. Search, add and manage movies (Radarr), TV shows (Sonarr) and music (Lidarr) with calendar views and health monitoring."
+description_ar: "واجهة سطر أوامر موحدة لـ Radarr وSonarr وLidarr. البحث عن الأفلام وإضافتها وإدارتها (Radarr) والبرامج التلفزيونية (Sonarr) والموسيقى (Lidarr) مع طرق عرض التقويم ومراقبة الصحة."
+description_ms: "Antara muka baris arahan bersatu untuk Radarr, Sonarr dan Lidarr. Cari, tambah dan urus filem (Radarr), rancangan TV (Sonarr) dan muzik (Lidarr) melalui paparan kalendar dan pemantauan kesihatan."
+description_vi: "Giao diện dòng lệnh thống nhất cho Radarr, Sonarr và Lidarr. Tìm kiếm, thêm và quản lý phim (Radarr), chương trình TV (Sonarr) và nhạc (Lidarr) qua chế độ xem lịch và giám sát tình trạng."
 metadata:
   openclaw:
     requires:

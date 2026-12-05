@@ -3,6 +3,10 @@ name: hallucination-guard
 version: 1.0.0
 author: reikys
 description: Execution-based verification guardrail with 14 check items for AI agent output
+description_zh: "基于执行的验证护栏，为 AI 智能体输出提供 14 项检查"
+description_ar: "حاجز تحقق قائم على التنفيذ مع 14 بندًا فحصيًا لمخرجات وكيل الذكاء الاصطناعي"
+description_ms: "Pagar keselamatan pengesahan berasaskan pelaksanaan dengan 14 item semakan untuk output agen AI"
+description_vi: "Rào chắn xác minh dựa trên thực thi với 14 mục kiểm tra cho đầu ra của tác nhân AI"
 tags: [verification, quality, safety, guard, hallucination]
 trigger: "hallucination check"
 ---
