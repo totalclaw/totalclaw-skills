@@ -1,6 +1,14 @@
 ---
 name: agent-collaboration-protocol
 description: 面向后端 + 前端构建的结构化多智能体协作。当编排者需要协调一名后端工程师和一名前端工程师共同开发同一功能时使用。由多角色构建请求触发，例如"构建一个带 API 和 UI 的仪表盘""创建一个全栈功能"，或任何同时需要后端（API、数据、基础设施）和前端（UI、模板、设计）工作的任务。
+description_en: >-
+  Structured multi-agent collaboration for backend + frontend builds. Use when an orchestrator needs to coordinate a backend engineer and a frontend engineer working on the same feature. Triggered by multi-role build requests such as "build a dashboard with an API and UI," "create a full-stack feature," or any task requiring both backend (API, data, infrastructure) and frontend (UI, templates, design) work.
+description_ar: >-
+  تعاون متعدد الوكلاء المهيكل لبناء الواجهة الخلفية والواجهة الأمامية. يُستخدم عندما يحتاج المنسّق إلى تنسيق مهندس واجهة خلفية ومهندس واجهة أمامية لتطوير الميزة نفسها معًا. يُفعَّل بواسطة طلبات بناء متعددة الأدوار، مثل "ابنِ لوحة تحكم مع API وواجهة مستخدم" أو "أنشئ ميزة متكاملة"، أو أي مهمة تتطلب في الوقت نفسه عملًا على الواجهة الخلفية (API، البيانات، البنية التحتية) والواجهة الأمامية (واجهة المستخدم، القوالب، التصميم).
+description_ms: >-
+  Kerjasama berbilang ejen berstruktur untuk pembinaan bahagian belakang + bahagian hadapan. Digunakan apabila pengaturcara perlu menyelaraskan seorang jurutera bahagian belakang dan seorang jurutera bahagian hadapan untuk membangunkan ciri yang sama. Dicetuskan oleh permintaan pembinaan berbilang peranan, seperti "bina papan pemuka dengan API dan UI", "cipta ciri timbunan penuh", atau mana-mana tugas yang memerlukan kerja bahagian belakang (API, data, infrastruktur) dan bahagian hadapan (UI, templat, reka bentuk) serentak.
+description_vi: >-
+  Cộng tác đa tác nhân có cấu trúc cho phát triển backend + frontend. Dùng khi người điều phối cần phối hợp một kỹ sư backend và một kỹ sư frontend cùng phát triển một tính năng. Được kích hoạt bởi yêu cầu xây dựng đa vai trò, ví dụ "xây dựng một dashboard có API và UI", "tạo một tính năng full-stack", hoặc bất kỳ tác vụ nào cần đồng thời công việc backend (API, dữ liệu, hạ tầng) và frontend (UI, template, thiết kế).
 ---
 
 # Agent Collaboration Protocol

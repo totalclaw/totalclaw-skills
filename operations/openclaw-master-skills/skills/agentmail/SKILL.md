@@ -1,6 +1,10 @@
 ---
 name: agentmail
 description: 专为 AI 智能体设计的 API 优先邮件平台。可通过编程方式创建和管理专属邮箱、收发邮件，并借助 webhook 和实时事件处理基于邮件的工作流。当你需要为智能体设置邮件身份、从智能体发送邮件、处理入站邮件工作流，或用对智能体友好的基础设施替代 Gmail 等传统邮件服务商时使用。
+description_en: "API-first email platform designed for AI agents. Programmatically create and manage dedicated mailboxes, send and receive email, and power email-based workflows with webhooks and real-time event handling. Use when you need to set up an email identity for an agent, send email from an agent, handle inbound email workflows, or replace traditional providers like Gmail with agent-friendly infrastructure."
+description_ar: "منصة بريد إلكتروني API-first مصممة لوكلاء الذكاء الاصطناعي. أنشئ صناديق بريد مخصصة وأدرها وأرسل واستقبل البريد برمجيًا، وعالج سير العمل القائم على البريد عبر webhook والأحداث الفورية. استخدمه عندما تحتاج إلى إعداد هوية بريدية لوكيل، أو إرسال بريد من وكيل، أو معالجة سير عمل البريد الوارد، أو استبدال مزودي بريد تقليديين مثل Gmail ببنية تحتية ملائمة للوكلاء."
+description_ms: "Platform e-mel mengutamakan API yang direka untuk agen AI. Cipta dan urus peti mel khusus secara pengaturcaraan, hantar dan terima e-mel, serta kendalikan aliran kerja berasaskan e-mel melalui webhook dan pengendalian peristiwa masa nyata. Digunakan apabila anda perlu menyediakan identiti e-mel untuk agen, menghantar e-mel daripada agen, mengendalikan aliran kerja e-mel masuk, atau menggantikan penyedia e-mel tradisional seperti Gmail dengan infrastruktur mesra agen."
+description_vi: "Nền tảng email ưu tiên API dành cho tác nhân AI. Có thể tạo và quản lý hộp thư chuyên dụng, gửi và nhận email theo lập trình, đồng thời xử lý quy trình công việc dựa trên email nhờ webhook và sự kiện thời gian thực. Dùng khi bạn cần thiết lập danh tính email cho tác nhân, gửi email từ tác nhân, xử lý quy trình email đến, hoặc thay thế các nhà cung cấp email truyền thống như Gmail bằng hạ tầng thân thiện với tác nhân."
 ---
 
 # AgentMail

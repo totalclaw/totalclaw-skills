@@ -1,6 +1,10 @@
 ---
 name: analyticscli-ts-sdk
 description: 在 web、TypeScript、React Native 或 Expo 应用中集成或升级 AnalyticsCLI TypeScript SDK 时使用。
+description_en: "Use when integrating or upgrading the AnalyticsCLI TypeScript SDK in web, TypeScript, React Native, or Expo apps."
+description_ar: "يُستخدم عند دمج أو ترقية AnalyticsCLI TypeScript SDK في تطبيقات web أو TypeScript أو React Native أو Expo."
+description_ms: "Gunakan apabila menyepadukan atau menaik taraf SDK TypeScript AnalyticsCLI dalam aplikasi web, TypeScript, React Native atau Expo."
+description_vi: "Dùng khi tích hợp hoặc nâng cấp AnalyticsCLI TypeScript SDK trong ứng dụng web, TypeScript, React Native hoặc Expo."
 license: MIT
 homepage: https://github.com/wotaso/analyticscli-skills
 metadata: {"author":"wotaso","version":"1.6.8","analyticscli-target":"@analyticscli/sdk","analyticscli-supported-range":">=0.1.0-preview.6 <0.2.0","openclaw":{"emoji":"🧩","homepage":"https://github.com/wotaso/analyticscli-skills"}}

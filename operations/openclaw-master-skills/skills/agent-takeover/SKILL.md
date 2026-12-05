@@ -1,6 +1,10 @@
 ---
 name: agent-takeover
 description: 如何对 Clawfinger 语音网关执行实时智能体接管——拨号、注入问候语、处理对话轮次、释放控制并观察交还。涵盖时序、端点、WebSocket 协议，并包含一个人工引导的测试用例。
+description_en: "How to perform real-time agent takeover on the Clawfinger voice gateway—dial, inject a greeting, handle conversation turns, release control, and observe the handback. Covers timing, endpoints, the WebSocket protocol, and includes a human-guided test case."
+description_ar: "كيفية تنفيذ تولي وكيل فوري لبوابة Clawfinger الصوتية — الاتصال، وحقن تحية، ومعالجة أدوار المحادثة، وتحرير التحكم، ومراقبة الإرجاع. يغطي التوقيت ونقاط النهاية وبروتوكول WebSocket، ويتضمن حالة اختبار بقيادة بشرية."
+description_ms: "Cara melaksanakan pengambilalihan agen masa nyata pada gateway suara Clawfinger — dail, suntik ucapan alu-aluan, kendalikan pusingan perbualan, lepaskan kawalan dan perhatikan penyerahan semula. Merangkumi pemasaan, titik akhir, protokol WebSocket, dan termasuk satu kes ujian berpandu manusia."
+description_vi: "Cách thực hiện tiếp quản tác nhân thời gian thực đối với cổng thoại Clawfinger — gọi điện, chèn lời chào, xử lý các lượt hội thoại, giải phóng quyền điều khiển và quan sát việc bàn giao lại. Bao gồm thời điểm, điểm cuối, giao thức WebSocket và một ca kiểm thử có hướng dẫn thủ công."
 metadata:
   openclaw:
     emoji: "\U0001F3AF"

@@ -1,6 +1,13 @@
 ---
 name: kalshi-trading
 description: Trade prediction markets on Kalshi using the kalshi-cli command-line tool. Use when the user wants to trade event contracts, browse prediction markets, place orders, manage positions, stream live prices, or view candlestick charts. Also use when they mention "prediction market," "event contract," "kalshi," "YES/NO," "order book," "limit order," "market order," "hedge," "arbitrage," or "liquidity rewards."
+description_zh: "使用 kalshi-cli 命令行工具在 Kalshi 上交易预测市场。当用户想交易事件合约、浏览预测市场、下单、管理持仓、订阅实时价格或查看K线图时使用。也适用于用户提到“预测市场”“事件合约”“kalshi”“YES/NO”“订单簿”“限价单”“市价单”“对冲”“套利”或“流动性奖励”时。"
+description_ar: >-
+  تداول في أسواق التنبؤات على Kalshi باستخدام أداة سطر الأوامر kalshi-cli. يُستخدم عندما يريد المستخدم تداول عقود الأحداث أو تصفح أسواق التنبؤات أو تقديم الطلبات أو إدارة المراكز أو بث الأسعار الحية أو عرض مخططات الشموع. يُستخدم أيضًا عندما يذكرون "سوق التنبؤات" أو "عقد حدث" أو "kalshi" أو "YES/NO" أو "دفتر الطلبات" أو "أمر محدد" أو "أمر سوق" أو "تحوّط" أو "مراجحة" أو "مكافآت السيولة".
+description_ms: >-
+  Dagangkan pasaran ramalan di Kalshi menggunakan alat baris arahan kalshi-cli. Gunakan apabila pengguna ingin berdagang kontrak peristiwa, melayari pasaran ramalan, membuat pesanan, mengurus kedudukan, menstrim harga langsung atau melihat carta candlestick. Juga digunakan apabila mereka menyebut "pasaran ramalan", "kontrak peristiwa", "kalshi", "YES/NO", "buku pesanan", "pesanan had", "pesanan pasaran", "lindung nilai", "arbitraj" atau "ganjaran kecairan".
+description_vi: >-
+  Giao dịch thị trường dự đoán trên Kalshi bằng công cụ dòng lệnh kalshi-cli. Dùng khi người dùng muốn giao dịch hợp đồng sự kiện, duyệt thị trường dự đoán, đặt lệnh, quản lý vị thế, xem giá trực tiếp hoặc xem biểu đồ nến. Cũng dùng khi họ nhắc đến "thị trường dự đoán", "hợp đồng sự kiện", "kalshi", "YES/NO", "sổ lệnh", "lệnh giới hạn", "lệnh thị trường", "phòng hộ", "chênh lệch giá" hoặc "phần thưởng thanh khoản".
 metadata:
   openclaw:
     emoji: "📊"

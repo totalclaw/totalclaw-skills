@@ -1,6 +1,10 @@
 ---
 name: "btc-signals-pro"
 description: "Real-time Bitcoin trading intelligence API providing market data, AI trade signals, derivatives flow, liquidation heatmaps, live crypto news, economic calendar, historical OHLCV, and 50+ data sources for AI-driven trade decisions and automated trading bots."
+description_zh: "实时比特币交易情报 API，提供市场数据、AI 交易信号、衍生品资金流、清算热力图、实时加密新闻、经济日历、历史 OHLCV 以及 50+ 数据源，用于 AI 驱动的交易决策和自动化交易机器人。"
+description_ar: "واجهة API للاستخبارات في تداول Bitcoin في الوقت الفعلي توفر بيانات السوق وإشارات التداول بالذكاء الاصطناعي وتدفق المشتقات وخرائط حرارة التصفية وأخبار العملات المشفرة الحية والتقويم الاقتصادي وبيانات OHLCV التاريخية وأكثر من 50 مصدر بيانات لقرارات التداول المدفوعة بالذكاء الاصطناعي وروبوتات التداول الآلية."
+description_ms: "API risikan dagangan Bitcoin masa nyata yang menyediakan data pasaran, isyarat dagangan AI, aliran derivatif, peta haba pembubaran, berita kripto langsung, kalendar ekonomi, OHLCV sejarah dan lebih 50 sumber data untuk keputusan dagangan dipacu AI dan bot dagangan automatik."
+description_vi: "API thông tin giao dịch Bitcoin theo thời gian thực cung cấp dữ liệu thị trường, tín hiệu giao dịch AI, dòng chảy phái sinh, bản đồ nhiệt thanh lý, tin tức crypto trực tiếp, lịch kinh tế, OHLCV lịch sử và hơn 50 nguồn dữ liệu cho các quyết định giao dịch do AI điều khiển và bot giao dịch tự động."
 author: "BTC Signals Pro"
 version: "1.2.0"
 price: "free"

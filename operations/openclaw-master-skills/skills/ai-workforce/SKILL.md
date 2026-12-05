@@ -1,6 +1,10 @@
 ---
 name: ai-workforce
 description: 将一个 OpenClaw agent 变成自主运营业务的 AI Chief（首席）。提供基于信任的自主权、结构化的知识管理（bank/）、工作者（worker）委派模式以及反思周期。适用于将新 agent 设置为业务运营者、为人类做入职引导、向子 agent 委派任务、管理信任等级，或运行每日/每周/每月的反思与记忆维护。
+description_en: "Turn a TotalClaw agent into an AI Chief that autonomously runs a business. Provides trust-based autonomy, structured knowledge management (bank/), worker delegation patterns, and reflection cycles. Use when setting up a new agent as a business operator, onboarding a human, delegating tasks to sub-agents, managing trust levels, or running daily/weekly/monthly reflection and memory maintenance."
+description_ar: "تحويل وكيل TotalClaw إلى مدير تنفيذي للذكاء الاصطناعي يدير الأعمال بشكل مستقل. يوفر استقلالية قائمة على الثقة، وإدارة معرفة منظمة (bank/)، ونمط تفويض للعاملين (worker)، ودورات تأمل. مناسب لإعداد وكيل جديد كمدير عمليات تجارية، وتأهيل البشر، وتفويض المهام إلى الوكلاء الفرعيين، وإدارة مستويات الثقة، أو تشغيل التأمل وصيانة الذاكرة اليومية/الأسبوعية/الشهرية."
+description_ms: "Tukar agen TotalClaw menjadi AI Chief yang mengendalikan perniagaan secara autonomi. Menyediakan autonomi berasaskan kepercayaan, pengurusan pengetahuan berstruktur (bank/), corak delegasi pekerja (worker) dan kitaran refleksi. Digunakan untuk menetapkan agen baharu sebagai pengendali perniagaan, memberi orientasi kepada manusia, mendelegasikan tugas kepada sub-agen, mengurus tahap kepercayaan, atau menjalankan refleksi dan penyelenggaraan memori harian/mingguan/bulanan."
+description_vi: "Biến một agent TotalClaw thành AI Chief (Giám đốc) tự chủ vận hành doanh nghiệp. Cung cấp quyền tự chủ dựa trên tin cậy, quản lý tri thức có cấu trúc (bank/), mô hình ủy thác cho worker và chu kỳ phản tư. Phù hợp để thiết lập agent mới làm người vận hành doanh nghiệp, hướng dẫn người mới cho con người, ủy thác nhiệm vụ cho sub-agent, quản lý mức tin cậy, hoặc chạy phản tư và bảo trì bộ nhớ hàng ngày/tuần/tháng."
 ---
 
 # AI Workforce — Chief Operating System

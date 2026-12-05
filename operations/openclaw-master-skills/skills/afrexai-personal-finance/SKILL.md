@@ -1,6 +1,10 @@
 ---
 name: afrexai-personal-finance
 description: 完整的个人理财系统——预算编制、债务偿还、投资、税务优化、净资产追踪以及财务独立规划。适用于管理资金、积累财富、偿还债务、规划退休或优化税务时使用。零依赖。
+description_en: "The complete personal finance system — budgeting, debt payoff, investing, tax optimization, net worth tracking, and financial independence planning. Use when managing money, building wealth, paying off debt, planning for retirement, or optimizing taxes. Zero dependencies."
+description_ar: "نظام كامل للتمويل الشخصي — إعداد الميزانية وسداد الديون والاستثمار والتحسين الضريبي وتتبع صافي الثروة والتخطيط للاستقلال المالي. يُستخدم عند إدارة الأموال أو بناء الثروة أو سداد الديون أو التخطيط للتقاعد أو تحسين الضرائب. بدون أي اعتماديات."
+description_ms: "Sistem kewangan peribadi lengkap — belanjawan, pembayaran hutang, pelaburan, pengoptimuman cukai, penjejakan nilai bersih dan perancangan kebebasan kewangan. Sesuai digunakan semasa mengurus wang, mengumpul kekayaan, membayar hutang, merancang persaraan atau mengoptimumkan cukai. Sifar kebergantungan."
+description_vi: "Hệ thống tài chính cá nhân hoàn chỉnh — lập ngân sách, trả nợ, đầu tư, tối ưu thuế, theo dõi tài sản ròng và lập kế hoạch độc lập tài chính. Dùng khi quản lý tiền, tích lũy tài sản, trả nợ, lập kế hoạch nghỉ hưu hoặc tối ưu thuế. Không phụ thuộc."
 ---
 
 # Personal Finance Mastery

@@ -3,6 +3,10 @@ name: Vibe Coding Mastery
 slug: afrexai-vibe-coding
 version: 1.0.0
 description: 使用 AI 构建软件的完整操作系统。从第一条提示词到生产部署 — 提示词框架、架构模式、测试策略、调试手册以及生产准入检查清单。适用于 Claude Code、Cursor、Windsurf、Copilot 以及任何 AI 编码工具。
+description_en: "The complete operating system for building software with AI. From the first prompt to production deployment — prompt frameworks, architecture patterns, testing strategies, debugging playbooks, and production readiness checklists. Works with Claude Code, Cursor, Windsurf, Copilot, and any AI coding tool."
+description_ar: "نظام تشغيل كامل لبناء البرمجيات بالذكاء الاصطناعي. من أول أمر إلى النشر في الإنتاج — أطر الأوامر وأنماط المعمارية واستراتيجيات الاختبار وأدلة تصحيح الأخطاء وقوائم التحقق قبل الإنتاج. يُستخدم مع Claude Code وCursor وWindsurf وCopilot وأي أداة برمجة بالذكاء الاصطناعي."
+description_ms: "Sistem operasi lengkap untuk membina perisian dengan AI. Daripada gesaan pertama hingga penggunaan pengeluaran — rangka kerja gesaan, corak seni bina, strategi ujian, manual nyahpepijat dan senarai semak kemasukan pengeluaran. Sesuai untuk Claude Code, Cursor, Windsurf, Copilot dan mana-mana alat pengekodan AI."
+description_vi: "Hệ điều hành hoàn chỉnh để xây dựng phần mềm bằng AI. Từ prompt đầu tiên đến triển khai production — khung prompt, mẫu kiến trúc, chiến lược kiểm thử, sổ tay gỡ lỗi và danh sách kiểm tra trước khi vào production. Dùng cho Claude Code, Cursor, Windsurf, Copilot và mọi công cụ lập trình AI."
 metadata: {"openclaw":{"emoji":"🎸","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
 ---
 

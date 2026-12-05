@@ -1,6 +1,10 @@
 ---
 name: afrexai-copywriting-mastery
 description: "为任意媒介撰写高转化文案——落地页、邮件、广告、UX、销售页、视频脚本和品牌语调。完整方法论，包含框架、模板、评分量表和滑动文件。当撰写或审查任何面向用户的文字时使用。"
+description_en: "Write high-converting copy for any medium—landing pages, emails, ads, UX, sales pages, video scripts, and brand voice. A complete methodology with frameworks, templates, scoring rubrics, and swipe files. Use when writing or reviewing any user-facing text."
+description_ar: "كتابة نصوص عالية التحويل لأي وسيط — صفحات الهبوط والبريد الإلكتروني والإعلانات وتجربة المستخدم وصفحات البيع ونصوص الفيديو ونبرة العلامة التجارية. منهجية كاملة تشمل أطرًا وقوالب ومقاييس تقييم وملفات منزلقة. تُستخدم عند كتابة أو مراجعة أي نص موجه للمستخدم."
+description_ms: "Tulis salinan berpenukaran tinggi untuk mana-mana medium—halaman pendaratan, e-mel, iklan, UX, halaman jualan, skrip video dan nada jenama. Metodologi lengkap dengan rangka kerja, templat, skala pemarkahan dan fail gelangsar. Gunakan apabila menulis atau menyemak sebarang teks yang berorientasikan pengguna."
+description_vi: "Viết nội dung chuyển đổi cao cho mọi phương tiện — trang đích, email, quảng cáo, UX, trang bán hàng, kịch bản video và giọng điệu thương hiệu. Phương pháp luận hoàn chỉnh với framework, mẫu, thang điểm và sliding file. Dùng khi viết hoặc đánh giá bất kỳ văn bản hướng đến người dùng nào."
 metadata:
   author: AfrexAI
   version: "1.0.0"

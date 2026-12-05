@@ -1,6 +1,14 @@
 ---
 name: analytics-tracking
 description: 当用户想要搭建、改进或审计分析跟踪与衡量体系时使用。当用户提到 "set up tracking"、"GA4"、"Google Analytics"、"conversion tracking"、"event tracking"、"UTM parameters"、"tag manager"、"GTM"、"analytics implementation" 或 "tracking plan" 时也应使用。关于 A/B 测试的衡量，请参见 ab-test-setup。
+description_en: >-
+  Use when the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking", "GA4", "Google Analytics", "conversion tracking", "event tracking", "UTM parameters", "tag manager", "GTM", "analytics implementation", or "tracking plan". For measuring A/B tests, see ab-test-setup.
+description_ar: >-
+  استخدمها عندما يريد المستخدم إعداد تتبع وتحليلات أو تحسينه أو تدقيقه. استخدمها أيضًا عندما يذكر المستخدم "set up tracking" أو "GA4" أو "Google Analytics" أو "conversion tracking" أو "event tracking" أو "UTM parameters" أو "tag manager" أو "GTM" أو "analytics implementation" أو "tracking plan". لقياس اختبارات A/B، راجع ab-test-setup.
+description_ms: >-
+  Digunakan apabila pengguna ingin menyediakan, menambah baik atau mengaudit sistem penjejakan dan pengukuran analitik. Juga digunakan apabila pengguna menyebut "set up tracking", "GA4", "Google Analytics", "conversion tracking", "event tracking", "UTM parameters", "tag manager", "GTM", "analytics implementation" atau "tracking plan". Untuk pengukuran ujian A/B, lihat ab-test-setup.
+description_vi: >-
+  Dùng khi người dùng muốn thiết lập, cải thiện hoặc kiểm tra hệ thống theo dõi và đo lường phân tích. Cũng dùng khi người dùng nhắc đến "set up tracking", "GA4", "Google Analytics", "conversion tracking", "event tracking", "UTM parameters", "tag manager", "GTM", "analytics implementation" hoặc "tracking plan". Về đo lường A/B testing, hãy xem ab-test-setup.
 metadata:
   version: 1.1.0
 ---

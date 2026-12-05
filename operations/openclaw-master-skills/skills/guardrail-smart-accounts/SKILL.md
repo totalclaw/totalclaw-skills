@@ -1,6 +1,10 @@
 ---
 name: guardrail-smart-accounts
 description: Give AI agents on-chain spending guardrails. Deploy ERC-4337 smart accounts with policy-enforced limits — agents cannot move funds beyond what you authorize, enforced at the contract level, not just in software.
+description_zh: "为 AI 智能体提供链上支出护栏。部署带策略强制限额的 ERC-4337 智能账户——智能体无法转移超出你授权范围的资金，且在合约层面强制执行，而不仅是在软件层面。"
+description_ar: "امنح وكلاء الذكاء الاصطناعي حواجز أمان للإنفاق على السلسلة. انشر حسابات ذكية ERC-4337 بحدود مفروضة بالسياسة — لا يستطيع الوكلاء تحريك الأموال بما يتجاوز ما تأذن به، مفروضًا على مستوى العقد، وليس في البرمجيات فقط."
+description_ms: "Beri ejen AI pagar keselamatan perbelanjaan dalam rantaian. Lancarkan akaun pintar ERC-4337 dengan had yang dikuatkuasakan oleh polisi — ejen tidak boleh memindahkan dana melebihi apa yang anda benarkan, dikuatkuasakan pada peringkat kontrak, bukan sekadar dalam perisian."
+description_vi: "Cung cấp rào chắn chi tiêu on-chain cho agent AI. Triển khai tài khoản thông minh ERC-4337 với giới hạn do chính sách thực thi — agent không thể chuyển tiền vượt quá mức bạn cho phép, được thực thi ở cấp hợp đồng chứ không chỉ trong phần mềm."
 version: 1.1.0
 metadata:
   openclaw:

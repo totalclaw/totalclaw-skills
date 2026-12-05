@@ -1,6 +1,10 @@
 ---
 name: aes-cart-abandonment-analyzer
 description: 识别购物车放弃的原因，并构建跨邮件、短信和推送的多触点挽回序列。
+description_en: "Identify the causes of shopping cart abandonment and build multi-touch recovery sequences across email, SMS, and push notifications."
+description_ar: "تحديد أسباب التخلي عن سلة التسوق وبناء تسلسل استرداد متعدد القنوات عبر البريد الإلكتروني والرسائل النصية والإشعارات."
+description_ms: "Kenal pasti punca pembelian terbengkalai dan bina urutan pemulihan merentas e-mel, SMS dan push."
+description_vi: "Xác định nguyên nhân khách hàng bỏ giỏ hàng và xây dựng chuỗi nhiều điểm chạm để thu hút lại qua email, SMS và thông báo đẩy."
 ---
 
 # Cart Abandonment Analyzer

@@ -1,6 +1,14 @@
 ---
 name: ab-test-setup
 description: 当用户希望规划、设计或实施 A/B 测试或实验时使用。当用户提到 "A/B test"、"split test"、"experiment"、"test this change"、"variant copy"、"multivariate test" 或 "hypothesis" 时也应使用。关于追踪实现，参见 analytics-tracking。
+description_en: >-
+  Use when the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test", "split test", "experiment", "test this change", "variant copy", "multivariate test", or "hypothesis". For tracking implementation, see analytics-tracking.
+description_ar: >-
+  يُستخدم عندما يرغب المستخدم في التخطيط لاختبار A/B أو التجارب أو تصميمها أو تنفيذها. يُستخدم أيضًا عندما يذكر المستخدم "A/B test" أو "split test" أو "experiment" أو "test this change" أو "variant copy" أو "multivariate test" أو "hypothesis". لتنفيذ التتبع، راجع analytics-tracking.
+description_ms: >-
+  Gunakan apabila pengguna ingin merancang, mereka bentuk atau melaksanakan ujian A/B atau eksperimen. Juga digunakan apabila pengguna menyebut "A/B test", "split test", "experiment", "test this change", "variant copy", "multivariate test" atau "hypothesis". Untuk pelaksanaan penjejakan, lihat analytics-tracking.
+description_vi: >-
+  Dùng khi người dùng muốn lập kế hoạch, thiết kế hoặc triển khai thử nghiệm A/B hoặc thử nghiệm. Cũng dùng khi người dùng đề cập đến "A/B test", "split test", "experiment", "test this change", "variant copy", "multivariate test" hoặc "hypothesis". Về triển khai theo dõi, xem analytics-tracking.
 metadata:
   version: 1.1.0
 ---

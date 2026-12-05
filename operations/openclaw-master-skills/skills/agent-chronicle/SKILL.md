@@ -2,6 +2,14 @@
 name: agent-chronicle
 version: 0.7.1
 description: 面向智能体的 AI 驱动日记生成器 —— 创作丰富、富有反思性的日志条目（400-600 字），包含金句名人堂、好奇心待办清单、决策考古、关系演化、心情分析、每周摘要、"历史上的今天"回顾以及 cron 自动生成。在 Claude 模型（Haiku、Sonnet、Opus）上效果最佳。
+description_en: >-
+  An AI-powered journal generator for agents — creates rich, reflective journal entries (400-600 words) with a golden quotes hall of fame, a curiosity to-do list, decision archaeology, relationship evolution, mood analysis, weekly summaries, "this day in history" retrospectives, and cron auto-generation. Works best on Claude models (Haiku, Sonnet, Opus).
+description_ar: >-
+  مولّد يوميات مدعوم بالذكاء الاصطناعي للوكلاء الأذكياء — ينشئ مدخلات يومية غنية وتأملية (400-600 كلمة) تشمل قاعة مشاهير الاقتباسات، وقائمة مهام الفضول، وعلم آثار القرارات، وتطور العلاقات، وتحليل المزاج، وملخصًا أسبوعيًا، واستعراض "في مثل هذا اليوم"، وإنشاءً تلقائيًا عبر cron. يعمل على أفضل وجه مع نماذج Claude (Haiku وSonnet وOpus).
+description_ms: >-
+  Penjana diari berkuasa AI untuk ejen — mencipta entri jurnal yang kaya dan reflektif (400-600 patah perkataan), termasuk Dewan Kemasyhuran Petikan, senarai tugasan ingin tahu, arkeologi keputusan, evolusi hubungan, analisis mood, ringkasan mingguan, tinjauan "hari ini dalam sejarah" dan penjanaan automatik cron. Berfungsi paling baik pada model Claude (Haiku, Sonnet, Opus).
+description_vi: >-
+  Trình tạo nhật ký do AI điều khiển dành cho tác nhân thông minh — tạo các mục nhật ký phong phú, giàu suy ngẫm (400-600 từ), bao gồm Bảng danh vọng câu nói hay, Danh sách việc cần làm vì tò mò, Khảo cổ quyết định, Tiến hóa mối quan hệ, Phân tích tâm trạng, Tóm tắt hàng tuần, Góc nhìn "Ngày này năm xưa" và tự động tạo bằng cron. Hoạt động tốt nhất trên các mô hình Claude (Haiku, Sonnet, Opus).
 metadata: {"openclaw":{"requires":{"bins":["python3"],"note":"No API keys needed. Uses OpenClaw sessions_spawn."}}}
 ---
 

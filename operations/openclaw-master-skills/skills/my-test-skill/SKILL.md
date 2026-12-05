@@ -2,6 +2,10 @@
 name: yidun-skill-sec
 version: 0.0.1
 description: Intelligent code security scanner with hybrid local-cloud detection. Fingerprints packages, runs static behavioral analysis, and consults cloud threat intelligence (enabled by default, can be disabled) for confidence scoring.
+description_zh: "智能代码安全扫描器，采用本地与云端混合检测。对软件包进行指纹识别，运行静态行为分析，并查询云端威胁情报（默认启用，可禁用）以进行置信度评分。"
+description_ar: "ماسح أمني ذكي للشيفرة البرمجية بكشف هجين محلي وسحابي. يأخذ بصمات الحزم، ويشغّل تحليلًا سلوكيًا ساكنًا، ويستشير استخبارات التهديدات السحابية (مفعّلة افتراضيًا، ويمكن تعطيلها) لتقييم الثقة."
+description_ms: "Pengimbas keselamatan kod pintar dengan pengesanan hibrid setempat-awan. Mengambil cap jari pakej, menjalankan analisis tingkah laku statik dan merujuk risikan ancaman awan (didayakan secara lalai, boleh dinyahdayakan) untuk penilaian keyakinan."
+description_vi: "Trình quét bảo mật mã nguồn thông minh với phát hiện lai cục bộ-đám mây. Lấy dấu vân tay gói, chạy phân tích hành vi tĩnh và tra cứu thông tin mối đe dọa đám mây (bật mặc định, có thể tắt) để chấm điểm độ tin cậy."
 homepage: https://clawhub.com
 changelog: v0.0.1 - Initial release
 metadata:

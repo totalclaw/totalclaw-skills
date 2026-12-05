@@ -1,6 +1,14 @@
 ---
 name: ai-model-router
 description: 智能 AI 模型路由器，可在两个已配置的模型之间自动切换（简单任务用本地模型，复杂任务用云端模型）。自动检测本地模型（Ollama、LM Studio），根据任务复杂度和隐私进行路由。当用户要求 "switch model"、"use local/cloud model" 或提及 API key/密码（触发隐私模式）时使用。触发条件：检测到敏感数据（强制本地）、像 "design architecture" 这样的复杂任务（使用云端）或配置请求。
+description_en: >-
+  Smart AI model router that automatically switches between two configured models (local model for simple tasks, cloud model for complex tasks). Auto-detects local models (Ollama, LM Studio) and routes based on task complexity and privacy. Use when the user asks to "switch model", "use local/cloud model", or mentions API key/password (triggers privacy mode). Triggers: sensitive data detected (force local), complex tasks like "design architecture" (use cloud), or configuration requests.
+description_ar: >-
+  موجّه ذكي لنماذج الذكاء الاصطناعي يبدّل تلقائيًا بين نموذجين مُهيأين (نموذج محلي للمهام البسيطة ونموذج سحابي للمهام المعقدة). يكتشف النماذج المحلية تلقائيًا (Ollama، LM Studio) ويوجّه حسب تعقيد المهمة والخصوصية. استخدمه عندما يطلب المستخدم "switch model" أو "use local/cloud model" أو يذكر مفتاح API/كلمة مرور (تفعيل وضع الخصوصية). شروط التفعيل: اكتشاف بيانات حساسة (إلزامي محلي)، أو مهام معقدة مثل "design architecture" (استخدام السحابة)، أو طلبات التهيئة.
+description_ms: >-
+  Penghala model AI pintar yang bertukar secara automatik antara dua model yang dikonfigurasikan (model setempat untuk tugas mudah, model awan untuk tugas kompleks). Mengesan model setempat secara automatik (Ollama, LM Studio), menghala berdasarkan kerumitan tugas dan privasi. Digunakan apabila pengguna meminta "switch model", "use local/cloud model" atau menyebut kunci API/kata laluan (mencetuskan mod privasi). Pencetus: data sensitif dikesan (paksa setempat), tugas kompleks seperti "design architecture" (guna awan) atau permintaan konfigurasi.
+description_vi: >-
+  Bộ định tuyến mô hình AI thông minh, tự động chuyển đổi giữa hai mô hình đã cấu hình (mô hình cục bộ cho tác vụ đơn giản, mô hình đám mây cho tác vụ phức tạp). Tự động phát hiện mô hình cục bộ (Ollama, LM Studio), định tuyến theo độ phức tạp tác vụ và quyền riêng tư. Dùng khi người dùng yêu cầu "switch model", "use local/cloud model" hoặc đề cập API key/mật khẩu (kích hoạt chế độ riêng tư). Điều kiện kích hoạt: phát hiện dữ liệu nhạy cảm (buộc dùng cục bộ), tác vụ phức tạp như "design architecture" (dùng đám mây) hoặc yêu cầu cấu hình.
 version: 1.0.0
 ---
 

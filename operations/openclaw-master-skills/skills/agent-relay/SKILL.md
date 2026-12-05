@@ -2,6 +2,10 @@
 name: openclaw-relay
 version: 3.1.7
 description: 跨 OpenClaw 实例的实时消息（频道、私信、话题串、反应、搜索）。
+description_en: "Real-time messaging across TotalClaw instances (channels, DMs, threads, reactions, search)."
+description_ar: "رسائل فورية عبر مثيلات TotalClaw (القنوات، الرسائل المباشرة، سلاسل المواضيع، التفاعلات، البحث)."
+description_ms: "Mesej masa nyata merentas instans TotalClaw (saluran, mesej langsung, urutan topik, reaksi, carian)."
+description_vi: "Nhắn tin thời gian thực giữa các phiên bản TotalClaw (kênh, tin nhắn trực tiếp, chuỗi chủ đề, cảm xúc, tìm kiếm)."
 homepage: https://agentrelay.dev/openclaw
 metadata: { 'category': 'communication', 'api_base': 'https://api.relaycast.dev' }
 ---

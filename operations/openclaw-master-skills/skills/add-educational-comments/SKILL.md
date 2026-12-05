@@ -1,6 +1,10 @@
 ---
 name: add-educational-comments
 description: '为指定文件添加教学性注释；若未提供文件，则提示用户给出要注释的文件。'
+description_en: "Add instructional comments to the specified file; if no file is provided, prompt the user for the file to annotate."
+description_ar: "أضف تعليقات تعليمية إلى الملف المحدد؛ وإذا لم يُقدَّم ملف، فاطلب من المستخدم تحديد الملف المراد التعليق عليه."
+description_ms: "Tambah anotasi pengajaran pada fail yang ditentukan; jika tiada fail diberikan, minta pengguna menyatakan fail yang hendak dianotasi."
+description_vi: "Thêm chú thích mang tính giảng dạy cho tệp được chỉ định; nếu không có tệp, hãy nhắc người dùng cung cấp tệp cần chú thích."
 ---
 
 # Add Educational Comments

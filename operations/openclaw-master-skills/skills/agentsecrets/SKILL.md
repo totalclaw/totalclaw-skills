@@ -1,6 +1,10 @@
 ---
 name: agentsecrets
 description: 零知识密钥基础设施 —— AI 智能体管理完整的凭据生命周期，且从不接触实际值
+description_en: "Zero-knowledge key infrastructure — AI agents manage the full credential lifecycle and never touch the actual values"
+description_ar: "بنية تحتية للمفاتيح بمعرفة صفرية — يدير وكيل الذكاء الاصطناعي دورة حياة الاعتمادات كاملة دون أن يلمس القيم الفعلية أبدًا"
+description_ms: "Infrastruktur kunci pengetahuan-sifar — agen AI mengurus kitaran hayat kelayakan penuh tanpa pernah menyentuh nilai sebenar"
+description_vi: "Hạ tầng khóa không kiến thức — tác nhân AI quản lý toàn bộ vòng đời thông tin xác thực mà không bao giờ chạm vào giá trị thực tế"
 version: "1.1.2"
 tags:
   - security

@@ -2,6 +2,10 @@
 name: afrexai-sales-playbook
 version: 1.0.0
 description: "完整的 B2B 销售系统——从 ICP 到成交赢单。涵盖需求探索框架、异议处理、销售漏斗管理、预测与商机加速。适用于任何 B2B 公司。"
+description_en: "The complete B2B sales system — from ICP to closed-won. Covers discovery frameworks, objection handling, pipeline management, forecasting, and deal acceleration. For any B2B company."
+description_ar: "نظام كامل للمبيعات بين الشركات — من تحديد العميل المثالي إلى إتمام الصفقة. يغطي أطر استكشاف المتطلبات ومعالجة الاعتراضات وإدارة قمع المبيعات والتنبؤ وتسريع الفرص. يُستخدم في أي شركة B2B."
+description_ms: "Sistem jualan B2B lengkap — daripada ICP hingga menutup jualan. Merangkumi rangka kerja penemuan keperluan, pengendalian bantahan, pengurusan saluran jualan, ramalan dan pecutan peluang. Sesuai untuk mana-mana syarikat B2B."
+description_vi: "Hệ thống bán hàng B2B hoàn chỉnh — từ ICP đến chốt thương vụ. Bao gồm khung khám phá nhu cầu, xử lý phản đối, quản lý phễu bán hàng, dự báo và tăng tốc cơ hội. Dùng cho mọi công ty B2B."
 author: afrexai
 tags: sales, b2b, pipeline, crm, deals, closing, objections, forecasting, revenue
 ---

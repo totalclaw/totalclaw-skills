@@ -2,6 +2,10 @@
 name: afrexai-claude-code-production
 version: "1.0.0"
 description: "完整的 Claude Code 生产力系统——项目搭建、提示模式、子智能体编排、上下文管理、调试、重构、TDD，以及以 10 倍速度交付。无需任何脚本。"
+description_en: "A complete Claude Code productivity system—project setup, prompting patterns, sub-agent orchestration, context management, debugging, refactoring, TDD, and shipping at 10x speed. No scripts required."
+description_ar: "نظام إنتاجية شامل لـ Claude Code — إعداد المشاريع وأنماط الأوامر وتنسيق الوكلاء الفرعيين وإدارة السياق وتصحيح الأخطاء وإعادة الهيكلة والتطوير الموجه بالاختبار والتسليم بسرعة مضاعفة عشر مرات. دون أي نصوص برمجية."
+description_ms: "Sistem produktiviti Claude Code lengkap—persediaan projek, corak prompt, orkestrasi sub-ejen, pengurusan konteks, penyahpepijatan, pemfaktoran semula, TDD dan penghantaran 10 kali lebih pantas. Tanpa sebarang skrip."
+description_vi: "Hệ thống năng suất Claude Code toàn diện — thiết lập dự án, mẫu prompt, điều phối sub-agent, quản lý ngữ cảnh, gỡ lỗi, tái cấu trúc, TDD và bàn giao nhanh gấp 10 lần. Không cần bất kỳ script nào."
 author: "AfrexAI"
 license: "MIT"
 metadata: {"openclaw":{"emoji":"⚡"}}

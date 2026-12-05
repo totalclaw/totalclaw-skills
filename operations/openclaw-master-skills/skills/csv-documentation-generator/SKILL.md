@@ -1,6 +1,10 @@
 ---
 name: csv-documentation-generator
 description: Use when generating computer system validation (CSV) documentation for pharmaceutical and medical device industries, including validation plans, URS, FS, IQ/OQ/PQ documents, and traceability matrices.
+description_zh: "在需要为制药和医疗器械行业生成计算机系统验证（CSV）文档时使用，包括验证计划、URS、FS、IQ/OQ/PQ 文档和追溯矩阵。"
+description_ar: "يُستخدم عند إنشاء وثائق التحقق من أنظمة الحاسوب (CSV) لصناعات الأدوية والأجهزة الطبية، بما في ذلك خطط التحقق وURS وFS ووثائق IQ/OQ/PQ ومصفوفات التتبع."
+description_ms: "Gunakan apabila menjana dokumentasi pengesahan sistem komputer (CSV) untuk industri farmaseutikal dan peranti perubatan, termasuk pelan pengesahan, dokumen URS, FS, IQ/OQ/PQ dan matriks kebolehkesanan."
+description_vi: "Dùng khi tạo tài liệu xác nhận hệ thống máy tính (CSV) cho ngành dược phẩm và thiết bị y tế, bao gồm kế hoạch xác nhận, URS, FS, tài liệu IQ/OQ/PQ và ma trận truy xuất nguồn gốc."
 triggers:
   - "Generate CSV documentation"
   - "创建 GMP 验证文档"

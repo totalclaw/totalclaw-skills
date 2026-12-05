@@ -1,6 +1,10 @@
 ---
 name: ai-prompt-engineering-safety-review
 description: '全面的 AI 提示词工程安全审查与改进提示词。在提供详尽的框架、测试方法和教学内容的同时，分析提示词的安全性、偏见、安全漏洞和有效性，并给出详细的改进建议。'
+description_en: "Comprehensive AI prompt engineering security review and prompt improvement. Analyzes prompts for safety, bias, security vulnerabilities, and effectiveness while providing detailed improvement suggestions, along with an in-depth framework, testing methodology, and teaching content."
+description_ar: "مراجعة أمنية شاملة لهندسة أوامر الذكاء الاصطناعي وتحسين الأوامر. يحلل أمان الأوامر والتحيز والثغرات الأمنية والفعالية مع تقديم اقتراحات تحسين مفصلة، إلى جانب إطار عمل شامل وأساليب اختبار ومحتوى تعليمي."
+description_ms: "Semakan keselamatan kejuruteraan prompt AI yang menyeluruh dan penambahbaikan prompt. Sambil menyediakan rangka kerja terperinci, kaedah ujian dan kandungan pengajaran, ia menganalisis keselamatan, berat sebelah, kelemahan keselamatan dan keberkesanan prompt, serta memberikan cadangan penambahbaikan terperinci."
+description_vi: "Đánh giá bảo mật và cải thiện prompt toàn diện cho kỹ thuật prompt AI. Phân tích bảo mật, thiên kiến, lỗ hổng an toàn và hiệu quả của prompt, đồng thời đưa ra đề xuất cải thiện chi tiết, cùng với khung làm việc, phương pháp kiểm thử và nội dung giảng dạy đầy đủ."
 ---
 
 # AI Prompt Engineering Safety Review & Improvement

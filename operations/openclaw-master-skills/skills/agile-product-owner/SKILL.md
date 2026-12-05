@@ -1,6 +1,10 @@
 ---
 name: "agile-product-owner"
 description: 面向待办列表管理与冲刺执行的敏捷产品负责人技能。涵盖用户故事编写、验收标准、冲刺规划和速度跟踪。适用于编写用户故事、创建验收标准、规划冲刺、估算故事点、拆分史诗或对待办列表排定优先级。
+description_en: "Agile product owner skill for backlog management and sprint execution. Covers user story writing, acceptance criteria, sprint planning, and velocity tracking. Use for writing user stories, creating acceptance criteria, planning sprints, estimating story points, splitting epics, or prioritizing the backlog."
+description_ar: "مهارة مالك منتج رشيق لإدارة قائمة المهام المتراكمة وتنفيذ السبرنتات. تغطي كتابة قصص المستخدم ومعايير القبول وتخطيط السبرنت وتتبع السرعة. استخدمها لكتابة قصص المستخدم، أو إنشاء معايير القبول، أو تخطيط سبرنت، أو تقدير نقاط القصة، أو تقسيم الملاحم، أو ترتيب أولويات قائمة المهام المتراكمة."
+description_ms: "Kemahiran product owner tangkas untuk pengurusan senarai tugasan dan pelaksanaan sprint. Merangkumi penulisan cerita pengguna, kriteria penerimaan, perancangan sprint dan penjejakan halaju. Digunakan untuk menulis cerita pengguna, mencipta kriteria penerimaan, merancang sprint, menganggar mata cerita, memecahkan epik atau mengutamakan senarai tugasan."
+description_vi: "Kỹ năng product owner agile cho quản lý danh sách việc cần làm và thực thi sprint. Bao gồm viết user story, tiêu chí chấp nhận, lập kế hoạch sprint và theo dõi tốc độ. Dùng khi viết user story, tạo tiêu chí chấp nhận, lập kế hoạch sprint, ước lượng story point, tách epic hoặc ưu tiên danh sách việc cần làm."
 triggers:
   - write user story
   - create acceptance criteria

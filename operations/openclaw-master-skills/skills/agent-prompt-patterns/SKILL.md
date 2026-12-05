@@ -1,6 +1,10 @@
 ---
 name: agent-prompt-patterns
 description: '面向生产级 AI 智能体、经过实战检验的提示词模式。涵盖消费者优先设计、删除测试、级联校验、顾问模式分级、工作量证明强制、心跳协议、矛盾检测、WAL 协议、规则升级阶梯以及交叉校验等模式。在设计智能体行为、强化可靠性或编写智能体操作手册时使用。'
+description_en: "Battle-tested prompt patterns for production-grade AI agents. Covers patterns such as consumer-first design, the deletion test, cascading validation, advisor-mode tiering, proof-of-work enforcement, heartbeat protocol, contradiction detection, WAL protocol, the rule escalation ladder, and cross-validation. Use when designing agent behavior, hardening reliability, or writing agent runbooks."
+description_ar: "أنماط أوامر توجيهية مجرَّبة في الإنتاج لوكلاء الذكاء الاصطناعي على مستوى الإنتاج. تشمل التصميم الموجَّه للمستهلك، واختبار الحذف، والتحقق المتسلسل، وتصنيف نمط المستشار، وفرض إثبات العمل، وبروتوكول نبضات القلب، وكشف التناقضات، وبروتوكول WAL، وسلّم تصعيد القواعد، وأنماط التحقق المتقاطع. تُستخدم عند تصميم سلوك الوكيل أو تعزيز الموثوقية أو كتابة أدلة تشغيل الوكلاء."
+description_ms: "Corak gesaan yang teruji dalam pertempuran untuk ejen AI gred pengeluaran. Merangkumi reka bentuk pengguna dahulu, ujian pemadaman, pengesahan berlatarkan, penggredan mod penasihat, penguatkuasaan bukti kerja, protokol denyutan jantung, pengesanan percanggahan, protokol WAL, tangga peningkatan peraturan dan pengesahan silang. Digunakan semasa mereka bentuk tingkah laku ejen, mengukuhkan kebolehpercayaan atau menulis manual operasi ejen."
+description_vi: "Các mẫu prompt đã được kiểm chứng thực tế cho AI agent cấp production. Bao gồm thiết kế ưu tiên người dùng, kiểm tra xóa bỏ, xác thực theo tầng, phân cấp chế độ cố vấn, bắt buộc bằng chứng công việc, giao thức heartbeat, phát hiện mâu thuẫn, giao thức WAL, thang nâng cấp quy tắc và xác thực chéo. Dùng khi thiết kế hành vi agent, tăng cường độ tin cậy hoặc viết sổ tay vận hành agent."
 license: MIT
 metadata:
   openclaw:

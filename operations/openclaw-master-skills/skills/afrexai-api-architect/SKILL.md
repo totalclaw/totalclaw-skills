@@ -1,6 +1,10 @@
 ---
 name: afrexai-api-architect
 description: 设计、构建、测试、编写文档并保护生产级 API。涵盖从模式设计到部署、监控和版本管理的完整生命周期。适用于设计新 API、评审现有 API、生成 OpenAPI 规范、构建测试套件或调试生产问题。
+description_en: "Design, build, test, document, and secure production-grade APIs. Covers the complete lifecycle from schema design to deployment, monitoring, and versioning. Use for designing new APIs, reviewing existing APIs, generating OpenAPI specs, building test suites, or debugging production issues."
+description_ar: "تصميم وبناء واختبار وتوثيق وتأمين واجهات برمجة تطبيقات بمستوى الإنتاج. يغطي دورة الحياة الكاملة من تصميم المخططات إلى النشر والمراقبة وإدارة الإصدارات. مناسب لتصميم واجهات جديدة أو مراجعة القائمة أو توليد مواصفات OpenAPI أو بناء مجموعات الاختبار أو تصحيح مشكلات الإنتاج."
+description_ms: "Reka, bina, uji, dokumentasi dan lindungi API gred pengeluaran. Merangkumi kitaran hayat lengkap daripada reka bentuk skema hingga deploy, pemantauan dan pengurusan versi. Sesuai untuk mereka bentuk API baharu, menyemak API sedia ada, menjana spesifikasi OpenAPI, membina suite ujian atau menyahpepijat isu pengeluaran."
+description_vi: "Thiết kế, xây dựng, kiểm thử, viết tài liệu và bảo mật API cấp sản xuất. Bao gồm toàn bộ vòng đời từ thiết kế schema đến triển khai, giám sát và quản lý phiên bản. Phù hợp để thiết kế API mới, đánh giá API hiện có, tạo đặc tả OpenAPI, xây dựng bộ kiểm thử hoặc gỡ lỗi sự cố sản xuất."
 metadata: {"openclaw":{"os":["linux","darwin","win32"]}}
 ---
 

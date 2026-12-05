@@ -1,6 +1,10 @@
 ---
 name: "chief-of-staff"
 description: "C 级管理编排层。将创始人的问题路由到正确的顾问角色，针对复杂决策触发多角色董事会会议，综合各方输出，并跟踪决策。每一次 C 级互动都从这里开始。自动加载公司上下文。"
+description_en: "C-level management orchestration layer. Routes the founder's questions to the right advisor role, triggers multi-role board meetings for complex decisions, synthesizes outputs from all parties, and tracks decisions. Every C-level interaction starts here. Automatically loads company context."
+description_ar: "طبقة تنسيق إدارية بمستوى C. توجّه أسئلة المؤسس إلى دور المستشار المناسب، وتفعّل اجتماعات مجلس إدارة متعددة الأدوار للقرارات المعقدة، وتجمّع المخرجات، وتتابع القرارات. تبدأ كل تفاعلات مستوى C من هنا. تحميل سياق الشركة تلقائيًا."
+description_ms: "Lapisan orkestrasi pengurusan peringkat C. Menghalakan soalan pengasas kepada peranan penasihat yang betul, mencetuskan mesyuarat lembaga pengarah berbilang peranan untuk keputusan kompleks, mensintesis output semua pihak, dan menjejak keputusan. Setiap interaksi peringkat C bermula di sini. Memuatkan konteks syarikat secara automatik."
+description_vi: "Lớp điều phối quản lý cấp C. Định tuyến câu hỏi của nhà sáng lập đến đúng vai trò cố vấn, kích hoạt cuộc họp hội đồng quản trị đa vai trò cho các quyết định phức tạp, tổng hợp đầu ra của các bên và theo dõi quyết định. Mọi tương tác cấp C đều bắt đầu từ đây. Tự động tải ngữ cảnh công ty."
 license: MIT
 metadata:
   version: 1.0.0

@@ -1,6 +1,10 @@
 ---
 name: aes-landing-page-builder
 description: 设计高转化率的电商落地页结构，包含标题文案、首屏区块和 CTA 布局。
+description_en: "Design high-converting e-commerce landing page structures, including headline copy, above-the-fold sections, and CTA layout."
+description_ar: "تصميم هيكل صفحات هبوط تجارية عالية التحويل، بما يشمل نصوص العناوين وأقسام الشاشة الأولى وتخطيط أزرار الحث على الإجراء."
+description_ms: "Reka struktur halaman pendaratan e-dagang berpenukaran tinggi, termasuk teks tajuk, blok hero dan susun atur CTA."
+description_vi: "Thiết kế cấu trúc trang đích thương mại điện tử có tỷ lệ chuyển đổi cao, bao gồm tiêu đề, khối màn hình đầu và bố cục CTA."
 ---
 
 # Landing Page Builder

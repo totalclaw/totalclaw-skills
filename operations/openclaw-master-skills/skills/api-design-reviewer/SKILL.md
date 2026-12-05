@@ -1,6 +1,10 @@
 ---
 name: "api-design-reviewer"
 description: "API 设计评审器"
+description_en: "API design reviewer"
+description_ar: "مراجع تصميم API"
+description_ms: "Penyemak reka bentuk API"
+description_vi: "Trình đánh giá thiết kế API"
 ---
 
 # API Design Reviewer

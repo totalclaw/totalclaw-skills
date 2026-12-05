@@ -1,6 +1,10 @@
 ---
 name: afrexai-react-production
 description: 构建生产级 React 应用的完整方法论，涵盖架构决策、组件设计、状态管理、性能优化、测试与部署。
+description_en: "A complete methodology for building production-grade React applications, covering architecture decisions, component design, state management, performance optimization, testing, and deployment."
+description_ar: "منهجية كاملة لبناء تطبيقات React جاهزة للإنتاج، تغطي قرارات المعمارية وتصميم المكونات وإدارة الحالة وتحسين الأداء والاختبار والنشر."
+description_ms: "Metodologi lengkap untuk membina aplikasi React gred pengeluaran, merangkumi keputusan seni bina, reka bentuk komponen, pengurusan keadaan, pengoptimuman prestasi, ujian dan penggunaan."
+description_vi: "Phương pháp luận hoàn chỉnh để xây dựng ứng dụng React cấp production, bao gồm quyết định kiến trúc, thiết kế component, quản lý state, tối ưu hiệu năng, kiểm thử và triển khai."
 ---
 
 # React Production Engineering

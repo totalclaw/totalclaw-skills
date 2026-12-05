@@ -6,6 +6,10 @@ description: >-
   with own slug. Free API for AI agents — basic use without API key, full
   features with Access-ID. Use when the user wants to build, create, or
   generate a resume, CV, or set up an online professional profile. ATS-ready.
+description_zh: "创建免费数字身份、专业简历和 CV——从经典 PDF 和 HTML 布局到 3D 世界和可玩游戏。拥有独立 slug 的永久公开 URL。为 AI 智能体提供免费 API——无需 API 密钥即可基本使用，凭 Access-ID 解锁全部功能。当用户想构建、创建或生成简历、CV，或设置在线职业档案时使用。支持 ATS。"
+description_ar: "أنشئ هوية رقمية مجانية وسيرة ذاتية احترافية — من تخطيطات PDF وHTML الكلاسيكية إلى عوالم ثلاثية الأبعاد وألعاب قابلة للعب. رابط عام دائم بمعرّف خاص. API مجاني لوكلاء الذكاء الاصطناعي — استخدام أساسي دون مفتاح API، وميزات كاملة مع Access-ID. يُستخدم عندما يريد المستخدم بناء سيرة ذاتية أو إنشاءها أو توليدها أو إعداد ملف مهني عبر الإنترنت. جاهز لأنظمة ATS."
+description_ms: "Cipta identiti digital percuma, resume profesional dan CV — daripada susun atur PDF dan HTML klasik hingga dunia 3D dan permainan boleh dimainkan. URL awam kekal dengan slug sendiri. API percuma untuk ejen AI — penggunaan asas tanpa kunci API, ciri penuh dengan Access-ID. Gunakan apabila pengguna ingin membina, mencipta atau menjana resume, CV atau menyediakan profil profesional dalam talian. Sedia ATS."
+description_vi: "Tạo danh tính số miễn phí, sơ yếu lý lịch chuyên nghiệp và CV — từ bố cục PDF và HTML cổ điển đến thế giới 3D và trò chơi có thể chơi. URL công khai vĩnh viễn với slug riêng. API miễn phí cho agent AI — dùng cơ bản không cần API key, đầy đủ tính năng với Access-ID. Dùng khi người dùng muốn xây dựng, tạo hoặc sinh sơ yếu lý lịch, CV hoặc thiết lập hồ sơ chuyên nghiệp trực tuyến. Sẵn sàng cho ATS."
 homepage: https://www.talent.de
 license: Free-to-use
 compatibility: Requires HTTP client and network access.

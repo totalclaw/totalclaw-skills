@@ -1,6 +1,10 @@
 ---
 name: alchemy-official
 description: "Alchemy 官方技能。两种认证模式：API key 或 x402 Agentic Gateway（无需 key）。完整覆盖约 100 条链：Token API、NFT API、Transfers、Prices、Portfolio、Simulation、Webhooks、Solana 以及 JSON-RPC。包含 82 篇参考文档 + x402 网关规则。"
+description_en: "Official Alchemy skill. Two auth modes: API key or x402 Agentic Gateway (no key needed). Full coverage of ~100 chains: Token API, NFT API, Transfers, Prices, Portfolio, Simulation, Webhooks, Solana, and JSON-RPC. Includes 82 reference docs + x402 gateway rules."
+description_ar: "مهارة Alchemy الرسمية. نمطا مصادقة: مفتاح API أو x402 Agentic Gateway (بدون مفتاح). تغطية كاملة لنحو 100 شبكة: Token API وNFT API وTransfers وPrices وPortfolio وSimulation وWebhooks وSolana وJSON-RPC. تتضمن 82 وثيقة مرجعية + قواعد بوابة x402."
+description_ms: "Kemahiran rasmi Alchemy. Dua mod pengesahan: kunci API atau x402 Agentic Gateway (tanpa kunci). Liputan penuh kira-kira 100 rantaian: Token API, NFT API, Transfers, Prices, Portfolio, Simulation, Webhooks, Solana dan JSON-RPC. Termasuk 82 dokumen rujukan + peraturan gateway x402."
+description_vi: "Kỹ năng chính thức của Alchemy. Hai chế độ xác thực: API key hoặc x402 Agentic Gateway (không cần key). Bao phủ đầy đủ khoảng 100 chuỗi: Token API, NFT API, Transfers, Prices, Portfolio, Simulation, Webhooks, Solana và JSON-RPC. Gồm 82 tài liệu tham khảo + quy tắc gateway x402."
 version: 1.0.0
 author: alchemyplatform
 homepage: https://github.com/alchemyplatform/skills

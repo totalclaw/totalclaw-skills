@@ -1,6 +1,10 @@
 ---
 name: afrexai-performance-engineering
 description: 完整的性能工程系统——性能剖析、优化、负载测试、容量规划与性能文化。适用于诊断缓慢的应用、优化代码/查询/基础设施、上线前负载测试、容量规划，或将性能纳入 CI/CD。覆盖 Node.js、Python、Go、Java、数据库、API 与前端。
+description_en: "The complete performance engineering system — profiling, optimization, load testing, capacity planning, and performance culture. Use when diagnosing slow applications, optimizing code/queries/infrastructure, load testing before launch, capacity planning, or bringing performance into CI/CD. Covers Node.js, Python, Go, Java, databases, APIs, and frontend."
+description_ar: "نظام هندسة أداء كامل — تحليل الأداء والتحسين واختبار الحمل وتخطيط السعة وثقافة الأداء. يُستخدم عند تشخيص التطبيقات البطيئة أو تحسين الشيفرة/الاستعلامات/البنية التحتية أو اختبار الحمل قبل الإطلاق أو تخطيط السعة أو دمج الأداء في CI/CD. يغطي Node.js وPython وGo وJava وقواعد البيانات وواجهات API والواجهة الأمامية."
+description_ms: "Sistem kejuruteraan prestasi lengkap — pemprofilan prestasi, pengoptimuman, ujian beban, perancangan kapasiti dan budaya prestasi. Sesuai digunakan untuk mendiagnosis aplikasi perlahan, mengoptimumkan kod/kueri/infrastruktur, ujian beban sebelum pelancaran, perancangan kapasiti, atau memasukkan prestasi ke dalam CI/CD. Merangkumi Node.js, Python, Go, Java, pangkalan data, API dan bahagian hadapan."
+description_vi: "Hệ thống kỹ thuật hiệu năng hoàn chỉnh — phân tích hiệu năng, tối ưu hóa, kiểm thử tải, lập kế hoạch dung lượng và văn hóa hiệu năng. Dùng khi chẩn đoán ứng dụng chậm, tối ưu mã/truy vấn/hạ tầng, kiểm thử tải trước khi ra mắt, lập kế hoạch dung lượng hoặc đưa hiệu năng vào CI/CD. Bao gồm Node.js, Python, Go, Java, cơ sở dữ liệu, API và frontend."
 metadata:
   openclaw:
     os: [linux, darwin, win32]

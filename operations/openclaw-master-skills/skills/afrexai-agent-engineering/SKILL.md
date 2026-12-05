@@ -1,6 +1,10 @@
 ---
 name: afrexai-agent-engineering
 description: "设计、构建、部署并运营生产级 AI 智能体系统——单个智能体、多智能体团队和自主集群（swarm）。涵盖从智能体架构到编排、记忆系统、安全护栏和运维卓越的完整方法论。"
+description_en: "Design, build, deploy, and operate production-grade AI agent systems—single agents, multi-agent teams, and autonomous swarms. Covers the complete methodology from agent architecture to orchestration, memory systems, safety guardrails, and operational excellence."
+description_ar: "تصميم وبناء ونشر وتشغيل أنظمة وكلاء ذكاء اصطناعي بمستوى الإنتاج — وكلاء فرديون وفرق متعددة الوكلاء وأسراب مستقلة. يغطي منهجية كاملة من هندسة الوكلاء إلى التنسيق وأنظمة الذاكرة وضوابط الأمان والتميز التشغيلي."
+description_ms: "Reka, bina, deploy dan kendalikan sistem ejen AI gred pengeluaran—ejen tunggal, pasukan berbilang ejen dan swarm autonomi. Merangkumi metodologi lengkap daripada seni bina ejen hingga orkestrasi, sistem memori, pagar keselamatan dan kecemerlangan operasi."
+description_vi: "Thiết kế, xây dựng, triển khai và vận hành hệ thống AI agent cấp sản xuất — agent đơn lẻ, nhóm đa agent và cụm tự chủ (swarm). Bao gồm phương pháp luận đầy đủ từ kiến trúc agent đến điều phối, hệ thống bộ nhớ, rào chắn an toàn và vận hành xuất sắc."
 ---
 
 # Agent Engineering — Complete System Design & Operations

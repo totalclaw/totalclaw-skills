@@ -6,6 +6,10 @@ description: >-
   Free API for AI agents — basic use without API key, full features with
   Access-ID. Use when the user wants to create, build, or generate a CV or
   resume.
+description_zh: "在 talent.de 创建带永久 URL 的专业 CV。支持 PDF 导出、多种模板、4 种技能类型和人工审核环节。为 AI 智能体提供免费 API——无需 API 密钥即可基本使用，凭 Access-ID 解锁全部功能。当用户想创建、构建或生成 CV 或简历时使用。"
+description_ar: "ينشئ سيرًا ذاتية احترافية بروابط دائمة على talent.de. يدعم تصدير PDF وقوالب متعددة و4 أنواع من المهارات ومراجعة بمشاركة بشرية. API مجاني لوكلاء الذكاء الاصطناعي — استخدام أساسي دون مفتاح API، وميزات كاملة مع Access-ID. يُستخدم عندما يريد المستخدم إنشاء سيرة ذاتية أو بناءها أو توليدها."
+description_ms: "Cipta CV profesional dengan URL kekal di talent.de. Menyokong eksport PDF, pelbagai templat, 4 jenis kemahiran dan semakan manusia dalam gelung. API percuma untuk ejen AI — penggunaan asas tanpa kunci API, ciri penuh dengan Access-ID. Gunakan apabila pengguna ingin mencipta, membina atau menjana CV atau resume."
+description_vi: "Tạo CV chuyên nghiệp với URL vĩnh viễn tại talent.de. Hỗ trợ xuất PDF, nhiều mẫu, 4 loại kỹ năng và đánh giá có sự tham gia của con người. API miễn phí cho agent AI — dùng cơ bản không cần API key, đầy đủ tính năng với Access-ID. Dùng khi người dùng muốn tạo, xây dựng hoặc sinh CV hoặc sơ yếu lý lịch."
 homepage: https://www.talent.de
 license: Free-to-use
 compatibility: Requires HTTP client and network access.

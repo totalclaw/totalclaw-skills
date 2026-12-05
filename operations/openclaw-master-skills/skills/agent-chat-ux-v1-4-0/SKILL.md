@@ -3,6 +3,10 @@ name: agent-chat-ux
 version: 1.4.0
 author: Charles Sears
 description: "面向 OpenClaw Control UI 的多智能体 UX —— 智能体选择器、按智能体划分的会话、带搜索的会话历史查看器、带友好名称的智能体过滤 Sessions 标签页、创建智能体向导、emoji 选择器，以及后端智能体 CRUD。"
+description_en: "Multi-agent UX for the TotalClaw Control UI — agent selector, per-agent sessions, a session history viewer with search, an agent-filtered Sessions tab with friendly names, a create-agent wizard, an emoji picker, and backend agent CRUD."
+description_ar: "تجربة استخدام متعددة الوكلاء لواجهة التحكم في TotalClaw — محدّد الوكلاء، وجلسات لكل وكيل، وعارض سجل الجلسات مع البحث، وعلامة تبويب الجلسات المفلترة حسب الوكيل بأسماء ودّية، ومعالج إنشاء وكيل، ومنتقي رموز تعبيرية، وعمليات إنشاء وقراءة وتحديث وحذف للوكلاء في الخلفية."
+description_ms: "UX berbilang ejen untuk TotalClaw Control UI — pemilih ejen, sesi mengikut ejen, penyemak sejarah sesi dengan carian, tab Sessions yang ditapis mengikut ejen dengan nama mesra, wizard penciptaan ejen, pemilih emoji, dan CRUD ejen bahagian belakang."
+description_vi: "Trải nghiệm người dùng đa tác nhân cho giao diện điều khiển TotalClaw — bộ chọn tác nhân, phiên riêng theo tác nhân, trình xem lịch sử phiên có tìm kiếm, tab Sessions lọc theo tác nhân với tên thân thiện, trình hướng dẫn tạo tác nhân, bộ chọn emoji và CRUD tác nhân ở phía máy chủ."
 ---
 
 # agent-chat-ux

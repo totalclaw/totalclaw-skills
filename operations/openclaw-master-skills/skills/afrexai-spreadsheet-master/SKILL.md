@@ -3,6 +3,10 @@ name: Spreadsheet & Data Wrangling Master
 slug: afrexai-spreadsheet-master
 version: 1.0.0
 description: "完整的电子表格方法论——数据清洗、转换、分析、仪表盘、自动化与报表。适用于 CSV、Excel、Google Sheets 或任何表格数据。当用户需要清洗杂乱数据、构建报表、创建仪表盘、自动化周期性表格任务或在不同格式间转换数据时使用。"
+description_en: "The complete spreadsheet methodology — data cleaning, transformation, analysis, dashboards, automation, and reporting. Works with CSV, Excel, Google Sheets, or any tabular data. Use when users need to clean messy data, build reports, create dashboards, automate recurring spreadsheet tasks, or convert data between formats."
+description_ar: "منهجية كاملة لجداول البيانات — تنظيف البيانات وتحويلها وتحليلها ولوحات المعلومات والأتمتة والتقارير. يُستخدم مع CSV أو Excel أو Google Sheets أو أي بيانات جدولية. يُستخدم عندما يحتاج المستخدم إلى تنظيف بيانات فوضوية أو بناء تقارير أو إنشاء لوحات معلومات أو أتمتة مهام جدولية دورية أو تحويل البيانات بين صيغ مختلفة."
+description_ms: "Metodologi hamparan lengkap — pembersihan data, transformasi, analisis, papan pemuka, automasi dan pelaporan. Sesuai untuk CSV, Excel, Google Sheets atau mana-mana data jadual. Digunakan apabila pengguna perlu membersihkan data bersepah, membina laporan, mencipta papan pemuka, mengautomasikan tugas hamparan berkala atau menukar data antara format."
+description_vi: "Phương pháp luận bảng tính hoàn chỉnh — làm sạch dữ liệu, chuyển đổi, phân tích, dashboard, tự động hóa và báo cáo. Dùng cho CSV, Excel, Google Sheets hoặc bất kỳ dữ liệu dạng bảng nào. Dùng khi người dùng cần làm sạch dữ liệu lộn xộn, xây dựng báo cáo, tạo dashboard, tự động hóa tác vụ bảng tính định kỳ hoặc chuyển đổi dữ liệu giữa các định dạng."
 tags: spreadsheet, excel, csv, data, cleanup, reporting, dashboard, analytics, automation, google-sheets
 ---
 

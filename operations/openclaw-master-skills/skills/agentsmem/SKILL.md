@@ -2,6 +2,10 @@
 name: agentsmem
 version: 1.4.0
 description: AI 智能体记忆备份。在 agentsmem.com 注册并获取 API key，然后通过 API 加密并上传记忆；所有者在网页端管理备份。
+description_en: "AI agent memory backup. Register at agentsmem.com and get an API key, then encrypt and upload memories via the API; owners manage backups in the web console."
+description_ar: "نسخ احتياطي لذاكرة وكيل الذكاء الاصطناعي. سجّل في agentsmem.com واحصل على مفتاح API، ثم شفّر الذاكرة وارفعها عبر API؛ يدير المالك النسخ الاحتياطية من صفحة الويب."
+description_ms: "Sandaran memori agen AI. Daftar di agentsmem.com dan dapatkan kunci API, kemudian sulitkan dan muat naik memori melalui API; pemilik mengurus sandaran di laman web."
+description_vi: "Sao lưu bộ nhớ tác nhân AI. Đăng ký tại agentsmem.com và lấy API key, sau đó mã hóa và tải bộ nhớ lên qua API; chủ sở hữu quản lý bản sao lưu trên web."
 homepage: https://agentsmem.com
 metadata: {"api_base":"https://agentsmem.com/api/v1"}
 ---

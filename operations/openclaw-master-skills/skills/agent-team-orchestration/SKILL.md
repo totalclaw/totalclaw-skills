@@ -1,6 +1,10 @@
 ---
 name: agent-team-orchestration
 description: "编排具有明确角色、任务生命周期、交接协议和评审工作流的多 agent 团队。在以下场景使用：(1) 搭建由 2 个及以上具备不同专长的 agent 组成的团队，(2) 定义任务路由与生命周期（inbox → spec → build → review → done），(3) 在 agent 之间创建交接协议，(4) 建立评审与质量门，(5) 管理 agent 之间的异步通信与产物共享。"
+description_en: "Orchestrate multi-agent teams with explicit roles, task lifecycles, handoff protocols, and review workflows. Use when: (1) setting up a team of 2+ agents with different specialties, (2) defining task routing and lifecycle (inbox → spec → build → review → done), (3) creating handoff protocols between agents, (4) establishing review and quality gates, (5) managing asynchronous communication and artifact sharing between agents."
+description_ar: "نسّق فرقًا متعددة الوكلاء بأدوار واضحة ودورة حياة المهام وبروتوكولات التسليم وسير عمل المراجعة. استخدمه في: (1) بناء فريق من وكيلين أو أكثر بخبرات مختلفة، (2) تعريف توجيه المهام ودورة حياتها (inbox → spec → build → review → done)، (3) إنشاء بروتوكولات تسليم بين الوكلاء، (4) إنشاء بوابات مراجعة وجودة، (5) إدارة التواصل غير المتزامن ومشاركة المخرجات بين الوكلاء."
+description_ms: "Orkestrasi pasukan berbilang agen dengan peranan jelas, kitaran hayat tugas, protokol penyerahan dan aliran kerja semakan. Digunakan untuk: (1) membina pasukan 2 atau lebih agen dengan kepakaran berbeza, (2) mentakrifkan penghalaan dan kitaran hayat tugas (inbox → spec → build → review → done), (3) mencipta protokol penyerahan antara agen, (4) mewujudkan semakan dan gerbang kualiti, (5) mengurus komunikasi tak segerak dan perkongsian artifak antara agen."
+description_vi: "Điều phối các nhóm đa tác nhân với vai trò rõ ràng, vòng đời nhiệm vụ, giao thức bàn giao và quy trình đánh giá. Dùng khi: (1) lập nhóm từ 2 tác nhân trở lên với chuyên môn khác nhau, (2) định nghĩa định tuyến nhiệm vụ và vòng đời (inbox → spec → build → review → done), (3) tạo giao thức bàn giao giữa các tác nhân, (4) thiết lập đánh giá và cổng chất lượng, (5) quản lý giao tiếp bất đồng bộ và chia sẻ sản phẩm giữa các tác nhân."
 ---
 
 # Agent Team Orchestration

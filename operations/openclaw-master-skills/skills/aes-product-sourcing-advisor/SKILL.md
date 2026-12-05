@@ -1,6 +1,10 @@
 ---
 name: aes-product-sourcing-advisor
 description: 基于成本、质量、交货周期和风险因素评估潜在供应商及采购地区。
+description_en: "Evaluate potential suppliers and sourcing regions based on cost, quality, lead time, and risk factors."
+description_ar: "تقييم الموردين المحتملين ومناطق الشراء بناءً على التكلفة والجودة ومدة التسليم وعوامل المخاطر."
+description_ms: "Nilai pembekal berpotensi dan wilayah perolehan berdasarkan kos, kualiti, masa penghantaran dan faktor risiko."
+description_vi: "Đánh giá nhà cung cấp tiềm năng và khu vực mua hàng dựa trên chi phí, chất lượng, thời gian giao hàng và các yếu tố rủi ro."
 ---
 
 # Product Sourcing Advisor

@@ -1,6 +1,10 @@
 ---
 name: Network-AI
 description: "Python orchestration skill: local multi-agent workflows via blackboard file, permission gating, and token budget scripts. All execution is local — no network calls, no Node.js required. TypeScript/Node.js features (HMAC tokens, AES-256, MCP server, 14 adapters, CLI) are in the SEPARATE companion npm package (npm install -g network-ai) and are NOT part of this skill bundle."
+description_zh: "Python 编排技能：通过黑板文件实现本地多智能体工作流、权限门控和 token 预算脚本。所有执行均在本地进行——无网络调用，无需 Node.js。TypeScript/Node.js 功能（HMAC 令牌、AES-256、MCP 服务器、14 个适配器、CLI）位于单独的配套 npm 包中（npm install -g network-ai），不属于此技能包。"
+description_ar: "مهارة تنسيق بلغة Python: سير عمل محلية متعددة الوكلاء عبر ملف blackboard، وبوابات أذونات، ونصوص برمجية لميزانية الرموز. كل التنفيذ محلي — لا استدعاءات شبكة، ولا حاجة إلى Node.js. ميزات TypeScript/Node.js (رموز HMAC، وAES-256، وخادم MCP، و14 محولًا، وCLI) موجودة في حزمة npm رفيقة منفصلة (npm install -g network-ai) وليست جزءًا من حزمة المهارات هذه."
+description_ms: "Kemahiran orkestrasi Python: aliran kerja berbilang ejen setempat melalui fail papan hitam, kawalan kebenaran dan skrip bajet token. Semua pelaksanaan adalah setempat — tiada panggilan rangkaian, tiada Node.js diperlukan. Ciri TypeScript/Node.js (token HMAC, AES-256, pelayan MCP, 14 penyesuai, CLI) terdapat dalam pakej npm pendamping BERASINGAN (npm install -g network-ai) dan BUKAN sebahagian daripada himpunan kemahiran ini."
+description_vi: "Kỹ năng điều phối Python: quy trình đa agent cục bộ qua tệp bảng đen, kiểm soát quyền và script ngân sách token. Mọi thực thi đều cục bộ — không gọi mạng, không cần Node.js. Các tính năng TypeScript/Node.js (token HMAC, AES-256, máy chủ MCP, 14 adapter, CLI) nằm trong gói npm đồng hành RIÊNG (npm install -g network-ai) và KHÔNG thuộc bộ kỹ năng này."
 metadata:
   openclaw:
     emoji: "\U0001F41D"

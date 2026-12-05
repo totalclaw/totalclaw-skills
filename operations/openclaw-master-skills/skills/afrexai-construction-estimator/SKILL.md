@@ -1,6 +1,10 @@
 ---
 name: afrexai-construction-estimator
 description: "完整的建筑估算与成本管理系统。适用于编制项目估算、投标方案、成本明细、价值工程、变更单管理或建筑预算跟踪。涵盖住宅、商业和基础设施项目。当出现 'estimate'、'construction cost'、'bid'、'takeoff'、'cost breakdown'、'change order'、'value engineering'、'construction budget'、'unit pricing'、'RSMeans' 时触发。"
+description_en: "A complete construction estimating and cost management system. Use for preparing project estimates, bid proposals, cost breakdowns, value engineering, change order management, or construction budget tracking. Covers residential, commercial, and infrastructure projects. Triggers on 'estimate', 'construction cost', 'bid', 'takeoff', 'cost breakdown', 'change order', 'value engineering', 'construction budget', 'unit pricing', 'RSMeans'."
+description_ar: "نظام شامل لتقدير التكاليف وإدارتها في البناء. مناسب لإعداد تقديرات المشاريع وعروض العطاءات وتفصيل التكاليف والهندسة القيمية وإدارة أوامر التغيير وتتبع ميزانيات البناء. يغطي المشاريع السكنية والتجارية والبنية التحتية. يُفعَّل عند ظهور 'estimate' أو 'construction cost' أو 'bid' أو 'takeoff' أو 'cost breakdown' أو 'change order' أو 'value engineering' أو 'construction budget' أو 'unit pricing' أو 'RSMeans'."
+description_ms: "Sistem anggaran dan pengurusan kos pembinaan lengkap. Sesuai untuk menyediakan anggaran projek, cadangan tender, pecahan kos, kejuruteraan nilai, pengurusan pesanan perubahan atau penjejakan bajet pembinaan. Merangkumi projek kediaman, komersial dan infrastruktur. Dicetuskan apabila 'estimate', 'construction cost', 'bid', 'takeoff', 'cost breakdown', 'change order', 'value engineering', 'construction budget', 'unit pricing', 'RSMeans' muncul."
+description_vi: "Hệ thống quản lý ước tính và chi phí xây dựng toàn diện. Phù hợp để lập ước tính dự án, hồ sơ dự thầu, phân tích chi phí, kỹ thuật giá trị, quản lý lệnh thay đổi hoặc theo dõi ngân sách xây dựng. Bao gồm dự án nhà ở, thương mại và hạ tầng. Kích hoạt khi xuất hiện 'estimate', 'construction cost', 'bid', 'takeoff', 'cost breakdown', 'change order', 'value engineering', 'construction budget', 'unit pricing', 'RSMeans'."
 ---
 
 # Construction Estimator Pro

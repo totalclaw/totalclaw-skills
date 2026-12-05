@@ -1,6 +1,10 @@
 ---
 name: Email Marketing Command Center
 description: 完整的邮件营销系统——策略、序列、分群、自动化、送达率与分析。打造能转化的营销活动。
+description_en: "A complete email marketing system—strategy, sequences, segmentation, automation, deliverability, and analytics. Build campaigns that convert."
+description_ar: "نظام شامل للتسويق عبر البريد الإلكتروني — الاستراتيجية والتسلسلات والتقسيم والأتمتة وقابلية التسليم والتحليلات. بناء حملات قادرة على التحويل."
+description_ms: "Sistem pemasaran e-mel lengkap—strategi, urutan, segmentasi, automasi, kebolehhantaran dan analitik. Bina kempen yang menukar."
+description_vi: "Hệ thống email marketing toàn diện — chiến lược, chuỗi email, phân khúc, tự động hóa, khả năng gửi đến và phân tích. Tạo các chiến dịch có khả năng chuyển đổi."
 metadata:
   category: marketing
   skills: ["email-marketing", "drip-campaigns", "newsletters", "sequences", "deliverability", "automation", "segmentation", "copywriting", "analytics"]

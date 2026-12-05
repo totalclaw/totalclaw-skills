@@ -1,6 +1,13 @@
 ---
 name: notebooklm
 description: Complete API for Google NotebookLM - full programmatic access including features not in the web UI. Create notebooks, add sources, generate all artifact types, download in multiple formats. Activates on explicit /notebooklm or intent like "create a podcast about X"
+description_zh: "Google NotebookLM 的完整 API——提供包括网页界面所不具备功能在内的完整程序化访问。创建笔记本、添加来源、生成所有产物类型、以多种格式下载。在明确输入 /notebooklm 或表达“创建关于 X 的播客”等意图时激活"
+description_ar: >-
+  API كامل لـ Google NotebookLM — وصول برمجي كامل بما في ذلك ميزات غير موجودة في واجهة الويب. أنشئ دفاتر ملاحظات، وأضف مصادر، وولّد جميع أنواع المخرجات، ونزّل بصيغ متعددة. يُفعّل عند /notebooklm الصريح أو نية مثل "أنشئ بودكاست عن X"
+description_ms: >-
+  API lengkap untuk Google NotebookLM - akses pengaturcaraan penuh termasuk ciri yang tiada dalam UI web. Cipta buku nota, tambah sumber, jana semua jenis artifak, muat turun dalam pelbagai format. Diaktifkan dengan /notebooklm eksplisit atau niat seperti "cipta podcast tentang X"
+description_vi: >-
+  API đầy đủ cho Google NotebookLM - truy cập lập trình hoàn chỉnh bao gồm các tính năng không có trong giao diện web. Tạo notebook, thêm nguồn, tạo mọi loại tạo phẩm, tải xuống ở nhiều định dạng. Kích hoạt khi gõ rõ /notebooklm hoặc ý định như "tạo podcast về X"
 ---
 <!-- notebooklm-py v0.3.4 -->
 

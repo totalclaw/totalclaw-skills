@@ -2,6 +2,10 @@
 name: adme-property-predictor
 description: 使用化学信息学模型和分子描述符预测候选药物的 ADME（吸收、分布、代谢、排泄）性质。
   评估类药性、生物利用度和药代动力学特征，以指导药物发现中的先导化合物优化和候选物筛选。
+description_en: "Predict ADME (absorption, distribution, metabolism, excretion) properties of drug candidates using cheminformatics models and molecular descriptors."
+description_ar: "توقّع خصائص ADME (الامتصاص، والتوزيع، والاستقلاب، والإخراج) للمرشحين الدوائيين باستخدام نماذج المعلوماتية الكيميائية وواصفات الجزيئات."
+description_ms: "Gunakan model kimioinformatik dan deskriptor molekul untuk meramal sifat ADME (penyerapan, taburan, metabolisme, perkumuhan) bagi calon ubat."
+description_vi: "Dự đoán tính chất ADME (hấp thụ, phân bố, chuyển hóa, thải trừ) của ứng viên thuốc bằng mô hình tin học hóa học và mô tả phân tử."
 allowed-tools: [Read, Write, Bash, Edit]
 license: MIT
 metadata:
