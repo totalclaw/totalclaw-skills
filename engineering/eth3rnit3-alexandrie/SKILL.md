@@ -1,3 +1,12 @@
+---
+name: "eth3rnit3-alexandrie"
+description: "Interact with Alexandrie note-taking app at https://notes.eth3rnit3.org"
+description_zh: "与位于 https://notes.eth3rnit3.org 的 Alexandrie 笔记应用交互"
+description_ar: "التفاعل مع تطبيق تدوين الملاحظات Alexandrie على https://notes.eth3rnit3.org"
+description_ms: "Berinteraksi dengan aplikasi nota Alexandrie di https://notes.eth3rnit3.org"
+description_vi: "Tương tác với ứng dụng ghi chú Alexandrie tại https://notes.eth3rnit3.org"
+---
+
 # Alexandrie Skill
 
 Interact with Alexandrie note-taking app at https://notes.eth3rnit3.org

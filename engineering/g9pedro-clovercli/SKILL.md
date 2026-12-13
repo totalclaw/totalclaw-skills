@@ -1,3 +1,12 @@
+---
+name: "g9pedro-clovercli"
+description: "CLI for Clover POS API — inventory, orders, payments, customers, employees, discounts, and analytics."
+description_zh: "Clover POS API 的 CLI——库存、订单、支付、客户、员工、折扣和分析。"
+description_ar: "واجهة سطر أوامر لواجهة Clover POS API — المخزون والطلبات والمدفوعات والعملاء والموظفون والخصومات والتحليلات."
+description_ms: "CLI untuk API Clover POS — inventori, pesanan, pembayaran, pelanggan, pekerja, diskaun dan analitik."
+description_vi: "CLI cho Clover POS API — hàng tồn kho, đơn hàng, thanh toán, khách hàng, nhân viên, giảm giá và phân tích."
+---
+
 # CloverCLI Skill
 
 CLI for Clover POS API — inventory, orders, payments, customers, employees, discounts, and analytics.

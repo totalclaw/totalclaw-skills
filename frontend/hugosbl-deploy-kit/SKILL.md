@@ -1,3 +1,12 @@
+---
+name: "hugosbl-deploy-kit"
+description: "Simplifie le déploiement d'apps web sur Vercel, Railway et Supabase via leurs CLIs."
+description_zh: "通过其 CLI 简化在 Vercel、Railway 和 Supabase 上部署 Web 应用。"
+description_ar: "يبسّط نشر تطبيقات الويب على Vercel وRailway وSupabase عبر واجهات سطر الأوامر الخاصة بها."
+description_ms: "Memudahkan penggunaan aplikasi web pada Vercel, Railway dan Supabase melalui CLI masing-masing."
+description_vi: "Đơn giản hóa việc triển khai ứng dụng web trên Vercel, Railway và Supabase qua CLI của chúng."
+---
+
 # Deploy Kit — Skill de Déploiement Web
 
 Simplifie le déploiement d'apps web sur **Vercel**, **Railway** et **Supabase** via leurs CLIs.

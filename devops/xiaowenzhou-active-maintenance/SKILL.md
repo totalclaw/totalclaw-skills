@@ -1,3 +1,12 @@
+---
+name: "xiaowenzhou-active-maintenance"
+description: "Automated system health and memory metabolism for OpenClaw."
+description_zh: "为 TotalClaw 提供自动化系统健康与记忆代谢。"
+description_ar: "صحة النظام الآلية واستقلاب الذاكرة لـ TotalClaw."
+description_ms: "Kesihatan sistem automatik dan metabolisme memori untuk TotalClaw."
+description_vi: "Tự động hóa tình trạng hệ thống và chuyển hóa bộ nhớ cho TotalClaw."
+---
+
 # Active Maintenance Skill
 
 **Automated system health and memory metabolism for OpenClaw.**

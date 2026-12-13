@@ -1,3 +1,12 @@
+---
+name: "vonzellu-ai-3d-generator"
+description: "Génération automatique de modèles 3D détaillés à partir de descriptions textuelles."
+description_zh: "根据文本描述自动生成详细的 3D 模型。"
+description_ar: "توليد تلقائي لنماذج ثلاثية الأبعاد مفصلة من أوصاف نصية."
+description_ms: "Penjanaan automatik model 3D terperinci daripada penerangan teks."
+description_vi: "Tự động tạo các mô hình 3D chi tiết từ mô tả văn bản."
+---
+
 # AI 3D Model Generator
 
 Génération automatique de modèles 3D détaillés à partir de descriptions textuelles.

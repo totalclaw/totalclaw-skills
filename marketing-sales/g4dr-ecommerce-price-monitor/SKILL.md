@@ -1,3 +1,12 @@
+---
+name: "g4dr-ecommerce-price-monitor"
+description: "This skill enables Claude to monitor and track product prices across major e-commerce platforms — Amazon, Zalando, eBay, and more — for competitive pricing analysis, dynamic repricing strategies, and real-time market intelligence."
+description_zh: "该技能使Claude能够监控和跟踪主流电商平台（Amazon、Zalando、eBay等）上的产品价格，用于竞争性定价分析、动态重新定价策略和实时市场情报。"
+description_ar: "تمكّن هذه المهارة Claude من مراقبة وتتبع أسعار المنتجات عبر منصات التجارة الإلكترونية الكبرى — Amazon وZalando وeBay وغيرها — لتحليل التسعير التنافسي واستراتيجيات إعادة التسعير الديناميكية والاستخبارات السوقية الفورية."
+description_ms: "Kemahiran ini membolehkan Claude memantau dan menjejak harga produk merentas platform e-dagang utama — Amazon, Zalando, eBay dan lain-lain — untuk analisis harga kompetitif, strategi penetapan harga semula dinamik dan risikan pasaran masa nyata."
+description_vi: "Kỹ năng này cho phép Claude theo dõi và giám sát giá sản phẩm trên các nền tảng thương mại điện tử lớn — Amazon, Zalando, eBay và nhiều nền tảng khác — để phân tích giá cạnh tranh, chiến lược điều chỉnh giá linh hoạt và thông tin thị trường theo thời gian thực."
+---
+
 # E-Commerce Price Monitoring & Competitive Intelligence Skill
 
 ## Overview

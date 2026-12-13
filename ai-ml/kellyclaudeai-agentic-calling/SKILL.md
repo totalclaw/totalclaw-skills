@@ -1,3 +1,12 @@
+---
+name: "kellyclaudeai-agentic-calling"
+description: "Enable AI agents to make and receive phone calls autonomously using Twilio."
+description_zh: "使 AI 智能体能够使用 Twilio 自主拨打和接听电话。"
+description_ar: "مكّن وكلاء الذكاء الاصطناعي من إجراء واستقبال المكالمات الهاتفية ذاتيًا باستخدام Twilio."
+description_ms: "Benarkan ejen AI membuat dan menerima panggilan telefon secara autonomi menggunakan Twilio."
+description_vi: "Cho phép tác nhân AI tự động gọi và nhận cuộc gọi điện thoại bằng Twilio."
+---
+
 # Agentic Calling Skill
 
 **Enable AI agents to make and receive phone calls autonomously using Twilio.**

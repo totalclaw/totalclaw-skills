@@ -1,3 +1,12 @@
+---
+name: "junkaixue-gmail-sender"
+description: "Send emails via Gmail SMTP using Google App Password. Generic utility for alerts, notifications, and automated reports."
+description_zh: "使用 Google 应用专用密码通过 Gmail SMTP 发送邮件。适用于警报、通知和自动化报告的通用工具。"
+description_ar: "أرسل رسائل البريد الإلكتروني عبر Gmail SMTP باستخدام كلمة مرور تطبيق Google. أداة عامة للتنبيهات والإشعارات والتقارير الآلية."
+description_ms: "Hantar e-mel melalui Gmail SMTP menggunakan Google App Password. Utiliti generik untuk amaran, pemberitahuan dan laporan automatik."
+description_vi: "Gửi email qua Gmail SMTP bằng Mật khẩu ứng dụng Google. Tiện ích chung cho cảnh báo, thông báo và báo cáo tự động."
+---
+
 # Gmail Sender Skill
 
 Send emails via Gmail SMTP using Google App Password. Generic utility for alerts, notifications, and automated reports.

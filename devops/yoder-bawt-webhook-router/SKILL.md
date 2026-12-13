@@ -1,3 +1,12 @@
+---
+name: "yoder-bawt-webhook-router"
+description: "A general-purpose webhook receiver that routes incoming webhooks from any source to appropriate handlers. Integrates seamlessly with OpenClaw's hooks system and Tailscale Funnel for secure, public webhook endpoints."
+description_zh: "通用 Webhook 接收器，可将来自任意来源的传入 Webhook 路由到相应处理器。与 TotalClaw 的 hooks 系统和 Tailscale Funnel 无缝集成，提供安全的公网 Webhook 端点。"
+description_ar: "مستقبل webhook عام يوجّه webhooks الواردة من أي مصدر إلى المعالجات المناسبة. يتكامل بسلاسة مع نظام hooks في TotalClaw وTailscale Funnel لنقاط نهاية webhook آمنة وعامة."
+description_ms: "Penerima webhook serba guna yang menghalakan webhook masuk daripada mana-mana sumber kepada pengendali yang sesuai. Berintegrasi dengan lancar dengan sistem hooks TotalClaw dan Tailscale Funnel untuk titik akhir webhook awam yang selamat."
+description_vi: "Bộ nhận webhook đa dụng định tuyến các webhook đến từ mọi nguồn tới các trình xử lý phù hợp. Tích hợp liền mạch với hệ thống hooks của TotalClaw và Tailscale Funnel để có các endpoint webhook công khai an toàn."
+---
+
 # Webhook Router for OpenClaw
 
 A general-purpose webhook receiver that routes incoming webhooks from any source to appropriate handlers. Integrates seamlessly with OpenClaw's hooks system and Tailscale Funnel for secure, public webhook endpoints.

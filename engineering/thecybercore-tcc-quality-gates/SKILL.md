@@ -1,3 +1,12 @@
+---
+name: "thecybercore-tcc-quality-gates"
+description: "This skill defines and applies 6 universal quality gateways for typical application projects that include…"
+description_zh: "此技能为包含……的典型应用项目定义并应用 6 项通用质量网关。"
+description_ar: "تحدد هذه المهارة وتطبّق 6 بوابات جودة عالمية لمشاريع التطبيقات النموذجية التي تشمل…"
+description_ms: "Kemahiran ini mentakrifkan dan menggunakan 6 gerbang kualiti universal untuk projek aplikasi biasa yang merangkumi…"
+description_vi: "Skill này định nghĩa và áp dụng 6 cổng chất lượng phổ quát cho các dự án ứng dụng điển hình bao gồm…"
+---
+
 # openClaw Skill: Quality Gateways (Generic Web + API Applications)
 
 ## Purpose

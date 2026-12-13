@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-log-sanitize"
+description: "Sanitize log entries by removing passwords, tokens, and sensitive patterns"
+description_zh: "通过移除密码、令牌和敏感模式来清理日志条目"
+description_ar: "تنقية مدخلات السجل بإزالة كلمات المرور والرموز والأنماط الحساسة"
+description_ms: "Sanitasi entri log dengan membuang kata laluan, token dan corak sensitif"
+description_vi: "Làm sạch các mục nhật ký bằng cách loại bỏ mật khẩu, token và các mẫu nhạy cảm"
+---
+
 # log-sanitize
 
 "Sanitize log entries by removing passwords, tokens, and sensitive patterns"

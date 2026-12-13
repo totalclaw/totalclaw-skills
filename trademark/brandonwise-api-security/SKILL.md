@@ -1,3 +1,12 @@
+---
+name: "brandonwise-api-security"
+description: "Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities."
+description_zh: "实现安全的 API 设计模式，包括身份验证、授权、输入验证、速率限制以及对常见 API 漏洞的防护。"
+description_ar: "تنفيذ أنماط تصميم API آمنة تشمل المصادقة والتفويض والتحقق من المدخلات وتحديد المعدل والحماية من ثغرات API الشائعة."
+description_ms: "Laksanakan corak reka bentuk API yang selamat termasuk pengesahan, kebenaran, pengesahan input, had kadar, dan perlindungan terhadap kelemahan API biasa."
+description_vi: "Triển khai các mẫu thiết kế API an toàn bao gồm xác thực, phân quyền, kiểm tra dữ liệu đầu vào, giới hạn tốc độ và bảo vệ chống lại các lỗ hổng API phổ biến."
+---
+
 # API Security Best Practices
 
 Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities.

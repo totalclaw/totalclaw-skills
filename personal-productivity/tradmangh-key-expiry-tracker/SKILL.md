@@ -1,3 +1,12 @@
+---
+name: "tradmangh-key-expiry-tracker"
+description: "Track only expiry dates (metadata) for API keys/client secrets/certificates and alert before they expire."
+description_zh: "仅跟踪 API 密钥、客户端密钥和证书的到期日期（元数据），并在到期前发出警报。"
+description_ar: "تتبَّع تواريخ انتهاء الصلاحية فقط (البيانات الوصفية) لمفاتيح API وأسرار العملاء والشهادات، ونبِّه قبل انتهائها."
+description_ms: "Jejaki hanya tarikh luput (metadata) untuk kunci API/rahsia klien/sijil dan beri amaran sebelum ia tamat tempoh."
+description_vi: "Chỉ theo dõi ngày hết hạn (siêu dữ liệu) của khóa API/client secret/chứng chỉ và cảnh báo trước khi hết hạn."
+---
+
 # Key Expiry Tracker
 
 Track **only expiry dates** (metadata) for API keys/client secrets/certificates and alert before they expire.

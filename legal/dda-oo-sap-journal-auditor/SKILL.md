@@ -1,3 +1,12 @@
+---
+name: "dda-oo-sap-journal-auditor"
+description: "Audit SAP FI/CO journal entry exports for anomalies, duplicate postings, unusual cost center assignments, period-end outliers, and approval bypass patterns."
+description_zh: "审计 SAP FI/CO 日记账分录导出中的异常、重复过账、异常成本中心分配、期末离群值和审批绕过模式。"
+description_ar: "دقّق في صادرات قيود اليومية في SAP FI/CO بحثًا عن الشذوذ والترحيلات المكررة وتعيينات مراكز التكلفة غير المعتادة والقيم الشاذة في نهاية الفترة وأنماط تجاوز الموافقات."
+description_ms: "Audit eksport entri jurnal SAP FI/CO untuk anomali, pengeposan pendua, penetapan pusat kos luar biasa, outlier akhir tempoh, dan corak pemintasan kelulusan."
+description_vi: "Kiểm toán dữ liệu xuất bút toán SAP FI/CO để phát hiện bất thường, bút toán trùng, gán trung tâm chi phí bất thường, ngoại lệ cuối kỳ và mẫu bỏ qua phê duyệt."
+---
+
 # SAP Journal Auditor
 
 Audit SAP FI/CO journal entry exports for anomalies, duplicate postings, unusual cost center assignments, period-end outliers, and approval bypass patterns.

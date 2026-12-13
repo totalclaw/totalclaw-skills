@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-email-triage"
+description: "AI-powered email triage with calendar sync and response drafting"
+description_zh: "AI驱动的邮件分类，支持日历同步和回复起草"
+description_ar: "فرز بريد إلكتروني مدعوم بالذكاء الاصطناعي مع مزامنة التقويم وصياغة الردود"
+description_ms: "Triage e-mel berkuasa AI dengan penyegerakan kalendar dan penggubalan balasan"
+description_vi: "Phân loại email bằng AI với đồng bộ lịch và soạn thảo phản hồi"
+---
+
 # email-triage
 
 AI-powered email triage with calendar sync and response drafting

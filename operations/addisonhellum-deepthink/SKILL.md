@@ -1,3 +1,12 @@
+---
+name: "addisonhellum-deepthink"
+description: "DeepThink is the user's personal knowledge base. Use it to learn about the user, store information for them, and manage their tasks."
+description_zh: "DeepThink 是用户的个人知识库。用它来了解用户、为用户存储信息并管理其任务。"
+description_ar: "DeepThink هي قاعدة المعرفة الشخصية للمستخدم. استخدمها للتعرّف على المستخدم وتخزين المعلومات له وإدارة مهامه."
+description_ms: "DeepThink ialah pangkalan pengetahuan peribadi pengguna. Gunakannya untuk mempelajari tentang pengguna, menyimpan maklumat untuk mereka, dan mengurus tugas mereka."
+description_vi: "DeepThink là cơ sở tri thức cá nhân của người dùng. Dùng nó để tìm hiểu về người dùng, lưu trữ thông tin cho họ và quản lý công việc của họ."
+---
+
 # DeepThink
 
 DeepThink is the user's personal knowledge base. Use it to learn about the user, store information for them, and manage their tasks.

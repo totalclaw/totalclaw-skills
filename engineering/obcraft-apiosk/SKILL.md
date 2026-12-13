@@ -1,3 +1,12 @@
+---
+name: "obcraft-apiosk"
+description: "Pay-per-request API access for agents. No API keys. No accounts. Just pay and call."
+description_zh: "面向智能体的按请求付费API访问。无需API密钥。无需账户。付费即可调用。"
+description_ar: "وصول API للوكلاء بنظام الدفع مقابل كل طلب. لا مفاتيح API. لا حسابات. فقط ادفع واتصل."
+description_ms: "Akses API bayar-per-permintaan untuk ejen. Tiada kunci API. Tiada akaun. Hanya bayar dan panggil."
+description_vi: "Truy cập API trả theo yêu cầu cho các tác nhân. Không cần khóa API. Không cần tài khoản. Chỉ cần trả tiền và gọi."
+---
+
 # Apiosk - Keyless API Access with USDC Micropayments
 
 **Pay-per-request API access for agents. No API keys. No accounts. Just pay and call.**

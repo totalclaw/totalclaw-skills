@@ -1,3 +1,12 @@
+---
+name: "staybased-client-discovery"
+description: "Run discovery conversations that qualify prospects, diagnose real problems, and position your solution as the obvious next step."
+description_zh: "开展探索性对话，筛选潜在客户、诊断真实问题，并将你的解决方案定位为显而易见的下一步。"
+description_ar: "أجرِ محادثات استكشافية تؤهل العملاء المحتملين وتشخّص المشكلات الحقيقية وتضع حلك كخطوة تالية بديهية."
+description_ms: "Jalankan perbualan penemuan yang melayakkan prospek, mendiagnosis masalah sebenar, dan meletakkan penyelesaian anda sebagai langkah seterusnya yang jelas."
+description_vi: "Thực hiện các cuộc hội thoại khám phá để đánh giá khách hàng tiềm năng, chẩn đoán vấn đề thực sự và định vị giải pháp của bạn như bước tiếp theo hiển nhiên."
+---
+
 # Client Discovery — Qualify, Diagnose, Close
 
 Run discovery conversations that qualify prospects, diagnose real problems, and position your solution as the obvious next step.

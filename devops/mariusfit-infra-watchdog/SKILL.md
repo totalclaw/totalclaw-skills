@@ -1,3 +1,12 @@
+---
+name: "mariusfit-infra-watchdog"
+description: "Self-hosted infrastructure monitoring for OpenClaw agents. Zero external SaaS required — monitors everything locally and alerts via WhatsApp, Telegram, or Discord."
+description_zh: "为 TotalClaw 智能体提供的自托管基础设施监控。无需任何外部 SaaS——全部在本地监控，并通过 WhatsApp、Telegram 或 Discord 发送告警。"
+description_ar: "مراقبة بنية تحتية مستضافة ذاتيًا لوكلاء TotalClaw. لا حاجة لأي SaaS خارجي — يراقب كل شيء محليًا وينبّه عبر WhatsApp أو Telegram أو Discord."
+description_ms: "Pemantauan infrastruktur hos kendiri untuk ejen TotalClaw. Tiada SaaS luaran diperlukan — memantau segala-galanya secara tempatan dan memberi amaran melalui WhatsApp, Telegram atau Discord."
+description_vi: "Giám sát hạ tầng tự lưu trữ cho các tác nhân TotalClaw. Không cần SaaS bên ngoài — giám sát mọi thứ cục bộ và cảnh báo qua WhatsApp, Telegram hoặc Discord."
+---
+
 # Infra Watchdog — Infrastructure Monitoring & Health Alerts
 
 Self-hosted infrastructure monitoring for OpenClaw agents. Zero external SaaS required — monitors everything locally and alerts via WhatsApp, Telegram, or Discord.

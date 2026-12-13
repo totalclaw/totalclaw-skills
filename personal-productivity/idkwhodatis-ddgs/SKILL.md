@@ -1,3 +1,12 @@
+---
+name: "idkwhodatis-ddgs"
+description: "This skill implements web search functionality via the DDGS (Dux Distributed Global Search) engine, aggregating results from diverse search services to fetch real-time information."
+description_zh: "此技能通过 DDGS（Dux 分布式全局搜索）引擎实现网页搜索功能，聚合来自多种搜索服务的结果以获取实时信息。"
+description_ar: "تنفّذ هذه المهارة وظيفة البحث على الويب عبر محرك DDGS (Dux Distributed Global Search)، وتجمّع النتائج من خدمات بحث متنوعة لجلب معلومات في الوقت الفعلي."
+description_ms: "Kemahiran ini melaksanakan fungsi carian web melalui enjin DDGS (Dux Distributed Global Search), menggabungkan hasil daripada pelbagai perkhidmatan carian untuk mendapatkan maklumat masa nyata."
+description_vi: "Kỹ năng này triển khai chức năng tìm kiếm web qua công cụ DDGS (Dux Distributed Global Search), tổng hợp kết quả từ nhiều dịch vụ tìm kiếm khác nhau để lấy thông tin thời gian thực."
+---
+
 # DDGS Web Search Skill
 This skill implements web search functionality via the DDGS (Dux Distributed Global Search) engine, aggregating results from diverse search services to fetch real-time information.
 

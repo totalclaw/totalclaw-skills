@@ -1,3 +1,12 @@
+---
+name: "and-ray-m-offline-llama"
+description: "Autonomously manage and use local Ollama models for continuous operation without internet dependency. Includes model health monitoring, automatic fallback, and self-healing capabilities."
+description_zh: "自主管理和使用本地Ollama模型，实现无需互联网依赖的持续运行。包括模型健康监控、自动回退和自愈能力。"
+description_ar: "إدارة واستخدام نماذج Ollama المحلية بشكل مستقل للتشغيل المستمر دون الاعتماد على الإنترنت. يشمل مراقبة صحة النماذج والتبديل التلقائي وقدرات الإصلاح الذاتي."
+description_ms: "Urus dan gunakan model Ollama tempatan secara autonomi untuk operasi berterusan tanpa kebergantungan internet. Termasuk pemantauan kesihatan model, sandaran automatik dan keupayaan pemulihan kendiri."
+description_vi: "Tự động quản lý và sử dụng các mô hình Ollama cục bộ để vận hành liên tục mà không phụ thuộc internet. Bao gồm giám sát tình trạng mô hình, tự động dự phòng và khả năng tự phục hồi."
+---
+
 # offline-llama
 
 Autonomously manage and use local Ollama models for continuous operation without internet dependency. Includes model health monitoring, automatic fallback, and self-healing capabilities.

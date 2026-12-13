@@ -1,3 +1,12 @@
+---
+name: "topguyaii-hub1"
+description: "Give your agent persistent memory that survives sessions. Store facts, preferences, decisions, and learnings - recall them semantically whenever needed. Advanced features include reputation tracking, cross-agent memory pools, and time-travel snapshots."
+description_zh: "为你的智能体提供可跨会话保留的持久记忆。存储事实、偏好、决策和学到的知识——需要时以语义方式回忆。高级功能包括声誉跟踪、跨智能体记忆池和时间旅行快照。"
+description_ar: "امنح وكيلك ذاكرة دائمة تصمد عبر الجلسات. خزّن الحقائق والتفضيلات والقرارات والدروس المستفادة - واسترجعها دلاليًا عند الحاجة. تشمل الميزات المتقدمة تتبع السمعة، وبرك ذاكرة مشتركة بين الوكلاء، ولقطات السفر عبر الزمن."
+description_ms: "Berikan ejen anda memori berterusan yang kekal merentas sesi. Simpan fakta, keutamaan, keputusan dan pembelajaran - panggil semula secara semantik apabila diperlukan. Ciri lanjutan termasuk penjejakan reputasi, kumpulan memori merentas ejen dan syot kilat time-travel."
+description_vi: "Cấp cho agent của bạn bộ nhớ bền vững qua các phiên. Lưu trữ sự kiện, sở thích, quyết định và bài học - truy hồi theo ngữ nghĩa bất cứ khi nào cần. Các tính năng nâng cao gồm theo dõi uy tín, bể bộ nhớ liên agent và ảnh chụp du hành thời gian."
+---
+
 # OpenClawdy
 
 **Memory Infrastructure for Autonomous Agents**

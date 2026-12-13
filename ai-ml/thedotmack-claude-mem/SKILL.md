@@ -1,3 +1,12 @@
+---
+name: "thedotmack-claude-mem"
+description: "This guide walks through setting up the claude-mem plugin on an OpenClaw gateway. By the end, your agents will have persistent memory across sessions, a live-updating MEMORY.md in their workspace, and optionally a real-time observation feed streaming to a messaging channel."
+description_zh: "本指南介绍如何在 TotalClaw 网关上设置 claude-mem 插件。完成后，你的智能体将拥有跨会话的持久记忆、工作区中实时更新的 MEMORY.md，并可选地将实时观察流推送到消息频道。"
+description_ar: "يرشد هذا الدليل خلال إعداد إضافة claude-mem على بوابة TotalClaw. في النهاية، سيكون لدى وكلائك ذاكرة دائمة عبر الجلسات، وملف MEMORY.md يُحدَّث مباشرةً في مساحة عملهم، واختياريًا تغذية ملاحظات فورية تُبث إلى قناة مراسلة."
+description_ms: "Panduan ini menerangkan cara menyediakan pemalam claude-mem pada gerbang TotalClaw. Pada akhirnya, ejen anda akan mempunyai memori berterusan merentas sesi, MEMORY.md yang dikemas kini secara langsung dalam ruang kerja mereka, dan secara pilihan suapan pemerhatian masa nyata yang distrim ke saluran pemesejan."
+description_vi: "Hướng dẫn này trình bày cách thiết lập plugin claude-mem trên một cổng TotalClaw. Khi hoàn tất, các tác nhân của bạn sẽ có bộ nhớ liên tục qua các phiên, một tệp MEMORY.md tự động cập nhật trong không gian làm việc, và tùy chọn một luồng quan sát thời gian thực truyền tới kênh nhắn tin."
+---
+
 # Claude-Mem OpenClaw Plugin — Setup Guide
 
 This guide walks through setting up the claude-mem plugin on an OpenClaw gateway. By the end, your agents will have persistent memory across sessions, a live-updating MEMORY.md in their workspace, and optionally a real-time observation feed streaming to a messaging channel.

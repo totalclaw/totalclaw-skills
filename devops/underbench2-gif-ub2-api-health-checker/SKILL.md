@@ -1,3 +1,12 @@
+---
+name: "underbench2-gif-ub2-api-health-checker"
+description: "A skill that enables Claw to test API endpoints, verify their responses, measure performance, and generate a health report."
+description_zh: "让 Claw 能够测试 API 端点、验证响应、测量性能并生成健康报告的技能。"
+description_ar: "مهارة تتيح لـ TotalClaw اختبار نقاط نهاية API والتحقق من استجاباتها وقياس الأداء وإنشاء تقرير صحة."
+description_ms: "Kemahiran yang membolehkan TotalClaw menguji titik akhir API, mengesahkan responsnya, mengukur prestasi dan menjana laporan kesihatan."
+description_vi: "Kỹ năng cho phép TotalClaw kiểm thử các endpoint API, xác minh phản hồi, đo hiệu năng và tạo báo cáo tình trạng."
+---
+
 # API Health Checker
 
 A skill that enables Claw to test API endpoints, verify their responses, measure performance, and generate a health report.

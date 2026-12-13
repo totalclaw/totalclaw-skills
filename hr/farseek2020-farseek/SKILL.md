@@ -1,3 +1,12 @@
+---
+name: "farseek2020-farseek"
+description: "Find relevant job openings matched to your skills using AI-powered search across 22,700+ company boards and 20+ ATS platforms."
+description_zh: "使用 AI 驱动的搜索，在 22,700+ 公司招聘板和 20+ ATS 平台中查找与你的技能匹配的相关职位空缺。"
+description_ar: "اعثر على وظائف شاغرة مناسبة لمهاراتك باستخدام بحث مدعوم بالذكاء الاصطناعي عبر أكثر من 22,700 لوحة شركات وأكثر من 20 منصة ATS."
+description_ms: "Cari jawatan kosong yang relevan dengan kemahiran anda menggunakan carian berkuasa AI merentas lebih 22,700 papan syarikat dan lebih 20 platform ATS."
+description_vi: "Tìm các vị trí tuyển dụng phù hợp với kỹ năng của bạn bằng tìm kiếm AI trên hơn 22.700 bảng tin công ty và hơn 20 nền tảng ATS."
+---
+
 # Farseek — AI Job Search API
 
 Find relevant job openings matched to your skills using AI-powered search across 22,700+ company boards and 20+ ATS platforms.

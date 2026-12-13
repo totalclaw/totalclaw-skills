@@ -1,3 +1,12 @@
+---
+name: "ravana-indus-erpnext-frappe"
+description: "High-level business workflows that combine multiple MCP tools into reusable, executable skills for ERPNext."
+description_zh: "将多个 MCP 工具组合为可复用、可执行技能的高级业务工作流，适用于 ERPNext。"
+description_ar: "سير عمل أعمال عالي المستوى يجمع أدوات MCP متعددة في مهارات قابلة لإعادة الاستخدام وقابلة للتنفيذ لـ ERPNext."
+description_ms: "Aliran kerja perniagaan peringkat tinggi yang menggabungkan berbilang alat MCP menjadi kemahiran boleh laku yang boleh diguna semula untuk ERPNext."
+description_vi: "Các quy trình kinh doanh cấp cao kết hợp nhiều công cụ MCP thành các kỹ năng có thể thực thi và tái sử dụng cho ERPNext."
+---
+
 # Business Claw Skills
 
 High-level business workflows that combine multiple MCP tools into reusable, executable skills for ERPNext.

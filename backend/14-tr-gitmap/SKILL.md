@@ -1,3 +1,12 @@
+---
+name: "14-tr-gitmap"
+description: "Version control for ArcGIS web maps — exposed as native OpenClaw tools."
+description_zh: "ArcGIS Web 地图的版本控制——以原生 TotalClaw 工具的形式提供。"
+description_ar: "التحكم في إصدارات خرائط الويب في ArcGIS — متاح كأدوات أصلية في TotalClaw."
+description_ms: "Kawalan versi untuk peta web ArcGIS — didedahkan sebagai alat asli TotalClaw."
+description_vi: "Quản lý phiên bản cho bản đồ web ArcGIS — được cung cấp dưới dạng công cụ gốc của TotalClaw."
+---
+
 # GitMap Skill
 
 Version control for ArcGIS web maps — exposed as native OpenClaw tools.

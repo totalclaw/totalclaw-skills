@@ -1,3 +1,12 @@
+---
+name: "chloepark85-errand-ai"
+description: "Enable your AI assistant to post and manage errands for human workers through the ErrandAI platform. This skill integrates OpenClaw with ErrandAI's decentralized task marketplace."
+description_zh: "让你的 AI 助手通过 ErrandAI 平台发布和管理面向人工工作者的跑腿任务。此技能将 TotalClaw 与 ErrandAI 的去中心化任务市场集成。"
+description_ar: "مكّن مساعدك الذكي من نشر وإدارة المهام للعمال البشريين عبر منصة ErrandAI. تدمج هذه المهارة TotalClaw مع سوق المهام اللامركزي في ErrandAI."
+description_ms: "Benarkan pembantu AI anda menyiarkan dan mengurus tugasan untuk pekerja manusia melalui platform ErrandAI. Kemahiran ini mengintegrasikan TotalClaw dengan pasaran tugasan terdesentralisasi ErrandAI."
+description_vi: "Cho phép trợ lý AI của bạn đăng và quản lý việc vặt cho người lao động thông qua nền tảng ErrandAI. Kỹ năng này tích hợp TotalClaw với chợ nhiệm vụ phi tập trung của ErrandAI."
+---
+
 # ErrandAI Skill
 
 ## Overview

@@ -1,3 +1,12 @@
+---
+name: "chris6970barbarian-hue-glitch-dashboard"
+description: "Unified web terminal for task management, queue processing, and system monitoring."
+description_zh: "统一Web终端，用于任务管理、队列处理和系统监控。"
+description_ar: "طرفية ويب موحّدة لإدارة المهام ومعالجة قوائم الانتظار ومراقبة النظام."
+description_ms: "Terminal web bersepadu untuk pengurusan tugasan, pemprosesan baris gilir dan pemantauan sistem."
+description_vi: "Terminal web hợp nhất để quản lý tác vụ, xử lý hàng đợi và giám sát hệ thống."
+---
+
 # Dashboard
 
 Unified web terminal for task management, queue processing, and system monitoring.

@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-json-validate"
+description: "Validate JSON syntax and structure"
+description_zh: "验证 JSON 语法和结构"
+description_ar: "التحقق من صحة بنية JSON وصياغته"
+description_ms: "Sahkan sintaks dan struktur JSON"
+description_vi: "Xác thực cú pháp và cấu trúc JSON"
+---
+
 # json-validate
 
 "Validate JSON syntax and structure"

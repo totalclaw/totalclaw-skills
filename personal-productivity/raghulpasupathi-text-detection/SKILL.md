@@ -1,3 +1,12 @@
+---
+name: "raghulpasupathi-text-detection"
+description: "Skills for analyzing and detecting AI-generated text content."
+description_zh: "用于分析和检测 AI 生成文本内容的技能。"
+description_ar: "مهارات لتحليل وكشف المحتوى النصي المولّد بالذكاء الاصطناعي."
+description_ms: "Kemahiran untuk menganalisis dan mengesan kandungan teks yang dijana AI."
+description_vi: "Các kỹ năng phân tích và phát hiện nội dung văn bản do AI tạo."
+---
+
 # Text Detection Skills
 
 Skills for analyzing and detecting AI-generated text content.

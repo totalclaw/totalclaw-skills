@@ -1,3 +1,12 @@
+---
+name: "fizzy2390-approvals-ui"
+description: "A web dashboard for managing OpenClaw device pairings, channel approvals, and a live terminal — all from your browser."
+description_zh: "一个用于管理 TotalClaw 设备配对、频道审批和实时终端的网页仪表盘——全部在浏览器中完成。"
+description_ar: "لوحة تحكم ويب لإدارة اقترانات أجهزة TotalClaw وموافقات القنوات وطرفية مباشرة — كل ذلك من متصفحك."
+description_ms: "Papan pemuka web untuk menguruskan pasangan peranti TotalClaw, kelulusan saluran dan terminal langsung — semuanya dari pelayar anda."
+description_vi: "Bảng điều khiển web để quản lý ghép nối thiết bị TotalClaw, phê duyệt kênh và terminal trực tiếp — tất cả từ trình duyệt của bạn."
+---
+
 # Approvals UI
 
 A web dashboard for managing OpenClaw device pairings, channel approvals, and a live terminal — all from your browser.

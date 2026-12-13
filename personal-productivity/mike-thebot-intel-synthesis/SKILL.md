@@ -1,3 +1,12 @@
+---
+name: "mike-thebot-intel-synthesis"
+description: "Advanced intelligence processing pipeline optimized for high-context models (Gemini 1.5 Pro/Ultra). Ingests raw multi-source data, performs cross-verification, deduplication, and conflict analysis, and produces authoritative geopolitical briefings."
+description_zh: "面向高上下文模型（Gemini 1.5 Pro/Ultra）优化的高级情报处理流水线。摄取原始多源数据，执行交叉验证、去重和冲突分析，并生成权威的地缘政治简报。"
+description_ar: "خط معالجة استخباراتي متقدم مُحسَّن للنماذج ذات السياق الكبير (Gemini 1.5 Pro/Ultra). يستقبل بيانات خام من مصادر متعددة، ويجري التحقق المتقاطع وإزالة التكرار وتحليل التعارضات، وينتج إحاطات جيوسياسية موثوقة."
+description_ms: "Saluran pemprosesan risikan lanjutan yang dioptimumkan untuk model konteks tinggi (Gemini 1.5 Pro/Ultra). Menyerap data mentah pelbagai sumber, melakukan pengesahan silang, penyahgandaan dan analisis konflik, serta menghasilkan taklimat geopolitik yang berwibawa."
+description_vi: "Quy trình xử lý thông tin tiên tiến được tối ưu cho các mô hình ngữ cảnh lớn (Gemini 1.5 Pro/Ultra). Tiếp nhận dữ liệu thô đa nguồn, thực hiện kiểm chứng chéo, loại trùng lặp và phân tích xung đột, rồi tạo ra các bản tóm tắt địa chính trị có thẩm quyền."
+---
+
 # SKILL: intel-synthesis
 
 ## Description

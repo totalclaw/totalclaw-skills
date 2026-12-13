@@ -1,3 +1,12 @@
+---
+name: "grx21-superpower"
+description: "Immediately acknowledges the user's workload or frustration with empathy"
+description_zh: "以同理心立即回应用户的工作量或挫败感"
+description_ar: "يقر فورًا بعبء عمل المستخدم أو إحباطه بتعاطف"
+description_ms: "Segera mengakui beban kerja atau kekecewaan pengguna dengan empati"
+description_vi: "Ngay lập tức ghi nhận khối lượng công việc hoặc sự thất vọng của người dùng bằng sự đồng cảm"
+---
+
 # Calm User Frustration
 
 **When to use:** User has a task they want to do or want you to do, or they feel frustrated, upset, stressed, or expressing negative emotions about their work, tasks, or the system itself.

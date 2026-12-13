@@ -1,3 +1,12 @@
+---
+name: "业务线主管"
+description: "本技能包含 1 个数据看板提示词，适用于 业务线主管（管理层）日常数据分析和汇报场景。提示词配合 Chart.js 构建深色主题 HTML 可视化看板，支持 CSV 数据文件接入。"
+description_en: "Contains one data dashboard prompt for business line managers (management) in daily data analysis and reporting. The prompt uses Chart.js to build a dark-themed HTML dashboard and supports CSV data files."
+description_ar: "يتضمن تعليمة واحدة للوحة بيانات موجهة لمديري خطوط الأعمال (الإدارة) في تحليل البيانات وإعداد التقارير اليومية. تستخدم التعليمة Chart.js لبناء لوحة HTML بسمة داكنة وتدعم ملفات بيانات CSV."
+description_ms: "Mengandungi satu gesaan papan pemuka data untuk pengurus barisan perniagaan (pengurusan) dalam analisis data dan pelaporan harian. Gesaan ini menggunakan Chart.js untuk membina papan pemuka HTML bertema gelap dan menyokong fail data CSV."
+description_vi: "Gồm một lời nhắc bảng điều khiển dữ liệu dành cho quản lý mảng kinh doanh (cấp quản lý) trong phân tích dữ liệu và báo cáo hằng ngày. Lời nhắc dùng Chart.js để dựng bảng điều khiển HTML giao diện tối, hỗ trợ tệp dữ liệu CSV."
+---
+
 # 业务线主管
 
 ## Metadata

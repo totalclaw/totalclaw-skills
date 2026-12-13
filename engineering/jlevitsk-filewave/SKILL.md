@@ -1,3 +1,12 @@
+---
+name: "jlevitsk-filewave"
+description: "Query and manage FileWave UEM device inventory via REST API."
+description_zh: "通过 REST API 查询和管理 FileWave UEM 设备清单。"
+description_ar: "الاستعلام عن جرد أجهزة FileWave UEM وإدارته عبر REST API."
+description_ms: "Tanya dan urus inventori peranti FileWave UEM melalui REST API."
+description_vi: "Truy vấn và quản lý kiểm kê thiết bị FileWave UEM qua REST API."
+---
+
 # FileWave UEM API Skill
 
 Query and manage FileWave UEM device inventory via REST API.

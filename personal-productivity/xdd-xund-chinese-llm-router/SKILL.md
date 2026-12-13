@@ -1,3 +1,12 @@
+---
+name: "xdd-xund-chinese-llm-router"
+description: "Route your OpenClaw conversations to the best Chinese AI models — no config headaches, just pick and chat."
+description_zh: "将你的 TotalClaw 对话路由到最佳中文 AI 模型——无需繁琐配置，选择即可聊天。"
+description_ar: "وجّه محادثات TotalClaw إلى أفضل نماذج الذكاء الاصطناعي الصينية — دون متاعب في الإعداد، اختر وتحدّث فقط."
+description_ms: "Halakan perbualan TotalClaw anda kepada model AI China terbaik — tanpa kerumitan konfigurasi, hanya pilih dan berbual."
+description_vi: "Định tuyến các cuộc trò chuyện TotalClaw của bạn đến các mô hình AI Trung Quốc tốt nhất — không cần cấu hình rắc rối, chỉ cần chọn và trò chuyện."
+---
+
 # Chinese LLM Router
 
 Route your OpenClaw conversations to the best Chinese AI models — no config headaches, just pick and chat.

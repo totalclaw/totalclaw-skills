@@ -1,3 +1,12 @@
+---
+name: "jrojas537-flight-pricer"
+description: "A command-line interface (CLI) to search for flight prices using the Duffel API."
+description_zh: "使用 Duffel API 搜索航班价格的命令行界面（CLI）。"
+description_ar: "واجهة سطر أوامر (CLI) للبحث عن أسعار الرحلات الجوية باستخدام Duffel API."
+description_ms: "Antara muka baris arahan (CLI) untuk mencari harga penerbangan menggunakan API Duffel."
+description_vi: "Giao diện dòng lệnh (CLI) để tìm giá vé máy bay bằng API Duffel."
+---
+
 # flight-pricer Skill
 
 A command-line interface (CLI) to search for flight prices using the Duffel API.

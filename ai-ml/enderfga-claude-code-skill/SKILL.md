@@ -1,3 +1,12 @@
+---
+name: "enderfga-claude-code-skill"
+description: "MCP (Model Context Protocol) integration for OpenClaw/Clawdbot."
+description_zh: "为TotalClaw提供MCP（模型上下文协议）集成。"
+description_ar: "تكامل MCP (بروتوكول سياق النموذج) مع TotalClaw/Clawdbot."
+description_ms: "Integrasi MCP (Model Context Protocol) untuk TotalClaw/Clawdbot."
+description_vi: "Tích hợp MCP (Model Context Protocol) cho TotalClaw/Clawdbot."
+---
+
 # OpenClaw Claude Code Skill
 
 ## Description

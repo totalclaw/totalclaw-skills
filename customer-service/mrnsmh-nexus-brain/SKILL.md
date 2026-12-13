@@ -1,3 +1,12 @@
+---
+name: "mrnsmh-nexus-brain"
+description: "Intelligent SRE Bridge for AI-driven system diagnosis and recovery."
+description_zh: "面向 AI 驱动系统诊断与恢复的智能 SRE 桥接。"
+description_ar: "جسر SRE ذكي لتشخيص الأنظمة واستعادتها بقيادة الذكاء الاصطناعي."
+description_ms: "Jambatan SRE Pintar untuk diagnosis dan pemulihan sistem dipacu AI."
+description_vi: "Cầu nối SRE thông minh cho chẩn đoán và khôi phục hệ thống do AI điều khiển."
+---
+
 # Skill: Nexus-Orchestrator (V1.1)
 
 Intelligent SRE Bridge for AI-driven system diagnosis and recovery.

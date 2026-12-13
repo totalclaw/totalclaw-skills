@@ -1,3 +1,12 @@
+---
+name: "autogame-17-feishu-card"
+description: "Send rich interactive cards to Feishu (Lark) users or groups. Supports Markdown (code blocks, tables), titles, color headers, and buttons."
+description_zh: "向飞书（Lark）用户或群组发送丰富的交互式卡片。支持 Markdown（代码块、表格）、标题、彩色页眉和按钮。"
+description_ar: "إرسال بطاقات تفاعلية غنية إلى مستخدمي أو مجموعات Feishu (Lark). يدعم Markdown (كتل التعليمات البرمجية، الجداول)، والعناوين، ورؤوس الألوان، والأزرار."
+description_ms: "Hantar kad interaktif kaya kepada pengguna atau kumpulan Feishu (Lark). Menyokong Markdown (blok kod, jadual), tajuk, pengepala berwarna dan butang."
+description_vi: "Gửi thẻ tương tác phong phú đến người dùng hoặc nhóm Feishu (Lark). Hỗ trợ Markdown (khối mã, bảng), tiêu đề, tiêu đề màu và nút."
+---
+
 # Feishu Card Skill
 
 Send rich interactive cards to Feishu (Lark) users or groups. Supports Markdown (code blocks, tables), titles, color headers, and buttons.

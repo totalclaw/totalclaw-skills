@@ -1,3 +1,12 @@
+---
+name: "fty4-memos"
+description: "This skill provides a simple interface to the Memos API (https://usememos.com/docs/api). It lets you create, read, delete, and list memos from OpenClaw."
+description_zh: "此技能为 Memos API（https://usememos.com/docs/api）提供简单接口。它让你可以从 TotalClaw 创建、读取、删除和列出备忘录。"
+description_ar: "توفر هذه المهارة واجهة بسيطة لواجهة برمجة تطبيقات Memos ‏(https://usememos.com/docs/api). تتيح لك إنشاء المذكرات وقراءتها وحذفها وسردها من TotalClaw."
+description_ms: "Kemahiran ini menyediakan antara muka mudah kepada API Memos (https://usememos.com/docs/api). Ia membolehkan anda mencipta, membaca, memadam, dan menyenaraikan memo daripada TotalClaw."
+description_vi: "Kỹ năng này cung cấp giao diện đơn giản cho API Memos (https://usememos.com/docs/api). Cho phép bạn tạo, đọc, xóa và liệt kê memo từ TotalClaw."
+---
+
 # SKILL.md for the Memos skill
 
 ## Purpose

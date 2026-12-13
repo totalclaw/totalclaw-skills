@@ -1,3 +1,12 @@
+---
+name: "adamnaghs-safe-web"
+description: "Secure web fetch and search with PromptGuard scanning."
+description_zh: "通过PromptGuard扫描实现安全的网页抓取和搜索。"
+description_ar: "جلب ويب وبحث آمنان مع فحص PromptGuard."
+description_ms: "Ambil dan cari web selamat dengan pengimbasan PromptGuard."
+description_vi: "Tìm nạp và tìm kiếm web an toàn với quét PromptGuard."
+---
+
 # safe-web
 
 Secure web fetch and search with **PromptGuard** scanning.

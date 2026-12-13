@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-json-pretty"
+description: "Pretty print JSON with indentation"
+description_zh: "以缩进格式美化打印 JSON"
+description_ar: "تنسيق JSON بشكل جميل مع إزاحة"
+description_ms: "Cetak JSON dengan inden yang kemas"
+description_vi: "In đẹp JSON với thụt lề"
+---
+
 # json-pretty
 
 "Pretty print JSON with indentation"

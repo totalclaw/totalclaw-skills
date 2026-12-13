@@ -1,3 +1,12 @@
+---
+name: "edmonddantesj-aoineco-squad-dispatch"
+description: "Routes tasks to the right agent based on skills, availability, cost, and priority. Evolved from the dispatching-parallel-agents pattern into a full squad orchestration engine for multi-agent teams."
+description_zh: "根据技能、可用性、成本和优先级将任务路由到合适的智能体。从 dispatching-parallel-agents 模式演变为面向多智能体团队的完整小队编排引擎。"
+description_ar: "يوجه المهام إلى الوكيل المناسب بناءً على المهارات والتوافر والتكلفة والأولوية. تطورت من نمط dispatching-parallel-agents إلى محرك تنسيق كامل لفريق متعدد الوكلاء."
+description_ms: "Menghalakan tugasan kepada ejen yang betul berdasarkan kemahiran, ketersediaan, kos dan keutamaan. Berkembang daripada corak dispatching-parallel-agents menjadi enjin orkestrasi skuad penuh untuk pasukan berbilang ejen."
+description_vi: "Định tuyến nhiệm vụ đến đúng agent dựa trên kỹ năng, khả dụng, chi phí và mức ưu tiên. Phát triển từ mẫu dispatching-parallel-agents thành một engine điều phối đội nhóm đầy đủ cho các nhóm đa agent."
+---
+
 # Aoineco Squad Dispatch — Multi-Agent Task Router
 
 <!-- 🌌 Aoineco-Verified | S-DNA: AOI-2026-0213-SDNA-SD01 -->

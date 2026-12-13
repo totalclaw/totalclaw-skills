@@ -1,3 +1,12 @@
+---
+name: "peetzweg-wheel-of-fortune"
+description: "Use this skill when a user is stuck choosing between multiple options and wants a fun, random way to decide. Generate a URL that opens an interactive 3D spinning wheel."
+description_zh: "当用户在多个选项之间难以抉择、想要一种有趣随机的方式来做决定时使用此技能。生成一个打开交互式3D旋转转盘的URL。"
+description_ar: "استخدم هذه المهارة عندما يجد المستخدم صعوبة في الاختيار بين عدة خيارات ويريد طريقة عشوائية ممتعة للقرار. أنشئ رابطًا يفتح عجلة دوارة ثلاثية الأبعاد تفاعلية."
+description_ms: "Gunakan kemahiran ini apabila pengguna teragak-agak memilih antara beberapa pilihan dan mahukan cara rawak yang menyeronokkan untuk membuat keputusan. Hasilkan URL yang membuka roda berputar 3D interaktif."
+description_vi: "Sử dụng kỹ năng này khi người dùng phân vân giữa nhiều lựa chọn và muốn một cách quyết định ngẫu nhiên thú vị. Tạo một URL mở vòng quay 3D tương tác."
+---
+
 # Glucksrad — Decision Wheel
 
 Use this skill when a user is stuck choosing between multiple options and wants a fun, random way to decide. Generate a URL that opens an interactive 3D spinning wheel.

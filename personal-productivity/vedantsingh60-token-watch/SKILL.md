@@ -1,3 +1,12 @@
+---
+name: "vedantsingh60-token-watch"
+description: "Track, analyze, and optimize token usage and costs across AI providers. Set budgets, get alerts, compare models, and reduce your spend."
+description_zh: "跟踪、分析并优化各 AI 提供商的 token 用量与成本。设置预算、获取提醒、比较模型并降低支出。"
+description_ar: "تتبَّع استخدام الرموز والتكاليف عبر مزوّدي الذكاء الاصطناعي وحلّلها وحسّنها. حدِّد الميزانيات واحصل على التنبيهات وقارن النماذج وقلّل نفقاتك."
+description_ms: "Jejaki, analisis dan optimumkan penggunaan token serta kos merentas penyedia AI. Tetapkan belanjawan, dapatkan amaran, bandingkan model dan kurangkan perbelanjaan anda."
+description_vi: "Theo dõi, phân tích và tối ưu hóa việc sử dụng token và chi phí trên các nhà cung cấp AI. Đặt ngân sách, nhận cảnh báo, so sánh mô hình và giảm chi tiêu."
+---
+
 # TokenWatch
 
 **Track, analyze, and optimize token usage and costs across AI providers. Set budgets, get alerts, compare models, and reduce your spend.**

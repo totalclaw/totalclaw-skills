@@ -1,3 +1,12 @@
+---
+name: "niklaspriddat-usc-booking-api"
+description: "Scannt deine Urban Sports Club Venues, zeigt Kurse mit direkten Booking-Links und kann Kurse buchen und stornieren."
+description_zh: "扫描你的Urban Sports Club场馆，显示带有直接预订链接的课程，并可预订和取消课程。"
+description_ar: "يفحص أماكنك في Urban Sports Club، ويعرض الدورات مع روابط حجز مباشرة، ويمكنه حجز الدورات وإلغاؤها."
+description_ms: "Mengimbas venue Urban Sports Club anda, memaparkan kelas dengan pautan tempahan terus dan boleh menempah serta membatalkan kelas."
+description_vi: "Quét các địa điểm Urban Sports Club của bạn, hiển thị các lớp học với liên kết đặt chỗ trực tiếp và có thể đặt và hủy lớp học."
+---
+
 # Urban Sports Scanner
 
 Scannt deine Urban Sports Club Venues, zeigt Kurse mit direkten Booking-Links und kann Kurse buchen und stornieren.

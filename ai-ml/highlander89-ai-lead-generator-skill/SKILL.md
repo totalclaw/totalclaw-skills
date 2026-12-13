@@ -1,3 +1,12 @@
+---
+name: "highlander89-ai-lead-generator-skill"
+description: "Generate qualified B2B leads for any industry using AI-powered research and LinkedIn/Apollo integration."
+description_zh: "利用 AI 驱动的研究和 LinkedIn/Apollo 集成，为任何行业生成合格的 B2B 线索。"
+description_ar: "أنشئ عملاء محتملين مؤهلين في قطاع B2B لأي صناعة باستخدام بحث مدعوم بالذكاء الاصطناعي وتكامل مع LinkedIn وApollo."
+description_ms: "Jana petunjuk B2B yang layak untuk mana-mana industri menggunakan penyelidikan berkuasa AI dan integrasi LinkedIn/Apollo."
+description_vi: "Tạo khách hàng tiềm năng B2B chất lượng cho mọi ngành bằng nghiên cứu hỗ trợ AI và tích hợp LinkedIn/Apollo."
+---
+
 # AI Lead Generator Skill
 
 Generate qualified B2B leads for any industry using AI-powered research and LinkedIn/Apollo integration.

@@ -1,3 +1,12 @@
+---
+name: "enderfga-async-task"
+description: "Execute long-running tasks without HTTP timeouts."
+description_zh: "执行长时间运行的任务而不受 HTTP 超时限制。"
+description_ar: "نفّذ المهام الطويلة دون مهلات HTTP."
+description_ms: "Laksanakan tugas jangka panjang tanpa tamat masa HTTP."
+description_vi: "Thực thi các tác vụ chạy dài mà không bị timeout HTTP."
+---
+
 # OpenClaw Async Task
 
 ## Description

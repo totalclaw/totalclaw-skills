@@ -1,3 +1,12 @@
+---
+name: "kuns9-upbit-market-data-skill"
+description: "A CLI-based OpenClaw skill that fetches quotation/market data from the Upbit Open API."
+description_zh: "一个基于命令行的 TotalClaw 技能，从 Upbit Open API 获取行情/市场数据。"
+description_ar: "مهارة TotalClaw قائمة على سطر الأوامر تجلب بيانات عروض الأسعار/السوق من Upbit Open API."
+description_ms: "Kemahiran TotalClaw berasaskan CLI yang mengambil data sebut harga/pasaran daripada Upbit Open API."
+description_vi: "Một kỹ năng TotalClaw dựa trên CLI lấy dữ liệu báo giá/thị trường từ Upbit Open API."
+---
+
 # Upbit Market Data Skill
 
 A CLI-based OpenClaw skill that fetches quotation/market data from the Upbit Open API.

@@ -1,3 +1,12 @@
+---
+name: "underbench2-gif-ub2-csv-data-analyzer"
+description: "A skill that enables Claw to load, explore, analyze, and visualize CSV datasets, providing statistical insights and answering questions about the data."
+description_zh: "一项使 Claw 能够加载、探索、分析和可视化 CSV 数据集的技能，提供统计洞察并回答有关数据的问题。"
+description_ar: "مهارة تتيح لـ Claw تحميل مجموعات بيانات CSV واستكشافها وتحليلها وتصورها، وتقديم رؤى إحصائية والإجابة عن الأسئلة المتعلقة بالبيانات."
+description_ms: "Kemahiran yang membolehkan Claw memuat, meneroka, menganalisis dan memvisualisasikan set data CSV, memberikan pandangan statistik dan menjawab soalan tentang data tersebut."
+description_vi: "Một kỹ năng cho phép Claw tải, khám phá, phân tích và trực quan hóa các bộ dữ liệu CSV, cung cấp thông tin thống kê và trả lời câu hỏi về dữ liệu."
+---
+
 # CSV Data Analyzer
 
 A skill that enables Claw to load, explore, analyze, and visualize CSV datasets, providing statistical insights and answering questions about the data.

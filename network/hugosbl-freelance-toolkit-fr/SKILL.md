@@ -1,3 +1,12 @@
+---
+name: "hugosbl-freelance-toolkit-fr"
+description: "Boîte à outils pour freelances/indépendants en France : factures, time tracking, clients, dashboard."
+description_zh: "面向法国自由职业者/独立工作者的工具箱：发票、时间跟踪、客户、仪表盘。"
+description_ar: "مجموعة أدوات للمستقلين في فرنسا: الفواتير وتتبع الوقت والعملاء ولوحة المعلومات."
+description_ms: "Kit alat untuk pekerja bebas/individu di Perancis: invois, penjejakan masa, klien, papan pemuka."
+description_vi: "Bộ công cụ cho freelancer/người làm tự do tại Pháp: hóa đơn, theo dõi thời gian, khách hàng, bảng điều khiển."
+---
+
 # Freelance Toolkit
 
 Boîte à outils pour freelances/indépendants en France : factures, time tracking, clients, dashboard.

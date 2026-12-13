@@ -1,3 +1,12 @@
+---
+name: "mariusfit-service-watchdog"
+description: "Lightweight service and endpoint monitoring for self-hosted infrastructure. Checks HTTP endpoints, TCP ports, SSL certificate expiry, and DNS resolution — then reports status in a clean, chat-friendly format."
+description_zh: "面向自托管基础设施的轻量级服务与端点监控。检查 HTTP 端点、TCP 端口、SSL 证书到期情况和 DNS 解析，然后以简洁、适合聊天展示的格式报告状态。"
+description_ar: "مراقبة خفيفة للخدمات ونقاط النهاية للبنية التحتية المستضافة ذاتيًا. تفحص نقاط نهاية HTTP ومنافذ TCP وانتهاء شهادات SSL وتحليل DNS — ثم تبلغ عن الحالة بتنسيق نظيف مناسب للمحادثة."
+description_ms: "Pemantauan perkhidmatan dan titik akhir ringan untuk infrastruktur hos kendiri. Menyemak titik akhir HTTP, port TCP, tamat tempoh sijil SSL dan penyelesaian DNS — kemudian melaporkan status dalam format bersih dan mesra sembang."
+description_vi: "Giám sát dịch vụ và điểm cuối nhẹ cho hạ tầng tự lưu trữ. Kiểm tra điểm cuối HTTP, cổng TCP, ngày hết hạn chứng chỉ SSL và phân giải DNS — sau đó báo cáo trạng thái theo định dạng gọn gàng, thân thiện với trò chuyện."
+---
+
 # Service Watchdog
 
 Lightweight service and endpoint monitoring for self-hosted infrastructure. Checks HTTP endpoints, TCP ports, SSL certificate expiry, and DNS resolution — then reports status in a clean, chat-friendly format.

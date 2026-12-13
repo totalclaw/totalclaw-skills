@@ -1,3 +1,12 @@
+---
+name: "user520512-short-video-copywriter"
+description: "Generate viral short video copy for TikTok, Xiaohongshu, Kuaishou, and more."
+description_zh: "为抖音、小红书、快手等平台生成爆款短视频文案。"
+description_ar: "أنشئ نصوص فيديوهات قصيرة منتشرة لـ TikTok وXiaohongshu وKuaishou وغيرها."
+description_ms: "Jana teks video pendek viral untuk TikTok, Xiaohongshu, Kuaishou dan lain-lain."
+description_vi: "Tạo văn bản video ngắn lan truyền cho TikTok, Xiaohongshu, Kuaishou và hơn thế nữa."
+---
+
 # Short Video Copywriter
 
 Generate viral short video copy for TikTok, Xiaohongshu, Kuaishou, and more.

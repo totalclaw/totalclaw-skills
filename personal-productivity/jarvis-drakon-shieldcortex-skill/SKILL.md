@@ -1,3 +1,12 @@
+---
+name: "jarvis-drakon-shieldcortex-skill"
+description: "Give your AI agent a brain that persists between sessions — and protect it from memory poisoning attacks."
+description_zh: "为你的 AI 智能体赋予跨会话持久存在的记忆——并保护其免受记忆投毒攻击。"
+description_ar: "امنح وكيل الذكاء الاصطناعي الخاص بك دماغًا يستمر بين الجلسات — واحمِه من هجمات تسميم الذاكرة."
+description_ms: "Berikan ejen AI anda otak yang kekal antara sesi — dan lindunginya daripada serangan keracunan memori."
+description_vi: "Trao cho tác nhân AI của bạn một bộ não tồn tại giữa các phiên — và bảo vệ nó khỏi các cuộc tấn công đầu độc bộ nhớ."
+---
+
 # ShieldCortex — Persistent Memory & Security for AI Agents
 
 Give your AI agent a brain that persists between sessions — and protect it from memory poisoning attacks.

@@ -1,3 +1,12 @@
+---
+name: "staybased-objection-handling"
+description: "Overcome buyer objections using proven frameworks. Every objection is a buying signal — they're considering it, they just need clarity."
+description_zh: "使用经过验证的框架克服买家异议。每个异议都是购买信号——他们正在考虑，只是需要明确。"
+description_ar: "تغلّب على اعتراضات المشترين باستخدام أطر مجرّبة. كل اعتراض إشارة شراء — فهم يفكرون في الأمر ويحتاجون فقط إلى الوضوح."
+description_ms: "Atasi bantahan pembeli menggunakan rangka kerja yang terbukti. Setiap bantahan ialah isyarat membeli — mereka sedang mempertimbangkannya, mereka hanya perlukan kejelasan."
+description_vi: "Vượt qua phản đối của người mua bằng các khung đã được chứng minh. Mọi phản đối đều là tín hiệu mua hàng — họ đang cân nhắc, chỉ cần sự rõ ràng."
+---
+
 # Objection Handling — Turn Resistance Into Revenue
 
 Overcome buyer objections using proven frameworks. Every objection is a buying signal — they're considering it, they just need clarity.

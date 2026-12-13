@@ -1,3 +1,12 @@
+---
+name: "dandysuper-telegram-colored-choices-buttons"
+description: "Every time the bot presents choices to the user, it MUST automatically color each button based on how critical, irreversible, or different the choices are. The bot never sends plain/unstyled choice buttons — color is always applied."
+description_zh: "每次机器人向用户展示选项时，必须根据选项的关键程度、不可逆性或差异程度自动为每个按钮着色。机器人绝不发送无样式/未着色的选项按钮——始终应用颜色。"
+description_ar: "في كل مرة يعرض فيها البوت خيارات للمستخدم، يجب عليه تلقائيًا تلوين كل زر بناءً على مدى أهمية الخيارات أو عدم رجعيتها أو اختلافها. لا يرسل البوت أبدًا أزرار خيارات عادية/غير منسقة — يُطبَّق اللون دائمًا."
+description_ms: "Setiap kali bot mengemukakan pilihan kepada pengguna, ia MESTI mewarnakan setiap butang secara automatik berdasarkan betapa kritikal, tidak boleh dipulihkan atau berbezanya pilihan tersebut. Bot tidak pernah menghantar butang pilihan biasa/tanpa gaya — warna sentiasa digunakan."
+description_vi: "Mỗi khi bot trình bày các lựa chọn cho người dùng, nó BẮT BUỘC phải tự động tô màu từng nút dựa trên mức độ quan trọng, không thể đảo ngược hoặc khác biệt của các lựa chọn. Bot không bao giờ gửi các nút lựa chọn đơn giản/không có kiểu dáng — màu sắc luôn được áp dụng."
+---
+
 # Openclaw AI Bot — Colored Choice Buttons Skill
 
 ## Purpose

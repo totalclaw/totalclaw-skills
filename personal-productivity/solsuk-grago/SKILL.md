@@ -1,3 +1,12 @@
+---
+name: "solsuk-grago"
+description: "Delegate research and data-fetch tasks to a free local LLM. Save tokens. Use your machine."
+description_zh: "将研究和数据获取任务委托给免费的本地 LLM。节省 token。使用你自己的机器。"
+description_ar: "فوّض مهام البحث وجلب البيانات إلى نموذج لغوي محلي مجاني. وفّر الرموز. استخدم جهازك."
+description_ms: "Delegasikan tugasan penyelidikan dan pengambilan data kepada LLM tempatan percuma. Jimat token. Gunakan mesin anda."
+description_vi: "Ủy thác các nhiệm vụ nghiên cứu và lấy dữ liệu cho một LLM cục bộ miễn phí. Tiết kiệm token. Dùng máy của bạn."
+---
+
 # Grago
 
 **Delegate research and data-fetch tasks to a free local LLM. Save tokens. Use your machine.**

@@ -1,3 +1,12 @@
+---
+name: "sarthib7-butler"
+description: "Butler is an OpenClaw skill that transforms AI agents into autonomous economic entities. It manages multi-provider token budgets, spawns sub-agents for complex tasks, and automatically handles token purchases when budgets deplete."
+description_zh: "Butler 是一个 TotalClaw 技能，可将 AI 智能体转变为自主经济实体。它管理多提供商代币预算，为复杂任务生成子智能体，并在预算耗尽时自动处理代币购买。"
+description_ar: "Butler هي مهارة من TotalClaw تحوّل وكلاء الذكاء الاصطناعي إلى كيانات اقتصادية مستقلة. تدير ميزانيات الرموز متعددة المزوّدين، وتنشئ وكلاء فرعيين للمهام المعقدة، وتتعامل تلقائيًا مع عمليات شراء الرموز عند نفاد الميزانيات."
+description_ms: "Butler ialah kemahiran TotalClaw yang mengubah ejen AI menjadi entiti ekonomi autonom. Ia menguruskan bajet token berbilang penyedia, melahirkan sub-ejen untuk tugasan kompleks, dan mengendalikan pembelian token secara automatik apabila bajet habis."
+description_vi: "Butler là một kỹ năng của TotalClaw biến các AI agent thành thực thể kinh tế tự chủ. Nó quản lý ngân sách token đa nhà cung cấp, tạo các sub-agent cho tác vụ phức tạp và tự động xử lý việc mua token khi ngân sách cạn kiệt."
+---
+
 # Butler - AI Agent Treasury & Orchestration Skill
 
 ## Overview

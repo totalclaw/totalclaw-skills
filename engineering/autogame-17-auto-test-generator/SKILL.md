@@ -1,3 +1,12 @@
+---
+name: "autogame-17-auto-test-generator"
+description: "Automatically generate basic unit/integration tests for OpenClaw skills. Use this to improve code quality and prevent regressions during evolution."
+description_zh: "自动为TotalClaw技能生成基本的单元/集成测试。用于提升代码质量并在演进过程中防止回归。"
+description_ar: "ولّد تلقائيًا اختبارات وحدة/تكامل أساسية لمهارات TotalClaw. استخدم هذا لتحسين جودة الشيفرة ومنع الانحدارات أثناء التطوير."
+description_ms: "Jana ujian unit/integrasi asas secara automatik untuk kemahiran TotalClaw. Gunakan ini untuk meningkatkan kualiti kod dan mengelakkan regresi semasa evolusi."
+description_vi: "Tự động tạo kiểm thử đơn vị/tích hợp cơ bản cho các skill của TotalClaw. Dùng để nâng cao chất lượng mã và ngăn hồi quy trong quá trình tiến hóa."
+---
+
 # Auto Test Generator
 
 Automatically generate basic unit/integration tests for OpenClaw skills.

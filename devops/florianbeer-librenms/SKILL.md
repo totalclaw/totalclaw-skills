@@ -1,3 +1,12 @@
+---
+name: "florianbeer-librenms"
+description: "Monitor network infrastructure via LibreNMS REST API. Read-only monitoring skill for device status, health sensors, port statistics, and alerts."
+description_zh: "通过 LibreNMS REST API 监控网络基础设施。只读监控技能，用于设备状态、健康传感器、端口统计和告警。"
+description_ar: "راقب البنية التحتية للشبكة عبر واجهة LibreNMS REST API. مهارة مراقبة للقراءة فقط لحالة الأجهزة ومستشعرات السلامة وإحصاءات المنافذ والتنبيهات."
+description_ms: "Pantau infrastruktur rangkaian melalui API REST LibreNMS. Kemahiran pemantauan baca sahaja untuk status peranti, sensor kesihatan, statistik port dan amaran."
+description_vi: "Giám sát hạ tầng mạng qua API REST của LibreNMS. Kỹ năng giám sát chỉ đọc cho trạng thái thiết bị, cảm biến sức khỏe, thống kê cổng và cảnh báo."
+---
+
 # LibreNMS Skill
 
 Monitor network infrastructure via LibreNMS REST API. Read-only monitoring skill for device status, health sensors, port statistics, and alerts.

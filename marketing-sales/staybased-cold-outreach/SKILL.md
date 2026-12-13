@@ -1,3 +1,12 @@
+---
+name: "staybased-cold-outreach"
+description: "Generate high-converting cold outreach (email, SMS, LinkedIn DM) using battle-tested frameworks from Hormozi's $100M Leads, Cleverly, Hypergen, and SalesHandy analysis of 100K+ campaigns."
+description_zh: "使用 Hormozi 的《$100M Leads》、Cleverly、Hypergen 以及 SalesHandy 对 10 万+ 活动的分析中久经考验的框架，生成高转化率的冷启动外联（电子邮件、短信、LinkedIn 私信）。"
+description_ar: "أنشئ تواصلًا باردًا عالي التحويل (بريد إلكتروني ورسائل SMS ورسائل LinkedIn المباشرة) باستخدام أطر مجرّبة من Hormozi's $100M Leads وCleverly وHypergen وتحليل SalesHandy لأكثر من 100 ألف حملة."
+description_ms: "Jana jangkauan sejuk yang tinggi penukaran (e-mel, SMS, DM LinkedIn) menggunakan rangka kerja yang terbukti daripada analisis Hormozi $100M Leads, Cleverly, Hypergen, dan SalesHandy terhadap lebih 100K kempen."
+description_vi: "Tạo tiếp cận lạnh chuyển đổi cao (email, SMS, tin nhắn LinkedIn) bằng các khung đã được kiểm chứng từ Hormozi's $100M Leads, Cleverly, Hypergen và phân tích SalesHandy về hơn 100K chiến dịch."
+---
+
 # Cold Outreach — Intent-Based Conversion Framework
 
 Generate high-converting cold outreach (email, SMS, LinkedIn DM) using battle-tested frameworks from Hormozi's $100M Leads, Cleverly, Hypergen, and SalesHandy analysis of 100K+ campaigns.

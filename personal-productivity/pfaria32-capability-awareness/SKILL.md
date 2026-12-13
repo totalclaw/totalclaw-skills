@@ -1,3 +1,12 @@
+---
+name: "pfaria32-capability-awareness"
+description: "Makes OpenClaw agents aware of custom skills and capabilities. Skills-first approach with on-demand documentation loading. Zero overhead when not in use. Foundation for skill marketplace discovery."
+description_zh: "让 TotalClaw 智能体感知自定义技能与能力。采用技能优先的方式，按需加载文档。未使用时零开销。为技能市场发现奠定基础。"
+description_ar: "يجعل وكلاء TotalClaw على دراية بالمهارات والقدرات المخصصة. نهج المهارات أولاً مع تحميل الوثائق عند الطلب. بلا أي عبء إضافي عند عدم الاستخدام. أساس لاكتشاف سوق المهارات."
+description_ms: "Menjadikan ejen TotalClaw sedar tentang kemahiran dan keupayaan tersuai. Pendekatan kemahiran-dahulu dengan pemuatan dokumentasi atas permintaan. Sifar overhed apabila tidak digunakan. Asas untuk penemuan pasaran kemahiran."
+description_vi: "Giúp tác nhân TotalClaw nhận biết các kỹ năng và năng lực tùy chỉnh. Cách tiếp cận ưu tiên kỹ năng với tải tài liệu theo yêu cầu. Không tốn chi phí khi không dùng. Nền tảng cho khám phá chợ kỹ năng."
+---
+
 # Capability Awareness System
 
 Makes OpenClaw agents aware of custom skills and capabilities. Skills-first approach with on-demand documentation loading. Zero overhead when not in use. Foundation for skill marketplace discovery.

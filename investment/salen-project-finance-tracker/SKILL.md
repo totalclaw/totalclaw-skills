@@ -1,3 +1,12 @@
+---
+name: "salen-project-finance-tracker"
+description: "Complete personal finance management. Track expenses, recurring subscriptions, savings goals, multi-currency support, and smart insights."
+description_zh: "完整的个人财务管理。跟踪支出、定期订阅、储蓄目标，支持多币种和智能洞察。"
+description_ar: "إدارة كاملة للتمويل الشخصي. تتبع المصروفات والاشتراكات المتكررة وأهداف الادخار مع دعم متعدد العملات ورؤى ذكية."
+description_ms: "Pengurusan kewangan peribadi lengkap. Jejak perbelanjaan, langganan berulang, matlamat simpanan, sokongan berbilang mata wang, dan pandangan pintar."
+description_vi: "Quản lý tài chính cá nhân toàn diện. Theo dõi chi phí, đăng ký định kỳ, mục tiêu tiết kiệm, hỗ trợ đa tiền tệ và thông tin chi tiết thông minh."
+---
+
 # Finance Tracker v2.0
 
 Complete personal finance management. Track expenses, recurring subscriptions, savings goals, multi-currency support, and smart insights.

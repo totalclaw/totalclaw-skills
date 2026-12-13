@@ -1,3 +1,12 @@
+---
+name: "cimes19-facture-make"
+description: "Ce skill permet de générer et d'envoyer des factures professionnelles vers Make.com après une étape de confirmation humaine."
+description_zh: "此技能可在人工确认步骤后生成专业发票并发送至 Make.com。"
+description_ar: "تتيح هذه المهارة إنشاء فواتير احترافية وإرسالها إلى Make.com بعد خطوة تأكيد بشري."
+description_ms: "Kemahiran ini membolehkan penjanaan dan penghantaran invois profesional ke Make.com selepas langkah pengesahan manusia."
+description_vi: "Kỹ năng này cho phép tạo và gửi hóa đơn chuyên nghiệp đến Make.com sau bước xác nhận của con người."
+---
+
 # Skill: Facture Make
 
 Ce skill permet de générer et d'envoyer des factures professionnelles vers Make.com après une étape de confirmation humaine.

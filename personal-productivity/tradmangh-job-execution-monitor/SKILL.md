@@ -1,3 +1,12 @@
+---
+name: "tradmangh-job-execution-monitor"
+description: "Monitor scheduled jobs (cron) and alert when they fail or miss their schedule."
+description_zh: "监控定时任务（cron），并在任务失败或错过计划时发出警报。"
+description_ar: "راقب المهام المجدولة (cron) ونبّه عند فشلها أو تفويتها لموعدها."
+description_ms: "Pantau tugasan berjadual (cron) dan beri amaran apabila ia gagal atau terlepas jadual."
+description_vi: "Giám sát các công việc theo lịch (cron) và cảnh báo khi chúng thất bại hoặc bỏ lỡ lịch."
+---
+
 # Job Execution Monitor
 
 Monitor scheduled jobs (cron) and alert when they fail or miss their schedule.

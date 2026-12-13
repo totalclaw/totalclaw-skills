@@ -1,3 +1,12 @@
+---
+name: "shopify-seo-optimizer"
+description: "专为 Shopify 店铺设计的 SEO 优化工具。优化产品标题、描述、元标签、图片 Alt、URL 结构，提升店铺在 Google 的搜索排名和自然流量。"
+description_en: "An SEO optimization tool designed specifically for Shopify stores. Optimize product titles, descriptions, meta tags, image Alt text, and URL structure to improve the store's Google search ranking and organic traffic."
+description_ar: "أداة تحسين SEO مصممة خصيصًا لمتاجر Shopify. حسّن عناوين المنتجات وأوصافها والوسوم الوصفية ونصوص Alt للصور وهيكل URL لرفع ترتيب المتجر في بحث Google وحركة الزيارات المجانية."
+description_ms: "Alat pengoptimuman SEO yang direka khas untuk kedai Shopify. Optimumkan tajuk produk, penerangan, meta tag, Alt imej, struktur URL, tingkatkan kedudukan carian kedai di Google dan trafik organik."
+description_vi: "Công cụ tối ưu SEO dành riêng cho cửa hàng Shopify. Tối ưu tiêu đề sản phẩm, mô tả, thẻ meta, Alt hình ảnh, cấu trúc URL, nâng cao thứ hạng tìm kiếm trên Google và lưu lượng truy cập tự nhiên cho cửa hàng."
+---
+
 # Shopify SEO Optimizer - Shopify SEO 优化
 
 ## Description

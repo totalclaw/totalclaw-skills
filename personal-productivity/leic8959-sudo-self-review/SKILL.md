@@ -1,3 +1,12 @@
+---
+name: "leic8959-sudo-self-review"
+description: "Automatically review agent output quality before sending to user."
+description_zh: "在发送给用户之前自动审查代理输出质量。"
+description_ar: "مراجعة جودة مخرجات الوكيل تلقائيًا قبل إرسالها إلى المستخدم."
+description_ms: "Semak kualiti output ejen secara automatik sebelum dihantar kepada pengguna."
+description_vi: "Tự động đánh giá chất lượng đầu ra của tác nhân trước khi gửi cho người dùng."
+---
+
 # Self-Review Skill
 
 Automatically review agent output quality before sending to user.

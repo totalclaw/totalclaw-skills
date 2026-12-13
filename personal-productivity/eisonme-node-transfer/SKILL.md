@@ -1,3 +1,12 @@
+---
+name: "eisonme-node-transfer"
+description: "High-speed, memory-efficient file transfer between OpenClaw nodes using native Node.js streams."
+description_zh: "使用原生 Node.js 流在 TotalClaw 节点之间进行高速、内存高效的文件传输。"
+description_ar: "نقل ملفات عالي السرعة وفعّال في الذاكرة بين عقد TotalClaw باستخدام تدفقات Node.js الأصلية."
+description_ms: "Pemindahan fail antara nod TotalClaw yang berkelajuan tinggi dan cekap memori menggunakan strim Node.js asli."
+description_vi: "Truyền tệp tốc độ cao, tiết kiệm bộ nhớ giữa các nút TotalClaw bằng luồng Node.js gốc."
+---
+
 # node-transfer
 
 High-speed, memory-efficient file transfer between OpenClaw nodes using native Node.js streams.

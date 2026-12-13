@@ -1,3 +1,12 @@
+---
+name: "holl4ndtv-tiktok-video-analyzer"
+description: "Analyze any video by dropping a URL. Works with TikTok, YouTube, Instagram, Twitter/X, and 1000+ other sites. Transcribes the audio locally and answers any question about the content."
+description_zh: "只需提供 URL 即可分析任何视频。支持 TikTok、YouTube、Instagram、Twitter/X 及 1000 多个其他网站。在本地转录音频并回答关于内容的任何问题。"
+description_ar: "حلّل أي فيديو بإسقاط رابط. يعمل مع TikTok وYouTube وInstagram وTwitter/X وأكثر من 1000 موقع آخر. يفرّغ الصوت محليًا ويجيب عن أي سؤال حول المحتوى."
+description_ms: "Analisis mana-mana video dengan memasukkan URL. Berfungsi dengan TikTok, YouTube, Instagram, Twitter/X dan lebih 1000 laman lain. Menyalin transkrip audio secara setempat dan menjawab sebarang soalan tentang kandungannya."
+description_vi: "Phân tích bất kỳ video nào bằng cách dán URL. Hoạt động với TikTok, YouTube, Instagram, Twitter/X và hơn 1000 trang khác. Phiên âm âm thanh cục bộ và trả lời mọi câu hỏi về nội dung."
+---
+
 # Video Analyzer Skill
 
 Analyze any video by dropping a URL. Works with TikTok, YouTube, Instagram, Twitter/X, and 1000+ other sites. Transcribes the audio locally and answers any question about the content.

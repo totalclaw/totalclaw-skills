@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-yaml-to-json"
+description: "Convert YAML to JSON format"
+description_zh: "将 YAML 转换为 JSON 格式"
+description_ar: "تحويل YAML إلى صيغة JSON"
+description_ms: "Tukar YAML kepada format JSON"
+description_vi: "Chuyển YAML sang định dạng JSON"
+---
+
 # yaml-to-json
 
 Convert YAML to JSON format

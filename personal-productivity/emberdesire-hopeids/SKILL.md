@@ -1,3 +1,12 @@
+---
+name: "emberdesire-hopeids"
+description: "Inference-based intrusion detection for AI agents with quarantine and human-in-the-loop."
+description_zh: "基于推理的 AI 智能体入侵检测，支持隔离和人工介入。"
+description_ar: "كشف تسلل قائم على الاستدلال لوكلاء الذكاء الاصطناعي مع الحجر الصحي وإشراك البشر في الحلقة."
+description_ms: "Pengesanan pencerobohan berasaskan inferens untuk ejen AI dengan kuarantin dan manusia-dalam-gelung."
+description_vi: "Phát hiện xâm nhập dựa trên suy luận cho các tác nhân AI với cách ly và con người trong vòng lặp."
+---
+
 # hopeIDS Security Skill
 
 Inference-based intrusion detection for AI agents with quarantine and human-in-the-loop.

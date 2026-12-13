@@ -1,3 +1,12 @@
+---
+name: "hmyaoyuan-weibo-manager"
+description: "Control Weibo via Puppeteer (Unofficial API). Supports requesting posts, admin approval flow, and executing posts with text/images."
+description_zh: "通过 Puppeteer（非官方 API）控制微博。支持请求帖子、管理员审批流程，以及执行带文本/图片的帖子。"
+description_ar: "التحكم في Weibo عبر Puppeteer (واجهة برمجة تطبيقات غير رسمية). يدعم طلب المنشورات، وسير عمل موافقة المشرف، وتنفيذ المنشورات بالنصوص/الصور."
+description_ms: "Kawal Weibo melalui Puppeteer (API Tidak Rasmi). Menyokong permintaan siaran, aliran kelulusan admin dan pelaksanaan siaran dengan teks/imej."
+description_vi: "Điều khiển Weibo qua Puppeteer (API không chính thức). Hỗ trợ yêu cầu bài đăng, quy trình phê duyệt của quản trị viên và thực thi bài đăng với văn bản/hình ảnh."
+---
+
 # weibo-manager
 
 Control Weibo via Puppeteer (Unofficial API).

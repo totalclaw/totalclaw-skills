@@ -1,3 +1,12 @@
+---
+name: "ascottbell-maasv-memory"
+description: "Structured long-term memory for OpenClaw agents, powered by maasv."
+description_zh: "为 TotalClaw 智能体提供结构化长期记忆，由 maasv 驱动。"
+description_ar: "ذاكرة طويلة المدى منظمة لوكلاء TotalClaw، مدعومة بـ maasv."
+description_ms: "Memori jangka panjang berstruktur untuk ejen TotalClaw, dikuasakan oleh maasv."
+description_vi: "Bộ nhớ dài hạn có cấu trúc cho các tác nhân TotalClaw, được cung cấp bởi maasv."
+---
+
 # maasv Memory
 
 Structured long-term memory for OpenClaw agents, powered by [maasv](https://github.com/ascottbell/maasv).

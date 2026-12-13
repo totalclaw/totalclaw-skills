@@ -1,3 +1,12 @@
+---
+name: "yoder-bawt-auto-research"
+description: "An autonomous research agent for OpenClaw that searches, synthesizes, and stores findings with full source tracking."
+description_zh: "一个面向 TotalClaw 的自主研究代理，可搜索、综合并存储研究结果，并完整跟踪来源。"
+description_ar: "وكيل بحث مستقل لـ TotalClaw يبحث ويولّف ويخزّن النتائج مع تتبّع كامل للمصادر."
+description_ms: "Ejen penyelidikan autonomi untuk TotalClaw yang mencari, mensintesis dan menyimpan penemuan dengan penjejakan sumber penuh."
+description_vi: "Một tác nhân nghiên cứu tự động cho TotalClaw, tìm kiếm, tổng hợp và lưu trữ các phát hiện kèm theo dõi nguồn đầy đủ."
+---
+
 # Auto-Research Skill
 
 An autonomous research agent for OpenClaw that searches, synthesizes, and stores findings with full source tracking.

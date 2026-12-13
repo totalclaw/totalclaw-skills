@@ -1,3 +1,12 @@
+---
+name: "r00tid-token-alert"
+description: "🚨 Monitor session tokens and get alerts at 75%/90%/95%"
+description_zh: "🚨 监控会话 token，并在 75%/90%/95% 时发出提醒"
+description_ar: "🚨 راقب رموز الجلسة واحصل على تنبيهات عند 75%/90%/95%"
+description_ms: "🚨 Pantau token sesi dan dapatkan amaran pada 75%/90%/95%"
+description_vi: "🚨 Giám sát token phiên và nhận cảnh báo ở 75%/90%/95%"
+---
+
 # Token Alert Skill
 
 🚨 **Monitor session tokens and get alerts at 75%/90%/95%**

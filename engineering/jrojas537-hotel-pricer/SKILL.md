@@ -1,3 +1,12 @@
+---
+name: "jrojas537-hotel-pricer"
+description: "A Go-based CLI for searching hotel availability and pricing using the Amadeus API."
+description_zh: "一个基于 Go 的命令行工具，使用 Amadeus API 搜索酒店空房情况和价格。"
+description_ar: "أداة سطر أوامر مبنية على Go للبحث عن توفر الفنادق وأسعارها باستخدام Amadeus API."
+description_ms: "CLI berasaskan Go untuk mencari ketersediaan dan harga hotel menggunakan API Amadeus."
+description_vi: "Một CLI dựa trên Go để tìm kiếm tình trạng phòng và giá khách sạn bằng Amadeus API."
+---
+
 # hotel-pricer Skill
 
 A Go-based CLI for searching hotel availability and pricing using the Amadeus API.

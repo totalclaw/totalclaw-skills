@@ -1,3 +1,12 @@
+---
+name: "bowen31337-ai-media"
+description: "Full-stack AI media generation powered by GPU server (RTX 3090/3080/2070S)."
+description_zh: "由 GPU 服务器（RTX 3090/3080/2070S）驱动的全栈 AI 媒体生成。"
+description_ar: "توليد وسائط بالذكاء الاصطناعي بكامل الحزمة مدعوم بخادم GPU (RTX 3090/3080/2070S)."
+description_ms: "Penjanaan media AI penuh yang dikuasakan oleh pelayan GPU (RTX 3090/3080/2070S)."
+description_vi: "Tạo phương tiện AI toàn diện vận hành bằng máy chủ GPU (RTX 3090/3080/2070S)."
+---
+
 # ai-media - AI Media Generation
 
 Full-stack AI media generation powered by GPU server (RTX 3090/3080/2070S).

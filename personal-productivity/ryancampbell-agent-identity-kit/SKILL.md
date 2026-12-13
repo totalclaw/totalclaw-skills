@@ -1,3 +1,12 @@
+---
+name: "ryancampbell-agent-identity-kit"
+description: "A portable identity system for AI agents. Create, validate, and publish agent.json identity cards."
+description_zh: "面向 AI 代理的便携式身份系统。创建、验证并发布 agent.json 身份卡。"
+description_ar: "نظام هوية محمول لوكلاء الذكاء الاصطناعي. أنشئ بطاقات هوية agent.json وتحقق منها وانشرها."
+description_ms: "Sistem identiti mudah alih untuk ejen AI. Cipta, sahkan dan terbitkan kad identiti agent.json."
+description_vi: "Hệ thống danh tính di động cho các tác nhân AI. Tạo, xác thực và xuất bản thẻ danh tính agent.json."
+---
+
 # Agent Identity Kit — OpenClaw Skill
 
 A portable identity system for AI agents. Create, validate, and publish `agent.json` identity cards.

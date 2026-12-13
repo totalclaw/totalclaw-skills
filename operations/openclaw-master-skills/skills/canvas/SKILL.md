@@ -1,3 +1,12 @@
+---
+name: "canvas"
+description: "Display HTML content on connected OpenClaw nodes (Mac app, iOS, Android)."
+description_zh: "在已连接的 TotalClaw 节点（Mac 应用、iOS、Android）上显示 HTML 内容。"
+description_ar: "اعرض محتوى HTML على عقد TotalClaw المتصلة (تطبيق Mac وiOS وAndroid)."
+description_ms: "Paparkan kandungan HTML pada nod TotalClaw yang disambungkan (aplikasi Mac, iOS, Android)."
+description_vi: "Hiển thị nội dung HTML trên các node TotalClaw đã kết nối (ứng dụng Mac, iOS, Android)."
+---
+
 # Canvas Skill
 
 Display HTML content on connected OpenClaw nodes (Mac app, iOS, Android).

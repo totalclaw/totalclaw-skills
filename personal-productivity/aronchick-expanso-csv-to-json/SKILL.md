@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-csv-to-json"
+description: "Convert CSV data to JSON array of objects"
+description_zh: "将 CSV 数据转换为 JSON 对象数组"
+description_ar: "تحويل بيانات CSV إلى مصفوفة JSON من الكائنات"
+description_ms: "Tukar data CSV kepada tatasusunan objek JSON"
+description_vi: "Chuyển đổi dữ liệu CSV thành mảng JSON các đối tượng"
+---
+
 # csv-to-json
 
 "Convert CSV data to JSON array of objects"

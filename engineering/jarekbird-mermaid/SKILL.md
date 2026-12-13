@@ -1,3 +1,12 @@
+---
+name: "jarekbird-mermaid"
+description: "Generate diagrams from text using Mermaid."
+description_zh: "使用 Mermaid 从文本生成图表。"
+description_ar: "إنشاء المخططات من النص باستخدام Mermaid."
+description_ms: "Jana gambar rajah daripada teks menggunakan Mermaid."
+description_vi: "Tạo sơ đồ từ văn bản bằng Mermaid."
+---
+
 # Mermaid Diagrams Skill
 
 Generate diagrams from text using [Mermaid](https://mermaid.js.org/).

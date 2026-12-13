@@ -1,3 +1,12 @@
+---
+name: "staybased-reef-n8n-automation"
+description: "Build, customize, and deliver n8n workflows using our 2,061-template library."
+description_zh: "使用我们的2,061个模板库构建、自定义并交付n8n工作流。"
+description_ar: "ابنِ سير عمل n8n وخصّصه وسلّمه باستخدام مكتبتنا التي تضم 2,061 قالبًا."
+description_ms: "Bina, sesuaikan dan sampaikan aliran kerja n8n menggunakan pustaka 2,061 templat kami."
+description_vi: "Xây dựng, tùy chỉnh và triển khai các quy trình n8n bằng thư viện 2.061 mẫu của chúng tôi."
+---
+
 # n8n Automation — Build & Deliver Workflows Fast
 
 Build, customize, and deliver n8n workflows using our 2,061-template library.

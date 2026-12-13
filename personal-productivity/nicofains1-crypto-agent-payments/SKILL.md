@@ -1,3 +1,12 @@
+---
+name: "nicofains1-crypto-agent-payments"
+description: "Create wallets, transfer tokens, and enable payments between agents. Perfect for bug bounty programs, rewards systems, and agent-to-agent transactions."
+description_zh: "创建钱包、转移代币，并在智能体之间启用支付。非常适合漏洞赏金计划、奖励系统和智能体间交易。"
+description_ar: "أنشئ محافظ، وحوّل الرموز، وفعّل المدفوعات بين الوكلاء. مثالي لبرامج مكافآت الأخطاء وأنظمة المكافآت والمعاملات بين الوكلاء."
+description_ms: "Cipta dompet, pindahkan token, dan aktifkan pembayaran antara ejen. Sesuai untuk program bug bounty, sistem ganjaran, dan transaksi ejen-ke-ejen."
+description_vi: "Tạo ví, chuyển token và bật thanh toán giữa các agent. Hoàn hảo cho chương trình bug bounty, hệ thống thưởng và giao dịch agent với agent."
+---
+
 # Crypto Wallets & Payments for AI Agents
 
 Create wallets, transfer tokens, and enable payments between agents. Perfect for bug bounty programs, rewards systems, and agent-to-agent transactions.

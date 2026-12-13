@@ -1,3 +1,12 @@
+---
+name: "nathan-deepmm-mercury-payments"
+description: "Pay invoices via Mercury bank API, notify Zeni (bookkeeper) and the vendor, and always attach the invoice PDF."
+description_zh: "通过 Mercury 银行 API 支付发票，通知 Zeni（记账员）和供应商，并始终附上发票 PDF。"
+description_ar: "دفع الفواتير عبر واجهة Mercury المصرفية، وإخطار Zeni (المحاسب) والمورّد، وإرفاق ملف PDF للفاتورة دائمًا."
+description_ms: "Bayar invois melalui API bank Mercury, maklumkan Zeni (akauntan) dan vendor, dan sentiasa lampirkan PDF invois."
+description_vi: "Thanh toán hóa đơn qua API ngân hàng Mercury, thông báo cho Zeni (kế toán) và nhà cung cấp, và luôn đính kèm PDF hóa đơn."
+---
+
 # Mercury Payments Skill
 
 ## Overview

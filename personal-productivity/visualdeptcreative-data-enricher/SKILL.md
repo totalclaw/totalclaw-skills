@@ -1,3 +1,12 @@
+---
+name: "visualdeptcreative-data-enricher"
+description: "Enrich leads with email addresses and format data for Notion."
+description_zh: "为潜在客户补充电子邮件地址，并将数据格式化为 Notion 格式。"
+description_ar: "أثرِ العملاء المحتملين بعناوين البريد الإلكتروني ونسّق البيانات لـ Notion."
+description_ms: "Perkayakan petunjuk dengan alamat e-mel dan formatkan data untuk Notion."
+description_vi: "Làm phong phú khách hàng tiềm năng bằng địa chỉ email và định dạng dữ liệu cho Notion."
+---
+
 # SKILL.md - Data Enricher
 
 ## Purpose

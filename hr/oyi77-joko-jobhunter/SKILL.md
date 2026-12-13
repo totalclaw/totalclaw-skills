@@ -1,3 +1,12 @@
+---
+name: "oyi77-joko-jobhunter"
+description: "The aggressive job hunting skill that goes beyond \"Easy Apply\"."
+description_zh: "超越“轻松申请”的激进求职技能。"
+description_ar: "مهارة البحث عن عمل القوية التي تتجاوز \"التقديم السهل\"."
+description_ms: "Kemahiran pencarian kerja agresif yang melangkaui \"Easy Apply\"."
+description_vi: "Kỹ năng săn việc quyết liệt vượt xa \"Easy Apply\"."
+---
+
 # JobHunter Master
 
 **The aggressive job hunting skill that goes beyond "Easy Apply".**

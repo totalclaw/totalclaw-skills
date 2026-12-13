@@ -1,3 +1,12 @@
+---
+name: "makkzone-people-strategy"
+description: "A people relationship management agent skill that provides persistent graph-based storage using SQLite database. This skill enables AI agents to create, manage, and query a network of people and their relationships, making it ideal for building personal CRMs, organizational charts, mentorship networks, and collaboration mapping."
+description_zh: "一个人际关系管理智能体技能，使用 SQLite 数据库提供持久化的图结构存储。该技能使 AI 智能体能够创建、管理和查询人员及其关系网络，非常适合构建个人 CRM、组织架构图、导师网络和协作关系图。"
+description_ar: "مهارة وكيل لإدارة علاقات الأشخاص توفر تخزينًا دائمًا قائمًا على الرسوم البيانية باستخدام قاعدة بيانات SQLite. تتيح هذه المهارة لوكلاء الذكاء الاصطناعي إنشاء شبكة من الأشخاص وعلاقاتهم وإدارتها والاستعلام عنها، ما يجعلها مثالية لبناء أنظمة CRM شخصية ومخططات تنظيمية وشبكات إرشاد وخرائط تعاون."
+description_ms: "Kemahiran ejen pengurusan hubungan manusia yang menyediakan storan berasaskan graf berterusan menggunakan pangkalan data SQLite. Kemahiran ini membolehkan ejen AI mencipta, mengurus dan menanyakan rangkaian manusia dan hubungan mereka, menjadikannya sesuai untuk membina CRM peribadi, carta organisasi, rangkaian bimbingan dan pemetaan kerjasama."
+description_vi: "Một kỹ năng tác nhân quản lý quan hệ con người cung cấp lưu trữ dựa trên đồ thị bền vững bằng cơ sở dữ liệu SQLite. Kỹ năng này cho phép các tác nhân AI tạo, quản lý và truy vấn mạng lưới người và mối quan hệ của họ, lý tưởng để xây dựng CRM cá nhân, sơ đồ tổ chức, mạng lưới cố vấn và bản đồ cộng tác."
+---
+
 # People-Strategy Agent Skill
 
 ## Overview

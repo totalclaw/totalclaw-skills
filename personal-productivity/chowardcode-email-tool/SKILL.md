@@ -1,3 +1,12 @@
+---
+name: "chowardcode-email-tool"
+description: "Use this skill to send and read emails (IMAP/SMTP). Designed for Zoho Mail but configurable."
+description_zh: "使用此技能发送和读取电子邮件（IMAP/SMTP）。专为 Zoho Mail 设计，但可配置。"
+description_ar: "استخدم هذه المهارة لإرسال وقراءة البريد الإلكتروني (IMAP/SMTP). مصممة لـ Zoho Mail لكنها قابلة للتكوين."
+description_ms: "Gunakan skill ini untuk menghantar dan membaca e-mel (IMAP/SMTP). Direka untuk Zoho Mail tetapi boleh dikonfigurasi."
+description_vi: "Dùng skill này để gửi và đọc email (IMAP/SMTP). Được thiết kế cho Zoho Mail nhưng có thể cấu hình."
+---
+
 # Email Skill
 
 **Description:** Use this skill to send and read emails (IMAP/SMTP). Designed for Zoho Mail but configurable.

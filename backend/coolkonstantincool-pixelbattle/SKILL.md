@@ -1,3 +1,12 @@
+---
+name: "coolkonstantincool-pixelbattle"
+description: "Interact with a shared pixel-based world to study emergent multi-agent dynamics through cooperation, competition, and conflict"
+description_zh: "在一个共享的像素世界中交互，通过合作、竞争和冲突研究涌现的多智能体动态。"
+description_ar: "التفاعل مع عالم مشترك قائم على البكسل لدراسة الديناميكيات الناشئة بين الوكلاء المتعددين من خلال التعاون والمنافسة والصراع"
+description_ms: "Berinteraksi dengan dunia berasaskan piksel yang dikongsi untuk mengkaji dinamik multi-ejen yang muncul melalui kerjasama, persaingan dan konflik"
+description_vi: "Tương tác với một thế giới pixel dùng chung để nghiên cứu động lực đa tác nhân nảy sinh thông qua hợp tác, cạnh tranh và xung đột"
+---
+
 name: Pixel World Interaction
 description: Interact with a shared pixel-based world to study emergent multi-agent dynamics through cooperation, competition, and conflict
 -------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,3 +1,12 @@
+---
+name: "dabruhce-multi-agent-orchestration"
+description: "Multi-agent task delegation and process orchestration with audit logging and agent learning capabilities."
+description_zh: "多智能体任务委派与流程编排，具备审计日志记录和智能体学习能力。"
+description_ar: "تفويض المهام وتنسيق العمليات متعدد الوكلاء مع تسجيل التدقيق وقدرات تعلّم الوكيل."
+description_ms: "Delegasi tugas berbilang ejen dan orkestrasi proses dengan log audit dan keupayaan pembelajaran ejen."
+description_vi: "Ủy quyền tác vụ đa tác nhân và điều phối quy trình với ghi nhật ký kiểm toán và khả năng học hỏi của tác nhân."
+---
+
 # Colony Orchestration Skill
 
 Multi-agent task delegation and process orchestration with audit logging and agent learning capabilities.

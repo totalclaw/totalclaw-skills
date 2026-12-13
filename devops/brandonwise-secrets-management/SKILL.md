@@ -1,3 +1,12 @@
+---
+name: "brandonwise-secrets-management"
+description: "Secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, and native platform solutions."
+description_zh: "使用 Vault、AWS Secrets Manager 和原生平台解决方案为 CI/CD 流水线提供安全的机密管理。"
+description_ar: "إدارة آمنة للأسرار في خطوط CI/CD باستخدام Vault وAWS Secrets Manager والحلول الأصلية للمنصات."
+description_ms: "Pengurusan rahsia selamat untuk saluran CI/CD menggunakan Vault, AWS Secrets Manager dan penyelesaian platform asli."
+description_vi: "Quản lý bí mật an toàn cho các pipeline CI/CD bằng Vault, AWS Secrets Manager và các giải pháp nền tảng gốc."
+---
+
 # Secrets Management
 
 Secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, and native platform solutions.

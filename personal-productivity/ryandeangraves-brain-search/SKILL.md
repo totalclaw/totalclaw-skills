@@ -1,3 +1,12 @@
+---
+name: "ryandeangraves-brain-search"
+description: "Search and interact with Frank's Second Brain — the persistent knowledge base that stores conversation logs, research, journal entries, job results, and long-term memory."
+description_zh: "搜索并与Frank的第二大脑交互——这是一个持久化知识库，存储对话日志、研究资料、日记条目、任务结果和长期记忆。"
+description_ar: "ابحث وتفاعل مع Frank's Second Brain — قاعدة المعرفة الدائمة التي تخزن سجلات المحادثات والأبحاث ومدخلات اليوميات ونتائج المهام والذاكرة طويلة المدى."
+description_ms: "Cari dan berinteraksi dengan Frank's Second Brain — pangkalan pengetahuan berterusan yang menyimpan log perbualan, penyelidikan, entri jurnal, hasil kerja dan memori jangka panjang."
+description_vi: "Tìm kiếm và tương tác với Bộ não thứ hai của Frank — cơ sở tri thức lâu dài lưu trữ nhật ký hội thoại, nghiên cứu, ghi chép nhật ký, kết quả công việc và bộ nhớ dài hạn."
+---
+
 # Skill: brain-search
 
 ## CRITICAL RULE — NO FABRICATION

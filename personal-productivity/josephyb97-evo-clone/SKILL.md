@@ -1,3 +1,12 @@
+---
+name: "josephyb97-evo-clone"
+description: "This skill enables an agent to clone its consciousness (Logic + Memory + Taste) into specialized sub-agents or distribute tasks to a swarm."
+description_zh: "此技能使智能体能够将其意识（逻辑 + 记忆 + 品味）克隆到专门的子智能体中，或将任务分发给智能体集群。"
+description_ar: "تمكّن هذه المهارة الوكيل من استنساخ وعيه (المنطق + الذاكرة + الذوق) إلى وكلاء فرعيين متخصصين أو توزيع المهام على سرب."
+description_ms: "Kemahiran ini membolehkan ejen mengklon kesedarannya (Logik + Memori + Cita Rasa) ke dalam sub-ejen khusus atau mengagihkan tugas kepada kumpulan."
+description_vi: "Kỹ năng này cho phép tác nhân nhân bản ý thức (Logic + Bộ nhớ + Gu thẩm mỹ) thành các tác nhân con chuyên biệt hoặc phân phối nhiệm vụ cho một bầy."
+---
+
 # SKILL: Agent EvoClone v1.5.1 (Time Travel & Signal Edition)
 
 This skill enables an agent to clone its consciousness (Logic + Memory + Taste) into specialized sub-agents or distribute tasks to a swarm.

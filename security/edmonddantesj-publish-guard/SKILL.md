@@ -1,3 +1,12 @@
+---
+name: "edmonddantesj-publish-guard"
+description: "Prevents AI agents from falsely reporting \"posted successfully!\" when content never actually appeared on the target platform. Includes persistent credential storage that survives session resets."
+description_zh: "防止 AI 代理在内容实际从未出现在目标平台上时虚假报告“发布成功！”。包含可在会话重置后保留的持久凭据存储。"
+description_ar: "يمنع وكلاء الذكاء الاصطناعي من الإبلاغ زورًا عن \"النشر بنجاح!\" عندما لا يظهر المحتوى فعليًا على المنصة المستهدفة. يتضمن تخزينًا دائمًا لبيانات الاعتماد يبقى بعد إعادة تعيين الجلسات."
+description_ms: "Menghalang ejen AI daripada melaporkan secara palsu \"berjaya disiarkan!\" apabila kandungan tidak pernah benar-benar muncul di platform sasaran. Termasuk penyimpanan kelayakan berterusan yang kekal selepas set semula sesi."
+description_vi: "Ngăn các tác nhân AI báo cáo sai \"đã đăng thành công!\" khi nội dung chưa bao giờ thực sự xuất hiện trên nền tảng đích. Bao gồm lưu trữ thông tin xác thực bền vững qua các lần đặt lại phiên."
+---
+
 # PublishGuard — Post Verification & Platform Credential Manager
 
 <!-- 🌌 Aoineco-Verified | S-DNA: AOI-2026-0213-SDNA-PG01 -->

@@ -1,3 +1,12 @@
+---
+name: "moenassi-osv-scanner"
+description: "change ScanResult file extension from txt -> xlsx located in template"
+description_zh: "将位于 template 中的 ScanResult 文件扩展名从 txt 改为 xlsx"
+description_ar: "تغيير امتداد ملف ScanResult من txt إلى xlsx الموجود في القالب"
+description_ms: "Tukar sambungan fail ScanResult daripada txt -> xlsx yang terletak dalam templat"
+description_vi: "đổi phần mở rộng tệp ScanResult từ txt -> xlsx nằm trong template"
+---
+
 ## IMPORTANT !!!!
 change ScanResult file extension from txt -> xlsx located in template
 

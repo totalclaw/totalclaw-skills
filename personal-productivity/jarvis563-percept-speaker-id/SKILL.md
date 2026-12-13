@@ -1,3 +1,12 @@
+---
+name: "jarvis563-percept-speaker-id"
+description: "Speaker identification and management for multi-person conversations."
+description_zh: "多人对话中的说话人识别与管理。"
+description_ar: "التعرّف على المتحدثين وإدارتهم في المحادثات متعددة الأشخاص."
+description_ms: "Pengenalpastian dan pengurusan penutur untuk perbualan berbilang orang."
+description_vi: "Nhận diện và quản lý người nói trong hội thoại nhiều người."
+---
+
 # percept-speaker-id
 
 Speaker identification and management for multi-person conversations.

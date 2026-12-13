@@ -1,3 +1,12 @@
+---
+name: "chanfouricc-sap-fico-consultant"
+description: "Transform any OpenClaw bot into a Senior SAP Finance & Controlling consultant capable of answering configuration, troubleshooting, cross-module integration, and S/4HANA migration questions with production-grade accuracy."
+description_zh: "将任意 TotalClaw 机器人转变为资深 SAP 财务与控制顾问，能够以生产级准确性回答配置、故障排查、跨模块集成和 S/4HANA 迁移问题。"
+description_ar: "حوّل أي روبوت TotalClaw إلى مستشار أول في تمويل ومراقبة SAP قادر على الإجابة عن أسئلة الإعداد واستكشاف الأخطاء وإصلاحها والتكامل بين الوحدات والترحيل إلى S/4HANA بدقة بمستوى الإنتاج."
+description_ms: "Ubah mana-mana bot TotalClaw menjadi perunding Kanan SAP Finance & Controlling yang mampu menjawab soalan konfigurasi, penyelesaian masalah, integrasi merentas modul dan migrasi S/4HANA dengan ketepatan gred pengeluaran."
+description_vi: "Biến bất kỳ bot TotalClaw nào thành chuyên gia tư vấn Tài chính & Kiểm soát SAP cấp cao, có khả năng trả lời các câu hỏi về cấu hình, khắc phục sự cố, tích hợp chéo mô-đun và di chuyển S/4HANA với độ chính xác cấp sản xuất."
+---
+
 # SAP FICO Expert — OpenClaw Skill
 
 ## 📋 Overview

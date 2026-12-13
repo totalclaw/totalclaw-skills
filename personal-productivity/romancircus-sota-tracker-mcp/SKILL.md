@@ -1,3 +1,12 @@
+---
+name: "romancircus-sota-tracker-mcp"
+description: "The definitive open-source database of State-of-the-Art AI models."
+description_zh: "权威的开源最先进 AI 模型数据库。"
+description_ar: "قاعدة البيانات المفتوحة المصدر المرجعية لأحدث نماذج الذكاء الاصطناعي."
+description_ms: "Pangkalan data sumber terbuka muktamad untuk model AI terkini."
+description_vi: "Cơ sở dữ liệu mã nguồn mở đầy đủ về các mô hình AI tiên tiến nhất."
+---
+
 # SOTA Tracker
 
 **The definitive open-source database of State-of-the-Art AI models.**

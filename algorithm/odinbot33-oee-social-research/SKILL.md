@@ -1,3 +1,12 @@
+---
+name: "odinbot33-oee-social-research"
+description: "by Odin's Eye Enterprises — Ancient Wisdom. Modern Intelligence."
+description_zh: "由Odin's Eye Enterprises出品——古老智慧，现代智能。"
+description_ar: "من Odin's Eye Enterprises — حكمة قديمة. ذكاء حديث."
+description_ms: "oleh Odin's Eye Enterprises — Kebijaksanaan Purba. Kecerdasan Moden."
+description_vi: "bởi Odin's Eye Enterprises — Trí tuệ cổ xưa. Trí tuệ hiện đại."
+---
+
 # 🐾 Social Research (Ravens) — What Are People Saying?
 
 > by Odin's Eye Enterprises — Ancient Wisdom. Modern Intelligence.

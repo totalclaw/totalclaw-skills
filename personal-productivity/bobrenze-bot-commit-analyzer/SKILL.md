@@ -1,3 +1,12 @@
+---
+name: "bobrenze-bot-commit-analyzer"
+description: "Analyzes git commit patterns to monitor autonomous operation health. Uses commit frequency, category distribution, and temporal patterns as diagnostic indicators."
+description_zh: "分析 git 提交模式以监控自主运行健康状况。使用提交频率、类别分布和时间模式作为诊断指标。"
+description_ar: "يحلل أنماط التزامات git لمراقبة صحة التشغيل الذاتي. يستخدم تكرار الالتزامات وتوزيع الفئات والأنماط الزمنية كمؤشرات تشخيصية."
+description_ms: "Menganalisis corak commit git untuk memantau kesihatan operasi autonomi. Menggunakan kekerapan commit, taburan kategori dan corak temporal sebagai penunjuk diagnostik."
+description_vi: "Phân tích các mẫu commit git để theo dõi sức khỏe vận hành tự chủ. Dùng tần suất commit, phân bố danh mục và các mẫu thời gian làm chỉ số chẩn đoán."
+---
+
 # Commit Analyzer Skill
 
 Analyzes git commit patterns to monitor autonomous operation health. Uses commit frequency, category distribution, and temporal patterns as diagnostic indicators.

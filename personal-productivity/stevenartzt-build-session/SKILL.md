@@ -1,3 +1,12 @@
+---
+name: "stevenartzt-build-session"
+description: "A framework for productive autonomous agent sessions. Use this when you have dedicated time to build, explore, or create — not just respond."
+description_zh: "用于高效自主智能体会话的框架。当你拥有专门时间用于构建、探索或创造，而不仅仅是回应时使用。"
+description_ar: "إطار عمل لجلسات وكلاء مستقلة منتجة. استخدمه عندما تكون لديك وقت مخصص للبناء أو الاستكشاف أو الإبداع — لا للرد فقط."
+description_ms: "Rangka kerja untuk sesi ejen autonom yang produktif. Gunakan ini apabila anda mempunyai masa khusus untuk membina, meneroka atau mencipta — bukan sekadar membalas."
+description_vi: "Khung cho các phiên tác nhân tự chủ hiệu quả. Dùng khi bạn có thời gian chuyên biệt để xây dựng, khám phá hoặc sáng tạo — không chỉ để phản hồi."
+---
+
 # Build Session Skill
 
 A framework for productive autonomous agent sessions. Use this when you have dedicated time to build, explore, or create — not just respond.

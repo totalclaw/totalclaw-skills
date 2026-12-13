@@ -1,3 +1,12 @@
+---
+name: "pfaria32-token-economy"
+description: "Reduce OpenClaw costs by 60-80% through intelligent model routing and context management. Cheap-first escalation (GPT-4o → Sonnet → Opus), zero-token heartbeats, and budget guardrails. Save $60-105/month per deployment."
+description_zh: "通过智能模型路由和上下文管理，将 TotalClaw 成本降低 60-80%。优先使用廉价模型的升级策略（GPT-4o → Sonnet → Opus）、零 token 心跳以及预算护栏。每次部署每月可节省 $60-105。"
+description_ar: "قلّل تكاليف TotalClaw بنسبة 60-80% عبر التوجيه الذكي للنماذج وإدارة السياق. تصعيد من الأرخص أولاً (GPT-4o → Sonnet → Opus)، ونبضات بلا رموز، وضوابط للميزانية. وفّر 60-105 دولار شهرياً لكل نشر."
+description_ms: "Kurangkan kos TotalClaw sebanyak 60-80% melalui penghalaan model pintar dan pengurusan konteks. Eskalasi murah-dahulu (GPT-4o → Sonnet → Opus), denyutan jantung sifar token, dan pagar keselamatan bajet. Jimat $60-105/bulan setiap penggunaan."
+description_vi: "Giảm chi phí TotalClaw 60-80% thông qua định tuyến mô hình thông minh và quản lý ngữ cảnh. Tăng cấp ưu tiên rẻ trước (GPT-4o → Sonnet → Opus), nhịp tim không tốn token và rào chắn ngân sách. Tiết kiệm $60-105/tháng mỗi triển khai."
+---
+
 # Token Economy
 
 Reduce OpenClaw costs by 60-80% through intelligent model routing and context management. Cheap-first escalation (GPT-4o → Sonnet → Opus), zero-token heartbeats, and budget guardrails. Save $60-105/month per deployment.

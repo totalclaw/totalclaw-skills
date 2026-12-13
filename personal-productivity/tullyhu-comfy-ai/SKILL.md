@@ -1,3 +1,12 @@
+---
+name: "tullyhu-comfy-ai"
+description: "Integrates with local ComfyUI instance at http://192.168.31.7:8000 to generate images from text (txt2img) and edit images using uploaded references (img2img). Uses the workflow: ~/clawd/skills/comfy-ai/image_flux2_klein_image_edit_4b_distilled.json."
+description_zh: "与位于 http://192.168.31.7:8000 的本地 ComfyUI 实例集成，可根据文本生成图像（txt2img），并使用上传的参考图编辑图像（img2img）。使用的工作流为：~/clawd/skills/comfy-ai/image_flux2_klein_image_edit_4b_distilled.json。"
+description_ar: "يتكامل مع نسخة ComfyUI المحلية على http://192.168.31.7:8000 لتوليد الصور من النص (txt2img) وتحرير الصور باستخدام مراجع مرفوعة (img2img). يستخدم سير العمل: ~/clawd/skills/comfy-ai/image_flux2_klein_image_edit_4b_distilled.json."
+description_ms: "Berintegrasi dengan instans ComfyUI setempat di http://192.168.31.7:8000 untuk menjana imej daripada teks (txt2img) dan menyunting imej menggunakan rujukan yang dimuat naik (img2img). Menggunakan aliran kerja: ~/clawd/skills/comfy-ai/image_flux2_klein_image_edit_4b_distilled.json."
+description_vi: "Tích hợp với phiên bản ComfyUI cục bộ tại http://192.168.31.7:8000 để tạo hình ảnh từ văn bản (txt2img) và chỉnh sửa hình ảnh bằng ảnh tham chiếu được tải lên (img2img). Sử dụng quy trình: ~/clawd/skills/comfy-ai/image_flux2_klein_image_edit_4b_distilled.json."
+---
+
 # ComfyAI Skill for Clawdbot
 
 ## Description

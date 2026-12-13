@@ -1,3 +1,12 @@
+---
+name: "froemic-attio-cli"
+description: "Interact with your Attio CRM workspace via the attio-cli."
+description_zh: "通过 attio-cli 与你的 Attio CRM 工作区交互。"
+description_ar: "التفاعل مع مساحة عمل Attio CRM الخاصة بك عبر attio-cli."
+description_ms: "Berinteraksi dengan ruang kerja Attio CRM anda melalui attio-cli."
+description_vi: "Tương tác với không gian làm việc Attio CRM của bạn qua attio-cli."
+---
+
 # attio-cli
 
 Interact with your Attio CRM workspace via the attio-cli.

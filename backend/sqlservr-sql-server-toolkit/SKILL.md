@@ -1,3 +1,11 @@
+---
+name: "sqlservr-sql-server-toolkit"
+description: "Command-line toolkit for Microsoft SQL Server."
+description_zh: "用于 Microsoft SQL Server 的命令行工具包。"
+description_ar: "مجموعة أدوات سطر أوامر لـ Microsoft SQL Server."
+description_ms: "Kit alat baris arahan untuk Microsoft SQL Server."
+description_vi: "Bộ công cụ dòng lệnh cho Microsoft SQL Server."
+---
 
 # SQL Server Toolkit
 

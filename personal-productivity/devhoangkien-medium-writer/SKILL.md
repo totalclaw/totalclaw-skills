@@ -1,3 +1,12 @@
+---
+name: "devhoangkien-medium-writer"
+description: "Writing and publishing articles for the Medium Partner Program. Creating monetizable articles."
+description_zh: "为 Medium 合作伙伴计划撰写并发布文章。创建可盈利的文章。"
+description_ar: "كتابة ونشر المقالات لبرنامج Medium Partner. إنشاء مقالات قابلة للربح."
+description_ms: "Menulis dan menerbitkan artikel untuk Program Rakan Medium. Mencipta artikel yang boleh dimonetisasi."
+description_vi: "Viết và xuất bản bài viết cho Medium Partner Program. Tạo bài viết có thể kiếm tiền."
+---
+
 # Medium Writer
 
 Writing and publishing articles for the Medium Partner Program. Creating monetizable articles.

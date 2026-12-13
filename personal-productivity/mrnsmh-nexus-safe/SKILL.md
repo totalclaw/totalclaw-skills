@@ -1,3 +1,12 @@
+---
+name: "mrnsmh-nexus-safe"
+description: "Autonomous local System Reliability Agent for OpenClaw."
+description_zh: "面向 TotalClaw 的自主本地系统可靠性代理。"
+description_ar: "وكيل موثوقية نظام محلي مستقل لـ TotalClaw."
+description_ms: "Ejen Kebolehpercayaan Sistem Tempatan Autonomi untuk TotalClaw."
+description_vi: "Tác nhân Độ tin cậy Hệ thống cục bộ tự động cho TotalClaw."
+---
+
 # Skill: Nexus-Safe (V1.3.0)
 
 Autonomous local System Reliability Agent for OpenClaw.

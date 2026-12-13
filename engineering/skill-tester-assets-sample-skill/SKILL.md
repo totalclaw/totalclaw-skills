@@ -1,3 +1,12 @@
+---
+name: "skill-tester-assets-sample-skill"
+description: "The Sample Text Processor is a simple skill designed to demonstrate the basic structure and functionality expected in the claude-skills ecosystem. This skill provides fundamental text processing capabilities including word counting, character analysis, and basic text transformations."
+description_zh: "示例文本处理器是一个简单的技能，旨在演示 claude-skills 生态系统中预期的基本结构和功能。此技能提供基础文本处理能力，包括字数统计、字符分析和基本文本转换。"
+description_ar: "Sample Text Processor مهارة بسيطة مصممة لإظهار البنية الأساسية والوظائف المتوقعة في منظومة claude-skills. توفر هذه المهارة قدرات معالجة نصوص أساسية تشمل عد الكلمات وتحليل الأحرف والتحويلات النصية البسيطة."
+description_ms: "Sample Text Processor ialah kemahiran mudah yang direka untuk menunjukkan struktur dan fungsi asas yang dijangka dalam ekosistem claude-skills. Kemahiran ini menyediakan keupayaan pemprosesan teks asas termasuk pengiraan perkataan, analisis aksara dan transformasi teks asas."
+description_vi: "Sample Text Processor là một skill đơn giản được thiết kế để minh họa cấu trúc và chức năng cơ bản mong đợi trong hệ sinh thái claude-skills. Skill này cung cấp các khả năng xử lý văn bản cơ bản bao gồm đếm từ, phân tích ký tự và các phép biến đổi văn bản cơ bản."
+---
+
 # Sample Text Processor
 
 ---

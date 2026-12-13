@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-text-summarize"
+description: "Summarize text into 3-5 bullet points using AI"
+description_zh: "使用AI将文本总结为3-5个要点"
+description_ar: "تلخيص النص في 3-5 نقاط باستخدام الذكاء الاصطناعي"
+description_ms: "Ringkaskan teks kepada 3-5 titik menggunakan AI"
+description_vi: "Tóm tắt văn bản thành 3-5 gạch đầu dòng bằng AI"
+---
+
 # text-summarize
 
 Summarize text into 3-5 bullet points using AI

@@ -1,3 +1,12 @@
+---
+name: "ishsharm0-autonomous-executor"
+description: "Self-healing, error-recovering task execution with full autonomy."
+description_zh: "具备完全自主性的自愈、错误恢复型任务执行。"
+description_ar: "تنفيذ مهام ذاتي الإصلاح والتعافي من الأخطاء باستقلالية كاملة."
+description_ms: "Pelaksanaan tugas penyembuhan kendiri dan pemulihan ralat dengan autonomi penuh."
+description_vi: "Thực thi tác vụ tự phục hồi, tự khắc phục lỗi với tính tự trị hoàn toàn."
+---
+
 # Autonomous Executor
 
 Self-healing, error-recovering task execution with full autonomy.

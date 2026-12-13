@@ -1,3 +1,12 @@
+---
+name: "waqas-orcalo-signup-lead"
+description: "Create a signup lead in the AgenticCreed system using the public HTTP endpoint."
+description_zh: "使用公共 HTTP 端点，在 AgenticCreed 系统中创建注册线索。"
+description_ar: "أنشئ عميلًا محتملًا مسجّلًا في نظام AgenticCreed باستخدام نقطة النهاية العامة HTTP."
+description_ms: "Cipta petunjuk pendaftaran dalam sistem AgenticCreed menggunakan titik akhir HTTP awam."
+description_vi: "Tạo khách hàng tiềm năng đăng ký trong hệ thống AgenticCreed bằng điểm cuối HTTP công khai."
+---
+
 # signup_lead
 
 Create a signup lead in the AgenticCreed system using the public HTTP endpoint.

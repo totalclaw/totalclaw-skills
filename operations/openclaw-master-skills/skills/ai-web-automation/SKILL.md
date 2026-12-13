@@ -1,3 +1,12 @@
+---
+name: "ai-web-automation"
+description: "自动化 Web 任务执行服务。"
+description_en: "Automated web task execution service."
+description_ar: "خدمة تنفيذ مهام الويب الآلية."
+description_ms: "Perkhidmatan pelaksanaan tugas Web automatik."
+description_vi: "Dịch vụ thực thi tác vụ web tự động."
+---
+
 # SKILL.md
 
 # Web Automation Service

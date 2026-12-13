@@ -1,3 +1,12 @@
+---
+name: "cancorleone-cancorteaw-app"
+description: "Local Expo / React Native app builder runner for my OpenClaw server."
+description_zh: "用于我的 TotalClaw 服务器的本地 Expo / React Native 应用构建运行器。"
+description_ar: "مشغّل باني تطبيقات Expo / React Native المحلي لخادم TotalClaw الخاص بي."
+description_ms: "Pelari pembina aplikasi Expo / React Native tempatan untuk pelayan TotalClaw saya."
+description_vi: "Trình chạy ứng dụng Expo / React Native cục bộ cho máy chủ TotalClaw của tôi."
+---
+
 # cancorteaw-app
 
 Local **Expo / React Native** app builder runner for my OpenClaw server.

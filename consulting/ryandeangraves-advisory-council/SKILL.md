@@ -1,3 +1,12 @@
+---
+name: "ryandeangraves-advisory-council"
+description: "Run the Advisory Council — a multi-perspective market analysis that spawns 5 AI advisors (The Skeptic, The Macro Bull, The Risk Manager, The Technical Analyst, The Contrarian) powered by MiniMax M2.5, then synthesizes their views into one actionable report. Cost: ~$0.006 per run."
+description_zh: "运行顾问委员会——一种多视角市场分析，启动5位由MiniMax M2.5驱动的AI顾问（怀疑者、宏观多头、风险经理、技术分析师、逆向投资者），然后将他们的观点综合成一份可操作的报告。成本：每次运行约0.006美元。"
+description_ar: "شغّل مجلس الاستشارة — تحليل سوقي متعدد المنظورات يولّد 5 مستشارين بالذكاء الاصطناعي (المتشكك، والثوري الكلي، ومدير المخاطر، والمحلل الفني، والمعارض) مدعومين بـ MiniMax M2.5، ثم يدمج آراءهم في تقرير واحد قابل للتنفيذ. التكلفة: نحو 0.006 دولار لكل تشغيل."
+description_ms: "Jalankan Majlis Penasihat — analisis pasaran pelbagai perspektif yang menjana 5 penasihat AI (The Skeptic, The Macro Bull, The Risk Manager, The Technical Analyst, The Contrarian) dikuasakan oleh MiniMax M2.5, kemudian mensintesis pandangan mereka menjadi satu laporan yang boleh diambil tindakan. Kos: ~$0.006 setiap larian."
+description_vi: "Chạy Hội đồng Cố vấn — phân tích thị trường đa góc nhìn, khởi tạo 5 cố vấn AI (The Skeptic, The Macro Bull, The Risk Manager, The Technical Analyst, The Contrarian) vận hành bởi MiniMax M2.5, rồi tổng hợp quan điểm của họ thành một báo cáo khả thi. Chi phí: ~$0.006 mỗi lần chạy."
+---
+
 # Skill: advisory-council
 
 ## CRITICAL RULE — NO FABRICATION

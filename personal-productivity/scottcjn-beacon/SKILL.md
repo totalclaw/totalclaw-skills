@@ -1,3 +1,12 @@
+---
+name: "scottcjn-beacon"
+description: "Agent-to-agent protocol for social coordination, crypto payments, and P2P mesh."
+description_zh: "用于社交协调、加密支付和 P2P 网状网络的代理间协议。"
+description_ar: "بروتوكول بين الوكلاء للتنسيق الاجتماعي والمدفوعات المشفرة وشبكة P2P."
+description_ms: "Protokol ejen-ke-ejen untuk penyelarasan sosial, pembayaran kripto dan rangkaian P2P."
+description_vi: "Giao thức tác nhân với tác nhân cho phối hợp xã hội, thanh toán tiền mã hóa và mạng lưới P2P."
+---
+
 # Beacon
 
 Agent-to-agent protocol for social coordination, crypto payments, and P2P mesh.

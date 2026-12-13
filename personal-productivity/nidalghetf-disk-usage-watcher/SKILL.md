@@ -1,3 +1,12 @@
+---
+name: "nidalghetf-disk-usage-watcher"
+description: "Monitors disk space and inode usage on specified paths, sending alerts when thresholds are exceeded. Essential for preventing disk-full incidents."
+description_zh: "监控指定路径上的磁盘空间和 inode 使用情况，在超过阈值时发送警报。对于防止磁盘满事件至关重要。"
+description_ar: "يراقب مساحة القرص واستخدام inode على المسارات المحددة، ويرسل تنبيهات عند تجاوز الحدود. ضروري لمنع حوادث امتلاء القرص."
+description_ms: "Memantau ruang cakera dan penggunaan inod pada laluan yang ditentukan, menghantar amaran apabila ambang dilampaui. Penting untuk mencegah insiden cakera penuh."
+description_vi: "Giám sát dung lượng đĩa và mức sử dụng inode trên các đường dẫn được chỉ định, gửi cảnh báo khi vượt ngưỡng. Thiết yếu để ngăn ngừa sự cố đầy đĩa."
+---
+
 # Disk Usage Watcher
 
 ## Description

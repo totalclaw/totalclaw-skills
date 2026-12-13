@@ -1,3 +1,12 @@
+---
+name: "nightfullstar-x-automation"
+description: "Automate X posts via browser control - bypass $200/month API costs."
+description_zh: "通过浏览器控制自动化 X 帖子——绕过每月 200 美元的 API 成本。"
+description_ar: "أتمتة منشورات X عبر التحكم بالمتصفح - تجاوز تكاليف API البالغة 200 دولار شهرياً."
+description_ms: "Automasikan siaran X melalui kawalan pelayar - elak kos API $200/bulan."
+description_vi: "Tự động hóa bài đăng X qua điều khiển trình duyệt - bỏ qua chi phí API $200/tháng."
+---
+
 # X (Twitter) Automation Skill
 
 Automate X posts via browser control - bypass $200/month API costs.

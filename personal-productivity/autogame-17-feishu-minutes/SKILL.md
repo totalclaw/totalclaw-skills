@@ -1,3 +1,12 @@
+---
+name: "autogame-17-feishu-minutes"
+description: "Fetch info, stats, transcript, and media from Feishu Minutes."
+description_zh: "从飞书妙记获取信息、统计数据、转写文本和媒体内容。"
+description_ar: "جلب المعلومات والإحصاءات والنصوص والوسائط من Feishu Minutes."
+description_ms: "Dapatkan maklumat, statistik, transkrip dan media daripada Feishu Minutes."
+description_vi: "Lấy thông tin, số liệu thống kê, bản ghi và phương tiện từ Feishu Minutes."
+---
+
 # Feishu Minutes (妙记) Skill
 
 Fetch info, stats, transcript, and media from Feishu Minutes.

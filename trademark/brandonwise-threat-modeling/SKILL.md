@@ -1,3 +1,12 @@
+---
+name: "brandonwise-threat-modeling"
+description: "Expert in threat modeling methodologies, security architecture review, and risk assessment using STRIDE, PASTA, attack trees, and security requirement extraction."
+description_zh: "精通威胁建模方法、安全架构评审与风险评估，运用STRIDE、PASTA、攻击树及安全需求提取。"
+description_ar: "خبير في منهجيات نمذجة التهديدات ومراجعة البنية الأمنية وتقييم المخاطر باستخدام STRIDE وPASTA وأشجار الهجوم واستخلاص المتطلبات الأمنية."
+description_ms: "Pakar dalam metodologi pemodelan ancaman, semakan seni bina keselamatan dan penilaian risiko menggunakan STRIDE, PASTA, pokok serangan dan pengekstrakan keperluan keselamatan."
+description_vi: "Chuyên gia về các phương pháp mô hình hóa mối đe dọa, đánh giá kiến trúc bảo mật và đánh giá rủi ro bằng STRIDE, PASTA, cây tấn công và trích xuất yêu cầu bảo mật."
+---
+
 # Threat Modeling Expert
 
 Expert in threat modeling methodologies, security architecture review, and risk assessment using STRIDE, PASTA, attack trees, and security requirement extraction.

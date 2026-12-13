@@ -1,3 +1,12 @@
+---
+name: "crazyfeng666-dji-backup"
+description: "This skill automates backing up DJI camera footage from an SD card (or USB share) to a NAS archive folder."
+description_zh: "此技能可自动将 DJI 相机素材从 SD 卡（或 USB 共享）备份到 NAS 归档文件夹。"
+description_ar: "تؤتمت هذه المهارة نسخ لقطات كاميرا DJI احتياطيًا من بطاقة SD (أو مشاركة USB) إلى مجلد أرشيف على NAS."
+description_ms: "Kemahiran ini mengautomasikan sandaran rakaman kamera DJI daripada kad SD (atau perkongsian USB) ke folder arkib NAS."
+description_vi: "Kỹ năng này tự động sao lưu cảnh quay từ camera DJI từ thẻ SD (hoặc chia sẻ USB) vào thư mục lưu trữ trên NAS."
+---
+
 # SKILL: DJI Video Backup
 
 This skill automates backing up DJI camera footage from an SD card (or USB share) to a NAS archive folder.

@@ -1,3 +1,12 @@
+---
+name: "iheardulkbtc-twitter-reader"
+description: "A comprehensive skill for reading and extracting data from X (formerly Twitter) tweets using multiple reliable data sources."
+description_zh: "一个全面的技能，使用多个可靠数据源从 X（原 Twitter）推文中读取和提取数据。"
+description_ar: "مهارة شاملة لقراءة واستخراج البيانات من تغريدات X (المعروف سابقًا باسم Twitter) باستخدام مصادر بيانات موثوقة متعددة."
+description_ms: "Kemahiran menyeluruh untuk membaca dan mengekstrak data daripada tweet X (dahulunya Twitter) menggunakan pelbagai sumber data yang boleh dipercayai."
+description_vi: "Một kỹ năng toàn diện để đọc và trích xuất dữ liệu từ các tweet trên X (trước đây là Twitter) bằng nhiều nguồn dữ liệu đáng tin cậy."
+---
+
 # Twitter/X Reader Skill
 
 A comprehensive skill for reading and extracting data from X (formerly Twitter) tweets using multiple reliable data sources.

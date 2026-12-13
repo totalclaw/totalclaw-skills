@@ -1,3 +1,12 @@
+---
+name: "gtank1-fish-tts"
+description: "This skill uses Fish Audio S1 to generate high-quality text-to-speech audio and upload it to NextCloud."
+description_zh: "此技能使用 Fish Audio S1 生成高质量文本转语音音频并上传至 NextCloud。"
+description_ar: "تستخدم هذه المهارة Fish Audio S1 لإنشاء صوت نص إلى كلام عالي الجودة ورفعه إلى NextCloud."
+description_ms: "Kemahiran ini menggunakan Fish Audio S1 untuk menjana audio teks-ke-ucapan berkualiti tinggi dan memuat naiknya ke NextCloud."
+description_vi: "Kỹ năng này dùng Fish Audio S1 để tạo âm thanh chuyển văn bản thành giọng nói chất lượng cao và tải lên NextCloud."
+---
+
 # Fish Audio S1 TTS Skill
 
 ## Overview

@@ -1,3 +1,12 @@
+---
+name: "shunsukehayashi-miso"
+description: "MISO is a Telegram-native mission control for OpenClaw multi-agent workflows. It standardizes visibility for parallel work so operators can track progress from the chat list."
+description_zh: "MISO 是面向 TotalClaw 多代理工作流的 Telegram 原生任务控制中心。它统一了并行工作的可见性，使操作员可以从聊天列表中跟踪进度。"
+description_ar: "MISO هو مركز تحكم للمهام أصيل على Telegram لسير عمل TotalClaw متعدد الوكلاء. يوحّد الرؤية للعمل المتوازي حتى يتمكن المشغلون من تتبع التقدم من قائمة الدردشة."
+description_ms: "MISO ialah pusat kawalan misi asli Telegram untuk aliran kerja berbilang ejen TotalClaw. Ia menyeragamkan keterlihatan untuk kerja selari supaya pengendali boleh menjejak kemajuan daripada senarai sembang."
+description_vi: "MISO là trung tâm điều khiển nhiệm vụ gốc Telegram dành cho các quy trình đa tác nhân của TotalClaw. Nó chuẩn hóa khả năng hiển thị cho công việc song song để người vận hành có thể theo dõi tiến độ từ danh sách trò chuyện."
+---
+
 # Mission Control - MISO
 
 ## Overview

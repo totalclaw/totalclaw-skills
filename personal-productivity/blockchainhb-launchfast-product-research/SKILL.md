@@ -6,7 +6,7 @@ description_ar: "مؤشر Intellectia للأسهم/التشفير للغد/ال�
 description_ms: "Penapis saham/kripto Intellectia untuk ramalan naik/turun pratetap esok/minggu/bulan. Panggil /gateway/v1/stock/screener-list (tanpa pengesahan) dan ringkaskan hasilnya."
 description_vi: "Bộ lọc cổ phiếu/tiền mã hóa Intellectia, dùng cho tăng/giảm theo cài đặt trước ngày mai/tuần/tháng. Gọi /gateway/v1/stock/screener-list (không xác thực) và tóm tắt kết quả."
 
-argument-hint: [keyword1] [keyword2] [keyword3] ...
+argument-hint: "[keyword1] [keyword2] [keyword3] ..."
 ---
 
 # LaunchFast Product Research Skill

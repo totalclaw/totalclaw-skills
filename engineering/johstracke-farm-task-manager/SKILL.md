@@ -1,3 +1,12 @@
+---
+name: "johstracke-farm-task-manager"
+description: "Daily, weekly, and seasonal farm chore management with task scheduling and priorities."
+description_zh: "每日、每周和季节性农场杂务管理，支持任务调度和优先级设置。"
+description_ar: "إدارة الأعمال اليومية والأسبوعية والموسمية في المزرعة مع جدولة المهام وتحديد أولوياتها."
+description_ms: "Pengurusan kerja ladang harian, mingguan dan bermusim dengan penjadualan tugasan dan keutamaan."
+description_vi: "Quản lý công việc đồng áng hàng ngày, hàng tuần và theo mùa với lập lịch và ưu tiên nhiệm vụ."
+---
+
 # Farm Task Manager
 
 *Daily, weekly, and seasonal farm chore management with task scheduling and priorities.*

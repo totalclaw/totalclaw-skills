@@ -1,3 +1,12 @@
+---
+name: "eric51-ollama-x-z-image-turbo"
+description: "Génère des images via Ollama (modèle x/z-image-turbo) et les envoie sur WhatsApp."
+description_zh: "通过 Ollama（模型 x/z-image-turbo）生成图像并发送到 WhatsApp。"
+description_ar: "ينشئ صورًا عبر Ollama (نموذج x/z-image-turbo) ويرسلها إلى WhatsApp."
+description_ms: "Menjana imej melalui Ollama (model x/z-image-turbo) dan menghantarnya ke WhatsApp."
+description_vi: "Tạo hình ảnh qua Ollama (mô hình x/z-image-turbo) và gửi lên WhatsApp."
+---
+
 # Ollama x/z-image-turbo Skill
 
 ## Description

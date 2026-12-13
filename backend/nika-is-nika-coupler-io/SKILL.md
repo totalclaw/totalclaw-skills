@@ -1,3 +1,12 @@
+---
+name: "nika-is-nika-coupler-io"
+description: "Read-only data access via Coupler.io's MCP server."
+description_zh: "通过 Coupler.io 的 MCP 服务器进行只读数据访问。"
+description_ar: "وصول للبيانات للقراءة فقط عبر خادم MCP الخاص بـ Coupler.io."
+description_ms: "Akses data baca sahaja melalui pelayan MCP Coupler.io."
+description_vi: "Truy cập dữ liệu chỉ đọc qua máy chủ MCP của Coupler.io."
+---
+
 # Coupler.io
 
 Read-only data access via Coupler.io's MCP server.

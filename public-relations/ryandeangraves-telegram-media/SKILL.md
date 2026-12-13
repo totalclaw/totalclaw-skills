@@ -1,3 +1,12 @@
+---
+name: "ryandeangraves-telegram-media"
+description: "Send rich media through Telegram — photos, charts, voice messages, and documents. Covers on-demand chart generation, ElevenLabs TTS voice clips, and file delivery."
+description_zh: "通过 Telegram 发送富媒体——照片、图表、语音消息和文档。涵盖按需生成图表、ElevenLabs TTS 语音片段和文件传输。"
+description_ar: "إرسال وسائط غنية عبر Telegram — صور ومخططات ورسائل صوتية ومستندات. يغطي توليد المخططات عند الطلب، ومقاطع صوتية بتقنية ElevenLabs TTS، وتسليم الملفات."
+description_ms: "Hantar media kaya melalui Telegram — foto, carta, mesej suara, dan dokumen. Meliputi penjanaan carta atas permintaan, klip suara ElevenLabs TTS, dan penghantaran fail."
+description_vi: "Gửi phương tiện phong phú qua Telegram — ảnh, biểu đồ, tin nhắn thoại và tài liệu. Bao gồm tạo biểu đồ theo yêu cầu, clip thoại ElevenLabs TTS và gửi tệp."
+---
+
 # Skill: telegram-media
 
 ## CRITICAL RULE — NO FABRICATION

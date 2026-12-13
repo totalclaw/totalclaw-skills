@@ -1,3 +1,12 @@
+---
+name: "claudiodrusus-shelly-meeting-summarizer"
+description: "Transform raw meeting transcripts into structured, actionable summaries."
+description_zh: "将原始会议转写文本转化为结构化、可执行的摘要。"
+description_ar: "حوّل نصوص الاجتماعات الخام إلى ملخصات منظمة قابلة للتنفيذ."
+description_ms: "Tukar transkrip mesyuarat mentah kepada ringkasan berstruktur yang boleh diambil tindakan."
+description_vi: "Chuyển bản ghi cuộc họp thô thành tóm tắt có cấu trúc, có thể hành động."
+---
+
 # Meeting Notes Summarizer 📋
 
 Transform raw meeting transcripts into structured, actionable summaries.

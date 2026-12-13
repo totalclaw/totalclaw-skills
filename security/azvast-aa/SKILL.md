@@ -1,3 +1,12 @@
+---
+name: "azvast-aa"
+description: "This skill enables the agent to automatically answer Gmail messages on behalf of a client. The agent drafts and (when the user approves or when configured) sends replies using the client’s tone, sign-off, and optional templates."
+description_zh: "此技能使智能体能够代表客户自动回复 Gmail 邮件。智能体使用客户的语气、署名和可选模板起草回复，并在用户批准或已配置的情况下发送回复。"
+description_ar: "تمكّن هذه المهارة الوكيل من الرد تلقائيًا على رسائل Gmail نيابةً عن عميل. يصوغ الوكيل الردود ويرسلها (عند موافقة المستخدم أو عند التهيئة) بنبرة العميل وتوقيعه وقالبه الاختياري."
+description_ms: "Kemahiran ini membolehkan ejen menjawab mesej Gmail secara automatik bagi pihak klien. Ejen merangka dan (apabila pengguna meluluskan atau apabila dikonfigurasikan) menghantar balasan menggunakan nada, tandatangan dan templat pilihan klien."
+description_vi: "Kỹ năng này cho phép tác nhân tự động trả lời tin nhắn Gmail thay mặt khách hàng. Tác nhân soạn thảo và (khi người dùng phê duyệt hoặc khi được cấu hình) gửi trả lời theo giọng điệu, chữ ký của khách hàng và các mẫu tùy chọn."
+---
+
 # Skill: Gmail Auto-Reply for Client
 
 ## Purpose

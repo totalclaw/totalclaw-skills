@@ -1,3 +1,12 @@
+---
+name: "qiangwang375-wq-v2rayn"
+description: "Manage V2RayN proxy client on macOS with auto-failover."
+description_zh: "在macOS上管理V2RayN代理客户端，支持自动故障转移。"
+description_ar: "إدارة عميل الوكيل V2RayN على macOS مع تجاوز الفشل التلقائي."
+description_ms: "Urus klien proksi V2RayN pada macOS dengan auto-failover."
+description_vi: "Quản lý ứng dụng proxy V2RayN trên macOS với tự động chuyển đổi dự phòng."
+---
+
 # V2RayN Skill
 
 Manage V2RayN proxy client on macOS with auto-failover.

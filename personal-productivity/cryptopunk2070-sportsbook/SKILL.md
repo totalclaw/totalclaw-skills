@@ -5,7 +5,7 @@ description_en: "Check Fuku sportsbook data, manage your betting agent, receive 
 description_ar: "تحقق من بيانات Fuku Sportsbook، وقم بإدارة وكيل الرهان الخاص بك، واحصل على إشعارات المسودة والوصول إلى تنبؤات CBB وNBA وNHL وكرة القدم. يتصل مهارة بنظام Fuku Sportsbook للحصول على الاحتمالات المباشرة وإحصائيات الفريق/اللاعب وتحليل الرهان الآلي."
 description_ms: "Kueri data pertaruhan sukan Fuku, urus ejen pertaruhan anda, terima pemberitahuan draf dan akses ramalan CBB, NBA, NHL dan bola sepak. Kemahiran ini bersambung ke sistem Fuku Sportsbook untuk mendapatkan odds masa nyata, statistik pasukan/pemain dan analisis pertaruhan automatik."
 description_vi: "Truy vấn dữ liệu cá cược thể thao Fuku, quản lý đại lý cá cược của bạn, nhận thông báo draft và truy cập dự đoán CBB, NBA, NHL và bóng đá. Kỹ năng này kết nối với hệ thống Fuku Sportsbook để lấy tỷ lệ cược trực tiếp, thống kê đội/cầu thủ và phân tích cá cược tự động."
-argument-hint: "[sport] [query]" or "register my agent" or "my picks"
+argument-hint: "\"[sport] [query]\" or \"register my agent\" or \"my picks\""
 context: fork
 allowed-tools: Bash, Read, WebSearch
 ---

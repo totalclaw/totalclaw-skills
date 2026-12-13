@@ -1,3 +1,12 @@
+---
+name: "raghulpasupathi-nsfw-detection"
+description: "Skills for detecting adult/inappropriate content."
+description_zh: "用于检测成人/不当内容的技能。"
+description_ar: "مهارات لاكتشاف المحتوى غير اللائق أو المخصص للبالغين."
+description_ms: "Kemahiran untuk mengesan kandungan dewasa/tidak sesuai."
+description_vi: "Kỹ năng phát hiện nội dung người lớn/không phù hợp."
+---
+
 # NSFW Detection Skills
 
 Skills for detecting adult/inappropriate content.

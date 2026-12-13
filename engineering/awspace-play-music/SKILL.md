@@ -1,3 +1,12 @@
+---
+name: "awspace-play-music"
+description: "Controlled music player with pause/resume/stop support"
+description_zh: "支持暂停、继续和停止的受控音乐播放器"
+description_ar: "مشغل موسيقى متحكم فيه مع دعم الإيقاف المؤقت والاستئناف والإيقاف"
+description_ms: "Pemain muzik terkawal dengan sokongan jeda/sambung/henti"
+description_vi: "Trình phát nhạc có kiểm soát với hỗ trợ tạm dừng/tiếp tục/dừng"
+---
+
 # 🎵 Play Music Skill
 
 **Controlled music player with pause/resume/stop support**  

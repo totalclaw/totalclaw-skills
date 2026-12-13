@@ -1,3 +1,12 @@
+---
+name: "orosha-ai-osint-graph-analyzer"
+description: "Build knowledge graphs from OSINT data and discover hidden patterns using Neo4j graph algorithms."
+description_zh: "从 OSINT 数据构建知识图谱，并使用 Neo4j 图算法发现隐藏模式。"
+description_ar: "أنشئ رسومًا بيانية للمعرفة من بيانات OSINT واكتشف الأنماط الخفية باستخدام خوارزميات الرسم البياني في Neo4j."
+description_ms: "Bina graf pengetahuan daripada data OSINT dan temui corak tersembunyi menggunakan algoritma graf Neo4j."
+description_vi: "Xây dựng đồ thị tri thức từ dữ liệu OSINT và khám phá các mẫu ẩn bằng thuật toán đồ thị Neo4j."
+---
+
 # OSINT Graph Analyzer 🕵️
 
 Build knowledge graphs from OSINT data and discover hidden patterns using Neo4j graph algorithms.

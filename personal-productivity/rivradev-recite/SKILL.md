@@ -1,3 +1,12 @@
+---
+name: "rivradev-recite"
+description: "AI receipt scanner & bookkeeping automation. Process receipts, invoices, and PDFs. Extracts data to rename files and log transactions/expenses to CSV. Perfect for tax & accounting."
+description_zh: "AI 收据扫描与记账自动化。处理收据、发票和 PDF。提取数据以重命名文件，并将交易/支出记录到 CSV。非常适合税务和会计。"
+description_ar: "ماسح إيصالات ذكي وأتمتة لمسك الدفاتر. يعالج الإيصالات والفواتير وملفات PDF. يستخرج البيانات لإعادة تسمية الملفات وتسجيل المعاملات/المصروفات في CSV. مثالي للضرائب والمحاسبة."
+description_ms: "Pengimbas resit AI & automasi pembukuan. Proses resit, invois, dan PDF. Ekstrak data untuk menamakan semula fail dan merekod transaksi/perbelanjaan ke CSV. Sesuai untuk cukai & perakaunan."
+description_vi: "Trình quét hóa đơn AI và tự động hóa kế toán. Xử lý hóa đơn, biên lai và PDF. Trích xuất dữ liệu để đổi tên tệp và ghi giao dịch/chi phí vào CSV. Hoàn hảo cho thuế và kế toán."
+---
+
 name: recite
 description: AI receipt scanner & bookkeeping automation. Process receipts, invoices, and PDFs. Extracts data to rename files and log transactions/expenses to CSV. Perfect for tax & accounting.
 ---

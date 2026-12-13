@@ -1,3 +1,12 @@
+---
+name: "zerone0x-docs-feeder"
+description: "Auto-fetch project documentation and feed it to your AI agent for debugging and learning."
+description_zh: "自动获取项目文档并提供给你的 AI 智能体，用于调试和学习。"
+description_ar: "جلب وثائق المشروع تلقائيًا وتغذيتها لوكيل الذكاء الاصطناعي الخاص بك لتصحيح الأخطاء والتعلم."
+description_ms: "Ambil dokumentasi projek secara automatik dan suapkan kepada ejen AI anda untuk nyahpepijat dan pembelajaran."
+description_vi: "Tự động tải tài liệu dự án và cung cấp cho AI agent của bạn để gỡ lỗi và học hỏi."
+---
+
 # Docs Feeder
 
 Auto-fetch project documentation and feed it to your AI agent for debugging and learning.

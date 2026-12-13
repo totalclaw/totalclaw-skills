@@ -1,3 +1,12 @@
+---
+name: "shad0wca7-vikunja-kanban"
+description: "Manage a Vikunja kanban board via API. Read status, create/move/complete tasks, and integrate with heartbeat and triage crons."
+description_zh: "通过 API 管理 Vikunja 看板。读取状态、创建/移动/完成任务，并与心跳和分诊定时任务集成。"
+description_ar: "إدارة لوحة كانبان Vikunja عبر API. اقرأ الحالة، وأنشئ المهام أو انقلها أو أكملها، ودمجها مع نبضات القلب ومهام الفرز المجدولة."
+description_ms: "Urus papan kanban Vikunja melalui API. Baca status, cipta/gerakkan/selesaikan tugasan dan integrasikan dengan cron heartbeat dan triage."
+description_vi: "Quản lý bảng kanban Vikunja qua API. Đọc trạng thái, tạo/di chuyển/hoàn thành nhiệm vụ và tích hợp với heartbeat và triage crons."
+---
+
 # Vikunja Kanban Skill
 
 Manage a Vikunja kanban board via API. Read status, create/move/complete tasks, and integrate with heartbeat and triage crons.

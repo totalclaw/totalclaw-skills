@@ -1,3 +1,12 @@
+---
+name: "alaminrifat-file-to-markdown"
+description: "Convert files into clean, structured, AI-ready Markdown using the markdown.new API powered by Cloudflare Workers AI toMarkdown()."
+description_zh: "使用由Cloudflare Workers AI的toMarkdown()驱动的markdown.new API，将文件转换为干净、结构化、AI就绪的Markdown。"
+description_ar: "حوّل الملفات إلى Markdown نظيف ومنظم وجاهز للذكاء الاصطناعي باستخدام واجهة markdown.new API المدعومة بـ Cloudflare Workers AI toMarkdown()."
+description_ms: "Tukar fail menjadi Markdown yang bersih, berstruktur dan sedia AI menggunakan API markdown.new yang dikuasakan oleh Cloudflare Workers AI toMarkdown()."
+description_vi: "Chuyển đổi tệp thành Markdown sạch, có cấu trúc, sẵn sàng cho AI bằng API markdown.new được hỗ trợ bởi Cloudflare Workers AI toMarkdown()."
+---
+
 # File to Markdown — Skill
 
 ## Overview

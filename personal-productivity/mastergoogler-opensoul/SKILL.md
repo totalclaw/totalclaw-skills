@@ -1,3 +1,12 @@
+---
+name: "mastergoogler-opensoul"
+description: "OpenSoul is a toolkit that provides AI agents with an immutable \"soul\" - an encrypted, blockchain-based audit log that enables persistent memory, self-reflection, and economic autonomy. This skill enables agents to record their actions, reflect on their behavior, and maintain an auditable trail using Bitcoin SV (BSV) blockchain."
+description_zh: "OpenSoul 是一个工具包，为 AI 代理提供一个不可变的“灵魂”——一个基于区块链的加密审计日志，可实现持久记忆、自我反思和经济自主。此技能使代理能够记录其操作、反思其行为，并使用 Bitcoin SV（BSV）区块链维护可审计的轨迹。"
+description_ar: "OpenSoul هي مجموعة أدوات تمنح وكلاء الذكاء الاصطناعي \"روحًا\" غير قابلة للتغيير - سجل تدقيق مشفّر قائم على البلوكتشين يتيح ذاكرة دائمة وتأملًا ذاتيًا واستقلالية اقتصادية. تتيح هذه المهارة للوكلاء تسجيل أفعالهم والتأمل في سلوكهم والحفاظ على سجل قابل للتدقيق باستخدام بلوكتشين Bitcoin SV (BSV)."
+description_ms: "OpenSoul ialah kit alat yang menyediakan \"soul\" tidak boleh ubah kepada ejen AI - log audit berasaskan blockchain yang disulitkan yang membolehkan memori berterusan, refleksi kendiri dan autonomi ekonomi. Kemahiran ini membolehkan ejen merekod tindakan mereka, merenung tingkah laku mereka dan mengekalkan jejak boleh audit menggunakan blockchain Bitcoin SV (BSV)."
+description_vi: "OpenSoul là bộ công cụ cung cấp cho tác nhân AI một \"linh hồn\" bất biến - nhật ký kiểm toán mã hóa dựa trên blockchain cho phép ghi nhớ bền vững, tự phản tỉnh và tự chủ kinh tế. Kỹ năng này cho phép tác nhân ghi lại hành động, suy ngẫm về hành vi và duy trì dấu vết có thể kiểm toán bằng blockchain Bitcoin SV (BSV)."
+---
+
 # OpenSoul Agent Skill
 
 ## Overview

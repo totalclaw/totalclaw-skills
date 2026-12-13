@@ -1,3 +1,12 @@
+---
+name: "n4cra-legiscan-bill-search"
+description: "A skill to monitor state legislative activity using the LegiScan API. It filters for active bills based on custom keywords and state selection."
+description_zh: "一项使用 LegiScan API 监控州立法活动的技能。它根据自定义关键词和州选择筛选活跃法案。"
+description_ar: "مهارة لمراقبة النشاط التشريعي في الولايات باستخدام واجهة LegiScan API. تصفّي مشاريع القوانين النشطة وفق كلمات مفتاحية مخصصة واختيار الولايات."
+description_ms: "Kemahiran untuk memantau aktiviti perundangan negeri menggunakan API LegiScan. Ia menapis rang undang-undang aktif berdasarkan kata kunci tersuai dan pilihan negeri."
+description_vi: "Một kỹ năng giám sát hoạt động lập pháp tiểu bang bằng API LegiScan. Nó lọc các dự luật đang hoạt động dựa trên từ khóa tùy chỉnh và lựa chọn tiểu bang."
+---
+
 # LegiScan Bill Tracker
 
 A skill to monitor state legislative activity using the LegiScan API. It filters for active bills based on custom keywords and state selection.

@@ -1,3 +1,12 @@
+---
+name: "tryan310-social-media-manager"
+description: "Automate the creation and scheduling of high-engagement social media content across any platform (TikTok, Instagram, X/Twitter, LinkedIn, Facebook, YouTube, and more) using AI generation and the Postiz API."
+description_zh: "利用 AI 生成和 Postiz API，自动创建并排期在任何平台（TikTok、Instagram、X/Twitter、LinkedIn、Facebook、YouTube 等）上具有高互动性的社交媒体内容。"
+description_ar: "أتمتة إنشاء وجدولة محتوى تواصل اجتماعي عالي التفاعل عبر أي منصة (TikTok وInstagram وX/Twitter وLinkedIn وFacebook وYouTube وغيرها) باستخدام التوليد بالذكاء الاصطناعي وواجهة Postiz API."
+description_ms: "Automasikan penciptaan dan penjadualan kandungan media sosial berimpak tinggi merentas mana-mana platform (TikTok, Instagram, X/Twitter, LinkedIn, Facebook, YouTube dan banyak lagi) menggunakan penjanaan AI dan API Postiz."
+description_vi: "Tự động hóa việc tạo và lên lịch nội dung mạng xã hội có tương tác cao trên mọi nền tảng (TikTok, Instagram, X/Twitter, LinkedIn, Facebook, YouTube, v.v.) bằng cách tạo bằng AI và API Postiz."
+---
+
 # SKILL: Social Media Manager
 
 ## Goal

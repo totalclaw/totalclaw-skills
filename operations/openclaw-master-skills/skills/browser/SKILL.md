@@ -1,3 +1,12 @@
+---
+name: "browser"
+description: "This skill uses a headless browser (Puppeteer) to render web pages and extract clean, readable content."
+description_zh: "此技能使用无头浏览器（Puppeteer）渲染网页并提取干净、可读的内容。"
+description_ar: "تستخدم هذه المهارة متصفحًا بلا واجهة (Puppeteer) لعرض صفحات الويب واستخراج محتوى نظيف قابل للقراءة."
+description_ms: "Kemahiran ini menggunakan pelayar tanpa kepala (Puppeteer) untuk memaparkan halaman web dan mengekstrak kandungan yang bersih dan mudah dibaca."
+description_vi: "Kỹ năng này sử dụng trình duyệt không giao diện (Puppeteer) để kết xuất trang web và trích xuất nội dung sạch, dễ đọc."
+---
+
 # SKILL: Browser
 
 This skill uses a headless browser (Puppeteer) to render web pages and extract clean, readable content.

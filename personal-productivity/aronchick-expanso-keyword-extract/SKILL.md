@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-keyword-extract"
+description: "Extract keywords and key phrases from text for SEO, tagging, and indexing"
+description_zh: "从文本中提取关键词和关键短语，用于 SEO、标签和索引"
+description_ar: "استخراج الكلمات المفتاحية والعبارات الرئيسية من النص لأغراض تحسين محركات البحث والوسم والفهرسة"
+description_ms: "Ekstrak kata kunci dan frasa utama daripada teks untuk SEO, penandaan dan pengindeksan"
+description_vi: "Trích xuất từ khóa và cụm từ khóa từ văn bản để SEO, gắn thẻ và lập chỉ mục"
+---
+
 # keyword-extract
 
 "Extract keywords and key phrases from text for SEO, tagging, and indexing"

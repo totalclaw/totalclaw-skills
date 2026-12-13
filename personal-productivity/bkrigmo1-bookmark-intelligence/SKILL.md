@@ -1,3 +1,12 @@
+---
+name: "bkrigmo1-bookmark-intelligence"
+description: "Turn your X (Twitter) bookmarks into actionable insights, automatically."
+description_zh: "自动将你的 X（Twitter）书签转化为可执行的洞察。"
+description_ar: "حوّل إشاراتك المرجعية في X (Twitter) إلى رؤى قابلة للتنفيذ، تلقائيًا."
+description_ms: "Tukar penanda buku X (Twitter) anda kepada pandangan yang boleh diambil tindakan, secara automatik."
+description_vi: "Biến dấu trang X (Twitter) của bạn thành thông tin chi tiết có thể hành động, tự động."
+---
+
 # 🔖 Bookmark Intelligence
 
 **Turn your X (Twitter) bookmarks into actionable insights, automatically.**

@@ -1,3 +1,12 @@
+---
+name: "gianni-dalerta-tick-md"
+description: "Coordinate work across human and AI agents using structured Markdown files. Users interact naturally with you, and you maintain tasks transparently in TICK.md."
+description_zh: "使用结构化 Markdown 文件协调人类与 AI 智能体之间的工作。用户与你自然交互，你在 TICK.md 中透明地维护任务。"
+description_ar: "نسّق العمل بين الوكلاء البشريين ووكلاء الذكاء الاصطناعي باستخدام ملفات Markdown منظمة. يتفاعل المستخدمون معك بشكل طبيعي، وتُدير المهام بشفافية في TICK.md."
+description_ms: "Menyelaraskan kerja merentas ejen manusia dan AI menggunakan fail Markdown berstruktur. Pengguna berinteraksi secara semula jadi dengan anda, dan anda mengekalkan tugasan secara telus dalam TICK.md."
+description_vi: "Phối hợp công việc giữa con người và các tác nhân AI bằng các tệp Markdown có cấu trúc. Người dùng tương tác tự nhiên với bạn, và bạn duy trì các nhiệm vụ một cách minh bạch trong TICK.md."
+---
+
 # Tick Multi-Agent Coordination
 
 Coordinate work across human and AI agents using structured Markdown files. Users interact naturally with you, and you maintain tasks transparently in TICK.md.

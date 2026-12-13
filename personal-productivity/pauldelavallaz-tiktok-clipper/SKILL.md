@@ -1,3 +1,12 @@
+---
+name: "pauldelavallaz-tiktok-clipper"
+description: "Takes a long-form video, transcribes it, identifies the most engaging segments for TikTok/Reels, clips them with ffmpeg, and adds TikTok-style animated subtitles."
+description_zh: "接收长视频，进行转录，识别出最适合 TikTok/Reels 的最具吸引力的片段，用 ffmpeg 剪辑，并添加 TikTok 风格的动画字幕。"
+description_ar: "يأخذ فيديو طويلاً، وينسخه نصياً، ويحدد المقاطع الأكثر جذباً لـ TikTok/Reels، ويقصّها باستخدام ffmpeg، ويضيف ترجمات متحركة بأسلوب TikTok."
+description_ms: "Mengambil video panjang, mentranskripsikannya, mengenal pasti segmen paling menarik untuk TikTok/Reels, memotongnya dengan ffmpeg, dan menambah sari kata animasi gaya TikTok."
+description_vi: "Nhận video dài, phiên âm, xác định các đoạn hấp dẫn nhất cho TikTok/Reels, cắt chúng bằng ffmpeg và thêm phụ đề động kiểu TikTok."
+---
+
 # TikTok Clipper — Video → Viral Clips with Subtitles
 
 ## What it does

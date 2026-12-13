@@ -1,3 +1,12 @@
+---
+name: "felipeoff-sonarqube-analyzer"
+description: "Analisa projetos no SonarQube self-hosted, obtém issues e sugere soluções automatizadas."
+description_zh: "分析自托管 SonarQube 中的项目，获取问题并建议自动化解决方案。"
+description_ar: "تحليل المشاريع في SonarQube المستضاف ذاتيًا، والحصول على المشكلات واقتراح حلول آلية."
+description_ms: "Analisis projek dalam SonarQube yang dihoskan sendiri, dapatkan isu dan cadangkan penyelesaian automatik."
+description_vi: "Phân tích dự án trên SonarQube tự lưu trữ, lấy các vấn đề và đề xuất giải pháp tự động."
+---
+
 # SonarQube Analyzer Skill
 
 Analisa projetos no SonarQube self-hosted, obtém issues e sugere soluções automatizadas.

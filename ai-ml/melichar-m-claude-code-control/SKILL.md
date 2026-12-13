@@ -1,3 +1,12 @@
+---
+name: "melichar-m-claude-code-control"
+description: "Control Claude Code programmatically through visible Terminal.app windows on macOS."
+description_zh: "在macOS上通过可见的Terminal.app窗口以编程方式控制Claude Code。"
+description_ar: "التحكم في Claude Code برمجيًا عبر نوافذ Terminal.app المرئية على macOS."
+description_ms: "Kawal Claude Code secara programatik melalui tetingkap Terminal.app yang kelihatan pada macOS."
+description_vi: "Điều khiển Claude Code theo chương trình thông qua các cửa sổ Terminal.app hiển thị trên macOS."
+---
+
 # Claude Code Control
 
 Control Claude Code programmatically through visible Terminal.app windows on macOS.

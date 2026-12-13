@@ -1,3 +1,12 @@
+---
+name: "ningjingzhiyuande-cninfo-announcement-scraper"
+description: "Use this skill to pull CNINFO official disclosures and extract positive catalysts for A-share monitoring."
+description_zh: "使用此技能拉取巨潮资讯官方披露，并提取利好催化剂用于 A 股监控。"
+description_ar: "استخدم هذه المهارة لجلب الإفصاحات الرسمية من CNINFO واستخراج المحفزات الإيجابية لمراقبة أسهم A."
+description_ms: "Gunakan kemahiran ini untuk menarik pendedahan rasmi CNINFO dan mengekstrak pemangkin positif untuk pemantauan saham A."
+description_vi: "Sử dụng kỹ năng này để lấy các công bố chính thức từ CNINFO và trích xuất các yếu tố tích cực cho việc theo dõi cổ phiếu A-share."
+---
+
 # cninfo-announcement-scraper
 
 Use this skill to pull CNINFO official disclosures and extract positive catalysts for A-share monitoring.

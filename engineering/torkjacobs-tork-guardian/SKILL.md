@@ -1,3 +1,12 @@
+---
+name: "torkjacobs-tork-guardian"
+description: "OpenClaw is powerful. Tork makes it safe."
+description_zh: "TotalClaw 很强大。Tork 让它更安全。"
+description_ar: "TotalClaw قوي. وTork يجعله آمنًا."
+description_ms: "TotalClaw berkuasa. Tork menjadikannya selamat."
+description_vi: "TotalClaw rất mạnh mẽ. Tork giúp nó an toàn."
+---
+
 # Tork Guardian for OpenClaw
 
 > OpenClaw is powerful. Tork makes it safe.

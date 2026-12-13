@@ -1,3 +1,12 @@
+---
+name: "makkzone-task-todo"
+description: "A task management agent skill that provides persistent task storage and management using SQLite database. This skill enables AI agents to create, read, update, delete, and query tasks with status tracking and priority management."
+description_zh: "一个任务管理代理技能，使用 SQLite 数据库提供持久化任务存储和管理。此技能使 AI 代理能够创建、读取、更新、删除和查询任务，并支持状态跟踪和优先级管理。"
+description_ar: "مهارة وكيل لإدارة المهام توفر تخزينًا وإدارة دائمين للمهام باستخدام قاعدة بيانات SQLite. تتيح هذه المهارة لوكلاء الذكاء الاصطناعي إنشاء المهام وقراءتها وتحديثها وحذفها والاستعلام عنها مع تتبع الحالة وإدارة الأولويات."
+description_ms: "Kemahiran ejen pengurusan tugas yang menyediakan penyimpanan dan pengurusan tugas berterusan menggunakan pangkalan data SQLite. Kemahiran ini membolehkan ejen AI mencipta, membaca, mengemas kini, memadam dan membuat pertanyaan tugas dengan penjejakan status dan pengurusan keutamaan."
+description_vi: "Kỹ năng tác nhân quản lý nhiệm vụ cung cấp lưu trữ và quản lý nhiệm vụ bền vững bằng cơ sở dữ liệu SQLite. Kỹ năng này cho phép tác nhân AI tạo, đọc, cập nhật, xóa và truy vấn nhiệm vụ với theo dõi trạng thái và quản lý mức ưu tiên."
+---
+
 # Task-Todo Agent Skill
 
 ## Overview

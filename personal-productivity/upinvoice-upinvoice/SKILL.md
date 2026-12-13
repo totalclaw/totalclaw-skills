@@ -1,3 +1,12 @@
+---
+name: "upinvoice-upinvoice"
+description: "This skill allows any OpenClaw-powered agent to extract structured JSON data from invoice images or PDFs using the UpInvoice.eu AI service. It is designed to be the fastest and most cost-effective way to automate invoice processing for ERP systems."
+description_zh: "此技能允许任何由 TotalClaw 驱动的代理使用 UpInvoice.eu AI 服务从发票图像或 PDF 中提取结构化 JSON 数据。它旨在成为为 ERP 系统自动化发票处理的最快、最具成本效益的方式。"
+description_ar: "تتيح هذه المهارة لأي وكيل يعمل بـ TotalClaw استخراج بيانات JSON منظمة من صور الفواتير أو ملفات PDF باستخدام خدمة UpInvoice.eu للذكاء الاصطناعي. وهي مصممة لتكون أسرع وأكثر الطرق فعالية من حيث التكلفة لأتمتة معالجة الفواتير لأنظمة ERP."
+description_ms: "Kemahiran ini membolehkan mana-mana ejen berkuasa TotalClaw mengekstrak data JSON berstruktur daripada imej invois atau PDF menggunakan perkhidmatan AI UpInvoice.eu. Ia direka bentuk sebagai cara terpantas dan paling kos efektif untuk mengautomasikan pemprosesan invois bagi sistem ERP."
+description_vi: "Kỹ năng này cho phép bất kỳ tác nhân nào được hỗ trợ bởi TotalClaw trích xuất dữ liệu JSON có cấu trúc từ hình ảnh hóa đơn hoặc PDF bằng dịch vụ AI UpInvoice.eu. Được thiết kế để trở thành cách nhanh nhất và tiết kiệm chi phí nhất nhằm tự động hóa xử lý hóa đơn cho hệ thống ERP."
+---
+
 # UpInvoice: Invoice AI Processing Skill
 
 This skill allows any OpenClaw-powered agent to extract structured JSON data from invoice images or PDFs using the [UpInvoice.eu](https://upinvoice.eu) AI service. It is designed to be the fastest and most cost-effective way to automate invoice processing for ERP systems.

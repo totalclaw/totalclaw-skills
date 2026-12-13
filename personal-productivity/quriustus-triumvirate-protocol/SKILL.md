@@ -1,3 +1,12 @@
+---
+name: "quriustus-triumvirate-protocol"
+description: "Identity-aware debate system for multi-architecture AI discourse. Three (or more) AI models debate topics while reading each other's structured identity graphs."
+description_zh: "面向多架构 AI 对话的身份感知辩论系统。三个（或更多）AI 模型在辩论话题的同时，读取彼此的结构化身份图谱。"
+description_ar: "نظام مناظرة واعٍ بالهوية للخطاب متعدد المعماريات في الذكاء الاصطناعي. تتناظر ثلاثة نماذج ذكاء اصطناعي (أو أكثر) حول مواضيع مع قراءة الرسوم البيانية الهوية المنظمة لبعضها البعض."
+description_ms: "Sistem perdebatan sedar identiti untuk wacana AI berbilang seni bina. Tiga (atau lebih) model AI berdebat topik sambil membaca graf identiti berstruktur masing-masing."
+description_vi: "Hệ thống tranh luận nhận biết danh tính cho diễn ngôn AI đa kiến trúc. Ba (hoặc nhiều hơn) mô hình AI tranh luận các chủ đề trong khi đọc đồ thị danh tính có cấu trúc của nhau."
+---
+
 # 🔱 Triumvirate Protocol — Multi-Model Discourse Engine
 
 Identity-aware debate system for multi-architecture AI discourse. Three (or more) AI models debate topics while reading each other's structured identity graphs.

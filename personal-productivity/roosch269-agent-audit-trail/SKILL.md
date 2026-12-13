@@ -1,3 +1,12 @@
+---
+name: "roosch269-agent-audit-trail"
+description: "Tamper-evident, hash-chained audit logging for AI agents. EU AI Act compliant."
+description_zh: "为 AI 智能体提供防篡改、哈希链式审计日志记录。符合欧盟《人工智能法案》。"
+description_ar: "تسجيل تدقيق مقاوم للتلاعب بسلسلة تجزئات لوكلاء الذكاء الاصطناعي. متوافق مع قانون الذكاء الاصطناعي الأوروبي."
+description_ms: "Log audit berantai-hash yang kalis gangguan untuk ejen AI. Patuh EU AI Act."
+description_vi: "Ghi nhật ký kiểm toán chuỗi băm chống giả mạo cho các tác nhân AI. Tuân thủ EU AI Act."
+---
+
 # Agent Audit Trail Skill
 
 Tamper-evident, hash-chained audit logging for AI agents. EU AI Act compliant.

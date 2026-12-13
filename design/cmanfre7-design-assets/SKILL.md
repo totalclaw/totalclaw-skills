@@ -1,3 +1,12 @@
+---
+name: "cmanfre7-design-assets"
+description: "Create and edit graphic design assets: icons, favicons, images, and color systems."
+description_zh: "创建和编辑平面设计素材：图标、网站图标、图像和配色系统。"
+description_ar: "أنشئ وحرّر أصول التصميم الجرافيكي: الأيقونات وأيقونات الموقع والصور وأنظمة الألوان."
+description_ms: "Cipta dan sunting aset reka bentuk grafik: ikon, favicon, imej dan sistem warna."
+description_vi: "Tạo và chỉnh sửa tài sản thiết kế đồ họa: biểu tượng, favicon, hình ảnh và hệ thống màu."
+---
+
 # design-assets
 
 Create and edit graphic design assets: icons, favicons, images, and color systems.

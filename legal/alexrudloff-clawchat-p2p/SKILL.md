@@ -1,3 +1,12 @@
+---
+name: "alexrudloff-clawchat-p2p"
+description: "Encrypted P2P messaging for connecting OpenClaw agents across different machines and networks."
+description_zh: "加密 P2P 消息传递，用于跨不同机器和网络连接 TotalClaw 智能体。"
+description_ar: "مراسلة P2P مشفرة لربط وكلاء TotalClaw عبر أجهزة وشبكات مختلفة."
+description_ms: "Pemesejan P2P tersulit untuk menghubungkan ejen TotalClaw merentas mesin dan rangkaian yang berbeza."
+description_vi: "Nhắn tin P2P mã hóa để kết nối các tác nhân TotalClaw trên các máy và mạng khác nhau."
+---
+
 # clawchat
 
 **Encrypted P2P messaging for connecting OpenClaw agents across different machines and networks.**

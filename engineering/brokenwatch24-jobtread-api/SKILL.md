@@ -1,3 +1,12 @@
+---
+name: "brokenwatch24-jobtread-api"
+description: "This skill lets you operate JobTread entirely through openclaw using the Pave-based API at https://api.jobtread.com/pave. Every request is a single POST with a query object that mirrors GraphQL-style expressions, and you decide which fields you want back. With the right grant key, you can create and manage accounts (customers/vendors), jobs, documents, tasks, locations, custom fields, documents, and even subscribe to webhooks for live updates."
+description_zh: "此技能让你完全通过 TotalClaw 操作 JobTread，使用基于 Pave 的 API（https://api.jobtread.com/pave）。每个请求都是一次 POST，携带一个镜像 GraphQL 风格表达式的查询对象，由你决定返回哪些字段。凭借正确的授权密钥，你可以创建和管理账户（客户/供应商）、任务、文档、待办事项、位置、自定义字段、文档，甚至订阅 webhook 以获取实时更新。"
+description_ar: "تتيح لك هذه المهارة تشغيل JobTread بالكامل عبر TotalClaw باستخدام واجهة API المبنية على Pave على https://api.jobtread.com/pave. كل طلب هو POST واحد مع كائن استعلام يحاكي تعبيرات بنمط GraphQL، وأنت تحدد الحقول التي تريد إرجاعها. باستخدام مفتاح منح مناسب، يمكنك إنشاء وإدارة الحسابات (العملاء/الموردين) والوظائف والمستندات والمهام والمواقع والحقول المخصصة والمستندات، وحتى الاشتراك في webhooks للتحديثات المباشرة."
+description_ms: "Kemahiran ini membolehkan anda mengendalikan JobTread sepenuhnya melalui TotalClaw menggunakan API berasaskan Pave di https://api.jobtread.com/pave. Setiap permintaan ialah satu POST dengan objek pertanyaan yang mencerminkan ungkapan gaya GraphQL, dan anda menentukan medan yang anda mahu kembalikan. Dengan kunci geran yang betul, anda boleh mencipta dan mengurus akaun (pelanggan/vendor), kerja, dokumen, tugasan, lokasi, medan tersuai, dokumen dan juga melanggan webhook untuk kemas kini langsung."
+description_vi: "Kỹ năng này cho phép bạn vận hành toàn bộ JobTread thông qua TotalClaw bằng API dựa trên Pave tại https://api.jobtread.com/pave. Mỗi yêu cầu là một POST duy nhất với đối tượng truy vấn mô phỏng biểu thức kiểu GraphQL, và bạn quyết định các trường muốn nhận về. Với grant key phù hợp, bạn có thể tạo và quản lý tài khoản (khách hàng/nhà cung cấp), công việc, tài liệu, nhiệm vụ, địa điểm, trường tùy chỉnh, tài liệu, và thậm chí đăng ký webhook để nhận cập nhật trực tiếp."
+---
+
 # Skill: JobTread via Pave Query API
 
 ## Summary

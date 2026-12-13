@@ -1,3 +1,12 @@
+---
+name: "imraxy-auto-context-manager"
+description: "AI-powered automatic project context management. Detects which project the user is referring to and maintains context awareness."
+description_zh: "AI 驱动的自动项目上下文管理。检测用户所指的项目并保持上下文感知。"
+description_ar: "إدارة سياق المشروع تلقائيًا بالذكاء الاصطناعي. يكتشف المشروع الذي يشير إليه المستخدم ويحافظ على الوعي بالسياق."
+description_ms: "Pengurusan konteks projek automatik berkuasa AI. Mengesan projek yang dimaksudkan oleh pengguna dan mengekalkan kesedaran konteks."
+description_vi: "Quản lý ngữ cảnh dự án tự động bằng AI. Phát hiện dự án mà người dùng đang đề cập và duy trì nhận thức về ngữ cảnh."
+---
+
 # Auto Context Manager
 
 AI-powered automatic project context management. Detects which project the user is referring to and maintains context awareness.

@@ -1,3 +1,12 @@
+---
+name: "ryudi84-sovereign-project-setup-wizard"
+description: "An interactive project scaffolding tool that generates complete, production-ready project structures for Node.js, Python, Go, and Rust with proper .gitignore, README, CI/CD configurations, and Dockerfiles."
+description_zh: "一个交互式项目脚手架工具，可为 Node.js、Python、Go 和 Rust 生成完整、可用于生产的项目结构，包含规范的 .gitignore、README、CI/CD 配置和 Dockerfile。"
+description_ar: "أداة تفاعلية لهيكلة المشاريع تُنشئ هياكل مشاريع كاملة جاهزة للإنتاج لـ Node.js وPython وGo وRust مع ملفات .gitignore وREADME وتكوينات CI/CD وDockerfiles مناسبة."
+description_ms: "Alat perancah projek interaktif yang menjana struktur projek lengkap dan sedia produksi untuk Node.js, Python, Go dan Rust dengan .gitignore, README, konfigurasi CI/CD dan Dockerfile yang betul."
+description_vi: "Công cụ tạo khung dự án tương tác tạo ra cấu trúc dự án hoàn chỉnh, sẵn sàng cho production cho Node.js, Python, Go và Rust với .gitignore, README, cấu hình CI/CD và Dockerfile phù hợp."
+---
+
 # Project Setup Wizard
 
 An interactive project scaffolding tool that generates complete, production-ready

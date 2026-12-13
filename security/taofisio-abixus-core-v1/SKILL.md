@@ -1,3 +1,12 @@
+---
+name: "taofisio-abixus-core-v1"
+description: "A high-performance validation layer for autonomous agent consistency on Polygon PoS."
+description_zh: "面向 Polygon PoS 上自主智能体一致性的高性能验证层。"
+description_ar: "طبقة تحقق عالية الأداء لاتساق الوكلاء المستقلين على Polygon PoS."
+description_ms: "Lapisan pengesahan berprestasi tinggi untuk konsistensi ejen autonomi pada Polygon PoS."
+description_vi: "Một lớp xác thực hiệu suất cao cho tính nhất quán của tác nhân tự trị trên Polygon PoS."
+---
+
 # ABIXUS Deterministic Oracle
 A high-performance validation layer for autonomous agent consistency on Polygon PoS.
 

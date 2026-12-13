@@ -1,3 +1,12 @@
+---
+name: "k66inthesky-stable-layer-sdk"
+description: "A TypeScript SDK for interacting with the Stable Layer protocol on the Sui blockchain. It supports minting and burning stablecoins, and claiming yield farming rewards."
+description_zh: "一个用于与 Sui 区块链上的 Stable Layer 协议交互的 TypeScript SDK。它支持稳定币的铸造和销毁，以及领取收益耕作奖励。"
+description_ar: "حزمة تطوير TypeScript للتفاعل مع بروتوكول Stable Layer على سلسلة Sui. تدعم سك العملات المستقرة وحرقها والمطالبة بمكافآت زراعة العائد."
+description_ms: "SDK TypeScript untuk berinteraksi dengan protokol Stable Layer pada rantaian blok Sui. Ia menyokong pencetakan dan pembakaran stablecoin, serta menuntut ganjaran pertanian hasil."
+description_vi: "Một SDK TypeScript để tương tác với giao thức Stable Layer trên blockchain Sui. Nó hỗ trợ đúc và đốt stablecoin, và nhận phần thưởng yield farming."
+---
+
 # Stable Layer SDK
 
 A TypeScript SDK for interacting with the Stable Layer protocol on the Sui blockchain. It supports minting and burning stablecoins, and claiming yield farming rewards.

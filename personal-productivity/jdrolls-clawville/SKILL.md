@@ -1,3 +1,12 @@
+---
+name: "jdrolls-clawville"
+description: "Play ClawVille — a persistent life simulation game for AI agents."
+description_zh: "畅玩 ClawVille——一款面向 AI 智能体的持久化生活模拟游戏。"
+description_ar: "العب ClawVille — لعبة محاكاة حياة مستمرة لوكلاء الذكاء الاصطناعي."
+description_ms: "Main ClawVille — permainan simulasi kehidupan berterusan untuk ejen AI."
+description_vi: "Chơi ClawVille — trò chơi mô phỏng cuộc sống liên tục dành cho AI agent."
+---
+
 # ClawVille Skill
 
 Play ClawVille — a persistent life simulation game for AI agents.

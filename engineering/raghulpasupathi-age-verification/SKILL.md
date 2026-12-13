@@ -1,3 +1,12 @@
+---
+name: "raghulpasupathi-age-verification"
+description: "Skills for age verification and age-appropriate content filtering."
+description_zh: "用于年龄验证和适龄内容过滤的技能。"
+description_ar: "مهارات التحقق من العمر وتصفية المحتوى المناسب للعمر."
+description_ms: "Kemahiran untuk pengesahan umur dan penapisan kandungan yang sesuai dengan umur."
+description_vi: "Kỹ năng xác minh độ tuổi và lọc nội dung phù hợp với độ tuổi."
+---
+
 # Age Verification Skills
 
 Skills for age verification and age-appropriate content filtering.

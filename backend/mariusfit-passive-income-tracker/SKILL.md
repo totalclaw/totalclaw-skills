@@ -1,3 +1,12 @@
+---
+name: "mariusfit-passive-income-tracker"
+description: "Track all your passive income crypto apps from one place. Unified dashboard showing daily earnings, payout history, and USD/EUR totals across Grass.io, Storj, Mysterium, Honeygain, EarnApp, and more."
+description_zh: "在一个地方追踪你所有的被动收入加密应用。统一仪表盘展示 Grass.io、Storj、Mysterium、Honeygain、EarnApp 等平台的每日收益、付款历史和美元/欧元总额。"
+description_ar: "تتبّع جميع تطبيقات العملات المشفرة للدخل السلبي من مكان واحد. لوحة تحكم موحّدة تعرض الأرباح اليومية وسجل المدفوعات والإجماليات بالدولار الأمريكي واليورو عبر Grass.io وStorj وMysterium وHoneygain وEarnApp وغيرها."
+description_ms: "Jejaki semua aplikasi kripto pendapatan pasif anda dari satu tempat. Papan pemuka bersepadu yang memaparkan pendapatan harian, sejarah pembayaran dan jumlah USD/EUR merentas Grass.io, Storj, Mysterium, Honeygain, EarnApp dan banyak lagi."
+description_vi: "Theo dõi tất cả ứng dụng tiền mã hóa thu nhập thụ động của bạn từ một nơi. Bảng điều khiển hợp nhất hiển thị thu nhập hàng ngày, lịch sử thanh toán và tổng USD/EUR trên Grass.io, Storj, Mysterium, Honeygain, EarnApp và nhiều hơn nữa."
+---
+
 # Passive Income Tracker — Bandwidth & Crypto Earnings Dashboard
 
 Track all your passive income crypto apps from one place. Unified dashboard showing daily earnings, payout history, and USD/EUR totals across Grass.io, Storj, Mysterium, Honeygain, EarnApp, and more.

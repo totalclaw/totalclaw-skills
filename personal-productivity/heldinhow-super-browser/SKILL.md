@@ -1,3 +1,12 @@
+---
+name: "heldinhow-super-browser"
+description: "The ultimate browser automation framework. Combines the best of 8 top-rated browser skills."
+description_zh: "终极浏览器自动化框架。融合了 8 个顶级浏览器技能的最佳之处。"
+description_ar: "إطار العمل النهائي لأتمتة المتصفح. يجمع أفضل ما في 8 مهارات متصفح مصنفة ضمن الأعلى تقييماً."
+description_ms: "Rangka kerja automasi pelayar terbaik. Menggabungkan yang terbaik daripada 8 kemahiran pelayar teratas."
+description_vi: "Khung tự động hóa trình duyệt tối thượng. Kết hợp những gì tốt nhất của 8 kỹ năng trình duyệt hàng đầu."
+---
+
 # Super Browser Automation
 
 **The ultimate browser automation framework.** Combines the best of 8 top-rated browser skills.

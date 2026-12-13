@@ -1,3 +1,12 @@
+---
+name: "hugosbl-legal-docs-fr"
+description: "Générateur de documents juridiques français pour freelances/micro-entrepreneurs. Génère des CGV, mentions légales, contrats de prestation et devis en HTML."
+description_zh: "面向自由职业者/微型企业家的法国法律文件生成器。以 HTML 格式生成通用销售条款、法律声明、服务合同和报价单。"
+description_ar: "مولّد مستندات قانونية فرنسية للمستقلين/أصحاب المشاريع الصغيرة. يُنشئ الشروط العامة والإشعارات القانونية وعقود الخدمة وعروض الأسعار بصيغة HTML."
+description_ms: "Penjana dokumen undang-undang Perancis untuk pekerja bebas/mikro-usahawan. Menjana CGV, notis undang-undang, kontrak perkhidmatan dan sebut harga dalam HTML."
+description_vi: "Trình tạo tài liệu pháp lý tiếng Pháp cho freelancer/micro-doanh nghiệp. Tạo CGV, thông báo pháp lý, hợp đồng dịch vụ và báo giá bằng HTML."
+---
+
 # Legal Docs FR
 
 Générateur de documents juridiques français pour freelances/micro-entrepreneurs.

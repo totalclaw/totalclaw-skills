@@ -1,3 +1,12 @@
+---
+name: "weiyangzen-b3ehive"
+description: "Enable competitive code generation where three isolated AI agents implement the same functionality, evaluate each other objectively, and deliver the optimal solution through data-driven selection."
+description_zh: "启用竞争性代码生成：三个相互隔离的 AI 代理实现同一功能，彼此客观评估，并通过数据驱动选择交付最优方案。"
+description_ar: "فعِّل توليد شيفرة تنافسيًا حيث ينفّذ ثلاثة وكلاء ذكاء اصطناعي معزولين الوظيفة نفسها، ويقيّم كل منهم الآخر بموضوعية، ويقدّمون الحل الأمثل عبر اختيار قائم على البيانات."
+description_ms: "Dayakan penjanaan kod berdaya saing di mana tiga ejen AI terasing melaksanakan fungsi yang sama, menilai satu sama lain secara objektif dan menyampaikan penyelesaian optimum melalui pemilihan berasaskan data."
+description_vi: "Cho phép tạo mã cạnh tranh trong đó ba tác nhân AI độc lập triển khai cùng một chức năng, đánh giá lẫn nhau một cách khách quan và mang lại giải pháp tối ưu thông qua lựa chọn dựa trên dữ liệu."
+---
+
 # b3ehive Skill Specification
 ## PCTF-Compliant Multi-Agent Competition System
 

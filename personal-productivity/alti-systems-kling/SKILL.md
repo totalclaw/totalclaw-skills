@@ -1,3 +1,12 @@
+---
+name: "alti-systems-kling"
+description: "Generate AI videos using Kling 2.6 (via Kie.ai)."
+description_zh: "使用Kling 2.6（通过Kie.ai）生成AI视频。"
+description_ar: "إنشاء فيديوهات بالذكاء الاصطناعي باستخدام Kling 2.6 (عبر Kie.ai)."
+description_ms: "Hasilkan video AI menggunakan Kling 2.6 (melalui Kie.ai)."
+description_vi: "Tạo video AI bằng Kling 2.6 (qua Kie.ai)."
+---
+
 # Kling Video Generation Skill
 
 Generate AI videos using Kling 2.6 (via Kie.ai).

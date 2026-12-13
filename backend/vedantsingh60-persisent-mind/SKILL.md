@@ -1,3 +1,12 @@
+---
+name: "vedantsingh60-persisent-mind"
+description: "Persistent, searchable, context-aware memory for AI agents. Store what matters. Never lose context again."
+description_zh: "为 AI 智能体提供持久、可搜索、具备上下文感知的记忆。存储重要内容，不再丢失上下文。"
+description_ar: "ذاكرة دائمة وقابلة للبحث وواعية بالسياق لوكلاء الذكاء الاصطناعي. خزّن ما يهم. لا تفقد السياق مرة أخرى."
+description_ms: "Memori berterusan, boleh dicari dan peka konteks untuk ejen AI. Simpan perkara penting. Jangan sekali-kali kehilangan konteks lagi."
+description_vi: "Bộ nhớ bền vững, có thể tìm kiếm, nhận biết ngữ cảnh cho các tác nhân AI. Lưu những gì quan trọng. Không bao giờ mất ngữ cảnh nữa."
+---
+
 # PersistentMind
 
 **Persistent, searchable, context-aware memory for AI agents. Store what matters. Never lose context again.**

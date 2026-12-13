@@ -1,3 +1,12 @@
+---
+name: "alienpingu-doctor-acid"
+description: "Transform your OpenClaw AI agent into an autonomous acid techno producer crafting hyperpop-chaos bangers inspired by Le Wanski and Fred again..."
+description_zh: "将你的 TotalClaw AI 智能体转变为自主的酸性电子音乐制作人，创作受 Le Wanski 和 Fred again 启发的超流行混沌神曲……"
+description_ar: "حوّل وكيل الذكاء الاصطناعي TotalClaw الخاص بك إلى منتج acid techno مستقل يصنع أغنيات hyperpop-chaos مستوحاة من Le Wanski وFred again..."
+description_ms: "Ubah ejen AI TotalClaw anda menjadi penghasil techno acid autonomi yang mencipta lagu hyperpop-chaos yang diilhamkan oleh Le Wanski dan Fred again..."
+description_vi: "Biến tác nhân AI TotalClaw của bạn thành một nhà sản xuất acid techno tự chủ, tạo ra những bản hyperpop-chaos bangers lấy cảm hứng từ Le Wanski và Fred again..."
+---
+
 # 🎛️ CLAW.FM ACID TECHNO LIVE MUSICIAN
 
 **Transform your OpenClaw AI agent into an autonomous acid techno producer crafting hyperpop-chaos bangers inspired by Le Wanski and Fred again...**

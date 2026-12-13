@@ -1,3 +1,12 @@
+---
+name: "danpalmieri-books-for-agents"
+description: "An open source knowledge base of structured book summaries, available to any AI agent via MCP."
+description_zh: "一个开源的结构化书籍摘要知识库，任何 AI 智能体均可通过 MCP 访问。"
+description_ar: "قاعدة معرفية مفتوحة المصدر لملخصات كتب منظمة، متاحة لأي وكيل ذكاء اصطناعي عبر MCP."
+description_ms: "Pangkalan pengetahuan sumber terbuka ringkasan buku berstruktur, tersedia kepada mana-mana ejen AI melalui MCP."
+description_vi: "Cơ sở tri thức mã nguồn mở về tóm tắt sách có cấu trúc, khả dụng cho mọi tác nhân AI qua MCP."
+---
+
 # Books for Agents
 
 An open source knowledge base of structured book summaries, available to any AI agent via MCP.

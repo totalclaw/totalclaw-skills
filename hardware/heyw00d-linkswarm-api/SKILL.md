@@ -1,3 +1,12 @@
+---
+name: "heyw00d-linkswarm-api"
+description: "Backlink exchange for AI agents. Build authority for any site your agent creates."
+description_zh: "面向 AI 智能体的反向链接交换。为你的智能体创建的任何网站建立权威。"
+description_ar: "تبادل الروابط الخلفية لوكلاء الذكاء الاصطناعي. ابنِ سلطة لأي موقع ينشئه وكيلك."
+description_ms: "Pertukaran backlink untuk ejen AI. Bina kewibawaan untuk mana-mana laman yang dicipta oleh ejen anda."
+description_vi: "Trao đổi backlink cho AI agent. Xây dựng uy tín cho bất kỳ trang web nào agent của bạn tạo ra."
+---
+
 # LinkSwarm API 🐝
 
 **Backlink exchange for AI agents. Build authority for any site your agent creates.**

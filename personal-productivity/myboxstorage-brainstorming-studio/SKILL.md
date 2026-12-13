@@ -1,4 +1,13 @@
-﻿# 🧠 Skill Router (Skill Orchestrator)
+﻿---
+name: "myboxstorage-brainstorming-studio"
+description: "An explainable, deterministic meta-skill that decides which skill to use, how to use it, and whether it is safe — before anything runs. Skill Router operates as a decision and governance layer above all other skills. It inventories available skills, scores them transparently, applies safety gates, and orchestrates the optimal execution strategy — always with user visibility and control."
+description_zh: "一个可解释、确定性的元技能，在任何内容运行之前决定使用哪个技能、如何使用它以及它是否安全。Skill Router 作为所有其他技能之上的决策和治理层运行。它盘点可用技能，透明地为其评分，应用安全门控，并编排最优执行策略——始终让用户可见并可控。"
+description_ar: "مهارة وصفية حتمية قابلة للتفسير تقرر أي مهارة تُستخدم، وكيف تُستخدم، وما إذا كانت آمنة — قبل تشغيل أي شيء. يعمل Skill Router كطبقة قرار وحوكمة فوق جميع المهارات الأخرى. يجرد المهارات المتاحة، ويقيّمها بشفافية، ويطبق بوابات أمان، وينسق استراتيجية التنفيذ المثلى — دائمًا مع إتاحة الرؤية والتحكم للمستخدم."
+description_ms: "Kemahiran meta yang boleh dijelaskan dan deterministik yang memutuskan kemahiran mana untuk digunakan, cara menggunakannya, dan sama ada ia selamat — sebelum apa-apa dijalankan. Skill Router beroperasi sebagai lapisan keputusan dan tadbir urus di atas semua kemahiran lain. Ia menyenaraikan kemahiran yang tersedia, menilai mereka secara telus, menggunakan pintu keselamatan, dan mengatur strategi pelaksanaan optimum — sentiasa dengan keterlihatan dan kawalan pengguna."
+description_vi: "Một siêu kỹ năng có thể giải thích và mang tính tất định, quyết định nên dùng kỹ năng nào, dùng thế nào và liệu có an toàn không — trước khi bất cứ thứ gì chạy. Skill Router hoạt động như một lớp quyết định và quản trị phía trên tất cả các kỹ năng khác. Nó kiểm kê các kỹ năng sẵn có, chấm điểm chúng một cách minh bạch, áp dụng các cổng an toàn và điều phối chiến lược thực thi tối ưu — luôn với sự hiển thị và kiểm soát của người dùng."
+---
+
+# 🧠 Skill Router (Skill Orchestrator)
 **An explainable, deterministic meta-skill that decides _which_ skill to use, _how_ to use it, and _whether_ it is safe — before anything runs.**
 Skill Router operates as a **decision and governance layer above all other skills**.
 It inventories available skills, scores them transparently, applies safety gates, and orchestrates the optimal execution strategy — always with user visibility and control.

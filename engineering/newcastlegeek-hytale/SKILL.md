@@ -1,3 +1,12 @@
+---
+name: "newcastlegeek-hytale"
+description: "Manage a local Hytale dedicated server using the official downloader and screen."
+description_zh: "使用官方下载器和 screen 管理本地 Hytale 专用服务器。"
+description_ar: "إدارة خادم Hytale محلي مخصص باستخدام أداة التنزيل الرسمية وscreen."
+description_ms: "Urus pelayan khusus Hytale tempatan menggunakan pemuat turun rasmi dan screen."
+description_vi: "Quản lý máy chủ Hytale chuyên dụng cục bộ bằng trình tải xuống chính thức và screen."
+---
+
 # Hytale Server Skill
 
 Manage a local Hytale dedicated server using the official downloader and screen.

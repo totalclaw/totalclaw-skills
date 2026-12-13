@@ -1,3 +1,12 @@
+---
+name: "raghulpasupathi-image-detection"
+description: "Skills for analyzing and detecting AI-generated images."
+description_zh: "用于分析和检测 AI 生成图像的技能。"
+description_ar: "مهارات لتحليل الصور المولّدة بالذكاء الاصطناعي واكتشافها."
+description_ms: "Kemahiran untuk menganalisis dan mengesan imej yang dijana AI."
+description_vi: "Kỹ năng phân tích và phát hiện hình ảnh do AI tạo ra."
+---
+
 # Image Detection Skills
 
 Skills for analyzing and detecting AI-generated images.

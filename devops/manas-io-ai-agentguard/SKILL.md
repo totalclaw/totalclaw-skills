@@ -1,3 +1,12 @@
+---
+name: "manas-io-ai-agentguard"
+description: "AgentGuard is a comprehensive security monitoring skill that watches over agent operations, detecting suspicious behavior, logging communications, and providing actionable security reports."
+description_zh: "AgentGuard是一款全面的安全监控技能，可监视智能体操作、检测可疑行为、记录通信，并提供可操作的安全报告。"
+description_ar: "AgentGuard مهارة شاملة للمراقبة الأمنية تراقب عمليات الوكيل، وتكتشف السلوك المشبوه، وتسجل الاتصالات، وتقدم تقارير أمنية قابلة للتنفيذ."
+description_ms: "AgentGuard ialah kemahiran pemantauan keselamatan menyeluruh yang mengawasi operasi ejen, mengesan tingkah laku mencurigakan, merekod komunikasi dan menyediakan laporan keselamatan yang boleh diambil tindakan."
+description_vi: "AgentGuard là một kỹ năng giám sát bảo mật toàn diện theo dõi hoạt động của tác nhân, phát hiện hành vi đáng ngờ, ghi nhật ký liên lạc và cung cấp báo cáo bảo mật có thể hành động."
+---
+
 # AgentGuard - Security Monitoring Skill
 
 **Version:** 1.0.0  

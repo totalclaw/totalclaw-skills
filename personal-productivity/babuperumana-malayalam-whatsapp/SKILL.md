@@ -1,3 +1,12 @@
+---
+name: "babuperumana-malayalam-whatsapp"
+description: "WhatsApp വഴി വരുന്ന മലയാളം / Manglish സന്ദേശങ്ങൾ ശരിയായി മനസ്സിലാക്കി, സാംസ്കാരികമായി വിനയത്തോടെ മറുപടി നൽകാനുള്ള skill."
+description_zh: "理解通过 WhatsApp 收到的马拉雅拉姆语/Manglish 消息，并以符合文化礼仪的谦逊方式回复的技能。"
+description_ar: "مهارة لفهم رسائل المالايالامية / Manglish الواردة عبر WhatsApp فهمًا صحيحًا والرد عليها بأدب يراعي الثقافة."
+description_ms: "Skill untuk memahami dengan betul mesej Malayalam / Manglish yang diterima melalui WhatsApp dan membalas dengan sopan secara budaya."
+description_vi: "Skill hiểu đúng các tin nhắn tiếng Malayalam / Manglish đến qua WhatsApp và trả lời một cách lịch sự, phù hợp văn hóa."
+---
+
 # Malayalam WhatsApp Skill (മലയാളം വാട്സ്അപ്പ് കഴിവ്)
 
 WhatsApp വഴി വരുന്ന മലയാളം / Manglish സന്ദേശങ്ങൾ

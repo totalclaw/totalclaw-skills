@@ -1,3 +1,12 @@
+---
+name: "kesslerio-imagemagick"
+description: "Comprehensive ImageMagick operations for image manipulation in Moltbot."
+description_zh: "在 Moltbot 中进行全面的 ImageMagick 图像操作。"
+description_ar: "عمليات ImageMagick شاملة لمعالجة الصور في Moltbot."
+description_ms: "Operasi ImageMagick menyeluruh untuk manipulasi imej dalam Moltbot."
+description_vi: "Các thao tác ImageMagick toàn diện để xử lý hình ảnh trong Moltbot."
+---
+
 # ImageMagick Moltbot Skill
 
 Comprehensive ImageMagick operations for image manipulation in Moltbot.

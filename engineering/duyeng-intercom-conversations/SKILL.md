@@ -1,3 +1,12 @@
+---
+name: "duyeng-intercom-conversations"
+description: "Clawhub loads this Node module and calls default(input)."
+description_zh: "Clawhub 加载此 Node 模块并调用 default(input)。"
+description_ar: "يحمل Clawhub وحدة Node هذه ويستدعي default(input)."
+description_ms: "Clawhub memuatkan modul Node ini dan memanggil default(input)."
+description_vi: "Clawhub tải mô-đun Node này và gọi default(input)."
+---
+
 # Clawhub Skill: Intercom Conversations (Read)
 
 Clawhub loads this Node module and calls `default(input)`.

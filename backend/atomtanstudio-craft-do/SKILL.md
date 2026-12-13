@@ -1,3 +1,12 @@
+---
+name: "atomtanstudio-craft-do"
+description: "Complete REST API integration for Craft.do - the beautiful note-taking and document app."
+description_zh: "Craft.do 的完整 REST API 集成——精美的笔记与文档应用。"
+description_ar: "تكامل كامل مع REST API لتطبيق Craft.do — تطبيق الملاحظات والمستندات الجميل."
+description_ms: "Integrasi REST API lengkap untuk Craft.do - aplikasi nota dan dokumen yang cantik."
+description_vi: "Tích hợp API REST hoàn chỉnh cho Craft.do - ứng dụng ghi chú và tài liệu tuyệt đẹp."
+---
+
 # Craft.do Integration Skill
 
 Complete REST API integration for Craft.do - the beautiful note-taking and document app.

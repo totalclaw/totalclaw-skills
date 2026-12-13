@@ -1,3 +1,12 @@
+---
+name: "emptyopen-macos-desktop-control"
+description: "A high-fidelity automation bridge for macOS (Darwin) that enables agents to perceive the desktop state and execute precise mouse and keyboard interactions."
+description_zh: "面向 macOS（Darwin）的高保真自动化桥接，使智能体能够感知桌面状态并执行精确的鼠标和键盘交互。"
+description_ar: "جسر أتمتة عالي الدقة لنظام macOS (Darwin) يمكّن الوكلاء من إدراك حالة سطح المكتب وتنفيذ تفاعلات دقيقة بالفأرة ولوحة المفاتيح."
+description_ms: "Jambatan automasi berketepatan tinggi untuk macOS (Darwin) yang membolehkan ejen memahami keadaan desktop dan melaksanakan interaksi tetikus dan papan kekunci yang tepat."
+description_vi: "Cầu nối tự động hóa độ trung thực cao cho macOS (Darwin) cho phép tác nhân nhận biết trạng thái màn hình và thực hiện tương tác chuột, bàn phím chính xác."
+---
+
 # macOS Control Skill
 
 A high-fidelity automation bridge for macOS (Darwin) that enables agents to perceive the desktop state and execute precise mouse and keyboard interactions.

@@ -1,3 +1,12 @@
+---
+name: "tmansmann0-clawcierge"
+description: "Your Personal Concierge for the AI Age 🦀"
+description_zh: "你在AI时代的私人礼宾 🦀"
+description_ar: "خادمك الشخصي لعصر الذكاء الاصطناعي 🦀"
+description_ms: "Concierge Peribadi Anda untuk Era AI 🦀"
+description_vi: "Trợ lý riêng của bạn cho kỷ nguyên AI 🦀"
+---
+
 # Clawcierge SKILL.md
 
 > Your Personal Concierge for the AI Age 🦀

@@ -1,3 +1,12 @@
+---
+name: "autogame-17-auto-pr-merger"
+description: "This skill automates the workflow of checking out a GitHub PR, running tests, attempting to fix failures, and merging if successful."
+description_zh: "此技能自动化处理 GitHub PR 检出、运行测试、尝试修复失败并在成功后合并的工作流程。"
+description_ar: "تؤتمت هذه المهارة سير عمل سحب طلب GitHub PR وتشغيل الاختبارات ومحاولة إصلاح الإخفاقات والدمج عند النجاح."
+description_ms: "Kemahiran ini mengautomasikan aliran kerja menyemak PR GitHub, menjalankan ujian, cuba membetulkan kegagalan dan menggabungkan jika berjaya."
+description_vi: "Kỹ năng này tự động hóa quy trình kiểm tra một PR trên GitHub, chạy kiểm thử, cố gắng sửa các lỗi và hợp nhất nếu thành công."
+---
+
 # Auto PR Merger Skill
 
 This skill automates the workflow of checking out a GitHub PR, running tests, attempting to fix failures, and merging if successful.

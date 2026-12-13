@@ -1,3 +1,12 @@
+---
+name: "akivasolutions-plex-ctl"
+description: "Standalone CLI for controlling Plex Media Server and clients via the Plex API"
+description_zh: "用于通过 Plex API 控制 Plex Media Server 和客户端的独立 CLI"
+description_ar: "واجهة سطر أوامر مستقلة للتحكم في Plex Media Server والعملاء عبر Plex API"
+description_ms: "CLI kendiri untuk mengawal Plex Media Server dan klien melalui API Plex"
+description_vi: "CLI độc lập để điều khiển Plex Media Server và các client qua Plex API"
+---
+
 # plexctl — Plex Media Server Control
 
 > Standalone CLI for controlling Plex Media Server and clients via the Plex API

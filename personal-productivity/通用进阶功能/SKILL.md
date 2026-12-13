@@ -1,3 +1,12 @@
+---
+name: "通用进阶功能"
+description: "本技能包含 4 个数据看板提示词，适用于 通用进阶功能（通用）日常数据分析和汇报场景。提示词配合 Chart.js 构建深色主题 HTML 可视化看板，支持 CSV 数据文件接入。"
+description_en: "This skill includes 4 data dashboard prompts, suitable for general advanced features (general) daily data analysis and reporting scenarios. The prompts work with Chart.js to build dark-themed HTML visualization dashboards and support CSV data file integration."
+description_ar: "تتضمن هذه المهارة 4 مطالبات للوحات بيانات، مناسبة لسيناريوهات التحليل اليومي وإعداد التقارير في الميزات المتقدمة العامة. تُنشئ المطالبات مع Chart.js لوحات تصور HTML بسمة داكنة، وتدعم ربط ملفات بيانات CSV."
+description_ms: "Kemahiran ini mengandungi 4 gesaan papan pemuka data, sesuai untuk senario analisis dan pelaporan data harian ciri lanjutan (umum). Gesaan ini bekerjasama dengan Chart.js untuk membina papan pemuka visualisasi HTML bertema gelap, menyokong sambungan fail data CSV."
+description_vi: "Kỹ năng này gồm 4 lời nhắc bảng điều khiển dữ liệu, phù hợp cho các tình huống phân tích và báo cáo dữ liệu hàng ngày của tính năng nâng cao (tổng quát). Lời nhắc kết hợp với Chart.js để xây dựng bảng điều khiển trực quan HTML chủ đề tối, hỗ trợ kết nối tệp dữ liệu CSV."
+---
+
 # 通用进阶功能
 
 ## Metadata

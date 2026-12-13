@@ -1,3 +1,12 @@
+---
+name: "weiyangzen-geb-aesthetics"
+description: "Any formal system powerful enough to describe itself contains truths that cannot be proven within the system."
+description_zh: "任何强大到足以描述自身的正式系统，都包含无法在该系统内证明的真理。"
+description_ar: "أي نظام صوري قوي بما يكفي لوصف نفسه يحتوي على حقائق لا يمكن إثباتها داخل النظام."
+description_ms: "Mana-mana sistem formal yang cukup berkuasa untuk menerangkan dirinya sendiri mengandungi kebenaran yang tidak dapat dibuktikan dalam sistem itu."
+description_vi: "Bất kỳ hệ thống hình thức nào đủ mạnh để mô tả chính nó đều chứa những chân lý không thể chứng minh trong hệ thống đó."
+---
+
 # GEB Aesthetics Skill Specification
 ## Multi-Modal Creative Intelligence System
 

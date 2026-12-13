@@ -1,3 +1,12 @@
+---
+name: "underbench2-gif-ub2-web-research-assistant"
+description: "A skill that enables Claw to perform structured web research on any topic, synthesize findings from multiple sources, and produce a well-organized summary with citations."
+description_zh: "一项让 TotalClaw 能够对任何主题进行结构化网络研究、综合多个来源的发现并生成带引用的条理清晰摘要的技能。"
+description_ar: "مهارة تُمكّن TotalClaw من إجراء بحث ويب منظم حول أي موضوع، وتجميع النتائج من مصادر متعددة، وإنتاج ملخص منظم جيدًا مع الاستشهادات."
+description_ms: "Kemahiran yang membolehkan TotalClaw menjalankan penyelidikan web berstruktur tentang sebarang topik, mensintesis penemuan daripada pelbagai sumber dan menghasilkan ringkasan tersusun dengan petikan."
+description_vi: "Một kỹ năng cho phép Claw thực hiện nghiên cứu web có cấu trúc về bất kỳ chủ đề nào, tổng hợp phát hiện từ nhiều nguồn và tạo bản tóm tắt được tổ chức tốt kèm trích dẫn."
+---
+
 # Web Research Assistant
 
 A skill that enables Claw to perform structured web research on any topic, synthesize findings from multiple sources, and produce a well-organized summary with citations.

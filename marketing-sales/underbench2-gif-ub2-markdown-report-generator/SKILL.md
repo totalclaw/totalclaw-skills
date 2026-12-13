@@ -1,3 +1,12 @@
+---
+name: "underbench2-gif-ub2-markdown-report-generator"
+description: "A skill that enables Claw to compile information from multiple sources into a polished, well-structured Markdown report with tables, sections, and optional PDF export."
+description_zh: "一项让 Claw 将多个来源的信息汇编成一份精炼、结构良好的 Markdown 报告（含表格、章节和可选 PDF 导出）的技能。"
+description_ar: "مهارة تتيح لـ TotalClaw تجميع المعلومات من مصادر متعددة في تقرير Markdown مصقول ومنظم جيدًا مع جداول وأقسام وتصدير اختياري إلى PDF."
+description_ms: "Kemahiran yang membolehkan TotalClaw menyusun maklumat daripada pelbagai sumber menjadi laporan Markdown yang kemas dan tersusun dengan jadual, bahagian, dan eksport PDF pilihan."
+description_vi: "Một kỹ năng cho phép Claw tổng hợp thông tin từ nhiều nguồn thành một báo cáo Markdown chỉn chu, có cấu trúc tốt với bảng, các phần và tùy chọn xuất PDF."
+---
+
 # Markdown Report Generator
 
 A skill that enables Claw to compile information from multiple sources into a polished, well-structured Markdown report with tables, sections, and optional PDF export.

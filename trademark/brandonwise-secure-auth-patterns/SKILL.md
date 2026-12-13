@@ -1,3 +1,12 @@
+---
+name: "brandonwise-secure-auth-patterns"
+description: "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems."
+description_zh: "掌握身份验证与授权模式，包括 JWT、OAuth2、会话管理和 RBAC，以构建安全、可扩展的访问控制系统。"
+description_ar: "إتقان أنماط المصادقة والتفويض بما في ذلك JWT وOAuth2 وإدارة الجلسات وRBAC لبناء أنظمة تحكم في الوصول آمنة وقابلة للتوسع."
+description_ms: "Kuasai corak pengesahan dan kebenaran termasuk JWT, OAuth2, pengurusan sesi, dan RBAC untuk membina sistem kawalan akses yang selamat dan berskala."
+description_vi: "Nắm vững các mẫu xác thực và phân quyền bao gồm JWT, OAuth2, quản lý phiên và RBAC để xây dựng hệ thống kiểm soát truy cập an toàn, có thể mở rộng."
+---
+
 # Authentication & Authorization Patterns
 
 Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems.

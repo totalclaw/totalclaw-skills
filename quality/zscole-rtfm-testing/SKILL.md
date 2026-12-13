@@ -1,3 +1,12 @@
+---
+name: "zscole-rtfm-testing"
+description: "A documentation quality methodology that spawns fresh agents to validate whether docs are actually usable."
+description_zh: "一种文档质量方法论，会生成全新的智能体来验证文档是否真正可用。"
+description_ar: "منهجية لجودة التوثيق تُنشئ وكلاء جددًا للتحقق مما إذا كانت الوثائق قابلة للاستخدام فعليًا."
+description_ms: "Metodologi kualiti dokumentasi yang melahirkan ejen baharu untuk mengesahkan sama ada dokumentasi benar-benar boleh digunakan."
+description_vi: "Một phương pháp luận về chất lượng tài liệu, sinh ra các tác nhân mới để xác thực xem tài liệu có thực sự dùng được không."
+---
+
 # RTFM Testing
 
 A documentation quality methodology that spawns fresh agents to validate whether docs are actually usable.

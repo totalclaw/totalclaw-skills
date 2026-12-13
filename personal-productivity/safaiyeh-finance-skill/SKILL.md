@@ -1,3 +1,12 @@
+---
+name: "safaiyeh-finance-skill"
+description: "Personal finance memory layer. Parse statements, store transactions, query spending."
+description_zh: "个人财务记忆层。解析对账单、存储交易、查询支出。"
+description_ar: "طبقة ذاكرة للتمويل الشخصي. تحلل كشوف الحسابات وتخزن المعاملات وتستعلم عن الإنفاق."
+description_ms: "Lapisan memori kewangan peribadi. Huraikan penyata, simpan transaksi, pertanyaan perbelanjaan."
+description_vi: "Lớp ghi nhớ tài chính cá nhân. Phân tích sao kê, lưu giao dịch, truy vấn chi tiêu."
+---
+
 # Finance Skill
 
 Personal finance memory layer. Parse statements, store transactions, query spending.

@@ -1,3 +1,12 @@
+---
+name: "microck-catbox-upload"
+description: "Upload files to catbox.moe (permanent) or litterbox.catbox.moe (temporary)."
+description_zh: "将文件上传至 catbox.moe（永久）或 litterbox.catbox.moe（临时）。"
+description_ar: "ارفع الملفات إلى catbox.moe (دائم) أو litterbox.catbox.moe (مؤقت)."
+description_ms: "Muat naik fail ke catbox.moe (kekal) atau litterbox.catbox.moe (sementara)."
+description_vi: "Tải tệp lên catbox.moe (vĩnh viễn) hoặc litterbox.catbox.moe (tạm thời)."
+---
+
 # Catbox/Litterbox File Uploader
 
 Upload files to catbox.moe (permanent) or litterbox.catbox.moe (temporary).

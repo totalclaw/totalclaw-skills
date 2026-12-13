@@ -1,3 +1,12 @@
+---
+name: "HRBP"
+description: "本技能包含 1 个数据看板提示词，适用于 HRBP（人力）日常数据分析和汇报场景。提示词配合 Chart.js 构建深色主题 HTML 可视化看板，支持 CSV 数据文件接入。"
+description_en: "This skill contains 1 data dashboard prompt for HRBP (HR) daily data analysis and reporting scenarios. The prompt works with Chart.js to build a dark-themed HTML visualization dashboard and supports CSV data file input."
+description_ar: "تتضمن هذه المهارة موجّهًا واحدًا للوحة بيانات، مناسب لسيناريوهات التحليل اليومي وإعداد التقارير لدى HRBP. يعمل الموجّه مع Chart.js لبناء لوحة بيانات HTML مرئية بنمط داكن، ويدعم ربط ملفات بيانات CSV."
+description_ms: "Kemahiran ini mengandungi 1 prompt papan pemuka data, sesuai untuk senario analisis data dan pelaporan harian HRBP (Sumber Manusia). Prompt ini bekerjasama dengan Chart.js untuk membina papan pemuka visualisasi HTML bertema gelap, dan menyokong penyambungan fail data CSV."
+description_vi: "Kỹ năng này bao gồm 1 prompt bảng điều khiển dữ liệu, phù hợp cho các tình huống phân tích và báo cáo dữ liệu hàng ngày của HRBP (nhân sự). Prompt kết hợp với Chart.js để xây dựng bảng điều khiển trực quan HTML chủ đề tối, hỗ trợ kết nối tệp dữ liệu CSV."
+---
+
 # HRBP
 
 ## Metadata

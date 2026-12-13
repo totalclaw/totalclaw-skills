@@ -1,3 +1,12 @@
+---
+name: "brandonwise-sql-injection-testing"
+description: "Comprehensive SQL injection vulnerability assessment techniques for web applications, covering detection, exploitation, and defense validation."
+description_zh: "全面的Web应用SQL注入漏洞评估技术，涵盖检测、利用与防御验证。"
+description_ar: "تقنيات شاملة لتقييم ثغرات حقن SQL في تطبيقات الويب، تغطي الكشف والاستغلال والتحقق من الدفاعات."
+description_ms: "Teknik penilaian kelemahan suntikan SQL yang menyeluruh untuk aplikasi web, merangkumi pengesanan, eksploitasi, dan pengesahan pertahanan."
+description_vi: "Các kỹ thuật đánh giá toàn diện lỗ hổng SQL injection cho ứng dụng web, bao gồm phát hiện, khai thác và xác thực phòng thủ."
+---
+
 # SQL Injection Testing
 
 Comprehensive SQL injection vulnerability assessment techniques for web applications, covering detection, exploitation, and defense validation.

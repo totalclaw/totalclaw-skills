@@ -1,3 +1,12 @@
+---
+name: "sarthib7-janitor"
+description: "Janitor is an intelligent cleanup and session management skill for OpenClaw AI agents. It automatically manages cache, optimizes memory usage, and prevents context overflow by monitoring token usage and intelligently pruning old sessions."
+description_zh: "Janitor 是面向 TotalClaw AI 智能体的智能清理和会话管理技能。它自动管理缓存、优化内存使用，并通过监控代币用量和智能修剪旧会话防止上下文溢出。"
+description_ar: "Janitor هي مهارة ذكية للتنظيف وإدارة الجلسات لوكلاء الذكاء الاصطناعي في TotalClaw. تدير ذاكرة التخزين المؤقت تلقائيًا، وتحسّن استخدام الذاكرة، وتمنع تجاوز السياق عبر مراقبة استخدام الرموز وتقليم الجلسات القديمة بذكاء."
+description_ms: "Janitor ialah kemahiran pembersihan dan pengurusan sesi pintar untuk ejen AI TotalClaw. Ia menguruskan cache secara automatik, mengoptimumkan penggunaan memori, dan mencegah limpahan konteks dengan memantau penggunaan token dan memangkas sesi lama secara pintar."
+description_vi: "Janitor là kỹ năng dọn dẹp và quản lý phiên thông minh cho các AI agent của TotalClaw. Nó tự động quản lý bộ nhớ đệm, tối ưu sử dụng bộ nhớ và ngăn tràn ngữ cảnh bằng cách giám sát mức dùng token và cắt tỉa phiên cũ một cách thông minh."
+---
+
 # Janitor - AI Agent Cleanup & Session Management Skill
 
 ## Overview

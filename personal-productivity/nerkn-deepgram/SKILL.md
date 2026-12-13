@@ -1,3 +1,12 @@
+---
+name: "nerkn-deepgram"
+description: "@deepgram/cli — command-line interface for Deepgram speech-to-text."
+description_zh: "@deepgram/cli — Deepgram 语音转文本的命令行界面。"
+description_ar: "@deepgram/cli — واجهة سطر أوامر لتحويل الكلام إلى نص من Deepgram."
+description_ms: "@deepgram/cli — antara muka baris arahan untuk pertuturan-ke-teks Deepgram."
+description_vi: "@deepgram/cli — giao diện dòng lệnh cho chuyển giọng nói thành văn bản của Deepgram."
+---
+
 # Deepgram CLI Skills Guide
 
 ## Tool

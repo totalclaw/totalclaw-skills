@@ -1,3 +1,12 @@
+---
+name: "ryandeangraves-charts"
+description: "Generate professional technical analysis charts with candlesticks, Fibonacci retracement, moving averages (SMA 20/50), RSI, and pattern detection. Uses the local crypto_charts.py module."
+description_zh: "生成专业的技术分析图表，包含K线、斐波那契回撤、移动平均线（SMA 20/50）、RSI 和形态检测。使用本地 crypto_charts.py 模块。"
+description_ar: "أنشئ رسومًا بيانية احترافية للتحليل الفني باستخدام الشموع وارتداد فيبوناتشي والمتوسطات المتحركة (SMA 20/50) ومؤشر RSI وكشف الأنماط. يستخدم وحدة crypto_charts.py المحلية."
+description_ms: "Jana carta analisis teknikal profesional dengan candlestick, retracement Fibonacci, purata bergerak (SMA 20/50), RSI dan pengesanan corak. Menggunakan modul crypto_charts.py tempatan."
+description_vi: "Tạo biểu đồ phân tích kỹ thuật chuyên nghiệp với nến, Fibonacci retracement, đường trung bình động (SMA 20/50), RSI và phát hiện mẫu hình. Sử dụng mô-đun crypto_charts.py cục bộ."
+---
+
 # Skill: charts
 
 ## Purpose

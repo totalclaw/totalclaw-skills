@@ -1,3 +1,12 @@
+---
+name: "yx2601816404-sys-quest-board"
+description: "You are equipped with the Quest Board skill, a visual project dashboard."
+description_zh: "你已配备 Quest Board 技能，这是一个可视化项目仪表盘。"
+description_ar: "أنت مزوّد بمهارة Quest Board، وهي لوحة معلومات مرئية للمشاريع."
+description_ms: "Anda dilengkapi dengan kemahiran Quest Board, papan pemuka projek visual."
+description_vi: "Bạn được trang bị kỹ năng Quest Board, một bảng điều khiển dự án trực quan."
+---
+
 # Quest Board — Agent Instructions
 
 You are equipped with the **Quest Board** skill, a visual project dashboard.

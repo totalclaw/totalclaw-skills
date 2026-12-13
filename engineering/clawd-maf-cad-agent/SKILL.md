@@ -1,3 +1,12 @@
+---
+name: "clawd-maf-cad-agent"
+description: "Give your AI agent eyes for CAD work."
+description_zh: "为你的AI智能体赋予处理CAD工作的视觉能力。"
+description_ar: "امنح وكيل الذكاء الاصطناعي الخاص بك عيونًا لأعمال CAD."
+description_ms: "Berikan ejen AI anda penglihatan untuk kerja CAD."
+description_vi: "Trao cho AI agent của bạn đôi mắt để làm việc với CAD."
+---
+
 # CAD Agent
 
 > Give your AI agent eyes for CAD work.

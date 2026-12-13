@@ -1,3 +1,12 @@
+---
+name: "pascalwhoop-medical-clinicaltrials"
+description: "Access ClinicalTrials.gov to search clinical trials with advanced filtering options."
+description_zh: "访问 ClinicalTrials.gov，使用高级筛选选项搜索临床试验。"
+description_ar: "الوصول إلى ClinicalTrials.gov للبحث في التجارب السريرية مع خيارات تصفية متقدمة."
+description_ms: "Akses ClinicalTrials.gov untuk mencari ujian klinikal dengan pilihan penapisan lanjutan."
+description_vi: "Truy cập ClinicalTrials.gov để tìm kiếm thử nghiệm lâm sàng với các tùy chọn lọc nâng cao."
+---
+
 # Clinical Trials Search
 
 Access ClinicalTrials.gov to search clinical trials with advanced filtering options.

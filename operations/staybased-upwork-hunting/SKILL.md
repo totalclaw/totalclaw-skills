@@ -1,3 +1,12 @@
+---
+name: "staybased-upwork-hunting"
+description: "Systematically find and win Upwork jobs using our n8n workflow library (2,061 templates) as a speed advantage. All outputs go to workspace/artifacts/."
+description_zh: "利用我们的 n8n 工作流库（2,061 个模板）作为速度优势，系统性地寻找并赢得 Upwork 工作。所有输出均保存至 workspace/artifacts/。"
+description_ar: "ابحث عن وظائف Upwork وافز بها بشكل منهجي باستخدام مكتبة سير عمل n8n لدينا (2,061 قالبًا) كميزة سرعة. تذهب جميع المخرجات إلى workspace/artifacts/."
+description_ms: "Cari dan menangi kerja Upwork secara sistematik menggunakan pustaka aliran kerja n8n kami (2,061 templat) sebagai kelebihan kelajuan. Semua output pergi ke workspace/artifacts/."
+description_vi: "Tìm và thắng việc làm trên Upwork một cách có hệ thống bằng thư viện quy trình n8n của chúng tôi (2.061 mẫu) như một lợi thế tốc độ. Mọi đầu ra đều được ghi vào workspace/artifacts/."
+---
+
 # Upwork Hunting — Find, Bid, Win Automation Jobs
 
 Systematically find and win Upwork jobs using our n8n workflow library (2,061 templates) as a speed advantage.

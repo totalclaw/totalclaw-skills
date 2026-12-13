@@ -1,3 +1,12 @@
+---
+name: "thecybercore-msbuild"
+description: "This skill provides a practical, prioritized set of the 80 most useful command templates for working with .NET / ASP.NET projects on the command line using MSBuild (via dotnet msbuild or msbuild). It mirrors a realistic day-to-day workflow: restore → build → test → publish/pack → diagnose → CI hardening."
+description_zh: "此技能提供一套实用且按优先级排列的 80 个最有用的命令模板，用于在命令行中使用 MSBuild（通过 dotnet msbuild 或 msbuild）处理 .NET / ASP.NET 项目。它对应真实的日常工作流：还原 → 构建 → 测试 → 发布/打包 → 诊断 → CI 加固。"
+description_ar: "توفر هذه المهارة مجموعة عملية ذات أولويات من 80 قالب أمرًا هو الأكثر فائدة للعمل مع مشاريع .NET / ASP.NET على سطر الأوامر باستخدام MSBuild (عبر dotnet msbuild أو msbuild). وهي تحاكي سير عمل يومي واقعي: restore ← build ← test ← publish/pack ← diagnose ← تقوية CI."
+description_ms: "Kemahiran ini menyediakan set templat arahan yang praktikal dan mengikut keutamaan, iaitu 80 templat paling berguna untuk bekerja dengan projek .NET / ASP.NET pada baris arahan menggunakan MSBuild (melalui dotnet msbuild atau msbuild). Ia mencerminkan aliran kerja harian yang realistik: restore → build → test → publish/pack → diagnose → CI hardening."
+description_vi: "Kỹ năng này cung cấp bộ 80 mẫu lệnh hữu ích nhất, được ưu tiên thực tế, để làm việc với các dự án .NET / ASP.NET trên dòng lệnh bằng MSBuild (qua dotnet msbuild hoặc msbuild). Nó phản ánh quy trình làm việc thực tế hằng ngày: restore → build → test → publish/pack → diagnose → CI hardening."
+---
+
 # Skill: Top 80 MSBuild Commands for .NET / ASP.NET (CLI)
 
 ## Purpose

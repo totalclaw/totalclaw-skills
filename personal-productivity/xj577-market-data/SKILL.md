@@ -1,3 +1,12 @@
+---
+name: "xj577-market-data"
+description: "This skill provides access to financial market data."
+description_zh: "此技能提供对金融市场数据的访问。"
+description_ar: "توفر هذه المهارة الوصول إلى بيانات الأسواق المالية."
+description_ms: "Kemahiran ini menyediakan akses kepada data pasaran kewangan."
+description_vi: "Kỹ năng này cung cấp quyền truy cập dữ liệu thị trường tài chính."
+---
+
 # Market Data Skill
 
 This skill provides access to financial market data.

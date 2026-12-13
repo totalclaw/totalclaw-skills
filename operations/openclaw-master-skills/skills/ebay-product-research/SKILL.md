@@ -1,3 +1,12 @@
+---
+name: "ebay-product-research"
+description: "专业 eBay 选品分析工具，帮助卖家发现高利润、低竞争的产品。分析销量、价格趋势、竞争程度、利润空间，提供数据驱动的选品建议。"
+description_en: "A professional eBay product research tool that helps sellers discover high-profit, low-competition products. Analyzes sales volume, price trends, competition level, and profit margins, providing data-driven product selection recommendations."
+description_ar: "أداة احترافية لتحليل اختيار المنتجات على eBay، تساعد البائعين على اكتشاف منتجات عالية الربح منخفضة المنافسة. تحلّل المبيعات واتجاهات الأسعار ومستوى المنافسة وهامش الربح وتقدّم توصيات لاختيار المنتجات قائمة على البيانات."
+description_ms: "Alat analisis pemilihan produk eBay profesional yang membantu penjual menemui produk bermargin tinggi dan berpersaingan rendah. Menganalisis jualan, trend harga, tahap persaingan, ruang keuntungan dan memberikan cadangan pemilihan produk berasaskan data."
+description_vi: "Công cụ phân tích chọn sản phẩm eBay chuyên nghiệp, giúp người bán phát hiện sản phẩm lợi nhuận cao, cạnh tranh thấp. Phân tích doanh số, xu hướng giá, mức độ cạnh tranh, biên lợi nhuận và đưa ra đề xuất chọn sản phẩm dựa trên dữ liệu."
+---
+
 # eBay Product Research - eBay 选品工具
 
 ## Description

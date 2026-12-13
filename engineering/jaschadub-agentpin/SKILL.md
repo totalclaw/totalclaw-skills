@@ -1,3 +1,12 @@
+---
+name: "jaschadub-agentpin"
+description: "This guide helps AI assistants work with AgentPin for domain-anchored cryptographic agent identity verification."
+description_zh: "本指南帮助 AI 助手使用 AgentPin 进行基于域锚定的加密代理身份验证。"
+description_ar: "يساعد هذا الدليل مساعدي الذكاء الاصطناعي على العمل مع AgentPin للتحقق من هوية الوكيل التشفيرية المرتبطة بالنطاق."
+description_ms: "Panduan ini membantu pembantu AI bekerja dengan AgentPin untuk pengesahan identiti ejen kriptografi berlabuh domain."
+description_vi: "Hướng dẫn này giúp các trợ lý AI làm việc với AgentPin để xác minh danh tính agent bằng mật mã neo theo tên miền."
+---
+
 # AgentPin Development Skills Guide
 
 **Purpose**: This guide helps AI assistants work with AgentPin for domain-anchored cryptographic agent identity verification.

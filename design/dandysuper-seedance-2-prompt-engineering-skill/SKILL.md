@@ -1,3 +1,12 @@
+---
+name: "dandysuper-seedance-2-prompt-engineering-skill"
+description: "Create high-control English prompts for Seedance 2.0 and Seedance 2.0 Fast using multimodal references (image/video/audio/text)."
+description_zh: "使用多模态参考（图像/视频/音频/文本）为 Seedance 2.0 和 Seedance 2.0 Fast 创建高可控性的英文提示词。"
+description_ar: "أنشئ مطالبات إنجليزية عالية التحكم لـ Seedance 2.0 وSeedance 2.0 Fast باستخدام مراجع متعددة الوسائط (صورة/فيديو/صوت/نص)."
+description_ms: "Cipta prompt bahasa Inggeris kawalan tinggi untuk Seedance 2.0 dan Seedance 2.0 Fast menggunakan rujukan multimodal (imej/video/audio/teks)."
+description_vi: "Tạo câu lệnh tiếng Anh có độ kiểm soát cao cho Seedance 2.0 và Seedance 2.0 Fast bằng cách sử dụng tham chiếu đa phương thức (hình ảnh/video/âm thanh/văn bản)."
+---
+
 # Seedance 2.0 JiMeng Skill (OpenClaw / ClawHub)
 
 ## Purpose

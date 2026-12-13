@@ -1,3 +1,12 @@
+---
+name: "ryandeangraves-crypto-prices"
+description: "Fetch live cryptocurrency and commodity prices using the local crypto_prices.py module. This is your single source of truth for all price data — never use web search for prices."
+description_zh: "使用本地 crypto_prices.py 模块获取实时加密货币和商品价格。这是所有价格数据的唯一可信来源——切勿使用网络搜索获取价格。"
+description_ar: "اجلب أسعار العملات المشفرة والسلع الحية باستخدام وحدة crypto_prices.py المحلية. هذا مصدرك الوحيد الموثوق لكل بيانات الأسعار — لا تستخدم البحث على الويب للأسعار أبدًا."
+description_ms: "Ambil harga mata wang kripto dan komoditi secara langsung menggunakan modul tempatan crypto_prices.py. Ini adalah satu-satunya sumber kebenaran anda untuk semua data harga — jangan sekali-kali gunakan carian web untuk harga."
+description_vi: "Lấy giá tiền mã hóa và hàng hóa trực tiếp bằng mô-đun crypto_prices.py cục bộ. Đây là nguồn dữ liệu giá duy nhất của bạn — không bao giờ dùng tìm kiếm web để lấy giá."
+---
+
 # Skill: crypto-prices
 
 ## Purpose

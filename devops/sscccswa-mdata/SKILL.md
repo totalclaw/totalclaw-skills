@@ -1,3 +1,12 @@
+---
+name: "sscccswa-mdata"
+description: "A comprehensive system diagnostics and troubleshooting toolkit for DevOps engineers and system administrators."
+description_zh: "面向 DevOps 工程师和系统管理员的综合系统诊断与故障排查工具包。"
+description_ar: "مجموعة أدوات شاملة لتشخيص النظام واستكشاف الأخطاء وإصلاحها لمهندسي DevOps ومسؤولي النظام."
+description_ms: "Kit alat diagnostik sistem dan penyelesaian masalah yang menyeluruh untuk jurutera DevOps dan pentadbir sistem."
+description_vi: "Bộ công cụ chẩn đoán và khắc phục sự cố hệ thống toàn diện dành cho kỹ sư DevOps và quản trị viên hệ thống."
+---
+
 # System Diagnostics
 
 A comprehensive system diagnostics and troubleshooting toolkit for DevOps engineers and system administrators.

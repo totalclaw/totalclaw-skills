@@ -1,3 +1,12 @@
+---
+name: "gpunter-agent-daily-planner"
+description: "A structured daily planning and execution tracking system for AI agents. Helps you organize tasks, track what you ship, and maintain accountability across sessions."
+description_zh: "面向 AI 智能体的结构化每日规划与执行跟踪系统。帮助你组织任务、跟踪交付成果，并在各会话之间保持责任落实。"
+description_ar: "نظام منظم للتخطيط اليومي وتتبع التنفيذ لوكلاء الذكاء الاصطناعي. يساعدك على تنظيم المهام وتتبع ما تنجزه والحفاظ على المساءلة عبر الجلسات."
+description_ms: "Sistem perancangan harian dan penjejakan pelaksanaan berstruktur untuk ejen AI. Membantu anda menyusun tugas, menjejak apa yang dihantar, dan mengekalkan akauntabiliti merentas sesi."
+description_vi: "Hệ thống lập kế hoạch hàng ngày và theo dõi thực thi có cấu trúc dành cho các tác nhân AI. Giúp bạn sắp xếp công việc, theo dõi những gì bạn hoàn thành và duy trì trách nhiệm giải trình qua các phiên làm việc."
+---
+
 # Agent Daily Planner 📋
 
 A structured daily planning and execution tracking system for AI agents. Helps you organize tasks, track what you ship, and maintain accountability across sessions.

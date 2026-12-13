@@ -1,3 +1,12 @@
+---
+name: "staybased-reef-copywriting"
+description: "Write landing pages, product descriptions, ads, and sales copy using proven direct-response frameworks."
+description_zh: "使用经过验证的直接响应框架撰写落地页、产品描述、广告和销售文案。"
+description_ar: "اكتب صفحات الهبوط وأوصاف المنتجات والإعلانات والنصوص البيعية باستخدام أطر الاستجابة المباشرة المُثبتة."
+description_ms: "Tulis halaman pendaratan, penerangan produk, iklan dan teks jualan menggunakan rangka kerja tindak balas langsung yang terbukti."
+description_vi: "Viết trang đích, mô tả sản phẩm, quảng cáo và văn bản bán hàng bằng các khung phản hồi trực tiếp đã được chứng minh."
+---
+
 # Copywriting — Conversion Copy That Sells
 
 Write landing pages, product descriptions, ads, and sales copy using proven direct-response frameworks.

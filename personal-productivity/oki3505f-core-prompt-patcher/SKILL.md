@@ -1,3 +1,12 @@
+---
+name: "oki3505f-core-prompt-patcher"
+description: "Dynamic SOUL.md-based persona injector - Automatically syncs your workspace SOUL.md into OpenClaw's core system prompt after updates."
+description_zh: "基于 SOUL.md 的动态人格注入器 - 在更新后自动将工作区的 SOUL.md 同步到 TotalClaw 的核心系统提示词中。"
+description_ar: "حاقن شخصية ديناميكي قائم على SOUL.md - يزامن تلقائياً ملف SOUL.md في مساحة عملك مع موجه النظام الأساسي في TotalClaw بعد التحديثات."
+description_ms: "Penyuntik persona berasaskan SOUL.md dinamik - Menyegerakkan SOUL.md ruang kerja anda secara automatik ke dalam gesaan sistem teras TotalClaw selepas kemas kini."
+description_vi: "Bộ tiêm nhân cách động dựa trên SOUL.md - Tự động đồng bộ SOUL.md trong workspace của bạn vào lời nhắc hệ thống cốt lõi của TotalClaw sau khi cập nhật."
+---
+
 # Core Prompt Patcher
 
 **Dynamic SOUL.md-based persona injector** - Automatically syncs your workspace SOUL.md into OpenClaw's core system prompt after updates.

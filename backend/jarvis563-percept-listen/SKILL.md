@@ -1,3 +1,12 @@
+---
+name: "jarvis563-percept-listen"
+description: "Ambient audio capture and transcription for OpenClaw agents via wearable devices."
+description_zh: "通过可穿戴设备为 TotalClaw 智能体提供环境音频采集与转写。"
+description_ar: "التقاط صوتي محيطي ونسخ نصي لوكلاء TotalClaw عبر الأجهزة القابلة للارتداء."
+description_ms: "Tangkapan dan transkripsi audio persekitaran untuk ejen TotalClaw melalui peranti boleh pakai."
+description_vi: "Thu âm thanh xung quanh và chuyển văn bản cho các tác nhân TotalClaw qua thiết bị đeo."
+---
+
 # percept-listen
 
 Ambient audio capture and transcription for OpenClaw agents via wearable devices.

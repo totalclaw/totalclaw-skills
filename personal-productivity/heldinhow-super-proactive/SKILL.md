@@ -1,3 +1,12 @@
+---
+name: "heldinhow-super-proactive"
+description: "The ultimate proactive + memory system for AI agents. Combines the best of 11 top-rated skills into one unified architecture."
+description_zh: "面向 AI 智能体的终极主动式 + 记忆系统。将 11 个顶级技能的最佳之处融合为一个统一架构。"
+description_ar: "نظام استباقي وذاكرة نهائي لوكلاء الذكاء الاصطناعي. يجمع أفضل ما في 11 مهارة مصنفة ضمن الأعلى تقييماً في بنية موحدة واحدة."
+description_ms: "Sistem proaktif + memori terbaik untuk ejen AI. Menggabungkan yang terbaik daripada 11 kemahiran teratas menjadi satu seni bina bersepadu."
+description_vi: "Hệ thống chủ động + ghi nhớ tối thượng cho tác nhân AI. Kết hợp những gì tốt nhất của 11 kỹ năng hàng đầu thành một kiến trúc thống nhất."
+---
+
 # Super Proactive Agent
 
 **The ultimate proactive + memory system for AI agents.** Combines the best of 11 top-rated skills into one unified architecture.

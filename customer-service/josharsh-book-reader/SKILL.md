@@ -1,3 +1,12 @@
+---
+name: "josharsh-book-reader"
+description: "Read books (epub, pdf, txt) from various sources with progress tracking."
+description_zh: "阅读来自各种来源的书籍（epub、pdf、txt），并跟踪阅读进度。"
+description_ar: "اقرأ الكتب (epub، pdf، txt) من مصادر متعددة مع تتبع التقدم."
+description_ms: "Baca buku (epub, pdf, txt) daripada pelbagai sumber dengan penjejakan kemajuan."
+description_vi: "Đọc sách (epub, pdf, txt) từ nhiều nguồn khác nhau với tính năng theo dõi tiến độ."
+---
+
 # book-reader
 
 Read books (epub, pdf, txt) from various sources with progress tracking.

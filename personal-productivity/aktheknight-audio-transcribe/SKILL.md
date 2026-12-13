@@ -1,3 +1,12 @@
+---
+name: "aktheknight-audio-transcribe"
+description: "Auto-transcribe voice messages using faster-whisper (local, no API key needed)."
+description_zh: "使用faster-whisper自动转录语音消息（本地运行，无需API密钥）。"
+description_ar: "نسخ الرسائل الصوتية تلقائيًا باستخدام faster-whisper (محلي، دون الحاجة إلى مفتاح API)."
+description_ms: "Transkripsi automatik mesej suara menggunakan faster-whisper (tempatan, tiada kunci API diperlukan)."
+description_vi: "Tự động chuyển giọng nói tin nhắn thành văn bản bằng faster-whisper (cục bộ, không cần khóa API)."
+---
+
 # Audio Transcription Skill
 
 Auto-transcribe voice messages using faster-whisper (local, no API key needed).

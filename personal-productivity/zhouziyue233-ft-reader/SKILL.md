@@ -1,3 +1,12 @@
+---
+name: "zhouziyue233-ft-reader"
+description: "Use this skill to perform deep, structured, and bilingual analysis of top articles from Financial Times (ft.com). This skill automates login, article selection, and high-quality summarization suitable for academic and professional use."
+description_zh: "使用此技能对《金融时报》（ft.com）的精选文章进行深入、结构化且双语的分析。此技能可自动完成登录、文章选取以及适合学术和专业用途的高质量摘要。"
+description_ar: "استخدم هذه المهارة لإجراء تحليل عميق ومنظم وثنائي اللغة لأهم مقالات Financial Times (ft.com). تؤتمت هذه المهارة تسجيل الدخول واختيار المقالات والتلخيص عالي الجودة المناسب للاستخدام الأكاديمي والمهني."
+description_ms: "Gunakan kemahiran ini untuk melakukan analisis mendalam, berstruktur dan dwibahasa terhadap artikel teratas daripada Financial Times (ft.com). Kemahiran ini mengautomasikan log masuk, pemilihan artikel dan ringkasan berkualiti tinggi yang sesuai untuk kegunaan akademik dan profesional."
+description_vi: "Dùng kỹ năng này để thực hiện phân tích chuyên sâu, có cấu trúc và song ngữ các bài viết hàng đầu từ Financial Times (ft.com). Kỹ năng này tự động hóa đăng nhập, chọn bài viết và tóm tắt chất lượng cao phù hợp cho mục đích học thuật và chuyên nghiệp."
+---
+
 # Financial Times Deep Reader (ft-reader)
 
 Use this skill to perform deep, structured, and bilingual analysis of top articles from Financial Times (ft.com). This skill automates login, article selection, and high-quality summarization suitable for academic and professional use.

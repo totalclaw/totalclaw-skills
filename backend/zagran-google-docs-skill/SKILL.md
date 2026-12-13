@@ -1,3 +1,12 @@
+---
+name: "zagran-google-docs-skill"
+description: "Direct access to the Google Docs API using OAuth 2.0. Create documents, insert and format text, and manage document content."
+description_zh: "使用 OAuth 2.0 直接访问 Google Docs API。可创建文档、插入并设置文本格式，以及管理文档内容。"
+description_ar: "وصول مباشر إلى Google Docs API باستخدام OAuth 2.0. أنشئ المستندات، وأدرج النص ونسّقه، وأدر محتوى المستند."
+description_ms: "Akses terus kepada API Google Docs menggunakan OAuth 2.0. Cipta dokumen, sisip dan format teks, serta urus kandungan dokumen."
+description_vi: "Truy cập trực tiếp API Google Docs bằng OAuth 2.0. Tạo tài liệu, chèn và định dạng văn bản, quản lý nội dung tài liệu."
+---
+
 # Google Docs API Integration
 
 Direct access to the Google Docs API using OAuth 2.0. Create documents, insert and format text, and manage document content.

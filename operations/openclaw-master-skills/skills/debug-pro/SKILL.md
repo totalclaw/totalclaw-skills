@@ -1,3 +1,12 @@
+---
+name: "debug-pro"
+description: "Systematic debugging methodology and language-specific debugging commands."
+description_zh: "系统化调试方法与特定语言的调试命令。"
+description_ar: "منهجية تصحيح منهجية وأوامر تصحيح خاصة بكل لغة."
+description_ms: "Metodologi nyahpepijat sistematik dan arahan nyahpepijat khusus bahasa."
+description_vi: "Phương pháp gỡ lỗi có hệ thống và các lệnh gỡ lỗi theo từng ngôn ngữ."
+---
+
 # debug-pro
 
 Systematic debugging methodology and language-specific debugging commands.

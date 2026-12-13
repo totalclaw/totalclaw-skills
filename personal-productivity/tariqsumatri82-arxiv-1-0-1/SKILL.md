@@ -1,3 +1,12 @@
+---
+name: "tariqsumatri82-arxiv-1-0-1"
+description: "Search, fetch, and analyze academic papers from arXiv.org directly from your AI assistant."
+description_zh: "直接从你的AI助手中搜索、获取并分析arXiv.org上的学术论文。"
+description_ar: "ابحث في الأوراق الأكاديمية من arXiv.org وجلبها وحلّلها مباشرة من مساعدك الذكي."
+description_ms: "Cari, ambil dan analisis kertas akademik daripada arXiv.org terus daripada pembantu AI anda."
+description_vi: "Tìm kiếm, tải và phân tích các bài báo học thuật từ arXiv.org trực tiếp từ trợ lý AI của bạn."
+---
+
 # arXiv Research Assistant
 
 Search, fetch, and analyze academic papers from arXiv.org directly from your AI assistant.

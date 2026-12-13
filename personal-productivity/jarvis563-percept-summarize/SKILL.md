@@ -1,3 +1,12 @@
+---
+name: "jarvis563-percept-summarize"
+description: "Automatic conversation summaries with entity extraction and relationship mapping."
+description_zh: "自动生成对话摘要，并进行实体提取和关系映射。"
+description_ar: "ملخصات تلقائية للمحادثات مع استخراج الكيانات ورسم خرائط العلاقات."
+description_ms: "Ringkasan perbualan automatik dengan pengekstrakan entiti dan pemetaan hubungan."
+description_vi: "Tự động tóm tắt hội thoại kèm trích xuất thực thể và lập bản đồ quan hệ."
+---
+
 # percept-summarize
 
 Automatic conversation summaries with entity extraction and relationship mapping.

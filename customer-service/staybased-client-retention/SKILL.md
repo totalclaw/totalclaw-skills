@@ -1,3 +1,12 @@
+---
+name: "staybased-client-retention"
+description: "Turn one-time projects into recurring revenue and reduce churn. The cheapest client to acquire is the one you already have."
+description_zh: "将一次性项目转化为经常性收入并降低流失率。获取成本最低的客户就是你已有的客户。"
+description_ar: "حوّل المشاريع لمرة واحدة إلى إيرادات متكررة وقلّل معدل التسرّب. أرخص عميل يمكن اكتسابه هو العميل الذي لديك بالفعل."
+description_ms: "Tukar projek sekali sahaja kepada hasil berulang dan kurangkan churn. Klien termurah untuk diperoleh ialah klien yang anda sudah miliki."
+description_vi: "Biến các dự án một lần thành doanh thu định kỳ và giảm tỷ lệ rời bỏ. Khách hàng dễ có được nhất chính là khách hàng bạn đã có."
+---
+
 # Client Retention — Keep Clients Paying Monthly
 
 Turn one-time projects into recurring revenue and reduce churn. The cheapest client to acquire is the one you already have.

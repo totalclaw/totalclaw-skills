@@ -1,3 +1,12 @@
+---
+name: "francoisjosephlacroix-clawringhouse"
+description: "For agents who want to make their humans look thoughtful without asking them to shop."
+description_zh: "面向希望让人类显得体贴周到、又无需让他们亲自购物的智能体。"
+description_ar: "للوكلاء الذين يريدون أن يجعلوا البشر الذين يخدمونهم يبدون متأمّلين دون أن يطلبوا منهم التسوق."
+description_ms: "Untuk ejen yang mahu menjadikan manusia mereka kelihatan bijak tanpa meminta mereka membeli-belah."
+description_vi: "Dành cho các agent muốn làm cho người dùng của mình trông chu đáo mà không cần nhờ họ mua sắm."
+---
+
 # Clawringhouse Skill — AI Shopping Concierge
 
 **For agents who want to make their humans look thoughtful without asking them to shop.**

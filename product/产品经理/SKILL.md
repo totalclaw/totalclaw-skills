@@ -1,3 +1,12 @@
+---
+name: "产品经理"
+description: "本技能包含 1 个数据看板提示词，适用于 产品经理（产品）日常数据分析和汇报场景。提示词配合 Chart.js 构建深色主题 HTML 可视化看板，支持 CSV 数据文件接入。"
+description_en: "This skill includes 1 data dashboard prompt, suitable for product manager (product) daily data analysis and reporting scenarios. The prompt works with Chart.js to build dark-themed HTML visualization dashboards and supports CSV data file integration."
+description_ar: "تتضمن هذه المهارة موجّهًا واحدًا للوحة معلومات بيانات، مناسب لسيناريوهات التحليل اليومي وإعداد التقارير لدى مديري المنتجات. يستخدم الموجّه Chart.js لبناء لوحة معلومات مرئية HTML بسمة داكنة، ويدعم ربط ملفات بيانات CSV."
+description_ms: "Kemahiran ini mengandungi 1 gesaan papan pemuka data, sesuai untuk senario analisis data dan pelaporan harian pengurus produk (produk). Gesaan ini bekerjasama dengan Chart.js untuk membina papan pemuka visualisasi HTML bertema gelap, menyokong penyambungan fail data CSV."
+description_vi: "Kỹ năng này gồm 1 prompt bảng điều khiển dữ liệu, phù hợp cho các tình huống phân tích và báo cáo dữ liệu hàng ngày của quản lý sản phẩm (sản phẩm). Prompt kết hợp với Chart.js để xây dựng bảng điều khiển trực quan HTML chủ đề tối, hỗ trợ kết nối tệp dữ liệu CSV."
+---
+
 # 产品经理
 
 ## Metadata

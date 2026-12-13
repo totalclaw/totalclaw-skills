@@ -1,3 +1,12 @@
+---
+name: "kesslerio-stripe-cli"
+description: "A universal Moltbot skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions for clinic management."
+description_zh: "一个通用的 Moltbot 技能，封装 Stripe CLI，用于支付处理、webhook 测试和 API 操作。包含可选的 ShapeScale 专用扩展，用于诊所管理。"
+description_ar: "مهارة Moltbot شاملة تغلف Stripe CLI لمعالجة المدفوعات واختبار webhooks وعمليات API. تتضمن امتدادات اختيارية خاصة بـ ShapeScale لإدارة العيادات."
+description_ms: "Kemahiran Moltbot sejagat yang membalut Stripe CLI untuk pemprosesan pembayaran, ujian webhook dan operasi API. Termasuk sambungan khusus ShapeScale pilihan untuk pengurusan klinik."
+description_vi: "Một kỹ năng Moltbot phổ quát bọc Stripe CLI để xử lý thanh toán, kiểm thử webhook và thao tác API. Bao gồm các tiện ích mở rộng tùy chọn dành riêng cho ShapeScale để quản lý phòng khám."
+---
+
 # Stripe CLI Skill 🧾
 
 A universal Moltbot skill wrapping Stripe CLI for payment processing, webhook testing, and API operations. Includes optional ShapeScale-specific extensions for clinic management.

@@ -1,3 +1,12 @@
+---
+name: "balkanblbn-monk-eye-engine"
+description: "MONK-EYE is a specialized OpenClaw skill designed for deep infiltration and synthesis of forum-based human intelligence. While most search tools focus on surface-level web pages, MONK-EYE dives into the \"tacit knowledge\" buried in the world's most active and niche forums (R10, BlackHatWorld, Reddit, Habr, etc.)."
+description_zh: "MONK-EYE 是一款专用的 TotalClaw 技能，专为深度渗透和综合论坛中的人类情报而设计。大多数搜索工具只关注表层网页，而 MONK-EYE 则深入挖掘埋藏在全球最活跃、最细分的论坛（R10、BlackHatWorld、Reddit、Habr 等）中的“隐性知识”。"
+description_ar: "MONK-EYE مهارة متخصصة في TotalClaw مصممة للتسلل العميق وتجميع الاستخبارات البشرية من المنتديات. بينما تركز معظم أدوات البحث على صفحات الويب السطحية، تغوص MONK-EYE في \"المعرفة الضمنية\" المدفونة في أكثر منتديات العالم نشاطًا وتخصصًا (R10 وBlackHatWorld وReddit وHabr وغيرها)."
+description_ms: "MONK-EYE ialah kemahiran TotalClaw khusus yang direka untuk penyusupan mendalam dan sintesis risikan manusia berasaskan forum. Walaupun kebanyakan alat carian memberi tumpuan kepada halaman web permukaan, MONK-EYE menyelami \"pengetahuan tacit\" yang tertanam dalam forum paling aktif dan khusus di dunia (R10, BlackHatWorld, Reddit, Habr, dll.)."
+description_vi: "MONK-EYE là kỹ năng TotalClaw chuyên biệt được thiết kế để thâm nhập sâu và tổng hợp thông tin tình báo con người từ các diễn đàn. Trong khi hầu hết công cụ tìm kiếm tập trung vào các trang web bề mặt, MONK-EYE đi sâu vào \"kiến thức ngầm\" ẩn chứa trong các diễn đàn năng động và chuyên biệt nhất thế giới (R10, BlackHatWorld, Reddit, Habr, v.v.)."
+---
+
 # MONK-EYE 👁️ - Deep Intelligence & Human Experience Oracle
 
 MONK-EYE is a specialized OpenClaw skill designed for deep infiltration and synthesis of forum-based human intelligence. While most search tools focus on surface-level web pages, MONK-EYE dives into the "tacit knowledge" buried in the world's most active and niche forums (R10, BlackHatWorld, Reddit, Habr, etc.).

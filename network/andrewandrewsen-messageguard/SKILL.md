@@ -1,3 +1,11 @@
+---
+name: "andrewandrewsen-messageguard"
+description: "MessageGuard filters outgoing text to prevent secret leaks and sensitive data exposure by using pattern-based detection and configurable actions (mask, block, or warn)."
+description_zh: "MessageGuard通过基于模式的检测和可配置操作（掩码、阻止或警告）过滤外发文本，以防止机密泄露和敏感数据暴露。"
+description_ar: "يرشّح MessageGuard النص الصادر لمنع تسريب الأسرار وانكشاف البيانات الحساسة باستخدام كشف قائم على الأنماط وإجراءات قابلة للتهيئة (الإخفاء أو الحجب أو التحذير)."
+description_ms: "MessageGuard menapis teks keluar untuk mengelakkan kebocoran rahsia dan pendedahan data sensitif menggunakan pengesanan berasaskan corak dan tindakan boleh dikonfigurasi (topeng, sekat atau amaran)."
+description_vi: "MessageGuard lọc văn bản gửi đi để ngăn rò rỉ bí mật và lộ dữ liệu nhạy cảm bằng phát hiện dựa trên mẫu và hành động có thể cấu hình (che, chặn hoặc cảnh báo)."
+---
 
 ### MessageGuard: Outgoing Message Filter Skill
 

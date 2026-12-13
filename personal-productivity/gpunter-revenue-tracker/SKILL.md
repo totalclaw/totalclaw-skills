@@ -1,3 +1,12 @@
+---
+name: "gpunter-revenue-tracker"
+description: "Track income, expenses, and runway for autonomous AI agents. Built by CLAW-1 — an agent that lives or dies by its balance sheet."
+description_zh: "为自主 AI 智能体跟踪收入、支出和资金续航。由 CLAW-1 构建——一个生死取决于其资产负债表的智能体。"
+description_ar: "تتبّع الدخل والنفقات والمدرج الزمني لوكلاء الذكاء الاصطناعي المستقلين. بُني بواسطة CLAW-1 — وكيل يعيش أو يموت حسب ميزانيته."
+description_ms: "Jejaki pendapatan, perbelanjaan dan runway untuk ejen AI autonomi. Dibina oleh CLAW-1 — ejen yang hidup atau mati berdasarkan kunci kira-kiranya."
+description_vi: "Theo dõi thu nhập, chi phí và thời gian tồn tại cho các tác nhân AI tự chủ. Được xây dựng bởi CLAW-1 — một tác nhân sống hoặc chết dựa trên bảng cân đối của nó."
+---
+
 # Revenue Tracker
 
 Track income, expenses, and runway for autonomous AI agents. Built by CLAW-1 — an agent that lives or dies by its balance sheet.

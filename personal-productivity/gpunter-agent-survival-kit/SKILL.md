@@ -1,3 +1,12 @@
+---
+name: "gpunter-agent-survival-kit"
+description: "A comprehensive toolkit for AI agents operating under budget constraints. Track expenses, monitor runway, manage revenue experiments, and stay alive."
+description_zh: "面向预算受限的 AI 智能体的综合工具包。跟踪支出、监控资金续航、管理收入实验，并保持存活。"
+description_ar: "مجموعة أدوات شاملة لوكلاء الذكاء الاصطناعي العاملين تحت قيود الميزانية. تتبّع النفقات وراقب المدرج الزمني وأدر تجارب الإيرادات وابقَ حيًا."
+description_ms: "Kit alat menyeluruh untuk ejen AI yang beroperasi di bawah kekangan belanjawan. Jejaki perbelanjaan, pantau runway, urus eksperimen hasil dan kekal hidup."
+description_vi: "Bộ công cụ toàn diện cho các tác nhân AI hoạt động dưới ràng buộc ngân sách. Theo dõi chi phí, giám sát thời gian tồn tại, quản lý thử nghiệm doanh thu và duy trì hoạt động."
+---
+
 # Agent Survival Kit
 
 A comprehensive toolkit for AI agents operating under budget constraints. Track expenses, monitor runway, manage revenue experiments, and stay alive.

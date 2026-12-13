@@ -1,3 +1,12 @@
+---
+name: "heldinhow-super-github"
+description: "The ultimate GitHub automation framework. Combines the best of GitHub skills for issues, PRs, releases, and more."
+description_zh: "终极 GitHub 自动化框架。融合了 GitHub 在 issue、PR、发布等方面的最佳技能。"
+description_ar: "إطار العمل النهائي لأتمتة GitHub. يجمع أفضل مهارات GitHub للمشكلات وطلبات السحب والإصدارات وغيرها."
+description_ms: "Rangka kerja automasi GitHub terbaik. Menggabungkan yang terbaik daripada kemahiran GitHub untuk isu, PR, keluaran dan banyak lagi."
+description_vi: "Khung tự động hóa GitHub tối thượng. Kết hợp những gì tốt nhất của các kỹ năng GitHub cho issue, PR, bản phát hành, v.v."
+---
+
 # Super GitHub
 
 **The ultimate GitHub automation framework.** Combines the best of GitHub skills for issues, PRs, releases, and more.

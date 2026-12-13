@@ -1,3 +1,12 @@
+---
+name: "nesquitmx-pr-code-reviewer"
+description: "Revisa automáticamente Pull Requests en Bitbucket detectando errores de sintaxis, malas prácticas, vulnerabilidades de seguridad y violaciones de estándares de código del equipo. Genera comentarios detallados con sugerencias de corrección. Soporta JavaScript, TypeScript, Node.js, PHP y Python."
+description_zh: "自动审查 Bitbucket 中的拉取请求，检测语法错误、不良实践、安全漏洞和团队代码标准违规。生成包含修复建议的详细评论。支持 JavaScript、TypeScript、Node.js、PHP 和 Python。"
+description_ar: "راجع طلبات السحب في Bitbucket تلقائيًا باكتشاف أخطاء الصياغة والممارسات السيئة وثغرات الأمان وانتهاكات معايير الشيفرة لدى الفريق. يُنشئ تعليقات مفصلة مع اقتراحات تصحيح. يدعم JavaScript وTypeScript وNode.js وPHP وPython."
+description_ms: "Semak secara automatik Permintaan Tarik dalam Bitbucket dengan mengesan ralat sintaks, amalan buruk, kelemahan keselamatan dan pelanggaran piawaian kod pasukan. Menjana ulasan terperinci dengan cadangan pembetulan. Menyokong JavaScript, TypeScript, Node.js, PHP dan Python."
+description_vi: "Tự động đánh giá Pull Request trên Bitbucket, phát hiện lỗi cú pháp, thực hành kém, lỗ hổng bảo mật và vi phạm tiêu chuẩn mã của nhóm. Tạo nhận xét chi tiết kèm gợi ý sửa lỗi. Hỗ trợ JavaScript, TypeScript, Node.js, PHP và Python."
+---
+
 name: pr-code-reviewer
 description: >
   Revisa automáticamente Pull Requests en Bitbucket detectando errores de

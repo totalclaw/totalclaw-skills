@@ -1,3 +1,12 @@
+---
+name: "aronchick-gtm-system"
+description: "A Go-To-Market tracking system for Expanso/Prometheus."
+description_zh: "面向 Expanso/Prometheus 的上市推广跟踪系统。"
+description_ar: "نظام تتبع لطرح المنتج في السوق لـ Expanso/Prometheus."
+description_ms: "Sistem penjejakan Go-To-Market untuk Expanso/Prometheus."
+description_vi: "Hệ thống theo dõi tiếp cận thị trường cho Expanso/Prometheus."
+---
+
 # GTM Tracking System Skill
 
 A Go-To-Market tracking system for Expanso/Prometheus.

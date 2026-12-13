@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-tls-inspect"
+description: "Inspect TLS certificate (expiry, SANs, chain, cipher)"
+description_zh: "检查TLS证书（到期时间、SAN、证书链、加密套件）"
+description_ar: "فحص شهادة TLS (الانتهاء، أسماء SAN، السلسلة، التشفير)"
+description_ms: "Periksa sijil TLS (tamat tempoh, SAN, rantaian, sifer)"
+description_vi: "Kiểm tra chứng chỉ TLS (hết hạn, SAN, chuỗi, mật mã)"
+---
+
 # tls-inspect
 
 Inspect TLS certificate (expiry, SANs, chain, cipher)

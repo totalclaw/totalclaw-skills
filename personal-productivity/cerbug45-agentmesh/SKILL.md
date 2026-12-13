@@ -1,3 +1,12 @@
+---
+name: "cerbug45-agentmesh"
+description: "WhatsApp-style end-to-end encrypted messaging for AI agents."
+description_zh: "为 AI 智能体提供 WhatsApp 风格的端到端加密消息传递。"
+description_ar: "مراسلة مشفرة من طرف إلى طرف بأسلوب WhatsApp لوكلاء الذكاء الاصطناعي."
+description_ms: "Pemesejan penyulitan hujung-ke-hujung gaya WhatsApp untuk ejen AI."
+description_vi: "Nhắn tin mã hóa đầu cuối kiểu WhatsApp cho các AI agent."
+---
+
 # AgentMesh SKILL.md
 
 > **WhatsApp-style end-to-end encrypted messaging for AI agents.**

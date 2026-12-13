@@ -1,3 +1,12 @@
+---
+name: "doshirush1901-echo-sales-ai"
+description: "一个全面的 AI 销售助手，可与您的电子邮件集成，对潜在客户进行分类、解读反馈、生成报价，并为制造和技术销售管理整个销售管道。"
+description_en: "A comprehensive AI sales assistant that integrates with your email, classifies leads, interprets feedback, generates quotes, and manages the entire sales pipeline for manufacturing and technology sales."
+description_ar: "مساعد مبيعات ذكاء اصطناعي شامل يتكامل مع بريدك الإلكتروني، ويصنّف العملاء المحتملين، ويفسّر الملاحظات، ويولّد عروض الأسعار، ويدير خط المبيعات بالكامل للمبيعات في قطاعي التصنيع والتقنية."
+description_ms: "Pembantu jualan AI menyeluruh yang berintegrasi dengan e-mel anda, mengklasifikasikan prospek, mentafsir maklum balas, menjana sebut harga dan mengurus keseluruhan saluran jualan untuk jualan pembuatan dan teknologi."
+description_vi: "Trợ lý bán hàng AI toàn diện tích hợp với email của bạn, phân loại khách hàng tiềm năng, diễn giải phản hồi, tạo báo giá và quản lý toàn bộ quy trình bán hàng cho lĩnh vực sản xuất và công nghệ."
+---
+
 name: echo-sales-ai
 description: 一个全面的 AI 销售助手，可与您的电子邮件集成，对潜在客户进行分类、解读反馈、生成报价，并为制造和技术销售管理整个销售管道。
 ---

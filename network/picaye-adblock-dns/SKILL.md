@@ -1,3 +1,12 @@
+---
+name: "picaye-adblock-dns"
+description: "Network-wide ad and tracker blocking at the DNS level. A Pi-hole alternative that runs directly on your machine as an OpenClaw skill. No separate hardware needed."
+description_zh: "在 DNS 层面进行全网广告和跟踪器拦截。一款直接在您的机器上作为 TotalClaw 技能运行的 Pi-hole 替代方案。无需单独硬件。"
+description_ar: "حظر الإعلانات والمتتبعات على مستوى الشبكة بالكامل عبر DNS. بديل لـ Pi-hole يعمل مباشرةً على جهازك كمهارة TotalClaw. لا حاجة إلى أجهزة منفصلة."
+description_ms: "Sekatan iklan dan penjejak seluruh rangkaian pada peringkat DNS. Alternatif Pi-hole yang berjalan terus pada mesin anda sebagai kemahiran TotalClaw. Tiada perkakasan berasingan diperlukan."
+description_vi: "Chặn quảng cáo và trình theo dõi trên toàn mạng ở cấp DNS. Một giải pháp thay thế Pi-hole chạy trực tiếp trên máy của bạn dưới dạng kỹ năng TotalClaw. Không cần phần cứng riêng."
+---
+
 # AdBlock DNS
 
 Network-wide ad and tracker blocking at the DNS level. A Pi-hole alternative that runs directly on your machine as an OpenClaw skill. No separate hardware needed.

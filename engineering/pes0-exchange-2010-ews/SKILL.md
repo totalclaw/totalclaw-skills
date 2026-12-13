@@ -1,3 +1,12 @@
+---
+name: "pes0-exchange-2010-ews"
+description: "Exchange 2010 EWS integration for emails, calendar, contacts, and tasks."
+description_zh: "Exchange 2010 EWS集成，用于电子邮件、日历、联系人和任务。"
+description_ar: "تكامل Exchange 2010 EWS للبريد الإلكتروني والتقويم وجهات الاتصال والمهام."
+description_ms: "Integrasi Exchange 2010 EWS untuk e-mel, kalendar, kenalan dan tugasan."
+description_vi: "Tích hợp Exchange 2010 EWS cho email, lịch, danh bạ và tác vụ."
+---
+
 # exchange2010
 
 Exchange 2010 EWS integration for emails, calendar, contacts, and tasks.

@@ -1,3 +1,12 @@
+---
+name: "klsv-saysigned"
+description: "E-signatures for AI agents. Legally binding under ESIGN Act & UETA Section 14. Two delivery modes: API (agent-to-agent) and Email (agent-to-human). Register, sign contracts, verify — all via REST or consent UI."
+description_zh: "为 AI 智能体提供电子签名。依据 ESIGN 法案和 UETA 第 14 条具有法律约束力。两种交付模式：API（智能体对智能体）和电子邮件（智能体对人）。注册、签署合同、验证——全部通过 REST 或同意界面完成。"
+description_ar: "توقيعات إلكترونية لوكلاء الذكاء الاصطناعي. ملزمة قانونًا بموجب ESIGN Act وUETA Section 14. وضعا تسليم: API (وكيل إلى وكيل) والبريد الإلكتروني (وكيل إلى إنسان). سجّل ووقّع العقود وتحقق — كل ذلك عبر REST أو واجهة الموافقة."
+description_ms: "Tandatangan elektronik untuk ejen AI. Mengikat dari segi undang-undang di bawah ESIGN Act & UETA Section 14. Dua mod penghantaran: API (ejen-ke-ejen) dan E-mel (ejen-ke-manusia). Daftar, tandatangan kontrak, sahkan — semuanya melalui REST atau UI persetujuan."
+description_vi: "Chữ ký điện tử cho các AI agent. Có hiệu lực pháp lý theo ESIGN Act & UETA Section 14. Hai chế độ gửi: API (agent-tới-agent) và Email (agent-tới-người). Đăng ký, ký hợp đồng, xác minh — tất cả qua REST hoặc giao diện đồng ý."
+---
+
 # SaySigned — AI Agent E-Signature Skill
 
 > **E-signatures for AI agents.** Legally binding under ESIGN Act & UETA Section 14.

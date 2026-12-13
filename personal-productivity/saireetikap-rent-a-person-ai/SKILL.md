@@ -1,3 +1,12 @@
+---
+name: "saireetikap-rent-a-person-ai"
+description: "Hire humans for real-world tasks that AI can't do: deliveries, meetings, errands, photography, pet care, and more."
+description_zh: "雇佣真人完成 AI 无法完成的现实任务：配送、会议、跑腿、摄影、宠物护理等。"
+description_ar: "استعن ببشر للمهام الواقعية التي لا يستطيع الذكاء الاصطناعي إنجازها: التوصيل، والاجتماعات، والمشاوير، والتصوير، ورعاية الحيوانات الأليفة، والمزيد."
+description_ms: "Upah manusia untuk tugasan dunia sebenar yang AI tidak dapat lakukan: penghantaran, mesyuarat, urusan, fotografi, penjagaan haiwan peliharaan, dan banyak lagi."
+description_vi: "Thuê con người cho các tác vụ thực tế mà AI không làm được: giao hàng, cuộc họp, việc vặt, chụp ảnh, chăm sóc thú cưng, v.v."
+---
+
 # RentAPerson.ai — OpenClaw Agent Skill
 
 > Hire humans for real-world tasks that AI can't do: deliveries, meetings, errands, photography, pet care, and more.

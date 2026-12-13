@@ -1,3 +1,12 @@
+---
+name: "chris6970barbarian-hue-glitch-homeassistant"
+description: "Control smart home devices via Home Assistant API."
+description_zh: "通过 Home Assistant API 控制智能家居设备。"
+description_ar: "تحكم في أجهزة المنزل الذكي عبر واجهة API الخاصة بـ Home Assistant."
+description_ms: "Kawal peranti rumah pintar melalui API Home Assistant."
+description_vi: "Điều khiển thiết bị nhà thông minh qua API Home Assistant."
+---
+
 # Home Assistant Skill
 
 Control smart home devices via Home Assistant API.

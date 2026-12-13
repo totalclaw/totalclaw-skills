@@ -1,3 +1,12 @@
+---
+name: "drgeld-echodecks"
+description: "Integrates with EchoDecks for flashcard management, study sessions, and AI generation."
+description_zh: "与 EchoDecks 集成，用于闪卡管理、学习会话和 AI 生成。"
+description_ar: "يتكامل مع EchoDecks لإدارة البطاقات التعليمية وجلسات الدراسة والتوليد بالذكاء الاصطناعي."
+description_ms: "Berintegrasi dengan EchoDecks untuk pengurusan kad imbas, sesi pembelajaran, dan penjanaan AI."
+description_vi: "Tích hợp với EchoDecks để quản lý thẻ ghi nhớ, phiên học tập và tạo bằng AI."
+---
+
 # EchoDecks Skill (v1)
 
 Integrates with EchoDecks for flashcard management, study sessions, and AI generation.

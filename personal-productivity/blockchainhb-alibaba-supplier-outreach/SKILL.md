@@ -17,7 +17,7 @@ description_ms: >-
 description_vi: >-
   Tìm nhà cung cấp Alibaba qua LaunchFast, liên hệ họ qua tin nhắn tiếp cận được tối ưu hóa, kiểm tra phản hồi và quản lý đàm phán đang diễn ra. Được xây dựng cho người bán Amazon FBA. Dùng Kỹ năng này để: - "Tìm nhà cung cấp [sản phẩm]"/"Tìm nguồn [sản phẩm]" - "Liên hệ nhà cung cấp cho [sản phẩm]" - "Xem tin nhắn Alibaba của tôi"/"Có phản hồi không?" - "Theo dõi với [nhà cung cấp]"/"Đàm phán với nhà cung cấp"
 
-argument-hint: [product keyword] | "check replies" | "follow up [supplier name]"
+argument-hint: "[product keyword] | \"check replies\" | \"follow up [supplier name]\""
 ---
 
 # Alibaba Supplier Outreach Skill

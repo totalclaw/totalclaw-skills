@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-json-flatten"
+description: "Flatten nested JSON objects"
+description_zh: "展平嵌套的JSON对象"
+description_ar: "تسوية كائنات JSON المتداخلة"
+description_ms: "Ratakan objek JSON bersarang"
+description_vi: "Làm phẳng các đối tượng JSON lồng nhau"
+---
+
 # json-flatten
 
 Flatten nested JSON objects

@@ -1,3 +1,12 @@
+---
+name: "asabovetech-pocket-ai"
+description: "Voice recording transcription, semantic search, and meeting intelligence across all conversations."
+description_zh: "语音录音转写、语义搜索，以及跨所有对话的会议智能分析。"
+description_ar: "نسخ تسجيلات صوتية وبحث دلالي وذكاء اجتماعي عبر جميع المحادثات."
+description_ms: "Transkripsi rakaman suara, carian semantik dan kecerdasan mesyuarat merentas semua perbualan."
+description_vi: "Chép lời ghi âm giọng nói, tìm kiếm ngữ nghĩa và phân tích cuộc họp trên mọi cuộc trò chuyện."
+---
+
 # Pocket AI Skill
 
 **Voice recording transcription, semantic search, and meeting intelligence across all conversations.**

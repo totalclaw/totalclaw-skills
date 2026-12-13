@@ -1,3 +1,12 @@
+---
+name: "heldinhow-speckit-swarm"
+description: "Native implementation of oh-my-opencode-style orchestration using OpenClaw's tools."
+description_zh: "使用 TotalClaw 的工具原生实现 oh-my-opencode 风格的编排。"
+description_ar: "تنفيذ أصلي لتنسيق بنمط oh-my-opencode باستخدام أدوات TotalClaw."
+description_ms: "Pelaksanaan asli orkestrasi gaya oh-my-opencode menggunakan alat TotalClaw."
+description_vi: "Triển khai gốc việc điều phối kiểu oh-my-opencode bằng các công cụ của TotalClaw."
+---
+
 # Speckit Swarm - Agent Orchestration System
 
 ## Overview

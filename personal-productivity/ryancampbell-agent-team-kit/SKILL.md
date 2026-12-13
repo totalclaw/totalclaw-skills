@@ -1,3 +1,12 @@
+---
+name: "ryancampbell-agent-team-kit"
+description: "A framework for self-sustaining AI agent teams."
+description_zh: "一个用于自我维持的 AI 代理团队的框架。"
+description_ar: "إطار عمل لفرق وكلاء ذكاء اصطناعي ذاتية الاستدامة."
+description_ms: "Rangka kerja untuk pasukan ejen AI yang mampan sendiri."
+description_vi: "Khung cho các nhóm tác nhân AI tự duy trì."
+---
+
 # Agent Team Kit — SKILL.md
 
 *A framework for self-sustaining AI agent teams.*

@@ -1,3 +1,12 @@
+---
+name: "autogame-17-feishu-calendar"
+description: "Manage Feishu (Lark) Calendars. Use this skill to list calendars, check schedules, and sync events."
+description_zh: "管理飞书（Lark）日历。使用此技能列出日历、查看日程并同步事件。"
+description_ar: "إدارة تقاويم Feishu (Lark). استخدم هذه المهارة لسرد التقاويم والتحقق من الجداول ومزامنة الأحداث."
+description_ms: "Urus Kalendar Feishu (Lark). Gunakan kemahiran ini untuk menyenaraikan kalendar, menyemak jadual dan menyegerakkan acara."
+description_vi: "Quản lý Lịch Feishu (Lark). Dùng kỹ năng này để liệt kê lịch, kiểm tra lịch trình và đồng bộ sự kiện."
+---
+
 # feishu-calendar
 
 Manage Feishu (Lark) Calendars. Use this skill to list calendars, check schedules, and sync events.

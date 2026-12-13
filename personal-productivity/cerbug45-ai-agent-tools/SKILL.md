@@ -1,3 +1,12 @@
+---
+name: "cerbug45-ai-agent-tools"
+description: "This library provides ready-to-use Python functions that AI agents can leverage to perform various tasks including file operations, text analysis, data transformation, memory management, and validation."
+description_zh: "该库提供即用型 Python 函数，AI 智能体可利用这些函数执行各种任务，包括文件操作、文本分析、数据转换、记忆管理和验证。"
+description_ar: "توفر هذه المكتبة دوال Python جاهزة يمكن لوكلاء الذكاء الاصطناعي استخدامها لتنفيذ مهام متنوعة تشمل عمليات الملفات وتحليل النصوص وتحويل البيانات وإدارة الذاكرة والتحقق."
+description_ms: "Pustaka ini menyediakan fungsi Python sedia guna yang boleh dimanfaatkan oleh ejen AI untuk melaksanakan pelbagai tugas termasuk operasi fail, analisis teks, transformasi data, pengurusan memori, dan pengesahan."
+description_vi: "Thư viện này cung cấp các hàm Python sẵn dùng mà tác nhân AI có thể tận dụng để thực hiện nhiều tác vụ gồm thao tác tệp, phân tích văn bản, chuyển đổi dữ liệu, quản lý bộ nhớ và kiểm tra hợp lệ."
+---
+
 # AI Agent Tools - Python Utility Library for AI Agents
 
 ## 📖 Overview

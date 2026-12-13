@@ -1,3 +1,12 @@
+---
+name: "sounderliu-gpu-cluster-monitor"
+description: "A high-performance engineering tool for deep web scraping. It uses a containerized Docker + Crawlee (Playwright) environment to penetrate protections on complex websites like YouTube and X/Twitter, providing \"interception-level\" raw data."
+description_zh: "一款用于深度网页抓取的高性能工程工具。它使用容器化的 Docker + Crawlee（Playwright）环境突破 YouTube 和 X/Twitter 等复杂网站的保护，提供“拦截级”原始数据。"
+description_ar: "أداة هندسية عالية الأداء لكشط الويب العميق. تستخدم بيئة Docker + Crawlee (Playwright) المعبأة في حاويات لاختراق الحمايات على المواقع المعقدة مثل YouTube وX/Twitter، وتوفر بيانات خام \"على مستوى الاعتراض\"."
+description_ms: "Alat kejuruteraan berprestasi tinggi untuk pengikisan web mendalam. Ia menggunakan persekitaran Docker + Crawlee (Playwright) berbekas untuk menembusi perlindungan pada laman web kompleks seperti YouTube dan X/Twitter, menyediakan data mentah \"peringkat pemintasan\"."
+description_vi: "Công cụ kỹ thuật hiệu suất cao để thu thập dữ liệu web chuyên sâu. Nó dùng môi trường Docker + Crawlee (Playwright) trong container để xuyên qua các lớp bảo vệ trên trang web phức tạp như YouTube và X/Twitter, cung cấp dữ liệu thô \"cấp chặn bắt\"."
+---
+
 # Skill: deep-scraper
 
 ## Overview

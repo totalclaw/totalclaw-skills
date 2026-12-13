@@ -1,3 +1,12 @@
+---
+name: "zonk1024-valence-memory"
+description: "Persistent knowledge substrate for OpenClaw. Replaces flat-file memory with confidence-scored beliefs, semantic search, pattern recognition, and federated knowledge sharing."
+description_zh: "为 TotalClaw 提供持久的知识基底。以带置信度评分的信念、语义搜索、模式识别和联邦式知识共享取代扁平文件记忆。"
+description_ar: "ركيزة معرفية دائمة لـ TotalClaw. تستبدل الذاكرة القائمة على الملفات المسطحة بمعتقدات مُقيَّمة بالثقة، وبحث دلالي، والتعرّف على الأنماط، ومشاركة معرفية اتحادية."
+description_ms: "Substrat pengetahuan berterusan untuk TotalClaw. Menggantikan memori fail rata dengan kepercayaan berskor keyakinan, carian semantik, pengecaman corak dan perkongsian pengetahuan bersekutu."
+description_vi: "Nền tảng tri thức bền vững cho TotalClaw. Thay thế bộ nhớ tệp phẳng bằng niềm tin có điểm tin cậy, tìm kiếm ngữ nghĩa, nhận dạng mẫu và chia sẻ tri thức liên kết."
+---
+
 # Valence Memory
 
 Persistent knowledge substrate for OpenClaw. Replaces flat-file memory with confidence-scored beliefs, semantic search, pattern recognition, and federated knowledge sharing.

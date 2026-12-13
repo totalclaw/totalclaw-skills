@@ -1,3 +1,12 @@
+---
+name: "moonnfunofficial-moonfunsdk"
+description: "Professional Python SDK for creating and trading Meme tokens on Binance Smart Chain with AI-powered image generation."
+description_zh: "专业的 Python SDK，用于在币安智能链上创建和交易 Meme 代币，并具备 AI 驱动的图像生成功能。"
+description_ar: "حزمة تطوير برمجيات Python احترافية لإنشاء رموز Meme وتداولها على Binance Smart Chain مع توليد صور مدعوم بالذكاء الاصطناعي."
+description_ms: "SDK Python profesional untuk mencipta dan berdagang token Meme di Binance Smart Chain dengan penjanaan imej berkuasa AI."
+description_vi: "SDK Python chuyên nghiệp để tạo và giao dịch token Meme trên Binance Smart Chain với khả năng tạo hình ảnh bằng AI."
+---
+
 # MoonfunSDK - BSC Meme Token Creation Tool
 
 Professional Python SDK for creating and trading Meme tokens on Binance Smart Chain with AI-powered image generation.

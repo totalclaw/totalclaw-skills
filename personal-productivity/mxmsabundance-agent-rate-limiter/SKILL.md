@@ -1,3 +1,12 @@
+---
+name: "mxmsabundance-agent-rate-limiter"
+description: "You know the drill. Your agent is mid-task — browsing, spawning sub-agents, filing emails — and then…"
+description_zh: "你懂的。你的智能体正忙于任务——浏览、生成子智能体、发送邮件——然后……"
+description_ar: "أنت تعرف الروتين. وكيلك في منتصف مهمة — يتصفح، يولّد وكلاء فرعيين، يرسل رسائل بريد إلكتروني — ثم…"
+description_ms: "Anda tahu rutinnya. Ejen anda sedang menjalankan tugas — melayari, melahirkan sub-ejen, memfailkan e-mel — dan kemudian…"
+description_vi: "Bạn biết quy trình rồi đấy. Tác nhân của bạn đang giữa chừng công việc — duyệt web, tạo tác nhân con, gửi email — và rồi…"
+---
+
 # Never Hit 429s Again
 
 You know the drill. Your agent is mid-task — browsing, spawning sub-agents, filing emails — and then:

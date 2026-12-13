@@ -1,3 +1,12 @@
+---
+name: "coenenp-gmail-label-manager"
+description: "This skill automates the organization of unread Gmail messages by applying labels, removing unnecessary labels, and archiving emails, based on predefined patterns from archived emails."
+description_zh: "此技能根据已归档邮件的预定义模式，通过应用标签、移除不必要的标签和归档邮件，自动整理未读 Gmail 邮件。"
+description_ar: "تؤتمت هذه المهارة تنظيم رسائل Gmail غير المقروءة عبر تطبيق التسميات وإزالة التسميات غير الضرورية وأرشفة الرسائل، بناءً على أنماط محددة مسبقًا من الرسائل المؤرشفة."
+description_ms: "Kemahiran ini mengautomasikan penyusunan mesej Gmail yang belum dibaca dengan menggunakan label, membuang label yang tidak perlu dan mengarkib e-mel, berdasarkan corak pratakrif daripada e-mel yang diarkibkan."
+description_vi: "Kỹ năng này tự động hóa việc sắp xếp các tin nhắn Gmail chưa đọc bằng cách gắn nhãn, gỡ bỏ các nhãn không cần thiết và lưu trữ email, dựa trên các mẫu được xác định trước từ các email đã lưu trữ."
+---
+
 # Gmail Label Manager Skill
 
 This skill automates the organization of unread Gmail messages by applying labels, removing unnecessary labels, and archiving emails, based on predefined patterns from **archived emails**.

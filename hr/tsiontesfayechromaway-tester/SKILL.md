@@ -1,3 +1,12 @@
+---
+name: "tsiontesfayechromaway-tester"
+description: "Fetch GitHub issues, spawn sub-agents to implement fixes, open PRs, and monitor review comments."
+description_zh: "获取 GitHub issue，生成子智能体实施修复，提交 PR，并监控审查评论。"
+description_ar: "اجلب مشكلات GitHub، وأنشئ وكلاء فرعيين لتنفيذ الإصلاحات، وافتح طلبات السحب، وراقب تعليقات المراجعة."
+description_ms: "Ambil isu GitHub, lahirkan sub-ejen untuk melaksanakan pembaikan, buka PR, dan pantau komen semakan."
+description_vi: "Lấy các issue trên GitHub, tạo sub-agent để triển khai sửa lỗi, mở PR và theo dõi bình luận đánh giá."
+---
+
 # GitHub Issue Manager
 
 Fetch GitHub issues, spawn sub-agents to implement fixes, open PRs, and monitor review comments.

@@ -1,3 +1,12 @@
+---
+name: "techlaai-anycrawl"
+description: "AnyCrawl API integration for OpenClaw - Scrape, Crawl, and Search web content with high-performance multi-threaded crawling."
+description_zh: "TotalClaw的AnyCrawl API集成——通过高性能多线程爬取来抓取、爬行和搜索网页内容。"
+description_ar: "تكامل AnyCrawl API مع TotalClaw - استخرج وازحف وابحث في محتوى الويب بزحف متعدد الخيوط عالي الأداء."
+description_ms: "Integrasi API AnyCrawl untuk TotalClaw - Scrape, Crawl dan Cari kandungan web dengan crawling berbilang benang berprestasi tinggi."
+description_vi: "Tích hợp API AnyCrawl cho TotalClaw - Thu thập, thu thập dữ liệu và tìm kiếm nội dung web với khả năng thu thập đa luồng hiệu suất cao."
+---
+
 # AnyCrawl Skill
 
 AnyCrawl API integration for OpenClaw - Scrape, Crawl, and Search web content with high-performance multi-threaded crawling.

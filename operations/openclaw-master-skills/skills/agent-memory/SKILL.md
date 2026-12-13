@@ -1,3 +1,12 @@
+---
+name: "agent-memory"
+description: "Persistent memory system for AI agents. Remember facts, learn from experience, and track entities across sessions."
+description_zh: "面向 AI 智能体的持久记忆系统。记住事实、从经验中学习，并跨会话追踪实体。"
+description_ar: "نظام ذاكرة دائم لوكلاء الذكاء الاصطناعي. يتذكر الحقائق ويتعلم من التجارب ويتتبع الكيانات عبر الجلسات."
+description_ms: "Sistem memori berterusan untuk ejen AI. Ingat fakta, belajar daripada pengalaman dan jejaki entiti merentas sesi."
+description_vi: "Hệ thống bộ nhớ liên tục cho các tác nhân AI. Ghi nhớ sự kiện, học hỏi từ kinh nghiệm và theo dõi các thực thể qua nhiều phiên làm việc."
+---
+
 # AgentMemory Skill
 
 Persistent memory system for AI agents. Remember facts, learn from experience, and track entities across sessions.

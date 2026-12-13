@@ -1,3 +1,12 @@
+---
+name: "simskii-umea-data"
+description: "Query open data from Umeå kommun about locations, facilities, demographics, environment, and more."
+description_zh: "查询 Umeå kommun 关于地点、设施、人口统计、环境等的开放数据。"
+description_ar: "استعلم عن البيانات المفتوحة من Umeå kommun حول المواقع والمرافق والبيانات الديموغرافية والبيئة وغيرها."
+description_ms: "Buat pertanyaan data terbuka daripada Umeå kommun tentang lokasi, kemudahan, demografi, alam sekitar dan banyak lagi."
+description_vi: "Truy vấn dữ liệu mở từ Umeå kommun về địa điểm, cơ sở vật chất, nhân khẩu học, môi trường và hơn thế nữa."
+---
+
 # Umeå Data - Open Data från Umeå kommun
 
 Query open data from Umeå kommun about locations, facilities, demographics, environment, and more.

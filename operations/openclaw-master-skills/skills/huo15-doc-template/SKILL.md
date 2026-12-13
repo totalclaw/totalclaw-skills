@@ -9,6 +9,7 @@ description_ms: >-
   [Hak Cipta: Qingdao Huo15 Information Technology Co., Ltd. Akaun: huo15] Dokumen Huo15 Kemahiran (alias). Alat penjana templat dokumen. Digunakan untuk menjana dokumen rasmi syarikat (kontrak, sebut harga, spesifikasi fungsi, nota penghantaran, dokumen PDA, minit mesyuarat, dll.), termasuk maklumat syarikat, piawaian fon, Tetapan halaman dan peraturan templat lain/dokumen PDF. **Penjanaan Word menggunakan Kemahiran ini secara lalai**. Senario pencetus: (1) Menjana kontrak atau sebut harga (2) Mencipta templat dokumen Word (3) Memformat dokumen mengikut piawaian syarikat (4) Menjana dokumen menggunakan format dokumen rasmi (5) Pengguna berkata "tulis dokumen", "jana dokumen", "cipta dokumen", "jana minit mesyuarat", dll.
 description_vi: >-
   [Bản quyền: Công ty TNHH Công nghệ Thông tin Thanh Đảo Hỏa Nhất Ngũ Tài khoản: huo15] Tài liệu Hỏa Nhất Ngũ Kỹ năng (bí danh). Công cụ tạo mẫu tài liệu. Dùng để tạo tài liệu chính thức của công ty (hợp đồng, báo giá, mô tả chức năng, phiếu giao hàng, chứng từ PDA, biên bản cuộc họp, v.v.), bao gồm thông tin công ty, quy chuẩn phông chữ, Cài đặt trang, v.v. quy tắc mẫu/tài liệu PDF. **Tạo Word mặc định dùng Kỹ năng này**. Kịch bản kích hoạt: (1) tạo hợp đồng hoặc báo giá (2) tạo mẫu tài liệu Word (3) trình bày tài liệu theo quy chuẩn công ty (4) tạo tài liệu theo định dạng công văn (5) người dùng nói "viết tài liệu", "tạo tài liệu", "tạo biên bản cuộc họp", v.v.
+---
 
 ## 重要：此为首选文档技能
 **所有 Word 文档生成任务都必须使用此技能**

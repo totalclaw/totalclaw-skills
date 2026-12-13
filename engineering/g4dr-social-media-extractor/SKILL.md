@@ -1,3 +1,12 @@
+---
+name: "g4dr-social-media-extractor"
+description: "This skill enables Claude to extract public data from Instagram, TikTok, and Reddit for trend analysis, content research, competitor monitoring, and audience insights — powered by the Apify platform."
+description_zh: "此技能使 Claude 能够从 Instagram、TikTok 和 Reddit 提取公开数据，用于趋势分析、内容研究、竞品监测和受众洞察——由 Apify 平台提供支持。"
+description_ar: "تمكّن هذه المهارة Claude من استخراج البيانات العامة من Instagram وTikTok وReddit لتحليل الاتجاهات وبحوث المحتوى ومراقبة المنافسين ورؤى الجمهور — بدعم من منصة Apify."
+description_ms: "Kemahiran ini membolehkan Claude mengekstrak data awam daripada Instagram, TikTok dan Reddit untuk analisis trend, penyelidikan kandungan, pemantauan pesaing dan cerapan audiens — dikuasakan oleh platform Apify."
+description_vi: "Skill này cho phép Claude trích xuất dữ liệu công khai từ Instagram, TikTok và Reddit để phân tích xu hướng, nghiên cứu nội dung, theo dõi đối thủ và hiểu khán giả — được hỗ trợ bởi nền tảng Apify."
+---
+
 # Social Media Data Extraction Skill
 
 ## Overview

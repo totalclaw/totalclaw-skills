@@ -1,3 +1,12 @@
+---
+name: "claudiodrusus-shelly-brand-name-generator"
+description: "Generate 20 creative brand name suggestions for any industry, with .com domain availability hints."
+description_zh: "为任何行业生成 20 个创意品牌名称建议，并附带 .com 域名可用性提示。"
+description_ar: "إنشاء 20 اقتراحًا إبداعيًا لأسماء علامات تجارية لأي قطاع، مع إشارات إلى توفر نطاق .com."
+description_ms: "Jana 20 cadangan nama jenama kreatif untuk mana-mana industri, dengan petunjuk ketersediaan domain .com."
+description_vi: "Tạo 20 gợi ý tên thương hiệu sáng tạo cho bất kỳ ngành nào, kèm gợi ý về tình trạng sẵn có của tên miền .com."
+---
+
 # Brand Name Generator
 
 Generate 20 creative brand name suggestions for any industry, with .com domain availability hints.

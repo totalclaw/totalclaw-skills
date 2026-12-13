@@ -1,3 +1,12 @@
+---
+name: "manas-io-ai-legaldoc-ai"
+description: "LegalDoc AI is a comprehensive legal document automation skill that helps law firms and legal professionals streamline document review, contract analysis, legal research, and deadline management. Designed for attorneys, paralegals, and legal operations teams."
+description_zh: "LegalDoc AI是一款全面的法律文档自动化技能，帮助律师事务所和法律专业人士简化文档审查、合同分析、法律研究和截止日期管理。专为律师、律师助理和法律运营团队设计。"
+description_ar: "LegalDoc AI مهارة شاملة لأتمتة المستندات القانونية تساعد مكاتب المحاماة والمهنيين القانونيين على تبسيط مراجعة المستندات وتحليل العقود والبحث القانوني وإدارة المواعيد النهائية. مصممة للمحامين والمساعدين القانونيين وفرق العمليات القانونية."
+description_ms: "LegalDoc AI ialah kemahiran automasi dokumen undang-undang menyeluruh yang membantu firma guaman dan profesional undang-undang memperkemas semakan dokumen, analisis kontrak, penyelidikan undang-undang dan pengurusan tarikh akhir. Direka untuk peguam, paralegal dan pasukan operasi undang-undang."
+description_vi: "LegalDoc AI là một kỹ năng tự động hóa tài liệu pháp lý toàn diện giúp các công ty luật và chuyên gia pháp lý tinh gọn việc rà soát tài liệu, phân tích hợp đồng, nghiên cứu pháp lý và quản lý thời hạn. Được thiết kế cho luật sư, trợ lý pháp lý và đội ngũ vận hành pháp lý."
+---
+
 # LegalDoc AI
 
 **Version:** 1.0.0  

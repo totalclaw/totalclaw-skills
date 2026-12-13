@@ -1,3 +1,12 @@
+---
+name: "staybased-reef-negotiation"
+description: "Negotiate rates, scope, and terms using Chris Voss's FBI-proven frameworks adapted for freelance and consulting deals."
+description_zh: "运用 Chris Voss 经 FBI 验证的谈判框架（已适配自由职业和咨询交易），协商费率、范围和条款。"
+description_ar: "تفاوض على الأسعار والنطاق والشروط باستخدام أطر Chris Voss المُثبتة في FBI والمكيّفة لصفقات العمل الحر والاستشارات."
+description_ms: "Rundingkan kadar, skop dan terma menggunakan rangka kerja terbukti FBI Chris Voss yang disesuaikan untuk urusan bebas dan perundingan."
+description_vi: "Đàm phán mức giá, phạm vi và điều khoản bằng các khung đã được FBI chứng minh của Chris Voss, được điều chỉnh cho các thỏa thuận tự do và tư vấn."
+---
+
 # Negotiation — Close Deals and Protect Your Value
 
 Negotiate rates, scope, and terms using Chris Voss's FBI-proven frameworks adapted for freelance and consulting deals.

@@ -1,3 +1,12 @@
+---
+name: "notestone-model-manager"
+description: "💰 Optimize Your API Costs: Route Simple Tasks to Cheaper Models."
+description_zh: "💰 优化你的 API 成本：将简单任务路由到更便宜的模型。"
+description_ar: "💰 حسّن تكاليف API: وجّه المهام البسيطة إلى نماذج أرخص."
+description_ms: "💰 Optimumkan Kos API Anda: Halakan Tugasan Mudah kepada Model Lebih Murah."
+description_vi: "💰 Tối ưu chi phí API của bạn: Định tuyến tác vụ đơn giản đến các mô hình rẻ hơn."
+---
+
 # OpenClaw Model Manager v1.5 🛠️
 
 **💰 Optimize Your API Costs: Route Simple Tasks to Cheaper Models.**

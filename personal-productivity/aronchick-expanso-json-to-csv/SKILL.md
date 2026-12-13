@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-json-to-csv"
+description: "Convert JSON array of objects to CSV format"
+description_zh: "将 JSON 对象数组转换为 CSV 格式"
+description_ar: "تحويل مصفوفة JSON من الكائنات إلى صيغة CSV"
+description_ms: "Tukar tatasusunan objek JSON kepada format CSV"
+description_vi: "Chuyển đổi mảng JSON các đối tượng sang định dạng CSV"
+---
+
 # json-to-csv
 
 "Convert JSON array of objects to CSV format"

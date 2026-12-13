@@ -1,3 +1,12 @@
+---
+name: "killgfat-arxiv-cli-tools"
+description: "Command-line interface for searching and downloading arXiv papers"
+description_zh: "用于搜索和下载 arXiv 论文的命令行界面"
+description_ar: "واجهة سطر أوامر للبحث عن أوراق arXiv وتنزيلها"
+description_ms: "Antara muka baris arahan untuk mencari dan memuat turun kertas arXiv"
+description_vi: "Giao diện dòng lệnh để tìm kiếm và tải xuống các bài báo arXiv"
+---
+
 # SKILL.md - arxiv-cli-tools
 
 ## Metadata

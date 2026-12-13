@@ -1,3 +1,12 @@
+---
+name: "ryudi84-sovereign-code-review-helper"
+description: "A comprehensive code review assistant that generates review checklists tailored to the file types in your pull request, with built-in checks for security, performance, style, and testing best practices."
+description_zh: "一个全面的代码审查助手，可根据拉取请求中的文件类型生成量身定制的审查清单，并内置对安全性、性能、风格和测试最佳实践的检查。"
+description_ar: "مساعد شامل لمراجعة الشيفرة يُنشئ قوائم مراجعة مخصصة لأنواع الملفات في طلب السحب الخاص بك، مع فحوصات مدمجة للأمان والأداء والأسلوب وأفضل ممارسات الاختبار."
+description_ms: "Pembantu semakan kod menyeluruh yang menjana senarai semak semakan disesuaikan dengan jenis fail dalam permintaan tarik anda, dengan semakan terbina dalam untuk keselamatan, prestasi, gaya dan amalan terbaik pengujian."
+description_vi: "Trợ lý đánh giá mã toàn diện tạo danh sách kiểm tra đánh giá phù hợp với các loại tệp trong pull request của bạn, với các kiểm tra tích hợp về bảo mật, hiệu năng, phong cách và thực hành tốt nhất cho kiểm thử."
+---
+
 # Code Review Helper
 
 A comprehensive code review assistant that generates review checklists tailored

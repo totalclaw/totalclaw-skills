@@ -1,3 +1,12 @@
+---
+name: "kamal-sutra-btc15-prediction-market"
+description: "BTC15 Autonomous Prediction Market A fully autonomous BTC prediction market powered by three cooperating agents using USDC."
+description_zh: "BTC15 自主预测市场：一个完全自主的 BTC 预测市场，由三个使用 USDC 的协作代理驱动。"
+description_ar: "BTC15 Autonomous Prediction Market سوق تنبؤات BTC مستقل بالكامل تدعمه ثلاثة وكلاء متعاونين باستخدام USDC."
+description_ms: "BTC15 Autonomous Prediction Market Pasaran ramalan BTC autonomi sepenuhnya yang dikuasakan oleh tiga ejen bekerjasama menggunakan USDC."
+description_vi: "BTC15 Autonomous Prediction Market Thị trường dự đoán BTC hoàn toàn tự động được vận hành bởi ba agent hợp tác sử dụng USDC."
+---
+
 BTC15 Autonomous Prediction Market
 A fully autonomous BTC prediction market powered by three cooperating agents using USDC.
 

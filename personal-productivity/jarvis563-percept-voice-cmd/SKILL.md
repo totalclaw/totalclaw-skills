@@ -1,3 +1,12 @@
+---
+name: "jarvis563-percept-voice-cmd"
+description: "Voice command detection and action execution for OpenClaw agents."
+description_zh: "为 TotalClaw 智能体提供语音命令检测和操作执行。"
+description_ar: "كشف الأوامر الصوتية وتنفيذ الإجراءات لوكلاء TotalClaw."
+description_ms: "Pengesanan arahan suara dan pelaksanaan tindakan untuk ejen TotalClaw."
+description_vi: "Phát hiện lệnh thoại và thực thi hành động cho tác nhân TotalClaw."
+---
+
 # percept-voice-cmd
 
 Voice command detection and action execution for OpenClaw agents.

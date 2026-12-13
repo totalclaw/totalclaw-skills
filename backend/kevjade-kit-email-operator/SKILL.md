@@ -1,3 +1,12 @@
+---
+name: "kevjade-kit-email-operator"
+description: "AI-powered email marketing for Kit (ConvertKit)"
+description_zh: "面向 Kit（ConvertKit）的 AI 驱动电子邮件营销"
+description_ar: "تسويق عبر البريد الإلكتروني مدعوم بالذكاء الاصطناعي لمنصة Kit (ConvertKit)"
+description_ms: "Pemasaran e-mel berkuasa AI untuk Kit (ConvertKit)"
+description_vi: "Tiếp thị qua email bằng AI cho Kit (ConvertKit)"
+---
+
 # Kit Email Marketing Operator
 
 **AI-powered email marketing for Kit (ConvertKit)**

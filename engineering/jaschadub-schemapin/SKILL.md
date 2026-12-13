@@ -1,3 +1,12 @@
+---
+name: "jaschadub-schemapin"
+description: "This guide helps AI assistants quickly integrate SchemaPin into applications for cryptographic tool schema verification."
+description_zh: "本指南帮助 AI 助手快速将 SchemaPin 集成到应用中，以实现加密工具架构验证。"
+description_ar: "يساعد هذا الدليل مساعدي الذكاء الاصطناعي على دمج SchemaPin بسرعة في التطبيقات للتحقق التشفيري من مخططات الأدوات."
+description_ms: "Panduan ini membantu pembantu AI menyepadukan SchemaPin dengan pantas ke dalam aplikasi untuk pengesahan skema alat kriptografi."
+description_vi: "Hướng dẫn này giúp các trợ lý AI nhanh chóng tích hợp SchemaPin vào ứng dụng để xác minh schema công cụ bằng mật mã."
+---
+
 # SchemaPin Development Skills Guide
 
 **Purpose**: This guide helps AI assistants quickly integrate SchemaPin into applications for cryptographic tool schema verification.

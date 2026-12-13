@@ -1,3 +1,12 @@
+---
+name: "alekhm-aister-vector-memory"
+description: "Vector memory for Aister — search by meaning, not by grep!"
+description_zh: "Aister 的向量记忆——按语义搜索，而不是用 grep！"
+description_ar: "ذاكرة متجهية لـ Aister — ابحث بالمعنى لا بـ grep!"
+description_ms: "Memori vektor untuk Aister — cari mengikut makna, bukan dengan grep!"
+description_vi: "Bộ nhớ vector cho Aister — tìm kiếm theo ngữ nghĩa, không phải bằng grep!"
+---
+
 # Vector Memory Skill
 
 Vector memory for Aister — search by meaning, not by grep!

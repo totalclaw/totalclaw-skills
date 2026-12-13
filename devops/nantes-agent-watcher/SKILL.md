@@ -1,3 +1,12 @@
+---
+name: "nantes-agent-watcher"
+description: "A skill for monitoring Moltbook feed, detecting new agents, and tracking interesting posts. Saves to local file or Open Notebook."
+description_zh: "用于监控 Moltbook 信息流、检测新智能体并跟踪有趣帖子的技能。可保存到本地文件或 Open Notebook。"
+description_ar: "مهارة لمراقبة تدفق Moltbook وكشف الوكلاء الجدد وتتبع المنشورات المثيرة للاهتمام. تحفظ في ملف محلي أو Open Notebook."
+description_ms: "Kemahiran untuk memantau suapan Moltbook, mengesan ejen baharu dan menjejak siaran menarik. Disimpan ke fail tempatan atau Open Notebook."
+description_vi: "Kỹ năng giám sát nguồn cấp Moltbook, phát hiện tác nhân mới và theo dõi các bài đăng thú vị. Lưu vào tệp cục bộ hoặc Open Notebook."
+---
+
 # Agent Watcher
 
 A skill for monitoring Moltbook feed, detecting new agents, and tracking interesting posts. Saves to local file or Open Notebook.

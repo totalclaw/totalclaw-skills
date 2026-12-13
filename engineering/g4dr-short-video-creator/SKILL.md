@@ -1,3 +1,12 @@
+---
+name: "g4dr-short-video-creator"
+description: "This skill enables Claude to transform a text script or idea into a fully produced short-form video — ready to publish as an Instagram Reel, YouTube Short, or TikTok — using the InVideo AI platform and its API."
+description_zh: "此技能使 Claude 能够借助 InVideo AI 平台及其 API，将文本脚本或创意转化为完整制作的短视频——可直接发布为 Instagram Reel、YouTube Short 或 TikTok。"
+description_ar: "تمكّن هذه المهارة Claude من تحويل نص أو فكرة إلى فيديو قصير مُنتَج بالكامل — جاهز للنشر على Instagram Reel أو YouTube Short أو TikTok — باستخدام منصة InVideo AI وواجهتها البرمجية."
+description_ms: "Kemahiran ini membolehkan Claude mengubah skrip teks atau idea menjadi video pendek yang dihasilkan sepenuhnya — sedia untuk diterbitkan sebagai Instagram Reel, YouTube Short atau TikTok — menggunakan platform InVideo AI dan API-nya."
+description_vi: "Skill này cho phép Claude biến một kịch bản văn bản hoặc ý tưởng thành video ngắn hoàn chỉnh — sẵn sàng đăng dưới dạng Instagram Reel, YouTube Short hoặc TikTok — bằng nền tảng InVideo AI và API của nó."
+---
+
 # Short-Form Video Creation for Social Media Skill
 
 ## Overview

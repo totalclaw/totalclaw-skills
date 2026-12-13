@@ -1,3 +1,12 @@
+---
+name: "avirweb-twenty-oauth-mastery"
+description: "Expert-level OAuth authentication knowledge for Twenty CRM including implementation, troubleshooting, and best practices"
+description_zh: "面向Twenty CRM的专家级OAuth身份验证知识，包括实现、故障排除和最佳实践。"
+description_ar: "معرفة خبيرة بمصادقة OAuth لمنصة Twenty CRM تشمل التنفيذ واستكشاف الأخطاء وإصلاحها وأفضل الممارسات"
+description_ms: "Pengetahuan pengesahan OAuth peringkat pakar untuk Twenty CRM termasuk pelaksanaan, penyelesaian masalah dan amalan terbaik"
+description_vi: "Kiến thức xác thực OAuth cấp chuyên gia cho Twenty CRM bao gồm triển khai, xử lý sự cố và các thực hành tốt nhất"
+---
+
 # Twenty CRM OAuth Mastery Skill
 
 **Author**: Generated from extensive OAuth debugging sessions in OpenCode  

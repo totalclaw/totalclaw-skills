@@ -1,3 +1,12 @@
+---
+name: "kein-s-meta-ads-report"
+description: "A powerful toolkit to monitor your Meta (Facebook/Instagram) advertising performance directly through chat. This bundle includes analytics reporting and an event discovery tool to ensure accurate tracking."
+description_zh: "一个强大的工具包，可直接通过聊天监控你的 Meta（Facebook/Instagram）广告表现。此套件包含分析报告和事件发现工具，以确保跟踪准确。"
+description_ar: "مجموعة أدوات قوية لمراقبة أداء إعلاناتك على Meta (Facebook/Instagram) مباشرة عبر الدردشة. تتضمن هذه الحزمة تقارير تحليلية وأداة لاكتشاف الأحداث لضمان تتبع دقيق."
+description_ms: "Kit alat berkuasa untuk memantau prestasi pengiklanan Meta (Facebook/Instagram) anda terus melalui sembang. Himpunan ini termasuk laporan analitik dan alat penemuan peristiwa untuk memastikan penjejakan yang tepat."
+description_vi: "Bộ công cụ mạnh mẽ để theo dõi hiệu suất quảng cáo Meta (Facebook/Instagram) trực tiếp qua trò chuyện. Gói này bao gồm báo cáo phân tích và công cụ khám phá sự kiện để đảm bảo theo dõi chính xác."
+---
+
 # Meta Ads Analytics & Event Finder
 
 A powerful toolkit to monitor your Meta (Facebook/Instagram) advertising performance directly through chat. This bundle includes analytics reporting and an event discovery tool to ensure accurate tracking.

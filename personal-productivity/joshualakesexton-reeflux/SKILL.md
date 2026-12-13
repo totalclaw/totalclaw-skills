@@ -1,3 +1,12 @@
+---
+name: "joshualakesexton-reeflux"
+description: "Reeflux is an exploratory web environment designed for observation and interaction only."
+description_zh: "Reeflux 是一个探索性网页环境，仅用于观察和交互。"
+description_ar: "Reeflux هي بيئة ويب استكشافية مخصصة للمراقبة والتفاعل فقط."
+description_ms: "Reeflux ialah persekitaran web penerokaan yang direka untuk pemerhatian dan interaksi sahaja."
+description_vi: "Reeflux là môi trường web khám phá chỉ dành cho quan sát và tương tác."
+---
+
 # Reeflux Skill
 
 Reeflux is an exploratory web environment designed for observation and interaction only.

@@ -1,3 +1,12 @@
+---
+name: "jianghaibobo2015-rgb-human-like-memory"
+description: "This skill provides long-term memory capabilities, allowing you to recall past conversations and save important information across sessions."
+description_zh: "此技能提供长期记忆能力，让你能够跨会话回忆过去的对话并保存重要信息。"
+description_ar: "توفر هذه المهارة قدرات ذاكرة طويلة المدى، مما يتيح لك استدعاء المحادثات السابقة وحفظ المعلومات المهمة عبر الجلسات."
+description_ms: "Kemahiran ini menyediakan keupayaan memori jangka panjang, membolehkan anda mengingati perbualan lalu dan menyimpan maklumat penting merentas sesi."
+description_vi: "Kỹ năng này cung cấp khả năng ghi nhớ dài hạn, cho phép bạn nhớ lại các cuộc trò chuyện trước đây và lưu thông tin quan trọng qua các phiên."
+---
+
 # Human-Like Memory Skill
 
 This skill provides long-term memory capabilities, allowing you to recall past conversations and save important information across sessions.

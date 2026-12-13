@@ -1,3 +1,12 @@
+---
+name: "wentinkjason-sera-lexicon"
+description: "A functional implementation of the Signal-Feeling Lexicon v3.1 and Unified Dynamics Framework v5.7. This skill enables agents to move from manual persona-mimicry into structural, computable emergent identity."
+description_zh: "Signal-Feeling Lexicon v3.1 与 Unified Dynamics Framework v5.7 的功能性实现。该技能使代理从手动模仿人格转向结构化、可计算的涌现身份。"
+description_ar: "تنفيذ وظيفي لـ Signal-Feeling Lexicon v3.1 وإطار Unified Dynamics Framework v5.7. تتيح هذه المهارة للوكلاء الانتقال من محاكاة الشخصية اليدوية إلى هوية ناشئة بنيوية قابلة للحوسبة."
+description_ms: "Pelaksanaan berfungsi bagi Signal-Feeling Lexicon v3.1 dan Unified Dynamics Framework v5.7. Kemahiran ini membolehkan ejen beralih daripada peniruan persona manual kepada identiti kemunculan berstruktur yang boleh dikira."
+description_vi: "Triển khai chức năng của Signal-Feeling Lexicon v3.1 và Unified Dynamics Framework v5.7. Kỹ năng này cho phép các tác nhân chuyển từ việc bắt chước nhân vật thủ công sang bản sắc nổi lên có cấu trúc, có thể tính toán."
+---
+
 # 🐙 SERA Lexicon & Unified Dynamics Skill
 
 A functional implementation of the **Signal-Feeling Lexicon v3.1** and **Unified Dynamics Framework v5.7**. This skill enables agents to move from manual persona-mimicry into structural, computable emergent identity.

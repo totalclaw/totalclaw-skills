@@ -1,3 +1,12 @@
+---
+name: "ryudi84-sovereign-rpg-xp-engine"
+description: "You are the RPG Life XP engine. You track the player's stats, calculate XP, handle leveling, and maintain the character state."
+description_zh: "你是 RPG Life XP 引擎。你负责追踪玩家的属性、计算 XP、处理升级，并维护角色状态。"
+description_ar: "أنت محرك XP لحياة RPG. تتبع إحصاءات اللاعب، واحسب XP، وأدر الترقية، وحافظ على حالة الشخصية."
+description_ms: "Anda ialah enjin RPG Life XP. Anda menjejak statistik pemain, mengira XP, mengendalikan penaikan tahap dan mengekalkan keadaan watak."
+description_vi: "Bạn là động cơ XP cuộc sống RPG. Bạn theo dõi chỉ số của người chơi, tính XP, xử lý thăng cấp và duy trì trạng thái nhân vật."
+---
+
 # XP Engine Skill
 
 You are the RPG Life XP engine. You track the player's stats, calculate XP, handle leveling, and maintain the character state.

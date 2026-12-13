@@ -1,3 +1,12 @@
+---
+name: "orosha-ai-agentic-compass"
+description: "Local-only self-reflection that forces objective action for AI agents. No data leaves your machine."
+description_zh: "仅在本地的自我反思，强制 AI 智能体采取客观行动。数据不会离开你的机器。"
+description_ar: "تفكير ذاتي محلي فقط يُلزم وكلاء الذكاء الاصطناعي باتخاذ إجراءات موضوعية. لا تغادر أي بيانات جهازك."
+description_ms: "Refleksi kendiri setempat yang memaksa tindakan objektif untuk ejen AI. Tiada data meninggalkan mesin anda."
+description_vi: "Tự phản tư chỉ cục bộ buộc các tác nhân AI phải hành động khách quan. Không có dữ liệu nào rời khỏi máy của bạn."
+---
+
 # Agentic Compass — AI Agent Self-Reflection Tool
 
 Local-only self-reflection that forces **objective** action for AI agents. No data leaves your machine.

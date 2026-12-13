@@ -1,3 +1,12 @@
+---
+name: "ai-prompt-generator"
+description: "专业 AI 提示词生成工具，帮助用户创建高效、精准的 AI 提示词。内置多种框架和模板，让 AI 输出质量提升 10 倍。"
+description_en: "Professional AI prompt generation tool that helps users create efficient, precise AI prompts. Built-in frameworks and templates boost AI output quality 10x."
+description_ar: "أداة احترافية لتوليد مطالبات الذكاء الاصطناعي، تساعد المستخدمين على إنشاء مطالبات ذكاء اصطناعي عالية الكفاءة ودقيقة. تتضمن أطرًا وقوالب متعددة لرفع جودة مخرجات الذكاء الاصطناعي 10 أضعاف."
+description_ms: "Alat penjanaan gesaan AI profesional yang membantu pengguna mencipta gesaan AI yang cekap dan tepat. Dilengkapi pelbagai rangka kerja dan templat terbina dalam, meningkatkan kualiti output AI sehingga 10 kali ganda."
+description_vi: "Công cụ tạo prompt AI chuyên nghiệp, giúp người dùng tạo prompt AI hiệu quả và chính xác. Tích hợp nhiều khung và mẫu, giúp chất lượng đầu ra của AI tăng gấp 10 lần."
+---
+
 # AI Prompt Generator - AI 提示词生成器
 
 ## Description

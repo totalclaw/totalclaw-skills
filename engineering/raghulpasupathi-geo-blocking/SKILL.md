@@ -1,3 +1,12 @@
+---
+name: "raghulpasupathi-geo-blocking"
+description: "Skills for geographic restrictions and regional compliance."
+description_zh: "用于地理限制和区域合规的技能。"
+description_ar: "مهارات القيود الجغرافية والامتثال الإقليمي."
+description_ms: "Kemahiran untuk sekatan geografi dan pematuhan serantau."
+description_vi: "Kỹ năng hạn chế địa lý và tuân thủ khu vực."
+---
+
 # Geo-Blocking Skills
 
 Skills for geographic restrictions and regional compliance.

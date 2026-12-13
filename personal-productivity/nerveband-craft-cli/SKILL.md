@@ -1,3 +1,12 @@
+---
+name: "nerveband-craft-cli"
+description: "Interact with Craft Documents via the craft CLI tool. Fast, token-efficient, LLM-ready."
+description_zh: "通过 craft CLI 工具与 Craft 文档交互。快速、令牌高效、适配 LLM。"
+description_ar: "تفاعل مع مستندات Craft عبر أداة سطر الأوامر craft. سريع وفعّال من حيث الرموز وجاهز لنماذج اللغة الكبيرة."
+description_ms: "Berinteraksi dengan Dokumen Craft melalui alat CLI craft. Pantas, cekap token, sedia untuk LLM."
+description_vi: "Tương tác với Craft Documents qua công cụ CLI craft. Nhanh, tiết kiệm token, sẵn sàng cho LLM."
+---
+
 # Craft CLI Skill
 
 Interact with Craft Documents via the `craft` CLI tool. Fast, token-efficient, LLM-ready.

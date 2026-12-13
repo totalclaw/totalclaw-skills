@@ -1,3 +1,12 @@
+---
+name: "koatora20-guava-memory"
+description: "Structured episodic memory with Q-value scoring. Remember what worked, forget what didn't."
+description_zh: "带 Q 值评分的有结构的情景记忆。记住有效的，忘掉无效的。"
+description_ar: "ذاكرة عرضية منظمة بتقييم Q-value. تذكّر ما نجح، وانسَ ما لم ينجح."
+description_ms: "Memori episodik berstruktur dengan penilaian nilai-Q. Ingat apa yang berkesan, lupakan apa yang tidak."
+description_vi: "Bộ nhớ tình huống có cấu trúc với chấm điểm Q-value. Ghi nhớ điều hiệu quả, quên điều không hiệu quả."
+---
+
 # GuavaMemory — Episodic Memory System for OpenClaw
 
 Structured episodic memory with Q-value scoring. Remember what worked, forget what didn't.

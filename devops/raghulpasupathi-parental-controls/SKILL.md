@@ -1,3 +1,12 @@
+---
+name: "raghulpasupathi-parental-controls"
+description: "Skills for parent/guardian management and monitoring."
+description_zh: "用于家长/监护人管理与监控的技能。"
+description_ar: "مهارات لإدارة ومراقبة الوالدين/الأوصياء."
+description_ms: "Kemahiran untuk pengurusan dan pemantauan ibu bapa/penjaga."
+description_vi: "Kỹ năng dành cho việc quản lý và giám sát của phụ huynh/người giám hộ."
+---
+
 # Parental Controls Skills
 
 Skills for parent/guardian management and monitoring.

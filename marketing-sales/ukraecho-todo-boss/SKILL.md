@@ -1,3 +1,12 @@
+---
+name: "ukraecho-todo-boss"
+description: "Task capture + delegation tracking + daily remaining-work report for Telegram. NO web browsing, NO web search, NO external lookups."
+description_zh: "面向 Telegram 的任务捕获 + 委派跟踪 + 每日剩余工作报告。不浏览网页、不进行网络搜索、不进行外部查询。"
+description_ar: "التقاط المهام + تتبع التفويض + تقرير يومي بالعمل المتبقي لـ Telegram. لا تصفح ويب، لا بحث ويب، لا استعلامات خارجية."
+description_ms: "Tangkapan tugas + penjejakan delegasi + laporan kerja harian yang tinggal untuk Telegram. TIADA pelayaran web, TIADA carian web, TIADA carian luar."
+description_vi: "Ghi nhận tác vụ + theo dõi ủy thác + báo cáo công việc còn lại hằng ngày cho Telegram. KHÔNG duyệt web, KHÔNG tìm kiếm web, KHÔNG tra cứu bên ngoài."
+---
+
 # todo-boss
 
 ## Purpose

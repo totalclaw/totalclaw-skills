@@ -1,3 +1,12 @@
+---
+name: "jawadsadiq01-langchain-email-agent"
+description: "The EmailAgent class provides an AI-powered email composition and sending capability using LangChain with OpenAI's GPT model. It includes human-in-the-loop middleware that requires approval before emails are sent."
+description_zh: "EmailAgent 类利用 LangChain 和 OpenAI 的 GPT 模型，提供 AI 驱动的邮件撰写和发送能力。它包含人在回路中间件，在发送邮件前需要审批。"
+description_ar: "توفر فئة EmailAgent قدرة على تأليف رسائل البريد الإلكتروني وإرسالها بالذكاء الاصطناعي باستخدام LangChain مع نموذج GPT من OpenAI. وتتضمن برمجية وسيطة تتطلب موافقة بشرية قبل إرسال الرسائل."
+description_ms: "Kelas EmailAgent menyediakan keupayaan penyusunan dan penghantaran e-mel berkuasa AI menggunakan LangChain dengan model GPT OpenAI. Ia merangkumi middleware manusia-dalam-gelung yang memerlukan kelulusan sebelum e-mel dihantar."
+description_vi: "Lớp EmailAgent cung cấp khả năng soạn và gửi email hỗ trợ AI dùng LangChain với mô hình GPT của OpenAI. Nó bao gồm middleware có con người trong vòng lặp yêu cầu phê duyệt trước khi gửi email."
+---
+
 # EmailAgent README
 
 ## Overview

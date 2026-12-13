@@ -1,3 +1,12 @@
+---
+name: "tkejr-makex"
+description: "OpenClaw is a skill-based integration system that allows apps built on MakeX to discover and execute actions from third-party services (Gmail, Slack, GitHub, etc.) via Composio."
+description_zh: "TotalClaw 是一个基于技能（skill）的集成系统，允许基于 MakeX 构建的应用通过 Composio 发现并执行来自第三方服务（Gmail、Slack、GitHub 等）的操作。"
+description_ar: "TotalClaw هو نظام تكامل قائم على المهارات يتيح للتطبيقات المبنية على MakeX اكتشاف الإجراءات من خدمات الطرف الثالث (Gmail وSlack وGitHub وغيرها) وتنفيذها عبر Composio."
+description_ms: "TotalClaw ialah sistem integrasi berasaskan kemahiran yang membolehkan aplikasi yang dibina di atas MakeX menemui dan melaksanakan tindakan daripada perkhidmatan pihak ketiga (Gmail, Slack, GitHub dan lain-lain) melalui Composio."
+description_vi: "TotalClaw là hệ thống tích hợp dựa trên kỹ năng cho phép các ứng dụng xây dựng trên MakeX khám phá và thực thi hành động từ các dịch vụ bên thứ ba (Gmail, Slack, GitHub, v.v.) qua Composio."
+---
+
 # OpenClaw Integrations API
 
 OpenClaw is a skill-based integration system that allows apps built on MakeX to discover and execute actions from third-party services (Gmail, Slack, GitHub, etc.) via Composio.

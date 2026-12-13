@@ -1,3 +1,12 @@
+---
+name: "bowen31337-identity-resolver"
+description: "Canonical user identity resolution across messaging channels"
+description_zh: "跨消息渠道的规范用户身份解析"
+description_ar: "حل هوية المستخدم القياسي عبر قنوات المراسلة"
+description_ms: "Penyelesaian identiti pengguna kanonik merentas saluran pemesejan"
+description_vi: "Phân giải danh tính người dùng chuẩn tắc trên các kênh nhắn tin"
+---
+
 # identity-resolver
 
 **Canonical user identity resolution across messaging channels**

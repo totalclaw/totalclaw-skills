@@ -1,3 +1,12 @@
+---
+name: "thortheai1-hash-thor-generator"
+description: "This skill allows the assistant to generate high-quality images using the local ComfyUI \"Thor\" pipeline."
+description_zh: "此技能允许助手使用本地ComfyUI“Thor”流水线生成高质量图像。"
+description_ar: "تتيح هذه المهارة للمساعد إنشاء صور عالية الجودة باستخدام خط أنابيب ComfyUI \"Thor\" المحلي."
+description_ms: "Kemahiran ini membolehkan pembantu menjana imej berkualiti tinggi menggunakan saluran ComfyUI \"Thor\" tempatan."
+description_vi: "Kỹ năng này cho phép trợ lý tạo hình ảnh chất lượng cao bằng quy trình ComfyUI \"Thor\" cục bộ."
+---
+
 # Thor Image Generation Skill
 
 This skill allows the assistant to generate high-quality images using the local ComfyUI "Thor" pipeline.

@@ -1,3 +1,12 @@
+---
+name: "aronchick-expanso-language-detect"
+description: "Detect the language of text using AI"
+description_zh: "使用 AI 检测文本语言"
+description_ar: "اكتشاف لغة النص باستخدام الذكاء الاصطناعي"
+description_ms: "Kesan bahasa teks menggunakan AI"
+description_vi: "Phát hiện ngôn ngữ của văn bản bằng AI"
+---
+
 # language-detect
 
 Detect the language of text using AI

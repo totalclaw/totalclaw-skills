@@ -1,3 +1,12 @@
+---
+name: "apenklit-waste-reminder"
+description: "A flexible, token-efficient skill for automated waste container collection reminders."
+description_zh: "一款灵活、节省 token 的技能，用于自动提醒收集废弃物容器。"
+description_ar: "مهارة مرنة وفعّالة من حيث الرموز لتذكيرات جمع حاويات النفايات الآلية."
+description_ms: "Kemahiran fleksibel dan cekap token untuk peringatan pengumpulan bekas sampah automatik."
+description_vi: "Một kỹ năng linh hoạt, tiết kiệm token để nhắc nhở thu gom thùng rác tự động."
+---
+
 # Waste Reminder Skill
 
 A flexible, token-efficient skill for automated waste container collection reminders.

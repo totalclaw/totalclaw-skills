@@ -1,3 +1,12 @@
+---
+name: "xthezealot-xthezealot-stealth-browser"
+description: "Use /stealth-browser to access websites with advanced bot protection."
+description_zh: "使用 /stealth-browser 访问具有高级机器人防护的网站。"
+description_ar: "استخدم /stealth-browser للوصول إلى المواقع ذات الحماية المتقدمة من الروبوتات."
+description_ms: "Gunakan /stealth-browser untuk mengakses laman web dengan perlindungan bot lanjutan."
+description_vi: "Sử dụng /stealth-browser để truy cập các trang web có bảo vệ chống bot nâng cao."
+---
+
 # Stealth Browser
 
 Use `/stealth-browser` to access websites with advanced bot protection.

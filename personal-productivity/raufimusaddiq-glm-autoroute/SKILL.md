@@ -1,3 +1,12 @@
+---
+name: "raufimusaddiq-glm-autoroute"
+description: "Binary model routing for ZAI GLM models - lightweight vs heavyweight tasks."
+description_zh: "ZAI GLM 模型的二元模型路由——轻量级与重量级任务。"
+description_ar: "توجيه ثنائي للنماذج لنماذج ZAI GLM - المهام الخفيفة مقابل الثقيلة."
+description_ms: "Penghalaan model binari untuk model ZAI GLM - tugasan ringan vs berat."
+description_vi: "Định tuyến mô hình nhị phân cho các mô hình ZAI GLM - tác vụ nhẹ so với nặng."
+---
+
 # GLM Autoroute
 
 Binary model routing for ZAI GLM models - lightweight vs heavyweight tasks.

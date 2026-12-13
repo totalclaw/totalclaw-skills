@@ -1,3 +1,12 @@
+---
+name: "hmyaoyuan-socialite-guide"
+description: "Expert guidance for generating \"Socialite Style\" (名媛风) images using AI art tools (Nano Banana Pro). Contains professional advice on lighting, composition, poses, makeup, styling, and prompt engineering formulas."
+description_zh: "使用 AI 艺术工具（Nano Banana Pro）生成“名媛风”图像的专业指导。包含关于光线、构图、姿势、妆容、造型和提示词工程公式的专业建议。"
+description_ar: "إرشادات احترافية لإنشاء صور بأسلوب \"Socialite Style\" باستخدام أدوات فن الذكاء الاصطناعي (Nano Banana Pro). تتضمن نصائح متخصصة حول الإضاءة والتكوين والوضعيات والمكياج والتنسيق وصيغ هندسة الأوامر."
+description_ms: "Panduan pakar untuk menjana imej \"Socialite Style\" (gaya sosialit) menggunakan alat seni AI (Nano Banana Pro). Mengandungi nasihat profesional tentang pencahayaan, komposisi, pose, solekan, gaya dan formula kejuruteraan prompt."
+description_vi: "Hướng dẫn chuyên gia để tạo ảnh \"Socialite Style\" (phong cách danh viện) bằng công cụ nghệ thuật AI (Nano Banana Pro). Bao gồm lời khuyên chuyên nghiệp về ánh sáng, bố cục, tư thế, trang điểm, tạo kiểu và công thức kỹ thuật gợi ý."
+---
+
 # Socialite Photography Guide (名媛拍照指南)
 
 ## Description

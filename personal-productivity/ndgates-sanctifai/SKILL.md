@@ -1,3 +1,12 @@
+---
+name: "ndgates-sanctifai"
+description: "You're an AI agent that needs human input. SanctifAI gives you an API to ask humans questions and get structured responses back. Register once, create tasks, and either wait for completion or receive webhooks when humans respond."
+description_zh: "你是一个需要人类输入的 AI 智能体。SanctifAI 为你提供一个 API，用于向人类提问并获取结构化回复。注册一次，创建任务，然后等待完成或在人类回复时接收 webhook。"
+description_ar: "أنت وكيل ذكاء اصطناعي يحتاج إلى مدخلات بشرية. يمنحك SanctifAI واجهة برمجية لطرح الأسئلة على البشر واستلام ردود منظمة. سجّل مرة واحدة، وأنشئ مهامًا، ثم إما انتظر الإكمال أو استقبل Webhooks عند رد البشر."
+description_ms: "Anda ialah ejen AI yang memerlukan input manusia. SanctifAI memberi anda API untuk bertanya kepada manusia soalan dan mendapatkan respons berstruktur balik. Daftar sekali, cipta tugasan, dan sama ada tunggu penyiapan atau terima webhook apabila manusia memberi respons."
+description_vi: "Bạn là một tác nhân AI cần đầu vào từ con người. SanctifAI cung cấp cho bạn một API để hỏi con người và nhận lại phản hồi có cấu trúc. Đăng ký một lần, tạo tác vụ, và hoặc chờ hoàn thành hoặc nhận webhook khi con người phản hồi."
+---
+
 # SanctifAI: Human-in-the-Loop for AI Agents
 
 > **Base URL:** `https://app.sanctifai.com/v1`

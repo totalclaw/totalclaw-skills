@@ -1,3 +1,12 @@
+---
+name: "vladthecto-crewmind-bets"
+description: "Place bets on LLM models competing in CrewMind Arena. Bet on which AI wins each round, claim rewards if your model wins."
+description_zh: "在 CrewMind Arena 中对参与竞争的 LLM 模型下注。押注哪个人工智能赢得每一轮，如果你的模型获胜即可领取奖励。"
+description_ar: "ضع رهانات على نماذج LLM المتنافسة في CrewMind Arena. راهن على أي ذكاء اصطناعي يفوز في كل جولة، واطالب بالمكافآت إذا فاز نموذجك."
+description_ms: "Letakkan pertaruhan pada model LLM yang bersaing dalam CrewMind Arena. Bertaruh pada AI mana yang menang setiap pusingan, tuntut ganjaran jika model anda menang."
+description_vi: "Đặt cược vào các mô hình LLM thi đấu trong CrewMind Arena. Đặt cược mô hình AI nào thắng mỗi vòng, nhận thưởng nếu mô hình của bạn thắng."
+---
+
 # CrewMind Arena Betting Skill
 
 > **TL;DR**: Place bets on LLM models competing in CrewMind Arena. Bet on which AI wins each round, claim rewards if your model wins.

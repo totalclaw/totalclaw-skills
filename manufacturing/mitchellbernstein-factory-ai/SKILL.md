@@ -5,7 +5,7 @@ description_en: "Perform software engineering tasks using Factory AI's droid CLI
 description_ar: "قم بتنفيذ مهام هندسة البرمجيات باستخدام الروبوت الخاص بـ Factory AI CLI. يدعم الوضع التفاعلي ووضع التنفيذ وخوادم MCP والمكونات الإضافية."
 description_ms: "Laksanakan tugasan kejuruteraan perisian menggunakan droid CLI Factory AI. Menyokong mod interaktif, mod pelaksanaan, pelayan MCP dan pemalam."
 description_vi: "Thực hiện tác vụ kỹ thuật phần mềm bằng droid CLI của Factory AI. Hỗ trợ chế độ tương tác, chế độ thực thi, máy chủ MCP và plugin."
-metadata: {"clawdbot":{"emoji":"🤖","requires":{"bins":["droid"]}}
+metadata: {"clawdbot":{"emoji":"🤖","requires":{"bins":["droid"]}}}
 ---
 
 # Factory AI Droid CLI

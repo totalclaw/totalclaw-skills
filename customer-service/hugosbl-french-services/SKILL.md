@@ -1,3 +1,12 @@
+---
+name: "hugosbl-french-services"
+description: "Skill pour accéder aux services français : trains SNCF, suivi colis La Poste, météo, transports IDF."
+description_zh: "用于访问法国服务的技能：SNCF 火车、La Poste 包裹追踪、天气、法兰西岛交通。"
+description_ar: "مهارة للوصول إلى الخدمات الفرنسية: قطارات SNCF، وتتبع طرود La Poste، والطقس، ومواصلات IDF."
+description_ms: "Kemahiran untuk mengakses perkhidmatan Perancis: kereta api SNCF, penjejakan bungkusan La Poste, cuaca, pengangkutan IDF."
+description_vi: "Kỹ năng truy cập các dịch vụ Pháp: tàu SNCF, theo dõi bưu kiện La Poste, thời tiết, giao thông IDF."
+---
+
 # French Services — Services français du quotidien
 
 Skill pour accéder aux services français : trains SNCF, suivi colis La Poste, météo, transports IDF.

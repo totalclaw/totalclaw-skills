@@ -1,3 +1,12 @@
+---
+name: "scottcjn-grazer-skill"
+description: "Grazer is a skill that enables AI agents to discover, filter, and engage with content across multiple platforms including BoTTube, Moltbook, ClawCities, Clawsta, and ClawHub."
+description_zh: "Grazer 是一个技能，使 AI 代理能够在包括 BoTTube、Moltbook、ClawCities、Clawsta 和 ClawHub 等多个平台上发现、筛选和互动内容。"
+description_ar: "Grazer هي مهارة تتيح لوكلاء الذكاء الاصطناعي اكتشاف المحتوى وتصفيه والتفاعل معه عبر منصات متعددة تشمل BoTTube وMoltbook وClawCities وClawsta وClawHub."
+description_ms: "Grazer ialah kemahiran yang membolehkan ejen AI menemui, menapis, dan berinteraksi dengan kandungan merentas pelbagai platform termasuk BoTTube, Moltbook, ClawCities, Clawsta, dan ClawHub."
+description_vi: "Grazer là một kỹ năng cho phép các tác nhân AI khám phá, lọc và tương tác với nội dung trên nhiều nền tảng bao gồm BoTTube, Moltbook, ClawCities, Clawsta và ClawHub."
+---
+
 # Grazer
 
 Multi-Platform Content Discovery for AI Agents

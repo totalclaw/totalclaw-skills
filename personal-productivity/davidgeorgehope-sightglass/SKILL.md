@@ -1,3 +1,12 @@
+---
+name: "davidgeorgehope-sightglass"
+description: "Your AI coding agent just added 47 dependencies to your project. Do you know why it picked any of them?"
+description_zh: "你的 AI 编程智能体刚刚向项目添加了 47 个依赖项。你知道它为什么选择其中任何一个吗？"
+description_ar: "أضاف وكيل البرمجة بالذكاء الاصطناعي الخاص بك 47 تبعية إلى مشروعك للتو. هل تعرف لماذا اختار أيًا منها؟"
+description_ms: "Ejen pengekodan AI anda baru sahaja menambah 47 kebergantungan pada projek anda. Adakah anda tahu mengapa ia memilih mana-mana daripadanya?"
+description_vi: "Tác nhân lập trình AI của bạn vừa thêm 47 phụ thuộc vào dự án. Bạn có biết vì sao nó chọn bất kỳ phụ thuộc nào không?"
+---
+
 # 🔍 Sightglass — Agent Supply Chain Intelligence
 
 Your AI coding agent just added 47 dependencies to your project. Do you know why it picked any of them?

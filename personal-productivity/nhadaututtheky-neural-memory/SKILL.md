@@ -1,3 +1,12 @@
+---
+name: "nhadaututtheky-neural-memory"
+description: "Reflex-based memory system for AI agents — stores experiences as interconnected neurons and recalls them through spreading activation, mimicking how the human brain works."
+description_zh: "基于反射的 AI 代理记忆系统——将经验存储为相互连接的神经元，并通过扩散激活进行回忆，模仿人脑的工作方式。"
+description_ar: "نظام ذاكرة قائم على Reflex لوكلاء الذكاء الاصطناعي — يخزّن التجارب كعُقد عصبية مترابطة ويستدعيها عبر التنشيط المنتشر، محاكياً طريقة عمل الدماغ البشري."
+description_ms: "Sistem memori berasaskan refleks untuk ejen AI — menyimpan pengalaman sebagai neuron yang saling bersambung dan mengingatinya semula melalui pengaktifan merebak, meniru cara otak manusia berfungsi."
+description_vi: "Hệ thống bộ nhớ dựa trên phản xạ cho tác nhân AI — lưu trữ trải nghiệm dưới dạng các neuron liên kết và gợi nhớ chúng thông qua kích hoạt lan truyền, mô phỏng cách bộ não con người hoạt động."
+---
+
 # Neural Memory
 
 Reflex-based memory system for AI agents — stores experiences as interconnected neurons and recalls them through spreading activation, mimicking how the human brain works.

@@ -1,3 +1,12 @@
+---
+name: "mariusfit-smart-cron"
+description: "Schedule any OpenClaw task using plain English. No cron syntax required. Just say what you want, when you want it."
+description_zh: "用自然语言安排任意 TotalClaw 任务，无需 cron 语法。只需说明想做什么、何时执行。"
+description_ar: "جدول أي مهمة في TotalClaw باستخدام الإنجليزية البسيطة. لا حاجة لصيغة cron. قل فقط ما تريد ومتى تريده."
+description_ms: "Jadualkan sebarang tugas TotalClaw menggunakan bahasa Inggeris biasa. Tiada sintaks cron diperlukan. Cukup sebut apa yang anda mahu, bila anda mahu."
+description_vi: "Lên lịch bất kỳ tác vụ TotalClaw nào bằng ngôn ngữ tự nhiên. Không cần cú pháp cron. Chỉ cần nói bạn muốn gì, khi nào bạn muốn."
+---
+
 # Smart Cron — Natural Language Cron Scheduler for OpenClaw
 
 Schedule any OpenClaw task using plain English. No cron syntax required. Just say what you want, when you want it.
