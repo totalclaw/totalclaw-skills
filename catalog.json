@@ -164878,6 +164878,48 @@
         "references/xiaohongshu-cn-analysis.md",
         "testcase.md"
       ]
+    },
+    {
+      "id": "totalclaw-office-anything",
+      "name": "totalclaw-office-anything",
+      "description": "生成、读取、转换 Word / Excel / PowerPoint 与 WPS（.wps/.et/.dps）文件，调用本机办公软件导出 PDF：Windows 用 Microsoft Office 或 WPS，macOS 首选 WPS Office for Mac，均可退回 LibreOffice。适合写报告、做表格、做汇报 PPT、套模板批量出文件。",
+      "description_en": "Create, read and convert Word / Excel / PowerPoint and WPS (.wps/.et/.dps) files, and export PDF through the local office suite: Microsoft Office or WPS on Windows, WPS Office for Mac first on macOS, with LibreOffice as fallback. For reports, spreadsheets, presentation decks and template-based batch documents.",
+      "description_ar": "إنشاء ملفات Word وExcel وPowerPoint وWPS (.wps/.et/.dps) وقراءتها وتحويلها، وتصدير PDF عبر حزمة المكتب المحلية: Microsoft Office أو WPS على Windows، وWPS Office for Mac أولًا على macOS، مع LibreOffice كبديل. للتقارير والجداول والعروض التقديمية والمستندات المجمعة من القوالب.",
+      "description_ms": "Cipta, baca dan tukar fail Word / Excel / PowerPoint dan WPS (.wps/.et/.dps), serta eksport PDF melalui suite pejabat tempatan: Microsoft Office atau WPS di Windows, WPS Office for Mac diutamakan di macOS, dengan LibreOffice sebagai sandaran. Untuk laporan, hamparan, dek persembahan dan dokumen berkelompok berasaskan templat.",
+      "description_vi": "Tạo, đọc và chuyển đổi tệp Word / Excel / PowerPoint và WPS (.wps/.et/.dps), xuất PDF qua bộ văn phòng trên máy: Microsoft Office hoặc WPS trên Windows, ưu tiên WPS Office for Mac trên macOS, LibreOffice làm phương án dự phòng. Dùng cho báo cáo, bảng tính, slide thuyết trình và tạo tài liệu hàng loạt từ mẫu.",
+      "category": "personal-productivity",
+      "version": "1.0.0",
+      "icon": "icon-solutions",
+      "path": "personal-productivity/totalclaw-office-anything",
+      "files": [
+        "SKILL.md",
+        "_meta.json",
+        "examples/deck-demo.json",
+        "reference/deck-spec.md",
+        "reference/design-rules.md",
+        "requirements.txt",
+        "scripts/office.py",
+        "scripts/officekit/__init__.py",
+        "scripts/officekit/cli.py",
+        "scripts/officekit/deck.py",
+        "scripts/officekit/edit.py",
+        "scripts/officekit/inspect_files.py",
+        "scripts/officekit/lint.py",
+        "scripts/officekit/platforms/__init__.py",
+        "scripts/officekit/platforms/libreoffice.py",
+        "scripts/officekit/platforms/macos.py",
+        "scripts/officekit/platforms/windows.py",
+        "scripts/officekit/project.py",
+        "scripts/officekit/render_docx.py",
+        "scripts/officekit/render_pptx.py",
+        "scripts/officekit/render_xlsx.py",
+        "scripts/officekit/textfit.py",
+        "scripts/officekit/themes.py",
+        "scripts/officekit/units.py",
+        "scripts/officekit/verify.py",
+        "skill-variants.json",
+        "tests/test_officekit.py"
+      ]
     }
   ]
 }

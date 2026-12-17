@@ -1,0 +1,13 @@
+{
+  "_comment": "Per-OS packages for the skill shop. Each variant keeps SKILL.md blocks marked <!-- platform:<name> --> for its own OS, drops the others, and leaves out the listed files. Without a platform the full cross-platform skill is served.",
+  "variants": {
+    "windows": {
+      "label": "Windows（Microsoft Office / WPS）",
+      "exclude": ["scripts/officekit/platforms/macos.py"]
+    },
+    "macos": {
+      "label": "macOS（WPS for Mac / Microsoft Office / iWork）",
+      "exclude": ["scripts/officekit/platforms/windows.py"]
+    }
+  }
+}

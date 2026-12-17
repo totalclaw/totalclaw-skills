@@ -1,0 +1,9 @@
+# Public PyPI packages only. Install: python -m pip install -r requirements.txt
+python-docx>=1.1
+openpyxl>=3.1
+python-pptx>=1.0
+Pillow>=10.0
+# optional: PDF checks and page previews for `verify` / `build --verify`
+pymupdf>=1.24
+# Windows only, for Microsoft Office / WPS automation
+pywin32>=306; sys_platform == "win32"
