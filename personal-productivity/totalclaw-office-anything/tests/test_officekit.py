@@ -243,6 +243,97 @@ def test_cli_errors_are_json(tmp_path):
     assert code == 0 and res["os"] in ("windows", "macos", "linux")
 
 
+# ── languages / right-to-left ───────────────────────────────────────────────
+AR = "تم ربط 12 نظامًا، بزيادة 42٪ مقارنة بالعام الماضي."
+
+
+def test_direction_detection():
+    assert units.text_direction(AR) == "rtl"
+    assert units.text_direction("Báo cáo quý") == "ltr"
+    assert units.text_direction("12 / 3") is None
+    assert units.dominant_direction([AR, "Q1"]) == "rtl"
+    assert units.dominant_direction(["季度报告", "Laporan suku tahun"]) == "ltr"
+    assert units.resolve_direction("rtl", ["English"]) == "rtl"
+    with pytest.raises(ValueError):
+        units.resolve_direction("up", [])
+
+
+def test_rtl_doc(tmp_path):
+    from docx import Document
+    from docx.oxml.ns import qn
+
+    proj = {"kind": "doc", "title": "t", "blocks": [
+        {"type": "heading", "level": 1, "text": "التقرير الفصلي"},
+        {"type": "paragraph", "text": AR, "size": 14, "bold": True},
+        {"type": "paragraph", "text": "English line"},
+        {"type": "table", "rows": [["القسم", "النسبة"], ["المكتب", "100٪"]]}]}
+    path = tmp_path / "a.json"
+    path.write_text(json.dumps(proj, ensure_ascii=False), encoding="utf-8")
+    code, out = run("build", str(path), "-o", str(tmp_path / "a.docx"))
+    assert code == 0 and out["ok"], out
+    doc = Document(str(tmp_path / "a.docx"))
+    paras = doc.paragraphs
+    assert paras[0]._p.pPr.find(qn("w:bidi")) is not None          # Arabic heading
+    assert paras[1]._p.pPr.find(qn("w:bidi")) is not None          # Arabic paragraph
+    assert paras[2]._p.pPr is None or paras[2]._p.pPr.find(qn("w:bidi")) is None  # English stays LTR
+    rpr = paras[1].runs[0]._r.rPr
+    assert rpr.find(qn("w:rtl")) is not None
+    assert rpr.find(qn("w:szCs")) is not None and rpr.find(qn("w:bCs")) is not None  # Arabic honours size/bold
+    assert rpr.find(qn("w:rFonts")).get(qn("w:cs")) == "Arial"
+    assert doc.tables[0]._tbl.tblPr.find(qn("w:bidiVisual")) is not None
+
+
+def test_rtl_deck_mirrors(tmp_path):
+    proj = {"kind": "deck", "title": "t", "size": "16:9", "slides": [
+        {"layout": "bullets", "title": "نظرة عامة", "items": [AR]},
+        {"layout": "timeline", "title": "خطة", "items": [{"label": "Q1", "title": "أ"}, {"label": "Q2", "title": "ب"}]}]}
+    prep = deck.prepare(project.validate(json.loads(json.dumps(proj))))
+    assert prep["direction"] == "rtl"
+    ltr = deck.prepare(project.validate(dict(json.loads(json.dumps(proj)), direction="ltr")))
+    W = prep["canvas"].W
+    for a, b in zip(prep["slides"][0]["primitives"], ltr["slides"][0]["primitives"]):
+        assert abs(a["box"][0] - (W - b["box"][0] - b["box"][2])) < 1e-6   # mirrored across the centre
+    path = tmp_path / "k.json"
+    path.write_text(json.dumps(proj, ensure_ascii=False), encoding="utf-8")
+    code, out = run("build", str(path), "-o", str(tmp_path / "k.pptx"))
+    assert code == 0 and out["ok"], out
+    from pptx import Presentation
+
+    prs = Presentation(str(tmp_path / "k.pptx"))
+    rtl = [p for sh in prs.slides[0].shapes if sh.has_text_frame for p in sh.text_frame.paragraphs
+           if p._p.pPr is not None and p._p.pPr.get("rtl") == "1"]
+    assert len(rtl) >= 2
+
+
+def test_rtl_sheet(tmp_path):
+    import openpyxl
+
+    p = str(tmp_path / "s.json")
+    assert run("new", "sheet", p)[0] == 0
+    assert run("sheet", "fill", p, "A1", "--rows", json.dumps([["المنطقة", "الربع الأول"], ["الرياض", 120]]))[0] == 0
+    code, out = run("build", p, "-o", str(tmp_path / "s.xlsx"))
+    assert code == 0, out
+    assert openpyxl.load_workbook(str(tmp_path / "s.xlsx")).active.sheet_view.rightToLeft
+
+
+def test_latin_scripts_stay_ltr():
+    proj = {"kind": "deck", "title": "t", "slides": [
+        {"layout": "bullets", "title": "Tổng quan năm 2026", "items": ["Hoàn thành 12 hệ thống", "Laporan suku tahun"]}]}
+    assert deck.prepare(project.validate(proj))["direction"] == "ltr"
+
+
+def test_slide_key_check():
+    bad = {"kind": "deck", "title": "t", "slides": [{"layout": "cards", "title": "x", "cards": [{"title": "a"}]}]}
+    with pytest.raises(deck.DeckError, match="不认识字段 cards"):
+        deck.prepare(project.validate(bad))
+    empty = {"kind": "deck", "title": "t", "slides": [{"layout": "timeline", "title": "x"}]}
+    with pytest.raises(deck.DeckError, match="缺少 items"):
+        deck.prepare(project.validate(empty))
+    with pytest.raises(ValueError):
+        project.validate({"kind": "deck", "size": "21:9", "slides": []})
+    assert project.validate({"kind": "deck", "size": "4:3", "slides": []})["size"] == [720, 540]
+
+
 @pytest.mark.skipif(os.environ.get("OFFICEKIT_NATIVE") != "1", reason="set OFFICEKIT_NATIVE=1 to use the office suite")
 @pytest.mark.parametrize("kind", ["deck", "doc", "sheet"])
 def test_native_pdf(tmp_path, kind):

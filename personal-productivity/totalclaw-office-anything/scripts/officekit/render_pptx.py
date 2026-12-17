@@ -6,6 +6,7 @@ import os
 from typing import Any, Dict
 
 from . import deck as deckmod
+from .units import text_direction
 
 ALIGN = {"left": 1, "center": 2, "right": 3, "justify": 4}
 VALIGN = {"top": 1, "middle": 3, "bottom": 4}
@@ -64,6 +65,7 @@ class _Renderer:
         rpr = run._r.get_or_add_rPr()
         qn = self.L["qn"]
         anchor = rpr.find(qn("a:latin"))
+        complex_font = self.theme["fonts"].get("complex") or name
         for tag in ("a:ea", "a:cs"):
             node = rpr.find(qn(tag))
             if node is None:
@@ -73,7 +75,19 @@ class _Renderer:
                 if anchor is not None:
                     anchor.addnext(node)
                 anchor = node
-            node.set("typeface", name)
+            node.set("typeface", complex_font if tag == "a:cs" else name)
+
+    @staticmethod
+    def para_direction(p, text, el, align):
+        """Mark a paragraph right-to-left when its own text is (or, in an RTL deck, when it has no
+        letters at all); an Arabic paragraph in a left-to-right deck is also right-aligned."""
+        d = text_direction(text)
+        rtl = d == "rtl" or (d is None and el.get("dir") == "rtl")
+        if rtl:
+            p._p.get_or_add_pPr().set("rtl", "1")
+            if el.get("dir") != "rtl":  # deck alignment was not mirrored for this element
+                align = {"left": "right", "right": "left"}.get(align, align)
+        return align
 
     # text --------------------------------------------------------------------
     def fill_text(self, tf, el, default_color="ink"):
@@ -103,7 +117,9 @@ class _Renderer:
             paragraphs = [[{"text": line}] for line in str(el.get("text", "")).split("\n")]
         for pi, para_runs in enumerate(paragraphs):
             p = tf.paragraphs[0] if pi == 0 else tf.add_paragraph()
-            p.alignment = ALIGN.get(el.get("align", "left"), 1)
+            align = self.para_direction(p, "".join(str(r.get("text", "")) for r in para_runs), el,
+                                        el.get("align", "left"))
+            p.alignment = ALIGN.get(align, 1)
             if spacing:
                 p.line_spacing = float(spacing)
             for r in para_runs:
@@ -133,8 +149,9 @@ class _Renderer:
         x, y, w, h = el["box"]
         kind = el.get("shape", "rect")
         if kind == "line":
-            conn = slide.shapes.add_connector(L["MSO_CONNECTOR"].STRAIGHT, self.emu(x), self.emu(y),
-                                              self.emu(x + w), self.emu(y + h))
+            x0, x1 = (x + w, x) if el.get("flip_h") else (x, x + w)
+            conn = slide.shapes.add_connector(L["MSO_CONNECTOR"].STRAIGHT, self.emu(x0), self.emu(y),
+                                              self.emu(x1), self.emu(y + h))
             conn.line.color.rgb = self.rgb(el.get("line") or el.get("fill") or "line")
             conn.line.width = self.emu(float(el.get("line_width", 1.5)))
             return conn
@@ -147,6 +164,8 @@ class _Renderer:
         if kind not in shapes:
             raise deckmod.DeckError(f"未知形状: {kind!r}；可用: line, {', '.join(shapes)}")
         sp = slide.shapes.add_shape(shapes[kind], self.emu(x), self.emu(y), self.emu(w), self.emu(h))
+        if el.get("flip_h"):  # right-to-left deck: arrows / chevrons point left
+            sp._element.spPr.get_or_add_xfrm().set("flipH", "1")
         if kind == "round":
             try:
                 sp.adjustments[0] = max(0.0, min(0.5, float(el.get("radius", 0.1))))
@@ -218,6 +237,9 @@ class _Renderer:
         frame = slide.shapes.add_table(len(rows), ncols, self.emu(x), self.emu(y), self.emu(w),
                                        self.emu(row_h * len(rows)))
         table = frame.table
+        rtl_table = el.get("dir") == "rtl"
+        if rtl_table:  # first column on the right
+            frame._element.graphic.graphicData.tbl.tblPr.set("rtl", "1")
         header = el.get("header", True)
         table.first_row = bool(header)
         table.horz_banding = False
@@ -247,11 +269,13 @@ class _Renderer:
                 cell.margin_top = cell.margin_bottom = self.emu(2)
                 cell.vertical_anchor = 3
                 align = (aligns[c] if isinstance(aligns, list) and c < len(aligns)
-                         else ("left" if c == 0 else "center"))
+                         else (("right" if rtl_table else "left") if c == 0 else "center"))
                 cell.text_frame.word_wrap = True
                 cell_el = {"type": "table", "text": "" if val is None else str(val), "align": align,
                            "font": "heading" if is_head else "body"}
                 p = cell.text_frame.paragraphs[0]
+                cell_el["dir"] = el.get("dir")
+                align = self.para_direction(p, cell_el["text"], cell_el, align)
                 p.alignment = ALIGN.get(align, 1)
                 run = p.add_run()
                 run.text = cell_el["text"]
@@ -366,9 +390,10 @@ class _Renderer:
                     raise deckmod.DeckError(f"第 {s['index'] + 1} 页: {exc}") from exc
             if self.prepared["page_numbers"] and s.get("layout") not in ("cover", "closing"):
                 cv = self.cv
-                self.draw_text(slide, {"box": [cv.W - cv.M - 80, cv.H - 28, 80, 18],
+                rtl = self.prepared.get("direction") == "rtl"
+                self.draw_text(slide, {"box": [cv.M if rtl else cv.W - cv.M - 80, cv.H - 28, 80, 18],
                                        "text": f"{s['index'] + 1} / {total}", "size": 10, "color": "muted",
-                                       "align": "right"})
+                                       "align": "left" if rtl else "right"})
             if s.get("notes"):
                 slide.notes_slide.notes_text_frame.text = str(s["notes"])
         prs.core_properties.title = self.prepared.get("title", "")

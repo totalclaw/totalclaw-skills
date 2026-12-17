@@ -83,8 +83,18 @@ def validate(project: Dict[str, Any], path: str = "") -> Dict[str, Any]:
         names = [s.get("name") for s in sheets]
         if len(set(names)) != len(names):
             raise ValueError(f"工作表重名: {names}{where}")
-    if kind == "deck" and not isinstance(project.get("slides", []), list):
-        raise ValueError(f"deck 的 slides 必须是数组{where}")
+    if kind == "deck":
+        if not isinstance(project.get("slides", []), list):
+            raise ValueError(f"deck 的 slides 必须是数组{where}")
+        size = project.get("size")
+        if isinstance(size, str):  # "16:9" -> [960, 540]
+            if size not in DECK_SIZES:
+                raise ValueError(f"幻灯片比例只能是 {', '.join(DECK_SIZES)} 或 [宽, 高]，收到: {size!r}{where}")
+            project["size"] = list(DECK_SIZES[size])
+        elif size is not None and not (isinstance(size, list) and len(size) == 2):
+            raise ValueError(f"size 必须是 [宽, 高]（单位 pt，如 [960, 540]）或 \"16:9\"，收到: {size!r}{where}")
+    if str(project.get("direction", "auto")).lower() not in ("auto", "ltr", "rtl"):
+        raise ValueError(f"direction 只能是 auto / ltr / rtl，收到: {project.get('direction')!r}{where}")
     project.setdefault("version", FORMAT_VERSION)
     return project
 

@@ -13,7 +13,7 @@ from typing import Any, Dict
 
 from . import themes
 from .project import PAGE_SIZES
-from .units import parse_color, to_pt
+from .units import collect_text, has_rtl, parse_color, resolve_direction, text_direction, to_pt
 
 STYLE_KEYS = {"font", "size", "bold", "italic", "underline", "color", "align", "space_before", "space_after",
               "line_spacing", "indent", "highlight"}
@@ -46,6 +46,8 @@ class _DocRenderer:
         self.fonts.update(project.get("fonts", {}))
         theme_name = project.get("theme")
         self.theme = themes.resolve(theme_name) if theme_name else None
+        # auto: right-to-left when Arabic / Hebrew letters dominate the document
+        self.direction = resolve_direction(project.get("direction"), collect_text(project.get("blocks", [])))
 
     def set_font(self, font_obj, rpr_owner, name):
         font_obj.name = name
@@ -54,8 +56,47 @@ class _DocRenderer:
         if rfonts is None:
             rfonts = self.L["OxmlElement"]("w:rFonts")
             rpr.insert(0, rfonts)
-        for attr in ("w:eastAsia", "w:ascii", "w:hAnsi", "w:cs"):
+        for attr in ("w:eastAsia", "w:ascii", "w:hAnsi"):
             rfonts.set(self.L["qn"](attr), name)
+        # complex-script slot (Arabic / Hebrew): the CJK body fonts have no such letters
+        rfonts.set(self.L["qn"]("w:cs"), self.fonts.get("complex") or name)
+
+    # right-to-left -------------------------------------------------------------
+    _PPR_AFTER_BIDI = ("w:adjustRightInd", "w:snapToGrid", "w:spacing", "w:ind", "w:contextualSpacing",
+                       "w:mirrorIndents", "w:suppressOverlap", "w:jc", "w:textDirection", "w:textAlignment",
+                       "w:textboxTightWrap", "w:outlineLvl", "w:divId", "w:cnfStyle", "w:rPr", "w:sectPr",
+                       "w:pPrChange")
+    _RPR_AFTER_RTL = ("w:cs", "w:em", "w:lang", "w:eastAsianLayout", "w:specVanish", "w:oMath")
+
+    def complex_twins(self, rpr):
+        """Word sizes / bolds Arabic and Hebrew with bCs / iCs / szCs, not b / i / sz: copy them over."""
+        qn, El = self.L["qn"], self.L["OxmlElement"]
+        for base, twin in (("w:b", "w:bCs"), ("w:i", "w:iCs"), ("w:sz", "w:szCs")):
+            node = rpr.find(qn(base))
+            if node is None or rpr.find(qn(twin)) is not None:
+                continue
+            copy = El(twin)
+            val = node.get(qn("w:val"))
+            if val is not None:
+                copy.set(qn("w:val"), val)
+            node.addnext(copy)
+
+    def mark_direction(self, para):
+        """Right-to-left paragraph when its text starts with Arabic / Hebrew letters (or has no letters in
+        a right-to-left document): <w:bidi/> on the paragraph, <w:rtl/> on runs holding such letters."""
+        qn, El = self.L["qn"], self.L["OxmlElement"]
+        text = "".join(r.text for r in para.runs)
+        d = text_direction(text)
+        if not (d == "rtl" or (d is None and self.direction == "rtl")):
+            return
+        ppr = para._p.get_or_add_pPr()
+        if ppr.find(qn("w:bidi")) is None:
+            ppr.insert_element_before(El("w:bidi"), *self._PPR_AFTER_BIDI)
+        for run in para.runs:
+            if has_rtl(run.text):
+                rpr = run._r.get_or_add_rPr()
+                if rpr.find(qn("w:rtl")) is None:
+                    rpr.insert_element_before(El("w:rtl"), *self._RPR_AFTER_RTL)
 
     def merged_style(self, block):
         props = {}
@@ -91,9 +132,13 @@ class _DocRenderer:
         if props.get("font"):
             name = self.fonts.get(props["font"], props["font"])
             self.set_font(f, run._r, name)
+        rpr = run._r.rPr
+        if rpr is not None:
+            self.complex_twins(rpr)
 
     def style_paragraph(self, para, props):
         fmt = para.paragraph_format
+        self.mark_direction(para)
         align = {"left": "LEFT", "center": "CENTER", "right": "RIGHT", "justify": "JUSTIFY"}.get(props.get("align"))
         if align:
             para.alignment = getattr(self.L["WD_ALIGN_PARAGRAPH"], align)
@@ -180,6 +225,13 @@ class _DocRenderer:
         except (KeyError, ValueError):
             self.warnings.append(f"表格样式不存在: {b.get('table_style')}")
         table.alignment = self.L["WD_TABLE_ALIGNMENT"].CENTER
+        if self.direction == "rtl":  # first column on the right
+            tblpr = table._tbl.tblPr
+            tblpr.insert_element_before(self.L["OxmlElement"]("w:bidiVisual"),
+                                        "w:tblStyleRowBandSize", "w:tblStyleColBandSize", "w:tblW", "w:jc",
+                                        "w:tblCellSpacing", "w:tblInd", "w:tblBorders", "w:shd", "w:tblLayout",
+                                        "w:tblCellMar", "w:tblLook", "w:tblCaption", "w:tblDescription",
+                                        "w:tblPrChange")
         header = b.get("header", True)
         size = b.get("size")
         head_fill = None
@@ -205,6 +257,7 @@ class _DocRenderer:
                     shd.set(self.L["qn"]("w:fill"), head_fill)
                     cell._tc.get_or_add_tcPr().append(shd)
                 self.style_run(run, props)
+                self.mark_direction(para)
         widths = b.get("col_widths")
         if widths and len(widths) == ncols:
             for c, wv in enumerate(widths):
@@ -274,6 +327,10 @@ class _DocRenderer:
                 self.set_font(hs.font, hs.element, self.fonts["heading"])
             except KeyError:
                 pass
+        for st in doc.styles.element.findall(L["qn"]("w:style")):
+            rpr = st.find(L["qn"]("w:rPr"))
+            if rpr is not None:
+                self.complex_twins(rpr)
         handlers = {"heading": self.b_heading, "paragraph": self.b_paragraph, "list": self.b_list,
                     "table": self.b_table, "image": self.b_image, "page_break": self.b_page_break,
                     "quote": self.b_quote, "toc": self.b_toc}

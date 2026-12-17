@@ -15,7 +15,7 @@ from __future__ import annotations
 import os
 from typing import Any, Dict
 
-from .units import parse_color, split_range, to_pt
+from .units import collect_text, parse_color, resolve_direction, split_range, to_pt
 
 CELL_KEYS = {"v", "f", "fmt", "bold", "italic", "color", "fill", "align", "valign", "wrap", "size", "font", "border"}
 
@@ -52,6 +52,11 @@ def render(project: Dict[str, Any], out_path: str, base_dir: str = ".") -> Dict[
     total_cells = 0
     for sh in project["sheets"]:
         ws = wb.create_sheet(title=str(sh.get("name", "Sheet"))[:31])
+        # sheet "direction" overrides the project's; auto = right-to-left when Arabic / Hebrew dominate
+        direction = resolve_direction(sh.get("direction", project.get("direction")),
+                                      [str(v) for v in collect_text([sh.get("name"), sh.get("cells")])])
+        if direction == "rtl":
+            ws.sheet_view.rightToLeft = True
         for ref, raw in (sh.get("cells") or {}).items():
             spec = cell_spec(raw)
             c = ws[ref]

@@ -9,21 +9,24 @@
   "theme": "business",
   "background": {"color": "background"},
   "page_numbers": true,
+  "direction": "auto",
   "slides": [ ... ]
 }
 ```
 
-- 坐标单位是 pt，原点在左上角。16:9 画布 960×540，4:3 为 720×540。长度也可写 `"2cm"`、`"1in"`。
+- 坐标单位是 pt，原点在左上角。16:9 画布 960×540，4:3 为 720×540。`size` 也可直接写 `"16:9"`、`"4:3"`、`"16:10"`。长度也可写 `"2cm"`、`"1in"`。
+- `direction`：`auto`（默认）| `ltr` | `rtl`。`auto` 时阿拉伯文 / 希伯来文字母多于其他字母就按从右往左排：整页左右镜像（标题色条、卡片、时间轴从右开始，页码在左下），对齐左右互换，表格第一列在右，箭头朝左；每段文字按自己的首个字母定方向，所以阿语稿里的英文行仍是从左往右。中文、英文、越南文、马来文等都是 `ltr`，不受影响。
 - 颜色写 `#RRGGBB`，或主题色名：`primary` `secondary` `accent` `ink`（正文）`muted`（次要文字）`surface`（浅底）`background` `on_primary`（深色底上的文字）`line`。
 - `theme` 可以是名字，也可以是覆盖对象：`{"base": "academic", "colors": {"primary": "#8B0012"}, "fonts": {"heading": "SimHei"}, "scale": {"body": 20}}`。
 - 每页可以只用版式（`layout` + 字段），也可以只用 `elements`，或两者都写（elements 叠在版式上面）。
 - 每页可写 `background`（`{"color": ...}` 或 `{"image": "bg.png"}`）、`notes`（讲稿备注）。
+- 版式只认下表列出的字段，写错字段名（如 cards 写成 `cards` 而不是 `items`）或漏掉必需内容会直接报错并给出可用字段，不会生成空白页。
 
 ## 版式（slide.layout）
 
 | layout | 字段 |
 |---|---|
-| `cover` | title, subtitle, author, date, org |
+| `cover` | title, subtitle, author, date, org, size（标题字号） |
 | `section` | number, title, subtitle |
 | `agenda` | title（默认“目录”）, items[{title, desc}] |
 | `bullets` | title, items[文字 或 {text, level}], ordered |

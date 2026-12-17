@@ -18,7 +18,7 @@ import copy
 from typing import Any, Callable, Dict, List, Tuple
 
 from . import textfit, themes
-from .units import box_of, parse_color, to_pt
+from .units import box_of, collect_text, parse_color, resolve_direction, to_pt
 
 Box = Tuple[float, float, float, float]
 PRIMITIVES = ("text", "shape", "image", "table", "chart")
@@ -539,11 +539,11 @@ def lay_blank(s, theme, cv):
 
 
 LAYOUTS: Dict[str, Tuple[Callable, str, str]] = {
-    "cover": (lay_cover, "封面", "title, subtitle, author, date, org"),
+    "cover": (lay_cover, "封面", "title, subtitle, author, date, org, size"),
     "section": (lay_section, "章节页", "number, title, subtitle"),
     "agenda": (lay_agenda, "目录", "title, items[{title, desc}]"),
     "bullets": (lay_bullets, "要点列表", "title, items[text | {text, level}], ordered"),
-    "two_column": (lay_two_column, "左右两栏", "title, left{heading, items}, right{heading, items}"),
+    "two_column": (lay_two_column, "左右两栏", "title, left{heading, items}, right{heading, items}, divider"),
     "image_text": (lay_image_text, "图文", "title, image, items | text, image_side, image_ratio, fit"),
     "cards": (lay_cards, "卡片网格", "title, items[{title, body, color, icon}], cols, style(bar|filled|outline), banner"),
     "stats": (lay_stats, "数字统计", "title, items[{value, label}], text, banner"),
@@ -584,12 +584,51 @@ def _expand_one(el: dict, theme, cv, src: int, depth: int = 0) -> List[dict]:
     return out
 
 
+_COMMON_SLIDE_KEYS = {"layout", "elements", "background", "notes", "title"}
+_REQUIRED = {"agenda": "items", "bullets": "items", "cards": "items", "stats": "items",
+             "timeline": "items", "table": "rows", "chart": "chart"}
+
+
+def layout_keys(layout: str) -> set:
+    """Top-level field names of a layout, read from its LAYOUTS description."""
+    spec, depth, name, keys = LAYOUTS[layout][2], 0, "", set()
+    for ch in spec + ",":
+        if ch in "[{(":
+            depth += 1
+        elif ch in "]})":
+            depth -= 1
+        elif depth == 0:
+            if ch == ",":
+                if name.strip():
+                    keys.add(name.strip().split(" ")[0])
+                name = ""
+            elif ch == "|":
+                if name.strip():
+                    keys.add(name.strip().split(" ")[0])
+                name = ""
+            else:
+                name += ch
+    return keys | _COMMON_SLIDE_KEYS
+
+
+def check_slide(slide: dict, layout: str) -> None:
+    """Wrong or missing keys would otherwise give an empty slide that still passes lint."""
+    allowed = layout_keys(layout)
+    unknown = sorted(k for k in slide if k not in allowed)
+    if unknown:
+        raise DeckError(f"{layout} 版式不认识字段 {', '.join(unknown)}；可用字段: {LAYOUTS[layout][2]}")
+    need = _REQUIRED.get(layout)
+    if need and not slide.get(need):
+        raise DeckError(f"{layout} 版式缺少 {need}（{LAYOUTS[layout][2]}）")
+
+
 def expand_slide(slide: dict, theme: dict, cv: Canvas) -> List[dict]:
     layout = slide.get("layout") or ("blank" if not slide.get("elements") else None)
     els: List[dict] = []
     if layout:
         if layout not in LAYOUTS:
             raise DeckError(f"未知版式: {layout!r}；可用: {', '.join(LAYOUTS)}")
+        check_slide(slide, layout)
         els.extend(LAYOUTS[layout][0](slide, theme, cv))
     els.extend(slide.get("elements") or [])
     out: List[dict] = []
@@ -615,7 +654,35 @@ def prepare(project: dict) -> Dict[str, Any]:
         bg = s.get("background") or bg_default
         slides.append({"index": idx, "primitives": prims, "background": bg, "notes": s.get("notes"),
                        "layout": s.get("layout")})
-    return {"theme": theme, "canvas": cv, "slides": slides, "page_numbers": bool(project.get("page_numbers"))}
+    direction = resolve_direction(project.get("direction"), collect_text(project.get("slides", [])))
+    if direction == "rtl":
+        for s in slides:
+            for prim in s["primitives"]:
+                mirror(prim, cv)
+    return {"theme": theme, "canvas": cv, "slides": slides, "page_numbers": bool(project.get("page_numbers")),
+            "direction": direction}
+
+
+_FLIP_ALIGN = {"left": "right", "right": "left"}
+_POINTING = ("arrow", "chevron", "pentagon")
+
+
+def mirror(prim: Dict[str, Any], cv: "Canvas") -> None:
+    """Right-to-left deck: reflect an element across the vertical centre line of the slide.
+
+    Positions mirror (title bars, cards and timelines read right to left), text alignment swaps
+    left/right, tables reverse their column order, right-pointing shapes point left. Text itself
+    is not reversed: the renderer marks each paragraph right-to-left by its own letters.
+    """
+    x, y, w, h = prim["box"]
+    prim["box"] = [cv.W - x - w, y, w, h]
+    prim["dir"] = "rtl"
+    if prim.get("type") in ("text", "shape"):
+        prim["align"] = _FLIP_ALIGN.get(prim.get("align", "left"), prim.get("align", "left"))
+    if prim.get("type") == "table" and isinstance(prim.get("align"), list):
+        prim["align"] = [_FLIP_ALIGN.get(a, a) for a in prim["align"]]
+    if prim.get("type") == "shape" and (prim.get("shape") in _POINTING or (prim.get("shape") == "line" and w and h)):
+        prim["flip_h"] = not prim.get("flip_h", False)
 
 
 def resolve_color(theme, value, default=None):

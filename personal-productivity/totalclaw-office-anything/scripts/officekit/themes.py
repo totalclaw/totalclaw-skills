@@ -19,11 +19,15 @@ from .units import parse_color
 
 
 def system_fonts() -> Dict[str, str]:
+    # "complex" is the font Office uses for Arabic / Hebrew (the complex-script slot). The CJK fonts
+    # have no Arabic letters; Arial does in Microsoft Office on both systems, WPS and LibreOffice,
+    # and every renderer falls back per character when a glyph is missing.
     if sys.platform == "darwin":
-        return {"heading": "PingFang SC", "body": "PingFang SC", "number": "Helvetica Neue"}
+        return {"heading": "PingFang SC", "body": "PingFang SC", "number": "Helvetica Neue", "complex": "Arial"}
     if sys.platform.startswith("win"):
-        return {"heading": "Microsoft YaHei", "body": "Microsoft YaHei", "number": "Arial"}
-    return {"heading": "Noto Sans CJK SC", "body": "Noto Sans CJK SC", "number": "DejaVu Sans"}
+        return {"heading": "Microsoft YaHei", "body": "Microsoft YaHei", "number": "Arial", "complex": "Arial"}
+    return {"heading": "Noto Sans CJK SC", "body": "Noto Sans CJK SC", "number": "DejaVu Sans",
+            "complex": "Noto Sans Arabic"}
 
 
 _SCALE = {"title": 40, "subtitle": 22, "heading": 24, "body": 18, "caption": 13, "number": 36, "min": 12}

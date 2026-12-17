@@ -11,4 +11,4 @@ The package never touches the network, never installs anything, and never
 closes or kills office windows it did not open itself.
 """
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"

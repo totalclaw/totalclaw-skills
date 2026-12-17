@@ -170,3 +170,75 @@ def box_of(el: dict) -> Tuple[float, float, float, float]:
             raise ValueError(f"box 必须是 [x, y, w, h]: {b!r}")
         return tuple(to_pt(v) for v in b)  # type: ignore[return-value]
     return (to_pt(el.get("x", 0)), to_pt(el.get("y", 0)), to_pt(el.get("w", 0)), to_pt(el.get("h", 0)))
+
+
+# ── writing direction ───────────────────────────────────────────────────────
+DIRECTIONS = ("auto", "ltr", "rtl")
+
+
+def _strong(ch: str) -> str | None:
+    """'rtl' for Arabic/Hebrew/Syriac/Thaana letters, 'ltr' for other letters, None for digits/punctuation."""
+    import unicodedata
+
+    bidi = unicodedata.bidirectional(ch)
+    if bidi in ("R", "AL"):
+        return "rtl"
+    if bidi == "L":
+        return "ltr"
+    return None
+
+
+def text_direction(text: str) -> str | None:
+    """Direction of a paragraph by its first strong character (Unicode bidi rule P2); None if it has none."""
+    for ch in str(text or ""):
+        d = _strong(ch)
+        if d:
+            return d
+    return None
+
+
+def has_rtl(text: str) -> bool:
+    return any(_strong(ch) == "rtl" for ch in str(text or ""))
+
+
+def dominant_direction(texts: Iterable[str]) -> str:
+    """'rtl' when right-to-left letters outnumber left-to-right ones across all texts, else 'ltr'."""
+    rtl = ltr = 0
+    for t in texts:
+        for ch in str(t or ""):
+            d = _strong(ch)
+            if d == "rtl":
+                rtl += 1
+            elif d == "ltr":
+                ltr += 1
+    return "rtl" if rtl > ltr else "ltr"
+
+
+def resolve_direction(value, texts: Iterable[str]) -> str:
+    """Project 'direction' (auto | ltr | rtl) -> 'ltr' or 'rtl'."""
+    v = str(value or "auto").lower()
+    if v not in DIRECTIONS:
+        raise ValueError(f"direction 只能是 auto / ltr / rtl，收到: {value!r}")
+    return dominant_direction(texts) if v == "auto" else v
+
+
+def collect_text(obj) -> list:
+    """Every string value inside a project structure (keys ignored) - used for direction detection."""
+    out: list = []
+
+    def walk(o):
+        if isinstance(o, str):
+            out.append(o)
+        elif isinstance(o, dict):
+            for k, v in o.items():
+                if k not in ("box", "src", "path", "image", "font", "fonts", "color", "fill", "theme",
+                             "layout", "type", "style", "kind", "shape", "chart", "fmt", "f", "align",
+                             "valign", "direction", "fit", "image_side", "icon", "legend", "position",
+                             "line", "header_fill", "table_style", "parent", "highlight", "orientation"):
+                    walk(v)
+        elif isinstance(o, (list, tuple)):
+            for v in o:
+                walk(v)
+
+    walk(obj)
+    return out
