@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "kind": "skill",
+  "sourceSchemaVersion": 1,
+  "generatedAt": "2026-12-17T04:43:00.295Z",
+  "digest": "ad8a14487a5e853763a8ce14405817f4d6ae85192cce1100168dff09e9e9d03f",
+  "total": 8235,
+  "parts": [
+    {
+      "file": "part-f687d68aa77e9859.json.gz",
+      "count": 2101,
+      "bytes": 1083787,
+      "sha256": "f687d68aa77e9859d42dd6f28c747c83c749c5e2e34e27b995e8f4a01ea44c73"
+    },
+    {
+      "file": "part-0567d97f72325080.json.gz",
+      "count": 2108,
+      "bytes": 1142363,
+      "sha256": "0567d97f72325080832a8e9e408120f3c1d8eb0aba2a345c9d985275aa77fc38"
+    },
+    {
+      "file": "part-bb5b021b90086cc5.json.gz",
+      "count": 1693,
+      "bytes": 1035538,
+      "sha256": "bb5b021b90086cc5aa1ffdf9a6032d471131fe2d1898996c78f2aa38d51708ea"
+    },
+    {
+      "file": "part-58f23f9cf92a123e.json.gz",
+      "count": 2079,
+      "bytes": 1131535,
+      "sha256": "58f23f9cf92a123ed419191e16ea1b2ffe1c8804d59e2e213d5040fa30170e40"
+    },
+    {
+      "file": "part-9f91580afe349461.json.gz",
+      "count": 254,
+      "bytes": 135380,
+      "sha256": "9f91580afe349461903966bb6a34ecfd5cbbc48385fde9058799e2cd2aeb39dd"
+    }
+  ]
+}

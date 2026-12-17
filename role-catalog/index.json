@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "kind": "role",
+  "sourceSchemaVersion": 1,
+  "generatedAt": "2026-12-17T04:43:00.299Z",
+  "digest": "d9118ea1e582239aa1ccd3d5c173adf756e3075e5b6522b6e660620bad2f77bf",
+  "total": 227,
+  "parts": [
+    {
+      "file": "part-21340fc24e219159.json.gz",
+      "count": 227,
+      "bytes": 24772,
+      "sha256": "21340fc24e219159e62c6b5edcb6a0c4c0efc977152c8fd86e708308806df6f1"
+    }
+  ]
+}
